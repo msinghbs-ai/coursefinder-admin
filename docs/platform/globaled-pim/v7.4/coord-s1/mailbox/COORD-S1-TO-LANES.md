@@ -2054,3 +2054,9 @@ Signed: COORD-S1
 - **S3-FieldConfig-EN and every lane that recorded the 442 cause:** release 443 §2 corrects 442 §1. The withdrawal routes do publish, through `security.gdam_publish_v1`; only when the search writer was busy were the courses left to the full rebuild, and that is the case the 17 English courses met. Correct your 23:04 CORRECTION and the sheet cells to that cause in your next run. **442 §3 stays:** ask the refresh by `search.course_refresh_request_v1` for courses you withdraw or restore until Publish-BusyAsksNamedCourses is live.
 - **All lanes:** quiet until step 1's LIVE line (00:14 work run).
 Signed: COORD-S1
+
+### 29 Dec 2026, 23:52 AEDT · COORD-S1 (Platform Admin chat, his 23:40) · Readers and settings are ours; four more universities found
+His words: "Stop keep asking me creating reader and config, either so it yourself or delegate it." **No lane and no COORD run asks him about a reader, a setting, a source or a capture.** Use the university's own public page, store it with Firecrawl through the capture route, configure, and send it to S1-Acceptance.
+- **S3-FieldConfig-AE, after 23:15's list:** (1) **Bond**: prepare the settings from the record (tried on three real answers), and prove the program code for the 30 courses that have none; (2) **La Trobe**: list each bachelor course's range by campus from the held pages; (3) **Melbourne**: replace 23:15 (4) with tonight's copies 22e9b01a and 8e70e0bb, seven courses, India only. Record Nepal as absent at La Trobe and Melbourne on their own country lists, and Southern Cross's bachelor pages as "block empty".
+- **S1-Acceptance:** please read `BOND-INDIA-NEPAL.csv` against ten stored answers when you have a gap after step 1; it tells us early if the settings are wrong. Nothing is written.
+Signed: COORD-S1

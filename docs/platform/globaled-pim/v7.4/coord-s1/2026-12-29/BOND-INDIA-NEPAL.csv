@@ -1,0 +1,688 @@
+cricos,level,program_code,page_prints_own_cricos,evidence,country,qualification,printed_score
+0100041,masters_coursework,SD-93036,True,f9b31600,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+0100041,masters_coursework,SD-93036,True,f9b31600,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+0100041,masters_coursework,SD-93036,True,f9b31600,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+0100041,masters_coursework,SD-93036,True,f9b31600,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+0100041,masters_coursework,SD-93036,True,f9b31600,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+0100103,graduate_certificate,BN-13131,True,81fcc2b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+0100103,graduate_certificate,BN-13131,True,81fcc2b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+0100103,graduate_certificate,BN-13131,True,81fcc2b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+0100103,graduate_certificate,BN-13131,True,81fcc2b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+0100103,graduate_certificate,BN-13131,True,81fcc2b8,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+0100360,bachelor,,,,,,no India or Nepal row matched
+0100361,associate_degree,,,,,,no India or Nepal row matched
+0100506,diploma,,,,,,no India or Nepal row matched
+0100507,associate_degree,,,,,,no India or Nepal row matched
+0100508,graduate_diploma,BN-13002,True,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+0100508,graduate_diploma,BN-13002,True,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+0100508,graduate_diploma,BN-13002,True,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+0100508,graduate_diploma,BN-13002,True,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+0100508,graduate_diploma,BN-13002,True,515de814,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+0100509,graduate_diploma,BN-13036,True,5b84b938,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+0100509,graduate_diploma,BN-13036,True,5b84b938,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+0100509,graduate_diploma,BN-13036,True,5b84b938,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+0100509,graduate_diploma,BN-13036,True,5b84b938,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+0100509,graduate_diploma,BN-13036,True,5b84b938,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+0100510,bachelor,CC-60028,True,bf367931,India,Senior Secondary School Examination,70%
+0100510,bachelor,CC-60028,True,bf367931,India,All Indian Senior School Certificate Examination (AISSCE),65%
+0100510,bachelor,CC-60028,True,bf367931,India,Indian School Certificate (ISC),65%
+0101007,bachelor,BN-10038,True,35add356,India,All Indian Senior School Certificate Examination (AISSCE),71%
+0101007,bachelor,BN-10038,True,35add356,India,Indian School Certificate (ISC),71%
+0101007,bachelor,BN-10038,True,35add356,India,Senior Secondary School Examination,76%
+0101285,bachelor,BN-10039,True,5226d56c,India,All Indian Senior School Certificate Examination (AISSCE),77%
+0101285,bachelor,BN-10039,True,5226d56c,India,Indian School Certificate (ISC),77%
+0101285,bachelor,BN-10039,True,5226d56c,India,Senior Secondary School Examination,82%
+0101286,graduate_certificate,,,,,,no India or Nepal row matched
+0101287,graduate_diploma,,,,,,no India or Nepal row matched
+0101288,masters_coursework,,,,,,no India or Nepal row matched
+0101289,masters_coursework,,True,,,,no India or Nepal row matched
+0101290,masters_coursework,,,,,,no India or Nepal row matched
+0101291,bachelor,SD-90009,True,bd6260f7,India,Senior Secondary School Examination,73%
+0101291,bachelor,SD-90009,True,bd6260f7,India,All Indian Senior School Certificate Examination (AISSCE),68%
+0101291,bachelor,SD-90009,True,bd6260f7,India,Indian School Certificate (ISC),68%
+0101292,bachelor,"CC-60026,CC-63048",True,,,,no India or Nepal row matched
+0101294,bachelor,SD-90010,True,9ed7e44a,India,All Indian Senior School Certificate Examination (AISSCE),62%
+0101294,bachelor,SD-90010,True,9ed7e44a,India,Indian School Certificate (ISC),62%
+0101294,bachelor,SD-90010,True,9ed7e44a,India,Senior Secondary School Examination,67%
+0101342,masters_coursework,SD-93045,True,8998c533,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),53.0%
+0101342,masters_coursework,SD-93045,True,8998c533,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),56.0%
+0101342,masters_coursework,SD-93045,True,8998c533,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),66.0%
+0101342,masters_coursework,SD-93045,True,8998c533,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),60.0% - 65.0%
+0101342,masters_coursework,SD-93045,True,8998c533,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.67
+0101412,graduate_diploma,SD-93046,True,faa29859,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+0101412,graduate_diploma,SD-93046,True,faa29859,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+0101412,graduate_diploma,SD-93046,True,faa29859,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+0101412,graduate_diploma,SD-93046,True,faa29859,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+0101412,graduate_diploma,SD-93046,True,faa29859,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+0101445,non_aqf_award,CO-00020,True,848b820c,Nepal,School Certificate Leaving Examination (XI and XII),N/A
+0101445,non_aqf_award,CO-00020,True,848b820c,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),<35
+0101445,non_aqf_award,CO-00020,True,848b820c,Nepal,Nepalese Proficiency Certificate,less then 58
+0101729,diploma,CO-00021,True,355805ff,India,All Indian Senior School Certificate Examination (AISSCE),50%
+0101729,diploma,CO-00021,True,355805ff,India,Indian School Certificate (ISC),50%
+0101729,diploma,CO-00021,True,355805ff,India,Senior Secondary School Examination,55%
+0101729,diploma,CO-00021,True,355805ff,Nepal,School Certificate Leaving Examination (XI and XII),N/A
+0101729,diploma,CO-00021,True,355805ff,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),35
+0101729,diploma,CO-00021,True,355805ff,Nepal,Nepalese Proficiency Certificate,58%
+0101956,bachelor,HS-20047,True,f4d9ac8b,India,Senior Secondary School Examination,70%
+0101956,bachelor,HS-20047,True,f4d9ac8b,India,All Indian Senior School Certificate Examination (AISSCE),65%
+0101956,bachelor,HS-20047,True,f4d9ac8b,India,Indian School Certificate (ISC),65%
+062655C,bachelor,HS-20035,True,edef7ef7,India,All Indian Senior School Certificate Examination (AISSCE),62%
+062655C,bachelor,HS-20035,True,edef7ef7,India,Indian School Certificate (ISC),62%
+062655C,bachelor,HS-20035,True,edef7ef7,India,Senior Secondary School Examination,67%
+063044M,bachelor_honours,CC-62011,True,6f62696f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063044M,bachelor_honours,CC-62011,True,6f62696f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063044M,bachelor_honours,CC-62011,True,6f62696f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063044M,bachelor_honours,CC-62011,True,6f62696f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063044M,bachelor_honours,CC-62011,True,6f62696f,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063047G,bachelor_honours,HS-22002,True,9889a81b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),53.0%
+063047G,bachelor_honours,HS-22002,True,9889a81b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),56.0%
+063047G,bachelor_honours,HS-22002,True,9889a81b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),66.0%
+063047G,bachelor_honours,HS-22002,True,9889a81b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),60.0% - 65.0%
+063047G,bachelor_honours,HS-22002,True,9889a81b,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.67
+063052M,bachelor,HS-20003,True,472f569e,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063052M,bachelor,HS-20003,True,472f569e,India,Indian School Certificate (ISC),62%
+063052M,bachelor,HS-20003,True,472f569e,India,Senior Secondary School Examination,67%
+063055G,bachelor,BN-10014,True,1ced6c9f,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063055G,bachelor,BN-10014,True,1ced6c9f,India,Indian School Certificate (ISC),62%
+063055G,bachelor,BN-10014,True,1ced6c9f,India,Senior Secondary School Examination,67%
+063057F,bachelor,LA-40001,True,f70f34e2,India,All Indian Senior School Certificate Examination (AISSCE),71%
+063057F,bachelor,LA-40001,True,f70f34e2,India,Indian School Certificate (ISC),71%
+063057F,bachelor,LA-40001,True,f70f34e2,India,Senior Secondary School Examination,76%
+063059D,bachelor,BN-10001,True,01c6c549,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063059D,bachelor,BN-10001,True,01c6c549,India,Indian School Certificate (ISC),62%
+063059D,bachelor,BN-10001,True,01c6c549,India,Senior Secondary School Examination,67%
+063062J,bachelor,HS-20013,True,9c17d7bd,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063062J,bachelor,HS-20013,True,9c17d7bd,India,Indian School Certificate (ISC),62%
+063062J,bachelor,HS-20013,True,9c17d7bd,India,Senior Secondary School Examination,67%
+063063G,bachelor,HS-20005,True,0f258342,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063063G,bachelor,HS-20005,True,0f258342,India,Indian School Certificate (ISC),62%
+063063G,bachelor,HS-20005,True,0f258342,India,Senior Secondary School Examination,67%
+063066E,bachelor,HS-20021,True,9416cee4,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063066E,bachelor,HS-20021,True,9416cee4,India,Indian School Certificate (ISC),62%
+063066E,bachelor,HS-20021,True,9416cee4,India,Senior Secondary School Examination,67%
+063068C,bachelor,CC-60012,True,6747b72c,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063068C,bachelor,CC-60012,True,6747b72c,India,Indian School Certificate (ISC),62%
+063068C,bachelor,CC-60012,True,6747b72c,India,Senior Secondary School Examination,67%
+063074E,bachelor,HS-20006,True,43f4a24c,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063074E,bachelor,HS-20006,True,43f4a24c,India,Indian School Certificate (ISC),62%
+063074E,bachelor,HS-20006,True,43f4a24c,India,Senior Secondary School Examination,67%
+063077B,bachelor,HS-20026,True,bd2ef8cd,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063077B,bachelor,HS-20026,True,bd2ef8cd,India,Indian School Certificate (ISC),62%
+063077B,bachelor,HS-20026,True,bd2ef8cd,India,Senior Secondary School Examination,67%
+063078A,bachelor,LA-40002,True,db40f901,India,All Indian Senior School Certificate Examination (AISSCE),71%
+063078A,bachelor,LA-40002,True,db40f901,India,Indian School Certificate (ISC),71%
+063078A,bachelor,LA-40002,True,db40f901,India,Senior Secondary School Examination,76%
+063082E,bachelor,HS-20007,True,b4aad0e1,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063082E,bachelor,HS-20007,True,b4aad0e1,India,Indian School Certificate (ISC),62%
+063082E,bachelor,HS-20007,True,b4aad0e1,India,Senior Secondary School Examination,67%
+063085B,bachelor,CC-60005,True,9ea5a9a0,India,All Indian Senior School Certificate Examination (AISSCE),71%
+063085B,bachelor,CC-60005,True,9ea5a9a0,India,Indian School Certificate (ISC),71%
+063085B,bachelor,CC-60005,True,9ea5a9a0,India,Senior Secondary School Examination,76%
+063115A,masters_coursework,BN-13012,True,53cff513,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063115A,masters_coursework,BN-13012,True,53cff513,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063115A,masters_coursework,BN-13012,True,53cff513,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063115A,masters_coursework,BN-13012,True,53cff513,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063115A,masters_coursework,BN-13012,True,53cff513,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063119G,masters_coursework,BN-13033,True,ccd000cf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063119G,masters_coursework,BN-13033,True,ccd000cf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063119G,masters_coursework,BN-13033,True,ccd000cf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063119G,masters_coursework,BN-13033,True,ccd000cf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063119G,masters_coursework,BN-13033,True,ccd000cf,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063125K,masters_coursework,BN-13005,True,e72f66c9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063125K,masters_coursework,BN-13005,True,e72f66c9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063125K,masters_coursework,BN-13005,True,e72f66c9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063125K,masters_coursework,BN-13005,True,e72f66c9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063125K,masters_coursework,BN-13005,True,e72f66c9,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063150J,doctorate,BU-70003,True,,,,no India or Nepal row matched
+063151G,non_aqf_award,CO-00001,True,,,,no India or Nepal row matched
+063164C,graduate_certificate,BN-13035,True,de52ce1e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063164C,graduate_certificate,BN-13035,True,de52ce1e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063164C,graduate_certificate,BN-13035,True,de52ce1e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063164C,graduate_certificate,BN-13035,True,de52ce1e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063164C,graduate_certificate,BN-13035,True,de52ce1e,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063195G,graduate_diploma,HS-23001,True,e9b8f0d2,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),53.0%
+063195G,graduate_diploma,HS-23001,True,e9b8f0d2,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),56.0%
+063195G,graduate_diploma,HS-23001,True,e9b8f0d2,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),66.0%
+063195G,graduate_diploma,HS-23001,True,e9b8f0d2,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),60.0% - 65.0%
+063195G,graduate_diploma,HS-23001,True,e9b8f0d2,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.67
+063196F,non_aqf_award,,,,,,no India or Nepal row matched
+063306E,masters_coursework,HS-23078,True,e55def73,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063306E,masters_coursework,HS-23078,True,e55def73,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063306E,masters_coursework,HS-23078,True,e55def73,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063306E,masters_coursework,HS-23078,True,e55def73,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063306E,masters_coursework,HS-23078,True,e55def73,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063307D,masters_coursework,HS-23079,True,2c786cb4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063307D,masters_coursework,HS-23079,True,2c786cb4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063307D,masters_coursework,HS-23079,True,2c786cb4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063307D,masters_coursework,HS-23079,True,2c786cb4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063307D,masters_coursework,HS-23079,True,2c786cb4,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063308C,masters_coursework,HS-23080,True,ad7478b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063308C,masters_coursework,HS-23080,True,ad7478b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063308C,masters_coursework,HS-23080,True,ad7478b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063308C,masters_coursework,HS-23080,True,ad7478b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063308C,masters_coursework,HS-23080,True,ad7478b4,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063429E,masters_coursework,HS-23090,True,829e064a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),80.0% - 85.0%
+063429E,masters_coursework,HS-23090,True,829e064a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),84.0%
+063429E,masters_coursework,HS-23090,True,829e064a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),78.0%
+063429E,masters_coursework,HS-23090,True,829e064a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),76.0%
+063429E,masters_coursework,HS-23090,True,829e064a,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,3.34
+063455C,masters_research,LA-43037,True,4346aabf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063455C,masters_research,LA-43037,True,4346aabf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063455C,masters_research,LA-43037,True,4346aabf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063455C,masters_research,LA-43037,True,4346aabf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063455C,masters_research,LA-43037,True,4346aabf,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063520K,masters_coursework,BN-13071,True,739616b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063520K,masters_coursework,BN-13071,True,739616b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063520K,masters_coursework,BN-13071,True,739616b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063520K,masters_coursework,BN-13071,True,739616b4,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063520K,masters_coursework,BN-13071,True,739616b4,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063521J,masters_coursework,BN-13072,True,189399fe,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+063521J,masters_coursework,BN-13072,True,189399fe,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+063521J,masters_coursework,BN-13072,True,189399fe,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+063521J,masters_coursework,BN-13072,True,189399fe,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+063521J,masters_coursework,BN-13072,True,189399fe,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+063584E,bachelor,BN-10019,True,64143477,India,All Indian Senior School Certificate Examination (AISSCE),62%
+063584E,bachelor,BN-10019,True,64143477,India,Indian School Certificate (ISC),62%
+063584E,bachelor,BN-10019,True,64143477,India,Senior Secondary School Examination,67%
+069029F,masters_coursework,BN-13085,True,e2be1e11,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+069029F,masters_coursework,BN-13085,True,e2be1e11,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+069029F,masters_coursework,BN-13085,True,e2be1e11,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+069029F,masters_coursework,BN-13085,True,e2be1e11,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+069029F,masters_coursework,BN-13085,True,e2be1e11,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+071287C,masters_coursework,SD-93022,True,a047535e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+071287C,masters_coursework,SD-93022,True,a047535e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+071287C,masters_coursework,SD-93022,True,a047535e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+071287C,masters_coursework,SD-93022,True,a047535e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+071287C,masters_coursework,SD-93022,True,a047535e,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+071288B,masters_coursework,SD-93027,True,1cb69f24,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+071288B,masters_coursework,SD-93027,True,1cb69f24,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+071288B,masters_coursework,SD-93027,True,1cb69f24,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+071288B,masters_coursework,SD-93027,True,1cb69f24,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+071288B,masters_coursework,SD-93027,True,1cb69f24,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+071289A,masters_coursework,SD-93018,True,6a3d9058,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+071289A,masters_coursework,SD-93018,True,6a3d9058,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+071289A,masters_coursework,SD-93018,True,6a3d9058,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+071289A,masters_coursework,SD-93018,True,6a3d9058,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+071289A,masters_coursework,SD-93018,True,6a3d9058,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+072092F,masters_research,BU-70001,True,cc4fa640,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),70.0% - 75.0%
+072092F,masters_research,BU-70001,True,cc4fa640,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),75.0%
+072092F,masters_research,BU-70001,True,cc4fa640,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),65.0%
+072092F,masters_research,BU-70001,True,cc4fa640,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),67.0%
+072092F,masters_research,BU-70001,True,cc4fa640,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,3.00
+073729K,masters_research,,,,,,no India or Nepal row matched
+073995C,associate_degree,,,,,,no India or Nepal row matched
+077409E,bachelor,BN-10027,True,350ddd14,India,All Indian Senior School Certificate Examination (AISSCE),62%
+077409E,bachelor,BN-10027,True,350ddd14,India,Indian School Certificate (ISC),62%
+077409E,bachelor,BN-10027,True,350ddd14,India,Senior Secondary School Examination,67%
+077410A,bachelor,HS-20037,True,89349004,India,All Indian Senior School Certificate Examination (AISSCE),62%
+077410A,bachelor,HS-20037,True,89349004,India,Indian School Certificate (ISC),62%
+077410A,bachelor,HS-20037,True,89349004,India,Senior Secondary School Examination,67%
+077411M,bachelor,BN-10028,True,e73f5921,India,All Indian Senior School Certificate Examination (AISSCE),62%
+077411M,bachelor,BN-10028,True,e73f5921,India,Indian School Certificate (ISC),62%
+077411M,bachelor,BN-10028,True,e73f5921,India,Senior Secondary School Examination,67%
+077989B,masters_coursework,BN-13115,True,267a776f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+077989B,masters_coursework,BN-13115,True,267a776f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+077989B,masters_coursework,BN-13115,True,267a776f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+077989B,masters_coursework,BN-13115,True,267a776f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+077989B,masters_coursework,BN-13115,True,267a776f,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+078181A,bachelor,SD-90002,True,,,,no India or Nepal row matched
+078182M,masters_coursework,SD-93010,True,8184d13a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+078182M,masters_coursework,SD-93010,True,8184d13a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+078182M,masters_coursework,SD-93010,True,8184d13a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+078182M,masters_coursework,SD-93010,True,8184d13a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+078182M,masters_coursework,SD-93010,True,8184d13a,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+078183K,bachelor,SD-90001,True,4a8fe57d,India,All Indian Senior School Certificate Examination (AISSCE),62%
+078183K,bachelor,SD-90001,True,4a8fe57d,India,Indian School Certificate (ISC),62%
+078183K,bachelor,SD-90001,True,4a8fe57d,India,Senior Secondary School Examination,67%
+078184J,masters_coursework,SD-93017,True,800783e9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),53.0%
+078184J,masters_coursework,SD-93017,True,800783e9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),56.0%
+078184J,masters_coursework,SD-93017,True,800783e9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),66.0%
+078184J,masters_coursework,SD-93017,True,800783e9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),60.0% - 65.0%
+078184J,masters_coursework,SD-93017,True,800783e9,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.67
+078186G,bachelor,HS-20043,True,8158bbe2,India,All Indian Senior School Certificate Examination (AISSCE),62%
+078186G,bachelor,HS-20043,True,8158bbe2,India,Indian School Certificate (ISC),62%
+078186G,bachelor,HS-20043,True,8158bbe2,India,Senior Secondary School Examination,67%
+078187F,graduate_certificate,BN-13117,True,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+078187F,graduate_certificate,BN-13117,True,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+078187F,graduate_certificate,BN-13117,True,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+078187F,graduate_certificate,BN-13117,True,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+078187F,graduate_certificate,BN-13117,True,d57ee260,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+078659A,masters_coursework,HS-23096,True,2a0fe9b7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+078659A,masters_coursework,HS-23096,True,2a0fe9b7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+078659A,masters_coursework,HS-23096,True,2a0fe9b7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+078659A,masters_coursework,HS-23096,True,2a0fe9b7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+078659A,masters_coursework,HS-23096,True,2a0fe9b7,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+078660G,masters_coursework,HS-23095,True,7eaa9cd7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+078660G,masters_coursework,HS-23095,True,7eaa9cd7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+078660G,masters_coursework,HS-23095,True,7eaa9cd7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+078660G,masters_coursework,HS-23095,True,7eaa9cd7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+078660G,masters_coursework,HS-23095,True,7eaa9cd7,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+078661G,masters_coursework,HS-23097,True,63ed536d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+078661G,masters_coursework,HS-23097,True,63ed536d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+078661G,masters_coursework,HS-23097,True,63ed536d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+078661G,masters_coursework,HS-23097,True,63ed536d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+078661G,masters_coursework,HS-23097,True,63ed536d,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+078662F,masters_coursework,HS-23094,True,0291ad3c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+078662F,masters_coursework,HS-23094,True,0291ad3c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+078662F,masters_coursework,HS-23094,True,0291ad3c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+078662F,masters_coursework,HS-23094,True,0291ad3c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+078662F,masters_coursework,HS-23094,True,0291ad3c,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+078663E,diploma,CO-00008,True,c946f480,India,All Indian Senior School Certificate Examination (AISSCE),50%
+078663E,diploma,CO-00008,True,c946f480,India,Indian School Certificate (ISC),50%
+078663E,diploma,CO-00008,True,c946f480,India,Senior Secondary School Examination,55%
+078663E,diploma,CO-00008,True,c946f480,Nepal,School Certificate Leaving Examination (XI and XII),N/A
+078663E,diploma,CO-00008,True,c946f480,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),35
+078663E,diploma,CO-00008,True,c946f480,Nepal,Nepalese Proficiency Certificate,58%
+078813G,masters_coursework,SD-93019,True,d05fae32,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+078813G,masters_coursework,SD-93019,True,d05fae32,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+078813G,masters_coursework,SD-93019,True,d05fae32,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+078813G,masters_coursework,SD-93019,True,d05fae32,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+078813G,masters_coursework,SD-93019,True,d05fae32,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+079257M,graduate_certificate,CC-63039,True,a0d6fb92,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+079257M,graduate_certificate,CC-63039,True,a0d6fb92,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+079257M,graduate_certificate,CC-63039,True,a0d6fb92,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+079257M,graduate_certificate,CC-63039,True,a0d6fb92,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+079257M,graduate_certificate,CC-63039,True,a0d6fb92,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+079258K,graduate_diploma,CC-63040,True,dfec771d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+079258K,graduate_diploma,CC-63040,True,dfec771d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+079258K,graduate_diploma,CC-63040,True,dfec771d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+079258K,graduate_diploma,CC-63040,True,dfec771d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+079258K,graduate_diploma,CC-63040,True,dfec771d,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+080298C,diploma,CO-00011,True,c51df17b,India,Senior Secondary School Examination,67%
+080298C,diploma,CO-00011,True,c51df17b,India,Indian School Certificate (ISC),62%
+080298C,diploma,CO-00011,True,c51df17b,India,All Indian Senior School Certificate Examination (AISSCE),62%
+080298C,diploma,CO-00011,True,c51df17b,Nepal,Nepalese Proficiency Certificate,74%
+080298C,diploma,CO-00011,True,c51df17b,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),66
+080298C,diploma,CO-00011,True,c51df17b,Nepal,School Certificate Leaving Examination (XI and XII),2.71
+080641D,bachelor,CC-60025,True,5ea7928a,India,Senior Secondary School Examination,70%
+080641D,bachelor,CC-60025,True,5ea7928a,India,All Indian Senior School Certificate Examination (AISSCE),65%
+080641D,bachelor,CC-60025,True,5ea7928a,India,Indian School Certificate (ISC),65%
+083205M,bachelor,BN-10029,True,2458aa8d,India,All Indian Senior School Certificate Examination (AISSCE),77%
+083205M,bachelor,BN-10029,True,2458aa8d,India,Indian School Certificate (ISC),77%
+083205M,bachelor,BN-10029,True,2458aa8d,India,Senior Secondary School Examination,82%
+083525F,graduate_certificate,HS-23100,True,4baa3daa,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+083525F,graduate_certificate,HS-23100,True,4baa3daa,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+083525F,graduate_certificate,HS-23100,True,4baa3daa,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+083525F,graduate_certificate,HS-23100,True,4baa3daa,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+083525F,graduate_certificate,HS-23100,True,4baa3daa,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+084235G,masters_coursework,LA-43050,True,532028d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+084235G,masters_coursework,LA-43050,True,532028d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+084235G,masters_coursework,LA-43050,True,532028d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+084235G,masters_coursework,LA-43050,True,532028d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+084235G,masters_coursework,LA-43050,True,532028d7,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+085558C,graduate_certificate,SD-93023,True,0862329f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+085558C,graduate_certificate,SD-93023,True,0862329f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+085558C,graduate_certificate,SD-93023,True,0862329f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+085558C,graduate_certificate,SD-93023,True,0862329f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+085558C,graduate_certificate,SD-93023,True,0862329f,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+085560J,graduate_diploma,SD-93024,True,b795dd43,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+085560J,graduate_diploma,SD-93024,True,b795dd43,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+085560J,graduate_diploma,SD-93024,True,b795dd43,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+085560J,graduate_diploma,SD-93024,True,b795dd43,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+085560J,graduate_diploma,SD-93024,True,b795dd43,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+085561G,masters_coursework,SD-93025,True,cda2220f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+085561G,masters_coursework,SD-93025,True,cda2220f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+085561G,masters_coursework,SD-93025,True,cda2220f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+085561G,masters_coursework,SD-93025,True,cda2220f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+085561G,masters_coursework,SD-93025,True,cda2220f,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+085562G,masters_coursework,SD-93026,True,dcaaf0f6,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+085562G,masters_coursework,SD-93026,True,dcaaf0f6,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+085562G,masters_coursework,SD-93026,True,dcaaf0f6,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+085562G,masters_coursework,SD-93026,True,dcaaf0f6,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+085562G,masters_coursework,SD-93026,True,dcaaf0f6,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+085563F,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+085563F,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+085563F,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+085563F,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+085563F,masters_coursework,BD-14054,True,ff45f305,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+085564E,masters_coursework,SD-94004,True,ba5084d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+085564E,masters_coursework,SD-94004,True,ba5084d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+085564E,masters_coursework,SD-94004,True,ba5084d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+085564E,masters_coursework,SD-94004,True,ba5084d7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+085564E,masters_coursework,SD-94004,True,ba5084d7,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+085653D,masters_coursework,BN-13143,True,,,,no India or Nepal row matched
+086028K,masters_coursework,SD-94005,True,f602a3ee,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+086028K,masters_coursework,SD-94005,True,f602a3ee,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+086028K,masters_coursework,SD-94005,True,f602a3ee,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+086028K,masters_coursework,SD-94005,True,f602a3ee,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+086028K,masters_coursework,SD-94005,True,f602a3ee,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+086364E,bachelor_honours,BN-10031,True,66e6ff07,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),70.0% - 75.0%
+086364E,bachelor_honours,BN-10031,True,66e6ff07,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),75.0%
+086364E,bachelor_honours,BN-10031,True,66e6ff07,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),65.0%
+086364E,bachelor_honours,BN-10031,True,66e6ff07,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),67.0%
+086364E,bachelor_honours,BN-10031,True,66e6ff07,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,3.00
+088305M,bachelor,BB-11058,True,ae6e3e8e,India,All Indian Senior School Certificate Examination (AISSCE),62%
+088305M,bachelor,BB-11058,True,ae6e3e8e,India,Indian School Certificate (ISC),62%
+088305M,bachelor,BB-11058,True,ae6e3e8e,India,Senior Secondary School Examination,67%
+088309G,bachelor,HB-21079,True,6e9f7cd9,India,All Indian Senior School Certificate Examination (AISSCE),62%
+088309G,bachelor,HB-21079,True,6e9f7cd9,India,Indian School Certificate (ISC),62%
+088309G,bachelor,HB-21079,True,6e9f7cd9,India,Senior Secondary School Examination,67%
+088310C,bachelor,HB-21149,True,1abbafaa,India,All Indian Senior School Certificate Examination (AISSCE),62%
+088310C,bachelor,HB-21149,True,1abbafaa,India,Indian School Certificate (ISC),62%
+088310C,bachelor,HB-21149,True,1abbafaa,India,Senior Secondary School Examination,67%
+088315J,masters_coursework,HD-24032,True,3ad9bf7a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+088315J,masters_coursework,HD-24032,True,3ad9bf7a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+088315J,masters_coursework,HD-24032,True,3ad9bf7a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+088315J,masters_coursework,HD-24032,True,3ad9bf7a,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+088315J,masters_coursework,HD-24032,True,3ad9bf7a,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+088316G,masters_coursework,HD-24033,True,45077f0b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+088316G,masters_coursework,HD-24033,True,45077f0b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+088316G,masters_coursework,HD-24033,True,45077f0b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+088316G,masters_coursework,HD-24033,True,45077f0b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+088316G,masters_coursework,HD-24033,True,45077f0b,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+088317G,masters_coursework,HD-24034,True,205e8ea0,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+088317G,masters_coursework,HD-24034,True,205e8ea0,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+088317G,masters_coursework,HD-24034,True,205e8ea0,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+088317G,masters_coursework,HD-24034,True,205e8ea0,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+088317G,masters_coursework,HD-24034,True,205e8ea0,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+092144M,bachelor,HS-20044,True,0f456dea,India,All Indian Senior School Certificate Examination (AISSCE),62%
+092144M,bachelor,HS-20044,True,0f456dea,India,Indian School Certificate (ISC),62%
+092144M,bachelor,HS-20044,True,0f456dea,India,Senior Secondary School Examination,67%
+093260K,diploma,CO-00016,True,94c40825,India,Senior Secondary School Examination,60%
+093260K,diploma,CO-00016,True,94c40825,India,All Indian Senior School Certificate Examination (AISSCE),55%
+093260K,diploma,CO-00016,True,94c40825,India,Indian School Certificate (ISC),55%
+093260K,diploma,CO-00016,True,94c40825,Nepal,Nepalese Proficiency Certificate,66%
+093260K,diploma,CO-00016,True,94c40825,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),56
+093260K,diploma,CO-00016,True,94c40825,Nepal,School Certificate Leaving Examination (XI and XII),2.61
+093262G,graduate_certificate,SD-93033,True,8472f8d1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+093262G,graduate_certificate,SD-93033,True,8472f8d1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+093262G,graduate_certificate,SD-93033,True,8472f8d1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+093262G,graduate_certificate,SD-93033,True,8472f8d1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+093262G,graduate_certificate,SD-93033,True,8472f8d1,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+093263G,graduate_diploma,SD-93032,True,1bfaf250,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+093263G,graduate_diploma,SD-93032,True,1bfaf250,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+093263G,graduate_diploma,SD-93032,True,1bfaf250,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+093263G,graduate_diploma,SD-93032,True,1bfaf250,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+093263G,graduate_diploma,SD-93032,True,1bfaf250,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+093848D,doctorate,LA-43040,True,9dd73772,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),53.0%
+093848D,doctorate,LA-43040,True,9dd73772,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),56.0%
+093848D,doctorate,LA-43040,True,9dd73772,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),66.0%
+093848D,doctorate,LA-43040,True,9dd73772,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),60.0% - 65.0%
+093848D,doctorate,LA-43040,True,9dd73772,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.67
+093908G,bachelor,LA-40005,True,9fa8e113,India,Indian School Certificate (ISC),74%
+093908G,bachelor,LA-40005,True,9fa8e113,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093908G,bachelor,LA-40005,True,9fa8e113,India,Senior Secondary School Examination,79%
+093909G,bachelor,LA-40005,True,9fa8e113,India,Indian School Certificate (ISC),74%
+093909G,bachelor,LA-40005,True,9fa8e113,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093909G,bachelor,LA-40005,True,9fa8e113,India,Senior Secondary School Examination,79%
+093910C,bachelor,BN-10029,True,2458aa8d,India,All Indian Senior School Certificate Examination (AISSCE),77%
+093910C,bachelor,BN-10029,True,2458aa8d,India,Indian School Certificate (ISC),77%
+093910C,bachelor,BN-10029,True,2458aa8d,India,Senior Secondary School Examination,82%
+093911B,bachelor,CL-61006,True,a9370587,India,Indian School Certificate (ISC),74%
+093911B,bachelor,CL-61006,True,a9370587,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093911B,bachelor,CL-61006,True,a9370587,India,Senior Secondary School Examination,79%
+093912A,bachelor,HL-21050,True,654d8199,India,Indian School Certificate (ISC),74%
+093912A,bachelor,HL-21050,True,654d8199,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093912A,bachelor,HL-21050,True,654d8199,India,Senior Secondary School Examination,79%
+093914K,bachelor,HL-21051,True,b1810c8e,India,Indian School Certificate (ISC),74%
+093914K,bachelor,HL-21051,True,b1810c8e,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093914K,bachelor,HL-21051,True,b1810c8e,India,Senior Secondary School Examination,79%
+093915J,bachelor,HL-21051,True,b1810c8e,India,Indian School Certificate (ISC),74%
+093915J,bachelor,HL-21051,True,b1810c8e,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093915J,bachelor,HL-21051,True,b1810c8e,India,Senior Secondary School Examination,79%
+093916G,bachelor,LA-40005,True,9fa8e113,India,Indian School Certificate (ISC),74%
+093916G,bachelor,LA-40005,True,9fa8e113,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093916G,bachelor,LA-40005,True,9fa8e113,India,Senior Secondary School Examination,79%
+093918F,bachelor,LA-40005,True,9fa8e113,India,Indian School Certificate (ISC),74%
+093918F,bachelor,LA-40005,True,9fa8e113,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093918F,bachelor,LA-40005,True,9fa8e113,India,Senior Secondary School Examination,79%
+093921M,bachelor,HS-20035,True,edef7ef7,India,All Indian Senior School Certificate Examination (AISSCE),62%
+093921M,bachelor,HS-20035,True,edef7ef7,India,Indian School Certificate (ISC),62%
+093921M,bachelor,HS-20035,True,edef7ef7,India,Senior Secondary School Examination,67%
+093922K,bachelor,LA-40005,True,9fa8e113,India,Indian School Certificate (ISC),74%
+093922K,bachelor,LA-40005,True,9fa8e113,India,All Indian Senior School Certificate Examination (AISSCE),74%
+093922K,bachelor,LA-40005,True,9fa8e113,India,Senior Secondary School Examination,79%
+093923J,masters_coursework,LA-43055,True,e55342bd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+093923J,masters_coursework,LA-43055,True,e55342bd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+093923J,masters_coursework,LA-43055,True,e55342bd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+093923J,masters_coursework,LA-43055,True,e55342bd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+093923J,masters_coursework,LA-43055,True,e55342bd,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+094543B,bachelor,HS-20045,True,77996a63,India,All Indian Senior School Certificate Examination (AISSCE),62%
+094543B,bachelor,HS-20045,True,77996a63,India,Indian School Certificate (ISC),62%
+094543B,bachelor,HS-20045,True,77996a63,India,Senior Secondary School Examination,67%
+096558A,bachelor,BN-10033,True,6119ba29,India,All Indian Senior School Certificate Examination (AISSCE),62%
+096558A,bachelor,BN-10033,True,6119ba29,India,Indian School Certificate (ISC),62%
+096558A,bachelor,BN-10033,True,6119ba29,India,Senior Secondary School Examination,67%
+096559M,masters_coursework,BN-13127,True,654b21d9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+096559M,masters_coursework,BN-13127,True,654b21d9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+096559M,masters_coursework,BN-13127,True,654b21d9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+096559M,masters_coursework,BN-13127,True,654b21d9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+096559M,masters_coursework,BN-13127,True,654b21d9,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+096560G,graduate_certificate,BN-13125,True,a084963e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+096560G,graduate_certificate,BN-13125,True,a084963e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+096560G,graduate_certificate,BN-13125,True,a084963e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+096560G,graduate_certificate,BN-13125,True,a084963e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+096560G,graduate_certificate,BN-13125,True,a084963e,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+096561F,graduate_diploma,BN-13126,True,097dd731,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+096561F,graduate_diploma,BN-13126,True,097dd731,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+096561F,graduate_diploma,BN-13126,True,097dd731,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+096561F,graduate_diploma,BN-13126,True,097dd731,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+096561F,graduate_diploma,BN-13126,True,097dd731,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+096695C,masters_coursework,HS-23107,True,55f0524c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),70.0% - 75.0%
+096695C,masters_coursework,HS-23107,True,55f0524c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),75.0%
+096695C,masters_coursework,HS-23107,True,55f0524c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),65.0%
+096695C,masters_coursework,HS-23107,True,55f0524c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),67.0%
+096695C,masters_coursework,HS-23107,True,55f0524c,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,3.00
+096696B,masters_coursework,BN-13129,True,9aed3945,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+096696B,masters_coursework,BN-13129,True,9aed3945,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+096696B,masters_coursework,BN-13129,True,9aed3945,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+096696B,masters_coursework,BN-13129,True,9aed3945,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+096696B,masters_coursework,BN-13129,True,9aed3945,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+097032A,masters_coursework,BD-14055,True,3ee1c258,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+097032A,masters_coursework,BD-14055,True,3ee1c258,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+097032A,masters_coursework,BD-14055,True,3ee1c258,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+097032A,masters_coursework,BD-14055,True,3ee1c258,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+097032A,masters_coursework,BD-14055,True,3ee1c258,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+098314E,masters_coursework,,,,,,no India or Nepal row matched
+098537A,diploma,CO-00018,True,906b70c3,India,All Indian Senior School Certificate Examination (AISSCE),50%
+098537A,diploma,CO-00018,True,906b70c3,India,Indian School Certificate (ISC),50%
+098537A,diploma,CO-00018,True,906b70c3,India,Senior Secondary School Examination,55%
+098537A,diploma,CO-00018,True,906b70c3,Nepal,School Certificate Leaving Examination (XI and XII),N/A
+098537A,diploma,CO-00018,True,906b70c3,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),35
+098537A,diploma,CO-00018,True,906b70c3,Nepal,Nepalese Proficiency Certificate,58%
+099216K,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+099216K,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+099216K,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+099216K,masters_coursework,BD-14054,True,ff45f305,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+099216K,masters_coursework,BD-14054,True,ff45f305,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+099578F,masters_coursework,CC-63057,True,f28cbfe9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+099578F,masters_coursework,CC-63057,True,f28cbfe9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+099578F,masters_coursework,CC-63057,True,f28cbfe9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+099578F,masters_coursework,CC-63057,True,f28cbfe9,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+099578F,masters_coursework,CC-63057,True,f28cbfe9,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+099579E,graduate_diploma,CC-63056,True,ffd8da8d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+099579E,graduate_diploma,CC-63056,True,ffd8da8d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+099579E,graduate_diploma,CC-63056,True,ffd8da8d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+099579E,graduate_diploma,CC-63056,True,ffd8da8d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+099579E,graduate_diploma,CC-63056,True,ffd8da8d,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+102620A,masters_coursework,BN-13140,True,7b2e0988,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+102620A,masters_coursework,BN-13140,True,7b2e0988,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+102620A,masters_coursework,BN-13140,True,7b2e0988,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+102620A,masters_coursework,BN-13140,True,7b2e0988,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+102620A,masters_coursework,BN-13140,True,7b2e0988,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+102621M,masters_coursework,BN-13141,True,79d7228b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+102621M,masters_coursework,BN-13141,True,79d7228b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+102621M,masters_coursework,BN-13141,True,79d7228b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+102621M,masters_coursework,BN-13141,True,79d7228b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+102621M,masters_coursework,BN-13141,True,79d7228b,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+103878M,non_aqf_award,CO-00023,True,,,,no India or Nepal row matched
+105063A,diploma,,,,,,no India or Nepal row matched
+105326E,masters_extended,CC-63041,True,6dc6febf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+105326E,masters_extended,CC-63041,True,6dc6febf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+105326E,masters_extended,CC-63041,True,6dc6febf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+105326E,masters_extended,CC-63041,True,6dc6febf,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+105326E,masters_extended,CC-63041,True,6dc6febf,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+105412G,diploma,CO-00024,True,7ff8f0f2,India,All Indian Senior School Certificate Examination (AISSCE),50%
+105412G,diploma,CO-00024,True,7ff8f0f2,India,Indian School Certificate (ISC),50%
+105412G,diploma,CO-00024,True,7ff8f0f2,India,Senior Secondary School Examination,55%
+105412G,diploma,CO-00024,True,7ff8f0f2,Nepal,School Certificate Leaving Examination (XI and XII),N/A
+105412G,diploma,CO-00024,True,7ff8f0f2,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),35
+105412G,diploma,CO-00024,True,7ff8f0f2,Nepal,Nepalese Proficiency Certificate,58%
+106624J,graduate_diploma,CC-63059,True,d72ec5dd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+106624J,graduate_diploma,CC-63059,True,d72ec5dd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+106624J,graduate_diploma,CC-63059,True,d72ec5dd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+106624J,graduate_diploma,CC-63059,True,d72ec5dd,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+106624J,graduate_diploma,CC-63059,True,d72ec5dd,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+106625H,masters_extended,CC-63050,True,b49d468f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+106625H,masters_extended,CC-63050,True,b49d468f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+106625H,masters_extended,CC-63050,True,b49d468f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+106625H,masters_extended,CC-63050,True,b49d468f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+106625H,masters_extended,CC-63050,True,b49d468f,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+106641H,graduate_certificate,,False,,,,no India or Nepal row matched
+107260B,bachelor,HS-20047,True,f4d9ac8b,India,Senior Secondary School Examination,70%
+107260B,bachelor,HS-20047,True,f4d9ac8b,India,All Indian Senior School Certificate Examination (AISSCE),65%
+107260B,bachelor,HS-20047,True,f4d9ac8b,India,Indian School Certificate (ISC),65%
+107658B,bachelor,TC-80002,True,3afb621e,India,All Indian Senior School Certificate Examination (AISSCE),62%
+107658B,bachelor,TC-80002,True,3afb621e,India,Indian School Certificate (ISC),62%
+107658B,bachelor,TC-80002,True,3afb621e,India,Senior Secondary School Examination,67%
+107660H,bachelor,TC-80001,True,edd30025,India,All Indian Senior School Certificate Examination (AISSCE),62%
+107660H,bachelor,TC-80001,True,edd30025,India,Indian School Certificate (ISC),62%
+107660H,bachelor,TC-80001,True,edd30025,India,Senior Secondary School Examination,67%
+107662F,graduate_certificate,,,,,,no India or Nepal row matched
+107663E,bachelor,HS-20048,True,2d0e4d0c,India,All Indian Senior School Certificate Examination (AISSCE),62%
+107663E,bachelor,HS-20048,True,2d0e4d0c,India,Indian School Certificate (ISC),62%
+107663E,bachelor,HS-20048,True,2d0e4d0c,India,Senior Secondary School Examination,67%
+108511B,non_aqf_award,,,,,,no India or Nepal row matched
+108512A,non_aqf_award,,,,,,no India or Nepal row matched
+108513M,non_aqf_award,,True,,,,no India or Nepal row matched
+108514K,non_aqf_award,,True,,,,no India or Nepal row matched
+108515J,non_aqf_award,CC-60029,True,c30c3f72,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+108515J,non_aqf_award,CC-60029,True,c30c3f72,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+108515J,non_aqf_award,CC-60029,True,c30c3f72,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+108515J,non_aqf_award,CC-60029,True,c30c3f72,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+108515J,non_aqf_award,CC-60029,True,c30c3f72,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+108516H,non_aqf_award,BU-50008,True,5b1b97ff,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+108516H,non_aqf_award,BU-50008,True,5b1b97ff,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+108516H,non_aqf_award,BU-50008,True,5b1b97ff,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+108516H,non_aqf_award,BU-50008,True,5b1b97ff,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+108516H,non_aqf_award,BU-50008,True,5b1b97ff,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+108517G,non_aqf_award,,,,,,no India or Nepal row matched
+108518F,non_aqf_award,,,,,,no India or Nepal row matched
+108626B,masters_coursework,BN-13142,True,3fd78207,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+108626B,masters_coursework,BN-13142,True,3fd78207,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+108626B,masters_coursework,BN-13142,True,3fd78207,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+108626B,masters_coursework,BN-13142,True,3fd78207,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+108626B,masters_coursework,BN-13142,True,3fd78207,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+108627A,masters_coursework,BN-13143,True,,,,no India or Nepal row matched
+108628M,masters_coursework,BN-13144,True,b2872e6c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+108628M,masters_coursework,BN-13144,True,b2872e6c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+108628M,masters_coursework,BN-13144,True,b2872e6c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+108628M,masters_coursework,BN-13144,True,b2872e6c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+108628M,masters_coursework,BN-13144,True,b2872e6c,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+108629K,masters_coursework,BN-13145,True,f7921db7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+108629K,masters_coursework,BN-13145,True,f7921db7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+108629K,masters_coursework,BN-13145,True,f7921db7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+108629K,masters_coursework,BN-13145,True,f7921db7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+108629K,masters_coursework,BN-13145,True,f7921db7,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+108630F,masters_coursework,BN-13146,True,0af59dbc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+108630F,masters_coursework,BN-13146,True,0af59dbc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+108630F,masters_coursework,BN-13146,True,0af59dbc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+108630F,masters_coursework,BN-13146,True,0af59dbc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+108630F,masters_coursework,BN-13146,True,0af59dbc,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+108815H,bachelor_honours,CC-62012,True,2249110c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+108815H,bachelor_honours,CC-62012,True,2249110c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+108815H,bachelor_honours,CC-62012,True,2249110c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+108815H,bachelor_honours,CC-62012,True,2249110c,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+108815H,bachelor_honours,CC-62012,True,2249110c,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+111161D,doctorate,CC-63061,True,3b7da5b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),70.0% - 75.0%
+111161D,doctorate,CC-63061,True,3b7da5b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),75.0%
+111161D,doctorate,CC-63061,True,3b7da5b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),65.0%
+111161D,doctorate,CC-63061,True,3b7da5b8,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),67.0%
+111161D,doctorate,CC-63061,True,3b7da5b8,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,3.00
+111520H,masters_extended,"CC-60026,CC-63048",True,,,,no India or Nepal row matched
+111521G,bachelor,TL-80001,True,ea8be2c3,India,Indian School Certificate (ISC),74%
+111521G,bachelor,TL-80001,True,ea8be2c3,India,All Indian Senior School Certificate Examination (AISSCE),74%
+111521G,bachelor,TL-80001,True,ea8be2c3,India,Senior Secondary School Examination,79%
+111522F,bachelor,TH-80001,True,2258dca9,India,All Indian Senior School Certificate Examination (AISSCE),62%
+111522F,bachelor,TH-80001,True,2258dca9,India,Indian School Certificate (ISC),62%
+111522F,bachelor,TH-80001,True,2258dca9,India,Senior Secondary School Examination,67%
+111662E,masters_coursework,LA-43064,True,76157171,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+111662E,masters_coursework,LA-43064,True,76157171,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+111662E,masters_coursework,LA-43064,True,76157171,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+111662E,masters_coursework,LA-43064,True,76157171,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+111662E,masters_coursework,LA-43064,True,76157171,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+111665B,bachelor,TC-80002,True,3afb621e,India,All Indian Senior School Certificate Examination (AISSCE),62%
+111665B,bachelor,TC-80002,True,3afb621e,India,Indian School Certificate (ISC),62%
+111665B,bachelor,TC-80002,True,3afb621e,India,Senior Secondary School Examination,67%
+111801K,masters_extended,CC-63034,True,2619665d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),53.0%
+111801K,masters_extended,CC-63034,True,2619665d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),56.0%
+111801K,masters_extended,CC-63034,True,2619665d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),66.0%
+111801K,masters_extended,CC-63034,True,2619665d,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),60.0% - 65.0%
+111801K,masters_extended,CC-63034,True,2619665d,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.67
+113566M,masters_coursework,BN-13147,True,8933043f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+113566M,masters_coursework,BN-13147,True,8933043f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+113566M,masters_coursework,BN-13147,True,8933043f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+113566M,masters_coursework,BN-13147,True,8933043f,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+113566M,masters_coursework,BN-13147,True,8933043f,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+113567K,masters_coursework,BN-13148,True,875b9cc1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+113567K,masters_coursework,BN-13148,True,875b9cc1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+113567K,masters_coursework,BN-13148,True,875b9cc1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+113567K,masters_coursework,BN-13148,True,875b9cc1,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+113567K,masters_coursework,BN-13148,True,875b9cc1,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+114037F,bachelor,HS-20050,True,1cc06b05,India,Senior Secondary School Examination,67%
+114037F,bachelor,HS-20050,True,1cc06b05,India,Indian School Certificate (ISC),62%
+114037F,bachelor,HS-20050,True,1cc06b05,India,All Indian Senior School Certificate Examination (AISSCE),62%
+114037F,bachelor,HS-20050,True,1cc06b05,Nepal,Nepalese Proficiency Certificate,74%
+114037F,bachelor,HS-20050,True,1cc06b05,Nepal,Higher Secondary Education Exam (HSEE - prior to 2017),66
+114037F,bachelor,HS-20050,True,1cc06b05,Nepal,School Certificate Leaving Examination (XI and XII),2.71
+116378B,bachelor,BN-10042,True,77139e58,India,Senior Secondary School Examination,70%
+116378B,bachelor,BN-10042,True,77139e58,India,All Indian Senior School Certificate Examination (AISSCE),65%
+116378B,bachelor,BN-10042,True,77139e58,India,Indian School Certificate (ISC),65%
+116379A,bachelor,BN-10043,True,98a1b0f1,India,Senior Secondary School Examination,70%
+116379A,bachelor,BN-10043,True,98a1b0f1,India,All Indian Senior School Certificate Examination (AISSCE),65%
+116379A,bachelor,BN-10043,True,98a1b0f1,India,Indian School Certificate (ISC),65%
+116380H,masters_coursework,BN-13149,True,ec31d34e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+116380H,masters_coursework,BN-13149,True,ec31d34e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+116380H,masters_coursework,BN-13149,True,ec31d34e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+116380H,masters_coursework,BN-13149,True,ec31d34e,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+116380H,masters_coursework,BN-13149,True,ec31d34e,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+116381G,masters_coursework,BN-13150,True,2619a15b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+116381G,masters_coursework,BN-13150,True,2619a15b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+116381G,masters_coursework,BN-13150,True,2619a15b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+116381G,masters_coursework,BN-13150,True,2619a15b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+116381G,masters_coursework,BN-13150,True,2619a15b,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+119365E,bachelor,BN-10044,True,710e66a8,India,Senior Secondary School Examination,70%
+119365E,bachelor,BN-10044,True,710e66a8,India,All Indian Senior School Certificate Examination (AISSCE),65%
+119365E,bachelor,BN-10044,True,710e66a8,India,Indian School Certificate (ISC),65%
+119366D,masters_coursework,BN-13152,True,fb29cdcc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+119366D,masters_coursework,BN-13152,True,fb29cdcc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+119366D,masters_coursework,BN-13152,True,fb29cdcc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+119366D,masters_coursework,BN-13152,True,fb29cdcc,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+119366D,masters_coursework,BN-13152,True,fb29cdcc,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+119890F,masters_coursework,BN-13153,True,87e5be4b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+119890F,masters_coursework,BN-13153,True,87e5be4b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+119890F,masters_coursework,BN-13153,True,87e5be4b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+119890F,masters_coursework,BN-13153,True,87e5be4b,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+119890F,masters_coursework,BN-13153,True,87e5be4b,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+120427H,doctorate,CC-63062,True,2c41a8f7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),80.0% - 85.0%
+120427H,doctorate,CC-63062,True,2c41a8f7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),84.0%
+120427H,doctorate,CC-63062,True,2c41a8f7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),78.0%
+120427H,doctorate,CC-63062,True,2c41a8f7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),76.0%
+120427H,doctorate,CC-63062,True,2c41a8f7,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,3.34
+120643M,bachelor,CC-60031,True,065fdddf,India,Senior Secondary School Examination,70%
+120643M,bachelor,CC-60031,True,065fdddf,India,All Indian Senior School Certificate Examination (AISSCE),65%
+120643M,bachelor,CC-60031,True,065fdddf,India,Indian School Certificate (ISC),65%
+121233K,bachelor,BB-11059,True,2aa96c14,India,Senior Secondary School Examination,70%
+121233K,bachelor,BB-11059,True,2aa96c14,India,All Indian Senior School Certificate Examination (AISSCE),65%
+121233K,bachelor,BB-11059,True,2aa96c14,India,Indian School Certificate (ISC),65%
+121234J,bachelor,BL-11088,True,9ebc3c63,India,Indian School Certificate (ISC),74%
+121234J,bachelor,BL-11088,True,9ebc3c63,India,All Indian Senior School Certificate Examination (AISSCE),74%
+121234J,bachelor,BL-11088,True,9ebc3c63,India,Senior Secondary School Examination,79%
+121709A,bachelor,BB-11050,True,5c42ca76,India,Senior Secondary School Examination,70%
+121709A,bachelor,BB-11050,True,5c42ca76,India,All Indian Senior School Certificate Examination (AISSCE),65%
+121709A,bachelor,BB-11050,True,5c42ca76,India,Indian School Certificate (ISC),65%
+121739F,graduate_certificate,BN-13117,False,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+121739F,graduate_certificate,BN-13117,False,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+121739F,graduate_certificate,BN-13117,False,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+121739F,graduate_certificate,BN-13117,False,d57ee260,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+121739F,graduate_certificate,BN-13117,False,d57ee260,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+121740B,graduate_diploma,BN-13002,False,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+121740B,graduate_diploma,BN-13002,False,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+121740B,graduate_diploma,BN-13002,False,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+121740B,graduate_diploma,BN-13002,False,515de814,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+121740B,graduate_diploma,BN-13002,False,515de814,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
+121741A,masters_coursework,BN-13156,True,b2cba8e7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (40% pass mark),40.0% - 50.0%
+121741A,masters_coursework,BN-13156,True,b2cba8e7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (30% pass mark),30.0%
+121741A,masters_coursework,BN-13156,True,b2cba8e7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (50% pass mark),50.0%
+121741A,masters_coursework,BN-13156,True,b2cba8e7,India,Recognised 3 year Bachelor degree equivalent to an Australian Bachelor degree (35% pass mark),35.0%
+121741A,masters_coursework,BN-13156,True,b2cba8e7,Nepal,Recognised 4 year Bachelor degree equivalent to an Australian Bachelor degree,2.00
