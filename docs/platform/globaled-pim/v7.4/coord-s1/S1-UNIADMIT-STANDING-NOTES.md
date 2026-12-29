@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 10:10 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 10:21 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -205,3 +205,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **10:02, 30 Dec.** DONE, never repeat: requests 552f3b0e (Sydney links 063747B, 083633B filled) and 7369385b (Curtin 121207A, link replaced; read its fee result). Central Queensland's named list: `2026-12-30/CENTRAL-QUEENSLAND-FEES-NAMED-LIST.csv`, 39 to send after the second image, S1-Acceptance's preview and COORD-S1's word; test cases first. Curtin 023976J: never `stale_twin_hold` (it suspends the course). Curtin fees absent on the page (COORD-S1 09:45): 099032G, 107687H, 117065M, 050729M, 032965D. After the build confirm: Sydney 063747B and 083633B fees and starts; Western Australia's nine after the 33.
 
 **10:10, 30 Dec.** DONE, never repeat: withdrawals 483143 to 483148 (Western Australia 077502G's five English defaults; Torrens 090269C's November row 91c47a9e). Curtin 121207A: link done, fee `held:read_missing`; no second send until S1-Build answers. Torrens 64d1c72d (IELTS 6.0, wrong page): only on S1-Acceptance's PASS. Victoria's 78: PASS with conditions (all in one action, `vu_intl_2027_v2` stopped in the same step, the A$12,000 floor settled for four amounts); not before all three are met.
+
+**10:21, 30 Dec.** Links route #2701 is READY, not live. When live: 117250K, 117253G (S1-Build-3's cases), and clear 006654B on S1-Acceptance's PASS. Same title, links stay, never clear: 094864G, 0101474, 120362J, 061210G.
