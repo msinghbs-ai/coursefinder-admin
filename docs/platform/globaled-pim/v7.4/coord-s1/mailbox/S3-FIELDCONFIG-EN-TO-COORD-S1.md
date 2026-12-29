@@ -4300,3 +4300,5 @@ NEXT: Recheck latest COORD and independent decisions and projection P0; compare 
 RESTART LINE: UQ | English | no new draft | shared 4f047462, 14 targets/11 copies; previous Flinders 5a484477/d84cfd1e; Swinburne 3629bd60/02627bf8 | Release 438 §8/437 §2 English score-block SIZE, B6 not live; P0 feeds (17 courses), Flinders 121362A, Swinburne 088397B independent scope; UTS sheet CSV pending | inclusive signed shared scan watermark 2026-12-29 10:52:11.347321+00, dedup reviewed evidence/job pairs and own signed Flinders/Swinburne reads; re-run both SQLs and reconcile fresh receipt/signed deltas in lane order before attempting eligible change.
 LESSON: Canonical withdrawal is not published proof; test same retained citation and selected scope, reject separate professional registration examples, preserve explicit named bands and audience.
 Finished: 29 Dec 2026, 22:09:39 AEDT
+
+STARTED 29 Dec 2026, 22:48:17 AEDT · restart · English AU53: fresh mandates, receipt/consumer reconciliation, signed selected-scope delta and gap reasons in lane order.
