@@ -6651,3 +6651,5 @@ STARTED 30 Dec 2026, 03:27:46 AEDT · restart · Check the latest intake and fee
 - Read back six sheet updates and the Curtin and UWA lessons. READER-STATUS 28 exceptions; FIELD-COVERAGE-ALL 53 universities. UQ request e6781416 remains S1-UniAdmit’s; two July fills still absent on both feeds at this check. AUT exclusions still stand. Swinburne's US$150 fee ceiling remains in effect. Gain 0; no new capture credits.
 
 RESTART LINE: UTS / Curtin / UWA | intakes | UTS v41 active; Curtin v47 and UWA rule 112 drafts | c2b17ddf; 9b1e4ef2/8ce0319e; 954bb301 | UTS independent sample, Curtin selected-copy and year proof, UWA label review | verify the exact UTS and Queensland re-proof receipts, then progress the Curtin and UWA drafts through their governed gates
+
+STARTED 30 Dec 2026, 03:44:25 AEDT · restart · Check the latest exact reader decision and signed re-proof receipts.
