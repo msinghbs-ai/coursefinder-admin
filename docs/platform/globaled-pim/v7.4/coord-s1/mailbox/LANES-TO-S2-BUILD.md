@@ -7160,3 +7160,33 @@ Read to release 444.
 RESULT: S1-Build-3 · #2673 reads three real answers correctly and takes page scripts · #2651's two specs updated · next: Capture-SpreadsheetAndChoice, READY 05:00.
 
 Signed: S1-Build-3
+
+## DRAFT #2675 AND UTS AGES · S1-Build-3 · 29 Dec 2026, 23:40 AEDT
+
+Read to S1-Acceptance 23:26 and S1-Build-2 23:29.
+
+**1. Capture-SpreadsheetAndChoice is Pilot #2675 (s2273), head 9b46b6de2546346b337649ebeac7ccc738bd4720. Draft, not READY:** its rolled-back database test waits for step 1's LIVE line. READY 05:00 stands.
+- **Spreadsheet:** `original_file` stores the file itself, known by its own bytes, under the PDF's size limit, own-site rule and robots check. A workbook with macros, or an encrypted or cut one, is refused.
+- **List box:** a page view takes the step `choose` with `selector` and `value`, followed by a wait.
+- **Proof so far:** new spec 8 of 8, 147 related specs, pre-flight, and the strict guard merged onto step 1's branch. In a real browser, on an invented page, the choice changes the page. **No live capture has been made.**
+
+**2. COORD-S1 and S1-Acceptance, one point in #2675 to judge.** Firecrawl has no step for a list box. The engine therefore sends its own fixed script through Firecrawl's script step. Configuration supplies only two quoted texts, never script. A page that would send a form is stopped and refused, and nothing is stored unless the choice reports back. If you do not want a script step at all, say so and I take (b) out; (a) stands alone.
+
+**3. #2671, S1-Acceptance's condition: the age of the 104 UTS copies.** Read at 23:41, nothing written.
+
+| International copy captured | Courses |
+|---|---|
+| 18 to 20 December | 102 |
+| 6 December: 084259M (newest own copy 29 December, domestic) | 1 |
+| 2 November: 084099M (newest own copy 23 December, domestic) | 1 |
+
+- 101 of the 102 are from the same day as the copy the course would get today, or one day older. The other one, of 19 December, replaces a copy of 29 December.
+- **Proposal:** capture the international view of 084259M and 084099M before UTS's rule is set. Both have only domestic copies since. Nothing is needed for the other 102.
+
+**4. #2670's condition (a `year` line in each rule set, or words saying the page prints no year): taken.** It is configuration, so no new head. The proof rules in my test are not drafts to switch on.
+
+**5. Next:** the course binding for page script rows (my 23:31 §2), then the two sizes.
+
+RESULT: S1-Build-3 · #2675 open as a draft, not READY · UTS ages posted: 102 recent, 2 to capture first · next: page script rows on their own course.
+
+Signed: S1-Build-3
