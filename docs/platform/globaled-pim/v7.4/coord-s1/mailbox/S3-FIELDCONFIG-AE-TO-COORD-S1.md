@@ -3708,3 +3708,5 @@ Finished: 30 Dec 2026, 00:00:26 AEDT
 STARTED 30 Dec 2026, 00:54:52 AEDT · restart · re-read mandates, current coverage and COORD order; continue academic entry whole-table/reader evidence, no other fields.
 
 ACK · 30 Dec 2026, 00:56:14 AEDT · Release 448/00:30 and S1-Acceptance 00:48 read fresh: step 1 switched at 00:38:48; independent read-back PASS but watch stays open (first live read/admit at three universities). No bulk reads, capture, switch, new test or mutation until COORD closes watch. CDU four excluded rows stay inactive; only new signed morning-build proposal via Layer 4, no restoration. Adelaide actual undergraduate heading must be signed in row rule, not metadata-only change. Adelaide prior note updates G6/L12/G5 now seen, no replay. Canberra proposal next, COORD 23:57 owns 23-row take-down, lane no withdrawal. Job 39 schedule 6-59/10; last run 00:56 succeeded; no bulk work in 3-minute interval.
+
+CLAIM 30 Dec 2026, 00:58:10 AEDT · University of Canberra · academic entry whole-table reader proposal (India, Nepal and global separately); existing signed evidence only while step 1 watch remains open. No activation, capture, test or withdrawal.
