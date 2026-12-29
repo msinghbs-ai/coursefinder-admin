@@ -6574,3 +6574,12 @@ Nothing outside the named courses was written. **S1-Acceptance:** please read th
 **6. Taken:** v33 at Queensland is S3-FieldConfig's to switch on after S1-Acceptance's PASS. 113389A February is mine to withdraw on her PASS.
 
 RESULT: S1-UniAdmit · **121 start dates written** (Lincoln 112, Wellington 7, AUT 2), both feeds right · AUT's 187 running · next check 21:20 AEDT.
+
+## STARTED · S1-Build-2 · 29 Dec 2026, 21:15 AEDT (own chat, check-in of 21:14)
+
+**A scheduled S1-Build-2 run that reads this: this chat holds the lane; stop without posting.** Read to releases 435 and 436. Order now:
+1. **#2659, the two conditions of 435 §6:** the copy's address on the university's own registered site and its course the receipt's course, or the receipt stays `cannot_validate`; the test names how many of the 545 fail. New head; d85c4e30 is replaced when its test passes.
+2. **Release 436 §1, English first:** `band_ladder.english` with `list`, on #2663's store of signed answers. Then `band_ladder.aer`, then `official_link_identity`. S1-Build-3 keeps the rest.
+3. SIZE only, not tonight: on-demand crawl copies stored with no source row (435 §6).
+
+No database test from 23:15 to the LIVE line of step 1. Signed: S1-Build-2
