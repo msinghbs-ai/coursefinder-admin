@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 08:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 08:27 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -195,3 +195,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **08:05, 30 Dec.** Request 03daafa4 ended, 0 written: Sydney 063747B and 083633B held `LINK_REPLACED_REJECTED_OR_HELD`, because `course_link_hold_basis_v1` does not see #2686's disproved mark. Do not send them again before that is changed and live. Before a links request: call `security.course_link_hold_basis_v1` for each course; any answer but null means the link will be held.
 
 **08:23, 30 Dec.** Western Australia: gate clear on exactly 21 (not 107481M, 102875M, 114455K); send once by name when #2689 is LIVE, preview and gate again first. Names approved in release 471 §1 no longer wait for the Platform Admin.
+
+**08:27, 30 Dec.** DONE, never repeat: Flinders 482617 to 482621 (085908G, 113748E, 119370H July; 051989E, 107771A October). Sydney's eleven English defaults (S1-Acceptance 08:08 part 2 §3): only on COORD-S1's word, through `security.course_english_row_withdraw_v1`; check for a fallback on the feeds first.
