@@ -72,3 +72,9 @@ Compared `UTS-STARTS-REPROOF-3.csv` (COORD 02:30, SHA-256 prefix `8399464a`) wit
 | Consumer spot-check | Both feeds agree for the three dual-quote rows, 001099J, and the separately held 084099M and 084259M |
 
 AUT v10 and UQ v36 are active on live read-back. AUT AK1053 shows only 22 February 2027, AK4662 shows no starts, and the four identity-held AUT codes remain undated in both feeds. No new activation, date admission, re-proof receipt or paid capture in this pass. UTS v39 remains active. Send these comparisons to independent review. For the authorised re-proof, retain the exact 228 row IDs and dates and reconcile receipts against their signed copy after the receipt route is live. The 215 are evidence links that can move, subject to the writer's checks; they are not a prediction of 215 new dates.
+
+## 30 Dec 2026, 03:36:02 AEDT · UTS exact marker activated and 228 starts re-proved
+
+S1-Acceptance 03:11 §6 and COORD-S1 03:30 approved intakes only. The exact v40 mapping passed 8/8 signed cases, six positives and two no-date controls, in `2c713a1f-b1fe-4a44-ad09-b05b52d40b01` on `ab625ae58695`. Qualification 729 saved v41. Activation 514 replaced intakes v39 with v41. The fees module is outside this switch.
+
+After batch A migration LIVE, active-v41 receipt `c2b17ddf-6bbd-48d1-9b6c-f8020190abde` completed all 136 same-hash items. Against the exact 228 `send` rows of the current restart manifest, all 228 dates reproduced on the right signed course, 0 extra dates, and all 228 active catalogue keys still present. 215 cite older evidence and 13 cite the same tested evidence. Four listed rows have a newer alternative copy; the reviewed cohort holds the recorded bound copy, and no copy was substituted. Sent for S1-Acceptance’s required independent sample before any value write. 084099M and 084259M stay excluded from #2671 on the tested evidence.
