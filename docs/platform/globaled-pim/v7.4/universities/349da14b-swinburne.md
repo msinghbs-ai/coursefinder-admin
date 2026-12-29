@@ -840,3 +840,11 @@ Both consumers agree across 4 held cases; actual central citation 9e096a0a-c0bb-
 
 29 Dec 2026, 20:51:30 AEDT · EN Swinburne: S1-Acceptance 20:32 §6 PASS to withdraw 0102124/e492d77c (approximate O5.5 upper-intermediate placement level, not course minimum). Row remains active O5.5/no bands, both feeds still 5.5/null; 375/395 scored, 20 prior gaps unchanged. Own selected source 0fe11957 / shared job 0d91d65d. COORD-S1 sole executor under 20:30 one-PASS-one-executor lesson; no self-write, new score or gap until receipt and readback.
 Sheet updated: 7/7 intended native cells (current English count, reason, still open, checked date, action, paired notes), adjacent values and metadata unchanged. No visual render.
+
+
+### 29 Dec 2026, 21:53:15 AEDT · EN release 437 §5 independent withdrawal and consumer HOLD
+29 Dec 2026, 21:53:15 AEDT · EN Swinburne: 374/395 scored, 21 canonical gaps (+1); COORD release 437 §5 independent PASS, 1/1 exact rows withdrawn (476477). 0102124; new missing keys 0102124 (wrong score, band or scope; selected source proof already in record). Both v3 consumers still display the withdrawn test(s) at two readbacks, P0 COORD/S1-Build-2 canonical→consumer refresh; do not re-withdraw or count projection as approved. English pointer OFF; release 437 §2 removes band_ladder/list from switch list; real score-block operation SIZE pending. No EN mutation, admission or capture. Lesson: distinguish canonical correction from consumer projection and count gaps by course, not rows.
+
+| CRICOS | Course UUID | Withdrawn row | Receipt | Retired evidence | Old score/components | Active canonical alternatives | Both identical v3 APIs (old; P0) |
+|---|---|---|---:|---|---|---|---|
+| 0102124 | ed30f36c-748b-4beb-b76b-73c2eb76ec43 | e492d77c-64ec-4d20-ba40-ef8f6ad67971 | 476477 | 9771850b-e647-4473-8513-7df216e56c44 | 5.50 / {} | none | [{"source":"course_page","test_code":"IELTS","test_name":"IELTS Academic","score_grade":null,"min_band_score":null,"subtest_grades":null,"min_overall_score":5.5}] |
