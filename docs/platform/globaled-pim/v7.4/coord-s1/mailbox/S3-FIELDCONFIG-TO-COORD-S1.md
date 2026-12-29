@@ -6331,3 +6331,5 @@ NEXT: Resolve English for Teaching’s exact registration and date scope, and ch
 RESTART LINE: Deakin | 2027 intakes and offering status | v23 draft over active v22 | 74b8b7f4 | seven continuing-only reviews, 085722G identity, 102280E embedded scope | prove and verify through the governed routes
 LESSON: Check the handbook’s final-intake line before treating a current edition as a new offering.
 Finished: 29 Dec 2026, 13:49:30 AEDT
+
+STARTED 29 Dec 2026, 14:28:05 AEDT · restart · Verify Deakin offering decisions and resolve the English for Teaching intake scope.
