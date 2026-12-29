@@ -3434,3 +3434,5 @@ RESTART LINE: University of Divinity (AU53 cumulative sweep complete) | academic
 LESSON: Exact registration, entry clause audience and complete alternatives must be proved separately; domestic, pathway, suspension and sibling source are not international qualification thresholds.
 Finished: 29 Dec 2026, 11:11:34 AEDT
 Shared mailbox result 764c991827d45370d1fa04647a916664a3f9806c. Existing hourly task enabled; do not create duplicate or retire until activation goal met. Native sheet readback only; no visual render.
+
+STARTED 29 Dec 2026, 11:46:49 AEDT · restart · Re-read mandates and live AE state; check exact P0 receipts, independent decisions and typed activation route before selecting next changed-source university.
