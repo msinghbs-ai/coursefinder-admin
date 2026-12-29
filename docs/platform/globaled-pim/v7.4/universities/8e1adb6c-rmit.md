@@ -1454,3 +1454,37 @@ Next: seek an official dated source scoped to each BP096 registration before any
 | 103231F | 07db5d12-8e24-4610-80f0-25dd507620be | 2770db05b908bd53982d1b533413e085a25e3fc777b1036dd79b60abc5e97d68 | d496cc18-5206-4aec-91f6-333dd385d7df O6.5 recorded bands |
 
 Current exact selected page_text results d9a64cf5 older build 904a50366d00, fence/proof hash matches, no named IELTS/PTE/TOEFL or language requirements phrase. Four retained-source artifacts b1553d0d, ed4fa532, 6f86e202 and layer2 input c1f290a4 have three registration codes in one parent. Current 7bc4372b text first two nontruncated, last Layer2 JSON truncated; older ca8e64a6 nontruncated. Source prints four named tests plus restriction against online/at-home testing and separate pathway; retain all scope. Parent 6f86e202 current fields 4b7a15e2 / 86e336ca (fenced result must still be qualified) raw 6.5/all6, typed flags overall/minimum false; three codes resolve shared identity, no exact applicability assignment. No reader job or direct mutation.
+
+## 30 Dec 2026, 05:37 AEDT · S3-FIELDCONFIG-2 · Five vocational starts and RMIT stored-copy census
+
+**Dated starts.** S1-Acceptance's 01:57 §3 decision puts the course's own international Apply now dates ahead of the central calendar. She approved the 109949H February fill and July evidence correction and applied the same source rule to 107251C and 119035A. Checked both exact international panels: each names the course's singleton active CRICOS and quotes “Semester 1 classes begin 8 February 2027” and “Semester 2 classes begin 19 July 2027”. The 12 July line is in the domestic panel. The different plan prices on 107251C and 119035A remain unresolved and were excluded from writes. The three courses were active and international, with no locks or pending Layer 4 item. Both jobs used live intakes v38 on confirmed reader `ab625ae58695`. All results were fenced on the current stored hashes and resolved to the right official base course.
+
+| CRICOS | Stored application evidence | SHA-256 | Active fields reader job |
+|---|---|---|---|
+| 109949H | `0199d065-a7a8-4016-ba2d-23317631dd7b` | `0dcfbd13f83e10cbbb51ea27df2c42a7ce5a186f35ce4a2cc5fb515fcb358da0` | `f14792fa-92f5-445f-835b-944a36638f10` |
+| 119035A | `544706cc-64a2-45fa-8017-d537fdf9951f` | `f9a32e7b2701de34f5319ff7cf2586cd17cb2f3f34a2c00634c79575cb045179` | `8de6ccdf-87f0-4b70-8940-00fa3f706c9c` |
+| 107251C | `be9dbaa5-0883-4304-8969-152bad72af11` | `4ac223cb35418c31421009379f3b56fe410c2761e30c9624811fc620ce071ac7` | `8de6ccdf-87f0-4b70-8940-00fa3f706c9c` |
+
+| CRICOS | Date | Governed write | Active intake row | Direct receipt |
+|---|---|---|---|---|
+| 109949H | 2027-02-08 | Inserted | `3fb4c521-9264-4060-9c32-adec7586e9c6` | 482201 |
+| 109949H | 2027-07-19 | Evidence updated | `c94d0f16-cce6-46f4-a82a-8190def6efde` | 482202 |
+| 119035A | 2027-02-08 | Inserted | `3763b366-95a3-4947-a491-ae29b92bea2d` | 482203 |
+| 119035A | 2027-07-19 | Inserted | `72bd4c0c-8350-4a2e-a5b7-2fc2dd1aa5b5` | 482204 |
+| 107251C | 2027-02-08 | Inserted | `40d3dc3e-6a1b-409f-9c33-1001280af586` | 482205 |
+| 107251C | 2027-07-19 | Inserted | `5cf650a2-9e0b-4dde-91fb-3b1864186809` | 482206 |
+
+Verified all six receipts, the exact quotes and canonical pins. Website v3 and Zoho v3 each return both exact 2027 dates for all three courses. 109949H's July date and row id stayed in place, now proved by its own application page. 119035A's protected February month-only row `44b5c477-db17-4fad-806d-ad5f6912b0d3` stays active and undated on its original evidence. The writer held two additional month-only candidates as `month_only_year_not_proved`. §4 D74 held checks 0 → 0. §4b D74 receipts 0. The six direct receipts are five dated inserts and one reproof. Two courses gained their first dated 2027 start, and 109949H gained an additional date.
+
+**COORD 05:05 stored-copy check, RMIT scope, before the writes.** Filtered the exact active international courses with a canonical official URL and just one missing 2027 basic field. Used matching open stored hashes and the latest fenced successful read of each copy on the confirmed reader build.
+
+| Missing field | Courses | Selected view is signed international | Own-code alternate of same URL | Signed domestic/default binding with alternate | Alternate proved the missing value |
+|---|---:|---:|---:|---:|---:|
+| Dated start | 84 | 84 | 76 | 0 | 0 |
+| International fee | 1 | 1 | 0 | 0 | 0 |
+
+Five of the selected international-view start pages lack a singleton own-code result: 037963K, 063200D, 074919G, 076961M and 092360C. They are identity cases. This census found no RMIT equivalent of the Curtin domestic/default copy swap. The fee-only case was 120992A, still held on the fee schedule. The two new dated courses now also need exact fee proof. No capture was used.
+
+The same 65 historical Continuous evidence pairs match 65 selected copies, 65 distinct official URLs and 65 singleton international reads within the 84 start-only rows. The 63 that COORD counts separately remain its reporting baseline until the two ledgers are compared by code. The historical 65 pairs remain intact. No new native absence was set. The 19 other single-start gaps include BP096 P21, P23 and P25, which still have no own-registration dated evidence. No stored plan-specific Apply now copy was located in the bounded check, and the shared parent still stands outside admission. The three official plan bindings from #7004 remain live. 058615A and 107036K were excluded from writes.
+
+RMIT remains claimed. Western Sydney stays with COORD-S1 under FC-40, with the 52 retained evidence pairs preserved. Last reader job one page, three stored pages read this cycle, no Firecrawl or AI credits. Next, send the RMIT census count to the existing AU53 check through the outbox and continue exact RMIT fee and dated-source work.
