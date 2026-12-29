@@ -4255,3 +4255,5 @@ CLAIM 29 Dec 2026, 21:08:07 AEDT · Melbourne · English only · residual two un
 CLOSED 29 Dec 2026, 21:08:52 AEDT · Melbourne English 294/438, all 144 exact prior keys present; b944c9dd two own alternate copies international_view=false, no score; Sheet 2/2, record 31b8538a1ff601b8f793e1a6e276eaecdf8fa935. No new admission/switch or spend.
 
 CLAIM 29 Dec 2026, 21:09:18 AEDT · University of the Sunshine Coast · English · two selected signed entity/URL exact copies without printed CRICOS, investigate numeric scope; five existing reason keys.
+
+CLOSED 29 Dec 2026, 21:09:48 AEDT · UniSC English · 143/148, five existing exact gap reasons; e2ddfded 2/2 selected no printed code or numeric group; retains O6/all5.5 both APIs; Sheet 2/2, record 471a584bb3e3c30d9ddafeba1d76d79f0f2b9f1d, zero gain/switch/new spend.
