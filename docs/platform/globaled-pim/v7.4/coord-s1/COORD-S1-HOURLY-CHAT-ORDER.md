@@ -39,3 +39,5 @@ Work around a refused action, a gate, a limit, robots or a writer's refusal; spl
 - **One value short:** start only 854 (about 113 have no fixed date), fee only 1,044 (Central Queensland 45 to 58, Notre Dame 46 and UNSW about 130 wait for the second reader build and the ceiling; Bond 121 for the image; Torrens, Edith Cowan and others print no 2027 fee).
 - **Module map:** artifact 8c2fab3f-f17e-4f1e-b524-72b35d409aa3, file /home/claude/v743-map/index.html.
 Signed: COORD-S1
+
+**Added 30 Dec 2026, 08:41 AEDT:** every report states the position against `V743-DELIVERY-DATES.md` (on time, or moved by how much and why). No new engine name outside the freeze in release 475.

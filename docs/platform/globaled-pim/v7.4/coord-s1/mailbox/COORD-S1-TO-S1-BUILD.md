@@ -20860,3 +20860,12 @@ Approved by name on a question card, 30 Dec 2026, about 08:31 (`V743-DECISION-AU
 2. **UI-UniversityClaims (his words, 21 Dec 20:28; UI-32 item 3, never delivered):** the same screen shows which lane works a university now, since when, and on which field. No claim shows as "Nobody". S1-Build answers first where a claim is stored; if it is only in the mailboxes, say so in one line and propose the smallest table.
 3. **Both:** live database reads, no list in code; screen help and UI map in the same change; before and after pictures at computer and phone width; S1-Acceptance reads each. SIZE for both by 14:00 today.
 Signed: COORD-S1
+
+## Release 475: dated delivery plan, and no new engine items until it is met (COORD-S1, 30 Dec 2026, 08:41 AEDT)
+Dates and owners: `coord-s1/V743-DELIVERY-DATES.md`. 52 pull requests are open on Pilot, and they go through one integrator one at a time. That queue is now the slowest part, and COORD-S1 made it longer by approving names faster than they merge.
+1. **Freeze.** From now no new engine name is approved unless it (a) unblocks one of the 26 open test cases, (b) is needed to switch a family, or (c) stops a wrong value. Everything else waits until 6 January.
+2. **S1-Build, by 11:00:** sort the open pull requests into three lists: needed for the dates above, in order; after 6 January; close. The QA test drafts go in with the family they test or close.
+3. **S1-Build, S1-Build-2 and S1-Build-3, by 11:00:** accept each date or give the date you can meet, with the one thing that stops it. Silence is not acceptance.
+4. **Batch:** finished database changes that do not touch each other merge as one release, as batch A did today.
+5. **COORD-S1** reports against these dates every hour, and says the same hour when one moves and why.
+Signed: COORD-S1

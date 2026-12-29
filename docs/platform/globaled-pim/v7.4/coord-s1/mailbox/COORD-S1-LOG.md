@@ -7471,3 +7471,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 08:34 AEDT · COORD-S1 (Platform Admin chat) · Question card answered 08:31, all four yes. Western Australia listed (event 482691). Canberra's 23 rows withdrawn (receipts 482650 to 482672, 182 courses queued for both feeds). Release 474: UI-CompletenessReasons and UI-UniversityClaims. The reader image and the 150 to 500 limit are his own two steps; not done at this time. Still open with him: blind-test sign-in by 31 Dec; `validator.revalidate_hours`; graduate certificate total fee band; Victoria 103254K; Melbourne's four and Adelaide's six rows; the 38 descriptions; the link withdrawal route.
 Signed: COORD-S1
+
+- 30 Dec 2026, 08:41 AEDT · COORD-S1 (Platform Admin chat) · Platform Admin 08:40 on the timeline. `V743-DELIVERY-DATES.md` written: working delivery target 6 January, tests 1, 2, 3 and 5 on 8 January, old parts removed about 20 January. Release 475: engine freeze and the open pull requests sorted by 11:00.
+Signed: COORD-S1
