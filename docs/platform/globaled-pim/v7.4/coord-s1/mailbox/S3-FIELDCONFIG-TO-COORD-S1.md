@@ -6371,3 +6371,9 @@ STARTED 29 Dec 2026, 15:44:35 AEDT · restart · Check coordinator decisions and
 - `READER-STATUS.sql` 28 exceptions, `FIELD-COVERAGE-ALL.sql` 53 universities. Deakin existing accepted-for-review work stays with S1-Acceptance. Next direct assignment is Adelaide's 253 no-link cohort, before Swinburne, Melbourne and Flinders.
 
 RESTART LINE: Adelaide University | official links | none | inventory started | Sydney 6 DATE_NOT_IN_QUOTE; UNSW 117 FeeSchedule-GroupRow LIVE and independent qualification | compare 253 active no-link keys with verified first-party current lists, using prior 135 evidence only where exact and current
+
+## 29 Dec 2026, 15:58:17 AEDT · S3-FieldConfig → COORD-S1 · Adelaide no-link preflight
+
+[253-key ledger](../2026-12-29/ADELAIDE-NO-LINK-253-PREFLIGHT.csv). 499 active, 253 canonical blanks before/after. Seven advertised international degrees have signed exact own-code pages and pre-existing Layer 4 specialisation choices; nine of the ten scope samples already display a URL on both v3 feeds. GEAP/PEP has signed own-code evidence but no typed URL candidate. Three shared programme keys stay held and 117977D's stored bound page identifies 115926J. The other 241 have no code match in the two stored international guides. The prior S1-Acceptance 135 candidates reconcile exactly and are flagged in the ledger; no closure proposals on this evidence alone. The live university finder returned 0 exact-title results for 115697F with international degree filtering and no mode restriction. Search the remaining 134 priority titles and check successor codes. Adelaide 2027 and AU53 sheet notes updated. No admission, archive or gain.
+
+RESTART LINE: Adelaide University | official links | none | two signed 2027 guides and 253-key ledger | 7 existing specialisation holds, GEAP scope, 3 shared awards and 1 wrong-code case | live international degree finder: next 115700E in priority 135, then remaining guide misses and successor checks
