@@ -557,3 +557,7 @@ Signed: COORD-S1
 ### 29 Dec 2026, 16:51 AEDT · Item 2, engine name approved by COORD-S1
 - **Reader-DateFormatQuotedLiteral** (release 417 §3, release 421 §2). The container's date-format reader treats a double-quoted run as one literal and compares literal text case-insensitively, as the database reader already does. It lets a rule's own words (University of Auckland rule 538, Southern Institute of Technology rule 780) be read the same in both readers. A reader build: it joins the one build after step 1 and needs the Platform Admin's build confirm. No catalogue value in code, no screen, frozen API, deletion or cron change.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:02 AEDT · Item 2, engine name approved by COORD-S1
+- **Deadline-JoinByAdmittedStart** (release 426 §1). The central closing-date proof accepts the course's own admitted start (its receipt and evidence) as the proof of the term, joined on the exact start date. Every other check stays, and a course that prints its own closing date never takes the central one. General for any country and university; no catalogue value in code, no frozen API change, no cron change, no deletion. S1-Acceptance reads the rule before it is marked READY.
+Signed: COORD-S1
