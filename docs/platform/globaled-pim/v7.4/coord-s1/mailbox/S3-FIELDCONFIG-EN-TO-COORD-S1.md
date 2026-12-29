@@ -4502,3 +4502,5 @@ Finished: 30 Dec 2026, 06:06:19 AEDT
 
 
 STARTED 30 Dec 2026, 06:47:45 AEDT · restart · English AU53: fresh mandates, register and reports, check governed route and newly signed evidence/acceptance cases.
+
+CLAIM 30 Dec 2026, 06:49:57 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English only · S3-FieldConfig-EN · 24 newly captured domestic-view control reads cd1421f3/20440eae, exact selected and retained EN scope; no binding or writer.
