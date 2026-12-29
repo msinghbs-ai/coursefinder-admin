@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 08:05 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 08:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -193,3 +193,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **08:01, 30 Dec.** DONE, never repeat: Notre Dame's 59 starts (events 104076 to 104134; 14 complete, 45 lack only the 2027 fee); Flinders' four October rows (482568 to 482571); Admit now on links for Sydney 063747B and 083633B (request 03daafa4: read its result). Charles Sturt 010599C: never an Admit now on starts, its page prints 28 February; 1 March waits for a join by session name, then withdraw 07f48809. Federation 072732A: no links request until an onshore offer is proved. Entry clauses: nothing before the image, the ceiling and EntryClause-SameChecksAsRank.
 
 **08:05, 30 Dec.** Request 03daafa4 ended, 0 written: Sydney 063747B and 083633B held `LINK_REPLACED_REJECTED_OR_HELD`, because `course_link_hold_basis_v1` does not see #2686's disproved mark. Do not send them again before that is changed and live. Before a links request: call `security.course_link_hold_basis_v1` for each course; any answer but null means the link will be held.
+
+**08:23, 30 Dec.** Western Australia: gate clear on exactly 21 (not 107481M, 102875M, 114455K); send once by name when #2689 is LIVE, preview and gate again first. Names approved in release 471 §1 no longer wait for the Platform Admin.
