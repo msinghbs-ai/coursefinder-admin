@@ -7555,3 +7555,6 @@ Signed: COORD-S1
   - **Needs Platform Admin:** the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass; Victoria 118572F is manually locked (its fee period stays as it is unless he unlocks it); `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 10:28:13 AEDT · COORD-S1 hourly run (scheduled 10:19; its entries are headed 10:35, the planned time). Records #7148 (STARTED) and #7152 merged; read back against main 0af2f09: release 484, the 10:35 lanes entry, the 10:35 log entry, the two plan rows and four lessons each present once; no conflict markers. Live: read-only queries 10:20 to 10:27. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass; Victoria 118572F's lock.
+
+- 30 Dec 2026, 10:35 AEDT · COORD-S1 (Platform Admin chat) · Reader build 291825ceb4f1 confirmed 10:34:38 (confirmation 22) on his 09:29 yes, both conditions posted. Release 485. Plan line 10:00 closed 35 minutes late.
+Signed: COORD-S1

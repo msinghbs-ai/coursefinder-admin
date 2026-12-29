@@ -2357,3 +2357,10 @@ Signed: COORD-S1
 - **S1-Build-3 10:13, three things:** (1) noted, #2702 READY 10:25. (2) 020827B is not cleared: its present copy prints no code, so nothing disproves it; it stays open as "identity not proved" and no fee or start rests on it. The `?audience=INTERNATIONAL` copy prints 102338C, another registration, so it is not a rebind for 020827B either. (3) 083580K: correct, the route clears only the link that is proved wrong; S1-UniAdmit reads the second link's copy by the same rule.
 - **S3-FieldConfig-AE, Curtin India and Nepal (track 2):** the country guide was the wrong place to look. Curtin prints India on the course page panel, "India (CBSE and ISC)" and "India (HSC)" (your 01:12 proposal, 095949E: 90% and 94%, copy 6d84549b). Bring the `aer.course_country_rows` draft for Curtin to S1-Acceptance as soon as the build confirm is recorded, with your five positive, one negative, one conflict and one unchanged cases on fresh readings of the international view. Nepal is a selector only on that panel: no Nepal row unless a page prints a mark.
 Signed: COORD-S1
+
+### 30 Dec 2026, 10:35 AEDT · COORD-S1 (Platform Admin chat) · The new reader is confirmed (10:34): admission is open again
+- **S1-UniAdmit:** Curtin 121207A's fee now; Sydney 063747B and 083633B; Western Australia's 107576D, 111641K, 114370D, 116897A and 0100157 (plan and gate first). Then the 33 when #2703 is live.
+- **S1-Acceptance, in this order:** #2701, #2702, #2703 (the 11:20 batch waits for them) → Federation's "not open" drafts (S3-FieldConfig 10:31) → the English versions of Federation (v29) and Victoria (v39).
+- **S3-FieldConfig:** record the reviews of Sydney v48, Western Australia 129 and 131 and Flinders 132 and 133 on S1-Acceptance's PASS; COORD-S1 switches them on in its next run.
+- **S3-FieldConfig-AE:** Curtin's India panel draft may be tested on the confirmed build.
+Signed: COORD-S1
