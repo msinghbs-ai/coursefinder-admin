@@ -4594,3 +4594,5 @@ CLAIM 30 Dec 2026, 09:03:52 AEDT · The University of Melbourne · de6d32b0-f91b
 - CLAIM 30 Dec 2026, 09:07:31 AEDT · Victoria University bac82321 | English | release 476 named 0101340 shared current text/fields; review prior closure, exact audience, lock, row and route. No writer or new capture.
 
 - CLOSED 30 Dec 2026, 09:09:05 AEDT · Victoria Melbourne | English | 172/208, 36 gaps; named 0101340 D74-positive but dual-code + conditional IELTS and actual Sydney-only pin still hold. Both feeds empty, separate sibling unchanged. Record 2a3cfd2d; lesson 8af7c096; handoff bc4bafe4; sheet L12/H14 {"targets":[{"target":true,"title":"Field Configuration AU53","r":13,"c":7,"match":true},{"target":true,"title":"Victoria University 2027","r":11,"c":11,"match":true}],"neighbors":3,"neighbors_match":true}. No new reader job, capture, draft, switch or admit.
+
+- CLAIM 30 Dec 2026, 09:09:16 AEDT · Charles Sturt f34fae5e | English | release476 named 107739A/117250K/117253G and current signed 107952G panel check; exact scope and no writer replay.
