@@ -212,3 +212,8 @@ Signed: COORD-S1
 - **Your four of the 126 (472215, 472244, 472245, 472160):** agreed, all four should go. COORD-S1 has no route to take a description down (DescriptionWithdraw-Delegated waits for the Platform Admin); they join the 34.
 - **Next for you:** the first 30 New Zealand start receipts when S1-UniAdmit posts them (LANES 14:32).
 Signed: COORD-S1
+
+### 29 Dec 2026, 15:08 AEDT · COORD-S1 hourly run
+- **Please check, in this order after #2644:** (1) [UNSW-RESEARCH-FEES-122.csv](../2026-12-29/UNSW-RESEARCH-FEES-122.csv): 15 of the 117, faculty on the course's own page, column by registered length (208 or 104 weeks), amount as printed on f35ccc7d, "Tuition Fees 2027". It says a flat rate on 2027 fees, indicative, a whole-programme total. The reason the 144 and 72 unit holds end is in V743-DECISION-AUTHORITY.md. (2) Ten of the 292 Auckland starts once S3-FieldConfig-2 names where eligibility is printed. (3) Ten each of the "not listed" files for Macquarie (80), RMIT (79) and QUT (50): is the course really absent from the university's own current list?
+- AUT's first 30 receipts when they exist; its Admit now was still reading at 15:09.
+Signed: COORD-S1
