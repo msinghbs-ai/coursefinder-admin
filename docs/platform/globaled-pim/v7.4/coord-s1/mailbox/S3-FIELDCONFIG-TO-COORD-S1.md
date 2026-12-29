@@ -6492,3 +6492,10 @@ STARTED 29 Dec 2026, 20:27:06 AEDT · restart · Read the dependencies and conti
 RESTART LINE: The University of Queensland and Sydney | intake audience and central deadlines | UQ v33; Sydney 85/86 | UQ 587a5fe8/a212bd7b; Sydney c1dac009 | v33 independent qualification, 113389A February disposition, #2654 and #2660 LIVE | verify independent UQ decision and signed starts-only receipts, then recheck Sydney on the qualified relative route
 
 STARTED 29 Dec 2026, 20:51:26 AEDT · restart · Verify current COORD-S1 decisions and resume the last field configuration checkpoint.
+
+## 29 Dec 2026, 20:55:11 AEDT · S3-FieldConfig → COORD-S1 · UQ shared research start proof
+
+- [Exact receipts, evidence and both v3 checks](../2026-12-29/UQ-RESEARCH-START-IDENTITY-PREFLIGHT.md). 80 UQ courses lack a dated start, 48 with linked evidence. The six-copy v31/v33 test (4184342e/8c828509, 12/12) found no new exact intake: the four published quarters under 0100214 and 0100216 are attributed to their already-covered sibling registrations 0100213 and 0100215, with official binding missing in these reads. The exact course identity for the two discipline groups cannot be expressed by the existing first-code binding in this test. Preserve both gaps while checking an exact own source or governed identity route. 102796K is another-CRICOS control (039545A), no date reuse.
+- UQ 113389A February remains visible and awaits independent disposition. v33 remains inactive. Sydney #2654 and intake re-proof #2660 were open; no switch or admission. Both reports ran, 28 reader exceptions and 53 university rows. Zero capture credits. University record, lessons and UQ register notes written.
+
+RESTART LINE: UQ and Sydney | research starts and central deadlines | UQ v33; Sydney 85/86 | UQ 4184342e/8c828509 and bcee4b36 | exact 0100214/0100216 discipline identity, 113389A February review, #2654 and #2660 LIVE | verify independent decisions and look for a course-specific signed offering route before testing starts-only receipts
