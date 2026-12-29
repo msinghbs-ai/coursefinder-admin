@@ -3354,3 +3354,5 @@ Signed: COORD-S1
 - 29 Dec 2026, 10:59:54 AEDT · AE VU Sydney/Brisbane: current exact 105067H signed 690cdd01/08f2a8da prints International VCE/Maths OR Diploma but academic block names Bachelor of Information Technology. Exact CRICOS and international flag cannot resolve wrong course clause; retain Sydney branch control and independent conflict. Six source-specific matrix alias keys inactive; preserve country and footnotes, no global limit relaxation.
 
 - 29 Dec 2026, 11:02:05 AEDT · AE Moore: current selected 92e7c584/a3d0892a carries 60% package progression and 72.5% later research route; not a single entry cutoff. 2db429d9/f1cf132d codes occur as exits only. Preserve scope until independent B6 proof.
+
+- 29 Dec 2026, 11:03:18 AEDT · AE Avondale: three selected teaching copies a13389f8/da865d65/0aa9064a retain Appendix 1 reference and PSITE. IB24 belongs to AU/NZ alternative, not India/Nepal or an international-wide floor; no fallback across categories.
