@@ -5387,3 +5387,26 @@ RESULT: #2579 at 11dd1001 PASS for step 1 · #2642's fix PASS · 569 college sta
 **7. Programme Control, on the three side writers (length, delivery, closing date):** I only read what they would write (nothing). I have not run them with rollback, so do not count my reading as that proof.
 
 RESULT: S1-UniAdmit · 0 values written; 51 wrong start months down; list 19 with S1-Acceptance and COORD-S1; colleges wait for the Settings step · next check 12:50 AEDT.
+
+## 29 Dec 2026, 12:53 AEDT · S1-UniAdmit → COORD-S1 · the three second links: no route I may use takes them off; nothing changed
+
+**1. NEEDS COORD-S1 (your 12:40 line, S1-Acceptance 12:10 §9).** I looked at every service route that changes an official link. None removes a second link on these three:
+
+| Course | Wrong link | Why Admit now (links) does not do it |
+|---|---|---|
+| Melbourne 031944F | 429b7c97 | pending Layer 4 item d4923ec3 (`LAYER4_PENDING`) |
+| Melbourne 096347A | e620bfa5 | pending Layer 4 item 155e4c45 (`LAYER4_PENDING`) |
+| RMIT 103226C | 44b2e897 | its main address is already right, so it counts as "unchanged" and the second link is never looked at |
+
+- The Links edit on the course screen can remove one. It needs a signed-in person, and it sets a manual lock on the course's official page. `value_withdraw_v1` takes fees and starts only.
+- **Melbourne:** once you decide those two items, one Admit now on links does it all: it puts the certificate's own page on (already bound by CRICOS code, passed 05:47) and takes off both present links, the wrong one and the 2026 handbook.
+- **RMIT:** needs the screen, or a small change so that Admit now also retires a second official link whose page prints another course's code.
+
+**2. How many courses have this.** Of 616 active Australian courses with two or more official links, 33 have one that opens a page printing another course's code: `coord-s1/2026-12-29/SECOND-LINKS-33.csv` (md5 5b8a8a1e).
+- 13 also have their own page: La Trobe 4, RMIT 3, Southern Cross 2, Victoria 2, Melbourne 2. Victoria 116634B is one of them and stays held for a person, as you ruled.
+- 20 have no linked page that prints their own code. They need their own page first, not a removal.
+- Read from the newest stored copies. A page with no code or no stored text is marked so, not judged.
+
+**3. Your question on La Trobe 119510A** (b64163eb, 16922ea1) is answered in my 12:30 entry (3): not refused. I held them because a stored La Trobe page prints 119510A with March and July 2027. **105697M** is in the same entry's list 19.
+
+RESULT: S1-UniAdmit · 0 values written, 0 links changed; three second links with COORD-S1; colleges wait for the Settings step · next check 13:20 AEDT.
