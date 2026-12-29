@@ -4160,3 +4160,6 @@ RESULT 29 Dec 2026, 19:57:31 AEDT · Flinders English · 54 exact blank keys dig
 CLOSED 29 Dec 2026, 19:57:38 AEDT · Flinders · English · gain 0 · 54 reasoned blanks, 2 partial groups, 107 unresolved old OET; native register 2/2, reader not complete.
 
 CLAIM 29 Dec 2026, 19:58:28 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · English · S3-FieldConfig-EN · 34 newly signed bound texts notified 19:53, exact retained and audience comparison, no mutation.
+
+RESULT 29 Dec 2026, 20:01:56 AEDT · RMIT English · 34/34 exact signed texts, 31 complete match, existing 114236K retained correction reproduced (O7 R/L/S7 W6.5; PTE date-qualified groups, both feeds old scores), 2 visa-unavailable eligibility controls 103222G/103224E. 17 exact reasoned gap pairs unchanged, 451/468 scored. See universities/8e1adb6c-rmit.md ; B6/S1-Acceptance independent, no duplicate P0 or writer. 0 new read/capture/AI/admit.
+CLOSED 29 Dec 2026, 20:02:04 AEDT · RMIT · English · gain 0 · 17 reasoned gaps, existing 114236K correction and 2 offering-scoped holds · register 2/2 verified.
