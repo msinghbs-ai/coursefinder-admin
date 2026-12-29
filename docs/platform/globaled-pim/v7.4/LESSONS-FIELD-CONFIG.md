@@ -3713,3 +3713,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 30 Dec 2026, 00:56:12 AEDT · RMIT English · d263ff1d 3/3 same-address alternate evidence hashes and singleton own codes, retained IELTS and overall agree; 6 PTE/TOEFL rows have empty component objects despite distinct printed bands. Do not rebind/recapture when an alternate corroborates; preserve score and use exact per-course named-component fixtures after typed group/audience gate. No new numeric first fill or mutation.
+
+- 30 Dec 2026, 00:57 AEDT · S1-UniAdmit · **A matching title can still be the wrong offering.** AUT Online sells the same awards under ON codes and closes them to international students. Compare the printed programme code with the course code before a title match is trusted.
