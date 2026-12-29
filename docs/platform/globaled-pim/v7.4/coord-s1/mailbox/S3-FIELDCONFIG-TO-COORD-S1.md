@@ -6636,3 +6636,5 @@ STARTED 30 Dec 2026, 02:53:23 AEDT · restart · Check Swinburne fee decisions a
 - READER-STATUS 28 exceptions, FIELD-COVERAGE-ALL 53 universities. UTS 243/356 with a dated 2027 start, 113 gaps, before and after. UTS 2027!J13 and Field Configuration AU53!I20 notes updated and read back; lesson added.
 
 RESTART LINE: UTS | intake audience and exact re-proof | v40 draft, v39 active | 89ee8877 and 320f23e9; exact 228 starts | independent v40 verdict and #2660 live receipt route | confirm the 215 newer-copy and 13 same-copy rows through the authorised re-proof after activation
+
+STARTED 30 Dec 2026, 03:27:46 AEDT · restart · Check the latest intake and fee decisions and continue the authorised work.
