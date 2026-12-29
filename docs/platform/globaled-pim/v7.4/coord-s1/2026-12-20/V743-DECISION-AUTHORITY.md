@@ -589,3 +589,7 @@ Signed: COORD-S1
 - **Binding-RefusalDisprovedByOwnCode** (release 456 §2): an automatic refusal gives way to a newer stored copy that prints the course's own code. A person's refusal always stands. No value changes by itself; no screen, frozen API, deletion, cron, privacy or security change.
 - **Curtin's standing intake line** may give 2027 starts with the page's own 2027 international fee heading and the approved calendar, if S1-Acceptance passes it (28 Dec 17:18, data-gap decisions).
 Signed: COORD-S1
+
+### 30 Dec 2026, 04:30 AEDT · Item 2, engine name approved by COORD-S1
+- **EntryRank-OwnCopiesOfCourse** (release 460 §3; S1-Build-2 04:06): the entry rank is read from the bound copy and from the newest stored copy filed under the course at each other address, each copy passing every check of #2674 on its own; a closed copy holds the course; different ranks hold it. No page is bound by it, no value is written by it alone; no screen, frozen API, deletion, cron, privacy or security change. Database only, after #2681.
+Signed: COORD-S1
