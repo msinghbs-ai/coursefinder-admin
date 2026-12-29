@@ -3959,3 +3959,5 @@ Signed: COORD-S1
 - 30 Dec 2026, 09:08:49 AEDT · EN Victoria 0101340 shared c6ee160d/8e54840a: D74 numeric checks pass yet signed text is dual-code and explicitly conditional for applicants' previous Bachelor country with a separate exemption. Actual pin is wrong Sydney-only; no first-fill until exact own binding and typed group. Keep both registrations separate.
 
 - 30 Dec 2026, 09:10:45 AEDT · EN CSU 107952G shared 6579589e/f53bcf07 recovers exact own CRICOS and standard ELP after five shell captures; 2026 page display and actual old pin remain. Combine exact own source and central PG policy only after eligible binding and edition/typed group proof; do not replay 117250K/117253G refused layer4 binds.
+
+- 30 Dec 2026, 09:11:59 AEDT · EN Macquarie 235818c7/820b1a80: vertical IELTS band/Minimum score required rows require checking adjacent named lines, not one-line numeric regexp. 3 own complete matches, fourth no-code domestic view rejected; retain no-score refs as no proof, not contradicting policy.
