@@ -84,3 +84,71 @@ Independent read of 315 bound signed texts: 65 rank matches, 64 explicit Handboo
 These are manifest matches, not new live binding/read verification. Keep the student copy for intakes and require a governed signed own-course handbook companion read for AE; no reversal of intake work and no additional rank-bearing rebindings pending S1-Acceptance's stop. First 10 actual student views remain independent acceptance's. India 16 live provider-band rows not course scores; Nepal not printed, global separate typed qualification proof. 325 active, 131 broad academic entry gaps, prior 160 strict/480 separate reasons retained. No new tests, drafts, writes, credits or gain. 
 
 Point-read 30 Dec 2026, 03:59:09 AEDT: the two exact manifest cases are confirmed live in `pipeline.coverage_course_pages` (both bound, identity_basis=cricos_code). Their **actual current** student evidence differs from the pre-bind manifest: 102863D now 3a0d2c31-7eff-405d-b9aa-c821b55235af (own student Environmental Design), 106081B now bf9534e4-c652-4827-b3b7-a367b4401f47 (own student Engineering Honours). Retain old signed 2027 Handbook evidence 2ec34cd0 and 5eb03dd2 respectively; use these actual current binding IDs to test the governed dual-copy route, not the manifest's proposed evidence. No mutation, no new evidence-read test.
+
+## 30 Dec 2026, 04:57:34 AEDT · UWA C6 registration live; 113–117 saved together, not activated
+
+30 Dec 2026, 04:57:34 AEDT · AE UWA: #2681 7f76b75b database head 20261217230601 now registers all four rank keys. C6 approved five-key set saved atomically and read back as drafts 113–117: rank, refuse, corrected Handbook-year, audience enum "all", two shared not_offered additions (effective baseline empty). All draft, no active row or pointer/switch. Confirmed image remains ab625ae58695 (id21); first ten actual student views still require independent PASS. #2687 draft companion route second build; rolled-back stand-in 7/8, no real proof; refusal/derived-text exclusions pending. No student-page rebind reversal; two old own Handbook companions 102863D/106081B retained. India 16 provider-band rows only, Nepal absent in source, global separate. 325 active / 131 broad gaps; prior 160 strict / 480 scoped reasons retained. No new reader test, receipt, admission, capture, credit or gain. Lesson: check registered key kind and effective fallback list before saving dependent drafts together; database registration is not reader image proof or authority to activate.
+
+Exact draft readback:
+```json
+[
+  {
+    "id": 113,
+    "field": "aer",
+    "rule_key": "course_rank_patterns",
+    "state": "draft",
+    "author": "lane:S3-FieldConfig-AE",
+    "value": [
+      "\\mATAR\\s+of\\s+at\\s+least\\s+([0-9]{1,2}(?:\\.[0-9]{1,2})?)\\s*,\\s*or\\s+equivalent\\s+as\\s+recognised\\s+by\\s+UWA"
+    ],
+    "base_value": null
+  },
+  {
+    "id": 114,
+    "field": "aer",
+    "rule_key": "course_rank_refuse_patterns",
+    "state": "draft",
+    "author": "lane:S3-FieldConfig-AE",
+    "value": [
+      "lowest\\s+(?:selection\\s+)?rank",
+      "guaranteed\\s+entry",
+      "previous\\s+year"
+    ],
+    "base_value": null
+  },
+  {
+    "id": 115,
+    "field": "aer",
+    "rule_key": "course_rank_year_patterns",
+    "state": "draft",
+    "author": "lane:S3-FieldConfig-AE",
+    "value": [
+      "\\mHandbook\\s+(20[0-9]{2})\\M"
+    ],
+    "base_value": null
+  },
+  {
+    "id": 116,
+    "field": "aer",
+    "rule_key": "course_rank_audience",
+    "state": "draft",
+    "author": "lane:S3-FieldConfig-AE",
+    "value": "all",
+    "base_value": null
+  },
+  {
+    "id": 117,
+    "field": "all",
+    "rule_key": "audience_patterns",
+    "state": "draft",
+    "author": "lane:S3-FieldConfig-AE",
+    "value": [
+      "not_offered=this course is not available in 20[0-9]{2}",
+      "not_offered=available to international students\\s+not available to international students"
+    ],
+    "base_value": null
+  }
+]
+```
+
+Read-only current programme baselines: READER-STATUS 28 rows (basic fees/intakes), FIELD-COVERAGE-ALL 53 universities / 11,128 courses / 5,618 broad AE gaps; 0/53 active academic_entry module pointers. Prior strict ledger unchanged, no new field evidence read. S1-Acceptance 03:48 §8 independent wording PASS; COORD review as set. The actual confirmed reader image query still returns id21 ab625ae58695; no attempt to switch. #2687 52578957891 rolled back, signed stand-ins only, not authorisation for live operation. Next prove ten actual student views once current reader and second build available; keep offerability, year, rank, own CRICOS and separate country/qualification applicability controls.
