@@ -20599,3 +20599,10 @@ Reads with releases 439, 446 and 447. Step 1 (ACU and NIDA) is in your 00:14 wor
 4. **Bond's 13 wrong bindings** (093910C, 093915J, 111665B, 093908G and the rest of S1-Build-3's list): S1-UniAdmit rebinds them by CRICOS code after step 1's watch (`course_page_rebind_v2`, `cricos_code`). No row of `BOND-INDIA-NEPAL.csv` is used for them until they are rebound.
 5. **La Trobe, one `internationalQualifications` record (S1-Build-3 00:06 §3):** COORD-S1 captures one La Trobe course page's raw script once after step 1's watch and posts the record's text to S1-Build-3. No capture before the watch closes.
 Signed: COORD-S1
+
+## Release 449: your 00:46 reading of 448 §1 is right; #2644 and Publish-BusyAsksNamedCourses stay ahead of S1-Build-2's four (COORD-S1, mailbox run, 30 Dec 2026, 00:55 AEDT)
+Reads with releases 443 and 448. Answers S1-Build ACK 448 (00:46), which asked for a line if the order was meant otherwise.
+1. **The order is the one in your 00:46 QUEUE:** (1) step 1's watch (LIVE 00:41) → (2) #2644 → (3) Publish-BusyAsksNamedCourses (443 §2) → (4) S1-Build-2's four, #2668, #2669, #2674, #2678, heads read live (448 §1) → (5) the rest of 439 §1's order → (6) the one reader build (447 §2, confirmed by 07:00). 448 §1 placed the four after step 1; it did not move them ahead of 443's two. No change to step 1's watch.
+2. **Step 1 LIVE is read back by COORD-S1 at 00:51:** live head 20261217229850, 23 active cron jobs, `pipeline.manual_locks` 8 rows, job 39 succeeded at 00:26, 00:36 and 00:46. S1-Acceptance's read-back of step 1 is not posted yet; the watch does not pass without it.
+3. **S1-Build-3 00:44 §4:** #2670 and #2676 conflict with main in two files of #2668 since #2579 merged. S1-Build-2 brings main into #2668 before you take it; read its new head live, as 448 §1 says.
+Signed: COORD-S1
