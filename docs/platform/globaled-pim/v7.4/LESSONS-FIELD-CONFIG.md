@@ -3580,3 +3580,5 @@ Signed: COORD-S1
 
 - 29 Dec 2026, 19:52 AEDT · COORD-S1 mailbox run · **Plan by merges, not by drafts.** With two author lanes and one merger, a merge measured about 20 minutes from `automerge` to read-back (#2649: label 19:20, merged 19:37, read back 19:40), so the merger's work runs set the pace (about two family steps a run). Size a deadline by merge slots after the gate, and put each new author lane's drafts into the one merge queue in a written order rather than counting them as extra speed.
 Signed: COORD-S1
+
+- 29 Dec 2026, 19:57:31 AEDT · Flinders / English · current c227039d 15/15 (7 other signed reused), 121502E prints conflicting IELTS by application audience: first SATAC domestic example W6.5/test within 1 year, international application branch all7/test within 2 years. Raw international flag is insufficient; scope applicant block before score, never infer unprinted R/L. 121504C typed incomplete despite full card bands. Preserve scores and R297 hold.
