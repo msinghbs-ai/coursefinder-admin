@@ -1,0 +1,5247 @@
+{
+"taken_at": "2026-12-30T00:37:25.99455",
+"before_rules": [
+{
+"id": 4,
+"field": "fees",
+"rule_key": "aud_markers",
+"state": "retired",
+"retired_at": "2026-12-07T21:01:33.306513+00:00",
+"v": "3e5edbd6152557dc5f501befa2c0244e"
+},
+{
+"id": 9,
+"field": "fees",
+"rule_key": "schedule_routes",
+"state": "retired",
+"retired_at": "2026-12-07T23:52:44.834575+00:00",
+"v": "d42d431dfe81cf0613f77fff11691913"
+},
+{
+"id": 12,
+"field": "fees",
+"rule_key": "year_sources",
+"state": "active",
+"retired_at": null,
+"v": "e9a333e5d57b8b7aea619553dc0c1ee8"
+},
+{
+"id": 17,
+"field": "fees",
+"rule_key": "foreign_currency_codes",
+"state": "active",
+"retired_at": null,
+"v": "0232ccb7116b96a413db9b6a6356b604"
+},
+{
+"id": 19,
+"field": "fees",
+"rule_key": "allowed_periods",
+"state": "retired",
+"retired_at": "2026-12-09T09:38:14.274346+00:00",
+"v": "2ef9ef496224751b7173d1e656a50295"
+},
+{
+"id": 21,
+"field": "fees",
+"rule_key": "on_filled",
+"state": "retired",
+"retired_at": "2026-12-08T00:30:22.95353+00:00",
+"v": "6414c600f06ebdba980fe031dc40b20b"
+},
+{
+"id": 23,
+"field": "all",
+"rule_key": "domestic_view_patterns",
+"state": "active",
+"retired_at": null,
+"v": "89d6f46c3f1ae81b3529ea0214ef2e0b"
+},
+{
+"id": 24,
+"field": "fees",
+"rule_key": "basis_patterns",
+"state": "retired",
+"retired_at": "2026-12-07T21:01:33.306513+00:00",
+"v": "ed787d50dd02375803243dcbc81051b9"
+},
+{
+"id": 26,
+"field": "fees",
+"rule_key": "aud_markers",
+"state": "active",
+"retired_at": null,
+"v": "f705acc59073a9ed8241f3338c8a7736"
+},
+{
+"id": 27,
+"field": "fees",
+"rule_key": "basis_patterns",
+"state": "retired",
+"retired_at": "2026-12-08T01:54:19.49797+00:00",
+"v": "b233562489a9f8d6164bccc550239810"
+},
+{
+"id": 42,
+"field": "all",
+"rule_key": "path_year_segment",
+"state": "active",
+"retired_at": null,
+"v": "1437d45162357ddc927b10c20ee7bd44"
+},
+{
+"id": 53,
+"field": "fees",
+"rule_key": "schedule_routes",
+"state": "active",
+"retired_at": null,
+"v": "5a4e3ce71669ef8beab2f8be57ed85d6"
+},
+{
+"id": 67,
+"field": "all",
+"rule_key": "cricos_code_patterns",
+"state": "active",
+"retired_at": null,
+"v": "d37cea9ecf05bd0aa67985a070db5ca1"
+},
+{
+"id": 68,
+"field": "all",
+"rule_key": "language_path_segments",
+"state": "active",
+"retired_at": null,
+"v": "27c12b76a58b386620809fdfee96dca9"
+},
+{
+"id": 80,
+"field": "fees",
+"rule_key": "on_filled",
+"state": "active",
+"retired_at": null,
+"v": "97554c0234a67756c82ec02261fa2f1a"
+},
+{
+"id": 83,
+"field": "all",
+"rule_key": "scholarship_vet_levels",
+"state": "active",
+"retired_at": null,
+"v": "68abdfdd9f46653d9a69f1e35e232f30"
+},
+{
+"id": 84,
+"field": "all",
+"rule_key": "scholarship_level_codes",
+"state": "active",
+"retired_at": null,
+"v": "904872090148e41f674f39df73279cc4"
+},
+{
+"id": 85,
+"field": "all",
+"rule_key": "scholarship_vet_exclusion_patterns",
+"state": "active",
+"retired_at": null,
+"v": "9599fdce6398f8365328a1e61e52acb4"
+},
+{
+"id": 86,
+"field": "all",
+"rule_key": "course_code_patterns",
+"state": "active",
+"retired_at": null,
+"v": "d751713988987e9331980363e24189ce"
+},
+{
+"id": 93,
+"field": "all",
+"rule_key": "read_order",
+"state": "active",
+"retired_at": null,
+"v": "5a4e3ce71669ef8beab2f8be57ed85d6"
+},
+{
+"id": 96,
+"field": "all",
+"rule_key": "offering_release_bases",
+"state": "active",
+"retired_at": null,
+"v": "5ba8d69387f65ecf2c5f4ee1a137f4dc"
+},
+{
+"id": 103,
+"field": "fees",
+"rule_key": "basis_patterns",
+"state": "retired",
+"retired_at": "2026-12-16T01:34:08.845307+00:00",
+"v": "a90c5d1762911fd435ae7e89dae4142b"
+},
+{
+"id": 110,
+"field": "fees",
+"rule_key": "year_disclaimer_patterns",
+"state": "active",
+"retired_at": null,
+"v": "d751713988987e9331980363e24189ce"
+},
+{
+"id": 130,
+"field": "all",
+"rule_key": "official_link_bases",
+"state": "active",
+"retired_at": null,
+"v": "5ba8d69387f65ecf2c5f4ee1a137f4dc"
+},
+{
+"id": 167,
+"field": "fees",
+"rule_key": "period_patterns",
+"state": "retired",
+"retired_at": "2026-12-09T09:38:14.274346+00:00",
+"v": "d751713988987e9331980363e24189ce"
+},
+{
+"id": 168,
+"field": "fees",
+"rule_key": "allowed_periods",
+"state": "active",
+"retired_at": null,
+"v": "b708370018679ae62f45048aa6b6740c"
+},
+{
+"id": 169,
+"field": "fees",
+"rule_key": "period_patterns",
+"state": "active",
+"retired_at": null,
+"v": "12ecca879c97ef2587be0e389647a998"
+},
+{
+"id": 175,
+"field": "fees",
+"rule_key": "schedule_amount_cell_patterns",
+"state": "active",
+"retired_at": null,
+"v": "f77334d7ba63a4881756a17b1b6f757f"
+},
+{
+"id": 176,
+"field": "fees",
+"rule_key": "schedule_amount_range",
+"state": "active",
+"retired_at": null,
+"v": "3d4bd6bc88936f2751531e29a6ae951f"
+},
+{
+"id": 177,
+"field": "fees",
+"rule_key": "schedule_exclude_title_patterns",
+"state": "active",
+"retired_at": null,
+"v": "f37b9ce3c3c125f2a2098f502dc89d9d"
+},
+{
+"id": 178,
+"field": "fees",
+"rule_key": "amount_forms",
+"state": "active",
+"retired_at": null,
+"v": "f8387e42c30978d163a4ee996b160ce2"
+},
+{
+"id": 182,
+"field": "all",
+"rule_key": "layer4_field_map",
+"state": "active",
+"retired_at": null,
+"v": "6ffab5de48783202f19ca7145766b8ea"
+},
+{
+"id": 196,
+"field": "all",
+"rule_key": "site_fingerprint_markers",
+"state": "active",
+"retired_at": null,
+"v": "717361487bb133232b380f7335093591"
+},
+{
+"id": 197,
+"field": "all",
+"rule_key": "site_fingerprint_ignored_templates",
+"state": "active",
+"retired_at": null,
+"v": "ce48c91ec58dab3b7ed04e0ce090a4ff"
+},
+{
+"id": 201,
+"field": "all",
+"rule_key": "scholarship_maximum_patterns",
+"state": "active",
+"retired_at": null,
+"v": "266637795e68d29d3e8e81946d48764b"
+},
+{
+"id": 202,
+"field": "all",
+"rule_key": "scholarship_range_patterns",
+"state": "active",
+"retired_at": null,
+"v": "ca5a13761db18e6976eb00f3c5b2062a"
+},
+{
+"id": 261,
+"field": "all",
+"rule_key": "scholarship_international_patterns",
+"state": "active",
+"retired_at": null,
+"v": "0822c61e66053d2203a762730b9f6db4"
+},
+{
+"id": 262,
+"field": "all",
+"rule_key": "scholarship_domestic_patterns",
+"state": "active",
+"retired_at": null,
+"v": "799294be488b1d0261f8e0d30f8c8f84"
+},
+{
+"id": 263,
+"field": "all",
+"rule_key": "scholarship_audience_negation_patterns",
+"state": "active",
+"retired_at": null,
+"v": "f616c7641e7b1375e086daca8db8c52f"
+},
+{
+"id": 264,
+"field": "all",
+"rule_key": "scholarship_full_tuition_patterns",
+"state": "active",
+"retired_at": null,
+"v": "cd048c6040208bbb9dc4273f5c149601"
+},
+{
+"id": 332,
+"field": "fees",
+"rule_key": "autobuild_label_patterns",
+"state": "active",
+"retired_at": null,
+"v": "cbf3c48307b649f9661dbb28fb7726e9"
+},
+{
+"id": 333,
+"field": "fees",
+"rule_key": "autobuild_exclude_patterns",
+"state": "active",
+"retired_at": null,
+"v": "04e11b0746ffc5cd69f0f37663edf31f"
+},
+{
+"id": 345,
+"field": "fees",
+"rule_key": "basis_patterns",
+"state": "active",
+"retired_at": null,
+"v": "01211f63a9966c0c57496fb054c0a278"
+},
+{
+"id": 361,
+"field": "fees",
+"rule_key": "first_year_patterns",
+"state": "active",
+"retired_at": null,
+"v": "0945e9d4b40fd4a882de2f85bdf5ea5e"
+},
+{
+"id": 433,
+"field": "fees",
+"rule_key": "schedule_range_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:37.551184+00:00",
+"v": "a643b2b3085c36c769fd82c59464c4fe"
+},
+{
+"id": 434,
+"field": "fees",
+"rule_key": "schedule_amount_marker_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "daf97debfb468afcab57df77bb8c7664"
+},
+{
+"id": 435,
+"field": "fees",
+"rule_key": "schedule_heading_fee_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "9e46acb99b5d7fb174d15fc8e047f51c"
+},
+{
+"id": 436,
+"field": "fees",
+"rule_key": "schedule_heading_audience_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "96694c601963e8614511bac1b4c27cc8"
+},
+{
+"id": 437,
+"field": "fees",
+"rule_key": "schedule_period_heading_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "a4411a9112b5d2379f593636a3ac7111"
+},
+{
+"id": 438,
+"field": "fees",
+"rule_key": "schedule_table_end_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "f35a0ad56b80a58df85999a7f9682cb6"
+},
+{
+"id": 439,
+"field": "fees",
+"rule_key": "schedule_inline_amount_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "7d22d44ffc2abef98230d7d7a8a2030f"
+},
+{
+"id": 440,
+"field": "fees",
+"rule_key": "schedule_amount_footnote_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "06779182ce19aa96df9fafa0602807b8"
+},
+{
+"id": 441,
+"field": "fees",
+"rule_key": "schedule_bare_amount_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "12cbc8cf09c6ed8b5e7535753970c142"
+},
+{
+"id": 442,
+"field": "fees",
+"rule_key": "schedule_bare_amount_prefix",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "597137400bacbbe8359ab77d07068481"
+},
+{
+"id": 443,
+"field": "fees",
+"rule_key": "schedule_amount_unit_patterns",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "431600ec91676156e3a0fc142b03e691"
+},
+{
+"id": 444,
+"field": "all",
+"rule_key": "month_names",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "0f9e7cf9bbead4808c619dff534b6e69"
+},
+{
+"id": 445,
+"field": "all",
+"rule_key": "month_abbreviations",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "7f79b7a569d6dd9ad46c3db783f63a27"
+},
+{
+"id": 446,
+"field": "all",
+"rule_key": "day_ordinal_suffixes",
+"state": "retired",
+"retired_at": "2026-12-20T17:26:48.073513+00:00",
+"v": "dba22e9e990207e1af220dfa98ed4f79"
+}
+],
+"before_fees": [
+{
+"id": "0041cba6-a849-4f3e-acbd-9b3c21b44bd8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 32552,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "007c733f-5807-43f6-9906-69822f5c535e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "00b7a866-770b-47d7-8314-4cb338109a8d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "00c37c75-bfea-44c5-b50b-0a5f08a97077",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "013a7df6-a621-489a-8391-a35567f40793",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 200,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "02766c5c-596f-4809-9ab9-02de00f68f54",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 100080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "02ba003c-eb1a-443d-bbb5-7392d5398354",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "038f9528-fdca-4ded-a6a5-f9002dd695ca",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "58d0b028-e850-4aec-a30c-0b4bdc81028e",
+"amount": 41880,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "03f3bdb4-ced8-4d3c-878e-7fc6e1a73e74",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 79344,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "03f7f51e-719c-446e-8fe0-8e0cfdf83549",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 34256,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "04a3f909-5e0e-42e4-b61c-bd5931847789",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 88672,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "04fd89e5-83da-4753-ab42-7e3447aefa0b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 145364,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0505c586-5fe1-4991-ae94-c6d79592c6d5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "051d1642-16eb-45f9-a84c-374e7faf3d6a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "c01a8ec9-7d61-4ca9-99af-a4cce3e75805",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "05b3f522-7b45-4be6-a05c-4a2e6ab52ebb",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "05c07eae-7295-470c-b98a-d5950a01179c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "05f5b073-ebe8-4ba1-b22d-ed48832a0ba9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108304,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "063e88cd-7cfd-4004-8024-a440b644be30",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "065008cf-7e76-4ca5-8c8b-f526b9c04a88",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "06e7ec59-c3f2-491e-bb7d-9a0c1671d1b1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39240,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "07e25110-2af5-422a-9483-b3b7270207e6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "094ce58e-6232-40a5-8fc7-9b443b268c21",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0aae541f-f78b-4998-bd29-c33c31868bba",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0b0c5f71-9857-4779-8bda-b9166e37e192",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0b3747e8-6232-496a-aab5-2f9953b21967",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 217780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0b677dba-b604-4fbf-91a2-3988577d4089",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0bd76e49-34a0-4d85-a52d-21dcfc7b5808",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0c2d7628-00af-4642-8dfe-13836e4685c5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "0d035028-1651-406e-bdc7-b3c663ce8da1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0d3c6074-94c4-4eff-b7b1-6f1e4b1672d5",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0e64ec11-64e3-4107-92e4-75d29f05c837",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0e93ba46-e3df-41e2-98b2-82626003daa1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 152916,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0efc585a-2398-43e3-9c9d-b8606933aaca",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0f32716a-f5cc-4f1b-8fec-69a1ace7517f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 166258,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0f3f9cd5-e1aa-4a47-97c8-b56e43789fba",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "0fe57e8a-7072-46f7-995a-37e304f010ca",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 29224,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "106d4be1-6698-405e-96f1-d2373f47b485",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "10c57ca2-4ecb-48b5-8218-4648c31aa4fc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 550,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "10ef1089-782c-4fb2-ae3c-4cf88234e38d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "113be03a-c35f-4c6a-b1a5-5f248bb248b0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1260e811-0bf8-45f4-a99b-082887a9b511",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "12a40869-cee1-45a3-921f-99347a0b50c0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "12f5f37b-cb1b-48ba-ab16-61e2ba4513bc",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "13153981-533b-40be-aa63-66abac819a88",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 173565,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "134f3244-a4af-4c7c-a1ac-b5eba8331ca2",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33360,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "135eaa28-0b25-4788-9cca-a1f7bbadda60",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "138c4a85-99e7-48ad-ab18-fb9070bb49ac",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "13afae2c-a3d4-437a-8fab-bd755261ce19",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "13d390da-a26b-40e9-99e7-dc1405d876a5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 11060,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "14692fec-6f16-4168-a659-242e5d57c9ca",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 37024,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "14e33141-58d2-4de0-97cb-b276ddda7459",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "14ea3b24-a615-4731-9904-968f484b7737",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 183120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "15055d15-a550-4696-84a4-11f813186589",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1586baec-6215-4f97-9c33-6371d273f5b6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "15f30709-e8b7-46d2-a65b-00a979140201",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 144064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1643fe6c-f30b-4ab1-93ca-263df85cbb1c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 73248,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "16866640-1836-429c-8df8-2417789b676d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 38264,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "169461cb-79e6-497c-8eaf-dc84019cb50e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 68144,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "16ff56b1-602e-4f8f-9759-2376f6cb3a8c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 54120,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "1716fcd4-00a9-42fd-8c1b-4c6b2d86fba0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 101080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "175e6cd3-05a7-49b5-8ff3-3b1e017583b4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "18afbb5e-1996-4787-8c4b-6fc80fdfd490",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "190be58e-2194-480d-a5e7-2d4bdfe7a1dc",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 63540,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "190dda38-0d86-475c-a160-299be8c6f64d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "1949b20b-7fc4-44b3-a397-37703cc0ce34",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "19dae163-05ed-4802-b7cd-2660744daf91",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 94816,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1a5cac87-a0b1-4e87-8948-a98036451d4c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36016,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "1b167f8f-da78-4ea1-82de-7518247894a6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "1bb26f3c-9a35-4c42-9bf3-82815981f2b2",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 178271,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1cfb7ca5-327c-42e0-97d5-7ed059522d0d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1d3d44c6-dc42-4fab-95aa-807d9f3688ce",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 77328,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1dc0263d-1789-4f86-a398-11ae4e8b6272",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 37024,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1e193961-1751-4a6f-8572-6063634399aa",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1e76e5b4-9ad4-47d4-8428-d605bce6d9d9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1e9d7c4e-8964-4ad0-b762-59e156ddb537",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1ec09313-db1a-4166-ba55-3f6ac9070a15",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 36624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1ecfc2f4-f447-492e-8aeb-5c43e406fd85",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "58d0b028-e850-4aec-a30c-0b4bdc81028e",
+"amount": 41880,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "1f1c353d-54bd-49a5-864c-af6350b7fe54",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1f1dfd61-4f78-49d4-9aec-803022d8fad0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 114712,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1f676e52-38e5-437d-93ee-132be8de5a29",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 32952,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "1f90ee98-94f9-4727-a9b0-30a16afe527c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "20d79bdd-6ff6-44da-a4bb-92af2ebb366a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "211a4f56-031b-4896-ad43-cf88ee07fb23",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 144064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "212fab5a-5ed4-4404-8950-3d64363e5117",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 134740,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "22109006-1588-41b8-acca-456874ccfe48",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "226c9d52-214d-4685-9e38-c73ad8420ef8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 74048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "239e13f7-38d2-40aa-9916-56687c7e347f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 73248,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "23b7b509-913d-41fd-b097-40602ce0a6fa",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "23c0fe07-902f-4ed5-82ba-0f0548fb92f1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 134740,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "23ca0a8e-3782-4aeb-968a-f5b03e36fde6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "24381e92-de68-4ce3-b4ac-6faf55317070",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 101080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "24adcd02-05be-4b00-b180-eddb94b9116f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39240,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "26607633-975a-4c84-91f2-628b175b5cac",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "274192b2-5688-4a30-a3c6-44960a471a03",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 94016,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "27ad96b9-b86b-405e-bb62-52ffceec05ca",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "27ec6658-c8f4-4144-a5fd-487953b192ef",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 110872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "27f2e1c2-9cbf-48ed-acfd-b6be6bed2eb5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 114712,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "28e9a1a7-266f-4aeb-a3c2-fbfab02dd28e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 21400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "29057e7c-d664-4526-be72-00ed0a9a8030",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "294a7cc4-4199-46bd-9135-0a89b89974f6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 110872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "299db638-411e-4f5c-aa1d-0a1ee942063d",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "29af4f42-718f-45f4-99db-ea4452be8b30",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2a035a81-9246-4694-8524-3e683dba4cbc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 72336,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2aa47dd5-ffe9-4d1f-9eaa-d95634a3f05d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2aaf30d8-b53b-4f71-af19-8f846d5536d9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2ab13858-2a4d-4a22-852a-8911064e9a58",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 133440,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2af4d0cb-197e-4425-888e-4af779b42c12",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 100080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2ba1f631-3900-43f1-af11-cb047b49f7ff",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 164808,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2bfa456d-7352-4307-a9b3-81e65fce8eba",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2c17c19f-996f-43a7-af7f-c2662473ca4f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "2c8abcd6-4719-4c55-8eee-cc9115a66a7d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 173565,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2c9736dd-bc85-4b2e-b87f-1d996ff28033",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2cac7070-1e7b-4be4-8aeb-d37b39a05308",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2cdf336d-a82c-44ec-bbbb-79b32a1c6203",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29224,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2d907a34-73ed-4b16-86ca-8c772ca27c86",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2dc1538a-c01f-4f6a-905d-1781d1600119",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 55486,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2dc2c9de-cdec-4ba1-8ed7-2a477ae0ef1b",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2ddb7159-b1f4-45e2-95d7-53845b1db1e5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "2e52d79a-cbb8-4528-977a-e357ef164e4e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2e74dcb3-aaf2-4c8d-a21b-5c806d4896dd",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 34656,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2f3e7a40-5bb3-4c07-bc74-63fdf6f9a07d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33032,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "2f404fce-32ae-4c10-96f9-108b91b56e1c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "2f4749d7-930d-4cc9-931e-99316c209325",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "d16a40a3-1a51-45c4-82fb-2bf14b843d7b",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "305c7e16-35c5-4b53-ba2e-3562b40d5746",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 29224,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "30d1a1ce-c96a-434b-8a5a-99aa017b723e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "311072cf-4c87-4609-ab81-9cdeb8938116",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 120016,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "31d779b2-ea4d-42fa-983a-6d70efb02826",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3221d5e8-c4f9-469c-b6c7-f6c070c2a9af",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 134740,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3273eeeb-18de-4bd6-9fb1-3e025fdead88",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3287229e-9106-49d1-baab-c0dde6326f9e",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "58d0b028-e850-4aec-a30c-0b4bdc81028e",
+"amount": 41880,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "329b04e1-59f8-44e0-a1b8-a9194b228d29",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "32bac126-a5db-4efd-a3d4-454cfdae41f4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33360,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "32c09a91-d21e-45e3-9db6-dabc36223a36",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 133440,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "336c636f-8c94-4c62-ac55-c14a25c886cd",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 217780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "33840a40-46aa-46f2-94fb-923cb1fc97ea",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 200,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "340c3fa8-6f6d-456c-8ced-e37a5f86bd29",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3531be10-3061-49a6-9d6b-310d5ec0c89c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3610f33b-0c34-4572-8051-418e0569953b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "3626e81b-2ba3-4ce3-b665-12163e8f6569",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 145364,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "363705cc-8471-430e-b82c-f0aabdea176d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "36377339-1cb0-4263-aa6b-349b6b5149fb",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "36c0091f-f1ea-4106-8c1c-5dcfad8e27d8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "36d30015-baf7-42ad-b1c7-9364f5bb46fc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "36e3891e-15e6-4708-af3e-b6c1182ed935",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "379b9a53-b547-462d-9fa2-448eb5da4419",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "37a73b32-1821-4736-9c1f-ef4e958dbb17",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "37ae2dca-a757-4bb5-b9e0-a6672b0afd29",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "37c72b81-9497-41d6-bcfe-0d07544b8d17",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 74048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "37cbbd9b-cc88-4ce4-9191-244161f96b22",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36016,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "386e7f33-954c-43c1-8067-9880ab2ee196",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "38707f8a-3abe-4fa4-bbb2-e67879f98303",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "38df0275-7da8-446f-a74b-67f099305bbf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 116896,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3942fcec-10b6-4ccb-bbed-2caa4c93ba40",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39240,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "3962527d-8a61-4de2-8594-dae8f0566d24",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3a2e8b7d-cd72-47d2-97b0-b4c8f5b5f421",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3abf70f1-f77f-4701-a6df-95daae8c95d9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3b4c31fe-ce17-4f38-a44c-6147f67d09d7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3b7eb981-585c-4b1f-be9d-3c99816ef9a1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "cf69fa56-3fc4-497f-94e1-89b5c32f0e52",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "3c849bcb-817a-40ba-a14c-92f99db89930",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 101080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3cd4b537-c840-409e-b088-b5836efb1fd8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3cfb1733-9425-4ea1-a73e-da856fc69e32",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 144064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3d3aa9e5-8eca-4edb-b6c7-dafb2c1756f6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3d6f5b93-5b2c-4ca1-ae7d-f829b168f337",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 32552,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3d95a6b1-c045-4f1e-ae86-a9298ccd87cf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 66064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3db7e38f-8447-4e69-b98c-9159d9b83b4e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3dc90394-4274-419c-b5d7-35898769edc4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3ddc37ec-7758-4c64-a89e-d0641b5cf46f",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "3dff8725-0e0d-4d1f-a698-4815abdd8c47",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "3ed023dc-138a-4c4c-81f7-d4243b529801",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "3fc6c5b6-dbf0-43d7-9c63-ee9a4b03ba4f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "3fee601c-383f-4069-802d-5bbcec45053b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 119352,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "40b93adb-c117-498d-91db-9fa01ce30b5d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "8958f20e-755c-4e98-88fb-fc816438df3d",
+"amount": 39672,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "40cbf78e-1d73-4a79-b187-96f04e85aeef",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1450,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "41547eac-3305-4488-9b03-6f04a60e11c3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 184570,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "41aa22d6-d81c-493b-9311-9cb54917600d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "42670162-d600-4761-b69d-d97a20fb9338",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 216480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "429bbf27-1600-40c3-a507-18dfc3bb770c",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 63540,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "42b230ee-cf6a-464a-af14-aae8a288d243",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108304,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "434f73c7-9a3e-46af-915a-165e556473d4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "435fd9e7-3604-4106-a475-bb367a8d136f",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "43bc811a-4791-4d70-974f-c2144bad82bb",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "444a16f8-b574-427c-8156-59daa6b55686",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "45fa37e3-bb63-442f-b961-47be3bedd298",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "46111460-ab7b-4b60-badf-315b289a38e5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 29224,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "461fede2-75f3-4bc7-baf3-f4f3c6a630a6",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "465eb6ff-3d88-4105-a4d6-1855c66f136b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "46e1cb8a-b94b-47c2-ab29-11a95ce35428",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "47dc9244-d620-4bfc-ae1e-5e2062a414a0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "4886c71e-f38c-47b7-a231-911cfd68f805",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "48c8332e-f96c-4746-b1a8-f4d8b5b8d7d4",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "58d0b028-e850-4aec-a30c-0b4bdc81028e",
+"amount": 41880,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "497b84ea-aefa-4d18-8e1e-24912bd9fecc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4a629f06-f80e-426b-be32-d08e8f536d20",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "4ad6976f-de9a-498c-a403-f6b22bb21119",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4b63cc67-d06c-4811-b3be-26fd2096e57c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29224,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4bbdcef7-e9c1-4837-bb45-4327386ad342",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36016,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "4bdaa210-2b0d-427f-baf3-59b39b7494a0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4d12a483-bb12-4363-984c-f9a98d91c472",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4d188a3c-4abe-4218-b203-22cbdc48fb5e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4e2f442d-055d-46ec-bf07-a03051bd030f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "4e4afe7f-698f-4784-b066-92fb9d0aa887",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 133440,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4fa01538-da6a-41b3-be8c-6d5018417b75",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "4fbf0e8b-6a17-4bbf-9ca6-332d300838a8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "503bb43e-5dc7-4a6e-952b-4e38cb7b878f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 159136,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "50f1eb52-7e3d-491d-8a40-b05897f25bcc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29224,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "51416b5a-1dc8-4209-94aa-99821dccef09",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5199f47d-dbca-45ad-81eb-c986df43d2e0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33672,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "522221ef-79c9-4e83-ada2-449bd62ff05c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33760,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5339b804-5b90-48eb-ba7c-7bc33fa94b11",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 178271,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "533aab18-3062-40bb-830e-ad5f889b98b1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "d814008d-aad8-4b97-8250-6469638a85bc",
+"amount": 35768,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "5451f6df-1ce1-4669-8a75-a3543e4d27ee",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "54554d7f-f6a2-4d3e-af99-5d095df4fdd7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 101080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "54c1a18b-2819-4ba0-9e7f-3b2bd881c55e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "55901bc8-5dc6-4e01-89b2-5f30e99840d4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "55a32dbd-f90e-4416-bd5e-d06e1339e525",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "56b7aac6-1053-49e4-ab07-781261e1bd26",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 110872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "571228be-98e0-4ee2-a677-a5027a06ecfc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5753eaa9-b4f5-4709-b564-964498f2cbfc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "59023f26-49b9-4147-80d0-b8e37555df62",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 133440,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5929df33-c3d6-45c5-bcfb-a411b9a6a12f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 21720,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "599e4c60-0619-4247-8488-895aba1c647f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 78480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "59cb348d-53df-4c18-a71a-3d7b179cabec",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "5a083075-cb23-44a4-ade3-e385c941ba34",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5a94f448-269f-41c4-9bde-72ae2edb15d9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 32552,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5a987640-b9d9-466f-b2cf-df1dfd5c73e8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5cc2fa65-1f3c-4cc0-a049-e5809121742d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5ced3221-6ef6-4d86-964a-b3e6e1880e7a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5d859354-7e29-4f2f-8880-d7f73da3784f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 73248,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5dcca0a3-c982-4ca4-a56e-ebf6d233c614",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5dcef3df-5144-44cd-b46b-4e098948c466",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5ddcbfc4-ec2a-4cb8-ad27-fc760f0a28b7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5ea248c8-427b-4850-9e8a-f7c7c39d84d6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5f813348-bff5-4dac-99c6-356158ce6f42",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "5fef986e-7387-40c6-88b4-d4ba352fe131",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6191d849-cb2b-49cb-8323-659ce891b130",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "61ac7b9d-8a31-418f-bd5c-d7f3a0b153ba",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 37024,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "62066060-ea78-4607-8b07-9cdd1cfa2970",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "62bae34e-7481-4c98-87a8-c1b3db7f7d39",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 217780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "62f2c297-2f1f-4104-8594-42b28bafb1c7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "63540b1f-cadc-4f90-a35f-13734c949fb1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6387e511-a524-416e-9454-09a6f3ebe06b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "64871fef-760f-4b6e-80a1-59e700d3f545",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 216480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "650d1396-9653-4f3d-aff7-e706f35cdd99",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 34256,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "6539bc2a-3efd-4b15-a87a-c2f69f8866b0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33760,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "658ea58f-6848-419b-999b-a90fae6dab95",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "58d0b028-e850-4aec-a30c-0b4bdc81028e",
+"amount": 41880,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "65da7795-744c-4192-82e0-83aafa1d84c5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6631eba2-6376-4237-a15f-a9f128f7264d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "667fbb49-eb78-428a-8a19-16503c9e4d5e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6687f82d-830a-4b6c-8891-593978c6f36d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "679d1c68-c56b-4544-ae0e-07d6143b05a6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33760,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "67b6cb7c-4b15-4066-b1e5-9d39666506a4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "ef9a3773-2c5a-42e4-b775-54ace1c8c06b",
+"amount": 29224,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "67fea76d-1c9d-43a6-a1d6-77873ab4aea0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 145364,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "68301d03-2a91-450b-80e8-2e4ce17a78b4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "68a366ac-1f93-4be3-8624-1330b97e38ae",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "d5b5af23-2ffe-4017-bd40-053c40384c80",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "68f9b1be-a60b-434f-b7fc-0e15e334b219",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 134740,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6912b93a-ddd5-4ce9-9426-23b3f6b69e81",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6a0a5f6e-f016-47f8-8859-3704aa8a6015",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6ad3ea8c-48e5-402f-aa10-0fde1c83872c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 134740,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6c2553ec-5735-49a6-89ae-de2316109573",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36016,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "6c30bf8c-7261-4125-b2cc-2e0481ce847a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6c5f03a0-d927-418b-a99f-2116545ca521",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "6c761908-9964-4ff2-a9ff-0a0acefe3729",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 38264,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "6cb5c50e-747e-4f57-9a25-fa4b067f639c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 21000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6cc33053-2c91-4737-a728-790a983dd340",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6da0ea99-e298-4f85-8792-98988d8b20b8",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6df9926f-8d06-48d9-85c7-ab234233c398",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 10860,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "6faa392f-0f5d-4551-9b54-ae553b1b295d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "6ff21139-38e5-48b3-ac1b-1b866fb8efe7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "702143d4-e731-4843-a0f1-c9c72d2bed28",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 110872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "702cc9ef-5c3d-4b71-8e84-da8989a0714a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 19620,
+"basis": "total",
+"fee_year": 2027
+},
+{
+"id": "709cdebb-88fa-49f4-9ea8-e8a98bffdc82",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4042b10d-1877-4250-9158-72ebf0825d2a",
+"amount": 21000,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "70e89c30-c3c2-46bc-bebe-5a13aa6af8a3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39672,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "714dcaf4-aca6-40c9-86a2-15539cb76392",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7175f4e4-6aa7-446c-8170-1d373ab79a63",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "71de3e36-a249-4982-8d86-2f5fe64402cb",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "726bc273-0faa-4c9c-b86a-3b2003a89aac",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 217780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "72ab2ad5-4ffb-4f3b-8e3d-d9f29641b851",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 145364,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "72bfd878-09cb-45b1-a3c6-cbcfea89c073",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 144064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "72d92baa-5b40-448a-abb6-22c4f4889306",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "73a8eab6-10e1-4069-a908-840bcd8de063",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "73e52897-26cb-48e9-8cb6-785c21dee361",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 72336,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "745f40c5-d8c4-46f8-b1be-4f49d2147094",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "751e2709-f2f3-4011-aec6-f64ed0c4b4cc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 100080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "75384d97-a50e-4924-91a9-d75a18a0c10a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "753b2c38-39cd-484b-86ef-19ce16dda83f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 39672,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "75ca9962-6f2e-4b48-a26e-ffc795649b3f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 113712,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "76c8e704-26d8-4b8f-8540-23d75671e6b6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "76d86420-a914-40a1-bb32-0323fc0b95fc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "77ce0614-1c79-4b98-9bd9-2e4be49beffc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "c12c55aa-30f6-4bae-9d33-e0292e179b45",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "782aae52-aa4d-4375-8a49-76f0721bfcc3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 67344,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "786bc7e3-1014-439a-b3c9-3c3a03ef8fff",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1450,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7873b021-2af5-4e53-986b-e88b5cc7e982",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39672,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "79368c9d-65f2-4e30-a653-90583076bd19",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "7a3608b0-570f-41be-9d3f-fd8f85e08daf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7a3fc773-2369-447a-8fa7-b756c37bc288",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33760,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7abc8cf8-f7fe-4a44-b4a3-aea079f39909",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7abff749-82e2-415d-9e67-2afbba287c19",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7be3dba5-840a-472d-9a6c-da17a1d35657",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 37024,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7c39c2e0-c148-429d-b41c-961ae6735ece",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7cd9b291-2ed8-4a99-adf6-ab2c62e7d192",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7e1fdc74-b324-4468-8127-0c8a3bc0caa8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29224,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7e6b7582-b480-4fb9-a66f-64d8056e4a40",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "7e714f7f-0352-42b5-9294-52bb5aa5e8fa",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7eb41d67-d65b-4a1d-b0ca-53665645ddfe",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 79280,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7ee0e2fd-8dbc-4f89-920e-7ccefa5437ec",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 11060,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7f169400-8a25-445c-a107-095d3db5eee1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7f33d8fb-ac9d-49fb-8cb5-c55997a4ad8a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7fb7fdad-3d44-421a-83ee-a3d3ab8ff326",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 64140,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7fe88e77-c2f3-4deb-974f-92296941c183",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 101080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "7ffcc934-4d04-4bf2-9047-306ed3db903b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 21720,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "8037d2bf-c10e-4fa2-9647-8118ab72d436",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "d8611eff-bb09-4bc5-a93c-60fc5684fcab",
+"amount": 35624,
+"basis": "annual",
+"fee_year": 2026
+},
+{
+"id": "8103191b-4d0b-4f94-b5ae-00fbb246dbde",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "819369b1-1278-4a3e-a194-7eb34d37a982",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "81b38a08-d8a6-4143-a0fb-b8a862c444cf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 160436,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "824dd9a9-a10c-4cfc-925d-09743a49a938",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 40072,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8308b5b2-204f-4159-8562-356124fec51c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "831cce09-dd4d-4ac8-8167-dc84c2632fac",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "83a7e479-384a-4246-a811-9834b4e4e1b5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 78480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "83fb0fbf-11ba-4ced-b61d-f3cf4f68f77b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "84fd2839-6e0e-4c21-a8eb-39a7de809543",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8557209a-41c1-4d4b-9946-25eccaccc76e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 35768,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "85a85eba-3d5c-4829-9f96-53e73e273334",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 100080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "85e1ef2a-5597-4dbd-aa60-f9e71d6bf72c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "86894dc3-a513-406b-986b-7c83a951e7aa",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "86efa511-9dc2-4a9b-86af-8e24446a8084",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 36624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "875e7c29-40e2-479f-866e-7e4fa9454507",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "876c77c3-e124-49b2-941d-f16941d0b5ad",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 15780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "89e844f8-f3f2-461b-84ab-705935977ac0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "89ea7a52-7c60-480a-af65-88d09ee07f4c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8a40c474-61eb-42b6-9849-3df3d8e9fc42",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 66064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8ae93efd-4ccf-4153-b18f-6c452fd8ce1d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8afdfbba-a6a5-41ab-81c5-8c32ee39d866",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8b2575f4-9169-4740-a84f-faef4c96b04a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 54936,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8b49aea3-889c-4e37-bcc8-f1bde1ac2e74",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8c067fd1-a4ab-40b0-b486-31113ffa6751",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 74048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8d15c0e4-70df-4cf2-851d-b64c77d39a24",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8dd0cadc-6311-458d-9365-1d38ae297519",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1450,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8e7269df-3efb-4405-b9a5-a56bf534d8e6",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8e8d50f3-0438-482b-9f86-cb889b384bc5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8e8f9c7a-9bab-4ad2-9331-99de801a698b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 151616,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8ed3efaa-7d1e-405e-9c02-ebc8eb0b603a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8f3b69f7-6949-4057-a9d6-09356bb95c71",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "8f94fc9f-0de3-4630-afc4-3884de5fb04f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "8fcbaca3-56a0-4ff1-86e6-059860c29d4e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 10860,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9029dcda-e009-46bf-85ea-86ad70a234e3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1450,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "906c1561-a5ee-4b68-89cf-ada99e0880e8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9199b489-a077-4583-ad8f-b5ef4e60af65",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "92240efc-06b9-4be4-be0b-8a3d3edc97ef",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "92507c47-5621-41ad-89a3-48c8aaa9adcd",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33032,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9267b0ef-068a-48a7-8453-1c5781fe450c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 200,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "930422df-4d1a-4417-b5e7-1c9935c4a177",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "930c6071-d8d8-448f-8175-1b2ae957c9a3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "93830a3f-8a72-4ab6-853a-f45b24d27dc9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 120352,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "94db2fba-e70a-4583-8e5d-256e4ebfc7e0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 217780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "94fd3077-fa0f-43f4-aebe-fab13ae3a25a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9592c175-36d6-46df-9fa6-5d9beadba304",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "95cbe95f-47d2-428c-b983-6278f86e68dc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "95e9f40b-5524-4d8f-8123-c208084a2d45",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 73248,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "97180cc7-e138-4d43-a75f-6aa82cf2d916",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 32952,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "971a6bea-1fd5-4552-9203-eaddac365be8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "975eab10-9680-40b1-9454-89c7cabbbbb6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "976c380e-224b-4910-9a29-04f7bc67f091",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "97814403-4961-4f31-9cc8-0b24d2a3ae69",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 38264,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "979465b7-fd85-441e-8d81-4763b95edf79",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "97afbb54-af28-445f-8053-6d6aea02aea8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "98abf036-508a-49db-b6fa-534162e23229",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "99eab7fb-1018-40af-a286-431d8ce2a777",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 217780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9b8c5cdb-2097-4bed-8429-58f9801dfe18",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9c4acc95-b1c9-472f-a2ba-1663ff8fe5c3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9c825e00-960d-473e-899e-8696b94a772e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33032,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "9dc0c82d-95ff-4f62-b155-71807a9cabdf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 47008,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "9dd5a38f-beb8-4c81-9f48-46f272decf8a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33760,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "9ecb7421-9701-4d95-883f-36326d7b8682",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "9ee41989-064a-406c-95b2-7a769e6d1bb3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a1278ec2-3fc9-4048-ad1a-16c589b1635d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a2e56fc6-4bac-4182-9661-e31bf48381d1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39784,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "a308dfba-8bf4-47f4-a15f-f2b6b1cde66d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 138910,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a33c7fb2-9191-4354-89df-4e45fcef2ac0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 110872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a439add5-23ee-410c-9e75-df0ee6349b14",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a47b12e5-0103-46c0-8b67-5633682e8055",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a486f99f-e96f-4b54-badd-a8313d102635",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "a5c66000-11d7-4e17-aeea-b3d44bb49955",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a659a51b-f0d2-4072-a059-c648f3f8ebfa",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a675c4a1-9000-4425-8921-0faf6ff97188",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a6a229e9-1038-4a55-959f-b8e0e8bb2590",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a6b9c340-17e6-47ba-ba02-9e439cf8df44",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 29224,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "a74d5476-31c4-4384-895a-289969b62679",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a79a0b0e-2fb0-4fec-a8a9-677baf4e030e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a7f01af4-cc30-44b7-855a-c1e77ca57244",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 127926,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a80cdd8d-d03f-4902-8211-4aba4362c06e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a8b52700-6f12-4156-a0cc-261aa709cc40",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 166108,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a8b91612-4e49-4498-8a73-b5d73af1c30c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a90106b3-3dd5-40d2-a047-93958292feac",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 79280,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a94cdaea-7c58-4bbd-ba28-3d223bcfde04",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "a98bbe01-a515-4542-a77f-dc7c9f87fcb7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 113712,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "a9be9e84-f5f9-4c64-9afe-54d9d7dbf133",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "aa642106-6f9e-41ad-8cca-5d995b505c76",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 92360,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "aa6db53a-dfcd-41dd-a3ae-2478f62d7123",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 31560,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "aaae84c4-4449-4750-b045-592b1a8b2f2b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "ab0d5281-74f0-418a-b8ef-c22f8c9e3dc6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 54120,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "ab90dd9e-2941-41d7-be3c-c7daf599acde",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "ab988784-7c5e-4fdf-ad06-058341e26f4f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ac26c413-7583-48f1-aee5-47fcbf7292f3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 176971,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ac7f29c3-737f-4fd4-88ea-17390da55277",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 141780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "acb3d446-2499-496a-9791-b03be8e69d6e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ad809627-9c2a-4263-9ca1-aa15de7c32a9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "adbe34bd-d260-494c-9f5e-324a605d0463",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 550,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ae7ad948-7576-4a41-a3db-ba613e384532",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36016,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "ae96157a-0504-4462-a924-85caad177370",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 71536,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "af0299d8-66ac-4b92-989a-f49664c11626",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "af478dd3-7ac4-47f8-9e64-8677d7626341",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "af9696c3-bbf0-4a70-842e-ed8f03acf943",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 216480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "afeab3ef-f335-48d3-9a7a-1d175ef4ed76",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b0482fd7-e766-42c7-b0a6-6c4387ac84a7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 164808,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b0c97be6-59b5-4d18-a23f-87f96ba14139",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 36624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b222f714-80aa-4aa5-b0c8-8422881d22e9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 87672,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b27852d0-a254-4095-aabf-af3d84e956f6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 216480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b2f449e6-12d8-451f-ba44-50275b8cf762",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 107304,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b3286f7b-e9d7-47b3-807f-f7fbe61f53ad",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33032,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "b359a916-15b0-4dfb-8267-049d5868badf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b3a12bad-01f2-4126-a3ff-6e53779d25c4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33032,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "b3d84d25-1e95-499b-a493-1baecb1a4730",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 19820,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b3e479a9-3914-46ba-8f6a-b146b618ab28",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 66864,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b3e570f3-1cbb-4eed-89c7-a9fd1230f186",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 36624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b5236602-c093-409c-b6d9-eecdc5f96b94",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 29224,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "b5306cb1-52d1-4188-9486-1346354fffb1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 32552,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "b5498b11-c7d6-4ab5-946c-bcbda2a80065",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 145364,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b614f03c-a33f-45dd-a2ff-ff299e8601aa",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 216480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b61dd4c5-fe15-4836-8333-26bf2844fc26",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b7169129-361a-499a-ad2e-cceecd134e53",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33360,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b72f46df-fd37-4b20-83a6-4ac449700314",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 143080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b77f5712-e7f3-416f-a1a3-f8c041d8502d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b7aab8c2-c02c-4a4c-a072-53e51d7d7310",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b81fc28c-4535-4c38-b7aa-f99781d78f54",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b8865d7e-d032-4b20-bbde-e3e75156420c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b98eb8f5-f2f1-4aff-b39b-9d0764a3f587",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 144064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b9cb1469-9fb2-4a3a-adee-45c8fc38b9cd",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "b9d5966f-2f7e-4a3b-8454-ae11a7976d78",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 22120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ba091bcd-0b26-46b4-a583-5de43f2e3e22",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bb50113d-10f9-44d0-8c7c-7fe45751ab5f",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 63540,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bb5339d5-13f5-42c7-8816-1c272296b4b7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 101080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bb72c6b2-1aaf-4514-8f94-a642b65036fe",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 166258,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bc0a2b10-c9b4-4cec-8d8f-bc2e5808fc7c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33760,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bc4e720e-3a9e-46db-8867-df595e4e6df3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 110872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bc7834db-6bb7-4c44-b95e-8439710ec6a8",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bc8af7f8-1f69-4d23-993a-6bd66642d54c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 74048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bcc5cec6-3f1c-48b3-99e6-2da3cdfe7f36",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 166258,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bcf20a33-7c71-4445-b2ac-be73ebebd5ca",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bdac4eb8-40bc-4783-8eae-b27c8a9d3a2e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bdb5b30d-35b8-40a0-94af-2167126eabba",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 24280,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "be9a86b7-f828-4a4f-99f8-9b3848d7df25",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bea0f40e-b77c-43fe-a75a-503f6ac6c947",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 10860,
+"basis": "total",
+"fee_year": 2027
+},
+{
+"id": "beb0c63e-bbd3-4f4e-a0c9-589dec6c6159",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "bff4bd02-e202-4e54-a434-0116557cea3b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c02c44ac-972a-4713-bfb7-19ef71d7739f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 66064,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c03f96e8-e90a-4a97-a184-882927fc0ba6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c132d11f-06b7-461c-9d6f-12fbb30e7cff",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c1c7a814-c4fe-4e6b-94c1-68ca3cb44c4b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 101080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c1da39ba-d4dd-4d38-9e85-82a5dab713ff",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 80144,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c2b1ba73-1f49-48b6-93c3-3154522de9d0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 100080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c313d536-1c86-4df6-ab5f-b3091c806839",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c35903af-4242-4416-885f-d4c73e471ade",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c36aba0f-5472-400a-b3b2-00681bb56a09",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 175015,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c3a6e8ce-6365-45ef-b1f3-5571732459c9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 66864,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c3c4320b-a7f2-40c7-a9c5-474c73ae2211",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 76528,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c431ead3-718f-41fe-8b52-69a7ee6218ac",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c4903640-f0e3-4dd8-aeaa-21aa21899591",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c4c20afe-3133-4aea-8af6-7e722633d865",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c4c6c424-6d6c-43c7-9efe-a447c0b0df48",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 166258,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c4e2e4e5-d256-461e-b9ea-1385b9db6e83",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c551eb64-5b16-424a-81d9-90c6a92d8ee0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c66dfac4-cd36-4f9f-9a94-0382917a1e78",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 147796,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c69fa81a-f468-41cb-9ae5-969f424caa05",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c6b5b45b-598d-492c-ab65-59d1e348911f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 77328,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c6cf25f6-4242-43e6-b5ef-9ee5275c570d",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 31560,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c7093e7e-433d-457e-ac6b-d8cebe348f87",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 107304,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c74b07a6-cadb-4768-ae83-d106776d3134",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c7eeb494-2ea5-4102-8c4c-d3afc671a0c0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 164808,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c86f54e7-61d0-44fd-88b6-fb361143c986",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "c8775acc-880a-450f-ba89-d934996cd6eb",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c8871ac7-2fff-4e94-8150-51b423346c1b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 151616,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c8f4b17f-dbea-4ae7-9f61-d624b5f18c43",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 38264,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "c971d07e-34d9-4236-bffa-0618d8c72c68",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ca1d7331-72ed-473a-ab7d-f0b04e331c08",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 50348,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ca21e585-11b9-4ab4-ae5b-d0fb420a5395",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 19620,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cb033a59-5fc6-4e4c-a6d3-30b184c9f4fe",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cb636c0c-238f-49de-ac10-6b4b63f13c04",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cbd16237-0f93-438f-bcd8-227ba313054b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 118196,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cbd2a512-72b9-4777-85e6-67de08256148",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cc88cb7b-e5c4-4f5b-a0e4-f1aa106c4784",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cd24c3b1-3142-49cd-8a3c-6609f0b00885",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cd454714-5e95-470c-a5a1-c6d257a65f19",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cd62213e-9e64-4464-85cc-619d3a903ff6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cd894745-0b11-4751-b1e1-7c19bb2b03de",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ce3428f6-b68d-4c61-9ac2-5c2d878116d0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ce5b1b4d-ec6c-476a-a05d-1a386b0271dc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 133440,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ce895da0-b4a3-4843-a8dc-0db6b503fac4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36016,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "cebc865e-cea5-4868-a205-ddf2a42cfa58",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cfa93a86-d72b-41a0-a267-16230a8b10b2",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 133440,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cfd67bc9-1fc0-4a6b-b3da-03d58d8effbc",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 79280,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "cff21455-9b8b-4c5d-8045-46ad0332875f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 152916,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d0152845-d773-4366-b21f-276801f057eb",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d034d96d-258c-4d3a-9d21-c4eaf83e5f5c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "d04204b9-ce86-4ba9-af8e-8e44b87bf785",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 49548,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d0d8ef28-d273-48cf-baf7-a006587e814c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 19620,
+"basis": "total",
+"fee_year": 2027
+},
+{
+"id": "d1323371-826a-45bc-bda7-ad89983916b5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d1638bbc-55a9-4ffd-a456-6c1307bce0f1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "d228a467-199b-4e00-a5b5-1a83bcfa6380",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d28f6d92-c85f-4040-a722-14040522c2d9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d2b53a09-5e5e-479c-a411-cc10f31cfce3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33360,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d2c0c99c-8472-40fb-a3c1-f4139a173d99",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 110872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d2ecfe8b-2560-4dea-800e-0ad5a21c264a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109872,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d3af1590-2222-4cf6-86d9-c1bd877875d8",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d51e1c5e-7f83-46c7-a91b-6e44ef5e458f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d586a2fb-9415-49aa-9161-81804e06f9e5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "c40acb98-11f2-438f-b212-2e4f576f740c",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "d5d6af77-786d-4ccc-b1c4-834b4b567d33",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d723a5b1-0321-4567-9712-0856e61b0466",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 19820,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d76df990-cf57-4773-9ebf-529da8556c14",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d7fd06ab-f7ad-44b3-a337-6bc7d2242d94",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33032,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "d861ec02-1f7d-4463-97e3-4a93b8396e0f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "d86de16b-ee9a-4404-b6b5-12664dafbee9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "d8a75ca6-ff3b-4b46-bacd-7a504aea4a85",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "da138bde-a087-433c-8845-9cd2f05602f5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "da5b214c-d8e6-4cd0-902c-b8f5ade8b9d5",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 54120,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "da634c07-5a73-45b4-8fd7-576484a0043e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 109048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "db149d53-339e-442c-a3c9-0b7b68fb5773",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "dc257939-2230-4fda-9485-37c5f2392f12",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "dcd5e826-6f78-449a-b497-479d053320a1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "de700714-8d8e-48a5-9a7f-270b0edfabca",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 21720,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "de890353-8c47-4f86-9e3c-a0e87252ef21",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 19620,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "df031b83-1544-4b35-b6ed-26554f8eefcd",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "dfc06e1a-28e6-4703-a5b8-800ae5ccb34c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e03790cf-b9fc-4798-9673-aaaaf4e28662",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 78480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e048551b-f395-4503-933e-07aeeb049ae1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e2c2ff3c-28aa-464f-be8f-57c608752e85",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e33512c7-afd2-4c1c-9bf5-eff7b8c86ba6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 216480,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e3bac4f6-e42d-4d62-ade6-53c7caaa8f2c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 146496,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e40926a8-dc74-44cd-9948-3595e9516693",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 100080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e4356762-4535-403c-84dd-1e93ed755e17",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 54936,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e52cc264-0b36-4c03-a610-7795f1724a60",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "e5963a4a-b2d1-43d0-911d-7a4b550697dd",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 22120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e5ef5a57-4213-4f4e-a00d-1ef632e0ecb7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1450,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e5f339fa-2ffa-408f-910e-e0fa69a214d3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 24680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e5f61426-c943-4d8f-92a0-5dae3eb163bf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 36624,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "e6726ca5-4f90-4062-adc5-4d9d945d71e7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e710a11f-aebb-495d-a3df-d243466e2dbb",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 108048,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e738af55-1e2b-4add-ad9b-d3fd5c0a702d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 91560,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e78a4f17-d494-4ded-9b8b-b6d8815d15e3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "e837fc51-bd93-42ac-93dd-0e92e633bea8",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e897edc5-0907-4591-9d53-3102351f9c3f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 24280,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e8c0d83e-42ce-48b6-8b46-63beaca10b2e",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e9cd4415-2bb3-40a6-bf8a-de35685de77d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 200,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "e9cd9a37-1ae7-4e74-a716-c4d879a272f9",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39784,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "e9f21433-9f37-4d6d-bfd8-842e7bd69932",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 94680,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ea25693d-ebb9-40e9-a8cf-b3c153d8f92a",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 129076,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "eac68208-1399-48a3-9428-304c833ee45b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "eb0e3440-1e82-4287-9a9e-dd2196ea6126",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1300,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "eb515e3f-b08e-491a-8e9d-1bf0f122882b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "715dc9e9-6946-41b3-bdbc-d9589f8bdb8d",
+"amount": 35768,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "eb5ae4cf-36d0-4475-8b3f-203fb7887e56",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 174865,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "eb92f6ca-ed56-4a0f-8060-188f950b4123",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ec673f73-7db4-43b3-8fe4-4c410f3463f4",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "58d0b028-e850-4aec-a30c-0b4bdc81028e",
+"amount": 41880,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "ed1c43e9-7e0d-4d6d-8e1b-ccd8841029da",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ed373a51-6d9e-4b7a-a960-6ae0eb06aa4b",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 164808,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ed9a1d0a-bfba-4dbd-a5f1-c767623e47e1",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ee30c69e-4cd8-45aa-af29-2a10aabd3961",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33360,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ef08d974-e22f-4841-8cbd-78be602546f6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33432,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ef729b42-632b-4925-abe2-fc309b1b71a6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "efbb7767-816f-49f9-a682-9160e34c9ebf",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1000,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "efbeddf5-a765-491d-ad3a-74914267285e",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 189520,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f04d992f-074b-4572-a50f-52f532125862",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 137610,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f1456df2-6546-43fc-9db6-4d762fdedfb6",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 191120,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f18b25f9-f485-42a7-8698-9ca4b6b0d716",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1450,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f20673c5-c67e-4d63-80c5-d150b66c0ab0",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f2ac755b-f179-4430-9b22-5dd0a0753d38",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 55486,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f32facd7-69fb-45ae-80f1-46eed54cb124",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f42fb7f6-8698-4ca6-908e-5f5278c1bc6c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f4f40293-9efd-4f12-a548-9945d8c28dae",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 66864,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f5d14975-7887-49ae-afd5-07c186fc68b7",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 176971,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f695af13-233b-44d6-bdcc-a6273656f5d3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 33360,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f732fcd1-49d2-48e9-a590-43f77f1f5f36",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 134740,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f77b1ebc-6bbb-4e07-a357-d6f6449edfcd",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 400,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f8414a6c-5dd8-4ad0-97b6-0851a4b54f41",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 38664,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f873fbf6-2a13-434d-8cfd-91939cefea96",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 15780,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f88b576f-6240-4b90-95c2-60cb7fa688af",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "d8611eff-bb09-4bc5-a93c-60fc5684fcab",
+"amount": 35624,
+"basis": "annual",
+"fee_year": 2026
+},
+{
+"id": "f8930612-7982-4cd0-96c8-c73f14c7d353",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f8ac8c40-0f1e-4dab-8368-a12ce01b2a28",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 29624,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f8c5904a-5f55-4361-80db-92886bb70ae2",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1600,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f91baeb6-043d-43b7-8a1e-1ec7e026a004",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 164808,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f98d8ec5-35ef-43ae-a28f-4258bfa096ca",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 119016,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "f9f6d889-02bb-442d-878a-74db898e19de",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 76528,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "fa39482a-ea56-428c-9670-fd6142e766a4",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 39672,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "fb4cef0d-adbe-4d24-959f-b9953342d284",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 800,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "fb98b8cc-f911-48af-8691-51104955c39c",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 33360,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "fc306425-c5be-4c89-ab9b-6759f23d89e3",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 1150,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "fe7fa13d-d897-46df-967a-e9089ff8fb0f",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "47c32091-5f60-4fdd-a304-b957a4c680c3",
+"amount": 37904,
+"basis": "annual",
+"fee_year": 2027
+},
+{
+"id": "feaf57a2-dd7a-4432-99c8-5785e944101d",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 100080,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ff04ebbb-cf6a-4695-a0c3-b3809223aa05",
+"provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+"evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+"amount": 71536,
+"basis": "registered_total_course",
+"fee_year": null
+},
+{
+"id": "ffd5016a-9598-42c9-8a24-0cf511581940",
+"provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+"evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+"amount": 0,
+"basis": "registered_total_course",
+"fee_year": null
+}
+]
+}
