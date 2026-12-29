@@ -3637,3 +3637,5 @@ NEXT: RMIT University (151 broad gaps), academic entry India/Nepal/global; then 
 RESTART LINE: University of Tasmania | academic entry India/Nepal/global | C6 draft 87 deny-only, unqualified and not active | 976b9b91-64f9-4a6d-b445-97212e510a1f, 0ed66b4f-900f-44d6-a6a6-38ec51766f0c, 315c9d87-63a0-49ed-bda3-baf455bafbc2 (48/48), WSU 1ef8d9b5-8d83-4aed-9151-c112fe053e18 (16/16) | COORD C6 independent review; B6 #2632 typed alternatives/course applicability/country scale; new AE fee guard + heading/footnote; source/identity/lifecycle holds; both sheets VERIFIED | claim RMIT, recheck live release and exact delta; do not replay old holds.
 LESSON: Release409 changed native guard reasons without admission; verify mid-claim live gate and isolate deny-only C6 from typed proof. Fee-list identity is not an admission condition or offer; preserve required credit average vs discretionary alternatives and named-country scales.
 Finished: 29 Dec 2026, 20:12:08 AEDT
+
+STARTED 29 Dec 2026, 20:56:05 AEDT · restart · fresh mandates, live AE gap and signed evidence reconciliation (India/Nepal/global) from durable restart; verify current C6/B6 route.
