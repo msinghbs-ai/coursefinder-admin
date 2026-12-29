@@ -6947,3 +6947,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** nothing new this hour. Most useful still: (141) Layer 4 items d4923ec3 and 155e4c45; (142) AdmitLinks-RetireForeignSecondLink; (136) college provider types; (135) the three held words; (140) Western Australia's Rule B route; (143) Reader-TermRowLastDate and (144) Reader-GridHeadingUnit, sizing only.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 18:30:57 AEDT · COORD-S1 hourly run (scheduled 18:19). Records #6779 (STARTED) and #6782 merged as 28513d14, read back against main: release 427 (the only one after 426; no 428), the 18:30 lane line, the 18:30 log entry, one lessons entry and the MODULE-MAP §4–§5 corrections, each present once; no conflict markers. Live: 6 reader rules set (`all.audience_patterns` 1847 to 1852, read back 8 of 8 entries against bbb67dcb); 5 English rows withdrawn (receipts 473642 to 473646, five courses republished); Admit now 93d85297 (Monash, links, fees, starts; no deadline) queued, the 19:19 run reads its counts; no capture, window or Layer 4 decision. Needs Platform Admin: nothing new.
+Signed: COORD-S1
