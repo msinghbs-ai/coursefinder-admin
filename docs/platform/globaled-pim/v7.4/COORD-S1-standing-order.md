@@ -91,3 +91,9 @@ Every run answers it with numbers:
 3. **Work the largest group first:** one cause that holds many courses, a whole university and field. No single-course work outside the 41 test courses, and no clean-up while fill work is ready.
 4. **Look for finished work that is waiting.** A draft or approved fix that has not moved for 4 hours gets an owner and a time in that run.
 5. **Nothing waits behind the cutover** unless it touches what the cutover proves.
+
+## 8. Look behind the page; do not repeat a blocker (Platform Admin, 29 Dec 2026, 22:40 AEDT)
+"Learn from this and put this in your mandate, i want solutions like this from you rather putting your heads against wall over and over again."
+- Every hourly run: take the largest group held by one reason. If the same reason stood in the last run, **do not report it again: change the method** by `MANDATE-ONDEMAND-V743.md` section 0a, or give the missing reader an owner and a time.
+- Before telling the Platform Admin a value is not published, COORD-S1 has opened the page and made the choices a student makes.
+- Each run lists approved engine items not started within 24 hours. Reader-JsonRows was approved on 26 December, was named as the blocker four times and was never built; the evidence had been stored since 25 December. That must not happen again.

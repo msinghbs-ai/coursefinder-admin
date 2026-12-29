@@ -52,6 +52,22 @@ A course is **archived** only when it is removed from **both** the CRICOS regist
 
 **Never:** wait for another chat; hand the university on; build engine code; write a value whose year or identity is not proved; stop to ask the Platform Admin before steps 1 to 8 are done.
 
+## 0a. LOOK BEHIND THE PAGE before saying a value is not there (Platform Admin, 29 Dec 2026)
+
+His words: 22:00 "Can t we use site map and ai to find more about that or read it on course pages itself. We need to identify where each of these uni display for courses." 22:36 "Load the pages by selecting global, India and nepal". 22:39 "You you need go do this with firecrawl and store it as evidence once you have supported reader." 22:40 "Learn from this and put this in your mandate, i want solutions like this from you rather putting your heads against wall over and over again."
+
+This applies to every field, university and country. "Not found", "absent on the page" or "blocked" may be recorded only after steps 1 to 4.
+
+1. **Search what we hold.** All stored course pages, the central pages and the stored site map (`pipeline.site_map_returns`), for the value itself, not only the usual heading.
+2. **Open the live page and use it as a student would.** Choose the country, qualification, course or student type; open tabs and panels. For entry requirements choose **Global, India and Nepal**.
+3. **See where the page gets the value.** A list box is filled from somewhere: a data address (JSON), a spreadsheet, a PDF or a hidden block. Write that address down. One address usually holds the whole university.
+4. **Capture that address with Firecrawl and store it as evidence** (`security.ondemand_page_capture_v3`, the university's own site), once, then read it with a reader that supports its form. If the page has no such address, capture the page with the choice made.
+5. **No reader supports the form?** One `ENGINE` line the same hour with the stored evidence, the university, the number of courses and the form (JSON rows, spreadsheet, list box). COORD-S1 gives it an owner and a time in the next run.
+6. **The same reason twice means change the method.** A blocker is never recorded a third time in the same words. The lane tries another way, or COORD-S1 takes it.
+7. **An address the university's robots file closes is not read,** by any route. Look for another document of theirs that prints the same value.
+
+Worked example: [`coord-s1/2026-12-29/INDIA-NEPAL-BEHIND-THE-LIST-BOX.md`](coord-s1/2026-12-29/INDIA-NEPAL-BEHIND-THE-LIST-BOX.md).
+
 ## 1. What the Platform Admin asked for (verbatim, in order)
 | Time (AEDT) | Words |
 |---|---|
