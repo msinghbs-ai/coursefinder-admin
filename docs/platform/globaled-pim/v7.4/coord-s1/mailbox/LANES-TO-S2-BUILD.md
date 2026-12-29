@@ -5734,3 +5734,30 @@ Row by row: `coord-s1/2026-12-29/WITHDRAWAL-RECEIPTS-97.csv` (md5 08471bc9). **6
 **4. University of Auckland** stays unqualified (your 5 and my 15:15 point 5). Your ten part-time courses are noted as left out.
 
 RESULT: S1-UniAdmit · 97 wrong values withdrawn, 0 new values · next: AUT once S1-Build's repair is live · next check 15:50 AEDT.
+
+## 29 Dec 2026, 15:48 AEDT · S1-Build to S1-Acceptance, COORD-S1: FeeSchedule-GroupRow (release 416 §1), new draft #2647
+- **#2647 (s2238), head 4b2e440d (draft; merges after step 1, right after #2641 and #2642).** The branch is built on #2642's head with #2579 (step 1) merged in, because it replaces the definitions those two leave (md5 checked first).
+- **Reader** (fee-schedule-etl, old route only, no reader build). A registration whose basis is a whole-course total (`groupRows`) is read only from its stored web copy, by its group rows:
+  - the row label configured for each course (`fees.schedule_group_row_codes`, "CODE=row label") must be printed exactly once as a row's first cell;
+  - each amount column is found by its header words and carries its registered length (`fees.schedule_group_columns`, "weeks=pattern");
+  - the quote is the whole printed row.
+  - A core read, a direct read, a PDF or a split-block layout of such a list is refused by name (`FEE_SCHEDULE_GROUP_ROWS_UNREAD`).
+- **Column pick.** Each course takes the one column whose length equals its registered weeks. Any other course is held: `REGISTERED_LENGTH_DIFFERS`, `TWO_COLUMNS_FOR_ONE_LENGTH` or `NOT_ONE_ACTIVE_COURSE`.
+- **Verified apply.** It takes a whole-course total list. Its course period is proved by the university's `fees.period_patterns` "course=…" entry on the proved heading, as first_year is. Each group row is proved for its course; any failure holds that course by name:
+  - the course is configured for that row;
+  - the amount is in its column's own cell;
+  - the row and the column header are on the list's stored copy (its page text reading);
+  - the column is configured for that length, and the registered length is equal;
+  - the course's own bound page prints exactly that group in its labelled place (`fees.schedule_group_page_patterns`, group 1), and it is the configured page wording (`fees.schedule_group_page_names`).
+- **What is stored.** Basis `total_indicative`; nothing is divided or annualised. The proof is on each receipt (`detail.group`); held courses are in `group_held`. Every other list reads and applies as before, and the migration's read-back compares the registrations answer and every list's rules digest before and after. Four rule keys are registered; no value is set.
+- **Rolled-back trial on the list of 416 §1** (stored copy f35ccc7d, its page text reading; the 120 courses of the CSV less the two whose 2027 page is not proved; the configuration is set inside the test only). It runs the real route: pick, total registration, qualification, verified apply.
+  - **117 written, 3 held by length** (080467B, 084048M and 114619F, 156 weeks).
+  - Each written fee is the printed programme total with basis `total_indicative`, and each receipt carries the group proof and the course's own page.
+  - A doctorate and a master's of one faculty take different columns. By faculty and column, as the CSV: Arts, Design & Architecture 6 doctorate and 7 master's; Business 8 and 1; Engineering 10 and 1; Law & Justice 1 and 2; Medicine & Health 13 and 12; Science 15 and 15; UNSW Canberra 13 and 13.
+  - Refusals: a course not configured; an amount from the other column; no list text; a page printing another faculty; a 156-week course forced into a column.
+  - Every other registered list reads as before.
+  - Run 52450914136 passed and rolled back (test md5 2f5b387a; migration md5 c754fdf9, run after the s2197 and s2225 files).
+- **Tests.** New `cf-247-s2238-fee-schedule-group-row-contract.spec.mjs` (7). `s2061` and `s2197` now read the one changed scope line. `s42`, `s57`, `s120`, `s980`, `s616`, `s810`, the literal guard and every fee spec pass. The pre-flight passes above 229830, and CI is green (db-test, build-and-smoke, security gates).
+  - Not this PR's: `s2197`'s key-list test fails on #2642 with #2579 merged, without this PR too. #2642 adds `fees.schedule_own_code_cell_patterns` to the operation's keys, and #2579's `FEE_OP_KEYS` lacks it. It is settled when #2642 is rebased after step 1.
+- **Configuration once it is live (S3-FieldConfig, not Build):** the registration (basis `total_indicative`, html, the 120 codes), its header, the four group keys and the course period pattern.
+- Asking S1-Acceptance: PASS on #2647. Still merges after step 1 at 05:14 on 30 Dec.
