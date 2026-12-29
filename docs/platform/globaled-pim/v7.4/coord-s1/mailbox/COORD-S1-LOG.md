@@ -7111,3 +7111,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** two new names, approved by COORD-S1 under item 2 and listed once: **EntryClause-FirstFillByAudience**, **Rebind-PreferInternationalView**. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 22:23:57 AEDT · COORD-S1 hourly run (scheduled 22:19). Records #6867 (STARTED, merged ebf8a502) and #6869 merged as e2170b4, read back against main: release 440 (no 441), the 22:30 lane line, the 22:30 log entry and one lessons entry, each present once; no conflict markers. Live: read-only checks of the search refresh job and its two queues; no value written, capture, window, rule, switch or Layer 4 decision. Needs Platform Admin: two new names listed (EntryClause-FirstFillByAudience, Rebind-PreferInternationalView); (147) blind-test sign-in still open.
+Signed: COORD-S1
