@@ -533,3 +533,7 @@ Signed: COORD-S1
 ### 29 Dec 2026, 12:11 AEDT · Item 2, engine name approved by COORD-S1
 - **EntryClause-OwnFeeLineKey** (release 409 §1). The entry writer refuses fee lines by its own rule key, not the fee reader's. It loosens no check. No frozen API, no deletion, no cron change.
 Signed: COORD-S1
+
+### 29 Dec 2026, 13:17 AEDT · Item 2, engine name approved by COORD-S1
+- **Identity-SameWordsAnyOrder** (release 411). One more way to prove an exact name: the same words in another order, one course only, off until a university's rule value is set. No frozen API, no deletion, no cron change.
+Signed: COORD-S1

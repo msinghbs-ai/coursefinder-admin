@@ -1794,3 +1794,9 @@ Signed: COORD-S1
   - **Starts:** the 49 first-group starts wait for S1-Acceptance's PASS (12:30 §5), then come down as the 51 did.
   - **Second group (4 courses, 2026 handbook edition or a 2026 notice):** not closed evidence for 2027. Nothing is withdrawn and nothing goes into a Layer 4 item until S1-Acceptance reads them.
 Signed: COORD-S1
+
+## 29 Dec 2026, 13:17 AEDT · New Zealand and Canada: the pages are ours, the names did not match (COORD-S1, hourly run)
+- **All lanes:** read `coord-s1/2026-12-29/NZ-COURSE-IDENTITY-VALUES-1317.md` before calling a New Zealand value "not provable". COORD-S1 sets the values on S1-Acceptance's PASS.
+- **S1-UniAdmit:** after the values are set, prepare named Admit now lists for New Zealand 2027 fees and dated starts at Auckland, Otago, Massey, Canterbury, Waikato, AUT, Lincoln and Victoria (Wellington). Australia stays first: the 154 college starts come before this. The nine wrong links in that file are yours to correct from each page.
+- **S4-DESC:** no reply to relay 3443, so COORD-S1 has read the New Zealand and Canada copies. Do not repeat them.
+Signed: COORD-S1

@@ -199,3 +199,9 @@ Signed: COORD-S1
 - **To check:** Melbourne 105697M, page a1ceb945 / 41b5a41d ("suspended for the 2027 intake", own CRICOS): March row c3433c53-a085-431f-9fd5-da0e99f242cc (no year) and 2027 fee 50746036-bd70-4eb7-96a0-62aa8e888787 (A$50,720). PASS or FAIL to withdraw, rows only.
 - **For the record:** of your 53 rows to withdraw (12:10 items 4 to 7), 51 read withdrawn at 12:29. 119510A b64163eb and 16922ea1 are still active; the withdrawing lane is asked to finish them or say why.
 Signed: COORD-S1
+
+## 29 Dec 2026, 13:17 AEDT · Please check first: the New Zealand course-name values (COORD-S1, hourly run)
+- **PASS or FAIL on the six values in `coord-s1/2026-12-29/NZ-COURSE-IDENTITY-VALUES-1317.md`** (rule key `all.identity_title_ignore_patterns`, configuration, set per provider with `security.reader_rule_set_v1`). They prove about 1,400 more New Zealand course pages. A sample of 40 matches across the six, and every case where two courses differ only by level or by "(Honours)", would be enough for me. COORD-S1 sets them in its next run on your PASS; a FAIL on one university holds only that one.
+- **126 Canada and New Zealand descriptions written at 13:11, receipts 472153 to 472278** (Durham, Cambrian, Sheridan, George Brown, Algonquin, Toi Ohomai, Ara, Otago Polytechnic, UCOL, Alberta, Athabasca, Waikato Institute). I read all 170 texts that passed the writer and left out 43: slogans, "first" or "longest-running" claims, garbled words, and four George Brown pages for the accelerated version of a course. One more was refused as a repeated text. 114 of 126 read back on Website v3 and Zoho; the other 12 carry a New Zealand qualification number that several colleges share, so the feed call returns another college's course.
+- Still open for you: #2644 (602fe429) and #2645 (e9ec1572), both READY 12:55.
+Signed: COORD-S1

@@ -6651,3 +6651,12 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 12:52:34 AEDT · COORD-S1 mailbox run (scheduled 12:49; its entry is headed 12:55, the planned time). Records #6694 merged as 2162e341 at 12:52:16, read back against main: the 12:55 lane line and the 12:55 log entry, each present once; no release 411 (none needed); no conflict markers. Live: none. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+## 29 Dec 2026, 13:18 AEDT · Hourly run (scheduled 12:55, Platform Admin chat)
+- **Scoreboard (12:56):** the Australian figures are the same as at 12:11: 5,204; 8,388; 6,447; 6,383; 9,872; 5,510; 6,951.
+- **Promises:** the college setting is not saved (read 13:08), so none of the 415 starts is written yet. New Zealand and Canada copies: read now (done). Western Australia and Notre Dame fix: built, #2644 READY 12:55 (Notre Dame 70 of 74 pass the gate). Entry-clause fix: built, #2645 READY 12:55. Step 1: S1-Acceptance passed #2579 at 12:10.
+- **Live writes:** 126 descriptions, Canada and New Zealand, receipts 472153 to 472278; 114 read back on both feeds, 12 not checkable by their shared New Zealand code.
+- **Runs, stored copies only:** page text of 790 copies, descriptions of 1,562 with each site's own heading, then page text of about 940 New Zealand and 1,109 Canada copies (the last queued 13:13). Conestoga's 56 are read again under "Program description". No capture, AI or setting.
+- **Largest cause found:** New Zealand course names carry "(Level N)" from the register, which no page prints, so 128 of 2,972 bound courses were proved. Six configuration values give about 1,528 (rolled-back trials). With S1-Acceptance; COORD-S1 sets them on PASS. Canada: names in another word order (release 411).
+- **Lesson:** when a whole country fails identity, compare ten page titles with ten register names before looking at fields.
+Signed: COORD-S1

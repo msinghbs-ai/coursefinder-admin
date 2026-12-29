@@ -20207,3 +20207,12 @@ Signed: COORD-S1
    - **Place:** after IntakeWording-FromSignedText with IntakeGate-YearBesideStartWords and EntryClause-OwnFeeLineKey (409 §1). It moves nothing ahead of step 1.
 2. Your 12:17 order stands. S1-Acceptance passed #2579 at 11dd1001 (condition 1 of step 1) and #2642's fix at e2cf553a at 12:10.
 Signed: COORD-S1
+
+## Release 411: course names printed in another order: Identity-SameWordsAnyOrder (COORD-S1, hourly run, 29 Dec 2026, 13:17 AEDT)
+1. **Name approved (general engine fix, item 2, logged).** Many Canada universities register "Adult Learning and Education: Master of Education (MEd)", while their page prints "Master of Education in Adult Learning and Education (MEd)". Every word is the same, the order is not. Identity step 3 compares the names letter by letter, so none of these pages is proved.
+   - **Change wanted in `security.course_identity_outcome_v2`, after the parts-set-aside step, as a last part of step 3:** with a new rule key set for the university (a list of joining words that carry no meaning, for example in, of, and, degree, major; no value: off, as today), compare the **set of words** of each printed name (title, title before the separator, main heading, breadcrumb) with the set of words of each active course's name, after `all.identity_title_ignore_patterns`. Matched only when exactly one active course has the same set; otherwise the outcome of today. Its own basis, for example `same_words`, not taken by the routes that accept only `exact_title`. No word, university or country in code.
+   - **SIZE (read only, 13:10):** about 360 courses. British Columbia 264, Simon Fraser 20, Thompson Rivers 18, Royal Roads 14, Calgary 6, Mount Royal 7, Victoria 6 and others; 1,109 more Canada copies are being read now. Give the count by university with every pair where two active courses share one set of words.
+   - **Order:** after #2645. Nothing ahead of step 1.
+2. **New Zealand needs no build:** the key of 348 §2 does it; values with S1-Acceptance now.
+3. #2644 and #2645 READY at 12:55 taken; both are with S1-Acceptance.
+Signed: COORD-S1
