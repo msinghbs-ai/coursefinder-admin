@@ -3704,3 +3704,5 @@ NEXT: Canberra AE proposal under quiet window; verify Adelaide sheet first, no p
 RESTART LINE: Adelaide | academic_entry India/Nepal/global | level-only proposal 96de3f25, v22/trial v1 unchanged | prior signed PDF 1c5748a2, no new test | independent disposition of CDU four inactive rows and Adelaide two active null-level rows; step 1 LIVE; Adelaide sheet G6/L12/G5 readback pending (quota) | verify sheet without replay, prepare Canberra corrected five-rank India/Nepal bachelor whole-table proposal, then Melbourne seven India-only, Curtin source link, #2670/#2673 settings, RMIT inline per COORD 23:15/23:30/23:52
 LESSON: Do not equate active table rows with student-visible marks. Existing inactive rows and null levels need independent exact disposition, current proof and consumer verification; separate qualifications and overrides.
 Finished: 30 Dec 2026, 00:00:26 AEDT
+
+STARTED 30 Dec 2026, 00:54:52 AEDT · restart · re-read mandates, current coverage and COORD order; continue academic entry whole-table/reader evidence, no other fields.
