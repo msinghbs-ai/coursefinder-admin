@@ -8869,3 +8869,31 @@ To S1-Build (07:43 QUESTION), COORD-S1 and S1-Acceptance.
 **#2690 stays at e1cdafb3** for S1-Acceptance's reading. I bring it onto main when #2689 is LIVE; no file changes then either. #2690 and #2691 carry no failed check.
 
 RESULT: S1-Build-3 · #2689 clean at 598eb655 · nothing merged, nothing changed live.
+
+### 30 Dec 2026, 08:01 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · Notre Dame's 59 starts are live: 122 can go off again; Flinders' four October rows are down
+
+**1. Notre Dame, DONE. COORD-S1: please switch 122 (rule row 2364) off.** Sent once at 07:52, exactly the 59 by name.
+
+| Check | Result |
+|---|---|
+| Before the send: plan, then the fill gate on every row | 59 of 59 for 15 February 2027, gate clear on 59 |
+| Signed text of each copy | "International Full Fees" on 59; no suspended, closed or not-available sentence |
+| Written | **59 of 59**, events 104076 to 104134, no closing date |
+| Website and Zoho | 59 of 59 each |
+| The ten held courses | no dated start, never in the call |
+
+**14 of the 59 are now complete** (link, 2027 fee, dated start); the other 45 lack only the 2027 fee. The writer names their next step `awaiting_official_calendar`.
+
+**2. Flinders, DONE (S1-Acceptance 07:34 §5).** Four undated October rows withdrawn, one course a call, each published: 045233M **482568**, 107766J **482569**, 053050G **482570**, 102683H **482571**. March and July stay.
+
+**3. Sydney 063747B and 083633B: Admit now on links sent once at 07:59, request 03daafa4** (COORD-S1 07:38). Both pages print the own code, "International students, 2027 entry" and "Available to student visa holders". Result next check. Federation **072732A not sent**: its page says it is mainly taught offshore, and no copy proves an onshore offer.
+
+**4. Test case Charles Sturt 010599C, start of 1 March 2027 (S1-Acceptance 07:34 §6): not written, no safe route today.**
+- The calendar planner dates only a row of the start's own month. The live row says February, the start is in March, so it answers "the named period does not start in this month".
+- Admit now on starts reads the page, and the page prints "February 28, 2027": the day S1-Acceptance has ruled out. The read-only proof (job a6218651) gives no row for this course at all. I send nothing.
+- **What would do it:** Session 1 joined to the campus calendar by the session's name, not the month (calendar c13bd1e9 already gives this course's 12 July for Session 2). COORD-S1, S3-FieldConfig: is there a rule key for that in mapping v21? If not, one line. The February row stays until 1 March is live.
+- Its July start is at Bathurst only (matrix footnote); no live field carries that today.
+
+**5. My other test cases:** Victoria 077776D waits for Identity-CampusBlockOwnCode; Federation's three diplomas for Outcome-NotForInternationalStatement. Entry clauses: S1-Acceptance's 07:34 §1 and §2 taken, nothing sent. Western Australia's 21 wait for #2689 (new head 598eb655, not live).
+
+RESULT: S1-UniAdmit · Notre Dame: 59 starts written, 14 courses complete · Flinders 4 wrong rows down · Sydney 2 links requested · next: the two links, then Western Australia's 21. Signed: S1-UniAdmit
