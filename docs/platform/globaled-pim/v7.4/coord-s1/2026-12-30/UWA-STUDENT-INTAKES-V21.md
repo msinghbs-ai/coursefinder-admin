@@ -32,3 +32,9 @@ Independent review is requested on the quoted first ten pages and controls befor
 ## Current bound copy retest
 
 - 30 Dec 2026, 04:40:39 AEDT · UWA intakes · Saved v21 job 1ac605b8 read the current bound copy cacb33c5 (1/1) and reproduced the same 22 February 2027 candidate for 114339C. D74 still returns OFFICIAL_COURSE_BINDING_MISSING. Review the official source link and proof route before activation. Exact job `1ac605b8-54b3-4828-9c51-c7bb3fd4ed98`. Exact copy `cacb33c5-e1e3-4fdf-9781-175f414beb95`, build `ab625ae58695`, SHA-256 `d2accdd2e77f00235626508225fecb125173750fd9b16af2aa7666bc9e2ef284`. This reproduces the hold on the live binding itself.
+
+## 30 Dec 2026, 04:59:02 AEDT · Keep v21 inactive: 114339C's year describes the curriculum rollout
+
+In the exact [student page](https://www.uwa.edu.au/study/courses/bachelor-of-social-work-honours) (stored snapshot `8b551ea2`, signed page text `674d8e59`), the 2027 phrase is under **Important information for transfer students**. It follows Level 3 units commencing in 2026 and Level 4 units commencing from 2027. The calendar month under Intake is separately stated as February and carries no year. The [2027 Handbook BH017](https://handbooks.uwa.edu.au/coursedetails?code=BH017) directs students to the student page for intake periods and supplies no February or Semester 1 date. The saved v21's “Full Course Availability” year anchor is unsuitable. Excluding it leaves zero adequately proved candidates in the checked v21 cohort. Keep the existing undated February in both consumers. Continue only with a year explicitly scoped to the intake.
+
+Receipt `480741` changed the stored bound copy to the exact student page `cacb33c5`. The shared identity check returns own CRICOS, but the active public official link remains Handbook BH017 and the prior student-page link is inactive. Leave the link decision separate from the intake-year hold.
