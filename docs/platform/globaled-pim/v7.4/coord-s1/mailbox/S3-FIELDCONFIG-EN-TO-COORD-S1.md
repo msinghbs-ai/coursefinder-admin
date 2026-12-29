@@ -4268,3 +4268,5 @@ NEXT: Swinburne English independent PASS receipt, then Monash/La Trobe/UTas/Canb
 RESTART LINE: UQ | English | no new draft, 52 OFF/CSU v7 older | Canberra c2f1c7a4 4/4; RMIT 7028a6a2; UQ 4184342e/8c828509 | B6 English, Swinburne 0102124 receipt and new P0 independent disposition | mandatory SQL and delta inclusive >= 2026-12-29 10:03:18.572623+00, gap binding > 2026-12-29 05:27:36.135660+00; confirm latest COORD/S1-Acceptance; no replay unchanged refused cases
 LESSON: For multi-test professional entry, inspect signed all-candidate one-sitting clause, each named band, distinct two-sitting floors and exemptions; do not treat raw IELTS min-only or an unselected alternate as a typed candidate. Independent approval precedes retained-row changes.
 Finished: 29 Dec 2026, 21:12:27 AEDT
+
+STARTED 29 Dec 2026, 21:47:55 AEDT · restart · English-only AU53: read current mandates and register, reconcile independent retained-row decisions, then work fresh selected evidence and remaining exact reason keys.
