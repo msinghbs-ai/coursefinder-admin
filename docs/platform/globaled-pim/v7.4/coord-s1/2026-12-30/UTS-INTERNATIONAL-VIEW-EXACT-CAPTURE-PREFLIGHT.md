@@ -16,3 +16,7 @@ After step 1’s LIVE line, capture one selected view per exact URL with the exi
 At the preflight check, Pilot #2579 had no merge and the live migration head was `20261217229833`; step 1 had a PASS to start but no LIVE notice. No captures, rebinds, writes or active setting changes were made during the watch.
 
 Other checkpoint scopes are the three Waikato July candidates, Sydney draft 90, the eleven held Swinburne captures and AUT's eight accepted starts still undated in both feeds. The two required AU audits returned 28 exceptions and 53 university coverage rows.
+
+## Public UTS audience check
+
+30 Dec 2026, 00:32:24 AEDT. The official 084259M course page opened with CRICOS 084259M, Autumn and Spring Session 2027 and a domestic fee label. The course finder initially selected Domestic students and listed the exact award. After selecting International students, the first result page did not include the exact award even with its full title as the search term. The search is broad and returned 151 results, so this is a reason to require selected-view proof, not a course closure or a reason to withdraw a date.
