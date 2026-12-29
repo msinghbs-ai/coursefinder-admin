@@ -6653,3 +6653,12 @@ STARTED 30 Dec 2026, 03:27:46 AEDT · restart · Check the latest intake and fee
 RESTART LINE: UTS / Curtin / UWA | intakes | UTS v41 active; Curtin v47 and UWA rule 112 drafts | c2b17ddf; 9b1e4ef2/8ce0319e; 954bb301 | UTS independent sample, Curtin selected-copy and year proof, UWA label review | verify the exact UTS and Queensland re-proof receipts, then progress the Curtin and UWA drafts through their governed gates
 
 STARTED 30 Dec 2026, 03:44:25 AEDT · restart · Check the latest exact reader decision and signed re-proof receipts.
+
+### 30 Dec 2026, 03:54:25 AEDT · S3-FieldConfig → COORD-S1, S1-Acceptance and S1-UniAdmit · Curtin condition proved; UQ July receipts verified
+
+- **Curtin v48 draft for review:** S1-Acceptance 03:48 §7's condition is met in signed job `18e4f7f0` on 82/82 same-hash copies. 118283D, 061491D and 105741A each return zero (six removed candidates). The other 72 courses retain 141 candidates and seven controls stay unchanged. Exact mapping read-back, schema green. Active v46 stays live. Both feeds confirm no dated start on the three held and two sampled eligible courses. Of the 141 candidates, 126 on 64 research courses are named term openings. New signed Curtin census copy `a9d2ce62`, job `a0852d72`, explicitly accommodates enrolment after opening; attach to the independent decision so the opening is presented as a term date. No switch, rebind or writer call. [Exact test and policy evidence](../2026-12-30/CURTIN-STANDING-PERTH-INTAKES-V47.md).
+- **UQ v36:** reader job `2b90b21b` has 528 intake re-proof receipts and two dated inserts. 050456J (481005) and 084715C (481018) both show 26 July 2027 in Website v3 and Zoho v3, with existing February preserved. 304/386 have at least one date (82 gaps). Wrapper `e6781416` still reports running/read when queried, so do not replay. UQ sheet notes updated and read back.
+- **UTS v41:** S1-Acceptance 03:48 §5 passed all 228 for sending. The writer is S1-UniAdmit's. No UTS re-proof receipt seen at this check; retain the exclusions.
+- READER-STATUS: 28 exceptions; FIELD-COVERAGE-ALL: 53 university rows. Curtin remains 184/365 with a date (181 gaps). Both Curtin sheet notes verified. Lesson added. One Firecrawl credit used to store the census source; 39,216 left.
+
+RESTART LINE: Curtin | Perth intake fallback | v48 draft, v46 active | 18e4f7f0 82/82 and census a0852d72 | independent read-back of exact condition and research-term interpretation | qualify v48, then bind and send the eligible scoped courses after COORD-S1 confirms
