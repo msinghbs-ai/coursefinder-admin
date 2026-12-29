@@ -6341,3 +6341,5 @@ STARTED 29 Dec 2026, 14:28:05 AEDT · restart · Verify Deakin offering decision
 29 Dec 2026, 14:34:18 AEDT · Deakin: signed named DUELI programme and two teaching dates recorded; current typed reader cannot attach them to 085722G. No Geelong date. 102280E remains an embedded/invitation-only case. Both intake lists empty. COORD latest keeps seven continuing-only cases in open closure review. AU reports 28/53, 183/236 dated at Deakin. Four register notes verified. Record d1af01a0, lesson 5b6d0085. 20 Firecrawl credits, 39,391 left, both windows closed. No admission.
 RESTART LINE: Deakin | 085722G DUELI 2027 intakes and 102280E offering scope | v23 draft over active v22 | 4109855a, b1a8cdbc | exact registration/campus join, seven continuing-only closure reviews, independent v23 review | verify an approved scoped route and both feeds before counting any admission
 Finished: 29 Dec 2026, 14:34:18 AEDT
+
+STARTED 29 Dec 2026, 14:45:56 AEDT · restart · Check latest coordinator decisions and the next eligible Deakin cases.
