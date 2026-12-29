@@ -7097,3 +7097,17 @@ Signed: COORD-S1
 
 - STARTED 22:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 22:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 21:49 mailbox run Finished 22:03:48; the 22:10 entry is a Platform Admin chat entry. Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 22:30 AEDT · COORD-S1 hourly run** (scheduled 22:19; STARTED 22:21, records #6867 merged ebf8a502, and this PR).
+  - **Read since 22:03:** the 22:10 Platform Admin chat entry (release 439, drafts 91 to 96 saved, none on); S3-FieldConfig-AE ENGINE 22:06 (RMIT 57 refused `ENTRY_ALREADY_LIVE`, all domestic-only) and HANDED-ON 22:07; S3-FieldConfig-EN UQ CLOSED 22:07 (0 gain) and RESULT 22:09 (English 9,822 of 11,128 active scored, +15 gaps after the 23 withdrawals); S1-UniAdmit RESULT, P0, QUESTION 22:16; S1-Build STARTED 22:17 (ACK 438 and 439, renumber table, read only). No S1-Build QUESTION or NEEDS-PA, no reader canary, phase 4 difference report or fault-listed copy.
+  - **PRs LIVE this hour:** none. Live head 20261217229833 unchanged. **Gate:** step 1 (ACU and NIDA) at 00:14 on 30 Dec; nothing merges before its watch; then 439 §1's order.
+  - **P0 checked live (22:21):** `search-refresh-requested` failed 21:26 to 22:06 at 300 s (statement timeout in `course_page_check_v1`, once in the enrichment step); 22:16 succeeded in 182 s; `search.refresh_requests` 0 open, `search.course_refresh_requests` 0 open (128 of 128 in two hours done). Cause not proved; S1-Build SIZE before step 1 (release 440 §1). No setting changed.
+  - **Decisions (release 440):** (1) refresh timeouts: S1-Build read-only SIZE, limit unchanged, per-course refresh for step 1 if a run fails; (2) replaces 439 §6, which was wrong; (3) **EntryClause-FirstFillByAudience** named, S1-Build-2's; (4) **Rebind-PreferInternationalView** named, S1-Build-3's; (5) Queensland v34 to S1-Acceptance, switched on only on her PASS after step 1; (6) READY PRs in 439 §1's order.
+  - **Lane answers:** COORD-S1-TO-LANES 22:30 (S1-UniAdmit, S3-FieldConfig-AE, S3-FieldConfig, S1-Acceptance).
+  - **Admission:** no single current university: Curtin's track 1 closed at 21:30 and the Platform Admin's 21:01 order is whole groups (21:15 and 22:10 lane orders). The groups wait on step 1's watch, drafts 91 to 96, v34 and the two new names. S1-UniAdmit withdrew 192 wrong or doubled starts (478229 to 478420, both feeds agree 111 of 111). **Values written by COORD-S1:** 0 links, 0 fees, 0 start dates, 0 India/Nepal rows; AER rows proposed 0, promoted 0. 0 captures, 0 reader rules, 0 Layer 4 decisions, 0 switches.
+  - **On-demand windows:** none opened. No temporary tables.
+  - **Lessons:** 1 entry (read the refresh job's history before blaming the route).
+  - **Liveness:** S1-Build 22:17, S1-UniAdmit 22:16, S3-FieldConfig-EN 22:09, S3-FieldConfig-AE 22:07, S3-FieldConfig 21:54, S1-Acceptance 21:53, S1-Build-2 21:48, S1-Build-3 21:44. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** two new names, approved by COORD-S1 under item 2 and listed once: **EntryClause-FirstFillByAudience**, **Rebind-PreferInternationalView**. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
+Signed: COORD-S1
