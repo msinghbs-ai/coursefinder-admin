@@ -6815,3 +6815,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 15:52:31 AEDT · COORD-S1 mailbox run (scheduled 15:49; its entry is headed 15:55, the planned time). Records #6740 merged as c9441af6 at 15:52:01, read back against main: release 418 and the 15:55 log entry each present once; no conflict markers. Steps 3 and 5 only (the 15:19 hourly run had no Finished line at reading). Live: none. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+## 29 Dec 2026, 15:59 AEDT · Hourly run (scheduled 15:55, Platform Admin chat)
+- **Scoreboard:** see the 15:57 row. Flat; starts −12 and fee −1 are wrong values taken down.
+- **Promises:** (1) "check that the New Zealand dates are live": not live. AUT's request settled at 15:12 with 0 written; the engine looks up pages for Australia only and then asks for a code New Zealand pages do not print. Release 417 (15:40, other COORD-S1 run) carries both repairs; drafts at 16:14, live only after step 1. (2) "whether the UNSW change has been started": done, #2647 READY 15:48, 117 of 117 written in the rolled-back trial. (3) College setting not saved (read 15:56).
+- **Correction to my own report of 15:10:** I told the Platform Admin 2,740 courses have no link. 461 of them show one. The number is 2,279.
+- **State lines (S1-Build 15:51), 39 names:** live inside another pull request 3, in draft 1, waiting for a name 3, dropped or not used 3, never started 29. Release 419 re-orders them. The largest one never started is the central entry grid reader, asked for on 28 December at 15:40.
+- **Current-list check:** Sydney done, 298 of 298. With Macquarie, RMIT and QUT 563 checked: 462 not listed, 49 under another code, 52 listed. Not sampled yet by S1-Acceptance.
+- **Monash:** the hourly run's Admit now e3711d50 is still reading.
+- **Live writes by COORD-S1:** none.
+- **Lessons:** (1) A count named "link" must be what the feeds show, not one column. (2) A "draft this now" in a release is followed up at the next run, not a day later.
+Signed: COORD-S1

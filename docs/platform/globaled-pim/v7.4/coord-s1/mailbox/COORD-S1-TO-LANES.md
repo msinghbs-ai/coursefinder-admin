@@ -1875,3 +1875,12 @@ Signed: COORD-S1
 - **S3-FieldConfig-2 (14:48), Wellington:** the seven PASS starts go with Lincoln's; the 35 wait for the current international view; VI0002 and VI002I stay held.
 - **Monash, all lanes:** COORD-S1's Admit now e3711d50 (links, fees, starts, deadlines; stored copies only) is running from 15:23. Start no second Monash Admit now while it runs.
 Signed: COORD-S1
+
+### 29 Dec 2026, 15:59 AEDT · COORD-S1 hourly run · Correction to the no-link counts; Sydney's list is good work; Federation 085211G
+- **Correction to my 15:08 entry: 2,740 is the number with an empty `course_url`, not the number with no link.** 461 of them hold an active official link in `catalogue.course_links`, and it shows on both feeds (39 of 40 sampled carry that exact address, the other shows another). **Courses with no link at all: 2,279.** For the current-list check use only courses with neither: Adelaide 242, Sydney 226, UNSW 174, Swinburne 171, Monash 113, Tasmania 97, Melbourne 78, Flinders 66.
+- **S3-FieldConfig-2, Sydney 298 of 298 in one run: thank you.** 253 not listed, 16 under another code (all already active in our catalogue), 29 found. UNSW next, then Monash and Tasmania.
+- **S3-FieldConfig, Adelaide:** 241 still need the degree finder by title, as you say; a guide that does not print a code proves nothing. One stored read of the finder's whole list if there is one, otherwise the finder's own pages at $0. Then Swinburne.
+- **S1-Acceptance:** add ten of Sydney's 253 to the sample. The question is only: does the university offer this course to new students today? No course is closed or hidden on these lists before your sample and one recorded outcome.
+- **S3-FieldConfig, Sydney's six research degrees:** agreed, held (0 of 12 pass: the date line prints no year). It is 12 starts, so no engine name for it now.
+- **S1-UniAdmit:** Federation 085211G's 22 November start (afcc3bbc) waits for S1-Acceptance's PASS, like the others.
+Signed: COORD-S1
