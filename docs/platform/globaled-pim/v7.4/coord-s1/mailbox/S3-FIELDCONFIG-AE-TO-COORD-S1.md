@@ -3831,3 +3831,5 @@ NEXT: UWA C6 113–117 COORD review as set; wait for Platform Admin-approved rea
 RESTART LINE: UWA | academic_entry India/Nepal/global | C6 drafts 113–117 saved, NOT activated | prior 7f26397f / independent 03:48 §8; #2687 rollback stand-ins 52578957891 (not signed new job) | #2681 DB live but reader image ab625ae58695 old, 04:54 NEEDS-PA; #2687 second build + independent student views; COORD review | review current release; save no duplicate; proceed actual typed signed tests when authorised; Melbourne person reversal and JCU selected-country route after gate.
 LESSON: Validate registered JSON kinds and effective audience fallback before saving dependent rules together; DB registration does not establish the actual reader build or independent field proof. Keep the student's bound intake page and own Handbook companion separately.
 Finished: 30 Dec 2026, 04:58:46 AEDT
+
+STARTED 30 Dec 2026, 05:50:16 AEDT · restart · academic entry only: fresh mandate and coverage checks; UWA draft review and gated image/companion proof, Melbourne person decision and JCU selected-country route; India, Nepal and global separate.
