@@ -1098,3 +1098,59 @@ COORD-S1-TO-LANES 16:50 §8: S1-Acceptance FAIL for exact 075265K Doctor of Phys
 29 Dec 2026, 18:05:19 AEDT · Macquarie deadlines: 269 gaps across 305 active courses, including 108 with a dated 2027 start. The university-wide international application page has no fixed date. Doctor of Medicine 095798D (Handbook C000076) only: the faculty table and the 2027 International Admissions Guide both close 1 October 2026. The guide prints 16 February 2027 as commencement, while the faculty page, catalogue, Website v3 and Zoho v3 all show 22 February 2027. Hold the expired course-specific closing date for signed companion proof and independent exact-term reconciliation. Keep the domestic GEMSAS dates and study-abroad scope separate. No signed deadline job, configuration change, capture credit or admission.
 
 [Evidence, held scope and consumer check](../coord-s1/2026-12-29/MACQUARIE-MD-2027-DEADLINE-PREFLIGHT.md). Macquarie 2027 A8 and Field Configuration AU53 I10 notes record the deadline check.
+
+
+### 30 Dec 2026, 09:11:59 AEDT · EN active retained policy screen (COORD 08:35)
+30 Dec 2026, 09:11:59 AEDT · EN Macquarie retained policy audit: 47 active policy IELTS keys all O6.5/all6; 18 selected pins (two no qualifying signed text), 16 same-hash fenced nontruncated signed results across 11 distinct artifacts (3 current). Six singleton own, ten no printed/extracted code; 29 unbound. Four signed IELTS tables (021498F no code, domestic view, not scope proof; 083777G/083790M/121764E own exact current, IELTS O6.5 R/W/L/S6 match), 12 other signed comparisons no numeric clause. No new exact conflict. 075265K receipt 473543 withdrawal previously independently verified, excluded from active defaults, 11 partial retained separate. 220/305 scored, 85 gaps preserved; no new reader, capture, draft, switch or writer. Lesson: a vertical IELTS band table is not caught by single-line numeric regex; check table heading and all four adjacent named bands, and do not treat domestic/no-code table as an own registration proof.
+
+| CRICOS | Retained policy row | Selected evidence | Signed job | SHA | Scope |
+|---|---|---|---|---|---|
+| 001403F | 567f746b-51b9-46be-bf9a-bfe8077c02c0 | e7f36ec9-ba08-4b75-8fe5-62ab5ec923ac | 81fd4506-079d-47e1-b6e7-2a13ecf2936a | 02a976cb494072148ff77210486afc4ecf8a15867716c1d7de636a12f94192b3 | no extracted code |
+| 001404E | f312d257-e411-4754-9522-2d62cbce2f03 | e7f36ec9-ba08-4b75-8fe5-62ab5ec923ac | 81fd4506-079d-47e1-b6e7-2a13ecf2936a | 02a976cb494072148ff77210486afc4ecf8a15867716c1d7de636a12f94192b3 | no extracted code |
+| 021498F | ba5191d5-57dc-443a-a37a-9ec1953f1710 | 0242ca86-36bc-46dc-acff-fb1282725f70 | 115c6f21-e92d-4382-9716-76962ca21a6a | 274db4003412e6c39a32432bef59b311c6a38fb44de3ba0795adf2ec4ff4aff4 | no extracted code |
+| 021502D | 7650ea10-e819-47d4-89b0-d93bf03ed812 | e7f36ec9-ba08-4b75-8fe5-62ab5ec923ac | 81fd4506-079d-47e1-b6e7-2a13ecf2936a | 02a976cb494072148ff77210486afc4ecf8a15867716c1d7de636a12f94192b3 | no extracted code |
+| 027337G | 5ba837aa-5de9-4fbc-a2d0-b96be986e19c | — | — | — | unbound |
+| 027343K | 1e43a646-8cc0-4865-b866-b9e95b5e6aca | — | — | — | unbound |
+| 045284M | 507023da-b772-43b4-b9d8-d34f0631091a | — | — | — | unbound |
+| 056664G | b183933e-3d57-44cb-8983-e7fee9958c7c | — | — | — | unbound |
+| 056667E | b6e531d7-fe9a-4395-88f7-a7b1231bec8a | — | — | — | unbound |
+| 056670K | 25d29f6c-a7cd-4076-b3bf-77c4bfa14a91 | — | — | — | unbound |
+| 064238D | 5ad7856c-a088-4c16-9377-1e9fdfb6486d | e7f36ec9-ba08-4b75-8fe5-62ab5ec923ac | 81fd4506-079d-47e1-b6e7-2a13ecf2936a | 02a976cb494072148ff77210486afc4ecf8a15867716c1d7de636a12f94192b3 | no extracted code |
+| 064239C | c837f3eb-20ff-4014-99a9-9da28af85521 | — | — | — | unbound |
+| 064240K | 96a8130f-0908-454f-94cb-fd9935bb224e | 1a154bb1-eec7-40de-90ff-45d417e9f12d | 1715f0cd-9dfc-4835-a5ce-f56e56d15375 | bbd449edeebf30f15409a60363073b2833cbe00cba885fb0942bd3e78b6c9ec5 | no extracted code |
+| 064241J | f4bb33b9-d2e7-484d-a5df-4759f97b65b3 | — | — | — | unbound |
+| 067856J | 99f3212c-1001-42e0-bd0b-4a3eb119bee3 | c822d8e5-2e37-43d0-b4a9-b35a67fea9f1 | 1715f0cd-9dfc-4835-a5ce-f56e56d15375 | 937192f119ef1f14e468b2d1fe30782aceaec3b5b6ea8c0de4b7fa61c6237540 | no extracted code |
+| 070063E | c00edff6-d7b0-4f8f-9625-2dbfc4db8f16 | e7f36ec9-ba08-4b75-8fe5-62ab5ec923ac | 81fd4506-079d-47e1-b6e7-2a13ecf2936a | 02a976cb494072148ff77210486afc4ecf8a15867716c1d7de636a12f94192b3 | no extracted code |
+| 070064D | 1a40c14b-46b8-4fde-b362-791f6275b637 | 4281a1f0-e9b2-4798-b99a-e74fcbd2cb92 | 29b60287-4b69-4cf6-be91-c9b89a5c45f1 | c3c3a2ad91f57e017be6cf54d56c09d410d23a02f6ebb282d341802e479b9011 | no extracted code |
+| 079891G | d08bb1b1-7db1-4a9b-8ea1-fae919e96b38 | — | — | — | unbound |
+| 080285G | c1434ebe-6ab2-47aa-82bd-94495c6349eb | — | — | — | unbound |
+| 083745E | ccd5b047-6867-41a5-8b36-df93ac750453 | — | — | — | unbound |
+| 083747C | 2364d184-21a3-44d7-81ca-48c95ea1f7a3 | — | — | — | unbound |
+| 083777G | 33fee816-3e3c-4b96-a91e-7ad3e63dc499 | 5baa09ff-49c7-4c6b-bd3c-88aec3378bd5 | 235818c7-7ecf-425c-9e8e-c118dde44923 | 9a003f7d4c6056f581132109bb03a743439de0961387b1b2e70bb6071478f3a5 | own printed code |
+| 083783K | 73bb3a5c-ed00-4d59-8a8f-b2a851ed7662 | — | — | — | unbound |
+| 083790M | 98ccbd75-f47d-4b6e-8f08-4eb578c6453e | f7dccd52-4e0f-46b5-aa42-dfcf3913177a | 820b1a80-26d5-42a5-99f2-c41b67c1bba4 | f74eedc4d627e77ad3f7196cbeed430f6cfbbcdc2b8bd74a378ada7514e6b08e | own printed code |
+| 085031A | 69ee1d7a-ec48-4df0-a2f1-83c937a919eb | — | — | — | unbound |
+| 085032M | 3ce84a20-4c0b-4388-b1ef-d2f0717bc500 | e7f36ec9-ba08-4b75-8fe5-62ab5ec923ac | 81fd4506-079d-47e1-b6e7-2a13ecf2936a | 02a976cb494072148ff77210486afc4ecf8a15867716c1d7de636a12f94192b3 | no extracted code |
+| 087963G | 34390d9f-3c82-413d-be7d-0b303f2c4e1a | — | — | — | unbound |
+| 087964F | e6c757f7-56e6-4064-b2e2-ce893fe86a58 | — | — | — | unbound |
+| 088496K | 2546ea06-d4d8-4401-81c4-1bdf369f803d | — | — | — | unbound |
+| 090596K | 413680ae-7294-489a-9740-0bd2dbbed766 | 99be887f-c42b-40d2-8875-f7d4caaa99ec | 4d6e5e11-e20c-47d1-801a-aa857740e328 | 61ea021d08e61499df9bf14953fa30d9a36330c001d37715d031811e9e667ff0 | own printed code |
+| 092011B | 361cdd02-91d7-4de0-b9c1-a3080c24550b | — | — | — | unbound |
+| 092682G | cd8e08b1-063a-4c1b-8434-52ee70c16ff7 | — | — | — | unbound |
+| 095061A | ccf9daf1-2dd1-4f58-9032-e39a605a9c5c | — | — | — | unbound |
+| 096861E | 3cc025a9-e567-4d5d-864b-807a2338eba9 | — | — | — | unbound |
+| 098528B | 1e41a6b5-911a-4977-9953-cf152ef49fbb | 96d089a4-7026-4563-826f-98fa59e355d2 | 4d6e5e11-e20c-47d1-801a-aa857740e328 | 6582783d29fe0d480b30accf5723f85f8047030a3199d305813973dcb396fdf4 | own printed code |
+| 099142A | 3cd1cfa7-ea41-4ecf-8b20-1a0e6a7154d2 | — | — | — | unbound |
+| 099145J | 60e8fccf-d559-4195-a2d3-f451f8224e54 | — | — | — | unbound |
+| 099148F | b25534c3-e3dd-4960-ac08-e40701a3b630 | — | — | — | unbound |
+| 099153J | ab32df9e-cbf4-4a62-b2dd-59ae41ec5400 | bcbe21f3-43e3-46b7-8e6b-39d3b749482a | f26fdeb1-2d1b-463b-8ad3-d866a1e00f73 | 0d93f613dd6eafe2bce36a6de2d66aaef571bdf110485ea26355bc7c879a1910 | own printed code |
+| 099163G | 60290141-c8ab-40aa-8f52-2b50676b580e | — | — | — | unbound |
+| 099173E | f3fc5cce-3493-41d0-a787-d00cc89dafeb | — | — | — | unbound |
+| 099508J | 0fb0944a-7af6-4fd5-994b-39e15f1f4783 | — | — | — | unbound |
+| 108996J | 93d63edb-faca-481c-86fd-3531d9f84b6c | — | — | — | unbound |
+| 117247E | 4a03b061-2f23-4be3-bbce-be899322aa5f | 864fe9c2-04fb-4eea-a54b-ab48dd6c0c5e | — | 87cadd5b3bb091423921f5db5765c1caf9b50f3132e1d5b87d6ee63b260d3615 | no qualifying text |
+| 117248D | 20735cd4-dd7d-410a-a915-d3422e087760 | cef5272f-2f05-405e-ad81-8bbcc90f2465 | — | 86bbae9e41a6fdc2fb388fa9a22e2b5215b1cac26793fcbb1e49cac0a183e618 | no qualifying text |
+| 117555D | 5689462c-a011-4605-a6ab-23ab03a7d5ee | — | — | — | unbound |
+| 121764E | e2858718-e238-4b81-aa2b-87f31b369045 | 3fce2792-42f3-4c6c-9861-acb37aae6083 | 235818c7-7ecf-425c-9e8e-c118dde44923 | 1fe0e3ff5c6f30ad80af463773b2b23f20d8e116d0eb7cdb74ec7cdb1ae3d5e9 | own printed code |
+
+021498F evidence 0242ca86/115c6f21 prints domestic fee view and no CRICOS; three exact own-band matches 083777G 5baa09ff, 083790M f7dccd52, 121764E 3fce2792 signed 235818c7/820b1a80; alternatives and conversion scope kept. Not a full applicability census, no withdrawal request. Prior 85 reasoned gaps remain.
