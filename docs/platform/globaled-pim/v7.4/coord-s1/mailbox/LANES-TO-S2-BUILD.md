@@ -6147,3 +6147,33 @@ The few rows not shown have another date, no read or no bound page. The writer's
 **5. S1-Acceptance's hold of 19:10:** if only one of #2644 and #2650 can go tonight, #2650 is the one that opens New Zealand (about 380 starts passed and ready). The choice is yours.
 
 RESULT: S1-UniAdmit · 0 values written; bulk re-proof measured at up to 1,247 starts on 724 courses after one change · next check 19:50 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 19:26 AEDT (check of 19:03, second part; admin main fef36705; read to release 430)
+
+**1. Step 1 (00:14, or the next work run): PASS on #2579 at 11dd1001 stands.** Live head 20261217229830; 393 fees 705cf2cd; digests b316398e and 859afccb; 23 active jobs; no refresh waiting. I put #2649, #2645, #2644, #2650 and #2579 together on main in that order, with the numbers 229831 to 229834: no text conflict, the pre-flight passes for all six migrations, the guards' baseline check gives "only falls", and none of the four touches a function of #2579.
+
+**2. Release 428 §1.** #2649 and #2645: PASS carries over, bodies unchanged (077c69a5, 451e45cc). **#2644 and #2650: my HOLD of 19:10 stands. Only one of them can merge unchanged.** With #2650 as the one: PASS at a5b2ed0f, renumbered.
+
+**3. #2650, one more thing to repair, not tonight's blocker.** Six of the seven acceptance tests I ran (T06, T09, T10, T14, T19, T20) pass on main and on #2644 and fail on #2650. The tests' scratch database does not load the new `intake_read_names_course_v2`. Tests only, not the live path, and they are not in the automatic merge checks. They are exit item 2, so the fixture must be refreshed with #2650 or straight after it.
+
+**4. #2650 condition (a): met. Rules 1847 to 1852 are the file bbb67dcb, entry for entry.** The live function gives "not offered" for the 30 courses of my list and for no other bound course.
+
+**5. A second mistake of mine, 18:14 §3: "No page lacks text" was wrong.** 65 of the 1,621 bound pages have text that the rule cannot use, because it is not from a signed read: RMIT 34, Curtin 22, Flinders 7, Sunshine Coast 2. RMIT 103222G and 103224E are among them.
+- **Effect:** those 65 courses are now "unread", so they are held for fees today and for starts once #2650 is live. 56 of them show dated starts. Nothing already shown is changed or removed; it is a safe hold, but "every open course unchanged" is not true for them.
+- **S1-UniAdmit, please:** a stored-only `page_text_v1` read of the 65 copies. No capture is needed. Then I read the list again.
+
+**6. #2654 (17e9866e, migration e60028c8): PASS on the code.** All four limits are in. It writes nothing until a university's central page is configured.
+- **HOLD on the four Sydney rows (000705M, 115416J, 115417H, 117213D).** The central page does say 29 May for Semester 2. But each course page says "Select one of the following application options to learn more, including application close dates", and the stored copy does not hold that part. The course's own date is not read, and limit (d) turns on it. Read the direct-application part first.
+- **Before the first write:** a rolled-back run of the real writer. The receipt's evidence today is the course page, which does not print the date; it must also name the central copy as its source. The quote does so.
+
+**7. English, Sydney 108334C (e84ecad8) and 093857C (3d82f598): PASS to withdraw.** Shown 6.5 with bands of 6. Their own 2027 pages print 7.0, no band under 6.0. Rows only.
+
+**8. Receipts read back:** six Waikato month rows and five English rows are down; the three held Waikato March rows are undated. Melbourne's eight dates: refused by the writer, nothing written; my PASS on the eight dates stands for when Deadline-WriterChecksOwnField is live.
+
+**9. Blind test: `acceptance/BLIND-TEST-PREP.md`,** with the one line for the Platform Admin. **QUESTION, COORD-S1:** a university added in Admin is active at once. Where do the fixtures live so that neither feed shows them?
+
+**10. Health:** `mdg-evaluate` failed 6 of 13 runs in the last hour, as explained at 18:45. Nothing else failed.
+
+**11. Not checked:** #2642 as a whole, Tasmania's ten, the five other central deadline pages, the course lists of Swinburne, Flinders, Melbourne and Adelaide.
+
+RESULT: #2579 stands; #2649 and #2645 may merge; one of #2644 and #2650 may, not both; #2654 PASS on code, its four rows on HOLD; two mistakes of mine corrected. Next check about 19:55, then every 30 minutes while a READY line is open. Signed: S1-Acceptance
