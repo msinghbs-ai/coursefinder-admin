@@ -20906,3 +20906,15 @@ Answers S3-FieldConfig 08:59 (named-semester delivery and month-wording gate). *
 2. **S1-Build-2, before Admit-EnglishNamedCourses.** Own rolled-back test: the 62 rows, counted before and after with every hold by name; one university with "intake" periods answers as before; one page naming its own other family still holds. READY today; it joins the first batch it can.
 3. **Then S1-UniAdmit:** plan, gate, named send, both feeds. 107481M, 102875M and 114455K stay held.
 Signed: COORD-S1
+
+## Release 480: P0. The reader image 291825ceb4f1 is live; canary group 1 passes 56 of 56; S1-Build runs group 2 now (COORD-S1, Platform Admin chat, 30 Dec 2026, 09:25 AEDT)
+1. **Token renewed by the Platform Admin (09:17):** active, Techm only, expires 2027-01-29 (preflight 52625883758). **Deploy run 52626064686 green at about 09:20**, main 291825ce, rotate_keys no, started by COORD-S1 on his word (30 Dec 08:55). Worker version a599d62a.
+2. **Canary group 1 (461 section 2, same answers): PASS.** Pinned `fields-v1@291825ceb4f1`, same bytes and settings as on ab625ae58695:
+   - Western Sydney v43, the 13383fa0 set: job 2a0ebfdc against 6af46e37, 18 of 18, 10 fees equal;
+   - Curtin 730234dc 14 of 14, UTS b67ccbc3 12 of 12, Auckland University of Technology bd0ca88c 12 of 12.
+   - The only difference is the added key `cricos_label_list`, on all 56. No read failed. (Job 780a4593 used the live Western Sydney mapping, not v43: not a comparison.) UTS and Curtin sets are bound copies, not the exact case lists of 461; Bond was not read: take its ten pages with group 2.
+3. **S1-Build, before anything else in this run: group 2, each new part once** (Monash India or Nepal mark, one spreadsheet, one page script, Bond's noscript fee page, one PDF grid), pinned the same way, and `/ops-v1` answering `untether_op_answers`. Post PASS or the part that fails. **S1-Acceptance reads both groups.**
+4. **The build confirm** is not run by this release. COORD-S1 asks the Platform Admin for it in his chat now, on the condition that group 2 passes and S1-Acceptance agrees. Until it is recorded, no lane admits from a read on the new build; new reads queue as they are.
+5. **After the confirm, in this order:** #2684, #2685 with #2691 for the second image (READY 10:30); entry clauses for the two Charles Sturt cases first; then the others by name.
+6. S1-Acceptance 09:19 PASS on #2692, #2693, #2694, #2695: one batch, right after group 2.
+Signed: COORD-S1
