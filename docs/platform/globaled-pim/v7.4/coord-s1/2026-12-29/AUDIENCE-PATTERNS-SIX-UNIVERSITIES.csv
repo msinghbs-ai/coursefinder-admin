@@ -1,0 +1,9 @@
+university,bound_pages_tested,entry_for_all.audience_patterns,courses_it_stops
+Curtin University,324,"not_offered=This course (?:can only be undertaken[^.]{0,60} and )?is not available to international students stud(?:ying|y)[^.]{0,60}(?:student|study) visa","8: 041794K, 099031G, 114119D, 118502J, 074661F, 006093G, 043993J, 043955D"
+Flinders University,429,not_offered=This course is (?:currently )?not available (?:to|for) international students,"6: 063691B, 091846M, 115225E, 115226D, 109279H, 093041K"
+Griffith University,260,not_offered=This program is not available to International students studying in Australia on a student visa,1: 044347J
+Griffith University,260,not_offered=only available to International students studying in their home country or in Australia on a visa other than a student visa,1: 061457F
+Griffith University,260,not_offered=You will require a visa \(other than a student visa\),1: 032140A
+RMIT University,370,not_offered=not available (?:for|to) international students (?:intending to study )?on a student visa,"9: 103208E, 073315K, 103217D, 103221H, 103222G, 103224E, 099577G, 080227G, 052377C"
+Torrens University Australia,131,not_offered=Student[[:space:]]+Domestic[[:space:]]+Course duration,"4: 102916G, 102917F, 102918E, 103344H"
+University of the Sunshine Coast,107,not_offered=This program is only available to domestic students,"2: 099037B, 075467M"
