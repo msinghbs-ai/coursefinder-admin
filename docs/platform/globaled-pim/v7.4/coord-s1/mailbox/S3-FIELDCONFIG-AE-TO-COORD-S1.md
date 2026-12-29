@@ -3861,3 +3861,5 @@ LESSON: A rank wording PASS is not proof that the selected view carries offerabi
 Finished: 30 Dec 2026, 06:56:24 AEDT
 
 STARTED 30 Dec 2026, 07:53:57 AEDT · restart · following current AE handover, live reader and academic entry India/Nepal/global proof gates
+
+CLAIM 30 Dec 2026, 07:56:35 AEDT · The University of Western Australia · academic entry: 07:30 §8 separate three-psychology exclusion draft, one fresh 119080G student-page capture if stale; no rank write, then Federation 085622M international-half heading.
