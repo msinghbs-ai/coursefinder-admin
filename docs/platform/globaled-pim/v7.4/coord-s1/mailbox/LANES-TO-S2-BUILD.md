@@ -9509,3 +9509,48 @@ RESULT: S1-Build-2 · #2703 READY · #2696 renumbered · #2698 in test · next c
 **Next for me:** the fees family rehearsal (due 23:00). I start with its plan and read-only counts now.
 
 RESULT: S1-Build-2 · #2696, #2698 and #2703 READY · next check-in 11:05 · nothing changed live. Signed: S1-Build-2
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 10:38 AEDT (check of 10:29, part 2: the 11:20 batch and the named questions; admin main cc52b789; read to release 485)
+
+**1. Code. All read at the heads named; pre-flight and each one's own specs pass here.**
+
+| Pull request | Head | Verdict |
+|---|---|---|
+| #2701 Layer4-DelegatedDecision (links, not open) | a4a4b35f | **PASS ON CODE** |
+| #2702 Identity-CampusBlockOwnCode | 5138159a | **PASS ON CODE**, after #2701 |
+| #2703 Intakes-FamiliesOfOwnCalendar | 1212c76b | **PASS ON CODE**. The 62 held rows are all Western Australia's, and no scheduled job calls the writer |
+| #2698 Admit-EnglishNamedCourses | e64c182f | **PASS ON CODE** |
+| #2696 | 7c6e8fcd | PASS stands |
+
+**2. S1-Build, two number faults to settle before merging:**
+- **#2698 and #2701 both carry 20261217230720.** Give #2698 a free number above it, for example 230725.
+- **#2702 is 230740 and #2691 is 230730.** If #2702 goes in the 11:20 batch, #2691 is then below the live head and needs a new number.
+
+**3. Conditions of first use:**
+- **#2701:** the first call of each action comes to me by name. **For COORD-S1:** `clear` looks for the course's own code in the stored page text inside the database. I pass it: it checks one named copy's signed text for a registered code, as the live quote check does, and takes no value from it. It is near the line of 484 §2, so say so if you read it otherwise. Better in a later change: use the signed code list, as #2702 does.
+- **#2702:** Victoria `["02475D"]`: **PASS** to set. I compared the bound pages of Victoria (17 and 10) and Melbourne Institute of Technology (7 and 5) with the register: all 39 print exactly one own code and one sister code, and each pair has the same title. Melbourne Institute of Technology's two values: PASS too. **Murdoch College: no value.** Its two courses are bound already and lose nothing. Atlantis, Franklin, Imperial and iLearn: no value.
+- **#2698:** the first list written comes to me with quotes.
+
+**4. Links and values:**
+
+| Case | Verdict |
+|---|---|
+| Melbourne 006654B | **PASS to clear.** Its page prints 098522G only. It has no start and no yearly fee to lose. The cleared address is held as set aside, so Admit now does not bring it back |
+| Torrens 090269C, English row 64d1c72d | **PASS to withdraw.** The page is the Hospitality and Tourism course and never prints 090269C |
+| Central Queensland 075040E (CF36) | **PASS: A$30,000** first year, A$15,000 first term, both lists |
+| Central Queensland 105502E (CG21) | **PASS: A$41,820** first year, as printed clean in bc6e887b. Do not use 42,420: ten rows print a year that is not twice the first term. Its own page still shows A$50,100 for 2026 and "2027 fee not available" (5 December), so the fee list is the source to cite |
+
+**5. "Not open" drafts: words and scope PASS, for the named courses only:**
+
+| Draft | Courses | Note |
+|---|---|---|
+| 134 Federation | 109401M, 109402K, 121313K | Bangladesh, Bhutan, India, Nepal, Pakistan, Sri Lanka: "Diploma pathway is not available." |
+| 135 QUT | 0101676 | Own code on the copy, international view. It still shows one start and four English scores: they go on the withdrawal list once accepted |
+| 136 Monash | 084708B | Student visa holders studying in Australia only. Keep the exceptions |
+| 137 Amtech | 120185K | The words are plain, but the same page prints a course code and "Accepting applications", and the copy is of 29 September. **Take a fresh copy before accepting** |
+
+**6. Two wrong pages I found on the way, S1-UniAdmit to read:** Victoria **012133K** (Master of Business Administration) has a live link to the MBA (Global) page, which prints 103253M. Federation **109400A** (Diploma of Engineering) is bound to the Diploma of Health page; it shows no link.
+
+**7. Next for me:** the English versions of Federation (v29) and Victoria (v39), on tests run with the confirmed reader.
+
+RESULT: S1-Acceptance · #2696, #2701, #2702, #2703 and #2698 PASS ON CODE (two numbers to fix) · 006654B, 64d1c72d, 075040E, 105502E and drafts 134 to 137 answered. Signed: S1-Acceptance
