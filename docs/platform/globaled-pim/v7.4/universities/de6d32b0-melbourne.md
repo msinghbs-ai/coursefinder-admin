@@ -836,3 +836,19 @@ Sheet L487/H15 native readback [{"title":"Melbourne 2027","value":true,"neighbou
 - [78-key record](../coord-s1/2026-12-29/MELBOURNE-NO-LINK-78-PREFLIGHT.csv), [six other-code pages](../coord-s1/2026-12-29/MELBOURNE-NO-LINK-OTHER-CODE.csv), [five exact shared-page codes](../coord-s1/2026-12-29/MELBOURNE-NO-LINK-LISTED-SHARED.csv). Handbook index stored copy `3d7bee7a`, current text job `d084ac5b`, contains a single diff page, not the full index. Verified all 28 live pages in exact course-code order (558 unique). Stored 2027 fields read `b944c9dd` returned five copies, two other-code identities, three without a printed code, all international_view=false. Three refusals cover four course keys because the two Applied Econometrics rows point to one copy.
 - Shared study abroad and exchange page signed text `a82d5488` / `209f329c`: 041630G, 041631G and 094127G are exchange; 045530B and 045532M are study abroad. It is a shared page and is not a canonical link proof. Preserve withdrawal 456654 on 045530B's formerly annual row. Printed semester values depend on study load (A$13,000 for four subjects, A$9,750 for three); independently review proof via the normal route. No course status, link or fee mutation.
 - Offering and amount check from COORD: 085109F and 105697M both have no intake in Website v3 and Zoho v3. 085109F has no 2027 provider fee; both feeds show A$23,700 undated regulatory total. 105697M still has 2027 A$50,720 annual active in both feeds, row `50746036-bd70-4eb7-96a0-62aa8e888787`; prior intake withdrawal receipt 472447. Keep the fees with COORD-S1/S1-UniAdmit for the previously assigned disposition.
+
+### 29 Dec 2026, 17:40:09 AEDT · Melbourne undergraduate July deadline scope
+
+- 438 active, 379 without a 2027 deadline, 102 of those with a dated 2027 start. Seven bound bachelor registrations have a July start, all 26 July. Signed international admissions centre copy `b0b549f6-b6e0-4e5f-9d9e-981bd45e7ea4` / `9deedd7b-5444-4235-bfd6-9c55e9f1093c` prints 31 May 2027 for direct international mid-year undergraduate applications.
+- Each of the seven stored course How to apply pages prints the same 31 March 2027 banner under international key dates. That includes Oral Health 053176D, whose bound and live explicitly international page offers March only. Hold the 26 July catalogue row for independent scope review. The other six show a July label, but a repeated banner and a distinct date in the centre do not qualify any as exact. The explicitly international HTTP response for each of the seven pages returned no matching dated mid-year banner. Four plain-location controls also returned no dated banner in their HTML. No conclusion from any HTML miss alone.
+- The DB clause comparator accepts 31 March as an application date but cannot join the bare mid-year label to the active `semester 2` row. Preserve that refusal, the editorial scope conflict and the writer gate in release 422 §4. No draft activation, admission or credit. Read back the 2027 register and AU53 note.
+
+| CRICOS | Bound text intake | How to apply evidence | Signed job |
+|---|---|---|---|
+| 002143B | February, July | `ac956887-66f0-4989-a4d3-3656259807c7` | `6114cc81-53d3-40e9-ab8f-3a5cb678a475` |
+| 002153M | March, July | `39970370-551b-43db-8a75-9ba250831904` | `6114cc81-53d3-40e9-ab8f-3a5cb678a475` |
+| 002167E | March, July | `a36c0c0a-33ab-4c4b-a853-3270da3b586d` | `42e0b154-b891-4350-adbb-8b6306d0a0f1` |
+| 037228G | March, July | `3a688702-902c-4338-815c-0b2e40b3d5b5` | `742433dc-bef6-4653-a358-6eac2c601926` |
+| 053176D | March | `238bec30-15d3-491f-ac1d-ef101f023636` | `42e0b154-b891-4350-adbb-8b6306d0a0f1` |
+| 058838G | March, July | `d16e735d-ce63-470f-9919-9c3d72192dab` | `42e0b154-b891-4350-adbb-8b6306d0a0f1` |
+| 090744C | March, July | `5f04fd60-e4a0-49bf-a6d7-bddd6b01b0c4` | `742433dc-bef6-4653-a358-6eac2c601926` |
