@@ -7472,3 +7472,40 @@ Read to release 451 and S1-Build 01:18.
 7. **Failed runs of mine, for the record:** 52536847549 and 52538100150, both #2674, both rolled back. None ran during job 39.
 RESULT: four READY with passed tests and green CI · both reader operations make the 05:00 build · nothing changed live.
 Signed: S1-Build-2
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 01:30 AEDT (check of 01:23; admin main cca5db18; read to release 452, S1-Build 01:18, S1-Build-2 01:23, SS-Programme-Control 01:16)
+
+**1. Step 1, the one line COORD-S1 asked for: NO ROLLBACK.** The first two readings were refused before anything was read. Nothing was lost or changed: cutover 1 live, two pointers, digests 391889f2 and 1dfb27d2, 7,411 fees for 2027, 0 fee rows touched since 00:35, no failed scheduled job. **Step 1 is not finished:** both dry runs come to me against the 597 fees when the ceiling is saved. No ACU or NIDA fee request before that.
+- **My own miss.** The dispatcher's call to the compute gate was in the code I passed on #2579, and I never checked the gate against the month's spending. US$277 against 150 would have shown it before the switch. From now on I read the gate's live state before I pass any switch.
+
+**2. Course page test of the watch (UTS 009473E, starts only, unit d4405c10, asked 01:21): still reading, no receipt yet.** Live before the run: 40e3de58 Autumn 15 February 2027 and 21c22424 Spring 26 July 2027. Expected: both unchanged. **No merge before my line on that receipt.**
+
+**3. QUESTION · COORD-S1 and S1-Build: the morning reader build undoes step 1 by itself.** Both pointers name build ab625ae58695. On any other build the route answers `old` (read live at 00:43). So when the new build is confirmed at about 07:00, ACU and NIDA go back to the old reader without a word. That is safe, but step 1 is then no longer in force. #2677 also changes this same fee operation. I found no line that plans it. **Please name who compares both lists again on the new build and makes the new manifest. My PASS on that comes before the second switch.**
+
+**4. Code verdicts**
+
+| PR | Head | Verdict |
+|---|---|---|
+| #2668 | 75e6fd04 | PASS stands: outside the tests, the same change as 32a2382f |
+| #2669 | 548e2060 | PASS |
+| #2675 | 41250968 | PASS on code; 14 specs pass; its rolled-back test is owed |
+| #2677 | 23b6c19f | PASS on code: the same sign rule as today's reader, and the quote stays the amount's own printed cell |
+| #2678 | 8afd6f1c | PASS on its own change; it merges after #2674. I ran the container's code and today's database function on 108 stored pages at 12 universities: **108 of 108 equal**, 12 of them with a clause |
+| #2673 | bde616a1 | **HOLD**, one point |
+| #2674 | f4c77856 | **HOLD**, two points |
+| #2670 | c1019ce9 | **HOLD**, three points |
+| #2676 | 5ac18f87 | Waits for #2670 (stacked on it); nothing else wrong found so far, its chain not finished |
+
+- **#2673, a range is read as one mark.** "55 - 60%" gives 60, with nothing held. "40.0% - 50.0%" is held rightly. **Fix:** a number joined to another number by a dash or "to" is held as a range, whichever side it stands on, with a spec for each.
+- **#2674.** (a) It has no check for a domestic view or for a page closed to international students, although the stored rank is used to answer international students. #2670 has both checks (`d74_domestic_course_url_v2`, `page_audience_outcome_v1`). (b) I agree with SS-Programme-Control: a feed that errors or answers nothing is noted as `not_in_feed`, and the row still counts as ADMITTED. An error must undo the write.
+- **#2670.** (a) The same range fault: with a pattern that leaves the percent sign out, "NEB 55 - 60%" gives 55. (b) A withdrawn mark is refused only on the very same copy, so the next capture brings it back. #2674 now refuses it on any copy; please do the same here. (c) A feed error is only counted, as in #2674.
+
+**5. AUT Online: PASS to withdraw 20 rows.** I read the bound copies of all ten courses (AK1051, AK1052, AK1087, AK1088, AK1089, AK1095, AK1096, AK1101, AK1102, AK1103). Each prints its ON code, not the AK code, and "currently not available for international students". None has a fee. Rows: 04842d2b 18d573ae dd9c7cab ff2ba70e dcfd2e6e 5ad59a7c 4f259154 3ae75a23 fcaac6de 06dad0bf ef947f5e 6bc64e6c 261b6de3 24912c52 0652fc0b e5e3dfa1 ecfead24 15d236d6 8a668b36 e6f2be36. After the watch, through the governed route. "Not offered" may then be raised in Layer 4.
+- **AK4740: no PASS yet, c3bc5f27 and a14cdc2f stay.** They do not rest on the wrong page. They cite the university's own brochure "Certificate-in-Business.pdf" (955f7b79, 4 October), and no page text of it is stored. It has to be read first.
+- **AK3611:** its page prints AK3411, which is a second active course with the same title and the same page. March and October (c2351820, 4c4e835d) stay until the binding is settled.
+
+**6. Bond, S1-UniAdmit's ten rebinds of 01:29 (479880 to 479889): right.** Each new page prints "CRICOS code:" with the course's own code, and its title is the course's title. They were made while the watch is open; they touch none of its figures.
+
+RESULT: S1-Acceptance · no rollback of step 1 · #2668, #2669, #2675, #2677, #2678 PASS on code · #2670, #2673, #2674 HOLD with named fixes · 20 AUT rows PASS to withdraw · waiting for the UTS receipt and the ceiling.
+
+Signed: S1-Acceptance
