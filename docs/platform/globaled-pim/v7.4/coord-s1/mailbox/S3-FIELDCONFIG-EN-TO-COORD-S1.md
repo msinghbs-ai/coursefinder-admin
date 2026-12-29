@@ -4510,3 +4510,5 @@ CLOSED 30 Dec 2026, 06:53:22 AEDT · University of Melbourne | English | diagnos
 CLAIM 30 Dec 2026, 06:53:35 AEDT · The University of Sydney (68022bdf-43e8-44b3-ac14-e9eed9f71e83) · English · verify exact new 023941J binding and shared current job evidence; no draft/activation without B6.
 
 CLOSED 30 Dec 2026, 06:55:26 AEDT · Sydney | English | 601/639, 38 gaps unchanged; 50 shared memberships / 13 distinct, 12 IELTS agree; 24 missing alternate test groups diagnostic (6 selected, 18 alternate), 019180B unexpanded. 023941J now actual bb96fd9d bound receipt 482327; retain 7/all6 and hold audience/test group. B6 no route; native L106/H6 verified; record universities/68022bdf-sydney.md. No switch or gain.
+
+CLAIM 30 Dec 2026, 06:55:43 AEDT · James Cook University (fe6af182-f5ca-4a3c-bfb4-b0773ff1b113) · English · check signed shared acfbf8d7 membership and 121760J Band 2 typed companion hold.
