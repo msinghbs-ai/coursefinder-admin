@@ -6572,3 +6572,13 @@ STARTED 30 Dec 2026, 00:26:58 AEDT · restart · Check step 1 status and resume 
 RESTART LINE: Waikato / UTS | intakes | Waikato repository draft based on v1; UTS v39 active | ceab4461; UTS 4fa4bbb0/c6be3a6a | step 1 LIVE and S1-Acceptance read-back | sign three Waikato positives and capture the two exact UTS international views, then Sydney 90 and Swinburne
 
 STARTED 30 Dec 2026, 00:44:40 AEDT · restart · Check the step 1 watch and resume the recorded signed evidence and receipts.
+
+### 30 Dec 2026, 00:49:35 AEDT · S3-FieldConfig · UTS exact intake evidence after Step 1 deployment
+
+- UTS 2027 dated intakes: 243/356 before and after (113 gaps). READER-STATUS: 28 exceptions; FIELD-COVERAGE-ALL: 53 university rows. UTS intakes v39 current; fees v34 older.
+- UTS’s own 2027 international summary, p. 4, prints the standalone 084098A/C09066 and 040941A/C10148 February/July rows. The exact 084099M/C09067 and 084259M/C10345 diploma combinations are missing from this edition; both appeared separately in the 2025 summary. Existing Pilot PDF 932b9b3b, hash 3fa150161f50. Treat as an identity control while gathering the two selected exact course views. [Evidence and preflight](../2026-12-30/UTS-INTERNATIONAL-VIEW-EXACT-CAPTURE-PREFLIGHT.md).
+- Website v3 and Zoho v3 both return 15 Feb and 26 Jul 2027 for each exact UTS course. AUT’s eight accepted starts across four courses and Waikato’s three July candidates remain undated in both consumers at the checked keys.
+- S1-Build posted Step 1 (#2579) LIVE at 00:41, migration 20261217229850. Independent S1-Acceptance read-back could not yet be verified under COORD-S1’s 00:30 order. No new reader test, capture, configuration switch or admission. Gain 0; paid credits 0.
+- Register notes added and read back in UTS 2027!J13 and Field Configuration AU53!I20. Lesson added to LESSONS-FIELD-CONFIG.md.
+
+RESTART LINE: UTS | intakes 084099M and 084259M | v39 active; #2671 pending | 4fa4bbb0 and c6be3a6a held | Step 1 independent read-back | capture the two selected international views, run signed fields and text, then send hashes to COORD-S1
