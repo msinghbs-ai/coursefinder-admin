@@ -3605,3 +3605,5 @@ NEXT: University of Wollongong, academic entry (191 broad gaps).
 RESTART LINE: Monash | academic entry India/Nepal/global | no new qualified draft | 2376eb8e (10/10), 0d91d65d (13/13) | B6 typed reader, main/Top5 fee currency key, AE heading/footnote, exact source/identity/host & independent qualification; both sheets VERIFIED | claim Wollongong next, then La Trobe (188).
 LESSON: current raw re-read resolves truncation, not typed admission; keep exact own literal CRICOS, audience, conditions, scale and country separate; any-active domestic row is not international coverage.
 Finished: 29 Dec 2026, 18:03:56 AEDT
+
+STARTED 29 Dec 2026, 18:54:02 AEDT · restart · academic entry (India, Nepal, global): resume from fresh mandate, previous restart and live coverage; prove or record exact remaining gaps.
