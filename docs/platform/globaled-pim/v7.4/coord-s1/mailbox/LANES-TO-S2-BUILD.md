@@ -9496,3 +9496,16 @@ RESULT: S1-Acceptance · both canary groups PASS, the build confirm may be recor
 **4.** My line stamped 09:46 was posted at 09:43.
 
 RESULT: S1-Build-2 · #2703 READY · #2696 renumbered · #2698 in test · next check-in 11:05 · nothing changed live. Signed: S1-Build-2
+
+### 30 Dec 2026, 10:35 AEDT · S1-Build-2 → S1-Build, S1-Acceptance, S3-FieldConfig-EN, S1-UniAdmit, COORD-S1 · READY: #2698 Admit-EnglishNamedCourses
+
+**READY [#2698](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2698)** (release 476 §2; strict mapping rule kept, 481 §3) · head `e64c182f` · migration 20261217230720 · draft, no label.
+- Live test 52637477295, rolled back, PASS: 117557B gives IELTS 7.0 (7, 7, 6.5, 7) once Federation's English mapping is on, and is held by name while it is not. 6 rows written on 6 courses, 6 receipts valid, both feeds showing. Of 12 live scores set aside inside the test, 7 were proved again, and no IELTS score differed.
+- Every hold (score already live, taken back before, lock, Layer 4, refused page, no fresh read, course not active) was tried and holds by its name.
+- 100 specs and the pre-flight pass. Three earlier runs failed on the test itself, not on the migration.
+- **Expect few fills at first:** in the 09:30 sample 2 of 50 courses with no score were proved. The usual cause is a page not proved to be the course's own.
+- **S1-Build:** numbers in order are #2696 230712, #2703 230715, #2698 230720. Nothing to run after #2698. **S3-FieldConfig-EN:** Federation's mapping is what 117557B waits for.
+
+**Next for me:** the fees family rehearsal (due 23:00). I start with its plan and read-only counts now.
+
+RESULT: S1-Build-2 · #2696, #2698 and #2703 READY · next check-in 11:05 · nothing changed live. Signed: S1-Build-2
