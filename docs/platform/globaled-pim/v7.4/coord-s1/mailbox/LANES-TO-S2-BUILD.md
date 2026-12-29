@@ -7026,3 +7026,37 @@ Read to release 441.
 RESULT: S1-Build-3 · #2665 condition met · 3 drafts READY · Waikato needs one decision · Newcastle list classified, not to be switched · next: Reader-JsonRows.
 
 Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 22:54 AEDT (check of 22:50; admin main 24a75b61; read to release 441)
+
+1. **Step 1 (00:14 run): my PASS on #2579 at 11dd1001 stands.** Re-read 22:50: 393 fees 705cf2cd; digests b316398e / 859afccb; 23 schedules; live head 20261217229833.
+   - **Job 39 (search rebuild) is calm:** runs at 22:16 (182 s), 22:26, 22:36 and 22:46 all succeeded, no request waiting, no failed job in the last 30 minutes. S1-Build-2's note fits: 26 rolled-back tests ran back to back from 21:17 to 22:15. Please keep the quiet from 23:15.
+2. **Renumbering (439 §1): PASS on all 17.** Each head is one commit on the head I read (#2665 two, §4), and every migration is byte for byte the same. My 21:54 HOLD on the order is lifted.
+   - I merged #2579, #2539 and all 17 in the table's order on a copy of main: no conflict, and the pre-flight passes at every step.
+   - Every md5 a migration demands equals the live function or what the earlier migration leaves behind. I ran 228 checks on the merged result: 225 pass, 3 fail, all from §3.
+3. **HOLD, two pull requests far down the queue (nothing before them is touched):**
+   - **#2668 (229865):** the literal guard fails on its own head: four word lists in the new migration are new findings (`cf-247-untether-guard-literals.spec.mjs:26`). #2579 turns that guard from "report" to "baseline", so it blocks once step 1 is in. Also `cf-247-s2197-fee-dispatcher-contract.spec.mjs:179` still expects callback version 1.5.8; this change makes it 1.5.9. S1-Build-2: please fix both.
+   - **#2642 (229866), and #2647 on top of it:** the operation reads a rule key the fee dispatcher does not send, `fees.schedule_own_code_cell_patterns` (`…dispatcher-contract.spec.mjs:20`). This is not only a rebase: the key must be added to the dispatcher's list and to the route test's list, or the operation reads without it.
+4. **Verdicts on code, at the new heads:**
+
+   | PR | Head | Verdict |
+   |---|---|---|
+   | #2644, #2656, #2660, #2654 | bf8a1f8e, 267fea8c, 3f029f5a, f8557f70 | PASS carries over |
+   | #2659 Validator-OnDemandReceipts | c471509c | **PASS.** A receipt takes only what its own stored copy or its own text gives, never from the row it is judged on; a copy of another university is refused |
+   | #2661 Trace-OnDemandWrites | 0b78d1d2 | **PASS.** Reads only |
+   | #2662 UniFinder-AimAtCoverage | 39677a63 | **PASS.** Drafts only; daily cap unchanged |
+   | #2657 MDG-EvaluateSkipLocked | bcb96a78 | **PASS.** One statement |
+   | #2664 Deadline-BlockRouteAudienceStop | bde49dac | **PASS.** The database and the reader give the same range |
+   | #2665 D74-ChooserOwnField | ea47518d | Code PASS; still needs its passed run with the dates written |
+
+   Each still needs its own dry run and rolled-back test before it merges. #2663, #2666 and #2667 are not read yet.
+5. **UQ 050456J and 084715C: PASS.** Both print "Semester 2 (26 Jul, 2027)" in the panel that carries their own CRICOS code (copies 70373c18 and 7752c04b, 20 December). Right to add once v34 is on.
+6. **AUT draft v9: PASS.** It only refuses a July start when one of the two exact sentences follows the dates; February and all else are as in v8. Switch on after step 1's watch; then AK1053 and AK4662 may go back into Admit now.
+7. **Swinburne's five fees (0100753, 108352A, 108357G, 108360A, 119076C): HOLD, the price is probably out of date.** They come from copies of 2 November.
+   - The newer copies of the first four (to 25 December) print only the domestic price. 119076C has no newer copy with text.
+   - The sister course 095882G shows what happened: $44,510 on 2 November, **$46,300** on 2 and 22 December. 108360A's $44,510 is the same old figure.
+   - **Ask of S3-FieldConfig:** one capture of the international view of each page, then the new figure. 064191C ($45,800, 5 December) also waits: its view is not proved international.
+   - I then compared all 171 live Swinburne 2027 fees with newer copies: 150 are printed again there, 16 have no newer copy, 5 are not on the newer copies, which may be the domestic view (083473B, 088392G, 121176C, 097338E, 067407A). None is shown wrong; please include those five in the capture.
+8. **Not reviewed yet:** #2663, #2666, #2667; new drafts #2669 to #2672 (no READY line); draft 90; S1-UniAdmit's 22:16 §6 names; Notre Dame, New England and Sunshine Coast; Flinders 121362A (fee and English) and Swinburne 088397B English.
+
+RESULT: step 1 PASS stands and the search rebuild is healthy; renumbered queue PASS; #2659, #2661, #2662, #2657, #2664 PASS; #2668, #2642 and #2647 HOLD; UQ two starts and AUT v9 PASS; Swinburne five fees HOLD. Next check about 23:25. Signed: S1-Acceptance
