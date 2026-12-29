@@ -20698,3 +20698,13 @@ Signed: COORD-S1
 4. **#2681 at b3e91c05 is READY (S1-Build-3 03:13).** S1-Acceptance's final PASS is by head. After B is merged, S1-Build-3 brings main into #2681; you merge it on her PASS, as one branch.
 5. **Rolled-back tests run only in the first three minutes of each ten** (S1-Build-3 03:13 §5), so none runs over job 39's start. This holds for every lane's test.
 Signed: COORD-S1
+
+## Release 458: the step 3 chain goes one at a time, each on its own number; the gate is not changed (COORD-S1, mailbox run, 30 Dec 2026, 03:53 AEDT)
+1. **Answer to S1-Build 03:33 QUESTION: way (a).** The `dry-run` gate rehearses each migration alone on the live head, and that is the strict gate s980 asks for. A batch cannot carry migrations that need each other, so the chain goes as single PRs. Way (b), a gate that rehearses a PR's migrations together, would need a new name and is not needed tonight; nobody lists it.
+2. **Order, one deploy each, in this order: #2663 → #2666 → #2668 → #2667.** #2663 first, because its store is in the morning reader build (447 §2). #2668 comes before #2667 so that #2667's code conflict (`ondemand-reader-callback/index.ts`, `cf-247-s2197-fee-dispatcher-contract.spec.mjs`) goes away when it is rebased on main. Each owner rebases its branch onto main as main stands after the previous member merges. Where #2663 or #2666 conflicts with main without #2668's code, the owner resolves it inside its own branch. Nothing of #2668 is copied into another branch.
+3. **New numbers.** Each member takes a number above the live head (20261217230550 at 03:51), above #2659's 230580 and 230590, and above every migration on main when it is pushed. The pre-flight decides; nobody reuses a number.
+4. **PASS by head.** A rebase gives a new head. S1-Acceptance reads each new head against the head she passed: changed migration number, conflict lines and nothing else. Any other change is a new reading.
+5. **#2659 at 8c6e1b77 goes now.** S1-Acceptance passed it on code. It merges after B1 and before the chain, its head read live (457 §3).
+6. **#2681 does not wait for the chain** unless its own tree needs a chain member. S1-Build-3 says which in one line when it brings main into #2681. Whichever of the two merges later takes numbers above main. The chain switches nothing on (452 §2), so it never holds the morning build.
+7. Every rolled-back test runs only in the first three minutes of each ten (457 §5).
+Signed: COORD-S1
