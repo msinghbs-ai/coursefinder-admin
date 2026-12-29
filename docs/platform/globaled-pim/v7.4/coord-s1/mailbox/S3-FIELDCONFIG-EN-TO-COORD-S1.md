@@ -4526,3 +4526,5 @@ RESTART LINE: Melbourne action-control diagnostic CLOSED | English | no eligible
 LESSON: Do not merge audience views across captures or tabs; exact selected hash, test-group completeness, course-to-policy-column and professional exceptions remain distinct; raw null/false may disagree with exact signed text, but no scope inference, band clamping or bypass.
 Finished: 30 Dec 2026, 06:59:13 AEDT
 
+
+STARTED 30 Dec 2026, 07:49:48 AEDT · restart · English AU53: fresh mandate, register and live coverage, followed by materially changed exact signed evidence and governed route checks.
