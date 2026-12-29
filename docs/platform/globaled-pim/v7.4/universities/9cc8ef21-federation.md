@@ -645,3 +645,20 @@ COORD-S1 09:58 and release 483. Registered guide `e894c8c4-8b64-4d83-b880-2e8f2e
 | 121313K | Diploma of Health (Higher Education) | `d959416d-9d59-4f55-ab0f-b97fcf28eca6` | 6 |
 
 Three preview items and 18 course-country statements. The active Diploma study-level code `DP` also attaches to 109400A, 115257H and 120940B. Leave them outside this review. The governed opener requires explicit course IDs, so use only the three UUIDs above after independent approval. Live read remains `no_rule` because 134 is a draft, and there has been no opening or publication. After independent review, approved items follow the named Layer 4 route. No course suspension or unrelated value change.
+
+
+### 30 Dec 2026, 10:54:47 AEDT · EN Federation v29 — actual confirmed-build qualification test (FAIL 3/8)
+30 Dec 2026, 10:54:47 AEDT · EN Federation v29 current-build saved-version test: fields 55683ddc-1137-492c-94a4-f8dd4edca022 / page text 64c03ee0-fa4e-4d54-b4fc-435e587a7f53, 8/8 + 8/8 fresh non-reused signed results on 291825ceb4f1, same registered hashes and singleton CRICOS, international=true. 3/8 expected groups match (117557B positive O7 L/R/S7 W6.5; 121283M same conflict group, retain W7 pending independent disposition; 097978F explicit component-only no-overall negative). Five failures 055553A,062139A,085212G,116409M,118539G all ielts_label_no_score despite explicit same-hash Overall [Academic] IELTS [band] score of N and minimum. R290 Rule0 raw extraction still blocking; draft-only rules English, v28 fees/v25 intakes unchanged. 157/169, 12 reasons remain; v29 NOT qualified or switched, no admission/capture, est US$0.008 stored read. S1-Acceptance review exact 117557B named subgroup under accepted B6 route when LIVE, not blanket switch; S1-Build-2 raw label-first fix and COORD decision. No live rule edits.
+
+| CRICOS | Result | Signed text |
+|---|---|---|
+|117557B|MATCH portable O7 R7 W6.5 S7 L7|IELTS overall 7 with minimum 7 L/R/S, 6.5 W|
+|121283M|MATCH portable O7 R7 W6.5 S7 L7; conflict HOLD|IELTS overall 7 with minimum 7 L/R/S, 6.5 W|
+|097978F|MATCH empty overall group|No overall score required; L/S7 R/W6 and alternatives|
+|055553A|FAIL raw null|Overall Academic IELTS score of 6.5, no band less than 6.5|
+|062139A|FAIL raw null|Overall IELTS band score of 6.0, no band less than 6.0|
+|085212G|FAIL raw null|Overall Academic IELTS band score of 6.5, no band less than 6.0|
+|116409M|FAIL raw null|Overall Academic IELTS band score of 6.0, no band less than 6.0|
+|118539G|FAIL retained unchanged proof null|Overall IELTS band score of 6.0, no band less than 6.0|
+
+Fields settings SHA 846ed8736e7753a33e1be29ce86a40d093fd2a72e443c9dba9f55babc1fe1562; text settings SHA 855ebe34299baa3070b428e865c3a14f1ed14f5bc71de09b7344d3325c3035d6; field english SHA ce06de06d184ea8eade33fe32b804698cd2df154c94ce6ec03893623410020a1. Both jobs use exact v29 mapping, all 8 case scope true, 8/8 page texts nontruncated, all 16 result settings and source hashes align. Only changed top-level keys vs v28 are english and rules (rules.english only). D74 complete proof 2/8, raw IELTS lowest_band null for both; not typed qualification. The negative is not a no-English finding. Lesson: a D74 pattern can now prove the unequal component conflict, but raw label-first extraction still stops before D74. Keep named case and mapping gates separate.
