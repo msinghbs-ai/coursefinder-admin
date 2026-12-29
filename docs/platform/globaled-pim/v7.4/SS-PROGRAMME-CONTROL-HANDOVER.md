@@ -70,51 +70,50 @@ manifest 837120b5992d39e4398c685469812b5a, ACU 084317F exact four-state
 projection and receipt log independently confirmed (52173999398). Acceptance
 (f) conditional CLEAR 09:10, exact #2579 f2801d9a, COORD go on/after 30 Dec,
 quiet window, pre/post 393, actual receipts incl. separate refresh and both feeds.
-R420–430: #2632/#2640 live; B6 first50 held. Step1 ACU/NIDA ONLY
-30 Dec00:14; #2579 11dd1001 PASS unchanged, live229830 at prior check,
-fresh COORD GO, quiet job39 false/0/false, no fee job,393, actual receipts/
-reverse/refresh/both feeds. R428 supersedes no-merge-before-Step1 for
-#2649/#2645/#2644/#2650 only (229831–834 filename/spec path only, exact
-PASS, sequential actual LIVE readback, untether guards, #2579 rehearsal
-with #2644/#2650). No merge start after22:45; main green23:30; author
-DB test/rehearsal and Admit now quiet 23:15–Step1 LIVE. Failed condition
-moves Step1 to next work run, not05:14. #2644/#2650 both replace same
-intake_fill_gate_v2 body bd47c134; cannot merge unchanged sequentially;
-COORD choice pending (Build19:18 QUESTION); second needs rebuilt combined
-body and new independent proof. #2650 chosen bbb67dcb audience patterns set
-and owner readback 8/8, independent readback + clean actual exact-body
-rehearsal pending; exclude CQU083580K and VU088597E/089655C/092496J/075216G.
-NZ first AUT AK1004 then other authorised group only after both #2649/#2650
-live; prior Wellington/Waikato/Auckland holds preserved. No CA ahead of AU/NZ.
-#2642/#2647 after Step1; #2647 source117/122, actual dry-run117/3 + same
-header/D82 authority pending. R428/430 author lanes Build2 :38 (first19:38
-owner backstop), Build3 approved; draft named changes only, placeholder
-numbers, no live/merge/label; Build sole integration/number/deploy;
-Acceptance exact-head independent review every30min while READY, blind
-setup due21:00. PC no new jobs/tasks/agents. Build2 Validator-OnDemandReceipts,
-Trace-OnDemandWrites, UniFinder-AimAtCoverage; Build3 Deadline-WriterChecksOwnField,
-MDG-EvaluateSkipLocked, CI-TurnSkipJoblessQueued then remaining assigned
-families. #2641/#2651/#2652 one reader build, PA confirm, CSU percent HOLD.
-R430 target1Jan not acceptance/exit; 14-day retirement preserved. 18:44
-dated family/exit list & MAINT-07 first missed named milestone, Build19:18
-STARTED, 19:14 RESULT proof due; no repeated alerts. 8 mdg deadlocks,
-rollup workflow-dispatch vs evaluate opposite locks, fix named not deployed;
-require contended fixture + comparable cycles, DB time separate. Stuck
-52473725115 cleared, no workaround.
-R427 Melbourne eight July source PASS, exact owner governed attempt
-18:53 held MAPPING_VERSION_NOT_QUALIFIED, no batch/receipt, both feeds blank;
-Build3 named own-field writer fix, v67 intake not v59 fee, positive and
-wrong/no version/single-version/candidate/duration-delivery controls, no
-retry until live independent proof/COORD. #2654 17e9866e READY trial only:
-four Sydney starts2Aug/29May, receipt hash fallback and empty companion
-proof HOLD first use pending explicit receipt→same hash and actual own
-applicant/companion qualification; no other deadlines. R430 real own start
-receipt re-proof by owner only UNSW10 first, stop if no improvement, then
-authorised others, no invented receipts; ANU disputed central date held.
-Five EN withdrawals473642–646 owner both feeds blank, B6 replacement held;
-38 starts/Deakin16 previous evidence retained. AU EN9850; basics5201,
-links8390 fee6447 starts6354 AE5510 desc6951 flat; no new independently
-verified first fills. Monash93d85297 existing queued, no duplicate.
+R420–433: #2632/#2640 live; B6 first50 held. Step1 ACU/NIDA ONLY
+30 Dec00:14; #2579 11dd1001 PASS unchanged, live229832 after #2649/
+#2645, fresh COORD GO, quiet job39 false/0/false, no fee job,393, actual
+receipts/reverse/refresh/both feeds. R431/433: #2650 first as229833,
+#2644 rebuilt on new body then after watch if no time; #2650 head1d090070
+fixture correction, exact PASS and full green still pending at20:20;
+rehearsal52488074793 PASS, gate9199aa35. #2644 4af5b5f3 body ee548292,
+rebase/rollback/independent PASS after #2650 LIVE. R431 fallback21:30 if
+#2650 condition fails, #2644 original as229833, second rebuilt; R433
+prioritises #2650 before22:45, defer #2644 if timing tight. COORD reconcile
+if fallback invoked; no merge start after22:45, main green23:30, no author
+DB test/rehearsal or Admit now23:15–Step1 LIVE. Failed Step1 condition
+next work run, not05:14. NZ AUT AK1004 first only after both LIVE; CQU083580K
+and VU088597E/089655C/092496J/075216G out by name. Audience list bbb67dcb
+readback 0 unread/32 not offered/1589 open, no new wrong values removed.
+#2642/#2647 and #2644/author READY drafts after watch alongside one reader
+build #2641/#2651/#2652 FIRST (R433); canary/PA confirm target30Dec07:00,
+each family comparison ONCE on new build; CSU percentage HOLD. #2539 UI
+first gap after watch. Friday1Jan target for matching rows, not sign-off;
+accordion1290 reviews sorted by cause; deadlines prior23/127/0 comparison
+valid ab625ae58695 only, re-run owner on new build, 14-day retirement and
+all exit criteria retained. Dated list/34-check mapping delivered late
+19:45/19:47, no second alert; MAINT-07 R432 20-course receipt lineage
+proposal not two unattended cycles; original README MAINT-07/UNTETHER
+exit3 proof still held, exact COORD/Acceptance reconciliation. Blind
+onboarding R433 real existing provider proposal differs from isolated
+fixtures/no production providers in S1-Build Demonstration1; require
+explicit standard reconciliation and permitted role proof, no PC tests/user
+creation. GATE-06 watch pending. Build2 STARTED19:41 Validator-OnDemandReceipts
+then Trace-OnDemandWrites; Build3 STARTED20:06 own-field deadline, skiplocked,
+CI turn, Intakes-ReproofReceiptOnUnchanged, accordion review then assigned
+families; author draft only/placeholder, Build integrates/deploys.
+#2654 17e9866e earlier PASS withdrawn19:57, labelled blocks ignore intl
+audience/stop, #2655 test2/3 fail, new exact head and scope-negative proof.
+Prior missing-hash/companion proof HOLD; public Sydney direct panels five
+match29May but 37 stored copies/43 reads lack selected state; no activation.
+Melbourne eight still held no receipt, own-field writer fix. R431 unchanged
+start no receipt, UNSW10 NOT sent; max1247 starts/724 courses not fills,
+Qld/Sydney then UTS only after new LIVE, UNSW/Melb no bulk run. UQ seven July
+wrong-audience starts excluded by name, PASS withdraw only, February stays;
+actual receipt/both feeds pending. Sydney2/UOW11 EN PASS withdrawal but
+active, 094207G HOLD; preserve valid overalls/B6. Monash93d85297 zero
+final writes, still settling, Curtin replacement not first fill. Scoreboard
+19:56 starts6355 +1 not independently receipted; other counts flat.
 PA 28 Dec 06:08–09/06:48 / R335–339: COORD records matching/proof/order
 in README Architecture decisions; reserved PA scope unchanged. Configured
 country register code unique within university (AU CRICOS, NZQA, Ontario
@@ -297,6 +296,19 @@ actual Melbourne finish time and existing next booking.
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### 29 Dec 2026 · 20:16 AEDT check · PC-R433-20261229-2016
+
+- **Two actual LIVE releases, no inferred admissions.** Pilot [#2649](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2649) 4ddfd4cc merged546ea90f 19:37, live229831, owner readback19:40 function8ece7247, history077c69a5; independent deploy job162362606218 (run52483178514) actual applied notice and security success; country derives from provider, mixed/missing refuse, cron23. [#2645](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2645) 2fcd2ef9 merged7be2ce63 20:01, live229832, owner20:08 readback proofs06a10b2d, history451e45cc; independent deploy job162375252893 (run52486952541) actual applied notice, security success. Acceptance exact-body carried PASS19:57; #2649 live readback independently accepted; #2645 entry refusal now own-field rule, not actual typed admissions. NZ still waits #2650 LIVE; AE Tasmania deny-only C6 draft87 after #2645, 52 reason changes NO_ENTRY_SECTION_RULE→FEE_LINE_RULE_NOT_SET, 12/12 fee strings and 8/8 academic controls, no qualification/activation/typed proof/gain.
+- **R431 collision decision resolved, integration still guarded.** #2650 first229833; #2644 combined then229834 if exact PASS and before22:45, else after watch; 21:30 fallback original #2644 first if #2650 readback/rehearsal not clean (R433 queue prioritises #2650 and defers #2644 if time tight). Acceptance19:57 audience condition independently read back 0 unread/32 not offered/1589 open (65 stored-only newly signed, 63 open/RMIT103222G &103224E not offered; none of32 show dated starts, 56 prior holds relieved, no write). #2650 current1d090070 is fixture-only change from accepted129dbd32; independently inspected 9-line diff, new intake_read_names_course_v2 registered and added to six sets. Six tests on old head actually failed automatic shard6/6, so earlier plan to defer fixture was superseded; owner local25/25 3.3min, governed exact-head test-evidence/intake integration still in progress at PC review, new independent PASS requested by Build20:20. No merge inferred. Actual PR dry run and #2579 combined rolled-back rehearsal52488074793 job162379023640 verified log: live229832; rollback md5 fca1b3e4, result 9199aa35e09defd0aad41c09dae70311; per-file rehearsal52485012140 actual job162377948963 three rollback notices e513122c/5ed6ed93/7c8ded21. #2644 new draft4af5b5f3, independently hashed exact prosrc #2650 9199aa35e09defd0aad41c09dae70311 and #2644 ee548292b631d73380854343034aa012; diff preserves s2240 identity steps, adds s2236 signed year-context branch. Not independent release PASS; S1-Acceptance exact final head and actual rollback after #2650 live, all gates. Five exclusions by name retained; NZ AUT AK1004 first only after both live. #2579 11dd1001 unchanged, Acceptance19:57 PASS stands, 393/705cf2cd, digests b316398e/859afccb, no refresh waiting; fresh COORD GO, quiet and all receipt/reversal/refresh/both-consumer checks at 00:14. No merge start after22:45, main green23:30, 23:15 quiet through Step1 live.
+- **Changed #2654 disposition: unequivocal HOLD, earlier code PASS withdrawn by S1-Acceptance19:57.** Labelled central layout ignores audience_line and stop, can use a domestic 31May date after the international part; exact [#2655](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2655) 003d638d test independently inspected, outside and both-block negatives present, owner 2/3 failures. No wrong writes from this candidate; Build fix labelled route or restrict to proved relative route, new exact head, negatives and independent PASS. Retain PC's missing receipt-hash and companion proof hold from19:16, now especially actual central date/evidence ID/hash and genuine writer rolled-back receipt proof. FC19:53 five selected public direct international panels agree29May, UAC control switches dates, but 37 stored copies/43 signed reads yield zero selected wording; Acceptance has independently observed 000705M only, other three still own review. No source inference or empty companion list; drafts85/86 inactive. Sydney four rows plus 068569G control held; Melbourne eight own-field refusal unchanged. #2654 is still draft17e9866e and not deployed.
+- **Starts re-proof sequence now R431/432:** owner did NOT run UNSW ten; unchanged branch emits no receipt (and calendar branch only holds two of2600), no replay/hand receipt. S1-Build-3 named Intakes-ReproofReceiptOnUnchanged (approval recorded), unchanged dated start real receipt incl persisted evidence/hash/build/date, no duplicate for same proof, all existing writer guards; 1247 possible starts/724 distinct courses (Qld529/300, Sydney478/266, UTS174/122, UNSW66/36, Melbourne0), ceiling not first fills. Qld/Sydney then UTS post LIVE; UNSW/Melbourne out bulk until applicable proof. **UQ seven wrong July rows** (020137F,061063B,082960F,082963C,085539F,088351E,098330E) independent PASS to withdraw19:57; original signed controls show same CRICOS panel February only, encroaching other panel July; all seven active/both feeds at19:53, no correction receipt at that time. Keep February, control001942A and223 valid July controls; exclude whole courses from re-proof until owner decision; v32 draft 91beb937/4a0a4007 suppressed all7, eight controls retain, no switch. S1-UniAdmit/COORD governed exact receipt and both feeds; no PC writer. RMIT119171D exact signed companion job877486b0 8Feb D74 OFFICIAL_COURSE_BINDING_MISSING, independent base kept, other July conflict held, no day shown both feeds, Build's existing intake work already claimed; retain WS52.
+- **Build milestones/acceptance plan:** previously missed18:44 list and MAINT-07 now delivered 19:45/19:47, no repeat alert. Build19:18 active,20:14 session SKIP existing claim,20:20 owner update, no new 2h miss. Measured #2649 label→readback20min, #2645 merge waited on UAT52483488578 now actual success, no new queue alert. COORD20:21 STARTED. Build2 STARTED19:41 Validator-OnDemandReceipts (1552/1632 previously unvalidated), Build3 STARTED20:06 owns Deadline-WriterChecksOwnField, MDG-EvaluateSkipLocked, CI-TurnSkipJoblessQueued, Intakes-ReproofReceiptOnUnchanged, accordion cause sort and assigned families/Curtin PDF SIZE. No coverage overlap; both drafts only, Build sole integration. R433 reader build #2641/#2651/#2652 first after Step1 watch, canary/PA confirm target07:00; comparisons once on NEW build not twice. Fees/EN/AER ladder/intakes/links scoped by matched rows; #2642/#2647/#2644/author READY during canary wait; #2539 first gap after watch. Prior counts fee22/5/3; EN7505/1/0 and7363/4/0; AER7492/14/0; accordion514/1290/0; intake15/0/0 and380/0/0; deadline788/0/0 and1/0/0; link2047/63/0; stored_bytes32 harness fault, not family. Friday1Jan target not sign-off: accordion1290 review rows cause-sort; deadlines R433 correctly restores 23 jobs/127 rows/0 on OLD build, repeat on new after confirm, code/own-field/re-proof/TermRowLastDate still pending; next dated estimate Build. 32/34 test mappings not exit pass; GATE-06 live watch pending. Prior mdg contention latest owner2/11 last55min vs6/13 preceding hour (overlapping intervals, not directly comparable, no DB durations), skiplocked not live.
+- **New PC acceptance contract discrepancies, route once to COORD-S1 → S1-Acceptance (no new tests or claim).** (1) R432 §1 adopts one operator-triggered Sydney 20-course lineage check as MAINT-07; useful and required after receipt fix, but README MAINT-07 explicitly requires **two unattended result-bearing cycles with no chat intervention**, IDs, actual versions/timestamps, provider/field reconciliation, DB durations/failures/cost, zero-action distinct; UNTETHER §8 item3 separately requires two CORE cycles with DB time and container work measured. Keep both acceptance gates open, do not substitute the single manually triggered receipt check or restart automation; COORD clarify how existing owner-controlled unattended proof will be obtained or obtain explicit PA-approved design amendment, Acceptance decides on actual evidence. (2) R433 blind-test reply proposes real registered catalogue providers, whereas S1-Build Demonstration1 says previously unseen **isolated fixtures; do not onboard production providers** and stage2 no new live university. Real existing providers may be useful ordinary operations, not automatically the required isolated test. Ask COORD reconcile explicit PA authority/exact isolation with Acceptance; no saved Add provider/course, no public test data, no archive of still-registered courses. BLIND-TEST-PREP table says PIM Operator-only sign-in but Admit now lowest Pipeline Operator; require actual permitted control/role proof and independently authorised activation/rollback, no hidden grants or role bypass. Rule-draft screen missing must be logged as test limit; missing supported fields/controls not silently PASS. S1-Acceptance retains sole blind and exit verdict; PC does not create users, fixtures or run jobs. 31Dec target conditional.
+- **Owner data/holds:** scoreboard19:56 basics5201/link8390/fee6447/EN9850/AE5510/desc6951 flat, dated starts6354→6355 (+1 measurement, no individual receipt/both-consumer proof), student all3 5351/link8849/no-link2279 flat; NZ dated265 flat; no independently verified first fills. Monash93d85297 write counts final0 (390 links,252 fees,435 starts unchanged; one fee held), request still running at19:29, three prior existing values both feeds agree but earlier claimed3 first fills not traced; owner CLOSED WITH BLOCKERS not settlement proof; 64 not advertised still registered retained. Curtin b3959ca0 one owner-reported link REPLACED, not first-fill, fees/starts pending owners'20:19 check. EN Sydney2/UOW11 exact PASS withdrawal19:57, all13 active both old feeds at20:14 (094207G wrong but transfer-only HOLD); no count as withdrawal until receipt/reverse/both feeds. Swinburne0102124 new ELICOS placement score5.5 P0 already routed EN20:13, independent applicability, no guessed value. AE WS175/UTas166 strict gap keys, 64 signed reads/1023 scopes, 0 gain; WS six wrong scale exact holds, Tasmania C6 draft87 pending independent review, B6 all held; protect lane claims. No PC transfer/register/production/SQL/capture/call/settings/replay/Pilot release/job/schedule. Historical scope, all protected gates, 18,453 park prerequisite retained. Next existing PC21:16 AEDT; first unresolved #2650 exact-head PASS/green/actual LIVE or R431 fallback21:30, #2644 exact rebuilt proof, COORD contract reconciliation, #2654 changed head, owner seven/intake &13 EN receipt/both feeds, Curtin actual counts and next measured evidence only; #2658 corrected exact head plus independent fail-closed/concurrent turn proof.
+- **New queue safety HOLD, Pilot [#2658](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2658) b7490bb1 (Build3 READY20:20; draft, not merged).** Independent exact patch review: `scripts/ci/dry-run-turn.sh` new `later_running()` suppresses errors on both later in-progress run listing and jobs reads (`2>/dev/null || true`). If a skipped earlier job wakes while a later job already owns the turn, an unavailable subsequent API read can leave `ahead` empty and return success. The one-poll sleep is not exclusive ownership; fixture tests exercise static busy/waiting states and unreadable **earlier** jobs, not unreadable later owner or concurrent late wake/step-visibility. No actual overlap inferred. COORD-S1 to route Build3 correction and S1-Acceptance independent exact-head guard proof: unknown later ownership fails closed, simultaneous late-start race cannot give both turns (or independently proved existing exclusive fence); retain one DB run at a time, no settings/queue workaround. Actual new jobless run52488184751 at20:09 still queued with zero jobs, eight behind at20:23; below 30min threshold, report as affected work not a new missed 2h milestone. #2656 d3b447b5 (duration/delivery scope decision: one matched active module vs existing all; COORD decision), #2657 2a16e290 (local two-session deadlock regression, not live performance), #2660 2e387f26 (unchanged start receipt writer on #2650, rebase/prove if fallback) all drafts NOT READY. Accordion 1,290 existing rows/9,102 panels across 11 universities, all old panels retained; 88 possible meaningful changes ECU only, 47 truncated headings unresolved, no admission claim. Build3/Acceptance to return exact new reader build and result of once-only comparison.
+
+Evidence: [R431–433](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md), [Build](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md), [Acceptance/owners](https://github.com/msinghbs-ai/coursefinder-admin/blob/203f03a4643c7692a0075fc62c5c954f1803461e/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/LANES-TO-S2-BUILD.md), [COORD log](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-LOG.md), [scoreboard](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/coord-s1/2026-12-28/AU53-SCOREBOARD.md), [blind preparation](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/coord-s1/acceptance/BLIND-TEST-PREP.md), [MAINT-07 design](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/README.md#acceptance-for-both-packages), [onboarding design](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/S1-Build.md#demonstration-and-exit-criteria), [Sydney direct panels](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/coord-s1/2026-12-29/SYDNEY-DIRECT-APPLICATION-PANEL-VERIFICATION.md), [UQ exact rows](https://github.com/msinghbs-ai/coursefinder-admin/blob/3f4a2aa564511c93f610b9f18c71ecca2bebdaf6/docs/platform/globaled-pim/v7.4/coord-s1/2026-12-29/UQ-JULY-AUDIENCE-REPROOF.md).
 
 ### 29 Dec 2026 · 19:16 AEDT check · PC-R430-20261229-1916
 
