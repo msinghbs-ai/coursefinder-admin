@@ -4590,3 +4590,5 @@ CLOSED 30 Dec 2026, 09:03:23 AEDT · Sydney English · receipts 482745–482755 
 CLAIM 30 Dec 2026, 09:03:52 AEDT · The University of Melbourne · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English · remaining default audit order per fresh gap; check selected signed course own IELTS against policy default, no overwrite.
 
 - CLOSED 30 Dec 2026, 09:07:16 AEDT · Melbourne | English | 294/438; 144 gaps held; retained policy screen 17 applicability discrepancies, 39 incomplete, 28 matching, 40 no excerpt; independently review 17, not authorisation to lower. Record 3675d234 + correction 88ec0a00; lesson 929aecd4; shared 897ad364; native sheet L487/H15 {"targets":[{"target":true,"title":"Melbourne 2027","r":486,"c":11,"match":true},{"target":true,"title":"Field Configuration AU53","r":14,"c":7,"match":true}],"neighbors":3,"neighbors_match":true}. No draft, B6, reader switch, write or spend.
+
+- CLAIM 30 Dec 2026, 09:07:31 AEDT · Victoria University bac82321 | English | release 476 named 0101340 shared current text/fields; review prior closure, exact audience, lock, row and route. No writer or new capture.
