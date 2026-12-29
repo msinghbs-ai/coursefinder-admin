@@ -3471,3 +3471,5 @@ Signed: COORD-S1
 ## 29 Dec 2026, 15:55:38 AEDT · Adelaide official links
 
 Seven canonical URL gaps have exact signed 2027 bound international pages, but every code is shared by different valid specialisation pages and already has a pending Layer 4 item. Both consumers already project a link. Compare canonical coverage, stored identity and v3 projections before counting any gain. Signed 2027 guide `3edc3dd4-fdb6-485c-a1ac-fde7f0aca645` / `2636bd43-c9bc-4619-a1c0-8142eb87e1b8`. A missing code in the guide still needs a title/successor search.
+
+- 29 Dec 2026, 15:57:14 AEDT · EN Sydney 605/639 scored, 34 prior reasons unchanged. Current signed jobs 719c9b8c/6da4ff0a: 14 exact-code selected copies, paired read identical; 14 retained IELTS overall and all bands agree with printed “in each band”, raw lowest_band null; d74_english_proofs_v2 14 IELTS_BLOCK_INCOMPLETE, typed test proof 0. STAY; prior 103482J independent correction still separate. B6 English OFF, no draft/new capture/credit/activation/admission/gain. Lesson: confirm each-band printed clause against retained components; matching read-only evidence does not clear a typed proof refusal.
