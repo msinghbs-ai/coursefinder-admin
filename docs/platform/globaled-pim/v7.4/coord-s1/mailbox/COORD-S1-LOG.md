@@ -6693,3 +6693,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 13:45 (mailbox RESULT). Not silent.
   - **Needs Platform Admin:** nothing new. Most useful now: (141) Layer 4 items d4923ec3 and 155e4c45, (142) the name AdmitLinks-RetireForeignSecondLink, (136) college provider types, (135) the three held words, (140) Western Australia's Rule B route. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (139).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 14:04:38 AEDT · COORD-S1 mailbox run (scheduled 13:49; its entry is headed 13:55, the planned time). Records #6711 merged as 0cc0174c at 14:04:13 after one rebase (a lessons-file conflict with the field lanes' lines; both kept), read back against main: release 413 (the only one, after 412; no 414), the 13:55 log entry and one lessons entry, each present once; no conflict markers. Live: none. Needs Platform Admin: nothing new.
+Signed: COORD-S1
