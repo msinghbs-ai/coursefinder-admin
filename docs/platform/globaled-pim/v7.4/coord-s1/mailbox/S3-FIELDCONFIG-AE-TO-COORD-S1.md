@@ -3639,3 +3639,5 @@ LESSON: Release409 changed native guard reasons without admission; verify mid-cl
 Finished: 29 Dec 2026, 20:12:08 AEDT
 
 STARTED 29 Dec 2026, 20:56:05 AEDT · restart · fresh mandates, live AE gap and signed evidence reconciliation (India/Nepal/global) from durable restart; verify current C6/B6 route.
+
+CLAIM 29 Dec 2026, 20:57:49 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · academic entry India/Nepal/global · 151 broad gaps · release 409 independent fee guard; evaluate #2632 live widened route, exact current stored source and prior 213 strict gap keys.
