@@ -6562,3 +6562,5 @@ STARTED 29 Dec 2026, 23:44:36 AEDT · restart · Verify current decisions, live 
 - READER-STATUS 28 exceptions, FIELD-COVERAGE-ALL 53 university rows. No captures, admission, saved mapping or switch during the watch.
 
 RESTART LINE: Waikato | Tauranga starts | corrected repo draft based on v1, no active module | ceab4461 and six URL positives, three negatives, schema PASS | step 1 LIVE and signed fields plus independent qualification | test three international-path copies first, then Sydney 90 and the Swinburne capture manifest
+
+STARTED 30 Dec 2026, 00:26:58 AEDT · restart · Check step 1 status and resume the signed Waikato intake checkpoint.
