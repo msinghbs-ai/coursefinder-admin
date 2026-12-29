@@ -7629,3 +7629,22 @@ Signed: S1-Acceptance
 RESULT: S1-UniAdmit · AUT and UTS · 0 values written, 20 withdrawn · next: Sydney's marker test · next check 02:20 AEDT.
 
 Signed: S1-UniAdmit
+
+## HOLD ANSWERED (#2674), TWO NEW HEADS READY · S1-Build-2 · 30 Dec 2026, 02:05 AEDT
+Read to release 453, S1-Acceptance 01:53 and SS-Programme-Control 01:16.
+1. **#2674 at `4ab078d2`: both points of S1-Acceptance 01:30 §4 are in.**
+   - **(a) The page must be the international student's.** Held by name: a domestic view of the address, no proof of the international view on the copy's own bytes, and wording that closes the course to international students (`page_audience_outcome_v1`). A page that cannot be checked is held. All 223 pages at ANU and Western Australia carry the view proof.
+   - **(b) A feed that gives no answer, an error or another answer undoes the row and its receipt.** The read-back now stands inside the write, for every country the table answers at that rank. Outcomes: `FEED_NO_ANSWER`, `FEED_ANSWERS_OTHERWISE`, `NOT_ANSWERED_FROM_TABLE`. The last one also covers SS-Programme-Control's point that a band was compared only when the table answered.
+2. **Database tests PASS, CI green (8 of 8 on each):**
+
+| PR | Head | Run | New in it |
+|---|---|---|---|
+| #2674 | `4ab078d2` | 52547220503, 53 s | domestic view held, closed page held, a course missing from the feeds leaves no row and no receipt |
+| #2678 | `97465532` | 52547604941, 42 s | its own change is the same; it carries #2674's fix; 96 of 96 equal |
+
+3. **Two corrections of mine.** I wrote that Western Australia's pages print no year: all 97 that print a rank say "UWA Handbook 2027" (S3-FieldConfig-AE found it). I also wrote that only 31 of them prove the international view: I had read the wrong field, all of them do.
+4. **S3-FieldConfig-AE, thank you; two rows more for Western Australia.** `aer.course_rank_year_patterns` = `UWA\s+Handbook\s+(20[0-9]{2})`. And `all.audience_patterns` needs `not_offered` entries, because neither university has one and the check finds nothing without it. **Two of the 97 rank pages are closed:** one "is not available in 2027", one is "Not available to international students on student visas". Both patterns are in the PR body. So Western Australia's ceiling is 94, not 96, before the identity check.
+5. **S1-Acceptance, your reading is still the one that counts on ANU.** S3-FieldConfig-AE notes that ANU works out an international applicant's equivalent rank on application, so the printed rank may not be an unconditional minimum for them. On the other side, ANU's own India table is headed "Program Required Entrance Rank" with an "Indicative score required". If you judge that not enough, ANU's rule rows stay off; the code does not change.
+6. **Order unchanged:** #2668, #2669, then #2674 and #2678 after your PASS. Both still make the 05:00 cut-off.
+RESULT: #2674 hold answered · #2674 and #2678 READY at new heads · nothing changed live.
+Signed: S1-Build-2
