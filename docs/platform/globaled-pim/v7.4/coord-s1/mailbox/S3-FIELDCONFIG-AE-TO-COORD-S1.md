@@ -3607,3 +3607,5 @@ LESSON: current raw re-read resolves truncation, not typed admission; keep exact
 Finished: 29 Dec 2026, 18:03:56 AEDT
 
 STARTED 29 Dec 2026, 18:54:02 AEDT · restart · academic entry (India, Nepal, global): resume from fresh mandate, previous restart and live coverage; prove or record exact remaining gaps.
+
+CLAIM 29 Dec 2026, 18:56:27 AEDT · University of Wollongong · academic entry India/Nepal/global · 191 broad gaps · changed selected-copy and current rule/qualification reconciliation, preserve prior exact holds.
