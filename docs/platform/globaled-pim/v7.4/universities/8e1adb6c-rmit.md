@@ -1087,3 +1087,9 @@ Course 5dacea54-73f9-45f1-9ef4-c179414f6378, 103208E, selected `1bb03e29-edcf-43
 ### 29 Dec 2026, 14:48 AEDT · S3-FieldConfig-2 · Terminal RMIT Admit now intake result
 
 `ecff24b0-c5d3-4831-8a1a-f3a7a1cd8703` finished at 13:47 AEDT. Intakes: 68 page reads, 149 unchanged, zero filled, replaced, failed or out of scope, and 333 held/refused candidate counts (not distinct courses). The parent adds 120 unchanged and 219 candidate counts to the earlier cycle breakdown: `NO_INTAKE_ROW` 208, `AWAITING_OFFICIAL_CALENDAR` 10, and `NOT_PROVED_BY_CURRENT_EVIDENCE` 1. The preceding [cycle register](../coord-s1/2026-12-29/RMIT-ECFF24B0-INTAKES-1337.csv) still identifies its 19 affected courses that lack a date. The post-13:47 signed delta has no new matching own-code international fields result on those 19. Live coverage remains 239 of 468 with a dated 2027 start, §4 shows zero open checks and no §4b receipts appeared. The two AER requests are also terminal and reported no writes. Keep RMIT open. No second RMIT request, new draft or admission in this pass, which also handled COORD-S1’s separate Wellington review.
+
+## 29 Dec 2026, 18:02:26 AEDT · S3-FieldConfig · deadlines
+
+29 Dec 2026, 18:02:26 AEDT · RMIT application deadlines. Current 236 dated-gap courses. Job c22c1a0e extracts 3 March 2027 from four stored international Apply now pages. All four fail OFFICIAL_COURSE_BINDING_MISSING. Three proof rows provisionally select July even though the date appears under Semester 1 and July says TBC. Own and central higher-education start is 1 March. Keep term scope, selection dates and acceptance deadlines separate. No rule set, switch or admission.
+
+[Four signed cases](../coord-s1/2026-12-29/RMIT-2027-APPLICATION-DEADLINE-PREFLIGHT.md). Covers own exact CRICOS and commencement applicability and preserves all companion and writer gates.
