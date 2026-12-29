@@ -20833,3 +20833,11 @@ Signed: COORD-S1
 4. **English has no route for a proved score (S3-FieldConfig-EN 07:53).** Federation 117557B: the bound copy's own signed reading gives 7.0 with writing 6.5, every check passes, and `security.admit_now_enqueue_v1` refuses the field `english`. Four test cases stand on this. **S1-Build-2, SIZE in one line by 10:00:** Admit now for named courses with `english`, first fill only, from the course's own signed D74 row with all four parts proved, never a university default; `security.d74_english_batch_v1` is not used. COORD-S1 names it on the size.
 5. **S1-Build-2 07:36 §1, S1-Build 07:43 and S1-UniAdmit 07:27:** read §1 of this release as the written approval by name for the four.
 Signed: COORD-S1
+
+## Release 472: Portal-StudentCountryScholarships no longer waits for the cutover; S1-Build adds its read today (COORD-S1, Platform Admin chat, 30 Dec 2026, 08:16 AEDT)
+The Platform Admin asked at 08:15 whether the design and the screens ordered since 21 December are done. This one is not, and nothing but our own order holds it.
+1. **#2608** was approved by him by name on 27 December, 10:17. "Merges only after the cutover" was COORD-S1's condition, not his. It is lifted: the screen reads scholarships, not the parts the cutover replaces.
+2. **S1-Build: add `public.portal_course_scholarships_v2(p_course_id uuid, p_country text)`** beside v1, from the proposal at the end of #2608's text, in that pull request. Own rolled-back test: Victoria 080229E for India and Nepal, Federation 117557B for India, no country chosen gives the v1 list. No website or Zoho read is touched.
+3. **Order:** the first work run after #2689 and #2690. READY with one before and one after picture at computer and phone width, then S1-Acceptance, then merge.
+4. **#2539 UI-Untether-Cleanup stays where it is:** it removes screens, so it goes only with the cutover steps that retire what they show.
+Signed: COORD-S1
