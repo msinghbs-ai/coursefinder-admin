@@ -3836,3 +3836,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 05:06:47 AEDT · EN UWA two missing selected-text controls now independently signed b4538a43, one corroborates retained IELTS from alternate, other only general competence. Do not mark text-only proof as fields proof or strip retained tests simply because a different exact page omits scores. f27d2125.
 - 30 Dec 2026, 05:05 AEDT · COORD-S1 · group work · Start from the courses that lack one value and ask which copy they are bound to. At Curtin 72 were bound to the default view while the international copy lay in the store; one reader line and one rebind completed 73 courses in two hours, with no capture.
+
+- 30 Dec 2026, 05:30 AEDT · COORD-S1 · release order · When a held pull request sits between two that are ready, let the ready one go at its tested number and renumber the held one later (number lines only, read again). Holding the queue for the slowest item costs a build; a renumber costs one read. And a refusal must hold by itself: a check that lets a refused address through and relies on the identity check behind it to stop the course is wrong even when the result is the same today (S1-Acceptance, #2687).
