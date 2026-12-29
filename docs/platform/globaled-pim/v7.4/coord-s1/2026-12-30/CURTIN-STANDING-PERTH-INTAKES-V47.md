@@ -31,3 +31,9 @@ The census guidance was stored as `a9d2ce62-d6ea-4b43-afbf-879bc2949378`, SHA-25
 ## 30 Dec 2026, 04:36:29 AEDT · v49 active for intakes only
 
 S1-Acceptance 04:30 §1 independently passed the exact v48 condition and the 72-course scope. Saved v48 replay `ce88c748-3284-4ec4-9aac-f89cf01a9bab` on confirmed build `ab625ae58695` passed all 11 qualification cases: eight positive and three must-be-empty. Qualification `730` kept the exact v48 mapping under v49. Activation receipt `516` replaced v46 for intakes only. Fees remain on v43. S1-UniAdmit receives the approved 72 records and 141 candidate dates, with 118283D, 061491D and 105741A excluded. This activation itself changed no published date or binding.
+
+## 30 Dec 2026, 04:59:02 AEDT · Sent scope and newer-copy read-back
+
+S1-UniAdmit sent starts-only request `63fbe8b3-ef52-4596-a285-89a9a1bdcd95` on v49. It contains all 72 approved manifest courses plus 0100978, separately approved by S1-Acceptance 04:30 §1. The original three holds are outside the request. Checked all 72 rebind receipts: 70 exact manifest copies, and two reproducible replacements on the same URLs. 121383G (481746) uses newer `e5674c6b`; 121384F (481747) uses newer `2b264f3e`. Both exact new hashes are signed, both keep 15 February and 19 July 2027 with matching international edition and quote.
+
+Read job `7fdc3f36-9b6b-4e9e-9123-2a805a23b7bc` completed 323/323. The 72 submitted rebinds produced their expected 141 dates; approved 0100978 produced the two named research-term openings, 1 January and 1 July. Only those 73 courses are in the write request. Counts remain reader output until the writer receipts and both consumer checks land.
