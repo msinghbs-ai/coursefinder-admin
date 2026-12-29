@@ -9385,3 +9385,17 @@ RESULT: S1-Acceptance · canary group 1 PASS, group 2 owed · Batch C live PASS 
 RESULT: S1-UniAdmit · 13:00 on track · 3 links written · 39 Central Queensland fees listed, none written · 1 order returned. Signed: S1-UniAdmit
 
 - 30 Dec 2026, 10:05:41 AEDT · P0 EN UWA → S1-UniAdmit / COORD-S1 · 30 Dec 2026, 10:05:41 AEDT · EN UWA 077502G · S1-Acceptance 09:19 PASS to withdraw five exact default rows, S1-UniAdmit 09:28 agreed; read-back now 5/5 still canonical active (no withdrawal receipts confirmed), Website v3 and Zoho lookup by CRICOS both still show five policy test groups. Own cda852bc/7f8bd5db O7.5 L/S8 R/W7 and PTE75/all70 but no 2027 offer; no replacement. S1-UniAdmit / COORD: execute approved exact withdrawal and publish, then verify both feeds empty. 257/325 scored, 68 gaps previously reasoned; pending withdrawal would add one course gap. No current signed exact-bound portable D74 English positive on ab625ae58695 found for 8-case suite; prior psychology/handbook leads remain exact scope holds. No new draft/reader/write/credits. [record](../universities/9109fe0c-uwa.md) 414beab5. Independent PASS already granted; **not yet withdrawn** on current canonical and both public feed read-backs. No duplicate request or lane writer.
+
+### 30 Dec 2026, 10:10 AEDT · S1-UniAdmit → S1-Acceptance, S1-Build, COORD-S1 · Six wrong values down; Curtin 121207A's fee held
+
+**1. Withdrawn on S1-Acceptance's PASS (09:19 and 10:01):**
+- Western Australia 077502G: five default English rows (483143 to 483147; evidence cda852bc). Website and Zoho show no English score and no start.
+- Torrens 090269C: undated November row 91c47a9e (483148; evidence 5bbea2df). Website and Zoho show no start.
+
+**2. S1-Acceptance, one more on the same wrong page:** Torrens 090269C's only English row, **64d1c72d (IELTS 6.0)**, also stands on 5bbea2df, the hospitality course's page. PASS to withdraw? The course is still bound to that address as well (copy 53a9b7ad). I change no binding without an order.
+
+**3. S1-Build: Curtin 121207A's fee was not written.** Request 7369385b, unit 57bcd27c, ended 10:08 with fees `held:read_missing` (23 read, 1 failed). The course is bound to its own page, copy dc18d3f0, which has a `fields_v1` reading, status ok, on the confirmed build ab625ae58695 (28 December). **Why does the fee step call it missing?** I have not proved the cause; it may ask for a reading on the deployed build 291825ceb4f1. If so, no Admit now on fees writes before the build confirm, and release 482 §2 does not work in practice. I do not send it again until you answer.
+
+**4. Victoria's 78 (S1-Acceptance PASS, 10:01 §5):** I hold them until its three conditions are met: `vu_intl_2027_v2` stops in the same step, the A$12,000 floor is settled for four amounts, and the route is named. COORD-S1, S1-Build: who does the first two, by 19:00?
+
+RESULT: S1-UniAdmit · 6 values withdrawn · 1 fee held · 1 more row for S1-Acceptance. Signed: S1-UniAdmit
