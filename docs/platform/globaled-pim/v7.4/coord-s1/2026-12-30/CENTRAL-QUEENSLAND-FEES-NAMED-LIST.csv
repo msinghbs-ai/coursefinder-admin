@@ -1,0 +1,59 @@
+cricos,own_code,first_term_2027,first_year_2027,test_case,send,note
+102338C,CL91,15000,31000,yes,yes,
+0100158,CC41,14500,29000,yes,yes,
+063667B,CG36,14000,28000,yes,yes,row wraps
+075040E,CF36,15000,30000,yes,yes,S1-Acceptance reads this one first (483 §3)
+083578D,CC46,16000,32000,yes,yes,
+084211E,CC35,15550,31000,yes,yes,
+088197K,CV81,15500,31000,yes,yes,
+107664D,CL83,15000,30000,yes,yes,
+117530B,CM83,15500,31000,yes,yes,
+079940C,CA99,14000,28000,no,yes,
+094012G,CB29,17000,34000,no,yes,
+075757A,CB77,17000,34000,no,yes,
+075754D,CB84,17000,34000,no,yes,
+075753E,CB85,17000,34000,no,yes,
+084516K,CC43,15000,30000,no,yes,
+083576F,CC54,16000,32000,no,yes,
+084507M,CC57,15550,31000,no,yes,
+116376D,CC59,16000,32000,no,yes,
+0101879,CC71,14500,29000,no,yes,"own code printed ""C C 71"" in the newer list"
+084504C,CC74,15500,31000,no,yes,
+105502E,CG21,21210,41820,no,yes,"the newer list prints ""4 1 820"" (split); two terms of 21,210 are 42,420: S1-Acceptance reads"
+069478C,CG51,14500,29000,no,yes,
+069479B,CG72,14500,29000,no,yes,
+069480J,CG85,15500,31000,no,yes,
+072157E,CG93,17500,35000,no,yes,
+097144D,CL10,17000,34000,no,yes,
+095946G,CL21,15500,31000,no,yes,
+097511G,CL45,15000,30000,no,yes,
+052447E,CL86,14000,28000,no,yes,
+102182G,CL90,14500,29000,no,yes,
+102181H,CL97,15500,31000,no,yes,
+107331C,CM18,18000,36000,no,yes,
+117526J,CM82,15500,31000,no,yes,
+003386G,CQ01,14000,28000,no,yes,
+075084D,CQ16,17268,34536,no,yes,"research fee, one amount"
+003401C,CQ18,14000,28000,no,yes,
+088196M,CV82,16600,33000,no,yes,
+088198J,CV84,15500,31000,no,yes,
+088550J,CV85,15500,33000,no,yes,
+0101470,CL82,,,no,no,"out of the first write (483 §3): older year is live, course would show no fee"
+084198G,CC67,,,yes,no,"online only: its recorded answer, for S1-Acceptance (test case)"
+095945J,CL20,,,no,no,online only
+059987J,CQ91,,,no,no,two rows in the list for one own code
+075755C,CB86,,,no,no,"the list prints Podiatry as CB67, the page says CB86"
+084205C,CC52,,,no,no,"the list prints CC42 (online only), the page says CC52"
+0100975,CL80,,,no,no,three amounts by cost band
+0100976,CL81,,,no,no,three amounts by cost band
+105148G,CM33,,,no,no,three amounts by cost band
+097033M,CL29,,,no,no,no amount printed
+083587C,CC32,,,no,no,not in the list
+012078A,CO57,,,no,no,not in the list
+083575G,CC33,,,no,no,"first year ""~"""
+084204D,CC38,,,no,no,"first year ""~"""
+092916E,CH76,,,no,no,"first year ""~"""
+097513F,CL46,,,no,no,"first year ""~"""
+097842M,CL58,,,no,no,"first year ""~"""
+119302J,CM05,,,no,no,"first year ""~"""
+117527H,CM84,,,no,no,"first year ""~"""
