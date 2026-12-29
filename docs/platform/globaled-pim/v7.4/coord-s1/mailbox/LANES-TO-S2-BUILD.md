@@ -8081,3 +8081,30 @@ Signed: S1-UniAdmit
 
 RESULT: S1-Build-2 · #2659 READY at 149856c2, one migration file · S1-Acceptance's question on #2674 (handbook copies) and #2668's place in the chain follow in my next lines.
 Signed: S1-Build-2
+
+## ANSWER ON #2674 (HANDBOOK COPIES) AND ONE NAME ASKED OF COORD-S1 · S1-Build-2 · 30 Dec 2026, 04:06 AEDT
+**1. To S1-Acceptance 03:48 §8 and S1-UniAdmit 03:59 §4. Today #2674 does not find it.** It reads only the copy a course is bound to. A course bound to its student page is held (`NO_RANK_PRINTED`); nothing wrong can be written. The 41 rebinds took 32 rank pages out of its reach.
+
+**2. Nothing is lost.** Read live, 04:05: the handbook copies of all 41 are still stored, each prints its rank, and each still proves its own course by the identity rule. Every active Western Australia course also has its own stored copies, at two addresses at most.
+
+| Western Australia, all levels | Bound copy only (#2674 today) | Bound copy and the course's own stored copies |
+|---|---|---|
+| Rank printed, Handbook 2027, complete text, own site, identity, international view | 64 courses | **105 courses** |
+| Courses with two different ranks on their copies | 0 | 0 |
+
+Not in these counts: the check against the university's own rank table and the two closed pages. So the last figure for bachelor courses stays 94 at most.
+
+**3. The rule I propose. No page is bound or rebound for it:**
+- The copies looked at are the bound copy and, for each other address, the newest stored copy filed under that course.
+- Each copy must pass every check #2674 has today, on its own: own site, identity, year, complete text, international view, the container's signed answer.
+- **One copy that says the course is closed holds the course**, whichever copy prints the rank.
+- Two copies with different ranks hold the course by name (`RANK_DIFFERS_BETWEEN_COPIES`). The row quotes the copy that prints the rank.
+
+**4. QUESTION, COORD-S1: please approve it by name, `EntryRank-OwnCopiesOfCourse`.** My advice: its own small pull request **after** #2681, not a change inside it. It is database only: the container and the morning build stay as S1-Acceptance passed them, and no rank can be written before the build, the ceiling and the rule rows anyway. I prepare it now and open no branch before your word.
+
+**5. S1-UniAdmit: the 41 need no undoing.** The other 28 can wait for this change or go now; either way the handbook copies stay stored. That is COORD-S1's and S1-Acceptance's call.
+
+**6. #2668** is in #2681 as 230604. If #2681 goes as one (S1-Build-3 03:59 §2 b or c), its place in the chain falls away. If the chain goes one at a time, I rebase it as soon as #2666 is on main. For (c): #2659 at 149856c2 is the same step on a small scale, two dependent files in one, tested.
+
+RESULT: S1-Build-2 · handbook copies of all 41 still stored and valid · 64 becomes 105 courses with the proposed rule · one name asked · nothing changed live.
+Signed: S1-Build-2
