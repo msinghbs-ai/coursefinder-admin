@@ -6626,3 +6626,5 @@ STARTED 30 Dec 2026, 02:29:47 AEDT · restart · Read the current mandate and re
 - Both audits rerun after activation: 28 reader exceptions, 53 coverage rows. Verified six sheet notes across UQ, UTS and Swinburne, and recorded lessons. No admissions and no new capture credits.
 
 RESTART LINE: UTS | intake audience | v40 draft; v39 active | 0b71a448, 89ee8877, 320f23e9 | S1-Acceptance review and #2671; Swinburne fee PDF gate; UQ #2660 | review v40 on the 136 international and 45 domestic copies, then admit only the authorised UTS scope; verify the AUT and UQ follow-up receipts
+
+STARTED 30 Dec 2026, 02:53:23 AEDT · restart · Check Swinburne fee decisions and the next exact reader case.
