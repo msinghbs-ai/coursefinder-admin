@@ -4602,3 +4602,5 @@ CLAIM 30 Dec 2026, 09:03:52 AEDT · The University of Melbourne · de6d32b0-f91b
 - CLAIM 30 Dec 2026, 09:11:10 AEDT · Macquarie University 188103a5 | English | highest remaining gap of retained-policy screen; selected signed text versus retained IELTS; no new capture or writer.
 
 - CLOSED 30 Dec 2026, 09:12:14 AEDT · Macquarie | English | 220/305, 85 gaps; 47 active retained policy rows, three own exact signed-band matches, one domestic/no-code table rejected, no new conflict. Record d9ed02b2; lesson 3729fafd; handoff fb6581da; sheet L12/H10 {"targets":[{"target":true,"title":"Field Configuration AU53","r":9,"c":7,"match":true},{"target":true,"title":"Macquarie 2027","r":11,"c":11,"match":true}],"neighbors":3,"neighbors_match":true}. No new capture/job/qualification/write.
+
+- CLAIM 30 Dec 2026, 09:12:35 AEDT · UWA 9109fe0c | English | next retained IELTS default scope audit; stored signed results only, no writer.
