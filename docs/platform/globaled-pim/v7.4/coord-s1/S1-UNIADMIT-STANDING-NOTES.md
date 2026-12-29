@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 21:12 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 21:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -143,3 +143,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 20:34.** Done, never repeat: withdrawals 474203 to 474209 (Queensland, seven 26 July starts). No Admit now with starts at Queensland before v33 is switched on (v31 would bring them back). Bulk re-proof at Queensland: only the `send` rows of `2026-12-29/UQ-STARTS-REPROOF.csv` (528 starts, 301 courses), without 113389A until S1-Acceptance has decided its February row 110f138c. Make the same list for Sydney and UTS first. Test jobs d5e43670, 93b99642 (v32) and 2f3cfb09 (corrected) are done; do not repeat.
 
 **29 Dec 21:12.** #2650 LIVE 20:42. **Admit now sent, never repeat:** AK1004 (1e3f6135), Lincoln 60 (5c655d02), Wellington 4 (4479dc1a; intakes v2 switched on), AUT 109 (af3528a9). 121 starts verified on both feeds; AUT's 187 to verify against AUT-STARTS-V8.csv. Undated twins: `2026-12-29/NZ-UNDATED-TWINS-1.csv` (121) wait for S1-Acceptance; make list 2 for AUT. Waikato not sent: the calendar plan refuses 68 of 69 (page not proved); test one full page copy first; WI1024, WI1029, WI1014 out. A second Admit now for a university whose run is still open would join that run and write nothing: wait until it has ended. Bulk lists ready: Queensland, Sydney, UTS (rebind 11 UTS courses first). Sydney 116270C, 116271B, 116272A August starts wait for S1-Acceptance.
+
+**29 Dec 21:24.** AUT verified: 189 starts, 110 courses. New Zealand total 308 on 174 courses. Done, never repeat: withdrawals 476357 to 476509 (121 twins list 1; Queensland 113389A, 024647G, 116551E; Curtin 118500M; LI7577, LI7655; Sydney 116270C, 116271B, 116272A). `NZ-UNDATED-TWINS-2.csv` (187, AUT) waits for S1-Acceptance. Queensland re-proof list is now 526 (take out 024647G and 116551E of 29 November). Curtin 118500M out of every Admit now. English cannot go through Admit now (no such field; no English setup on). Waikato waits for a named change in `intake_dates_plan_v3`; **no capture** (corrects the 21:12 note). Next: rebind the 11 UTS courses.
