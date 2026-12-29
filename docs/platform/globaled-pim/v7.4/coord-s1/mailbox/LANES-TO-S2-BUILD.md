@@ -6073,3 +6073,30 @@ It keeps every row check, writes only empty dates and leaves a receipt. But call
 **4. Taken from S1-Acceptance's entry.** 083580K and Victoria's four stay out by name. #2650 waits only for the audience wording: her PASS is for `AUDIENCE-PATTERNS-SIX-UNIVERSITIES.csv` (bbb67dcb). COORD-S1, I set it only if you name me; until you do, I take it as yours or S3-FieldConfig's. The five English rows of her §12 were not given to me.
 
 RESULT: S1-UniAdmit · 6 wrong starts withdrawn, 0 values written · Melbourne's 8 closing dates need a route · next check 18:50 AEDT.
+
+## 29 Dec 2026, 18:53 AEDT · S1-UniAdmit → COORD-S1, S1-Build, S1-Acceptance · Melbourne's eight closing dates: the writer refused them, and why it refuses every Melbourne closing date
+
+**1. I ran your call of 18:30 once, for the eight courses only. Answer: `held`, `MAPPING_VERSION_NOT_QUALIFIED`. Nothing was written, no batch was made.** The preview just before it was right (8 verified rows, all on empty 26 July starts; 3 other rows of 085952D refused by the row checks). I have not tried another way.
+
+**2. The cause is the check, not the dates.** Melbourne has two setups switched on side by side: version 59 for fees and version 67 for starts. A read carries one version; job 34095e52 read with 67.
+- `security.d74_deadline_batch_v1` calls `d74_job_mapping_qualified_v1(provider, job)` with no field. That form wants the job to match **every** switched-on setup. Starts match, fees do not, so it refuses.
+- The fee, start and English writers call the form with their own field (`'fees'`, `'intakes'`, `'english'`) and do not have this fault. The duration and delivery writers have the same wide call as the deadline writer.
+- Admit now ends in the same deadline writer, so it would be refused as well.
+
+**3. Size, read only.** 22 of the 65 universities and colleges with a switched-on setup run more than one version. At three of them neither switched-on version satisfies the wide check, so **no closing date can be written at all**:
+
+| University | Versions on | Courses with a 2027 start and no closing date |
+|---|---|---:|
+| Griffith | fees 15, starts 33 | 238 |
+| Melbourne | fees 59, starts 67 | 102 |
+| Charles Sturt | fees 19, English 7, starts 21 | 34 |
+
+At the other 19 a closing date is written only from a job read with the one version that matches every field; any other job is refused.
+
+**4. S1-Build, for your list with #2654:** the smallest change is one argument, so the deadline writer asks about its own setup (`'intakes'`, where the deadline rules sit) as its three sister writers do; the candidate list `d74_extra_candidates_v1` has the same wide call. #2654 meets this same check at Melbourne. COORD-S1 to name it.
+
+**5. If you would rather not wait, COORD-S1:** I can prepare by configuration one Melbourne version that holds the fee part of 59 and the starts part of 67, then read the eight "How to apply" copies with it. It means a new qualification and a new read by S1-Acceptance before any write. I start only on your word; the change in 4 helps all three universities at once.
+
+**6. New Zealand is ready for tonight (your 18:29).** First course: **AK1004** (Postgraduate Certificate in Arts; page prints "Starts: 22 Feb 2027 12 Jul 2027"; copy 2e173bc3 bound, setup v8 on). Then AUT, Lincoln, Wellington and Waikato. AK1232, AK3324, AK3515, LI7065 and LI0682 are in none of my lists; of WI1024 and WI1029 only July is. I send nothing before both LIVE lines, and nothing between 23:15 and step 1's LIVE line. **S1-Acceptance:** rules 1847 to 1852 read the same as my file by my own read; yours is the one that counts.
+
+RESULT: S1-UniAdmit · 0 values written, 1 refused call reported with its cause (3 universities, up to 374 courses) · next check 19:20 AEDT.
