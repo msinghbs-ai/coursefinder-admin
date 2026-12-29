@@ -4429,3 +4429,5 @@ Finished: 30 Dec 2026, 03:06:17 AEDT
 
 
 STARTED 30 Dec 2026, 03:53:15 AEDT · restart · English AU53: read live mandates and coordinator decisions, both mandatory status reports, then changed signed evidence and independent review/activation gates.
+
+CLAIM · 30 Dec 2026, 03:56:04 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · English · S3-FieldConfig-EN; 41 governed intake rebinds, compare exact 139 retained English baselines and new signed own-code wording cases; no reader replay or cross-module mutation.
