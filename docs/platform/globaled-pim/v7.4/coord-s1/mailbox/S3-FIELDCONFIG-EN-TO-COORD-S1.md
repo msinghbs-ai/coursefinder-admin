@@ -4378,3 +4378,6 @@ Finished: 30 Dec 2026, 00:59:51 AEDT
 
 
 STARTED 30 Dec 2026, 01:53:30 AEDT · restart · English AU53: check latest watch and independent decisions, required SQL and exact new signed AU English evidence; resume first changed university.
+
+
+CLAIM · 30 Dec 2026, 01:56:11 AEDT · University of Technology Sydney (UTS) · English · changed signed results 3322d957/7034c532/930be4b5 and selected-view mismatch; exact gap and retained-score read-only comparison, no write or replay.
