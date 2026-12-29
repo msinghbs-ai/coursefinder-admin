@@ -47,3 +47,10 @@ Signed: COORD-S1
 **The plan by the hour:** `V743-DELIVERY-DATES.md`. Each report says which hours were met and which slipped, and the reader deploy's last run (a failed run counts as tried).
 
 **Added 30 Dec 2026, 09:00 AEDT, his words 08:55:** "Stop sending works towards me, do it yourself i have just ran the action now, rest you do it yourself." So COORD-S1 runs the reader deploy itself (also the second one) once the token works, and has raised the compute limit to 500 (done 08:57). Ask him only for what his own account must do, and only after a read-only check shows it will work. The Cloudflare token expired on 27 December; signing in to his Cloudflare or changing the token needs his clear yes in this chat.
+
+**DELIVERY MANDATE, added 30 Dec 2026, 09:30 AEDT (his words 09:29: "Agreed and proceed ... delivery date which i assume is accumulative ... plan what we will achieve every hour ... not to forget what you are delivering").** In every run, right after booking the next one:
+1. Open `V743-DELIVERY-DATES.md` and take the line of the hour just ended. Read each item live. Mark it met, or late with the cause.
+2. A late item is the first item of the next hour. Late twice: open the case yourself, change the method or the lane.
+3. If a critical item slipped, move every later line by the same time in the file and say so in the report.
+4. Report: this hour's line (met or late), what was solved and how, the next hour's line, test cases settled against the plan's number. Nothing else unless it needs him.
+5. **Pending yes:** reader build 291825ceb4f1 is recorded with `security.reader_build_confirm_v1` only when S1-Build's group 2 and S1-Acceptance's PASS on both groups are posted. COORD-S1 runs the second reader deploy itself when #2691 is merged (30 Dec 08:55); its confirm needs his own yes.
