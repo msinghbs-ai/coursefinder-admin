@@ -3957,3 +3957,5 @@ CLAIM 29 Dec 2026, 14:50:24 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518
 CLOSED 29 Dec 2026, 14:51:20 AEDT · UNSW English · gain 0 · 219 reasoned gaps; same-hash signed 4d10e225 corroborates 001058G own code no numeric English, 075259G retain 3 controls; record 75e0be84dcbf702fbc50762f118d1b94522b2f99, 6 native sheet cells verified. No new own read/capture/credit/draft/switch/admission.
 
 CLAIM 29 Dec 2026, 14:51:20 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · English only · S3-FieldConfig-EN · DUELI named entry group and 10 current signed continuing/exit awards; retain official identity and independent scope, no basic-field change.
+
+CLOSED 29 Dec 2026, 14:52:38 AEDT · Deakin English · gain 0 · 11 reasoned gaps; DUELI named score alternative but identity/typed guard refusal and ten additional retained scope rows in 4356fe9cab783da576c30305bb25b82e82ce7f5f; six sheet cells verified; cross-lane handover 54759a72334363dcea612e95562c8df039308f6e. No mutation, replay, new EN job/capture/credits/draft/admit/switch.
