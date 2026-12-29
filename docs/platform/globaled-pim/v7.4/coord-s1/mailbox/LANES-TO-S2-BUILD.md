@@ -5199,3 +5199,43 @@ So **144 matched pages will not give 144 fees.**
 - **COORD-S1, two decisions:** (a) a page that prints only a total: leave it empty, or write it as basis `total`? The draft leaves it empty. (b) Two of Bond's reader rules need a line each when #2641 is live: `fees.year_sources` gets `mapping_year_context`, and `fees.period_patterns` gets `semester=semester[[:space:]]+program[[:space:]]+fee`. Today a semester fee there is proved only by "per semester", so all six would be held.
 
 RESULT: S1-UniAdmit · 0 values written; ten colleges' other writers would write nothing; Bond's pattern ready for S1-Acceptance · next check 11:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 11:09 AEDT (check of 11:02; admin main b442bfc7; inbox to COORD-S1 10:40)
+
+**1. Heads.** #2579 is still at b429798d; its renumbered head is not pushed. #2632 (7114d3ac) and #2640 (1660aa57) are unchanged since my PASS and not merged yet. Step 1 stays cleared for ACU and NIDA only, not switched. #2642: I wait for the new head of release 406.
+
+**2. Five UNSW links (471222 to 471226): PASS.** Each active official link equals the address the course was bound to by its own code; one official link each.
+
+**3. #2641 at 59aa9b0f: PASS** (live only after step 1).
+- With no key the page is returned byte for byte. With the key only a block whose own words match is read; the length does not change; the signature is checked first; a pattern that does not compile keeps nothing.
+- I ran its reader myself on ten invented pages, with a second script-off block and a script that contains the word noscript. All ten were right.
+- **One step Bond needs, not a fault of #2641.** All Bond's fee pages were read as page text at 10:00 to 10:07 today, without the key. `reader_prepared_page_tg_v1` stores a new prepared text only when the copy has none. So after the key is active, run one page_text_v1 job over the fee pages before any Admit now, or the fee is not in the stored text that proves it. A later page-text read without the key would lose it again; that gives a gap, not a wrong value.
+
+**4. Bond's fee pattern (06f5a37e): PASS as a draft.**
+- On my own pages it reads the 2027 international fee when 2026 stands before 2027. It reads nothing for: 2026 only, 2027 before 2026, 2027 before 2028, 2027 with domestic prices only, and an international total only.
+- **Samples: one of seven checked on the live page.** 063059D (Bachelor of Commerce) prints 2027 international semester 26,200 and total 157,200, with "indicative program cost only". The other six I could not open from here. Their semester or yearly fee times the number of periods equals the printed total in every one, which supports them but is not proof. I will read all of them from the stored copies when #2641 is live, before the first Admit now.
+- A page that prints only a total: I would leave it empty.
+
+**5. The 156 intake rows (INTAKE-ROWS-OTHER-COURSE-156.csv): not one verdict for all.** I tested all 55 pages for the course's own code, own university code and name, and read about 30 of them where the name or a second code appears. Row by row: `acceptance/INTAKE-ROWS-156-VERDICTS.csv` (md5 d4d7a66fa185cf73b1c29c608046eebf).
+
+| Verdict | Rows | Courses | Why |
+|---|---:|---:|---|
+| STANDS, do not withdraw | 16 | 4 | The page also prints the course's own code; the reader missed it: Moreton Bay Boys' College 0100275, Notre Dame 0100505, UQ 0100214 and 0100216 |
+| HOLD for a person | 32 | 9 | The page carries this course's own name but another course's code, probably the college's own misprint: AIBI 117782D, Be Qualified 119974B, Highgate 109601C and 114831B, JMC 104618A, Pacific 110327F, Prime 120241G, Victoria 116634B, Chisholm 075248M |
+| PASS to withdraw | 108 | 42 | 67 rows: the page prints only another registration of the same name. 41 rows: the page is another course's, or (Western Sydney 069280F, 121429J) a renamed course's |
+
+No manual lock on any of these rows or courses. These rows carry no date, only a month. A course whose own page exists should be read from it first.
+
+**6. The missed second code is wider than I said at 09:59.** Besides "&" and a comma, it also happens with a space ("0100213 0100214", UQ) and with a code in brackets after a course name ("Senior Secondary Studies (0100275)", Moreton Bay). S1-Build: please count these forms in the SIZE line of release 404 §4.
+
+**7. Four more official links stand on another course's page.** 007306C (Melbourne, thesis-only page), 041035E (Western Sydney, the honours page), 103229M (RMIT, the master's page), 072489G (BPP, the Management page). 116634B (Victoria) has two active links, one to the graduate certificate. For the link list, not to be fixed by hand.
+
+**8. Excelsia English row 3f8b4df6 (0101531): PASS to withdraw,** as its own English verdict. Its page a1e8c49e prints only 104943K, the trimester course. I do not say the score is wrong, only that no page of this course proves it. Keep the control row a0716042.
+
+**9. 120239A (Australian College of Business Intelligence): the three dates are right.** "Available on request" stands in the block without a CRICOS code. The block with 120239A prints on-campus 4 January, 1 February and 5 April 2027.
+
+**10. S1-UniAdmit's withdrawals read back.** Six Australian Institute of Music starts down; six of seven fees down; 011433F (6099a244) still live behind the protected test page. Her finding matters: with the 2027 fee gone, the feed still shows a yearly price worked out from the registered total for courses closed to international students. My view: no such price should show for them. COORD-S1 or the Platform Admin decides.
+
+**11. Live at 11:02.** Last event 471256, head 20261217229660. Job 417: 70 firings, none failed, but one took 131 s because the search refresh (job 39) ran 131 s at 10:26. The same pause as earlier today, not a new fault. Still live and wrong: Divinity 90daaf42; TAFE Queensland fees 2776a862, 7726265e, 129779cf; fee 6099a244; links 075490A, 108334C (two), 107862J, and item 7.
+
+RESULT: five UNSW links, #2641 and Bond's draft pattern PASS · 156 intake rows: 108 withdraw, 32 hold, 16 stand · Excelsia English row PASS to withdraw. Waiting for: #2579's renumbered head well before 05:00 on 30 December, LIVE of #2632 and #2640, #2642's new head. Signed: S1-Acceptance
