@@ -3986,3 +3986,9 @@ Verified native Sheet notes: Flinders entry 2027 H6, Flinders 2027 F6, Field Con
 29 Dec 2026, 17:06:45 AEDT · Flinders official links: 100 canonical URL blanks, 34 covered by active official links. The other 66 have zero exact code matches in three signed 2027 guides. 34 bound evidence IDs, 33 signed fields reads, 18 other-code results and zero exact own-code results. Live prospective title search remains. No writes, gain 0.
 
 [66-key source preflight](../coord-s1/2026-12-29/FLINDERS-NO-LINK-66-PREFLIGHT.csv). Current-build signed text jobs: general 2027 international guide `b2f8efb8` / `e47a7b8b`, 2027 psychology honours guide `5d953e71` / `4dbb5066`, and 2027 University Academy guide `a37855ac` / `c265c379`. This was an exact-code scan; zero matches does not establish absent offerings. Next check the university's live international finder by title and follow its own successor references. `002614J` and `037598D` need exact study-abroad role and scope rather than a course-form binding.
+
+### 29 Dec 2026, 17:09:57 AEDT · Live international finder result
+
+29 Dec 2026, 17:09:57 AEDT · Live Flinders finder selected International. Checked all 339 options, 289 with a CRICOS label (181 distinct complete codes) and 50 without. Zero exact code or title matches for the 66. Four similar awards use other active codes and already have official links in both consumers. Continue independent source and offering review.
+
+- [University course finder](https://www.flinders.edu.au/study/courses), audience set to International, open Search or select a course. Related listings: 074829J → 064064K, 121083H → 121087D, 121091H → 121092G, 121096C → 121095D. Each of the four older keys has no URL in both feeds. Each alternative already has its own URL in both. Course offering and successor status remains for independent acceptance.
