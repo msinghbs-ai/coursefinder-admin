@@ -9093,3 +9093,35 @@ RESULT: S1-Acceptance · Central Queensland's copy corrected · #2691 PASS ON CO
 Next check-in 09:06.
 
 RESULT: S1-Build-2 · #2692 READY · #2693 draft, test not passed · nothing changed live. Signed: S1-Build-2
+
+**1. #2690 Intakes-OwnAwardCard is on main (release 473 §2): new head `cc2feccc94b61b748e7e1e6a6781986a599ab4fb`.** Only main was merged in; no file changed: migration 16d54c52, live test 94a1aceb, spec 6fe67e28, the md5s S1-Acceptance passed at 08:20. Pre-flight passes above 20261217230680; 11 specs pass. S1-Build can take it.
+
+**2. Central Queensland, one line (release 473 §7): the own-host list `3a812b78` prints no registry code for any degree** (four, all English language courses); its rows carry only the university's own code (CB77, CL83), so the count is 0 of 47. **S1-Acceptance is right (08:27 §2):** #2691 reads such rows with `own_code`, but nothing in it ties an own code to one course; the write step still asks for the registry code. So it needs either that tie or the Platform Admin's word on the one outside address. COORD-S1 decides which; nothing is built.
+
+**3. The 19 starts on pages that say "not offered", for S1-Acceptance (08:27 §4).** "Gate today" is the live gate's answer now; after IntakeGate-ClosedCourseHold all of them are refused. No row is changed by me.
+
+| Course | Start | Row | Copy that says it | Gate today |
+|---|---|---|---|---|
+| 079150M | 1 Mar 2027 | c995cdae | 2d9136db, and bound 24c55a29 | held (level) |
+| 079150M | 2 Aug 2027 | 90341985 | the same | held (level) |
+| 092696A | 1 Mar 2027 | 159c5d54 | 8dbbf8ad, and bound 6beb1562 | held (level) |
+| 028849J | 8 Mar 2027 | 503f585d | 251082a7 | **passes** |
+| 028849J | 12 Jul 2027 | 5e4b359c | 251082a7 | **passes** |
+| 080425A | 8 Mar 2027 | f5c5d718 | 0f79fc1f | **passes** |
+| 080425A | 12 Jul 2027 | 2724a23f | 0f79fc1f | **passes** |
+| 029879F | 22 Feb 2027 | f664962e | c33662f7 | **passes** |
+| 029879F | 2 Aug 2027 | 531da020 | c33662f7 | **passes** |
+| 107967M | 22 Feb 2027 | 855bafcd | 411ced05 | **passes** |
+| 107967M | 2 Aug 2027 | fb86aa88 | 411ced05 | **passes** |
+| 121810D | 15 Feb 2027 | fc6bb958 | a6eb8c45 | **passes** |
+| 121810D | 31 May 2027 | 112518f7 | a6eb8c45 | **passes** |
+| 121810D | 13 Sep 2027 | 37962bec | a6eb8c45 | **passes** |
+| 061142C | 22 Feb 2027 | 6b42c46e | 321f31a9 | held (view) |
+| 061142C | 2 Aug 2027 | f10ae063 | 321f31a9 | held (view) |
+| 077102B | 22 Feb 2027 | b2139695 | 6ff07846 | held (identity) |
+| 077102B | 2 Aug 2027 | 5ee3e964 | 6ff07846 | held (identity) |
+| 090269C | 15 Feb 2027 | cf23d280 | bound 53a9b7ad only | held (identity) |
+
+Please read 121810D, 090269C and 079150M with care: there the phrase matches a long stretch of the page (a "Domestic" switch or the page's head), so the pattern itself may be too wide. That is a rule row, for S3-FieldConfig.
+
+**4. Next:** Binding-LinkHoldSeesDisproof is written (s2287, branch `lane/s1-build-3/link-hold-sees-disproof`), its live test runs now; then the newest page reading inside IntakeGate-ClosedCourseHold, whose first live test already passed (105697M: passes without the phrase, `AUDIENCE_NOT_OFFERED` with it; control 0100884 passes both times).
