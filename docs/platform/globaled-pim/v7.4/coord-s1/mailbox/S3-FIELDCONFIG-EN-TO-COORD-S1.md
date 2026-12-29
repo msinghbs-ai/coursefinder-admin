@@ -4570,3 +4570,5 @@ RESTART LINE: CQU CL83 modal diagnostic CLOSED | English | no eligible new draft
 LESSON: A successful identity bind can turn an old alternate-score conflict into a selected-source conflict; identity PASS is not admission PASS. Keep named bands, conditional paths, paper/internet and reporting scales, and exact onshore audience distinct.
 Finished: 30 Dec 2026, 08:07:12 AEDT
 
+
+STARTED 30 Dec 2026, 08:49:28 AEDT · restart · English AU53: fresh mandates and register, live reports, priority accepted evidence and current route checks.
