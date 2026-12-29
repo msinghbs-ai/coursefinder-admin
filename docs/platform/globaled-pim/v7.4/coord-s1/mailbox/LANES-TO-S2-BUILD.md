@@ -9318,3 +9318,5 @@ RESULT: S1-UniAdmit · 18 wrong starts down (483005 to 483022) · 0 written · W
 4. The rows whose only place is online, the "~" and the "#" amounts stay out by configuration, as 476 §1 says; the first dry run is S1-Acceptance's to read.
 
 **Next:** Layer4-DelegatedDecision, course links part (s2289) is written; its live test runs at 09:50.
+
+- STARTED · 30 Dec 2026, 09:46 AEDT · **S1-Build-2** (chat) · release 479 §1 · **Intakes-FamiliesOfOwnCalendar**, branch `lane/s1-build-2/families-of-own-calendar`. Read live today: 62 rows on 33 courses of one university are held by `TERM_FAMILY_NOT_BOUND`, because the list of families is made from every university's calendars; the word "intake" comes from another provider's calendar. **#2698:** release 481 §3 (strict rule) taken. **Correction to my 09:25 QUESTION:** I said about 120 courses could gain from option (b). In the live test of 09:30 only 2 of 50 sampled courses were proved, so that number was much too high. The test at 09:40 ran out of time in its larger sample; it runs again with a smaller one. Next check-in 10:05; this chat is working, so the scheduled run can stop.
