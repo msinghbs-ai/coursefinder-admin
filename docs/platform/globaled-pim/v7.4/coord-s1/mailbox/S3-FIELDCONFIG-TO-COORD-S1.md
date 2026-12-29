@@ -6355,3 +6355,5 @@ NEXT: Verify the governed offering and fee decisions. Continue the exact EAP reg
 RESTART LINE: Deakin | 2027 intake and fee scope | v23 draft over v22 | f84a52fe | five fee dispositions, two EAP identity holds, independent v23 review | verify receipts and both consumer feeds
 LESSON: Compare a current handbook’s offering status with the intake and price printed in the international guide.
 Finished: 29 Dec 2026, 14:49:35 AEDT
+
+STARTED 29 Dec 2026, 15:20:51 AEDT · restart · Verify Deakin offering decisions and resolve the EAP registrations.
