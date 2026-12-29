@@ -106,3 +106,15 @@ Sheet A101:L103, 36 cells, WRAP/TOP; main/index readback. No new reads, credits,
 | 111574E | e474ca2d-2e49-41a4-b0c8-23b3bf6213dc | 4e2d2861-c0c1-4444-b39f-9aed12f326bf / ceb70f3e-f994-4307-b63e-6446592211b2 | Own destination-required IELTS or alternative, central fixed O6/all6 conflict; no typed exact group. |
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+
+### 29 Dec 2026, 11:03:18 AEDT · AE selected source delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 11:03:18 AEDT · AE Avondale 21 active, 17 broad/strict covered, 4 gaps; 20 signed selected, 101 active all/intl rows all signed, no singleton other-code mismatch or matrix/AE pointer. Current 057315K a13389f8, 090540D da865d65, 090542B 0aa9064a explicitly PSITE and Appendix 1 overseas qualification; AU/NZ IB24 separate. 102843H no selected exact source; previous guide/directory omission not archive. 63 exact country-scope reasons retained; B6 and HE appendix/identity, prior ten IB audience flags retained. No new credit or write.
+
+- 057315K · f9b654c3-8fdd-463c-bf2f-7e2aee2e97e0 · a13389f8-ad63-4340-b1f6-307783175f07 / d6f8ca0c86487d7999632825ecb69749e02292dc3413d3ee2be5200e6f8e2461 / 221cb6a5-4a28-44c7-ade1-bfb2b85bd755
+- 090540D · 3bc265ff-c629-4a8d-9883-010e6f929c7b · da865d65-6fe6-4fca-92ce-d31ea6e83431 / c8a8dd9498dc494c75ef0530498fe6b9824a4880c142e315fa9d68f9220d1d01 / 6d0a3d86-087f-4330-8cbc-d57cc9195daa
+- 090542B · 4c466a68-37fe-4fd7-ad8a-87af46a1a236 · 0aa9064a-3e00-4164-a6c4-85814633bee2 / 3e66b1d1eb82252fe7991c25b440d12d6dac611beae2031c35052b5113958632 / 6d0a3d86-087f-4330-8cbc-d57cc9195daa
+- 102843H · 17fbcddb-da4b-4286-a652-6c743b2020b4 · unbound
+
+All three selected source texts explicitly reference minimum academic Appendix 1 and teaching PSITE, IB24 under AU/NZ alternative. Existing Appendix capture refusal/redirect, no repeat. Prior ten scope flags, literal discrepancies and one truncated retained PhD not modified. BLOCKER · Avondale · AE · 4 global, IN21/NP21 distinct · B6/HE Appendix1/Layer4 · three own signed copies + central c2af5656/872ed452 no table · COORD/S1-Build/Layer4 · B6 typed first-fill and authorised source/identity. Sheet A104:L106/G49 native values/format/adjacent verified true, no visual render. No canonical mutation. Next NIDA.
