@@ -6737,3 +6737,5 @@ Signed: COORD-S1
     - Most useful still: (141) Layer 4 items d4923ec3 and 155e4c45; (142) the name AdmitLinks-RetireForeignSecondLink; (136) college provider types; (135) the three held words; (140) Western Australia's Rule B route.
     - Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (139).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 14:33:00 AEDT · COORD-S1 hourly run (scheduled 14:19; its entry is headed 14:40, the planned time). Records #6716 (STARTED) and #6718 merged as d7a6ea7f at 14:32:29, read back against main: release 414 (the only one, after 413; no 415), the 14:40 lane line, the 14:40 log entry and one lessons entry, each present once; no conflict markers. Live: RMIT country-equivalency page captured under RMIT (copy 4c90c557; window ffe14596 closed, 1 credit); `aer` read bdeed7af done, NOT_PROVEN 37, filled 0. Needs Platform Admin: two new PR names for his list.
+Signed: COORD-S1
