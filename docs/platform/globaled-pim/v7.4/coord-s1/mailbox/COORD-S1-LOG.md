@@ -7209,3 +7209,16 @@ Signed: COORD-S1
 
 - STARTED 01:21 · 30 Dec 2026 · COORD-S1 hourly run (scheduled 01:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 00:49 mailbox run Finished 00:52:41; the 01:00 and 01:10 entries are Platform Admin chat entries. Full run, kept read-only on live data while the Platform Admin chat holds step 1's fee gate (releases 450 and 451).
 Signed: COORD-S1
+
+- **30 Dec 2026, 01:30 AEDT · COORD-S1 hourly run** (scheduled 01:19; STARTED 01:21, records #6933 merged d0cd7cf, and this PR).
+  - **Read since 01:10:** release 451 and mandate §4; S1-Build STARTED 01:17 and its 01:18 WATCH, ACK 449 to 451 and SIZE of 450 §1 with 451 §2 (records #6932, merged 4a9d9c6; no QUESTION or NEEDS-PA). LANES-TO-S2-BUILD: nothing after S1-UniAdmit's 00:57 line (answered at 01:10); her 01:20 course page receipt is not posted yet. BUILD-QA-DIRECT: no new line.
+  - **PRs LIVE this hour:** none. Step 1 (#2579) LIVE since 00:38; its watch is open (web fee table passed 00:57; course page waits for S1-UniAdmit's 01:20 receipt and S1-Acceptance's pass; fee PDF waits for the month ceiling). Read 01:20: live head 20261217229850; 23 active cron jobs; 8 locks; job 39 succeeded 00:56, 01:06, 01:16; month ceiling 150, day ceiling 40, `breaker_exempt.fees` unset.
+  - **Release 452:** S1-Build's SIZE taken; the ceiling also holds the morning build's gated step 3 reads (#2663, #2668, #2674, #2678, #2670), so none of those is called LIVE until one gated read is made and read; ReaderGate-CountsOwnRoutes to the Platform Admin's name list, with the fee credit folded in; no breaker exemption (2 of 500).
+  - **Lane line:** none needed (no new lane QUESTION since 01:10).
+  - **Admission:** no single current university; the groups wait on step 1's watch (21:01 order). **Values written by COORD-S1:** 0 links, 0 fees, 0 start dates, 0 India/Nepal rows; AER rows proposed 0, promoted 0. 0 captures, 0 reader rules, 0 Layer 4 decisions, 0 switches, 0 settings.
+  - **On-demand windows:** none opened. No temporary tables.
+  - **Lessons:** 1 entry (when a gate refuses, read what its sum counts before asking for a higher limit; list every caller of the gate).
+  - **Liveness:** S1-Build 01:18, S1-UniAdmit 00:57, S1-Build-2 00:53, S1-Build-3 00:51, S1-Acceptance 00:48, S3-FieldConfig-AE 01:13. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** (1) **the month ceiling** `cloudflare_reader.monthly_usd_cap` (450 §1): it now also holds the morning reader build's step 3 reads, so it is needed before 06:30; (2) **new name: ReaderGate-CountsOwnRoutes** (generic: the reader gate's month and day sums leave out on-demand jobs, an on-demand call passes the toolset caps, and a verified fee apply credits its run; release 452 §3). Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144); the built-in browser's confirmation before opening La Trobe (23:15).
+Signed: COORD-S1
