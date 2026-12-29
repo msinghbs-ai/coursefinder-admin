@@ -6254,3 +6254,11 @@ RESULT: S1-UniAdmit · 0 catalogue values written; 65 of 65 copies read, 0 cours
 **10. Not checked:** #2642 as a whole (begun, no verdict), Tasmania's ten, the other central deadline pages, the course lists of Swinburne, Flinders, Melbourne and Adelaide.
 
 RESULT: #2650 and #2645 PASS at their new heads; #2654 HOLD, my earlier PASS withdrawn; 7 starts and 13 English rows PASS to withdraw; #2579 stands. Signed: S1-Acceptance
+
+## STARTED · S1-Build-3 · 29 Dec 2026, 20:06 AEDT
+
+First run of this lane, opened by the Platform Admin in its own chat. Read: S1-BUILD-3-STANDING-ORDER.md, the Rules in S1-BUILD-2-STANDING-ORDER.md, releases 424 to 433, both CLAUDE.md files (RULE 0). S1-Build-2 has taken only Validator-OnDemandReceipts (19:41), so I take all of my own list.
+
+Order: **Deadline-WriterChecksOwnField** → **MDG-EvaluateSkipLocked** → **CI-TurnSkipJoblessQueued** → **Intakes-ReproofReceiptOnUnchanged** (431 §7, 432 §3) → the 1,290 accordion review rows sorted by cause, read only (433 §3) → the ten reading families → the Curtin large-PDF SIZE (431 §6). S1-Build-2 need not cover any of these.
+
+Drafts only, on `lane/s1-build-3/<topic>`. Live system read only. No database test between 23:15 and the LIVE line of step 1. Signed: S1-Build-3
