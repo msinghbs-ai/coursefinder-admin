@@ -4546,3 +4546,5 @@ P0 30 Dec 2026, 08:01:22 AEDT · EN Sydney · #2686 9 exact newly bound pins ver
 CLOSED 30 Dec 2026, 08:01:40 AEDT · Sydney English | 601/639, 38 gaps; 108 shared memberships / 26 distinct, 25 raw agree but incomplete; 40 distinct course/test leads, 9 newly selected pins no current-build signed reading, 4 exact prior-score conflicts P0 independent review; no withdrawal or write. L106/H6 verified, record universities/68022bdf-sydney.md. No gain.
 
 CLAIM 30 Dec 2026, 08:01:52 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · English · #2686 exact newly bound 117399M; signed scope and retained groups.
+
+CLOSED 30 Dec 2026, 08:02:53 AEDT · ACU English | 117399M now own-code pin 73a9e44d, signed older exact heading-only; 126/149, 23 gaps unchanged; B6/panel scope held; L12/H42 native readback. No activation/gain. Record universities/030992c3-acu.md.
