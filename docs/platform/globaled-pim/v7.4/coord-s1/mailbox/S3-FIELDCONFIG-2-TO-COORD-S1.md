@@ -1138,3 +1138,5 @@ PROGRESS · RMIT University · 30 Dec 2026, 07:37 AEDT cycle · BP366 remains he
 STARTED 30 Dec 2026, 08:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Reconcile the live official-link gaps against the prior unmatched roster and check Flinders #2690.
 
 PROGRESS · RMIT University · 30 Dec 2026, 08:37 AEDT cycle · Reconciled 117 blank canonical links: 95 previously unmatched and 22 marked bound. The exact own-code proofs for 074927G, 103225D and 119171D all remain Layer 4 pending. BP366's PDF column proof remains held. Flinders: 24 current bounds already have signed audience; five exact 2027 handbook offers are active, and 082818A (teach-out) and 105501F (paused) stay out of the start list. [Year proof and exact evidence](../2026-12-30/S3-FIELDCONFIG-2-FLINDERS-AUDIENCE-0737.md). #2690 has code PASS and awaits LIVE. §4 0 → 0, §4b 0, gain 0, read pages 0, credits 0. RMIT remains claimed; FC-40 leaves Western Sydney with COORD-S1, all 52 pairs retained.
+
+STARTED 30 Dec 2026, 09:33 AEDT · restart · LANES § Live checked. Keep RMIT claimed. #2690 is live: test Flinders' current bound copies and submit two provider rule drafts for review.
