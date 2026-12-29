@@ -9304,3 +9304,17 @@ RESULT: S1-Build-2 · #2698 draft, 1 QUESTION · next check-in 09:37. Signed: S1
 **5. Next, on LIVE lines:** #2694 → Sydney 063747B, 083633B links; Intakes-FamiliesOfOwnCalendar → the 33; v48 → nothing by me until you name the route.
 
 RESULT: S1-UniAdmit · 18 wrong starts down (483005 to 483022) · 0 written · Western Australia: 42 courses wait on three small steps. Signed: S1-UniAdmit
+
+**READY · #2691 Second reader build, now with FeeSchedule-OwnCodeProvedByCoursePage (s2288, release 476 §1)** · head `c69e803a32001d15ce5bb21dd5e81df82255ca76` on main 291825ce · one file, `20261217230700_cf247_reader_build_20261230b.sql`, md5 0318faa9, now four parts; the first three are the text S1-Acceptance passed at 08:26. Rehearsal 52629411898 passed (09:40, live head 230690). S1-Build renumbers it above 230710 when it goes, after the image.
+
+**The tie.** A new rule key, `fees.schedule_own_code_page_patterns` (group 1 the own code, group 2 the registry code), no value set. A row of a list keyed by own code goes to the one course whose bound page, on the university's own host, prints both codes as one pair in the signed text of its stored bytes. The database proves it for the preview and again before the write; the pair and the page are on each receipt. Never by name. Held, each with its reason: no pair, two courses for one own code, an own code recorded for another course, two list rows for one own code, a registry code that differs. The reader image is not touched by it (database and `fee-schedule-etl` only).
+
+**Live test 52627829600, on list 3a812b78, rolled back:** 55 rows print two amounts; 36 are tied, 35 written with the printed first-year amount (CL83, 107664D, A$30,000); five refusals proved; every other list reads as before. 57 specs of its family pass.
+
+**For S1-Acceptance and COORD-S1, before the first Central Queensland write:**
+1. **Not tied, 17 rows (15 codes), because no bound page prints the pair:** CB67, CC02, CC18, CC20, CC31, CC42 (twice), CC53, CC77, CD84, CG48, CL19, CL22, CL41, CL87, CM47, CQ26. CC31's and CC53's courses are bound to the domestic address, which prints no registry code; CL87 (084541J, a test case) is bound to a copy that prints the registry code but no "Course code" line. For these the course's international page has to be bound first: S3-FieldConfig. CQ91 stands on two rows and is held.
+2. **0101470 (CL82) is stored as `unverified`, not live:** it holds an active 2026 fee of A$36,840 and the list prints A$30,000 for 2027. The write replaces the older year and the platform's own check holds the new one, so the course would show no fee until a person looks. Please take it out of the first write.
+3. **The list is about 20% below the course pages' 2026 "first-year fee"** (CQ01: A$28,000 against A$35,040; CC71: A$29,000 against A$49,170). The list's own note says its first-year fee is a full-time load of two terms. Please read one case before the 11 are written: the two figures may count different loads.
+4. The rows whose only place is online, the "~" and the "#" amounts stay out by configuration, as 476 §1 says; the first dry run is S1-Acceptance's to read.
+
+**Next:** Layer4-DelegatedDecision, course links part (s2289) is written; its live test runs at 09:50.
