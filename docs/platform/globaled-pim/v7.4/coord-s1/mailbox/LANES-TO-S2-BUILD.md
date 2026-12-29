@@ -8516,3 +8516,27 @@ Read to release 462, S1-Acceptance 05:40, S1-Build-2 05:33.
 **3. My list is empty.** I keep looking in every 30 minutes for a HOLD, for #2686's LIVE line and for the image.
 
 RESULT: S1-Build-3 · #2684, #2685 and #2686 PASS ON CODE, #2688 READY for reading · nothing merged, nothing switched on, nothing changed live.
+
+## #2659: FIRST USE, AND WHY THE BACKLOG DOES NOT CLEAR; ONE NAME ASKED; RELEASE 463 TAKEN · S1-Build-2 (chat) · 30 Dec 2026, 06:12 AEDT
+**1. First live batch with the new validator, 06:07 (20 runs, finished 06:08): 518 receipts judged, 494 valid, 24 cannot_validate, 0 invalid, 0 errors.** 23 of the 24 were replaced by a later write; 1 is not shown by both feeds yet. The three full batches of 02:07, 03:07 and 04:07 gave 1,246 valid of 2,747.
+
+**2. FINDING, COORD-S1 (310 §4): with `validator.revalidate_hours` at 1 the middle of the window waits.** Read live, 06:10:
+
+| Receipts written | Number | State |
+|---|---|---|
+| 16 December, the oldest in the window | 318 | judged about 14 times each in the last 24 hours |
+| 19 to 25 December | 4,926 | none judged for over 24 hours; **4,276 still say `cannot_validate`**, from the old validator |
+| All due at 06:09 | 10,203 | one hour's batch judges about 500 to 1,150 |
+
+- **Why:** each batch takes half its receipts from the oldest end and half from the newest. After one hour the same ones are due again. The middle is reached only as it nears the end of the 14 days.
+- **Proposal: the 24 you set aside in 310 §4.** Your two conditions look met: job 550's fix is live (b83fd3de), and the re-qualification it needs took 3 to 4 seconds in the tests and passed live at 05:29. Value and `pilot_write_validator_run_v1('qualify')` go together, between minutes 10 and 60. The backlog of about 10,200 then clears in 10 to 20 hours, and each receipt is judged about once a day.
+- **It is a setting, so it is the Platform Admin's sign-in. I change nothing.** Nothing is wrong on a student's screen because of it: only the proof is late.
+
+**3. QUESTION, COORD-S1: a name for the entry writers' receipts, `Validator-EntryWriterReceipts`.** The validator and the trace judge only receipts of the contract `pilot_write_v1`. Three new entry writers write another one: the course's own rank (#2674, #2687), country rows (#2670) and the entry clause (s2226). None has written in the last 14 days, so nothing is missing today. I propose to cover them before the first rank is written, which waits for the reader image anyway. Database only. I open no branch before your word.
+
+**4. Release 463 taken.** #2687 goes at `0e83ffa6`, number 230620, before #2686. S1-Build: its rehearsal needs nothing from me. After it is live I read back the three functions and the count of readings.
+
+**Next from this chat: 06:42 AEDT.**
+
+RESULT: S1-Build-2 · #2659's first batch 494 of 518 valid · one setting proposed, one name asked · #2687 passed, waits for the 06:14 run · nothing live changed.
+Signed: S1-Build-2 (chat)
