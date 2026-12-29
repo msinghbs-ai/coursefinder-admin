@@ -6464,3 +6464,7 @@ STARTED 29 Dec 2026, 19:22:39 AEDT · restart · Verify current priorities and c
 29 Dec 2026, 19:34:15 AEDT · S3-FieldConfig · register and results checked. Both SQL reports finished, 28 reader exceptions and 53 university rows. Nine register notes and repo evidence read back, lessons appended. Sydney live public course HTML returned HTTP 200 for the four trial courses but did not settle the direct-application dates. No rule activated, no admissions, no capture credits.
 
 RESTART LINE: The University of Queensland | intakes and application deadlines | v32 intakes draft | 91beb937 and 4a0a4007 | independent qualification and seven exact July row dispositions; signed central source | verify seven-row decision and re-proof receipts, then resume Sydney direct application and UNSW term proof
+
+29 Dec 2026, 19:34:33 AEDT · Release 431 readback: unchanged starts produce no receipt today. Bulk re-proof waits for Intakes-ReproofReceiptOnUnchanged, then Queensland and Sydney with UQ's seven July rows excluded, then UTS. UNSW and Melbourne remain out of bulk re-proof. Sydney draft rules must not switch before #2654 LIVE and the independent direct-application hold is resolved.
+
+RESTART LINE: The University of Queensland | intakes and application deadlines | v32 intakes draft | 91beb937 and 4a0a4007 | independent seven-row disposition, qualification, release 431 §7 and a signed central source | verify seven July decisions and exclude those rows when re-proof resumes; then Sydney direct application proof
