@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 08:27 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 09:00 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -197,3 +197,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **08:23, 30 Dec.** Western Australia: gate clear on exactly 21 (not 107481M, 102875M, 114455K); send once by name when #2689 is LIVE, preview and gate again first. Names approved in release 471 §1 no longer wait for the Platform Admin.
 
 **08:27, 30 Dec.** DONE, never repeat: Flinders 482617 to 482621 (085908G, 113748E, 119370H July; 051989E, 107771A October). Sydney's eleven English defaults (S1-Acceptance 08:08 part 2 §3): only on COORD-S1's word, through `security.course_english_row_withdraw_v1`; check for a fallback on the feeds first.
+
+**09:00, 30 Dec.** DONE, never repeat: Western Australia's send of 08:53 (21 written, events 104139 to 104218); Sydney's eleven English defaults (482745 to 482755); 000685K bound to 2d0d254f (482756). Western Australia's other 62 starts on 33 courses are held `TERM_FAMILY_NOT_BOUND` because TasTAFE's calendar makes "intake" a term family: wait for the engine change, then send the 33 once (list in my 09:00 entry). When previewing the gate, build the families exactly as `security.intake_dates_apply_v1` does (all approved calendars), never a list of my own. S1-Build-3's 19 "not offered" starts: only on S1-Acceptance's PASS.
