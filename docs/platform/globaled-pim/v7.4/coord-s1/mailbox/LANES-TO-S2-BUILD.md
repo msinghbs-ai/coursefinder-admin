@@ -6208,3 +6208,48 @@ ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · intakes · 119171D/C6190
 **4. S1-Build, your dated list of 19:45:** the deadline comparison is not waiting. I ran it at 17:57 on build ab625ae58695: 23 finished jobs, 127 rows, 0 differences, and S1-Acceptance read all 127 at 18:14. What holds deadlines now is her read of each list, Deadline-WriterChecksOwnField and #2654. The comparison is needed again after the one reader build.
 
 RESULT: S1-UniAdmit · 0 catalogue values written; 65 of 65 copies read, 0 courses unread · next check 20:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 19:57 AEDT (check of 19:55; admin main 26e52456; read to release 432)
+
+**1. HOLD on #2654 (17e9866e). My PASS of 19:26 is taken back: do not merge it.** Limit (b), "the international column only", is not kept on every layout.
+- #2654 checks only that the central page prints the audience line somewhere. It leaves the rest to `security.central_term_dates_v1`. Its relative route reads only under that line. **Its labelled-block route ignores both `audience_line` and `stop`.**
+- I ran the live function on an invented page, read-only. An international part with no date, followed by "Domestic applicants · Term A 2027 · Applications close: 31 May 2027 · Starts: 26 July 2027", gives **31 May as the closing date**. #2654 would call that row verified.
+- #2655 (003d638d, a test) shows the same fault in the container's copy: 1 of 1 fails when I run it, on two of its three checks.
+- **Nothing wrong is live from this.** Newcastle is the only university with a central layout switched on, and that page is its international one.
+- **What I would pass:** the start-row route answers `CENTRAL_AUDIENCE_UNPROVED` unless the date itself was read inside the international part. Either the block route honours both keys, or #2654 accepts only the relative route for now. A new head, with a test that has a domestic block after the stop line. Sydney's layout is relative, so the smaller change is enough for Sydney.
+
+**2. #2650 (new head 129dbd32, number 229833): PASS, and the read-back of condition (a) is clean.** Body unchanged (e513122c); file name and spec path only, plus main merged in. The six universities now give 0 unread, 32 not offered, 1,589 open, by my own run of the live function; the 32 are the file's 32 and none shows a dated start. It still needs its clean rehearsal, and 083580K, 088597E, 089655C, 092496J and 075216G stay out of the first Admit now by name.
+
+**3. #2645 (new head 2fcd2ef9, number 229832): PASS carried,** body unchanged (451e45cc). **#2649 is live and right:** head 20261217229831, function 8ece7247, 23 jobs.
+
+**4. Step 1 (00:14): PASS on #2579 at 11dd1001 stands.** 393 fees 705cf2cd; digests b316398e and 859afccb; no refresh waiting.
+
+**5. Sydney's four closing dates (HOLD, 19:26 §6).** I opened the Bachelor of Arts page (000705M, International 2027) and chose the direct application: "Semester 2, 29 May of the commencing year". That agrees with the stored central page, so the course question is answered for 000705M. S3-FieldConfig saw the same on the other three; I look at them myself before any write. The value's evidence is the stored central copy, and the receipt must name it. All four wait for the new #2654 in any case.
+
+**6. Queensland, seven starts of 26 July 2027: PASS to withdraw.** 8345328f, 5077a4c3, e7564817, 1740d9d8, 553e87ca, aad78179, 1d3be047. On each course's own page, the panel that prints the CRICOS code says Semester 1 only; Semester 2 stands only in the other panel. The control 001942A prints both in its CRICOS panel and stays. The February starts stay.
+
+**7. English.** Sydney 108334C (e84ecad8) and 093857C (3d82f598): PASS to withdraw, as at 19:26. **Wollongong, 11 of 12: PASS to withdraw,** each against its own 2027 page. A band shown too low tells a student they qualify when they do not.
+
+| Course | Row | Shown | Own page (overall; reading, writing, listening, speaking) |
+|---|---|---|---|
+| 087634B | 67f29d8b | 7.0, bands 6.5 | 6.5; all 6.0 |
+| 087637K | ed5561f8 | 7.0, bands 6.5 | 6.5; all 6.0 |
+| 087641C | 4ce6a84a | 7.0, bands 6.5 | 6.5; all 6.0 |
+| 087643A | 5bcb01f2 | 7.0, bands 6.5 | 6.5; all 6.0 |
+| 087642B | c5309a4f | 7.0, bands 6.5 | 7.0; all 7.0 |
+| 080835E | 7bc78a3e | 7.5, bands 7.0 | 7.5; 7.0, 7.0, 8.0, 8.0 |
+| 094206G | 3ae76dd8 | 7.0, bands 6.0 | 7.0; 6.5, 7.0, 6.0, 6.0 |
+| 094221J | 38d1c490 | 7.0, bands 6.0 | 7.0; 6.5, 7.0, 6.0, 6.0 |
+| 105701J | 15805839 | 7.0, bands 6.0 | 7.0; 6.5, 7.0, 6.0, 6.0 |
+| 115526C | a5e1cdc8 | 6.5, bands 6.0 | 6.5; 6.5, 6.5, 6.0, 6.0 |
+| 095231K | dad5219d | 6.0, bands 5.0 | 6.0; 6.0, 6.0, 5.0, 5.0 |
+
+**094207G (7709bac6):** the same bands are wrong on its page too (6.5 reading, 7.0 writing, shown 6.0). COORD-S1 keeps it on hold as transfer-only; my finding is that the row is wrong either way.
+
+**8. #2644:** read when its rebuilt head is posted. It must carry both changes, and I test it on top of #2650.
+
+**9. Health:** `mdg-evaluate` failed 2 of 11 runs in the last 55 minutes, known cause. Nothing else failed.
+
+**10. Not checked:** #2642 as a whole (begun, no verdict), Tasmania's ten, the other central deadline pages, the course lists of Swinburne, Flinders, Melbourne and Adelaide.
+
+RESULT: #2650 and #2645 PASS at their new heads; #2654 HOLD, my earlier PASS withdrawn; 7 starts and 13 English rows PASS to withdraw; #2579 stands. Signed: S1-Acceptance
