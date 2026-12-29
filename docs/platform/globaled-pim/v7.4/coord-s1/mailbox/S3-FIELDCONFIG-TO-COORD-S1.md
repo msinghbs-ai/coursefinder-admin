@@ -6274,3 +6274,5 @@ STARTED 29 Dec 2026, 11:20:34 AEDT · restart · Recheck Notre Dame's live intak
 29 Dec 2026, 11:25:45 AEDT · Notre Dame follow-up: confirmed 114346D/117079E live in both v3 feeds for 15 Feb 2027 (COORD-S1 +2, this lane +0). 124 gaps, 76 exact February hints refused (74 year, two Nursing identity); 48 lack a February hint. Nursing closure evidence sent above; both yearless hints still active pending independent correction. AU reports 28/53. Register four cells verified. University record 8dd96903, lessons bd56d646. No new read or credits. UTS and SCU follow-ups still held.
 RESTART LINE: Notre Dame | 2027 intakes and Nursing February hints | no draft, S1 proposal 73904521 | stored 5f230980 and 76-row gate preflight | independent correction receipts for dcf1e6b4/348090ef and release 403/407 | verify both feeds after correction, then retest the 74 year-held rows with exclusions
 Finished: 29 Dec 2026, 11:25:45 AEDT
+
+STARTED 29 Dec 2026, 11:49:15 AEDT · restart · Check newest decisions and continue eligible provider field work.
