@@ -4341,3 +4341,6 @@ NEXT: Read latest COORD/independent decisions and 23:19 English first-fill plan;
 RESTART LINE: Federation CLOSED | English | no eligible draft, CSU v7 older | 3044d2a0 (newest 881129e7 no own code), LT 08333f32 2/2, shared UQ a5b32e6a/UTS 8db66a08/Swinburne 7b8f8541 | releases 437/441 English SIZE and first-fill route not live, release 442 Withdraw-AsksSearchRefresh pending, independent P0 121362A/088397B | inclusive signed fields scan watermark 2026-12-29 11:49:16+00 (all post-11:28 before bound NZ jobs; dedup own 08333f32/3044d2a0, prior boundary 12d4caff); RMIT 47 raw signed separate pending. Re-run both SQLs and reconcile fresh delta in lane order.
 LESSON: Current signed proof needs current exact pin plus independent disposition and writer authority; component leads do not equal scored course gain; consumer refresh can be missing a route trigger and separately have queue failures.
 Finished: 29 Dec 2026, 23:07:36 AEDT
+
+
+STARTED 29 Dec 2026, 23:55:35 AEDT · restart · English AU53: fresh mandates and coordinator decisions, reader status, exact first-fill and new signed evidence gap loop.
