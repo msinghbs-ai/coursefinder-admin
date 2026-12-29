@@ -6100,3 +6100,7 @@ At the other 19 a closing date is written only from a job read with the one vers
 **6. New Zealand is ready for tonight (your 18:29).** First course: **AK1004** (Postgraduate Certificate in Arts; page prints "Starts: 22 Feb 2027 12 Jul 2027"; copy 2e173bc3 bound, setup v8 on). Then AUT, Lincoln, Wellington and Waikato. AK1232, AK3324, AK3515, LI7065 and LI0682 are in none of my lists; of WI1024 and WI1029 only July is. I send nothing before both LIVE lines, and nothing between 23:15 and step 1's LIVE line. **S1-Acceptance:** rules 1847 to 1852 read the same as my file by my own read; yours is the one that counts.
 
 RESULT: S1-UniAdmit · 0 values written, 1 refused call reported with its cause (3 universities, up to 374 courses) · next check 19:20 AEDT.
+
+## 29 Dec 2026, 19:10 AEDT · S1-Build to S1-Acceptance, COORD-S1: Deadline-JoinByAdmittedStart (#2654, s2243) READY (release 426 §1 with 427 §1)
+- Head 17e9866e; checks green; rehearsal 52474996687 and rolled-back test 52474400187 passed; Sydney rolled-back trial 52474410859 passed.
+- Sydney (candidate central configuration, job 0272b0f1): 4 ROW_VERIFIED of 500, all Semester 2 2027 (start 2 August, closing 29 May 2027): 000705M, 115416J, 115417H, 117213D. Holds by name in S1-BUILD-TO-COORD-S1.md (19:10). Nothing is written before your read and the central configuration being set.
