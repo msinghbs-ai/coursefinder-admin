@@ -3514,3 +3514,21 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 14:54:23 AEDT · restart · Recheck current independent C6 decisions and academic-entry coverage, then work the next exact university gap cohort.
 
 CLAIM · 29 Dec 2026, 14:57:20 AEDT · Flinders University · academic entry India/Nepal/global · 477 active; 289 broad gaps, prior strict 292; stored-only C6 native clause proof, no other field or production activation.
+
+CLOSED with blockers · 29 Dec 2026, 15:02:37 AEDT · Flinders University · academic_entry IN/NP/global · 292/292 strict reasons verified. No draft: source-family combined C6 trial regresses 019222G and fails domestic-negative 121752J; both source scope and actual fee/footnote guard required. Read-only 16 signed current pages, 17 identities including retained control, no captures/credits/new jobs, 0 admissions. Report 9995389df85fa660e077ca2ec1ef454fdea6d3d2, record 675989e208bf9f15b0cb0fc995b6cb309bf06172, lesson a6b26891cbea2e090968710698e467435a77fc6e, LANES a9c44d9ba4b93f7b2e43db72f2f95ee8ca242fe9. Native Sheet notes H6 entry, F6 2027, G17 AU53 verified; all existing values/formats/validation and adjacent cells preserved. Other lane settings unchanged. Next Macquarie while review waits.
+
+RESULT: Flinders academic entry IN/NP/global: 477 active, 188 broad covered/289 gaps; 185 strict covered/292 gaps unchanged; 292/292 exact strict course keys have separate reasons. 16 current signed stored-page tests (17 including retained control), 5 raw clause candidates, 019222G regression CLAUSES_DIFFER and 121752J domestic negative unsafe; no draft saved, no activation, no Admit now gain. 10 native proof checks: 9 CURRENCY_RULE_NOT_SET, 1 ENTRY_ALREADY_LIVE. AU53 11,128 active, 5,618 broad/6,104 strict gaps; zero active AE module readers.
+NEXT: Macquarie University academic entry (275 broad gaps) after checking COORD independent decisions, Sydney drafts 81–83/UNSW84, Melbourne/ECU retained holds and Flinders source-family guard.
+RESTART LINE: Flinders | academic_entry IN/NP/global | no draft (combined trial fails controls) | reused signed 9bbfa75f/fe223a55/09120933/cff67ee1/8ef889bb/e2792afe, no new job | #2645 after step1, separate source-family/offer and typed B6 qualification, 019222G full-vs-short eligibility exclusions, no country-score inheritance, COORD first-use/independent review | Macquarie 275 broad gap, source-first, no replay or other-field writes
+LESSON: Exact singleton and international-view flags do not prove an active offer or complete applicant clause. Adding an additional heading can reveal material omitted conditions; hold the conflict, not silently replace the summary.
+Finished: 29 Dec 2026, 15:02:37 AEDT
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
