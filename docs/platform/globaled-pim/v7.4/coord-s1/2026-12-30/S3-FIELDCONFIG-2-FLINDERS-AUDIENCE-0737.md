@@ -34,3 +34,23 @@ Compared the current E16-refused, active undated rows with signed text on the ex
 | 111239J (July, March) | `543eae23-1a2c-4e8d-b7a8-5261bf383230` | `07bfd78f9373138f7454fc58a650cb028b815a56d4195df1af01bd78240fb865` | `deac298b-4f25-4877-a885-b1e981aefe34` |
 
 After #2690 LIVE, revalidate current row and evidence identity and submit only those remaining exact copies that still lack a sufficiently current signed audience read. Use the release’s tested values for provider drafts only, including `intakes.year_context_words` (`\\mstart dates?\\M`) as directed. The card’s CRICOS line is scoped identity. A distinct signed international-view result is required. The Rule B nearest-start listing goes exclusively through s1550 qualification. The 47 rows are a preflight ceiling before those gates. Keep March-only cases, the old Health Administration suite and differently dated awards scoped to their actual source.
+
+## 30 Dec 2026, 08:37 AEDT · Own 2027 offer proof and current-copy check
+
+COORD-S1 08:35 directs the existing bound-copy path first after #2690 goes live, then S1-Acceptance checks each exact year before S1-UniAdmit submits the approved names. S1-Build-3's test found 36 candidates on 18 courses using the then-bound copies. The 21 older exact intake copies above remain the fallback evidence roster. All 21 still have an open, hash-matched, fenced, non-truncated stored text result. Eighteen mention 2027 only through the site navigation's International Course Guide; three do not mention it. None of those 21 proves a 2027 offering on its own. All 24 current bound courses in this roster already have signed `international_view=true` on the current reader, on their bound bytes. The signed audience verdict does not substitute for own-award 2027 offering proof.
+
+The following seven existing signed, hash-matched, non-truncated 2027 handbook texts print their own CRICOS and identify onshore international students. Five show an active offer. These are year companions for the award-card month checks, with qualification and S1-Acceptance review still required.
+
+| CRICOS | Own 2027 handbook evidence | Signed text job | Own offer status |
+|---|---|---|---|
+| 080523K | `54cc2c4c-7a29-4d84-84c5-2534880bafcc` | `c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b` | Active |
+| 080524J | `34d764cd-6c25-4cf8-95dc-301ba97d53c1` | `c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b` | Active |
+| 082818A | `596126c5-f57e-4c16-84f8-21616ff70f2a` | `ddab18a6-f5d3-4672-aa84-06a448aea505` | Teach out from 2026 |
+| 085900E | `e42279f9-11df-44ef-a45e-80bb52b27470` | `c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b` | Active |
+| 105501F | `bc71135a-f273-430f-b16a-c1fea033ee0c` | `f9ea282b-324a-4f1a-b2d2-3310d70e9001` | Paused in 2027 |
+| 109405G | `18ad2f54-e0c7-43ad-bd1d-2209842fad57` | `c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b` | Active |
+| 109406F | `72173d5b-f98f-41f0-83c9-0ec0856e7342` | `c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b` | Active |
+
+082818A and 105501F are excluded from any start proposal. Both catalogue registrations are still active and open to international students, with no active 2027 intake row. Keep the handbook contradictions for S1-Acceptance and the governed outcome process. Four bound course cards use an explicit own international 2027 annual fee on 047376B, 079419J, 099208K and 109403J. 111238K's card uses annual indicative fees; these fee-year labels do not stand in for offering proof. Generic enquiry years and the general announcement about Flinders Online do not qualify.
+
+#2690 has S1-Acceptance's 08:20 PASS on code and still awaits the LIVE readback. No draft, qualification, reader or writer was called. After LIVE, start with the already signed current bounds, send the per-course offering proof to S1-Acceptance and submit fields reads only for exact copies still required. Rule B scope comes through s1550.
