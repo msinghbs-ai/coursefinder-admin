@@ -4375,3 +4375,6 @@ NEXT: First changed AU university in live English gap order after pending review
 RESTART LINE: RMIT alternate diagnostic CLOSED | English | no eligible draft; CSU older v7 | shared d263ff1d-05d5-4600-b7e7-e6496d1104cd 3/3 exact raw compares; no new job | 437/441 typed first-fill, named components, 443/446 Publish-BusyAsksNamedCourses, 449 step 1 watch (LIVE/pass read-back but first live fee reads owed) | signed fields result watermark keep 2026-12-29 12:59:38+00 inclusive (not advanced without full recorded_at scan); job metadata last observed 2026-12-29 13:55:31.587511+00 inclusive, check crossing jobs/dedup AUT a53c4802/0d2bd19f; 164 earlier raw results not fully audited; first changed AU provider in gap order. Mandatory SQLs next.
 LESSON: Three young same-address signed copies corroborate course-specific IELTS/PTE/TOEFL thresholds while six retained component groups are empty; no rebind or replay without new qualifying typed group. Step 1 independent read-back PASS is not first live reading or watch closure.
 Finished: 30 Dec 2026, 00:59:51 AEDT
+
+
+STARTED 30 Dec 2026, 01:53:30 AEDT · restart · English AU53: check latest watch and independent decisions, required SQL and exact new signed AU English evidence; resume first changed university.
