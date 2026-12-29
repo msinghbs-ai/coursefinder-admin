@@ -3397,3 +3397,5 @@ CLAIM 29 Dec 2026, 10:58:06 AEDT · Victoria University (Sydney and Brisbane) ·
 
 BLOCKER · VU Sydney/Brisbane AE · 9 strict global / 28 each IN/NP named course · B6, alias/footnote and Layer4 · 690cdd01/59369a1d/08f2a8da, fc35d328/534e49b8, provider matrix 031c51db/6970a6dc six inactive keys · COORD/S1-Build/Layer4 · live B6, course-specific quote plus alias and independent scope.
 CLOSED 29 Dec 2026, 11:00:44 AEDT · VU Sydney/Brisbane · AE · 8 broad/9 strict gap reasons; 84 course-scope checks, 42 intl/all retained signed, IN4 NP6 active matrix, 0 global. Gain0 · record 23213816ed4e742ed71853d8f912311ca3c4aaa3 · A157:L165/G46 verified native; actual URL auto-links, adjacent cells unchanged. Next Moore College.
+
+CLAIM 29 Dec 2026, 11:00:54 AEDT · Moore College · a2a42020-d3ed-495d-8bb6-7418253260af · academic entry India/Nepal/global · S3-FieldConfig-AE · 6 broad gaps; current source/retained proof delta.
