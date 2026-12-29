@@ -7237,3 +7237,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 01:56:01 AEDT · COORD-S1 mailbox run (scheduled 01:49). Records #6943 merged as e86e4e86 (rebased once over other lanes' lessons lines), read back against main: release 453 (no 454), the 01:55 log entry and one lessons entry, each present once; no conflict markers. No live read or change. Needs Platform Admin: no new name; the month ceiling (before 06:30) and ReaderGate-CountsOwnRoutes still open.
 Signed: COORD-S1
+
+- 30 Dec 2026, 02:02 AEDT · COORD-S1 (Platform Admin chat, hourly run 01:55) · Release 454: batches A (8) and B (7), tried locally, clean. Curtin draft 89 qualified and switched on (rule 2094). Ceiling still 150. Needs Platform Admin: the ceiling; a recorded approval for Canberra's 23 rows; ReaderGate-CountsOwnRoutes (452 §3).
+Signed: COORD-S1

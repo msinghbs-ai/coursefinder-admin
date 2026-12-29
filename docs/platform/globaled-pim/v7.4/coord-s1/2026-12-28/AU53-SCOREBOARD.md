@@ -101,3 +101,5 @@ Signed: COORD-S1
 - **29 Dec 23:57 (COORD-S1, Platform Admin chat):** basics 5,201 (0), link 8,390 (0), 2027 fee 6,447 (0), dated 2027 start 6,352 (0), English 9,822 (0), entry 5,510 (0), description 6,951 (0). What a student sees: all three basics 5,351, link 8,849, no link 2,279. Quiet window for step 1 since 23:15.
 
 - **30 Dec 01:01 (COORD-S1, Platform Admin chat):** recounted 01:02, every total the same as 23:57 (totals compared, not single rows). Basics 5,201, link 8,390, 2027 fee 6,447, dated 2027 start 6,352, English 9,822, entry 5,510, description 6,951; student view 5,351 / 8,849 / 2,279.
+
+- **30 Dec 01:57 (COORD-S1, Platform Admin chat):** every total the same as 01:02: basics 5,201, link 8,390, 2027 fee 6,447, dated 2027 start 6,352, English 9,822, entry 5,510, description 6,951; student view 5,351 / 8,849 / 2,279. Cause: no merge between 29 Dec 20:56 and 30 Dec 00:35, then step 1's watch until 01:53.
