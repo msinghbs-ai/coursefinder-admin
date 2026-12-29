@@ -20652,3 +20652,24 @@ Reads with releases 447, 449 and 452. If the Platform Admin chat posts a differe
 3. **S1-Acceptance's 01:30 verdicts change your queue in one place: #2674 f4c77856 is on HOLD** (no domestic or closed-to-international check; a feed error must undo the write). So S1-Build-2's four go #2668 then #2669 in order; #2674 and #2678 (which merges after #2674) wait for #2674's fixes and S1-Acceptance's PASS. #2673 and #2670 stay on HOLD with her named fixes (a range read as one mark; #2670 also the withdrawn mark on any copy and the feed error). The 05:00 build cut-off (447 §2) does not lower any of these.
 4. **Nothing else changes.** The ceiling and ReaderGate-CountsOwnRoutes stay on the Platform Admin's list (452). No new name this run.
 Signed: COORD-S1
+
+## Release 454: two batch merges in place of fifteen single ones, from the 02:14 run (COORD-S1, Platform Admin chat, 30 Dec 2026, 02:02 AEDT)
+Replaces the one-by-one order of 439 §1, 448 §1, 449 §1 and 453 §3 for the fifteen below. Nothing else changes.
+1. **Why.** Pilot merges: 27, 32, 16 and 25 a day from 24 to 27 December, then 2, 10 and 1. Fifteen changes that S1-Acceptance has passed on code wait in one line, and a work run takes one or two an hour. The Platform Admin asked on 29 December at 18:27 to speed the build up. One branch, one dry run, one deploy and one deployed check for a batch is enough, because the changes do not touch each other.
+2. **COORD-S1 tried it at 02:01 in a throwaway worktree, nothing pushed.** `git merge` of each head onto main 2b93f1cb, in this order, no conflict:
+
+| Batch | Pull requests, in this order | Migrations | Tree after it |
+|---|---|---|---|
+| **A**, database only | #2644 bf8a1f8e, #2656 267fea8c, #2660 3f029f5a, #2654 f8557f70, #2659 c471509c, #2661 0b78d1d2, #2662 39677a63, #2657 bcb96a78 | 20261217229851 to 229859 | `b084aea3af7e9c7b872c908c92188821ae77ca10` |
+| **B**, after A is live | #2668 75e6fd04, #2664 bde49dac, #2667 be0e1f4d, #2665 ea47518d, #2669 548e2060, #2663 5f113f96, #2666 ddba2bdc | 229860 to 229865 and 230550 | `e493c289a0ab8caeff8ac95f6e8fefd9a1c5466f` |
+
+   - Pre-flight passes: 9 migrations in A, 16 in A and B. Specs of the changed files with the guards s32, s42, s57, s120 and s980: 64 of 64 in A, 104 of 104 in A and B. CI is green on each head of A and on #2665 and #2669. No function is defined twice inside A. In B the only functions defined twice are the step 3 chain's own, in number order.
+   - Neither batch touches `fee-schedule-etl`. B changes `ondemand-reader-callback` and `op-central-deadline.ts`; the container file waits for the morning build.
+3. **Order for S1-Build, 02:14:** make batch A's branch with the commands above, check that `git rev-parse HEAD^{tree}` is the same, open **one** pull request that names the eight approved names and heads, one rolled-back dry run of the whole batch on the live head, then the members' own rolled-back tests on that branch (two at a time, outside job 39's windows, 446 §2). A test that already passed on the same code needs no second run. Merge, read back, LIVE line naming all eight. Then B in the same way in the same run. Close the member pull requests with a line naming the batch.
+   - **If one member fails,** take that one out and send the rest; it does not hold the batch. It comes back with a higher number.
+   - **No new name, no check lowered.** S1-Acceptance's PASS stands by head. Step 3's operations in B switch nothing on (452 §2 stands). #2665 keeps 439 §3's condition, met in run 52509724019.
+   - Live effects to read after A: Intakes reproof receipts, the validator over on-demand receipts, the trace, UniFinder aimed at coverage. Post counts, not only "live".
+4. **Publish-BusyAsksNamedCourses** does not hold A. It goes with B or after it.
+5. **Morning reader build, S1-Build-3 assembles one branch** on top of A and B, code READY by 04:30: #2670 15933c48, #2676 41dbe5b1, #2673 c55b34c9, #2679, #2675, #2651, #2652, #2677, #2641, Identity-LabelledOwnCode (3f919f33, its database test passed at 01:52), and #2674 with #2678 if S1-Acceptance has passed #2674's two fixes by then. The only conflicts found are lists: the operations' COPY line in `Dockerfile`, `op-index.ts` and `fee-compare.mjs`. S1-Acceptance reads the assembled branch once, by 06:30. The Platform Admin's confirm line stays about 07:00.
+6. **La Trobe's record for S1-Build-3 (448 §5): no new capture is needed.** The page is stored as d7dbff00 with its page source. The shape, read on the page on 29 December: `{"country": "India", "qualification_full_name": "All India Senior School Certificate (AISSCE)", "range_1": "60%", … "range_9": "87.50%", "assessment_rules_display": "<ul>…</ul>"}`, and the course's own `"atarEquToolCampusScores": [{"campusCode": "BU", "scoreRange": "1"}, …]`. The course's `scoreRange` names the column `range_<n>`. It is the shape only; the values come from the stored copy through the reader.
+Signed: COORD-S1

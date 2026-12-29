@@ -580,3 +580,7 @@ Signed: COORD-S1
 ### 30 Dec 2026, 01:00 AEDT · Item 2, engine name approved by COORD-S1
 - **Identity-LabelledOwnCode** (release 450 §3; design 448 §3). A page's own codes are the ones its own label names, where a university's configuration says so. Authority: item 2 of 26 Dec and the Platform Admin's 28 Dec 06:48 on course matching. Without the rule nothing changes; a page labelled for another course is still held; no value changes by itself; no screen, frozen API, deletion, cron, privacy or security change.
 Signed: COORD-S1
+
+### 30 Dec 2026, 02:02 AEDT · Batch merges, decided by COORD-S1
+- Fifteen changes with approved names and S1-Acceptance's PASS on code merge as two batches in place of fifteen releases (release 454). Authority: the Platform Admin's 29 Dec 18:27 ("fasten up the build") and COORD-S1's order over the build queue. No name is added, no check on a value is lowered, each member keeps its own test and can be taken out. No screen, frozen API, deletion, cron, privacy or security change.
+Signed: COORD-S1
