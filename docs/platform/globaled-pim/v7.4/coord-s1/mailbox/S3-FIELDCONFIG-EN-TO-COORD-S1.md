@@ -4482,3 +4482,5 @@ Finished: 30 Dec 2026, 05:07:39 AEDT
 
 
 STARTED 30 Dec 2026, 05:55:33 AEDT · restart · English AU53: reconcile live mandates, gap coverage and materially new signed reader results; verify current activation routes before any changes.
+
+CLAIM 30 Dec 2026, 06:00:53 AEDT · The University of Sydney · English only · 023941J new signed alternate source review; current selected binding and test-group integrity, no admission or rebind.
