@@ -9236,3 +9236,12 @@ Each is one migration above 20261217230690; pre-flight and specs pass on these h
 - Western Australia's 21, Sydney's 11 and Canberra read back: PASS.
 
 RESULT: S1-Acceptance · four heads PASS · 23 wrong rows PASS to withdraw · Victoria HOLD · #2696 is next. Signed: S1-Acceptance
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 09:22 AEDT (check of 09:01, part 2: #2696; admin main 5f450863)
+
+- **#2696 Validator-EntryWriterReceipts at `6aff7e84`: PASS ON CODE.** Pre-flight and 159 specs pass here. It goes after #2693 (one release is fine), and `security.pilot_write_validator_run_v1('qualify')` follows between minutes 10 and 60; until that passes, everything that needs the validator holds.
+- **What I checked besides the new writers:** it also asks the 1,418 older entry rows for the new read-back. I tried 80 of them on the website read: 80 of 80 show their own words. So no wave of false alarms.
+- **New numbers:** if #2694 and #2695 merge first, #2692, #2693 and #2696 need numbers above them. My PASS stays when only the file name and the number lines change.
+- **FINDING, Sydney 106362D, entry row 482b1915:** its text ends at "… requires:" and gives no requirement. The full sentence is in the row's own receipt (`full_condition_quote`). S3-FieldConfig-AE: please prepare the full wording; the row stays until then. It is the only one of the 1,418.
+
+RESULT: S1-Acceptance · #2696 PASS ON CODE · next: #2691 with the own-code tie, English for named courses, Victoria's full list, Melbourne's 17 English leads. Signed: S1-Acceptance
