@@ -7076,3 +7076,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** nothing new. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 21:26:59 AEDT · COORD-S1 hourly run (scheduled 21:19). Records #6847 (STARTED, merged a8d51189) and #6850 merged as 8e3257fd, read back against main: release 437 (no 438), the 21:30 lane line, the 21:30 log entry, one lessons entry and the Curtin record, each present once; no conflict markers. Live: 23 English rows withdrawn (476461 to 476493), read back 23 of 23. No value written, capture, window, rule or Layer 4 decision. Needs Platform Admin: nothing new; (147) blind-test sign-in still open.
+Signed: COORD-S1
