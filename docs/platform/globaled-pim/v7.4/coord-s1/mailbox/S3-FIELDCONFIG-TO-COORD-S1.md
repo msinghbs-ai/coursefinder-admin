@@ -6405,3 +6405,5 @@ RESTART LINE: Curtin University | application deadlines | none | 17:02 COORD-S1 
 - [11 first-party application deadline sources and exact 2027 scope limits](../2026-12-29/INTERNATIONAL-APPLICATION-DEADLINE-SOURCES.md). Sydney and Melbourne live and stored source wording checked. Verified pool counts are not approval or eligibility. Next Sydney relative starts and named exceptions. No admission or gain. Release 422 §4 comparison remains with the authorised lanes.
 
 RESTART LINE: The University of Sydney | application deadlines | none | a7cbfec6 / c1dac009 and current 11-university source list | Curtin two-column close unsupported; release 422 deadline writer comparison remains held | draft and test Sydney relative international dates against exact semester starts and named exclusions
+
+STARTED 29 Dec 2026, 17:28:35 AEDT · restart · Resume the recorded university and verify COORD-S1's latest direction, the register and live reader status.
