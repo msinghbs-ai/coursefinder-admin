@@ -410,3 +410,32 @@ Both AU reports ran (28 reader exceptions, 53 coverage rows). Deakin unchanged i
 | 006261G | fd7e1396-34ea-49e4-9a6a-8666183edd91 | e71bf84257a0a5c67ac144a988fca4ad930f7497e480e61f8e3b4dc747e8c1a9 | selected | 0cd9a1a9-7d1d-468a-91f1-2333ea3d37e6 | 6.50 | {"reading":6,"writing":6,"speaking":6,"listening":6} | bd407092-bb91-4411-af5d-39ef9170345e |
 
 Native L12/H26 readback [{"title":"Deakin 2027","value":true,"neighbours_and_metadata":true,"len":7970},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":7256}]. §4 holds unchanged, no new pipeline pages, capture/credits/gain. Do not re-run shared jobs or change v23 intake draft. No independent consumer or visual retest.
+
+### 29 Dec 2026, 13:27:44 AEDT · S3-FieldConfig · 53 dated-intake gaps checked
+
+Deakin 183/236 with dated 2027 starts, 53 gaps reviewed. Twenty have exact signed rolling-entry wording. Nine have dated output without own CRICOS; re-find preview 0/9 proved. Remaining 24 are source, binding or identity holds. v22 remains active and v23 awaits independent review. No draft change, reader replay, capture, AI, switch or admission. AU reports 28 reader exceptions, 53 provider rows.
+
+| Live diagnostic | Count | Exact registrations |
+| --- | ---: | --- |
+| Signed own-course rolling commencement; no fixed date in saved proof | 20 | 006239F, 006244J, 006254G, 006256E, 006262G, 016704C, 016873G, 018829G, 018830C, 018831B, 018832A, 026364B, 061693E, 067835C, 070237K, 070375M, 072273A, 075373F, 075374E, 075456C |
+| Selected fields read another registration | 4 | 006249D, 006253G, 006265D, 083595C |
+| Dated reader output with no eligible own-course proof | 9 | 0101803, 079996J, 079997G, 079999F, 085722G, 088436M, 095002A, 102280E, 102878H |
+| Registration unproved in selected fields read | 7 | 016887B, 031768F, 079998G, 083594D, 083990C, 102807A, 109271E |
+| Binding mismatch | 12 | 027129E, 051673C, 079320J, 083596B, 083981D, 088432D, 092876G, 102377G, 102378F, 103877A, 113509J, 114005C |
+| No signed same-hash fields result | 1 | 075361K |
+
+All nine stored date results below are held for identity. Same-hash read, selected evidence and latest public international view checked where available; a blank printed code is not proof of closure. Read-only `course_page_refind_v1` returned `no_proven_page` on all nine. Checked up to 12 open course/address copies and the declared international suffix; no stored same-hash fields result printed the requested code in the bounded sample.
+
+| CRICOS | Selected evidence / fields job | Stored starts | Current international view |
+| --- | --- | ---: | --- |
+| 0101803 | `ea3359f2-6467-4050-9faf-df8a65f07c4c` / `d06f7031-f66a-4d9c-b582-6329314a599e` | 3 | Prints 079321G |
+| 079996J | `8964e826-6238-4cd3-ae0d-da4cc02f49ea` / `4b01bb71-1a9a-4b48-9641-358ff1474cb6` | 2 | Prints 113508K |
+| 079997G | `8fdcf917-5886-4ad6-a471-5656794b4b91` / `d06f7031-f66a-4d9c-b582-6329314a599e` | 2 | Suffix URL inaccessible in public check; no stored suffix copy |
+| 079999F | `1fa2e1be-0be6-400c-a2f4-f3f088f5925e` / `d06f7031-f66a-4d9c-b582-6329314a599e` | 2 | Prints 113508K |
+| 085722G | `c02ab812-272d-45cb-b215-c3e30b496fa6` / `d06f7031-f66a-4d9c-b582-6329314a599e` | 2 | Own code unproved on observed international copy |
+| 088436M | `a995b1e1-3c77-45dd-9743-8d41152fb104` / `d06f7031-f66a-4d9c-b582-6329314a599e` | 1 | Prints 118363D |
+| 095002A | `c959222b-c240-4765-8be1-e19aeaee649d` / `0b73a21b-e849-4bc5-b793-5de2e4facc02` | 2 | Suffix URL inaccessible in public check; no stored suffix copy |
+| 102280E | `3b6edaf5-c0f4-43f1-9ddc-9bdef98c0608` / `d06f7031-f66a-4d9c-b582-6329314a599e` | 1 | Prints 015207F |
+| 102878H | `a7e3ef89-a781-4858-a3c2-ab85db9f49d9` / `d06f7031-f66a-4d9c-b582-6329314a599e` | 2 | Own code unproved on observed international copy |
+
+Next independent action: obtain exact registration and campus offering evidence for the unresolved records; keep the 20 explicitly rolling records distinct. 079996J and 102280E own-current URLs show 113508K and 015207F respectively; do not borrow the dates. No closure claim or course lifecycle change. Register note J13, AU53 I26, and nine exact course notes.
