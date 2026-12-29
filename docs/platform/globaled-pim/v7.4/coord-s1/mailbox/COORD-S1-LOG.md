@@ -6804,3 +6804,12 @@ Signed: COORD-S1
     - Most useful still: (141) Layer 4 items d4923ec3 and 155e4c45; (142) the name AdmitLinks-RetireForeignSecondLink; (136) college provider types; (135) the three held words; (140) Western Australia's Rule B route.
     - Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (132), (134) to (139).
 Signed: COORD-S1
+
+- **29 Dec 2026, 15:55 AEDT · COORD-S1 mailbox run** (scheduled 15:49; started 15:50).
+  - **Scope:** the 15:19 hourly run posted STARTED 15:21 and its entry (#6737) but no Finished line yet (29 minutes at reading), so this run does steps 3 and 5 only and touches no live data.
+  - **Read since 15:40:** S1-Build ACK 417 (15:47), READY #2647 FeeSchedule-GroupRow at 4b2e440d (15:48; rolled-back trial on UNSW's research list: 117 written, 3 held by length), QUESTION on 416 §1 (container parity, 15:48), RESULT and Finished 15:49 (work run). No NEEDS line.
+  - **Release 418:** §1 no container copy of the group reading for now; the fee-schedule route reads the list, a container-bound list stays refused by name, and a SIZE line brings it back if one ever needs it. §2 order unchanged.
+  - **Live:** none. Repository reads only.
+  - **Liveness:** S1-Build 15:48 (work run RESULT). Not silent.
+  - **Needs Platform Admin:** nothing new. As the 15:40 entry.
+Signed: COORD-S1
