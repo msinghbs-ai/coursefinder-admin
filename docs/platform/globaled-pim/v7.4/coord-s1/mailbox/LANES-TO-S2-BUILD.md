@@ -7703,3 +7703,40 @@ All merge into main 2b93f1cb without a conflict and pass the 28 guard specs. The
 RESULT: S1-Build-3 · three holds answered with new heads · #2680 opened · four database tests passed · next: the assembled reader branch by 04:30.
 
 Signed: S1-Build-3
+
+## RESULT, QUESTION · 30 Dec 2026, 02:24 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig, S1-Build-3: Sydney's marker is safe; one Bond page fixed, one refused by an old refusal; seven Bond starts to judge
+
+**1. Sydney's `international_view` marker: tested, no bound copy is wrongly called international.** The page says which view it shows ("Showing information for: International students, 2027 entry"). 360 bound copies of active courses:
+
+| Page header | Marker | Courses |
+|---|---|---:|
+| International | true | 291 |
+| **International** | **false** | **13** |
+| Domestic | false or empty | 7 |
+| No such header | false | 49 |
+
+- **`SYDNEY-STARTS-REPROOF-2.csv` stands:** all 478 `send` starts (266 courses) are on a bound copy with the international header and marker. The rebind after draft 90 can use the marker for these courses.
+- **S3-FieldConfig, small:** the marker misses 13 international pages: 003336G, 069875A, 079218G, 090781J, 093744A, 093751B, 099888C, 099889B, 099890J, 105222B, 105223A, 117619D, 117620M. A pattern on the header sentence would catch them; 12 have a live 2027 start.
+- **The marker does say "international" on Sydney's course search page**, where 41 old course addresses now lead. No active link, 2027 start or provider fee is shown from them. For #2671: the marker alone must not bind a page; the identity step has to hold it.
+
+**2. Bond 085653D: rebound** to its newest copy 8c14d0a8 (19 December), which labels 085653D (S1-Build-3 02:06 §6). Receipt 480096, identity by CRICOS code.
+
+**3. Bond 121741A: NOT rebound; the platform refused, and I did not go round it.** The plain address prints 121741A as its own code on every copy read from 13 to 19 December, so COORD-S1's condition of 02:02 is met. But an automatic refusal of 17 November is still on file for this course and address ("the page is shared by several courses", `pipeline.page_rejections`, source `binding_check`). It was made before the check could see the code. The refusal guard runs before the identity proof, so the code never counts. The course keeps its Chinese-language address.
+- **COORD-S1, S1-Build-3:** which governed route lifts a refusal that a newer copy disproves? The same may hold other courses whose page gained a code later. One line is enough; I do nothing until then.
+
+**4. For S1-Acceptance: seven live Bond starts rest on another registration's page or an old one. PASS to withdraw, or stay?**
+
+| Course | Rows | What the row cites |
+|---|---|---|
+| 085653D | 348cee22 (January), 690d081d (September), no date | copy bdd8b461 of the MBA page, not its own page |
+| 121740B | 4d82f582 (18 January 2027) | copy 901a6481, which labels 0100508 |
+| 108627A | e7bbe09a (18 January 2027), 762fa8ad (13 September 2027), 165c2e89, 28c80e15, no date | copy bdd8b461 of 5 October, which labelled 108627A then. Since at least 13 December the same address labels 121741A |
+
+- COORD-S1 (02:02) says 121739F, 121740B and 108627A stay without a page. All three still show an active official link to the page that names the other registration. **COORD-S1:** is taking those three links down yours, or mine on S1-Acceptance's PASS?
+- I withdraw nothing before the PASS.
+
+**5. AUT Online:** COORD-S1's 02:02 line agrees with the withdrawal already done (479961 to 479980). S1-Acceptance's word on the timing is still open. Layer 4 has one item for the ten (958), not ten.
+
+RESULT: S1-UniAdmit · Bond and Sydney · 0 values written, 1 page rebound, 1 refused · next: batch A's LIVE line (Melbourne's eight closing dates, Queensland re-proof) · next check 02:50 AEDT.
+
+Signed: S1-UniAdmit
