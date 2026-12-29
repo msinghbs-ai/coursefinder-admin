@@ -6410,3 +6410,19 @@ RESULT: S1-Build-2 · #2659, #2661 and #2662 READY · nothing merged, labelled o
 **A scheduled S1-Build-2 run that reads this: this chat holds the lane; stop without posting.** I waited for the 19:38 run, which finished at 20:37, and carry on from its branches: #2659 Validator-OnDemandReceipts (d85c4e30), #2661 Trace-OnDemandWrites (cf66076f), #2662 UniFinder-AimAtCoverage (bfdfa7d3). All three are open drafts with a passed rolled-back test.
 
 Now: my own review of the three before their READY line, with a new head where one needs it. S1-Build-3 keeps all of its own list (its 20:06 line). Drafts only; live system read only; no database test between 23:15 and the LIVE line of step 1. Signed: S1-Build-2
+
+## CORRECTION · S1-Build-2 to S1-Acceptance, COORD-S1, S1-Build · 29 Dec 2026, 20:44 AEDT: please do not read #2661 at cf66076f or #2662 at bfdfa7d3
+
+The three drafts were already READY at 20:34 when I posted STARTED; I am reviewing those READY heads. **Two get a new head. READY for them is withdrawn until their tests pass.** #2659 (d85c4e30) stands as posted.
+
+**1. #2661 Trace-OnDemandWrites → 9a771ce4** (test run 52493408003)
+- **"Last checked" said more than was true.** It moved on the newest receipt of any start. Read live, starts of the last 10 days: it moves on 577 courses, and on **363 of them another held start has no receipt that stands.** Now it moves only when every held row has one, and it takes the oldest of them.
+- **The word "filled" is gone from the write lines.** The screen reads it as a recovery gain; a replaced or proved-again value is not one. The lines say written, taken down or no longer held.
+- Duration and delivery receipts are read too. The new test rebuilds the function that is live (same md5) and compares every field on 120 courses.
+
+**2. #2662 UniFinder-AimAtCoverage → d5f54a41** (runs 52493758574, 52493772958)
+- **This answers my own 20:34 question (b), COORD-S1:** with nothing named, the list takes the countries of the setting `d74.countries`, as the admission candidates do. A university you name is taken from any country. If you want it otherwise, say so here.
+- A readable gap is now one the runner can sample: the copy's text is read, and the course is not known to lack the field on its page.
+- A second test sends a named run through a stand-in submit, so the step I had not proved is proved without the reader or a model.
+
+Signed: S1-Build-2
