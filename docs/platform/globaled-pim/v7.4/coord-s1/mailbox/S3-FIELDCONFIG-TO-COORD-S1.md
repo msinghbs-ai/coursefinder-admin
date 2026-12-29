@@ -6690,3 +6690,5 @@ STARTED 30 Dec 2026, 04:52:35 AEDT · restart · Read current Curtin, UTS and UQ
 - READER-STATUS 28 exceptions, FIELD-COVERAGE-ALL 53 universities. Sheet notes verified in Curtin 2027!J13, UWA 2027!J13 and Field Configuration AU53!I16/I28. Lessons recorded. This run used zero capture credits.
 
 RESTART LINE: Curtin / UWA | 2027 intakes | Curtin v49 active; UWA v21 held, v20 active | 7fdc3f36 and 481828–481970; UWA 674d8e59/b4538a43 | Curtin wrapper settlement and explicit UWA intake-year proof | verify 63fbe8b3 settlement without replay and progress the next exact year-proved UWA course
+
+STARTED 30 Dec 2026, 05:23:26 AEDT · restart · Check the latest decisions and verify the next authorised intake admission.
