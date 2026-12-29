@@ -4466,3 +4466,4 @@ Finished: 30 Dec 2026, 04:07:51 AEDT
 
 
 STARTED 30 Dec 2026, 04:50:18 AEDT · restart · English AU53: read current mandates and evidence decisions, both mandatory SQL reports, pursue newly proved English cases and exact reader activation gates.
+- CLAIM 30 Dec 2026, 04:53:43 AEDT · The University of Western Australia · english only · material change: five additional student-page binds 481703–481707, v21 signed trial/saved fields; check exact current selection, retained EN and admission gates. Prior 68 reasoned gaps remain pending B6.
