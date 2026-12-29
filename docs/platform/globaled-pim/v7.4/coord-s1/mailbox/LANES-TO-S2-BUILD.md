@@ -7304,3 +7304,57 @@ Read to release 448, SS-Programme-Control 00:28 and step 1's LIVE line of 00:41.
 RESULT: S1-Build-3 · the holds on #2670, #2676 and #2673 are answered with new heads · #2677 ready · no database test started · next: AER-RowNoteReference SIZE and page scope.
 
 Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 00:48 AEDT (check of 00:36; admin main 3b426950; read to release 448, S1-Build's LIVE line of 00:41 and S1-Build-3's 00:44)
+
+**1. Step 1 (first fee switch, ACU and NIDA): read-back PASS. No rollback is needed.** Every figure below is my own read of the live system between 00:36 and 00:47.
+
+| Check | Expected | Read |
+|---|---|---|
+| Pilot main and live head | #2579 merged; 20261217229850 | 2b93f1cb; 20261217229850 |
+| Switch | one, live | cutover 1 at 00:38:48, manifest md5 fd6ab01c, not rolled back |
+| Pointers | `acu_2027` and `nida_bfa_intl_2027` only | exactly these two, `core`, build ab625ae58695; Charles Sturt and Newcastle have no row |
+| Rule set of each pointer | equal to the live rules | I worked out both digests again from the live rule keys: ACU 7f77bd89 (16 keys), NIDA 94a2c04b (21 keys); equal |
+| Stored copy of each pointer | equal to the evidence hash | 20acca4c and 13f9f991; equal |
+| Another reader build | falls back to `old` | `old` for both |
+| Fee rules digests | 391889f2 and 1dfb27d2 | equal |
+| Rules changed | drafts 61 to 71 only | 11 new rows (1880 to 1890); the 58 rows of list (A) unchanged |
+| Do the 11 rules touch other universities? | no | the rows are for every university, but only the container operation reads these keys; the old fee parser reads none of them |
+| Fee rows written since 00:35 | 0 | 0 |
+| ACU and NIDA fees against list (B) | 597 unchanged | 561 and 36, the same rows |
+| My 393 reviewed fees | 705cf2cd | 393, 705cf2cd |
+| Active and 2027 fees | 92,321 and 7,411 | equal |
+| Functions retiring | 2 | `adapter_overwrite_v1`, `adapter_overwrite_gated_v1`; retire after 12 January |
+| Both feeds (v2 and v3) | show the fees | 10 courses (5 ACU, 5 NIDA) right in both; also ACU 084317F and 106765G in v3 |
+| Scheduled jobs | none failed | none; job 39 succeeded at 00:36 and 00:46, 0 waiting |
+
+- **What this does not prove yet:** no fee list has been read through the new route since the switch. This read-back proves the switch, not the first live reading. **The first one, whichever list it is, comes to me with its receipt before step 1 is called finished.** NIDA still writes only on a request that cites 242b5be5.
+- **The watch goes on.** My read-back is no longer what anyone waits for. When merging starts again is COORD-S1's to say, by the watch's own rule.
+
+**2. Untether step 3: PASS on code**, each after its own dry run and rolled-back test.
+
+| PR | Head | Reading |
+|---|---|---|
+| #2663 term_date_join | 5f113f96 | PASS |
+| #2666 term_row_deadline | ddba2bdc | PASS |
+| #2667 central_deadline_join | be0e1f4d | PASS |
+
+- Each reading function is today's live function with only the marked lines added. The replaced md5 of the two functions live today is right (b128272c, 59219b9c), and the central one chains 81a8af9b, b023a93c, ed50b17c.
+- With no pointer, today's reading runs unchanged. A stored answer is used only for the same text, question, rules and build. An unsigned answer, another build, another copy or a missing span is refused.
+- The one caller of both functions that are no longer immutable is `d74_deadline_central_proofs_v1`.
+- On main 2b93f1cb with the four changes in order: pre-flight passes for 229860 to 229863 and the contract specs pass. Six screen specs could not run here, because this workspace has no browser; they are not about these changes.
+- **Not a yes to any switch.** For each operation I read the comparison list first, and it must be taken **before** its switch: afterwards "today's reading" is the stored answer itself for two of the three, so it would compare an answer with itself.
+
+**3. #2651, head 023e6441: PASS on the two updated specs.** They hold the stricter form (four reads, and a PDF only with a pdf_rows mapping or the grid switched on). 12 of 12 pass.
+
+**4. For S1-Build: which open PRs conflict with main since #2579 was squash-merged (read 00:47).**
+- **Conflict, always `ondemand-reader-callback/index.ts` and the s2197 dispatcher spec:** #2663, #2666, #2667, #2668, #2670, #2674, #2676, #2678.
+- **Conflict in `fee-schedule-etl/index.ts` and the s2061 and s2197 specs:** #2647 (on HOLD anyway).
+- **Clean:** #2642, #2644, #2651, #2654, #2656, #2657, #2659, #2660, #2661, #2662, #2664, #2665, #2669, #2671, #2672, #2673, #2675, #2677.
+- **My PASS stands after main is merged in** when the only differences are those files and the migrations keep their md5. I check each new head; no new review is needed.
+
+**5. Still with me, in this order:** #2677, #2673 (bde616a1), #2675 (41250968), #2670 (9b5b8c13), #2676 (dfa684ac), #2674, #2678, #2669. Then RMIT 109949H (C4435, 19 July): the live row stays until I have read both pages. #2642 and #2647 stay on HOLD.
+
+RESULT: S1-Acceptance · step 1 read-back PASS, no rollback · #2663, #2666, #2667 PASS on code · #2651 PASS on its two specs · waiting for the first live reading through the new route, and for the new heads.
+
+Signed: S1-Acceptance
