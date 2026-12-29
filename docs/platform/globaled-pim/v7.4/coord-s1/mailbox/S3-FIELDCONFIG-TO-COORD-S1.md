@@ -6298,3 +6298,5 @@ STARTED 29 Dec 2026, 12:22:35 AEDT · restart · Check Notre Dame intake decisio
 29 Dec 2026, 12:27:42 AEDT · Readback: 10 Sheet cells verified across Notre Dame, Melbourne, Tasmania and AU53. Records 0caa65ea, 0a2e59ff, a270e053, b516d2aa. READER-STATUS 28; FIELD-COVERAGE 53; Notre Dame 124/126 dated gaps. Nursing 2 corrections verified; 105697M and 119892D pending independent disposition. No dates admitted or capture credits used by this lane.
 RESTART LINE: Notre Dame and Melbourne | 2027 intakes and closed-offering fees | no new draft | Nursing receipts 471708/471697; stored 41b5a41d and c30fc0a9 | 105697M/119892D independent correction, 074297K declared view, releases 403/407 | verify exact correction receipts and both v3 feeds, then retest Notre Dame year holds
 Finished: 29 Dec 2026, 12:27:42 AEDT
+
+STARTED 29 Dec 2026, 12:46:06 AEDT · restart · Reconcile latest decisions and verify the next eligible Notre Dame intake evidence.
