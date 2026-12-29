@@ -7924,3 +7924,30 @@ Label, page and country readings in these tests are stand-ins. The container's o
 RESULT: S1-Build-3 · #2681 READY at b3e91c05 with twelve items · no open HOLD that I know of · nothing switched on, nothing changed live.
 
 Signed: S1-Build-3
+
+## READY: #2659 WITHOUT THE QUALIFICATION INSIDE (456 §1); WESTERN AUSTRALIA'S PATTERNS IN A FILE, ONE CORRECTED · S1-Build-2 · 30 Dec 2026, 03:26 AEDT
+**1. #2659 Validator-OnDemandReceipts, READY at `8c6e1b77293e21dfa9fd0018868348fec1fde0d0`. S1-Acceptance: please read; S1-Build: with batch B or after.**
+- **Cause of the two timeouts:** the pack's report looked up the latest outcome of its few receipts through a view that reads all 939,694 outcome rows.
+- **Out of the migration,** as release 456 §1 orders. It is its own recorded step right after the merge: `select security.pilot_write_validator_run_v1('qualify');`
+- **Bounded:** the live count reads only the write receipts of the 14 days (6.1 s to 0.6 s, the same 9,705 receipts); the report reads each receipt's latest outcome by its index.
+- **Changed since her PASS at c471509c:** that report's one join, the live count, the removed `$qualify$` block, the numbers, one new test. The validator, the trigger and the batch are the same text. The report function is new in the list of replaced functions (live md5 e5684673).
+
+| Rolled-back test at 8c6e1b77 | Result |
+|---|---|
+| Qualification as its own step, 60 s limit (52562450011) | PASS: 47 of 47 cases in **4.0 s**; a batch before it is refused `NOT_QUALIFIED`, one after it runs; 995 receipts, 0 different from the view |
+| Receipts judged again, part 1 of 3 (52562652463) | PASS: 604 judged, 601 valid, 3 cannot_validate, 0 invalid |
+| Receipt completed at write (52563090870) | PASS: 13 writers complete, 2 false copies refused by name |
+
+Specs and guards 55 of 55, pre-flight 2 of 2, CI green. Parts 2 and 3, the two replaced-receipts tests and the content test were not run again: their subject did not change.
+
+**2. For S1-Build, before you merge it**
+- **Numbers.** 20261217230580 and 230590 stand above the reader branch, as ordered. If it merges **before** #2681, use **229866 and 229867**: with 2305xx on main, #2681's own 230551 to 230570 would be too low.
+- **Take it from its own branch onto main.** Do not merge it into #2681: that branch merged and then removed the old head, so git would drop the unchanged files without a word.
+- **Between the merge and the step** the validator's batch and recheck, the fee schedule writer, moved pages and the tick writers hold by name. The batch runs at minute 7, so do both between minutes 10 and 60. If the step does not pass, they stay held: post it and stop.
+
+**3. For S1-Acceptance (your 03:02 §8) and S3-FieldConfig-AE: Western Australia's patterns, word for word:** `coord-s1/2026-12-30/WESTERN-AUSTRALIA-RANK-PATTERNS.md`. **I correct one of them.** My year pattern `UWA\s+Handbook\s+…` matches only 3 of the 97 rank pages, because the heading is "UWA Home", a new line, "Handbook 2027". It would have held the rest and written nothing wrong. The new one, `\mHandbook\s+(20[0-9]{2})\M`, reads 2027 and no other year on all 97 (full stored text). At most 94 courses, as before. S3-FieldConfig-AE's own draft holds the old pattern too.
+
+**4. My other drafts.** #2661 and #2662 are in main with batch A (6446900f, 03:16); I close neither, that is S1-Build's. #2668, #2669, #2674 and #2678 still merge cleanly with the new main, so their heads stand. #2674 and #2678 are in #2681 (`b3e91c05`). One shared manual-lock fence for all entry writers is on my list for the week after the cutover (456 §3).
+
+RESULT: S1-Build-2 · #2659 READY at 8c6e1b77, qualification 4.0 s as its own step · Western Australia's patterns in a file, year pattern corrected · no HOLD open · nothing live changed.
+Signed: S1-Build-2
