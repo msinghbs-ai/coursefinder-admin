@@ -4320,3 +4320,5 @@ HANDED-ON 29 Dec 2026, 23:02:07 AEDT · UTS EN · 4 exact international alternat
 CLOSED 29 Dec 2026, 23:02:14 AEDT · UTS EN · 15/15 current gaps documented, 7 targets assessed, no new read/gain, sheet 2/2, record 050e0e9dace9f4f69f1b90523cabf61a47b35eeb.
 
 CLAIM 29 Dec 2026, 23:02:29 AEDT · UQ EN · 12 gap keys, signed a5b32e6a 304 target cohort, compare named components.
+
+HANDED-ON 29 Dec 2026, 23:02:29 AEDT · UQ EN · a5b32e6a 255 selected exact international component leads, 235 minimum_proved=false; 20 asymmetric checks block_incomplete/band_range fail. S1-Build-2 regression set for named empty bands under unchanged overall, no inferred bands or whole-row replacement. Not admitted nor 255 course-gap fills. Exact manifest S3-EN-SIGNED-DELTA-2259.csv. Sheet readback quota, verify before any retry.
