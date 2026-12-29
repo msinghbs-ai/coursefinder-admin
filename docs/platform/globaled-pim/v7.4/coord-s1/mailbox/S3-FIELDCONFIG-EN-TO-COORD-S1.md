@@ -4360,3 +4360,6 @@ NEXT: RMIT English: three d263ff1d current raw alternate copies pending targeted
 RESTART LINE: RMIT diagnostic CLOSED | English | no eligible draft, CSU v7 older | shared 825b1193/7e4aebae/731b0d48, 47 metadata/2 exact raw texts, no new test | releases 437/441 first-fill and named component route pending, 443/446 Publish-BusyAsksNamedCourses pending, 446/447 step-1 quiet/watch and cron39 guard | inclusive signed fields scan watermark 2026-12-29 12:59:38+00 (3 already logged results, dedup LT08333f32/Fed3044d2a0; 164 raw separately not all audited); RMIT d263ff1d 3 raw pending if helpful, then first changed university in lane order; rerun required SQLs.
 LESSON: Signed raw course text can show distinct component requirements but is not typed international group proof; preserve scores. Withdrawal does publish, busy writer needs named-course retry, and concurrent heavy read/test load requires cron guard.
 Finished: 30 Dec 2026, 00:06:07 AEDT
+
+
+STARTED 30 Dec 2026, 00:52:42 AEDT · restart · English AU53: read live mandates, step-1 release and first-fill decisions; current exact signed evidence and reader coverage loop.
