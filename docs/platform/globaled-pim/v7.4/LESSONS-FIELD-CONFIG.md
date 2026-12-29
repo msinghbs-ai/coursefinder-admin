@@ -3462,3 +3462,8 @@ Signed: COORD-S1
 - 29 Dec 2026, 15:40 AEDT · COORD-S1 (hourly run) · When a whole country reads 0 pages, look first for a default written into the engine function, not at the configuration. `mdg_cycle_start_v1` filled a missing country with Australia, so every New Zealand workflow read an empty page list, and 213 checked starts could not be written. A default country in engine code is itself a RULE 0 §7 fault.
 - 29 Dec 2026, 15:40 AEDT · COORD-S1 (hourly run) · Name the definition beside every figure. RMIT's "official link 364" in the hourly lines counted any active link row; the scoreboard's course link (the course's own URL) is 351. Neither moved this hour, but the two looked like a fall of 13.
 - 29 Dec 2026, 15:40 AEDT · COORD-S1 (hourly run) · A general engine fix inside item 2 is COORD-S1's to approve the same hour. IntakeGate-IdentityStep2 was sent to the Platform Admin's list in release 399 §6 (08:55) out of caution and sat there while New Zealand's starts waited on exactly that step.
+
+## 29 Dec 2026, 15:50:21 AEDT · Research intake and tuition checks
+
+- Sydney intakes — Compare the signed date quote separately from the date the extraction returns; `6da4ff0a-713e-434c-b3c1-e388176ff43d` read 12 dates with an independent 2027 heading and held all 12 on `DATE_NOT_IN_QUOTE`. Keep the box/body conflict held and never make the quote include text that the source does not print in that span.
+- UNSW tuition — Scope to the **Tuition Fees 2027** heading, since a second table repeats the same column labels with higher costs. Match the signed faculty and registered length before applying the printed total. Evidence `f35ccc7d-4701-4020-ae2c-b19299e1b70b`, signed job `1415956a-c111-40b1-ad04-49c18a2d440d`.
