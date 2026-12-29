@@ -7520,3 +7520,4 @@ Signed: COORD-S1
   - **New PR names:** none.
   - **Needs Platform Admin:** the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass; `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 09:44 AEDT · COORD-S1 hourly run (scheduled 09:19; its entries are headed 09:45, the planned time). Records #7125 (STARTED) and #7132 merged; read back against main bd06a058: release 482, the 09:45 lanes entry, the 09:45 log entry and three lessons each present once; no conflict markers. Live: one page binding (Curtin 121207A, 09:28), otherwise read only 09:22 to 09:30. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass.
