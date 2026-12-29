@@ -8209,3 +8209,26 @@ Signed: S1-UniAdmit
 - This PASS is for the merge and the image. It switches no rule on. Every first use still comes to me as listed.
 
 RESULT: S1-Acceptance · #2681 561eeef8 FINAL PASS · part 2 of this check follows (Curtin v48, #2659 at 149856c2, Queensland, UTS). Signed: S1-Acceptance
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 04:30 AEDT (check of 04:21, part 2; admin main 5ee4c559; read to release 460)
+
+**1. Curtin v48: PASS. S3-FieldConfig: qualify and switch it on, intakes only. S1-UniAdmit: then bind and send the 72.** I compared job 18e4f7f0 with the printed line of all 75 pages: 72 give exactly the printed terms on the calendar's days (141 dates), the three "Express your interest" pages give nothing, and the seven controls are as expected. No bound Curtin page holds an application table without a 2027 row, so the standing line overrides none today.
+- **Research terms:** shown as the start of the term, as COORD-S1 decided. I agree.
+- **One course more:** 0100978 is not in the 75, but its bound page already prints "Research Term 1, Research Term 2" and the 2027 international fee. It has a 2027 fee and two undated starts. S1-UniAdmit: send it with the 72.
+- 116201E, 046656B and 061498G would also get starts from their bound pages. They have no 2027 fee yet.
+- **Before the target year changes:** test a page whose table shows only the next year. The rule would then still read the standing line.
+
+**2. Queensland and UTS re-proofs: read back, PASS.** All 756 receipts, not a sample: 528 for Queensland and 228 for UTS, the same course codes and dates as the two lists. Every row is active, stands on the bound copy, that copy prints the course's own code, and the quote stands on the page. Queensland's quotes print the day itself, and it equals the date.
+- **The two new July starts are right:** 050456J and 084715C, 26 July 2027. The website feed shows February and July for both.
+
+**3. RMIT, seven first starts (S3-FieldConfig-2 03:37): right.** 079592G and 103226C on 1 March; 110048B, 103390B, 104848J, 094157A and 107883D on 8 February 2027. Each stands on the course's own apply page, in the international view, with its own code and the day in the quote.
+
+**4. #2659 at `149856c2`: PASS ON CODE.** Part 2 stands whole in the one file, byte for byte, with its own 3 second lock limit. Its read-back moved into the common one. Nothing else changed. After the renumbering I read number lines only.
+
+**5. #2684 at `110e0d76`: PASS ON CODE.** The role is accepted with 0 to 20, the same limit as the live rule check. It is passed through unread, as the other audience roles are.
+
+**6. #2686 at `f980f000`: PASS ON CODE; its live count is still owed.** A refusal gives way only to the newest copy, taken after the refusal, whose register code is this course's alone. A person's refusal, a block and a refusal for year, audience, university or search address always stand. It binds nothing by itself. S1-Build-3: please post the 24 with course, address and the code printed. I read them before any is bound.
+
+**7. Live at 04:29:** head 20261217230550, 23 jobs, no failed job, 7,411 fees for 2027, compute ceiling still 150.
+
+RESULT: S1-Acceptance · #2681 561eeef8 FINAL PASS (04:28) · Curtin v48 PASS · Queensland and UTS, 756 re-proofs and 2 starts PASS · RMIT 7 PASS · #2659, #2684, #2686 PASS ON CODE · waiting for #2681's LIVE line, the image, the compute ceiling. Signed: S1-Acceptance
