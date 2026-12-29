@@ -133,3 +133,99 @@ Catalogue preview bound **78/78 by CRICOS**, returned **74 conflict_same_year** 
 | 117806A | Bachelor of Exercise and Sport Science | `d0108a65-482b-417e-aef6-175b4dbfb739` | 40,600 indicative_annual | 20,300 per semester | Amount and basis | guide fcf9d651 · Bachelor of Exercise and Sport Science SBEC 117806A A$20,300 3 years Feb, Jul Footscray Park 6.0 (6.0) |
 | 117854D | Diploma of Cyber Security | `e073f343-4002-4f41-b770-7f4863c8e8fc` | 33,200 indicative_annual | 16,600 per semester | Amount and basis | guide fcf9d651 · Diploma of Cyber Security VDCS 117854D A$16,600 1 year Feb, Jul Footscray Nicholson 6.0 (5.5) |
 | 119224G | Bachelor of Applied Music | `59dc78b1-84f7-42b2-934c-a725d49f90d1` | 32,400 indicative_annual | 16,200 per semester | Amount and basis | guide fcf9d651 · Bachelor of Applied Music ABAM 119224G A$16,200 3 years Feb, Apr, Jul Footscray Nicholson 6.0 (6.0) |
+
+### Governed preparation after the 78-code catalogue preview
+
+The four total-labelled rows were also passed to `fee_schedule_basis_as_registered_v1` with `p_apply=false`. Every row returned `not_a_fee_list_row`; the existing basis relabel API cannot fix them. Require the governed replacement that records old and new amount and basis, in the same review scope as the other 74. No changes to published rows.
+
+The signed-summary configuration below is a proposal for the entire 76-code list. The two own-page cases have their own source proof and stay in the same coordinated correction batch. The live 33-code held registration overlaps this proposal; do not activate it. Supersession of that registration is part of the approved package after the reader's source and amount checks and the replacement preview pass.
+
+```json
+{
+  "state": "held",
+  "effective_period": "semester",
+  "periods_per_year": null,
+  "course_codes": [
+    "040190B",
+    "041647K",
+    "042907J",
+    "061978C",
+    "068927B",
+    "071137F",
+    "071141K",
+    "071581G",
+    "071997F",
+    "074356D",
+    "074359A",
+    "075219E",
+    "077582C",
+    "077996C",
+    "077997B",
+    "080229E",
+    "083306F",
+    "083307E",
+    "083308D",
+    "083309C",
+    "083310K",
+    "083312G",
+    "084111J",
+    "084869G",
+    "084871B",
+    "084873M",
+    "084874K",
+    "084875J",
+    "084877G",
+    "084878F",
+    "084880A",
+    "084881M",
+    "085260K",
+    "088599C",
+    "088601C",
+    "088782D",
+    "092156G",
+    "092157F",
+    "092158E",
+    "092160M",
+    "092499F",
+    "092944A",
+    "093862F",
+    "095830J",
+    "096290B",
+    "096481F",
+    "096482E",
+    "096485B",
+    "096487M",
+    "096869G",
+    "096870D",
+    "099055M",
+    "102415F",
+    "102921K",
+    "103256H",
+    "103292D",
+    "103517C",
+    "103519A",
+    "103521G",
+    "103891C",
+    "105066J",
+    "105139H",
+    "105141C",
+    "105376F",
+    "107823E",
+    "108667D",
+    "109628C",
+    "111080E",
+    "113243H",
+    "113244G",
+    "113245F",
+    "116632D",
+    "117293K",
+    "117806A",
+    "117854D",
+    "119224G"
+  ],
+  "own_course_sources": [
+    "102416E",
+    "111132J"
+  ]
+}
+```
