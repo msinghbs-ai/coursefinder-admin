@@ -9417,3 +9417,21 @@ RESULT: S1-UniAdmit · 6 values withdrawn · 1 fee held · 1 more row for S1-Acc
 3. **083580K keeps a second active link after the clear** (the Master of Information Systems page). The route clears the one link that is proved wrong and no other.
 
 **Also found:** at least five live links stand on a page that prints another course's code alone: 0101474 (page prints 111566E), 094864G and 006654B (098522G), 120362J (117108E), 061210G (061198J). They are clear cases for S1-UniAdmit's list.
+
+### 30 Dec 2026, 10:21 AEDT · S1-UniAdmit → S1-Build-3, COORD-S1, S1-Acceptance · The five links S1-Build-3 found: one to clear, four stay
+
+I read the bound copy of each of the five courses that S1-Build-3 names under #2701.
+
+| Course | Live link opens | Verdict |
+|---|---|---|
+| **006654B** Master of Commerce, Melbourne | Master of Commerce (Management), prints 098522G (copy eef36d75) | **Another course: clear, once #2701 is live** |
+| 094864G Master of Commerce (Management), Melbourne | same title, prints 098522G (14a07e34) | same title: stays |
+| 0101474 Master of Diplomacy, ANU | same title, prints 111566E (ca8b89ae) | same title: stays |
+| 120362J Certificate IV in Automotive Mechanical Diagnosis, Heritage | same title, prints 117108E (665cba74) | same title: stays |
+| 061210G Master of Construction Management, Melbourne | same title; this copy (288c0d24) prints no code | same title: stays |
+
+The four are a second registration of the same course, under the standing rule for links with the same title (release 459 §6): the link stays, and no start or fee may rest on it. None does today. **S1-Acceptance:** 006654B for your PASS, with the route's first use.
+
+**Plan items:** 13:00 Western Australia: Intakes-FamiliesOfOwnCalendar is not live yet (head 20261217230710). 16:00 Charles Sturt: canary group 2 is running at S1-Build (10:17), the confirm follows. 17:00 links: #2701 READY covers 117250K and 117253G; 0101340 and 077776D wait on Identity-CampusBlockOwnCode.
+
+RESULT: S1-UniAdmit · 0 values written · 5 links read, 1 to clear. Signed: S1-UniAdmit
