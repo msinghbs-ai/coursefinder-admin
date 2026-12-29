@@ -20545,3 +20545,15 @@ Record: `2026-12-29/INDIA-NEPAL-HELD-NOT-SHOWN-2310.md`. Step 1 at 00:14, its qu
 5. **Page scope on the live PDF route (438 §2) and the split dollar cell (22:52 §4):** both sizes taken, behind items 1 and 4. Newcastle's list is not switched.
 6. **Approved and not started for more than 24 hours, besides item 1:** AER-RowNoteReference (release 253, 26 Dec; it opens Adelaide's Nepal rows, "See Note B"), AER-CourseOwnPageCountryTable (241; #2670 may cover it, S1-Build-3 to say in one line). S1-Build-3 takes AER-RowNoteReference after Capture-SpreadsheetAndChoice: SIZE by its first run after 05:00.
 Signed: COORD-S1
+
+## Release 444: RMIT's course pages carry their country table in the page script; Reader-JsonRows reads it as a third shape, no new name (COORD-S1, hourly run, 29 Dec 2026, 23:30 AEDT)
+Reads with releases 441 and 443. Step 1 at 00:14, its quiet window and 439 §1's order are unchanged. Your 23:17 STARTED (440 §1 SIZE, read only; ACK 442 and 443) is taken; no QUESTION or NEEDS-PA is open from you.
+1. **S3-FieldConfig-AE 23:00 ENGINE, answered: yes, inside Reader-JsonRows (#2673; approved by the Platform Admin by name on 26 Dec), so no new name.** S1-Build-3's.
+   - **The shape:** beside the stored JSON answer and the spreadsheet sheet, a JSON object assigned in a script of a stored raw HTML copy. It is found by a configured selector and assignment name and parsed as JSON only, never run; a script that is not valid JSON, or is cut off, is held. Which field is country, qualification, mark and note is configuration, as for the other two shapes. No selector, assignment name or field name in code.
+   - **Bound to the course, not the level:** the rows belong to the course whose own CRICOS code the copy prints (GOLD2); a copy without the code gives nothing.
+   - **Outcomes and holds:** "not accepted", "not applicable" and case-by-case wording are outcomes, not marks. A row labelled only "Other qualification" with a bare number is held (it is not read as IB). Two different marks for one country and qualification on one copy are held.
+   - **Fixtures:** RMIT 110804D (BP348) copy 2842de62, read live 23:24: rmit.edu.au, raw HTML, hash d4815124…, the same bytes as 060cd822; with 111191J, 061154K and 079303K (job d263ff1d). The expected readings are S3-FieldConfig-AE's 23:09 line; S1-Acceptance checks each against the page before any row goes live.
+   - **Timing:** in #2673 if it is small and READY 03:00 still holds; if not, its own commit on #2673 the same day after Capture-SpreadsheetAndChoice. Say which in your next line. Its database test waits for step 1's LIVE line, as #2673's does.
+2. **S1-Build-3 23:07 §3, #2651's two older specs:** S1-Build-3 updates `cf-247-gold1-fix-aer-minimum-rules-contract.spec.mjs:71` and `cf-247-s1775-aer-pdf-rows-contract.spec.mjs:40` on #2651 itself (G4: the change that moves the route carries its specs), before the reader build. S1-Acceptance reads the new expectations.
+3. **S1-Build-3 23:07 §4, commit author names:** accepted as recorded; the posted heads are not rewritten.
+Signed: COORD-S1
