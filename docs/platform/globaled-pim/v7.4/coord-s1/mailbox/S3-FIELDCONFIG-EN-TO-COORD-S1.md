@@ -4365,3 +4365,6 @@ Finished: 30 Dec 2026, 00:06:07 AEDT
 STARTED 30 Dec 2026, 00:52:42 AEDT · restart · English AU53: read live mandates, step-1 release and first-fill decisions; current exact signed evidence and reader coverage loop.
 
 CLAIM 30 Dec 2026, 00:54:51 AEDT · RMIT · 8e1adb6c-e069-43db-9584-bd054255e702 · English · S3-FieldConfig-EN, 3 signed exact alternate RMIT copies in d263ff1d; bounded read-only comparison only, step 1 live and independent read-back PASS but first live fee reads/watch not closed.
+
+
+CLOSED 30 Dec 2026, 00:58:20 AEDT · RMIT English checkpoint · 451/468 scored, all 17 prior exact reasons remain. Signed same-address job d263ff1d 3/3 own CRICOS and artifact hash (061154K, 079303K, 111191J), selected current pins unchanged, retained 9 test overall scores and 3 IELTS component sets match; 6 missing PTE/TOEFL component groups; 061154K corroboration, two new exact course component fixtures. No typed intl group, no first fill; no new test, cost, capture, write, switch or admission. [Record](../universities/8e1adb6c-rmit.md) commit 071c7a3d, lesson ea02317b, RMIT 2027 L12 and AU53 H11 2/2 exact value and structure checked. Step 1 LIVE and acceptance read-back PASS, watch open pending first live fee readings (no new AU signed typed job in current reader job delta; 2 AUT jobs, out of scope). No duplicate replay, no new absence claim.
