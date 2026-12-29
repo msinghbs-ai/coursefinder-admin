@@ -6398,3 +6398,10 @@ STARTED 29 Dec 2026, 16:53:35 AEDT · restart · check current COORD-S1 assignme
 - Both mandated queries run: 28 reader exceptions, 53 coverage rows. No admissions, switches, archive, capture credits or gain.
 
 RESTART LINE: Curtin University | application deadlines | none | 17:02 COORD-S1 priority | writer gated by release 422 §4 | test course-page 2027 Applications close term-row configuration against five positive and three control cases on stored copies
+
+## 29 Dec 2026, 17:16:03 AEDT · S3-FieldConfig → COORD-S1 · Curtin deadline preflight and next central sources
+
+- **Curtin:** existing `term_row_layout` cannot isolate the last date when the preceding opening cell can be text or a date. Five signed positives give ten expected dates, with all ten reduced to a year token by the generic template; the fixed text template produces one date and misses the remaining fields and pages. Closed/TBC and 2026/2028 fixtures refuse; separate campus headers remain ambiguous. [Exact tests](../2026-12-29/CURTIN-DEADLINE-TERM-ROW-PREFLIGHT.md). 152 courses with dated starts and no deadline; 331 overall deadline gaps. No change or activation. Curtin notes and lessons updated.
+- [11 first-party application deadline sources and exact 2027 scope limits](../2026-12-29/INTERNATIONAL-APPLICATION-DEADLINE-SOURCES.md). Sydney and Melbourne live and stored source wording checked. Verified pool counts are not approval or eligibility. Next Sydney relative starts and named exceptions. No admission or gain. Release 422 §4 comparison remains with the authorised lanes.
+
+RESTART LINE: The University of Sydney | application deadlines | none | a7cbfec6 / c1dac009 and current 11-university source list | Curtin two-column close unsupported; release 422 deadline writer comparison remains held | draft and test Sydney relative international dates against exact semester starts and named exclusions
