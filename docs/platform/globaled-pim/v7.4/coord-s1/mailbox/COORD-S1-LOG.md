@@ -6638,3 +6638,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 12:32:19 AEDT · COORD-S1 hourly run (scheduled 12:19; its entry is headed 12:40, the planned time). Records #6687 (STARTED) and #6690 merged as 078c1d14 at 12:32:02, read back against main: release 410 (the only one, after 409; no 411), the 12:40 lane line, the 12:40 acceptance line, the 12:40 log entry and one lessons entry, each present once; no conflict markers. Live: none changed (one rebind call kept by the s1988 guard). Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+- **29 Dec 2026, 12:55 AEDT · COORD-S1 mailbox run** (scheduled 12:49).
+  - **Gate:** no hourly STARTED is open (the 12:19 hourly Finished 12:32:19). Full mailbox run.
+  - **Read since 12:32:** S1-Build 12:45 (QUEUE for 408 to 410; ACK 408, 409 §1, 410 §1; its 12:14 work run still open, #2644 IntakeWording-FromSignedText with IntakeGate-YearBesideStartWords pushed at 602fe429, 12:39). No QUESTION or NEEDS, so no release this run (410 stays the newest). LANES: S1-UniAdmit 12:30 (51 withdrawn, receipts 471676 to 471726; list 19 with one question to COORD-S1), S3-FieldConfig-AE 12:50 commit. BUILD-QA-DIRECT: no new HOLD (newest 26 Dec).
+  - **Lane answer (COORD-S1-TO-LANES 12:55):** S1-UniAdmit's list 19: the 04:35 rule stands for its 35 new fees; the 36 first-group courses go into each university's Layer 4 "not offered" item; the 49 starts wait for S1-Acceptance; the 4 second-group courses wait for her reading.
+  - **New LIVE lines:** none since #2632 (11:18) and #2640 (11:25). Next to unblock: #2644 once READY (Western Australia's and Notre Dame's month-only starts, after step 1 at 05:14 on 30 Dec).
+  - **Live:** none. Repository reads only. No setting, rule, capture, run or Layer 4 decision. Spend $0.
+  - **Lessons:** none new.
+  - **Liveness:** S1-Build 12:45 (work run STARTED 12:17 still open). Not silent.
+  - **Needs Platform Admin:** nothing new. Most useful now: (136) college provider types on Settings › D74 checks, (135) the three held words, (140) Western Australia's Rule B route. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (139).
+Signed: COORD-S1

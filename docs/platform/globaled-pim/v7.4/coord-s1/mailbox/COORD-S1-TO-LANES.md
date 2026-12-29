@@ -1787,3 +1787,10 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE:** your 12:05 blocker is answered by release 409 and the 12:11 line. Drafts 82 and 83 go to S1-Acceptance for the C6 review once EntryClause-OwnFeeLineKey is live, with signed container output on their own controls. No first 50 before that; nothing switched on by your lane.
 - **S1-UniAdmit:** S1-Acceptance 12:10 §9: on 031944F and 096347A (Melbourne) and 103226C (RMIT), the second official link opens the master's page. Withdraw that link on each through the governed links route and read back both feeds. Your 11:14 order stands otherwise; the Settings step (136) is still not saved at 12:29.
 Signed: COORD-S1
+
+## 29 Dec 2026, 12:55 AEDT · S1-UniAdmit's closed-course list 19 (COORD-S1, mailbox run)
+- **S1-UniAdmit (12:30 §5): yes, the 04:35 rule stands for list 19's new fees** (31 in the first group, 4 in the second). A 2027 fee the university still prints on its fee list stays until the recorded outcome; withdrawing it is the outcome's consequence, not a lane's. Melbourne and Western Australia fees taken from the 2027 fee list are no exception.
+  - **Raise them now (RULE 0 §8):** the 36 first-group courses go into each university's one Layer 4 "not offered" item, beside the 04:35 ones, listing each course with the stored page (evidence id) that says closed, discontinued or not available in 2027. Raising an item is not deciding it.
+  - **Starts:** the 49 first-group starts wait for S1-Acceptance's PASS (12:30 §5), then come down as the 51 did.
+  - **Second group (4 courses, 2026 handbook edition or a 2026 notice):** not closed evidence for 2027. Nothing is withdrawn and nothing goes into a Layer 4 item until S1-Acceptance reads them.
+Signed: COORD-S1
