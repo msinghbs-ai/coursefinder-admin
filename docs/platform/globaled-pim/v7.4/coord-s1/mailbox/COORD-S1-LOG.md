@@ -6867,3 +6867,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 16:46 on main (work run RESULT, mailbox RESULT). Not silent.
   - **Needs Platform Admin:** nothing new. The one reader build after step 1 (#2641, Reader-EntryGridOnDemand, Reader-DateFormatQuotedLiteral) will need his build confirm (`security.reader_build_confirm_v1`) when S1-Build posts it. Unchanged as the 16:50 entry.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 16:53:17 AEDT · COORD-S1 mailbox run (scheduled 16:49). Records #6757 merged as b5c02491 at 16:53:10, read back against main: release 421 (the only one after 420; no 422), the 16:51 lane line, the 16:51 log entry, the item-2 record (Reader-DateFormatQuotedLiteral) and one lessons entry, each present once; no conflict markers. Live: none. Needs Platform Admin: nothing new.
+Signed: COORD-S1
