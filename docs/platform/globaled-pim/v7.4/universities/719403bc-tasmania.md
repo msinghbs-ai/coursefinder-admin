@@ -382,3 +382,7 @@ Crosswalk [498 strict course/scope reasons](../coord-s1/2026-12-29/S3-AE-TASMANI
 | 107955D | d4869668-a8ec-4d1c-815c-ee6273be5d81 | a4ccb07a-f76c-4b88-8de2-81592573f376 / 5f4cb793-f462-4f09-bc0b-621bbe8ee252 | Shared music page prints 0100745, no IELTS; own registration not proved. COORD/UniScout + B6 S1-Build. |
 
 Historical v19 positive + negative controls retained; no current qualifying route or independent switch. 0 credits, 0 EN gain. Other modules unchanged. Sheet note L12/H12 to be verified.
+
+### 29 Dec 2026, 12:26:58 AEDT · S3-FieldConfig · S4A successor check
+
+094552A/S4A: signed 101c88e5 (c30fc0a9) closes 2027 applications and names P3N as replacement. Both feeds have no starts and retain a regulatory total A$185,119.87 with derived annual A$46,280. P3N/111722J is a separate registration. The official old award page says “This course is not accepting applications for 2027” and names P3N. Old registration remains active; no active 2027 provider fee or intake rows to withdraw. Successor 111722J holds A$44,950 per year and dated 22 February and 5 July 2027 in both v3 feeds. Keep the old regulatory fee provenance and the successor records distinct. Refer old fee display/offer state through governed review; zero direct changes. Outbox 7a588a68. [Official S4A page](https://www.utas.edu.au/courses/sci-eng/courses/s4a-bachelor-of-agricultural-science-with-honours).
