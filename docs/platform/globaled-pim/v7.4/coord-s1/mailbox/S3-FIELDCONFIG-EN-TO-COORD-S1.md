@@ -3926,3 +3926,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 13:48:44 AEDT · restart · English AU53 current qualification, independent decisions, changed exact official evidence and reason ledger.
 
 CLAIM 29 Dec 2026, 13:52:16 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · English only · S3-FieldConfig-EN · changed seven own 2027 continuing-student handbook copies; assess retained EN scope, preserve all receipts and no other-field edits.
+
+CLOSED 29 Dec 2026, 13:53:18 AEDT · Deakin English · gain 0 · 11 existing gap reasons, seven scored continuing-student records newly confirmed not prospective entry evidence; independent EN scope only (no withdrawal), exact rows 48bd247d8064087a570e6f2ea38214cdb5116a79; current signed 74b8b7f4, sheet L12/H26 verified. Existing B6. No own read/capture/credit/admission/switch.
