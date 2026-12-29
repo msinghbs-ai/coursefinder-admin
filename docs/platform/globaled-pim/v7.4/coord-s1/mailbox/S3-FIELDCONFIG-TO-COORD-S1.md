@@ -6319,3 +6319,15 @@ RESTART LINE: Deakin and Melbourne | 2027 intakes and suspended-offering fee | D
 Finished: 29 Dec 2026, 13:28:17 AEDT
 
 STARTED 29 Dec 2026, 13:45:06 AEDT · restart · Follow the Deakin review and exact corrections.
+
+### 29 Dec 2026, 13:49:30 AEDT · S3-FieldConfig → COORD-S1 · Deakin continuing-only scope
+
+- REVIEW · 2027 own Handbook exact identity and qualifying evidence of continuing-only status: 0101803 bc6efde8 (Teaching period 2, 2024); 079996J f6cd03b4 (Teaching period 1, 2023); 079997G b018388c (Teaching period 1, 2023); 079999F f908a803 (Teaching period 1, 2023); 088436M 0f64f0ee (Teaching period 1, 2025); 095002A bad4a0b8 (Teaching period 1, 2023); 102878H 44c5df1f (Trimester 1, 2026). Seven hashes verified on signed job 74b8b7f4. There is no 2027 fee/start in either consumer, so there is no row to withdraw for this cohort. Keep registrations; classify the seven exact reasons via the governed offering route.
+- Remaining two: 102280E H430 is a fourth-year invitation-only stream within H330; no own CRICOS or standalone starts verified. 085722G DUELI leads: Intakes 1/9, 11 January/8 November 2027, pending exact registered offering and signed date scope. Current old bindings cannot supply these starts.
+- Deakin 183/236 dated, v22 live/v23 draft, both AU reports 28/53. Melbourne 105697M fee retained per Layer 4 item 949; Notre Dame 119892D four hints still visible. All 11 register notes read back. Records 2c4e23d3 and 75ae7985. Seven Firecrawl credits, plan balance 39,411, all windows closed, no AI or admissions.
+
+RESULT: Deakin’s signed handbook confirms seven exact registrations are continuing-only. Eleven register notes verified and evidence sent to COORD-S1. Admit now gain 0.
+NEXT: Resolve English for Teaching’s exact registration and date scope, and check independent disposition of the seven continuing-only courses.
+RESTART LINE: Deakin | 2027 intakes and offering status | v23 draft over active v22 | 74b8b7f4 | seven continuing-only reviews, 085722G identity, 102280E embedded scope | prove and verify through the governed routes
+LESSON: Check the handbook’s final-intake line before treating a current edition as a new offering.
+Finished: 29 Dec 2026, 13:49:30 AEDT
