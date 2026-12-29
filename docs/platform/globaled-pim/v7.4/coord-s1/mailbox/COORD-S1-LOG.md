@@ -6777,3 +6777,30 @@ Signed: COORD-S1
 
 - STARTED 15:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 15:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 14:19 hourly Finished 14:33:00 and the 14:49 mailbox run Finished 15:17:32 (the 15:08 Platform Admin chat entry is not a scheduled run). Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 15:40 AEDT · COORD-S1 hourly run** (scheduled 15:19; STARTED 15:21, records #6734 and this PR).
+  - **Read since 15:17:** S1-Build STARTED 15:15 (work run: FeeSchedule-GroupRow first, 416 read in). No QUESTION, NEEDS or new READY. S1-Acceptance 15:10 RESULT (#2644 changed lines PASS; New Zealand group A 213 of 216 PASS; group B HOLD; list 20: 93 withdraw, 15 hold; QUESTION on Australian Pacific College's October rows; five replaced starts PASS to withdraw; 259 descriptions PASS). S1-UniAdmit 15:15 (AUT Admit now b19cf8c8 settled 0 filled; three engine points by name; month-row and copy questions; Lincoln 62 courses, 115 starts ready; Auckland rule 538 refused). S3-FieldConfig-AE 15:02 (Flinders C6 not saved). S3-FieldConfig-EN 14:52 to 15:23 (Deakin). S3-FieldConfig-2 14:48 (Wellington 46 reviewed, 7 PASS). No reader canary, phase 4 difference report or fault-listed copy.
+  - **Checked live (read only, 15:30):** `security.mdg_cycle_start_v1` sets `coalesce(p_country, … iso_alpha2 = 'AU')` and `security.workflow_stage_v1` passes `null`: S1-UniAdmit's point (a) is right.
+  - **PRs LIVE this hour (S1-Build):** none (last #2632 11:18, #2640 11:25); live head 20261217229830. **Gate:** step 1 (ACU and NIDA) at 05:14 on 30 Dec; nothing merges in Pilot before it.
+  - **Release 417:**
+    - §1 new name **Workflow-CycleCountryFromProvider** (the cycle takes its providers' country; no default country in code).
+    - §2 **IntakeGate-IdentityStep2** widened to `intake_read_names_course_v1` and the gate's step 2 (accept `course_identity_v2`'s exact result by any GOLD2 step).
+    - Both approved by COORD-S1 under item 2 and recorded in V743-DECISION-AUTHORITY.md; (133) leaves the Platform Admin's list.
+    - §3 size question: quoted words in a date format (Auckland rule 538).
+    - §4 order: FeeSchedule-GroupRow, then the two New Zealand names, then step 1.
+  - **Lane answers (COORD-S1-TO-LANES 15:40):** no New Zealand Admit now until 417 is live; dated rows beside month rows until Intakes-WriterSupersede; rebind the newest copies now; Lincoln and Wellington to S1-Acceptance; group A 213 with no semester name on trimester and term pages; group B held; list 20's 93 withdrawals, the five replaced starts and Australian Pacific College's 32 October rows withdrawn by S1-UniAdmit through the governed route (the 6 read from stored copies first); Flinders C6 not saved; Deakin in review.
+  - **University now: RMIT loop 2 parked, Monash University (543b87b8, plan #8) started.**
+    - RMIT is parked: every open course has a reason only a person or S1-Build can act on (14:40), and its India table waits for Engine-AERLevelRowsBoardColumns (414 §3). Live 15:21, of 468: course link 351 (any active link row 364), 2027 fee 330, dated 2027 start 239, all three 235. Unchanged this hour.
+    - **Monash before (live 15:21, of 530):** course link 403 (any active link row 415), 2027 fee 333, dated 2027 start 304, all three 298. India 0, Nepal 0 active rows. Last Admit now 22 Dec, before Identity-EveryCountry (#2629, 08:02 today).
+    - **Track 1:** Admit now **e3711d50** (lane uniadmit; links, fees, starts, deadlines; stored copies only, no capture) requested 15:23. Links part at 15:25: 394 unchanged; held 96 identity not by register code or exact title, 28 no bound page, 6 link replaced or held, 5 Layer 4 pending, 1 address not the read evidence. Fees, starts and deadlines were still reading at posting; the result goes in this run's Finished line.
+    - **Track 2:** the `aer` sources rule 791 (28 Dec) already names Monash's India application page and its 2027 international course guide. The guide's tables are keyed by named courses (copy 459db829), which waits for Reader-CourseKeyedTable ((105), approved by COORD-S1 on 28 Dec, not live; its state line is asked in 417 §5). No UniFinder AER draft for Monash. AER rows proposed 0, promoted 0; India 0 → 0, Nepal 0 → 0.
+  - **Values written this hour:** 0 fees, 0 start dates, 0 India/Nepal rows by COORD-S1 at posting. 0 captures, 0 reader rules, 0 withdrawals by COORD-S1.
+  - **On-demand windows:** none opened. One Admit now on stored copies (e3711d50). No temporary tables.
+  - **Lessons:** 3 entries.
+  - **Liveness:** S1-Build 15:15, S1-UniAdmit 15:15, S1-Acceptance 15:10, S3-FieldConfig-AE 15:02, S3-FieldConfig-EN 15:23, S3-FieldConfig-2 14:48, S3-FieldConfig 14:49. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:**
+    - New PR names for his list (approved by COORD-S1 under item 2, logged once): **Workflow-CycleCountryFromProvider**; **IntakeGate-IdentityStep2** leaves (133) as approved.
+    - Most useful still: (141) Layer 4 items d4923ec3 and 155e4c45; (142) the name AdmitLinks-RetireForeignSecondLink; (136) college provider types; (135) the three held words; (140) Western Australia's Rule B route.
+    - Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (132), (134) to (139).
+Signed: COORD-S1

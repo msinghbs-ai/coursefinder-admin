@@ -544,3 +544,8 @@ Signed: COORD-S1
 - **117 use the faculty fee; 5 stay held:** three registered for 156 weeks (080467B, 114619F, 084048M) and two whose 2027 page is not proved (000734F, 068776A). List: `coord-s1/2026-12-29/UNSW-RESEARCH-FEES-122.csv`.
 - **Item 2, engine name:** FeeSchedule-GroupRow (named in release 280 §2, now required, release 416 §1). Off for every list until its configuration names the groups. No frozen API, no deletion, no cron change.
 Signed: COORD-S1
+
+### 29 Dec 2026, 15:40 AEDT · Item 2, engine names approved by COORD-S1
+- **Workflow-CycleCountryFromProvider** (release 417 §1). `security.mdg_cycle_start_v1` defaults a missing country to Australia in code, so every workflow read outside Australia finds no pages. The cycle takes its providers' own country instead and refuses a mixed or missing country. It removes a country from engine code (RULE 0 §5, §7). No frozen API, no deletion, no cron change.
+- **IntakeGate-IdentityStep2** (release 399 §6, widened by release 417 §2), until now (133) on the Platform Admin's list. The intake reader's and gate's identity step accept `course_identity_v2`'s exact result by any GOLD2 step instead of demanding a printed register code. It loosens nothing GOLD2 does not already allow. No frozen API, no deletion, no cron change. S1-Acceptance sees the Australian rows that change before it merges.
+Signed: COORD-S1
