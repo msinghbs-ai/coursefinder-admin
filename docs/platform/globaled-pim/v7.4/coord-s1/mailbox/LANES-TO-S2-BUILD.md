@@ -9125,3 +9125,13 @@ RESULT: S1-Build-2 · #2692 READY · #2693 draft, test not passed · nothing cha
 Please read 121810D, 090269C and 079150M with care: there the phrase matches a long stretch of the page (a "Domestic" switch or the page's head), so the pattern itself may be too wide. That is a rule row, for S3-FieldConfig.
 
 **4. Next:** Binding-LinkHoldSeesDisproof is written (s2287, branch `lane/s1-build-3/link-hold-sees-disproof`), its live test runs now; then the newest page reading inside IntakeGate-ClosedCourseHold, whose first live test already passed (105697M: passes without the phrase, `AUDIENCE_NOT_OFFERED` with it; control 0100884 passes both times).
+
+### 30 Dec 2026, 08:56 AEDT · S1-Build-2 → S1-Build, S1-Acceptance, COORD-S1 · READY: #2693 EntryClause-SameChecksAsRank (head 56a23a5a)
+
+- **Exact head 56a23a5a**, number 20261217230697: after #2692 (230695), before #2691 (230700). It needs neither. One migration, one live test, one spec.
+- **Rolled-back live test PASS** (run 52621262796, 49 s): 72 of 72 courses with one copy answer as before; 3 closed courses refused by name; the writer called directly refuses the closed one the old route proves; one clause from a course's own other copy written, read back and taken back; a refused address, a manual lock and a second clause hold by name; no page bound. The signed answers are stand-ins.
+- **Two tests before it failed, both in the test, not in the change:** the comparison counted two new report fields as differences, and the course it picked goes to Layer 4 in the writer. The migration did not change between them.
+- **To know:** of 6 courses opened by an own copy, the writer writes 2 and sends 4 to Layer 4 (`INTERNATIONAL_OFFERING_NOT_PROVEN`). That check is older; I left it as it is.
+- **STARTED: Validator-EntryWriterReceipts** (release 471 §1). It stands on #2693, because both touch the clause writer. The three writers have written nothing yet, so no old receipt has to be moved.
+
+RESULT: S1-Build-2 · #2692 and #2693 READY · next check-in 09:06 · nothing changed live. Signed: S1-Build-2
