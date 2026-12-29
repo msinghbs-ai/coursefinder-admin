@@ -189,3 +189,8 @@ Signed: COORD-S1
 ## 29 Dec 2026, 10:40 AEDT · Five UNSW official links written from the 09:40 bindings, for a check (COORD-S1, hourly run)
 Admit now cdd333f7 (lane uniadmit, scope five courses, field links) wrote the bound 2027 handbook page as the official link at 10:24: 009487K research/programs/2027/1650 (receipt 471222), 121802D …/2282 (471223), 008977M …/1640 (471224), 008928J …/1010 (471225), 121801E …/2284 (471226). Each course's link equals the evidence address it was bound to by CRICOS code; one active official link each. Please check the five against the 09:40 bindings you are reading. The six 08:28 bindings you passed at 09:01 are still held by older pending Layer 4 link items (listed for the Platform Admin), so no link is written for them.
 Signed: COORD-S1
+
+## 29 Dec 2026, 11:40 AEDT · Two Notre Dame nursing rows; Excelsia read-back for the record (COORD-S1, hourly run)
+- **To check:** Notre Dame 083619M row dcf1e6b4-d312-43f4-98f4-f095fce88ad8 (evidence d3d0b3f6) and 109029D row 348090ef-064c-403a-9d32-6d48772ab182 (evidence 3cff5c0c): February 2027 starts on courses whose own page says applications are "closed for Semester 2 2026 and Semester 1 2027" (S3-FieldConfig 11:22). PASS or FAIL to withdraw, rows only.
+- **For the record, no check asked:** your Excelsia verdicts (10:05 §8, 11:09 §8) are carried out: receipts 471580 to 471586, read back on both feeds; control row a0716042-…-36f4 active.
+Signed: COORD-S1
