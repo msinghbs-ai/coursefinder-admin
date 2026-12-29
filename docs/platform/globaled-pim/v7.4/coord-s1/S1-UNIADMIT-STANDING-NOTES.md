@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 19:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 19:53 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -137,3 +137,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 18:53.** Melbourne's eight closing dates: `d74_deadline_batch_v1` on job 34095e52 was called once on COORD-S1's 18:30 order and refused (`MAPPING_VERSION_NOT_QUALIFIED`; the writer wants the job to match fees v59 as well as starts v67). Never repeat the call until COORD-S1 names the fix or the merged version. Griffith and Charles Sturt are blocked the same way. New Zealand may open tonight (release 428: #2649 and #2650 before step 1): first course AK1004 (bf8819dc), nothing between 23:15 and step 1's LIVE line. The audience wording is set (rules 1847 to 1852).
 
 **29 Dec 19:24.** COORD-S1's 18:57 bulk order (prove starts again at UNSW, Queensland, UTS, Sydney, Melbourne): not sent, because Admit now leaves no receipt for an unchanged start. Waits for a change in the `unchanged` branch of `reader_job_admit_intakes_v1`. After it: Queensland 529, Sydney 478, UTS 174, UNSW 66 (at most); starts only, never `deadline`. #2644 and #2650 cannot both merge as they stand (S1-Acceptance 19:10); New Zealand needs #2650.
+
+**29 Dec 19:53.** Done, never submit again: `page_text_v1` jobs 7a76e00f, b7aeefbe, 8b6f02ce, e2ddfded (65 copies; 0 courses unread, 32 not offered). #2649 LIVE 19:37; New Zealand waits for #2650 (number 229833; fallback 21:30, release 431 §3). Bulk re-proof waits for Intakes-ReproofReceiptOnUnchanged; leave out Queensland 020137F, 061063B, 082960F, 082963C, 085539F, 088351E, 098330E; their seven 26 July rows come down only on S1-Acceptance's PASS. Melbourne's eight wait for Deadline-WriterChecksOwnField.
