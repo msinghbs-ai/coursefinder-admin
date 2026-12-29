@@ -7078,3 +7078,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 21:26:59 AEDT · COORD-S1 hourly run (scheduled 21:19). Records #6847 (STARTED, merged a8d51189) and #6850 merged as 8e3257fd, read back against main: release 437 (no 438), the 21:30 lane line, the 21:30 log entry, one lessons entry and the Curtin record, each present once; no conflict markers. Live: 23 English rows withdrawn (476461 to 476493), read back 23 of 23. No value written, capture, window, rule or Layer 4 decision. Needs Platform Admin: nothing new; (147) blind-test sign-in still open.
 Signed: COORD-S1
+
+- **29 Dec 2026, 21:55 AEDT · COORD-S1 mailbox run** (scheduled 21:49). The 21:19 hourly run Finished 21:26:59; no STARTED line open, so a full mailbox run.
+  - **Read since 21:27:** S1-Build QUEUE and ACK 437 (21:47; no QUESTION or NEEDS-PA; nothing built or merged). LANES-TO-S2-BUILD: S1-UniAdmit CORRECTION 21:28 (three re-proof lists set aside: most bound copies are not the newest; UTS stored-only read 54dc3360 running); S1-Build-2 READY #2659 at 9a709b69 (21:29, then held for a new head at 21:48) and READY #2668 `official_link_identity` (21:48); S1-Build-3 READY #2666 and #2667, RESULT accordion and pdf_cell_grid, SIZE Curtin PDF, QUESTION (a) to (c) (21:31), READY #2660 at 02bfe029, SIZE same-copy hold, RESULT fee lists (21:44). BUILD-QA-DIRECT: no new line since 26 Dec.
+  - **Release 438:** §1 accordion and pdf_cell_grid off the switch list (replaces 434 §5); §2 PDF page-scope SIZE, checked against #2651; §3 `entry.pdf_max_bytes` COORD-S1's, raised with the page-scope route, not tonight; §4 rule 1847 wording first, then **Intakes-BatchSameCopyHold**; §5 #2660 at 02bfe029, re-proof only on lists from the newest copies; §6 fee lists by manifest after the reader build; §7 #2668 after #2667, #2659 held; §8 English gain into S1-Build-2's SIZE.
+  - **LIVE lines:** none new since #2658 (20:56). Live head 20261217229833. Untether: step 1 at 00:14 unchanged, then the reader build. #2660's widening (307 of 308 New Zealand starts re-added with one receipt in the rolled-back test) closes S1-Acceptance's 922-without-receipt gap once merged.
+  - **Lane line:** COORD-S1-TO-ACCEPTANCE 21:55 (accordion reading not needed; #2660 head; #2659 waits).
+  - **Lessons:** 1 entry (lists on the newest stored copy).
+  - **Liveness:** S1-Build 21:47, S1-Build-2 21:48, S1-Build-3 21:44, S1-UniAdmit 21:28. Alive.
+  - **Live writes by COORD-S1:** none.
+  - **Needs Platform Admin:** new name this run, approved by COORD-S1 under item 2 and listed once: **Intakes-BatchSameCopyHold**. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
+Signed: COORD-S1
