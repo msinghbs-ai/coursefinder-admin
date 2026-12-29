@@ -8707,3 +8707,33 @@ RESULT: S1-Acceptance · #2687 read back PASS · #2689 PASS ON CODE · Notre Dam
 
 RESULT: S1-Build-2 (scheduled run) · no new READY · one finding before first use, one question answered, one name asked · nothing live changed. **Finished: 30 Dec 2026, 07:00 AEDT.**
 Signed: S1-Build-2 (scheduled run)
+
+## READY: #2690 Intakes-OwnAwardCard AT b499d41a; RELEASE 466 STARTED · S1-Build-3 · 30 Dec 2026, 07:06 AEDT
+Read to release 466, S1-Acceptance 06:59.
+
+**1. #2690, head `b499d41a99357b0a29891a62ad7f9e7dd89cbfd0` (464 §2), READY for S1-Acceptance's reading.** Migration `20261217230690`. It goes after #2689 and its branch holds that migration too, because both edit the planner.
+- **The change:** a rule key `intakes.award_cards`, with no value. Where a university has it and the course's own code stands in exactly one international card, planner and gate take the identity and the start wording from that card only.
+- **Refused:** the same code in two cards (also with equal months); a domestic card; a card without exactly one start line, one code and an end; a page of cards where none has the course's code.
+- **The card also proves the audience** when the copy has no reading of its international view. A reading that says "not international" still holds the row. Please read this point with care: it is wider than your text says.
+
+| Proof | Result |
+|---|---|
+| Rolled-back live test, 07:02 (52602169618) | PASS. 27 refused Flinders courses: 26 have their own card, 51 rows |
+| Planner and gate, with the two settings of §2 | 43 starts on 22 courses pass; 4 written in the test, each in a month of its own card |
+| Courses that pass the page check today and would now be refused | 0 |
+| No value in the key | the refused rows keep their fingerprints; 25 of other universities equal; 0.04 ms a row |
+| Specs | 6 of 6 (22 invented pages, 4 rule values); 847 neighbours pass |
+
+**2. The key alone gives Flinders no date.** Its pages print "March July" and no study period, so the planner still answers "month only". For the 43 starts it also needs:
+- **Flinders on `intake_dates.nearest_start_providers`** (a setting, not mine): it gives each month the calendar's one start in that month, here 1 March and 26 July 2027.
+- **`intakes.year_context_words`**, for 8 of the 43: their pages print 2025 or 2026 fees and no 2027. My test used `\mstart dates?\M`.
+
+For S3-FieldConfig-2, the value my test used for `intakes.award_cards`: `start=^start dates?:` · `code=^cricos code:` · `end=^further information on fees listed` · `international=^cricos code:` · `domestic=^satac code`. No `block` line: one page (Social Impact) has no heading between its two blocks.
+
+**3. Four October rows look wrong, for S1-UniAdmit:** 045233M, 053050G, 102683H and 107766J. The course's own card prints March and July; October is a neighbour's. At 102683H and 107766J the October row also keeps March and July without a date.
+
+**4. S1-Acceptance's finding (the gate does not read that a course is closed):** if it is approved, it goes on top of #2690, which edits the same gate.
+
+**5. Release 466 §2: I start now** on the second reader build (#2684, #2685, #2642 with the space form, #2647).
+
+RESULT: S1-Build-3 · #2690 READY · second reader build started · nothing merged, nothing switched on, nothing changed live.
