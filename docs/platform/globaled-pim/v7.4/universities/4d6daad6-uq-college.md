@@ -37,3 +37,15 @@ Sheet A49:L51, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, m
 
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+
+### 29 Dec 2026, 11:07:11 AEDT · AE selected-source delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 11:07:11 AEDT · AE 4 active, 2 broad/4 strict gaps; 12 separate scope reasons verified; no strict active, no AE module/matrix. Four-course cohort < five positives. Four signed exact selected pages; no new selected read since 28 Dec 06 UTC; fees/intakes v6 unaffected.
+
+- 110742B · f7f7211e-814b-4f59-8334-376747dc886e · f5aaa430-9fa3-4e29-8225-597f709c94d3 / ae37ec75bbc8e9467ba2b16897a8cf8d33de72dad1fd8f5ca204a3672c1cf389 / c361f2d0-cc56-4ad2-b0fa-4e171b97c127
+- 110743A · 4633b0b5-ebaf-4096-b0e6-83a6b5172a0b · badfa8c6-96e1-499a-beda-59f1175d98c4 / f8e98526668e147d99342c07b11742425cb0c4cb44f258121c1c52b586da9575 / c361f2d0-cc56-4ad2-b0fa-4e171b97c127
+- 111788B · a33e4c4e-21bd-4806-afab-085f640b9823 · edecc0aa-4b5d-4612-9715-2b411f54ffca / 22e91d12c5ac4cd56237639e769c6ac497bcc9cce1d95fab781beb4d7a02c24b / 4b3b8f33-f428-4adb-af84-a7de5b3ab1a7
+- 111789A · d131557d-7bd6-438e-bb51-ec341da26904 · 342d07cf-a996-435a-8f60-a49ae01cef06 / 0647a8af8cddf83aebedc1fdc0099c078d3995ac84cacee601e5a6f6d83e387d / 4b3b8f33-f428-4adb-af84-a7de5b3ab1a7
+
+India: current signed Standard Year11 CBSE/CISCE 70% overall or HSC75%; Accelerated Year12 CBSE/CISCE average45% top5 academic subjects and English* or HSC55% overall. Accelerated page's misleading Standard prose remains resolved by actual label, exact code and prior signed central columns a8bc6374. Global separately typed IB/AP/GCE route alternatives; do not transfer UQ degree minimum or ELICOS English results. Nepal absent on both tables, no country threshold on ELICOS; Integrated English no academic entry minimum, Bridging destination programme conditional eligibility. No typed AE pointer; B6 S1-Build/independent approval of small cohort <5 gate and typed country/compound route remain pending. Sheet A52:L54/G55 native readback true; no visual render. No production mutation/jobs/credits.
