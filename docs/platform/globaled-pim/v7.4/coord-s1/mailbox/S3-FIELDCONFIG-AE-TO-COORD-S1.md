@@ -3407,3 +3407,5 @@ CLAIM 29 Dec 2026, 11:02:36 AEDT · Avondale University · fd815678-46ec-49f1-bc
 
 BLOCKER · Avondale · AE · 4 globals, IN21/NP21 separate · B6/Appendix1/Layer4 · a13389f8/221cb6a5, da865d65/0aa9064a/6d0a3d86 · COORD/S1-Build/Layer4 · typed reader and exact overseas Appendix, 102843H offering.
 CLOSED 29 Dec 2026, 11:03:37 AEDT · Avondale · AE · 4 broad/strict gaps and 63 scope checks · gain0, A104:L106/G49 verified, record 9c63e17e9213d2360f88a02a3915090f1ebbc670 · next NIDA.
+
+CLAIM 29 Dec 2026, 11:03:49 AEDT · National Institute of Dramatic Art · ec5e44d4-33c9-4d0f-89b1-02fce066d591 · academic entry India/Nepal/global · S3-FieldConfig-AE · 3 broad gaps.
