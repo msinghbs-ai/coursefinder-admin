@@ -1,0 +1,36 @@
+# Flinders award-card audience preparation · 30 Dec 2026, 07:37 AEDT
+
+COORD-S1 07:30 §7 and release 467 §2 assign S3-FieldConfig-2 the drafts and signed fields reads after #2690 goes LIVE. At this check Pilot #2690 was draft at `e1cdafb3eb18b8bde23f28dbbb2a82e9aabb38dd`. The confirmed live reader was `ab625ae58695`, database head `20261217230650`. The `intakes.award_cards` key was absent. No draft, reader submission, capture, calendar setting or writer was called.
+
+Compared the current E16-refused, active undated rows with signed text on the exact copy each intake row uses. The older [bound-copy check](../2026-12-29/S3-FIELDCONFIG-2-FLINDERS-STARTS-0437.md) contains useful award and year comparisons. This roster uses the intake evidence IDs for the later reader submission. The bound copy differs for all 47 rows in the provisional own-month set.
+
+- 54 active undated E16 rows on 27 active international courses, across 24 open stored Flinders HTML snapshots.
+- 47 rows on 24 courses across 21 copies carry their own CRICOS and the row’s own month in the same bounded card: 24 March and 23 July. This is signed wording triage. It leaves the signed audience, year, calendar, locks, and executable planner and fill gate to qualify.
+- None of the 24 exact copies has a successful hash-matched, fenced fields read on the confirmed build with an international-view verdict. Each copy resolves to Flinders via the evidence-provider function. The 21-copy roster below avoids reading copies used solely by the four October withdrawal cases or the no-own-card control.
+- Keep the four S1-Acceptance 07:34 §5 October rows out: 045233M `bd464ec1`, 053050G `845169b8`, 102683H `06343ee7`, 107766J `65d4508b`. Their own cards say March and July. S1-UniAdmit owns those withdrawals. Exclude 116921F’s February, July and October rows on `883bf465-d936-4973-ac80-609d0d893efe`; the same-hash signed text yielded no own-code card with start wording in the preflight.
+
+| Own CRICOS and month | Exact intake evidence | SHA-256 | Latest fenced page-text job |
+|---|---|---|---|
+| 045234K (July, March) | `ca94095d-de72-425a-a05c-e85fd7690801` | `6eba55030b2ca67c24cda164b99bd54463ae5266a9a4c60307b5089a3a98dd5e` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 047376B (July, March) | `b3deb6f7-25bd-469f-8470-d79c3e936159` | `c7f30e16bc917adee3bb49c97cec6f87af235325176cf63f2b2f174377f46062` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 047377A (July, March) | `db079d21-be9e-48cf-9e3a-81e32c086dcf` | `fcce1d44cdb4f9a6ee18b98e89644344abb2dab0d4913c2bc25abc7700aaaf39` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 075592F (July, March) | `3d10da9d-ccf7-4446-9a90-81b614cab462` | `53d6078bf0ff1d5c1d3796c9803c00afb0743a4500421951e056c1d960906315` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 079418K (July, March) | `1814b5ec-6e87-4211-a1e3-98bfee6ae163` | `e49b6634f35b42cc731241f51c94cfe128c174ce062651a42b7a5b917bd0d345` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 079419J (July, March) | `74e00570-9f19-4cae-96fb-0a580ab2b8b7` | `a8e356a7624c30c12c9bade89fdf2baab8a331d528b5654bf05b96a8b9cbebae` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 080523K (July, March) | `ed884724-0e43-4520-aa14-fdf1ff0d2dd5` | `a4d06429b5e0f62f93e798645dcd032edd754f591ba8f62e5832f8b0dc1bc1dc` | `be061061-bafb-405a-81e6-b9961544f033` |
+| 080524J (July, March), 085900E (July, March) | `f2fabd8d-fd86-41b7-a91c-61db59bf03e4` | `f258bc7d57abbbb0cd7ad6de36315bcba3260f878572d392be0d2de92746c4e0` | `be061061-bafb-405a-81e6-b9961544f033` |
+| 082817B (July, March), 082818A (July, March) | `fddbbf3a-6c9b-4c6f-8a2f-81ed24ac3e89` | `087f4b8b962a04541c521bee1a195002b492d216af8bef36dbd264d55b476224` | `41583f40-b8db-47b1-8519-b4ee5f354bfe` |
+| 099208K (July, March) | `241590fc-c4fa-4a64-8384-6e4a6814f748` | `ea840fe85f0d241a72338a1dc3bc65ff2e5051f4eb57220758e77e122f84ceee` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 102683H (July, March) | `681fc372-a887-4552-aae8-c81b854548cd` | `f183b0865f684e8b463f727f1a6b9cad5d9798ce3d0a06d813501c2ad74b960b` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 105501F (March) | `ecd47ad4-3c22-4138-862a-23d110be796d` | `5f4e81ccc22d73b688205c1663b99e6b2ee6ef41c53dadc2ad8dc2745327d816` | `be061061-bafb-405a-81e6-b9961544f033` |
+| 107766J (July, March) | `371c5829-13e7-447d-959e-5fd94ecdfe7a` | `ff80729984ccbb4821157146b444d3e8bde5681bbaf0b0d7d8efa96f0e5e8fd2` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 107770B (July, March) | `932ea28c-e48b-4a22-ad3e-f273039ef642` | `71dc35262c8b66ebbd2ba5f2093e46089645e3cd5a7aa208337567535a4c0c96` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 109403J (July, March) | `34e8bf0c-8522-4214-abe3-bb08a1803ae8` | `74baa1f9950b5bad5eb476cec1cc7b88112ac156c1b274518350a268e9cbb8e3` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 109404H (July, March), 109406F (July, March) | `fbc2be6e-0c50-424b-b5cc-db94683c8cec` | `74741f5ae6748c2980ed9c2a2728f8dac46d198012beeaed55b356a40680d751` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 109405G (July, March) | `bd2b23c5-9965-48d3-bfe6-ffcd28972de4` | `2f1a2dc8d887b57e2481fef052bf00700094d110acc8d0324f2ec5e62421ffeb` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 110621M (July, March) | `ae8e5060-8edb-4e6c-9895-c42098a058b1` | `5f5ea3b0b06a775c00a0bad0f48ec8844f5505977b3f496a37491db6251e24a8` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 110622K (July, March) | `75044795-c9c5-45fd-8d64-47cbbd9b8671` | `18386f244759797e077974d7b73dfb35197ed8d834fea599288b31b660b19b85` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 111238K (July, March) | `86766e97-45a1-44bc-aab1-e3763d737b90` | `285f67b24cf616d9845a1eddbb7bed03d6b9d241b5f4ea8a9e46486ca836b98b` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+| 111239J (July, March) | `543eae23-1a2c-4e8d-b7a8-5261bf383230` | `07bfd78f9373138f7454fc58a650cb028b815a56d4195df1af01bd78240fb865` | `deac298b-4f25-4877-a885-b1e981aefe34` |
+
+After #2690 LIVE, revalidate current row and evidence identity and submit only those remaining exact copies that still lack a sufficiently current signed audience read. Use the release’s tested values for provider drafts only, including `intakes.year_context_words` (`\\mstart dates?\\M`) as directed. The card’s CRICOS line is scoped identity. A distinct signed international-view result is required. The Rule B nearest-start listing goes exclusively through s1550 qualification. The 47 rows are a preflight ceiling before those gates. Keep March-only cases, the old Health Administration suite and differently dated awards scoped to their actual source.
