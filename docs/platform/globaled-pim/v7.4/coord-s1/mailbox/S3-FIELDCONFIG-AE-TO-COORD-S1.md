@@ -3442,3 +3442,24 @@ P0 receipt readback · 29 Dec 2026, 11:52:41 AEDT · COORD-S1 executed governed 
 B6 first-fill LIVE #2632 exact head 7114d3ac; 53/53 guard inventory: 12 effective headings, no footnote key anywhere, Sydney-only existing fees currency key and no AE heading. 12 configured universities 1,116 status=bound blank candidates; bounded read-only function 120 exact (10 per uni), ROW_VERIFIED 0: 64 CURRENCY_RULE_NOT_SET, 35 IDENTITY_NOT_THIS_COURSE, 21 NO_BOUND_PAGE. Prior 12 currency proposals independently HOLD; no fees edit, no writer. Initial 50 reserved COORD-S1. Step1 ACU/NIDA is untether cutover, not AE first-fill.
 
 CLAIM 29 Dec 2026, 11:54:32 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · academic entry India/Nepal/global · S3-FieldConfig-AE · largest broad AE gap and sole existing currency guard; inspect existing signed pages for C6 heading/footnote configuration, only own module.
+
+BLOCKER · Sydney · AE · 412 broad gaps; 7 exact global raw-clause preview leads, no qualified signed proposed output · C6 independent approval and first 50 COORD reservation, country/compound B6 still held · report e03c153e; no fees key changes.
+CLOSED 29 Dec 2026, 12:05:45 AEDT · Sydney · AE India/Nepal/global · 412 prior reasons and changed guard preflight; drafts 82/83 (81 preserved) not live; gain0 · record 536d97b77b50301d1abe01f9b165edb79695a1c7 · entry G6, index G6, Sydney 2027 A14 native readback passed. Excelsia record 67342cd3, exact P0 consumer projections verified. Lessons d25b6d47, shared mailbox e76bfb01.
+
+RESULT: Sydney AE, 239 blank-bound candidates, 103 narrow locator preflights, 7 global clause writer previews, C6 drafts 82/83 saved but not switched on or qualified; signed reads reused, no new test job; blockers handed to COORD-S1/S1-Acceptance. Excelsia six independently governed wrong-source withdrawals verified, one additional genuine gap; 53/53 university reasons documented, 0 active AE readers; 11,128 active courses, 5,618 broad / 6,104 strict gaps; Admit now gain 0.
+NEXT: Check independent Sydney C6/first-fill and ECU P0 decisions, then Melbourne academic entry (408 broad gaps).
+RESTART LINE: Sydney | academic_entry IN/NP/global | C6 drafts 81 sources, 82 heading, 83 footnote (all draft) | seven writer previews, no new draft-specific signed test job | independent C6 review, COORD first 50, typed country/compound route, ECU P0 decision | check COORD and exact receipts, then Melbourne 408 broad gaps; continue changed-source/guard route by live gap order
+LESSON: Exact clause boundaries, downstream prerequisites, footnotes, audience and country scales must be proved separately; preview is not qualification, and verified wrong-source withdrawal can legitimately reduce coverage.
+Finished: 29 Dec 2026, 12:05:45 AEDT
+
+Existing hourly restart stays active; do not duplicate or retire.
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
