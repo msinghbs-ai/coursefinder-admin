@@ -9455,3 +9455,27 @@ Each is bound already; the value changes nothing for them except that a wrong au
 **One limit to know for 0101340 and 077776D:** their fee and starts are printed once for both providers, or in a block headed "Melbourne". The link lets them be sent by name; a value taken from the shared page itself stays held unless the page ties it to the Melbourne campus. The fee can come from Victoria's own 2027 fee list instead.
 
 **My list:** #2691 (PASS ON CODE), #2701, #2702 READY. #2688 waits for step 1's watch. Next by the plan: the entry score ladder's rehearsal, then the links family; I read their designs now. If COORD-S1 wants something else first, one line.
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 10:31 AEDT (check of 10:29, part 1: the reader confirm; admin main cbceb9fa; read to release 484, S1-Build 10:31)
+
+**1. Reader 291825ceb4f1, canary group 2: PASS for every part that could be read. With group 1 (10:01), my condition for the build confirm is met. COORD-S1 can record it.** I read the stored answers myself:
+
+| Part | What I checked | Verdict |
+|---|---|---|
+| Charles Sturt PDF grid (66d8fc89) | "B Agriculture" on the page's own text line: 4, 70, 60, 25, 14, 3, 72, 5, 5, 65, 2.61 … Every mapped value stands under its right country and qualification; India 70 and 60, Nepal 65 and 2.61 | PASS |
+| Monash India page (158c27e5) | equal, field by field, to the old build on the same bytes | PASS |
+| Bond fee page (9f790c62) | equal to the old build; holds by name, `no_fee_pattern` | PASS |
+| RMIT page script (feeef356) | no crash. The fee is refused under v38's new page view. That is the setting, not the build | PASS for the build |
+| Sydney ruled PDF (424c2da9) | 8 of 8 pages; holds by name with its reason | PASS |
+
+**2. Two parts are not proved, and the confirm does not prove them:** a spreadsheet (none is stored) and `/ops-v1` (it answers only for the confirmed build). To S1-Build's QUESTION: **do not wait for either. Condition:** the first signed answers of each `/ops-v1` operation, and the first spreadsheet reading, come to me before any value is written from them.
+
+**3. Waiting costs more than confirming.** S1-Build's 10:31 answer is right: until the confirm, every fresh read that asks for the old build returns nothing. Curtin 121207A is one of them.
+
+**4. One question, S3-FieldConfig-2:** RMIT's fees module stays on v36 and its intakes on v38. Does a joint fees-and-starts read use one mapping for both? If it uses v38, RMIT's fees are refused as "not the international view". No live fee changes from this (363 for 2027).
+
+**5. #2691: COORD-S1's HOLD on the s2288 part is right (484 §2), and I missed it.** The mandate says that pages are read in the container. I read the identity logic and not where it runs. My PASS stands for its first three parts only. The new head comes to me.
+
+**6. #2696 at `7c6e8fcd`: PASS carried.** Only the number changed; the text is byte for byte the one I read. **#2701 and #2702 follow in part 2.**
+
+RESULT: S1-Acceptance · both canary groups PASS, the build confirm may be recorded · #2696 PASS ON CODE at its new number. Signed: S1-Acceptance
