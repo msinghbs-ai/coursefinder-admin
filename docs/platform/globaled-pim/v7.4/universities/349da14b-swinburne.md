@@ -848,3 +848,9 @@ Sheet updated: 7/7 intended native cells (current English count, reason, still o
 | CRICOS | Course UUID | Withdrawn row | Receipt | Retired evidence | Old score/components | Active canonical alternatives | Both identical v3 APIs (old; P0) |
 |---|---|---|---:|---|---|---|---|
 | 0102124 | ed30f36c-748b-4beb-b76b-73c2eb76ec43 | e492d77c-64ec-4d20-ba40-ef8f6ad67971 | 476477 | 9771850b-e647-4473-8513-7df216e56c44 | 5.50 / {} | none | [{"source":"course_page","test_code":"IELTS","test_name":"IELTS Academic","score_grade":null,"min_band_score":null,"subtest_grades":null,"min_overall_score":5.5}] |
+
+### 29 Dec 2026, 21:54:05 AEDT · S3-FieldConfig · 2027 fee panel proof
+
+29 Dec 2026, 21:54:05 AEDT · Swinburne 2027 fees: 225 of 395 missing. Read all 54 linked fee-gap course rows, 52 distinct copies, plus two covered controls. Four exact first fills pass typed proof: 0100753 A$43,850, 064191C A$45,800, 108357G A$42,600, 119076C A$44,970, all annual international AUD. Isolated current job 90b39809 contains exactly those four and matches the active fees mapping. Scope remaining: 24 other printed CRICOS, 10 no printed CRICOS, 16 exact codes with no fee read, 171 without usable linked copy in this scan. Hold 095882G older-copy replacement; both feeds retain the newer A$46,300. No mapping change, admission or capture.
+
+[Four first fills and excluded controls](../coord-s1/2026-12-29/SWINBURNE-2027-FEE-EXACT-FIRST-FILLS.md).
