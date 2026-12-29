@@ -6660,3 +6660,6 @@ Signed: COORD-S1
 - **Largest cause found:** New Zealand course names carry "(Level N)" from the register, which no page prints, so 128 of 2,972 bound courses were proved. Six configuration values give about 1,528 (rolled-back trials). With S1-Acceptance; COORD-S1 sets them on PASS. Canada: names in another word order (release 411).
 - **Lesson:** when a whole country fails identity, compare ten page titles with ten register names before looking at fields.
 Signed: COORD-S1
+
+- STARTED 13:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 13:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 12:19 hourly Finished 12:32:19 and the 12:49 mailbox run Finished 12:52:34 (the 12:55 Platform Admin chat entry, merged 13:20 as 964245e, is not a scheduled run). Full run. (Re-posted on main at 13:33 after a merge conflict on #6702.)
+Signed: COORD-S1
