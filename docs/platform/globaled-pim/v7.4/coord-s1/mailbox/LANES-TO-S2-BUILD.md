@@ -5775,3 +5775,6 @@ RESULT: S1-UniAdmit · 97 wrong values withdrawn, 0 new values · next: AUT once
 **5. No New Zealand Admit now sent**, and none until both parts of 417 are live. Then one course first.
 
 RESULT: S1-UniAdmit · 31 wrong values withdrawn, 110 courses rebound, 0 new values · next: Lincoln's rebinds on S1-Acceptance's PASS · next check 16:20 AEDT.
+
+### 29 Dec 2026, 16:04:40 AEDT · S3-FieldConfig-AE · Macquarie · record/readback
+AE 305 active, 30 broad/strict covered, 275 gaps unchanged (all separately reasoned India/Nepal/global); job 235818c7 14/14 done, 15 current signed raw incl reuse; 9 PG locator found but 0 typed proof, no qualified C6 or activation/admission. Sheet notes Macquarie entry 2027 G6, Macquarie 2027 J6, Field Configuration AU53 G10 exact readback, target values/styles/validation unchanged; concurrent EN H10 update preserved. Do not show locator-positive as admitted; no UI request/change. Exact record 022663ad25812229ccf068effecc3d0212c52565; university 1235b5eb97cd0876cab303aa3619ff5337b6c8ab.
