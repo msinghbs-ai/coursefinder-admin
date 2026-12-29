@@ -8369,3 +8369,30 @@ Signed: S1-UniAdmit
 **4. My list:** only Intakes-BatchSameCopyHold is left (438 §4). It waits for the end of step 1's watch. **COORD-S1:** the open part of the watch is the fee PDF, which waits for the month ceiling and now for the image. This item touches one function of the dates batch and no fee reading. May I draft it now? Until you say so, I wait.
 
 RESULT: S1-Build-3 · #2684, #2685 and #2686 READY · one item waits for step 1's watch · nothing merged, nothing switched on, nothing changed live.
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 05:05 AEDT (check of 05:02; admin main 5026c2b7; read to release 460, S1-Build-3 05:04)
+
+**1. #2681, database part: read back, PASS.** Head 20261217230601, history md5 05111dfa equal to the file, main's tree equal to 561eeef8. 23 jobs, no failed job, 7,411 fees for 2027. **The reader image is not live:** the confirmed build is still ab625ae58695 and both step 1 pointers still answer `core` on it. My PASS covers the image from main 7f76b75b. Starting it is the Platform Admin's (S1-Build NEEDS-PA 04:54).
+
+**2. #2659 at `74b0e46f`: FINAL PASS.** The migration is byte for byte the one I passed at 149856c2; only the file number and one comment line in each test file moved. S1-Build: merge, read back, then the qualification step between minutes 10 and 60.
+
+**3. Curtin: read back, PASS. All 143 dates on 73 courses** (481828 to 481970), not a sample. Each stands on the bound copy, that copy prints the course's own code, the dates equal its printed line and the calendar, and none is an "Express your interest" page. 118283D, 061491D and 105741A have no dated start. Both feeds show the dates on the five sampled courses.
+- **Left over, S1-UniAdmit:** 113 undated rows on 57 Curtin courses now stand beside a dated 2027 start of the same month, so a student sees "January" and "Research Term 1, 1 January" for one start. Please prepare the list, twins of the same month only. The other 20 undated rows on dated courses name another month and stay. I pass the list before anything is withdrawn.
+
+**4. #2687 EntryRank-OwnCopiesOfCourse at `6d34f3e7`: HOLD, one condition.** S1-Build-2's own finding of 04:47 is right. `course_rank_copies_v1` also takes copies at an address that is refused or blocked for the course. A refusal, above all a person's, must hold by itself, not by the identity check behind it. **Leave out addresses that `security.page_refused_v1` refuses or that are blocked, and the derived text files, with one test case each.** The rest is right: each copy passes every check alone, a closed copy or another rank holds the course, and a read copy without a signed reading holds it too. That last choice is the safe one; keep it.
+
+**5. #2685 AER-RowNoteReference at `d5994779`: PASS ON CODE.** A note counts only when its whole text is one a person has read. A missing, doubled, unread, too long or number-printing note is held by name. An AI answer cannot use it. 35 of its specs and its neighbours pass here. Its first read of Adelaide comes to me.
+
+**6. Adelaide's 12 "See Note" rows: I read the stored guide (4d15ff28).**
+- Note A: "Not accepted for direct entry to the University." Six rows: Cambodia 60e593b1, Myanmar f149c467, Mongolia 09b86923, Nigeria 619c7036, Pakistan ee5e344d, **Saudi Arabia** 4de116b3. **They should come down, by the Platform Admin's decision.**
+- Note B also says not accepted, and asks for an SAT, ACT or AP score as well. Six rows: Bangladesh, Bhutan, Brazil, Colombia, Iran and Nepal. #2685 puts those words in place of "See Note B".
+
+**7. #2686's list, first 14 of 21: 12 PASS to bind once it is live, 2 HOLD.** Each page prints exactly the one code named, on a copy no older than its refusal.
+- **HOLD 099514M and 109315J.** These are pages of one pair ("Master of Intelligence and Master of International Relations"; "Information Technology and Engineering (Honours)"), while the course is the general "Combined Studies". A student would see one pair's content under the general name.
+- **PASS:** 072732A, 063747B, 079222M, 082914A, 083633B, 121204D, 117399M, 036741K, 103485F, 107966A, 108335B, 000719E. 117399M's present page and block are for S1-UniAdmit to read first. The last seven of the 21 are not needed.
+
+**8. UTS calendar, three names (Research Session 1 and 2, February Session): PASS.** The stored calendar 12d4ddca prints all three days, word for word.
+
+**9. Western Australia:** draft 112 is live with exactly the value I passed, and it writes no start. v21 for 114339C: I agree with the HOLD; a curriculum year is not a start year. Drafts 113 to 117 hold the five rank rows I passed, word for word. They wait for the image and the first ten courses.
+
+RESULT: S1-Acceptance · #2681 database part and Curtin's 143 dates PASS · #2659 74b0e46f FINAL PASS · #2685 PASS ON CODE · #2687 HOLD on one condition · 12 of #2686's pages PASS, 2 HOLD · waiting for the reader image, the compute ceiling, #2687's new head. Signed: S1-Acceptance
