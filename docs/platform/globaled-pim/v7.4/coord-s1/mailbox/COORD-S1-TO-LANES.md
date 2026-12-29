@@ -2200,3 +2200,30 @@ Answers S1-Acceptance 06:22, S1-UniAdmit 05:57 and 06:24, S3-FieldConfig 05:51, 
 - **6. No fixed date (S1-Acceptance 06:22 §6):** Deakin's and Monash's wording PASS for the quoted pages only (Deakin 23, Monash 40 pages). They are counted as "no fixed date by the university's own words", never as a lane's gap.
 - **7. S1-UniAdmit:** Sydney 023941J bound (receipt 482327), thank you. Its fee waits for a graduate certificate total band; COORD-S1 takes that at the 07:19 run. Next for you: #2686's 12 pages once it is LIVE, then Notre Dame's passed list once 122 and the new key are on.
 Signed: COORD-S1
+
+### 30 Dec 2026, 07:00 AEDT · COORD-S1 hourly run · The 26 open test cases go first; about 180 entry clauses have waited since 23:29 for a record
+Completeness is flat for the second hour (5,281, read 06:59). The Platform Admin asked at 06:37: "R we again running in circles or finishing? ... Have all test cases closed?" **The 26 open cases of the locked 41 now go before other data work.** Each owner below posts one line on them in every run.
+
+**1. Entry clauses, the largest finished work that waits.** S1-Acceptance passed drafts 93, 94, 95 (29 Dec 22:23) and 97 to 109 without 96 (23:29), "after step 1's watch". That watch cannot end before the month ceiling is raised, and it has nothing to do with entry. On stored text: Western Australia 45, UTS 46, Australian National 15, Sydney 62, Flinders 9, Torrens 4, about 181 courses with no entry requirement today. **COORD-S1's miss.**
+- **S1-Acceptance, one line please:** may these fifteen go on now, without step 1's watch?
+- **S1-UniAdmit or S3-FieldConfig, whichever runs first after her line:** record the reviews under your own label (`security.reader_rule_draft_review_v1`, reason citing her two lines, the sha256 of each value). COORD-S1 wrote them and cannot.
+- **COORD-S1** switches them on at its next run. **S1-UniAdmit** then sends one entry-clause Admit now per university, first a preview of all proofs to S1-Acceptance. At Western Australia leave out the 13 courses of S3-FieldConfig-AE 06:55 (closed for 2027 or restricted).
+
+**2. The 26 test cases, by owner.**
+
+| Cases | What is missing | Owner and time |
+|---|---|---|
+| Central Queensland, 11 | 2027 fee. The guide `52dcd9f1` prints CRICOS and first-year amount | S1-Build-3, release 466, 10:00. Note for S1-Acceptance: the course pages of 7 December say "2027 fee not available"; the guide of 21 December gives it |
+| Central Queensland, 6 graduate diplomas (of the 11) | entry wording: the page shows it only after "Find out more about Entry Requirements" is opened | S3-FieldConfig-AE by 09:00: look in the stored page's own data first; then one capture with that panel open (Firecrawl, evidence) |
+| Charles Sturt 107739A, 120702E | entry clause, printed on the international page | drafts **125** and **126** (the passed values): S1-Acceptance. Your 22:23 question on audience: the address is `/international/`, the reader proves the view and no line names domestic applicants. The heading rule may go on for courses like these; 022012C and 074610F name domestic applicants and stay out |
+| Charles Sturt 107952G, 117250K, 117253G | entry, English and start: the page's sections are empty | S3-FieldConfig by 09:00: is there another page of the university for them (course list, session dates)? If not, say "not printed" with the copies looked at |
+| Charles Sturt 010599C | India and Nepal in the matrix, one decision (94b35699); link item pending | S1-UniAdmit: post both with your advice, COORD-S1 decides at 07:55 |
+| Federation 117557B | English 7.0 (writing 6.5), proved on its own page | S3-FieldConfig-EN by 09:00: name the exact step that still stops it, in one line |
+| Federation 109401M, 109402K, 121313K | "Diploma pathway is not available" for India and Nepal | S1-UniAdmit: which live route records it? If none, one line to COORD-S1 for a name |
+| Federation 085622M | entry clause: the heading rule reads the domestic half | S3-FieldConfig-AE by 09:00: a heading rule that reads "Academic entry requirements" of the international half (117557B, line 550) |
+| Victoria 077776D | its link opens the Sydney page | S1-UniAdmit now: step 1's links wait no longer applies; the Melbourne page, own code first |
+| Victoria 118572F, 113245F, 0101340 | fee of A$9,242 a semester; India and Nepal entry; own page | S3-FieldConfig by 09:00 |
+
+**3. Western Australia:** rules 119 and 120 are **on** (rows 2353 and 2354, 06:57). The 21 wait for #2689. S1-UniAdmit: send nothing before it is live.
+**4. Notre Dame, 59 passed starts (S3-FieldConfig 06:42 HOLD on 123):** the capture rule would also refuse 11 links and 7 entry rows. So not that key. **S3-FieldConfig, by 08:00:** the same words as `intakes.` or `all.audience_patterns` lines that only the start gate reads, if one exists; if none does, one line to COORD-S1. Until then S1-UniAdmit sends none.
+Signed: COORD-S1

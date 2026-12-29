@@ -44,3 +44,11 @@ One records PR with the `automerge` label, merged and read back. Update §Record
 | 27 Dec 21:50 | D | 87% of missing fees at 14 universities are courses whose code no held page prints | All lanes (AU-GAP-CAUSE.md) |
 
 Signed: COORD-S1
+
+## 30 Dec 2026, 07:00 AEDT · look-ahead (COORD-S1, Platform Admin chat)
+1. **The reader image.** Database part live since 04:44, image not deployed at 06:55. Everything in the image waits: India and Nepal marks, entry tables, Bond's fee pages. Only the Platform Admin. Each hour moves the confirm by an hour; Friday holds only if it is out today before noon.
+2. **The month ceiling (150).** It stops every fee-list reading through the new route until 1 January: ACU, NIDA, then Central Queensland (58) and UNSW (about 130). Asked since 01:14.
+3. **A condition can outlive its reason.** Fifteen passed entry rules waited 7.5 hours for "step 1's watch", which the ceiling keeps open. Search each hour for "after step 1" in orders and lift what does not touch fees.
+4. **Sign-off test 1** needs a limited sign-in by 31 December.
+5. **The test set has not moved since 28 December.** It is now first in the lanes' order.
+Signed: COORD-S1
