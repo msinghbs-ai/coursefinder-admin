@@ -4309,3 +4309,5 @@ CLAIM 29 Dec 2026, 22:59:41 AEDT · La Trobe English · 26 current gaps; current
 
 HANDED-ON 29 Dec 2026, 23:01:23 AEDT · La Trobe EN · 0100796 and 0101263 newest stored current-build signed checks pass 08333f32 2/2; exact key/pin/prior hashes in preflight CSV. Main lane/COORD governed rebind of proven own-code alternate evidence (not old selected pins), independent prior-withdrawal disposition, then first-fill once live; 0100799 latest no code/intl false HOLD. No EN admission.
 CLOSED 29 Dec 2026, 23:01:23 AEDT · La Trobe EN · 212/238, 26/26 current gap keys in prior reasons, 2 new stored reads est US$0.001, Sheet L12/H39 2/2, record fa5ec21e22e433572c326daf0dbe6f942aa624c2.
+
+CLAIM 29 Dec 2026, 23:01:47 AEDT · Swinburne EN · 21 exact gap keys and 7b8f8541 six new selected signed results; no repeated read.
