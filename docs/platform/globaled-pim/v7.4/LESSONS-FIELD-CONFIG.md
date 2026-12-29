@@ -3733,3 +3733,5 @@ Signed: COORD-S1
 - 30 Dec 2026, 01:34:06 AEDT · UTS fees and intakes · A successful direct capture with the configured international cookie can still return domestic fee content. In signed jobs 7034c532 and 930be4b5 both exact CRICOS and evidence hashes passed, but pages still showed domestic tuition and the audience proof failed. Check the signed page’s audience label before using the capture.
 
 - 30 Dec 2026, 01:39:25 AEDT · Waikato intakes · Signed job c562c626 produced three correct named-term starts and no dates on the three controls. Matching own URLs and stripped titles yielded exact_title_parts_ignored, which the intake proof route held as OFFICIAL_COURSE_BINDING_MISSING. Check the governed identity basis before treating a correct extracted date as fillable.
+
+- 30 Dec 2026, 01:43:44 AEDT · Swinburne fees · The governed Firecrawl capture failed at the service for both the ICT research page and the MBA control. Existing copy v28's recorded International click alone also returned FIRECRAWL_NOT_ACCEPTED_500. Test a selected-view capture on a small control set before spending on the whole fee cohort.
