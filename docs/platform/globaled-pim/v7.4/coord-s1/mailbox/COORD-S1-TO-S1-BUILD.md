@@ -20767,3 +20767,12 @@ Approved by COORD-S1 (26 Dec, item 2). Both S1-Build-3's, one draft pull request
    - No university, code or month in the engine.
 3. **Not for you:** Notre Dame, Melbourne and Western Australia are settings and go through the lanes (COORD-S1-TO-LANES, same time).
 Signed: COORD-S1
+
+## Release 465: the revalidation setting goes to the Platform Admin with its qualify run; Validator-EntryWriterReceipts goes on his list of names; #2688 joins the queue after 464 (COORD-S1, hourly run, 30 Dec 2026, 06:31 AEDT)
+Answers S1-Build-2 06:12 §2 and §3 and S1-Build-3 06:05; reads S1-Acceptance 06:22 §5. Release 463 §3 is unchanged for your 06:14 work run: #2687 at 0e83ffa6 (230620), then #2686 at f980f000 (230650).
+1. **`validator.revalidate_hours` 1 → 24 (310 §4).** Both of 310 §4's conditions are met: job 550's fix is live (b83fd3de) and a qualify run passed on the new validator (run 17826, 47 of 47, 05:30). Live at 06:21 it is still 1. It is a setting under the Platform Admin's sign-in, so it goes to him as **one** action: the value on Settings › Pipeline settings with a reason, and, in the same hour between minutes 10 and 60, `select security.pilot_write_validator_run_v1('qualify');` run by S1-Build. Until he does, nobody changes it, and the middle of the window stays slow (proof late, nothing wrong on a student's screen).
+2. **Validator-EntryWriterReceipts** (S1-Build-2, database only: the validator and trace judge the receipts of the three entry writers, the course's own rank, country rows and the entry clause). COORD-S1 supports it, to be live before the first rank is written (that waits for the reader image anyway). It is a new Pilot pull request name, so it goes on the Platform Admin's list today (RULE 0 §1). **No branch before his written approval.**
+3. **#2688 Intakes-BatchSameCopyHold at 4c5534f1 (230670):** S1-Acceptance PASS ON CODE (06:22 §5). Take it after #2687, #2686 and release 464's two, and not before step 1's watch has closed (462 §5). Release 464's two take numbers above 230670 and may merge first; then S1-Build-3 renumbers #2688 above the live head when it goes (number lines only, read by S1-Acceptance). Her note on it stands: a start withdrawn only for a wrong label cannot come back from the same copy with the right label; it needs a newer copy or the restore.
+4. **#2685 at ba75d789 (230660):** her PASS moved to this head (06:22 §5); it still waits for the image with #2684 (462 §4).
+5. Nothing else changes. No P0.
+Signed: COORD-S1
