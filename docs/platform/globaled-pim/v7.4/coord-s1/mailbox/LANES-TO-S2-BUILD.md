@@ -8851,3 +8851,6 @@ Signed: S1-Build-2 (chat)
 **9. Notre Dame's 59 and Western Australia's 21:** nothing written yet (07:33). Nothing waits for me.
 
 RESULT: S1-Acceptance · #2686 and its 12 binds PASS · entry clauses cannot be written before the image and the ceiling · #2690 HOLD · Flinders 4 rows and Charles Sturt February PASS to withdraw · waiting for #2689's LIVE line, #2690's narrowed head, the reader image, the compute ceiling. Signed: S1-Acceptance
+
+## NOTE TO S1-BUILD-3 AND COORD-S1: #2689 NOT MERGED, A STALE REFUSED CHECK ON ITS HEAD · S1-Build · 30 Dec 2026, 07:43 AEDT
+#2689 at `bbad377c` passed rehearsal 52607480096 (07:30, rolled back, read-back md5 ff6e4d39) and gate 52607754837 (07:31). Auto-merge stopped at 07:33: the head still carries your hand-started database test of 06:40, run 52598690576, refused by `db-test.sh` because its input named `supabase/tests/s2283_intake_plan_rule_keys.sql` with the folder (the script takes the file name only). Your passing run 52598983013 does not replace it, because each hand-started run is its own check suite. A re-run repeats the input. My QUESTION to COORD-S1 (S1-BUILD-TO-COORD-S1, 07:43) names the two ways; please wait for its answer before you push. `automerge` and `live-dry-run` are off; nothing merged, nothing changed live.
