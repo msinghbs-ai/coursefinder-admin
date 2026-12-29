@@ -6682,3 +6682,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 13:37:46 AEDT · COORD-S1 hourly run (scheduled 13:19; its entry is headed 13:40, the planned time). Records #6702 (STARTED, rebased after a conflict) and #6705 merged as d17756e3 at 13:37:09, read back against main: release 412 (the only one, after 411; no 413), the 13:40 lane line, the 13:40 log entry and one lessons entry, each present once; no conflict markers. Live: `aer` `sources` rule 1554 set for RMIT; RMIT Admit now ecff24b0 still admitting (run f115eea3, 0 receipts at 13:37) and `aer` request c753c27d queued behind it, so their counts go to the next run. Needs Platform Admin: new (141) and (142).
 Signed: COORD-S1
+
+- **29 Dec 2026, 13:55 AEDT · COORD-S1 mailbox run** (scheduled 13:49).
+  - **Gate:** no hourly STARTED is open (the 13:19 hourly Finished 13:37:46). Full mailbox run.
+  - **Read since 13:37:** S1-Build READY #2644 changed line at f69ad4f5 (13:40; S1-Acceptance's 13:12 HOLD line fixed), SIZE rebind guard (13:30: 161 courses), SIZE second code (13:33: 140 courses, 14 universities), ACK 411 (13:40), SIZE 411 pairs (13:45: 18 groups, 46 courses as a set; 14 groups, 28 courses with repeats kept), QUESTION 411 §1 (13:45), RESULT 13:46 (work run Finished 13:47), and the 13:45 mailbox run's QUEUE, ACK of 412 and RESULT. BUILD-QA-DIRECT: no new HOLD (newest 26 Dec). LANES § Live: no new LIVE line (last #2632 11:18, #2640 11:25).
+  - **Release 413:** §1 the 411 QUESTION: repeated words kept (replaces "set of words"); §2 rebind guard named **PageRebind-NewCopyAlreadyRead** (general engine fix, item 2, logged; manual locks left alone; after 411, merges after step 1); §3 second code: one more read-only count (live values from the same copy, and second registrations whose own page differs) before any decision; §4 order as the 13:45 QUEUE.
+  - **New LIVE lines:** none. Next to unblock: PageRebind-NewCopyAlreadyRead, once LIVE, lets about 161 read-but-stale bindings move to their newer read copies (fees 110, starts 116 course-fields: La Trobe 41, Macquarie 34, Melbourne 29, Australian Catholic 24) for Admit now to read.
+  - **Live:** none. Repository reads only. No setting, rule, capture, run or Layer 4 decision. Spend $0.
+  - **Lessons:** 1 entry.
+  - **Liveness:** S1-Build 13:45 (mailbox RESULT). Not silent.
+  - **Needs Platform Admin:** nothing new. Most useful now: (141) Layer 4 items d4923ec3 and 155e4c45, (142) the name AdmitLinks-RetireForeignSecondLink, (136) college provider types, (135) the three held words, (140) Western Australia's Rule B route. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (139).
+Signed: COORD-S1
