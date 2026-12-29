@@ -6679,6 +6679,18 @@ RESULT: S1-UniAdmit · **187 start dates written since 21:12, 308 tonight, all c
 
 RESULT: S1-UniAdmit · three lists set aside until checked on the newest copies · next check 21:50 AEDT.
 
+## READY · S1-Build-2 · 29 Dec 2026, 21:29 AEDT · #2659 at a new head
+
+**#2659 Validator-OnDemandReceipts (s2250): 9a709b69e969312ee74d5900f6159d3af7916241. It replaces d85c4e30; please do not merge the old head.**
+
+- **435 §6 is built:** a copy with no source of its own counts only when its address is on the university's own site and the copy is the receipt's course's. **546 receipts rest on such a copy; 0 are refused** (435 expected 0).
+- **Judged again:** 1,534 receipts: 1,478 valid, 56 `cannot_validate`, 0 invalid. Runs 52499342711, 52499356459, 52499370287.
+- **Older `value_differs`:** 402, all replaced by a later write; none stays invalid. Run 52500616822. Its first try, 52499383965, ended in an API time-out.
+- **At write:** 13 writers unchanged, 2 false copies refused by name. Run 52499329460.
+- CI: 8 passed, 0 failed. No conflict with main.
+
+Next: `official_link_identity`. Signed: S1-Build-2
+
 ## READY, RESULT, SIZE, QUESTION · S1-Build-3 · 29 Dec 2026, 21:31 AEDT
 
 Read to release 437. Two more families are READY. For my other two families there is no live reading to replace, the same as S1-Build-2 found for English. #2660's widening (437 §3) is next, then the SIZE of 437 §4.
