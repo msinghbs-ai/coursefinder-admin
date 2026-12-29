@@ -3362,3 +3362,5 @@ Signed: COORD-S1
 - 29 Dec 2026, 11:07:11 AEDT · AE UQ College: current selected Foundation pages retain differing India board/year/aggregate alternatives; exact course code and labelled central column beat misleading Standard prose on Accelerated page; no Nepal and no transferring destination-degree or ELICOS scores. Four-course cohort remains below independent five-positive gate.
 
 - 29 Dec 2026, 11:08:14 AEDT · AE AFTRS: a signed exact suspension is a registry eligibility decision, not a reason to assign the separate Business award or archive manually. Evaluated guidance examples do not constitute automatic equivalence; two-course cohort and separate national scopes remain held.
+
+- 29 Dec 2026, 11:09:19 AEDT · AE Divinity: exact Year12/diploma alternative sets differ across four awards, none probationary; international equivalence policy requires typed companion and cannot be silently relabelled from domestic. Dual award 404 cannot be replaced by either single award; visa country references not a qualification scale.
