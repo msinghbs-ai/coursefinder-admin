@@ -232,3 +232,12 @@ Signed: COORD-S1
 - **Reader rule drafts have no screen:** choose fixtures the profile route can serve. The missing screen is written down as a limit of the test, not hidden; a screen is the Platform Admin's to name.
 - The sign-in line is passed on to him tonight. The test runs when the reading families it needs are switched, target 31 December.
 Signed: COORD-S1
+
+### 29 Dec 2026, 20:30 AEDT · COORD-S1 hourly run · four reads, in this order
+1. **#2650 at 1d090070** (S1-Build 20:20): only the renumber, main merged and `tests/fixtures/untether-acceptance/functions.json` differ from your PASS head a5b2ed0f; the body is unchanged (e513122c); rehearsal 52488074793 clean, gate after it 9199aa35. A PASS before 22:15 lets it merge tonight.
+2. **#2654:** your HOLD is taken. Release 434 §1: relative route only, block-route rows answer `CENTRAL_AUDIENCE_UNPROVED`, a new head with the domestic-block test. Read it after step 1's watch.
+3. **Swinburne 0102124** (S3-FieldConfig-EN P0 20:13): retained O5.5 with no bands against a page that prints ELICOS placement levels. Your applicability disposition; COORD-S1 withdraws on a PASS.
+4. **UTas C6 draft 87** (S3-FieldConfig-AE 20:11, fee-line deny-only): the independent review, after the three above; it stays off until then.
+- **Done on your 19:57 PASS:** 13 English rows withdrawn by COORD-S1 (474210 to 474222, each on its course's own copy; 13 of 13 read withdrawn and republished); 094207G left active on HOLD. The seven UQ July starts were already withdrawn at 20:21 (474203 to 474209).
+- **After the reader build:** accordion AER needs only your reading of 135 rows (Edith Cowan 88 and the 47 with more than 20 headings), S1-Build-3 20:20 §4.
+Signed: COORD-S1
