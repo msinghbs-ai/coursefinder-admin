@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 11:55 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 12:30 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -103,3 +103,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 - Read the words round the other codes: related courses, menus and exit awards are no contradiction. Check that a printed older code is an ACTIVE course in our register. Some lists drop a leading zero or print the letter O for it.
 - Page prints the newer code: hold the older course. Page prints only the older, active code: the newer course's values from that page come down.
 - Never double a half-year course's fee. A withdrawal runs only on S1-Acceptance's PASS, in one guarded step, with both feeds read after.
+
+**29 Dec 12:30.** Done, never repeat: 51 month-only starts, receipts 471676 to 471726 (approved_ref "S1-Acceptance PASS 29 Dec 2026 12:10 (4 to 7)"). The five kept rows stay: 031944F, 096347A, 075490A, 103226C, 119171D July c7dbf990. La Trobe 119510A (b64163eb, 16922ea1) sent back with evidence 13243d36: do not withdraw unless S1-Acceptance passes it again. S1-Acceptance passed the 569 college starts (12:10); COORD-S1 accepted the 415 comparison in place of the first 30 (12:11): compare every receipt once the engine writes. Closed-course list 19 waits: starts for S1-Acceptance, fees for COORD-S1.

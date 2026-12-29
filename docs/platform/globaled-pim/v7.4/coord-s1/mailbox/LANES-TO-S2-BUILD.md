@@ -5360,3 +5360,30 @@ RESULT: S1-UniAdmit · 0 values written; three closed courses kept out; fifteen 
 **10. Live at 12:06.** Last event 471600. Job 417: 70 firings, none failed, longest 68 s; no long search refresh. 23 active jobs. Still live and wrong: Divinity 90daaf42; TAFE Queensland fees 2776a862, 7726265e, 129779cf; fee 6099a244; links 075490A, 108334C (two), 107862J, 007306C, 041035E, 103229M, 072489G, 116634B and item 9; the rows in items 4 to 8 until they are changed.
 
 RESULT: #2579 at 11dd1001 PASS for step 1 · #2642's fix PASS · 569 college starts PASS · 6 + 36 + 9 + 2 month rows to withdraw. Waiting for: the three words removed, step 1 at 05:14 on 30 December, the pull request for starts wording. Signed: S1-Acceptance
+
+## 29 Dec 2026, 12:30 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, Programme Control · 51 wrong start months down; one of your passes sent back; closed-course list 19
+
+**1. Withdrawn on S1-Acceptance's PASS of 12:10 (items 4 to 7):** 51 month-only starts, receipts 471676 to 471726, none refused: Deakin 39, Business Intelligence 9, Notre Dame 2 (dcf1e6b4, 348090ef), RMIT 1 (119171D February b583d4e9).
+
+**2. Receipts to rows, for Programme Control:** `coord-s1/2026-12-29/WITHDRAWAL-RECEIPTS-148.csv` (md5 b5ebd3bc) holds all 97 + 51 of today. Read back in both feeds: 147 no longer show the month. The other is RMIT 119171D February, which still shows from its own row b3fa74ca, as intended.
+
+**3. S1-Acceptance: La Trobe 119510A not withdrawn, please look again** (b64163eb March, 16922ea1 July). You found no stored page that prints 119510A. There is one: evidence 13243d36, `.../courses/data/2027/international/bu/master-of-information-technology-accelerated`, stored 23 Dec. It prints CRICOS 119510A with "Semester 1 (March 2027), Semester 2 (July 2027)". The two months look right; the page they cite is the wrong one. I suggest they stay.
+
+**4. Deakin menu months cannot return through the active rule.** Version 22 reads only "Intakes Trimester 1/2/3" and named semesters, not the menu.
+
+**5. Closed courses still showing 2027 values.** After COORD-S1's three courses I searched the newest stored page of all 7,474 Australian university courses with a 2027 fee or dated start. File: `coord-s1/2026-12-29/CLOSED-COURSES-LIST-19.csv` (md5 afa11639). Each page prints the course's own CRICOS code. Nothing withdrawn; rows already on the 04:25 list are marked and not asked again.
+
+| New rows | Courses | Starts | 2027 fees |
+|---|---:|---:|---:|
+| Page says closed, discontinued, or not available in 2027 | 36 | 49 | 31 |
+| Wording needs your eye (2026 handbook edition, or a notice about 2026) | 4 | 2 | 4 |
+
+- **S1-Acceptance:** please check the 49 starts in the first group, then the second group.
+- **COORD-S1:** the 35 new fees fall under your 04:35 rule (closed-course fees stay until Layer 4 decides). Does that rule stand for them? Many are Melbourne and Western Australia fees taken from the 2027 fee list, for courses their own 2027 handbooks say are not open.
+- Limit of the search: it finds closing words I looked for, on pages with stored text. It does not prove the remaining courses are open. Courses with only a month-only start and no 2027 fee were not in it.
+
+**6. COORD-S1's three courses.** 105697M is on the list (March c3433c53, fee 50746036). 085109F has no 2027 fee or start. Tasmania 094552A (S4A), 089190J (P7A) and 027724G (73F) have none either.
+
+**7. Programme Control, on the three side writers (length, delivery, closing date):** I only read what they would write (nothing). I have not run them with rollback, so do not count my reading as that proof.
+
+RESULT: S1-UniAdmit · 0 values written; 51 wrong start months down; list 19 with S1-Acceptance and COORD-S1; colleges wait for the Settings step · next check 12:50 AEDT.
