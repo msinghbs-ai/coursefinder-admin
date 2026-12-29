@@ -3422,3 +3422,5 @@ CLAIM 29 Dec 2026, 11:07:37 AEDT · Australian Film Television and Radio School 
 
 BLOCKER · AFTRS 096795K wrong selected Business title, signed MAS 2027 suspension; registry/UniScout eligibility owner, no manual archive. 108903H B6 typed alternatives/small-cohort approvals pending.
 CLOSED 29 Dec 2026, 11:08:32 AEDT · AFTRS 2 active, 2 broad/strict gaps, 6 reasons, gain 0, A47:L49/G56 verified, record 14ecc3e237624d6feae6fe17219e23fa2ec99590 · next University of Divinity
+
+CLAIM 29 Dec 2026, 11:08:40 AEDT · University of Divinity · academic entry IN/NP/global only; fresh selected signed evidence + scope sheet audit
