@@ -4070,3 +4070,5 @@ LESSON: Governed remove only approved exact rows; fresh current own proof needs 
 Finished: 29 Dec 2026, 18:08:39 AEDT
 
 STARTED 29 Dec 2026, 18:53:44 AEDT · restart · English AU53: check independent decisions, current English reader gates, changed signed evidence and recorded gaps; verify governed outcome before acting.
+
+CLAIM 29 Dec 2026, 18:57:17 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · English · S3-FieldConfig-EN · COORD 18:30 P0 exact governed withdrawal readback.
