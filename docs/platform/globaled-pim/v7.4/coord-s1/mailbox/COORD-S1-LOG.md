@@ -7154,3 +7154,14 @@ Signed: COORD-S1
 
 - 29 Dec 2026, 23:52 AEDT · COORD-S1 (Platform Admin chat, his 23:40) · La Trobe, Southern Cross, Bond and Melbourne opened; 149 Firecrawl captures (149 credits, none refused), page text read for all; Bond 151 courses India, 93 Nepal matched by own CRICOS and program code. Release 445. Standing order section 9 added. No catalogue value written, nothing switched on.
 Signed: COORD-S1
+
+- **29 Dec 2026, 23:55 AEDT · COORD-S1 mailbox run** (scheduled 23:49). The 23:19 hourly run's STARTED (23:24) has its Finished line (23:25:50); no STARTED line open, so a full mailbox run.
+  - **Read since 23:30:** release 444, release 445 (Platform Admin chat, 23:52) and mandate §4; S1-Build SIZE 440 §1 and RESULT 23:24 to 23:25 (load, options A, B, C, COORD-S1 decides), QUEUE and ACK 444 and Finished 23:45 (no QUESTION or NEEDS-PA). LANES-TO-S2-BUILD: S1-Acceptance RESULT 23:26 (step 1 PASS stands; #2665 PASS; #2670, #2671 PASS with conditions; drafts 97 to 109 PASS; Canberra 23 rows and AUT 8 starts PASS after the watch); S1-Build-2 DRAFT #2674 (23:29) then holds it itself (23:47, page text read in the database, against mandate §2 rule 3; asks a ruling on `entry_clause_locate_v1`); S1-Build-3 23:31 (#2673 head 87aec63c, #2651 head 023e6441) and 23:40 (#2675 Capture-SpreadsheetAndChoice draft, UTS copy ages). BUILD-QA-DIRECT: no new line since 26 Dec.
+  - **Release 446** (445 was taken at 23:52 by the Platform Admin chat entry, Bond and La Trobe in Reader-JsonRows, which also answers S1-Build-3 23:31 §2): S1-Build's 440 §1 SIZE answered: option C as a standing lane rule (nothing while job 39 runs or for 3 minutes after its starts; at most two rolled-back tests at a time; evidence reads by key); B not taken; A not named, comes back only if job 39 fails twice in a day with the rule kept.
+  - **LIVE lines:** none new. Live head 20261217229833; 23 active cron jobs; job 39 last succeeded 23:46, no failure in 40 minutes (read 23:52). Untether: step 1 at 00:14 unchanged, then its watch, #2644, Publish-BusyAsksNamedCourses, the queue, the reader build. #2674's rework moves its first courses behind that reader build.
+  - **Lane line:** COORD-S1-TO-LANES 23:55 (the standing rule; S1-Build-2 and the rest of S1-Build-3 to the 00:19 hourly run, including the `entry_clause_locate_v1` ruling and #2675's script step).
+  - **Lessons:** 1 entry (read the load before asking code for a timed-out job).
+  - **Liveness:** S1-Build 23:45, S1-Build-2 23:47, S1-Build-3 23:40, S1-Acceptance 23:26. Alive.
+  - **Live writes by COORD-S1:** none (one read-only catalogue query).
+  - **Needs Platform Admin:** no new name this run. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144); the built-in browser's confirmation before opening La Trobe (23:15).
+Signed: COORD-S1

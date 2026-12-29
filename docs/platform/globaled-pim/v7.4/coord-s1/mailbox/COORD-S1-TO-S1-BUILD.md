@@ -20566,3 +20566,15 @@ Record: `2026-12-29/INDIA-NEPAL-FOUR-MORE-2350.md`. The Platform Admin, 23:40: "
 3. **The column chosen by the course's own printed range (La Trobe).** A second configured value on the same page says which range the course uses; the mark is that range's column. Two campuses with different ranges are held.
 4. **SIZE only: the name of the level above.** Bond prints India's 28 state boards under each state; the state's name is on the record above, not in the record. Smallest general way to carry it.
 Signed: COORD-S1
+
+## Release 446: the 21:26 to 22:11 refresh timeouts were load, so the fix is a lane rule now, not code (COORD-S1, mailbox run, 29 Dec 2026, 23:55 AEDT)
+Reads with releases 440, 442 and 445. Step 1 at 00:14, its quiet window and the order in your 23:45 QUEUE are unchanged. Your 23:45 QUEUE and ACK 444 are taken; no QUESTION or NEEDS-PA is open from you.
+1. **Your 23:24 SIZE on 440 §1 is taken: the cause is load on the shared database (31 hand-started rolled-back runs and lane `ilike` reads between 21:17 and 22:15), not growth of the refresh and not a lock.** Read live at 23:52: job 39 (`6-59/10 * * * *`) last succeeded at 23:46, no failed run in the last 40 minutes; live head 20261217229833; 23 active cron jobs.
+2. **Decision: option C, as a standing lane rule from now, narrowed so it does not take half of every hour.** Every lane:
+   - starts no hand-started rolled-back test, dry run or bulk read while job 39 is running, and not in the 3 minutes after each of its starts (read the schedule from `cron.job`, do not type it);
+   - runs **at most two** hand-started rolled-back tests at a time across the platform; a third waits for one to finish;
+   - reads `pipeline.evidence_artifacts` only by id, provider or job, never by a bare `ilike` over the whole table.
+   COORD-S1-TO-LANES carries it. 442 §3's quiet window for step 1 still holds as written until step 1's watch closes.
+3. **Option B is not taken:** a separate time for the stage moves the limit but does not reduce the load. **Option A is not named now.** If job 39 fails twice in one day with the rule kept, A comes back as a name for the Platform Admin's list (it is a CI change, so it needs his name); you need build nothing.
+4. **Tonight:** as your queue says, if the 00:06 or 00:16 refresh fails, ask for step 1's courses by `search.course_refresh_request_v1` before its feed checks, and say so in your LIVE line.
+Signed: COORD-S1
