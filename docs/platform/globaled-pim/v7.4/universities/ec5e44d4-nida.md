@@ -40,3 +40,14 @@ Sheet A68:L70, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, m
 | 083696J | 6ea9142c-c208-437d-b34a-2627167d3dac | 7baf1257-6e63-4516-a078-3309084e59ba / eba112a6-8765-4dc0-923e-fe3f613e8293 | Own current Acting course raw/fields null; exact 2027 regulation O7/all6 plus central source not typed/bound. |
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+
+### 29 Dec 2026, 11:06:04 AEDT · AE selected-source delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 11:06:04 AEDT · AE 10 active, 3 broad/strict gaps; 30 separate scope reasons verified; 25 strict signed active. No AE module or matrix. No source/pin advance since 28 Dec 06 UTC; 25 strict signed rows, no single-code identity conflicts.
+
+- 078252B · 62618931-fb41-4907-bdb2-4090926148c7 · 3c6278dd-1750-422d-9cc9-73c4a776001d / 9055e4df7db15629aee08c9f000ee412ff70afe5bb9a8427e9eef68eff695df9 / f24080db-e5f1-425d-8c23-d824779c6935
+- 078253A · b6f68d30-92db-4aa9-9134-6517b3dfa551 · b1032cd1-eb8a-4b06-8d3a-406de1732914 / 94f79c5dfca2222920a31a949c656f3a137dd835fd1fe8f80e8e00317d8d4ecf / 37af65d8-09d4-4efc-bdfb-c11d9a496b1e
+- 083701F · 984379a4-aa9e-4131-966e-a6a5a3a08bfd · 6ba4767e-88cd-4fea-aa07-0be54c6ea670 / ca29748a3680b0fc4bacf9677d3f23c0e9b56a59d50d82a4ab19194802ada135 / f24080db-e5f1-425d-8c23-d824779c6935
+
+078252B and 078253A both print the two distinct duration CRICOS in the international Study Abroad block; home institution approval and portfolio application evidence is not a degree score. 083701F prints own code; earlier exact 2027 regulation 38bec537 retains HSC/equivalent, international age18 before commencement and project/interview; do not fabricate a numeric country threshold. IN and NP independently absent; no active AE module. B6 S1-Build/independent acceptance: typed country/companion/compound admission route not LIVE; retry after release and exact clause proof. Sheet A71:L73/G54 native value/format readback true; no visual render. No production mutation, jobs or spend.
