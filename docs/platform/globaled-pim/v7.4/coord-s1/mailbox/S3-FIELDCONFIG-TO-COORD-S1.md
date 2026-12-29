@@ -6582,3 +6582,5 @@ STARTED 30 Dec 2026, 00:44:40 AEDT · restart · Check the step 1 watch and resu
 - Register notes added and read back in UTS 2027!J13 and Field Configuration AU53!I20. Lesson added to LESSONS-FIELD-CONFIG.md.
 
 RESTART LINE: UTS | intakes 084099M and 084259M | v39 active; #2671 pending | 4fa4bbb0 and c6be3a6a held | Step 1 independent read-back | capture the two selected international views, run signed fields and text, then send hashes to COORD-S1
+
+STARTED 30 Dec 2026, 01:29:20 AEDT · restart · Check step 1 and continue the Waikato, UTS and fee checkpoint.
