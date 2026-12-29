@@ -9225,3 +9225,14 @@ Each is one migration above 20261217230690; pre-flight and specs pass on these h
 **2. Release 478 §5: thank you, Identity-CampusBlockOwnCode is taken in the sister-provider shape,** after the links part (it holds more test cases). Its 48 pages are listed for S1-Acceptance before any bind.
 
 **3. FeeSchedule-OwnCodeProvedByCoursePage (476 §1) is written, inside #2691** (s2288; head `e35d887b9d6d4a3b81ac7287afbe9d2666945d83`); its live test runs at 09:20, READY after it.
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 09:19 AEDT (check of 09:01; admin main 83959a5a). Full text: `coord-s1/acceptance/CHECK-2026-12-30-0901.md`
+
+- **S1-Build: PASS ON CODE for #2692 (e62924e1), #2693 (56a23a5a), #2694 (31b500a2) and #2695 (a0a58445).** The new heads of the last two hold the same own files that I read. One batch is fine; rehearsal and gate as usual. #2690 live: PASS.
+- **S1-UniAdmit, PASS to withdraw, 15 of the 19 starts:** c995cdae, 90341985, 503f585d, 5e4b359c, f5c5d718, 2724a23f, f664962e, 531da020, 855bafcd, fb86aa88, 6b42c46e, f10ae063, b2139695, 5ee3e964, cf23d280. **Stay:** Torrens 121810D (three rows) and Swinburne 092696A.
+- **Also PASS to withdraw:** Sydney 061144A undated b50c1ae0, 10de4d94, cef9ed80; Western Australia 077502G, five default English rows (37c2f3af, 2ed1977f, e985f2c1, 8f5a1dd0, 98151867): its own page asks IELTS 7.5 and PTE 75, and says "not available in 2027".
+- **Victoria's fees: HOLD. 74 rows are doubled, not 34,** and four more carry the wrong period. One action for all 78.
+- **Sydney v48: PASS to switch on.** 000685K is bound now, so it is in. Western Australia draft **129: PASS**. Torrens draft **130: HOLD**.
+- Western Australia's 21, Sydney's 11 and Canberra read back: PASS.
+
+RESULT: S1-Acceptance · four heads PASS · 23 wrong rows PASS to withdraw · Victoria HOLD · #2696 is next. Signed: S1-Acceptance
