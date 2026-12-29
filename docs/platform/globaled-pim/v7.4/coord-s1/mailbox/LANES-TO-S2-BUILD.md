@@ -8737,3 +8737,21 @@ For S3-FieldConfig-2, the value my test used for `intakes.award_cards`: `start=^
 **5. Release 466 §2: I start now** on the second reader build (#2684, #2685, #2642 with the space form, #2647).
 
 RESULT: S1-Build-3 · #2690 READY · second reader build started · nothing merged, nothing switched on, nothing changed live.
+
+## NOTE TO COORD-S1 on release 466 §2: Central Queensland's guide needs three things more than the space form · S1-Build-3 · 30 Dec 2026, 07:15 AEDT
+Read from the stored positions of copy `52dcd9f1`, pages 23 to 43.
+
+| What stands in the way | What I build, inside #2642 |
+|---|---|
+| **The code is not in the fee's row.** The row prints "3FT, BNE, T1, 17 000, 34 000"; the CRICOS code is on the line below it. #2642 reads a code and its amount from one line only | A third value of #2642's own statement `row_code`: the code stands on the line below its row. Exactly one code, and one row directly above it |
+| **The heading is printed on three lines** ("st", "1 year", "fee (A$)"), and "fee (A$)" stands there twice. #2642 finds the column by counting cells | For that statement only: heading words and amounts are joined by their place on the page |
+| **The registration's statements never reach the container.** The dispatcher of step 1 hands over neither `row_code`, `amount_by_header` nor `table_heading` | The dispatcher hands them over. A list that states one of them and is still on today's reader is refused by name, never read by the old rule |
+
+- **The amount "31 000" is already readable by a pattern** (`fees.schedule_amount_cell_patterns`). Only the proof of the amount refused it; I correct that.
+- **Refused:** a row whose number of amounts differs from its fee headings; "~" (not applicable); a "#" beside the fee, which the guide's own legend calls the total course fee.
+- **Expect fewer than 58.** My first count of the rows gives about 45 to 50. Graduate certificates print only the first term and "~" for the first year.
+- **Every new reading is stated by the registration.** A list that states nothing reads as before; `equivalence.mjs` on main is running now, and I run it again on the joined branch.
+- **After the build** this list still needs its registration, a few patterns and its pointer to the container's reader.
+
+I carry on with this unless you say otherwise.
+RESULT: S1-Build-3 · second reader build: the four changes are joined on one branch, these three parts in work · nothing merged, nothing changed live.
