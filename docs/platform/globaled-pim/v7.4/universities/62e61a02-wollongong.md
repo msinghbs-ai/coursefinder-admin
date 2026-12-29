@@ -749,3 +749,20 @@ BLOCKER · Wollongong · English · 8 missing +12 retained conflicts · prior ex
 
 29 Dec 2026, 20:14:13 AEDT · EN Wollongong · S1-Acceptance 19:57 §7 PASS 11 of 12 exact IELTS rows to withdraw; 094207G/7709bac6 transfer-only remains HOLD. Live all 12 still active and both consumer APIs old retained values, no confirmed executed withdrawal; 241/249 scored, 8 gaps unchanged, no self-write. COORD/S1-UniAdmit independent governed receipt then B6 exact correction. Lesson: independent PASS is not an executed receipt.
 Exact 11 PASS rows in prior table and S1-Acceptance 19:57 §7: 67f29d8b, ed5561f8, 4ce6a84a, 5bcb01f2, c5309a4f, 7bc78a3e, 3ae76dd8, 38d1c490, 15805839, a5e1cdc8, dad5219d. 7709bac6 HOLD, all active, API pair readback 12/12 equal previous values; zero gains, no mutation. Register checks [{"title":"Wollongong 2027","row":12,"col":12,"value":true,"cellMeta":true,"adjacentRange":true},{"title":"Field Configuration AU53","row":51,"col":8,"value":true,"cellMeta":true,"adjacentRange":true}]; no visual render.
+
+
+29 Dec 2026, 20:51:30 AEDT · EN Wollongong: COORD-S1 receipts 474212–474222 at 20:22:18 AEDT, 11 exact IELTS rows independently approved §7; all 11 withdrawn, both v3 consumers [] on each. 230/249 scored, 19 gaps (8 prior +11 withdrawn). 094207G/7709bac6 transfer-only HOLD stays active O7/min6 in both consumers; no correction without distinct applicability. Exact own-copy jobs 3cc83649/bc839b8b/56ec1bee; all 11 wait B6 typed correction. No self-write or gain.
+| Receipt | CRICOS | Withdrawn row | Own proof evidence | Canonical/W/Z |
+|---|---|---|---|---|
+| 474212 | 087634B | 67f29d8b-d227-4842-8291-804f77725bd3 | 3b0bf823-9f8c-4b45-8503-cec7ec484670 | withdrawn / [] / [] |
+| 474213 | 087637K | ed5561f8-3e12-4991-8ad6-22d125f5c791 | 446e083b-67a3-4043-a639-a750aebb3a41 | withdrawn / [] / [] |
+| 474214 | 087641C | 4ce6a84a-c40e-4e1a-9258-b03941bf9f7b | 6d015c15-2b3f-4df5-8b3d-857600cfa6fa | withdrawn / [] / [] |
+| 474215 | 087643A | 5bcb01f2-9829-425a-8cc3-523b5567c35f | e733bf97-6291-4e99-af7c-97a90c2a35e0 | withdrawn / [] / [] |
+| 474216 | 087642B | c5309a4f-7110-4b62-ac67-603b3c221d57 | 8cb44e5f-88ea-4246-a10a-35574b138ec8 | withdrawn / [] / [] |
+| 474217 | 080835E | 7bc78a3e-8cd7-4a7b-9b96-fb8e59df9306 | 52fcd631-0458-4412-aa6e-a722307b85a6 | withdrawn / [] / [] |
+| 474218 | 094206G | 3ae76dd8-01f7-4237-b314-5a7182c1b743 | 5407993f-d101-49d6-b42f-84cd60b14321 | withdrawn / [] / [] |
+| 474219 | 094221J | 38d1c490-ee38-4029-8c7a-c932534c5dd3 | 2389c336-0446-4996-b25c-f760ffc209ae | withdrawn / [] / [] |
+| 474220 | 105701J | 15805839-5a7f-46b0-b76f-e2f08c4c67ce | 99fa0c3c-a63b-4e15-a5e7-7afdd4bbd57f | withdrawn / [] / [] |
+| 474221 | 115526C | a5e1cdc8-c853-4b1a-9b4d-41268b381d21 | 7c50676a-40cf-44fa-a22c-fa43d2c06c0b | withdrawn / [] / [] |
+| 474222 | 095231K | dad5219d-318e-4d8c-bb20-3660e4299e8d | 21e2f71b-8efe-4074-ab66-d501efa04ece | withdrawn / [] / [] |
+Sheet updated: 7/7 intended native cells (current English count, reason, still open, checked date, action, paired notes), adjacent values and metadata unchanged. No visual render.

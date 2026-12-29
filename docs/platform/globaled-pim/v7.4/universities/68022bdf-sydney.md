@@ -954,3 +954,11 @@ Signed 03ed16a6, evidence 13036b3b/84ec20ea. COORD owns governed removal; do not
 29 Dec 2026, 19:53:15 AEDT · Sydney deadline direct-route recheck. All five exact CRICOS courses (000705M, 068569G, 115416J, 115417H, 117213D) on their public pages show 29 May 2027 for Semester 2 after selecting International 2027 → How to apply → direct application. 115417H UAC control swaps to the UAC key-dates link; switching back restores Sydney’s terms. All five same-hash stored course texts stop at the unselected panel. Drafts 85/86 stay inactive pending #2654 LIVE and independent evidence review; no June/July generalisation, no new capture or admission.
 
 [Five exact route checks and signed text comparison](../coord-s1/2026-12-29/SYDNEY-DIRECT-APPLICATION-PANEL-VERIFICATION.md).
+
+
+29 Dec 2026, 20:51:30 AEDT · EN Sydney: COORD-S1 Release 281 governed receipts 474210/474211 at 20:22:18 AEDT, 108334C/e84ecad8 and 093857C/3d82f598, independent 19:57 §7. Canonical both withdrawn; Website/Zoho v3 both [] for both. 601/639 scored, 38 gaps (36 prior +2 withdrawn wrong default). Exact course-copy evidence 13036b3b/84ec20ea, signed 03ed16a6; B6 typed correction/first-write pending. No EN self-write or gain. Lesson: reconcile receipt event, exact canonical row and both consumers, not validator outcome ID.
+| Receipt | CRICOS | Withdrawn row | Own proof evidence | Canonical/W/Z |
+|---|---|---|---|---|
+| 474210 | 108334C | e84ecad8-4ec1-4d97-b048-d9625fe6be32 | 13036b3b-0aa4-429a-a3e1-0154e8a29be6 | withdrawn / [] / [] |
+| 474211 | 093857C | 3d82f598-93be-444e-a42b-f0a4024aa462 | 84ec20ea-b04b-4797-b563-f11f5cd697ce | withdrawn / [] / [] |
+Sheet updated: 7/7 intended native cells (current English count, reason, still open, checked date, action, paired notes), adjacent values and metadata unchanged. No visual render.

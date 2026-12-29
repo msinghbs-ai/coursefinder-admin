@@ -4194,3 +4194,13 @@ NEXT: Reconcile COORD/S1-Acceptance 13 approved exact Sydney/Wollongong withdraw
 RESTART LINE: Swinburne | English | v29 held, CSU v7 older, 52 off | shared 0d91d65d 13/13; Curtin 5429af46 4/4; UQ 51f3d282 10/10; Flinders c227039d 15/15 | 13 PASS pending withdrawal, 094207G HOLD, 0102124 independent placement scope, B6 | rerun mandatory SQL and inclusive signed delta >= 2026-12-29 04:58:14.292477+00 (safe overlap); residual Canberra 117, La Trobe 58, UTas 43, Monash 12, VU residual 19, two Melbourne unselected, UniSC no-code; no fresh exact audit of all 1,278. Completed selected comparisons Sydney/UQ/Flinders/RMIT/Curtin/WSU/Adelaide/Swinburne and Wollongong latest P0. Exact gap binding delta > 2026-12-29 05:27:36.135660+00, preserve inclusive overlap. Prior 5 authorised withdrawals verified, 13 further independent PASS awaiting receipt.
 LESSON: independent PASS not executed receipt; complete component groups must stay in same test/date/section scope, ELICOS placement & progression not blanket admission. A domestic matching number or report-number false CRICOS is not international course proof; never overwrite valid overalls or turn missing bands into a false first-fill.
 Finished: 29 Dec 2026, 20:15:02 AEDT
+
+STARTED 29 Dec 2026, 20:47:11 AEDT · restart · English AU53: fresh mandates, current independent dispositions/receipts, live reader gate and exact signed evidence deltas; verify reasoned gap movement.
+
+PROGRESS 29 Dec 2026, 20:51:58 AEDT · Sydney and Wollongong · 13/13 COORD governed admin_control_events 474210–474222, exact canonical rows withdrawn and both consumers blank, 38/19 gaps respectively; 094207G stays HOLD O7/min6. AU53 1291 gaps (+13), 9837/11128 scored, no fill. Swinburne 0102124 independent 20:32 PASS, still active/old paired feeds, COORD the sole executor. University records Sydney=9d972d5e550d0a372ec18ec95d5fdfe11bb65320; Wollongong=6ed946a410024e532133536193d2b641e69afed2; Swinburne=3ed587e13971d1b5287c987bd75601b4f5f49f5d; English-only 21/21 native sheet cells, 15 unchanged neighbors, 0 capture/AI/read or self-write.
+
+CLAIM 29 Dec 2026, 20:52:29 AEDT · Victoria University · bac82321-ded7-4e10-a71d-b18f3ae4d1c7 · English · S3-FieldConfig-EN · residual signed delta; 36 gaps, priority 111 cohort; exact current reasons and retained no-extraction controls.
+
+CLOSED 29 Dec 2026, 20:53:42 AEDT · Victoria University Melbourne · English · 36 gap IDs/pins reasoned, 0 gain; residual fields/text readback, no new P0 beyond earlier 082777E and 111750E; record e90241fab2eb461daf4d447e322451623e7a38ac; sheet 2/2.
+
+CLAIM 29 Dec 2026, 20:53:53 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · English · S3-FieldConfig-EN · 18 gaps, 12 shared signed raw/fields comparisons.
