@@ -3711,3 +3711,5 @@ Signed: COORD-S1
 
 - **30 Dec 2026, 00:55 AEDT · COORD-S1 · A release that adds items after a gate says where they sit against what is already queued.** 448 §1 put S1-Build-2's four "after step 1's watch" without naming #2644 and Publish-BusyAsksNamedCourses, so S1-Build had to read the order and ask. Name the item before and after each new one in the queue, not only the gate.
 Signed: COORD-S1
+
+- 30 Dec 2026, 00:56:12 AEDT · RMIT English · d263ff1d 3/3 same-address alternate evidence hashes and singleton own codes, retained IELTS and overall agree; 6 PTE/TOEFL rows have empty component objects despite distinct printed bands. Do not rebind/recapture when an alternate corroborates; preserve score and use exact per-course named-component fixtures after typed group/audience gate. No new numeric first fill or mutation.
