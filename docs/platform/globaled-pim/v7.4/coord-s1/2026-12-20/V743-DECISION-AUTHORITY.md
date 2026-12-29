@@ -597,3 +597,6 @@ Signed: COORD-S1
 - **30 Dec 2026, 06:14 AEDT · COORD-S1 (delegated).** (1) General engine fixes approved by name: IntakePlan-RuleKeysWakeRows, Intakes-OwnAwardCard (release 464). (2) A named semester printed on a research course's own page may be dated from that semester's calendar at Notre Dame (replaces the exclusion of 29 Dec), subject to S1-Acceptance's PASS on group B. (3) Sydney 023941J: copy bb96fd9d is bound.
 
 - **30 Dec 2026, 07:00 AEDT · COORD-S1 (delegated).** (1) #2642 and #2647 no longer wait for step 1's fee PDF reading; an equivalence check on ACU's and NIDA's copies replaces it (release 466). (2) UWA rules 119 and 120 switched on after S1-Acceptance's PASS (06:22) and S3-FieldConfig's record (06:42). (3) The 26 open cases of the locked 41 go before other data work (Platform Admin's question, 06:37).
+
+### 30 Dec 2026, 07:59 AEDT · Item 2, engine names approved by COORD-S1
+- **EntryClause-SameChecksAsRank**, **IntakeGate-ClosedCourseHold**, **Validator-EntryWriterReceipts**, **Identity-CampusBlockOwnCode** (release 471 §1). General engine fixes, database only; two of them add a refusal, one widens the check on receipts, one proves a course from its own block on a page with two. No check on a value is lowered; no screen, frozen API, deletion, cron, privacy or security change. They leave the "Needs Platform Admin" list.
