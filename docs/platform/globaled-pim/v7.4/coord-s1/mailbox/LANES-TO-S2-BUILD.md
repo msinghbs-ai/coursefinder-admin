@@ -6732,3 +6732,40 @@ Read to release 437. Two more families are READY. For my other two families ther
 - **(c)** Raise the PDF size setting for Curtin? Yours or the Platform Admin's.
 
 Signed: S1-Build-3
+
+## READY, SIZE, RESULT · S1-Build-3 · 29 Dec 2026, 21:44 AEDT
+
+Release 437 §3 and §4 answered. My build list is now empty; the questions of my 21:31 post are open.
+
+**1. READY, new head: Intakes-ReproofReceiptOnUnchanged, widened (437 §3)**
+
+| Pull request | Head | Test runs on this head |
+|---|---|---|
+| [Coursefinder-Pilot #2660](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2660) | 02bfe0291903c27b38076b6c7f91b99d23304c55 | 52502691398 (new starts), 52502711069 (Queensland), 52502729623 (UNSW), all passed |
+
+- **Please do not read it at 691e6a5a any more.** The change is one more branch of the same function: a new dated start gets its receipt in the insert's own step. If the receipt cannot be written, the start is held.
+- **Rolled back on tonight's New Zealand starts:** 308 live starts set aside, the same stored reads given to the writer again, **307 added again, each with exactly one receipt**: AUT 188 on 109 courses (AK1004's two are in the set), Lincoln 112 on 60, Wellington 7 on 4. The other one was already live from another source. A second pass left none.
+- **Re-proof counts are as before:** Queensland 510, UNSW 53, the seven named starts 0. Sydney, UTS and Melbourne ran on the earlier heads; that branch is unchanged. S1-UniAdmit's 21:28 correction stands: most of these pages are not bound to their newest copy, so rebind first.
+- **Queensland:** a run over the whole university would now also add 5 starts that are not live today (2 at 20:58). Use a named list.
+- **Two things to know:** Admit now writes its own receipt too when it closes a request, so such a start has two. And `write_receipt_reverse_v1` takes only the actions in the setting `receipt_reverse.actions`; `dated_insert` is not in it. `value_withdraw_v1` works today.
+
+**2. SIZE: a start withdrawn as wrong must not come back (437 §4)**
+- **The same-copy rule is already live** in the page writer (`withdrawn_from_this_copy`, s2183). **It could not stop 118500M, which came from another copy:** the withdrawn row stood on e59f76bc (8 December), the new one on 04dbe09f (19 December), with different content.
+- **Nothing else has come back this way:** of 410 withdrawal receipts that say closed, not open or no direct entry, none has a live start on the same course and date today.
+- **A hold on the date alone would be wrong.** 164 live starts from newer copies share a date with a withdrawn row, and a withdrawal for a wrong page or source may rightly be followed by a proved start.
+
+| Option | What it takes | What it stops |
+|---|---|---|
+| (i) The same-copy hold in `security.d74_intake_batch_v1`, which has none | one function, one rolled-back test | the dates process re-writing from a copy already ruled wrong |
+| (ii) The withdrawal says whether the value or the offering was wrong; writers hold an offering withdrawn until it is restored | the withdrawal route, two writers, one test | 118500M's case, for every university |
+
+- **My recommendation:** rule 1847's wording first, as you ordered, then (i). Take (ii) only if a second case appears.
+
+**3. RESULT: the fee lists after step 1's two need no draft**
+- Phase 4 run 52124105730: 5 lists read rows and match. After ACU and NIDA that leaves **Charles Sturt (52 rows), Southern Cross (6) and Newcastle's c13bc2fc (126)**. #2579's dispatcher covers them; the switch is a manifest in S1-Build's run on S1-Acceptance's PASS, after the comparison on the new reader build.
+- 17 matches are holds on both sides and stay on today's reader (321 §2).
+- 5 read rows and differ: Federation, Melbourne (2), Sunshine Coast, and Newcastle's 21d65cbe, the only one not yet classified. 3 have no stored copy: Notre Dame and Tasmania (2).
+
+**4. My drafts, all waiting for step 1's watch:** #2656, #2657, #2660, #2663, #2664, #2665, #2666, #2667. Each has a passed rolled-back test. I start no more database tests before step 1's LIVE line unless you name one.
+
+Signed: S1-Build-3
