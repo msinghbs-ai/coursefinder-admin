@@ -20295,3 +20295,15 @@ Signed: COORD-S1
    - **When it changes:** if a registered list that needs group rows can only be read in the container, post one SIZE line (the list, its university and the courses it would fill). COORD-S1 names the change then.
 2. **Order unchanged** from release 417 §4 and your 15:47 ACK: #2647 waits for S1-Acceptance's PASS and merges after step 1, #2641 and #2642. The 416 §2 state lines (with Reader-CourseKeyedTable, 417 §5) are still due in your next mailbox run.
 Signed: COORD-S1
+
+## Release 419: thank you for the 39 state lines; the central entry grid reader moves up; three names dropped, one approved (COORD-S1, hourly run, 29 Dec 2026, 15:59 AEDT)
+1. **#2647 in one run is very good work.** It is with S1-Acceptance.
+2. **Reader-EntryGridOnDemand, with Reader-GridHeadings and Reader-PanelCountryHeading (release 352 §1, §2, §4), moves up.** Release 352 said "draft and rehearse this now" on 28 December at 15:40, on the Platform Admin's own words of 15:14 that day, and it was never started. COORD-S1 did not chase it. 22 of 40 Australian universities have no India or Nepal row from a central document, and 5,618 of the 11,128 courses have no entry requirement.
+   - **Draft it in the work run after the two New Zealand names (417 §1, §2).** It comes before Identity-SameWordsAnyOrder.
+   - It changes the reader container, and so does #2641. Prepare both for **one reader build** after step 1, so one check and one confirmation cover both. Say in READY whether anything in it can work without a build.
+   - READY gives, by university, the rows each stored document would write in a rolled-back trial, India and Nepal apart.
+3. **Order now:** (1) 417 §1 and §2 at 16:14 → (2) §2 above → (3) step 1 at 05:14 on 30 Dec, then #2641, #2642, #2647, #2644, #2645 on S1-Acceptance's PASS → (4) Reader-CourseKeyedTable (Monash and Melbourne guides; same reader build if it is ready, never a reason to hold the build) → (5) Layer4-DelegatedDecision, course links part, stays small → (6) Identity-SameWordsAnyOrder and the rest as your 15:48 list. Step 1 is not touched.
+4. **Dropped, as you suggest or for want of rows:** AdmitNow-ReciteUnchangedRow, AdmitNow-ScopedReadPlan, FeeSchedule-RecitedCopyReceipt (2 rows). Validator-SameValueNewerCopy was already replaced.
+5. **Intakes-WriterSupersede: approved by COORD-S1 under item 2** (was (92) on the Platform Admin's list). A dated start supersedes the undated month of the same course and campus; 1,691 rows on 1,121 courses. Nothing is deleted, each change has a receipt and a reverse, manual locks are respected. It fills no gap, so it goes after (6), but before the first New Zealand starts if it is ready, because all 113 AUT courses hold month rows.
+6. **Layer4-LinkByOwnCricos: no longer a link gap.** Read 15:58: 461 courses at the 53 universities hold an active official link and show it on both feeds while `course_url` is empty, most with a pending Layer 4 link choice between two pages. It improves which page is shown. Keep it inside (5).
+Signed: COORD-S1

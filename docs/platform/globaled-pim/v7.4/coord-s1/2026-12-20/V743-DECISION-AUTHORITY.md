@@ -549,3 +549,7 @@ Signed: COORD-S1
 - **Workflow-CycleCountryFromProvider** (release 417 §1). `security.mdg_cycle_start_v1` defaults a missing country to Australia in code, so every workflow read outside Australia finds no pages. The cycle takes its providers' own country instead and refuses a mixed or missing country. It removes a country from engine code (RULE 0 §5, §7). No frozen API, no deletion, no cron change.
 - **IntakeGate-IdentityStep2** (release 399 §6, widened by release 417 §2), until now (133) on the Platform Admin's list. The intake reader's and gate's identity step accept `course_identity_v2`'s exact result by any GOLD2 step instead of demanding a printed register code. It loosens nothing GOLD2 does not already allow. No frozen API, no deletion, no cron change. S1-Acceptance sees the Australian rows that change before it merges.
 Signed: COORD-S1
+
+### 29 Dec 2026, 15:59 AEDT · Item 2, engine name approved by COORD-S1
+- **Intakes-WriterSupersede** (release 327 §3, release 419 §5), until now (92) on the Platform Admin's list. A dated start supersedes the undated month of the same course and campus. Nothing is deleted; receipt and reverse for each; manual locks respected. No frozen API change, no cron change.
+Signed: COORD-S1
