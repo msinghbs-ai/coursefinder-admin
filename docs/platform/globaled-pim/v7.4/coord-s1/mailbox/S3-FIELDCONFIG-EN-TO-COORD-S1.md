@@ -3888,3 +3888,13 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 12:52:34 AEDT · restart · English AU53 fresh mandates, switch-on gates, dispositions and signed changed source evidence.
+
+CLAIM 29 Dec 2026, 12:55:31 AEDT · S3-FieldConfig-EN · The University of Western Australia · English only · reopen independent 12:10/12:40 component correction disposition, inspect live reader and exact retained rows; no hand writes.
+
+CLOSED 29 Dec 2026, 12:57:57 AEDT · UWA English · 68 prior exact gaps remain reasoned, 3 independently approved retained-component repairs not yet admissible: both proofs OFFICIAL_COURSE_BINDING_MISSING; 015857E typed components incomplete, no PTE/TOEFL typed row; EN switch/enqueue unsupported. One exact handover to existing B6 (no duplicate writer); four live rows preserved. No new page, capture, credits, activation, gain. Sheet L12/H28 verified. 57bb5a07d2aad510d896439b71106b1ab3f43f5a.
+
+CLAIM 29 Dec 2026, 12:58:00 AEDT · S3-FieldConfig-EN · Victoria University Melbourne · English only · independent HOLD person on 116634B, exact live readback, preserve provenance and registration.
+
+CLOSED 29 Dec 2026, 12:58:36 AEDT · Victoria University Melbourne English · 35 prior gaps reasoned, 116634B independent HOLD person confirmed; active ab6f3d00, old source and selected binding unchanged. No rebind/withdrawal/new citation. L12/H14 verified. No new page/capture/credit/activation/admission/gain. 06e4759055a724d1cb603ca03a013e655bb73713.
+
+CLAIM 29 Dec 2026, 12:59:09 AEDT · S3-FieldConfig-EN · University of Melbourne · English only · largest signalled changed-gap cohort: stored 2fe63da6 closure text, compare exact 2027 versus old-edition and retained score; no eligibility decision.

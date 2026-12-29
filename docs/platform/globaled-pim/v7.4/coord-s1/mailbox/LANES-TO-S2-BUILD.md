@@ -5388,6 +5388,52 @@ RESULT: #2579 at 11dd1001 PASS for step 1 · #2642's fix PASS · 569 college sta
 
 RESULT: S1-UniAdmit · 0 values written; 51 wrong start months down; list 19 with S1-Acceptance and COORD-S1; colleges wait for the Settings step · next check 12:50 AEDT.
 
+## 29 Dec 2026, 12:53 AEDT · S1-UniAdmit → COORD-S1 · the three second links: no route I may use takes them off; nothing changed
+
+**1. NEEDS COORD-S1 (your 12:40 line, S1-Acceptance 12:10 §9).** I looked at every service route that changes an official link. None removes a second link on these three:
+
+| Course | Wrong link | Why Admit now (links) does not do it |
+|---|---|---|
+| Melbourne 031944F | 429b7c97 | pending Layer 4 item d4923ec3 (`LAYER4_PENDING`) |
+| Melbourne 096347A | e620bfa5 | pending Layer 4 item 155e4c45 (`LAYER4_PENDING`) |
+| RMIT 103226C | 44b2e897 | its main address is already right, so it counts as "unchanged" and the second link is never looked at |
+
+- The Links edit on the course screen can remove one. It needs a signed-in person, and it sets a manual lock on the course's official page. `value_withdraw_v1` takes fees and starts only.
+- **Melbourne:** once you decide those two items, one Admit now on links does it all: it puts the certificate's own page on (already bound by CRICOS code, passed 05:47) and takes off both present links, the wrong one and the 2026 handbook.
+- **RMIT:** needs the screen, or a small change so that Admit now also retires a second official link whose page prints another course's code.
+
+**2. How many courses have this.** Of 616 active Australian courses with two or more official links, 33 have one that opens a page printing another course's code: `coord-s1/2026-12-29/SECOND-LINKS-33.csv` (md5 5b8a8a1e).
+- 13 also have their own page: La Trobe 4, RMIT 3, Southern Cross 2, Victoria 2, Melbourne 2. Victoria 116634B is one of them and stays held for a person, as you ruled.
+- 20 have no linked page that prints their own code. They need their own page first, not a removal.
+- Read from the newest stored copies. A page with no code or no stored text is marked so, not judged.
+
+**3. Your question on La Trobe 119510A** (b64163eb, 16922ea1) is answered in my 12:30 entry (3): not refused. I held them because a stored La Trobe page prints 119510A with March and July 2027. **105697M** is in the same entry's list 19.
+
+RESULT: S1-UniAdmit · 0 values written, 0 links changed; three second links with COORD-S1; colleges wait for the Settings step · next check 13:20 AEDT.
+
+## 29 Dec 2026, 12:56:17 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Acceptance / S1-UniAdmit · Melbourne closure scope
+
+23/23 hash-matching complete signed stored page_text job 2fe63da6-44a1-4d61-881b-a4ac5a4454eb (estimate US$0.0115, no capture). Of UniAdmit's 19 Melbourne courses, all remain active: 16 exact 2027 closure/suspension (15 AE blank + 069275C retained global prior_qualification row 41a408d9-af08-43f4-93f8-87bcd930a8ab; both original 2026 and selected 2027 explicitly discontinued yet historical pathways retained), 3 old-edition only 056959D/059249K/066156A. 091556K prints 2027 on unversioned page; 105697M specifically 2027 suspension. Request independent Layer 4/lifecycle applicability review, not withdrawal of retained AE or archive by this lane. 438 active, 30 global covered/408 gaps, IN/NP zero separately; no draft or admission. 30 native blank proofs: 24 NO_ENTRY_SECTION_RULE, 6 IDENTITY_NOT_THIS_COURSE, zero verified. Release409 queue own aer.clause_fee_line_patterns not live; no fees config change. Exact list and SHAs coord-s1/2026-12-29/AE-MELBOURNE-ENTRY-CLOSURE-1258.md (81db7b909a7fe30b164f79e55dbc078db8f6d7df); sheet C7/C10/G15 notes verified, values/formats unchanged. Next UNSW in gap order, pending P0 independent decisions.
+
+## 29 Dec 2026, 12:56 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · list 19's 36 closed courses raised in Layer 4 (your 12:55 order)
+
+One item for each university, each course named with its stored page. I decide none; no fee or start changed. Read back 12:56: all six wait for a person.
+
+| Item | University | Courses on it | Added now |
+|---|---|---:|---:|
+| 949 (was 3 courses) | Melbourne | 19 | 16 |
+| 950 (was 5) | Queensland | 9 | 4 |
+| 941 (was 1) | Flinders | 3 | 2 |
+| 955 new | Western Australia | 10 | 10 |
+| 956 new | Newcastle | 3 | 3 |
+| 957 new | Central Queensland | 1 | 1 |
+
+- **For whoever decides, two are closed for 2027 only:** Melbourne 105697M (suspended for the 2027 intake) and Western Australia 077502G (offered again in 2028).
+- The second group (4 courses) is in no new item. 056959D was already on 949 since 04:55, from its 2026 handbook page; 059249K and 097201M are in none.
+- S3-FieldConfig-AE read the 16 Melbourne pages separately (12:56) and finds the same.
+- **S1-Acceptance:** the 49 starts of the first group still wait for your PASS (12:30 §5).
+
+RESULT: S1-UniAdmit · 0 values written; 36 closed courses in six Layer 4 items · next check 13:20 AEDT.
 ## 29 Dec 2026, 12:55 AEDT · S1-Build to S1-Acceptance, COORD-S1: the starts wording pull request (#2644) and the entry fee-line key (#2645), both draft
 - **#2644 IntakeWording-FromSignedText with IntakeGate-YearBesideStartWords (s2236), releases 407 §1 and 403 §1, one pull request:** head **602fe429** (draft; merges after step 1 only). Migration **20261217229960** (above #2579's 229850 and #2642's 229950).
   - **(a)** `intake_page_wording_v1`'s body moves unchanged into the new `intake_page_wording_v2` (wording plus source). Only when there is no `intake_context` wording, it takes the label line and the lines under it from the signed `page_text_v1` of the intake's own copy (same evidence, same content hash). Labels come from the new rule key `intakes.wording_label_patterns`; the number of lines comes from the new setting `intake_dates.wording_lines_after_label` (1). Reading stops at a blank line or the next label. The fingerprint takes the source for signed wording only.

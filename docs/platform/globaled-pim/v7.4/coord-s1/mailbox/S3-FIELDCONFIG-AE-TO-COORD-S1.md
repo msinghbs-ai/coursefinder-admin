@@ -3467,3 +3467,24 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 12:47:55 AEDT · restart · Read mandates and new independent decisions, check live academic-entry proof status and next university in gap order.
 
 CLAIM 29 Dec 2026, 12:50:28 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · academic entry IN/NP/global only · 408 broad gaps; revisit new own-page offering/companion evidence and first-fill route without fee rule mutation; Sydney C6 drafts still held, release 409 own fee-line key queued.
+
+BLOCKER · Melbourne AE · 408 broad/strict gaps; C6 section key unconfigured and 30 exact native checks produce 24 NO_ENTRY_SECTION_RULE/6 IDENTITY_NOT_THIS_COURSE · 23/23 signed evidence, closure Layer 4/independent review; #2632 first 50 reserved COORD, release409 new key queued, country table/compound route unavailable · 81db7b909a7fe30b164f79e55dbc078db8f6d7df
+CLOSED 29 Dec 2026, 12:56:45 AEDT · Melbourne AE IN/NP/global · 408 cumulative reasoned gaps; no change to production; record 12de335b0bd5bd3b5289dc281ee9bd9fc7b6fe09; three sheet notes verified; lesson c7dfcabb183b49fef93933fc3172387633269d02; LANES handover e225b7660c746c015468facc79c489d30fb7fca4. 0 capture/AI credits, estimated stored read US$0.0115.
+
+RESULT: Melbourne academic entry IN/NP/global: 438 active, 30 covered, 408 reasoned gaps unchanged; 23/23 current signed stored reads job 2fe63da6-44a1-4d61-881b-a4ac5a4454eb; 16 exact 2027 closure/suspension including one retained global AE, 3 old-edition-only; independent review handed to COORD-S1/S1-Acceptance/S1-UniAdmit; 30 native proof checks zero verified; no draft, no activation; Admit now gain 0. AU 53/53 cumulative gap reasons, 11,128 active, 5,618 broad/6,104 strict gaps, zero active AE readers.
+NEXT: Check Melbourne closure/069275C, Sydney draft81–83 and ECU independent P0 decisions; then UNSW AE (317 broad gaps), live gap order.
+RESTART LINE: Melbourne | academic_entry IN/NP/global | no draft | 2fe63da6-44a1-4d61-881b-a4ac5a4454eb | independent closure/scope review, release409 own fee-line key after #2644 and Dec30 cutover; COORD first 50, Sydney and ECU independent review, typed country/compound route | check COORD and exact receipts, then UNSW 317 broad gaps; no fees edits or unapproved first-fill
+LESSON: Signed exact CRICOS, printed edition, current availability and clause applicability must all be proved; historical pathway text on a discontinued page does not establish current admission.
+Finished: 29 Dec 2026, 12:56:45 AEDT
+
+Existing hourly schedule remains active; no duplicate. Notes readback native, no visual render.
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
