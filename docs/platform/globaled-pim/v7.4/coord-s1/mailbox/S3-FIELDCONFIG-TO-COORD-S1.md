@@ -6276,3 +6276,15 @@ RESTART LINE: Notre Dame | 2027 intakes and Nursing February hints | no draft, S
 Finished: 29 Dec 2026, 11:25:45 AEDT
 
 STARTED 29 Dec 2026, 11:49:15 AEDT · restart · Check newest decisions and continue eligible provider field work.
+
+### 29 Dec 2026, 11:54:13 AEDT · S3-FieldConfig · Notre Dame exact intake gaps
+
+- **REVIEW · 119892D:** four active yearless hints in both v3 feeds use the same d611dd7b / c36893e8. March 7960e0ac-9f8e-4046-8bc9-2d51e81fea59 is applications; May c72c89c8-33e8-4599-8929-c0f0dd58d81e is ranking/interviews; June 70b0fb6a-6121-4617-a34f-4081bd5c45f9 is rolling offers; November 01e6ce9e-67ec-4543-aa91-8fd17674c794 is end of those admission activities. The programme's commencement field says Semester 1. Please independently review just these rows via the existing governed correction route. No writer called. Nursing February rows remain active awaiting independent review.
+- **ROUTE HOLD · 083629J:** 8 February and 19 July 2027 are the printed standard TPP dates for Fremantle/Sydney, agreed by two retained course snapshots and official Key Dates. Current draft v7 fields 9b904e2b on the two copies return zero for intakes. Existing January row stays separate; Broome not in the named section. Keep held until the route proves both the exact dated course and campus scope.
+- **074297K:** current signed fb0d8122 / df32635d prints Semester 1 only. Older bound a899d07c prints both; refind selects the older one by default despite listing the newer. Verify the same-URL binding and exclude Semester 2 before any intake read on this course. University record `f45ff377`; lessons `8cc36ef7`; all five register notes verified. AU reports 28 exceptions and 53 coverage rows. Notre Dame remains 2/126 dated. Seven stored inputs, zero captures or AI.
+
+RESULT: Notre Dame pathway dates verified and four Medicine hints traced to admissions events. Exact cases sent to COORD-S1. Admit now gain 0.
+NEXT: Notre Dame 083629J scoped intake proof and 119892D independent review. Check Nursing correction receipts and retest the held cohort after releases 403/407.
+RESTART LINE: Notre Dame | 2027 intakes | existing v7 draft | 2d77e43a, 9b904e2b, df32635d, c36893e8 | scoped pathway intake proof, Medicine and Nursing reviews, latest-copy binding for 074297K | verify governed changes and both consumers
+LESSON: Read the newest same-address copy and verify each date’s role before using it as a teaching start.
+Finished: 29 Dec 2026, 11:54:13 AEDT
