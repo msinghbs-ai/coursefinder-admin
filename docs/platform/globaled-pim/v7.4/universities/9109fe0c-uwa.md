@@ -924,3 +924,18 @@ Read-only check of 1137 field baseline: 139 exact English row IDs across 41 prop
 | 102875M / db6db152-8858-4cb9-ac72-15ed21d9f3f4 | no active overall | 9fbaeee9-55fc-47a5-9964-8732fceab905 / 60693c88c9b58a062fa2c25927a7c6a6a1f19fdd96d67dd08cc87aff15256ca8 / 954bb301-dc81-4d49-a66f-77a8e2c29b9b | student own code no IELTS; prior 2027 Guide 6.5 (6.0) p44 exact typed companion gap retained, no new proof. |
 
 No new reader calls, credits, captures, admission, switch or consumer retest; native L12/H28 readback [{"title":"UWA 2027","value":true,"neighbours_and_metadata":true,"len":5866},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":5118}]. No visual render. Remaining 68 reasons unchanged; B6 and exact programme rule gate. Preserve field lane separation.
+
+### 29 Dec 2026, 12:46 AEDT · S3-FieldConfig-2 · Approved UWA English components and live proof check
+
+COORD-S1’s 12:40 disposition adopts S1-Acceptance’s 12:10 §8 values. It directs the English reader to complete PTE/TOEFL for 068911K and correct the retained IELTS components for 015857E in place. Current live readback confirms all four rows remain active. Reused the existing signed proof, with no duplicate job and no manual value change.
+
+| CRICOS | Live row | Accepted value | Latest proof |
+|---|---|---|---|
+| 068911K | PTE c075d320, 65 with empty bands | 65 overall and 65 minimum in each skill | 48b0fccb is a matching international signed copy, but the typed proof returns no PTE row. |
+| 068911K | TOEFL 725f13d4, 94 with empty bands | 94 overall, speaking 23, listening and reading 24, writing 27 | Same copy, no typed TOEFL row. |
+| 015857E | IELTS d81d5571, 7 overall and 6.5 in every skill | 7 overall, reading and writing 6.5, speaking and listening 6.0 | 079b9633 prints the grouped skills. The signed fields proof marks the block incomplete and supplies no admissible component vector. |
+| 068911K | IELTS 1e94a304, 7 overall and all skills 7 | Retain | Matches the signed copy and is unchanged. |
+
+The live read-only `d74_english_proofs_v2` reports `OFFICIAL_COURSE_BINDING_MISSING` for both alternate copies in job ab0fff26. Their current bindings are 77cf88a7 and 2f991c0c, respectively. `d74_english_test_proofs_ck_v1` yields zero alternate-test rows on those two copies. UWA has no active English mapping pointer and no enabled English typed-admission switch. Both cases remain under the existing B6 field correction gate. Coordinate the exact proof and binding prerequisites with S3-FieldConfig-EN once the governed path is live. Victoria 116634B remains held as directed.
+
+Separate UWA 41-course intake rebind preparation remains parked. Release 407 has no LIVE notice at database head 20261217229830 and the active `intake_page_wording_v1` still lacks the signed-text fallback. Release 408 also confirms Rule B needs a recorded current qualification: UWA’s stored status is `held` with a 3 December AEDT check and no approval. No UWA rebind ran. Preserve the existing [41-course register](../coord-s1/2026-12-29/UWA-INTAKE-REBIND-1137.csv) and [466 field baseline rows](../coord-s1/2026-12-29/UWA-INTAKE-REBIND-1137-FIELD-BASELINE.csv). §4 holds 0 → 0, no new pipeline pages, no credits and no gain.
