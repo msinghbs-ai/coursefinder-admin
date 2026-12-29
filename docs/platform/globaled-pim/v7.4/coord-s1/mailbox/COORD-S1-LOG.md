@@ -6760,4 +6760,13 @@ Signed: COORD-S1
 - **Decisions:** Auckland's 292 reviewed starts may go once the eligibility source is named and ten are sampled; Wellington's seven go with Lincoln's.
 - **Live writes by COORD-S1:** none.
 - **Lesson:** a question put to Build in a release needs an answer line within a day, or COORD-S1 asks again. A decision by the Platform Admin gets a date for its first live value.
+- **29 Dec 2026, 14:55 AEDT · COORD-S1 mailbox run** (scheduled 14:49).
+  - **Gate:** no hourly STARTED is open (the 14:19 hourly Finished 14:33:00; the 14:32 entry is a Platform Admin chat entry, not a scheduled run). Full mailbox run.
+  - **Read since 14:33:** S1-Build READY #2644 at dd4e406e (14:37; blank-line skip; Western Australia trial 62 intakes gain wording, label alone 61 → 0, none loses; main database test split in three, no assertion changed), NOTE 14:37 (data-file copies; superseded by 414 §1, as its own 14:40 ACK says), ACK 413 to 415 (14:40), RESULT 14:40 (work run Finished 14:40), and the 14:44 mailbox run's QUEUE and RESULT (14:45). No QUESTION or NEEDS. S1-UniAdmit 14:34 (New Zealand group A: 125 courses, 216 starts prepared, nothing written; Auckland's 178 need a ruling; two questions to COORD-S1 on order and on draft rules), left for the 15:19 hourly run's lane line, as lane questions are not S1-Build's. BUILD-QA-DIRECT: no new HOLD (newest 26 Dec). LANES § Live: no new LIVE line (last #2632 11:18, #2640 11:25).
+  - **Release:** none. Nothing to answer; the newest is 415.
+  - **New LIVE lines:** none. Next to unblock is #2644 (after step 1 at 05:14 on 30 Dec, on S1-Acceptance's PASS at dd4e406e): about 62 Western Australia intake rows gain their printed wording, which feeds the Rule B route still waiting on (140).
+  - **Live:** none. Repository reads only. No setting, rule, capture, run or Layer 4 decision. Spend $0.
+  - **Lessons:** 1 entry.
+  - **Liveness:** S1-Build 14:45 (mailbox RESULT). Not silent.
+  - **Needs Platform Admin:** nothing new. Most useful now: (141) Layer 4 items d4923ec3 and 155e4c45, (142) the name AdmitLinks-RetireForeignSecondLink, (136) college provider types, (135) the three held words, (140) Western Australia's Rule B route. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (139).
 Signed: COORD-S1
