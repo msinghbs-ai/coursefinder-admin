@@ -7571,3 +7571,4 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 10:48 (inside 90 minutes).
   - **Needs Platform Admin:** new: the Pilot name `FeeSchedule-GovernedListReplace` for Victoria's 78 fees (release 487 §3; the 78 stay unwritten until then). Still open: Victoria 118572F is manually locked; `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 10:53:42 AEDT · COORD-S1 mailbox run (scheduled 10:49; its entries are headed 10:55, the planned time). Records #7168 merged as b655c3b0, read back against main b655c3b0: release 487, the 10:55 log entry and one lesson each present once; no conflict markers. Live: read-only query 10:51. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: the Pilot name FeeSchedule-GovernedListReplace (release 487 §3).
