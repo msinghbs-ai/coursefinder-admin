@@ -41,3 +41,7 @@ The job's selector returns other held rows for 085952D; the 31 May row scoped to
 ## ANU source edition check
 
 The [live international page](https://study.anu.edu.au/apply/international-applications) still gives 31 December 2026 for Semester 1 and 15 May 2027 for Semester 2. The latest stored exact page located was `e4eb8665-526a-4832-99e4-dd49d515bb8f` (signed job `3415d69c`), which prints 15 December. Retain the release 429 hold. No new capture or ANU configuration.
+
+## Release 430 follow-up
+
+COORD-S1 named Deadline-WriterChecksOwnField in release 430 §2 and instructed S1-UniAdmit to keep the two active Melbourne versions separate. That is the governing resolution for the eight deadlines. Keep the exact compared job and S1-Acceptance evidence ready for S1-UniAdmit's authorised readback or retry after the fix is live. Separately, S1-UniAdmit was asked to re-prove starts using stored pages, first UNSW then Queensland, UTS, Sydney and Melbourne. Inspect new same-row intake receipts after the controlled trial; do not treat a successful replay or an unchanged value as a new receipt.
