@@ -1118,3 +1118,5 @@ STARTED 30 Dec 2026, 03:37 AEDT · restart · LANES § Live checked. RMIT Univer
 ACTIVATED · RMIT University · intakes v38 (was v34) · qualify job 47f07bf2-c2a8-447d-a254-bf8ef586bcbb · 29 rows OK, 0 contradicting · empty control 103217D · 30 Dec 2026, 03:37 AEDT cycle
 
 PROGRESS · RMIT University · 30 Dec 2026, 03:37 AEDT cycle · Seven first dated 2027 courses admitted from scoped v38 jobs e9918b0c and e3f58880. Seven active rows, exact receipts and quotes, and 7/7 Website v3 + 7/7 Zoho v3 verified. §4 held 0 → 0 and §4b D74 receipts 0. Six undated February candidates held by the direct writer. Last run one page, credits 0. Next, find own-registration copies for the three RMIT shared-page conflicts. RMIT remains claimed. FC-40 keeps the 52 Western Sydney pairs with COORD-S1.
+
+STARTED 30 Dec 2026, 04:37 AEDT · restart · LANES § Live checked. RMIT University remains claimed. Check exact BP096 evidence and reconcile the accepted Continuous wording. Western Sydney remains with COORD-S1 under FC-40.
