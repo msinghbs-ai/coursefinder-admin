@@ -7151,3 +7151,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 23:25:50 AEDT · COORD-S1 hourly run (scheduled 23:19). Records #6893 (STARTED, merged 77c25614) and #6894 merged as a295001d, read back against main: release 444 (no 445), the 23:30 lane line, the 23:30 log entry and one lessons entry, each present once; no conflict markers. Live: read-only checks of the migration head, cron, locks, the search refresh job and its queue, and one stored RMIT copy; no value written, capture, window, rule, switch or Layer 4 decision. Needs Platform Admin: no new name; (147) blind-test sign-in still open.
 Signed: COORD-S1
+
+- 29 Dec 2026, 23:52 AEDT · COORD-S1 (Platform Admin chat, his 23:40) · La Trobe, Southern Cross, Bond and Melbourne opened; 149 Firecrawl captures (149 credits, none refused), page text read for all; Bond 151 courses India, 93 Nepal matched by own CRICOS and program code. Release 445. Standing order section 9 added. No catalogue value written, nothing switched on.
+Signed: COORD-S1

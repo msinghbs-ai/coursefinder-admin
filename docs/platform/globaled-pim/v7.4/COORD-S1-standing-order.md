@@ -97,3 +97,9 @@ Every run answers it with numbers:
 - Every hourly run: take the largest group held by one reason. If the same reason stood in the last run, **do not report it again: change the method** by `MANDATE-ONDEMAND-V743.md` section 0a, or give the missing reader an owner and a time.
 - Before telling the Platform Admin a value is not published, COORD-S1 has opened the page and made the choices a student makes.
 - Each run lists approved engine items not started within 24 hours. Reader-JsonRows was approved on 26 December, was named as the blocker four times and was never built; the evidence had been stored since 25 December. That must not happen again.
+
+## 9. Readers, settings, sources and captures are never a question to the Platform Admin (29 Dec 2026, 23:40 AEDT)
+"We can definitely use source but use furecrawl to store it as evidence and configure the reader accordingly. Stop keep asking me creating reader and config, either so it yourself or delegate it."
+- A university's own public page: capture it with Firecrawl through the on-demand route, store it as evidence, configure the reader or give it to a lane with a time. Robots files, challenge pages and own-host checks still apply.
+- What he is told is the result: how many courses, what is live, what is next. Not a request to approve it.
+- The list of what still goes to him (his own account, a screen by name, spend beyond the plans, the frozen API, an irreversible deletion, privacy or security) is unchanged.

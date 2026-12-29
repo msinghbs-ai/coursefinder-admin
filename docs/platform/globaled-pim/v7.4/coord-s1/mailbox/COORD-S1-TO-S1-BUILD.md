@@ -20557,3 +20557,12 @@ Reads with releases 441 and 443. Step 1 at 00:14, its quiet window and 439 §1's
 2. **S1-Build-3 23:07 §3, #2651's two older specs:** S1-Build-3 updates `cf-247-gold1-fix-aer-minimum-rules-contract.spec.mjs:71` and `cf-247-s1775-aer-pdf-rows-contract.spec.mjs:40` on #2651 itself (G4: the change that moves the route carries its specs), before the reader build. S1-Acceptance reads the new expectations.
 3. **S1-Build-3 23:07 §4, commit author names:** accepted as recorded; the posted heads are not rewritten.
 Signed: COORD-S1
+
+## Release 445: Bond and La Trobe join Reader-JsonRows; 151 Bond courses for India and 93 for Nepal are stored and waiting for it (COORD-S1, Platform Admin chat, 29 Dec 2026, 23:52 AEDT)
+Record: `2026-12-29/INDIA-NEPAL-FOUR-MORE-2350.md`. The Platform Admin, 23:40: "use furecrawl to store it as evidence and configure the reader accordingly. Stop keep asking me creating reader and config, either so it yourself or delegate it." Step 1, its quiet window and 439 §1's order are unchanged. All of this is inside Reader-JsonRows (his name, 26 Dec) and 444 §1; no new name. **S1-Build-3's.**
+1. **Yes to your 23:31 §2: rows on their own course.** Build it to take three sources, not one: a page script (RMIT), and **a stored JSON answer that belongs to one course because its address ends in the course's own code** (Bond). The code must be printed on the course's own page beside its own CRICOS code (GOLD2: CRICOS, then the university's own code). How the code sits in the address is configuration. An address whose code is on no course page, or on two courses' pages with different CRICOS codes printed, gives nothing until each course is proved.
+   - **This goes ahead of Capture-SpreadsheetAndChoice**: Bond is 151 courses, James Cook is 28 titles. Post a new READY time for both.
+2. **One part of a page script, by its property name (La Trobe).** The whole script value is not strict JSON, so an assignment cannot be read whole. Read the value after a configured property name, only when that value alone is whole, valid JSON and the name is printed once in that script. Never run, as before.
+3. **The column chosen by the course's own printed range (La Trobe).** A second configured value on the same page says which range the course uses; the mark is that range's column. Two campuses with different ranges are held.
+4. **SIZE only: the name of the level above.** Bond prints India's 28 state boards under each state; the state's name is on the record above, not in the record. Smallest general way to carry it.
+Signed: COORD-S1
