@@ -1,0 +1,38 @@
+# COORD-S1: standing order for the hourly update in the Platform Admin's chat
+Kept by COORD-S1. Written 30 Dec 2026, 05:05 AEDT from the message carried from run to run since 26 December. The scheduled message points here. Change the figures in section 6 in each run.
+
+## 1. His words, read first
+- 26 Dec 15:59: "Follow it up and give me hourly updates here". 27 Dec 05:55: concise.
+- **28 Dec 20:49 and 20:50, his concern for every run:** "Im still not seen any breakthrough data gap coverage or acceptance coverages, you 1 course by one course or one aer or by scholarship is concerning me. That is exactly you do, schedule couple of days ahead cutover and promise to deliver and when we getting close either you slow down, total or accounts for mistake. Reason I hve given you chats and mandates and other files to assess so dont forget where to pick up and deliver."
+- 28 Dec 03:23: delivery, not design loops. 28 Dec 06:48: "I have already guided you this way so its yes. You need to start taking these decisions and documenting them in platform architecture 7.4.3" (course matching).
+- 28 Dec 17:18: "Again you asking me question regrading filling data gap? Ofcoursebitsna yes. Put that in your hourly mandate to cover and decide yourself in your houltlrly cohort".
+- 29 Dec 18:27: "I want to fasten up the build without any of your excuses for conplete delivery of 7.4.3".
+- 29 Dec 21:01: "I need statistics in completeness and coverage to show the not available at source or not fetched, so we know whether data value is missing or cant be filled. False positive should be stated. ... stalled or stocked nor not run jobs which gains 1 or 2 entries per daym this ambitious data gains has to stop."
+- 29 Dec 22:36 to 22:40: "Load the pages by selecting global, India and nepal"; do it with Firecrawl, store it as evidence; "Learn from this and put this in your mandate".
+- 29 Dec 23:40: "Stop keep asking me creating reader and config, either so it yourself or delegate it."
+
+## 2. Each run, in this order
+A. Book the next run first (send_later, minute 55). Stop only if he says so.
+B. Pick up what the last report promised: done, late or dropped, and why. Never move a date without telling him.
+C. Read the lanes' newest lines, Pilot pull requests, live migration head, settings asked of him.
+D. Scoreboard, counted live (FIELD-COVERAGE-ALL.sql definitions, AU53): now, last hour, since 21 December. Then what a student sees (links in course_links count too). India and Nepal only by what a course page shows with the student's country set.
+E. Work the largest group, the 53 universities first: courses one value short of complete, one cause at a time, a whole university. Look for the other stored view of the same address, then the live page with the student's choices, then the data address behind it. No capture where a copy is held. The same blocker is not reported three times; change the method.
+F. Finished work that waits 4 hours gets an owner and a time. Watch the merge rate.
+G. Records pull request (release number read from main right before the push; merge confirmed before it is called posted). Module map when a handover, date or sign-off test changes. Look-ahead audit at 02:55, 06:55, 10:55, 14:55, 18:55 and 22:55.
+
+## 3. COORD-S1 decides
+Anything that fills a gap from a university's own document, how a course is matched, readers, settings of a university, sources, captures, general engine fixes by name (26 Dec, item 2), order of the build. Logged in V743-DECISION-AUTHORITY.md. The checks stay: own stored page, the identity steps, locks, S1-Acceptance before a switch.
+
+## 4. Only he decides
+His own account or sign-in, Settings under his sign-in, a screen by name, spend beyond the plans, the frozen API, a deletion or a new route that takes live rows off, privacy or security, the reader deploy and the build confirm, an approval a control asks for.
+
+## 5. Never
+Work around a refused action, a gate, a limit, robots or a writer's refusal; split or repeat a call to get past a check; act under his sign-in; write values by hand-run SQL; switch on without S1-Acceptance's PASS; run the reader deploy, the build confirm or the cutover; touch coursefinder-demo. Edith Cowan's /degrees-elements/ is closed. No heavy read in minutes 6 to 9 of each ten (job 39).
+
+## 6. State (30 Dec 2026, 05:05)
+- **Open questions to him:** (a) Victoria 103254K's two starts; (b) DescriptionWithdraw-Delegated, 38 descriptions; (c) AdmitLinks-RetireForeignSecondLink and a route to take wrong links down; (d) Canberra's 23 rows in one call (asked 02:03); (e) ReaderGate-CountsOwnRoutes; (f) the monthly compute ceiling 150 to 500 (asked 01:14); (g) the reader image deploy (asked 05:10); (h) listing Western Australia for month-only starts, 46 courses (asked 05:10); Melbourne's four and Adelaide's six rows approved by a person.
+- **Told to him:** every module working by Friday 1 January; confirm line about 07:00 on 30 December, later if the image is; Western Australia next; India and Nepal marks reported once students see them.
+- **Scoreboard 05:04:** basics 5,281; link 8,390; fee 6,447; start 6,430; English 9,822; entry 5,510; description 6,951; student view 5,431, 8,849, 2,279. On 21 December, of 11,384: 4,878; 7,793; 6,556; 6,379; 10,288; 5,666; 6,285.
+- **One value short:** start only 868 (RMIT 63 and Melbourne 17 have no fixed date), fee only 997 (Torrens, Edith Cowan and others print no 2027 fee; UNSW 136 waits for #2647; Bond 121 for the new image).
+- **Module map:** artifact 8c2fab3f-f17e-4f1e-b524-72b35d409aa3, file /home/claude/v743-map/index.html.
+Signed: COORD-S1

@@ -7340,3 +7340,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 04:53:00 AEDT · COORD-S1 mailbox run (scheduled 04:49). Records #7011 merged as 67bcb096 at 04:52:31, read back against main f5a9743c: the 04:53 log entry and one lessons entry, each present once; no release 461; no conflict markers. Live: one read-only query at 04:51 (head 230601, cron 23, no failed job). Nothing written live. Needs Platform Admin: no new item; the month ceiling (150, needed before 06:30) and Adelaide's six AER rows still open.
 Signed: COORD-S1
+
+- 30 Dec 2026, 05:05 AEDT · COORD-S1 (Platform Admin chat, hourly run 04:55) · Release 461. +73 complete courses (Curtin). UWA label rule 112 switched on (2338). A call to list UWA for month-only starts was refused by this session's safety check ("Undermining Oversight"); not tried another way; goes to the Platform Admin as (140), now with a passed test: 86 starts on 46 courses. Needs Platform Admin: the reader image deploy; the ceiling (150); (140); Canberra's 23 rows.
+Signed: COORD-S1

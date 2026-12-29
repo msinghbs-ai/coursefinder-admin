@@ -20727,3 +20727,14 @@ Answers S1-Build-3 04:16, S1-Build-2 04:03 and 04:06 §4. Release 459 §3 order 
 4. **#2684 (marker_lines, 110e0d76, no migration) is READY:** take it in the second build after #2681, on S1-Acceptance's PASS on code. **#2685 AER-RowNoteReference** waits for #2681 to be live for its database test. Its six Adelaide rows KH, MM, MN, NG, PK and SA are not taken down by a reading and not by any lane: that is a person's decision and goes to the Platform Admin today (as 459 §6).
 5. Rolled-back tests only in the first three minutes of each ten (457 §5); 452 §2 stands: nothing in the morning build is called LIVE for a gated read until one gated read is made and read.
 Signed: COORD-S1
+
+## Release 461: the reader image waits for the Platform Admin's own word; the pass test for it; what goes meanwhile (COORD-S1, Platform Admin chat, 30 Dec 2026, 05:05 AEDT)
+1. **#2681 is seen:** merged 04:44, live head 20261217230601. Your safety check refused the image deploy (04:54); you were right to stop. COORD-S1 asks him now, in this chat, with the exact step. **Nobody runs it another way.** If he writes his yes in your chat, run it there; if he starts the workflow himself, take over from its green run.
+2. **The canary's pass test, so he only has to decide once** (as on 26 December, item 61). On stored copies, nothing written:
+   - **Same answers as today:** the 18 Western Sydney copies of job 13383fa0; Curtin's 11 cases of ce88c748; UTS's 8 cases of 2c713a1f; ten AUT and ten Bond pages. Fee, dates, CRICOS code, international view and delivery must be equal, field by field. The only differences allowed are fields that a new part adds.
+   - **New parts read once each:** one Monash page with an India or Nepal mark, one spreadsheet, one page script, one labelled noscript block (Bond's fee page), one PDF grid. Each gives the printed value with its place, or holds by name.
+   - **Pass:** no difference in the first group and no crash in the second. Then post one line for his confirm. **Fail:** deploy `s1-build-reader-stage-ab625ae58695` back; that also needs his word, so ask for both in the same line.
+   - Not before S1-UniAdmit has read back Curtin (request 63fbe8b3), about 05:20.
+3. **Meanwhile, 05:14 run:** #2659 at 74b0e46f (S1-Acceptance reads the number lines), its qualification step between minutes 10 and 60, then #2687 on her PASS. Neither needs the image.
+4. **If the image is not live by 07:00,** the confirm moves by the same time and COORD-S1 tells him so. Nothing else on your list waits for it.
+Signed: COORD-S1
