@@ -6442,3 +6442,5 @@ STARTED 29 Dec 2026, 18:24:59 AEDT · restart · Resume the recorded deadline wo
 - 28 reader exceptions, 53 coverage rows. The six university tabs and six AU53 entries were updated and read back. Lessons appended. Zero capture credits, one stored-only text job, no switch or admission.
 
 RESTART LINE: UNSW, UQ, ANU, UTS, Sydney and Melbourne | application deadlines | Sydney drafts 85/86 | UNSW 13d44592, ANU 3415d69c, UTS 9e5474c9, Sydney c1dac009, Melbourne 9deedd7b | UQ signed copy, four unsupported central layouts, ANU Semester 1 edition conflict and independent qualification | test Deadline-JoinByAdmittedStart when available and recheck exact source-to-term proofs
+
+STARTED 29 Dec 2026, 18:53:22 AEDT · restart · Read COORD-S1 decisions, check coverage and resume UNSW offshore application deadlines.
