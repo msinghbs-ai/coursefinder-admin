@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 22:16 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 22:30 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -150,3 +150,4 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 
 **29 Dec 22:16.** Done, never repeat: withdrawals 478229 to 478420 (twins list 2, 187 rows; AK1053 and AK4662 July; Queensland 081756G, 096592K). Rebinds 477929 to 478112 (UTS, 126) and 478717 to 479080 (Queensland, 270). Read jobs 54dc3360, 8db66a08 (UTS), a5b32e6a, 026f996d (Queensland, draft v34). New Zealand stands at 306 starts (AUT 187). **AK1053 and AK4662 out of every Admit now.** Re-proof lists in force: `UQ-STARTS-REPROOF-2.csv` (528), `UTS-STARTS-REPROOF-2.csv` (294), `SYDNEY-STARTS-REPROOF-2.csv` (478), `send` rows only, starts only, after #2660 is LIVE; Queensland also after v34 is switched on by S3-FieldConfig; Sydney also after draft 90 and the rebind of its 250 courses. UTS: 62 courses (118 starts) wait for a rebind that prefers the international view (asked). Sydney 115416J, 115417H, 117213D August stay. Waikato waits for Intakes-PlanAcceptsOwnCopyIdentity. COORD-S1's English order of 21:15 is withdrawn. After a withdrawal, if the answer says `busy_queued`, ask `search.course_refresh_request_v1` for those courses only and read both feeds; the full rebuild fails at 300 seconds since 21:26.
 
+**29 Dec 22:30.** The search rebuild works again since 22:16 (182 seconds, queue empty). Still read both feeds after every withdrawal. UTS: the 62 courses (118 starts) wait for Rebind-PreferInternationalView (release 440 item 4, S1-Build-3).
