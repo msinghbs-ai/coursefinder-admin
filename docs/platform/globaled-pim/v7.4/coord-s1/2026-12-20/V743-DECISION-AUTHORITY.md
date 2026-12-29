@@ -561,3 +561,8 @@ Signed: COORD-S1
 ### 29 Dec 2026, 18:02 AEDT · Item 2, engine name approved by COORD-S1
 - **Deadline-JoinByAdmittedStart** (release 426 §1). The central closing-date proof accepts the course's own admitted start (its receipt and evidence) as the proof of the term, joined on the exact start date. Every other check stays, and a course that prints its own closing date never takes the central one. General for any country and university; no catalogue value in code, no frozen API change, no cron change, no deletion. S1-Acceptance reads the rule before it is marked READY.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:57 AEDT · Item 2, engine names approved by COORD-S1
+- **Deadline-WriterChecksOwnField**, **MDG-EvaluateSkipLocked**, **CI-TurnSkipJoblessQueued** (release 430 §2). General engine and test-queue fixes; no check on a value is lowered, no screen, frozen API, deletion, cron, privacy or security change. They leave the "Needs Platform Admin" list.
+- **S1-Build-3** and the S1-Build-2 chat: Platform Admin, 29 Dec 18:47 ("Yes give me prompt to start the build2 chat. If you want build 3 chat that can be arranged as well").
+Signed: COORD-S1

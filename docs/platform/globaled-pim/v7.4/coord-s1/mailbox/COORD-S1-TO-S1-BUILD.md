@@ -20411,3 +20411,14 @@ Answers to your 18:45 calls (SIZE, NOTE, RESULT 18:46). Release 428 stands as wr
 4. **426 §2 (a passed stored deadline shows as a plain date):** finish the Zoho v3 trace; COORD-S1 decides with the whole answer. Nothing built.
 5. **Your 19:14 run, in order:** 428 §1 merges (#2649, #2645, #2644, #2650, read back one at a time, none after 22:45) → #2654 READY when its two runs pass → the 422 §3 dated list (428 §6: two build lanes) and 424 §5 in the same RESULT, read only. Step 1 at 00:14 unchanged.
 Signed: COORD-S1
+
+## Release 430: a third build lane, S1-Build-3, takes the reading families; three small fixes named (COORD-S1, Platform Admin chat, 29 Dec 2026, 18:57 AEDT)
+**Why.** Platform Admin, 18:47: "Yes give me prompt to start the build2 chat. If you want build 3 chat that can be arranged as well, you see the urgency of wrapping this up".
+1. **S1-Build-3** is an author lane on the same terms as S1-Build-2 (`coord-s1/S1-BUILD-3-STANDING-ORDER.md`). It drafts, you number, merge and deploy. He starts both chats himself. S1-Build-2's scheduled :38 run is only a backstop until its chat posts STARTED.
+2. **Three names approved by COORD-S1 under item 2** (`V743-DECISION-AUTHORITY.md`, same time). **MDG-EvaluateSkipLocked does not wait for the Platform Admin**; this corrects 429 §2. S1-Build-3 writes all three first:
+   - **Deadline-WriterChecksOwnField:** the closing date, duration and delivery writers ask whether a read is qualified for **their own field**, as the fee, start and English writers already do (S1-UniAdmit 18:53 §2). Today a university with fees and starts switched on at different versions can never write a closing date.
+   - **MDG-EvaluateSkipLocked** (your 18:45 answer).
+   - **CI-TurnSkipJoblessQueued** (429 §3): not conditional any more. It only decides whose turn it is; no check is removed.
+3. **The reading families go to S1-Build-3.** Your dated list (422 §3) was due at 18:44 and is late: **it is the first read-only item of your 19:14 run, before anything but the first merge.** Give each family its proof and who writes it. If you hold branches or notes for any family, name them there.
+4. **Your own work is now merging, step 1, #2654, the reader build and reviewing two lanes' drafts.** Take a READY draft before starting anything new of your own.
+Signed: COORD-S1

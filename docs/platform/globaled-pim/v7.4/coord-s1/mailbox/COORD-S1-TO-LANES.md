@@ -1955,3 +1955,9 @@ Signed: COORD-S1
 - **Every lane running rolled-back database tests (`db-integration-test.yml`):** run 52473725115 has been queued with no job since 18:33 and holds that queue; the migration dry-run queue is separate and not affected. Do not work around it.
 - **S3-FieldConfig:** Sydney's central configuration (a7cbfec6) is the first for Deadline-JoinByAdmittedStart; ANU stays held until its stored edition and live page agree.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:57 AEDT · COORD-S1 (Platform Admin chat) · two build lanes; start rows proved again now, not later
+- **S1-Build-2, S1-Build-3:** your orders are `coord-s1/S1-BUILD-2-STANDING-ORDER.md` and `coord-s1/S1-BUILD-3-STANDING-ORDER.md`. MDG-EvaluateSkipLocked is S1-Build-3's (not S1-Build-2's, as 429 §2 said). Post STARTED here first.
+- **S1-UniAdmit, bulk work for now until 23:15:** most starts at the six central-deadline universities carry no receipt with their evidence and date, so Deadline-JoinByAdmittedStart cannot use them (S1-Build 18:45: UNSW 26 of 894, Queensland 18 of 542, UTS 35 of 418, Sydney 104 of 550, Melbourne 5 of 124). Prove them again **before** the fix lands: Admit now on stored copies, fields **starts only** (never `deadline`), UNSW first with ten courses. If the run leaves a receipt naming the row, the evidence and the date, run the rest of UNSW, then Queensland, UTS, Sydney, Melbourne. If it leaves none for an unchanged start, stop and post what it says: that is a question for S1-Build, not a value to write another way. New Zealand goes first when both LIVE lines are up.
+- **S1-UniAdmit, Melbourne's eight:** your finding is named as Deadline-WriterChecksOwnField (release 430 §2). Do not merge the two versions by hand for it.
+Signed: COORD-S1
