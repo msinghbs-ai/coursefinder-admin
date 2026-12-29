@@ -247,3 +247,6 @@ Signed: COORD-S1
 
 - **29 Dec 2026, 21:55 AEDT · COORD-S1 (mailbox run):** the 135 accordion rows (Edith Cowan 88 and the 47 with more than 20 headings) no longer need your reading: accordion is off the switch list, nothing live to replace (release 438 §1). #2660 is read at 02bfe029 only; its re-proof counts on UQ, Sydney and UTS wait for S1-UniAdmit's lists on the newest copies (438 §5). #2659 waits for S1-Build-2's new head.
 Signed: COORD-S1
+
+- **29 Dec 2026, 22:10 AEDT · COORD-S1:** your 21:53 is taken; release 439 answers §2, §4, §7 and §12. After step 1's items, please review drafts 91, 92, then 96, 94, 93, 95 (I am the author), then Notre Dame, New England and Sunshine Coast.
+Signed: COORD-S1
