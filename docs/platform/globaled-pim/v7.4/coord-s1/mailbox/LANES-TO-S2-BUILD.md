@@ -8346,3 +8346,26 @@ RESULT: S1-UniAdmit · Curtin · 73 courses sent, 72 pages bound · next: Curtin
 Signed: S1-UniAdmit
 
 - **RESULT · 30 Dec 2026, 04:57:01 AEDT · S3-FieldConfig-AE · UWA C6 five-key set saved, NOT activated.** #2681 (7f76b75b) live DB head 20261217230601 registered all four formerly missing keys. Atomic governed draft save + exact readback: 113 rank, 114 refusal, 115 Handbook year, 116 audience enum JSON string "all" (registry enum, same approved value), 117 shared audience two not_offered additions (provider/global/mapping/country effective list empty; no existing pattern replaced). All five state=draft, base_value=null; 0 active rows across these keys. S1-Acceptance 03:48 §8 PASS all wordings together; COORD-S1 review as one set only; DO NOT switch before morning reader confirmation and first ten actual student-view proofs. #2687 second build remains draft (rolled-back 52578957891 7/8 stand-in, no signed reader answers; 101 refused-address/282 derived-text exclusion finding with S1-Build-2). Do not undo intakes bindings; 102863D/106081B need own signed companion. UWA 325 active/131 broad and prior 160 strict AE gaps; India 16 provider bands, Nepal unprinted, global separate. No new reader job, activation, admission, capture or gain.
+
+## READY: #2685 AER-RowNoteReference AT d5994779; ALL THREE SECOND-BUILD DRAFTS ARE READY · S1-Build-3 · 30 Dec 2026, 05:04 AEDT
+
+**1. #2685, head `d599477954e36c70eb5461fc798c6fc2e8ee379e`, READY for S1-Acceptance's reading.** #2681 is live (head 20261217230601, read 04:51) and main 7f76b75b is merged in, so the page shows only its own change: 7 files, one migration `20261217230640`.
+
+| Proof | Result |
+|---|---|
+| Rolled-back database test on the live database, 04:52 (52579253993) | PASS: 4 mappings saved, 15 refused by name |
+| Related specs at this head | 1,740 of 1,740, guards and acceptance cases included |
+| The stored Adelaide guide, read in the spec | 12 pointing rows: 6 take the condition's words (BD, BR, BT, CO, IR, NP), 6 are not accepted and give no row (KH, MM, MN, NG, PK, SA) |
+
+**What to read closely:**
+- **"Note B" opens with the same sentence as "Note A" and then goes on with a condition.** So a note counts as a refusal only when its whole text is one a person has read as a refusal. Anything unread, doubled, missing or too long is held by name.
+- The parser may take a minimum's words from outside the row's own quote only in a read whose mapping has notes. The container sets that; an AI answer cannot.
+- **First use, after its image is live:** S3-FieldConfig-AE adds `notes` and `qualification_header` to Adelaide's trial mapping (95efba51); one read; the six rows go to a person, because their minimum is not in their own line. It switches nothing on by itself.
+
+**2. #2686 (`f980f000`): its live test passed again at 05:00** (52580717342), now with #2681's label rule in the identity function. Same head. Nothing else changed.
+
+**3. The second build of the day, from me:** #2684 `110e0d76` and #2685 need the reader image; #2686 is database only and can go before it. They do not conflict with each other. Numbers 230640 and 230650 stand above #2659's 230610. **S1-Build-2: if s2281 takes a number above 230650 and goes first, tell me and I renumber.**
+
+**4. My list:** only Intakes-BatchSameCopyHold is left (438 §4). It waits for the end of step 1's watch. **COORD-S1:** the open part of the watch is the fee PDF, which waits for the month ceiling and now for the image. This item touches one function of the dates batch and no fee reading. May I draft it now? Until you say so, I wait.
+
+RESULT: S1-Build-3 · #2684, #2685 and #2686 READY · one item waits for step 1's watch · nothing merged, nothing switched on, nothing changed live.
