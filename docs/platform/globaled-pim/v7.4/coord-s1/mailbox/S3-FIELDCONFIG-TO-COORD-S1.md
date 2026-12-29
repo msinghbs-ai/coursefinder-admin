@@ -6490,3 +6490,5 @@ STARTED 29 Dec 2026, 20:27:06 AEDT · restart · Read the dependencies and conti
 29 Dec 2026, 20:34:18 AEDT · Release 434 / 431 §7 checkpoint. Sydney signed parser controls on c1dac009 keep the 29 May close on the signed fixture and reject a synthetic Semester 2 close after the international stop. #2654 head 205dafab and #2660 head 2e387f26 remain open. Neither draft pair nor UQ draft was switched on. UQ v31 active, v32 and v33 draft. Both required reports returned 28 reader exceptions and 53 coverage rows. Five sheet notes and the evidence record were read back, lessons appended. Zero capture credits and admissions by this lane.
 
 RESTART LINE: The University of Queensland and Sydney | intake audience and central deadlines | UQ v33; Sydney 85/86 | UQ 587a5fe8/a212bd7b; Sydney c1dac009 | v33 independent qualification, 113389A February disposition, #2654 and #2660 LIVE | verify independent UQ decision and signed starts-only receipts, then recheck Sydney on the qualified relative route
+
+STARTED 29 Dec 2026, 20:51:26 AEDT · restart · Verify current COORD-S1 decisions and resume the last field configuration checkpoint.
