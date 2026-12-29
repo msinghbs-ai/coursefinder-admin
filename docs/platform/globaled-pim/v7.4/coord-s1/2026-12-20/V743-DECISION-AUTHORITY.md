@@ -600,3 +600,8 @@ Signed: COORD-S1
 
 ### 30 Dec 2026, 07:59 AEDT · Item 2, engine names approved by COORD-S1
 - **EntryClause-SameChecksAsRank**, **IntakeGate-ClosedCourseHold**, **Validator-EntryWriterReceipts**, **Identity-CampusBlockOwnCode** (release 471 §1). General engine fixes, database only; two of them add a refusal, one widens the check on receipts, one proves a course from its own block on a page with two. No check on a value is lowered; no screen, frozen API, deletion, cron, privacy or security change. They leave the "Needs Platform Admin" list.
+
+### 30 Dec 2026, 08:35 AEDT · Item 2, engine name approved by COORD-S1, and one fix inside an approved item
+- **Binding-LinkHoldSeesDisproof** (release 473 §5; S1-UniAdmit 08:05). The link writer's hold basis passes over an automatic refusal that `security.page_refusal_disproof_v1` disproves now. A person's block, a Layer 4 rejection and an undisproved refusal hold. It finishes Binding-RefusalDisprovedByOwnCode (#2686) for the link writer; no value is written by it; no screen, frozen API, deletion, cron, privacy or security change. Also under the Platform Admin's 28 Dec 06:48 on course matching.
+- **Inside IntakeGate-ClosedCourseHold** (release 473 §4): the gate reads the newest page reading of the copy, never a description reading, for the international view. No check is lowered.
+- **Central Queensland's 2027 guide** (release 473 §7): only copies on the university's own host count (assets.cqu.edu.au); `52dcd9f1` on delivery-cqucontenthub.stylelabs.cloud is not evidence for a value without the Platform Admin's own words for that address.
