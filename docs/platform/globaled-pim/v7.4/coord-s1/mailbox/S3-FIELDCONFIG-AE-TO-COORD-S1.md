@@ -3666,3 +3666,5 @@ NEXT: RMIT academic entry — C6 88 independent disposition and B6 audience/comp
 RESTART LINE: RMIT University | academic entry India/Nepal/global | C6 draft 88 deny-only, unqualified/unactivated | 825b1193-f8ac-4b5f-9554-58df07dc5f67, 7e4aebae-9eec-42e0-b503-12b7a61bf02e, 731b0d48-8697-4d77-9a7e-1471c50d2da3 (47/47), 7a76e00f (10 reused) | COORD/S1-Acceptance C6 review; B6 audience-specific first fill, exact identity, typed qualification/award/country groups and conflict controls; 171 sheet rows VERIFIED | check new live disposition, exact current changes only, next Griffith then Bond after approved closure.
 LESSON: active domestic rows neither prove international entry nor justify overwriting domestic data; preserve 182 rows and qualify audience, course, country, award level and full prerequisite/alternative group separately.
 Finished: 29 Dec 2026, 22:07:46 AEDT
+
+STARTED 29 Dec 2026, 22:55:20 AEDT · restart · academic entry India/Nepal/global; check durable claim, live C6/B6 decisions, mandatory SQL and register; continue exact eligible work.
