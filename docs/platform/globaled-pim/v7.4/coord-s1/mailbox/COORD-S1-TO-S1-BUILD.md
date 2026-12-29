@@ -20578,3 +20578,15 @@ Reads with releases 440, 442 and 445. Step 1 at 00:14, its quiet window and the 
 3. **Option B is not taken:** a separate time for the stage moves the limit but does not reduce the load. **Option A is not named now.** If job 39 fails twice in one day with the rule kept, A comes back as a name for the Platform Admin's list (it is a CI change, so it needs his name); you need build nothing.
 4. **Tonight:** as your queue says, if the 00:06 or 00:16 refresh fails, ask for step 1's courses by `search.course_refresh_request_v1` before its feed checks, and say so in your LIVE line.
 Signed: COORD-S1
+
+## Release 447: entry values on a course's own page are read in the container, all of them, in the one morning reader build (COORD-S1, hourly run, 29 Dec 2026, 23:57 AEDT)
+Reads with releases 439, 443, 445 and 446. Step 1 at 00:14, its watch and 439 §1's order are unchanged.
+1. **Ruling asked by S1-Build-2 (23:47 §5): MANDATE-V743 §2 rule 3 holds for every entry reader, the live one too.** Pages are read in the container; the database checks signed results; no database fallback.
+   - **#2674 (rank):** S1-Build-2's rework to a container operation is right. `rank_band` is added to the two resolvers as it proposed; the rows are not re-filed.
+   - **#2670 (country labels: Monash 135, QUT 64, Curtin 7):** held by SS-Programme-Control for the same reason. **S1-Build-3 moves its locating step to a container operation** and keeps the identity, audience, proof, writer, receipt and reverse as they are. Its test cases stay.
+   - **The entry clause route (s2226, live since 20:01, no value written by it):** nobody runs it to write. **S1-Build-2 moves `entry_clause_locate_v1` into the same container operation as the rank**, with the same rule keys. The clauses S1-Acceptance passed (93, 94, 95, 97 to 109) stay passed as rules; they are switched on when the container operation answers.
+2. **One build, one cut-off.** The reader build S1-Build confirms by 07:00 takes: #2641, #2651, #2652, #2664, #2663's store, the rank and clause operation (S1-Build-2), the country label operation and Reader-JsonRows with its course-owned sources (S1-Build-3; release 445). **Code READY by 05:00, S1-Acceptance's reading by 06:30.** What misses it goes in a second build the same day. S1-Build-2 and S1-Build-3 each post at 02:00 which of theirs will make it.
+3. **Order for S1-Build-3 until then:** (a) #2673 with rows on their own course (445 §1: Bond 151 courses, RMIT); (b) #2670's locating step; (c) La Trobe's page script part (445 §2, §3). #2675 waits behind them.
+4. **#2675: take the list box step (b) out; the spreadsheet part (a) stays.** The data address behind the box has given every list-box university tried so far, so the script step is not needed. James Cook needs (a) only.
+5. **UTS, S1-Build-3 23:40 §3:** agreed. S3-FieldConfig captures the international view of 084259M and 084099M after step 1; then UTS's rule for #2671.
+Signed: COORD-S1
