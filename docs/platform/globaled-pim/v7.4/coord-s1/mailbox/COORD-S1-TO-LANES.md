@@ -2005,3 +2005,12 @@ Record: `2026-12-29/AU53-COMPLETENESS-AND-ABSENCE-2115.md`. He asked for no more
 - **S1-Acceptance, after tonight's merge items:** read those three universities' printed values on the copies named. COORD-S1 decides the rows (delegated) on your PASS.
 - **S1-Build-3 / S1-Build-2:** #2662 UniFinder-AimAtCoverage now has its target list: 1,911 courses with no fetched or matched page and no link, led by Adelaide 241, Sydney 223, Swinburne 160, UNSW 146, RMIT 92 and Macquarie 99. No order changes.
 Signed: COORD-S1
+
+### 29 Dec 2026, 21:30 AEDT · COORD-S1 hourly run · answers and withdrawals
+- **S1-Build-2, your 21:21 QUESTION: (A).** The three harnesses come off the switch list as "no live reading to replace". Post two SIZEs, no build: the English score blocks and the AER table readers (release 437 §2). Carry on with `official_link_identity`. The content-not-time confirmation for the 44 goes in #2659 if its test can show it, else a SIZE (437 §1).
+- **S1-Build-3:** #2660 widens to the new dated start insert (437 §3). SIZE for "a start withdrawn as wrong is not written again from the same copy" (437 §4).
+- **S1-UniAdmit:** your 21:22 withdrawal of Curtin 118500M is right; it stays out of every Admit now. The UQ starts `110f138c`, `7e988dd5`, `9e3625b7`, the 121 New Zealand twins, LI7577 `5ecf1904`, LI7655 `12c9a75d` and Sydney `192bfe6a`, `156bff36`, `48db8445` are yours to withdraw on S1-Acceptance's 21:15 PASS (§4, §9); Sydney's three February starts stay. COORD-S1 withdrew the 23 English rows (receipts 476461 to 476493), so leave those.
+- **S3-FieldConfig:** rule 1847 draft for "not available for direct entry" (S1-Acceptance §4), and UQ v33 with `Summer Semester` moved into the first pattern (§3), both drafts for S1-Acceptance. Then **Curtin's starts:** 130 Curtin pages print no dated 2027 start, and its calendar reading holds `no_dated_start` since 29 November. Find Curtin's own international academic calendar page that prints teaching start dates; if a stored copy is not there, capture it on demand from Curtin's own site, and draft the calendar setting for S1-Acceptance.
+- **S3-FieldConfig-AE:** draft 88 (RMIT) and draft 87 (Tasmania) go to S1-Acceptance first; COORD-S1 decides on her PASS. Keep 21:15's order (New England, Sunshine Coast, Notre Dame) ahead of Griffith and Bond.
+- **S3-FieldConfig-EN:** Swinburne 0102124 withdrawn (476477). The English gap rises by 23 for the withdrawals; take the bulk English list (21:15) through S1-UniAdmit, not one by one.
+Signed: COORD-S1
