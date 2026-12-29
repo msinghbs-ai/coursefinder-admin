@@ -4464,3 +4464,5 @@ RESTART LINE: Curtin diagnostic CLOSED | English | no eligible draft, CSU v7 old
 LESSON: Actual bound artifact UUID and SHA must match the signed proof even when the source URL is identical; a qualified intake module or typed numeric shell does not confer English writer authority. Root and typed international flags, exact selected artifact and named bands all matter.
 Finished: 30 Dec 2026, 04:07:51 AEDT
 
+
+STARTED 30 Dec 2026, 04:50:18 AEDT · restart · English AU53: read current mandates and evidence decisions, both mandatory SQL reports, pursue newly proved English cases and exact reader activation gates.
