@@ -4676,3 +4676,6 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 - STARTED 30 Dec 2026, 10:50:15 AEDT · restart · English only: check new COORD decisions and confirmed image; Federation/Victoria current saved-version case tests, exact P0 disposition and next eligible own-page scope.
+
+
+CLAIM · Federation University Australia · English · 30 Dec 2026, 10:52:55 AEDT · v29 saved mapping current-build 8-case proof; no switch until independent PASS.
