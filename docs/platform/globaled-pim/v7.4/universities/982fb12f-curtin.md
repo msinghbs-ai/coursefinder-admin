@@ -1178,3 +1178,46 @@ S1-Acceptance 00:01 PASS for 40 candidate starts on the 21 exact courses above. 
 29 Dec 2026, 17:16:03 AEDT · Curtin deadline: 152 courses have a dated 2027 start and no deadline. Tested five positive stored pages plus negative, duplicate and campus-conflict controls. Existing term_row_layout takes only the year as the closing token when the opening column varies. Zero of ten positives with the general template. A fixed opening-status template returns one date only and misses other rows. No saved rule, qualification or admission.
 
 [Curtin preflight fixtures and exact failed transition](../coord-s1/2026-12-29/CURTIN-DEADLINE-TERM-ROW-PREFLIGHT.md). Current modules fees v43/intakes v46; no active term-row rule. Retain the duplicate header and different-campus close holds. [Next public source checks](../coord-s1/2026-12-29/INTERNATIONAL-APPLICATION-DEADLINE-SOURCES.md).
+
+
+### 29 Dec 2026, 20:07:05 AEDT · S3-FieldConfig-EN · Curtin named-component and audience review · CLOSED with blockers
+
+29 Dec 2026, 20:07:05 AEDT · EN Curtin 353/365 scored, 12 prior exact gap keys/pins unchanged. Shared b7aeefbe 22/22 selected singleton signed nontruncated: 20 own printed IELTS tables match retained overall, all 20 have no component scores and both feeds minimum null; 2 own page no numeric table (121208M,121379C), retain existing 6.5/all6 absent contradiction. 4 selected tables explicitly domestic; stored alternate 5429af46 4/4 same exact own code + international section and identical score group (013905G,072467B O6/all6; 098137F O6.5/all6; 068620K O7/all7). Two selected tables explicitly international, other 14 generic course criteria require applicability. Hold component completion for B6; no rebind, withdrawal, draft, switch or admission. £/capture/AI 0, 4 stored reads est US$0.002. Lesson: a matching score in a domestic section is not international proof; a signed alternate view can establish same score but does not move selected pin or writer eligibility.
+
+Current build ab625ae58695; 22 exact current selected signed pages from b7aeefbe-bb26-41b8-aa0f-6b60ae61fdd9, all 22 retained IELTS/paired consumer comparisons, 20 direct tables source-only; 12 exact gap IDs/pins unchanged from 03:54 ledger. No missing value closure or claim that generic course heading establishes an international admission route. No active EN module.
+
+| CRICOS | Retained IELTS row | Retained overall/components | Printed O/R/W/S/L | Selected evidence/SHA | Section |
+|---|---|---|---|---|---|
+| 105742M | e1840c4c-ca3e-4fdb-acc4-38ea4f4d4bfd | 6//// | 6/6/6/6/6 | 1e72bb34-437a-4b70-bfa7-438ef5b8a76b / 16928c56a1a6287495ef46b3cd0b2ac551214b04091fe3c47c2b7448cbe244a2 | generic course heading (no explicit audience marker) |
+| 117068H | d2b3d82a-3933-49b9-8048-5fa2eeadd4a5 | 6.5//// | 6.5/6/6/6/6 | 3ce5ab2e-241b-4170-abdd-0678714dc503 / 784ba6ec75c377695c070d05ddb137ec512375b5716b21cd0f627e7a26800d0c | generic course heading (no explicit audience marker) |
+| 117077G | 5a5a888a-0fe4-4a87-8d8b-c44d7ef4ead6 | 6.5//// | 6.5/6/6/6/6 | 43ad717d-457f-4fe3-9c6e-4fafd1ccc682 / 6973aad5fd9c684b998a0b19c903e54418f0699bf75cdc5697a467a401979199 | generic course heading (no explicit audience marker) |
+| 098146E | 46885bff-0791-4a84-b559-2275c4eafb69 | 6.5//// | 6.5/6/6/6/6 | 4bb2b76e-a218-467c-b9de-cd77f580b95f / 7b662e420a4ea350ae1360fc6c5f9a63e4fafe389adafbf613f3b60bbdb4fbaa | generic course heading (no explicit audience marker) |
+| 049888F | 276be04b-8eca-4cb3-960a-60eaec719260 | 7//// | 7/7/7/7/7 | 51e8c30c-0b0c-4c16-b3dc-5c0f3704119d / 67511961b234fc7d44e17837d3236bb83290016389910ca46fb9137778069bd0 | generic course heading (no explicit audience marker) |
+| 013905G | 84540234-ad52-4e4d-9046-74d503965afb | 6//// | 6/6/6/6/6 | 56c2227c-9662-420d-8e18-f636dd234d44 / e732015dbc9e2e48cc2fc9b31372d04d25da31c89ca1e6bd3c797e47aa42c788 | explicit domestic; separate signed international same table below |
+| 068615G | 7e8d5883-a0d0-49d1-aa25-8f75f337b514 | 6.5//// | 6.5/6/6/6/6 | 82eca23e-5df2-43f6-99c6-941428365442 / 25c90e4b15d75217a4e4b764e3d301b2b2018240ca94d107f5236f92138d714d | generic course heading (no explicit audience marker) |
+| 072467B | fcf6e8a6-28d6-44b1-a561-db5084b06f22 | 6//// | 6/6/6/6/6 | 906b64d0-59ee-41e8-a5e7-41ce53bd85ab / 7ca0c5092e56384132f00bd397dadcb25be8a489389f7489aa075c674c803811 | explicit domestic; separate signed international same table below |
+| 121208M | 31573b9b-38e6-421c-a445-d8d80e7f38bc | 6.5/6/6/6/6 | no numeric table | ae13aed8-570a-4d37-9de7-26b2a99444e1 / 4ac8cdfbe6705375c838421e5dfaabee1cc3608d43f34d109bd9c8a5e5bccabc | generic course heading (no explicit audience marker) |
+| 078137E | e3d7e703-7f83-4dc6-bc3f-44fd5fd1cd59 | 6.5//// | 6.5/6/6/6/6 | bb383301-50bf-4228-acf5-415504cc7b14 / 540399acdec129682c031f6f9e84ef15f6422d8accd86ac8429dfcb527da8b6c | generic course heading (no explicit audience marker) |
+| 080069E | 81c6c5cb-97d4-4bf1-92ef-b7343984768c | 6.5//// | 6.5/6/6/6/6 | d0efa028-c567-4a47-ba14-f91044d3809a / 20938ac2bae5c4c8d7f8cead8f9774a3bf94adfee36d8157ad867bdb31cf27b0 | generic course heading (no explicit audience marker) |
+| 114112M | fca9d545-372e-4ade-a975-d4fbd39c6dc8 | 6.5//// | 6.5/6/6/6/6 | 5e76f2a1-6de5-4a6e-a15a-fd4807edef09 / e68e8d75d17d5834070f7fd530d71458ae93c2f71d96f13df252138c7ee41eef | generic course heading (no explicit audience marker) |
+| 103008B | 135761ef-f663-41ab-bbbc-5be6f6b180e4 | 6.5//// | 6.5/6/6/6/6 | 71dcfb6d-25a3-459d-8ad5-0b974410fcf9 / 73d876cacff26d886cdded8f4593d7b27ec46721ca355eea3997215819744b37 | generic course heading (no explicit audience marker) |
+| 098137F | 87c2773f-8fa8-4aa4-9154-bf33ae8a7455 | 6.5//// | 6.5/6/6/6/6 | 7e80458e-98e0-417f-a31d-7404081569f4 / a57bb9c7c57e0822c17d9c83b8226ff855e61efe2a4972a36b311e80b7b4edc9 | explicit domestic; separate signed international same table below |
+| 095950A | c8463ae1-6e88-4c8b-bb6d-0fa254d01a50 | 6//// | 6/6/6/6/6 | 8a47242b-1cc4-46ef-8ca2-ada202967ec3 / 26295765dd41d0a9e7fa02ce922694bf8b57210b52c1805dc6113aea07045144 | explicit international |
+| 064462G | e2b06430-78ca-486c-842c-d2951f1ce5bb | 6.5//// | 6.5/6/6/6/6 | b4a68fbb-b8f2-418d-9a0d-386e717b6151 / 3f7441b20f6956ebbef829c8a08b96cb0f77e189250746f0a86d925058904786 | generic course heading (no explicit audience marker) |
+| 068620K | 2957009f-2289-4622-9998-6cdc70769094 | 7//// | 7/7/7/7/7 | bceb929f-852e-4f61-879c-a193af4a196e / ae67c8aec91b2d2ea4885049f47d69bd04cc09fbb3d41b864aa1050fb9466324 | explicit domestic; separate signed international same table below |
+| 007289K | 1c76accf-d2a6-46c0-9726-ce00184851cc | 6//// | 6/6/6/6/6 | f5b3d14f-9e1f-4c80-9ce3-c8f8c8478cea / c8b6df528512ea86c29414fbb2704951443826104c5d432675f2a7e768512b5f | generic course heading (no explicit audience marker) |
+| 097865D | c626d454-20ad-4d36-8267-1da1b56daa7d | 7//// | 7/7/7/7/7 | 786ec7e4-a807-41d4-8abc-228824bb5af5 / 3472b2246fb70031a6fad33850398432125e36acce4297339c35a1b91d28168a | generic course heading (no explicit audience marker) |
+| 121379C | 042d353a-809a-4ba9-ae45-7d2e02eb96a7 | 6.5/6/6/6/6 | no numeric table | aae89b5a-c239-4bb0-bfae-d0802089bab9 / 420c62e0250a392ccef021efa39b4095123d3150b53c9756d9f235d2098aa699 | generic course heading (no explicit audience marker) |
+| 079872K | c3e75fca-8f0e-4673-8aef-ddabbd16e282 | 7//// | 7/7/7/7/7 | 655c5e7b-5c8c-42d9-883e-48b0b4c7231f / f14a3ec0071249d709a865be381a893a4ddc3f5e267afae7e16e0c0a9464a580 | generic course heading (no explicit audience marker) |
+| 077965K | 694e3352-1895-47ba-ad73-07c9353fde9b | 6.5//// | 6.5/6/6/6/6 | a868ef20-ece5-479a-b48d-2b522cd7f564 / 227437056c26fe5c4b7fabbffdc88f7d347e05e447e1c387ca853506d217398c | explicit international |
+
+Alternative-view signed test job 5429af46-77f1-4435-87a5-da79d7edff79, 4/4 done, zero failures, no reuse, estimated US$0.002. These are separate recent stored evidence copies, each prints one own code, no truncation, explicitly international entry section, same table. No new capture or binding.
+
+| Code | Evidence ID | SHA256 | Overall and all bands |
+|---|---|---|---|
+| 068620K | 07351cb8-0f77-433f-9fe2-0102c6d3431f | 933c77498b19297c8ae9c3cecdc2b5a802e93e9d158ef2abeef63ebcc8f59ca1 | 7 / 7 |
+| 013905G | 3b4bdc1a-f1f0-4cdd-ab5f-057e36ad35fc | 4db19ace67c8fbf3b86313887917c6ddf604f901930de546e90a169799bf7d07 | 6 / 6 |
+| 072467B | 49a78147-8d6a-4abd-a46a-8571cadf02ae | a5a3da1b1ccbe2eef5ba68c3c27e5baf92a7a02317298c118b1a345001e49722 | 6 / 6 |
+| 098137F | 95817de8-b1b7-45e3-bbdd-e3b07682d9e1 | 7f67b7a6e350f9e55dc8096f58d55ef5bf4c7db847945503c4f298dc62882d9e | 6.5 / 6 |
+
+COORD/S1-Build existing B6 English complete named groups and selected-view proof; retain valid overalls, no direct writer or automatic transfer simply because another view matches. Native English-only value/format/adjacent checks [{"title":"Curtin 2027","row":12,"col":12,"value":true,"cellMeta":true,"adjacentRange":true},{"title":"Field Configuration AU53","row":16,"col":8,"value":true,"cellMeta":true,"adjacentRange":true}]; no visual render. 0 Firecrawl, 0 AI, 0 admission gain.
