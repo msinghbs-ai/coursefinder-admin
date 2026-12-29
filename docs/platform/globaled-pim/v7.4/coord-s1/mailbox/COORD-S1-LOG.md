@@ -7532,3 +7532,4 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 09:48 (inside 90 minutes).
   - **Needs Platform Admin:** nothing new. Still open: the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass (481 §2, COORD-S1 records it); `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 09:52:30 AEDT · COORD-S1 mailbox run (scheduled 09:49; its entries are headed 09:53, the planned time). Records #7139 merged as 84f52dc8, read back against main 84f52dc8: the 09:53 log entry and one lesson each present once; no conflict markers; no release (last number 482). Live: read-only query 09:50. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: no new item.
