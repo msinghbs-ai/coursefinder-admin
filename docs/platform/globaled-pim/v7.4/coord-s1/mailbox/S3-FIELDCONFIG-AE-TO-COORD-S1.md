@@ -3580,3 +3580,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 17:48:25 AEDT · restart · read fresh mandates, AE restart and coordination; reconcile next university's India, Nepal and global reader/gaps and current proof.
+
+CLAIM · 29 Dec 2026, 17:49:47 AEDT · Swinburne University of Technology · academic_entry IN/NP/global only; check 214 broad / strict scope gap, current signed own sources and separate central entry, qualification and actual gate.
