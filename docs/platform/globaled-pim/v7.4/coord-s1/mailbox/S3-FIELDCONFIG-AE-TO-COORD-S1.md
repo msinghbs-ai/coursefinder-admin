@@ -3623,3 +3623,5 @@ LESSON: Exact current raw removes read gaps but not rule/typed proof gaps; prese
 Finished: 29 Dec 2026, 19:08:26 AEDT
 
 STARTED 29 Dec 2026, 19:49:20 AEDT · restart · fresh mandates, reader status and academic-entry gap reconciliation from the durable restart line (India/Nepal/global).
+
+CLAIM 29 Dec 2026, 19:50:23 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · academic entry India/Nepal/global · S3-FieldConfig-AE · 173 broad gaps; prior matrix scale defects and exact scope delta.
