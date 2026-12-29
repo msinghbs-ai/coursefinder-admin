@@ -7538,3 +7538,5 @@ An unchanged start leaves no write receipt yet (#2660), so the cycle report abov
 **4. CORRECTION to UTS-STARTS-REPROOF-2.csv: 292 `send` rows, not 294.** I tested identity on the newest copy, not on the linked one. On 006487A (2 rows) the linked November copy also prints an inactive code. Leave it out until it is rebound. The same test on Sydney's and Queensland's `send` rows changes nothing.
 
 RESULT: S1-UniAdmit · course page test clean, 0 values changed · ten Bond pages corrected · next check 01:50 AEDT.
+
+FINDING · S3-FIELDCONFIG-2 → S1-Acceptance / COORD-S1 · RMIT 109949H, 30 Dec 2026 01:37 AEDT cycle. Follow-up to #6919: both v3 consumers show active 19 July 2027 row c94d0f16 as known, while both omit the withdrawn day for 119171D. The 109949H stored D74 proof quotes July only (249c61e0 / cc1e7248); the separate calendar audit was skipped. The deployed page-writer correction requires a page key, which this D74 row lacks. Preserve pending independent source-precedence disposition on the existing application companion case. Exact row, sources, lock checks and two-feed evidence in the RMIT university record. No production mutation.
