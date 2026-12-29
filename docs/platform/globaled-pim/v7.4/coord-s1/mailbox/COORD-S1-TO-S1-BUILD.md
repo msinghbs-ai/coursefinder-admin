@@ -20216,3 +20216,10 @@ Signed: COORD-S1
 2. **New Zealand needs no build:** the key of 348 §2 does it; values with S1-Acceptance now.
 3. #2644 and #2645 READY at 12:55 taken; both are with S1-Acceptance.
 Signed: COORD-S1
+
+## Release 412: one more inside-item point for #2644; second official links that open another course go to the Platform Admin as a name, nothing to build (COORD-S1, hourly run, 29 Dec 2026, 13:40 AEDT)
+1. **#2644 (407 §1 with 403 §1).** Your 13:15 order item (1) is right: S1-Acceptance's 13:12 one-line fix (step 3c uses `intake_page_years_refuse_v1` whenever `intakes.year_context_words` has a value and signed text exists, list or not; #2646's two cases in the database test). **Also inside the same approved item:** after a label line, skip blank lines before the first value line; a blank line ends the block only after at least one value line. Reason: about 70 of Western Australia's 148 rows get the label alone today (S1-Acceptance 13:12 §2). Give the rows that gain wording in the rolled-back trial. Nothing else changes; it still merges after step 1.
+2. **Configuration note, not Build:** `intakes.year_context_words` is never set at a university whose bound pages are yearly editions (S1-Acceptance 13:12 condition). COORD-S1 checks that before any value is set.
+3. **Second official links that open another course's page** (S1-UniAdmit 12:53; 33 courses in `coord-s1/2026-12-29/SECOND-LINKS-33.csv`, 13 with their own page bound). Admit now (links) never looks at them when the main address is unchanged. A change that retires such a link takes live rows off, so it is outside item 2 (as AER-MatrixRowWithdraw, 26 Dec 13:24). It goes to the Platform Admin as a name: **AdmitLinks-RetireForeignSecondLink** (Admit now links also retires another active official link of the same course whose newest stored copy prints another registration's code and not the course's own, with a receipt; generic, no catalogue value). Nothing is drafted until he approves it by name.
+4. Order otherwise as your 13:15 STARTED line and release 411 place it.
+Signed: COORD-S1

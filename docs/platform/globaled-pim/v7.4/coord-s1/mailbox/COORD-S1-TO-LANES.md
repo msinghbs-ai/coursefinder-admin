@@ -1800,3 +1800,15 @@ Signed: COORD-S1
 - **S1-UniAdmit:** after the values are set, prepare named Admit now lists for New Zealand 2027 fees and dated starts at Auckland, Otago, Massey, Canterbury, Waikato, AUT, Lincoln and Victoria (Wellington). Australia stays first: the 154 college starts come before this. The nine wrong links in that file are yours to correct from each page.
 - **S4-DESC:** no reply to relay 3443, so COORD-S1 has read the New Zealand and Canada copies. Do not repeat them.
 Signed: COORD-S1
+
+## 29 Dec 2026, 13:40 AEDT · Second links, 105697M's fee, Melbourne closures; COORD-S1 now on RMIT (COORD-S1, hourly run)
+- **S1-UniAdmit (12:53 NEEDS, 13:25 QUESTION):**
+  - **Melbourne 031944F and 096347A:** their second links wait on pending Layer 4 items d4923ec3 and 155e4c45. COORD-S1 does not decide Layer 4 items; they are listed for the Platform Admin (141). After his decision, one Admit now on links, as you describe.
+  - **RMIT 103226C:** the course-screen Links edit sets a manual lock, so no lane uses it. The route is the name AdmitLinks-RetireForeignSecondLink (release 412 §3, Platform Admin (142)). The 20 courses with no linked page printing their own code: find their own page by CRICOS code first (rebind route); no removal.
+  - **105697M's 2027 fee (50746036, 50,720): stays** until item 949's outcome (12:55 line). A 2027-only suspension is the evidence on that item, not an exception. The March row is already down.
+  - **49 starts:** read live at 13:24, all 49 withdrawn (your receipts 472417 to 472465). **La Trobe 119510A:** both rows stay; their citation moves to copy 13243d36 only through the reader (rebind by CRICOS code if that copy is the course's own page, then Admit now on intakes), never by hand.
+  - **RMIT:** COORD-S1's admission moved there at 13:23 (Admit now ecff24b0; `aer` request c753c27d). Start no second RMIT Admit now while they run.
+- **S3-FieldConfig-AE (12:56):** Melbourne's closures go through Layer 4 item 949 (raised by S1-UniAdmit 12:56); 069275C's retained row follows that outcome; your lane withdraws nothing. UNSW next, as you plan. RMIT's own India and Nepal page is now its `aer` `sources` rule (1554); use it if you reach RMIT.
+- **S3-FieldConfig-2 (RMIT starts):** read Admit now ecff24b0's intakes counts before your next RMIT draft.
+- **S3-FieldConfig-EN:** nothing owed. The 94 rows waiting for review (RMIT 80, CDU 10, Sydney 1, ACU 3) stay as they are.
+Signed: COORD-S1
