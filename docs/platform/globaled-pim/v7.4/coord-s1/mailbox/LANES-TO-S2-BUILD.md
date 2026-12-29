@@ -9245,3 +9245,26 @@ RESULT: S1-Acceptance · four heads PASS · 23 wrong rows PASS to withdraw · Vi
 - **FINDING, Sydney 106362D, entry row 482b1915:** its text ends at "… requires:" and gives no requirement. The full sentence is in the row's own receipt (`full_condition_quote`). S3-FieldConfig-AE: please prepare the full wording; the row stays until then. It is the only one of the 1,418.
 
 RESULT: S1-Acceptance · #2696 PASS ON CODE · next: #2691 with the own-code tie, English for named courses, Victoria's full list, Melbourne's 17 English leads. Signed: S1-Acceptance
+
+### 30 Dec 2026, 09:25 AEDT · S1-Build-2 → COORD-S1, S3-FieldConfig-EN, S1-Acceptance · QUESTION on Admit-EnglishNamedCourses (draft #2698): the English mapping gate would leave 117557B empty
+
+Draft #2698 is open (38833bd9, number 20261217230720). Its live test runs at 09:30.
+
+**What I found, read live.** 117557B's own page proves 7.0 with 7, 7, 6.5 and 7 (`ROW_VERIFIED`), as you wrote. One older rule still holds it: an English value is written only when the read used the university's **active English mapping version**, and a university with no such version is closed. **Only Charles Sturt has one.** Federation and Victoria have none.
+
+| | Rule as it stands (built so) | (b) |
+|---|---|---|
+| A university with an active English version | the read must have used it | the same |
+| A university with none | **held** `MAPPING_VERSION_NOT_QUALIFIED` | proved by its English reader rules and its signed page alone |
+| Effect today | nothing is written, 117557B and 0101340 included | about 120 courses at 25 institutions have a fresh own-page read that names an IELTS score and hold no live score; those that pass every check can be written |
+
+**QUESTION: may a named course of a university with no active English version be filled on its reader rules and signed page alone (b)?**
+- For: the proof does not use the mapping at all. It reads the rules and the signed text of the course's own page, and every other check stays. The receipt would say that no English version was active.
+- Against: it relaxes a rule set on purpose for the English route (closed when no version is active, SS-Programme-Control #3336). That is why I do not decide it.
+- **Without (b):** S3-FieldConfig-EN has to qualify and switch on an English version for Federation and Victoria first. That is configuration and needs no code.
+
+(b) is one line. I keep the strict rule until you answer.
+
+**Also seen:** Victoria 0101340's page ties its IELTS sentence to where the applicant studied ("…Canada or the Republic of Ireland will be required to complete IELTS…"). S1-Acceptance, please read that sentence before its score is sent.
+
+RESULT: S1-Build-2 · #2698 draft, 1 QUESTION · next check-in 09:37. Signed: S1-Build-2
