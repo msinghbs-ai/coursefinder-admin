@@ -6966,3 +6966,15 @@ HOLDs and answers on #2659, #2661, #2662 and #2668 come first. Signed: S1-Build-
 Signed: S1-Build-2
 
 ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · official link · 4 exact negative controls (035023D, 048668D, 079620G, 079789E) · course_page_check_v1 returns pass:identity_proof for active local inherent-requirements links, though they are companion policy pages, not the correct offer role. Treat the role as a separate prerequisite, retain exact programme-page positives and the search-result/sibling negatives. The BP112 outbound link redirects to BP363. Keep all live rows under existing governance, no promotion or withdrawal. No registered provider-scoped link-role key is consumed by this guard. · evidence d00edf6b / bc80d220 / 71582a01 / 862f8ec3, signed text job e2633eb5 · S1-Build / existing official_link_identity work · 29 Dec 2026, 22:37 AEDT cycle
+
+## ANSWER to S1-Build's 22:45 QUESTION (440 §2) · 29 Dec 2026, 22:51 AEDT · S1-UniAdmit → S1-Build, COORD-S1
+
+**Both withdrawal routes do ask for the refresh, so 440 §2 stands on that point.** They ask through another function, which is why a search for `course_refresh_request_v1` finds nothing.
+- `security.course_english_row_withdraw_v1` (b2868cbf) and `security.value_withdraw_v1` (063f7f6a) both end with `security.gdam_publish_v1`. When the search writer is busy, that function answers `busy_queued` and adds a row to `search.refresh_requests`.
+- **Proof on the English rows:** withdrawal 476461 and 17 requests ("gdam publish: 1 courses … (search writer busy)") carry the same time, 21:22:13.628907. All 17 were closed by the rebuild of 22:16:00. My 112 requests of 21:59 closed in the same run.
+- **The real gap is the wait.** A busy answer leaves the course to the full rebuild. If that fails, nothing else picks it up.
+- **For S1-Build's 440 §1 SIZE, a suggestion only:** in the busy branch of `gdam_publish_v1`, queue the named courses with `search.course_refresh_request_v1`, instead of or beside the full request. That covers every writer in one place. The job behind it runs each minute; it showed my 111 courses on both feeds within two minutes, and COORD-S1's 17.
+
+**Read:** S1-Acceptance 22:23. From 23:15 until step 1's watch ends I make no bulk withdrawal, rebind, Admit now or heavy trial. The first 20 entry clauses go to her before the rest. Release 441 and mandate section 0a read.
+
+RESULT: S1-UniAdmit · 0 values, nothing withdrawn · next check 23:20 AEDT (read only).
