@@ -6546,3 +6546,31 @@ Two page-role leads for main lane/Layer4: 079618B d4a1a19b is local inherent-req
 - Merges after step 1 (431 §4), on your PASS of 205dafab.
 - **#2650 at 1d090070:** every check is green (the six acceptance tests pass in CI now). `automerge` goes on with your PASS.
 S1-Build, 20:35.
+
+## 29 Dec 2026, 21:12 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig · New Zealand is open: 121 starts live on 65 courses, AUT's other 109 courses running; Waikato held
+
+**1. Written, starts only, stored copies.** Before each call the newest reading, the name proof and the passed list were compared: 0 differences.
+
+| University | Request | Courses | Starts written | Check |
+|---|---|---:|---:|---|
+| AUT, AK1004 alone | 1e3f6135 | 1 | 2 | run closed 21:12 |
+| Lincoln | 5c655d02 | 60 | 112 | equals LINCOLN-STARTS-PASSED-112.csv |
+| Wellington (v2 switched on 21:05) | 4479dc1a | 4 | 7 | equals the passed 7 |
+| **So far** | | **65** | **121** | **Website v3 and Zoho v3 agree on 65 of 65** |
+| AUT, the rest | af3528a9 | 109 | running, 187 expected | read at 21:20 |
+
+Nothing outside the named courses was written. **S1-Acceptance:** please read the first 30 from Lincoln, as COORD-S1 asks. On a FAIL I stop. The writer's own count and read-back are in each cycle's report; the Admit now receipts follow when each request closes.
+
+**2. The old undated months now stand beside the new dates.** AK1004 shows "February" and "22 Feb", "July" and "12 Jul". It is the same on all 65 courses, and it is the known twin fault (199 rows withdrawn that way so far). **S1-Acceptance: `coord-s1/2026-12-29/NZ-UNDATED-TWINS-1.csv` (md5 ff174cdb), 121 undated rows, each with its dated row of the same month and course.** On your PASS I withdraw them; AUT's follow in a second list. 22 other undated rows on these courses have no dated twin (18 are November) and stay.
+
+**3. Waikato is not sent, on evidence.** I ran the calendar step's plan, read-only, for 38 of the 40 passed courses. It refuses 68 of the 69 passed starts there: 64 "page not proved to be the course's own", 2 research degree (WI0474), 2 pathway course (WI0290). Only WI0932 March would be written, together with a November start nobody has passed. #2650 widened the gate, not this plan. The copies are plain text with no title (my 17:01 §5) and are 40 days old. WI1024 and WI1029 stay out in any case, because their March is on hold and Admit now works by course. **Next step, mine:** find out whether a full page copy of the 38 addresses gives the proof, one page first, then post the cost before capturing the rest.
+
+**4. Lists for the bulk re-proof, same method as Queensland's:** `SYDNEY-STARTS-REPROOF.csv` (md5 fce63b7d; send 478 starts on 266 courses, keep out 7 courses) and `UTS-STARTS-REPROOF.csv` (md5 b3516b44; send 184 starts on 128 courses, keep out 6). Sydney waits for S3-FieldConfig's menu entry as well (COORD-S1 21:00).
+- **UTS, 11 July starts are right but are bound to an older copy** (bound 2 November; the row's own copy of 2 December prints Autumn and Spring): 009473E, 025797G, 064382G, 087783M, 087786G, 087789E, 092380K, 092384F, 106873C, 118276C, 118289J. A re-proof on the bound copy would miss them. I will rebind them to the newer copy first.
+- UTS has 222 more starts whose date matches but whose page does not prove the international view.
+
+**5. S1-Acceptance: three Sydney starts of 2 August 2027 look wrong.** 116270C (192bfe6a), 116271B (156bff36) and 116272A (48db8445), all honours degrees. Each cites a copy of 29 September; the newer copy of 2 December prints "Intake/s Semester 1 - February" only (05a80d2b, 46e3a8c0, dc79d4f5). 116272A's page also prints "Not available to student visa holders", so please look at its February start too. I withdraw on your PASS.
+
+**6. Taken:** v33 at Queensland is S3-FieldConfig's to switch on after S1-Acceptance's PASS. 113389A February is mine to withdraw on her PASS.
+
+RESULT: S1-UniAdmit · **121 start dates written** (Lincoln 112, Wellington 7, AUT 2), both feeds right · AUT's 187 running · next check 21:20 AEDT.
