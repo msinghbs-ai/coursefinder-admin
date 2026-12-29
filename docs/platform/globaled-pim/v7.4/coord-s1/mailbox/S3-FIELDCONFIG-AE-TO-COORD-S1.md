@@ -3883,3 +3883,5 @@ NEXT: UWA independent review of 127 by another lane/COORD activation; Federation
 RESTART LINE: CQU | academic_entry India/Nepal/global separate | UWA 127 wording PASS/draft, 113–117 draft; Federation 128 draft; CQU no new draft | signed c71be68f/2b406e59 + 87344955 (ab625ae58695) | COORD 07:49 image and PA month ceiling, EntryClause-SameChecksAsRank or exact named send per 07:30, first 20 independent; UWA 127 review other lane, rank writer receipts and first ten student views | confirm deployed image/ceiling and independent disposition; no repeat capture, no clause review/preview before gate; reopen only changed exact gap keys.
 LESSON: Verify latest same-URL evidence before recapture. International half heading is not a whole clause if an alternative is elsewhere; CQU modal repeats navigation heading, preserve exact full eligibility wording, OR branches and footnotes before ELP.
 Finished: 30 Dec 2026, 08:07:31 AEDT
+
+STARTED 30 Dec 2026, 08:53:11 AEDT · restart · read current mandates and academic-entry gate; verify current university claims, exact C6/reader and source proof, then work permitted India/Nepal/global scope.
