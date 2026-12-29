@@ -7474,3 +7474,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 08:41 AEDT · COORD-S1 (Platform Admin chat) · Platform Admin 08:40 on the timeline. `V743-DELIVERY-DATES.md` written: working delivery target 6 January, tests 1, 2, 3 and 5 on 8 January, old parts removed about 20 January. Release 475: engine freeze and the open pull requests sorted by 11:00.
 Signed: COORD-S1
+
+- 30 Dec 2026, 08:51 AEDT · COORD-S1 (Platform Admin chat) · Platform Admin 08:44 (statistics without solutions), 08:46 (hourly plan between the build chats), 08:47 ("Yes, dont ask me again use it wisely", Firecrawl). Release 476: Central Queensland tie by the course page's own two codes; Admit-EnglishNamedCourses; links part to S1-Build-3. `V743-DELIVERY-DATES.md` rewritten by the hour. On-demand request 9d946ff2: Victoria 938d1266, Central Queensland 714be1a6 (1 credit each), Charles Sturt 107952G not accepted once and tried once more. **Two corrections:** COORD-S1 told him the Charles Sturt page may not be offered (the words are on every page there), and that the reader deploy had not been tried (run 52614991512, 08:13, stopped at the confirmation text).
+Signed: COORD-S1

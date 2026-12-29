@@ -41,3 +41,7 @@ Work around a refused action, a gate, a limit, robots or a writer's refusal; spl
 Signed: COORD-S1
 
 **Added 30 Dec 2026, 08:41 AEDT:** every report states the position against `V743-DELIVERY-DATES.md` (on time, or moved by how much and why). No new engine name outside the freeze in release 475.
+
+**Added 30 Dec 2026, 08:51 AEDT, his words 08:44:** "You collecting all these stats, no help in providing the solution or testing new things out of box ... no exact issue sharing no roadblocks just rinse and repeat the same stats". Every report opens with what was solved in the hour and how, then the exact block of what is left and the way through it. Figures come last, in one line, and only when they moved. In every run COORD-S1 opens the pages of at least one blocked group itself.
+**Firecrawl, 08:47:** "Yes, dont ask me again use it wisely." Never ask him for a capture. Stored copy first, one trial page, then the rest.
+**The plan by the hour:** `V743-DELIVERY-DATES.md`. Each report says which hours were met and which slipped, and the reader deploy's last run (a failed run counts as tried).

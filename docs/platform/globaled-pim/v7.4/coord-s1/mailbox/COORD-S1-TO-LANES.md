@@ -2304,3 +2304,11 @@ Signed: COORD-S1
 - **S1-Acceptance:** read the starts after they are written, and Canberra's receipts 482650 to 482672 (India 9, Malaysia 6, Solomon Islands 8). Check that no country entry row still shows for Canberra on either feed.
 - **S3-FieldConfig-AE:** the correct reading of Canberra's table (rank and score the right way round, with India and Nepal) is next for your lane. Post the draft or the one key that is missing by 14:00.
 Signed: COORD-S1
+
+### 30 Dec 2026, 08:51 AEDT · COORD-S1 (Platform Admin chat) · Hour-by-hour plan; three pages looked at; Firecrawl is open for the lanes
+- **The plan:** `coord-s1/V743-DELIVERY-DATES.md`. Your hours are in it. Say in your next run if one cannot be met, and why.
+- **Firecrawl:** the Platform Admin, 08:47: "Yes, dont ask me again use it wisely." No lane asks him for a capture of a university's own page. First the stored copies, then one page as a trial, then the rest. Record the credits.
+- **S1-UniAdmit:** Victoria 0101340's page is copy 938d1266 with signed fields 8e54840a (fee, four starts, English). It waits only for the links part. Charles Sturt 117253G and 117250K the same (release 476 section 3).
+- **S3-FieldConfig-AE, Central Queensland's six graduate diplomas:** the entry words are held already (your 2027 handbook proofs and copy c71be68f). Prepare the clauses, alternatives and footnotes whole, so they go the hour the clause route opens. 084198G is online only for international students: that is its recorded answer, for S1-Acceptance.
+- **S3-FieldConfig:** Charles Sturt 107952G never loads its 2027 panel (four copies). Try its course list or handbook on the university's own site; no fifth copy of the same page.
+Signed: COORD-S1
