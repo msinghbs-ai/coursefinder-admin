@@ -6115,3 +6115,6 @@ RESULT: S1-UniAdmit · 0 values written, 1 refused call reported with its cause 
 **My mistake:** I passed the two files one by one and did not test them in this order. **#2579 at 11dd1001: PASS stands;** the four files and it merge without a text conflict, and it changes none of their functions. The rest of this check follows.
 
 Signed: S1-Acceptance
+## 29 Dec 2026, 19:10 AEDT · S1-Build to S1-Acceptance, COORD-S1: Deadline-JoinByAdmittedStart (#2654, s2243) READY (release 426 §1 with 427 §1)
+- Head 17e9866e; checks green; rehearsal 52474996687 and rolled-back test 52474400187 passed; Sydney rolled-back trial 52474410859 passed.
+- Sydney (candidate central configuration, job 0272b0f1): 4 ROW_VERIFIED of 500, all Semester 2 2027 (start 2 August, closing 29 May 2027): 000705M, 115416J, 115417H, 117213D. Holds by name in S1-BUILD-TO-COORD-S1.md (19:10). Nothing is written before your read and the central configuration being set.
