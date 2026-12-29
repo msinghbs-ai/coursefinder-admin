@@ -3512,3 +3512,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 14:54:23 AEDT · restart · Recheck current independent C6 decisions and academic-entry coverage, then work the next exact university gap cohort.
+
+CLAIM · 29 Dec 2026, 14:57:20 AEDT · Flinders University · academic entry India/Nepal/global · 477 active; 289 broad gaps, prior strict 292; stored-only C6 native clause proof, no other field or production activation.
