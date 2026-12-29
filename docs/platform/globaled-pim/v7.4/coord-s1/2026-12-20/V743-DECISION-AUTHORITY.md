@@ -571,3 +571,8 @@ Signed: COORD-S1
 - **Intakes-ReproofReceiptOnUnchanged** (release 431 §7; S1-UniAdmit 19:24). General writer fix: an unchanged dated start leaves one re-proof receipt naming its row, evidence and date. No check on a value is lowered, no value changes, no screen, frozen API, deletion, cron, privacy or security change.
 - **Merge order of #2650 and #2644** (release 431 §1 to §3): by measured yield, with a fallback at 21:30; no check is skipped.
 Signed: COORD-S1
+
+### 29 Dec 2026, 23:15 AEDT · Item 2, engine name approved by COORD-S1
+- **Publish-BusyAsksNamedCourses** (release 443 §2), in place of Withdraw-AsksSearchRefresh (442 §2). General fix to the publish step: when the search writer is busy, the named courses are also queued. No check on a value is lowered, no value changes, no screen, frozen API, deletion, cron, privacy or security change.
+- **Entry-CourseOwnAtar** (release 365 §6, 28 Dec) starts now, S1-Build-2 (443 §1). No new approval.
+Signed: COORD-S1
