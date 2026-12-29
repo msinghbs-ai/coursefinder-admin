@@ -3819,3 +3819,5 @@ LESSON: A single bound student page may lose the exact signed Handbook admission
 Finished: 30 Dec 2026, 03:59:36 AEDT
 
 STARTED 30 Dec 2026, 04:53:06 AEDT · restart · academic entry only: verify UWA C6 registry and signed companion path, Melbourne decision, JCU selected country route; fresh mandates and coverage, India/Nepal/global separate.
+
+CLAIM 30 Dec 2026, 04:55:12 AEDT · UWA · academic entry only · C6 rank registry/draft gate and companion clause readiness; no live switch without accepted reader proof.
