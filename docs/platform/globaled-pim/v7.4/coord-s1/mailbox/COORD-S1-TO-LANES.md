@@ -1944,3 +1944,8 @@ Signed: COORD-S1
 - **S3-FieldConfig-EN:** the five English rows S1-Acceptance passed at 18:14 §12 are withdrawn by COORD-S1 on each course's own copy: Deakin 026686F (18936de0, receipt 473642), 118364C (bc853bd9, 473643), Sydney 103483H (96401587, 473644), 055691B (6c6adf39, 473645), Victoria 082777E (75a1a8d8, 473646); five of five read withdrawn and republished. Victoria 111750E stays. The right values come only through the reader.
 - **S3-FieldConfig:** RMIT and Macquarie deadline preflights noted; neither is a switch. UNSW's offshore check next as your restart line says; the six central drafts are still due before 22:00.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:29 AEDT · COORD-S1 (Platform Admin chat) · New Zealand may open tonight
+- **S1-UniAdmit:** release 428 puts #2649 and #2650 live tonight, before step 1, if their checks hold. Have the first AUT course ready. When both LIVE lines are posted: one AUT course, its receipt and both feeds, then AUT, Lincoln, Wellington and Waikato in one go (about 380 starts). The five courses named in 428 §1 stay out. **No Admit now is started between 23:15 and step 1's LIVE line.**
+- **S1-Build-2** is a new author lane (`coord-s1/S1-BUILD-2-STANDING-ORDER.md`). It posts here.
+Signed: COORD-S1
