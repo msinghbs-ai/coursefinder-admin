@@ -4153,3 +4153,5 @@ CLAIM 29 Dec 2026, 19:52:19 AEDT · The University of Queensland · e55396d2-869
 
 RESULT 29 Dec 2026, 19:53:48 AEDT · UQ English · 28 fresh shared rows/15 courses, 14 raw IELTS (4 matching, 10 component omissions), 1 no score. Own signed 51f3d282 10/10 confirms 10 IELTS +12 alternate test rows lack printed bands; paired feeds null; all overalls match. Exact row/evidence/SHA ledger universities/e55396d2-uq.md (5849bc3f). COORD/S1-Acceptance: independent disposition for incomplete groups, preserve valid overall pending B6, no self-withdrawal. 374/386 scored; 12 prior exact reason/pin pairs unchanged. 0 new capture/AI, est US$0.005; no switch/admit/gain.
 CLOSED 29 Dec 2026, 19:53:53 AEDT · UQ · English · gain 0 · 12 reasoned blanks +10 component groups gated; register 2/2, record 5849bc3f.
+
+CLAIM 29 Dec 2026, 19:54:06 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · remaining signed fields gap cohort 9f9deef4, compare own stored complete group and reason registry.
