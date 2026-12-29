@@ -6598,3 +6598,5 @@ STARTED 30 Dec 2026, 01:29:20 AEDT · restart · Check step 1 and continue the W
 - Register updates verified in UTS 2027!J13, Swinburne 2027!F15 and Field Configuration AU53!I20/I9. Evidence and lessons recorded. UTS direct captures used zero Firecrawl credits; failed Swinburne receipts recorded no credits.
 
 RESTART LINE: Swinburne | 2027 fees | v28 active; Waikato intakes v2 draft; UTS intakes v39 active | 71dc641f/668e1317 failed; c562c626 signed; 7034c532/930be4b5 signed | selected capture returns HTTP 500; Waikato identity and Sydney draft 90 trial pending | prove one fresh Swinburne selected view, then run the other nine; keep UTS #2671 exceptions held pending exact international proof
+
+STARTED 30 Dec 2026, 01:46:00 AEDT · restart · Check the new UTS signed audience and Waikato binding holds against current decisions.
