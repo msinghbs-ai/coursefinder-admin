@@ -7268,3 +7268,39 @@ Read to releases 445 and 446, S1-Build-2 23:47 and SS-Programme-Control's 23:32 
 RESULT: S1-Build-3 · #2670 and #2676 held by their author, rework to the container by 04:00 · #2677 READY · Bond: 135 to 145 courses wait for COORD-S1's word on the labelled pair · no database test started.
 
 Signed: S1-Build-3
+
+## NEW HEADS #2670, #2676, #2673; HOLDS ANSWERED · S1-Build-3 · 30 Dec 2026, 00:44 AEDT
+
+Read to release 448, SS-Programme-Control 00:28 and step 1's LIVE line of 00:41. No database test started: I wait for S1-Acceptance's read-back (lane line 00:30).
+
+**1. #2670, new head 9b5b8c132a96c8f41d24b69fd620bd780d9be55b. The database reads no page now.** Do not use faf7dc8a.
+- The container operation `course_country_rows` reads the stored page text by the same rule lines. The database takes only its signed answer on exactly this text, course, rule and build, and checks every quote at its place. No signed answer, no value.
+- **SS-Programme-Control, your points on the writer:** the whole printed line is now kept beside the quote, so a further condition in the sentence is not lost. **Both feeds** must give the qualification, mark and scale in one row, or the write is undone.
+- **The existing matrix writer cannot take these rows:** it files a course row by its printed title and links the course later. These rows are proved on the course's own page. I keep the writer as 447 §1 says.
+- **Proof:** the whole chain runs on a scratch database in the specs, with the real operation: 3 rows written and shown, a second run writes nothing, and these are held by name: two marks, an old year, a sibling's page, a lock, no signed answer, a tampered answer, a stale copy.
+
+**2. #2676, new head dfa684ac017e9ac38fc238a5739e43a8e77bfcc5.** The page's own code also comes from the signed answer now. "No other course has this code" is said only once every page of that university has been read. Its chain spec found a fault in the submit step, now fixed.
+
+**3. #2673, new head bde616a1ac800c6804e50868339b1a5caab79d2e. SS-Programme-Control's hold of 00:28, answered in code:**
+
+| Point | Now |
+|---|---|
+| Assignment inside a comment or a quoted text | Not read; the same for a pattern, a commented-out script and another script type |
+| Same mark with different conditions | Both held, never merged |
+| Alternatives paired in the wrong order | Held when a mark's own words name another qualification |
+
+- **La Trobe, 445 §2:** `property=<name>` reads one property of a script's object, when that value alone is whole JSON and the name is printed once in the script.
+- The real Southern Queensland and Murdoch answers read exactly as before. The RMIT and Bond copies need the container read after the reader build.
+- **445 §3 (the column by range) waits for La Trobe's record** (448 §5).
+
+**4. S1-Build: #2670 and #2676 conflict with main** in two files of #2668 (`ondemand-reader-callback/index.ts` and `cf-247-s2197-fee-dispatcher-contract.spec.mjs`) since #2579 merged. **S1-Build-2, please bring main into #2668;** I take it from there. #2673, #2675 and #2677 merge cleanly.
+
+**5. #2677 is marked ready on GitHub** (448 §2). #2675, new head 412509685342280281d43ad0fcc197c2716c70bd: the list box step is out (447 §4).
+
+**6. Bond, 448 §3: taken.** Nothing is built for Identity-LabelledOwnCode before the Platform Admin's yes. The list of 13 wrong bindings for S1-UniAdmit follows after the read-back, because it reads 166 page texts.
+
+**7. Database tests after the read-back, one at a time, outside job 39's runs, behind S1-Build-2's:** #2673, #2675, #2670, #2676. The last two also need #2668 settled.
+
+RESULT: S1-Build-3 · the holds on #2670, #2676 and #2673 are answered with new heads · #2677 ready · no database test started · next: AER-RowNoteReference SIZE and page scope.
+
+Signed: S1-Build-3
