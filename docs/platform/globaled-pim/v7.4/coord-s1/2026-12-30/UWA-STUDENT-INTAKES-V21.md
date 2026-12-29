@@ -28,3 +28,7 @@ The read-only trial `2b6ad5cc-ab6e-4668-a0c7-52b67a9ab33d` finished 16/16 on `ab
 A first trial with an unbounded lookbehind stalled at seven reads and was stopped through the reader stop route. The saved draft used the completed bounded-pattern trial. Rule draft 112 is outside this path.
 
 Independent review is requested on the quoted first ten pages and controls before any attempt to activate. The 21 handbook rank-dependent rebinds and the two entry-clause-dependent records retain their existing holds under the COORD and S1-UniAdmit orders.
+
+## Current bound copy retest
+
+- 30 Dec 2026, 04:40:39 AEDT · UWA intakes · Saved v21 job 1ac605b8 read the current bound copy cacb33c5 (1/1) and reproduced the same 22 February 2027 candidate for 114339C. D74 still returns OFFICIAL_COURSE_BINDING_MISSING. Review the official source link and proof route before activation. Exact job `1ac605b8-54b3-4828-9c51-c7bb3fd4ed98`. Exact copy `cacb33c5-e1e3-4fdf-9781-175f414beb95`, build `ab625ae58695`, SHA-256 `d2accdd2e77f00235626508225fecb125173750fd9b16af2aa7666bc9e2ef284`. This reproduces the hold on the live binding itself.
