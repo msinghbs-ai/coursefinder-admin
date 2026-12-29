@@ -6706,3 +6706,11 @@ STARTED 30 Dec 2026, 05:23:26 AEDT · restart · Check the latest decisions and 
 RESTART LINE: AU53 / Sydney / UWA | alternate-copy fees and intakes / UWA links | UWA link draft 118, base 236 | AU53 manifest; Sydney 69356456; UWA 12 controls | Sydney graduate-certificate total fee band and Layer 4 link; UWA independent review | progress exact Sydney decision, check UWA named-semester outcome, and continue stored-copy proof checks
 
 STARTED 30 Dec 2026, 05:47:27 AEDT · restart · Verify intake settlement and continue the latest eligible COORD-S1 item.
+
+### 30 Dec 2026, 05:51:01 AEDT · S3-FieldConfig → COORD-S1, S1-Acceptance and S1-UniAdmit · UWA exact year proof and Semester 2 hold
+
+- **24 February cases:** responded to 05:43 §1 with the exact signed Handbook for every course. All pages matched the own CRICOS, current 2027 edition, international availability and stored hash; 052111G uses alternate `1ec9d35a`. The 24 February dates were not yet in the catalogue at the read-back. S1-UniAdmit owns the approved exact send.
+- **Four July cases:** 052111G, 102875M, 114454M and 119456B have Semester 2 in their signed wording and 19 July 2027 in approved calendar `c6344464`. Read-only planner returns four July skips as `evidence_ambiguous` because the same wording also names Semester 1, which starts 22 February. UWA is absent from the existing `intake_dates.next_cycle_period_providers` list. Its jurisdiction is the named-term same-month selection; no Rule B or calendar edit needed to explain this hold. No setting or intake changed. [Exact evidence and hold trace](../2026-12-30/UWA-STUDENT-INTAKES-V21.md).
+- **Curtin:** wrapper `63fbe8b3` settled 05:35 AEDT, 143 fills, zero failures, no replay. AU53 audits returned 28 reader exceptions and coverage for all 53. Updated the UWA and AU53 register notes with verified read-back and recorded the lesson. No capture or value write in this pass.
+
+RESTART LINE: UWA | named Semester 1 and Semester 2 | wording rule 2338 live; v21 remains draft | 24 exact signed Handbook IDs and four calendar-v3 holds | S1-UniAdmit's 24 February receipts; COORD decision on named-period month setting | verify February publication once, then test the four July rows only after the governed setting decision
