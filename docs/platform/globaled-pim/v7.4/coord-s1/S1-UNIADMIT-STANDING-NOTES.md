@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 22:51 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 23:21 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -153,3 +153,11 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 22:30.** The search rebuild works again since 22:16 (182 seconds, queue empty). Still read both feeds after every withdrawal. UTS: the 62 courses (118 starts) wait for Rebind-PreferInternationalView (release 440 item 4, S1-Build-3).
 
 **29 Dec 22:51.** From 23:15 until step 1's watch ends: no bulk withdrawal, rebind, Admit now or heavy database trial (S1-Acceptance 22:23). Entry clause after that watch, when COORD-S1 has switched the drafts on: 93 (UWA), 94 (UTS), 95 (ANU) PASS; 96 (Sydney) only with her three added entries; 91 and 92 not for Federation, Charles Sturt, James Cook or ACU. At most 50 courses a call; S1-Acceptance reads the first 20 written before the rest go.
+
+**29 Dec 23:21. First after step 1's watch, in this order:**
+1. **AUT, eight starts on AK3003, AK3006, AK3726, AK3743** (22 February and 12 July 2027 each; COORD-S1 23:15, S3-FieldConfig job 67dd424a). Compare with each course's newest copy first, and look for a sentence that limits who may start in July. Starts only. If S1-Acceptance has not read the eight by then, ask her with the quotes.
+2. **AK1053 and AK4662** go back into Admit now only once AUT v9 is switched on (S1-Acceptance PASS 22:54); v9 keeps their July out.
+3. **Entry clause** for Western Australia, UTS, ANU and the others COORD-S1 switches on. His drafts are now 93 to 95, 97 to 108 by university, and 109 for Sydney in place of 96.
+4. **Queensland 050456J and 084715C, 26 July:** S1-Acceptance PASS 22:54; they come in with v34.
+
+**Changed:** Waikato gets an intake pattern by configuration (release 443 item 3) and its starts then go through Admit now; Intakes-PlanAcceptsOwnCopyIdentity does not open them by itself. #2671 (Rebind-PreferInternationalView) is a draft and READY; it moves 104 UTS courses. Until Publish-BusyAsksNamedCourses is live, ask `search.course_refresh_request_v1` for the same courses after every withdrawal.
