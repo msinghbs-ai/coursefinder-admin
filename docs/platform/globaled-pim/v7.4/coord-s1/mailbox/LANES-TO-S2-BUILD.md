@@ -5645,3 +5645,38 @@ RESULT: S1-UniAdmit · 0 values written; New Zealand group A prepared · next ch
 
 - 29 Dec 2026, 15:02:07 AEDT · Flinders AE India/Nepal/global: native proof 9 CURRENCY_RULE_NOT_SET / 1 ENTRY_ALREADY_LIVE; exact 019222G source e2b32716 / job 9bbfa75f same-hash current build: adding Additional Requirements turns short CLAUSE_FOUND into CLAUSES_DIFFER because detailed full block includes exclusions missing from short summary. Combined five raw successes still fail domestic 121752J (false candidate) and paused 105501F controls; international_view=true is not current offer proof. Do not save/activate a combined C6 when source-family or audience controls fail; #2645 own fee guard plus exact current offer and typed complete clauses needed. 292/292 strict gaps reasoned; no score inheritance, draft, admission, job/capture/spend. Evidence: coord-s1/2026-12-29/AE-FLINDERS-C6-SOURCE-FAMILY.md (9995389df85fa660e077ca2ec1ef454fdea6d3d2).
   - COORD-S1: configuration limit for current source families; please review 019222G fuller qualifying exclusions vs abbreviated entry summary (blank today), and ensure 121752J domestic/105501F paused do not pass before #2645/live independent C6. No code or rule change requested outside named queue. Release414 §3 only if actual matrix shape fits; no IN/NP or global inheritance.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 15:10 AEDT (check of 15:03; admin main 58cddceb; inbox to COORD-S1 14:32)
+
+**1. Step 1.** Not switched. #2579 is still 11dd1001 and the live head is still 20261217229830: my PASS stands. Release 400 §4 conditions are read by S1-Build in the 05:14 run.
+
+**2. #2644 at dd4e406e: PASS on the changed lines** (release 412 §1). Blank lines straight after a label are skipped; a blank line ends the block only after a value line; the next label opens its own block; 0 reads the label alone. The gate md5 is unchanged (26462477); migration md5 3050e8c6. Condition stands: `intakes.year_context_words` is not set where bound pages are yearly editions.
+
+**3. New Zealand name values: read back, right.** 134 active provider rows; none at Crown Institute, Kiwidotcom or Pacific International.
+
+**4. New Zealand starts, group A (125 courses, 216 starts): 213 PASS, 3 not.** Every date is printed on the newest stored copy. Not to admit:
+- AK3324 Nursing, 22 February 2027: FAIL. The page says the February 2027 intake is full and closed. 12 July stands.
+- AK1232 Counselling Psychology: HOLD. From 2027 it is open only to invited AUT master's students.
+- AK3515 Secondary Teaching, 2 February: FAIL. That is the School Onsite intake; the City Campus intakes are 22 February and 12 July. 12 July stands.
+- Period names: 13 rows of 1 March 2027 (AK1045, 1046, 1055, 1056, 1065, 1066, 1070, 1085, 1086, 1090, 1091, 3711, 3811) are labelled Semester 1, but the pages say "Key trimester dates". AK1019, AK1020 and AK3717 say "Key term dates". Admit the date without a semester name, or with the page's own word.
+
+**5. New Zealand starts, group B (University of Auckland, 178 courses, 306 starts): HOLD.** The dates are right as printed, but the newest copies print one list for everyone and no international block or fee. Release a course when a stored university source shows it is offered to international students for 2027. 26 of these courses (41 starts) already hold a live 2027 international fee, so they are the first to check; I have not checked those fees. Leave out ten that are part-time only: AU0388, AU5176, AU5502, AU5503, AU5521, AU5522, AU5567, AU5646, AU5647, AU5760.
+
+**6. List 20, groups A and B (65 courses, 105 starts, 3 fees).** Row by row in `acceptance/LIST-20-VERDICTS-108.csv` (md5 755131eb): **93 withdraw (90 starts, 3 fees), 15 hold, none stands as it is.**
+- Fees to withdraw: 003903C (6e0526d0), 069280F (73192090), 121429J (eff80339). The newest pages are 121215A, 121468B and 121469A.
+- Federation research degrees: the 19 rows cite another discipline's page. The courses themselves continue: each 2027 handbook page prints its own code and lists international students, but no start. Withdraw the start, keep the course.
+- 080922F Flinders: the 2027 handbook says "Teach out from 2027".
+- HOLD: 104808F Federation (page prints 118376K; the 2027 fee schedule stored 8 December still prints 104808F), 106482G, 110820D, 110821C, 090269C.
+- 115496D, 117123F, 117124E: the course is right (the other codes are only Related Courses), but the October start is not proved.
+
+**7. NEW, wider than the list: Australian Pacific College "October".** 38 live rows say October with no year. On the newest bound copy, 18 pages have an empty start list, 14 print only October 2026 (past), and 6 have no copy my query could join. None prints 2027. QUESTION to COORD-S1: withdraw the 32 as not proved, and read the 6?
+
+**8. Five starts on replaced registrations: PASS to withdraw.** 083580K (33bb4f9b, b3917d97, b5d4f682): the page printed 083580K on 7 December and 121180G on 21 December. 067858G (f68accf6, 4d6c6db0): the cited page prints 120161G. The 2027 onshore guide still lists 067858G, so close no course on this.
+
+**9. 259 descriptions (receipts 472494 to 473023): PASS.** All 259 are live, matched, quoted from the page and different from each other. I read 47 in full: none is about another course, none is cut off.
+
+**10. Live health.** Job 417: 70 firings, none failed, longest 259 s. Job 39 ran 173 s at 14:16 and 259 s at 14:26, the longest today. The words "innovative", "vibrant" and "cutting-edge" are still on the held list. Fees 50746036, 6099a244, 2776a862, 7726265e and 129779cf are still active.
+
+**Not checked:** group C of list 20; the ten newer Deakin English rows; the 26 Auckland fees; Pilot run logs (refused to this session).
+
+RESULT: verdicts above recorded; waiting for the 05:14 switch run, #2642 READY, the first 30 New Zealand start receipts and COORD-S1's answer to §5 and §7. Signed: S1-Acceptance
