@@ -854,3 +854,51 @@ Sheet updated: 7/7 intended native cells (current English count, reason, still o
 29 Dec 2026, 21:54:05 AEDT · Swinburne 2027 fees: 225 of 395 missing. Read all 54 linked fee-gap course rows, 52 distinct copies, plus two covered controls. Four exact first fills pass typed proof: 0100753 A$43,850, 064191C A$45,800, 108357G A$42,600, 119076C A$44,970, all annual international AUD. Isolated current job 90b39809 contains exactly those four and matches the active fees mapping. Scope remaining: 24 other printed CRICOS, 10 no printed CRICOS, 16 exact codes with no fee read, 171 without usable linked copy in this scan. Hold 095882G older-copy replacement; both feeds retain the newer A$46,300. No mapping change, admission or capture.
 
 [Four first fills and excluded controls](../coord-s1/2026-12-29/SWINBURNE-2027-FEE-EXACT-FIRST-FILLS.md).
+
+
+### 29 Dec 2026, 22:00:06 AEDT · EN shared fields delta — CLOSED with reasons
+29 Dec 2026, 22:00:06 AEDT · EN Swinburne 374/395 scored, all 21 current gap IDs/pins accounted (incl 0102124 receipt 476477 consumer refresh P0). New shared 65 fields comparisons/48 distinct evidence across ac1486cd, ab6a5522, 12d4caff (67 incl text), 37 selected: 17 exact singleton (10 international numeric matches; six intl=false, one 0102124 no score), 17 wrong primary, three no code; 28 alternate comparisons. 088397B retained 2b6c336d cites 423d71e4 singleton 095885E, selected d350efa7 same wrong code: independent applicability P0. 095885E retained O6.5/all6, selected O6/all6; old cite c3bae405 prints both O6.5 opening international and O6 detailed group, hold #137481, no choose/transfer. 3629bd60 3/3 new current raw, 02627bf8 one reused; both v3 old scores. No EN admission or capture/AI; 3 stored new reads est $0.0015. Lesson: trailing slash and displayed audience do not resolve same-page contradictory entry blocks; actual retained citation must prove own code.
+
+| Registration | Binding | Evidence | SHA | Printed primary | Legacy overall | Classification before identity gate |
+|---|---|---|---|---|---|---|
+| 109239E | selected | 0c5713b6-5968-4244-8135-5950bea0e411 | 9029a4240efb03bba21ec2f58772929205e82b8be8f66c9791a822a935e69a2b | 109239E | 6 | match_or_partial |
+| 0100753 | selected | 5b1a6a51-4de0-4422-9470-ebfd6e507d3c | d354b46f41fd637843001189ef3f122f5eb7f54051fd636a02ec9d306326dff5 | 0100753 | 6.5 | match_or_partial |
+| 106699A | selected | 613a073c-25a2-47e2-b760-09145f97ac9e | 4170c18a151bef572749b6523577129532b28bcdfe40e474f40847b4aeb8dd07 | 106699A | 6 | match_or_partial |
+| 108360A | selected | 961fb5ba-19cd-484b-a9b8-5a31d3c7fa90 | 4217c9e3e0ffbda78d3013733edc4f82fba827fe1387e8f416f693984058ad81 | 108360A | 6.5 | match_or_partial |
+| 119239M | selected | a7c4863c-d5b2-47db-ad1f-ecdff7ab9ac9 | e5b46a41f457348888557fe1958a70741beca65347e9fea22844d70615f3af18 | 119239M | 6 | match_or_partial |
+| 108357G | selected | cc2da36b-0b24-4e1a-99be-a78a9ebda80f | a40560b6d4f41ae33d0b057a314e210eb89434dd4b3af99b0943280083f10cfd | 108357G | 6 | match_or_partial |
+| 073629C | selected | cdc99437-43af-4934-82b4-f65331502bea | cad82d1c1d1e85c2956364e7f4ec02fd3aa6cbbcd08fab2bfc106e4afc12208e | 073629C | 6 | match_or_partial |
+| 119076C | selected | cf197c38-2ec1-42ed-83fe-3e9e5eb369fd | d624875d605ae82d0967aa101c332c249b8016288dce815b88a354b30ae8de42 | 119076C | 6.5 | match_or_partial |
+| 095885E | alternate | d350efa7-0bf4-4577-b550-6ff934136dae | 1bce5bde5e2cb4dbc6c76ebd9ddf2a52cc8819fa4624b2899f9f031445791c21 | 095885E | 6 | overall_conflict |
+| 0100245 | selected | e112f1b3-3224-45c9-a134-9f22a6585ce8 | 30785da69e9f60ba1f12ce26757efef8837dc8d8d6d724f2dc584c6eb1ad8a2a | 0100245 | 6.5 | match_or_partial |
+| 108352A | selected | f38d3e39-c4d4-4c7f-b48f-7d0c77fec6e8 | a820828fb0e1971f7664bc9e4322a9139c007c5c2bd5433cb17b366bd899cd2b | 108352A | 6.5 | match_or_partial |
+| 055216G | selected | 4942f8a1-bae9-49f2-a946-25077c7305a9 | 81096bf37635765530bcc7bd47c28285f9df269c346cc57a155b5489d8d657f8 | 055216G | 6.5 | match_or_partial |
+| 064191C | selected | 4ffe490e-745a-433a-8b62-bccaa0b44fa6 | f43ebbe32f1255434b2e14e8e3c42d767001a52fc7d7adb9724ed12735761303 | 064191C | 6.5 | match_or_partial |
+| 102653C | selected | 9606bfb7-6b7c-46e9-bf2f-a20782f01160 | a7e8aa11bc086164f608b003ede1afcbe3c92b0989d9e2dc933891228641ee0e | 102653C | 6.5 | match_or_partial |
+| 074405M | selected | 9aa6da8e-4e91-48ba-a162-adacc41856ea | 3c154766e8f16dba8c60ce93444f58098f1e18990303f552dfd863ff6b9cdac6 | 074405M | 6.5 | match_or_partial |
+| 0102124 | selected | 0fe11957-bef7-4028-8411-13c51dd78963 | a70012233172ffc7c065cf05e2037d8ed002fc3f79dce96e765709a3ae5178c9 | 0102124 | none | no_score |
+| 0101744 | selected | 35044e07-7860-4a7a-902f-c5f0da2a87c5 | 9dabf87281d20843b7410b941c294c4f4b40233485fa7b42242e6ef8a5dd5b64 | 0101744 | 6 | match_or_partial |
+| 030776C | selected | 8d139e5d-7475-425f-8197-6f25faf5ce6b | ec27bd43960afb2d0bcdc0749bf6155d02b2c00dac08b7db72eac5c0fad1f56c | 030776C | 6 | match_or_partial |
+| 088383G | selected | 0a1e23f2-8cf5-420c-9c50-d8ca3e0e25dc | 82ecaf095a710503fd8d32640564104d6d7b550d82c4c90d10046055bbe529b2 | 095883G | 6 | match_or_partial |
+| 118323A | selected | 123abc8b-4e19-45ce-ad87-439e3d5d01ef | ce0ff765b4de8905e6952074216fba8e8119486ee2b2400f88d73ded43e1c49c | 118324M | 6 | no_retained_ielts |
+| 079150M | selected | 24c55a29-9eda-44a4-8117-6c87677c9662 | b1a3efb7e2074b06e0be7b62df9e18add5a950dcdb64fa371220d12c2a8f31a8 |  | 6 | match_or_partial |
+| 085378G | selected | 2813c7e0-3668-4750-81a8-070640f57477 | acaac731feb628eec42b58799063f58c26985abf3553ff0b3a20e5824d5ec783 | 0101392 | 6.5 | no_retained_ielts |
+| 088408D | selected | 44ce5ef7-c256-48ad-9904-f942e29745ec | a0057959e0cca4a63fadd175933a04614255d42ebd33b82d0f5893fb3fa1e1f9 | 095882G | 6.5 | no_retained_ielts |
+| 079129G | selected | a51e99b6-391c-4d73-9f5b-270223b71d28 | a4af21c63640003220a84e39a28f21f7a30c145e063daea752eba4bef1e543e1 | 079130D | 6 | no_retained_ielts |
+| 088404G | selected | a57fef88-2643-4063-abcb-020c73997c7b | d9f99ea73e6de9fa3521057895b5807a681d14e485f2279c2f6b2e60f72b005c | 095880K | 6.5 | match_or_partial |
+| 088407E | selected | b2335a91-4b03-4524-ae94-0c5fc23ebdb1 | 730efb8e52b5e204e59ae211d80ee132b01e9730c8d6daf8f1ec88fad6b77fed | 095881J | 6.5 | no_retained_ielts |
+| 092705E | selected | be260a94-a230-4077-91f2-7cc96ad3639b | 05d998685b4cdee598cfb69ae42d9d942763c024fdb037dd26d0d35774320403 | 119095M | 6.5 | match_or_partial |
+| 088387D | selected | c1682dbf-ae06-4d82-987d-bf124f55fffc | 8ab9858aaad6ede58835f23efbb50d09d25d6ccb6ae32ac0e40c6dfee8c0af22 | 088386E | 6.5 | no_retained_ielts |
+| 111771M | selected | c94ca658-01f5-45ea-a01e-cf2f4f3e1197 | ef688465728d1735512ff9a24f024cbd51c5a05f0386ffb55343b083affa0de8 | 119096K | 6.5 | no_retained_ielts |
+| 088397B | selected | d350efa7-0bf4-4577-b550-6ff934136dae | 1bce5bde5e2cb4dbc6c76ebd9ddf2a52cc8819fa4624b2899f9f031445791c21 | 095885E | 6 | match_or_partial |
+| 088398A | selected | e35b3036-aa54-4c3f-b307-09d8daf3b7e6 | 5eb9baeae1b7e6c83be62136ee98ed20ffc5cd9a3dc40e478cd0b120d20c79d6 | 095886D | 6.5 | match_or_partial |
+| 085632J | selected | ecfbd260-0c1e-472a-835c-86fa88c8427c | 60827d0256c20db20d7dbcd10a105aedca9b29bf551a914e52c80f6321d3ba50 | 119073F | 6.5 | no_retained_ielts |
+| 088406F | selected | efd18aff-2a1b-47d1-bda4-b2d230067b98 | 362a8efc75fc41f3792f5dddaea1cf05e05d21b9393c872d0ee222eb753408bd | 107338G | 6.5 | match_or_partial |
+| 087852C | selected | f387b0ac-8371-43f9-992f-133818c48ef1 | 74ca4663518f9f1916f0a5fb966a93af7d50ecfae52428503e68e6367422d43d | 0100751 | 6.5 | no_retained_ielts |
+| 074406K | selected | 340925d0-b6bf-4959-850d-78f36239c4a0 | 40303cde71e57949ad760990af32467604ca9945608be7afde38cc8e7036f09c | 107394K | 6.5 | no_retained_ielts |
+| 092697M | selected | 9606bfb7-6b7c-46e9-bf2f-a20782f01160 | a7e8aa11bc086164f608b003ede1afcbe3c92b0989d9e2dc933891228641ee0e | 102653C | 6.5 | match_or_partial |
+| 088397B | alternate | c3bae405-e86a-4e70-af4c-fe2563e74f44 | 6a461c28c0f8a8312529256cb396f243f1e995f433cffeb2982afc28f6cfb127 | see signed fields | 6.5 | overall_conflict |
+| 108344A | selected | 3016b775-9fa4-445e-9a71-aa6db52f9076 | fbe308a788e272dd9d05473f1cd9debf194e02bb271cc72d7893b3af352ca38e |  | none | no_score |
+| 095606F | selected | 3323777d-8702-4037-ab18-ec5092b9103d | c6306d48cb6ac61022f5359baf6435b462dec5e40307efc1055056201399d5cb |  | none | no_score |
+
+Raw signed 3629bd60-4e31-4164-ad48-70ecace61664: 82fce055-9f40-46e9-abdb-419fe4ef3c8d selected 095885E and d350efa7-0bf4-4577-b550-6ff934136dae selected 088397B share 1bce5bde5e2cb4dbc6c76ebd9ddf2a52cc8819fa4624b2899f9f031445791c21, singleton 095885E, detailed O6/all6. Retained 095885E cite c3bae405-e86a-4e70-af4c-fe2563e74f44 / 6a461c28c0f8a8312529256cb396f243f1e995f433cffeb2982afc28f6cfb127, same code, heading O6.5/all6 + detailed O6/all6. 088397B cite 423d71e4-9a2b-4e8f-a6d0-368365454b08 / a5e1e840f072bfa2a4b55f987339f1c765fae8187bf2fad9bd776d4ec9edbb41 / a20ebbbc-58a6-4675-ad2e-a2b9beeb108a reused, code 095885E only. Current signed full texts. Both consumer values as retained; independent scope P0 sent, no self-write. Native sheet 2/2 verified, 10 neighbours preserved; no visual render.
