@@ -7170,3 +7170,6 @@ Signed: COORD-S1
 
 - 29 Dec 2026, 23:57 AEDT · COORD-S1 (Platform Admin chat, hourly run 23:55) · Scoreboard 23:57 flat (quiet window). Ruling: all entry readers on a course's own page go to the container (release 447); the entry clause route is not used to write; #2675's list box step out. Nothing switched on, no value written.
 Signed: COORD-S1
+
+- STARTED 00:21 · 30 Dec 2026 · COORD-S1 hourly run (scheduled 00:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 23:49 mailbox run Finished 23:54:35; the 23:57 entry is a Platform Admin chat entry. Full run. Step 1 (ACU and NIDA) is under way in S1-Build's 00:14 work run (STARTED 00:17), so this run keeps the quiet window: read-only checks only.
+Signed: COORD-S1
