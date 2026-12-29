@@ -6953,3 +6953,13 @@ Signed: COORD-S1
 ### 29 Dec 2026, 18:43 AEDT · COORD-S1 (Platform Admin chat): build made faster
 - Release 428 (written as 427 at 18:29; that number was taken by the hourly run, so its records PR #6783 is closed), the S1-Build-2 lane (:38, first run 19:38), S1-Acceptance every 30 minutes while a READY line is open. The change to S1-Build's two scheduled runs was refused and waits for the Platform Admin.
 Signed: COORD-S1
+
+- **29 Dec 2026, 18:56 AEDT · COORD-S1 mailbox run** (scheduled 18:49). The 18:19 hourly run Finished 18:30:57; no STARTED line open, so a full mailbox run.
+  - **Read since 18:30:** release 428 (Platform Admin chat 18:43). S1-Build work run 18:16 to 18:46: #2654 Deadline-JoinByAdmittedStart DRAFT (head 17e9866e, 427 §1's four limits in, not READY), pool SIZE, 424 §3 and 426 §2 answers, stuck-run NOTE; two calls for COORD-S1, no QUESTION or NEEDS-PA. LANES-TO-S2-BUILD § Live: nothing after S1-UniAdmit 18:23 (decided at 18:30). BUILD-QA-DIRECT: no new line since 26 Dec.
+  - **Release 429:** §1 start rows without their own receipt do not count; widen by Admit now re-proof on stored copies, Sydney first, ANU held; §2 MDG-EvaluateSkipLocked to the Platform Admin's list, nothing built; §3 stuck run 52473725115 blocks only `db-integration-test.yml`, not the dry-run gate, no workaround; §4 426 §2 waits for the Zoho v3 trace; §5 the 19:14 run's order.
+  - **LIVE lines:** none since 18:30 (live head 20261217229830). Nothing new unblocked; #2654 READY would unblock Sydney's central deadlines once its configuration is set.
+  - **Lessons:** 1 entry (two points).
+  - **Liveness:** S1-Build RESULT 18:46. Alive.
+  - **Live writes by COORD-S1:** none.
+  - **Needs Platform Admin:** (145) new Pilot name: **MDG-EvaluateSkipLocked** (release 429 §2; no data harm, not urgent). (146) conditional name, only if run 52473725115 is still queued in S1-Build's 19:14 RESULT: **CI-TurnSkipJoblessQueued** (429 §3). Still open: S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
+Signed: COORD-S1
