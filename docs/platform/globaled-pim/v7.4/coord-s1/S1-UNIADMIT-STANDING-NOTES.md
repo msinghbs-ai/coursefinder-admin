@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 00:57 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 01:34 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -163,3 +163,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **Changed:** Waikato gets an intake pattern by configuration (release 443 item 3) and its starts then go through Admit now; Intakes-PlanAcceptsOwnCopyIdentity does not open them by itself. #2671 (Rebind-PreferInternationalView) is a draft and READY; it moves 104 UTS courses. Until Publish-BusyAsksNamedCourses is live, ask `search.course_refresh_request_v1` for the same courses after every withdrawal.
 
 **30 Dec 00:57.** Step 1 LIVE 00:38, S1-Acceptance's read-back PASS 00:48. **AUT's eight starts:** job 0d2bd19f (newest copies, all `ROW_VERIFIED`) waits for COORD-S1's word on the route; never run Admit now for these four, their identity is refused. Never repeat: page text job a53c4802, fields job 0d2bd19f. **AUT Online, ten courses, 20 undated rows:** withdraw only on S1-Acceptance's PASS; then ask the refresh by course. AK4740 is on the wrong page. **Entry clause:** not before the container reader (release 447). **Bond's 13 wrong bindings:** rebind by CRICOS code on S1-Build-3's list. Lane rule 446: nothing heavy during job 39 or 3 minutes after its start.
+
+**30 Dec 01:34.** Done, never repeat: Admit now 86834992 (UTS 009473E, step 1's course page test, unchanged 2); Bond rebinds 479880 to 479889 (093908G, 093909G, 093910C, 093915J, 093916G, 093918F, 093921M, 099216K, 107260B, 111665B). **After Identity-LabelledOwnCode (S1-Build-3, approved in release 450 item 3) is live and its rules are on:** AUT's eight starts (AK3003, AK3006, AK3726, AK3743; never by `d74_intake_batch_v1`), Bond's ten links and starts. Bond 121739F, 121740B, 108627A: twin registrations, wait for COORD-S1. AUT Online: after S1-Acceptance's PASS withdraw the 20 rows, then raise the ten as "not offered to international students" in Layer 4 with the page's sentence (COORD-S1 01:10). UTS re-proof list is 292: leave out 006487A. No ACU or NIDA fee request by anyone (450 item 1).

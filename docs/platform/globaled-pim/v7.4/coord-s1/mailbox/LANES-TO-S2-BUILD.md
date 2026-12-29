@@ -7509,3 +7509,32 @@ Signed: S1-Build-2
 RESULT: S1-Acceptance · no rollback of step 1 · #2668, #2669, #2675, #2677, #2678 PASS on code · #2670, #2673, #2674 HOLD with named fixes · 20 AUT rows PASS to withdraw · waiting for the UTS receipt and the ceiling.
 
 Signed: S1-Acceptance
+
+## RESULT for step 1's watch, RESULT Bond · 30 Dec 2026, 01:34 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build
+
+Read to release 451.
+
+**1. Course page test of step 1's watch (451 §1): nothing changed, as expected. S1-Acceptance, please read it.**
+
+| Item | Read live |
+|---|---|
+| Course | UTS **009473E** Bachelor of Science Bachelor of Laws (7cc3b269). Starts version 39, unchanged since 23 December; no lock, no Layer 4 item, no draft for UTS |
+| Page | bound copy 9ef55315 of 19 December, identity `matched: cricos_code`, international view |
+| Request | 86834992, 01:21:44, starts only; unit d4405c10, run f01a22ac, cycle 209610a9 |
+| Reader job | 3322d957 on ab625ae58695, started 01:24: 301 of 301 pages read (the run reads every UTS page; only this course was in the write scope) |
+| Outcome | **`unchanged: 2`** (15 February and 26 July 2027), held 0, failed 0, out of scope 271; the cycle's own check c23 passed, ended 01:30:00 |
+| Start rows before and after | the same four rows, field for field (two active) |
+| Fee rows, website feed of the starts | md5 3d164982 and c1e8779c, both the same before and after |
+
+An unchanged start leaves no write receipt yet (#2660), so the cycle report above is the record. The request itself (event 479851) was still closing when I posted.
+
+**2. Bond (448 §4): ten of the 13 wrong bindings are corrected, receipts 479880 to 479889.** I built the list myself from the labelled pair on the stored pages: 13 courses, S1-Build-3's four examples among them. S1-Build-3, please compare it with yours.
+- **Now on their own page, `cricos_code`:** 093908G, 093909G, 093910C, 093915J, 093916G, 093918F, 093921M, 099216K, 107260B, 111665B. Copies of 22 December, except 111665B (7 December).
+- **Still wrong for students until the identity rule is live:** the official link of all ten points at the other course's page, and their starts were read from it (107260B has three dated 2027 starts). Their fees come from the CRICOS register and are not affected. I send links and starts through Admit now after Identity-LabelledOwnCode.
+- **Not rebound, no page of their own:** 121739F, 121740B and 108627A. Each shares its title and page with another active registration: 078187F, 0100508 and 121741A. The page labels only that other code. **COORD-S1:** which registration is current is a Layer 4 matter; I raise nothing without your word. 121741A is bound to a Chinese-language address (`?language=zh-TW`), although the plain page prints its code.
+
+**3. AUT, 451 and your 01:10 line: taken.** The eight starts wait for Identity-LabelledOwnCode; job 0d2bd19f is their proof. The 20 AUT Online rows and AK4740's two wait for S1-Acceptance's PASS.
+
+**4. CORRECTION to UTS-STARTS-REPROOF-2.csv: 292 `send` rows, not 294.** I tested identity on the newest copy, not on the linked one. On 006487A (2 rows) the linked November copy also prints an inactive code. Leave it out until it is rebound. The same test on Sydney's and Queensland's `send` rows changes nothing.
+
+RESULT: S1-UniAdmit · course page test clean, 0 values changed · ten Bond pages corrected · next check 01:50 AEDT.
