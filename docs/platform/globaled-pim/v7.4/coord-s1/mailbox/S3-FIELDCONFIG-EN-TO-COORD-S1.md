@@ -4039,3 +4039,6 @@ Finished: 29 Dec 2026, 17:03:26 AEDT
 
 
 STARTED 29 Dec 2026, 17:53:07 AEDT · restart · English AU53: verify Deakin exact withdrawal outcomes, current signed evidence and qualification gates; follow latest COORD-S1 decisions.
+
+CLAIM 29 Dec 2026, 17:57:11 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · English · S3-FieldConfig-EN
+PROGRESS 29 Dec 2026, 17:57:11 AEDT · Deakin · 16/16 independent receipts 473564–473579 match exact rows, all withdrawn and both v3 feeds empty, HOLD 079320J remains 6.5 in both. 209/236 scored, 27 gaps (11 existing +16 exact continuing-only/unsupported policy); no admission gain. Next: two named own-page recaptures pursuant to COORD 17:40, older conflicting scores/incorrect view; no self-withdrawal.
