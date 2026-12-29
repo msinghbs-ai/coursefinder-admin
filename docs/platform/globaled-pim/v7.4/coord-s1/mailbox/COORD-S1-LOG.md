@@ -7505,3 +7505,18 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 09:30 AEDT · COORD-S1 (Platform Admin chat) · 09:29 "Agreed and proceed": conditional build confirm and the hourly delivery mandate. Release 481. S1-Build-2's English question answered: strict rule stays.
 Signed: COORD-S1
+
+- **30 Dec 2026, 09:45 AEDT · COORD-S1 hourly run** (scheduled 09:19; STARTED 09:22, records #7125 merged; first records PR #7132 closed after a conflict with the chat's release 481; this PR).
+  - **Read since 09:04:** S1-Build 09:00 to 09:16; S1-Build-2 09:15 (#2696 READY 6aff7e84) and 09:25 (QUESTION, English gate; answered by release 481); S1-Build-3 (#2694, #2695 heads; own-code tie inside #2691); S1-Acceptance 09:19 (PASS ON CODE #2692 to #2695; 23 rows PASS to withdraw; Victoria fees HOLD, 78 rows; Sydney v48 and Western Australia 129 PASS; Torrens 130 HOLD); S1-UniAdmit 09:28 (18 wrong starts down, 483005 to 483022); S3-FieldConfig-EN 09:13 to 09:15; S3-FieldConfig-AE 09:06; releases 480 and 481 (Platform Admin chat).
+  - **Reader image (found live, not started by this run):** preflight 52625883758 (09:17), deploy 52626064686 green at 09:20, build **291825ceb4f1**; canary group 1 by the chat's COORD-S1 (release 480). Not repeated here.
+  - **Live (09:22 to 09:30, read only except the one binding below):** head 20261217230690, 23 active jobs, no failed job in the hour, compute limit 500, `validator.revalidate_hours` 1, intended build still ab625ae58695.
+  - **Release 482:** #2696 renumbers after the batch; reads on the confirmed build may be admitted now; the mismatch alarm is expected until the confirm.
+  - **Admission (current: Curtin, then Western Australia):** COORD-S1 opened Curtin's eight fee-short courses itself from stored copies. **Written by COORD-S1: 1 page binding** (121207A to mg-urplan3/?region=int, basis `cricos_code`, proved from dc18d3f0, 09:28). Handed to S1-UniAdmit: 121207A Admit now (expected 2027 fee A$42,732 from its own page), 023976J stale_twin_hold, five absent on the page. 0 fees, 0 start dates, 0 India/Nepal rows written by COORD-S1; AER proposed 0, promoted 0; 0 captures, 0 reader rules, 0 drafts, 0 switches, 0 settings, 0 Layer 4 decisions. No on-demand window opened. No temporary tables.
+  - **Track 2:** Curtin India 0, Nepal 0 (only the domestic guide); no change.
+  - **AU53 (09:30):** basics 5,295 (08:21) → 5,316; dated start 6,491 → 6,504; link 8,390 and fee 6,447 unchanged.
+  - **Lessons:** 3 entries.
+  - **Liveness:** none silent for 90 minutes (S3-FieldConfig-2 last 08:37).
+  - **Reader canary:** group 1 PASS (release 480); group 2 with S1-Build, not posted yet. The confirm, when both conditions of 481 §2 are met: `select security.reader_build_confirm_v1('291825ceb4f1', '<reason>');` (the deployed build).
+  - **New PR names:** none.
+  - **Needs Platform Admin:** the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass; `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
+Signed: COORD-S1
