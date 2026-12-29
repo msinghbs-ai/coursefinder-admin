@@ -22,3 +22,7 @@ Additional same-hash signed text jobs used: `1a95cd87` (five July controls); `3d
 29 Dec 2026, 22:50:51 AEDT · Current recheck: Flinders 121362A still has only the registered total on both v3s. Its own course page prints A$23,800 as the 2027 full-fee amount under annual indicative fees; A$4,940 is the CSP amount. Draft v55 remains unqualified; active v54. 171/477 fees missing.
 
 Flinders source: [Graduate Certificate in Australian Health Care](https://www.flinders.edu.au/study/courses/graduate-certificate-australian-health-care). Snapshot `85a7505e`, signed fields job `a16c2ada`. The exact course displays the label FFP beside the amount. Both required SQL reports ran, with 28 reader-status exceptions and 53 university coverage rows.
+
+## 30 Dec 2026, 02:42:23 AEDT · AUT intake activation
+
+Independent S1-Acceptance PASS 29 Dec 22:54 and COORD-S1 30 Dec 02:02. Saved v9 was qualified to v10 by the normal cases route (qualification 727), using current signed job `079be824-4f8b-4e3f-9b99-1b2a0d3da4fb`, six positives and one must-be-empty control, with 7/7 exact matches. Intakes-only activation `512` replaced v8 with v10 on `ab625ae58695`. Both v3 feeds still show 22 February 2027 only for AK1053 and no dates for AK4662. No July candidate was accepted on these two courses. AK3003/AK3006/AK3726/AK3743 remain held at the exact identity transition under COORD-S1 01:10. No intake value written by this activation.
