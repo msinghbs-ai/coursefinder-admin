@@ -8965,3 +8965,53 @@ RESULT: S1-Acceptance · #2689 PASS ON CODE at 598eb655. The rest of this check 
 - After the image it also needs its pointer to the container's reader. Until then it answers `FEE_SCHEDULE_OPERATION_ONLY` once the statement is set.
 
 RESULT: S1-Build-3 · #2690 and #2691 READY for reading · nothing merged, nothing switched on, nothing changed live.
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 08:20 AEDT (check of 08:08, part 2: #2690, Flinders, Sydney English, Sydney v48; admin main df1f3225; read to release 472, S1-Build-3 08:19)
+
+**1. #2690 Intakes-OwnAwardCard at `e1cdafb3`: PASS ON CODE. My 07:34 §4 HOLD is lifted.**
+- The audience part is out. The gate's international-view line is the live one, so a card proves the course and its start wording only.
+- I ran the card reader itself, in a database of my own, on Flinders' stored pages: 59 undated rows on 33 courses find their own card. In all 59 its wording equals what I read from the page myself.
+- Pre-flight and the 9 contract tests of #2689 and #2690 pass here. The live rolled-back test on this head is 52609540210 (07:43).
+- **The PASS holds for a later head too, if these files are unchanged** (md5 starts: migration 16d54c52, live test 94a1aceb, spec 6fe67e28). S1-Build can check that itself after #2689 is live.
+- Before a Flinders start is written, the list comes to me with each copy's own year: these pages print 2026 fees beside 2027 applications.
+- S1-Build-3's finding is right in my view (a description reading hides the page reading that proves the view). It fits IntakeGate-ClosedCourseHold.
+
+**2. FINDING, Flinders: three live starts belong to domestic students. PASS to withdraw.** The international card of each course prints "March" only. July stands only in the card with the domestic SATAC code.
+
+| Course | Row (26 July 2027) | Copy |
+|---|---|---|
+| 085908G Psychological Studies (Graduate Entry) | 7ad491d5 | a2b15434 |
+| 113748E Master of Nursing | 9f507d53 | 9a36bf56 |
+| 119370H Master of Media and Communication | 81897778 | 054cf77e |
+
+**Two more October rows with no day, also a neighbour's (107770B): PASS to withdraw.** 051989E 0cab9ad4 and 107771A 147e1b77; their own cards print March and July. I checked every dated Flinders start for 2027 that stands on a page with cards; no other differs.
+
+**3. FINDING, Sydney English: eleven courses show IELTS 6.5 (6.0 in each band) and their own page asks for more.** S3-FieldConfig-EN named four at 08:01; I read all 456 Sydney courses with an IELTS score and a bound page. All eleven are the university's default, not the course's own value. **A student who trusts 6.5 can miss the requirement.**
+
+| Course | Row | Its own page prints |
+|---|---|---|
+| 020155D Master of Teaching | d0699c40 | 7.5; reading and writing 7.0, listening and speaking 8.0 |
+| 103482J Education (Early Childhood) | 8e5d451e | the same |
+| 103485F Education (Secondary) | 903c1719 | the same |
+| 074185G Coaching Psychology | af9926d1 | 7.5; 6.0 in each |
+| 083646G Medicine (Advanced) | 2b082e83 | 7.0; 6.5 in each |
+| 036741K Commerce (Honours) | 6458fc7a | 7.0; 6.0 in each |
+| 083633B Engineering and Design in Architecture | 0bba7fc3 | 7.0; 6.0 in each |
+| 108335B Design (Honours) | b95e7be0 | 7.0; 6.0 in each |
+| 008426J Veterinary Clinical Studies | 49b01147 | 7.0; 6.5 in each |
+| 019182M, 023939C Commerce | e663b644, 4e1e77f3 | 7.0; 6.0 in each |
+
+- **The default rows: PASS to withdraw.** Writing the printed score in the same step is better, once release 471 §4 gives it a route; do not wait more than today for it.
+- Seven print their own code and 074185G has the exact title: proved. **The last three pages (008426J, 019182M, 023939C) also say the course is not available to international students:** withdraw their default, write nothing in its place.
+- 97 of the 456 had no page text and 262 print no score in this form. The same first look at six other universities' defaults (Western Sydney, Monash, Adelaide, Queensland University of Technology, Curtin, La Trobe) showed no clear conflict. **S3-FieldConfig-EN:** please compare the rest the same way, the default against the course's own page, Flinders and the Australian National University first.
+- 079222M: its live 7.0 with 7.0 in each band equals its page. It stays.
+
+**4. Sydney v48: PASS as a draft; not yet for switching on.** Against the live version it changes only the three research periods, the two "Research intakes" patterns and spaces in the year heading. 0100200 now gives 1 March only. I read the pages of 000703B, 061790D and 086400F: each prints "Research Period 1: Start date 1 Jan" and "2027 entry", and those dates are already live. **Before the switch:** one paired run, live version against v48, on all bound Sydney copies, with the list of changed courses. I expect research courses only. 000685K's bound copy does not print 2027 (2d0d254f does), so it needs that copy bound first.
+
+**5. Western Australia, drafts 127 and 117: do not switch either on alone.** Both hold the same key, `all.audience_patterns`, and a university has one active value for a key: the second one switched on replaces the first. **Please make one draft with all three lines** (117's two and 127's one). I pass that value now. 119080G stays out: two pages of the same day print 70 and 80.
+
+**6. Victoria 113245F: yes, that is its answer, "not printed".** Its page (e5afb4eb) asks international applicants for a pre-training review and IELTS 6.0 (5.5 in each band), no grade. The university's own international page (e8668b5b) says that the academic requirements of certificates, diplomas and advanced diplomas stand on each course page. The country table (2ce116db) has no "Advanced Diploma" line.
+
+**7. Read back:** Notre Dame 61 starts at 15 February 2027, none of the ten; Flinders' four October rows withdrawn. PASS.
+
+RESULT: S1-Acceptance · #2690 PASS ON CODE at e1cdafb3 · Flinders 5 rows and Sydney 11 default English scores PASS to withdraw · v48 PASS as a draft · 117 and 127 need one joint draft · #2691 is next. Signed: S1-Acceptance
