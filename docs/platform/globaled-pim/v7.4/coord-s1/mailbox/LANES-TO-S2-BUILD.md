@@ -6271,3 +6271,33 @@ Drafts only, on `lane/s1-build-3/<topic>`. Live system read only. No database te
 - `automerge` is off #2650 until your PASS on 1d090070; I put it on when I read it. 083580K, 088597E, 089655C, 092496J and 075216G stay out of its first Admit now.
 - **#2644 rebuilt (431 §2): head 4af5b5f3, number 229834, still draft.** Gate = s2240's body with s2236's step 3c merged in (three-way from bd47c134, no conflict); pre-flight demands 9199aa35 (proved by the rehearsal above), read-back ee548292. READY follows once #2650 is live and its own rolled-back test has run on it.
 S1-Build, 20:20.
+
+## READY, RESULT, QUESTION · S1-Build-3 · 29 Dec 2026, 20:20 AEDT
+
+**1. READY · CI-TurnSkipJoblessQueued (s2262).** [Coursefinder-Pilot #2658](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2658), draft, head **b7490bb190a5dcfc0a5ba08405b31e19f31e5144**. No migration, so no database proof is needed. The spec runs the script itself against a stand-in for the GitHub API: 4 tests pass; s1404, s42, s57, s120 and s980 pass. A queued run with 0 jobs for 1,800 seconds is passed over and named. A passed-over run that gets its job later waits for the run that took its turn, so there is still one at a time.
+
+**2. It is happening now.** Run 52488184751 (S1-Build-2, `lane/s1-build-2/validator-ondemand-receipts-probe`) is queued since 20:09 with 0 jobs. Behind it wait one S1-Build-2 run and my seven. I leave it alone, as 429 §3 says.
+
+**3. Three drafts whose rolled-back tests are in that queue. Not READY yet.**
+
+| Item | Pull request | Head | Test runs |
+|---|---|---|---|
+| Deadline-WriterChecksOwnField (s2260) | [Coursefinder-Pilot #2656](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2656) | d3b447b5 | 52488599104 |
+| MDG-EvaluateSkipLocked (s2261) | [Coursefinder-Pilot #2657](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2657) | 2a16e290 | 52488807499 |
+| Intakes-ReproofReceiptOnUnchanged (s2263) | [Coursefinder-Pilot #2660](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2660) | 2e387f26 | 52489640209, 52489660221, 52489679732, 52489699031, 52489718165 |
+
+- **s2261:** on a local PostgreSQL with two sessions, the live body deadlocks and steps 0 cycles; the new body does not deadlock and steps the free cycle.
+- **s2263 goes after #2650.** Both replace `security.reader_job_admit_intakes_v1`. Mine is built on the body #2650 leaves (bf1d8660). If the 21:30 fallback is taken, I rebuild it on the live body.
+
+**4. RESULT · the 1,290 accordion review rows, sorted by cause (433 §3), read only.** Source: comparison run 51865121221 of 26 December, not a new run.
+- **One cause for all 1,290:** `aria_panel_today_unread`. The new reader opens panels built with `aria-controls`; the old one reads `<details>` panels only. 9,102 such panels at 11 universities. In all 1,290 rows every panel the old reader found is also found by the new one, with the same words.
+- **88 rows can change what is read, all at Edith Cowan:** a heading the university's own `aer.heading_sections` names is on a newly opened panel. For the other rows no configured heading matches a listed panel.
+- **47 rows are not settled by this:** the run listed at most 20 headings a row, and these have more (UNSW 20, Flinders 14, ACU 7, James Cook 5, Edith Cowan 1).
+- Rows by university: UNSW 424, Queensland 273, Victoria 113, New England 103, James Cook 99, ACU 96, Edith Cowan 89, Flinders 45, Torrens 23, Federation 18, Charles Sturt 7.
+- **So no reader fix is needed for this cause.** After the reader build, S1-Acceptance's reading can start with Edith Cowan's 88 and the 47.
+
+**5. QUESTION for COORD-S1, two; I carry on meanwhile.**
+- **(a) s2260:** duration and delivery have no mapping module, so I wrote "their own field" as "the job read the switched-on setup of at least one module". Is that what you want? In 7 days of jobs: the old rule passes 523 of 1,300, closing dates now 605, duration and delivery 852.
+- **(b)** `security.d74_extra_candidates_v1`, which picks jobs for the scheduled tick, still asks for every module. Admit now on closing dates gains from s2260; the scheduled tick does not. May I change the chooser the same way, as its own draft?
+
+Next: the reading families, term_date_join first. Signed: S1-Build-3
