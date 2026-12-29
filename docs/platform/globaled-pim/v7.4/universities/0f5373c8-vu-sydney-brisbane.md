@@ -227,3 +227,24 @@ Sheet G6 and AU53 G46 notes verified, native value/format unchanged. CLOSED with
 | 121416C | 36f8c9c3-97d0-4169-8a18-99acfe490475 | fc35d328-c62a-4b02-95e8-aa0b8550de03 / 02991125-c4dd-40fe-956f-d3b7f9f26cbf | Dual CRICOS header, reader chooses 121414E; degree-country conditional and no branch-specific typed proof. |
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+
+### 29 Dec 2026, 10:59:54 AEDT · AE live scope delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 10:59:54 AEDT · AE VU Sydney/Brisbane 02475D: 28 active, 20 broad/8 gap, 19 strict/9 gap; 42 active intl/all rows, 42 signed, no singleton other-code conflicts. 84 separate course-scope records. Rule 788 central PDF, matrix active 85 (IN4/NP6), six long-label rows still inactive; 90-char gate/footnotes 5–7 not resolved; no global matrix. 093392J 59369a1d own VCE/equivalent+18, domestic-only retained; 105067H 690cdd01 current exact Brisbane prints intl Maths or Diploma alternatives BUT academic block still names Bachelor of IT, independent scope hold; 121416C fc35d328 raw both registrations, no exact branch split. Current fees/intakes v25 untouched. #2632 open; no draft, switch, capture or admission.
+
+Current exact signed 105067H 690cdd01 SHA 53501bf39dce74eb4916bffcdfd8df8daa1479aa4938bb9ce19033b972b27992 job 08f2a8da: own CRICOS + international enquiry marker; academic block says entry into Bachelor of Information Technology; same block international VCE or equivalent incl Mathematics OR Australian Diploma/Advanced Diploma (or equivalent); mature work/education/community individually assessed and age 18. Cannot assume wrong heading repaired; prior exact Sydney d2d8f148 as alternative, independent scope. 093392J 59369a1d own VCE/equivalent (and aged 18) raw same job. 121416C fc35d328/534e49b8 explicitly lists both 121414E and 121416C. Compare raw before interpreting newer fields array. All six exact long-label matrix IDs above remain inactive; 4 IN and 6 NP active. Footnotes 5/6 and exact labels still held; not a global gate relaxation. 8 broad/9 strict distinct global gap list, IN/NP separately reasoned.
+
+| CRICOS | course UUID | status | selected signed evidence/SHA/job | reason |
+|---|---|---|---|---|
+| 068696A | 268bbd7b-de4d-4fde-941b-b4e89412ae04 | bound | 167c05e3-b9a8-4bba-97e2-10dd297097ac / ab63ad0a7aa5282ed008db7d36cc61a3a5c6ecf0e1529f1605ea660466d84508 / 08f2a8da-4188-443c-ab67-7f2a1629d50f | generic/wrong or unbound, prior exact reason stands |
+| 083017D | 98cb839a-6f1e-4856-a3b2-c0c6b4983e74 | mismatch | none | generic/wrong or unbound, prior exact reason stands |
+| 083037M | d64d6e11-c052-40d7-974f-c1d5b2f54edd | mismatch | aad7a043-e214-401f-92c2-b03440ceb354 / bc0aa11ea4e293c295ea97134d47c08c84a68672c8032187774f2628d50ceebe / 08f2a8da-4188-443c-ab67-7f2a1629d50f | generic/wrong or unbound, prior exact reason stands |
+| 093392J | c18344b7-d91a-4b47-9e66-b226fd7d44c5 | bound | 59369a1d-251b-4a5f-ab00-b9cbc53231a8 / 9ed0bc3476c056ffac6ace215b5007f87a4903f272488a5d5f871c476947f59e / 08f2a8da-4188-443c-ab67-7f2a1629d50f | domestic only, exact VCE/equivalent+age; no promotion |
+| 096222C | 4075980a-f947-48fa-ba06-1fddd8a44bdb | mismatch | none | generic/wrong or unbound, prior exact reason stands |
+| 096938M | d0dc5074-8fc7-4289-ad02-918ebd11d03c | mismatch | none | generic/wrong or unbound, prior exact reason stands |
+| 105067H | 467d811d-7bdf-4050-9a21-f889114ecc11 | bound | 690cdd01-1eec-4ada-9c11-236abe4c4f17 / 53501bf39dce74eb4916bffcdfd8df8daa1479aa4938bb9ce19033b972b27992 / 08f2a8da-4188-443c-ab67-7f2a1629d50f | own Brisbane code, academic block names Bachelor of IT, hold |
+| 106418D | 68c38421-8cea-4f0e-951b-ad2f0e0918b9 | mismatch | f1abb462-dff7-4f9d-ba50-03db7da66da4 / 6f165b15326556c2837065fbfc6739e785d286d29fe055afda7b5b454e5385d1 / 08f2a8da-4188-443c-ab67-7f2a1629d50f | generic/wrong or unbound, prior exact reason stands |
+| 121416C | 36f8c9c3-97d0-4169-8a18-99acfe490475 | bound | fc35d328-c62a-4b02-95e8-aa0b8550de03 / 2a73e013f59ed98c1d0e7ef0486b266544a8af0018fafb776927e5379a52df05 / 534e49b8-7e61-4179-91ef-2882d462039c | dual printed codes, branch scope hold |
+
+BLOCKER · VU Sydney/Brisbane AE · 9 strict global, 28 each named-course IN/NP · B6/config-cannot-express/Layer4 · exact evidence above, central 031c51db / 6970a6dc and six inactive keys · COORD/S1-Build + Layer4 · #2632 LIVE first, source-specific alias and footnote binding, independent scope. No new job/capture/credit. Sheet A157:L165 and G46 exact native values, format matched except intended actual URL auto-links; prior row/F/H unchanged; no visual render. Next Moore.
