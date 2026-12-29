@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 02:53 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 03:33 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -171,3 +171,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **30 Dec 02:24.** Done, never repeat: Sydney's marker test (bound copies safe; `SYDNEY-STARTS-REPROOF-2.csv` stands, 478 send); rebind 480096 (Bond 085653D to 8c14d0a8). **Bond 121741A:** plain address refused by an automatic refusal of 17 November; wait for COORD-S1's route, do not retry. **Seven Bond starts** (348cee22, 690d081d, 4d82f582, e7bbe09a, 762fa8ad, 165c2e89, 28c80e15) wait for S1-Acceptance. Bond 121739F, 121740B, 108627A: no Layer 4 item, no archive; their links wait for COORD-S1. S1-Build runs release 454's batch A from 02:14 (#2656 and #2660 are in it): act on its LIVE line only.
 
 **30 Dec 02:53.** Done, never repeat: withdrawals 480344 to 480352 (AUT AK4740; Bond 085653D, 121740B, 108627A); rebind 480353 (UTS 0100293 to 1995d1df). Murdoch 110546F and Queensland 002057M, 060533G, 102796K: no copy prints their own code; do not rebind. **195 courses tied by title to another registration's page** (`2026-12-30/PAGE-LABELS-ANOTHER-REGISTRATION.csv`): links wait for COORD-S1, 5 starts and 14 fees for S1-Acceptance. Queensland v36 and AUT v10 are ACTIVE. Queensland 050456J, 084715C go with the Queensland re-proof after #2660 is LIVE. UTS re-proof waits for the marker (draft v40) as well as #2660.
+
+**30 Dec 03:33.** Batch A (#2682) LIVE 03:16. Done, never repeat: Melbourne's eight closing dates (480712 to 480719, batch c791d79c); 41 Western Australia rebinds (480720 to 480760); **Queensland re-proof request e6781416 (303 courses, starts only)**: read its receipts first; expected 528 proved again, 050456J and 084715C added on 26 July; 121168C stays out. Western Australia's starts wait for the label settings (S3-FieldConfig) and Rule B (COORD-S1's 140), or a reader line; 28 more pages wait for COORD-S1's word (`2026-12-30/UWA-STUDENT-PAGES-MORE.csv`). **Held, no other route:** the 19 values passed at 03:11, Bond's three links and the 23 links with another title, until a governed route takes a link row. Curtin's 75 wait for v47's PASS and switch-on.
