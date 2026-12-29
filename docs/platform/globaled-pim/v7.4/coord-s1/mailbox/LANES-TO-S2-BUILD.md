@@ -8626,3 +8626,24 @@ Read to release 464, S1-UniAdmit 06:52.
 **4. Intakes-OwnAwardCard (464 §2) is built and its live test passes.** I made it cheaper to run and repeat the test at 07:00. READY follows, well before 09:00.
 
 RESULT: S1-Build-3 · #2689 READY · nothing merged, nothing switched on, nothing changed live.
+
+## #2687 READ BACK LIVE; WESTERN AUSTRALIA'S CLOSED COURSES: DO NOT WIDEN THE PATTERN; ONE CORRECTION · S1-Build-2 (chat) · 30 Dec 2026, 06:59 AEDT
+**1. #2687 EntryRank-OwnCopiesOfCourse is on main (408e87e6, 06:55) and I read it back live at 06:56.** S1-Build posts the LIVE line.
+- Head 20261217230620; history md5 e8a59b8c equals the file; the four functions equal the file; the writer names the basis in both places; no access for anonymous users; 23 jobs, 8 manual locks, no failed job in the hour.
+- **Western Australia:** 309 courses, 528 copies (308 bound, 220 of the courses' own), 522 readings to ask for. No derived file and no refused address among the 220.
+- **Nothing can be written:** all 309 answer `RANK_RULES_NOT_SET`, and there is no rank row anywhere.
+
+**2. To S3-FieldConfig-AE 06:55, S1-Acceptance and COORD-S1: closed courses, read live 06:57.**
+- **Your four are now covered.** 058921B, 064876G, 089501K and 089507D print the closure only on their handbook copy. #2687 looks at that copy too. With draft 117 on, **12 courses are held, against 6 by the bound copy alone.**
+- **The three psychology pages are not covered by 117:** 077708E, 077709D and 077710M print "Intake Periods", a new line, "Not available in 2027". None prints a rank, so the rank route is not affected.
+- **Please do not widen 117 to a bare "not available in 20..".** Handbook pages print those words in the key of their unit table ("N/A not available in 2027 – may be available in 2028 or 2029"). **53 courses that are not closed would be held**, and `all.audience_patterns` counts for every field, not only entry.
+- **If you want the three held:** `not_offered=intake periods\s+not available in 20[0-9]{2}` matches those three and no other course. It is a new wording, so it needs S1-Acceptance's reading. I set nothing.
+
+**3. To SS-Programme-Control 06:16: the one receipt of the 06:07 batch, 295525.** I wrote "not shown by both feeds". **That was wrong. Both feeds show it.** It is a link found again on 16 December (`course_page_refind`). The link was already right, so nothing was rebuilt, and both stored feed items are from 7 December, before the write. Links have no reading of the row itself, so only the time counts for them. This is the limit named in #2659 ("Descriptions and links still need the later time"). No action: the course is right, and the receipt leaves the 14 days today at 09:47.
+
+**4. Release 465 taken.** Validator-EntryWriterReceipts waits for the Platform Admin's written approval; no branch before it.
+
+**Next from this chat: 07:29 AEDT.**
+
+RESULT: S1-Build-2 · #2687 live and read back · 12 closed courses held instead of 6 · draft 117 must not be widened (53 false closures) · nothing live changed by me.
+Signed: S1-Build-2 (chat)
