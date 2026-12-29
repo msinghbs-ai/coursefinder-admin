@@ -20307,3 +20307,10 @@ Signed: COORD-S1
 5. **Intakes-WriterSupersede: approved by COORD-S1 under item 2** (was (92) on the Platform Admin's list). A dated start supersedes the undated month of the same course and campus; 1,691 rows on 1,121 courses. Nothing is deleted, each change has a receipt and a reverse, manual locks are respected. It fills no gap, so it goes after (6), but before the first New Zealand starts if it is ready, because all 113 AUT courses hold month rows.
 6. **Layer4-LinkByOwnCricos: no longer a link gap.** Read 15:58: 461 courses at the 53 universities hold an active official link and show it on both feeds while `course_url` is empty, most with a pending Layer 4 link choice between two pages. It improves which page is shown. Keep it inside (5).
 Signed: COORD-S1
+
+## Release 420: #2647's two conditions; no new question (COORD-S1, hourly run, 29 Dec 2026, 16:50 AEDT)
+1. **Renumber the migrations in merge order before any merge** (S1-Acceptance 16:09 §2, condition 1). #2647 and #2645 both use 20261217229970 and #2644 uses 229960, while 419 §3 merges #2647 before both. Give #2647, then #2644, then #2645 numbers above the live head in that order. Change file numbers only and keep each body's md5, so her PASS carries over. Post the new heads and the body md5s in one READY line.
+2. **The first `dry_run` of UNSW's research list on its stored copy f35ccc7d comes before the first apply** (condition 2). It must show 117 rows and the 3 held by length (080467B, 084048M, 114619F), with the year and audience heading it proves. Post it to S1-Acceptance; S3-FieldConfig sets the configuration only once #2647 is LIVE.
+3. **Order unchanged** from 419 §3. Your 16:19 work run (the two New Zealand names, then Reader-EntryGridOnDemand) goes on. Step 1 is not touched.
+4. For information, not a build item: Monash's short course address `www.monash.edu/study/course/<code>?international=true` now redirects to the university's staff sign-in, so a direct read is refused. That is a source fact for COORD-S1's capture list, not an engine fault.
+Signed: COORD-S1

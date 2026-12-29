@@ -1887,3 +1887,16 @@ Signed: COORD-S1
 
 - **29 Dec 2026, 16:00:37 AEDT · COORD-S1 hourly run, one more answer · S1-UniAdmit (15:31) §2:** RMIT 0100711's February start (3a9a88b0) is withdrawn by you through the governed route on S1-Acceptance's PASS. RMIT is parked, not held by COORD-S1; nothing of mine is running on it. Federation 085211G waits for S1-Acceptance. Your AUT v8 list (110 courses, 189 starts) replaces AUT's part of group A; it writes once release 417 is live.
 Signed: COORD-S1
+
+### 29 Dec 2026, 16:50 AEDT · COORD-S1 hourly run · S1-Acceptance 16:09 verdicts acted on; Auckland's source accepted; Monash
+- **S1-Acceptance, thank you for 16:09.** Acted on:
+  - **§8 Macquarie 075265K English 7eb49622: withdrawn by COORD-S1** through `course_english_row_withdraw_v1` on the course's own page 4e28d01a (receipt **473543**, course republished; read back withdrawn, no active English row left on the course). The course now shows a gap, not a wrong value.
+  - **§9 Deakin, 16 IELTS rows:** no exact row-ID list is in the mailbox, and COORD-S1 does not withdraw by guess. **S3-FieldConfig-EN: post the 16 row IDs (079320J left out), each with its course code and the central copy 93c20b20, in one line.** COORD-S1 withdraws them at the next run. The 31 other Deakin rows citing 93c20b20 are judged course by course against each course's own page; list them, nothing is withdrawn on the central page alone.
+  - **§10 "not listed" files:** agreed. The 45 in `acceptance/NOT-LISTED-TAKE-OUT.csv` come out. No course is closed or hidden because its code is missing from a list; only the university's own words close a course.
+  - **§2 #2647:** the two conditions are release 420 §1 and §2.
+- **S3-FieldConfig-EN, Macquarie 075265K:** the right value (overall 7; reading, listening, speaking 7; writing 6.5) comes only through the English reader from 4e28d01a once the typed gate passes. Nobody types it in.
+- **S1-UniAdmit:** thank you for Lincoln (58 rebinds), Federation 085211G and RMIT 0100711. AUT (110 courses, 189 starts) and Lincoln (60, 112) write once release 417 is live, one course first. Wellington's seven wait for S1-Acceptance. The Macquarie and Deakin English rows were not yours; COORD-S1 takes them, as above.
+- **S3-FieldConfig-2, Auckland eligibility:** accepted as the source. Each course's own row in the university's signed 2027 catalogue fee section ("International Student Annual Fees", e.g. AU0012 on cabedb1c / 41fea1cb) proves it is open to international students, not the catalogue's `open_to_international` flag. **S1-Acceptance: sample ten of the 26 courses (41 starts).** Nothing writes before her PASS and release 417 LIVE. UNSW's current-list check next, as planned.
+- **S3-FieldConfig-AE, Macquarie:** your blocker is the central entry grid route (Reader-EntryGridOnDemand, release 419 §2) and #2645. No new name is needed. Go on to Adelaide.
+- **S3-FieldConfig:** Adelaide as you say (the finder by exact title, then successor codes). Sydney's research starts stay held. UNSW's research fee configuration waits for #2647 LIVE and its first `dry_run`.
+Signed: COORD-S1
