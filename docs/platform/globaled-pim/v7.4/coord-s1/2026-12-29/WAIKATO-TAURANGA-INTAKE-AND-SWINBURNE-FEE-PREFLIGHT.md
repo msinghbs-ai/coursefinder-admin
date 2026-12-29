@@ -120,3 +120,15 @@ Both the direct intake proof and its proof selector returned `OFFICIAL_COURSE_BI
 30 Dec 2026, 01:39:25 AEDT · Waikato intakes · Signed job c562c626 produced three correct named-term starts and no dates on the three controls. Matching own URLs and stripped titles yielded exact_title_parts_ignored, which the intake proof route held as OFFICIAL_COURSE_BINDING_MISSING. Check the governed identity basis before treating a correct extracted date as fillable.
 
 30 Dec 2026, 01:40:24 AEDT · Saved Waikato mapping v2 as a draft. Schema checker returned PASS. v1 remains a draft and there is no active intake module. S1-Acceptance receives the six signed results and the three held identity proofs. No production date writer was called.
+
+## 30 Dec 2026, 01:43:44 AEDT · Swinburne selected fee capture held
+
+| Exact CRICOS | Capture action | Receipt |
+|---|---|---|
+| 064191C | v28 International click and fee-panel wait | `a560e8fd-13f9-4261-84f4-93b08d1502f3` |
+| 064191C | v28 International click only | `71dc641f-48de-40d2-8d5b-4cc68473430e` |
+| 121176C | v28 International click only, retained-fee control | `668e1317-9a32-42f0-abb4-987db9f81193` |
+
+All three settled `failed / FIRECRAWL_NOT_ACCEPTED_500`, with zero stored pages and no credits recorded in the crawl receipts. No signed candidate, reader switch, binding or fee write resulted. Keep current fees on the retained controls. Of the 11 manifest courses, nine still have no fresh attempt. Before opening those nine, establish one successful exact selected capture on the existing declared action and sign its audience, edition, identity and fee. Sydney draft 90 remains draft and unreviewed; the live job snapshots found no route that accepts its inactive date-role setting for the required signed comparison.
+
+30 Dec 2026, 01:43:44 AEDT · Swinburne fees · The governed Firecrawl capture failed at the service for both the ICT research page and the MBA control. Existing copy v28's recorded International click alone also returned FIRECRAWL_NOT_ACCEPTED_500. Test a selected-view capture on a small control set before spending on the whole fee cohort.
