@@ -3982,3 +3982,5 @@ STARTED 29 Dec 2026, 15:52:49 AEDT · restart · English AU53 current qualificat
 CLAIM · The University of Sydney · English only · 29 Dec 2026, 15:56:18 AEDT · signed delta 719c9b8c/6da4ff0a, retained scope and B6 proof check.
 
 CLOSED · The University of Sydney · English · 29 Dec 2026, 15:57:20 AEDT · 14/14 retained controls; typed IELTS_BLOCK_INCOMPLETE; existing 34 reasons; 0 gain/credits. Record 0763685216c13bda5b7aa30ab8bcc1bf94cf34fc; sheet L574/H6 exact readback. No switch.
+
+CLAIM · Monash University · English only · 29 Dec 2026, 15:57:27 AEDT · signed current jobs 5b51468f/e6530bc7; exact missing 088889D and retained score scope.
