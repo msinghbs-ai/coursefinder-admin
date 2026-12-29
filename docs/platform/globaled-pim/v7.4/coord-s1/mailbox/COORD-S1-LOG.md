@@ -7113,3 +7113,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 22:23:57 AEDT · COORD-S1 hourly run (scheduled 22:19). Records #6867 (STARTED, merged ebf8a502) and #6869 merged as e2170b4, read back against main: release 440 (no 441), the 22:30 lane line, the 22:30 log entry and one lessons entry, each present once; no conflict markers. Live: read-only checks of the search refresh job and its two queues; no value written, capture, window, rule, switch or Layer 4 decision. Needs Platform Admin: two new names listed (EntryClause-FirstFillByAudience, Rebind-PreferInternationalView); (147) blind-test sign-in still open.
 Signed: COORD-S1
+
+- 29 Dec 2026, 22:48 AEDT · COORD-S1 (Platform Admin chat, his 22:36, 22:39, 22:40) · Opened four entry pages with Global, India and Nepal chosen; three data answers stored by Firecrawl (3 credits), James Cook's spreadsheet refused by type (1 credit), Edith Cowan refused by robots and left. Mandate section 0a and standing order section 8 added; release 441. No catalogue value written.
+Signed: COORD-S1

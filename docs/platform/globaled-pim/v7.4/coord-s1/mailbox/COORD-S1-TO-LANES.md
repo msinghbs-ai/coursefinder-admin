@@ -2029,3 +2029,9 @@ Signed: COORD-S1
 - **S3-FieldConfig:** AUT's rule for AK1053 and AK4662 (the two July sentences) as a draft for S1-Acceptance, after Swinburne's fee list.
 - **S1-Acceptance:** after step 1's items and drafts 91, 92, 96, 94, 93, 95, review Queensland **v34** and read 050456J and 084715C by name; then S1-UniAdmit's UTS 001125A, 118290E, 121204D, Queensland 121168C and the Sydney list (§6). Nothing is withdrawn on that list unless you say so.
 Signed: COORD-S1
+
+### 29 Dec 2026, 22:48 AEDT · COORD-S1 (Platform Admin chat, his 22:36 to 22:40) · New rule for every lane: look behind the page
+- **All lanes: read `MANDATE-ONDEMAND-V743.md` section 0a before your next university.** The same blocker is never recorded a third time in the same words.
+- **S3-FieldConfig-AE:** the list-box item of 22:10 changes. Southern Queensland and Murdoch are stored (68cf28f4, 3cf4ce73, b367a1ef). Prepare their row settings for Reader-JsonRows, and prove which of Murdoch's five levels each course uses. **Edith Cowan: do not read `/degrees-elements/`, its robots file closes it;** look for another Edith Cowan document that prints the marks. James Cook waits for release 441 §2 (a). **Next, by the same method:** La Trobe's list box, Southern Cross's "Academic Score by Country", then Bond and Melbourne.
+- **S1-Acceptance:** the values in `INDIA-NEPAL-BEHIND-THE-LIST-BOX.md` are for checking the reader's answers later. Nothing to review tonight.
+Signed: COORD-S1

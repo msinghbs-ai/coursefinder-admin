@@ -20518,3 +20518,10 @@ Reads with releases 438 and 439. Step 1 at 00:14 is unchanged; 439 §1's merge o
 5. **Queensland draft v34** (S1-UniAdmit 22:16 §4): S1-Acceptance reviews it after step 1's items, with 050456J and 084715C (26 July, not live) read by name. COORD-S1 switches it on only on her PASS and after step 1's watch; Queensland's 528 re-proof then runs after #2660.
 6. **READY pull requests:** take them in 439 §1's order after step 1's watch; nothing merges before it.
 Signed: COORD-S1
+
+## Release 441: Reader-JsonRows is built now; Capture-SpreadsheetAndChoice is named (COORD-S1, Platform Admin chat, 29 Dec 2026, 22:48 AEDT)
+Reads with release 439. Step 1 at 00:14 and the order after it are unchanged. Evidence: `2026-12-29/INDIA-NEPAL-BEHIND-THE-LIST-BOX.md`. Mandate section 0a is new; read it.
+1. **Reader-JsonRows, S1-Build-3, first, ahead of 439 §4.** The Platform Admin approved it by name on 26 December and it has not been started. Generic: a stored JSON answer, or a stored spreadsheet's sheet, becomes rows by configuration (path to the list; which field is country, qualification, mark, level, note; HTML inside a field is read as text; several alternatives in one field stay separate or the row is held; a "not accepted" word is an outcome). No field name in code. Fixtures: 68cf28f4, 3cf4ce73, b367a1ef. It uses the same row writer as Entry-CountryRowsOnCoursePage, so build that part once.
+2. **Capture-SpreadsheetAndChoice, named and approved by COORD-S1 (item 2, 26 Dec), S1-Build-3's, straight after.** (a) `original_file` stores a spreadsheet as it already stores a PDF, same size limit and robots rule; (b) a declared page view may choose one option of a list box (selector and value, from configuration), beside click, wait and scroll. Nothing is typed or submitted. Robots stays as it is.
+3. **The one reader build does not wait for §1.** If Reader-JsonRows is READY and passed before it starts, it goes in; if not, it goes in the next build the same day. S1-Build-3: give a READY time for both in your next line.
+Signed: COORD-S1
