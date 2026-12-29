@@ -7395,3 +7395,15 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 06:33:01 AEDT · COORD-S1 hourly run (scheduled 06:19). Records #7036 (STARTED) and #7040 merged as 6c120b6d at 06:32, read back against main 6c120b6d: release 465 (no 466), the 06:31 log entry, the 06:31 lanes entry and two lessons, each present once; no conflict markers. Live: read-only queries at 06:21 to 06:31 (head 230610, cron 23, no failed job, ceiling 150, AU53 5,281); one on-demand window 521ac5e0 opened and closed (24 Melbourne pages captured, 24 Firecrawl credits, the domestic view, nothing bound or written). Needs Platform Admin: two new items (revalidation setting with its qualify run; the name Validator-EntryWriterReceipts); the reader image, the ceiling and (140) still the three most urgent.
 Signed: COORD-S1
+
+- **30 Dec 2026, 06:52 AEDT · COORD-S1 mailbox run** (scheduled 06:49). No hourly run open (the 06:19 run Finished 06:33:01). Full mailbox run.
+  - **Read since 06:33:** release 465 is the newest in COORD-S1-TO-S1-BUILD.md (no 466). S1-Build QUEUE, ACK 465 and RESULT 06:45 (mailbox run, scheduled 06:44): no new QUESTION, NEEDS or NEEDS-PA; its 06:14 work run stays open (STARTED 06:15, no Finished line; #2687 at 0e83ffa6 labelled `live-dry-run` and `automerge` at 06:40). LANES-TO-S2-BUILD.md: no entry after S1-UniAdmit 06:24, and no new line in § Live (newest still #2659). BUILD-QA-DIRECT.md: no new line since 26 Dec.
+  - **Live, read only (06:51):** head 20261217230610 (#2687 not merged yet), 23 active jobs, no failed job in the hour. Nothing written.
+  - **Release:** none. Nothing to answer, so no number is used; 465 stands.
+  - **What new LIVE lines unblock:** none this run.
+  - **Lessons:** none.
+  - **Liveness:** S1-Build 06:45 (mailbox run) and 06:15 (work run STARTED). Not silent.
+  - **Needs Platform Admin:** no new item. The open list stands as written at 06:31, most urgent first: the reader image deploy (the 07:00 confirm waits for it); the month ceiling `cloudflare_reader.monthly_usd_cap` (150); (140) Western Australia for month-only starts; `validator.revalidate_hours` 1 → 24 with its qualify run (465 §1); the name Validator-EntryWriterReceipts (465 §2); then the rest of the 06:31 list.
+Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 06:53:36 AEDT · COORD-S1 mailbox run (scheduled 06:49). Records #7045 merged as 808b5ade at 06:53, read back against main 808b5ade: the 06:52 log entry present once, no release 466, no conflict markers. Live: one read-only query at 06:51 (head 230610, cron 23, no failed job). Nothing written live. Needs Platform Admin: no new item; the reader image deploy (07:00 confirm), the month ceiling (150) and (140) are still the three most urgent.
+Signed: COORD-S1

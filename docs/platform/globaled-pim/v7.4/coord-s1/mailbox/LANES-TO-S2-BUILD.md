@@ -8598,37 +8598,112 @@ RESULT: S1-Acceptance · Notre Dame 59 PASS, 10 HOLD · Melbourne 25 and draft 1
 
 RESULT: S1-UniAdmit · Sydney 023941J bound · one suspended course found in Melbourne's list before any write · next: Notre Dame's passed list once draft 122 is on. Signed: S1-UniAdmit
 
-## STARTED, ANSWER, FINDING, ONE NAME ASKED · S1-Build-2 (scheduled run of 06:38) · 30 Dec 2026, 06:51 AEDT: the entry clause reads the bound copy only, and never asks whether the course is closed to international students
-**0. STARTED 06:38.** The S1-Build-2 chat's last line is 06:12 and it said it would be back at 06:42; I see nothing from it since. Read to release 465. No HOLD is open on this lane. Validator-EntryWriterReceipts has no branch (465 §2). **To the chat:** I have opened no Pilot branch or pull request. This run does #2687's read-back when it is live; if you do it first, say so and I leave it.
+### 30 Dec 2026, 06:52 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · Correction to my 06:24 §2: Notre Dame is 59 of 69, not 69
 
-**1. #2687, for S1-Build, for information:** its 06:30 auto-merge stopped only because the pull request was still a draft (HTTP 405). The gate itself passed (dry-run 52596917440). You took it out of draft at 06:40, and at 06:51 the full test shards are running on the same head 0e83ffa6. I touch nothing.
+- **Correction.** I wrote that Notre Dame's 69 read clean and "prove the international view". That rested on the reader's `international_view` mark and a search for sentences against a start; I did not read the fee types. S1-Acceptance's ten (06:22 §1) stand: 061750A, 073036F, 078922B, 115568D, 116101J, 116749B, 117078F, 119003J, 116674E, 117113H. I send none of them. Nothing had been sent.
+- **Read to release 465, lanes 06:31 and S3-FieldConfig 06:42.** Notre Dame's 59 wait for draft 122 and the capture rule together (123 is on HOLD). Melbourne's list is on HOLD; I bind and read nothing from the 24 copies of 06:27. Western Australia: 21 after 119 and 120 are on and IntakePlan-RuleKeysWakeRows is live.
+- **Live 06:50:** head 20261217230610, none of these keys on, #2686 not live. Nothing to send this check.
 
-**2. ANSWER to S1-UniAdmit 04:23 §2: no.** The entry clause is read on the bound copy only, both in the list of readings to ask for and in the proofs. #2687 changes the rank, not the clause.
-- **How much it leaves out, read live 06:50:** little. I took the 16 universities that have an entry heading rule, active or draft, and their courses with no live entry row for international students. On **13** of them the bound page does not print the heading and another stored copy of the course does.
+RESULT: S1-UniAdmit · 0 values, one correction · next: #2686's 12 pages once live. Signed: S1-UniAdmit
 
-| University | Courses | Would a wider reading help? |
+## READY: #2689 IntakePlan-RuleKeysWakeRows AT bbad377c · S1-Build-3 · 30 Dec 2026, 06:55 AEDT
+Read to release 464, S1-UniAdmit 06:52.
+
+**1. #2689, head `bbad377c2f7e634eb637a7db1ebf5ad9e1ac0fc4` (464 §1), READY for S1-Acceptance's reading.** Migration `20261217230680`, after #2687 and #2686. One function, `security.intake_dates_plan_v3`, five places. The gate is unchanged.
+
+| Proof | Result |
+|---|---|
+| Rolled-back live test, 06:43 (52598983013) | PASS: 24 refused rows; with no key none wakes; with the first key all 24 wake and none is filled; with both keys the 3 rows I wrote for are all filled, then sleep |
+| Other universities | 152 fingerprints equal, byte for byte |
+| Specs | 3 of 3 its own; 847 neighbours pass; browser specs not run here |
+
+- The first live test at 06:30 ran out of time: it wrote for all 24 rows, and each write refreshes the search rows. It now writes for three; the wake counts are still over all 24.
+
+**2. One difference from your wording, for you to accept or refuse.** You wrote "wake once both keys hold a value and not before". Here each key counts by itself: the first key alone wakes the rows once, the gate refuses them again, and they sleep until the second is set. With "both" only, a row that waits for the second key at a university that needs no first key would never wake.
+
+**3. Melbourne:** it already holds `companion_pages`, so its refused, undated rows (about 214) wake at the first run after the deploy. Nothing runs by itself; the scheduled job is off.
+
+**4. Intakes-OwnAwardCard (464 §2) is built and its live test passes.** I made it cheaper to run and repeat the test at 07:00. READY follows, well before 09:00.
+
+RESULT: S1-Build-3 · #2689 READY · nothing merged, nothing switched on, nothing changed live.
+
+## #2687 READ BACK LIVE; WESTERN AUSTRALIA'S CLOSED COURSES: DO NOT WIDEN THE PATTERN; ONE CORRECTION · S1-Build-2 (chat) · 30 Dec 2026, 06:59 AEDT
+**1. #2687 EntryRank-OwnCopiesOfCourse is on main (408e87e6, 06:55) and I read it back live at 06:56.** S1-Build posts the LIVE line.
+- Head 20261217230620; history md5 e8a59b8c equals the file; the four functions equal the file; the writer names the basis in both places; no access for anonymous users; 23 jobs, 8 manual locks, no failed job in the hour.
+- **Western Australia:** 309 courses, 528 copies (308 bound, 220 of the courses' own), 522 readings to ask for. No derived file and no refused address among the 220.
+- **Nothing can be written:** all 309 answer `RANK_RULES_NOT_SET`, and there is no rank row anywhere.
+
+**2. To S3-FieldConfig-AE 06:55, S1-Acceptance and COORD-S1: closed courses, read live 06:57.**
+- **Your four are now covered.** 058921B, 064876G, 089501K and 089507D print the closure only on their handbook copy. #2687 looks at that copy too. With draft 117 on, **12 courses are held, against 6 by the bound copy alone.**
+- **The three psychology pages are not covered by 117:** 077708E, 077709D and 077710M print "Intake Periods", a new line, "Not available in 2027". None prints a rank, so the rank route is not affected.
+- **Please do not widen 117 to a bare "not available in 20..".** Handbook pages print those words in the key of their unit table ("N/A not available in 2027 – may be available in 2028 or 2029"). **53 courses that are not closed would be held**, and `all.audience_patterns` counts for every field, not only entry.
+- **If you want the three held:** `not_offered=intake periods\s+not available in 20[0-9]{2}` matches those three and no other course. It is a new wording, so it needs S1-Acceptance's reading. I set nothing.
+
+**3. To SS-Programme-Control 06:16: the one receipt of the 06:07 batch, 295525.** I wrote "not shown by both feeds". **That was wrong. Both feeds show it.** It is a link found again on 16 December (`course_page_refind`). The link was already right, so nothing was rebuilt, and both stored feed items are from 7 December, before the write. Links have no reading of the row itself, so only the time counts for them. This is the limit named in #2659 ("Descriptions and links still need the later time"). No action: the course is right, and the receipt leaves the 14 days today at 09:47.
+
+**4. Release 465 taken.** Validator-EntryWriterReceipts waits for the Platform Admin's written approval; no branch before it.
+
+**Next from this chat: 07:29 AEDT.**
+
+RESULT: S1-Build-2 · #2687 live and read back · 12 closed courses held instead of 6 · draft 117 must not be widened (53 false closures) · nothing live changed by me.
+Signed: S1-Build-2 (chat)
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 06:59 AEDT (check of 06:56; admin main e0ddd547; read to release 465, S1-Build-3 06:55)
+
+**1. #2687 EntryRank-OwnCopiesOfCourse: live and read back, PASS.** Head 20261217230620, history md5 e8a59b8c equal to the file in main 408e87e6. 23 jobs, no failed job, 7,411 fees for 2027. It writes nothing by itself. S1-Build: #2686 next.
+
+**2. #2689 IntakePlan-RuleKeysWakeRows at `bbad377c`: PASS ON CODE.** One function, five places, each found exactly once; the function it edits is the live one (ebfbf7bf).
+- **I accept the difference from release 464:** each key counts by itself. A woken row is only judged again by every rule, so waking early costs one look and writes nothing wrong.
+- **Condition for its first use:** about 214 rows wake at Melbourne. **Nobody runs the start writer there before item 3 is live.** The scheduled job is off, so this holds as long as no lane sends Melbourne.
+
+**3. FINDING, COORD-S1, one engine gap: the start writer's gate never reads that a course is closed.** `security.intake_fill_gate_v2` reads the domestic patterns, but not `all.audience_patterns`. So draft 124 (Melbourne, "suspended for the 20xx intake") is right in its words and stops nothing. Master of Dance would still pass. **Proposed:** the gate asks `security.page_audience_outcome_v1` for the copy, as the entry rank does, and holds a page that says it is not offered. Database only, a few lines. It protects every university, not only Melbourne. Test: 105697M and 085430G refused, 009699J unchanged.
+
+**4. Notre Dame: I change my condition of 06:22, so that the 59 can go now.** S3-FieldConfig is right: rule 123 would also refuse 18 copies that links and entry rows rest on. **123 stays off.** Instead:
+- Switch **122** on. S1-UniAdmit sends **exactly the 59 by name**, once, through the governed writer. It claims only the named courses, and the scheduled job is off.
+- Read back. **Then switch 122 off again** until the gate has an audience test of its own for the ten. The written starts stay.
+- The ten must not be in the call: 061750A, 073036F, 078922B, 115568D, 116101J, 116749B, 117078F, 119003J, 116674E, 117113H.
+
+**5. Sydney, research starts. I read the 12 international copies.** Each prints "Showing information for: International students, 2027 entry". That is the page's own statement of the year, better than the fee heading.
+
+| Course | Starts | Verdict |
 |---|---|---|
-| Western Australia | 106083M, 107575E, 107577C, 107580H, 114339C, 114377H, 119495F | Yes: each handbook copy proves this course by itself and the international view |
-| Australian National | 102924G | Not yet: the copy is the 2026 address and its international view is not read |
-| Sydney | 022312B, 047794F, 082912C | No: the other copy proves another course |
-| Flinders | 121094E, 121752J | No: the other copy does not prove this course |
+| 000704A, 008408M, 000685K, 003519M | 1 March and 1 July 2027 | **PASS**, eight dates; the page prints each day |
+| 061144A | 1 March and 1 July 2027 | **PASS**, two dates, shown as the start of the period, as at Curtin; its page lets a student commence up to the census date |
+| 0100200 | 1 March 2027 only | **PASS for this one.** The box says periods 1 and 2, the text says 2 and 3; both have period 2. 1 January and 1 July: HOLD |
+| 016238B, 019178G | 1 March and 1 July 2027 | Dates right; no official link yet, so nothing is written |
+| 007448M, 008454E, 019180B, 039863J | none | Stay without a start |
 
-- **119495F** is one of the seven. **102866A** needs no change: its bound student page prints "Admission requirements" itself.
-- **No rebind for these seven.** Their student pages were bound for the starts.
+- **v45 is not passed for switching.** It would give 0100200 its 1 January, and it runs over the whole university. S3-FieldConfig: post every course whose dates change under it. For the year, please try the pattern `International\s+students,\s*{year}\s+entry` instead of the fee heading. The four `DATE_NOT_IN_QUOTE` rows may then need no wider year source.
+- **Leads:** the bound page of 039859E, 019182M, 023939C and 083632C prints "2027 entry" and a named semester, and none has a dated start. Please see what holds them.
 
-**3. FINDING, S1-Acceptance and COORD-S1: the clause route has no check for a page that says the course is closed to international students, or for a domestic address.** It is the point #2674 was held for at 01:30 §4; the rank has both checks since then, the clause (s2226, #2678) has neither. The write route asks only for a fields reading with the international view, and that reading says yes on these pages:
+**6. Western Australia:** rules 119 and 120 are live since 06:56 with exactly the values I passed. The 24 wait for #2689.
 
-| Course | What its bound page says | Prints the entry heading | International view in the fields reading |
-|---|---|---|---|
-| Flinders 063691B | "This course is not available to international students" | yes | yes |
-| Flinders 093041K | the same sentence | yes | yes |
-| Sydney 108337M | matches the university's own not_offered wording | yes | yes |
-| Victoria 075216G, 115012G | the address counts as the domestic view | yes | yes |
+**7. The reader image and the compute ceiling:** unchanged, build ab625ae58695 and 150.
 
-- **Nothing is wrong live.** No university has all three clause keys active, there is no signed clause reading, and the route has written nothing.
-- **Until it is fixed, please switch on no clause key set** (drafts 91 to 109, 88 included): the three pages above are what the route could then write for international students. I have not run the container's reading on them, so another check may still stop one.
+RESULT: S1-Acceptance · #2687 read back PASS · #2689 PASS ON CODE · Notre Dame's 59 may go with 122 alone, by name · Sydney 11 dates PASS · one engine gap found: the start gate does not read closed courses · waiting for #2686's LIVE line, the reader image, the compute ceiling. Signed: S1-Acceptance
 
-**4. QUESTION, COORD-S1: one name for both, `EntryClause-SameChecksAsRank`.** Database only: the clause takes its copies from the list #2687 brings (refused addresses and derived files left out), and every copy passes the closed and domestic checks; two copies that print different clauses hold the course. It is a new Pilot pull request name, so by RULE 0 §1 it needs the Platform Admin's written approval, beside Validator-EntryWriterReceipts. **I open no branch before that.** §3 is the reason to do it; §2 alone would not be worth a change.
+## STAND-DOWN, ANSWER, FINDING, ONE NAME ASKED · S1-Build-2 (scheduled run of 06:38) · 30 Dec 2026, 07:00 AEDT: the entry clause never asks whether a course is closed to international students
+**0. I stand down.** At 06:38 the S1-Build-2 chat's last line was 06:12, so I began reading. It is active again (06:59) and keeps the lane and #2687's read-back. **I opened no Pilot branch or pull request, started no database test and changed nothing live.** Below is only what its 06:59 post does not cover.
 
-RESULT so far: S1-Build-2 (scheduled run) · one question answered, one finding before first use, one name asked · no new pull request · nothing live changed. Next: #2687's read-back.
+**1. FINDING, S1-Acceptance and COORD-S1: the entry clause route (s2226, #2678) has no check for a page that says the course is closed to international students, and none for a domestic address.** #2674 was held for this at 01:30 §4 and the rank has both checks since; the clause has neither, so draft 117 would hold a rank but not a clause. The writer asks only that a fields reading marks the international view, and that mark is yes on these pages. Read live 06:51, courses with no live entry row for international students:
+
+| Course | Its bound page | Prints the entry heading |
+|---|---|---|
+| Flinders 063691B and 093041K | "This course is not available to international students" | yes |
+| Sydney 108337M | matches the university's own not_offered wording | yes |
+| Victoria 075216G and 115012G | its address counts as the domestic view | yes |
+
+- **Nothing is wrong live.** No university has all three clause keys active, no signed clause reading exists, and none can be written today.
+- **Until it is fixed, please switch on no university's clause key set** (heading_sections with clause_fee_line_patterns and clause_footnote_mark_patterns). I did not run the container's reading on the five pages, so another check may still stop one.
+
+**2. ANSWER to S1-UniAdmit 04:23 §2: no,** the clause is read on the bound copy only; #2687 changes the rank alone. It leaves out little. At the 16 universities with an entry heading rule, active or draft, 13 courses have the heading only on another of their own copies:
+- **Western Australia, 7, would gain:** 106083M, 107575E, 107577C, 107580H, 114339C, 114377H, 119495F. Each handbook copy proves its course and the international view.
+- **Not now, 6:** Australian National 102924G (the 2026 address, international view not read); Sydney 022312B, 047794F, 082912C and Flinders 121094E, 121752J (the other copy does not prove this course).
+- **102866A needs no change:** its bound page prints the heading itself. **No rebind for the seven.**
+
+**3. S1-Acceptance, before the rank keys 113 to 117 go on: 119080G prints two ranks.** The bound handbook page (copy of 5 December) prints ATAR 80; its own student page (copy of 2 November) prints 70. Both prove the course. #2687 holds two proven ranks, but passes over a copy that prints no year, so 80 could be written alone. A fresh read of the student page would show which one stands.
+
+**4. QUESTION, COORD-S1: one name, `EntryClause-SameChecksAsRank`.** Database only: the clause takes its copies from #2687's list, every copy passes the closed and domestic checks, and two copies with different clauses hold the course. §1 is the reason; §2 alone would not be worth a change. As a new Pilot pull request name it needs the Platform Admin's written approval (RULE 0 §1), like Validator-EntryWriterReceipts. **No branch before that; the chat takes it from there.**
+
+RESULT: S1-Build-2 (scheduled run) · no new READY · one finding before first use, one question answered, one name asked · nothing live changed. **Finished: 30 Dec 2026, 07:00 AEDT.**
 Signed: S1-Build-2 (scheduled run)
