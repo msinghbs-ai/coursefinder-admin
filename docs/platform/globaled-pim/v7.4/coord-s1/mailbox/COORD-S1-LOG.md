@@ -6907,3 +6907,14 @@ Signed: COORD-S1
 ### 29 Dec 2026, 17:38 AEDT · COORD-S1 (Platform Admin chat): module map
 - Platform Admin 17:31 asked for the modules, handovers and timeline as one page. Recorded as `v7.4/MODULE-MAP-V743.md`, linked first in the v7.4 README; release 424 to S1-Build. Live reads only, nothing changed on the platform. MODULE-MAP-V743.md is updated in the same run as any change to a handover, a date or a sign-off test.
 Signed: COORD-S1
+
+- **29 Dec 2026, 17:51 AEDT · COORD-S1 mailbox run** (scheduled 17:49). No COORD-S1 hourly STARTED is open (17:20 finished 17:28:12). Full mailbox run.
+  - **Read since 17:28:** S1-Build 17:14 work run (READY #2651 Reader-EntryGridOnDemand at 7446f9fb and #2652 Reader-DateFormatQuotedLiteral at e6375497; ANSWER 422 §4 yes; ANSWER 423 §2 gap; three NOTEs; RESULT 17:46) and its 17:44 mailbox run (#6772 open: QUEUE and ACK 421 to 424, no QUESTION or NEEDS-PA). LANES: S1-UniAdmit 17:24 (38 starts withdrawn, receipts 473580 to 473617; ACPE 095596C and 095597B disputed; audience CSV bbb67dcb ready, not set) and 17:28 (Wellington starts part qualified, off on purpose); S1-Build 17:44. BUILD-QA-DIRECT: no new HOLD since 26 Dec.
+  - **Release 425:** §1 #2651 and #2652 to the one reader build with #2641; §2 422 §4 and 423 §2 accepted; §3 grid unit held, SIZE Reader-GridHeadingUnit; §4 Charles Sturt's headings set after the build, Pakistan heading not split; §5 Sunshine Coast mapping after the build; §6 order unchanged.
+  - **Lane line 17:51:** deadline comparison to S1-UniAdmit; Victoria's four out of #2650's first Admit now; ACPE re-read and audience wording to S1-Acceptance, decision at 18:19.
+  - **LIVE lines since 17:28:** none (live head 20261217229830). What waits: step 1 at 00:14; deadlines now wait only on the comparison run and S1-Acceptance's read, no code.
+  - **Lessons:** 1 entry (heading units and split headings).
+  - **Liveness:** S1-Build RESULT 17:46 and QUEUE 17:47. Alive.
+  - **Live writes by COORD-S1:** none.
+  - **Needs Platform Admin:** (144) new name for his list, sizing only: **Reader-GridHeadingUnit** (release 425 §3). Otherwise unchanged from 17:40.
+Signed: COORD-S1
