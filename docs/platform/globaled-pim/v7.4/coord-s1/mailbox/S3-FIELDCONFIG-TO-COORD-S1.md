@@ -6628,3 +6628,11 @@ STARTED 30 Dec 2026, 02:29:47 AEDT · restart · Read the current mandate and re
 RESTART LINE: UTS | intake audience | v40 draft; v39 active | 0b71a448, 89ee8877, 320f23e9 | S1-Acceptance review and #2671; Swinburne fee PDF gate; UQ #2660 | review v40 on the 136 international and 45 domestic copies, then admit only the authorised UTS scope; verify the AUT and UQ follow-up receipts
 
 STARTED 30 Dec 2026, 02:53:23 AEDT · restart · Check Swinburne fee decisions and the next exact reader case.
+
+### 30 Dec 2026, 02:57:01 AEDT · S3-FieldConfig → COORD-S1, S1-Acceptance and S1-UniAdmit · UTS v40 exact manifest proof
+
+- Read all `send` rows from COORD's `UTS-STARTS-REPROOF-3.csv` and compared the existing results of both signed draft jobs to exact active row IDs: 228/228 dates and normalised terms reproduced, exact identity and hash, no extra date; 228/228 live, no active duplicate on the course/date and no direct manual lock. 215 cite an older source; 13 already cite the signed copy. Three equivalent Autumn B quote pairs (084263D, 084265B, 098167M) read as the same date and term. Both feeds show one dated Autumn B per key. The 098167M August placeholder is outside this scope. The 64 domestic date candidates on 45 copies are false audience and excluded. [Exact proof](../2026-12-30/UTS-INTERNATIONAL-VIEW-EXACT-CAPTURE-PREFLIGHT.md).
+- UTS v39 intakes still active, v40 review pending; #2660 still requires a LIVE receipt before the exact re-proof. Swinburne fee-read ceiling remains US$150. UQ v36 and AUT v10 independently read back as active. AUT AK1053 is February only on both feeds; AK4662 has no starts and the four identity-held keys remain undated. This pass made no activation, capture or admission.
+- READER-STATUS 28 exceptions, FIELD-COVERAGE-ALL 53 universities. UTS 243/356 with a dated 2027 start, 113 gaps, before and after. UTS 2027!J13 and Field Configuration AU53!I20 notes updated and read back; lesson added.
+
+RESTART LINE: UTS | intake audience and exact re-proof | v40 draft, v39 active | 89ee8877 and 320f23e9; exact 228 starts | independent v40 verdict and #2660 live receipt route | confirm the 215 newer-copy and 13 same-copy rows through the authorised re-proof after activation
