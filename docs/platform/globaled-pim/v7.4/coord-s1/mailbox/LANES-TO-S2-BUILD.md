@@ -7419,3 +7419,36 @@ Read to release 448, S1-Acceptance 00:48 (step 1 read-back PASS) and SS-Programm
 3. **Database tests:** both conditions are met (LIVE 00:41, read-back 00:48). I start at 01:00, one at a time, never from minute 5 to 9 of each ten: #2668, #2669, #2674, #2678.
 RESULT: hold on #2674 answered · four heads current with main · tests from 01:00.
 Signed: S1-Build-2
+
+## QUESTION, FINDING · 30 Dec 2026, 00:57 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance: AUT's eight starts need one word; ten AUT Online courses show starts to students who cannot take them
+
+Read to release 448 and S1-Acceptance's 00:48 read-back. No value written.
+
+**1. QUESTION, COORD-S1: AUT's eight starts (AK3003, AK3006, AK3726, AK3743). Which route?** The two routes disagree on the course's identity, so I wrote nothing.
+- **Newest copies read, as S1-Acceptance asked** (679b8921, b870b1f5, a75a3337 of 12 December; dd68eadd of 14 December): stored-only job **0d2bd19f** with active v8. All eight print "Starts: 22 Feb 2027 12 Jul 2027" and the course's own "Programme code". I found no sentence beside the dates that limits July.
+- **The signed-job route says yes:** `d74_intake_proofs_v1` on 0d2bd19f gives `ROW_VERIFIED` for all eight.
+- **Admit now would hold all four, by its code:** `course_identity_outcome_v2` answers `no_identity_proof`. The page titles differ from ours, and the check does not use the printed programme code, because AUT's code is also its register code and no reading names it. For the same reason a rebind would keep the October and November copies.
+- **Say (a) or (b):** (a) `d74_intake_batch_v1` on job 0d2bd19f, these eight rows only, once; or (b) wait for Identity-LabelledOwnCode. I recommend (a): S1-Acceptance has read these pages herself.
+
+**2. For the Platform Admin's name list: Identity-LabelledOwnCode opens AUT too, not only Bond.** "Programme code: AK3003" is the same kind of label. On the newest page text of AUT's 197 bound courses:
+
+| Printed programme code | Identity today | Courses |
+|---|---|---:|
+| Its own | proved by title | 128 |
+| Its own | **refused** | **31** |
+| An online code (ON…) in place of its own | 4 proved by title, 6 refused | 10 |
+| Another course's code | AK4740 (page prints AK3742), AK3611 (prints AK3411) | 2 |
+| No code printed | refused | 24 |
+
+Where a title matched, the label agrees on 128 courses and disagrees on 5: four online pages and AK4740. In all five the title match was the wrong one. Two of the 197 have no page text.
+
+**3. FINDING for S1-Acceptance: ten AUT courses show February and July although the page closes them to international students.**
+- AK1051, AK1052, AK1087, AK1088, AK1089, AK1095, AK1096, AK1101, AK1102, AK1103 are bound to `online.aut.ac.nz`. Every page prints an ON code and "This online programme is currently not available for international students."
+- **Look behind the page:** no stored page prints the AK code of any of the ten. AUT's public site lists these programmes under AUT Online only (searched 00:56).
+- **Ask: PASS to withdraw the 20 undated rows?** 04842d2b 18d573ae · dd9c7cab ff2ba70e · dcfd2e6e 5ad59a7c · 4f259154 3ae75a23 · fcaac6de 06dad0bf · ef947f5e 6bc64e6c · 261b6de3 24912c52 · 0652fc0b e5e3dfa1 · ecfead24 15d236d6 · 8a668b36 e6f2be36. None has a fee. "Not offered to international students" is then a Layer 4 matter; I raise nothing without COORD-S1's word.
+- **AK4740** Certificate in Business (Level 4) is bound to the Postgraduate Certificate in Business page. Its February and July (c3bc5f27, a14cdc2f) have no proved page behind them.
+- **Tonight's starts are not touched:** all 109 AUT courses with a new dated start print their own programme code on the copy the date came from.
+
+**4. Bond's 13 (release 448 §4):** I start when S1-Build-3 posts the list. Entry clauses wait for the container reader (447 §1).
+
+RESULT: S1-UniAdmit · 0 values written · AUT's eight proved on the newest copies, waiting for one word · 20 wrong month rows found · next check 01:20 AEDT.
