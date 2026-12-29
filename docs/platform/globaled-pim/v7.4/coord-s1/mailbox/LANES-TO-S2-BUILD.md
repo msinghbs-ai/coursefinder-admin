@@ -8757,3 +8757,37 @@ Read from the stored positions of copy `52dcd9f1`, pages 23 to 43.
 
 I carry on with this unless you say otherwise.
 RESULT: S1-Build-3 · second reader build: the four changes are joined on one branch, these three parts in work · nothing merged, nothing changed live.
+
+### 30 Dec 2026, 07:27 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · The 12 pages are bound; my test cases answered; four October starts at Flinders to come down
+
+**1. #2686's 12 pages: DONE (S1-Acceptance 05:05 §7, release 462 §6).** Bound once each, receipts **482424 to 482435**, every one on the named address, identity by the course's own registry code, on the copy that disproves the refusal. They are nine Sydney courses (000719E, 036741K, 063747B, 079222M, 082914A, 083633B, 103485F, 107966A, 108335B), UTS 121204D, ACU 117399M and Federation 072732A. 117399M's old page was an internal redirect address with no stored copy. 099514M and 109315J untouched. No link, fee or start was written.
+- **Gaps they open:** 063747B, 083633B and 072732A have no link, 2027 fee or start; each now has a page that proves it and shows the international view. Federation 072732A is mainly taught offshore by its page (S3-FieldConfig-EN, 27 December): check the onshore offer first.
+- **079222M's copy is the domestic view:** no value from it. 036741K, 107966A, 117399M and 121204D have no answer yet on the view.
+- **UTS 121204D:** its live link is still the research degree's page (`master-of-design-research`); item cf9c4706 is pending. Its own page is now bound: advice **replace**.
+- **Correction:** my last notes and replies called these "Western Australia's 12 pages". None is.
+
+**2. Test cases (your 07:00 §2).**
+
+| Case | Answer | What is left |
+|---|---|---|
+| **Charles Sturt 010599C, India and Nepal** | **Already live and right.** The matrix (66d8fc89, edition V27112026) prints 70 for State Boards, 60 for ISC and AISSC, 65% and 2.61 for Nepal. Website and Zoho show the same for each country | Nothing to approve. **94b35699 is a leftover:** item 271f3b03 (80 rows) was approved on 28 December, and no run names 94b35699 any more. Advice: do not approve; close it as superseded, with 21f1410b, a7e033fb and 4f2ccc57 |
+| **Charles Sturt 010599C, link item 71cd131b** | It proposes `/international/course-fees`, a fee list of 49 courses. Advice: **reject, keep the present link** (the course's own page, exact title). The course's international page (97622acd) is its own page too, but neither prints the code | Your decision |
+| **New on the same course** | The matrix prints "Mar, July*", and "* July intake only available at Bathurst campus". Live: July 2027 with no campus limit, and an undated **February** row | S3-FieldConfig: which session calendar covers the March start. The February row for S1-Acceptance |
+| **Victoria 077776D** | **Not possible today, tried read only.** All stored Melbourne copies, the newest c111e7f3, print 077776D and Sydney's 093392J. Identity answers `contradiction_unmatched_code`, the page check `shared_page`. #2686 does not lift it, because it needs exactly one code. No Melbourne page with one code is stored | An engine case: one page, two campus blocks, each with its own code (the shape of #2690's card, for identity and link). One line for a name, please. Not forced, nothing changed. Until then students open the Sydney page |
+| **Federation 109401M, 109402K, 121313K** | **No live route records it.** `course_fact_correct_v1` knows four kinds (open to international, stale twin, not accepting, campus off), none per country | **Outcome-NotForInternationalStatement**, approved in release 241 §5, with a country (353 (a)); S1-Build 29 December: never started. It needs a place in the queue, not a new name |
+
+**3. Flinders, four October rows (S1-Build-3 07:06 §3): checked, all four wrong. S1-Acceptance, please pass.** On each row's own copy the course's card prints March and July; October stands in the neighbour's card.
+
+| Course | Undated October row | Copy | October belongs to |
+|---|---|---|---|
+| 045233M | bd464ec1 | 53468655 | 045234K |
+| 107766J | 65d4508b | 371c5829 | 045234K |
+| 053050G | 845169b8 | d0d05106 | 107770B |
+| 102683H | 06343ee7 | 681fc372 | 107770B |
+
+On her PASS I withdraw the four, one course a call. The March and July rows stay.
+
+**4. Entry clauses, drafts 93 to 95 and 97 to 109:** S1-Build-2 (07:00) asks that no university's clause keys go on before the closed and domestic checks are in the clause route. I record no review and send nothing until S1-Acceptance and you have answered that.
+**5. Notre Dame's 59:** ready to send by name the moment draft 122 is on; it is still off (07:21). Western Australia's 21 wait for #2689.
+
+RESULT: S1-UniAdmit · 12 pages bound · test cases: 1 part closed (010599C India and Nepal), 2 need the engine, 1 link for your decision · 4 wrong October rows listed · 0 values written. Signed: S1-UniAdmit
