@@ -4514,3 +4514,5 @@ CLOSED 30 Dec 2026, 06:55:26 AEDT · Sydney | English | 601/639, 38 gaps unchang
 CLAIM 30 Dec 2026, 06:55:43 AEDT · James Cook University (fe6af182-f5ca-4a3c-bfb4-b0773ff1b113) · English · check signed shared acfbf8d7 membership and 121760J Band 2 typed companion hold.
 
 CLOSED 30 Dec 2026, 06:56:34 AEDT · JCU | English | 116/129, 13 held gaps; acfbf8d7 15 actual pin controls, 121760J only unscored, existing exact Band2 source plus 961d8709 column; 6 retained full four-group matches, 2 missing IELTS bands, professional 113584J discrepancy retained, 043052K disjunctive not named. 086003G current international_view=false while canonical flag true, main lane audience review; no withdrawal or overwrite. Native L12/H48 verified; record universities/fe6af182-jcu.md. B6 typed join unavailable, no switch/gain.
+
+CLAIM 30 Dec 2026, 06:57:36 AEDT · University of Melbourne (de6d32b0-f91b-4dd0-a3da-a542f1aba5f2) · English · exact 009699J new action-selected overview + How to apply single-case signed proof; no capture, no binding, no writer.
