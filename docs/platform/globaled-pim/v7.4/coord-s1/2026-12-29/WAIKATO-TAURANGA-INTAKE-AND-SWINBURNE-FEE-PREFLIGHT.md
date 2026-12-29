@@ -93,3 +93,20 @@ After step 1's LIVE line, use the university’s International view and Fees pan
 ## Receipt checks
 
 Both feeds still have undated placeholders for AUT AK3003, AK3006, AK3726 and AK3743. AUT v9 independently passed at 22:54. COORD-S1 assigns the eight verified dates to S1-UniAdmit through `67dd424a` after step 1’s watch. Flinders 121362A remains under separate v55 review. This run admitted zero values and did not capture new evidence.
+
+## 29 Dec 2026, 23:48:15 AEDT · Waikato matching correction and public-table control
+
+The three exact signed programme URLs use `/int/study/qualifications/`. The earlier draft's URL and course-code selectors matched none of those three stored addresses. The programme paths without the `/int` segment are public aliases. The following two strings replace their corresponding values in the draft above. The date expression is unchanged.
+
+```json
+{
+  "url_pattern": "^https://(?:www\\.)?waikato\\.ac\\.nz/(?:int/)?study/qualifications/",
+  "course_code_pattern": "^https://(?:www\\.)?waikato\\.ac\\.nz/(?:int/)?study/qualifications/([a-z0-9-]+)(?:[/?#]|$)"
+}
+```
+
+Schema checker returned PASS. Six actual-path checks (three signed forms and three public aliases) match, and wrong host, prospectus and calendar controls fail. Each extracted slug maps to exactly one active programme. The three active official-course URLs match their signed URLs on the governed binding comparator. The catalogue records no 2027 dated value for the three and the two feeds still show undated entries. Active university intake coverage is 29/279. Mapping v1 is a stored draft and there is no active intakes module pointer, so describe the next step as a signed draft trial and independent qualification. No new version or module was written.
+
+The [public Waikato guide](https://www.waikato.ac.nz/assets/Uploads/Study-with-us/Prospectus/International-Student-Guide-2026-2027.pdf), p. 31, prints March and July for the master's and diploma with a July-only exception explicitly labelled 2026. Use it as a negative control against assigning March 2027. All three own course pages specify the first 2027 cohort in July, and the [teaching calendar](https://www.waikato.ac.nz/about/calendar/important-dates/teaching-and-assessment-periods/) places Trimester B teaching on 12 July. The mixed-year table supplies a programme/term discovery lead for the broader set. Each proposed 2027 date still requires specific year and audience proof. Publication, signed fields trial and the PDF capture remain pending after LIVE.
+
+29 Dec 2026, 23:48:15 AEDT · Swinburne recapture preflight: current public 064191C exact named course page displays A$45,800 under the 2027 international standard-load fee block. Treat as a source lead pending a fresh signed selected view and exact identity qualification. Both v3s still return registered totals for the six reviewed codes. Keep the independent hold and the 11-capture manifest, with fresh capture after step 1 LIVE. No fee admitted. AUT's excluded July starts remain absent on both feeds. Its isolated eight starts are still undated on all four courses and assigned to S1-UniAdmit after the watch. Flinders 121362A is still on its registered total in both feeds.
