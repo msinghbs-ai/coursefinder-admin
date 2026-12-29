@@ -6468,3 +6468,5 @@ RESTART LINE: The University of Queensland | intakes and application deadlines |
 29 Dec 2026, 19:34:33 AEDT · Release 431 readback: unchanged starts produce no receipt today. Bulk re-proof waits for Intakes-ReproofReceiptOnUnchanged, then Queensland and Sydney with UQ's seven July rows excluded, then UTS. UNSW and Melbourne remain out of bulk re-proof. Sydney draft rules must not switch before #2654 LIVE and the independent direct-application hold is resolved.
 
 RESTART LINE: The University of Queensland | intakes and application deadlines | v32 intakes draft | 91beb937 and 4a0a4007 | independent seven-row disposition, qualification, release 431 §7 and a signed central source | verify seven July decisions and exclude those rows when re-proof resumes; then Sydney direct application proof
+
+STARTED 29 Dec 2026, 19:49:07 AEDT · restart · Verify the starts-only receipts and current central deadline source checks.
