@@ -4560,3 +4560,5 @@ CLOSED 30 Dec 2026, 08:04:28 AEDT · Federation English | 072732A now exact b154
 CLAIM 30 Dec 2026, 08:04:50 AEDT · Central Queensland University · f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6 · English · AE new locked-case signed panel 2b406e59, exact English scope only.
 
 CLOSED 30 Dec 2026, 08:05:33 AEDT · CQU English | 107664D signed current 2b406e59 modal alternate c71be68f exact five test groups, retained two partial, conditional/selected scope HOLD; 73/106, 33 gaps; L12/H35 verified, record universities/f02d9d9b-cqu.md. No gain.
+
+ADDENDUM 30 Dec 2026, 08:06:09 AEDT · EN CQU CL83 follow-up (same evidence c71be68f): AE shared fields 87344955 completed 08:04:59, fenced current same-hash code 107664D intl=true, IELTS raw O6 minimum5.5 in each subset; D74 band_range=false/block_incomplete=true, components null. No current typed group and still alternate to e4c7afa4. Prior scope hold stands, no new job by EN.
