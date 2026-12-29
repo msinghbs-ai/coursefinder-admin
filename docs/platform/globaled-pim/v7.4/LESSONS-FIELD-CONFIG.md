@@ -3793,3 +3793,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 03:30 AEDT · COORD-S1 · When a check passes a withdrawal on a condition (here: "the page link comes down in the same change, or the next read writes the value again"), read it against every earlier order on the same courses before acting. My 03:11 order kept the links of same-title twins; her condition is the safer one, so it wins for the courses whose values come down, and the earlier order is narrowed to courses with no value on that page. A withdrawal whose value a scheduled read can write back is not finished.
 Signed: COORD-S1
+
+- 30 Dec 2026, 03:43:39 AEDT · Curtin intakes · The 121209K bare URL and selected ?region=int copy had the same 2027 international fee heading and identical start wording (jobs 1dbec3e6 and 8ce0319e). Use the stored selected-view evidence identity to test the fallback, because the heading alone cannot distinguish the capture routes.
+- 30 Dec 2026, 03:43:39 AEDT · UWA intakes · The student pages use three independent whole-line labels. Draft 112 added Course intake for 116859G and 119456B from signed job 954bb301. All 69 old wording matches were unchanged. Keep month-only wording separate from day proof.
