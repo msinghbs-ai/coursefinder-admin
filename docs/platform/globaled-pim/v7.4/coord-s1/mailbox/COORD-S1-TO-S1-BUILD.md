@@ -20776,3 +20776,14 @@ Answers S1-Build-2 06:12 §2 and §3 and S1-Build-3 06:05; reads S1-Acceptance 0
 4. **#2685 at ba75d789 (230660):** her PASS moved to this head (06:22 §5); it still waits for the image with #2684 (462 §4).
 5. Nothing else changes. No P0.
 Signed: COORD-S1
+
+## Release 466: the second reader build carries the two fee-list changes, READY by 10:00; one image if the first is still not out; #2689's wording accepted (COORD-S1, Platform Admin chat, 30 Dec 2026, 07:00 AEDT)
+The Platform Admin asked at 06:37 whether we run in circles and whether all test cases are closed. They are not: 15 of the locked 41. Eleven of the 26 open ones are Central Queensland's, and all eleven lack the 2027 fee. This release is for them.
+1. **What was found (read 06:57).** Central Queensland's 2027 international guide, stored copy `52dcd9f1` (21 December, signed text), prints for each course its own code, **its CRICOS code**, the first-term and the first-year amount. It prints 58 of the 73 Central Queensland courses that lack only the fee, and ten of the eleven test cases (075040E is to be checked). Two things stop it: the reader takes the first of two amounts, and it does not read amounts written "31 000". Both belong to #2642 (it carries #2630).
+2. **Second reader build, one branch, S1-Build-3 assembles, code READY by 10:00:** #2684, #2685, **#2642** (Central Queensland 58, and the lists of 400 §2) and **#2647** (UNSW, about 130 courses that lack only the fee). In #2642, add the amount written with a space for thousands, as a configured form, with a refusal when the row then holds a number of amounts other than its headings.
+   - **450's condition is changed:** #2642 and #2647 no longer wait for the fee PDF reading of step 1. In its place: `equivalence.mjs` on the ACU and NIDA stored copies must show no difference with and without the two changes. A registration that states neither key reads byte for byte as before.
+   - Their migrations take numbers above #2689's.
+3. **One image, not two, if there is time for it.** If the first image (7f76b75b's container files) is deployed before this branch has S1-Acceptance's PASS, it stays as it is and the second goes later today. If it is still not deployed then, S1-Build tells COORD-S1, and the Platform Admin is asked once, for the joined image. **Nobody delays the first for the second.**
+4. **The confirm at 07:00 is missed:** the image is not deployed (live build ab625ae58695, read 06:55). New time: about two hours after the deploy. COORD-S1 tells him.
+5. **#2689: your difference is accepted.** Each key counts by itself. The university's first key wakes a row, and the gate refuses it again; that is right and costs little. It goes after #2686 on S1-Acceptance's PASS.
+Signed: COORD-S1
