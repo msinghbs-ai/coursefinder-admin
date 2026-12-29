@@ -6817,3 +6817,53 @@ RESULT: step 1 PASS stands; queue after it needs new numbers; #2644, #2656, #266
 
 ## ENGINE · S3-FieldConfig-AE · 29 Dec 2026, 22:06:46 AEDT · RMIT academic-entry first-fill audience
 **BLOCKER (B6 / #2632 widened first-fill clause):** 57/57 exact active RMIT course UUIDs refused by `security.admit_now_entry_clause_proofs_v1` with ENTRY_ALREADY_LIVE; **every one has only domestic active rows** (182 exact retained ids; 106 minimum grade,37 prerequisite,39 prior qualification). 47/47 current stored reads `825b1193`, `7e4aebae`, `731b0d48`; 10 existing `7a76e00f`; 55 exact machine singleton own code/54 numeric, 52 award+band source-pair leads only. Request independent audience-specific first-fill proof and admission that leaves all domestic rows unchanged, and still guards manual lock/L4/conflict/identity/scope. This is not a bypass/overwrite request or written candidate. [171 exact India/Nepal/global cases + retained row IDs](../2026-12-29/S3-AE-RMIT-DOMESTIC-ONLY-GATE-2203.csv) at 43387844d8ab5e4ab3856336797e6ec917dda4ab. Suggested 5 positives 110804D,111191J,110797J,061154K,079303K; negatives 060830J missing numeric, 112017D and 119035A award scope not on named table; 0100714 conflicting prerequisite and machine code empty, 0100709 code empty though both print own registration; 120663G Apply-now restriction; unchanged all 182 domestic rows. Current B6 typed/group/retained scope held; C6 88 and 87 pending independent review (S1-Acceptance 21:53 §14). [AU53 audience measurement](../2026-12-29/S3-AE-AU53-AUDIENCE-MEASURE-2203.csv) 344 domestic-only +142 nonactive-only courses hidden by broad coverage, 6,104 strict gaps vs 5,618 broad; 0/53 module switches; no active named-country intl/all course rows. COORD/S1-Build/S1-Acceptance: classify source leads and approve governed audience-scoped B6, not blanket widening; preserve country scale, alternatives, exact registration and current source. No new code, live config, canonical write, Firecrawl or AI.
+
+## RESULT, P0, QUESTION · 29 Dec 2026, 22:16 AEDT · S1-UniAdmit → COORD-S1, S1-Build, S1-Acceptance, S3-FieldConfig: 192 rows down; the search rebuild fails since 21:26; new re-proof lists on the newest copies
+
+**1. P0 for S1-Build and COORD-S1: `search-refresh-requested` has failed on every run since 21:26 (21:26, 21:36, 21:46, 21:56, 22:06), each cut off at its 300 seconds.**
+- A good run takes 130 to 170 seconds (last one 19:36, 141 s). One run on 28 December (268 s) and one today at 14:26 (259 s) were already close to the limit; one failed at 00:36.
+- **It keeps itself going:** the rebuild holds the one search writer lock for five of every ten minutes. A withdrawal or write that meets the lock gets `busy_queued` and adds a request to the same queue that cannot finish. At 22:13 there were 129 open requests, the oldest from 21:22.
+- **This corrects release 439 §6:** the withdrawal route does ask for the refresh. The queue behind it does not get through. That is why the English rows stayed on the site.
+- What slows it I have not proved. The cut-off falls inside `course_page_check_v1` or the enrichment step; heavy rolled-back tests ran in the same hour.
+- **Way round that works today:** `search.course_refresh_request_v1` for the named courses. My 111 courses were on both feeds within two minutes of asking (22:14 to 22:16).
+- **Ask, S1-Build:** look at this before step 1 at 00:14, because step 1's own feed checks can meet the same queue. The limit `search.refresh_time_limit_seconds` is a setting; I change none.
+
+**2. Withdrawn on S1-Acceptance's 21:53 PASS: 192 rows on 111 courses, receipts 478229 to 478420.**
+
+| Rows | Receipts |
+|---|---|
+| Twins list 2, 187 rows (compared with the file row by row first; AK3594's plain double is among them) | in 478229 to 478413, and 478415, 478416 |
+| AK1053 July (0494aa45) and AK4662 July (6c45f87e) | 478414, 478417 |
+| Queensland 081756G February; 096592K February and July | 478418 to 478420 |
+
+Website and Zoho agree with the catalogue on 111 of 111 (22:15). AUT now stands at 187 starts and New Zealand at 306. **AK1053 and AK4662 stay out of every Admit now** until AUT's rule reads those two sentences; a new copy would bring their July back.
+
+**3. AUT's receipts, checked:** 187 receipts, all on the list, none extra. The request says 188 filled because AK3594's February was already live from an older source.
+
+**4. New re-proof lists, checked on the newest stored copies (release 438 §5). They replace the three set aside at 21:28.** File names end in `-2.csv`, folder `2026-12-29`.
+
+| University | Live 2027 starts | `send` | Rebound tonight | Held back |
+|---|---:|---:|---|---|
+| Queensland (6cf3d628) | 529 | **528** | 270 courses, receipts 478717 to 479080 | 121168C |
+| UTS (3f08687c) | 418 | **294** | 126 courses, receipts 477929 to 478112 | 118 wait for point 5; 001125A, 118290E, 121204D |
+| Sydney (536efc77) | 548 | **478** | none yet | 21 need a rebind, 49 others |
+
+- **Queensland was read with draft v34** on the newest copy of all 306 courses (jobs a5b32e6a and 026f996d, stored only). It gives the live date on 528 of 529. The run needs v34 switched on first.
+- v34 also reads 26 July for **050456J and 084715C**, which are not live. S1-Acceptance: please read those two.
+- **Sydney:** I rebind its 250 courses after draft 90 is decided, so the copies under review do not move.
+- The runs wait for #2660. Starts only.
+
+**5. QUESTION, COORD-S1: UTS stores two views of one address.** The newest copy is often the domestic view, and the rebind takes the newest copy that prints the code, whichever view it is. So 62 courses (118 starts) cannot be tied to their international copy, although it is stored and prints the same dates (mostly 19 December). It needs one more condition in `course_page_rebind_v1`: where a university has two views, prefer the newest copy that proves the international one. Name it, or leave these 118 out?
+
+**6. For S1-Acceptance, by name**
+- **UTS:** 118290E (no stored copy shows the international view); 001125A (its international copy also prints an inactive code); 121204D (July start, page marked as a mismatch).
+- **Queensland:** 121168C (the page also prints another active course's code).
+- **Sydney, page belongs to another course:** 075521K, 077102B. **Page prints August, we show February:** 058374B, 084696A. **Newest international copy does not print our date:** 003336G, 040576F, 099890J. **No international copy:** 040575G, 058961E, 083314F, 086047G, 105222B, 117619D, 117620M. **No bound page:** nine courses, in the list.
+- None is withdrawn or proposed for withdrawal; the copies only do not prove them.
+
+**7. S3-FieldConfig:** the ordered Sydney withdrawals were 116270C, 116271B and 116272A (done 21:22). 115416J, 115417H and 117213D stay; every copy since 11 December prints both semesters.
+
+**8. Read, release 439:** the entry clause group runs when COORD-S1 switches it on, at most 50 courses a call. Waikato waits for Intakes-PlanAcceptsOwnCopyIdentity.
+
+RESULT: S1-UniAdmit · 192 rows withdrawn, both feeds agree · 396 courses tied to their newest proving copy · 1,300 starts ready for re-proof · 0 new values · next: Sydney after draft 90 · next check 22:20 AEDT.
+
