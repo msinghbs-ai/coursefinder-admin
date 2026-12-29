@@ -6704,3 +6704,5 @@ STARTED 30 Dec 2026, 05:23:26 AEDT · restart · Check the latest decisions and 
 - Sheet notes and lessons recorded. This run used zero capture credits and made no new admissions.
 
 RESTART LINE: AU53 / Sydney / UWA | alternate-copy fees and intakes / UWA links | UWA link draft 118, base 236 | AU53 manifest; Sydney 69356456; UWA 12 controls | Sydney graduate-certificate total fee band and Layer 4 link; UWA independent review | progress exact Sydney decision, check UWA named-semester outcome, and continue stored-copy proof checks
+
+STARTED 30 Dec 2026, 05:47:27 AEDT · restart · Verify intake settlement and continue the latest eligible COORD-S1 item.
