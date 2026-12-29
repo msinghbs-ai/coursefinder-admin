@@ -4536,3 +4536,5 @@ BLOCKER 30 Dec 2026, 07:53:46 AEDT · EN Federation locked 117557B (COORD 07:00 
 CLOSED 30 Dec 2026, 07:54:15 AEDT · Federation English | 117557B first failed transition governed enqueue/switch, exact proof retained, 12 gaps with reasons; 0 gain, sheet L12/H19 2/2 readback, three neighbors unchanged; record universities/9cc8ef21-federation.md.
 
 CLAIM 30 Dec 2026, 07:54:48 AEDT · The University of Melbourne (UniMelb) · English · COORD/S1-Acceptance closure 009699J and new 0100884 control job 961824ec; exact signed stored evidence, no write or binding.
+
+CLOSED 30 Dec 2026, 07:55:46 AEDT · Melbourne | English | 961824ec three signed controls, no EN row; 009699J 2027 closed, retain all distinct test groups, 294/438 and 144 gaps unchanged. L487/H15 readback, record universities/de6d32b0-melbourne.md. No activation/gain.
