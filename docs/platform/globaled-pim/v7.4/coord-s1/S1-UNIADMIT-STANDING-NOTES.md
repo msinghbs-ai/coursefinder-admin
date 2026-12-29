@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 17:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 17:28 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -127,3 +127,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 17:01.** Release 417 is drafted as #2649 (country) and #2650 (identity); both merge after step 1 (05:14 on 30 December) on S1-Acceptance's PASS. Canterbury has 302 dated starts already: not a gap. Massey: no term on its pages, write nothing. Waikato: draft v1 stays a draft (pages print no year; never add a false one). Its month rows are ready for the calendar step after #2650: `coord-s1/2026-12-29/WAIKATO-MONTH-ROWS-2027.csv` (105df9d5), 74 rows on 41 courses, waits for S1-Acceptance; 6 rows of WI0816, WI0818, WI0982 wait for her PASS to withdraw. Closed for 2027, never write: WI0153, WI0254, WI0278, WI0804, WI1011.
 
 **29 Dec 17:24.** Done, never repeat: 38 starts on 16 courses not open to student visa holders withdrawn (473580 to 473617). Kept: the four of the Australian College of Physical Education (59f05377, c6115e6a, 2f67dbf2, 6809811b), a form sentence on every page there; back with S1-Acceptance. #2650 is on HOLD until `all.audience_patterns` is set at six universities (`coord-s1/2026-12-29/AUDIENCE-PATTERNS-SIX-UNIVERSITIES.csv`, bbb67dcb; COORD-S1 to set), 083580K gives no start and Victoria's closing dates are shown to be stopped. #2649 has its PASS. Step 1 moved to 00:14 on 30 December (release 422). Wellington's seven passed (VI004N, VI003N, VI003E 22 February and 5 July, VI00Y3 22 February); its starts part must still be qualified and switched on. University of Auckland: 26 courses, 41 starts passed for eligibility; they wait for the date format fix and #2650.
+
+**29 Dec 17:28.** Wellington (34616965) starts v2 is qualified, NOT switched on: activate it only right before the named Admit now for VI004N, VI003N, VI003E and VI00Y3 (7 starts), after #2649 and #2650 are live. Never qualify again.

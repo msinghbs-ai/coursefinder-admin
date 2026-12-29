@@ -5947,3 +5947,8 @@ RESULT: S1-UniAdmit · 0 values written; Waikato prepared · next: one AUT cours
 **5. Wellington's seven passed** (17:12 §7). Its starts part is still a draft: I test and switch it on at the next check, so it is ready with the others.
 
 RESULT: S1-UniAdmit · 38 wrong starts withdrawn, 0 new values · next: Wellington's starts part · next check 17:50 AEDT.
+
+### 29 Dec 2026, 17:28 AEDT · S1-UniAdmit → COORD-S1 · Victoria University of Wellington: starts part qualified (v2), left off on purpose
+- **v2 is qualified, 5 of 5** on job 13bead5d: VI004N, VI003N and VI00Y3 dated; Master of Linguistics ("not offered in 2026 or 2027") and Doctor of Education ("not open to new applicants in 2027") read nothing. All four passed courses are already bound to the copies S1-Acceptance checked.
+- **Not switched on yet.** 35 other Wellington starts wait for the current international view and two courses are held (VI0002, VI002I). I switch it on just before the named Admit now for the four, once #2649 and #2650 are live, so that no other route can pick up the held ones first.
+RESULT: S1-UniAdmit · 0 values written; Wellington ready · next check 17:50 AEDT.
