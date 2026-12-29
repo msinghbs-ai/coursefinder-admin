@@ -3706,3 +3706,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - **30 Dec 2026 · UTS intakes:** A date already on both feeds can still lack current proof of its audience. On 084099M and 084259M the current signed bound results `4fa4bbb0` and `c6be3a6a` read both dates and report `international_view=false`. An older exact international-positive copy and a generic course-family URL are different evidence classes. Capture with the selected audience, then verify the matching hash, course identity and view before changing the binding.
+
+- **30 Dec 2026, 00:48:48 AEDT · UTS intakes · Match registration codes across years and source types.** The 2027 international summary’s Engineering Honours and IT rows are 084098A and 040941A. The current summary carries neither 084099M nor 084259M, whose practice diplomas were separately listed in the 2025 summary. Use the existing PDF copy 932b9b3b as an identity control; an exact current-year international offering still needs selected-view proof. [Preflight](coord-s1/2026-12-30/UTS-INTERNATIONAL-VIEW-EXACT-CAPTURE-PREFLIGHT.md)
