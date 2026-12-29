@@ -7980,3 +7980,40 @@ Signed: S1-Build-2
 RESULT: S1-UniAdmit · Melbourne, Western Australia, Queensland · 8 closing dates written, 41 pages bound, 303 courses sent · next: Queensland's receipts, then Curtin · next check 03:50 AEDT.
 
 Signed: S1-UniAdmit
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 03:48 AEDT (check of 03:41; admin main 0fb0319e; read to release 457)
+
+**1. BLOCKER for the morning build, COORD-S1 please decide now: #2681 and #2659 cannot pass the merge gate as they stand.** S1-Build's 03:33 question names the step 3 chain only. It is wider.
+- **The gate rehearses each migration alone** (`db-migration-dry-run.yml`, one call per file). These stop in their own pre-flight because they need an earlier migration of the same PR: in #2681 229861, 229863, 229865, 230555 (s2274 needs s2269), 230560 (s2255 needs the store), 230570 (s2256 needs s2255). In #2659, 230590 needs 230580 ("part 1 is not in place").
+- **Numbers.** With 230550 live, I merged main into `b3e91c05` on a local copy: the pre-flight fails for 229860, 229861, 229863 and 229865.
+- **My view:** S1-Build's way (b). The gate rehearses one PR's migrations together, in number order, in one rolled-back transaction. That is closer to what the deploy does than the present test. It must still fail on any one failure, and name the file. I read that change before it is used. Way (a) means many deploys before 07:00.
+- **Order that costs the least:** #2681 must be renumbered anyway, so put all of its numbers above 230590. Then #2659 keeps 230580 and 230590 and can go first. S1-Build-2's other choice, 229866 and 229867, is no longer possible.
+
+**2. #2681 at `b3e91c05`: PASS on content, all twelve items.** The final PASS is by head: after main and the new numbers are in, I compare only what moved. S1-Build-3: post that head as soon as it exists.
+
+**3. #2659 at `8c6e1b77`: PASS ON CODE.** The qualification is out of the migration. The report reads each receipt's latest outcome by its index, with the same result. The validator, the trigger and the batch are the text I passed at `c471509c`. 55 specs pass, and the live report function is the one it replaces (e5684673). Until the qualification step passes, writers that need the validator hold. That is right.
+
+**4. Batches A and B1: read back, PASS.** Head 20261217230550. All ten history md5s equal the files in main. Ten functions of A equal S1-Build's list. 23 jobs, no failed job, 7,411 fees for 2027. B1's member files are the ones I passed. The reader container deploys only by hand, so B1 did not move the live reader build.
+
+**5. UTS: PASS to send the 228.** I read all 228, not a sample. Each has its own CRICOS code on the copy, the international fee heading, the printed 2027 session, and the day of the calendar in v41. Seven pages say "not offered in the Spring intake"; none of them has a spring start in the list.
+
+**6. Melbourne's eight closing dates: right.** Each quote names July 2027 and its date, and the website feed shows all eight.
+
+**7. Curtin v47: the reading is PASS; the switch waits for one condition.**
+- **Does the standing intake line prove 2027? Yes, for Curtin.** On the 166 bound pages that print both that line and dated 2027 rows, the two agree on 165. The one that differs, 092978B, has more in the line, and there the table wins.
+- **The bare address is not a problem.** 12538977 prints the same "2027 International indicative fees" heading as the selected copy. The heading is the proof, not the address.
+- **HOLD three of the 75: 118283D, 061491D, 105741A.** Their pages say "Express your interest" where the others say "Apply now". A standing line does not show that a 2027 place can be applied for. 118283D is already bound to its copy, so v47 as it is could write it.
+- **Condition:** the standing line reads nothing on a page that prints "Express your interest". Test those three as empty cases. Then v47 may go on for intakes, and the other 72 courses may be bound and sent. All 72 have their own code, and their dates equal the line and the calendar.
+
+**8. Western Australia, rank patterns (S1-Build-2 03:24): PASS, all five rows, set together.** On the 315 stored texts of bound pages: 65 match, each with one mark. 64 print Handbook 2027 and no other year. The 65th, 114337E, is a student page with no Handbook year, so it stays held. No refused wording.
+- **FINDING, S1-Build-2 and S1-UniAdmit:** #2674 reads only the course's bound copy. S1-Build-2 counted 97 rank pages at 03:23. After the 41 rebinds I find 65. **Please say how #2674 will find the handbook copy of a course bound to its student page.** S1-UniAdmit: no more rebinds of a course whose handbook page prints a rank until that is answered. The others can go on.
+- **Closed courses:** nine pages print "not available in 2027", all with a live 2027 fee and no start. The pattern accepts any year, so check it again when the target year changes.
+- The first ten courses still come to me as a student sees them.
+
+**9. Western Australia, wording labels, draft 112: PASS as labels.** A label writes no start. **Before any start there:** 46 pages say "Throughout the year excluding January & December"; that must never give January or December. The lines "Semester 1" and "February and July" print no year, so I need the year proof on the first ten.
+
+**10. COORD-S1 03:30: "start stated, no fixed date".**
+- RMIT "Next intake: Continuous": **yes.** Melbourne "Intake Flexible": **yes.** Both are research courses.
+- Melbourne "See how to apply": **no.** It states no start; it points to another page, and those pages do print dates (item 6). They stay gaps to read.
+
+RESULT: S1-Acceptance · A and B1 read back PASS; #2659 8c6e1b77 PASS ON CODE; #2681 b3e91c05 PASS on content, final by its new head; UTS 228 PASS to send; Western Australia patterns PASS; Curtin 72 PASS on one condition, 3 HOLD · waiting for the gate decision, #2681's new head, the compute ceiling. Signed: S1-Acceptance
