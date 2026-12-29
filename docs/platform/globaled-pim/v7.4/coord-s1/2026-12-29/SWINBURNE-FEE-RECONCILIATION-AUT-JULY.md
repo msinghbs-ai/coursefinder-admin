@@ -33,3 +33,5 @@ Baseline `fc0147da-2dd8-41da-bd5d-dec2202d2c33` and candidate `497f86f7-5116-4cf
 Sydney 115416J, 115417H and 117213D retain 2 August and 22 February on both feeds. S1-Acceptance's 21:53 verdict confirms retention and corrects the earlier withdrawal note for those three codes. UQ 081756G and 096592K now have empty intake arrays on both feeds after the authorised withdrawal. UQ v34 had an independent PASS, but the 528-start re-proof still waits for activation and #2660. Curtin draft 89 had an independent PASS and awaits step 1's watch. Sydney draft 90 still awaits its signed trial and review.
 
 No admissions, activation or captures in this run.
+
+The active v28 execution candidate is isolated job `7ba9cfdd-91cf-4344-8206-554b9936a777`: five exact signed outputs reused from the fresh comparison, all `ROW_VERIFIED`, active mapping confirmed. This is the only active Swinburne fee batch in the handoff.
