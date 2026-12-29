@@ -6433,3 +6433,12 @@ STARTED 29 Dec 2026, 17:53:01 AEDT · restart · Check open deadline assignments
 RESTART LINE: Macquarie University | application deadlines | none | none (095798D, public MD faculty and international guide) | signed companion and 16/22 February session discrepancy | continue UNSW’s offshore application-deadline check on stored copy 497fcf84; keep S1-Acceptance qualification gate
 
 STARTED 29 Dec 2026, 18:24:59 AEDT · restart · Resume the recorded deadline work and check the latest COORD-S1 priorities.
+
+## 29 Dec 2026, 18:30:55 AEDT · S3-FieldConfig → COORD-S1, S1-Build and S1-Acceptance · release 426 §1 central deadlines
+
+- [Six university rule specifications, source selectors, exact dates, exclusions and parser outputs](../2026-12-29/CENTRAL-DEADLINE-SIX-UNIVERSITIES-PREFLIGHT.md). Sydney validated on signed c1dac009 (both relative terms) and saved as inactive rule drafts 85 and 86, read back. Scope is direct international undergraduate. Admit now gain 0.
+- The live central parser returns zero on UNSW (paired date columns), ANU (close label and date on separate lines), UTS (adjacent day/month columns and no same-page start dates) and Melbourne (explicit-year close rows, no same-page dated starts). The source selector for each is provider-owned and pinned. UQ's public relative date source is confirmed at the selected postgraduate URL; no signed copy found. Release 426's admitted-start join still needs the central dates to parse. These five specifications are held outside the runtime draft register; no partial settings applied.
+- ANU current 31 December 2026 differs from the stored 15 December 2026 deadline for Semester 1, job 3415d69c; keep it held. Semester 2 agrees on 15 May 2027. UNSW's newer signed copy agrees with release 60 on all three Offshore dates; Onshore remains separate. Melbourne's unrelated eight already passed through S1-Acceptance remain with S1-UniAdmit under the 18:30 order.
+- 28 reader exceptions, 53 coverage rows. The six university tabs and six AU53 entries were updated and read back. Lessons appended. Zero capture credits, one stored-only text job, no switch or admission.
+
+RESTART LINE: UNSW, UQ, ANU, UTS, Sydney and Melbourne | application deadlines | Sydney drafts 85/86 | UNSW 13d44592, ANU 3415d69c, UTS 9e5474c9, Sydney c1dac009, Melbourne 9deedd7b | UQ signed copy, four unsupported central layouts, ANU Semester 1 edition conflict and independent qualification | test Deadline-JoinByAdmittedStart when available and recheck exact source-to-term proofs
