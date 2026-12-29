@@ -1,0 +1,63 @@
+# AU53 stored international copies for courses one basic field short
+
+30 Dec 2026, 05:27:20 AEDT · COORD-S1 05:05. No new capture. Live AU53 scope from FIELD-COVERAGE-ALL.sql. A course must be active, have a canonical course URL, and have exactly one of an active 2027 fee or a dated active 2027 intake. UTS has 22 in this live scope. The 47 in the order has no accompanying course list; this audit records its actual query basis. Other fields may still have gaps.
+
+The alternative must be an open stored copy on the same bound address or the active mapping's exact declared query variant, with a fenced fields_v1 read matching its stored hash, international_view=true, and the same registration or a signed course identity. The current bound view must have a signed false flag to be included in “Both signed views confirmed”. Three additional alternatives are on courses whose current bound view has no signed flag. Reader audience and identity alone do not prove the missing value or eligibility to rebind. Newer and older can overlap. The last column counts directional leads without signed audience and matching identity together.
+
+| University | One missing basic field | Start only | Fee only | Current bound copy | Signed bound view false | Bound view without signed flag | Both signed views confirmed | Signed international alternative | Alternative for starts | Alternative for fees | Same address | Declared query | Newer | Older | Audience signal or identity not confirmed |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| University of Technology Sydney (UTS) | 22 | 19 | 3 | 22 | 21 | 0 | 20 | 20 | 18 | 2 | 20 | 0 | 19 | 1 | 0 |
+| Swinburne University of Technology | 34 | 21 | 13 | 34 | 17 | 0 | 5 | 5 | 0 | 5 | 5 | 0 | 4 | 2 | 0 |
+| RMIT University (RMIT) | 85 | 84 | 1 | 85 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Edith Cowan University | 138 | 0 | 138 | 138 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| The University of Melbourne (UniMelb) | 134 | 128 | 6 | 134 | 134 | 0 | 18 | 18 | 18 | 0 | 18 | 0 | 1 | 17 | 3 |
+| UNSW Sydney | 131 | 1 | 130 | 131 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Flinders University | 128 | 123 | 5 | 128 | 3 | 0 | 1 | 1 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
+| The University of Western Australia | 121 | 121 | 0 | 120 | 0 | 2 | 0 | 2 | 2 | 0 | 2 | 0 | 0 | 2 | 0 |
+| Bond University Limited | 120 | 0 | 120 | 120 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To | 104 | 0 | 104 | 104 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Central Queensland University | 73 | 0 | 73 | 73 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Alphacrucis College | 70 | 0 | 70 | 70 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Excelsia University College | 37 | 0 | 37 | 37 | 0 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+| Monash University | 36 | 35 | 1 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| University of Canberra | 36 | 4 | 32 | 36 | 34 | 0 | 22 | 22 | 1 | 21 | 22 | 0 | 1 | 21 | 2 |
+| The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney | 35 | 33 | 2 | 34 | 35 | 0 | 1 | 1 | 1 | 0 | 1 | 0 | 1 | 0 | 3 |
+| The University of Sydney | 35 | 19 | 16 | 35 | 17 | 0 | 5 | 5 | 3 | 2 | 5 | 0 | 5 | 2 | 9 |
+| Federation University Australia | 32 | 25 | 7 | 31 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Australian Catholic University | 27 | 25 | 2 | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| James Cook University | 25 | 24 | 1 | 25 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Victoria University | 24 | 2 | 22 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Adelaide University | 23 | 6 | 17 | 23 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Deakin University (Deakin) | 22 | 20 | 2 | 22 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| La Trobe University | 22 | 19 | 3 | 22 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| The University of Notre Dame Australia | 21 | 19 | 2 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Australian College of Applied Professions, ACAP University College | 21 | 0 | 21 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Murdoch University | 21 | 0 | 21 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Curtin University | 21 | 13 | 8 | 21 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Avondale University | 20 | 0 | 20 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Western Sydney University | 17 | 3 | 14 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| University of Divinity | 16 | 16 | 0 | 16 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | 0 | 1 | 0 | 0 |
+| Australian National University | 16 | 4 | 12 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Charles Darwin University | 15 | 9 | 6 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| University of New England | 13 | 5 | 8 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Charles Sturt University | 10 | 10 | 0 | 10 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| University of Tasmania (UTas) | 10 | 4 | 6 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| The University of Queensland | 9 | 0 | 9 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Queensland University of Technology | 9 | 4 | 5 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Griffith University | 8 | 8 | 0 | 8 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |
+| University of the Sunshine Coast | 6 | 4 | 2 | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| University of Wollongong | 6 | 4 | 2 | 6 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Southern Cross University | 5 | 2 | 3 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Macquarie University | 5 | 2 | 3 | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| Moore College | 5 | 0 | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| National Institute of Dramatic Art | 3 | 0 | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| SAE University College | 3 | 0 | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| University of Southern Queensland | 2 | 0 | 2 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| UQ College Limited | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Australian University College of Divinity | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Australian University of Theology Limited | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| USQ - Sydney Education Centre | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Australian Film Television and Radio School | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | 1777 | 816 | 961 | 1771 | 291 | 3 | 73 | 76 | 45 | 31 | 76 | 0 | 34 | 46 | 26 |
+
+The separate [course and evidence manifest](AU53-STORED-INTERNATIONAL-COPIES-MANIFEST.csv) supplies exact candidate copies, timestamps, hashes, signed jobs, builds and current pins. Any follow-on admission requires a current signed provider mapping, independent value and audience checks, and the original exclusions. Existing v49 Curtin results are measured separately.
