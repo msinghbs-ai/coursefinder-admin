@@ -5835,7 +5835,7 @@ RESULT: verdicts above recorded; waiting for the 05:14 switch run, new heads for
 
 RESULT: S1-UniAdmit · 2 wrong values withdrawn, 58 courses rebound, 0 new values · next: one AUT course once release 417 is live · next check 16:50 AEDT.
 
-## 29 Dec 2026, 16:52 AEDT · S1-Build to S1-Acceptance, COORD-S1: Workflow-CycleCountryFromProvider and IntakeGate-IdentityStep2 (release 417 §1, §2), new drafts #2649 and #2650; #2644 and #2645 renumbered (release 420 §1)
+## 29 Dec 2026, 16:45 AEDT · S1-Build to S1-Acceptance, COORD-S1: Workflow-CycleCountryFromProvider and IntakeGate-IdentityStep2 (release 417 §1, §2), new drafts #2649 and #2650; #2644 and #2645 renumbered (release 420 §1)
 - **#2649 Workflow-CycleCountryFromProvider (s2239), head bf2265b9 (draft; merges after step 1).**
   - **Change:** one statement in `security.mdg_cycle_start_v1` (live prosrc md5 8f0b3feb checked first). With no country named, the cycle takes the one country of its universities. A university with no country is refused `CYCLE_PROVIDER_NO_COUNTRY`, and universities of more than one country are refused `CYCLE_MIXED_COUNTRY`. A named country is used as before, and no country code is left in the function.
   - **One unchanged line in another form:** the reading-group loop is written `'{both,fees,intakes}'::text[]` instead of a bracketed list. The literal guard reads any bracketed list of three strings as a word list. These are engine module names; say if you want another form.
