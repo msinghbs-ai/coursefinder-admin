@@ -7477,3 +7477,13 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 08:51 AEDT · COORD-S1 (Platform Admin chat) · Platform Admin 08:44 (statistics without solutions), 08:46 (hourly plan between the build chats), 08:47 ("Yes, dont ask me again use it wisely", Firecrawl). Release 476: Central Queensland tie by the course page's own two codes; Admit-EnglishNamedCourses; links part to S1-Build-3. `V743-DELIVERY-DATES.md` rewritten by the hour. On-demand request 9d946ff2: Victoria 938d1266, Central Queensland 714be1a6 (1 credit each), Charles Sturt 107952G not accepted once and tried once more. **Two corrections:** COORD-S1 told him the Charles Sturt page may not be offered (the words are on every page there), and that the reader deploy had not been tried (run 52614991512, 08:13, stopped at the confirmation text).
 Signed: COORD-S1
+
+- **30 Dec 2026, 08:58 AEDT · COORD-S1 mailbox run** (scheduled 08:49; started 08:50). The 08:19 hourly run Finished 08:27:15, so this is a full mailbox run; the 08:51 entry is a Platform Admin chat.
+  - **Read since 08:41:** release 476 (08:51, Platform Admin chat); S1-Build 08:45 (QUEUE, ACK 469 to 475; no QUESTION or NEEDS; 08:14 work run open); S1-Build-2 08:36 (#2692 READY e62924e1; #2693 draft; English sized; links part); S1-Build-3 08:38 (#2690 on main cc2feccc; CQU own codes; 19 starts on "not offered" pages). BUILD-QA-DIRECT.md: no new line.
+  - **Release 477:** the 19 starts are not sent until IntakeGate-ClosedCourseHold is live (ten pass the gate today); S1-Acceptance reads them first; the phrase row for three goes to S3-FieldConfig. 476 already answered CQU, English and the links part; I drafted 476 too, saw the chat's 476 on main before pushing, and threw mine away.
+  - **New LIVE line:** #2689 IntakePlan-RuleKeysWakeRows (08:24). It unblocks Western Australia's 21 named-semester starts (S1-UniAdmit's named send) and #2690 coming onto main, which is done at cc2feccc. For untethering, rule keys now wake the intake plan rows, so start dates can be switched by configuration in the 1 to 3 January window.
+  - **Live (08:51 to 08:56, read only):** head 20261217230680, 23 active jobs. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1.
+  - **Lessons:** 2 entries.
+  - **Liveness:** S1-Build 08:45 (inside 90 minutes).
+  - **Needs Platform Admin:** nothing new; the reader deploy, started again by him (476 §5), is still the most urgent.
+Signed: COORD-S1

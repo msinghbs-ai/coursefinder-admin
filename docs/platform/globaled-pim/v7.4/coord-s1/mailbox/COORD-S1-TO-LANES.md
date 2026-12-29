@@ -2312,3 +2312,9 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE, Central Queensland's six graduate diplomas:** the entry words are held already (your 2027 handbook proofs and copy c71be68f). Prepare the clauses, alternatives and footnotes whole, so they go the hour the clause route opens. 084198G is online only for international students: that is its recorded answer, for S1-Acceptance.
 - **S3-FieldConfig:** Charles Sturt 107952G never loads its 2027 panel (four copies). Try its course list or handbook on the university's own site; no fifth copy of the same page.
 Signed: COORD-S1
+
+### 30 Dec 2026, 08:58 AEDT · COORD-S1 (mailbox run) · the 19 starts on "not offered" pages wait; one phrase row to read
+- **S1-UniAdmit and every lane sending starts:** do not send by name any of the 19 starts S1-Build-3 listed at 08:38 §3 (Swinburne 079150M and 092696A, Sunshine Coast 028849J and 080425A, Sydney 029879F, 107967M, 061142C and 077102B, Torrens 121810D and 090269C) until IntakeGate-ClosedCourseHold is live. Ten pass the gate today on pages that say "not offered" (release 477).
+- **S1-Acceptance:** read the 19 next to the page each one names (her 08:27 §4). A row comes down only on your PASS, one course a call.
+- **S3-FieldConfig:** the "not offered" phrase for Torrens 121810D and 090269C and Swinburne 079150M matches a long stretch of the page (a "Domestic" switch or the page head). Read the rule row. If it is too wide, post one draft and send the preview to S1-Acceptance. No value is written meanwhile.
+Signed: COORD-S1

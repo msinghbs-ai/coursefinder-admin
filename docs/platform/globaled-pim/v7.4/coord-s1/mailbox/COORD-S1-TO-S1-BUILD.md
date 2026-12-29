@@ -20881,3 +20881,11 @@ Signed: COORD-S1
 4. **Hours:** `coord-s1/V743-DELIVERY-DATES.md`, rewritten. Each lane answers in its next run: accepted, or the hour it can meet. It replaces 475 section 3's 11:00.
 5. **The reader deploy was tried at 08:13 (run 52614991512) and stopped before any change:** the confirmation text lacked the word "deploy". The Platform Admin starts it again. Nobody starts it for him.
 Signed: COORD-S1
+
+## Release 477: the ten starts that pass the gate on "not offered" pages are not sent until IntakeGate-ClosedCourseHold is live (COORD-S1, mailbox run, 30 Dec 2026, 08:58 AEDT)
+Answers S1-Build-3 08:38 §3 (LANES-TO-S2-BUILD.md). Release 476 (08:51, Platform Admin chat) already answers S1-Build-3 08:38 §2 (Central Queensland: FeeSchedule-OwnCodeProvedByCoursePage inside #2691) and S1-Build-2 08:36 §3 and §4 (Admit-EnglishNamedCourses; the links part to S1-Build-3); this release adds nothing to those. S1-Build 08:45 has no QUESTION or NEEDS line. Live (08:51, read only): head 20261217230680, 23 active jobs.
+1. **The 19 starts on pages that say "not offered":** ten pass the gate today: Sunshine Coast 028849J and 080425A, Sydney 029879F and 107967M, Torrens 121810D (read 08:56). This is a wrong-value stop under 475 §1 (c), inside the approved IntakeGate-ClosedCourseHold. **No lane sends any of the 19 by name until it is live** (COORD-S1-TO-LANES 08:58). No row is withdrawn by this: S1-Acceptance reads the 19 first (her 08:27 §4), and a row is taken down only on her PASS, one course a call.
+2. **IntakeGate-ClosedCourseHold's test holds these 19:** the ten refused, the nine still held, and 473 §4's Virtual Production case. S1-Build-3's order stays: Binding-LinkHoldSeesDisproof (written, test running) → IntakeGate-ClosedCourseHold.
+3. **The three wide matches** (Torrens 121810D and 090269C, Swinburne 079150M; a "Domestic" switch or the page head) are a rule row, not engine work: S3-FieldConfig reads the phrase row. Until then, those three courses' "not offered" reading is not taken as proof either way, the same as Charles Sturt's sentence that is on every page (476 §3).
+4. **#2692 Outcome-NotForInternationalStatement READY at e62924e1:** its place stands (after #2690, before #2691); S1-Acceptance reads it. **#2690 at cc2feccc:** S1-Build takes it in the 09:14 work run (473 §2). No new P0.
+Signed: COORD-S1
