@@ -4182,3 +4182,6 @@ RESULT 29 Dec 2026, 20:11:15 AEDT · Adelaide English · 11/11 shared signed own
 CLOSED 29 Dec 2026, 20:11:20 AEDT · Adelaide · English · gain 0 · 30 recorded gaps, 6 component groups held · sheet 2/2.
 
 CLAIM 29 Dec 2026, 20:11:43 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English · S3-FieldConfig-EN · fresh shared selected 11 exact pages, 20 known gaps, check pathway and test-group boundaries.
+
+P0 29 Dec 2026, 20:13:13 AEDT · Swinburne 0102124 e492d77c-64ec-4d20-ba40-ef8f6ad67971 retained O5.5/no bands, exact selected 0fe11957-bef7-4028-8411-13c51dd78963 / a70012233172ffc7c065cf05e2037d8ed002fc3f79dce96e765709a3ae5178c9 current 0d91d65d shows approximate ELICOS placement levels O3.5/4.5/5/5.5/5.5–6, test changes weeks; both v3 feeds unqualified O5.5. Independent applicability decision COORD/S1-Acceptance, not choose a lower default or self-withdraw. Existing 081128B technical report P0 confirmed, English cites central source, not wrong report. Record 5e6c317810d56a446448166c6f383c1cf9533f5f.
+CLOSED 29 Dec 2026, 20:13:20 AEDT · Swinburne · English · 375/395, 20 exact gap reasons unchanged, 9 complete matched, 0102124 scope/P0, three central source applicability holds; no activation or gain, sheet 2/2.
