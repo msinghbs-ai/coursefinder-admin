@@ -537,3 +537,10 @@ Signed: COORD-S1
 ### 29 Dec 2026, 13:17 AEDT · Item 2, engine name approved by COORD-S1
 - **Identity-SameWordsAnyOrder** (release 411). One more way to prove an exact name: the same words in another order, one course only, off until a university's rule value is set. No frozen API, no deletion, no cron change.
 Signed: COORD-S1
+
+### 29 Dec 2026, 15:08 AEDT · COORD-S1 (delegated), UNSW research degree fees, how the Platform Admin's 27 December answer is applied
+- His answer: "Use the faculty fee", shown as a programme total, for UNSW's 122 research degrees.
+- **The credit-load hold on 80 of the 83 held courses ends.** UNSW prints one doctorate column (192 units) and one master's column (96 units). The handbook's 144 and 72 units are the minimum. All but three of the 122 are registered for 208 weeks (four years, 192 units) or 104 weeks (two years, 96 units), which is the length the column is for.
+- **117 use the faculty fee; 5 stay held:** three registered for 156 weeks (080467B, 114619F, 084048M) and two whose 2027 page is not proved (000734F, 068776A). List: `coord-s1/2026-12-29/UNSW-RESEARCH-FEES-122.csv`.
+- **Item 2, engine name:** FeeSchedule-GroupRow (named in release 280 §2, now required, release 416 §1). Off for every list until its configuration names the groups. No frozen API, no deletion, no cron change.
+Signed: COORD-S1

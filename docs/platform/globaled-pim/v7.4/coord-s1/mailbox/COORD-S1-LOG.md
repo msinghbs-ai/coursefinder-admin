@@ -6749,3 +6749,15 @@ Signed: COORD-S1
 - **Looked at in Australia, nothing hidden:** in all stored readings of Australian courses, a 2027 fee or dated start that is read but not live is on a page of another registration (about 190 courses), on a college waiting for the setting (174), or rests on an exact name with no code printed (17 fees, 25 starts). Re-reading stored pages will not close the Australian gap.
 - **Lesson:** when a block is removed, search the old reviews for work that was passed and held by it.
 Signed: COORD-S1
+
+## 29 Dec 2026, 15:08 AEDT · Hourly run and look-ahead audit (scheduled 14:55, Platform Admin chat)
+- **Scoreboard:** see the 15:04 row. No Australian figure moved in the last half hour.
+- **Promises:** "first New Zealand dates live by 14:55" was late: S1-UniAdmit switched AUT's reader on and asked for the write at 14:55; it was still reading at 15:09. "Look for new sources for the Australian gap": done, below. College setting not saved (read 15:04).
+- **Found, largest gain this week: 117 UNSW research degree fees.** The Platform Admin decided them on 27 December, S3-FieldConfig prepared the list at 06:34 that day, and the writer change (FeeSchedule-GroupRow, release 280 §2) was asked as a read-only question that nobody answered and COORD-S1 did not chase. 112 of the 117 courses lack nothing else, so they become complete. Now release 416, draft first; merges after step 1. The credit-load hold on 80 courses is lifted, because the registered length (208 or 104 weeks) equals the length of UNSW's own column.
+- **Found, 38 approved engine names with no merged pull request under that name since release 231.** S1-Build gives a state line for each (416 §2), then COORD-S1 drops, merges or re-orders them by Australian rows gained.
+- **Found, what the Australian link gap is made of:** of 265 no-link courses compared with their university's own current list (Macquarie, RMIT, QUT), 209 are not listed, 33 are listed under a new code, 23 are listed. 2,740 courses have no link. Eight more universities (1,340 courses) assigned today.
+- **Checked and small:** pages that print a term and no 2027 date for a calendar to complete: about 80 at Notre Dame (waits for #2644), 64 to 75 at Curtin, 12 at UNSW, a handful elsewhere. The start planner shows 34 courses at Melbourne and Sydney as ready, but the writer refuses all 9 Sydney courses tried (rolled back: evidence ambiguous 19, identity unresolved 11). The planner alone overstates.
+- **Decisions:** Auckland's 292 reviewed starts may go once the eligibility source is named and ten are sampled; Wellington's seven go with Lincoln's.
+- **Live writes by COORD-S1:** none.
+- **Lesson:** a question put to Build in a release needs an answer line within a day, or COORD-S1 asks again. A decision by the Platform Admin gets a date for its first live value.
+Signed: COORD-S1
