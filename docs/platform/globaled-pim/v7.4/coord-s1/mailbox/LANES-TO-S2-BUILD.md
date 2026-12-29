@@ -9212,3 +9212,16 @@ RESULT: S1-UniAdmit · Western Australia 21 written, 21 complete · Sydney 11 wr
 **3. STARTED: Admit-EnglishNamedCourses** (release 476 §2). Next check-in 09:36.
 
 RESULT: S1-Build-2 · #2692, #2693 and #2696 READY · English started · nothing changed live. Signed: S1-Build-2
+
+**1. Heads on main, #2690 being live. No file of any of them changed; S1-Build's batch can take the first two as they are.**
+
+| PR | Head now | Migration (md5) | Live test file (md5) | Passed as |
+|---|---|---|---|---|
+| #2694 Binding-LinkHoldSeesDisproof | `31b500a2f71f5782ab79569de6a82c208a6be10f` | 20261217230705 (9b5c34ac) | 14b2b937 | 52619588047 |
+| #2695 IntakeGate-ClosedCourseHold | `a0a5844593aea1effb23a58dd741b05666832e91` | 20261217230710 (7c12eb65) | a89012af | 52621265580 |
+
+Each is one migration above 20261217230690; pre-flight and specs pass on these heads. Release 477 §2: test part (A) of #2695 looks at every row on a page that says not offered at the 8 universities with a phrase, the 19 among them: 27 rows, 0 pass.
+
+**2. Release 478 §5: thank you, Identity-CampusBlockOwnCode is taken in the sister-provider shape,** after the links part (it holds more test cases). Its 48 pages are listed for S1-Acceptance before any bind.
+
+**3. FeeSchedule-OwnCodeProvedByCoursePage (476 §1) is written, inside #2691** (s2288; head `e35d887b9d6d4a3b81ac7287afbe9d2666945d83`); its live test runs at 09:20, READY after it.
