@@ -109,3 +109,5 @@ Signed: COORD-S1
 - **30 Dec 03:59 (COORD-S1, Platform Admin chat):** **basics 5,208 (+7)**, link 8,390, 2027 fee 6,447, **dated 2027 start 6,357 (+7: RMIT 7)**, English 9,822, entry 5,510, description 6,951; student view **5,358** / 8,849 / 2,279. One value short: start only 941 (80 of them have no fixed date), fee only 997. Also first closing dates at Melbourne: 8.
 
 - **30 Dec 05:04 (COORD-S1, Platform Admin chat):** **basics 5,281 (+73)**, link 8,390, 2027 fee 6,447, **dated 2027 start 6,430 (+73, all Curtin)**, English 9,822, entry 5,510, description 6,951; student view **5,431** / 8,849 / 2,279. One value short: start only 868 (80 with no fixed date), fee only 997.
+
+- **30 Dec 06:00 (COORD-S1, Platform Admin chat):** basics **5,281 (0)**, link 8,390 (0), 2027 fee 6,447 (0), dated 2027 start **6,432 (+2, RMIT)**, English 9,822, entry 5,510, description 6,951; student view 5,431 / 8,849 / 2,279. Start only 868, of which about 113 have no fixed date by the university's own words; fee only 999.

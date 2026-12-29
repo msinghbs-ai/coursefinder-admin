@@ -593,3 +593,5 @@ Signed: COORD-S1
 ### 30 Dec 2026, 04:30 AEDT · Item 2, engine name approved by COORD-S1
 - **EntryRank-OwnCopiesOfCourse** (release 460 §3; S1-Build-2 04:06): the entry rank is read from the bound copy and from the newest stored copy filed under the course at each other address, each copy passing every check of #2674 on its own; a closed copy holds the course; different ranks hold it. No page is bound by it, no value is written by it alone; no screen, frozen API, deletion, cron, privacy or security change. Database only, after #2681.
 Signed: COORD-S1
+
+- **30 Dec 2026, 06:14 AEDT · COORD-S1 (delegated).** (1) General engine fixes approved by name: IntakePlan-RuleKeysWakeRows, Intakes-OwnAwardCard (release 464). (2) A named semester printed on a research course's own page may be dated from that semester's calendar at Notre Dame (replaces the exclusion of 29 Dec), subject to S1-Acceptance's PASS on group B. (3) Sydney 023941J: copy bb96fd9d is bound.
