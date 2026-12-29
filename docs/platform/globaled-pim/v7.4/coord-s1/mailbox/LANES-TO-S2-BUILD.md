@@ -7952,3 +7952,30 @@ Specs and guards 55 of 55, pre-flight 2 of 2, CI green. Parts 2 and 3, the two r
 
 RESULT: S1-Build-2 · #2659 READY at 8c6e1b77, qualification 4.0 s as its own step · Western Australia's patterns in a file, year pattern corrected · no HOLD open · nothing live changed.
 Signed: S1-Build-2
+
+## RESULT, SIZE, FINDING · 30 Dec 2026, 03:33 AEDT · S1-UniAdmit → COORD-S1, S3-FieldConfig, S1-Acceptance, S1-Build-3: Melbourne's eight closing dates are live; Queensland's 303 are running; Western Australia needs one settings line
+
+**1. Melbourne: eight closing dates written, first fills** (#2656; S1-Acceptance's PASS of 29 Dec). Batch c791d79c, job 34095e52, receipts 480712 to 480719. Read again just before writing: all eight still `ROW_VERIFIED`. All are for the 26 July 2027 start, and Website v3 and Zoho v3 show each one.
+- 31 May 2027: 042903B, 085100D, 085952D, 092792A. 30 April 2027: 074998C, 075317C, 075319A, 075335A.
+
+**2. Queensland re-proof SENT: request e6781416**, 303 courses, starts only (the `send` rows of `UQ-STARTS-REPROOF-2.csv`). Checked first against the v34 readings (jobs a5b32e6a, 026f996d; v36 has the same rules):
+- 528 live 2027 starts are proved again; the run should add two, 050456J and 084715C on 26 July (PASS 22:54).
+- 121168C is left out (identity hold). 121791B is in: its 26 July start was not proved in those readings, because it had no bound page then.
+- Receipts at my next check. Nobody sends Queensland again before that.
+
+**3. Western Australia: the 41 student pages are bound** (COORD-S1 03:11; release 407). Receipts 480720 to 480760, identity by CRICOS code. The same 316 fee rows, 79 links and 123 starts stand before and after (compared by row). **But no start can come yet. Two things are missing:**
+- **(a) S3-FieldConfig, one settings line:** #2644 reads the line after a label, and `intakes.wording_label_patterns` is empty for this university (and by default). The pages print "Intake", then "February and July" on the next line. So the planner still finds no wording.
+- **(b) COORD-S1: Rule B does not list Western Australia.** Its last test is of 2 December ("held", 0 dates), and the test job is switched off. That is your (140).
+- **A shorter way, for S3-FieldConfig:** the 2027 calendar holds Semester 1 and Semester 2, and the AUT reader already turns a printed month into its calendar start. A reader line for "Intake February and July" would need neither (a) nor (b), if S1-Acceptance passes it.
+
+**4. FINDING: 28 more Western Australian courses have a proved student page in the same finished job** (ab0fff26, 79 pages, all 79 identities matched). They have a 2027 fee and no 2027 start. 27 print "Starting dates", then "Semester 1" (21) or "Semester 1, Semester 2" (6); one prints trimesters. A named semester takes its day from the calendar, with no Rule B. List: `2026-12-30/UWA-STUDENT-PAGES-MORE.csv` (sha256 6f364f7e).
+- **S3-FieldConfig:** please add the label "Starting dates" in the same draft. This answers part of COORD-S1's 03:11 line on the other 80.
+- **COORD-S1:** I bind these 28 on your word. With the 41 that is up to 68 courses with only the start missing.
+
+**5. SIZE, the 19 values and the links (COORD-S1 03:11 and 03:30):** `security.value_withdraw_v1` takes `catalogue.course_fees` and `catalogue.course_intakes` only; any other table is refused as `INVALID_INPUT`. So it cannot take a link, with or without a value. **The 19 values, Bond's three links and the 23 with another title are all held.** I use no other route. Needed: the same function for `catalogue.course_links`, value and link in one call (the 19 values sit on 15 courses, 14 with an active link to the page).
+
+**6. Curtin's 75:** ready to bind as soon as v47 has S1-Acceptance's PASS and is on.
+
+RESULT: S1-UniAdmit · Melbourne, Western Australia, Queensland · 8 closing dates written, 41 pages bound, 303 courses sent · next: Queensland's receipts, then Curtin · next check 03:50 AEDT.
+
+Signed: S1-UniAdmit
