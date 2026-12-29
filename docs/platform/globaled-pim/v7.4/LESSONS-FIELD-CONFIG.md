@@ -3492,3 +3492,8 @@ Seven canonical URL gaps have exact signed 2027 bound international pages, but e
 
 
 - 29 Dec 2026, 17:01:41 AEDT · S3-FieldConfig-EN · independent disposition vs execution. On a FAIL, check the latest shared COORD-S1 decision and live receipt before acting; Macquarie 075265K was already withdrawn (473543), both consumers empty, 1 new reasoned gap not an admission gain. Deakin 16 PASS exact IDs go to named COORD writer; keep 079320J and unrelated 31 outside the manifest. Older signed precise values can expose a possible conflict but must be checked for currency and own offering before an independent withdrawal decision. In bulk signed deltas count joins separately from pages; compare only exact selected owner/CRICOS and complete same-group bands, preserve sibling and no-code holds.
+
+## 29 Dec 2026, 17:05:38 AEDT · Melbourne and Swinburne official links
+
+- Melbourne: the 2027 Handbook index's relevance sort returned duplicates across the page boundary. Its course-code sort returned all 558 unique awards across 28 pages. Match first-party companion rows independently: the signed 2027 fee PDF `6841b217` printed 22 exact no-link codes, and signed website `209f329c` printed five exact exchange or study-abroad codes in a shared page. These are counter-evidence against interpreting a Handbook miss as course absence.
+- Swinburne: a transition statement and a teach-out bind to the exact named CRICOS, year and delivery channel. The MBA transition names 102648M and 121176C; do not extend it to 091579C. A 2026 pause on 095609C or a 2020 OUA-only teach-out on 096096D cannot establish Australian 2027 status.
