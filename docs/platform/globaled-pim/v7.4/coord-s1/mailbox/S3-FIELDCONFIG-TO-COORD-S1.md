@@ -6553,3 +6553,12 @@ STARTED 29 Dec 2026, 23:22:26 AEDT · restart · Check current acceptance and co
 RESTART LINE: Waikato | intakes | repository draft based on v1 | ceab4461 and 20 local cases | step 1 LIVE, signed fields and independent acceptance | test WI1024/WI1029/WI1030, then Sydney 90 and Swinburne 11 captures
 
 STARTED 29 Dec 2026, 23:44:36 AEDT · restart · Verify current decisions, live coverage and the recorded receipt checkpoint.
+
+## 29 Dec 2026, 23:48:37 AEDT · S3-FieldConfig → COORD-S1 and S1-Acceptance · Waikato intake selector correction
+
+- [Exact selector, signed copy and official guide cross-check](../2026-12-29/WAIKATO-TAURANGA-INTAKE-AND-SWINBURNE-FEE-PREFLIGHT.md). The first draft's address and code selectors matched 0/3 actual /int/study/ programme URLs. The corrected repository-only version matches all three stored URLs and three public aliases, with one active programme per slug, official URL matches 3/3, three negatives and schema PASS. Waikato v1 is a draft; no active intake module. Test the corrected draft on the three exact copies after LIVE, before independent qualification.
+- The public guide's 2026-only July exception is not the 2027 course first-intake clause. Three own pages give July 2027; teaching calendar gives 12 July. March remains out for the three. Website and Zoho have only undated placeholders. Waikato dated coverage 29/279.
+- AUT's eight approved starts still undated on both feeds; two excluded July rows absent. Swinburne and Flinders fee records remain on registered totals. Live Swinburne 064191C displays A$45,800 for 2027 international standard load, but waits for a fresh signed selected copy and exact scope as ordered. AU Sheet Swinburne notes updated and read back. Waikato has no AU53 tab; exact evidence recorded in the repository.
+- READER-STATUS 28 exceptions, FIELD-COVERAGE-ALL 53 university rows. No captures, admission, saved mapping or switch during the watch.
+
+RESTART LINE: Waikato | Tauranga starts | corrected repo draft based on v1, no active module | ceab4461 and six URL positives, three negatives, schema PASS | step 1 LIVE and signed fields plus independent qualification | test three international-path copies first, then Sydney 90 and the Swinburne capture manifest
