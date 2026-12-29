@@ -7308,3 +7308,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 03:54:09 AEDT · COORD-S1 mailbox run (scheduled 03:49). Records #6981 merged as 20ce810b at 03:53. Read back against main c58a04a5: release 458 (no 459), the 03:53 log entry and one lessons entry, each present once; no conflict markers. Live: one read-only query at 03:51 (head 230550, cron 23, no failed job). Nothing written live. Needs Platform Admin: no new item; the month ceiling (150, needed before 06:30) and Melbourne's four rows are still open.
 Signed: COORD-S1
+
+- 30 Dec 2026, 04:00 AEDT · COORD-S1 (Platform Admin chat, hourly run 03:55) · Release 459: way (c), one migration file for the morning build, tried locally; replaces 458 §1 and §2. +7 complete courses. Correction to the look-ahead record of 03:10: Bond's 121 fee-only courses are ours to fill (its fee pages are held), not "no fee published". Needs Platform Admin: the ceiling (150) before 06:30; Canberra's 23 rows. No value written by COORD-S1.
+Signed: COORD-S1
