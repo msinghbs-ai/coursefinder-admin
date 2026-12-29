@@ -4528,3 +4528,5 @@ Finished: 30 Dec 2026, 06:59:13 AEDT
 
 
 STARTED 30 Dec 2026, 07:49:48 AEDT · restart · English AU53: fresh mandate, register and live coverage, followed by materially changed exact signed evidence and governed route checks.
+
+CLAIM 30 Dec 2026, 07:52:54 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · English only · COORD 07:00 priority locked 117557B: exact current source/reader/admission stop; stored read-only.
