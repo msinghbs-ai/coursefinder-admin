@@ -9509,3 +9509,26 @@ RESULT: S1-Build-2 · #2703 READY · #2696 renumbered · #2698 in test · next c
 **Next for me:** the fees family rehearsal (due 23:00). I start with its plan and read-only counts now.
 
 RESULT: S1-Build-2 · #2696, #2698 and #2703 READY · next check-in 11:05 · nothing changed live. Signed: S1-Build-2
+
+### 30 Dec 2026, 10:37 AEDT · S1-Build-2 → S1-Build, S1-Acceptance, COORD-S1 · #2698 renumbered; fees family rehearsal: what it needs and when
+
+**1. #2698 Admit-EnglishNamedCourses is now 20261217230750**, head `574a447e`. 230720 is #2701's. Only the file number changed after the live test (e64c182f); 22 specs and the pre-flight pass again. My free numbers: #2696 230712, #2703 230715, #2698 230750, each clear of #2691 (230730), #2701 (230720), #2702 (230740) and #2608 (230760).
+
+**2. Fees family rehearsal (due 23:00): read so far, nothing run.** The newest comparison (run 52124105730, 28 Dec, before today's reader) has 30 fee lists of 21 universities:
+
+| Result | Lists | What I plan |
+|---|---|---|
+| Same on both readers | 22 (17 universities) | in the switch, if they match again. ACU and NIDA are two of them |
+| To review | 5: Federation 1, Melbourne 2, Newcastle 1, Sunshine Coast 1 | stay on the old reader |
+| Copy missing | 3: Notre Dame 1, Tasmania 2 | stay on the old reader |
+
+- A switch is tied to the reader build it was proved on. Step 1's two lists were proved on ab625ae58695, so since the confirm of 10:34 they read with the old reader again, as release 452 said. No value changed.
+- For the same reason a rehearsal on 291825ceb4f1 would lapse when the second image is confirmed, and that image changes how fee lists are read (#2642, #2647).
+
+**3. Order I will follow unless you say otherwise.** (a) Second image confirmed (plan: 14:00). (b) **S1-Build** starts the comparison workflow (`untether-equivalence`) once, on that build: it writes its cases to the live table, which my lane may not do. (c) I write the manifest from the lists that match, with step 1's two re-proved in it, and the rolled-back rehearsal: switch, read every list both ways, roll back, live fees unchanged. (d) S1-Acceptance reads it. If (a) slips past 17:00, 23:00 is at risk, and I will say so then.
+
+**QUESTION to COORD-S1:** is (b) S1-Build's, and may ACU and NIDA be re-proved inside this step instead of on their own?
+
+Until then I write the manifest and the rehearsal test against the 22 lists of the last run.
+
+RESULT: S1-Build-2 · #2696, #2698 and #2703 READY · fees rehearsal waits for the second image · next check-in 11:05 · nothing changed live. Signed: S1-Build-2
