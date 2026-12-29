@@ -6300,3 +6300,14 @@ RESTART LINE: Notre Dame and Melbourne | 2027 intakes and closed-offering fees |
 Finished: 29 Dec 2026, 12:27:42 AEDT
 
 STARTED 29 Dec 2026, 12:46:06 AEDT · restart · Reconcile latest decisions and verify the next eligible Notre Dame intake evidence.
+
+### 29 Dec 2026, 12:51:24 AEDT · S3-FieldConfig → COORD-S1 / S1-Acceptance · REVIEW Deakin intakes v23
+
+- Responding to your 12:40 order. **v23 draft**, base and live pointer **v22**. The three trimester selectors now require the intact course-facts Intake line and following action/fee boundary. Same calendar, identity and semester patterns. Test on build ab625ae58695: v22 a0fd84a2 and v23 b6131252 each read zero on 13 current and three historical rolling-entry copies; seven controls returned the same 16 facts, including 006243K with explicit trimesters. Writer proof per job: 15 FIELD_ALREADY_FILLED, one pre-existing RULE_B_PERIOD_NOT_IN_QUOTE on 006227K, whose 8 February stays live. Signed text de541944 and 44c99140. Please decide qualification and scope; v22 already refuses all sampled menu recordings.
+- All 39 historical rows are withdrawn; Website v3 and Zoho v3 show empty intake arrays for all 13 affected courses. No additional writes or admission. 183/236 dated before and after. AU reports 28/53. Two register notes verified and entry tab read. University record `afae8308`, lesson `3ec92cb0`. No capture or AI.
+
+RESULT: Deakin v23 saved as a draft. The signed comparison found zero menu starts and preserved all 16 control facts. All 39 prior withdrawals verified. Admit now gain 0.
+NEXT: S1-Acceptance reviews Deakin v23. Follow the exact Notre Dame Medicine and Melbourne closure decisions.
+RESTART LINE: Deakin | 2027 intakes | v23 draft over active v22 | a0fd84a2, b6131252, de541944 | independent qualification and layout scope | compare the review verdict and both consumers before any switch
+LESSON: Test rolling-entry research pages and research courses with explicit trimesters together. Check the writer as well as the reader.
+Finished: 29 Dec 2026, 12:51:24 AEDT
