@@ -3427,3 +3427,10 @@ CLAIM 29 Dec 2026, 11:08:40 AEDT · University of Divinity · academic entry IN/
 
 BLOCKER · Divinity four domestic-only exact awards require B6 typed companion, S1-Build + acceptance. 089025M unbound dual award prior 404, UniScout/registry. IN and NP no exact national scales.
 CLOSED 29 Dec 2026, 11:09:39 AEDT · University of Divinity 17 active, 1 broad/5 strict gaps, 51 reasons, gain 0, A92:L94/G50 verified, record e27f618caf9a0291ee31b29f220c355e5b0f28f1 · AU53 cumulative reason sweep complete; check live route/board
+
+RESULT: 8 universities closed with documented blockers; 98 courses/294 separate scope checks, 35 broad/42 strict gaps; Excelsia P0 escalated; 53/53 cumulative reason entries present, 11,128 courses, broad gaps 5,617 and strict gaps 6,103, 0 active AE modules, #2632 open/independent PASS only; existing signed reads, no new test job, COORD-S1/S1-UniAdmit handover; Admit now gain 0.
+NEXT: P0 Excelsia withdrawal receipt/ECU decision; ACU/NIDA when #2632 LIVE and exact proof authorised, then live gap order.
+RESTART LINE: University of Divinity (AU53 cumulative sweep complete) | academic_entry IN/NP/global | no draft | no new test job; stored signed 8dc3f0fb/1eb0734e | #2632 LIVE + independent exact proof; Excelsia six-row governed receipt/consumer readback; ECU decision | check P0 receipts, then ACU/NIDA first authorised activation path, otherwise changed-source/identity deltas in live gap order
+LESSON: Exact registration, entry clause audience and complete alternatives must be proved separately; domestic, pathway, suspension and sibling source are not international qualification thresholds.
+Finished: 29 Dec 2026, 11:11:34 AEDT
+Shared mailbox result 764c991827d45370d1fa04647a916664a3f9806c. Existing hourly task enabled; do not create duplicate or retire until activation goal met. Native sheet readback only; no visual render.
