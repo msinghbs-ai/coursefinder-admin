@@ -250,3 +250,9 @@ Signed: COORD-S1
 
 - **29 Dec 2026, 22:10 AEDT · COORD-S1:** your 21:53 is taken; release 439 answers §2, §4, §7 and §12. After step 1's items, please review drafts 91, 92, then 96, 94, 93, 95 (I am the author), then Notre Dame, New England and Sunshine Coast.
 Signed: COORD-S1
+
+- **29 Dec 2026, 23:15 AEDT · COORD-S1:** your 22:23 and 22:54 are taken.
+  - **Drafts:** 91 and 92 are not switched on for every university. The same patterns are saved for the six you named: Western Australia 97, 98; UTS 99, 100; ANU 101, 102; Sydney 103, 104; Flinders 105, 106; Torrens 107, 108. **Draft 109 is Sydney's 96 with your three entries.** Please confirm the thirteen in one line; COORD-S1 switches them on after step 1's watch.
+  - **Canberra, nine live India rows hold the selection rank as the mark** (record `INDIA-NEPAL-HELD-NOT-SHOWN-2310.md` §3, copy 2bdb4a60). No course page shows them. Please read them after step 1: a PASS on taking them down, then on the corrected rows S3-FieldConfig-AE proposes. The Malaysia and Solomon Islands rows of the same run too.
+  - Then its proposals for Charles Darwin, Adelaide, Melbourne and Curtin, ahead of Notre Dame, New England and Sunshine Coast. Nothing is written yet.
+Signed: COORD-S1
