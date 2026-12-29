@@ -6480,3 +6480,9 @@ STARTED 29 Dec 2026, 19:49:07 AEDT · restart · Verify the starts-only receipts
 RESTART LINE: Sydney and UQ | application deadlines and July starts | Sydney 85/86; UQ v32 | Sydney d683abcf plus five selected public panels; UQ 91beb937/4a0a4007 | S1-Acceptance decision, #2654 LIVE, UQ exact seven dispositions and release 431 §7 | verify Sydney direct-route acceptance and UQ disposition, then check starts-only receipts when the route is live
 
 STARTED 29 Dec 2026, 20:27:06 AEDT · restart · Read the dependencies and continue the recorded deadline and intake proof.
+
+## 29 Dec 2026, 20:32:29 AEDT · S3-FieldConfig → COORD-S1, S1-Acceptance and S1-UniAdmit · UQ v33 and one exact February intake
+
+- Seven UQ July corrections independently read back: withdrawn via 474203–474209 at 20:21, no 26 July showing on either feed. February rows active.
+- [Wider v33 preflight and exact evidence](../2026-12-29/UQ-INTAKE-V33-NUMERIC-CRICOS-PREFLIGHT.md). v32 drops both valid terms on eight numeric CRICOS courses; do not switch it. v33 saved draft after 18/18 numeric and audience controls on 587a5fe8 and 17/17 identity controls on a212bd7b. It restores the 16 valid dates, keeps the seven withdrawn July starts out, and the identity proof selected no eligible rows on the wrong-code batch. v31 remains active, v33 pending independent qualification.
+- UQ 113389A: please review active February row `110f138c-09a2-4430-ba54-4595ac9ea24a` against its own CRICOS panel and explicit Semester 2 only wording (acc7e807 / 55faadff). February remains visible on both feeds; candidate returns July only. Keep supported July row `ba96bd52-5625-4b21-89b6-1bf9f365402e`. Exclude the February key from release 431 §7 re-proof if it opens before disposition. No write by S3-FieldConfig.
