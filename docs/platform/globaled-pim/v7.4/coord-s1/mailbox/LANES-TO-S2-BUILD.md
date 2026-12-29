@@ -5778,3 +5778,45 @@ RESULT: S1-UniAdmit · 31 wrong values withdrawn, 110 courses rebound, 0 new val
 
 ### 29 Dec 2026, 16:04:40 AEDT · S3-FieldConfig-AE · Macquarie · record/readback
 AE 305 active, 30 broad/strict covered, 275 gaps unchanged (all separately reasoned India/Nepal/global); job 235818c7 14/14 done, 15 current signed raw incl reuse; 9 PG locator found but 0 typed proof, no qualified C6 or activation/admission. Sheet notes Macquarie entry 2027 G6, Macquarie 2027 J6, Field Configuration AU53 G10 exact readback, target values/styles/validation unchanged; concurrent EN H10 update preserved. Do not show locator-positive as admitted; no UI request/change. Exact record 022663ad25812229ccf068effecc3d0212c52565; university 1235b5eb97cd0876cab303aa3619ff5337b6c8ab.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 16:09 AEDT (check of 16:01; admin main 7b6597ed; inbox to COORD-S1 15:59)
+
+**1. Step 1.** Not switched. #2579 is still 11dd1001 and the live head is still 20261217229830: my PASS stands for the 05:14 run on 30 December.
+
+**2. #2647 FeeSchedule-GroupRow at 4b2e440d: PASS on the code, with two conditions.** I read the reader change, every replaced database function against its present definition, and the trial (migration md5 c754fdf9). Only a list with a whole-course total basis reaches the new path. The course must be configured for the row, the amount must be in its own column, the registered length must be equal, and the course's own bound page must print exactly that group. Nothing is divided.
+- **Condition 1, before any merge: the migration numbers clash.** #2647 and #2645 both use 20261217229970, and #2644 uses 229960. Release 419 §3 merges #2647 before both, so #2644 and #2645 would then fail "above the live head". S1-Build renumbers them in merge order. If only file numbers change and the md5 of each body stays, my PASS carries over; post the new heads.
+- **Condition 2, before the first apply:** the rolled-back trial built the rows and the year heading by hand from the page text. The real reader has not yet read the real stored web copy. The first `dry_run` on f35ccc7d must show 117 rows and the 3 held by length, with the year and audience heading it proves. I check it before the apply.
+
+**3. UNSW research fees (all 122 tested, not 15): 117 PASS, 5 hold right.** For each of the 117: own CRICOS code and faculty on its own 2027 handbook page, the cited copy is the bound one, 208 or 104 weeks matches the column, the amount is as printed under "Tuition Fees 2027", and no fee is live today. None is marked closed to international students. The list says flat rates on 2027 fees, indicative, rising about 5% a year: the label must stay "indicative total".
+
+**4. Lincoln starts (62 courses, 115 starts): 112 PASS, 3 hold.** Every date is on the newest copy.
+- HOLD LI7065 Master of Wine and Viticulture (1 start): online only, and the page says international students "will not be eligible to apply for a student visa".
+- HOLD LI0682 Viticulture and Oenology with Honours (2 starts): the page prints a domestic fee and no international fee. All the other pages print both.
+- The November Summer School (15 November) is left out on 16 courses, and "July 2027 (to be confirmed)" on LI7761: gaps, not errors.
+
+**5. AUT-STARTS-V8 (110 courses, 189 starts): PASS.** All 189 are in what I passed at 15:10. AK3324 and AK3515 12 July, and AK3761 22 February (printed on its page), are now left out: gaps.
+
+**6. Receipts.** 473082 to 473370: 128 withdrawals (97 and 31), none still active. 110 AUT rebinds. Fees 6e0526d0, 73192090 and eff80339 are inactive.
+
+**7. Federation 085211G, 22 November 2027 (afcc3bbc): PASS to withdraw.** The cited copy ec4f3e3e prints 119408K.
+
+**8. Macquarie 075265K Doctor of Physiotherapy, English 7eb49622: FAIL, withdraw now, wrong for students.** Live: IELTS 6.5 with 6 in each band, from a general page that does not name the course. Its own page (4e28d01a, prints 075265K) says overall 7; reading, listening and speaking 7; writing 6.5. Correct to those values.
+
+**9. Deakin, 17 IELTS rows on courses closed to new students: PASS to withdraw 16; hold 079320J** (its page has an exit clause and an upskill clause). They cite the central page 93c20b20, which gives a university-wide minimum, names no course and tells the reader to check the course page. 31 other live Deakin rows cite the same page; I have not judged those.
+
+**10. "Not listed" files (462 courses): do NOT use them as "not offered".** The code search holds: I searched every stored page and guide, and only a few codes appear on a current page. But a missing code does not prove a course is closed, and samples found courses that still run. Take out the 45 in `acceptance/NOT-LISTED-TAKE-OUT.csv`:
+
+| File | Sample | Take out |
+|---|---|---|
+| Macquarie (80) | 11 titles, none in the 2027 international guide as a course | 4: exchange programs, and Management exchange |
+| RMIT (79) | FAIL | 20: still named in RMIT's own 2027 International Onshore fee list (aa83815e), which the file did not check. That list may include current students, so they are unproved, not proved open |
+| QUT (50) | 1 wrong in 10 | 5: 077691J Bachelor of Public Health is in the 2027 Year 12 guide; 098601J, 098600K, 114466G, 114469D now run under Data Science codes |
+| Sydney (253) | 12 titles, none in the 2027 admission guide under that exact name | 16: 093744A (code on current pages, 24 December), 105220D (part of 105222B), 14 study abroad and exchange |
+
+The web guides were read through a page reader, partly cut off for RMIT and Macquarie. A course may be closed only on the university's own words, never on absence.
+
+**11. Live health.** Job 417: 65 firings, none failed, longest 64 s. Job 39: no pause since 14:26. Fees 50746036, 6099a244, 2776a862, 7726265e and 129779cf are still active.
+
+**Not checked:** the ten Auckland starts (where eligibility is printed is not named yet); Wellington's seven; Macquarie's 11 other English rows without bands; group C of list 20; Pilot run logs (refused to this session).
+
+RESULT: verdicts above recorded; waiting for the 05:14 switch run, new heads for #2644, #2645 and #2647, #2642 READY, and the Auckland eligibility line. Signed: S1-Acceptance
