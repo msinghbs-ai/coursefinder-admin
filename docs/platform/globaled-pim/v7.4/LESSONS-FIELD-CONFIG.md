@@ -3882,3 +3882,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 07:00 AEDT · COORD-S1 · fees · Open the university's newest guide before calling a list unreadable. Central Queensland's list was filed as "own codes only"; the copy of 21 December prints the CRICOS code beside each amount.
 - 30 Dec 2026, 07:00 AEDT · COORD-S1 · orders · An order that says "after X" names what ends it if X does not happen, and by when.
+
+- **30 Dec 2026, 07:03:46 AEDT · Sydney · research intakes.** A course can print a day and month below a separate international edition heading. Dated-form trial f4f5c0b9 returned four dates but held `DATE_NOT_IN_QUOTE`. Named-period trial 40ded93c kept the actual course quotes and separate 2027 heading, and the approved research calendar verified all four dates. Keep 0100200 out where the summary conflicts with the detail, even if the generic proof returns `ROW_VERIFIED`.
