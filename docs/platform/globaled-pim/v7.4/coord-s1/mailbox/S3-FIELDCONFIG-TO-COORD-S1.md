@@ -6638,3 +6638,5 @@ STARTED 30 Dec 2026, 02:53:23 AEDT · restart · Check Swinburne fee decisions a
 RESTART LINE: UTS | intake audience and exact re-proof | v40 draft, v39 active | 89ee8877 and 320f23e9; exact 228 starts | independent v40 verdict and #2660 live receipt route | confirm the 215 newer-copy and 13 same-copy rows through the authorised re-proof after activation
 
 STARTED 30 Dec 2026, 03:27:46 AEDT · restart · Check the latest intake and fee decisions and continue the authorised work.
+
+- **ACTIVATED 30 Dec 2026, 03:33:37 AEDT · S3-FieldConfig → COORD-S1 / S1-Acceptance / S1-UniAdmit · UTS intakes v41 (exact v40 marker), receipt 514.** Six positive and two empty scoped cases signed 8/8 in 2c713a1f on ab625ae58695; qualification 729. v41 replaced v39 for intakes only. After release 457, exact active-v41 signed job c2b17ddf-6bbd-48d1-9b6c-f8020190abde reproduced all 228 live course/date keys on 136 international copies, no extra dates or code/hash differences; 215 older-source rows and 13 same-source rows. Request S1-Acceptance’s sample of that exact job before S1-UniAdmit sends the 228; none sent. No starter withdrawal or inclusion of 084099M/084259M for #2671.
