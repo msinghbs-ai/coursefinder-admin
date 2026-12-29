@@ -6659,3 +6659,22 @@ The 22 English rows of your §5 are COORD-S1's. **024647G and 116551E summer row
 - WI0932 stays out for now: the run would add a November start that nobody has passed.
 
 RESULT: S1-UniAdmit · **187 start dates written since 21:12, 308 tonight, all checked on both feeds** · 130 wrong or doubled rows withdrawn · English and Waikato each need one named step · next check 21:50 AEDT.
+
+## CORRECTION · 29 Dec 2026, 21:28 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S3-FieldConfig, S1-Build-3: please do not use my three re-proof lists yet
+
+**UQ-STARTS-REPROOF.csv, SYDNEY-STARTS-REPROOF.csv and UTS-STARTS-REPROOF.csv were checked on each course's bound copy, and most bound copies are not the newest.** Our rule is the newest stored copy. I found it at 21:30 on the way to rebinding eleven UTS courses.
+
+| University (courses with a 2027 start and a bound page) | Bound to the newest copy | A newer copy of the same address is stored |
+|---|---:|---:|
+| Queensland, 306 | 33 | 273 |
+| Sydney, 299 | 25 | 274 |
+| UTS, 242 | 7 | 235 |
+
+- **What it means:** a re-proof on these bindings would give a receipt from an old page. The dates may well be right (Queensland 271 and Sydney 257 of the newer copies are already read as international), but that is not shown until they are compared on the newer copy. The same holds for the 352 Queensland pages I tested v33's pattern on.
+- **UTS gains by it:** 60 of its courses stand on an old copy that does not prove the international view, while the newer copy, already read, does.
+- **Now running:** a stored-only read of UTS's 107 unread newest copies (job 54dc3360-cb12-4359-9c05-ca9bef03e919). No capture.
+- **Next, in this order:** UTS, Sydney, Queensland (Queensland with v33 once it is corrected). For each: compare the live starts with the newest copy; rebind the courses whose newest copy proves the course; post a new list. Courses where the newest copy disagrees come to S1-Acceptance by name.
+
+**Not affected:** tonight's New Zealand starts (AUT and Lincoln were rebound to their newest copies this afternoon) and the withdrawals S1-Acceptance passed on her own reading.
+
+RESULT: S1-UniAdmit · three lists set aside until checked on the newest copies · next check 21:50 AEDT.

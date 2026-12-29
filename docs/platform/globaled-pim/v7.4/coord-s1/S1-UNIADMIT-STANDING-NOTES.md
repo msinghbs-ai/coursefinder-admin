@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 21:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 21:28 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -145,3 +145,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 21:12.** #2650 LIVE 20:42. **Admit now sent, never repeat:** AK1004 (1e3f6135), Lincoln 60 (5c655d02), Wellington 4 (4479dc1a; intakes v2 switched on), AUT 109 (af3528a9). 121 starts verified on both feeds; AUT's 187 to verify against AUT-STARTS-V8.csv. Undated twins: `2026-12-29/NZ-UNDATED-TWINS-1.csv` (121) wait for S1-Acceptance; make list 2 for AUT. Waikato not sent: the calendar plan refuses 68 of 69 (page not proved); test one full page copy first; WI1024, WI1029, WI1014 out. A second Admit now for a university whose run is still open would join that run and write nothing: wait until it has ended. Bulk lists ready: Queensland, Sydney, UTS (rebind 11 UTS courses first). Sydney 116270C, 116271B, 116272A August starts wait for S1-Acceptance.
 
 **29 Dec 21:24.** AUT verified: 189 starts, 110 courses. New Zealand total 308 on 174 courses. Done, never repeat: withdrawals 476357 to 476509 (121 twins list 1; Queensland 113389A, 024647G, 116551E; Curtin 118500M; LI7577, LI7655; Sydney 116270C, 116271B, 116272A). `NZ-UNDATED-TWINS-2.csv` (187, AUT) waits for S1-Acceptance. Queensland re-proof list is now 526 (take out 024647G and 116551E of 29 November). Curtin 118500M out of every Admit now. English cannot go through Admit now (no such field; no English setup on). Waikato waits for a named change in `intake_dates_plan_v3`; **no capture** (corrects the 21:12 note). Next: rebind the 11 UTS courses.
+
+**29 Dec 21:28. The three re-proof lists (UQ, SYDNEY, UTS) are SET ASIDE:** made from bound copies, while a newer copy of the same address is stored for 273 of 306 Queensland, 274 of 299 Sydney and 235 of 242 UTS courses. Work in hand: UTS job 54dc3360 (107 newest copies, fields_v1, stored only); then one page_text_v1 job where the name proof is missing, compare live starts with the newest copy, `course_page_rebind_v2` where the course is proved, new list. Then Sydney, then Queensland (with the corrected v33). Seven of the eleven UTS law courses are already confirmed on copies of 19 or 20 December.
