@@ -3807,3 +3807,5 @@ LESSON: A matching 2027 VCE-equivalent guide number and own CRICOS do not prove 
 Finished: 30 Dec 2026, 02:55:50 AEDT
 
 STARTED 30 Dec 2026, 03:52:20 AEDT · restart · Academic entry only: fresh mandate, status and coverage checks; independent pattern gates and next eligible university, keeping India/Nepal/global separate.
+
+CLAIM 30 Dec 2026, 03:54:41 AEDT · University of Western Australia · academic entry IN/NP/global only: acceptance §8 passed five-pattern set; save C6 drafts only, resolve companion coverage dependency; no switch before morning reader build confirmed.
