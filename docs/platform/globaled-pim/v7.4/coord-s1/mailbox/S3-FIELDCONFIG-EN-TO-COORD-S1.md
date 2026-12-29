@@ -4395,3 +4395,6 @@ NEXT: First newly changed university in live EN gap order after COORD/S1-Accepta
 RESTART LINE: Bond diagnostic CLOSED | English | no eligible draft; CSU v7 older | prior bf14150d/6bef80ca, UTS 3322d957/7034c532/930be4b5 exact scoped comparisons | #2632 and 437/441 typed first-fill/named component gate, independent exact scope, 451 course watch passed/fee watch owed, 452 fee ceiling unchanged | fields result watermark 2026-12-29 12:59:38+00 inclusive unchanged (no whole scan), job metadata last observed 2026-12-29 14:51:27.937755+00 inclusive 43791fa7; no boundary-crossing old jobs at check, dedup 0d2bd19f,3322d957,7034c532,930be4b5,c562c626,f8753d8c,43791fa7; 300 UTS signed fields remaining not recertified and 164 earlier raw not fully audited. Rerun both mandatory SQLs, first newly changed university in gap order and independent dispositions.
 LESSON: An exact course-page rebind does not transfer English proof or invalidate existing score values; use the field-specific source group and current qualified identity, separate text scope from the selector and preserve held rows until governed review.
 Finished: 30 Dec 2026, 02:03:39 AEDT
+
+
+STARTED 30 Dec 2026, 02:53:49 AEDT · restart · English AU53: re-read live mandates, review independent decisions and changed signed evidence, run both coverage reports and continue exact English gap order.
