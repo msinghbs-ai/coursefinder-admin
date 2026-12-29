@@ -3918,3 +3918,5 @@ LESSON: Quote lead-ins can hide mandatory alternatives despite a complete descri
 Finished: 30 Dec 2026, 09:53:52 AEDT
 
 STARTED 30 Dec 2026, 10:51:01 AEDT · restart · verify live academic-entry gates and prior handover; resume exact named university cases and distinct India/Nepal/global proof.
+
+CLAIM 30 Dec 2026, 10:52:45 AEDT · S3-FieldConfig-AE · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · academic_entry only · COORD 10:35 track 2, course-country panel on confirmed reader; 5 positive / negative / conflict / unchanged controls, no Nepal selector-derived minimum.
