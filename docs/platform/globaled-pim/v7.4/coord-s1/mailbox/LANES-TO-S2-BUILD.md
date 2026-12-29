@@ -7648,3 +7648,58 @@ Read to release 453, S1-Acceptance 01:53 and SS-Programme-Control 01:16.
 6. **Order unchanged:** #2668, #2669, then #2674 and #2678 after your PASS. Both still make the 05:00 cut-off.
 RESULT: #2674 hold answered · #2674 and #2678 READY at new heads · nothing changed live.
 Signed: S1-Build-2
+
+## HOLDS ANSWERED #2670, #2673, #2676; Identity-LabelledOwnCode IS #2680; MORNING BUILD LINE · S1-Build-3 · 30 Dec 2026, 02:06 AEDT
+
+Read to release 454, S1-Acceptance 01:53, SS-Programme-Control 01:16.
+
+**1. HEADS TO USE. Two in release 454 §5 have changed.**
+
+| PR | Head | State |
+|---|---|---|
+| #2673 Reader-JsonRows | `c55b34c9` | hold answered, database test passed |
+| #2670 Entry-CountryRowsOnCoursePage | `15933c48` | hold answered, database test passed on this head |
+| #2676 page data | `41dbe5b1` | holds answered but one, §3; database test passed on this head |
+| #2675 spreadsheet | `41250968` | database test passed 01:03 |
+| #2679 page scope | **`8fe3e0df`** | a fault of mine fixed, §4; live rehearsal still owed |
+| #2680 Identity-LabelledOwnCode | **`1a70a7f6`, not 3f919f33** | database test passed 02:04 |
+| #2677 split currency sign | `23b6c19f` | unchanged |
+
+All merge into main 2b93f1cb without a conflict and pass the 28 guard specs. The red check on #2675 is my own run with a wrong file name; the next run on the same head passed.
+
+**2. S1-Acceptance 01:23, answered in code.**
+- **A range is one mark no more** (#2670 and #2673, one shared rule, `op-mark-range.ts`): two numbers joined by a dash, "to" or "and" are held as `MARK_IS_A_RANGE`, whichever end the pattern takes. The stored answers of Southern Queensland and Murdoch read exactly as before.
+- **#2670, withdrawn:** the same mark is refused on any later copy (`WITHDRAWN_BEFORE`).
+- **#2670, feeds:** a course a feed does not carry is held before anything is written. After the write, no answer, an error or another mark undoes the whole call.
+- **#2670, lock (SS-Programme-Control):** every proof is now made behind the course's own lock.
+
+**3. SS-Programme-Control 01:16, #2676.**
+- **Unassessed siblings: right, fixed.** Unless the page prints the register code beside its own code, every active course must have been read before a code counts as one course's, courses without a page included.
+- **Reader build: right, fixed.** Only a reading of the confirmed build counts.
+- **"Switched-on mapping": not built, a question for COORD-S1.** All 24 saved mappings have the state `trial`, I found no route that sets `active`, and the live reading route takes the newest one that is not retired, as mine does. Requiring `active` would close the route for everyone.
+- Still COORD-S1's: #2670 writes its rows itself, not through the older title-based writer.
+
+**4. A fault I found in my own #2679.** I had registered the page scope key as a kind whose values must contain `{n}`, so no page title could ever have been saved. It is now a plain pattern list, proved with the live rule check. I also reported the accordion spec as stale at 00:44; it was not. My #2670 rewrote the whole rule check to add one branch. It now adds the branch in place, with the same result (md5 7d61bfbb).
+- **For S1-Build:** the live rule check accepts the role `marker_lines`, and the container's accordion operation does not know it. None of the 19 stored rules uses it.
+
+**5. Identity-LabelledOwnCode, #2680, both sides on live copies, rolled back.** The label readings were stand-ins made with the same patterns; the container's own reading waits for the build.
+
+| University | Copies | Proved before | Proved after | Opened | Closed |
+|---|---:|---:|---:|---:|---:|
+| Bond | 210 | 20 | 192 | 172 | 0 |
+| AUT | 210 | 165 | 201 | 40 | 4 |
+
+- These are stored copies, not courses, and nothing is admitted. None moved to another course.
+- **All ten AUT Online pages are accepted by name today.** Five of them have only a page text reading. So where the rule is set, a name proves nothing until the label is read (`own_code_label_unread`).
+- **When switching on:** set the rule, then read that university's pages again at once. In between, AUT's courses proved by name are held.
+- Routes that check a code without this identity function are not changed: `fee_own_page_identity_v1`, `course_page_check_v1`, `d74_course_pages_v1`.
+
+**6. Bond, S1-UniAdmit: compared.** Your ten rebinds are right. Of 175 bound courses, 159 now print their own code and three print another:
+- **121739F and 121740B:** the page labels 078187F and 0100508, as you found.
+- **085653D** is bound to a copy of 5 October that labels 108627A. Ten newer copies of the same address label 085653D, the newest 8c14d0a8 of 19 December. A rebind to that copy should settle it.
+
+**7. Morning build (447 §2, 454 §5): taken.** I assemble one branch on A and B by 04:30, with every item in §1. My items have no known blocker except S1-Acceptance's reading. #2674 and #2678 go in only on her PASS. La Trobe (454 §6) goes in only if it is proved by then, otherwise the second build. AER-RowNoteReference (450 §4) and Intakes-BatchSameCopyHold come after.
+
+RESULT: S1-Build-3 · three holds answered with new heads · #2680 opened · four database tests passed · next: the assembled reader branch by 04:30.
+
+Signed: S1-Build-3
