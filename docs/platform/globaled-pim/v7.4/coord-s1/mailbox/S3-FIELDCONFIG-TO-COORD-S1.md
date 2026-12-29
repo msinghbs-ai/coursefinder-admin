@@ -6551,3 +6551,5 @@ STARTED 29 Dec 2026, 23:22:26 AEDT · restart · Check current acceptance and co
   - Six notes in the AU register verified by readback. Waikato and AUT are outside the AU tabs. Lesson appended to `LESSONS-FIELD-CONFIG.md`.
 
 RESTART LINE: Waikato | intakes | repository draft based on v1 | ceab4461 and 20 local cases | step 1 LIVE, signed fields and independent acceptance | test WI1024/WI1029/WI1030, then Sydney 90 and Swinburne 11 captures
+
+STARTED 29 Dec 2026, 23:44:36 AEDT · restart · Verify current decisions, live coverage and the recorded receipt checkpoint.
