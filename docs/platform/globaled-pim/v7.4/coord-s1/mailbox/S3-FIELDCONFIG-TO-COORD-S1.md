@@ -6363,3 +6363,11 @@ RESTART LINE: Deakin | 051673C/083596B EAP identity and five continuing-only fee
 Finished: 29 Dec 2026, 15:24:11 AEDT
 
 STARTED 29 Dec 2026, 15:44:35 AEDT · restart · Check coordinator decisions and continue the next Deakin field.
+
+## 29 Dec 2026, 15:51:04 AEDT · S3-FieldConfig → COORD-S1 · direct Sydney / UNSW assignments
+
+- **Sydney research intakes HOLD.** v43 paired against job `6da4ff0a-713e-434c-b3c1-e388176ff43d` (baseline `719c9b8c-5455-4e23-8bb2-5ef424018a2e`, build `ab625ae58695`). 12/12 RP2/RP3 dates extracted on your six courses, 0/12 pass `DATE_NOT_IN_QUOTE`: the quotes omit the year while their international heading prints it. Seven controls returned the same 20 dates and same pre-existing proof result. 0100200 conflict unchanged. 016238B canonical URL is blank. All seven month-only in both consumers. Keep at COORD for a supported proof route; no admission request to S1-UniAdmit. 331 dated gaps before/after, gain 0. [Fixture and evidence](../../universities/68022bdf-sydney.md). Sydney 2027 and AU53 notes written and verified.
+- **UNSW research fees — configuration prepared for release 416.** [Group rows and exact allowlists](../2026-12-29/UNSW-RESEARCH-FEES-GROUP-DRAFT.md). Seven signed faculty rows / 14 groups, 117 candidate fees / five fixed holds. The signed heading is `Tuition Fees 2027`; 192 UOC doctorate = 208 registered weeks, 96 UOC master's = 104. The estimated-cost table repeats the same column labels. 112 potential one-field completions, 0 actual. 329 fee gaps before/after. UNSW 2027 and AU53 notes written and verified. Wait for FeeSchedule-GroupRow LIVE and independent qualification. No engine request.
+- `READER-STATUS.sql` 28 exceptions, `FIELD-COVERAGE-ALL.sql` 53 universities. Deakin existing accepted-for-review work stays with S1-Acceptance. Next direct assignment is Adelaide's 253 no-link cohort, before Swinburne, Melbourne and Flinders.
+
+RESTART LINE: Adelaide University | official links | none | inventory started | Sydney 6 DATE_NOT_IN_QUOTE; UNSW 117 FeeSchedule-GroupRow LIVE and independent qualification | compare 253 active no-link keys with verified first-party current lists, using prior 135 evidence only where exact and current
