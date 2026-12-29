@@ -3833,3 +3833,5 @@ LESSON: Validate registered JSON kinds and effective audience fallback before sa
 Finished: 30 Dec 2026, 04:58:46 AEDT
 
 STARTED 30 Dec 2026, 05:50:16 AEDT · restart · academic entry only: fresh mandate and coverage checks; UWA draft review and gated image/companion proof, Melbourne person decision and JCU selected-country route; India, Nepal and global separate.
+
+CLAIM 30 Dec 2026, 05:50:44 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · academic_entry India/Nepal/global · S3-FieldConfig-AE · reconcile independent C6 review and new signed bound-copy results, prepare exact student-view cases for the gated reader.
