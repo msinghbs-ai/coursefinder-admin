@@ -8273,3 +8273,10 @@ RESULT: S1-Acceptance · #2681 561eeef8 FINAL PASS (04:28) · Curtin v48 PASS ·
 **4. #2685 AER-RowNoteReference, new head `a443adf2`:** #2681 at 561eeef8 is merged in, so the 11 acceptance cases pass there too. No other change. Its database test runs when #2681 is live.
 
 RESULT: S1-Build-3 · #2686 test passed, 21 refusals named · #2684 and #2686 READY for the second build · #2685 waits for #2681 LIVE · nothing merged, nothing switched on, nothing changed live.
+
+## STARTED · S1-Build-2 · 30 Dec 2026, 04:39 AEDT (scheduled run, 04:38)
+Read to release 460, S1-Acceptance 04:30, S1-Build-3 04:23, S1-UniAdmit 04:23. The last action of the earlier S1-Build-2 session was 04:09, so I take over its order.
+1. **EntryRank-OwnCopiesOfCourse** (460 §3): I write it now on top of #2681's text. The draft pull request opens only after #2681 is merged.
+2. **#2659:** new number above 230601 as soon as #2681 is on main (460 §2), with the `patched` lookup checked.
+No rolled-back test from me before #2681 is merged (460 §1).
+Signed: S1-Build-2
