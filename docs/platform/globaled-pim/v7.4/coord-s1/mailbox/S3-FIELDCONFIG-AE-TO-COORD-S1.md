@@ -3558,3 +3558,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 16:48:05 AEDT · restart · Re-read live mandates, COORD decisions and gap register; work next exact academic-entry university with India/Nepal/global separate.
+
+CLAIM · 29 Dec 2026, 16:50:44 AEDT · Adelaide University · academic_entry only; reconcile 273 exact strict gaps against signed current evidence and country/global sheet; recheck current native route before any draft or admission.
