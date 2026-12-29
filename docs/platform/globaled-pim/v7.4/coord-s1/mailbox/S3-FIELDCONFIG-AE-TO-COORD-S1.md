@@ -3598,3 +3598,10 @@ NEXT: University of Wollongong, academic entry, live broad gaps 191; first verif
 RESTART LINE: Monash | academic entry India/Nepal/global | no new qualified draft | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 (10/10), Swinburne 0d91d65d (13/13) | B6 and fee currency/AE footnote/heading rules, exact owner/offer/host, independent qualification; Monash sheet readback quota | verify sheet then claim Wollongong.
 LESSON: current stored-only read recovers old truncation; exact own registration and printed 2027 international grid still require typed proof and full prerequisite/scale; domestic-only active rows and research-report identifiers are not academic entry evidence.
 Finished: 29 Dec 2026, 18:03:03 AEDT
+
+29 Dec 2026, 18:03:53 AEDT · Monash native sheet verification after shared quota cooldown **PASS**: A1903:L1932 30/30 exact values, WRAP/TOP; row 1902 unchanged; entry G6, main F17 and AU53 G7 values, formats, notes and validation exact. No repeat write. Re-ran mandatory READER-STATUS (28 fee/intake exceptions) and FIELD-COVERAGE-ALL (53; 11,128 active; 5,618 broad AE gaps). No AE gain.
+RESULT: Swinburne + Monash · academic entry India/Nepal/global · 23/23 stored-source reads, 925 exact course scope dispositions, 9 numeric India pairs on Monash source-only plus 1 qualitative; 30 Monash sheet rows verified, Swinburne summary cells verified. Handed COORD-S1; reader switch 0, Admit now gain 0; 0 capture credits (US$0.0115 estimated read compute).
+NEXT: University of Wollongong, academic entry (191 broad gaps).
+RESTART LINE: Monash | academic entry India/Nepal/global | no new qualified draft | 2376eb8e (10/10), 0d91d65d (13/13) | B6 typed reader, main/Top5 fee currency key, AE heading/footnote, exact source/identity/host & independent qualification; both sheets VERIFIED | claim Wollongong next, then La Trobe (188).
+LESSON: current raw re-read resolves truncation, not typed admission; keep exact own literal CRICOS, audience, conditions, scale and country separate; any-active domestic row is not international coverage.
+Finished: 29 Dec 2026, 18:03:56 AEDT
