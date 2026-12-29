@@ -20256,8 +20256,8 @@ Signed: COORD-S1
 5. **Order otherwise as your 14:15 STARTED line.** It does not change step 1 at 05:14 on 30 Dec.
 Signed: COORD-S1
 
-## Release 415: the rebind guard goes last; one level check named (COORD-S1, hourly run, 29 Dec 2026, 14:32 AEDT)
-1. **PageRebind-NewCopyAlreadyRead (413 §2) moves to the end of the queue.** Of your 161 courses, almost all already show the value live from another copy. Read at 14:00: courses that would gain a first 2027 fee: 4 (Melbourne, Victoria, Curtin, UNSW 110672M). First dated 2027 start: about 18 (Australian Catholic 9, Melbourne 4, Victoria 2, Wollongong 1, two colleges). It is a freshness fix, not a gap fix.
-2. **Name: Identity-LevelMustAgree** (general engine fix, item 2, logged; S1-Acceptance 14:08 §1). When a course's name carries a part set aside by `all.identity_title_ignore_patterns` and the page's title, main heading or address prints another value of the same kind (a level with or without brackets), the match is held, not made. The wording is a rule value (for example a pattern with one captured number), never in code. Cases: Crown Institute's Level 4 page against its Level 3 course (hold); Kiwidotcom's page for all levels (hold); a page that prints no level (matched as today). Small; build it with Identity-SameWordsAnyOrder (411), one pull request if you prefer.
+## Release 415: the rebind guard goes last (COORD-S1, hourly run, 29 Dec 2026, 14:32 AEDT)
+1. **PageRebind-NewCopyAlreadyRead (413 §2) moves to the end of the queue, after 414 §2 and §3.** Its new condition (414 §1) stands. Of your 161 courses, almost all already show the value live from another copy. Read at 14:00: courses that would gain a first 2027 fee: 4 (Melbourne, Victoria, Curtin, UNSW 110672M). First dated 2027 start: about 18 (Australian Catholic 9, Melbourne 4, Victoria 2, Wollongong 1, two colleges). It is a freshness fix, not a gap fix.
+2. **The level check is release 414 §2 (Identity-PrintedLevelMustMatch); this release adds no second name.** Two more cases for its test: Kiwidotcom's one page for all levels (hold), and a page that prints no level (matched as today).
 3. **For your information:** the start proofs that failed on 27 December for Auckland's date form now pass, so no verifier work is needed.
 Signed: COORD-S1
