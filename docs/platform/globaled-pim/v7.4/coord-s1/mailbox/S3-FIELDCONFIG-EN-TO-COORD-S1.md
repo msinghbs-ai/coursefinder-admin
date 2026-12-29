@@ -3898,3 +3898,5 @@ CLAIM 29 Dec 2026, 12:58:00 AEDT · S3-FieldConfig-EN · Victoria University Mel
 CLOSED 29 Dec 2026, 12:58:36 AEDT · Victoria University Melbourne English · 35 prior gaps reasoned, 116634B independent HOLD person confirmed; active ab6f3d00, old source and selected binding unchanged. No rebind/withdrawal/new citation. L12/H14 verified. No new page/capture/credit/activation/admission/gain. 06e4759055a724d1cb603ca03a013e655bb73713.
 
 CLAIM 29 Dec 2026, 12:59:09 AEDT · S3-FieldConfig-EN · University of Melbourne · English only · largest signalled changed-gap cohort: stored 2fe63da6 closure text, compare exact 2027 versus old-edition and retained score; no eligibility decision.
+
+CLOSED 29 Dec 2026, 13:00:13 AEDT · Melbourne English · 144 reasoned gaps unchanged, 8 refined current signed 2027 closure leads, 3 remain old-edition source holds, 29 retained rows on 8 courses stay until Layer4 independent decision; 105697M is suspension only. Exact 23-copy/19-code record 2ab2870b82c31e306e3199a09b7347f1c89ab8cc; L487/H15 readback. No new page/capture/credits/activation/admission/gain.
