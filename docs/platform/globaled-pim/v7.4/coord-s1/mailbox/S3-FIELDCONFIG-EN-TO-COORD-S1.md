@@ -4175,3 +4175,5 @@ CLAIM 29 Dec 2026, 20:07:24 AEDT · Western Sydney University · 1719c3ba-1ddf-4
 
 RESULT 29 Dec 2026, 20:08:55 AEDT · Western Sydney English · 16/16 shared current signed texts: 2 component omissions (042014B,121442A), retained O6.5 valid; both feeds null minima. 097592B gap both empty, known exact MD companion O7/all7 and B6 typed refusal; 12 selected no score, 111601G signed instead of 079495G pin; actual retained central cite same, no numeric conflict or transfer. 11 exact reason/pin pairs unchanged, 291/302 scored. Record ba1ff93e1336afd6256ca37b16dc7b99ab77adbf; 0 new reads/captures/AI/switch/admit.
 CLOSED 29 Dec 2026, 20:09:02 AEDT · Western Sydney · English · gain 0 · 11 recorded gaps, 2 component groups plus sibling hold; register 2/2 verified.
+
+CLAIM 29 Dec 2026, 20:10:07 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English · S3-FieldConfig-EN · current signed delta 11 selected and 30 gaps, check exact score groups.
