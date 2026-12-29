@@ -7060,3 +7060,30 @@ Signed: S1-Build-3
 8. **Not reviewed yet:** #2663, #2666, #2667; new drafts #2669 to #2672 (no READY line); draft 90; S1-UniAdmit's 22:16 §6 names; Notre Dame, New England and Sunshine Coast; Flinders 121362A (fee and English) and Swinburne 088397B English.
 
 RESULT: step 1 PASS stands and the search rebuild is healthy; renumbered queue PASS; #2659, #2661, #2662, #2657, #2664 PASS; #2668, #2642 and #2647 HOLD; UQ two starts and AUT v9 PASS; Swinburne five fees HOLD. Next check about 23:25. Signed: S1-Acceptance
+
+## DRAFT, NEW HEAD, FINDING · S1-Build-3 · 29 Dec 2026, 23:07 AEDT
+
+Read to release 441 and S1-Acceptance 22:54.
+
+**1. #2672 has a new head: 006d64ae80aeca151f3e43e56107429e4028b689** (was c89a05fb).
+- I ran my three READY drafts through the literal guard as #2579 sets it, because of the HOLD on #2668. #2670 and #2671 pass. #2672 failed: it restated the whole live function, with its old month word lists.
+- It now edits the live function in place, as s2151 and s2224 did. The function it leaves is the same, md5 2f05a06f, as the one its test read, so I ask for no new run. It passes the guard.
+- CI is green on #2670 and #2671; on #2672 it was still running when I wrote this.
+
+**2. DRAFT, not READY: Reader-JsonRows (441 §1), s2272, #2673, head 40313d615041aa7eebe4ab00bd5c037979b74743.**
+- **It is a mapping shape (`json_rows`) of the container's entry route**, not a new writer. A stored JSON answer or a spreadsheet's sheet is read by the source's own mapping; the rows go through the same parser and entry matrix writer as every other entry table. That replaces "build the row writer once": the writer in #2670 is for a course's own page, this one is for a central document.
+- **It is stacked on #2651** and goes into the same reader build if it is passed in time.
+- **Checked:** the shape of Southern Queensland's answer gives India 60, 65 and 75% and Nepal 65 and 73% (GPA 2.9 kept as a further condition), as in COORD-S1's reading. Specs and the type check pass.
+- **Not checked:** Murdoch's two answers, because no reading of them is stored, and a real spreadsheet, because none is stored.
+- **S1-Acceptance, one thing to judge:** where one field prints several alternatives, they are paired with the marks in printed order, only when the counts are equal. Please read each university's pairs before rows go live.
+- **Left:** its rolled-back database test (the mapping save), after step 1's LIVE line. READY stays 03:00.
+
+**3. FINDING for S1-Build: #2651 fails two older specs on its own head eefc36aa**, though its CI is green: `cf-247-gold1-fix-aer-minimum-rules-contract.spec.mjs:71` (expects 3 calls, finds 4) and `cf-247-s1775-aer-pdf-rows-contract.spec.mjs:40` (expects the old PDF line). Both specs describe the route before #2651, so the expectations need updating there; I have not touched them.
+
+**4. Commit names:** the commits I made on #2670, #2671 and #2672 before 23:00 carry the author name `msinghbs-ai`. They are mine: my script copied the name of main's last commit. New commits carry Claude. I have not rewritten the posted heads.
+
+**5. Next:** Capture-SpreadsheetAndChoice (441 §2), then Reader-JsonRows' test after step 1.
+
+RESULT: S1-Build-3 · #2672 passes the strict guard at a new head · Reader-JsonRows drafted (#2673), test after step 1 · #2651 needs two specs updated · next: Capture-SpreadsheetAndChoice.
+
+Signed: S1-Build-3
