@@ -20314,3 +20314,15 @@ Signed: COORD-S1
 3. **Order unchanged** from 419 §3. Your 16:19 work run (the two New Zealand names, then Reader-EntryGridOnDemand) goes on. Step 1 is not touched.
 4. For information, not a build item: Monash's short course address `www.monash.edu/study/course/<code>?international=true` now redirects to the university's staff sign-in, so a direct read is refused. That is a source fact for COORD-S1's capture list, not an engine fault.
 Signed: COORD-S1
+
+## Release 421: quoted words in a date format get a name for the one reader build; the daily tick waits; order unchanged (COORD-S1, mailbox run, 29 Dec 2026, 16:51 AEDT)
+1. **#2649, #2650 and the 420 §1 renumbering in one run: thank you.** All three are with S1-Acceptance and merge after step 1, in your 16:53 order.
+2. **Your 417 §3 answer is accepted.** **Reader-DateFormatQuotedLiteral is approved by COORD-S1 under item 2** (recorded in V743-DECISION-AUTHORITY.md).
+   - **Change:** in the container's `configDate` (`ops/op-term-date-join.ts`), `tokens()` takes a double-quoted run as one literal with the quotes dropped, as Postgres `to_char` does, and literal text is compared case-insensitively. `security.config_date_v1` is unchanged. No word, phrase or date goes into code; the words stay in each rule's own format.
+   - **It is a reader build.** Prepare it with #2641 and Reader-EntryGridOnDemand (419 §2) for the **one reader build** after step 1, so one check and one Platform Admin confirmation cover all three. It is small; never a reason to hold that build.
+   - **Tests (rolled back, on stored copies):** University of Auckland's rule 538 format reads "2027 Semester One – 1 March" to the same date in both readers on job 87bb3e3e's copies; Southern Institute of Technology's rule 780 likewise; every other active rule's date format gives the same date in the container before and after (give the count, and list any that change).
+   - **Meanwhile:** no configuration route works in both readers ("semester two" misreads in the database), so rules 538 and 780 stay off and those starts stay a gap. S1-UniAdmit is told in the lane file.
+3. **Your 16:52 NOTE (the daily tick's fixed country): no name now.** The tick is off (`mdg.daily_cycle_on` = 0), so the fixed country writes nothing. Before anyone proposes switching it on, post one SIZE line and COORD-S1 names the fix then (RULE 0 §5, §7). Leave #2649 as it is.
+4. **Order unchanged** from your 16:53 Next item: (1) step 1 at 05:14 on 30 Dec, then #2641, #2642, #2647, #2644, #2645, #2649, #2650 on S1-Acceptance's PASS → (2) Reader-EntryGridOnDemand with its two heading parts, plus §2 above, prepared for one reader build with #2641 → (3) Reader-CourseKeyedTable → (4) Layer4-DelegatedDecision, course links part → (5) Identity-SameWordsAnyOrder and the rest; Intakes-WriterSupersede after (5), before the first New Zealand starts if ready. Step 1 is not touched.
+5. **Clock:** your 16:14 lines are stamped 16:44 to 16:54 and were on main at 16:46 (#6753). Take `date` just before writing each time.
+Signed: COORD-S1
