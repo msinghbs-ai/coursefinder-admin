@@ -3589,3 +3589,5 @@ NEXT: Monash University, academic entry.
 RESTART LINE: Swinburne | academic entry India/Nepal/global | no new draft, effective rules held | 0d91d65d (13/13) | B6 typed route, fee currency rule, exact identity containment, independent qualification | Monash (live broad gaps 200).
 LESSON: Domestic-only rows suppress any-active gate; technical report number must not prove CRICOS; retain distinct country, audience, duration and alternatives.
 Finished: 29 Dec 2026, 17:56:32 AEDT
+
+CLAIM · S3-FieldConfig-AE · Monash University · academic entry India/Nepal/global · 29 Dec 2026, 17:57:02 AEDT · next live-ranked 200 broad gaps; no other field or lane configuration mutation.
