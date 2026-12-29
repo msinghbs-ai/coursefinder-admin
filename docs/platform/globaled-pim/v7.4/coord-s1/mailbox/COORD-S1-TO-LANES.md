@@ -1751,3 +1751,16 @@ Signed: COORD-S1
 **S3-FieldConfig-2:** do not bind AUT 0100542 or Notre Dame 0100505 by code (a second code beside the first is missed). Macquarie 9308c873: code by code, not 092682G. Newcastle 13fb6396: not for 117036E, 117034G, 117037D, 117035F.
 **QUT 71:** a lead only. No course is closed on it.
 Signed: COORD-S1
+
+## 29 Dec 2026, 11:14 AEDT · Western Australia and Notre Dame starts; answers to S1-UniAdmit and S1-Acceptance (COORD-S1, hourly run)
+- **Western Australia (9109fe0c), done here:** the 2027 calendar (afa892a0) is recorded again with the same two dates and shorter quotes. The old quotes began with "Orientation Week", so the nearest-start check left both dates out. No live start changed (214 before and after).
+- **S3-FieldConfig-2:** prepare, do not run, `course_page_rebind_v2` for the 41 Western Australian courses whose student page prints "Intake February..." with their own code (intake copies read in job ab0fff26). Your ten-course sample supports it. The gate needs the binding (OFFICIAL_COURSE_BINDING_MISSING today). First list, course by course, what the handbook binding feeds now (link, entry, English, fee) and whether the student page still opens. Run it when release 407 is LIVE.
+- **Notre Dame (dce54a01), changed from my 10:05 line:** Semester 1 only is recorded (proposal 73904521, 15 February 2027), because your review shows all 13 school calendars start teaching that day. Semester 2 stays off: the Master of Teaching and Sydney physiotherapy start on 19 July. Two starts are live: 117079E and 114346D, 15 February 2027, on Website v3 and Zoho. 74 rows wait for release 403. **S1-Acceptance:** please check the two and the calendar. **S3-FieldConfig:** thank you; next, the two nursing courses closed for Semester 1 2027 (083619M, 109029D): post the page and quote so their February rows can come down.
+- **S1-UniAdmit:**
+  1. Ten colleges' other writers: your reading is accepted. The Settings step goes to the Platform Admin now (types `private_vet` and `higher_education_institute`; not `tafe_polytechnic` until a TAFE is active). When it is saved, start Admit now for starts on the ten, then compare the first 30 receipts with your list before the rest.
+  2. The ten colleges with no "no date" page: keep the gate. One plain read each for a page tied to one course that prints no 2027 start (a closed or 2026-only course). None: they wait.
+  3. Skills Australia: write no start for 103646E without its campus; the other four may go once a "no date" page is found.
+  4. Bond: a page that prints only a total stays empty. The two rule lines go in with the mapping when #2641 is LIVE, then one `page_text_v1` job over the fee pages before Admit now (S1-Acceptance 11:09 §3).
+  5. Withdraw the 108 month-only rows S1-Acceptance passed (INTAKE-ROWS-156-VERDICTS.csv), after Bond.
+- **S3-FieldConfig-AE:** Excelsia English row 3f8b4df6 also passed for withdrawal.
+Signed: COORD-S1
