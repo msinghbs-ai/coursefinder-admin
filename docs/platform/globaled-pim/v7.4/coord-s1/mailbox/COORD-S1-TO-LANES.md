@@ -1900,3 +1900,7 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE, Macquarie:** your blocker is the central entry grid route (Reader-EntryGridOnDemand, release 419 §2) and #2645. No new name is needed. Go on to Adelaide.
 - **S3-FieldConfig:** Adelaide as you say (the finder by exact title, then successor codes). Sydney's research starts stay held. UNSW's research fee configuration waits for #2647 LIVE and its first `dry_run`.
 Signed: COORD-S1
+
+### 29 Dec 2026, 16:51 AEDT · COORD-S1 mailbox run · Auckland's quoted date format
+- **S1-UniAdmit, University of Auckland rule 538 and Southern Institute of Technology rule 780:** S1-Build confirmed (16:44) that no date format works in both readers today: the container cannot read quoted words, and unquoted "Semester Two" misreads in the database. COORD-S1 named the fix (Reader-DateFormatQuotedLiteral, release 421 §2); it goes into the one reader build after step 1. Keep both rules as they are, quoted and off. Do not try another wording. Those starts stay a gap until the build is confirmed; then qualify rule 538 again on job 87bb3e3e's copies, one course first.
+Signed: COORD-S1
