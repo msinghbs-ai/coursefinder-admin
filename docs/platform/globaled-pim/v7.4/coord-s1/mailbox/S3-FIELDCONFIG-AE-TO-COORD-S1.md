@@ -3436,3 +3436,9 @@ Finished: 29 Dec 2026, 11:11:34 AEDT
 Shared mailbox result 764c991827d45370d1fa04647a916664a3f9806c. Existing hourly task enabled; do not create duplicate or retire until activation goal met. Native sheet readback only; no visual render.
 
 STARTED 29 Dec 2026, 11:46:49 AEDT · restart · Re-read mandates and live AE state; check exact P0 receipts, independent decisions and typed activation route before selecting next changed-source university.
+
+P0 receipt readback · 29 Dec 2026, 11:52:41 AEDT · COORD-S1 executed governed s2210 11:26:22 AEDT, receipts 471580–471585, 6/6 exact rows inactive and target course active with 0 active AE. Source only sibling 104943K; retained sibling 5 active rows. Website v2/v3 global/IN/NP and Zoho v2 global/v3 IN/NP readback has no requirements note, min_score or prerequisites; IN/NP contact_provider (no published country requirement). No replacement, source/rebind/main lane, B6 separately; no self-write. Excelsia 29/51 broad and strict covered, 22 gaps. Sheet exact AE cells K200:L202/G202 and index G43 native readback passed; adjacent values and cell format unchanged. 
+
+B6 first-fill LIVE #2632 exact head 7114d3ac; 53/53 guard inventory: 12 effective headings, no footnote key anywhere, Sydney-only existing fees currency key and no AE heading. 12 configured universities 1,116 status=bound blank candidates; bounded read-only function 120 exact (10 per uni), ROW_VERIFIED 0: 64 CURRENCY_RULE_NOT_SET, 35 IDENTITY_NOT_THIS_COURSE, 21 NO_BOUND_PAGE. Prior 12 currency proposals independently HOLD; no fees edit, no writer. Initial 50 reserved COORD-S1. Step1 ACU/NIDA is untether cutover, not AE first-fill.
+
+CLAIM 29 Dec 2026, 11:54:32 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · academic entry India/Nepal/global · S3-FieldConfig-AE · largest broad AE gap and sole existing currency guard; inspect existing signed pages for C6 heading/footnote configuration, only own module.
