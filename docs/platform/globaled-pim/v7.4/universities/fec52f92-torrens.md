@@ -537,3 +537,5 @@ not_offered=\A(?:Online[[:blank:]]+)?Master of Counselling[[:blank:]]*\|[[:blank
 ```
 
 Both positive copies lack a governed exact identity result for 102916G, so the trial does not qualify a replacement. No live rule change or row withdrawal by this lane.
+
+- **30 Dec 2026, 09:01:52 AEDT · Draft 130 saved on COORD-S1's 08:58 instruction.** The value above is held for independent review. The base selector is still active; the new value is only a draft. Full proof requires an exact candidate identity for the genuinely domestic-only course and review of the five bound courses whose old selector matched.
