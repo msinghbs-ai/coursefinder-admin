@@ -4202,3 +4202,5 @@ PROGRESS 29 Dec 2026, 20:51:58 AEDT · Sydney and Wollongong · 13/13 COORD gove
 CLAIM 29 Dec 2026, 20:52:29 AEDT · Victoria University · bac82321-ded7-4e10-a71d-b18f3ae4d1c7 · English · S3-FieldConfig-EN · residual signed delta; 36 gaps, priority 111 cohort; exact current reasons and retained no-extraction controls.
 
 CLOSED 29 Dec 2026, 20:53:42 AEDT · Victoria University Melbourne · English · 36 gap IDs/pins reasoned, 0 gain; residual fields/text readback, no new P0 beyond earlier 082777E and 111750E; record e90241fab2eb461daf4d447e322451623e7a38ac; sheet 2/2.
+
+CLAIM 29 Dec 2026, 20:53:53 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · English · S3-FieldConfig-EN · 18 gaps, 12 shared signed raw/fields comparisons.
