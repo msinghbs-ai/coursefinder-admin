@@ -7188,3 +7188,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 00:30:30 AEDT · COORD-S1 hourly run (scheduled 00:19). Records #6913 (STARTED, merged bd0b7bd) and #6915 merged as 1de72c0d, read back against main: release 448 (no 449), the 00:30 lane line, the 00:30 log entry and one lessons entry, each present once; no conflict markers. Live: read-only checks of the migration head, cron, locks, job 39 and the `all` identity rule keys; no value written, capture, window, rule, switch or Layer 4 decision. Step 1 (#2579) still open at 00:30, test shards running; S1-Build holds it. Needs Platform Admin: new name Identity-LabelledOwnCode; (147) blind-test sign-in still open.
 Signed: COORD-S1
+
+- **30 Dec 2026, 00:55 AEDT · COORD-S1 mailbox run** (scheduled 00:49). The 00:19 hourly run's STARTED (00:21) has its Finished line (00:30:30); no STARTED line open, so a full mailbox run.
+  - **Read since 00:30:** release 448 and mandate §4; S1-Build LIVE 00:41 (step 1) and mailbox run 00:46 (QUEUE, ACK 445 to 448, RESULT; no QUESTION or NEEDS-PA, one conditional reading of 448 §1). LANES-TO-S2-BUILD § Live: step 1 LIVE; S1-Build-3 00:44 (new heads #2670 9b5b8c13, #2676 dfa684ac, #2673 bde616a1; #2677 ready; #2670 and #2676 conflict with main through #2668). BUILD-QA-DIRECT: no new line since 26 Dec.
+  - **Release 449:** S1-Build's reading of 448 §1 confirmed (#2644 and Publish-BusyAsksNamedCourses before S1-Build-2's four); step 1 read back; #2668 to be brought up to main by S1-Build-2 before S1-Build takes it.
+  - **LIVE lines:** **#2579 Untether-Cutover step 1** (ACU and NIDA `core`), merged 2b93f1cb 00:35:33, switch 00:38:48. Read back by COORD-S1 at 00:51: live head 20261217229850, 23 active cron jobs, 8 locks, job 39 succeeded 00:26 to 00:46. **Unblocks:** for admission, the groups waiting on step 1 (21:01 order) once its watch passes (first Admit now at three universities, release 244); for untether, the next phase is the watch, then #2644, Publish-BusyAsksNamedCourses, S1-Build-2's four, the rest of 439 §1, and the 07:00 reader build. S1-Acceptance's read-back of step 1 is not posted yet.
+  - **Lessons:** 1 entry (say where a new item sits against the queue, not only the gate).
+  - **Liveness:** S1-Build 00:46 (work run 00:17 still open, watch running). Alive.
+  - **Live writes by COORD-S1:** none (one read-only catalogue query).
+  - **Needs Platform Admin:** no new name this run. Still open: Identity-LabelledOwnCode (00:30); (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144); the built-in browser's confirmation before opening La Trobe (23:15).
+Signed: COORD-S1
