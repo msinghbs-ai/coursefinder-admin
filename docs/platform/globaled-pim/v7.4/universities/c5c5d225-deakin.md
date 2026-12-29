@@ -458,3 +458,22 @@ Reclassified seven of the nine cases with dates from a different or unproved cou
 - **085722G:** the official [DUELI guide](https://www.deakin.edu.au/__data/assets/pdf_file/0026/119069/deakin-university-english-language-institute-guide.pdf) names English for Teaching and limits it to Intakes 1 and 9, with 2027 teaching starts 11 January and 8 November. The course code is absent from the guide, the scoped join is unsigned, and the current old binding is an unrelated Graduate Certificate. Hold pending exact registration and signed DUELI date scope. Do not apply the full nine-intake calendar.
 - Website v3 and Zoho v3 for all nine agree: no official URL or intake, only regulatory tuition totals. No 2027 fee or dated start to withdraw for these registrations. Active intakes v22 and draft v23 verified; independent review remains outstanding. Melbourne 105697M March hint down; fee stays pending Layer 4 item 949. Notre Dame 119892D four hints remain visible, review pending.
 - Both AU reports ran (28 reader exceptions, 53 coverage rows). Deakin stayed at 183/236 dated, 53 start gaps; no admission. `11/11` Sheet notes verified and entry tab read. Seven governed direct-first capture requests each used one Firecrawl credit; all request windows closed. Account balance snapshots 39,418 before and 39,411 after; per-run ledger tagged all seven units to first capture request e5027bf8, other six at zero. No AI.
+
+
+### 29 Dec 2026, 13:53:13 AEDT · English changed source scope · CLOSED with blockers
+
+29 Dec 2026, 13:53:13 AEDT · EN Deakin 225/236 scored, 11 prior gaps unchanged. Current 74b8b7f4 seven exact CRICOS 2027 Handbook copies explicitly continuing students only (0101803,079996J,079997G,079999F,088436M,095002A,102878H), no EN entry clause. All seven still active, null URLs, seven retained IELTS overall-only 6/6.5 cite central 93c20b20, which directs to course-specific entry. Never present historical generic score as current applicant minimum without independent lifecycle/EN review; retain rows and registry, do not import other course's bands. Existing main-lane closure review extended to these seven EN IDs; no EN capture, job, draft, switch, admission or gain. Lesson: continuing-student Handbook is not prospective English entry proof.
+
+Source IDs/hashes and final intake dates in the immediately preceding main-lane record; same current signed job, no duplicate capture. Exact active retained rows requested for independent applicability decision only (not withdrawal); all cite `93c20b20-0036-452e-b8fb-23cd5ca37501` (historic signed 47bcd86e, no exact code). Main lane owns closure/links. English owner COORD/S1-Acceptance with existing B6 governed correction; no self-action.
+
+| CRICOS | Course | Retained EN row | Overall/bands | Existing selected evidence |
+|---|---|---|---|---|
+| 0101803 | 6bf826a5-a356-4b06-acf4-4a0a2b4d29de | 1e943ec1-5b41-401f-a6a8-d50df150ccf1 | 6.50 / {} | ea3359f2-6467-4050-9faf-df8a65f07c4c |
+| 079996J | b5afeada-779b-4e51-a7e0-ec431b3d3c91 | 14ada3cc-48fb-448f-967f-7b69c50e8792 | 6.00 / {} | 8964e826-6238-4cd3-ae0d-da4cc02f49ea |
+| 079997G | 4486b7d6-5dc3-4a21-97a4-666730a9fcc9 | 8f0bceb5-df3c-4f89-b693-9334ba1ba63e | 6.00 / {} | 8fdcf917-5886-4ad6-a471-5656794b4b91 |
+| 079999F | dd19dff7-dc02-4a40-b724-d52c89a7abf9 | 2e3cde5c-0d6a-46ce-85f6-4003e985fc08 | 6.00 / {} | 1fa2e1be-0be6-400c-a2f4-f3f088f5925e |
+| 088436M | 56a47b8c-45af-4a86-9552-006fd63ab322 | 86833fac-1a00-4f71-881f-f38d4b693d9f | 6.50 / {} | a995b1e1-3c77-45dd-9743-8d41152fb104 |
+| 095002A | 5033e0e7-f4fa-444f-bf3b-b3ad914b77cf | f925aa34-286c-46b6-8724-797f992ccd8d | 6.00 / {} | c959222b-c240-4765-8be1-e19aeaee649d |
+| 102878H | b70ef62e-e2a4-48a4-a041-6be091366379 | 93835232-94e8-403f-b9ec-ca31eb5d485d | 6.50 / {} | a7e3ef89-a781-4858-a3c2-ab85db9f49d9 |
+
+Native sheet notes L12/H26 readback [{"title":"Deakin 2027","value":true,"neighbours_and_metadata":true,"len":8727},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":8013}]. No visual render or independent consumer recheck by EN.
