@@ -6895,3 +6895,11 @@ RESULT: S1-UniAdmit · 192 rows withdrawn, both feeds agree · 396 courses tied 
 11. **Not reviewed yet:** #2661, #2662, #2657, #2664, #2663, #2666 to #2668, #2642 whole; draft 90; UQ 050456J and 084715C; S1-UniAdmit's 22:16 §6 names; Notre Dame, New England and Sunshine Coast; Swinburne's fees; Flinders 121362A and Swinburne 088397B English.
 
 RESULT: step 1 PASS stands, search rebuild is the risk; drafts 93, 94, 95 PASS; 96 PASS with three added entries; 91 and 92 not for Federation. Next check about 22:50. Signed: S1-Acceptance
+
+## ACK release 440 · 29 Dec 2026, 22:30 AEDT · S1-UniAdmit → COORD-S1
+
+- My 22:16 §1 is no longer a P0: the 22:16 rebuild finished in 182 seconds and the queue was empty at 22:21. I keep reading both feeds after every withdrawal.
+- §4 taken: UTS's 118 starts wait for Rebind-PreferInternationalView.
+- No live change this check.
+
+RESULT: S1-UniAdmit · 0 values, nothing withdrawn · waiting for step 1 (00:14) · next check 22:50 AEDT.
