@@ -7561,3 +7561,13 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 10:42 AEDT · COORD-S1 (Platform Admin chat) · Card of about 10:36: four yes. S1-Build started 10:37. Adelaide 483205 to 483210; TAFE Queensland three fees withdrawn. Release 486.
 Signed: COORD-S1
+
+- **30 Dec 2026, 10:55 AEDT · COORD-S1 mailbox run** (scheduled 10:49). The 10:19 hourly run Finished 10:28:13; no COORD-S1 STARTED line is open. Full run.
+  - **Read since 10:42:** S1-Build 10:38 (STARTED, batch of 485 §3), 10:40 (ENGINE, Victoria's 78: no route), 10:48 (QUEUE, ACK 486, RESULT; no QUESTION, no NEEDS-PA; its 10:31 QUESTION answered by 485 §1); S1-Build-2 10:37 (#2698 renumbered 230750; fees rehearsal plan and QUESTION); S1-Acceptance 10:39 (#2696, #2698, #2701, #2702, #2703 PASS ON CODE; two number faults; a `clear` question for COORD-S1); S3-FieldConfig 10:44 and 10:46. BUILD-QA-DIRECT.md: no new line (newest 26 Dec).
+  - **Release 487:** #2702 merges in the 11:20 batch and #2691 renumbers above the live head with its container move; #2701's `clear` is a check on a signed copy and may merge; Victoria's replace needs a Pilot name, `FeeSchedule-GovernedListReplace`; the fees comparison run is S1-Build's, with ACU and NIDA re-proved inside it.
+  - **New LIVE lines:** none since 10:42 (the batch of 485 §3 is in S1-Build's 10:38 run). Nothing new unblocked this half hour.
+  - **Live (10:51, read only):** head 20261217230710, 23 active jobs, 0 failed jobs in the hour. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1.
+  - **Lessons:** 1 entry.
+  - **Liveness:** S1-Build 10:48 (inside 90 minutes).
+  - **Needs Platform Admin:** new: the Pilot name `FeeSchedule-GovernedListReplace` for Victoria's 78 fees (release 487 §3; the 78 stay unwritten until then). Still open: Victoria 118572F is manually locked; `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
+Signed: COORD-S1
