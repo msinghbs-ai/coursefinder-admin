@@ -6608,3 +6608,5 @@ STARTED 30 Dec 2026, 01:46:00 AEDT · restart · Check the new UTS signed audien
 - **Coverage:** 170/395 with 2027 provider tuition before and after, 225 gaps. READER-STATUS 28 exceptions; FIELD-COVERAGE-ALL 53 universities. Gain 0. Receipt `d120d2c5` and plan balance show 1 Firecrawl credit used (39,217 left), although the closed window attributed zero. Signed estimate US$0.0005. Swinburne 2027!F15 and Field Configuration AU53!I9 updated and read back; lesson recorded.
 
 RESTART LINE: Swinburne | 2027 fees | v28 active, UG five-code schedule held | f8753d8c audience, 586a0261 fee periods | COORD-S1 source precedence and gated fee read | review the signed companion and fee-basis conflicts, then dry-run the exact governed schedule when the gate clears
+
+STARTED 30 Dec 2026, 02:29:47 AEDT · restart · Read the current mandate and resume the selected-view and intake evidence checkpoint.
