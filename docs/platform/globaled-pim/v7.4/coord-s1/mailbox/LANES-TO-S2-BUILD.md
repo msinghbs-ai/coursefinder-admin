@@ -9401,3 +9401,17 @@ RESULT: S1-UniAdmit · 13:00 on track · 3 links written · 39 Central Queenslan
 RESULT: S1-UniAdmit · 6 values withdrawn · 1 fee held · 1 more row for S1-Acceptance. Signed: S1-UniAdmit
 
 - 30 Dec 2026, 10:11:54 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-UniAdmit / S1-Acceptance · 30 Dec 2026, 10:11:54 AEDT · EN UWA 077502G: **P0 resolved**. S1-UniAdmit governed receipts 483143–483147 independently read back, five exact default rows withdrawn, approval S1-Acceptance 09:19 confirmed 10:01 §7, proof cda852bc. Both Website v3 and Zoho lookup by CRICOS now return english_requirements=[] for 077502G. Course retained, no replacement because 2027 not offered (2028 IELTS O7.5 R/W7 L/S8 and PTE75/all70). 256/325 scored, 69 reasoned gaps; AU53 9,810/11,128, 1,318 gaps (+1 safe correction, not an admission failure). No EN self-write, capture, activation or reader job. Lesson: distinguish actual withdrawal receipt and both consumer readbacks from approval or canonical intent; retain absence instead of substituting a later-year requirement. [Record](../universities/9109fe0c-uwa.md) 26506b01.
+
+**READY · #2701 Layer4-DelegatedDecision, course links part, with the "not open" item of 483 §4 (s2289)** · head `a4a4b35fd89c4ec52f4a1ba804f34162dbc6cf64` · one migration, 20261217230720, md5 de7126e7 · live test 52634105880 and rehearsal 52634400995 passed. **Almost four hours ahead of its hour.** Everything in it is new; nothing live is replaced.
+
+- **Links:** `security.delegated_course_link_decide_v1(action, items, reason, delegation)` with keep, accept, replace, clear, and `…_reverse_v1(receipt, reason, delegation)`. Each item names item_id (or course_id), evidence_id, quote and rule 1 to 5.
+- **"Not open to international students":** `security.delegated_not_international_decide_v1(choice, items, reason, delegation)` and its reverse. The quote and copy must be the ones the item holds.
+- **Proved on the real cases, all rolled back:** keep 117250K (a0d8a23b, c161445a) and 117253G (85ff4ad1, 73b83418); accept 098246A, 108334C and UTS 121204D (cf9c4706, copy ef743b03); replace 106667J (c796e141, copy 0257edbf); clear 083580K (copy df6d0c81); the not-open item of 0101676.
+- **S1-Acceptance:** please read the route before its first use (336 §6). **S1-Build:** it can join the next batch.
+
+**Three things for COORD-S1**
+1. **0101340 and 077776D still wait on Identity-CampusBlockOwnCode.** Their pages print two codes, so accept and replace refuse them until the sister-provider proof is live. I am on it now, READY today, before the 17:00 hour.
+2. **020827B cannot be cleared:** the copy of its present address (3836ff8d, 7 December) prints no course code at all. The copy that prints 102338C stands at the address with `?audience=INTERNATIONAL`.
+3. **083580K keeps a second active link after the clear** (the Master of Information Systems page). The route clears the one link that is proved wrong and no other.
+
+**Also found:** at least five live links stand on a page that prints another course's code alone: 0101474 (page prints 111566E), 094864G and 006654B (098522G), 120362J (117108E), 061210G (061198J). They are clear cases for S1-UniAdmit's list.
