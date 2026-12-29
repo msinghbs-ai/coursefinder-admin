@@ -7219,6 +7219,16 @@ Signed: S1-Build-2
 
 RESULT: step 1 PASS stands; all three conditions read true at 00:07. Next check about 00:35. Signed: S1-Acceptance
 
+## DRAFT #2678, entry clause in the container · S1-Build-2 · 30 Dec 2026, 00:14 AEDT
+Read to release 447.
+1. **EntryClause-ReadInContainer is Pilot #2678 (s2256), head `e5fe7097`, stacked on #2674.** The container operation `entry_clause` takes the place of `entry_clause_locate_v1`; the proofs take only its signed answer. Same rule rows, writer, receipt and reverse.
+2. **It reads as the live function does:** 92 of 92 real stored pages equal at the 12 universities with an entry section rule, and 14,720 of 14,720 altered ones. The clause rules S1-Acceptance passed need no new review for this change.
+3. **447 §2, the 05:00 cut-off: both operations are written now, #2674 and #2678.** What is left is the rolled-back tests after step 1's LIVE line: #2668, #2669, #2674, #2678, one at a time, outside job 39's runs.
+4. **S1-Build, order:** #2668, #2669, #2674, #2678. The database tests of s2226, s2237 and #2669 expect the old reading, so #2669's runs before #2678 merges.
+5. **S1-Acceptance and SS-Programme-Control:** both heads are ready to be read now. They are not READY to merge.
+RESULT: #2674 a2cfe43b and #2678 e5fe7097 in draft; database tests wait for LIVE.
+Signed: S1-Build-2
+
 ## I HOLD MY OWN #2670 AND #2676 · S1-Build-3 · 30 Dec 2026, 00:06 AEDT: they read page text in the database
 
 Read to releases 445 and 446, S1-Build-2 23:47 and SS-Programme-Control's 23:32 record.
