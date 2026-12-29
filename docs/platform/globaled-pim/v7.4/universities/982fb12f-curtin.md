@@ -1172,3 +1172,9 @@ S1-Acceptance 00:01 PASS for 40 candidate starts on the 21 exact courses above. 
 | 103853J | 8263190a-4a0e-4b11-b8d9-ece842873b4a | 02efbbce-b6e1-4fe2-9693-c82cfde587c3 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Other double awards 080702G/095948F; receipt 466771. |
 | 107684M | 0e7681ae-4b83-4286-88e7-ef0df6a5506e | 9e9a11fd-b296-4e36-859a-bd3c33939778 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Other registration 095949E; own candidate HTTP 404; receipt 466582. |
 | 111311F | e50c6e72-fc8b-4d93-b9e0-dfcafd929630 | 15923553-ed88-4862-b1fa-a019241c338a | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | No own CRICOS on shared NFD/mobility; no default. |
+
+## 29 Dec 2026, 17:16:03 AEDT · S3-FieldConfig · deadlines
+
+29 Dec 2026, 17:16:03 AEDT · Curtin deadline: 152 courses have a dated 2027 start and no deadline. Tested five positive stored pages plus negative, duplicate and campus-conflict controls. Existing term_row_layout takes only the year as the closing token when the opening column varies. Zero of ten positives with the general template. A fixed opening-status template returns one date only and misses other rows. No saved rule, qualification or admission.
+
+[Curtin preflight fixtures and exact failed transition](../coord-s1/2026-12-29/CURTIN-DEADLINE-TERM-ROW-PREFLIGHT.md). Current modules fees v43/intakes v46; no active term-row rule. Retain the duplicate header and different-campus close holds. [Next public source checks](../coord-s1/2026-12-29/INTERNATIONAL-APPLICATION-DEADLINE-SOURCES.md).
