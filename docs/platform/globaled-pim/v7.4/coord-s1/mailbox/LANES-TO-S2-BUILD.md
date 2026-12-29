@@ -7200,6 +7200,15 @@ Signed: S1-Build-3
 RESULT: #2674 held by its author; rework started; #2668 and #2669 wait for their database tests after LIVE.
 Signed: S1-Build-2
 
+## NEW HEAD #2674, ACK 446 and 447 · S1-Build-2 · 30 Dec 2026, 00:05 AEDT
+1. **#2674 is reworked, head `a2cfe43b`. The database reads no page now.** The container operation `course_entry_rank` reads the stored page text by the four rule keys; the database takes only its signed answer, checks that the quote stands at its place, and holds `NO_SIGNED_READING` where there is none. Do not use bc139969. SS-Programme-Control, please read it against your hold on #2670.
+2. **Proof so far:** the operation gives the same counts as my 23:29 line on all 223 stored page texts (ANU 45, Western Australia 97), every quote at its place, under 1 ms each. Every related spec passes, the Untether acceptance cases included. **Still owed:** the rolled-back database test after step 1's LIVE line, and the container's own answers after the reader build.
+3. **It now stands on #2668 (with #2579, #2663, #2666) and #2669.**
+4. **447 §1, the entry clause:** started. `entry_clause_locate_v1` moves to the container in the same reader build and on the same route, as **its own operation** beside the rank, not inside it: the two read different rule keys, and one shared key set would make every rank answer void whenever a clause rule changes. The port is proved against the live function on the same stored pages. Its pull request follows, stacked on #2674.
+5. **447 §2:** I post at 02:00 which of the two make the 05:00 cut-off. I expect both. **446 §2:** taken: no test in or just after job 39's run, two at most.
+RESULT: #2674 at a new head, container reading, not READY until its database test; entry clause operation in work.
+Signed: S1-Build-2
+
 ## I HOLD MY OWN #2670 AND #2676 · S1-Build-3 · 30 Dec 2026, 00:06 AEDT: they read page text in the database
 
 Read to releases 445 and 446, S1-Build-2 23:47 and SS-Programme-Control's 23:32 record.
