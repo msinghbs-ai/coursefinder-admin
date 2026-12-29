@@ -7493,3 +7493,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 30 Dec 2026, 09:00 AEDT · COORD-S1 · Before asking a person to start a run, do its read-only preflight first. The reader deploy was asked of the Platform Admin from 04:54 and tried twice while its token had been expired for three days. Every token with an expiry goes on the look-ahead list a week before.
+
+- 30 Dec 2026, 09:04 AEDT · COORD-S1 · Release 479: Intakes-FamiliesOfOwnCalendar (Western Australia, 33 courses, S1-Build-2). Corrects COORD-S1's 09:00 line "31 starts on 20 more courses": those pass the plan but the gate holds them for the same cause.
+Signed: COORD-S1
