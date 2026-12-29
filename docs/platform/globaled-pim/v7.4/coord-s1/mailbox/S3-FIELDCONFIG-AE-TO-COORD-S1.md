@@ -3730,3 +3730,5 @@ HANDED-ON 30 Dec 2026, 01:07:59 AEDT · Curtin negative scope result; no new qua
 - **Finished:** 30 Dec 2026, 01:13:40 AEDT
 
 - **STARTED 30 Dec 2026, 01:46:27 AEDT · restart · academic entry only: reread mandates/coordination and live acceptance gate, UWA/ANU rank wording then next eligible reader proof (India, Nepal and global separate).**
+
+- **30 Dec 2026, 01:48:48 AEDT · CLAIM · UWA academic entry rank wording (release 443 §1; prior CLOSED reasons unchanged), IN/NP/global separate.** Read 452 §2 and acceptance 01:30 HOLD on #2674/#2673/#2670; UTS unchanged report 01:34 awaits independent receipt decision, fee gate still held. No draft save, capture, live test, bulk read or admission until permitted; exact stored evidence point checks only.
