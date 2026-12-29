@@ -772,3 +772,18 @@ Current selected job a915e1b8-7e33-430c-989d-609ca17647a5, current ab625ae58695,
 | 119283G | e4a5bfd9-4d79-4929-b545-c244e8d09a8a | 04c53137-2ee9-4763-b86b-d41fc4d650a6 | 6.50 / 6.5 / 6 | 88a2712e-79fc-4f9e-a70f-d943f4ac9a98 / a1be5b3d6221c5917471d99be8bdf3315783270f19466d4f1c666102921eabba |
 
 Controls 115736D,115811J (O7/all6),115826B,115735E,115820H. No typed qualification or new decision to withdraw valid overall, no activation, no receipts. Native register readback [{"title":"Adelaide 2027","row":17,"col":6,"value":true,"cellMeta":true,"adjacentRange":true},{"title":"Field Configuration AU53","row":5,"col":8,"value":true,"cellMeta":true,"adjacentRange":true}]; historical baseline counts preserved; explicit live count in note. No visual render.
+
+## AE level-only whole-table proposal · 29 Dec 2026, 23:59:23 AEDT
+
+COORD 23:15 order and `coord-s1/2026-12-29/INDIA-NEPAL-HELD-NOT-SHOWN-2310.md` §1: six sampled bachelor courses showed no India mark despite two held active rows; 202 bachelor/honours possible scope, not a count of proven fills. Fresh mandated broad coverage 499 active / 272 gaps, 227 any covered. No strict/row state reread during quiet; prior 273 strict gaps retained.
+
+Official PDF `4d15ff28-5bb9-4205-a6b7-60239ac7f91f`, SHA `f32f12d227ba2792b67654c163f21d2cf2f2f53be19fa8e085a8470b42b991c1`, prior signed nontruncated page_text `1c5748a2-5928-4f7e-ab35-e63c26f9983b`; official companion 5a8830ed / dcbc789b. Existing exact keys and scores from this record's prior signed readback, null level from COORD's fresh audit. Propose only study-level metadata correction on existing rows, not a replacement table or status change. Use actual governed accepted undergraduate level encoding (confirm with resolver and current row readback after LIVE):
+
+| Existing row | Country / printed qualification | Value | Proposed field | Constraint |
+|---|---|---|---|---|
+| a596aab0 | IN All India Senior School Certificate / Indian School Certificate | 70% | null level → undergraduate | best four approved subjects; exact programme requirements precede |
+| b0e6319e | IN acceptable State Board Standard XII | 80% | null level → undergraduate | best four approved subjects; exact programme requirements precede |
+| e8bd3c1e | NP NEB | See Note B, no numeric score | unchanged | completion plus appropriate SAT/ACT/AP; AER-RowNoteReference required, no NEB-alone direct entry |
+| no active global typed rows in prior register | IB Diploma / UK GCE | 25 / 7 respectively | unchanged | separate qualification and scale, GCE three A or two A plus AS half weight; A5/B4/C3/D2/E1; no India transfer |
+
+Keep proposed be1b1a92/13fcab01 collapsed labels inactive/proposed. Existing mapping 95efba51 v1 trial and entry draft v22 unchanged. Historical typed 7f6e6035 output collapsed qualifications; newer source job 3dc6f9db NOT_PROVEN. No evidence that a study-level correction alone opens all 202. Acceptance: recalc resolver on named bachelor own-course controls (115678J, 115684M, 115731J, 115755A), preserve their differing exact course overrides, check 119283G (one-year APAC Honours) as negative and 115807E prior qualification negative; no provider floor supersedes course criteria. Read both India and Nepal (NP unchanged), global unchanged, PG/VET negative; compare exact before/after rows/receipts and Website + Zoho student country. Existing scope/identity protections apply. No reader job, write, capture or promotion during quiet. Independent acceptance decides exact level code and writer route after LIVE.
