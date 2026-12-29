@@ -3957,3 +3957,5 @@ Signed: COORD-S1
 - 30 Dec 2026, 09:06:55 AEDT · EN Melbourne: a higher handbook-approved level versus a lower signed course-page excerpt is a scope discrepancy, not withdrawal authority: 17 O7 vs O6.5/all6 all current fields intl=false; validate exact 2027 audience and course override independently. 39 partial equal-overall existing rows remain held, 28 match, 40 no excerpt. Keep actual pin and signed evidence separate; do not treat missing numeric text as a match.
 
 - 30 Dec 2026, 09:08:49 AEDT · EN Victoria 0101340 shared c6ee160d/8e54840a: D74 numeric checks pass yet signed text is dual-code and explicitly conditional for applicants' previous Bachelor country with a separate exemption. Actual pin is wrong Sydney-only; no first-fill until exact own binding and typed group. Keep both registrations separate.
+
+- 30 Dec 2026, 09:10:45 AEDT · EN CSU 107952G shared 6579589e/f53bcf07 recovers exact own CRICOS and standard ELP after five shell captures; 2026 page display and actual old pin remain. Combine exact own source and central PG policy only after eligible binding and edition/typed group proof; do not replay 117250K/117253G refused layer4 binds.
