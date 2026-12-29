@@ -4606,3 +4606,5 @@ CLAIM 30 Dec 2026, 09:03:52 AEDT · The University of Melbourne · de6d32b0-f91b
 - CLAIM 30 Dec 2026, 09:12:35 AEDT · UWA 9109fe0c | English | next retained IELTS default scope audit; stored signed results only, no writer.
 
 - CLOSED 30 Dec 2026, 09:14:01 AEDT · UWA | English | 257/325, 68 gaps; 87 retained IELTS screen, P0 077502G higher named requirements and unavailable 2027, five general-policy groups both feeds, independent disposition requested. Record adbe0c8f; lesson 3e14e041; shared 9053852d; sheet L12/H28 {"targets":[{"target":true,"title":"Field Configuration AU53","r":27,"c":7,"match":true},{"target":true,"title":"UWA 2027","r":11,"c":11,"match":true}],"neighbors":3,"neighbors_match":true}. No new reader/capture/write/qualification/activation; all existing reasons retained.
+
+- CLAIM 30 Dec 2026, 09:14:30 AEDT · Central Queensland f02d9d9b | English | next retained-default audit and observed shared 102338C signed result; no new capture/writer.
