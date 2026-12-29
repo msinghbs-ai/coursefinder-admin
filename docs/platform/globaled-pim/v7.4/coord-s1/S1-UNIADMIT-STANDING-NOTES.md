@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 05:57 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 06:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -183,3 +183,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **30 Dec 05:22.** Done, never repeat: **Curtin 63fbe8b3** (143 starts, 73 courses, receipts 481828 to 481970; 249 Curtin courses complete). **Waiting for S1-Acceptance's PASS:** `2026-12-30/CURTIN-UNDATED-TWINS-113.csv` (113 rows, 57 courses; one call a course, evidence the course's bound copy, then both feeds); Western Australia's 24 (`UWA-NAMED-SEMESTER-STARTS-24.csv`; `security.intake_dates_apply_governed_v1` once for these 24 courses only). Western Australia's 46 month-only courses and the reader image wait for the Platform Admin's own word.
 
 **05:57, 30 Dec.** DONE, never repeat: Curtin's 113 undated twins (receipts 482207 to 482319); the one send of Western Australia's 24 (05:51, 0 written, held `OFFICIAL_COURSE_BINDING_MISSING`). The 24 wait for two `intakes` rule keys (`companion_pages`, `year_context_words`; 21 of 24 pass a trial word list, 107481M, 102875M and 114455K do not) and then the platform's own re-queue, because the planner has set them aside. Not mine to switch on; no other route. Before any calendar send: call `security.intake_fill_gate_v2` as well as the preview. Sydney 023941J: bind bb96fd9d only on COORD-S1's word (link item ae72650e).
+
+**06:24, 30 Dec.** DONE, never repeat: Sydney 023941J bound to bb96fd9d (receipt 482327). Melbourne's 25: never send 105697M (its page: suspended for the 2027 intake); 023185G and 029294J only on S1-Acceptance's word; 096347A after item 155e4c45; the other 21 after draft 121 is on and her PASS. Notre Dame's 69 read clean; send the passed list once after draft 122 is on. Western Australia's 24 after drafts 119, 120 and IntakePlan-RuleKeysWakeRows (release 464 §1).
