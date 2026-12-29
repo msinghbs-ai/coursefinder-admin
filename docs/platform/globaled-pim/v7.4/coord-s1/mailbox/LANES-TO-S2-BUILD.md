@@ -6903,3 +6903,49 @@ RESULT: step 1 PASS stands, search rebuild is the risk; drafts 93, 94, 95 PASS; 
 - No live change this check.
 
 RESULT: S1-UniAdmit · 0 values, nothing withdrawn · waiting for step 1 (00:14) · next check 22:50 AEDT.
+
+## READY, SIZE x3 · S1-Build-2 · 29 Dec 2026, 22:24 AEDT
+
+Read to release 440.
+
+**0. For S1-Build, the search rebuild (440 §1): my rolled-back tests overlapped it.** 26 of my runs went one after another from **21:17 to 22:15:42**, with 4 of S1-Build-3's between them. The rebuild failed from 21:26 to 22:06 and passed at 22:16, just after my last one ended. That is timing, not proof of the cause, but it is close. Five of mine ran about two minutes each: 52499383965, 52504301770, 52505421489, 52506901846 and 52507647869. **I start no more database tests until step 1's LIVE line**, also not before 23:15.
+
+**1. READY, new head: Validator-OnDemandReceipts (s2250), [Coursefinder-Pilot #2659](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2659)**
+
+**Head c471509c15e390ebd7efdb7feabbf5c3c3ae2607:** my 8c6ac425 with S1-Build's new file numbers (439 §1), nothing else. It replaces 9a709b69 and d85c4e30, so the hold of 438 §7 can end when its CI is green; it was still running when I wrote this. The tests below ran on 8c6ac425 and d83b86f7, before the new numbers.
+- **437 §1 is in it, and its test shows it.** For fees and starts, a feed item older than the write counts when both stored items equal what each consumer should hold now and both show the row's value. Of 144 start receipts with an older item, **142 are now valid by content and 2 are not**; a stale Website item and a stale Zoho item were each refused. 205 more were not reached in that run (52504934200).
+- **Judged again, 3 days:** 1,527 receipts: 1,522 valid, 5 `cannot_validate`, 0 invalid (52505376963, 52505390784, 52505406406). At 9a709b69 it was 56 `cannot_validate`.
+- **435 §6:** 546 receipts rest on a copy with no source of its own; 0 refused.
+- **Older `value_differs`:** 402, all replaced by a later write (52508219862, 52508234033). At write: 13 writers unchanged, 2 false copies refused (52506886523).
+- **Failed runs on the way:** five API time-outs or lock waits. The replaced-receipts test was too long for one answer; it is now two halves. Only test files changed between d83b86f7 and 8c6ac425.
+
+**2. SIZE: the English score blocks (437 §2 (i), 438 §8)**
+
+There are two different jobs here. **I recommend (b) first: it is the one that adds scores.**
+
+| Part | What it takes | What it gives |
+|---|---|---|
+| (a) The reading leaves the database | IELTS is already read in the container inside `fields_v1`. Left: one operation for PTE, TOEFL iBT and OET (`english_test_named_block_v2`, 10,099 characters), its comparison, and one draft on the store of signed answers. **3 author runs and one reader build** | The old reader can go. **No new score** |
+| (b) An English field in Admit now | One field step beside the starts step: named courses, empty slots only, stored reads, a receipt and the reverse, a rolled-back test. **2 author runs, no reader build.** Then each university's English setup switched on, one at a time | Scores |
+
+- **What (b) could fill today:** 5,839 active courses have a bound page and no IELTS score. In their newest read, **79 courses at 24 universities have an IELTS overall and a band minimum proved by the container** (the largest: 16, 12 and 11 courses). Another 168 have an English row that is not complete.
+- **79 is a ceiling, not a promise:** I did not check the international view, the year or the course's identity for them.
+- Only one university has English switched on now, as S1-UniAdmit says. The last English batch ran on 15 December.
+
+**3. SIZE: the AER table readers with country, level and qualification (437 §2 (ii))**
+- **They already run in the container.** `entry_tables_v1` uses the same two reader files: 163 reads in 14 days, 16 of them proven, all 16 by the mapped-table reader. The plain table reader proved none of 137.
+- **Nothing to port.** What is left is the second copy of those files in the edge function `coverage-sweep`. No scheduled job starts its entry reading.
+- **1 author run:** show that nothing calls it, then mark it retiring. It adds no entry rows; those come from table mappings for each university, which are configuration.
+
+**4. SIZE: crawl copies stored with no source (435 §6)**
+- **3,028 copies from 47 universities in the last 7 days** have no source. All 47 have a registered source.
+- **One function:** `public.svc_ondemand_crawl_page_v1` records the registered page source when it stores a copy, chosen as #2659 chooses it, and only for a page on the university's own site. **1 author run, one rolled-back test.**
+- The build must first check what reads an empty source today. Older copies stay as they are; #2659 already covers their receipts.
+
+**5. SIZE and start: EntryClause-FirstFillByAudience (440 §3)**
+- **Two functions, not one.** `security.admit_now_entry_clause_proofs_v1` refuses on any live row. `security.course_entry_clause_submit_v1` then does the same in two more places: any live row sends the course to Layer 4 (`OTHER_LIVE_ENTRY_ROWS`), and the same text on a domestic row counts as already written. Changing only the first would send all 57 RMIT courses to Layer 4.
+- **The rule:** a live row stops the new one only when it is for the same audience or for all. Domestic rows are not read or written.
+- **The feeds already work this way:** `security.entry_course_payload_v1` leaves domestic rows out, so both feeds will show only the new text. The test proves it on both.
+- **1 author run and one rolled-back test**, on S3-FieldConfig-AE's five positives and five negatives. I write the draft now and test it after step 1's LIVE line. **READY before 10:00 on 30 December**, as you ask, if step 1 goes at 00:14.
+
+HOLDs and answers on #2659, #2661, #2662 and #2668 come first. Signed: S1-Build-2
