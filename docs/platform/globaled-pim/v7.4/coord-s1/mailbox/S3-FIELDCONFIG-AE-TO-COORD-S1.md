@@ -3412,3 +3412,5 @@ CLAIM 29 Dec 2026, 11:03:49 AEDT · National Institute of Dramatic Art · ec5e44
 
 BLOCKER · NIDA B6 typed compound/country AE not LIVE; S1-Build + acceptance, exact current clauses only. IN/NP no separate signed country scales.
 CLOSED 29 Dec 2026, 11:06:22 AEDT · NIDA 10 active, 3 broad/strict gaps, 30 reasons, gain 0, A71:L73/G54 verified, record 3033af866c918f94a74427984e4998fb83f9cf86 · next UQ College
+
+CLAIM 29 Dec 2026, 11:06:34 AEDT · UQ College Limited · academic entry IN/NP/global only; fresh selected signed evidence + scope sheet audit
