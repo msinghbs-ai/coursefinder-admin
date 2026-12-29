@@ -29,10 +29,11 @@ His own account or sign-in, Settings under his sign-in, a screen by name, spend 
 ## 5. Never
 Work around a refused action, a gate, a limit, robots or a writer's refusal; split or repeat a call to get past a check; act under his sign-in; write values by hand-run SQL; switch on without S1-Acceptance's PASS; run the reader deploy, the build confirm or the cutover; touch coursefinder-demo. Edith Cowan's /degrees-elements/ is closed. No heavy read in minutes 6 to 9 of each ten (job 39).
 
-## 6. State (30 Dec 2026, 05:05)
-- **Open questions to him:** (a) Victoria 103254K's two starts; (b) DescriptionWithdraw-Delegated, 38 descriptions; (c) AdmitLinks-RetireForeignSecondLink and a route to take wrong links down; (d) Canberra's 23 rows in one call (asked 02:03); (e) ReaderGate-CountsOwnRoutes; (f) the monthly compute ceiling 150 to 500 (asked 01:14); (g) the reader image deploy (asked 05:10); (h) listing Western Australia for month-only starts, 46 courses (asked 05:10); Melbourne's four and Adelaide's six rows approved by a person.
-- **Told to him:** every module working by Friday 1 January; confirm line about 07:00 on 30 December, later if the image is; Western Australia next; India and Nepal marks reported once students see them.
-- **Scoreboard 05:04:** basics 5,281; link 8,390; fee 6,447; start 6,430; English 9,822; entry 5,510; description 6,951; student view 5,431, 8,849, 2,279. On 21 December, of 11,384: 4,878; 7,793; 6,556; 6,379; 10,288; 5,666; 6,285.
-- **One value short:** start only 868 (RMIT 63 and Melbourne 17 have no fixed date), fee only 997 (Torrens, Edith Cowan and others print no 2027 fee; UNSW 136 waits for #2647; Bond 121 for the new image).
+## 6. State (30 Dec 2026, 06:14)
+- **Open questions to him:** (a) Victoria 103254K's two starts; (b) DescriptionWithdraw-Delegated, 38 descriptions; (c) AdmitLinks-RetireForeignSecondLink and a route to take wrong links down; (d) Canberra's 23 rows in one call (asked 02:03, 05:10); (e) ReaderGate-CountsOwnRoutes; (f) the monthly compute ceiling 150 to 500 (asked 01:14); (g) the reader image deploy (asked 05:10); (h) listing Western Australia for month-only starts, 46 courses (asked 05:10; Flinders will need the same after its own test); Melbourne's four and Adelaide's six rows approved by a person.
+- **Told to him:** every module working by Friday 1 January; confirm line about 07:00 on 30 December, later if the image is; Notre Dame, Melbourne and Western Australia next; India and Nepal marks reported once students see them.
+- **To pick up at 06:55:** S1-Acceptance's word on drafts 122, 121, 119 and 120: switch on what she passed, then S1-UniAdmit sends. Count by the live feed, not by the plan. The look-ahead audit is due.
+- **Scoreboard 06:00:** basics 5,281; link 8,390; fee 6,447; start 6,432; English 9,822; entry 5,510; description 6,951; student view 5,431, 8,849, 2,279. On 21 December, of 11,384: 4,878; 7,793; 6,556; 6,379; 10,288; 5,666; 6,285.
+- **One value short:** start only 868 (about 113 have no fixed date: RMIT 63, Deakin 17, Melbourne 17, Monash 16), fee only 999 (Torrens, Edith Cowan and others print no 2027 fee; UNSW 136 waits for #2647; Bond 121 for the new image).
 - **Module map:** artifact 8c2fab3f-f17e-4f1e-b524-72b35d409aa3, file /home/claude/v743-map/index.html.
 Signed: COORD-S1
