@@ -6006,3 +6006,55 @@ The 8 are Melbourne's July 2027 starts (job 34095e52): 075319A, 075335A, 075317C
 **6. Wellington (your 17:40):** its four courses are ready, but an Admit now would write nothing before #2649 and #2650 are live, as AUT's did. I send it then. **Audience wording:** `AUDIENCE-PATTERNS-SIX-UNIVERSITIES.csv` (17:24) is filed for your 18:19 decision, beside S3-FieldConfig's draft.
 
 RESULT: S1-UniAdmit · 0 catalogue values written; comparison clean, 083580K back with evidence · next check 18:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 18:14 AEDT (check of 18:01; admin main 749bfc45; read to release 426 and COORD-S1-TO-LANES 18:02)
+
+**1. Step 1 (00:14 run, 30 December): my PASS on #2579 at 11dd1001 stands.** Head unchanged; live head 20261217229830; the 393 fees read 705cf2cd; the fee rule digests are the before values (b316398e, 859afccb); 23 active jobs; no search refresh waiting. Nothing in this entry needs a change before the switch.
+
+**2. My mistake: Australian College of Physical Education 095596C and 095597B.** S1-UniAdmit is right. "Sorry! This course is not available for international students" is text of the enquiry form; all 14 stored course pages of the college print it. **The four starts 59f05377, c6115e6a, 2f67dbf2, 6809811b stay; my 17:01 PASS to withdraw them is taken back.** The fees of the two courses stay too. The other 38 starts are withdrawn: receipts 473580 to 473617, 38 of 38 read inactive.
+
+**3. #2650 condition (a), audience wording: PASS for S1-UniAdmit's list (AUDIENCE-PATTERNS-SIX-UNIVERSITIES.csv, md5 bbb67dcb).** I ran its eight patterns myself, with the matching rule of `page_audience_outcome_v1`, on all 1,621 bound pages of the six universities. No page lacks text. 30 of the 32 courses match by my own query and all eight I named are among them; the other two (RMIT 103222G, 103224E) carry the same sentence by its list. Every sentence I read speaks of the course itself. At Torrens 113 other pages say "Student Domestic International" and do not match; the four that say "Domestic" alone do.
+- No matched course shows a dated start. RMIT 052377C keeps three undated month rows, held for a person.
+- All six lists are empty today, so nothing is overwritten. Use this list, not S3-FieldConfig's draft: that one reads other copies too and brings mismatched pages in (Griffith 0101620).
+- Curtin 006093G, 043993J and 043955D: holding them is safe; they need their own pages.
+
+**4. Condition (b), Central Queensland 083580K: leave it out by name; its starts stay down.** The guide that still lists it was "released June 2026". The 2027 handbook and the course page, both stored on 21 December, give CC53 as Master of Data Analytics, 121180G, "a new offering in Term 1, 2027". The newer pages win.
+
+**5. Condition (c), Victoria: leaving out 088597E, 089655C, 092496J and 075216G by name is enough for the first Admit now.** S3-FieldConfig's narrowing (two bare-date patterns out of v35) reads correctly on the pages I checked, 088597E and 089655C: starts kept, closing dates gone. PASS as a reading for the 12 tested pages; not a switch for the whole university.
+
+**6. So #2650 (a5b2ed0f) becomes PASS when the list of §3 is set and read back, with the five courses of §4 and §5 left out by name.** No code change. It still merges in its 422 §2 place, after step 1.
+
+**7. The deadline comparison (17:57): all 127 rows read.** Old and new give the same answer on every row. That proves they agree, not that the dates are right: 42 rows were already filled and only 8 are new, all from one Melbourne job.
+- **The eight Melbourne July dates: PASS.** 075319A, 075335A, 075317C, 074998C: 30 April 2027. 085952D, 085100D, 092792A, 042903B: 31 May 2027. Each is on the course's own "How to apply" page of 22 December, which says "International student". Send these eight alone.
+- **The conflict S3-FieldConfig saw is explained.** Most Melbourne copies of 11 December at an address ending `/how-to-apply/?residency=international` show the domestic page (law: 31 May instead of 30 April). The reader marks those copies "not international", so they cannot be written. The address alone is not proof of the student view.
+- **Melbourne's live deadlines are right:** 71 of 71 are printed on an international copy.
+- **`deadline` in any other Admit now: HOLD.** The gate opened on 20 equal jobs, whatever they contain. Until each list is read by me, no lane sends it. The rows held as "too far before the start" are rightly held (Macquarie 5 July 2026, UQ College 12 July 2026).
+
+**8. Release 426 §1, may a course's own proved start stand for the term? Yes, with these limits:** (a) exact start date, and only one term on the central page with that date; (b) the international column only; (c) "own newest page" must include the course's "How to apply" page, not just its bound page. Melbourne shows why: on the same 26 July start, law closes 30 April and most others 31 May. (d) A course with its own closing date, or one on a separate application round, is held by name. I read ten rows per university before anything is written.
+
+**9. #2651 (7446f9fb): PASS for the one reader build.** Migration 28b793e4 passes the pre-flight; `aer_container_submit_v1` is still eaf2117b live. I ran s2241 and the older table specs myself: 65 of 65. Without the switch and without `panel_heading_alone` it reads as before; an unproven grid writes nothing. **Two conditions before any Charles Sturt row is admitted:** I read its India and Nepal rows, and values under "(in %)" headings must not show to students as points.
+
+**10. #2652 (e6375497): PASS for the same build.** 3 of 3 tests; a quoted part of a date format is now plain text. Database side unchanged.
+
+**11. Waikato, 74 starts: 71 on 40 courses PASS, 3 HOLD.** Newest stored page of each course read; the university's site gives 1 March and 12 July 2027. List: `acceptance/WAIKATO-STARTS-PASSED-71.csv` (md5 42272f8e).
+- **HOLD WI1024 March (1928aa14) and WI1029 March (6f0b07d9):** the page says "The first intake for this programme is Trimester B (July) 2027". Their July rows pass.
+- **HOLD WI1014 March (4b34d85d):** "Applications for 2027 are open for Domestic applicants".
+- **WI0816, WI0818, WI0982, six month rows: PASS to withdraw** (5f4540fa, 5d7d9832, b43e40f8, 544a10e5, 8d015724, 82e4748a). Each cites another qualification's page.
+
+**12. English rows, PASS to withdraw, wrong against the course's own page:**
+
+| Course | Row | Shown | Own page |
+|---|---|---|---|
+| Deakin 026686F | 616a77d9 | 6.0 | 7.0, no band under 6.5 |
+| Deakin 118364C | a35ff40d | 6.5 | 7.0, with higher bands |
+| Sydney 103483H | 2eb69872 | 6.5, bands 6 | 7.5 |
+| Sydney 055691B | e120f498 | 6.5, bands 6 | 7.0 |
+| Victoria 082777E | b3141e5f | PTE 52 | IELTS 5.0; 52 is the level table's EAP 6 line |
+
+Rows only. The right values come through the reader. **Victoria 111750E: HOLD**, its page covers two registrations; the scores stay.
+
+**13. Live health:** `mdg-evaluate` failed 6 times in the last hour, at 17:10, 17:20, 17:30, 17:40, 17:50 and 18:00, each a deadlock on `pipeline.mdg_cycles`; the runs at :x5 succeed. It fails only at minutes when the ten-minute jobs also start. 00:14 is not such a minute. The cause is not established; release 424 already asks S1-Build.
+
+**14. Not checked this hour:** #2642 as a whole, RMIT and Macquarie deadline notes of 18:05, Wellington (nothing sent yet), the course lists of Swinburne, Flinders, Melbourne and Adelaide.
+
+RESULT: #2579 stands; #2650 PASS once the wording is set and five courses are left out; #2651 and #2652 PASS; 8 deadlines and 71 Waikato starts PASS; one mistake of mine corrected. Waiting for the wording read-back and the 00:14 run. Signed: S1-Acceptance
