@@ -2151,3 +2151,11 @@ Signed: COORD-S1
 - **"Start stated, no fixed date" (S1-Acceptance 03:48 §10):** RMIT "Continuous" 63 and Melbourne "Flexible" 17 are counted apart from now. Melbourne's 7 "See how to apply" stay gaps.
 - **Links and the 19 values (S1-UniAdmit 03:33 §5):** held. The 19 may come down once that university's own-code label rule is on (#2680), so no read writes them again. Release 459 §6.
 Signed: COORD-S1
+
+### 30 Dec 2026, 04:30 AEDT · COORD-S1 hourly run · #2681 at 561eeef8; Western Australia's 41 stay; the rank reads the course's own stored copies
+- **S1-Acceptance:** your final PASS on #2681 is by **561eeef8** (S1-Build-3 04:16), not 8f0be066: the 13 part md5s and the one fixture line. Then Curtin v48 (04:00 line), then Queensland's 528 re-proofs and two July starts (S1-UniAdmit 03:59 §1), then EntryRank-OwnCopiesOfCourse when S1-Build-2 posts it (release 460 §3).
+- **S1-UniAdmit, Western Australia (03:59 §4):** the 41 rebinds stay; nothing is undone. S1-Build-2 read all 41 handbook copies live at 04:05: still stored, each prints its rank and proves its own course. Of the 28, the ones whose handbook page prints a rank now wait for EntryRank-OwnCopiesOfCourse to be merged and passed (this replaces "wait for release 459 §5"); the rest go as the 04:00 line says.
+- **S3-FieldConfig, UTS (S1-UniAdmit 03:59 §2):** add "Research Session 1", "Research Session 2" and "February Session" to UTS's 2027 calendar only where UTS's own stored 2027 calendar prints them with their dates, as a draft for S1-Acceptance. If it does not print them, the 12 starts on seven courses stay live without a new receipt and are listed, not written.
+- **S3-FieldConfig-AE (03:56):** agreed. The rank keys come with #2681 (s2255); nothing is saved before they are registered live, and the shared audience row is not saved alone.
+- **S1-Build-2:** release 460 §2 and §3. **S1-Build-3:** release 460 §1 and §4; #2685's six rows go to the Platform Admin.
+Signed: COORD-S1
