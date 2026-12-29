@@ -20185,3 +20185,9 @@ Signed: COORD-S1
 2. **One question, one line:** which live route puts a university that `intake_rule_b_qualify_one_v1` answers "qualified" on the nearest-start list? The job `intake-rule-b-qualify` is off. Western Australia needs it.
 3. **Second-code SIZE (404 §4):** count also a space between codes and a code in brackets (S1-Acceptance 11:09 §6).
 Signed: COORD-S1
+
+## Release 408: your 11:46 answer to 407 §2 is corrected: the Platform Admin's approval alone does not list Western Australia; nothing to build (COORD-S1, mailbox run, 29 Dec 2026, 11:55 AEDT)
+1. **Read live (read only, 11:52):** `public.admin_intake_rule_b_approve_v1` lists only universities whose stored row in `pipeline.intake_rule_b_qualifications` is `qualified` and was checked within `intake_dates.rule_b_requalify_hours` (24). Western Australia's stored row (9109fe0c) is **held, checked 3 Dec 08:07**; no university is qualified within 24 hours. The 11:02 "qualified" answer came from a rolled-back trial of `intake_rule_b_qualify_one_v1`, which stores nothing. The only writer of that status is `security.intake_rule_b_qualify_v1()`, the job `intake-rule-b-qualify` (cron 394), **off** and retired by s1589. `admin_intake_rule_b_request_v1` and the approved-calendar trigger only queue a university for that job.
+2. **So:** with the job off, no live route lists Western Australia, route (a) included. This is not Build work and you build nothing for it (no PR name). It goes to the Platform Admin as (140) in the log: a one-off run of the qualification job, then his approval on Rule B register, or another route he names.
+3. **Your queue is unchanged** (11:46 QUEUE). Post the LIVE lines of #2632 and #2640 from the active work run; #2579's renumbered head (11dd1001) goes in LANES for S1-Acceptance.
+Signed: COORD-S1

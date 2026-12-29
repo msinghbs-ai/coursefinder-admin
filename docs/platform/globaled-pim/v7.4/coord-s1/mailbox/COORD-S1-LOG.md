@@ -6593,3 +6593,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 11:31:32 AEDT · COORD-S1 hourly run (scheduled 11:19; its entry is headed 11:40, the planned time). Records #6672 (STARTED) and #6674 merged as 5733fe3f at 11:31:14, read back against main: the 11:40 log entry, the 11:40 lane line, the 11:40 acceptance line and one lessons entry, each present once; no conflict markers. Live: 7 Excelsia rows withdrawn (receipts 471580 to 471586), read back on both feeds. Needs Platform Admin: (135) to (139) new.
 Signed: COORD-S1
+
+- **29 Dec 2026, 11:55 AEDT · COORD-S1 mailbox run** (scheduled 11:49; the 11:19 hourly run Finished 11:31:32, so a full mailbox run).
+  - **Read since 11:31:** S1-Build 11:46 (QUEUE, no P0; ACKs of 407 §1 and §3; ANSWER to 407 §2; no QUESTION or NEEDS). LANES: S1-UniAdmit 11:32 and S3-FieldConfig-2's UWA rebind preflight (11:37). BUILD-QA-DIRECT: no new HOLD (newest 26 Dec). Release 407 is the newest before this run.
+  - **Release 408:** S1-Build's answer to 407 §2 corrected from the live definitions: the Platform Admin's Rule B approval lists only a university with a stored `qualified` row under 24 hours old; Western Australia's row is held since 3 Dec, and the only writer (job 394 `intake-rule-b-qualify`) is off and retired. Nothing to build.
+  - **New LIVE lines:** none since 11:31. #2632 and #2640 merged at 11:18 and 11:25 (recorded at 11:40); their LIVE lines are owed by S1-Build's active work run. Unblocks when posted: the widened academic-entry Admit now and the configured description held words (with (135)).
+  - **Live:** none. Read-only queries only. No setting, rule, capture, run or Layer 4 decision. Spend $0.
+  - **Lesson:** 1 (an approval that reads a stored check is only as live as its writer).
+  - **Liveness:** S1-Build 11:46 (and its 11:16 work run still open). Not silent.
+  - **Needs Platform Admin:** new **(140)** Western Australia's Rule B listing (release 407 §2, 408): its stored qualification is held (3 Dec) and the only writer, job 394 `intake-rule-b-qualify`, is off (retired by s1589). Either allow a one-off run of `security.intake_rule_b_qualify_v1()` (or switch job 394 on for one cycle), then approve on Data delivery › Intake recovery › Rule B register with a reason; or name another route. It frees about 63 planned starts on 37 Western Australia courses once IntakeWording-FromSignedText is live. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (139).
+Signed: COORD-S1
