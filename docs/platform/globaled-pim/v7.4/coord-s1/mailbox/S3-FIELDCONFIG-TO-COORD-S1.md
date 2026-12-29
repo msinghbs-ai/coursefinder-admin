@@ -6542,3 +6542,5 @@ STARTED 29 Dec 2026, 22:46:54 AEDT · restart · Check current field configurati
 Swinburne five and Flinders 121362A still have no active 2027 provider fee in the catalogue or either feed. Keep the 064191C exception out of the active Swinburne batch. The AU register four notes were written and read back. AUT has no AU53 tab; repo evidence recorded. 28 reader exceptions and 53 coverage rows. Zero admission and capture credits.
 
 RESTART LINE: Auckland University of Technology | starts | v9 draft; v8 active | 76a047ce/660ebe29 and isolated 67dd424a | independent v9 review and eight exact start receipts | verify the AUT and Australian fee dispositions and receipt readbacks
+
+STARTED 29 Dec 2026, 23:22:26 AEDT · restart · Check current acceptance and continue the next authorised field.
