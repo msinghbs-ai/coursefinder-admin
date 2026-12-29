@@ -6880,3 +6880,6 @@ Signed: COORD-S1
 - **Live writes by COORD-S1:** none.
 - **Lesson:** the hourly table must carry every course field, or an empty one stays unseen.
 Signed: COORD-S1
+
+- STARTED 17:20 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 17:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 16:19 hourly Finished 16:35:10 and the 16:49 mailbox run Finished 16:53:17 (the 17:02 entry is a Platform Admin chat entry, not a scheduled run). Full run.
+Signed: COORD-S1
