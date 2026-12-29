@@ -4506,3 +4506,5 @@ STARTED 30 Dec 2026, 06:47:45 AEDT · restart · English AU53: fresh mandates, r
 CLAIM 30 Dec 2026, 06:49:57 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English only · S3-FieldConfig-EN · 24 newly captured domestic-view control reads cd1421f3/20440eae, exact selected and retained EN scope; no binding or writer.
 
 CLOSED 30 Dec 2026, 06:53:22 AEDT · University of Melbourne | English | diagnostic only | 294/438, 144 gaps unchanged; 24 fresh signed domestic wrong-view copies rejected; older alternate 24/24 printed IELTS, 5 full agree, 17 missing bands, 2 scope-review discrepancies 095990D/095991C; retain all 54 test rows; no B6, no write/switch; native L487/H15 readback. Record universities/de6d32b0-melbourne.md; COORD alert: independent scope/edition proof before any downgrade.
+
+CLAIM 30 Dec 2026, 06:53:35 AEDT · The University of Sydney (68022bdf-43e8-44b3-ac14-e9eed9f71e83) · English · verify exact new 023941J binding and shared current job evidence; no draft/activation without B6.
