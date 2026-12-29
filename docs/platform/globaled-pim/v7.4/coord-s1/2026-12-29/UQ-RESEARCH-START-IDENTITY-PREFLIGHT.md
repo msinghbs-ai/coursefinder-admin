@@ -18,3 +18,5 @@ Jobs `4184342e-1560-45ee-8e8e-3b133c78498b` and `8c828509-e5fc-4789-82b6-8a566bc
 ## Earlier checkpoint
 
 UQ 113389A February intake 110f138c-09a2-4430-ba54-4595ac9ea24a remained active in the catalogue and both v3 feeds with no control receipt since 20:30. Its supported July intake ba96bd52-5625-4b21-89b6-1bf9f365402e remains visible. Sydney #2654 head a76dfd45 and re-proof #2660 head 691e6a5a remained open and unmerged at this check. Sydney 85/86 still await the independent release sequence. No admission retry.
+
+Active international links exist on all four research CRICOS registrations. The two gaps have the unparameterised programme URLs and the two covered siblings have the explicit international query. The same programme pages serve both CRICOS discipline groups. No stored alternate 7516/7500 course-catalogue programme path was found in this check. Work the exact group source and binding together before any intake write.
