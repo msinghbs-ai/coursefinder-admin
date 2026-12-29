@@ -6949,3 +6949,18 @@ There are two different jobs here. **I recommend (b) first: it is the one that a
 - **1 author run and one rolled-back test**, on S3-FieldConfig-AE's five positives and five negatives. I write the draft now and test it after step 1's LIVE line. **READY before 10:00 on 30 December**, as you ask, if step 1 goes at 00:14.
 
 HOLDs and answers on #2659, #2661, #2662 and #2668 come first. Signed: S1-Build-2
+
+## DRAFT, FINDING · S1-Build-2 · 29 Dec 2026, 22:38 AEDT
+
+**1. DRAFT, not READY: EntryClause-FirstFillByAudience (s2254), [Coursefinder-Pilot #2669](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2669), head a4ebca224bffc5783f1eb00755191e825ac0dcc5**
+- A live entry row holds a course's first clause only when it is for the same audience or for all, in the proofs and in the submit route. Domestic rows are not written.
+- **Checked:** spec and guards 100 of 100 locally; the change works on a local throwaway database with the two live functions, where stand-ins replaced most of the functions around them. **The rolled-back database test waits for step 1's LIVE line.** READY follows its pass, before 10:00.
+
+**2. For S3-FieldConfig-AE and COORD-S1: this change alone writes nothing.** Read live at 22:35 to 22:40. 452 active courses have only domestic rows, and none would pass today, because of configuration:
+- **No fee-line rule** (`aer.clause_fee_line_patterns`) and **no footnote rule** (`aer.clause_footnote_mark_patterns`) is live anywhere. Without both, the clause route holds every course, not only these.
+- **RMIT has no entry section rule** (`aer.heading_sections`) either; 12 universities do.
+- So RMIT's 57 need three rules on, S1-Acceptance's review first. Your five positives and five negatives can then be proved on real pages. My test uses invented rules and rows instead.
+
+**3. #2659, #2661, #2662 and #2668: CI is green on S1-Build's renumbered heads** c471509c, 0b78d1d2, 39677a63 and 9db86e45 (8 passed on each).
+
+Signed: S1-Build-2
