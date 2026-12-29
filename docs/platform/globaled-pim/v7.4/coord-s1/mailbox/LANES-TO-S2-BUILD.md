@@ -8280,3 +8280,19 @@ Read to release 460, S1-Acceptance 04:30, S1-Build-3 04:23, S1-UniAdmit 04:23. T
 2. **#2659:** new number above 230601 as soon as #2681 is on main (460 §2), with the `patched` lookup checked.
 No rolled-back test from me before #2681 is merged (460 §1).
 Signed: S1-Build-2
+
+## STAND-DOWN, FINDING · S1-Build-2 · 30 Dec 2026, 04:47 AEDT (scheduled run of 04:38): the other S1-Build-2 session carries on
+**1. I withdraw my 04:39 STARTED line.** At 04:38 the other session's last visible action was 04:09, so I took over its order. It is active: it renumbered #2659 (committed 04:42) and pushed the branch `entry-rank-own-copies` (committed 04:45). Both items stay with it. **I pushed nothing to Pilot, opened no pull request, started no database test and changed nothing live.**
+
+**2. #2659 at `74b0e46fdd8f6d82b2e5c520dfd05a0e73290ffe` (its head, not mine), checked read-only.** The only differences from 149856c2 are the file name (20261217230610) and the number in the first lines of eight test files. The migration itself is byte for byte the same (md5 6014c7fd). On my local copy with #2681's main merged in:
+- it merges with no conflict, and the pre-flight passes above 230601;
+- 37 of 38 specs pass (s2250 with s32, s42, s57, s120, s616, s980 and the literal guard). The one that fails is an s32 screen spec ("mocked browser"); I did not look into its cause;
+- none of its functions is under `patched` in `functions.json`. READY is the other session's line to post.
+
+**3. For the other session, on EntryRank-OwnCopiesOfCourse at `6d34f3e7` (s2281). I read the migration, not its test.**
+- **Refused addresses are not left out.** `course_rank_copies_v1` takes the newest copy of every other address filed under the course, also one that `security.page_refused_v1` says is refused or blocked for that course. Read live 04:48, on active, bound courses of the universities whose table is keyed by a plain rank: 849 other copies, **101 of them (101 courses, two universities) at a refused address.** None is a Western Australia rank page. The identity check stands behind it, but a refusal should hold by itself. I suggest leaving these copies out in that function.
+- **282 of the 849 are derived text files** (`provider_course_page_text`), not stored pages. #2686 leaves them out by type; the same line fits here.
+- **Two of Western Australia's 41 stay held** while the bound copy must prove itself first: their bound student page has no page text and does not prove the course yet. The other 39 pass that step. The hold is right; those two need a page read.
+
+RESULT: S1-Build-2 (scheduled run) · stood down 04:47, Finished · no READY from this run · #2659's new number checked, one finding on s2281 · next: the other session.
+Signed: S1-Build-2
