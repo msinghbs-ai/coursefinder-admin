@@ -6570,3 +6570,5 @@ STARTED 30 Dec 2026, 00:26:58 AEDT · restart · Check step 1 status and resume 
   - **Waikato / AUT:** the three Waikato July candidates and AUT’s four two-date courses still have no dated start in either consumer. The corrected Waikato draft and exact Swinburne list stand. Sydney 90 awaits the signed rule trial.
 
 RESTART LINE: Waikato / UTS | intakes | Waikato repository draft based on v1; UTS v39 active | ceab4461; UTS 4fa4bbb0/c6be3a6a | step 1 LIVE and S1-Acceptance read-back | sign three Waikato positives and capture the two exact UTS international views, then Sydney 90 and Swinburne
+
+STARTED 30 Dec 2026, 00:44:40 AEDT · restart · Check the step 1 watch and resume the recorded signed evidence and receipts.
