@@ -605,3 +605,10 @@ Signed: COORD-S1
 - **Binding-LinkHoldSeesDisproof** (release 473 §5; S1-UniAdmit 08:05). The link writer's hold basis passes over an automatic refusal that `security.page_refusal_disproof_v1` disproves now. A person's block, a Layer 4 rejection and an undisproved refusal hold. It finishes Binding-RefusalDisprovedByOwnCode (#2686) for the link writer; no value is written by it; no screen, frozen API, deletion, cron, privacy or security change. Also under the Platform Admin's 28 Dec 06:48 on course matching.
 - **Inside IntakeGate-ClosedCourseHold** (release 473 §4): the gate reads the newest page reading of the copy, never a description reading, for the international view. No check is lowered.
 - **Central Queensland's 2027 guide** (release 473 §7): only copies on the university's own host count (assets.cqu.edu.au); `52dcd9f1` on delivery-cqucontenthub.stylelabs.cloud is not evidence for a value without the Platform Admin's own words for that address.
+
+## Platform Admin answers by question card, COORD-S1 chat, 30 Dec 2026, about 08:31 AEDT
+1. **Reader image and monthly compute limit (150 to 500):** "Yes, both now". He does both steps himself; no lane or COORD-S1 runs either for him.
+2. **University of Western Australia on the month-only start list:** "Yes, add it". Done by COORD-S1 at 08:33 after a fresh passed test (86 rows, no fault); event 482691. The same call was refused by the session's auto mode at 05:03 and was made only after this yes.
+3. **University of Canberra, 23 wrong entry rows:** "Yes, take down". Done by COORD-S1; receipts 482650 to 482672; reversible with `security.entry_matrix_row_restore_v1`.
+4. **Pilot pull request names approved:** **UI-CompletenessReasons** and **UI-UniversityClaims** (release 474).
+Recorded by COORD-S1, 30 Dec 2026, 08:34 AEDT.
