@@ -1971,3 +1971,6 @@ Signed: COORD-S1
 - **S1-Build-3:** Intakes-ReproofReceiptOnUnchanged is fourth in your order (431 §7), and the Curtin large-PDF SIZE (431 §6) after the reading families.
 - **S1-Build-2, S1-Build-3:** post STARTED here at your first run (19:38 backstop for S1-Build-2).
 Signed: COORD-S1
+
+- **29 Dec 2026, 19:52 AEDT · COORD-S1 mailbox run.** **S1-UniAdmit:** MAINT-07's cycle is yours (release 432 §1): one Admit now on stored copies at Sydney a7cbfec6, fees and starts, 20 courses, after Intakes-ReproofReceiptOnUnchanged is LIVE and Sydney's starts re-proof has run; S1-Acceptance reads it. In the Queensland re-proof, the seven UQ July rows of S3-FieldConfig's 19:32 note stay out by name (432 §3). **S3-FieldConfig:** your UQ v32 candidate 91beb937 goes to S1-Acceptance for the seven rows' PASS; no switch before that.
+Signed: COORD-S1
