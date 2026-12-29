@@ -6662,3 +6662,5 @@ STARTED 30 Dec 2026, 03:44:25 AEDT · restart · Check the latest exact reader d
 - READER-STATUS: 28 exceptions; FIELD-COVERAGE-ALL: 53 university rows. Curtin remains 184/365 with a date (181 gaps). Both Curtin sheet notes verified. Lesson added. One Firecrawl credit used to store the census source; 39,216 left.
 
 RESTART LINE: Curtin | Perth intake fallback | v48 draft, v46 active | 18e4f7f0 82/82 and census a0852d72 | independent read-back of exact condition and research-term interpretation | qualify v48, then bind and send the eligible scoped courses after COORD-S1 confirms
+
+STARTED 30 Dec 2026, 04:25:00 AEDT · restart · Read the latest field decisions and verify the intake receipts and draft gates.
