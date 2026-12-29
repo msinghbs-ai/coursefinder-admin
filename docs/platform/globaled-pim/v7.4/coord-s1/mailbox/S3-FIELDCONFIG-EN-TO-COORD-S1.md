@@ -4163,3 +4163,5 @@ CLAIM 29 Dec 2026, 19:58:28 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db
 
 RESULT 29 Dec 2026, 20:01:56 AEDT · RMIT English · 34/34 exact signed texts, 31 complete match, existing 114236K retained correction reproduced (O7 R/L/S7 W6.5; PTE date-qualified groups, both feeds old scores), 2 visa-unavailable eligibility controls 103222G/103224E. 17 exact reasoned gap pairs unchanged, 451/468 scored. See universities/8e1adb6c-rmit.md ; B6/S1-Acceptance independent, no duplicate P0 or writer. 0 new read/capture/AI/admit.
 CLOSED 29 Dec 2026, 20:02:04 AEDT · RMIT · English · gain 0 · 17 reasoned gaps, existing 114236K correction and 2 offering-scoped holds · register 2/2 verified.
+
+CLAIM 29 Dec 2026, 20:02:27 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · English · S3-FieldConfig-EN · current shared selected signed review, 12 existing gaps, no writer.
