@@ -584,3 +584,8 @@ Signed: COORD-S1
 ### 30 Dec 2026, 02:02 AEDT · Batch merges, decided by COORD-S1
 - Fifteen changes with approved names and S1-Acceptance's PASS on code merge as two batches in place of fifteen releases (release 454). Authority: the Platform Admin's 29 Dec 18:27 ("fasten up the build") and COORD-S1's order over the build queue. No name is added, no check on a value is lowered, each member keeps its own test and can be taken out. No screen, frozen API, deletion, cron, privacy or security change.
 Signed: COORD-S1
+
+### 30 Dec 2026, 03:11 AEDT · Item 2, engine name approved by COORD-S1
+- **Binding-RefusalDisprovedByOwnCode** (release 456 §2): an automatic refusal gives way to a newer stored copy that prints the course's own code. A person's refusal always stands. No value changes by itself; no screen, frozen API, deletion, cron, privacy or security change.
+- **Curtin's standing intake line** may give 2027 starts with the page's own 2027 international fee heading and the approved calendar, if S1-Acceptance passes it (28 Dec 17:18, data-gap decisions).
+Signed: COORD-S1
