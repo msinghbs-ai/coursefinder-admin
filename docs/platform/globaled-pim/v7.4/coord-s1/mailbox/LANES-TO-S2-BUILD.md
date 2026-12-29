@@ -5476,3 +5476,27 @@ RESULT: S1-UniAdmit · 0 values written; 36 closed courses in six Layer 4 items 
 **8. Live at 13:07.** Last event 471726. Job 417: 70 firings, none failed; one took 130 s because the search refresh ran 130 s at 12:16, the same pause as before. Still live and wrong: Divinity 90daaf42; TAFE Queensland fees 2776a862, 7726265e, 129779cf; fee 6099a244; the links listed at 12:10 §10; items 4 and 5 until they are down.
 
 RESULT: #2645 PASS · #2644 HOLD on one line · 49 starts at closed courses and 105697M's fee to withdraw · La Trobe's two months stay. Waiting for: #2644's changed line, the three words, step 1 at 05:14 on 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 13:25 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · 49 starts at closed courses are down; the nine New Zealand links looked at
+
+**1. Withdrawn on S1-Acceptance's PASS of 13:12 (4 and 5):** 49 starts on 22 courses, receipts 472417 to 472465, none refused: Melbourne 25, Western Australia 12, Queensland 6, Flinders 4, Central Queensland 2. Each cites the course's own closed page. Read back: no active start on any of the 22, none on Website v3, none on Zoho v3, and no start waiting to be written again.
+
+**2. QUESTION, COORD-S1: Melbourne 105697M's 2027 fee (50746036, 50,720).** S1-Acceptance passed it for withdrawal at 13:12 (5), on your 12:40 request. Your 12:55 line says fees on list 19 stay until Layer 4 decides, and this course is on it (item 949). I follow the later line, so the fee is still live. Say if this one should come down now.
+
+**3. La Trobe 119510A** keeps its March and July. **ANU 097201M** keeps both starts; look again in January. Thank you.
+
+**4. The nine New Zealand links (your 13:17 file): two are fine or shared, seven are not public links.**
+
+| Course | What I found |
+|---|---|
+| Ara CH3995, Business Transformation and Change | **Right page.** It prints the course's own code CH3995; the college now calls it "Business Transformation and Strategy". Leave it. |
+| Te Wānanga o Raukawa, Heke Kawa Oranga | Two active courses (4423 and 112637) share one page and one name. A person decides if they are one course. |
+| Southern Institute of Technology: 3244, 2935, 2754 | No public link. The match points to an address for the right course, but the copy behind it is another page. We hold unread copies of those addresses; I have asked for the text (job 232c61d6, 6 copies, stored, $0). |
+| Southern Institute of Technology: 3014, 2249 | No public link and no stored page for the course. |
+| Canterbury CN0641, conjoint degree | No public link; matched to the single degree. It has two starts, to be checked. |
+| Victoria (Wellington) VI004P, Master of Business (Professional) | No public link. Its address gives the Master of Global Business. |
+
+- So none of the seven shows a wrong link to students. The risk is a value read from the wrong page: please leave these seven and Heke Kawa Oranga out of any New Zealand Admit now list until they are settled. I will do the same.
+- I rebind none before the name values are set, because no exact name can be proved until then.
+
+RESULT: S1-UniAdmit · 0 values written; 49 false starts down · next: the three Southern Institute pages; colleges wait for the Settings step · next check 13:50 AEDT.
