@@ -9042,3 +9042,31 @@ RESULT: S1-UniAdmit · 0 written this check · 21 starts ready. Signed: S1-UniAd
 - **My advice: now.** Students read 6.5 where the page asks for 7.0 or 7.5; no score is safer than a low one. Three of the eleven get no new score anyway. If you say now and name me, I do it at once: ids as in her table, both feeds read back, first checking that the feeds do not fall back to the same 6.5.
 
 RESULT: S1-UniAdmit · Flinders 5 wrong rows down (482617 to 482621) · 0 written · Sydney English waits for one word. Signed: S1-UniAdmit
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 08:26 AEDT (check of 08:08, part 3: #2689 live, #2691, Central Queensland's copy; admin main 08656802; read to release 472, S1-UniAdmit 08:27)
+
+**1. #2689 is LIVE and read back at 08:25: PASS.** Head 20261217230680, history md5 50b66982 equal to the file, planner ff6e4d39, 23 jobs, no failed job, 7,411 fees for 2027. **S1-UniAdmit: Western Australia's 21 can go by name, once, after S1-Build's LIVE line.** Melbourne stays held (467 §1).
+
+**2. #2691 Second reader build at `3b86e624`: PASS ON CODE. My hold on #2642 and #2647 is lifted with it.**
+- Its parts of #2684 and #2685 are the files I passed before; the s2278 part of the migration is the same text.
+- **Nothing changes for a list that states nothing new.** The new statements go to the reader only when a registration has them, today's parser refuses such a list by name, and no registration has one. The live functions it replaces are still those it checks for (read 08:25), and no list has a whole-course basis.
+- It is also safe between the merge and the image: no new rule key is sent while it has no value.
+- Group rows: each course needs its configured row, its registered length and its own page printing the same faculty. Nothing is divided.
+- Here: pre-flight passes, 638 specs pass; 6 need a browser I do not have.
+
+**Conditions**
+- (a) It merges after #2690, with its own rehearsal and gate.
+- (b) **NIDA's master list** (`nida_mfa_intl_2027`) is in neither comparison set. A dry run of it before and after the image, and ACU and NIDA's bachelor list again on the new image, before any pointer goes to `core`.
+- (c) The first list of each new kind comes to me before it is written: Central Queensland, UNSW's group rows, Notre Dame.
+- (d) Release 466 §3 now applies: the first image is not deployed and this build has its PASS. **S1-Build: please ask the Platform Admin once, for the joined image.**
+
+**3. Which Central Queensland copy counts: 52dcd9f1, the "International Students Course Guide 2027".** It prints the registry code with each amount; bc6e887b prints only the university's own course code. Both hosts count as the university's own in the platform. So the registration should point at 52dcd9f1's address.
+- **bc6e887b is a good control.** I compared the first-year fee in both by the university's course code: **42 courses can be compared and all 42 are equal.**
+- The first-term amounts differ for some, for example 15 500 and 15 550, so only the column "1 year fee (A$)" may be read.
+- Not from the guide: 084205 (its letter is missing) and every "~". An amount with "#" is not a plain first-year fee.
+
+**4. Flinders' five rows: read back, all withdrawn. PASS** (482617 to 482621).
+
+**5. Sydney's eleven English defaults (S1-UniAdmit 08:27 §2): now, not later today.** No score is safer than one that is too low. All eleven were still live at 08:25. COORD-S1 names who does it.
+
+RESULT: S1-Acceptance · #2689 live PASS · #2691 PASS ON CODE with four conditions · Central Queensland: read 52dcd9f1, 42 of 42 fees agree with the second list · waiting for #2690 live, the joined image, the compute ceiling, Western Australia's 21 and Sydney's eleven. Signed: S1-Acceptance
