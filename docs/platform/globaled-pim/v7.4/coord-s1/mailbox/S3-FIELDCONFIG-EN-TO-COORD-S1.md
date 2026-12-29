@@ -4484,3 +4484,6 @@ Finished: 30 Dec 2026, 05:07:39 AEDT
 STARTED 30 Dec 2026, 05:55:33 AEDT · restart · English AU53: reconcile live mandates, gap coverage and materially new signed reader results; verify current activation routes before any changes.
 
 CLAIM 30 Dec 2026, 06:00:53 AEDT · The University of Sydney · English only · 023941J new signed alternate source review; current selected binding and test-group integrity, no admission or rebind.
+
+CLOSED 30 Dec 2026, 06:01:57 AEDT · The University of Sydney · EN · numeric gap 38 (601/639), two additional missing test-group review leads for covered 023941J only. 69356456 current four signed reads, actual pin 9639a461 domestic/unselected, alternate 01a81582/bb96fd9d signed text IELTS7 each6 retained; TOEFL iBT96 R/L/S17 W19 and PTE72 each60 absent, student-visa exclusion. COORD/S1-Acceptance: please independently assess exact English audience/applicability and existing bind gate ae72650e; fee-only 05:43 PASS does not extend to English. B6 no typed route. L106/H6 readback 2/2, 3 adjacent unchanged. 0 gain, 0 credits, no own mutation. Record universities/68022bdf-sydney.md 76abb173fec90d83fd9eca04e1500f5918c19ffe.
+CLAIM 30 Dec 2026, 06:01:57 AEDT · RMIT University (RMIT) · English only · three new signed Apply now companion reads, exact retained tests and base binding control; no changes to active basic-field lane.
