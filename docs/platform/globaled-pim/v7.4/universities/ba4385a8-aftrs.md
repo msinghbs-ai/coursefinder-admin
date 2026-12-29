@@ -34,3 +34,13 @@ Sheet A44:L46, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, m
 | 108903H | ddd0902d-dd7a-4b05-bcb5-b6dbe4b15650 | 7b6fa05d-5c81-4691-9adb-3cd9a29ef557 / none | Distinct international Business award with overall7 only, no bands or supported partial route. |
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+
+### 29 Dec 2026, 11:08:14 AEDT · AE selected-source delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 11:08:14 AEDT · AE 2 active, 2 broad/strict gaps; 6 scope reasons; zero native strict, AE module or matrix. Both selected pages title Business, no exact CRICOS; 096795K wrong scope; no new signed selected since 28 Dec 06 UTC.
+
+- 096795K · 190d582d-bf99-430b-bb84-24c57e93814d · 2b8dc27c-628d-4656-9824-1b39477b347d / 7f0741824400eb1732ba1213b73def6c1b4933f3cda811571a241a77ddc8334c / 83cb24bf-b93f-48ee-840b-b215ce31b9a4
+- 108903H · ddd0902d-dd7a-4b05-bcb5-b6dbe4b15650 · 7b6fa05d-5c81-4691-9adb-3cd9a29ef557 / d48526d97326a5e5aee4ff763d760d42cc359f9fb20590690895135d2d5df619 / 83cb24bf-b93f-48ee-840b-b215ce31b9a4
+
+Current stored alternate b7c2f0c3 job cd243d47 explicitly suspends 2027 MAS intake; registry/eligibility owner, not manual archive or Business transfer. e15aedd5 same job expressly international follows domestic academic qualification criteria (bachelor or higher OR equivalent experience/training); earlier exact 2027 enrolment 55f54808 confirms separate Business course. c93a739a job 277c1557 exact Guidance examples relevant 24 months or relevant diploma/12 months, assessed equivalence not automatic; no IN/NP numeric scale. B6 typed alternatives and independent small-cohort qualification <5, S1-Build + acceptance. No replay of prior costly PDF redirect. Sheet A47:L49/G56 native readback true; no visual render. No production mutation/jobs/credits.
