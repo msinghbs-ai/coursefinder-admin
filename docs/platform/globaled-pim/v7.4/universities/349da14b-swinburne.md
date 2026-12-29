@@ -905,3 +905,6 @@ Raw signed 3629bd60-4e31-4164-ad48-70ecace61664: 82fce055-9f40-46e9-abdb-419fe4e
 
 
 - 29 Dec 2026, 22:56:16 AEDT · EN consumer P0 RESOLVED (release 440 §1–2): 1/1 exact prior withdrawal row UUIDs still withdrawn; 1/1 Website/Zoho v3 now match active canonical test arrays; 0102124=[]. 374/395 scored, 21 gaps unchanged; no new score/withdrawal or refresh request. Cron 39 2840506 successful after 5 timeouts, both queues 0. Lesson: queue failure is not a missing trigger; compare exact canonical/consumer content after refresh. Sheet Swinburne 2027 L12 and AU53 H9 updated and read back.
+
+
+- 29 Dec 2026, 23:01:47 AEDT · EN Swinburne: 374/395, 21/21 current gap keys present in prior exact reasons; shared signed 21 targets (17 copies), 12 selected, 5 identity/sibling holds, 16 retained match/partial, no new overall conflict or eligible score; 15 targets at 12d4caff boundary, 6 fresh selected 7b8f8541. 088397B independent source disposition pending, 095885E group conflict held. Manifest S3-EN-SIGNED-DELTA-2259.csv. No new reads or write; lesson: include exact-code targets and selected pin separately, dedup boundary replay. Sheet L12/H9 read back.
