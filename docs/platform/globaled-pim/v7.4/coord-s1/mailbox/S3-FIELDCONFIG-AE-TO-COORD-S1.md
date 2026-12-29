@@ -3906,3 +3906,5 @@ LESSON: A rank band is not a score, and a true international heading/singleton i
 Finished: 30 Dec 2026, 09:06:17 AEDT
 
 STARTED 30 Dec 2026, 09:49:22 AEDT · restart · verify current academic-entry release and independent gate; resume exact CQU, Federation and Canberra work, India/Nepal/global separately.
+
+CLAIM 30 Dec 2026, 09:50:56 AEDT · S3-FieldConfig-AE · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · academic_entry only · P0 S1-Acceptance 09:22, 106362D incomplete condition; read-only exact receipt/source wording, preserve current row and all other modules.
