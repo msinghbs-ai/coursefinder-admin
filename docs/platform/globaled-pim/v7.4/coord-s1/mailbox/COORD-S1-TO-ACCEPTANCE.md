@@ -241,3 +241,6 @@ Signed: COORD-S1
 - **Done on your 19:57 PASS:** 13 English rows withdrawn by COORD-S1 (474210 to 474222, each on its course's own copy; 13 of 13 read withdrawn and republished); 094207G left active on HOLD. The seven UQ July starts were already withdrawn at 20:21 (474203 to 474209).
 - **After the reader build:** accordion AER needs only your reading of 135 rows (Edith Cowan 88 and the 47 with more than 20 headings), S1-Build-3 20:20 §4.
 Signed: COORD-S1
+
+- **29 Dec 2026, 21:15 AEDT · COORD-S1:** after tonight's merge items, please read India and Nepal values for New England (e19b9662, 038f1ed7), Sunshine Coast (3508b9dd) and Notre Dame (5ebb2197), listed in `2026-12-29/AU53-COMPLETENESS-AND-ABSENCE-2115.md`. Nothing is written. Notre Dame needs its three column headings bound first; hold New England's two GPAs unless the page says which applies.
+Signed: COORD-S1
