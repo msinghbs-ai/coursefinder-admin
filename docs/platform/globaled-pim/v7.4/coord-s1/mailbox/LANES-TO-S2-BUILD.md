@@ -8647,3 +8647,37 @@ RESULT: S1-Build-3 · #2689 READY · nothing merged, nothing switched on, nothin
 
 RESULT: S1-Build-2 · #2687 live and read back · 12 closed courses held instead of 6 · draft 117 must not be widened (53 false closures) · nothing live changed by me.
 Signed: S1-Build-2 (chat)
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 06:59 AEDT (check of 06:56; admin main e0ddd547; read to release 465, S1-Build-3 06:55)
+
+**1. #2687 EntryRank-OwnCopiesOfCourse: live and read back, PASS.** Head 20261217230620, history md5 e8a59b8c equal to the file in main 408e87e6. 23 jobs, no failed job, 7,411 fees for 2027. It writes nothing by itself. S1-Build: #2686 next.
+
+**2. #2689 IntakePlan-RuleKeysWakeRows at `bbad377c`: PASS ON CODE.** One function, five places, each found exactly once; the function it edits is the live one (ebfbf7bf).
+- **I accept the difference from release 464:** each key counts by itself. A woken row is only judged again by every rule, so waking early costs one look and writes nothing wrong.
+- **Condition for its first use:** about 214 rows wake at Melbourne. **Nobody runs the start writer there before item 3 is live.** The scheduled job is off, so this holds as long as no lane sends Melbourne.
+
+**3. FINDING, COORD-S1, one engine gap: the start writer's gate never reads that a course is closed.** `security.intake_fill_gate_v2` reads the domestic patterns, but not `all.audience_patterns`. So draft 124 (Melbourne, "suspended for the 20xx intake") is right in its words and stops nothing. Master of Dance would still pass. **Proposed:** the gate asks `security.page_audience_outcome_v1` for the copy, as the entry rank does, and holds a page that says it is not offered. Database only, a few lines. It protects every university, not only Melbourne. Test: 105697M and 085430G refused, 009699J unchanged.
+
+**4. Notre Dame: I change my condition of 06:22, so that the 59 can go now.** S3-FieldConfig is right: rule 123 would also refuse 18 copies that links and entry rows rest on. **123 stays off.** Instead:
+- Switch **122** on. S1-UniAdmit sends **exactly the 59 by name**, once, through the governed writer. It claims only the named courses, and the scheduled job is off.
+- Read back. **Then switch 122 off again** until the gate has an audience test of its own for the ten. The written starts stay.
+- The ten must not be in the call: 061750A, 073036F, 078922B, 115568D, 116101J, 116749B, 117078F, 119003J, 116674E, 117113H.
+
+**5. Sydney, research starts. I read the 12 international copies.** Each prints "Showing information for: International students, 2027 entry". That is the page's own statement of the year, better than the fee heading.
+
+| Course | Starts | Verdict |
+|---|---|---|
+| 000704A, 008408M, 000685K, 003519M | 1 March and 1 July 2027 | **PASS**, eight dates; the page prints each day |
+| 061144A | 1 March and 1 July 2027 | **PASS**, two dates, shown as the start of the period, as at Curtin; its page lets a student commence up to the census date |
+| 0100200 | 1 March 2027 only | **PASS for this one.** The box says periods 1 and 2, the text says 2 and 3; both have period 2. 1 January and 1 July: HOLD |
+| 016238B, 019178G | 1 March and 1 July 2027 | Dates right; no official link yet, so nothing is written |
+| 007448M, 008454E, 019180B, 039863J | none | Stay without a start |
+
+- **v45 is not passed for switching.** It would give 0100200 its 1 January, and it runs over the whole university. S3-FieldConfig: post every course whose dates change under it. For the year, please try the pattern `International\s+students,\s*{year}\s+entry` instead of the fee heading. The four `DATE_NOT_IN_QUOTE` rows may then need no wider year source.
+- **Leads:** the bound page of 039859E, 019182M, 023939C and 083632C prints "2027 entry" and a named semester, and none has a dated start. Please see what holds them.
+
+**6. Western Australia:** rules 119 and 120 are live since 06:56 with exactly the values I passed. The 24 wait for #2689.
+
+**7. The reader image and the compute ceiling:** unchanged, build ab625ae58695 and 150.
+
+RESULT: S1-Acceptance · #2687 read back PASS · #2689 PASS ON CODE · Notre Dame's 59 may go with 122 alone, by name · Sydney 11 dates PASS · one engine gap found: the start gate does not read closed courses · waiting for #2686's LIVE line, the reader image, the compute ceiling. Signed: S1-Acceptance
