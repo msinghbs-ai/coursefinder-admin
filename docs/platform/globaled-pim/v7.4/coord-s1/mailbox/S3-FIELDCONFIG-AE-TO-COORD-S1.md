@@ -3650,3 +3650,5 @@ NEXT: RMIT C6 88 disposition and exact eligible group proof, then Griffith Unive
 RESTART LINE: RMIT University | academic entry India/Nepal/global | C6 draft 88 deny-only, base null, unqualified/unactivated | 7028a6a2-d251-4ed6-aee8-2fdc17cdb59a 13/13, 7a76e00f-8f92-4538-a1c3-380a19a9635f 10 reused | COORD/S1-Acceptance independent C6, B6 typed parent/course/qualification and retained correction, heading/footnote, source/identity/old registration holds; sheet VERIFIED | check review and new live capability; next Griffith then Bond. 
 LESSON: first native refusal is not source proof; a plan-only study structure and parent shared admissions require distinct role and exact plan/registration proof; a currency deny draft never proves an entry clause.
 Finished: 29 Dec 2026, 21:10:33 AEDT
+
+STARTED 29 Dec 2026, 21:54:39 AEDT · restart · academic entry India/Nepal/global: refresh mandates, independent review and live eligibility; resume from durable restart without replay.
