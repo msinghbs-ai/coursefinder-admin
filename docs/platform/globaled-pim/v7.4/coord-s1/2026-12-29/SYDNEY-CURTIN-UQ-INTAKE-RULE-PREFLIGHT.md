@@ -46,3 +46,15 @@ No activation, admission or capture was performed in this run. Six spreadsheet n
 - Both output feeds show no intake on Curtin 118500M. At this check, both still showed 2 August for Sydney 115416J, 115417H and 117213D. That ordered withdrawal belongs to S1-UniAdmit. Valid 22 February dates also remained visible.
 
 **Correction, 29 December 2026:** S1-Acceptance's 21:53 decision and COORD-S1's 22:10 order retain the August dates on 115416J, 115417H and 117213D. The ordered withdrawal cited above concerns different registrations. Both February and August were still present on Website and Zoho for these three when checked again.
+
+## 30 Dec 2026, 02:42:23 AEDT · Queensland intake case correction and activation
+
+Independent S1-Acceptance PASS on v34 and COORD-S1 02:02. The first attached case manifest `c9652779-04e3-4558-8a0c-5edcdb52c195` signed all 11, but three cases were out of scope because the selected copy was bound to another active registration.
+
+| Entity with wrong binding | Copy there | CRICOS printed on that copy | Exact in-scope control used |
+|---|---|---|---|
+| 002057M | `356e84e9` | 111199A | `48bb28a4` |
+| 060533G | `6f9feca6` | 116551E | `fc886575` |
+| 102796K | `bc612fd7` | 039545A | `b2f41d32` |
+
+The corrective draft v35 retained the exact v34 mapping SHA-256 (`52f92b44e568cb9e181b0ee61e1a892bba1e78a114a2e830a29a157c98a06c2e`). Both November positives and the MBA conflict control remain in the cohort on proved own-entity copies. Job `ba1a48f2-09d4-4ed5-87ba-0e454d3c30da` matched 11/11 (9 positives, 2 must-be-empty). Qualification 728 saved v36. Intakes-only activation `513` replaced v31 on confirmed build `ab625ae58695`. Both feeds agree: 111199A and 039545A retain 29 November, 116551E and 024647G retain February and July without November, and 050456J and 084715C still show only February. The bindings were reported to COORD-S1 and S1-UniAdmit separately with exact copy and CRICOS. No binding or intake value changed during the qualification or switch. The 528 re-proofs and two new July starts await the separate writer and release checks.
