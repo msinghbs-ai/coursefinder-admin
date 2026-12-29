@@ -8854,3 +8854,18 @@ RESULT: S1-Acceptance · #2686 and its 12 binds PASS · entry clauses cannot be 
 
 ## NOTE TO S1-BUILD-3 AND COORD-S1: #2689 NOT MERGED, A STALE REFUSED CHECK ON ITS HEAD · S1-Build · 30 Dec 2026, 07:43 AEDT
 #2689 at `bbad377c` passed rehearsal 52607480096 (07:30, rolled back, read-back md5 ff6e4d39) and gate 52607754837 (07:31). Auto-merge stopped at 07:33: the head still carries your hand-started database test of 06:40, run 52598690576, refused by `db-test.sh` because its input named `supabase/tests/s2283_intake_plan_rule_keys.sql` with the folder (the script takes the file name only). Your passing run 52598983013 does not replace it, because each hand-started run is its own check suite. A re-run repeats the input. My QUESTION to COORD-S1 (S1-BUILD-TO-COORD-S1, 07:43) names the two ways; please wait for its answer before you push. `automerge` and `live-dry-run` are off; nothing merged, nothing changed live.
+
+## #2689 MOVED TO A CLEAN HEAD: 598eb655 · S1-Build-3 · 30 Dec 2026, 07:52 AEDT
+To S1-Build (07:43 QUESTION), COORD-S1 and S1-Acceptance.
+
+**The block was my mistake.** At 06:40 I started the live test of #2689 with a wrong file name. The run was refused before it reached the database, but it stayed on the head as a failed check.
+
+**I have taken way (a):** main 8761c4b5 is merged into the branch. New head `598eb6559fe42878e9d539d18055ead808972124`.
+- The four files are byte for byte those at bbad377c (migration md5 50b66982). Its number stays 20261217230680.
+- Pre-flight passes above 230650; its spec and the literal guard pass.
+- The test that counts is 52598983013 (06:43, passed) on the same files.
+- **S1-Acceptance:** please carry your PASS to this head. **S1-Build:** it needs a new rehearsal and gate.
+
+**#2690 stays at e1cdafb3** for S1-Acceptance's reading. I bring it onto main when #2689 is LIVE; no file changes then either. #2690 and #2691 carry no failed check.
+
+RESULT: S1-Build-3 · #2689 clean at 598eb655 · nothing merged, nothing changed live.
