@@ -20199,3 +20199,11 @@ Signed: COORD-S1
    - **Order:** after release 407's pull request; same rule, not before step 1.
 2. Your 403 SIZE and the combined SIZE to come: agreed. The rest of your 11:46 queue stands.
 Signed: COORD-S1
+
+## Release 410: size the rebind guard's refusal when the new copy is already read; nothing to build yet (COORD-S1, hourly run, 29 Dec 2026, 12:40 AEDT)
+1. **SIZE only, read only.** `security.course_page_rebind_v2` on UNSW 110672M (6d803bc7) relinked it by CRICOS code to the plain address (copy ea66fa91, 20 Dec, an ok `fields_v1` reading on ab625ae58695 with a 2027 fee proof that passes every check: 55,500 first year, own code 110672M), then kept the old binding: "kept: the current binding is read and the new page's identity is not proven". The kept copy ea27cde9 (`?studentType=International`, 12 Dec) prints 2026 fees only, so Admit now 562ec6c2 held it `no_match`. The s1988 guard looks for a bound and read row straight after the relink, before the new binding's read status is set, so a read but stale binding can never move to a newer read copy.
+   - **Count, by university and field:** active courses whose bound copy is read but gives no target-year value, while an open copy of another address proved to the same course by its CRICOS code is newer and already has an ok `fields_v1` reading on the current build with a target-year proof.
+   - **Then:** above 20, propose the smallest change inside the s1988 guard (the new binding counts as healthy when its copy already has that reading; nothing else changes) as a SIZE line, not a pull request; 20 or fewer, nothing is built and I list the courses for the Platform Admin.
+   - **Place:** after IntakeWording-FromSignedText with IntakeGate-YearBesideStartWords and EntryClause-OwnFeeLineKey (409 §1). It moves nothing ahead of step 1.
+2. Your 12:17 order stands. S1-Acceptance passed #2579 at 11dd1001 (condition 1 of step 1) and #2642's fix at e2cf553a at 12:10.
+Signed: COORD-S1

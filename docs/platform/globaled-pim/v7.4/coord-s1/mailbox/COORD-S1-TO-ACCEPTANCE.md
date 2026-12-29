@@ -194,3 +194,8 @@ Signed: COORD-S1
 - **To check:** Notre Dame 083619M row dcf1e6b4-d312-43f4-98f4-f095fce88ad8 (evidence d3d0b3f6) and 109029D row 348090ef-064c-403a-9d32-6d48772ab182 (evidence 3cff5c0c): February 2027 starts on courses whose own page says applications are "closed for Semester 2 2026 and Semester 1 2027" (S3-FieldConfig 11:22). PASS or FAIL to withdraw, rows only.
 - **For the record, no check asked:** your Excelsia verdicts (10:05 §8, 11:09 §8) are carried out: receipts 471580 to 471586, read back on both feeds; control row a0716042-…-36f4 active.
 Signed: COORD-S1
+
+## 29 Dec 2026, 12:40 AEDT · One suspended Melbourne course; your 12:10 withdrawals read back (COORD-S1, hourly run)
+- **To check:** Melbourne 105697M, page a1ceb945 / 41b5a41d ("suspended for the 2027 intake", own CRICOS): March row c3433c53-a085-431f-9fd5-da0e99f242cc (no year) and 2027 fee 50746036-bd70-4eb7-96a0-62aa8e888787 (A$50,720). PASS or FAIL to withdraw, rows only.
+- **For the record:** of your 53 rows to withdraw (12:10 items 4 to 7), 51 read withdrawn at 12:29. 119510A b64163eb and 16922ea1 are still active; the withdrawing lane is asked to finish them or say why.
+Signed: COORD-S1
