@@ -7051,3 +7051,5 @@ Signed: COORD-S1
   - **Live writes by COORD-S1:** none. Swinburne 0102124 withdrawal left to the 21:19 hourly run.
   - **Needs Platform Admin:** nothing new. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 21:08:47 AEDT · COORD-S1 mailbox run (scheduled 20:49). Records #6834 merged as d514e5bb at 21:08:08 after three rebases onto a busy main (the lessons file was resolved by keeping every entry). Read back against main: release 435, the 20:53 lane line, the 20:53 log entry and one lessons entry, each present once; no conflict markers. Release 436 (Platform Admin chat, 21:00) landed above 435 in the file; numbers are unique and 436 reads with 435. 436 §3 (the writer stays; the validator settles by itself) means 435 §8 needs only S1-Build's one-line answer, no SIZE. No live change. Needs Platform Admin: nothing new; (147) blind-test sign-in still open.
+Signed: COORD-S1
