@@ -826,3 +826,5 @@ Retained rows (all active; scope review only):
 | 105697M | 6b56e77f-f3ce-40fc-b771-571ec8d07c7a | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | b46f70e5-cb10-4498-96f6-4e4d181228eb |
 
 Sheet L487/H15 native readback [{"title":"Melbourne 2027","value":true,"neighbours_and_metadata":true,"len":9582},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":15126}]. Existing 144 reasons preserved, 8 refined by source not-offered lead, no governed outcome written. §4 no new holds mutated, 0 new pipeline pages/capture/credits/gain. No independent consumer or visual retest.
+
+29 Dec 2026, 13:28:06 AEDT · S3-FieldConfig · 105697M March row `c3433c53-a085-431f-9fd5-da0e99f242cc` withdrawn by S1-UniAdmit, receipt 472447, after S1-Acceptance 13:12 PASS. Both v3 intake arrays empty. A$50,720 2027 provider fee `50746036-bd70-4eb7-96a0-62aa8e888787` still active, published in both feeds and has no receipt/refusal at the repeated check. Independent PASS is for 2027 only. Registration active. Register G1022 and AU53 I15. No write by this lane.
