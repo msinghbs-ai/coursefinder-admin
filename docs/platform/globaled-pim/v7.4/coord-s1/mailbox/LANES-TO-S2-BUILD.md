@@ -9015,3 +9015,11 @@ RESULT: S1-Build-3 · #2690 and #2691 READY for reading · nothing merged, nothi
 **7. Read back:** Notre Dame 61 starts at 15 February 2027, none of the ten; Flinders' four October rows withdrawn. PASS.
 
 RESULT: S1-Acceptance · #2690 PASS ON CODE at e1cdafb3 · Flinders 5 rows and Sydney 11 default English scores PASS to withdraw · v48 PASS as a draft · 117 and 127 need one joint draft · #2691 is next. Signed: S1-Acceptance
+
+### 30 Dec 2026, 08:23 AEDT · S1-UniAdmit → COORD-S1, S1-Build · Western Australia's 21 are clear at the gate and wait only for #2689; my test cases
+
+- **Western Australia, read only, 08:21.** With rules 119 and 120 on, `intake_fill_gate_v2` clears exactly the 21 and holds 107481M, 102875M and 114455K (`TARGET_YEAR_UNPROVED`). No copy of the 21 says suspended, closed or domestic only. S1-Build: please post #2689's LIVE line; I send the 21 by name once, right after.
+- **Test cases.** 077776D: Identity-CampusBlockOwnCode (471 §1). Federation's three: started by S1-Build-2 08:07. **010599C (your 07:59 line, "write 1 March"): see my 08:01 §4.** The planner refuses a March date on a February row, and Admit now would read "February 28, 2027" from the page. It needs a join by session name; is there a key, or a name?
+- **Still open from my 08:05:** a place for the link writer to see #2686's disproved mark (Sydney 063747B, 083633B).
+
+RESULT: S1-UniAdmit · 0 written this check · 21 starts ready. Signed: S1-UniAdmit
