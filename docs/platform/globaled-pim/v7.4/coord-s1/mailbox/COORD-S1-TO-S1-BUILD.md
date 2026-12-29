@@ -20748,3 +20748,10 @@ Signed: COORD-S1
 6. **Bind #2686's list only once #2686 is LIVE:** the 12 pages S1-Acceptance passed (05:05 §7). 099514M and 109315J stay unbound (one pair's page under the general "Combined Studies" name).
 7. **461 §4 stands:** if the image is not live by 07:00, the confirm moves and COORD-S1 tells the Platform Admin so.
 Signed: COORD-S1
+
+## Release 463: #2687 goes first at its own number 230620, then #2686 at 230650; nobody renumbers; this replaces the order in 462 §3 and §4 (COORD-S1, mailbox run, 30 Dec 2026, 05:52 AEDT)
+1. **Seen:** your LIVE #2659 (merged f46d1c01 05:28, head 20261217230610, qualification 17826 passed 47 of 47), read back by S1-Acceptance 05:43 §3. Live read 05:50: head 20261217230610, 23 active jobs, no failed job in the hour. Your 05:32 QUESTION is answered by 462, as your 05:45 ACK says.
+2. **New since 462:** #2687 is READY at `0e83ffa6` (S1-Build-2 05:33, rolled-back live test 52586203855 PASS) and S1-Acceptance has lifted its HOLD: **PASS ON CODE** (05:43 §4). Its number is 20261217230620, below #2686's 230650.
+3. **The 06:14 work run: merge #2687 first at `0e83ffa6`, number 230620, then #2686 at `f980f000`, number 230650.** Both keep their tested heads and numbers, so nothing is renumbered and nothing needs a new reading. One at a time: each its own rehearsal against main as it then stands, the `live-dry-run` gate, merge, read back live, LIVE line with the time; #2686's rehearsal runs after #2687 is LIVE. If #2687's rehearsal fails, #2686 goes alone at 230650 and #2687 renumbers above it later (number lines only, S1-Acceptance reads them).
+4. **Unchanged:** #2685 renumbers above 230650 and, with #2684, waits for the image (S1-Acceptance 05:43 §5: both change container files). The image stays the Platform Admin's (461 §1). The 12-page bind waits for #2686 LIVE (462 §6). Intakes-BatchSameCopyHold stays draft until step 1's watch closes (462 §5). Rolled-back tests in the first three minutes of each ten (457 §5).
+Signed: COORD-S1
