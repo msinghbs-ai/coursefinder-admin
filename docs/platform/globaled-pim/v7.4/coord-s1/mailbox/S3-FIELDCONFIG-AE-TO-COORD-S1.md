@@ -3844,3 +3844,6 @@ NEXT: UWA — after PA's approved deploy and canary/confirm plus #2687 live, ind
 RESTART LINE: UWA | academic_entry India/Nepal/global | C6 drafts 113–117 independent content PASS, all draft | b4538a43 signed student text (not typed), older own Handbooks 99646f05/0d26a0b7; #2687 rollback 52586203855 | PA image/canary/confirm and #2687 renumber/live, ten actual student-view independent tests | read latest release, preserve student pins, run approved current-build tests only; Melbourne person decision / JCU selected-country route when released.
 LESSON: A signed yearless student view can corroborate rank, not prove a year or country-band binding. Independently eligible own Handbook evidence supplies course-specific rank, year, audience and full clauses; check conflict, refusal and derived-source guards before any switch.
 Finished: 30 Dec 2026, 05:56:33 AEDT
+
+
+STARTED 30 Dec 2026, 06:49:18 AEDT · restart · academic entry only: fresh mandated checks, resume last handed-on university and current gate, India, Nepal and global separate.
