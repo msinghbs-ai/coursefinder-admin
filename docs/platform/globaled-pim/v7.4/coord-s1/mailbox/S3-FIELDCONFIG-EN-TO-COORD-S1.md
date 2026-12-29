@@ -4344,3 +4344,5 @@ Finished: 29 Dec 2026, 23:07:36 AEDT
 
 
 STARTED 29 Dec 2026, 23:55:35 AEDT · restart · English AU53: fresh mandates and coordinator decisions, reader status, exact first-fill and new signed evidence gap loop.
+
+CORRECTION 29 Dec 2026, 23:56:52 AEDT · 29 Dec 2026, 23:56:52 AEDT · EN correction (COORD releases 443 §2, 446 §1–2 supersede 442 §1–2 and our 23:04 note): English/generic withdrawal routes DO publish through security.gdam_publish_v1. A busy search writer left the 17 courses to full rebuild; repeated job 39 timeouts from 21:26–22:06 were shared-DB load from concurrent tests/wide reads, not a missing publication trigger or lock. COORD named-course refresh and successful rebuild restored Website/Zoho (17/17 prior exact verified). Fix is Publish-BusyAsksNamedCourses, not Withdraw-AsksSearchRefresh; until LIVE, lane withdrawing/restoring requests its named-course refresh and verifies both consumers (442 §3). No duplicate refresh for already-correct feeds. Observe release 446 quiet/run limits and ID/provider/job-only evidence queries.
