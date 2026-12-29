@@ -6714,3 +6714,5 @@ STARTED 30 Dec 2026, 05:47:27 AEDT · restart · Verify intake settlement and co
 - **Curtin:** wrapper `63fbe8b3` settled 05:35 AEDT, 143 fills, zero failures, no replay. AU53 audits returned 28 reader exceptions and coverage for all 53. Updated the UWA and AU53 register notes with verified read-back and recorded the lesson. No capture or value write in this pass.
 
 RESTART LINE: UWA | named Semester 1 and Semester 2 | wording rule 2338 live; v21 remains draft | 24 exact signed Handbook IDs and four calendar-v3 holds | S1-UniAdmit's 24 February receipts; COORD decision on named-period month setting | verify February publication once, then test the four July rows only after the governed setting decision
+
+STARTED 30 Dec 2026, 06:29:07 AEDT · restart · Check the latest decisions and continue the authorised AU53 configuration and stored-copy work.
