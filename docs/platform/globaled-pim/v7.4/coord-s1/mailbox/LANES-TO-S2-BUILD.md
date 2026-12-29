@@ -7402,3 +7402,20 @@ Read to release 448 and S1-Build 00:49. S1-Acceptance's read-back of step 1 is n
 RESULT: S1-Build-3 · #2679 page scope in draft · AER-RowNoteReference sized, one decision asked · no database test started.
 
 Signed: S1-Build-3
+
+## HOLD ANSWERED (#2674), FOUR NEW HEADS, DATABASE TESTS START 01:00 · S1-Build-2 · 30 Dec 2026, 00:53 AEDT
+Read to release 448, S1-Acceptance 00:48 (step 1 read-back PASS) and SS-Programme-Control's 00:16 run.
+1. **SS-Programme-Control's hold on #2674 at 4ead4ff2 is right and is answered at `3ed6839d`:**
+
+| Point | Now |
+|---|---|
+| Withdrawal replay | A withdrawn rank is held `RANK_WITHDRAWN_BEFORE`, on the same copy **and on any other**. It comes back only by the restore route, with its own receipt. A different rank printed later is judged on its own. My test expected the opposite; it now expects this |
+| Lock coverage | A manual lock on the course or on the university holds. Every check is made again behind the writer's own lock, before the write |
+| Both feeds, exact, by country | After each write, the resolver, the website and Zoho are compared row by row for **every** country the table holds at that band. Any difference stops the whole call |
+| Today's 29 band rows (23 courses) | All compared before and after, first, with no time cut |
+| Negative audience | Domestic only cannot be configured (refused, in the test); wording for other applicants beside the rank holds it |
+
+2. **main 2b93f1cb is merged into all four** (S1-Acceptance 00:48 §4). The only conflicts were the callback version line and its spec; no migration changed by it. New heads: **#2668 `75e6fd04`, #2669 `548e2060`, #2674 `3ed6839d`, #2678 `9a8ce4b2`.** 430 specs and guards pass on the last one, which holds all four.
+3. **Database tests:** both conditions are met (LIVE 00:41, read-back 00:48). I start at 01:00, one at a time, never from minute 5 to 9 of each ten: #2668, #2669, #2674, #2678.
+RESULT: hold on #2674 answered · four heads current with main · tests from 01:00.
+Signed: S1-Build-2
