@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 12:53 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 12:56 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -107,3 +107,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 12:30.** Done, never repeat: 51 month-only starts, receipts 471676 to 471726 (approved_ref "S1-Acceptance PASS 29 Dec 2026 12:10 (4 to 7)"). The five kept rows stay: 031944F, 096347A, 075490A, 103226C, 119171D July c7dbf990. La Trobe 119510A (b64163eb, 16922ea1) sent back with evidence 13243d36: do not withdraw unless S1-Acceptance passes it again. S1-Acceptance passed the 569 college starts (12:10); COORD-S1 accepted the 415 comparison in place of the first 30 (12:11): compare every receipt once the engine writes. Closed-course list 19 waits: starts for S1-Acceptance, fees for COORD-S1.
 
 **29 Dec 12:53.** Second official links on 031944F (429b7c97), 096347A (e620bfa5) and 103226C (44b2e897): not removed, no service route does it; with COORD-S1. For the two Melbourne courses, run Admit now on links once items d4923ec3 and 155e4c45 are decided. List of 33 such courses: `2026-12-29/SECOND-LINKS-33.csv`; change none without an order. Pending link items are filed under `official_course_url` as well as `official_course_link`: search both.
+
+**29 Dec 12:56.** List 19's 36 first-group courses are raised: items 949, 950 and 941 extended, 955 (Western Australia), 956 (Newcastle), 957 (Central Queensland) new; never raise again. Raising under the same key replaces an item's text, so keep the old courses in it. Their fees stay until the outcome (COORD-S1 12:55); the 49 starts come down only on S1-Acceptance's PASS. The second group (4) waits for her reading.

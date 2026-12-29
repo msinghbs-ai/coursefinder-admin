@@ -5414,3 +5414,23 @@ RESULT: S1-UniAdmit · 0 values written, 0 links changed; three second links wit
 ## 29 Dec 2026, 12:56:17 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Acceptance / S1-UniAdmit · Melbourne closure scope
 
 23/23 hash-matching complete signed stored page_text job 2fe63da6-44a1-4d61-881b-a4ac5a4454eb (estimate US$0.0115, no capture). Of UniAdmit's 19 Melbourne courses, all remain active: 16 exact 2027 closure/suspension (15 AE blank + 069275C retained global prior_qualification row 41a408d9-af08-43f4-93f8-87bcd930a8ab; both original 2026 and selected 2027 explicitly discontinued yet historical pathways retained), 3 old-edition only 056959D/059249K/066156A. 091556K prints 2027 on unversioned page; 105697M specifically 2027 suspension. Request independent Layer 4/lifecycle applicability review, not withdrawal of retained AE or archive by this lane. 438 active, 30 global covered/408 gaps, IN/NP zero separately; no draft or admission. 30 native blank proofs: 24 NO_ENTRY_SECTION_RULE, 6 IDENTITY_NOT_THIS_COURSE, zero verified. Release409 queue own aer.clause_fee_line_patterns not live; no fees config change. Exact list and SHAs coord-s1/2026-12-29/AE-MELBOURNE-ENTRY-CLOSURE-1258.md (81db7b909a7fe30b164f79e55dbc078db8f6d7df); sheet C7/C10/G15 notes verified, values/formats unchanged. Next UNSW in gap order, pending P0 independent decisions.
+
+## 29 Dec 2026, 12:56 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · list 19's 36 closed courses raised in Layer 4 (your 12:55 order)
+
+One item for each university, each course named with its stored page. I decide none; no fee or start changed. Read back 12:56: all six wait for a person.
+
+| Item | University | Courses on it | Added now |
+|---|---|---:|---:|
+| 949 (was 3 courses) | Melbourne | 19 | 16 |
+| 950 (was 5) | Queensland | 9 | 4 |
+| 941 (was 1) | Flinders | 3 | 2 |
+| 955 new | Western Australia | 10 | 10 |
+| 956 new | Newcastle | 3 | 3 |
+| 957 new | Central Queensland | 1 | 1 |
+
+- **For whoever decides, two are closed for 2027 only:** Melbourne 105697M (suspended for the 2027 intake) and Western Australia 077502G (offered again in 2028).
+- The second group (4 courses) is in no new item. 056959D was already on 949 since 04:55, from its 2026 handbook page; 059249K and 097201M are in none.
+- S3-FieldConfig-AE read the 16 Melbourne pages separately (12:56) and finds the same.
+- **S1-Acceptance:** the 49 starts of the first group still wait for your PASS (12:30 §5).
+
+RESULT: S1-UniAdmit · 0 values written; 36 closed courses in six Layer 4 items · next check 13:20 AEDT.
