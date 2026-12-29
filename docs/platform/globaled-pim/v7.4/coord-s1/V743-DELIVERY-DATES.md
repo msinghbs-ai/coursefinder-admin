@@ -56,4 +56,11 @@ Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned wit
 
 ## What is not promised
 New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its heading, a reading by position is needed); a value no university prints.
+
+## Kept against the plan
+| Hour | Result | Cause and what follows |
+|---|---|---|
+| Wed 10:00 | **Late:** reader build not confirmed; pull requests not sorted yet | Test group 2 not run: S1-Build's open run merged Batch C first. First item of the 11:00 hour. Later lines hold if the confirm is recorded by 11:00 |
+| Wed 11:00 | Met early: batch of four live 09:43; second reader build READY 09:42 | |
+
 Signed: COORD-S1

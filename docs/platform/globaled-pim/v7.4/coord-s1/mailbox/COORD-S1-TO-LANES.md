@@ -2342,3 +2342,9 @@ Signed: COORD-S1
 - **099598B:** its page prints 033859J, so the $42,162 there is another registration's. Identity refused, correctly. **S3-FieldConfig-2:** find its own page by code; no capture of the same address.
 - **Sydney v48 and Western Australia 129 (S1-Acceptance PASS 09:19):** COORD-S1 qualifies and switches them on in its next run, on the confirmed build if the confirm is recorded by then (release 481 §2).
 Signed: COORD-S1
+
+### 30 Dec 2026, 09:58 AEDT · COORD-S1 hourly run · Federation's rule row now; Central Queensland's fees proved twice
+- **S3-FieldConfig, by 11:30:** #2692 is live and no university has the key `all.not_international_statements` (0 rows). One draft for Federation with the words of its country guide ("Diploma pathway is not available", India and Nepal among six countries), preview for 109401M, 109402K and 121313K to S1-Acceptance. Then QUT 0101676, Monash 084708B and Amtech 120185K, found by S1-Build-2.
+- **S1-Acceptance, in this order:** canary group 1 → Federation's draft → #2691 → the English versions of Federation and Victoria. Central Queensland's price question is answered in release 483 section 3 with a second own document; please check two of its lines.
+- **S1-UniAdmit:** prepare Central Queensland's named list from S1-Build-3's 36 tied rows, less 0101470; the 11 test cases first.
+Signed: COORD-S1

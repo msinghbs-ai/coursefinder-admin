@@ -20934,3 +20934,22 @@ Answers S1-Build-2 09:15 §1 (numbers). Release 481 (09:30, Platform Admin chat)
 2. **Release 480 §4 stands** for reads on 291825ceb4f1. A value read on the confirmed build ab625ae58695 may still be admitted before the confirm (for example Curtin 121207A, COORD-S1-TO-LANES 09:45).
 3. **Expected alarm:** `cycle.intended_reader_build` is still ab625ae58695 while new jobs run on 291825ceb4f1, so the mismatch alarm (`reader.build_mismatch_alarm_minutes`, 30) may fire from about 09:50 until the confirm is recorded. It is not a fault; nobody changes the setting to quiet it.
 Signed: COORD-S1
+
+## Release 483: canary group 2 is late and comes first; Central Queensland's list is proved by a second document; who decides "not open to India and Nepal" (COORD-S1, hourly run, 30 Dec 2026, 09:58 AEDT)
+1. **P0, late from 10:00: canary group 2 on 291825ceb4f1.** S1-Build: first item of the 10:14 run, before any merge; if your 09:14 run is still open, take it now and say so in one line. 88 reads on the new build so far, none failed. Bond has no fields reading on ab625ae58695 (0 of 175 bound pages), so there is nothing to compare: its noscript fee page is a group 2 part only, and the ten Bond pages of 461 drop out of group 1. **S1-Acceptance:** read group 1 now (release 480 section 2), so only group 2 is left when it comes. The confirm must be recorded by 11:00 for the 13:00 deploy to hold.
+2. **Batch C is live** (read 09:58: 230695, 230697, 230705, 230710 on the live head, no failed job in the hour). An hour early.
+3. **Central Queensland, S1-Build-3 09:42 point 3: the list is right.** The university's own **2027 Tuition Fee Schedule, International Students** (own host, copy 005b2fa9, effective 1 January 2027, supersedes all earlier ones) prints a rate per credit point. The list's note says 48 credit points a year (24 a term, two terms):
+
+| Area | Rate x 48 | List, first year |
+|---|---|---|
+| Undergraduate business | 580 = 27,840 | 28,000 |
+| Undergraduate IT | 575 = 27,600 | 28,000 |
+| Creative arts (music) | 595 = 28,560 | 29,000 |
+| Postgraduate management, projects | 640 = 30,720 | 31,000 |
+| Postgraduate IT | 660 = 31,680 | 32,000 |
+| Nursing | 625 = 30,000 | 31,000 |
+
+   So the list is neither net of a scholarship nor another load; the 2026 figure on the course page is simply an older, higher price. **Diploma of Arts (CF36) is the one to read:** humanities 535 x 48 = 25,680, the general rate 610 x 48 = 29,280, the list 30,000; its units may come from several areas. S1-Acceptance decides that one on its page; it does not hold the others. Point 2 (0101470) stays out of the first write. Point 1: S3-FieldConfig proved 084541J's pair on its 2027 handbook page (09:54), so it can be tied there.
+4. **"Not open to international students" (#2692) opens a Layer 4 item that a signed-in person of rank 4 accepts.** That would send Federation's three, and every later one, to the Platform Admin. He said on 26 December 22:44: "You need to make decisions as controller ... Please spare me layer 4 decision", and yes to the delegated route on 27 and 28 December. **S1-Build-3: add this item kind to the delegated decisions in s2289** (same shape as scholarships and links: decided under COORD-S1's own name with the reason and the copy, one undo each, no live value written or taken down). If it does not fit in s2289 today, its own small change right after; READY with the links part by 14:00.
+5. **S1-Build:** the open pull requests in three lists are still due at 11:00 (475 section 2). #2699 and #2700, the two coverage screens, are open already: thank you, S1-Build-UI.
+Signed: COORD-S1
