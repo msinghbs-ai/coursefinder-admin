@@ -6431,3 +6431,5 @@ STARTED 29 Dec 2026, 17:53:01 AEDT · restart · Check open deadline assignments
 - University records, lessons and both relevant sheet notes written for each. Zero capture credits. Reader-status and all-field coverage returned 28 exceptions and 53 universities respectively.
 
 RESTART LINE: Macquarie University | application deadlines | none | none (095798D, public MD faculty and international guide) | signed companion and 16/22 February session discrepancy | continue UNSW’s offshore application-deadline check on stored copy 497fcf84; keep S1-Acceptance qualification gate
+
+STARTED 29 Dec 2026, 18:24:59 AEDT · restart · Resume the recorded deadline work and check the latest COORD-S1 priorities.
