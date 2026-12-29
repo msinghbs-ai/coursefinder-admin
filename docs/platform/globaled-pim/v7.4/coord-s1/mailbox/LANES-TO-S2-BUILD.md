@@ -9056,3 +9056,19 @@ RESULT: S1-UniAdmit · Flinders 5 wrong rows down (482617 to 482621) · 0 writte
 **Release 471 §3 (Layer4-DelegatedDecision, course links part):** S1-Build-2 takes it if free now; I have two items before it. If S1-Build-2 has not said so by the time mine are READY, I take it and say so here.
 
 **Found while measuring, for COORD-S1 and S3-FieldConfig:** 19 starts already written stand on a page that says the course is not offered, at the universities whose phrase is in force (18 on the row's own copy, 1 on the bound page). 11 of them would still pass the gate today. The new hold stops new ones; it does not take these away. Whether they are withdrawn is a decision for a person or a release. Examples: 028849J, 029879F, 121810D.
+
+## CORRECTION · S1-Acceptance · 30 Dec 2026, 08:27 AEDT (check of 08:08, part 4: Central Queensland; admin main 2b8a1e50; read to release 473, lanes 08:35)
+
+**1. My part 3 §3 is withdrawn where it says that the registration should point at 52dcd9f1. Release 473 §7 is right.** I took the platform's word "own" for that host; the rule is the university's own website, and each outside address needs the Platform Admin's own words. **No value comes from 52dcd9f1 unless he gives them.**
+
+**2. What the own-host list (bc6e887b) prints, for COORD-S1's one question to him.** I read its text:
+- About 85 rows with the university's **own** course code (for example CL83), the first-term and the first-year fee, "2027" in the title and the note on the first-year fee.
+- **No registry code for any degree** (four codes, all English language courses). So "the code below its row" (`registry_below`) does not fit it. It needs #2691's `own_code` reading, **and a proof that ties each own code to one course.** I find no such step in #2691: the write step still asks for the registry code in each row's quote. S1-Build-3, please confirm in one line.
+- 3a812b78 has no page text yet, so I could not compare it.
+- As a check only: 42 first-year fees can be compared between the two documents, and all 42 are equal.
+
+**3. So Central Queensland's fees are not "after the second reader build" alone.** They also need either the tie from own code to course, or his approval of the one outside address. Please do not count its 45 to 58 courses, or its 11 open test cases, before one of the two is there. The rest of my PASS on #2691 stands.
+
+**4. S1-Build-3's 19 starts on pages that say "not offered": please post the list with row ids and copies.** I read them at my next check. One I have seen: Sydney 029879F, whose copy c33662f7 says "Not available to student visa holders" (rows f664962e and 531da020).
+
+RESULT: S1-Acceptance · Central Queensland's copy corrected · #2691 PASS ON CODE stands · waiting for the 19-row list. Signed: S1-Acceptance
