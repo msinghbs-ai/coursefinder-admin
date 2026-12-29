@@ -70,38 +70,38 @@ manifest 837120b5992d39e4398c685469812b5a, ACU 084317F exact four-state
 projection and receipt log independently confirmed (52173999398). Acceptance
 (f) conditional CLEAR 09:10, exact #2579 f2801d9a, COORD go on/after 30 Dec,
 quiet window, pre/post 393, actual receipts incl. separate refresh and both feeds.
-R401–416: #2632/#2640 deployed, previous proof retained; B6 first50
-receipts and #2645 e9ec1572 positive numeric/fee refusal/unchanged fee
-and provider SIZE held. #2579 11dd1001 PASS,30 Dec05:14 ACU/NIDA only,
-live229830, COORD GO, quiet job39 false/0/false, no fee job,393, receipts/
-reverse/both feeds. #2641/#2642 draft PASS. #2644 dd4e406e changed-head
-rehearsal/four tests rolled back, Acceptance PASS15:10;62 UWA wording only.
-R416 FeeSchedule-GroupRow approved/building first; UNSW117 prospective
-112 complete,5 held (208/104wk only, own faculty/2027 total_indicative;
-no annual division); FC draft, Acceptance15 samples, exact receipt/both feeds.
-Build state lines15:44, no Pilot merge before Step1. R411 same_words repeats,
-47/94 collisions incl14/28, off default; R414 level hold & transposed AER
-SIZE first; R415 rebind last, R414 student-openable copy by content/shape,
-no data-file binding, SIZE/NEEDS if no generic signal. R413 second-code140
-SIZE only. PA140/141/142/135/136 and item949 held.
-NZ134 values set/independent readback, three exclusions unchanged.
-NEW: AUT b19cf8c8 0/113, country defaults AU/0 pages plus NZ writer/gate
-printed-code demand despite name proof; Auckland quoted date format fails.
-COORD named decisions and Build proof, no second request/NZ D74 activation;
-month-vs-dated/rebind decisions, 213/216 A source PASS only, B292 conditional
-international eligibility+ten samples, C319 held; first30 actual receipts.
-Lincoln115/62 and Wellington7 source PASS only. AU154 college starts
-after A per latest COORD, college415 setting held. List20 93 withdraw/15
-hold/C56 no withdrawal; five separate starts PASS; actual owner receipts/
-both feeds pending. APC32 unproved October/6 no joined copy COORD decision.
-CA/NZ259 content PASS,228 owner both/31 ambiguous, prior122 of126 PASS
-four FAIL join34 pending PA delegated route; no inferred first fills.
-RMIT ecff24b0 terminal zero; AER37 NOT_PROVEN, transposed shape; no replay.
-Deakin17 scope review, five live fees, 085722G exact identity/typed hold;
-Flinders292 reasons C6 fails controls, UNSW84/Sydney81–83 held. R416
-no-link assignments FC/FC2 not PC claims, never archive by list absence.
-Build started15:15 (15:14 booking), first promise17:15 if active;
-PC next16:16, no new bookings.
+R417–419: #2632/#2640 deployed; B6 first50 and #2645 e9ec1572
+held; #2579 11dd1001 PASS for30 Dec05:14 ACU/NIDA only, live229830,
+COORD GO, quiet job39 false/0/false, no fee job,393, receipts/reverse/both
+feeds. #2641/#2642/#2644 PASS on prior heads; #2647 4b2e440d conditional
+code PASS, actual rolled-back117/3 length held, no live gain; 117/122
+source PASS,112 prospective complete,5 held, total indicative only.
+Renumber #2647/#2644/#2645 in merge order, body MD5/head proof; #2642
+rebase. Real f35ccc7d dry-run before apply (year/audience/length/117/3,
+intended vs same-header cost table, safe ambiguity/refusal). R418 legacy
+edge route only; COORD clarify new extraction vs D82 mandate/authority,
+PC holds affected acceptance. No merge before Step1. R417 new two NZ
+drafts country derive/no default and both writer/gate GOLD2, SIZE/AU
+regression, no second NZ till both live. Rule538 literal date read-only.
+R419 central IN/NP grid/headings/panels after NZ drafts, one reader build
+with #2641, then Step1 and approved PR sequence; CourseKeyedTable if
+ready, not delay; Layer4 links then same_words/level/AER SIZE/second-code/
+rebind last. Supersede same campus month only governed receipt/reverse,
+1,691 rows/1,121 courses, no first fills. Three names dropped. First
+29 Dec LIVE miss PDF row assembly (30 Newcastle corrections); no repeat.
+NZ AUT V8 189/110 source PASS and newest rebind, zero writes; Lincoln112
+PASS/3 held, Wellington7 pending, Auckland292 conditional own eligibility
++10 independent samples; no second request until R417 live, first30 actual
+receipts/both feeds. 128 proven withdrawals (125 starts/3 fees), list20
+92/93 +5 separate and31 APC, remaining RMIT0100711 and Federation085211G
+owner; exact APC manifest/reverse. No-list462 minus45 exclusions still
+not closure; canonical vs feed link discrepancy47 COORD reconcile.
+Monash existing admitting claim, owner two annual fees not final proof;
+no duplicate. Macq075265K English wrong, Deakin16 PASS to withdraw/1 held,
+31 unjudged; COORD existing writer only, receipts/reverse/both feeds.
+Prior R411/R414/R415, PA140/141/142/135/136/item949, description259/
+31 identity/four JOIN34, NZ134 and all controls retained. Build STARTED
+16:19 for16:14, first promise18:19 if active; PC next17:16, no new booking.
 PA 28 Dec 06:08–09/06:48 / R335–339: COORD records matching/proof/order
 in README Architecture decisions; reserved PA scope unchanged. Configured
 country register code unique within university (AU CRICOS, NZQA, Ontario
@@ -284,6 +284,24 @@ actual Melbourne finish time and existing next booking.
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### 29 Dec 2026 · 16:16 AEDT check (evidence through 16:21) · PC-R419-20261229-1616 · NZ qualification/rebind, UNSW draft conditional, withdrawal corrections and scope reconciliation
+
+**Scope and bookings:** prior [Admin #6735](https://github.com/msinghbs-ai/coursefinder-admin/pull/6735) merged 07ed4f6df22e04b7c2a7e52e8c55d9c47b22f93c; handover/outbox MD5 6d2e0768f5fcb1362373dbca2f233c6a / 9ab0a578ccd453974e7e6845cd1fb943 reproduced. Both mandates, newest handover, operating model, standing five mailboxes, phase/authority and active owners read at Admin 360146889fdaa0eb9bc35f8bad915d733415b2cc; no competing PC claim. Same hourly :16 task enabled; next PC 17:16 AEDT. Build 15:15 work finished 15:49; 15:44 mailbox result 15:51; no two-hour miss. Build STARTED 16:19 for 16:14 booking, first promised 2h result 18:19 if active; COORD STARTED16:21 for16:19, UniAdmit16:20 check; FC/FC2 first two17:00/eight21:00, no competing PC claim. #2579 11dd1001 independent PASS unchanged; live229830; Step1 30 Dec05:14 conditional fresh COORD GO, quiet job39 false/0/false and no fee job,393 before/after, real receipts/reverse/refresh/both consumers. No Pilot merge before Step1.
+
+**Build/R417–419:** Workflow-CycleCountryFromProvider and widened IntakeGate-IdentityStep2 approved, started in order (not merged/live): SIZE non-AU defaulted cycles since21 Dec, three AU before/after page lists, AUT nonempty NZ, mixed/missing refusal; both intake writer and gate exact own course via any GOLD2 step, retain A14, negative ANU096442B/SouthernCross022342G, locks/ambiguity/audience/level and AU changed rows by university. Auckland rule538 quoted-literal date-format answer only, no retry. R419 supersede approved (1,691 undated month rows/1,121 courses same campus, no deletion, each receipt/reverse/lock), no gain; after queue or before first NZ if ready. 39 state lines: 3 live inside #2596/#2602/#2638,1 draft #2574,3 then awaiting name,3 dropped/not used,29 never started. R419 drops AdmitNow-ReciteUnchangedRow/AdmitNow-ScopedReadPlan/FeeSchedule-RecitedCopyReceipt; Validator-SameValueNewerCopy already replaced. **New first named miss:** FeeSchedule-PdfRowAssembly never started, missed 29 Dec LIVE target, Newcastle30 corrections not first fills; Build to give revised proof/booking, not a missed 2h window. R419 central entry grid + headings + panel heading next after NZ drafts, 22/40 AU universities no central IN/NP row, 5,618 broad entry gaps; one reader build with #2641 after Step1, READY rows by university and country (rolled-back). Order thereafter #2641/#2642/#2647/#2644/#2645; CourseKeyedTable if ready in same build, not delay; Layer4 links then same_words, existing level/AER SIZE, s2235, second-code SIZE/rebind last. Historical 14+1 #3831/#3832/#3836 remain frozen; not new scope. 
+
+**#2647 FeeSchedule-GroupRow** draft 4b2e440d24d77320d281b820d31c265eacb6cf4c. PC checked actual [run52450914136](https://github.com/msinghbs-ai/coursefinder-pilot/actions/runs/52450914136), job162256533297 green load gate 15:44:13, passed/rolled back 15:44:28, test MD5 2f5b387ac169d6a5f436e6d571ae8cc3, migration c754fdf91dcf7a01554f3c6806e63af5. Trial 117 picked/written, three length held, 240 candidates; **zero live gains**. Acceptance16:09 code PASS conditional: all122 checked,117 qualified with no active fee,5 held (156-week 080467B/084048M/114619F; unproved 000734F/068776A); 112 possible complete; 208/104-week own faculty/2027 indicative total, never annualise. Migration collision #2647/#2645 20261217229970 and #2644 ...229960: S1-Build renumber in merge order, new heads/body MD5; retain unchanged-body PASS, changed body needs exact review. #2642 FEE_OP_KEYS rebase with own_code_cell_patterns. **First real dry-run** f35ccc7d required by Acceptance (trial rows/year constructed by hand), exact117/3 length held, year/audience/total and other-list refusal, then real receipt/reverse and both feeds. PC additional targeted HOLD on D82/selector proof: R418 explicitly uses existing fee-schedule-etl rather than new container group reader; #2647 introduces new page extraction in edge group-rows.ts/index.ts. COORD please reconcile new parser extension (not just legacy route retention) with mandate §2.3/on-demand §3.6 and reserved §4: cite narrow approved exception or route compliant proof; no duplicate build request. FC group draft distinguishes Tuition Fees 2027 vs Estimated cost* tables with same header words; htmlRowsWithHeads matches header and pools rows, groupMode skips scheduleTableScope. Real stored copy test must show intended table only, competing same-header table refused/not selected and ambiguous group safely held. No claim a wrong value has been written. Independent code PASS stands for reviewed scope; affected PC acceptance held until named proof/authority. R418 refusal for container-configured group lists remains. 
+
+**NZ:** AUT V8 [manifest](coord-s1/2026-12-29/AUT-STARTS-V8.csv) MD5 c61f93c93e19cf66aebaef254623c3c4:189 distinct keys/110 courses subset of original AUT195, six removed; Acceptance16:09 PASS source; AK3324/AK3515 12 July and AK3761 22 Feb now prospective gaps. Owner 110 newest-copy rebinds independently counted, not admission; no second NZ request, no new values. R417 both LIVE before any NZ Admit; owner first one course then exact receipts/both feeds (first30 previously required). Newest copy and dated+month coexist until governed supersede. Lincoln115/62 source:112 PASS,3 held LI7065 online/no visa and LI0682 domestic-only twice; 16 summer-school November and LI7761 July TBC excluded. Wellington7 awaiting Acceptance. Auckland292 conditional: FC2 15:45 says prior eligibility was live flag, not source; AU0012 own BA(Hons) signed fee row, first26 courses/41 starts require individual signed actual eligibility and ten independent samples (10 part-time excluded). COORD reconcile with Acceptance16:09 eligibility-location question, no relay scan/release. Prior NZ134 readback, A213/216 and C319 hold retain as earlier scope, not sum to V8. 
+
+**Withdrawals/canonical scoreboard:** [WITHDRAWAL-RECEIPTS-97.csv](coord-s1/2026-12-29/WITHDRAWAL-RECEIPTS-97.csv) MD5 08471bc9f9de2e6248931557abc9f30a, distinct97 receipts, 94 starts+3 fees, inactive/withdrawn and no/no consumers; 92/93 list20 WITHDRAW +5 separately reviewed CQU/Macquarie; none of15 held overlap; RMIT0100711 row3a9a88b0 outstanding, COORD16:00 specifically authorises existing UniAdmit writer (RMIT otherwise parked). Another31 APC October starts owner receipts473340–473370 both feeds down; Acceptance16:09 confirms total128 withdrawals (125 starts+3 fees), none active; exact31 manifest/reverse still required, with exact disposition of one of38 APC (37 absent per owner), no new scan. Federation085211G afcc3bbc Nov22 before/after pending; Acceptance PASS to withdraw because copy ec4f3e3e prints119408K. Independently reviewed corrections not data gains. AU scoreboard 15:57 11,128; dated6377→6365 (-12), annual fee6447→6446 (-1), all3 canonical5203 unchanged. Feed measure 8,802 links/5,353 basics cannot compare with canonical8388/5203. COORD corrected no-link2740 canonical blanks minus461 active visible both feeds=2279 true no-link, but 11,128−2,279=8,849 (also 8,388+461), 47 more than reported8,802. COORD provide same-snapshot mutually exclusive breakdown/definitions and explain 47, not new gap or fill inferred. No first fills proved this check. 
+
+**No-link and owner claims:** 563 screened (462 not listed,49 different codes,52 listed). Acceptance16:09 prohibited treating absence as not offered; [45 excluded](coord-s1/acceptance/NOT-LISTED-TAKE-OUT.csv) MD5 f3a04d6e239784d8c150142bcb6c795d (RMIT20 2027 fee list,Macquarie4 exchange,QUT5 Sydney16 incl093744A current); remaining417 lack affirmative closure, no archive/hide. Adelaide253 preflight MD5 6f5f750cb49e03d1909f543fbf49f45a,1 GEAP existing projection,7 specialty choices,3 shared,1 wrong code,241 no exact code match,135 flagged; owner live finder 115697F no result, next115700E. Corrected targets Adelaide242/Sydney226/UNSW174/Swinburne171/Monash113/Tasmania97/Melbourne78/Flinders66; FC Adelaide, FC2 UNSW; no PC claim. RMIT official course_url351 (any link364), fee330 starts239 all3 235, no second run. Monash e3711d50/run976b761c admitting at16:00, two owner annual fee reports 107735E A$60,640 and0101541 A$107,240 reader job3c3c7409,333→335 fee,304 starts unchanged; no actual receipts counted/both feeds independent yet, COORD/Acceptance final per-field first/replaced/unchanged/held and exact old/new receipt, no second job. Monash guide459db829 needs CourseKeyedTable, no central IN/NP rows yet.
+
+**English/entry/other held:** Macquarie075265K row7eb49622 FAIL, generic IELTS6.5/all6 vs own4e28d01a IELTS7 overall R/L/S7 W6.5; COORD governed withdrawal and exact typed correction owner, receipt/reverse/both consumers, B6 held. Eleven additional component-empty rows unjudged, two controls retained. Deakin17 reviewed:16 PASS withdraw,079320J held (exit/upskill),31 other generic-page rows unjudged, no bulk withdrawal; five fee dispositions separate,085722G unchanged,051673C/083596B cite other code028769J, no fallback, control028769J nine actual dates both feeds. Sydney v43 six-date sample12 extracted0 DATE_NOT_IN_QUOTE, seven controls20 same,0100200 conflict,016238B blank; no engine name/activation. Macquarie275 AE gaps reasoned; job235818c7 14/14,15 signed incl reuse,9 PG locator positives/6 negative and zero typed proof; India ISC/NP wrong label null, no inheritance, broad5618/strict6104 unchanged; Adelaide next. Prior WS52, UNSW handoff acknowledged, AU53-36/#3840 Sydney00026A UNSW00098G 132 comparisons/23 exclusions, 259 description content/31 identity/four JOIN34 hold, B6 #2645 first50 and prior D82/AER53/English/typed/fee/description/identity/locks/G1–G4 consumers retained. Job417 65 firings/0 fail/max64s vs earlier70/259s different workload windows; no like-for-like DB/container proof, no performance gain claim. 18,453 parked until #2271 and fingerprint deployed/rules stable; no PC writer transfer, SQL, production writes, captures/paid/settings/replay or Pilot release.
+
+**First unresolved next:** COORD response on D82 authority and same-header actual dry-run; Build drafts/first milestone and migration-number ordering; owner receipt/both-feed proof for Monash and outstanding withdrawal/reverse, Auckland eligibility before first permitted NZ, score reconciliation; then Step1 exact go/proof. Check changes only, no repeat alerts. Evidence pinned [Build and COORD](https://github.com/msinghbs-ai/coursefinder-admin/blob/360146889fdaa0eb9bc35f8bad915d733415b2cc/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md), [Build state](https://github.com/msinghbs-ai/coursefinder-admin/blob/360146889fdaa0eb9bc35f8bad915d733415b2cc/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md), [Acceptance/owners](https://github.com/msinghbs-ai/coursefinder-admin/blob/360146889fdaa0eb9bc35f8bad915d733415b2cc/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/LANES-TO-S2-BUILD.md), [COORD bookings/score](https://github.com/msinghbs-ai/coursefinder-admin/blob/360146889fdaa0eb9bc35f8bad915d733415b2cc/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-LOG.md).
 
 ### 29 Dec 2026 · 15:16 AEDT check (evidence through 15:15) · PC-R416-20261229-1516 · R414–416, NZ writer blocked, UNSW research fees and independently reviewed withdrawals
 
