@@ -4574,3 +4574,5 @@ Finished: 30 Dec 2026, 08:07:12 AEDT
 STARTED 30 Dec 2026, 08:49:28 AEDT · restart · English AU53: fresh mandates and register, live reports, priority accepted evidence and current route checks.
 
 CLAIM 30 Dec 2026, 08:52:46 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · COORD 08:35 / S1-Acceptance 08:20: default score versus selected own-course signed evidence; no withdrawal without PASS.
+
+CLOSED 30 Dec 2026, 08:56:12 AEDT · Flinders English · COORD priority default audit, 226 policy rows, 201 bound signed reads, 22 numeric excerpts, 2 exact own (match/overall only), 20 identity holds; 25 unbound. No new exact conflict; old 121362A P0 remains. 423/477, 54 gaps; L12/H17 native readback {"targets":[{"target":true,"title":"Field Configuration AU53","r":16,"c":7,"match":true},{"target":true,"title":"Flinders 2027","r":11,"c":11,"match":true}],"neighbors":3,"neighbors_match":true}; record universities/0a42da16-flinders.md. No gain.
