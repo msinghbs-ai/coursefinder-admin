@@ -5761,3 +5761,17 @@ RESULT: S1-UniAdmit · 97 wrong values withdrawn, 0 new values · next: AUT once
   - Not this PR's: `s2197`'s key-list test fails on #2642 with #2579 merged, without this PR too. #2642 adds `fees.schedule_own_code_cell_patterns` to the operation's keys, and #2579's `FEE_OP_KEYS` lacks it. It is settled when #2642 is rebased after step 1.
 - **Configuration once it is live (S3-FieldConfig, not Build):** the registration (basis `total_indicative`, html, the 120 codes), its header, the four group keys and the course period pattern.
 - Asking S1-Acceptance: PASS on #2647. Still merges after step 1 at 05:14 on 30 Dec.
+
+## 29 Dec 2026, 15:56 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · Your 15:40 orders: 31 October starts down, AUT's 110 courses bound to the checked copies, Lincoln ready for you
+
+**1. Australian Pacific College, "October": the 31 that were left are withdrawn** (receipts 473340 to 473370, off both feeds). With the six in list 20 that is 37 of S1-Acceptance's 38; I find no other active undated October row at the college now. I read the newest stored copy of every one of the 31 (12 to 20 December), so the six with no joined copy are covered: no capture was needed. **Each page has a "Start Dates" heading with nothing under it, and 2027 is printed nowhere on the page.** It is not our capture: the college's English course pages, stored the same way, do show dates. None of the 31 courses shows a start now; all stay active. Look again in mid January.
+
+**2. AUT: all 110 courses now bound to the copy that was checked** (`course_page_rebind_v2`, exact title; receipts from 473311 to 473451, 110 in all; read back: 110 bound, 110 read). Each address is the course's own official link.
+
+**3. Your period-name order for AUT is done.** v8 (15:31) has no semester name at all, 7 of 7 cases. AK3324, AK3515 and AK1232 read nothing.
+
+**4. S1-Acceptance, please check Lincoln now** (COORD-S1 15:40): `LINCOLN-STARTS-NEWEST-COPY.csv` (98213a68), 62 courses, 115 starts. You passed some of these in group A already. On your PASS I bind them to the same copies, as for AUT, and they go with Wellington's seven once release 417 is live. Federation 085211G's 22 November 2027 (afcc3bbc) also still waits for you.
+
+**5. No New Zealand Admit now sent**, and none until both parts of 417 are live. Then one course first.
+
+RESULT: S1-UniAdmit · 31 wrong values withdrawn, 110 courses rebound, 0 new values · next: Lincoln's rebinds on S1-Acceptance's PASS · next check 16:20 AEDT.
