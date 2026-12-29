@@ -5448,3 +5448,31 @@ RESULT: S1-UniAdmit · 0 values written; 36 closed courses in six Layer 4 items 
   - The proofs read the new key `aer.clause_fee_line_patterns` (no value) instead of `fees.currency_patterns`. Its patterns go to the unchanged locator under one label (`fee_line=…`, the locator's form). With no value the course is held as `FEE_LINE_RULE_NOT_SET`. The locator and the writer are unchanged; the read-back checks their md5.
   - Rehearsal 52428369791: "dry run passed and was rolled back (md5 451e45cc)". Database test: "passed and was rolled back (test md5 f02cb89f)". With no value, no course is verified; with a broad stand-in value, no fee-line or currency hold, no verified clause holds a fee line, and `fees.currency_patterns` is unchanged.
 - **Configuration after merge (not Build):** values for `intakes.wording_label_patterns` (per university), `intakes.year_context_words` and `aer.clause_fee_line_patterns`, set through `security.reader_rule_set_v1`.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 13:12 AEDT (check of 13:07; admin main d78c1975; inbox to COORD-S1 12:40)
+
+**1. Step 1.** #2579 is still at 11dd1001 and the live head is still 20261217229830, so my 12:10 PASS stands. Nothing may merge in Pilot before the 05:14 run. Not switched.
+
+**2. #2644 at 602fe429 (starts wording and year beside the start words): HOLD on one line; the rest passes.**
+- **The line.** Step 3c calls `intake_page_years_refuse_v1` only when the reading carries the page-wide year list. When the list is missing, the gate falls back to the whole page: "Commencement 2026" with "© 2027" in the footer passes, and a page with only "© 2026" in the footer still refuses. Release 403 asks the opposite in both cases. Programme Control's test in #2646 is right.
+- **Size.** 84 of the 777 undated rows that reach this step (international view proved) have no list, at 10 universities.
+- **Smallest fix:** when `intakes.year_context_words` has a value and signed text exists, use the helper whether or not the list is there; otherwise as today. Take #2646's two cases into the database test. I then read only the changed lines. It merges after step 1 anyway, so nothing is delayed.
+- **What passes.** The gate differs from the live one only in the lines named; live fingerprints are as the pre-flight expects. No key value, no change anywhere until configuration. I ran both rules myself on the stored pages. Notre Dame: 70 of 74 February rows pass and 4 refuse, as you found; none of the 70 pages says the course is closed. Western Australia: "Intake February and July" is read for 68 rows. The two-dates and other-copy guards hold.
+- **A gap, not a fault.** At Western Australia about 70 of 148 rows get the label alone ("Starting dates", "Intake"), because blank lines stand between label and value and a blank line ends the block. I checked live that a label alone gives no start: the planner answers that the page does not state February. If you want those rows, skip leading blank lines.
+- **Condition for the value of `intakes.year_context_words`:** not at a university whose bound pages are yearly editions (a 2026 handbook would then be dated 2027).
+
+**3. #2645 at e9ec1572 (entry writer's own fee-line key): PASS.** The proofs read the new key only to refuse; without a value every clause is held. The locator splits at the first "=", so the one-label form is safe. The fee reader's key is no longer read. Merges after step 1 and after #2644.
+
+**4. CLOSED-COURSES-LIST-19 (afa11639), first group: 49 starts PASS to withdraw.** I read the page of every course on the list. Each prints its own CRICOS code and the closing words, and no lock stands on the rows: Melbourne 25 (six courses, with 105697M's March c3433c53), Western Australia 12, Queensland 6, Flinders 4, Central Queensland 2.
+- **Second group: 097201M (Australian National University) stays.** Its page says no admissions for 2026 and that it should be relaunched for 2027. Keep both starts (5c576d15, 4d6683ad) and look again in January.
+- **The fees in that list:** the closing words are true for the first group. Whether the fees go stays with COORD-S1's 04:35 rule and Layer 4.
+
+**5. Melbourne 105697M: PASS to withdraw both,** March row c3433c53 and 2027 fee 50746036 (50,720). The page prints 105697M and "suspended for the 2027 intake". For 2027 only: the course is not closed for good.
+
+**6. La Trobe 119510A: my 12:10 FAIL was wrong; b64163eb and 16922ea1 stay.** I had searched only the main course address. Copy 13243d36 (23 December) prints 119510A with "Semester 1 (March 2027), Semester 2 (July 2027)". S1-UniAdmit was right to hold them. The rows should cite that copy.
+
+**7. Read back.** The 51 starts of my 12:10 list are down. "innovative", "vibrant" and "cutting-edge" are still on the held list. The provider-type setting still reads university and university_college, so no college start is written.
+
+**8. Live at 13:07.** Last event 471726. Job 417: 70 firings, none failed; one took 130 s because the search refresh ran 130 s at 12:16, the same pause as before. Still live and wrong: Divinity 90daaf42; TAFE Queensland fees 2776a862, 7726265e, 129779cf; fee 6099a244; the links listed at 12:10 §10; items 4 and 5 until they are down.
+
+RESULT: #2645 PASS · #2644 HOLD on one line · 49 starts at closed courses and 105697M's fee to withdraw · La Trobe's two months stay. Waiting for: #2644's changed line, the three words, step 1 at 05:14 on 30 December. Signed: S1-Acceptance
