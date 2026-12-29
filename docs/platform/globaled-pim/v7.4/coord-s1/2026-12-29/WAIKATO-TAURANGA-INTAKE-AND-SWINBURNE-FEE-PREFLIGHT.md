@@ -132,3 +132,30 @@ Both the direct intake proof and its proof selector returned `OFFICIAL_COURSE_BI
 All three settled `failed / FIRECRAWL_NOT_ACCEPTED_500`, with zero stored pages and no credits recorded in the crawl receipts. No signed candidate, reader switch, binding or fee write resulted. Keep current fees on the retained controls. Of the 11 manifest courses, nine still have no fresh attempt. Before opening those nine, establish one successful exact selected capture on the existing declared action and sign its audience, edition, identity and fee. Sydney draft 90 remains draft and unreviewed; the live job snapshots found no route that accepts its inactive date-role setting for the required signed comparison.
 
 30 Dec 2026, 01:43:44 AEDT · Swinburne fees · The governed Firecrawl capture failed at the service for both the ICT research page and the MBA control. Existing copy v28's recorded International click alone also returned FIRECRAWL_NOT_ACCEPTED_500. Test a selected-view capture on a small control set before spending on the whole fee cohort.
+
+## 30 Dec 2026, 01:52:25 AEDT · Swinburne exact fee-schedule companion and period comparison
+
+[The university’s international-agent page](https://www.swinburne.edu.au/life-at-swinburne/international-students/information-for-agents/) was captured once (receipt `d120d2c5-1ff0-4c1c-a4df-80bb4a880aee`). Stored evidence `3de8881a-9400-4115-980e-e48351a826f1`, SHA-256 `f05e7224610c0d6afe63c78fa61eb46be6b32809c450e6aa890a30d2e21b80ec`. Signed `page_text_v1` job `f8753d8c-bc45-4f1e-82d5-0e9ec8be77c8` completed 1/1 on `ab625ae58695`, with a matching hash. Signed heading: **“Course fees for international students”**. Signed links contain the exact [2027 undergraduate PDF](https://www.swinburne.edu.au/downloads/Undergraduate-Course-Fees-2027-International.pdf) and [2027 postgraduate PDF](https://www.swinburne.edu.au/downloads/Postgraduate-Course-Fees-2027-International.pdf) registered as `swinburne_ug_2027` and `swinburne_pg_2027`. Both sections explicitly identify 2027. They are the proposed audience companion for independent review. The read succeeded after the separate selected-rendering calls failed. The previous cohort has nine remaining selected captures.
+
+The capture receipt reports 1 Firecrawl credit and the plan balance moved 39,218 to 39,217. The closed on-demand window (`7e0e435f`) attributes zero units, so use the capture receipt and balance as the measured charge. Signed reader estimate US$0.0005. No registrations edited or fee schedules replayed. Release 452 keeps the gated fee read on hold. The held undergraduate registration `00111d_2027_7cdf6510b554` stays held, and the PDF's printed fee periods must remain row-specific.
+
+Both consumers return derived register annual amounts for 0100753 (A$45,600), 108352A and 108357G (A$44,300 each), and 108360A and 119076C (A$46,300 each). The undergraduate PDF prints those amounts per year. This is an evidence comparison only; the feeds still use the register fallback. The postgraduate audit below uses the signed exact-code text from `586a0261` on `0c31f7c0`, checked against the current university PDF, and the published 2027 tuition objects in both feeds.
+
+| CRICOS | PDF basis and amount | Website v3 and Zoho v3 | Active 2027 fee row to review |
+|---|---|---|---|
+| 067407A | Total A$25,180 | Annual A$25,180 | `1f15703f-f1ac-47cc-9d99-998d4020f511` |
+| 075389J | Total A$25,180 | Annual A$25,180 | `63be4242-f467-4c93-bd5f-e3655a460ee9` |
+| 083471D | Total A$45,910 | Annual A$45,910 | `09e97e48-c071-4aed-9d96-781c0b4ee2ea` |
+| 088130G | Total A$22,380 | Annual A$22,380 | `851328c4-9c9f-4846-b0dc-2e1e48bd6785` |
+| 092706D | Total A$25,180 | Annual A$25,180 | `dbea6643-a1c7-4121-a6c4-d66978c8682d` |
+| 098493G | Total A$46,990 | Annual A$46,990 | `87629c55-6101-4563-b131-5dcf06eecf45` |
+| 099118A | Total A$46,990 | Annual A$46,990 | `4ea94c24-83ba-4467-883d-47600fb0d335` |
+| 102645C | Total A$20,150 | Annual A$20,150 | `b3e59c66-d6f3-4a15-ab32-4e0dae3394de` |
+| 103428D | Total A$49,320 | Annual A$49,320 | `ef757bc7-e7f9-44b0-85c7-ed441da3503f` |
+| 107394K | Total A$49,320 | Annual A$49,320 | `95bf8049-64b8-42da-bfdf-303a369b1e97` |
+| 113014K | Total A$38,960 | Annual A$38,960 | `3c929a11-6ba4-4c87-8920-197db712d389` |
+| 117595G | Total A$38,960 | Annual A$38,050 | Separate amount and basis conflict |
+| 0101744 | Total A$17,570 | 2026 annual A$17,570 | Separate year and basis discrepancy |
+| 097340M | Total A$26,000 | 2027 total A$26,000 | Unchanged control |
+
+067407A (six months) is representative. Its own [live course page](https://www.swinburne.edu.au/course/postgraduate/graduate-certificate-of-professional-accounting/) labels A$25,180 yearly while the official 2027 schedule prints A$25,180 total. Stored PDF text job `6c13a985` corroborates the exact row and suffix. Request an independent source-precedence decision for the eleven same-amount rows and review the two distinct discrepancies before changing any active value. Keep the 097340M control. Swinburne 2027 tuition coverage stayed 170/395; no value admitted.
