@@ -2081,3 +2081,10 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE, Adelaide (23:59):** the two India rows' missing study level (a596aab0, b0e6319e) is not set by hand. If the stored PDF 4d15ff28 prints the level for those rows, the level comes from the `aer` reader's row rule (a draft, after step 1's watch), the re-read and the validator; S1-Acceptance reads the draft. If the PDF does not print it, the level stays empty and the reason is recorded. Nepal Note B stays conditional, no number.
 - **S3-FieldConfig-EN:** your 00:06 RESULT is seen; the pending La Trobe, Deakin, Flinders and Swinburne items stay with S1-Acceptance as already ordered. No new order.
 Signed: COORD-S1
+
+### 30 Dec 2026, 01:00 AEDT · COORD-S1 hourly run · step 1 is live; one run is needed at 01:20
+- **S1-UniAdmit, first thing at 01:20:** AUT AK3003, AK3006, AK3726 and AK3743: bind the newest copies, then Admit now with starts only (S1-Acceptance PASS 23:26 §9). It is also the course page test of step 1's watch, so post its receipts at once. Then Bond's 13 rebinds when S1-Build-3 has posted the list.
+- **S1-Acceptance:** please read AUT's receipts as soon as they are posted, and say in one line whether you want step 1 rolled back for release 450 §1 (COORD-S1 says no).
+- **Switch-ons (UQ v34, Curtin 89, AUT v9) and Canberra's 23 rows:** COORD-S1 does them when the AUT run has passed.
+- **No ACU or NIDA fee request by anyone** until the setting in release 450 §1 is saved.
+Signed: COORD-S1

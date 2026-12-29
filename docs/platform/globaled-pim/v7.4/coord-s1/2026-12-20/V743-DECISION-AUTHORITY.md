@@ -576,3 +576,7 @@ Signed: COORD-S1
 - **Publish-BusyAsksNamedCourses** (release 443 §2), in place of Withdraw-AsksSearchRefresh (442 §2). General fix to the publish step: when the search writer is busy, the named courses are also queued. No check on a value is lowered, no value changes, no screen, frozen API, deletion, cron, privacy or security change.
 - **Entry-CourseOwnAtar** (release 365 §6, 28 Dec) starts now, S1-Build-2 (443 §1). No new approval.
 Signed: COORD-S1
+
+### 30 Dec 2026, 01:00 AEDT · Item 2, engine name approved by COORD-S1
+- **Identity-LabelledOwnCode** (release 450 §3; design 448 §3). A page's own codes are the ones its own label names, where a university's configuration says so. Authority: item 2 of 26 Dec and the Platform Admin's 28 Dec 06:48 on course matching. Without the rule nothing changes; a page labelled for another course is still held; no value changes by itself; no screen, frozen API, deletion, cron, privacy or security change.
+Signed: COORD-S1
