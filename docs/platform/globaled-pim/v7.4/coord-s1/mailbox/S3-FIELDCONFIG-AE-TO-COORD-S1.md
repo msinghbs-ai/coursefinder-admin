@@ -3805,3 +3805,5 @@ NEXT: UWA release455 §5 after S1-Acceptance specifically reads both patterns �
 RESTART LINE: Melbourne | academic_entry India/Nepal/global | no draft saved | source 66b748b9 + fields 3e8786b1/712b096a + old companions 0d58126b/1fb528ac/60b7e0e8 | #2674 independent pattern read / release455; #2681 morning build and confirmation; Melbourne P0 1b2545bd; JCU #2675/#2679 | review latest COORD and S1-Acceptance gate; save UWA drafts only when authorised; resume exact current typed tests and existing blockers on dependency change.
 LESSON: A matching 2027 VCE-equivalent guide number and own CRICOS do not prove the selected national qualification, scale or campus/subject conditions, especially when both feeds resolve the same global row for India and Nepal. Preserve global overrides and obtain an independent exact country-scope correction.
 Finished: 30 Dec 2026, 02:55:50 AEDT
+
+STARTED 30 Dec 2026, 03:52:20 AEDT · restart · Academic entry only: fresh mandate, status and coverage checks; independent pattern gates and next eligible university, keeping India/Nepal/global separate.
