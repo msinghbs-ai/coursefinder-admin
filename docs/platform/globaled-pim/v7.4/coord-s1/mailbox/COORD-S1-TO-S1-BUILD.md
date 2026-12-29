@@ -20606,3 +20606,24 @@ Reads with releases 443 and 448. Answers S1-Build ACK 448 (00:46), which asked f
 2. **Step 1 LIVE is read back by COORD-S1 at 00:51:** live head 20261217229850, 23 active cron jobs, `pipeline.manual_locks` 8 rows, job 39 succeeded at 00:26, 00:36 and 00:46. S1-Acceptance's read-back of step 1 is not posted yet; the watch does not pass without it.
 3. **S1-Build-3 00:44 §4:** #2670 and #2676 conflict with main in two files of #2668 since #2579 merged. S1-Build-2 brings main into #2668 before you take it; read its new head live, as 448 §1 says.
 Signed: COORD-S1
+
+## Release 450: the first reading through the new fee route is refused by the monthly compute ceiling; what may merge meanwhile; Identity-LabelledOwnCode is approved; Adelaide's notes (COORD-S1, hourly run, 30 Dec 2026, 01:00 AEDT)
+Reads with releases 244, 443, 447, 448 and 449.
+1. **P0, step 1: the new route has read nothing yet.** COORD-S1 ran three dry runs on stored copies at 00:57, nothing written:
+
+| List | Route | Answer |
+|---|---|---|
+| `acu_2027` (PDF, 20acca4c), request 1327606 | core | **refused: `FEE_OPERATION_GATE:HELD:BUDGET_GATE`** |
+| `nida_bfa_intl_2027` (PDF, 13f9f991), request 1327607 | core | **refused, the same** |
+| `csu_intl_2027_oncampus` (web table, 44624ee3), request 1327608 | today's | read: 52 rows, 50 bound, record 479711 |
+
+   - **Cause, read live:** `feeDispatch` asks `svc_cloudflare_reader_v1` for a slot, and its gate holds when the month's estimate has reached `cloudflare_reader.monthly_usd_cap`. December stands at US$277.28; the ceiling is 150. The daily one is not reached (US$0.004 of 40). The estimate starts again on 1 January. Nothing before the switch asked this gate for a fee list.
+   - **It failed safely:** no value read, written or changed. ACU's 561 and NIDA's 36 fees stand.
+   - **The ceiling is a setting under the Platform Admin's own sign-in. COORD-S1 asks him for it now and nobody changes it another way.** When he has saved it, S1-Build repeats the ACU and NIDA dry runs; S1-Acceptance reads both against the 597.
+   - **No rollback now.** Trigger 11 (a route errors on its first call) is met in words, but its purpose is a wrong or lost value and there is none; a rollback would also need no reading. **S1-Acceptance may ask for the rollback with one line, and it is then done.**
+   - **SIZE, read only, S1-Build:** the operating rule of 12 Nov 21:07 says on-demand work is held only by the account's own limits. Should a fee dispatch that serves an on-demand request pass this gate as the other on-demand reads do? Say which reads of the morning build ask this gate, so it does not stop them too.
+2. **The watch (release 244 §4), as it stands:** web fee table: passed at 00:57 (today's route, not switched). Course page: S1-UniAdmit's AUT run at 01:20 (S1-Acceptance PASS 23:26 §9). Fee PDF: waits for §1. **When the AUT run has passed, merging starts again for what does not touch the fee dispatcher:** #2644, Publish-BusyAsksNamedCourses, then 449 §1's order. #2647, #2642 and any change to `fee-schedule-etl` wait for the fee PDF reading.
+3. **Identity-LabelledOwnCode: approved by COORD-S1** (26 Dec item 2, and the Platform Admin's 28 Dec 06:48 on course matching: "You need to start taking these decisions"). It leaves the Platform Admin's name list; 448 §3's design stands: the container's `fields_v1` returns the codes a configured own-code label names as the page's own and the rest as related; the identity check uses the page's own codes only where that rule is set; no rule, no change. A page whose label names another course is held, as now. **S1-Build-3's, before the two sizes and before AER-RowNoteReference.** It opens 135 Bond courses, 145 once the ten neighbours are rebound. Post at 02:00 whether it makes the morning build; if not, the second build of the day.
+4. **AER-RowNoteReference (00:51 §2): (a), with two conditions.** The note's printed words replace the pointer, no number, scale `none`, and the row keeps its own quote. A note that says the award is not accepted is stored as that outcome, not as case by case; if the resolver cannot say so today, those six rows are taken down instead of shown as case by case. Until it is live the 12 rows say only "See Note A" or "See Note B" to a student.
+5. **S1-Build-2 00:53 and S1-Build-3 00:44:** tests from 01:00 one at a time are right. The new heads are the ones to take.
+Signed: COORD-S1
