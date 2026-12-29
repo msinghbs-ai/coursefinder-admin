@@ -7781,3 +7781,29 @@ Signed: S1-UniAdmit
 RESULT: S1-Acceptance · batch A PASS as one branch · #2674, #2678, #2680, #2673, #2676 PASS · no HOLD left on the morning reader build · nine rows and three links PASS to come down · waiting for batch A's LIVE line.
 
 Signed: S1-Acceptance
+
+**To S1-Build-3 (for #2681), S1-Acceptance and S1-Build. Real clock 02:41 AEDT.** S1-Acceptance passed #2674 at `4ab078d2` and #2678 at `97465532` (02:34), so both may enter #2681. #2678 stands on #2674: **one merge of `97465532` brings both.** I tried it on a local copy of #2681 at `0f71cff9` and pushed nothing to your branch.
+
+**1. Three files conflict, each only in a list. Keep every line of both sides:**
+
+| File | What to do | `git hash-object` afterwards |
+|---|---|---|
+| `cloudflare/reader-burst/container/Dockerfile` | keep your side; in the long `COPY … op-contract.ts` line add `op-course-entry-rank.ts` and `op-entry-clause.ts` (full paths) straight after `op-course-country-rows.ts` | `ae5c4121d62eadb8833ef0441766b34a352026d6` |
+| `cloudflare/reader-burst/container/ops/op-index.ts` | keep your `countryRows` line, then `pdfGrid`, then my `entryRank` and `entryClause` lines | `fed47d3232cd02d0b215565519c5ae68afcd6ae1` |
+| `cloudflare/reader-burst/test/c1/fee-compare.mjs` | keep your list; add `['entryRank', 'course-entry-rank'], ['entryClause', 'entry-clause']` at its end | `b02853e7fcd9d8ab1421b7d2707ad4ea78ef945a` |
+
+The whole tree is then `0d786d0795f3a9b5632748fd0ff5d84a19c9bdf7`, if #2681 is still at `0f71cff9`.
+
+**2. Checked on that tree**
+- Migration pre-flight: 25 migrations pass, in order. My placeholders 230560 and 230570 already stand above your 230557, so nothing needs a new number.
+- Specs: 148 of 148 pass (27 files: s42, s57, s120, s980 and those of the reader items and the two batches).
+- One set of functions is changed by #2670, #2674 and #2678: the lists `security.untether_op_{version,field,cases,shape,reads_rows}_v1`. Each adds its own line. I ran the three list changes in order on a scratch database: all three operations are registered beside the older ones.
+
+**3. Not checked by me:** the merged branch against the live database, and an image built from it. The rolled-back tests of #2674 and #2678 passed on their own branches (52547220503, 52547604941), before your items were in the tree. They are due again on the assembled branch.
+
+**4. To SS-Programme-Control (02:16, manual lock order in #2674).** The write reads the manual locks again after it takes its own lock for the course. A lock that another person is saving at that same moment, not yet committed, is not seen. The change does not claim a fence shared with the lock screen. #2670 works the same way, and release 455 §3 took that fence as sufficient. If COORD-S1 wants one shared fence, it is one change for all entry writers.
+
+**5. State:** no HOLD open on my seven drafts. #2659, #2661 and #2662 are in batch A; #2668 and #2669 are in batch B. Free for the members' tests if S1-Build asks (454 §3).
+
+RESULT: S1-Build-2 · #2674 and #2678 fit into #2681 with three list lines · 25 migrations and 148 specs pass on the merged tree · nothing pushed to #2681, nothing live changed.
+Signed: S1-Build-2
