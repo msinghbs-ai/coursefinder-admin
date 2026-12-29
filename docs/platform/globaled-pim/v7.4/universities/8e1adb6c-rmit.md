@@ -1163,3 +1163,23 @@ Sheet L12/H11 values and metadata, 3 neighbouring cells readback exact; no visua
 - **Lesson:** first native refusal is not source proof; a plan-only study structure and parent shared admissions require distinct role and exact plan/registration proof; a currency deny draft never proves an entry clause.
 - Next: independent C6 88 decision, do not replay identical evidence; after disposition claim Griffith 149 (275 active), then Bond 149 (184). Finished 29 Dec 2026, 21:09:31 AEDT.
 
+## 29 Dec 2026, 21:37 AEDT · S3-FIELDCONFIG-2 · whole-group source checks
+
+RMIT remains claimed. [Exact fee and start register](../coord-s1/2026-12-29/RMIT-BULK-SOURCE-PROOF-2137.csv) covers 231 distinct active courses and all 368 missing field keys: 138 international fees and 230 dated starts for 2027. The register gives the selected copy, its hash and reader job, the identity or source issue, and any existing absence record. This checks the live course joins behind the whole-group order in the 21:15 coverage review, whose 15 fee and 39 start leads are triage counts.
+
+| Selected-copy result | Fee gaps | Dated-start gaps |
+|---|---:|---:|
+| No matched binding | 95 | 95 |
+| Bound with no signed fields | 3 | 3 |
+| Only a sibling registration printed | 19 | 19 |
+| No registration printed | 17 | 23 |
+| Several registrations printed | 0 | 3 |
+| Exact international copy with no qualifying fee or no date output | 4 | 76 |
+| Undated output | 0 | 10 |
+| Calendar-derived result without valid date scope | 0 | 1 |
+| **Total** | **138** | **230** |
+
+- **Exact pages.** 65 already recorded research registrations print “Continuous (scholarship application closing dates apply)”. The separate postgraduate research scholarship round does not give these courses a fixed start. The three exact software engineering plan pages for 103231F, 110799G and 116687M pass the live own-CRICOS link check, and their signed text lists February with no day. The alternate 079935M plan passes the same identity check and lists no upcoming intakes or not applicable. The governed re-find preview returns the existing MC230 address as current-page-proven and the existing BP096 addresses as already proven, with no single preferred replacement. Those four checks establish no new dated start or general 2027 offering outcome.
+- **Fees.** 080227G remains a student-visa restriction with a domestic fee, 107251C and 119035A have several plan prices under their CRICOS, and BP366 (120992A) still has the existing held central schedule registration. Checked retained provider-owned signed fields for alternative candidates: no additional exact missing fee passed. The alternate 119171D application copy is the only exact separately signed dated-start candidate in that check. The 20:46 governed proof still governs it, with no eligible official companion binding and the July sources in conflict. The unsupported derived July stays out.
+- **Verification.** `read.skip_filled=off`, live head `20261217229833`, fees v36, intakes v34. No new catalogue write from this pass. §4 held checks 0 → 0 and §4b new receipts 0. §4c retained 330/468 current international fees, 238/468 dated starts and 351/468 catalogue URLs. No new admitted quote or consumer readback was triggered. Zero course gain, reader pages and capture credits.
+- **Next.** Continue the 95 unmatched bindings in bulk and reconcile the remaining own-registration and signed-copy gaps. Keep unresolved source and eligibility questions in the register without setting outcomes. Do not repeat unchanged refusals. Western Sydney remains with COORD-S1 under FC-40. All 52 evidenced pairs remain in its university record.
