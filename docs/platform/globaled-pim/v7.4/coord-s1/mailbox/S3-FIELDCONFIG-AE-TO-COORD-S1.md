@@ -3465,3 +3465,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 12:47:55 AEDT · restart · Read mandates and new independent decisions, check live academic-entry proof status and next university in gap order.
+
+CLAIM 29 Dec 2026, 12:50:28 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · academic entry IN/NP/global only · 408 broad gaps; revisit new own-page offering/companion evidence and first-fill route without fee rule mutation; Sydney C6 drafts still held, release 409 own fee-line key queued.
