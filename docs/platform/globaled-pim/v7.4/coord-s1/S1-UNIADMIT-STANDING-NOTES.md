@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 17:57 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 18:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -131,3 +131,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 17:28.** Wellington (34616965) starts v2 is qualified, NOT switched on: activate it only right before the named Admit now for VI004N, VI003N, VI003E and VI00Y3 (7 starts), after #2649 and #2650 are live. Never qualify again.
 
 **29 Dec 17:57.** Done: deadline comparison on 23 jobs, build ab625ae58695, 0 differences. **The deadline gate now reads clean, so an Admit now with deadlines would write: send none before S1-Acceptance has read the result and COORD-S1 says go.** Run it again after the next reader build. Central Queensland 083580K: no `stale_twin_hold` (its 2027 guide 52dcd9f1 still lists it); leave it out of any first Admit now after #2650, with Victoria 088597E, 089655C, 092496J and 075216G.
+
+**29 Dec 18:23.** Done, never repeat: withdrawals 473630 to 473635 (Waikato WI0816, WI0818, WI0982). Waikato's list to write is now `acceptance/WAIKATO-STARTS-PASSED-71.csv` (71 starts, 40 courses); WI1024 March, WI1029 March and WI1014 March held. S1-Acceptance 18:14: the four Australian College of Physical Education starts stay (closed); 083580K stays out by name; the eight Melbourne July closing dates PASS but wait for COORD-S1's route, because Admit now reads only the bound page and the dates are on "How to apply" pages. `deadline` in any other Admit now: HOLD.
