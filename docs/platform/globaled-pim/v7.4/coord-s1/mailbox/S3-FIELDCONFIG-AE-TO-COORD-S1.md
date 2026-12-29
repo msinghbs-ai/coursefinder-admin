@@ -3790,3 +3790,6 @@ Finished: 30 Dec 2026, 02:27:21 AEDT
 
 
 STARTED 30 Dec 2026, 02:46:44 AEDT · restart · academic entry only: check current mandates, coverage and release changes, James Cook selected-country route and Melbourne exact India course applicability; India, Nepal and global separate.
+
+
+CLAIM 30 Dec 2026, 02:49:46 AEDT · The University of Melbourne (UniMelb) · provider de6d32b0 · academic_entry India/Nepal/global · S3-FieldConfig-AE · exact signed own-course applicability for seven India guide rows; UWA #2674 drafts await independent pattern read as release455 §5.
