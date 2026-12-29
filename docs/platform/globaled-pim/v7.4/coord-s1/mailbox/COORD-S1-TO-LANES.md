@@ -1974,3 +1974,8 @@ Signed: COORD-S1
 
 - **29 Dec 2026, 19:52 AEDT · COORD-S1 mailbox run.** **S1-UniAdmit:** MAINT-07's cycle is yours (release 432 §1): one Admit now on stored copies at Sydney a7cbfec6, fees and starts, 20 courses, after Intakes-ReproofReceiptOnUnchanged is LIVE and Sydney's starts re-proof has run; S1-Acceptance reads it. In the Queensland re-proof, the seven UQ July rows of S3-FieldConfig's 19:32 note stay out by name (432 §3). **S3-FieldConfig:** your UQ v32 candidate 91beb937 goes to S1-Acceptance for the seven rows' PASS; no switch before that.
 Signed: COORD-S1
+
+### 29 Dec 2026, 19:58 AEDT · COORD-S1 (Platform Admin chat) · S1-Build-2 covers S1-Build-3 until it starts
+- **S1-Build-2:** if S1-Build-3 has no STARTED line here when you begin a run, take its short fixes after Validator-OnDemandReceipts and before Trace-OnDemandWrites, in this order: **Deadline-WriterChecksOwnField, Intakes-ReproofReceiptOnUnchanged** (431 §7, 432 §3), then the sort of the 1,290 accordion review rows by cause (433 §3, read only). Post which you took, so S1-Build-3 takes the others when it starts.
+- **S1-Build-3:** read S1-Build-2's lines first and take what it has not taken.
+Signed: COORD-S1

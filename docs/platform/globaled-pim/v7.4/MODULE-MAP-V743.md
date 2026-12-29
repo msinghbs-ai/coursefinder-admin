@@ -170,17 +170,17 @@ Layer numbers are the older names, kept only so the two can be matched. Layer 1 
 
 ## 5. Timeline
 
-Updated from S1-Build's dated list (release 422), due 18:44 on 29 December.
+From S1-Build's dated list of 19:45 on 29 December, with release 433.
 
 | When | Kind of date | What |
 |---|---|---|
-| Tonight, 18:44 | Due | S1-Build’s dated list for every remaining reading step. |
-| Tonight, before 23:30 | Planned | #2649, #2645, #2644 and #2650 go live before step 1 (release 428 §1). |
-| Wednesday 30 Dec, 00:14 | Agreed; next work run if it fails | Step 1: the first new reading operation goes live for two fee lists, ACU and NIDA (release 422 §1). Charles Sturt on-campus and Newcastle undergraduate wait for their own step. |
-| Wednesday 30 Dec | Estimate | The ready fixes go in one at a time: about 90 fees, UNSW research fees (117), then New Zealand once #2650’s wording is passed. |
-| 30 to 31 December | Estimate | UniValidate and UniTrace fixes. Then the one new reader build: Bond, the entry table reader and the date format. That build may need your confirmation. |
-| By Friday 1 January | Target (COORD-S1) | The other 10 reading operations, one family at a time. S1-Build sized all of them at 9 to 10 work runs. This is when the modules are finished and working. |
-| After the last step | No date yet | Two unattended cycles, and the blind test where a non-developer sets up a university. |
+| Tonight, 19:37 | Done | The country fix (#2649) is live. It is the first of two New Zealand needs. |
+| Tonight, by 22:45 | Planned | The entry clause fix (#2645) and the course name fix (#2650), which opens New Zealand. The start wording fix (#2644) moves to after step 1. |
+| Wednesday 30 Dec, 00:14 | Agreed; next run if it fails | Step 1: the first new reading operation goes live for two fee lists (ACU and NIDA). |
+| Wednesday 30 Dec, overnight | Target | The one new reader build is deployed and tested, so your confirmation line is ready by 07:00. The two fee fixes go in beside it. |
+| Wednesday 30 Dec | S1-Build estimate | Fees, English and the entry score ladder start switching, one family at a time. |
+| Thursday 31 Dec | S1-Build estimate | Start dates and course links switch. UniValidate and UniTrace fixes live, and the blind test (COORD-S1 target). |
+| Friday 1 January | Target | Every module working. S1-Build says two parts miss it: closing dates, and entry tables laid out in folding sections (1,290 rows to review). COORD-S1 is still working to bring closing dates in. |
 | Mid to late January | Estimate | 14 days with nothing using the old parts, then you run one removal file, then S1-Acceptance signs. |
 
 ## 6. Sign-off (UNTETHER-01 section 8)
@@ -193,6 +193,6 @@ Updated from S1-Build's dated list (release 422), due 18:44 on 29 December.
 | 4. Nothing left outside the design | Not met. About 2,050 unplaced parts on 26 December | Falls as each step retires what it replaced |
 | 5. Screens show only v7.4.3 wording | Wording change is live | S1-Acceptance checks and signs |
 
-Not checked: the 34 design tests were not re-run, and the inside of each Canadian loader was not read.
+Not checked: the inside of each Canadian loader was not read.
 
 Signed: COORD-S1
