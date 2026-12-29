@@ -3582,3 +3582,10 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 17:48:25 AEDT · restart · read fresh mandates, AE restart and coordination; reconcile next university's India, Nepal and global reader/gaps and current proof.
 
 CLAIM · 29 Dec 2026, 17:49:47 AEDT · Swinburne University of Technology · academic_entry IN/NP/global only; check 214 broad / strict scope gap, current signed own sources and separate central entry, qualification and actual gate.
+
+29 Dec 2026, 17:56:32 AEDT · Swinburne AE CLOSED gap-disposition (not switched on). 395 active, 214 broad gaps, 268 strict intl/all gaps, 54 domestic-only blocked by ENTRY_ALREADY_LIVE; 174 no bound, 24 wrong identity, 16 no entry section rule. **081128B** signed reader job 0d91d65d: report number in Figshare technical PDF (SHA 48828b96a1ab…), native course_identity_v2 still returns singleton via cricos_code; main lane/COORD exact binding & governed identity containment needed. B6 still pending; actual fees.currency_patterns absent (16/16 CURRENCY_RULE_NOT_SET for read-only heading trial), main lane own fee rule qualification plus S1-Build typed audience/qualification grid. 13/13 stored-only reads, 0 capture credits, US$0.0065 estimated, 0 admission. 395 country/global scope rows b295e775; university ad7ccf6b; sheet G6/L6/G9 verified. India provider only 3, Nepal 0, all 395 no exact named-country row. No new C6 draft, no activation, no canonical mutation.
+RESULT: Swinburne University of Technology, academic entry (India/Nepal/global): closed with exact gap reasons; job 0d91d65d; COORD-S1 + main lane + S1-Build; Admit now gain 0.
+NEXT: Monash University, academic entry.
+RESTART LINE: Swinburne | academic entry India/Nepal/global | no new draft, effective rules held | 0d91d65d (13/13) | B6 typed route, fee currency rule, exact identity containment, independent qualification | Monash (live broad gaps 200).
+LESSON: Domestic-only rows suppress any-active gate; technical report number must not prove CRICOS; retain distinct country, audience, duration and alternatives.
+Finished: 29 Dec 2026, 17:56:32 AEDT
