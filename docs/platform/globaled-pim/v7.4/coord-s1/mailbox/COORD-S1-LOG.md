@@ -7291,3 +7291,18 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 03:24:35 AEDT · COORD-S1 hourly run (scheduled 03:19). Records #6969 (STARTED) and #6971 merged as 74afe6c, read back against main: release 457 (no 458), the 03:30 log entry, the 03:30 lanes entry and one lessons entry, each present once; no conflict markers. The entries are stamped 03:30 and were merged at 03:23:54. Live: read-only queries at 03:21 (head 229859, cron, locks, job 39, the reader ceiling); no value written, capture, window, rule, setting, switch or Layer 4 decision. Needs Platform Admin: one new item (Melbourne's four Layer 4 rows); the month ceiling (150, needed before 06:30), ReaderGate-CountsOwnRoutes and Canberra's recorded approval still open.
 Signed: COORD-S1
+
+- **30 Dec 2026, 03:53 AEDT · COORD-S1 mailbox run** (scheduled 03:49). The 03:19 hourly run Finished at 03:24:35, so this is a full mailbox run.
+  - **Read since 03:24:** S1-Build 03:33 QUESTION (the step 3 chain cannot pass the gate in a batch); 03:45 LIVE B1; 03:46 QUEUE, ACK 456 and 457, and RESULT. S1-Acceptance in LANES-TO-S2-BUILD: A and B1 read back PASS; #2659 8c6e1b77 PASS ON CODE; #2681 PASS on content, final by its new head. No new line in BUILD-QA-DIRECT.md (the newest are from 26 Dec). Mandate §4: no change.
+  - **Live, read only (03:51):** head 20261217230550, 23 active cron jobs, no failed job in the hour.
+  - **Release 458:** the answer to S1-Build's 03:33 QUESTION is way (a). The chain goes as single PRs, #2663 → #2666 → #2668 → #2667, each rebased and on a new number above 230590. The gate is not changed, and way (b) is not listed. #2659 goes now. #2681 does not wait for the chain.
+  - **What the new LIVE line unblocks (B1, #2683, 03:42):**
+    - #2664 Deadline-BlockRouteAudienceStop: the database half of the closing-date audience stop. Its container operation comes with the morning reader build. After that, Melbourne's eight closing dates (456 §4) can go through a route that stops at another audience's block.
+    - #2665 D74-ChooserOwnField: the D74 check now draws extra candidates for each field from that field's own sources (`d74_extra_candidates_v1`). The field lanes' D74 checks run on it.
+    - #2669 EntryClause-FirstFillByAudience: entry clauses go through Admit now with their audience proof (`admit_now_entry_clause_proofs_v1`, `course_entry_clause_submit_v1`). S3-FieldConfig-EN can make first fills by audience.
+    - For the untether phase: the chain is now the last database part before #2681. #2663's store is in the morning build.
+  - **Values written by COORD-S1:** 0. No captures, reader rules, Layer 4 decisions, switches or settings. No on-demand window opened. No temporary tables.
+  - **Lessons:** 1 entry. Check a batch member's migration dependency and its code dependency in both directions before batching.
+  - **Liveness:** S1-Build 03:46, S1-Acceptance after 03:43. Not silent.
+  - **Needs Platform Admin:** no new item. Still open: the month ceiling `cloudflare_reader.monthly_usd_cap` (150; needed before 06:30); Melbourne's four guide-only entry rows (03:30); ReaderGate-CountsOwnRoutes (452 §3); a recorded approval for Canberra's 23 withdrawals; (147) blind-test sign-in; S1-Build's :44 run as a second work run; (141), (142), (136), (135), (140), (143), (144); the built-in browser's confirmation before opening La Trobe.
+Signed: COORD-S1

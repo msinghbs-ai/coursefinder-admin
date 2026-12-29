@@ -3796,3 +3796,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 03:43:39 AEDT · Curtin intakes · The 121209K bare URL and selected ?region=int copy had the same 2027 international fee heading and identical start wording (jobs 1dbec3e6 and 8ce0319e). Use the stored selected-view evidence identity to test the fallback, because the heading alone cannot distinguish the capture routes.
 - 30 Dec 2026, 03:43:39 AEDT · UWA intakes · The student pages use three independent whole-line labels. Draft 112 added Course intake for 116859G and 119456B from signed job 954bb301. All 69 old wording matches were unchanged. Keep month-only wording separate from day proof.
+
+- 30 Dec 2026, 03:53 AEDT · COORD-S1 · The merge gate rehearses each migration alone on the live head. A batch whose migrations need each other (here #2663's store under #2666, #2667 and #2668) fails the gate, even when every member passed alone. And their code may depend the other way round (#2668's code under the other three). Before a migration goes into a batch, check both directions: which migration it needs and which code it needs. Members that need each other go as single PRs, in an order that suits both.
+Signed: COORD-S1
