@@ -6452,3 +6452,5 @@ STARTED 29 Dec 2026, 18:53:22 AEDT · restart · Read COORD-S1 decisions, check 
 - ANU source remains held under 429 §1: signed 15 December versus live 31 December. UQ exact signed application source still unavailable in the checked storage scope. Both reports completed (28 reader exceptions, 53 coverage rows). Zero admissions and zero capture credits. University records, sheet notes and lessons written.
 
 RESTART LINE: Sydney and Melbourne | application deadlines | Sydney drafts 85/86 | Sydney d6fae86b/d683abcf; Melbourne 34095e52 | Sydney direct applicant and companion proof, #2654 and independent review; Melbourne release 430 §2 | verify the S1-UniAdmit starts-only re-proof receipts, then extend the signed term checks to UNSW and UQ
+
+STARTED 29 Dec 2026, 19:22:39 AEDT · restart · Verify current priorities and continue the latest deadline proof checkpoint.
