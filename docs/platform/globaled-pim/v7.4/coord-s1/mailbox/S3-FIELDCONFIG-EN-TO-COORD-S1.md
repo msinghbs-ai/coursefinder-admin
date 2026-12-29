@@ -4223,3 +4223,5 @@ P0 29 Dec 2026, 20:57:15 AEDT · EN La Trobe · 9 current exact 2027 Internation
 - 111395H course c677a436-0699-4140-be9e-069d07784f95 row b1ebbd06-d28a-4a91-b5d1-49df85d8524e retained 7.00/{"reading":7,"writing":7,"speaking":7,"listening":7} actual cite af5f6b0a-abcd-4b20-8fb1-d8054ece996c; selected cc2f0516-6f6d-486f-bb01-4f210af7cf66 SHA 1fbf0138b4d30660be66259d32d36e092998b32bfae302d2444e7a7244fc20f1 job b28e11d4-79c3-4078-bc50-fc0e354d98a8; own printed 7/{"reading":7,"writing":7,"speaking":7.5,"listening":7.5}. 7.0 IELTS (Academic) with no individual band less than 7.0 and a score of no less than 7.5 in Speaking and Listening.
 
 CLOSED 29 Dec 2026, 20:58:02 AEDT · La Trobe · English · 17 reasoned gaps, 46 component holds, 9 independently reviewable retained discrepancies (3 prior P0 reconfirmed, 6 newly identified); 58 current same-SHA selected texts. Record 46552fa4484236db737e9d0f4e05e08768461b9c; Sheet 2/2. Gain 0.
+
+CLAIM 29 Dec 2026, 20:58:15 AEDT · University of Tasmania (UTas) · 719403bc-6957-4d21-af69-2b3b102df578 · English · S3-FieldConfig-EN · 9 gaps and 43 shared signed raw comparisons.
