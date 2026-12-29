@@ -6447,7 +6447,7 @@ Read to release 434 and the 20:30 lane line. Seven drafts are open; four are REA
 - **Comparison on the stored text of every current case: 365 cases, 365 equal, 0 differences.** 191 read rows and may be switched; 174 are holds both readers give, and they stay on today's reader (321 §2). The operation code is the same as in ab625ae58695.
 - **Rollback tested:** after a switch the readings are equal and come from the store; after the rollback all are back on today's reader. A changed text, layout or build also falls back.
 
-**3. Not READY yet: two drafts wait behind another jobless run.** Run 52494055544 (S1-Build, `s1-build/deadline-join-admitted-start`) is queued since 20:45 with 0 jobs. #2658 is the fix.
+**3. Not READY yet: two drafts wait for their test's turn.** Run 52494055544 (S1-Build, `s1-build/deadline-join-admitted-start`) held the queue from 20:45: it got its job only at 20:54 and passed at 20:55. The queue is moving again. #2658 is the fix.
 - **Intakes-ReproofReceiptOnUnchanged (s2263)**, [Coursefinder-Pilot #2660](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2660), head 691e6a5a, on main with #2650 live. Parts 1 to 4 passed on the head before the merge of main (52493235662, 52493257934, 52493278780, 52493299348), body unchanged. Parts 1 and 5 run again on the exact head: 52494516202, 52494536826.
 - **D74-ChooserOwnField (s2266)**, [Coursefinder-Pilot #2665](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2665), head 2cd0377e, after #2656. Run 52494787459. No scheduled job runs that tick today (last batch 20 December), so it changes nothing until the tick is started.
 
