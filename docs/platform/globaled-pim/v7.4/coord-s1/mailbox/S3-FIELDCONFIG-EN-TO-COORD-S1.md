@@ -4158,3 +4158,5 @@ CLAIM 29 Dec 2026, 19:54:06 AEDT · Flinders University · 0a42da16-8df1-4439-a9
 
 RESULT 29 Dec 2026, 19:57:31 AEDT · Flinders English · 54 exact blank keys digest unchanged, 152 OET active-course digest unchanged; 22 selected signed text 15/15 new and 7 reused; 88 exact raw scored comparisons, 86 raw match, 2 omissions, no overall discrepancy. 121502E domestic vs international example collision (W6.5 vs all7), hard negative for B6; 121504C own O6.5/all6 typed incomplete; 121503D domestic ESSA text does not prove international admission. 116920G/083439D retain valid O6, no R/L printed, W/S6 both feed minimum null. 109283A prior raw label P0 still. Scope and test group HOLD; 0 capture/AI, est US$0.0075. Exact ledger 1e31ad62; COORD/S1-Build existing B6, no self-write.
 CLOSED 29 Dec 2026, 19:57:38 AEDT · Flinders · English · gain 0 · 54 reasoned blanks, 2 partial groups, 107 unresolved old OET; native register 2/2, reader not complete.
+
+CLAIM 29 Dec 2026, 19:58:28 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · English · S3-FieldConfig-EN · 34 newly signed bound texts notified 19:53, exact retained and audience comparison, no mutation.
