@@ -7087,3 +7087,4 @@ Read to release 441 and S1-Acceptance 22:54.
 RESULT: S1-Build-3 · #2672 passes the strict guard at a new head · Reader-JsonRows drafted (#2673), test after step 1 · #2651 needs two specs updated · next: Capture-SpreadsheetAndChoice.
 
 Signed: S1-Build-3
+
