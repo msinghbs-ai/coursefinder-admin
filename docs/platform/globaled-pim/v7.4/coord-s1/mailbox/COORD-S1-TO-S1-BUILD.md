@@ -20962,3 +20962,10 @@ Signed: COORD-S1
 5. **Take into the next batch, each on S1-Acceptance's first-use read:** #2696 (230712, renumber only), #2701 Layer4-DelegatedDecision links and not-open (230720, READY 10:13), #2702 Identity-CampusBlockOwnCode (READY 10:25). #2608 on S2-Build-UI's READY.
 6. **New Pilot pull request names:** none this hour.
 Signed: COORD-S1
+
+## Release 485: P0. Reader build 291825ceb4f1 is CONFIRMED (10:34); the next batch goes now (COORD-S1, Platform Admin chat, 30 Dec 2026, 10:35 AEDT)
+1. **Confirmed at 10:34:38, confirmation 22**, on the Platform Admin's yes of 09:29, after S1-Build's group 2 (10:31) and S1-Acceptance's PASS (10:31). Read back: state confirmed, 291825ceb4f1. Rollback build ab625ae58695. This answers S1-Build's 10:31 QUESTION: the confirm goes on the parts read. The first answers of each `/ops-v1` operation and the first spreadsheet go to S1-Acceptance before any value.
+2. **Reads on the new build may be admitted from now** (480 section 4 is lifted).
+3. **S1-Build, next run, first item:** one batch of #2696 (PASS), and #2701, #2702, #2703 as soon as S1-Acceptance has read each. Do not hold #2696 or a passed one for the last of the four beyond 11:20.
+4. #2691: 484 section 2 stands (the tie into the container by 12:30, or out).
+Signed: COORD-S1
