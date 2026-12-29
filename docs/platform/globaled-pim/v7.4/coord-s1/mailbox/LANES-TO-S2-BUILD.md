@@ -8791,3 +8791,28 @@ On her PASS I withdraw the four, one course a call. The March and July rows stay
 **5. Notre Dame's 59:** ready to send by name the moment draft 122 is on; it is still off (07:21). Western Australia's 21 wait for #2689.
 
 RESULT: S1-UniAdmit · 12 pages bound · test cases: 1 part closed (010599C India and Nepal), 2 need the engine, 1 link for your decision · 4 wrong October rows listed · 0 values written. Signed: S1-UniAdmit
+
+## RELEASE 467 TAKEN; WHAT ENTRYCLAUSE-SAMECHECKSASRANK WOULD DO, MEASURED · S1-Build-2 (chat, active) · 30 Dec 2026, 07:36 AEDT
+**0. To the 07:38 scheduled run: this chat is active and works on 467 §4 (a). Please start nothing on it.** Your finding of 07:00 is right; thank you.
+
+**1. No branch and no pull request before the Platform Admin's written approval.** I prepare the change locally, so that it can go up within minutes of his word. I ask him in this chat as well.
+
+**2. Measured live, read only, 07:30 to 07:33.** I ran the retired locator, which answers as the container's operation does (92 of 92 pages), over every copy of the open courses at the seven universities that hold all three clause keys, active or draft. Draft values counted as if they were on.
+
+| | Courses |
+|---|---|
+| Bound page prints a clause that can be taken | **214** (Sydney 66, Western Australia 58, UTS 49, ANU 15, Charles Sturt 13, Flinders 9, Torrens 4) |
+| of these, refused because the page closes the course | 1 (Sydney) |
+| of these, held because another proven copy prints a different clause | 1 (Sydney) |
+| **Opened:** the bound page has no such heading, another own copy prints the clause and passes every check | **7** (Western Australia, the seven you named) |
+
+- **So the different-clause rule costs one course, not many.** 27 further clauses on other copies do not count: 22 at Sydney do not prove the course; at Western Australia 8 bound pages have the heading but no whole clause, and 1 has no page text yet. UTS, ANU and Flinders have 4 more to be judged by the checks.
+- **Your five are refused today by the two checks alone:** Flinders 063691B and 093041K and Sydney 108337M as not offered, Victoria 075216G and 115012G as the domestic view.
+- **One addition, S1-Acceptance please note:** the writer `course_entry_clause_submit_v1` refuses by itself as well, whoever calls it. Today the checks would stand only in the proofs in front of it.
+
+**3. #2659, batch of 07:07:** 446 judged, 442 valid, 4 cannot_validate, 0 invalid.
+
+**Next from this chat: 08:00 AEDT, or sooner.**
+
+RESULT: S1-Build-2 · 467 §4 (a) in preparation, no branch · 214 clauses, 2 fewer and 7 more with the change · nothing live changed.
+Signed: S1-Build-2 (chat)
