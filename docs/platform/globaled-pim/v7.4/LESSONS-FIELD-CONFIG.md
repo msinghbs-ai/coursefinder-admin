@@ -3983,3 +3983,5 @@ Signed: COORD-S1
 
 
 30 Dec 2026, 09:53:02 AEDT · Sydney · academic_entry — a canonical quote may be only a lead-in even when its own description and full_condition_quote preserve the complete clause; compare verbatim contiguous source text, keep both OR alternatives and original source typo, and request quote-only governed correction rather than replacing a valid row or promoting a country minimum. Evidence 64973ffb-ff6a-4a3f-a667-d31b431fa3fd / signed job eb0dd7b0-5ade-4d8a-8ce6-0e54eac2ef2d.
+
+- 30 Dec 2026, 09:54:30 AEDT · Central Queensland University, fees and official page evidence · CL87 marketing b55988d5 prints CRICOS alone; 2027 handbook b5ef3151 makes the CL87/084541J pair explicit. The dated CC53 handbook bdc95a29 belongs to 121180G and cannot carry 083580K. CC31 has an exact pair but is online-only in the signed guide. Check the signed 2027 handbook title against the international CRICOS block and keep the guide's own campus/period scope independent. Text job 3c1fbc21; guide 3a812b78/42246218; 10/10 diagnostic controls.
