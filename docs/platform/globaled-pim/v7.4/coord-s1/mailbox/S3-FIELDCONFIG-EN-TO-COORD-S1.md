@@ -3978,3 +3978,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 15:52:49 AEDT · restart · English AU53 current qualification, fresh independent decisions, changed exact signed evidence and reason ledger.
+
+CLAIM · The University of Sydney · English only · 29 Dec 2026, 15:56:18 AEDT · signed delta 719c9b8c/6da4ff0a, retained scope and B6 proof check.
