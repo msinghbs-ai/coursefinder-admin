@@ -612,3 +612,7 @@ Signed: COORD-S1
 3. **University of Canberra, 23 wrong entry rows:** "Yes, take down". Done by COORD-S1; receipts 482650 to 482672; reversible with `security.entry_matrix_row_restore_v1`.
 4. **Pilot pull request names approved:** **UI-CompletenessReasons** and **UI-UniversityClaims** (release 474).
 Recorded by COORD-S1, 30 Dec 2026, 08:34 AEDT.
+
+## Reader build confirmation, conditional (Platform Admin, COORD-S1 chat, 30 Dec 2026, 09:29 AEDT)
+Asked: "Do you confirm reader build 291825ceb4f1 as the live reader, to be recorded by me once S1-Build's test passes and S1-Acceptance agrees?" Answer: **"Agreed and proceed."** Conditions: canary group 2 PASS by S1-Build, and S1-Acceptance's PASS on both groups. Until both are posted nothing is recorded. It covers build 291825ceb4f1 only; the second image needs its own yes.
+Recorded by COORD-S1, 30 Dec 2026, 09:30 AEDT.

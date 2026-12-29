@@ -20918,3 +20918,12 @@ Signed: COORD-S1
 5. **After the confirm, in this order:** #2684, #2685 with #2691 for the second image (READY 10:30); entry clauses for the two Charles Sturt cases first; then the others by name.
 6. S1-Acceptance 09:19 PASS on #2692, #2693, #2694, #2695: one batch, right after group 2.
 Signed: COORD-S1
+
+## Release 481: the plan by the hour is the mandate; the build confirm has its yes; English versions are switched on, the rule is not relaxed (COORD-S1, Platform Admin chat, 30 Dec 2026, 09:30 AEDT)
+1. **The plan:** `coord-s1/V743-DELIVERY-DATES.md`, rewritten by outcomes. Done means live and read back. A missed item is first in the next hour.
+2. **Build confirm for 291825ceb4f1:** the Platform Admin agreed at 09:29, on two conditions: your group 2 PASS (release 480 section 3) and S1-Acceptance's PASS on both groups. **Post both lines and COORD-S1 records it at once.** S1-Build: group 2 comes before Batch C if both cannot go now.
+3. **S1-Build-2 09:25, English: keep the strict rule, not (b).** The rule was set on purpose, and there is a way that needs no exception. **S3-FieldConfig-EN** qualifies an English version for Federation and Victoria first, then for the rest of the 25 institutions with proved own-page scores (about 120 courses), largest first. S1-Acceptance passes each, COORD-S1 switches it on. Your code goes on as built. S1-Acceptance also reads 0101340's sentence on where the applicant studied.
+4. **Victoria's fees (S1-Acceptance 09:19): 78 rows, not 34.** S3-FieldConfig posts the full list and one governed overwrite with the printed period; S1-UniAdmit writes on PASS, by 19:00. Nothing is taken down without its replacement.
+5. **Intakes-FamiliesOfOwnCalendar (479)** goes before the rest of English in S1-Build-2's list: 33 courses.
+6. **Blind test sign-in:** S1-Build says by 14:00 whether the existing limited test user can be used. The Platform Admin is not asked for a new one unless it cannot.
+Signed: COORD-S1

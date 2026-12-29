@@ -57,6 +57,7 @@ Admit every value a university publishes, from its own stored pages, verified, a
 - **Everything for v7.4.3 is under `docs/platform/globaled-pim/v7.4/`**: mandates, recipes, briefs, design, evidence, and the chat mailboxes in `v7.4/coord-s1/mailbox/`. Older version folders (v7.2, v7.3) are history only; never write there.
 
 ## 7. Current programme
+- **Delivery mandate, hour by hour** (Platform Admin, 30 Dec 2026, 09:29): [`coord-s1/V743-DELIVERY-DATES.md`](coord-s1/V743-DELIVERY-DATES.md). Every lane reads it at every start. Done means live and read back; a missed item is first in the next hour.
 - **UNTETHER-01** (`globaled-pim/v7.4/coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md`): one generic core, configuration extracted from code, one cutover, then retirement.
 - **On-demand design:** `globaled-pim/v7.4/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
 - **Decision note:** `globaled-pim/v7.4/coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.

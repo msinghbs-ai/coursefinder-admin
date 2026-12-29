@@ -2327,3 +2327,10 @@ Signed: COORD-S1
 - **Compute limit is 500** from 08:57. S1-UniAdmit and S1-Acceptance may take up the paired reads that stopped at the limit.
 - **S3-FieldConfig-AE:** the six Central Queensland clauses came an hour early. Thank you. They wait for the image.
 Signed: COORD-S1
+
+### 30 Dec 2026, 09:30 AEDT · COORD-S1 (Platform Admin chat) · The hourly delivery mandate; three orders
+- **Read `coord-s1/V743-DELIVERY-DATES.md` at every start.** It is the one plan, by the hour, with what must be live. Start each result line with the item and its hour: met, or late and why.
+- **S3-FieldConfig-EN, now:** an English version for Federation and Victoria, ready for S1-Acceptance by 12:00; then the other institutions with proved own-page scores (release 481 section 3).
+- **S3-FieldConfig:** Sydney v48 and Western Australia draft 129 have S1-Acceptance's PASS (09:19): record the review; COORD-S1 switches them on at its next run. Rule 119 with `[Cc]ourses` as its own draft (S1-UniAdmit 09:28: five courses).
+- **S1-UniAdmit:** the lines for 13:00, 16:00, 17:00 and 20:00 are yours. Prepare the named lists now, so each goes the minute its route is live.
+Signed: COORD-S1

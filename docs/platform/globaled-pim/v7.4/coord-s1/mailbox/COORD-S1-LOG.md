@@ -7502,3 +7502,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 09:25 AEDT · COORD-S1 (Platform Admin chat) · Token renewed 09:17; reader image 291825ceb4f1 deployed (run 52626064686); canary group 1 PASS 56 of 56; group 2 with S1-Build (release 480). New token expiry 29 January 2027: on the look-ahead list for 20 January.
 Signed: COORD-S1
+
+- 30 Dec 2026, 09:30 AEDT · COORD-S1 (Platform Admin chat) · 09:29 "Agreed and proceed": conditional build confirm and the hourly delivery mandate. Release 481. S1-Build-2's English question answered: strict rule stays.
+Signed: COORD-S1

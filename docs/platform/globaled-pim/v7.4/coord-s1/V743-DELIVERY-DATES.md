@@ -1,43 +1,59 @@
-# v7.4.3 hour-by-hour plan (COORD-S1, 30 Dec 2026, 08:51 AEDT)
+# v7.4.3 delivery mandate, hour by hour (COORD-S1, 30 Dec 2026, 09:30 AEDT)
 
-Platform Admin, 30 Dec 2026, 08:46: "Im reading till 6 jan, now honestly, spread the tasks on hourly basis between build chats and plan again". This replaces the day plan of 08:41. Targets by COORD-S1; a lane that cannot meet its hour says so in the hour before, with the one thing that stops it, and COORD-S1 moves the work to a free lane.
+Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned with delivery date which i assume is accumulative. Out lay plan what we will achieve every hour from here on and update to your mandate to follow it up not to forget what you are delivering". This is the one plan. It replaces the version of 08:51.
 
-**Targets:** test cases Thursday 31 December 12:00. Modules and approved screens Saturday 2 January 18:00. Four sign-off tests decided Monday 4 January. Old parts removed 14 days after the last switch.
+## Rules
+1. **It adds up.** Each hour stands on the hours before it. An item that misses its hour is the first item of the next hour, named in the report with its cause. It is never dropped and never moved without telling him.
+2. **Done means live and read back:** the row, screen or switch is live, and Website and Zoho agree where they show it. READY, merged or planned is not done.
+3. **A test case is settled** when it is complete, or closed with the reason the university's own page prints, read by S1-Acceptance. Settled now: 16 of 41 (15 complete, Victoria 113245F closed as not printed).
+4. **Critical path:** second reader image, then Central Queensland's fees, then the family switches. When one of these slips an hour, every later line slips an hour, and the report says so.
+5. **Two missed hours on the same item:** COORD-S1 opens the case itself, changes the method or the lane, and records which.
+6. Targets by COORD-S1. A lane that cannot meet its hour says so in the hour before.
 
 ## Wednesday 30 December
-| Hour | S1-Build (merges and deploys) | S1-Build-2 | S1-Build-3 | S1-Acceptance | Data lanes |
-|---|---|---|---|---|---|
-| 09 | #2690 live; Platform Admin's reader deploy: canary at once | #2693 entry clause test passes | Fee list tie by the course page's own two codes (release 476 section 1), into #2691 | #2692, Victoria's 34 fees | S1-UniAdmit: Western Australia starts |
-| 10 | Canary result; open pull requests sorted | #2693 READY; English for named courses starts | #2691 READY with the tie | #2693, #2691 | S3-FieldConfig-AE: entry clauses from the 2027 handbook copies, Central Queensland |
-| 11 | #2692 live (Federation 3) | English | Links part of delegated decisions starts | #2691 dry runs | S1-UniAdmit: Victoria's semester fees overwrite on PASS |
-| 12 | #2608 read written | English live test | Links part | #2608 | S3-FieldConfig-AE: Federation 085622M |
-| 13 | #2691 merged; second reader deploy asked | English READY | Links part live test | English | |
-| 14 | Second canary; both screens sized | Validator-EntryWriterReceipts | Links part READY | Links part | S1-UniAdmit: Charles Sturt 107739A, 120702E entry clauses |
-| 15 | #2693 and English live, one batch | Fees family switch: rehearsal | IntakeGate-ClosedCourseHold | Fee previews | S1-UniAdmit: Central Queensland, Notre Dame, UNSW fee previews |
-| 16 | Links part live | Fees family | Identity-CampusBlockOwnCode | Fee previews | S1-UniAdmit: English 117557B, Charles Sturt, Sydney 8 |
-| 17 | #2608 live | Fees family READY | READY both | First 20 fees written | S1-UniAdmit: links and starts 0101340, 117250K, 117253G |
-| 18 | Batch: the two of S1-Build-3 | English family rehearsal | Entry score ladder rehearsal | Read-back of the 41 | COORD-S1: count of the 41, each open one named |
-| 19 to 23 | Fees family switched; watch | English family READY | Entry ladder READY | Each switch | Largest gaps by the new routes |
+| By | Live by the end of the hour | Lane | Test cases settled |
+|---|---|---|---|
+| 10:00 | Reader 291825ceb4f1 confirmed after test group 2 and S1-Acceptance; open pull requests sorted | S1-Build, S1-Acceptance, COORD-S1 | 16 |
+| 11:00 | Batch of four: "not open to international students" route, entry clause checks, link hold, closed-course check. Second reader build READY with Central Queensland's tie | S1-Build, S1-Build-3 | 16 |
+| 12:00 | Western Australia's term-word fix READY; scholarship read written; validator covers the entry writers | S1-Build-2, S1-Build | 16 |
+| 13:00 | Term-word fix live; Western Australia's 33 courses written; second reader image merged and deployed by COORD-S1 | S1-Build, S1-UniAdmit, COORD-S1 | 16 |
+| 14:00 | Second image tested and recorded; English versions of Federation and Victoria on; both coverage screens sized | S1-Build, S3-FieldConfig-EN, S1-Acceptance | 16 |
+| 15:00 | English for named courses live; Federation's three "not open to India and Nepal" recorded | S1-Build-2, S1-Build, S1-Acceptance | 19 |
+| 16:00 | Entry wording of Charles Sturt 107739A and 120702E, with their English | S1-UniAdmit | 21 |
+| 17:00 | Link decisions live: Victoria 0101340 and 077776D, Charles Sturt 117250K and 117253G | S1-Build-3, S1-UniAdmit | 25 |
+| 18:00 | Federation 117557B English; Victoria 118572F fee per semester; scholarships by country on the portal | S1-UniAdmit, S1-Build | 27 |
+| 19:00 | Central Queensland fee preview read; Victoria's 78 semester fees corrected | S1-Acceptance, S1-UniAdmit | 27 |
+| 20:00 | Central Queensland: nursing, music, IT, arts and business diplomas; the other proved courses of the list | S1-UniAdmit | 32 |
+| 21:00 | Central Queensland: six graduate diplomas, fee and entry wording | S1-UniAdmit | 38 |
+| 22:00 | UNSW fee list previewed; entry wording of Western Australia, UTS, Sydney and ANU sent by name | S1-UniAdmit, S1-Acceptance | 38 |
+| 23:00 | Fees family rehearsed on the new modules; UNSW fees written | S1-Build-2, S1-UniAdmit | 38 |
 
 ## Thursday 31 December
-| Hours | Work | Owner |
-|---|---|---|
-| 00 to 06 | English family switched, then entry score ladder; each after the first three Admit now passes of the one before | S1-Build; S1-Acceptance |
-| 06 to 09 | Start dates family rehearsed and switched | S1-Build-2, S1-Build |
-| 09 to 12 | What is left of the 41: complete, or closed with the page's own words | S1-UniAdmit, S3 lanes, S1-Acceptance |
-| 12 to 15 | Links family switched; blind set-up test (needs the limited sign-in) | S1-Build-3, S1-Build; S1-Acceptance |
-| 15 to 18 | UI-CompletenessReasons and UI-UniversityClaims READY | S1-Build-UI |
-| 18 to 24 | Closing dates family rehearsed | S1-Build-2 |
+| By | Live | Lane | Settled |
+|---|---|---|---|
+| 01:00 | Fees family switched | S1-Build | 38 |
+| 04:00 | English family switched | S1-Build | 38 |
+| 07:00 | Entry score family switched | S1-Build | 38 |
+| 09:00 | Federation 085622M; Charles Sturt 010599C start | S1-UniAdmit | 40 |
+| 12:00 | Charles Sturt 107952G; every one of the 41 read back | S1-Acceptance | 41 |
+| 15:00 | Start dates family switched; blind set-up test done | S1-Build, S1-Acceptance | 41 |
+| 18:00 | Course links family switched | S1-Build | 41 |
+| 21:00 | Both coverage screens READY; Notre Dame's fee list answered | S1-Build-UI, S1-Build-3 | 41 |
+| 24:00 | Closing dates family rehearsed | S1-Build-2 | 41 |
 
-## Friday 1 and Saturday 2 January
-| When | Work | Owner |
+## Friday 1 to Monday 4 January
+| By | Live | Lane |
 |---|---|---|
-| Fri morning | Closing dates switched; the website waits for UniValidate | S1-Build-2, S1-Build |
-| Fri afternoon | Folding entry tables (1,290 rows to review by cause) | S1-Build-3, S1-Acceptance |
-| Fri night | #2539 and the two screens live | S1-Build, S1-Build-UI |
-| Sat | Folding entry tables switched; every module run end to end on one course per state | All; S1-Acceptance reads |
-| Sun 3, Mon 4 | Two unattended cycles; tests 1, 2, 3 and 5 decided | S1-Acceptance |
+| Fri 09:00 | Closing dates switched | S1-Build |
+| Fri 12:00 | The website waits for the final check | S1-Build |
+| Fri 18:00 | Folding entry tables: the 1,290 rows sorted and read | S1-Build-3, S1-Acceptance |
+| Fri 22:00 | Admin shows only the nine modules; both coverage screens live | S1-Build, S1-Build-UI |
+| Sat 12:00 | Folding entry tables switched | S1-Build |
+| **Sat 18:00** | **Every module run end to end, one course per state. Working delivery** | All |
+| Sun 18:00 | Two unattended cycles finished | S1-Build |
+| Mon 12:00 | Sign-off tests 1, 2, 3 and 5 decided | S1-Acceptance |
+| Sat 16 January | Old parts removed, 14 days after the last switch; test 4 | COORD-S1 prepares; the removal needs the Platform Admin's yes |
 
-## What only the Platform Admin does
-The reader deploy (twice: now, and about 14:00 today), the compute limit, and the limited sign-in by Thursday 12:00.
+## What is not promised
+New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its heading, a reading by position is needed); a value no university prints.
 Signed: COORD-S1
