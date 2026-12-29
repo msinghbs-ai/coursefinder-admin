@@ -229,3 +229,5 @@ The signed-summary configuration below is a proposal for the entire 76-code list
   ]
 }
 ```
+
+- **30 Dec 2026, 10:50:42 AEDT · Governed route check, release 484 §4.** Current general verified fee-schedule apply admits annual-family/first-year registrations and requires no active same-or-later-year fee. The registered-basis repair does not replace amounts and refuses 061978C, 083308D, 105066J and 105141C as `not_a_fee_list_row`. The state setter retires registrations separately and irreversibly for that key. No exposed single governed action found for the 78 corrections and same-action stop of `vu_intl_2027_v2`. Live 33-code held registration `00124k_2027_0c1343857df5` reads `indicative_annual` with printed period unset, so it is not the proposed 76-code semester registration. Preserve existing rows, no split retirement, lock change or range change.
