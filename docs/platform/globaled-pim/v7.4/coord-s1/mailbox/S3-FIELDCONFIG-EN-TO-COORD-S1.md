@@ -4363,3 +4363,5 @@ Finished: 30 Dec 2026, 00:06:07 AEDT
 
 
 STARTED 30 Dec 2026, 00:52:42 AEDT · restart · English AU53: read live mandates, step-1 release and first-fill decisions; current exact signed evidence and reader coverage loop.
+
+CLAIM 30 Dec 2026, 00:54:51 AEDT · RMIT · 8e1adb6c-e069-43db-9584-bd054255e702 · English · S3-FieldConfig-EN, 3 signed exact alternate RMIT copies in d263ff1d; bounded read-only comparison only, step 1 live and independent read-back PASS but first live fee reads/watch not closed.
