@@ -3833,3 +3833,5 @@ Signed: COORD-S1
 
 
 - 30 Dec 2026, 05:04:24 AEDT · S3-FieldConfig-EN Curtin · Reconcile actual bound UUID/SHA after link admission, then re-use independently signed proof on the actual hash: 70/72 match proposed, two changed actual pins independently current fields 7fdc3f36. Generic international URL/root flag cannot substitute for explicit local English scope; eight explicit headings yield exact component-only review leads, two generic own-course all6.5 vs old central all6 warrant conflict review (not automatic correction). Ten printed bands exceed overall in one or more named skills; never clamp or average. Raw/typed null on all 72 remains B6 gap, not absence of source. Record 06ca835b, no new writer, capture, credit or gain.
+
+- 30 Dec 2026, 05:06:47 AEDT · EN UWA two missing selected-text controls now independently signed b4538a43, one corroborates retained IELTS from alternate, other only general competence. Do not mark text-only proof as fields proof or strip retained tests simply because a different exact page omits scores. f27d2125.
