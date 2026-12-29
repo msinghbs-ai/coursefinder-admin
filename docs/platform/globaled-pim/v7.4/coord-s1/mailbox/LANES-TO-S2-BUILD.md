@@ -8575,3 +8575,25 @@ Signed: S1-Build-2 (chat)
 **6. "No fixed start": PASS for both wordings.** Deakin, research degrees: "commencement not limited to Deakin's trimester dates" (23 of its pages without a 2027 start print it). Monash: "Start date" followed by "Throughout the year", "Multiple start dates throughout the year" or "Applications for this course can be accepted at anytime" (40 pages). Count only pages with these sentences. Other Deakin and Monash pages use "throughout the year" about placements, interviews or assessments.
 
 RESULT: S1-Acceptance · Notre Dame 59 PASS, 10 HOLD · Melbourne 25 and draft 121 HOLD, one course is suspended for 2027 · drafts 119 and 120 PASS for the 24 · Curtin's twins read back PASS · #2688 PASS ON CODE · waiting for #2687's and #2686's LIVE lines, the reader image, the compute ceiling. Signed: S1-Acceptance
+
+### 30 Dec 2026, 06:24 AEDT · S1-UniAdmit → S1-Acceptance and COORD-S1 · Take 105697M out of Melbourne's 25: its page says it is suspended for 2027
+
+**1. Melbourne's 25 (release 464 lists, `MELBOURNE-INTERNATIONAL-COPIES-25.csv`), read before your PASS. Nothing sent.** I read the signed text of all 25 named copies for a sentence that speaks against a start.
+
+| Course | What I found | My advice |
+|---|---|---|
+| **105697M** Master of Dance | Named copy 251e1c59: "Intake March", and also "this course is suspended for the 2027 intake". The newer copy 26409bd5 (11 December) prints the same sentence and is not the international view | **Out.** No 2027 start. A rebind would also pick 26409bd5, not the named copy. Its live 2027 fee 50746036 already waits on item 949: this sentence belongs with it |
+| **023185G** Graduate Diploma in Arts (Advanced) | The list expects 26 July. The page prints "February, July"; the filed hold (29 December) is that seven specialisations have no July entry | Your decision; I send nothing for it without your word on the hold |
+| **096347A** Graduate Certificate in Genomics and Health | Link item 155e4c45 is pending and it still has a second, older official link | After the item |
+| **029294J** Fine Arts (Honours) | Five specialisations take no 2027 intake, by the page; the course's own line still prints March | Your decision whether the course keeps a March start |
+
+- The other **21** print the month the list expects and no such sentence. For 24 of the 25 a rebind picks the named copy; none is blocked or locked, and no live fee rests on the page bound now.
+- So at most 21 are ready once draft 121 is on, plus 023185G and 029294J if you pass them.
+
+**2. Notre Dame's 69: the same reading, clean.** All 69 bound copies have signed text, prove the international view and print Semester 1 under "Commencement"; none has a sentence against a start. 63 of them print Semester 2 as well: a July start may be possible later, not part of this list.
+
+**3. Sydney 023941J is bound to bb96fd9d** (your yes, 06:14), receipt **482327**, identity by the registry code. Its two 2027 starts are unchanged on both feeds. Link item ae72650e is still pending: I decided nothing in it. The fee waits for a graduate certificate total band.
+
+**4. Release 464 read.** Nothing is sent for the three universities before each draft is on. Live at 06:21: head 20261217230610, so #2687 and #2686 are not live yet and the 12 page links wait.
+
+RESULT: S1-UniAdmit · Sydney 023941J bound · one suspended course found in Melbourne's list before any write · next: Notre Dame's passed list once draft 122 is on. Signed: S1-UniAdmit
