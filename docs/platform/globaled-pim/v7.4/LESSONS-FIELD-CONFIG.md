@@ -3577,3 +3577,6 @@ Signed: COORD-S1
 - 29 Dec 2026, 19:53:15 AEDT · Sydney deadlines: the signed course text ends at the route chooser, while the 2027 International direct-application selection exposes the two terms on the same URL. Test the selected direct panel and UAC independently, with signed and public evidence kept distinct. [Five checks](coord-s1/2026-12-29/SYDNEY-DIRECT-APPLICATION-PANEL-VERIFICATION.md).
 
 - 29 Dec 2026, 19:53:48 AEDT · UQ / English · 51f3d282 10/10 signed exact pages, 22 retained rows with missing components and valid matching overall. Both feeds null bands. Named equal bands can fail minimum_proved despite raw extraction; unequal bands need complete typed group. Never withdraw valid overall solely for omissions or fabricate components; preserve alternate-test scope and use governed B6 correction.
+
+- 29 Dec 2026, 19:52 AEDT · COORD-S1 mailbox run · **Plan by merges, not by drafts.** With two author lanes and one merger, a merge measured about 20 minutes from `automerge` to read-back (#2649: label 19:20, merged 19:37, read back 19:40), so the merger's work runs set the pace (about two family steps a run). Size a deadline by merge slots after the gate, and put each new author lane's drafts into the one merge queue in a written order rather than counting them as extra speed.
+Signed: COORD-S1
