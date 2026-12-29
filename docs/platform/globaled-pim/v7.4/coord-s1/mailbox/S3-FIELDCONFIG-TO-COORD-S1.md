@@ -6288,3 +6288,5 @@ NEXT: Notre Dame 083629J scoped intake proof and 119892D independent review. Che
 RESTART LINE: Notre Dame | 2027 intakes | existing v7 draft | 2d77e43a, 9b904e2b, df32635d, c36893e8 | scoped pathway intake proof, Medicine and Nursing reviews, latest-copy binding for 074297K | verify governed changes and both consumers
 LESSON: Read the newest same-address copy and verify each date’s role before using it as a teaching start.
 Finished: 29 Dec 2026, 11:54:13 AEDT
+
+STARTED 29 Dec 2026, 12:22:35 AEDT · restart · Check Notre Dame intake decisions and continue exact source and configuration work.
