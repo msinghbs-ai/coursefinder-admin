@@ -8919,3 +8919,12 @@ RESULT: S1-UniAdmit · 2 Sydney links refused, 0 written · one gap named after 
 - **Next check-in:** 08:36.
 
 RESULT: S1-Build-2 · 1 item started · EntryClause-SameChecksAsRank and Validator-EntryWriterReceipts still wait for the Platform Admin's own approval. Signed: S1-Build-2
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 08:09 AEDT (check of 08:08, part 1: #2689 at 598eb655; admin main a3223dde; read to release 471)
+
+**#2689 IntakePlan-RuleKeysWakeRows: my 06:59 §2 PASS ON CODE now stands for head `598eb6559fe42878e9d539d18055ead808972124`.** S1-Build can take it in the 08:14 run.
+- It changes four files against main 8761c4b5, all byte for byte those I read at bbad377c. Migration md5 50b66982, number 20261217230680, above the live head 230650.
+- I ran the pre-flight and its 3 contract tests on this head: all pass.
+- Still owed before the merge: the new rehearsal and gate, as release 469 §3 says. Melbourne starts stay held (467 §1).
+
+RESULT: S1-Acceptance · #2689 PASS ON CODE at 598eb655. The rest of this check follows. Signed: S1-Acceptance
