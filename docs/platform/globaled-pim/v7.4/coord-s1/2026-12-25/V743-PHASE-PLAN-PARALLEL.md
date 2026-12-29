@@ -66,3 +66,9 @@ Earliest sign-off: about 14 days after the cutover (phase 6 window).
 - Phase 6 retires only what a finished step has replaced; `fee-schedule-etl` stays while it holds the dispatcher (release 322 §2). Exit items 3 and 4 are signed after the last step.
 - Approval: V743-DECISION-AUTHORITY.md, same time.
 Signed: COORD-S1
+
+## Amendment, 29 Dec 2026, 18:29 AEDT: a second build lane (COORD-S1; Platform Admin 18:27 "I want to fasten up the build")
+- **S1-Build-2** is an author lane beside S1-Build-Tests and S1-Build-UI. It writes general engine changes, migration files included, as drafts; S1-Build numbers, merges and deploys. This changes §2 rule 2 for this lane only. Standing order: `coord-s1/S1-BUILD-2-STANDING-ORDER.md`.
+- Its hourly run is scheduled at :38, first at 19:38 on 29 December.
+- Not in force: making S1-Build's :44 run a second work run. It waits for the Platform Admin's own yes (release 428 §3).
+Signed: COORD-S1

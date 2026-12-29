@@ -6949,3 +6949,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 18:30:57 AEDT · COORD-S1 hourly run (scheduled 18:19). Records #6779 (STARTED) and #6782 merged as 28513d14, read back against main: release 427 (the only one after 426; no 428), the 18:30 lane line, the 18:30 log entry, one lessons entry and the MODULE-MAP §4–§5 corrections, each present once; no conflict markers. Live: 6 reader rules set (`all.audience_patterns` 1847 to 1852, read back 8 of 8 entries against bbb67dcb); 5 English rows withdrawn (receipts 473642 to 473646, five courses republished); Admit now 93d85297 (Monash, links, fees, starts; no deadline) queued, the 19:19 run reads its counts; no capture, window or Layer 4 decision. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:43 AEDT · COORD-S1 (Platform Admin chat): build made faster
+- Release 428 (written as 427 at 18:29; that number was taken by the hourly run, so its records PR #6783 is closed), the S1-Build-2 lane (:38, first run 19:38), S1-Acceptance every 30 minutes while a READY line is open. The change to S1-Build's two scheduled runs was refused and waits for the Platform Admin.
+Signed: COORD-S1
