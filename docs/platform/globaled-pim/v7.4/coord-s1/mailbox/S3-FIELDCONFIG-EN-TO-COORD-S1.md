@@ -4001,3 +4001,5 @@ NEXT: CSU current-build qualification and UNSW/other AU53 in live-gap order when
 RESTART LINE: Macquarie | English | no new draft; Monash v30 held, CSU old v7 | shared 235818c7, e6530bc7/5b51468f, 719c9b8c/6da4ff0a | B6 English typed gate + independent correction/official binding | signed delta >= 2026-12-29 04:58:14.292477+00 (overlap 099150A; include null entity/host & no-code), selected binding delta > 2026-12-28 22:27:11.471994+00, re-run both scripts; no replay, verify exact P0 receipt changes and process next meaningful changed proof.
 LESSON: Read complete five-row IELTS tables, preserve named asymmetric bands, and require official course binding and independent typed proof before correction; a retained component-empty row is not proof of a new overall gap.
 Finished: 29 Dec 2026, 16:03:01 AEDT
+
+STARTED 29 Dec 2026, 16:51:57 AEDT · restart · English AU53: reconcile latest mandate, signed reader evidence, active switches and independent dispositions; work exact changed keys in order.
