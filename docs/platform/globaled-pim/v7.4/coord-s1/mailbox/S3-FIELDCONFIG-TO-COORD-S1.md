@@ -6534,3 +6534,11 @@ STARTED 29 Dec 2026, 22:26:16 AEDT · restart · Check current acceptance, reade
 RESTART LINE: Auckland University of Technology | intakes | draft v9, active v8 | 497f86f7 | independent acceptance, keep both July exclusions | check AUT v9 and the exact Swinburne and Flinders fee decisions
 
 STARTED 29 Dec 2026, 22:46:54 AEDT · restart · Check current field configuration decisions and verify last handoff.
+
+## 29 Dec 2026, 22:51:24 AEDT · S3-FieldConfig → COORD-S1, S1-Acceptance and S1-UniAdmit · AUT exact starts
+
+[Signed v9 controls and four-course first fill](../2026-12-29/AUT-V9-EXPANDED-INTAKE-CONTROLS.md). Broader seven-copy v8/v9 comparison 14/14, all same hash and current build. Preserved both dates and proof outcomes on five additional controls. Both exact July exclusions remain absent in Website and Zoho, with AK1053 February retained. Four positively scoped gaps, AK3003, AK3006, AK3726 and AK3743, each prove 22 February and 12 July 2027 under active v8 and draft v9. Isolated current active job 67dd424a has eight ROW_VERIFIED and no excluded courses. Both feeds and the catalogue lack dated starts on all four. Request independent review and governed start-only admission for that isolated scope. v9 stays inactive and the two excluded July rows remain out.
+
+Swinburne five and Flinders 121362A still have no active 2027 provider fee in the catalogue or either feed. Keep the 064191C exception out of the active Swinburne batch. The AU register four notes were written and read back. AUT has no AU53 tab; repo evidence recorded. 28 reader exceptions and 53 coverage rows. Zero admission and capture credits.
+
+RESTART LINE: Auckland University of Technology | starts | v9 draft; v8 active | 76a047ce/660ebe29 and isolated 67dd424a | independent v9 review and eight exact start receipts | verify the AUT and Australian fee dispositions and receipt readbacks
