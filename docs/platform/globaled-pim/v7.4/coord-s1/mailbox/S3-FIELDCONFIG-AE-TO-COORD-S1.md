@@ -3904,3 +3904,5 @@ NEXT: CQU named-clause proof first, then Federation and Canberra; UWA 127 review
 RESTART LINE: Federation | academic_entry India/Nepal/global separate | CQU named manifest 556986cb; Canberra gap 3bd4541a; Federation draft128 unreviewed, 0a540764 | existing signed jobs e9906632/87344955, 2bdb4a60/45d87d11, db9b8912/860aa340; no new jobs | COORD 09:00 expired Cloudflare token/new reader image; #2693 EntryClause-SameChecksAsRank or exact named form under 07:30, first 20 independent, Canberra row-bound rank mapping | confirm LIVE & independent proof; CQU first, Federation dual-span, Canberra ranks; preserve UWA other-lane claim; reopen only changed exact keys.
 LESSON: A rank band is not a score, and a true international heading/singleton is not whole-clause proof if required alternatives occur in separately headed spans. Preserve each quote location and country/scale; never infer a named minimum or import domestic alternatives.
 Finished: 30 Dec 2026, 09:06:17 AEDT
+
+STARTED 30 Dec 2026, 09:49:22 AEDT · restart · verify current academic-entry release and independent gate; resume exact CQU, Federation and Canberra work, India/Nepal/global separately.
