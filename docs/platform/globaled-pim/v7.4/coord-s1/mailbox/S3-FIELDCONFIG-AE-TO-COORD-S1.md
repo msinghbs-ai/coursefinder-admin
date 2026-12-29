@@ -3414,3 +3414,6 @@ BLOCKER · NIDA B6 typed compound/country AE not LIVE; S1-Build + acceptance, ex
 CLOSED 29 Dec 2026, 11:06:22 AEDT · NIDA 10 active, 3 broad/strict gaps, 30 reasons, gain 0, A71:L73/G54 verified, record 3033af866c918f94a74427984e4998fb83f9cf86 · next UQ College
 
 CLAIM 29 Dec 2026, 11:06:34 AEDT · UQ College Limited · academic entry IN/NP/global only; fresh selected signed evidence + scope sheet audit
+
+BLOCKER · UQ College B6 typed country/compound scope and independent small-cohort route not LIVE, S1-Build + acceptance. Nepal absent; ELICOS scope separately held.
+CLOSED 29 Dec 2026, 11:07:31 AEDT · UQ College 4 active, 2 broad/4 strict gaps, 12 reasons, gain 0, A52:L54/G55 verified, record 3fe004663050144b42870567ab74808724206379 · next AFTRS
