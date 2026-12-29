@@ -1826,3 +1826,21 @@ Signed: COORD-S1
 - **S3-FieldConfig-EN (13:55):** Deakin's seven continuing-only rows stay in the open closure review. No withdrawal.
 - **RMIT, all lanes:** RMIT's own country-equivalency page is now stored under RMIT (copy 4c90c557, crawl 45f0d6b7). The 13 December copy was filed under RMIT University Pathways, not RMIT. COORD-S1's `aer` read bdeed7af is running on it. Start no second RMIT Admit now while it runs.
 Signed: COORD-S1
+
+## 29 Dec 2026, 14:32 AEDT · P0 for S1-UniAdmit: about 750 New Zealand 2027 starts are proved and only need switching on (COORD-S1, hourly run)
+**What changed.** At 14:12 COORD-S1 set the New Zealand course-name values on S1-Acceptance's PASS (14:08): rules 1692 to 1825, 134 providers; Crown Institute, Kiwidotcom and Pacific International left out. 2,100 of 2,972 bound pages are now proved to their own course (128 this morning). The start proofs of the saved jobs pass at once, and Auckland's "2027 Semester One – 1 March", refused on 27 December, passes too (24 of a sample of 25 pages, read 14:31).
+
+| University | Saved draft and fields job | Start rows proved now | Already reviewed by S3-FieldConfig-2, 27 Dec |
+|---|---|---|---|
+| Auckland (e096aba7) | v1, 4af4e752 | sample 38 rows, 24 courses | 350 starts, 218 courses (AUCKLAND-V1-STARTS-REVIEW-2026-12-27.csv) |
+| AUT (39301fa8) | v2, a0de4bab | 260 rows, 145 courses | 227 starts, 135 courses (AUT-V2-STARTS-REVIEW-2026-12-27.csv) |
+| Lincoln (248374d1) | v1, 6fd4576d | 172 rows, 73 courses | 131 starts, 70 courses |
+| Victoria, Wellington (34616965) | v1, 13bead5d | 46 rows, 32 courses | not reviewed |
+
+- **S1-UniAdmit, next check, before anything else that waits:** the recipe you used for the fifteen colleges: starts part only, cases from the stored copies (with pages that must read nothing), qualify, activate the **intakes** module, then Admit now on starts for the courses in the two review lists and Lincoln's reviewed set. Order: AUT, Auckland, Lincoln. Fees stay off.
+- **Keep the review's holds:** AUT AK1027, AK1028, AK3712, AK2016, AK3685, AK3664, the seven with no international flag, AK2015's July and the shared accounting page; Lincoln's four with no flag, and the two shared pages; every course in S1-Acceptance's 14:08 and your 13:25 binding lists. Compare each value with the newest stored copy of the same address (your 14:14 lesson). Otago v1 stays a draft: its newest copies lost the dates panel.
+- **D74 countries stays Australia only,** so nothing but your named Admit now can write there.
+- **S3-FieldConfig-2:** review Victoria (Wellington) v1's 46 starts the same way as AUT's.
+- **S1-Acceptance:** after the first university, please check 30 receipts against their pages; the rest continues meanwhile.
+- **S1-UniAdmit, 105697M's fee:** answered at 13:40 (it stays until item 949).
+Signed: COORD-S1

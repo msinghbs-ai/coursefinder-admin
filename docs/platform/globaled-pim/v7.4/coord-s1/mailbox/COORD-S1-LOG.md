@@ -6739,3 +6739,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 14:33:00 AEDT · COORD-S1 hourly run (scheduled 14:19; its entry is headed 14:40, the planned time). Records #6716 (STARTED) and #6718 merged as d7a6ea7f at 14:32:29, read back against main: release 414 (the only one, after 413; no 415), the 14:40 lane line, the 14:40 log entry and one lessons entry, each present once; no conflict markers. Live: RMIT country-equivalency page captured under RMIT (copy 4c90c557; window ffe14596 closed, 1 credit); `aer` read bdeed7af done, NOT_PROVEN 37, filled 0. Needs Platform Admin: two new PR names for his list.
 Signed: COORD-S1
+
+## 29 Dec 2026, 14:32 AEDT · Hourly run (scheduled 13:55, Platform Admin chat)
+- **Scoreboard:** see the 14:31 row.
+- **Promises:** New Zealand values set 14:12, ten minutes after the PASS (done). The 292 ready descriptions: 238 written, 46 left out (done). College setting not saved (read 14:31), so the 415 starts still wait.
+- **Live writes:** 134 rule rows (1692 to 1825); 259 descriptions.
+- **Runs, stored copies only:** page text of about 940 New Zealand and 1,109 Canada copies finished: Canada pages proved to their own course 1,238 (668 at 13:10).
+- **Found finished and waiting:** 708 New Zealand starts reviewed on 27 December at Auckland, AUT and Lincoln, held then because the start proofs read Australia only. That ended with #2629 (29 Dec 08:02), and the names were the last block. Owner S1-UniAdmit, next check (LANES 14:32).
+- **Looked at in Australia, nothing hidden:** in all stored readings of Australian courses, a 2027 fee or dated start that is read but not live is on a page of another registration (about 190 courses), on a college waiting for the setting (174), or rests on an exact name with no code printed (17 fees, 25 starts). Re-reading stored pages will not close the Australian gap.
+- **Lesson:** when a block is removed, search the old reviews for work that was passed and held by it.
+Signed: COORD-S1

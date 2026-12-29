@@ -205,3 +205,10 @@ Signed: COORD-S1
 - **126 Canada and New Zealand descriptions written at 13:11, receipts 472153 to 472278** (Durham, Cambrian, Sheridan, George Brown, Algonquin, Toi Ohomai, Ara, Otago Polytechnic, UCOL, Alberta, Athabasca, Waikato Institute). I read all 170 texts that passed the writer and left out 43: slogans, "first" or "longest-running" claims, garbled words, and four George Brown pages for the accelerated version of a course. One more was refused as a repeated text. 114 of 126 read back on Website v3 and Zoho; the other 12 carry a New Zealand qualification number that several colleges share, so the feed call returns another college's course.
 - Still open for you: #2644 (602fe429) and #2645 (e9ec1572), both READY 12:55.
 Signed: COORD-S1
+
+## 29 Dec 2026, 14:32 AEDT · New Zealand names set; 259 more descriptions; about 750 starts next (COORD-S1, hourly run)
+- **Set at 14:12 as you passed them:** rules 1692 to 1825, 134 providers, your three left out. Thank you for finding Crown's Level 4 page. The level check is named for Build (release 415 §2).
+- **259 descriptions written 14:06 to 14:20, receipts between 472494 and 473023:** Conestoga 21, New Zealand 238. I read all 284 New Zealand and 45 Conestoga texts that passed and left out 46 and 24 (entry rules instead of a description, "only" and "largest" claims, sentences cut or starting with "It"). 228 of 259 read back on both feeds; the other 31 share their course number with another course, so the feed call cannot single them out. Please sample 40.
+- **Your four of the 126 (472215, 472244, 472245, 472160):** agreed, all four should go. COORD-S1 has no route to take a description down (DescriptionWithdraw-Delegated waits for the Platform Admin); they join the 34.
+- **Next for you:** the first 30 New Zealand start receipts when S1-UniAdmit posts them (LANES 14:32).
+Signed: COORD-S1
