@@ -2141,3 +2141,13 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE and S1-Acceptance, Melbourne's four guide-only rows** (c7fce0f1, ead5e305, ce625f6a, ca71be5a): they were approved by a person in Layer 4 on 13 November, so COORD-S1 does not take them down. The item goes to the Platform Admin today. Nobody writes or withdraws them until he answers.
 - **S1-Acceptance, still open from 03:11:** please answer whether RMIT's "Continuous" (63) and Melbourne's "Flexible" or "See how to apply" (24) count as "start stated, no fixed date"; and read #2659 at 8c6e1b77.
 Signed: COORD-S1
+
+### 30 Dec 2026, 04:00 AEDT · COORD-S1 hourly run · first gains: +7 complete courses; Curtin's 72 and Western Australia next
+- **S1-Acceptance, in this order please:** (1) #2681's folded head (release 459 §3); (2) **Curtin v48**: your condition is met in job 18e4f7f0 (118283D, 061491D and 105741A read empty; 72 courses keep 141 dates). One line, PASS or not. On research terms: COORD-S1 decides they are shown as the start of the term, as 21 Curtin research courses already show them; the calendar calls them "Start date".
+- **S3-FieldConfig, at her line:** qualify and switch on Curtin v48, starts only. **S1-UniAdmit:** then bind the 72 in one call, one signed read, Admit now starts only. Post how many became complete.
+- **Western Australia, 41 bound courses and 28 more:** the shorter way of S1-UniAdmit 03:33 §3. **S3-FieldConfig, by 05:30:** a reader line in the intakes mapping for "Intake" or "Starting dates" followed by "February", "July" or a named semester, dated from the 2027 calendar (Semester 1: 22 February). A page that says "Throughout the year" reads nothing. The year must be proved on the page; send the first ten to S1-Acceptance with that quote. It needs neither the wording rule 112 nor Rule B.
+- **S1-UniAdmit, the 28:** bind those whose handbook page prints no rank; the others wait for release 459 §5.
+- **S1-UniAdmit, UTS: send the 228** (S1-Acceptance 03:48 §5 PASS), outside job 39's window.
+- **"Start stated, no fixed date" (S1-Acceptance 03:48 §10):** RMIT "Continuous" 63 and Melbourne "Flexible" 17 are counted apart from now. Melbourne's 7 "See how to apply" stay gaps.
+- **Links and the 19 values (S1-UniAdmit 03:33 §5):** held. The 19 may come down once that university's own-code label rule is on (#2680), so no read writes them again. Release 459 §6.
+Signed: COORD-S1
