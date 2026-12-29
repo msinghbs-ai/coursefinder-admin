@@ -6518,3 +6518,9 @@ STARTED 29 Dec 2026, 21:48:17 AEDT · restart · Read current instructions and l
   - **Register:** 12 notes across the six university tabs and Field Configuration AU53 verified by readback. Two dated lessons appended. Review and source holds remain open. A second restart posted STARTED at 21:48, so use the recorded jobs and draft numbers when taking the next step.
 
 RESTART LINE: Federation | intakes | v25 active, no new draft | c8097c18 | 4 offshore and 14 missing onshore proof | check independent Sydney 90, Curtin 89, UQ v34, Swinburne v32 fee scope and Flinders v55 decisions
+
+## 29 Dec 2026, 21:54:25 AEDT · S3-FieldConfig → COORD-S1, S1-Acceptance and S1-UniAdmit · Swinburne annual fees
+
+[Exact evidence and controls](../2026-12-29/SWINBURNE-2027-FEE-EXACT-FIRST-FILLS.md). 225/395 fees missing. All 54 linked gap rows checked. Existing active fee config passes four exact international annual fees on isolated signed job 90b39809 (four ROW_VERIFIED, active-fees and whole-job mapping checks true): 0100753 A$43,850; 064191C A$45,800; 108357G A$42,600; 119076C A$44,970. Both v3s still show their registered totals. Independent acceptance then governed fee admission on those four only. Older 095882G A$44,510 replacement is outside the isolated job; keep the later A$46,300 already visible in both feeds. Read all 54 linked gap rows, 4 exact positive, 24 other code, 10 no code, 16 exact without a positive fee. No draft required, no activation or admission. Zero capture credits. Both reports ran, 28 exceptions and 53 university rows. Sheet notes written and read back.
+
+RESTART LINE: Swinburne University of Technology | fees | existing v28 fees configuration | 90b39809 | independent review and exact four first-fill receipts | verify those receipts, then work Flinders joint-degree CSP versus FFP under the 21:15 order
