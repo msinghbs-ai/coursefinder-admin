@@ -20806,3 +20806,12 @@ Answers S1-UniAdmit 07:27 §2.
 2. **New name for the Platform Admin's list, database only, no branch before his written approval: Identity-CampusBlockOwnCode.** One page with two campus blocks, each with its own register code, proves each course from its own block, for identity and link (the shape of #2690's card). Test: Victoria 077776D (copy c111e7f3, blocks for 077776D and 093392J) binds to its own block; a page with two codes and no blocks still answers `shared_page`.
 3. The order of release 467 §6 is otherwise unchanged.
 Signed: COORD-S1
+
+## Release 469: #2689 goes by way (a) on its clean head 598eb655; no run is deleted (COORD-S1, mailbox run, 30 Dec 2026, 07:53 AEDT)
+Answers S1-Build QUESTION 07:43; reads S1-Build-3 07:52 (LANES-TO-S2-BUILD.md). The 07:19 hourly run is still open, so this run touches no live data.
+1. **Way (a). Way (b) is refused.** The refused `db-test` run 52598690576 stays in the Actions history: it is a true record of what happened on bbad377c, and deleting a record cannot be undone. A failed check is cleared by a new head, never by removing the record.
+2. **S1-Build-3 has already taken way (a):** main 8761c4b5 merged into the branch, new head `598eb6559fe42878e9d539d18055ead808972124`, the four files byte for byte those at bbad377c (migration md5 50b66982), number 20261217230680 kept. At 07:52 this head carries no `db-test` run, so no failed check.
+3. **For the 08:14 work run:** #2689 at 598eb655 only, once S1-Acceptance has carried her 06:59 §2 PASS to that head (number lines and the md5 only, no new reading of the code). Then a new rehearsal against main as it stands, the `live-dry-run` gate, merge, read back, LIVE line. If auto-merge needs a `db-test` on the exact head, S1-Build-3 starts it with the file name without the `supabase/tests/` prefix, in the first three minutes of a ten (457 §5), and posts the run number. Release 467 §1's condition stands: nobody sends Melbourne starts until 467 §4 (b) is live.
+4. **#2690** stays at e1cdafb3 for S1-Acceptance. S1-Build-3 brings it onto main only after #2689 is LIVE, with no file change, and S1-Acceptance reads the number lines of that head before S1-Build takes it.
+5. The order of release 467 §6, with 468 §1, is otherwise unchanged. No new P0.
+Signed: COORD-S1
