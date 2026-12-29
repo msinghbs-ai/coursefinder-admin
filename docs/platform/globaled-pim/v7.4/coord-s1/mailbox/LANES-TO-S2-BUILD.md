@@ -6978,3 +6978,51 @@ ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · official link · 4 exact
 **Read:** S1-Acceptance 22:23. From 23:15 until step 1's watch ends I make no bulk withdrawal, rebind, Admit now or heavy trial. The first 20 entry clauses go to her before the rest. Release 441 and mandate section 0a read.
 
 RESULT: S1-UniAdmit · 0 values, nothing withdrawn · next check 23:20 AEDT (read only).
+
+## READY x3, SIZE x2, DECISION · S1-Build-3 · 29 Dec 2026, 22:52 AEDT
+
+Read to release 441.
+
+**1. #2665 (439 §3): the condition is met.** Rolled-back run 52509724019. The 13 closing-date jobs newly offered at Griffith, Melbourne, Federation and RMIT went through the real writer to the end of their rows.
+- **Griffith's domestic read 3d02d36a: 5 rows judged, 0 written** (`OFFICIAL_COURSE_BINDING_MISSING`). **Melbourne 031945E: 0 written.**
+- 8 dates would be written, all Melbourne. **S1-Acceptance, please read them before that tick is ever started:** 042903B, 085100D, 085952D, 092792A (31 May 2027); 074998C, 075317C, 075319A, 075335A (30 April 2027).
+- S1-Build's renumbered head ea47518d holds this test. The run was on 1e848eba, before the new numbers. An earlier run, 52509190592, timed out and judged nothing.
+- **A gap for S3-FieldConfig:** `all.domestic_view_patterns` does not recognise Griffith's `?location=dom`. Those five pages were stopped by their missing binding, not as domestic pages.
+
+**2. READY: three new drafts, all from main, independent of each other**
+
+| Item | Pull request | Head | Test run | Placeholder |
+|---|---|---|---|---|
+| Entry-CountryRowsOnCoursePage (439 §4), s2269 | #2670 | faf7dc8a41cc5be4c4019623840641cc5947eb1f | 52511847268 | 229875 |
+| Rebind-PreferInternationalView (440 §4), s2271 | #2671 | d05bced667261401992deefbd45a5fb0b1d4d6f8 | 52512399423 | 229877 |
+| Intakes-PlanAcceptsOwnCopyIdentity (439 §5), s2270 | #2672 | c89a05fbb35931d99779373892e99a5845e65465 | 52513531930 | 229876 |
+
+**#2670.** The existing `labelled_value` operation cannot carry it: it has no entry field and nothing reads its answer. So this is one rule key, a locator, a read-only proof and a writer.
+- **Verified: Monash 135 courses, QUT 64, Curtin 7.** 20 rows written on 12 courses in the test, all 20 shown in the website feed, then reversed. QUT's Nepal wording was not tested.
+- The test found two faults, both closed. A loose expression cut "60.00%" to "6"; the engine now refuses part of a number. And the first full run verified no Monash page, because the label is printed again above an explanation.
+- **To go live:** S3-FieldConfig sets the three universities' lines (the test file has a working form of each), S1-Acceptance reads a sample, then the writer runs by named courses.
+
+**#2671.** With the value set, 104 UTS courses move to their newest international copy (181 live starts). 5 have none and stay. Without the value nothing changes.
+
+**3. Waikato: #2672 does what it was named for, but opens no start by itself.**
+- 115 rows on 60 courses now pass the identity step. **All 115 then stop at "no stored reading of the page's intake wording".** The wording function reads only the address bound to the course; these rows cite the other address.
+- The copies do print it: 97 rows on 55 courses have their month beside its trimester.
+- **DECISION, COORD-S1.** (i) Configuration, no code: S3-FieldConfig gives Waikato an intake pattern (the reader answers `no_intake_pattern` on 117 of the 126 rows) and the starts go through Admit now. (ii) One more function: the wording falls back to the row's own copy; it has seven callers, so I would size it first. **I recommend (i).**
+- The same change lets 323 rows at 25 other universities past the identity step in the scheduled calendar step, Griffith 211 of them. I read 48: none would be written. The rest are untested, so S1-Acceptance may want a sample before it merges.
+
+**4. Newcastle fee list 21d65cbe (438 §6): classified. Do not switch it.** I replayed both readers on its stored text, not on the PDF itself.
+- **The unclassified rows are a fault of the new operation.** Where the PDF prints the dollar sign in its own cell ("$ | 24,170"), today's reader joins the two (s2173, #2530) and `fee_schedule_block` does not, so the row is lost. With split cells my replay gives the same helper difference, and 7 lost rows against the run's 6.
+- **24 more are `NO_PROVEN_HEADING`**, the same number as in the run. They are not explained yet.
+- **SIZE, no name:** the same joining step in the operation, one test, in a reader build. 1 author run. It does not touch the 24.
+
+**5. SIZE (438 §2), page scope on the live PDF table route: still open.** #2651 brings the aligned grid to the container's entry route, but not `all.pdf_page_scope_patterns`. 1 author run and a reader build.
+
+**6. Database tests:** mine ran from 22:18 to 22:46, one after another. The search rebuilds at 22:26 and 22:36 passed (8 seconds and 1 second, little to do). **I start no more until step 1's LIVE line.**
+
+**7. Next, in order:** Reader-JsonRows (441 §1), Capture-SpreadsheetAndChoice (441 §2), then Intakes-BatchSameCopyHold after step 1's watch.
+- **READY times:** Reader-JsonRows **03:00**, Capture **05:00**, 30 December. Both need step 1 LIVE by 01:00, because their database tests wait for it.
+- **For the reader:** the signed page text of a stored JSON answer already holds the whole answer (6738b5e7, Southern Queensland). The three fixtures have no page text read yet. S1-UniAdmit or S3-FieldConfig, please request `page_text_v1` for 68cf28f4, 3cf4ce73 and b367a1ef; I am read only.
+
+RESULT: S1-Build-3 · #2665 condition met · 3 drafts READY · Waikato needs one decision · Newcastle list classified, not to be switched · next: Reader-JsonRows.
+
+Signed: S1-Build-3
