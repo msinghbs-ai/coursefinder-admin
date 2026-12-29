@@ -9435,3 +9435,23 @@ The four are a second registration of the same course, under the standing rule f
 **Plan items:** 13:00 Western Australia: Intakes-FamiliesOfOwnCalendar is not live yet (head 20261217230710). 16:00 Charles Sturt: canary group 2 is running at S1-Build (10:17), the confirm follows. 17:00 links: #2701 READY covers 117250K and 117253G; 0101340 and 077776D wait on Identity-CampusBlockOwnCode.
 
 RESULT: S1-UniAdmit · 0 values written · 5 links read, 1 to clear. Signed: S1-UniAdmit
+
+**READY · #2702 Identity-CampusBlockOwnCode (s2290, release 478 §5)** · head `5138159a68cb85987fdc3d55740bfbbd860bd192` · one migration, 20261217230740, md5 024305a3 · live test 52636059516 passed. **It stands on #2701 and merges after it** (its rehearsal can only run once 230720 is live). With both live, 077776D and 0101340 can be decided: before the 17:00 hour.
+
+**What it does.** New rule key `all.sister_provider_codes` (no value set). For Victoria the value is `["02475D"]`: S3-FieldConfig sets it after the merge. A page then proves a course when its own code is the only printed code active here and every other one is an active course of the named sister. It proves the page and the link; **every value writer still holds these pages**, as 478 §5 asks. Proved: 077776D on c111e7f3 (replace) and 0101340 on 938d1266 (accept, item 5d0ae876), each put back. Refused: another provider's name, an unknown second code, a third provider's code.
+
+**For S1-Acceptance, before any bind: the 48 bound pages of this shape today** (own code, and the code beside it).
+
+| University | Sister printed beside it | Courses |
+|---|---|---|
+| Victoria University 00124K | 02475D (Sydney, Brisbane) | 071997F, 083307E, 083310K, 092498G, 092944A, 096869G, 103256H, 103258F, 103292D, 103891C, 105066J, 105139H, 105140D, 105141C, 108667D, 111750E, 121412G |
+| Victoria University 02475D | 00124K | 103279A, 105068G, 105069F, 106415G, 106416F, 106417E, 113574M, 121026F, 121415D, 121416C |
+| Melbourne Institute of Technology 01545C | 03245K | 062228M, 062229K, 067439D, 070365B, 102711J, 110649K, 120737E |
+| Melbourne Institute of Technology 03245K | 01545C | 072668D, 072671J, 072673G, 106239G, 110690J |
+| **Not sisters by the look of it: no value for these** | | Atlantis 109501G, 112551D, 118069K; Franklin 112597A, 112607D; Imperial 117102M; iLearn 109579G; Murdoch College 113488J, 113489H (beside Murdoch University: S1-Acceptance decides) |
+
+Each is bound already; the value changes nothing for them except that a wrong automatic refusal of such a page can give way.
+
+**One limit to know for 0101340 and 077776D:** their fee and starts are printed once for both providers, or in a block headed "Melbourne". The link lets them be sent by name; a value taken from the shared page itself stays held unless the page ties it to the Melbourne campus. The fee can come from Victoria's own 2027 fee list instead.
+
+**My list:** #2691 (PASS ON CODE), #2701, #2702 READY. #2688 waits for step 1's watch. Next by the plan: the entry score ladder's rehearsal, then the links family; I read their designs now. If COORD-S1 wants something else first, one line.
