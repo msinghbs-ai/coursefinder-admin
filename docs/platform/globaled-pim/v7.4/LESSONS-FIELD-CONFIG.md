@@ -3467,3 +3467,7 @@ Signed: COORD-S1
 
 - Sydney intakes — Compare the signed date quote separately from the date the extraction returns; `6da4ff0a-713e-434c-b3c1-e388176ff43d` read 12 dates with an independent 2027 heading and held all 12 on `DATE_NOT_IN_QUOTE`. Keep the box/body conflict held and never make the quote include text that the source does not print in that span.
 - UNSW tuition — Scope to the **Tuition Fees 2027** heading, since a second table repeats the same column labels with higher costs. Match the signed faculty and registered length before applying the printed total. Evidence `f35ccc7d-4701-4020-ae2c-b19299e1b70b`, signed job `1415956a-c111-40b1-ad04-49c18a2d440d`.
+
+## 29 Dec 2026, 15:55:38 AEDT · Adelaide official links
+
+Seven canonical URL gaps have exact signed 2027 bound international pages, but every code is shared by different valid specialisation pages and already has a pending Layer 4 item. Both consumers already project a link. Compare canonical coverage, stored identity and v3 projections before counting any gain. Signed 2027 guide `3edc3dd4-fdb6-485c-a1ac-fde7f0aca645` / `2636bd43-c9bc-4619-a1c0-8142eb87e1b8`. A missing code in the guide still needs a title/successor search.
