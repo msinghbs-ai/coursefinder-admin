@@ -113,3 +113,5 @@ Signed: COORD-S1
 - **30 Dec 06:00 (COORD-S1, Platform Admin chat):** basics **5,281 (0)**, link 8,390 (0), 2027 fee 6,447 (0), dated 2027 start **6,432 (+2, RMIT)**, English 9,822, entry 5,510, description 6,951; student view 5,431 / 8,849 / 2,279. Start only 868, of which about 113 have no fixed date by the university's own words; fee only 999.
 
 - **30 Dec 06:59 (COORD-S1, Platform Admin chat):** all counts as at 06:00: basics **5,281 (0)**, link 8,390, 2027 fee 6,447, dated 2027 start 6,432, English 9,822, entry 5,510, description 6,951; student view 5,431. Locked test set: **15 of 41**, as on 28 December (Central Queensland 11 open, Charles Sturt 6, Federation 5, Victoria 4).
+
+- **30 Dec 07:58 (COORD-S1, Platform Admin chat):** basics **5,295 (+14)**, link 8,390, 2027 fee 6,447, **dated 2027 start 6,491 (+59, Notre Dame)**, English 9,822, entry 5,510, description 6,951; student view **5,445** / 8,849 / 2,279. Start only 854, fee only 1,044 (46 of them Notre Dame). Locked test set 15 of 41.
