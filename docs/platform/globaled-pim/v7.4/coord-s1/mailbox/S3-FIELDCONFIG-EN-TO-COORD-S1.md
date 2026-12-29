@@ -4196,3 +4196,5 @@ LESSON: independent PASS not executed receipt; complete component groups must st
 Finished: 29 Dec 2026, 20:15:02 AEDT
 
 STARTED 29 Dec 2026, 20:47:11 AEDT · restart · English AU53: fresh mandates, current independent dispositions/receipts, live reader gate and exact signed evidence deltas; verify reasoned gap movement.
+
+PROGRESS 29 Dec 2026, 20:51:58 AEDT · Sydney and Wollongong · 13/13 COORD governed admin_control_events 474210–474222, exact canonical rows withdrawn and both consumers blank, 38/19 gaps respectively; 094207G stays HOLD O7/min6. AU53 1291 gaps (+13), 9837/11128 scored, no fill. Swinburne 0102124 independent 20:32 PASS, still active/old paired feeds, COORD the sole executor. University records Sydney=9d972d5e550d0a372ec18ec95d5fdfe11bb65320; Wollongong=6ed946a410024e532133536193d2b641e69afed2; Swinburne=3ed587e13971d1b5287c987bd75601b4f5f49f5d; English-only 21/21 native sheet cells, 15 unchanged neighbors, 0 capture/AI/read or self-write.
