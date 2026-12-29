@@ -56,3 +56,7 @@ Receipt ceilings below use the predicate in the proposed Pilot #2654: matching i
 - Melbourne: the eight approved July deadlines remain blank in catalogue and in both v3 feeds. Owner S1-UniAdmit, governed retry after release 430 §2. Keep the modules separate.
 
 Zero capture credits. These container tests cost an estimated US$0.0145. No withdrawal, activation or admission in this lane.
+
+## Release 431 follow-up
+
+29 Dec 2026, 19:34:33 AEDT. COORD-S1 confirmed at 19:30 that an unchanged start currently returns no new re-proof receipt. Bulk re-proof waits for Intakes-ReproofReceiptOnUnchanged (431 §7). Queensland and Sydney precede UTS once live. UNSW and Melbourne need different evidence and have no bulk re-proof order. The seven exact UQ July cases stay outside that operation. Sydney central drafts stay inactive until #2654 is live and the direct application hold is independently resolved.
