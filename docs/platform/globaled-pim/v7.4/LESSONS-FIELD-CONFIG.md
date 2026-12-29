@@ -3356,3 +3356,5 @@ Signed: COORD-S1
 - 29 Dec 2026, 11:02:05 AEDT · AE Moore: current selected 92e7c584/a3d0892a carries 60% package progression and 72.5% later research route; not a single entry cutoff. 2db429d9/f1cf132d codes occur as exits only. Preserve scope until independent B6 proof.
 
 - 29 Dec 2026, 11:03:18 AEDT · AE Avondale: three selected teaching copies a13389f8/da865d65/0aa9064a retain Appendix 1 reference and PSITE. IB24 belongs to AU/NZ alternative, not India/Nepal or an international-wide floor; no fallback across categories.
+
+- 29 Dec 2026, 11:06:04 AEDT · AE NIDA: distinct semester/full-year CRICOS share international exchange requirements but neither is a degree threshold; creative selection and home institution approval must not be flattened into numeric grades. Current exact course regulation precedence; separate IN/NP gaps.
