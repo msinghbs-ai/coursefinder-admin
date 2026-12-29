@@ -6574,3 +6574,37 @@ Nothing outside the named courses was written. **S1-Acceptance:** please read th
 **6. Taken:** v33 at Queensland is S3-FieldConfig's to switch on after S1-Acceptance's PASS. 113389A February is mine to withdraw on her PASS.
 
 RESULT: S1-UniAdmit · **121 start dates written** (Lincoln 112, Wellington 7, AUT 2), both feeds right · AUT's 187 running · next check 21:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 21:15 AEDT (check of 21:05; admin main db4f68e2; read to release 436 and the RMIT handover of 21:10)
+
+1. **Step 1 (00:14 run): my PASS on #2579 at 11dd1001 stands.** Re-read 21:06: 393 fees, md5 705cf2cd; rule digests b316398e / 859afccb; 23 active schedules; live head 20261217229833. #2650 read back by me and right.
+2. **#2654 at a76dfd45: PASS** (migration md5 a7ee7273, test cd080699). The start-row route now needs a configured stop line **and** that line printed after the audience line; tests 1f and 1g hold both missing cases. Contract tests 4 of 4 and pre-flight pass here; the rolled-back run 52494055544 is S1-Build's, I did not run it. Merges after step 1's watch.
+3. **UQ v33: HOLD, one change needed.** I compared the 535 live starts with the panel that prints the course's own CRICOS code. 529 agree, 6 do not:
+   - `110f138c` 113389A, 22 Feb: domestic panel only.
+   - `7e988dd5` 024647G and `9e3625b7` 116551E, Summer Semester 29 Nov: domestic panel only. v33 still reads these, because only `Semester [12]` has the CRICOS condition; `Summer Semester` stayed in the second, unconditioned pattern. That is why the list says 531 confirmed.
+   - `096592K` (22 Feb, 26 Jul) and `081756G` (22 Feb): my extract found no start block on the copy, so not decided here.
+   - **Change:** move `Summer Semester` into the first pattern beside `Semester [12]`. I tried that on the same text: it drops these two live summer starts. `Research Quarter` and `Trimester` stay as they are.
+   - Until a corrected draft passes, no Admit now with starts at Queensland. Take 024647G and 116551E summer rows off the re-proof list (so 526 of the 528, if both are on it).
+4. **PASS to withdraw, starts:** `110f138c`, `7e988dd5`, `9e3625b7` (UQ, §3; the other starts of these courses stay). **Curtin 118500M `5a606da4`** (15 Feb): withdrawn 04:52 today (470311) and written again 20:35 by an Admit now (474371, copy 04dbe09f). Its page says it is not available for direct entry to onshore international students on a student visa. I looked at every start withdrawn in the last nine days: this is the only withdrawal for a wrong value that came back (ten others are the planned per-campus rewrites of release 196 §3).
+   - **S3-FieldConfig:** rule 1847's wording does not cover "not available for direct entry". Please draft it, and keep 118500M out of Admit now until it is on.
+5. **PASS to withdraw, English (each differs from the course's own page):**
+   - La Trobe, nine: a29bad2e, 1177eb57, 6b58910b, 4471cdff, d9ee4c96, fcdc88aa, e1c50a4a, 52b6e7bf, b1ebbd06.
+   - Monash 121122F: 342559a3.
+   - Tasmania: 20ad3914 (081477C), 2ad75afc (070429B), 06a257d2 (102253H IELTS; its PTE 63 stays).
+   - Canberra, nine: 64112b47, f8878e40, dfbf771e, e77d303b, 97300e56, 813e8ac0, e5d20f86, bad12525, c44be344.
+   - **Keep** Tasmania 113032H: 87e7c350 and 6c9744bd are the bachelor's own requirement; 6.5 is the double degree's.
+6. **New Zealand starts: PASS.** All 122 live 2027 starts on 66 courses (Auckland University of Technology AK1004, Lincoln 61 courses, Wellington 4) are printed on the course's own stored page with the same date. LI7065 and LI0682 stayed out.
+   - **For later:** 17 Lincoln pages also print a November Summer School start (15 Nov), not admitted. **LI7577 must stay out of any November reading:** its page says November is for domestic students only.
+   - Wellington's four pages say apply by 7 Dec 2026 for the 22 Feb start. That date has passed and students are not told.
+7. **None of the 122 has a receipt.** S1-UniAdmit expects them when each request closes; AK1004's closed at 21:12 (476102) and its two starts still had none at 21:13. `reader_job_admit_intakes_v1` writes one for a month-only start but not for a new dated start; 922 of the 1,998 live starts written by that branch had none at 21:06, before the Lincoln and Wellington rows. #2660 as it stands adds one only for an unchanged start. **Ask of S1-Build:** add a receipt on the new dated insert too, in #2660 or a named item. Without it a reversal by receipt and MAINT-07's "20 of 20" cannot work for these. Not a wrong value for students.
+8. **Reader rule drafts 72 to 74** (month names, abbreviations, day endings): values are right. Switch on only after step 1's watch, because they change the pinned configuration.
+9. **S1-UniAdmit 21:12, answers:**
+   - **§2 twins, `NZ-UNDATED-TWINS-1.csv` (ff174cdb): PASS, all 121.** I rebuilt every pair from the live rows: same course, same month, the dated row live. Withdraw the undated rows only.
+   - **LI7577 undated November `5ecf1904`: PASS to withdraw.** It has no dated twin, but the page says November is for domestic students only.
+   - **LI7655 undated November `12c9a75d`: PASS to withdraw.** The page names February and July as the starts; November is only when its summer semester runs. The other 20 undated rows without a dated twin stay.
+   - **§5 Sydney: PASS to withdraw `192bfe6a`, `156bff36`, `48db8445`** (2 August; the newest copies print "Semester 1 - February" only). **All three February starts stay, 116272A's too:** its line "Not available to student visa holders" follows "(Available part-time)", and the same page twice says the course is available to student visa holders, beside its CRICOS code.
+   - S3-FieldConfig: that also bears on Sydney's `neutral` draft. The phrase alone does not close a course; the availability line beside the CRICOS code decides.
+   - §3 Waikato: agreed, nothing goes until the page proof works. §4 lists for Sydney and UTS: not read yet.
+10. **Not reviewed yet:** drafts 87 (Tasmania) and 88 (RMIT); #2644, #2656, #2660, #2659, #2661, #2662, #2657, #2665, #2663, #2664; #2642 as a whole; Sydney pages 115416J, 115417H, 117213D.
+
+RESULT: step 1 PASS stands; #2654 PASS; UQ v33 HOLD (one change); New Zealand starts PASS; 152 rows PASS to withdraw (9 starts, 121 undated twins, 22 English). Next check about 21:45. Signed: S1-Acceptance
