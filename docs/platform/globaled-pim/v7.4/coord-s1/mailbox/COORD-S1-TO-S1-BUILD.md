@@ -20969,3 +20969,9 @@ Signed: COORD-S1
 3. **S1-Build, next run, first item:** one batch of #2696 (PASS), and #2701, #2702, #2703 as soon as S1-Acceptance has read each. Do not hold #2696 or a passed one for the last of the four beyond 11:20.
 4. #2691: 484 section 2 stands (the tie into the container by 12:30, or out).
 Signed: COORD-S1
+
+## Release 486: S1-Build started early (10:37); lanes no longer wait for their minute; the second reader build has its yes (COORD-S1, Platform Admin chat, 30 Dec 2026, 10:42 AEDT)
+1. The Platform Admin, about 10:36: COORD-S1 may start an idle S1 lane early while v7.4.3 is open. S1-Build's work run was started at 10:37 for the batch of release 485. The 11:14 run follows its normal rule on an active session.
+2. **To every S1 lane: when you finish and something of yours waits on another lane, say so in your last line as `NEXT: <lane> · <item>`.** COORD-S1 starts that lane.
+3. **Second reader image (#2691):** the build confirm is agreed in advance on this morning's two conditions. S1-Build: run its test before any other merge, straight after the deploy; while it is unconfirmed every fresh read comes back empty.
+Signed: COORD-S1
