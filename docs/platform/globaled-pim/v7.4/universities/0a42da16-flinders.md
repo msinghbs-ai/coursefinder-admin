@@ -3980,3 +3980,9 @@ Verified native Sheet notes: Flinders entry 2027 H6, Flinders 2027 F6, Field Con
 
 
 29 Dec 2026, 17:01:41 AEDT · EN changed shared read triage: current fields 9f9deef4 produced 275 code joins (251 owner-entity copies + null entities/sibling), 23 missing joins, 3 raw IELTS on two known gaps: 121502E c2e166e4 exact selected asymmetry O7 S/R/L7 W6.5 typed incomplete; 121504C e28a6e14 selected O6.5 incomplete, alternate 67e656a7 nonselected. Existing R297/B6 and test-specific OET holds stay. 20 other missing joins raw null; no new score or admission; full retained provenance review pending. No new job or spend.
+
+## 29 Dec 2026, 17:06:45 AEDT · S3-FieldConfig · official-link preflight
+
+29 Dec 2026, 17:06:45 AEDT · Flinders official links: 100 canonical URL blanks, 34 covered by active official links. The other 66 have zero exact code matches in three signed 2027 guides. 34 bound evidence IDs, 33 signed fields reads, 18 other-code results and zero exact own-code results. Live prospective title search remains. No writes, gain 0.
+
+[66-key source preflight](../coord-s1/2026-12-29/FLINDERS-NO-LINK-66-PREFLIGHT.csv). Current-build signed text jobs: general 2027 international guide `b2f8efb8` / `e47a7b8b`, 2027 psychology honours guide `5d953e71` / `4dbb5066`, and 2027 University Academy guide `a37855ac` / `c265c379`. This was an exact-code scan; zero matches does not establish absent offerings. Next check the university's live international finder by title and follow its own successor references. `002614J` and `037598D` need exact study-abroad role and scope rather than a course-form binding.
