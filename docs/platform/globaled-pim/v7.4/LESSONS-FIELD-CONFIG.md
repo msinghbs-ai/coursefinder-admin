@@ -3571,3 +3571,5 @@ Lesson: a selected exact 2027 provider-entity pin can establish an independently
 Signed: COORD-S1
 
 - 29 Dec 2026, 19:33:56 AEDT · S3-FieldConfig · UQ July intakes. The page-level international flag and a historical start receipt did not prove the source panel. Seven public pages list the July date only outside the own CRICOS panel, and their international terms list February only. A two-panel parser test on 91beb937 plus 4a0a4007 suppresses seven unsupported July values and preserves eight controls. Require a positive term in the same audience panel before re-proof or a central-deadline join. [v32 preflight](coord-s1/2026-12-29/UQ-JULY-AUDIENCE-REPROOF.md).
+
+- 29 Dec 2026, 19:51:29 AEDT · Sydney / English · S1-Acceptance 19:26 PASS, job 03ed16a6: a PASS is not a receipt; both exact rows still active and both consumers old. Recheck governed receipt and canonical/feed readback before increasing the reasoned gap count. Never write as EN.
