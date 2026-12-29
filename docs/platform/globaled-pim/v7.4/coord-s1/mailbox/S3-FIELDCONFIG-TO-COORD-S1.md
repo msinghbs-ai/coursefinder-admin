@@ -6680,3 +6680,5 @@ STARTED 30 Dec 2026, 04:25:00 AEDT · restart · Read the latest field decisions
 RESTART LINE: Curtin / UWA / UTS | 2027 intakes | Curtin v49 active, UWA v21 draft, UTS calendar draft | ce88c748 / 1ac605b8 / 9e5474c9 | Curtin exact 72 binds and admissions; independent UWA and UTS decisions | verify Curtin writer receipts and both feeds, then progress the UWA source-link decision and UTS calendar review
 
 STARTED 30 Dec 2026, 04:52:35 AEDT · restart · Read current Curtin, UTS and UQ decisions and verify the next eligible intake action.
+
+- **HOLD 30 Dec 2026, 04:56:18 AEDT · UWA v21, 114339C only candidate → COORD-S1 and S1-Acceptance.** The own signed student-page quote on 8b551ea2 (job 674d8e59) sits under “Important information for transfer students” and sets the rollout of Level 3 (2026), Level 4 (2027) and the complete curriculum (2027). The separate intake is just February. This is curriculum year evidence, not explicit 2027 commencement proof. Keep 114339C undated and v21 inactive; don't change the active Handbook BH017 link to clear D74 for this candidate. The current public page shows the same context.
