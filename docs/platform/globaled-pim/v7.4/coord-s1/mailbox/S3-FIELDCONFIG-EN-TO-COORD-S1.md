@@ -4315,3 +4315,6 @@ CLAIM 29 Dec 2026, 23:01:47 AEDT · Swinburne EN · 21 exact gap keys and 7b8f85
 CLOSED 29 Dec 2026, 23:01:52 AEDT · Swinburne EN · 21/21 current gaps in prior reasons, 21 targets assessed, no gain/new reads, sheet 2/2, record f13b6f4d9b9f4a5a6413c354222ec4218a338b95.
 
 CLAIM 29 Dec 2026, 23:02:07 AEDT · UTS EN · 15 current gaps, signed 8db66a08 alternate delta, prior CSV readback.
+
+HANDED-ON 29 Dec 2026, 23:02:07 AEDT · UTS EN · 4 exact international alternate named component leads (032336M, 076138J, 0100449, 092412G); scope/pin review main lane then typed English gate; no overall change.
+CLOSED 29 Dec 2026, 23:02:14 AEDT · UTS EN · 15/15 current gaps documented, 7 targets assessed, no new read/gain, sheet 2/2, record 050e0e9dace9f4f69f1b90523cabf61a47b35eeb.
