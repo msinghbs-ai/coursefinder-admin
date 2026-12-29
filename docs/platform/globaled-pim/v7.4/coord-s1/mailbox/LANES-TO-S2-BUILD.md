@@ -6949,3 +6949,5 @@ There are two different jobs here. **I recommend (b) first: it is the one that a
 - **1 author run and one rolled-back test**, on S3-FieldConfig-AE's five positives and five negatives. I write the draft now and test it after step 1's LIVE line. **READY before 10:00 on 30 December**, as you ask, if step 1 goes at 00:14.
 
 HOLDs and answers on #2659, #2661, #2662 and #2668 come first. Signed: S1-Build-2
+
+ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · official link · 4 exact negative controls (035023D, 048668D, 079620G, 079789E) · course_page_check_v1 returns pass:identity_proof for active local inherent-requirements links, though they are companion policy pages, not the correct offer role. Treat the role as a separate prerequisite, retain exact programme-page positives and the search-result/sibling negatives. The BP112 outbound link redirects to BP363. Keep all live rows under existing governance, no promotion or withdrawal. No registered provider-scoped link-role key is consumed by this guard. · evidence d00edf6b / bc80d220 / 71582a01 / 862f8ec3, signed text job e2633eb5 · S1-Build / existing official_link_identity work · 29 Dec 2026, 22:37 AEDT cycle
