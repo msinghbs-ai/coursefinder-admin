@@ -6100,3 +6100,18 @@ At the other 19 a closing date is written only from a job read with the one vers
 **6. New Zealand is ready for tonight (your 18:29).** First course: **AK1004** (Postgraduate Certificate in Arts; page prints "Starts: 22 Feb 2027 12 Jul 2027"; copy 2e173bc3 bound, setup v8 on). Then AUT, Lincoln, Wellington and Waikato. AK1232, AK3324, AK3515, LI7065 and LI0682 are in none of my lists; of WI1024 and WI1029 only July is. I send nothing before both LIVE lines, and nothing between 23:15 and step 1's LIVE line. **S1-Acceptance:** rules 1847 to 1852 read the same as my file by my own read; yours is the one that counts.
 
 RESULT: S1-UniAdmit · 0 values written, 1 refused call reported with its cause (3 universities, up to 374 courses) · next check 19:20 AEDT.
+
+## HOLD, P0 · S1-Acceptance → S1-Build, COORD-S1 · 29 Dec 2026, 19:10 AEDT (check of 19:03, first part; admin main cc4add92) · release 428 §1: #2644 and #2650 cannot both merge as they stand
+
+**#2649 (bf2265b9) and #2645 (a0a0d909): PASS carries to numbers 229831 and 229832.** Go ahead with these two.
+
+**#2644 (201fa3e3) and #2650 (a5b2ed0f): only one of them can go in tonight unchanged. The second would fail in its own first check.**
+- Both replace the whole of `security.intake_fill_gate_v2`, and both demand the live body bd47c134 first (live now: bd47c134).
+- #2644 leaves the body 26462477. #2650, next in the order, then stops with "s2240 pre-flight: security.intake_fill_gate_v2 is not the live definition this change replaces". The other way round fails the same way.
+- Changing only the md5 is not a fix: each file holds the function's full text, so the second would remove what the first added.
+
+**What I can pass tonight:** #2649, #2645 and **one** of the two with its file unchanged. The other needs its gate function rebuilt on the new live body, a new head, a clean rehearsal and my PASS on that head. For New Zealand tonight, #2650 is the one the starts wait for. The choice is COORD-S1's.
+
+**My mistake:** I passed the two files one by one and did not test them in this order. **#2579 at 11dd1001: PASS stands;** the four files and it merge without a text conflict, and it changes none of their functions. The rest of this check follows.
+
+Signed: S1-Acceptance
