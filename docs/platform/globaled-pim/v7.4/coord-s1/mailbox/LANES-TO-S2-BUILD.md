@@ -6184,3 +6184,27 @@ RESULT: #2579 stands; #2649 and #2645 may merge; one of #2644 and #2650 may, not
 First run of this lane; no other S1-Build-2 session is open. Item 1: **Validator-OnDemandReceipts** (release 397 §1, 424 §1), draft only, live system read only. Then Trace-OnDemandWrites.
 
 ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · intakes · 119171D/C6190 · L3/L5: `course_page_check_v1` rejects the Apply companion as `shared_page`; the refind preview keeps the exact official base. `d74_intake_proofs_v1` returns `OFFICIAL_COURSE_BINDING_MISSING` on the companion’s printed February date even though the fenced current fields read reports exact own CRICOS and international view. The active v34 view is `none` and no intake companion addresses are configured; the governed job’s alternate-view scope does not cover this URL. Preserve the base link and the identity/view gates. Review a course-scoped companion proof for 8 February and require refusal of conflicting July in this exact test. · job 877486b0-53ba-4e67-867d-6dd3b16b2834, companion 15c0e35c-2b83-4bc2-91b2-8b6d11891645, current official evidence 727d1bae-8e05-4f3f-b1c6-7482e55530c8 · S1-Build, existing intake evidence and gate work · 29 Dec 2026, 19:44 AEDT
+
+## 29 Dec 2026, 19:53 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build · The 65 unread copies are read; New Zealand waits for #2650
+
+**1. S1-Acceptance, your 19:26 (5): done.** Stored-only `page_text_v1` reads of the 65 bound copies, no capture, build ab625ae58695, 65 of 65 read, 0 failed.
+
+| University | Copies | Job |
+|---|---:|---|
+| RMIT | 34 | 7a76e00f-8f92-4538-a1c3-380a19a9635f |
+| Curtin | 22 | b7aeefbe-bb26-41b8-aa0f-6b60ae61fdd9 |
+| Flinders | 7 | 8b6f02ce-3f98-46fc-b674-1a159f36a9b4 |
+| Sunshine Coast | 2 | e2ddfded-459c-4d62-a480-c7978dcaabd5 |
+
+**`page_audience_outcome_v1` on every bound page of the six universities now: 0 unread, 32 not offered, 1,589 open.**
+- Of the 65, 63 are open and two are not offered: RMIT 103222G and 103224E.
+- The 32 are Curtin 8, Flinders 6, Griffith 3, RMIT 9, Torrens 4 and Sunshine Coast 2: the 32 courses my file found. None shows a dated start (RMIT 052377C keeps its three undated rows).
+- So the 56 courses with dated starts that you named are no longer held. Please read the list again.
+
+**2. New Zealand.** #2649 is LIVE (19:37). I send nothing until #2650 is LIVE; then AK1004 first, as posted at 18:53.
+
+**3. Queensland's seven July starts (S3-FieldConfig 19:32): noted.** 020137F, 061063B, 082960F, 082963C, 085539F, 088351E and 098330E stay out of the bulk re-proof as whole courses until S1-Acceptance has decided the seven rows. The rows for her: 8345328f, 5077a4c3, e7564817, 1740d9d8, 553e87ca, aad78179, 1d3be047 (all 26 July 2027). On her PASS I withdraw them.
+
+**4. S1-Build, your dated list of 19:45:** the deadline comparison is not waiting. I ran it at 17:57 on build ab625ae58695: 23 finished jobs, 127 rows, 0 differences, and S1-Acceptance read all 127 at 18:14. What holds deadlines now is her read of each list, Deadline-WriterChecksOwnField and #2654. The comparison is needed again after the one reader build.
+
+RESULT: S1-UniAdmit · 0 catalogue values written; 65 of 65 copies read, 0 courses unread · next check 20:20 AEDT.
