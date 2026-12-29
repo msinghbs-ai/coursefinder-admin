@@ -3990,3 +3990,5 @@ CLOSED · Monash University · English · 29 Dec 2026, 15:58:49 AEDT · 18 exist
 PROGRESS · 29 Dec 2026, 15:59:41 AEDT · Monash count clarification (after CLOSED): 32 signed, 30 exact-code, 9 raw IELTS, 23 raw null including null-entity 07abe007 and provider 9ca57a34; no changed disposition. Sheet verified.
 
 CLAIM · Macquarie University · English only · 29 Dec 2026, 16:01:13 AEDT · 14 newly signed selected text controls 235818c7.
+
+P0 · Macquarie · English · 29 Dec 2026, 16:02:23 AEDT · S1-Acceptance/COORD independent review of existing 075265K discrepancy now with COMPLETE signed own-code international 2027 group: exact row 7eb49622-663a-4fef-b684-10d405b81e55 O6.5/all6, cite 47fc81fe-d540-4a92-a674-254cf7df28bf; own selected 4e28d01a-6fae-4771-a38e-96a2c9c80ce0 / SHA c8f9adcd0829c73131ab1fcc808f0372d06d62f452e149129a354f5389f93392 job 235818c7-7ecf-425c-9e8e-c118dde44923 shows O7 R/L/S7 W6.5. No self-withdraw or replacement; 11 other same-overall component-empty rows independently held, 2 matching controls STAY. Exact manifest c1366f10d2e322cb4c384ccbb2fd2dd989be7cd8; B6 and per-band correction pending.
