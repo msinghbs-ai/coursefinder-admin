@@ -3684,3 +3684,5 @@ NEXT: RMIT University, academic entry India/Nepal/global; same claim on next res
 RESTART LINE: RMIT University | academic entry India/Nepal/global | C6 88 deny-only draft, review/activation null; no safe positive draft | d263ff1d-05d5-4600-b7e7-e6496d1104cd (ab625ae58695) | release 441 Reader-JsonRows inline script + release 440 FirstFillByAudience + typed complete B6 gate, independent C6 review | use stored 4 exact rawHtml fixtures (110804D, 111191J, 061154K, 079303K), signed hash proof first; then 66 current own-code candidates/108 young raw copies; retain 213 strict scope reasons, 57 domestic-only, no recapture of young good copies; only leave RMIT on accepted closure
 LESSON: Course-specific country-choice calculator JSON can disambiguate central table rows; preserve exact scales, alternatives, explicit negative/NA/discretionary outcomes and audience, hold discrepancies; prove stored bytes before re-capturing or publishing.
 Finished: 29 Dec 2026, 23:09:25 AEDT
+
+STARTED 29 Dec 2026, 23:50:27 AEDT · restart · academic entry India/Nepal/global; recheck mandates, current releases, live picture and durable university checkpoint; respect cutover window.
