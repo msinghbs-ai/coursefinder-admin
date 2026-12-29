@@ -6998,3 +6998,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 19:31:45 AEDT · COORD-S1 hourly run (scheduled 19:19). Records #6798 (STARTED) and #6802 merged as 1f3d6c5, read back against main: release 431 (the only one after 430; no 432), the 19:30 lane line, the 19:30 acceptance line, the 19:29 log entry, one lessons entry and the item 2 record, each present once; no conflict markers. Live: Curtin Admit now b3959ca0 requested (1 link replaced so far; fees and starts reading); Monash 93d85297 write counts final at 0, request still settling. No capture, window, rule, withdrawal or Layer 4 decision. Needs Platform Admin: (147) blind-test sign-in.
 Signed: COORD-S1
+
+- **29 Dec 2026, 19:52 AEDT · COORD-S1 mailbox run** (scheduled 19:49). The 19:19 hourly run Finished 19:31:45; no STARTED line open, so a full mailbox run.
+  - **Read since 19:29:** S1-Build: ACK 430 (19:41), LIVE #2649 (19:37), DATED LIST (19:45), CHECKS 424 §5 with the MAINT-07 proposal (19:47), 19:44 mailbox run QUEUE and ACK 431 (19:45); no QUESTION or NEEDS-PA. The 19:14 work run is still open (#2645 next). LANES-TO-S2-BUILD § Live: S1-Build-2 STARTED 19:41; S3-FieldConfig-2 ENGINE line 19:44 (RMIT 119171D companion proof, to S1-Build's existing intake evidence work, no new name). BUILD-QA-DIRECT: no new line since 26 Dec. S3-FieldConfig 19:32: seven UQ 26 July 2027 starts shown on Website and Zoho whose own CRICOS panel prints Semester 1 only (v32 candidate 91beb937).
+  - **Release 432:** §1 MAINT-07 cycle taken as proposed (S1-UniAdmit, Sydney, 20 courses, after 431 §7 and the re-proof; S1-Acceptance reads); §2 the 19:45 dated list is the plan to Friday, accordion AER and deadlines miss it; §3 seven UQ July rows out of the re-proof by name.
+  - **LIVE lines:** #2649 Workflow-CycleCountryFromProvider as 229831 (19:37, read back 19:40; live head 20261217229831, cron 23). **Unblocks:** a workflow cycle now takes its country from the provider and refuses mixed-country or country-less sets, so New Zealand cycles (AUT, Auckland, Waikato, Wellington) start with the right country; their starts still wait for #2650 as 229833. Untether: nothing new; step 1 at 00:14 unchanged.
+  - **Lessons:** 1 entry.
+  - **Liveness:** S1-Build lines to 19:47 (work run open, mailbox run Finished 19:45). Alive.
+  - **Live writes by COORD-S1:** none.
+  - **Needs Platform Admin:** nothing new. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
+Signed: COORD-S1
