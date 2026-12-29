@@ -3902,3 +3902,5 @@ CLAIM 29 Dec 2026, 12:59:09 AEDT · S3-FieldConfig-EN · University of Melbourne
 CLOSED 29 Dec 2026, 13:00:13 AEDT · Melbourne English · 144 reasoned gaps unchanged, 8 refined current signed 2027 closure leads, 3 remain old-edition source holds, 29 retained rows on 8 courses stay until Layer4 independent decision; 105697M is suspension only. Exact 23-copy/19-code record 2ab2870b82c31e306e3199a09b7347f1c89ab8cc; L487/H15 readback. No new page/capture/credits/activation/admission/gain.
 
 CLAIM 29 Dec 2026, 13:00:17 AEDT · S3-FieldConfig-EN · Deakin · English only · current shared research/course readings, exact retained controls, no intake scope change.
+
+CLOSED 29 Dec 2026, 13:01:22 AEDT · Deakin English · 11 prior reasoned gaps unchanged; 23/23 guard FIELD_ALREADY_FILLED; 20 exact retained IELTS matches; 075374E existing sibling provenance HOLD reinforced. No new page/capture/credit/activation/admission/gain. L12/H26 readback; exact record 40b3871cd0490b7f7d6130da4e50b22252734428.
