@@ -57,3 +57,18 @@ Saved-version signed jobs `89ee8877-5dc1-4c8b-bd40-546065304fcf` and `320f23e9-a
 The requested field-reader flag comes from the mapping’s `page_view.marker` on the live build. The reader-rule registry has no direct setting for that flag, and `reader_rule_set_v1` applies a change immediately. Saved v40 in the inactive mapping draft route to preserve the explicitly required independent review. Only its use for intakes has been proposed. Neither active v39 intakes nor active v34 fees was switched. Send S1-Acceptance the two job receipts before any switch or 228-start re-proof. 084099M/084259M remain excluded from #2671 on the copies tested here.
 
 30 Dec 2026, 02:44:59 AEDT · UTS intakes · An exact fee-panel marker separated 136 international from 45 domestic copies on signed v40 jobs 89ee8877 and 320f23e9, and the earlier 15-control trial kept the two diploma registrations unproved. Test the marker against the course’s own heading, both audiences and the stored evidence hash before switch-on.
+
+## 30 Dec 2026, 02:56:22 AEDT · Exact re-proof manifest comparison before v40 qualification
+
+Compared `UTS-STARTS-REPROOF-3.csv` (COORD 02:30, SHA-256 prefix `8399464a`) with the existing signed v40 outputs `89ee8877` and `320f23e9`, then with the current exact production intake row IDs. This adds date, term, identity, row status and evidence chronology verification to the 02:44 audience check.
+
+| Check | Result |
+|---|---|
+| Authorised scope | All 228 starts on 136 courses reproduced, same date and normalised term, own course identity and exact evidence hash, no extra date |
+| Canonical row state | 228/228 remain active on their expected course and date, one active row per course/date, no direct course or intake-row manual lock |
+| Evidence chronology | 215 compare newer than the active row's cited copy; 13 already cite the signed copy |
+| Multiple quotes | 084263D, 084265B and 098167M each have two same-date, same-term quote candidates (case differs on “session”). Both feeds have exactly one dated Autumn B row each. The separate August placeholder on 098167M remains undated and outside the manifest |
+| Domestic controls | 64 retained dates across 45 copies were also found as date candidates, but every copy returned `international_view=false`. Their date candidates do not qualify as international proof |
+| Consumer spot-check | Both feeds agree for the three dual-quote rows, 001099J, and the separately held 084099M and 084259M |
+
+AUT v10 and UQ v36 are active on live read-back. AUT AK1053 shows only 22 February 2027, AK4662 shows no starts, and the four identity-held AUT codes remain undated in both feeds. No new activation, date admission, re-proof receipt or paid capture in this pass. UTS v39 remains active. Send these comparisons to independent review. For the authorised re-proof, retain the exact 228 row IDs and dates and reconcile receipts against their signed copy after the receipt route is live. The 215 are evidence links that can move, subject to the writer's checks; they are not a prediction of 215 new dates.
