@@ -3424,3 +3424,6 @@ BLOCKER · AFTRS 096795K wrong selected Business title, signed MAS 2027 suspensi
 CLOSED 29 Dec 2026, 11:08:32 AEDT · AFTRS 2 active, 2 broad/strict gaps, 6 reasons, gain 0, A47:L49/G56 verified, record 14ecc3e237624d6feae6fe17219e23fa2ec99590 · next University of Divinity
 
 CLAIM 29 Dec 2026, 11:08:40 AEDT · University of Divinity · academic entry IN/NP/global only; fresh selected signed evidence + scope sheet audit
+
+BLOCKER · Divinity four domestic-only exact awards require B6 typed companion, S1-Build + acceptance. 089025M unbound dual award prior 404, UniScout/registry. IN and NP no exact national scales.
+CLOSED 29 Dec 2026, 11:09:39 AEDT · University of Divinity 17 active, 1 broad/5 strict gaps, 51 reasons, gain 0, A92:L94/G50 verified, record e27f618caf9a0291ee31b29f220c355e5b0f28f1 · AU53 cumulative reason sweep complete; check live route/board
