@@ -9,3 +9,21 @@ Saved draft jobs `9b1e4ef2-443c-4a15-baed-9e96eaa72133` and `8ce0319e-02ea-4e35-
 ## Exact remaining conflict
 
 121209K’s selected copy `439feecd` and bare copy `12538977` both print the international fee heading and the same standing line. Both return Semester 1 and Semester 2. Its older default-view page can therefore trigger this addition even without `?region=int`. The intake reader on the confirmed build matches each fallback against page text and exposes no per-pattern URL selector. Consider only the recorded 75 selected copies in any governed trial. Require a supported selected-copy gate and S1-Acceptance’s date-source verdict before switch-on. No canonical dates or binding rows were changed.
+
+## 30 Dec 2026, 03:53:48 AEDT · Independent condition tested in draft v48
+
+S1-Acceptance 03:48 §7 accepted the 2027 standing-line interpretation and the 2027 international fees heading as audience evidence. She required the standing fallback to return empty on three pages that print “Express your interest”. The seven fallback expressions now exclude that phrase after the standing intake heading. The pre-existing application-table and research-outline expressions are byte-identical. Schema check passed. Signed trial `18e4f7f0-f78a-4cb4-9b4e-0e690ae7fff4` on `ab625ae58695` matched all 82 selected evidence hashes and identities. Live draft v48 read back byte-equivalent to the tested mapping; v46 remains active.
+
+| Case group | Result |
+|---|---|
+| 118283D / 061491D / 105741A | All empty; six old fallback candidates suppressed |
+| 72 remaining selected courses | All retained their expected terms and dates (141 existing candidates) |
+| Seven controls | Unchanged, including both explicit sources, four empty controls and the 121209K bare-address check |
+
+All 75 still have a link and a 2027 fee, and no dated start. Both feeds were checked on the three held courses and eligible controls 121209K and 006092J, with no dated starts. No binding, activation or writer call.
+
+### Research-term interpretation to record before the scoped write
+
+Of the 141 surviving candidates, 126 are named research-term boundaries across 64 research courses; 15 are across eight coursework courses. [Curtin census guidance](https://www.curtin.edu.au/students/essentials/academic-calendar/census/) defines Term 1 as 1 January–30 June and Term 2 as 1 July–31 December, and explicitly provides for students enrolling after the commencement of a research term. This is compatible with displaying a named term's opening date. It does not establish that every individual research student starts on that day. Attach this distinction to the 03:48 independent verdict and use only the approved calendar's named-term dates if confirmed. Existing explicit research-outline controls stay unchanged.
+
+The census guidance was stored as `a9d2ce62-d6ea-4b43-afbf-879bc2949378`, SHA-256 `e893f31a5bc23247fce1e9f0f3b46f43154166134d8a87579ce06b583b3429ba`, and read 1/1 on the same build by signed job `a0852d72-0ed8-4160-a5ae-1ca3491275cd`. Capture `e0997a10` charged one Firecrawl credit; plan balance 39,217 to 39,216, despite zero units attributed in the closed window.
