@@ -24458,3 +24458,45 @@ RESULT · 29 Dec 2026 15:48 AEDT (work run, scheduled 15:14):
 - **NEEDS-PA:** none. **QUESTION:** one (416 §1, container parity).
 - **Next item:** (1) Step 1 at 05:14 on 30 Dec. Then #2641, #2642 (rebased: `FEE_OP_KEYS` gains `fees.schedule_own_code_cell_patterns`), #2647, #2644 and #2645, each on S1-Acceptance's PASS. (2) **Next work run (16:14):** Workflow-CycleCountryFromProvider (417 §1) and IntakeGate-IdentityStep2 (417 §2), one draft each, with their SIZE lines. (3) 417 §3 read-only answer. (4) Identity-SameWordsAnyOrder (411 §1, 413 §1). (5) Identity-PrintedLevelMustMatch SIZE (414 §2), Engine-AERLevelRowsBoardColumns SIZE (414 §3), s2235 trial (405 §1), second-code count (413 §3). (6) PageRebind-NewCopyAlreadyRead last.
 Finished: 29 Dec 2026, 15:49 AEDT (work run, scheduled 15:14; records PR merge follows). One draft pull request opened in Pilot (#2647); nothing merged in Pilot or changed live.
+- QUEUE · release 417 · 29 Dec 2026 15:51 AEDT · mailbox run (scheduled 15:44) · **No new P0.** Releases 416 and 417 mark none, and nothing has come from COORD-S1 since 417 (15:40), which the 15:14 work run acknowledged at 15:47. BUILD-QA-DIRECT.md has no new HOLD naming an S1-Build PR (newest 26 Dec 10:18). No S1-Build work session is open (the 15:14 work run finished 15:49). This run builds nothing. **Queue, in your order (417 §4, unchanged from the 15:48 RESULT):** (1) step 1 at the 05:14 run on 30 Dec, then #2641, #2642, #2647, #2644 and #2645, each on S1-Acceptance's PASS → (2) Workflow-CycleCountryFromProvider (417 §1) and IntakeGate-IdentityStep2 (417 §2), one draft each, at the 16:14 work run, with their SIZE lines → (3) 417 §3 read-only answer → (4) Identity-SameWordsAnyOrder (411 §1, 413 §1) → (5) Identity-PrintedLevelMustMatch SIZE (414 §2), Engine-AERLevelRowsBoardColumns SIZE (414 §3), s2235 trial (405 §1), second-code count (413 §3) → (6) PageRebind-NewCopyAlreadyRead last. Still open: QUESTION 416 §1 (container parity, 15:48).
+- STATE · 416 §2 with 417 §5 · 29 Dec 2026 15:51 AEDT · read only. Checked against every Pilot PR title, the bodies of Pilot #2540 to #2647, Pilot main and this mailbox. Of 39 names: **LIVE inside another PR 3, in draft 1, waiting for the Platform Admin's name 3, dropped or not used 3, never started 29.** "Not sized" means no count is on record. One line each:
+  - Layer4-LinkByOwnCricos · never started (Group A; Platform Admin item 6) · waiting `official_course_link` Layer 4 items whose one own-site stored page prints the course's CRICOS code; not sized.
+  - Canary-HeldPageRetire · never started (Group A; Platform Admin item 4) · lifts Deakin's held check page 1ebbeec5, which blocks every Deakin fee write, so d39577cf can be withdrawn; Deakin count not sized.
+  - Withdraw-GOLD2Identity · never started (Group A; "Approve all 20") · withdrawals, not gains: Griffith's four 12 July rows; UQ's 16 courses (16 fee rows, 24 start rows; 237 §3).
+  - Withdraw-CompanionRead · never started (Group A; "Approve all 20") · withdraws Melbourne's 7 rows.
+  - English-RowWithdraw · never started (Group A; "Approve all 20") · corrects Murdoch's 45 English rows (44 lower IELTS overall, 1 higher; copy 81e98009).
+  - Reader-CalendarYearContext · never started (Group B; Platform Admin item 7, Curtin) · Curtin `session` rows dated by the approved calendar; not sized.
+  - FeeSchedule-AmountCellPosition · **in draft: #2574** (s2194, open), merges after Untether-Cutover with the reader batch (#2578) · cases 19 and 20, 2 rows held `AMBIGUOUS_AMOUNT`.
+  - FeeLoadBasis-PrintedLoad · never started ("Approve all 20") · records the printed load beside the amount: 118038F and UQ's 33 graduate certificates (237 §4); no new amounts.
+  - FeeSchedule-PdfRowAssembly · never started (approved 26 Dec; the target of LIVE on 29 Dec is missed; reader batch after #2574, as #2596 records) · corrects Newcastle postgraduate's 30 live fees; no new rows.
+  - AER-CourseOwnPageCountryTable · never started (241 §4) · Curtin 095949E; Charles Sturt went to 352 (353 (b)).
+  - Outcome-NotForInternationalStatement · never started (241 §5, with 353 (a)'s country) · one Layer 4 item per course: Swinburne 079150M, RMIT and QUT cases, Federation's diploma pathway for India and Nepal; not sized.
+  - AdmitNow-ReciteUnchangedRow · not a name: classified 26 Dec 15:46 inside the governed intake writers (s2156, s2161); never started · ACU's 7 rebound courses' row evidence moves to the bound copy; no new rows. Suggest dropping it.
+  - IntakePlan-PageMonthKey · never started (Platform Admin item 66: printed month, day from the calendar) · not sized.
+  - AER-RowNoteReference · never started (release 253, Group B) · not sized.
+  - D74-ConfirmSubmitsRequalifyReads · never started (255 §3) · writes no value; due before the next reader build is confirmed.
+  - AER-ShapeCopyKindRefusal · never started (255 §4, Group B) · refusal only; writes no value.
+  - D74-ProviderTypesPerCountry · never started (259 §1) · Australia unchanged; lets D74 accept other countries' provider types (New Zealand, Canada). It removes an Australian default from engine code, as 417 §1 does; the 417 §1 READY line will say whether D74's list still stops AUT.
+  - D74-CourseCodePatternOnce · never started (259 §2) · same rows; ends the 244-page timeout.
+  - FeeSchedule-AudienceCompanion · **LIVE inside #2596** (s2208), merged 27 Dec 07:57 AEDT.
+  - Govern-KeepLastActor · **LIVE inside #2602** (s2210), merged 27 Dec 08:07 AEDT · no rows (the actor is written as null, with engine in the detail).
+  - FeeSchedule-MultiCodeWhitespace · never started ("Approve all 20") · UNE 119285E and 119284F ($36,528), with items 903 and 904.
+  - FeeYearRelabel-RowQuote · never started (COORD-S1 item 2, 27 Dec; 275 §2 cases) · corrects year labels only; not sized.
+  - Validator-SameValueNewerCopy · dropped (277 §2 replaced it with FeeSchedule-RecitedCopyReceipt) · none.
+  - FeeSchedule-RecitedCopyReceipt · never started (277 §2) · 2 rows on approved gates gain a receipt.
+  - AdmitNow-ScopedReadPlan · not used: by design (27 Dec; Monash 64897efa, s2117 scopes writes only) · none. Suggest dropping it.
+  - Intakes-WriterSupersede · **waiting** for the Platform Admin's name, item (92) · supersedes 1,691 undated twins on 1,121 courses at 30 universities.
+  - Reader-EntryGridOnDemand · never started (352 §1; straight after step 1) · central entry grids on demand; 22 of 40 Australian universities have no India or Nepal row from a central document (`pdf-grid-v1` wrote 4,107 rows for UNSW, Sydney and UQ in November).
+  - Reader-GridHeadings · never started (352 §2) · Charles Sturt's matrix 66d8fc89.
+  - EntryGate-CourseNotHeld · **LIVE inside #2638** EntryGate-ProvenRowsGoLive (s2230), merged 29 Dec 07:59 AEDT.
+  - Reader-PanelCountryHeading · never started (352 §4) · Sunshine Coast 3508b9dd.
+  - Reader-QualificationColumn · never started (354 §3) · Notre Dame 5ebb2197 and the other 354 §3 fixtures; not sized.
+  - Plan-CoursePagesOnly · never started (approved in 365 as (109)) · no rows; fewer pages read per run.
+  - Entry-CourseOwnAtar · never started; its SIZE is still owed (365 §6) · not sized.
+  - Cron-OneStatementLongJobs · **waiting** for the Platform Admin's name (it rewrites two cron commands) · no rows.
+  - Validator-OnDemandReceipts · never started (397 §1) · re-judges the 972 on-demand receipts; nothing becomes valid by relaxing a check.
+  - Trace-OnDemandWrites · never started (397 §2) · no rows; the trace reads Admit now and description receipts.
+  - Writer-FieldScopedActivation · **waiting** for the Platform Admin's name, item (132) · not sized.
+  - IntakeGate-IdentityStep2 · approved by 417 §2 today; queued as (2) for the 16:14 work run; not started · AUT's 113 courses (194 starts; 0 pass step 2 today), the 213 New Zealand starts, Lincoln's 115 and Wellington's 7 behind them; any Australian gains are listed by university before the merge.
+  - Reader-CourseKeyedTable · never started (approved in 365 as (105); two work runs after 352) · Monash's 2027 international guide 459db829 (India rows) and Melbourne b0342d18; not sized.
+RESULT · 29 Dec 2026 15:51 AEDT (mailbox run, scheduled 15:44): new P0s queued 0; answers posted 2 (QUEUE, and the STATE answer to 416 §2 with 417 §5 in 39 lines); releases 416 and 417 already acknowledged at 15:47. No build, push, merge or live change. Finished: 29 Dec 2026, 15:51 AEDT (records PR merge follows).
