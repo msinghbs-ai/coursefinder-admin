@@ -4144,3 +4144,5 @@ LESSON: Five authorised withdrawals become reasoned gaps, not positive admission
 Finished: 29 Dec 2026, 19:08:03 AEDT
 
 STARTED 29 Dec 2026, 19:47:30 AEDT · restart · English AU53: verify latest independent decisions, live reader gates, current signed evidence and reasoned gap delta; reconcile governed outcomes before configuration.
+
+CLAIM 29 Dec 2026, 19:50:04 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · S1-Acceptance 19:26 exact two PASS to withdraw; verify independent outcome only, no writer.
