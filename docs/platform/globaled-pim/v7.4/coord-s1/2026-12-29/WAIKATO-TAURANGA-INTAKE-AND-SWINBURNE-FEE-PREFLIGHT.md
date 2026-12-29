@@ -1,0 +1,95 @@
+# Waikato first intake and Swinburne fee preflight
+
+29 Dec 2026, 23:27:55 AEDT. Release 443 §3, COORD-S1 23:15 and 23:30. AU53 reader audit returned 28 exceptions. Field coverage returned 53 rows. This is a repository draft and a read-only preflight during step 1’s quiet watch.
+
+## Waikato
+
+Three own-degree international copies in signed text job `ceab4461-0be7-4bc6-abaa-103557ae6903` explicitly say the first intake is Trimester B in July 2027 and name Tauranga in the same course's locations block. Both feeds still have undated entries for these programmes. WI1024 and WI1029 also show generic March entries. The first-cohort sentence excludes March 2027. Keep the dated and undated decisions in their respective governed routes.
+
+| Qualification | Programme | Own signed copy | Candidate date |
+|---|---|---|---|
+| WI1024 | Master of Professional Practice in Social and Community Services (Level 9) | `a9cd1b54-cfeb-43d3-b05a-b2b003694410` | 12 July 2027 |
+| WI1030 | Postgraduate Certificate of Professional Practice in Social and Community Services (Level 8) | `78521cf1-3697-4e0c-89b7-d8f4ec468736` | 12 July 2027 |
+| WI1029 | Postgraduate Diploma of Professional Practice in Social and Community Services (Level 8) | `1cc3a252-c538-4517-801c-973bc2c8e4d9` | 12 July 2027 |
+
+The configured calendar's source is [teaching and assessment periods](https://www.waikato.ac.nz/about/calendar/important-dates/teaching-and-assessment-periods/) (evidence `efb433fd`). The university's [2027 key dates](https://www.waikato.ac.nz/study/key-university-dates/) corroborate teaching on 12 July and orientation on 5 July. The [professional-practice master's page](https://www.waikato.ac.nz/study/qualifications/master-of-professional-practice-in-social-and-community-services/) gives the explicit first cohort above its generic yearless panel.
+
+The proposed mapping is based on v1. It selects a named term with the year printed beside that term. Only the own first-intake sentence followed by the Tauranga locations block can yield a row. It leaves the generic yearless session patterns out of this draft and keeps defaults disabled. The live mapping checker passed. The Pilot reader's `readIntakesV2` function was replayed locally on 17 signed excerpts and three synthetic negatives: all three exact positives yielded 12 July at Tauranga; fourteen ordinary excerpts and all three wrong-year, wrong-campus or missing-campus controls returned zero. The signed fields and validator trial for the draft is still owed. Neither a Supabase draft version nor a live setting was written during the watch.
+
+```json
+{
+  "fee": {
+    "note": "No fee pattern in this draft: starts only.",
+    "period": "year"
+  },
+  "author": "S3-FieldConfig",
+  "calendar": {
+    "year": 2027,
+    "quotes": {
+      "Trimester A": "1 Mar Trimester A starts",
+      "Trimester B": "12 Jul Trimester B starts"
+    },
+    "source": "https://www.waikato.ac.nz/about/calendar/important-dates/teaching-and-assessment-periods/",
+    "periods": {
+      "Trimester A": "2027-03-01",
+      "Trimester B": "2027-07-12"
+    },
+    "evidence_id": "efb433fd-582d-444b-923b-5fec357e45c1",
+    "default_intakes": false
+  },
+  "identity": {
+    "note": "The register code is not printed on the pages; a page is proved to its course by its exact name.",
+    "rule": "course_code",
+    "course_code_pattern": "waikato\\.ac\\.nz/study/qualifications/([a-z0-9-]+)(?:[/?#]|$)"
+  },
+  "patterns": {
+    "intakes": [
+      {
+        "kind": "named",
+        "period": "Trimester B",
+        "re": "The first intake for this programme is Trimester B \\(July\\) (?<year>{year})[.](?=[\\s\\S]{0,350}?Locations[ \\t]+Locations\\s+The study locations where the qualification is offered[.]\\s+Close\\s+(?<campus>Tauranga)\\s+Area of Study)"
+      }
+    ]
+  },
+  "discovery": {
+    "method": "map"
+  },
+  "page_view": {
+    "type": "none"
+  },
+  "url_pattern": "waikato\\.ac\\.nz/study/",
+  "year_context": []
+}
+```
+
+### Remaining trimester-only pages
+
+For the wider cohort, v1's session rules require a course-side edition. The same-hash cases from `ceab4461` put the trimester and month together but usually show no commencement year. Some display 2027 in rankings or an overlapping planner. Neither concludes the intake year. Four completed Waikato site-map records were checked. Two list the prospectus page. None lists the exact English PDF address, and the capture catalogue had no stored copy of that exact PDF. Signed prospectus page `3db1c92d` / `a03f9fc9` and the university's [public prospectus](https://www.waikato.ac.nz/study/prospectus) identify the [2026–2027 International Student Guide](https://www.waikato.ac.nz/assets/Uploads/Study-with-us/Prospectus/International-Student-Guide-2026-2027.pdf). Its programme tables print international intake months. After the watch, capture that owned PDF once and trial the existing signed PDF table reader. Resolve course titles, pathway qualifiers and edition in the same rows before proposing how the current proof route can use them. Keep the broader 97 candidate rows at the existing gate until the edition and admissible source relationship are proved.
+
+## Sydney draft 90
+
+Still draft. The live signed job settings functions source date roles from effective provider rules. No inactive-rule trial entry point was found. Keep the signed trial open for the exact menu, visa and application controls from `0272b0f1`. S1-Build-3 has the prior SIZE if the trial route cannot run an inactive draft. No switch.
+
+## Swinburne
+
+The 22:54 independent HOLD supersedes the five previously verified v28 amounts. The public international-fee material for 108352A currently shows a zero alongside domestic tuition, so the older positive amount cannot stand as current proof. The research page for 064191C displays the same code as more than one ICT research page. Keep the exact bound page, stream, year and selected international fee block in the same signed copy.
+
+| Exact CRICOS | Scope | Bound official URL | Bound capture UTC date and copy |
+|---|---|---|---|
+| 0100753 | First fill held | [Bachelor of Psychological Sciences/Bachelor of Criminal Justice and Criminology](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychological-sciences-bachelor-of-criminal-justice-and-criminology/) | 2026-11-02 · `5b1a6a51-4de0-4422-9470-ebfd6e507d3c` |
+| 064191C | First fill held | [Doctor of Philosophy](https://www.swinburne.edu.au/course/research/doctor-of-philosophy-information-and-communication-technology-integrated) | 2026-12-05 · `4ffe490e-745a-433a-8b62-bccaa0b44fa6` |
+| 067407A | Retain A$25,180 | [Graduate Certificate of Professional Accounting](https://www.swinburne.edu.au/course/postgraduate/graduate-certificate-of-professional-accounting) | 2026-11-02 · `1e043bbc-4d31-4f5a-b3d9-b0e344779953` |
+| 083473B | Retain A$44,300 | [Bachelor of Computer Science (Honours)](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-honours) | 2026-11-02 · `de598a92-73c8-4591-a04d-19bcb7279411` |
+| 088392G | Retain A$43,100 | [Bachelor of Media and Communication/Bachelor of Business](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication-bachelor-of-business) | 2026-11-02 · `e1a04f4d-4992-4156-976e-60831386cf8c` |
+| 097338E | Retain A$24,660 | [Graduate Certificate of Engineering](https://www.swinburne.edu.au/course/postgraduate/graduate-certificate-of-engineering) | 2026-12-10 · `ba2ef855-f1c0-4de2-9380-45332685f8f8` |
+| 108352A | First fill held | [Bachelor of Computer Science/Bachelor of Applied Innovation](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-bachelor-of-applied-innovation) | 2026-11-02 · `f38d3e39-c4d4-4c7f-b48f-7d0c77fec6e8` |
+| 108357G | First fill held | [Bachelor of Information and Communication Technology/Bachelor of Applied Innovation](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-bachelor-of-applied-innovation/information-technology/) | 2026-11-02 · `cc2da36b-0b24-4e1a-99be-a78a9ebda80f` |
+| 108360A | First fill held | [Bachelor of Science/Bachelor of Applied Innovation](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-bachelor-of-applied-innovation) | 2026-11-02 · `961fb5ba-19cd-484b-a9b8-5a31d3c7fa90` |
+| 119076C | First fill held | [Bachelor of Laws/ Bachelor of Criminal Justice and Criminology](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-criminal-justice-and-criminology) | 2026-11-02 · `cf197c38-2ec1-42ed-83fe-3e9e5eb369fd` |
+| 121176C | Retain A$51,700 | [Global Master of Business Administration](https://www.swinburne.edu.au/course/postgraduate/global-master-of-business-administration) | 2026-12-02 · `1809acd7-cfec-4c01-8d03-088b616e9f7d` |
+
+After step 1's LIVE line, use the university’s International view and Fees panel for one controlled capture per listed course. Do not take domestic or zero panels as 2027 international amounts. Record the new hash and amount, compare with all existing fees and keep the five already populated rows unchanged unless the governing review approves a specific replacement. 095882G is outside this cohort.
+
+## Receipt checks
+
+Both feeds still have undated placeholders for AUT AK3003, AK3006, AK3726 and AK3743. AUT v9 independently passed at 22:54. COORD-S1 assigns the eight verified dates to S1-UniAdmit through `67dd424a` after step 1’s watch. Flinders 121362A remains under separate v55 review. This run admitted zero values and did not capture new evidence.
