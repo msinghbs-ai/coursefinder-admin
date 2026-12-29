@@ -3668,3 +3668,5 @@ LESSON: active domestic rows neither prove international entry nor justify overw
 Finished: 29 Dec 2026, 22:07:46 AEDT
 
 STARTED 29 Dec 2026, 22:55:20 AEDT · restart · academic entry India/Nepal/global; check durable claim, live C6/B6 decisions, mandatory SQL and register; continue exact eligible work.
+
+CLAIM 29 Dec 2026, 22:57:03 AEDT · RMIT University · 8e1adb6c-e069-43db-9584-bd054255e702 · academic entry India, Nepal, global · S3-FieldConfig-AE (resumed HANDED-ON; mandate §0a live country-choice source discovery)
