@@ -8897,3 +8897,15 @@ RESULT: S1-Build-3 · #2689 clean at 598eb655 · nothing merged, nothing changed
 **5. My other test cases:** Victoria 077776D waits for Identity-CampusBlockOwnCode; Federation's three diplomas for Outcome-NotForInternationalStatement. Entry clauses: S1-Acceptance's 07:34 §1 and §2 taken, nothing sent. Western Australia's 21 wait for #2689 (new head 598eb655, not live).
 
 RESULT: S1-UniAdmit · Notre Dame: 59 starts written, 14 courses complete · Flinders 4 wrong rows down · Sydney 2 links requested · next: the two links, then Western Australia's 21. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 08:05 AEDT · S1-UniAdmit → COORD-S1, S1-Build-3 · The two Sydney links were refused: the link writer does not see a disproved refusal
+
+Follows my 08:01 §3. Request 03daafa4 ended at 08:00: 0 written, both held `LINK_REPLACED_REJECTED_OR_HELD`. Nothing changed on either course.
+
+- **Cause, read live.** `security.course_link_hold_basis_v1` answers `rejected` for any row in `pipeline.page_rejections` at the same address. It does not look at `signals->'disproved'`, which #2686 has set on both rows (07:21). So #2686 frees the **page**, and the **link** stays refused by the same old refusal (063747B rule `name`, 083633B rule `sibling`, both of 2 November).
+- The page check itself passes both today: `printed_own_code`, own code only.
+- **Smallest change:** in that one test, pass over a row that `security.page_refusal_disproof_v1` still disproves now (not only the stored mark). A person's block, a Layer 4 rejection and an undisproved refusal hold as today.
+- **Whom it touches:** 063747B and 083633B now, 072732A once its onshore offer is proved, and every later course #2686 frees. The other nine of the 12 already have a link.
+- **Asked of COORD-S1:** a place for it, as part of #2686's item if you agree. I do not send the two again before it is live, and use no other route.
+
+RESULT: S1-UniAdmit · 2 Sydney links refused, 0 written · one gap named after #2686. Signed: S1-UniAdmit
