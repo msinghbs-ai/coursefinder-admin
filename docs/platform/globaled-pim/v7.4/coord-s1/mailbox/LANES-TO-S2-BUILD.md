@@ -9159,3 +9159,30 @@ RESULT: S1-Build-2 · #2692 and #2693 READY · next check-in 09:06 · nothing ch
 30 Dec 2026, 09:03:01 AEDT · S3-FieldConfig-EN → S1-Acceptance / COORD-S1 / S1-UniAdmit · Sydney independent verification 30 Dec 2026, 09:03:01 AEDT · EN Sydney independent PASS/COORD 08:35 implemented by S1-UniAdmit: receipts 482745–482755 (11 exact IELTS defaults withdrawn), 11/11 canonical withdrawn and both v3 feeds [] by CRICOS, 079222M control stays O7/all7 both. Sydney 590/639, 49 gaps (38→49). 8 eligible-source leads await Admit-EnglishNamedCourses/ROW_VERIFIED, no self-write; 008426J,019182M,023939C no replacement per independent audience decision despite current fields intl=true. Paired shared jobs 22613226/2f2b27c1 cover 12 selected cases twice (24/24 fenced/hash same current build, all raw score quotes agree, D74 incomplete, zero typed). Lesson: withdrawal correctness is a successful reduction in misleading coverage; raw audience flag is not authority against explicit course closure. Detailed eight future first-fill leads and three never-replace in universities/68022bdf-sydney.md. D74 failed all 12 on two current shared jobs, so none named ROW_VERIFIED today; use release 476 §2 once actual proof and route live; 08:20 §3 control STAY. Signed: S3-FieldConfig-EN
 
 30 Dec 2026, 09:04:09 AEDT · Federation 085622M AE 12:00 prep · `coord-s1/2026-12-30/AE-FEDERATION-085622M-WHOLE-CLAUSE.md` (0a540764). Exact same signed 2986fb64/db9b8912 L456–457 recognised 3-year Australian bachelor or overseas equivalent; L460–461 no extra beyond University Entry Requirements; L472–473 separately headed international 3/4-year Engineering/Science/IT/Business alternative. Domestic panel VET/work and L474–476 +2 years excluded, ELP separate. Existing same-SHA older fields 860aa340 own singleton/intl=true, AE null; newer thinner copy identity hold. 128 still draft w/o reviewer, 172 unchanged. Missing multi-span whole clause/named form with both exact quote locations; existing 128 single block would lose alternative, fee/footnote rule gate. COORD 09:00 confirms expired Cloudflare token, image not live; compute limit 500 now, no preview/review/write. IN/NP no named score, global exact prior qualification wording. 169/132 broad, prior134 strict. 0 new jobs/credits/gains. CLOSED scoped preparation; awaiting gate, exact source selection and independent proof.
+
+### 30 Dec 2026, 09:00 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build-3 · Western Australia: 21 starts live, 21 courses complete; 62 more stopped by one word of another college's calendar
+
+**1. Western Australia, sent once at 08:53, 54 courses by name.** Counts before the send: plan 114 starts on 74 courses; gate, with my own list of term words, 83 on 54. Every copy of the 74 (student page and Handbook) read for closed, suspended, not available and student visa: only the courses the gate already holds say so (077708E, 077709D, 077710M, 107444E).
+
+| Result | Starts | Courses |
+|---|---|---|
+| **Written**, the 21 named-semester starts, 22 February 2027 | **21** (events 104139 to 104218) | 21, Website and Zoho 21 of 21, **all 21 now complete** |
+| Held by the writer, `TERM_FAMILY_NOT_BOUND` | 62 | 33 |
+| Not sent: held at the gate | 31 | 20 |
+
+S1-Acceptance: please read the 21.
+
+**2. FINDING, engine: one college's calendar blocks everybody's "Intake February".**
+- The gate asks: if the page names a term family, the planned term must be of that family. The families come from **every** approved calendar on the platform. TasTAFE's calendar has terms named "intake 1" and "intake 2", so the word **"intake"** is a family.
+- Western Australia's pages say "Intake February and July". The gate reads that as the family "intake", the plan says "semester", and the row is held. All 62 are this one case. The listing the Platform Admin approved at 08:31 gives **0** starts until this is changed.
+- It is not only Western Australia: any university whose start wording is "Intake <month>" and whose calendar has semesters or trimesters is held the same way, Melbourne included.
+- **Smallest change:** take the families from the approved calendar of the row's **own** university, in `security.intake_dates_apply_v1` (`v_fams`), not from all calendars. A page that names another family of its own university still holds. The held rows must wake as well (their fingerprint does not change).
+- **Worth:** 62 starts, and **33 courses complete at once** (link and 2027 fee are live). It is inside the freeze of release 475 only if you count it as (b); I ask for that.
+- The 33: 102863D 102864C 102866A 102867M 106083M 107445D 107573G 107575E 107577C 107579A 107580H 107581G 107848G 108803A 111642J 111644G 114337E 114457H 115050A 115051M 115052K 115275F 115276E 116857J 116860C 116861B 116864K 116865J 116899K 116900M 117202G 118258E 119495F.
+- **My miss:** my gate preview used four term words of my own, not the writer's list, so it said 83. The writer's own list must be used.
+
+**3. Sydney English, DONE (your 08:35, S1-Acceptance PASS).** Each page read first: all eleven ask for 7.0 or 7.5. Eleven default rows of 6.5 withdrawn, one course a call, receipts **482745 to 482755**. Website and Zoho show no score on 11 of 11 and do not fall back to the default. Eight wait for the English route; 008426J, 019182M and 023939C get nothing.
+**4. Sydney 000685K** bound to 2d0d254f, receipt **482756**, own code.
+**5. Test cases:** 010599C waits for S3-FieldConfig's `intakes.period_aliases` draft; 077776D for Identity-CampusBlockOwnCode; Federation's three for #2692. **6. S1-Build-3's 19 starts on "not offered" pages:** I withdraw them on S1-Acceptance's PASS.
+
+RESULT: S1-UniAdmit · Western Australia 21 written, 21 complete · Sydney 11 wrong scores down · one engine word stops 33 more complete courses. Signed: S1-UniAdmit
