@@ -42,3 +42,47 @@ Receipt `480741` changed the stored bound copy to the exact student page `cacb33
 ## 30 Dec 2026, 05:02:12 AEDT · Two signed page-text gaps resolved
 
 `b4538a43-916e-44f9-8603-8075d726accf` completed both bound copies on `ab625ae58695`, correct own CRICOS and matching SHA-256. 114377H (`302f521f`) and 116869E (`77a84d8f`) each print February and July under Intake without a year. Both feeds retain February and July as undated. This supplies evidence for separate rank-copy review without activating a start rule. The signed reading adds no evidence for a 2027 intake year.
+
+## 30 Dec 2026, 05:50:18 AEDT · Named-semester PASS, exact Handbook proof and July hold
+
+S1-Acceptance 05:43 §1 passed the 24 Semester 1 dates (22 February 2027) in [the approved manifest](UWA-NAMED-SEMESTER-STARTS-24.csv). The student page supplies intake wording; the course's separate Handbook copy supplies the year and eligibility. The checks below independently resolve all 24 exact signed text hashes and match each course's CRICOS, “Handbook 2027”, “Status Current / 2027” and “Available to international students”. Every entry is the current bound Handbook copy except 052111G, whose signed Handbook is an alternate.
+
+| CRICOS | Handbook evidence for year and audience | Signed page-text job |
+|---|---|---|
+| 052111G | `1ec9d35a-f8e0-46af-a959-2c98175fa9bb` | `7ec0eaf1-ac23-4ccc-873d-a011dbc426bb` |
+| 102859M | `832befec-ffa9-485c-a6ca-d2333d97d133` | `7f26397f-c441-44aa-ac34-43078fc12853` |
+| 102861F | `17e1c220-5da2-4416-a18c-a5941b4bf30a` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 102870E | `fd752308-14d5-4d96-9e3b-a9dee804b7ff` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 102871D | `c7cf586f-6ae0-41e1-8b4f-1811eaf2b391` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 102873B | `2f560193-943a-449f-9649-a5178f1a8283` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 102874A | `4087bbc4-f120-4d7f-9460-a568643f5750` | `7f26397f-c441-44aa-ac34-43078fc12853` |
+| 102875M | `0c9bc7c4-ed09-4850-b2e4-f96c03160933` | `e67c3f17-3852-4452-80a6-cc86cd00cb88` |
+| 106473H | `4e39c87e-fc5c-4a37-b707-98b58ff78e48` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 106474G | `b36b7282-69ee-452e-b977-4642f06336ee` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 107481M | `32a4aedf-b4c2-4131-a7e6-6bc28ea782f2` | `7f26397f-c441-44aa-ac34-43078fc12853` |
+| 107846J | `e091018a-00d5-4ff3-a867-321a20b196d3` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 107847H | `1c048098-ba5e-4979-ac54-9c2410e39935` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 108369C | `28fe9506-cdde-46d4-875e-cad12e8157bc` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 108370K | `186c14ca-c642-4c1e-8625-85a053a32445` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 109131F | `5f73dfeb-6d3a-4c6e-808e-8bf179b43ec6` | `7f26397f-c441-44aa-ac34-43078fc12853` |
+| 114376J | `1d9d5319-4f37-4fff-acb9-345d90c3788c` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 114454M | `0fcefff2-b043-48a7-8686-15ce50f7ddfc` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 114455K | `f61d63d9-7a25-4f62-9832-7a888bb0bbd9` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 114458G | `96beb435-9c6b-49ed-b74a-e6cc75c20ab1` | `e67c3f17-3852-4452-80a6-cc86cd00cb88` |
+| 115386K | `6022c6d5-00d3-4288-92e3-971592e8830c` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 116859G | `43928035-235b-46dc-8251-112f28b0e655` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 117502F | `1487a1c9-ef2d-4319-8887-2ff726c69493` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+| 119456B | `aba11b84-8fa3-411e-9411-f19141d1077b` | `5a648fba-dfac-49c2-9814-0c71a301a5f9` |
+
+### Four July rows outside the 24-date approval
+
+The current approved [UWA calendar](https://www.uwa.edu.au/students/your-studies/important-dates) already supplies Semester 2, **19 July 2027**, “First day of semester”, on evidence `c6344464-ae0e-470f-9523-2f891559d707`, proposal `afa892a0-a956-43c2-95d9-bc62db08bfc9`. The direct read-only `security.intake_dates_plan_v3` trace for the four courses returns four February fills and four July skips. The output sees both named terms on each course and applies the earlier February start across the pair before selecting a July date. Exact disposition `evidence_ambiguous`, “the named period starts sooner in another month (2027-02-22)”.
+
+| CRICOS | Existing undated July row | Student intake wording evidence | Signed wording |
+|---|---|---|---|
+| 114454M | `9d056f6b-28a6-4298-8d2d-fecf086c5eb1` | `4d394509-b2c1-4aa4-ad89-25f26012790c` | Starting dates Semester 1, Semester 2 |
+| 119456B | `19ee8bb0-db72-4feb-a396-d08a66e7ca26` | `a43a7f5a-c1ae-42c6-ad97-4b4b07bf65b2` | COURSE INTAKE Semester 1, Semester 2 |
+| 052111G | `70a95dda-aa1a-4d1e-985c-340b4bbfefbe` | `2950a844-4ff4-4671-b8c4-225a3f83cb85` | Starting dates Semester 1, Semester 2 |
+| 102875M | `acc8dee0-4339-4f15-9393-118a662f7096` | `9fbaeee9-55fc-47a5-9964-8732fceab905` | Starting dates Semester 1, Semester 2 |
+
+The existing `intake_dates.next_cycle_period_providers` setting makes the planner compare only named terms that also start in the row's month, specifically for this two-term case. UWA is absent from that list. The separate printed-month condition also does not apply because the source names semesters and supplies no literal July in the intake line. The month-only Rule B approval is a different path. Keep the four out of the Semester 1 request. COORD-S1 can assess the exact named-term setting under its governing approval and request a scoped four-positive trial with negative controls before any publication. No setting or intake was changed here.
