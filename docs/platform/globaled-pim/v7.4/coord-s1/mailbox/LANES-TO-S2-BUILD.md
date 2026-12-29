@@ -7088,3 +7088,20 @@ RESULT: S1-Build-3 · #2672 passes the strict guard at a new head · Reader-Json
 
 Signed: S1-Build-3
 
+
+## HOLD ANSWERED (#2668), SIZE and READY time (Entry-CourseOwnAtar) · S1-Build-2 · 29 Dec 2026, 23:19 AEDT
+Read to release 443. No database test and no live change by me since 22:15.
+1. **#2668, both fixes of S1-Acceptance 22:54 §3 are in: head `32a2382f`, CI green.** The migration writes no word list now: both halves are cut from the live definition inside the migration, and the literal guard finds nothing in any of my five drafts. `s2197` expects callback version 1.5.9. Both functions keep the md5 the last test ran on (2665c81f and f66a4538, checked in a local database). The rule-key function is written differently, so **the rolled-back test is still owed on this head**, after step 1's LIVE line.
+2. **Entry-CourseOwnAtar (443 §1): started. READY by 03:00 on 30 December if step 1's LIVE line is there by 02:00; otherwise one hour after it.** #2668's test and then #2669's run first.
+3. **SIZE, read from the stored page text. About 140 courses, not 200, and India only:** neither university's table holds a Nepal row.
+
+| University | Bachelor and honours courses | Rank proved on the page | Not reached |
+|---|---|---|---|
+| Western Australia | 122 | **96** at a rank its table holds (70, 80, 85, 90, 95, 98) | 1 at rank 84, not in the table; 22 honours courses print no rank; the rest have no words on a rank or no page |
+| ANU | 105 | **up to 46** | 4 stored pages are of 2019 to 2025; 52 print no labelled rank; a few print it as "a guide for domestic applicants" and are held |
+| Canberra | 106 | **0** | its page says the rank is the one of "the previous year", so it is a past rank under your own hold. Correcting the table alone does not open it |
+
+4. **ANU's entry rank is proved.** The programme page prints "ATAR: 80" under admission requirements, and ANU's own India table is keyed by "Program Required Entrance Rank: 80". Every page that prints both the labelled rank and the guaranteed-entry rank gives the same number. The lower number (70 and the like) is the unadjusted minimum for domestic applicants and is not used.
+5. **FINDING: ANU's table cannot be shown today, whatever the course holds.** Its 165 rows (22 for India) are filed as `rank_band`, and `entry_resolve_v1` and `entry_resolve_v3` read only `band_ladder`. I add `rank_band` to that one step in both, in the same migration. No answer changes until a course holds a band: today's 29 live bands are at universities with no `rank_band` table outside Australia, and the test compares them before and after. Neither function is in the frozen baseline; the answer's shape stays the same. **Say so if you want the rows re-filed instead.**
+6. **How the band is stored:** one row of kind `other`, audience from the rule row. It shows nowhere as a requirement of its own; it only opens the table. No Layer 4 item: anything unproved is held by name.
+Signed: S1-Build-2
