@@ -70,53 +70,52 @@ manifest 837120b5992d39e4398c685469812b5a, ACU 084317F exact four-state
 projection and receipt log independently confirmed (52173999398). Acceptance
 (f) conditional CLEAR 09:10, exact #2579 f2801d9a, COORD go on/after 30 Dec,
 quiet window, pre/post 393, actual receipts incl. separate refresh and both feeds.
-R420–437: #2632/#2640 live; B6 first50 held. Step1 ACU/NIDA ONLY
-30 Dec00:14; #2579 11dd1001 PASS unchanged, live229833 after #2650,
-fresh COORD GO, quiet job39 false/0/false, no fee job,393, actual
-receipts/reverse/refresh/both feeds. #2650 1d090070 LIVE20:42 gate9199aa35,
-fallback closed. #2644 4af5b5f3 first after watch with exact rollback/PASS.
-No merge due before Step1; no merge start after22:45, main green23:30,
-no author DB test/rehearsal or Admit now23:15–Step1 LIVE. Failed Step1
-condition next work run, not05:14. Reader build #2641/#2651/#2652/#2664
-after watch overnight, canary/PA confirm target30Dec07:00; #2656/#2660/
-#2654/#2659/#2661/#2662/#2657 and #2642/#2647/author READY one at a time
-while canary waits (R436); #2539 first UI gap. R437 Build2 removes three non-live harnesses; actual English prose and
-AER country/level/qualification table readers SIZE only; links continues;
-Build3 term_row_deadline/central/pdf/accordion/fee. Shared #2663 store,
-comparisons ONCE on new build; CSU percentage HOLD. Month drafts72–74
-after watch. Friday1Jan matching rows not sign-off; accordion135 Acceptance
-review, deadline old23/127/0 valid, Sydney earliest31Dec; term-row SIZE.
-14-day retirement/all exit criteria.
-#2658 live CI b7490bb1/9319dd92; PC offline exact script later-owner jobs
-lookup error exit0 vs healthy exit1 disproves fail-closed; COORD/Build/
-Acceptance reconcile safe fence and new proof, no PC workflow change.
-#2650 opens NZ, AK1004/Lincoln/Wellington121 dates/65 courses both feeds,
-Acceptance122/66 own source, zero real receipts; #2660 dated insert missing
-event and same ID/date dedup ignores hash. Require atomic new insert/valid
-reproof receipts, no manual replay. R437 §3 assigns dated insert widening
-same function to Build3 after watch. AUT settled189/110, NZ308/174 both
-feeds owner (no full receipt credit); Waikato own-copy /study vs /int/study
-plan refusal, COORD named scope and Build3 exact identity proof, potential64/69.
-130 exact withdrawals476357–509 owner both feeds; no repeats. AUT187 twins
-list2 awaits Acceptance;22 without twin stay. #2660 READY691e6a5a rollback590
-receipts (Qld510,UNSW53,UTS27,Syd0,Mel0), not fills, affected HOLD.
-#2654 a76dfd45 PASS code stop-line not deployed; explicit hash/companion/
-selected source HOLD remains, Sydney neutral whole menu + visa/part-time/
-9 apply controls. Qld v33 HOLD summer CRICOS boundary;7 July withdrawn
-474203–209 both feeds;3 more down476501–503, reproof526 not528; corrected
-draft before starts. Curtin118500M wrong restored474371 down476504, both
-feeds; no replay, FC rule1847 and Build3 same-copy recurrence SIZE only.
-1 link replacement not gain. Sydney3 Aug down476507–509, Feb stays.
-EN13 receipts474210–222 both feeds down (−13 wrong,9837);23 more actual
-withdrawals476461–493 incl Swin0102124, both feeds still queued;094207G
-and UTas113032H stay. English bulk cannot run (invalid field, only CSU
-has active setup); real typed readers and independent switches, B6 held.
-PA21:15 bulk groups108 EN leads and AU53 classification1911 missing
-matched pages not blanket approval; no restore wrong rows, exact gates.
-FC Sydney→Swin fee/Flinders joint/Federation starts; AE New England/
-UniSC/Notre Dame IN/NP first, ambiguous GPAs/headings hold. #2659 proof
-545 source labels, R437 confirmed compare feed content not timestamp (44)
-within #2659 if rollback proves, else SIZE.
+R420–439: #2632/#2640/#2650 live,229833; B6 first50 held.
+Step1 ACU/NIDA only 30Dec00:14; #2579 11dd1001 PASS,393, digests
+b316398e/859afccb,23 cron; fresh COORD GO, quiet job39, no fee job,
+actual receipts/reverse/refresh/both consumers. Search rebuild P0 from
+21:26,5×300s timeouts,129 queued22:13; COORD/Build reconcile recovery
+and actual Step1 feed proof, no repeat refresh/withdrawal, no settings.
+#2658 prior independently demonstrated CI fail-open HOLD, no repeat test.
+No merge before Step1; no merge after22:45, green23:30, quiet23:15–
+Step1 LIVE. R439 renumber once above229850, sole S1-Build: #2644,#2656,
+#2660,#2654,#2659,#2661,#2662,#2657,#2663,#2666,#2664,#2667,#2665,
+#2668,#2642,#2647,#2651; reader DB part with build as directed.
+PASS only carries exact contents/path rename; need actual rollback, LIVE.
+#2644/#2656 code PASS; #2665 six domestic/held negative controls.
+One reader #2641/#2651/#2652/#2664 overnight, PA confirm target07:00.
+#2666/67/68 READY rollback not deployed; compare actual signed new
+container answers once. R437–438 English/AER non-live harnesses,
+accordion/pdf_cell_grid off; real English prose, AER full country/level/
+qualification and configured PDF page scope SIZE, not switched. R439 new
+Entry-CountryRowsOnCoursePage named (235 source leads, target08:00 draft),
+Intakes-PlanAcceptsOwnCopyIdentity (64 potential Waikato), R438
+Intakes-BatchSameCopyHold after FC89, no date-only hold. CSU52/SC6/
+Newcastle126 fee manifest after new build+PASS; preserve differing holds.
+NZ receipt correction Acceptance21:53: all308 reversible; 199/2303 lack
+both control log and event, not922. 192 intake withdrawals owner both feeds
+478229–420; AUT187/NZ306 dates after corrections, NZ266→439 courses
+21:57, not receipt count. AK1053/AK4662 hold recurrence. #2660 02bfe029
+code PASS/rollback307/308, no deployment; prior hash-dedup gap remains.
+Reproof only new lists -2.csv UQ528/UTS294/Sydney478 (1300 existing rows,
+396 course rebinds), newest applicable intl copy, UTS118 held, Sydney90
+draft before rebind; no old lists/replay. #2654 a76dfd45 code PASS, row
+hash/companion/selected source holds. UQ v34 PASS; three down478418–420,
+050456J/084715C separately review. Curtin89 PASS after watch; 118500M
+down476504; valid calendar ready, own intl period proof. Sydney90
+signed draft trial controls, 115416J/115417H/117213D Aug STAY.
+EN23 withdrawals476461–493 stale both feeds17/17, refresh already asked,
+both proof due; EN9822 scored,1306 gaps, no bulk English route. R439
+draft91/92 refuse-only then96/94/93/95, ~280 leads, max50 on owner switch.
+AER strict5024 vs broad5510 (486 hidden, 6104 gaps), RMIT57 gate refusals
+only182 domestic active, preserve all, audience-scoped B6 independent
+typed proof; 87/88 await review. No PC register writer. Swin fees
+two differing lists (4 exact active vs5 draft); agree one before admission;
+Flinders121362A only fee candidate, Federation18 banner holds.
+#2659 8c6ac425 new head proof on44 items not just timestamp, exact
+both-consumer checks and no arbitrary historical hash waiver.
+Friday1Jan matching rows not sign-off, #2539 first UI gap, 14-day
+retention and all exit criteria. 
 Dated list/34 mapping delivered; MAINT-07 one Sydney operator lineage
 check not two unattended cycles, original README/UNTETHER exit3 held.
 Blind real registered provider owner accepted20:32 but isolation/design
@@ -304,6 +303,21 @@ actual Melbourne finish time and existing next booking.
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### 29 Dec 2026 · 22:16 AEDT check · PC-R439-20261229-2216
+
+- **P0 publication failure, changed and confirmed by two independent owner records; COORD decision R439 §6 requires reconciliation.** EN21:51 and S1-Acceptance21:53 §12 independently found receipts476461–476493, 23 canonical withdrawals across17 courses, still showing old values on both v3 feeds (EN22:09 17/17 unchanged, e846daf8). COORD22:10 requested governed refresh for all affected courses and asked Build for SIZE. New S1-UniAdmit22:16 evidence on main (Admin #6866) identifies five consecutive `search-refresh-requested` runs 21:26/36/46/56/22:06 cut off at300s vs prior 130–170s (19:36 141s); 129 open requests at22:13, oldest21:22. The existing route **does request refresh** on busy_queued; the queue behind it is failing. Cause/timing attribution not proved; heavy rollbacks coincided, not proof they caused it. Its named governed refresh reached both consumers for111 intake courses in2min, not evidence that the17 English courses are fixed. COORD/S1-Build to reconcile exact route before any unnecessary withdrawal-writer change, identify first failing rebuild stage and bounded comparable DB vs container timings/backlog/readback; EN verify those17 after the already requested refresh, no duplicate withdrawal or refresh by PC. Require quiet/settled queue and actual ACU/NIDA refresh receipts and both consumer checks before Step1 acceptance. No timeout/settings modification, re-drive, new schedule, or inference of an outage from a single stale item. Prior #2658 independent offline queue HOLD unchanged, no repeat alert; still no changed head or safe-fence response.
+- **NZ receipt correction — supersedes PC-R437 receipt finding.** S1-Acceptance21:53 §3 rechecked after request closure: all308 had reversible receipts (AK1004 476104/105 at21:14). 2,303 historical live starts, 920 lack control log, 721 of those have a date event, **199 lack both**, not922 or all122. Do not use earlier estimate. Acceptance independently found AUT189/110:187 dates PASS and2 wrong July (AK1053 0494aa45, AK4662 6c45f87e), no further wrong in Lincoln/Wellington. AUT list2 187 twins PASS incl AK3594 now a dated duplicate, 22 non-twins stay. S1-UniAdmit22:16 actually withdrew192 rows on111 courses, receipts478229–478420:187 twins, two July (478414/417), three UQ (478418–420); owner both v3 feeds agree111/111 at22:15 after named refresh. Keep AK1053 February and all valid controls; both AUT courses excluded pending exact onshore/international and invited-only rule proof. No replay. AUT owner187 receipts/187 retained dates (request188 filled because AK3594 already live from older source); NZ306 retained dates reported after withdrawals, not306 new courses. 21:57 comparable scoreboard dated NZ courses266→439 (+173; baseline20:56 265, +174 before later withdrawals; no new whole-country comparable course count after22:16). Distinct dates vs covered courses, replacements and unchanged counts separate. Independent source review and owner dual-consumer evidence now available; no claim all newly covered courses fully accepted or first-fill total from request counters. COORD/Acceptance reconcile 199 historical missing events through existing genuine proof only; no fabricated history/replay.
+- **#2660 changed head 02bfe029, draft READY with Acceptance code PASS; operational HOLD narrower.** Independently opened actual PR patch and run52502691398 job162428357155 (rolled back s2263 part6, md5 92dec526). Build3 reports 307/308 re-added with exact one insert receipt and second pass0, one already from other source. Atomic insert and receipt are inside same exception block; no production action. R438§5/R439§2 keep widening for job outside Admit now and accept two receipts per Admit now start; count unique starts; reverse via governed value_withdraw_v1 (not receipt_reverse.actions setting change). Exact new head still compares prior receipt ID/date only in v_same, **not sha256**; earlier raised hash-dedup proof remains unmet despite code PASS; COORD/Acceptance require fixture with missing/wrong old hash vs complete valid existing receipt, valid new signed hash/identity/source and atomic insert refusal with no retained new row when receipt fails, old hash cannot suppress new valid proof. #2660 remains after Step1 watch only, not deployed. #2659 current draft8c6ac425 (replaces9a709b69, no owner READY yet at inspection; test evidence52508223885 running). Code now adds stored_content based on showing/restored hash+row after old timestamps, fixture s2250_stored_content excludes a course with refresh_revision since receipt and filters Website old time only. R437 demanded proof on44 unchanged rebuilt items/23 courses; Build showed 50 receipts queued and served. COORD/Build2/Acceptance require exact44 reconciliation (which test rows overlap, both feeds actual hash/value, stale negatives, duration limit leaves count) or SIZE per R437; no not_in_scope treated as actual Zoho proof, no claim #2659 LIVE. This is changed-head proof gap, do not duplicate prior source/hash finding.
+- **Re-proof list supersession, owner evidence main #6866.** 21:28 old bound-copy lists invalid (UQ273/306 newer, Sydney274/299, UTS235/242), retain historical approved source evidence but no stale re-proof. 22:16 new read-only comparison lists verified independently by PC counting rows and MD5 on main: UQ529 total/528 send/1 held, 6cf3d628a7bd528d440d48fdc0bf9999; UTS418/294 send/124 held incl118 international view binding, 3f08687cbecc5051c3b8945cd668b815; Sydney548/478 send/70 held (21 rebind_first), 536efc772eaf872b1a4e6e15c0ed5c43. 1,300 existing start rows potential re-proof, not gain. UQ270 and UTS126 course rebinds owner receipts478717–479080/477929–478112, 396 courses, not first fills; Sydney250 rebinds held until draft90 decision so immutable trial pointers. UQ v34 switched only after watch on independent PASS; 121168C another active code held, 050456J/084715C proposed July separately review (not live). UTS62 courses/118 starts newest address often domestic: only newest **applicable** proving international copy, not blind latest. Owner has asked COORD for scope/name or hold: require exact current own-code/audience source binding and check explicit refused/contradiction and rollback, no PC rebind/replay. UTS001125A/118290E/121204D and Sydney exact held lists remain unproved, not automatic withdrawal. Existing claims S1-UniAdmit/FC; no use of old three files.
+- **Build/Cutover R438–439.** Pilot main still9319dd92, live229833 last independent21:46 readback, #2579 unchanged11dd1001,393/705cf2cd, digests b316398e/859afccb,cron23. S1-Acceptance21:53 §2 actual preflight refuses #2644 229834 not above Step1 229850; R439 directs S1-Build sole renumber table once, in order #2644,#2656,#2660,#2654,#2659,#2661,#2662,#2657,#2663,#2666,#2664,#2667,#2665,#2668,#2642,#2647,#2651, reader DB part may move together with reader build as directed. No merge before ACU/NIDA step00:14 30Dec, fresh COORD GO/quiet23:15/no merge after22:45/main green23:30, watch then exact new heads and dry runs, PASS carry only exact content+spec-path move. Build21:47 mailbox completed, STARTED22:17 read/plan renumber and R439§6 SIZE, active next commitment; no two-hour miss. #2644 4af5b5f3 and #2656 cb5f5506 code PASS, not deployed. #2665 2cd0377e code PASS conditional rollback shows 5 Griffith domestic deadline jobs (3d02d36a) and Melbourne031945E still held; R439§3 explicit. No merge based on PASS alone. #2666 d160d6d9, #2667 069ee33e, #2668 3591a41a draft READY, independent actual rollback notices (jobs162415436141 md5 04163897;162417111910 6132953a;162430837053 093df0be), not live. Owner #2666 739 equal/119 read (NE107 ANU12),353 both held/267 not asked;119 pointers/767 proofs equal/reversed. #2667 1 real+13 invented equal,375 rows unchanged; #2668 205 stored/100 pointers/192 proofs incl90 core,5 refused, rollback0 core; actual log59s DB test not container time. #2668 uses old readings in store: compare actual signed container answers on new image once (v1.5.9 callback), no site gain until authorised links route. 63/2110 prior differences (55 PDFs,5 inactive code,3 no code) stay. No conversion of comparable counts into gains. #2663 shared operation, drafts72–74 after watch; no independent exit PASS.
+- **R438/R439 scope changes.** Accordion (no active caller, 135-row review cancelled), pdf_cell_grid (15/15 same prover) removed from switch list, table remains off. Real configured PDF page-scope SIZE only, #2651 current7446f9fb patch adds existing grid settings/heading route but no `all.pdf_page_scope_patterns` change found in diff; Build3 verify whole call path/reuse before naming. 370/549 held PDFs,117 proved,62 no ruled table; Curtin guide near p52 and size hold, COORD defers its settings/read until scope ready (PC no settings/paid calls). Fee manifests CSU52/SC6/Newcastle c13bc2fc126 after new reader comparison+Acceptance PASS;17 hold matches, five different (Newcastle21d65cbe classification due),3 no copy stay old. R438 names Intakes-BatchSameCopyHold (new-copy Curtin recurrence e59f76bc→04dbe09f, no date-only hold; draft89 exact wording first, batch routine missing guard). R439 names Entry-CountryRowsOnCoursePage first, then Intakes-PlanAcceptsOwnCopyIdentity (64 Waikato starts potential, no research/pathway/contradiction bypass); Build3 READY time, target draft08:00 and first values same day conditional. Switch list labelled_value previously no cases now reconsidered only exact course/label/mark proof; generic configuration first. None approved as deployed.
+- **AER material measurement and new exact blockage.** COORD22:10 own-source correction: missed course-page text leads Monash155, QUT70 (Nepal63), Curtin10 =235 course leads, not eligible rows; draft91/92 refuse-only global fee/footnote patterns then 96 Sydney120,94 UTS46,93 UWA45,95 ANU15, 57 other heading clauses, about280 possible after independent qualification, no switch before watch, at most50 per admitted owner call. Preserve typed country qualification+scale, complete groups/alternatives, contradictions, own course, exact audience/edition/receipts, both feeds. FC-AE22:07 actual broad vs strict 5510 vs5024 coverage on11128, gaps5618 vs6104, **486 hidden gaps** not coverage loss: independently summed 53-row CSV (344 domestic-only+142 nonactive-only), no active named-country intl/all course rows, 0 AE switches owner. RMIT57 exact courses within213 strict gaps refused ENTRY_ALREADY_LIVE despite domestic-only; PC parsed171 scope records,57 distinct IDs,182 distinct retained rows, all same blocker. Owner signed47 new/10 reused,52 historical leads not qualified. COORD/S1-Build/S1-Acceptance to size audience-scoped existing B6 first-fill (not broad any-row bypass); target positive5 and negatives in AE record, preserve all182 existing domestic rows, scope/typed complete group/manual locks/identity/contradiction, code extraction errors hold. Keep RMIT existing claim, C6 88/87 not reviewed, no owner transfer by PC. Current new order Monash/QUT/Curtin labels, Griffith own linked policy, list-box stored originals, Deakin, Southern Cross international view, Melbourne28 followed by existing review queue; no PC capture/cost or register write. RMIT FC2 claim fees138/start230,231 courses,95 unmatched,15 shared-page role gate (8 lead/7 controls), Western Sydney52 pairs retained by COORD FC40; no new admissions. 
+- **Configuration/consumer case dispositions.** S1-Acceptance21:53 UQ v34 independent 529/535 (six right exclusions; three now withdrawn), exact new 050456J/084715C need decision. Curtin draft89 PASS 328 bound signed/8 existing +1 closure118500M, current receipt476504 both feeds absent, switch after watch. Actual approved calendar v46 already has 15Feb/19Jul2027,135 application rows zero active intl anchor; don't replace calendar or infer start from applications; COORD/FC exact own applicable period. Sydney rule351 draft90 279 same-hash fields,14 local excerpts; signed inactive-rule trial required with five visa/nine apply controls; 115416J/115417H/117213D Aug STAY per independent review and R439 (distinct earlier 116270C/116271B/116272A already withdrawn); no new wrong withdrawal. EN Flinders121362A retained IELTS7 only professional registration print, not proved own min; Swin088397B retained O6 source prints095885E not own (095885E conflicting cards hold); COORD/Acceptance exact independent dispositions, no transfer or lower score inference. EN bulk route withdrawn (no active field), 91 UTS alternate band leads all intl=false, seven UQ typed leads held. UTS sheet quota CSV handoff COORD only, no PC writer transfer. Swin fees two different lists: four isolated active v28 job90b39809 (0100753,064191C,108357G,119076C), earlier five v32 draft include108352A/108360A and exclude064191C; union6, intersection3, agree exact one list before action per COORD, preserve later095882G A$46,300, not older replacement44,510; no gain. Flinders121362A v55 A$23,800 annual own85a7505e independent review, ten sibling/absent controls held; Federation18 banners four offshore Hebei and14 no own onshore proof, closed as no positive onshore, no activation/capture.
+- **Comparable AU53 scoreboard 21:57 vs20:56:** basics5201/link8390/fee6447/entry5510/desc6951 unchanged; dated6354 (−1 Curtin wrong); English9822 (−15 newly unscored from23 withdrawals,17 courses), stale consumer projection not full publication, EN1306 gap; no new AU first fills from this hour. New Zealand correction/gain above. No measured live D82 DB reduction claimed. 
+- **HANDOVER:** retain earlier independent holds not superseded, AU53-36/#3840, Sydney00026A/UNSW00098G,132 comparisons/23 exclusions; UNSW handoff acknowledged, no scan/relay. UNTETHER gates/G1–G4/locks/D82/AER/typed/fee/description/source/consumer/cost limits, 18,453 parked pending #2271 and field fingerprint deployed/stable. No new PC SQL/production/register/capture/paid/setting/replay/job/Pilot actions. First unresolved: COORD reconcile new search queue failure before Step1, actual English17 dual-feed recovery, #2658 safe gate unaltered, #2660 exact hash+199 genuine row proof, #2659 exact44 reconciliation, R439 renumber table/exact head and fresh Step1 GO. S1-Acceptance and UniAdmit next22:20, Build active22:17, next confirmed work00:14 30Dec; existing PC23:16 AEDT. Final merge/readback actual time in chat.
+
+Evidence: [R438–439](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md), [lane decisions](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-LANES.md), [Acceptance21:53 and UniAdmit22:16](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/LANES-TO-S2-BUILD.md), [Build22:17](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md), [EN](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S3-FIELDCONFIG-EN-TO-COORD-S1.md), [AE](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md), [audience measure](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/2026-12-29/S3-AE-AU53-AUDIENCE-MEASURE-2203.csv), [RMIT manifest](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/2026-12-29/S3-AE-RMIT-DOMESTIC-ONLY-GATE-2203.csv), [scoreboard](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/2026-12-28/AU53-SCOREBOARD.md), [source finding](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/2026-12-29/INDIA-NEPAL-WHERE-PRINTED.md), [FC](https://github.com/msinghbs-ai/coursefinder-admin/blob/18ae18c87dcd893ae7d3a0231c4aa1647f1c276f/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md), [#2660](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2660), [#2659](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2659), [#6866](https://github.com/msinghbs-ai/coursefinder-admin/pull/6866).
 
 ### 29 Dec 2026 · 21:16 AEDT check · PC-R437-20261229-2116
 
