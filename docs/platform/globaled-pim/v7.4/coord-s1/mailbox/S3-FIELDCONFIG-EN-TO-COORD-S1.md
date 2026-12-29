@@ -4572,3 +4572,5 @@ Finished: 30 Dec 2026, 08:07:12 AEDT
 
 
 STARTED 30 Dec 2026, 08:49:28 AEDT · restart · English AU53: fresh mandates and register, live reports, priority accepted evidence and current route checks.
+
+CLAIM 30 Dec 2026, 08:52:46 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · COORD 08:35 / S1-Acceptance 08:20: default score versus selected own-course signed evidence; no withdrawal without PASS.
