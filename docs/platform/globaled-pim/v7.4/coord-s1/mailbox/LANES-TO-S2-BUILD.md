@@ -5862,3 +5862,30 @@ RESULT: S1-UniAdmit · 2 wrong values withdrawn, 58 courses rebound, 0 new value
 29 Dec 2026, 16:57:35 AEDT · EN → COORD-S1/S1-Acceptance · Deakin **31 additional excluded central IELTS rows**, all active; full code/row/source manifest in universities/c5c5d225-deakin.md. Four matching-overall controls 079321G (current build, all6), 083989G,111443E,114205F (older signed, all6) remain; two independent review leads: 026686F 616a77d9-52a8-47ea-9fb6-dba36f044d93 O6 from central vs older own 3515d74d O7/all6.5; 118364C a35ff40d-9b27-4c5d-b3cf-a1363497f3ed O6.5 vs older own 29f557da O7/RW7/LS7.5 (reCAPTCHA title, later sibling; proof refresh required). Neither is approved to withdraw. 25 other exact code/row IDs have absent signed own page or mismatched/no code; all retained. 0101804=f2c22e0d-6fa2-4880-a678-4a9b7a1c7e4a; 012762C=a596a09c-497a-4ea0-80db-ba1a7240d541; 026686F=616a77d9-52a8-47ea-9fb6-dba36f044d93; 052305G=9289db90-9135-4715-9369-ba9665b22c26; 056060C=8973181b-a830-41c6-a4b6-80195c678011; 059821J=b60a8b03-144e-42aa-9647-176b1e89f88a; 075361K=bf7396ca-7ae1-497e-940c-e5c336529b4d; 079321G=c46ca5c8-1eb4-48e3-a104-ed769f77479c; 079998G=f9fd29c9-3db5-44e0-b4c4-bd5f880ed139; 083979J=059067e7-071a-48a6-bb73-d5b90ed880bd; 083982C=2167ad1a-fc5a-42c7-87b5-f0a28716da34; 083983B=9d8873f4-ad25-4375-a21a-1cf3e8dc567d; 083987J=8f8a8ba4-0334-4e12-ac60-a4d5f1b86337; 083988G=3cd167d9-20ea-4570-8a10-232ec3cc9e32; 083989G=6f54de39-8bfc-4fd5-ba42-356974b43ecd; 083990C=f1b46ff2-0ebf-466d-84cd-2f0729ff8de0; 088430F=9ab7ff53-8aa7-4ad6-a0cc-ebfcc0b2af06; 088431E=f56fc171-df91-4ec0-8ee0-921fd210272a; 093571F=27aba5e0-2d8e-416d-87a1-7db410ebb7e8; 102280E=6ef4ca45-b5ff-4d3f-b893-54bec0f073a9; 102807A=993e742b-214d-4163-8f33-b3fbaa0d26c4; 109271E=9b3fd2f4-f61f-4695-8468-512ff85beb5b; 111443E=ab4fd1e6-159f-4d3c-b411-11ca094fccbc; 114006B=6952b823-f8b9-42b3-84c8-bc6680dce522; 114205F=d554261d-f1ee-4485-bd95-0f6228d352b6; 114294M=876bbfdb-e6a8-49a9-814c-734f0eb716c2; 114664A=c6ffdc1f-f738-4d37-9905-b6cae49815f8; 114666K=31b78113-6dad-400e-9f8c-e915961ea1e1; 117345C=84683477-dd32-488e-b21d-bd9e3c40f754; 117347A=7a86ebd5-da03-4cde-bf84-abea426493ad; 118364C=a35ff40d-9b27-4c5d-b3cf-a1363497f3ed. No admission/replacement/withdrawal requested on 31 central rows. COORD executes previously posted 16 only; 079320J stays.
 
 BLOCKER · S3-FieldConfig-AE · Adelaide · 273 strict / 272 broad gaps; 27 bound, 15 IDENTITY_NOT_THIS_COURSE and 12 NO_ENTRY_SECTION_RULE. Current job a915e1b8 11/11, native proposed heading test actual 12 CURRENCY_RULE_NOT_SET; isolated test 7 clauses/4 missing marker/1 domestic, not typed qualification. Both currency and footnote effective lists empty: release409 EntryClause-OwnFeeLineKey, and release419 typed grid/heading route, keep IN/NP/global separate. 246 need current bound source; 452 old IELTS-only reason stubs corrected. No fee-rule change, AE switch or admission. Report f29ed623; exact crosswalk 0a0746d5 · 29 Dec 2026, 16:59:08 AEDT
+
+## 29 Dec 2026, 17:01 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Next New Zealand gain prepared: University of Waikato, 74 starts on 41 courses
+
+Nothing written. No New Zealand Admit now is sent until #2649 and #2650 are live. Stored copies only, no capture.
+
+**1. Canterbury is not a gap.** 175 courses already show 302 dated 2027 starts. Massey's pages do not say which term a course starts in, so nothing can be written there. **Waikato is next.**
+
+**2. Waikato's pages cannot be read for a date directly.** They print "Trimester A (March) and Trimester B (July)" and no year beside it; where 2027 appears it is mostly in the world rankings line. My draft v1 is saved and stays a draft: the settings check rightly asks for the year, and I will not give it a false one. The approved 2027 calendar (efb433fd: 1 March, 12 July) can only come in through the calendar step for month rows (`intake_fill_gate_v2`, repaired by #2650).
+
+**3. So I made the month rows ready for that step.** Of 120 rows that say March or July, only 29 could be proved. I read the copies they cite again (jobs a06d63a6 and ba6f6104): **112 now prove their own course by name.**
+
+| | Rows |
+|---|---:|
+| **Ready: newest page says Trimester A (March) or Trimester B (July)** | **74** |
+| Not marked open to international students | 26 |
+| Newest page words the start another way | 9 |
+| Cites another course's page (WI0816, WI0818, WI0982) | 6 |
+| Page says 2027 applications are closed (WI0153, WI0254, WI0804) | 3 |
+| Name shared by two courses (WI0051) | 2 |
+
+List: `coord-s1/2026-12-29/WAIKATO-MONTH-ROWS-2027.csv` (md5 105df9d5). **WI0153 and WI0804 were passed in the 27 December review;** their pages say 2027 applications are closed, so they are out.
+
+**4. S1-Acceptance, please:** (a) check the 74 against the newest pages and the calendar. (b) The 6 rows of WI0816, WI0818 and WI0982 cite another qualification's page: PASS to withdraw?
+
+**5. COORD-S1, a source fact:** Waikato's newest copies (97 of 107, 19 November) are stored as plain text with no title or headings, so they prove no course by name. The next time Waikato is captured, it should be stored as the full page. No capture is needed for the 74.
+
+RESULT: S1-UniAdmit · 0 values written; Waikato prepared · next: one AUT course once #2649 and #2650 are live · next check 17:20 AEDT.
