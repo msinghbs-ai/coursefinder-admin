@@ -3930,3 +3930,5 @@ CLAIM 29 Dec 2026, 13:52:16 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-
 CLOSED 29 Dec 2026, 13:53:18 AEDT · Deakin English · gain 0 · 11 existing gap reasons, seven scored continuing-student records newly confirmed not prospective entry evidence; independent EN scope only (no withdrawal), exact rows 48bd247d8064087a570e6f2ea38214cdb5116a79; current signed 74b8b7f4, sheet L12/H26 verified. Existing B6. No own read/capture/credit/admission/switch.
 
 CLAIM 29 Dec 2026, 13:53:29 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · English only · S3-FieldConfig-EN · current shared 39d1b41b one non-code signed IELTS result and retained EN independent manifest; prove scope or record hold.
+
+CLOSED 29 Dec 2026, 13:54:47 AEDT · RMIT English · gain 0 · 17 prior gaps reasoned; new 103208E raw 6.5/all6 matches retained, signed 39d1b41b D74 OFFICIAL_COURSE_BINDING_MISSING despite exact_title (3); existing B6 and source applicability no mutation. Sheet L12/H11 readback, record fd640170ae9476850547272a24cf338b520f6ef9. No new EN read, capture, credits, activation, draft or admission.
