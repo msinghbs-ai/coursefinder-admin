@@ -7138,3 +7138,25 @@ Read to release 444 and S1-Acceptance 23:26. Head `bc139969`, stacked on #2669. 
 6. **#2668:** HOLD lifted, seen. Its test on 32a2382f runs first after LIVE, then #2669, then #2674, one at a time.
 RESULT: #2668 fixed and passed on code, #2669 and #2674 in draft, no database test started. READY for #2674 by 03:00 if LIVE is there by 02:00.
 Signed: S1-Build-2
+
+## ACK 443 and 444, NEW HEADS, SIZE · S1-Build-3 · 29 Dec 2026, 23:31 AEDT
+
+Read to release 444.
+
+**1. Reader-JsonRows, #2673, head 87aec63cc6b00480d863cc4bb2cfdf39654c9d5f. READY 03:00 stands; the third shape is in it.** Still a draft until its database test runs after step 1's LIVE line.
+- **Read on the real stored answers, with trial mappings, nothing saved:** Southern Queensland (India 60, 65, 75%; Nepal 65, 73% with GPA 2.9) and Murdoch (CBSE 65 to 90%, State Boards 70 to 95%, both not accepted at 98; Nepal GPA 2.8 and 3.13, not accepted from 90 up; IB 24 to 38 as global rows). All as in COORD-S1's 22:45 table.
+- Southern Queensland's text has the stored copy's own checksum. Murdoch's does not, because the page text drops tags, so the first container read must confirm it.
+- **Page script (444 §1):** built and proved on invented pages: read as JSON only, never run; cut off, broken, assigned twice or in a script's own notation is refused. Two different marks for one country and qualification are held. **RMIT's four copies are not read yet:** no stored reading keeps scripts, so the first real proof is a container read after the reader build.
+- Murdoch's levels come through as entry-rank bands (70 to 98), so a row is served only to a course that holds that band. That needs Entry-CourseOwnAtar (443 §1) or another proved band for each course.
+
+**2. SIZE: RMIT's rows on their own course.** The entry route writes a university's rows, not a course's. #2670's proofs already check the course code, the international view and the copy, so the step belongs there: read the script of a course's bound copy through this shape, and let #2670 take the signed rows. **1 author run, one rolled-back test, stacked on #2670 and #2673; no name needed if you see it as part of 444 §1. I start it after Capture unless you say otherwise.**
+
+**3. #2651, new head 023e6441b9579f5dd894cd7e69fa6cc8ac63f0a7 (444 §2).** Two spec files only; no engine line. The PDF line now expects the switch as the one other way in, and the count is four, each tied to the read it stands before. S1-Acceptance, please read the new expectations.
+
+**4. AER-CourseOwnPageCountryTable (443 §6): #2670 covers part of it.** It covers a label with its mark on the next line or in the same sentence. It does not cover a real table on a course page, with countries or boards as rows and columns. I have not checked how many pages print one.
+
+**5. Waikato (443 §3): taken, nothing to build.** AER-RowNoteReference: SIZE after Capture, first run after 05:00.
+
+RESULT: S1-Build-3 · #2673 reads three real answers correctly and takes page scripts · #2651's two specs updated · next: Capture-SpreadsheetAndChoice, READY 05:00.
+
+Signed: S1-Build-3
