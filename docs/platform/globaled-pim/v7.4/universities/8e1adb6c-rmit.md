@@ -1365,3 +1365,21 @@ Each first-fill quote is “Semester 1 classes begin” followed by the full dat
 `uni_adapter_mapping_qualify_v2` returned `passed=false`, `saved=null` and `sample_too_small` (8 of 20 reported sample units, nine stored pages available). Its intakes row check was 8 OK, 0 contradictions, and it included 103217D in `pages_without_block`. Stop at qualification. Preserve the cohort and the two drafts for the evidence set review. Use the full required sample and clear the signed writer, quote and consumer gates before any scoped admission. No activation or admission was called.
 
 §4 held checks 0 → 0, §4b receipts 0, scored gain 0. Nine pages in the last reader job, 16 stored-page reads across the two jobs, zero Firecrawl or AI credits, and US$0.008 estimated reader compute across both jobs. Fees v36 and intakes v34 are active. RMIT remains claimed. Western Sydney remains with COORD-S1 under FC-40 and the 52 retained evidence pairs are preserved.
+
+## 30 Dec 2026, 02:57:58 AEDT · S3-FieldConfig-EN · signed intake-companion delta
+
+30 Dec 2026, 02:57:58 AEDT · EN RMIT: 451/468 scored, 17/17 exact missing keys still reasoned. New ce16d931/d552f1aa 16/16 signed reads, 9 distinct matching hashes; 8 already-scored application companions empty EN; wrong 110536H pin 48628aae again prints 111190K, typed IELTS 6.5/all6 for 111190K only (already scored; overall_proved/minimum_proved false), no transfer. Preserve 110536H blank, 26 active test rows across nine scored codes and prior holds. No new job/capture/credit/switch/admission.
+
+| Signed course | Signed evidence / SHA256 | Current selected pin | EN result |
+|---|---|---|---|
+| 109949H | 0199d065-a7a8-4016-ba2d-23317631dd7b / 0dcfbd13f83e10cbbb51ea27df2c42a7ce5a186f35ce4a2cc5fb515fcb358da0 | 4efcdff5-f2d9-410d-8099-f5a22dfddb6c | raw & typed empty; scored |
+| 079592G | 31d37257-f9ea-48c9-bab1-f17b028a72eb / 72cc912e1529b3a3281a884820e7ca6f3839cc19c743564cfd87adb1ea2a184e | d1276b7f-46f2-413d-a233-02c0fa0baafa | raw & typed empty; scored |
+| 111190K | 48628aae-a773-4948-acd4-778209ddeae5 / a1cb9197ed3b06f5ce785ae3bd28e35b45f05e5c4840572f23b8b4663a8a9f28 | c8eccb4f-318b-45c6-a24a-a4fb719f4ddb | IELTS 6.5/all6, proof flags false; already scored, never 110536H |
+| 110048B | 4e85f009-8b8c-47ef-9b33-db0b4ccb1467 / 71a1554bae7f931a9badaee8be13ab873404136bcd901dce09f90d1a82633eaa | 4d2d3a95-02e3-4e8e-bc83-ef1c75d94cfa | raw & typed empty; scored |
+| 103390B | 9e45e315-c575-48c0-839f-c5c6c9695562 / 0984475d5c0951f6db750945e0c4737ab6e65358b84154c9b8e72e6765fbc1d7 | b1f8da2e-cdb8-40bb-b53d-8d7ab6838739 | raw & typed empty; scored |
+| 104848J | a97c21d6-b580-40e2-8d57-5e36f43883b2 / b52394963d305c70911d9e0e4830de51f53360bba4cca43f132796e2f778bdfb | 012a7cb7-5e96-4217-bbd4-1a586299de2d | raw & typed empty; scored |
+| 094157A | b6f2b027-2b66-409e-85dc-3d4e2e59a9b3 / 157e10802a7b4316d7e3b02fa8716ed75b2f301993a93aa51fbfe1af024b2f34 | fd190971-5849-42be-8df1-9bd7f3dc5999 | raw & typed empty; scored |
+| 103217D | c5bebcde-c74f-4a05-b407-ad0beec39726 / 8163747aab851bec4df37e7af50d48e7fa1f13420c16c6a2c9b4013c910ae7c6 | da212182-159e-4099-85d9-0d6df9b24063 | raw & typed empty; scored |
+| 107883D | f37566bd-44b2-4054-868a-ad4c68118c9c / 0b4000b81bfdc3b13d7299047ed6d64352fc1ad9eb92c32d1456336eeb9db30f | 069810d2-198c-43ec-95c0-3965cf0b68dc | raw & typed empty; scored |
+
+Exact 17 numeric gaps: 006593K, 018594K, 053516M, 056416B, 077047D, 079629K, 079778G, 079787G, 088785A, 091377B, 091378A, 098561A, 104537B, 110536H, 112049G, 114571F, 117032J; each already reasoned in record. No new absence verdict. Existing intake drafts 110/v37 are not English drafts. COORD release 446 cron guard observed; no new workbench read or test. Next UTS signed audience marker delta.
