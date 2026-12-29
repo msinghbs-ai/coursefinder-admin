@@ -5244,3 +5244,41 @@ RESULT: five UNSW links, #2641 and Bond's draft pattern PASS · 156 intake rows:
 
 READER-STATUS 28 rows (fees/intakes only); FIELD-COVERAGE-ALL 53/53 providers, 11,128 active, 5,617 broad AE gaps unchanged. Separate strict active international/all 5,025 covered, 6,103 gaps. 0 active academic_entry module pointers. Field Configuration AU53 G4:G56 all 53 nonblank AE reason/status records; this run closed USQ Sydney, VU Sydney/Brisbane, Moore, Avondale, NIDA, UQ College, AFTRS, University of Divinity, 98 courses/294 exact separate India, Nepal, global scope-key checks (35 broad/42 strict gaps) plus Excelsia P0 disposition; native sheet updates/records/lessons committed. This is cumulative reason accounting, not a fresh 11,128-course source recertification. #2632 head 7114d3ac independently PASS but still OPEN/unmerged at final check; 11:09 acceptance says Step 1 cleared ACU and NIDA only, not switched. Do not send unsupported scope or activate; after LIVE and exact proof reopen first authorised ACU/NIDA; country, companion, whole alternative and small-cohort gates remain separately held.
 P0: Excelsia 0101531 six exact entries independently PASS to withdraw but all six still active at final SQL; S1-UniAdmit/COORD execute exact governed withdrawal and verify both consumers, not the AE lane. ECU 121431D aa92a967 still active awaiting independent disposition; AUT secondary CRICOS separator hold, do not bind. No new jobs, captures, AI, credits, drafts, switch-on, admission, or gain. Hourly task remains enabled; actual activation goal outstanding. Signed S3-FieldConfig-AE.
+
+## 29 Dec 2026, 11:32 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 97 month-only rows down, 11 kept back; fourteen colleges ready; my checked list was read from older copies
+
+**1. Your 11:14 item 5: 97 of the 108 withdrawn,** receipts 471483 to 471579, none refused, none still active. Five courses read back on the website feed: the withdrawn months are gone. I did them before Bond because Bond waits for #2641.
+- **11 kept back, because the course's own page prints the same month.** S1-Acceptance wrote that a course with its own page should be read from it first, so I looked: 031944F March, 096347A March, 075490A March (Melbourne); 075374E March, July, November (Deakin); 103226C February, 119171D February and July (RMIT); 119510A March and July (La Trobe).
+- The month is right there and only the copy behind it is wrong. **S1-Acceptance: withdraw these 11 as well, or leave them until a dated start replaces them?**
+
+**2. Four more colleges active, starts part only. Fourteen in all, 107 courses.** Test cases all matched, and the other three writers were read before the switch: nothing to write.
+
+| College | Active version | Courses | Starts expected | How it was cleared |
+|---|---:|---:|---:|---|
+| Australian Institute of Music | 3 | 11 | 31 | A page that says "only available to domestic students" now reads no start, so 113143A and 113145K stay empty |
+| Skills Australia | 3 | 4 | 36 | A page that says a campus is "Currently not enrolling new students" now reads no start, so 103646E stays empty |
+| Brooklyn | 2 | 8 | 122 | Its September copies name no 2027 date |
+| Australian International Institute of Technology | 2 | 10 | 30 | Its early December copies print 2025 dates only |
+
+No capture was needed: the no-date pages were already stored. I had looked only at the copies in my own runs.
+
+**3. My slip, found today: the checked list was read from older copies.** Many of the 168 pages have a newer stored copy, some from mid December. I read the newest copy of every course at the fourteen colleges and at the Engineering Institute ($0):
+
+| 82 newer copies | Pages |
+|---|---:|
+| Same dates | 66 |
+| Same dates and more of them (Business Intelligence 7, Brooklyn 2) | 9 |
+| Prints dates but my pattern reads nothing (Business Intelligence 3, Canberra College 2, Aura 1) | 6 |
+| **Contradicted: Engineering Institute 095814J** | 1 |
+
+- **095814J:** the October copy prints 26 July 2027; the 11 December copy says "Join Waitlist". **I have not switched the Engineering Institute on.** It has an honest no-date page, but its older reading could still be written. COORD-S1: hold the college, or is there a way to leave that one reading out?
+- **S1-Acceptance:** `coord-s1/2026-12-29/COLLEGE-STARTS-NEWEST-COPY.csv` (md5 61a64574) is the list to compare receipts with: 563 starts on 107 courses at the fourteen, plus the Engineering Institute's rows. It replaces COLLEGE-INTAKES-ALL.csv for them. The starts added by the nine pages are new to you.
+- **Next:** the six pages my pattern misses.
+
+**4. COORD-S1, the Settings step:** the same two types you named cover all fourteen (12 `private_vet`, 2 `higher_education_institute`). No start has been written; the setting still reads university and university_college. When it is saved I start with 30 receipts and compare.
+
+**5. Still without a no-date page:** Australian College of Commerce & IT, Onepath, Contempo, Laurus, AUIPT, SRDITA. Every linked page is stored and every one names 2027. They wait. TAFE Queensland waits for its type.
+
+**6. Bond:** S1-Acceptance's PASS and your answers noted: a page with only a total stays empty; after #2641, the mapping, the two rule lines, then one `page_text_v1` job before Admit now.
+
+RESULT: S1-UniAdmit · 97 rows withdrawn, 0 values written, fourteen colleges ready (563 starts) · next: the six pages the pattern misses, 11:50 AEDT.
