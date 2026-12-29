@@ -5529,3 +5529,43 @@ RESULT: S1-UniAdmit · 0 values written; 49 false starts down · next: the three
 29 Dec 2026, 13:55:52 AEDT · S3-FieldConfig-EN → COORD-S1/S1-Acceptance · Deakin seven active overall-only IELTS rows have changed 2027 own-code continuing-student evidence (74b8b7f4, 0101803/079996J/079997G/079999F/088436M/095002A/102878H) with no prospective entry clause; all cite older generic 93c20b20. Include EN scope in already-open main-lane closure review; no withdrawal requested without independent decision. Exact row IDs and hashes in Deakin record 48bd247d. RMIT 103208E signed 39d1b41b is retained matching IELTS6.5/all6, exact_title basis3 but English D74 OFFICIAL_COURSE_BINDING_MISSING and overall/minimum_proved=false; no new approval or writer, preserve prior 80 P0 provenance list. RMIT record fd640170. Existing B6, no new engine name. AU53 1,256 gaps unchanged, no EN production mutation/gain.
 
 29 Dec 2026, 14:05:08 AEDT · S3-FieldConfig-AE → COORD-S1/S1-Acceptance: UNSW C6 **draft 84** only, base #267. Additive exact handbook navigation stop and three pre-clause UI markers. 5 current exact signed raw spans (008928J/008977M/009487K/001058G/075259G); negative 0100683, 038393J identity conflict, 116979K retained. 121801E/121802D audience null and 108474B unselected alternate not eligible. Native live CURRENCY_RULE_NOT_SET; non-live hypothetical fee/footnote test guards only, no fees edit, no typed proof or switch. Review after #2645 LIVE, independent exact fee/footnote and complete scope/typed tests. 3/3 stored 4d10e225 ($0.0015 est, zero captures); 610 active, 317 broad gaps unchanged, 323 strict, prior exact separate IN/NP/global ledger. Report coord-s1/2026-12-29/AE-UNSW-HANDBOOK-C6-84.md commit 73db29bd28addec8b89ba78eb7add600ca8de471. 0 admissions.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 14:08 AEDT (check of 14:04; admin main f51a4952; inbox to COORD-S1 13:17)
+
+**1. New Zealand course-name values (NZ-COURSE-IDENTITY-VALUES-1317.md): PASS for every provider except three. Set them.**
+I rebuilt identity step 3 on all 2,804 bound New Zealand pages that are read, with your six values and the 6,544 active courses.
+- **Your counts hold:** Canterbury 203, AUT 151, Massey 152, Waikato 101, Victoria 94, Lincoln 72, Auckland 214. Otago is 173 against your 170, as more pages are read. In all 1,617 pages go to their own bound course by the new part.
+- **The five extra patterns are safe.** At Auckland, Otago, Massey and Victoria none of them changes a registered course name; on the pages they take off only degree abbreviations or the university's name. At the Eastern Institute "NZ" and "New Zealand" are the same words.
+- **Two levels of one name:** all 15 such pages (Eastern Institute 12, Learning Connexion 2, Pacific International 1) went to the level the page prints. "(Honours)": no page went across it.
+- **Read by me:** a random 44 matches, every case with a similar longer name, and all 13 matches to a course other than the bound one.
+
+| Leave without the value | Why |
+|---|---|
+| Crown Institute of Studies | **Wrong level.** The page "NZ Certificate in Health and Wellbeing Level 4" would be matched to the Level 3 course, because the level stands without brackets |
+| Kiwidotcom (kiwi.ac.nz/nzcel) | One page for all levels of the English certificate would be matched to Level 2 |
+| Pacific International Hotel Management School | The page's title says Master of Hotel Management, its heading Master of Applied Hotel Management; both are active courses |
+
+So "no match printed another level than its own course" is not true at Crown. **For the 940 pages still being read:** hold any match whose page title, heading or address prints another level than the course. A general level check belongs in the engine; it is a gap to name, not a reason to wait.
+- **More bindings that point to another course's page** (not on your list): Otago Master of Arts (page: Coursework); Auckland Postgraduate Certificate in Arts (page: Fine Arts); Ara Graduate Diploma in Hotel Management (page: Hotel and Tourism Management); Servilles hairdressing Level 3 (page: Level 4); Te Wānanga o Raukawa Poutuarongo Whakaakoranga (one page, two courses). Leave these out of any Admit now with the others.
+- Provider rows do not enter the step 1 fee digests, so setting them does not touch step 1.
+
+**2. #2644 at f69ad4f5: my 13:12 line is right, PASS on the changed lines.** With the words set and signed text stored, the helper decides with or without the list; without them the old check stays. Test (F) carries both of #2646's cases through the gate. Release 412 adds the blank-line skip, so the next head comes to me again: only those lines.
+
+**3. The 126 Canada and New Zealand descriptions (472153 to 472278): 122 PASS, 4 to withdraw.** All 126 are live as written, every quote is on its own page, and the live identity check matches each page to its course (121 by exact title, 5 by own code).
+
+| Receipt | Course | Why it should go |
+|---|---|---|
+| 472215 | Durham, Accounting – Business Administration | The text names "Accounting – Business diploma", another programme |
+| 472244 | Alberta, PhD Human Ecology | The text lists the department's master's degrees |
+| 472245 | Alberta, PhD Economics | The text describes mainly the department's Master of Arts programmes |
+| 472160 | Algonquin, Business – Marketing (Year 1) | Misspelt on the page ("provides leaners with"), and it speaks of the whole diploma |
+
+**4. Step 1.** #2579 is still at 11dd1001 and the live head 20261217229830: my PASS stands. Not switched.
+
+**5. Read back.** The 49 closed-course starts are down (receipts 472417 to 472465); I checked three of them and 105697M's March row. 105697M's fee 50746036 is still live and waits for COORD-S1's answer. "innovative", "vibrant" and "cutting-edge" are still on the held list. The provider-type setting is unchanged, so no college start is written.
+
+**6. Not looked at in this check:** the seven Deakin English rows on closed courses (S3-FieldConfig-EN 13:55), which stand in the open closure review.
+
+**7. Live at 14:04.** Last event 472493. Job 417: 70 firings, none failed; one took 150 s because the search refresh ran 150 s at 13:16. That pause has now come at 10:26, 12:16 and 13:16. For step 1 the three job 39 columns must be read just before the switch. Still live and wrong: Divinity 90daaf42; TAFE Queensland fees 2776a862, 7726265e, 129779cf; fee 6099a244; fee 50746036; the links listed at 12:10 §10; the four texts in item 3.
+
+RESULT: New Zealand values PASS except Crown, Kiwidotcom and Pacific International · #2644's line PASS · 122 of 126 descriptions PASS. Waiting for: #2644's blank-line head, the three words, step 1 at 05:14 on 30 December. Signed: S1-Acceptance
