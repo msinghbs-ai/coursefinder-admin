@@ -52,3 +52,5 @@ Signed: COORD-S1
 4. **Sign-off test 1** needs a limited sign-in by 31 December.
 5. **The test set has not moved since 28 December.** It is now first in the lanes' order.
 Signed: COORD-S1
+
+- 30 Dec 2026, 09:25 AEDT · **20 January 2027:** renew `CLOUDFLARE_READER_API_TOKEN` (expires 29 January 2027; it lapsed unseen on 27 December). Run the read-only preflight after the renewal.
