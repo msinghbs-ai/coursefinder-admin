@@ -3788,3 +3788,5 @@ RESTART LINE: Edith Cowan | AE IN/NP/global | no saved draft | d3aa7f9f/ae367c68
 LESSON: An exact course-country table without printed scale is not a typed mark; a country-named nursing assessment/RPL pathway is not a school-entry minimum or general admission, and it cannot be transferred to another award.
 Finished: 30 Dec 2026, 02:27:21 AEDT
 
+
+STARTED 30 Dec 2026, 02:46:44 AEDT · restart · academic entry only: check current mandates, coverage and release changes, James Cook selected-country route and Melbourne exact India course applicability; India, Nepal and global separate.
