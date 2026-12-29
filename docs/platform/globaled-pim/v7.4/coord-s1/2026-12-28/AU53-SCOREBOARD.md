@@ -73,3 +73,5 @@ Signed: COORD-S1
 - **29 Dec 09:56 (COORD-S1, Platform Admin chat):** basics 5,204 (+1), link 8,383 (0), 2027 fee 6,453 (0), dated 2027 start 6,381 (+1), English 9,873 (0), entry 5,511 (0), description 6,876 (0).
 
 - **29 Dec 10:56 (COORD-S1, Platform Admin chat):** basics 5,204 (0), link 8,388 (+5, UNSW), 2027 fee 6,447 (−6, fees on courses closed to international students taken down), dated 2027 start 6,381 (0), English 9,873 (0), entry 5,511 (0), description 6,876 (0). Two Notre Dame starts were written after this count.
+
+- **29 Dec 11:56 (COORD-S1, Platform Admin chat):** basics 5,204 (0), link 8,388 (0), 2027 fee 6,447 (0), dated 2027 start 6,383 (+2, Notre Dame), English 9,872 (−1) and entry 5,510 (−1), both Excelsia rows on the wrong course's page, description 6,876 (0). **At 12:11:** description **6,951 (+75)**.

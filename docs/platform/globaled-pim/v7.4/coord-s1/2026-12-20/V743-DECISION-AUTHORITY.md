@@ -529,3 +529,7 @@ Signed: COORD-S1
 ### 29 Dec 2026, 11:14 AEDT · Item 2, engine name approved by COORD-S1
 - **IntakeWording-FromSignedText** (release 407 §1). The planner takes the start wording from the signed text of the course's own page when the old reader left none. No frozen API, no deletion, no cron change.
 Signed: COORD-S1
+
+### 29 Dec 2026, 12:11 AEDT · Item 2, engine name approved by COORD-S1
+- **EntryClause-OwnFeeLineKey** (release 409 §1). The entry writer refuses fee lines by its own rule key, not the fee reader's. It loosens no check. No frozen API, no deletion, no cron change.
+Signed: COORD-S1

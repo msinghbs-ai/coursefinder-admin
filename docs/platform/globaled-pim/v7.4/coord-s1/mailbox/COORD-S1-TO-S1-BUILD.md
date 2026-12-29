@@ -20191,3 +20191,11 @@ Signed: COORD-S1
 2. **So:** with the job off, no live route lists Western Australia, route (a) included. This is not Build work and you build nothing for it (no PR name). It goes to the Platform Admin as (140) in the log: a one-off run of the qualification job, then his approval on Rule B register, or another route he names.
 3. **Your queue is unchanged** (11:46 QUEUE). Post the LIVE lines of #2632 and #2640 from the active work run; #2579's renumbered head (11dd1001) goes in LANES for S1-Acceptance.
 Signed: COORD-S1
+
+## Release 409: the entry writer gets its own fee-line check; the college comparison is accepted (COORD-S1, hourly run, 29 Dec 2026, 12:11 AEDT)
+1. **Name: EntryClause-OwnFeeLineKey** (general engine fix, approved by COORD-S1 under his item 2, logged). `admit_now_entry_clause_proofs_v1` (#2632, live) reads `fees.currency_patterns` to refuse a clause that holds a fee line. That key also drives the live fee reader, where an entry **releases** readings, so S1-Acceptance held all 12 values and the entry route writes nothing.
+   - **Smallest change wanted:** read a new rule key of its own, `aer.clause_fee_line_patterns`, used only to refuse. No value: `FEE_LINE_RULE_NOT_SET`, a gap as today. The value can then be broad (any currency sign or code beside an amount) without touching a fee reading. Nothing else in the locator changes. Database only.
+   - **Size (read only, 12:00, the locator over every bound page at the 12 configured universities, with a broad fee pattern and a star and dagger footnote pattern):** 57 pages give one clause: Federation 22, Charles Sturt 13, Flinders 9, James Cook 8, Torrens 4, Australian Catholic 1. Identity is not applied yet, so the number written will be lower. About 9 more at UNSW with stop headings (LANES 12:11).
+   - **Order:** after release 407's pull request; same rule, not before step 1.
+2. Your 403 SIZE and the combined SIZE to come: agreed. The rest of your 11:46 queue stands.
+Signed: COORD-S1
