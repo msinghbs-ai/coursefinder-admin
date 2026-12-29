@@ -566,3 +566,8 @@ Signed: COORD-S1
 - **Deadline-WriterChecksOwnField**, **MDG-EvaluateSkipLocked**, **CI-TurnSkipJoblessQueued** (release 430 §2). General engine and test-queue fixes; no check on a value is lowered, no screen, frozen API, deletion, cron, privacy or security change. They leave the "Needs Platform Admin" list.
 - **S1-Build-3** and the S1-Build-2 chat: Platform Admin, 29 Dec 18:47 ("Yes give me prompt to start the build2 chat. If you want build 3 chat that can be arranged as well").
 Signed: COORD-S1
+
+### 29 Dec 2026, 19:40 AEDT · Item 2, engine name approved by COORD-S1
+- **Intakes-ReproofReceiptOnUnchanged** (release 431 §7; S1-UniAdmit 19:24). General writer fix: an unchanged dated start leaves one re-proof receipt naming its row, evidence and date. No check on a value is lowered, no value changes, no screen, frozen API, deletion, cron, privacy or security change.
+- **Merge order of #2650 and #2644** (release 431 §1 to §3): by measured yield, with a fallback at 21:30; no check is skipped.
+Signed: COORD-S1
