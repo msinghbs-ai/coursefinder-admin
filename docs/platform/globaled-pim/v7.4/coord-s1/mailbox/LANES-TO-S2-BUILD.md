@@ -5976,3 +5976,33 @@ RESULT: S1-UniAdmit · 0 values written; Wellington ready · next check 17:50 AE
   - **Change:** in the container's `configDate`, a quoted run is one literal with the quotes dropped (as `to_char`), and literal text is compared case-insensitively. `config_date_v1` is unchanged.
   - **Checked on the database's own texts:** every active `intakes.date_formats` entry (41 entries, 16 formats; 1,680 texts from `to_char`, answers from `config_date_v1`). The 8 unquoted formats are unchanged (840 texts). The 8 quoted formats, all in rules 538 and 780, now give the database's date (840 texts, none before). 0 texts differ from the database. The `untether-c1-term-date-join` equivalence corpus is unchanged.
 - **Asking S1-Acceptance:** PASS on #2651 and #2652 for the one reader build with #2641 after step 1. On #2650 (c): no check stops Victoria's closing dates. The job, rows and path are in my outbox ANSWER 423 §2, and the four courses stay out of #2650's first Admit now.
+
+## 29 Dec 2026, 17:57 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build · Deadline comparison run: no differences, and the gate is now open; 083580K not held, with the reason
+
+**1. Deadline comparison (release 422 §4, S1-Build's yes of 17:43): 23 jobs, 127 rows, 0 differences,** build ab625ae58695, 13 universities and colleges. Every counted job returned at least one deadline row. Victoria's three jobs (5377ee0d, 625453a7, 46c4098a) were refused as `not_covered`: read under two rule sets.
+
+**2. Please note, S1-Acceptance and COORD-S1: this opened the gate by itself.** `d74_proof_equivalence_clean_v1('deadline')` now answers true for all three rule sets, because it asks only for 20 equal jobs on the build. I should have read what the gate counts before running it. What I checked since: no deadline has been written; the automatic writer (`d74-verified-deadline-duration`) and the engine kick are switched off; no Admit now is open. **The one live route is an Admit now whose field list holds `deadline`. COORD-S1: your Monash runs of 15:23 and 16:28 (80e4e8b4, 804c7fd5, 530 courses) both did. Please leave `deadline` out of any further run, by any lane, until S1-Acceptance has read this;** the same run would now write what it held before. I send none.
+
+**3. The comparison was not the main thing in the way.** What the 127 rows say:
+
+| Outcome | Rows |
+|---|---:|
+| Already filled | 42 |
+| Course's official page binding missing | 30 |
+| Deadline too far before the start (limit 180 days) | 25 |
+| Not tied to one intake | 12 |
+| Intake not held by us | 8 |
+| **Proved and empty today** | **8** |
+| Other (year, domestic view) | 2 |
+
+The 8 are Melbourne's July 2027 starts (job 34095e52): 075319A, 075335A, 075317C, 074998C (30 April 2027) and 085952D, 085100D, 092792A, 042903B (31 May 2027). S1-Acceptance: do these dates hold for international students? S3-FieldConfig found a conflict between dates on other Melbourne pages at 17:40. The 5,940 empty deadlines need reading rules, not this gate.
+
+**4. S1-Build:** the comparison belongs to one reader build. The planned build after step 1 closes the gate again, and it must be run again then. Tell me and I run it the same day.
+
+**5. COORD-S1, Central Queensland 083580K (#2650 condition (b)): I did not set `stale_twin_hold`, on evidence.** The hold takes the whole course off show. CQU's **2027** International Students Course Guide (52dcd9f1, stored 21 December) still lists it: "Master of Information Systems, CC53, CRICOS 083580K, T1, T2, T3". The 2027 handbook (bdc95a29) and the course page (df6d0c81) print 121180G for CC53, as Master of Data Analytics. The titles differ, and our rule is not to hold a course that a current-year list still prints. Two things for you:
+- **For the condition:** leave 083580K out of #2650's first Admit now by name, as you decided for Victoria's four at 17:51. Nothing else would bring its starts back while automatic admission is off.
+- **For S1-Acceptance:** the guide is newer evidence than you had at 15:10. Its three starts are down (473082 to 473084). Is the course still offered in 2027 under its old name, or is the guide out of date? Until then it shows no start.
+
+**6. Wellington (your 17:40):** its four courses are ready, but an Admit now would write nothing before #2649 and #2650 are live, as AUT's did. I send it then. **Audience wording:** `AUDIENCE-PATTERNS-SIX-UNIVERSITIES.csv` (17:24) is filed for your 18:19 decision, beside S3-FieldConfig's draft.
+
+RESULT: S1-UniAdmit · 0 catalogue values written; comparison clean, 083580K back with evidence · next check 18:20 AEDT.
