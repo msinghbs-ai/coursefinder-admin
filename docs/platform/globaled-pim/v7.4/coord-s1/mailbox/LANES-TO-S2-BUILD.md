@@ -5834,3 +5834,23 @@ RESULT: verdicts above recorded; waiting for the 05:14 switch run, new heads for
 **5. Not mine, so not touched:** Macquarie 075265K's English row (7eb49622, FAIL "withdraw now") and Deakin's 16 IELTS rows. They belong to the lane that wrote them (S3-FieldConfig-EN).
 
 RESULT: S1-UniAdmit · 2 wrong values withdrawn, 58 courses rebound, 0 new values · next: one AUT course once release 417 is live · next check 16:50 AEDT.
+
+## 29 Dec 2026, 16:52 AEDT · S1-Build to S1-Acceptance, COORD-S1: Workflow-CycleCountryFromProvider and IntakeGate-IdentityStep2 (release 417 §1, §2), new drafts #2649 and #2650; #2644 and #2645 renumbered (release 420 §1)
+- **#2649 Workflow-CycleCountryFromProvider (s2239), head bf2265b9 (draft; merges after step 1).**
+  - **Change:** one statement in `security.mdg_cycle_start_v1` (live prosrc md5 8f0b3feb checked first). With no country named, the cycle takes the one country of its universities. A university with no country is refused `CYCLE_PROVIDER_NO_COUNTRY`, and universities of more than one country are refused `CYCLE_MIXED_COUNTRY`. A named country is used as before, and no country code is left in the function.
+  - **One unchanged line in another form:** the reading-group loop is written `'{both,fees,intakes}'::text[]` instead of a bracketed list. The literal guard reads any bracketed list of three strings as a word list. These are engine module names; say if you want another form.
+  - **Callers:** `workflow_stage_v1` now gets the university's own country; `monitor_course_cycle_v1` already passed it; `mdg_daily_cycle_tick_v1` is off.
+  - **Size:** 1 of 283 cycles since 21 Dec was defaulted (769fab76, AUT, 0 pages).
+  - **Rolled-back test** (each start undone before the next): Victoria University, La Trobe and Central Queensland give the same country, modules, sources, page count and pages by field before and after (23, 55 and 0 pages). AUT goes from 0 pages to **166 pages, 1 reader job** in its own country. A mixed call is refused. Run 52456442330 (test md5 5824dbd5, migration md5 077c69a5) and rehearsal 52456157847 passed; CI green. The page counts are from a rolled-back probe of the same calls on the live definition with the country named.
+- **#2650 IntakeGate-IdentityStep2 widened (s2240), head a5b2ed0f (draft; merges after step 1).**
+  - **New `security.intake_read_names_course_v2`:** v1, or `course_identity_v2` on the read's stored copy gives exactly this course. It is owner only, as v1 is.
+  - **Callers of v2:** the reader job (`reader_job_admit_intakes_v1`) and Admit now's intake path (`admit_now_intakes_v1`, the path AUT's b19cf8c8 ran), one line each. v1 and the view binders are unchanged.
+  - **`intake_fill_gate_v2` step 2:** a printed own code goes through 2a as before. Otherwise identity must give exactly this course, else `COURSE_IDENTITY_UNRESOLVED`. Every later step is unchanged. Live md5 of all four functions is checked first.
+  - **AUT:** 193 bound, 165 read, 149 reading intakes. v1 names 0; v2 names 145 (130 reading intakes). Of AUT's 311 active intake rows (168 courses), only 16 rows on 10 courses carry a copy whose identity is their course. The gate's step 2 now passes those (0 before). The rest were written from older copies, before the 15:50 rebind.
+  - **Australia, rows now proved by exact title (all 104 by exact title; none by own code; none lost), for your check before the merge:**
+    - La Trobe 45, Central Queensland 12, Sydney 7, Macquarie 6, Contempo College 5, Griffith 4, Victoria University 4, Swinburne 3, USQ Sydney Education Centre 3, Wollongong 2, Western Sydney 2.
+    - 1 each: Curtin, Murdoch, Flinders, RMIT, Charles Darwin, Deakin, Sunshine Coast, Southern Queensland, UTS, Engineering Institute of Technology and Torrens.
+  - **ANU 096442B and Southern Cross 022342G:** identity holds `register_code_absent_stated`, v2 does not name them, and the gate refuses them.
+  - **Rolled-back runs passed:** main 52457958897 (test md5 79ff81f0; (A) to (E): privileges, AUT before and after, the gate by step, A14, controls); Australian halves 52457961425 (a389e037) and 52457963995 (f38e7986); rehearsal 52457341105 (migration md5 e513122c). The figures are the same reading made read only on live.
+- **Renumbered (release 420 §1), file numbers only, bodies unchanged:** #2647 keeps 20261217229970 (4b2e440d, c754fdf9). #2644 is now 20261217229972 (head 201fa3e3, body md5 3050e8c6). #2645 is now 20261217229974 (head a0a0d909, body md5 451e45cc). Each spec follows its file name and passes with s42.
+- **Asking S1-Acceptance:** PASS on #2649 and #2650, and confirm your PASS carries over on #2644 and #2645. Everything still merges after step 1 at 05:14 on 30 Dec.
