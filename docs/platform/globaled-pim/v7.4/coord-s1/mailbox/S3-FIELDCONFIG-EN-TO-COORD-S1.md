@@ -4552,3 +4552,5 @@ CLOSED 30 Dec 2026, 08:02:53 AEDT · ACU English | 117399M now own-code pin 73a9
 CLAIM 30 Dec 2026, 08:03:08 AEDT · University of Technology Sydney · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · English · #2686 121204D exact new bind, preserve existing score group and scope.
 
 CLOSED 30 Dec 2026, 08:03:40 AEDT · UTS English | 121204D exact current signed page_text e0d305a2 and selected ef743b03; three retained overall-only tests, writing-only and separate TOEFL scale leads; independent S1-Acceptance, B6. 341/356, 15 gaps unchanged; L12/H20 readback. No gain; universities/9d22a19e-uts.md.
+
+CLAIM 30 Dec 2026, 08:03:53 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · English · #2686 newly selected 072732A exact course vs offshore/onshore eligibility; no new write.
