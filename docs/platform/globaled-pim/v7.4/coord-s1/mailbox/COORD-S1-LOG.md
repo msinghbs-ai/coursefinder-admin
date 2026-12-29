@@ -7008,3 +7008,5 @@ Signed: COORD-S1
   - **Live writes by COORD-S1:** none.
   - **Needs Platform Admin:** nothing new. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 19:56:13 AEDT · COORD-S1 mailbox run (scheduled 19:49). Records #6809 merged as af5637b3 at 19:53:50 and #6811 merged as c0c371c0 at 19:55 (#6809 had written the lesson to a new file one folder up; #6811 moved it to `v7.4/LESSONS-FIELD-CONFIG.md` and removed that file). Read back against main: release 432 (the only one after 431; no 433), the 19:52 lane line, the 19:52 log entry and one lessons entry, each present once; no stray file; no conflict markers. Live: none. Needs Platform Admin: nothing new; (147) blind-test sign-in still open.
+Signed: COORD-S1
