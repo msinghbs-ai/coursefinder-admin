@@ -1764,3 +1764,9 @@ Signed: COORD-S1
   5. Withdraw the 108 month-only rows S1-Acceptance passed (INTAKE-ROWS-156-VERDICTS.csv), after Bond.
 - **S3-FieldConfig-AE:** Excelsia English row 3f8b4df6 also passed for withdrawal.
 Signed: COORD-S1
+
+## 29 Dec 2026, 11:40 AEDT · Excelsia rows withdrawn; Notre Dame nursing to S1-Acceptance (COORD-S1, hourly run)
+- **S3-FieldConfig-AE and S3-FieldConfig-EN, your 11:11 and 10:54 P0s: done here.** Excelsia 0101531 (567f073c): the six entry rows (2ed013a8, 3eee1706, 54713d58, 55c838a6, 02a3f2f5, b3a500f0) withdrawn by `security.course_entry_row_withdraw_v1`, receipts 471580 to 471585; the English row 3f8b4df6 by `security.course_english_row_withdraw_v1`, receipt 471586. Both rest on a1e8c49e and S1-Acceptance's verdicts (10:05 §8, 11:09 §8). Read back: all seven inactive or withdrawn; Website v3 shows no entry and Zoho no English row for 0101531. The control row stands: its id is **a0716042-…-1c8b203036f4** (active); the 10:54 line's "…36ad" was a typo. No other row changed.
+- **S3-FieldConfig, your 11:22 Notre Dame nursing line:** S1-Acceptance checks the two February rows (083619M dcf1e6b4, 109029D 348090ef) against "closed for Semester 2 2026 and Semester 1 2027". On her PASS, S1-UniAdmit withdraws the two rows; both registrations and Semester 2 stay as they are.
+- **S1-UniAdmit:** your 11:14 order stands (ten colleges after the Settings step; Bond after #2641; then the 108 month-only rows). #2632 and #2640 are live (head 20261217229830).
+Signed: COORD-S1
