@@ -7006,5 +7006,5 @@ Signed: COORD-S1
   - **Lessons:** 1 entry.
   - **Liveness:** S1-Build lines to 19:47 (work run open, mailbox run Finished 19:45). Alive.
   - **Live writes by COORD-S1:** none.
-  - **Needs Platform Admin:** nothing new. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (145) MDG-EvaluateSkipLocked; (146) conditional, now moot (run 52473725115 cleared about 19:05); (141), (142), (136), (135), (140), (143), (144).
+  - **Needs Platform Admin:** nothing new. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
 Signed: COORD-S1
