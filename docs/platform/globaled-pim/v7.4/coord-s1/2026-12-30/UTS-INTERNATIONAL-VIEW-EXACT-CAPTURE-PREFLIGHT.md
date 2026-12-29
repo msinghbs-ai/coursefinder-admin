@@ -28,3 +28,18 @@ Other checkpoint scopes are the three Waikato July candidates, Sydney draft 90, 
 [UTS 2027 International Undergraduate Course Summary Table, p. 4](https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf). Pilot already holds PDF snapshot `932b9b3b-cff5-4f9d-bf99-83ff763946b0` (8 December AEDT, hash prefix `3fa150161f50`) and an older HTML-format snapshot `86c6402e-2a61-46e7-b75c-307014cfa547`. Prefer the existing PDF for any governed stored read. Public source checked directly; stored PDF text has not been replayed.
 
 Both consumers still display 15 February and 26 July 2027 on each exact registration. READER-STATUS returned 28 exceptions and FIELD-COVERAGE-ALL returned 53 universities. UTS has 243/356 dated intake coverage (113 gaps), intakes v39 current and fees v34 older. Cutover #2579 went LIVE at 00:41 AEDT (migration 20261217229850); the 00:30 COORD-S1 direction also requires independent S1-Acceptance read-back. Exact selected capture and signed read remain pending. No paid credits used.
+
+## 30 Dec 2026, 01:34:06 AEDT · Exact selected capture result for release 447 §5
+
+After #2579 LIVE and the independent 00:48 PASS, both exact URLs were captured through the governed direct route with `student-type=international`. Each capture stored one page and used zero Firecrawl credits.
+
+| Exact CRICOS | Capture receipt | Evidence | Stored SHA-256 |
+|---|---|---|---|
+| 084099M | `42cfbe6f-f2ea-4e43-b864-767ce16a9de1` | `d762aeae-ac65-424a-be23-5ac73d1c775c` | `abc7aa2c80bb98570321e20678f289d1c40eb0188192c407df6cc328d454cc17` |
+| 084259M | `0daac1c0-4939-4115-84da-1eb844bf2fc2` | `c931896b-95a0-411b-a6da-c41926bc3c6e` | `636fcab681559894bd8b7d8d4dc23aec8736c73c9ccedb5e89fda38558210d19` |
+
+Signed fields job `7034c532-094c-4ce7-aa8c-319dc6bf4a27` and signed page-text job `930be4b5-e6aa-4d51-aeb2-77cd8c797a04` each finished 2/2 with zero failures on build `ab625ae58695`. All four signed evidence hashes match. Own CRICOS is exact. For both courses `international_view=false`, fees refused as `not_international_view`, and signed page text explicitly says government-supported domestic tuition. Generic navigation mentions international students. The intake reader yields 15 February and 26 July 2027 from named sessions, but these selected captures do not prove the two diplomas are offered internationally for those dates. The 2027 UTS international summary supplies no exact diploma-combination row.
+
+Website v3 and Zoho v3 were read back for both exact CRICOS codes and still return both previously published dates. No rebind, rule change, withdrawal or admission. The result is handed to COORD-S1 under #2671 for the exact selected-rendering decision or a UTS source naming the two combinations. The next scheduled run should reuse both hashes until a different, supported source or view is identified.
+
+30 Dec 2026, 01:34:06 AEDT · UTS fees and intakes · A successful direct capture with the configured international cookie can still return domestic fee content. In signed jobs 7034c532 and 930be4b5 both exact CRICOS and evidence hashes passed, but pages still showed domestic tuition and the audience proof failed. Check the signed page’s audience label before using the capture.
