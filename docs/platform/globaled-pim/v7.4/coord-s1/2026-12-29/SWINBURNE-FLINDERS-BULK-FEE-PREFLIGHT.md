@@ -22,20 +22,20 @@ S1-Acceptance can qualify the fee module on the existing v32/v33 payload for the
 
 The stored international schedule `36ecb7e1-2846-4a52-bf0e-b02430eaa641` is registered as `flinders_2027_commencing`. Signed PDF tables job `e06e352d-ebc1-498a-a32b-1eb4be4642ab` and text job `4f26a720-166b-4a07-89a2-454093b3b47a` identify the cohort's printed codes and amounts. In the signed course-page set, 75 copies had paired CSP and FFP lines. Eleven missing-fee course rows had a single FFP line.
 
-The [official 2027 international commencing schedule](https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf) attributes seven distinct printed CRICOS codes to other, standalone courses. The governed schedule preview bound six codes and returned six `same` results. A separate preview for 064064K returned `same` too. All seven already have the printed 2027 fee on their own registered course. The remaining printed code 121362A is absent from the schedule and appears on signed copies bound to two different Graduate Certificates. The current fee mapping v54 has no proved configuration gain for this cohort. Find the combined degree's own international key and schedule row or report absence with its signed proof.
+The [official 2027 international commencing schedule](https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf) attributes seven distinct printed CRICOS codes to other, standalone courses. The governed schedule preview bound six codes and returned six `same` results. A separate preview for 064064K returned `same` too. All seven already have the printed 2027 fee on their own registered course. The remaining printed code 121362A is absent from the schedule and appears on signed copies bound to two different Graduate Certificates. None of the 11 courses' own registered CRICOS appears anywhere in the signed 2027 schedule (ruled table output). The catalogue check confirmed that all 11 lack a current 2027 provider fee. The current fee mapping v54 has no proved configuration gain for this cohort. Find the combined degree's own international key and schedule row or report absence with its signed proof.
 
-| Gap course title | Sibling or unproved CRICOS printed | FFP amount printed | Bound copy |
-|---|---|---:|---|
-| Bachelor of Laws and Legal Practice (Honours), Bachelor of Finance | 113537E | A$44,300 | `2b6ca8cb-203c-4465-92e8-df084d3cf49a` |
-| Bachelor of Science (Forensic and Analytical Science)/Bachelor of Laws and Legal Practice | 023581F | A$45,600 | `4b2a23ee-5dc8-4c24-bc9b-bd5eab2ca057` |
-| Bachelor of Science (Marine Biology)/Bachelor of Laws and Legal Practice (Honours) | 033068G | A$45,600 | `1550da20-9293-44e3-b1b6-a83dbe404671` |
-| Bachelor of Science (Marine Biology)/Bachelor of Laws and Legal Practice | 033068G | A$45,600 | `259658ac-4382-4945-9d98-dd44c5e6ac26` |
-| Bachelor of Science (Biodiversity and Conservation)/Bachelor of Laws and Legal Practice (Honours) | 039816E | A$45,600 | `e903bbc7-cefc-44d6-9317-7ba84cabe7cf` |
-| Bachelor of Mathematical Sciences/Bachelor of Computer Science | 064064K | A$45,700 | `43c1450e-f59e-4fb1-8cc8-cf887ed28e2f` |
-| Bachelor of Science (Animal Behaviour)/Bachelor of Laws and Legal Practice (Honours) | 074770A | A$45,600 | `e9198627-de20-4fc9-8118-e9fdc8b3315c` |
-| Graduate Certificate in Australian Health Care | 121362A | A$23,800 | `85a7505e-0e2f-460b-8a83-328640df2e37` |
-| Graduate Certificate in Foundations of Practice in Australian Human Services | 121362A | A$23,800 | `5c34c2e2-8763-4a9e-9b85-dbd9b367f668` |
-| Bachelor of Science (Biodiversity and Conservation)/Bachelor of Laws and Legal Practice | 039816E | A$45,600 | `17cd6baa-9fd5-49ba-ba05-4b2d795d9888` |
-| Bachelor of Science (Environmental Science)/Bachelor of Laws and Legal Practice (Honours) | 036355J | A$45,600 | `b71e783b-2fe9-47dc-8114-22ef4e70d3d1` |
+| Gap course title | Registered CRICOS | Sibling or unproved CRICOS printed | FFP amount printed | Bound copy |
+|---|---|---|---:|---|
+| Bachelor of Laws and Legal Practice (Honours), Bachelor of Finance | 058428D | 113537E | A$44,300 | `2b6ca8cb-203c-4465-92e8-df084d3cf49a` |
+| Bachelor of Science (Forensic and Analytical Science)/Bachelor of Laws and Legal Practice | 074808C | 023581F | A$45,600 | `4b2a23ee-5dc8-4c24-bc9b-bd5eab2ca057` |
+| Bachelor of Science (Marine Biology)/Bachelor of Laws and Legal Practice (Honours) | 074817B | 033068G | A$45,600 | `1550da20-9293-44e3-b1b6-a83dbe404671` |
+| Bachelor of Science (Marine Biology)/Bachelor of Laws and Legal Practice | 074815D | 033068G | A$45,600 | `259658ac-4382-4945-9d98-dd44c5e6ac26` |
+| Bachelor of Science (Biodiversity and Conservation)/Bachelor of Laws and Legal Practice (Honours) | 074797A | 039816E | A$45,600 | `e903bbc7-cefc-44d6-9317-7ba84cabe7cf` |
+| Bachelor of Mathematical Sciences/Bachelor of Computer Science | 079416A | 064064K | A$45,700 | `43c1450e-f59e-4fb1-8cc8-cf887ed28e2f` |
+| Bachelor of Science (Animal Behaviour)/Bachelor of Laws and Legal Practice (Honours) | 074789A | 074770A | A$45,600 | `e9198627-de20-4fc9-8118-e9fdc8b3315c` |
+| Graduate Certificate in Australian Health Care | 121362A | 121362A | A$23,800 | `85a7505e-0e2f-460b-8a83-328640df2e37` |
+| Graduate Certificate in Foundations of Practice in Australian Human Services | 121753H | 121362A | A$23,800 | `5c34c2e2-8763-4a9e-9b85-dbd9b367f668` |
+| Bachelor of Science (Biodiversity and Conservation)/Bachelor of Laws and Legal Practice | 074796B | 039816E | A$45,600 | `17cd6baa-9fd5-49ba-ba05-4b2d795d9888` |
+| Bachelor of Science (Environmental Science)/Bachelor of Laws and Legal Practice (Honours) | 074805F | 036355J | A$45,600 | `b71e783b-2fe9-47dc-8114-22ef4e70d3d1` |
 
 No production value or activation changed. Gain 0. Capture credits 0.
