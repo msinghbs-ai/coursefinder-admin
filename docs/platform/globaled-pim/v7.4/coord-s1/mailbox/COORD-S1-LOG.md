@@ -6560,3 +6560,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 10:53:48 AEDT · COORD-S1 mailbox run (scheduled 10:49; its entry is headed 10:55, the planned time). Records #6665 merged as 33b05fa5 at 10:53:14, read back against main: release 406 (the only one, after 405; no 407), the 10:55 log entry and one lessons entry, each present once; no conflict markers. Live: none. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+## 29 Dec 2026, 11:14 AEDT · Hourly run and look-ahead (scheduled 10:55, Platform Admin chat)
+- **Scoreboard, 10:56:** basics 5,204, link 8,388 (+5), 2027 fee 6,447 (−6), dated start 6,381, English 9,873, entry 5,511, description 6,876.
+- **Promises:** ten colleges active for starts (74 courses, 330 starts), waiting for one Settings change; six wrong starts and six of seven fees down (011433F held by the protected test page); Bond proved, but the 144 pages will give fewer fees (about 7 of 11 sampled print one); #2632 and #2640 passed and not merged yet (S1-Build's next work run).
+- **Look-ahead finding:** the start wording of every page bound since the old reader was switched off is missing (release 407). A second cause at Western Australia, the orientation line in the recorded calendar quote, is fixed.
+- **Live writes:** 2 starts (Notre Dame 117079E, 114346D), 2 calendar decisions (Notre Dame Semester 1; Western Australia recorded again). One reader job on stored copies (ab0fff26, 79 pages). No setting, rule, capture or AI. Trials were rolled back.
+- **S4-DESC:** no answer to relay 3443 since the morning. If none by the 12:55 run, COORD-S1 reads the New Zealand and Canada copies itself.
+- **Not decided:** the feed shows a yearly price worked out from the registered total for courses closed to international students (S1-Acceptance 11:09 §10). It touches what the website reads, so it is kept for the Platform Admin with the next list.
+- **Lessons:** quote a calendar date from its own line; a line about orientation or enrolment in the quote switches the date off without a message. When a planner says "no stored reading", check who writes that reading and whether it still runs.
+Signed: COORD-S1
