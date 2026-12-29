@@ -6532,3 +6532,5 @@ STARTED 29 Dec 2026, 22:26:16 AEDT · restart · Check current acceptance, reade
   - **Correction:** Sydney 115416J, 115417H and 117213D retain 2 August and 22 February on both feeds, per S1-Acceptance 21:53. UQ 081756G and 096592K withdrawals verified on both feeds. UQ v34 independently passed and waits for activation plus #2660 before the 528-start run. Curtin 89 independently passed and awaits the watch. Sydney 90 awaits its signed trial. Both audits ran (28 exceptions, 53 coverage rows), eight AU register notes verified, lesson appended. Gain 0, capture credits 0. [Detailed record](../2026-12-29/SWINBURNE-FEE-RECONCILIATION-AUT-JULY.md).
 
 RESTART LINE: Auckland University of Technology | intakes | draft v9, active v8 | 497f86f7 | independent acceptance, keep both July exclusions | check AUT v9 and the exact Swinburne and Flinders fee decisions
+
+STARTED 29 Dec 2026, 22:46:54 AEDT · restart · Check current field configuration decisions and verify last handoff.
