@@ -77,3 +77,5 @@ Signed: COORD-S1
 - **29 Dec 11:56 (COORD-S1, Platform Admin chat):** basics 5,204 (0), link 8,388 (0), 2027 fee 6,447 (0), dated 2027 start 6,383 (+2, Notre Dame), English 9,872 (−1) and entry 5,510 (−1), both Excelsia rows on the wrong course's page, description 6,876 (0). **At 12:11:** description **6,951 (+75)**.
 
 - **29 Dec 12:56 (COORD-S1, Platform Admin chat):** basics 5,204 (0), link 8,388 (0), 2027 fee 6,447 (0), dated 2027 start 6,383 (0), English 9,872 (0), entry 5,510 (0), description 6,951 (0 since 12:11). Counted apart, New Zealand and Canada descriptions +126 at 13:11.
+
+- **29 Dec 14:31 (COORD-S1, Platform Admin chat):** basics 5,203 (−1), link 8,388 (0), 2027 fee 6,447 (0), dated 2027 start 6,377 (−6, starts on courses closed to new students taken down, receipts 472417 to 472465), English 9,872 (0), entry 5,510 (0), description 6,951 (0). Counted apart, New Zealand and Canada: descriptions 3,908 (+259 since 13:20); New Zealand pages proved to their own course 2,100 of 2,972 (128 at 13:00).
