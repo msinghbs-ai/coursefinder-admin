@@ -3419,3 +3419,6 @@ BLOCKER · UQ College B6 typed country/compound scope and independent small-coho
 CLOSED 29 Dec 2026, 11:07:31 AEDT · UQ College 4 active, 2 broad/4 strict gaps, 12 reasons, gain 0, A52:L54/G55 verified, record 3fe004663050144b42870567ab74808724206379 · next AFTRS
 
 CLAIM 29 Dec 2026, 11:07:37 AEDT · Australian Film Television and Radio School · academic entry IN/NP/global only; fresh selected signed evidence + scope sheet audit
+
+BLOCKER · AFTRS 096795K wrong selected Business title, signed MAS 2027 suspension; registry/UniScout eligibility owner, no manual archive. 108903H B6 typed alternatives/small-cohort approvals pending.
+CLOSED 29 Dec 2026, 11:08:32 AEDT · AFTRS 2 active, 2 broad/strict gaps, 6 reasons, gain 0, A47:L49/G56 verified, record 14ecc3e237624d6feae6fe17219e23fa2ec99590 · next University of Divinity
