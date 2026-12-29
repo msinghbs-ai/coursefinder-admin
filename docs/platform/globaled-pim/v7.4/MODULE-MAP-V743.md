@@ -163,10 +163,10 @@ Layer numbers are the older names, kept only so the two can be matched. Layer 1 
 | English, entry and scholarships are barely in the modules | English and scholarships are switched on at one provider each. Entry is switched on at none. | S3-FieldConfig-EN, S3-FieldConfig-AE, S1-Build. Needs the entry table reader first. |
 | UniTrace misses on-demand writes | You cannot open a course and see how a value filled this week got there. | S1-Build, straight after UniValidate. |
 | New Zealand stops at UniAdmit, and Canada has no setup at all | 2 New Zealand providers are switched on for start dates. Canada has none for any field. | Fixes #2649 (passed) and #2650 (on hold for wording). Canada follows; no date yet. |
-| Application deadlines cannot be written | 5,940 of 6,277 university courses with a 2027 start show no deadline. The missing comparison was run at 17:57: 23 jobs, no differences. The real block is that the reader wants the term printed again on each course page, although we already hold the course’s proved start. | S1-Build drafts a join to the proved start (release 426). It covers up to about 1,470 starts at six universities, before exceptions. |
+| Application deadlines cannot be written | 6,011 of 6,354 courses at the 53 universities with a dated 2027 start show no deadline (18:02 count; 17:02 gave 5,940 of 6,277 on a different denominator). The missing comparison was run at 17:57: 23 jobs, no differences. The real block is that the reader wants the term printed again on each course page, although we already hold the course’s proved start. | S1-Build drafts a join to the proved start (release 426). It covers up to about 1,470 starts at six universities, before exceptions. |
 | 29 approved engine fixes had not been started at 15:51 | Of 39 named fixes, 3 are live inside other changes. The entry table reader has been drafted since (#2651, 17:43). | S1-Build. A date for each is part of tonight’s list. |
 | Two of the 34 design checks are not booked | MAINT-07 (two unattended cycles) and GATE-06 (an independent check on the live system) have no test file, because they must be run live. The other 32 are named in test files; I did not re-run them. | S1-Build defines the cycle; S1-Acceptance runs the live check (release 424). |
-| A background job has collided three times since 17:10 | `mdg-evaluate` failed at 17:10, 17:20 and 17:30 with two runs locking each other. Later runs passed. | S1-Build to fix or explain (release 424). |
+| A background job has collided six times since 17:10 | `mdg-evaluate` failed six times, at 17:10, 17:20, 17:30, 17:40, 17:50 and 18:00, with two runs locking each other, only at minutes when the ten-minute jobs also start (S1-Acceptance 18:14 §13). The runs at :x5 passed. | S1-Build to fix or explain (release 424). |
 
 ## 5. Timeline
 
@@ -175,7 +175,7 @@ Updated from S1-Build's dated list (release 422), due 18:44 on 29 December.
 | When | Kind of date | What |
 |---|---|---|
 | Tonight, 18:44 | Due | S1-Build’s dated list for every remaining reading step. |
-| Wednesday 30 Dec, 00:14 | Agreed; fallback 05:14 | Step 1: the first new reading operation goes live for four fee lists (ACU, Charles Sturt on-campus, NIDA, Newcastle undergraduate). |
+| Wednesday 30 Dec, 00:14 | Agreed; fallback 05:14 | Step 1: the first new reading operation goes live for two fee lists, ACU and NIDA (release 422 §1). Charles Sturt on-campus and Newcastle undergraduate wait for their own step. |
 | Wednesday 30 Dec | Estimate | The ready fixes go in one at a time: about 90 fees, UNSW research fees (117), then New Zealand once #2650’s wording is passed. |
 | 30 to 31 December | Estimate | UniValidate and UniTrace fixes. Then the one new reader build: Bond, the entry table reader and the date format. That build may need your confirmation. |
 | Early January, at best | Estimate | The other 10 reading operations, one family at a time. S1-Build sized all of them at 9 to 10 work runs. This is when the modules are finished and working. |
