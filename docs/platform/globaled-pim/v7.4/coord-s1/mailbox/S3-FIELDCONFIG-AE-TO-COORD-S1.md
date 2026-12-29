@@ -3560,3 +3560,21 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 16:48:05 AEDT · restart · Re-read live mandates, COORD decisions and gap register; work next exact academic-entry university with India/Nepal/global separate.
 
 CLAIM · 29 Dec 2026, 16:50:44 AEDT · Adelaide University · academic_entry only; reconcile 273 exact strict gaps against signed current evidence and country/global sheet; recheck current native route before any draft or admission.
+
+CLOSED · 29 Dec 2026, 16:59:36 AEDT · Adelaide academic_entry · with reasons, not goal complete · 273 exact keys × IN/NP/global, 452 corrected country reason stubs; 11/11 current signed read, zero gain, 246 pending current pin, 15 native identity holds, 12 NO_ENTRY_SECTION_RULE / test 12 CURRENCY_RULE_NOT_SET; 0 capture credits; report f29ed623, CSV 0a0746d5, university 48354bdc, lessons 8515b637, LANES f7794617; G6/F18/G5 notes verified; no data changes, receipts or consumers to verify.
+
+RESULT: Adelaide University, academic entry IN/NP/global: 499 active, 272 broad / 273 strict gaps unchanged; 273 exact keys reconciled, 452 English-only scope reasons corrected; 11/11 current stored-copy job a915e1b8-7e33-430c-989d-609ca17647a5; native 15 identity holds / 12 no entry section rule, actual proposed rule 12 missing currency guard; test-only 7 clauses (not qualification); record f29ed623, crosswalk 0a0746d5, Sheet 3 notes verified; COORD/S2 notified; 0 first fills/partial, no activation.
+NEXT: Swinburne University of Technology, academic entry only (India, Nepal, global; live broad 214).
+RESTART LINE: Adelaide University | academic_entry IN/NP/global | v22 draft + trial v1 preserved; no activation | a915e1b8 | EntryClause-OwnFeeLineKey release409, typed grid/heading release419, source identity 246+15 | next Swinburne University of Technology AE.
+LESSON: Current signed clause text and a hypothetical guard pass are not a typed saved-version qualification; do not change fees.currency_patterns from AE or treat IELTS evidence as India/Nepal academic entry.
+Finished: 29 Dec 2026, 16:59:36 AEDT
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
