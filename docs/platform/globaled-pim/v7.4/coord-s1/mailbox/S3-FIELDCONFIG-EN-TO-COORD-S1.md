@@ -4286,3 +4286,5 @@ P0 29 Dec 2026, 21:59:36 AEDT · EN Swinburne 088397B / 2b6c336d-e641-4950-96d7-
 CLOSED 29 Dec 2026, 22:00:11 AEDT · Swinburne English · 374/395, 21 exact gap IDs/pins; 3629bd60 3/3 new and 02627bf8 1 reused; 088397B actual cite wrong code P0, 095885E conflict HOLD, 0102124 stale-feed P0. Sheet 2/2, record a9fd46c418115dcf50f4c5b2d21f22a6c09091dc; 0 gain.
 
 CLAIM 29 Dec 2026, 22:01:11 AEDT · UTS English · 15 current gaps; shared 54dc3360 107 alternate signed fields results/63 page texts; all matched CRICOS, international_view false on all, check scope/partial groups; no automatic rebind or write.
+
+PROGRESS 29 Dec 2026, 22:03:03 AEDT · UTS English 341/356; 15 exact gap reasons; 54dc3360 107 newer signed alternate fields all intl=false, 92 same overall (91 named-band leads, 1 match), 15 no score, two signed text samples. COORD/main lane scope/selected evidence, English score-block SIZE S1-Build-2. No rebind or transfer; record 43cc7e385a1fb993fbc1a7349ca2e50643a8bb9e; Google Sheet quota temporarily blocks native edit, retry once then prescribed CSV. 
