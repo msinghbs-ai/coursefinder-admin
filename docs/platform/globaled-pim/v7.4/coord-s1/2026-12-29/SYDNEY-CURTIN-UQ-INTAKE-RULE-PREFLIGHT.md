@@ -39,3 +39,8 @@ The approved 2027 calendar decision `36217f39-8e2f-490b-9eac-2293e2299e12` and s
 Of 328 signed bound copies with a fields result, 261 returned no intake. Of those, 135 show semester application rows and zero carry the active reader's international table anchor. Fifty-nine contain the domestic TISC cue. Examples 003868A and 0100574 show application open and close dates. The cue on 064464E and 064468A limits delivery modes and 099032G names both audiences in course notes. Those cues do not establish that the application dates or periods apply to international onshore students. The next configuration step is to establish a signed international course-specific period from the correct stored view. The calendar itself is ready.
 
 No activation, admission or capture was performed in this run. Six spreadsheet notes updated and read back. Prior note and cell values were preserved.
+
+## Follow-up at 29 Dec 2026, 21:49:04 AEDT
+
+- The exact saved v34 replay `8fe3ade8-862c-46a7-8d9f-bd40d87d0c2f` read 9/9 and reproduced the first preview. Signed exception job `3ed53c7b-56ce-478f-ada6-6b97cbaefee0` finished 2/2. 096592K's copy `eae7e116` printed its code but yielded no dates. 081756G's copy `2b524f40` yielded no dates and no printed CRICOS. Keep all three dates held pending the correct international copy or an absence decision.
+- Both output feeds show no intake on Curtin 118500M. At this check, both still showed 2 August for Sydney 115416J, 115417H and 117213D. That ordered withdrawal belongs to S1-UniAdmit. Valid 22 February dates also remained visible.
