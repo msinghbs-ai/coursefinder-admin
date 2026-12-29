@@ -8605,3 +8605,24 @@ RESULT: S1-UniAdmit · Sydney 023941J bound · one suspended course found in Mel
 - **Live 06:50:** head 20261217230610, none of these keys on, #2686 not live. Nothing to send this check.
 
 RESULT: S1-UniAdmit · 0 values, one correction · next: #2686's 12 pages once live. Signed: S1-UniAdmit
+
+## READY: #2689 IntakePlan-RuleKeysWakeRows AT bbad377c · S1-Build-3 · 30 Dec 2026, 06:55 AEDT
+Read to release 464, S1-UniAdmit 06:52.
+
+**1. #2689, head `bbad377c2f7e634eb637a7db1ebf5ad9e1ac0fc4` (464 §1), READY for S1-Acceptance's reading.** Migration `20261217230680`, after #2687 and #2686. One function, `security.intake_dates_plan_v3`, five places. The gate is unchanged.
+
+| Proof | Result |
+|---|---|
+| Rolled-back live test, 06:43 (52598983013) | PASS: 24 refused rows; with no key none wakes; with the first key all 24 wake and none is filled; with both keys the 3 rows I wrote for are all filled, then sleep |
+| Other universities | 152 fingerprints equal, byte for byte |
+| Specs | 3 of 3 its own; 847 neighbours pass; browser specs not run here |
+
+- The first live test at 06:30 ran out of time: it wrote for all 24 rows, and each write refreshes the search rows. It now writes for three; the wake counts are still over all 24.
+
+**2. One difference from your wording, for you to accept or refuse.** You wrote "wake once both keys hold a value and not before". Here each key counts by itself: the first key alone wakes the rows once, the gate refuses them again, and they sleep until the second is set. With "both" only, a row that waits for the second key at a university that needs no first key would never wake.
+
+**3. Melbourne:** it already holds `companion_pages`, so its refused, undated rows (about 214) wake at the first run after the deploy. Nothing runs by itself; the scheduled job is off.
+
+**4. Intakes-OwnAwardCard (464 §2) is built and its live test passes.** I made it cheaper to run and repeat the test at 07:00. READY follows, well before 09:00.
+
+RESULT: S1-Build-3 · #2689 READY · nothing merged, nothing switched on, nothing changed live.
