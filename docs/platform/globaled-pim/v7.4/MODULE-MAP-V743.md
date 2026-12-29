@@ -175,7 +175,7 @@ Updated from S1-Build's dated list (release 422), due 18:44 on 29 December.
 | When | Kind of date | What |
 |---|---|---|
 | Tonight, 18:44 | Due | S1-Build’s dated list for every remaining reading step. |
-| Wednesday 30 Dec, 00:14 | Agreed; fallback 05:14 | Step 1: the first new reading operation goes live for four fee lists (ACU, Charles Sturt on-campus, NIDA, Newcastle undergraduate). |
+| Wednesday 30 Dec, 00:14 | Agreed; fallback 05:14 | Step 1: the first new reading operation goes live for two fee lists (ACU and NIDA). |
 | Wednesday 30 Dec | Estimate | The ready fixes go in one at a time: about 90 fees, UNSW research fees (117), then New Zealand once #2650’s wording is passed. |
 | 30 to 31 December | Estimate | UniValidate and UniTrace fixes. Then the one new reader build: Bond, the entry table reader and the date format. That build may need your confirmation. |
 | Early January, at best | Estimate | The other 10 reading operations, one family at a time. S1-Build sized all of them at 9 to 10 work runs. This is when the modules are finished and working. |

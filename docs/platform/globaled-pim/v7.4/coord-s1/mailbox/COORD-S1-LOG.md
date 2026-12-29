@@ -6927,3 +6927,7 @@ Signed: COORD-S1
 
 - STARTED 18:22 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 18:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 17:49 mailbox run Finished 17:53:28 (the 18:02 entry is a Platform Admin chat entry, not a scheduled run). Full run.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:29 AEDT · COORD-S1 (Platform Admin chat): build made faster
+- Release 427, the S1-Build-2 lane, S1-Build's second hourly work run, S1-Acceptance every 30 minutes while a READY line is open. MODULE-MAP-V743.md corrected: step 1 is ACU and NIDA only (it said four lists).
+Signed: COORD-S1

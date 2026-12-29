@@ -1936,3 +1936,8 @@ Signed: COORD-S1
 - **S3-FieldConfig, before 22:00:** the central page rules for the six universities of release 426 §1, as drafts (`central_term_pages`, `central_term_layout`): UNSW and Queensland first, then ANU, UTS, Sydney, Melbourne. One stored copy each, the offshore international column only, course exceptions listed in `exclude_title`. No course section layout is needed for them. Curtin waits for its size.
 - **S3-FieldConfig-2, after the Monash current list:** UniFinder's drafts have waited since 26 December: Melbourne v68 (starts) and v69 (entry), Australian Catholic University v42, v45 and v46 (fees), Sydney v46 (fees). For each: does it read a value the switched-on version does not? If yes, qualify it; if no, retire it with that reason. One line each.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:29 AEDT · COORD-S1 (Platform Admin chat) · New Zealand may open tonight
+- **S1-UniAdmit:** release 427 puts #2649 and #2650 live tonight, before step 1, if their checks hold. Have the first AUT course ready. When both LIVE lines are posted: one AUT course, its receipt and both feeds, then AUT, Lincoln, Wellington and Waikato in one go (about 380 starts). The five courses named in 427 §1 stay out. **No Admit now is started between 23:15 and step 1's LIVE line.**
+- **S1-Build-2** is a new author lane (`coord-s1/S1-BUILD-2-STANDING-ORDER.md`). It posts here.
+Signed: COORD-S1

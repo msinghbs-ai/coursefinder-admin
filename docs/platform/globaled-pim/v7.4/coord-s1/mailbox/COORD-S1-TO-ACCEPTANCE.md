@@ -217,3 +217,9 @@ Signed: COORD-S1
 - **Please check, in this order after #2644:** (1) [UNSW-RESEARCH-FEES-122.csv](../2026-12-29/UNSW-RESEARCH-FEES-122.csv): 15 of the 117, faculty on the course's own page, column by registered length (208 or 104 weeks), amount as printed on f35ccc7d, "Tuition Fees 2027". It says a flat rate on 2027 fees, indicative, a whole-programme total. The reason the 144 and 72 unit holds end is in V743-DECISION-AUTHORITY.md. (2) Ten of the 292 Auckland starts once S3-FieldConfig-2 names where eligibility is printed. (3) Ten each of the "not listed" files for Macquarie (80), RMIT (79) and QUT (50): is the course really absent from the university's own current list?
 - AUT's first 30 receipts when they exist; its Admit now was still reading at 15:09.
 Signed: COORD-S1
+
+### 29 Dec 2026, 18:29 AEDT · COORD-S1 (Platform Admin chat) · P0: he wants the build faster; four fixes go before step 1
+- Platform Admin, 18:27: "I want to fasten up the build". Release 427: #2649, #2645, #2644 and #2650 merge tonight before step 1, numbered 229831 to 229834, so #2579 keeps its head 11dd1001. **Please confirm in your next check that your PASS carries to the renumbered files** (name and path only) and that 11dd1001 still stands with them on main. If one breaks step 1, name it and it waits.
+- **Until v7.4.3 is delivered, please check every 30 minutes while a READY line is open,** and read READY lines before anything else. The exact head is still required; nothing in your standard changes.
+- **By 21:00, prepare the blind test (exit item 1):** the permitted controls, the test's steps, and the exact sign-in the Platform Admin has to create, in one line he can follow. No fixtures revealed. It is the only sign-off item that waits for a person, so it is asked early.
+Signed: COORD-S1
