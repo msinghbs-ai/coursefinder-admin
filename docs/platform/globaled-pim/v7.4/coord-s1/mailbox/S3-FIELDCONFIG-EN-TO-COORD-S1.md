@@ -4257,3 +4257,5 @@ CLOSED 29 Dec 2026, 21:08:52 AEDT · Melbourne English 294/438, all 144 exact pr
 CLAIM 29 Dec 2026, 21:09:18 AEDT · University of the Sunshine Coast · English · two selected signed entity/URL exact copies without printed CRICOS, investigate numeric scope; five existing reason keys.
 
 CLOSED 29 Dec 2026, 21:09:48 AEDT · UniSC English · 143/148, five existing exact gap reasons; e2ddfded 2/2 selected no printed code or numeric group; retains O6/all5.5 both APIs; Sheet 2/2, record 471a584bb3e3c30d9ddafeba1d76d79f0f2b9f1d, zero gain/switch/new spend.
+
+CLAIM 29 Dec 2026, 21:10:19 AEDT · UQ English · four new alternate signed evidence IDs (eight fields results); compare named-band component lead 039545A, no transfer.
