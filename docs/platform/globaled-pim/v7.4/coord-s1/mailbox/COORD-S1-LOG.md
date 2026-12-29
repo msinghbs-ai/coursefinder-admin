@@ -7435,3 +7435,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 07:47 (mailbox RESULT) and 07:43 (work run RESULT). Not silent.
   - **Needs Platform Admin:** no new item. The 07:32 list stands, most urgent first: the reader image deploy (S1-Build NEEDS-PA 04:54); the month ceiling `cloudflare_reader.monthly_usd_cap` (150); `validator.revalidate_hours` 1 → 24 with its qualify run; the names Validator-EntryWriterReceipts, EntryClause-SameChecksAsRank, IntakeGate-ClosedCourseHold and Identity-CampusBlockOwnCode; (140) Western Australia for month-only starts; then the rest of the 07:32 list.
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 07:53:46 AEDT · COORD-S1 mailbox run (scheduled 07:49). Records #7068 merged as c9211a8e, read back against main c9211a8e: release 469 present once, the 07:53 log entry present once, no conflict markers. The 07:19 hourly run was open, so no live data was read or written. Needs Platform Admin: no new item; the reader image deploy is still the most urgent.
+Signed: COORD-S1
