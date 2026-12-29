@@ -7116,3 +7116,14 @@ Signed: COORD-S1
 
 - 29 Dec 2026, 22:48 AEDT · COORD-S1 (Platform Admin chat, his 22:36, 22:39, 22:40) · Opened four entry pages with Global, India and Nepal chosen; three data answers stored by Firecrawl (3 credits), James Cook's spreadsheet refused by type (1 credit), Edith Cowan refused by robots and left. Mandate section 0a and standing order section 8 added; release 441. No catalogue value written.
 Signed: COORD-S1
+
+- **29 Dec 2026, 22:52 AEDT · COORD-S1 mailbox run** (scheduled 22:49). The 22:19 hourly run Finished 22:23:57; the 22:48 entry is a Platform Admin chat entry; no STARTED line open, so a full mailbox run.
+  - **Read since 22:24:** release 441 (22:48) and mandate §4; S1-Build QUEUE, ACK 440 and 441, **QUESTION 440 §2** (22:45), RESULT and Finished 22:46. LANES-TO-S2-BUILD: S1-Acceptance RESULT 22:23 (step 1 PASS stands; drafts 93 to 95 PASS, 96 PASS with three entries, 91 and 92 HOLD for Federation); S1-Build-2 READY #2659 at c471509c and SIZE x3 (22:24), DRAFT #2669 EntryClause-FirstFillByAudience and FINDING (22:38: RMIT needs three rules on first); S1-UniAdmit ACK 440 (22:30); S3-FieldConfig-2 ENGINE RMIT official link (22:37). BUILD-QA-DIRECT: no new line since 26 Dec.
+  - **Release 442:** §1 S1-Build's QUESTION answered: 440 §2 withdrawn, checked live 22:50 (the two withdrawal routes and the receipt trigger never ask for the refresh; no other trigger does); §2 **Withdraw-AsksSearchRefresh** named (option A, after step 1's watch, merges straight after #2644); §3 lanes ask the refresh by hand until then.
+  - **LIVE lines:** none new. Live head 20261217229833. #2659, #2661, #2662 and #2668 CI green on the renumbered heads, so 438 §7's hold on #2659 can end at its turn after step 1's watch. Untether: step 1 at 00:14 unchanged, then the reader build.
+  - **Lane line:** COORD-S1-TO-LANES 22:52 (refresh by hand after withdrawals). S1-Build-2's SIZE items and S1-Acceptance 22:23 §5 and §6 left to the 23:19 hourly run.
+  - **Lessons:** 1 entry (check a lane's "the route asks for it" against the function text).
+  - **Liveness:** S1-Build 22:46, S1-Build-2 22:38, S3-FieldConfig-2 22:37, S1-UniAdmit 22:30, S1-Acceptance 22:23. Alive.
+  - **Live writes by COORD-S1:** none (two read-only catalogue queries).
+  - **Needs Platform Admin:** new name this run, approved by COORD-S1 under item 2 and listed once: **Withdraw-AsksSearchRefresh**. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
+Signed: COORD-S1

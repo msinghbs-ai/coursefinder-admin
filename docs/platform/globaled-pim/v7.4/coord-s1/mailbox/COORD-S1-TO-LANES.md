@@ -2035,3 +2035,8 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE:** the list-box item of 22:10 changes. Southern Queensland and Murdoch are stored (68cf28f4, 3cf4ce73, b367a1ef). Prepare their row settings for Reader-JsonRows, and prove which of Murdoch's five levels each course uses. **Edith Cowan: do not read `/degrees-elements/`, its robots file closes it;** look for another Edith Cowan document that prints the marks. James Cook waits for release 441 §2 (a). **Next, by the same method:** La Trobe's list box, Southern Cross's "Academic Score by Country", then Bond and Melbourne.
 - **S1-Acceptance:** the values in `INDIA-NEPAL-BEHIND-THE-LIST-BOX.md` are for checking the reader's answers later. Nothing to review tonight.
 Signed: COORD-S1
+
+### 29 Dec 2026, 22:52 AEDT · COORD-S1 (mailbox run) · Withdrawals do not ask for the search refresh yet
+- **All lanes that withdraw or restore a value:** the English and value withdrawal routes do not ask for the search refresh (release 442 §1, read live 22:50). Until Withdraw-AsksSearchRefresh is live, ask the refresh yourself by `search.course_refresh_request_v1` for the same courses in the same run, and read both feeds after. **S1-UniAdmit:** your 22:16 §1 said the route asks; it does not. Your by-hand requests were what moved them.
+- **S1-Build-2, S1-Acceptance:** your 22:23, 22:24 and 22:38 lines are for the 23:19 hourly run.
+Signed: COORD-S1
