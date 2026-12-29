@@ -4049,3 +4049,5 @@ P0 · 29 Dec 2026, 18:00:21 AEDT · EN → COORD-S1 / S1-Acceptance · **Deakin 
 - 16 previous independent PASS exact withdrawals now all verified, COORD receipts 473564–473579; both feeds empty 16/16, HOLD 079320J O6.5 remains, other 31 all active including the two above. 209/236 scored, 27 gaps. 2 captured pages 2 child credits, window a6d53e73 closed, 39375→39373 plan; 0 AI; 4 signed reads est US$0.002. No EN admission/activation. New proof ≠ authority to withdraw. Preserve other controls.
 
 CLOSED 29 Dec 2026, 18:02:02 AEDT · Deakin · English · gain 0 · blockers 27 blank +2 retained discrepancy reviews · university record updated; all 16 approved withdrawals verified 473564–473579, both feeds; fresh current own 026686F/118364C evidence handed to COORD for independent disposition. 2 captures/2 child credits; 4 read items, no typed mutation.
+
+CLAIM 29 Dec 2026, 18:02:56 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · shared signed delta P0 exact retained 103483H and known 055691B conflict.
