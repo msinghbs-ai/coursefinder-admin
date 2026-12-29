@@ -4313,3 +4313,5 @@ CLOSED 29 Dec 2026, 23:01:23 AEDT · La Trobe EN · 212/238, 26/26 current gap k
 CLAIM 29 Dec 2026, 23:01:47 AEDT · Swinburne EN · 21 exact gap keys and 7b8f8541 six new selected signed results; no repeated read.
 
 CLOSED 29 Dec 2026, 23:01:52 AEDT · Swinburne EN · 21/21 current gaps in prior reasons, 21 targets assessed, no gain/new reads, sheet 2/2, record f13b6f4d9b9f4a5a6413c354222ec4218a338b95.
+
+CLAIM 29 Dec 2026, 23:02:07 AEDT · UTS EN · 15 current gaps, signed 8db66a08 alternate delta, prior CSV readback.
