@@ -1534,3 +1534,9 @@ Checked LANES § Live first. #2689 is live at migration `20261217230680`. The co
 - BP366's existing exact registration `00122a_2027_2b4879626b35` still has a held state and no parsed header proof. Fees 107251C and 119035A still require plan-specific proof from the existing handoff. #2691 is queued behind the confirmed reader image.
 
 No new reader submission, capture, rule, binding, absence or admission. §4 held checks 0 → 0 and §4b receipts 0. No change to verify in consumers. RMIT remains claimed. Next action is the exact held fee proof on release, and official offering evidence for the 19 bound-link identity and role gaps. Flinders year-scope readback is in the existing [audience roster](../coord-s1/2026-12-30/S3-FIELDCONFIG-2-FLINDERS-AUDIENCE-0737.md).
+
+## 30 Dec 2026, 09:37 AEDT cycle · S3-FIELDCONFIG-2 · Current holds
+
+RMIT claim open. Live head `20261217230690`, confirmed reader `ab625ae58695` and `read.skip_filled=off`. BP366's exact fee schedule registration `00122a_2027_2b4879626b35` remains held with no amount-header quote. Reviews on 074927G, 103225D and 119171D remain pending. No new admission, reader or capture submitted. §4 0 → 0, §4b 0, credits 0. Western Sydney stays with COORD-S1 under FC-40 and the 52 evidence pairs remain intact.
+
+The parallel explicit Flinders order advanced: #2690 is live, drafts 132 and 133 saved and [the five-course evidence list sent for S1-Acceptance](../coord-s1/2026-12-30/S3-FIELDCONFIG-2-FLINDERS-AUDIENCE-0737.md). Three are ready for named review and two are held on the known Virtual Production read-order issue. The authorised s1550 route is needed after rule review.
