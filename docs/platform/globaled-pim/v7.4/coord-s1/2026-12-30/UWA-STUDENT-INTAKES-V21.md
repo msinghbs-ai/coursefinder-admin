@@ -1,0 +1,30 @@
+# UWA student-page intake fallback, draft v21
+
+30 Dec 2026, 04:36:29 AEDT. COORD-S1 04:00. The v20 handbook path remains active. The proposed fallback matches the course's `Intake` or `Starting dates` label and requires an explicit own-course year. It uses only Semester 1 and Semester 2 from the existing 2027 UWA calendar, recorded at evidence `7f158408`. It carries no automatic calendar defaults.
+
+## Current source scope
+
+All 69 signed student pages from the 41 earlier rebinds and the 28-course follow-up were checked. Four contain the literal year 2027. The occurrences concern trimester dates, an availability exclusion, course-wide Social Work availability, and a domestic application deadline, respectively. Do not assign 2027 to yearless intake wording or to a separate domestic deadline. A page saying “Throughout the year” cannot match either of the named semester or month patterns.
+
+The read-only trial `2b6ad5cc-ab6e-4668-a0c7-52b67a9ab33d` finished 16/16 on `ab625ae58695` with matching evidence hashes. There was one date candidate, 114339C: 22 February 2027, Semester 1. The course itself prints “INTAKE February” and separately states the full course will be available from 2027. The candidate awaits S1-Acceptance's review of that exact course-wide year phrase. The validator holds the older signed copy `8b551ea2` as `OFFICIAL_COURSE_BINDING_MISSING`. The current bound student copy is `cacb33c5`, on the same address, but the active catalogue official link still points to Handbook BH017. No link, binding, date or active rule was changed.
+
+| Course | Evidence | Signed intake wording | 2027 date candidate |
+|---|---|---|---|
+| 058921B | `17fef8a4` | Starting dates Semester 1, Semester 2 | None |
+| 052111G | `2950a844` | Starting dates Semester 1, Semester 2 | None |
+| 046894K | `3a9035eb` | Starting dates Trimester 1, 2, 3 | None |
+| 089501K | `3bd043fe` | Starting dates Semester 1, Semester 2 | None |
+| 102863D | `56f417ad` | Intake February and July | None |
+| 064876G | `5eb69bb8` | Starting dates Semester 1 | None |
+| 108371J | `7d7f6fd6` | Starting dates Semester 1 | None |
+| 068916E | `8a9e24a6` | Intake February only | None |
+| 114339C | `8b551ea2` | INTAKE February | 2027-02-22 |
+| 102867M | `9e88385c` | Intake February and July | None |
+| 119495F | `bb71b074` | Intake February | None |
+| 089507D | `c614f18b` | Starting dates Semester 1, Semester 2 | None |
+| 102864C | `d2153913` | Intake February and July | None |
+| 102866A | `dccc8764` | Intake February and July | None |
+
+A first trial with an unbounded lookbehind stalled at seven reads and was stopped through the reader stop route. The saved draft used the completed bounded-pattern trial. Rule draft 112 is outside this path.
+
+Independent review is requested on the quoted first ten pages and controls before any attempt to activate. The 21 handbook rank-dependent rebinds and the two entry-clause-dependent records retain their existing holds under the COORD and S1-UniAdmit orders.
