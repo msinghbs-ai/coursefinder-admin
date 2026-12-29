@@ -7533,3 +7533,6 @@ Signed: COORD-S1
   - **Needs Platform Admin:** nothing new. Still open: the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass (481 §2, COORD-S1 records it); `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 09:52:30 AEDT · COORD-S1 mailbox run (scheduled 09:49; its entries are headed 09:53, the planned time). Records #7139 merged as 84f52dc8, read back against main 84f52dc8: the 09:53 log entry and one lesson each present once; no conflict markers; no release (last number 482). Live: read-only query 09:50. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: no new item.
+
+- 30 Dec 2026, 09:58 AEDT · COORD-S1 · **Finished**, hourly run 09:55 · Plan line 10:00: **late** (reader build not confirmed: group 2 not run, S1-Build merged Batch C first). Batch of four due 11:00: live 09:43. #2691 READY 09:42, due 11:00. Release 483: Central Queensland's 2027 list checked against the university's 2027 Tuition Fee Schedule; delegated decision for "not open to international students". Test cases settled 16 of 41 (plan 16). Next run 10:55 booked. Needs Platform Admin: nothing now.
+Signed: COORD-S1
