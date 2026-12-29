@@ -3951,3 +3951,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 14:46:07 AEDT · restart · English AU53 fresh qualification, independent dispositions, changed signed source evidence and exact reason ledger.
+
+CLAIM 29 Dec 2026, 14:50:24 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · shared 4d10e225 current signed exact 001058G gap and 075259G retained control; no AE draft edits.
