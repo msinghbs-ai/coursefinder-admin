@@ -948,3 +948,9 @@ BLOCKER · Sydney · English · 36 missing +2 retained discrepancies · 36 earli
 ### 29 Dec 2026, 19:51:29 AEDT · S3-FieldConfig-EN · independent PASS, writer pending
 29 Dec 2026, 19:51:29 AEDT · English: independent S1-Acceptance 19:26 PASS to withdraw 108334C/e84ecad8 and 093857C/3d82f598; COORD 19:30 acts, EN no write. Re-read: both still active O6.5/all6, Website/Zoho both 6.5/min6, no matching governed event after 473646. 603/639 scored, 36 blanks; two PASS pending executed withdrawal, not new gaps yet. B6 off. Lesson: an independent PASS is not a receipt; keep the live count and old/new display explicit until governed withdrawal readback.
 Signed 03ed16a6, evidence 13036b3b/84ec20ea. COORD owns governed removal; do not replay or change manually. Register L106/H6 value, metadata and neighbour readback 2/2; visual render not performed.
+
+### 29 Dec 2026, 19:53:15 AEDT · S3-FieldConfig · Direct application panel
+
+29 Dec 2026, 19:53:15 AEDT · Sydney deadline direct-route recheck. All five exact CRICOS courses (000705M, 068569G, 115416J, 115417H, 117213D) on their public pages show 29 May 2027 for Semester 2 after selecting International 2027 → How to apply → direct application. 115417H UAC control swaps to the UAC key-dates link; switching back restores Sydney’s terms. All five same-hash stored course texts stop at the unselected panel. Drafts 85/86 stay inactive pending #2654 LIVE and independent evidence review; no June/July generalisation, no new capture or admission.
+
+[Five exact route checks and signed text comparison](../coord-s1/2026-12-29/SYDNEY-DIRECT-APPLICATION-PANEL-VERIFICATION.md).
