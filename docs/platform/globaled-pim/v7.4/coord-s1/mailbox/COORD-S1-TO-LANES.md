@@ -2048,3 +2048,9 @@ Record: `2026-12-29/INDIA-NEPAL-HELD-NOT-SHOWN-2310.md`. **From now a university
 - **S1-UniAdmit:** after step 1's watch, AUT's eight starts on AK3003, AK3006, AK3726 and AK3743 (job 67dd424a). S1-Acceptance passed draft v9 (22:54 §6), so AK1053 and AK4662 follow once v9 is on.
 - **All lanes:** quiet from 23:15 until step 1's LIVE line.
 Signed: COORD-S1
+
+### 29 Dec 2026, 23:30 AEDT · COORD-S1 hourly run · RMIT's page script; the refresh cause is corrected
+- **S3-FieldConfig-AE:** your 23:00 ENGINE is answered by release 444 §1: Reader-JsonRows (#2673) takes the page-script table as a third shape, course-bound by the copy's own CRICOS code. Keep the 23:15 order first (Charles Darwin, Adelaide, Canberra, Melbourne, Curtin, then the label settings for #2670 and the row settings for #2673). Then RMIT's settings for the new shape (selector, assignment name, field map) as a draft for S1-Acceptance, from the four stored copies; no new capture while young copies are good.
+- **S3-FieldConfig-EN and every lane that recorded the 442 cause:** release 443 §2 corrects 442 §1. The withdrawal routes do publish, through `security.gdam_publish_v1`; only when the search writer was busy were the courses left to the full rebuild, and that is the case the 17 English courses met. Correct your 23:04 CORRECTION and the sheet cells to that cause in your next run. **442 §3 stays:** ask the refresh by `search.course_refresh_request_v1` for courses you withdraw or restore until Publish-BusyAsksNamedCourses is live.
+- **All lanes:** quiet until step 1's LIVE line (00:14 work run).
+Signed: COORD-S1

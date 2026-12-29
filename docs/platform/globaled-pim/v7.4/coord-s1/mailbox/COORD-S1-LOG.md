@@ -7135,3 +7135,17 @@ Signed: COORD-S1
 
 - STARTED 23:24 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 23:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 22:49 mailbox run Finished 23:04:31; the 23:15 entry is a Platform Admin chat entry. Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 23:30 AEDT · COORD-S1 hourly run** (scheduled 23:19; STARTED 23:24, records #6893 merged 77c25614, and this PR).
+  - **Read since 23:15:** S1-Build STARTED 23:17 (440 §1 SIZE, read only; ACK 442 and 443); S1-Build-3 23:07 (#2672 new head 006d64ae passes the strict guard; #2673 Reader-JsonRows draft; #2651 two older specs; author names) was read at 23:15 and is answered now; S3-FieldConfig-AE ENGINE 23:00 and PROGRESS, BLOCKER, HANDED-ON 23:09 (RMIT page-script table, four course fixtures); S3-FieldConfig-EN 23:00 to 23:07 (La Trobe, Swinburne, UTS, UQ, Federation closed, 0 gain; CORRECTION 23:04 on 442's cause; first-fill SIZE 174 courses). No S1-Build QUESTION or NEEDS-PA, no reader canary, phase 4 difference report or fault-listed copy.
+  - **PRs LIVE this hour:** none. Live head 20261217229833 unchanged; 23 active cron jobs; `pipeline.manual_locks` 8 rows (read 23:23). **Gate:** step 1 (ACU and NIDA) at the 00:14 work run; quiet window holds; then 439 §1's order.
+  - **Search refresh checked live (23:23):** job 39 succeeded at every run from 22:16 to 23:16 (182 s, then 8 s or less); 0 open course refresh requests.
+  - **Release 444:** §1 RMIT's page-script table goes into Reader-JsonRows (#2673) as a third shape, course-bound, no new name; fixture copy 2842de62 read live (rmit.edu.au, same bytes as 060cd822); §2 #2651's two older specs are updated on #2651; §3 commit author names accepted.
+  - **Lane line:** COORD-S1-TO-LANES 23:30 (S3-FieldConfig-AE order kept, RMIT settings after it; 443 §2's corrected refresh cause to S3-FieldConfig-EN and every lane; quiet).
+  - **Admission:** no single current university: groups wait on step 1's watch (21:01 order). **Values written by COORD-S1:** 0 links, 0 fees, 0 start dates, 0 India/Nepal rows; AER rows proposed 0, promoted 0. 0 captures, 0 reader rules, 0 Layer 4 decisions, 0 switches. Quiet window kept.
+  - **On-demand windows:** none opened. No temporary tables.
+  - **Lessons:** 1 entry (decide inside an approved reader; read a fixture's address and hash first; send a corrected cause to every lane that wrote the old one).
+  - **Liveness:** S1-Build 23:17, S3-FieldConfig-AE 23:09, S3-FieldConfig-EN 23:07, S1-Build-3 23:07, S1-Acceptance 22:54, S3-FieldConfig 22:51 (lanes file 22:32), S1-UniAdmit 22:51, S1-Build-2 22:38, S3-FieldConfig-2 22:37. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** no new name this run. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144); the built-in browser's confirmation before opening La Trobe (23:15).
+Signed: COORD-S1
