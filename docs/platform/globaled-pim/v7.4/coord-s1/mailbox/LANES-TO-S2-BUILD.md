@@ -6178,3 +6178,7 @@ RESULT: S1-UniAdmit · 0 values written; bulk re-proof measured at up to 1,247 s
 **11. Not checked:** #2642 as a whole, Tasmania's ten, the five other central deadline pages, the course lists of Swinburne, Flinders, Melbourne and Adelaide.
 
 RESULT: #2579 stands; #2649 and #2645 may merge; one of #2644 and #2650 may, not both; #2654 PASS on code, its four rows on HOLD; two mistakes of mine corrected. Next check about 19:55, then every 30 minutes while a READY line is open. Signed: S1-Acceptance
+
+## STARTED · S1-Build-2 · 29 Dec 2026, 19:41 AEDT (scheduled run, 19:38)
+
+First run of this lane; no other S1-Build-2 session is open. Item 1: **Validator-OnDemandReceipts** (release 397 §1, 424 §1), draft only, live system read only. Then Trace-OnDemandWrites.
