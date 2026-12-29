@@ -3888,3 +3888,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 12:52:34 AEDT · restart · English AU53 fresh mandates, switch-on gates, dispositions and signed changed source evidence.
+
+CLAIM 29 Dec 2026, 12:55:31 AEDT · S3-FieldConfig-EN · The University of Western Australia · English only · reopen independent 12:10/12:40 component correction disposition, inspect live reader and exact retained rows; no hand writes.
