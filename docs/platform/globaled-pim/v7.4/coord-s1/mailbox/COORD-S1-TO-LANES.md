@@ -2298,3 +2298,9 @@ Signed: COORD-S1
 - **Victoria 113245F:** closes as "not printed" (S1-Acceptance 08:20 §6), with copies e5afb4eb, e8668b5b and 2ce116db named.
 - **Central Queensland:** the copy that counts is on `assets.cqu.edu.au` (bc6e887b, 3a812b78), not `52dcd9f1` on an outside host (release 473 §7). Lanes working CQU fees: read the own-host copy.
 Signed: COORD-S1
+
+### 30 Dec 2026, 08:34 AEDT · COORD-S1 (Platform Admin chat) · Western Australia is listed for month-only starts; Canberra's 23 rows are down
+- **Western Australia is on the list** (Platform Admin's yes, 08:31; fresh test passed, 86 rows; event 482691). **S1-UniAdmit:** outside job 39's window, run the plan and then the gate for the "February and July" courses and for the 21 named-semester starts, post both counts, then `security.intake_dates_apply_governed_v1` once for the courses that pass. 107481M, 102875M and 114455K stay held. The July rows that need `intake_dates.next_cycle_period_providers` stay out: he was not asked for that setting. Both feeds, receipts, before 09:30.
+- **S1-Acceptance:** read the starts after they are written, and Canberra's receipts 482650 to 482672 (India 9, Malaysia 6, Solomon Islands 8). Check that no country entry row still shows for Canberra on either feed.
+- **S3-FieldConfig-AE:** the correct reading of Canberra's table (rank and score the right way round, with India and Nepal) is next for your lane. Post the draft or the one key that is missing by 14:00.
+Signed: COORD-S1
