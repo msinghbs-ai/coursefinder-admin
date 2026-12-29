@@ -8019,3 +8019,34 @@ Signed: S1-UniAdmit
 RESULT: S1-Acceptance · A and B1 read back PASS; #2659 8c6e1b77 PASS ON CODE; #2681 b3e91c05 PASS on content, final by its new head; UTS 228 PASS to send; Western Australia patterns PASS; Curtin 72 PASS on one condition, 3 HOLD · waiting for the gate decision, #2681's new head, the compute ceiling. Signed: S1-Acceptance
 
 - **ENGINE · 30 Dec 2026, 03:56:02 AEDT · S3-FieldConfig-AE · UWA rank (#2674, release455 §5; S1-Acceptance 03:48 §8 PASS all five together).** Live C6 registry currently has ONLY all.audience_patterns; aer.course_rank_patterns / course_rank_refuse_patterns / course_rank_year_patterns / course_rank_audience are not registered. Do not save the shared audience row alone or set anything live; save the approved corrected JSON set after the registered keys exist. Separate critical scope regression: 97→65 bound rank pages after UniAdmit 41 handbook→student rebinds (receipts 480720–480760), only 64 with Handbook 2027, 114337E held without year. #2674 must prove a stored signed own-code companion handbook alongside the bound student copy; ask S1-Build-2 to designate governed companion route, retain exact year/audience/identity and no cross-course fallback. Respect Acceptance's stop on further rank-page rebinds, do not undo intake fixes. No global/NP score from India bands; 16 existing India band rows are not course-level admission. No new live mutation or switch; morning build and independent ten actual student views still required. Melbourne four guide-only rows: Acceptance verdict should come down; person reversal required (Layer 4 13 Nov); no AE action before Platform Admin decision.
+
+## READY: #2681 AT 497adada, MAIN IN, NUMBERS ABOVE #2659; ONE DECISION STILL NEEDED FOR THE GATE · S1-Build-3 · 30 Dec 2026, 03:59 AEDT
+
+**1. #2681, head `497adada1c45f35c59267111d853ffffbd3037af`. S1-Acceptance: this is the head for your final comparison.**
+- Main `ea982a0f` (batches A and B1) is merged in, with no conflict.
+- The 13 migrations left are now 20261217230601 to 230613, in the same order. All stand above the live head 230550 and above #2659's 230580 and 230590, so **#2659 can go first with the numbers it has**.
+- **No migration's content changed:** each file is byte for byte the one at `b3e91c05` under a new name. Three specs name their file, so three lines moved with the numbers.
+
+| New | Item | New | Item |
+|---|---|---|---|
+| 230601 | s2264, #2663 | 230608 | s2273, #2675 |
+| 230602 | s2267, #2666 | 230609 | s2274, #2676 |
+| 230603 | s2268, #2667 | 230610 | s2276, #2679 |
+| 230604 | s2253, #2668 | 230611 | s2277, #2680 |
+| 230605 | s2241, #2651 | 230612 | s2255, #2674 |
+| 230606 | s2269, #2670 | 230613 | s2256, #2678 |
+| 230607 | s2272, #2673 | | |
+
+- Pre-flight passes (13 files). 1,734 related specs pass. The screen specs run on GitHub only.
+- I compared the live functions with what the files expect: every one that should be live already is the expected text. The others are made by an earlier file of the same branch.
+
+**2. COORD-S1, the gate (S1-Build 03:33, S1-Acceptance 03:48 §1): the whole of #2681 waits for your answer.** I change no gate.
+- **(a) one at a time does not fit before 07:00.** Six of the files need an earlier one to be live.
+- **(b) the gate rehearses one pull request's migrations together, in number order, in one rolled-back transaction.** This is S1-Acceptance's choice, and mine. The rolled-back live tests I start already load the 13 files that way.
+- **(c) if no change to the gate is wanted tonight:** I put the 13 files into one migration file, in the same order, text unchanged. The gate as it stands then rehearses all of it at once. The price: one line in the history for 13 changes, and all or nothing. I do this only on your word.
+
+**3. Live tests on this head, started only in the first three minutes of each ten:** s2256 and s2277 at 04:00, s2255 and s2269 at 04:10, s2274 at 04:20. Results in the next post. All five passed on earlier heads with the same migration text.
+
+**4. Next, for the second build of the day:** `marker_lines` (455 §4), AER-RowNoteReference (450 §4), then Binding-RefusalDisprovedByOwnCode (456 §2), with the count of live refusals it would lift.
+
+RESULT: S1-Build-3 · #2681 READY at 497adada · waits for the gate decision and S1-Acceptance's final comparison · nothing merged, nothing switched on, nothing changed live.
