@@ -3972,3 +3972,9 @@ Signed: COORD-S1
 - 30 Dec 2026, 09:32:11 AEDT · Torrens: preserve the single Domestic view selector when an alternate signed page proves the course is open to international students. Independent check held draft 130; the two withdrawn Swinburne dates and the wrong-course Torrens date disappeared on both feeds while 121810D retained all three dates.
 
 - 30 Dec 2026, 09:34:49 AEDT · Western Australia intakes, draft 131 and job `7f920565`: compare a URL allowlist against the raw bound address, including case. Scope `[Cc]ourses` to the five proven capitals, retain lowercase, and reject other hosts and query variants. Own CRICOS and international view on a retained copy satisfy two separate inputs, and the calendar writer still needs its own term family.
+
+- 30 Dec 2026, 09:45 AEDT · COORD-S1 · **A withdrawn value is not a wrong value; its source was.** Curtin 121207A's 2027 fee was withdrawn on 28 Dec because it came from the old mg-urplan2 copy, which belonged to 050344F. The crawl's `redirected_to` showed mg-urplan3, whose stored international copies print 121207A and the same fee. Before calling a course "no fee", read where its old address now goes; bind by the code the new page prints, then admit from that page.
+
+- 30 Dec 2026, 09:45 AEDT · COORD-S1 · **Read the fee block before counting a gap as fillable.** Of Curtin's eight courses short only of a fee, five international copies say "Indicative fees are not available", print only the 2026 fee, or have a Fees heading with no fee block. Those are absent on the page, not fetch gaps: record them so, and spend no capture on them.
+
+- 30 Dec 2026, 09:45 AEDT · COORD-S1 · **Two COORD-S1 sessions, one release number.** The chat session wrote release 481 while this run's 481 waited to merge, and the records PR went into conflict for ten minutes. Read main for the newest release number again right before the push, and answer a lane question only if main has no answer to it yet.

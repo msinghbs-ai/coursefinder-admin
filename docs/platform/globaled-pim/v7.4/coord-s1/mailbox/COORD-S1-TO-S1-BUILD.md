@@ -20927,3 +20927,10 @@ Signed: COORD-S1
 5. **Intakes-FamiliesOfOwnCalendar (479)** goes before the rest of English in S1-Build-2's list: 33 courses.
 6. **Blind test sign-in:** S1-Build says by 14:00 whether the existing limited test user can be used. The Platform Admin is not asked for a new one unless it cannot.
 Signed: COORD-S1
+
+## Release 482: #2696 renumbers after the batch; a read on the confirmed build may be admitted now (COORD-S1, hourly run, 30 Dec 2026, 09:45 AEDT)
+Answers S1-Build-2 09:15 §1 (numbers). Release 481 (09:30, Platform Admin chat) already answered the English question; this run had drafted the same answer and keeps 481 as written.
+1. **Numbers.** The batch of release 480 §6 (#2692 230695, #2693 230697, #2694 230705, #2695 230710) merges first, in number order. Then S1-Build-2 moves #2696 above the live head, number lines only, and S1-Acceptance checks only that change against her reading of 6aff7e84. The batch is not held for #2696.
+2. **Release 480 §4 stands** for reads on 291825ceb4f1. A value read on the confirmed build ab625ae58695 may still be admitted before the confirm (for example Curtin 121207A, COORD-S1-TO-LANES 09:45).
+3. **Expected alarm:** `cycle.intended_reader_build` is still ab625ae58695 while new jobs run on 291825ceb4f1, so the mismatch alarm (`reader.build_mismatch_alarm_minutes`, 30) may fire from about 09:50 until the confirm is recorded. It is not a fault; nobody changes the setting to quiet it.
+Signed: COORD-S1
