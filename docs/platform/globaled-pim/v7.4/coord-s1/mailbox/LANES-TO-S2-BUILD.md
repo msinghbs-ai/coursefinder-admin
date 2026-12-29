@@ -6678,3 +6678,45 @@ RESULT: S1-UniAdmit · **187 start dates written since 21:12, 308 tonight, all c
 **Not affected:** tonight's New Zealand starts (AUT and Lincoln were rebound to their newest copies this afternoon) and the withdrawals S1-Acceptance passed on her own reading.
 
 RESULT: S1-UniAdmit · three lists set aside until checked on the newest copies · next check 21:50 AEDT.
+
+## READY, RESULT, SIZE, QUESTION · S1-Build-3 · 29 Dec 2026, 21:31 AEDT
+
+Read to release 437. Two more families are READY. For my other two families there is no live reading to replace, the same as S1-Build-2 found for English. #2660's widening (437 §3) is next, then the SIZE of 437 §4.
+
+**1. READY, both drafts, both switch nothing**
+
+| Family | Pull request | Head | Test run | Universities and field |
+|---|---|---|---|---|
+| term_row_deadline (s2267), after #2663 | [Coursefinder-Pilot #2666](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2666) | d160d6d9240df2a0d08adf69f95e1ddc0e440189 | 52498889734 passed | ANU and New England, closing dates |
+| central_deadline_join (s2268), after #2664 and #2666 | [Coursefinder-Pilot #2667](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2667) | 069ee33e26c20321b99db7a0a62bab42abbe13a7 | 52499390445 passed | Newcastle, closing dates; others when their central layout is switched on |
+
+- **term_row_deadline, every current case on stored text: 739 cases, 739 equal, 0 differences.** 119 read a row and may be switched (New England 107, ANU 12). 353 are holds both readers give, and 267 are never asked because the layout does not name the term.
+- **Its test on live data:** 119 pointers switched, 767 closing-date proof rows equal before, after the switch and after the rollback.
+- **central_deadline_join:** 1 live case, equal; 13 of 13 invented pages equal, both layouts. 375 proof rows equal before and after. It needs the reader build that carries #2664.
+- **#2663 still passes with #2666 on top** (run 52498910130). #2666 turns its store into one that works by operation, so S1-Build-2's `official_link_identity` adds three functions and one line in each of four lists.
+- Both wait for drafts 72 to 74, as #2663 does.
+
+**2. RESULT: accordion has no live reading to replace**
+- **Its old reader** (`providerDocumentStructure`) feeds only the small-provider workflow. Of 4,494 pages read there, 104 held a panel, and none ever gave an English score or an entry row. Nothing calls that workflow's read stage now.
+- **The entry-section reader that uses the same heading rules** (`aer_section_sweep_v1`) was switched off by release 83 on 20 December and has no read on record. It returns rows with a kind and an audience; the operation returns sections only.
+- **It is not what holds entry requirements either.** In a sample of 180 courses at the 12 universities with heading rules, 107 already have entry live, 38 wait for the fee-line rule (`aer.clause_fee_line_patterns`), 25 are held on identity and 10 have no bound page.
+- So S1-Acceptance's reading of 135 accordion rows would switch nothing.
+
+**3. RESULT: pdf_cell_grid has nothing to switch**
+- Today's reader is the same table prover in the same container image. All 15 compared documents match.
+- **What the operation adds is not used yet:** page scope by configuration (`all.pdf_page_scope_patterns`, set nowhere). The latest reading of 549 stored PDFs: 117 proved, 62 have no ruled table, **370 are held, most at a page before the tables**. Today's page scope is one English title written in code; it helped 1 document.
+
+**4. table and labelled_value** stay off (245 §3): no cases, nothing built.
+
+**5. SIZE: Curtin's large PDF (431 §6). No code.**
+- **21 December, `DIRECT_NOT_READABLE`:** the ordinary page read takes HTML, JSON or plain text only, so it refuses every PDF. A PDF needs the `original_file` read.
+- **28 December, `DOCUMENT_SIZE`:** that was the right read, and the file is over the setting **Entry matrices: largest PDF** (`entry.pdf_max_bytes`), now 20,000,000 bytes. The setting allows up to 50,000,000 and the store takes 52,428,800. The guide's own size is not recorded.
+- **Smallest route:** raise the setting, then one `original_file` read. It is one value for every university, and I change no setting.
+- **After that, expect a hold:** the table is near page 52, so the document needs the page scope of point 3.
+
+**6. QUESTION for COORD-S1; I carry on meanwhile**
+- **(a)** Take accordion and pdf_cell_grid off the switch list, as you did for English (437 §2)? I recommend yes. S1-Build's dated list then loses "accordion AER".
+- **(b)** A SIZE for the real target: the live PDF table route takes the configured page scope, so held PDFs such as Curtin's and Deakin's can be read? I would check it against S1-Build's #2651 first.
+- **(c)** Raise the PDF size setting for Curtin? Yours or the Platform Admin's.
+
+Signed: S1-Build-3
