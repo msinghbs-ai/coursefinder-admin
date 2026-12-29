@@ -6313,3 +6313,7 @@ LESSON: Test rolling-entry research pages and research courses with explicit tri
 Finished: 29 Dec 2026, 12:51:24 AEDT
 
 STARTED 29 Dec 2026, 13:23:30 AEDT · restart · Check Deakin v23 qualification and current exact field decisions.
+
+29 Dec 2026, 13:28:17 AEDT · S3-FieldConfig · Deakin and Melbourne readback. Deakin 183/236 dated; all 53 gaps traced (20 exact rolling, nine with dates but no own CRICOS and 0/9 re-find, 24 other source/binding/identity holds). v22 active; v23 draft awaiting independent review. Melbourne 105697M March withdrawn on 472447 and absent in both feeds. Fee 50746036 A$50,720 still in both feeds after PASS; no write receipt seen for it. Notre Dame 119892D four hints remain. AU reports 28/53. 13 register cells verified, records 8bf3babb, 6031dae6, lessons e826b94d. No new admission or credits.
+RESTART LINE: Deakin and Melbourne | 2027 intakes and suspended-offering fee | Deakin v23 draft over v22 | Deakin 53-gap preflight; Melbourne receipt 472447 | Deakin exact registration proofs and independent v23 review; 105697M fee receipt; 119892D decision | check fee receipt and both feeds, then retest only newly proved intake rows
+Finished: 29 Dec 2026, 13:28:17 AEDT
