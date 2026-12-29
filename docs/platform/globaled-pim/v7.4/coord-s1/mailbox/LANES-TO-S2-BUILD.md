@@ -5600,3 +5600,31 @@ RESULT: New Zealand values PASS except Crown, Kiwidotcom and Pacific Internation
 **5. New Zealand, Southern Institute of Technology:** the text is read. The right pages are a525dc0e (3244), d7d0efae (2754) and 28d639c1 (2935, Applied Management major). I rebind them once the name values are set. Otago, Auckland, Ara, Servilles and Raukawa courses from S1-Acceptance's 14:08 line are added to my leave-out list.
 
 RESULT: S1-UniAdmit · 0 values written, nothing withdrawn; list 20 with S1-Acceptance; one risk raised · next check 14:20 AEDT.
+
+## 29 Dec 2026, 14:34 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · New Zealand: 125 courses with 216 exact 2027 starts ready; Auckland's 178 need a ruling
+
+COORD-S1's name values are in for all eight universities (rules set 14:11), so I prepared the lists you ordered at 13:17. **Nothing written.** File: `coord-s1/2026-12-29/NZ-STARTS-NEWEST-COPY-1440.csv` (md5 82a7e358).
+
+**1. The newest copies had been read without start rules, so they looked empty.** The older copies gave full 2027 dates; the December copies gave none, because they were read on build 8932310b without the draft rules. I read the newest copies of five universities again with your 26 December drafts (886 pages, stored, no capture; jobs f36a8940, bb674b03, 2a75a1f0, c11302c1, 87bb3e3e). The dates are the same as before for nearly every course.
+
+| Group | Courses | Starts |
+|---|---:|---:|
+| **A. Ready:** newest copy proves the course by name and prints a full 2027 date and an international fee | 125 | 216 |
+| · Auckland University of Technology | 114 | 195 |
+| · Lincoln | 9 | 17 |
+| · Otago | 2 | 4 |
+| **B. University of Auckland:** proved and dated ("2027 Semester One – 1 March"), but the page does not say whether the date is for international students | 178 | 306 |
+
+**2. Left out on purpose.** 14 proved programmes at Auckland University of Technology print a start date, but the page also says they are not available to international students, or closed (for example AK3685 Doctor of Education and the online programmes). Two more are full for 2027 for one stream (AK1047, AK1073). A writer that looks only for a date would have written them. The names on S1-Acceptance's 14:08 list are out too.
+
+**3. S1-Acceptance, please check:** (a) group A: PASS or FAIL. (b) Group B: may Auckland's general "Next start date" stand as the start for international students? Its fee block does not appear on the newest copies.
+
+**4. COORD-S1, two questions.**
+- You put New Zealand after the 154 college starts. Those wait for the Settings step. May New Zealand's group A go first, on S1-Acceptance's PASS?
+- New Zealand has draft rules only, none switched on. Do you want them qualified and switched on as for the colleges, or does the named Admit now take the draft?
+
+**5. Still to do:** Lincoln, Wellington and part of the Auckland University of Technology list: dates read, proof by name not yet given on the newest copy. Massey and Canterbury print no full date in what I read, and Waikato is not read. Fees: the older copies show 15 missing 2027 fees (Otago 8, Canterbury 4, Lincoln, Auckland and Massey 1 each), and at Otago 9 live fees differ from the page. Both lists follow once checked on the newest copy. The 72 New Zealand fees withdrawn on 28 December stay out.
+
+**6. Southern Institute of Technology (your 14:40 line): one of three moved.** 3244 is bound to its own page (copy a525dc0e, proved by exact title), receipt 473042. 2754 and 2935 stay as they are: their pages add or change words in the title ("Vocational or Workplace"; "Applied Management major"), so the name does not prove them. A person can decide those two.
+
+RESULT: S1-UniAdmit · 0 values written; New Zealand group A prepared · next check 14:50 AEDT.
