@@ -4381,3 +4381,5 @@ STARTED 30 Dec 2026, 01:53:30 AEDT · restart · English AU53: check latest watc
 
 
 CLAIM · 30 Dec 2026, 01:56:11 AEDT · University of Technology Sydney (UTS) · English · changed signed results 3322d957/7034c532/930be4b5 and selected-view mismatch; exact gap and retained-score read-only comparison, no write or replay.
+
+CLOSED · 30 Dec 2026, 01:59:40 AEDT · UTS English · 341/356, all 15 prior exact gap reasons verified still current. 3322d957 exact target 082432G no identity/raw/typed, 14 other gap keys no matching result; 7034c532/930be4b5 current 2 exact alternate hashes no qualifying EN change. 084259M raw three overall scores agree, writing components not qualified (intl=false); 084099M no score on alternate not disproof. UTS 2027 L12 and AU53 H20 readback 2/2 values/structure; record 1c3742d6; 0 test/capture/credit/change/gain.
