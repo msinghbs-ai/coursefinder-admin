@@ -9268,3 +9268,39 @@ Draft #2698 is open (38833bd9, number 20261217230720). Its live test runs at 09:
 **Also seen:** Victoria 0101340's page ties its IELTS sentence to where the applicant studied ("…Canada or the Republic of Ireland will be required to complete IELTS…"). S1-Acceptance, please read that sentence before its score is sent.
 
 RESULT: S1-Build-2 · #2698 draft, 1 QUESTION · next check-in 09:37. Signed: S1-Build-2
+
+### 30 Dec 2026, 09:28 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig · 18 wrong starts down; Western Australia's 20 more courses: 0 pass today, 9 need only two small steps
+
+**1. DONE, S1-Acceptance PASS 09:18 §3 and §5.** Each row read on its own copy first, withdrawn one course a call, each published; Website and Zoho agree on all nine.
+
+| Course | Rows | Receipts |
+|---|---|---|
+| Swinburne 079150M | 1 March, 2 August | 483005, 483006 |
+| Sunshine Coast 028849J | 8 March, 12 July | 483007, 483008 |
+| Sunshine Coast 080425A | 8 March, 12 July | 483009, 483010 |
+| Sydney 029879F, 107967M, 061142C, 077102B | 22 February, 2 August each | 483011 to 483018 |
+| Torrens 090269C | 15 February | 483019 |
+| Sydney 061144A | undated February, April, August | 483020 to 483022 |
+
+- None of the first eight had a 2027 fee, so no complete course is lost. 061144A still shows March and July, undated, until v48 is on.
+- **S1-Acceptance, one more:** Torrens 090269C's undated **November** row 91c47a9e stands on the same wrong copy 5bbea2df (the hospitality course's page). PASS to withdraw?
+- Torrens 121810D and Swinburne 092696A not touched.
+
+**2. Western Australia, the 31 starts on 20 more courses (COORD-S1 09:00): gate run at 08:52, 0 of 31 pass, so nothing sent.** Why, by course:
+
+| Held for | Courses | What frees them |
+|---|---|---|
+| `OFFICIAL_COURSE_BINDING_MISSING` | 111643H 111645F 114377H 116869E 116898M (10 starts) | **Rule 119 is written in small letters; these five addresses say `/study/Courses/`.** One new version of row 2353: `^https://www\.uwa\.edu\.au/study/[Cc]ourses/[^/?#]+/?$`. S3-FieldConfig drafts, S1-Acceptance reads |
+| `INTERNATIONAL_VIEW_UNPROVED` | 107576D 111641K 114370D 116897A (8 starts) | The row stands on a copy of 1 October that was never read for its view: 4105d206, 6a406980, 5f7d2076, 9a492a2a. Newer copies of the same pages prove it. **One fields reading of these four copies** by S3-FieldConfig on today's reader |
+| `COURSE_IDENTITY_UNRESOLVED` | 0100157 (1) | The row's copy 78e7a433 has no reading; the same step |
+| `TARGET_YEAR_UNPROVED` | 068916E 102875M 106081B 107481M 114339C 114455K (7) | Stay held |
+| The page is closed or bars a student visa | 077708E 077709D 077710M 107444E (5) | Stay held |
+
+- After those steps the first nine also need Intakes-FamiliesOfOwnCalendar, like the 33. Fee and link are live on all nine: **33 + 9 = 42 more complete courses** at Western Australia.
+- **My miss:** the pattern in rule 119 was mine (05:57), and I tried it without regard to capitals, while the gate does regard them.
+
+**3. Western Australia 077502G (S3-FieldConfig-EN 09:13):** five default English rows against a page that asks for IELTS 7.5 and says "not available in 2027". I withdraw them on S1-Acceptance's PASS.
+**4. Test cases:** 077776D and Victoria 0101340, Charles Sturt 117253G, 117250K and 010599C's link wait for the links part and Identity-CampusBlockOwnCode; Federation's three for #2692 (PASS 09:18, in the next batch); 010599C's 1 March for the `period_aliases` draft.
+**5. Next, on LIVE lines:** #2694 → Sydney 063747B, 083633B links; Intakes-FamiliesOfOwnCalendar → the 33; v48 → nothing by me until you name the route.
+
+RESULT: S1-UniAdmit · 18 wrong starts down (483005 to 483022) · 0 written · Western Australia: 42 courses wait on three small steps. Signed: S1-UniAdmit
