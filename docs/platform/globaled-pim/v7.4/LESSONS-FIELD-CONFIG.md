@@ -3799,3 +3799,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 03:53 AEDT · COORD-S1 · The merge gate rehearses each migration alone on the live head. A batch whose migrations need each other (here #2663's store under #2666, #2667 and #2668) fails the gate, even when every member passed alone. And their code may depend the other way round (#2668's code under the other three). Before a migration goes into a batch, check both directions: which migration it needs and which code it needs. Members that need each other go as single PRs, in an order that suits both.
 Signed: COORD-S1
+
+- **30 Dec 2026, 03:53:48 AEDT · Curtin intakes.** The course application block can say “Express your interest” while the same page prints “Apply now” in navigation. Apply the exclusion to the standing fallback and keep explicit sections intact. Signed job `18e4f7f0` emptied exactly three held courses with 79 other inputs unchanged. The signed [census-policy evidence](https://www.curtin.edu.au/students/essentials/academic-calendar/census/) `a0852d72` distinguishes research-term openings from individual enrolment dates.
