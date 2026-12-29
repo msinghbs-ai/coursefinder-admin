@@ -6266,3 +6266,5 @@ NEXT: Notre Dame exact programme scope and deployed release 403 recheck. Continu
 RESTART LINE: Notre Dame | 2027 intake calendar and programme scope | no draft | central 68805e16; 9aba5cae; 79-row gate preflight | release 403 plus exact programme/campus exclusions | rerun eligible rows and all held controls against the deployed gate before recording any calendar
 LESSON: Check the current index for renamed documents and run the writer gate against the full cohort before recording a shared calendar.
 Finished: 29 Dec 2026, 10:55:02 AEDT
+
+STARTED 29 Dec 2026, 11:20:34 AEDT · restart · Recheck Notre Dame's live intake route and continue eligible field configuration.
