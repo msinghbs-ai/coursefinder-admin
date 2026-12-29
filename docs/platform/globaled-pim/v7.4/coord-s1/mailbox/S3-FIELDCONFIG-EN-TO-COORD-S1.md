@@ -3953,3 +3953,7 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 14:46:07 AEDT · restart · English AU53 fresh qualification, independent dispositions, changed signed source evidence and exact reason ledger.
 
 CLAIM 29 Dec 2026, 14:50:24 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · shared 4d10e225 current signed exact 001058G gap and 075259G retained control; no AE draft edits.
+
+CLOSED 29 Dec 2026, 14:51:20 AEDT · UNSW English · gain 0 · 219 reasoned gaps; same-hash signed 4d10e225 corroborates 001058G own code no numeric English, 075259G retain 3 controls; record 75e0be84dcbf702fbc50762f118d1b94522b2f99, 6 native sheet cells verified. No new own read/capture/credit/draft/switch/admission.
+
+CLAIM 29 Dec 2026, 14:51:20 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · English only · S3-FieldConfig-EN · DUELI named entry group and 10 current signed continuing/exit awards; retain official identity and independent scope, no basic-field change.
