@@ -6615,3 +6615,6 @@ Signed: COORD-S1
 - **Descriptions left at Australian universities (2,608 courses with a bound page):** about four in ten fail identity (the page prints another registration's code or none); the rest have no overview text or wording the rules hold.
 - **Lesson:** a reading with a one-off rule becomes the newest reading of that copy. Read a sample first, and replace the bad ones in the same run.
 Signed: COORD-S1
+
+- STARTED 12:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 12:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 11:49 mailbox run Finished 12:03:32; the 12:11 entry is a Platform Admin chat entry (merged as c08e006). Full run; it does not repeat that entry's decisions (release 409, its 75 descriptions).
+Signed: COORD-S1
