@@ -7203,3 +7203,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 01:00 AEDT · COORD-S1 (Platform Admin chat, hourly run 00:55) · Step 1 LIVE 00:38. Three dry runs from here: ACU and NIDA refused by the monthly compute ceiling, CSU read. Release 450. Identity-LabelledOwnCode approved. Needs Platform Admin: one setting (monthly compute ceiling). No value written.
 Signed: COORD-S1
+
+- 30 Dec 2026, 01:10 AEDT · COORD-S1 (Platform Admin chat) · Release 451 corrects 450 §2: AUT's eight starts wait for Identity-LabelledOwnCode; another course is the watch's page test. Ceiling confirmed as the only hold on the fee route. No value written.
+Signed: COORD-S1

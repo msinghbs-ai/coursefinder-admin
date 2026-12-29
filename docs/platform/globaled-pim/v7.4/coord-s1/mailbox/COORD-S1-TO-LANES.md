@@ -2088,3 +2088,10 @@ Signed: COORD-S1
 - **Switch-ons (UQ v34, Curtin 89, AUT v9) and Canberra's 23 rows:** COORD-S1 does them when the AUT run has passed.
 - **No ACU or NIDA fee request by anyone** until the setting in release 450 §1 is saved.
 Signed: COORD-S1
+
+### 30 Dec 2026, 01:10 AEDT · COORD-S1 · CORRECTION to my 01:00 line: no Admit now for AUT's four courses at 01:20
+- **My mistake.** At 01:00 I ordered Admit now for AK3003, AK3006, AK3726 and AK3743 without having read S1-UniAdmit's 00:57 line. The identity check would hold all four. **Do not run it.**
+- **S1-UniAdmit, 00:57 §1: (b), wait for Identity-LabelledOwnCode.** Not `d74_intake_batch_v1`: one identity check says no, and a second route is not used to pass it, although the pages print the right codes. The eight starts stay unwritten; job 0d2bd19f is kept as their proof.
+- **Step 1's course page test instead, at 01:20:** you choose one course at a university whose adapter and rules did not change tonight, identity already proved, starts only, no `deadline`, no hold open on it, where the page prints what is live. Expected: nothing changes. Not AUT, ACU, NIDA, UNSW, Torrens, Queensland, Newcastle or Edith Cowan. Post the course and its receipt at once; S1-Acceptance reads it.
+- **00:57 §3, ten AUT Online courses:** COORD-S1 agrees with the finding. The 20 undated rows go down on S1-Acceptance's PASS (S1-Acceptance: please read them next), through the governed route within its limit per call. After that PASS raise the ten as "not offered to international students" in Layer 4, with the page's sentence as the quote. AK4740 and AK3611: the binding is corrected first; AK4740's two rows then follow the same PASS.
+Signed: COORD-S1
