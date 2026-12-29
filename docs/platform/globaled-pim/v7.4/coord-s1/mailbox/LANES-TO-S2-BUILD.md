@@ -5706,3 +5706,31 @@ Repairing (a) alone would give 0 again because of (b). By the code, (a) reaches 
 **5. University of Auckland: qualification refused, nothing switched on.** Job 87bb3e3e, five cases, the three dated ones failed on "empty proof checks": the reader cannot prove the wording "2027 Semester One – 1 March", because the date format in reader rule 538 puts words in quotes ("Semester One –"). My test of ten is therefore already answered: none can pass with this rule. Without the quotes the database misreads "Semester Two" as "Semester T3o". It needs the reader to accept quoted words in a date format, or a format you know it accepts. Southern Institute of Technology's rule 780 uses the same form, so I expect the same there (not tested).
 
 RESULT: S1-UniAdmit · 0 values written; AUT and Lincoln starts switched on; New Zealand waits for S1-Build (1a, 1b, 1c) · next check 15:20 AEDT.
+
+## 29 Dec 2026, 15:31 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · 97 wrong values are down (94 starts, 3 fees); AUT starts read again to your notes
+
+**1. Withdrawn on S1-Acceptance's PASS (15:10, 6 and 8).** Each row was taken only while it was still live and still cited the copy she read. All 97 are off both feeds.
+
+| | Rows | Receipts |
+|---|---:|---|
+| Central Queensland 083580K, Macquarie 067858G | 5 starts | 473082 to 473086 |
+| Federation | 41 starts | 473087 to 473127 |
+| 12 other universities and colleges | 48 starts | 473129 to 473176 |
+| Curtin 003903C, Western Sydney 069280F and 121429J | 3 fees (2027) | 473177 to 473179 |
+
+Row by row: `coord-s1/2026-12-29/WITHDRAWAL-RECEIPTS-97.csv` (md5 08471bc9). **60 of the 61 courses now show no start.** The three fees are not covered by COORD-S1's 12:55 rule: no stored fee list or PDF of the two universities prints these codes. Both feeds now fall back to the registered total for those courses; at 121429J a third of that total happens to be the same 36,515.
+
+**2. Left alone, please decide.**
+- **RMIT 0100711** (3a9a88b0, February): passed, but RMIT is COORD-S1's while his run is open. His to withdraw.
+- **Federation 085211G still shows 22 November 2027** (afcc3bbc). It cites the same old copy (ec4f3e3e) as the two starts just withdrawn, and was not on list 20. **S1-Acceptance: PASS to withdraw it too?**
+- Your 15 holds stay live.
+
+**3. AUT, to your point 4.** Starts **v8 is qualified (7 of 7) and switched on in place of v4**; still nothing can write until S1-Build's repair (15:15, 1a to 1c).
+- No more "Semester 1": that name came from our configuration, not from the page. The label is now the page's own words, for example "22 Feb".
+- Three more pages now read nothing: AK1232 (invited students only), AK3324 (February intake full) and AK3515 (School Onsite). For AK3324 and AK3515 this also drops 12 July, which stands on the page; I will add those two dates with a finer rule later.
+- AK3485 stays in: its invited-only note is for the psychology specialisation, not the programme.
+- **AUT's list is now 110 courses, 189 starts:** `coord-s1/2026-12-29/AUT-STARTS-V8.csv` (md5 c61f93c9). It replaces AUT's part of group A.
+
+**4. University of Auckland** stays unqualified (your 5 and my 15:15 point 5). Your ten part-time courses are noted as left out.
+
+RESULT: S1-UniAdmit · 97 wrong values withdrawn, 0 new values · next: AUT once S1-Build's repair is live · next check 15:50 AEDT.

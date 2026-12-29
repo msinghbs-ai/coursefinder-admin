@@ -1,0 +1,98 @@
+receipt,provider,cricos,table,row_id,value,row_now,website_shows,zoho_shows
+473082,Central Queensland University,083580K,course_intakes,33bb4f9b-9474-40b3-8d63-e0bcaeaa0de5,2027-03-08,withdrawn,no,no
+473083,Central Queensland University,083580K,course_intakes,b3917d97-0ff7-4d55-8f50-255c4109de6d,2027-07-12,withdrawn,no,no
+473084,Central Queensland University,083580K,course_intakes,b5d4f682-27d9-40c7-b258-c96a4e9771be,2027-11-08,withdrawn,no,no
+473085,Macquarie University,067858G,course_intakes,4d6c6db0-e27e-4a97-b534-176b2efcb49d,2027-07-26,withdrawn,no,no
+473086,Macquarie University,067858G,course_intakes,f68accf6-325e-46b7-8f10-cab27c94cb2e,2027-02-22,withdrawn,no,no
+473087,Federation University Australia,119305F,course_intakes,1a3f2426-f63f-4a0e-8cda-5d58d57100d4,January,withdrawn,no,no
+473088,Federation University Australia,119306E,course_intakes,a657f77d-ee06-4f71-b4f6-839f2214ef88,January,withdrawn,no,no
+473089,Federation University Australia,119297A,course_intakes,2770a18e-d8cc-410b-8289-8dbc04fd6b08,January,withdrawn,no,no
+473090,Federation University Australia,119314E,course_intakes,ba4a1380-7967-4a27-adb8-5981fd1e33c9,January,withdrawn,no,no
+473091,Federation University Australia,114514D,course_intakes,1b5e4747-4929-4885-a5ed-fca7705139e7,2027-03-01,withdrawn,no,no
+473092,Federation University Australia,114514D,course_intakes,423104e7-4d85-4c5a-8441-d3a4fe70efc7,2027-07-26,withdrawn,no,no
+473093,Federation University Australia,049564D,course_intakes,4429075b-13c7-46d6-9241-16df6e652f1c,2027-03-01,withdrawn,no,no
+473094,Federation University Australia,049564D,course_intakes,a9e286e9-0483-4dd1-964e-61292388ba8d,2027-07-26,withdrawn,no,no
+473095,Federation University Australia,119327M,course_intakes,512ada2f-9f1e-457c-b0a7-74fe4f5b8d1f,January,withdrawn,no,no
+473096,Federation University Australia,119350A,course_intakes,63655234-79a9-471d-b95d-26ab32cdcdb1,January,withdrawn,no,no
+473097,Federation University Australia,119291G,course_intakes,8c9871fd-3e16-44f6-81c9-9727d84f32ea,January,withdrawn,no,no
+473098,Federation University Australia,119361J,course_intakes,d6a7077b-889f-4714-8ba9-116ad63f1399,January,withdrawn,no,no
+473099,Federation University Australia,119292F,course_intakes,f35956a7-aa2b-4342-b8bd-47f8db8162cd,January,withdrawn,no,no
+473100,Federation University Australia,088144A,course_intakes,23414758-3f21-4a2c-8527-799a68df8c4c,2027-03-01,withdrawn,no,no
+473101,Federation University Australia,088144A,course_intakes,3b609723-9e4e-4716-ac90-ebc99fd55b0c,2027-01-25,withdrawn,no,no
+473102,Federation University Australia,088144A,course_intakes,c5c74a88-8abd-4bd6-8c3a-47ec3aede0d6,2027-07-26,withdrawn,no,no
+473103,Federation University Australia,088144A,course_intakes,f03fff58-fcd1-49f9-b9ae-31934396dd61,June,withdrawn,no,no
+473104,Federation University Australia,085211G,course_intakes,40aa20e2-f390-4bd7-96ec-7481bccf50a3,2027-07-26,withdrawn,no,no
+473105,Federation University Australia,085211G,course_intakes,7e4fdbf5-b872-4e53-84a8-0dbfc14c218f,2027-03-01,withdrawn,no,no
+473106,Federation University Australia,119326A,course_intakes,631ca064-4581-4641-a852-a9044ef571f2,January,withdrawn,no,no
+473107,Federation University Australia,033922G,course_intakes,5846ba0a-58cc-48c4-a38e-fbaa7863a72a,January,withdrawn,no,no
+473108,Federation University Australia,115257H,course_intakes,3a6d2671-9712-4cff-9991-c7d94d6b5d3e,2027-03-01,withdrawn,no,no
+473109,Federation University Australia,115257H,course_intakes,b042e34f-88fa-4cf2-b638-c8ad9dc46f43,2027-07-26,withdrawn,no,no
+473110,Federation University Australia,119360K,course_intakes,b51e733a-6dd9-4cf1-84d5-2b9dbbf9e248,January,withdrawn,no,no
+473111,Federation University Australia,119362H,course_intakes,c5b1b1ff-b699-4419-baf7-585735e9c906,January,withdrawn,no,no
+473112,Federation University Australia,119307D,course_intakes,9e41dbae-6c7c-4176-bede-df101a161773,January,withdrawn,no,no
+473113,Federation University Australia,119313F,course_intakes,5caaf7e2-8c57-428a-bb54-d3ab28ded434,January,withdrawn,no,no
+473114,Federation University Australia,119295C,course_intakes,d81027e0-7763-4ce7-bd80-7ca54dfee435,January,withdrawn,no,no
+473115,Federation University Australia,119351M,course_intakes,67072ae6-c443-4568-b7a6-f9591e86c0d2,January,withdrawn,no,no
+473116,Federation University Australia,085617G,course_intakes,001b7abd-b205-4b5a-8280-480cd4f08631,2027-03-01,withdrawn,no,no
+473117,Federation University Australia,085617G,course_intakes,6d85b446-c157-48fd-953a-38498df9a7da,2027-07-26,withdrawn,no,no
+473118,Federation University Australia,085618G,course_intakes,c6f93f56-7b8d-4040-81d6-4071433ea563,2027-03-01,withdrawn,no,no
+473119,Federation University Australia,085618G,course_intakes,fd52867b-19cd-4af4-ba88-08893c48bd25,2027-07-26,withdrawn,no,no
+473120,Federation University Australia,119352K,course_intakes,fa0ad20b-fbed-4881-a827-a0cb7698578a,January,withdrawn,no,no
+473121,Federation University Australia,119290H,course_intakes,f3566259-8e98-4ee3-b263-86f01308ebed,January,withdrawn,no,no
+473122,Federation University Australia,044127K,course_intakes,8c44c063-95f0-428f-a9d7-7bdaa63bac55,January,withdrawn,no,no
+473123,Federation University Australia,102480H,course_intakes,1e92d6b2-e1df-4d15-80a3-2889c89ef2cf,2027-07-26,withdrawn,no,no
+473124,Federation University Australia,102480H,course_intakes,db08d915-70a1-464b-9fbe-60282755f9fa,2027-03-01,withdrawn,no,no
+473125,Federation University Australia,119293E,course_intakes,2b5ddab9-cea6-4e28-aeac-e0337625649a,January,withdrawn,no,no
+473126,Federation University Australia,085619F,course_intakes,881fe8de-026d-41b2-bf7c-ce0a2db3bfd4,2027-03-01,withdrawn,no,no
+473127,Federation University Australia,085619F,course_intakes,f0792824-eeb4-4137-9aa2-5b7f09d010ab,2027-07-26,withdrawn,no,no
+473129,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,102490F,course_intakes,0cd5be00-2667-4574-a1bf-6dadec199349,May,withdrawn,no,no
+473130,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,102490F,course_intakes,c893c936-dbec-48ac-a1df-4ae408410d36,February,withdrawn,no,no
+473131,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,102490F,course_intakes,d34bc128-b5a8-4678-bad1-547f539c1226,2027-05-31,withdrawn,no,no
+473132,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,102490F,course_intakes,fe8aed60-b49f-4fc0-a185-862df8b54a99,2027-02-15,withdrawn,no,no
+473133,"Australian Pacific College, Southern Cross High School, English Unlimited Sydney, English Unlimited Melbourne",117124E,course_intakes,6fd8a2b6-1619-48df-8c0a-42fe2ccfca7a,October,withdrawn,no,no
+473134,"Australian Pacific College, Southern Cross High School, English Unlimited Sydney, English Unlimited Melbourne",117123F,course_intakes,8715381f-dad3-477d-b0ee-d5c4eb052ecb,October,withdrawn,no,no
+473135,University of Wollongong,102889E,course_intakes,17e9398d-8d69-4f56-b2f1-a9d734d231f4,March,withdrawn,no,no
+473136,University of Wollongong,102889E,course_intakes,d9b229fa-8ca2-4d90-9028-32fd1082ff74,July,withdrawn,no,no
+473137,The University of Sydney,054928E,course_intakes,4f4474fd-4193-4fb6-95fa-abfeed263fc0,July,withdrawn,no,no
+473138,The University of Sydney,054928E,course_intakes,d09838a8-a19e-44a0-8289-0b998b8ee7e8,March,withdrawn,no,no
+473139,The University of Melbourne (UniMelb),093585M,course_intakes,4ce5b4ac-b5fc-4d8d-aa5b-f6fe4d6440b7,March,withdrawn,no,no
+473140,"Australian Pacific College, Southern Cross High School, English Unlimited Sydney, English Unlimited Melbourne",106137B,course_intakes,8e7d1957-58ce-4a2d-9583-fef41ea30bdc,October,withdrawn,no,no
+473141,University of Tasmania (UTas),0100553,course_intakes,987ff723-9e4e-401b-9a39-a61862ba4cbc,July,withdrawn,no,no
+473142,University of Tasmania (UTas),0100553,course_intakes,f343dae5-bdb1-4186-889e-2b315f78ae58,February,withdrawn,no,no
+473143,"Australian Pacific College, Southern Cross High School, English Unlimited Sydney, English Unlimited Melbourne",120777H,course_intakes,04a5ec44-2bb1-4d95-a396-33e97a7da344,October,withdrawn,no,no
+473144,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,089932J,course_intakes,7d864430-a2cd-4e10-a5a6-d55cb16fcfe0,September,withdrawn,no,no
+473145,Lead College Pty Ltd,104875F,course_intakes,048d82df-6577-4fc0-935c-43f4b5f4e11b,October,withdrawn,no,no
+473146,Swinburne University of Technology,110206D,course_intakes,63c8b4d6-3b1a-4fc3-85db-6b5ee14b1249,2027-07-05,withdrawn,no,no
+473147,Swinburne University of Technology,110206D,course_intakes,a604af6e-69a7-4387-8298-5a05b9fa879e,February,withdrawn,no,no
+473148,The University of Sydney,068549A,course_intakes,6638be33-c397-4574-a0aa-f841b2965a28,August,withdrawn,no,no
+473149,The University of Sydney,068549A,course_intakes,8acdfe14-7618-46d7-9027-45badb972b9b,February,withdrawn,no,no
+473150,The University of Melbourne (UniMelb),061213D,course_intakes,31d87f79-9b21-4a70-9022-f7596ad95f41,August,withdrawn,no,no
+473151,The University of Melbourne (UniMelb),061213D,course_intakes,b4457b00-59e6-48df-85c7-2a5ac8398c62,February,withdrawn,no,no
+473152,Chisholm Institute,114094H,course_intakes,173bf4ef-b99b-4e8e-afa0-15a9a8cd2a14,July,withdrawn,no,no
+473153,Chisholm Institute,114094H,course_intakes,70a93030-3d77-42cb-a6ed-94c6512d295e,March,withdrawn,no,no
+473154,The University of Melbourne (UniMelb),089647C,course_intakes,b4e243e3-3664-4256-bfe3-70053131880a,July,withdrawn,no,no
+473155,University of Wollongong,094797B,course_intakes,81fda466-6ce2-40ec-aa5f-eec2ab6ff8a2,July,withdrawn,no,no
+473156,University of Wollongong,094797B,course_intakes,c8ca1fa5-d62a-4bbd-b1d4-c8f992816a2f,March,withdrawn,no,no
+473157,Curtin University,003903C,course_intakes,96d37480-576f-4631-9852-7330dc1bc79e,July,withdrawn,no,no
+473158,Curtin University,003903C,course_intakes,ee4beb60-5f84-44ea-aa0a-18777977ab3c,February,withdrawn,no,no
+473159,The University of Melbourne (UniMelb),032293F,course_intakes,cd7768df-1972-447b-961b-cb27079945ef,March,withdrawn,no,no
+473160,The University of Melbourne (UniMelb),032293F,course_intakes,e2c9887c-6f38-455f-8cd3-8aadecde600a,July,withdrawn,no,no
+473161,The University of Melbourne (UniMelb),085430G,course_intakes,adb3149b-c195-42a8-8c4b-974f98b6879b,March,withdrawn,no,no
+473162,"Australian Pacific College, Southern Cross High School, English Unlimited Sydney, English Unlimited Melbourne",120776J,course_intakes,2d5f1621-12cd-45ae-a8f5-596421867c65,October,withdrawn,no,no
+473163,University of Wollongong,069059M,course_intakes,77fbb707-773a-4bdc-98d3-65186fc6f132,July,withdrawn,no,no
+473164,University of Wollongong,069059M,course_intakes,a9312271-5f3e-4c6d-ab5c-c5bcb88a0d56,March,withdrawn,no,no
+473165,"Australian Pacific College, Southern Cross High School, English Unlimited Sydney, English Unlimited Melbourne",115496D,course_intakes,ced22102-24cb-4c81-81c1-e400dbdb6f10,October,withdrawn,no,no
+473166,Alana Kaye College,118627G,course_intakes,4da03eb1-b7fa-4382-8eb8-775f932fa4f6,April,withdrawn,no,no
+473167,Alana Kaye College,118627G,course_intakes,8a3e6c72-45f7-4f39-ad26-4c3269437f36,September,withdrawn,no,no
+473168,Alana Kaye College,118627G,course_intakes,940624f3-3846-4bb2-91d9-59b3dbb89a73,January,withdrawn,no,no
+473169,Alana Kaye College,118627G,course_intakes,bd104491-fea7-4c83-990b-d51a7c535222,July,withdrawn,no,no
+473170,Alana Kaye College,119638G,course_intakes,1dfe658f-ed67-4532-8f39-c6b7fccba22d,April,withdrawn,no,no
+473171,Alana Kaye College,119638G,course_intakes,5c0da7c0-4146-46e6-811a-29e3fe861057,January,withdrawn,no,no
+473172,Alana Kaye College,119638G,course_intakes,a7a11faf-6197-467c-b72a-290f8345acb4,October,withdrawn,no,no
+473173,Alana Kaye College,119638G,course_intakes,ea56d0cb-9bbc-4c24-a88a-8b0146d9e9cf,July,withdrawn,no,no
+473174,Flinders University,080922F,course_intakes,9358b18b-a0bb-4d4f-aaa2-fd4474b3ec29,February,withdrawn,no,no
+473175,University of Wollongong,094794E,course_intakes,82314e5a-32e2-48dd-9649-fbf17f38072b,March,withdrawn,no,no
+473176,University of Wollongong,094794E,course_intakes,dc596458-1a28-4150-ae9e-e543baf7d1c6,July,withdrawn,no,no
+473177,Western Sydney University,121429J,course_fees,eff80339-2ea8-4f53-b451-11cd42bdc71c,36515.00,inactive,no,no
+473178,Western Sydney University,069280F,course_fees,73192090-b5ef-4a78-89c2-f7b3cd63d49f,36515.00,inactive,no,no
+473179,Curtin University,003903C,course_fees,6e0526d0-22b0-45c1-b885-c9a6bb93262a,38200.00,inactive,no,no
