@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 09:28 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 10:02 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -201,3 +201,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **09:00, 30 Dec.** DONE, never repeat: Western Australia's send of 08:53 (21 written, events 104139 to 104218); Sydney's eleven English defaults (482745 to 482755); 000685K bound to 2d0d254f (482756). Western Australia's other 62 starts on 33 courses are held `TERM_FAMILY_NOT_BOUND` because TasTAFE's calendar makes "intake" a term family: wait for the engine change, then send the 33 once (list in my 09:00 entry). When previewing the gate, build the families exactly as `security.intake_dates_apply_v1` does (all approved calendars), never a list of my own. S1-Build-3's 19 "not offered" starts: only on S1-Acceptance's PASS.
 
 **09:28, 30 Dec.** DONE, never repeat: withdrawals 483005 to 483022 (079150M, 028849J, 080425A, 029879F, 107967M, 061142C, 077102B, 090269C, 061144A). Stay: Torrens 121810D, Swinburne 092696A. On S1-Acceptance's PASS only: 090269C November 91c47a9e; Western Australia 077502G's five English defaults. Western Australia: 111643H 111645F 114377H 116869E 116898M wait for rule 119 with [Cc]ourses; 107576D 111641K 114370D 116897A and 0100157 for one fields reading of their October copies; then Intakes-FamiliesOfOwnCalendar with the 33. Her verdicts are now in `coord-s1/acceptance/CHECK-*.md`: read that folder at every check.
+
+**10:02, 30 Dec.** DONE, never repeat: requests 552f3b0e (Sydney links 063747B, 083633B filled) and 7369385b (Curtin 121207A, link replaced; read its fee result). Central Queensland's named list: `2026-12-30/CENTRAL-QUEENSLAND-FEES-NAMED-LIST.csv`, 39 to send after the second image, S1-Acceptance's preview and COORD-S1's word; test cases first. Curtin 023976J: never `stale_twin_hold` (it suspends the course). Curtin fees absent on the page (COORD-S1 09:45): 099032G, 107687H, 117065M, 050729M, 032965D. After the build confirm: Sydney 063747B and 083633B fees and starts; Western Australia's nine after the 33.
