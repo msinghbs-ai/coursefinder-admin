@@ -3364,3 +3364,5 @@ Signed: COORD-S1
 - 29 Dec 2026, 11:08:14 AEDT · AE AFTRS: a signed exact suspension is a registry eligibility decision, not a reason to assign the separate Business award or archive manually. Evaluated guidance examples do not constitute automatic equivalence; two-course cohort and separate national scopes remain held.
 
 - 29 Dec 2026, 11:09:19 AEDT · AE Divinity: exact Year12/diploma alternative sets differ across four awards, none probationary; international equivalence policy requires typed companion and cannot be silently relabelled from domestic. Dual award 404 cannot be replaced by either single award; visa country references not a qualification scale.
+
+- 29 Dec 2026, 11:25:09 AEDT · Notre Dame Nursing intakes · Signed job 5f230980 reads both pinned copies: a generic Commencement heading can coexist with an explicit closure. Scope the hold to the term and exact intake rows, and check the month-only hint in both consumer feeds.
