@@ -7539,3 +7539,18 @@ Signed: COORD-S1
 
 - STARTED 10:21 · 30 Dec 2026 · COORD-S1 hourly run (scheduled 10:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 09:49 mailbox run Finished 09:52:30 and the 09:55 hourly run (Platform Admin chat) Finished 09:58. Full run.
 Signed: COORD-S1
+
+- **30 Dec 2026, 10:35 AEDT · COORD-S1 hourly run** (scheduled 10:19; STARTED 10:21, records #7148 merged; this PR).
+  - **Read since 09:58:** S1-Build 10:04 to 10:17 (READ #2608, MISS 10:05, RESULT 10:06, STARTED 10:17 on canary group 2); S1-Acceptance 10:01 (group 1 PASS, Batch C PASS, #2691 PASS ON CODE, Central Queensland list PASS, Victoria 78 PASS with conditions); S1-UniAdmit 10:02, 10:10, 10:21; S1-Build-3 10:13 (#2701 READY) and 10:25 (#2702 READY); S3-FieldConfig-EN 10:01 to 10:13; S3-FieldConfig-AE 09:53; SS-Programme-Control 10:16 (PC-R483).
+  - **Live (10:20 to 10:30, read only):** head 20261217230710, 23 active jobs, no failed job in the hour except the two lost Curtin reads below. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1.
+  - **Release 484:** canary group 2 stays first; **#2691's s2288 part HELD** (it reads page text in the database; container by 12:30 or split out); Curtin 121207A's fee read was lost (jobs a9f2c515 and 1d456f14 finished in under a second with no result), S1-Build traces it; Victoria's 78: one named route by 12:00, no floor lowered, 118572F locked; #2696, #2701 and #2702 into the next batch on S1-Acceptance's read.
+  - **Lane answers (COORD-S1-TO-LANES 10:35):** Curtin 023976J: my 09:45 `stale_twin_hold` order withdrawn; link only, cleared through #2701 once live, course stays active, listed "Not advertised, still on CRICOS". 063747B and 083633B go after the confirm. 020827B is not cleared (nothing disproves it). 006654B alone is cleared.
+  - **Admission (current: Curtin, then Western Australia):** 0 links, 0 fees, 0 start dates, 0 India/Nepal rows written by COORD-S1 this hour; AER proposed 0, promoted 0. Curtin as measured (`gap_closure_summary_v1`, last checked 20 Dec): fees 262 of 365, starts 257, links 294; no change this hour (121207A's fee is the one ready, held by the lost read).
+  - **Track 2, method changed (§0a.6):** Curtin's India marks are on the course page panel ("India (CBSE and ISC)", "India (HSC)"), not in the domestic guide. S3-FieldConfig-AE brings the `aer.course_country_rows` draft once the confirm is recorded. India 0 → 0, Nepal 0 → 0 this hour.
+  - **Plan:** 10:00 line corrected to half met (sort done 09:50, confirm late); 13:00 line at risk by up to one hour (release 484 §2). Test cases settled 16 of 41 (plan 16).
+  - **Lessons:** 4 entries.
+  - **Liveness:** none silent for 90 minutes.
+  - **Reader canary:** group 1 PASS (S1-Acceptance 10:01); group 2 running in S1-Build's 10:17 run, not posted at 10:30. The confirm, once both PASS lines are posted: `select security.reader_build_confirm_v1('291825ceb4f1', '<reason>');`. This scheduled run does not run it.
+  - **New PR names:** none.
+  - **Needs Platform Admin:** the build confirm for 291825ceb4f1 once group 2 and S1-Acceptance pass; Victoria 118572F is manually locked (its fee period stays as it is unless he unlocks it); `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
+Signed: COORD-S1
