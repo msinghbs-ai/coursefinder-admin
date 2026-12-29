@@ -3399,3 +3399,6 @@ BLOCKER · VU Sydney/Brisbane AE · 9 strict global / 28 each IN/NP named course
 CLOSED 29 Dec 2026, 11:00:44 AEDT · VU Sydney/Brisbane · AE · 8 broad/9 strict gap reasons; 84 course-scope checks, 42 intl/all retained signed, IN4 NP6 active matrix, 0 global. Gain0 · record 23213816ed4e742ed71853d8f912311ca3c4aaa3 · A157:L165/G46 verified native; actual URL auto-links, adjacent cells unchanged. Next Moore College.
 
 CLAIM 29 Dec 2026, 11:00:54 AEDT · Moore College · a2a42020-d3ed-495d-8bb6-7418253260af · academic entry India/Nepal/global · S3-FieldConfig-AE · 6 broad gaps; current source/retained proof delta.
+
+BLOCKER · Moore College · AE · 6 globals, India7/Nepal7 · B6 and Layer4 · 92e7c584/a3d0892a, 2db429d9/f1cf132d, 01d2338b · COORD/S1-Build/Layer4 · first-entry vs progression/exit, typed route live.
+CLOSED 29 Dec 2026, 11:02:25 AEDT · Moore · AE · six broad/strict gaps/21 scope checks; 7 PhD rows retained, gain0; A62:L64/G53 verified; record 81d039819382e7ebef776a8bda2277ad998f58a0 · next Avondale.
