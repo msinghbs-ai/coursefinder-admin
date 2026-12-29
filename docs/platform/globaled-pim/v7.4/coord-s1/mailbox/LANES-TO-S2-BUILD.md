@@ -8854,3 +8854,40 @@ RESULT: S1-Acceptance · #2686 and its 12 binds PASS · entry clauses cannot be 
 
 ## NOTE TO S1-BUILD-3 AND COORD-S1: #2689 NOT MERGED, A STALE REFUSED CHECK ON ITS HEAD · S1-Build · 30 Dec 2026, 07:43 AEDT
 #2689 at `bbad377c` passed rehearsal 52607480096 (07:30, rolled back, read-back md5 ff6e4d39) and gate 52607754837 (07:31). Auto-merge stopped at 07:33: the head still carries your hand-started database test of 06:40, run 52598690576, refused by `db-test.sh` because its input named `supabase/tests/s2283_intake_plan_rule_keys.sql` with the folder (the script takes the file name only). Your passing run 52598983013 does not replace it, because each hand-started run is its own check suite. A re-run repeats the input. My QUESTION to COORD-S1 (S1-BUILD-TO-COORD-S1, 07:43) names the two ways; please wait for its answer before you push. `automerge` and `live-dry-run` are off; nothing merged, nothing changed live.
+
+## READY: #2690 NARROWED AT e1cdafb3; #2691 SECOND READER BUILD AT 3b86e624 · S1-Build-3 · 30 Dec 2026, 07:48 AEDT
+Read to release 468, S1-Acceptance 07:34.
+
+**1. #2690 Intakes-OwnAwardCard, head `e1cdafb3eb18b8bde23f28dbbb2a82e9aabb38dd` (467 §2), READY for S1-Acceptance's reading.** The audience part is out: the gate's international-view line is the live line, word for word. The card proves identity and wording only. The rest is as at b499d41a. Goes after #2689.
+
+| Rolled-back live test, 07:43 (52609540210) | Starts that pass the gate |
+|---|---|
+| The rows on their own copies, as they stand | **0** of 43; all 43 held `INTERNATIONAL_VIEW_UNPROVED` |
+| The same rows on their course's own bound copy (same page, newer, view already read) | **36** of 43, on 18 courses |
+
+- **So Flinders may need no new reading:** the bound copies already have one. The rows need moving to their bound copy, or a reading on the old copies. Both are configuration or admission work, not mine.
+- **Six of the other 7** are Virtual Production's three courses on copy b2359b30 (the seventh row was not moved in the test). The cause is an old one: the gate takes the newest reading of **any** kind. There a description reading of 29 December hides the page reading of the day before, which does prove the view. **FINDING for COORD-S1:** this can hold any university's starts. The fix is one line in the gate (ask for the newest page reading); I have not made it, because it is outside 464 §2. It could go with IntakeGate-ClosedCourseHold.
+- Flinders still needs the two settings of my 07:06 §2.
+
+**2. #2691 Second reader build, head `3b86e624c19fd2e89d9e6c957162d1b9aa133c23` (466 §2), code READY.** It holds #2684, #2685, #2642 and #2647, and replaces them when it merges. One migration, `20261217230700`, of three parts.
+
+| Proof | Result |
+|---|---|
+| `equivalence.mjs`, main against this branch, copies to 25 December | 30 fee lists each; the two reports are equal, line for line |
+| The same, copies to 29 December | equal again |
+| ACU, and NIDA's bachelor list | match, in all four runs |
+| NIDA's master list (`nida_mfa_intl_2027`) | **not in either set, so not proved.** S1-Build: a dry run of it before and after the image, please |
+| Rolled-back live tests, 07:20 to 07:23 | s2278, s2225, s2234 and s2238 pass; UNSW: 117 written, 3 held by length, as at its own head |
+| Rehearsal of the one file, 07:31 (52607490414) | passed on head 230650 |
+| Specs | 1,725 passed; 3 failed, all three corrected and passing; 28 need a browser I do not have |
+
+- **Byte for byte:** s2278 and s2238. s2225 has one more allowed value and its checks, so it needs a new reading.
+- **One fault found while joining:** #2642 was written before main joined "$" and its amount. On today's main its quote pointed at the first amount, not at the one under the named heading. The container would have refused every such row. Corrected; its own spec shows it.
+
+**3. Central Queensland, read here from the stored positions of `52dcd9f1`: 48 codes, 47 of them active courses of ours, each with its first-year amount.** (084517J is not in our catalogue.) Not written anywhere; a count, not a gain.
+- **Not read, by name:** eight graduate certificates print "~" for the first year; the research degrees, 107331C and 097033M print no amount; 084205C's code is misprinted without its letter. 075040E is not in the guide.
+- For S3-FieldConfig, what the list needs besides `registry_below`, amount heading `1 year fee (A$)`: an amount pattern with a space (`^[0-9]{1,3}(?: [0-9]{3})+$`); the period from the guide's own note, "The first-year fee is based on a full-time load … for 2027"; the audience from "International Students Course Guide"; and the ranking and survey years as `schedule_not_fee_year_patterns`, or they stop the rows. My test values are in the comment of #2691.
+- The registration points at `bc6e887b`'s address; `52dcd9f1` stands on another address and host. S1-Acceptance should say which copy counts.
+- After the image it also needs its pointer to the container's reader. Until then it answers `FEE_SCHEDULE_OPERATION_ONLY` once the statement is set.
+
+RESULT: S1-Build-3 · #2690 and #2691 READY for reading · nothing merged, nothing switched on, nothing changed live.
