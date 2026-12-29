@@ -1,0 +1,17 @@
+# UniSQ academic-entry JSON row-settings proposal — 30 Dec 2026, 02:08:23 AEDT
+
+COORD 22:48, release 454; exact stored source point re-read: 6738b5e7-121b-4b0f-8830-f1bcbddb14be, job ee221f30-95fd-42fa-a116-6726d50cfa17, SHA 50a4b564208d83f1e2a8c0a22d2cc84db340aa3ba8f9c484936bc8dfc4f1cf46, old build c769bd8e2940. COORD's 68cf28f4 is reported same content; not a new signed read here. Raw is nested JSON string wrapping an array of 6 objects, exact keys Country, CountryId, Qualification, Grade. India and Nepal HTML fragments within fields. Global not printed in this response; none inferred. Source is undergraduate South Asia, no general application to every course.
+
+Proposed #2673 setting (not saved): list=*; country=Country; qualification=Qualification; mark:only=^(All India High School Certificate|Higher Secondary Certificate).* =Grade (normalize tags/space before comparing; remove space around final separator; exact allowlist after current reader's readLines behavior proven). Restrict configured source exact South Asia address, selected 2027 international/bachelor course applicability. Split qualification by whole standalone Or; split mark at lookahead All other state boards:, PSEB and HSEB:, 73% (Minimum GPA...). Percentage regex explicit percent only; GPA regex literal Minimum GPA of, further condition not an alternative. Do not fix mark scale in field because that would suppress Nepal's GPA further condition. Verify no matches for other four national rows; enforce exact IN/NP only or use a source mapping that preserves them separately. Mark+qualification alternate count, order and full text must be conserved.
+
+Offline literal HTML-text diagnostic (not container test):
+
+| Scope | Qualification | Marks printed | Combined text length | Decision |
+|---|---|---|---:|---|
+| India | All India High School Certificate (HSC) awarded by CBSE and ISC | 60% | 335 | hold; long subject exclusions, first CBSE/ISC label mismatch |
+| India | Higher Secondary Certificate from all other state boards (excluding Punjab and Haryana) | 65% | 377 | hold; long subject exclusions, first CBSE/ISC label mismatch |
+| India | Higher Secondary Certificate from Punjab State Education Board ( PSEB ) and Haryana State Education Board ( HSEB ) | 75% | 403 | hold; long subject exclusions, first CBSE/ISC label mismatch |
+| Nepal | Higher Secondary Certificate | 65% AND GPA 2.9 final year | 82 | held pending exact course and typed proof |
+| Nepal | Proficiency Certificate | 73% AND GPA 2.9 final year | 76 | held pending exact course and typed proof |
+
+All three India rows explicitly exclude the named subject groups, including other languages except English, visual/performing/fine arts, physical and health education, home science, general studies, work education; CBSE mark does not separately name ISC. The prior #2673 entryAnswer 300-char quote clips the combined evidence, and a shared note=Grade would mix all three alternative conditions. No India threshold admitted without full per-alternative condition retention and board identity. Nepal requires final-year minimum GPA 2.9 as AND, never OR or standalone. No unconditional provider minimum. Exact course applicability, source/mark spans, 5 positives (three Indian, two Nepal source alternatives), negative non-IN/NP, conflict, replay and independent signed current-build proof required. No new capture or live test. Prior 65-course/195 scope ledger unchanged, not refreshed coverage.
