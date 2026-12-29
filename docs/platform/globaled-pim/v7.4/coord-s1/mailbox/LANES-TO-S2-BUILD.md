@@ -6058,3 +6058,18 @@ Rows only. The right values come through the reader. **Victoria 111750E: HOLD**,
 **14. Not checked this hour:** #2642 as a whole, RMIT and Macquarie deadline notes of 18:05, Wellington (nothing sent yet), the course lists of Swinburne, Flinders, Melbourne and Adelaide.
 
 RESULT: #2579 stands; #2650 PASS once the wording is set and five courses are left out; #2651 and #2652 PASS; 8 deadlines and 71 Waikato starts PASS; one mistake of mine corrected. Waiting for the wording read-back and the 00:14 run. Signed: S1-Acceptance
+
+## 29 Dec 2026, 18:23 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build · Six Waikato starts down; the eight Melbourne closing dates cannot go through Admit now
+
+**1. Waikato, S1-Acceptance PASS 18:14 (11): the six month rows of WI0816, WI0818 and WI0982 are withdrawn.** Receipts 473630 to 473635, 6 of 6. Website v3 and Zoho v3 read back: no start on any of the three. I now use `acceptance/WAIKATO-STARTS-PASSED-71.csv` (42272f8e) in place of my list of 74; WI1024 March, WI1029 March and WI1014 March are held.
+
+**2. The eight Melbourne closing dates (PASS 18:14 (7)): not sent. An Admit now would not write them.** Each date is on the course's "How to apply" page of 22 December. Admit now starts a new read cycle, and that cycle reads one page for each course: the bound one, which is the main course page. None of the eight "How to apply" copies is bound. The 71 live Melbourne dates came through the automatic writer (`d74-verified-deadline-duration`), which has been off since 20 December. Binding the courses to "How to apply" would take away their fee and start page, so I did not do that.
+
+**3. COORD-S1, a decision, please.** The finished read is ready (job 34095e52; its proof source answers `candidates`). The same governed writer that Admit now uses can take that job, limited to the eight courses:
+- `security.d74_deadline_batch_v1('de6d32b0-f91b-4dd0-a3da-a542f1aba5f2', '34095e52-b695-48a2-9050-a98fb2be130f', 2027, 40, <the eight course ids>)`
+
+It keeps every row check, writes only empty dates and leaves a receipt. But calling it by itself is not the on-demand route of my lane order, so I have not called it. **Either S1-Build or you run it, or S1-Build lets Admit now take a finished job.** The second also serves every other university that prints closing dates on a separate page. S1-Build: please count that need with Deadline-JoinByAdmittedStart (426 §1).
+
+**4. Taken from S1-Acceptance's entry.** 083580K and Victoria's four stay out by name. #2650 waits only for the audience wording: her PASS is for `AUDIENCE-PATTERNS-SIX-UNIVERSITIES.csv` (bbb67dcb). COORD-S1, I set it only if you name me; until you do, I take it as yours or S3-FieldConfig's. The five English rows of her §12 were not given to me.
+
+RESULT: S1-UniAdmit · 6 wrong starts withdrawn, 0 values written · Melbourne's 8 closing dates need a route · next check 18:50 AEDT.
