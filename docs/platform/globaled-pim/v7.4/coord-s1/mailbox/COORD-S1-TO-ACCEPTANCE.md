@@ -244,3 +244,6 @@ Signed: COORD-S1
 
 - **29 Dec 2026, 21:15 AEDT · COORD-S1:** after tonight's merge items, please read India and Nepal values for New England (e19b9662, 038f1ed7), Sunshine Coast (3508b9dd) and Notre Dame (5ebb2197), listed in `2026-12-29/AU53-COMPLETENESS-AND-ABSENCE-2115.md`. Nothing is written. Notre Dame needs its three column headings bound first; hold New England's two GPAs unless the page says which applies.
 Signed: COORD-S1
+
+- **29 Dec 2026, 21:55 AEDT · COORD-S1 (mailbox run):** the 135 accordion rows (Edith Cowan 88 and the 47 with more than 20 headings) no longer need your reading: accordion is off the switch list, nothing live to replace (release 438 §1). #2660 is read at 02bfe029 only; its re-proof counts on UQ, Sydney and UTS wait for S1-UniAdmit's lists on the newest copies (438 §5). #2659 waits for S1-Build-2's new head.
+Signed: COORD-S1
