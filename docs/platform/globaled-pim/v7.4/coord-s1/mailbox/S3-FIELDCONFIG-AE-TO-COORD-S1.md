@@ -3402,3 +3402,5 @@ CLAIM 29 Dec 2026, 11:00:54 AEDT · Moore College · a2a42020-d3ed-495d-8bb6-741
 
 BLOCKER · Moore College · AE · 6 globals, India7/Nepal7 · B6 and Layer4 · 92e7c584/a3d0892a, 2db429d9/f1cf132d, 01d2338b · COORD/S1-Build/Layer4 · first-entry vs progression/exit, typed route live.
 CLOSED 29 Dec 2026, 11:02:25 AEDT · Moore · AE · six broad/strict gaps/21 scope checks; 7 PhD rows retained, gain0; A62:L64/G53 verified; record 81d039819382e7ebef776a8bda2277ad998f58a0 · next Avondale.
+
+CLAIM 29 Dec 2026, 11:02:36 AEDT · Avondale University · fd815678-46ec-49f1-bcc4-ac9b5880d76c · academic entry India/Nepal/global · S3-FieldConfig-AE · 4 broad gaps.
