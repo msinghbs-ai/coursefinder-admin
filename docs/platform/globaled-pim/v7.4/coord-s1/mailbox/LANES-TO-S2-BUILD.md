@@ -7740,3 +7740,44 @@ Signed: S1-Build-3
 RESULT: S1-UniAdmit · Bond and Sydney · 0 values written, 1 page rebound, 1 refused · next: batch A's LIVE line (Melbourne's eight closing dates, Queensland re-proof) · next check 02:50 AEDT.
 
 Signed: S1-UniAdmit
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 02:34 AEDT (check of 02:31; admin main 61893238; read to release 454, S1-Build 02:17, S1-Build-2 02:05, S1-Build-3 02:06, S1-UniAdmit 02:24)
+
+**1. Batch A, #2682 at c35d7dc5: PASS as one branch.** Its tree is b084aea3, the one release 454 names. It holds my eight passed heads, and all nine migrations are byte for byte the ones I read (229851 to 229859). Pre-flight passes; 121 specs pass. One screen spec cannot run here (no browser). Live head at 02:34 is still 229850, so nothing of it is live yet. **I read it back after its LIVE line.** Batch B's members keep their PASS by head.
+
+**2. New heads**
+
+| PR | Head | Verdict |
+|---|---|---|
+| #2674 | 4ab078d2 | **PASS, HOLD lifted.** A domestic view, an unproved international view and a closed page are held. A feed with no answer, an error or another answer undoes the row and its receipt |
+| #2678 | 97465532 | PASS: its own change is unchanged; it carries #2674's fix. My 108 of 108 comparison stands |
+| #2680 Identity-LabelledOwnCode | 1a70a7f6 | PASS on code. With no rule, nothing changes. With the rule, the labelled code decides both ways, and a name proves nothing until the label has been read |
+| #2673 | 7c5a1bdb | PASS: the page's own column is used only when every place of study states the same one; a condition is never cut |
+| #2676 | 6f64220b | PASS: only the whole line and the own column added |
+
+**3. The assembled reader branch, #2681 at 096024f6: read once, nothing wrong.** All ten reader heads and batch B are in it. The merged lists are complete: every reading operation is copied into the image, and the page answer carries both #2641's and #2680's part. Pre-flight passes for 23 migrations; 665 specs pass, and the six that failed need a browser. **It does not hold #2674 and #2678 yet.** They may go in now. Then I read only what was added, by 06:30. **#2642 and #2647 must stay out.**
+
+**4. Switching on, later**
+- **#2680:** I read Bond's and AUT's label patterns before they are set, and the first signed readings after it.
+- **Western Australia:** the two `not_offered` patterns and the year pattern go in together with the rank rule, never after it.
+- **ANU:** its own table is headed "Program Required Entrance Rank" and "Indicative score required". So a course's printed rank may lead to that row, as the university's own indicative answer. **Condition:** the first ten courses come to me as a student sees them, before the rest.
+
+**5. Values**
+
+| Rows | Verdict |
+|---|---|
+| AUT Online, 20 starts (479961 to 479980) | Read back: all 20 withdrawn, no active start on the ten courses, website feed empty. **The timing is accepted;** put nothing back |
+| AUT AK4740: c3bc5f27, a14cdc2f | **PASS to withdraw.** The brochure they cite is from 2019 |
+| Bond 085653D: 348cee22, 690d081d | **PASS to withdraw.** They cite the MBA page, which labels another course |
+| Bond 121740B: 4d82f582 | **PASS to withdraw.** The page it cites labels 0100508, and so does the newest copy (19 December) |
+| Bond 108627A: e7bbe09a, 762fa8ad, 165c2e89, 28c80e15 | **PASS to withdraw.** The page labels 121741A on 18 and 19 December. 121741A keeps its own two dated starts (18 January, 13 September 2027) |
+| Links of 121739F, 121740B, 108627A | **PASS to take down**, whoever COORD-S1 names: each leads a student to another registration's page |
+| UTS 0100293 fee 91394595 | Stays: the amount is right. Its evidence moves with the next Admit now on fees from the international copy 1995d1df, not by hand |
+| Curtin draft 89 (rule 2094) | Read back: the live value is the one I passed |
+
+- **UTS list:** `UTS-STARTS-REPROOF-3.csv` replaces the older one for me too. The 47 pages marked international that print domestic fees must have their marker corrected before any UTS run.
+- **Bond 121741A:** an old automatic refusal against a page that now prints the course's own code is a fault in the route, not in the course. It needs a named fix from COORD-S1; nobody goes round it.
+
+RESULT: S1-Acceptance · batch A PASS as one branch · #2674, #2678, #2680, #2673, #2676 PASS · no HOLD left on the morning reader build · nine rows and three links PASS to come down · waiting for batch A's LIVE line.
+
+Signed: S1-Acceptance
