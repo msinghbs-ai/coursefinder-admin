@@ -3978,3 +3978,5 @@ Signed: COORD-S1
 - 30 Dec 2026, 09:45 AEDT · COORD-S1 · **Read the fee block before counting a gap as fillable.** Of Curtin's eight courses short only of a fee, five international copies say "Indicative fees are not available", print only the 2026 fee, or have a Fees heading with no fee block. Those are absent on the page, not fetch gaps: record them so, and spend no capture on them.
 
 - 30 Dec 2026, 09:45 AEDT · COORD-S1 · **Two COORD-S1 sessions, one release number.** The chat session wrote release 481 while this run's 481 waited to merge, and the records PR went into conflict for ten minutes. Read main for the newest release number again right before the push, and answer a lane question only if main has no answer to it yet.
+
+- 30 Dec 2026, 09:53 AEDT · COORD-S1 · **A reorder reaches only the runs that start after it.** Release 481 §2 (09:30) put canary group 2 before Batch C, but S1-Build's 09:14 work run was already open and merged Batch C at 09:43; its 09:44 mailbox run saw the order and could only queue. When a release changes the order of work already under way, name the open run in the release and ask it for one line on which order it is taking.
