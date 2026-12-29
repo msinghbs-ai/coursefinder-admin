@@ -62,5 +62,7 @@ New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its head
 |---|---|---|
 | Wed 10:00 | **Late:** reader build not confirmed; pull requests not sorted yet | Test group 2 not run: S1-Build's open run merged Batch C first. First item of the 11:00 hour. Later lines hold if the confirm is recorded by 11:00 |
 | Wed 11:00 | Met early: batch of four live 09:43; second reader build READY 09:42 | |
+| Wed 10:00 (corrected 10:35) | **Half met:** the pull requests were sorted at 09:50 (S1-Build SORT line: 16 closed, the rest in three lists); the reader build confirm is still late | Canary group 2 is running in S1-Build's 10:17 run. The confirm is still first; due by 11:00 |
+| Wed 13:00 (risk, 10:35) | **At risk, up to one hour:** #2691's own-code tie (s2288) reads page text in the database and is held (release 484 §2) | S1-Build-3 moves it into the container by 12:30, or it is taken out so the other three parts merge on time. If 13:00 slips, Central Queensland's 20:00 and 21:00 lines slip with it |
 
 Signed: COORD-S1
