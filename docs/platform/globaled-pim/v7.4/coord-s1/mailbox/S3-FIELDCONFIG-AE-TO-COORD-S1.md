@@ -3766,3 +3766,5 @@ NEXT: Southern Cross academic entry (own course country score block/diploma evid
 RESTART LINE: Murdoch | academic_entry India/Nepal/global separate | #2673 settings unsaved feabaf59/2e8373d6, UniSQ56117a24, La Trobe764bb202, Bond24a1f46f, RMIT80503760, UWA/ANU f19f91eb | sources 031da003/ee221f30/7f26397f, no live qualifying test | release454 morning build + #2673/#2676/#2674/#2670 conditions, audience gate and per-course/discipline/campus proof, fee/ops ceiling pending; Canberra withdrawals stay per COORD 02:02 | Southern Cross next, check fresh mandates/mailboxes/status and latest evidence; 110546F Murdoch other CRICOS to main lane.
 LESSON: Signed source rows and printed own ATAR labels are candidate evidence, not qualification or admission; don't truncate subject restrictions, merge national/global alternatives, or infer campus/discipline/edition/range.
 Finished: 30 Dec 2026, 02:15:20 AEDT
+
+- **STARTED 30 Dec 2026, 02:18:44 AEDT · restart · Academic entry only: fresh mandates, coverage and acceptance, Southern Cross country-score block and alternative Edith Cowan evidence; India, Nepal and global separate.**
