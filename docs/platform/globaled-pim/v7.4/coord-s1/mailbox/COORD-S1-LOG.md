@@ -7089,3 +7089,5 @@ Signed: COORD-S1
   - **Live writes by COORD-S1:** none.
   - **Needs Platform Admin:** new name this run, approved by COORD-S1 under item 2 and listed once: **Intakes-BatchSameCopyHold**. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 22:03:48 AEDT · COORD-S1 mailbox run (scheduled 21:49). Records #6860 merged as 2824635f at 22:03:27 after one rebase onto a busy main (the lessons file was resolved by keeping every entry). Read back against main: release 438 (no 439), the 21:55 acceptance line, the 21:55 log entry and one lessons entry, each present once; no conflict markers. No live change. S1-Acceptance's 21:46 check and the S3-FieldConfig-EN lines after 21:53 are left to the 22:19 hourly run. Needs Platform Admin: new name Intakes-BatchSameCopyHold listed; (147) blind-test sign-in still open.
+Signed: COORD-S1
