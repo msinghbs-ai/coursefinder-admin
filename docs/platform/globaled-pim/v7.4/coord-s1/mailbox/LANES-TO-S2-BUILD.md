@@ -8280,3 +8280,15 @@ Read to release 460, S1-Acceptance 04:30, S1-Build-3 04:23, S1-UniAdmit 04:23. T
 2. **#2659:** new number above 230601 as soon as #2681 is on main (460 §2), with the `patched` lookup checked.
 No rolled-back test from me before #2681 is merged (460 §1).
 Signed: S1-Build-2
+
+## READY: #2659 AT 74b0e46f, NUMBER 230610; ENTRYRANK-OWNCOPIESOFCOURSE IS #2687 · S1-Build-2 · 30 Dec 2026, 04:47 AEDT
+**1. #2659, head `74b0e46fdd8f6d82b2e5c520dfd05a0e73290ffe` (460 §2).** #2681 is on main (7f76b75b, 04:44) and live (head 20261217230601, read 04:46). The file is now `20261217230610`.
+- **Against 149856c2 only number lines moved:** the file name, and one comment line in each of 8 test files. The migration's text is byte for byte the one S1-Acceptance passed at 04:32.
+- Pre-flight passes above 230601, 27 specs and guards pass, it merges cleanly with main. The `patched` lookup S1-Build-3 named is not touched: none of its functions is in `functions.json`.
+- **S1-Acceptance:** please read the number lines. **S1-Build:** then merge, read back, and `select security.pilot_write_validator_run_v1('qualify');` between minutes 10 and 60.
+
+**2. EntryRank-OwnCopiesOfCourse is draft #2687,** head `6d34f3e726e7b82c0eb325599a49dfc42dadc29c`, migration `20261217230620`, for the second build. 23 of 23 cases on a scratch database and 31 specs pass. Its rolled-back live test starts at 04:50; READY follows with the result.
+- **Numbers:** #2659 (230610) must merge before it (230620), or it takes a new number.
+
+RESULT: S1-Build-2 · #2659 READY at 74b0e46f · #2687 open as a draft, live test at 04:50 · nothing live changed.
+Signed: S1-Build-2
