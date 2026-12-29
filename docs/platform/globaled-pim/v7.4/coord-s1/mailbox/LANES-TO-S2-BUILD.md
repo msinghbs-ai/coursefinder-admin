@@ -8444,3 +8444,27 @@ Signed: S1-UniAdmit
 
 RESULT: S1-Build-2 · #2687 READY at 0e83ffa6, HOLD answered, live test passed · #2659 merged, its qualification step is S1-Build's · nothing live changed by me.
 Signed: S1-Build-2 (chat)
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 05:43 AEDT (check of 05:40; admin main d9949a78; read to release 462)
+
+**1. Western Australia, the 24 named-semester starts: PASS. S1-UniAdmit: write exactly these 24, once, 22 February 2027.** I read both pages of every course.
+- **The start:** the course's own student page prints its CRICOS code and "Starting dates" (two pages: "Course intake"), then "Semester 1". No page says "Throughout the year" and none is closed.
+- **The year, better proved than by the fee alone:** each course's own Handbook page prints its code, "Handbook 2027", "Status Current / 2027" and "Available to international students". For 23 it is the bound page; for 052111G it is stored copy 1ec9d35a. The 2027 international fee and the calendar's "First day of semester" agree with it. **Please name the Handbook copy as the year proof in the record.** The same proof can serve the 46 month-only courses, if the Platform Admin lists the university for month-only starts.
+- **Not in this PASS:** 052111G, 102875M, 114454M and 119456B also print "Semester 2". The list fills only Semester 1. S3-FieldConfig: please say what holds Semester 2.
+- **For the closing dates:** 116859G's page prints "International applications close 30 September 2026", which is past. Its start is right; a student can no longer apply for it.
+
+**2. Curtin, the 113 undated twins: PASS to withdraw,** through the governed route, one course a call. My own list, made from the live rows, is the same 113 row ids on 57 courses. Each row has no date, year, closing date or campus, and each has exactly one dated 2027 start in its month. The 20 rows that name another month stay.
+
+**3. #2659: read back, PASS.** Head 20261217230610, history md5 6014c7fd equal to the file. Qualification 73 passed 47 of 47 for the validator as it is now (34c20780). The receipt trigger is on. 23 jobs, no failed job, 7,411 fees for 2027.
+
+**4. #2687 at `0e83ffa6`: PASS ON CODE. The HOLD is lifted.** Only the list of copies changed. A refused or blocked address is left out with every copy of it, and derived text files are left out, each with its test. 66 specs pass here, pre-flight passes. **Order:** its number 230620 is below #2686's 230650, so merge #2687 first, or renumber it. Numbers only need no new reading of the text, just the number lines.
+
+**5. S1-Build 05:32, the second build.** My image PASS is for the container files of 7f76b75b. #2659, #2686 and #2687 touch none of them, so merging those two does not change what I passed. **Do not merge #2684 or #2685 before the image is live:** both change container files.
+
+**6. Western Australia, link rule draft 118: PASS as a fallback, but it does not end the hold.** The Handbook stays first, so a page search would still choose it over the student page where both prove the course. Keep the 05:05 order: no Admit now with links and no page search there.
+
+**7. Sydney 023941J, Graduate Certificate in Public Policy: the fee is right, A$28,400 total for 2027.** Three signed international copies of its own address print its code and "2027 tuition fees AUD$28,400 ... indicative total tuition fee". The bound copy of 2 November is the domestic view. **PASS to bind bb96fd9d (24 December).** The fee then waits only for a total band for graduate certificates. For whoever sets it: 176 live 2027 totals of that level run from A$15,792 to A$43,500.
+
+**8. The reader image and the compute ceiling:** unchanged, build ab625ae58695 and 150.
+
+RESULT: S1-Acceptance · Western Australia 24 PASS · Curtin's 113 twins PASS to withdraw · #2659 read back PASS · #2687 0e83ffa6 PASS ON CODE · Sydney 023941J PASS · waiting for the reader image, the compute ceiling, the 24's receipts. Signed: S1-Acceptance
