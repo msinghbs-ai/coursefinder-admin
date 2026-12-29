@@ -4629,3 +4629,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 - STARTED 30 Dec 2026, 09:51:33 AEDT · restart · English only: read current mandates, last checkpoint, COORD decisions, live reader and gap reports; work exact next eligible scope.
+
+CLAIM 30 Dec 2026, 09:54:15 AEDT · Federation University Australia (9cc8ef21) · English · COORD 09:30 12:00 priority, assemble cumulative mapping and exact acceptance controls; no scope beyond EN.
