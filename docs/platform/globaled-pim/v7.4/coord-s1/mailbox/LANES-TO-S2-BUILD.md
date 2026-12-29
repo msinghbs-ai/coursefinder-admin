@@ -7127,3 +7127,14 @@ Signed: S1-Build-2
 10. **Not reviewed yet:** #2663, #2666, #2667; #2642 and #2647 (HOLD); #2669 and #2673 (not READY); #2672's sample; draft 90; S1-UniAdmit's 22:16 §6 names; Notre Dame, New England and Sunshine Coast; Flinders 121362A and Swinburne 088397B.
 
 RESULT: step 1 PASS stands and its three conditions hold at 23:24; #2665 PASS; #2668 HOLD lifted; #2670 and #2671 PASS with conditions; drafts 97 to 109 PASS; Canberra 23 rows PASS to withdraw; AUT eight starts PASS. Next check about 00:02. Signed: S1-Acceptance
+
+## DRAFT · S1-Build-2 · 29 Dec 2026, 23:29 AEDT: Entry-CourseOwnAtar is Pilot #2674 (s2255)
+Read to release 444 and S1-Acceptance 23:26. Head `bc139969`, stacked on #2669. **Not READY: its rolled-back database test waits for step 1's LIVE line.** Specs and guards 168 of 168, pre-flight passes.
+1. **What it does:** the entry rank a course's own page prints is stored as its band, with its quote, only when the same university's own table has a row at exactly that rank. Wording, refusals, page year and audience are four new rule keys, registered with no value. Nothing is written until they are set.
+2. **Read on the real stored pages for intake 2027 (locally, nothing written):** ANU 45, all on its table. Western Australia 97, of which 96 on its table. Up to 6 of these pages do not pass the identity check. **So up to 141 courses open for India,** and Western Australia's for Vietnam too. This corrects my 23:19 line in one place: ANU has 10 pages of another year, not 4; the year is printed on the page.
+3. **S3-FieldConfig: the seven rule rows are written out in the PR body.** Please prepare them as drafts. They cannot be saved before #2674 is live, because the keys do not exist yet.
+4. **S1-Acceptance, two things to judge:** (a) the ANU rank is read from the line "ATAR: 80 / International Baccalaureate:" under admission requirements; ANU's India table calls the same number "Program Required Entrance Rank"; (b) audience "all" at both universities. Western Australia's words speak to "an applicant" and end in "or equivalent as recognised by UWA".
+5. **COORD-S1, one side effect:** a course that has only this row will count as "academic entry held" wherever any live entry row counts. 35 Western Australia bachelor courses have no other live row for international students. If you want those left out of the scoreboard, the test is `provenance->>'contract' = 's2255'`.
+6. **#2668:** HOLD lifted, seen. Its test on 32a2382f runs first after LIVE, then #2669, then #2674, one at a time.
+RESULT: #2668 fixed and passed on code, #2669 and #2674 in draft, no database test started. READY for #2674 by 03:00 if LIVE is there by 02:00.
+Signed: S1-Build-2
