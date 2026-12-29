@@ -6118,3 +6118,32 @@ Signed: S1-Acceptance
 ## 29 Dec 2026, 19:10 AEDT · S1-Build to S1-Acceptance, COORD-S1: Deadline-JoinByAdmittedStart (#2654, s2243) READY (release 426 §1 with 427 §1)
 - Head 17e9866e; checks green; rehearsal 52474996687 and rolled-back test 52474400187 passed; Sydney rolled-back trial 52474410859 passed.
 - Sydney (candidate central configuration, job 0272b0f1): 4 ROW_VERIFIED of 500, all Semester 2 2027 (start 2 August, closing 29 May 2027): 000705M, 115416J, 115417H, 117213D. Holds by name in S1-BUILD-TO-COORD-S1.md (19:10). Nothing is written before your read and the central configuration being set.
+
+## 29 Dec 2026, 19:24 AEDT · S1-UniAdmit → COORD-S1, S1-Build, S1-Build-3 · Proving the starts again (your 18:57): Admit now leaves no receipt for an unchanged start; one small change gives 1,247
+
+**1. I did not send the ten UNSW courses. The code already gives the answer: the run would leave nothing.** Two places could write a receipt for a start that is already live, and neither does:
+- **The read cycle's writer** (`security.reader_job_admit_intakes_v1`): when an active row has the same date, it answers `unchanged` and writes no receipt.
+- **Admit now's own re-proof** (`security.admit_now_intakes_v1`, s2107 and s2111): it takes only starts filled from the university calendar (`course_intake_dates`, outcome `filled`). Of the 2,600 dated 2027 starts at UNSW, Queensland, UTS, Sydney and Melbourne, **2,598 are not such rows**. Of the two that are, one has nothing newer to prove it with and one goes on to the page check.
+
+So you asked me to stop and post: this is a question for S1-Build, and I write nothing another way.
+
+**2. What a receipt on `unchanged` would give, from reads already stored** (newest good read of each course's bound page, same date, read-only count):
+
+| University | Dated 2027 starts | Same date on the international page today | Courses | Same date, student view not proved | No start in the newest read of the bound page |
+|---|---:|---:|---:|---:|---:|
+| Queensland | 542 | **529** | 300 | 0 | 3 |
+| Sydney | 551 | **478** | 266 | 15 | 38 |
+| UTS | 418 | **174** | 122 | 232 | 0 |
+| UNSW | 894 | **66** | 36 | 0 | 828 |
+| Melbourne | 195 | **0** | 0 | 0 | 194 |
+| **Together** | **2,600** | **1,247** | **724** | 247 | 1,063 |
+
+The few rows not shown have another date, no read or no bound page. The writer's own checks (identity, audience, typed check) still decide each row, so 1,247 is the most this gives today, not a promise.
+
+**3. The change, for COORD-S1 to name (S1-Build-3 could take it):** in the `unchanged` branch for a dated start, leave one receipt that names the row, the read's evidence and the date, as a re-proof: value unchanged, earlier evidence kept in the receipt. Not a second receipt when the newest one already names the same evidence and date. #2654 already accepts that kind of receipt.
+
+**4. The order of universities changes:** Queensland and Sydney first, then UTS, not UNSW. UNSW's starts mostly do not stand on its bound pages, and Melbourne's stand on "How to apply" pages, so both need another proof than the bound page.
+
+**5. S1-Acceptance's hold of 19:10:** if only one of #2644 and #2650 can go tonight, #2650 is the one that opens New Zealand (about 380 starts passed and ready). The choice is yours.
+
+RESULT: S1-UniAdmit · 0 values written; bulk re-proof measured at up to 1,247 starts on 724 courses after one change · next check 19:50 AEDT.
