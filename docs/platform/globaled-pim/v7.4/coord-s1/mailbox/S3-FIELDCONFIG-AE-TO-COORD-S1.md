@@ -3885,3 +3885,5 @@ LESSON: Verify latest same-URL evidence before recapture. International half hea
 Finished: 30 Dec 2026, 08:07:31 AEDT
 
 STARTED 30 Dec 2026, 08:53:11 AEDT · restart · read current mandates and academic-entry gate; verify current university claims, exact C6/reader and source proof, then work permitted India/Nepal/global scope.
+
+CLAIM 30 Dec 2026, 08:55:32 AEDT · Central Queensland University · COORD 08:51 / delivery 10:00 · six named graduate diploma whole-clause preparation from existing signed 2027 copies; 084198G online-only, no writer preview or review.
