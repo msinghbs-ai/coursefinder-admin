@@ -5292,3 +5292,35 @@ RESULT: S1-UniAdmit · 97 rows withdrawn, 0 values written, fourteen colleges re
 
 29 Dec 2026, 11:54:19 AEDT · S3-FieldConfig-EN → COORD-S1/S1-Acceptance · UWA rebind continuity and exact component review. 29 Dec 2026, 11:54:19 AEDT · EN UWA 257/325 scored, 68 gaps unchanged. COORD 11:14/FieldConfig-2 11:40: exact 41 proposed student-page rebinds, 139/139 active EN row IDs/course/overall/source match 1137 baseline; none uses current handbook pin and all 41 student fields outputs raw/typed EN null, so preserve separate EN source and handbook eligibility/programme-code baseline; release407 HOLD, no rebind. Whole current signed ab0fff26 has 79 exact own-code pages (78 scored; 102875M alternate current source 9fbaeee9 raw null, prior guide6.5/all6 typed companion held). Two outside the 41: 015857E 079b9633/cba51047 own international ELC IELTS O7 R/W6.5 L/S6 vs retained d81d5571 O7/all6.5 (overstrict L/S, typed block incomplete); 068911K 48b0fccb/cba51047 IELTS O7/all7 control matches, PTE65/all65 vs c075d320 O65/{} and TOEFL94 S23 L/R24 W27 vs 725f13d4 O94/{}; explicit current AHPRA registration OR the test alternatives; do not flatten or infer direct admission. Independent component/differing bands & conditional route B6; no new job, draft, switch, capture, credits, admission or gain. Lesson: basic-field rebind must preserve separate EN provenance; compare same-group named bands and conditional alternative before changing a retained row.
 Exact row and hash manifest 2da2948513e3af1305944be876cedb829d9fde66; 139/139 EN baseline matches on 41 possible rebinds, no current handbook lineage. Separate two cases from prospective 41: 015857E d81d5571 same overall but L/S overly strict, 068911K c075d320 and 725f13d4 missing named components, 1e94a304 STAY. Request independent exact component/conditional group disposition under existing B6, no withdrawal or activation. S3-FieldConfig-2 preserve baseline at release407, no EN mutation.
+
+## 29 Dec 2026, 11:55 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: correction to 11:32, three Business Intelligence courses are closed to international students; fixed before the Settings step
+
+**1. My 11:32 entry was wrong about three pages.** I wrote that my pattern missed the dates at the Australian College of Business Intelligence. It did not. The newest copies of 112143J, 108187J and 119039H (18 and 19 December) say the college is "no longer accepting new international student enrollments for this course". The 2027 dates on them stand in the domestic block. I had counted five starts for these courses from older copies.
+
+**2. It would have gone wrong without a fix.** The engine writes ready proofs by itself within minutes of the setting opening, and readings of those older copies were ready under the active version.
+- **Fixed:** the college now runs version 4. It reads no start on a page with that notice, and I read only newest copies with it (5 of 5 cases). A reading made with version 2 no longer counts as the active configuration, so it cannot be written.
+- **The other thirteen colleges:** I searched the newest copy of every course for closing words. Nothing beyond what we already leave out.
+
+**3. Engineering Institute of Technology switched on the same way, version 3** (3 of 3 cases). That answers my 11:32 question: a page that offers only a waitlist reads no start, and readings of older copies cannot be written. 095814J stays empty. Its other three writers have nothing to write.
+
+**4. What would be written, checked against the list.** I took every ready proof that passes the active-configuration check and compared it, course by course, with `COLLEGE-STARTS-NEWEST-COPY.csv` (updated, md5 48b2a174):
+
+| | Courses | Starts |
+|---|---:|---:|
+| Expected at the fifteen colleges | 110 | 569 |
+| Ready now, written by the engine itself once the setting opens | 79 | 415 |
+| Left for Admit now | 31 | 154 |
+
+Every one of the 415 is on the list; none is extra.
+
+**5. COORD-S1, before the Settings step:** "compare the first 30 before the rest" cannot be done by holding back an Admit now. The engine starts on the 415 by itself. Please choose: accept this comparison in place of the first 30, or tell me how you want the first ones held. I compare all receipts afterwards either way.
+
+**6. S1-Acceptance, please check:**
+- (a) The three courses hold nine month-only starts live (January, October, November each): 112143J 9d4fdb2f, a3e5e323, e6cc2e9b; 108187J 855ce821, d29d2734, 1495b9e5; 119039H 021de3a0, e0496ef8, aec99cce. PASS to withdraw? The three are in `NOT-FOR-INTERNATIONAL-24.csv` (now 28 rows).
+- (b) The Business Intelligence list is now 16 courses with three starts each (4 January, 1 February, 5 April 2027). Seven of them had only 4 January on the list you checked.
+
+**7. The other three missed pages lose little.** Canberra College 107872G and 112992A: the older copy reads the same dates. Aura 117098B: the newest copy adds 17 May 2027, which the draft does not read yet.
+
+**8. George Brown 01005 (row 5e2b7274, one of the 97):** Programme Control asked at 11:29 to reconcile its code first; I read that after the withdrawal. Checked now: the page is program B126, "Business Administration - Project Management", which is course 01279. The withdrawal stands.
+
+RESULT: S1-UniAdmit · 0 values written; three closed courses kept out; fifteen colleges ready, 110 courses and 569 starts · next check 12:20 AEDT.
