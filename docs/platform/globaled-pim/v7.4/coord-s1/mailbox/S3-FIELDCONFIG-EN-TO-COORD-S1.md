@@ -4398,3 +4398,5 @@ Finished: 30 Dec 2026, 02:03:39 AEDT
 
 
 STARTED 30 Dec 2026, 02:53:49 AEDT · restart · English AU53: re-read live mandates, review independent decisions and changed signed evidence, run both coverage reports and continue exact English gap order.
+
+CLAIM · 30 Dec 2026, 02:56:50 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · English · S3-FieldConfig-EN; new exact signed intake companion jobs ce16d931/d552f1aa, EN evidence delta only; no new intake action or bulk read while cron39 guard.
