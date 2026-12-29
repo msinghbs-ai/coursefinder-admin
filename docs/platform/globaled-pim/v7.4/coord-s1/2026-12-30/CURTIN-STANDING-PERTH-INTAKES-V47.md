@@ -37,3 +37,9 @@ S1-Acceptance 04:30 §1 independently passed the exact v48 condition and the 72-
 S1-UniAdmit sent starts-only request `63fbe8b3-ef52-4596-a285-89a9a1bdcd95` on v49. It contains all 72 approved manifest courses plus 0100978, separately approved by S1-Acceptance 04:30 §1. The original three holds are outside the request. Checked all 72 rebind receipts: 70 exact manifest copies, and two reproducible replacements on the same URLs. 121383G (481746) uses newer `e5674c6b`; 121384F (481747) uses newer `2b264f3e`. Both exact new hashes are signed, both keep 15 February and 19 July 2027 with matching international edition and quote.
 
 Read job `7fdc3f36-9b6b-4e9e-9123-2a805a23b7bc` completed 323/323. The 72 submitted rebinds produced their expected 141 dates; approved 0100978 produced the two named research-term openings, 1 January and 1 July. Only those 73 courses are in the write request. Counts remain reader output until the writer receipts and both consumer checks land.
+
+## 30 Dec 2026, 05:02:12 AEDT · Publication verified
+
+30 Dec 2026, 05:02:12 AEDT · Curtin v49 request 63fbe8b3. 143 dated insert receipts (481828–481970) for all 73 approved courses. Both v3 feeds match the canonical dated list for all 73. Dated courses 184→257/365 (108 gaps); link, 2027 fee and date complete 176→249. 111 undated placeholders remain in this cohort. Writer receipts and both feeds verified while the request wrapper still reports running. No replay.
+
+The match compares all dates on each course in the approved request against both API v3 consumer outputs. The three held codes were excluded. Wrapper status is separate from the individual dated-insert receipts. Preserve a follow-up for the existing undated placeholders through the normal reviewed route.
