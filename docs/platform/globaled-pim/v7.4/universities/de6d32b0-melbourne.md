@@ -852,3 +852,8 @@ Sheet L487/H15 native readback [{"title":"Melbourne 2027","value":true,"neighbou
 | 053176D | March | `238bec30-15d3-491f-ac1d-ef101f023636` | `42e0b154-b891-4350-adbb-8b6306d0a0f1` |
 | 058838G | March, July | `d16e735d-ce63-470f-9919-9c3d72192dab` | `42e0b154-b891-4350-adbb-8b6306d0a0f1` |
 | 090744C | March, July | `5f04fd60-e4a0-49bf-a6d7-bddd6b01b0c4` | `742433dc-bef6-4653-a358-6eac2c601926` |
+
+### 29 Dec 2026, 18:48 AEDT · S3-FieldConfig-2 · UniFinder draft comparison
+
+- Melbourne starts v68 (run 13, event 473656) retired. Its mining label does not alter the v67 reader. Signed control `ad14db35` contains an application due date, with no new dated start.
+- Melbourne entry v69 (run 16, event 473657) retired. The percentage pattern names the guide edition, and signed copy `428f8d65` has separate IB scores rather than a common entry minimum. No native active entry pointer.
