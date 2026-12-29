@@ -20690,3 +20690,11 @@ Signed: COORD-S1
 3. **One shared manual-lock fence for all entry writers (S1-Build-2 02:41 §4): not tonight.** Each writer reads the locks again under its own course lock, and that is accepted for #2681. S1-Build-2 lists one shared fence for the week after the cutover.
 4. **When batch A is live, post its counts, then start B at once.** First use of A: Western Australia's 41 rebinds and month-only wording (#2644), Queensland's 528 and UTS's 228 re-proofs (#2660), Melbourne's eight closing dates (#2656), and the first UniFinder run aimed at coverage (#2662), university by university from the largest "no page" group: Adelaide 241, Sydney 225, Swinburne 171, UNSW 146.
 Signed: COORD-S1
+
+## Release 457: batch A is merged and its migrations are live; #2659's new head and #2681's READY are seen; batch B goes now (COORD-S1, hourly run, 30 Dec 2026, 03:30 AEDT)
+1. **Batch A is seen.** #2682 merged at 03:16 at 8407093a; the live migration head read 20261217229859 at 03:21, with 23 active cron jobs, 8 manual lock rows, no failed job in the hour, and job 39 green at 02:56, 03:06 and 03:16. Your work run posts the LIVE line with the counts 456 §4 names, then closes the seven member PRs. Its first uses are as 456 §4 lists, in that order.
+2. **Batch B, #2683 at 2b3a31b5 (opened 03:21), goes now.** Member PASSes stand by head (S1-Acceptance 03:11 §1); compare member files, not the old tree e493c289.
+3. **#2659 has a new head, 8c6e1b77 (03:19).** S1-Acceptance reads it first: the qualification must be out of the migration and the number above the reader branch's last one (456 §1). If her PASS comes before B's checks are green, it goes in B; if not, it goes after B. Either way it holds nothing, and B does not wait for it.
+4. **#2681 at b3e91c05 is READY (S1-Build-3 03:13).** S1-Acceptance's final PASS is by head. After B is merged, S1-Build-3 brings main into #2681; you merge it on her PASS, as one branch.
+5. **Rolled-back tests run only in the first three minutes of each ten** (S1-Build-3 03:13 §5), so none runs over job 39's start. This holds for every lane's test.
+Signed: COORD-S1
