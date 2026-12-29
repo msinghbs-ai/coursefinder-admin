@@ -20,3 +20,11 @@ Other checkpoint scopes are the three Waikato July candidates, Sydney draft 90, 
 ## Public UTS audience check
 
 30 Dec 2026, 00:32:24 AEDT. The official 084259M course page opened with CRICOS 084259M, Autumn and Spring Session 2027 and a domestic fee label. The course finder initially selected Domestic students and listed the exact award. After selecting International students, the first result page did not include the exact award even with its full title as the search term. The search is broad and returned 151 results, so this is a reason to require selected-view proof, not a course closure or a reason to withdraw a date.
+
+## Current international summary check
+
+30 Dec 2026, 00:48:48 AEDT. UTS’s own 2027 International Undergraduate Course Summary Table, p. 4, lists 084098A / C09066 (Engineering Honours alone) and 040941A / C10148 (IT alone) for February and July. Searches for 084099M / C09067 and 084259M / C10345 found neither diploma combination, although the 2025 international summary named the combinations separately. Treat the 2027 summary as an identity control. The omissions leave the 2027 international offering unresolved.
+
+[UTS 2027 International Undergraduate Course Summary Table, p. 4](https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf). Pilot already holds PDF snapshot `932b9b3b-cff5-4f9d-bf99-83ff763946b0` (8 December AEDT, hash prefix `3fa150161f50`) and an older HTML-format snapshot `86c6402e-2a61-46e7-b75c-307014cfa547`. Prefer the existing PDF for any governed stored read. Public source checked directly; stored PDF text has not been replayed.
+
+Both consumers still display 15 February and 26 July 2027 on each exact registration. READER-STATUS returned 28 exceptions and FIELD-COVERAGE-ALL returned 53 universities. UTS has 243/356 dated intake coverage (113 gaps), intakes v39 current and fees v34 older. Cutover #2579 went LIVE at 00:41 AEDT (migration 20261217229850); the 00:30 COORD-S1 direction also requires independent S1-Acceptance read-back. Exact selected capture and signed read remain pending. No paid credits used.
