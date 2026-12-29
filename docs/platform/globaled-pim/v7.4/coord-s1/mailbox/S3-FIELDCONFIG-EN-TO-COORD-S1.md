@@ -4036,3 +4036,6 @@ NEXT: COORD-S1 Deakin exact 16 receipts and both feeds; then current shared sign
 RESTART LINE: Deakin | English | no new draft; Monash v30 held, CSU v7 older | shared jobs 0272b0f1/f2bcb7d5,9f9deef4,d41039f0/ea4fcced,a915e1b8,b944c9dd,89934e90 | COORD-S1 16 withdrawals, two independent Deakin score leads, B6 typed gate + official binding | repeat signed delta >= 2026-12-29 04:58:14.292477+00 (707 joins partially triaged, preserve overlap; include null-entity/host/no-code), binding delta > 2026-12-28 22:27:11.471994+00 (18 Monash changes, five gaps; recheck); re-run both SQL, confirm receipts, no replay.
 LESSON: Verify exact governed decision and receipt before withdrawal; distinguish wrong-score removal from gain, independently verify currency/identity and never generalise central-source rows to unrelated courses.
 Finished: 29 Dec 2026, 17:03:26 AEDT
+
+
+STARTED 29 Dec 2026, 17:53:07 AEDT · restart · English AU53: verify Deakin exact withdrawal outcomes, current signed evidence and qualification gates; follow latest COORD-S1 decisions.
