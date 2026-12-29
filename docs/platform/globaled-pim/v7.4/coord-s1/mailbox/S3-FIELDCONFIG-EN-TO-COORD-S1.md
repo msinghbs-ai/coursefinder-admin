@@ -3896,3 +3896,5 @@ CLOSED 29 Dec 2026, 12:57:57 AEDT · UWA English · 68 prior exact gaps remain r
 CLAIM 29 Dec 2026, 12:58:00 AEDT · S3-FieldConfig-EN · Victoria University Melbourne · English only · independent HOLD person on 116634B, exact live readback, preserve provenance and registration.
 
 CLOSED 29 Dec 2026, 12:58:36 AEDT · Victoria University Melbourne English · 35 prior gaps reasoned, 116634B independent HOLD person confirmed; active ab6f3d00, old source and selected binding unchanged. No rebind/withdrawal/new citation. L12/H14 verified. No new page/capture/credit/activation/admission/gain. 06e4759055a724d1cb603ca03a013e655bb73713.
+
+CLAIM 29 Dec 2026, 12:59:09 AEDT · S3-FieldConfig-EN · University of Melbourne · English only · largest signalled changed-gap cohort: stored 2fe63da6 closure text, compare exact 2027 versus old-edition and retained score; no eligibility decision.
