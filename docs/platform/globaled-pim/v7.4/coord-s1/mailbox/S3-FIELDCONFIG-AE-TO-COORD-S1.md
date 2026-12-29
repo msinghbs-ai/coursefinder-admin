@@ -3621,3 +3621,5 @@ NEXT: Western Sydney University, academic entry (173 broad gaps); check changed 
 RESTART LINE: La Trobe University | academic entry India/Nepal/global | no qualified draft | UOW 3cc83649/bc839b8b/56ec1bee, La Trobe b28e11d4/3c43e45e/11e37101, changed 106768D f7a72e0c | B6 #2632 typed country/compound writer, C6 heading/footnote/fee guards, independent qualification and exact scope; both sheet readbacks VERIFIED | claim Western Sydney next (173 broad), then live order.
 LESSON: Exact current raw removes read gaps but not rule/typed proof gaps; preserve PG duration/AND–OR and transfer-only scope, distinct subject prerequisites, country selector/rank and campus.
 Finished: 29 Dec 2026, 19:08:26 AEDT
+
+STARTED 29 Dec 2026, 19:49:20 AEDT · restart · fresh mandates, reader status and academic-entry gap reconciliation from the durable restart line (India/Nepal/global).
