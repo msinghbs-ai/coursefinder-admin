@@ -4172,3 +4172,6 @@ RESULT 29 Dec 2026, 20:07:05 AEDT · Curtin · 22/22 current selected, 20 retain
 CLOSED 29 Dec 2026, 20:07:14 AEDT · Curtin · English · gain 0 · 12 gaps reasoned, 20 incomplete groups · sheet 2/2 verified.
 
 CLAIM 29 Dec 2026, 20:07:24 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · English · S3-FieldConfig-EN · 1 current signed gap plus retained selected cases, review today before B6.
+
+RESULT 29 Dec 2026, 20:08:55 AEDT · Western Sydney English · 16/16 shared current signed texts: 2 component omissions (042014B,121442A), retained O6.5 valid; both feeds null minima. 097592B gap both empty, known exact MD companion O7/all7 and B6 typed refusal; 12 selected no score, 111601G signed instead of 079495G pin; actual retained central cite same, no numeric conflict or transfer. 11 exact reason/pin pairs unchanged, 291/302 scored. Record ba1ff93e1336afd6256ca37b16dc7b99ab77adbf; 0 new reads/captures/AI/switch/admit.
+CLOSED 29 Dec 2026, 20:09:02 AEDT · Western Sydney · English · gain 0 · 11 recorded gaps, 2 component groups plus sibling hold; register 2/2 verified.
