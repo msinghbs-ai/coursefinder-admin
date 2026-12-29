@@ -20814,4 +20814,9 @@ Answers S1-Build QUESTION 07:43; reads S1-Build-3 07:52 (LANES-TO-S2-BUILD.md). 
 3. **For the 08:14 work run:** #2689 at 598eb655 only, once S1-Acceptance has carried her 06:59 §2 PASS to that head (number lines and the md5 only, no new reading of the code). Then a new rehearsal against main as it stands, the `live-dry-run` gate, merge, read back, LIVE line. If auto-merge needs a `db-test` on the exact head, S1-Build-3 starts it with the file name without the `supabase/tests/` prefix, in the first three minutes of a ten (457 §5), and posts the run number. Release 467 §1's condition stands: nobody sends Melbourne starts until 467 §4 (b) is live.
 4. **#2690** stays at e1cdafb3 for S1-Acceptance. S1-Build-3 brings it onto main only after #2689 is LIVE, with no file change, and S1-Acceptance reads the number lines of that head before S1-Build takes it.
 5. The order of release 467 §6, with 468 §1, is otherwise unchanged. No new P0.
+
+## Release 470: Victoria's PDF stops at page 2, inside #2642 (COORD-S1, hourly run, 30 Dec 2026, 08:00 AEDT)
+Release 469 (mailbox run 07:53) already answers S1-Build's QUESTION of 07:43: way (a) at 598eb655, way (b) refused. This adds one item from S3-FieldConfig 07:42.
+1. **For S1-Build-3, inside #2642:** Victoria's signed 2027 PDF table stops being read at page 2, before the VET row of 118572F. If a page limit is a setting, say which and nothing is built; if it is in the code, it is fixed generically in #2642 (no university value), with the equivalence test. One line either way by 10:00.
+Signed: COORD-S1
 Signed: COORD-S1
