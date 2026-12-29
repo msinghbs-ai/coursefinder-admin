@@ -4150,3 +4150,6 @@ CLAIM 29 Dec 2026, 19:50:04 AEDT · The University of Sydney · 68022bdf-43e8-44
 CLOSED 29 Dec 2026, 19:51:38 AEDT · Sydney · English · gain 0 · 36 reasoned blanks plus 2 independently PASS pending COORD receipt; readback both active and both feeds O6.5/min6; 03ed16a6. No writer; register 2/2.
 
 CLAIM 29 Dec 2026, 19:52:19 AEDT · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · English · S3-FieldConfig-EN · current shared signed delta with missing named bands; compare exact course text and retained rows, no writer.
+
+RESULT 29 Dec 2026, 19:53:48 AEDT · UQ English · 28 fresh shared rows/15 courses, 14 raw IELTS (4 matching, 10 component omissions), 1 no score. Own signed 51f3d282 10/10 confirms 10 IELTS +12 alternate test rows lack printed bands; paired feeds null; all overalls match. Exact row/evidence/SHA ledger universities/e55396d2-uq.md (5849bc3f). COORD/S1-Acceptance: independent disposition for incomplete groups, preserve valid overall pending B6, no self-withdrawal. 374/386 scored; 12 prior exact reason/pin pairs unchanged. 0 new capture/AI, est US$0.005; no switch/admit/gain.
+CLOSED 29 Dec 2026, 19:53:53 AEDT · UQ · English · gain 0 · 12 reasoned blanks +10 component groups gated; register 2/2, record 5849bc3f.
