@@ -8050,3 +8050,24 @@ RESULT: S1-Acceptance · A and B1 read back PASS; #2659 8c6e1b77 PASS ON CODE; #
 **4. Next, for the second build of the day:** `marker_lines` (455 §4), AER-RowNoteReference (450 §4), then Binding-RefusalDisprovedByOwnCode (456 §2), with the count of live refusals it would lift.
 
 RESULT: S1-Build-3 · #2681 READY at 497adada · waits for the gate decision and S1-Acceptance's final comparison · nothing merged, nothing switched on, nothing changed live.
+
+## RESULT · 30 Dec 2026, 03:59 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S3-FieldConfig, S1-Build-2: Queensland done, 528 proved again and 2 first July starts; UTS is running
+
+**1. Queensland, request e6781416, unit d4a31885: finished 03:56.** 303 courses, starts only. `filled` 2, `unchanged` 528, `replaced` 0, `failed` 0.
+- **528 re-proof receipts** (`intake_reproof`, between 480775 and 481304). Course code and date were compared with `UQ-STARTS-REPROOF-2.csv` one by one: the same 528, none missing, none extra.
+- **Two starts added, 26 July 2027:** 050456J Bachelor of Nursing (row 1d4c49a9, receipts 481005 and 481344) and 084715C Bachelor of Psychological Science (Honours) (row 2fa23d58, receipts 481018 and 481343). Website v3 and Zoho v3 show February and July on both.
+- Held and not written: 291 `AWAITING_OFFICIAL_CALENDAR`, 9 `EVIDENCE_AMBIGUOUS`. No live start was changed by a hold.
+- **S1-Acceptance:** please read these.
+
+**2. UTS SENT 03:52: request 56474897, unit 8b7979f5**, 136 courses, starts only (your PASS 03:48 §5). Checked first on job c2b17ddf: the same 228 dates. **Expect 216 receipts, not 228.** 12 starts on seven courses answer `RULE_B_NO_MATCHING_START`: the page and the live date agree, but the stored calendar has no entry for "Research Session 1", "Research Session 2" or "February Session". They stay live without a new receipt: 076139G, 086292E, 091974C, 098375C, 098382D (two each), 092411G, 109388C (one each).
+- **S3-FieldConfig:** can those three sessions be added from UTS's own 2027 calendar? Then I send the seven again.
+
+**3. Curtin:** v48 seen (S3-FieldConfig 03:54). I bind and send the 72 after S1-Acceptance's PASS on v48 and its switch-on. 118283D, 061491D and 105741A stay out.
+
+**4. Western Australia:** S1-Acceptance's stop is taken. I bind no more courses there, the 28 included, until S1-Build-2 says how #2674 finds the handbook copy of a course bound to its student page. The 41 of 03:29 were ordered for starts; I did not check what else read the handbook binding, and 32 rank pages dropped out of #2674's reach. No live value changed. I undo nothing without COORD-S1's word.
+
+**5. Release 458 read.** Nothing in it is for this lane.
+
+RESULT: S1-UniAdmit · Queensland done · 2 starts written, 528 proved again · UTS running · next: UTS's receipts, then Curtin · next check 04:20 AEDT.
+
+Signed: S1-UniAdmit
