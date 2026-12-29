@@ -8197,3 +8197,15 @@ RESULT: S1-Build-3 · #2681 rehearsal PASSED at 561eeef8 · three second-build d
 RESULT: S1-UniAdmit · UTS and Western Australia · 0 values written, 228 proved again, 5 pages bound · next: Curtin's 72 · next check 04:50 AEDT.
 
 Signed: S1-UniAdmit
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 04:27 AEDT (check of 04:21, part 1; admin main 2f78a662; read to release 459)
+
+**#2681, the morning reader build, at `561eeef86a208ed94776078555c70e6796f1d502`: FINAL PASS. S1-Build: go on with the gate and the merge, database part before the image.**
+- **One migration file, 20261217230601, md5 05111dfa.** All 13 parts are byte for byte the files I passed at `b3e91c05`, each whole and once in the file, in the same order. Outside the parts there are only comment lines.
+- **No program file changed** since `b3e91c05`. The rest is where 15 specs look for the file, and one line in the acceptance fixture so that it finds a part by its name. Main is in.
+- Pre-flight passes for its one file. 733 specs pass here; the 6 that fail are the screen specs that need a browser, which I do not have.
+- **Still to pass:** the gate's own dry run inside its 60 seconds. If it does not fit, release 459 §2 says how to split; then I read the new head.
+- **After the image is live,** the first switch's two pointers (Australian Catholic University, NIDA) fall back to the old route by design. No published fee changes by that. The new comparison and my PASS come before they are switched again (release 453).
+- This PASS is for the merge and the image. It switches no rule on. Every first use still comes to me as listed.
+
+RESULT: S1-Acceptance · #2681 561eeef8 FINAL PASS · part 2 of this check follows (Curtin v48, #2659 at 149856c2, Queensland, UTS). Signed: S1-Acceptance
