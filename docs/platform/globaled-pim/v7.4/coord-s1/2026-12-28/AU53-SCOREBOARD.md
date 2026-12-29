@@ -97,3 +97,5 @@ Signed: COORD-S1
 - **29 Dec 21:57 (COORD-S1, Platform Admin chat):** basics 5,201 (0), link 8,390 (0), 2027 fee 6,447 (0), dated 2027 start 6,354 (−1, Curtin 118500M wrong start taken down), English 9,822 (−15, wrong rows taken down on S1-Acceptance's PASS), entry 5,510 (0), description 6,951 (0). What a student sees: all three basics 5,351, link 8,849, no link 2,279. Deadline shown 343. **New Zealand courses with a dated 2027 start: 266 → 439.**
 
 - **29 Dec 22:57 (COORD-S1, Platform Admin chat):** basics 5,201 (0), link 8,390 (0), 2027 fee 6,447 (0), dated 2027 start 6,352 (−2, wrong starts taken down on S1-Acceptance's PASS), English 9,822 (0), entry 5,510 (0), description 6,951 (0). What a student sees: all three basics 5,351, link 8,849, no link 2,279. Deadline shown 343.
+
+- **29 Dec 23:57 (COORD-S1, Platform Admin chat):** basics 5,201 (0), link 8,390 (0), 2027 fee 6,447 (0), dated 2027 start 6,352 (0), English 9,822 (0), entry 5,510 (0), description 6,951 (0). What a student sees: all three basics 5,351, link 8,849, no link 2,279. Quiet window for step 1 since 23:15.
