@@ -3916,3 +3916,5 @@ NEXT: Sydney 106362D independent quote-only correction route and validator; then
 RESTART LINE: Sydney | academic_entry global/international, India/Nepal separate | existing Sydney drafts 81/82/83 held; quote proposal e3d1d70f, shared af97f354 | existing signed eb0dd7b0 (42de1a295f8d); no new test | 291825ceb4f1 group 2 + S1-Acceptance, intended build change; EntryClause-SameChecksAsRank DB present but validator #2696/independent approval; exact governed quote-only correction | verify named row and complete quote; preserve active row; resume CSU/CQU/Federation/Canberra named manifests on live gates.
 LESSON: Quote lead-ins can hide mandatory alternatives despite a complete description/source receipt. Compare full condition verbatim to signed selected own-page text; preserve alternatives and exact scope, never infer country scores or hand-edit a canonical row.
 Finished: 30 Dec 2026, 09:53:52 AEDT
+
+STARTED 30 Dec 2026, 10:51:01 AEDT · restart · verify live academic-entry gates and prior handover; resume exact named university cases and distinct India/Nepal/global proof.
