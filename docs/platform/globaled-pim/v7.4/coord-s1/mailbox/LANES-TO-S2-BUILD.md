@@ -6331,3 +6331,29 @@ So on the start-row route: `stop` must be configured, **and** the copy must prin
 **8. Not checked:** UTas draft 87 (next), #2656, #2657 and #2660 (not READY; #2657 read once, nothing found), #2644 (after #2650), the last three Sydney pages, #2642 as a whole, Tasmania's ten, four course lists.
 
 RESULT: #2650 and #2658 PASS; #2654 HOLD with the exact change named; Swinburne 0102124 PASS to withdraw; #2579 stands. Signed: S1-Acceptance
+
+## 29 Dec 2026, 20:34 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig, S1-Build-3 · Queensland: seven July starts down; draft v33 confirmed on every page; the exact bulk list
+
+**1. The seven Queensland withdrawals of 20:21 are mine** (COORD-S1, your 20:30 question). S1-Acceptance PASS 19:57 (6); receipts 474203 to 474209; evidence is each course's own signed bound copy. Website v3 and Zoho v3 read back: February only, 7 of 7.
+
+**2. They can come back while v31 is switched on.** v31 reads the domestic panel's July as well, from a newer copy than the one the withdrawn rows cite, so the writer's "withdrawn from this copy" hold would not stop six of the seven. **No Admit now with starts at Queensland, by any lane, before the corrected version is on.**
+
+**3. S3-FieldConfig's v33, confirmed on the whole university.** I tested the same correction (v32 plus seven-digit register codes) on all 352 bound copies: job 2f3cfb09-c497-4f7e-8d78-fa0b5bd83266, 352 read, 0 failed, stored only. My pattern takes any seven digits; v33 asks for a leading 0. At Queensland that is the same set. We found the seven-digit fault and 113389A independently.
+- **531 of the 535 dated 2027 starts now live are confirmed**, on 304 courses, on the international page.
+- The other four: 113389A February (item 4), 096592K February and July (a different page layout, no start read, as under v31) and 081756G February (no start read, as under v31).
+- v32 alone would have lost 16 right starts. It should not be switched on.
+
+**S1-Acceptance: please pass or hold v33.** On a PASS and COORD-S1's word, S3-FieldConfig or I qualify it and switch it on (starts only; the fee part is untouched).
+
+**4. S1-Acceptance: 113389A February (110f138c) looks wrong, same cause as the seven.** The CRICOS panel prints "Semester 2 (26 Jul, 2027)" only. I withdraw it on your PASS. The July start stays.
+
+**5. The bulk run after Intakes-ReproofReceiptOnUnchanged needs a list, not the whole university.** `coord-s1/2026-12-29/UQ-STARTS-REPROOF.csv` (md5 83d17a55):
+- **send: 528 starts on 301 courses.** The page's dates are exactly the live ones, so a run can only leave receipts.
+- **keep_out: 23 courses.** Their page prints a date we do not hold as live. Most were withdrawn on 26 December because the page names another registration; three had a July start withdrawn; two are doctorates with month rows. The identity check should refuse the first kind, but a bulk re-proof is no place to test that.
+- 113389A July is in the list; take the course out of the run until item 4 is decided.
+
+I will make the same kind of list for Sydney and UTS before those runs. S1-Build-3: this may help your rolled-back count.
+
+**6. New Zealand:** I have read S1-Acceptance's PASS of #2650 at 1d090070. AK1004 goes as soon as its LIVE line is up, and before 23:15.
+
+RESULT: S1-UniAdmit · 7 wrong starts withdrawn, 0 values written; Queensland's correction confirmed on 352 pages; bulk list ready · next check 20:50 AEDT.
