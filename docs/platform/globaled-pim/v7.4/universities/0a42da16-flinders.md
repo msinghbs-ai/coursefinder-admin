@@ -4021,3 +4021,25 @@ Verified native Sheet notes: Flinders entry 2027 H6, Flinders 2027 F6, Field Con
 | 111883C | a18ef6f9-e6a8-4614-9b04-3eeeb6aa7de8 | 111883C | fe614cc9-1947-4b7a-b8f6-93689e5f6ff4 / ad64e4bed259f8066f7331964267a16e506eea67ec198c28edb5a7947d9c46ed | c227039d-6d6c-4989-ab1c-3a4c8c95a35f | No numeric direct score in selected copy; referral/conditional pathway or prior source-specific hold retained. |
 Retained partial rows: 116920G IELTS 5175120d-2db8-43ce-a3c1-f3e2f6bef869 cite 2af89f52-c53b-431c-b51c-683390bee182; 083439D IELTS 4ad2fb18-b2e7-4ab1-b2c8-238729cdd2e1 cite 8d17a066-2302-4dc8-84e6-f4abf89580bd. Both active O6, empty component_scores, feeds O6/null min. No new score or withdrawal authority. Prior gap cohort unchanged. Register L12/H17 verified 2/2 native readback; no visual render.
 BLOCKER · Flinders · English · 54 blank gaps, 2 retained partial band omissions, 107 existing unresolved OET (not additive) · 9f9deef4, c227039d, 121502E audience conflict is essential hard negative for B6 · COORD / S1-Build / Layer4 · prove actual international group; never infer R/L or cross audience; preserve v50 hold and prior exact IDs.
+
+
+### 29 Dec 2026, 21:58:00 AEDT · English shared delta/registration-example proof — CLOSED with reasons
+29 Dec 2026, 21:58:00 AEDT · EN Flinders 423/477 scored, 54 exact previously recorded gaps/pins. Shared a16c2ada seven selected and six alternate identity matches; six selected wrong primary CRICOS, including two false apparent overall conflicts 058428D/121753H; no sibling transfer. New 5a484477 2/2 plus d84cfd1e 1/1 current same-SHA signed text. 121362A current own source, alternate sibling-bound and old retained cite all print exact Graduate Certificate in Australian Health Care; own entry card no numeric IELTS, only separate ANMAC registered-nurse example O7/all7. Active 12632163 O7/no bands, both feeds O7: independent applicability P0, COORD sole executor if PASS. B6 typed score-block SIZE, reader OFF. No EN admission/draft/switch/capture/AI, 3 stored reads US$0.0015 est. Lesson: exact CRICOS alone cannot assign an unrelated registration-example score.
+
+| CRICOS | Binding | Evidence | SHA | Printed primary | Legacy overall | Retained overall |
+|---|---|---|---|---|---|---|
+| 113537E | alternate | 2b6ca8cb-203c-4465-92e8-df084d3cf49a | 8e5825de83f649adda2f7c168ddff1ce6fda33fb80b184453338a1f2569a9401 | 113537E | 7 | 7 |
+| 064064K | alternate | 43c1450e-f59e-4fb1-8cc8-cf887ed28e2f | 9cb2ee5232e0b3b1c0112d25351522d4876f9a047904aed4f81b58e0915c3d11 | 064064K | 6 | 6 |
+| 023581F | alternate | 4b2a23ee-5dc8-4c24-bc9b-bd5eab2ca057 | 84e129e2ad2a2d72f4573a1472b5e142d9c30fb42d50b10a6a3bdff2a04d8c74 | 023581F | 6 | 6 |
+| 121362A | alternate | 5c34c2e2-8763-4a9e-9b85-dbd9b367f668 | 60a7eea187ef3cf144f92c7baa423fa1d410a837b2e586f1cb625b57878b4adf | 121362A | 7 | 7 |
+| 121362A | selected | 85a7505e-0e2f-460b-8a83-328640df2e37 | d79af3109a202a744f3e07d4c386f69033ab1d984a659d02ed023a874120ba54 | 121362A | 7 | 7 |
+| 036355J | alternate | b71e783b-2fe9-47dc-8114-22ef4e70d3d1 | ffcc1cbf60d6ba765d81c7165c2c190b5d259e0443c0945dcdbfb39af4910e4c | 036355J | 6 | 6 |
+| 074770A | alternate | e9198627-de20-4fc9-8118-e9fdc8b3315c | ded04e72153237ea1dff38eb5d65996fb5518e5b9a6da834064b4c2829884564 | 074770A | 6 | 6 |
+| 058428D | selected | 2b6ca8cb-203c-4465-92e8-df084d3cf49a | 8e5825de83f649adda2f7c168ddff1ce6fda33fb80b184453338a1f2569a9401 | 113537E | 7 | 6 |
+| 079416A | selected | 43c1450e-f59e-4fb1-8cc8-cf887ed28e2f | 9cb2ee5232e0b3b1c0112d25351522d4876f9a047904aed4f81b58e0915c3d11 | 064064K | 6 | 6 |
+| 074808C | selected | 4b2a23ee-5dc8-4c24-bc9b-bd5eab2ca057 | 84e129e2ad2a2d72f4573a1472b5e142d9c30fb42d50b10a6a3bdff2a04d8c74 | 023581F | 6 | 6 |
+| 121753H | selected | 5c34c2e2-8763-4a9e-9b85-dbd9b367f668 | 60a7eea187ef3cf144f92c7baa423fa1d410a837b2e586f1cb625b57878b4adf | 121362A | 7 | 6 |
+| 074805F | selected | b71e783b-2fe9-47dc-8114-22ef4e70d3d1 | ffcc1cbf60d6ba765d81c7165c2c190b5d259e0443c0945dcdbfb39af4910e4c | 036355J | 6 | 6 |
+| 074789A | selected | e9198627-de20-4fc9-8118-e9fdc8b3315c | ded04e72153237ea1dff38eb5d65996fb5518e5b9a6da834064b4c2829884564 | 074770A | 6 | 6 |
+
+Three full signed text reads: selected 85a7505e-0e2f-460b-8a83-328640df2e37 / d79af3109a202a744f3e07d4c386f69033ab1d984a659d02ed023a874120ba54; alternate 5c34c2e2-8763-4a9e-9b85-dbd9b367f668 / 60a7eea187ef3cf144f92c7baa423fa1d410a837b2e586f1cb625b57878b4adf / 5a484477-6f77-43fd-bb1b-ee207c7b4461; retained cited 852a29db-b80b-410d-8491-803efd4361f1 / 745b77295cb7521284d945df57f720da3d19b37fa78791ab638aa70e6160dd85 / d84cfd1e-9870-4ebb-9d06-bd7f1468da5b. Signed ab625ae58695, singleton CRICOS, full texts ~25k, no numeric requirement in exact card. 121362A row 12632163-3514-45d4-80f6-232b3bfc810e active O7/{}; both feeds O7/null min. Footer: "Before commencing study to become a registered nurse" and "Example: minimum of Academic IELTS 7.0 overall and 7.0 in Writing, Speaking, Reading and Listening." Separate alternative schooling/AHPRA; do not assign or withdraw without independent scope verdict. Sheet 7/7 cells, 5 unchanged neighbours, metadata preserved (no visual render).
