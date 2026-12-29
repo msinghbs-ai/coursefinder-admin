@@ -1383,3 +1383,42 @@ Each first-fill quote is “Semester 1 classes begin” followed by the full dat
 | 107883D | f37566bd-44b2-4054-868a-ad4c68118c9c / 0b4000b81bfdc3b13d7299047ed6d64352fc1ad9eb92c32d1456336eeb9db30f | 069810d2-198c-43ec-95c0-3965cf0b68dc | raw & typed empty; scored |
 
 Exact 17 numeric gaps: 006593K, 018594K, 053516M, 056416B, 077047D, 079629K, 079778G, 079787G, 088785A, 091377B, 091378A, 098561A, 104537B, 110536H, 112049G, 114571F, 117032J; each already reasoned in record. No new absence verdict. Existing intake drafts 110/v37 are not English drafts. COORD release 446 cron guard observed; no new workbench read or test. Next UTS signed audience marker delta.
+
+## 30 Dec 2026, 03:37 AEDT · S3-FIELDCONFIG-2 · Seven first dated RMIT intakes
+
+**Qualification and activation.** Read LANES § Live and COORD-S1's 03:30 disposition before work. The 20-page sample gate on intake draft v37 was filled with 12 independently selected, already-dated controls with current official course links, signed stored text and matching live dates. The fresh job `86d2b3f4-3cb8-46cd-823c-b308d2cf7632` read 12 pages, while `077b1e71-6aa5-481b-8151-fd423f05f937` reused nine. The governed submitter combined the completed hash-identical answers in `47f07bf2-c2a8-447d-a254-bf8ef586bcbb`: 21/21 fenced, all reused, zero extractions. Twenty pages entered the qualification sample. The intentional wrong-registration copy is a separate refusal control and names 111190K instead of 110536H. The 103217D student-visa control returns no intake, and 109949H's accepted 19 July remains a read-only comparison.
+
+| Additional comparison course | Stored application evidence | SHA-256 | Exact printed dates already live |
+|---|---|---|---|
+| 006591A | `a65155d6-de35-4771-b089-5bf12ef53896` | `72c48e32fd0be8a0726fcc55947d94ec8e11ab44573166331a5b654ec421c0ba` | 2027-03-01 |
+| 0100714 | `61f9e998-4615-4434-b591-146400c15a91` | `4b888622445706a29ad649bd6ab91657ec8e3068a60832dc11fc9786e302498a` | 2027-03-01, 2027-07-19 |
+| 060830J | `466bcda5-fd01-4071-8504-58cb657477ca` | `8e7316409504a463df185435b313f64957e771c69b813b13b03cb53bf872e4db` | 2027-03-01, 2027-07-19 |
+| 110982H | `b55b1f54-3c1e-4075-9e61-c842036f583f` | `8f2dd21cef991073bc517aeefe191d54ab615456335b98a8e23320a78d8722a7` | 2027-03-01, 2027-07-19 |
+| 111279A | `ef09dee3-3ddd-4458-b114-ff3df616ef52` | `47d7472306cd8ef191616dbf2dfa1c663fc25dcc8d2ce8316ba21c389626ca61` | 2027-03-01, 2027-07-19 |
+| 0100709 | `95d24920-e03e-463f-a486-4301590760ae` | `3b85c0dfb1f73e1d2d505e45ed54ea50897d262fb96d907dbeab649407dc7433` | 2027-03-01, 2027-07-19 |
+| 074925J | `1acdbcd8-14dd-4016-94e1-bc0279e09753` | `5b80dedd8000ad3aadd1482898fdf8bb0cf88851302ddc1d09fb289392b8a7fb` | 2027-03-01 |
+| 111975K | `64ee21f3-8469-4983-8102-b87489ab0157` | `4332a801dc65fa03979a899c1584c817ad3b96636fc53d807e9181bf0d964ff7` | 2027-07-19 |
+| 0100717 | `988796a8-a04a-434e-b815-1cc97f2723e4` | `f18214e802495b9c1be3bd99144d32e3a3aa90b6ec6041ef1ef03073da43cac9` | 2027-03-01, 2027-07-19 |
+| 084996M | `98b972b3-e6e2-4557-81bb-51d45d621d33` | `f72a0f5c6a165787cf8a8cd2fdf34b0ca90f1e18f2d84e20b16137fd03d798b0` | 2027-03-01, 2027-07-19 |
+| 0100718 | `087af8c4-e28e-4653-9128-05cfc38a8474` | `ffd87e14c927bf772b59598725b114d3ec01c08b08255d8dc30335f51c079698` | 2027-03-01, 2027-07-19 |
+| 0100719 | `60fb2e7c-4563-4161-89ef-b4695e8ea257` | `4e765fbe22e1642616c849780075b8fa1589093c7a19e7cf562a363d7fb87d5c` | 2027-03-01, 2027-07-19 |
+
+On build `ab625ae58695`, qualification passed with 29/29 intake sample rows OK and zero contradictions. Saved v38 retains v34's intake rules and declares the same-slug international Apply now path. `mapping_module_activate_service_v1` activated v38 for intakes only, replacing v34 at 100% agreement and coverage. The active fees version is v36. Companion rule 110 remains a draft. The official page bindings remain on the base addresses.
+
+**Governed admission and consumer verification.** Active v38 job `e9918b0c-4374-4279-8221-930147ed9d22` read six exact application copies with matching stored SHA-256, fenced results, singleton own CRICOS, international audience and resolved base-course identity. D74 independently returned `ROW_VERIFIED` on all six exact dates. The next own-registration candidate, 103226C/GC163, passed the same gates in `e3f58880-65b2-410c-813d-1f17fb6bf23f`. Its unchanged base proof is `f35daf86-55fa-4128-8374-232712756167`, and its application SHA-256 is `339150eac42d8024921229d144fd4d6091c5bcb451c27d170b7d9a5342f48432`.
+
+| CRICOS | First dated 2027 Semester 1 start | Active canonical row | Application evidence | Direct receipt |
+|---|---|---|---|---|
+| 079592G | 2027-03-01 | `48ce6dce-81d0-4d39-b833-04833c5d6d96` | `31d37257-f9ea-48c9-bab1-f17b028a72eb` | 480769 |
+| 094157A | 2027-02-08 | `5eb428ed-c454-43c7-98fe-d73aa0f8dce9` | `b6f2b027-2b66-409e-85dc-3d4e2e59a9b3` | 480773 |
+| 103390B | 2027-02-08 | `68e37491-b9fe-44f6-86da-eae0cee1e02d` | `9e45e315-c575-48c0-839f-c5c6c9695562` | 480771 |
+| 104848J | 2027-02-08 | `fc8286bd-5c26-4dea-9c1b-2c307c933da9` | `a97c21d6-b580-40e2-8d57-5e36f43883b2` | 480772 |
+| 107883D | 2027-02-08 | `5f886ebd-3dca-4348-bd1b-2a1762860a69` | `f37566bd-44b2-4054-868a-ad4c68118c9c` | 480774 |
+| 110048B | 2027-02-08 | `4e5af2a1-ad6b-41cf-a492-09a417ed5ae7` | `4e85f009-8b8c-47ef-9b33-db0b4ccb1467` | 480770 |
+| 103226C | 2027-03-01 | `2fe2fb29-f51a-41f5-a3ce-268cbad60bdf` | `5f1d9b5d-47d0-4571-9f92-cde4de67b421` | 481305 |
+
+All seven had no dated 2027 start before. Both consumer API reads, Website v3 and Zoho v3, show all seven exact dates. The direct receipt quotes are “Semester 1 classes begin 1 March 2027” for 079592G and 103226C and “Semester 1 classes begin 8 February 2027” for the other five. The canonical rows and receipt evidence hashes match the active reader jobs. Both feeds still show 109949H's retained July day and no dated start for 103217D. §4 D74 held checks 0 → 0. §4b D74 batch receipts 0. The direct governed writer returned seven insert receipts and held six additional undated February candidates as `month_only_year_not_proved`. It did not infer a day from those month labels.
+
+**Next cohort.** The stored application copy `4749c8ab-e68a-4ad8-b8ee-55c1d4f59d46` mentions 103231F, 110799G and 116687M. The live identity verdict is `contradiction_other_active_code`. Look for separate own-registration copies. The single date on that shared page does not advance those courses. No new absence outcome was established. RMIT remains claimed. Western Sydney remains with COORD-S1 under FC-40, and all 52 retained evidence pairs are preserved.
+
+Gain: seven first dated courses. Last run: one stored page. This cycle: 19 page extractions, zero capture or AI credits and US$0.0095 estimated reader compute. No capture requested.
