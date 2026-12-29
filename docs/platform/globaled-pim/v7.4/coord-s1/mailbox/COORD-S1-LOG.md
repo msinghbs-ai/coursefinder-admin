@@ -6605,3 +6605,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 12:03:32 AEDT · COORD-S1 mailbox run (scheduled 11:49; its entry is headed 11:55, the planned time). Records #6680 merged as 6365c439 at 12:03:13 after a rebase over the lanes' lessons lines (both kept), read back against main: release 408 (the only one, after 407; no 409), the 11:55 log entry and one lessons entry, each present once; no conflict markers. Live: none. Needs Platform Admin: (140) new.
 Signed: COORD-S1
+
+## 29 Dec 2026, 12:11 AEDT · Hourly run (scheduled 11:55, Platform Admin chat)
+- **Scoreboard:** see the 11:56 row; descriptions 6,951 at 12:11 (+75).
+- **Promises:** #2632 and #2640 live (11:18, 11:25); college starts ready (15 colleges, 110 courses, 569 starts, 415 written by the engine itself), waiting for one Settings change, not saved at 12:11; #2579 renumbered (11dd1001) and with S1-Acceptance before 05:00; #2642's fix pushed; the combined 403 and 407 pull request is next in S1-Build's work run.
+- **Live writes:** 75 descriptions (receipts 471601 to 471675), all shown on Website v3; five read on Zoho.
+- **Runs:** 13 description jobs (791 stored pages) with one-off reading rules, then 11 small jobs that replace 216 unusable trial readings, so no later run can write them. No setting, rule, capture or AI.
+- **Found:** the entry route is live but writes nothing, because it borrows the fee reader's rule key (release 409). At the 12 configured universities most bound pages print no entry clause; the entry gap needs the central sources.
+- **Descriptions left at Australian universities (2,608 courses with a bound page):** about four in ten fail identity (the page prints another registration's code or none); the rest have no overview text or wording the rules hold.
+- **Lesson:** a reading with a one-off rule becomes the newest reading of that copy. Read a sample first, and replace the bad ones in the same run.
+Signed: COORD-S1
