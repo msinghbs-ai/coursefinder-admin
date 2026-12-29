@@ -3859,3 +3859,5 @@ NEXT: UWA academic entry, India/Nepal/global; first-ten actual student-view proo
 RESTART LINE: UWA | academic_entry India/Nepal/global | C6 113–117 draft | existing signed jobs only, diagnostic record 67a47e9f | #2687 230620 LIVE, PA image approval/canary/confirmation, first ten S1-Acceptance actual student views, release465 Validator-EntryWriterReceipts LIVE before first rank write | COORD review seven unmatched selected pins and 22 retained rows; no new draft, pin reversal or writer meanwhile.
 LESSON: A rank wording PASS is not proof that the selected view carries offerability; compare exact signed sources and retained audience without blanket withdrawal.
 Finished: 30 Dec 2026, 06:56:24 AEDT
+
+STARTED 30 Dec 2026, 07:53:57 AEDT · restart · following current AE handover, live reader and academic entry India/Nepal/global proof gates
