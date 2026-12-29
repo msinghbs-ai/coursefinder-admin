@@ -3986,3 +3986,5 @@ CLOSED · The University of Sydney · English · 29 Dec 2026, 15:57:20 AEDT · 1
 CLAIM · Monash University · English only · 29 Dec 2026, 15:57:27 AEDT · signed current jobs 5b51468f/e6530bc7; exact missing 088889D and retained score scope.
 
 CLOSED · Monash University · English · 29 Dec 2026, 15:58:49 AEDT · 18 existing reasons; current shared e6530bc7: 4 already filled, 3 bands differ, 1 incomplete, 1 official binding missing (088889D); no new qualifying candidate. 0 gain/credits, record 4bdecd8f7295f12245fd31ef533ed48148cd54d2, sheet J16/H7 readback. B6 OFF; link Layer4 hold unchanged.
+
+PROGRESS · 29 Dec 2026, 15:59:41 AEDT · Monash count clarification (after CLOSED): 32 signed, 30 exact-code, 9 raw IELTS, 23 raw null including null-entity 07abe007 and provider 9ca57a34; no changed disposition. Sheet verified.
