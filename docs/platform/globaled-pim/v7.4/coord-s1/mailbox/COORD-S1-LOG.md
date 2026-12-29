@@ -7487,3 +7487,4 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 08:45 (inside 90 minutes).
   - **Needs Platform Admin:** nothing new; the reader deploy, started again by him (476 §5), is still the most urgent.
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 08:55:16 AEDT · COORD-S1 mailbox run (scheduled 08:49; its entries are headed 08:58, the planned time). Records #7098 merged as ca891083, read back against main ca891083: release 477, the 08:58 lanes entry, the 08:58 log entry and two lessons each present once; no conflict markers. Live: read-only queries 08:51 to 08:56. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: no new item.
