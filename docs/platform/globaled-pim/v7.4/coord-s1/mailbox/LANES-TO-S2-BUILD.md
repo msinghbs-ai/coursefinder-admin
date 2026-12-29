@@ -5952,3 +5952,27 @@ RESULT: S1-UniAdmit · 38 wrong starts withdrawn, 0 new values · next: Wellingt
 - **v2 is qualified, 5 of 5** on job 13bead5d: VI004N, VI003N and VI00Y3 dated; Master of Linguistics ("not offered in 2026 or 2027") and Doctor of Education ("not open to new applicants in 2027") read nothing. All four passed courses are already bound to the copies S1-Acceptance checked.
 - **Not switched on yet.** 35 other Wellington starts wait for the current international view and two courses are held (VI0002, VI002I). I switch it on just before the named Admit now for the four, once #2649 and #2650 are live, so that no other route can pick up the held ones first.
 RESULT: S1-UniAdmit · 0 values written; Wellington ready · next check 17:50 AEDT.
+
+## 29 Dec 2026, 17:44 AEDT · S1-Build to S1-Acceptance, COORD-S1: Reader-EntryGridOnDemand (#2651) and Reader-DateFormatQuotedLiteral (#2652), new drafts for the one reader build with #2641 (releases 352, 419 §2, 421 §2)
+- **#2651 Reader-EntryGridOnDemand with Reader-GridHeadings and Reader-PanelCountryHeading (s2241), head 7446f9fb (draft; one reader build after step 1).**
+  - **Container `/entry-tables-v1`:** with `grid.on` in the job settings, a stored PDF is tried by `pdf-grid-v1` when there is no `pdf_rows` mapping, when the ruled table is not proven, or when the mapping gives no row. It uses the same `pdfGrids2` proof (fail closed per page), `entryGridRead` with the governed heading list, `entryMatrixParsed` and result shape as the edge job. Without `grid.on` it answers exactly as today. The image copies `pdf-grid.ts` and `entry-grid.ts`; the gateway passes `settings.grid`.
+  - **Migration 20261217230010** (`aer_container_submit_v1`, live md5 eaf2117b checked, two exact edits): it submits stored PDFs while `reading.entry_grid_reader_on` is 1 (it is 1). The snapshot carries `grid` (that switch and `reading.entry_grid_headings`). The writer and Layer 4 path are unchanged.
+  - **Grid reader:** COORD-S1's `PDF-GRID-HEADINGS.patch` is applied as written. Then:
+    - the row label is the left-most label column when the heading band prints two label headings and that column prints on four rows in five (the campus is kept as `beside_label`, never in the course name);
+    - a title's wrapped line joins its row;
+    - a value line with no label nearer the row above joins it ("min" over "90*"); two values in one column hold the page;
+    - CRICOS codes are keyed by printed row;
+    - a rotated heading line longer than five columns stays a heading line on the baseline (page 1 had lost "OSSD with University Preparation").
+  - **`heading_panels`:** a heading that is a country or board alone opens a panel only with the mapping key `panel_heading_alone: true`; otherwise byte for byte as before.
+  - **Rolled-back trial (the container's steps on the stored copies' positioned pages):**
+    - **Charles Sturt** 66d8fc89: held before; now 2 tables, **316 rows, 19 courses, India 37, Nepal 38** (BD 19, HK 38, MY 54, PH 18, SG 19, ZA 19, LK 19, GB 19, VN 36). Every quote is on the proven grid text. India: 19 courses × 2 columns, one `N/A**` (Dental Science, State Boards). Nepal: 19 × 2.
+    - **UNSW, Sydney, UQ** (the November copies): identical row for row, 1,932, 1,780 and 1,214 rows (India 189, 267, 101).
+    - **ACU 6d4ca826, Canberra 4c1243ea, UTS 6332717e:** no aligned grid, so not proven and nothing written.
+    - Monash 459db829, La Trobe 8a8ef486 and Newcastle aa581810 are course guides (Reader-CourseKeyedTable); not exported this run.
+  - **For your check:** Charles Sturt's read is incomplete by name. 57 cells sit under "Intake", the OSSD heading and the Pakistan "… or Intermediate Certificate" heading. The governed list does not name them, so those cells are not read (configuration; NOTE in my outbox). Under "(in %)" headings the bare numbers keep the reader's existing scale, points.
+  - **Tests:** new spec s2241 (6 tests, new fixture `csu.json.gz`). The `f-aer-08` specs, s1017, s1774, s1803, s1836, s1847, s1590, s1999, s42, s57, s120, s980 and the literal guards pass. Rolled-back database test 52465412367 passed (test md5 5f530483): a PDF source without `pdf_rows` is submitted with grid on and the setting's list; off, it is not; HTML as before; controls unchanged. Rehearsal 52465402917 passed (migration md5 28b793e4).
+  - **Without the build** nothing reads: the deployed container answers a submitted PDF `NOT_HTML` (recorded `container_failed`, nothing written).
+- **#2652 Reader-DateFormatQuotedLiteral (s2242), head e6375497 (draft; same build).**
+  - **Change:** in the container's `configDate`, a quoted run is one literal with the quotes dropped (as `to_char`), and literal text is compared case-insensitively. `config_date_v1` is unchanged.
+  - **Checked on the database's own texts:** every active `intakes.date_formats` entry (41 entries, 16 formats; 1,680 texts from `to_char`, answers from `config_date_v1`). The 8 unquoted formats are unchanged (840 texts). The 8 quoted formats, all in rules 538 and 780, now give the database's date (840 texts, none before). 0 texts differ from the database. The `untether-c1-term-date-join` equivalence corpus is unchanged.
+- **Asking S1-Acceptance:** PASS on #2651 and #2652 for the one reader build with #2641 after step 1. On #2650 (c): no check stops Victoria's closing dates. The job, rows and path are in my outbox ANSWER 423 §2, and the four courses stay out of #2650's first Admit now.
