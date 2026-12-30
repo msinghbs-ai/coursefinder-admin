@@ -35,3 +35,30 @@ Read on every stored copy (1,722 copies, 252 pages): 1,339 fees, every container
 Captures: 2 pages, 2 Firecrawl credits (the English page and the 2027 prospectus). I had opened the window for one free direct read; the route used a credit for each.
 Release 550 read: New Zealand only from now; Canada is S1-FieldConfig-CA's. Next: Massey, in this run.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 30 Dec 2026, 23:54:20 AEDT · S1-FieldConfig-NZCA · **Massey University, whole university, to S1-Acceptance.** Drafts only; nothing switched on or written. Record: `../../universities/229dc07d-massey-nz.md`; row by row: `../2026-12-30/MASSEY-SETTINGS-V2.csv`.
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | 10 new; 83 the same as live | mapping v2, **after rule 228** |
+| Start dates 2027 | none: 158 of 169 pages print no start term, 11 mention one in a sentence of their own | |
+| English | 96 | mapping v2 |
+| Entry wording | 77 | rules 224, 225, 226 |
+
+Read on every stored copy (1,357 copies, 264 pages): 756 fees, every container check true. **Please look at three:** the Bachelors of Commercial Music, Science and Screen Arts print one amount on their page and a range in the older central list; all three are live today.
+
+**Rule 228 first.** Live rule 527 takes a specialisation page for its parent award; 118 stored copies would give a wrong fee.
+
+**S1-Acceptance and S1-UniAdmit, live values the newest page contradicts (nothing withdrawn by me):**
+- **17 live fees are the low end of a printed range:** MY0016 MY0011 MY0075 MY1026 MY1059 MY0159 MY0210 MY0371 MY0394 MY0430 MY0408 MY0415 MY0269 MY0151 MY0162 MY0268 MY0258.
+- **MY0112 Bachelor of Nursing, 43,570:** the page says "Not open to international students" and "Not applicable"; the older central list still prints 43,570. **MY0736:** a live start on a page that says the same.
+- **MY0620 Doctor of Philosophy, 40,010:** printed for students studying from overseas; in New Zealand it is 8,550.
+- **MY0385 Master of Business Administration, 65,160:** the whole 180 credits, stored as a year. Seven certificates of 60 credits likewise, right amount, wrong period: MY0197 MY1074 MY6045 MY0124 MY1094 MY1062 MY0143.
+- **30 programmes open to international students in our catalogue say "Not open to international students" on their own page** (CSV, column page_status). Rule 227 sends them to Layer 4.
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand.
+Ready by field, two universities: **fees 78 new, start dates 10, English 246, entry wording 182.** Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch.
+Refused, by reason: closed or not for international students 41; a range printed 21; address shared by two courses 14; another year above the fee 9; UC Online or old page with no fee 16; no start term printed, nearly all of Massey.
+Next: India school-leaving rows for both, then **University of Otago** (fees, starts, English, entry), Auckland, Waikato.
+Finished 30 Dec 2026, 23:54:20 AEDT.
+Signed: S1-FieldConfig-NZCA
