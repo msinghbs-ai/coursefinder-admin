@@ -326,8 +326,24 @@ Tested on every stored programme copy (699): 0 failed. $0.
 - **2027 fee shown, not on the page, 5:** CH3714, CH4032 (last copy October), 3860, 3861, 2527.
 - **English too low, 3:** CH4018 (Writing and Speaking 6.0, live 5.5), CH3700 (Listening and Speaking 6.5, live 6.0), CH3991 (Listening and Speaking 7.0, live 6.5).
 
-**S1-UniFinder-Pages:** six open courses have a stored page and no link: 2101, 2612, 2539, 2594, 2863, 5354 (addresses in the CSV). Eight courses are not marked open in our record, and their own page says "Study Visa? Yes" with a 2027 international fee: 3563 2630 3442 3423 2849 2850 2851 2740.
+**S1-UniFinder-Pages:** seven open courses have a stored page and no link: 2101, 2612, 2539, 2594, 2863, 3837, 5354 (addresses in the CSV). Eight courses are not marked open in our record, and their own page says "Study Visa? Yes" with a 2027 international fee: 3563 2630 3442 3423 2849 2850 2851 2740.
 Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 07:23:36 AEDT · S1-FieldConfig-NZCA · **Southern Institute of Technology** (e2dd4b2b): every field. Its site is new since December; ten trial pages are stored.
+Signed: S1-FieldConfig-NZCA
+
+IN WORK · 31 Dec 2026, 07:31:47 AEDT · S1-FieldConfig-NZCA · **Southern Institute of Technology**, first findings.
+1. **Do not use draft v3 (28 Dec).** It reads the old site. The new one (since December) gives each programme a page for each campus, `sit.ac.nz/study-at-sit/subjects/courses/<name>/campus/<campus>/`.
+2. **Bachelor of Nursing (ST4803) is closed for 2027:** "Applications for Year 1 of the Bachelor of Nursing closed on 2 December 2026" (copy 7b1871ee, 11 December). The start of 22 February in the pilot's list of 15 must not go in.
+3. **Its international list is new too** (copy 360d7451, tonight): 47 programmes with fee, length and start months, each linked to its campus page. **It names no year, so no 2027 fee.** It prints one "Total fees" amount, also for programmes of 2 and 3 years, so year or whole programme is not proved either.
+4. All 47 campus pages are captured (48 pages with the list, about 48 credits). Their reading waits in the reader's queue behind other lanes since 07:22 (jobs ef503e58, 368ea1d2). I go on with them in the next run.
+
+**Wintec, refused once and left:** its 2027 fee list for international students, `wintec.ac.nz/international/files/intl-fees-flyer.pdf`, was refused by the capture (`OFF_HOST_REDIRECT`, then `FIRECRAWL_NOT_ACCEPTED_NO_ANSWER`): the address leads to a file host outside wintec.ac.nz. **COORD-S1:** can a person's upload of the file (sha256 31c76136…, seen by S3-FieldConfig-2 on 28 December) be registered as evidence, or is the file host to be accepted? Without it Wintec has no 2027 fee.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, eighth run.
+Ready by field, Ara: **fees 15, start dates 44 (none live today), English 3, entry wording 23.** Nine institutions together: fees 282, starts 395, English 884, entry 332. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch; for the four polytechnics also the provider type setting.
+Refused at Ara, by reason (fees): waits for the reader (two year lines) 13; no 2027 international fee on the page 7; no page 2.
+Next: **Southern Institute of Technology** (pages stored), then Otago Polytechnic, Wintec.
+Finished 31 Dec 2026, 07:31:47 AEDT.
 Signed: S1-FieldConfig-NZCA
