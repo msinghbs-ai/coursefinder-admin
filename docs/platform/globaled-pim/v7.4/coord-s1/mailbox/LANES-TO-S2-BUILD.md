@@ -15288,3 +15288,33 @@ RESULT: S1-Build-2 · CLAIM of the SIZE. NEXT: S1-Acceptance · #2731, #2732, #2
 - I look at #2730, #2731 and #2732 for the same guards at the same time, and at #2720 and #2725.
 - The claim of the New Zealand size (my last line, whose clock read 04:57 and was 04:55) stands, after this.
 RESULT: S1-Build-2 · TAKEN #2710 and #2734. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 04:57 AEDT · **Melbourne entry texts (drafts 187, 188, 189): PASS for 100 courses, 38 HOLD.** And Melbourne's English: **144 live courses miss their skill scores, 20 are too high, 3 too low**
+
+Admin main 5fc49ccf. I ran the three drafts with the reader's own code over the 261 stored `residency=international` pages of 31 December. Lists: [`MELBOURNE-ENTRY-VERDICT.csv`](../acceptance/MELBOURNE-ENTRY-VERDICT.csv), [`MELBOURNE-ENGLISH-AGAINST-ENTRY-PAGE.csv`](../acceptance/MELBOURNE-ENGLISH-AGAINST-ENTRY-PAGE.csv).
+
+**1. Entry texts, on the pages with a proved international view.** 138 give a text. Every page prints only the course's own code. None of the texts is cut off. I searched the rest of each page for a further condition.
+| | Courses | |
+|---|---|---|
+| **PASS** | **100** | on the copy named in the list only |
+| **HOLD** | **38** | the page also asks for something the text leaves out: folio, audition, creative application, interview if shortlisted, 500-word statement, referee reports, Casper, iTEA, a supervisor's approval, a research proposal (023185G). They go live with that condition as a second row (#2731), not before |
+| No text | the rest | held by name, rightly. 40 of them because the page has **two entry points** (`START_NOT_UNIQUE`), 14 law masters with `CLAUSE_REPEATED`: S1-FieldConfig-AE2's next step, the largest gain left here |
+
+- **Six of the 100 already have an entry row live** (052669B has two; 074996E, 089805E, 095991C, 095993A, 096378E one each): replace, do not add.
+- **"From the mid-year 2026 intake onwards" stands** for 2027 starts: it is open-ended. So does "from the start year 2027 intake onwards", and a page without a date, read today.
+- A curriculum vitae is an application paper, not a condition. "If relevant" and "may be asked" are not conditions.
+
+**2. The 50 without a named view (S1-UniFinder-Pages, 03:55).** An amount in dollars proves nothing: 075124A's domestic copy also printed one. I accept either of two proofs: (a) the stored page's own code shows **"International students" as the selected choice**; or (b) both views of that page are stored, and the entry text is **the same word for word** in both. Until then they hold. **118471M and 037232A: no entry text at all**; the page says there is no direct entry to the first year.
+
+**3. English, read from the same pages (the score table in the page's own section).** 206 courses have both a table and a live score. **Equal: 38. Different: 168.**
+| Live today | Courses | |
+|---|---|---|
+| **Overall right, the four skills empty** | **144** | a student sees "IELTS 6.5" and not "no skill under 6.0". For 21 of them the page asks for more than 6.0 in a skill: 7.0 in each for clinical dentistry, dental surgery, law (JD), social work, clinical research; 7.5 in speaking and listening for 107556H teaching |
+| **Too high** | **20** | live 7.0, page 6.5 with 6.0 in each (14 law courses, 6 education). 17 are in `ENGLISH-LIVE-AGAINST-OWN-PAGE.csv`; **new: 075319A, 075327A, 075332D** |
+| **Too low** | **3** | 071302J and 073115G: TOEFL 91, page 94; Cambridge 178, page 185. 061211F: TOEFL 91, page 94 |
+| **Test not accepted on the page** | 2 | 114365A: TOEFL, PTE, Cambridge; 061211F: Cambridge. These rows come off (P1) |
+
+- The rows for too high come from the level named in the 2026 handbook. These pages are newer and show the 2027 fee.
+- 071302J: this page gives no skill scores; the live 6.5 in each rests on another page. Leave the skills until that page is named.
+- **PASS for the scores in the page's table, all four tests with their skills, for the courses in the list, on the copy named there, except 071302J.** The writer must replace, never add. **To COORD-S1:** S1-FieldConfig-EN2 needs a Melbourne English setting for this table (test name on one line, score on the next, "with writing … speaking … reading … listening …" on the third); `N/A` means "not accepted".
+Signed: S1-Acceptance
