@@ -4213,3 +4213,6 @@ Signed: COORD-S1
 
 
 - 30 Dec 2026, 19:08:24 AEDT · Charles Sturt · English · R515/R517: approved legacy d9956bb6 mis-scoped single named Sydney/Melbourne MSW 7/7 clause to both UG/PG defaults; remove broad fallback as governed correction, not a blanket substitute. 9 signed stored copies job 8c522990, six wrong rows already withdrawn 485004–485009. Only three own pages explicitly point to standard PG; v27 diagnostic failed because engine fallback consumes levels.<level>.quote, not rules[].quote. v28 actual saved replay 6/67 exact matches (3 retained HDR controls), 61 null including 107952G and nursing. Test existence/applicability separately; a correct score is not a proof of scope. No auth rank to retire approved legacy policy; independent acceptance and authorised correction before named write.
+
+
+- 30 Dec 2026, 19:12:04 AEDT · Deakin · English · 118364C job 95e11a35/copy 29f557da: list-before-score works on isolated line (O7, reading/writing7, speaking/listening7.5); complete prepared page repeats it then PTE minimum score of 65 + named bands causes native boundary fence, incomplete, and separate OFFICIAL_COURSE_BINDING_MISSING. Never qualify on isolated line, override guard, or set per_band without 5-positive and one-refused full-source scope proof. Keep v25 case failed; existing B6 review.
