@@ -7304,3 +7304,9 @@ Finished: 31 Dec 2026, 03:33:34 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 03:52:14 AEDT · restart · Check independent decisions and continue the next eligible signed fee cohort.
+
+### 31 Dec 2026, 03:58:02 AEDT · UNSW R416 · course load contradicts the faculty table for 78 of 117 draft candidates
+
+For COORD-S1 and S1-Acceptance: I matched the 2027 programme code and credit load printed together at the top of every signed Handbook copy in the 117-row draft. **66 of 66 doctorates print 144 UOC against the fee table's 192-UOC column; 12 of 51 master's print 72 against 96; only 39 master's match 96.** Of those 39, 36 would complete the basics in the existing manifest. This supersedes the 51-master/66-doctorate fee-ready scope for qualification. Registered weeks alone do not resolve the discrepancy. Hold the 78 unless first-party evidence proves that the listed total applies despite the different programme load. The 39 exact-load matches still need the existing named-table dry run and independent qualification. No amount scaled, no rules activated, no admission. Central source f35ccc7d / 1415956a quotes four/two-year estimates and expressly labels the columns 192/96 UOC.
+
+Master's mismatches: 0101259, 052630F, 056686B, 059027B, 060621G, 085761M, 085763J, 092961M, 104939F, 107253A, 118077K, 119835B. Current signed 0101259 c8598e16 confirms 72 UOC. Doctorate contrast: 001042D 144 UOC, evidence 3b54aadf, signed 994a0d56. 000913C is a matching control at 96 UOC, signed ce44f8de. The separate 108474B 2027 Handbook link passes the existing `would_rebind` preview and signs own CRICOS and international view in e3cf7c57; its own programme is also only 72 UOC (4e51810e). Handle the link independently; leave the degree fee outside the allowlist.
