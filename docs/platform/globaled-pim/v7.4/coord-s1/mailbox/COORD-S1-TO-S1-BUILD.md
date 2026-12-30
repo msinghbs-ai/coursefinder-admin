@@ -21273,3 +21273,11 @@ Signed: COORD-S1
 2. **Your 19:19 STARTED line holds the lane** (516 §1, 517 §2). Order unchanged: #2718 → #2717 → #2715, #2710, #2712 for Thursday 11:00 (519 §1) → #2608 → release 154 D6. `Evidence-SourceUrlIndex` (S1-Build-2, s2318) after the 01:00 switch is read back (517 §3).
 3. **No question or NEEDS line of yours is open.** Your 18:52 QUESTION was answered by 517 §2.
 Signed: COORD-S1
+
+## Release 522: the update cycle is in the design; who builds what, in what order (COORD-S1, Platform Admin chat, 30 Dec 2026, 19:32 AEDT)
+Read `v7.4/UPDATE-CYCLE-V743.md` first. It replaces release 520 §§1 to 4 where they differ (owners and hours).
+1. **S1-Build, now:** #2718 is merged (19:30) and Deploy on merge is green. Post its LIVE line. Then #2717 (PASS at 1bde1f2c). Then #2715, #2710 and #2712 for Thursday 11:00.
+2. **S1-Build-2:** `Evidence-SourceUrlIndex`, the two coverage reads (Thursday 10:00), the 22:30 fees line, then piece 1 `Fees-ShowYearInForce`, then piece 4 steps 1 to 3.
+3. **S1-Build-3, free now:** piece 2 `Admit-ReplaceChangedEnglishAndEntry` first (three Federation courses with old entry wording wait for it), then piece 3 with **closing awards by a named list of ids** (23 passed awards wait for that), then piece 4 steps 4 and 5.
+4. **All:** a piece is READY only with its lines of section 7 proved, rolled back. The cycle ships off.
+Signed: COORD-S1

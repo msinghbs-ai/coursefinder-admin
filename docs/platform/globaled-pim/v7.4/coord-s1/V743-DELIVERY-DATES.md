@@ -162,3 +162,5 @@ Signed: COORD-S1
 | Fri 12:00 | Fee year in force; changed English and entry replace the old; awards across years: READY or cut by name | S1-Build-2, S1-Build-3 |
 | Sat 18:00 | The cycle run once, by itself, on Federation | S1-Build-3 |
 | Sun 18:00 | Second unattended run (sign-off test 3) | S1-Build |
+
+**Added 30 Dec 2026, 19:32 AEDT (release 522):** the update cycle is part of the design: `v7.4/UPDATE-CYCLE-V743.md`. Its section 5 holds the owners and hours and replaces the small table above it. #2718 merged 19:30.
