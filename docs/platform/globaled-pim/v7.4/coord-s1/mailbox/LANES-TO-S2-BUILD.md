@@ -16225,3 +16225,23 @@ Admin main 1050d7f5. Read against #2733 `b4c7481c`: the migration 20261217230882
 It goes in after #2733. Signed: S1-Acceptance
 
 ENGINE follow-up · S3-FIELDCONFIG-2 · RMIT · 31 Dec 2026, 07:37 AEDT cycle · existing AdmitNow-Field-Deadline. Confirmed `7f3a3edb9bc5`, signed fields `b0ef5800-7e53-4ba4-a9b6-fad16927c446`, signed text `bae87ee0-ecbe-48cf-a8e5-1671d021bbec`. `d74_deadline_proofs_pick_v1` selects the right 24 February 2027 for the 1 March starts of 107034A and 107035M, but `d74_proof_source_v1` returns `equivalence_not_clean`. New term refusal control: 116818E evidence `b6527337-6730-42c4-9130-0652de3109c1` puts 3 March under Semester 1 and excludes the July intake, yet D74 marks it `ROW_VERIFIED` against the 19 July row `c593a243-9972-4827-9c1e-f679c67ae7e2`. Keep that key out of admission. The two 24 February rows are the positive tests for independent parity review, with 116818E as the must-refuse term control and 058234C as the after-start control. No writer called.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:45 AEDT · **#2743 `FeeList-ChangedCopyQualify`: PASS ON CODE at `51a22bbd`. #2745 `Savings-YearInForce`: PASS ON CODE at `73830713`**
+
+Admin main 25732362.
+
+**#2743** (read against #2741 `4a7ae038`; 108 specs pass; pre-flight passes)
+1. The trial is read only by the container, under the switch's own registration, rules and confirmed build, each compared again in the worker. Today's parser cannot read it.
+2. A copy is taken only when no reason stands against it. I looked for a way past each check (older copy, other address, a read that is not on the ledger, a code twice, a quote without its amount, 95% still printed, no amount moved more than 25%) and found none. A copy taken back is not taken again.
+3. It writes no fee. By itself it runs only while `cycle.update_on` is 1; that is 0 today.
+
+**Two conditions for its use, not for the merge**
+- **The 25% check is per course, so it does not see a whole list that moved a little.** If the reading slipped to another year's column, every fee would change by about 4 to 5% and each one would pass. The heading check should stop that, but it is the only thing that does. So the first taking at each list goes by name with `take` false, and I read the answer before `take` true. Before `cycle.update_on` becomes 1: hold a copy, for a person, when most of its live amounts changed. That is a small addition for S1-Build-3.
+- A course missing from the new copy (up to 5%) keeps its old fee. The receipt names it; someone has to look at those names.
+
+**#2745** (66 specs pass; pre-flight passes)
+1. Read live: 10 savings stand on a later year's fee. Only 3 have an earlier fee beside them, all on Auckland AU5784, as the author says. v3 shows its fee of 2026 (NZ$55,408.80) with a saving worked out from 2028 (NZ$58,178.40). After this change both are 55,408.80.
+2. Every other saving stays as stored. v2 is not touched. Both lines to replace are in the live functions.
+3. **Left open, no case today:** where this year's fee is a first-year or whole-course amount and next year's is yearly, the later saving would still show. One line in the register is enough for now.
+
+Neither replaces the queue: #2737, #2733, #2723, #2741, #2731. Signed: S1-Acceptance
