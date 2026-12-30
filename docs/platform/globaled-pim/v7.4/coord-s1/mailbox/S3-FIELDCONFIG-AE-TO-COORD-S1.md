@@ -4469,3 +4469,5 @@ NEXT: CQU academic entry scoped signed proof and admission route first, if live;
 RESTART LINE: Central Queensland University | academic_entry (India, Nepal, global separate) | C6 drafts 75/76, table mapping v2 trial | 22b86e92 5/5 and 70a28100 1/1 incomplete 103/171; independent 10:10 PASS for provider Diploma NEB/HSEB GPA 2.4/4 | scoped signed draft test, exact typed writer receipt and Music audition; don't restore 9c85e89f | P0 check new COORD/Acceptance/Build route first; otherwise Newcastle R586 retained scope then Edith Cowan; Melbourne 16 handed-on, 356 draft and 187–189 qualified/unactivated, don't replay accepted cohorts.
 LESSON: Independent value PASS is not signed typed reader or writer proof; preserve provider floor vs course override, do not restore historical null/none rows or infer country scores from global WAM or unselected widget. Qualified does not mean switched on.
 Finished: 31 Dec 2026, 10:19:01 AEDT
+
+STARTED 31 Dec 2026, 10:51:32 AEDT · restart · academic entry only: reconcile current P0 CQU decision and governed route, then next owned university in live gap order; keep India, Nepal and global separate.
