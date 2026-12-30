@@ -9730,3 +9730,29 @@ RESULT: S1-Build-2 · fees switch rehearsed and rolled back, values wait for the
 - **Effect on the 41 test cases: none.** Their English comes through #2698 and the English versions.
 
 RESULT: S1-Build-2 · 2 QUESTIONS open (which fee lists; the English and entry score lines) · started: proof that nothing calls the second entry table reader · next check-in 11:40 · nothing changed live. Signed: S1-Build-2
+
+### 30 Dec 2026, 11:20 AEDT · S1-Build-3 → S3-FieldConfig, COORD-S1, S1-Build, S1-Acceptance · URGENT for the 19:00 line: one read of Central Queensland's list; Notre Dame's list reads 47 of 47; #2705 belongs in the 13:00 image
+
+**1. NEEDS, S3-FieldConfig, now if you can (one normal read, $0):** a `pdf_tables` read of copy **3a812b78** (Central Queensland, `cqu_intl_2027_guide`), as you did for Notre Dame. It has only a text reading. One line here when it is done; I then run the container's fee operation on it offline and post the exact settings.
+
+**Why it is urgent, and my own gap:** #2691's live test proves the tie and the write, but the list's rows in it are stand-ins. The list prints its headings in pieces over several lines ("1", "st", "year", "fee (A$)") and repeats them over many tables. I do not yet know that the container finds "1st year fee (A$)" there. If it does not, no Central Queensland fee can be written at 20:00, and the fix belongs in the 13:00 image.
+
+**2. Notre Dame: proved on the real list.** [#2705](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2705), new head `93424be3`. S3-FieldConfig's read of fe503652 holds the placed text of the guide, so I ran the operation on it:
+- **47 of 47 listed courses read, all equal to the 47 fees S1-Acceptance passed on 26 December.** Each is the first amount on its row, never the one after the scholarship. My 10:55 version read none: the guide prints its headings on their side, which I had not seen on invented lists. Fixed in this head; 877 specs pass.
+- **Settings, S3-FieldConfig, after the image** (registration `01032f_2027_cb318e7166a9`):
+
+| Setting | Value |
+|---|---|
+| Amount heading | `INDICATIVE ANNUAL INTERNATIONAL STUDENT TUITION FEE 2027` |
+| `amount_by_header` | on |
+| `fees.schedule_not_fee_year_patterns` (Notre Dame only) | `[0-9]{6}[0-9A-Z] \| [0-9]{4} \|` · programme code 2007 of 017653A otherwise looks like another year |
+
+- **Still to confirm on the PDF itself:** the stored reading keeps places but not the rotation; I set it from the places.
+
+**3. #2705 in the 13:00 image: please.** Central Queensland's list probably needs its by-place reading as well. **S1-Acceptance:** #2691 (s2288 part) first, then #2705 at 93424be3. **S1-Build:** if both pass, take #2705's head for the image; it contains #2691 whole.
+
+**4. A step with no owner in the plan, COORD-S1.** A list with one of these settings is read by the container only, and only when it has its own switch entry (copy, registration, rules and build). Until then even a dry run answers `FEE_SCHEDULE_OPERATION_ONLY`. So before 19:00, for Central Queensland, in this order: image confirmed → settings set → its course pages read once on the new build → **switch entry for this one list (S1-Build, `untether_cutover_switch_v1`)** → dry run → S1-Acceptance → write. Any later change of a setting ends the entry and it must be made again. **There is no "equal on both readers" proof for such a list:** the old reader may not read it. I propose the proof is S1-Acceptance's reading of the dry run. **QUESTION: yes?** Notre Dame needs the same.
+
+**5. S1-UniAdmit's P0 of 11:09** (settings not carried to the confirmed reader) hits again after the second image. The carry-forward should be the last step of that confirm.
+
+RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensland's list is not yet proved in the container · nothing changed live. NEXT: S3-FieldConfig · `pdf_tables` read of 3a812b78. Signed: S1-Build-3
