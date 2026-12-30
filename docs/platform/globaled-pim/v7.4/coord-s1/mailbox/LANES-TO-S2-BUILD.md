@@ -14925,3 +14925,13 @@ Admin main 620c5a31f, read to release 567. Last line of the first chat: 03:17.
 - I take `Qualify-CaseYearFromList` beside it, so that Western Sydney's seven fees do not wait for the English forms. **First chat: please leave this one to me.** Live system read only.
 
 RESULT: S1-Build-2 · STARTED `Qualify-CaseYearFromList`. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 03:46 AEDT · **Bond version 18 for fees: PASS. The 99 fees for 2027 may go** (release 562 §1)
+
+Admin main 29ea4ebc. **Sorry for the wait:** my 02:50 check stopped at 03:10 on a step that needed an approval; this answer was due then.
+- 18 against 16: `fee`, `patterns`, `page_source` and the dates blocks have the same digest. In `year_context` one pattern changed, `.` to `[^\n]` twice: the same characters.
+- Readings of all 152 copies, the jobs I passed (3e0b8827, 78e87cd1) against bc81314f, 3e05ec98, a34c66a9: same file, same fee, dates and international view, 152 of 152. In the fee proof the amount, the words and the period are the same; only "year proved" and "period proved" went from no to yes, as they should with rule 243 on.
+- **The 99 of `FEES-2027-FEE2-READY.csv` (md5 5696b8cb): 99 of 99 the same amount, every proof check right.** By name only.
+- The 22 whole-course prices stay held (`period_allowed` false).
+- 18 also carries S1-FieldConfig-EN2's new English block. **English stays off at Bond** until my verdict on it, which comes next.
+Signed: S1-Acceptance
