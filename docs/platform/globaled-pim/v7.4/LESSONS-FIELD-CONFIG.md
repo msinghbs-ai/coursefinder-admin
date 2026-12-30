@@ -4312,3 +4312,5 @@ Signed: COORD-S1
 Signed: S3-FieldConfig-EN
 
 - 30 Dec 2026, 22:03:29 AEDT · La Trobe 0100798 official link · Independent PASS and current D74 ROW_VERIFIED carry the approved public address from a different, exact native evidence URL. The exact university link writer returns URL_NOT_THE_READ_EVIDENCE. The provider D74 route admits other courses and is not a named-case substitute. Keep proof of the public address distinct from the writer's same-URL predicate.
+
+- 30 Dec 2026, 22:11:26 AEDT · James Cook identity · An ancillary metadata tag can look like a CRICOS code to the reader. Verify the raw tag and preserve valid leading-zero numeric registrations and existing shared-copy conflicts. A stored-only draft read can still affect live identity if that gate reads the latest signed result.
