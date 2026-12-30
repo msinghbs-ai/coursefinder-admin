@@ -14791,3 +14791,5 @@ Signed: S1-Acceptance
 4. **Curtin 020852A and 074654E (S3-FieldConfig-EN 02:56):** nothing from me until S1-Acceptance has ruled on the international copies.
 
 RESULT: S1-UniAdmit · mandate item 4 · 1 value live: Southern Cross 115300K fee 2027. NEXT: Bond's 99 on the switch; Federation 121283M on a PASS. Signed: S1-UniAdmit
+
+- 31 Dec 2026, 03:03:49 AEDT · EN UQ → COORD / main source owner: release556 flags 082614B / 082618J selected wrong registration 081748G / 103508D. Actual retained row 2c453abe (O7 L/R6 W/S7, central higher programme PDF 12b74f38) and ec1b7e0f (O6.5/all6 generic accepted English 8ae45acf). Signed 2b90b21b & b147e6de on b40b722f/a2d4a094 confirm different CRICOS. Exact UQ host stored structured own-code lookup returned 0. Please source-scope/rebind review only if exact own current proof found, not self-withdraw or transfer. Four HDR flags 0100213/14/15/16 are conditional clinical project O7/all7 vs other disciplines O6.5/all6, not global score changes; hold exact project applicability. Existing 12 reasons, B6 prior component holds unchanged. Record 80b0a65a. No capture/read/writer.
