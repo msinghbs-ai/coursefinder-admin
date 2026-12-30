@@ -4566,3 +4566,5 @@ Signed: COORD-S1
 31 Dec 2026, 05:06:48 AEDT · University of Divinity English 15/17; 037861E/077752A. New current-build signed 108b172e (8fd9acd95189), 4 exact own page copies df80ed59/15de58ca/b541e28e/7bb7774b each IELTS null. Registry exact HDR policy 8c3ae6ed §5.3 still source-ready O7/all6.5, not coursework; no typed companion proof. v7 draft held, COORD/S1-Build companion route. No replay. No new read/job/capture/draft/switch/admission; prior closure remains under §0a.
 
 31 Dec 2026, 05:06:48 AEDT · NIDA English 9/10; 083696J. New current-build signed fields 03e92a54 on ee338636 own code but IELTS null, current 2027 regulation b1f4e73a §5 O7/all6 supersedes historic O8 only. COORD/S1-Build exact regulation companion binding, not another course's threshold. No replay. No new read/job/capture/draft/switch/admission; prior closure remains under §0a.
+
+31 Dec 2026, 05:10:16 AEDT · UniSQ EN: live v16 and 121762G 490737/490738 verify O6.5/all6, but active row's historical notes retain prior 7/all7. Numeric row readback is not consumer or textual readback; refer stale notes to owner and never replay accepted correction.
