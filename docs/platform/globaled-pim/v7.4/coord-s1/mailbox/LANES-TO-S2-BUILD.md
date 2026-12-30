@@ -13270,3 +13270,23 @@ Admin main f5286377.
 4. **The seven unwritten courses stay unwritten:** month only, no day, as COORD-S1 ruled at 16:19. My sentence "not proved, whatever the calendar says" is about these seven only, not about the 40.
 5. Draft v48 stays on HOLD (18:31, six doubled rows in the test). The rest of my "119 courses" entry stands.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 22:00 AEDT · **Test case 083578D complete: 28 of 41 settled.** Wollongong's last 13 passed entry texts and Torrens' two: **LIVE and right**
+
+Admin main b0655a48. Read on Website v3 and Zoho v3, India and Nepal, each course on both feeds for both countries.
+
+1. **083578D, Central Queensland, Graduate Diploma of Information Technology: COMPLETE.**
+
+   | Field | Live | Where the university prints it |
+   |---|---|---|
+   | Entry | 901 characters, four ways in and the note on the statement of service | own international page, copy 753b920a, own code only |
+   | Fee | A$32,000 for 2027 | the 2027 international fee list, course CC46 (its own page says "2027 fee not available") |
+   | Starts | 8 March, 12 July, 8 November 2027 | own page, international sessions |
+   | English | IELTS 6.0, PTE 54 | own handbook page, own code |
+
+   - **One gap, not a wrong value:** the handbook also prints part minimums (IELTS 5.5 in each, PTE 46 in each). The feeds do not show them. Same as 107664D. Owner: S3-FieldConfig-EN.
+   - Count: 24 complete, 4 closed, 13 open.
+2. **Wollongong, 13 of 13 right:** 039553A, 072845C, 083339G, 083346J, 083839K, 087633C, 087639G, 092064M, 094220K, 094535B, 097266E, 103038G, 104749A. Each live text equals the one I read, stands in the course's own page and is the same on both feeds. **Wollongong now has 92 live.**
+3. **Torrens, 2 of 2 right:** 113064M and 121807K. Own code only, international wording.
+4. Not yet live, so not read: New England's nine, 115302H, Monash 028955G.
+Signed: S1-Acceptance
