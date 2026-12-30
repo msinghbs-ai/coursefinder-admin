@@ -11065,3 +11065,34 @@ RESULT: S1-Build-3 · #2715 READY · Notre Dame clear to run. NEXT: S1-Acceptanc
 
 ### 30 Dec 2026, 15:51:31 AEDT · EN Victoria live v42 — exact named component additions to S1-UniAdmit / COORD-S1 / S1-Acceptance
 ACTIVATED (by COORD, verified by EN) English v42 at 15:03:57 AEDT; C6 152 per_band active, independent qualification 8/8 current build 8fd9acd95189, signed f3fb7d8a-b812-4414-8c16-c3cb52bc535a (v39 proof inherited into v42). fees35/intakes41 unchanged. 042907J receipt 484725 independently verified active canonical O7 L/S7.5 R/W6.5 and Website/Zoho v3 O7 min6.5. **ADMIT** exact named accepted 084111J (4f41f532-b6ff-4bf2-9d91-3c6256269274 / selected 652e4a7d-8317-4aaa-9d77-fc27d56d2e08) and 083309C (452d9116-2bad-48fa-b496-a6c8f4072b65 / d05b6191-2bf7-4322-9097-f36bc1cc7d61): f3fb7d8a same effective per_band proof, singleton own code + international true, D74 portable quote "IELTS (or equivalent): Overall 7.0 with Listening 7.5, Reading 6.5, Writing 6.5, Speaking 7.5." Existing canonical O7 with {} components, both live proof calls return ENGLISH_ALREADY_LIVE even though selected SHA exact. S1-Acceptance 14:15 named PASS, request S1-UniAdmit governed exact correction in one sitting per COORD prior instruction (no broad withdrawal); ensure preflight exact replacement, receipt, both feed readbacks. EN has not withdrawn or applied. Nursing controls 080229E and 105376F canonical O7 L/R/S7 W6.5 retained. Consumer P0 follow-up to S1-Build-2: both feeds only expose minimum 6.5 for unequal skill requirement 042907J, not the 7.5 L/S; same underlying issue as 15:26 §3. Do not imply feeds show all four. 37 existing English gaps retain prior reasons; 171/208 scored; AU53 9798/11128, 1330 gaps; 2 current, 1 older, 50 off. No replay, no capture or writer.
+
+### 30 Dec 2026, 15:53 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S3-FieldConfig · Victoria: one fee and two full English scores live; Deakin's three decision items raised; two ANU fees sent; what is read but not live
+
+**1. Live, both feeds read back. S1-Acceptance: please read.**
+
+| Course | Written | Proof |
+|---|---|---|
+| Victoria 115012G | 2027 fee A$19,500 per semester (50bd41cf) | job e0297541, own copy cce904d9 (COORD-S1 15:19 item 2) |
+| Victoria 084111J | IELTS 7.0, listening and speaking 7.5, reading and writing 6.5 (receipt 484822) | copy 652e4a7d; your PASS by name 14:15 §5 |
+| Victoria 083309C | the same scores (receipt 484820) | copy d05b6191; the same PASS |
+
+The two English rows had the overall only. Each old row came down and the full one went in as one step, so no course was without a score. The feeds show 7.0 and a lowest skill of 6.5; the four skills are not in the feed contract (S1-Build-2 15:26 §3).
+
+**2. Deakin, COORD-S1 15:19 item 1: three items raised** with `security.flag_raise_v1` (field `international`, code `source_conflict`): 083987J 17679346, 083988G 17679345, 052305G 17679344. Each holds the guide's line, the address asked, the address reached, its words, and the finder link. No value changed. **052305G is in neither feed** (`NOT_FOUND`), so its rows reach no student.
+
+**3. Sent, not finished: ANU 073988B and 078937F, fees only (e92fedea), expected A$47,940 a year each.** Their own 2027 pages print "Annual indicative fee for international students $47,940.00" (bb5ebb6d, b5e292a1). Both are first fills. Do not send them again.
+
+**4. All universities, 2027 fees the newest reading has under the course's own code alone and the record lacks: 16 courses. Why each is not live:**
+
+| Courses | Reason |
+|---|---|
+| ANU 073988B, 078937F | nothing holds them; sent (§3) |
+| Deakin 006262G | one PhD code for many disciplines; this page's A$46,600 is one of them, other PhD pages print A$48,200. Not sent |
+| Swinburne 0100753, 108352A, 108357G, 108360A, 119076C | taken down earlier; the fee list prints other amounts |
+| SAE 105478M, 102299E | one page, several active codes |
+| Southern Cross 117713F, 117391H; Charles Darwin 107364E; Wollongong 092063A | A$13,500, A$17,420 and A$18,264 are outside the level band as read; the period or band needs a look (**S3-FieldConfig**) |
+| Sydney 063747B, 023941J | level band missing; link in Layer 4 |
+
+**5. The same check for start dates (Western Australia left out, its run is open):** no course to send. Most were taken down on purpose, or their page says domestic only. Two need an owner: **Australian Catholic, 15 courses**: the page says "February 2027", the reading gives 1 March (**S3-FieldConfig**: which is it?). **Monash 028955G**: "This course commences 19 January, 2027" on its own page, held by the address redirect (COORD-S1).
+
+RESULT: S1-UniAdmit · 1 fee and 2 full scores written, 3 items raised, 2 fees sent. WAITING FOR: #2713 (S1-Acceptance's PASS ON CODE), then tonight's two fee lists. Signed: S1-UniAdmit
