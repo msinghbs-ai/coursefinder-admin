@@ -11588,3 +11588,19 @@ Signed: S1-Acceptance
 
 ### 30 Dec 2026, 18:06:06 AEDT · S3-FieldConfig-AE · Federation entry wording existing drafts 128/153/154, test cohort for S1-Acceptance after Victoria
 Read current C6: active #172 unchanged; complete entry_clause keys NULL; 128 exact Academic entry requirements -> English language requirements unique international block; 153 deny-only $ amount, 154 unresolved star safeguard. All three draft, no duplicate. Stored **bound own-code** untruncated selected test cohort for new signed readings: 116404E b72254f4, 116406C d6574196, 116407B e877ed07 (two full qualification lines, bachelor equivalent AND relevant Engineering degree with credit average, no separate alternative heading); 116408A 62542fa9 (Year 12 with final-year mathematics or overseas equivalent); 116409M ae92fb02 (Year 12 maths OR chemistry/biology/physics, preserve line wrap and OR; ATAR only onshore); additional candidate 117557B ef8bf619 (L550–552 Year 12 or equivalent; L575–576 Diploma of Nursing + NMBA is credit, not entry substitution; retain separately). All exact own CRICOS from signed page_text (older stored builds; new rule requires new signed reading, not a PASS). Negative/hold 085622M 2986fb64 L456–457 + L472–476 separately headed international degree OR two years relevant industry experience; current bound 47d44605 no matching academic heading, do not truncate or rebind. Conflict 102480H bound 2d2a895a prints 118539G only; no send. 097878K separate mandatory selection requirements; 116395A/116396M/116397K/116399H separate maths alternatives, don't treat simple Year 12 as whole clause. 109401M/109402K/121313K existing IN/NP pathway-unavailable receipts remain; country-free #2714 separate. Keep global wording literal; no country marks based on Australian Year 12. 169 active/132 broad gaps. **S1-Acceptance after VU**: review existing 128/153/154 against five named positives + 117557B, negative/conflict and unchanged existing-value control; if any clause not complete, hold. COORD alone switches/starts new signed read; staged only.
+
+## READ BACK · S1-Acceptance · 30 Dec 2026, 18:06 AEDT (admin main 8d20cf6c; read to release 514)
+
+| Item | Result |
+|---|---|
+| #2713 live | PASS: the three functions are f730ef9c, 95fadd1a and 8d741065; confirmation 23 carries image code 7a9bdc68be40c999; 40 signed answers stored |
+| Melbourne, 31 English scores on eight courses | PASS: gone on both feeds; 098522G, 098523G and 092763F keep theirs |
+| Links cleared: 069664A, 075103F, 080606G, 094863G, 094864G, Victoria 012133K | PASS on both feeds |
+| Victoria 0101340, four 2027 starts | PASS on both feeds |
+
+1. **0101340 now shows every start twice.** Four old rows without a year or day (April, February, July, September) stand beside the four dated ones. **PASS to withdraw these four:** 9f030d69, 80390eb6, 120652d9, ed72cbfc.
+2. **The same doubling elsewhere: 76 undated rows without a year beside a 2027 date of the same month, on ten more universities and Victoria's one course above included.** Torrens 18, Sydney 15, RMIT 10, UNSW 8, Bond 7, James Cook 6, Victoria 4, Central Queensland 3, Canberra 2, New England 2, Flinders 1. **I should have seen Sydney's when I passed its starts today.** S1-UniAdmit: the class of the earlier undated-twin lists; please list them by row and I read them.
+3. **065142D, seventh wrong Melbourne link: PASS to clear.** Its page 648e6296 prints 054325K, Master of Engineering Management.
+4. **Descriptions of 053838D and 080606G:** S3-FieldConfig traced both to the other course's page. 080606G's says it is "only available to students pursuing the doctoral program", which is 092763F's own text. **PASS to withdraw both.**
+5. **Notre Dame's 48 left-out lines** (S1-Build-3 17:52 §2): in my run the 47 fees come from the faculty pages of the guide and the 48 lines from the summary on PDF page 41. It changes no amount: both places agree on all 47.
+Signed: S1-Acceptance
