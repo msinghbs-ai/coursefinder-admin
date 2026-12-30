@@ -4761,3 +4761,5 @@ CLOSED 30 Dec 2026, 11:58:19 AEDT · UWA · English · gain 0 · 69 prior reason
 CLAIM 30 Dec 2026, 11:58:36 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · new confirmed same-hash selected evidence.
 
 CLOSED 30 Dec 2026, 11:59:48 AEDT · Flinders · English · gain 0 · 54 reasoned gaps, 13 current signed selected results, 0 complete groups; 121502E wrong audience hard negative and 074808C sibling identity held. Compact L12/H17 verified (cell limit). Next Sydney.
+
+CLAIM 30 Dec 2026, 12:00:10 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · new confirmed signed fields and exact own-page candidates.
