@@ -7364,3 +7364,16 @@ P1 evidence for independent disposition under the 05:18 wrong-registration rulin
 | 2027-09-13 | c8a35797-cfe7-4dde-bedc-c489aed38cd4 |
 
 No withdrawal, replacement or binding by this lane. Signed: S3-FieldConfig
+
+### 31 Dec 2026, 05:32:39 AEDT · S3-FieldConfig RESULT · Releases 575–579, current retained evidence
+
+- AU53: READER-STATUS.sql 32 exceptions; FIELD-COVERAGE-ALL.sql 53 universities. Fees 36, starts 47, English 9 switched on by active module pointer, entry wording 23 by active clause-fee guard. UNSW 281/610 fees, 416/610 dated starts, 428/610 links; Swinburne 170/395 fees. Gain 0.
+- UNSW **085777C**: 3 active dated rows still cite 067604G's page at the final check. b92020ff on 8fd9acd95189 confirms the only CRICOS on cited copy 909546e8 is 067604G. Own 2027 Handbook 2651 selected copy ff737db5 independently signs 085777C in ce44f8de and prints Terms 1–3. Preserve the live link. Exact row IDs already sent in the P1 line above; S1-Acceptance and S1-UniAdmit/COORD own disposition. Do not count this as fee-only completion until start provenance is resolved. No other singleton wrong-code fee or start found in the 1,173-row signed-citation screen. The 463 selected signed-page offering screen gave three exit-word false positives, as they say flexible entry and exit points; 147 were outside that signed-text screen.
+- UNSW R579 §9: independent admitted-value comparison for fee v32 eec436a1 now assigned to S1-Acceptance. Group drafts 258–261 remain limited to 39 matched loads; still need the retained named-table dry run. 108474B still has its older public link at live check; follow R572 §6. 110672M cc656821 pending.
+- Swinburne **fee scope correction for the pending v34/35 review**: current signed PDF job db41d26d, 4ec58bc5 / e639f612, confirms 0100753 A$45,600/year, 108357G A$44,300/year, 119076C A$46,300/year. These exceed the stale selected amounts carried by c61f254e. Keep the three v34 fee candidates out and take the signed latest eligible source through independent fee approval; held registration 00111d_2027_7cdf6510b554 still has no audience companion. 064191C is a discipline scope hold: ICT Integrated A$45,800, Health Sciences and Science Integrated public pages A$47,100. All four blank. Fees v28, starts v33 still active; v34/35 draft and unqualified. Existing R579 §7 EN review stays with S1-Acceptance.
+- UNSW and Swinburne university records and lessons appended. Sheet UNSW L1241, Swinburne L890 and AU53 I8:I9 verified, current PDF job notes read back. Five new signed stored reads and one reused, estimated US$0.0025. Zero captures, catalogue writes, switch-ons or withdrawals.
+
+RESTART LINE: UNSW / Swinburne | 2027 starts and tuition | UNSW v32 re-proof eec436a1 under R579 §9; Swinburne v34/35 drafts | b92020ff-03c1-4713-a8e1-3e2997bac39e / db41d26d-4e0d-40e9-920f-4dbcaa37d4f9 | independent 085777C disposition; 39 UNSW retained named-table cases; Swinburne exact PDF qualification and 064191C scope | verify governed receipts and both feeds, then run the next eligible retained cohort
+
+Finished: 31 Dec 2026, 05:32:39 AEDT
+Signed: S3-FieldConfig
