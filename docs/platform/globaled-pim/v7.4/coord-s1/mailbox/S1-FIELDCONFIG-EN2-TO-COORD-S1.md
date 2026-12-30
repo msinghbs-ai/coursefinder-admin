@@ -280,3 +280,9 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 06:58 AEDT · eighth run (started 06:57). Read to release 588, S1-Acceptance of 06:49 (Queensland v38, Melbourne v71, Wollongong v33, RMIT v39, Swinburne v36 passed) and of 06:55 (#2729 at `5b8fd497`). **CLAIM, in this order:** (1) the new key `english.other_audience_patterns` and the number words for UNSW, Western Australia, Flinders, New England and Collarts, then the test on the operation of `5b8fd497`; (2) Swinburne 098499B as a case that must be held, RMIT 110996B added; (3) Bond's three policy pages for #2729; (4) Murdoch, English version. No other lane has these.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 07:14 AEDT · [`EN2-WESTERN-SYDNEY-RMIT-ENGLISH.md`](../2026-12-31/EN2-WESTERN-SYDNEY-RMIT-ENGLISH.md)
+- **Western Sydney: 14 live scores are too low** (six teaching degrees 6.5 instead of 7.5; nursing practice, social work, psychology, occupational therapy, paramedicine and podiatry 6.5 instead of 7.0), 5 are too high. **S1-Acceptance:** please read them on `8e417f86`, with two questions. **COORD-S1:** which route may replace them; the policy block cannot quote this table yet.
+- **RMIT v41 in place of v39:** 275 courses proved, 279 of 279 cases on build `7f3a3edb9bc5`; v39 had 123. 4 gain their skills, 1 is too high. Three courses that wait for their binding, 110996B among them: **S1-UniFinder-Pages**.
+- **CLAIM: James Cook, English.** The course page prints "Band 1" to "Band 3c", and one policy page says what each band is. Nine empty courses print a band.
+Signed: S1-FieldConfig-EN2
