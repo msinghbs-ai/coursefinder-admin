@@ -1389,3 +1389,31 @@ The older international guide names the 010136 codes without proof of a current 
 
 ### 31 Dec 2026, 00:53 AEDT · S1-FieldConfig-AE2 · entry wording
 Drafts 236 (headings; replaces 233), 234 (fee lines), 235 (footnote marks), tested on 3,626 stored offering pages. 148 gaps: 1 ready now (074577B), 4 ready after a rebind to their `region=int` copy (054627G, 121206B, 121214B, 0100022), 3 for a ruling, 2 held, 138 refused by reason. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.
+
+
+### 31 Dec 2026, 01:04:23 AEDT · S3-FieldConfig-AE · AE2 exact 21 country-table keys, draft 138 retained
+21/21 bound hash-matched fields_v1 8fd9acd95189 own singleton CRICOS and international flag and full signed text. **Only 2** current bound texts actually print the international panel and named both India labels (080702G/095949E); 19 selected texts lack labels and show default view, despite the field audience flag. Exact same offering ?region=int matching stored alternate has both labels for 21/21, including two already selected and 19 alternates (115618K current fields build; 18 older field builds). No new capture; source owner/UniAdmit to verify exact current alternative plus Layer4 and bind by approved route, never rebind v2 without checks. 095948F alternate 2807335a prints HSC 655; refuse, don't repair to 65.5 or 65; 115618K 9a25fe14 shows 70 / 71 but no score edition printed, Nepal selector has no selected value; treat as source-only. Existing draft 138 (country rows) remains draft, no effective key (NULL) and zero signed operation answers over these copies. No new draft, activation, signed test or admission. Existing title-level source outcomes retained. 
+
+| CRICOS | Exact international source | fields build | complete stored text job | binding |
+|---|---|---|---|---|
+| 003868A | c7ef0656-8d38-41a2-84f7-9c13cf984bca | c769bd8e2940 | 49e76680-5883-4107-9abf-a6628cab9cbf | alternate |
+| 0100633 | 1e821da4-842c-4782-9f36-0baa51ee6e66 | c769bd8e2940 | 49e76680-5883-4107-9abf-a6628cab9cbf | alternate |
+| 041280C | 8e10b4f3-f8b6-4350-84bc-39b9ad4df391 | c32e03af1086 | db96f4d9-7e55-48c1-b98e-e63b54dff5bd | alternate |
+| 064464E | 6b863fae-dd10-4a85-baa6-e0608fd7feb3 | c769bd8e2940 | 49e76680-5883-4107-9abf-a6628cab9cbf | alternate |
+| 064468A | bf4fff00-2f56-4193-bf84-fd30d199a8ab | c32e03af1086 | 5fd20512-d238-444c-aee4-48c16b8aea5e | alternate |
+| 074565F | cdf97e2b-adb4-4795-8d13-11220d208841 | c32e03af1086 | 7cf797fa-764d-4cb5-b636-afe6c83898d5 | alternate |
+| 080702G | dc769647-d264-4f6a-87f0-33df66972555 | 8fd9acd95189 | 0ce358be-cde0-45b3-82d7-55fcb3e30261 | bound |
+| 095948F | 2807335a-51ae-4185-9af7-799df5d4bdb7 | c32e03af1086 | 49e76680-5883-4107-9abf-a6628cab9cbf | alternate |
+| 095949E | 6d84549b-9598-4386-a266-af92f7320efa | 8fd9acd95189 | 0ce358be-cde0-45b3-82d7-55fcb3e30261 | bound |
+| 095951M | a63a1588-3112-42cf-b8d9-e46dcf9ca451 | c769bd8e2940 | 49e76680-5883-4107-9abf-a6628cab9cbf | alternate |
+| 096505C | c6497a36-8934-461e-b42a-13797a669dea | 8d9d64f8614b | 9df70a3a-06f4-4fd8-9059-a34c66cd641a | alternate |
+| 102589F | 58b8c702-f8f6-4917-a187-9c73e409f594 | c32e03af1086 | db96f4d9-7e55-48c1-b98e-e63b54dff5bd | alternate |
+| 102612A | fdac770b-fc78-4d8a-875d-31369341abfd | c769bd8e2940 | db96f4d9-7e55-48c1-b98e-e63b54dff5bd | alternate |
+| 102738J | 7318c789-11ca-4404-8784-368db80b98a9 | 8d9d64f8614b | 9df70a3a-06f4-4fd8-9059-a34c66cd641a | alternate |
+| 108991C | d60fffba-bc4e-41ab-a5e6-072e44de0c00 | c769bd8e2940 | 7cf797fa-764d-4cb5-b636-afe6c83898d5 | alternate |
+| 110731E | 7443331c-ad50-4177-8960-1ddd893e38a4 | c32e03af1086 | db96f4d9-7e55-48c1-b98e-e63b54dff5bd | alternate |
+| 110732D | 356ad627-8d42-4d70-9df5-6a2c7680c6c5 | c32e03af1086 | 7cf797fa-764d-4cb5-b636-afe6c83898d5 | alternate |
+| 110733C | 2bd72779-7e92-4649-9264-ee276cde599c | c32e03af1086 | 5fd20512-d238-444c-aee4-48c16b8aea5e | alternate |
+| 114118E | c42e5577-139a-4185-940d-a3619f70bbdb | c769bd8e2940 | db96f4d9-7e55-48c1-b98e-e63b54dff5bd | alternate |
+| 115618K | 9a25fe14-2343-46f4-b573-b33286f20bab | 8fd9acd95189 | db96f4d9-7e55-48c1-b98e-e63b54dff5bd | alternate |
+| 118950G | cdacb596-2666-4296-ac3d-9674d585eac1 | c32e03af1086 | db96f4d9-7e55-48c1-b98e-e63b54dff5bd | alternate |
