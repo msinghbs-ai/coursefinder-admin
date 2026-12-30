@@ -86,3 +86,32 @@ Sheet ACAP entry 2027 A122:L124, G45 native readback passed after initial readba
 
 ## English settings-only retest · 31 Dec 2026
 31 Dec 2026, 07:09:41 AEDT · EN ACAP · R579 settings-only v4 from active v3 (intakes untouched), schema PASS, job 59860a0a-27ee-4c91-abe3-9cc09851f2ae 24/24, actual 7f3a3edb9bc5, est US$0.012. 20/21 retained IELTS pairs independently match exact signed text and both score checks; 16 own-course/scope proofs including 11 formerly score-unproved; 21/23 governed (20 positive, 1 negative); 113892H/113893G cross-scope failures retained. Four primary identity conflicts 0101661,0101646,0101845,0101844: first printed own CRICOS but reader identity sibling; no proof/overwrite. 084932E IELTS 7.0 or higher in each named skill, no explicit overall; preserve retained, no overall inference/header rule. 21/27 scored, six exact gaps unchanged: three redirect/mismatch and three prior 404 as above. No qualify/switch/admit/capture/AI; COORD/S1-Acceptance independent intended build and scope; S1-UniFinder-Pages own-code conflicts. coord-s1/2026-12-31/S3-EN-ACAP-V4-SETTINGS-CASES.csv verified 27 rows. Lesson: page's own first CRICOS cannot substitute for the actual proof identity; an all-skills score does not automatically prove separately scored overall.
+
+## English post own-code setting recheck · 31 Dec 2026, 09:55:37 AEDT
+31 Dec 2026, 09:55:37 AEDT · EN ACAP v4 post-rule355: live rule 2744 (field all, own_code_labels) active 08:56:22, intakes v3 still active; current saved v4 mapping unchanged. Test-only job 89ab8f91-e82d-49d2-bad8-a5f0cd90be6c 22/22 selected stored pages, 0 failed/reused, confirmed/intended 7f3a3edb9bc5, est US$0.011. 16 own singleton IELTS positives match all four retained skills and overall; 20/21 IELTS score pairs match ignoring identity; four wrong sibling identity still returned: 0101661/f887bf99 →114473H, 0101646/6478ee52 →114473H, 0101845/3ab88a86 →084932E, 0101844/84ac89a8 →071878B. v4 inherited shared patterns.cricos requires six digits + [A-Z] (excludes numeric-final own codes), whereas active 2744 accepts [0-9A-Z]; investigate precedence in fields_v1, do not alter shared intake identity from EN. 084932E/b527113c own singleton no raw overall (only skill 7 printed), retained O7 and PTE66 remain pending independent scope/test review; 099076F/511f62b6 correct no code/no IELTS negative. Five unbound gaps: prior 404 113891J/121339M/121340G, redirects 113892H/113893G; 099076F directory redirect. 21/27 scored, six named reasons unchanged; no qualification, switch, admission, capture or AI. COORD/S1-Build-2 inspect shared identity precedence; S1-UniFinder-Pages own six source groups; S1-Acceptance review retained variants and independent full-cohort gate. No score inferred from a sibling or skill-only line.
+
+| Course UUID | Selected evidence | Reader code | Overall/min | Identity | Retained comparison |
+|---|---|---|---|---|---|
+| b1f7f9ff-ac80-45c4-b1e6-fc64f36bdd6d | 04c2e4e1-c3ad-4c97-acc8-a1d19d38f4ed | 103525C | 7 / 7 | own | same |
+| 66f6c7a5-5442-4fdf-976a-dd54ff158c1d | 088a93c7-b57d-4b4a-91a1-dbea050f4f4c | 118229K | 6.5 / 6 | own | same |
+| d9b25fa0-84cb-46f5-b3ed-159df19ac5c5 | 0cd8c51f-d3da-44f1-9736-10e1a4001920 | 102922J | 6 / 5.5 | own | same |
+| fd6fde7e-3a7c-48fa-af28-334aee85fcf3 | 181be8d1-132b-47dd-adbd-b140df920fde | 118231E | 6.5 / 6 | own | same |
+| 85bd132d-a241-421b-8ffd-c54a371dbc10 | 28e9f900-752c-4699-b34e-8a49aff92bee | 071878B | 6 / 5.5 | own | same |
+| 973fe372-f7d8-4800-be5a-97d5d78f8cda | 30bea29b-ab0a-4463-8e72-6437838700a9 | 114473H | 6.5 / 6 | own | same |
+| 78a1f67f-328a-4c99-a3dd-f294adb73aea | 37e00add-6acf-4c70-b12d-f24c35aba317 | 097107J | 6 / 5.5 | own | same |
+| 73b09e9b-f99a-44f6-86e7-0b735f076723 | 3ab88a86-8f15-4be4-a63c-cdd33fab1101 | 084932E | 6.5 / 6 | not own | same |
+| 9efbc89c-63b9-4452-816e-d1bdca4419d2 | 3d7e8120-41b2-410c-99d1-82c7458af28a | 103524D | 7 / 7 | own | same |
+| 7763eb8d-7974-4f46-902e-650a7dfc50e0 | 47499c8f-40e1-462c-b5b3-67e33bb015eb | 071879A | 6.5 / 6 | own | same |
+| b4ff7eba-4878-4602-9590-da037b6a4b7d | 511f62b6-390f-4339-8c07-fec96aaedecf | none | none / none | not own | no candidate |
+| 3af1926f-2a86-4376-ae00-7351be4dbb37 | 5e560616-6b28-4012-bb34-799d134cf260 | 118230F | 6.5 / 6 | own | same |
+| 6d653eb1-6512-498f-954c-ea019c7a94a5 | 6478ee52-fbb8-4194-bb67-73bb4523633a | 114473H | 6 / 5.5 | not own | same |
+| 1a3f9e33-617e-41ac-8caa-7a62a8b3c787 | 735c1ee6-1d7b-4e9f-8158-ca7eb3e9f79c | 099624E | 6.5 / 6 | own | same |
+| 82649fbd-9708-43f2-8f58-eef74bb2f438 | 7ae8b0c2-d49d-4a80-9e74-87da3e620c01 | 081563E | 6 / 5.5 | own | same |
+| 90ab2033-97c1-4344-b318-108830f54778 | 84ac89a8-34e9-46d7-8b5e-1f73209118f4 | 071878B | 6 / 5.5 | not own | same |
+| 030fe342-94a2-45f1-9a57-7aac0ec45988 | 9117cee2-aa6a-4c71-9fd2-2b916936230e | 121341F | 6 / 6 | own | same |
+| 3333415c-4d3e-49fa-aaa2-3cf2f1b56151 | 9a4669d5-6edf-4c2b-9623-3ab51cd32193 | 082661F | 7 / 7 | own | same |
+| 8dda5376-7a12-432a-be9a-e74bdfbed225 | b527113c-82a2-47b4-a8bf-643d9bba2b3e | 084932E | none / none | own | no candidate |
+| a6013e78-d8ba-4300-b9ef-9ff9dcf4841c | d962ae0b-1d90-43f1-a954-1f8f0fc0c313 | 081562F | 6 / 5.5 | own | same |
+| 04fc2ddc-bb40-441f-b4f8-f949a9fd84ac | e32ddeab-1566-41c5-ab76-2de1c4681b62 | 114474G | 6.5 / 6 | own | same |
+| 3154f778-b5a5-4b62-9a7f-576a956da087 | f887bf99-7ddd-41ff-a9dc-ca59e141fbc6 | 114473H | 6 / 5.5 | not own | same |
+
