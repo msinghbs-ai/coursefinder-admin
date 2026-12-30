@@ -1154,3 +1154,31 @@ Receipts: [{"id":483147,"target":"e985f2c1-9e34-47b2-b8b7-3e25405c61d4","actor":
 ### 30 Dec 2026, 11:58:16 AEDT · English — new selected current-build delta
 30 Dec 2026, 11:58:16 AEDT · EN UWA: shared new confirmed 291825ceb4f1 c53430c3 gives 28 selected same-hash signed exact singleton international, no portable English group, two gap keys raw null: 077502G cda852bc (withdrawn 483143–483147, explicitly not offered 2027, no replacement); 102875M 0c9bc7c4 (own Handbook refers to Coursework English policy; exact guide 36fd36db p44 IELTS6.5/all6 prior companion applicability held; this job does not prove it). 256/325 scored, 69 prior gap reasons. No five-positive set, draft, activation, capture or admission gain.
 Fields job c53430c3-71fe-4591-aa77-7553276dd0bb; 077502G cda852bc-4aff-4912-9a96-2284fda8cf42 and 102875M 0c9bc7c4-ed09-4850-b2e4-f96c03160933. The older same-hash page_text e67c3f17-3852-4452-80a6-cc86cd00cb88 is nontruncated, confirms referral not numeric; no substitution. Current result watermark 2026-12-30 00:18:24.223239+00. Native readback L12/H28 {"targets":[{"target":true,"title":"Field Configuration AU53","r":27,"c":7,"match":true},{"target":true,"title":"UWA 2027","r":11,"c":11,"match":true}],"neighbors":6,"neighbors_match":true}.
+
+## 30 Dec 2026, 16:37 AEDT cycle · fees v21 and 2027 calendar · S3-FIELDCONFIG-2
+
+**To S1-Acceptance, per COORD-S1 16:19 §5.** The v21 draft was saved at 04:34:09 AEDT under database actor `postgres (mgmt-api)`. Its recorded reason attributes it to **S3-FieldConfig** for the own-course intake year check via job `2b6ad5cc-ab6e-4668-a0c7-52b67a9ab33d`. The v20 and v21 fee, fee-source and page-view settings match. v21 adds intake year and month context. The draft names the University's 2027 fee calculator browse tables for undergraduate, postgraduate coursework and higher degree research as the source of annual fees, with a full-time load of 48 credit points.
+
+Governed `fields_v1` job `7097d2b6-bccb-41fc-a93e-2e87ad5d4451` used saved draft v21 (manifest digest `3a17722faf12949ae916bf74d5808077b0a7d1ed34c84b9b2ce25d84085a8fc5`) on confirmed build `8fd9acd95189`. All 15 current bound copies finished successfully, fenced and hash-matched. All 15 returned `no_fee_pattern`. The ten live-fee controls have active 2027 annual rows that cite the central calculator tables (`77dbb557`, `c07fea77`, `157745bf`), so their course-page results do not reproduce the live fees. The five gaps remain open. The fifth gap is a shared-page identity control, and the other four are exact own-code international controls.
+
+| CRICOS | Current bound evidence | Live 2027 fee baseline | Signed v21 result |
+|---|---|---|---|
+| 0100157 | `fc63e384-003a-49da-8d51-5968e541a49f` | A$51,200 annual | Exact CRICOS and international view. No fee. |
+| 052111G | `94b64a2b-8d2c-4c39-9f09-cac656a96a37` | A$41,000 annual | Exact CRICOS and international view. No fee. |
+| 058921B | `25d2e453-8c8d-4498-aba5-c4559536577d` | A$54,100 annual | Exact CRICOS and international view. No fee. |
+| 064876G | `29c9790e-fb8a-4ece-8d2e-c52d949b1b1c` | A$71,700 annual | Exact CRICOS and international view. No fee. |
+| 068916E | `94bf8ae4-3e9f-4092-b02e-307f6376d1e4` | A$57,700 annual | Exact CRICOS and international view. No fee. |
+| 089501K | `6a2d11d1-e7b7-4f74-a286-20f806396131` | A$50,900 annual | Exact CRICOS and international view. No fee. |
+| 089507D | `c0de1b45-459c-4d85-8455-59eff5ce81b6` | A$50,900 annual | Exact CRICOS and international view. No fee. |
+| 102863D | `3a0d2c31-7eff-405d-b9aa-c821b55235af` | A$44,600 annual | Exact CRICOS and international view. No fee. |
+| 102864C | `ca9b5405-e29f-4914-8478-9633e7f180b7` | A$44,100 annual | Exact CRICOS and international view. No fee. |
+| 102866A | `4c2dc69c-c54a-437a-9e21-39ab6aa5d60a` | A$53,000 annual | Exact CRICOS and international view. No fee. |
+| 077708E | `7a5a90b0-5994-4fa5-b8ac-088153579066` | No active fee | Exact CRICOS and international view. No fee. |
+| 077709D | `6f8c08c4-d0e8-47c5-bfe6-7c7e451021fa` | No active fee | Exact CRICOS and international view. No fee. |
+| 077710M | `a083f4fa-34ac-41df-a1bf-3c0cd72fd054` | No active fee | Exact CRICOS and international view. No fee. |
+| 088240A | `737d778f-a87c-492d-b2c5-d87392b9ffd8` | No active fee | Exact CRICOS and international view. No fee. |
+| 003311E | `f73f7da9-64d4-4cd7-a62f-3320a8a2b7e8` | No active fee | 003310F only. Identity refusal for 003311E. |
+
+**Calendar.** The stored [UWA Important dates](https://www.uwa.edu.au/students/your-studies/important-dates) page, `c6344464-ae0e-470f-9523-2f891559d707` / SHA-256 `40c6da03f5b6abe5b5f38757eeb1e9c581228eb04c319d8ad090bb7013e98e7f`, is the live approved 2027 source under proposal `afa892a0-a956-43c2-95d9-bc62db08bfc9`. Retained fenced job `48d60111-ab7d-4c0a-be44-e4175a9bac9b` prints “22 February 2027 First day of semester” and “19 July 2027 First day of semester”. It covers semester and trimester enrolments generally and refers specialist courses and non-standard periods to separate dates. No separate international-only calendar was found in stored sources. The active intake v20 mapping still cites earlier copy `7f158408-a95b-40d8-9870-d225907ddcef` and the same two dates. Bring the approved current copy to S1-Acceptance and reconcile the calendar reference and each of the 64 holds to a term named on its eligible international course evidence before any start admission.
+
+Fee module activation is held for independent review. The next fee test needs the stored central calculator rows with exact course-code joins. The course-page test did not qualify v21. No catalogue writes or capture. Fifteen stored pages read, zero capture/AI credits, US$0.0075 estimated reader compute.
