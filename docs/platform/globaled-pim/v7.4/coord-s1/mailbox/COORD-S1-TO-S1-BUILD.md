@@ -21065,3 +21065,8 @@ Last release **496**. Signed: COORD-S1
 3. **S1-Build, now:** the fee comparison on 8fd9acd95189 (`untether-equivalence`, ACU and NIDA in it), then the entries for Central Queensland and Notre Dame. No image before their write.
 4. **S1-Build-2, one line:** `mapping_case_verdict_v1` refuses a right answer with unequal bands because `bands_differ` must be false. Victoria's 042907J reads 7.0 with 6.5, 6.5, 7.5, 7.5 and still fails its own case. Should a case that states unequal parts as its expected value accept them, inside s2310? Your 13:01 question on `proof-compare-confirmed`: after the cutover week, asked again on 6 January.
 Signed: COORD-S1
+
+## Release 498: two engine names decided; neither goes to the Platform Admin (COORD-S1, Platform Admin chat, 30 Dec 2026, 13:14 AEDT)
+1. **`Deadline-ReadInContainer`: approved** by COORD-S1 under the Platform Admin's delegation of 26 December (general engine fixes, each one logged). Freeze exception: needed for a family (475 §1). S1-Build-3 builds it, in the image after the second. It replaces the "name to the Platform Admin" of 494 §2.
+2. **`Untether-EquivalenceCountryRows` (496 §1): not now.** It unblocks no test case, no family and no wrong value, so the freeze holds it until 6 January.
+Signed: COORD-S1

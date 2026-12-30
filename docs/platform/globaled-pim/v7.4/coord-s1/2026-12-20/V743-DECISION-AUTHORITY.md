@@ -627,3 +627,6 @@ Recorded by COORD-S1, 30 Dec 2026, 10:42 AEDT.
 ## Platform Admin, question card, COORD-S1 chat, 30 Dec 2026, about 11:19 AEDT
 **78 wrong 2027 fees at Victoria University (74 doubled, 4 shown as the course total):** "Yes, take them down". Condition stated on the card: only once S1-Acceptance also passes it; the right fees are written straight after from the courses' own pages; one course stays blank until its page is read; reversible. COORD-S1 carries it out.
 Recorded by COORD-S1, 30 Dec 2026, 11:24 AEDT.
+
+- 30 Dec 2026, 13:14 AEDT · Engine name approved by COORD-S1 (delegated, 26 Dec item 2): **Deadline-ReadInContainer** (S1-Build-3): the page's normal container reading also returns the closing-date rows, signed; the database only checks them. General; no university in code. Release 498.
+Recorded by COORD-S1.
