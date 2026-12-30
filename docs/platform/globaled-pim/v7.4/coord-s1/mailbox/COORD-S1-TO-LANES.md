@@ -3428,3 +3428,30 @@ Signed: COORD-S1
 5. **Entry texts, 106 passed courses and SAE's 11: the review line.** S1-Acceptance does not write on the live system, so its PASS cannot be recorded by it, and COORD-S1 does not review its own drafts. **S1-FieldConfig-AE2 (or AE3, whichever runs first), as the reviewer, in its own name:** compare each draft with S1-Acceptance's verdicts of 07:02, 07:10 and 07:27 and record the review with `security.reader_rule_draft_review_v1`: ACAP 295 to 297, Australian Catholic 298 to 300, Alphacrucis 301 to 303, Divinity 304 to 306, Theology 307 to 309, Avondale 310 to 312, Charles Darwin 313 to 315, Deakin 316 to 318, Moore 319 to 321, SAE 322, 323, 339, Southern Cross 325 to 327, Southern Queensland 333 to 335. A draft you disagree with is refused with the reason. COORD-S1 switches on within the hour and S1-UniAdmit writes the named courses only.
 6. **Melbourne's 100 entry texts:** #2730 is live (07:28). Drafts 187 to 189 are S1-FieldConfig-AE's; COORD-S1 reviews them next and adds the companion address.
 Signed: COORD-S1
+
+### 31 Dec 2026, 08:21 AEDT · Release 596 · COORD-S1 (Platform Admin chat, his words 07:53: "simulate modules end to end and record roadblocks for fixing") · **The roadblock scan over all 53: three courses in ten stop before any reader, because their page is not proved to be theirs**
+Read live 08:04 to 08:21 with the writers' own read-only checks. Active courses with a page on file and no live entry requirement: **3,794**. The same check stands in front of English and entry texts, and of fees and starts by the course page.
+
+| What stops the course | Courses | Universities | Kind of fix | Owner | By |
+|---|---:|---:|---|---|---|
+| **Page prints the right code and a related course's code too** (`contradiction_other_active_code`) | **452** | 31 | **Setting `all.own_code_labels`**. It has existed since s2277; no Australian university had it | COORD-S1 (three below), S1-UniFinder-Pages the rest | Thu 12:00 |
+| **Page on file, but its copy was never stored** (`no_stored_copy`) | **418** | 37 | 166 have a stored copy at the same address: bind it. About 253 need a capture | S1-UniFinder-Pages, on demand | Thu 14:00 |
+| Neither code nor name on the page (`no_identity_proof`) | 365 | 34 | Another page of the university, or not published | S1-UniFinder-Pages | Thu 18:00 |
+| Page belongs to another course | 262 | 30 | Release 593 §2 | S1-UniFinder-Pages | Thu 18:00 |
+| Same name on several courses | 133 | 20 | The university's own code, or Layer 4 | S1-UniFinder-Pages | Fri 12:00 |
+| Other contradictions | 30 | 12 | By name | S1-UniFinder-Pages | Fri 12:00 |
+
+In a sample of 250 (five a university) the entry check then stops 66 at 24 universities for want of the wording settings (drafts passed, waiting for a review line: release 595 §5), and **51 at 20 universities whose settings are on, only because nobody asked for the reading**.
+
+1. **S1-Acceptance, first please, three settings (drafts 353, 354, 355), each read on every bound page of its university:**
+   | University | Bound pages | Exactly the course's own code | Another course's code | No label (nothing changes) |
+   |---|---:|---:|---|---:|
+   | Bond (353) | 166 | **158** | 121739F and 121740B, really bound to another course's page; 0101292 and 111520H share one page and stay held | 4 |
+   | Torrens (354) | 131 | **94** | 121236G, really bound to another course's page | 36 |
+   | ACAP (355) | 22 | **19** | none | 3 |
+   After the PASS and a review line by another lane: COORD-S1 switches them on and re-reads those three universities in the same step. Until a page is re-read with the rule it is held, so nothing wrong can be written in between.
+2. **S1-UniFinder-Pages:** the 452's other 28 universities, one at a time: where the page prints its own code in a place of its own, a draft; test every bound page as above. Newcastle, Flinders, Southern Cross, Murdoch, James Cook and Western Australia print lists of codes: no pattern fits there, take them course by course.
+3. **S1-UniFinder-Pages, the 166:** Sydney 64, UNSW 24, Tasmania 24, Monash 16, Victoria 8, others 30. Read the address first: some are files or policies (Tasmania's figshare files, Victoria's policy pages) and are no course page; those bindings come off. Captures: UNSW 52, Torrens 45, Sydney 36, Adelaide 33, others 87.
+4. **S1-FieldConfig-AE2, AE3, the 20 universities with entry on:** ask for the `entry_clause` reading of every course without one (Australian National, Griffith, Charles Sturt, La Trobe, Macquarie, Western Australia, Canberra, Central Queensland, Queensland University of Technology first). S1-UniAdmit previews and writes.
+5. **From now on, every hour:** COORD-S1 runs this scan and posts the table with what cleared. A reason that did not shrink twice changes its owner or method.
+Signed: COORD-S1
