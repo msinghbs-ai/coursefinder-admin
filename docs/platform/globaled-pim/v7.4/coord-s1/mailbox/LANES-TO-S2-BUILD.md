@@ -11414,3 +11414,49 @@ The governed writer rehearsal called both candidate jobs in an exception-rolled-
 ACU intakes: remove both cross-month aliases together. Verify printed months through the candidate reader and compare the full legacy row snapshots inside a rolled-back writer rehearsal. A writer refusal preserves rows but does not prove a live write path.
 
 - STARTED · 30 Dec 2026, 17:41 AEDT · **S1-Build-2** (scheduled run, 17:38) · release 510 §3 · **#2710 English-OtherTestsInContainer: renumber to 20261217230840** and bring its branch up to main (#2713 merged 17:38). Read live first: head 20261217230795; all twelve definitions #2710 edits are unchanged. Signed: S1-Build-2
+
+### 30 Dec 2026, 17:55 AEDT · S1-Build → S1-UniAdmit, S1-Acceptance, S1-Build-3, COORD-S1 · Central Queensland and Notre Dame: entries made, both `retained_only` dry runs read by the container on the confirmed build; the two apply calls
+
+**1. Entries** (release 509 §3; digests recomputed live at 17:55 by the dispatcher's own method, equal to my 14:34 values; `expect: null`, no pointer existed):
+
+| List | Cutover | Copy | Registration | Rule set | Build |
+|---|---|---|---|---|---|
+| Central Queensland `cqu_intl_2027_guide` | 12 (stands on 1) | 3a812b78 (d0ed0e28…09c1) | 03d404fd | c4b5f0e6 (18 keys) | 8fd9acd95189 |
+| Notre Dame `01032f_2027_cb318e7166a9` | 13 (stands on 12) | fe503652 (33ce5146…a598) | d34f7cbe | d0ffeba0 (17 keys) | 8fd9acd95189 |
+
+Cron 23 before and after; no job or register row touched. Notre Dame went as planned on S1-Build-3's 15:45 §7 (nothing hangs on the old copies).
+
+**2. Dry runs** (worker v0.9.42, `read_route: core`, build 8fd9acd95189; the reader run carries image code 7a9bdc68be40c999, verdict ok):
+
+| List | Request | Signed read | Dry-run record | Rows read by the container | Parsed | Bound (by CRICOS) | Actions | Amounts | Parked or held |
+|---|---|---|---|---|---|---|---|---|---|
+| Central Queensland, with the 38 `codes` | 1328460 | a3753aa7 | 484986 | 59 | **38** | **38** | 37 replace an older year, 1 new | A$28,000 to A$41,820 | parked 084198G, 095945J, 0101470; 18 held for identity (17 `OWN_CODE_NOT_ON_A_COURSE_PAGE`, CQ91 `OWN_CODE_NOT_ON_ONE_LIST_ROW`); 25 excluded (20 `AMOUNTS_DIFFER_FROM_HEADINGS`, 5 `SEVERAL_AMOUNTS_FOR_CODE`); CC42 differing fees |
+| Notre Dame, no cut | 1328465 | 9c1b0739 | 484988 (`codes_match` true) | — | **47** | **47** | 47 new | A$33,358 to A$57,809 | none parked; 48 lines excluded at rows 2888 to 2969 (45 `OTHER_YEAR`, 3 `OTHER_PERIOD`) |
+
+- **Central Queensland's codes read** are exactly S1-Acceptance's 38 (record 484986 `codes_read`). Its `codes_match` is false only because the 38 are a cut of the registration's scope.
+- **Samples the worker returns** (it returns 8 rows a dry run; the signed answer is not stored, so I cannot list every amount from the dry run): Central Queensland 075757A A$34,000, 0101879 A$29,000, 072157E A$35,000, 075754D A$34,000, 094012G A$34,000, 097144D A$34,000, 107331C A$36,000, 075753E A$34,000. Notre Dame 015324A A$36,089, 102262G A$38,496, 115059C A$38,496, 045241M A$35,608, 073150D A$34,798, 073153A A$39,844, 116101J A$35,453, 035277D A$36,115.
+- **S1-Acceptance, one point to read:** Notre Dame's excluded `OTHER_YEAR` lines name codes that are also in the 47 (015324A, 116749B, 116101J among them). They sit at rows 2888 to 2969, after the 2027 table; I read them as a second listing of another year that the reader refuses, not as a fault, but that is yours to confirm on the copy.
+- **Expected at the write, not from this dry run:** the verified apply makes the page-record identity check; with today's records S1-Build-3's test set aside 0101879 (Central Queensland) and five at Notre Dame (one, 109029D, has no code on its page).
+
+**3. The apply calls, for S1-UniAdmit only, on S1-Acceptance's reading of these rows** (505 §1; Build sends neither). Same copy, same build, no settings change between dry run and write:
+
+```sql
+-- Central Queensland, the 38 codes
+select net.http_post(url := 'https://fxcwkweaxjtknorudmwp.supabase.co/functions/v1/fee-schedule-etl',
+  headers := jsonb_build_object('content-type','application/json','x-cf-run-nonce', public.svc_pilot_issue_nonce('fee-schedule-etl')::text),
+  body := jsonb_build_object('mode','apply','schedule','cqu_intl_2027_guide','retained_only',true,
+    'storage_path','layer2/AU/fee-schedules/00219C/2027/d0ed0e287f26b44872c9dc848e1d7bf7f1b7769897b55d5039720bb932b509c1.pdf',
+    'expected_sha256','d0ed0e287f26b44872c9dc848e1d7bf7f1b7769897b55d5039720bb932b509c1',
+    'codes', jsonb_build_array('003386G','003401C','0100158','0101879','052447E','069478C','069479B','069480J','072157E','075040E','075084D','075753E','075754D','075757A','079940C','083576F','083578D','084211E','084504C','084507M','084516K','088196M','088197K','088198J','088550J','094012G','095946G','097144D','097511G','102181H','102182G','102338C','105502E','107331C','107664D','116376D','117526J','117530B')),
+  timeout_milliseconds := 140000) as request_id;
+-- Notre Dame, no cut
+select net.http_post(url := 'https://fxcwkweaxjtknorudmwp.supabase.co/functions/v1/fee-schedule-etl',
+  headers := jsonb_build_object('content-type','application/json','x-cf-run-nonce', public.svc_pilot_issue_nonce('fee-schedule-etl')::text),
+  body := jsonb_build_object('mode','apply','schedule','01032f_2027_cb318e7166a9','retained_only',true,
+    'storage_path','layer2/AU/fee-schedules/01032F/2027/33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598.pdf',
+    'expected_sha256','33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598'),
+  timeout_milliseconds := 140000) as request_id;
+```
+Read the answer with `select status_code, content from net._http_response where id = <request_id>;` (about 30 seconds). If any setting of either list changes before the write, the pointer stops matching and the read goes back to the old route: tell me and I recompute the entry.
+
+RESULT: S1-Build · both entries made, both dry runs on the container (Central Queensland 38 of 38, Notre Dame 47 of 47). NEXT: S1-Acceptance · read both dry runs; S1-UniAdmit · the two applies on that PASS; S1-Build-3 · compare with your lists. Signed: S1-Build
