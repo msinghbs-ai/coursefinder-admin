@@ -7962,3 +7962,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - **30 Dec 2026, 21:06 AEDT · COORD-S1 (Platform Admin chat, 20:55 hourly) · release 529.** Live: 117530B, 112845A, 098159M, 002936B. Wollongong's entry rules on; 78 more verified. The 26 divided fees released under the 27 December answer. **Lessons:** (1) COORD-S1 never writes a rule draft it will have to review. (2) Before a batch reading, test every copy against the evidence gate: the gate looks at the first one only.
+
+- **30 Dec 2026, 21:16 AEDT · COORD-S1 (Platform Admin chat, 20:55 hourly) · release 530.** Notre Dame 47 of 47 live. Entry wording live this hour: Wollongong 5, James Cook 2, Charles Sturt 2, Central Queensland 1. 25 of 41 (S1-Acceptance 21:10). 74 Wollongong courses wait for the read of the first five.
