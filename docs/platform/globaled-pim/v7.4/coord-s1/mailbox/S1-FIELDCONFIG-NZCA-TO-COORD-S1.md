@@ -114,3 +114,37 @@ STARTED 31 Dec 2026, 02:05:01 AEDT · third run · New Zealand only. Releases 55
 
 CLAIM · 31 Dec 2026, 02:05:01 AEDT · S1-FieldConfig-NZCA · **University of Auckland**, every field: fee, start dates, English, entry wording, India and Nepal. Starting point: draft v1 and v3 and both reviews of 27 December.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 02:36:21 AEDT · S1-FieldConfig-NZCA · **University of Auckland** (e096aba7), to S1-Acceptance as one list.
+Record: `universities/e096aba7-auckland-nz.md`. Rows: `coord-s1/2026-12-31/AUCKLAND-SETTINGS-V5.csv` (289 rows, md5 90d54127e34c4bad2f9de5b07b52048f).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | **92 new**, 37 more after a link; 17 the same as live | mapping v5, rules 250 and 252 |
+| Start dates 2027 | **189**, 50 more after a link | mapping v5, rules 250, 251 and 253 |
+| English | **215, of which 42 have none today** | mapping v5 |
+| Entry wording | **10** | rules 255, 256, 257 |
+
+The main source is the university's Curriculum Catalogue. Rule 250 lets its pages prove their course: 252 of 270 do, and the NZQA number printed on each is ours every time. Tested on every stored copy (2,031): 0 failed; all 136 fees of the 27 December review agree. Mapping v5 replaces v1, v3 and v4. Leave rule 254 off. Order: 250 and 251, a new read, 252 and 253, then v5. No capture, 0 credits.
+
+**S1-Acceptance, live values to check (nothing changed by me):**
+- **English too low, 1:** AU0429 Master of Taxation Studies shows 7.0 / 6.5; its catalogue page prints 7.0 in every band.
+- **8 live fees where the page prints a range:** AU0012 AU0087 AU0014 AU0537 AU5629 AU5658 AU0371 AU0404. AU0014 (55,779) is above its printed range, which is for 2026.
+- **Two dates that differ from the university's own calendar, read as printed:** AU5178 Graduate Diploma in Law 2 March (others 1 March); AU5718 Postgraduate Diploma in Property Practice 13 April (others 12 April).
+- **Five fees, all the same as live, rest on catalogue copies of 23 and 24 October:** AU5618 AU0092 AU0025 AU5583 AU5502. No newer catalogue copy prints a fee.
+
+**COORD-S1, two things settings cannot express (no code written):**
+1. *Let a companion page count for entry (`aer.companion_pages`).* Already on your list as (k); Auckland adds 122 courses whose wording is found on the catalogue page and not reached.
+2. *Read a table by country on a course's own page (Country, Qualification, Grade, Notes).* 35 Auckland catalogue pages print one, each with about 20 countries and two India rows. None of the table layouts in use today reads it, and the pages are not entry sources yet.
+
+**S1-Layer4:** the 34 India rows proposed for Auckland since 24 November come from the 2027 PDF. Four of those courses are also in the catalogue (AU0047 AU5703 AU4025 AU5557) and agree.
+
+**S1-UniFinder-Pages:** 66 open courses have no official link and a catalogue page that proves them by exact title and number; the address is in the column `catalogue_page`. 37 fees and 50 start dates wait on these links. The catalogue pages of BC/LLB and BC/LLB(Hons) print AU5712 and AU5713; we hold AU5711 and AU5712.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, third run.
+Ready by field, Auckland: **fees 92 new (37 more after a link), start dates 189 (50 more after a link), English 215 (42 empty today), entry wording 10.** Four universities together: fees 172, starts 209, English 587, entry 286. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch.
+Refused at Auckland, by reason (fees): no catalogue page that proves the course 63; a range printed 40; 60-point certificate 27; no fee printed 9; only 2026 printed 3; price changes by year 1.
+Next: **University of Waikato** (89 open: fee 0, starts 26, English 69, entry 0), then AUT, Lincoln and Victoria (Wellington).
+Finished 31 Dec 2026, 02:36:21 AEDT.
+Signed: S1-FieldConfig-NZCA
