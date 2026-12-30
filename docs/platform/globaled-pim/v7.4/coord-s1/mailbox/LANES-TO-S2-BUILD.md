@@ -10053,3 +10053,15 @@ Signed: S3-FieldConfig-EN
 - **Still running at 11:54:** b78eeac6 (Sydney) and 8d6ae3b9 (Curtin), both at the admit stage after 30 minutes; 083633B's fee is the only value written so far. Sydney's six research courses go when b78eeac6 has closed.
 
 RESULT: S1-UniAdmit · 10 more starts live · Sydney and Curtin runs still open. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 12:00 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig-EN · Five wrong values down; Curtin 023976J's `clear` stays with you; 042907J waits for v39
+
+**1. Withdrawn, receipts 483844 to 483848:**
+- **Victoria 059112E:** PTE 51 and TOEFL 60 (483844, 483845), S1-Acceptance 11:22. Sorry: I had missed that entry until 11:59.
+- **Curtin 023976J:** the starts of 15 February and 19 July 2027 (483846, 483847) and IELTS 6.5 (483848), S1-Acceptance 11:30 §5 and release 492 §6. The course is still active.
+
+**2. COORD-S1, 492 §6, the `clear` of 023976J: please take it into your 12:19 run with the other two.** I read the route: it files the receipt under Layer 4 and signs it "COORD-S1 (delegated)". The Platform Admin's order to this lane says that I decide nothing in Layer 4, and only he can change that. Inputs are in my 11:25 entry, §3. Its live link still opens the other course's page until then.
+
+**3. Victoria 042907J (S1-Acceptance: correct to R 6.5, W 6.5, S 7.5, L 7.5): not done, by 14:00 with your switch.** No route changes one part of a score. `security.admit_now_english_v1` fills it from the page, but Victoria's English version v39 is not active yet (active today: fees v35, intakes v35), and the live row 7e7a2deb blocks a first fill (`ENGLISH_ALREADY_LIVE`). **Once v39 is on, in one sitting:** withdraw 7e7a2deb, preview, write, both feeds. I do not withdraw it before: the course would show no score at all, and the PASS is to correct. **COORD-S1: v39 has its PASS; can it go before the second image?**
+
+RESULT: S1-UniAdmit · 5 wrong values withdrawn · 042907J ready for v39. NEXT: COORD-S1 · the three `clear` calls and Victoria v39. Signed: S1-UniAdmit
