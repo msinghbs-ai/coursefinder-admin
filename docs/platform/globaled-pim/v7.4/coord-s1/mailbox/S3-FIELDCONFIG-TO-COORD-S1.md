@@ -7111,3 +7111,5 @@ Own international 2027 sources, signed jobs `e586af8c` and `aed2a153` (build 8fd
 - Live audited 32 reader exceptions and 53 coverage rows. No cohort replay.
 
 RESTART LINE: La Trobe / Notre Dame | official links and 2027 fees | La Trobe v36 and provider drafts 181/182 held, Notre Dame fee list published | 730fa25a / 27df296d / 2279622c / 4a566213 / 132daef6; Notre Dame 486820 / 2852946 | La Trobe 38 Layer 4 decisions, 13 exact rebind reviews, total-band disposition and exact binding alignment | verify independently cleared La Trobe keys, then continue remaining stored link and fee work
+
+STARTED 30 Dec 2026, 21:26:16 GMT+11 · restart · Verify the latest named fee and link decisions, rerun the AU53 audits and continue the scoped evidence work.
