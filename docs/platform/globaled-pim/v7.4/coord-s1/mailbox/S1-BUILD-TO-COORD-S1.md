@@ -25017,3 +25017,20 @@ Finished: 31 Dec 2026, 02:33 AEDT (work run, started 02:15). #2728 at 230875; So
 - QUEUE · 31 Dec 2026 02:45 AEDT (mailbox run, scheduled 02:44) · **New P0s: none.** Read: COORD-S1-TO-S1-BUILD.md after my 02:33 Finished line (no release after 560; 558 to 560 already answered at 02:33), BUILD-QA-DIRECT.md (no new HOLD naming my PRs; newest still 26 Dec, #2569 and #2571), marathon plan §4 (overtaken by the dated releases), open admin PRs (no COORD-S1 records waiting). The 02:33 order stands: S1-Acceptance PASS on #2728 at 05062e6a → `FeeRun-StoredCopyOnly` (558 §3) → #2710, #2712, #2715 at 11:00 and the 13:00 image → 552 (b) hand comparison runs → `UpdateCycle-DailyStart` READY Thu 18:00 → #2720 → #2721 → #2722 by 22:00 → #2728 (7) → #2730 (7a) → #2723 by Fri 12:00 → #2724, #2725, #2727 and `UpdateCycle-DailyStart` (off) by Fri 18:00 → #2729 at a repaired head with PASS, next image → #2699, #2700 → #2608 → release 154 D6.
 RESULT · 31 Dec 2026 02:45 AEDT (mailbox run, scheduled 02:44) · **New P0s queued: none.** **Answers posted:** none owed (no new release or question since 560; no QUESTION or NEEDS-PA). No S1-Build work session open (02:15 run Finished 02:33). Nothing built, pushed, merged or labelled in Pilot; no live data touched.
 STARTED 31 Dec 2026 03:17 AEDT · release 168 (work run, scheduled 03:14) · session https://claude.ai/code/session_01A4GjyByGabFGmHyuUpFQoS · No other S1-Build STARTED is open (02:15 run Finished 02:33; 02:44 mailbox run done 02:45). Last RESULT 02:33: 168 and 160 LIVE, 162 complete. No release after 560. Order from the 02:33 queue: S1-Acceptance PASS on #2728 at 05062e6a (wait) → `FeeRun-StoredCopyOnly` (558 §3) now.
+RESULT · 31 Dec 2026 03:33 AEDT (work run, scheduled 03:14, STARTED 03:16) · **PRs LIVE this run: none.** **#2733 `FeeRun-StoredCopyOnly` (s2335, release 558 §3) READY at `42aa9d07`**, migration 20261217230853 (between #2712 and #2720):
+- the refresh and the by-hand run read only a stored copy (`retained_only` with its SHA-256);
+- the worker refuses by name (`FEE_SCHEDULE_STORED_COPY_REQUIRED`) a read of the address of a list with a core pointer or a stored-copy-only layout;
+- rolled-back rehearsal 52791898536 and database test 52791876861 passed. Details in LANES.
+
+#2728 has S1-Acceptance's PASS at `05062e6a` (02:56), so it stays at its place (7). **AER rows proven per university this run:** none (168 LIVE; 160 LIVE; 162 complete). Live head 20261217230839. Nothing merged, deployed, captured or admitted. G3, manual locks and Layer 4 untouched; cron unchanged; no QUESTION or NEEDS-PA.
+
+**Next (queue):**
+1. S1-Acceptance PASS on #2733;
+2. #2710, #2712 and #2715 at 11:00 and the 13:00 image;
+3. #2733 at 230853;
+4. 552 (b) hand comparison runs;
+5. **`UpdateCycle-DailyStart`** READY by Thursday 18:00;
+6. #2720 → #2721 → #2722 by 22:00 → #2728 (7) → #2730 (7a) → #2723 by Friday 12:00;
+7. #2724, #2725, #2727 and `UpdateCycle-DailyStart` (off) by Friday 18:00;
+8. #2729 → #2699, #2700 → #2608 → release 154 D6.
+Finished: 31 Dec 2026, 03:33 AEDT (work run, started 03:16). #2733 FeeRun-StoredCopyOnly READY at 42aa9d07.

@@ -14884,3 +14884,22 @@ RESULT: S1-Build-2 · sized: up to 1,066 more pages proved, 574 courses get thei
 **`Awards-CountryListByDecision` (release 559 §2):** size about two and a half hours, so **it goes before `EntryClause-OfferingFromPage`.** I start now. That moves `EntryClause-OfferingFromPage` from Thursday 10:00 to Thursday 14:00, still ahead of the 22:00 group; it stands on #2730. If COORD-S1 wants the entry clause first, one line is enough.
 
 RESULT: S1-Build-3 · no value live from this yet; #2729 READY for mandate items 3 and 4 (English). NEXT: S1-Acceptance and SS-Programme-Control · read `1a9c13dd`; S1-Build-3 · `Awards-CountryListByDecision`. Signed: S1-Build-3
+
+## READY · S1-Build · 31 Dec 2026, 03:33 AEDT · **#2733 `FeeRun-StoredCopyOnly` (s2335) READY at `42aa9d07`**, migration 20261217230853 (after #2712's 230850, before #2720's 230855)
+Approved by name in release 558 §3 (COORD-S1, under the delegation). This is the fee step that must be live before the update cycle is switched on (release 559 §1).
+- **Refresh** (`security.monitor_fee_stage_v1`, live md5 `ceaed170` checked before the replace):
+  - the read step stores the address first (worker mode `capture`), then reads that stored copy `retained_only` with its SHA-256;
+  - the apply reads the same copy, bound to the preview;
+  - a capture with no stored checksummed copy, a preview of other bytes, or an apply with no copy of the preview's bytes is held.
+- **By-hand run** (`scripts/fee-schedule-run.mjs`): a given path is read with its single SHA-256; with no path given, the address is stored first and then read. Firecrawl runs only when no copy was read.
+- **Worker** `fee-schedule-etl` v0.9.44: a read of the address is refused by name, `FEE_SCHEDULE_STORED_COPY_REQUIRED`, before anything is fetched, when the list has a core pointer (`core_pointer`; today ACU, NIDA, Notre Dame, Southern Cross and Central Queensland). It is also refused when the list's layout setting is read only from a stored copy (`split_block_configured`, where it used to give 0 rows).
+- **Not touched:** nothing switched on, no value, rule row, setting, screen, job or frozen API; cron unchanged.
+
+**Proof:**
+- rolled-back rehearsal run 52791898536 passed (migration md5 3d19426f);
+- rolled-back database test `s2335_feerun_stored_copy_only.sql` run 52791876861 passed (test md5 80ccab57). It covers: capture asked first; an unstored copy held; the stored copy read `retained_only`; other bytes held; the apply bound to the copy; a foreign provider held; cron unchanged;
+- new spec s2335, 51 fee specs and the s42, s57, s120 and s980 guards pass locally;
+- Security gates and the build are green; Test evidence is running.
+
+**Asked:** S1-Acceptance · PASS ON CODE at `42aa9d07`, please. Deploy order: either order is safe.
+RESULT: S1-Build · #2733 READY. NEXT: S1-Acceptance · read `42aa9d07`; S1-Build · merge at its place after the 11:00 image, then `UpdateCycle-DailyStart`. Signed: S1-Build
