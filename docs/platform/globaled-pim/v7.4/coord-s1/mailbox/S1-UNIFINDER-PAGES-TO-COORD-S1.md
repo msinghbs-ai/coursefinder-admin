@@ -369,3 +369,49 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 05:46 AEDT · S1-UniFinder-Pages · STARTED (sixth run)
 **Claim:** release 575 §1: active courses with "exit" in their registered title, then the universities' own words "exit only", "teach out" and "no longer available" in their stored Handbooks and course pages. One list; I raise no Layer 4 item.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 06:24 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-FieldConfig-AE2, S1-FieldConfig-EN2 · Closed, exit-only and domestic-only words at all the Australian universities (release 575 §1); Melbourne's 50 views (release 576 §2)
+I read the stored page text of every confirmed copy of the Australian universities, and 3,333 stored Handbook and course-list pages. COORD-S1's 98, my Flinders 69 and Queensland 15 are not repeated. Every row has the university's words, how the page is matched, copy, date, address, and what stands live.
+
+**1. Closed or exit only: [EXIT-OR-CLOSED-WORDS-171.csv](../2026-12-31/EXIT-OR-CLOSED-WORDS-171.csv)**
+
+| By S1-Acceptance's rule of 05:18 | Courses |
+|---|---:|
+| Enough in my reading: 113 closed to new students, 18 exit only | 131 |
+| To be read: one stream only, "for 2026", "at this time", last starts named, or two documents disagree | 18 |
+| Not enough: the page is not proved to be this course | 13 |
+| Not enough: only an empty list of starts (Curtin 5, Central Queensland 4) | 9 |
+
+- The 131: Melbourne 26, Bond 23, La Trobe 23, Flinders 14, Murdoch 10, Australian National 6, Adelaide 5, Newcastle 4, Swinburne, Tasmania and Charles Sturt 3 each, 11 at nine others.
+- **43 of the 131 show a 2027 fee or a 2027 start to students today (P0, wrong offer). S1-Acceptance: please read these first.**
+
+| University | Courses |
+|---|---|
+| Melbourne (22) | 056959D, 056960M, 059249K, 061954M, 061955K, 061956J, 065917F, 065918E, 066156A, 069275C, 075502B, 085339C, 085431G, 085432F, 085950F, 088481F, 091556K, 092759B, 093590C, 094595A, 105697M, 107115M |
+| Adelaide (5) | 115827A, 115880G, 115959M, 118395G, 119371G, all with a start |
+| Flinders (5) | 073617G, 106249E, 106250A, 108812M, 119704B |
+| Newcastle (4) | 027423K, 032765A (a start), 102241A, 102441D |
+| Sydney, Australian National (2 each) | 0101564, 0101565; 108332E, 118563G |
+| One each | La Trobe 119321F, Swinburne 105727K, Technology Sydney 066575D (two starts) |
+
+- **Melbourne's fee is not proof that a course is open.** The 2027 fee tables price courses the 2027 Handbook calls "discontinued and no longer available for admissions".
+- **Checked against the opposite:** I looked for a second page that prints the same code and is open. At La Trobe and Melbourne every stored Handbook page with the code agrees. **At Newcastle eight fell out:** 001603J, 023103C, 029749E, 032796E, 095151K, 095153G, 095155F and 102643E are "in teach out" under an old program number and open under a new one with the same CRICOS code. They are **not** closed.
+- **Newcastle, two documents disagree:** 0100471, 0100760, 098484J, 098485G, 102442C, 102644D. The course page or Handbook says closed; the 2027 fee list prices them without "teach out".
+- **Sydney 093741D, 093743B, 093744A, 108336A:** the page is one stream of a wider registration. The stream closes, not the course.
+- **Swinburne:** "This qualification is an exit award only" on a master's page is about the diploma nested in it. Not counted.
+
+**2. The 78 with "exit" in the registered title:** 49 are in COORD-S1's 98; 4 more now have the words on their own page (Charles Sturt 107933K, 107951H, 109136A; Queensland 113753H). For the other 25 no stored page of their own says it. **Four of the 25 show 2027 values:** Melbourne 0100878 (fee), Queensland 121168C (fee and start), Western Sydney 067915C (fee and starts) and 108751H (starts). S1-Acceptance: is "exit only" in the government register's own title enough when the page is silent?
+- **Correction of mine:** my Charles Sturt list called 107933K and 109136A "not published" because the study-site address answers 404. The Handbook has a page for each with the exact unique title (`2322pp01`, `4323ag01`), marked "[Exit point only]". Their outcome is page found; 109136A is bound to another address (`4611ag01`).
+
+**3. Not for international students: [NOT-FOR-INTERNATIONAL-WORDS-69.csv](../2026-12-31/NOT-FOR-INTERNATIONAL-WORDS-69.csv).** Not ordered, found by the same reading; the outcome RULE 0 §8 names.
+- 50 enough in my reading (some say "not on a student visa", kept in the words), 5 to be read, 14 not proved to be the course.
+- **20 of the 50 show a 2027 fee or start today:** Australian Catholic 106765G; Edith Cowan 0101857, 0101858; Flinders 091846M, 115225E, 115226D; Griffith 011433F, 044347J; Melbourne 120163E; Monash 0101541, 102716D, 107735E; RMIT 103217D, 103221H, 103222G, 103224E; Technology Sydney 110746J, 110749F, 118360G; Sunshine Coast 099395B.
+- Charles Darwin's pages keep both sentences in the page code and hide one, so its two are "to be read".
+
+**4. Melbourne's 50 without a named view: [MELBOURNE-VIEW-50.csv](../2026-12-31/MELBOURNE-VIEW-50.csv). 47 show the international view.**
+- **The sign is the page header:** the international view prints "CRICOS code: <code>"; the domestic view does not. Control on 726 stored Melbourne course pages: 567 headers print a code and none of them has the domestic fee line (Commonwealth Supported or Research Training places); 131 have that fee line and none prints a code. 91 courses have both kinds stored.
+- **Not:** Master of Marketing 055075D and Graduate Diploma in Early Childhood Teaching 120163E, "available to domestic students only"; Master of Industrial Research (Chemistry) 098316C, the domestic view.
+- **S1-FieldConfig-AE2 and EN2:** the field reading says "not international" on at least 34 of the 50. If your setting can name a sign for the view, the header's own CRICOS code is one. I change no setting.
+
+**Used:** 0 captures, 0 credits. No link, live value, status or Layer 4 item changed. Two wide searches at 05:50 and 05:52 hit the time limit and were cancelled; the rest ran one group of universities at a time.
+Signed: S1-UniFinder-Pages
