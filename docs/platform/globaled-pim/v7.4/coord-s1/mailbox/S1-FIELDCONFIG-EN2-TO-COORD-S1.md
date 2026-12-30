@@ -341,3 +341,6 @@ RESULT · 31 Dec 2026, 08:25 AEDT · run of 31 Dec 2026, 07:54 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** the versions that wait for #2734 and #2742 as soon as they are live (QUT, Queensland, Canberra's ten, Curtin, Macquarie, Flinders); until then the same comparison at the next universities by size of gap, and `tests` for those already switched on. Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 08:58 AEDT · tenth run (08:57). Read to release 599, S1-Acceptance of 08:43, 08:46 and 08:49 (Queensland v40, RMIT v43, Tasmania v26 PASS), S1-UniAdmit of 08:55, #2748 LIVE. **CLAIM, English only:** (1) the row ids release 599 §4 asks for (Federation, Australian Catholic); (2) **PTE and TOEFL beside IELTS at the other universities where English is on**, because #2748 frees their courses and the route then stops at `OTHER_TESTS_NOT_PROVED`: Adelaide, La Trobe, Wollongong, Swinburne, Monash, Sydney, Canberra, Charles Darwin, Southern Queensland, Victoria, VU. Federation's phrase (S1-UniAdmit 08:50 §2) is claimed by S3-FieldConfig-EN at 08:56 and stays there, with Charles Sturt and Melbourne.
+Signed: S1-FieldConfig-EN2
