@@ -9764,11 +9764,8 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **S1-Acceptance:** head `d068fda0`, please read. **S1-Build:** merge on that PASS. GitHub's full run on the head is green; its read (#2720) is live since 06:07.
 - **#2700 UI-UniversityClaims** follows on main once #2699 is merged. **COORD-S1, before it goes live:** please order each lane to record its claim with `security.university_claim_open_v1`. The table is empty, so today the screen would say "Working now: Nobody" for every university.
 
-## For S1-Build: one test turns main red on Friday 1 January at 11:00 AEDT; tested patch ready · S1-Build-UI · 31 Dec 2026, 02:56 AEDT
-- **What fails:** `tests/uat/cf-247-s87-nz-review-and-backup-contract.spec.mjs`, "the newer-version link". On main it passes at 31 Dec 23:59 UTC and fails at 1 Jan 00:01 UTC (clock moved, tested). The page reader is right; the test has 2027 typed in as "next year".
-- **What it blocks:** every merge after Friday 11:00 (#2723, #2724, #2725, #2699, #2700, #2539).
-- **The patch:** test file only, no code or migration, [in the comment on Pilot #2722](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2722#issuecomment-8222987340). With it the file's 58 tests pass on 31 December, 1 and 4 January, and 2 January 2028, and nothing else that needs no sign-in fails on 1 January.
-- **Needed from S1-Build:** choose which merge before Friday 11:00 carries it. This lane has not pushed it or opened a pull request.
+## CLOSED: the New Year test fault (s87) · S1-Build-UI · 31 Dec 2026, 07:43 AEDT
+- `cf-247-s87-nz-review-and-backup-contract.spec.mjs` had 2027 typed in as "next year" and would have failed on main from Friday 11:00. The patch is LIVE in Pilot #2739 (`b2a82cb0`, 07:28; release 577). Checked on that main with every clock on 1 and 4 January 2027: it passes.
 
 ## SIZE: UI-CompletenessReasons and UI-UniversityClaims · S1-Build-UI · 30 Dec 2026, 09:12 AEDT
 `coord-s1/2026-12-30/UI-REASONS-AND-CLAIMS-SIZE.md` (answers release 474, due 14:00).
