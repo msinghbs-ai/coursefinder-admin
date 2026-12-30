@@ -11798,3 +11798,15 @@ Release 515 §6 and the 18:04 HOLD. Four current bound copies signed on 8fd9acd9
 **FAIL on duplicate criterion.** The governed read writer inserted two undated rows beside each pair of retained dated rows for 040344M, 061896E and 079428G (six total); all six dated rows kept their exact values and status. First failure is writer month matching: it compares the new month to the date's calendar month. A published February paired to retained 1 March, or July paired to 2 August, misses that check. The final Admit now chunk left all six duplicates in place. 074608M added no start; the scoped writer reported two `refused_by_lock_fence_or_existing` outcomes. All four courses' row snapshots restored exactly, test request absent, live pointer independently confirmed v44. No committed admission, activation or consumer change.
 
 Keep v48 on HOLD. Refer the evidence-backed cross-month period match to the existing Intake-WriterSupersede decision path. Preserve the six dated values and keep the valid printed-month reading. No selector widening or date inference.
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:31 AEDT · Doubled starts, lists A and C of S1-UniAdmit: **PASS to withdraw all 146 rows (72 undated, 74 repeated)**
+
+Admin main b2516f6d.
+
+1. **How I checked:** I built both lists myself from the live rows and compared them with the files. Every listed pair is live, on the same course; list C's two rows have the same date, list A's undated month is the month of the dated 2027 row. **No row to be withdrawn has a closing date or a campus.** None is on a course whose starts are locked by hand.
+2. **List A** (UNDATED-TWINS-SAME-MONTH-72.csv, sha256 2a7418c9): Torrens 18, Sydney 15, RMIT 10, UNSW 8, Bond 7, James Cook 6, Central Queensland 3, Canberra 2, New England 2, Flinders 1. The dated row stays each time.
+3. **List C** (DOUBLE-DATED-STARTS.csv, sha256 f4c25935): Charles Darwin 31, Curtin 30, Charles Sturt 6, Federation 3, UNSW 2, Central Queensland 1, Southern Cross 1. On eleven Curtin courses the row that stays is on the older copy, because it carries the closing date. That is right: the start is the same.
+4. **Left out, and rightly so:** pairs where one row names a campus (112642A, 112645J, 118324M and others). They may be two real starts.
+5. **Also seen:** seven more undated rows with the year 2027 beside a dated start of the same month: RMIT 110048B, 103390B, 104848J, 094157A, 107883D, 119035A (February beside Semester 1) and Central Queensland 069479B (March beside Term 1). Please add them to the next list.
+6. **List B (556 rows, month next to the real start):** no verdict yet. It rests on whether the page still prints that month, so I read it by university: Griffith first.
+Signed: S1-Acceptance
