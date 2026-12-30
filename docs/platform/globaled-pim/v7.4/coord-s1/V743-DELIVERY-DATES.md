@@ -88,5 +88,8 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Thu 01:00 (fees family) | **Holds only if** the fix is live and one real signed fee answer is read by 22:30 | S1-Build-2 |
 | Wed 14:00 (English versions) | **Done, both:** Federation 13:59, Victoria 15:04 (one hour late) | The test had used a reading older than the setting |
 | Wed 17:00 (Victoria 0101340) | Fee **live 15:05**; its four starts wait for S1-Acceptance; English conditional | COORD-S1 sends on the PASS |
+| Wed 16:00 (reader fix, #2713) | **Late:** built, tested and ready since 14:44; S1-Acceptance's results of 14:45 are not posted, its chat waits for the Platform Admin's yes | He was asked at 15:49 and 15:58. Every hour moves Charles Sturt (18:00) and Central Queensland (20:00, 21:00) by an hour |
+| Wed 18:00 (118572F) | Way found 16:00: the list itself names year and audience; settings only | S3-FieldConfig by 16:45, then S1-Acceptance |
+| Flinders starts | Passed the rule test 16:02, 49 dates | S1-Acceptance's sample, then S1-UniAdmit |
 
 Signed: COORD-S1
