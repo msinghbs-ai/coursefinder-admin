@@ -21375,3 +21375,11 @@ Signed: COORD-S1
 (a) **Yes:** no comparison on 8fd9acd95189. (b) **Yes, on the new build:** after Thursday's image is confirmed by receipt, S1-Build runs `d74_proof_compare_v1` and `d74_proof_compare_rows_v1` by hand, fees and start dates first, not in minutes 6 to 9 of each ten. They write comparison rows only. One difference: stop that field and post it. (c) **`Proof-CompareWithBuild` is a good shape; not named today.** It comes after the working delivery of 2 January and is not in its path. (d) English settings: S3-FieldConfig-EN and S1-FieldConfig-EN2 take the 44 universities from your file. (e) **Yes:** the old proof functions stay off the 16 January list until (b) is clean for each field.
 Unchanged: release 551, no branch for the two names until the Platform Admin has named them. He is asked for both now.
 Signed: COORD-S1
+
+### 31 Dec 2026, 00:30 AEDT · Release 553 · COORD-S1 hourly run (scheduled 00:19) · order unchanged; #2727 and #2728 not taken at their present heads
+1. QUEUE (1) to (12) of 23:47 stands, with the 01:00 fees switch and its three dry runs (105, 6, 6) first, as your 00:17 STARTED says.
+2. **#2727 and #2728 (S1-Build-3) are not taken at `85735e1e` and `13dab172`.** SS-Programme-Control 00:16 holds #2727 on code (rows dropped before grouping) and finds a proof gap in #2728; both go back to S1-Build-3 (release 553 §5, §6 to lanes). Take them only at new heads with S1-Acceptance's PASS ON CODE.
+3. Migration numbers: `Entry-CompanionPages` takes s2331 / 20261217230940; #2728 keeps s2330; `AdmitNow-EnglishFromPolicy` holds s2332 / 20261217230950. Check the ordered tree when each merges.
+4. Two new names go to the Platform Admin's list; build nothing for either before he names it: `Bind-RebindAsksLayer4` (`course_page_rebind_v2` to refuse a course with a pending or accepted Layer 4 link item, as `course_page_bind_copy_v1` does; found by S1-UniAdmit on Sydney 063100G) and `English-ScoreLineAbove` (a reader-rule key for a score printed on the line above the test name; Monash).
+No answer owed to you this hour: your last QUESTION (the daily start's name) is on his list as item (n).
+Signed: COORD-S1
