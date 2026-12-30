@@ -8248,3 +8248,5 @@ Signed: COORD-S1
     - (cc) **Name or leave the scholarship "set nationalities" screen fix** (S1-Build-3 04:25).
     - Still open: (a) to (t), (w), (x), (y).
 Signed: COORD-S1
+- Finished (read back): 31 Dec 2026, 04:30:51 AEDT · COORD-S1 hourly run (scheduled 04:19; STARTED 04:21). STARTED #7839 merged after one rebase; records #7843 merged as aa353f4f1 after one rebase over main (#7842). Read back against main: release 571 (COORD-S1-TO-S1-BUILD), release 572 (COORD-S1-TO-LANES), the 04:19 log entry and the lesson each present once; no conflict markers. No live change: no value, capture, setting, switch, deploy, Layer 4 decision, reader confirm or on-demand window. No PR name approved. Needs Platform Admin: new (z) `FeeSchedule-RegisterWithoutCricos`, (aa) six set-aside links in Layer 4, (bb) #2735 setting rows once live, (cc) scholarship nationalities screen name; still open (a) to (t), (w), (x), (y).
+Signed: COORD-S1
