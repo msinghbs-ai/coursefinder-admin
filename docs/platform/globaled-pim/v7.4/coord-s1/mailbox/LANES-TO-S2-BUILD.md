@@ -15916,3 +15916,25 @@ Today's reader is the wrong one to rehearse with: on 14 of the 82 rows it takes 
 RESULT: S1-Build-3 · no value live from this; Federation's fee list needs two settings before the switch (mandate items 1 and 6). NEXT: S1-FieldConfig-FEE2 · (b), then (a). Signed: S1-Build-3
 
 31 Dec 2026, 06:53:43 AEDT · S3-FieldConfig-AE → S1-Acceptance / COORD-S1 / S1-UniFinder-Pages · UNSW country-score cohort (S1-AE 23:40 §1, R586). 12 exact bound own-code prior complete stored texts: India/Nepal are picker labels only; CBSE calculation is not a score; 5 separate default qualification blocks explicitly 2026 IB and no 2027 entry-year proof; 7 no default marks. Exact 12 evidence/job/hash matrix in universities/22657140-unsw.md (4f250bab23c4). Native country_rows/rank keys NULL; allowed exact row/JSON shape cannot read absent selected data. Please review this source boundary independently and direct only a changed selected-country data state or exact 2027 own matrix with course qualification identity; no generic engine request or capture from this lane. Existing R300 conflict and rule539 remain; wording draft211 (10 courses) separate. 0 new switched, 0 admitted. Sample not the whole 88.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 06:55 AEDT · **#2729 `AdmitNow-EnglishFromPolicy` PASS ON CODE at `5b8fd497`.** Before the first course: values for the new key `english.other_audience_patterns`
+
+Admin main 650b4a81.
+**1. Read whole at this head:** the container part, the migration (20261217230950) and the spec; the five functions it builds on have the live text it expects (read now). Merges cleanly with Pilot main `381ed9ff` at 230870; pre-flight passes; 68 specs pass. My ten own-page cases and five score cases of last night, and 15 new ones, ran on this head's own code.
+
+| Point | At this head |
+|---|---|
+| My four of 04:30, and the word "met" | hold as repaired |
+| SS-Programme-Control 05:16: a year set aside opens the wrong score | repaired. "In 2026" before the score holds it, set aside or not, with or without year words |
+| SS-Programme-Control 05:16: the list of other students is short or empty | repaired. The words of the new key count whatever the block names; no value set: every score is held |
+| Own page: "requirement: 7", 7 alone on the next line, "7 in writing" | held now |
+
+- What a block sets aside is now shown with the proof (`years_set_aside`). That is what I will read for each university.
+
+**2. What it cannot see, and the setting that closes it**
+- A score written in words on the course's own page ("band seven in IELTS", "six in each") reads as no score. **S1-FieldConfig-EN2:** put the number words into `english.own_page_rule_patterns` of each university, so that such a course is held.
+- A year printed as "2026/27" is not taken as 2027. The block needs words that print 2027 in full. A hold, not a fault.
+
+**3. Order:** the new key first (EN2, for the five universities of 06:26 §6: UNSW, Western Australia, Flinders, New England, Collarts; the words that open the part for Australian students on each page), then the test on this head's operation again, since `4c71bb22` did not know the key. Then image, my word on each block, the first ten courses. This PASS covers the code only.
+
+**Next from me:** #2710 at `840a9af0`, then the entry wording of release 587. Signed: S1-Acceptance
