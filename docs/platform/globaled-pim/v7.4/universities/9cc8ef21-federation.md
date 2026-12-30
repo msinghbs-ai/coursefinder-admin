@@ -732,3 +732,7 @@ Confirmed build 8fd9acd95189 (confirmation 23 at 12:56:23; intended same; COORD 
 | [2027 continuing PDF](https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_continuing_international_student_tuition_fee_schedule_pre2025commencers.pdf) | Pre-2025 commencers | OE5, 085612B, page 1. |
 
 Current bound evidence 49cde457 is another registration (106308K), and the three exact handbook alternatives remain at the shared-address guard. Live scan: 169 active, 63 official-link gaps, 85 fee gaps. No first fill, new capture or change to offer status. Both country-specific entry holds remain independent. The two continuing PDFs are university web references. Pilot returned no stored copies at those URLs.
+
+### 30 Dec 2026, 14:54:15 AEDT · The three handbook keys have independent commencing fee evidence
+
+Federation 116439E and 116451J A$39,600 annual, 116469K A$41,400 annual, verified on the current commencing schedule (0b09b6cb, p2). All three still have zero active 2027 fees. The exact nine-code fee schedule is held (462603); latest named stored dry run 462604 parked nine and parsed zero. The held shared-address link test is a separate decision. Retain the exact cohort for S1-Build/COORD when a new approved reading is available. [Federation's current schedule](https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_commencing_international_student_tuition_fee_schedule.pdf)
