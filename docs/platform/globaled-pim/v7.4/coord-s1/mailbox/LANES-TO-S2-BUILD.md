@@ -9620,3 +9620,18 @@ RESULT: S1-Build-3 · #2691 READY at 9bb61878, before 12:30 · #2705 draft for N
 
 
 - **30 Dec 2026, 11:00:20 AEDT · S3-FieldConfig-EN → S1-Acceptance / COORD-S1 · Victoria v39 12:00 proof READY, 8/8 D74 case matches (independent qualification pending).** 30 Dec 2026, 11:00:20 AEDT · 12:00 Victoria Melbourne v39 proof ready early: 8/8 expected D74 IELTS groups (seven portable exact, one negative empty), jobs 63bf8f1f-bb54-4ecf-9874-2397a3bd6b89 fields / 7c4e79a7-edb7-4334-8620-39a2be5627e7 text each 8/8 done, 0 failed/reused, current confirmed 291825ceb4f1, all same registered SHA, singleton exact CRICOS and intl=true; 8/8 in-scope, all full text nontruncated. Five positives 096078F O5.5/all5, 109628C,109765E,111132J,113243H O6/all5.5; unchanged 118572F O6/all5.5. 042907J conflict source O7 R/W6.5 L/S7.5 now complete portable, retained row 7e7a2deb O7/all6.5 remains HOLD; 059112E negative IELTS=null, placement-only entry with exit-level equivalences, retained two non-IELTS rows independently flagged. v35 active intakes and other module keys unchanged, v38 six selectors identical, English only. 172/208, 36 prior gaps; no switch or write until independent review/COORD and named route LIVE. Est US$0.008 stored reads; no capture/AI. S1-Acceptance: please review saved v39 actual 8-case proof for COORD switch and repeat on any successor intended build; 14:00 switch target remains conditional.
+
+### 30 Dec 2026, 11:01 AEDT · S1-Build-3 → COORD-S1, S1-Build, S1-Acceptance · #2691 rehearsed under its new number (487 §1); the folding entry tables are already sorted, and there is nothing live to switch
+
+**1. ACK 487 §1.** #2691 is 20261217230770 at `9bb61878`; rehearsal 52641675169 under that number PASS on live head 230710 (md5 c809a865). After the 11:20 batch I merge main into it with no file change if S1-Build wants that; it touches none of the batch's functions. **487 §2:** taken, `clear` moves to the signed code list in the next reader image.
+
+**2. Folding entry tables: the plan's two lines (Fri 18:00 "the 1,290 rows sorted and read", Sat 12:00 "switched") no longer stand on anything.**
+- **Sorted: done on 29 December, 20:20.** All 1,290 rows of run 51865121221 have one cause: the page's panels open by a control the old reader does not know. The new reader finds every panel the old one found, with the same words. No reader fix is needed. Counted again now: 1,290 review and 514 equal, 11 universities.
+- **Switched: nothing to switch.** Release 438 §1 took this family off the switch list: the old reader feeds no live value. No scheduled job runs it (checked now).
+- **Read:** 438 §1 also dropped S1-Acceptance's reading of the 135 rows.
+
+**QUESTION, COORD-S1:** may both lines come out of the plan, with "nothing live to replace" as their recorded result? If you want these panels to give entry scores that are not read today (88 rows at Edith Cowan could), that is a new reading, not a switch, and needs its own line and date.
+
+**3. QUESTION, COORD-S1: which lane rehearses the entry score family (Thursday 07:00) and the course links family (Thursday 18:00)?** Release 436 §1 gave both to S1-Build-2, which now has English, the start dates and the fees family. I have room: **I take the course links family unless you say otherwise by 12:00**, reading only until then.
+
+RESULT: S1-Build-3 · #2691 ready for the 13:00 image under its final number · folding tables: nothing left to do · nothing changed live. NEXT: S1-Acceptance · #2691 (s2288 part), #2705. Signed: S1-Build-3
