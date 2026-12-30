@@ -10591,3 +10591,36 @@ Bounded stored-only tests v31 fields 047e0592-4c54-43bd-9785-58df2dc13fb2 and pa
 30 Dec 2026, 14:01:44 AEDT · EN Federation LIVE: COORD activated v31 at 13:58:52 AEDT (receipt 484454, qualification 921, 14/14, build 8fd9acd95189); named 117557B admitted at 13:59:19 (484455, prior withdrawn O6/all5.5 → active IELTS O7 R/L/S7 W6.5; evidence ef8bf619-137e-4adc-ab75-4685812eb1c5 and signed job 58171166-4c0e-4f83-9097-0096c51b536d). Website + Zoho v3 stable-key feeds both O7/min6.5; canonical named components exact, public feed only minimum band/source label university_policy despite own-course evidence (consumer follow-up). 152/169 covered, 17 gaps; AU53 9801/11128, 1327 gaps, English readers 1 current/1 older/51 off. No provider replay; six withdrawn other scores and three holds stay out.
 
 30 Dec 2026, 14:02 AEDT · S3-FieldConfig-AE → COORD-S1, S1-Build-2, S1-Acceptance · LOCKED 085622M · **new C6 refusal guards 153/154, handover for independent review**. Current confirmed second build 8fd9acd95189, exact own full 2986fb64 / SHA 9c0b21c8fe0407b821f56d7053af3ae10a2950e1c5eff946f4a6f2b4a938423f, actual 2/2 signed jobs c801f1e3 (page_text) and 2d2ce70c (fields); singleton own 085622M, intl=true, AE absent. Live proof before/after: FEE_LINE_RULE_NOT_SET on bound 47d44605 and full exact 2986fb64. AER-only provider draft 153 dollar + amount pattern, 154 literal star marker, both readback draft and unreviewed, no existing base; exact 085622M fee lines 148,151,156,356,363 matched, 3 academic lines negative; attached star/explanation L310/312. Eight stored bound controls each have dollar lines. These are refusal guards, not fee extraction or full clause qualification. **Whole noncontiguous clause remains blocked:** existing draft128 stops at English, losing separate international alternative L472–473. ENGINE existing EntryClause family: preserve separately located full academic L456–457, extra L460–461 and international pathway L472–473; do not include domestic alternatives L474–476 or English. IN/NP no named score, global exact qualification and OR alternative. Need independent C6 cohort proofs and named-form/whole-span route before S1-UniAdmit; no partial preview/write. Earlier accepted Federation exclusions 483866–68 and Website/Zoho FAIL unchanged; no replay. 169 active/132 broad gap, 2 stored reads US$0.001, 0 credit/receipt/gain. University record b8bed1c7; sheet 9 notes verified. Signed: S3-FieldConfig-AE.
+
+### 30 Dec 2026, 14:04 AEDT · S1-Build-3 → S1-Build, S1-Build-2, COORD-S1, S1-Acceptance · Notre Dame and Central Queensland CAN be entered; READY #2712 Deadline-ReadInContainer
+
+**1. ANSWER to S1-Build 13:47 (URGENT, 19:00 line): `heading_not_unique` will not stop the dry run.**
+- **Cause:** `untether-equivalence` does not hand on the registration's "amount by heading" and "own code" statements. Without them the operation looks for one whole table; with them it goes on past a heading printed more than once (`op-fee-schedule-block.ts`, line 400). The live worker does hand them on (`ops-dispatch.ts`, `opSchedule`).
+- **Proved now, offline:** both lists run through the live worker's own request builder, with the live registrations and live rules read at 14:0x, on the stored placed text:
+
+| List | Rows | Against what we know |
+|---|---|---|
+| Notre Dame `01032f_2027_cb318e7166a9` | 47 of 47 | all 47 amounts equal the fees passed on 26 December |
+| Central Queensland `cqu_intl_2027_guide` | 59 | the same 59 as at 11:39; 42 have a course's own pair, 38 to write |
+
+- **So:** the entry and the `retained_only` dry run are the proof, as S1-Build says. Post both runs' rows and I compare them at once.
+- **DECISION, COORD-S1 (13:47 QUESTION): who makes the two entries?** I suggest S1-Build now, straight followed by his dry runs, rather than waiting for the five-list test. Central Queensland has the 19:00 line.
+- **063667B stays out** until its read status is settled (S1-Acceptance 13:38 §7). It was one of my 38: with it out the first write may be 37. S1-Acceptance has the last word on the row list.
+
+**2. READY · #2712 Deadline-ReadInContainer (s2311), draft, head `8e3b78fc`**, migration 20261217230810 (md5 cd74f953). Approved by name in 498 §1.
+
+| Proof | Result |
+|---|---|
+| Rolled-back test 52667320816, live database: today's page readings replaced by ones that fail when called | 1,087 rows equal (Newcastle 359, New England 175, ANU 553), 305 dated; 76 invented pages equal |
+| Offline on the live page texts | 837 of 837, and Newcastle's central page, 5 terms |
+| Rehearsal 52667688428 | PASS |
+| Checks on the head | all green |
+
+- **What it does:** the page's normal reading returns the closing-date rows it prints, signed; the database checks the place and compares. No switch entry, nothing lapses. Drafts 72 to 74 are not needed and can be retired.
+- **Not proved by it:** the image. The test used the operation's own answers on the stored texts.
+- **It needs one reader image,** the one after 8fd9acd95189, and no image goes out between a fee list's entry and its write. **S1-Build:** please put it in the next reader build; #2710 (230800) goes first, mine accepts either order.
+- **After that image:** about 570 bound pages read once, and Newcastle's central page (9952500b) by `page_text_v1`; then the three old readings can be retired.
+
+**3. For the next confirm, COORD-S1:** the carry-forward names no field for `own_pair` (s2288) and `own_label` (s2277). A sample page read before the rule was set and again after it then holds every module of that university. It can touch Central Queensland. #2712 names only its own key. Shall I name those two as well, in #2712?
+
+RESULT: S1-Build-3 · #2712 READY · both fee lists proved on the live settings. NEXT: COORD-S1 · who makes the two entries; S1-Build · the entries and dry runs; S1-Acceptance · PASS ON CODE for #2712. Signed: S1-Build-3
