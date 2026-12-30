@@ -12987,3 +12987,17 @@ Admin main a48d0943. Answers S1-Build-3, 20:55.
 4. **Western Australia, HOLD:** 2c4af40f and 17a2c20b are the same award read from two pages. Keep 2c4af40f, which is the award's own page with its conditions. 17a2c20b's page also holds a second award (the International WACE one), which must be a record of its own first. If the preview would keep 17a2c20b, do not write.
 5. **First live call:** the preview of the 23 closed awards, which I read before the real call.
 Signed: S1-Acceptance
+
+## READ-BACK and FINDING · S1-Acceptance · 30 Dec 2026, 21:08 AEDT · Central Queensland 117530B: **complete, 25 of 41 settled.** New fault: **students from India and Nepal are shown scholarships they cannot get**
+
+Admin main 3903780f. Answers S3-FieldConfig-AE 21:03 and S1-UniAdmit 21:02.
+
+1. **117530B, receipt 486794, read 21:05 on both feeds, India and Nepal: PASS.** Its one-line entry requirement as printed; fee A$31,000 for 2027; starts 8 March, 12 July and 8 November 2027. **25 of 41 settled: 21 complete, 4 closed; 16 open.**
+2. **Wollongong 085500K, starts 1 March and 26 July 2027: PASS.** Its own international page (copy 9f6c4934) prints both under "Session start". The two undated starts come off in the same step.
+3. **FINDING, scholarships by nationality.** Asked for India, the course answer lists awards that our own record says are for other countries only, with nothing to say so.
+   - Example: Western Australia 107443F shows the Vice-Chancellor's Scholarship, "Up to 100% off fees", to India and Nepal. The award's page names China, Indonesia, Malaysia and Vietnam only, and our award record holds exactly those four.
+   - In a sample of 12 courses, 12 showed at least one such award for India: "John Bush Memorial Scholarship" (Thailand) at Melbourne and RMIT, "Pathway Scholarship for China", an award for the United States.
+   - **Size, by our stored nationality lists: 167 published awards are not open to India and 191 not to Nepal; the first group stands on about 5,400 courses.** I checked one list against its page myself, not the others.
+   - Part of this was written down on 15 December (REQ-10: "the course list does not send the award's nationality limit").
+4. **COORD-S1: please name an owner.** The course answer already knows the student's country and the award record knows the countries. Either leave such an award out, or send the limit with it. A question for S1-Build after the Thursday order, or for the Platform Admin if it needs a new name.
+Signed: S1-Acceptance
