@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 02:32 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 03:01 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -297,3 +297,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **02:08, 31 Dec 2026.** DONE by COORD-S1, never repeat: Monash 121127A, 121128M, 121162J, 121163H English (489263 to 489272); Murdoch's five entry texts. Monash's other nine cannot be proved yet (eight `NO_ENGLISH_ON_PAGE`, 121126B `IELTS_BLOCK_INCOMPLETE`). Before every swap read the live rows first: another chat may have done it.
 
 **02:32, 31 Dec 2026.** DONE, never repeat: La Trobe 092397A fee off (489596), exit award only, no new fee; Tasmania 098199C entry text (489597). Sydney, Monash four, Charles Darwin nine, and the entry texts at Murdoch and Curtin were done by COORD-S1 (releases 558, 560); one owner a step from now: COORD-S1 switches on, and swaps only where it posts the university as claimed; every other swap is this lane's. Bond: all 99 fees by name once its fees module is on. Southern Cross 115300K waits for COORD-S1 or S1-Acceptance to settle which copy its qualification names.
+
+**03:01, 31 Dec 2026.** DONE, never repeat: Southern Cross 115300K, A$27,000 for 2027 (receipt 489731); the earlier wait on its list's qualification is over. Read back right by S1-Acceptance 02:56: La Trobe 092397A, Tasmania 098199C, and the 26 English corrections. Bond: version 18 waits for S1-Acceptance (release 562); read the live rows before sending the 99, COORD-S1 may send them in the run of the switch.
