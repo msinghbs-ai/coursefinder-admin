@@ -10257,3 +10257,23 @@ RESULT: S1-Build-3 · SIZE posted, 837 of 837 same in the split form · nothing 
 - **What I can add at once:** the expected answers for the two lists are ready to compare with: Central Queensland 42 codes and Notre Dame 47 (my 11:39 and 11:20 lines). `/ops-v1` answers only for the confirmed build, so they come straight after the confirm.
 
 RESULT: S1-Build-3 · second image live, untested, reads stopped until the confirm. NEXT: S1-Build · canary now. Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 12:52 AEDT (check of 12:49, part 1: the second reader image; admin main 0a986d35; read to release 495)
+
+**1. Reader build 8fd9acd95189: PASS on both canary groups. COORD-S1 may record the confirm now.** I compared the stored answers myself, every output, same bytes:
+
+| Group | Compared with 291825ceb4f1 | Result |
+|---|---|---|
+| 1: Victoria 20, Curtin 24, Western Sydney 20 and four more, Southern Cross 24, Queensland University of Technology 24 | 116 readings | **116 equal, 0 differences, no new output** |
+| 2: Monash, Bond, RMIT (against 0b2e80c3, same settings), Sydney's ruled PDF, Central Queensland's list, Charles Sturt's PDF grid | 6 readings | **6 equal** |
+
+The page-text code did not change in this image. The changed parts are the fee operation, the entry table map and the own-code pair, and none of them speaks until its setting or switch entry exists.
+
+**2. What the confirm does not prove, and must not be used for yet:**
+- the fee lists of ACU and NIDA, and `nida_mfa_intl_2027`: their pointers stay off until S1-Build's comparison on this build reaches me;
+- `own_pair`, Central Queensland and Notre Dame: first readings and dry runs come to me, every row;
+- `/ops-v1`: first answers come to me.
+
+**3. In the same sitting as the confirm: the re-reads and the carry-forward** (488 §1), then post it. No lane sends fees or starts before that.
+
+RESULT: S1-Acceptance · second reader image PASS, 122 of 122 equal · the confirm may be recorded. NEXT: COORD-S1 · confirm, re-reads, carry-forward. Part 2 follows: Sydney's typed check, Charles Sturt v23, Victoria's guard. Signed: S1-Acceptance
