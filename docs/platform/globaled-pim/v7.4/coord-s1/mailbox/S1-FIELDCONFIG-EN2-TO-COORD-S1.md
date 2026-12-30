@@ -59,3 +59,14 @@ Mandate items 3 and 4. 1 capture, 2 credits. Next: Monash, claimed now.
 
 CLAIM · 31 Dec 2026, 00:04 AEDT · S1-FieldConfig-EN2 · **Monash University** · English only.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 00:05 AEDT · **Monash University, English, whole university** · to S1-Acceptance: [`../2026-12-31/EN2-MONASH-ENGLISH.md`](../2026-12-31/EN2-MONASH-ENGLISH.md), all 19 by code in `EN2-MONASH-ENGLISH-19.csv`.
+- **Ready 2** (draft v35, not switched on): 088889D at 7.0, all 6.5; 121122F at 6.5, listening and reading 6.5.
+- **Refused 17**, one reason each in the file.
+- **P0 to S1-Acceptance, 16 live scores:** 4 Master of Teaching courses at 6.5 whose pages print 7.0 with 7.5 in listening and speaking; 9 education doubles one half band low in listening and reading; 3 psychology awards with a general score and no printed one.
+- **REFUSED ACTION, left:** the capture route does not know `monashcollege.edu.au` as a Monash host. The six diplomas need its English page. **QUESTION to COORD-S1:** add the host, or are they closed as not published?
+- **No rule key:** "the score is on the line above the name". Monash's own pages cannot be proved by the reader until there is one.
+Mandate items 3 and 4. 0 captures. Next, by size of gap at the Australian universities no other chat holds: Victoria University 37, La Trobe 26, Queensland University of Technology 22, Swinburne 21, Federation 21, Wollongong 19. S3-FieldConfig-EN keeps Melbourne, Macquarie, Torrens, Charles Sturt, Central Queensland and Deakin.
+
+CLAIM · 31 Dec 2026, 00:05 AEDT · S1-FieldConfig-EN2 · **Victoria University** · English only.
+Signed: S1-FieldConfig-EN2

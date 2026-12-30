@@ -1278,3 +1278,7 @@ COORD-S1 switched intakes from v32 to v34 at 22:51:56 AEDT (activation 529), cit
 - **487538:** row `a400f4d3-8dab-4e39-81a4-ea5f3312c780` is active for **19 January 2027**. Receipt job `a7b58115-b7bb-4c5c-af52-2d9879ba14e1`, confirmed build `8fd9acd95189`, own international copy `bda3ecdf-93bf-42a1-a5c1-790ada131f0c` and SHA-256 `dc6e9b8524db828edff6126e41586e36a01586f2ed95956d4400b6c7d020c210`. The exact retained quote is “This course commences 19 January, 2027.”
 
 Website v3 and Zoho v3 both show only the 19 January start, with the A$55,140 tuition retained. One Monash course gained a dated start through S1-UniAdmit. The result closes the requested v34 intake handoff. No replay, new reader job or spend by this lane.
+
+
+### 31 Dec 2026, 00:05 AEDT · English, whole university (S1-FieldConfig-EN2)
+19 gaps: 2 ready (draft v35), 17 refused. Monash prints the score on the line above "overall score for IELTS (Academic)"; no rule key reads that. The six Monash College diplomas need `monashcollege.edu.au/study/courses/diplomas/english-language-requirements`, a host the capture route refuses. 16 live scores to check and 70 without bands: `coord-s1/2026-12-31/EN2-MONASH-LIVE-CHECK.csv`.
