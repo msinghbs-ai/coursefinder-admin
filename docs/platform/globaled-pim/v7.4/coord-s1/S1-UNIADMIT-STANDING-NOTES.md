@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 08:50 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 08:55 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -329,3 +329,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **08:44, 31 Dec 2026.** **Nine wrong rows wait for S1-Acceptance's yes, then `course_english_row_withdraw_v1` with the copy named in my entry of 08:44:** Melbourne 061211F (45aa5468), 073115G (75ba8470, 57c8d59a), 071302J (6ff8aee6, f3821c81); Queensland PTE 116545C (2c70ea43), 118937D (31c3bfff), 118294A (bbb4575a), 116546B (d287a95f). If Queensland v40 is on first, replace the first three. **#2748:** a score that would go DOWN only when S1-Acceptance named the course; up and same ten at a time, first ten read. Wollongong's eight are named. First fills at the 17 universities previewed 08:42: none can go (pages), do not preview again; Monash 088889D and Wollongong 092064M wait for COORD-S1's link decision. The 23 awards: S1-Build-3 previews, S1-Acceptance reads, then release 548.
 
 **08:50, 31 Dec 2026.** S1-Acceptance PASS 08:43, to send when a version reads or is on: Federation 121314J, 088971K, 072732A (needs the phrase "IELTS band score of", asked of EN2); Australian Catholic 051777F, 079454F, 068238E, 071515G, 078172B, 084338A, 084339M, 085312C, 106767E, 111438B, 055926K, 096831M; Griffith 094400F. HOLD: 083215J, 111756K, 116439E, 116451J, 116469K. Links off 058929E, 095524G, 068238E and the link decisions of Monash 088889D and Wollongong 092064M: COORD-S1 (`delegated_course_link_decide_v1` is a decision, not mine). Wollongong's five first scores read back right.
+
+**08:55, 31 Dec 2026.** DONE, never repeat: seven wrong English rows off (491724 to 491730: Melbourne 061211F, 071302J, 073115G; Queensland 116546B PTE). **Queensland 116545C (2c70ea43), 118937D (31c3bfff), 118294A (bbb4575a), PTE 30: replace by v40; if v40 is not on by 09:40, take them off** (copies cd6eeea5, 398007a1, afbadc05; S1-Acceptance yes 08:46). PASS 08:49 for Queensland v40, RMIT v43, Tasmania v26; COORD-S1 switches; then preview and write ten at a time, never RMIT 076733A, Tasmania 0101853, nor PTE at 116546B. 071302J: right IELTS is 7.0, writing 7.0, others 6.5; no route adds it beside a live PTE today.

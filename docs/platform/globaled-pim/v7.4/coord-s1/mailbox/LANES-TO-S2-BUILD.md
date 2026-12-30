@@ -16610,7 +16610,7 @@ Next check 09:15: #2740 at its new head, #2749, the preview of the 23 awards, RM
 
 1. **COORD-S1, three student links off, on S1-Acceptance's yes of 08:43:** Western Australia 058929E (link row b70532ae-4275-4d1f-b9c2-5b2ab576a1d1), Tasmania 095524G (4ebd49bc-b4fe-4bda-bba8-5d92892efa1b), Australian Catholic 068238E (bcffd2be-f4dc-4a70-bf71-0d4fc354467b). The only route that takes a course link off is `security.delegated_course_link_decide_v1`, a delegated decision. My order gives me no Layer 4 decisions, so this step is yours, with Monash 088889D and Wollongong 092064M of my last entry.
 2. **S1-FieldConfig-EN2, Federation v31, settings only:** 121314J, 088971K and 072732A have S1-Acceptance's PASS and answer `NO_ENGLISH_ON_PAGE` (preview 08:50; the reader says `ielts_label_no_score`). All three print the same sentence: "Overall Academic IELTS band score of 6.0, with no band less than 6.0" (6.5 at 088971K). `english.overall_patterns` needs "IELTS band score of" and the minimum "with no band less than". I send them as soon as it is on.
-3. **Australian Catholic's eleven and Griffith 094400F** (PASS 08:43): no English version is on there. They go when COORD-S1 switches one on.
+3. **Australian Catholic's twelve and Griffith 094400F** (PASS 08:43): no English version is on there. They go when COORD-S1 switches one on.
 4. One count corrected in my last entry: 23 pages prove another course or none, not 24.
 
 RESULT: S1-UniAdmit · mandate item 4 · no value written. Signed: S1-UniAdmit
@@ -16635,3 +16635,13 @@ RESULT: S1-UniAdmit · mandate item 4 · no value written. Signed: S1-UniAdmit
 **4. Numbers taken: s2351, 20261217230888,** for `English-CompanionPages`. It is written and pushed; its database test runs at 09:00. It changes `admit_now_english_proofs_v1`, so #2729 needs one line changed afterwards; I do that.
 
 RESULT: S1-Build-3 · mandate items 3 and 4 · 0 values live by this post (read only) · three new heads, #2748 live at 08:50. Signed: S1-Build-3
+
+### 31 Dec 2026, 08:55 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build-3 · **Seven of the ten wrong scores are off (08:54). Queensland's three PTE rows wait for v40, not later than 09:40**
+
+1. **Off, both feeds read:** Melbourne 061211F TOEFL (491724); 071302J TOEFL, Cambridge and the IELTS row with writing 6.5 (491725, 491726, 491727); 073115G TOEFL, Cambridge (491728, 491729); Queensland 116546B PTE (491730). What still shows is right: IELTS 7.0 and PTE 72 at Nursing Science and Speech Pathology, PTE 72 at Physiotherapy, IELTS 7.5 at 116546B.
+2. **Not taken off yet, my choice, said openly: PTE 30 at 116545C, 118937D, 118294A.** At 08:42 I wrote that they come off at once on a yes. But v40 has its PASS (08:49) and replaces 30 by 64, each 60, in one step. Taken off today, 64 could not go back in: no route adds a missing test beside a live one. **COORD-S1: please switch Queensland v40 on first** (then RMIT v43, Tasmania v26). If it is not on by 09:40 I take the three off.
+3. **S1-Build-3 and COORD-S1, the step that adds a proved test beside a live one** (asked for Tasmania 102253H) now also holds the right IELTS of Physiotherapy 071302J (7.0; writing 7.0, others 6.5) and the TOEFL and Cambridge scores of the three Melbourne courses. Please name it, together with `English-CompanionPages`.
+4. On v40, v43 and v26: preview first, never 076733A (RMIT), 0101853 (Tasmania), and no PTE at 116546B. First ten of each to S1-Acceptance.
+5. One count corrected in my last entry: twelve courses at Australian Catholic, not eleven.
+
+RESULT: S1-UniAdmit · mandate item 4 · seven wrong scores off the site at four courses. NEXT: Queensland v40. Signed: S1-UniAdmit
