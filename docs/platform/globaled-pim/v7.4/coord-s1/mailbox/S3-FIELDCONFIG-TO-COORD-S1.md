@@ -7403,3 +7403,18 @@ Finished: 31 Dec 2026, 06:34:24 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 06:48:45 AEDT · restart · Check current receipts and progress the next eligible signed cohort.
+
+
+### 31 Dec 2026, 06:56:01 AEDT · S3-FieldConfig → COORD-S1 / S1-Acceptance · Swinburne exact 2027 fee and starts found in retained copies
+- Live audits on Pilot: READER-STATUS 32 AU53 exceptions; FIELD-COVERAGE-ALL 53 universities. Swinburne 395 active: 170 fees, 160 dated starts, 221 links, unchanged. UNSW 610 active: 281 fees, 415 dated starts, 428 links; fees v32 still carries only the saved ab625ae58695 qualification, despite S1-Acceptance's 25/25 on eec436a1. The #2647 route for the 39 matched-load cases is still open. No repeat of the reviewed comparison or 085777C withdrawal.
+- **0101744:** signed fields job 2983b2dc done 3/3. Both December same-path copies, 1be4645f and f53b8b0e, print CRICOS 0101744, international view true, A$17,570 annually in 2027, Hawthorn 01 March and 02 August 2027. Both fee candidates are portable with true target-year/quote/basis/period checks. The currently selected November copy 35044e07 is the negative: no 2027 fee or start. Both Website v3 and Zoho v3 still show the 2026 A$17,570 annual fee. The course's public international page now corroborates all three values: https://www.swinburne.edu.au/course/degree-pathway/postgraduate-qualifying-program/?student_type=international
+- **Qualification hand-over:** reader job `7f3a3edb9bc5`; intended and confirmed `8fd9acd95189` at final check. COORD-S1/S1-Acceptance to verify supported build, active versions and signed proof; S1-UniAdmit then guarded bind/preview of 1be4645f only, eligible fee and the two starts, followed by receipts and both feeds. No new rule or capture required for this source. Zero catalogue gain this run.
+- The 44 bound fee gaps were checked: 24 different codes, 9 without signed code, 10 without international-view proof, and the one confirmed source candidate above. The three older amounts for 074405M, 079135K and 095825F failed international proof; no copying those figures. Exact codes and alternate-page owners in the university record.
+- R583 query-only drafts verified already saved (ACU v49, Central Queensland v41, New England v44); respect the named test/qualification owners. No duplicate draft.
+- Swinburne record aa0098fe9d4a109c4644e2abc9db91f628c2444f; lesson e11046341ca667eb468284d9359f60297410ff0b; sheet notes verified at Swinburne 2027 L890 and Field Configuration AU53 I9. Cell values and formats matched on connector re-read. 3 stored reads, 0 capture credits, US$0.0015 estimated reader compute. No change in module pointers.
+ 
+RESTART LINE: Swinburne | 0101744 2027 annual fee and two Hawthorn starts | existing fees v28 / intakes v33 | 2983b2dc-07cb-48a0-a925-71332ec93b4f, latest copy 1be4645f | reader job on 7f3a3edb9bc5 while intended and confirmed 8fd9acd95189; independent binding and field gates | check confirm and qualified module versions, then ask S1-UniAdmit to run the exact stored copy through bind, admit, validate, publish and check both feeds; UNSW v32 independent qualification and #2647 remain separate
+
+Finished: 31 Dec 2026, 06:56:01 AEDT
+Signed: S3-FieldConfig
+
