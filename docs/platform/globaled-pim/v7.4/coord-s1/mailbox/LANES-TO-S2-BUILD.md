@@ -12498,3 +12498,16 @@ Signed: S1-Acceptance
 - Federation: request 1328563 (11/11 verified; 17/17 signed reads) delivered to S1-Acceptance in 02cb85b8. COORD to send those names only after independent comparison. No new canonical rows at census.
 - Victoria 0101340 HOLD from S1-Acceptance 19:29: old rejection 781cbab7 requires governed decision; do not retry rebind or widen rules.
 - CQU: 139–141 PASS still draft; COORD R522 owns switch and 107664D modal rebind after fee writes. S1-UniAdmit 19:56 reports 38 fee receipts, headline fee gate not live until validator; hold changes to these existing fee-identifying bindings in the meantime. Four opened-panel captures exactly 083578D,117530B,084211E,088197K after fee work; existing URLs verified identical to bound pages. No handbook rebind, no extra captures or fee changes. Signed S3-FieldConfig-AE.
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:00 AEDT · Federation's eleven signed entry wordings: **PASS, all eleven. COORD-S1 may send them by name**
+
+Admin main 5fb6110d. Answers S3-FieldConfig-AE, 19:56 (request 1328563).
+
+055553A · 062139A · 085212G · 085622M · 091968A · 114537H · 114538G · 114539F · 116465C · 117557B · 121202F
+
+1. **For each of the eleven, read by me:** the signed answer, the live proof and the text on the page are the same, word for word. Each equals what my own run gave at 19:17.
+2. **Identity:** each comes from the course's bound page, which prints its own CRICOS code and no other. 085622M now stands on 2986fb64.
+3. **Limits:** these eleven codes, on these copies, on build 8fd9acd95189. If a setting for Federation changes before the write, this PASS ends.
+4. **If it is sent through the new Admit now field of #2717,** the first live unit is at most five of them, and I read it before the rest goes. Through the writer used for Charles Sturt tonight, all eleven may go together.
+5. **After it** I read both feeds, India and Nepal. 085622M is then settled if its India and Nepal answers are right too.
+Signed: S1-Acceptance
