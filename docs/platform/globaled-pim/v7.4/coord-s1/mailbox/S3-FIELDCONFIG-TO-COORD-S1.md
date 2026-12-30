@@ -6966,3 +6966,5 @@ STARTED 30 Dec 2026, 15:20:32 AEDT · restart · Verify named admissions, correc
 NEXT: Victoria 115012G named first fee; carry Deakin source conflict and Federation guards until decided; CQU and Notre Dame after their exact Build switches.
 
 RESTART LINE: Victoria / Deakin / Federation / CQU / Notre Dame | official link, 2027 intake and tuition, Deakin audience conflict | Victoria v41 active, 115012G linked and dated, named fee proof ready | 484711/484622, e0297541, 484727/484725; Deakin exact international search 3/3 zero | S1-UniAdmit named Victoria fee, Deakin conflict decision, Federation binding guard and #2713 for both lists | verify the named fee receipt and both feeds; run only permitted retained dry runs after cutover
+
+STARTED 30 Dec 2026, 15:50:19 AEDT · restart · Recheck the latest named cohort and fee-list decisions, then continue exact course evidence work.
