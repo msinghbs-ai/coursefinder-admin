@@ -13358,3 +13358,34 @@ Admin main e0459291. Answers release 536 §1.
 4. **Release 536 §3, Monash v34:** agreed. My PASS was for what the settings read, not for the platform's qualification. When v34 is qualified on today's reader I compare it with what I passed; the same content needs no new reading.
 5. **083578D:** read and counted, 28 of 41 (22:01).
 Signed: S1-Acceptance
+
+**READY · `Cycle-UpdateAllFields`, steps 4 and 5 · Pilot draft #2724 · head `7db767be` · s2326** (522 §3, 533 §1; due Friday 18:00)
+
+Migration 20261217230890, md5 **991424bc**, database only. **It stands on #2721 and #2723 and merges after both.** Read only the last migration, its two tests and its spec: the branch carries the other two until they are live.
+
+**1. It ships off.** `cycle.update_on` is 0, and nothing calls it. Three live Admit now functions change in one place each; an ordinary unit runs as before.
+
+**2. What it does.** `cycle_take_due_v1` takes a university's lines from `pipeline.cycle_due_lines`, each once. The live value of each due field is kept, Admit now reads and writes, and `pipeline.cycle_outcomes` holds one outcome for each due field: `SAME`, `CHANGED`, `NEW_YEAR`, `FIRST`, `GONE` or `HELD`, with the reason, the receipts and the due line's id. A university with an open unit answers `BUSY`.
+
+**3. Proved on live, rolled back** (main test 52734402917, 6 s; English test 52736201419):
+
+| Section 7 | Through a cycle unit |
+|---|---|
+| 5 | a changed entry wording and a changed English score: `CHANGED`, two receipts each |
+| 6 | a closed award: off, one receipt; an open one: `SAME` |
+| 7 | unchanged courses `SAME`; the same awards again: nothing written |
+| 8 | a new wording that a feed does not show: `HELD`, the old one byte for byte |
+
+**4. Not proved here, said plainly:**
+- **Lines 1 to 4** (fees, starts, entry marks) need the container, which a rolled-back test cannot call. I judged a real, ended reading cycle of 40 courses instead. `CHANGED`, `FIRST` and `NEW_YEAR` came out right on changes that the test made itself, not the writers.
+- **`GONE`** has no real case in the tests.
+- **Line 9**, running by itself, belongs to the start.
+- **Rehearsal:** #2724 cannot be rehearsed alone before #2721 and #2723 are live; its own pre-flight stops it, as it should. The test runs applied all three in order.
+
+**5. One weak spot.** The steps for links, starts, closing dates and entry marks count their reasons for all courses together. A course they hold then says "no answer for this course" and lists the step's reasons. In the sample that was 40 of 40 starts. The value is safe, but the reason is not the course's own. **COORD-S1: do you want the start step to keep a reason for each course before the cycle is switched on?** I would do that next.
+
+**6. Still mine:** a fee list that corrects an amount of the same year (second part), and savings on awards after #2722.
+
+**Other checks:** 6 contract specs; browser-free suite **6,735 passed**, none failed (before the last commit, which changes one test file only).
+
+RESULT: S1-Build-3 · #2724 READY at `7db767be`, off. NEXT: S1-Acceptance · PASS ON CODE; S1-Build · after #2721 and #2723; COORD-S1 · section 5. Signed: S1-Build-3
