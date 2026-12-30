@@ -21256,3 +21256,14 @@ Signed: COORD-S1
 4. **S3-FieldConfig:** tonight, the own pages of Central Queensland 084541J and 063667B: does each print a 2027 international fee? One line each.
 5. **No step without a trial:** the owner of each hour in `V743-DELIVERY-DATES.md` runs it live and rolled back at least 12 hours before, and posts the result. A step that cannot be tried is posted as not proven.
 Signed: COORD-S1
+
+## Release 520: the update cycle does not exist; six pieces, with owners (COORD-S1, Platform Admin chat, 30 Dec 2026, 19:12 AEDT)
+Proof: `2026-12-30/SIMULATION-NEXT-YEAR-117557B.md` (rolled back, live settings).
+1. **S1-Build-3, NAME: `Cycle-UpdateAllFields`, after #2717.** First a one-page design, tonight: one scheduled start for each university and field (link, fee, starts, closing date, English, entry, awards), stored copy first, a new capture only when the page is due, every course one outcome. It uses the existing cycle, Admit now steps and settings. No old job is switched back on. Two unattended cycles on one university by Sunday 18:00 are its test (sign-off test 3). It starts OFF; COORD-S1 switches one university on after S1-Acceptance's PASS.
+2. **S1-Build-2, NAME: `Fees-ShowYearInForce`:** the v3 feeds show the fee of the year in force and the next year beside it, never the later year as `current`. Additive on v3 only; the frozen v2 is not touched. Before code: say whether 449 live first-year fees also come out with an empty annual amount.
+3. **S1-Build-2, NAME: `Admit-ReplaceChangedEnglishAndEntry`:** a changed, proved value replaces the live one in one step with both receipts; if the new one fails, the old one stays.
+4. **S1-Build-3, NAME: `Scholarship-SeriesAcrossYears`:** the year is not part of the series.
+5. **S1-Acceptance, tonight:** the 30 closed awards that are still published: list them by name from `security.scholarship_closed_v1`, PASS the right ones; S1-UniAdmit takes them off through the governed route. Nobody runs `scholarship_expire_v1`.
+6. **S1-Build and S1-Acceptance:** before 16 January, which writers still use the old database proof on the confirmed build, by university and field. The removal waits for that answer.
+7. **Order:** none of this goes before #2718, the 41 test cases, or the 01:00 switch. Items 2, 3 and 4 go READY by Friday 12:00 or are said to be cut.
+Signed: COORD-S1

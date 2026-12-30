@@ -671,3 +671,7 @@ Signed: COORD-S1
 ## COORD-S1, 30 Dec 2026, 30 Dec 2026, 18:52 AEDT: general engine fix named under item 2 of 26 Dec 2026
 `Evidence-SourceUrlIndex` (release 517): one database index on the stored-page table. No value, function, setting, screen or feed changes. Reason to name it inside the freeze: it is on the path of the fee writes of named test cases, and the Platform Admin asked at 18:49 for the build and admission to go faster.
 Signed: COORD-S1
+
+## COORD-S1, 30 Dec 2026, 30 Dec 2026, 19:12 AEDT: general engine names under item 2 of 26 Dec 2026, from the Platform Admin's simulation of 19:02
+`Cycle-UpdateAllFields`, `Fees-ShowYearInForce`, `Admit-ReplaceChangedEnglishAndEntry`, `Scholarship-SeriesAcrossYears` (release 520). They stop wrong values (an old value kept after it changed, next year's price shown as this year's) and are needed for sign-off test 3. No screen, frozen API, deletion, privacy or security change. The scheduled cycle starts off.
+Signed: COORD-S1

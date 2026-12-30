@@ -152,3 +152,13 @@ Signed: COORD-S1
 
 **Test cases, COORD-S1's forecast (S1-Acceptance counts):** 21 now; 25 by midnight; 33 to 36 by Thursday midnight; 41 settled by Friday 18:00.
 **Cut first if an hour is lost, in this order:** the two coverage screens; closing dates (their old route stays on); the Admin tidy-up. Never cut: the 41 test cases, the fee, start, English and entry values on the website and Zoho.
+
+**Added 30 Dec 2026, 30 Dec 2026, 19:12 AEDT, from the next-year simulation (release 520).** Saturday 18:00 stays the working delivery of today's data. **It is not a self-updating platform until these are live:**
+
+| By | Result | Owner |
+|---|---|---|
+| Wed 24:00 | Design of the update cycle, one page | S1-Build-3 |
+| Thu 12:00 | The closed awards off the website (30 today) | S1-Acceptance, S1-UniAdmit |
+| Fri 12:00 | Fee year in force; changed English and entry replace the old; awards across years: READY or cut by name | S1-Build-2, S1-Build-3 |
+| Sat 18:00 | The cycle run once, by itself, on Federation | S1-Build-3 |
+| Sun 18:00 | Second unattended run (sign-off test 3) | S1-Build |
