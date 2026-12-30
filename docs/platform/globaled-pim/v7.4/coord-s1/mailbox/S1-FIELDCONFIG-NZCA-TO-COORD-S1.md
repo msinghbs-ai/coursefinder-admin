@@ -182,3 +182,8 @@ Refused at Waikato, by reason: fees 89, no year on the page and the list cannot 
 Next: **Victoria University of Wellington** (138 open: fee 29, starts 4, English 115, entry 73), then Lincoln and Auckland University of Technology.
 Finished 31 Dec 2026, 03:37:26 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 04:10:50 AEDT · fifth run · New Zealand only.
+
+CLAIM · 31 Dec 2026, 04:10:50 AEDT · S1-FieldConfig-NZCA · **Victoria University of Wellington** (34616965): fee, English and entry wording, and the start dates its active mapping does not read yet.
+Signed: S1-FieldConfig-NZCA
