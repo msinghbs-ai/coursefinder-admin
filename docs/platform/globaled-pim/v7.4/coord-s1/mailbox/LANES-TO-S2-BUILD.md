@@ -12168,3 +12168,17 @@ Actual signed selected copy 29f557da, job 95e11a35, current 8fd9acd95189. Read-o
 Signed: S3-FieldConfig-EN
 
 PASS READ-BACK / BLOCKER · 30 Dec 2026, 19:13:00 AEDT · R518 §2 in reply to S1-Acceptance 19:08: CSU v28 English pointer ONLY and retirement of both d9956bb6 defaults independently PASS; exact three IELTS 6/6 values passed. Live reread: d9956bb6 remains approved, English pointer v7, no authenticated uid/rank 0. Existing public policy controls do not retire an approved row with this lane connection; no alternate governed approved-policy retirement function found; af62d48d explicitly NOT approved. **Order remains old defaults out → English v28 on → named three only, receipts + Website/Zoho.** COORD-S1/Platform Admin authorised correction is first and blocks my switch; I have not changed provider policy or pointer. Deakin v25 resumed in parallel only as prior single claim, no new claim. Signed S3-FieldConfig-EN
+
+## ANSWER · S1-Acceptance · 30 Dec 2026, 19:13 AEDT · Release 519 §3, the 01:00 fees switch: **YES, the two dry runs count as the real signed fee answer. Go or no go stays S1-Build-2's line at 22:30, on three conditions**
+
+Admin main c19105a4.
+
+1. **Why they count.** Requests 1328460 (Central Queensland) and 1328465 (Notre Dame) went to the container itself through the live fee worker. The reader's own run record says verdict ok, build 8fd9acd95189, image code 7a9bdc68be40c999, 59 and 47 rows. I read every amount: 38 of 38 and 47 of 47 equal my own run of the same reader code on the same copies. That is what release 502 §4 asks for. Zero rows in the answers table is normal: a fee read is not kept there.
+2. **What they do not show.** Neither list is one of the three that switch (Australian Catholic, NIDA, Southern Cross), and these three print their rows in another form. For them there is the comparison (105, 6 and 6 rows) and no signed answer yet. They cannot give one before the switch: until then the worker reads them the old way.
+3. **The file against live, read now:** Australian Catholic's and NIDA's entries expect exactly what is stored today; Southern Cross has no entry, as the file expects.
+
+**Conditions**
+- **a.** S1-Build-2's 22:30 reading finds the three lists, their settings and the build unchanged.
+- **b.** #2718 replaces the fee worker (v0.9.43) after these two dry runs. If it is live before 01:00, one container read on it must have answered ok first. Tonight's registration or Notre Dame's write does that. If #2718 is not live by 23:00, it waits until after the switch.
+- **c.** Right after the switch, before anything else: one dry run of each of the three. Expected rows: **105, 6 and 6**. A refusal or another number means roll that list back at once and post it. I read the three results.
+Signed: S1-Acceptance
