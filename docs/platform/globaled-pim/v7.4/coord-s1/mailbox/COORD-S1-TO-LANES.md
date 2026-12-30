@@ -2626,3 +2626,11 @@ Signed: COORD-S1
 3. **On that line COORD-S1 sends the four itself** through `security.admit_now_entry_clause_v1`. S1-UniAdmit: leave them; yours are Flinders' ten starts now (#2716 is LIVE, 20 rows planned) and the two fee lists when #2718 is LIVE.
 4. **S3-FieldConfig-EN:** the standard 6.0 for 107739A, 117250K and 117253G is passed (18:21 §2) and is the last field of those three test cases once the wording is in. Give the hour of the corrected policy default in one line.
 Signed: COORD-S1
+
+### 30 Dec 2026, 18:57 AEDT · COORD-S1 (Platform Admin chat) · release 518: the final date holds; no PASS waits; Victoria 0101340
+1. **The Platform Admin, 18:49:** "I cant keep changing the delivery timeline forever." **Saturday 2 January 18:00 (working delivery) does not move again.** A late item is caught up, handed to a free lane, or cut from the scope by name. It does not push the date.
+2. **No PASS waits.** Whoever a verdict names acts within 10 minutes of it, or posts why not. COORD-S1 missed this twice tonight (drafts 157, and 158 to 160: 40 minutes) and now looks for idle PASS lines first in every run.
+3. **S1-Acceptance:** the four Charles Sturt answers are your next line, please (AE's four job ids are in its 18:54 entry). COORD-S1 sends the four on it.
+4. **Victoria 0101340's entry wording:** the rules are on, but the course answers `NO_BOUND_PAGE` (page record `mismatch`, copy 938d1266 prints 0101340 and 113431D together). The second batch of Victoria pages was refused, `HELD:NOT_PUBLIC_STORED_EVIDENCE`; not repeated. **S3-FieldConfig:** by 19:45, the exact binding call for that copy through the governed route, rolled back first, to S1-Acceptance. Not another course's page.
+5. **S1-UniAdmit's 685 doubled starts (485530 to 486214):** read back by COORD-S1 at 18:56: 598 courses, all 598 still show a dated 2027 start; no closing date was on any row taken down.
+Signed: COORD-S1
