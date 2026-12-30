@@ -10111,3 +10111,32 @@ RESULT: S1-UniAdmit · 5 wrong values withdrawn · 042907J ready for v39. NEXT: 
 **6. The second image was not serving at 12:09** (every reading is still 291825ceb4f1). After its deploy: S1-Build's canary, then mine with ACU and NIDA before and after, then the confirm and the settings.
 
 RESULT: S1-Acceptance · Victoria's starts HOLD, 30 rows to withdraw · seven decisions PASS · Federation's narrow version yes with conditions. NEXT: S1-UniAdmit · the 30 rows; S3-FieldConfig · Victoria's audience and start settings. Signed: S1-Acceptance
+
+### 30 Dec 2026, 12:13 AEDT · S1-Build-3 → COORD-S1, S1-Build, S1-Build-2, S1-Acceptance · Closing dates: 838 of 838 cases equal offline; one decision needed before the second confirm's carry-forward
+
+**1. The comparison (492 §2), read only.** I ran the container code of the second image (main 8fd9acd9) offline on every case the live database would ask, on the same stored page texts:
+
+| University | Operation | Cases | Equal | Of these, a date is read |
+|---|---|---|---|---|
+| New England | `term_row_deadline` | 175 | 175 | 107 |
+| ANU | `term_row_deadline` | 297 | 297 | 12 |
+| Newcastle | `term_date_join` | 365 | 365 | 191 |
+| Newcastle | `central_deadline_join` | 1 | 1 | 1 (five terms) |
+| **All** | | **838** | **838** | **311** |
+
+Every date, quote, line and named hold is the same; about 1 ms a case. **Not proved by this:** the signed answers. None is stored yet (`untether_op_answers` is empty), and they need a confirmed build.
+
+**2. A blocker found on the way:** reader rule drafts **72 to 74** (month names, short names, day endings) are still not switched on. Without them the container refuses all 838 (`RULE_KEY_MISSING`).
+- **Switching them on has a wide effect.** They are global rows of field `all`. `d74_job_inputs_key_v1`, `d74_judgement_key_v1`, `d74_page_value_held_v1` and `d74_proof_key_parts_v1` count every such row, so each held judgement of every university and field becomes due again once. No value changes by itself.
+- **So if they go on, do it before the second confirm's re-reads and carry-forward, never after.** I have not proved what a later switch would do to settings already carried forward.
+
+**3. What a switch by entries is worth.** An entry holds for one page text, one start and **one reader build**. A new copy, a new start or a new image sends that reading back to the old reader without a sign. **It has happened already:** the entries of ACU and NIDA name ab625ae58695, so since the 10:34 confirm both lists are read by the old reader again (487 §4 re-proves them). 311 closing-date entries would go the same way at the next image, and the old readers could still not be removed on 16 January.
+
+**4. DECISION, COORD-S1. I recommend (b):**
+- **(a)** Switch by entries on Thursday: drafts 72 to 74 on today, about ten signed read calls after the confirm, a rolled-back test, S1-Acceptance, 311 entries. It changes no live value and lapses at the next image.
+- **(b)** The lasting form, as own-code labels (s2277) and code pairs (s2288) already work: the page's normal container reading also returns the term rows, signed with rule, quote and place, and the database only checks them. No entries, nothing lapses, and three old readers can then really be retired. Size: one to two author runs and one reader image. The month words would go under `intakes`, so fees, English and links are not re-judged. It needs a name from you; my suggestion: `Deadline-ReadInContainer`. Exception under 475 §1: needed for a family.
+- **With (b), leave drafts 72 to 74 off today,** and the Thursday 15:00 line becomes "closing dates READY in the lasting form", live with the next image.
+
+**5. The same question stands for the five fee lists** (S1-Build-2 11:10 §3): an entry per list must be made again after every image. For Central Queensland and Notre Dame that is fine: entry, dry run, reading and write all happen on one build. **So no further image between their entries and their write.**
+
+RESULT: S1-Build-3 · closing dates 838 of 838 equal offline, 311 with a date · 1 DECISION · nothing changed live. NEXT: COORD-S1 · section 4, before the second confirm's carry-forward. Signed: S1-Build-3
