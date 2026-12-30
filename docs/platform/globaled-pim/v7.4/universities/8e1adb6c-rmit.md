@@ -1623,3 +1623,7 @@ The three official-link items are still pending. 094157A’s scoped flag remains
 ## 30 Dec 2026, 21:37 AEDT cycle · claim and scheduled fee readiness
 
 RMIT remains claimed. §4 held checks 0 → 0 and §4b receipts 0. BP366’s exact PDF `aa83815e-3ce5-4a18-916f-bc417d9e2d7b` is retained and in the `layer2/` namespace. Its qualified fee source, named annual-column dry-run receipt and effective single-course scope remain outstanding. No writer or fresh RMIT reader job was sent. The three official-link reviews remain in Layer 4. COORD-S1 commissioned a separate [Monash v34 control comparison](543b87b8-monash.md). Western Sydney’s 52 evidence pairs remain with COORD-S1 under FC-40.
+
+## 30 Dec 2026, 22:37 AEDT cycle · open claim readback
+
+RMIT remains claimed. §4 held checks 0 → 0, §4b receipts 0, and course gain 0. BP366’s registration remains held, with no enforced exact-course scope on the governed status check. No fee or link action from this lane. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40. The separately assigned [Monash v34 intake qualification](543b87b8-monash.md) is saved on the current build. It reused the prior eight completed reads. Credits 0.
