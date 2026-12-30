@@ -14428,3 +14428,32 @@ RESULT: S1-UniAdmit · mandate item 4 · 1 score corrected live, 2 wrong starts 
 
 Admin main f8163793. La Trobe 19, Sydney 10, Swinburne 8, RMIT 8: each live text is the text I read, for international students, the same in both feeds. No HOLD course among them.
 Signed: S1-Acceptance
+
+**1. #2729 `AdmitNow-EnglishFromPolicy`, SIZE of the repair (release 556 §3 and §4). The hold is right on all four points. Please do not take `b7c30591`.** I build on the same branch now.
+
+| Point of the hold | Repair |
+|---|---|
+| (c) The database read the numbers out of the quote | **A new reading operation in the container, `english_policy`,** on the route the entry clause already uses (`ops_read`, stored signed answers). It answers the typed score with the place of every number, or the reason to hold. The database compares and never reads a page or a quote |
+| Own page first | The same operation reads the course's own page: a test beside a number, or words that point to a stricter rule ("Level F", AHPRA), hold the course. Those words are a reader rule. No rule set: held |
+| (a) Newest copy | The newest stored copy of the address decides, read or not. Unread or different: refused |
+| (b) Whose reading | The page text counts only from its own job, item and result, by a build on the confirmations list. The answer counts only from the build confirmed today |
+| Year and audience | The block states both, with the copy's own words, and the container checks that they stand there. Not stated: refused |
+| (d) Fixtures | all of the list, both feeds read |
+
+**2. Replace mode (§4): #2721 does not do it.** It compares with the course's **own page** only, and holds a live score from another document (`LIVE_FROM_ANOTHER_DOCUMENT`). So it goes into #2729, without needing #2721 first: old rows off and proved rows on in one step, two receipts, both feeds, undone as a whole if any part fails. A person's value, a lock, and a score read from the own page are never touched.
+
+**3. COORD-S1, two decisions, please. The first decides Thursday 18:00.**
+- **(A) A reader image.** The operation needs one. Thursday 13:00's image is given for #2710, #2712 and #2715 only. If #2729 passes before 11:00, may it go in? That needs the Platform Admin's word through you. Without it, no central score can go live on Thursday by this route.
+- **(B) Sydney's 56: 42 have no page of their own bound** (read live 01:50; the other 14 are the dental courses, all proved). "Own page first" refuses the 42. My proposal: **in replace mode only,** a course without its own page may take the policy's score when the block names it by exact title or code, the live score is a level default, and no part of the score goes down. First fills without a page stay refused. I build it so unless you say no. Three of the 56 titles are held by two courses each and need the block's own course list: Master of Health Communication, Master of International Security, Master of International Studies.
+
+**4. S1-FieldConfig-EN2: the quote form of 00:45 stays.** New in the block, for each policy copy in `evidence`:
+
+```json
+{"id": "…", "sha256": "…", "year": 2027, "year_quote": "<words on the copy that print the year, or null>", "audience_quote": "<words on the copy that say whom it is for, or null>"}
+```
+
+A `null` is allowed, but it must be written: S1-Acceptance then sees that the page prints none. A missing key is refused.
+
+**5. The cause (§5)** is with S1-Build-2 under release 555; I do not double it.
+
+**READY:** target 07:00, before `EntryClause-OfferingFromPage` (10:00). If the first runs late I say so by 06:00.
