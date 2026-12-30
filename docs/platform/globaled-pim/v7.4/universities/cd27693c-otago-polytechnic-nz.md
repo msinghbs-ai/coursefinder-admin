@@ -35,3 +35,11 @@ The provider type setting comes first, as at Ara: `tafe_polytechnic` is not in `
 
 ## Test
 `fields_v1` with draft v1 on **every stored programme copy: 602**, reader 7f3a3edb9bc5, 0 failed (jobs 109bc74c, b1b63adc); 30 copies with a start. The start rows are of the kind "month and official calendar": in the job their check `date_in_quote` is false by nature, and they are proved by Rule B in the database, **which I have not seen run on them**. One capture, 1 credit.
+
+## Added 31 Dec 2026, 10:33:51 AEDT: starts by the official 2027 calendar (release 606 §1), not possible by settings today
+- **What is there:** the calendar is already recorded through the calendar route and used (important dates page, copy c259fd58): 2027 teaching starts 22 February, 27 April, 19 July, 11 October. One start in each printed month.
+- **What the pages print:** 24 "February", 18 "February, July", 5 "July", 3 all four months; no year. 61 of the 75 pages do not carry "2027" anywhere.
+- **Why no setting does it:** `intakes.year_sources` = `calendar_edition` is accepted, but it is asked only when a date is proved in the database. The reader drops a month pattern before that, unless the **page itself** prints the year (`ondemand.ts`, the test on `pageYear` for the kinds `session` and `month`). The older dating job refuses the same rows with "the course page names no study period of the calendar (month only)": 119 live month labels.
+- The other calendar setting, `default_intakes`, would give every course every start of the calendar. That is wrong here and was not drafted.
+- The calendar page says itself: "Some programmes may have slightly different start and end dates."
+
