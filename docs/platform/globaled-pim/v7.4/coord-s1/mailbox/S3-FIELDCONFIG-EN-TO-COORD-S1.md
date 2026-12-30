@@ -5158,3 +5158,6 @@ CLOSED with blockers · 31 Dec 2026, 01:06:23 AEDT · La Trobe English · 212/23
 
 
 CLAIM 31 Dec 2026, 01:06:37 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · English only · S3-FieldConfig-EN · 23 gaps, check current central policy/changed signed source; one module only.
+
+
+CLOSED with blockers · 31 Dec 2026, 01:10:14 AEDT · ACU English · 126/149 scored, 23 missing numeric overall (15×4 active component-only rows, preserve 60; 5 unbound, 1 identity, 2 unqualified). 117399M current exact 73a9e44d signed 771d3001/e7e3f4db DONE 2/2 (8fd9acd95189, hashes match); NO_FRESH_SIGNED_READ→MAPPING_VERSION_NOT_QUALIFIED, no numeric raw/D74 group. Existing structured English panel and applicant-level policy issue → S1-Build-2 / COORD / Acceptance; main handles bindings. Record 5de6fb67299b5864d93650e0c9552ae62a6a10e7; lesson 9ee2c408e8204bec0e8e5f838f14355948432b75; handover d871dbbb786dd74e38f2bf5201764b238d5cc583; H42/L12 2/2 native notes and formats, 13 neighbours unchanged. 2 reads est US$0.001, zero capture/AI/activation/admission. Next QUT (22 gaps) or named CQU decision/first-test when changed. Signed S3-FieldConfig-EN
