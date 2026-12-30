@@ -615,3 +615,79 @@ Sheet: university entry 2027 G6 and Field Configuration AU53 G30, notes appended
 
 
 30 Dec 2026, 18:58:45 AEDT · R517 supersedes R515: independent PASS 18:55 all four named CSU signed spans; COORD-S1 itself is the only delegated sender (not S1-UniAdmit). Request 1328508 40/40 signed, expanded later census 48 course/copy answers. Four active entry rows still absent at readback; await receipts + both feeds; no copy of qualification into country grade.
+
+
+### 30 Dec 2026, 19:08:24 AEDT · S3-FieldConfig-EN · R515 §3 / R517 §4 — CSU exact standard ELP v28, legacy correction HANDED-ON (not activated)
+
+**Live picture:** 67 active, 15 scored / 52 missing (46 previously recorded + 6 corrected withdrawals). No EN admission or canonical mutation this run. READER-STATUS.sql 32 rows (fees/intakes; does not report English); FIELD-COVERAGE-ALL.sql AU53 11,128 courses, 1,345 English gaps across 50 providers, 3 module pointers live. CSU English v7/fee19/intakes23 remain active; v28 draft only. Existing 46 per-key reason ledger above remains baseline; three exact positive closure candidates still open until governed admission; 107952G explicitly no standard clause on own page. Six new gap keys: 010599C (NMBA, no numeric score), 022016K,071461E,112936J,112937H (incorrect campus policy inheritance withdrawn, exact applicable source/exception review required), 120702E (NMBA, no numeric university score). Withdrawn rows ca435317, eb0fbb73, 7873fb30, 9f853a54, 94c4e8d8, 8eb68238; S1-UniAdmit receipts 485004–485009. 119188F 503db9a1 remains from own evidence 71a58a70, not campus default.
+
+**Legacy policy correction draft (desired state; NOT applied):** d9956bb6-68b3-4af5-8605-5294e63ce50d, approved provider-policy-v0.2.1, evidence 0910c7fb-276a-48e0-980e-ed47f4749992, scope Sydney/Melbourne campus. Current stored copy explicitly says undergraduate IELTS O6 / each ≥5.5, postgraduate coursework O6 / each ≥6, named MSW only O7 / each ≥7. Remove BOTH entries at proposal.defaults.undergraduate and .postgraduate (replace defaults with empty object). Do not substitute a broad 6/6 default. Named-only exception label "Master of Social Work (Professional Qualifying)" (correct malformed old named text); preserve the named source quote as review evidence, not machine fallback: "Applicants must have an Academic IELTS overall score of 7.0, with no individual score below 7.0, or an accepted equivalent." Existing MSW own-source 7/7 row untouched. The legacy proposal remains approved: admin_provider_english_propose requires actual Platform Admin authentication (rank ≥6) and creates a new proposed row; admin_provider_policy_decide cannot decide an already-approved row. Session rank 0, no auth.uid; no impersonation, DML or service-ingest overwrite. **COORD-S1 authorised amend/retire route needed**; do not apply unapproved af62d48d either.
+
+**Exact v28 module draft, saved version read back and check OK:**
+
+```json
+{
+  "rules": [
+    {
+      "rule_id": "CSU-PGCW-EXACT-STANDARD",
+      "precedence": 1,
+      "match": {
+        "exact_titles": [
+          "Graduate Diploma of Theological Studies",
+          "Graduate Diploma of Project Management and Leadership",
+          "Graduate Diploma of Business Data Analytics"
+        ]
+      },
+      "level": "PGCW",
+      "quote": "for postgraduate coursework courses have obtained an Academic IELTS or equivalent within the last 2 years with: a minimum overall score of 6.0 no individual score below 6.0",
+      "note": "R515 §3 / R517 §4: only the three independently passed courses whose own selected international pages explicitly point to Standard ELP; no study-level-only fallback."
+    },
+    {
+      "rule_id": "CSU-HDR",
+      "precedence": 4,
+      "match": {
+        "exact_titles": [
+          "Master of Philosophy (Lab Based)",
+          "Master of Philosophy (Non Lab Based)",
+          "Master of Philosophy (Arts and Education)"
+        ]
+      },
+      "level": "HDR",
+      "quote": "for higher degree by research courses have obtained at Academic IELTS or equivalent within the last 2 years with: a minimum overall score of 6.5 no individual score below 6.0",
+      "note": "Three existing independently qualified HDR controls only; no new policy inheritance."
+    }
+  ],
+  "levels": {
+    "HDR": {
+      "IELTS": {
+        "overall": 6.5,
+        "min_each": 6
+      },
+      "quote": "for higher degree by research courses have obtained at Academic IELTS or equivalent within the last 2 years with: a minimum overall score of 6.5 no individual score below 6.0"
+    },
+    "PGCW": {
+      "IELTS": {
+        "overall": 6,
+        "min_each": 6
+      },
+      "quote": "for postgraduate coursework courses have obtained an Academic IELTS or equivalent within the last 2 years with: a minimum overall score of 6.0 no individual score below 6.0"
+    }
+  },
+  "conflict": "C20/C33",
+  "contract": "english_policy_v1",
+  "evidence": [
+    {
+      "id": "7e204c08-9994-4392-ade5-8e7256006515",
+      "url": "https://study.csu.edu.au/international/how-to-apply/course-entry-requirements"
+    }
+  ],
+  "source_id": "47a9a6ab-11d3-4024-94ff-eb9f854fe598",
+  "year_check": "Stored central policy 7e204c08 signed current 4cd083fb; own page explicit Standard ELP R515 §3 / R517 §4.",
+  "provider_id": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e"
+}
+```
+
+**Test:** job 8c522990-6b52-42eb-b298-6c612f3d4677, 9/9 page_text_v1 on 8fd9acd95189, all current signed matching hashes, non-truncated, exact own codes on three targets. 0 capture / 0 AI; estimated container US$0.0045. engine_module_observation_v1 on actual saved versions + central signed output, read-only 67 course identities: v27 0/67 (level quote absent, no independent receipt for these synthetic diagnostic cases); v28 6/67, 61 null. Three new positives 107739A/961e89dd, 117250K/c161445a, 117253G/73b83418: explicit Standard ELP on each selected own international page; source 7e204c08, observed overall 6, min_each 6. Three retained HDR positives 001257M, 075523G, 103017A: 6.5/6. Negative 107952G/3de9a010, 010599C/657311c6 and 120702E/acfb3f52 (NMBA wording), MSW 119188F/c0eb3836 conflict scope null (retained other source unchanged). 61 negatives total, no broad level fallback; no new comparison cases/receipts fabricated. This is a diagnostic test, not independent qualification or governed admission. Current acceptance PASS 18:21 on three values is conditional on default correction; COORD/S1-Acceptance handoff posted 19:05. Reconcile exact receipt/current pointer before switch, no replay until approved.
+
+**Sheet** Charles Sturt 2027 E12/F12/H12/I12/J12/K12/L12 and Field Configuration AU53 H30 updated English-only; 8 changed cells and 4 neighbour/control cells value/format/note/validation read back equal (12/12). No visual render.
+
