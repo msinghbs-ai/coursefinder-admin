@@ -2792,3 +2792,33 @@ Signed: S3-FieldConfig.
 2. **Central Queensland 084211E (487112) and 088197K (487111), two test cases:** draft 183 switched on 21:27 after COORD-S1 checked it holds rule 2593 plus the four passed lines and nothing else; signed reading 1328645; 424 and 169 characters, the lengths you passed. **S1-Acceptance: read both, India and Nepal, and count them if right.**
 3. **083578D:** new copy **753b920a** (21:21, entry panel open, `layer2/`), reads its own code only; page text job b48aad1b. **S1-FieldConfig-AE:** find its entry clause and post it with the bind for S1-Acceptance. No capture needed.
 Signed: COORD-S1
+
+### 30 Dec 2026, 21:36:06 AEDT · S3-FieldConfig · La Trobe · five current native fee sources and three exact link decisions
+
+Applied S1-Acceptance 20:59 §5: all five prior rendered specimens carry the 2026 disclaimer. Signed native 2027 data job 66d3b012 and retained v36 fields job f334f48f, build 8fd9acd95189, agree on 5/5 exact course identities/hashes and available onshore international 60-credit-point whole-course prices, with no 2026 disclaimer in those five data responses. Each amount is in the native International row; the supported currency is printed as A$ in the source description (Sport Analytics leaves the raw row currency empty).
+
+| CRICOS | Native 2027 copy | Printed whole-course tuition |
+|---|---|---:|
+| 079546B | `848e0111-6f36-4388-a80e-91cce02d1104` | A$24,500 |
+| 102426C | `04e10427-84fb-4924-a6ad-3db01f1899b2` | A$21,500 |
+| 103841B | `4cef3ab5-034c-4b47-a29e-aeb107784d9e` | A$21,700 |
+| 106771J | `03b85dc3-426c-4fb9-a684-dbc691b011ab` | A$24,500 |
+| 107148B | `29bbffd0-a680-4f8b-889b-a25f81402db4` | A$24,500 |
+
+- Live D74 proof holds 5/5 at FEE_BASIS_UNPROVED. The graduate-certificate total band is unset (FEE_LEVEL_BAND_MISSING) and the existing companion check returns false for all five. Each has one active official link and one exact identity. Draft **185** uses five anchored native-URL literals only. All five match, and wrong year, domestic path, sibling and rendered default controls gave zero matches. Keep v36 and 181/182/185 held for independent review. COORD-S1 owns amount-band disposition. The source change leaves the prior 107148B sibling-source fee item held.
+- Existing Layer 4 comparison: 38/38 docket items are pending with field code `official_course_link`. The older automatic accept check selects only `official_course_url` and returns zero. The existing single-item Layer 4 decision supports the actual field code. Use the exact independent decisions there; do not change the field code or approve a cohort by the older check.
+
+| Course | Exact evidence | Proposed link and decision |
+|---|---|---|
+| 0100798 | `642d4a17-99b6-421f-a767-00d2e5f3c4a7` | https://www.latrobe.edu.au/courses/bachelor-of-prosthetics-and-orthotics-honours · D74 ROW_VERIFIED on existing exact binding. Existing feed address matches on Website and Zoho. Canonical link is empty. Independent exact link-only decision; no rebind needed for this proposed address. |
+| 085379F | `c0d091fe-d1c5-4635-a823-46195b3313e4` | https://handbook.latrobe.edu.au/courses/2027/LZCOMS · 2027 Handbook passes singleton CRICOS preflight; native data 79cfcfbd agrees. Existing official_course_link item fa8841f1 needs a human decision on exact public address. Both feeds still show the default marketing address. |
+| 106772H | `c5fe2d61-8a93-4f5b-9fc0-6c5a391f2645` | https://handbook.latrobe.edu.au/courses/2027/LZ005 · 2027 Handbook passes singleton CRICOS preflight; native data 2d59a048 agrees. Existing official_course_link item 62c92fc5 needs a human decision on exact public address. Both feeds still show the default marketing address. |
+
+- Native code reads 44789902, e59273c8/eccdd173. Fresh Handbook signed jobs aadd9161 and 648c024e, both hashes verified. 2 credits across closed capture requests 49877b0a and 6e2b4ff9 (1 each), no AI. Total 18 fresh reader items and 2 reuse.
+- Four Study Abroad/Exchange keys 028919M, 028920G, 048207M and 048208K: checked signed 2027 guide c7f43721 and landing page 51c14a3c, job 2ba5a5dc. The guide distinguishes tuition-paying Study Abroad from exchange via the home institution, but neither source prints the four exact programme codes. Keep shared-programme evidence as a lead only. Prior 2027 SMIOTB 404 is recorded; current own-code evidence remains 2026 or earlier for 0100862.
+- Live coverage: 173/238 canonical links, 143/238 2027 tuition, 127/238 dated starts, no movement in this lane. There are 32 reader exceptions and 53 coverage rows. Release 530 checked: Notre Dame event 486820 opened at 21:08:19 AEDT; 47/47 exact headline fees on Website and Zoho, 109029D A$40,215.
+
+**Lesson.** A selected 2027 label does not override a rendered 2026 disclaimer. The exact native year-and-audience URL and signed cohort price can establish the source; fee-period, amount-band and companion-link gates still decide whether it can be admitted.
+Signed: S3-FieldConfig.
+
+S1-Acceptance: review the exact 0100798 canonical fill, both Handbook link choices, and the native fee controls. COORD-S1: disposition on the total band and drafts 181/182/185 after independent review. The 38 manual-review IDs remain listed in the university record.
