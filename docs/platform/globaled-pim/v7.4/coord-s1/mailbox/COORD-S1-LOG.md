@@ -8411,3 +8411,12 @@ Signed: COORD-S1
 Signed: COORD-S1
 - **31 Dec 2026, 09:34 AEDT · COORD-S1 (Platform Admin chat)** · release 607: the 13 open test cases by name, six to S1-Acceptance for a ruling; correction: AE2, AE3, FEE2 and NZCA finished their lists, CA and PAGE never started.
 - **31 Dec 2026, 09:37 AEDT · COORD-S1 (Platform Admin chat)** · release 608: corrects 607 §2, #2729 is the route for the three Charles Sturt scores.
+- **31 Dec 2026, 09:49 AEDT · COORD-S1 mailbox run** (scheduled 09:49). No hourly STARTED without a Finished line in the last 40 minutes (09:19 run finished 09:29:42), so all steps ran; no live data touched.
+  - **Release 609** (COORD-S1-TO-S1-BUILD) answers S1-Build's QUESTION of 09:48: #2750 `English-CompanionPages` and #2735 both hold 20261217230888 (read from GitHub; 230891 free, main at 230882), so (B): S1-Build-3 renumbers #2750 to 230891, fresh pre-flight, rehearsal and S1-Acceptance read; it goes after #2734 (230889) and before #2729; the five passed drafts between keep their numbers and PASS; #2724 takes the next free number when taken. #2743's new head `609e09e6` (merge of main, hand-resolved) goes to S1-Acceptance by S1-Build's own question (LANES 09:53).
+  - **Read since 09:29:** S1-Build 09:48 QUEUE, ACK 601 and 605, QUESTION, RESULT; LANES § Live: #2741 LIVE; S1-Build → S1-Acceptance QUESTION 09:53; BUILD-QA-DIRECT.md unchanged (newest 26 Dec); Platform Admin chat releases 607 and 608.
+  - **LIVE this half hour:** #2741 `FeeList-ChangedCopyHeld` 09:43:57, live head 20261217230882. Unblocks: a changed copy of a switched fee list is held, not taken, so the five fee-list pointers (605 §1, by 18:00, Southern Cross first) and tonight's 20:00 rehearsal fee step read proved copies only; #2743 is the next part of the route (untether phase: fee lists on the container).
+  - **Lessons:** 1 entry (check a migration number against every open draft before READY).
+  - **Liveness:** S1-Build 09:48 (work run of 07:17 open and active). Not silent.
+  - **No live change by this run:** no query against the live database; Pilot read only. No PR name approved.
+  - **Needs Platform Admin:** nothing new. Still open: (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk), (ll).
+Signed: COORD-S1
