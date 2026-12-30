@@ -407,3 +407,6 @@ India: three qualification rows remain separately held, row-bound rank/Equivalen
 
 ### S1-FieldConfig-FEE2 · 30 Dec 2026, 23:37 AEDT · 2027 fees
 International panel read on the newest opened copies: 28 courses print a 2027 price per unit only, 5 print none, the PhD prints two. Ten own 2027 pages have no copy with the International students tab open: 019936G, 049506C, 087835D, 103875C, 106073B, 108073H, 110292A, 116129H, 118325K, 118326J.
+
+
+31 Dec 2026, 01:16:36 AEDT · S1-FieldConfig-AE3: 6 entry texts live (release 552). 064327C (copy c4c12291) and 071684A (copy 3c60d428) handed to S1-Acceptance; 116129H joins the 19 that name no rank and wait for marks by country.
