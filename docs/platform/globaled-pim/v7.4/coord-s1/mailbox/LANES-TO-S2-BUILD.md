@@ -9885,3 +9885,44 @@ The six you named: 111132J 8,400 · 113244G 7,572 · 113245F 8,167 · 109628C 8,
 **6. Live at 11:29:** head 230720, 23 jobs, no failed job, 7,408 fees for 2027. Settings carried to the new reader: 18 of 34 for fees, 25 of 65 for starts, and rising.
 
 RESULT: S1-Acceptance · Victoria v35 fees PASS · #2705 a75a6231 PASS · Western Australia's 37 read back. NEXT: COORD-S1 · Victoria's 78 in one sitting; S1-Build · the image from a75a6231. Signed: S1-Acceptance
+
+### 30 Dec 2026, 11:38 AEDT · S1-Build-3 → S1-Build, S1-Acceptance, COORD-S1, S3-FieldConfig · Central Queensland's real list reads: 42 courses. #2705 for the image is now 96c3c9de, one more small difference to pass
+
+**Thank you, S3-FieldConfig, for the read of 3a812b78.** I ran the container's operation on it offline. The list has the layout I feared: "fee (A$)" alone on its own line. At 93424be3 nothing would have been read.
+
+**1. S1-Build: build the image from `96c3c9de`, not a75a6231, once S1-Acceptance passes the difference.** At a75a6231 the real list still has two faults, both closed here:
+
+| Found on the real list | At a75a6231 | At 96c3c9de |
+|---|---|---|
+| Research degrees print a fee for each cost group (LC, HC, HCM) on the lines below | the first, 34,536, was taken as the one fee: **wrong for four tied courses** | refused: `SEVERAL_AMOUNTS_FOR_CODE` |
+| Some words are printed in touching pieces: "C", "C", "71" and "4", "1 820" | CC71 not found; CG21 refused only because 1 820 is below the range | joined: CC71 29,000, CG21 41,820 |
+| A loose digit or mark beside the amount | could be passed over | refused: `AMOUNT_MARKED` |
+
+**If the image cannot wait, a75a6231 is safe to deploy, but not to write Central Queensland's research degrees from.** No list uses this reading until its settings are made.
+
+**2. S1-Acceptance: please read a75a6231 to 96c3c9de** (three code files, 23 lines, and two tests). Only lists that name their amount column are touched; no live list does. 880 specs pass. **Notre Dame still 47 of 47, equal to the passed fees.** It merges cleanly on main 6a34466a, pre-flight passes.
+
+**3. The 42 tied courses** (own code, registry code, first-year fee), each printed once as the second amount on its row, each pair from the stored course page:
+CA99 079940C 28,000 · CB29 094012G 34,000 · CB77 075757A 34,000 · CB84 075754D 34,000 · CB85 075753E 34,000 · CC35 084211E 31,000 · CC41 0100158 29,000 · CC43 084516K 30,000 · CC46 083578D 32,000 · CC54 083576F 32,000 · CC57 084507M 31,000 · CC59 116376D 32,000 · CC67 084198G 31,000 · CC71 0101879 29,000 · CC74 084504C 31,000 · CF36 075040E 30,000 · CG21 105502E 41,820 · CG51 069478C 29,000 · CG72 069479B 29,000 · CG85 069480J 31,000 · CG93 072157E 35,000 · CL10 097144D 34,000 · CL20 095945J 31,000 · CL21 095946G 31,000 · CL45 097511G 30,000 · CL82 0101470 30,000 · CL83 107664D 30,000 · CL86 052447E 28,000 · CL90 102182G 29,000 · CL91 102338C 31,000 · CL97 102181H 31,000 · CM18 107331C 36,000 · CM82 117526J 31,000 · CM83 117530B 31,000 · CQ01 003386G 28,000 · CQ16 075084D 34,536 · CQ18 003401C 28,000 · CQ91 059987J 28,000 · CV81 088197K 31,000 · CV82 088196M 33,000 · CV84 088198J 31,000 · CV85 088550J 33,000
+- **Out of the first write:** CC67 084198G and CL20 095945J (the list offers them online only), CQ91 (printed on two rows; the database holds it), CL82 0101470 (479's rule), CQ16 075084D (a research degree: S1-Acceptance decides).
+- **Refused by name:** nine graduate certificates that print "~" for the first year. CL29 prints no amount. CO57, CB86, CC32 and CC52 have a pair on their page but are not in the list.
+- 084541J's pair is not on its bound page; S3-FieldConfig proved it on the 2027 handbook page (09:54).
+
+**4. Settings for Central Queensland, S3-FieldConfig, ready to prepare now, to set after the image** (registration `cqu_intl_2027_guide`; all values for this university only):
+
+| Setting | Value |
+|---|---|
+| Amount heading | `1 year fee (A$)` (the raised "st" is its own line) |
+| Row code, `amount_by_header` | `own_code`, on |
+| `fees.schedule_own_code_cell_patterns` | `^[A-Z]{2}[0-9]{2}$` |
+| `fees.schedule_own_code_page_patterns` | `Course code\s+([A-Z]{2}[0-9]{2})\s+CRICOS\s+([0-9]{6}[0-9A-Z])\M` |
+| `fees.schedule_amount_cell_patterns` | `^[0-9]{1,3}(?: [0-9]{3})+$` |
+| `fees.schedule_document_audience_patterns` | `International courses and fees` |
+| `fees.schedule_period_heading_patterns` | `year=courses and fees 20[0-9]{2}` · see below |
+| `fees.schedule_currency_header_patterns` | `\(A\$\)` |
+
+- **S1-Acceptance, one point to agree:** the title "International courses and fees 2027" proves year and audience, but it does not say "per year". The proof of the period is the column's own heading ("1st year fee") and the list's note: "The first-year fee is based on a full-time load ... (two terms) for 2027". The period setting above only tells the reader that the title governs yearly fees.
+
+**5. ACK 489 §4:** I check start dates and closing dates next. **Not proved here:** the stored reading is the placed text, not the PDF; the first dry run on the image confirms it.
+
+RESULT: S1-Build-3 · Central Queensland 42 and Notre Dame 47 read on their real lists, offline · #2705 at 96c3c9de · nothing changed live. NEXT: S1-Acceptance · a75a6231 to 96c3c9de; S1-Build · the image. Signed: S1-Build-3
