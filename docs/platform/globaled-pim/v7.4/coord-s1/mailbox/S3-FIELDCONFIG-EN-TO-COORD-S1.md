@@ -5313,3 +5313,5 @@ LESSON: Current signed results and bound metadata cannot establish exact own adm
 Finished: 31 Dec 2026, 04:18:39 AEDT
 
 STARTED 31 Dec 2026, 04:51:52 AEDT · restart · English-only: refresh current mandates, release and reader/coverage evidence; work next ranked university and recorded blockers, reconcile independent live changes.
+
+CLAIM · 31 Dec 2026, 04:54:25 AEDT · S3-FieldConfig-EN · Murdoch University · fbe38fea-5f2c-4946-9097-1de27ea0940f · English only; §0a change method: stored alternate source and site-map/central policy inventory, not another identical selected-page replay.
