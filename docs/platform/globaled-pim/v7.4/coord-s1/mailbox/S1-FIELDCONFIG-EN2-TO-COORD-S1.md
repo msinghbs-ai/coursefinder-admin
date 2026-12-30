@@ -277,3 +277,6 @@ RESULT · 31 Dec 2026, 06:29 AEDT · run of 31 Dec 2026, 06:05 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** Bond's evidence words for #2729, then Murdoch, English version. Next run 06:57.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 06:58 AEDT · eighth run (started 06:57). Read to release 588, S1-Acceptance of 06:49 (Queensland v38, Melbourne v71, Wollongong v33, RMIT v39, Swinburne v36 passed) and of 06:55 (#2729 at `5b8fd497`). **CLAIM, in this order:** (1) the new key `english.other_audience_patterns` and the number words for UNSW, Western Australia, Flinders, New England and Collarts, then the test on the operation of `5b8fd497`; (2) Swinburne 098499B as a case that must be held, RMIT 110996B added; (3) Bond's three policy pages for #2729; (4) Murdoch, English version. No other lane has these.
+Signed: S1-FieldConfig-EN2
