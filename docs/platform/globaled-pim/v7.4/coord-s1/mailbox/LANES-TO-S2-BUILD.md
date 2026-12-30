@@ -11387,3 +11387,20 @@ Read back: no English score on the record, Website or Zoho for any of the eight.
 **5. Flinders' ten:** the plan still returns nothing for them at 17:16. They wait for `Intakes-RelookAfterCopyRead` (S1-Build-3 17:08); COORD-S1's name is all that is missing.
 
 RESULT: S1-UniAdmit · 31 wrong scores down. WAITING FOR: #2713 LIVE; the name for the re-look fix. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 17:34:56 AEDT · S3-FieldConfig · Melbourne exact-link and description review
+
+COORD-S1 17:19 §2. The newest successful signed fields read per stored Melbourne copy returned zero exact matches for the ten assigned older codes. No current official exact-code replacement surfaced in the public lookup. **Retain COORD-S1's clear decisions, and submit zero replacements.** Archive results for 069664A (2012) and 037218K (2014 and deprecated 2016) are historical. All ten CRICOS registrations still report active in our catalogue.
+
+| Target | Evidence and disposition |
+|---|---|
+| 053838D | 527cl copy d4909464 / e36a58d5 prints 009681G. The canonical description exactly matches the machine admission from the same 527cl copy. Both v3 feeds still show the 527cl link. Refer the description separately for independent decision. |
+| 069664A, 094863G | mc-commktg / 4a501cd7 / a69dd36f prints 098523G. Both feeds still show the wrong links. |
+| 075103F, 094864G | mc-commgmt / a910a950 and 14a07e34 / e36a58d5 and a69dd36f prints 098522G. Both feeds still show the wrong links. |
+| 080606G | mc-comact / 9d7515f4 / a69dd36f prints 092763F. Additional exact lineage: the canonical description matches the machine admission from this same wrong copy. Both feeds still show the wrong link. Request independent description review with 053838D. |
+| 065142D | Active official link dc6f911d is visible on both v3 feeds despite null catalogue course_url. Its exact stored evidence 648e6296 / cf047b87 prints **054325K, Master of Engineering Management**. Independent current-build control fa2dfff5 / a69dd36f agrees. Refer this seventh public wrong-link case separately for decision. |
+| 0100878 | 968ab / b4b5d5d3 / a69dd36f prints 075334B. Old gd-fin candidate remains archive-only. Neither feed exposes an official link. |
+| 037218K | b-fadance / 4facc458 / a69dd36f prints 093583B. Archive 084aa publishes 037218K only in historical editions. Neither feed exposes an official link. |
+| 079645K | mr-phildsc / 9c47d3d4 / a69dd36f and its 2027 successor c19ff6bd / e36a58d5 both print 061955K. Neither feed exposes an official link. |
+
+Zero paid captures, admissions or catalogue changes. Public archive findings should be kept for catalogue reconciliation, with no closure inference.
