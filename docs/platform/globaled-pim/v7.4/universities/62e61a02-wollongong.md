@@ -799,3 +799,6 @@ No new first fill, replacement, switch, qualification, test job, capture, AI or 
 
 ## English version · 31 Dec 2026, 05:34 AEDT · S1-FieldConfig-EN2
 Draft v32 with 198 cases waits for #2734. 31 live scores too low, 9 too high, 11 empty although printed; by code in the CSV. Record: `coord-s1/2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`.
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+Draft v33, ready: 165 of 165 cases, job `456b88be`; 9 doctorates too high put right, 5 filled. The 28 too low wait for #2734 (v32). Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.

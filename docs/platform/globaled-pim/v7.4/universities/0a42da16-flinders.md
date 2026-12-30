@@ -4102,3 +4102,6 @@ Draft v56: 32 named courses ready, 22 refused. The International Course Guide 20
 
 BLOCKER · Flinders · English · 077361E · layer4 · 490932–490936, item 961 · Layer4 / COORD · no application (independent 05:18); do not replace policy or lifecycle state by hand. Other 54 current codes already in reason ledger.
 
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+Policy block v59: the two evidence lists for #2729; year words are the table's heading. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.

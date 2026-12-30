@@ -2,3 +2,6 @@
 
 ## English · 31 Dec 2026, 03:02 AEDT · S1-FieldConfig-EN2
 Draft v1: one published score for all courses but Entertainment Journalism (`9e2219b6`). 42 empty diplomas ready for #2729, 8 refused, 89 live and right. Record: `coord-s1/2026-12-31/EN2-COLLARTS-ENGLISH.md`.
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+Policy block v3: the two evidence lists for #2729. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.

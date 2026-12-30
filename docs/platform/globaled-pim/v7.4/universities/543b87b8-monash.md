@@ -1348,3 +1348,6 @@ Fresh broad 330/530 held, 200 gaps; strict active all/international 288/530 held
 
 ### 31 Dec 2026, 01:51 AEDT · S1-FieldConfig-FEE2 · 2027 fees finished
 407 stored international course pages checked: 342 belong to one active course, and 335 of those already have their 2027 fee. The 194 courses without a fee have no page of their own (177), a page that belongs to a newer registration (9), or a page with no usable 2027 fee (8). Do not search them again before the 2028 pages appear. By code: `../coord-s1/2026-12-30/FEES-2027-FEE2-REFUSED.csv`.
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+v38 tried and dropped: the words the reader takes on 116 pages come from a hidden list of levels and are not printed. v37 stays. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
