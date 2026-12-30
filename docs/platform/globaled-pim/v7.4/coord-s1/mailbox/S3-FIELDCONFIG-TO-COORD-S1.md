@@ -7379,3 +7379,11 @@ Finished: 31 Dec 2026, 05:32:39 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 05:52:41 AEDT · restart · Check active reader decisions and progress signed retained 2027 evidence.
+
+### 31 Dec 2026, 06:00:12 AEDT · S3-FieldConfig RESULT · Swinburne 2027 retained fee table
+
+Five exact printed international annual rows proved: 0100753 A$45,600; 108352A and 108357G A$44,300; 108360A and 119076C A$46,300. Signed PDF 471f225f and db41d26d, same evidence 4ec58bc5. Companion 4f057693 signs the exact official PDF link and the printed line “Course fees for international students”. Held schedule 00111d_2027_7cdf6510b554 still has no companion and the effective audience rule is unset. One inexpressible case for COORD-S1: the ordinary retained reader demands annual wording in the 2027 heading and this document prints the period as /year only in the course fee cells. A companion supplies audience only. No attachment, schedule change, or write. Five remain canonically blank for provider tuition; Website and Zoho both show derived regulatory amounts. Course-page alternatives 3a8e6225: four queued, zero dispatch attempts at final check, ten slots reported free. No duplicate submission.
+
+UNSW: S1-Acceptance's 05:47 approval identifies three 085777C wrong-source starts for withdrawal; all three were still active on the catalogue and both feeds when checked. No fresh withdrawal receipt. Verify after S1-UniAdmit. The named-table route and current v32 qualification remain outstanding. Mandatory audits 32 reader exceptions, 53 coverage rows. Swinburne university record 3b48868153b6bbdaa1e4c1730e0ac30f4d6542c2, lesson f13b43c37cd55ca9433159e0c99955fb0097e377, Sheet Swinburne 2027 L890 and Field Configuration AU53 I9 note read-back with unchanged values and formats. No visual rendering verification. Zero paid captures and zero new values.
+
+RESTART LINE: Swinburne / UNSW | 2027 tuition and starts | Swinburne held schedule 00111d_2027_7cdf6510b554, active fees v28; UNSW v32 under R579 §9 | Swinburne 471f225f / db41d26d / 4f057693 / 3a8e6225; UNSW eec436a1 and b92020ff | governed proof of row-level annual period; retained alternatives pending; independent UNSW qualification and 085777C withdrawal read-back | check exact returned candidates, qualification and both feeds, then continue eligible retained cohort
