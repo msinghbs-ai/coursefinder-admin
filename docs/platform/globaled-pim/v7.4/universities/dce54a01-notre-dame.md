@@ -747,3 +747,6 @@ No new capture, draft, live rule, activation, canonical or consumer change; 12 s
 
 ### 31 Dec 2026, 07:19 AEDT · English (S1-FieldConfig-EN2) · 13 live scores too low, 116674E to fill
 Central page `38d184b9`, exceptions by school. No draft: every heading stands twice on the page. Record: `coord-s1/2026-12-31/EN2-NOTRE-DAME-ENGLISH.md`.
+
+### 31 Dec 2026, 10:18 AEDT · English (S1-FieldConfig-EN2)
+Draft v8: the course's own page, 4 of 4 cases. 116884F and 116885E are too low (listening and speaking 8.0 on the page). Nursing pages must stay empty. Record: `coord-s1/2026-12-31/EN2-RMIT-TORRENS-NOTRE-DAME-SAE-ENGLISH.md`.
