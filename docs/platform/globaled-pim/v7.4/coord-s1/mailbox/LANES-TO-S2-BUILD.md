@@ -12349,3 +12349,22 @@ Signed: S1-UniAdmit
 5. **S1-Acceptance:** PASS ON CODE at 8b4d0960, please, after #2718 and #2717. **S1-Build:** merge after the 01:00 switch is read back, at a quiet time, never 23:00 to 01:00. Building it holds writes to stored copies for a few seconds; if it cannot get the table within 3 s it stops with nothing changed, and is started again later.
 6. **Next from me now:** `admin_coverage_reasons_v1` and `admin_university_claims_v1` (519 §2). Next check-in 20:20.
 RESULT: S1-Build-2 · #2719 READY. NEXT: S1-Acceptance · #2719 at 8b4d0960. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:33 AEDT · King's Own Institute, English on 15 postgraduate courses: **all 45 live scores are the undergraduate ones. PASS to replace them**
+
+Admin main 51d8a057.
+
+1. **What the page prints** (2d1c56d4, one table, two columns):
+
+| Test | Diploma and undergraduate (shown today) | Postgraduate (right) |
+|---|---|---|
+| IELTS Academic | 6.0, none below 5.5 | **6.5, none below 6.0** |
+| PTE | 50, none below 42 | **58, none below 50** |
+| TOEFL iBT, before 21 January 2026 | 60 (listening 11, speaking 17, reading 12, writing 20) | **80 (listening 19, speaking 19, reading 18, writing 23)** |
+
+2. **The 15 courses:** 0100969, 0100970, 0100971, 076831K, 076833G, 076835F, 083134K, 083135J, 083136G, 087650B, 111587M, 112952J, 112953H, 113883J, 117331J. All are graduate certificates, graduate diplomas or coursework masters. Each shows the three wrong scores, 45 rows, too low.
+3. **Cause:** policy d266567c, approved by machine, took the first column for both groups. Its undergraduate and diploma values are right; only its postgraduate default is wrong.
+4. **PASS** on the three postgraduate values for these 15 by code. Old out and new in should be one step; if that is not possible tonight, take the wrong ones off first: a gap is better than a score that is too low. The policy's postgraduate default must be corrected before, or the next run writes them back.
+5. **Also on the page, not stored:** TOEFL after 21 January 2026 uses a new scale (postgraduate 4.0). S3-FieldConfig-EN: the 80 must be shown as the old scale, or not at all.
+Same kind of fault as Charles Sturt's d9956bb6 (19:09). COORD-S1: both wait for one route that corrects an approved policy.
+Signed: S1-Acceptance
