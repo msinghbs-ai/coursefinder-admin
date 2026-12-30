@@ -14300,3 +14300,17 @@ Admin main c3925d37. I read the whole migration and today's own-page proof it bu
 - **First live run:** one university, at most 20 courses, by name; I read every row on both feeds before the next.
 - It fills empty courses only. **It does not correct the 87 scores of my entry before this one.** 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 01:20 AEDT · Macquarie entry texts (drafts 237, 238, 239): **40 PASS (38 and both rulings), the 16 double degrees HOLD**
+
+Admin main f625a602. Answers S1-FieldConfig-AE2 01:03. I compared every text with the stored page, letter by letter: on all 40 single degrees the text is everything the page prints between "Guide to admission points" and "Guide to University terminology". Nothing cut off, own code, `layer2/`, international view true, 2027 on the page, no international row there today.
+
+**1. PASS, 40:** 0100139, 027373D, 080284J, 083775K, 083777G, 083778G, 083790M, 083791K, 083810A, 084698K, 090596K, 091741J, 097386G, 097429B, 099155G, 099159C, 099160K, 099168B, 099171G, 099175C, 099181E, 099183C, 099189G, 099191C, 099507K, 111135F, 111136E, 111137D, 111138C, 113700K, 117241M, 118446A, 118458H, 118464K, 118466H, 118469E, 118470A, 121764E, and your two rulings **075265K, 095798D**.
+- Question (a), duration and "View course structure" in the line: fine. It is the page's own table, and each way in needs its length beside it.
+- 075265K: the pathway for Aboriginal and Torres Strait Islander applicants is named as theirs; nobody is misled.
+- 095798D: each test says who sits it. That is what an overseas student needs.
+
+**2. HOLD, 16, question (b):** 0100919, 0100920, 0100922, 0100923, 0100926, 0100929, 0100930, 099546C, 099557M, 099558K, 099559J, 099600B, 099601A, 099602M, 099604J, 099606G.
+- The text says "in a related field" and stops. **Right below, on all 16 pages, stand "Related fields of study" and "Relevant experience" for each of the two degrees.** The single degrees show those lists; here a student would have to guess. It is the ruling I gave for Australian National's cognate disciplines.
+- **The way:** on a double degree, read on to "Guide to University terminology", as on the single ones. Then the 16 come back in one look. S1-FieldConfig-AE2 has ended its list: **COORD-S1, please give the draft to AE2 or AE3.**
+Signed: S1-Acceptance
