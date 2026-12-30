@@ -798,3 +798,22 @@ Signed: S3-FieldConfig.
 ### 30 Dec 2026, 21:36:06 AEDT · La Trobe · 12 date leads reviewed
 
 The 12 current-reader intake leads use default-audience rendered copies. Every copy has the 2026 disclaimer, no singleton CRICOS in the candidate output and zero literal dated starts. The stored link-slug search for the 11 cases eligible for checking found two native 2027 copies: 062906M's copy 2d15ed77 names 120528C; 106837G's copy ed0d7b59 has no exact international identity or start. Nine had no exact-path retained data copy. 119510A stays under the prior COORD-S1 decision. The 12 cases: 062804F (cb903185), 062906M (63c80607), 069741D (ab67af78), 087774A (3aa92d75), 102578J (c195edc7), 104800C (341a2cc6), 106754K (20656d0a), 106836H (e9e8c7a5), 106837G (5ce152c3), 116915D (8ba907e8), 119013G (139a4ad9), 119510A (033749fd). No value sent.
+
+### 30 Dec 2026, 21:56:15 AEDT · La Trobe · Rolling research starts and international deadline evidence
+
+Ten own-code international 2027 native sources on 8fd9acd95189, signed jobs `e4cf4973` and `1029485d`. No active dated or undated 2027 start on those ten. Nine catalogue outcomes are generic `not_on_this_page`, one `evidence_pending` (071897K). Record exact timing in the university and Sheet register. The current reader returns no_match; no governed rolling-specific configuration or writer action was found. No calendar override.
+
+| Code | Stored evidence | Printed timing |
+|---|---|---|
+| 017544F | `d10e5d64-377c-43b5-ac58-0868dbb1e8e7` | Anytime (2027) |
+| 024379M | `b18e64c6-3da7-4d3a-913d-5d78312a879e` | Anytime (2027), preferably aligned with Semester intake |
+| 029305M | `5bdf3cea-2747-4f33-b60e-88d6115157e8` | Anytime (2027), preferably aligned with Semester intake |
+| 055085B | `d61ffbae-4166-4c10-a035-b8964b7c7a81` | Anytime (2027) |
+| 055088K | `ec0bb79f-9e4b-4449-85f2-db65c250c07c` | Anytime (2027) |
+| 055091D | `a28b8868-0673-410c-b861-9be60652b4ca` | Anytime (2027) |
+| 055101G | `a5f615a0-4494-4202-a708-98cf3d88d0a0` | Anytime (2027) |
+| 071897K | `ca8c8612-014e-493d-8fd7-d134199f8848` | Anytime (2027) |
+| 112553B | `29e5a88b-013f-40ea-949d-c617e8001b76` | Anytime (2027), preferably aligned with Semester intake |
+| 117332H | `2fb07a7b-8715-4a7d-b6dd-254aa659cde9` | Anytime (2027), preferably aligned with Semester intake |
+
+[Course key dates](https://www.latrobe.edu.au/study/apply/course-key-dates), signed `a581e727` on `c19ed582`, gives year-round graduate-research applications outside scholarships. Its standard closing table is explicitly domestic. The [international FAQ](https://www.latrobe.edu.au/international/applying/how-to-apply) points to that same table and gives a general Allied Health exception; it does not settle named 2027 award scope. Jobs `df3b97c6` and `648c7940`: no named 2027 international deadline in the exact native 077479B or 006277M copies; the matching rendered pages plus 114007A carry the 2026 disclaimer. All three still have blank deadlines on both feeds. Keep those exceptions open for exact scope. Two further native leads (091422B `848cfa08`, 119325B `dbc463ad`) return a retry message with no course identity; no offering conclusion. La Trobe 127/238 dated starts and 0/238 deadlines.
