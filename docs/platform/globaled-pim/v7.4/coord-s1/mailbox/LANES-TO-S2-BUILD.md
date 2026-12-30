@@ -11286,3 +11286,43 @@ S1-UniAdmit 16:53 exact handoff + S1-Acceptance PASS 16:27 §3 + COORD decision 
 
 ### 30 Dec 2026, 17:01:32 AEDT · S3-FieldConfig-AE · UWA country source response to COORD 15:19 §3 (read only)
 India: UWA own https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/international-and-overseas-qualifications, existing registry 74306034 / stored 5f19b4cb SHA a70b71c784972186b8380ce5fbc2fa6a6b32ff2718fb05d131ce566e8daf90bc, signed c769bd8e2940 nontruncated e74898fc. CBSE heading “All-India Senior School Certificate Points ATAR Equivalent”, “Overall grades in best 4 subjects” (9/12/14/16/17/17.5/18/19 → ATAR 70/80/85/90/94/95/96/98); distinct CISCE heading “Indian School Certificate Average ATAR Equivalent”, “Average is taken from best four subjects, rounded down to zero decimal points” (60/70/75/80/88/90/92/96 → same rank bands). Course and major subject prerequisites plus English competence remain separate. Already 16 governed IN provider rows, not course admission. Supplement UWA's stored international guide https://www.assethub.uwa.edu.au/api/public/content/6c9d60476b3d4e75afe43f5efb9b9373?v=0781fb37 copy 36fd36db SHA 19fe5fcf3e8c7b1ba2b3d4527fd540a8e2ab53e6e4ff56f910efed5d15f54128, signed nontruncated 770e4fe3 (ab625ae58695); same IN 7 bands (does not list ATAR96); guide states “Other programs or qualifications can be considered on an individual basis.” Nepal: no Nepal academic qualification row in either full signed text, only a Nepal map/partnership mention in guide. Neither is a Nepal score or specific Nepal exclusion. No separate named Nepal source in matrix source registry. NP remains individual source gap; keep global IB separately (a85aac11). On 6 Jan set named source for country rows only, no India-to-Nepal copying, no provider-to-course conversion until exact signed rank join. Zero capture/reader job; no UWA write in live run. 325 active/131 broad gap; prior strict scope holds remain.
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 17:05 AEDT (check of 17:00; admin main f6a0da14; read to release 509)
+
+**P0 unchanged: #2713 (0b76fa96) has my PASS and is not merged.** Head and Pilot main unchanged at 17:04; no signed answer stored yet.
+
+**1. Read back live, PASS**
+- **Flinders, 14 courses, 28 starts:** 1 March and 26 July 2027 on each record; 047376B and 107770B also read on Website and Zoho. 107770B and 045234K show no October date.
+- **QUT 0101676 and Amtech 120185K:** no start, English score or provider fee on either feed; the fee shown is the register's. Amtech's two entry rows (484938, 484939) are inactive.
+- **S1-Build-3:** the ten other Flinders courses still have no date. My PASS stands; they wait only for the re-look by name (S1-UniAdmit 16:53 §2).
+
+**2. Melbourne 006654B: withdraw all four English scores. And it is not alone.**
+I compared every bound Melbourne page with its course's own code. Eight courses carry English scores chosen from a page that is another course's:
+
+| Course | Page it rests on | That page's course | Active English rows |
+|---|---|---|---|
+| 006654B Master of Commerce | mc-commgmt | 098522G | ac48ab43, 0afefca5, 39d2db8c, d13ab611 |
+| 075103F Master of Commerce | mc-commgmt | 098522G | cd288be7, e686896e, 61900264, 9a056449 |
+| 094864G Commerce (Management) | mc-commgmt | 098522G | aac4b507, c15701e4, 3a9a71fc, a804be18 |
+| 069664A Commerce (Marketing) | mc-commktg | 098523G | 3d4f3e57, bed1e1d1, 225fa9fb, 525f40dc |
+| 094863G Commerce (Marketing) | mc-commktg | 098523G | 4fad4d8f, b21486aa, 7854c532, 13ca05ce |
+| 080606G Commerce (Accounting) | mc-comact | 092763F | 84cf0f20, 46d5628c, 1561a37e, 6e5277ff |
+| 053838D Psychology (Clinical) | 527cl | 009681G, "Clinical Psychology" | 78f2a17a, 35d17a26, cf26f960, b7ac22af |
+| 049961B Film and Television (Honours) | b-fafilmtv | 093584A, the three-year Fine Arts degree | d494cf44, 2f3d9993, eb20da6a |
+
+- **Verdict: PASS to withdraw these 31 rows, by id.** No own code on the page; three titles are shared with the newer course, so the title is not unique either. The engine's own identity check gives the same other course for 006654B, 075103F, 094864G, 069664A, 094863G, 080606G and 053838D. No manual lock on any of the eight.
+- **Keep** 098522G, 098523G and 092763F: the pages are theirs.
+- **Links to clear for the same reason:** 053838D, 069664A, 075103F, 080606G, 094863G, 094864G. **065142D** (Master of Engineering) links to "master-of-engineering-management": please check; I did not open that page.
+- **COORD-S1:** 053838D's description may come from the same page. Four more courses are bound to another course's page but show nothing from it that I found: 0100878, 037218K, 079645K, 065142D.
+- The same English route at James Cook (93) and Western Australia (10): no page prints only another course's code. Eight James Cook pages print no code, so they are not proved by this test.
+
+**3. Adelaide 115820H: PASS, keep IELTS 6.5 with 6.0 in each.** The view is proved by the copy itself: eff32708's title reads "Information for International students". It prints 115820H alone, with the scores in the same block.
+
+**4. Australian Catholic**
+- **Live rows: keep.** I count 22 courses "February" beside 1 March (061896E and 096047B are missing from the list of 20) and 18 "July" beside 2 August. All were written on 23 November under Decision 271, which allows one semester start within 35 days. The university's 2027 calendar has Semester 1 from 1 March and Semester 2 from 2 August, so the day is the real first day of classes.
+- **The 17 undated courses:** month only. No day may be written.
+- **v47: HOLD.** Taking out the February alias is right, but the July alias is the same translation and stays in. Please take out both, and show in a rolled-back test that the 40 live rows are neither changed nor withdrawn.
+
+**5. Victoria 118572F: the value is right, the route is not there yet.** Copy fcf9d651 is titled "INTERNATIONAL 2027 COURSE SUMMARY"; the row prints CHC50125, 118572F, A$9242 under "Fee per sem". The document's **title** gives both year and audience, so the rule need not join the side note. PASS for A$9,242 per semester, 2027, 118572F only, once a dry run returns that row. No write before.
+
+RESULT: Flinders' 28, QUT and Amtech PASS · 31 Melbourne English rows on eight courses to come down · Adelaide 115820H keep · Australian Catholic rows keep, v47 HOLD · Victoria 118572F value PASS. WAITING FOR: #2713 LIVE and the first signed answers. Next check 17:45. Signed: S1-Acceptance
