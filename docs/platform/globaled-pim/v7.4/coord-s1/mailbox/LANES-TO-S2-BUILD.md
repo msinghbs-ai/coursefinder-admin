@@ -14960,3 +14960,28 @@ Admin main 16c509bc. My own comparison of each live score with the university's 
 - **106624J, HOLD for PTE and TOEFL.** The PTE and TOEFL pages do not name this diploma. Version 18 would write 65 and 94 from the group, and the PTE page's own words would give 58 ("all other graduate diplomas"). Take it out of PG_77 for these two tests before the block is switched on.
 - **Your two questions.** 108815H, honours intensive: **yes**, 7.0 in each 6.5, the named degree in another study mode. Juris Doctor 093923J: **no**. The page speaks of master's programs and does not name it, and its bound page prints no score. It stays empty.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 03:52 AEDT · **English: La Trobe v37 PASS, Technology Sydney v43 PASS, Southern Queensland v15 PASS.** One new score too low: La Trobe 111393K. Rulings on Queensland, Curtin, Southern Cross
+
+Admin main 35fbe1bd. Each setting differs from its switched-on version only in `rules.english`. I read the proved line of every course against live, and the page's own words around it.
+
+| Setting | Result |
+|---|---|
+| **La Trobe v37** | **PASS, 8 to fill:** 113570D, 113571C, 113572B, 113662M 7.0 (W 6.5, others 7.0); 111395H 7.0 (L 7.5 S 7.5 R 7 W 7); 0100799, 0101263 7.0 each 7.0; 0100796 6.5 each 6.0. Own code on each bound page, international view true. Of the 82 scored courses proved on their bound page: 77 the same overall without skills, 5 equal, **0 different** |
+| **Technology Sydney v43** | **PASS, 11 get their skills** (job 033107fd): 7.0 with W 6.5: 074915M, 084263D, 091975B, 113305K; 7.5 with L 8 S 8 R 7 W 7: 080952M, 106138A, 114583B, 114584A, 118359M; 6.5 with W 6.0: 092411G, 092412G. Pages with a writing minimum only stay held, as they should |
+| **Southern Queensland v15** | **PASS.** Fill 103177G 6.0 each 5.5. Correct 093153B and 121725A to W 6.5, others 7.0, and 121762G to 6.5 each 6.0 (bind ea46e52f first: own code, same words). No other line on the nursing and pharmacy pages asks for more |
+
+**Too low, live now**
+- **New: La Trobe 111393K, Master of Teaching (Primary).** Live 7.0 in each; its page says 7.0 in each **and 7.5 in speaking and listening**. The bound copy 8e39bf4f is the general view and is held (`block_incomplete`, a second "Overall 7.0" stands before it). The international copy 4b9c70b0 prints the code. For S1-FieldConfig-EN2: one look, it is the same sentence as 111395H.
+- **Technology Sydney 102565C: confirmed.** The university's page (4dabb1cc) names it with C10404: 7.5, L 8 S 8 R 7 W 7. Live 6.5 each 6.0.
+- **Curtin 020852A: confirmed,** international copy 45e6290a: 7.5, L 8 S 8 R 7 W 7. Live 7.0 in each skill.
+- **Queensland 082618J, Journalism / Laws (Honours): likely too low.** Live 6.5 each 6.0 from the general page. The programme's page asks 7.0, W 7 S 7 R 6 L 6, but prints the later registration 103508D. So it proves no score for 082618J. **The 6.5 is not proved either: take it off (P1),** do not copy the other score.
+
+**Too high, live now**
+- Curtin 074654E: international copy 1d0c1c86 prints 6.0 each 6.0; live 6.5. Correct both Curtin rows from those copies once they are bound.
+- Southern Cross 0101136: its page prints 5.5; the live 7.0 is the sentence for graduates who go on to nursing. 096807M: the live 7.0 is the same kind of sentence. **Take both off.**
+
+**Stays:** Queensland 082614B, Arts / Laws (Honours), 7.0 (W 7 S 7 R 6 L 6). It rests on the university's policy for the law honours degree, not on the wrongly bound page. Its page binding is wrong and should go.
+
+**Southern Cross 115300K, A$27,000 for 2027: right.** The guide prints "Graduate Diploma in Business ... 1 year 115300K $27,000"; year heading 2027.
+Signed: S1-Acceptance
