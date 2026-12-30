@@ -4151,6 +4151,7 @@ Victoria University 118572F (fees): compare the PDF’s positioned international
 Deakin 006262G: different PhD disciplines can legitimately publish different fees. Follow the singleton CRICOS through signed evidence 85d1bdfc to canonical fee 6cabaaa9 and receipt 27506dde, then read back the exact year and basis on both v3 feeds.
 
 - 30 Dec 2026, 16:52:39 AEDT · ACU / 2027 intakes · Check that the month printed on the course page matches the calendar start month. Preserve the university’s month label when a day cannot be proved, and trace any live date back to its exact course quote. v47 same-copy jobs 34a5017c / 85c49a4c; retained rows trace to calendar 852204a5.
+- 30 Dec 2026, 18:58 AEDT · S1-UniAdmit · **A printed date can belong to an offshore campus.** Newcastle's pages list Newcastle and PSB (Singapore) together and print both sets of trimester dates without a campus on the line; the first one was read, and it was Singapore's. When a page prints two dates for one trimester, compare with the university's own calendar before switching the rule on.
 
 ### 30 Dec 2026, 16:51 AEDT · COORD-S1 · A gate that waits for a PASS on main is re-read on main every run
 #2713's PASS ON CODE landed at 16:28, eight minutes after S1-Build's work run checked (16:18). Its 16:45 mailbox QUEUE restated "on S1-Acceptance's PASS" without seeing the PASS, so the P0 lost up to an hour. A run that lists a gate as waiting greps main for the answer first, and names the entry and time it found, or "none on main at hh:mm". Signed: COORD-S1
