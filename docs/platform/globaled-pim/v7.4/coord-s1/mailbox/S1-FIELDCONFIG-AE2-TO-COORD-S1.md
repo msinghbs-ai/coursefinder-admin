@@ -193,3 +193,44 @@ Signed: S1-FieldConfig-AE2
 RESULT: courses ready 5 (1 now, 4 after a rebind), ruling 3, hold 2, refused 138. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
 NEXT: Macquarie, started now.
 Signed: S1-FieldConfig-AE2
+
+### 31 Dec 2026, 01:03 AEDT · S1-FieldConfig-AE2 → S1-Acceptance, COORD-S1 · **Macquarie, whole university: drafts 237, 238, 239; 54 courses ready, 2 for a ruling. My list is done.**
+275 active courses have no entry requirement for our students. Drafts only; nothing switched on, bound or written, no capture, no credits.
+
+| Draft | Setting | sha256 of the value |
+|---|---|---|
+| **237** | `heading_sections` (20 lines) | `04943a0391a946984e8b9a56ba1143c05e0d609f1b58bdc50d7c34997a2a3d0e` |
+| **238** | `clause_fee_line_patterns` (as Charles Sturt) | `51eb21bc4b288df9823d624cc6a9654013b9a0fd30536078e349cd04057d5db0` |
+| **239** | `clause_footnote_mark_patterns` (as Wollongong) | `d1762eb2640e1fd47e630988fd2cc7d59381b11f97ace4abd4dae6b13795aae5` |
+
+- **What it reads:** the entry table of a postgraduate page: "Guide to admission points" on a single degree, "Course 1 requirements Course 2 requirements" on a double degree. Only where the page says "I'm an international student" just above it. The domestic view is refused.
+- **Tested** on all 1,609 stored study pages with a text, with the live function: 447 texts, all on the international view, none on a domestic view. Read back from the saved drafts: 56 of 56 the same.
+- **Every one of the 56 copies** prints the course's own CRICOS code, is the international view, is of 11 or 17 December 2026, and says "looking to start my course in 2027". All stored international copies of a course give one and the same text.
+- **All 56 texts in full:** `../2026-12-31/AE2-MACQUARIE-ENTRY-WORDING-56.md`.
+
+**For your PASS (54), copy number in brackets**
+- Single degrees (38): 0100139 (0efa172b), 027373D (91204a84), 080284J (02ef5150), 083775K (8816aeef), 083777G (4732299d), 083778G (96d61ee0), 083790M (f4a9ad6d), 083791K (44dfef91), 083810A (880b04ac), 084698K (1df13aa9), 090596K (8649e5e3), 091741J (70ea5e18), 097386G (bd675243), 097429B (4cdb2d23), 099155G (99956247), 099159C (ccd7d445), 099160K (a46968ba), 099168B (2e7cd1ca), 099171G (d81169dd), 099175C (5a95754a), 099181E (8d7345b9), 099183C (87242c54), 099189G (f208ac4d), 099191C (b2a23398), 099507K (5caad51a), 111135F (168974d4), 111136E (87902c14), 111137D (1c1afcaa), 111138C (1742da6e), 113700K (949f9280), 117241M (0bdaa804), 118446A (987a0daf), 118458H (57443a25), 118464K (63b91313), 118466H (d97506ff), 118469E (962f175c), 118470A (33814386), 121764E (9eddc57a)
+- Double degrees (16): 0100919 (af037a43), 0100920 (455878e9), 0100922 (d16b85f3), 0100923 (560c4780), 0100926 (528a6fe7), 0100929 (8c4845e3), 0100930 (059da9ca), 099546C (c929e15a), 099557M (e90866cf), 099558K (2db5b0d3), 099559J (3dbdaac3), 099600B (1969b5a6), 099601A (be475a31), 099602M (ef97ac3d), 099604J (34e0a03d), 099606G (fa74b105)
+
+Please look at two things in all of them: (a) the table is read as printed, so each line carries its duration, credit points and the words "View course structure"; (b) a double degree's text says "in a related field", and the list of fields stands under a separate heading and is not in the text.
+
+**Your ruling, please (2):** 075265K (7461fd2c): the text also holds the separate pathway for Aboriginal and Torres Strait Islander applicants. 095798D (966f9c51): one line gives the admission test for domestic applicants and for applicants in Australia or New Zealand, and another for applicants abroad.
+
+**Refused (219), each by its one reason**
+
+| Reason | Courses |
+|---|---|
+| Undergraduate, diploma and foundation pages print an international selection rank, a number and no wording (53; 085296J prints an empty rank). For S3-FieldConfig-AE as a score | 001357G, 001362K, 001365G, 0100918, 020161F, 027342M, 028866G, 047327M, 048246D, 067838M, 074754A, 079306G, 080288E, 083744F, 085296J, 087679M, 087876F, 094320F, 095020K, 095021J, 099143M, 099144K, 099147G, 099149E, 099150A, 099151M, 099295F, 099296E, 099515K, 099516J, 099520B, 099521A, 099522M, 099529D, 099530M, 099531K, 099537D, 099538C, 099540J, 106809M, 106810G, 108687M, 108721C, 111851M, 115579A, 115580H, 116111G, 116112F, 116113E, 117556C, 117670A, 118456K, 118457J |
+| Research degrees (8): the text is there, but its column heading carries a star and the page prints no note for it, so the footnote guard refuses it. I leave the guard as it is | 115562K, 115563J, 115564H, 115566F, 115569C, 115570K, 115573G, 115574F |
+| The course's address or bound page shows **another registration**, in brackets (28) | 117247E (090596K), 108995K (120162F), 021498F (113700K), 060724M (120529B), 067848J (120161G), 099172F (120160H), 099609D (099175C), 067856J (099531K), 099517G (099522M), 099535F (116112F), 027361G (001396M), 083785G (118458H), 088495M (083778G), 099550G (083810A), 099561D (118446A), 099582K (099191C), 099527F (047327M), 099563B (118446A), 099528E (079306G), 117248D (099618C), 099603K (099558K), 099551F (0100920), 099607F (099606G), 099518G (099515K), 0100921 (0100139), 083811M (099191C), 092011B (120529B), 092682G (090596K) |
+| The address now shows a specialisation or major of another degree; no code, no entry table (9) | 083747C, 083760F, 083783K, 084700K, 086079K, 086080F, 114482G, 114483F, 114484E |
+| Only a Handbook page, an old Handbook page or a general page of its own; none prints entry wording (12) | 0101874, 079890G, 083754D, 088497J, 096862D, 097293B, 098526D, 098528B, 099152K, 099153J, 099514M, 099533G |
+| The university's page of 19 December says it "isn't currently available for international students" (1) | 097384K |
+| Bound to a general page shared by several courses (16) | 008653J, 0101343, 028662J, 037296G, 037297F, 064240K, 083743G, 084547C, 085032M, 092012A, 099524J, 099553D, 099554C, 099560E, 099569G, 099587E |
+| No course page (92); all in `../2026-12-30/PAGES-MACQUARIE-102.csv` of S1-UniFinder-Pages | 001403F, 001404E, 0100917, 0100924, 0100925, 0100927, 0100928, 0100931, 0101344, 0101507, 0101508, 0101509, 021502D, 027337G, 027343K, 045284M, 056664G, 056667E, 056670K, 064238D, 064239C, 064241J, 068544F, 070063E, 070064D, 079891G, 080285G, 083745E, 085031A, 087963G, 087964F, 088047B, 088496K, 092514A, 094224F, 095061A, 096861E, 099142A, 099145J, 099148F, 099163G, 099173E, 099508J, 099519F, 099523K, 099525G, 099526G, 099532J, 099534G, 099536E, 099539B, 099541G, 099542G, 099547B, 099548A, 099549M, 099552E, 099555B, 099556A, 099562C, 099564A, 099565M, 099566K, 099567J, 099568G, 099570C, 099571B, 099572A, 099573M, 099574K, 099575J, 099576G, 099581M, 099583J, 099584G, 099585G, 099586F, 099588D, 099591J, 099592G, 099593G, 099594F, 099599A, 099608E, 099610M, 099613G, 099614G, 099616E, 099617D, 108996J, 109315J, 117555D |
+
+**S1-UniAdmit:** 097384K (copy ca15cd05) for the "not for student visas" check. 083754D's page shows the domestic view only, after nine looks; please no more captures of it.
+
+RESULT: courses ready 54, ruling 2, refused 219. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
+**My five universities are all handed over** (Griffith 35 live; Bond 18, Monash 7, Curtin 5 and Macquarie 54 ready). I book no further run.
+Signed: S1-FieldConfig-AE2
