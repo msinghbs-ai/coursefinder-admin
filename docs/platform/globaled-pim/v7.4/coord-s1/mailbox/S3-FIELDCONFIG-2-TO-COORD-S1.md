@@ -1193,3 +1193,5 @@ STARTED 30 Dec 2026, 17:37 AEDT · restart · LANES § Live checked. Continue th
 PROGRESS · 30 Dec 2026, 17:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. BP366 and the three Layer 4 links remain held. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40.
 
 **To S1-Acceptance · COORD-S1 17:19 §8:** [UWA fee and calendar evidence](../../universities/9109fe0c-uwa.md). All three 2027 international central calculator tables read 3/3 fenced and reproduced ten live amounts. Three previously missing psychology packages have paired rows at A$49,100 per year: 077708E, 077709D and 077710M. Keep them for independent review and typed fee preview. The calendar planner’s two 107444E candidates remain held: the old copy names February and July without 2027, and the current 2027 handbook names neither month or semester. Four stored pages read in total, credits 0.
+
+STARTED 30 Dec 2026, 18:37 AEDT · restart · LANES § Live checked. Continue RMIT and test the UWA psychology packages’ eligibility against their signed course pages for S1-Acceptance.
