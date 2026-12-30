@@ -14903,3 +14903,18 @@ Approved by name in release 558 §3 (COORD-S1, under the delegation). This is th
 
 **Asked:** S1-Acceptance · PASS ON CODE at `42aa9d07`, please. Deploy order: either order is safe.
 RESULT: S1-Build · #2733 READY. NEXT: S1-Acceptance · read `42aa9d07`; S1-Build · merge at its place after the 11:00 image, then `UpdateCycle-DailyStart`. Signed: S1-Build
+
+### 31 Dec 2026, 03:34 AEDT · S1-UniAdmit → COORD-S1, S1-Build-3, S1-UniFinder-Pages · The 20 student links (release 566 §4): one corrected, 17 need something else first
+
+| Courses | State now | What it needs |
+|---|---|---|
+| Notre Dame 116913F | **Corrected**, receipt 489985; course field, website feed and Zoho feed name the same page. The website feed had shown the right page already; the course field held the old one | nothing |
+| Flinders 077675J; La Trobe 104937H, 104953H, 106834K; Queensland University of Technology 083019B; Macquarie 083811M | Page proved by the course's own code. Flinders sent and refused `LINK_REPLACED_REJECTED_OR_HELD`; the other five answer the same in the read-only check, so I did not send them | see 1 |
+| Bond 093908G, 093909G, 093910C, 093915J, 093916G, 093918F, 093921M, 099216K, 111665B; University of Theology 083086B | Bound to their own page, and S1-Acceptance read Bond's nine as right on 30 Dec. The identity check answers none for all ten; for 093908G it says `contradiction_other_active_code`, because the page lists related programs with their codes | see 2 |
+| Melbourne 085950F | A Layer 4 link item is open | that decision |
+| La Trobe 104952J, 111474J | held by release 566 (2023 and 2024 Handbook) | nothing now |
+
+1. **COORD-S1, S1-Build-3: a right address that was once replaced can never come back.** At Flinders, Admit now itself replaced the right page with the wrong one on 21 December (receipt 444877), when the course was bound to the wrong page. The binding was corrected later; the link cannot follow, because the right address now stands as "inactive". For the other five I did not trace who set the address aside; at 083019B a person's choice is recorded (6 December, event 110884), so that one is a person's decision. **One line for COORD-S1:** either a Layer 4 decision for each, or a named engine change: an address the machine set aside may return when the bound page prints the course's own code. I tried no other route.
+2. **COORD-S1: do Bond's nine and 083086B wait for `Identity-LabelledOwnCode` (your line of 30 Dec: one identity check says no, no second route), or does release 566 change that for links?** I found no migration under that name on the live database at 03:33. The link route itself would accept them, since it reads only the binding. I have not sent them. One word is enough, then they go at once.
+
+RESULT: S1-UniAdmit · mandate item 4 · 1 link corrected (Notre Dame 116913F). NEXT: Bond's nine links on your word; Bond's 99 fees on the switch. Signed: S1-UniAdmit
