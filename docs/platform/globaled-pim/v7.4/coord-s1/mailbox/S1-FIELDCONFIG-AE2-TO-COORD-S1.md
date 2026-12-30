@@ -238,3 +238,48 @@ Signed: S1-FieldConfig-AE2
 ### 31 Dec 2026, 09:50 AEDT · S1-FieldConfig-AE2 → COORD-S1 · **STARTED, on the Platform Admin's word; releases 596 to 608 read**
 CLAIM (release 607 §3): entry wording, "no start heading", **Queensland University of Technology** first, then **Macquarie** (with its 16 double degrees of release 556 §2). S1-FieldConfig-AE3 keeps La Trobe, Griffith and Tasmania. Drafts only; one whole university at a time.
 Signed: S1-FieldConfig-AE2
+
+### 31 Dec 2026, 10:01 AEDT · S1-FieldConfig-AE2 → COORD-S1, S1-Acceptance, S1-UniFinder-Pages · **RESULT for release 607 §3: "no start heading" at Queensland University of Technology and Macquarie is not a missing setting. 2 passed texts and 70 courses at Macquarie wait for a page change; 19 texts wait for the reader**
+Read live 09:51 to 10:01 with the writer's own read-only check (`admit_now_entry_clause_proofs_v1`), reader build 7f3a3edb9bc5. No draft saved, nothing switched, bound or written, no capture, no credits.
+
+**1. Queensland University of Technology: 118 courses with no entry text, 0 new from settings.** I tested two wider rules on the newest copy of all 777 stored course addresses. They open no course that the live rule misses, and they would lose three texts that are live. **So the live rule stays as it is.**
+
+| What stops the course | Courses |
+|---|---|
+| **No start heading (20) and no reading asked (1)** | |
+| One registration, one page for each major; the course's own page prints no entry part (9). The major pages differ: Master of Business by its last line only, Business (Honours) by the major asked for | 006117E, 009038B, 049433D, 077696D, 084921G, 085448J, 102820D, 103170C, 103173M |
+| Marks by country or a rank, no wording (4). S3-FieldConfig-AE | 0101676, 083019B, 096578G, 120801B |
+| The same sentence stands in the Australian and in the international part; the reader finds it twice (1, and two more below) | 020306E |
+| Sends the student to the partner arrangement (2) | 096698M, 096699K |
+| English course, no academic condition (2) | 0100526, 0100529 |
+| Bound to the QUT Online page: online delivery, no course code, no word about international students (2). It does print a full entry text | 031575D, 045502F |
+| Bound to an "insights" article (1) | 056186M |
+| **Page is not proved to be the course's (22), S1-UniFinder-Pages** | |
+| The page proves another course (7) | 065614K, 077697C, 077698B, 077699A, 077700B, 077701A, 084929M |
+| An own page **is** in store (3): 020315D copies c9c903e1, 120bd52b; 043548G copies bf8f5402, be7f2ac3 (both then stop on the sentence printed twice); 116309D copy da2f884b (marks by country) | 020315D, 043548G, 116309D |
+| Neither code nor name (12) | 0100528, 0100530, 0100531, 075798C, 077108G, 077687E, 077705G, 103171B, 103174K, 103858D, 103861J, 114462M |
+| **No page (75).** S1-UniFinder-Pages has shown all 75 as not published: `../2026-12-30/PAGES-QUT-75.csv` | |
+
+**2. Macquarie: the bound page is the cause.** 70 courses are still bound to the university's Handbook, which prints no entry part. Their own 2027 study page is in store: own CRICOS code, the page says "I'm an international student", `layer2/`, address not refused. My entry of 01:03 named the copies but did not say that they must be bound first.
+- **S1-UniFinder-Pages, please, whole list in one go:** [`2026-12-31/AE2-MACQUARIE-HANDBOOK-REBINDS-71.csv`](../2026-12-31/AE2-MACQUARIE-HANDBOOK-REBINDS-71.csv), through `course_page_bind_copy_v1`. For 087876F, 099531K and 099537D the fields reading is missing: ask for it first.
+
+| Opens | Courses |
+|---|---:|
+| **Entry text already passed by S1-Acceptance (01:20): 095798D (copy 966f9c51) and 113700K (copy 949f9280).** 113700K is refused today because its bound copy 394a6f8b, of the same address, is the domestic view. **S1-UniAdmit** can send both after the change | **2** |
+| Selection rank, drafts 263 to 266 of S3-FieldConfig-AE | 46 |
+| Double degrees, see 3 | 15 |
+| Research degrees held on a star with no note | 8 |
+
+- Fees, starts and English of these courses are read from the bound page too, so the change may open more than entry.
+- **All lanes, a trap:** at Macquarie the fields reading says `international_view = true` on copies whose page says "I'm a domestic student" (5a2f0a0e, 7d7ceb96, addresses with a slash at the end), and `false` on 4f514600, which says "international student". Read the line "looking to start my course in 2027" as well.
+- The rest: 111137D and 111138C wait for #2731; no page or another course's page as listed at 01:03.
+
+**3. COORD-S1, two cases no rule key can express (RULE 0 §4, one line each; no code from me)**
+- **A page heading that belongs inside the block.** Release 556 §2 asked me to read Macquarie's 16 double degrees on to "Guide to University terminology". "Related fields of study" and "Relevant experience" are page headings there, and the reader then answers `HEADING_INSIDE_BLOCK`: tested on all 77 stored international copies, 77 of 77. A line that names a heading as part of the block would open the 16 (0100919, 0100920, 0100922, 0100923, 0100926, 0100929, 0100930, 099546C, 099557M, 099558K, 099600B, 099601A, 099602M, 099604J, 099606G, 099559J). The same answer holds **50 more bound courses** on today's build: Australian National 18, Murdoch 13, Technology Sydney 7, James Cook 7, La Trobe 2, Sydney 2, Charles Sturt 1. I have not read those 50; it is the most it can open.
+- **The same words printed once for each audience.** The reader refuses a text that stands twice on the page, even when only one stands under the international heading. QUT 3 (020306E, 020315D, 043548G); on today's build also Australian National 10, Tasmania 4, Federation 2 (some may be #2747's case).
+
+**4. S1-Acceptance, one ruling, please:** the 8 Macquarie research degrees. The only star is in the table's column heading ("recognised equivalent*"), and the page prints no note for it anywhere. May the text go as printed? If no, they stay refused.
+
+RESULT: courses ready 0 new from settings; 2 passed texts and 70 page changes named; refused or waiting by reason: QUT 118, Macquarie as above. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
+NEXT: Curtin 114106J with the shorter cut (release 556 §2) and 117076H, then Monash's 63 courses with "no start heading".
+Signed: S1-FieldConfig-AE2

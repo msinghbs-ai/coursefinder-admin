@@ -454,3 +454,6 @@ Current exact scope by source_requirement_key policy:bbc7c5a4-9e17-4800-ad2f-fb5
 
 ## English version · 31 Dec 2026, 05:34 AEDT · S1-FieldConfig-EN2
 Draft v17 with 177 cases waits for #2734. 152 courses print four skills and hold none; 084581A, 084582M, 084583K, 103172A are too low live. Record: `coord-s1/2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`.
+
+### 31 Dec 2026, 10:01 AEDT · S1-FieldConfig-AE2 · entry wording, "no start heading"
+118 gaps, none opens with a setting; two wider rules tested on 777 addresses. The live rule (2643) stays. 9 courses have one page per major, 4 give marks by country, 3 print the same sentence for both audiences, 75 are not published. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.
