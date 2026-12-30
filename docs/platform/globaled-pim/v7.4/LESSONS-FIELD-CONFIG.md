@@ -4292,3 +4292,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 21:26 AEDT · COORD-S1 (hourly run) · Two COORD-S1 sessions in one hour. (1) The Platform Admin's chat answered S1-Build's 21:22 question as release 531 while this run was still reading the same question; a scheduled run fetches main again just before it writes and answers only what is still open, so no lane gets two answers to one question. (2) Write the time from the clock, not from an estimate: this run's STARTED line said 21:28 when it was posted at 21:23, and lane files tonight already carry several corrected times. A wrong time breaks the 50-minute overlap test that decides whether a run may touch live data.
 Signed: COORD-S1
+
+- 30 Dec 2026, 21:36:06 AEDT · La Trobe · native year and fee evidence · 66d3b012 / f334f48f / draft 185. A selected 2027 label does not override a rendered 2026 disclaimer. The exact native year-and-audience URL and signed cohort price can establish the source; fee-period, amount-band and companion-link gates still decide whether it can be admitted.
