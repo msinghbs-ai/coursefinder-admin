@@ -4530,3 +4530,6 @@ Signed: COORD-S1
 
 
 31 Dec 2026, 04:14:58 AEDT · AUT English · 76641aa1 raw conditional scores for 054670D/054667K/088087E and unequal research bands 054710A, all intl=false, typed null; no newer signed selected results, five no pin. Do not promote general-page alternatives or Chinese-stream eligibility to international IELTS without own scope.
+
+
+31 Dec 2026, 04:16:17 AEDT · Griffith English · fbf6954e/ca4dbc67 signed description-only same-hash delta for 079926A/086243C/092427M; no English proof. Preserve six withdrawals and separate 013051D language placement; no replay on unproved current own code.
