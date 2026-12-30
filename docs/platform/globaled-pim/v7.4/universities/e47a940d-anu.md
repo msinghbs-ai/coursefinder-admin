@@ -536,3 +536,6 @@ No new exact conflict; retain independent central selector/identity blockers and
 
 ## English, live comparison · 31 Dec 2026, 03:00 AEDT · S1-FieldConfig-EN2
 All 360 live English scores equal the current policy (`ffcb7d32`) for starts from 1 January 2027. Nothing too low. Record: `coord-s1/2026-12-31/EN2-FOUR-LIVE-CHECK-2.md`.
+
+### 31 Dec 2026, 10:19 AEDT · S1-FieldConfig-AE2 · entry wording
+Draft 371 (never 367): four more end lines. 369 bound copies tested, 97 texts unchanged. 077442D ready; 063990B, 119824E for a ruling; 082269C, 082349C, 082353G after a rebind to 753adaad, d38d2702, d7614040. Send by name only.
