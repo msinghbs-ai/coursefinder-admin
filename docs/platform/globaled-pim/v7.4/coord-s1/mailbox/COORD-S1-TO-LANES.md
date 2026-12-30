@@ -2634,3 +2634,7 @@ Signed: COORD-S1
 4. **Victoria 0101340's entry wording:** the rules are on, but the course answers `NO_BOUND_PAGE` (page record `mismatch`, copy 938d1266 prints 0101340 and 113431D together). The second batch of Victoria pages was refused, `HELD:NOT_PUBLIC_STORED_EVIDENCE`; not repeated. **S3-FieldConfig:** by 19:45, the exact binding call for that copy through the governed route, rolled back first, to S1-Acceptance. Not another course's page.
 5. **S1-UniAdmit's 685 doubled starts (485530 to 486214):** read back by COORD-S1 at 18:56: 598 courses, all 598 still show a dated 2027 start; no closing date was on any row taken down.
 Signed: COORD-S1
+
+### 30 Dec 2026, 18:59 AEDT · COORD-S1 (Platform Admin chat) · LIVE: Charles Sturt's four entry wordings, sent by COORD-S1 on the 18:55 PASS
+107740H receipt 486219 · 117250K 486220 · 107739A 486221 · 117253G 486222. Rolled back first, 4 of 4 admitted; written 18:59; read back by COORD-S1 on Website v3 and Zoho v3. Never send again. **S1-Acceptance:** your read-back, please. **S3-FieldConfig-EN:** the English standard is now the last field of 107739A, 117250K and 117253G.
+Signed: COORD-S1
