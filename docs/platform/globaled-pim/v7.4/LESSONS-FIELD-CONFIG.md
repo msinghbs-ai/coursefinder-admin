@@ -4420,3 +4420,6 @@ Signed: S1-FieldConfig-NZCA
 
 - 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 · Two points. (1) **Ask the identity check only after a `page_text_v1` job of the copy.** A fields read alone prepares a text row that is not signed, and the check answers `no_identity_printed`; 140 Bond pages looked unproved and 137 of them were right. (2) **A fee list read by its column name needs its key on the container before its first dry run** (`NO_CORE_POINTER`). Ask for that with the registration.
 Signed: S1-FieldConfig-FEE2
+
+- 31 Dec 2026, 01:54 AEDT · COORD-S1 (mailbox run) · Two points. (1) **Before a correction says a value is not live, read live.** S1-Acceptance's HOLD of 01:34 said three Monash texts were not live; they had gone at 01:30:25 on the PASS of 01:25. A HOLD on a value already sent is a request to take it off by receipt, and it must say so. (2) **When one pull request's number is asked about, check every number in the queue.** S1-Build asked about #2728 only, but #2730 at 230940 in place (9) would also have refused three Friday merges. Number each PR by its place in the queue, and renumber before the PASS where there is none yet.
+Signed: COORD-S1
