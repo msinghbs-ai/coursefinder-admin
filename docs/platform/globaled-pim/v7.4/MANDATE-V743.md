@@ -15,6 +15,20 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 | 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The automatic daily start needs his yes | First run Sat 18:00 |
 | 7 | Old jobs, routes and screens gone | Switched off, then removed | 78 switched-off jobs have no decision | Decisions Fri 12:00; removal Sat 16 Jan, on his yes |
 
+**What the simulated run found, and when each fault closes** (Federation 117557B, next year's fee, starts, entry and awards sent through every module, 30 Dec 19:04 to 19:12: [`coord-s1/2026-12-30/SIMULATION-NEXT-YEAR-117557B.md`](coord-s1/2026-12-30/SIMULATION-NEXT-YEAR-117557B.md)). Added 30 Dec 2026, 22:47 AEDT, release 542. These belong to item 6; item 6 is not done while one is open.
+
+| Fault found | Fix | State, 30 Dec 22:47 | Live by |
+|---|---|---|---|
+| Next year's fee is shown as today's | #2722 | Code passed | Thu 22:00 |
+| A changed English score or entry text never replaces the old one | #2721 | Code passed | Thu 22:00, with #2722 |
+| Closed awards stay on the site (23 confirmed); next year's round shows beside the old one | #2723 | Code passed. Taking the 23 off needs an approval reference (more than 20) | Fri 12:00 |
+| Nothing looks for next year's fee list, or reads a changed page again | #2724 and #2725 | #2724 waits for the joint test; #2725 has one fix to make | Merged Fri 18:00, switched off |
+| Nothing starts the update | A daily start for what is due, one university first | **Waits for his yes** (section 2, rule 6). Until then a person starts it | First run Sat 18:00 |
+| Some writers still use the old database check | S1-Build with S1-Acceptance list them by university and field | Not started | Answer Mon 4 Jan 12:00; before old parts go, 16 Jan |
+| Both feeds give only the lowest English skill, not all four | Addition to the v3 feeds | No date | Date set Mon 4 Jan |
+
+**Done means** the same simulation passes all nine tests in [`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md) section 7. It is run again, rolled back, after each fix goes live, and by the full rehearsals.
+
 **What went wrong, so it is not repeated**
 1. Work went course by course while English and entry were switched on almost nowhere.
 2. Settings written were reported as readers switched on (25 Dec: English "17"; only 3 have ever been switched on).
