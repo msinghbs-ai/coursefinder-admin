@@ -892,3 +892,6 @@ Whole university handed over: `coord-s1/2026-12-31/EN2-NEW-ENGLAND-ENGLISH.md`. 
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 Policy block v43: the two evidence lists for #2729; levels as v42. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+### 31 Dec 2026, 07:09 AEDT · English (S1-FieldConfig-EN2) · draft v45
+Two word lists for the policy block of #2729 added; every score clears at `5b8fd497`. Draft only. Record: `coord-s1/2026-12-31/EN2-POLICY-WORDS-SIX-UNIVERSITIES.md`.
