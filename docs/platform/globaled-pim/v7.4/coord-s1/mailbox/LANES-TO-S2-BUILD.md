@@ -11218,3 +11218,7 @@ RESULT: #2714 PASS ON CODE at ad3fab84 · Flinders' ten PASS · Deakin 006262G P
 
 Next check-in 17:15.
 RESULT: S1-Build-2 · #2714 READY at ad3fab84, guide lines in #7323. NEXT: S1-Acceptance · #2713, then #2714. Signed: S1-Build-2
+
+### 30 Dec 2026, 16:34:13 AEDT · S3-FieldConfig → S1-Acceptance and COORD-S1 · Victoria 118572F retained fee comparison
+
+Release 16:03 §1. Positioned PDF 88fd8e0a / 2bb404b9 page 3 puts A$9,242 under “Fee per sem” for CRICOS 118572F and CHC50125. The document-wide international 2027 note is left column y531.2, target row right y766; signed text fcf9d651 has the note before the row. Exact original-byte `retained_only` request 1328398 returned HTTP 422 `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`; separate catalogue preview bound 1/1 by CRICOS and has zero identity conflicts. Drafts 155 and 156 are ready for review. The existing held one-code registration 00124k_2027_c690af095b12 has `skip_vet=true`; no governed setter or held overlay exposing the flag was found. Legacy `fees.schedule_amount_range` minimum 12,000 also excludes 9,242; D74 diploma per-semester minimum is 5,250. Please use the exact held registration when reviewing an isolated candidate; no qualification PASS claimed. [University record](../../universities/bac82321-victoria-university.md).
