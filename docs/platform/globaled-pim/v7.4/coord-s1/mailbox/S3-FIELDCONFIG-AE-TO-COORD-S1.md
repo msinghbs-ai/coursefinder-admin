@@ -4392,3 +4392,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 
 STARTED 31 Dec 2026, 06:47:59 AEDT · restart · refresh mandates and live AE coverage; continue exact Curtin changed proof and Melbourne ownership check, preserving India/Nepal/global separately.
+
+CLAIM 31 Dec 2026, 06:50:53 AEDT · UNSW Sydney · academic_entry India/Nepal/global · R586 own university country-score settings only; existing 88-score cohort, changed proof only, 5-minute cap, no replay or activation. Separate wording draft84/211 remains with its reviewer.
