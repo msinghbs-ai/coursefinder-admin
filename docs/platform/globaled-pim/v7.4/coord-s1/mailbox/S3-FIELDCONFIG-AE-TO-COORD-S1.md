@@ -4316,3 +4316,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 31 Dec 2026, 03:50:00 AEDT · restart · Academic entry only: re-read current mandates and claims; reconcile exact India, Nepal and global source and reader routes, prove next eligible university cohort.
+
+31 Dec 2026, 03:54:34 AEDT · CLAIM Macquarie University · academic entry scores only · AE2 53-course hand-on (01:03; 53/53 live strict gaps); rank proof separate from India/Nepal qualifications; drafts 237–239 active wording left to COORD. CSU 229 unchanged draft-only; 567 Murdoch stop respected.
