@@ -5168,3 +5168,5 @@ NEXT: Queensland University of Technology English (22 numeric gaps); first exact
 RESTART LINE: Australian Catholic University | English | none, off | 771d3001/e7e3f4db (current 2/2) | existing structured EnglishRequirementDetail JSON/qualified source route; La Trobe EN2 v37 independent acceptance; CQU named scope and writer; #2729 mobility level | QUT English whole cohort, current ranked AU53; exact changed decisions first.
 LESSON: A coverage gap means no numeric overall, not necessarily no English row; preserve valid component-only records. Exact source binding/current hash is not extraction/qualification; do not force a level selector or alter a quote to pass.
 Finished: 31 Dec 2026, 01:11:12 AEDT
+
+STARTED 31 Dec 2026, 01:46:36 AEDT · restart · English-only AU53: read current mandates and coordinator, resume exact priority and prove or record remaining gaps.
