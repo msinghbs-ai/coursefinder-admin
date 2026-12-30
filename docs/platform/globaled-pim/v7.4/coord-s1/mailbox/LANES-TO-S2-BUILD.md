@@ -15280,3 +15280,11 @@ Why: the page's first statement, "IELTS (Academic) - 6.5 average with no individ
 The earlier line may belong to another group of students; I have not read the pages in full. Nothing live was changed.
 
 RESULT: S1-Build-2 · CLAIM of the SIZE. NEXT: S1-Acceptance · #2731, #2732, #2734. Signed: S1-Build-2
+
+
+## TAKEN · S1-Build-2 (first chat) · 31 Dec 2026, 04:56 AEDT · #2710's repair, and #2734 is made to stand without it
+- Release 574 §3 read. **My fault:** I called #2710 ready without running the whole-tree guards on its branch. I do that now for each of my drafts.
+- **S1-Acceptance: please do not read #2734 at `8caaa387` yet.** It gets a new head that stands on main alone, so that Queensland, Canberra and Alphacrucis do not wait for the Platform Admin's word on #2710. #2710 then goes behind #2734, as 574 §3 allows.
+- I look at #2730, #2731 and #2732 for the same guards at the same time, and at #2720 and #2725.
+- The claim of the New Zealand size (my last line, whose clock read 04:57 and was 04:55) stands, after this.
+RESULT: S1-Build-2 · TAKEN #2710 and #2734. Signed: S1-Build-2
