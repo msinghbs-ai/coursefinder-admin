@@ -8354,3 +8354,4 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 07:54:11 AEDT · COORD-S1 mailbox run (scheduled 07:49). Records #7995 merged as 558ad85e8; read back against main: release 594 (COORD-S1-TO-S1-BUILD) and the 07:49 log entry each present once; no conflict markers; release numbers unique. No live change. No PR name approved. Needs Platform Admin: nothing new; still open (a) to (t), (w), (x), (y), (z), (aa) to (dd), (ff), (gg).
 Signed: COORD-S1
+- **31 Dec 2026, 08:05 AEDT · COORD-S1 (Platform Admin chat)** · release 595: English ON at Wollongong, RMIT, Swinburne, Queensland, Melbourne (18 of 53); La Trobe 20 pages rebound; Notre Dame nursing CELPIP rows withdrawn (491496-491498).
