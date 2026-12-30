@@ -1237,3 +1237,7 @@ PROGRESS · 31 Dec 2026, 00:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [
 STARTED 31 Dec 2026, 01:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Verify the eight separately admitted entry clauses and the open fee and link gates.
 
 PROGRESS · 31 Dec 2026, 01:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain from this lane 0. [Independent receipt readback](../../universities/8e1adb6c-rmit.md): all eight RMIT international entry clauses (488555–488562) are active and match by quote and full text on both v3 feeds. 119171D’s link item and the other two official-link items still await Layer 4. BP366 remains held. Release 554 §5 stops this lane’s UWA delivery-mode and starts work for the entry writer. No new page reads or credits. FC-40 preserves Western Sydney’s 52 evidence pairs with COORD-S1.
+
+STARTED 31 Dec 2026, 02:37 AEDT · restart · LANES § Live checked. Continue RMIT and verify BP366 against the exact-copy apply check described by S1-Build.
+
+PROGRESS · 31 Dec 2026, 02:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [BP366 exact-copy preflight](../../universities/8e1adb6c-rmit.md): no qualified fee source or linked work record matches its signed PDF. The apply gate requires the exact evidence ID, SHA-256 and schedule even after a successful dry run. Named annual-column and enforced scope remain outstanding. All three links still await Layer 4. FC-40 preserves Western Sydney’s intake pairs with COORD-S1. No new reader pages or credits.
