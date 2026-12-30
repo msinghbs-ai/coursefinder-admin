@@ -4236,6 +4236,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 30 Dec 2026, 19:56:17 AEDT · Central Queensland University · 2027 fees · Stored guide 3a812b78, dry run 484986, COORD-S1 receipts 486285–486384 (38 exact keys). Coverage 0/106 → 38/106, 68 gaps. Every amount and annual basis matches canonical and both v3 tuition histories. Both v3 headline tuition fields still choose regulatory totals for all 38. Check headline separately from history at every fee handover; retain 084198G, 095945J, 0101470 and the two own-page 2026-only cases as gaps.
+- 30 Dec 2026, 21:47 AEDT · S1-UniAdmit · **A step that waits on the Platform Admin must stand in every report until he takes it.** One Settings save (item 136) held 569 passed start dates for a day and a half after it dropped out of the reports, while lanes looked for new values elsewhere.
 - 30 Dec 2026, 19:56:17 AEDT · The University of Notre Dame Australia · 2027 fees · Stored PDF fe503652, dry run 484988, COORD-S1 receipts 486330–486375 (46 exact keys). Coverage 21/126 → 67/126, 59 gaps. All 46 match canonical and both v3 histories with indicative annual basis; both headline fields still choose regulatory totals. 109029D was excluded from apply and has no 2027 fee. Keep the scoped exclusion and check headline separately.
 
 
