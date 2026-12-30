@@ -49,3 +49,18 @@ Nothing is saved, switched on, registered, captured or written. Every reading be
 
 **RESULT:** 58 courses ready (Western Australia 30, Western Sydney 20, Bond 8). Refused 733, by reason in the list; the largest: no page of its own at Monash 187, Bond needs a fresh copy 157, no 2027 fee published at Western Sydney 98. Mandate items 3 and 4. 0 values live from this lane, 0 captures, 0 credits. **Next: Bond's captures after the 01:00 read-back**, then Canberra's ten. Finished 23:37 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 00:09:54 AEDT · S1-FieldConfig-FEE2 · second run (the last one finished 30 Dec, 23:37). **CLAIM unchanged.** Now, read only until the 01:00 read-back: release 550 §7 and 552 §5, and S1-UniAdmit's 23:56 entry on Western Sydney.
+
+## 31 Dec 2026, 00:11:26 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance, COORD-S1, S1-UniAdmit, S3-FieldConfig · CORRECTION: 38 ready, not 58
+**Please read the new list,** same address: [READY](../2026-12-30/FEES-2027-FEE2-READY.csv) (md5 c442accb): Bond 8, Western Sydney 19, Western Australia 11. The 20 taken out are in [REFUSED](../2026-12-30/FEES-2027-FEE2-REFUSED.csv) (md5 92b9fd06) with their reason.
+
+1. **121442A is out. My mistake:** I passed a full-year price for a six-month course, because I checked the amount and the year and not the length. Thank you, S1-UniAdmit.
+2. **Western Australia, 30 → 11.** I compared names with the identity rule; the fee writer's own comparison accepts 11 PhDs (S3-FieldConfig). The other 19 are held for a person, with the 16 near names. The 11 still have no route: nothing signed carries a row without a code to the writer. That is with COORD-S1; I do no more there.
+3. **Length of the other seven Western Sydney course-page fees, checked on the course's own page:** all full time, all longer than a year. Four years: 0101791, 121423D, 121424C, 121444K, 121446H. Three years: 121468B, 121469A.
+4. **The level check** (`d74_fee_level_reason_v2`, read only) answers `OK` for all 27 at Bond and Western Sydney with their printed basis.
+5. **S1-UniAdmit's five rows** (0101780, 0101781, 041145K, 068791B, 089207E): none is a course in our catalogue, so there is no gap to fill. The university's current pages for these names print other codes: 0101782 (Master of Laws), 118444C and 118445B (the two double degrees), 041144M (Bachelor of Science).
+6. **Ready for after the read-back:** [Bond's 137 fee pages to capture](../2026-12-30/BOND-FEE-PAGES-TO-CAPTURE.csv) (150 courses), addresses already known.
+
+**RESULT:** 38 courses ready (Western Sydney 19, Western Australia 11, Bond 8). 753 refused by reason; the largest: Monash no page of its own 187, Bond needs a fresh copy 157. Mandate items 3 and 4. 0 values live, 0 captures. The 01:00 switch is still ahead, so nothing more can move here. **Next: Bond's captures after the read-back.** Finished 00:11 AEDT.
+Signed: S1-FieldConfig-FEE2
