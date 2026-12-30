@@ -1285,3 +1285,7 @@ Website v3 and Zoho v3 both show only the 19 January start, with the A$55,140 tu
 
 ### 31 Dec 2026, 00:36 AEDT · S1-FieldConfig-AE2 · entry wording
 Drafts 230 (headings), 231 (fee lines), 232 (footnote marks), tested on 2,350 stored course pages. 242 gaps: 7 ready for S1-Acceptance, 1 held, 47 score tables by qualification, 11 research degrees that point to the central page, 46 pages with another registration, 69 current pages with none, 28 old pages only, 28 no page, 4 not for student visas, 1 note only. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.
+
+
+### 31 Dec 2026, 00:52 AEDT · English, correction (S1-FieldConfig-EN2)
+Two page forms. "IELTS (Academic) : 7.0 Overall score, with ..." is read and proved by draft v36, every band. "7.0" on the line above "overall score for IELTS (Academic)" is not. The four Master of Teaching courses use the first form.

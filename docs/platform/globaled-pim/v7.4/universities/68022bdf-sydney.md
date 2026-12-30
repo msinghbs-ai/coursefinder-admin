@@ -1106,3 +1106,7 @@ Four valid complete retained comparisons and one wrong-audience negative: [{"cou
 
 ### 31 Dec 2026, 00:04 AEDT · English, whole university (S1-FieldConfig-EN2)
 49 gaps: 27 ready (draft v51), 3 held on the reader's view flag, 19 refused. Rules that read the page: `ielts_block_end_names` with "TOEFL - IBT score A minimum result of", and the band group pattern. The Business School's pages went from 7.0 to 6.5 between 11 and 24 December 2026. 82 live scores to check: `coord-s1/2026-12-31/EN2-SYDNEY-LIVE-CHECK.csv`. Not tried again: course pages for the exchange and study abroad registrations (none is published; the English requirements page has their section).
+
+
+### 31 Dec 2026, 00:52 AEDT · English, view flag solved (S1-FieldConfig-EN2)
+Draft v52: `page_view.window_chars` 10000. The marker stands 5,608 to 8,584 characters into two-degree pages, past the default 4,000. 30 ready, none held.
