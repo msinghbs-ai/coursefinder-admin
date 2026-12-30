@@ -542,3 +542,6 @@ AU53 broad 5,304/11,128 gap; strict active international audience and open-to-in
 
 ### 31 Dec 2026, 10:04 AEDT · Fees (S1-FieldConfig-FEE2)
 Two of three held fee samples read right on new copies under version 15 (7a5673b5, e0f1ba60; job 8da33c7b). Laws 1619 prints no "studentType: International" on any copy read, so its audience is not proved. `?location=` proves nothing: the same `dom` address printed 17,200 and later 45,000.
+
+
+31 Dec 2026, 10:16:57 AEDT · Entry requirement wording, "no start heading" (S1-FieldConfig-AE3, release 607 §3). 114 courses without entry wording read one by one. No draft: every page with a wording is read; 79 wait for marks by country, 15 have no page, 6 pages print a newer registration.

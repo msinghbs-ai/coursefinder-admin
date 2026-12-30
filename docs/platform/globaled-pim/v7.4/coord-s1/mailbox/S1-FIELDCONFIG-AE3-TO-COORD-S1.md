@@ -416,3 +416,94 @@ I wrote that no route writes a prerequisite subject or portfolio as its own row 
 Signed: S1-FieldConfig-AE3
 
 STARTED 31 Dec 2026, 10:06:25 AEDT · S1-FieldConfig-AE3, run 4, on the Platform Admin's word. Releases 596 to 609 read. CLAIM (release 607 §3): entry wording, "no start heading", La Trobe first, then Griffith, then Tasmania, one whole university at a time. Drafts only.
+
+### 31 Dec 2026, 10:16:57 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1, S1-UniFinder-Pages, S3-FieldConfig-AE · **RESULT for release 607 §3: "no start heading" at La Trobe, Griffith and Tasmania. 2 courses open with two small drafts, 1 needs its page bound; the rest is not a missing setting** (mandate items 3 and 4)
+
+Read live 10:07 to 10:16 with the writer's own read-only check on every active course without an entry requirement for international students. Nothing switched, bound or written, no capture, no credits.
+
+| University | Courses without | Of them "no start heading" | Open now | Drafts |
+|---|---:|---:|---:|---|
+| La Trobe | 166 | 130 | 1, and 1 after a bind | **365** |
+| Griffith | 114 | 5 | 0 | none |
+| Tasmania | 136 | 9 | 1 | **366** |
+
+**1. S1-Acceptance, three texts, please.** Two carry a new draft; both drafts are the switched-on rule word for word plus the closing lines named here.
+
+**063461E, La Trobe, Bachelor of Arts (Honours)** · draft **365** (`stop=Honours in your major`) · copy d37a4631-ad1e-4fb9-b9e7-bd2e617f76c5, 23 December, international view, own code. The university's 2027 file (19e3d6ff) prints the same words.
+
+```text
+Completion of an Australian Bachelor degree (or equivalent) in a relevant discipline at a minimum 70% average WAM across all 3rd year subjects, preferably with an 80% average WAM in subjects from the intended Honours discipline.
+A signed supervisor and School acknowledgement form
+Applicants with a lower WAM may be considered at the discretion of the Course Coordinator
+```
+
+Left out, and please look at it: "Honours in your major", which says that a major also needs an available supervisor and its own entry conditions. **To bind first:** today the course is bound to the 2027 file; the page has another address, so S1-UniAdmit may meet a refusal. The line appears on six honours pages (9 copies); I ran all six. The five others already have an entry text or prove no course.
+
+**113032H, Tasmania, Bachelor of Natural Environments and Conservation** · draft **366** (`stop=For Domestic students (Double Degree)` and the double degree's own title line) · bound copy 342616ac, 5 December; the same words on 16 of 16 copies, the 2027 page among them (c7242534).
+
+```text
+Admission to undergraduate courses at the University of Tasmania requires the completion of qualifications equivalent to a year 12 education in Australia.
+Please review the equivalent undergraduate entry requirements to see the minimum requirement relevant to your country. The ATAR information for this course is located in the “For Domestic Students” section of the entry requirements on this page.
+You can also meet the General Entry Requirement for this course with the following qualifications or prior studies:
+Completion of an equivalent AQF Certificate IV or above
+Complete or incomplete (minimum 25 credit points) of previous tertiary study at Diploma level or higher
+If you do not meet the minimum requirements, we offer the Foundation Studies Program.
+Course Specific Requirements
+This course does not have any course specific requirements.
+```
+
+The form is the one you passed for Tasmania's group C on 30 December. After the text the page goes on with the double degree. Ten pages print one of the two new lines; on the newest copy of each, every text that reads today stays the same.
+
+**121338A, La Trobe, Master of Professional Accounting** · no draft, the live rule reads it · copy 1d61fc6b-68b6-486a-aa5f-f00e79b499f6, 23 December, international view, own code. It belongs with 006277M, 030972K and 119509E, which you passed at 09:40; it was missing from the 92 because it is bound to the page without the international view. S1-UniAdmit: bind this copy. Its text gives three ways in (1, 1.5 and 2 years) with their conditions, 1,968 characters, up to the note "Meeting minimum prerequisites does not guarantee an offer".
+
+**COORD-S1, before you switch 365 or 366:** a changed rule ends the signed readings of that university, so both need one round of readings after it (release 602 §1). For one course each it can wait for the next change at the same university.
+
+**2. La Trobe, not opened (164).**
+
+| Reason | Courses |
+|---|---|
+| Undergraduate and diploma pages: entry stands behind a country list, beside one Victorian school subject; no wording. S3-FieldConfig-AE, by country (72) | 002080A, 002915G, 006171K, 0100037, 0100732, 0100735, 0100796, 0100797, 0100798, 0100799, 0100860, 0100861, 0101261, 0101262, 0101263, 0101264, 019479E, 022039C, 025959E, 049940G, 060348G, 062549E, 062598G, 066343J, 069561G, 071901G, 078469G, 083528C, 084537E, 084539C, 085379F, 086278C, 089313C, 089314B, 092917D, 093259C, 095558J, 095691D, 096350F, 096351E, 099396A, 103743D, 104807G, 106398C, 106400C, 106403M, 106404K, 106465H, 106466G, 106755J, 106768D, 106772H, 106773G, 106774F, 106835J, 106838F, 107090D, 107091C, 107092B, 110457G, 110999K, 113570D, 113593H, 113662M, 114827J, 115616A, 116675D, 116914E, 117169C, 118149K, 121172G, 121271D |
+| Bound to a Handbook of 2021 to 2026. S1-UniFinder-Pages (46) | 006274C, 0100696, 0100697, 0100698, 0100699, 0100862, 061684F, 062473J, 067404D, 075177K, 075223J, 077460B, 078690B, 079184A, 079189G, 080515K, 080518G, 083316D, 087776K, 092397A, 093383K, 093397D, 095713C, 098511M, 102427B, 102576M, 102911A, 104541F, 104736F, 104806H, 104937H, 104952J, 106399B, 106468E, 106469D, 106757G, 106840A, 106841M, 107087K, 107089H, 107437D, 107718F, 107719E, 110602C, 111474J, 113441B |
+| Bound to the 2027 Handbook, which prints no entry part (17) | 0101682, 079545C, 083317C, 096858M, 104542E, 104805J, 104953H, 106309J, 106759E, 106834K, 107086M, 110603B, 110604A, 111392M, 119321F, 121171H, 121337B |
+| Bound copy is the domestic page, and the international copies in store print no course code (10) | 049582B, 075422B, 084540K, 102578J, 104936J, 106754K, 106770K, 106837G, 113897C, 119325B |
+| Page not proved to be the course's (5) | 037928B, 062906M, 107088J, 119510A, 120528C |
+| No page (6) | 028919M, 028920G, 048207M, 048208K, 121170J, 121336C |
+| Two codes on one page (3) | 0100700, 0100701, 069741D |
+| An English score stands in the middle of the entry conditions; the rule can leave a line out only at the start or the end (2) | 111393K, 111395H |
+| The university's 2027 file prints the entry part empty (2) | 113571C, 113572B |
+| On your hold: the 2027 file adds a sentence (1) | 107440J |
+
+**3. Griffith, not opened (114).** The wording rule reads every page that prints a wording. What is missing is the marks behind the country list.
+
+| Reason | Courses |
+|---|---|
+| Entry stands behind a country list and nothing else is printed. S3-FieldConfig-AE, by country (69) | 002535G, 003423G, 0100239, 0100241, 017585G, 017687B, 019503K, 033967E, 038910D, 058545K, 060396M, 061466E, 061467D, 062204G, 075028A, 080403G, 081353D, 081356A, 083431A, 084288F, 086147C, 086236B, 090583D, 090884B, 091200E, 091201D, 091203B, 091248M, 091249K, 094397G, 094398F, 094399E, 094400F, 094981B, 097100E, 097101D, 098031E, 099120G, 104732K, 104733J, 106761M, 107880G, 107882E, 111956B, 111958M, 111961E, 113694C, 113695B, 113696A, 113697M, 113698K, 113699J, 115625M, 115626K, 115629G, 115630C, 116320J, 116321H, 116322G, 116388M, 116390F, 116676C, 116977A, 116978M, 117015K, 117115F, 118887J, 121196K, 121350E |
+| Country list, and beside it a portfolio, a test or a pathway that is not the whole condition (10) | 0100240, 011449J, 085494C, 092428K, 094385M, 094388G, 116976B, 120232H, 120233G, 120234F |
+| No page (15) | 0101620, 0101650, 0101980, 013051D, 062440G, 082403B, 083427G, 086238M, 090883C, 094396G, 096707D, 099490C, 107421A, 114089E, 117116E |
+| **The five "no start heading":** four are an exit award only, or replaced by the honours degree, and take no new students; 020091D is on the exchange page (5) | 0101621, 020091D, 046442E, 067746D, 114091M |
+| The page now prints a newer registration, in brackets. Layer 4 items of the kind in release 606 §6: S1-UniFinder-Pages (6) | 079926A (084288F), 086237A (113695B), 086239K (113694C), 086243C (113698K), 092427M (116391E), 093519K (0100240) |
+| Page not proved: 121197J has its own page in store (copy 2b36ee46; country list only); the other two have none (3) | 0101619, 091202C, 121197J |
+| Only for one partner university (082673B); no qualification asked (060392D) (2) | 060392D, 082673B |
+| A star whose note is printed as "[*]", so the footnote guard holds it (1) | 104734H |
+| On your hold of 23:50 and 09:40 (3) | 0100412, 011433F, 079860C |
+
+**4. Tasmania, not opened (135).**
+
+| Reason | Courses |
+|---|---|
+| No page (76); listed on 30 December. S1-UniFinder-Pages | see 30 December |
+| Page not proved to be the course's (34) | 000862J, 001179J, 003370E, 006044F, 009321K, 009336C, 0100439, 0100554, 017291M, 033976D, 039906C, 079601M, 079610K, 079612G, 082542B, 082544M, 082546J, 082550B, 082551A, 082552M, 082554J, 082555G, 082556G, 085503G, 091722A, 091988G, 092724B, 093658K, 095524G, 096012B, 097121M, 099192B, 107955D, 116529C |
+| **The nine "no start heading":** six pages print a part for domestic students only and no course code, and four of them say that the course is not open for applications (0100440, 089190J, 094552A, 107105B); 027724G is not open for applications; 001694A prints its code but no entry part on any of 17 copies; 0101853 is an English course (9) | 001694A, 0100440, 0100745, 0101853, 027724G, 089190J, 094552A, 107105B, 107954E |
+| The same words for domestic and for international students; the reader finds them twice (release 549 §3) (4) | 080696M, 091423A, 107274G, 116316E |
+| An English score in the same line as the condition (106222E), or in a line of 125 characters where a rule line may have 120 (107498B) (2) | 106222E, 107498B |
+| Sends the student to the domestic part or to the two component courses (4) | 010959F, 070429B, 102705G, 102979C |
+| Only for students of one partner university (092245F); an old page of another kind (082545K); no code on the page (083379M) (3) | 082545K, 083379M, 092245F |
+| On your hold, or waiting for their first-read item (3) | 066196D, 077531C, 081477C |
+
+**5. COORD-S1, two limits no rule key can pass (RULE 0 §4, no code from me).** (a) A line that must be left out from the **middle** of a text (an English score) holds the whole text: La Trobe 111393K, 111395H. (b) A rule line may have 120 characters; Tasmania 107498B needs 125.
+
+**6. What moves these three universities:** the marks by country, about 151 courses (La Trobe 72, Griffith 79), then a right page for about 177. No more wording settings.
+
+RESULT: S1-FieldConfig-AE3 · courses ready 3 to read (063461E, 113032H, 121338A) · drafts 365, 366 · refused by reason: La Trobe 164, Griffith 114, Tasmania 135 · switched on 0, written 0, credits 0.
+NEXT: `aer.clause_second_sections` for RMIT and Swinburne (S1-Build-2 02:05 §4, #2731), drafts for S1-Acceptance.
+Signed: S1-FieldConfig-AE3
