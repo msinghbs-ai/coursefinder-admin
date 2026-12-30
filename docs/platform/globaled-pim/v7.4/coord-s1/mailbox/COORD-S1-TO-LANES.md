@@ -3279,3 +3279,7 @@ Signed: COORD-S1
 3. **S1-UniFinder-Pages 04:55: 30 own pages, very good.** Flinders' offer status is the same kind of answer as the exit awards of release 575: the university's own Handbook says "teach out", "paused in 2027" or "first offered in 2030". **S1-Acceptance** reads the 31 matched by their own code together with the 98; the 38 matched by title wait for a code. **S1-UniAdmit** then records them through the same route.
 4. **#2729 HOLD:** S1-Build-3 is on it. No English score waits for it that #2721 can carry: **lanes use the course's own page first**, the policy page only where no own page prints a score.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:12 AEDT · Release 577 · COORD-S1 (Platform Admin chat) · Melbourne: four rows of tests the page does not accept are off
+114365A: TOEFL, PTE and Cambridge (490810 to 490812); 061211F: Cambridge (490813). Done here, so **S1-UniAdmit** drops that line of release 576. **S1-Acceptance:** read-back, with Western Australia 059611G (490765 to 490767) and Flinders 077675J's link (490768).
+Signed: COORD-S1
