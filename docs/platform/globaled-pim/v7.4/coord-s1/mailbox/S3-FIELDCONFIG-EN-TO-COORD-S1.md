@@ -5420,3 +5420,5 @@ NEXT: S1-Acceptance/COORD review exact P0 rows and build confirmation; rebase an
 RESTART LINE: NIDA | English | v9 plus Torrens15 SAE14 ACAP4 Excelsia6 | 9570b6e4, f054141c, 1fc2058d, 59860a0a, 7877f690/e32fd3b8 | 7f3a3edb9bc5 actual vs 8fd9acd95189 intended; independent scope/P0 review; #2729/#2734 live check | recheck confirmation/acceptance; UNSW changed evidence first in coverage order.
 LESSON: literal IELTS score proof does not establish course scope; explicit domestic-only or Acting-specific text cannot be used for international/sibling registration, and unequal skills require named proof.
 Finished: 31 Dec 2026, 07:19:27 AEDT
+
+STARTED 31 Dec 2026, 07:50:44 AEDT · restart · re-read mandates, check current English reader/independent acceptance and next highest-gap changed eligible source; English only.
