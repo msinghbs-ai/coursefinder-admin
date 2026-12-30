@@ -5355,3 +5355,5 @@ CLOSED WITH BLOCKERS · 31 Dec 2026, 05:59:40 AEDT · Melbourne 286/438, English
 CLAIM · 31 Dec 2026, 05:59:43 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · S3-FieldConfig-EN · reconcile new exit-only withdrawal 077361E, exact gap count and owner; no replay.
 
 CLOSED WITH BLOCKERS · 31 Dec 2026, 06:00:36 AEDT · Flinders 422/477, 55 gaps (54 prior + 077361E exit-only). Five governed English withdrawals 490932–936 individually verified, Layer4 961 pending; no new writer or gain. Record 5005009b; Sheet L12/H17 compact note due 50k cell limit, readback verified. EN2 v57 not active, no duplicate. NEXT Newcastle.
+
+CLAIM · 31 Dec 2026, 06:00:39 AEDT · The University of Newcastle · 1822b40a-8b13-44dc-8c37-106ae31bb447 · English only · S3-FieldConfig-EN · reconcile 094558F/099294G receipts and ensure exact reasoned gaps.
