@@ -79,5 +79,9 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Found 12:02 | Victoria's start writer put 7 closing dates live as start dates, and 30 dated starts stand on ten "Domestic only" pages | S1-UniAdmit withdraws the 7 now; 23 wait for the Platform Admin's yes after the `/international` copies are read; no Victoria start run until S1-Acceptance reads the fix |
 | Wed 13:00 (second image) | **Met:** merged 12:05, deployed 12:32. 27 minutes were lost waiting on an approval in the Platform Admin's chat | |
 | Wed 14:00 (tested and recorded) | **Met early, 12:56;** settings carried by 13:11 | English versions of Federation and Victoria are **late**: Federation v31 waits for S1-Acceptance's reading, Victoria v39 for one test rule |
+| Wed 16:00 (Charles Sturt, 14:10) | **Late, moves to 18:00:** with the rules on, both courses answer `NO_SIGNED_READING`; nothing in the platform can start that reading | `Untether-OpsReadStarter` named, S1-Build-3, READY 15:30, live 16:30 (release 500 §2) |
+| Wed 18:00 (117557B) | **Met early, 13:59:** IELTS 7.0 live on both feeds, by name | |
+| Wed 15:00 (Federation's three), corrected | **Reopened:** recorded, but both feeds still say "case by case" for India and Nepal | Count is 17 of 41, not 19. S1-Build-2 answers by 15:00 |
+| Starts by name (Sydney) | **Done, 13:57:** 17 starts on ten courses, from the finished job | Same route for any university whose pages the test read first |
 
 Signed: COORD-S1
