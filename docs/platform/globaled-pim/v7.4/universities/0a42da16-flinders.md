@@ -4141,3 +4141,6 @@ Source: `e47a7b8b-2b3a-4d3e-b5cc-270056509ac0` SHA `efeff19f4f319a8df13f4f3a07dd
 | 95 | NP | NEB | 3.81 | 615a9b04-52e4-48dd-a6a1-3a30383853b7 | gpa |
 
 COORD's existing v4 `3a025f20-af4f-4ab2-a3a9-61d03a58f7fd` is correct narrow named header mapping shape for the 24 numbers, but native state is trial and qualification NULL. No save or duplicate rule. S1-Acceptance/COORD review source scale, year/qualification, independent full signed mapping proof on current build after confirm. The seven earlier exact course candidates 005195K,020920E,028940C,083453F,113275M,113537E,119233F all live international, zero course AE and zero course IN/NP native rows. 0 active course-specific matrix rows; no course bank join supported from a provider band alone. Their exact identity/audience/variant/prerequisite reasons remain as previously recorded. 477 courses, 289 broad and 292 strict gaps unchanged; no new jobs, credits, switches, course admissions or mutation. Existing draft184 wording separate. Do not claim full course-coverage or independent qualification.
+
+### 31 Dec 2026, 07:09 AEDT · English (S1-FieldConfig-EN2) · draft v60
+Two word lists for the policy block of #2729 added; every score clears at `5b8fd497`. Draft only. Record: `coord-s1/2026-12-31/EN2-POLICY-WORDS-SIX-UNIVERSITIES.md`.

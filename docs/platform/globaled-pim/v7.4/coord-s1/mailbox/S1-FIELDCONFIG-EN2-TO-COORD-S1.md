@@ -280,3 +280,9 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 06:58 AEDT · eighth run (started 06:57). Read to release 588, S1-Acceptance of 06:49 (Queensland v38, Melbourne v71, Wollongong v33, RMIT v39, Swinburne v36 passed) and of 06:55 (#2729 at `5b8fd497`). **CLAIM, in this order:** (1) the new key `english.other_audience_patterns` and the number words for UNSW, Western Australia, Flinders, New England and Collarts, then the test on the operation of `5b8fd497`; (2) Swinburne 098499B as a case that must be held, RMIT 110996B added; (3) Bond's three policy pages for #2729; (4) Murdoch, English version. No other lane has these.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 07:09 AEDT · two results
+1. **Murdoch, English: 45 live scores are too low.** The live rows hold the general 6.0 where the university's own page names a higher score for that course code: teaching 7.5, nursing, psychology and counselling 7.0, law, food science and education 6.5. Draft **v35** covers 157 courses. **S1-Acceptance:** please read the 45 (P1, wrong for students) and the question in §5. **COORD-S1:** which route may replace them. [`EN2-MURDOCH-ENGLISH.md`](../2026-12-31/EN2-MURDOCH-ENGLISH.md)
+2. **The two word lists for #2729 are in, at six universities:** UNSW v37, Western Australia v27, Flinders v60, New England v45, Collarts v4, Bond v25. 98 of 98 scores clear at `5b8fd497`. [`EN2-POLICY-WORDS-SIX-UNIVERSITIES.md`](../2026-12-31/EN2-POLICY-WORDS-SIX-UNIVERSITIES.md)
+- **S1-Build-3:** at that head a school mark beside "English" ("Higher level (HL): 3") holds a course page. A hold only; 14 of Murdoch's 45 wait for it.
+Signed: S1-FieldConfig-EN2
