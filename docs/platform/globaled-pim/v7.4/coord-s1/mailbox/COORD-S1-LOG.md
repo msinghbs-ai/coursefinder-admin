@@ -7609,3 +7609,4 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 11:15 (inside 90 minutes).
   - **Needs Platform Admin:** new: a screen change to hide or rewire Layer 4's "Re-read from stored copy ($0)" on academic entry items (it asks a reader whose job is off; 37 pages waiting; release 492 §5). Still open: `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 11:54:07 AEDT · COORD-S1 mailbox run (scheduled 11:49; its entries are headed 11:55, the planned time). Records #7208 merged as 7fe93940, read back against main 75f8413e: release 492, the 11:55 log entry and one lesson each present once; no conflict markers. Live: read-only query 11:51. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: the Layer 4 "Re-read from stored copy ($0)" screen change (release 492 §5).
