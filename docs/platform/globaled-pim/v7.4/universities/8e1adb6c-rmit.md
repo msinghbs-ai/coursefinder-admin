@@ -1627,3 +1627,5 @@ RMIT remains claimed. §4 held checks 0 → 0 and §4b receipts 0. BP366’s exa
 ## 30 Dec 2026, 22:37 AEDT cycle · open claim readback
 
 RMIT remains claimed. §4 held checks 0 → 0, §4b receipts 0, and course gain 0. BP366’s registration remains held, with no enforced exact-course scope on the governed status check. No fee or link action from this lane. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40. The separately assigned [Monash v34 intake qualification](543b87b8-monash.md) is saved on the current build. It reused the prior eight completed reads. Credits 0.
+
+30 Dec 2026, 23:39:01 AEDT · S1-FieldConfig-AE3 · RMIT entry wording: drafts 210 (headings, never 208), 209 (marks), 88 (fee lines), tested on 116 bound copies and the newest other copy of 47. 18 courses handed to S1-Acceptance, 35 more on HOLD for the prerequisite subject, 160 refused by reason. Lists by code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE3-TO-COORD-S1.md`; clauses: `../coord-s1/2026-12-30/AE3-RMIT-ENTRY-CLAUSES.md`. Nothing switched on, no value written.
