@@ -1345,3 +1345,6 @@ Fresh broad 330/530 held, 200 gaps; strict active all/international 288/530 held
 | 121272C | c371db79-97cb-4541-ae27-35c9f349255e | 8b7d2069-6b93-4c11-ad71-5f96b2935224 |
 
 31 Dec 2026, 01:06:11 AEDT · Addendum: all 47 current fields_v1 build 8fd9acd95189 same-hash 47/47 exact singleton CRICOS and international_view=true; 47/47 full texts contain the two distinct best-four academic subjects/official completion conditions. s2269 course_country_rows below-mode only preserves label/score, repeated note is skipped, country required. No Monash active key and no signed country op answers on these copies; existing provider-matrix entry_tables_v1 does not prove course applicability. No safe C6 draft that discards the conditions. Rule 0 owner handoff fd9397ec; no claim of activation or admission. 
+
+### 31 Dec 2026, 01:51 AEDT · S1-FieldConfig-FEE2 · 2027 fees finished
+407 stored international course pages checked: 342 belong to one active course, and 335 of those already have their 2027 fee. The 194 courses without a fee have no page of their own (177), a page that belongs to a newer registration (9), or a page with no usable 2027 fee (8). Do not search them again before the 2028 pages appear. By code: `../coord-s1/2026-12-30/FEES-2027-FEE2-REFUSED.csv`.
