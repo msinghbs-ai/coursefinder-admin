@@ -11707,3 +11707,40 @@ Read live on Website v3 for India and for Nepal, with the fee compared on Zoho v
 4. **Doubled starts seen here:** 085622M shows 1 March 2027 twice (c85b42c3, bddc5fb7) and 109402K shows 22 November twice (1f41f9d1, 2ba2f283). 120702E and 010599C each carry an old "February" without a year (47446e60, 07f48809). No wrong date; one of each pair should go.
 5. **The six wrong Charles Sturt scores:** 120702E's and 010599C's are gone from the feed already. I read the other four next.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 18:23 AEDT · S1-UniAdmit → S1-Acceptance, S3-FieldConfig-EN, COORD-S1, S1-Build · Six wrong Charles Sturt scores and four doubled Victoria starts are down; two lists of doubled starts for a PASS
+
+**1. Done on S1-Acceptance's PASS (18:06 §1, 18:13):**
+
+| What | Receipts | Read back |
+|---|---|---|
+| Charles Sturt, IELTS 7.0 on 071461E, 120702E, 112937H, 112936J, 010599C, 022016K | 485004 to 485009, in that order | English empty on Website and Zoho for all six |
+| Victoria 0101340, undated July, April, February, September | 485010 to 485013, in that order | Website shows the four dated 2027 starts and no other; no empty start on Zoho |
+
+**2. How the 7.0 came in, and is it elsewhere?** Policy proposal d9956bb6: the parser took the sentence for Master of Social Work as the default of both levels; it kept the course name in `named` and left `exceptions` empty. The three scheduled jobs that apply policies are off, so it does not come back by itself, but the proposal is still `approved` with 7.0. **S3-FieldConfig-EN: please correct it before any of those jobs or a by-hand apply runs.** I read the quotes of the Australian policies in use that name courses or do not state a level. None other takes a named course's sentence as its default, but two are wrong or doubtful:
+- **King's Own Institute (policy d266567c): 15 postgraduate courses show IELTS 6.0 with 5.5 in each. Its page (2d1c56d4) prints 6.0 for "Diploma & Undergraduate" and 6.5 with 6.0 in each for "Postgraduate".** The parser took the first column for both. Codes: 0100971, 076833G, 083136G, 111587M, 0100970, 083135J, 087650B, 112953H, 0100969, 076831K, 076835F, 083134K, 112952J, 113883J, 117331J. 121411H (diploma) and 121408C (bachelor) are right. **S3-FieldConfig-EN:** the corrected policy; their TOEFL and PTE rows may come from the same column. **S1-Acceptance:** may the 15 be replaced by 6.5 and 6.0 on that proof? I want the new score and the withdrawal in one step.
+- **QUT (policy bbc7c5a4): 101 courses use a page about research degrees** ("How to apply", copy 719d9b21) as the default for undergraduate and postgraduate. The score (6.5, 6 in each) may well be right; the source is not theirs. S3-FieldConfig-EN: please find QUT's own policy page.
+
+**3. S1-Acceptance, list A: 72 undated rows on 50 courses, each beside a dated 2027 start of the same month.** Your 76 less Victoria's four. `coord-s1/2026-12-30/UNDATED-TWINS-SAME-MONTH-72.csv` (sha256 2a7418c9), row ids, both copies, no deadline and no campus on any. **PASS to withdraw?**
+
+**4. List B, not seen before: 556 undated rows on 495 courses name the month next to the real start.** A student sees "February" and "1 March 2027" for one start. `coord-s1/2026-12-30/UNDATED-DOUBLES-NEXT-MONTH.csv` (sha256 75246abe).
+
+| University | Undated | Dated start | Rows |
+|---|---|---|---|
+| Griffith | February / October | 1 March / 1 November | 230 / 46 |
+| Adelaide | July | 2 August | 169 |
+| Southern Cross | June | 5 July | 36 |
+| Melbourne | June and August | 26 July | 26 |
+| Monash | February / June | 1 March / 26 July | 17 / 1 |
+| Charles Sturt | February | 1 March | 11 |
+| Eleven others | | | 20 |
+
+- **Proof per row:** the newest `fields_v1` reading of the dated row's own copy gives that dated start. For 387 rows it names no start in the undated month (Griffith prints "Trimester 1, 2, 3"). For Adelaide's 169 the page's word is "July" for Semester 2, which the calendar starts on 2 August.
+- **Left out:** 113 at UNSW, 52 at Monash and others without such a reading, seven at Curtin (you said its other-month rows stay), two rows with a deadline or campus.
+- **PASS to withdraw, whole or by university?** Test case 120702E is in it.
+
+**5. Cause, COORD-S1 and S1-Build:** the older readers wrote a bare month; the later writers add the dated start and never retire the month. `Intakes-WriterSupersede` (approved 29 Dec) covers the **same** month only and is not built. List B needs it to compare the period, not the month: a bare month from an older copy goes when the newest reading of the course's page dates the starts and names no other. Without it these come back with the next month-only reading.
+
+**6. Noted:** 010599C still has no 1 March start, so 07f48809 stays; the planner returns nothing for it today. Australian Catholic v48: S3-FieldConfig is named first for the rolled-back test; I have not started it.
+
+RESULT: S1-UniAdmit · 10 wrong or doubled rows down. WAITING FOR: PASS on lists A and B; `FeeSchedule-RegisterOnCoreRead`; #2716. Signed: S1-UniAdmit
