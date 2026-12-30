@@ -5220,3 +5220,5 @@ CLOSED 31 Dec 2026, 02:57:27 AEDT · Curtin University · English · 352/365 sco
 CLAIM 31 Dec 2026, 02:57:46 AEDT · S3-FieldConfig-EN · James Cook University · English only · 129 active / 13 gaps from restart coverage, revalidate current exact reasons and live own-page conflicts.
 
 CLOSED WITH BLOCKERS 31 Dec 2026, 03:00:02 AEDT · James Cook University · English OFF · 116/129 scored, all 13 prior exact gap reasons reconfirmed (11 band/identity/audience; 2 no own source), 0 gain. 4 ancillary metadata 1086779 conflicts still on 4 selected gap copies; main lane v22 identity draft pending independent check, no live override. No new job/capture/AI/draft/switch/admit. Record 8c453488, Google Sheet James Cook 2027 L12 and AU53 H48 2/2 exact and WRAP unchanged; 13 adjacent unchanged, no native visual render. Existing B6 owner/route, no duplicate handoff.
+
+CLAIM 31 Dec 2026, 03:01:03 AEDT · S3-FieldConfig-EN · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · English only, 12 live numeric gaps; after JCU CLOSED; check current actual source and named independent decisions first.
