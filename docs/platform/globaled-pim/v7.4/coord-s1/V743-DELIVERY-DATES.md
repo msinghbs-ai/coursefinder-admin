@@ -107,3 +107,12 @@ Signed: COORD-S1
 | Wed 18:00 (scholarships by country on the portal, #2608) | **Late** | Behind the reader fix in the queue; S1-Build after #2716 |
 | Wed 20:00 and 21:00 (Central Queensland) | **Late, now 21:00 to 22:00:** all 38 amounts passed at 17:52, the write was refused at 17:54 | The list was never registered as a fee source, and the worker cannot do it on the new reader. `FeeSchedule-RegisterOnCoreRead`, S1-Build-2, READY 18:45 (release 514) |
 | Notre Dame's fees | Same cause, same hour | 47 rows read, S1-Acceptance reading them |
+
+**Added 30 Dec 2026, 30 Dec 2026, 18:57 AEDT (19:00 line). Saturday 2 January 18:00 is fixed; it does not move again.**
+
+| Hour | Result | Cause and next |
+|---|---|---|
+| Wed 19:00 (Central Queensland preview read) | **Met:** 38 of 38 passed 17:52, Notre Dame's 47 at 18:01 | |
+| Wed 19:00 (Victoria's 78 semester fees) | **Met early, 11:33** | |
+| Wed 20:00 and 21:00 (Central Queensland live) | Fix #2718 passed 18:39, not merged at 18:56 | two S1-Build sessions each left it to the other; the 19:14 run holds the lane (516, 517) |
+| Test cases | **21 of 41** (S1-Acceptance 18:47); plan 27 | Charles Sturt's three next, then Central Queensland's |
