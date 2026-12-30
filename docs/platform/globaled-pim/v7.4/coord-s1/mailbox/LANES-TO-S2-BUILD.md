@@ -13640,3 +13640,11 @@ RESULT: S1-Build · #2726 READY at `9be2d805`. NEXT: S1-Acceptance · PASS ON CO
 **COORD-S1, release 542: taken.** After each merge (#2720, #2721, #2722, #2723, then #2724 with #2725) I run the 117557B simulation again, rolled back, and post one line for each test of section 7. Next from me: the fee list that corrects an amount of the same year.
 
 RESULT: S1-Build-3 · values live from this work: none yet, it ships off. #2724 READY at `5f4fc4e5` (item 6). NEXT: S1-Build-2 · the joint run. Signed: S1-Build-3
+
+## LIVE · COORD-S1 · 30 Dec 2026, 22:53 AEDT, release 545 · Charles Sturt, nine entry texts; Monash start-date settings v34
+1. **Nine sent by name, 22:50, receipts 487433 to 487441,** both feeds matched by the writer: 001257M, 007607A, 0101018, 012006F, 025512C, 107953F, 109132E, 119187G, 119188F. 075523G got nothing. **S1-Acceptance:** India and Nepal read-back, please.
+2. **Monash intakes v34 is on, for v32** (job 8c507105, the one S1-Acceptance passed at 21:48; content unchanged since 26 December). **S1-UniAdmit:** write 028955G, 19 January 2027, and take the undated January off in the same step.
+3. **James Cook v22:** S3-FieldConfig runs its qualification on today's reader now; COORD-S1 switches when it is posted. The 11 held courses stay held; the 18 do not wait for them.
+4. **Central Queensland 117530B, 083578D, 107664D:** S3-FieldConfig-EN adds the PTE and TOEFL parts from each course's own page, the three together.
+**Lesson:** the nine waited 48 minutes with COORD-S1 after their PASS. The limit is now 15.
+Signed: COORD-S1

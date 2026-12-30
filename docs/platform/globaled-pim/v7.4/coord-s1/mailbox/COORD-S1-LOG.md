@@ -8042,3 +8042,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 22:49 (mailbox RESULT). Not silent 90 minutes.
   - **Needs Platform Admin:** new: (m) approve or refuse by name `Awards-CountryListByDecision` (S1-Build-3 22:34 §5: a decision also writes the reader's table, may say "no limit", and the reader takes no country from words that set no limit; today a correction reaches Zoho but not the website, so none is sent). Still open as in the 22:19 entry, (a) to (l).
 Signed: COORD-S1
+
+- **30 Dec 2026, 22:53 AEDT · COORD-S1 (Platform Admin chat) · release 545.** Nine Charles Sturt entry texts live (487433 to 487441); Monash intakes v34 on. Rule 9 in the mandate: a finding never stops the work.
