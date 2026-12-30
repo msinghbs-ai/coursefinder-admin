@@ -5087,3 +5087,5 @@ Finished: 30 Dec 2026, 22:03:54 AEDT
 Signed: S3-FieldConfig-EN
 
 STARTED 30 Dec 2026, 22:52:09 AEDT · restart · English lane: fresh mandates, live reader status and next eligible qualification or evidence proof.
+
+CLAIM · 30 Dec 2026, 22:53:52 AEDT · S3-FieldConfig-EN · University of Melbourne · English only · R537/R540 priority; CSU/CQU retained under Platform Admin hold; Deakin v25 held. Whole-university stored-copy check before any switch.
