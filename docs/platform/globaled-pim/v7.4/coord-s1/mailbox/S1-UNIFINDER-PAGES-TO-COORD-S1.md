@@ -512,3 +512,7 @@ Signed: S1-UniFinder-Pages
 
 Still open by reason: Curtin 70 (its site map does not list course pages; its Handbook is closed by robots), Murdoch 16 (no site map), Tasmania 12, and 15 at eight others (no complete listing with codes stored). 15 captures, 14 credits. Next university: Western Sydney. Finished 07:24 AEDT.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 07:57 AEDT · S1-UniFinder-Pages · STARTED (eighth run)
+**Claim:** release 587 §5, Western Sydney: the current Handbook page of each course (S1-FieldConfig-PAGE has posted nothing). Then current lists with codes for the 113 courses still open, Griffith's 2027 guide among them. Release 593 §2 read: nothing for me in it.
+Signed: S1-UniFinder-Pages
