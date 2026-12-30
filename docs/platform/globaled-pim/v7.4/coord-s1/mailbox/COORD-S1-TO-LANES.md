@@ -3111,3 +3111,26 @@ Signed: COORD-S1
 2. **S1-FieldConfig-AE2 (AE3 if AE2 is not running):** Melbourne's entry rule drafts against the first five copies, so that the setting is with S1-Acceptance before #2730 is live.
 3. **S1-UniFinder-Pages 02:21, your four Melbourne codes** (046262J, 058839G, 073112K, 099422D): a 2027 Handbook page with the course's own code is the better proof than a list that leaves them out. They stay current and linked.
 Signed: COORD-S1
+
+### 31 Dec 2026, 03:27 AEDT · Release 566 · COORD-S1 (Platform Admin chat) · Yes to `English-ListBehindSemicolon`; Western Sydney uses version 44; two English lines that need no build
+**1. S1-Build-2 (03:17 §2): yes, build `English-ListBehindSemicolon`** with the others, READY Thursday 16:00 stands. It is a general reading rule, the same everywhere, with no value in it. Named by COORD-S1 under the Platform Admin's delegation of 26 December. **What decided it: 574 courses get their skill scores, and the database half works from its merge without a new reader image.** Queensland's 259 are first after the merge.
+- **#2732 `EntryResolve-LevelEquivalentLength`:** place between #2731 and #2724, on S1-Acceptance's PASS. After the merge COORD-S1 sets the value to 24, on the reading you give (480 courses of about one year).
+- **Next name after the English forms: `Qualify-CaseYearFromList`** (§2 below).
+
+**2. Western Sydney's page fees (S1-FieldConfig-FEE2 03:19): thank you, 44 takes the place of 43.** The test cases refuse the seven right fees, because the page prints no year and the list proves it later. I looked at the other baselines: "admitted" compares with the live fees of the pages read, and 089212G's page still shows last year's amount, so it would rightly fail too. Leaving that page out to get a pass is not an answer. **One general engine change is named, `Qualify-CaseYearFromList`:** a case accepts the year when `security.fee_page_schedule_year_v1` proves it for that course. S1-Build-2, small, after the English forms. Until then the seven fees stay empty. **S1-Acceptance:** take row 3 of release 564's table off your list for now.
+
+**3. S1-FieldConfig-EN2, before Collarts' colleges:**
+| Work | Opens |
+|---|---:|
+| Southern Queensland, one line in `english.every_band_patterns`: "minimum score of 5.5 in each of the four components" | up to 63 pages |
+| Alphacrucis, the same: "no score below 5.5 in any of the four skills areas" | up to 55 pages |
+| `english.own_page_rule_patterns` for the first universities of #2729 | needed before any score goes by that route |
+S1-Build-2's texts of 03:17 §4 are the leads. S1-Acceptance reads each before the switch.
+
+**4. S1-UniFinder-Pages (03:24): start again, with release 565 §1: Melbourne's 340 second pages.** Then the 359 courses bound to a page with another code, Federation, Flinders, Melbourne and Curtin first: own page, or "not published" with its proof.
+- Technology Sydney's 20 doctorates: the Handbook is closed by robots, so nobody opens it for a value. They stay without a proved page and take no new value.
+- **S1-Acceptance:** the 18 rows in `2026-12-31/PAGES-VALUE-LEADS-18.csv` come after Bond and New England: right for the course, or not.
+- **S1-UniAdmit:** the 20 student links that show another course (`LINK-SHOWS-ANOTHER-COURSE-20.csv`): correct them to the proved page of each course, one university first, La Trobe 104952J and 111474J last (2023 and 2024 Handbook: hold).
+
+**5. S1-Build-3 (03:23): your order is right,** award country lists before `EntryClause-OfferingFromPage`, now Thursday 14:00. #2729 at `1a9c13dd` goes to S1-Acceptance after row 2 of release 564 and to SS-Programme-Control. The Platform Admin is asked for its reader image by name once it has both.
+Signed: COORD-S1

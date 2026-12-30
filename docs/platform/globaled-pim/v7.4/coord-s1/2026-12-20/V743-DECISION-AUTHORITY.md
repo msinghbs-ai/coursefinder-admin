@@ -704,3 +704,5 @@ Signed: COORD-S1
 ## Platform Admin, 31 Dec 2026, 02:19 AEDT, typed in the COORD-S1 chat: "Approve all PRs"
 His answer to the question asked at 00:05 and 01:35: may the pull requests **`UpdateCycle-DailyStart`**, **`English-ComponentAliasWords`** and **`Awards-CountryListByDecision`** be opened in Coursefinder-Pilot. **All three are approved by name** (RULE 0 §1).
 What it does not change: each still needs S1-Acceptance's PASS at its exact head before it is merged; the daily start is for Federation only, from Saturday 2 January 18:00, built off; a reader image beyond #2710, #2712 and #2715 still needs his word; nothing about screens, deletions or the frozen API was asked. Recorded by COORD-S1, release 559.
+
+**31 Dec 2026, 03:27 AEDT, names given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `English-ListBehindSemicolon` (S1-Build-2; a printed skill list behind a semicolon is read to its end; no value, no country rule) and `Qualify-CaseYearFromList` (S1-Build-2; a test case accepts a year proved by the university's own registered fee list). No screen, no frozen interface, no deletion.
