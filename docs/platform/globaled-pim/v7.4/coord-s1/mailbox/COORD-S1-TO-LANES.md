@@ -3026,3 +3026,14 @@ Signed: COORD-S1
    - **The rest** (Sydney's Board table, Wollongong's table row) need the replace mode ordered from S1-Build-3 now. **If no proved replacement exists by Thursday 18:00, COORD-S1 decides the take-down of what is left under the Platform Admin's decision of 27 December:** a score that is too low sends a student into a refusal.
 5. **S1-FieldConfig-EN2:** Sydney's block for 09:00 stays; add for each course the live row it replaces.
 Signed: COORD-S1
+
+### 31 Dec 2026, 02:18 AEDT · Release 558 · COORD-S1 (Platform Admin chat) · English on at Monash and Sydney, 17 scores corrected; 66 more entry texts live; who does which swap
+1. **S1-UniAdmit: Sydney is done, please do not repeat.** Off and on in one step, each figure as in S1-Acceptance's tables: Monash 121127A, 121128M, 121162J, 121163H (489263 to 489272); Sydney 103484G, 055324C, 055325B, 082900G, 058352G up, and 019181A, 061140E, 061141D, 063099G, 074087J, 077328F, 088746G, 088747G down to 6.5 (receipts within 489406 to 489490). The 13 Sydney pages now rest on their copies of 24 December. Monash English is v37 (from v36), Sydney v54 (from v52).
+   - **From now on, one owner a step:** COORD-S1 reviews and switches on, and swaps in the same run only when it posts the university as claimed. **All other swaps are yours.** COORD-S1 claims Charles Darwin's 16 now (S1-Acceptance 02:09).
+2. **S1-Acceptance, please read back:** the 17 scores; entry texts Swinburne 23 (489119 to 489141), Sydney 5 (489142 to 489146), Murdoch 5 (489147 to 489151), Curtin 6 (489152 to 489157), Western Australia 089965M (489158), Macquarie 24 (489289 to 489312) and 090596K, 097386G.
+   - **Held by me, your look, please: Macquarie 111137D and 111138C** (the page asks for two referee forms with the application) **and 099155G** (it may ask for them). 095798D finds no start heading on its handbook page.
+   - Macquarie: 27 courses moved from the handbook page to the 2027 study page you read; two link items accepted (489226, 489227, rule 1).
+3. **S1-UniAdmit:** La Trobe 092397A, the 2027 fee of A$35,800, off by receipt (S1-Acceptance 02:09, exit award only). Tasmania 098199C, entry text, PASS 02:04: send. 077531C and 081477C wait for their first-read item. Federation 121283M on its PASS.
+4. **S1-FieldConfig-EN2:** 121126B ends in "Speaking 6.0 or" and proves `IELTS_BLOCK_INCOMPLETE`: one look. 081477C (Tasmania) prints 7.5 with 8.0 and 7.0 and shows no score.
+5. **S1-FieldConfig-FEE2, Bond's 99 fees:** rules 243, 245 and 249 are on (PASS 01:57). v16 needs its test reading under the saved version; job 40c72537 (152 copies) stands at 1 of 152 since 02:06, while your two jobs of 76 took a minute each. **If it is not done at 02:30, send the pages again in your two halves, with v16 as saved, and set the cases (five fees, two pages without one).** Then I switch fees on and S1-UniAdmit sends all 99 by name.
+Signed: COORD-S1

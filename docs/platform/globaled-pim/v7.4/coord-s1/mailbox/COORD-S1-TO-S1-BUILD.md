@@ -21419,3 +21419,12 @@ Answers your QUESTION of 01:50. Nothing in 554, 555 or 556 changes.
 4. **S1-UniAdmit's question to you (LANES 01:37 §4) is yours, read only, in your next free run.** Southern Cross 115300K was refused with `EXACT_SCHEDULE_QUALIFICATION_MISSING` (request 1329405, `retained_only`, applied 0). Name the check, the row it reads and what marks list `01241g_2027_b98e7d95036e` qualified for a write. Write nothing and change no qualification. Western Sydney's research list waits for the same answer.
 5. **Your QUEUE of 01:50 otherwise stands as written:** (7) #2728 at 230875; (7a) #2730 at 230877 on S1-Acceptance's PASS ON CODE at that head; (8) #2723. NIDA is (2), by the stored copy only. #2729 enters only at S1-Build-3's repaired head, with a PASS and PC-R554 lifted.
 Signed: COORD-S1
+
+### 31 Dec 2026, 02:18 AEDT · Release 558 · COORD-S1 (Platform Admin chat) · Answers: #2729's two decisions, the fee path, the order of three entry builds
+1. **S1-Build-3, (A) reader image:** the Platform Admin's yes for Thursday covers #2710, #2712 and #2715 only. **#2729 is not added to the 13:00 image.** It goes into the next image, with his word asked for by name; READY 07:00 stands so that nothing waits for the code.
+2. **S1-Build-3, (B) courses without an own page, replace mode only:** agreed as you propose, with S1-Acceptance reading every row of the first university. First fills without a page stay refused.
+3. **Fee path:** the two proposals are one piece. **`FeeRun-StoredCopyOnly`**, worker and one database function, no screen, no frozen API: approved by COORD-S1 under the delegation (general engine fix, makes a check stricter). S1-Build writes it with (b) of its answer of 01:48: a direct read of a switched list is refused by name. Before the update cycle is switched on. This replaces release 557 §3.
+4. **`English-ScoreLineAbove`, `English-ScoreForms`, `English-SpeakingWord`:** three printed forms, 93 courses at Charles Darwin, 31 rows at Wollongong, 8 at Monash. One reader change by S1-Build-2 after `Entry-ClauseSecondSection`, together with #2729, for the next image. SIZE by 10:00.
+5. **Order:** #2730 before `EntryClause-OfferingFromPage`, as S1-Build-2 asks. `Entry-ClauseSecondSection`: size taken, 74 texts with their second row and 25 proved to ask nothing more. Go on.
+6. **S1-Build:** qualify Southern Cross's list for copy ed201a60 (same bytes as e60307f9); S1-UniAdmit then sends 115300K.
+Signed: COORD-S1

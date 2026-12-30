@@ -697,3 +697,6 @@ Signed: COORD-S1
 
 ## COORD-S1, 31 Dec 2026, 01:21 AEDT, general engine fixes named (Platform Admin, 26 December, item 2)
 **`EntryClause-OfferingFromPage`**, **`Entry-ClauseSecondSection`**, **`EntryResolve-LevelEquivalentLength`**. Database only; no screen, frozen API, deletion, privacy or security change. The first changes how the offering is proved: S1-Acceptance reads it with 059611G as the counter-case. Delegated link decisions at La Trobe, seven, accept, rule 1: receipts 488607 to 488613. Release 554.
+
+## COORD-S1, 31 Dec 2026, 02:18 AEDT, general engine fixes named (Platform Admin, 26 December, item 2)
+**`FeeRun-StoredCopyOnly`** (makes a check stricter) and one reader change for three printed English forms (`English-ScoreForms`, which takes in `English-ScoreLineAbove` and `English-SpeakingWord`). Any reader image with it still needs the Platform Admin's yes. Two link decisions at Macquarie, accept, rule 1: receipts 489226 and 489227. Release 558.
