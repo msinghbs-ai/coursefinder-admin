@@ -5471,3 +5471,5 @@ RESTART LINE: Torrens | English | v15 HOLD, CSU v28 HOLD, Federation v31 older |
 LESSON: A current own-code read or replacement preview is not a qualified applicable score; retain independent stricter scope and distinguish active validation wording from missing raw extraction.
 Finished: 31 Dec 2026, 09:11:21 AEDT
 
+
+STARTED 31 Dec 2026, 09:50:01 AEDT · restart · re-read v7.4.3 mandates and current owner mailbox; verify live English reader status and pursue next unclaimed actionable cohort using stored English evidence only.
