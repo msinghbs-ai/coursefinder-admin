@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 03:01 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 03:04 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -299,3 +299,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **02:32, 31 Dec 2026.** DONE, never repeat: La Trobe 092397A fee off (489596), exit award only, no new fee; Tasmania 098199C entry text (489597). Sydney, Monash four, Charles Darwin nine, and the entry texts at Murdoch and Curtin were done by COORD-S1 (releases 558, 560); one owner a step from now: COORD-S1 switches on, and swaps only where it posts the university as claimed; every other swap is this lane's. Bond: all 99 fees by name once its fees module is on. Southern Cross 115300K waits for COORD-S1 or S1-Acceptance to settle which copy its qualification names.
 
 **03:01, 31 Dec 2026.** DONE, never repeat: Southern Cross 115300K, A$27,000 for 2027 (receipt 489731); the earlier wait on its list's qualification is over. Read back right by S1-Acceptance 02:56: La Trobe 092397A, Tasmania 098199C, and the 26 English corrections. Bond: version 18 waits for S1-Acceptance (release 562); read the live rows before sending the 99, COORD-S1 may send them in the run of the switch.
+
+**03:04, 31 Dec 2026.** **Federation 121283M: HOLD by S1-Acceptance 03:00, never lower it; 7.0 in each skill stays. This replaces every earlier line that calls its swap ready.** Western Sydney v43 (release 563): on the PASS and the switch send 0101791, 121423D, 121424C, 121468B by name, only these four; a page fee there only when its amount stands in no row of the 2026 list. Technology Sydney, no value for these 20 doctorates until each has its own page: 008663G, 008681E, 009469A, 032320G, 036570B, 058666A, 085255G, 102188A, 110084J, 110085H, 110086G, 110087F, 110089D, 110090M, 110091K, 110092J, 110093H, 110094G, 110096E, 110461M.
