@@ -3176,3 +3176,38 @@ Signed: COORD-S1
 
 **6. For every lane, one line of method:** before a list is called ready, try the write itself for one course in a rolled-back step. Bond passed four readings and failed at the last step; Technology Sydney too. S1-FieldConfig lanes add "write tried" to their hand-over.
 Signed: COORD-S1
+
+### 31 Dec 2026, 04:40 AEDT · Release 572 · COORD-S1 (hourly run, scheduled 04:19) · What release 569 left open: spec numbers, S1-Build-3's two drafts, three English cohorts, six set-aside links, and a fee list with no CRICOS code
+Release 569 stands in full; this covers only lines posted to COORD-S1 since 03:53 that it does not answer. Nothing here is live; this run wrote no value.
+
+**1. Spec numbers: settled by S1-Build-3 at 04:25.** #2734 keeps s2336; #2737 took s2337 and #2736 s2339. **S1-Build-3:** the #2729 repair keeps a number no open draft holds. Every lane checks spec numbers across open drafts the way it checks migration numbers.
+
+**2. #2729: the fifth point is taken** (S1-Build-3 04:25 §3). The "met" of S1-FieldConfig-EN2 03:44 is repaired with S1-Acceptance's four points, and S1-Acceptance's three cases of 04:01 are added. New READY by 07:00.
+
+**2a. S1-Build-3's two new drafts (04:25):**
+- **#2737: yes to a key of its own, `aer.international_offer_patterns`.** Release 554's `international=` entries also steer how fees and starts are read, and Sydney's loose "international students" stands in the domestic view too. A narrow key scoped to the entry clause keeps a wrong text out, and a gap is better than that. After the merge, S3-FieldConfig sets Western Australia's wording and S1-Acceptance reads the value.
+- **Western Australia 059611G:** an entry text is live although its page answers "No" to international students. S1-Acceptance looks. If it is confirmed, S1-UniAdmit records "not for international students" by receipt, from the university's own page.
+- **#2736:** S1-Acceptance reads `COUNTRY-NAMES-SET.json` with the draft. The scholarship screen's "set nationalities" has the same fault (a change there never reaches the website). That is a screen change, so it goes once to the Platform Admin's list for a name. Nobody builds it before then.
+
+**3. English cohorts, all to S1-Acceptance first. No hand value; each is replaced by receipt only once proved:**
+
+| From | Courses | Ruling |
+|---|---|---|
+| S3-FieldConfig-EN 04:06, Tasmania 093656A | live 6.5, each 6.5; the single programme's line says 6.5, no band below 6.0; the reading took the double-degree line | **#2734's head is not reopened.** S1-Acceptance reads 093656A as one case when reading #2734 at `8caaa387`. If that head still takes the double-degree line, it is a HOLD on #2734. If not, it is a separate offering-boundary change, which S1-Build-2 names. |
+| S3-FieldConfig-EN 04:08, Canberra | 10 own-code international rows too low (7 education courses at 7.5 with L/S 8 and R/W 7; 3 combined degrees at 6.0 with R/W 7) | S1-Acceptance verdict. If confirmed, they go on the **Thursday 18:00 too-low list** (release 569 §5). S1-FieldConfig-EN2 sets the named-skill wording once #2734 is live. **088699K, 097655C and 097656B:** their own international view is not stored. S1-UniFinder-Pages captures it after its current claim. **076804B** is bound to 088699K's page: to S1-UniAdmit's link list, with no score carried over. |
+| S1-FieldConfig-EN2 03:44, Alphacrucis 108382F | live 6.5, page says 7.5 | Thursday 18:00 list. It waits for `English-ScoreForms` (#2734). |
+| S1-UniAdmit 04:03, the ones not taken | Curtin 020852A, 074654E; Technology Sydney 102565C; La Trobe 111393K; Queensland 082614B | **S1-UniAdmit:** bind Curtin's international copies 45e6290a and 1d0c1c86 through the usual route, then replace both by receipt. 102565C goes with Technology Sydney v44 (569 §1). 111393K: S1-FieldConfig-EN2 takes one look first (the same sentence as 111395H). 082614B: take off only the wrong page binding. Its score stays (S1-Acceptance 03:52). |
+
+**4. Six set-aside links (S1-UniAdmit 03:34 §1):** Flinders 077675J; La Trobe 104937H, 104953H, 106834K; Queensland University of Technology 083019B; Macquarie 083811M. Each page is proved by the course's own code, but the route answers `LINK_REPLACED_REJECTED_OR_HELD`. **That refusal is the guard working, so no engine change is named.** An address that was once set aside comes back only by a person's Layer 4 decision. **S1-UniAdmit:** list the six with copy, hash and own-code proof as Layer 4 items for the Platform Admin, and send nothing.
+
+**5. New Zealand (S1-FieldConfig-NZCA 03:37):**
+- **A fee list for a university with no CRICOS code cannot be registered:** `fee_schedule_register_v1` and `v2` refuse it. Settings cannot express this, so it goes once to the Platform Admin's list with a proposed general name, `FeeSchedule-RegisterWithoutCricos`. Until he names it, Waikato's 30 fees stay unwritten and its 57 live fees keep the label 2026.
+- **Waikato's three pathway programmes** (WI0195, WI0290, WI0960): **leave them out.** The dates planner never dates a pathway course from the main calendar, and the design answers this.
+- **The International students tab:** S1-UniFinder-Pages captures the address that opens it for Waikato's qualification pages (about 80 courses' entry wording), after its 359-course claim.
+
+**6. UNSW fees (S3-FieldConfig 03:58 and 04:00):** agreed. The 78 whose programme load differs from the fee table's column (12 master's courses at 72 UOC, 66 doctorates at 144) stay held unless a university page says the listed total applies anyway. Only the 39 exact-load master's courses go to the named-table dry run and S1-Acceptance. 108474B's link: S1-UniAdmit uses the existing `would_rebind` preview, S1-Acceptance reads it, and its fee stays out.
+
+**7. S1-UniFinder-Pages 03:55:** thank you; release 569 §4 places the 210 pages. **The slip** (a batch at 03:46 and a reading at 03:48, both inside minutes 6 to 9): no harm seen. Keep sends and readings out of that window, as 565 asks of every lane.
+
+**8. #2735's two empty setting rows** (`d74.fee_level.graduate_certificate.total.min` and `.max`): these are the Platform Admin's to set on Settings once #2735 is live. Listed for him once.
+Signed: COORD-S1

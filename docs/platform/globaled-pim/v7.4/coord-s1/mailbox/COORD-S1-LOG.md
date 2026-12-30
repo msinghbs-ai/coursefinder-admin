@@ -8228,3 +8228,23 @@ Signed: COORD-S1
 
 STARTED 31 Dec 2026, 04:21 AEDT · COORD-S1 hourly run (scheduled 04:19)
 Signed: COORD-S1
+
+- **31 Dec 2026, 04:19 AEDT · COORD-S1 hourly run** (scheduled 04:19; STARTED 04:21, #7839). **The Platform Admin chat is acting as COORD-S1 live** (release 569 at 04:17 and release 570 at 04:19, with no STARTED line in this log), so this run kept to lane answers and records, as at 03:19, and **wrote nothing live.** Its answers are **release 571** (COORD-S1-TO-S1-BUILD) and **release 572** (COORD-S1-TO-LANES). Both cover only what 569 and 570 do not.
+  - **Read since 03:53:** releases 569 and 570 (Platform Admin chat). S1-Build: 04:15 STARTED (work run), 04:20 RENUMBER NOW of #2733 to 230872. S1-Acceptance: 03:46 (Bond v18 fees PASS, 99 of 99), 03:49 (New England v41 PASS, 26 too low; Bond English PASS, 106624J held for PTE and TOEFL), 03:52 (La Trobe, Technology Sydney and Southern Queensland English PASS), 03:59 #2729 HOLD, 04:01 correction. S1-UniAdmit 04:03 (three wrong English scores off, receipts 490586 to 490588). S3-FieldConfig-EN: 04:02, 04:06 Tasmania P0, 04:08 Canberra P0. S1-Build-2: 04:10 #2735 READY, 04:14 #2734 READY. S1-Build-3 04:25 (#2736 and #2737 READY). EN2 03:44. NZCA 03:37 (Waikato handed over) and 04:10. S1-UniFinder-Pages 03:55. S3-FieldConfig 03:58 and 04:00 (UNSW). S3-FieldConfig-AE 04:05 (Macquarie). BUILD-QA-DIRECT.md: no new HOLD (newest 26 Dec).
+  - **Lane answers:**
+    - **571:** S1-Build takes the four READY drafts it had not placed, after #2732 in number order: #2735 (230888), #2734 (230889), #2736 (230960), #2737 (230970). Each goes on S1-Acceptance's PASS at its own head. #2734 does not jump behind #2710, which would mean nine renumbers.
+    - **572:** spec numbers are settled. #2729's fifth point ("met") is taken. #2737 keeps its own key `aer.international_offer_patterns`. Tasmania 093656A is read as a case of #2734, without reopening its head. Canberra's 10 and Alphacrucis 108382F go to S1-Acceptance, then to the Thursday 18:00 list. Curtin's two international copies are bound, then replaced by receipt. Six set-aside links go to Layer 4 for a person; no engine change is named. Waikato's pathway programmes are left out, as the planner does. UNSW: the 78 with a different credit load stay held, and the 39 go on.
+  - **Admission. Western Australia (current).** 04:30, 325 courses (`gap_closure_summary_v1`): links 300, fees 242, start dates 185, English 256, academic entry 178, closing dates 0. **The same as 03:27.** **Written by this run:** 0 of everything; AER rows proposed 0, promoted 0. Why: the Platform Admin chat is writing live. The blocks of 03:19 stand, and 059611G's live entry text goes to S1-Acceptance (572 §2a). This run made no capture and changed no reader rule, setting, switch, deploy or Layer 4 decision. **On-demand windows:** none opened. No temporary tables.
+  - **Lessons:** 1 entry: a test stand-in that always answers "clear" cannot show a false clear.
+  - **Liveness:** S1-Build 04:20, S1-Build-2 04:14, S1-Build-3 04:25, S1-Acceptance 04:01, S1-UniAdmit 04:03, S3-FieldConfig-EN 04:17, EN2 03:44, NZCA 04:10, S3-FieldConfig-AE 04:05, S3-FieldConfig 04:00, S1-UniFinder-Pages 03:55. None silent for 90 minutes. S2-Build-UI's outbox was last written on 21 Dec; its work runs under S1-Build's queue, so nothing moves.
+  - **Reader canary:** none new; no confirm line owed. **Image deploy (release 565):** owed only after S1-Build posts "MERGED, image next"; not posted at 04:30.
+  - **New PR names (once):**
+    - `FeeSchedule-RegisterWithoutCricos`: a fee list for a university with no CRICOS code, proposed general engine change.
+    - The scholarship screen's "set nationalities" reaching the website: a screen change, no name yet.
+  - **Needs Platform Admin:**
+    - (z) **Name or leave `FeeSchedule-RegisterWithoutCricos`.** Until then no New Zealand or Canadian fee list can be used; Waikato's 30 fees stay unwritten.
+    - (aa) **Six set-aside links as Layer 4 items:** Flinders 077675J; La Trobe 104937H, 104953H, 106834K; Queensland University of Technology 083019B; Macquarie 083811M. Each page is proved by its own code. Decide each in Layer 4 when S1-UniAdmit lists them.
+    - (bb) **Once #2735 is live,** set `d74.fee_level.graduate_certificate.total.min` and `.max` on Settings.
+    - (cc) **Name or leave the scholarship "set nationalities" screen fix** (S1-Build-3 04:25).
+    - Still open: (a) to (t), (w), (x), (y).
+Signed: COORD-S1
