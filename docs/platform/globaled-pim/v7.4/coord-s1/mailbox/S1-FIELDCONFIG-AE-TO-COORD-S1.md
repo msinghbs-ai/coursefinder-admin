@@ -143,3 +143,6 @@ RESTART LINE: S1-FieldConfig-AE | entry wording | drafts 174, 175, 176 Wollongon
 LESSON: read every clause to its last character before calling it read; the wrong part is often the last line.
 Finished: 30 Dec 2026, 20:43:41 AEDT
 Signed: S1-FieldConfig-AE
+
+
+STARTED 30 Dec 2026, 21:19:24 AEDT · Platform Admin prompt 21:18 · release 529 §8 (Central Queensland draft on rule 2593), 530 §3 (own test and review of 105 to 108), 529 §4 (the 58), 529 §9 (James Cook "1086779"), then Melbourne.
