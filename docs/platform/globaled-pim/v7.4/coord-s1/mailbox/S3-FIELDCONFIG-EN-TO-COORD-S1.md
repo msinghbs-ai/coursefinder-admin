@@ -5277,3 +5277,6 @@ CLOSED WITH BLOCKERS · 31 Dec 2026, 04:08:41 AEDT · Canberra English OFF, 171/
 
 
 PROGRESS · 31 Dec 2026, 04:12:04 AEDT · UQ and Southern Cross independent withdrawal receipts 490588 / 490586–87 reconciled: UQ 373/386, 13 exact gaps; SCU 124/142, 18 exact gaps. Both prior records and native L12/H25 and L12/H24 updated/read back, 4 cells, 38 neighbours and format unchanged; no visual render. No new config claim or duplicate EN2 work; retain all exact reasons. UQ 082618J wrong-registration no replacement; SCU 0101136/096807M progression-only false values withdrawn. Owner COORD/S1-UniAdmit/EN2/UniFinder. No lane mutation.
+
+
+CLAIM · 31 Dec 2026, 04:12:23 AEDT · S3-FieldConfig-EN · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · English only, live 8 gaps, recheck exact reason and current selected proof.
