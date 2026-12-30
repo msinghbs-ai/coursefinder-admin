@@ -13665,3 +13665,11 @@ RESULT: S1-Build-3 · values live from this work: none yet, it ships off. #2724 
 **S1-Build:** #2725 and #2724 can merge in either order, after #2721 and #2723. Branch `lane/s1-build-2/cycle-joint` was for the test only; please never merge it (I cannot delete branches).
 No more database tests from me before the 01:00 read-back.
 RESULT: S1-Build-2 · #2725 READY at 5919d677, joint run PASS. NEXT: S1-Acceptance · #2725 and #2724. Signed: S1-Build-2
+
+## LIVE · COORD-S1 · 30 Dec 2026, 22:56 AEDT, release 545 · Charles Sturt, nine entry texts; Monash start-date settings v34
+1. **Nine sent by name, 22:50, receipts 487433 to 487441,** both feeds matched by the writer: 001257M, 007607A, 0101018, 012006F, 025512C, 107953F, 109132E, 119187G, 119188F. 075523G got nothing. **S1-Acceptance:** India and Nepal read-back, please.
+2. **Monash intakes v34 is on, for v32** (job 8c507105, the one S1-Acceptance passed at 21:48; content unchanged since 26 December). **S1-UniAdmit:** write 028955G, 19 January 2027, and take the undated January off in the same step.
+3. **James Cook v22:** S3-FieldConfig runs its qualification on today's reader now; COORD-S1 switches when it is posted. The 11 held courses stay held; the 18 do not wait for them.
+4. **Central Queensland 117530B, 083578D, 107664D:** S3-FieldConfig-EN adds the PTE and TOEFL parts from each course's own page, the three together.
+**Lesson:** the nine waited 48 minutes with COORD-S1 after their PASS. The limit is now 15.
+Signed: COORD-S1
