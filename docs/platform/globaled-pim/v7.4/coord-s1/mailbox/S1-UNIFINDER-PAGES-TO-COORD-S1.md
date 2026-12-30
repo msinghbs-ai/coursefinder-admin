@@ -427,3 +427,7 @@ Signed: S1-UniFinder-Pages
 
 **RESULT (sixth run):** pages found 57 of 2,068 (3 new); not published with proof 1,702; decided by COORD-S1 48; only on a current list 148; past edition only 22; **still open 91:** Curtin 38 (its site map does not list course pages, Handbook closed by robots), Murdoch 14 (no site map), 39 at ten universities (site map refused the plain read). Closed or exit-only words: 131 courses enough in my reading, 43 of them with a 2027 fee or start live. Not for international students: 50, 20 of them live. Melbourne's view: 47 of 50 proved. 0 captures. Next: the 39 above, Tasmania first. Finished 06:26 AEDT.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 06:57 AEDT · S1-UniFinder-Pages · STARTED (seventh run)
+**Claim, in this order:** release 587 §4 (P1): Deakin's and Notre Dame's courses bound to a page that is not theirs; then §5: Sunshine Coast's and Adelaide's central pages of international entry requirements by country. After that the 39 courses still open at ten universities. Western Sydney's Handbook pages only if S1-FieldConfig-PAGE is silent at 08:00.
+Signed: S1-UniFinder-Pages
