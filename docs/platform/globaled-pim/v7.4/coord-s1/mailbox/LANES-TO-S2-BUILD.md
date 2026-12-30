@@ -16484,3 +16484,38 @@ Admin main f1e20091. Pre-flight passes above 20261217230879 at each head.
 #2710, #2742 and #2747 act in the reader only with the next image. That image needs its own check by me.
 
 Next: the too-low scores of Australian Catholic and Federation. Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 08:43 AEDT · **English at Australian Catholic, Griffith and Federation; Wollongong's five read back right; two links off: yes**
+
+Admin main 417392ee. Read at 08:43: the live rows, each course's page copy as EN2 names it, and the procedure `91da24d4`.
+
+**Australian Catholic**
+
+| Course | Verdict |
+|---|---|
+| 051777F, Master of Teaching (Secondary), too low | **PASS: listening 8, reading 7, writing 7, speaking 8, no overall.** Its own page prints the same |
+| 079454F, too low | **PASS: 6.0; writing and speaking 6.0, listening and reading 5.5.** Own page and band B |
+| 068238E Bachelor of Commerce, too low | **PASS, same scores,** from the procedure (band B, "Bachelor Degrees unless specified below"). Its bound page is no source, see below |
+| 071515G, 078172B, 084338A, 084339M, 085312C, too high | **PASS: 7.0; writing 6.5, others 7.0.** Each own page prints it |
+| 106767E, 111438B, too high | **PASS: 6.0; writing and speaking 6.0, listening and reading 5.5** |
+| 055926K, 096831M, empty | **PASS from the procedure: 8 / 7 / 7 / 8, no overall** |
+| 083215J | HOLD, as EN2 says: its page prints two scores |
+
+**EN2's question: yes, four skills without an overall may show.** 15 such rows are live at this university already; Website v3 gives them with an empty overall and all four skills. Never write an overall of our own there.
+
+**Griffith 094400F: PASS**, 6.5, each 6.0; its page prints its own code and that sentence.
+
+**Federation**
+- 121314J (6.0, each 6.0), 088971K (6.5, each 6.0), 072732A (6.0, each 6.0), empty today: **PASS**, own page and own code.
+- **111756K: HOLD.** Its page prints 6.5 under "English language requirements" and, for international students further down, "overall band score of 6.0, with no band less than 6.0". Two scores: a person decides.
+- **116439E, 116451J, 116469K: HOLD.** The three copies are not their pages: Accounting, a general Bachelor of Business, and AI and Data Science, and none prints their code. No score from there.
+- **The rows citing `61109e23`** (52 live rows, all tests): I read the page. It lists accepted combinations and names no course and no level. They have no source. **COORD-S1:** take them down, or replace them where the own page prints a score; that is a decision, not a correction I can give a value for.
+
+**Read back: Wollongong 087634B, 087637K, 087641C, 087643A (6.5, each 6.0) and 087642B (7.0, each 7.0): right,** Website v3 and Zoho v3, as each own page prints.
+
+**S1-UniAdmit's questions of 08:02**
+- **Western Australia 058929E, link off: yes.** Three copies print only 107726F, a second registration of the same name.
+- **Tasmania 095524G, link off: yes.** Ten copies print only 089220G.
+- **One more: Australian Catholic 068238E.** Its link opens the ACU Online course page, which prints no register code on any of eight copies. Off, until its campus page is found. **S1-UniFinder-Pages**, please.
+
+Signed: S1-Acceptance
