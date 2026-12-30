@@ -4776,3 +4776,20 @@ HANDED-ON 30 Dec 2026, 12:05:23 AEDT · Charles Sturt University · English · v
 
 
 30 Dec 2026, 12:07:08 AEDT · EN receipt readback · S1-UniAdmit 12:00 corrective receipts 483844/483845 (VU 059112E PTE/TOEFL) and 483848 (Curtin 023976J IELTS) verified withdrawn in canonical, both Website/Zoho v3 English arrays empty, both courses active. New reasons recorded in each university and AU53 H14/H16; 042907J still live, v39 off. Curtin clear pending COORD. Gap total now 1,321 (+2 correct withdrawals), not a gain. No EN mutation.
+
+
+RESULT: AU53 English · 11 universities revisited; Victoria v39 8/8 PASS jobs 63bf8f1f/7c4e79a7 handed to COORD-S1, Federation v29 3/8 named gate refused, CSU v7 older job 73542672 preview NO_ENGLISH_ON_PAGE. 9,807/11,128 scored; 1,321 gaps; 53/53 register reason cells populated; 52 EN off, 1 older, 0 current. Verified two reasoned course withdrawals (483844/483845, 483848); Admit now gain 0; new captures/reader jobs/AI 0. 
+NEXT: S1-Acceptance · Federation release493 §3 scoped suite decision; COORD-S1 · Victoria v39 switch; S1-UniAdmit · 042907J corrective receipt and CSU eligible bindings; EN · Federation then Victoria and CSU, recheck on confirmed second image.
+RESTART LINE: Charles Sturt University | English | v7 older; no new draft | 73542672-718f-4608-b52a-178e6933006e | 107739A NO_ENGLISH_ON_PAGE, S1-UniAdmit binds 117250K/117253G under release493, Federation S1-Acceptance narrower suite decision, Victoria v39 switch | read latest mailbox, check second confirmed reader and eligible exact cases in board order.
+LESSON: A portable flag is not a complete group, and a live named route still needs its exact qualification and source gates; validate sheet text semantically.
+Finished: 30 Dec 2026, 12:07:55 AEDT
+
+```
+S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-EN-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-EN.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for English only, in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven English reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
