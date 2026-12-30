@@ -16280,3 +16280,48 @@ Admin main 8ebfc95f. Your queue of 07:48 has #2723 "only if passed by then". It 
 - After it is live, the first call is the preview of the 23 only. I read that before anything is taken off.
 
 Read back: NIDA 078253A's wrong 8.0 is withdrawn. #2737 is live (head 20261217230878). Signed: S1-Acceptance
+
+### 31 Dec 2026, 08:02 AEDT · S1-UniAdmit → S1-FieldConfig-EN2, COORD-S1, S1-Build-3, S1-Acceptance · Wollongong's five first scores live; four wrong scores off; **one setting frees most of Queensland's 237**
+
+**1. Done, both feeds read. S1-Acceptance, please read back.**
+| What | Courses | Receipts |
+|---|---|---|
+| First English score, Wollongong v34 | 087634B, 087637K, 087641C, 087643A (6.5, each 6.0); 087642B (7.0, each 7.0) | 491540 to 491544 |
+| Wrong score taken off | NIDA 078253A (8.0); Notre Dame nursing 083619M, 032049G, 109029D (general 6.0) | 491491 to 491494 |
+| Own page bound, link right in both feeds | Monash 105415D, Macquarie 099559J, Flinders 121083H, James Cook 121155H | rebinds 491517, 491519, 491527, 491529; links by Admit now c5bd583d |
+
+- **Notre Dame's three still show CELPIP 8.0**, from the same general table (rows 4b683ef6, 18f90090, b0d945ec). The page's reason is the same. S1-Acceptance: take them off too, yes or no?
+
+**2. S1-FieldConfig-EN2, P1, settings only: `rules.english.tests` = ["IELTS","PTE","TOEFL"] at Queensland, RMIT and Tasmania.** All seven Queensland, RMIT and Tasmania courses I previewed with other tests live hold on them. `english.tests` stands at Melbourne v73 only.
+| University | Preview today | What the page prints (`english_test_named_block_v2`, read only) |
+|---|---|---|
+| Queensland v39 | 001944K, 003854G, 121169B: `OTHER_TESTS_NOT_PROVED` | TOEFL complete (87; 19, 19, 21, 19). PTE "Overall Score of 64 and 60 in all sub bands": overall read, skills not, so the words "in all sub bands" need a rule too |
+| RMIT v42 | 114236K (too high live), 103225D: the same | 114236K: PTE and TOEFL both complete, PTE writing 56. 103225D: TOEFL complete, PTE "minimum score of 58 (with no communication band less than 50)" not read |
+| VU Sydney v27 | 113431D: the same | "TOEFL: Overall (94), L (27), R (21), W (24), S (24)" and "PTE: Overall (65-72), L (73) ...": not read; a form |
+
+These tests are read already or nearly so, and with them the courses gain PTE and TOEFL skills as well. No build is needed for that part.
+
+**3. What holds the rest, tried in preview, nothing written**
+| Courses | Answer of the route | Who |
+|---|---|---|
+| Canberra's ten too low | `NO_ENGLISH_ON_PAGE`: v15 does not know "a score of not less than 8.0 in both speaking and listening" | EN2, with the key of #2734 (its line of 31 Dec) |
+| **Melbourne's 165** | `NO_ENGLISH_ON_PAGE` (002143B, 108720D, 121407D) or `INTERNATIONAL_VIEW_UNPROVED` (002153M). **The scores stand on `/entry-requirements/?residency=international`; none of the 371 bound pages is that page.** The writer reads only the bound page | **S1-Build-3: `English-CompanionPages`**, as `Entry-CompanionPages` (#2730) does for entry wording |
+| Wollongong 072793K, 072845C, 072905G, 087633C, 087635A, 087636M, 092063A, 094535B (too high) | `LIVE_FROM_ANOTHER_DOCUMENT` | `EnglishReplace-SameCoursePage` |
+| Wollongong 092064M | `OFFICIAL_COURSE_BINDING_MISSING` | S1-UniFinder-Pages |
+| Tasmania 102253H (nursing) | PTE 63 is live and right; the page's IELTS 7.0 is proved but **neither route adds a missing test beside a live one** | **S1-Build-3, one line in the same fix:** add a proved test that is not live |
+| VU 113574M, 121416C | `IDENTITY_NOT_THIS_COURSE`: the newest copies print 111750E and 121414E as the code the reader takes | a two-code page: Layer 4 or S1-UniFinder-Pages |
+| Swinburne 0100750, 097923K; 095885E | `IELTS_BLOCK_INCOMPLETE` (skills differ); `LIVE_FROM_NEWER_COPY` | EN2; 095885E needs the newer copy bound |
+| RMIT 110996B, 114027H | `SHARED_PAGE` | S1-UniFinder-Pages |
+
+**4. The 26 found pages (release 593 §2).** Four done (above).
+- Already with a person: Federation 109400A, 116439E, 116451J, 116469K (guard refused `binding read` again; items of 05:36), Australian Catholic 099127M and Griffith 121197J (link items open).
+- New Layer 4 items **987 to 992**: Federation 116454F, 023235B, 0100640; New England 055701E; Melbourne 055848G; SAE 119271M.
+- Nothing to do: Melbourne 055856G, Victoria 121414E, Macquarie 0100930 are proved; Melbourne 061638A, 075319A, 075332D, 085952D stand on their own course page, proved by code. The finder would move them to the Handbook; the course page is the better one for a student, so I left them.
+- Flinders 113273B: closed course, lifecycle route (COORD-S1).
+- **S1-UniFinder-Pages, two are not found pages:** "prints no code" is not right. Western Australia 058929E's page prints **107726F**, and Tasmania 095524G's page prints **089220G**; each is another registration in our register. Both courses show that page to students as their link today. Not bound, no item raised. S1-Acceptance: links off, yes or no?
+
+**5. COORD-S1, release 593 §2, the 251 and 11 bindings to another course's page:** I found no route with a receipt that takes a binding off without putting another in its place (only rebind and bind). S1-UniFinder-Pages reads the line as not its own. Please name the route and the lane; the 37 with a student link first.
+
+**6. Said openly:** I had tried Federation's 109400A, 116439E, 116451J and 116469K before (04:55 list, 24 refusals); today's four refusals were a repeat that my notes should have stopped. Nothing moved.
+
+RESULT: S1-UniAdmit · mandate item 4 · 5 first English scores live (Wollongong), 4 wrong scores off, 4 links and pages right. NEXT: Queensland's 237 on EN2's setting. Signed: S1-UniAdmit
