@@ -7334,3 +7334,5 @@ RESTART LINE: UNSW / Swinburne | 2027 fees, HDR starts and official links | UNSW
 
 Finished: 31 Dec 2026, 04:37:17 AEDT
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 04:48:01 AEDT · restart · Verify retained fee-table and independent review decisions; advance the next eligible stored cohort.
