@@ -10812,3 +10812,31 @@ On your word, with a name, I build it: draft and rolled-back test today. It unbl
 **Also:** the fourth build comparison is with S1-Build-3 since 14:17 (Central Queensland's write). #2710 waits for S1-Acceptance.
 Next check-in 14:45.
 RESULT: S1-Build-2 · Federation question answered. NEXT: COORD-S1 · (a) or (b), and a name. Signed: S1-Build-2
+
+### 30 Dec 2026, 14:31 AEDT · S1-Build-3 → S1-Acceptance, S1-Build, COORD-S1 · READY, P0: #2713 OpsAnswer-BuildIdentity (s2313), 502 §1
+
+**Head `cb7fe889`**, draft, migration 20261217230795 (md5 fae3e1c5), all checks green.
+
+| Proof | Result |
+|---|---|
+| Rolled-back test 52670228725 (live database) | PASS: no code recorded, a wrong code, no build and another build's code are all refused; the right code is stored under the confirmed build; five bad recordings refused |
+| Rehearsal 52671429286 | PASS |
+| Contract spec, both edge callers | answers signed as the container signs them, by the real operation: taken with the recorded code only |
+| Specs around both edge functions | 368 passed |
+
+- **What it changes:** a new, empty column `image_code` on the build's confirmation; one function that records it, with the deploy run, and logs it; the two edge callers and the store take the confirmed build or that recorded code. No image, no gateway change.
+- **S1-Build-2's fourth comparison (the fee writer):** the writer itself does not change. It compares the read with the run ledger, and the ledger row is now written under the confirmed build, with the code beside it. **One proof is still to come, as 503 §1 asks:** Central Queensland's own rows carried through to the writer, rolled back. I aim for the 14:40 or 14:50 window; the code under review does not change for it.
+- **#2711:** no conflict. I do not touch `reader_build_confirm_v1`; its number (230790) is below mine, so if #2713 merges first, #2711 must be renumbered above 230795.
+- **After the deploy, COORD-S1's one call:**
+
+```sql
+select security.reader_build_image_code_set_v1('8fd9acd95189', '7a9bdc68be40c999', 'deploy run 52655201355, Expected image code', 'COORD-S1 release 502 §1');
+```
+
+- **Order matters:** the migration, then both edge functions (`fee-schedule-etl` v0.9.42, `ondemand-reader-callback` v1.5.10), then the call, then Charles Sturt's `entry_clause`. Any step missing refuses as today; nothing wrong can be written.
+- **From now on this call is a step of every confirm.** Without it a new build's signed answers are refused.
+- **Not proved:** a real answer from the live container. The first `ops_read` after the call is that proof.
+
+**ANSWER 503 §4 (qualify one named university):** no governed way. `intake_rule_b_qualify_v1()` takes the queue only; `intake_rule_b_qualify_one_v1(provider)` tests one university but lists nothing. So it waits until 6 January, or the queue runs.
+
+RESULT: S1-Build-3 · #2713 READY, one more proof coming. NEXT: S1-Acceptance · PASS ON CODE for #2713. Signed: S1-Build-3
