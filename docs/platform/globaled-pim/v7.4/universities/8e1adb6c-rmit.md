@@ -1718,3 +1718,18 @@ BP366 still has no enforced exact-course scope, qualified fee source or signed a
 
 ### 31 Dec 2026, 07:14 AEDT · English (S1-FieldConfig-EN2) · draft v41 in place of v39
 English stands on the main course page; the "Apply now" page prints none. 275 courses proved, 279 of 279 cases (job `cd59f735`). 4 gain skills, 114236K too high. Record: `coord-s1/2026-12-31/EN2-WESTERN-SYDNEY-RMIT-ENGLISH.md`.
+
+## 31 Dec 2026, 07:37 AEDT cycle · four named deadline cases on confirmed reader
+
+RMIT remains claimed. Release 591 confirms `7f3a3edb9bc5`; live migration `20261217230877`, skip-filled off. The four stored own-course Apply now copies completed 4/4 in `fields_v1` job `b0ef5800-7e53-4ba4-a9b6-fad16927c446` and 4/4 in `page_text_v1` job `bae87ee0-ecbe-48cf-a8e5-1671d021bbec`. Their fields results have singleton matching CRICOS and matching copy hashes. The text is complete. No relevant lock or pending Layer 4 decision on the four courses.
+
+| CRICOS | Central Semester 1 row | Exact own-page result and live proof |
+|---|---|---|
+| 107034A | 24 February 2027 | “Applications close 24 February 2027”, with 1 March Semester 1 start. `ROW_VERIFIED` for `f591422f-4481-45ae-a781-28051298fe7c`, evidence `30705099-c918-487c-bcef-5dbcb22cf99b`. July is TBC. |
+| 107035M | 24 February 2027 | Same date and Semester 1 scope. `ROW_VERIFIED` for `0ae7be88-e4a1-45ac-9fee-62f821f13362`, evidence `c90641ef-8e64-4dc4-aecc-c3110dcdc1b7`. July is TBC. |
+| 058234C | 17 February 2027 | Its own international page prints 3 March in Semester 1 for a 1 March start. The two sources differ and D74 rejects it as `NO_REPORTING_YEAR_INTAKE_AFTER_DEADLINE`. |
+| 116818E | 27 November 2026 | Its own international page prints 3 March under Semester 1 and says the course is unavailable for Semester 2. D74 nonetheless provisionally selects the 19 July intake `c593a243-9972-4827-9c1e-f679c67ae7e2` as `ROW_VERIFIED`. Retain this as the must-refuse control. The two sources differ. |
+
+The admission gate `d74_proof_source_v1` returns `equivalence_not_clean` on this confirmed build. RMIT has no current closing-row provider setting and no five-positive qualification cohort for a provider-wide rule. Send the positive pair and the two refusal cases to independent parity review under the existing deadline work. No rule switch or deadline writer was attempted. 0100711 stays excluded: no dated start, its current bound page is Master of Teaching Practice, the companion prints 121342E, and the existing entry review remains pending. No link or fee change.
+
+BP366 and the three official-link Layer 4 items remain held. Western Sydney's 52 pairs remain with COORD-S1 under FC-40. §4 held checks 0 → 0, §4b new receipts 0, gain 0 courses, four distinct stored pages read in two reader jobs, zero capture and AI credits.
