@@ -759,3 +759,20 @@ LESSON: 30 Dec 2026, 18:09:10 AEDT · Federation · academic entry · 128/153/15
 30 Dec 2026, 18:57:19 AEDT · AE #2714 LIVE b7a6a200; S1-Acceptance 18:47 confirms 109401M,109402K,121313K IN and NP separately, twelve Website/Zoho answers not_available; no entry rows; country decision receipts 483866–483868 previously. Not global-course fills; 132/169 broad gaps. 128/153/154 still draft; six named bound cohort requested independent acceptance, 085622M excluded. No claim of new global AER admission; accepted scoped country exclusions only.
 
 Sheet: university entry 2027 G6 and Field Configuration AU53 G19, notes appended only; exact 2/2 note/value/validation/wrap/adjacent native readback. Visual render not available. No AE capture, admission, activation or direct canonical mutation.
+
+
+- 30 Dec 2026, 19:58:37 AEDT · AE R521: 128/153/154 active COORD 19:24:06; S1-UniAdmit 085622M bound 2986fb64. New named request 1328563 HTTP200 17/17, build 8fd9acd95189, 11 ROW_VERIFIED selected bound cases (055553A,062139A,085212G,085622M,091968A,114537H,114538G,114539F,116465C,117557B,121202F), 6 alternate NO_START_HEADING controls; 11 active rows still absent at census. Exact job/change list LANES 02cb85b8; independent compare then COORD by name. 085622M 95-char international clause, no domestic industry experience. Three old engineering rows remain for atomic replacement; exclude named HOLD list. 132/169 gaps until receipts; India/Nepal not_available remains separate from general qualifications.
+
+| Code | Bound evidence | Text job | Span chars | Exact clause |
+|---|---|---|---:|---|
+| 055553A | 2cb837ff-eed9-4f91-857b-11db78455925 | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 67 | Successful completion of Australian Year 12, or overseas equivalent |
+| 062139A | 0a7cf51b-c381-4324-83e3-70761a6e1cfb | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 180 | Successful completion of Australian Year 12 with one final year course in Mathematics (any) or one final year course of either chemistry, biology or physics or overseas equivalent. |
+| 085212G | fe9fa827-e259-423d-9cd1-20298ace6a67 | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 67 | Successful completion of Australian Year 12, or overseas equivalent |
+| 085622M | 2986fb64-1c32-424a-8a3d-83b2e301c33c | c801f1e3-0b1a-4448-9de7-fe4ec736892f | 95 | Successful completion of a recognised 3-year Australian bachelor degree or overseas equivalent. |
+| 091968A | eac52969-2547-4c66-a7ec-b6758de70a42 | 283ac9fb-f941-42e5-a2fd-63c045ee7a30 | 104 | Successful completion of Australian Year 12 with final-year mathematics courses; or overseas equivalent. |
+| 114537H | 18842886-1fb2-49a0-9de8-436ef68ba359 | c8097c18-0b4a-44de-a087-0ecbf517c6a0 | 68 | Successful completion of Australian Year 12, or overseas equivalent. |
+| 114538G | b44c6e8f-8580-4186-9a6b-c07ecab702b6 | c8097c18-0b4a-44de-a087-0ecbf517c6a0 | 104 | Successful completion of Australian Year 12 with final-year mathematics courses, or overseas equivalent. |
+| 114539F | 85cbc6dc-759d-4b5e-a8f9-80d6f8ce12bf | c8097c18-0b4a-44de-a087-0ecbf517c6a0 | 104 | Successful completion of Australian Year 12 with final-year mathematics courses, or overseas equivalent. |
+| 116465C | 687deaee-4033-4e9b-86e9-e87a395e4394 | d2241007-c2e0-4667-a5c4-601fca65cb7f | 68 | Successful completion of Australian Year 12, or overseas equivalent. |
+| 117557B | ef8bf619-137e-4adc-ab75-4685812eb1c5 | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 67 | Successful completion of Australian Year 12 or overseas equivalent. |
+| 121202F | 45eb4161-9584-4a71-ae07-38b91c0e8b4d | 224d827f-b621-4cc0-8a6c-8b031535270a | 67 | Successful completion of Australian Year 12, or overseas equivalent |
