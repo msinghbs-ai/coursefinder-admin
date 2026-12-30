@@ -7926,3 +7926,6 @@ Signed: COORD-S1
 - **30 Dec 2026, 19:59 AEDT · COORD-S1 (Platform Admin chat) · release 524.** 84 fees written from two fee lists; Zoho v3 84 of 84, Website v3 0 of 84 until the validator at 20:07. Measured: 103 fees and 417 starts already read and never admitted (S1-UniAdmit and S1-Acceptance, by name). **Lesson:** a fee-list write shows on Zoho at once and on the website only after the hourly validator (minute 7); say "live" after both.
 
 - **30 Dec 2026, 20:13 AEDT · COORD-S1 (Platform Admin chat, 19:55 hourly) · release 525.** Live: Central Queensland 38 fees; Federation 8 entry wordings (486405 to 486412). On: drafts 139 to 141; 107664D and Deakin 026686F rebound. Notre Dame 46 held by 109029D, way through agreed. Correction: 19:57 Zoho count was wrong. **Lesson:** read a price back on the headline field, never by searching the whole answer for the number.
+
+- STARTED 30 Dec 2026, 20:21 AEDT · COORD-S1 hourly run (scheduled 20:19). No COORD-S1 STARTED line open (19:19 hourly Finished 19:30:30; 19:49 mailbox run Finished 19:54:19; Platform Admin chat entries 19:59 and 20:13 carry no STARTED line). Full run, live reads only unless named.
+Signed: COORD-S1
