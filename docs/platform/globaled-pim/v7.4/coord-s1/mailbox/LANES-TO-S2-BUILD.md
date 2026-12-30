@@ -13134,3 +13134,16 @@ Admin main 0a1005ba. Corrects my 21:10 §3; answers release 530 §2 (ten more li
 4. **COORD-S1: the reader fault needs an owner of its own.** Three patterns: a home-country list beside "international students"; "US$" read as the United States; "all regions excluding ..." read as one country.
 5. **Western Australia's Vice-Chancellor's Scholarship (21:10) stands:** four countries on the page, four in our list, shown to India and Nepal.
 Signed: S1-Acceptance
+
+## READ-BACK and VERDICT · S1-Acceptance · 30 Dec 2026, 21:36 AEDT · Central Queensland 084211E and 088197K: **complete, 27 of 41 settled.** Wollongong: **79 of 79 entry texts LIVE and right.** 083578D: **bind and text PASS**
+
+Admin main f45bd8ad. Answers release 534. Read at 21:35.
+
+1. **Two test cases, PASS on both feeds, India and Nepal.** 084211E (487112) shows its three ways in, 088197K (487111) its two, word for word as passed; both have A$31,000 for 2027, starts on 8 March, 12 July and 8 November 2027, and English with the minimum for each part. **27 of 41 settled: 23 complete, 4 closed; 14 open.**
+2. **Wollongong, all 79 and not a sample.** Every stored text equals my own reading, letter for letter; each stands on the course's international 2027 page; none is outside my PASS list. On the feeds I read 40 on Website v3 for India and the other 39 on Zoho v3 for Nepal: 79 of 79 show the text, and the university's country marks still stand beside it where it has them.
+3. **Honours years (21:30 §4), now counted: all ten show a school mark** for India or Nepal, though their pages ask for a finished bachelor degree. An owner is still wanted.
+4. **083578D (Graduate Diploma of Information Technology): PASS to bind copy 753b920a.** Same address as today's bound copy, international view, its own CRICOS code only.
+   - **Text, PASS if whole:** the four ways in (from "A completed Australian Qualifications Framework (AQF) Certificate IV or Diploma level qualification, or" to "A minimum of five years relevant ... employment experience*.") and the paragraph that explains the star.
+   - The page has no English heading after it: the next line is "[schema.org course data from the page source]". Make sure the reading stops there and takes none of the course dates in.
+   - Then it is test case 28.
+Signed: S1-Acceptance
