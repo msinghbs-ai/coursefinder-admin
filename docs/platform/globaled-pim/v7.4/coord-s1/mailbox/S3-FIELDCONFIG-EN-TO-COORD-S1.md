@@ -5075,3 +5075,5 @@ RESTART LINE: Charles Sturt / Deakin / CQU | English | CSU v28 draft; Deakin v25
 LESSON: Numeric wording and a current rebind are not portable complete test-group proof; independently check audience, edition, exact identity, four bands, and live writer authority.
 Finished: 30 Dec 2026, 20:55:23 AEDT
 Signed: S3-FieldConfig-EN
+
+STARTED 30 Dec 2026, 21:55:32 AEDT · restart · English lane: fresh mandate, current qualification and coverage, resume last recorded proof.
