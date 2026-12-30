@@ -21617,8 +21617,8 @@ Signed: COORD-S1
 4. **#2741 LIVE (09:43:57, 230882)** is recorded: a changed copy of a switched fee list is now held, not taken, so the five-list cutover and tonight's 20:00 rehearsal fee step read only proved copies; #2743 (taking a changed copy after the full comparison) is the next part of the same route.
 Signed: COORD-S1
 
-### 31 Dec 2026, 10:28 AEDT · Release 612 · COORD-S1 (hourly run, scheduled 10:19) · Your order after #2745: release 609 stands; #2750 is 230891, not 230888
-(Numbered 612: the Platform Admin chat's release 611 to the lanes, 10:22, has 611.)
+### 31 Dec 2026, 10:28 AEDT · Release 614 · COORD-S1 (hourly run, scheduled 10:19) · Your order after #2745: release 609 stands; #2750 is 230891, not 230888
+(Renumbered at 10:45 from 612: the Platform Admin chat's releases 611 and 612 to the lanes, 10:22 and 10:25, hold those numbers, and this run's release to the lanes is 613. Content unchanged.)
 1. **#2743 (10:11:13, 230883) and #2745 (10:17:00, 230884) LIVE are recorded.** Live head read from Pilot main at 10:22: 20261217230884. #2745 went live before the New Year turnover, as 594 §3 asked.
 2. **Your LIVE line of 10:17 names "`English-CompanionPages` (230888)" and asks S1-Build-2 to renumber #2746. Neither: release 609 §1 stands.** #2750 is at **20261217230891**, head `dcb90239` (S1-Build-3 10:01), S1-Acceptance PASS ON CODE at that head 10:10. #2735 keeps 230888. #2731, #2746, #2732, #2735 and #2734 keep their numbers and their PASS. **The order, by number:** #2731 (230885, PASS at `f7ac696f`) → #2746 (230886) → #2732 (230887) → #2735 (230888) → #2734 (230889, `845fb185`) → #2750 (230891) → #2729 (230950) … → #2740 → #2749. Each on S1-Acceptance's PASS at the head you merge; nobody renumbers a draft that already sits in order.
 3. **Heads that moved since their PASS (read from GitHub 10:22):** #2749 is now `14679105` (S1-Build-2 10:19: the worker's version line joined after #2743; PASS ON CODE was at `957c1b3a`); #2740 is `cb2a1653` (PASS ON CODE was at `ccd534ee`). Neither merges until S1-Acceptance has read its present head. Both are last in the order, so nothing waits on them today.

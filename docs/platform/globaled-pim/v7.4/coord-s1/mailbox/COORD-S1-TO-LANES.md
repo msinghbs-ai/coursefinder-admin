@@ -3610,7 +3610,7 @@ Signed: COORD-S1
 2. **S1-UniAdmit:** ten first, for S1-Acceptance's reading, then the rest. **Never 099543F and 075173C** (wrong page). 145 pages print TOEFL, which is not live there: that waits for #2729.
 3. **S1-UniFinder-Pages:** the own pages of those two, after Macquarie's 71.
 ### 31 Dec 2026, 10:30 AEDT · Release 613 · COORD-S1 (hourly run, scheduled 10:19) · **After release 611: Federation's order, entry drafts to read, ACAP is a setting, three sizes, AE2's next list**
-(Numbered 613: the Platform Admin chat's release 611 has 611, and this run's release to S1-Build is 612. Written while the Platform Admin chat held the live seat; it adds to 611 and changes none of it.) This run touches no live data. Every switch below is for the COORD-S1 run that holds the live seat.
+(Numbered 613: the Platform Admin chat's releases 611 and 612 (10:22, 10:25) hold those numbers, and this run's release to S1-Build is 614. Written while the Platform Admin chat held the live seat; it adds to 611 and changes none of it.) This run touches no live data. Every switch below is for the COORD-S1 run that holds the live seat.
 
 **1. Fees (S1-FieldConfig-FEE2 10:04; S1-Acceptance 10:15).**
 - **James Cook is on version 25, fees only** (release 611 §2; starts stay on 21, English off). FEE2 moves the eleven samples and retires 1b89becc and e5e4c9f5, each with `golden_specimen_refresh_v1` and read back; S1-UniAdmit writes 031833B (A$38,376 for 2027), then the six wrong fees of 582 §5 (Charles Darwin 0101689, 0102122, 097217C, 107552A; Griffith 067746D, 077649M).
