@@ -720,3 +720,15 @@ Confirmed build 8fd9acd95189 (confirmation 23 at 12:56:23; intended same; COORD 
 - HANDOVER COORD-S1: review 153/154 as AER-only refusal guards independently; S1-Build-2 needs whole multi-span/source-location preservation or approved named-form, no partial fragment. S1-Acceptance proves gates + actual alternative (and existing country-exclusion downstream failure separately). Existing accepted exclusions 483866–68 not replayed. 2 stored reads estimated US$0.001; 0 capture, Firecrawl or AI credits; 0 rows/receipts/admit/switch. Verified native Sheet nine note-only cells (entry G6/J996:K998, AU53 G19, course L6); old values, validation and wrap unchanged.
 
 30 Dec 2026, 14:35:48 AEDT · 116439E, 116451J, 116469K: exact 2027 handbook CRICOS in 56468fb2, b66f2294, ea8cf920 (fields 2cd9026e, text 6f0a6b5f). The shared-address guard rejects the programme-code-prefixed H1; exact rebind rehearsals rolled back. 085612B: 49cde457 proves 106308K and no own current course page was found. Hold all four until valid binding; no data taken from the wrong pages.
+
+### 30 Dec 2026, 14:52:08 AEDT · 085612B 2027 course scope
+
+085612B (OE5) appears in Federation’s two 2027 continuing-student schedules (2025 and pre-2025 commencement cohorts), and is absent from the linked 2027 commencing schedule. Existing course copy 49cde457 shows 106308K. Current international commencement and own course link remain unproved; both stay with Layer 4. The fee schedules alone do not supply a closure decision.
+
+| Official schedule | Cohort | Exact 085612B result |
+|---|---|---|
+| [2027 commencing PDF](https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_commencing_international_student_tuition_fee_schedule.pdf) | 2027 commencers and 2026 continuing | Code absent on the live PDF. Existing stored original 0b09b6cb. |
+| [2027 continuing PDF](https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_continuing_international_student_tuition_fee_schedule_2025commencers.pdf) | 2025 commencers | OE5, 085612B, page 1. |
+| [2027 continuing PDF](https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_continuing_international_student_tuition_fee_schedule_pre2025commencers.pdf) | Pre-2025 commencers | OE5, 085612B, page 1. |
+
+Current bound evidence 49cde457 is another registration (106308K), and the three exact handbook alternatives remain at the shared-address guard. Live scan: 169 active, 63 official-link gaps, 85 fee gaps. No first fill, new capture or change to offer status. Both country-specific entry holds remain independent. The two continuing PDFs are university web references. Pilot returned no stored copies at those URLs.
