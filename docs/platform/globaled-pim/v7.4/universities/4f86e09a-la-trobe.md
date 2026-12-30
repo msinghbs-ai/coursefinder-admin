@@ -817,3 +817,26 @@ Ten own-code international 2027 native sources on 8fd9acd95189, signed jobs `e4c
 | 117332H | `2fb07a7b-8715-4a7d-b6dd-254aa659cde9` | Anytime (2027), preferably aligned with Semester intake |
 
 [Course key dates](https://www.latrobe.edu.au/study/apply/course-key-dates), signed `a581e727` on `c19ed582`, gives year-round graduate-research applications outside scholarships. Its standard closing table is explicitly domestic. The [international FAQ](https://www.latrobe.edu.au/international/applying/how-to-apply) points to that same table and gives a general Allied Health exception; it does not settle named 2027 award scope. Jobs `df3b97c6` and `648c7940`: no named 2027 international deadline in the exact native 077479B or 006277M copies; the matching rendered pages plus 114007A carry the 2026 disclaimer. All three still have blank deadlines on both feeds. Keep those exceptions open for exact scope. Two further native leads (091422B `848cfa08`, 119325B `dbc463ad`) return a retry message with no course identity; no offering conclusion. La Trobe 127/238 dated starts and 0/238 deadlines.
+
+### 30 Dec 2026, 22:00:22 AEDT · La Trobe correction · hold twelve previously proposed handbook link alignments
+
+This supersedes the application-link readiness of the twelve handbook cases at 21:07. Own CRICOS and exact 2027 copy identity remain verified. Signed text `132daef6-2551-459c-a0c0-6ba302d0a7ac` shows each is exit-only or closed to new enrolments. All twelve are still CRICOS-active with blank canonical links, zero 2027 start rows and zero recorded 2027 offer outcomes. Website v3 and Zoho v3 serve the exact public handbook fallback on 12/12, with regulatory totals rather than active 2027 headline offers. Keep reference-link identity separate from a recruitment application link. Refer the exact offering evidence to independent disposition; no archive, flag or consumer write by this lane.
+
+| CRICOS | Exact source copy | Printed status |
+|---|---|---|
+| 043153E | `14413f79-bbf4-44d0-baec-8364a80a6402` | Available only as an exit award |
+| 074418F | `937c904b-bf9d-4e20-96d6-6f493ca26017` | Suspended to new enrolments |
+| 075177K | `bb07ba7a-b515-4d4e-bfd4-4a8abc98dc88` | Discontinued; no new enrolments from 2022 |
+| 079183B | `16eb4e63-662b-4d48-ab7c-d938606a4ba4` | Phasing out; no new enrolments from 2025 |
+| 080518G | `084d2024-5315-4050-9d10-96bc10db853d` | Available only as an exit award |
+| 093383K | `f3268ba3-425d-406e-a1f0-db5efb2cbf05` | Current degree suspension; existing students may complete |
+| 102427B | `70600eed-6dae-43a3-898c-aace502b4f67` | Available only as an exit award |
+| 104736F | `aa319549-f62d-472e-96ee-c419413953d4` | Available only as an exit award |
+| 106757G | `4cf8a548-65e3-4a1a-86cb-af8ad6d35eae` | Available only as an exit award |
+| 106840A | `f04df093-5348-4aec-aa64-1f81e4a47ca8` | Available only as an exit award |
+| 107087K | `89b00367-d2aa-494e-9ea8-a98e49208eb6` | Available only as an exit award |
+| 110602C | `e37233c8-cc3d-45eb-9fb4-21e80901c9b5` | Available only as an exit award |
+
+### 30 Dec 2026, 22:00:22 AEDT · La Trobe description route comparison
+
+Current-build `f2f6de32` completed 11/11 on native data copies; the bound-description proof returns `DESCRIPTION_NO_SECTION` on all eight missing-description candidates. Current course JSON and an approved HTML description section are distinct inputs under the existing route. The 075177K Handbook overview reads, but the course is discontinued and its selected older copy also fails description policy. On **106772H** the existing default bound copy returns `QUOTE_NOT_ON_PAGE`. The exact 2027 public Handbook HTML (copy `c5fe2d61-8a93-4f5b-9fc0-6c5a391f2645`, signed text `aadd9161`, read `842e7a07-925b-4b30-89b0-13385660d87a`) is a non-exit award. In rollback, the governed exact rebind gives `ROW_VERIFIED`, first complete 195 characters kept as 1/3 sentences. In production the old binding `8c680761`, blank description and link, and pending Layer 4 item `62c92fc5` remain. After independent link/binding disposition, recheck the same signed description. No mapping change or committed write.
