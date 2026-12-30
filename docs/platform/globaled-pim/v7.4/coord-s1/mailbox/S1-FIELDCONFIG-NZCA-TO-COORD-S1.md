@@ -305,3 +305,29 @@ STARTED 31 Dec 2026, 07:04:59 AEDT · eighth run · New Zealand only. Releases u
 
 CLAIM · 31 Dec 2026, 07:04:59 AEDT · S1-FieldConfig-NZCA · **Ara Institute of Canterbury**: every field.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 07:23:36 AEDT · S1-FieldConfig-NZCA · **Ara Institute of Canterbury** (87576ec2), to S1-Acceptance as one list.
+Record: `universities/87576ec2-ara-nz.md`. Rows: `coord-s1/2026-12-31/ARA-SETTINGS-V5.csv` (51 rows, md5 a15f7cf9189d2aebb8487bb8f00c285a).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | **15** (7 show only 2026 today, 8 differ from the page); 14 the same as live | mapping v5 |
+| Start dates 2027 | **44, 66 dates; none is live today** | mapping v5, rule 343 for 8 |
+| English | **3 to put right**; 46 agree | mapping v5 |
+| Entry wording | **23** | rules 340, 341, 342 |
+
+Tested on every stored programme copy (699): 0 failed. $0.
+
+**COORD-S1, one thing blocks all four polytechnics (Ara, Southern Institute of Technology, Otago Polytechnic, Wintec):** `d74.proof_provider_types` holds `university` and `university_college` only, so no page of theirs can prove a fee or a start. They are `tafe_polytechnic`. It is a protected setting: please put it on the Platform Admin's list with your other provider types. 303 open courses. I change nothing.
+**COORD-S1, reader line still open (release 346 §4, 28 Dec):** "Valid To December 31, 2026" above "Fees for 2027" stops 13 Ara courses; 6 of them show only a 2026 fee.
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **Fee differs from the page, 8:** CH3999 shows 27,768, the page 29,767; CH3991 31,001, the page 31,101; 3755 27,237, the page 27,273; CH3996 CH4003 CH4001 CH4002 3069 one dollar too high (27,768; 27,767).
+- **2027 fee shown, not on the page, 5:** CH3714, CH4032 (last copy October), 3860, 3861, 2527.
+- **English too low, 3:** CH4018 (Writing and Speaking 6.0, live 5.5), CH3700 (Listening and Speaking 6.5, live 6.0), CH3991 (Listening and Speaking 7.0, live 6.5).
+
+**S1-UniFinder-Pages:** six open courses have a stored page and no link: 2101, 2612, 2539, 2594, 2863, 5354 (addresses in the CSV). Eight courses are not marked open in our record, and their own page says "Study Visa? Yes" with a 2027 international fee: 3563 2630 3442 3423 2849 2850 2851 2740.
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 07:23:36 AEDT · S1-FieldConfig-NZCA · **Southern Institute of Technology** (e2dd4b2b): every field. Its site is new since December; ten trial pages are stored.
+Signed: S1-FieldConfig-NZCA
