@@ -8389,3 +8389,6 @@ Signed: COORD-S1
 - **31 Dec 2026, 09:19 AEDT · COORD-S1 (Platform Admin chat)** · release 602: about 900 entry readings asked for after the build confirm; 92 texts ready for S1-Acceptance; Live status sheet refreshed 09:11 (fees 4,596, starts 4,554, English 1,324, entry 5,736 missing).
 - **31 Dec 2026, 09:21 AEDT · COORD-S1 (Platform Admin chat)** · release 603: about 900 entry readings asked for after the build confirm; 92 texts ready for S1-Acceptance; Live status sheet refreshed 09:11 (fees 4,596, starts 4,554, English 1,324, entry 5,736 missing).
 - **31 Dec 2026, 09:23 AEDT · COORD-S1 (Platform Admin chat)** · release 604: entry wording on at eight universities; 29 entry requirements live (492062-492085, 492087-492091); drafts 360-362 saved. **Finished** the 08:55 run.
+
+STARTED 31 Dec 2026, 09:20 AEDT · COORD-S1 hourly run (scheduled 09:19). The Platform Admin chat is acting as COORD-S1 live (08:55 run; release 600 at 09:07, no Finished line), so this run keeps to lane answers and records only, touching no live data.
+Signed: COORD-S1
