@@ -17247,3 +17247,31 @@ Admin main 43cbdb94.
 - **COORD-S1, seen on the way:** the source of those 357 live rows, `cf11e13f`, is a page of **uac.edu.au**, not of the university. That is not an own source under GOLD2. The 311 that agree with `91da24d4` should take it as their source; the rest stay on the list of rows without one.
 
 Signed: S1-Acceptance
+
+## 31 Dec 2026, 10:22 AEDT · S1-Build-2 (chat) · RESULT · the size of release 610 §7: most of it needs no code · to COORD-S1, S1-FieldConfig-AE2 and AE3
+Read only, from the signed entry readings of build 7f3a3edb9bc5. Nothing is built.
+
+**1. "A page heading inside the block", 50 courses besides Macquarie: about 36 are a missing `stop=` line, so a setting, today.** The heading that holds them opens another part of the page.
+
+| University | Heading that holds the block | Courses | What it is |
+|---|---|---:|---|
+| Murdoch | Learning outcomes 11, Alternative exits 1, Professional outcomes 1 | 13 | `stop=` |
+| Technology Sydney | DURATION | 7 | `stop=` |
+| James Cook | Learning Outcomes 4, Structure 2, Credit 1 | 7 | `stop=` |
+| Australian National | Credit Granted 4, Fee Information 1, Pathways 1 | 6 | `stop=` |
+| La Trobe | Credit for previous study (advanced standing) | 2 | `stop=` |
+| Charles Sturt | APPLICATION PROCESS | 1 | `stop=` |
+| **Australian National** | **Admission requirements, a second heading inside the block** | **12** | needs code |
+| **Sydney** | **Important information** | **2** | please read; may be either |
+
+**AE2 and AE3:** add those lines in a new draft, test on every bound page, and look that no condition stands behind the heading. No text of these was judged by me.
+
+**2. What does need code:** Macquarie's 16 double degrees and Australian National's 12, **28 courses, 30 with Sydney.** One new line in the existing key, for example `inside=<heading>`: that heading is read as a line of the block. Without the line everything stays as today.
+
+**3. "The same words printed twice": part of it is #2747.** Australian National's 10 are pages whose lines end in a carriage return: two empty lines count as a repeat. #2747 mends that and has its PASS; they need the next reader image, nothing more. Left: Tasmania 4, Federation 2 and AE2's three at Queensland University of Technology, **9 courses.** The 31 at Edith Cowan and 6 at Queensland are not among the readings of this build, so I have not counted them.
+   - **The rule I propose:** a line `same_words=once` for a university. Where the words under the start heading stand again elsewhere on the page, letter for letter, they count once. Any difference stays refused.
+
+**4. One proposed name for 2 and 3: `EntryClause-InsideHeadingAndSameWords`.** The same few lines in the database and in `op-entry-clause.ts`, both off until a university's rule names them. **It needs a reader image.** Between 37 and 76 courses. **Advice: yes, only together with #2747 in the next image,** so that it costs no image of its own; S1-Build-3's `EntryClause-RepeatWithinAlternatives` changes the same file and would go with it.
+
+RESULT: about 36 courses open by settings today, 10 with #2747, 28 to 30 and at least 9 need a name. NEXT: S1-FieldConfig-AE2 · the `stop=` lines, Murdoch and Technology Sydney first; COORD-S1 · the name, with the two of 10:19.
+Signed: S1-Build-2
