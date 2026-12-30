@@ -4,6 +4,16 @@
 
 This lists what v3 returns differently from v2, newest first. Fields, columns and actions are only added; ignore what you do not use.
 
+## With release #2722 (date set at the release)
+
+1. **Course fee: the year the student would start, with next year's fee beside it.** This applies to `search`, `course`, `courses`, `sync` and the course CSV. Until now v3 gave the newest fee held, so next year's fee replaced this year's as soon as it was published.
+   - `tuition` holds the fee of the year in force: the year of the course's next start, or, when no start is held, the year it will be in about four months.
+   - `tuition.year_in_force` (new) is that year.
+   - `tuition.next_year` (new) holds the later fee when one is held: `year`, `amount`, `currency`, `basis`, `basis_label`, `annual_amount`, `annual_is_derived`, `source`. Otherwise it is null.
+   - `tuition.year_status` has one new value, `next_year`: only a later fee is held. `year_label` then says so, for example "2028 fee, no 2027 fee held".
+   - `tuition.basis` has one new value, `first_year`: the amount is for the first year only and `annual_amount` is null. Until now these fees said `unspecified`.
+   - The CSV has the same columns; its fee columns follow the same rule. v2 does not change.
+
 ## With release #2714 (date set at the release)
 
 1. **`course` with `edu_country`: a new answer, `not_available`.** `entry.resolution.outcome` can now be `not_available` (`rule` `country_not_available`): the provider says the course is not available to applicants with education from that country. Until now such a course answered `case_by_case`.
