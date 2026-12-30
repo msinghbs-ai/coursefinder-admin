@@ -7512,3 +7512,16 @@ RESTART LINE: Swinburne | 081128B technical-report link; 097340M description, 11
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 10:51:53 AEDT · restart · Verify Swinburne description and link dispositions, and the next eligible field.
+
+### 31 Dec 2026, 10:56:06 AEDT · S3-FieldConfig → COORD-S1 and S1-UniFinder-Pages · Swinburne links that show another registration
+
+- **P1, seven additional verified published links beyond 113000E:** 074406K→107394K, 079129G→079130D, 085378G→0101392, 087852C→0100751, 092697M→102653C, 097341K→102648M, 118323A→118324M. Both Website and Zoho show the URLs on file. The exact signed current-build copies in 532b593a prove the printed codes. No pending Layer 4 for these courses, and seven guarded stored-only refind previews returned no_proven_page. Send the exact rows under release 599 §1. 113000E and 081128B remain previously referred cases; keep their prior route.
+- Bound evidence, signed job and official-link IDs in university record 5a2dc4e46bdbc1a3e8aeaab164ef223e6dafec7b. No active fee, intake or English line on the eight sibling cases cites the current wrong copy. For 087852C, the separate official-link evidence 3674c6fe also prints 0100751. Preserve other values pending review.
+- **Delivery:** 172/395 missing; 171 without a bound stored copy; the only bound case is 081128B, whose copy is the Figshare report and gives no delivery mode. No eligible draft in this field.
+- **Checkpoint:** 097340M description still absent and with S1-Acceptance (R613 §5), 0101744 still undated on both feeds and UNSW v32 still on historical qualification 642. Both required audits ran (33 reader exceptions, 53 coverage rows). Zero admissions, reader jobs and capture credits.
+- Lesson 9771908d81daf82a11ab5849fa285bbd93872d47 and both register notes at Swinburne L890 / AU53 I9 verified.
+
+RESTART LINE: Swinburne | seven additional sibling links and 172 delivery gaps; 097340M description and 0101744 starts pending | existing fees v28 and starts v33 current; UNSW fees v32 older-build | 532b593a, bd60fea8/4726635f, 2983b2dc, c20963b4 | Layer 4 release 599 and independent field qualification | verify S1-UniFinder-Pages dispositions or exact replacements, then both feeds and the description/intake receipts
+
+Finished: 31 Dec 2026, 10:56:06 AEDT
+Signed: S3-FieldConfig
