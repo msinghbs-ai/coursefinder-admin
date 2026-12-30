@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 15:14 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 15:53 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -237,3 +237,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **14:50, 30 Dec.** DONE, never repeat: Victoria 115012G's 26 July start (484622), its link send 91df438a (held, COORD-S1's decision); Curtin 121207A's fee A$42,732 (d4f027fe). Curtin's run 109749b8 is finished. A fee or start held `AUDIENCE_UNREAD:no_page_text` needs a `page_text_v1` reading of the linked copy, then the same send by name.
 
 **15:14, 30 Dec.** DONE, never repeat: the page records of Notre Dame 117078F, 117113H, 116749B, 116101J and Central Queensland 0101879, 0101470 (own code); Victoria 0101340 linked again, still `mismatch`. TONIGHT, on S1-Acceptance's PASS of every dry-run row: I send both fee applies (release 505 §1), Central Queensland with exactly the 38 `codes` of S1-Build-3's 14:44 entry (never 084198G, 095945J), Notre Dame without a cut; S1-Build posts the calls. If I have no run within 20 minutes of the PASS, COORD-S1 sends them: check the log first. DONE by COORD-S1: Victoria 042907J's IELTS 7.0 (484725), 0101340's fee (484727), 115012G's link (484711). `English-NoOverallScore` is named by COORD-S1 for after Friday's image. A Central Queensland re-link goes to the `?audience=INTERNATIONAL` address, never the plain one.
+
+**15:53, 30 Dec.** DONE, never repeat: Victoria 115012G's fee A$19,500 (50bd41cf); Victoria 084111J and 083309C full IELTS (484822, 484820); Deakin's three items (17679344 to 17679346; the decision is a person's). SENT, read the outcome, never repeat while running: e92fedea (ANU 073988B, 078937F, fees, A$47,940 each). Read but not live, all universities, listed in the 15:5x entry §4 and §5: do not run that search again today. Expected tonight: Central Queensland 38, Notre Dame 46 (S1-Build-3 15:46: nothing hangs on Notre Dame's old copies). No Western Australia write while d169ae57 runs. A bare English overall is replaced in one step (withdraw and `admit_now_english_v1` in one block that undoes both if the second fails), only on S1-Acceptance's PASS by name.
