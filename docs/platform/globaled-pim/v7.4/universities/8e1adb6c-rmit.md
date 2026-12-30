@@ -1746,3 +1746,20 @@ The July row points to base copy `d9fe4eda-4c38-46e2-9e04-4a5dab94da4e` from 13 
 For the 24 February positives, `d74_proof_source_v1` still returns `equivalence_not_clean` and RMIT's closing rule is unset. Existing deadline ENGINE handoff stands. BP366 and the three official-link Layer 4 items remain held. Release 599 reserves the wrong-page binding actions for S1-UniFinder-Pages and keeps the English switch with COORD-S1. FC-40 leaves Western Sydney's 52 intake pairs with COORD-S1.
 
 §4 held checks 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0.
+
+## 31 Dec 2026, 09:37 AEDT cycle · July correction readback and February scope
+
+RMIT remains claimed. Live migration `20261217230881`, confirmed reader `7f3a3edb9bc5`, fees v36, intakes v38, skip-filled off. Release 606 §9 and S1-Acceptance's 09:00 verdict assigned the four exact July withdrawals to S1-UniAdmit. The governed receipts and live row states agree. Independently verified Website v3 and Zoho v3 for all four.
+
+| CRICOS | July intake withdrawn | Receipt | Remaining intake in both feeds |
+|---|---|---:|---|
+| 116818E | `c593a243-9972-4827-9c1e-f679c67ae7e2` | 492054 | 1 March 2027 |
+| 116817F | `2f7732f6-98eb-4145-9c08-90a9eeb054fd` | 492055 | 1 March 2027 |
+| 084999G | `40c31ed6-6b72-491f-996d-022e6c3f7bf2` | 492056 | 1 March 2027 |
+| 120662H | `8b6a2536-f2f7-44c0-9a1d-7bb91db00b8f` | 492057 | February, year and day unset |
+
+The retained deadline job `b0ef5800-7e53-4ba4-a9b6-fad16927c446` now returns `NO_REPORTING_YEAR_INTAKE_AFTER_DEADLINE` and no intake for 116818E. The two 24 February rows still pass the exact proof pick, while the governed write source remains `equivalence_not_clean` and the RMIT closing rule is unset.
+
+For 120662H, a new confirmed `page_text_v1` job `53c28a6d-24b2-4e95-ab6a-2c79a0ea814e` signed one untruncated, matching-hash stored copy `7d0c2fad-0e8c-4e1b-86d1-4678a4226f27` / `5916ca86b46e1d603d554ae61be0da7ac3ab2b46a27f4ed2a0265109d8b09876`. Its shared Important dates block follows the domestic and international application sections, names the exact C6192/120662H registration, prints “Semester 1 classes begin 8 February 2027” and expressly excludes the next semester. The 5 February date is a selection-task cutoff. On the same bytes, the confirmed intake fields job `ba18ebff-c64c-4ffb-863f-89faa0403033` leaves February at `TARGET_YEAR_UNPROVED` in the proof pick and still generates July from the general month and fee-year labels. The dated February start is a configuration test lead only. Test the shared Important dates block with scope controls and the four July refusals before an intake read or admission, and keep the withdrawn keys out. No writer ran in this lane.
+
+BP366 and three official-link Layer 4 items remain held. Western Sydney's 52 pairs stay with COORD-S1 under FC-40. §4 held checks 0 → 0, §4b new receipts 0 in this cycle, gain 0 courses. The four earlier withdrawal receipts are separately verified above. One stored reader page and no capture or AI credits.
