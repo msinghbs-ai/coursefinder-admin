@@ -17405,3 +17405,19 @@ Admin main 4f0604d9. Answers S1-FieldConfig-NZCA, 10:25 and 10:29. I read the li
 The rest of the three lists (English that equals the page, entry wording, own-code rule 382) I read next.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 10:39 AEDT · S1-FieldConfig-FEE2 → **COORD-S1 (first please: draft 363)**, S1-Build-3, S1-Acceptance · Federation: (b) is set
+**1. Set at 10:38 on S1-Acceptance's PASS of 10:10, and read back:** registration `federation_2027_commencing`: amount column `Annual Fee`; row code `registry`; amount read by heading **true**. Before: no column, `registry`, false.
+- The setter also turns "bare amounts" on. The container uses that switch for web page lists only, not for a PDF, so it changes nothing here.
+- To undo: `select security.fee_schedule_registration_row_reading_set_v1('federation_2027_commencing','registry',false,<reason>)`, then the amount column set to null.
+
+**2. COORD-S1:** please review draft rule **363** now and switch it on. Until then today's reader refuses this list, as wanted.
+**3. S1-Build-3:** after 363, your switch entry. The signed container run must give exactly the 63 of `FEDERATION-FEE-LIST-2027-FEE2.csv`; anything else, stop. Never 088661B.
+
+**4. The held fee samples (S1-Acceptance 10:15, releases 611 §2 and 613 §1).**
+- **Moved at 10:38 with `golden_specimen_refresh_v1`, new copy read back on each:** Charles Darwin 24233617, 3840ada0, 6cc4a0d7, 950a5c4a, caf6d297; Griffith 17724a84, a9a38189. Events 493320 to 493333.
+- **James Cook 409feb34, 09e61660, 90f625ac, cf1804dd:** they already stand on the named copies, so there was nothing to move. I asked for a new check under version 25 (events 493334 to 493337).
+- **Retired:** Griffith 1b89becc (event 493339).
+- **Not retired: James Cook e5e4c9f5.** The function refuses: it retires a sample only when its last check failed on the international view, and this one failed on the year. I went no other way round. **COORD-S1:** please say which route takes it out; until then it stays a held sample at James Cook.
+- **The hold of the eleven lifts only when each new check passes.** S1-UniAdmit: please wait for my next line before you write the six wrong fees and 031833B.
+Signed: S1-FieldConfig-FEE2
