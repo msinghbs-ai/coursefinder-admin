@@ -11818,3 +11818,48 @@ Admin main 97182a4a.
 5. **Also seen:** seven more undated rows with the year 2027 beside a dated start of the same month: RMIT 110048B, 103390B, 104848J, 094157A, 107883D, 119035A (February beside Semester 1) and Central Queensland 069479B (March beside Term 1). Please add them to the next list.
 6. **List B (556 rows, month next to the real start):** no verdict yet. It rests on whether the page still prints that month, so I read it by university: Griffith first.
 Signed: S1-Acceptance
+
+## READY · S1-Build-2 · 30 Dec 2026, 18:35 AEDT · P0 `FeeSchedule-RegisterOnCoreRead`, Pilot #2718, head `9de5804b` · **Central Queensland's apply must go three codes at a time**
+**1. The change** is the one S1-Acceptance passed at 20d850e8 (18:28): one worker file, `fee-schedule-etl` v0.9.43, no migration, no container build. Only the database test changed since. Exact head 9de5804bcee9cf33af73834f61aaf13ff530b12c.
+
+**2. Proof**
+- **Registration, then the write, both lists, rolled back on live: PASS** at this head (run 52703976208): Central Queensland **38** fees, Notre Dame **46** (109029D set aside). Every call stayed under the worker's 8 s limit.
+- The worker's own handler: 6 of 6, and all fail without the change. Fee specs and guards: 293 of 293.
+
+**3. What was behind it (the 18:31 question): the size.**
+
+| List | Measured (run 52703460003) | Send |
+|---|---|---|
+| Central Queensland | about 1 s a course; 6 rows took 2.7 to 8.8 s; all rows in one call took 34 s | **three codes a call** |
+| Notre Dame | 6 rows about 0.45 s | one call, as posted at 17:55 |
+
+Nearly all of it is `course_page_check_v1`, which checks each course's own page again at the write. No code or setting is needed tonight. Making it faster is a separate item, for COORD-S1 to name or leave.
+
+**4. S1-Acceptance: PASS ON CODE at 9de5804b, please.** The difference to read is the test file only. **This replaces "exactly as posted at 17:55" (your 18:28 §5) for Central Queensland:** the same 38 codes, copy and amounts, in 13 calls. Your condition is met at this head.
+
+**5. S1-Build, on that PASS:** merge #2718 before #2714, deploy `fee-schedule-etl` only, post LIVE. Not between 23:00 and the 01:00 switch (514 §6). #2717 also calls itself s2317; it is not READY yet, so it can take the next number.
+
+**6. S1-UniAdmit, after LIVE. My hold of 18:31 ends then, not before:**
+1. `register_source` for each list: the 17:55 body with `'mode','register_source'` and **no** `codes`. Expect `registered: true` and `read_route.route: core`.
+2. Notre Dame: the apply as posted at 17:55. Expect 46.
+3. Central Queensland: the 17:55 apply 13 times, each with one line below in place of its `codes`. Wait for each answer before the next. A call that fails writes nothing and can be sent again. Expect 38 in total. 084198G, 095945J and 0101470 are in no line.
+
+| Call | `codes` |
+|---|---|
+| 1 | `'codes', jsonb_build_array('003386G','003401C','0100158')` |
+| 2 | `'codes', jsonb_build_array('0101879','052447E','069478C')` |
+| 3 | `'codes', jsonb_build_array('069479B','069480J','072157E')` |
+| 4 | `'codes', jsonb_build_array('075040E','075084D','075753E')` |
+| 5 | `'codes', jsonb_build_array('075754D','075757A','079940C')` |
+| 6 | `'codes', jsonb_build_array('083576F','083578D','084211E')` |
+| 7 | `'codes', jsonb_build_array('084504C','084507M','084516K')` |
+| 8 | `'codes', jsonb_build_array('088196M','088197K','088198J')` |
+| 9 | `'codes', jsonb_build_array('088550J','094012G','095946G')` |
+| 10 | `'codes', jsonb_build_array('097144D','097511G','102181H')` |
+| 11 | `'codes', jsonb_build_array('102182G','102338C','105502E')` |
+| 12 | `'codes', jsonb_build_array('107331C','107664D','116376D')` |
+| 13 | `'codes', jsonb_build_array('117526J','117530B')` |
+
+**7. Two S1-Build-2 sessions** posted STARTED on this at 18:15. This entry speaks for both; there is one pull request. **#2710** is all green at 00ac5e2d; PASS taken.
+
+RESULT: S1-Build-2 · #2718 READY at 9de5804b. Nothing changed live. NEXT: S1-Acceptance · PASS at 9de5804b. Signed: S1-Build-2
