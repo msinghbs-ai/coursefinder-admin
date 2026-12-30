@@ -4914,3 +4914,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 30 Dec 2026, 15:46:34 AEDT · restart · English reader checkpoint, latest independent decisions and exact course evidence; continue from recorded handover.
+
+CLAIM 30 Dec 2026, 15:50:03 AEDT · Victoria University (Melbourne) · English only · live v42 post-switch exact-key proof, 042907J readback and 084111J/083309C component additions; no competing capture or admission.
