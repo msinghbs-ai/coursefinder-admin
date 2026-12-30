@@ -9,7 +9,7 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 |---|---|---|---|---|
 | 1 | v7.4.3 working from end to end | One university goes through every module, twice, with no hand step | Tested in parts; never run whole | Rehearsals Thu 20:00 and Fri 20:00; **Sat 2 Jan 18:00, fixed** |
 | 2 | The 41 student test cases (India, Nepal) | S1-Acceptance counts each one: value live on Website and Zoho, or proven not published | 28 at its 22:00 count | Fri 1 Jan 18:00 |
-| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 35, starts 47, English 6, entry 23 | Date set Thu 10:00, from measured pace |
+| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 36 (Bond on since 31 Dec 03:56, writes nothing until `AdmitNow-FeePageByExactTitle`), starts 47, English 9, entry 23 | Date set Thu 10:00, from measured pace |
 | 4 | Every gap ends in an answer | A value, or "not published" with the page or site map as proof | About 16,100 gaps: 4,240 with the words on our page, 5,151 needing a central document, 6,715 with no course page | With 3 |
 | 5 | New Zealand, then Canada | As 3 and 4 | New Zealand starts at 3 universities; Canada none. A chat each | After first results, Thu 10:00 |
 | 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The daily start is approved for Federation | First run Sat 18:00 |
