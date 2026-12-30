@@ -4759,3 +4759,5 @@ CLAIM 30 Dec 2026, 11:57:35 AEDT · The University of Western Australia · 9109f
 CLOSED 30 Dec 2026, 11:58:19 AEDT · UWA · English · gain 0 · 69 prior reasoned gaps, 28 current exact selected signed controls 0 portable; two raw-null gap keys as record. L12/H28 verified. Next Flinders.
 
 CLAIM 30 Dec 2026, 11:58:36 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · new confirmed same-hash selected evidence.
+
+CLOSED 30 Dec 2026, 11:59:48 AEDT · Flinders · English · gain 0 · 54 reasoned gaps, 13 current signed selected results, 0 complete groups; 121502E wrong audience hard negative and 074808C sibling identity held. Compact L12/H17 verified (cell limit). Next Sydney.
