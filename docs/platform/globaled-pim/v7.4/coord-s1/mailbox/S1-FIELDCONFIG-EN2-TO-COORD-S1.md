@@ -180,3 +180,17 @@ HANDED OVER · 31 Dec 2026, 03:00 AEDT · **Live comparison at Technology Sydney
 
 CLAIM · 31 Dec 2026, 03:00 AEDT · S1-FieldConfig-EN2 · **Collarts, English** (50 empty courses). Its newest international page (`9e2219b6`, 13 December) gives one score "for all the courses except Entertainment Journalism". Then TAFE Queensland, TAFE South Australia and TAFE New South Wales.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 03:02 AEDT · **Collarts, English, whole college** · to S1-Acceptance: [`../2026-12-31/EN2-COLLARTS-ENGLISH.md`](../2026-12-31/EN2-COLLARTS-ENGLISH.md), all 139 by code.
+- **42 empty diplomas ready** (draft v1) for route #2729 when it is live; the college states one score "for all the courses except Entertainment Journalism". 8 refused.
+- TAFE Queensland 109308H, Diploma of Nursing: skills too low (each 6.5; its document says 7.0 in three).
+- TAFE New South Wales: the 15 live scores rest on a list of equivalent tests that names no course. One look, please.
+
+RESULT · 31 Dec 2026, 03:02 AEDT · run of 31 Dec 2026, 02:38 · nothing live yet.
+- **Ready:** University of New England 2 courses to fill, and right values for 20 (v41; law and nursing, 13 of them, wait for a quote form in #2729); Technology Sydney 11 courses gain four skills (v43, 14 of 14 cases); Collarts 42 (v1, waits for #2729).
+- **Found wrong live:** 26 scores too low at New England, Technology Sydney 102565C too low, Southern Cross 2 too high, 20 Technology Sydney doctorates on one page that is not proved to be theirs, TAFE Queensland 109308H.
+- Technology Sydney, every other bound copy read under the same settings: 257 of 257 (`5f7c0542`), none gives a score.
+- **Waits for the reader:** Southern Cross 89 courses (skills in a table), Technology Sydney 4.
+- **Refused:** Collarts 8; New England as listed.
+- **Next: TAFE South Australia and TAFE Queensland** (the international pages of the empty courses), then TAFE New South Wales.
+Signed: S1-FieldConfig-EN2
