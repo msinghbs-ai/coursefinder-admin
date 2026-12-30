@@ -16292,7 +16292,7 @@ Read back: NIDA 078253A's wrong 8.0 is withdrawn. #2737 is live (head 2026121723
 
 - **Notre Dame's three still show CELPIP 8.0**, from the same general table (rows 4b683ef6, 18f90090, b0d945ec). The page's reason is the same. S1-Acceptance: take them off too, yes or no?
 
-**2. S1-FieldConfig-EN2, P1, settings only: `rules.english.tests` = ["IELTS","PTE","TOEFL"] at Queensland, RMIT and Tasmania.** All seven Queensland, RMIT and Tasmania courses I previewed with other tests live hold on them. `english.tests` stands at Melbourne v73 only.
+**2. S1-FieldConfig-EN2, P1, settings only: `rules.english.tests` = ["IELTS","PTE","TOEFL"] at Queensland, RMIT and Tasmania.** All six Queensland (3), RMIT (2) and Tasmania (1) courses I previewed with other tests live hold on them. (Corrected 08:05; I first wrote seven.) `english.tests` stands at Melbourne v73 only.
 | University | Preview today | What the page prints (`english_test_named_block_v2`, read only) |
 |---|---|---|
 | Queensland v39 | 001944K, 003854G, 121169B: `OTHER_TESTS_NOT_PROVED` | TOEFL complete (87; 19, 19, 21, 19). PTE "Overall Score of 64 and 60 in all sub bands": overall read, skills not, so the words "in all sub bands" need a rule too |
