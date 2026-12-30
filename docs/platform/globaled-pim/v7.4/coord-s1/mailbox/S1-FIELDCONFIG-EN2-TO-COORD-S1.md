@@ -194,3 +194,6 @@ RESULT · 31 Dec 2026, 03:02 AEDT · run of 31 Dec 2026, 02:38 · nothing live y
 - **Refused:** Collarts 8; New England as listed.
 - **Next: TAFE South Australia and TAFE Queensland** (the international pages of the empty courses), then TAFE New South Wales.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 03:33 AEDT · fifth run. **CLAIM, in the order of release 566 §3: University of Southern Queensland, English; Alphacrucis, English (skills only, after S3-FieldConfig-EN closed its gaps); the value for `english.own_page_rule_patterns`.** TAFE South Australia and TAFE Queensland after these.
+Signed: S1-FieldConfig-EN2
