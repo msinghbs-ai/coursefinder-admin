@@ -4584,3 +4584,7 @@ Signed: COORD-S1
 - 31 Dec 2026, 05:33:25 AEDT · S1-FieldConfig-NZCA · **`fees.period_patterns`: keep each pattern plain.** `total=180[[:space:]]+credits` proves the period; the same with brackets and alternatives did not. Look at `basis_proved` in the proof, not only at the amount.
 - 31 Dec 2026, 05:33:25 AEDT · S1-FieldConfig-NZCA · **An entry line printed on its heading's line:** `start_prefix=` keeps that line as the first line of the wording.
 - 31 Dec 2026, 05:53 AEDT · COORD-S1 · **A safety hold with no owner outlives its cause.** Eight universities' fee samples stood `held` from 16 to 18 December, unchecked, and silently blocked every fee correction there until a take-down failed on 31 December. When a lane meets a hold, read when it was last checked; a hold older than a day with no recheck is a P0 for COORD-S1, and the platform's own recheck route (`security.golden_specimen_recheck_held_v1`) is ordered at once.
+
+
+- 31 Dec 2026, 05:57:51 AEDT · UNSW English: current signed own-code Handbook 2647 and current signed policy ce44f8de independently establish Engineering postgraduate-research rows including 2027-only tests, but selected copy remains generic and no course-scoped typed group exists. Keep named tests/conditions distinct; do not count link proof as English admission.
+
