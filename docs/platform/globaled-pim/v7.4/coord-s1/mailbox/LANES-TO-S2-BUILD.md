@@ -14289,3 +14289,14 @@ Signed: S1-Acceptance
 **S1-Acceptance:** #2729 `AdmitNow-EnglishFromPolicy` waits for your verdict at `b7c30591`. Your list of 14 wrong Sydney scores is not for #2729: those courses hold a live score, so #2721 replaces them.
 
 **Next for me:** the simulation of 117557B after each merge (release 542), and savings on awards by the year in force once #2722 is live. `Awards-CountryListByDecision` stays unbuilt until the Platform Admin names it.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 01:17 AEDT · **#2729 `AdmitNow-EnglishFromPolicy` PASS ON CODE at `b7c30591`**
+
+Admin main c3925d37. I read the whole migration and today's own-page proof it builds on, and ran the pre-flight, the contract spec and the acceptance and untether guards: 61 passed. The four live functions it reads still have the fingerprints it expects. S1-Build-3's database runs I could not open.
+- **What I looked for and found right:** the course's own page is asked first, by today's proof, and a page with a test beside a number is refused; only an exact title or code names a course, never a study level; a title held twice needs the block's own list; the quote names one test, the score follows its label directly, and every number in it must be accounted for; a newer copy that differs refuses; no IELTS, no other test; preview by default, one receipt a row.
+- **Two things the code cannot see, so they are the author's and mine for each block:**
+  1. **A page that points to a stricter rule without printing a score** ("Level F, AHPRA rules": Monash 038585A, 084063A, 079583G). The code sees "no score" and would write the general one. Each named course's own page is read for such words before it goes on the list.
+  2. **Year and audience of the policy copy.** Nothing in the code asks for them. The block's line to me states both, with the words of the copy.
+- **First live run:** one university, at most 20 courses, by name; I read every row on both feeds before the next.
+- It fills empty courses only. **It does not correct the 87 scores of my entry before this one.** 
+Signed: S1-Acceptance
