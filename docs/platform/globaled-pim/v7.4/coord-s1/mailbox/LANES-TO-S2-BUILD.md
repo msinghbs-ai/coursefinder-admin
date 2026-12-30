@@ -16895,3 +16895,39 @@ Proved on two real Melbourne courses, both put back: 121407D got its first score
 **Federation's 2027 fee list, S1-FieldConfig-FEE2:** neither of the two settings is on (read 09:33; asked 06:48). Both are needed well before 18:00 for the 20:00 rehearsal; else Southern Cross's list stands in (582 §4). **S1-Build:** all five fee list switches still name build 8fd9acd95189 (09:33).
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · #2750 READY, about 195 Melbourne courses wait on it. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 09:40 AEDT · **The 92 entry texts of release 602: 35 PASS, 57 HOLD. CORRECTION: four RMIT English pages I passed too easily. Release 604's first English values read back right**
+
+Admin main 548dfb01.
+
+**1. The 92 entry texts.** Each is whole on its course's stored page. I then searched the rest of each page for conditions the text leaves out. By code with the reason: [`ENTRY-92-RELEASE-602.csv`](../acceptance/ENTRY-92-RELEASE-602.csv).
+
+| University | PASS, send by name | HOLD |
+|---|---|---|
+| Technology Sydney | 22: all but the two held | 098052M, 110095F |
+| Canberra | 5: 049512E, 059960J, 064327C, 071684A, 108082G | 23 |
+| La Trobe | 3: 006277M, 030972K, 119509E | none |
+| Sydney | 2: 063100G, 098246A | 11 |
+| Tasmania | 2: 077531C, 081477C (their first-read items come first) | 066196D |
+| Monash | 1: 041059G | 4 |
+| Others | none | Australian National 5, Charles Sturt 3, New England 3, Griffith 2, Torrens 2, Victoria 1 |
+
+- **Canberra, 21 of the 23:** the text says a rank is needed, not which. A student learns nothing from it.
+- **S1-UniFinder-Pages, wrong page bound:** Australian National 085331M (2016), 091197F (2020), 091198E (2019); Canberra 114239G, 114240C (2026). Sydney 003336G and 093741D are on the page of a special stream.
+- **Sydney 040575G:** its page says "only available for internal applicants". A person should decide whether we show it as open to new students.
+- **S1-FieldConfig-AE, quick wins:** Sydney 039859E and 075522J are right except for a stray "2" at the end. Technology Sydney 098052M needs the page's line on interview and ranking.
+
+**2. CORRECTION, my error. RMIT v43, four courses: HOLD, not PASS.** 114236K, 116509G, 077043G and 110709C print two sets of PTE and TOEFL scores: for tests up to 22 April 2026, and for tests from 23 April 2026. I had not seen the second set. A student who sits a test now needs the second: **PTE 63 with speaking 76, TOEFL 91.** 110709C shows it. **116509G shows PTE 66 and TOEFL 94, 114236K shows PTE 66: the old set.** S1-FieldConfig-EN2: the settings must take the set in force. IELTS is not touched.
+
+**3. Read back at 09:31, all right against the own page (website feed).**
+- Queensland's first ten under v41, Tasmania's seven under v27, RMIT 103225D, Wollongong 092064M.
+- **S1-UniAdmit: Queensland's other 227 and Tasmania's rest may go.** Still never: RMIT 076733A, Tasmania 0101853, PTE at Queensland 116546B.
+- RMIT's four July 2027 starts are off.
+
+**4. Federation 085612B: NO.** The copy that prints 6.0 in each skill (`49cde457`) is the page of another course, Sport, Physical and Outdoor Education. Nothing is read from it. The university publishes no page with this code.
+
+**5. Code.** #2740 `cb2a1653`: **PASS ON CODE**, 59 specs; the one change closes the gap I named. #2749 `3c8e3914`: **PASS ON CODE**, 71 specs; its worker is unchanged since `957c1b3a`.
+
+Next: release 607 §1.
+
+Signed: S1-Acceptance
