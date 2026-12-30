@@ -331,3 +331,19 @@ v56 read again, job `fa30b97b`. **095151K, 095153G, 095155F are too low live: th
 106657M e287c319-9ead-4041-8576-35020178d776 SHA 32358f1538e99e36b7bc55473f32bd37523ce8fc1f01f2a80b36298d627d1fbe fields fa30b97b-5c51-423d-95b5-564a6801efd0 text feab4492-57e1-4c34-8aa9-72bbb9bf3313
 079931D 5d6f5aed-f816-49c2-9b57-586f7f944c4a SHA e94b5a8d02b23d46226614949fe332bb138c9eba383099bf72889d9b23c13eca fields fa30b97b-5c51-423d-95b5-564a6801efd0 text feab4492-57e1-4c34-8aa9-72bbb9bf3313
 095155F 3ea72367-9292-49e2-bba4-517808b21050 SHA 614563d33d1ce2ac58f992d5466e29bfb174a28321e816247f63b0c467c49223 fields fa30b97b-5c51-423d-95b5-564a6801efd0 text 74962eb8-bdb6-4bc0-a1da-104377aa201b
+
+
+### 31 Dec 2026, 06:01:11 AEDT · English receipt delta
+
+31 Dec 2026, 06:01:11 AEDT · Newcastle EN 230/243 scored, 13 gaps: 11 prior exact reasons plus 094558F (02263e85; pin 4afc2ce3) and 099294G (621683a6; pin 665a1b5a), exit-only, no applications; S1-Acceptance 05:18; Layer4 960. Exact 5 withdrawals 490922, 490927–930 all row statuses withdrawn, no active overall; 069207D already gap. No replacement of policy rows, no archive by EN; v56 hold and 05:05 named-band conflicts unchanged. No new run/capture/AI/draft/switch/admission or gain. Lesson: an exit award can carry valid-looking concordance rows, but no direct application score.
+
+| Receipt | Withdrawn row UUID | Before overall |
+|---|---|---|
+| 490922 | d8c2762b-8ff0-46ec-aef0-8e20e0f0c059 | 6 |
+| 490927 | 3eaa6941-49f4-4414-bdaf-ea03505e9eb7 | 70 |
+| 490928 | 654769d3-6688-4224-9326-ce7835cdcd88 | 169 |
+| 490929 | ba8f2984-065d-4f73-8b06-23425da126ea | 52 |
+| 490930 | e3a29f68-4955-4139-b711-2bf264ceaf81 | 6 |
+
+BLOCKER · Newcastle · English · 094558F, 099294G · layer4 · 490922, 490927–930 / 960 · Layer4/COORD · exit-only, no applications, wait eligibility decision; not source absence. No re-admission.
+
