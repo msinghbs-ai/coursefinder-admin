@@ -1073,3 +1073,7 @@ COORD 17:19 §1, S1-Acceptance 17:05 §2 PASS and S1-UniAdmit 17:17: 31 rows on 
 |049961B|484964–484966|Wrong selector accepted withdrawal; exact current source unproved / COORD|
 |006654B|484967–484970|Wrong sibling selector 098522G; source recovery / COORD|
 Keep the eight active CRICOS registrations; absence of confirmed exact replacement is not deregistration or proof that no source exists. No replacement by inference.
+
+### 30 Dec 2026, 17:53:54 AEDT · Delegated wrong-link readback
+
+Five Melbourne clears verified on both feeds (484979–484983): 069664A, 075103F, 080606G, 094863G, 094864G. 053838D still serves the 2026 527CL link. COORD-S1's new signed job 3e5d76de, copy c47ca06a, prints the singleton 009681G, confirming the conflict. Prior separate description referral unchanged. Current signed copy hash `de4367644b9e160dd225e7f6296d8be43453b66ff817a3ed0efedc0d007b4c4b`, build 8fd9acd95189. 065142D still serves the Engineering Management link and remains in its separate review.
