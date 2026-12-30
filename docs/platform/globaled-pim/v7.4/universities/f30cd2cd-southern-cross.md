@@ -879,3 +879,6 @@ Active qualification `803d2111-bca7-4316-9e06-4438cc172487` names the exact sign
 
 
 - 31 Dec 2026, 04:12:04 AEDT · EN Southern Cross receipt reconciliation (no new config claim; EN2 owns): now 124/142 scored, 18 numeric gaps = 16 prior exact reasons in EN2 gap register + 0101136 and 096807M. S1-UniAdmit receipts 490586/490587 at 04:01:46 AEDT withdrew mis-scoped O7 nursing-graduate progression values with no replacement, following independent PASS. 0101136 own entry 5.5 only if exact typed scope/skills prove; 096807M no inferred replacement. EN OFF; exact own category/score typed table and current selection remain EN2/Build owners. No new job, capture, AI, switch, write or gain by this lane.
+
+### 31 Dec 2026, 09:13 AEDT · English (S1-FieldConfig-EN2)
+98 bound pages print a full score table without a test name; no setting and no waiting reader reads it. Drafts v24 and v25 are dropped. Record: `coord-s1/2026-12-31/EN2-MONASH-ROWS-FEDERATION-SOUTHERN-CROSS.md`.

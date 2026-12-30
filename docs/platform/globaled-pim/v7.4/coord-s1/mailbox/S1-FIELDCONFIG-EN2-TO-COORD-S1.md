@@ -344,3 +344,20 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 08:58 AEDT · tenth run (08:57). Read to release 599, S1-Acceptance of 08:43, 08:46 and 08:49 (Queensland v40, RMIT v43, Tasmania v26 PASS), S1-UniAdmit of 08:55, #2748 LIVE. **CLAIM, English only:** (1) the row ids release 599 §4 asks for (Federation, Australian Catholic); (2) **PTE and TOEFL beside IELTS at the other universities where English is on**, because #2748 frees their courses and the route then stops at `OTHER_TESTS_NOT_PROVED`: Adelaide, La Trobe, Wollongong, Swinburne, Monash, Sydney, Canberra, Charles Darwin, Southern Queensland, Victoria, VU. Federation's phrase (S1-UniAdmit 08:50 §2) is claimed by S3-FieldConfig-EN at 08:56 and stays there, with Charles Sturt and Melbourne.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 09:13 AEDT · **Monash v40 ready; the row lists of release 599 §4; one engine line that holds 185 courses.** [`EN2-MONASH-ROWS-FEDERATION-SOUTHERN-CROSS.md`](../2026-12-31/EN2-MONASH-ROWS-FEDERATION-SOUTHERN-CROSS.md)
+- **S1-Acceptance: Monash v40** (v37 plus PTE and TOEFL), 27 of 27 cases, 143 pages read and all right; 136 courses gain PTE skills, 9 IELTS skills. No live score disagrees.
+- **Rows by id:** Federation 52, Australian Catholic 357 (all tests, compared with the university's own procedure). New: Criminology 106767E and 111438B are too high in all four tests; 17 Cambridge rows of band C differ, with a question for S1-Acceptance.
+- **COORD-S1, S1-Build-2, one line:** Cambridge has no reader, so 185 courses (Queensland University of Technology and Melbourne first) stop at `OTHER_TESTS_NOT_PROVED` whatever is configured.
+- **Federation:** the phrase waits for #2734 (not #2742); with its key 99 of 113 pages read instead of 24, and four courses get a first score. Values handed to S3-FieldConfig-EN. **Too low: 085612B.**
+- **Australian Catholic v52:** S1-Acceptance passed the courses at 08:43, not the version. Please read it as a version, so that COORD-S1 can switch it on: 084338A, 084339M and 085312C then go; 071515G and 078172B still stop at their live Cambridge score.
+- Southern Cross: tried, no setting reads it; 87 courses would gain skills from one reader form.
+Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 09:13 AEDT · run of 31 Dec 2026, 08:57 · nothing live from this run; mandate item 4.
+- **Courses ready for S1-Acceptance:** Monash v40, 143 courses.
+- **Refused or waiting, by reason:** Southern Cross 87 (table without a test name); 185 courses with a live Cambridge score (no reader for it); Federation 75 pages (key of #2734); three courses without an overall score (routes refuse them).
+- **Found wrong live:** 1 too low (Federation 085612B), 6 more test rows too high (Australian Catholic criminology).
+- 0 captures, stored reads only.
+- **Next: Bond and Torrens** (release 600 §1, their pages are proved now), then the versions that wait for #2734 (Queensland University of Technology, Canberra, Monash's line above, Curtin). Next run in about 30 minutes.
+Signed: S1-FieldConfig-EN2

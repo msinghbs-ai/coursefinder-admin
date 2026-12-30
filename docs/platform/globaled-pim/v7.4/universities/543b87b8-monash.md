@@ -1351,3 +1351,6 @@ Fresh broad 330/530 held, 200 gaps; strict active all/international 288/530 held
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 v38 tried and dropped: the words the reader takes on 116 pages come from a hidden list of levels and are not printed. v37 stays. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+### 31 Dec 2026, 09:13 AEDT · English (S1-FieldConfig-EN2)
+Draft v40 (v37 plus PTE and TOEFL): 27 of 27 cases, 143 bound pages read, all right. 136 courses gain PTE skills, 9 IELTS skills. v38 and v39 are not used. Record: `coord-s1/2026-12-31/EN2-MONASH-ROWS-FEDERATION-SOUTHERN-CROSS.md`.
