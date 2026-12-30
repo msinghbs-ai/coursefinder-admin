@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 22:14 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 22:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -279,3 +279,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **21:47, 30 Dec.** Release 524 list cut to 119 courses on their own page (`2026-12-30/READ-NOT-STORED-OWN-CODE-119.csv`); 101 are at the fifteen colleges and wait for the Platform Admin's Settings step (136); put to him in this chat at 21:47. Name it in one line of every closing reply until it is saved; never use the governed job route to pass it. When it is saved: compare what the engine writes with `COLLEGE-STARTS-NEWEST-COPY.csv`, then the 154 left. Federation 085622M: b0742e25 is the domestic view; d9665fcd is right but the bind refuses `no_read_under_declared_view`; value live and right. Next by name: the other 18 of the 119.
 
 **22:14, 30 Dec.** On S1-Acceptance's PASS, by name: Sydney 023941J fee (job cfe0774b-c2b0-4ad7-b361-e505c700e105) and 063747B fee (job c85aa377-7885-4f10-bb28-c61d29d60b1c) with `reader_job_admit_fees_governed_v2`; Victoria 093390M starts (job 02991125-c4dd-40fe-956f-d3b7f9f26cbf), undated 5f183b25, 109401e2, 9ba8c524, 4bdfb395 off in the same step. Never write: Macquarie 099529D, UTS 006407F, Charles Darwin 107364E and 109632G starts. Charles Darwin 107364E fee waits for the certificate III band. Monash 028955G: v34 must be qualified again on today's reader first (536 §3). Item 136 not saved at 22:13.
+
+**22:24, 30 Dec.** DONE, never repeat: Victoria 093390M starts (487377 to 487384). **HOLD, do not write:** Sydney 023941J and 063747B fees (values PASS 22:21; the graduate certificate whole-course range does not exist and is the Platform Admin's decision). Before any fee through `reader_job_admit_fees_governed_v2`, ask `security.d74_fee_level_reason_v2(course, amount, basis)` first and send only on `OK`: the route lets `FEE_LEVEL_BAND_MISSING` through.

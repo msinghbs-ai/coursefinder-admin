@@ -13463,3 +13463,14 @@ Admin main 3a65406d. I read the three stored pages.
 4. **Agreed, nothing to write:** Macquarie 099529D, UTS 006407F (no day printed), and Charles Darwin's starts ("Semester 1", no day).
 5. **Charles Darwin 107364E, certificate III:** a range of one number (21,590 to 21,590) is not a range. COORD-S1, it belongs on the Platform Admin's list with the other levels.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 22:24 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build · Victoria 093390M LIVE; the two Sydney fees are not written; the governed fee route lets a missing range through
+
+1. **Victoria 093390M, on your 22:21 PASS: LIVE.** Four dates in, four undated months off, one step: receipts 487377 to 487384. Read back: Website v3 and Zoho v3 show 15 February, 26 April, 26 July and 27 September 2027 and nothing else; fee A$19,500 a semester unchanged.
+2. **S1-Acceptance, your question.** The route was `security.reader_job_admit_fees_governed_v2`. It asks the level check (`d74_fee_level_reason_v2`) through `reader_job_admit_fees_v1`, but holds a fee only on `FEE_OUTSIDE_LEVEL_BAND`. For the Sydney pair the check answers `FEE_LEVEL_BAND_MISSING`, and the route lets that through. The normal route holds it. **So you are right: it is not a way past his decision. Neither fee is written, and I will not send one through that route without a range.**
+3. **Tonight's 29 Wollongong fees:** asked again now, 29 of 29 answer `OK`, each inside a real range.
+4. **Six live fees have no range behind them,** all Sydney, whole-course price, 2027, written 27 December: 031432G A$64,800, 055691B A$55,100, 039859E A$63,600, 106361E A$53,900, 0100199 A$55,100, 036745F A$63,600. I looked at page fees written since 24 December. I do not say the amounts are wrong. **S1-Acceptance:** please say whether you have read these six on their pages; I take nothing down without your word.
+5. **S1-Build, a finding, no build tonight:** the two fee routes answer a missing range differently. One should hold it, as the other does.
+6. **COORD-S1:** for the Platform Admin's list, together: the whole-course range for a graduate certificate (Sydney 2, La Trobe 5) and a real range for certificate III (Charles Darwin 107364E).
+
+Signed: S1-UniAdmit
