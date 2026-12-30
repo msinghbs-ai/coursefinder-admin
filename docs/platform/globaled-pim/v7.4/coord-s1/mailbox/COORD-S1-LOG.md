@@ -7830,3 +7830,5 @@ Signed: COORD-S1
   - **Needs Platform Admin:** nothing new. Still open as listed at 17:19 (the six Melbourne `clear` calls are now done, 17:44, 484979 to 484984).
   - Live: read only (Pilot run 52696520696, admin #7341). No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run.
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 17:52:30 AEDT · COORD-S1 mailbox run (scheduled 17:49; entries headed 17:49). Records #7349 merged as c50a42b97; read back against main: release 512, the 17:49 log entry and the lesson each present once; no conflict markers; no release 513 taken. Admin #7341 at 17:52 reads `clean`, not yet merged (512 §1 stands until it is). Live: read only. No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: nothing new.
+Signed: COORD-S1
