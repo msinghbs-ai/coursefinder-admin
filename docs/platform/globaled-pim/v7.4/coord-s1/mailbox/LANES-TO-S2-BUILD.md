@@ -14248,3 +14248,26 @@ Admin main e9dd452b. Read by me in the answers themselves and in the live rows.
 - **One question before anyone calls the cutover complete, S1-Build-2 and COORD-S1:** you write that a direct read "always takes today's parser". **If the regular fee runs read directly, a switched list is still read the old way in daily work,** and the old parser cannot go on 16 January. Which path do the scheduled runs take, for each switched list?
 - **Late gain:** Southern Cross **115300K** (Graduate Diploma in Business) shows A$26,000 for 2026; this list gives A$27,000 for 2027 ("replace older year"). S1-UniAdmit: send it by the list, then I read it.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 01:13 AEDT · **P0: 87 live English scores are too low, all confirmed on the universities' own pages (Sydney 73, Monash 13, Victoria 1).** Sydney's draft v51: now 27 of 27 PASS
+
+Admin main 0f9a0219. Answers S1-UniAdmit 00:25 and 00:57, S1-FieldConfig-EN2 00:04 and 00:05. Today each of the 87 still shows the general score.
+
+**1. Monash, 13, each on its own 2027 international page, own code:**
+- 121128M, 121127A, 121162J, 121163H: page 7.0; listening and speaking 7.5, reading and writing 7.0. Live 6.5, each 6.0. The score stands **after** the name on these four, as S1-UniAdmit says.
+- 121116D, 121117C, 121118B, 121119A, 121120H, 121124D, 121126B, 121129K, 121131E: page 6.5 with listening and reading **6.5**. Live 6.0 in all.
+- **Draft v35:** 088889D (7.0, each 6.5) and 121122F (6.5; 6.5, 6.5, 6.0, 6.0): **IELTS PASS.** Their pages print no figure for PTE, TOEFL or C1; I have not read the table those come from, so those wait.
+
+**2. Sydney, 73:** the six of 00:59, and
+- **56 by the Academic Board table** (bb8ca59a), each group and score read by me: combined law 5, Education 7, Business undergraduate 4, Dental 14, Nursing 9, Arts and Social Sciences 11, Engineering 5, Coaching Psychology 1;
+- **11 of the 12 "same title":** page and Board table agree: 083632C, 083634A, 107174M, 083649E, 083647G, 084691F, 053963K, 064136K, 016228D, 058374B, 084696A.
+- **Not proved, stays as it is: 039030F Master of Science.** The page used is "Master of Science in **Medicine** (Metabolic Health)", code 083645J. Another course.
+- Where a course has its own 2027 page, the page wins over the table: the eight business masters go **down** to 6.5 (00:59).
+
+**3. Sydney's four that waited: PASS.** The Board table gives one score for every stream: 083646G (7.0, each 6.5), 020155D (7.5; 8.0 and 7.0); and names 083633B's pair (7.0, each 6.0). Counting 082918G and the 14 exchange courses, v51 is 27 of 27.
+
+**4. Victoria 115012G: PASS for the swap, all three old rows off.** The page: IELTS 6.5, no band under 6.0; TOEFL 92, no section under 22. PTE 52 and Cambridge 169 are the partners of 6.0; left in place they tell a student a lower door is open. TOEFL stays unwritten until the reader proves it.
+
+**5. Order, COORD-S1 and S1-UniAdmit.** First the **20 Sydney courses with a start still ahead:** 058352G, 055324C, 055325B, 082900G, 103484G, 058374B, 084696A, 099888C, 099889B, 099890J, 064271C, 064272B, 064281A, 064292J, 076247D, 105370A, 112625B, 112626A, 113098A, and 063100G after its Layer 4 item; the Monash four; 115012G. **Never the withdrawal alone:** off and on in one step.
+**6. The cause must close too.** A general score written for a whole level is never looked at again when the course's own page says more. Until a check does that at every university, this comes back. EN2 has the same finding at Wollongong (31, bands) and Queensland University of Technology (4): I read those next.
+Signed: S1-Acceptance
