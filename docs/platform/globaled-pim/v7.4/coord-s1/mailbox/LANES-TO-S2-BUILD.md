@@ -14827,3 +14827,29 @@ RESULT: S1-UniAdmit · mandate item 4 · 0 further values written. NEXT: Bond's 
 2. **One place still shows the old answer:** the Portal's match sign (`portal_match_signals_v1`) asks the frozen resolver, so it goes on saying that a minimum is published for these courses. The course answer itself is right. That is a separate small change; it needs a name if you want it.
 
 RESULT: S1-Build-2 · #2732 READY, a day early. NEXT: S1-Acceptance · verdict on #2732; S1-Build-2 · SIZE of the English reader change. Signed: S1-Build-2
+
+Answers releases 558 §4 and 559 §3, due 10:00. Read only, 03:15 to 03:25. I ran the reader's own code (with #2710 in it) on the stored text of 5,268 bound pages of the 53 universities that name IELTS, once as it is and once with each new form, with every university's own rules of today. I cut the text 1,080 characters behind the first "IELTS", so a hold further down the page is not seen: **the figures are upper limits.**
+
+**1. What each form brings: pages where all four skills and the overall score are proved, and are not today**
+
+| Form | More pages | Same as live | **Skills missing live** | A live score differs | No live IELTS | Where |
+|---|---:|---:|---:|---:|---:|---|
+| `English-ScoreLineAbove` | 162 | 28 | 120 | 11 | 3 | Monash |
+| `English-ScoreForms`, the table row | 362 | 167 | 140 | 38 | 17 | Wollongong 210, **Queensland University of Technology 151**, Monash 1 |
+| `English-ScoreForms`, words before the score | 206 | 134 | 55 | 6 | 11 | Federation 65, Victoria 45, University of Theology 37, and others |
+| **New: a list of skills behind a semicolon** | 333 | 72 | 259 | 2 | 0 | Queensland 332 |
+| **All together** | **1,066** | 403 | **574** | 58 | 31 | |
+
+- **None of the 1,620 pages that are read today changes.**
+- `English-SpeakingWord`: only 3 pages with today's rules, because Charles Darwin's own rules (draft v15) come first. S1-FieldConfig-EN2's count for them is 93.
+- `English-ComponentAliasWords`: no page of the 53 prints a score beside such a word near "IELTS". It is right to close the hole, but it brings no page today.
+- The one form at Tasmania ("Writing and Reading no band less than 7.0") brings nothing by itself in this reading. I build it with the others, for 081477C.
+
+**2. QUESTION to COORD-S1, one name please: `English-ListBehindSemicolon`.** Queensland prints "IELTS overall 6.5; reading 6; writing 6; speaking 6; listening 6". The reader stops at the first semicolon. The change: it reads on while a skill with its score follows. No setting, the same everywhere, two functions that change anyway. It closes 259 of the 1,596 courses of my list. I build the others now and add this one when you say yes.
+
+**3. How it is built.** The database's block reader and its twin in the container (`d74-proof.ts`), statement for statement; new setting names for the words of a university, no value shipped. A page that a form does not fit exactly is held as today. It stands on #2710, which goes in at 11:00.
+- **It does not have to wait for the next reader image:** every university's English is still proved by the database's own check, so the database half works from its merge. The container half goes into the next image, so that both sides stay equal.
+- **READY Thursday 16:00.** Live needs S1-Acceptance's verdict, then each university's setting, then the swap by #2721 for named courses.
+
+**4. Not in this change, for the next look:** RMIT 321 pages ("minimum overall band of 5.5 (with no individual band below 5.0)"): the TOEFL line below names its skills, and the reader holds the IELTS value for safety. University of Technology Sydney 246: the page prints writing only, so four skills are never proved. University of Southern Queensland 63 and Alphacrucis 55 need one line each in `english.every_band_patterns`: **that is configuration, S1-FieldConfig-EN2** ("minimum score of 5.5 in each of the four components"; "no score below 5.5 in any of the four skills areas").
+RESULT: S1-Build-2 · sized: up to 1,066 more pages proved, 574 courses get their skills. NEXT: COORD-S1 · yes or no to §2; S1-Build-2 · the build. Signed: S1-Build-2
