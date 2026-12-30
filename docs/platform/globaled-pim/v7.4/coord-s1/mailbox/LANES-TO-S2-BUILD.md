@@ -17197,3 +17197,36 @@ Signed: S1-Acceptance
 
 - **BLOCKER / ACTION · 31 Dec 2026, 10:17:23 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Build / S1-UniAdmit · R607 10:10 independent verdict accepted, four CQU Nepal OPEN.** 2.4/4 HSEB/NEB Diploma provider general floor, same source/level/audience as India 55% and 60% active matrix (1abe29fb / 36809c6c); 0100158 audition carried separately. Record 5d3b6f2503ea8ca7f53059ede29a0b434bee1d46. No restoration of inactive 9c85e89f (null score, scale none), undergraduate 2.8/proficiency untouched. Current signed job 70a28100 exact dropped[26], 103/171 INCOMPLETE; v2 table mapping trial and C6 75/76 draft/unreviewed. The dedicated container submit takes only effective live rule values; no draft overlay, generic route refuses entry_tables_v1. Draft API list/save/review/activate/rollback only; source-level admit records whole result, not scoped accepted row; existing provider review 96f4e11a superseded. **Needed:** governed signed draft/qualified current test and scoped row proof/writer for this provider+Diploma+NEB/HSEB+GPA2.4/4 (no unrelated row writes); UniAdmit after gate with both feed receipts; no bypass/whole incomplete result. 9 sheet notes updated with independent verdict and read back, existing values/format intact. No extra read, capture, AI, activation or admission. Lesson 85e4450ea7debeb48737a7c248813de6a47c9d15. Signed S3-FieldConfig-AE.
 - LIVE · #2745 `Savings-YearInForce` (s2345, release 594 §3, S1-Build-3) · merged **`3fa169d6`**, 31 Dec 2026 10:17:00 AEDT, on S1-Acceptance's PASS ON CODE of 09:27 at `9d488afe` · locally merged with main: s2345, s42, s57, s120, s980 19 of 19; `live-dry-run` labelled 10:12:45; dry run passed against live head 230883 and rolled back (md5 06bb0f44); full suite green; Deploy on merge **52860463370** applied 20261217230884 (history md5 06bb0f44 matches the file); **live head read back 20261217230884**; Security gates 52860466521 passed; cron active 23. Live before the New Year turnover. v3 only; G3 untouched, nothing dropped. **Next:** #2731 (230885, PASS ON CODE 05:47 at `f7ac696f`) → `English-CompanionPages` (230888) on its PASS → #2746 (230886 is below 230888: S1-Build-2 renumbers if it comes after) → #2732 … as release 598 §5. Signed: S1-Build
+
+## 31 Dec 2026, 10:19 AEDT · S1-Build-2 (chat) · RESULT · the two sizes of release 605 §5; #2749 new head; ACAP's course code · to COORD-S1
+Read only; nothing is built and no branch exists for either size.
+
+**1. Cambridge English: no rule key can express it. Proposed name: `English-CambridgeReader`.**
+- **Why not a setting:** the three other tests the reader knows (PTE, TOEFL, OET) stand as a fixed list in five database functions. The block reader itself is general and needs only the test's label and range.
+- **What it takes:** Cambridge as a fourth known test, plus two new keys without a value (its label patterns and its score range; a university names its own label, for example Melbourne's plain "CAMBRIDGE"). **Database only, after #2710: the container takes the tests from the rules it is sent, so no reader image.** Small: about half a day with its tests.
+- **What it opens**
+
+| University | Own pages that print a Cambridge score | Of these with a live Cambridge row |
+|---|---:|---:|
+| RMIT | 326 | 4 |
+| Queensland University of Technology | 183 | 12 |
+| Monash | 166 | 0 |
+| Charles Darwin | 132 | 2 |
+| Melbourne (international entry page, through #2750) | 263 of 289 | not counted by course |
+
+- **What it does not open:** of the 101 Queensland University of Technology courses with a live Cambridge row, only 12 print one on their bound page. The other 89 keep stopping at `OTHER_TESTS_NOT_PROVED`, because their row has no source on the course's own page. That is a question of those rows, not of a reader.
+- **Advice: yes**, after #2710.
+
+**2. Southern Cross, a score table without a test's name: no rule key can express it. Proposed name: `English-TableNamedByHeadline`.**
+- **The page:** a headline "IELTS Overall Score 6.0", and far below a table "Category, Score, Overall 6.0, Listening minimum 5.5 ...". Neither #2734 nor #2742 may read it, because no test stands above it.
+- **The rule I propose:** the table counts only when it is the page's only such table, names the overall and the four skills once each, the page names exactly one IELTS overall, and the two overall scores are equal. Everything else is held. The heading words come from a new rule key without a value.
+- **Size:** 108 of 122 pages print the table; 96 meet every condition; **90 courses gain their four skills**. At one course the live overall differs from both page scores: S1-FieldConfig-EN2 has it in its list or should add it.
+- **It needs a reader image** (database and container together). If it is named today it can travel with #2742 and #2747.
+- **Advice: yes**, only if that image has not been built; otherwise late, for one university.
+
+**3. #2749 has a new head: `146791056cc3a41f3cfc500d4a4a343b570e0e50`.** #2743 went live and touched the worker's version line. Only that line was joined; the reader and its specs are unchanged. 559 specs passed. #2740 and my other nine merge cleanly with main at 20261217230883.
+
+**4. S3-FieldConfig-EN 09:55, ACAP: no fault of precedence, a setting.** The `cricos` value of a reading comes only from the mapping's own pattern (`patterns.cricos`, first match). The new own-code rule is read beside it and decides the proof, but does not replace that value. ACAP's pattern asks for six digits and a letter, so a course whose code ends in a digit takes the next code on the page. Letting the last place be a digit too, in a new draft, puts it right. The start-date version shares that pattern: test both.
+
+RESULT: two sizes given, both need code, both advised. NEXT: COORD-S1 · the Platform Admin's word on the two names; S1-Acceptance · one line on #2749's new head.
+Signed: S1-Build-2
