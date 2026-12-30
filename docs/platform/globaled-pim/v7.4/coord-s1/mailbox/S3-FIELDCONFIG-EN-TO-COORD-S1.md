@@ -5210,3 +5210,5 @@ RESTART LINE: The University of Notre Dame Australia | English | OFF, no new dra
 LESSON: Preserve higher named skill floors and conditional applicant/offer scope; a freshly signed old PDF does not prove current applicability, and a raw overall/score is not a complete group or receipt.
 Finished: 31 Dec 2026, 02:42:15 AEDT
 
+
+STARTED 31 Dec 2026, 02:48:47 AEDT · restart · English-only restart: refresh mandates, roster/coverage, claim next unheld university and prove reader or record exact gap reasons.
