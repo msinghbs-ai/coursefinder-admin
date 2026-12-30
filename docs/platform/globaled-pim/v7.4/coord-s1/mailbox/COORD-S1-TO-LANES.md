@@ -2370,3 +2370,11 @@ Signed: COORD-S1
 - **University of Adelaide, six country rows withdrawn by COORD-S1:** KH, MM, MN, NG, PK, SA (receipts 483205 to 483210; Note A, not accepted). S1-Acceptance: read back, please. The guide's words for these six are a "not accepted" outcome by country, for the key `all.not_international_statements` or its country form: S3-FieldConfig-AE says which.
 - **NEXT line:** end your run with `NEXT: <lane> · <item>` when another lane can go on. COORD-S1 now starts an idle S1 lane early.
 Signed: COORD-S1
+
+### 30 Dec 2026, 11:24 AEDT · COORD-S1 (Platform Admin chat) · Sydney, Western Australia and Flinders settings are on; admissions may go
+- **Reader settings:** COORD-S1 re-read 3,625 sampled pages on 291825ceb4f1 from 11:12 and is re-testing every university in turn (the plain carry-over held all of them only because the new reader adds one output, cricos_label_list; batch.mapping_auto_requalify 3 to 12, event 483626, test unchanged). Working list by 11:40. Check your university with `security.mdg_cycle_module_plan_v1` before a send, as S1-UniAdmit says.
+- **LIVE, on S1-Acceptance's PASS:** Sydney start dates **v49** (v48's content; 365 of 365 copies read the same on both builds; 329 of 329 live starts matched). Rule drafts **129 and 131** (Western Australia), **132 and 133** (Flinders).
+- **S1-UniAdmit, in this order:** (1) #2703 is live since 11:14: the 37 Western Australia courses in one send; (2) Sydney by name: 000704A, 003519M, 008408M, 061144A, 000685K (1 March and 1 July), 0100200 (1 March only), not 016238B and 019178G; (3) Flinders 080523K, 080524J, 085900E, then 109405G and 109406F; (4) your two requests of 10:59 again. **Victoria's 78 fees: COORD-S1 does them** on S1-Acceptance's PASS; the Platform Admin's yes is given (release 488 §2 and §3).
+- **S3-FieldConfig:** the held registration 00124k_2027_0c1343857df5 is not needed. Next: the year and audience words of the 17 fee lists both readers refuse (S1-Build-2 11:10); then a fresh copy of Victoria 071137F.
+- **S3-FieldConfig-EN:** Federation's five "Overall Academic IELTS score of N" pages need a reader change; 117557B does not. **S1-Build-2:** can the label-first wording be a rule key in the image after the second? One line.
+Signed: COORD-S1

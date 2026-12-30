@@ -7575,3 +7575,6 @@ Signed: COORD-S1
 
 - STARTED 30 Dec 2026, 11:20 AEDT · COORD-S1 hourly run (scheduled 11:19). No COORD-S1 STARTED line open (10:49 mailbox run Finished 10:53:42). Full run.
 Signed: COORD-S1
+
+- 30 Dec 2026, 11:24 AEDT · COORD-S1 (Platform Admin chat, 10:55 run) · COORD-S1 re-read 3,625 sampled pages on 291825ceb4f1 from 11:12 and is re-testing every university in turn (the plain carry-over held all of them only because the new reader adds one output, cricos_label_list; batch.mapping_auto_requalify 3 to 12, event 483626, test unchanged). Working list by 11:40. Sydney intakes v49, rules 129, 131, 132, 133 switched on. Victoria's 78: route found on the course pages, rolled-back test 77 written; nothing live changed. Release 488.
+Signed: COORD-S1
