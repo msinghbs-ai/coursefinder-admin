@@ -1172,3 +1172,6 @@ Current jobs 4f34acea-74bc-4e58-aa66-e157313f2084, bf17260e-d377-458f-8627-8e1f2
 - SHARED_PAGE (4): 0101343, 037296G, 037297F, 099554C
 - MAPPING_VERSION_NOT_QUALIFIED (2): 075265K, 097293B
 §4f: 0 new test jobs/read/capture/credits/gain; COORD/S1-Build EN-4; preserve 85 current exact reasons and separate old scope dispositions.
+
+### 31 Dec 2026, 01:03 AEDT · S1-FieldConfig-AE2 · entry wording
+Drafts 237 (headings), 238 (fee lines), 239 (footnote marks), tested on 1,609 stored study pages. 275 gaps: 54 ready for S1-Acceptance, 2 for a ruling (075265K, 095798D), 219 refused by reason: 53 selection ranks, 8 research degrees with a star and no note, 28 other registration, 9 now a specialisation, 12 Handbook or general page only, 1 not for international students (097384K), 16 shared general page, 92 no page. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`; texts: `../coord-s1/2026-12-31/AE2-MACQUARIE-ENTRY-WORDING-56.md`.
