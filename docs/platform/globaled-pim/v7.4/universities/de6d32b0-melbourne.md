@@ -1058,3 +1058,18 @@ COORD-S1 17:19 §2. The newest successful signed fields read per stored Melbourn
 | 079645K | mr-phildsc / 9c47d3d4 / a69dd36f and its 2027 successor c19ff6bd / e36a58d5 both print 061955K. Neither feed exposes an official link. |
 
 Zero paid captures, admissions or catalogue changes. Public archive findings should be kept for catalogue reconciliation, with no closure inference.
+
+
+### 30 Dec 2026, 17:51:51 AEDT · English — exact Melbourne wrong-selector withdrawals verified
+COORD 17:19 §1, S1-Acceptance 17:05 §2 PASS and S1-UniAdmit 17:17: 31 rows on eight still-active courses withdrawn, receipts 484940–484970. Independent live canonical and Website/Zoho v3 empty English arrays for all eight; 098522G, 098523G, 092763F retain four rows each (IELTS7, PTE72, TOEFL91, CAE178). No correct current exact replacement proved; 286/438 scored, 152 gaps (previous 144 + 8). No lane write; reversible exact governed receipts.
+| CRICOS | Receipts | Gap reason / owner |
+|---|---|---|
+|053838D|484940–484943|Wrong sibling selector 009681G; no exact current replacement; source recovery / COORD|
+|069664A|484944–484947|Wrong sibling 098523G; source recovery / COORD|
+|075103F|484948–484951|Wrong sibling 098522G; source recovery / COORD|
+|080606G|484952–484955|Wrong sibling 092763F; source recovery / COORD|
+|094864G|484956–484959|Wrong sibling 098522G; source recovery / COORD|
+|094863G|484960–484963|Wrong sibling 098523G; source recovery / COORD|
+|049961B|484964–484966|Wrong selector accepted withdrawal; exact current source unproved / COORD|
+|006654B|484967–484970|Wrong sibling selector 098522G; source recovery / COORD|
+Keep the eight active CRICOS registrations; absence of confirmed exact replacement is not deregistration or proof that no source exists. No replacement by inference.
