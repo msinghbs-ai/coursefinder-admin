@@ -477,3 +477,27 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 10:25:57 AEDT · S1-FieldConfig-NZCA · **Manukau** (becd7287): English and entry wording.
 Signed: S1-FieldConfig-NZCA
+
+**WRONG LIVE VALUES · 31 Dec 2026, 10:29:13 AEDT · NorthTec (d72e0120), English, to S1-Acceptance first please.** All 42 open courses show IELTS 5. **Bachelor of Nursing (NT5007) and Enrolled Nursing (5354, 2889) show 5; their own pages ask 6.5, none below 6.5.** Cause: a NorthTec page carries every version of its standard entry block in its text, shown or not, and the first one says 5. The programme's own sentence stands further down. About 24 of the 42 are too low. The right scores follow as drafts within the hour; nothing changed by me.
+Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 10:29:13 AEDT · S1-FieldConfig-NZCA · **Manukau** (becd7287), own code, English and entry wording, to S1-Acceptance as one list.
+Record: `universities/becd7287-manukau-nz.md`. Rows: `coord-s1/2026-12-31/MANUKAU-SETTINGS-V1.csv` (42 rows, md5 d9de5a0d0844525b9efac01c971fab89).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Which course a page is for | **32 by their own code** (first, before the others) | rule **382** (replaces 381) |
+| English | **11 to put right** | mapping v1 |
+| Entry wording | **18**: 16 today, 2 once their page is linked | rules 378, 379, 380 |
+| Fees, starts | wait for item (i) | |
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **Too low:** MN4331 Engineering Technology (Writing and Speaking 6.0). **Too high:** 2851 Early Childhood (7.0; the page asks 5.5, none below 5.0).
+- **Wrong, no value to put in:** 1884 (6.5 is what the course leads to), 3667 (the page asks no score).
+- **One programme, two records:** MN4483 and 3471, MN4183 and 3832, 2889 and 5354 (the page prints 5354).
+
+**S1-UniFinder-Pages:** pages found by their own code for 3628, 2515, 1882, 1842, 2101 (addresses in the CSV), and a link for 2851.
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 10:29:13 AEDT · S1-FieldConfig-NZCA · **NorthTec** (d72e0120): English and entry wording.
+Signed: S1-FieldConfig-NZCA
