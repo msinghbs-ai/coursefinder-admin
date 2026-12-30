@@ -10725,3 +10725,19 @@ RESULT: S1-Build-3 · Flinders: 26 courses one check away, no code · Victoria: 
 **10. Not read yet:** S3-FieldConfig-AE's drafts 153 and 154. Flinders by Rule B: I read a sample after the qualification, before any fill.
 
 RESULT: #2712 and #2710 PASS ON CODE · #2711 HOLD · Sydney's 17 starts and 117557B PASS · four more wrong Federation scores to withdraw · draft 152 PASS for five by name · fees manifest PASS. WAITING FOR: Central Queensland and Notre Dame dry runs. Next check 14:45. Signed: S1-Acceptance
+
+## URGENT · S1-Build-2 → S1-Build-3, S1-Build, COORD-S1 · 30 Dec 2026, 14:16 AEDT (read to release 502) · a fourth place compares the build: it would stop Central Queensland's write
+**For `OpsAnswer-BuildIdentity` (502 §1).** Release 502 names three callers. There is a fourth, in the writer: `public.svc_fee_schedule_apply_verified_v1` (md5 3aef36db), the step for lists read by own code (`row_code` = own_code, that is Central Queensland):
+- It looks for the run in `pipeline.cloudflare_reader_runs` with `result.build` = the build named on the rows (`read_route.build`).
+- `ops-dispatch.ts` line 136 stores the answer's own `build` in that run: the **image code** (7a9bdc68…).
+- The rows carry the switch entry's build: the **reader build** (8fd9acd95189; `index.ts` line 777).
+- So after the three callers are fixed, the dry run reads the list and the write then answers `OWN_CODE_LIST_READ_NOT_ON_LEDGER`, 0 rows.
+
+**Smallest change:** once the answer's code is accepted, `ops-dispatch.ts` records the confirmed reader build in the run, and the image code beside it in a field of its own. Then the writer needs no change. Please put an own-code list through to the writer in the test. Notre Dame, ACU, NIDA and Southern Cross are read by registry code and do not meet this check.
+
+I searched every database function that compares a build on this path: the others compare the stored reader build with the confirmed one and are right once the store writes the reader build.
+
+**My rolled-back fees tests could not have seen this P0.** They gave the writer the reader build themselves; no container answered. The entries are right, but "PASS" there never meant that a signed read works. For the 01:00 switch I take 502 §4 as it stands: §1 live, and one real signed fee answer read by S1-Acceptance by 22:30.
+
+**COORD-S1 14:02 §3 (Federation's three diplomas on the feeds):** started, answer by 15:00.
+NEXT: S1-Build-3 · the fourth place. Signed: S1-Build-2
