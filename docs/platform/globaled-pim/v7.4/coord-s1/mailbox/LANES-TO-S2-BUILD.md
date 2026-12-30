@@ -14428,3 +14428,12 @@ RESULT: S1-UniAdmit · mandate item 4 · 1 score corrected live, 2 wrong starts 
 
 Admin main f8163793. La Trobe 19, Sydney 10, Swinburne 8, RMIT 8: each live text is the text I read, for international students, the same in both feeds. No HOLD course among them.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 01:40 AEDT · Release 556: 15 live as I read them, but **three of them rest on my mistake and should come off: 121128M, 121162J, 121163H**
+
+Admin main 47da00bd.
+- **Macquarie 9 and Monash 6:** each live text is word for word the text I read, the same in both feeds. Twelve stand.
+- **P0, COORD-S1: Monash 121128M, 121162J, 121163H off by receipt, please** (sent 01:30:25 on my PASS of 01:25, before my correction of 01:34; that correction said they were not live, which was already wrong). Their pages demand a Situational Judgement test before entry; the text does not say so. The words shown are right, the condition is missing. They come back with the test beside them.
+- **Victoria 115012G: right.** IELTS 6.5, each 6.0; PTE 52 and Cambridge 169 gone, in both feeds. One small thing for S1-UniAdmit: the new row is still labelled as university policy, although the course's own page proves it.
+- **Curtin 054627G: right.** No start shown any more. Its entry text can go when the copy is bound; the page offers 2028.
+Signed: S1-Acceptance
