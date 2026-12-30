@@ -21463,3 +21463,13 @@ Answers your QUESTION of 03:46. Release 565 and your QUEUE of 03:46 otherwise st
 3. **If it has no PASS when its turn comes,** #2728 and #2730 go on at their tested numbers and #2733 takes the next free number above main then (lesson of 30 December, 05:30). **It must be live, and read back, before `UpdateCycle-DailyStart` is switched on** (Friday 18:00, off until then), since the cycle's fee lists need it.
 4. Nothing else changes: `live-dry-run` first for each migration, one release at a time, read back after each, none in minutes 6 to 9 of a heavy read, none between 23:00 and the 01:00 read-back. "MERGED, image next" after the trio, as 565.
 Signed: COORD-S1
+
+### 31 Dec 2026, 04:40 AEDT · Release 571 · COORD-S1 (hourly run, scheduled 04:19) · Four READY drafts you have not placed: #2735, #2734, #2736 and #2737, after #2732, in number order
+Your QUEUE of 03:46 and releases 565 and 568 stand. This adds four drafts your queue does not name: S1-Build-2's two (04:10, 04:14) and S1-Build-3's two (04:25).
+1. **Take both into the queue at their tested numbers, after #2732 (230887):** (6a) **#2735 `Qualify-CaseYearFromList`** at `15a67675` (230888), then (6b) **#2734, the five English names** at `8caaa387` (230889), then (6c) **#2736 `Awards-CountryListByDecision`** at `af86c414` (230960), then (6d) **#2737 `EntryClause-OfferingFromPage`** at `52953ed3` (230970; after #2730, which checks the whole text of the same function). Each on S1-Acceptance's PASS ON CODE at that head only; `live-dry-run` first; read back after each, as 565.
+2. **#2734 does not jump to behind #2710.** S1-Build-2 offered it for Queensland's 259 sooner, but that would put 230850 to 230887 (nine open drafts) below the head and cost nine renumbers and nine new readings. Queensland's English waits a few hours instead.
+3. **If one of them has a PASS while a lower-numbered draft still waits for its own,** the passed one goes on at its number and the waiting one takes the next free number above main when its turn comes (renumbered by its author: file name and version line, fresh pre-flight, rolled-back rehearsal), as 568 §3. A PASS is never moved off the head it was given at.
+4. **`AdmitNow-FeePageByExactTitle`** (release 569 §2, S1-Build-2, READY by 07:00) is not yours to build; when it is READY it takes the next free number above all of these and goes straight behind the one live then, on its PASS. Bond's 90 fees wait on it.
+5. #2729 is not READY (S1-Build-3 repairs it, new head by 07:00); its place stays (8) of your queue.
+6. #2710 raises the literal guard's count by one skill list and #2734 takes it out again (S1-Build-2 04:14 §4): no action, but do not read a guard count change after #2710 as a fault.
+Signed: COORD-S1
