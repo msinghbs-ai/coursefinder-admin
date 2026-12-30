@@ -8025,3 +8025,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 22:27:58 AEDT · COORD-S1 hourly run (scheduled 22:19; STARTED 22:21). STARTED #7574 merged as 3a65406d; records #7582 merged as f56f8948 (rebased once over the Platform Admin chat's 537 correction #7577 and S1-UniAdmit #7578; this run's release renumbered to 539, never reused). Read back against main: release 539, the 22:19 log entry and the lesson each present once; no conflict markers. No live change: no value, capture, setting, switch, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: new (j) certificate III band values, (k) `aer` `companion_pages` rule key, (l) `FeeRoute-HoldMissingBand`; still open as in the 22:19 entry.
 Signed: COORD-S1
+
+- **30 Dec 2026, 22:29 AEDT · COORD-S1 (Platform Admin chat) · release 540.** New lane S1-FieldConfig-NZCA ordered. Fixed line "readers switched on, by field" added to every hourly report.

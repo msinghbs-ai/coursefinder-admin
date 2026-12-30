@@ -2880,3 +2880,10 @@ Signed: COORD-S1
 **5. Melbourne's 16 entry clauses (S1-Acceptance 21:48 §4):** `aer` has no `companion_pages` rule key (only fees and intakes have one; read 22:24). Configuration cannot express it, so one line goes to the Platform Admin (RULE 0 §4); no branch, the 16 stay unwritten.
 **6. Left to the Platform Admin chat, which holds Charles Sturt and Central Queensland (release 530 §1):** Charles Sturt's nine entry texts PASSED at 22:02; Charles Sturt English v28 and its qualification on 8fd9acd95189 (S3-FieldConfig-EN 22:02); Central Queensland 117530B's own PTE and TOEFL parts, with v40 kept off; Central Queensland's 22 capture proposals (S3-FieldConfig-AE 21:53). Release 537's order by cause stands for every lane.
 Signed: COORD-S1
+
+### 30 Dec 2026, 22:29 AEDT · Release 540 · COORD-S1 (Platform Admin chat, his words 22:26) · New Zealand and Canada get their own lane
+Platform Admin 22:26: "I have been requesting you for like over a week or start of the month to get the seperate chats and to get reader and configurtsion done for all au 53 unis and since last week to expand to across nz and ca and now you are telling me."
+- New lane **S1-FieldConfig-NZCA**, order `S1-FIELDCONFIG-NZCA-STANDING-ORDER.md`. It starts when he opens the chat.
+- **S1-Acceptance:** its drafts come after the 41 test cases and Australia's groups.
+- **Fault recorded against COORD-S1:** the 21 December university board already showed the entry reader off at 53 of 53; on 25 December he was told every university would get every field; neither was carried into the hourly report as "readers switched on, by field". From now every hourly report states that count for fee, start, English and entry, and says it when it does not move.
+Signed: COORD-S1
