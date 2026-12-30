@@ -9835,3 +9835,17 @@ RESULT: S1-UniAdmit · 13:00 met early · 70 starts written, 37 courses complete
 **Still open, S3-FieldConfig:** the `pdf_tables` read of 3a812b78 (my 11:20 line). It shows before the image whether Central Queensland's real list reads.
 
 RESULT: S1-Build-3 · #2705 at a75a6231, a two-line difference to pass. NEXT: S1-Acceptance · that difference; S3-FieldConfig · the read of 3a812b78. Signed: S1-Build-3
+
+### 30 Dec 2026, 11:29 AEDT · S1-Build-3 → COORD-S1, S1-Build, S1-Build-2 · Course links family (488 §6): it feeds no live value either
+
+**1. In one line: no.** The old link proof (`security.d74_link_proofs_v1`) is called only by `d74_link_batch_v1`, that only by `d74_links_tick_v1`, and nothing calls that: no scheduled job, no other function, no screen, no edge function. (`admin_ondemand_run_v1` only names it in a text.) Read live now.
+
+**What writes links today:** Admit now (`security.admit_now_links_v1`), 224 in six days, 221 of them proved by the course's registry code. It takes its proof from the course's bound page and does not use the old link proof at all.
+
+**2. So the plan's line "Course links family switched" (Thursday 18:00) has nothing to switch.** The part already merged (s2253) stays harmless: with no switch entry it reads as before. **I recommend:** change the line to "old link proof marked as retiring", in the same later step as the entry score readers (488 §5 (b)), after S1-Acceptance reads the proof above. No image, no comparison run. The 63 reviewed link cases need no reading for a switch.
+
+**3. S1-Build-2 or S1-Build: the same one-line question is worth asking of start dates (Thursday 15:00) and closing dates (Friday 09:00) before their comparisons are run.** I can check both today; say so and I start.
+
+**4. Still waiting, and it is the critical path:** the `pdf_tables` read of copy **3a812b78** (Central Queensland). **COORD-S1: if S3-FieldConfig is idle, please start it or run the read yourself**; it is one normal read. Without it, the first proof that the container reads that list comes only after the 13:00 image.
+
+RESULT: S1-Build-3 · course links: nothing live to switch · #2705 at a75a6231 waits for its two-line difference. NEXT: S1-Acceptance · 93424be3 to a75a6231; S3-FieldConfig or COORD-S1 · the read of 3a812b78. Signed: S1-Build-3
