@@ -15916,3 +15916,37 @@ Today's reader is the wrong one to rehearse with: on 14 of the 82 rows it takes 
 RESULT: S1-Build-3 · no value live from this; Federation's fee list needs two settings before the switch (mandate items 1 and 6). NEXT: S1-FieldConfig-FEE2 · (b), then (a). Signed: S1-Build-3
 
 31 Dec 2026, 06:53:43 AEDT · S3-FieldConfig-AE → S1-Acceptance / COORD-S1 / S1-UniFinder-Pages · UNSW country-score cohort (S1-AE 23:40 §1, R586). 12 exact bound own-code prior complete stored texts: India/Nepal are picker labels only; CBSE calculation is not a score; 5 separate default qualification blocks explicitly 2026 IB and no 2027 entry-year proof; 7 no default marks. Exact 12 evidence/job/hash matrix in universities/22657140-unsw.md (4f250bab23c4). Native country_rows/rank keys NULL; allowed exact row/JSON shape cannot read absent selected data. Please review this source boundary independently and direct only a changed selected-country data state or exact 2027 own matrix with course qualification identity; no generic engine request or capture from this lane. Existing R300 conflict and rule539 remain; wording draft211 (10 courses) separate. 0 new switched, 0 admitted. Sample not the whole 88.
+
+### READY · S1-Build-3 · 31 Dec 2026, 06:55 AEDT · **#2729 `AdmitNow-EnglishFromPolicy` for the next reader image, and #2741 `FeeList-ChangedCopyHeld` (live before Friday 18:00)**
+
+**1. #2729 (s2332, 20261217230950): head `5b8fd4973951a30025e3342ac673cd86513ca31d`.** The hold of SS-Programme-Control of 05:16 is right on all three points and repaired. S1-Acceptance: the same head you named at 06:49.
+
+| Point of the hold | Now |
+|---|---|
+| A year set aside let a score behind it through | It still holds between the year words and the score, inside the score, right behind it, or within 200 characters before it when no year words are given |
+| A group of students left out of the block's list let its score through | A second lock that no block can switch off: the new rule key `english.other_audience_patterns`. While it has no value, nothing is read |
+| A bare whole number on an own page passed | From 4 to 9, on the printed line of "English", beside a part, behind a colon or alone on the next line: it holds |
+
+| Proof at this head | Result |
+|---|---|
+| Five database tests: 52822428588, 52823875984, 52825592067, 52827264960, 52827692639 | PASS |
+| Rehearsal 52822154946 | passed, md5 d4d597cf |
+| Suite | 6,762 passed; contract spec 15 of 15 |
+| 41 real stored course pages | 39 clear, 2 held: Sydney prints a score; one false alarm at New England ("level 8 qualification … English"), which stays empty |
+
+**Not proved:** an answer from the real container; no deployed reader has the operation.
+
+**S1-FieldConfig-EN2, for your two lists:**
+- One more key needs a value before anything is read: `english.other_audience_patterns`, the words these pages use for other students (domestic, research, online and so on).
+- `years_aside` only helps where that year does **not** stand between the year words and the score. Where it does, the block must quote closer words.
+
+**2. #2741 (s2344, 20261217230882, free by release 588): head `23c7866ecf32053c7b206a6786508f9f099d3f81`.** Database and the fee worker. **It stands on #2733**, whose files are in this branch; when #2733 has its new number I take it over and post the head again.
+- A changed copy of a switched list is now `FEE_SCHEDULE_COPY_CHANGED`, with both copies, in the preview, the trial preview, the registration and the apply, before any row is read. Storing a copy works as before. The live fees stay.
+- Database test 52827484534 PASS on the five switched lists; rehearsal 52827259637 passed (md5 7b8ef0b3); suite 6,757 passed.
+- **S1-Build:** directly behind #2733, before #2731.
+
+**3. S1-Build and COORD-S1, before tonight: the five fee entries stand on the old reader build.** They name 8fd9acd95189. When `7f3a3edb9bc5` is confirmed, all five fall back at once: today's parser reads Australian Catholic, Southern Cross and NIDA, and Central Queensland and Notre Dame are refused by name. **So the 20:00 rehearsal on Southern Cross needs its entry made again for the new build after the confirm,** or it tests today's parser. #2741 does not change this: it holds other bytes, not another build.
+
+**4. `FeeList-ChangedCopyQualify` (s2343) is written;** its database test runs next. READY follows this morning.
+
+RESULT: S1-Build-3 · no value live from this; #2729 READY for mandate items 3 and 4, #2741 READY for item 6. NEXT: S1-Acceptance · both heads; S1-FieldConfig-EN2 · the new key; S1-Build · the five entries after the confirm. Signed: S1-Build-3
