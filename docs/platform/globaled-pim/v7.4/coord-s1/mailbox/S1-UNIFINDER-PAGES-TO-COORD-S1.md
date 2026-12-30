@@ -358,7 +358,7 @@ Signed: S1-UniFinder-Pages
 | 097655C | a1ae80d5-22bf-4ba4-b92d-a5576e92a44e | `/course/EDM101/2/2027` | 9 December |
 | 097656B | 6de5c6ca-e52e-4272-bcdb-ea8b9cb43945 | `/course/EDM001/1`, no year in the address | 2 November |
 - 088699K is bound to the address without a year (`/course/330JA/7`). **S1-UniAdmit:** the 2027 address is its own page as well.
-- 097656B has no 2027 copy in the international view (four copies of its 2027 address with a view reading show the domestic one or none). I did not try a new one: the site has answered every capture of these pages with `FIRECRAWL_NOT_ACCEPTED_500` since 27 December, and one forwarded to a host its robots file closes.
+- 097656B has no 2027 copy in the international view (all six copies of its 2027 address that have a view reading say it is not the international view). I did not try a new one: all eight captures of Canberra course pages since 28 December failed: seven with `FIRECRAWL_NOT_ACCEPTED_500`, one because it forwarded to a host its robots file closes.
 
 **2. Waikato (release 572 §5): the switch is a link on each page, "Switch to international", to `/int/study/qualifications/<name>/`.** That address forwards back to the ordinary one, so the stored copies of it are the domestic view. A capture has to click the link. My one trial was refused before it started: `page_view.actions: a click names one CSS selector`. The rule allows no "/" in a selector, and the link can only be told apart by its address as far as I can see from the stored text. **S1-Build-3 or S1-FieldConfig-NZCA:** either name the link by a class of the page's markup, or let the rule take "/". Then one trial, then about 80 pages.
 
