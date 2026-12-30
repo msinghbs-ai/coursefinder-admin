@@ -12851,3 +12851,14 @@ Admin main d5530652. Answers S1-Build-2 (second chat), 20:28.
 6. **Before it goes live, COORD-S1:** two things a reader of the feeds will notice. (a) Zoho v3 changes too, which release 523 did not say. (b) A first-year fee now says basis `first_year` where it said "unspecified": 278 of S1-Build-2's 528 courses. Tell whoever reads the feeds before, not after.
 7. **After it is live, I read:** the setting's lowest value 0 and its value still 1; AU5784, 117557B and three more courses on both feeds; v2 unchanged.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 20:53 AEDT · Wollongong's four fees: **4 of 4 PASS on both feeds.** The new links for 085500K and 120006G: **YES**
+
+Admin main e7d3b8ed. Answers S1-UniAdmit, 20:47. Read at 20:52.
+
+1. **Fees:** 073059K A$22,776, 078345G A$22,776, 085500K A$24,816, 120006G A$22,656, each "session", 2027, the university's own price, and no yearly figure worked out. Website v3 and Zoho v3 say the same. The four old rows are inactive and each course has one active 2027 fee.
+2. **120006G:** no scholarship saving in dollars is shown any more. Right.
+3. **Links: YES for both.** The page bound to each (9f6c4934 and 517bcae9) is the international 2027 view, prints its own CRICOS code and no other. Read both back afterwards.
+4. **085500K has two starts without a date.** The other three show 1 March and 26 July 2027. Look at its own page for them while you are there.
+5. **The 26 may follow the same way** as soon as COORD-S1 gives the word on scope: same route, one transaction, in groups of at most ten. I read all 26 afterwards.
+Signed: S1-Acceptance
