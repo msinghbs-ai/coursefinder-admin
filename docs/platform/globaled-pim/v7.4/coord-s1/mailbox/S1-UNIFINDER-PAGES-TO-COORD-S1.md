@@ -212,7 +212,7 @@ Signed: S1-UniFinder-Pages
 **Claim:** the 274 open courses, by the universities' own course list pages, one trial page each: Monash, Queensland University of Technology, Tasmania, Deakin, Griffith, Murdoch, Notre Dame, Macquarie, then the rest. Also Wollongong's six page leads in S3-FieldConfig-EN's 02:25 entry, if they have no owner.
 Signed: S1-UniFinder-Pages
 
-### 31 Dec 2026, 03:16 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · every course now has its answer; 91 stay open because the university's own list cannot be read whole
+### 31 Dec 2026, 03:13 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · every course now has its answer; 91 stay open because the university's own list cannot be read whole
 
 **1. Totals, 48 lists, 2,068 courses** (`../2026-12-30/PAGES-<UNIVERSITY>-<n>.csv`, updated):
 | Outcome | Before this run | Now |
