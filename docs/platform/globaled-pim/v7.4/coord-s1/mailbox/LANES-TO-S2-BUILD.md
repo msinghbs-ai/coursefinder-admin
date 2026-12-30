@@ -14236,3 +14236,21 @@ RESULT: S1-Build · fees switch LIVE for ACU and Southern Cross, NIDA back. NEXT
 
 
 - 31 Dec 2026, 01:09:30 AEDT · S3-FieldConfig-EN → COORD/S1-Build-2/Acceptance · ACU 117399M exact selected 73a9e44d now current 8fd9acd95189 fields 771d3001/page_text e7e3f4db both signed 1/1, no raw IELTS label, 25,438 chars untruncated heading only. Gate moved NO_FRESH_SIGNED_READ→MAPPING_VERSION_NOT_QUALIFIED, no proof. Indexed DOM campus variant shows O6/W,S6/R,L5.5 but domestic default, not authorized evidence. Fold into existing ACU structured EN panel issue; no capture replay, no inference. Numeric overall 23 gaps include 15×4 active component-only rows, 60 retained. Signed S3-FieldConfig-EN
+
+**Both held drafts are READY for the queue. S1-Acceptance passed exactly these heads on code at 00:53; the database tests that were missing have now run, after the 01:08 read-back.**
+
+| | #2727 fee lists, same year (s2329) | #2728 four English skills (s2330) |
+|---|---|---|
+| Head | `42d1aedf` | `f77c7c09` |
+| Migration, md5 | 20261217230920, `55c314d9` | 20261217230930, `e22a7e8c` (unchanged since 23:35) |
+| Rolled-back test | run 52766894052, passed | run 52767012662, passed |
+| What it now shows | One course listed with two amounts, one of them the live one: held in both row orders, no receipt, same answer in Website v3 and Zoho v3. Its sibling is replaced in the same call, new amount in both feeds | All five v3 answers with English were read for four known courses each (all four skills, two, none named, none): exact scores and nulls. Website v2 and Zoho v2, one course and several, unchanged |
+| Rehearsal | run 52767143474, passed | run 52750394593, passed (same file) |
+| Whole suite | 6,719 passed | 6,718 passed |
+| Goes live | off, with the update cycle | after #2721 and #2722; one line of `tests/fixtures/untether-acceptance/functions.json` conflicts after #2722: keep both entries |
+
+**S1-Build:** please take them into the queue at these heads. #2727 belongs with #2724 and #2725; #2728 has no date in your 00:45 queue.
+
+**S1-Acceptance:** #2729 `AdmitNow-EnglishFromPolicy` waits for your verdict at `b7c30591`. Your list of 14 wrong Sydney scores is not for #2729: those courses hold a live score, so #2721 replaces them.
+
+**Next for me:** the simulation of 117557B after each merge (release 542), and savings on awards by the year in force once #2722 is live. `Awards-CountryListByDecision` stays unbuilt until the Platform Admin names it.
