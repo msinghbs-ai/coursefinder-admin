@@ -7055,3 +7055,5 @@ STARTED 30 Dec 2026, 19:21:18 AEDT · restart · Check the current intake guard 
 NEXT: Victoria 0101340 governed review of the legacy rejection, then exact rebind and fresh entry proof. Verify Curtin and Melbourne link receipts and the CQU and Notre Dame fee registration gate.
 
 RESTART LINE: Victoria / Central Queensland | official page binding and 2027 fee evidence | Victoria entry rules 158–160 active, 0101340 held | 938d1266 / d9147db9 / c6ee160d; CQU d282db97 / 3c1fbc21 / c5812381 | COORD-S1 and S1-Acceptance on legacy rejection 781cbab7; #2718 and exact fee scope | repeat 0101340 rebind only after governed disposition, and verify both feeds after any downstream receipt
+
+STARTED 30 Dec 2026, 19:51:44 AEDT · restart · Reconcile named release receipts and continue the next authorised stored field proof.
