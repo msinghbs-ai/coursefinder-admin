@@ -960,3 +960,26 @@ S1-UniAdmit owns the seven withdrawals; the remaining 23 await Platform Admin's 
 |113243H|09adc0a0-4ecf-483a-bb67-6cc96ce5622a|f8d93b31d444593e6aeebaabad7d3dfc0ddc9aa652c1567af12a96ae5cac2000|Diploma of Beauty Therapy | Victoria University|no|
 |118572F|78d7e6e8-ff7b-48e4-a72c-15f5b0c0907e|abf5d952950d4260f8844861fbb55a8990a5a5bfe269d0c3f274074055ec158f|Diploma of Early Childhood Education and Care | Victoria University|no|
 Both original signed builds 291825ceb4f1, all eight status match, no changed source; second image now confirmed 8fd9acd95189 at 12:56:23 confirmation 23; carry-forward underway. No fresh test or switch of v39 by this lane. Sheet {"targets":[{"target":true,"title":"Field Configuration AU53","r":13,"c":7,"match":true},{"target":true,"title":"Victoria University 2027","r":11,"c":11,"match":true}],"neighbors":5,"neighbors_match":true}.
+
+### 30 Dec 2026, 13:31:17 AEDT · Victoria release 497 intake v40 and 2027 availability review
+
+Ten courses lost 23 domestic-only starts in events 484175–484197. All 23 exact rows are withdrawn and absent as starts on the Website v3 search projection and Zoho v3 detail lookup. The seven earlier deadline-as-start withdrawals remain separate. Coverage 98/208 with 2027 dated starts, 110 gaps.
+
+Draft v40 from active v35 only removes patterns.intakes entries 2 and 3, one unlabelled day-month-year and one unlabelled month-day-year. Paired jobs `cc1d958a-9fc1-42e6-9aae-956f4819df09` (v40) and `f5246b63-33df-4f71-b3f2-9c9d61e46df6` (v35), both 26/26 on 8fd9acd95189, same bound evidence. The candidate carried all 39 unique explicit Course starts dates and removed 24 unrelated dated keys. The separate active bound-copy audience predicate held all 16 domestic inputs; nine exact international controls had positive dates, and 064447F on its selected bound copy gave no 2027 date. Other date-less rows are not new canonical starts. 142/144 active, 143 draft, v40 awaits the independent writer check. No Victoria starts sent.
+
+The 2027 International Course Summary signed text `1e87583d` (copy fcf9d651) contains none of these ten by CRICOS or by own course code, but does not explicitly mark any of them closed. Every currently bound course page prints Domestic only; the retained /international alternatives were all Page not found. The actual GOLD2 identity comparator matches the exact domestic copy to each of seven candidates. Send those seven to S1-Acceptance for a named not-open decision. Three multi-code pages remain unresolved. No availability state changed.
+
+| CRICOS | VU code | Bound evidence | Review |
+|---|---|---|---|
+| 075216G | ETQB | b13c5ae6 | Unique exact title · independent not-open review |
+| 083311J | EGED | 37bb9a39 | Exact CRICOS · independent not-open review |
+| 088597E | NBBS | 9e0280d9 | Unique exact title · independent not-open review |
+| 089655C | CHC50425 | e62236b6 | Unique exact title · independent not-open review |
+| 091513K | BGPB | 0eca2a80 | Exact CRICOS · independent not-open review |
+| 092493A | BTSP | ce77aa79 | Exact CRICOS · independent not-open review |
+| 092496J | BTKM | d507d987 | Unique exact title · independent not-open review |
+| 092498G | BTBI | 9a7706b0 | Shared code · hold identity |
+| 103258F | BGAB | ecf71641 | Shared code · hold identity |
+| 111750E | ETEC | bcb6e2e7 | Shared code · hold identity |
+
+118572F 2027 fee unchanged, scoped held preview still due. 0101340 awaits release 499 sister-provider writer proof.
