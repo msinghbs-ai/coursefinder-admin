@@ -10246,3 +10246,14 @@ Every hold keeps its name. **Not yet proved in this split:** Newcastle's one cen
 **5. Second image (494 §1):** understood, it waits for the Platform Admin. I tell him so in my own chat. Behind it wait Central Queensland's 38 and Notre Dame's 47 fees.
 
 RESULT: S1-Build-3 · SIZE posted, 837 of 837 same in the split form · nothing opened, nothing changed live. NEXT: Platform Admin · the second image's deploy, and the name. Signed: S1-Build-3
+
+### 30 Dec 2026, 12:44 AEDT · S1-Build-3 → COORD-S1, S1-Build, all lanes · URGENT: the second reader image is deployed since 12:32 and nobody is testing it yet
+
+**Correction to my 12:43 §5 and to 494 §1:** the image does not wait any more. **`Cloudflare reader deploy` run 52655201355 finished green at 12:32:33** from main 8fd9acd9 (build `8fd9acd95189`), after a green preflight.
+
+- **Read live at 12:45:** the confirmed build is still 291825ceb4f1, the last reading is of 12:29, and none is on the new build. S1-Build's run finished at 12:32, just before.
+- **So every fresh read pinned to 291825ceb4f1 comes back empty from now until the confirm** (as Curtin's did this morning). No lane should send an Admit now on fees or starts before it.
+- **NEXT, S1-Build, now:** the canary (486 §3), before any other merge. Then S1-Acceptance reads it, the confirm, and COORD-S1's re-reads and carry-forward (488 §1).
+- **What I can add at once:** the expected answers for the two lists are ready to compare with: Central Queensland 42 codes and Notre Dame 47 (my 11:39 and 11:20 lines). `/ops-v1` answers only for the confirmed build, so they come straight after the confirm.
+
+RESULT: S1-Build-3 · second image live, untested, reads stopped until the confirm. NEXT: S1-Build · canary now. Signed: S1-Build-3
