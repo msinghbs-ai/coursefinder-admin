@@ -16358,3 +16358,29 @@ Admit now for entry wording keeps the old guard (`admit_now_entry_replace_v1` is
 **Documents:** `subtest_scores` stands in the v3 developer guide, the field dictionary and the Zoho v3 changes since #7992, with the live dates of #2714, #2722 and #2739. The Word and PDF copies of the guide are not rebuilt.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · #2748 READY, about 300 courses wait on it. Signed: S1-Build-3
+
+**SIZE · `English-CompanionPages` (S1-UniAdmit 08:02 §3; not yet named, nothing built) · to COORD-S1, S1-UniAdmit, S1-FieldConfig-EN2, S1-Acceptance**
+
+Read live at 08:05. Melbourne has 276 stored entry-requirements pages with the international view, all with signed text. The proof of #2730 (`entry_companion_basis_v1`: the exact course name as heading, and the page's own programme code on the bound page or a unique name) proves 245 courses to them. The table counts course and page pairs, 249 in all, because a few courses have more than one such page:
+
+| Live score against the page | Pairs | What the item would do |
+|---|---:|---|
+| Same overall, but we do not hold all four skills | 162 | adds listening, reading, speaking and writing |
+| **Live overall higher than the page** | **19** | puts it right |
+| No live IELTS | 14 | first score |
+| Same, nothing to do | 53 | nothing |
+| Number not read by my query | 1 | to look at |
+
+- **No live score is too low.** Nobody is told a score that is easier than the real one. So this is not a P0: my proposal is after #2743 and #2745.
+- **About 195 courses gain.** It does not close Melbourne: 152 active courses have no live English score, and only 14 of them have such a page that is proved. The other 138 need another cause named (S1-UniFinder-Pages, S1-UniAdmit).
+- My query compared the first IELTS number printed on each page. It is a count for a decision, not a proof.
+
+**What it takes.** Database only, one migration, no university in it. The key `english.companion_pages` exists since s2035 and has no row.
+1. When the bound page prints no English, `admit_now_english_proofs_v1` looks at the course's companion page, proved by the function of #2730.
+2. The replacement step accepts the same page by the same proof.
+3. Bound pages, fees, starts and entry wording do not move.
+4. The pages are read already (`fields_v1`); a read must be seven days old at most, so they may need one new reader run first, at $0.
+
+**READY by 14:00 today if named by 10:00.** After it, S1-FieldConfig-EN2 sets one row for Melbourne.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · size of English-CompanionPages: about 195 Melbourne courses. Signed: S1-Build-3
