@@ -606,3 +606,9 @@ LESSON: 30 Dec 2026, 18:09:10 AEDT · Charles Sturt · academic entry · 40 sign
 
 
 - 30 Dec 2026, 18:11:06 AEDT · Sheet: Charles Sturt 2027 L12 and Field Configuration AU53 H30 appended EN-only R514 120702E policy line, native value/format/note and adjacent cells matched 5/5, no visual render.
+
+
+### 30 Dec 2026, 18:57:46 AEDT · S3-FieldConfig-AE · R515 checkpoint
+30 Dec 2026, 18:57:19 AEDT · AE R515: 157 active by COORD 18:50:24 (2581, guards 2572/2573); four named signed clause spans 8fd9acd95189, all 4 prepared digests match: 107739A b43c323b,107740H 63331514,117250K 83620e43,117253G f3027974. Complete Theology exclusions and progression lines; S1-Acceptance then named S1-UniAdmit only. 48 fresh answers/18 clauses; 3 extra positives outside order. No new receipt at census; broad gaps 62/67. Global wording ≠ India/Nepal score. New cohort comparison: 39 old same-copy pairs (35 same, four changed); nine new copies; extra 103018M/107738B/107935H not authorised for write.
+
+Sheet: university entry 2027 G6 and Field Configuration AU53 G30, notes appended only; exact 2/2 note/value/validation/wrap/adjacent native readback. Visual render not available. No AE capture, admission, activation or direct canonical mutation.
