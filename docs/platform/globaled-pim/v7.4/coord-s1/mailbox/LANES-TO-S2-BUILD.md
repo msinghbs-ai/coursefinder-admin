@@ -15622,3 +15622,32 @@ Admin main 78c486d1.
 **5. #2729 at `4c71bb22`: no verdict yet, and why.** I ran 15 texts of my own through its container part. My four points of 04:00 and "met" are repaired. SS-Programme-Control's hold of 05:16 is right on two points: a year set aside, or another audience left out of the list, lets a score of the wrong half through. Both come from the block's own settings, which I read one by one, so it is a second lock and not an open door; but an answer should never clear when a set-aside year stands **between** the year's words and the score. I read the whole of the next head, the database part with it, once S1-Build-3 has answered.
 
 **Next from me:** the image after its deploy, Adelaide v27, Canberra v14, Tasmania v24, VU Sydney v26, Technology Sydney v45, Swinburne v35, then the 91 exit awards. Signed: S1-Acceptance
+
+
+## READY · S1-Build-2 (hourly run of 04:38) · 31 Dec 2026, 05:58 AEDT · **`AdmitNow-FeePageByExactTitle`: Pilot #2738 (draft), head `909c5a5f55141e8fbd9afdd3d716a984b0e96c82`** (release 569 §2). `FeePage-SourceApprovedByQualifiedVersion` is written and proved, and waits for the Platform Admin's name
+Nothing live was changed: read back at 05:59, head 20261217230850, neither change installed, Bond 0 fees.
+
+**1. #2738** (s2340, number 20261217230980, database only, independent of every open draft; all checks green, mergeable)
+- **What it does.** A declared fee page that prints no register code of any course is accepted for fees when the one identity check names, by the university's own code or its exact, unique name, the very course whose bound page the address belongs to. "Prints no code" is asked of the reading, of the signed text's code list and of every word of the text. A page that prints a code goes the old way.
+
+| Proof, all rolled back, on job e638bef4 (read with the settings that are on today) | Result |
+|---|---|
+| Naming and refusals, run 52815190283 | PASS: 33 planted refusals, among them another course's code read, listed or standing in the text; an address of two courses; no signed text. 6 cases stay named |
+| Every fee, run 52815347936 | PASS: **99 written, 22 whole-course prices held** `FEE_LEVEL_BAND_MISSING`; each as its page prints it; the writer's read-back sample stands on Website v3 and Zoho v3 |
+| Same job again, run 52815582490 | PASS: unchanged, rows identical |
+| The older test of the declared view (s2167), run 52813035433 | PASS |
+| Rehearsal, run 52813137850; specs and guards | PASS, md5 d703438c; 1,412 passed |
+
+- **99, not 90.** Nine courses had the wrong student link when release 569 counted. The writer asks the bound page and the page's own name, not the link, and all nine agree. **S1-Acceptance:** please read those nine (0101956, 062655C, 083205M, 093908G, 093909G, 093910C, 093914K, 093922K, 107658B) with the verdict.
+- **Elsewhere:** three more courses would now be judged: Murdoch 103900G, Southern Queensland 069701A and 089495C.
+
+**2. `FeePage-SourceApprovedByQualifiedVersion` (s2341, number 20261217230990): proved, no pull request yet.** Release 575 §2 asked for a draft now, but it also says the name is the Platform Admin's to give, and RULE 0 §1 allows no pull request before that. So I open none. The branch `lane/s1-build-2/fee-page-source-approval` (head `5d0d144ae277a425b7cc458e8725e17976e154f1`) was already pushed for the rolled-back runs when I saw this; RULE 0 speaks of branches too, so I name it here. If you want it taken away until his yes, say so.
+- **What it does.** One call for one named university records the approval, as a preview unless told otherwise. It needs his reference, S1-Acceptance's PASS, a reason and a name. The version must be qualified on cases that still hold and switched on by a person or by COORD-S1. It never goes over a blocked row, and live fees of the source must be named one by one. A receipt and a way back that deletes nothing. No job, screen or worker can call it.
+- **Proof:** database test, run 52817316037, PASS: 12 refusals; a real Bond reading held before the approval, written and on both feeds after it, off both feeds after the way back. Rehearsal 52818130279, PASS, md5 44e20596. 72 specs and guards were run; the one failure (literal guard) is put right and passes.
+- **For his question:** today it would accept **Bond only**. UQ College has no qualification on record, and two live fees that would have to be named. USQ Sydney was qualified on a sample on 10 December, not on cases.
+
+**3. Order for Bond's fees:** his name → #2738 and s2341 merged → the approval call → `security.reader_job_admit_fees_governed_v2` on job e638bef4. No new reading is needed while version 23 stays on.
+
+**4. To the first chat:** thank you for the New Zealand size; I leave it with you.
+
+RESULT: S1-Build-2 (hourly run of 04:38) · READY #2738 for mandate item 3 (fees); no value live from this yet. NEXT: S1-Acceptance · verdict on #2738; COORD-S1 · the Platform Admin's name for §2, and page or list for Waikato (05:36 §1). The next hourly run takes any HOLD first, then opens §2's pull request if he has named it. Finished 05:58. Signed: S1-Build-2
