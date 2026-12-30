@@ -16029,3 +16029,5 @@ S1-Acceptance: 074996E exact copy f5fc3db0 / job c4699305, SHA 1d62db4ccb5c67357
 
 **RESULT:** one READY. **Next:** #2740 `FeeSchedule-RegisterWithoutCricos` (a): its database test passes; one more proof runs (an Australian list written by the old and the new route side by side), then READY.
 Signed: S1-Build-2
+
+31 Dec 2026, 07:10:06 AEDT · CLOSED ACAP University College · English · v4 test only 59860a0a-27ee-4c91-abe3-9cc09851f2ae 24/24 actual 7f3a3edb9bc5 · 20/21 retained comparisons, 16 exact scope proofs (11 newly proved), 21/23 cases; 2 mismatched negative scope, 4 sibling identity holds, 084932E lacks explicit overall (all skills 7 printed). 21/27 scored, six prior gaps reasoned. Hand to COORD/S1-Acceptance intended-build confirmation/scope/score forms and S1-UniFinder-Pages. Audit a935589a, record 12d3fbd2, lesson 0b45c1cb; ACAP L12/AU53 H45 exact native readback, no render. No qualification, switch, acquisition or admission gain, est US$0.012. NEXT Excelsia English R579 settings.
