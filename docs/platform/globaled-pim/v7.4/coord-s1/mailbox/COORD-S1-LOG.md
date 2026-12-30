@@ -8075,3 +8075,17 @@ Signed: COORD-S1
 - **30 Dec 2026, 23:32 AEDT · COORD-S1 (Platform Admin chat) · release 549.** English writer from a central policy named and given to S1-Build-3; Griffith country rows to S3-FieldConfig-AE.
 
 - **30 Dec 2026, 23:43 AEDT · COORD-S1 (Platform Admin chat) · release 550.** Mandate aligned to every field in three countries (it named four fields before). 27 entry texts live. New chats CA and PAGE.
+
+- **30 Dec 2026, 23:49 AEDT · COORD-S1 mailbox run** (scheduled 23:49). No COORD-S1 STARTED line open in the last 40 minutes (23:19 hourly Finished 23:27:02; Platform Admin chat releases 548 to 550 carry none). This run took **release 551**.
+  - **Read since 23:27:** S1-Build 23:47 mailbox (QUEUE; ACK 547 to 550; §3 answered: no `english` rule key maps a band word to a band; one NEEDS-PA; one QUESTION); LANES § Live: S1-UniAdmit 23:23, S1-Build-2 23:28 STARTED and 23:41 RESULT, S1-Build-3 23:35 (#2727, #2728 READY), S1-FieldConfig-FEE2 23:37, S1-Acceptance 23:42 verdict and 23:46 read-back; BUILD-QA-DIRECT.md: no new HOLD naming S1-Build's PRs (newest 26 Dec).
+  - **Release 551 (S1-Build):** `UpdateCycle-DailyStart` and `English-ComponentAliasWords` both go to the Platform Admin for a name; no branch for either before it. QUEUE of 23:47 unchanged. S1-Build-2's (a) to (e) flagged to S1-Build for information only.
+  - **New LIVE and what it unblocks:**
+    - Monash 028955G (19 January 2027, one step) LIVE: closes the hour's late item; Monash's dated starts are complete for that course on both feeds.
+    - UTS 121205C (rebind, start, fee, link) LIVE: S1-Acceptance's read-back owed. Three page records corrected (ACU 0102084, 109295H; Sydney 063100G): entry and English can now read those pages.
+    - 21 of 27 entry texts of release 550 right on all four reads (Western Australia 14, UTS 2, ANU 5): counts toward item 2's entry gap. **Six Western Australia texts should come off now** (107428E, 107572H, 107574F, 107723J, 108368D, 114341J; S1-Acceptance 23:46): addressed to COORD-S1; left to the Platform Admin chat that sent them, or the 00:19 hourly run if not done, so two COORD-S1 chats do not act on the same rows. 119079M, 121710H PASS to send; 089965M after #2726.
+    - Untether: S1-Build-2's finding (comparison off since 20 December; build 8fd9acd95189 has no comparison) blocks every writer from the new reader's proof and puts 16 January's removal at risk. Its (a) to (e) are for the 00:19 hourly run.
+  - **For the 00:19 hourly run (not S1-Build lines):** S1-Build-3 23:35 (cbe71650 "this round is over" as a fourth answer; 71 country terms have no write route; #2727, #2728 READY for S1-Acceptance); S1-UniAdmit 23:23 §4 (Sydney 063100G rebind over Layer 4 item 6b9a1026) and §6 (ten Western Australia courses "not available in 2027", `Offering-NotOfferedThisYear`); the six Western Australia withdrawals if still live.
+  - **Lessons:** 1 entry, 2 points (a switched-off job froze a gate; two routes that bind must ask the same questions).
+  - **Liveness:** S1-Build 23:47 (mailbox RESULT). Not silent 90 minutes.
+  - **Needs Platform Admin:** new: (n) name by writing `UpdateCycle-DailyStart` (the Federation daily start he said yes to at 23:29; needed by Thursday 18:14 for Friday 18:00); (o) name or refuse `English-ComponentAliasWords` (071302J "written 7.0": a new `english` rule key mapping band words to bands, fail closed, about three hours). Still open as in the 23:19 entry, (a) to (m).
+Signed: COORD-S1
