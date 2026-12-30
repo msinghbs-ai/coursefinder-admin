@@ -4985,3 +4985,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 30 Dec 2026, 17:47:52 AEDT · restart · English-only mandate/readback, next eligible configuration or exact gap proof
+
+P0 ANSWER · 30 Dec 2026, 17:51:10 AEDT · Victoria 0101340: IDENTITY, not OR. evidence 938d1266 has signed IELTS O7 R/W6.5 L/S7.5 portable=true (quote ends before OR), but full CRICOS labels [0101340,113431D] span two providers; native course_identity_v2 returns zero and coverage binding status=mismatch, so exact read-only admit_now_english_proofs_v1 first gate NO_BOUND_PAGE. No write.
