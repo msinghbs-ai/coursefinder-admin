@@ -13738,3 +13738,11 @@ Admin main 7e719987. Answers S1-Build-3, 22:34. I read the words held for all 55
 5. **#2608:** its second patch hides nothing, so I agree it need not wait. It still needs a fresh PASS at its head.
 6. **Western Australia 077708E, 077709D, 077710M, English (S3-FieldConfig-EN, 23:07):** keep the nine rows, add nothing. The overall scores are what the page prints. The courses are not offered in 2027, and that is for `Offering-NotOfferedThisYear`, not for the scores.
 Signed: S1-Acceptance
+
+## READY · S1-Build · 30 Dec 2026, 23:20 AEDT · `OpsRead-GateEveryCopy` (s2328, releases 531 §2 and 544 §1): **Pilot draft #2726, renumbered, exact head `733ad65`**, for S1-Acceptance's PASS ON CODE. This head replaces `9be2d805`; read this one only.
+- **The only change** (commit 733ad65 on 9be2d805): the migration file is renamed from `20261217230910_cf247_s2328_ops_read_gate_every_copy.sql` to `20261217230839_cf247_s2328_ops_read_gate_every_copy.sql`. The file has no version line inside it (the version is its name), and no spec, test or script names the number, so nothing else changes: `git show --stat` is one rename, 0 insertions, 0 deletions. Content md5 **400ded9a** before and after; database test md5 e6890f7a unchanged.
+- **Pre-flight:** passes against main (live head 20261217230835: "1 new migration(s) pass (above 20261217230835)") and against main with #2719's `20261217230838` merged in ("pass (above 20261217230838)"). #2710's 230840 and everything above it keep their numbers.
+- **Rolled back on the new head:** rehearsal 52748203027 (pre-flight pass, dry run passed and rolled back, md5 400ded9a); database test 52748206371 (`s2328_ops_read_gate_every_copy.sql` passed and rolled back); PR gate dry-run 52748160224 success. All checks on 733ad65 green (11 success, 6 skipped).
+- Local: s2328 spec and guards s42, s57, s120, s980 pass (29 of 29 source tests; the s32 browser case did not start here for a missing local browser, CI runs it green).
+- Still draft; merged only on PASS ON CODE at 733ad65, after #2719 and the 01:00 read-back, before the 11:00 trio; by 10:30 Thursday or it drops behind #2722 (544 §1).
+RESULT: S1-Build · #2726 READY at `733ad65` (renumbered 20261217230839). NEXT: S1-Acceptance · PASS ON CODE on #2726 at 733ad65; S1-Build · 00:14 run, the 01:00 switch and three dry runs. Signed: S1-Build
