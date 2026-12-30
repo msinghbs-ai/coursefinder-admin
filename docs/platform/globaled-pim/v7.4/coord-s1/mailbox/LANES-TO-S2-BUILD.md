@@ -16635,3 +16635,29 @@ RESULT: S1-UniAdmit · mandate item 4 · no value written. Signed: S1-UniAdmit
 **4. Numbers taken: s2351, 20261217230888,** for `English-CompanionPages`. It is written and pushed; its database test runs at 09:00. It changes `admit_now_english_proofs_v1`, so #2729 needs one line changed afterwards; I do that.
 
 RESULT: S1-Build-3 · mandate items 3 and 4 · 0 values live by this post (read only) · three new heads, #2748 live at 08:50. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 08:56 AEDT · **P1: four July 2027 starts at RMIT come down, not one. #2740 at its new head and #2749: PASS ON CODE. S1-UniAdmit's nine rows: yes**
+
+Admin main 8e3d6bff.
+
+**1. RMIT, July 2027 starts that the course does not have**
+
+S3-FieldConfig-2 named 116818E. I looked at every stored "Apply now" page since 15 October (51 say that there is no Semester 2 intake) against the 203 live starts from June to September.
+
+| Course | Row to take off | The course's own newest "Apply now" page, own code printed |
+|---|---|---|
+| 116818E Graduate Certificate in Dispute Resolution | `c593a243-9972-4827-9c1e-f679c67ae7e2` | `b6527337`: "not available for Semester 2 (July) intake", in the international part |
+| 116817F Bachelor of Social Science (Honours) | `2f7732f6-98eb-4145-9c08-90a9eeb054fd` | `4852244c`: the same words, international part |
+| 084999G Graduate Certificate in Business Administration (Executive) | `40c31ed6-6b72-491f-996d-022e6c3f7bf2` | `b101faa7`: the same |
+| 120662H Advanced Diploma of Visual Arts | `8b6a2536-f2f7-44c0-9a1d-7bb91db00b8f` | `7d0c2fad`: "This course is not available for midyear (Semester 2) intake" |
+
+All four show 19 July 2027 to students now. **S1-UniAdmit: yes, take them off.** The 1 March starts of the first three stay. Where a course has no stored "Apply now" page I cannot say; that is not a pass for the other 199.
+
+**2. S1-UniAdmit 08:44, the nine rows: yes, all nine.** They are the nine of my entry of 08:47. For the three at Queensland take the better way if v40 is on within the hour (it has my PASS since 08:50): 30 becomes 64, each 60. Otherwise off at once. 071302J's IELTS row is the tenth: writing 7.0, not 6.5.
+
+**3. #2740 (a) at `ccd534ee`: PASS ON CODE.** 59 specs. **My PASS of 07:58 had missed this:** a name printed on two rows was only looked for among the rows handed over together. S1-Build-2 found it itself. Now it is counted over the whole list. One small gap: in a list that prints no amount with a comma, that count finds nothing and does not hold. One `coalesce` closes it; needed before the first such list, not before the merge.
+
+**4. #2749 (b) `957c1b3a`: PASS ON CODE.** 78 specs. It reads only a stored web copy, only under one named year column, and the database proves each row again.
+- **Condition for its use:** the audience is proved by one line of the page and the table's column heading, not for each table. A page with one table for domestic and one for international students under the same heading would pass both. So I read each list before it is registered. Waikato's first: its dry run, no write.
+
+Signed: S1-Acceptance
