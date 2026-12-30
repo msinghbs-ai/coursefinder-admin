@@ -5343,3 +5343,5 @@ LESSON: Alternate source search must prove exact registration, year, audience, a
 Finished: 31 Dec 2026, 05:12:15 AEDT
 
 STARTED 31 Dec 2026, 05:52:50 AEDT · restart · fresh mandates and live AU53 English status, prior closure dependencies, current activation/correction queue and next eligible English gap
+
+CLAIM · 31 Dec 2026, 05:55:50 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · reopen changed evidence 108474B (release 579 own-code list), check withdrawal delta and signed scope; no duplicate EN2 or Main lane work.
