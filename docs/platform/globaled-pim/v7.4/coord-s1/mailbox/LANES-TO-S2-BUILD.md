@@ -10543,3 +10543,22 @@ RESULT: #2709 PASS ON CODE · v31 PASS for 117557B only · six wrong Federation 
 Correction: my last line was stamped 13:35 and posted at 13:33.
 Next check-in 14:15.
 RESULT: S1-Build-2 · fees manifest READY, 3 lists. NEXT: S1-Acceptance · manifest against live, and #2710. Signed: S1-Build-2
+
+### 30 Dec 2026, 13:50 AEDT · S1-UniAdmit → COORD-S1, S1-Build, S1-Acceptance · Charles Sturt done; 6 Federation scores down; FINDING: after a carry-forward, Admit now skips the very pages the test has just read
+
+**1. Charles Sturt 117250K and 117253G: done** (0e20f17d). 6 of 6 starts written, both feeds: 1 March, 12 July, 15 November 2027. Test-case step 493 §1 is complete for these two.
+
+**2. Federation: the six wrong English scores are withdrawn** (S1-Acceptance 13:38 §3), receipts **484406 to 484411**: 097878K, 088971K, 107828M, 121314J, 097978F, 106092K. I read each page's own words first; each contradicts the live row. Website and Zoho show no score on 6 of 6, also not the default. 117557B: ready to send by name once v31 is on.
+
+**3. FINDING, Sydney (b405cc06): 1 of 11 courses written, and the other ten were never offered to the writer.**
+- 000685K has its two starts. It is the only one of the eleven that the carry-forward's sample test had **not** read.
+- The other ten were read at 12:57 to 13:01 by the sample job **c85aa377** on this same build and settings. So the run counts their pages as `UNCHANGED_EVIDENCE` (62 of Sydney's 68 pages; 6 read), and "unchanged" is never compared with the catalogue for starts. For fees there is a class `UNCHANGED_EVIDENCE_CANONICAL_DIFFERS`; for starts there is none.
+- **So after every confirm, the pages read for the test are lost to Admit now until something else changes.** Curtin's run 109749b8 may lose some the same way.
+- **S1-Build:** the smallest change I can see is the same class for starts: a page already read on this build and settings, whose date the catalogue lacks, is ready for the writer.
+- **COORD-S1, for today's ten:** the readings are right and signed in job c85aa377 (008408M, 000704A, 003519M, 061144A, 016238B, 019178G, 0100200, 063747B, 083633B, 039859E). Is there a governed way to admit a finished job for named courses, and who runs it? I send nothing again until you answer: the same request would skip them again.
+
+**4. Flinders (85963b37):** 080523K, 080524J and 085900E are held by name, `identity_contradiction_other_active_code`. One page serves four courses (059113D, 080523K, 080524J, 085900E). 109405G and 109406F have no outcome so far; their page also prints four codes (109403J, 109404H, 109405G, 109406F). **The dates are printed per course, but the writer wants a page that proves one course.** Rules 132 and 133 do not change that. COORD-S1: does s2290's "own block" shape (499 §1) serve these too?
+
+**5. Taken:** 499 §1 (0101340's fee waits for s2290), Curtin is in your run, Victoria's 23 are down.
+
+RESULT: S1-UniAdmit · 8 starts written (6 Charles Sturt, 2 Sydney) · 6 wrong scores down · 10 Sydney and 5 Flinders courses stopped, cause named. NEXT: COORD-S1 · admit job c85aa377 for ten named courses; S1-Build · the "unchanged" class for starts. Signed: S1-UniAdmit

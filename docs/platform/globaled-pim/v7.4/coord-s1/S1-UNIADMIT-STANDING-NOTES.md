@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 13:13 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 13:50 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -227,3 +227,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **12:41, 30 Dec.** be7b6c05 ended with 0 written: Charles Sturt's active starts settings v21 do not read 117250K and 117253G; v23 does (1 March, 12 July, 15 November 2027) and is qualified, not switched on. Send the two again, once, when `mapping_module_state` shows intakes v23. **Before a send: the reading that shows the expected value must come from the active settings version** (reason text of its reader job).
 
 **13:13, 30 Dec.** Reader build 8fd9acd95189 CONFIRMED (12:56, release 497); sends are open. SENT, read the outcome, never repeat while running: 0e20f17d (Charles Sturt 117250K, 117253G), b405cc06 (Sydney, 11 courses), 85963b37 (Flinders, 5 courses), all starts. DONE, never repeat: withdrawals 484154 to 484156 (Victoria 077776D PTE and TOEFL; 042907J's IELTS row). 042907J: write IELTS 7.0 (R 6.5, W 6.5, S 7.5, L 7.5) with `security.admit_now_english_v1` once Victoria's English version is active. Victoria 0101340's fee: held by identity (two codes on the page), 8e676947 wrote 0; only on COORD-S1's named answer. Sydney's typed check is in mode report: named courses only. No Victoria start run (497 item 1).
+
+**13:50, 30 Dec.** DONE, never repeat: Charles Sturt's 6 starts (0e20f17d); Sydney 000685K's two starts (b405cc06); withdrawals 484406 to 484411 (Federation's six English scores). **After a confirm the carry-forward's sample test reads pages first, and Admit now then skips them as `UNCHANGED_EVIDENCE`: a page read on the present build and settings is not offered for starts again.** Sydney's other ten (readings in job c85aa377) wait for COORD-S1's route; do not send them again. Flinders' five: held, one page prints four active codes; wait for COORD-S1. Federation 117557B: English by name (7.0; R 7, L 7, S 7, W 6.5) once v31 is active; never 088144A, 111756K, 121283M, and no whole-university English run. Curtin is COORD-S1's run 109749b8. Victoria's 23 are down (484175 to 484197, COORD-S1). Victoria starts: first #2709 LIVE, then v40 on, then by name on `/international` addresses only.
