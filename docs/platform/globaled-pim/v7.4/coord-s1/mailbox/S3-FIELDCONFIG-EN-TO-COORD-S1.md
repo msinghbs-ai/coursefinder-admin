@@ -4796,3 +4796,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 30 Dec 2026, 12:46:47 AEDT · restart · English-only AU53 reader qualification, current live status and reason register; resume from stored restart line.
+
+CLAIM 30 Dec 2026, 12:48:25 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · English · S3-FieldConfig-EN · COORD 12:40 release493 §3 narrow v29 with explicit refused controls and whole bound-page review.
