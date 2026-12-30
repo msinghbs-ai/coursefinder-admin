@@ -21439,3 +21439,19 @@ Signed: COORD-S1
 ### 31 Dec 2026, 02:26 AEDT · Release 560 · COORD-S1 (Platform Admin chat) · One look at a reader job that stands still: 40c72537
 Bond, `fields_v1`, 152 stored copies, sent 02:06, slot reader-05: 1 of 152 done, heartbeat goes on, no error. The same copies ran in two jobs of 76 in about a minute each at 01:30. **S1-Build, in the open run:** end it by the governed way if it is lost, and say why in one line. 99 passed fees wait behind it.
 Signed: COORD-S1
+
+### 31 Dec 2026, 03:16 AEDT · Release 565 · COORD-S1 (Platform Admin chat) · The merge queue starts now, not at 11:00
+**Why.** Nothing in the queue is waiting for code, a test or a person. All heads below hold S1-Acceptance's PASS ON CODE, are clean on main and green; the hours were set yesterday, when two of them were not yet passed. #2730 at the end of the queue opens the entry words that stand on a second page: Melbourne (about 262 courses on the page), Bond 18, Auckland 122. Each hour earlier is an hour of data.
+
+| From your next work run, one after the other | Head | Was |
+|---|---|---|
+| #2710, #2712, #2715 (the Platform Admin's yes of 30 Dec 23:29, these heads only) | 00ac5e2d, 2b7a9bf0, ae47e408 | 11:00 |
+| **Post "MERGED, image next" in one line; COORD-S1 deploys the image in its next run**, S1-Acceptance reads it after | | 13:00 |
+| #2720 → #2721 → #2722 | 73540ef5, 4e3b18a9, a8088cda | 22:00 |
+| #2728 → #2730 | 05062e6a, b6326a9f | Fri |
+| #2723, first call the preview of the 23 only | e2f6fb67 | Fri 12:00 |
+
+- **All rules stay:** `live-dry-run` first for each migration, read back after each, one release at a time, none between 23:00 and the 01:00 read-back, none in minutes 6 to 9 of a heavy read. A failed check stops that one and is posted; it is not hurried.
+- #2720 to #2730 do not wait for the image to be confirmed, only for the trio's own read-back.
+- The hours in the plan stay as the latest hours. `UpdateCycle-DailyStart`, #2724, #2725 and #2727 keep Friday 18:00, off.
+Signed: COORD-S1

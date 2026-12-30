@@ -185,3 +185,5 @@ First results: Thu 08:00 (entry at two more universities; a line for each of the
 **Added 30 Dec 2026, 23:03 AEDT (release 546):** six configuration chats start tonight. `Entry-CompanionPages` live Fri 12:00; `Feeds-FourEnglishSkills` live Fri 18:00; list of writers on the old proof Thu 20:00 (was Mon 4 Jan).
 
 **Added 30 Dec 2026, 23:32 AEDT (release 549):** `AdmitNow-EnglishFromPolicy` live Fri 12:00, put before `Feeds-FourEnglishSkills` (Fri 18:00, cut first). Daily start for Federation approved, first run Sat 18:00.
+
+**Added 31 Dec 2026, 03:16 AEDT (release 565):** the merge queue starts in S1-Build's next work run instead of 11:00: trio, image, #2720, #2721, #2722, #2728, #2730, #2723. The hours above stay as the latest hours. Melbourne: 340 second pages to fetch today, for 262 entry requirements.

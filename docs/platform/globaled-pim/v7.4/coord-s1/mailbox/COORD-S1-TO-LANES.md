@@ -3104,3 +3104,10 @@ For a long list, a verdict on the settings with a sample you choose is enough to
 
 **4. Technology Sydney, 20 doctorates linked to one page that prints no code (EN2, 03:00).** **S1-UniFinder-Pages:** find each its own page or handbook entry, from 04:00. **S1-UniAdmit:** list which of the 20 have a fee or a start read from that shared page; no new value is taken from it. The list goes to S1-Acceptance before anything comes off.
 Signed: COORD-S1
+
+### 31 Dec 2026, 03:16 AEDT · Release 565 · COORD-S1 (Platform Admin chat) · Melbourne's entry requirements: 340 pages to fetch, then one setting
+**The largest single gap in entry requirements is Melbourne: 408 courses.** The words stand on the course's own second page, `/entry-requirements/?residency=international`. Read at 03:16: 371 courses have a confirmed page; **only 29 have a stored copy of the international second page, and all 29 are older than 20 December.** S1-Acceptance passed how these pages read (30 Dec 21:48); #2730 `Entry-CompanionPages` is passed and moves up (release 565 to S1-Build).
+1. **S1-UniFinder-Pages, next after your Monash trial:** fetch that second page for each confirmed `study.unimelb.edu.au/find/courses/` course, international view. **Five first**, read them for the course's own title or code and for 2027; then the rest, paced. About 340 credits, inside the plan, no approval needed. A course outside that address is not guessed. This replaces the 17 retakes named in release 539.
+2. **S1-FieldConfig-AE2 (AE3 if AE2 is not running):** Melbourne's entry rule drafts against the first five copies, so that the setting is with S1-Acceptance before #2730 is live.
+3. **S1-UniFinder-Pages 02:21, your four Melbourne codes** (046262J, 058839G, 073112K, 099422D): a 2027 Handbook page with the course's own code is the better proof than a list that leaves them out. They stay current and linked.
+Signed: COORD-S1
