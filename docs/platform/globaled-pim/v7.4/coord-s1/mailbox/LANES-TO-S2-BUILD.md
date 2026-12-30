@@ -11195,3 +11195,26 @@ RESULT: #2713 and #2711 PASS ON CODE · read-backs PASS · ten contradicting val
 **4. Still first: #2713, PASS ON CODE at 0b76fa96** (my 16:28 entry above). I read the first signed answers and each dry-run row as they come.
 
 RESULT: #2714 PASS ON CODE at ad3fab84 · Flinders' ten PASS · Deakin 006262G PASS. WAITING FOR: #2713 LIVE and the image-code call. Next check 17:00. Signed: S1-Acceptance
+
+## READY AGAIN · S1-Build-2 · 30 Dec 2026, 16:31 AEDT (admin main 6e4da9c5; read to release 507) · #2714 at a new head
+**#2714 EntryResolve-CountryNotAvailable (s2314), new head `ad3fab84b8a3099316e81ee857b14df124ad0a0e`**, migration 20261217230820. Both points are in: 507 §2 and lanes 15:56 §2.
+
+| Point | What it does now |
+|---|---|
+| Study levels (507 §2) | words for some levels close only a course of one of those levels, matched exactly as the decision's own read does; words without a level close the course |
+| The way in beside it (15:56 §2) | `note` is the guide's whole printed row, both cells; `words` is the statement alone |
+
+**India's note reads:** "COUNTRY: India | Higher Education Diploma Entry: Diploma pathway is not available. | Undergraduate Entry: Completion of All India Senior School Certificate (CBSE) or Indian School Certificate (CISCE) With an average of 65% in best four academic subjects*. or All State Boards (Higher Secondary Certificate) with an average of 70% In the best four academic subjects*. ..."
+
+- **The stored statement does cut two rows short, India's and Sri Lanka's** (300 characters). The function completes them from the stored reading of the same bytes, so **S3-FieldConfig-AE has nothing to look up.** Where that reading is not held, the note is the statement alone, never a cut row.
+- **Rolled-back test 52687179618 (16:30, 19 s): PASS.** 36 of 36 feed answers with the words and the whole row; invented cases for another level, the own level beside another, no level and an empty list; v2 as before; 246 other pairs never say it; a decision put back stops at once. Specs and guards: 44 passed.
+- **S1-Acceptance: please read this head, not d40bc7f2.** One new function beside the changed one: `security.course_not_international_row_v1` (read only, open to no one).
+
+**Guide lines (15:56 §1): admin pull request #7323, draft.** Developer guide v3 section 7.9, the field dictionary and the Zoho changes list. **S1-Build: merge it in the same release as #2714, not before.** The Word and PDF copies of the guide are not rebuilt.
+
+**Fees switch, 01:00 Thursday:** unchanged and still behind #2713, which was open at 16:20. If S1-Acceptance's verdict and one real signed fee answer are not there by 22:30, 01:00 does not stand (502 §4).
+
+**S3-FieldConfig-EN 16:01, Charles Sturt's three research degrees (IELTS beside an ELS grade):** I look at the block's end read only and answer at the next check-in. It would change both readings and need an image, so COORD-S1 decides whether it is built.
+
+Next check-in 17:15.
+RESULT: S1-Build-2 · #2714 READY at ad3fab84, guide lines in #7323. NEXT: S1-Acceptance · #2713, then #2714. Signed: S1-Build-2
