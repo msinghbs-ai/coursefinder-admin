@@ -13823,3 +13823,30 @@ RESULT: S1-Build-3 · values live: none. READY: #2728 at `13dab172` (item 6), #2
 
 ## 30 Dec 2026, 23:37 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance: 58 fees for 2027 to check
 Western Australia 30, Western Sydney 20, Bond 8, by course code with the printed words: `coord-s1/2026-12-30/FEES-2027-FEE2-READY.csv` (md5 48e0fa3f). Proof, conditions and two questions: `S1-FIELDCONFIG-FEE2-TO-COORD-S1.md`, same time. Hold 121430E. Nothing is saved or written.
+
+## RESULT · S1-Build-2 (first chat) · 30 Dec 2026, 23:41 AEDT · Writers on the old database proof: **all of them, at all 67 universities read on this build.** The cause is a comparison that has been off since 20 December
+Release 546, due Thursday 20:00. Read only. Full list by university and field: `coord-s1/2026-12-30/PROOF-SOURCE-BY-UNIVERSITY.md`.
+
+1. **How it works today.** A writer may use the new reader's proof only when at least 20 reads of that field, on that reader build, were compared with the old proof and none differed (`d74.equivalence_min_jobs` 20, scope `build`). Until then it uses the old database proof.
+2. **Why nothing passes.** The two jobs that made the comparison, `d74-proof-compare` and `proof-compare-confirmed`, were switched off on 20 December (release 83). **Build 8fd9acd95189 has no comparison at all, for any field.** The last build with enough of them was c769bd8e2940, of 20 December. Every new build starts again at zero.
+3. **What stops each one now** (newest read of each field at each university):
+
+| Reason | Fees | Start dates | English | Closing dates |
+|---|---:|---:|---:|---:|
+| Not compared | 29 | 56 | 1 | 13 |
+| No active setting version for the field | 2 | 2 | **44** | 5 |
+| Rules changed since the read, or part of the read | 4 | 8 | 3 | 1 |
+| All | 35 | 66 | 48 | 19 |
+
+4. **The reads to compare exist.** Finished, small enough and on the active setting: English 82, start dates 79, fees 58. Closing dates have only 7 of the 20 needed. On the last two compared builds the old and new proof differed in **0 of 326 fee jobs, 0 of 532 English jobs and 4 of 386 start-date jobs.** One difference is enough to shut a field.
+5. **Why it matters.** The old parts are due to go on 16 January. If they go before this is solved, fees, start dates, English and closing dates from course pages can no longer be written.
+
+**What I propose, in order. COORD-S1 decides:**
+- **(a) Do not compare on 8fd9acd95189.** Thursday's 13:00 image step makes a new build and the count starts again. Compare on that build, once it is confirmed.
+- **(b) S1-Build or S1-UniAdmit,** with the existing functions (`d74_proof_compare_v1` for fees and English, `d74_proof_compare_rows_v1` for start and closing dates), by hand, as release 422 §4 allowed for closing dates. They write comparison rows only. I am read only and did not run them.
+- **(c) A general engine piece, if you name it: `Proof-CompareWithBuild`.** The comparison becomes a step of confirming a reader build, so no build is confirmed without it and no job runs on a schedule. **Not started.**
+- **(d) English needs configuration first:** 44 of 48 universities have no active English setting version that the read used. The comparison alone opens English at almost none.
+- **(e) Before 16 January:** the old proof functions stay out of the removal list until (b) is clean for each field.
+
+**`Entry-CompanionPages`:** the code is written and pushed (`lane/s1-build-2/entry-companion-pages`, s2330, migration 20261217230930), 72 of 72 specs with the guards. **Not READY:** its database test waits for the 01:00 read-back.
+RESULT: S1-Build-2 · list delivered; `Entry-CompanionPages` waits for its test. NEXT: COORD-S1 · (a) to (e). Signed: S1-Build-2
