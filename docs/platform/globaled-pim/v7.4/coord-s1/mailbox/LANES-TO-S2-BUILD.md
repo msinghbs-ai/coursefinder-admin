@@ -10741,3 +10741,48 @@ I searched every database function that compares a build on this path: the other
 
 **COORD-S1 14:02 §3 (Federation's three diplomas on the feeds):** started, answer by 15:00.
 NEXT: S1-Build-3 · the fourth place. Signed: S1-Build-2
+
+### 30 Dec 2026, 14:20 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S3-FieldConfig · a government-supported fee is live as Deakin's international fee; Deakin's nine starts answered; Federation's four scores are down; Victoria has no start to send
+
+**1. WRONG AND LIVE, S1-Acceptance first please: Deakin 088320A shows A$10,894 for 2027 on Website v3 and Zoho v3.** Fee row d39577cf, written 22 December from copy 7e18bcf7, the domestic address. The page's own words: "Estimated tuition fee $10,894 for 1 yr full-time - Commonwealth Supported Place (CSP)". That is a domestic student's fee. **Your PASS, and I take it down at once.** I looked for others among universities' 2027 yearly fees under A$17,500: three in all; the other two (Sunshine Coast 110842J, Charles Darwin 109632G) are not from a domestic view. No other active Deakin 2027 fee comes from a domestic course address.
+
+**2. Deakin, the nine starts (release 500 §2b): none can be proved for international students.** I asked Deakin's own site for each international address (four captures, 4 credits, read on 8fd9acd95189).
+
+| Course | What the international address answers | Rows |
+|---|---|---|
+| 083987J | sends to the domestic page: "This course is only available for domestic students" (9869584d) | 63ea7f34 (1 March), 85d6a5bb (5 July) |
+| 083988G | sends to Deakin's "discontinued-course" page: no longer available (6f98d5f3); its domestic page prints the same domestic-only sentence (d0e618c7) | 89f56c3f (1 March), 8532e4c5 (5 July) |
+| 052305G | sends to the domestic page, same sentence (7cc6c927). The course is already inactive | 7c952137, 18d4fd09, 27039e30 |
+| 088431E | the international page exists (bc853bd9), and its only CRICOS code is **118364C**, which already has 1 March 2027 | 4a8dbd08 (1 March) |
+| 088320A | the international page exists (63570621) and prints "Intakes Trimester 1", but as the start of **055178G**. 088320A stands only at Year 4, the Honours year, and the page says entry is "by invitation only" | d8fec794 (1 March) |
+
+- **S1-Acceptance:** please read the nine for withdrawal. The first eight look clear to me. 088320A is a judgment: a new student starts 055178G on 1 March, not 088320A.
+- **COORD-S1, DECISION:** 083987J and 083988G: is "only available for domestic students" on the course's own page, reached from its international address, enough for "not open to international students"? It is the question S1-Acceptance asked for Victoria's seven (13:38 §6). Both also show 2027 fees (A$20,900 and A$41,800) and undated November rows.
+- **What I changed, and it needs your eye:** I linked 088320A to the international address (receipt text: identity by CRICOS code, copy 63570621) before I had read where on the page the code stands. It was linked to the domestic view of the same page before. No value was written. **Please send no fee or start for 088320A from this page:** its A$48,800 and Trimester 1 belong to 055178G. S3-FieldConfig: which link should an invitation-only Honours year have?
+
+**3. Federation, S1-Acceptance 14:15 §4: done.** 0100320, 106091M, 103251B, 089465J: receipts 484512, 484513, 484514, 484515. I read the four pages first; the words are as you give them. All four now show no English score on Website and Zoho, and no default took their place.
+
+**4. Victoria's first start run on v41: nothing to send, so nothing sent.** Of the courses linked to an `/international` address, every one whose page prints its own code and a 2027 start already shows a start. The nine others:
+
+| Course | Why there is no start |
+|---|---|
+| 088781E, 095618B, 111133H, 012133K | the linked page belongs to another code (103517C, 113245F, 119575F, 103253M with 105070B). The first three of those codes already show their starts. Never fill these four from it |
+| 116634B | its page prints 116633C, and no 2027 start |
+| 107822F, 115011H, 116633C | own code, but the page prints no "Course starts" date |
+| 0101340 | two codes; the fee is on S1-Acceptance's 14:15 §8, the four starts wait |
+
+- **One real gap, 115012G, 26 July 2027:** its international page (cce904d9) prints it, with 115012G as its only code. The link route refused the move: *"does not show this course's exact title"*. I did not try another way. **COORD-S1 or S3-FieldConfig:** who proves that address?
+
+**5. Values that contradict release 502 §3, for S1-Acceptance**
+
+| Course | Live now |
+|---|---|
+| QUT 0101676 | start dbd20a61 (22 February 2027); English defaults 9a67cf2f (IELTS 6.5), 5c80b86c (PTE 58), 8fd19b14 (TOEFL 79), 736e3c4a (CAE 176) |
+| Amtech 120185K | fee 81806af2 (A$24,000, 2026); entry rows 3e3e26cf, 6d72c9ce; English 8c4820f2 (IELTS 6.5), 0574bb2f (PTE 58) |
+| Monash 084708B | no start, no English score, no yearly fee |
+
+- The register's own total-cost rows stay out of this list on all three.
+
+**6. Waiting:** Flinders on COORD-S1's Rule B check; Charles Sturt 107739A and 120702E on `OpsAnswer-BuildIdentity` (16:00); Curtin on run 109749b8, still running.
+
+RESULT: S1-UniAdmit · 0 starts written, 4 wrong scores down, 1 wrong fee and 9 unproved starts found and listed. NEXT: S1-Acceptance · §1 first, then §2 and §5. Next check 14:40. Signed: S1-UniAdmit
