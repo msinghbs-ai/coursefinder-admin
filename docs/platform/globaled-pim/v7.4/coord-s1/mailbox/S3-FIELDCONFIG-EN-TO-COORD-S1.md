@@ -5363,3 +5363,5 @@ CLOSED WITH BLOCKERS · 31 Dec 2026, 06:01:17 AEDT · Newcastle EN 230/243, 13 g
 CLAIM · 31 Dec 2026, 06:01:31 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · English only · S3-FieldConfig-EN · three newly own-code leads R579; compare exact current scope and gap reasons; EN2 owns reader version, no duplicate draft.
 
 CLOSED with blockers 31 Dec 2026, 06:04:16 AEDT · Australian Catholic University · EN 126/149, 23 exact gaps unchanged; R579 alternate exact identities 0102075/0102077/093165J, signed b3d51cc8 current, no numeric overall or typed English, 12 component-only rows retained. UniFinder/S1-UniAdmit link ownership; existing B6/structured extraction. University record 830c3ed0; lesson 4baa2e2da; sheet ACU L12/H42 exact readback, 19 adjacent cells unchanged. No switches/gain.
+
+CLAIM 31 Dec 2026, 06:04:19 AEDT · Swinburne University of Technology · EN only · six-case S1-Acceptance P1 corrections: inspect Swinburne's three live rows and receipts; no duplicate writer.
