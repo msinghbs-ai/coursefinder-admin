@@ -5106,3 +5106,5 @@ P0 SCOPE REVIEW · 30 Dec 2026, 23:07:45 AEDT · UWA English · R537/R540 · 077
 077709D 938aa882-025f-4684-b78e-5d62a2adaff3, 8d6f111e-3bf7-4b42-b351-e0dd844f5a38, bc63c0e9-67ce-4ef2-899c-02f9419cd452; current pin 6f8c08c4-d0e8-47c5-bfe6-7c7e451021fa
 
 HANDED-ON 30 Dec 2026, 23:08:52 AEDT · UWA English · R537/R540 · 256/325 scored, 69 reasoned keys; 41 shared,14 identity,9 no bound page,4 not qualified,1 2027 not offered. 60 latest current signed blank results zero raw/typed; all associated pin/entity alternatives no scored gap. Nine active overall-only rows on three now-flagged no-2027 psychology courses exact scope review to Acceptance/COORD c0b594f6/8d602a3f; record bc649356, lesson 7e8d21ad, UWA L12/H28 verified 15/15 cells. No EN pointer/gain/capture/new reader. Next Macquarie per fresh AU53 rank after R537 unless new named order.
+
+CLAIM 30 Dec 2026, 23:10:02 AEDT · Macquarie University · English only · fresh AU53 order (85 gaps), after R537 priority Melbourne/UNSW/UWA and R545 CQU handover; exact current stored proof.
