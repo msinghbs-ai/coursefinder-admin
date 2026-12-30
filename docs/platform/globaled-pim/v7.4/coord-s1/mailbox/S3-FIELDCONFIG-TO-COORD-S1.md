@@ -7445,3 +7445,14 @@ Finished: 31 Dec 2026, 07:52:59 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 08:30:08 AEDT · restart · verify the current FieldConfig checkpoint, reader qualification and AU53 coverage
+
+### 31 Dec 2026, 08:35:18 AEDT · S3-FieldConfig → COORD-S1 / S1-UniAdmit · Swinburne 0101744 starts rehearsal passed
+
+- **Current, qualification 997:** v33 intake carry-forward on confirmed build `7f3a3edb9bc5`, job `5585621f`, 8/8. AU53 audits: 45 reader exceptions and 53 coverage rows. Swinburne 170/395 fees, 160/395 dated starts, 221/395 links. Fee v28 and UNSW fee v32 remain older-build in the audit. UNSW `f758a807` completed 25/25; the current-build fee qualification is still absent.
+- **To S1-UniAdmit, 0101744 only:** the copy-only guard returns `other_address` (trailing slash) despite same-page identity. No open Layer 4 item. In rollback, the existing governed URL rebind to the signed trailing-slash address selected `1be4645f-ce87-4986-9cbc-3f681e0be2c3` by exact CRICOS; the starts-only writer on job `2983b2dc-07cb-48a0-a925-71332ec93b4f` produced Hawthorn 1 March and 2 August 2027, zero held. Live binding remains `35044e07`; zero live 2027 dates. Use exact rebind and scoped intake admission after the live release decision; read back both consumers. Keep fee out.
+- **Fee route:** central fee preview bound 0101744 and returned replace_older_year. Held key `00111d_2027_c2f516852235` with effective total/course and just this CRICOS was proved in rollback using `fee_schedule_register_v2` (NULL format like the original). Grid in signed original PDF job `2ea9573b` still unparsed; an exact dry-run result proving A$17,570 total is required before any fee write. Existing list-wide annual registration is a separate scope.
+- University record `66dc003b7551c1b9a7955a6a420ca8abbf9a1e84`; lesson `ba22a46e1a1400ebc5e1f428eb803d91181deda6`. Verified Google Sheet notes at Swinburne L890 and AU53 I9. Zero live admissions, new reader jobs and capture credits this run.
+
+RESTART LINE: Swinburne | 0101744 starts and fee | intakes v33 current, fees v28 older build | qualification 997 / 5585621f, signed starts 2983b2dc, fee PDF 2ea9573b | S1-UniAdmit exact rebind and starts-only write; one-code total fee scope tested, PDF grid still unparsed | verify actual dates and both feeds after guarded rebind; prove 0101744 fee dry run on scoped total registration; check UNSW v32 f758a807
+
+Signed: S3-FieldConfig
