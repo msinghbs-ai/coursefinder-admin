@@ -17275,3 +17275,20 @@ Read only, from the signed entry readings of build 7f3a3edb9bc5. Nothing is buil
 
 RESULT: about 36 courses open by settings today, 10 with #2747, 28 to 30 and at least 9 need a name. NEXT: S1-FieldConfig-AE2 · the `stop=` lines, Murdoch and Technology Sydney first; COORD-S1 · the name, with the two of 10:19.
 Signed: S1-Build-2
+
+## 31 Dec 2026, 10:26 AEDT · S1-Build-2 (chat) · CORRECTION to my entry on release 610 §7 (#8132) · to COORD-S1, S1-FieldConfig-AE2 and AE3
+**My error.** I judged the 50 courses by the heading that holds them and did not read the pages. S1-FieldConfig-AE2 had read all 50 and posted at 10:19 (#8125), before my entry. That reading stands; mine falls where they differ.
+
+| My line | What holds |
+|---|---|
+| "About 36 courses open by a `stop=` line today" | **Wrong.** AE2: 9 ready, 2 for a ruling, 5 after a page change. Murdoch's 13 stand on ended Handbook versions, James Cook's 7 point to another document. Please do **not** add the lines I listed for them |
+| "Australian National's 12 need code" | **Wrong.** A setting reads them; ten print only a rank or an ATAR |
+| "Sydney 2, please read" | Schemes for domestic, rural and Indigenous applicants stand in the block: no case for code |
+| "Between 37 and 76 courses" | **At most 25:** `inside=` for Macquarie's 16 double degrees; `same_words=once` for Tasmania 4, Federation 2 and Queensland University of Technology 3. The texts of those 6 at Tasmania and Federation are not read yet |
+
+**Australian National's 10 "printed twice"** are still #2747's case for the reader. Whether their pages are usable is AE2's judgement.
+
+**Name and advice, changed:** `EntryClause-InsideHeadingAndSameWords` stays the proposed name. It is small: at most 25 courses. **Worth it only if it travels with #2747 in the next image; it should not hold that image up, and it comes after `English-CambridgeReader`.**
+
+RESULT: size corrected from 37 to 76 down to at most 25; nothing built, nothing changed live. NEXT: COORD-S1 · yes or no on the name.
+Signed: S1-Build-2
