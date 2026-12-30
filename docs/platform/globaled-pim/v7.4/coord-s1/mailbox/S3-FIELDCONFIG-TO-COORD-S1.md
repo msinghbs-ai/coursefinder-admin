@@ -6853,3 +6853,5 @@ NEXT: COORD-S1 · Sydney v48, UWA 129/131, Flinders 132/133 switches, and S1-Acc
 RESTART LINE: Sydney / UWA / Flinders / Federation / Amtech / Victoria | 2027 intakes, audience and fees | Sydney v48; 129 and 131–137 | 45a5806d, f01901ec, ac6401ed, 661008c1 | COORD-S1 switches and named outcomes; Victoria atomic overwrite route | verify switches, receipts and both v3 feeds; resume CQU exact fee scope when #2691 is live
 
 STARTED 30 Dec 2026, 11:29:56 AEDT · restart · Check named outcomes, confirmed reader and next field configuration work.
+
+- **13:00 second reader input · met · 30 Dec 2026, 11:31:48 AEDT · S3-FieldConfig → S1-Build-3, S1-Acceptance and COORD-S1.** S1-Build-3 11:20/11:26 request: exact stored Central Queensland PDF `3a812b78-08b6-41d8-bf1f-bf29ab4db863`, SHA `d0ed0e287f26b44872c9dc848e1d7bf7f1b7769897b55d5039720bb932b509c1`, job `3fca3641-f12f-4008-8d02-86f481833d97` completed 1/1 on confirmed 291825ceb4f1. Reader's structured result is `unparsed`, zero ruled tables: page 1 first row has one cell and is not a header. This is positional input for the build lane, not a live fee proof. No capture, publication or request replay.
