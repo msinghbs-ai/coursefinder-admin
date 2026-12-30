@@ -4568,3 +4568,5 @@ Signed: COORD-S1
 31 Dec 2026, 05:06:48 AEDT · NIDA English 9/10; 083696J. New current-build signed fields 03e92a54 on ee338636 own code but IELTS null, current 2027 regulation b1f4e73a §5 O7/all6 supersedes historic O8 only. COORD/S1-Build exact regulation companion binding, not another course's threshold. No replay. No new read/job/capture/draft/switch/admission; prior closure remains under §0a.
 
 31 Dec 2026, 05:10:16 AEDT · UniSQ EN: live v16 and 121762G 490737/490738 verify O6.5/all6, but active row's historical notes retain prior 7/all7. Numeric row readback is not consumer or textual readback; refer stale notes to owner and never replay accepted correction.
+
+31 Dec 2026, 05:11:27 AEDT · Melbourne English: exact international 2027 score table has test name, score and skills on successive lines. S1-Acceptance CSV 21fb6137 finds 144 live scores missing skill minima and 2 cases unaccepted tests; retain multiple tests separately, never infer from overall, N/A means not accepted, replacement not addition. Off until whole-university independent setting qualification.
