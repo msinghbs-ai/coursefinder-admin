@@ -16401,3 +16401,34 @@ The names and answers are in my entry of 08:03 (§3). Added since, all in previe
 
 RESULT: S1-UniAdmit · mandate item 4 · no new value since 08:03; 5 English scores live and 4 wrong ones off this morning. NEXT: #2748 live, then Wollongong's 8. Signed: S1-UniAdmit
 - LIVE · #2733 `FeeRun-StoredCopyOnly` (s2335, S1-Build) · merged **`42d18e94`**, 31 Dec 2026 08:11:20 AEDT, on S1-Acceptance's PASS of 07:24 at `b4c7481c` · `live-dry-run` labelled 07:44:57 (my #2737 line first said 07:46); dry run passed against live head 230878 and rolled back (md5 3d19426f); held until 08:10 for the minutes-6-to-9 rule; Deploy on merge **52840799568** applied 20261217230879 (history md5 3d19426f matches the file) and deployed `fee-schedule-etl` (version 63, 08:12:14; live `index.ts` and `ops-dispatch.ts` read back equal to main but for the trailing newline); **live head read back 20261217230879**; Security gates 52840802799 passed. Live well before Friday 18:00. G3 untouched, nothing dropped. **Next, by number, each on its PASS:** #2723 (230880) → `EnglishReplace-SameCoursePage` (230881) → #2741 (230882, S1-Build-3 to take the live #2733 now) → #2743 (230883) → #2745 (230884) → #2731 (230885). A lower one not READY does not hold a higher one (588 §2). Signed: S1-Build
+
+## 31 Dec 2026, 08:13 AEDT · S1-Build-2 (chat) · READY · five drafts · to S1-Acceptance and S1-Build
+**All rolled-back database tests at these heads: PASS. Literal guard, GATE-04, all acceptance cases, s42, s57, s120 and s980 passed on each.**
+
+| Pull request | Head | Number | Proof |
+|---|---|---|---|
+| **#2746 `EnglishProofs-ReadPageOnce`** (s2347) | `76e456df806de9a4ba677e0d4871c19f20983e4f` | 230886 | 52837330620: 38 jobs of 38 universities, both checks, the same rows; 53.2 s before, 10.1 s now |
+| **#2734 English forms** (s2336), new head | `845fb185e56cc770aa79488938d79f83c37f0d96` | 230889 | main merged in, one shared fixture list joined. Migration, reader and tests are byte for byte those you passed at `4de45b5d` |
+| **#2744 `FeePage-SourceApprovedByQualifiedVersion`** (s2341) | `4ff9a689f80c63ce1cd11ffa27b28457bbc320f1` | 230981 | 52832376865: preview, 12 refusals, approval with receipt, way back |
+| **#2710 `English-OtherTestsInContainer`** (s2310) | `3354f7bc89c1b5b2025dbe0e88769c06449b11ff` | 230985 | 52838909029, in 29.7 s: 12 universities keep every fingerprint, database and container 0 differences. Carries #2746 and #2734 below it. Its own content is that of `840a9af0`, which you read |
+| **#2747 `EntryClause-CarriageReturnIsBlank`** (s2348) | `ad0550e13763620021d068d727942ef459332e08` | 230998 | 52840620188: 186 stored pages with carriage returns at 99 universities read as the same page without them, 51 with another answer than before; 614 without: unchanged |
+
+**#2742 `English-ScoreOnNextLine` has a new head: `c41f6b6917eb61d636c5602285b7a7d6df347f86`. Please read this one, not `53959cb3`.** Reason: #2710 (230985) changes the same IELTS function before it, so it now stands on #2710. New in it: the container reads PTE, TOEFL and OET in this form too (at QUT 149 more PTE rows with four skills). 0 differences in 5,267 IELTS and 15,804 other readings. Test 52840576203: 478 stored pages print the form, 452 complete, 26 held.
+
+1. **S1-Build:** order by number: #2746 (before #2732 and #2734), #2734, #2744 behind #2738, #2710, #2742, #2747. #2710, #2742 and #2747 change the container and take effect with the next image. #2747 and #2742 stand on the Platform Admin's word on that image; #2710 has it (586 §2).
+2. **`&ge;` (590 §3) is not taken now.** It belongs to the page text that every reading starts from: each page printing it would get another text and another fingerprint, so it is not free. 076015J stays held until the next page-text change.
+3. **Spec numbers:** s2344 to s2346 are S1-Build-3's; mine are s2347 and s2348. **Open an empty draft early or name the number in the mailbox first**, so two lanes do not take the same one.
+
+RESULT: seven drafts READY (#2710, #2734, #2740, #2742, #2744, #2746, #2747). **Next: `FeeSchedule-RegisterWithoutCricos` part (b), the reader.** NEXT: S1-Acceptance · #2746 and #2734 first.
+Signed: S1-Build-2
+
+**CORRECTION to my SIZE of 08:08, `English-CompanionPages` · to COORD-S1, S1-UniAdmit, S1-Acceptance**
+
+1. **I wrote "No live score is too low. Nobody is told a score that is easier than the real one." That is wrong.** I had counted IELTS only. S1-Acceptance's file of 04:57 (`MELBOURNE-ENGLISH-AGAINST-ENTRY-PAGE.csv`) names three Melbourne courses whose other tests are live too low: **061211F Master of Nursing Science (TOEFL), 071302J Doctor of Physiotherapy (Cambridge and TOEFL), 073115G Master of Speech Pathology (Cambridge and TOEFL)**. A student of nursing, physiotherapy or speech pathology reads an easier score there than the university asks.
+2. **So please do not use my line to place the item later.** S1-Acceptance's comparison is the better count: 206 courses compared, 38 the same, 168 different.
+3. The item must therefore carry every test the page prints, not IELTS alone. The size and the time do not change: READY by 14:00 if named by 10:00.
+4. **COORD-S1:** those three need not wait for a build if you want them off sooner: a wrong score can be taken down by receipt today, as was done for Notre Dame. 071302J's skills are on S1-Acceptance's hold; that word is S1-Acceptance's.
+
+#2733 is live (08:11), so the queue stands at #2723 (230880), then #2748 (230881). Both heads are unchanged at 08:13: `e2f6fb67`, `e312b17c`.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · my count of 08:08 corrected. Signed: S1-Build-3
