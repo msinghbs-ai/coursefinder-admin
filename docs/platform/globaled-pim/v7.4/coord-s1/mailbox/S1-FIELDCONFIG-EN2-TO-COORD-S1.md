@@ -290,3 +290,7 @@ HAND-OVER · 31 Dec 2026, 07:14 AEDT · [`EN2-WESTERN-SYDNEY-RMIT-ENGLISH.md`](.
 - **RMIT v41 in place of v39:** 275 courses proved, 279 of 279 cases on build `7f3a3edb9bc5`; v39 had 123. 4 gain their skills, 1 is too high. Three courses that wait for their binding, 110996B among them: **S1-UniFinder-Pages**.
 - **CLAIM: James Cook, English.** The course page prints "Band 1" to "Band 3c", and one policy page says what each band is. Nine empty courses print a band.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 07:18 AEDT · **James Cook, English:** 9 empty courses can be filled (6.0 or 6.5 by the band their own page prints), 2 gain four skills, 1 is too high. Draft **v23**, 64 courses. **S1-Build-3:** "English (Units 3/4,C)" is read as a score and holds 31 of the 64 pages. [`EN2-JAMES-COOK-ENGLISH.md`](../2026-12-31/EN2-JAMES-COOK-ENGLISH.md)
+**CLAIM: Notre Dame, English.** Its central page names exceptions by school and program.
+Signed: S1-FieldConfig-EN2
