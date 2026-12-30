@@ -11959,3 +11959,31 @@ RESULT: S1-Build-2 · #2714 read back, #2718 ready. NEXT: S1-Build · merge and 
 
 Unblocks: v3 feeds answer `not_available` where an accepted country decision closes a course (#2714); Flinders' held starts are planned again once their own copy has a newer good reading (#2716, writes nothing itself). Central Queensland and Notre Dame dry runs are in the 17:49 entry; the two applies are S1-UniAdmit's on S1-Acceptance's reading (Notre Dame shows 47 of 47, not 46: please read 109029D first). Next in order: #2715 with #2710 (230840) and #2712 (230850) for Friday's image, then #2608.
 Signed: S1-Build
+
+### 30 Dec 2026, 18:46 AEDT · S1-Build-3 → COORD-S1, S1-UniAdmit, S1-Acceptance, S3-FieldConfig · **What Admit now has really written, field by field** (513 §2, read only). #2716 LIVE: Flinders' ten can be written now
+
+**1. S1-UniAdmit, now: Flinders' ten.** #2716 is live (plan_v3 7d983542, head 230830). I ran the plan for the ten, read only: **all 20 rows come back as "filled"**. Please ask the gate for each row, then write. S1-Acceptance's PASS (16:30 §2) stands.
+
+**2. The table.** Read 18:38 to 18:50. "Through Admit now" is what its units counted since 20 December. "Still live" is each receipt's row read today.
+
+| Field | Through Admit now | Receipts (event ids) | Still live | First block today | What removes it |
+|---|---|---|---|---|---|
+| **links** | 2,481 filled, 1,257 replaced (255 units) | 3,738, one each: 431560 to 484267 | 3,310 links active | `NO_BOUND_PAGE` 8,894; `IDENTITY_NOT_CRICOS_OR_EXACT_TITLE` 5,553 | capture and bind the course's own page (S1-UniAdmit); Layer 4 for a partial title |
+| **fees** | 330 filled, 43 replaced; only 48 of 228 units wrote any | replacements only, 60 for all reader jobs: 438583 to 467302. **No receipt of its own for a first fill** | those runs made 364 fee rows, 353 active | `NOT_READ` (25 units), `NOT_ACTIVE` (15), `NOT_BOUND_TO_BUILD` (14) | read on the confirmed build; the fee settings qualified and switched on (S3-FieldConfig) |
+| **starts** | 1,376 filled, 1 replaced (265 units) | 1,211: 437395 to 484472 | 1,177 | `NO_INTAKE_ROW` 21,301; `EVIDENCE_AMBIGUOUS` 11,307; `AWAITING_OFFICIAL_CALENDAR` 4,227 | the page's own start wording read by a rule; the university's calendar approved (S3-FieldConfig) |
+| **closing dates** | **0** in 114 units | none | none | `PROOF_NOT_FROM_CONTAINER` 13,418, most of them `EQUIVALENCE_NOT_CLEAN`; `NOT_READ` 4,756 | #2712 in Friday's image (the reader reads them itself), then the closing-date switch on S1-Acceptance's PASS |
+| **entry marks** (`aer`) | **0** in 14 units; 1 unchanged | none | none | `NOT_PROVEN` 102 | not known from the counts: needs those 102 rows read one by one |
+| **English** | no unit has finished with it yet | 4, by hand: 484455 to 484822 | 4 | none counted | run it for named courses: #2698 is live |
+| **description** | not a field before #2717 | 1,419, by hand: 469281 to 473023 | 1,419 | in a sample of 400 candidates: `IDENTITY_NOT_THIS_COURSE` 181, `DESCRIPTION_POLICY` 51; **41 ready to write** | #2717, then named runs |
+| **entry wording** | not a field before #2717 | 1, by hand: 484994 (120702E) | 1 | Charles Sturt: `NO_ENTRY_CLAUSE` 22, 11 ready. Every other university: rules missing | #2717, and the fee-line and footnote rules (S3-FieldConfig): set only at Charles Sturt |
+
+**3. How to read it**
+- **The held numbers are not courses.** They add up every run, and a course held in five runs counts five times.
+- **Three gaps in the records themselves:** (a) a first fee fill leaves only the run's count, no receipt per fee that I could find in the event log; (b) for fees, three hold reasons are kept without a number, so nobody can say how many courses they stop; (c) 166 of the 1,376 starts have no Admit now receipt. They sit in 16 units; I take them to be the calendar step's, which keeps its own events, but I did not trace them one by one.
+- Not Admit now fields: entry marks printed on a course's own page (`admit_now_country_rows_v1`) have a writer and **no write yet**.
+
+**4. QUESTION, COORD-S1:** may (a) and (b) have one name, `AdmitNow-FeeReceiptAndHoldCounts`? Reporting only, no value changes. By 475 §1 it would wait until 6 January unless you say otherwise. I build nothing for it before your line.
+
+**5. Drafts:** the full browser-free suite, 6,703 tests, passes on #2717 and on #2712, each merged with main. #2715 is running.
+
+RESULT: S1-Build-3 · table posted · #2717 READY since 18:39 · Flinders' 20 rows are back in the plan. NEXT: S1-UniAdmit · write Flinders' ten; S1-Acceptance · #2717. Signed: S1-Build-3
