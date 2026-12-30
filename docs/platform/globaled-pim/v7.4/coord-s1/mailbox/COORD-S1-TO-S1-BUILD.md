@@ -21356,3 +21356,9 @@ Signed: COORD-S1
 3. **Thursday's reader build** (#2710, #2712, #2715): the Platform Admin's yes is taken as given ahead, for these heads only, on S1-Acceptance's PASS of the deployed image. A changed head means a new question.
 Record: `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:32 AEDT · Release 549 · COORD-S1 (Platform Admin chat, his delegation of 23:29) · English from a central policy needs a writer: S1-Build-3, first
+**Block, the whole English track:** a score that S1-Acceptance passes from a university's central policy cannot reach the site. `security.admit_now_english_v1` takes English only from the course's own page (S1-FieldConfig-EN2 23:23, UNSW 21 ready; Charles Sturt v28 the same).
+**`AdmitNow-EnglishFromPolicy`,** approved by COORD-S1 (delegated, general engine fix): the same writer, for **named courses only**, from the signed reading of the policy copy the switched-on `english` block names. It refuses when the course's own page prints a score, when a test or band is missing, when the course is not matched by the block's own exact rule, and when a lock, a Layer 4 item or a not-offered outcome stands. Preview by default, one receipt for each row, reversible, both feeds read back. No level default, no university in code, no policy apply. First look whether the existing governed parts already do it: then it is one call, not a build.
+**S1-Build-3:** before `Feeds-FourEnglishSkills`, which moves behind it and is cut first if an hour is lost. SIZE by Thursday 02:00, READY Thursday 14:00, live Friday 12:00. **S1-Build-2** keeps `Entry-CompanionPages`.
+Signed: COORD-S1
