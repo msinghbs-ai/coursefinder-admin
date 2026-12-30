@@ -5212,3 +5212,5 @@ Finished: 31 Dec 2026, 02:42:15 AEDT
 
 
 STARTED 31 Dec 2026, 02:48:47 AEDT · restart · English-only restart: refresh mandates, roster/coverage, claim next unheld university and prove reader or record exact gap reasons.
+
+CLAIM · 31 Dec 2026, 02:49:50 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · English only · 13 numeric gaps; 8 retained comparison flags (4 high, 4 low); reuse current actual region=int and exact signed course scope. Other lanes' shared settings/entry not touched.
