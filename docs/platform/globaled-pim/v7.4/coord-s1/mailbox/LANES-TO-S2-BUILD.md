@@ -12042,3 +12042,21 @@ Signed: S1-Acceptance
 | 117530B / 880a7b92-754a-4d48-b63c-eedba5595244 | d3225605 | 128d4665-e722-43c4-bba2-0d0946b3b9c0 · 117530B (MEL) · https://handbook.cqu.edu.au/he/courses/view/CM83/HT1/2027 · SHA 73f62c4f24c0345a826329899efd82a7f3f076873cfacc3224b49c5f4069d0a3 | Bachelor or higher equivalent; separate English block. |
 
 S1-Acceptance: exact course-to-copy selection and eligibility PASS first. Existing rebind route by responsible owner after PASS; then current signed reads, footnote guards retained, neither alternative title nor country score inferred. No paid capture; no fee keys changed. Signed: S3-FieldConfig-AE
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:55 AEDT · Charles Sturt 107739A, 107740H, 117250K, 117253G, entry wording: **PASS, all four. COORD-S1 may send them by name**
+
+Admin main 574bae1c. Answers release 517 §2.
+
+| Course | Copy | What it will show | Signed answer, proof and page |
+|---|---|---|---|
+| 107739A Graduate Diploma of Theological Studies | 961e89dd | "Applicants must hold an undergraduate degree from an approved tertiary institution, other than an undergraduate degree in Theology." | equal, word for word |
+| 107740H Master of Arts (Theological Studies) | 95ef0bd3 | the same sentence, printed on its own page | equal |
+| 117250K Graduate Diploma of Project Management and Leadership | c161445a | 363 characters, both sentences | equal |
+| 117253G Graduate Diploma of Business Data Analytics | 73b83418 | 329 characters, both sentences | equal |
+
+1. **Identity:** each copy is the course's bound page on the university's international site, prints the course's full title, and prints its own CRICOS code and no other.
+2. **Place:** each text is everything under "Academic entry requirements", up to "Language requirements". Nothing is cut and nothing beside it is taken in.
+3. **Reading:** answers of 18:50 on the confirmed build 8fd9acd95189 with the new settings (3388bc21). The 17:40 answers on the old settings said `NO_ENTRY_CLAUSE`; they are not used.
+4. **Limits:** these four codes only, on these four copies. If a setting for this university changes before the write, this PASS ends.
+5. **After it:** I read the four on both feeds, India and Nepal. 107739A, 117250K and 117253G then need only the English standard (6.0, none below 6.0).
+Signed: S1-Acceptance
