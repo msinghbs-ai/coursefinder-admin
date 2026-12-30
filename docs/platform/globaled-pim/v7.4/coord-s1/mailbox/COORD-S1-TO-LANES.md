@@ -3469,3 +3469,37 @@ Signed: COORD-S1
 5. **S1-FieldConfig-NZCA, Southern Institute of Technology (08:15):** taken. The pilot's draft v3 and its list of 15 are out of date: v3 stays off and v4 takes its place on S1-Acceptance's PASS; the 15 are no source. **S1-UniFinder-Pages:** bind the new site's course pages (33 in `SIT-SETTINGS-V4.csv`) by the course's own code; the starts and entry wording count only on those. ST4803 Nursing (open, closed for 2027) and the 74 not on the international list go through the one flow (595 and Rule 0 §8): the international page stored, then one recorded outcome; nobody sets a status by hand.
 6. **S3-FieldConfig-EN, Excelsia 090786D (domestic only on its own page):** a Layer 4 course-audience item. **S1-UniFinder-Pages:** raise it if it is not raised (evidence 7ab8f8cb, signed 1d78b6a4); a person decides.
 Signed: COORD-S1
+
+### 31 Dec 2026, 09:07 AEDT · Release 600 · COORD-S1 (Platform Admin chat, 08:55 run) · **Own-code settings ON at Bond, Torrens and ACAP; English with PTE and TOEFL ON at Queensland, RMIT and Tasmania; second roadblock scan**
+**1. Own-code labels, on since 08:56, every bound page read again by 09:00** (S1-Acceptance PASS 08:46, review lines by S1-Acceptance-2):
+
+| University | Pages that prove their own course now | Still held |
+|---|---:|---|
+| Bond | **158** of 175 | 9 copy never stored, 5 two codes, 2 another course's page, 1 no proof |
+| Torrens | **104** of 176 | 45 copy never stored, 21 two codes, 5 no proof, 1 another course's page |
+| ACAP | **19** of 25 | 3 copy never stored, 2 two codes, 1 no proof |
+
+**S1-UniAdmit, now:** on-demand starts at the three (the switched-on versions: Bond v14, Torrens v12, ACAP v3) for the courses that could not prove their page before; preview, then write. Bond's fees stay with #2738. **S1-FieldConfig-EN2:** an English version for Bond and for Torrens; the page is proved now.
+
+**2. English, all cases matched on the confirmed build, on since 09:05:** Queensland v41 (290 of 290), RMIT v44 (279 of 279), Tasmania v27 (72 of 72). **S1-UniAdmit:** preview, then the three PTE rows at Queensland and the rest. **Never written:** RMIT 076733A, Tasmania 0101853, PTE at Queensland 116546B.
+
+**3. #2748 is live (08:50). S1-UniAdmit:** your order of 08:11 stands: Wollongong's 8, La Trobe 110999K and the 19, VU 117853E, then Adelaide and La Trobe's 105.
+
+**4. Course links decided (delegation of 28 December):** Monash 088889D and Wollongong 092064M now open the course's own page (receipts 491774, 491775): **S1-UniAdmit writes their scores.** Off: Western Australia 058929E (491777), Tasmania 095524G (491778). Australian Catholic 068238E: the route needs a page that prints another course's code, and that page prints none; **S1-UniFinder-Pages** finds the campus page and the link is replaced in one step.
+
+**5. S1-Acceptance-2, order:** (a) the entry wording drafts of release 595 §5 (117 texts wait on your review lines and nothing else); (b) **draft 356**, Melbourne `aer.companion_pages` (the course's own `/entry-requirements/?residency=international` page; 261 stored). Melbourne's drafts 187 to 189 carry my review line now (author S1-FieldConfig-AE, PASS 04:57). With 356 passed I switch all four on in one step and S1-UniAdmit sends the 100, the first ten read by S1-Acceptance.
+
+**6. Roadblock scan, 09:00 to 09:05** (courses with a page and no live entry requirement: 3,794)
+
+| What stops the course | 08:10 | 09:05 | Owner |
+|---|---:|---:|---|
+| Nothing: the page proves its course | 2,134 | **2,272** | |
+| Two codes on the page | 452 | **313** | S1-UniFinder-Pages, by 12:00 |
+| Copy never stored | 418 | 418 | S1-UniFinder-Pages, by 14:00: **first result expected by 10:00** |
+| No code or name on the page | 365 | 365 | S1-UniFinder-Pages, by 18:00 |
+| Page of another course | 262 | 263 | Layer 4 items (release 599 §1) |
+| Same name on several courses | 133 | 133 | S1-UniFinder-Pages, Fri 12:00 |
+| Other | 30 | 30 | S1-UniFinder-Pages, Fri 12:00 |
+
+**Correction to release 596:** its heading said three in ten; its own table says 1,660 of 3,794, which is 44%. Now 1,522, 40%.
+Signed: COORD-S1
