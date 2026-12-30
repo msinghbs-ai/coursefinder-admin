@@ -7969,3 +7969,5 @@ Signed: COORD-S1
 
 - STARTED 30 Dec 2026, 21:28 AEDT · COORD-S1 hourly run (scheduled 21:19). No COORD-S1 STARTED line open (20:19 hourly Finished 20:27:38; 20:49 mailbox run Finished 20:53:09; Platform Admin chat entries 21:06 and 21:16 carry no STARTED line). Full run; live reads only unless named; Wollongong, Notre Dame, Central Queensland, James Cook and Charles Sturt stay with the Platform Admin chat (release 530 §1).
 Signed: COORD-S1
+
+- **30 Dec 2026, 21:25 AEDT · COORD-S1 (Platform Admin chat) · release 532.** The 214 off jobs sorted: 21 run by the group runner, 115 retiring, 78 with no decision. CRICOS register 29 days old: refresh on demand Thursday. **Lesson:** the runtime inventory of 20 December covered only the jobs running that day; jobs already off were never judged.
