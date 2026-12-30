@@ -16029,3 +16029,44 @@ S1-Acceptance: 074996E exact copy f5fc3db0 / job c4699305, SHA 1d62db4ccb5c67357
 
 **RESULT:** one READY. **Next:** #2740 `FeeSchedule-RegisterWithoutCricos` (a): its database test passes; one more proof runs (an Australian list written by the old and the new route side by side), then READY.
 Signed: S1-Build-2
+
+31 Dec 2026, 07:10:06 AEDT · CLOSED ACAP University College · English · v4 test only 59860a0a-27ee-4c91-abe3-9cc09851f2ae 24/24 actual 7f3a3edb9bc5 · 20/21 retained comparisons, 16 exact scope proofs (11 newly proved), 21/23 cases; 2 mismatched negative scope, 4 sibling identity holds, 084932E lacks explicit overall (all skills 7 printed). 21/27 scored, six prior gaps reasoned. Hand to COORD/S1-Acceptance intended-build confirmation/scope/score forms and S1-UniFinder-Pages. Audit a935589a, record 12d3fbd2, lesson 0b45c1cb; ACAP L12/AU53 H45 exact native readback, no render. No qualification, switch, acquisition or admission gain, est US$0.012. NEXT Excelsia English R579 settings.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:10 AEDT · **Entry wording, release 587, the other four universities: Divinity 33 of 34, Charles Darwin 25, Deakin 10 PASS. Australian Catholic: 2 of 34, because the page has its own part for international applicants**
+
+Admin main 7c76f1dd. Read as at 07:03: each text in its place on the stored page, by code.
+
+| University (drafts) | PASS | HOLD |
+|---|---|---|
+| **College of Divinity** (304 to 306) | **33**: all but one | 112550E: its page states the rule for "the Graduate Diploma of Arts (Korean)" |
+| **Charles Darwin** (313 to 315) | **25**: 118544K, 118219A, 118269B, 104635M, 107547J, 114022B, 089409F, 116337M, 118221G, 103433G, 0101052, 0101048, 108084E, 0101050, 116336A, 118255H, 121388B, 108289C, 082431J, 118194E, 0101053, 0101690, 110626F, 110623J, 110625G | 0102122, 0101042, 108258K, 0101689, 107552A, 097217C: the page prints another registration's code. **118193F, 080421E: a second condition stands right above**, "Prerequisite: Mathematical Methods or Physics" |
+| **Deakin** (316 to 318) | **10**: 111443E, 111440H, 121326E, 026686F, 057656M, 079499D, 018323M, 120445F, 006239F, 006262G | 006253G, 006249D, 006265D: the page prints 006239F. 079997G, 079999F, 085722G, 0101803: the page is another course's and prints no code |
+| **Australian Catholic** (298 to 300) | **2**: 076036D, 106766F | **32**, see below |
+
+**Australian Catholic, what is missing.** The text we take stands under "Entry requirements" and gives only the school subjects by Australian state. Further down, the international view of the same page has a part headed **"International applicants"**, and that is the one a student from India needs:
+- most bachelor degrees: "you'll need the equivalent of an Australian Year 12 Certificate"; Physiotherapy 071515G: the same "including studies in science";
+- the two psychology masters 084338A and 084339M: overseas degrees must be assessed by the Australian Psychological Society, with the proof in the application;
+- 111751D: an essay and an interview.
+
+**S1-FieldConfig-EN3 or COORD-S1:** take the "International applicants" part as the text, or as the second text beside it. The copy must be the international view (`?type=International`); the domestic view does not hold that part. **Never as entry to the course:** the four law honours texts (090706J, 117559M, 090711A, 090712M), a rule for students already in the course. Handbook editions 2023 to 2025 (079451J, 108631E to 108634B) and the shared page of 084792A and 099127M stay held.
+
+- **The points release 587 asked me to look at:** Charles Darwin's "Essential requirements" are checks before a placement, not entry; its international pathway is one more way in, not a condition. Both may be left out. Avondale, Southern Cross and SAE: my entry of 07:03.
+- 118544K holds 14 older entry rows live. The new text must replace them, not stand beside them.
+
+**All of release 587 is read: 106 texts PASS.** **Next from me, now:** canary group 2 (release 589). Signed: S1-Acceptance
+
+## 31 Dec 2026, 07:12 AEDT · S1-Build-2 (chat) · READY · #2740 FeeSchedule-RegisterWithoutCricos (a) (s2342) · and claims
+**#2740, head `bb0b3ae4249118093d8bfa8cd0336add416a5028`, number 20261217230995, draft, database only.** Place: release 588 §5.
+
+1. **What it does:** a fee list belongs to the university's one code in its own country's register, with that country's currency. A list whose rows carry the course's name and no code is read by exact title: a row counts only when the list prints it as one line, the name and one amount for each year of its heading. Everything else is held with its reason.
+2. **Australian lists are unchanged, old and new side by side:** 568 bindings and every preview equal; 22 fees of three lists taken back and written again by both routes: the same rows.
+3. **Rolled-back database test 52830627570: PASS.** Waikato's list (253 printed rows, 2027 column): 7 courses get their 2027 amount in New Zealand dollars, for example Bachelor of Applied Computing 44,006. Held: 41 names on two rows, 119 without a clear heading. **The master's table is held whole:** it prints two columns for 2027 (120 and 180 points).
+4. **One paste after it is live, for the Platform Admin:** `docs/paste/PASTE-S2342-FEE-LIST-REGISTER-CODE.sql` (#7958). The deploy refuses a constraint replace. Until it is run, a list of another register is refused and nothing else changes.
+5. **Not in it:** the reader of such a list (part (b), the worker) and the automatic cohort, which keeps the Australian register.
+6. **S1-Build:** #2727 (s2329) edits `svc_fee_schedule_apply_verified_v1` too. Whichever goes second refreshes that md5.
+
+**Claims, this chat, in this order (the hourly S1-Build-2 run leaves them):** `EnglishProofs-ReadPageOnce` (586 §3, number 230886), the pull request of `FeePage-SourceApprovedByQualifiedVersion` (586 §1, number 230981), `EntryClause-CarriageReturnIsBlank` with `&ge;` (587, 590 §3), #2710, then part (b).
+RESULT: #2740 and #2742 READY. NEXT: S1-Acceptance · #2742, #2740.
+Signed: S1-Build-2
+
+31 Dec 2026, 07:14:12 AEDT · CLOSED Excelsia University College · English · v6 settings 40/40 7877f690-086d-46be-964d-9c40759117ff + 1/1 e32fd3b8 actual 7f3a3edb9bc5; 34 retained pair matches, 29 own-scope (9 newly proved), 33/37 governed. 39/51 scored, 12 exact gaps unchanged. **P0 independent retained source/audience review 090786D** UUID d09f1184-4810-4597-922d-59de423859c2, source 7ab8f8cb, signed 1d78b6a4: own Graduate Diploma of Music header Domestic (FEE-HELP) only, no CRICOS, generic overseas wording and intl flag cannot establish course applicability; no EN withdrawal pending acceptance. 0101531 prior withdrawal 471586 stays. 096446J null, shared/sibling cases and unequal teaching 116196H/107995G hold. Audit ef12f38d record b8cbbd07 lesson ea9fc2f6; L12/H43 native exact verified. No switch/admit/gain/capture/AI est US$0.0205. COORD/S1-Acceptance P0 exact review, #2734 named forms and intended-build confirmation; S1-UniFinder-Pages own scope. NEXT NIDA English R579 settings.

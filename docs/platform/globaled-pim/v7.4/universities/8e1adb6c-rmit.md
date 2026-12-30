@@ -1715,3 +1715,6 @@ Four specifically named lead cases have a live 1 March Semester 1 start and no a
 The same 24 February row names 0100711 (Graduate Diploma in Early Childhood Education); it has no active dated 2027 start to match. No dates were written. `closing_rows_rule_v1` returned null for RMIT. Test the named qualification, the Application deadline column and the Semester 1 heading in the RMIT closing setting after the new reader is confirmed, with 3 March and July as refusals. Verify the live writer before committing a deadline.
 
 BP366 still has no enforced exact-course scope, qualified fee source or signed annual-column receipt. Three official links remain pending Layer 4. Western Sydney's 52 pairs stay with COORD-S1 under FC-40. RMIT §4 held checks 0 → 0, §4b receipts 0, gain 0 courses. One new page captured and read. Window `03a56a8d-4752-42f4-af4e-1ab62ea35137` closed. Capture receipt and plan balance 38,311 → 38,310 reconcile to one Firecrawl credit despite zero in the window tally. No AI charge.
+
+### 31 Dec 2026, 07:14 AEDT · English (S1-FieldConfig-EN2) · draft v41 in place of v39
+English stands on the main course page; the "Apply now" page prints none. 275 courses proved, 279 of 279 cases (job `cd59f735`). 4 gain skills, 114236K too high. Record: `coord-s1/2026-12-31/EN2-WESTERN-SYDNEY-RMIT-ENGLISH.md`.
