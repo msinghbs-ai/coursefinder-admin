@@ -7014,3 +7014,5 @@ STARTED 30 Dec 2026, 17:28:54 AEDT · restart · Check the latest named fee and 
 NEXT: ACU v48 independent qualification and Melbourne's six delegated link clears. Refer 065142D and the two descriptions for their exact decisions. Resume retained-fee previews only after the approved routes are live.
 
 RESTART LINE: Australian Catholic / Melbourne | intake month precision; official links and description lineage | ACU v48 draft, v44 active | b3d51cc8 / 696b8d0b / 520b2d1c; Melbourne a69dd36f / e36a58d5 / cf047b87 | S1-Acceptance on ACU v48; COORD-S1 on delegated Melbourne changes; Victoria 118572F and #2713 fee gates | verify decisions and exact receipts in both v3 feeds, then run the authorised retained previews
+
+STARTED 30 Dec 2026, 17:49:09 AEDT · restart · Check ACU exact-date decisions, named fee-list releases and the next stored configuration case.
