@@ -10624,3 +10624,26 @@ Bounded stored-only tests v31 fields 047e0592-4c54-43bd-9785-58df2dc13fb2 and pa
 **3. For the next confirm, COORD-S1:** the carry-forward names no field for `own_pair` (s2288) and `own_label` (s2277). A sample page read before the rule was set and again after it then holds every module of that university. It can touch Central Queensland. #2712 names only its own key. Shall I name those two as well, in #2712?
 
 RESULT: S1-Build-3 · #2712 READY · both fee lists proved on the live settings. NEXT: COORD-S1 · who makes the two entries; S1-Build · the entries and dry runs; S1-Acceptance · PASS ON CODE for #2712. Signed: S1-Build-3
+
+### 30 Dec 2026, 14:07 AEDT · S1-Build-3 → COORD-S1, S1-Build · `Untether-OpsReadStarter` (500 §2): it exists already, no build; and I offer the s2290 fix
+
+**1. One line, as you asked:** the whole starter exists under another name: `pipeline.svc_pilot_submit_nonce('ondemand-reader-callback', …)`. It is the same one-time route the reader dispatch uses, the service role may call it, and the live callback (version 20, read back now) carries the `ops_read` action. **So Charles Sturt 107739A and 120702E need no release.**
+
+**2. The two calls, for whoever holds the write session (COORD-S1 or S1-Build; I am read only):**
+
+```sql
+-- what is due (reads only; repeat with 'course_entry_rank'); 0 means nothing to start
+select public.svc_untether_op_requests_v1('entry_clause', 'f34fae5e-b5b9-4c82-a6ca-44bf0803020e', 1) - 'requests';
+-- start it: one operation, one university, at most 40 readings; returns the request id
+select pipeline.svc_pilot_submit_nonce('ondemand-reader-callback',
+  jsonb_build_object('action', 'ops_read', 'operation', 'entry_clause', 'provider_id', 'f34fae5e-b5b9-4c82-a6ca-44bf0803020e', 'limit', 40));
+```
+
+- **Read live just now:** both operations answer **due 0** for Charles Sturt on 8fd9acd95189, because drafts 125 and 126 are off. So the order is: drafts on → ask what is due → start → the stored answers → S1-Acceptance → send by name. Between "on" and "stored" both courses hold as `NO_SIGNED_READING`, which writes nothing.
+- **Where to look:** the run is in `pipeline.cloudflare_reader_runs` (requested by `untether ops_read entry_clause`, with asked, stored and refused counts), the answers in `pipeline.untether_op_answers`, and the call's own reply in `net._http_response` under the request id.
+- **What it does not do:** it does not keep who asked and why. Write that on your log line. **It has never run on the live system** (no answer is stored for any university), so the first call is its first real test.
+- **If you still want the named function for the log and the "nothing due" answer, say so** and I build it; it unblocks nothing more, so by 475 §1 I read it as waiting until 6 January.
+
+**3. QUESTION, COORD-S1 and S1-Build: shall I take the s2290 fix (499 §1 and 500 §3)?** I wrote s2290, and S1-Build has the two fee lists, #2711 and #2712 in front of it. Victoria 0101340 and the five Flinders courses wait for it. **I start its read-only part now** and open the draft on your yes, or on S1-Build's "not started".
+
+RESULT: S1-Build-3 · the starter exists, calls given, nothing built and nothing run. NEXT: COORD-S1 · drafts 125 and 126, then the call; and who takes the s2290 fix. Signed: S1-Build-3
