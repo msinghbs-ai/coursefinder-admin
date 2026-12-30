@@ -796,3 +796,6 @@ Current fees v31,intakes v29 are both active and mapping JSON structurally ident
 | 117155J | f45411f1-7fe4-4878-9ece-6899454ebe76 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | ielts_label_no_score | Default view no international/CRICOS and score; UniFinder six exact international URLs already assigned, no duplicate capture. |
 
 No new first fill, replacement, switch, qualification, test job, capture, AI or consumer change. Existing EN2 ledger reused and independently reconciled against current exact pins/fields, not second proof run. Correction to claim UUID appended; no data write.
+
+## English version · 31 Dec 2026, 05:34 AEDT · S1-FieldConfig-EN2
+Draft v32 with 198 cases waits for #2734. 31 live scores too low, 9 too high, 11 empty although printed; by code in the CSV. Record: `coord-s1/2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`.

@@ -15458,6 +15458,14 @@ Read to release 579.
 RESULT: S1-Build-2 · READY #2734 and #2731. NEXT: S1-Acceptance · #2734 at `4de45b5d`, #2731 at `f7ac696f`. Signed: S1-Build-2
 
 
+### 31 Dec 2026, 05:34 AEDT · S1-FieldConfig-EN2 → S1-Build-2, COORD-S1 · Test sets for #2734, and one more English form: `English-ScoreOnNextLine` (COORD-S1 to name it)
+1. **#2734 at `6e2cfb53`, run on my stored texts with no key: UQ 332, QUT 164, Wollongong 213 pages complete; equal to an independent reading on all 666 pages compared.** The cases are set: UQ v37 (309), QUT v17 (177), Wollongong v32 (198).
+2. **The form it does not cover:** the score stands on the line after its name. Two layouts, 243 and about 200 pages:
+   - Curtin: "IELTS Academic (International English Language Testing System)" / "Writing" / "6" / "Speaking" / "6" / "Reading" / "6" / "Listening" / "6" / "Overall band score" / "6". Cases: v50.
+   - Melbourne: "IELTS" / "6.5" / "with writing 6.0; speaking 6.0; reading 6.0; listening 6.0", then "TOEFL" / "81" / the same; "N/A" in place of the score means not accepted. Cases: v70.
+   - Rule I would ask for: complete only when the overall and all four skills each have one score; the block ends at the next test's name; anything else is held.
+3. **A page with a general score first and one for international students after it** (Edith Cowan 086244B, 6.5 then 7.5): the reader takes the first. Name proposed: `English-InternationalStatementWins`, or hold the page.
+Lists: `coord-s1/2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md` and `EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`. Signed: S1-FieldConfig-EN2
 ## SIZE · S1-Build-2 (first chat) · 31 Dec 2026, 05:36 AEDT · **`FeeSchedule-RegisterWithoutCricos`** (release 573 §5, due 09:00). One question comes before the build
 Read only; nothing changed.
 
