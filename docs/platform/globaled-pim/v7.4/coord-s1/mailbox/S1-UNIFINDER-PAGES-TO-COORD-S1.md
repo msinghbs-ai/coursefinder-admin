@@ -74,3 +74,41 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 00:25 AEDT · S1-UniFinder-Pages · STARTED (second run)
 **Claim:** the 573 courses not yet listed: Macquarie, Curtin, Sunshine Coast, Federation, Western Sydney, New England and the smaller ones; also Charles Sturt's seven panel-empty copies (release 547) and the lines naming this lane in S1-FieldConfig-AE3's tables and S1-Acceptance's 23:4x verdicts. First, S1-UniAdmit's CAUSE5 list is compared with the 1,495 already handed over.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 00:52 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · All 2,068 courses now have a line, 46 lists; 12 lines of last night's lists corrected and 37 of Tasmania's given a better reason
+
+**Correction first, my mistake.** Last night I searched only the newest copy of each address and only the words on the page. The field reader also reads codes that sit in a page's own data and are not in its words. I have now checked the field reader's code on every stored copy of the course and handbook pages of every university, beside the words of the newest copy, and compared my lists with S1-UniAdmit's 64 "own code on a stored page" and the 29 December "current list" files. What changed:
+| University | Codes | Was | Is |
+|---|---|---|---|
+| Canberra | 095928K, 095938G, 096887F, 098210B | not published | own page only in a past edition (2022 or 2024) |
+| Flinders | 111913B | not published | own page only in the 2025 Handbook |
+| Adelaide | 121746G | not published | the 2027 domestic view carries its code; the international address answered 404 on 22 and 24 Dec: COORD-S1 decides |
+| Sydney | 114098D, 118538H, 110294K, 115606C | not published (115606C: domestic flyer only) | printed in their own rows on 2027 Handbook pages shared with others: COORD-S1 decides |
+| Monash | 034891A | open | only on the study abroad fees page |
+| Torrens | 102490F | not published | still not published; its address printed it until 29 Sep and now prints 121036D |
+| Tasmania | 37 research courses | open | code only on the 2027 research fee schedule, no page of its own |
+Every list has a new last column, `named_in_a_current_list`: a course may have no page and still be on a 2027 fee list or student guide. **Please read it before treating any "not published" line as not offered.** Not located by this lane: Melbourne 041631G and 045532M (left open).
+
+**All 46 lists, `2026-12-30/PAGES-<UNIVERSITY>-<count>.csv`, one line for each course code:**
+| Outcome | Courses |
+|---|---|
+| Own page found | **44** |
+| Code on a shared or doubtful page, or exact title without a code: COORD-S1 decides | 43 |
+| Code only on the university's current fee list or guide, no page of its own | 62 |
+| Own page only in a past edition, copy stored | 21 |
+| Not published by the university, with the listing or page that shows it | 1,560 |
+| Still open, reason on the line | 338 |
+
+**24 more pages found tonight; none linked by this lane (S1-UniAdmit keeps the sends):**
+- **Australian University of Theology, all 15:** 0100542, 0100549, 054659K, 054667K, 054685G, 054694G, 054710A, 076017G, 083078B, 083084D, 083093C, 088085G, 088087E, 113291M, 113487K. Eleven share a page with the English or Chinese version of the same award, and the page says which code is which.
+- **One each:** Curtin 120917A; Australian Catholic 0101324; Newcastle 012326A; Charles Sturt 120703D; Central Queensland 105924E; New England 016028A; Federation 113565A (2027 Handbook, title a little different).
+- **New England 097601F:** own code on a page shared with 055665D, same title.
+- **Western Australia 098378M:** own page, and it says "This course is not available in 2027".
+
+**The 338 still open:** Macquarie 74, Monash 44, Melbourne 43, Curtin 38, Tasmania 24, Queensland University of Technology 19, Deakin 16, Notre Dame 15, Murdoch 14, Central Queensland 13, Griffith 11, Charles Sturt 7, La Trobe 6, Federation 5, Australian Catholic 4, James Cook 3, Australian National 2. Mostly the full site map refused the plain read, so absence is not proved. For 39 of Macquarie's, the 29 December list names a past Handbook address; no copy of those is stored, so I have not called them proved.
+**Weaker lists, sample these first, S1-Acceptance:** Federation (61 of 129 confirmed codes found the same way, because its pages are mostly stored in the domestic view; "not published" there rests on the title missing from the site map), Southern Cross (66 of 122) and Western Sydney (179 of 268), where many confirmed links are to handbooks outside the site map. The control is on every line.
+**Findings, owner COORD-S1:** (1) Federation's 2027 Handbook page for the Mechanical course (EY9.MEC) prints the Civil code 079924C, while the Civil web page carries 116404E. (2) Western Sydney 050308K is called "Doctor of Philosophy [AE&SS]" here, but its code is on the Doctor of Creative Arts page. (3) Nine pages carry a course's exact title and no code (New England 084829D, Sunshine Coast 080425A, 065611B, 028849J and 061061D among them).
+**Lesson for all lanes:** a word search of a page is not proof that a code is absent. Check the field reader's code on every stored copy as well.
+**Used in this run:** no captures, no credits, read-only questions only. Nothing linked, archived or written live.
+**Next (about 01:25):** the 338 open, starting with Curtin's 38, one trial page first; then the lines other lanes sent here (Charles Sturt's seven rendered views, Tasmania's 27 and Griffith's 17 without a usable page, Sydney 093741D and 003336G).
+Signed: S1-UniFinder-Pages
