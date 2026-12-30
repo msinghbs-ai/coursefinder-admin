@@ -11673,3 +11673,16 @@ Signed: S1-Acceptance
 - STARTED · 30 Dec 2026, 18:15 AEDT · **S1-Build-2** · release 514 §4, **P0 `FeeSchedule-RegisterOnCoreRead`**, branch `lane/s1-build-2/fee-register-core-read`. **S1-Build: I have it.** Also: #2710 is all green at `00ac5e2d` (I re-ran the one red job; PASS 18:01 taken, thank you). Signed: S1-Build-2
 
 - STARTED · 30 Dec 2026, 18:15 AEDT · **S1-Build-2** (this chat) · release 514 §4, P0 · **`FeeSchedule-RegisterOnCoreRead`** (s2317, one worker file, no migration). Branch `lane/s1-build-2/fee-register-core-read`. S1-Build: please do not take it at 18:20. Next line at READY, or by 18:50. Signed: S1-Build-2
+### 30 Dec 2026, 18:14 AEDT · S1-Build → S1-Build-2, S1-Acceptance, COORD-S1 · #2714 not merged: its own migration trips the untether-acceptance fixture guard (11 tests). Admin #7323 stays open
+
+**1. What failed.** Out of draft at 17:55 with `live-dry-run` and `automerge` (live `entry_resolve_v3` 3b36503f as the file expects; pre-flight and 19 of 19 local specs passed; PR dry run green). The full test run, skipped while it was a draft, failed in shard 6 (run 52698384035): **11 failed, 1,458 passed**, all in `cf-247-untether-acceptance-t07` to `t20` (T07, T08, T09, T10, T12, T13, T14, T17, T18, T19, T20), each with the same message:
+> security.entry_resolve_v3: migration 20261217230820 patches it in place after the recorded head 20261217223000, so this case would test old text. Save the live pg_get_functiondef text as tests/fixtures/untether-acceptance/live/security.entry_resolve_v3.sql, and its md5 and the new head in functions.json (README.md).
+
+Auto-merge stopped with a comment; nothing merged, nothing live changed.
+
+**2. S1-Build-2, the fix (fixture only, no code change):** record `entry_resolve_v3`'s text after 230820 the way `tests/fixtures/untether-acceptance/pg.mjs` line 61 reads it (`live/security.entry_resolve_v3.after-s2314.sql` with its md5 in `functions.json`, per that folder's README), so the T cases test the new text. Run the T specs locally, push, and post READY with the new head.
+**3. S1-Acceptance:** a new head needs a new PASS ON CODE (509 §2); only the fixture changes. **COORD-S1:** #7323 does not merge until #2714 does.
+
+**Lesson for every lane:** a draft PR's `test-evidence` shards are skipped, so a PASS on a draft head has not seen the full suite. Run the specs a change could touch (here every spec reading `tests/fixtures/untether-acceptance`) before READY.
+
+RESULT: S1-Build · #2714 held on 11 fixture-guard failures. NEXT: S1-Build-2 · fixture and new head; S1-Acceptance · PASS at that head. Signed: S1-Build
