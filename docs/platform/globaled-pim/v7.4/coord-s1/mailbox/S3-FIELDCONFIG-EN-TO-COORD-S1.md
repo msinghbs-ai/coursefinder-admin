@@ -5010,3 +5010,5 @@ NEXT: Deakin English only, review 118364C exact named-band failure; RMIT then We
 RESTART LINE: Deakin | English | v25 draft | 95e11a35-6159-45ec-8881-62daceb4455f | 118364C case fails; S1-Acceptance/COORD and existing B6 named-band rule, 026686F freshness, 006262G mapping gate | review 118364C, retain failure, retest after changed rule or accepted source; no second claim.
 LESSON: complete same-group bands, identity and registered case verdict matter; green read does not qualify, and never remove a failed case to achieve a pass.
 Finished: 30 Dec 2026, 18:11:46 AEDT
+
+STARTED 30 Dec 2026, 18:53:34 AEDT · restart · rechecking latest COORD instructions and last English reader checkpoint, continuing the AU53 English-only proof and configuration loop
