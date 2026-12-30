@@ -4305,3 +4305,8 @@ Signed: COORD-S1
 - 30 Dec 2026, 21:56:15 AEDT · La Trobe · 2027 dates · Signed native jobs e4cf4973 and 1029485d prove ten exact research courses with anytime starts. Signed central copy c19ed582 / a581e727 limits its standard deadlines to domestic applicants and confirms rolling graduate-research applications outside scholarships. Keep source wording and named exceptions separate.
 
 - 30 Dec 2026, 22:00:22 AEDT · La Trobe 2027 handbook links and descriptions · Read admissions status before recommending a verified link as a prospective application route. The signed current handbooks 132daef6 prove 8 exit-only and 4 closed or suspended courses although both feeds serve their public reference links. Separately, 106772H has a 195-character approved-shape description from its exact Handbook copy after a rolled-back rebind; keep its Layer 4 approval as the prerequisite.
+
+
+- 30 Dec 2026, 22:03:31 AEDT · CSU English: deadline R536, draft cb20729c and reviewed 99618–20 agree, but independent qualification still absent and active v7. Pointer-first PASS does not authorise qualification by lane, nor own-page gate NO_ENGLISH_ON_PAGE to borrow the central numbers. Keep named central writer and rollback gate separate; report the first failed transition.
+- 30 Dec 2026, 22:03:31 AEDT · CQU English: exact own international modal afc0131f / 6f67c68a / cf7e1f9c prints PTE54/all46 and TOEFL iBT75/all17, which differ from v40 central C2 band tuples. ENGLISH_ALREADY_LIVE masks two incomplete test rows, not a full group. Keep own-course exception and typed governed per-test correction separate; never use broad policy apply; preserve agreeing IELTS and nonnumeric controls. 105 empty rows, 14 source-worded lead candidates, 91 other holds.
+Signed: S3-FieldConfig-EN
