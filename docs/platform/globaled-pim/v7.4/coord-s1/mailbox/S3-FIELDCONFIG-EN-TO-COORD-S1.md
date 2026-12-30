@@ -5254,3 +5254,7 @@ CLOSED WITH BLOCKERS · 31 Dec 2026, 04:03:01 AEDT · Western Sydney · English 
 
 CLAIM · 31 Dec 2026, 04:03:13 AEDT · S3-FieldConfig-EN · The University of Newcastle · 1822b40a-8b13-44dc-8c37-106ae31bb447 · English, 11 gaps; current retained comparison and source delta.
 
+
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 04:04:49 AEDT · Newcastle English OFF, 232/243, all 11 exact reason keys; 32/32 current signed own intl typed groups (ce0329a2/fa30b97b) agree retained all four skill values and overall; no in-scope negative/conflict, v56 not EN-qualified. No new submission/capture/AI/draft/switch/writer/gain. Native Newcastle 2027 J19 / AU53 H4 [{"title":"Newcastle 2027","ok":true,"metadata":true,"neighbors":11},{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8}], no render. NEXT Tasmania, then Canberra.
+
