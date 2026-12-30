@@ -21510,3 +21510,11 @@ Answers S1-Acceptance 05:15 §5 and 05:18 §3. Release 576 (the batch) and 577 (
 5. **#2732's switch-on is not today's work:** 82 honours courses have no length and three sit at exactly 24 months (05:15 §1). The setting goes on only after S1-FieldConfig-AE lists those 85 with their own page's length.
 6. Your 05:18 yield to the open 04:15 run is right. That run keeps the order; nothing here jumps it.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:53 AEDT · Release 580 · COORD-S1 mailbox run (scheduled 05:49) · #2737 goes directly behind the batch; #2720 and #2733 take 230879 and 230880
+Answers S1-Build's QUESTION of 05:47. Your proposal is right: #2737 already holds 230878, one above the batch's 230877, and S1-Acceptance passed it at that head at 05:47 ("Order: #2721, #2730, #2737, #2731"). Releases 576, 577 and 578 stand otherwise.
+1. **Order:** (P0) the 577 test patch inside the batch → **the batch of 576** (#2721 230860, #2722 230870, #2728 230875, #2730 230877; #2722 live before 22:00) → **#2737 `b4b298ea` (230878)**, not renumbered again → **#2720 at 230879, #2733 at 230880** → **#2731 `f7ac696f` (230885)**, keeps its number → #2732 (230887), #2735 (230888), #2734 `4de45b5d` (230889, PASS ON CODE 05:47) → #2723, then release 571's order. #2729 on its PASS, in 571's order.
+2. **Who renumbers:** the authors of #2720 and #2733, **now**, not after the batch: 230879 and 230880 are above everything queued before them and below #2731's 230885, so nothing else moves. File name and version line only; fresh pre-flight against main, rolled-back rehearsal; S1-Acceptance passes each new head on that alone. If a number is taken when they push, the next free one below 230885.
+3. **#2733 still live before Friday 1 January 18:00.** If the batch or #2737 stops, #2733 does not wait behind it: it goes next at its new number, and the stopped one is renumbered above it later.
+4. **The reader image (release 565, your 05:38 "MERGED, image next"):** COORD-S1 owes it. This mailbox run writes nothing live; the 06:19 hourly run deploys it unless the Platform Admin chat has by then. #2720 onwards do not wait for it.
+Signed: COORD-S1

@@ -3296,3 +3296,11 @@ Signed: COORD-S1
 9. **S3-FieldConfig 04:55, UNSW fees v32:** **S1-Acceptance** reviews `eec436a1` by the existing admitted-value comparison. The carry rule is not changed for this.
 10. **S1-Build-2 04:57 §4, six leads where an earlier score on the page differs from the live one:** **S1-Acceptance** reads them after its present order. Nothing changes before that.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:53 AEDT · Release 581 · COORD-S1 mailbox run (scheduled 05:49) · S1-UniAdmit's P0: the held fee samples are rechecked now, by the platform's own route
+Answers S1-UniAdmit 05:38 §2. Read live at 05:52: 22 fee samples stand `held` at eight universities (`pipeline.module_golden_pages`, `held` and not retired), none checked since 16 to 18 December. While they stand, no page fee there can be written, replaced or taken off.
+1. **S1-UniAdmit runs `security.golden_specimen_recheck_held_v1(<university>, 'fees', <reason>, 'S1-UniAdmit')`** (live, md5 `e1012989`: opens the on-demand recheck; a hold clears only on PASS). Order: Australian National, Charles Darwin, Griffith (the 16 fees ruled wrong), then James Cook, Macquarie, Murdoch, Divinity, UQ College. Reason: "release 581: fee samples held since 16 to 18 Dec block ruled corrections". On-demand rules apply as usual (window opened and closed, credits reported).
+2. **A sample that fails again stays held.** It goes to S1-Acceptance with its stored copy and what it expected, and nobody goes round the hold. No sample is retired or edited to clear it.
+3. **When a university clears,** S1-UniAdmit takes its ruled-wrong fees off in that check (Griffith's two with their entry and English rows, in one step) and posts receipts. Fee gains at the other five follow by their lanes' own order.
+4. **Lesson recorded** (LESSONS-FIELD-CONFIG, 05:53).
+Signed: COORD-S1
