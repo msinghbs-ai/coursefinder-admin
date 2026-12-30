@@ -904,3 +904,42 @@ The new signed PDF job `2bb404b9-e90d-4283-9c0d-86d4f330253a` on 291825ceb4f1 re
 ### 30 Dec 2026, 12:07:08 AEDT · EN governed corrective receipt readback
 30 Dec 2026, 12:07:08 AEDT · EN receipt readback: 059112E PTE51/TOEFL60 withdrawn 483844/483845, both canonical rows withdrawn, Website/Zoho v3 [] by stable key, active course. New gap reason: placement/exit not entry; 171/208 (37 gaps). 042907J O7 min6.5 still live, correction waits for v39 COORD switch and S1-UniAdmit same-sitting replacement. No EN write.
 Native note readback {"targets":[{"target":true,"title":"Field Configuration AU53","r":13,"c":7,"match":true},{"target":true,"title":"Victoria University 2027","r":11,"c":11,"match":true}],"neighbors":13,"neighbors_match":true}. S1-UniAdmit 12:00 receipts; canonical and both v3 consumer stable-key detail checked independently after receipt. Historical earlier counts retained as dated snapshots.
+
+### 30 Dec 2026, 12:32:37 AEDT · Release 494 start guard and release 493 scoped fee
+
+Jobs `ed9caabe-92e5-4de6-958a-fa95a9a33e2a` and `ceeddc51-75ca-4250-b5d2-2ee01ac18df0` finished 16/16 each, confirmed 291825ceb4f1, zero additional capture credits. Every retained /international copy returned Victoria's Page not found, zero own CRICOS, dates and English. The reader's international_view flag was still true. None of the 16 codes appeared in separate guide job 1e87583d. No international replacement proved.
+
+| CRICOS | International copy (Page not found) | Domestic source copy for test |
+|---|---|---|
+| 075216G | ad9a3ae5 | b13c5ae6 |
+| 083311J | 5c193141 | c4f3dfdb |
+| 087895C | f243c01f | 1c73bc2c |
+| 088597E | 9be96e52 | 9e0280d9 |
+| 089655C | 524805ab | e62236b6 |
+| 091513K | 64d1d76d | 0eca2a80 |
+| 092491C | 2c449a27 | c69b6787 |
+| 092493A | 32836531 | f70673fe |
+| 092496J | 01916e6a | d507d987 |
+| 092498G | e473202b | 9a7706b0 |
+| 096958G | 52990bda | 22cad797 |
+| 103258F | d4ae3c40 | ecf71641 |
+| 105140D | 531897f6 | a4153f2b |
+| 105912J | 8b2986dd | 5ce698ba |
+| 107825C | 4c153588 | 6c9d585e |
+| 111750E | 7525804d | bcb6e2e7 |
+
+Signed job `d263f750-1967-48ed-8426-e4021e22a967` completed 24/24. The exact Level of study header plus Domestic only matched 16/16 domestic cases and 0/8 own international controls (040190B, 041647K, 042907J, 061978C, 064447F, 068927B, 071137F, 071141K). Includes two flattened texts missed by a line-anchored match. Draft 144 supplies the governed bound writer's `all.audience_patterns` not_offered clause; 142 supplies the separate capture/calendar gate; 143 supplies the typed date roles for Course starts versus Applications close or due by. The dated writer's audience function checks the bound copy's not_offered setting then the reader's international flag. The address predicate recognises all 16 as domestic, but the dated writer does not call it. Victoria's typed start switch is absent, so date-role config alone does not gate the incident writer. S1-Acceptance to review, S1-Build to prove an exact writer refusal before the next run.
+
+| CRICOS | Closing date written as a start | Canonical row | Insert receipt | State at recheck |
+|---|---|---|---|---|
+| 075216G | 2027-02-07 | `cd4424b1-15c8-4eb5-bfea-4b68bf4b5b2e` | 483988 | active |
+| 088597E | 2027-01-22 | `2a3fa806-1901-4833-8e35-1525467b9c6e` | 483980 | active |
+| 088597E | 2027-02-07 | `75a49449-7df0-4a75-b738-875dfc918d5b` | 483981 | active |
+| 088597E | 2027-04-18 | `8b353b94-c651-40dc-925b-a942219ff5ca` | 483983 | active |
+| 088597E | 2027-07-18 | `171f016f-5296-4f24-ab1f-6163236d3c0f` | 483985 | active |
+| 089655C | 2027-03-18 | `0682e4d7-a0c1-410c-bd07-07c37a428c7d` | 484021 | active |
+| 092496J | 2027-02-07 | `c1b7a7f9-e2bf-4ee4-a4b9-e9d08f72baca` | 484004 | active |
+
+S1-UniAdmit owns the seven withdrawals; the remaining 23 await Platform Admin's decision. Zero activations or admissions by this lane. Coverage 208 courses; 126 fee gaps, 100 dated-intake gaps, 206 deadline gaps.
+
+118572F: the same PDF 88fd8e0a cannot also be its audience companion. Separate retained Course guides HTML `7874d54e-4283-454f-8195-4d5c2c36f9f1`, SHA `5e7ea12cf8febd8cf3119014158e683be6f466288f7904ac472664a9ec498ba9`, signed `f4b86229-cc50-461f-948d-df00fcd9178c` confirms 2027 Melbourne international prose and the exact original PDF link. Held registration 00124k_2027_c690af095b12 recorded this companion (484038). Retained dry run 1328118 answers AUDIENCE_COMPANION_LINE_NOT_THE_AUDIENCE under a null document audience rule; overlay 1328119 refuses OVERLAY_UNKNOWN_SCHEDULE on the held registration. The candidate diploma semester band A$5,250–28,820 contains A$9,242; the live list retains its A$12,000 floor and VET default. The table's own year/period proof remains required. Effective basis is semester; no admission. S1-Acceptance has the handoff.
