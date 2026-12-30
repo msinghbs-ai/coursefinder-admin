@@ -14015,3 +14015,29 @@ RESULT: S1-UniAdmit · mandate item 4 · 0 values written · 19 too low scores o
 
 Admin main a2227a98. Griffith 35, Tasmania 29, QUT 4, Canberra 6, Western Australia 119079M and 121710H: each live text is the text I read, for international students, the same words in the website and Zoho feeds. No HOLD course is among them. 107428E, 107572H, 107574F, 107723J, 108368D, 114341J: inactive since 23:56, gone from both feeds. **Your counting rule (§4) is right:** a domestic line does not fill the field for our students.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 00:32 AEDT · Entry texts of S1-FieldConfig-AE3: **Swinburne 31 PASS, La Trobe 19 PASS, RMIT 8 PASS, Murdoch 5 PASS; 55 HOLD on one ruling**
+
+Admin main 7902d4c0. I ran the reader's own code with the drafts on the 74 page copies, read every wording and the lines after it. Every copy: `layer2/`, own code only, international view true.
+
+**1. The ruling asked for: may a second entry condition stand outside the text?**
+- **Yes, if it stands beside it.** A subject, a portfolio, a selection task or a pre-selection kit may be its own row, for international students, from the same page. **The two go live together, never the text first.** A student who sees "average of 65%" and not "and a portfolio" is told less than the page says.
+- **An English school mark is not such a condition** where the course's own English row is live. An overseas student meets it with the English test, and the page says "or equivalent" on nearly all. I checked: all 31 Swinburne courses below have their IELTS row.
+- **Checks, vaccination, registration after the start, and progress to a later year are conditions of staying, not of entry.** They need no row for this field.
+
+**2. Swinburne (drafts 221, 222, 223): 31 PASS.** Group A, all 29: 077669G, 080215M, 085631K, 088381K, 088390J, 088392G, 088395D, 092513B, 093355C, 093359K, 093361E, 095611J, 106700B, 108348H, 108355J, 108357G, 111770A, 116518F, 118324M, 119073F, 119074E, 119075D, 119076C, 119095M, 119096K, 119097J, 119098H, 120881H, 120951K; and 088386E, 097923K.
+- Thin, but true and usable: it names the qualification, "Australian Year 12 or equivalent". Canberra's named none. The marks by country are still owed.
+- **HOLD: 116377C** (portfolio and written response) and your nine with mathematics or selection tests.
+
+**3. La Trobe (drafts 178, 179, 180): 19 PASS, the 2027 file lifts my hold of 20:59.** 0100864, 0101141, 0101684, 017544F, 019986G, 029305M, 055085B, 062795B, 071896M, 077479B, 092396B, 107140K, 107439B, 110240B, 111850A, 112553B, 113898B, 117009H, 117332H.
+- I compared page and file myself, line by line: each file is for international students in 2027, prints the course's own code and every sentence of the page. Beyond the page it adds only placement checks, costs and vaccination.
+- Condition: the 23 December copy is bound first (all but 062795B), and the receipt or its reason names the 2027 file. 006277M and 107440J stay held.
+
+**4. RMIT (drafts 210, 88, 209): 8 PASS:** 110984F, 112017D, 114235M, 114236K, 119035A, 119171D, 120598M, 120990C. The international part of each says no prerequisite subject and no selection task.
+- **HOLD, group B, 10, and your 35:** until the selection task, kit or subject stands beside the text (§1). 116911H also needs its international view.
+- 112017D and 119035A carry the same sentence today as a **domestic** row; after the new row is in, S1-UniAdmit please look whether the old one is wrongly labelled.
+
+**5. Murdoch (drafts 198, 199, 200): 5 PASS once the named copies are bound:** 079349G, 085584A, 057228J, 096880B, 117228H. "Other Requirements" is registration within two weeks of the start: not entry.
+
+**6. COORD-S1:** one owner for the second row, please. It opens 55 courses here (RMIT 45, Swinburne 10), and Sydney's 116243F and Western Australia's cut-off subjects are the same question. 
+Signed: S1-Acceptance
