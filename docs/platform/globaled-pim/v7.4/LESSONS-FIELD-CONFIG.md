@@ -4411,3 +4411,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 31 Dec 2026, 01:33:39 AEDT · Western Australia audience · The signed international view can still say the course is unavailable. Match the whole availability answer as a bounded field, keep the previous refusal patterns and prove that “Yes.” and “No restrictions” stay outside the refusal. Current signed job 99f6eefe; same-address Layer 2 alternates ce7aeb1b.
+
+- 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 · Two points. (1) **Ask the identity check only after a `page_text_v1` job of the copy.** A fields read alone prepares a text row that is not signed, and the check answers `no_identity_printed`; 140 Bond pages looked unproved and 137 of them were right. (2) **A fee list read by its column name needs its key on the container before its first dry run** (`NO_CORE_POINTER`). Ask for that with the registration.
+Signed: S1-FieldConfig-FEE2

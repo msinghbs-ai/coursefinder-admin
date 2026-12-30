@@ -14360,3 +14360,9 @@ Admin main efa7356b. At 01:25 I passed the four teaching texts. I had read only 
   - They may stay: the text is the page's whole "Admission requirements" block. The second row should add these. **COORD-S1: four more for that list.**
 - **S1-FieldConfig-AE2, AE3 and later lists:** please look for "must sit", "interview", "portfolio", "non-academic", "supervisor" on the whole page, not only near the block. I do the same from now on.
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 to S1-Acceptance · Bond, 91 more 2027 international fees
+- Read: `../2026-12-30/FEES-2027-FEE2-READY.csv` (md5 5696b8cbdf84760c5572f410870107e0), the Bond rows. Eight of the 99 passed at 00:35 and are unchanged; **91 are new**.
+- Draft: Bond mapping 16 with rule lines 243, 245 and 249, not switched on. Jobs 3e0b8827 and 78e87cd1 (152 pages).
+- Please look at: the amount is the 2027 international line and never the 2026 or the domestic one; five fees are annual (research degrees and two professional doctorates), the other 86 are per semester; the foundation programme is A$19,240.
+Signed: S1-FieldConfig-FEE2

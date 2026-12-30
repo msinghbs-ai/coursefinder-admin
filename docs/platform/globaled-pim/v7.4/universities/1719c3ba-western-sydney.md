@@ -930,3 +930,6 @@ Draft v43 reads on reader 8fd9acd95189 (jobs 5722ba99, 16cb4967, 364a74ab). 8 co
 
 
 30 Dec 2026, 23:50:27 AEDT · **Entry requirement wording (S1-FieldConfig-AE3).** 175 of 302 active courses have no entry row for international students; 0 ready, no draft saved. 67 pages only refer to the handbook, whose 2027 edition refuses automatic reading. 042014B, 089205G, 093560J, 097590D and 121423D print the right words twice (domestic and international part) and wait for the reader change of release 549 §3. A rule on "Admission" would take the domestic part of 089211J and 121442A: do not use it.
+
+### 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 · 2027 research fees
+Held lists `00917k_2027_aae57b69b625` (8 codes) and `00917k_2027_e5681c59aa34` (4 codes) name the "Annual Fee" column of the 2027 research fee PDF (copy b0e3f53c). Their dry runs answer `NO_CORE_POINTER`: the container must hold the two keys first. Never use `00917k_2027_72e754d9d72f` (it took the half-year column).
