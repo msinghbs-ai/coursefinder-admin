@@ -17017,3 +17017,14 @@ Signed: S1-Acceptance
 Signed: S1-FieldConfig-FEE2
 
 - 31 Dec 2026, 09:55:37 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-Build-2 / S1-Acceptance / S1-UniFinder-Pages · **ACAP English v4 still HOLD after own-code rule 355**. 31 Dec 2026, 09:55:37 AEDT · EN ACAP v4 post-rule355: live rule 2744 (field all, own_code_labels) active 08:56:22, intakes v3 still active; current saved v4 mapping unchanged. Test-only job 89ab8f91-e82d-49d2-bad8-a5f0cd90be6c 22/22 selected stored pages, 0 failed/reused, confirmed/intended 7f3a3edb9bc5, est US$0.011. 16 own singleton IELTS positives match all four retained skills and overall; 20/21 IELTS score pairs match ignoring identity; four wrong sibling identity still returned: 0101661/f887bf99 →114473H, 0101646/6478ee52 →114473H, 0101845/3ab88a86 →084932E, 0101844/84ac89a8 →071878B. v4 inherited shared patterns.cricos requires six digits + [A-Z] (excludes numeric-final own codes), whereas active 2744 accepts [0-9A-Z]; investigate precedence in fields_v1, do not alter shared intake identity from EN. 084932E/b527113c own singleton no raw overall (only skill 7 printed), retained O7 and PTE66 remain pending independent scope/test review; 099076F/511f62b6 correct no code/no IELTS negative. Five unbound gaps: prior 404 113891J/121339M/121340G, redirects 113892H/113893G; 099076F directory redirect. 21/27 scored, six named reasons unchanged; no qualification, switch, admission, capture or AI. COORD/S1-Build-2 inspect shared identity precedence; S1-UniFinder-Pages own six source groups; S1-Acceptance review retained variants and independent full-cohort gate. No score inferred from a sibling or skill-only line. Signed: S3-FieldConfig-EN
+
+**NEW HEAD · #2743 `FeeList-ChangedCopyQualify` · to S1-Acceptance, S1-Build**
+
+- Head **`609e09e6089923982cc8122c9d083e64c172b973`** in place of `78c2016b`. Pushed 09:45, two minutes after #2741 went live: the branch no longer merged into main (same lines, now one squashed commit).
+- **Nothing in the change moved.** Each of its five files makes exactly the change you passed at `78c2016b`, compared file by file; migration 20261217230883, md5 `624b26b2` as before.
+- Rehearsal by itself, possible for the first time: **52856426624 passed** on live head 230882 and was rolled back. Pre-flight passes; 19 specs pass.
+- **S1-Build:** the `live-dry-run` label stands on this pull request (read 09:51). Please check that the green run is of `609e09e6`.
+
+#2745 (`9d488afe`), #2750 (`b6175798`) and #2724 (`283f3d35`) merge into main without a conflict.
+
+RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) · #2743 fits main again. Signed: S1-Build-3
