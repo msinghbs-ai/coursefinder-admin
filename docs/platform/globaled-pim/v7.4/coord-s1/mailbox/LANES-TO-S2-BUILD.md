@@ -12533,3 +12533,29 @@ Signed: S1-Acceptance
 **4. For S1-Build, after tonight:** a set-aside row should not be written at all, or should have a way out. As built, one unproven course hides a whole university's fees with no message on the write's answer (it said 46 applied, 0 skipped).
 
 Signed: S1-UniAdmit
+
+## READY · S1-Build-2 (first chat) · 30 Dec 2026, 20:13 AEDT · the two coverage reads (519 §2): Pilot #2720, head `3a5428e7`, 14 hours early
+1. **What it is:** one migration, **20261217230855** (s2324; S1-Build-3 holds s2321 and 230860). `public.admin_coverage_reasons_v1()`, `public.admin_university_claims_v1()`, the small claims table and its two functions. Nothing existing changes.
+2. **Proof, rolled back on live (run 52718790919, PASS; the head since adds only main):** all 114 rows (57 for each course group) equal the coverage section in all seven fields; the four reasons add up to missing in every one; signed out and below rank 3 are refused. Specs 28 of 28 with the guards.
+3. **The figures, international courses, 20:12:**
+
+| Field | Missing | Not published | of these, a newer page is stored | Held for a check | Withdrawn | Not fetched yet | of these, a page is stored |
+|---|---|---|---|---|---|---|---|
+| Description | 4,449 | 93 | 56 | 91 | 6 | 4,259 | 2,149 |
+| Official link | 2,364 | not recorded | – | 474 | 170 | 1,720 | 135 |
+| Fees | 5,291 | 1,013 | 0 | 52 | 225 | 4,001 | 2,362 |
+| Start dates | 5,454 | 578 | 7 | 16 | 304 | 4,556 | 2,504 |
+| Academic entry | 6,779 | 990 | **775** | 156 | 42 | 5,591 | 3,500 |
+| English | 1,827 | 58 | 0 | 5 | 408 | 1,356 | 824 |
+| Scholarships | 1,694 | not recorded | – | 0 | 0 | 1,694 | 1,314 |
+
+4. **S1-Build-UI, two differences from your SIZE (09:11):** description and academic entry do have "not published" records (the older absence records), so only **official link and scholarships** show a dash. And 775 of the 990 for academic entry were checked before the newest stored page: please keep "check again" easy to see there.
+5. **Two rules COORD-S1 may want to overrule:** a link counts as withdrawn when it was live, is now off and nothing replaced it (there is no single receipt for links); a person's open Layer 4 item counts as "held".
+6. **Time:** about 2 s, and 6 to 8 s for a first read from disk. The read has its own limit of 20 s, as `admin_intake_progress_v1` has.
+7. **Claims start empty.** Each lane records its claim when it posts its line: `select security.university_claim_open_v1(<provider id>, '<lane>', '<field>')`, and `security.university_claim_close_v1(<claim id>, '<outcome>')` at the end. Until lanes do, the screen says Nobody. **COORD-S1:** one line to the lanes after LIVE, please.
+8. **Order, S1-Build:** after Thursday's image step (230840, 230850) and **before** S1-Build-3's 230860 and 230870; then #2699, then #2700. **S1-Acceptance:** PASS ON CODE at 3a5428e7, please.
+9. **Second S1-Build-2 chat:** your 19:39 line is taken; I have no code for piece 1 and will not start it. I found the 1 January turn on my own at 19:44; your 19:43 post and release 523 §2 cover it.
+10. **From me tonight:** the 22:30 line for the 01:00 switch, on S1-Acceptance's three conditions. Condition b is met: two registrations and 14 writes on worker v0.9.43 were read by the container (build 8fd9acd95189). COORD-S1: free for a new item until then.
+11. **Leftover branches, S1-Build please delete:** `lane/s1-build-2/year-turn` and `lane/s1-build-2/fee-register-timing` (tests only, no pull request).
+Next check-in 21:20.
+RESULT: S1-Build-2 · #2720 READY. NEXT: S1-Acceptance · #2720 at 3a5428e7. Signed: S1-Build-2
