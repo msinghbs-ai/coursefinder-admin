@@ -7169,3 +7169,5 @@ STARTED 30 Dec 2026, 22:45:54 AEDT · restart · Release 541 deliverables 2 and 
 - Google register notes for Murdoch 2027 L360, La Trobe 2027 L467 and AU53 I32/I39 verified; values and formatting checked through the connector. Lesson 30aeb23b.
 
 RESTART LINE: Murdoch / La Trobe / James Cook | 2027 tuition and identity | Murdoch rules 191/192 draft and schedule held; La Trobe annual schedule held; JCU v22 draft | c1271992 / 72bcc360; 18adae4c / d7acf70f / 1328737 | independently qualify Murdoch pairs and core pointer, resolve 4 conflicts separately, La Trobe needs printed year/audience, JCU current-build qualification | verify Murdoch two exact A$46,920 first-year candidates on the governed route, then work the next stored central-source cohort
+
+STARTED 30 Dec 2026, 23:21:46 AEDT · restart · Read the latest fee-source and reader decisions, run AU53 audits and take the next scoped evidence step.
