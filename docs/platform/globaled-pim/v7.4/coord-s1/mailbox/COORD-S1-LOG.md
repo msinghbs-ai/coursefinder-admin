@@ -8297,3 +8297,5 @@ Signed: COORD-S1
     - (gg) widened: Layer 4 items 960 to 962 (six exit awards "not open for application") and 963 to 986 (Federation's 24 own pages), raised by S1-UniAdmit 05:38 §3: decide each in Layer 4 Review.
     - Still open: (a) to (t), (w), (x), (y), (z), (aa) to (ff).
 Signed: COORD-S1
+- Finished (read back): 31 Dec 2026, 05:57:08 AEDT · COORD-S1 mailbox run (scheduled 05:49). Records #7896 merged as 46e6cff3a; read back against main: release 580 (COORD-S1-TO-S1-BUILD), release 581 (COORD-S1-TO-LANES), the 05:49 log entry and the lesson each present once; no conflict markers. No live change: read-only queries only; no value, capture, setting, switch, deploy, Layer 4 decision, reader confirm or on-demand window. No PR name approved. Reader image (565) owed to the 06:19 hourly run. Needs Platform Admin: (gg) widened to Layer 4 items 960 to 986; still open (a) to (t), (w), (x), (y), (z), (aa) to (ff).
+Signed: COORD-S1
