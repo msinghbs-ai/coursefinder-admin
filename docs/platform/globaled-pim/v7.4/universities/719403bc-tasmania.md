@@ -493,3 +493,6 @@ Draft v24, ready: 72 of 72 cases, job `05766796`; fills 102253H (7.0, writing 6.
 
 ### 31 Dec 2026, 08:25 AEDT · English (S1-FieldConfig-EN2)
 Draft v26: PTE and TOEFL beside IELTS, 72 of 72 cases, 39 courses with no live test unread. Record: `coord-s1/2026-12-31/EN2-PTE-TOEFL-QUEENSLAND-RMIT-TASMANIA.md`.
+
+
+31 Dec 2026, 10:16:57 AEDT · Entry requirement wording, "no start heading" (S1-FieldConfig-AE3, release 607 §3). 136 courses without entry wording read one by one. Draft 366 opens 113032H (16 of 16 copies). 76 have no page, 34 a page not proved to be theirs.

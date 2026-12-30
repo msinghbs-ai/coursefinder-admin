@@ -926,3 +926,6 @@ ENGINE/CONFIG-CANNOT-EXPRESS handover (not a new settled gap status): COORD/S1-B
 
 ## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
 111393K: own copy `4b9c70b0` prints 7.0, speaking and listening 7.5. Held by the reader because a unit name far below contains "reading". Record: `coord-s1/2026-12-31/EN2-TAFE-SA-QLD-BOND-LA-TROBE.md`.
+
+
+31 Dec 2026, 10:16:57 AEDT · Entry requirement wording, "no start heading" (S1-FieldConfig-AE3, release 607 §3). 166 courses without entry wording read one by one. Draft 365 opens 063461E; 121338A only needs copy 1d61fc6b bound. 72 wait for marks by country, 63 for a page of 2027 with an entry part.
