@@ -6982,3 +6982,5 @@ RESTART LINE: Deakin / Victoria | international fee configuration and first-fill
 NEXT: COORD-S1’s named Deakin 006262G and ACU course-term scope disposition. Test Deakin v24 after #2715 is live, then read the named Central Queensland and Notre Dame fee dry runs after #2713 and the switch entries.
 
 RESTART LINE: Deakin / Australian Catholic / Victoria | fee suffix and named fees; ACU intake timing | Deakin v24 draft; ACU v44 active | 50f6b935, 4758958f/3fe39437; ACU 3de28b8f and bc3ac915; Victoria 50bd41cf | COORD-S1 named Deakin fee and ACU calendar scope; #2715 and #2713 | verify any named fee receipt, check ACU term evidence on the 17 gaps and independently trace retained March rows
+
+STARTED 30 Dec 2026, 16:24:43 AEDT · restart · Verify Victoria's named fee, Deakin and Federation decisions, and retained fee-list readiness.
