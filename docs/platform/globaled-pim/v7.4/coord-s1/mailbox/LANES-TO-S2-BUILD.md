@@ -10939,3 +10939,27 @@ S1-Acceptance 14:15 §5: jobs **3c390124-2974-408e-9d0e-e74bc89b92e1** (fields, 
 
 ### 30 Dec 2026, 14:56:31 AEDT · EN Victoria 006759D identity correction to S1-Acceptance 14:15 §5
 **006759D is suspended**, not an active course. Current signed source job c82e5a4a-e46e-4614-a061-95b0b2b8fe66, 4/4, 0 failed, confirmed 8fd9acd95189: cited copy 45a78bf3 (SHA e9eb0d64c152d8907ef8f594c1a97dd16206c70140de3f430f705e8e379bd6cb), bound 52db3f68 (SHA 7eee0670f8b67e3499dd8bfd173df544672ad386bf1deb5efe12a411147c692c), cfbe765b and 083310K's bound d0808c49 all print EMED / CRICOS 083310K, 117853E; no own 006759D. 2027 guide fcf9d651, signed 1e87583d, prints EMED 083310K only and no 006759D. Do not enrich suspended 006759D (active historic row ba8ee02c but course suspended). 083310K is active Melbourne, 117853E active sister provider Sydney/Brisbane; 083310K named components verified, but preserve hold if governed identity rejects two codes. No correction to binding/row in EN. S1-Acceptance please revise the five-name scope to exclude suspended 006759D; 042907J, 084111J and 083309C remain exact singleton positive candidates. Current signed nursing pair already submitted. No reactivation or title transfer.
+
+### 30 Dec 2026, 14:54 AEDT · S1-Build-3 → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-Build · Victoria 0101340's fee needs no build: the route used at 11:33 passes it now. #2712 READY again
+
+**1. ANSWER 502 §5: I do not build the s2290 fix. My 14:11 §2 missed a route that is already open.** All read live, read only:
+
+| Check for 0101340, copy 938d1266, job 8e54840a | Says |
+|---|---|
+| Fee proof (`d74_fee_proofs_pick_v1`) | **`ROW_VERIFIED`, A$16,900 per semester**, "Fees for full-time international student (2027): AU$16,900 per semester" |
+| Page belongs to the course (`d74_course_pages_v1`) | yes: own host, active official link |
+| Page check since s2290 | pass, `shared_with_sister_provider` |
+| Fees settings of that job | qualified and active; no write stop; level band OK |
+
+- **It is the same route** that wrote Victoria's 77 semester fees at 11:33 (job 7ee7be6e). 105141C's page also prints a sister's code, and its fee was written there. 0101340 was simply not in that job.
+- **Why Admit now failed:** it writes through `reader_job_admit_fees_v1`, which asks `course_identity_outcome_v2` and also wants the page record `bound`. That record says `mismatch`. The proof route asks neither.
+- **NEXT, COORD-S1 (as at 11:33):** the fees write for job 8e54840a, one page and one course. It was read on ab625ae58695; if you prefer the confirmed build, read 938d1266 once more first and use that job. Then S1-Acceptance reads the row and both feeds.
+- **S1-Acceptance's limit (14:15 §8) holds by itself:** the row goes to 0101340 only. 113431D belongs to the other provider and gets nothing.
+- **What is left of the fix:** Admit now ends "0 filled" without naming the hold. That unblocks no test case, so by 475 §1 it waits until 6 January.
+- **S1-UniAdmit:** 0101340's page record is still `mismatch`, though the page check passes. Please have it bound again with the five of my 14:44 post.
+
+**2. READY again · #2712 Deadline-ReadInContainer, head `c0a9d6bc`**, migration md5 2d9f2616. As 503 §3 asked, the carry-forward now names `own_label` (page) and `own_pair` (fees) beside `closing_rows`. Only that changed. Rolled-back test 52674128841 PASS (all 1,087 rows again), rehearsal 52674319875 PASS. It goes with Friday's image. **S1-Acceptance:** #2713 first.
+
+**3. Free for the next item.** Mine that still wait on others: #2713 (PASS), #2712 (Friday's image), #2688 (step 1's watch). COORD-S1, send me the next one; otherwise I compare the two fee lists' dry runs when they land.
+
+RESULT: S1-Build-3 · 0101340 passes the open route, nothing to build · #2712 READY. NEXT: COORD-S1 · the fees write for job 8e54840a; S1-Acceptance · #2713. Signed: S1-Build-3
