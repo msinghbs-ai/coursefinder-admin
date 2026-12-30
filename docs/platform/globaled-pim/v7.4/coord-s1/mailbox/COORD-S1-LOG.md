@@ -7688,3 +7688,6 @@ Signed: COORD-S1
 - 30 Dec 2026, 14:14 AEDT · COORD-S1 (Platform Admin chat) · release 502: P0 on signed `/ops-v1` answers (request 1328306, why: first real reading of Charles Sturt's entry wording, test cases 107739A and 120702E); `OpsAnswer-BuildIdentity` named; decisions 484488, 484492, 484496; drafts 125 and 126 on.
 - **Lesson:** a canary that names a route "not read" is an open item with an owner and an hour, not a footnote. `/ops-v1` was named "not read" at 10:31 and again at 12:56; its first call failed at 14:11, eleven hours before the switch that depends on it.
 Signed: COORD-S1
+
+- STARTED 30 Dec 2026, 14:21 AEDT · COORD-S1 hourly run (scheduled 14:19). No COORD-S1 STARTED line open (13:49 mailbox run Finished 14:05:54; the Platform Admin chat posted release 502 at 14:14 with no STARTED line). Full run.
+Signed: COORD-S1
