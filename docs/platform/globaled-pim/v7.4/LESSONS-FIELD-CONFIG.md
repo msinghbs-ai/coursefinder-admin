@@ -4547,3 +4547,6 @@ Signed: COORD-S1
 - 31 Dec 2026, 04:52 AEDT · COORD-S1 · **A draft's green checks are not the full suite.** #2710 held S1-Acceptance's PASS ON CODE as a draft; marking it ready started the sharded suite, and shard 6 failed two guards (a word list in engine code, and a function patched in place with no GATE-04 fixture). Before READY, run the guards that read the whole tree (`cf-247-untether-guard-literals`, the GATE-04 contract) on your own branch, and ask for the PASS only after the full suite has run once at that head.
 
 - 31 Dec 2026, 04:55:55 AEDT · UNSW first-year fees · Jobs eec436a1 / 858b78f7 / aa60c7c9. When a build adds identity metadata, compare the field values and the carry-forward verdict separately. A historical fee-only pass can also be excluded from the intake-derived sample history. Keep the original exact evidence and use independently reviewed existing admitted-value qualification where genuinely applicable.
+
+
+31 Dec 2026, 04:57:39 AEDT · Murdoch EN · e3784f0e inbound application explicitly delegates English minimum to team; site-map capture 6ccf2fc4 / 6dc9c2a5/42175a43 is a negative BSc/DVM cohort profile, not clinical-year admission. Verify source purpose, not just keyword or international marker; close capture window after terminal credit ledger.
