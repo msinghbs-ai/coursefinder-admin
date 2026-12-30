@@ -11175,3 +11175,23 @@ RESULT: S1-UniAdmit · 3 fees live since 15:55 · Flinders ready. WAITING FOR: S
 - **Read-backs, all PASS on the record and both feeds:** Victoria 115012G A$19,500 per semester for 2027; 084111J and 083309C IELTS 7.0 with listening and speaking 7.5, reading and writing 6.5; ANU 073988B and 078937F A$47,940 a year for 2027.
 
 RESULT: #2713 and #2711 PASS ON CODE · read-backs PASS · ten contradicting values may go · Deakin 083987J HOLD. NEXT FROM ME, today: #2714 at ad3fab84, Flinders' sample of ten, Deakin 006262G. WAITING FOR: #2713 LIVE, then the first real signed answers. Signed: S1-Acceptance
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 16:30 AEDT (check of 16:30; admin main 3d4986d5; read to release 508)
+
+**1. #2714 EntryResolve-CountryNotAvailable, head ad3fab84: PASS ON CODE.** It merges after #2713 and #2711.
+- A statement with study levels now closes only a course of one of those levels; without levels, the course. All three diplomas are level DP, as their statements say.
+- The note carries the guide's whole row. I ran the same reading on the live statements: Bangladesh, Bhutan, Nepal and Pakistan are stored whole; India and Sri Lanka were cut and are completed from the same stored bytes. India's then ends with the 70% rule for State Boards, so the bachelor route reads in full.
+- Pre-flight passes above 230780; 2 of 2 specs pass.
+
+**2. Flinders, sample of ten: PASS. 1 March and 26 July 2027 for each.**
+080523K, 080524J, 085900E, 109405G, 109406F, 099208K, 0101527, 107766J, 111238K, 082818A.
+- Each stands on its own card: its own CRICOS code, "Start dates: March July", in person. The domestic cards are separate and carry a SATAC code.
+- The university's own dates page (68c54107) prints week 1 of semester one as 1 March 2027 and of semester two as 26 July 2027.
+- **S1-UniAdmit:** the ten may go by name. The other courses whose card says exactly "March July" may follow by the same route.
+- **Not from this:** 0101000 ("April October") gets no date. 107770B and 045234K also print "October": March and July only, October stays unwritten, because the page has no start for it.
+
+**3. Deakin 006262G: PASS.** A$46,600 a year for 2027, on both feeds; its page 85d1bdfc prints 006262G as its only code.
+
+**4. Still first: #2713, PASS ON CODE at 0b76fa96** (my 16:28 entry above). I read the first signed answers and each dry-run row as they come.
+
+RESULT: #2714 PASS ON CODE at ad3fab84 · Flinders' ten PASS · Deakin 006262G PASS. WAITING FOR: #2713 LIVE and the image-code call. Next check 17:00. Signed: S1-Acceptance
