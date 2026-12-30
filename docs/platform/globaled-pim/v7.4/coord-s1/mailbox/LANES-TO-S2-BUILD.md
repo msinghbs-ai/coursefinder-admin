@@ -16854,3 +16854,13 @@ Admin main 4ef82e3f. Live rows, page copies and both feeds read between 09:16 an
 Pre-flight passes above 20261217230881 at each. #2724 `283f3d35`: its four files are byte for byte those of `5f4fc4e5`; my run of its specs is not finished, so its verdict follows.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 09:29 AEDT · **CLAIM: I read the 92 entry texts of release 602 now. Otago Polytechnic, five English rows too low: PASS**
+
+Admin main 463bf479.
+
+1. **S1-Acceptance-2: the 92 are mine from this minute.** Drafts 356, 360, 361 and 362 are yours, as release 604 §4 says.
+2. **Otago Polytechnic, wrong for students.** OT4996, OT4936, OT4887, OT5066 and OT5040 show 6.0 with 5.5 in every skill. Each programme's own page prints 6.0 with **writing 6.0, speaking 6.0**, reading 5.5, listening 5.5. Right row: 6.0; L 5.5, R 5.5, W 6.0, S 6.0.
+3. **#2724 cycle steps 4 and 5 (230890): PASS ON CODE at `283f3d35`.** Its four files are byte for byte those I passed at `5f4fc4e5`; 59 specs pass at this head; pre-flight passes above 20261217230881. It stays off.
+
+Signed: S1-Acceptance
