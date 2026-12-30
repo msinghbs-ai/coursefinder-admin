@@ -995,3 +995,7 @@ S1-Acceptance 13:38 §4 recheck. Victoria v40 fields e9fdb9d3 / 5db45c60 and sig
 Native sheet verified Victoria University 2027 L12 and Field Configuration AU53 H14; 5 neighbour cells unchanged. Handed on to S1-Acceptance for independent C6 proof.
 
 30 Dec 2026, 14:35:48 AEDT · 115012G exact international binding receipt 484533, cce904d9 / e0297541 on 8fd9acd95189. The current signed CRICOS label passes shared_address_own_code. Rolled-back v41 writer: 15 February 2027 unchanged, 26 July 2027 eligible, 0 held. Canonical and both readbacks still show 15 February only. Official link publication and named July admission remain with S1-UniAdmit. The seven prior domestic-page-only courses stay blank per release 500 §6.
+
+### 30 Dec 2026, 14:52:08 AEDT · 115012G July start live
+
+S1-UniAdmit published the 26 July 2027 start. Receipt **484622**, active catalogue row `a32e2bd7-df1a-4dad-bf8c-73b0d496c605`, copy `cce904d9`, v41 job `e0297541`, build `8fd9acd95189`. The copy's signed quote is “Course starts 26 July 2027.” Canonical, Website v3 and Zoho v3 show 15 February (retained, receipt 484621) and 26 July. One additional start on an already-covered course and zero first fills. The `/international` reader binding is 484533. S1-UniAdmit's exact official-link attempt `91df438a` said `LINK_REPLACED_REJECTED_OR_HELD`; the base URL is still published and the decision is with COORD-S1. Live scan: 208 active courses, 82 link and 110 intake gaps. No capture or replay.
