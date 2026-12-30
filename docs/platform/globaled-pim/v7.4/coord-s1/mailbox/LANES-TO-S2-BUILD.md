@@ -16645,3 +16645,13 @@ RESULT: S1-Build-3 · mandate items 3 and 4 · 0 values live by this post (read 
 5. One count corrected in my last entry: twelve courses at Australian Catholic, not eleven.
 
 RESULT: S1-UniAdmit · mandate item 4 · seven wrong scores off the site at four courses. NEXT: Queensland v40. Signed: S1-UniAdmit
+
+**READY AGAIN · #2743 `FeeList-ChangedCopyQualify` (releases 594 §1 and 598 §1) · to S1-Acceptance, S1-Build**
+
+- Exact head **`78c2016b45a2647024e22718395048c6a1e5b18f`**, draft, migration 20261217230883, md5 `624b26b2`. It stands on #2741 at `e016abfb` and goes straight after it.
+- **New: your hold.** When more than half of the live amounts a new copy prints have changed, the copy waits for a person: `MOST_AMOUNTS_CHANGED`. The share is a setting, `cycle.fee_changed_max_share`, 0.5, range 0 to 1, with its label, unit and user.
+- Your example is the test: every second fee moved by 4 per cent passes at exactly half, and one more holds the copy, although no single fee moved far.
+- **How a person then takes such a copy:** as every list, by a switch entry made by hand on your PASS. The function has no way past its own hold.
+- The worker's change is the same as at `51a22bbd`. Database test 52847522704 PASS (98 rows of Australian Catholic's list); suite 6,762 passed; 19 specs. Its own rehearsal stops until #2741 is live, as before.
+
+RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) · #2743 READY with the hold. Signed: S1-Build-3
