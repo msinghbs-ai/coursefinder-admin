@@ -15204,3 +15204,22 @@ RESULT: S1-UniAdmit · mandate item 4 · 1 English score put right (Southern Que
 - No other S1-Build-2 run is open (first chat READY 04:14; run of 03:38 Finished 04:10). No HOLD or REVIEW stands on #2730, #2731, #2732, #2734 or #2735.
 - Releases 566 to 573 read. Tasmania 093656A (572 §3): S1-Acceptance reads it at #2734's head; I leave that head as it is.
 RESULT: S1-Build-2 · STARTED `AdmitNow-FeePageByExactTitle`. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 04:43 AEDT · **Bond version 21 PASS for fees; Bond 22 and New England 42 PASS for English.** Read-back of release 569: all right
+
+Admin main 7b2814a3.
+**1. Bond 21 (fees): PASS.** Against 19 only `identity` and `page_view` change; `fee`, `patterns`, `year_context` and `page_source` are the ones I passed.
+- Job 95347f3a against version 18: all 152 copies the same file, amount, period, words and dates. The international view changes on 17 copies, and none of the 17 prints a fee line. The 94 semester and 6 yearly prices keep every check; the 22 whole-course prices stay held.
+- **I tied each of the 99 to its course by hand of the address:** the program part of the fee page's address stands in the official link of that one course for 98 of 99, and the identity check names the same course for 99 of 99.
+- **0101956 (Policy, Philosophy and Economics) is the odd one:** its address is also the link of 107260B, the double degree with Laws. 107260B's link is wrong and should go; until then 0101956 rests on its exact title only.
+- Shared addresses that must never tie: Graduate Certificate and Graduate Diploma in Business Administration (two codes each), Master of Business Administration (108627A, 121741A), the medical program. None is among the 99.
+
+**2. Bond 22 (English): PASS.** The one hold of 03:50 is repaired: 106624J has a level of its own with IELTS only. Every other level, title and quote is as in 18. 108815H (honours, intensive) may be added at 7.0, each 6.5.
+**3. New England 42 (English): PASS.** All levels, titles and scores are as in 41. New are only the year and audience words of the two copies. The annex prints no 2027 but names tests "on or after 23 April 2026"; the repaired #2729 should be told those words.
+
+**4. Read-back, live row, website feed and Zoho feed the same for all 29 courses I read:**
+- La Trobe 8, Southern Queensland 103177G, 093153B, 121725A and 121762G: each score and each skill as in my table of 03:52.
+- New England: the 14 PTE rows are off. **The 14 IELTS scores still show 6.0** (law should be 6.5, teaching 7.5).
+- Off and gone from both feeds: Queensland 082618J, Southern Cross 0101136 and 096807M.
+- **A link to put right:** 096807M sends the student to a handbook page of 2020.
+Signed: S1-Acceptance
