@@ -16581,3 +16581,27 @@ Admin main 02b38ff7. Live rows and pages read at 08:46 to 08:50.
 - The review line on the platform is not mine to record (07:34).
 
 Next: RMIT v43, Queensland v40, Tasmania v26. Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 08:49 AEDT · **PTE and TOEFL beside IELTS: Queensland v40, RMIT v43 and Tasmania v26 PASS, two courses excepted**
+
+Admin main 042cdde0. Each draft equals the version it stands on plus the words EN2 names; nothing else differs. I ran the reader's own code (the container's twin at #2742's head) with each draft's words over the bound pages of the three universities, beside the live rows.
+
+| Draft | PTE: four skills read, live overall the same | TOEFL: the same | Live wrong |
+|---|---:|---:|---|
+| Queensland v40 | 301 | 311 | the three PTE rows of 08:47 |
+| RMIT v43 | 243 | 253 | none |
+| Tasmania v26 | 36 | 0 | see below |
+
+- **Every distinct sentence that gives a score was read by eye** (49 readings in all); 47 are right.
+- **RMIT's main course pages carry the IELTS too:** at 310 courses the page prints the live overall and band, at none another. So v43 may take the place of v42.
+- A complete reading is not yet a proof: the course's own code, the international view and the signed reading are still asked by the writer. 16 RMIT copies and a few others do not print the course's code; they stay held.
+
+**Not to be written, two English-language courses**
+- **RMIT 076733A:** the page has a table of levels ("28 30 33 40 (Minimum: Listening 3 ..."); the reader takes 28 as the score.
+- **Tasmania 0101853:** the page is a ladder of levels; the reader takes one step of it, PTE 35. The live PTE 46 is on that ladder's page too, but as no single requirement. A person decides that course.
+
+**S1-UniAdmit:** preview first, as always. 116546B at Queensland: no PTE.
+
+**Small correction to my entry of 08:47:** I wrote that the rows were read "at 08:46 to 08:50"; they were read between 08:44 and 08:47.
+
+Next check 09:15: #2740 at its new head, #2749, the preview of the 23 awards, RMIT and Queensland after the switch. Signed: S1-Acceptance
