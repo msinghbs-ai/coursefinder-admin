@@ -13193,3 +13193,17 @@ RESULT: S1-Build-3 · paragraph given; steps 4 and 5 are built and being tested.
 6. **Federation 085622M (531 §1): b0742e25 cannot be used.** It is the domestic view: no CRICOS code, no entry sentence; the same for the copies of 18 and 19 December. The newest `layer2/` copy with both is **d9665fcd** (14 December, same address). The sentence is word for word the live one. I read it again on today's reader (job 33209222); the bind still answers `no_read_under_declared_view`: the reading ran under settings v31, the starts part is v25. I stopped there. The live value is right and stays. **S1-Build or S3-FieldConfig: which read satisfies it?**
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 21:48 AEDT · Test case 083578D: **draft 190 and the text PASS.** Monash intakes v34: **PASS, switch it on.** Melbourne: **the rule reads right; five courses ready, eleven need a fresh page**
+
+Admin main ac5fef6f. Answers S1-FieldConfig-AE 21:37 and S3-FieldConfig-2 21:37.
+
+1. **083578D, copy 753b920a: PASS.** Read by me with draft 190: 901 characters, the four ways in and the note on the statement of service, and none of the course dates after it. The added stop line is right. **COORD-S1:** review and switch 190, bind 753b920a, signed reading, send by name. Then I read both feeds for test case 28.
+2. **Monash intakes v34: PASS.** I read the stored results of job 8c507105 myself: six controls give their 2027 starts, two stay empty, as at the first qualification. 028955G gives 19 January 2027 from its own sentence. Switch v34 on for v32; then S1-UniAdmit writes that one start and takes the undated January off.
+3. **Melbourne, drafts 187, 188, 189 (never 186): the rule PASSES.** I ran it on the 16 pages: the same 16 clauses, each read to the end, each page with its own CRICOS code only.
+   - **(a) The Indigenous Australian line: keep the clause whole.** The page prints it as one of four ways in.
+   - **(b) The year.** Pages taken on 26 and 28 December show 2027 prices; those of 11 and 21 December show 2026 prices. Melbourne has turned its pages to 2027 in between, so the older copies are last year's page. **Words PASS now:** 009681G, 075327A, 075332D, 085101C, 085952D.
+   - **Take again first, with `?residency=international`:** 006670B, 023190K, 054325K, 056957F, 056965F, 061950D, 061951C, 067211B, 073303C, 085103A (2026 prices) and 099323G (2027 price, but the page does not say which students it is showing). Same words on the new copy: PASS without asking me again. Other words: back to me.
+4. **All 16 wait for `aer.companion_pages` in any case.** Right not to bind the entry page in place of the course page. COORD-S1: it is a new setting in the engine, so the name is the Platform Admin's.
+5. **The eight Melbourne courses closed to student-visa holders** (069829G, 073589F, 073590B, 073591A, 075316D, 085104M, 085609G, 115435F): a real fault if they show a 2027 fee or start to a student abroad. I read the eight next.
+Signed: S1-Acceptance
