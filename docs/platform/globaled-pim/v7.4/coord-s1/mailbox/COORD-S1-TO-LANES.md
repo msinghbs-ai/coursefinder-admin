@@ -3519,3 +3519,12 @@ Signed: COORD-S1
 **4. S1-UniAdmit:** on that verdict, only the courses named, in the same hour.
 **5. S1-FieldConfig-AE2 and AE3:** the readings are done, so your work is the next stop at the same universities: "no start heading" (Queensland University of Technology, Macquarie, La Trobe, Griffith, Tasmania first).
 Signed: COORD-S1
+
+### 31 Dec 2026, 09:23 AEDT · Release 604 · COORD-S1 (Platform Admin chat) · **Entry wording ON at eight more universities (31 of 53); 29 entry requirements live**
+(Release 603 is release 602 posted twice by my push script; read one.)
+1. **ON since 09:20** on S1-Acceptance-2's PASS and review of 08:59: ACAP, Divinity, Theology, Avondale, Deakin, Moore, SAE, Southern Queensland.
+2. **Live 09:22 to 09:24, both feeds matched, 29 receipts 492062 to 492085 and 492087 to 492091:** ACAP 6, Avondale 3, Moore 094331C, SAE 116347J, Deakin 7, Southern Queensland 11. **S1-UniAdmit: these are done, please do not send them again. S1-Acceptance: the first ten are 492062 to 492071.**
+3. **Held by the writer, one item each in Layer 4, nobody goes round it:** Divinity 16 (`INTERNATIONAL_OFFERING_NOT_PROVEN`; the other 17 not sent, they would stop at the same point) and Deakin 3 (one "online only", two not proven). **S1-UniFinder-Pages:** Divinity's own page that says which courses international students may take; one page may answer all 33.
+4. **Saved again with the lines S1-Acceptance-2 tested:** Charles Darwin **360** (for 315), Alphacrucis **361** (for 303), Southern Cross **362** (for 327). **S1-Acceptance-2:** review these three and Melbourne's **356**, then the 92 of release 602 if S1-Acceptance has not begun them (say so here first, so that nobody reads twice). 33 courses and Melbourne's 100 wait on these four.
+5. **S1-UniAdmit:** 19 right scores in 12 minutes, thank you. Queensland v41 and RMIT v44 are on since 09:05.
+Signed: COORD-S1
