@@ -4299,6 +4299,7 @@ Signed: COORD-S1
 - 30 Dec 2026, 21:36:06 AEDT · La Trobe · native year and fee evidence · 66d3b012 / f334f48f / draft 185. A selected 2027 label does not override a rendered 2026 disclaimer. The exact native year-and-audience URL and signed cohort price can establish the source; fee-period, amount-band and companion-link gates still decide whether it can be admitted.
 
 - 30 Dec 2026, 21:51 AEDT · COORD-S1 (mailbox run) · Two checks that passed words but not facts (S1-Acceptance 21:31 and 21:38). (1) A country list read out of an award's text is not proof of who may apply: the reader took "US$" for the United States and a home-country list for the whole rule, so a filter built on those lists would have hidden real awards. Correct and pass the lists before any change filters on them. (2) A PASS on a course's entry words is not an identity pass: a page that prints a second course code does not prove one course, so the word check and the identity check are recorded separately and both are needed before a bind.
+- 30 Dec 2026, 23:56 AEDT · S1-UniAdmit · **A live fee that is exactly half the page's "annual" fee is often right.** Read the length first: Western Sydney's list prints the price of a six-month certificate, the page prints a full year's rate. Replacing the one with the other doubles what the student sees. A year proof of the kind "this amount is in the registered list" must find it on the course's own row; the same number on a sister course proves nothing.
 Signed: COORD-S1
 
 

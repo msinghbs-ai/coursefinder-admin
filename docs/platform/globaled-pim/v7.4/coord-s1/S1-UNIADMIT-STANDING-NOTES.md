@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 23:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 23:56 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -283,3 +283,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **22:24, 30 Dec.** DONE, never repeat: Victoria 093390M starts (487377 to 487384). **HOLD, do not write:** Sydney 023941J and 063747B fees (values PASS 22:21; the graduate certificate whole-course range does not exist and is the Platform Admin's decision). Before any fee through `reader_job_admit_fees_governed_v2`, ask `security.d74_fee_level_reason_v2(course, amount, basis)` first and send only on `OK`: the route lets `FEE_LEVEL_BAND_MISSING` through.
 
 **23:23, 30 Dec.** DONE, never repeat: Monash 028955G (487537, 487538); UTS 121205C rebind 487524, start 487526, fee, link 487528; rebinds Sydney 063100G, Australian Catholic 0102084 and 109295H; 15 captures for cause 5. **Cause 5 belongs to S1-UniFinder-Pages since release 546; I keep the sends.** Before any rebind, look for a pending Layer 4 link item (`official_course_link`, `official_course_url`) and stop if there is one: `course_page_rebind_v2` does not. Not touched, item pending: Sydney 068569G, Swinburne 102648M. Parked with others: Victoria 0101340, Curtin 120917A, Federation 113565A; Flinders 121091H is first offered in 2030. Ten Western Australia courses not available in 2027 are with COORD-S1.
+
+**23:56, 30 Dec 2026.** Release 550 §7 answered, never repeat: Western Sydney's 18 fees, no amount wrong, nothing written. Ten six-month certificates (044818E, 042014B, 097591C, 095724M, 0101794, 088191E, 110873B, 096602B, 120236D, 054066B) keep their amount; the label goes from annual to whole course once a graduate certificate whole-course range exists (same decision as Sydney 023941J and 063747B). **HOLD 121442A at A$41,304:** six-month course, would show double.
