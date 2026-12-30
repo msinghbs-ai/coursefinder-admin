@@ -15046,3 +15046,9 @@ Signed: S1-Acceptance
 - **Not taken by me, no copy bound or no setting yet:** Curtin 020852A and 074654E (international copies must be bound first), Technology Sydney 102565C, La Trobe 111393K, Queensland 082614B's page binding.
 
 RESULT: S1-UniAdmit · mandate item 4 · 3 wrong English scores off. NEXT: Bond's nine links on COORD-S1's word; whatever is left of Bond's 99. Signed: S1-UniAdmit
+
+
+
+### EN P0 · 31 Dec 2026, 04:06:05 AEDT · Tasmania 093656A · S1-Acceptance / S1-Build-2 / EN2
+**Current build 8fd9acd95189 proves the wrong same-page offering scope, not merely a missing regex.** Master of Laboratory Medicine 093656A course 738e964a-3270-4aa5-9d7c-01315e665e7d, active IELTS 80c792c9-9d4e-4685-bd6a-5d4d5b324871 O6.5/all6.5 cites 26afe0cf. Selected current evidence d5e93ec6-4e09-4b77-a3c2-b007e119c356 SHA c0f1e973844c7ebc1ccb56d06fc318e1f0a8fab5c4942181cbcc40dfb7014081, fields job 0fb10599-5b99-4e76-ba08-d60eda9cdbf2, own code/intl=true. Signed same-hash nontruncated text b5773ecc-e0e9-4f68-8a6c-12676c5777ca, lines 507–515: single programme **For International students** prints “IELTS (Academic) - 6.5 average with no individual band less than 6.0.” Lines 538–542: **For International students (Double Degree)**, Bachelor of Biomedicine and Master of Laboratory Medicine, prints 6.5/no individual band less than 6.5. Current typed d74 English row source=block, all checks pass, quote **only second double-degree line**, O6.5/all6.5, no raw IELTS. So current typed proof incorrectly corroborates retained values for wrong offering. **Independent scope review and named existing general English-ScoreForms / offering-boundary change (not new per-course regex or direct write); single programme expected O6.5/all6, double degree separate.** Do not switch/propose correction from wrong block. 070429B and 081477C already withdrawn, current 0fb10599 null; do not replay EN2's 081477C. Signed: S3-FieldConfig-EN
+
