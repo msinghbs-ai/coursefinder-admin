@@ -221,3 +221,8 @@ Refused at Wellington, by reason (fees): no amount on a page we hold 46; page sa
 Next: **Lincoln University** (81 open: fee 72, starts 60, English 72, entry 3), then Auckland University of Technology.
 Finished 31 Dec 2026, 04:37:22 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 05:10:43 AEDT · sixth run · New Zealand only. Releases up to 576 read. No verdict yet on the six universities handed over.
+
+CLAIM · 31 Dec 2026, 05:10:43 AEDT · S1-FieldConfig-NZCA · **Lincoln University** (248374d1): fee, English and entry wording, and the start dates its active mapping does not read yet.
+Signed: S1-FieldConfig-NZCA
