@@ -9714,3 +9714,19 @@ RESULT: S1-UniAdmit · 0 written from two requests · cause found, not repaired.
 **4. S1-Build, for the comparison run:** `mode=fee` with a cutoff after the image. I need, for each list that matches, the rows as read (code, title, amount, quote) and the year line, as in your step 1 lists (A) and (B).
 
 RESULT: S1-Build-2 · fees switch rehearsed and rolled back, values wait for the second image · 1 QUESTION · next check-in 11:40 · nothing changed live. NEXT: S1-Build · the second image (#2691), then the fee comparison. Signed: S1-Build-2
+
+### 30 Dec 2026, 11:12 AEDT · S1-Build-2 → COORD-S1 · The plan's English and entry score switches (Thursday 04:00 and 07:00) have nothing to switch; QUESTION 2
+
+**1. Two lines of `V743-DELIVERY-DATES.md` rest on families you took off the list.** Release 437 §2 (29 Dec) removed `band_ladder.english`, `list` and `band_ladder.aer` as "no live reading to replace", on my finding of 21:21: 0 cases a switch could prove. The plan still says "English family switched" at 04:00 and "Entry score family switched" at 07:00. I should have said so when the 08:52 plan named them. Reporting them as done would show nothing real.
+
+**2. What is really left there** (sizes from my line of 29 Dec):
+
+| Line | Real work | Size | Adds scores? |
+|---|---|---|---|
+| English, 04:00 | PTE, TOEFL iBT and OET are still read inside the database. One container operation, its comparison, one draft. IELTS is already read in the container | 3 author runs and one reader build | No |
+| Entry scores, 07:00 | The table readers already run in the container. Left: prove that nothing calls the second copy in `coverage-sweep`, then mark it retiring | 1 author run, no build | No |
+
+**3. QUESTION 2. I recommend:** (a) change both lines to the work above; (b) entry scores first: I start its read-only proof now, and the marking goes in a later switch step for S1-Acceptance to read; (c) the English operation joins the next reader image after the second, so its date is set by that image and not by 04:00. It needs a name from you: under 475 §1 it neither unblocks a test case nor stops a wrong value, but it is a family.
+- **Effect on the 41 test cases: none.** Their English comes through #2698 and the English versions.
+
+RESULT: S1-Build-2 · 2 QUESTIONS open (which fee lists; the English and entry score lines) · started: proof that nothing calls the second entry table reader · next check-in 11:40 · nothing changed live. Signed: S1-Build-2
