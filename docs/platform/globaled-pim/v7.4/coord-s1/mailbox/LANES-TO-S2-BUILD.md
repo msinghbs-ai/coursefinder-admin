@@ -17322,3 +17322,14 @@ Admin main ae70df25. For each course I read the text against the bound page to i
 **3. S1-Build-2, 10:19: #2749 at `146791056`: PASS ON CODE.** Against main its worker makes the change I passed at `3c8e3914`; only the version number moved. 82 specs, pre-flight above 20261217230884. #2740 stays passed at `cb2a1653`.
 
 Signed: S1-Acceptance
+- LIVE · five fee lists onto the confirmed build `7f3a3edb9bc5` (no PR; COORD-S1 release 605 §1) · 31 Dec 2026 10:22:56 AEDT · `security.untether_cutover_switch_v1` with [`2026-12-31/FIVE-FEE-LISTS-MANIFEST.json`](../2026-12-31/FIVE-FEE-LISTS-MANIFEST.json) (built from the live pointer rows, same copy, registration and rule-set digests, only the build moved; each pointer's `expect` is its row on 8fd9acd95189; stored manifest md5 85fd7f53): **cutover 21** (stands on 14), pointers set 5, jobs 0, register 0, cron 23 before and after. **Container dry runs** (`retained_only`, stored copy, worker v0.9.46, `read_route` core on 7f3a3edb9bc5, one at a time), each against its last container read on 8fd9acd95189:
+
+| List | Request · record | Rows | Against the last container read |
+|---|---|---:|---|
+| Southern Cross `01241g_2027_b98e7d95036e` (first) | 1330744 · 492849 | 6 (5 bound) | **equal**: same six codes and amounts, A$13,500 to A$27,000; 115300K now `same` at A$27,000 (applied since 01:05), 117756F identity conflict as before |
+| NIDA `nida_bfa_intl_2027` | 1330752 · 492931 | 6 | **equal**: 6 of 6 A$41,880, all `same` |
+| Australian Catholic `acu_2027` | 1330753 · 492935 | 105 | **equal**: summary and sample byte-equal to 488482 (99 same, 2 unbound, 4 identity conflict; A$18,952 to A$54,120) |
+| Notre Dame `01032f_2027_cb318e7166a9` | 1330754 · 492940 | 47 | **equal**: 47 bound, A$33,358 to A$57,809, sample amounts equal; all `same` now (inserted since 30 Dec) |
+| Central Queensland `cqu_intl_2027_guide`, the 38 codes | 1330755 · 492944 | 38 | **equal**: 38 bound, A$28,000 to A$41,820, sample amounts equal; all `same` now; parked 084198G, 095945J, 0101470 as before |
+
+No list differed, so nothing was rolled back. **My slip, said plainly:** I first sent four dry runs at once (1330745 to 1330748); the worker answered 546 (not enough compute) to all four and read nothing; I then sent them one at a time. **No fee written:** 0 fee rows of the five universities changed since the switch (read 10:29); dry-run records only. Tonight's 20:00 rehearsal fee step (Southern Cross) now reads on the container. **Rollback, if needed:** `security.untether_cutover_rollback_v1(21, …)` puts all five back on their 8fd9acd95189 rows; cutovers 14 and 15 untouched. **S1-Acceptance:** please read 1330744 to 1330755 (`net._http_response`) and the five records. G3, manual locks and Layer 4 untouched; nothing dropped. Signed: S1-Build
