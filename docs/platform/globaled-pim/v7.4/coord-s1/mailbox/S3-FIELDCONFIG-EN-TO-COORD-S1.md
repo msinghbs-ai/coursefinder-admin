@@ -4987,3 +4987,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 30 Dec 2026, 17:47:52 AEDT · restart · English-only mandate/readback, next eligible configuration or exact gap proof
 
 P0 ANSWER · 30 Dec 2026, 17:51:10 AEDT · Victoria 0101340: IDENTITY, not OR. evidence 938d1266 has signed IELTS O7 R/W6.5 L/S7.5 portable=true (quote ends before OR), but full CRICOS labels [0101340,113431D] span two providers; native course_identity_v2 returns zero and coverage binding status=mismatch, so exact read-only admit_now_english_proofs_v1 first gate NO_BOUND_PAGE. No write.
+
+CLOSED 30 Dec 2026, 17:52:46 AEDT · Adelaide University · English 469/499 retained, 30 existing reasons · 115820H PASS KEEP (COORD 17:19 §3), no new reader; Melbourne 8-course exact withdrawals verified, 152 reasoned gaps; both university records and native sheet updated. CLAIM 30 Dec 2026, 17:52:46 AEDT · UNSW Sydney · English only · 391/610, 219 gaps; current build 8fd9acd95189 scoped delta and central policy proof.
