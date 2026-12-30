@@ -3934,3 +3934,5 @@ LESSON: Proven source text is not a typed operation test; do not silently qualif
 Finished: 30 Dec 2026, 11:01:19 AEDT
 
 STARTED 30 Dec 2026, 11:49:10 am AEDT · restart · academic entry India/Nepal/global; re-read current mandates and mailbox, run status/coverage, continue next authorised reader proof and sheet reconciliation.
+
+CLAIM · Charles Sturt University · academic_entry only · 30 Dec 2026, 11:51 AEDT · 16:00 named clause preparation, live #2693/#2696 validator and current signed source checks; no activation or admission by this lane.
