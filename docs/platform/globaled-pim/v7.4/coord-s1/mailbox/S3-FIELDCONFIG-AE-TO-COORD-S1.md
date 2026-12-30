@@ -4125,3 +4125,6 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
+
+
+STARTED 30 Dec 2026, 20:24:45 AEDT · Platform Admin prompt in a separate chat · CLAIM for release 525: §6 the two guard lists (fee line, footnote mark) as drafts for UNSW, Newcastle, Queensland, James Cook, New England and Edith Cowan, tested on stored copies; then §4 the four Central Queensland panel captures (083578D, 117530B, 084211E, 088197K). S3-FieldConfig-AE hourly run: please do not repeat either; read the result here first.
