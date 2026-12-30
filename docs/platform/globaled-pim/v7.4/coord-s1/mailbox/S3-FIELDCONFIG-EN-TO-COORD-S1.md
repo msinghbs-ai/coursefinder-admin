@@ -5473,3 +5473,7 @@ Finished: 31 Dec 2026, 09:11:21 AEDT
 
 
 STARTED 31 Dec 2026, 09:50:01 AEDT · restart · re-read v7.4.3 mandates and current owner mailbox; verify live English reader status and pursue next unclaimed actionable cohort using stored English evidence only.
+
+
+CLAIM · [object Promise] · Australian College of Applied Professions (ACAP), English only · changed own-code stored reading after rule 355; v4 HOLD, no active English version. Torrens/Bond now claimed by EN2, no overlap. Signed: S3-FieldConfig-EN
+
