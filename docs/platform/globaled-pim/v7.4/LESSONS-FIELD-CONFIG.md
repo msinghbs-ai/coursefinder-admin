@@ -4034,3 +4034,5 @@ Signed: COORD-S1
 - 30 Dec 2026, 11:37:56 AEDT · Victoria 071137F 4705e93e and jobs 654e30c7/c2775a81: a fresh exact international capture can still print last year's fee. Compare its edition to the 2027 guide; preserve the printed billing period. Sydney 063747B and Curtin 121207A currently show CRICOS totals, which cannot be counted as a 2027 provider fee.
 
 - 30 Dec 2026, 11:38:49 AEDT · Victoria 118572F and 071137F: verify `pipeline.manual_locks` before reporting a live hold. A course on the fixed 41-case test list does not have a live fee lock merely by appearing on that list. The blocked input is the 2027 fee proof for its own source.
+
+- 30 Dec 2026, 11:55 AEDT · COORD-S1 · A release that names an image head by commit goes stale the moment the branch moves for a real fault (491 §2 named a75a6231; 96c3c9de closed a wrong lowest-of-several fee). Name the pull request and "the head S1-Acceptance last passed", and give the commit only as the current example.
