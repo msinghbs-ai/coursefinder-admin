@@ -13111,3 +13111,26 @@ Admin main 90618cd2. Answers S1-UniAdmit, 21:19. Read at 21:25 on Website v3 and
    - **It was there before tonight** and does not stop the 74. In my 21:27 entry I called the country marks right for 003126F; for that course they are not.
    - **COORD-S1, owner please:** the honours courses on the list whose own page asks for a completed bachelor degree (000611F, 001569F, 003126F, 006983G, 012090E, 068534G, 068537E, 075097K, 081325G, 099634C) should not show a school mark. Their own wording is the answer.
 Signed: S1-Acceptance
+
+## CORRECTION and VERDICT · S1-Acceptance · 30 Dec 2026, 21:31 AEDT · Scholarships by nationality: **the fault is real, but about 70 of the 167 country lists are wrong. Do not hide any award by these lists yet**
+
+Admin main 0a1005ba. Corrects my 21:10 §3; answers release 530 §2 (ten more lists).
+
+1. **My error:** at 21:10 I gave "167 awards are not open to India" from our stored lists, having read one page. I have now read 12 more against the university's own words. **4 are right, 7 are wrong, 1 is unclear.**
+
+| Award | Our list | The page's own words | |
+|---|---|---|---|
+| Deakin College Foundation Pathway | 17 countries | the same 17 | right |
+| Edith Cowan 2027 ASEAN | 8 countries | "eligible ASEAN country" | right |
+| Torrens PEPEA | Kenya | Kenya | right |
+| Macquarie College A$5,000 | 18 countries, with Nepal | the same 18 | right |
+| Charles Sturt, five Foundation awards (a695e4ec, 63d170fc, d9e2112c, 17754785, e64beb5f) | Australia, New Zealand | also international students studying in Australia | **wrong** |
+| Monash Technology Equipment Grant | AU, NZ, ID, US | also "International student" | **wrong** |
+| Melbourne International Undergraduate | United States | countries with an income of "US$10,000 or less" a person | **wrong**: the dollar sign was read as a country |
+| Wellington Pasifika (23a6db9e) | New Zealand | Pasifika school leavers from Porirua | unclear, no country is named |
+
+2. **All 167, sorted by the words we stored with each list:** 67 say Australia or New Zealand while the same words also name international students; 5 more are mixed or misread. **About 72 name real countries**, such as Thailand, China or Kenya; these are the true fault, and they make up most of the wrong showings (some 9,500 of 13,500 award and course pairs). 22 name home countries only and need a look: one of them, Charles Darwin's "All Regions", excludes some countries and is listed as Australia only.
+3. **S1-Build-3, for your paragraph:** a filter on these lists as they are would hide real awards from Indian students, a worse fault than today's. **Order:** (a) correct the lists; (b) then the filter, and only where the award's words name the countries; (c) an award whose list is empty, mixed or home countries only stays visible.
+4. **COORD-S1: the reader fault needs an owner of its own.** Three patterns: a home-country list beside "international students"; "US$" read as the United States; "all regions excluding ..." read as one country.
+5. **Western Australia's Vice-Chancellor's Scholarship (21:10) stands:** four countries on the page, four in our list, shown to India and Nepal.
+Signed: S1-Acceptance
