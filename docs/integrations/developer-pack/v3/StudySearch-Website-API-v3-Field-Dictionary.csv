@@ -37,6 +37,11 @@ course,item.english_requirements[].min_overall_score,number,yes,Minimum overall 
 course,item.english_requirements[].score_grade,string,yes,"The overall grade the provider states for the test, as held (for example an OET letter grade A, B, C+ or C); null when no grade is held. Never derived from a number."
 course,item.english_requirements[].source,string,yes,Where the requirement comes from.
 course,item.english_requirements[].subtest_grades,object,yes,"Grades the provider states for each sub-test, as held (for example OET writing B); null when none is held."
+course,item.english_requirements[].subtest_scores,object,yes,"The score asked for each skill, as held; null when none of the four is held. min_band_score is the lowest of them."
+course,item.english_requirements[].subtest_scores.listening,number,yes,"Score asked for listening on the test's own scale; null when not held."
+course,item.english_requirements[].subtest_scores.reading,number,yes,"Score asked for reading on the test's own scale; null when not held."
+course,item.english_requirements[].subtest_scores.speaking,number,yes,"Score asked for speaking on the test's own scale; null when not held."
+course,item.english_requirements[].subtest_scores.writing,number,yes,"Score asked for writing on the test's own scale; null when not held."
 course,item.english_requirements[].test_code,string,no,"English test code from reference, for example IELTS, PTE, TOEFL_IBT, CAE, DET, OET, CELPIP."
 course,item.english_requirements[].test_name,string,yes,English test name.
 course,item.entry,object,yes,Academic entry requirements of the course (always present; null fields mean not held). With edu_country it also carries resolution.
@@ -817,6 +822,11 @@ search,items[].english_requirements[].min_overall_score,number,yes,Minimum overa
 search,items[].english_requirements[].score_grade,string,yes,"The overall grade the provider states for the test, as held (for example an OET letter grade A, B, C+ or C); null when no grade is held. Never derived from a number."
 search,items[].english_requirements[].source,string,yes,Where the requirement comes from.
 search,items[].english_requirements[].subtest_grades,object,yes,"Grades the provider states for each sub-test, as held (for example OET writing B); null when none is held."
+search,items[].english_requirements[].subtest_scores,object,yes,"The score asked for each skill, as held; null when none of the four is held. min_band_score is the lowest of them."
+search,items[].english_requirements[].subtest_scores.listening,number,yes,"Score asked for listening on the test's own scale; null when not held."
+search,items[].english_requirements[].subtest_scores.reading,number,yes,"Score asked for reading on the test's own scale; null when not held."
+search,items[].english_requirements[].subtest_scores.speaking,number,yes,"Score asked for speaking on the test's own scale; null when not held."
+search,items[].english_requirements[].subtest_scores.writing,number,yes,"Score asked for writing on the test's own scale; null when not held."
 search,items[].english_requirements[].test_code,string,no,"English test code from reference, for example IELTS, PTE, TOEFL_IBT, CAE, DET, OET, CELPIP."
 search,items[].english_requirements[].test_name,string,yes,English test name.
 search,items[].entry_requirements,object,yes,English entry summary. Academic entry is not implied here (see entry on course detail).

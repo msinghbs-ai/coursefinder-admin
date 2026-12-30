@@ -4,7 +4,13 @@
 
 This lists what v3 returns differently from v2, newest first. Fields, columns and actions are only added; ignore what you do not use.
 
-## With release #2722 (date set at the release)
+## 31 December 2026 (releases #2722 and #2739)
+
+**English: the score for each skill.** Each entry of `english_requirements` on `search`, `course`, `courses` and `sync` has one new field beside today's: `subtest_scores { listening, reading, speaking, writing }`.
+   - For example `{"listening": 7, "reading": 7, "speaking": 7, "writing": 6.5}` with `min_overall_score` 7 and `min_band_score` 6.5.
+   - Each score is as held. A null skill, or null as a whole, means not held; `min_band_score` may still be there. Do not fill a skill from it.
+   - The course CSV has the same columns as before, without the four skills. v2 does not change.
+
 
 1. **Course fee: the year the student would start, with next year's fee beside it.** This applies to `search`, `course`, `courses`, `sync` and the course CSV. Until now v3 gave the newest fee held, so next year's fee replaced this year's as soon as it was published.
    - `tuition` holds the fee of the year in force: the year of the course's next start, or, when no start is held, the year it will be in about four months.
@@ -14,7 +20,7 @@ This lists what v3 returns differently from v2, newest first. Fields, columns an
    - `tuition.basis` has one new value, `first_year`: the amount is for the first year only and `annual_amount` is null. Until now these fees said `unspecified`.
    - The CSV has the same columns; its fee columns follow the same rule. v2 does not change.
 
-## With release #2714 (date set at the release)
+## 30 December 2026 (release #2714)
 
 1. **`course` with `edu_country`: a new answer, `not_available`.** `entry.resolution.outcome` can now be `not_available` (`rule` `country_not_available`): the provider says the course is not available to applicants with education from that country. Until now such a course answered `case_by_case`.
    - Show it as "Not available", never as "case by case".

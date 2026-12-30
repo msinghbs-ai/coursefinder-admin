@@ -17,7 +17,7 @@ Website API v3 is **Website API v2 plus additions**, at its own address. Every v
 
 - one new action, `destination` (city, study-rule and careers data for the destination pages);
 - new fields on courses, providers and scholarships (section 7.11 lists every one);
-- a field dictionary covering all 910 fields v3 returns (the CSV file with this guide).
+- a field dictionary covering the 920 fields v3 returns (the CSV file with this guide).
 
 **Website API v2 keeps running unchanged.** You can move one page or one sync job at a time. Nothing forces a switch date.
 
@@ -227,7 +227,7 @@ This returned 36 courses on 20 November 2026, the same at v2 and v3. All filters
 | `description_excerpt` **(new, search only)** | The start of the course description, cut at a whole word, for result cards; null when no description is held |
 | `tuition { amount, currency, basis, basis_label, annual_amount, annual_is_derived, year, source, year_status, year_label, reporting_year, year_in_force, next_year }` | See 7.8. **New:** `year_in_force` and `next_year` (7.11) |
 | `intakes[] { label, month, year, start_date, start_date_status, application_deadline }` | **New:** `start_date_status` says why an exact start date is or is not given (7.11) |
-| `entry_requirements { summary, basis }`, `english_requirements[] { test_code, test_name, min_overall_score, min_band_score, source }` | English by test |
+| `entry_requirements { summary, basis }`, `english_requirements[] { test_code, test_name, min_overall_score, min_band_score, subtest_scores { listening, reading, speaking, writing }, source }` | English by test. **New:** `subtest_scores`, the score asked for each skill (see 7.11) |
 | `official_url`, `scholarship_count`, `subdivision_codes[]`, `publication_status`, `freshness` | As in v2 |
 
 ## 7.3 course (detail)
@@ -351,6 +351,7 @@ The API looks requirements up. It never decides whether a student is eligible. C
 | `tuition.next_year` | `year`, `amount`, `currency`, `basis`, `basis_label`, `annual_amount`, `annual_is_derived`, `source`; or null | A later fee already published. Show it beside the current fee, for example "2028: A$43,700" |
 | `tuition.year_status` | `current`, `previous_year`, `next_year` | `next_year`: only a later fee is held; show `year_label` with the fee |
 | `tuition.basis` | As in v2, and `first_year` | "First year"; `annual_amount` is null, so never show it as a yearly fee |
+| `english_requirements[].subtest_scores` | `listening`, `reading`, `speaking`, `writing`: a number or null each; or null as a whole | "7.0 overall; writing 6.5, others 7.0". A null skill, or null as a whole, means not held: show `min_band_score` then, never a score of your own |
 | `nationality_eligibility_status` | `restricted`, `unrestricted`, `under_review`, `unknown` | Filter only on `restricted` and `unrestricted`; treat the others as "check eligibility with the provider" |
 | `accreditation_crown` | `triple_crown`, `double_crown`, null | "Triple Crown", "Double Crown"; for one body, list `accreditations[].body_code` |
 | `award_type` | as in 7.5 | |
@@ -469,4 +470,5 @@ Changes within Website API v3 are additive. A change to the API (a new field, fi
 | 20 November 2026 (issue 1) | First issue of Website API v3: Website API v2 plus the `destination` action; course `study_load`, `study_load_basis`, `empty_reason_code`, `description_excerpt` (search), `intakes[].start_date_status`, `recognition[]`, `field_of_study_codes[]`, `campuses[].primary_basis` and `campuses[].locality`; provider named `campuses[]` with `campus_id`, `campus_name`, `course_count`, `is_primary`, `accreditations[]`, `accreditation_crown`, `scholarships_page_url`, `scholarships_last_reviewed_at`; `entry_matrix[]` `quote` and `source_url`; search filter `has_academic_entry`; scholarship `description`, `award_type`, `sponsor`, `programme`, `award_code`, `benefits[]`, `application`, `award_duration`, `academic_year`, `nationality_eligibility_status`, `excluded_nationality_codes[]`, `nationality_regions[]` and linked-course paging; English tests `OET` and `CELPIP`. With the field dictionary (CSV), OpenAPI file and Postman collection |
 | 24 November 2026 | Provider items: `restriction_mode` and `restriction_markets` (Study Square market restriction; null when not held) |
 | 8 December 2026 | `tuition.annual_is_derived` is now also true for a fee worked out from a published per-session (per-semester) fee (as v2 issue 9). No field is added or renamed |
-| With release #2722 (date set at the release) | `tuition` is the fee of the year in force, no longer the newest fee held. New: `tuition.year_in_force`, `tuition.next_year`; `tuition.year_status` can be `next_year`; `tuition.basis` can be `first_year` |
+| 31 December 2026 | `tuition` is the fee of the year in force, no longer the newest fee held. New: `tuition.year_in_force`, `tuition.next_year`; `tuition.year_status` can be `next_year`; `tuition.basis` can be `first_year` |
+| 31 December 2026 | New: `english_requirements[].subtest_scores` on `search`, `course`, `courses` and `sync`: the score asked for each of the four skills, as held. `min_band_score` stays the lowest of them. No field is renamed or removed |
