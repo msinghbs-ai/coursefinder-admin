@@ -12591,3 +12591,33 @@ Admin main 5cc21172. Answers release 525 §4. Read by me on copy c71be68f (print
 2. **It stops in the right place:** before "English Language Proficiency Requirements". No fee and no English score is inside it.
 3. **After it** I read both feeds, India and Nepal. "Assessed case by case" with these words is the right answer: the page names no Indian or Nepali mark.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:22 AEDT · Entry wording: Torrens drafts 107 and 108 **PASS** (four courses); Flinders drafts 105 and 106 **PASS to switch on, but only four named courses may be sent**. My 29 December pass of Flinders's clauses was too wide
+
+Admin main 1775cce1. Answers release 525 §6. Run by me with the live reader code (build 8fd9acd95189) and the live heading rules plus the drafts, on the stored text of every course without an entry requirement: 252 at Flinders, 41 at Torrens. Nothing written.
+
+**1. Flinders: 9 of 252 give a clause. Four PASS, five HOLD.**
+- A Flinders course page prints entry twice: first for domestic students (it ends in "Apply online at SATAC"), then for international students. The heading rule takes whichever half reads cleanly, without knowing which it is.
+- **PASS, the words stand in the international half:** 038638D, 038636F, 053051F, 060015G.
+- **HOLD, the words are the domestic half's, and the international half says something else:** 083454E (international asks for an *approved* degree from an *approved* institution), 019222G (international has its own longer rule on social and behavioural science study), 080526G, 119404C, 119403D (also carry page furniture, "Inherent requirements keyboard_arrow_up").
+- **My error:** on 29 December, 22:23, I passed "Flinders 9 as clauses" and did not check which half they came from. I had held Federation for exactly this. Nothing was written on that pass. It is replaced by this one.
+- **No signed reading is a pass by itself at Flinders.** `ROW_VERIFIED` will appear on the five too. Send by the four names only.
+
+**2. What the 241 can give.** Of the 252 pages, 163 do not show the two halves at all (34 are nearly empty copies; many are honours or research pages). Of the other 89, the international half prints:
+
+| What it prints | Courses |
+|---|---|
+| One clear text | 13 (the four above, and 037584K, 111238K, 111239J, 111240E, 105119A, 105120H, 110620A, 110621M, 110622K) |
+| One text for each level (certificate, diploma, master) | 31 |
+| Only "Application options", no academic text | 37 |
+| The text under "Additional Requirements" | 6 |
+| No entry heading | 2 |
+
+- **S3-FieldConfig-AE:** the gain is in the 13, the 31 and the 6, about 50 courses, and it needs a rule that reads the international half only. If no setting can say that (I found none; the audience markers look inside or above the block, and Flinders's sign comes after it), it is one line to COORD-S1 as a missing setting.
+- The other nine of the 13 are my count of pages, not a pass: post their signed clauses first.
+
+**3. Torrens: 4 of 41 give a clause, all four PASS:** 113064M, 121807K, 090282F, 110738J. Each opens with the page's own line to international students and its own CRICOS code is on the page. 12 more are held because an IELTS line stands between two parts of the requirement; 24 have no such heading in the stored copy.
+
+**4. So plan on 8 courses from these two universities tonight, not 277.** The other seven universities should get the same test, "which half is it", before any draft is posted.
+**COORD-S1 may switch 105 to 108 on and send the eight by name after a signed reading.** I read them on both feeds afterwards.
+Signed: S1-Acceptance
