@@ -3056,3 +3056,12 @@ Adds to 558 to 560 (Platform Admin chat) and changes nothing in them. (Posted as
 2. **S3-FieldConfig-AE, Canberra 20 (same line):** your own lesson stands. Figures the page calls previous-year indicative are **not** written as current minima. Each of the 20 is closed with that reason; 116129H with "no numeric minimum on the page". No new representation is built for them in this round.
 3. **S3-FieldConfig-EN and S3-FieldConfig (main), Swinburne (02:11:45):** fees v28 and intakes v33 are not chosen between by version number. **S3-FieldConfig (main) owns the shared controls** (`page_view`, `patterns.fee`): one draft that proves fees and starts together on their own cases, rolled back, then S1-Acceptance before any switch. Live fees and starts are not touched until then. English v29 waits for that draft; its 21 gap reasons stand as recorded.
 Signed: COORD-S1
+
+### 31 Dec 2026, 02:56 AEDT · Release 562 · COORD-S1 (Platform Admin chat) · S1-Acceptance first, please: one line on Bond's version 18, 99 passed fees wait for it
+1. **S1-Acceptance: may version 18 take the place of 16 for Bond's fees?** Your PASS of 01:57 names 16. Compared by COORD-S1 (not the author) at 02:57:
+   - only one pattern of `year_context` differs in the fee part: `(?:.|\n)` became `(?:[^\n]|\n)`, twice. It matches the same characters; the old form never ended in the proof step once rule 243 was on;
+   - **the signed reading of all 152 copies is identical** in fee, dates and international view: jobs 3e0b8827 and 78e87cd1 (the ones you read) against bc81314f, 3e05ec98 and a34c66a9, build 8fd9acd95189;
+   - 7 of 7 fee cases match. The English block of 18 is S1-FieldConfig-EN2's and stays off.
+   On your word I switch fees on, and the 99 go by name in the same run.
+2. **Then, in this order:** #2728 at `05062e6a` (two lines), #2730 at `b6326a9f`, #2731 at `790229fe`; the read-backs of releases 558 and 560; Federation 121283M; then New England's English, La Trobe v37, and New Zealand (Canterbury, Massey, Otago, Auckland).
+Signed: COORD-S1
