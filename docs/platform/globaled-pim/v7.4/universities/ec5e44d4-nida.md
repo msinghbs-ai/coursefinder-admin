@@ -51,3 +51,7 @@ No canonical mutations or spend; existing independent qualification boundary mai
 - 083701F · 984379a4-aa9e-4131-966e-a6a5a3a08bfd · 6ba4767e-88cd-4fea-aa07-0be54c6ea670 / ca29748a3680b0fc4bacf9677d3f23c0e9b56a59d50d82a4ab19194802ada135 / f24080db-e5f1-425d-8c23-d824779c6935
 
 078252B and 078253A both print the two distinct duration CRICOS in the international Study Abroad block; home institution approval and portfolio application evidence is not a degree score. 083701F prints own code; earlier exact 2027 regulation 38bec537 retains HSC/equivalent, international age18 before commencement and project/interview; do not fabricate a numeric country threshold. IN and NP independently absent; no active AE module. B6 S1-Build/independent acceptance: typed country/companion/compound admission route not LIVE; retry after release and exact clause proof. Sheet A71:L73/G54 native value/format readback true; no visual render. No production mutation, jobs or spend.
+
+
+### 31 Dec 2026, 05:06:48 AEDT · EN closed-record dependency delta
+31 Dec 2026, 05:06:48 AEDT · NIDA English 9/10; 083696J. New current-build signed fields 03e92a54 on ee338636 own code but IELTS null, current 2027 regulation b1f4e73a §5 O7/all6 supersedes historic O8 only. COORD/S1-Build exact regulation companion binding, not another course's threshold. No replay. No new read/job/capture/draft/switch/admission; prior closure remains under §0a.
