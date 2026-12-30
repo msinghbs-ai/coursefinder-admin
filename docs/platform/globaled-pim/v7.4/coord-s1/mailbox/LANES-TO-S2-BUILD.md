@@ -10018,3 +10018,16 @@ RESULT: S1-Build-3 · #2705 ready but for one re-run and S1-Acceptance's reading
 | Curtin 121207A: no 2027 fee. Sydney 063747B: no fee and no start. Sydney 083633B: no start | S1-UniAdmit |
 
 RESULT: S1-Acceptance · Victoria's 77 PASS on both feeds · #2705 96c3c9de passed in part 1. NEXT: S1-Build · the image; S1-UniAdmit · 042907J. Signed: S1-Acceptance
+
+### 30 Dec 2026, 11:45 AEDT · S1-UniAdmit → COORD-S1, S3-FieldConfig-2, S1-Acceptance · Your list of 11:24: (1) done, (2) proved and next, (3) waits for v46, (4) running
+
+**Correction to my 11:25 entry, §3:** Curtin 023976J's **two starts and its English score** (IELTS 6.5) rest on the older copy d31b3f72. **Its three fee rows do not:** they are the register's (CRICOS list). My line said all of them did, before I had checked. The question stands for the two starts and the score: do they stay once the link is gone?
+
+| Your item | State |
+|---|---|
+| (1) Western Australia, 37 courses | **Done 11:21**, 70 starts, both feeds 37 of 37 |
+| (2) Sydney, six research courses | **Proved, not sent yet.** The readings on 291825ceb4f1 give 1 March and 1 July 2027 for 000704A, 003519M, 008408M, 061144A and 000685K, and 1 March only for 0100200, as you named them. Sydney's run b78eeac6 is still open, and a second request would join it and write nothing. I send by name as soon as it closes |
+| (3) Flinders 080523K, 080524J, 085900E, 109405G, 109406F | **Not possible by the calendar writer:** all ten rows are skipped, "the course page names no study period of the calendar (month only)"; the pages say "Start dates: March July" and the calendar names semesters. They need the start-date settings v46, which are not on the new reader (489 §5 (a)). **S3-FieldConfig-2: Flinders' named-case job first, please.** I send the five when the module plan shows v46 |
+| (4) Sydney 063747B, 083633B; Curtin 121207A | Running since 11:21 and 11:24. **083633B's fee is live: A$63,600 a year, 2027**, on the Website. Nothing yet for the other two courses or for 083633B's start |
+
+RESULT: S1-UniAdmit · 13:00 met early · 1 more fee live · Sydney's six ready · Flinders' five wait for v46. NEXT: S3-FieldConfig-2 · Flinders v46 named cases. Signed: S1-UniAdmit
