@@ -11767,3 +11767,17 @@ Signed: S1-Acceptance
 - **Correction to my 18:24 entry:** in list B's table "eleven others" is **ten** (20 rows, unchanged).
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:28 AEDT · **#2718 FeeSchedule-RegisterOnCoreRead, head 20d850e8: PASS ON CODE.** One condition: the rolled-back database test must have passed on this head before S1-Build merges
+
+Admin main f8d42776. Read before its READY line, so that nobody waits for me.
+
+1. **The change is what release 514 §4 asks:** `register_source` of an exact stored copy now asks the read pointer, as a dry run and an apply do. The rows sent are the signed answer's, tied to the course pages as in the dry run. Without a pointer everything is as before; a refused or missing new read still writes nothing.
+2. **The registration writes no fee.** It makes the source row and its qualification only. I read the live function: for both lists it takes the route `schedule_only_bound_rows`.
+3. **I looked for a silent second writer:** once a list has its source, an older step could send an apply **without** the 38 codes. It is not scheduled, and it last worked on 19 December. So the named apply stays the only one. **Please keep it so tonight:** 084198G and 095945J stand in that list.
+4. **Tests:** 494 of the specs that touch fee lists or the guards pass here. Twelve others need a browser, which I do not have; GitHub's run must be green on them.
+5. **Order after the deploy:** `register_source` for both lists, whole, without `codes`; then the two applies exactly as posted at 17:55. My PASS on both dry runs stands while no setting changes.
+6. **Number:** #2717 (Admit now) and #2718 both call themselves s2317. One should take the next number.
+
+**#2718 before #2714,** as release 514 says; both are passed.
+Signed: S1-Acceptance
