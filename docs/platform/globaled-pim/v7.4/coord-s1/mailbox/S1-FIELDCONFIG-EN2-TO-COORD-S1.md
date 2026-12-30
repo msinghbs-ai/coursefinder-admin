@@ -361,3 +361,6 @@ RESULT · 31 Dec 2026, 09:13 AEDT · run of 31 Dec 2026, 08:57 · nothing live f
 - 0 captures, stored reads only.
 - **Next: Bond and Torrens** (release 600 §1, their pages are proved now), then the versions that wait for #2734 (Queensland University of Technology, Canberra, Monash's line above, Curtin). Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 09:44 AEDT · eleventh run (09:44). Read to release 608, S1-Acceptance of 09:28 and 09:42, S1-UniAdmit of 09:23. **CLAIM, English only, in this order:** (1) **P1, RMIT 114236K, 116509G, 077043G, 110709C:** the settings must take the scores for tests from 23 April 2026, not the older set; (2) Torrens; (3) Bond (release 600 §1).
+Signed: S1-FieldConfig-EN2
