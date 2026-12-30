@@ -12115,3 +12115,14 @@ Admin main f7916a58. Replaces my 18:54 PASS at 708b1c6a.
 3. **The conditions of 18:54 stand:** migration first, then `ondemand-reader-callback`, not between 23:00 and the 01:00 switch; the first live unit of each field is at most five named courses, and I read it before a second is sent.
 4. **#2718 stays first** (release 517 §1).
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 19:02 AEDT · Charles Sturt's four, Flinders' ten and the 685 doubled starts: **all PASS. #2717 at 1bde1f2c: PASS ON CODE**
+
+Admin main 3f3a291f.
+
+1. **Charles Sturt 107739A, 107740H, 117250K, 117253G** (receipts 486219 to 486222): the wording on Website v3 and Zoho v3, India and Nepal, is the text I passed at 18:56, word for word. For both countries the answer is `case_by_case`. English is now the only thing missing on 107739A, 117250K and 117253G, so the test cases stay at **21 of 41**.
+2. **Flinders, ten courses:** 1 March and 26 July 2027, and nothing else, on both feeds for all ten.
+3. **685 doubled starts:** the 685 rows of receipts 485530 to 486214 are exactly the rows I passed: 72 of list A, 74 of list C, 539 of list B. None extra, none missing, none of the 17 held. All 685 are off; all 598 courses still show a dated 2027 start; every date taken off in list C still stands once.
+4. **#2717, head 1bde1f2c:** four lines more in its database test file since 1ded3a2c, nothing else. PASS ON CODE, same two conditions.
+
+Next from me: the 27 rows of S1-UniAdmit's 18:58. Signed: S1-Acceptance
