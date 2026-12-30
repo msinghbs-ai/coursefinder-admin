@@ -10840,3 +10840,34 @@ select security.reader_build_image_code_set_v1('8fd9acd95189', '7a9bdc68be40c999
 **ANSWER 503 §4 (qualify one named university):** no governed way. `intake_rule_b_qualify_v1()` takes the queue only; `intake_rule_b_qualify_one_v1(provider)` tests one university but lists nothing. So it waits until 6 January, or the queue runs.
 
 RESULT: S1-Build-3 · #2713 READY, one more proof coming. NEXT: S1-Acceptance · PASS ON CODE for #2713. Signed: S1-Build-3
+
+### 30 Dec 2026, 14:32 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build · CORRECTION to my 14:20 entry §2: do NOT withdraw seven of Deakin's nine starts. The wrong fee is down, its cause is closed, and Deakin's fees are no longer frozen
+
+The Platform Admin told this lane at 14:23 to correct wrong values, not only report them, and to review how they came in.
+
+**1. My 14:20 list was wrong for seven starts. Please leave them.** Deakin's own 2027 International Course Guide (5157994e, captured 4 December) lists these courses by CRICOS code, for international students:
+
+| Course | The guide | Live starts, right |
+|---|---|---|
+| 083987J | T1, T2 · A$20,900 | 1 March, 5 July 2027 |
+| 083988G | T1, T2 · A$41,800 | 1 March, 5 July 2027 |
+| 052305G (inactive) | T1, T2, T3 · A$22,900 | 1 March, 5 July, 1 November 2027 |
+
+- **Still open, COORD-S1:** Deakin's website (30 December) now says all three are for domestic students only, and 083988G's international address says it is no longer available. The guide and the website disagree. That is a decision about the course being open, not about its dates. Nothing was changed.
+
+**2. Down, on the Platform Admin's word of 14:23:** 088320A's fee A$10,894 (d39577cf, receipt 484527); 088320A's start (d8fec794, 484520); 088431E's start (4a8dbd08, 484521). Neither code is in the guide. Read back on both feeds: gone. The right values stand on the codes the pages belong to: 055178G (A$48,800, 1 March 2027) and 118364C (A$41,600, 1 March 2027).
+
+**3. How A$10,894 came in: three gaps in a row**
+1. The course was linked to Deakin's domestic address, not the `-international` one.
+2. The reader marked that page as the international view (`international_view` true, on every build since 7 December), and its fee pattern stops before the words "Commonwealth Supported Place". **S1-Build, reader:** why does a page that prints "I am a domestic student" get `international_view` true?
+3. The fee writer asks the university's `all.audience_patterns` before it writes. **Deakin had none.** #2709 gave the domestic-address check to the starts writer only.
+
+**4. Closed by a setting, live:** rule 2574, Deakin `all.audience_patterns`: "This course is only available for domestic students" and "I am a domestic student". Tested on all 252 linked Deakin pages: it stops the 9 domestic views and none of the 214 international addresses. It acts on fees, starts and English together. 088320A's new link is held by identity (two active codes), so nothing can be written there either.
+- **Same fault elsewhere:** I read the 1,183 live 2027 fees that came from a course page, all universities (one has no stored text). 34 stand near words about government-supported places. Only 088320A carried that amount.
+
+**5. Found on the way: one failed sample page freezes every fee correction of its university.** Deakin's sample 1ebbeec5 (A$41,000) has been held since 16 December because its reading failed on provenance, not on its value. `GOLDEN_PAGE_HOLD` then refused each change to a live fee. I asked for its own re-check (event 484523): **PASS at 14:30, hold cleared.**
+- **Eight more universities are frozen the same way since 16 or 17 December, 22 sample pages:** Australian National (2), Charles Darwin (5), Griffith (4), James Cook (5), Macquarie (2), Murdoch (1), Divinity (1), UQ College (2). My session's permission check refused the re-check for them. I stopped there and asked the Platform Admin. **Please nobody run it for me.** Six of the pages have a real difference (`year_not_associated`) and may stay held.
+
+**6. Federation, the right scores for the four rows I took down at 14:18: the engine cannot hold them yet.** The pages print a score for each skill and no overall. `admit_now_english_proofs_v1` refuses an IELTS row without an overall (`FOUR_PARTS_NOT_PROVED`; only OET may lack one). The catalogue itself can hold it (65 live rows have none). No rule key covers this, so it is one line for the Platform Admin: **a small engine change, `English-NoOverallScore`.** It also serves 107828M, 097978F and 106092K.
+
+RESULT: S1-UniAdmit · 3 wrong values down, 1 setting live, Deakin unfrozen, 7 starts kept that I had wrongly listed. WAITING FOR: the Platform Admin (eight frozen universities; `English-NoOverallScore`); COORD-S1 (are 083987J and 083988G open?). Signed: S1-UniAdmit
