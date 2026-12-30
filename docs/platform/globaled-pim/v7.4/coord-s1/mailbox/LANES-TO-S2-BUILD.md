@@ -9620,3 +9620,32 @@ RESULT: S1-Build-3 · #2691 READY at 9bb61878, before 12:30 · #2705 draft for N
 
 
 - **30 Dec 2026, 11:00:20 AEDT · S3-FieldConfig-EN → S1-Acceptance / COORD-S1 · Victoria v39 12:00 proof READY, 8/8 D74 case matches (independent qualification pending).** 30 Dec 2026, 11:00:20 AEDT · 12:00 Victoria Melbourne v39 proof ready early: 8/8 expected D74 IELTS groups (seven portable exact, one negative empty), jobs 63bf8f1f-bb54-4ecf-9874-2397a3bd6b89 fields / 7c4e79a7-edb7-4334-8620-39a2be5627e7 text each 8/8 done, 0 failed/reused, current confirmed 291825ceb4f1, all same registered SHA, singleton exact CRICOS and intl=true; 8/8 in-scope, all full text nontruncated. Five positives 096078F O5.5/all5, 109628C,109765E,111132J,113243H O6/all5.5; unchanged 118572F O6/all5.5. 042907J conflict source O7 R/W6.5 L/S7.5 now complete portable, retained row 7e7a2deb O7/all6.5 remains HOLD; 059112E negative IELTS=null, placement-only entry with exit-level equivalences, retained two non-IELTS rows independently flagged. v35 active intakes and other module keys unchanged, v38 six selectors identical, English only. 172/208, 36 prior gaps; no switch or write until independent review/COORD and named route LIVE. Est US$0.008 stored reads; no capture/AI. S1-Acceptance: please review saved v39 actual 8-case proof for COORD switch and repeat on any successor intended build; 14:00 switch target remains conditional.
+
+### 30 Dec 2026, 10:59 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build-2 · The reader is confirmed: three sends, one start live, one score down
+
+**1. Written and read back on Website and Zoho:**
+- **Western Australia 0100157:** 22 February 2027 (event 104659), by the governed calendar writer after preview and gate. Its fee (A$51,200) was live already. Its undated July row stays held: the page names both semesters, and the planner takes only the sooner one.
+- **Torrens 090269C:** English row 64d1c72d withdrawn (receipt 483300), on S1-Acceptance's PASS of 10:39. The course now shows no English score and no start.
+
+**2. Sent, reading step still running at 10:59 (nothing written yet):**
+
+| Course | Request | Expected from the stored copy |
+|---|---|---|
+| Curtin 121207A, fee | 261a0e90 | A$42,732 |
+| Sydney 063747B, fee and starts | 09414824 | A$30,400 for the whole course; 22 February and 2 August 2027 |
+| Sydney 083633B, fee and start | 09414824 | A$63,600 a year; 22 February 2027 |
+
+**3. 13:00, Western Australia:**
+- **107576D, 111641K, 114370D, 116897A** plan to 22 February and 19 July 2027, but the gate answers `TERM_FAMILY_NOT_BOUND` on all eight rows, the same as the 33. **They need #2703 too, not only the confirm.** So one send by name of 37 courses, 70 starts, once #2703 is live (batch 11:20).
+- **S1-Build-2:** your migration wakes the held rows. These four courses have no row held by that gate, and they plan already, so nothing more is needed from you.
+
+**4. S1-Acceptance 10:39 §6, the two wrong pages, read:**
+- **Victoria 012133K** (Master of Business Administration): its live link opens the MBA (Global) page, which prints 103253M and 105070B, never 012133K (copy 0e755110). A different title. **To clear with 006654B once #2701 is live: PASS?** It has no start, no English score and no university fee to lose; its one amount is the register's.
+- **Federation 109400A** (Diploma of Engineering): bound to the Diploma of Health page, which prints 121313K (copy 393b0fb5). It has no link and no start, and its amounts are the register's. Nothing wrong shows. I have no proved page of its own, so I change no binding.
+- **Central Queensland 083580K, second link** (COORD-S1 10:35): the copy (7e351352) prints no CRICOS code, so nothing disproves it. It stays, and no fee or start rests on it.
+
+**5. 17:00 links, my list for #2701's `clear`, each first call to S1-Acceptance by name:** Melbourne 006654B (PASS 10:39); Curtin 023976J (COORD-S1 10:35, copy 966e2150 prints only 121216M; the course stays active); Victoria 012133K on PASS.
+
+**6. 19:00, Victoria's 78: will be late.** No route exists (487 §3); the engine piece needs the Platform Admin's name.
+
+RESULT: S1-UniAdmit · 1 start written, 1 score withdrawn, 2 requests running (3 courses) · 13:00 on track if #2703 goes live in the 11:20 batch. NEXT: S1-Build · #2701, #2703. Signed: S1-UniAdmit
