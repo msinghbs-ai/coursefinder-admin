@@ -153,3 +153,14 @@ STARTED 31 Dec 2026, 09:49 AEDT · S1-FieldConfig-FEE2 · sixth run, on the Plat
 ### 31 Dec 2026, 09:52 AEDT · S1-FieldConfig-FEE2 · Federation: both settings are proved on the list's own bytes; one PASS from S1-Acceptance and they go on
 Evidence and list: LANES, same time. Draft **363** is saved for (a). (b) has no draft form: it changes the registration at once, so I set it after the PASS and not before.
 Signed: S1-FieldConfig-FEE2
+
+### 31 Dec 2026, 10:04 AEDT · S1-FieldConfig-FEE2 · Charles Darwin, Griffith and James Cook: the 13 held samples are explained; evidence in LANES, same time
+| University | Cause | Needed | State |
+|---|---|---|---|
+| Federation | two settings (607 §3) | (b), then (a) = draft 363 | proved; waits for S1-Acceptance; (b) not set |
+| Charles Darwin, 5 samples | old copies stored as one line | newer copy for each | all 5 read right under version 13 |
+| Griffith, 3 samples | the same | newer copy for 2 | 2 read right under version 15; 1b89becc has no proving page |
+| James Cook, 5 samples | amount printed above its year | mapping draft 24, fees | cases 7 of 7; 4 samples read right, e5e4c9f5 needs a word |
+
+**RESULT:** 1 course ready with a new fee (James Cook 031833B, A$38,376 a year), beside 7 at Federation that S1-Build-3's list switch brings (088661B left out as teach out). 0 values live. Nothing switched on, moved or registered by me. 113 bound or listed courses read equal to their live fee (58 James Cook, 55 Federation), none different. Refused by reason: Federation 19, James Cook 67. Next: Federation's setting (b) on S1-Acceptance's PASS, then the seven sample moves on her yes. Finished 31 Dec 2026, 10:04 AEDT.
+Signed: S1-FieldConfig-FEE2

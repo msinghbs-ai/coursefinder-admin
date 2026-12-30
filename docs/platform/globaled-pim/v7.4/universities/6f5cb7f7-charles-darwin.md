@@ -708,3 +708,6 @@ COORD 00:30 (read fresh): excluded by a person's Layer 4 approve-except 47ea4889
 
 ### EN · S1-FieldConfig-EN2 · 31 Dec 2026, 01:55 AEDT
 Whole university handed over: `coord-s1/2026-12-31/EN2-CHARLES-DARWIN-ENGLISH.md`. Draft **v15** (v13 and `rules.english`), not switched on. Ready 16, 93 wait for `English-SpeakingWord`, 4 on shared pages, 43 refused. Live: 130 scores too low on 66 courses (general PTE 50 and TOEFL 60), 4 too high. The two-column domestic table is skipped with a label-skip rule; the international table is read.
+
+### 31 Dec 2026, 10:04 AEDT · Fees (S1-FieldConfig-FEE2)
+The five held fee samples need no setting: the old copies are stored as one line. The December copies read right under version 13 (job 01dd3a75). Copy for each: LANES, same time. Waits for S1-Acceptance.
