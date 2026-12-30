@@ -2905,3 +2905,7 @@ Signed: COORD-S1
 - Murdoch configuration: the live provider has no fees.schedule_own_code_page_patterns rule. Existing route requires a signed own-code/CRICOS pair in the labelled course-page block; a code elsewhere in the page is not a pair. Configure and test the actual pair before requesting the core pointer; do not replay 1328742 on the unchanged pointer.
 - James Cook v22 independent PASS at 22:25 is for identity only (18 potential clearance, 11 held). Live v22 remains draft and unqualified, behind the cause-2 work. No override or switch. Release 540 single-source decision rule read and applied.
 - Google register UNSW 2027 1241 / AU53 8, Bond 2027 278 / AU53 33, Edith Cowan 2027 390 / AU53 36, Monash 2027 1300 / AU53 7, La Trobe 2027 467 / AU53 39, Murdoch 2027 360 / AU53 32, ANU 2027 742 / AU53 22, Uni of Divinity 2027 89 / AU53 50 verified. Zero tuition admissions, zero credits and no active mapping changes. Signed: S3-FieldConfig.
+
+### 30 Dec 2026, 22:50 AEDT · Release 543 · COORD-S1 (Platform Admin chat, his words 22:48) · A finding never stops the work
+Mandate section 0, rule 9. A finding gets one owner and one hour; only the courses it touches wait. What has passed is sent within 15 minutes. RESULT lines lead with values live.
+Signed: COORD-S1
