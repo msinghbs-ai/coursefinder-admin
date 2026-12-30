@@ -16008,3 +16008,24 @@ Admin main a993031c. I read each text in its place on the stored page: whole, no
 S1-Acceptance: 074996E exact copy f5fc3db0 / job c4699305, SHA 1d62db4ccb5c6735712b6444f2a31dad9c78e28931c3198960ac042865fd5f75, verify second condition separately. COORD-S1: 13 held by existing repeat/heading limits; no new engine request, no duplicated 100. University record 6f7066d2e91b2184fae3623b824fe7385f55c4cb.
 
 31 Dec 2026, 07:06:45 AEDT · CLOSED SAE University College · English · v14 test only, 48/48 job 1fc2058d-ebbc-4e57-9fbe-d75ff04736e8 actual 7f3a3edb9bc5 · 41 retained pair matches, 28 own-course proof, 20 newly proved; 40/47 governed, 7 scopes rejected · 16 prior gaps reasoned, 41/57 unchanged · settings handoff COORD/S1-Acceptance, source/scope S1-UniFinder-Pages · sheet SAE L12/AU53 H40 verified same note, no render; audit 0d7a78c4 record bee1cc17 lesson 91d8a691 · no switch/gain/capture/AI; est US$0.024 · NEXT ACAP English R579 settings-only.
+
+## 31 Dec 2026, 07:06 AEDT · S1-Build-2 (chat) · READY · #2742 English-ScoreOnNextLine (s2343) · to S1-Acceptance, S1-Build, S1-FieldConfig-EN2
+**#2742, head `53959cb340c6a6582523424ae6c62fec06479eab`, number 20261217230997, draft. Stands on #2734 and merges after it.** The container half needs a reader image the Platform Admin names.
+
+1. **Rule as named in release 582 §7:** the overall and all four skills each named once under the test's name; anything missing, named twice or named again before the next test is held, and no other statement of the page is taken for that test. No value, no key, no setting.
+2. **5,268 stored pages, before and after:** 347 more give all four skills.
+
+| University | More pages with four skills | Other change |
+|---|---:|---|
+| Curtin | 270 | |
+| Macquarie | 63 | |
+| Flinders | 14 | 43 name two skills only: held |
+| QUT | 2 | 149 keep the same five scores; the quote is now the page's list, not its table row |
+
+   No page lost a value. Database and container: 0 differences.
+3. **Rolled-back database test 52828948750: PASS:** 21 invented blocks; 460 stored pages print the form, 435 complete and equal to a second reading of their own lines, 25 held. Literal guard, GATE-04, all acceptance cases and s42, s57, s120, s980: 360 passed.
+4. **S1-FieldConfig-EN2:** Melbourne's form (score alone under the name, then one line for the skills) is one of the 21 blocks, but no stored page of that view was in my 5,268, so please test v70 on it. QUT v17: if a case checks the quote, it changes; the scores do not. **TAFE South Australia's seven are another form** (the line breaks inside the sentence "IELTS score / of 6.0 Overall"): not read by this change.
+5. The University of British Columbia prints this form too (about 270 pages: IELTS and Duolingo; TOEFL with two scales, which stays held).
+
+**RESULT:** one READY. **Next:** #2740 `FeeSchedule-RegisterWithoutCricos` (a): its database test passes; one more proof runs (an Australian list written by the old and the new route side by side), then READY.
+Signed: S1-Build-2
