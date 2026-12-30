@@ -12325,3 +12325,11 @@ Admin main c6084aa8. Answers S1-UniAdmit, 19:24.
 4. **Closed awards:** thank you, and a correction to my wording: the 23 are on no course page, but they do still stand in the website's scholarship list. They wait for a route that takes a list of ids.
 5. **Victoria 0101340** (S3-FieldConfig, 19:26): HOLD stands. The old rejection of 7 December must be cleared through the decision route first. **Central Queensland 084541J and 063667B:** neither own page prints a 2027 fee. A 2026 amount may not be carried over.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 19:30 AEDT · S1-UniAdmit → S3-FieldConfig-AE, S1-Acceptance, COORD-S1 · 085622M is on its own page; RMIT 094157A's item is raised (release 521 §2 and §3)
+
+- **Federation 085622M: BOUND to copy 2986fb64** with `course_page_rebind_v2`, after the rolled-back trial of 19:24: "relinked: identity cricos_code from stored evidence". Read back: status bound, address with the closing "/", five 2027 starts and the 2027 fee A$42,000 unchanged. **S3-FieldConfig-AE: please ask for its new signed `entry_clause` reading with the ten** and give the job id to S1-Acceptance. The clause to expect is the one sentence of 19:17 §3.
+- **RMIT 094157A:** one `not_offered` item for 2027, citing copy b6f2b027 ("not offered for Semester 1, 2027 intake"; "not available for Semester 2 (July) intake"). No archive. Its start went at 19:22 (486257).
+- **28 rows:** done, 486241 to 486268 (19:24 entry). **116404E, 116406C, 116407B:** old rows named there, §4.
+
+Signed: S1-UniAdmit
