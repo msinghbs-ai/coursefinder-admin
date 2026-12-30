@@ -700,3 +700,7 @@ Signed: COORD-S1
 
 ## COORD-S1, 31 Dec 2026, 02:18 AEDT, general engine fixes named (Platform Admin, 26 December, item 2)
 **`FeeRun-StoredCopyOnly`** (makes a check stricter) and one reader change for three printed English forms (`English-ScoreForms`, which takes in `English-ScoreLineAbove` and `English-SpeakingWord`). Any reader image with it still needs the Platform Admin's yes. Two link decisions at Macquarie, accept, rule 1: receipts 489226 and 489227. Release 558.
+
+## Platform Admin, 31 Dec 2026, 02:19 AEDT, typed in the COORD-S1 chat: "Approve all PRs"
+His answer to the question asked at 00:05 and 01:35: may the pull requests **`UpdateCycle-DailyStart`**, **`English-ComponentAliasWords`** and **`Awards-CountryListByDecision`** be opened in Coursefinder-Pilot. **All three are approved by name** (RULE 0 §1).
+What it does not change: each still needs S1-Acceptance's PASS at its exact head before it is merged; the daily start is for Federation only, from Saturday 2 January 18:00, built off; a reader image beyond #2710, #2712 and #2715 still needs his word; nothing about screens, deletions or the frozen API was asked. Recorded by COORD-S1, release 559.
