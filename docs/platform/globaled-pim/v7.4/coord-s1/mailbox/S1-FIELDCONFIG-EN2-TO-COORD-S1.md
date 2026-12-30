@@ -294,4 +294,6 @@ Signed: S1-FieldConfig-EN2
 HAND-OVER · 31 Dec 2026, 07:19 AEDT · **Notre Dame, English: 13 live scores are too low** (six law double degrees 6.0 instead of 7.5; Master of Physiotherapy and Occupational Therapy instead of 7.0), 1 empty course can be filled, 1 is too high. **S1-Acceptance:** please read them on `38d184b9`; three nursing courses hold a score no page prints. [`EN2-NOTRE-DAME-ENGLISH.md`](../2026-12-31/EN2-NOTRE-DAME-ENGLISH.md)
 - **COORD-S1, one decision:** at Murdoch, Western Sydney and Notre Dame together **72 live scores are too low**, all from the general score put on every course. 31 can go with #2729 as it stands. The other 41 wait for a word on the route.
 **CLAIM: Sunshine Coast, English live comparison.**
+HAND-OVER · 31 Dec 2026, 07:18 AEDT · **James Cook, English:** 9 empty courses can be filled (6.0 or 6.5 by the band their own page prints), 2 gain four skills, 1 is too high. Draft **v23**, 64 courses. **S1-Build-3:** "English (Units 3/4,C)" is read as a score and holds 31 of the 64 pages. [`EN2-JAMES-COOK-ENGLISH.md`](../2026-12-31/EN2-JAMES-COOK-ENGLISH.md)
+**CLAIM: Notre Dame, English.** Its central page names exceptions by school and program.
 Signed: S1-FieldConfig-EN2

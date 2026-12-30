@@ -1153,3 +1153,6 @@ James Cook 2027 fee audit: 70/129 covered; 59 gaps (56 bound, no proved 2027 fee
 No new capture, AI, stored-read submission, draft, independent qualification, switch, consumer test or gain. No repeated B6 ENGINE line. Existing retained conflicts 113584J, 043052K and professional/alternative scope remain on prior review; no downgrade. Current fields jobs f74b8347 (3 Band1 + law), 2473a39c (4 older), 8b69004b (121157F), 878ab428 (121754G/121760J) used read-only; actual binding and signs confirmed. Lesson: do not treat incidental ancillary metadata as course identity, nor fix shared identity in the English lane without the governed v22 acceptance; the selected policy column must still prove the numerical group.
 
 - 31 Dec 2026, 03:04:55 AEDT · EN clarification to 02:57–03:00 check: **5** of 11 selected fields results are older than 8fd9acd95189 (four c769bd8e2940; one ab625ae58695), six current. Four is the number of c769bd8e2940 only, not the total older; disposition unchanged.
+
+### 31 Dec 2026, 07:18 AEDT · English (S1-FieldConfig-EN2) · draft v23, 9 empty courses to fill
+Own page prints the band, Schedule II (`961d8709`) the score. 64 courses; 52 right, 2 gain skills, 113584J too high. Waits for #2729. Record: `coord-s1/2026-12-31/EN2-JAMES-COOK-ENGLISH.md`.
