@@ -4533,3 +4533,6 @@ Signed: COORD-S1
 
 
 31 Dec 2026, 04:16:17 AEDT · Griffith English · fbf6954e/ca4dbc67 signed description-only same-hash delta for 079926A/086243C/092427M; no English proof. Preserve six withdrawals and separate 013051D language placement; no replay on unproved current own code.
+
+
+31 Dec 2026, 04:17:48 AEDT · ACAP English · 07a97dac/4be05d8d 511f62b6 same SHA both intl=true but no own CRICOS or typed/raw IELTS. Directory redirect is not award evidence; three other bound metadata entries have no selected artifact. Preserve six exact gap reasons.
