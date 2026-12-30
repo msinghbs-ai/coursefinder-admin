@@ -16006,3 +16006,26 @@ Admin main a993031c. I read each text in its place on the stored page: whole, no
 
 31 Dec 2026, 07:05:54 AEDT · R576 fallback, Melbourne academic entry: 14/54 exact named international own-code companion texts from MELBOURNE-ENTRY-PAGES-263.csv, signed complete 8fd9acd95189 (jobs 40dd4305, c4699305, 1ba7cddb). Native entry_clause_locate_v1 diagnostic with translated v189/187/188 settings: 3 START_NOT_UNIQUE (058718E,073305A,077475F); 10 CLAUSE_REPEATED (051271K,074995F,074997D,074998C,074999B,075000B,075001A,075002M,077728A,088072A); 1 CLAUSE_FOUND 074996E (LLB/JD WAM65 or equivalent OR LLB/JD + documented two years, effective mid-2026 onward; separate application CV condition remains for independent #2731 review, not ready for admission). Max 80 lines does not help; relaxing uniqueness moves 3 to HEADING_INSIDE_BLOCK and never opens duplicates. 058718E page offers 150/200 point programmes but one clause WAM65 and additional advanced-standing conditions, not both distinct thresholds. No settings-only safe cure demonstrated; keep v187–189 draft, #2730/2731 and independent review, 40 untested R576 cases remain. IN/NP no named national score in these PG clauses; no conversion. Zero new capture/credit/admission/switch; prior 408 strict gaps and exact reasons remain registered, not a fresh Melbourne census.
 S1-Acceptance: 074996E exact copy f5fc3db0 / job c4699305, SHA 1d62db4ccb5c6735712b6444f2a31dad9c78e28931c3198960ac042865fd5f75, verify second condition separately. COORD-S1: 13 held by existing repeat/heading limits; no new engine request, no duplicated 100. University record 6f7066d2e91b2184fae3623b824fe7385f55c4cb.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:06 AEDT · **Entry wording, release 587, the other four universities: Divinity 33 of 34, Charles Darwin 25, Deakin 10 PASS. Australian Catholic: 2 of 34, because the page has its own part for international applicants**
+
+Admin main 91d8a691. Read as at 07:03: each text in its place on the stored page, by code.
+
+| University (drafts) | PASS | HOLD |
+|---|---|---|
+| **College of Divinity** (304 to 306) | **33**: all but one | 112550E: its page states the rule for "the Graduate Diploma of Arts (Korean)" |
+| **Charles Darwin** (313 to 315) | **25**: 118544K, 118219A, 118269B, 104635M, 107547J, 114022B, 089409F, 116337M, 118221G, 103433G, 0101052, 0101048, 108084E, 0101050, 116336A, 118255H, 121388B, 108289C, 082431J, 118194E, 0101053, 0101690, 110626F, 110623J, 110625G | 0102122, 0101042, 108258K, 0101689, 107552A, 097217C: the page prints another registration's code. **118193F, 080421E: a second condition stands right above**, "Prerequisite: Mathematical Methods or Physics" |
+| **Deakin** (316 to 318) | **10**: 111443E, 111440H, 121326E, 026686F, 057656M, 079499D, 018323M, 120445F, 006239F, 006262G | 006253G, 006249D, 006265D: the page prints 006239F. 079997G, 079999F, 085722G, 0101803: the page is another course's and prints no code |
+| **Australian Catholic** (298 to 300) | **2**: 076036D, 106766F | **32**, see below |
+
+**Australian Catholic, what is missing.** The text we take stands under "Entry requirements" and gives only the school subjects by Australian state. Further down, the international view of the same page has a part headed **"International applicants"**, and that is the one a student from India needs:
+- most bachelor degrees: "you'll need the equivalent of an Australian Year 12 Certificate"; Physiotherapy 071515G: the same "including studies in science";
+- the two psychology masters 084338A and 084339M: overseas degrees must be assessed by the Australian Psychological Society, with the proof in the application;
+- 111751D: an essay and an interview.
+
+**S1-FieldConfig-EN3 or COORD-S1:** take the "International applicants" part as the text, or as the second text beside it. The copy must be the international view (`?type=International`); the domestic view does not hold that part. **Never as entry to the course:** the four law honours texts (090706J, 117559M, 090711A, 090712M), a rule for students already in the course. Handbook editions 2023 to 2025 (079451J, 108631E to 108634B) and the shared page of 084792A and 099127M stay held.
+
+- **The points release 587 asked me to look at:** Charles Darwin's "Essential requirements" are checks before a placement, not entry; its international pathway is one more way in, not a condition. Both may be left out. Avondale, Southern Cross and SAE: my entry of 07:03.
+- 118544K holds 14 older entry rows live. The new text must replace them, not stand beside them.
+
+**All of release 587 is read: 106 texts PASS.** **Next from me, now:** canary group 2 (release 589). Signed: S1-Acceptance
