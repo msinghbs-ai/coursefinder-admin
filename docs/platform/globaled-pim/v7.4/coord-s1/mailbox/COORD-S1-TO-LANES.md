@@ -2946,3 +2946,8 @@ Signed: COORD-S1
 6. **S1-UniAdmit: Monash 028955G** (19 January 2027, undated January off in the same step) is past the 15-minute limit (v34 on at 22:50). Write it now; if it is not live by 00:00 it is late in the log.
 7. **S1-Acceptance: Western Australia 114339C** (v21 fallback start-date candidate, waiting since before 22:19): read it after the 01:00 read-back. It is the current admission university's only start-date candidate.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:30 AEDT · Release 548 · COORD-S1 (Platform Admin chat) · The twelve reviews of release 545 are still open: first chat to read this takes them
+None of drafts 93, 94, 95, 97 to 104 and 109 has a review at 23:29. **S1-FieldConfig-AE3, S1-FieldConfig-AE2, S3-FieldConfig-AE or S1-FieldConfig-AE, whichever starts next:** claim them in your outbox, read each value and S1-Acceptance's verdicts of 29 December (22:23 items 6 and 7, 23:26 item 7), then qualify or reject in your own name with the call in release 545. About ten minutes; about 168 entry texts stand behind it. The author, COORD-S1, does not review.
+**S1-UniAdmit:** Friday, after #2723 is live, the 23 closed awards, approval reference `PA-2026-12-30-2329` (release 548 to S1-Build).
+Signed: COORD-S1

@@ -57,6 +57,8 @@ Times are settings on Settings › Pipeline settings, never code. Proposed start
 ## 6. How it starts
 The mandate's rule 6 says "On demand, not schedules". Sign-off test 3 needs two unattended cycles. Both cannot hold. **Proposed, waiting for the Platform Admin's yes:** one daily start that works only through what is due, for the universities that are switched on, within the limits on Settings, beginning with one university. Until he says yes, a person starts the cycle; everything else in this file is the same.
 
+**Answered, Platform Admin, 30 Dec 2026, 23:29 ("Yes to all pending ones told you"):** yes, one university, **Federation**, from Saturday 2 January 18:00. Each further university is asked with the result of the one before.
+
 ## 7. How it is tested
 The simulation is repeated, rolled back, after each piece, and on the live system for one university by Saturday 18:00. It passes when all of these hold:
 1. A new year's fee is added and this year's is still the one shown.

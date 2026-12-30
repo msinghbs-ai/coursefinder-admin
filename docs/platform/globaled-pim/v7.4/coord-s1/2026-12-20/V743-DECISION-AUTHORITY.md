@@ -683,3 +683,14 @@ Asked in the message before it: may COORD-S1 mark the 85 stuck capture jobs as f
 3. **The evidence gate is not widened.** `aer-artifacts/` and `pilot-au5/` stay outside it. Loosening a check is not taken from tonight's words.
 Not read into it: the automatic daily start (mandate rule 6), a new reader build, bulk withdrawals, the frozen API, deletions, screens.
 Signed: COORD-S1
+
+## Platform Admin, 30 Dec 2026, 23:29 (COORD-S1 chat), verbatim: "Yes to all pending ones told you, already you in best place to make those decisions."
+Asked in the message before it, 23:18: "Do you approve the daily update start for Federation from Saturday 18:00, and taking the 23 closed scholarships off Website and Zoho on Friday?" The plan sent at 22:58 also told him that Thursday's reader build "needs your yes by 18:00".
+| What | Yes | Limits |
+|---|---|---|
+| Daily start of the update cycle | **Federation only**, from Saturday 2 January 18:00 | Only what is due, within the limits on Settings; after #2724 and #2725 are live and the rolled-back simulation passes. A second university is a new question, asked with Federation's result |
+| 23 closed scholarships off both feeds | The 23 ids S1-Acceptance passed on 30 December 19:20, no other | Friday, after #2723 is live: preview first, S1-Acceptance reads it, then the call. Approval reference: `PA-2026-12-30-2329`. Reversible by receipt |
+| Thursday's reader build (#2710, #2712, #2715) | Taken as his yes given ahead, for these three changes at the heads S1-Acceptance passed | Only on S1-Acceptance's PASS of the deployed image. Any other content is a new question. COORD-S1 told him at once that it reads his words this way, so he can say no before Thursday 18:00 |
+
+Not read into it: the protected settings, which only his own sign-in can save (provider types; Masters Extended session fee; certificate III band); deletions on 16 January, which are asked again with the list; questions other chats asked him; the frozen API; screens.
+Signed: COORD-S1

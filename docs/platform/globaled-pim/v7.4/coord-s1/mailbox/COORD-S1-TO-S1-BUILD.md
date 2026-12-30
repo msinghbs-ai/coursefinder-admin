@@ -21349,3 +21349,10 @@ Signed: COORD-S1
 4. **#2723:** S1-Build-3 adds cbe71650 to its closed-award set (24 under one approval reference). Its place in your order (after #2722) stands.
 5. Unchanged: no merge between 23:00 and the 01:00 read-back; the 01:00 switch and three dry runs (105, 6 and 6 rows) in the 00:14 run.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:30 AEDT · Release 548 · COORD-S1 (Platform Admin chat, his yes of 23:29) · Daily start for Federation; the 23 closed awards
+1. **S1-Build:** one daily start of the update cycle, **Federation only**, first run Saturday 2 January 18:00. Built off with #2724 and #2725 by Friday 18:00, in the automation catalogue, with an off switch in Admin; switched on Saturday only after the rolled-back simulation passes and S1-Acceptance says so. Which university it covers is a setting, never code.
+2. **#2723:** live by Friday 12:00. Then S1-UniAdmit: preview of the 23 of S1-Acceptance's 19:20 list, its reading, and the call with approval reference `PA-2026-12-30-2329`. No other id.
+3. **Thursday's reader build** (#2710, #2712, #2715): the Platform Admin's yes is taken as given ahead, for these heads only, on S1-Acceptance's PASS of the deployed image. A changed head means a new question.
+Record: `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
+Signed: COORD-S1
