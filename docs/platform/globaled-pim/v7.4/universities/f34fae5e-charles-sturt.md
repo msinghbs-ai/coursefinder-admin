@@ -773,3 +773,15 @@ Signed: S3-FieldConfig-AE
 
 ### 31 Dec 2026, 00:06:09 AEDT · S3-FieldConfig-EN CSU delta check
 31 Dec 2026, 00:06:09 AEDT · EN CSU continuation: fresh 52 unscored gate rows: 31 NO_ENGLISH_ON_PAGE (central scope/own-page not interchangeable), 15 NO_BOUND_PAGE, 5 IDENTITY_NOT_THIS_COURSE, 1 OFFICIAL_COURSE_BINDING_MISSING. No new CSU host capture after prior 22:03 review. v7 active older build ab1854077cc9; v28 state draft, no module qualification rows. Existing v28 signed cb20729c and accepted HDR case proofs remain, no new qualification/switch or central policy write; route target Fri 12:00 per COORD release 549. Exact 107739A/117250K/117253G hold unchanged. 15/67 scored, 52 gaps; no new reader job/capture/credits/gain. Preserve earlier course-by-course reasons and owner referrals; links/selected view to S1-UniFinder-Pages, v28 and central typed writer COORD/S1-Build/Acceptance. Lesson: an older active pointer is not current proof; do not re-run an unchanged draft or capture known evidence merely to chase a scheduled route. Signed: S3-FieldConfig-EN
+
+
+### 31 Dec 2026, 09:07:14 AEDT · S3-FieldConfig-EN · current 67-key English proof and pointer check
+31 Dec 2026, 09:07:14 AEDT · CSU English: 15/67 scored, 52 exact gaps unchanged; live proof 31 NO_ENGLISH_ON_PAGE, 15 NO_BOUND_PAGE, 5 IDENTITY_NOT_THIS_COURSE, 1 OFFICIAL_COURSE_BINDING_MISSING. Overdue 107739A/117250K/117253G remain raw NO_ENGLISH_ON_PAGE on exact job 12327287; central ELP remains a different proof, do not substitute. Active v7; v28 draft, no saved module qualification or stored module comparison cases; existing cb20729c signed 8fd9acd95189 6/67 observations, not a current independent qualification. COORD/S1-Acceptance own qualification and switch; S1-Build central scope route release549 Friday 12:00, S1-UniFinder-Pages owns exact sources/binding. No duplicate reads, new draft, capture, canonical change or gain.
+
+Exact 52 unscored keys from current proof gate; each classification is a pipeline reason, not a declaration that the university does not publish a requirement. Existing richer source-level reasons remain in earlier records.
+- NO_ENGLISH_ON_PAGE (31): 0101014, 0101018, 010599C, 011994F, 012005G, 012006F, 022012C, 025512C, 029248D, 029254F, 057781F, 068869G, 068972G, 074611E, 103012F, 103015C, 107738B, 107739A, 107740H, 107935H, 107951H, 107952G, 107953F, 109132E, 117250K, 117252H, 117253G, 119187G, 119743F, 120702E, 120704C.
+- IDENTITY_NOT_THIS_COURSE (5): 0101020, 017965G, 102486B, 109133D, 117249C.
+- NO_BOUND_PAGE (15): 017016G, 017017G, 022016K, 022895G, 039048G, 071461E, 072439F, 072440B, 074734E, 107933K, 107934J, 109134C, 109136A, 112937H, 120703D.
+- OFFICIAL_COURSE_BINDING_MISSING (1): 112936J.
+
+107739A evidence 961e89dd, 117250K c161445a, 117253G 73b83418, all same job 12327287-5cef-4be0-b0b6-70b6cb6e1c9c. v28 remains draft and is not qualified by existing signed evidence. Lesson: 67/67 live diagnostic returns no eligible blank; no-source vs no-bound and central applicability must remain separate. No paid capture or new test submitted.
