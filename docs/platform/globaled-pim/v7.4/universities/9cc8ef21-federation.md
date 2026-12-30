@@ -776,3 +776,10 @@ Sheet: university entry 2027 G6 and Field Configuration AU53 G19, notes appended
 | 116465C | 687deaee-4033-4e9b-86e9-e87a395e4394 | d2241007-c2e0-4667-a5c4-601fca65cb7f | 68 | Successful completion of Australian Year 12, or overseas equivalent. |
 | 117557B | ef8bf619-137e-4adc-ab75-4685812eb1c5 | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 67 | Successful completion of Australian Year 12 or overseas equivalent. |
 | 121202F | 45eb4161-9584-4a71-ae07-38b91c0e8b4d | 224d827f-b621-4cc0-8a6c-8b031535270a | 67 | Successful completion of Australian Year 12, or overseas equivalent |
+
+
+### 30 Dec 2026, 21:02:52 AEDT · S3-FieldConfig-AE · live academic entry checkpoint
+30 Dec 2026, 21:02:19 AEDT · AE R525 receipt verification: 8 exact named new rows 486405–486412 (055553A,091968A,121202F,085622M,062139A,085212G,116465C,117557B); all active country-null international and full note matches both feeds in IN/NP/AU context (24/24). No numeric scores. 114537H/114538G/114539F HOLD offshore China 2027 only, no Australian offering proven; do not resend. #2721 PASS ON CODE 20:48, not live proof, six domestic-only rows on 116404E/116406C/116407B await named atomic replacement. 124/169 broad gaps.
+
+Exact 8 active native rows and both consumers verified independently here (24 country-context pairs; note equal native and min_score null). 7 IN/NP outcomes minimum_published from existing policy but null numeric; 085622M case_by_case both. Keep the six older engineering rows untouched until #2721 LIVE and named preview/authorisation. No retransmit 114537H/114538G/114539F: international offering not proved; offshore China 2027 only on the named source.
+Sheet: Federation entry 2027 G6, Federation 2027 J6 and Field Configuration AU53 academic entry note appended; 3/3 verified, value/validation/wrap and neighbours unchanged; no visual render. No AE canonical write or activation. Signed: S3-FieldConfig-AE
