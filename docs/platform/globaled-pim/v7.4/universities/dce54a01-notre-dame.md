@@ -704,3 +704,7 @@ Notre Dame Nursing 083619M/109029D: S1-UniAdmit receipts 471708/471697. Both Feb
 - 109029D was outside the approved apply and has no 2027 international fee. No course-link, entry, configuration or capture changes by this lane.
 
 - 30 Dec 2026, 20:00:17 AEDT · Publication proof (s2205, check only) returns 46 `not_validated` plus one `held_row_unverified`. That 47th source row is 109029D (`23b3b419-5a8d-41ec-ab13-baf0bb5a2cf6`, 2027 indicative annual, status `unverified`, no receipt). The active source is already qualified for `international_fee`. The whole-source guard includes this row even though release 522 excluded it from apply. Keep it unverified until an independent disposition.
+
+### 30 Dec 2026, 21:11:29 AEDT · Notre Dame 2027 headline tuition published on both feeds
+
+Canonical coverage 68/126, 58 gaps. COORD-S1's 46 original writes and S1-UniAdmit's 109029D replacement (`1328581`, receipt `486490`, A$40,215 indicative annual, exact CRICOS identity copy `7741ee5b`) make 47 on signed fee source `fe503652` / dry run `484988`. Scheduled validator batch 18117 permitted the source with only the then-pending consumer check; prepublication event `486820` opened and queued 47 at 21:08:19 AEDT. Search refresh `2852946` finished at 21:10:19 AEDT. Rechecked headline `item.tuition`: 47/47 exact 2027 provider amounts and basis on Website v3, 47/47 on Zoho v3; 109029D A$40,215 in both. At 21:10:03, both still returned A$152,888 regulatory for 109029D. Publication confirmed on the later exact read. No replay or additional catalogue write by this lane.
