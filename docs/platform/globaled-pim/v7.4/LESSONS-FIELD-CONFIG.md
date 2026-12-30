@@ -4458,3 +4458,5 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 02:39:07 AEDT · EN Notre Dame 112/126 scored,14 reasoned gaps; OFF. Six exact current selected stored reads each route 3ddd1162/7d564e11, 12/12 hash and identity matched. 116884F/116885E print O7.5 L/S8 R/W7 conditional on NOT completing secondary education in an English-speaking country; raw overall, typed incomplete/null components. 074292D,045119B,039694K and gap 074293C PDF effective 2024/2023/2024/2024, O8 L/S8 R/W7 conditional on EAL and assessment; three intl=false, all raw null. Do not promote historic or conditional score to unconditional current minimum. 083629J nonnumeric TPP; other gap reasons in 11394534. 12 stored reads US$0.006 estimated; 0 capture/AI, no switch or gain. Release556 existing owner B6 + Layer4/provider applicability, independent acceptance.
+
+- 31 Dec 2026, 02:42 AEDT · S1-FieldConfig-EN2 · **Read a university's own record for findings that nobody took on.** New England's 20 low scores stood in its file since 26 December. Also: when the bound copy does not print a course's group, another stored copy of the same address often does; compare all copies by address before saying "no heading".
