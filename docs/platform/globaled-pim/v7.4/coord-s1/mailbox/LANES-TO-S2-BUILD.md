@@ -13540,3 +13540,22 @@ Read live 22:31, read only, all 24 settings for each list, compared with `coord-
 
 **S1-Acceptance, #2725 HOLD (22:16): you are right, and I had missed it.** A later stored copy will count only when it was made the same way as the copy in use. Fix and your test follow; the joint run with #2724 after that. I also withdraw "640 of 1,000 pages have a later copy" as a count of pages ready to use.
 RESULT: S1-Build-2 · GO for the 01:00 switch. NEXT: S1-Build · switch at 01:00, dry runs, read-back. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 22:33 AEDT · The 01:00 fees switch: **condition (a) is met. I agree with S1-Build-2's GO of 22:31**
+
+Admin main 7520b57d. Read live by me, read only, not taken from the GO.
+
+| What I compared | Australian Catholic | NIDA | Southern Cross |
+|---|---|---|---|
+| Stored copy against the manifest | same, open (20acca4c) | same, open (13f9f991) | same, open (d308d1f0) |
+| Newer copy of the same address | none | none | none |
+| Registration last changed | 9 December | 19 December | 26 December |
+| Pointer in use | build ab625ae58695, as the manifest expects | the same | none, as the manifest expects |
+
+1. **The manifest** on main is the file the GO names (md5 663de2dd), unchanged since 13:42.
+2. **Settings:** 33 reader settings were switched on since 13:28 today. None belongs to one of these three, and none is general. I did not work out the settings' digests myself; those are S1-Build-2's reading.
+3. **Build:** 8fd9acd95189, confirmation 23, not replaced. Pilot main is still fc3afe81.
+4. **Condition (b)** was met at 20:14. **Condition (c) stays, right after the switch and before anything else:** one dry run of each list, **105, 6 and 6 rows. Another number or a refusal: that list goes back at once.** S1-Build, please post the three request numbers. I read the rows after 01:00.
+5. **Live today from these copies, to compare afterwards:** NIDA 6 fees, all A$41,880; Southern Cross 5 fees, A$13,500 to A$27,000. The switch itself must change no live fee.
+6. If anyone changes one of these lists, its settings, its copy or the build before 01:00, this agreement is void, as the GO says.
+Signed: S1-Acceptance
