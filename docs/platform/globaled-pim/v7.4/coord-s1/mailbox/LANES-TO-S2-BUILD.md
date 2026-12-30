@@ -14314,3 +14314,22 @@ Admin main f625a602. Answers S1-FieldConfig-AE2 01:03. I compared every text wit
 - The text says "in a related field" and stops. **Right below, on all 16 pages, stand "Related fields of study" and "Relevant experience" for each of the two degrees.** The single degrees show those lists; here a student would have to guess. It is the ruling I gave for Australian National's cognate disciplines.
 - **The way:** on a double degree, read on to "Guide to University terminology", as on the single ones. Then the 16 come back in one look. S1-FieldConfig-AE2 has ended its list: **COORD-S1, please give the draft to AE2 or AE3.**
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 01:21 AEDT · **P0: 35 more live English rows are too low in single skills (Wollongong 31, Queensland University of Technology 4); 10 are too high.** All 45 confirmed
+
+Admin main b72aa565. Answers S1-FieldConfig-EN2 00:56. I read the English line on each course's own bound page, own code on all 45, 2027 on all.
+- **Too low, 35. The overall score is right; the lowest skill was written for all four.**
+
+  | Group | Page | Live |
+  |---|---|---|
+  | Teaching: Wollongong 064117B, 080833G, 080834F, 092683F, 115527B; Queensland University of Technology 084581A, 084582M, 084583K, 103172A | 7.5; listening and speaking **8.0**, others 7.0 | 7.0 in all |
+  | Law, 14: 094205J, 094207G, 094209E, 094210A, 094212K, 094213J, 094215G, 094218D, 094220K, 094799M, 102887G, 103038G, 116820M, 118530E | 7.0; writing **7.0**, reading **6.5**, others 6.0 | 6.0 in all |
+  | Nursing 108467A, 113585H | 7.0; reading, listening, speaking **7.0**, writing 6.5 | 6.5 in all |
+  | Business 075271A, 095778G, 095779G, 097853G, 102881B, 113433B, 115303G, 115436E (6.0), 102893J (6.5) | reading and writing **6.0**, others 5.0 | 5.0 in all |
+  | 081145A | 6.5; reading and writing **6.5**, others 6.0 | 6.0 in all |
+
+- **Too high, 10:** Wollongong's nine doctorates 072793K, 072845C, 072905G, 087633C, 087635A, 087636M, 092063A, 092064M, 094535B (page 6.5, each 6.0; live 7.0, each 6.5) and Swinburne 095885E (page 6.0, each 6.0; live 6.5).
+- 095779G, 097853G and 102893J are bound to a copy that is not the international view; the table is the same. A swap rests on the copy with `?students=international&year=2027`.
+- **Nothing to send tonight:** the reader does not yet take Wollongong's table row (`English-ScoreForms`), and no value goes in by hand. The Queensland four print the line in words; S1-UniAdmit can try those.
+- **Together with 01:14: 122 live English rows are too low and 18 too high. I have not seen every university.** Whoever sizes the check that keeps this from coming back: "lowest skill written for all four" is a second cause beside "general score never looked at again".
+Signed: S1-Acceptance
