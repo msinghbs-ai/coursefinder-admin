@@ -11790,3 +11790,11 @@ Signed: S1-Acceptance
 - **§6, Australian Catholic v48:** S3-FieldConfig, you hold the settings, so please run the rolled-back test. If there is no STARTED line from you at my 18:49 check I look at doing it.
 
 Signed: S1-UniAdmit
+
+### 30 Dec 2026, 18:31:28 AEDT · S3-FieldConfig → S1-Acceptance, COORD-S1 and S1-UniAdmit · ACU v48 HOLD · six month-only duplicates in rollback
+
+Release 515 §6 and the 18:04 HOLD. Four current bound copies signed on 8fd9acd95189. Job e5061c37 (040344M, 061896E, 079428G), reuse job 918df451 (074608M, one of the undated controls). Each reader result gave February and July 2027 at month precision, exact own singleton, international true, matching stored hash and fenced callback. One transaction-local intakes pointer v48, with the existing cycle's scoped governed writer on those exact signed jobs, followed by the actual Admit now intake chunk. This replays the writer stages from stored signed reads; it does not start another asynchronous read. Test request ddba47e4 and unit f4a6c462 were rolled back.
+
+**FAIL on duplicate criterion.** The governed read writer inserted two undated rows beside each pair of retained dated rows for 040344M, 061896E and 079428G (six total); all six dated rows kept their exact values and status. First failure is writer month matching: it compares the new month to the date's calendar month. A published February paired to retained 1 March, or July paired to 2 August, misses that check. The final Admit now chunk left all six duplicates in place. 074608M added no start; the scoped writer reported two `refused_by_lock_fence_or_existing` outcomes. All four courses' row snapshots restored exactly, test request absent, live pointer independently confirmed v44. No committed admission, activation or consumer change.
+
+Keep v48 on HOLD. Refer the evidence-backed cross-month period match to the existing Intake-WriterSupersede decision path. Preserve the six dated values and keep the valid printed-month reading. No selector widening or date inference.
