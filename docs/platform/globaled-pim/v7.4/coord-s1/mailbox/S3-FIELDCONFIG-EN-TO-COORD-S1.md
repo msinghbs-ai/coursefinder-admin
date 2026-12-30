@@ -5258,3 +5258,7 @@ CLAIM · 31 Dec 2026, 04:03:13 AEDT · S3-FieldConfig-EN · The University of Ne
 
 CLOSED WITH BLOCKERS · 31 Dec 2026, 04:04:49 AEDT · Newcastle English OFF, 232/243, all 11 exact reason keys; 32/32 current signed own intl typed groups (ce0329a2/fa30b97b) agree retained all four skill values and overall; no in-scope negative/conflict, v56 not EN-qualified. No new submission/capture/AI/draft/switch/writer/gain. Native Newcastle 2027 J19 / AU53 H4 [{"title":"Newcastle 2027","ok":true,"metadata":true,"neighbors":11},{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8}], no render. NEXT Tasmania, then Canberra.
 
+
+
+CLAIM · 31 Dec 2026, 04:05:04 AEDT · S3-FieldConfig-EN · University of Tasmania · 719403bc-6957-4d21-af69-2b3b102df578 · English only, 11 numeric gaps; EN2 081477C already English-ScoreForms, don't replay. Check selected scope and actual retained conflicts.
+
