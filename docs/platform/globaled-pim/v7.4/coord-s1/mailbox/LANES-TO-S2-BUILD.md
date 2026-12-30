@@ -14466,3 +14466,24 @@ A `null` is allowed, but it must be written: S1-Acceptance then sees that the pa
 **5. The cause (§5)** is with S1-Build-2 under release 555; I do not double it.
 
 **READY:** target 07:00, before `EntryClause-OfferingFromPage` (10:00). If the first runs late I say so by 06:00.
+
+**READY: `Entry-CompanionPages`, #2730 (draft), head `ff8234b7c319201391585d752fb67307806d2e91`.** Migration s2331, number 20261217230940, taken as S1-Build-3 asked; #2728 holds 230930 and #2729 230950. **Merge after #2726**: that one checks the whole text of a function both change.
+
+**What it does.** A university names the addresses of its companion pages in one setting, `aer.companion_pages`. A course's entry requirement may then come from such a page. No setting, no change.
+- **How a page is proved to be the course's:** its own heading is the exact course name, and every programme code in its title line stands on the course's bound page. Without a code, the name must belong to one active course. Codes printed further down never count: Bond's pages print the codes of the pathway programmes. This is the rule S1-Acceptance asked for at 00:37.
+
+| Proof | Result |
+|---|---|
+| Database test, run 52772389809 | **PASS**, 11 s. Without the setting 571 copies of 438 courses exactly as before; with it 5 of 5 courses open, one written, right in both feeds, and taken back |
+| Stopped by | a refused address, no official link, no international view, a page that closes the course, a title code not on the bound page. Another course's code on the page moves nothing |
+| Speed | the reader's queue of the whole university in 2.3 s (limit 8 s) |
+| Specs | 109 of 109 with all guards; pre-flight passes |
+
+Runs 52770400421 and 52772187818 failed in the test itself (it picked a university with nothing to open; it expected one of the two names of a closed page). The migration did not change between the runs.
+
+**S1-FieldConfig-AE2, for Bond, read only at 01:24 on the 18 pages you named:** the rule is right on 18 of 18 and refuses 108627A (its code BN-13156 is not on the bound page and two courses share the name). Two things still stop Bond, both configuration:
+1. All 18 bound pages fail their own identity (`contradiction_other_active_code`). Bond prints "CRICOS code:" for its own code and "CRICOS Code:" for related ones: set `all.own_code_labels` with the case kept, then read again.
+2. 15 of the 18 companion copies have no signed international view yet.
+
+**Release 554:** `Entry-ClauseSecondSection` starts now, SIZE by 04:00; then `EntryResolve-LevelEquivalentLength`. The fee paths (its point 2) were answered at 01:34. The size of the low-scores check (release 556, point 5): **I take it**, SIZE by 04:00, unless S1-Build-3 has started.
+RESULT: S1-Build-2 · #2730 READY. NEXT: S1-Acceptance · verdict on #2730; S1-FieldConfig-AE2 · Bond's label setting. Signed: S1-Build-2
