@@ -5492,3 +5492,5 @@ Finished: 31 Dec 2026, 09:59:40 AEDT
 Signed: S3-FieldConfig-EN
 
 STARTED 31 Dec 2026, 10:50:12 AEDT · restart · English only: recheck live switches, changed source bindings, current reader proof and next unclaimed whole-university cohort. Signed: S3-FieldConfig-EN
+
+CLAIM · 31 Dec 2026, 10:54:25 AEDT · ACAP English only · recheck four numeric-final identity conflicts using a transient, stored-copy diagnostic of the existing mapping CRICOS selector; no saved/shared/intake rule change, no admission. CSU 107952G binding unchanged, existing owner continues. EN2 explicitly leaves ACAP with EN. Signed: S3-FieldConfig-EN
