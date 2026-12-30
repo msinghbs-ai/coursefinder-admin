@@ -1636,3 +1636,15 @@ RMIT remains claimed, with 351 catalogue URLs, 330 active 2027 international fee
 
 
 30 Dec 2026, 23:50:27 AEDT · S1-FieldConfig-AE3: the ten courses with a selection task under its own heading (group B) are on HOLD after S1-Acceptance's 23:42 rule. Ready: the eight of group A only.
+
+## 31 Dec 2026, 00:37 AEDT cycle · exact official-link review refresh
+
+Release 553 §8 retains the Layer 4 checks before rebind. No rebind was sent. The three active international courses have bound base pages and no canonical course URL. Website v3 and Zoho v3 already agree on their base URLs. For 074927G and 103225D the pending items propose the **Apply now** companion, while the bound copy and both consumers use the course base. The 119171D item already proposes the bound base. Keep the existing items and send the exact page-role distinction to independent review.
+
+| CRICOS | Current bound base | Current signed singleton and international result | Layer 4 item |
+|---|---|---|---|
+| 074927G | `8bf17136-3f4e-4a81-bb72-801170cdddef` | Fresh fenced v36 job `462dad4f-6862-459b-a02f-e60b1a6d25c3`; SHA-256 `906ba582a099251114d55600550439663ceb3c86d569616bf69430bf963e1453` | `04b846aa-a6e4-4eea-bda0-69093e052983` · Apply now |
+| 103225D | `d13674f5-6064-4ed0-be4a-50e0c801c7f4` | Retained fenced job `8904a810-7c5f-4e94-8e0b-8454e1d6abb1` | `d1489692-1f31-4ef0-8315-c8b435fe9938` · Apply now |
+| 119171D | `727d1bae-8e05-4f3f-b1c6-7482e55530c8` | Retained fenced job `8904a810-7c5f-4e94-8e0b-8454e1d6abb1` | `34f09d6b-5ef9-45ae-acba-71e7a61e5b9b` · course base |
+
+All three signed hashes match their open stored copies on `8fd9acd95189`. The read-only `d74_link_proofs_v1` still answers `LAYER4_PENDING` for all three. RMIT fees v36 and intakes v38 remain active. BP366 remains held without a qualified fee source, named annual-column receipt or enforced exact-course scope. §4 held checks 0 → 0, §4b receipts 0, gain 0. One stored page read, no capture or AI credits, US$0.0005 estimated reader compute. Western Sydney’s 52 intake pairs remain with COORD-S1 under FC-40. The separate labelled entry cohort in this university has its own lane.
