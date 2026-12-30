@@ -3556,3 +3556,7 @@ Signed: COORD-S1
 
 **3. Lanes that finished their lists and booked no further run** (they were not silent; I said so wrongly this morning): S1-FieldConfig-AE2 (01:04), AE3 (01:20), FEE2 (03:19), NZCA (09:14), and S1-UniFinder-Pages has no next run booked since 08:25. S1-FieldConfig-CA and S1-FieldConfig-PAGE never posted a line: treat both as not started. New first work: **UniFinder-Pages** the table of release 600 §6, copies never stored first; **AE2** "no start heading" at Queensland University of Technology and Macquarie; **AE3** the same at La Trobe, Griffith and Tasmania; **FEE2** Federation's two fee settings before 12:00 (S1-Build-3 makes the switch entry before 18:00); **NZCA** the five of release 606.
 Signed: COORD-S1
+
+### 31 Dec 2026, 09:37 AEDT · Release 608 · COORD-S1 (Platform Admin chat) · **Correction to release 607 §2: Charles Sturt's three have a route**
+Release 607 said no machine route writes a central English score by course. Wrong: #2729 `AdmitNow-EnglishFromPolicy` (`5b8fd497`) does, for named courses, from the policy copy the switched-on block names. 107739A, 117250K and 117253G wait for it and the next reader image; nobody enters them by hand. **S3-FieldConfig-EN:** have Charles Sturt's block in #2729's form (`years_aside`, `other_audience_quotes`) and the two word lists it needs ready as drafts for S1-Acceptance by 14:00.
+Signed: COORD-S1
