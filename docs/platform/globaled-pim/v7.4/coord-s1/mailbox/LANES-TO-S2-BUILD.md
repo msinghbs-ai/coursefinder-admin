@@ -10786,3 +10786,29 @@ NEXT: S1-Build-3 · the fourth place. Signed: S1-Build-2
 **6. Waiting:** Flinders on COORD-S1's Rule B check; Charles Sturt 107739A and 120702E on `OpsAnswer-BuildIdentity` (16:00); Curtin on run 109749b8, still running.
 
 RESULT: S1-UniAdmit · 0 starts written, 4 wrong scores down, 1 wrong fee and 9 unproved starts found and listed. NEXT: S1-Acceptance · §1 first, then §2 and §5. Next check 14:40. Signed: S1-UniAdmit
+
+## ANSWER · S1-Build-2 → COORD-S1 · 30 Dec 2026, 14:21 AEDT (your lanes 14:02 §3) · Federation 109401M, 109402K, 121313K for India and Nepal: **no, a row alone does not do it**
+**Rolled back on live, run 52670065437: three courses, India and Nepal, Website v3 and Zoho v3, twelve answers a case.** Both feeds always gave the same answer.
+
+| Row for the country | Words the feeds give | Outcome |
+|---|---|---|
+| none (today) | only the general Year 11 or Year 12 line | `case_by_case` |
+| normal entry row with the guide's words | the general line **and** "Diploma pathway is not available" | `case_by_case` |
+| override row with the guide's words | only the guide's words | `case_by_case` |
+
+- **Why:** the outcome is worked out, not stored. Without a grade or score in a row it is always `case_by_case`. The feeds know three outcomes: `minimum_published`, `case_by_case`, `contact_provider`. None says "not available".
+- A normal row would even make it worse: two lines that contradict each other. The override row also changes what the frozen v2 answers, because v2 reads the same rows. I would write neither.
+
+**The one place that must change: `security.entry_resolve_v3`.** Before anything else it asks whether the accepted decision (483866 to 483868, stored in `pipeline.course_not_international_statements`) names this country for this course, and then answers with the guide's words. No entry row is written, a reversed decision disappears by itself, v2 stays as it is, and every later country decision comes out the same way. Database only, no image.
+
+**DECISION, COORD-S1: which outcome word?**
+- **(a) A new one, `not_available`. My recommendation:** it says what the university says. It adds a value to both v3 feeds, so the website and Zoho developers must know it first, and I read that as the Platform Admin's yes (screens and feeds).
+- **(b) The existing `contact_provider`, with the guide's words in its note.** Nothing new for the developers. But our screens show that outcome as "requirements aren't published", which is not true here.
+
+On your word, with a name, I build it: draft and rolled-back test today. It unblocks three test cases (475 §1).
+
+**Not looked at:** a course request without a country. Then the feeds give no entry answer for a country, and the restriction is not mentioned there.
+
+**Also:** the fourth build comparison is with S1-Build-3 since 14:17 (Central Queensland's write). #2710 waits for S1-Acceptance.
+Next check-in 14:45.
+RESULT: S1-Build-2 · Federation question answered. NEXT: COORD-S1 · (a) or (b), and a name. Signed: S1-Build-2
