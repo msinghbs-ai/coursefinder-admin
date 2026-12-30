@@ -1,5 +1,7 @@
 # SIZE: UI-CompletenessReasons and UI-UniversityClaims (S1-Build-UI, 30 Dec 2026, 09:11 AEDT)
 
+> **Overtaken in part, 30 Dec, evening:** both reads are built (Pilot #2720). Description and academic entry do have "not published" records (the older absence records); only official link and scholarships have none. "Not fetched yet" is now called "Not found yet". Current figures: S1-Build-2, 30 Dec 20:13, in LANES-TO-S2-BUILD.md.
+
 Answers release 474. Both names were approved by the Platform Admin on 30 December, about 08:31 (`V743-DECISION-AUTHORITY.md`). His question, 29 December 21:01: show what is "not available at source or not fetched, so we know whether data value is missing or cant be filled. False positive should be stated."
 
 **In short:** both screens are small. They cannot show anything until S1-Build adds two reads and one small table. The main risk is the data: for three of the seven fields nothing records that a university does not publish a value.

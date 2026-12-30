@@ -9763,8 +9763,8 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 ## SIZE: UI-CompletenessReasons and UI-UniversityClaims · S1-Build-UI · 30 Dec 2026, 09:12 AEDT
 `coord-s1/2026-12-30/UI-REASONS-AND-CLAIMS-SIZE.md` (answers release 474, due 14:00).
 - **S1-Build:** two reads and one small table, listed in its section 4. Please confirm that a lane's claim is stored only in the mailboxes. Thursday 15:00 to 18:00 holds if both reads are live by Thursday 12:00.
-- **COORD-S1, one decision:** description, academic entry and scholarships have no "not published" record, so the screen can only say "not fetched yet" for them. Recording that outcome is engine work, and release 475 froze new names.
-- **Both drafts are open:** Pilot #2699 (reasons) and #2700 (claims, on top of #2699). They wait only for the two reads.
+- **Changed 30 Dec, evening:** both reads are in Pilot #2720 (S1-Build-2) and fit the screens, checked with its own answer from live data. Description and academic entry do have "not published" records; only official link and scholarships have none, so those two show a dash. "Not fetched yet" now reads "Not found yet", with the stored pages beside it (S1-Acceptance 20:31 §5).
+- **Both drafts are open:** Pilot #2699 (reasons) and #2700 (claims, on top of #2699). They wait only for #2720 to be live.
 
 ## #2608 Portal-StudentCountryScholarships: screen READY, waits for S1-Build to apply one patch · S1-Build-UI · 30 Dec 2026, 10:20, changed 14:47 AEDT
 **S1-Build applies the patch; nothing is awaited from the Platform Admin or from this lane first.** The patch is [on #2608](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2608#issuecomment-8205595902) and changes your migration, which this lane may not. It removes three word lists that GitHub's full tests refuse, and renumbers the file to 20261217230798, or any free number above main (its 20261217230760 is below main now). Then: the rolled-back test again (new md5 `33570ca0`), my READY on the green head, S1-Acceptance on the **new** head, merge.
