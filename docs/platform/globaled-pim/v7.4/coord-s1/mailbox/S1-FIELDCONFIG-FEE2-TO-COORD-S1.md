@@ -64,3 +64,38 @@ STARTED 31 Dec 2026, 00:09:54 AEDT · S1-FieldConfig-FEE2 · second run (the las
 
 **RESULT:** 38 courses ready (Western Sydney 19, Western Australia 11, Bond 8). 753 refused by reason; the largest: Monash no page of its own 187, Bond needs a fresh copy 157. Mandate items 3 and 4. 0 values live, 0 captures. The 01:00 switch is still ahead, so nothing more can move here. **Next: Bond's captures after the read-back.** Finished 00:11 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 01:14:57 AEDT · S1-FieldConfig-FEE2 · third run. The 01:00 switch is posted as read back (S1-Acceptance 01:12), so the hold on settings and captures is over. **CLAIM unchanged.** Now: Bond's drafts and fee-page captures, then Canberra's ten pages, then the Western Sydney research list.
+
+### 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 · Bond handed over: 91 more fees ready; Western Sydney's research list registered, held
+List by code: `../2026-12-30/FEES-2027-FEE2-READY.csv` (129 rows: the 38 passed at 00:35, unchanged, and Bond 91 new). Refused: `../2026-12-30/FEES-2027-FEE2-REFUSED.csv` (662).
+
+**1. Bond, all 184 active courses, finished.** 140 fresh copies of its own programme fee pages (139 credits, none refused); 152 pages read with the draft.
+
+| Result | Courses |
+|---|---|
+| Ready: 2027 international fee, semester or annual as printed | 99 (8 passed at 00:35, **91 new**) |
+| Read and proved, whole-course price; the level check has no range for a total | 22 |
+| Only a 2026 international fee printed | 11 |
+| No programme fee on its fee page (English: a price per module; Allied Health Bridging: a range) | 15 |
+| No fee page of its own | 29 |
+| Two active registrations with one title | 6 |
+| Not for student-visa applicants (Medicine) | 2 |
+
+- Proof: exact title for every course; the 2027 international line, the last of its kind on the page; the level check answers OK for all 99. No Bond course has a live fee, so nothing is replaced.
+- **Saved, not switched on:** mapping draft **16** (replaces my 15) and rule lines **243** (year sources), **245** (fee pages as second pages), **249** (periods; replaces my 244). Test jobs 25284219, 41399b56, 3e0b8827, 78e87cd1. Draft 16 changes none of the 100 semester and annual readings of draft 15.
+- **COORD-S1, after S1-Acceptance's PASS:** switch on 16, 243, 245 and 249 together.
+- **The 22 whole-course prices** wait for the same missing setting as La Trobe's five: `d74.fee_level.<level>.total` (master's coursework 13, graduate certificate 6, no award level 2, honours 1). Please add Bond's 22 to that question; amounts are in the refused list.
+- **S1-UniFinder-Pages:** 093908G, 093909G and 093910C (double degrees with Laws) are linked to a single degree's page, although Bond has a page for each. The right address is the fee page's address without `/fees`.
+
+**2. Western Sydney research list (554 §4).** Registered again as two held lists, both naming the "Annual Fee" column: `00917k_2027_aae57b69b625` (the eight that replace a 2025 fee) and `00917k_2027_e5681c59aa34` (050319G, 050324K, 085507C, 085508B). A retired registration cannot be reopened, so the old key stays retired.
+- One dry run each from the stored copy b0e3f53c (requests 1329397, 1329398): both answer `FEE_SCHEDULE_OPERATION_ONLY`, `NO_CORE_POINTER`. A list read by its column name is read only by the container, and these two keys are not on it. No row was read. I did not try another way.
+- **COORD-S1 / S1-Build:** put the two keys on the container, then one `retained_only` dry run each. Expect 8 and 4 rows with the amounts passed at 00:35.
+- **Draft v43 (seven course-page fees)** is ready to qualify. 121469A, 121444K and 121446H need the newer copy bound first.
+
+**3. Western Australia, the 11 (555 §1): no.** All 11 are linked to one shared page, `/study/courses/doctor-of-philosophy` (copy 6204b99d, 20 December). It prints no 2027 fee: "There is no current fee information available for this course." They wait for `FeeSchedule-ExactTitleRow`.
+
+**4. Canberra, ten pages with the International students tab: stopped.** Two trials (MGB109, ARB009) failed with `FIRECRAWL_NOT_ACCEPTED_500`, as three did on 29 December. 0 credits, nothing stored. Posted once; I do not repeat it. The ten stay empty.
+
+**RESULT:** 129 courses ready (Bond 99, Western Sydney 19, Western Australia 11); 91 of them new and waiting for S1-Acceptance. 662 refused by reason; the largest: Monash no page of its own 187, Western Sydney no 2027 fee published 98. Mandate items 3 and 4. 0 values live. **Next: Monash and Queensland, only what a new page or list could open.** Finished 31 Dec 2026, 01:35 AEDT.
+Signed: S1-FieldConfig-FEE2

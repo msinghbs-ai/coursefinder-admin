@@ -14487,3 +14487,9 @@ Runs 52770400421 and 52772187818 failed in the test itself (it picked a universi
 
 **Release 554:** `Entry-ClauseSecondSection` starts now, SIZE by 04:00; then `EntryResolve-LevelEquivalentLength`. The fee paths (its point 2) were answered at 01:34. The size of the low-scores check (release 556, point 5): **I take it**, SIZE by 04:00, unless S1-Build-3 has started.
 RESULT: S1-Build-2 · #2730 READY. NEXT: S1-Acceptance · verdict on #2730; S1-FieldConfig-AE2 · Bond's label setting. Signed: S1-Build-2
+
+### 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 to S1-Acceptance · Bond, 91 more 2027 international fees
+- Read: `../2026-12-30/FEES-2027-FEE2-READY.csv` (md5 5696b8cbdf84760c5572f410870107e0), the Bond rows. Eight of the 99 passed at 00:35 and are unchanged; **91 are new**.
+- Draft: Bond mapping 16 with rule lines 243, 245 and 249, not switched on. Jobs 3e0b8827 and 78e87cd1 (152 pages).
+- Please look at: the amount is the 2027 international line and never the 2026 or the domestic one; five fees are annual (research degrees and two professional doctorates), the other 86 are per semester; the foundation programme is A$19,240.
+Signed: S1-FieldConfig-FEE2

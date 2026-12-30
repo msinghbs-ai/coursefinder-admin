@@ -410,3 +410,6 @@ International panel read on the newest opened copies: 28 courses print a 2027 pr
 
 
 31 Dec 2026, 01:16:36 AEDT · S1-FieldConfig-AE3: 6 entry texts live (release 552). 064327C (copy c4c12291) and 071684A (copy 3c60d428) handed to S1-Acceptance; 116129H joins the 19 that name no rank and wait for marks by country.
+
+### 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 · 2027 fees
+The capture with the International students tab open fails at the capture service (`FIRECRAWL_NOT_ACCEPTED_500`, five trials on 29 and 31 December). Do not repeat it in this form; the ten courses stay empty.

@@ -1,180 +1,89 @@
 university,course,title,reason,detail
-Bond,0100041,Master of Project Innovation,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0100103,Graduate Certificate in Data Analytics,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0100360,Bachelor of Medical Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,0100041,Master of Project Innovation,no programme fee on its fee page,fresh copy ca168df5 prints no fee block
+Bond,0100103,Graduate Certificate in Data Analytics,"whole-course price, no level range set","read and proved: AUD 28440 2027 total; 'International students Total Program Fee AUD $ 28,440'; copy 3b5458f2; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,0100360,Bachelor of Medical Science,no fee page,no programme fee page of its own
 Bond,0100361,Associate Degree of Medical Studies,no fee page,no own programme fee page stored
 Bond,0100506,Diploma in Business Studies,no fee page,no own programme fee page stored
 Bond,0100507,Associate Degree of Business,no fee page,no own programme fee page stored
-Bond,0100508,Graduate Diploma in Business Administration,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0100509,Graduate Diploma in Business,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0100510,Bachelor of Exercise and Sports Performance,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0101007,Bachelor of Business Data Analytics (3 Year Program),no fee block,the fee page of 29 Dec prints no 2027 block
-Bond,0101285,Bachelor of Actuarial Science (3 Year Program),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,0100508,Graduate Diploma in Business Administration,"two active registrations, one title","the fee page fits both; 2026 only (27,200 semester)"
+Bond,0100510,Bachelor of Exercise and Sports Performance,no programme fee on its fee page,fresh copy 72e8d7b0 prints no fee block
+Bond,0101007,Bachelor of Business Data Analytics (3 Year Program),no programme fee on its fee page,fresh copy f10260e1 prints no fee block
 Bond,0101286,Graduate Certificate in City Planning,no fee page,no own programme fee page stored
 Bond,0101287,Graduate Diploma in City Planning,no fee page,no own programme fee page stored
 Bond,0101288,Master of City Planning,no fee page,no own programme fee page stored
 Bond,0101289,Master of City Planning (Professional),no fee page,no own programme fee page stored
 Bond,0101290,Master of City Planning/Master of Project Management,no fee page,no own programme fee page stored
-Bond,0101291,Bachelor of Design in Architecture,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0101292,Bachelor of Medical Studies,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0101294,Bachelor of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0101342,Master of Architecture (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0101412,Graduate Diploma in Architecture,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0101445,Diploma Preparation Program,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,0101956,"Bachelor of Policy, Philosophy and Economics",needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,062655C,Bachelor of Psychological Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063044M,Bachelor of Health Sciences (Honours),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063047G,Bachelor of Psychological Science (Honours),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063052M,Bachelor of Arts,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063055G,Bachelor of Business,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063062J,Bachelor of Communication,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063063G,Bachelor of Communication (Business),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063066E,Bachelor of Film and Television,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063068C,Bachelor of Health Sciences,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063074E,Bachelor of International Relations,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063077B,Bachelor of Journalism,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063078A,Bachelor of Jurisprudence,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063082E,Bachelor of Social Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063085B,Bachelor of Biomedical Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063115A,Master of Accounting,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063119G,Master of Business,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063125K,Master of Finance,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063151G,Bond University College Foundation Program,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063164C,Graduate Certificate in Business,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063195G,Graduate Diploma of Psychological Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,0101292,Bachelor of Medical Studies,not for student-visa applicants,the programme page says it is not available to international students who intend to apply for a student visa
+Bond,0101342,Master of Architecture (Professional),"whole-course price, no level range set","read and proved: AUD 119025 2027 total; 'International students Total Program Fee AUD $ 119,025'; copy 84329fca; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,0101445,Diploma Preparation Program,"whole-course price, no level range set","read and proved: AUD 14430 2027 total; 'International students Total Program Fee AUD $ 14,430'; copy 824ff513; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,063082E,Bachelor of Social Science,no programme fee on its fee page,fresh copy 438651ab prints no fee block
+Bond,063164C,Graduate Certificate in Business,"whole-course price, no level range set","read and proved: AUD 28440 2027 total; 'International students Total Program Fee AUD $ 28,440'; copy 9aca2427; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,063195G,Graduate Diploma of Psychological Science,no programme fee on its fee page,fresh copy 4a5bd733 prints no fee block
 Bond,063196F,Non Award Non Degree Study,no fee page,no own programme fee page stored
-Bond,063306E,Master of International Relations (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063307D,Master of Criminology (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063308C,Master of Communication (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063429E,Master of Psychology (Clinical),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063455C,Master of Laws (by Research),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063520K,Master of Business (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063521J,Master of Accounting (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,063584E,Bachelor of International Hotel and Tourism Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,069029F,Master of Business Administration (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,071287C,Master of Building Surveying,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,071288B,Master of Construction Practice,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,071289A,Master of Construction Practice (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,072092F,Master of Philosophy,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,073729K,Master of Science by Research (Health Sciences),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,063306E,Master of International Relations (Professional),no programme fee on its fee page,fresh copy 1077ef35 prints no fee block
+Bond,063307D,Master of Criminology (Professional),only a 2026 international fee printed,"Total program fee AUD 73,320 (2026); copy b9764312"
+Bond,063308C,Master of Communication (Professional),only a 2026 international fee printed,"Total program fee AUD 73,830 (2026); copy 09d40bef"
+Bond,063520K,Master of Business (Professional),"whole-course price, no level range set","read and proved: AUD 90990 2027 total; 'International students Total Program Fee AUD $ 90,990'; copy a7fe8cd5; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,063521J,Master of Accounting (Professional),"whole-course price, no level range set","read and proved: AUD 89590 2027 total; 'International students Total Program Fee AUD $ 89,590'; copy 56fc6194; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,069029F,Master of Business Administration (Professional),"whole-course price, no level range set","read and proved: AUD 92070 2027 total; 'International students Total Program Fee AUD $ 92,070'; copy f2921b5c; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,071289A,Master of Construction Practice (Professional),"whole-course price, no level range set","read and proved: AUD 90450 2027 total; 'International students Total Program Fee AUD $ 90,450'; copy 2146ac63; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,073729K,Master of Science by Research (Health Sciences),no fee page,no programme fee page of its own
 Bond,073995C,Associate Degree of Health Sciences,no fee page,no own programme fee page stored
-Bond,077409E,Bachelor of Business (3 Year Program),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,077410A,Bachelor of Film and Television (3 Year Program),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,077411M,Bachelor of Commerce (3 Year Program),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,077989B,Master of Finance (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078181A,Bachelor of Property,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078182M,Master of Project Management (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078183K,Bachelor of Construction Management and Quantity Surveying,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078184J,Master of Architecture,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078186G,Bachelor of Global Studies (Sustainability),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078187F,Graduate Certificate in Business Administration,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078659A,Master of Criminology,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078660G,Master of Communication,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078661G,Master of International Relations,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078662F,Master of Arts (Coursework),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078663E,Diploma of Business,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,078813G,Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,079257M,Graduate Certificate in Nutrition,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,079258K,Graduate Diploma in Nutrition,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,080298C,Diploma of Legal Studies,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,080641D,Bachelor of Exercise and Sports Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,083205M,Bachelor of Actuarial Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,083525F,Graduate Certificate in Criminology,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,084235G,Master of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,085558C,Graduate Certificate of Valuation and Property Development,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,085560J,Graduate Diploma of Valuation and Property Development,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,085561G,Master of Valuation and Property Development,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,085562G,Master of Valuation and Property Development (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,085563F,Master of Business Administration / Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,085564E,Master of Valuation and Property Development / Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,085653D,Master of Finance/Master of Business Administration,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,086028K,Master of Construction Practice/Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,086364E,Bachelor of Actuarial Science (Honours),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,088305M,Bachelor of Business / Bachelor of Commerce,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,088309G,Bachelor of Business / Bachelor of Social Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,088310C,Bachelor of International Relations / Bachelor of Business,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,088315J,Master of Communication / Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,088316G,Master of Criminology / Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,088317G,Master of International Relations / Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,092144M,Bachelor of Creative Arts,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093260K,Diploma of Health Sciences,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093262G,Graduate Certificate in Construction Practice,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093263G,Graduate Diploma in Construction Practice,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093848D,Doctor of Legal Science (Research),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093908G,Bachelor of Commerce/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093909G,Bachelor of Business/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093910C,Bachelor of Actuarial Science/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093911B,Bachelor of Biomedical Science/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093912A,Bachelor of Arts/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093914K,Bachelor of Communication (Business)/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093915J,Bachelor of Communication/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093916G,Bachelor of International Relations/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093918F,Bachelor of Journalism/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093921M,Bachelor of Psychological Science/Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,093923J,Juris Doctor,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,094543B,Bachelor of International Relations (3 Year Program),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,096558A,Bachelor of Sport Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,096559M,Master of Sport Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,096560G,Graduate Certificate in Sport Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,096561F,Graduate Diploma in Sport Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,096695C,Master of Professional Psychology,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,096696B,Master of Sport Management (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,097032A,Master of Sport Management / Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,077989B,Master of Finance (Professional),"whole-course price, no level range set","read and proved: AUD 90450 2027 total; 'International students Total Program Fee AUD $ 90,450'; copy a8cf443f; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,078182M,Master of Project Management (Professional),"whole-course price, no level range set","read and proved: AUD 76605 2027 total; 'International students Total Program Fee AUD $ 76,605'; copy 7eeb77cd; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,078187F,Graduate Certificate in Business Administration,"two active registrations, one title","the fee page fits both; 2026 only (27,200 total)"
+Bond,078659A,Master of Criminology,only a 2026 international fee printed,"Semester program fee AUD 20,617 (2026); copy 3ab5c88a"
+Bond,078660G,Master of Communication,only a 2026 international fee printed,"Semester program fee AUD 20,787 (2026); copy aefc9690"
+Bond,078661G,Master of International Relations,no programme fee on its fee page,fresh copy 742587b8 prints no fee block
+Bond,078662F,Master of Arts (Coursework),only a 2026 international fee printed,"Semester program fee AUD 20,123 (2026); copy 00293519"
+Bond,079257M,Graduate Certificate in Nutrition,"whole-course price, no level range set","read and proved: AUD 22160 2027 total; 'International students Total Program Fee AUD $ 22,160'; copy 21a51fb2; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,083525F,Graduate Certificate in Criminology,only a 2026 international fee printed,"Total program fee AUD 17,580 (2026); copy 38a14cc7"
+Bond,085558C,Graduate Certificate of Valuation and Property Development,"whole-course price, no level range set","read and proved: AUD 28440 2027 total; 'International students Total Program Fee AUD $ 28,440'; copy 74d2c3e8; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,085560J,Graduate Diploma of Valuation and Property Development,only a 2026 international fee printed,"Semester program fee AUD 27,200 (2026); copy a19e29a7"
+Bond,085562G,Master of Valuation and Property Development (Professional),"whole-course price, no level range set","read and proved: AUD 92250 2027 total; 'International students Total Program Fee AUD $ 92,250'; copy 80edeb78; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,085563F,Master of Business Administration / Master of Project Management,only a 2026 international fee printed,"Semester program fee AUD 18,516 (2026); copy 6482f388"
+Bond,085564E,Master of Valuation and Property Development / Master of Project Management,no programme fee on its fee page,fresh copy 1de3e4c0 prints no fee block
+Bond,085653D,Master of Finance/Master of Business Administration,only a 2026 international fee printed,"Semester program fee AUD 20,088 (2026); copy bcc9833a"
+Bond,088309G,Bachelor of Business / Bachelor of Social Science,no programme fee on its fee page,fresh copy cc470374 prints no fee block
+Bond,088315J,Master of Communication / Master of Project Management,only a 2026 international fee printed,"Semester program fee AUD 16,415 (2026); copy dbfcd486"
+Bond,088316G,Master of Criminology / Master of Project Management,only a 2026 international fee printed,"Semester program fee AUD 16,358 (2026); copy b1ed4754"
+Bond,088317G,Master of International Relations / Master of Project Management,no programme fee on its fee page,fresh copy 451a9a73 prints no fee block
+Bond,093262G,Graduate Certificate in Construction Practice,"whole-course price, no level range set","read and proved: AUD 27900 2027 total; 'International students Total Program Fee AUD $ 27,900'; copy c8089529; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,093263G,Graduate Diploma in Construction Practice,no programme fee on its fee page,fresh copy 2698b245 prints no fee block
+Bond,093915J,Bachelor of Communication/Bachelor of Laws,no fee page,no programme fee page of its own (linked page: https://bond.edu.au/program/bachelor-of-communication-businessbachelor-of-laws)
+Bond,093916G,Bachelor of International Relations/Bachelor of Laws,no fee page,no programme fee page of its own (linked page: https://bond.edu.au/program/bachelor-of-laws)
+Bond,093918F,Bachelor of Journalism/Bachelor of Laws,no fee page,no programme fee page of its own (linked page: https://bond.edu.au/program/bachelor-of-laws)
+Bond,093921M,Bachelor of Psychological Science/Bachelor of Laws,no fee page,no programme fee page of its own (linked page: https://bond.edu.au/program/bachelor-of-psychological-science)
+Bond,094543B,Bachelor of International Relations (3 Year Program),no programme fee on its fee page,fresh copy 4cfde8df prints no fee block
+Bond,096560G,Graduate Certificate in Sport Management,"whole-course price, no level range set","read and proved: AUD 28440 2027 total; 'International students Total Program Fee AUD $ 28,440'; copy 84b85eb2; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,096696B,Master of Sport Management (Professional),"whole-course price, no level range set","read and proved: AUD 91530 2027 total; 'International students Total Program Fee AUD $ 91,530'; copy 1c65f300; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,097032A,Master of Sport Management / Master of Project Management,no programme fee on its fee page,fresh copy 7aa57ec7 prints no fee block
 Bond,098314E,Master of Business Data Analytics (Professional),no fee page,no own programme fee page stored
-Bond,098537A,Diploma of Built Environment,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,099216K,Master of Project Innovation/Master of Project Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,099578F,Master of Healthcare Innovations,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,099579E,Graduate Diploma in Healthcare Innovations,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,102620A,Master of International Hotel and Tourism Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,102621M,Master of International Hotel and Tourism Management (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,103878M,English,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,105063A,Diploma of University Studies,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,105326E,Master of Nutrition and Dietetic Practice,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,105412G,Diploma of Creative Design,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,106624J,Graduate Diploma in Occupation and Health,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,106625H,Master of Occupational Therapy,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,106641H,Graduate Certificate in Occupation and Health,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,107260B,"Bachelor of Policy, Philosophy and Economics / Bachelor of Laws",needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,107658B,Bachelor of Entrepreneurial Transformation,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,107660H,Bachelor of Digital Transformation,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,107662F,Graduate Certificate in International Relations,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,107663E,Bachelor of Criminal Justice and Criminology,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,099216K,Master of Project Innovation/Master of Project Management,no fee page,no programme fee page of its own (linked page: https://bond.edu.au/program/master-of-business-administrationmaster-of-project-management)
+Bond,102621M,Master of International Hotel and Tourism Management (Professional),"whole-course price, no level range set","read and proved: AUD 90990 2027 total; 'International students Total Program Fee AUD $ 90,990'; copy 09967426; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,103878M,English,no programme fee on its fee page,"prints a price per course module, not a programme fee (2027: 4,740 and 1,896)"
+Bond,105063A,Diploma of University Studies,no fee page,no programme fee page of its own
+Bond,106641H,Graduate Certificate in Occupation and Health,no fee page,no programme fee page of its own
+Bond,107260B,"Bachelor of Policy, Philosophy and Economics / Bachelor of Laws",no fee page,no programme fee page of its own (linked page: https://bond.edu.au/program/bachelor-of-policy-philosophy-and-economics)
+Bond,107662F,Graduate Certificate in International Relations,no fee page,no programme fee page of its own
 Bond,108511B,Business Extension Studies (UG),no fee page,no own programme fee page stored
 Bond,108512A,Business Extension Studies (PG),no fee page,no own programme fee page stored
 Bond,108513M,Study Abroad Program - Undergraduate,no fee page,no own programme fee page stored
 Bond,108514K,Study Abroad Program - Postgraduate,no fee page,no own programme fee page stored
-Bond,108515J,Allied Health Bridging Studies,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,108516H,Overseas Academic Legal Qualification Pathway for Admission as a Legal Practitioner in Queensland,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,108515J,Allied Health Bridging Studies,no programme fee on its fee page,"prints a range for 2027 (6,550 to 52,400), not one fee"
+Bond,108516H,Overseas Academic Legal Qualification Pathway for Admission as a Legal Practitioner in Queensland,"whole-course price, no level range set","read and proved: AUD 96450 2027 total; 'International students Total Program Fee AUD $ 96,450'; copy 8c1a7d4e; the level check answers FEE_LEVEL_BAND_MISSING"
 Bond,108517G,Exchange Program - Undergraduate,no fee page,no own programme fee page stored
 Bond,108518F,Exchange Program - Postgraduate,no fee page,no own programme fee page stored
-Bond,108626B,Master of Management,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,108627A,Master of Business Administration,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,108628M,Master of Actuarial Science,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,108629K,Master of Actuarial Science (Specialisation),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,108630F,Master of Actuarial Practice,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,108815H,"Bachelor of Health Sciences (Honours, Intensive)",needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,111161D,Professional Doctorate of Occupational Therapy,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,111520H,Doctor of Medicine,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,111521G,Bachelor of Digital Transformation / Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,111522F,Bachelor of Entrepreneurial Transformation / Bachelor of Global Studies (Sustainability),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,111662E,Master of Laws in Australian Law and Practice,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,111665B,Bachelor of Entrepreneurial Transformation / Bachelor of Laws,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,111801K,Doctor of Physiotherapy,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,113566M,Master of Marketing,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,113567K,Master of Marketing (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,114037F,Bachelor of Climate Change and Sustainable Action,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,116378B,Bachelor of Data Analytics,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,116379A,Bachelor of Data Analytics (3 Year Program),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,116380H,Master of Data Analytics,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,116381G,Master of Data Analytics (Professional),total only,"prints only a total (AUD 90,450); decided 29 Dec: stays empty"
-Bond,119365E,Bachelor of Enterprise Artificial Intelligence,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,119366D,Master of Enterprise Artificial Intelligence,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,119890F,Master of Enterprise Artificial Intelligence (Professional),needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,120427H,Professional Doctorate of Physiotherapy,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,120643M,Bachelor of Clinical Exercise Physiology,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,121739F,Graduate Certificate in Business Administration,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,121740B,Graduate Diploma in Business Administration,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
-Bond,121741A,Master of Business Administration,needs a fresh copy,the stored fee page is older than the block that prints the amount; capture after 01:00
+Bond,108627A,Master of Business Administration,"two active registrations, one title","the fee page fits both; 2027 international AUD 30,873 semester, page BN-13156"
+Bond,108815H,"Bachelor of Health Sciences (Honours, Intensive)","whole-course price, no level range set","read and proved: AUD 52380 2027 total; 'International students Total Program Fee AUD $ 52,380'; copy ca6b4ab7; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,111520H,Doctor of Medicine,not for student-visa applicants,the programme page says it is not available to international students who intend to apply for a student visa
+Bond,111665B,Bachelor of Entrepreneurial Transformation / Bachelor of Laws,no fee page,no programme fee page of its own (linked page: https://bond.edu.au/program/bachelor-of-entrepreneurial-transformation)
+Bond,113567K,Master of Marketing (Professional),"whole-course price, no level range set","read and proved: AUD 90810 2027 total; 'International students Total Program Fee AUD $ 90,810'; copy a717bc47; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,116381G,Master of Data Analytics (Professional),"whole-course price, no level range set","read and proved: AUD 90450 2027 total; 'International students Total Program Fee AUD $ 90,450'; copy bd6ab6d0; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,119890F,Master of Enterprise Artificial Intelligence (Professional),"whole-course price, no level range set","read and proved: AUD 90270 2027 total; 'International students Total Program Fee AUD $ 90,270'; copy 3848e4d4; the level check answers FEE_LEVEL_BAND_MISSING"
+Bond,121739F,Graduate Certificate in Business Administration,"two active registrations, one title","the fee page fits both; 2026 only (27,200 total)"
+Bond,121740B,Graduate Diploma in Business Administration,"two active registrations, one title","the fee page fits both; 2026 only (27,200 semester)"
+Bond,121741A,Master of Business Administration,"two active registrations, one title","the fee page fits both; 2027 international AUD 30,873 semester, page BN-13156"
 Canberra,019936G,Bachelor of Information Technology,needs the international tab,"own 2027 page is stored only in its first view; a copy with the International students tab open is needed, after 01:00"
 Canberra,019948C,Non-award Program - Non Fee Paying Exchange Students,no 2027 page of its own,no stored 2027 course page prints a fee for this course
 Canberra,035365D,Master of Education (Research),no 2027 page of its own,no stored 2027 course page prints a fee for this course
