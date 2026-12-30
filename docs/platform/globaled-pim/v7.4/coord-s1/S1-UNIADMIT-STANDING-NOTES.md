@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 00:25 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 00:57 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -287,3 +287,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **23:56, 30 Dec 2026.** Release 550 §7 answered, never repeat: Western Sydney's 18 fees, no amount wrong, nothing written. Ten six-month certificates (044818E, 042014B, 097591C, 095724M, 0101794, 088191E, 110873B, 096602B, 120236D, 054066B) keep their amount; the label goes from annual to whole course once a graduate certificate whole-course range exists (same decision as Sydney 023941J and 063747B). **HOLD 121442A at A$41,304:** six-month course, would show double.
 
 **00:25, 31 Dec 2026.** English shown too low, 19 courses (Monash 13, Sydney 6; list in my 00:25 mailbox entry). Trial rolled back: withdraw, then `admit_now_english_v1`, one transaction; stops only at `MAPPING_VERSION_NOT_QUALIFIED`. **Send by name, one step each, only on S1-Acceptance's PASS and with the university's English version on; never withdraw alone.** Sydney 063100G is among them.
+
+**00:57, 31 Dec 2026.** READY, waiting for S1-Acceptance: Victoria 115012G (course 4cb1f55e-7be4-40e9-b011-f7cb82a86081): withdraw 77d1699b (IELTS) and, on its word, e8ed6331 (PTE) and 375674da (Cambridge), evidence cce904d9, then `admit_now_english_v1` for the course, one transaction, expected IELTS 6.5 with 6.0 in all four. Sydney 063100G is off the list of low scores until its Layer 4 item is decided: 18 stay. The 38 passed fees wait for their settings (Bond, Western Sydney, Western Australia); eight Western Sydney courses hold a 2025 fee that must be replaced. **NEXT, after the 01:00 read-back:** compare every live English score at Victoria, Federation and Charles Sturt (the three with English on) with the score on the course's own page, and prepare each too low one the same way.
