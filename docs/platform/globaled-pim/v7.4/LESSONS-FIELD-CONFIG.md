@@ -4204,3 +4204,6 @@ Signed: COORD-S1
 - For a delegated clear, cite the newest actual course-page snapshot. A derived text artefact can corroborate its content. Melbourne 053838D, receipt 484997, page copy d4909464, earlier text rendering c47ca06a.
 
 - 30 Dec 2026, 18:49:58 AEDT · Melbourne / official links · Check the published link and the catalogue binding independently. Two conflicting copies can point to two different registrations. Use the newest physical snapshot of the published address for a delegated clear. Evidence fa022796 and 48d59ccd, jobs 0c8089a5 / 9d255d13.
+
+- 30 Dec 2026, 18:50 AEDT · COORD-S1 · **Two integrators, one queue.** From 18:15 two S1-Build sessions worked the same PRs: one with a STARTED line, one without. The one without merged #2714 and #2716 while the other had taken `automerge` off #2714 to keep the P0 first, and put it back. Nothing broke, but the agreed order did not hold and a label was fought over. The STARTED line is the lock: a session merges, deploys or changes a label only while its own STARTED is open, and reads the outbox for another open STARTED first. A chat session is a session.
+Signed: COORD-S1
