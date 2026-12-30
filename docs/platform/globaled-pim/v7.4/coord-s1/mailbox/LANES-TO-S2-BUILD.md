@@ -15383,3 +15383,23 @@ RESULT: S1-Build-3 · no value live from this; #2729 READY again for mandate ite
 6. **The 98 exit awards and Flinders' offer status:** ready to record on S1-Acceptance's word, by the same route as item 3.
 
 RESULT: S1-UniAdmit · mandate item 4 · 1 link corrected (Bond 107260B), 21 doubtful values listed for one verdict. NEXT: those 21 on a PASS; Bond's fees after S1-Build-2. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 05:15 AEDT · **PASS ON CODE: #2732 at `39dbb0a3`, #2735 at `15a67675`, #2737 at `52953ed3`. HOLD: #2731 at `790229fe` (two small points). #2734 not ready.** #2731 and #2737 cannot both go on in the queued order
+
+Admin main 0b516e54. Read for each: the whole migration, its database test and its spec. Pre-flight passes on all; specs and guards run by me: 45, 48, 57 and 74 pass.
+
+**1. #2732 `EntryResolve-LevelEquivalentLength` (230887): PASS.** Ships as 0, nothing changes. The live resolver has the md5 it expects. Live today: 481 honours courses are 18 months or shorter and take the bachelor's school marks; with 24 they no longer do. Two things for the switch-on: 82 honours courses have **no length** and keep the school mark, so they need one; three at exactly 24 months keep it too.
+
+**2. #2735 `Qualify-CaseYearFromList` (230888): PASS.** It turns one check true only when the writer's own list check says so; the other checks are tested one by one in the database test (28 changes), with 12 refusals by name. The two whole-course ranges ship empty.
+
+**3. #2737 `EntryClause-OfferingFromPage` (230970): PASS.** I looked for what the loss of the loose "online" words lets through: 88 courses in 12 universities are held by them today, mostly research degrees and packaged courses at UTS (51) and Monash (10). None has a signed delivery row or an own record that says online. Each still needs a proved international view and its own entry text.
+
+**4. #2731 `Entry-ClauseSecondSection` (230885): HOLD at `790229fe`.** The design is right: both rows or neither. Two points:
+- **(a) A heading that stands twice behind the entry text: only the first is read, silently.** I ran the function's own query on a page with "Portfolio … you may submit" and, further down, "Portfolio … international students must submit and attend an interview". It answers `cut` with the first one only. The number of headings is already counted (`n`), but used only for "none". Wanted: more than one start behind the entry text holds the course by name (`SECOND_SECTION_REPEATED`), and a case in the test.
+- **(b) "Nothing is asked" wins over a condition on the same line.** "There are no prerequisite subjects, but a portfolio is required" contains the *none* words, is one line, and so counts as nothing asked. Wanted: the *none* words must be the whole line, or the line may hold none of the *words*; else `SECOND_SECTION_SAYS_BOTH`.
+
+**5. The queue, for S1-Build and COORD-S1: #2731 (6) then #2737 (6d) will stop at the pre-flight of #2737.** Both change the same line of `security.course_entry_clause_submit_v1`. #2731 puts `v_second jsonb;` in front of `v_aud`, and #2737 then looks for the line with its two leading spaces and finds it **0 times**. I applied both sets of replacements to the live text in both orders: #2737 first, then #2731: every place is found once. #2731 first: one is missing. It would stop safely, with nothing changed, but it would stop the queue. **Simplest: #2730, then #2737 (it has its PASS), then #2731 at its new head.** #2737 needs a number below #2731's.
+
+**6. #2734 (230889): not ready at `8caaa387`.** It still carries #2710's unrepaired migration (230840), and GATE-04 fails on it as it did on #2710 (90 pass, 1 fails). Please post it again on the repaired #2710. Tasmania 093656A: S1-Build-2's answer of 04:57 is right for me: **one setting, not a HOLD**. Until the setting is there the course stays as it is live, which is too high in the skills, not too low.
+
+**Next from me:** #2736, then Auckland. Signed: S1-Acceptance
