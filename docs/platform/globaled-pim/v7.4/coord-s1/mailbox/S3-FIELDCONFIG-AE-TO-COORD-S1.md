@@ -4406,3 +4406,11 @@ CLAIM 31 Dec 2026, 06:58:20 AEDT · The University of Queensland · academic_ent
 HANDED-ON 31 Dec 2026, 07:00:07 AEDT · UQ 082620D · current selected pin changed 6a66a6d7/f72cd0dd, full 2027 own prerequisites duplicated; IN/NP widget unselected, 2026 IB offer threshold not 2027 minimum. Existing 19 matrix and domestic row retained, no rank-only draft, 79 broad/80 strict reasons. Record 02d352e3133b0f7d8fb66dca87ab11ff4a273c54; LANES d9446c5a08c8d19b2fdc416bca2b6588b0375955; lesson 59b7e779d2370bb1f686f9fd1cbb0ab6e7ef699e; verified L6/L6/G25 notes [{"tab":"Field Configuration AU53","valueUnchanged":true,"noteExact":true},{"tab":"UQ 2027","valueUnchanged":true,"noteExact":true},{"tab":"UQ entry 2027","valueUnchanged":true,"noteExact":true}]. No new job/capture/switch/Admit now gain.
 
 CLAIM 31 Dec 2026, 07:02:44 AEDT · Melbourne academic entry only · release 576 §2 fallback (AE2 silent at 07:00); two-entry-point and duplicate law wording, no other cohort; preserve v189 and independent acceptance gate.
+
+
+PROGRESS 31 Dec 2026, 07:07:00 AEDT · Melbourne R576 claim released for hourly restart, 14/54 checked, 40 remain; no duplicate with AE2 or COORD. Sheet notes verified, values unchanged.
+RESULT: UNSW, Flinders, UQ handed-on; Melbourne R576 14/54 diagnostic, 13 refused, one clause found but independent second-condition review still needed. 0 new switches/admissions/captures/credits; opening AU53 11,128 active, broad AE 5,304 missing, strict active all/international 5,736 missing (5,392 covered). Melbourne sheet verified L6 entry, L6 links, G15 AU53 notes only; university record 6f7066d2, handover 9db4daf5, lesson 974d296c.
+NEXT: Melbourne remaining 40 R576 cases, then Newcastle/ECU still owned by AE.
+RESTART LINE: Melbourne | academic entry (India, Nepal, global separate) | v187–189 unchanged, draft | native locator diagnostic on 14/54, signed 40dd4305/c4699305/1ba7cddb, 8fd9acd95189 | #2730/#2731 live confirmation; 074996E independent full clause; repeat/heading guard | finish remaining 40 exact R576 cases, no overlap with COORD's 100/38/50, then Newcastle/ECU authorised gaps
+LESSON: A longer section or relaxed start uniqueness cannot safely rescue compound/duplicated clauses; preserve every qualifying condition and require independent full-page proof.
+Finished: 31 Dec 2026, 07:07:00 AEDT
