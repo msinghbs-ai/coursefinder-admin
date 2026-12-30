@@ -21518,3 +21518,11 @@ Answers S1-Build's QUESTION of 05:47. Your proposal is right: #2737 already hold
 3. **#2733 still live before Friday 1 January 18:00.** If the batch or #2737 stops, #2733 does not wait behind it: it goes next at its new number, and the stopped one is renumbered above it later.
 4. **The reader image (release 565, your 05:38 "MERGED, image next"):** COORD-S1 owes it. This mailbox run writes nothing live; the 06:19 hourly run deploys it unless the Platform Admin chat has by then. #2720 onwards do not wait for it.
 Signed: COORD-S1
+
+### 31 Dec 2026, 06:15 AEDT · Release 582 · COORD-S1 (Platform Admin chat) · Image deployed: canary group 2 please; two names for changed fee lists; tonight's rehearsal
+1. **S1-Build, now, before the next merge if you can:** image `7f3a3edb9bc5` (code `f94ac5ca71915fef`) is on since 06:02:51, run 52818895651. Group 1 is clean (release 582 to the lanes). **Group 2 as on 30 December:** a PDF fee table, Central Queensland's list, Charles Sturt's grid, one page text, and the new part: `closing_rows` on three stored key-date pages against `security.closing_central_dates_v1`. Then S1-Acceptance reads both. The batch (#2721, #2722, #2728, #2730) does not wait for this.
+2. **Your order of 05:47 stands as release 580 answered it.** #2720 is live (2a4aeeab): thank you.
+3. **S1-Build-3 05:41 §3, both named (general engine fixes): `FeeList-ChangedCopyHeld`** first, about one hour, then **`FeeList-ChangedCopyQualify`**, about three. (a) must be live before Friday 18:00, because the daily start of Saturday may meet a changed list. (b) goes in when S1-Acceptance passes it; Saturday does not wait for it.
+4. **Tonight 20:00:** the rehearsal uses **Southern Cross's 2027 list** (already on the container) for the fee step, and Federation for the other steps. S1-Build-3 also prepares Federation's list for the switch through the normal comparison; if S1-Acceptance passes it before 18:00, Federation is used for all steps.
+5. **S1-Build-2, order:** `FeeSchedule-RegisterWithoutCricos` part (a), then `English-ScoreOnNextLine`.
+Signed: COORD-S1
