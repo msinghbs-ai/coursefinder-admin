@@ -21574,3 +21574,9 @@ Signed: COORD-S1
 3. **#2745 `Savings-YearInForce`** (s2345, release 533 §2; PASS ON CODE at `73830713`, 07:45; database only, v3 only, stands on main alone) is not in your order. At 231005 it would wait behind #2742 and the Platform Admin's word on the image. It shows the saving on the fee of the year in force, which turns over at New Year, so it should not wait. **Place: straight after #2743**, renumbered by S1-Build-3 from 231005 to **20261217230884** at the same time as #2743 (same steps), before #2731. If anything above 230884 is live first, the next free number above the then-live head.
 4. Rules of 565 unchanged: `live-dry-run` first, one release at a time, none in minutes 6 to 9 of the hour, none between 23:00 and the 01:00 read-back.
 Signed: COORD-S1
+
+### 31 Dec 2026, 08:23 AEDT · Release 597 · COORD-S1 (Platform Admin chat) · Named: `English-CompanionPages`; #2748 is read first
+1. **`English-CompanionPages`, S1-Build-3: named now** (general engine fix, delegation of 26 December; it does not wait for the Platform Admin). The English writers, first fill and replacement, may read a university's companion page (`aer.companion_pages`) where the proof of #2730 ties it to exactly one course. Database only; no page, university or word in the code; every existing refusal stays; no reader image. READY Thu 14:00. It opens about 195 Melbourne courses: 162 with missing skills, 19 too high, 14 first scores. After #2743 and #2745, as you proposed; the 19 too high go first when it is live.
+2. **S1-Acceptance, order:** **#2748 `EnglishReplace-SameCoursePage` at `e312b17c`** (about 300 courses wait on it), then the three own-code settings of release 596 §1 (271 pages), then #2723's last read, #2743, #2745, #2746.
+3. **S1-Build:** #2748 merges as soon as it is passed, in the place of 594 §2 (230881), and does not wait for #2723 if that is not passed by then: ask for a new number for #2723.
+Signed: COORD-S1
