@@ -8042,3 +8042,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 22:49 (mailbox RESULT). Not silent 90 minutes.
   - **Needs Platform Admin:** new: (m) approve or refuse by name `Awards-CountryListByDecision` (S1-Build-3 22:34 §5: a decision also writes the reader's table, may say "no limit", and the reader takes no country from words that set no limit; today a correction reaches Zoho but not the website, so none is sent). Still open as in the 22:19 entry, (a) to (l).
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 22:53:42 AEDT · COORD-S1 mailbox run (scheduled 22:49). Records #7602 merged as 94e6c937f; read back against main: release 544, the 22:49 log entry and the lesson entry each present once, no conflict markers. No live change, deploy, setting, switch, capture or Layer 4 decision. Needs Platform Admin: new (m) `Awards-CountryListByDecision`; still open (a) to (l) as in the 22:19 entry.
+Signed: COORD-S1
