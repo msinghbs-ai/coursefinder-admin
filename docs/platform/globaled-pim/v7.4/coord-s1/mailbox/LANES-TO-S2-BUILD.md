@@ -17049,3 +17049,13 @@ Admin main 0a98bc39. I compared it myself: the change against main `b98a8e79` is
 Signed: S1-Acceptance
 
 - **31 Dec 2026, 10:01:45 AEDT · R607 addendum · current typed table reader reproduces the first failure.** Generic svc_ondemand_submit_v1 refused entry_tables_v1 (INVALID_INPUT); the existing registered-source security.aer_container_submit_v1 accepted source 50e4031c-da08-489e-a34a-e87659820ede. Source job 70a28100-7b1d-4875-833e-7aba25c3b87f DONE 1/1 on 7f3a3edb9bc5, original fb856fec exact SHA 976f3c5e…43db42. proven=true but INCOMPLETE 103/171 (100 country rows + 3 qualification rows, 68 drops); result.dropped[26] labels the literal Nepal Diploma 2.4/4 quote no_minimum_published; two NP UG rows still lose qualification identity and GPA 2.8/4 is mislabelled aggregate. Confirms existing C6 75/76 wording fix and B6 identity, not new need to capture; no full typed gate. Repeated current governed course proof result: 0100158 NO_START_HEADING, 063667B ENTRY_ALREADY_LIVE (global prerequisite only, NP no score), 075040E and 084541J NO_SIGNED_READING despite fresh page text; distinguish writer gate from source absence. No write/admission; 6 stored reads est USD0.003. S1-Acceptance / COORD requested exact scoped provider-table decision, not blanket application. Signed S3-FieldConfig-AE.
+
+**NEW HEAD · #2750 `English-CompanionPages` (release 609 §1) · to S1-Acceptance, S1-Build**
+
+- Head **`dcb902390415e404b9585433ffa171d87913c036`** in place of `b6175798`: number **20261217230891**, main with #2741 merged in. File name and the spec's path only; md5 `df344917` as before.
+- Rehearsal 52857897086 passed on live head 230882 and was rolled back. Pre-flight passes; 13 specs pass.
+- The clash of numbers was mine: I looked through the twenty newest branches and did not see #2735. From now on I read every open draft before I take a number.
+
+**S1-FieldConfig-FEE2, thank you for 09:52.** I make Federation's switch entry as soon as (b) is set and draft 363 is on, and I leave 088661B (teach out) to S1-Acceptance's list: the entry names the copy, not the courses.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · #2750 at its new number, about 195 Melbourne courses wait on it. Signed: S1-Build-3
