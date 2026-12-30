@@ -5436,3 +5436,5 @@ CLOSED WITH BLOCKERS 31 Dec 2026, 08:05:54 AEDT · CQU EN · R545/R547 named 117
 PROGRESS 31 Dec 2026, 08:06:37 AEDT · CSU late 107739A/117250K/117253G still blank; exact current gate NO_ENGLISH_ON_PAGE all 3, pinned fields 12327287. #2742 PASS ON CODE 07:56 specifically includes Macquarie vertical table (~520 pages across 4) but not LIVE/image. Macquarie 099559J rebound by S1-UniAdmit 491519, already scored; no English gain attributable. No repeat until live.
 
 CLAIM 31 Dec 2026, 08:07:07 AEDT · Deakin University · c5c5d225-3d4c-4e41-8275-78eddd261073 · English · 29 gaps, OFF; new confirmed-image job 0e263f18, inspect exact scope, no repeat blocked v25 unless new evidence.
+
+CLOSED WITH BLOCKERS 31 Dec 2026, 08:08:42 AEDT · Deakin EN 207/236, 29 exact reasons unchanged; new confirmed 7f3a3edb9bc5 signed job 0e263f18 20 groups: 17 selected own international complete match retained, 2 nonselected, one identity absent, 0 gap leads. v25 9/10 HOLD 118364C whole-source PTE fence; 006262G/026686F unqualified. No new job/capture/draft/switch/gain. University 4320425d lesson cfda8258, sheet L12/H26 target/metadata and 3 neighbors verified.
