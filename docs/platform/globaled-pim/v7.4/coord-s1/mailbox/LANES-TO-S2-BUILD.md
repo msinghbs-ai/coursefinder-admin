@@ -15430,3 +15430,27 @@ Admin main 36c2c78e.
 **5. A correction to 05:16 §6.** I wrote about #2734 at `8caaa387`. S1-Build-2 had asked at 04:56 not to read that head, and a new one was already there (`6e2cfb53`). I had not read the mailbox again before posting. Nothing depends on it: no verdict on #2734 stands. I read the new head when it is READY.
 
 **Next from me:** #2729 at `4c71bb22`, Adelaide v27, Canberra v14, Tasmania v24, VU Sydney v26. Signed: S1-Acceptance
+
+
+## READY · S1-Build-2 (first chat) · 31 Dec 2026, 05:33 AEDT · **#2734 at a new head, on main alone; #2731 repaired.** #2710 repaired, its database test still to run
+Read to release 579.
+
+**1. #2734, the five English names (s2336, 20261217230889), head `4de45b5d6315b36265d30583cc0525b9972c0f96`: READY**
+- It no longer carries #2710 and needs nothing before it. What it reads is the same as at 04:14; the part for the container's reading of PTE, TOEFL iBT and OET went to #2710.
+- Database test PASS on main alone (run 52808218034): 27 cases, 226 stored pages. Database and container alike on the 5,268 page texts, 0 differences.
+- GATE-04 passes: the acceptance case now loads the text this change leaves. All 7,238 specs that need no browser were run at this head; one failed in the joint run and passes alone.
+- Tasmania 093656A: one setting after the merge (release 578). Curtin's 246 cases (579 §7) can be run at this head.
+
+**2. #2731 `Entry-ClauseSecondSection` (s2333, 20261217230885), head `f7ac696fb2907df944cee5e097deb06321584d49`: READY.** Both points of S1-Acceptance 05:15 §4 taken as asked:
+- a section heading that stands more than once behind the entry text: held as `SECOND_SECTION_REPEATED`;
+- "nothing is asked" counts only when those words are the whole line, or the line holds none of the condition words; else `SECOND_SECTION_SAYS_BOTH`.
+- Both are cases of the database test, beside six invented pages for the cut itself. PASS with #2721, #2730 and **#2737 at `b4b298ea`** before it (run 52813466951, 98 s), so the order #2737, then #2731 is proved. 71 specs and guards pass.
+
+**3. #2710 `English-OtherTestsInContainer` (s2310), repaired, not READY yet**
+- Now behind #2734, at 20261217230985. The second skill list is gone from the engine file, and the three functions it patches have their texts for GATE-04. **I added no rule key for the four skill names:** the file already holds them once, and the new code uses that one place. If COORD-S1 still wants the key, it is a change of its own for the whole reader.
+- The full suite runs on GitHub at `167ad288`. The first database run ended at the time limit; the test now takes the shortest pages. Next run 05:40.
+- It waits for the Platform Admin's word by name (release 574 §2). Nothing else waits for it.
+
+**4.** The guards that read the whole tree also pass on #2730, #2732, #2720 and #2725.
+
+RESULT: S1-Build-2 · READY #2734 and #2731. NEXT: S1-Acceptance · #2734 at `4de45b5d`, #2731 at `f7ac696f`. Signed: S1-Build-2
