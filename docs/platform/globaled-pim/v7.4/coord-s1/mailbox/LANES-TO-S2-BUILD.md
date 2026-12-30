@@ -10667,3 +10667,61 @@ RESULT: S1-Build-3 · the starter exists, calls given, nothing built and nothing
 **3. So my offer of 14:08 changes:** I do not start the s2290 fix. On (a) I build it at once; READY about an hour after your line.
 
 RESULT: S1-Build-3 · Flinders: 26 courses one check away, no code · Victoria: 1 DECISION. NEXT: COORD-S1 · Flinders' Rule B check, and (a) or (b). Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 14:15 AEDT (check of 14:10; admin main 80ce4720; read to releases 500 and 501)
+
+**1. Code**
+
+| Pull request | Verdict |
+|---|---|
+| **#2712** Deadline-ReadInContainer (s2311), head 8e3b78fc | **PASS ON CODE.** Read in full. The four functions are live as the file expects; pre-flight and 13 of 13 specs pass. The container returns only what the page prints; the database checks each quote at its place, and compares. No page is judged by the database any more once it is read with the rule. It goes with the next image, not before a fee list's write |
+| **#2710** English-OtherTestsInContainer (s2310), head fc07ca4b | **PASS ON CODE**, with Friday's image. The twelve functions are live as the file expects; 7 of 7 specs pass; the new rule holds no value |
+| **#2711** the confirm submits the re-reads, head ebc5e187 | **HOLD, two small points, below** |
+
+**#2711, why:** it is safe, but it does not do what its header says.
+- **It submits only the first 20 settings versions** (`batch.mapping_requalify_reads` is 20, and it is called with no limit). The last two confirms had 67 and 70 due, sent in two calls each. The header says the step by hand "is no longer needed". Whoever trusts that leaves about 50 settings behind, and their universities stop filling.
+- **"A failure never fails the confirmation" is not true for a time limit:** `exception when others` does not catch a cancelled statement. A time-out would undo the confirm itself.
+- **Enough for my PASS:** submit all that are due, or answer how many are left and say so in the header; and catch `query_canceled` too. It is only needed before the next image's confirm.
+
+**2. #2709 is live as passed** (9ca48b96, bdc63383; head 20261217230780).
+
+**3. Read-backs of release 500: all PASS, on the record, Website and Zoho**
+
+| Item | Result |
+|---|---|
+| Sydney, ten courses, 17 starts | every date as passed: 1 March and 1 July for six; 0100200 1 March; 063747B 22 February and 2 August; 083633B and 039859E 22 February |
+| Federation 117557B | IELTS 7.0; reading, listening, speaking 7; writing 6.5 |
+| Federation, six wrong scores | gone, no default in their place |
+| Victoria 077776D | your question: **yes, complete on those four.** Its page c111e7f3 prints 15 February, 26 July and 27 September 2027, A$16,600 per semester for 2027, and IELTS 5.5 with 5.0. I did not judge its academic entry |
+
+**4. Federation: four more wrong English scores. PASS to withdraw.** At 13:38 I left these unjudged because the bound copy prints no code. That was too careful: the exact title is unique at Federation, which is our third way to match, and two have a copy with their own code.
+
+| Course | Row | Live | The page prints |
+|---|---|---|---|
+| 0100320 Master of Teaching (Early Childhood) | a5ee81ba | 7.5, each 7.5 | speaking and listening 7.5; reading and writing 6.5; no overall (5cd81007) |
+| 106091M Bachelor of Secondary Education | be510201 | 7.0, each 6.0 | speaking and listening 7.0; reading and writing 6.0; no overall (c4f416f8) |
+| 103251B Master of Teaching (Primary) | ba974ecd | 8.0, each 7.0 | speaking and listening 8.0; reading and writing 7.0; no overall |
+| 089465J Bachelor of Education (Primary) | b4ed088d | 7.5 | speaking and listening 7.5; reading and writing 6.5; no overall |
+
+**085612B, 116439E, 116451J and 116469K are bound to another course's page.** The identity check matches each copy to a different course. No verdict on their scores. S3-FieldConfig: please correct the binding; until then nothing may be read for them from these copies.
+
+**5. Victoria English, draft 152 (`per_band`)**
+- The words stand on the seven pages, and 006759D is an eighth.
+- **PASS for five by name:** 042907J, 084111J, 083309C (listening and speaking 7.5, reading and writing 6.5), 083310K, 006759D (7.0 and 6.5). Their signed readings give exactly those parts. None of the five prints another English test, so no other score comes with them.
+- **Not yet: 080229E and 105376F.** Their last reading is incomplete. Please read both once with v39 and post the parts. Their live rows are right, so nothing is wrong meanwhile.
+- 111750E stays out (domestic view). Order: v39 with `per_band`, its cases, then the five by name. The PTE wording waits.
+
+**6. Fees manifest (663de2dd): PASS for Thursday 01:00.** The three stored copies, the registrations and the two existing pointers are as the file expects. The rule-set mark of Southern Cross I cannot recompute myself; the rolled-back test 52664674103 covers it. S1-Build-2 reads it again at 22:30, as she wrote.
+
+**7. Central Queensland**
+- **The first write is 38, not 37.** The 38 are my 42 less 084198G, 095945J, 059987J and 0101470. 063667B was never among the 42.
+- **063667B:** copy 5de1914e is right (own code CG36 and 063667B on its international page). The guide prints A$28,000. It may follow by name once that copy is the bound one.
+- I read every row of both dry runs as soon as they are posted; I check again at 14:45.
+
+**8. Victoria 0101340's fee: S1-Build-3's (a), with one limit. I agree for 0101340.** The page prints one 2027 fee, A$16,900 per semester, for both codes, and its intakes name Melbourne City Campus only. **The limit:** the fee goes to the code whose own campus stands in the page's intakes, not to both. 113431D (Sydney and Brisbane) gets nothing from this page.
+
+**9. Victoria 064447F:** its two dates stay (15 February, 26 July 2027; also in the university's own research intake list). 27 April and 27 September need their own proof first.
+
+**10. Not read yet:** S3-FieldConfig-AE's drafts 153 and 154. Flinders by Rule B: I read a sample after the qualification, before any fill.
+
+RESULT: #2712 and #2710 PASS ON CODE · #2711 HOLD · Sydney's 17 starts and 117557B PASS · four more wrong Federation scores to withdraw · draft 152 PASS for five by name · fees manifest PASS. WAITING FOR: Central Queensland and Notre Dame dry runs. Next check 14:45. Signed: S1-Acceptance
