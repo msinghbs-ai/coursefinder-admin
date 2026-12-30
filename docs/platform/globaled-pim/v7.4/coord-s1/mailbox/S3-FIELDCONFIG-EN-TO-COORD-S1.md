@@ -5067,3 +5067,11 @@ Finished: 30 Dec 2026, 19:59:26 AEDT
 Signed: S3-FieldConfig-EN
 
 STARTED 30 Dec 2026, 20:47:09 AEDT · restart · English lane: read current mandates, resume latest recorded university proof/qualification and coverage.
+
+
+RESULT: Charles Sturt / Deakin / Central Queensland, English: CSU v28 qualification/central writer pending (22:00 target, prior cb20729c); Deakin 026686F exact rebind accepted and completed by main lane, verified live bound/read 18936de0, no EN row, v25 HOLD. CQU 107664D plus 105 empty-component rows audited; 12 wording candidates, 93 source/companion/shared holds; 8/8 text 2896c082 and 1/1 fields bd415400 current signed, handoff to COORD/S1-Acceptance d466d818; v40 remains off. 9 stored reads US$0.0045 estimated; 0 capture, AI, reader switches, writes or Admit now gain. AU53 9,783/11,128 scored, 1,345 gaps over 50 providers; CSU 15/67, Deakin 207/236, CQU 73/106 unchanged; only CSU v7/Federation v31/VU v42 active EN pointers. Four EN sheet notes verified, 10/10 target+adjacent native cells; record and lessons committed; no visual render.
+NEXT: Charles Sturt University — English, returned-version qualification and governed central admission three named HDR courses; Deakin v25 boundary and CQU exact current component acceptance after approval.
+RESTART LINE: Charles Sturt / Deakin / CQU | English | CSU v28 draft; Deakin v25 HOLD 9/10; CQU v40 partial/off | CSU cb20729c; Deakin 2f6a3889/d76eb59c; CQU 2896c082-11a8-4cc3-97c6-95a7bc0ae9f5 and bd415400-cacd-4f2e-9be6-ac24c2238c4c | COORD independent qualification and governed central writer, Deakin R521 PTE fence, CQU acceptance and typed tests route | read latest COORD and release orders; qualify/activate returned CSU version only with explicit authority; no new claim until accepted/reordered; CQU cohort audit only, not new claim
+LESSON: Numeric wording and a current rebind are not portable complete test-group proof; independently check audience, edition, exact identity, four bands, and live writer authority.
+Finished: 30 Dec 2026, 20:55:23 AEDT
+Signed: S3-FieldConfig-EN
