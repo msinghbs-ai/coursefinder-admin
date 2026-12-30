@@ -4086,3 +4086,19 @@ Fields job 95a3073c-8784-4870-8e2a-07f447244200; 111882D d10b2a66-0f6f-4109-9d60
 Draft v56: 32 named courses ready, 22 refused. The International Course Guide 2027 (`e47a7b8b`) prints IELTS with each band by course, and is the source to use for this university. Full list, tests and 36 law courses that show the general line: [`../coord-s1/2026-12-30/EN2-FLINDERS-ENGLISH.md`](../coord-s1/2026-12-30/EN2-FLINDERS-ENGLISH.md).
 
 - 31 Dec 2026, 01:42 AEDT · S1-FieldConfig-EN2 · English draft **v57: the 2027 guide row as quote for ten courses, same 32 courses and scores as v56. 7 can be filled by the policy route, 11 wait for a quote that names a column.** Not switched on. File: `coord-s1/2026-12-31/EN2-POLICY-BLOCKS.md`.
+
+
+### 31 Dec 2026, 06:00:10 AEDT · English receipt delta
+
+31 Dec 2026, 06:00:10 AEDT · EN Flinders 422/477 scored, 55 gaps (previous 54 + 077361E Graduate Diploma Engineering Science). Exact 5 English rows withdrawn by S1-UniAdmit receipts 490932–936, all read back withdrawn, no active overall; S1-Acceptance 05:18 exit-only not open for applications, Layer4 961 pending. Selected own 32e9b224, course UUID b98e6849. No new application score, no archive by EN. Keep 54 prior reasons; v57 EN2 held, no replay/replacement. 0 gain by EN. Lesson: exit-only policy rows excluded, not a missing-score chase.
+
+| Receipt | Withdrawn row UUID | Before test overall |
+|---|---|---|
+| 490932 | 21f165ef-3494-4a60-b08e-73bf895f7e87 | 50 |
+| 490933 | 35476e2c-420a-4004-ae51-a9a268c63038 | 6 |
+| 490934 | 3dee3993-fab7-4e49-b69c-43c6f2346e74 | 105 |
+| 490935 | 3f4d6738-fdf6-44a7-809e-83f1f6a9d7d5 | 72 |
+| 490936 | 562ba2df-26b0-4bf6-8c09-e54bd1dfb3d6 | 300 |
+
+BLOCKER · Flinders · English · 077361E · layer4 · 490932–490936, item 961 · Layer4 / COORD · no application (independent 05:18); do not replace policy or lifecycle state by hand. Other 54 current codes already in reason ledger.
+
