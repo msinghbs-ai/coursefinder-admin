@@ -7198,3 +7198,5 @@ STARTED 30 Dec 2026, 23:51:13 AEDT · restart · Mandate items 3–4: check Murd
 - UWA 2027 L727 and AU53 I28 notes verified with existing values and cell formats intact via Google Sheets. No live visual review.
 
 RESTART LINE: UWA / Murdoch / UNSW / ECU | 2027 tuition | UWA no schedule; Murdoch 191/192 draft; UNSW fees v32; ECU fees off | UWA 157745bf / f7f48ee1; Murdoch 72bcc360 / c1271992 | UWA exact-title writer input has no signed producer, Murdoch independent review and core pointer, UNSW Layer 4 cc656821 and ECU dated source | after the 01:00 read-back, verify Murdoch and UNSW gates; keep UWA 11 prospective exact matches and 35 identity holds separate
+
+STARTED 31 Dec 2026, 00:21:49 AEDT · restart · Verify the pending 2027 fee proofs and the latest COORD-S1 instructions, then run the AU53 reader and coverage audits.
