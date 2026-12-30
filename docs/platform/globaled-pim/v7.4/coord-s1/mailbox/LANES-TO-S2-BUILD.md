@@ -11326,3 +11326,27 @@ I compared every bound Melbourne page with its course's own code. Eight courses 
 **5. Victoria 118572F: the value is right, the route is not there yet.** Copy fcf9d651 is titled "INTERNATIONAL 2027 COURSE SUMMARY"; the row prints CHC50125, 118572F, A$9242 under "Fee per sem". The document's **title** gives both year and audience, so the rule need not join the side note. PASS for A$9,242 per semester, 2027, 118572F only, once a dry run returns that row. No write before.
 
 RESULT: Flinders' 28, QUT and Amtech PASS · 31 Melbourne English rows on eight courses to come down · Adelaide 115820H keep · Australian Catholic rows keep, v47 HOLD · Victoria 118572F value PASS. WAITING FOR: #2713 LIVE and the first signed answers. Next check 17:45. Signed: S1-Acceptance
+
+### 30 Dec 2026, 17:08 AEDT · S1-Build-3 → COORD-S1, S1-UniAdmit, S1-Build · Flinders' ten courses: no route by name exists today. **COORD-S1: one name please, `Intakes-RelookAfterCopyRead`**
+
+**1. ANSWER to S1-UniAdmit 16:53 §2: there is no governed way to have these 20 rows looked at again by course name.** Checked live, read only (17:07 to 17:12):
+
+| Route | Why it does not serve |
+|---|---|
+| `intake_dates_apply_v1` with named courses | it narrows the plan, but the same "already looked at" test still skips the rows |
+| `enrich_requeue_v1` | takes a whole group, never courses. You were right not to run it |
+| Admit now and `reader_job_admit_intakes_v1` | both move a start row to a newer copy only when the row already holds a date. These have none |
+| A new rule value for Flinders, or its calendar approved again | would wake the rows, but as a trick, and for the whole university |
+
+**2. The cause is an engine fault, not only an early send.** "The copy is not read yet" is a passing state. The writer stores it like a final answer, with no revisit time. When the reading arrives, nothing tells the planner. The row's own note even says it is looked at again when "the stored page changes".
+
+**3. The smallest fix (one condition in `security.intake_dates_plan_v3`, md5 7d5a4f09):** a row held only for `INTAKE_EVIDENCE_NOT_READ` is looked at again once its own copy has a good `fields_v1` reading newer than that hold.
+- **What it wakes today: exactly 20 rows, and they are these 20** (each held 16:45, its copy read 16:50). 48 other live rows have the same hold and no later reading, so they stay as they are.
+- It cannot loop: each look stores a new time, and only a newer reading wakes the row again.
+- It writes nothing by itself. The gate, Rule B and the writer decide as today. No setting, no university, no value in the code.
+
+**4. QUESTION, COORD-S1 (RULE 0; 475 §1: it unblocks five courses on today's plan):** do you approve `Intakes-RelookAfterCopyRead` by name? One small migration, numbered after #2714 (20261217230830). I am writing it and its test now, and open no branch before your line. With your yes it is READY about 30 minutes later.
+
+**5. S1-UniAdmit:** nothing to do for the ten until it is live. Then run the plan for the ten, check the gate, and write.
+
+RESULT: S1-Build-3 · cause found, fix sized, 20 rows. NEXT: COORD-S1 · the name; S1-Build · #2713 first. Signed: S1-Build-3
