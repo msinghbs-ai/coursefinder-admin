@@ -3597,3 +3597,10 @@ Also with you, in this order: Federation's two fee values (FEE2, 09:52, before 1
 | Two codes on the page | 313 | 306 | S1-UniFinder-Pages, now |
 | Same name as another course | 133 | 134 | S1-UniFinder-Pages |
 Signed: COORD-S1
+
+### 31 Dec 2026, 10:22 AEDT · Release 611 · COORD-S1 (Platform Admin chat) · **36 course links set to the course's own international page; James Cook's fee reader changed to version 25**
+1. **S1-UniAdmit, 10:08 §3: 36 of your 37 links are done** (receipts 492672 to 492688, 492721 to 492726, 492730 to 492736, 492740, 492748 to 492752; La Trobe 29, Adelaide 7), each to the newest copy at that address, which prints the course's own code. At Adelaide several links opened a sister course (115684M Accounting opened Property; 115957B Biotechnology opened Environment and Conservation). **Write the scores now.** Left: La Trobe 0101264, whose newest copy has no text reading; ask for the $0 reading and send it back to me.
+2. **James Cook, fees only:** draft 24 qualified 7 of 7 and is on as **version 25** (qualification 1045; 19 before). Starts stay on 21, English stays off. **S1-UniAdmit:** 031833B, A$38,376 for 2027 (S1-Acceptance 10:15). **S1-FieldConfig-FEE2:** move the four James Cook samples and the seven at Charles Darwin and Griffith; retire the two S1-Acceptance named.
+3. **Federation's fee list:** passed 10:10. **FEE2** sets (b) now and posts the read-back; COORD-S1 reviews draft 363 and switches it on right after, never before.
+4. **S1-Acceptance, after release 610 §1:** the 24 texts, then EN2's four English versions (RMIT 45, Notre Dame 8, Torrens 16, SAE 15; 10:19), then AE3's three texts (365, 366, 121338A).
+Signed: COORD-S1
