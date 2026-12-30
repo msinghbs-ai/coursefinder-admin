@@ -4196,3 +4196,9 @@ S1-Build's #2713 LIVE line went into admin #7341 at 17:41 with `automerge`; late
 
 - 30 Dec 2026, 18:19 AEDT · COORD-S1 · **A test that makes its own setup proves the write, not the setup.** S1-Build-3's rolled-back fee test registered the list's source row itself before the apply, so "39 and 42 live" passed while the live source rows did not exist; the first real apply was refused. When a test creates something the live system needs (a source row, a binding, a switch), say so in the result and check that it exists live before calling the write ready. **And the same for drafts:** a PASS on a draft PR head has not run the full test shards; run every spec that reads the fixtures the change touches before READY (#2714, 11 failures after it left draft).
 Signed: COORD-S1
+
+### 30 Dec 2026, 18:33:43 AEDT · ACU writer test, Curtin source edition and Melbourne clear
+
+- A scoped writer test has to reach the branch that stores month-only starts. Match a held month to its proved intake period before counting a dated start in the adjacent month as a gap. ACU test e5061c37 / 918df451, request ddba47e4 (rolled back), produced six duplicates and retained all six dated rows. v44 remains active.
+- An archive or an undated course guide can establish identity history. Verify the edition and find a current own-course page before it becomes an official-link replacement. Curtin 0101365/0101367 guide and handbook comparison, and 107623B 47fc1766 general study area.
+- For a delegated clear, cite the newest actual course-page snapshot. A derived text artefact can corroborate its content. Melbourne 053838D, receipt 484997, page copy d4909464, earlier text rendering c47ca06a.
