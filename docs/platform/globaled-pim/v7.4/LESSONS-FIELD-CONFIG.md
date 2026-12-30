@@ -4630,3 +4630,7 @@ Signed: COORD-S1
 - 31 Dec 2026, 06:33:58 AEDT · Correction to the preceding UNSW receipt reference: live admin event read-back maps 085777C to 490965, 490966 and 490967 (COORD-S1), respectively 172551e6, 1a372744 and c8a35797. 490975–490977 are outside this course’s exact receipt set.
 
 - 31 Dec 2026, 06:54:10 AEDT · UNSW academic entry (R586 country-score sample, record 4f250bab23c4): 12 exact-source strict gaps, 12 country selectors but no IN/NP qualifying score or JSON rows, five separate qualification blocks with 2026 IB and no 2027 score edition. No usable provider key; qualification formula is not a minimum, and selector country names are not numeric values. Keep India/Nepal/global separate; obtain actual selected-country or course-bound 2027 matrix source before any narrow country_rows draft; no generic replay, switch or admission. S1-Acceptance handover ce3ef8753e93.
+
+
+- 31 Dec 2026, 06:55:12 AEDT · Swinburne · 2027 fee and intake evidence: 0101744's selected November copy only prints the 2026 fee. Two December copies return A$17,570 annual and Hawthorn starts 1 March and 2 August 2027, while the November control returns no 2027 values (job 2983b2dc). Check newer stored copies first, and match the job build to Pilot's confirmed pointer before treating the result as ready to bind or admit.
+
