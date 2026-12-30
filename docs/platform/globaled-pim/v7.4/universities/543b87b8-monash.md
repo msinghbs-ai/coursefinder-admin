@@ -1343,3 +1343,5 @@ Fresh broad 330/530 held, 200 gaps; strict active all/international 288/530 held
 | 121160M | 2e76b492-9b26-4831-af1f-3e4baaa6a060 | 93375be9-5240-40be-8784-de459637112d |
 | 121161K | b6e8300f-155d-4725-b2b0-2022ff5d94b4 | d44bed23-2bb0-4f9f-b339-1a4fa69b06ca |
 | 121272C | c371db79-97cb-4541-ae27-35c9f349255e | 8b7d2069-6b93-4c11-ad71-5f96b2935224 |
+
+31 Dec 2026, 01:06:11 AEDT · Addendum: all 47 current fields_v1 build 8fd9acd95189 same-hash 47/47 exact singleton CRICOS and international_view=true; 47/47 full texts contain the two distinct best-four academic subjects/official completion conditions. s2269 course_country_rows below-mode only preserves label/score, repeated note is skipped, country required. No Monash active key and no signed country op answers on these copies; existing provider-matrix entry_tables_v1 does not prove course applicability. No safe C6 draft that discards the conditions. Rule 0 owner handoff fd9397ec; no claim of activation or admission. 
