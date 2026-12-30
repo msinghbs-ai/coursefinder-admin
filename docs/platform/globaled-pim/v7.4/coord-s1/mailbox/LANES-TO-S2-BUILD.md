@@ -12882,3 +12882,31 @@ Whole CQU active English: 169 rows (72 IELTS/61 PTE/36 TOEFL), 105 empty-compone
 - 108749B TOEFL_IBT ec7d3362-8a26-4a33-9143-636c585d8dd2 / da78f4e9-657c-49fc-98a1-a113ca9e3ba0
 075085C/081701M/107664D IELTS min5.5 each subset and PTE min46; 077816A/108749B PTE54 all four46, iBT75 all four17; 097512G PTE54 min46, TOEFL75 min17 but edition not explicit, so no iBT assumption. Current fields d282db97 show audience=false on 075085C, 081701M, 077816A; true on 108749B, 097512G and current 107664D. Raw IELTS null on four, min null on two; no 5 passing complete cases. Negative controls 017006K/091931C multi-code EAP page different thresholds, no components; 102338C own nursing page no numeric ELP clause, do not use generic scores. Remaining 93 rows on 53 courses: shared EAP (2 rows) or no explicit numeric test component clause in selected signed text (91 rows); source/companion scope review, not university-wide no-source. Exact row groups in university record. CQU v40 stays partial draft/off. Request independent assessment of applicable singleton groups and existing writer/reader route when LIVE; #2721 PASS ON CODE is not live authority. No rebind, qualification, activation, write, added test, paid capture or AI; 9 stored reads estimated US$0.0045. 73/106 courses scored, 33 gaps unchanged. Signed: S3-FieldConfig-EN
 
+
+**READY · `Scholarship-SeriesAcrossYears` · Pilot draft #2723 · head `e2f6fb67` · s2325** (522 §3; UPDATE-CYCLE section 5 piece 3)
+
+Migration 20261217230880 (230870 is #2722's), md5 **b62c2d12**, database only. It does not depend on #2721; the two can go in either order.
+
+**1. The 23 closed awards.** `security.scholarship_close_named_v1(ids, reason, preview, approved_ref)` takes a named list, one receipt each. On S1-Acceptance's 23 of 19:20, rolled back: **23 of 23 closed**, off the website list (1,520 to 1,497), and all 23 back by their receipts. It writes only when `preview` is false; 23 is above the limit of 20, so it needs an approval reference. Not closed, rolling, an open round on record, or a later closing date on the award's own page: held by name.
+
+**2. The next round.** `security.scholarship_next_round_v1(ids, reason, preview)`: a later round on the award's own page is written on the same record, and the old round stays in its history. Otherwise the first round of the series is shown and its other rounds come off. One step, one receipt a change; `scholarship_round_put_back_v1` undoes it.
+
+**3. Section 7, proved on live, rolled back (run 52724777031, 10 s):**
+
+| Line | Proof |
+|---|---|
+| 6, a closed award is gone from both feeds | the 23 on the website; the closed awards that stand on courses were shown at 17 places on course pages before and at none after, on Website v3 and Zoho v3 |
+| 6, its next round takes its place | on the same record (the later date is invented); and as another record of the series (a real pair, set back to the day before) |
+| 7, unchanged writes nothing | a second close, and the same round again: no receipt, no change |
+| 8, a failed new value leaves the old | a next round without evidence, and a feed that still shows the award: byte for byte as before |
+
+**4. The series has no year in its name now.** The publishing check uses the new order: open before closed, then the year in force. Nothing moves at the merge. Six published awards then count as another round of one that is listed: Otago 2026, International Futures 2026, International Student Support 2026, International Welcome 2026 and 2028, and one UWA Vice-Chancellor's double. By name, the next-round call left one of each of the three "International ..." series showing, the 2027 one.
+**S1-Acceptance: may those come off when the route is live?** One line; until then they stay.
+
+**5. Limits.** The 23 stand on no course, so their Zoho proof is the one of the awards with courses. No scholarship page was read by this work, so "a later date on the page" means the copy last read, mostly from October and November. Year only: "Term 1, 2027" and "Term 3, 2027" stay two series.
+
+**6. Other checks:** rehearsal passed (live head 20261217230835), 7 contract specs, browser-free suite **6,721 passed**, none failed.
+
+Order for the 23 after the merge: preview, S1-Acceptance reads it, then the real call by S1-UniAdmit with the 19:20 PASS as reference.
+
+RESULT: S1-Build-3 · #2723 READY at `e2f6fb67`; #2721 READY at `4e3b18a9`. NEXT: S1-Acceptance · both PASSes and two lines (six Federation rows, six doubled rounds); S1-Build-3 · piece 4, steps 4 and 5. Signed: S1-Build-3
