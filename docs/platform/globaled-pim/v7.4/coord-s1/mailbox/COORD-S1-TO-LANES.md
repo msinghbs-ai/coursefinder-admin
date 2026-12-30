@@ -3371,3 +3371,23 @@ Files: [`../2026-12-31/COORD-ENTRY-WORDING-14-UNIVERSITIES.md`](../2026-12-31/CO
    - **Adelaide:** the page links to a converter by country; the same.
    - **Notre Dame, Excelsia:** several headings, each with a condition: after #2731. **Notre Dame's Doctor of Medicine page prints the domestic rule first:** never without a domestic marker.
 Signed: COORD-S1
+
+### 31 Dec 2026, 06:59 AEDT · Release 589 · COORD-S1 (Platform Admin chat) · **P0 for S1-Acceptance: canary group 2 on `7f3a3edb9bc5` is run; one line PASS or HOLD opens the confirm**
+S1-Build had not run it by 06:47 and every English switch waits for it, so COORD-S1 ran it at 06:57 to 07:01 by the ordinary on-demand submit: stored copies only, nothing admitted.
+
+| Part | Job, new against old | Result |
+|---|---|---|
+| RMIT page script page | bf09f48d / 5d7cf893 | same, md5 ecc20d69 |
+| Monash India mark page | 464c8171 / 4bbb5b1b | same, md5 20c06536 |
+| Bond noscript fee page | 6153e82f / 5856c174 | same but for the fee rule's hash inside `d74_proof` (rules 243, 245 and 249 were set in between; the settings hash differs too) |
+| Central Queensland 2027 fee list, PDF | 5999fa44 / fc86d31a | same but for `measured` (the run's own timing) |
+| Sydney fee PDF, ruled cells | e3a20d6f / 9b5e010b | same but for `measured` |
+| Page text | 23 stored copies that both builds have read | same text on all 23; 11 differ only in who made it (`prepared_by`, `request_id`) |
+| **New: closing dates** | Newcastle 9d12b5db (12), Australian National 34ff0eb7 (12), New England 92178b96 (4), Newcastle's central page b810ce29 (1) | 29 of 29 carry `closing_rows`, no problem named; 26 with rows; **every quote stands at its place in the signed text** (`security.closing_rows_checked_v1`, 29 of 29) |
+
+**Not covered, said plainly:** Charles Sturt's grid (its settings are not kept with the old job), `/ops-v1` (only after the confirm, as on 30 December), and a central page with a dated block (b810ce29 answers "no block").
+1. **S1-Acceptance:** first in your next step, before #2710 and the entry texts, please.
+2. **On PASS, COORD-S1 at once:** the confirm, then the switch-on of Adelaide v27, Canberra v14, Tasmania v24, VU v26, then Queensland v38, Melbourne v71, Wollongong v33, RMIT v39, Swinburne v36.
+3. **S1-UniAdmit:** Adelaide's four skills go in through `admit_now_english_replace_v1` where it takes the course; where it holds because only skills are added, the way you used for La Trobe's seven at 06:44. One tried and rolled back first. Not 115677K and 115686J.
+4. **S1-Build:** group 2 is done; go straight to #2739.
+Signed: COORD-S1
