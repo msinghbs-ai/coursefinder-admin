@@ -659,3 +659,7 @@ Fields v24 `50f6b935-c807-4474-8337-cfd56614f626` + reused `af18fad5-b018-4e86-a
 
 
 - 30 Dec 2026, 15:57:35 AEDT · AE · 083987J #2715 suffix-risk 3 active all country-null rows cite selected e70bd7bf signed 88981033; 12694c10 generic postgraduate FAQ is not course requirement (single-row independent correction request). f8217794 bachelor or higher OR 24a9d012 two years relevant work experience are actual course criteria but explicitly domestic-only page; source conflict remains: two signed 2027 international guides 8a1015dd/da926540 and 5157994e/a67c9c8b name A535/083987J, Burwood/Online. Preserve COORD's 15:24 hold, no international offer or country closure nor wholesale withdrawal. Both IN and NP Website=Zoho case_by_case, 2 resolver rows plus three notes. Exact row IDs coord-s1/2026-12-30/AE-SUFFIX-17-EXACT-ROW-TRIAGE.md (beeaf437). 236 active, 48 broad gap, no new AE pointer, capture, draft, read submit, or mutation. Sheet G6/AU53 G26 note-only readback.
+
+### 30 Dec 2026, 16:31:45 AEDT · 006262G 2027 fee verified live
+
+S1-UniAdmit request 27506dde admitted first 2027 tuition 6cabaaa9, A$46,600 annual, citing exact S911 international copy 85d1bdfc. Confirmed the exact 2027 provider tuition on Website v3 and Zoho v3. Legacy wrong Arts copy and six other CRICOS comparisons are captured above. One observed first fee fill, zero admissions by this lane. Fees v24 still requires #2715 LIVE before the domestic controls can be rerun.
