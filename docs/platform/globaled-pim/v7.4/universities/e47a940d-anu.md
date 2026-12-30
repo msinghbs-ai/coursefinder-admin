@@ -531,3 +531,5 @@ Cohort exact policy IELTS rows on active courses, retained evidence a9189b15-65f
 | 077442D | 0f119565-d32b-4184-b151-ab4d84d7127f | 70fe6c9a-7a8c-4cce-9226-37e870cfc317 / b14349d6-26a5-48cc-b1d9-35672fa804b0 / d6998b36bd4337213a857a273a149bc714654ad734686810e01fc4c5a5305812 | 7.00 / {"reading":6,"writing":6,"speaking":6,"listening":6} |
 | 096441C | acbf08e7-0dbc-4983-bcc2-30a890489dc2 | eff3be07-bf72-4807-996d-ad82f558ed79 / b14349d6-26a5-48cc-b1d9-35672fa804b0 / 9742ce2fabaeae50364d2ad4be590a1ed8422049e12348b1853815f13ccaf782 | 7.00 / {"reading":7,"writing":7,"speaking":7,"listening":7} |
 No new exact conflict; retain independent central selector/identity blockers and 17 prior gap reasons. B6 #2632 / Admit-EnglishNamedCourses (476 §2) not LIVE; no qualification or draft attempted on general referrals.
+
+- 31 Dec 2026, 02:06 AEDT · S1-FieldConfig-EN2 · English gaps: 17 refused, one reason each in `coord-s1/2026-12-31/EN2-FIVE-UNIVERSITIES-GAPS.csv`. Live scores not compared yet.

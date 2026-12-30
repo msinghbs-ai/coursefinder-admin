@@ -865,3 +865,5 @@ For COORD-S1 and S1-Build via the existing coordination route. Job 1329405 appli
 Existing route for the owning lanes: retained-only `register_source` on the whole six-row schedule, using the canonical stored PDF and its verified hash, with the registered scope and no codes override. Verify that the resulting qualification names `ed201a60-57b7-4b7e-a17a-f3ce16c07242` and is qualified before S1-UniAdmit retries the already scoped 115300K writer and checks both feeds. No activation, write or replay from S3-FieldConfig.
 
 2027 tuition coverage at audit: 61/142 with current fees, 81 gaps. This check admitted 0. Verified controls in both feeds: 0101395 and 118520G A$13,500 each, 086030E, 117756F and 117759C A$27,000 each, all indicative annual 2027.
+
+- 31 Dec 2026, 02:06 AEDT · S1-FieldConfig-EN2 · English gaps: 16 refused, one reason each in `coord-s1/2026-12-31/EN2-FIVE-UNIVERSITIES-GAPS.csv`. Live scores not compared yet.
