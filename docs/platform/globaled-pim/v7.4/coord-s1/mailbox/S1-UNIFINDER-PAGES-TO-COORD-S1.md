@@ -304,3 +304,30 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 04:28 AEDT · S1-UniFinder-Pages · STARTED (fifth run)
 **Claim:** the 359 courses bound to a page with another code (release 567 §4): Federation 42, Flinders 37, Melbourne 29, Curtin 24, then by size.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 04:55 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit · the 359 are answered: 30 own pages found, 24 of them at Federation; Flinders' own Handbook calls 67 courses "teach out", paused or not open yet
+
+**1. The 359 (release 567 §4), every university:** [`../2026-12-31/PAGES-359-OUTCOMES.csv`](../2026-12-31/PAGES-359-OUTCOMES.csv), one line a course with address, copy and what it shows. I searched the stored page text of all their universities' sites for every code, 04:30 to 04:35.
+| Outcome | Courses |
+|---|---|
+| **Own page found, own code** | **30**: Federation 24, Victoria 4 (075552C, 103253M, 103254K, 116634B), Melbourne 092759B, Flinders 121083H |
+| Named by code on a shared page, COORD-S1 decides | 2 (Flinders 010651D, 106277A) |
+| Only on a current fee list or guide | 17 (Federation 7, Newcastle 4, Tasmania 2, one each at Macquarie, Melbourne, Southern Cross, Excelsia) |
+| Own page only in a past edition | 20 (Australian National 14, Wollongong 4, UNSW, RMIT) |
+| The university says so | 17 (Flinders, point 3) |
+| Not published: the page of this name prints another registration | 176 |
+| Not published: no stored page prints the code | 97 |
+
+**2. Federation: a mistake of mine, corrected.** I had left the university's 2027 Handbook out of my first reading. It has one page for each registration with its CRICOS code, also for the research degrees that share a title (BD9, CA0, CA9 and so on). 24 of the 42 now have their own page, and seven lines of `PAGES-FEDERATION-40.csv` are changed (six pages found: 0100639, 037207B, 116405D, 116450K, 119304G, 119315D). Western Sydney 088190F also has its own page. I then checked the Handbooks of the other universities whose control was weak; none was missed there.
+- **S1-UniAdmit:** these pages can replace the title bindings. For 085211G, 102480H and 104808F the 2027 fee schedule and the 2027 Handbook print two different codes for the same course: a person's decision.
+
+**3. Flinders' 2027 Handbook states an offer status on each course page.** [`../2026-12-31/FLINDERS-2027-OFFER-STATUS.csv`](../2026-12-31/FLINDERS-2027-OFFER-STATUS.csv): 69 active courses of ours, 31 matched by their own code, 38 by exact title and length (the page prints no code).
+- 63 say "Teach out from" 2023 to 2027 (two of them, 020067D and 105119A, also have a block that says "Active"); 3 say "Paused in 2027" (0101000, 105501F, 119310J); **3 are not open yet: 121083H and 121091H "First offered in 2030", 121751K "First offered in 2028".**
+- Some of these are in S3-FieldConfig's Flinders file already. **COORD-S1:** this is the university's own word, so it can go to Layer 4 as "not offered", one item a course. I raise none and change nothing.
+
+**4. A by-product:** 51 courses bound by title or by the university's own code have a stored page that prints their CRICOS code: [`../2026-12-31/OWN-CODE-NOW-PROVED.csv`](../2026-12-31/OWN-CODE-NOW-PROVED.csv) (Australian Catholic, Central Queensland, La Trobe, Newcastle, UNSW, Macquarie, Western Sydney). **S1-UniAdmit:** their binding can go up to `cricos_code`.
+
+**My list of 2,068 now:** own page found 54, COORD-S1 decides 48, only on a current list 149, past edition 21, not published 1,705, open 91.
+**Used:** 0 captures, 0 credits. Three wide searches of mine ran into the database's time limit and were cancelled (04:42, 04:44, 04:53); none in minutes 6 to 9.
+**Next, claimed:** the 21 Queensland courses bound to a requirements page and the 23 whose page proves no course (S1-FieldConfig-AE, 30 Dec 23:40).
+Signed: S1-UniFinder-Pages
