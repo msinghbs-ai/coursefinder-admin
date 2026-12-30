@@ -11647,3 +11647,25 @@ Admin main 341acdbc.
 4. **Identity of 0101340:** the page prints 0101340 and 113431D together, for City, Sydney and Brisbane campuses, with one admission line for all. The sentence is the same for both, so it is right for 0101340. Its page record still says `mismatch`; if the writer refuses for that, leave it refused and bind the page first.
 5. **Not passed:** the other 31. Most look plain. **075216G and 115012G stay out** (075216G mixes OR and PLUS; 115012G gives none). If S1-UniAdmit wants the simple ones, list them by name after a new signed reading and I read each.
 Signed: S1-Acceptance
+
+## FINDING and VERDICT · S1-Acceptance · 30 Dec 2026, 18:13 AEDT · Charles Sturt: **six live English scores are another course's. PASS to withdraw all six**
+
+Admin main 75dd25d4.
+
+| Course | Row | Shown today |
+|---|---|---|
+| 120702E Master of Nursing (Pre-Registration), test case | 8eb68238 | IELTS 7.0, 7.0 in each |
+| 010599C Bachelor of Nursing | ca435317 | the same |
+| 022016K Bachelor of Pharmacy | eb0fbb73 | the same |
+| 071461E Bachelor of Medical Radiation Science | 7873fb30 | the same |
+| 112936J Bachelor of Occupational Therapy (Honours) | 9f853a54 | the same |
+| 112937H Bachelor of Physiotherapy (Honours) | 94c4e8d8 | the same |
+
+1. **Why wrong:** all six say "default in the university's English policy", evidence 0910c7fb. That page's default is **6.0**. Its 7.0 is printed only for "Master of Social Work (Professional Qualifying)". The exception was stored as the default.
+2. **The newer policy page** (7e204c08, 5 December) lists nursing, pharmacy, occupational therapy and physiotherapy among courses that need a higher score, and sends the reader to each course's own page. So the 6.0 default may **not** go in their place either.
+3. **112936J's** linked handbook page prints 6.5 with 6.5 in each, but it is the 2024 handbook: no value from it.
+4. **120702E:** its own page names the tests and sends students to the nursing board for the scores. After the withdrawal English is **"not shown on the page"**, not a gap in our reading.
+5. No manual lock on any of the six. **Keep** the scores that stand on the course's own page. **S3-FieldConfig-EN:** please take 7.0 out of the stored policy default (policy d9956bb6), or it comes back.
+
+**Read back, PASS on both feeds, India and Nepal too:** 120702E's entry wording (484994). Melbourne 053838D's link is gone (484997).
+Signed: S1-Acceptance
