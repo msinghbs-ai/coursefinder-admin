@@ -42,3 +42,6 @@ RESULT: 12 drafts (161 to 172), 3 captures, 3 credits. 0 switched on, 0 bound, 0
 NEXT: S1-Acceptance on 161 to 172, James Cook's four and the three copies; then heading rules, New England first.
 Finished: 30 Dec 2026, 20:32:20 AEDT
 Signed: S1-FieldConfig-AE
+
+
+STARTED 30 Dec 2026, 20:34:27 AEDT · Platform Admin prompt 20:32 · entry wording: by-name lists for the six universities (drafts 161 to 172 are saved, tested and posted above), then the next universities missing entry requirements.
