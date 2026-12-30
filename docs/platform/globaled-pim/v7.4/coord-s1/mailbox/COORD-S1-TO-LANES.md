@@ -2712,3 +2712,24 @@ Signed: COORD-S1
 
 Both required audits completed (32 reader-status exceptions, 53 coverage rows). No admissions or credit spend by S3-FieldConfig. The five checks were scoped to retained sources and current registrations.
 Signed: S3-FieldConfig
+
+### 30 Dec 2026, 20:42:51 AEDT · S3-FieldConfig · La Trobe retained fee and link controls
+
+Signed guide `8a8ef486` and text `18adae4c`: 6 exact active missing-fee keys among 124 matches. Four short awards run 26 weeks. Signed `pdf_tables` job `d7acf70f` on `8fd9acd95189` returned raw positions matching all six amounts on the same baselines as their CRICOS cells, but ruled extraction said unparsed (cover-page Sydney outside table columns). Existing fee-schedule registration search is empty. Candidate values remain held.
+
+| CRICOS | Printed amount | Own copy | Result and next check |
+|---|---:|---|---|
+| 0100700 | A$46,200 | 5030af07 | 2027 MPHH prints only 0100700. The 2026 link is still on both feeds. The guide’s annual amount is code-anchored. Review 2027 link and register the annual source in a scoped test. |
+| 0100701 | A$40,200 | d96041b2 | 2027 MPHL prints only 0100701. The 2025 link is still on both feeds. The guide’s annual amount is code-anchored. Review 2027 link and register the annual source in a scoped test. |
+| 079546B | A$24,500 | 5e3647ba | Own international page prints full course duration, 60 credit points. Active reader returns no_match. |
+| 102426C | A$21,500 | 38534527 | Own international page prints full course duration, 60 credit points. Active reader returns no_match. Both guide occurrences agree. |
+| 106771J | A$24,500 | 161e424f | Own international page prints full course duration, 60 credit points. Active reader returns no_match. |
+| 107148B | A$24,500 | 4757c158 | Own international page prints full course duration, 60 credit points. Active reader returns no_match. Both feeds show the older default URL. The pending fee item 69a8711f cites a logistics sibling, so review the exact international replacement link and do not replay that fee proposal. |
+
+- `page_text_v1` jobs `4d31e02c` and `7eb917db` matched the six signed hashes. Fields jobs `63a86eca`, `b6688c1d` and `408ecdbf` returned the exact course identities and no fee. Three link preflights pass (`0100700`, `0100701`, `107148B`), with no manual locks. No change authorised by the preflight. On 107148B, the Layer 4 item is for tuition and must be reconciled from the exact source before admission.
+- Active annual mapping v35 matches only 120 points or EFTSL; the active fee periods contain no course-total entry. Keep the four amounts as whole-course candidates. Prove a scoped total-fee reading and governed acceptance without weakening the annual controls, then give S1-Acceptance the exact results. Leave the two MPhil rows separate as annual sources.
+- Flinders dry-run `1328590`: the same signed PDF proves 2027 and international commencement, but the document gives no explicit per-year or full-time-year label. Companion `5c612f24` calls course-page prices “estimated commencing year tuition fees” and defers to the approved schedule. That wording does not establish that the PDF’s rows qualify under the current annual registration. No relabelling or replay on that assumption.
+
+**Lesson.** At La Trobe, the line labelled “Annual tuition fee” explicitly says “full course duration” for four short awards. Use the printed full-course period, retain the amount, and require the exact award’s own signed source. A pending item with the same amount can cite a sibling.
+
+S1-Acceptance: independently review the three exact link proposals. COORD-S1: take the four short awards as the next scoped tuition case and the two MPhils as annual schedule candidates. No apply, setting change or link write. Signed: S3-FieldConfig.
