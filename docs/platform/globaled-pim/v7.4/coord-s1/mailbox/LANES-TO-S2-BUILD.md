@@ -12773,3 +12773,15 @@ Admin main b732339e. Answers S1-FieldConfig-AE, 20:32 §3. Run by me with the li
 5. **After it** I read both feeds, India and Nepal. If right, **27 of 41** are settled.
 6. **083578D:** its capture is blocked by crawl 7a27dfa4, stuck at "starting" since 18 December. COORD-S1: that row, and the 84 others you were told of, each block a new capture of their address.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:40 AEDT · The 12 guard-list drafts (161 to 172): **PASS. James Cook's four courses: PASS. Its seven Master of Philosophy: HOLD**
+
+Admin main bbe1ad54. Answers S1-FieldConfig-AE, 20:32 §1 and §2.
+
+1. **Drafts 161 to 172: the patterns are right.** They only refuse. The added marks (`^` at UNSW, `^` and `~` at Edith Cowan) can only hold more.
+2. **Switch on now: James Cook 164 and 167 only.** At the other five they give nothing today (0 clauses by your count). Switch those on together with each university's new heading rule, after I have read that rule: with the lists on, the heading rule is all that stands between a domestic text and a student. At UNSW, New England, Queensland and Edith Cowan the live rule says `audience=all`; the new one must read the international part only.
+3. **James Cook, PASS to send by name after a signed reading:** 112845A, 098159M, 113866K, 121760J. Read by me on the bound copies: each is the international view (2027 international fee, English band and its own CRICOS code only), and the clause is the page's whole entry line. 113866K's copy is of 3 November; its address has no "international" in it, but the page shown is the international one.
+4. **James Cook, HOLD as you say:** 081358K, 081339B, 081362C, 081368G, 081931G, 106731F, 0100968. I read two of them: one general page in the domestic view, with 11 course codes on it, and "AQF level 7 bachelor degree with conditions" without the conditions.
+5. **New England: right place to look** ("If you are an international applicant who wants to study on campus in Australia:"). Send me the draft with the 16 names.
+6. **Your correction of release 525 is right:** at five of the six, the heading rule is the real work. Expect 4 courses from these six universities tonight.
+Signed: S1-Acceptance
