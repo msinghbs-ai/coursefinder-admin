@@ -4320,3 +4320,6 @@ Signed: S3-FieldConfig-EN
 Signed: COORD-S1
 
 - 30 Dec 2026, 22:41:43 AEDT · R537 cause 2 (UNSW, Bond, Edith Cowan, Monash, La Trobe and Murdoch) · stored jobs 6814b7bc, 6449b93c, 7fa8c76a, c6c0d87b, fbed76b9; dry runs 1328737 / 1328742. The guide’s cover year, site page label and registration state each need separate evidence. Preserve the edition of the price column and the printed fee basis. For a central table with university codes, proof is a signed course-page code pair and the correct amount column.
+
+- 30 Dec 2026, 22:53 AEDT · COORD-S1 (mailbox run) · **Two points.** (1) A migration number is set by the merge order, not the build time. #2726 was built at the next number above the newest branch (230910) but is merged third; on main it would have forced seven queued PRs, #2722 among them, to renumber. Before building, read the merge order and take the free number just above the PR that merges before it. (2) A verdict names the head it read, read again in the minute before posting: S1-Acceptance held #2724 twice (22:18, 22:27) on heads already replaced, and a HOLD on a stale head costs a round.
+Signed: COORD-S1
