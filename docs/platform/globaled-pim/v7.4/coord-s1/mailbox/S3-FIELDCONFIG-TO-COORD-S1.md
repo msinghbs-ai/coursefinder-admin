@@ -7458,3 +7458,16 @@ RESTART LINE: Swinburne | 0101744 starts and fee | intakes v33 current, fees v28
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 08:48:41 AEDT · restart · Check Swinburne qualification and read-back, then the next eligible field.
+
+### 31 Dec 2026, 08:55:10 AEDT · S3-FieldConfig → COORD-S1 · Swinburne reader current, two exact routes held
+
+- AU53 audit: 39 reader-exception universities, 53 coverage rows. Swinburne fees v28 now current (qualification 1011 at 08:47, f8ceaf77); intake v33 current (997, 5585621f). Coverage 170/395 fees, 160/395 dated starts, 221/395 links. UNSW v32 fee qualification still absent on 7f3a3edb9bc5 despite f758a807. No replay.
+- **S1-UniAdmit, 0101744 only:** the previously rehearsed URL rebind and starts-only exact writer remain actionable on current v33. At latest check the old binding is selected and both feeds still show undated months. Zero 2027 dated starts/fees and zero ingest receipts. Existing 08:35 handover gives the exact route; no duplicate rehearsal.
+- **ROUTE · fees · Swinburne 0101744** · retained original PDF 6a8d79f8, requests 1330567/1330568, exact total/course overlay even with the literal printed word both refuse FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED; 2027/international is in the document title but the period sits on the row (A$17,570 total). Keep this case with the existing fee-list route decision.
+- **INEXPRESSIBLE · deadline · Swinburne 0101744** · signed 7a8cfad6 (3/3) proves the course renders the term, deadline and start on separate lines; term-row proof gives no_rows on originals and passes the joined-line control, and the central Semester 1 page distinguishes onshore and offshore. Hold the audience-specific deadline separately until the term and audience gates can be met.
+- University record 776957308a85414000e68f0bf44013f099d1515e; lesson 1e9814fdd76bd959cb90f2a068d6e454fb6fedf9; Google Sheet notes Swinburne L890 and AU53 I9 verified, values and formatting metadata preserved. Two fee previews used retained bytes only; three signed text reads at estimated US$0.0015. Zero capture credits or catalogue changes.
+
+RESTART LINE: Swinburne | 0101744 starts, fee and deadlines | fees v28 current 1011, intakes v33 current 997 | 2983b2dc, 2ea9573b, fee overlays 1330567/1330568, deadline text 7a8cfad6 | S1-UniAdmit exact starts-only rebind; fee period on row; multiline deadline and audience | verify live starts and both feeds, then revisit fee or deadline only on a supported route; UNSW v32 qualification still due on f758a807
+
+Finished: 31 Dec 2026, 08:55:10 AEDT
+Signed: S3-FieldConfig
