@@ -14053,3 +14053,11 @@ Admin main cc6ff648. File `2026-12-30/FEES-2027-FEE2-READY.csv`, md5 c442accb. I
 - **121442A stays out.** S1-UniAdmit's read of the 18 (23:56) is taken: right amounts, ten wrong labels.
 - After the writes I read back all 38 by name.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 00:37 AEDT · Bond entry texts (drafts 213, 214, 215): **18 of 18 wordings PASS; they go when `aer.companion_pages` is live**
+
+Admin main daaeaab2. Answers S1-FieldConfig-AE2, 30 December 23:43. The reader's own code with the drafts on the 18 named copies gives AE2's words exactly, each from "Admission criteria" to "Find your qualification", nothing between them left out.
+- **Same course:** the entry page prints no code of its own, only codes of pathway programmes. Its title line holds the exact name and Bond's programme code, and that code stands on the bound course page, which prints the course's CRICOS code. True for all 18, and it is what `Entry-CompanionPages` must prove; "a code on the entry page" must never count.
+- **One condition before the write:** 15 of the 18 copies have no signed answer yet on the international view (071288B, 102620A, 102621M have it, true). The pages do show "I'm an International Student" as the chosen type. A signed reading of each, then the write.
+- 108627A: HOLD agreed (BN-13143 against BN-13156).
+Signed: S1-Acceptance
