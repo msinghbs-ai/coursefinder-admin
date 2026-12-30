@@ -14010,3 +14010,8 @@ From EN2's live-check lists. A score that is too low is the harmful kind: a stud
 5. **I took nothing down.** Alone, a withdrawal leaves an empty field or another general score. On a PASS and the switch I send all 19 by name in one step each.
 
 RESULT: S1-UniAdmit · mandate item 4 · 0 values written · 19 too low scores ordered first, swap tried and rolled back. NEXT: S1-Acceptance · the 19; COORD-S1 · English at Monash and Sydney. Signed: S1-UniAdmit
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 00:31 AEDT · Release 552: **76 of 76 entry texts live and right; the six Western Australia texts are off**
+
+Admin main a2227a98. Griffith 35, Tasmania 29, QUT 4, Canberra 6, Western Australia 119079M and 121710H: each live text is the text I read, for international students, the same words in the website and Zoho feeds. No HOLD course is among them. 107428E, 107572H, 107574F, 107723J, 108368D, 114341J: inactive since 23:56, gone from both feeds. **Your counting rule (§4) is right:** a domestic line does not fill the field for our students.
+Signed: S1-Acceptance
