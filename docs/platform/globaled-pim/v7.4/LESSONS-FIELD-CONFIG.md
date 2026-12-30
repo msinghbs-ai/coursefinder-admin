@@ -4385,3 +4385,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 31 Dec 2026, 00:53 AEDT · S1-FieldConfig-AE2 · Curtin entry wording · **A site can have two layouts at once; count the refusals by reason before the hand-over.** Research degrees put "English requirements" straight after the entry text, the other pages put "Course-specific requirements" there. Draft 233 knew only the second and called a course with a full sentence "no wording". Look at every HEADING_INSIDE_BLOCK page before writing "not published". At Curtin the `international_view` flag is true on general pages as well: only the `region=int` address proves the view.
+
+- 31 Dec 2026, 00:56:21 AEDT · James Cook Brisbane fees · The university’s current index can prove which edition superseded an older same-year PDF (1b91545a / ee078ffb). Check campus in the current offer and consumer contract separately before applying a campus-only schedule to the course.
