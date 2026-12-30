@@ -439,3 +439,55 @@ Five unscored keys 003042K, 003044G, 106087G, 111334K, 121019E retain exact prev
 ### 30 Dec 2026, 23:27:28 AEDT · Murdoch 2027 fees · mandate items 3–4
 
 30 Dec 2026, 23:27:28 AEDT · Murdoch 2027 fees · Schedule c1271992 / 72bcc360 has 119/119 rows. Both 094617M and 094590F still show A$44,560 annual (2026) in canonical, Website and Zoho, with no 2027 row. The A$46,920 first-year candidates are held pending independent review of drafts 191/192 and the core pointer for 00125j_2027_f536ec45aa65. Canonical fee amounts and year match both consumers for both courses. Four conflicting prices remain separate. No replay of request 1328742.
+
+
+## 31 Dec 2026, 02:03:07 AEDT · S3-FieldConfig-AE · Murdoch JSON country rows / course-band preflight (mandate 3–4)
+
+189 active; 61 broad, 88 strict international/all active gaps; prior separate 264 gap-scope reasons remain. Exact 36 AE3 handed-on keys, all strict blank, 5 domestic-only; selected fields job e99eb127-cde9-4054-b69f-450799d19bd7 build 8fd9acd95189, international_view true. New stored-only signed page_text job c60282b6-9b8c-4d05-b77b-9679be1e0bdd, 36/36 ok, same hash, nontruncated on 8fd9acd95189; estimated US$0.018, 0 capture/AI credits. Page labels explicitly say ATAR score or equivalent pathway required for eligibility. 34 own-code labels: 25 ATAR70, 8 ATAR90, 1 ATAR94; 110546F prints 079364G; 112645J no labelled own code. A signed text label is not a signed typed rank answer. No discipline join or typed rank answer for these 36. 0102135 own title Bachelor of Agricultural Science + ATAR70 is the first scoped case; 103899F combined Agricultural Science/Business must not inherit that discipline. Neither has an exact signed connection to the JSON selector. No canonical write, no activated new mapping.
+
+**New actionable route barrier, not an absent reader**: Pilot #2673/#2681 merged; current container op-json-rows.ts supports JSON rows; live security.aer_table_mapping_save_v1 accepts json_rows, security.aer_container_submit_v1 uses registered pipeline.entry_matrix_sources IDs and latest nonretired mapping. Both signed stored Agricultural Sciences payloads are absent from the source registry: India 3cf4ce73-1f7f-4c60-a5d7-c36ab2f13c50 SHA 549517d489651f6816148ceef7c5441c845daeb83a9679fdd619f5b81a6c3d17, Nepal b367a1ef-786d-4545-8fc1-ec51a93d09cd SHA 7c503ac1f0bad9ec767ebab24a7ec4a4f8e3e267ea55a81e224062442fea29c1. No new capture. Existing admin_entry_matrix_seed needs authenticated administrator; entry_matrix_use_stored_v1 is a global sweep; neither is an exact scoped lane seed/attach. svc_ondemand_submit_v1 does not accept entry_tables_v1; course-country rows route needs course-owned answer, not shared discipline selector. COORD/Platform Admin: register and attach exactly these two artifacts through existing authorised registry control; S1-Acceptance review exact-source JSON configuration and independent current build controls, scoped to stated discipline, no whole-university transfer. Keep previous draft proposal AE-MURDOCH-JSON-ROWS-SETTINGS.md, no active mapping saved until scoped testing.
+
+- **India:** CBSE and ISC vs State split on qualification-specific marks (preserve OR; do not flatten). Five ATAR bands 70/80/90/94/98 as printed; no interpolating. 
+- **Nepal:** modern GPA 2.8/3.13 at printed bands, higher explicit not accepted; historical 60–69% / 70–79% are ranges, current marks() refuses MARK_IS_A_RANGE; preserve historical label and range as held, not zero or no-source, no fake exact percentage. 
+- **Global:** independent IB/GCE qualifications only; country sentinel any is not proof of audience/discipline; do not duplicate on both source mappings. JSON entryAnswer lacks discipline dimension, so require a source→course applicability scope guard before broad qualification. Exact controls positive five bands, wrong country/discipline or missing own CRICOS negative, incompatible value conflict, unchanged retained row control. Do not submit global sweep nor pseudo-authenticated seed; COORD/S1-Acceptance to return exact source registration and signed test; not ready to activate.
+
+| Course | Exact selected evidence | SHA-256 | Printed label | Hold |
+|---|---|---|---|---|
+| 006942E | 13c923ba-06ed-4668-baa1-c7fa480ceecf | c63ac048f686346cf5eaee583b25c52f4ea79c6486232ae912429afc9e5cb9d6 | ATAR: 90 | typed rank + exact discipline join |
+| 008281K | 42195a87-b98b-4267-b62f-a00a4f3f6364 | dbe0f3df6dd1717a3bf66d219819921aa1f122266b0662e825493407f82fcc3d | ATAR: 90 | typed rank + exact discipline join |
+| 0101649 | 230eb7cd-5d8b-4499-88d9-a446928a5902 | 7aa1b7fd98a76980aa82a22b1dc290e7f6404e9ab46a13cedee160e3bd8cd6ee | ATAR: 70 | typed rank + exact discipline join |
+| 0101823 | 56fffdd9-2bbc-4fdc-a6b7-93c454e946a4 | ad20edb98b703c6f8d6cfbfc7d5eb0012ddfbe5ae31f0ae56f5b6c467589c699 | ATAR: 70 | typed rank + exact discipline join |
+| 0102135 | eac1b3ff-86f3-401a-b7ac-bc0127b86c77 | 779b4e01db333dbf40862c42be09297874c8bf5be9be77f4025677400bbe5e8d | ATAR: 70 | typed rank + exact discipline join |
+| 079326C | b684e358-7f51-4077-8d8a-dc1b3085fa3d | c5419356c7ff66e861be5781a4c3823b76abd95dee139859909d0af3865845fd | ATAR: 70 | typed rank + exact discipline join |
+| 095504A | e2e5e97a-17b1-4198-87b0-3f13186d7c52 | 6f271827792763d587cc9793079d807d75d728c0b9e1e4101dc8baea33dca818 | ATAR: 70 | typed rank + exact discipline join |
+| 095505M | ae9b9898-557c-4987-b512-2b60739e9224 | 0a12b061b5e19c12835b135cdc6e01839de4d356211c27e1a0c026a89e50866b | ATAR: 90 | typed rank + exact discipline join |
+| 095513M | 70b30ebe-2c79-4dbb-9fa4-822a60f9a32c | 0fafd9201eede45466a183a340b9218b8390ae9fa79fb8d3e5587f86395936bf | ATAR: 70 | typed rank + exact discipline join |
+| 096789G | 084d0e3e-0d0b-4809-a576-d57c81d15396 | 96f252d6f02f508e307d092611bceee31a48eb98bc0299081501c359625b0985 | ATAR: 70 | typed rank + exact discipline join |
+| 096884J | 502b489a-6c05-4810-b558-e579e8950814 | f26f9ea4ff8a008bf13490cb8a08e05c640ca6468be72968cddac340ca36cd8c | ATAR: 90 | typed rank + exact discipline join |
+| 096885G | 9612bb9d-ab24-4139-8126-0235775619a3 | e6418f117628c24b24a5f1ab72de1167bcc7aece8d97f9aff0b74be8acf46fa0 | ATAR: 70 | typed rank + exact discipline join |
+| 096886G | 6c265053-7c00-45fe-893d-48c732f859d0 | eb351a3a50dbd9ae481426536b265b3e65422254dbfb6490a0c8eadc3a7a43ac | ATAR: 70 | typed rank + exact discipline join |
+| 097990K | dc37a99b-c9ee-4ffd-b364-23106d8b6902 | e7a987d467476a784722b706ec5d9f9bdd8ef339ef61d54c2051324f53e4907b | ATAR: 70 | typed rank + exact discipline join |
+| 097991J | 28917b34-7f72-420c-8a23-35830c5c09f0 | 5c39fd944ba82aa78ba60aa7e3134c3277fdfbf40caea5f319b492cccc8e03ca | ATAR: 90 | typed rank + exact discipline join |
+| 097992G | 55d7a6e7-7dbe-457c-b737-e19b05adc23a | 2ce6bbf5a8945576817d9a7b3b94aa54bbc28863439f41edc5a62e17f3997f27 | ATAR: 70 | typed rank + exact discipline join |
+| 098365E | cc13eea8-78e1-4d7c-9eed-738e89e1797d | d0acfd65ecb29d677550307e81d6c1df488107d07e34c0811593ac6f06c172c7 | ATAR: 70 | typed rank + exact discipline join |
+| 099495J | f47b5afe-e3cc-42e8-8aeb-3a825333cbcf | f914c134e17aeb260302240d5bad7ab990a037c4e6a9b07d5524e5f71988b79e | ATAR: 90 | typed rank + exact discipline join |
+| 103895K | 6934a3cd-cc2d-4768-ad27-fe766eeb8c06 | d55d7f427297377adb1cb7d7839d0d94722c4fb736a505de986fb468fdacf8f2 | ATAR: 90 | typed rank + exact discipline join |
+| 103899F | f34a0a78-18ec-43f3-b04e-cf33df07f37f | dfc3096e95ee8783c51f937f704970adf8f4a4146b023f5aff5aa322d5857539 | ATAR: 70 | typed rank + exact discipline join |
+| 106087G | b3df734d-8d91-423e-ac8d-38a3ba9c1cbe | f999e70e96d166238403ff8d9e8e71c10554945eaa3d1ac7d7922328d11d682a | ATAR: 70 | typed rank + exact discipline join |
+| 106431G | 7e2b2807-039b-47c7-ae67-a3532d6f12f9 | e236660b162746bf5e11302a26ffecf5b9a818b1bd5967ac63f1955b812e6330 | ATAR: 70 | typed rank + exact discipline join |
+| 108256A | 73646303-99ca-49fa-8ccc-f8086198d8d1 | e79cc6f43c9d7de930d840ca4229adf8aafa14d24f562eca29574e8427249b8e | ATAR: 94 | typed rank + exact discipline join |
+| 110543J | bdf408f8-8045-491a-8feb-90b4e36c59ff | f81855241d6629078015dea1cd649dbdbb477ca8b5c9971c066af2c17a353298 | ATAR: 70 | typed rank + exact discipline join |
+| 110544H | e73827f9-9484-465c-b507-e51a0974234c | 18f0bc20ca8fe03ce727175ada97a15530e6129f9ef5f20b8cb257ccbf7571f2 | ATAR: 70 | typed rank + exact discipline join |
+| 110546F | 2b82e251-4279-483a-b17f-fce9a8f88326 | ae78fafc6ea4c9e829c5172c475d1ddc7e2bce45cf56f7ff148277f92083d920 | ATAR: 70 | wrong CRICOS 079364G |
+| 112643M | 251aa98e-59ee-44c8-ac7c-d7506655d7d9 | 8526a5b2e88e1ecea29d6ebd0315290c18239b73e198970253b14e2f2b559347 | ATAR: 70 | typed rank + exact discipline join |
+| 112645J | 4c7c6a96-7239-4f7c-86b9-bb9bc330f4f1 | 0cc5c710efdccfca299284d49ce3ea228667378ffd932cbb30bdc4bc8d3217c0 | ATAR: 90 | no labelled CRICOS |
+| 115634K | ef70c87b-1717-47f7-9a0b-74c3296d6074 | d82c2e9705794eb3e93a4b444ef801898d34147ccb4fd0401d45577ab68da5ee | ATAR: 70 | typed rank + exact discipline join |
+| 116844C | 8413f5e3-d4d1-4b25-85b3-aca8dcdd5d3b | 993bab47854ea64daeeb818be3da64dbd79e3589a843531b46376925f1c6ca7c | ATAR: 70 | typed rank + exact discipline join |
+| 117500H | 05cb668f-1b0f-4f2b-8bd7-4a94db41b9db | c48aee71aae6efc0deac8c4ed09ed33136f3c5113bc42276357d6e2fd1499c04 | ATAR: 70 | typed rank + exact discipline join |
+| 117501G | 35c98bb3-1c90-4837-b968-1e169e653737 | 30b4de2933a9b737fb5aa7a89e125524c9486d3cc859e795afe67789d5208e0e | ATAR: 70 | typed rank + exact discipline join |
+| 118305C | 08d23fa7-01df-458c-a908-6e819c2994b5 | b3de9c140afbc2233909f36c0ae2a1f356e496d7e31ef7a5f4a57bd5b7cd5452 | ATAR: 70 | typed rank + exact discipline join |
+| 119106B | f470cf7e-d2fd-4912-896b-c963d4daf84e | f89d4214b4bcd6b7beed174dadb314f1b0292f1bdbaa97740172a1fa68b8668e | ATAR: 90 | typed rank + exact discipline join |
+| 121017G | 4ddbc2dd-d5c3-44c0-aed9-4572652f76d8 | 0aabceb910ad10a553546712ce707622036777a974a3a86d390867400f0b231b | ATAR: 70 | typed rank + exact discipline join |
+| 121018F | abf67a82-36bc-422a-8d56-2249738b1678 | 659c81bf3df1512c5e9b55f9ee0c5346f37e96a515432d9bcd82526e0b02e2b2 | ATAR: 70 | typed rank + exact discipline join |
+
+Operational CLOSED WITH BLOCKERS (not reader-on): COORD/PA exact registry attachment, then S1-Acceptance typed and applicability controls. Main/UniAdmit own wrong-binding and prior five refused rebinds (R554); no repeat. Gain 0; next Canberra AE3 twenty.
