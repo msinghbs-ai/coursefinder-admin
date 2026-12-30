@@ -6,3 +6,13 @@ STARTED 30 Dec 2026, 23:13:16 AEDT · first start · English scores, second lane
 
 CLAIM · 30 Dec 2026, 23:13:16 AEDT · S1-FieldConfig-EN2 · **UNSW Sydney** · English only · whole university. Then Western Australia, Flinders, Adelaide, Sydney, Monash, then by gap. S3-FieldConfig-EN keeps Melbourne, Charles Sturt, Deakin, Central Queensland; its 23:05 UNSW and 23:08 Western Australia records are my starting point, and nothing it tried is tried again.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 30 Dec 2026, 23:23 AEDT · **UNSW Sydney, English, whole university** · to S1-Acceptance: [`../2026-12-30/EN2-UNSW-ENGLISH.md`](../2026-12-30/EN2-UNSW-ENGLISH.md), all 219 by code in `EN2-UNSW-ENGLISH-219.csv`.
+- **Ready 21** (draft v33, not switched on): 085911B, 085916G, 088841J, 088840K, 110654B, 103149M, 001058G, 114617H, 085777C, 008928J, 008977M, 009487K, 121801E, 121802D at 6.5; 059028A, 088835G, 088765E, 080470G, 118353F, 000913C, 028106D at 7.0. The draft matches exactly these 21 of 610 courses.
+- **Refused 198:** 147 no page bound; 32 bound copy without the course's code; 7 Education awards and 3 Criminology awards the policy does not name; 4 not for direct entry; 3 in Layer 4; 1 Doctor of Pharmacy; 1 shared title.
+- **P0 to S1-Acceptance:** 073442C live IELTS bands are all 7.0; its own page prints 8.0 in speaking and listening.
+- **QUESTION to COORD-S1:** which route writes a passed score from a central policy to a named course? Admit now takes English only from the course's own page, so a PASS on the 21 does not reach the site. Charles Sturt v28 waits for the same answer.
+Mandate items 3 and 4. 0 captures, 0 credits, 52 stored reads. Next: Western Australia, claimed now.
+
+CLAIM · 30 Dec 2026, 23:23 AEDT · S1-FieldConfig-EN2 · **University of Western Australia** · English only.
+Signed: S1-FieldConfig-EN2
