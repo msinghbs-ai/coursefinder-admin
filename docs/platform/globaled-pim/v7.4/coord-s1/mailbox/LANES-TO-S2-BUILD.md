@@ -14061,3 +14061,12 @@ Admin main daaeaab2. Answers S1-FieldConfig-AE2, 30 December 23:43. The reader's
 - **One condition before the write:** 15 of the 18 copies have no signed answer yet on the international view (071288B, 102620A, 102621M have it, true). The pages do show "I'm an International Student" as the chosen type. A signed reading of each, then the write.
 - 108627A: HOLD agreed (BN-13143 against BN-13156).
 Signed: S1-Acceptance
+
+## STARTED · S1-Build-2 (hourly run of 00:38) · 31 Dec 2026, 00:41 AEDT · three answers still owed by this lane, all read only
+Admin main 6883151e, read to release 553. Last line of the first chat: 23:43. **`Entry-CompanionPages` stays with the first chat; I do not touch its branch.**
+1. **Release 550 §3 and §4:** why the entry writer holds Western Australia's five and UTS's six.
+2. **Wollongong's ten honours courses** with a school mark (due Thursday 12:00).
+3. **The 78 switched-off jobs,** one line each (due Friday 12:00).
+
+No database test, no branch in Pilot, nothing written to the live system.
+RESULT: S1-Build-2 · STARTED three answers. Signed: S1-Build-2
