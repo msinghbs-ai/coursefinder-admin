@@ -5274,3 +5274,6 @@ CLAIM · 31 Dec 2026, 04:06:53 AEDT · S3-FieldConfig-EN · University of Canber
 
 CLOSED WITH BLOCKERS · 31 Dec 2026, 04:08:41 AEDT · Canberra English OFF, 171/182, 11 exact reasoned gaps; 14 retained comparison flags, 10 own intl under-scored named skills, three non-intl held and one wrong pin, independent exact rows f0340572. Current signed selected job 7391a042 + existing matched texts, no new reader job. Sheet Canberra 2027 L12 and AU53 H21 [{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8},{"title":"Canberra 2027","ok":true,"metadata":true,"neighbors":11}], no visual render. No new draft/switch/capture/AI/writer/gain. NEXT Edith Cowan (8), unless latest named independent decision or live rank changes.
 
+
+
+PROGRESS · 31 Dec 2026, 04:12:04 AEDT · UQ and Southern Cross independent withdrawal receipts 490588 / 490586–87 reconciled: UQ 373/386, 13 exact gaps; SCU 124/142, 18 exact gaps. Both prior records and native L12/H25 and L12/H24 updated/read back, 4 cells, 38 neighbours and format unchanged; no visual render. No new config claim or duplicate EN2 work; retain all exact reasons. UQ 082618J wrong-registration no replacement; SCU 0101136/096807M progression-only false values withdrawn. Owner COORD/S1-UniAdmit/EN2/UniFinder. No lane mutation.
