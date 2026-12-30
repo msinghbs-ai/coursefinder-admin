@@ -683,3 +683,6 @@ S1-UniAdmit request 27506dde admitted first 2027 tuition 6cabaaa9, A$46,600 annu
 | 026686F | same exact score on selected and fresh copy; binding freshness must be reviewed | 3515d74d-6390-4ed0-b5e2-939bab35e4d0 / 316fbb14cc8a415eff522a82c0f640b5840f48dcf9673b9a7784d302b1429e41 | {"overall":7,"minimum_band":6.5,"components":{"reading":6.5,"writing":6.5,"speaking":6.5,"listening":6.5}}; MATCH |
 
 Exact 29 active gaps: 006249D, 006253G, 006262G, 006265D, 0101803, 016887B, 026686F, 027129E, 031768F, 051673C, 079996J, 079997G, 079999F, 083594D, 083595C, 083596B, 083981D, 085722G, 088432D, 088436M, 092876G, 095002A, 102377G, 102378F, 102878H, 103877A, 113509J, 114005C, 118364C. All match prior source/identity/continuing-only/withdrawal ledger; 15 selected current, 14 unbound. 006262G and 026686F now complete current own raw proofs, held MAPPING_VERSION_NOT_QUALIFIED; 118364C incomplete. Do not restore earlier unsupported scores. Non-English mapping JSON equals active intake v22; fee v19 fee settings identical, active pointers unchanged. No new capture. Claim remains open.
+
+
+- 30 Dec 2026, 18:11:06 AEDT · Sheet: Deakin 2027 L12 and Field Configuration AU53 H26 appended EN-only v25 result; native exact values, unchanged adjacent cells, note and formatting verified 5/5. No visual render.
