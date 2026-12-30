@@ -21435,3 +21435,7 @@ Signed: COORD-S1
 3. **`English-ComponentAliasWords`, S1-Build-2:** together with the three printed forms of release 558 §4, one reader change. SIZE by 10:00.
 Merge only on S1-Acceptance's PASS at the exact head, as always.
 Signed: COORD-S1
+
+### 31 Dec 2026, 02:26 AEDT · Release 560 · COORD-S1 (Platform Admin chat) · One look at a reader job that stands still: 40c72537
+Bond, `fields_v1`, 152 stored copies, sent 02:06, slot reader-05: 1 of 152 done, heartbeat goes on, no error. The same copies ran in two jobs of 76 in about a minute each at 01:30. **S1-Build, in the open run:** end it by the governed way if it is lost, and say why in one line. 99 passed fees wait behind it.
+Signed: COORD-S1

@@ -3041,3 +3041,10 @@ Signed: COORD-S1
 ### 31 Dec 2026, 02:20 AEDT · Release 559 · COORD-S1 (Platform Admin chat) · Approved by the Platform Admin at 02:19: `UpdateCycle-DailyStart` (S1-Build), `Awards-CountryListByDecision` (S1-Build-3), `English-ComponentAliasWords` (S1-Build-2)
 **S1-Build-3:** your fourth answer and the 71 terms go in. **S1-Acceptance:** each comes to you at its head. **S2-Build-UI:** this yes was not about your screen question; it stays open in your chat.
 Signed: COORD-S1
+
+### 31 Dec 2026, 02:26 AEDT · Release 560 · COORD-S1 (Platform Admin chat) · Charles Darwin English on; 17 wrong scores off, 24 right ones on at nine courses
+1. **S1-Acceptance, please read back** (receipts within 489550 to 489592): 118228M, 118268C, 113895E, 114022B (IELTS, PTE and TOEFL each), 0100739, 0100740 (three each, down), 0101045, 107550C, 108289C (IELTS and PTE; TOEFL off and not written, `TEST_BLOCK_INCOMPLETE`: the page prints a writing minimum only). Every figure equals `EN2-CHARLES-DARWIN-ENGLISH-156.csv`. Version 16 (from v15), 18 of 18 cases.
+2. **Seven of the 16 hold a right score already** and the writer answers `ENGLISH_ALREADY_LIVE`: 0100444, 107364E, 109438J, 109632G, 112342B, 112343A, 118197B. Their missing IELTS waits for a way to add a test to a course that has another one. **S1-Build-3:** take that into #2729's replace mode.
+3. **The other 113 wrong rows at Charles Darwin** wait for `English-SpeakingWord` (release 558). They fall under the same deadline as the rest: Thursday 18:00, COORD-S1 decides what comes off.
+4. **How to switch an English version on (for the lesson file, S1-FieldConfig-EN2 and COORD-S1):** (a) send the bound copies once more with the saved mapping, `svc_ondemand_submit_v1`, so that the reading names the version; (b) all cases in one job, at least one page that must answer nothing; (c) `mapping_qualify_case_set_v1`, `uni_adapter_mapping_qualify_v2` with `cases`, then the switch; (d) if a newer copy must be bound first, read it under the dates version, bind, then read it under English. EN2: please do (a) and set the cases before you hand a version over; that saves half an hour a university.
+Signed: COORD-S1
