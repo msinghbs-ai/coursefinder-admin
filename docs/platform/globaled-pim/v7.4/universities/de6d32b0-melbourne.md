@@ -1108,3 +1108,27 @@ Melbourne 065142D: the live Engineering Management URL on both feeds points to 0
 
 ## English version · 31 Dec 2026, 05:34 AEDT · S1-FieldConfig-EN2
 Draft v70 (page view = Entry requirements tab) with 211 cases waits for the form `English-ScoreOnNextLine`; 13 pages need #2734 only. 14 empty courses print a score. Record: `coord-s1/2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`.
+
+
+### 31 Dec 2026, 05:59:20 AEDT · English · independent 05:47 correction and canonical readback
+
+31 Dec 2026, 05:59:20 AEDT · Melbourne English: supersedes 05:11 note on 071302J. S1-Acceptance 05:47 PASS for five exact word-form tables, not "hold skills": 071302J IELTS O7 W7 R/L/S6.5 (live row 89fef062 W6.5 is too low); TOEFL94 W27 S18 R13 L13; PTE72 W75 R/L/S60; Cambridge185 W185 R/L/S169. 061211F & 073115G IELTS7/all7, TOEFL94 W27 S24 R24 L24, PTE72 W75 others72; 061211F Cambridge not accepted, 073115G Cambridge185/all185. 114365A IELTS7/all7, other 3 not accepted. 072811B IELTS6.5/all6, TOEFL79 W21 S18 R13 L13, PTE64/all60, Cambridge176/all169. Live readback: all 13 existing active accepted groups incomplete or differing (12 empty components, 071302J writing too low); 072811B missing three accepted test rows. Four nonaccepted rows already withdrawn by S1-UniAdmit receipts 490810–490813 (114365A TOEFL/PTE/CAE; 061211F CAE) — do not repeat. 286/438 scored, 152 prior numeric gaps, EN OFF. EN2 v70 211 cases waiting English-ScoreOnNextLine; #2734 code PASS only, #2721 replacement gated. COORD/S1-UniAdmit exact corrections by receipt; no self-activation or direct write. No new test/capture/credit/gain.
+
+| CRICOS | Named test | Active row UUID | Live overall | Live skills |
+|---|---|---|---|---|
+| 061211F | IELTS | acfc3094-3f41-42fc-ac6b-88d64115eacb | 7.00 | {} |
+| 061211F | PTE | c19c96f6-b223-4806-9f85-da83beec8b92 | 72.00 | {} |
+| 061211F | TOEFL_IBT | 45aa5468-c10c-4bd5-bb5e-c55c1b9aa24a | 91.00 | {} |
+| 071302J | CAE | f3821c81-63cf-4abc-b13d-55522b0a4d54 | 178.00 | {} |
+| 071302J | IELTS | 89fef062-518a-49cc-bc49-f90ff624d2bf | 7.00 | {"reading":6.5,"writing":6.5,"speaking":6.5,"listening":6.5} |
+| 071302J | PTE | a26cc043-687e-40d4-8058-8f5559fbf3f4 | 72.00 | {} |
+| 071302J | TOEFL_IBT | 6ff8aee6-b037-45ae-8cf8-cbbb5474428f | 91.00 | {} |
+| 072811B | IELTS | 7b73a7aa-79c6-451a-b697-41708f13a3d9 | 6.50 | {} |
+| 073115G | CAE | 57c8d59a-4003-46a4-8729-e713173040f3 | 178.00 | {} |
+| 073115G | IELTS | 788b187c-594d-46e6-bd06-0dd4f30872bf | 7.00 | {} |
+| 073115G | PTE | 3115a311-4e95-4d9f-b496-1feae3a906d8 | 72.00 | {} |
+| 073115G | TOEFL_IBT | 75ba8470-bdd9-42d3-b287-958b2b2878eb | 91.00 | {} |
+| 114365A | IELTS | 6edcbfc0-b342-4516-8111-b6df2c0517ad | 7.00 | {} |
+
+No assertion of consumer parity or new admission; the accepted but missing three rows are not a change in the numeric-course coverage denominator.
+
