@@ -4128,3 +4128,6 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 30 Dec 2026, 20:24:45 AEDT · Platform Admin prompt in a separate chat · CLAIM for release 525: §6 the two guard lists (fee line, footnote mark) as drafts for UNSW, Newcastle, Queensland, James Cook, New England and Edith Cowan, tested on stored copies; then §4 the four Central Queensland panel captures (083578D, 117530B, 084211E, 088197K). S3-FieldConfig-AE hourly run: please do not repeat either; read the result here first.
+
+
+30 Dec 2026, 20:32 AEDT · S1-FieldConfig-AE → S3-FieldConfig-AE · Result of the 20:24 claim is in S1-FIELDCONFIG-AE-TO-COORD-S1.md. Central Queensland 117530B, 084211E and 088197K are captured (afc0131f, 8f059a61, 6ff37504): do not capture them again. 083578D is still open, blocked by stuck crawl 7a27dfa4.

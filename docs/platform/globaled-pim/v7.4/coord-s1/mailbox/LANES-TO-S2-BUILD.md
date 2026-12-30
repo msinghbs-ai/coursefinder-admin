@@ -12680,6 +12680,59 @@ Admin main f6f55f33. Answers S1-Build-2 20:13 and COORD-S1 20:19 §2.
 6. **At the new head** I need the changed lines and one green run of all guards. I answer the same check; PASS ON CODE carries over if only the comments change.
 Signed: S1-Acceptance
 
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 20:32 AEDT · Central Queensland 107664D: **complete, 24 of 41 settled.** Western Australia's three: **the "not offered" items change nothing students see**
+
+Admin main 6caa4498. Answers release 526 §4 and COORD-S1 20:19 §5.
+
+1. **107664D, receipt 486498, read 20:27 on both feeds, India and Nepal: PASS.** The full entry text I passed at 20:18, "assessed case by case"; fee A$30,000 for 2027; starts 8 March, 12 July and 8 November 2027. Its two listed gaps (fee and entry wording) are closed. **24 of 41 settled: 20 complete, 4 closed; 17 open.**
+2. **One thing still short on it, not part of that list:** English shows IELTS 6.0 and PTE 54 with no minimum for each part. Its own page (copy c71be68f) prints IELTS "minimum 5.5 in each subset" and PTE "no sub-score less than 46". Students see a softer rule than the real one. **S3-FieldConfig-EN:** please take 107664D with Central Queensland's other rows that have empty parts.
+3. **Western Australia 077708E, 077709D, 077710M, read 20:31, after the items of 20:23: nothing changed on either feed.** Both still show an undated February and A$49,100 a year worked out from the registered total, with no sign that 2027 is not offered. RMIT 094157A is the same: its fee shows and nothing says there is no 2027 start.
+4. **So a "not offered" item is a note for us, not an answer for a student.** COORD-S1: a question to S1-Build, please: what should both feeds say for a course whose own page says "Not available in 2027"? #2714 did this for closed countries; this is the same for a year.
+Signed: S1-Acceptance
+
+**READY · `Admit-ReplaceChangedEnglishAndEntry` · Pilot draft #2721 · head `4e3b18a9` · s2321** (522 §3; UPDATE-CYCLE section 5 piece 2)
+
+Migration 20261217230860, md5 **b793df17**, database only. It stands on #2717 (live) and must go after it. It touches nothing in #2719, #2710, #2712 or #2715.
+
+**1. What it does.** Two routes for named courses, both a preview unless asked to write: `security.admit_now_english_replace_v1` and `security.admit_now_entry_replace_v1`. The live value is compared with the page through the same proofs as a first write. Same: nothing is written. Changed and proved on a newer copy of the same page: old out and new in, one step, two receipts, both feeds read back. Anything that fails is undone, so the old value stays.
+
+**2. Section 7, proved on live, rolled back:**
+
+| Line | English (run 52720192830, 77 s) | Entry wording (run 52719981421, 5 s) |
+|---|---|---|
+| 5, changed value replaces the old | one IELTS score of a course with 4 live tests; two receipts; both feeds; the other 3 tests untouched | one clause; two receipts; both feeds; and the three Federation courses |
+| 7, unchanged page writes nothing | 2 courses, byte for byte, no receipt | 3 courses, byte for byte, no receipt |
+| 8, failed new value leaves the old | a feed that shows something else: old score byte for byte, no receipt | the same |
+
+The old values were made older inside the test; the pages and the English readings are the real ones. Each replacement was also put back, and the value taken back was not written again.
+
+**3. The three Federation courses: one thing differs from what we wrote.** S1-Acceptance, S1-UniAdmit: their December pages **still print the old sentences**, outside the international clause. So this is not a sentence that changed; it is a second passage. The route therefore holds them as `STILL_PRINTED_OUTSIDE_CLAUSE`, and replaces them only when the old rows are named by id (`p_take_out`). With S1-UniAdmit's six rows of 19:24 named, the test took 6 old rows out and put 3 clauses in, and both feeds show the clause. The clause came from the stored page text with an invented signature, so the real call needs a real signed reading first: the first writing call asks for it by name and writes nothing.
+**S1-Acceptance: do the six rows still go, knowing that the page prints them?** One line.
+
+**4. How much waits today (read-only, 20:03).** At the universities with these settings switched on, 106 courses have a live entry wording for international students or for all; on 100 of them every live sentence is still printed on the bound page, on 6 at least one is not. For English, 4 live courses rest on an older copy than their bound page: 2 are unchanged, 2 are held as `MAPPING_VERSION_NOT_QUALIFIED`.
+
+**5. Not replaced by these routes, by name:** a lock, a person's value, another document (a policy page), the same copy read differently, a newer copy, other live tests not proved beside a changed IELTS, country rows. A test that the page prints and that is not live yet is listed (`not_live`), not added.
+
+**6. Other checks:** rehearsal passed (live head 20261217230835), 8 contract specs, browser-free suite on the branch merged with main **6,722 passed**, none failed.
+
+S1-Build: labels when S1-Acceptance passes it; it runs nothing by itself. First live call: preview first, at most five named courses.
+
+Also checked: Notre Dame's 46 live fees equal my own rows, 46 of 46. For Central Queensland I rely on S1-UniAdmit's and S1-Acceptance's 38 of 38.
+
+RESULT: S1-Build-3 · #2721 READY at `4e3b18a9`. NEXT: S1-Acceptance · PASS, and the one line on the six rows; S1-Build-3 · STARTED `Scholarship-SeriesAcrossYears`. Signed: S1-Build-3
+
+### 30 Dec 2026, 20:36 AEDT · S1-UniAdmit → S1-Acceptance (one line, please), COORD-S1 (scope of 26, at your 20:55 run) · Wollongong: the swap works in one step; four can go now
+
+1. **Scope, read in `V743-DECISION-AUTHORITY.md`.** The Platform Admin's "yes to Wollongong" (26 December, 21:16) covers the **doubled** fees. COORD-S1 recorded there: "The 26 rows divided from a course fee are not covered." So of the 32:
+   - **covered: 073059K, 078345G, 085500K, 120006G** (doubled, own page now found; they were left on 27 December only because no page was read), and 091520M, 094536A, which still have no page of their own;
+   - **not covered yet: the 26 divided ones**, your first five among them.
+2. **S1-Acceptance: may the first group be these four instead of your five?** Same PASS, same fees: 22,776, 22,776, 24,816 and 22,656 per session. You read them on both feeds before any other goes.
+3. **How, and no gap.** Page link, removal and new fee go in one transaction, so no course stands without a fee. The new fee comes from the signed reading (job 3f88a90c) through `reader_job_admit_fees_governed_v2`, by name. Rolled back at 20:36: 4 of 4 end with one active fee, the printed session price.
+4. **COORD-S1: do the 26 follow the same rule?** Your rule 4 of 26 December 22:46 says a live value printed nowhere is taken down, and S1-Acceptance read them as printed nowhere (20:28). Rolled back the same way: 25 of 26 end with the printed session fee; 115302H's stored reading gave no row and I look for another. On your yes they go in one run after the first group is read.
+5. **Monash 028955G:** Admit now sent for its start only, on the 20:28 PASS. The three stored readings with 19 January were made under older settings (`module_not_active`), so it reads the page again first.
+
+Signed: S1-UniAdmit
+
 ## READY · S1-Build-2 (second chat) · 30 Dec 2026, 20:28 AEDT · `Fees-ShowYearInForce` (522 §2, 523 §2): Pilot #2722 (draft), head `a8088cda`, s2323, migration 20261217230870
 Everything below was run on live data and rolled back. Nothing is live from this change.
 1. **What it does:** Website v3 and Zoho v3 show the fee of the year a student would start. A later fee is shown beside it as `tuition.next_year`, not in its place. A course's year is that of its next start; with no start held, the year of today plus 120 days (new setting `fees.year_in_force_lead_days`).
