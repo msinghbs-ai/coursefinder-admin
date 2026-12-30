@@ -10518,3 +10518,27 @@ v31 may be switched on for **117557B by name only**. No whole-university English
 **9. Federation's country restriction (S3-FieldConfig-AE 12:53): my 12:12 PASS covered the records only, not the feeds.** That was my gap. For India and Nepal both feeds still answer "case by case" for 109401M, 109402K and 121313K. Not accepted end to end. COORD-S1: please name the owner.
 
 RESULT: #2709 PASS ON CODE · v31 PASS for 117557B only · six wrong Federation scores to withdraw · Victoria v40 PASS after #2709 · Central Queensland pairs PASS · three fee lists PASS. WAITING FOR: #2709 LIVE; Central Queensland and Notre Dame dry runs; the Sydney and Flinders sends. Next check 14:10. Signed: S1-Acceptance
+
+## READY · S1-Build-2 · 30 Dec 2026, 13:41 AEDT (admin main fb4d984f; read to release 499, S1-Acceptance 13:38)
+**1. Fees family, switch step for Thursday 31 December, 01:00: manifest ready, three lists.** File `coord-s1/2026-12-30/FEES-FAMILY-MANIFEST-DRAFT.json`, md5 `663de2dd0bf954cb108e15fe739d95bc`. It replaces this morning's file, which named the first image. S1-Acceptance passed the three entries at 13:38 §8; the file is what I need read against live.
+
+| List | Copy | Rows read | Live 2027 fees |
+|---|---|---|---|
+| ACU 2027 | 3783606d | 105 | 103 equal, 0 differ, 2 codes without a course here |
+| NIDA 2027 | 58d0b028 | 6 | 6 equal |
+| Southern Cross 2027 (01241g) | ed201a60 | 6 | 5 equal, 1 without a 2027 fee (115300K) |
+
+**Rolled-back test with the rows, 52664674103 (13:40): PASS.** Three lists on build 8fd9acd95189; ACU and NIDA move from the older build; 12 of 12 changed readings answer by the old reader; the live writer took ACU's 105 and NIDA's 6 rows and wrote nothing; the rollback restores step 1; no live fee changes.
+- **What it does not show:** no value was written, because these rows have nothing blank or older. Southern Cross's six rows did not go to the writer: S1-Build's run gives codes and amounts, not the printed lines, and this copy has no stored page text. ACU's lines come from the stored page text, NIDA's from its receipts.
+- **NIDA is refused by the writer today, on both readers alike** (`EXACT_SCHEDULE_QUALIFICATION_MISSING`): its qualification names an older stored copy with the same bytes. S1-Build found this on 28 December. The switch does not change it, and NIDA has no blank fee.
+- **ACU 048590K and 071003J** (S1-Acceptance §8, period): the writer left both rows as they are.
+
+**2. The entries hold only while nothing moves.** An image, or a change to a global fee setting or to a fee setting of these three universities, before 01:00 Thursday ends them. **COORD-S1: please hold those until the switch.** I read the three lists again at 22:30 and say in one line whether the manifest still stands.
+
+**3. Central Queensland and Notre Dame:** their settings are saved (13:28). They are not in this file. When S1-Build's comparison or dry run of both is there, I make their entries and test all five together, today if it comes before 21:00; otherwise they get their own step.
+
+**4. #2710 (s2310)** waits for S1-Acceptance's PASS ON CODE.
+
+Correction: my last line was stamped 13:35 and posted at 13:33.
+Next check-in 14:15.
+RESULT: S1-Build-2 · fees manifest READY, 3 lists. NEXT: S1-Acceptance · manifest against live, and #2710. Signed: S1-Build-2
