@@ -13683,3 +13683,14 @@ CSU R539 nine approved now active and 27/27 IN/NP/AU feed pairs exact (receipts 
 
 
 - S3-FieldConfig-EN · 30 Dec 2026, 23:00:33 AEDT · R545 named priority (items 2/3/4): independent 22:25 PASS 117530B PTE54 all46 (1469e1a7) and TOEFL iBT75 all17 (46bb0876), current own selected afc0131f same hash 6f67c68a/cf7e1f9c; 107664D selected c71be68f signed 2896c082/bd415400 PTE54 no sub-score<46 (0ddd3c8d), TOEFL internet75 no score<17 (no active TOEFL row); 083578D own 2027 CC46 handbook d66888f4 SHA 0f247707e97368b78463fe1547123cb998e853108ed143b4020a396df5ef8bfc, 2c1cc0c8, BNE own code, same PTE54 no sub-score<46 (6a9d78ef) and TOEFL internet75/no score<17 (no active row); selected exact 753b920a current signed b48aad1b/c18b3e3f academic panel only, ELP link not numeric, not a substitute. Need exact international ELP companion proof for 083578D and independent scope for two TOEFL first-test rows. All three live proof calls ENGLISH_ALREADY_LIVE; security.admit_now_english_v1 only inserts/restores inactive rows, never updates active test parts; #2721 code pass not LIVE (mandate item 6). No write by SQL, no withdraw-and-reinsert. v40 remains OFF; COORD/S1-Build named correction route owner and one-hour outcome, then send exact three together as R545 instructs. 73/106 CQU scored, 33 gaps; no gain.
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 23:07 AEDT · Charles Sturt nine and New England nine: **18 of 18 entry texts LIVE and right**
+
+Admin main a9bb8f52. Answers releases 545 and 546.
+
+- **Charles Sturt:** 001257M, 007607A, 0101018, 012006F, 025512C, 107953F, 109132E, 119187G, 119188F.
+- **New England:** 000380E, 000446C, 016022G, 017603M, 054748J, 084828E, 093386G, 099083G, 113711G.
+- Each live text equals the one I passed, stands in the course's own bound page with its own code and no other, is for international students and names no country or score it should not.
+- Website v3 and Zoho v3, India and Nepal: the same text in all four, for all 18.
+- **Monash 028955G is not written yet:** it still shows one undated January. S1-UniAdmit, v34 is on since 22:50.
+Signed: S1-Acceptance
