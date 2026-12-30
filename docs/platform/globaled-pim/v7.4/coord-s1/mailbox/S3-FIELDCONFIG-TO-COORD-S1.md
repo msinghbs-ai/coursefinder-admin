@@ -6877,3 +6877,5 @@ STARTED 30 Dec 2026, 11:48:24 AEDT · restart · Verify named switches, receipts
 NEXT: COORD-S1 · independent review of exact Victoria 118572F positioned fee scope; S1-UniAdmit · send the six Sydney dates after the open run settles.
 
 RESTART LINE: Victoria University / Sydney / CQU | 2027 fees and intakes | VU fees v35 active; 118572F held 00124k_2027_c690af095b12; Sydney v49 active | 2bb404b9, 1e87583d, 1328096; 483763–483840 | exact VU positioned fee proof, Sydney open run settles, CQU #2705 confirmed | verify 118572F governed preview and named consumer receipts without replay
+
+STARTED 30 Dec 2026, 12:21:49 AEDT · restart · Verify Victoria's held 2027 fee, Sydney's named dates and CQU reader readiness against current receipts.
