@@ -1253,3 +1253,43 @@ Draft v23 (active v20 plus 48 named courses). 21 refused, one reason each. Full 
 
 ### S1-FieldConfig-FEE2 · 30 Dec 2026, 23:37 AEDT · 2027 research fees by field
 Calculator copy 157745bf prints an annual 2027 international fee for each PhD and Master of Philosophy field. 30 registrations match by name, 16 are near names. 5 masters are not for student visas and 3 fees stay withdrawn; 24 others are in none of the three 2027 lists. Lists: `../coord-s1/2026-12-30/FEES-2027-FEE2-READY.csv` and `-REFUSED.csv`. Nothing written. Route: question 1 in the lane's outbox.
+
+### 30 Dec 2026, 23:55:13 AEDT · Release 550 §7 · UWA 2027 HDR fee route · mandate items 3–4
+
+- Baseline 325 active courses, 242 existing 2027 tuition values, 83 fee gaps. New tuition values live: 0. The only source is UWA’s [International Higher Degree Research 2027 fee calculator list](https://www.fees.uwa.edu.au/Browse/BrowseCourses?feeType=INTHDR&feeYear=2027), exact stored copy `157745bf-9e04-4000-be83-318275340811` SHA `0993afaee4f6f0085af00c6a2215747a54916229a89c28f5c37117aece5dee3a`, fenced, nontruncated text job `f7f48ee1-210b-41e1-a233-3e6d1869fb2d`, build `8fd9acd95189`. It prints a 2027 annual fee at 48 credit points. The comparison covered all 207 unique composite identifiers in the signed list and all 30 proposed gaps, with no fee worker call.
+- Exact-title identity exists downstream: `security.fee_schedule_bind_v1` and `public.svc_fee_schedule_preview` can bind a row with a blank registry-code field by an exact unique title. The read-only 207-row preview gave 35 bound rows, of which 13 agreed with existing tuition and 22 represented 11 gap courses listed under two fee-stream codes each. All 11 retain their printed 00810/IC variant in the fixture, and their 00830 counterparts independently quote the same amount. A separate 11-row preview returned 11 exact-title inserts, zero conflicts and zero unbound. This is a database preview, without verified reader/apply eligibility. Same filter rejects the other 19 from the proposed group.
+- No configured fee-list reader can emit that title-only input here. The inspected legacy HTML `parseRows` requires a registry-code cell before selecting a fee. The core `mapAnswer` requires a non-empty signed code span (`FEE_OPERATION_SPAN_MISSING` for a title-only row). Its own-code route requires a signed pair of composite university code and exact registry code on the course page. The six selected signed course sources show shared 00810 or 00710, with no composite suffix proof for these courses. Neither 00810 nor 00710 nor a near name can identify an individual specialisation. No UWA 2027 fee schedule registered. Do not substitute a synthetic blank CRICOS or feed SQL preview rows to the writer. COORD-S1 owns disposition of the 11; the other 19 and the separate 16 near-name cases remain for exact evidence or Layer 4. Fee-worker hold until the 01:00 read-back observed.
+- Website v3 and Zoho v3 showed the same registry totals without a 2027 headline fee for 003314B, 037149G and 078218D. Retained control 015857E still shows A$42,300 annual 2027 on both feeds. No capture, admission, settings change or receipt.
+
+| Registrations | Exact source result | Next |
+|---|---|---|
+| 003314B | 00810/IC-COMPSC · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 003317K | 00810/IC-ENG · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 037146K | 00810/IC-DENTPUB · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 037147J | 00810/IC-DENTBIO · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 037148G | 00810/IC-DENTPAR · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 037149G | 00810/IC-DENCLIN · A$61,700 annual · exact title | Existing signed extraction/binding proof needed |
+| 037157G | 00810/IC-MEDPUB · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 037158F | 00810/IC-MEDBIO · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 037159E | 00810/IC-MEDPARA · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 037160A | 00810/IC-MEDCLIN · A$61,700 annual · exact title | Existing signed extraction/binding proof needed |
+| 055301K | 00810/IC-MATHS · A$55,300 annual · exact title | Existing signed extraction/binding proof needed |
+| 003310F | 00810/IC-HUMB · printed “and” differs from catalogue “&” | Independent exact identity or Layer 4 |
+| 003319G | 00810/IC-ECOMS · printed “and” differs from catalogue “&” | Independent exact identity or Layer 4 |
+| 078203M | 00710/IC-MEDPUB · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078206G | 00710/IC-MATHS · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078207G | 00710/IC-MEDCLIN · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078208F | 00710/IC-MEDBIO · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078209E | 00710/IC-HUMSOCG · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078210A | 00710/IC-LAW · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078211M | 00710/IC-GEOL · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078213J | 00710/IC-ALVA · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078216F | 00710/IC-ANIMAL · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078218D | 00710/IC-COMPSC · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078219C | 00710/IC-DENCLIN · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078220K | 00710/IC-DENTBIO · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078221J | 00710/IC-DENTPUB · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078222G | 00710/IC-DENTPAR · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078224F | 00710/IC-ENG · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078267F | 00710/IC-ED · printed Research qualifier differs | Independent exact identity or Layer 4 |
+| 078472A | 00710/IC-HUMB · printed Research qualifier differs | Independent exact identity or Layer 4 |
