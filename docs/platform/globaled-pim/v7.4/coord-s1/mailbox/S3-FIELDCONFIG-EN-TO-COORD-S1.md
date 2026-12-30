@@ -4798,3 +4798,6 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 30 Dec 2026, 12:46:47 AEDT · restart · English-only AU53 reader qualification, current live status and reason register; resume from stored restart line.
 
 CLAIM 30 Dec 2026, 12:48:25 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · English · S3-FieldConfig-EN · COORD 12:40 release493 §3 narrow v29 with explicit refused controls and whole bound-page review.
+
+
+30 Dec 2026, 12:56:08 AEDT · HANDED-ON Federation University Australia | English | v30 narrow successor (COORD 12:40 §3; S1-Acceptance 12:12 conditional) · draft check OK, 14 exact cases/6 empty/8 expected nonempty (121283M HOLD); original v29 FAIL 3/8 retained. Five label-first known scores stay explicit expected empty. 130 distinct bound evidence / 149 bindings full manifest 17aae325; 6 extra own unique-title signed sources, fresh proof pending. Fees28/intakes25 untouched. S1-Build confirm second image then S3-EN full stored-page test + S1-Acceptance review all nonempty except separately accepted 117557B; no other write. Sheet Federation L12/AU53 H19 verified, no activation/write/capture/credit. 157/169, 12 gap reasons. 14:00 switch/18:00 priority at risk. NEXT: S3-FieldConfig-EN · second confirmed build full v30 test; VU v39 domestic-only review and CSU exact pins while waiting.
