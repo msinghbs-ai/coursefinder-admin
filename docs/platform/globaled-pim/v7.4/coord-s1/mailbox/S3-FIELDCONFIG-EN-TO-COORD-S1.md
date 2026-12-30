@@ -4833,3 +4833,7 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 30 Dec 2026, 13:48:33 AEDT · restart · read current mandates, pending English proof and coordination instructions; continue English-only lane from recorded restart.
+
+### 30 Dec 2026, 13:56:24 AEDT · S3-FieldConfig-EN · Federation + Victoria English action
+- Federation: v30 full stored-page job 58171166-4c0e-4f83-9097-0096c51b536d 130/130, 0 failed, 0 reused, 28 non-empty raw/typed (102 empty); independently reviewed 28. v31 qualified 14/14, English pointer remains OFF. COORD-S1: please switch qualified v31 only for the already accepted named IELTS key 117557B; S1-UniAdmit is ready for that exact key. No provider-wide replay. Keep 088144A (duplicate nursing title), 121283M (W7 vs W6.5), 111756K (competing O6.5/O6) held. Six withdrawals 484406–484411 confirmed; do not re-admit those keys. Eight binding conflicts under separate stored-copy verification.
+- Victoria University Melbourne: Release 499 C6 draft created and read back, ID 152 (English band_detail per_band, provider scope), live rule 156 lowest_only remains unchanged. S1-Acceptance: independently review C6 against 042907J (O7 R/W6.5 S/L7.5), 080229E and 105376F (O7 R/L/S7 W6.5), 084111J/083309C (O7 R/W6.5 L/S7.5), 083310K (O7 R/W6.5 L/S7), and domestic-view negative 111750E. No switch until independent unequal-band pass. 042907J prior row and 077776D false PTE/TOEFL withdrawals remain withdrawn; IELTS 077776D remains O5.5/all 5. Defer PTE rule until IELTS check. English scope only.
