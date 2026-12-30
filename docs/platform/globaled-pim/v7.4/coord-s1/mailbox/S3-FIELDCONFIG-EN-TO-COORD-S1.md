@@ -5216,3 +5216,5 @@ STARTED 31 Dec 2026, 02:48:47 AEDT · restart · English-only restart: refresh m
 CLAIM · 31 Dec 2026, 02:49:50 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · English only · 13 numeric gaps; 8 retained comparison flags (4 high, 4 low); reuse current actual region=int and exact signed course scope. Other lanes' shared settings/entry not touched.
 
 CLOSED 31 Dec 2026, 02:57:27 AEDT · Curtin University · English · 352/365 scored / 13 exact gap reasons, no pointer. Two new exact own-international alternate retained-row conflicts (020852A, 074654E), current signed c39f7e44 / c93393ec 2/2 each, handoff da750d28 to independent COORD/S1-Acceptance, no raw/typed English; B6 existing held, no change to selected pins. 4 stored reads est US$0.002; capture/AI/activation/admission zero. University record c1962c57, native Curtin 2027 L12 and Field Configuration AU53 H16 2/2 matched, 13 neighbors unchanged; visual render not inspected. Next JCU.
+
+CLAIM 31 Dec 2026, 02:57:46 AEDT · S3-FieldConfig-EN · James Cook University · English only · 129 active / 13 gaps from restart coverage, revalidate current exact reasons and live own-page conflicts.
