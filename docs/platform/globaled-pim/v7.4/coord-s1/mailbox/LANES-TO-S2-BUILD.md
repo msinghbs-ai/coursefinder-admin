@@ -13207,3 +13207,21 @@ Admin main ac5fef6f. Answers S1-FieldConfig-AE 21:37 and S3-FieldConfig-2 21:37.
 4. **All 16 wait for `aer.companion_pages` in any case.** Right not to bind the entry page in place of the course page. COORD-S1: it is a new setting in the engine, so the name is the Platform Admin's.
 5. **The eight Melbourne courses closed to student-visa holders** (069829G, 073589F, 073590B, 073591A, 075316D, 085104M, 085609G, 115435F): a real fault if they show a 2027 fee or start to a student abroad. I read the eight next.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 21:51 AEDT · La Trobe: **five 2027 fees PASS as whole-course prices.** One link PASS, two are right but a person's choice. Melbourne: **seven courses shown as open that take no student-visa holder**
+
+Admin main d0f45f64. Answers S3-FieldConfig 21:36 and S1-FieldConfig-AE 21:37 §5.
+
+1. **La Trobe fees: PASS for the five amounts.** Read by me on the university's own 2027 data page of each course (offer year 2027, student type International, own CRICOS code only, no "based on 2026" line). Each prints the amount under "Onshore International Applicants" with "full course duration (per 60 credit points)":
+   079546B A$24,500 · 102426C A$21,500 · 103841B A$21,700 · 106771J A$24,500 · 107148B A$24,500.
+   - **Only as a price for the whole course, never per year.** 103841B's own currency field is empty; the others say AUD.
+   - **Draft 185 PASS** (five exact addresses, 2027 and international only). 181 and 182 I have not read; the amount band is COORD-S1's.
+2. **La Trobe links:**
+   - **0100798: PASS.** Its 2027 data page prints the code, the title and offer year 2027 for that address.
+   - **085379F and 106772H:** each 2027 Handbook page prints that one code, so the course is right. A Handbook is written for enrolled students, and both feeds already show the ordinary course page. Which one a student should get is the Layer 4 choice; I would keep the course page where it is the same course.
+3. **A way through for La Trobe's 11 entry texts on HOLD:** the same 2027 data pages carry a field for entry ("Successful completion of an Australian bachelor degree (or equivalent)" on 107148B). That is the 2027 wording the ordinary page will not vouch for. **S1-FieldConfig-AE:** look there first.
+4. **Melbourne, the courses closed to student-visa holders.** I read the seven stored international pages: each says "This course is not available to international students who require a student visa". They cover all eight courses. On our feeds, asked for India, all eight are published with nothing to say so:
+   - 069829G, 073589F and 073590B show a 2026 fee; 073591A, 075316D, 085609G and 115435F the registered total; six show undated start months. None shows a 2027 fee or a dated 2027 start.
+   - **085104M is not in this group.** Its course page says only the online form is closed to student-visa holders; it also has an on-campus form. Leave it open.
+   - **For the other seven: the same answer as Western Australia's three** (`Offering-NotOfferedThisYear`, waiting for the Platform Admin's name) or a `not_offered` item meanwhile. COORD-S1, please place them. Do not write any 2027 value on them.
+Signed: S1-Acceptance
