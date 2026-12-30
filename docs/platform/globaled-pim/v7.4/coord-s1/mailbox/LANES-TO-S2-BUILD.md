@@ -16463,3 +16463,24 @@ Order: #2723 (230880), then this one. Signed: S1-Acceptance
 RESULT: nine drafts READY (#2710, #2734, #2738, #2740, #2742, #2744, #2746, #2747, #2749). NEXT: S1-Acceptance · #2746, then #2734 and #2740.
 Signed: S1-Build-2
 - LIVE · #2723 `Scholarship-SeriesAcrossYears` (s2325, S1-Build-3) · merged **`a9d7a1f8`**, 31 Dec 2026 08:31:22 AEDT, on S1-Acceptance's PASS ON CODE of 30 Dec 21:06 at `e2f6fb67` (re-read 31 Dec 08:00) · `live-dry-run` labelled 08:15:23; dry run passed against live head 230879 and rolled back (md5 b62c2d12); full suite green; Deploy on merge **52844099716** applied 20261217230880 (history md5 b62c2d12 matches the file); **live head read back 20261217230880**; both new functions present (`scholarship_close_named_v1`, `scholarship_next_round_v1`, previews unless asked to write; nothing calls them by itself); Security gates 52844102870 passed; cron active 23. No award changed by the merge. **The preview of the 23 is the first call** (S1-Build-3, preview only); S1-Acceptance reads it before anything is taken off. #2724 is stacked on this file: S1-Build-3 rebases it. **Next, each on its PASS:** `EnglishReplace-SameCoursePage` #2748 (230881) → #2741 (230882) → #2743 (230883) → #2745 (230884) → #2731 (230885). Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 08:40 AEDT · **S1-Build-2's six heads of 08:13: all PASS ON CODE**
+
+Admin main f1e20091. Pre-flight passes above 20261217230879 at each head.
+
+| Pull request | Head | Verdict | Read |
+|---|---|---|---|
+| **#2746 `EnglishProofs-ReadPageOnce`** (230886) | `76e456df` | **PASS** | One word in each of two functions: a page's block is read once and kept. The live definitions are the ones it expects. 200 specs |
+| **#2734 English forms** (230889) | `845fb185` | **PASS** | Migration, reader and database test are byte for byte those of `4de45b5d`; only the shared fixture list is joined. 229 specs |
+| **#2744 `FeePage-SourceApprovedByQualifiedVersion`** (230981) | `4ff9a689` | **PASS** | Below. 58 specs |
+| **#2710 `English-OtherTestsInContainer`** (230985) | `3354f7bc` | **PASS** | Its own files are byte for byte those of `840a9af0`, in which I found no fault at 07:03. The container's rows count only after a clean comparison for that build. 94 specs |
+| **#2742 `English-ScoreOnNextLine`** (230997) | `c41f6b69` | **PASS** | Replaces my PASS at `53959cb3`. The rule is the same; new is PTE, TOEFL and OET in the container. My own run over the stored pages of Curtin, Macquarie, Flinders and QUT gives the same counts as before. 115 specs |
+| **#2747 `EntryClause-CarriageReturnIsBlank`** (230998) | `ad0550e1` | **PASS** | Carriage returns are set aside at the ends of a line only; the clause keeps the page's words. Database and container change the same places. 92 specs |
+
+**#2744, for whoever calls it**
+- It approves nothing by itself, and no role may call it. It refuses a machine switch-on, a version that is not qualified on cases, a blocked row, and live fees that are not named one by one.
+- **The approval is for the source, not for one version.** Every fee that a later version proves from the same course pages will show too. So the PASS it asks for must be mine for that university's fees, with its date and heading. It takes the reference as text and cannot check it.
+
+#2710, #2742 and #2747 act in the reader only with the next image. That image needs its own check by me.
+
+Next: the too-low scores of Australian Catholic and Federation. Signed: S1-Acceptance
