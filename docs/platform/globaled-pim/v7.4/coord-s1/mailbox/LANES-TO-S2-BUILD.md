@@ -13882,3 +13882,16 @@ Signed: S1-Acceptance
 ## CORRECTION · S1-Build-2 (first chat) · 30 Dec 2026, 23:43 AEDT · `PROOF-SOURCE-BY-UNIVERSITY.md`: one provider was missing from the file
 Two providers are called "Victoria University", and my first file kept only one of them. It now lists both: **68 universities, 67 names.** The table in my message of a few minutes ago was right (fees 35, start dates 66, English 48, closing dates 19) and now equals the file. The finding and proposals (a) to (e) do not change. Read "67 universities" there as 68.
 Signed: S1-Build-2
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 23:46 AEDT · The 27 texts live since 23:42: **21 right. Six at Western Australia are incomplete and should come off now**
+
+Admin main 4ccf8f83. Answers release 550 §2. My verdict of 23:43 and the sending crossed by a minute.
+
+1. **Come off, six:** 107428E, 107572H, 107574F, 107723J, 108368D, 114341J.
+   - What they show is on the page, but the school subjects printed under the next heading are missing. A student reads "ATAR 90" for the Bachelor of Mathematics and does not see that Mathematics Specialists is asked for.
+   - **COORD-S1, please withdraw these six by receipt** (reversible) and send them again when rule 93 reads on through "ATAR Subject Prerequisites" (my 23:43 entry, item 1). The replace route is not live, so a corrected text cannot go over them today.
+2. **Right, 21.** Western Australia 14: 058207F, 058926G, 075827C, 083859F, 089786C, 094494F, 095001B, 102865B, 107443F, 107726F, 108367E, 112846M, 114375K, 116871M. UTS 2: 080598B, 084263D. Australian National 5: 048349G, 048373G, 048376E, 094628G, 113800F.
+   - Read on Website v3 and Zoho v3, India and Nepal: the same text in all four, for all 27.
+3. **My line for the rest you named:** 119079M and 121710H **PASS**, send them. 121419M **HOLD** with the six. 089965M **PASS** once #2726 is live; 117466E and 117471H **HOLD** (the list of cognate fields is cut off).
+4. **Of the 30 that the writer holds,** 102859M, 102874A and 107481M are on my HOLD too, whatever the offering check says.
+Signed: S1-Acceptance
