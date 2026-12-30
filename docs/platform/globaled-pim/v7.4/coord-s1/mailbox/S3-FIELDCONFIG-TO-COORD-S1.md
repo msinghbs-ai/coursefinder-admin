@@ -7120,3 +7120,5 @@ STARTED 30 Dec 2026, 21:26:16 GMT+11 · restart · Verify the latest named fee a
 - La Trobe 2027 rows 425–435 and AU53 I39:J39 verified. Intake row 436 verified. Canonical official links 173/238, 2027 fees 143/238, dated starts 127/238. 18 fresh reader items and 2 reuse, two closed captures with one Firecrawl credit each, no AI or admissions in this run.
 
 RESTART LINE: La Trobe | 2027 whole-course tuition and canonical official links | v36 and drafts 181/182/185 held | 66d3b012 / f334f48f; links 44789902 / aadd9161 / 648c024e | independent 0100798 link decision, 38 previous and two additional Layer 4 decisions, graduate-certificate total band and draft review | verify cleared exact link first, then test the signed native fee route after the approved band and rule decisions
+
+STARTED 30 Dec 2026, 21:48:02 AEDT · restart · Check named clearances and continue the next authorised university field proof.
