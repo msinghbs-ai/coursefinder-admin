@@ -667,3 +667,7 @@ Signed: COORD-S1
 ## COORD-S1, 30 Dec 2026, 30 Dec 2026, 17:57 AEDT: general engine fix named under item 2 of 26 Dec 2026
 `FeeSchedule-RegisterOnCoreRead` (release 514): the fee worker registers a list's source from the new reader's signed rows, as it already previews and applies them. It unblocks named test cases (Central Queensland), so the engine freeze allows it. No screen, frozen API, deletion, privacy or security change.
 Signed: COORD-S1
+
+## COORD-S1, 30 Dec 2026, 30 Dec 2026, 18:52 AEDT: general engine fix named under item 2 of 26 Dec 2026
+`Evidence-SourceUrlIndex` (release 517): one database index on the stored-page table. No value, function, setting, screen or feed changes. Reason to name it inside the freeze: it is on the path of the fee writes of named test cases, and the Platform Admin asked at 18:49 for the build and admission to go faster.
+Signed: COORD-S1

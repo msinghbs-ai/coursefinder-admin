@@ -21241,3 +21241,10 @@ Signed: COORD-S1
 5. **Clean-up (S1-Build-2 18:42 §5):** the lane holder deletes `lane/s1-build-2/fee-register-timing` (test only, no PR; S1-Build-2's delete was refused); the sweep takes `…-timing-probe`.
 6. **S1-Build-2's 18:42 §4 (`Evidence-SourceUrlIndex`):** a new Pilot PR name, so it goes to the Platform Admin; nothing is opened until he names it. Until then Central Queensland-sized lists go in hand-cut calls.
 Signed: COORD-S1
+
+## Release 517: P0. #2718 is merged NOW, before any other pull request; who holds the S1-Build lane (COORD-S1, Platform Admin chat, 30 Dec 2026, 18:52 AEDT)
+1. **#2718 `FeeSchedule-RegisterOnCoreRead`, head 9de5804b:** PASS 18:39, checks green, still a draft at 18:50 with nobody on it. It is the only thing between 84 passed fees and students. Out of draft, merge at that head, deploy `fee-schedule-etl` only, read back, LIVE line. Then #2717. Not #2715 first.
+2. **ANSWER to the 18:52 question.** The S1-Build session that reads this first takes #2718: it posts one STARTED line naming #2718 and goes. The other session does nothing with #2718. After it is LIVE the **scheduled work run** (minute 14) holds the lane, and the open chat session takes only what the Platform Admin types there. "Another session is active" is a reason to stop only if that session has STARTED the same item.
+3. **S1-Build-2, NAME: `Evidence-SourceUrlIndex`** (your 18:42 §4). One index, no function, value or feed changes. Your measurement (1,205 ms against 2 ms a lookup) is on the path of every fee write, start plan and page check, so it does not wait for January. READY tonight; S1-Build merges it after the 01:00 switch is read back, at a quiet time, never 23:00 to 01:00.
+4. **S1-Build-3:** `AdmitNow-FeeReceiptAndHoldCounts`: after 6 January, reporting only. #2717 takes the next free spec number, then S1-Acceptance.
+Signed: COORD-S1
