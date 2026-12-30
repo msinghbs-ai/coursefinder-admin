@@ -9,10 +9,10 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 |---|---|---|---|---|
 | 1 | v7.4.3 working from end to end | One university goes through every module, twice, with no hand step | Tested in parts; never run whole | Rehearsals Thu 20:00 and Fri 20:00; **Sat 2 Jan 18:00, fixed** |
 | 2 | The 41 student test cases (India, Nepal) | S1-Acceptance counts each one: value live on Website and Zoho, or proven not published | 28 at its 22:00 count | Fri 1 Jan 18:00 |
-| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 35, starts 47, English 3, entry 7 | Date set Thu 10:00, from measured pace |
+| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 35, starts 47, English 3, entry 8 | Date set Thu 10:00, from measured pace |
 | 4 | Every gap ends in an answer | A value, or "not published" with the page or site map as proof | About 16,100 gaps: 4,240 with the words on our page, 5,151 needing a central document, 6,715 with no course page | With 3 |
 | 5 | New Zealand, then Canada | As 3 and 4 | New Zealand starts at 3 universities; Canada none | After first results, Thu 10:00 |
-| 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The automatic daily start needs his yes | First run Sat 18:00 |
+| 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The daily start is approved for Federation | First run Sat 18:00 |
 | 7 | Old jobs, routes and screens gone | Switched off, then removed | 78 switched-off jobs have no decision | Decisions Fri 12:00; removal Sat 16 Jan, on his yes |
 
 **What the simulated run found, and when each fault closes** (Federation 117557B, next year's fee, starts, entry and awards sent through every module, 30 Dec 19:04 to 19:12: [`coord-s1/2026-12-30/SIMULATION-NEXT-YEAR-117557B.md`](coord-s1/2026-12-30/SIMULATION-NEXT-YEAR-117557B.md)). Added 30 Dec 2026, 22:47 AEDT, release 542. These belong to item 6; item 6 is not done while one is open.
@@ -21,9 +21,9 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 |---|---|---|---|
 | Next year's fee is shown as today's | #2722 | Code passed | Thu 22:00 |
 | A changed English score or entry text never replaces the old one | #2721 | Code passed | Thu 22:00, with #2722 |
-| Closed awards stay on the site (23 confirmed); next year's round shows beside the old one | #2723 | Code passed. Taking the 23 off needs an approval reference (more than 20) | Fri 12:00 |
+| Closed awards stay on the site (23 confirmed); next year's round shows beside the old one | #2723 | Code passed. Taking the 23 off: approved 30 Dec 23:29 | Fri 12:00 |
 | Nothing looks for next year's fee list, or reads a changed page again | #2724 and #2725 | #2724 waits for the joint test; #2725 has one fix to make | Merged Fri 18:00, switched off |
-| Nothing starts the update | A daily start for what is due, one university first | **Waits for his yes** (section 2, rule 6). Until then a person starts it | First run Sat 18:00 |
+| Nothing starts the update | A daily start for what is due, one university first | **Approved 30 Dec 23:29 for Federation only** | First run Sat 18:00 |
 | Some writers still use the old database check | S1-Build with S1-Acceptance list them by university and field | Not started | Answer Mon 4 Jan 12:00; before old parts go, 16 Jan |
 | Both feeds give only the lowest English skill, not all four | Addition to the v3 feeds | No date | Date set Mon 4 Jan |
 
@@ -58,7 +58,7 @@ Admit every value a university publishes, from its own stored pages, verified, a
 3. **Compute in the container.** Pages are read in the reader container on stored evidence. The database only checks signed results and stays small. There is no fallback to database or edge-function page parsing.
 4. **GOLD2.** Values come only from the university's own stored page. A course is matched by its country's register code (CRICOS in Australia only), then the university's own code, then its exact name in the page title, heading or breadcrumb. A close name with several agreeing attributes goes to Layer 4, where COORD-S1 decides. "No CRICOS printed" is not a reason to refuse. Full table: [Course identity in every country](README.md#course-identity-in-every-country) (Platform Admin, 28 Dec 2026, 06:09). No value is invented: a date with no day stays without a day.
 5. **One admittance flow.** Stored evidence, then the reader its configuration names, the identity match, the validator, and one recorded outcome. There are no side paths and no status set by hand.
-6. **On demand, not schedules.** Admission runs when asked, through the on-demand run (UI or API). Chats call it without a browser.
+6. **On demand, not schedules.** Admission runs when asked, through the on-demand run (UI or API). Chats call it without a browser. One exception, Platform Admin 30 Dec 2026, 23:29: a daily start of the update cycle for Federation from 2 January 2027, 18:00, for what is due only.
 
 ## 3. Who does what (stay in your lane)
 | Lane | Does | Never does |
@@ -105,7 +105,7 @@ Admit every value a university publishes, from its own stored pages, verified, a
 
 ## 7. Current programme
 - **Delivery mandate, hour by hour** (Platform Admin, 30 Dec 2026, 09:29): [`coord-s1/V743-DELIVERY-DATES.md`](coord-s1/V743-DELIVERY-DATES.md). Every lane reads it at every start. Done means live and read back; a missed item is first in the next hour.
-- **Update cycle** ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md), COORD-S1, 30 Dec 2026, 19:32): how a value is looked at again, replaced and ended. Rule 6 of section 2 stands until the Platform Admin answers its section 6.
+- **Update cycle** ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md), COORD-S1, 30 Dec 2026, 19:32): how a value is looked at again, replaced and ended. Its section 6 was answered on 30 December, 23:29: Federation, from Saturday 18:00.
 - **UNTETHER-01** (`globaled-pim/v7.4/coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md`): one generic core, configuration extracted from code, one cutover, then retirement.
 - **On-demand design:** `globaled-pim/v7.4/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
 - **Decision note:** `globaled-pim/v7.4/coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
