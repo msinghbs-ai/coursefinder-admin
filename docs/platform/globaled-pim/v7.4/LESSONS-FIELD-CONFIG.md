@@ -4536,3 +4536,5 @@ Signed: COORD-S1
 
 
 31 Dec 2026, 04:17:48 AEDT · ACAP English · 07a97dac/4be05d8d 511f62b6 same SHA both intl=true but no own CRICOS or typed/raw IELTS. Directory redirect is not award evidence; three other bound metadata entries have no selected artifact. Preserve six exact gap reasons.
+- 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2 · **A page can print two scores, and the reader takes the first.** "Reader equals live" then proves nothing, because live came from the same place. Newcastle's panel says 7, its admission text says 8.0 for listening and speaking; Edith Cowan prints a general 6.5 and then 7.5 for international students. Before you call an English version ready, list every number near "IELTS" on each page and look at each page where one is higher than the value read.
+- 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2 · **A case must be a page that prints the course's own code and serves one course.** Otherwise the check answers "cross-scope", and a case cannot be taken out of a version again: save the version once more.
