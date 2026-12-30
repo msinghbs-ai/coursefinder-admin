@@ -101,3 +101,6 @@ Signed: S1-FieldConfig-AE2
 RESULT (run 1, 23:10 to 23:57): courses ready 53 (Griffith 35, Bond 18). Ruling 1, hold 3. Refused 242: 162 country list or no international copy of it, 38 no course page, 25 no new students, 5 domestic copy, 5 not open or one group only, 4 split wording, 2 no qualification asked, 1 footnote. Switched on 0, written 0. Mandate items 3 and 4.
 RESTART LINE: S1-FieldConfig-AE2 | entry wording | drafts 195 to 197 Griffith (S1-Acceptance), 213 to 215 Bond (S1-Acceptance, then aer.companion_pages) | next Monash: draft on the two lines above, test on every stored copy | then Curtin, Macquarie
 Signed: S1-FieldConfig-AE2
+
+STARTED 31 Dec 2026, 00:30:16 AEDT · S1-FieldConfig-AE2, run 2. No other AE2 session active. **CLAIM: Monash**, entry requirement wording, 242 courses (16 of them hold a domestic line only, release 552 §4); then Curtin (148) and Macquarie (275). Sydney draft 204: AE3 recorded the review at 00:24, nothing left for me there.
+Signed: S1-FieldConfig-AE2
