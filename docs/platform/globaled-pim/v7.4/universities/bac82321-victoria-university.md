@@ -999,3 +999,25 @@ Native sheet verified Victoria University 2027 L12 and Field Configuration AU53 
 ### 30 Dec 2026, 14:52:08 AEDT · 115012G July start live
 
 S1-UniAdmit published the 26 July 2027 start. Receipt **484622**, active catalogue row `a32e2bd7-df1a-4dad-bf8c-73b0d496c605`, copy `cce904d9`, v41 job `e0297541`, build `8fd9acd95189`. The copy's signed quote is “Course starts 26 July 2027.” Canonical, Website v3 and Zoho v3 show 15 February (retained, receipt 484621) and 26 July. One additional start on an already-covered course and zero first fills. The `/international` reader binding is 484533. S1-UniAdmit's exact official-link attempt `91df438a` said `LINK_REPLACED_REJECTED_OR_HELD`; the base URL is still published and the decision is with COORD-S1. Live scan: 208 active courses, 82 link and 110 intake gaps. No capture or replay.
+
+### 30 Dec 2026, 14:59:47 AEDT · English — v39 complete second-image cases and exact writer boundary
+30 Dec 2026, 14:59:11 AEDT · EN Victoria Melbourne: v39 second-image tests 12/12 fields b7e77b80 + 12/12 same-SHA text ad4d772f/43e69bac (1 reuse), 2/2 nursing fields 3c390124 and text f2ff55e4. 042907J, 084111J, 083309C portable O7 R/W6.5 L/S7.5, exact singleton identity; first fill + two component additions pending C6 152 independent review/activation and v39 qualification. 080229E/105376F O7 R/L/S7 W6.5 matches existing; no rewrite. 083310K O7 R/W6.5 L/S7 but live identity HOLD contradiction_unmatched_code (sister 117853E); 111750E signed Domestic only, audience not_offered and identity HOLD despite portable typed row. 006759D suspended; four signed copies c82e5a4a print 083310K/117853E not own, 2027 guide confirms 083310K only. Never enrich suspended or transfer sister scores. Original six VET/foundation cases pass and 059112E stays empty. 170/208 covered; 38 gaps. C6 draft unreviewed, live lowest_only, no EN switch/write; 0 capture/AI. Lesson: signed portable output is not governed audience/identity proof; a code on reviewer list must still be active and own-scope.
+
+Signed fields b7e77b80-bf06-4e41-b32e-12e8e9fafa77, page text ad4d772f-7b2e-4622-8266-64d025ebb047/43e69bac-8e20-4981-95bc-c6fee27e9185. Fields proof digest 83a96ae46759e197b9c3609b01cb065d4e6c3a2cbd840cb1a39bbc0c567ea6db. Read-only live comparison matched 042907J, 084111J, 083309C, 080229E, 105376F; 083310K and 111750E hold contradiction_unmatched_code, 111750E audience not_offered. 006759D lifecycle suspended, canonical historic ba8ee02c stays intact. Independent acceptance 14:15 §5 covered five named cases, two additional nursing cases requested and sent; notify acceptance of narrower scope. Exact typed proof table (O/L/R/W/S):
+
+| CRICOS label | Evidence ID | SHA256 | O | L/R/W/S | Outcome |
+|---|---|---|---|---|---|
+| 113243H | 09adc0a0-4ecf-483a-bb67-6cc96ce5622a | f8d93b31d444593e6aeebaabad7d3dfc0ddc9aa652c1567af12a96ae5cac2000 | 6 | 5.5/5.5/5.5/5.5 | portable typed |
+| 109628C | 0aa7e6b5-2922-4338-b80f-9f9c3dbdaaac | 0453318071d874f8571f127612ebbdf62d29d1230cfd85575aec135deb365085 | 6 | 5.5/5.5/5.5/5.5 | portable typed |
+| 111132J | 31310f4b-2be9-4bbe-b094-25b58fa82378 | 285e7c041d24c7391a2487200af2995a76c4c5a378f141150a7b77a83971f5eb | 6 | 5.5/5.5/5.5/5.5 | portable typed |
+| 096078F | 3a9a3a0c-6c3c-40b0-8499-3df26847e0a5 | 56fbd1432e8210d68c53e7c4bd579b1027d4690209c02fe4dfb6c1473812e0e8 | 5.5 | 5/5/5/5 | portable typed |
+| 109765E | 40d21a78-02aa-4fdd-991c-2dffe71149e9 | 32e0b8814cd4e26d828dd7c089829225da60c9534eaae4a1625b7e319fe7e5d9 | 6 | 5.5/5.5/5.5/5.5 | portable typed |
+| 059112E | 58494d1e-5675-4c46-a8d4-5b84c8d2c9a6 | a9f7e0d7b06c9d68f7cb4c24069e3b729b4880bccd9e943319a330d6b022b49f | null | — | negative |
+| 084111J | 652e4a7d-8317-4aaa-9d77-fc27d56d2e08 | 3ad503b2c2d230bb302923bad47514ffc2ce9946cdb69b1ab3bf0e0fb654a2cc | 7 | 7.5/6.5/6.5/7.5 | portable typed |
+| 118572F | 78d7e6e8-ff7b-48e4-a72c-15f5b0c0907e | abf5d952950d4260f8844861fbb55a8990a5a5bfe269d0c3f274074055ec158f | 6 | 5.5/5.5/5.5/5.5 | portable typed |
+| 042907J | b7e48e37-b032-4b5c-ba84-0f79637edb28 | 43abb38300f03cb88191a64ad3eb345067fb6ea89b4db57fc29e031da2db5ada | 7 | 7.5/6.5/6.5/7.5 | portable typed |
+| 111750E, 113574M | bcb6e2e7-933a-496d-ba47-69aa0f5a0514 | 48ea0098db3a54592ac2a8f90b30a30917afe6da21b362b14a1e93ff1f3a33de | 7 | 7.5/6.5/6.5/7.5 | domestic HOLD |
+| 083309C | d05b6191-2bf7-4322-9097-f36bc1cc7d61 | 758168c7291905f15a7db39af4c998c5b6a5a20dede51e0ef866137cf295a653 | 7 | 7.5/6.5/6.5/7.5 | portable typed |
+| 083310K, 117853E | d0808c49-5035-4cb4-b781-6d85d4d6454c | 46cc6a4d2ae5f979b0e27100c350927658ccc76d18fc3814e9f4168cb64183bf | 7 | 7/6.5/6.5/7 | sister identity HOLD |
+
+C6 draft 152 unreviewed; live provider band_detail lowest_only rule 156. Qualification and switch require independent reviewer; no activation or admissions by EN. No cost for captures; 0 credits, signed container estimate US$0.0155. Native sheet L12/H14 exact value+format readback, neighbouring cells unchanged (combined four targets / 10 adjacent cells).
