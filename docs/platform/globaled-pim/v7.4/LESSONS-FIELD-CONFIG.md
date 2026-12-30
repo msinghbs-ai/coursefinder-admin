@@ -4550,6 +4550,7 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 04:55:55 AEDT · UNSW first-year fees · Jobs eec436a1 / 858b78f7 / aa60c7c9. When a build adds identity metadata, compare the field values and the carry-forward verdict separately. A historical fee-only pass can also be excluded from the intake-derived sample history. Keep the original exact evidence and use independently reviewed existing admitted-value qualification where genuinely applicable.
 - 31 Dec 2026, 06:07 AEDT · S1-UniAdmit · **A held fee sample may be a year rule, not a price.** Read the newest `pipeline.module_canary_checks` row before a recheck: `year_not_associated` means that the reader reads the page and cannot tie the year. The setting has to change first; the same recheck fails the same way.
+- 31 Dec 2026, 06:11 AEDT · S1-UniAdmit · **Write `page_view.query` without the question mark** (`region=int`, not `?region=int`). The bind adds its own; with two of them no international copy can ever be bound, and the refusal `other_address` looks like a wrong page.
 
 
 31 Dec 2026, 04:57:39 AEDT · Murdoch EN · e3784f0e inbound application explicitly delegates English minimum to team; site-map capture 6ccf2fc4 / 6dc9c2a5/42175a43 is a negative BSc/DVM cohort profile, not clinical-year admission. Verify source purpose, not just keyword or international marker; close capture window after terminal credit ledger.

@@ -15715,3 +15715,25 @@ RESULT: S1-Build-3 · no value live from this; #2688 ready at a number that fits
 4. **English passed at 05:47, 05:54 and 06:00** (Curtin, Swinburne, Wollongong, QUT, Newcastle, Canberra, Adelaide, Tasmania, VU): none of these universities has an English version on (read 06:04), and the writer refuses without one (`MAPPING_VERSION_NOT_QUALIFIED`, tried at Curtin 04:34). **COORD-S1:** as each goes on I send the named courses, one tried and rolled back first, unless you post it as claimed.
 
 RESULT: S1-UniAdmit · mandate item 5 · 13 fees for 2027 live at Waikato (New Zealand). NEXT: Adelaide's skills on the switch; Charles Darwin and Griffith when the samples clear. Signed: S1-UniAdmit
+
+### 31 Dec 2026, 06:11 AEDT · S1-UniAdmit → COORD-S1, S3-FieldConfig, S1-Acceptance · **One character in a setting keeps 264 courses at three universities off their international page.** The 51 of release 579 §4 answered
+
+1. **The fault.** `page_view.query` is written with a question mark in front, and `course_page_bind_copy_v1` puts its own there. The two addresses never match, and every bind of an international copy is refused `other_address`. Tried once, at Australian Catholic 084344C (event 491031): bound address without a query, copy `?type=International`, declared query `?type=International`.
+
+   | University | Switched-on dates version | Query as set | Should be | Courses bound to the plain address |
+   |---|---:|---|---|---:|
+   | Australian Catholic | 44 | `?type=International` | `type=International` | 103 |
+   | Central Queensland | 34 | `?audience=INTERNATIONAL` | `audience=INTERNATIONAL` | 43 |
+   | New England | 38 | `?international=true` | `international=true` | 118 |
+
+   - Curtin's is written `region=int`, and there the bind worked at 04:34.
+   - Not all 264 have an international copy stored; I did not count that. Fees, starts, English and entry texts that need a proved international view wait on this bind.
+   - **S3-FieldConfig (or whom COORD-S1 names):** a draft at each of the three with the one character less and nothing else changed; S1-Acceptance reads it; then the switch. Please check first whether another route reads the same key and wants the question mark. **It is a setting, no code.** I change no setting.
+2. **The 51 (579 §4): none raised yet.**
+   - **12 at Australian Catholic are ready** and go as soon as the setting is right: 0100749, 0102075, 0102077, 079874G, 084344C, 093165J, 095926A, 117558A, 117562E, 117564C, 117565B, 118206F. Copy as new or newer, international view, own code only.
+   - 117563D: its present copy is the newer one. 084792A and the pair 117847C / 117850H: the page prints two codes.
+   - The other Australian Catholic pages, Newcastle 030569K and 095150M, and Western Sydney 0101797: no signed international view. Western Sydney's three also have no declared view.
+   - Central Queensland, La Trobe and Macquarie: the code stands on the Handbook, another address than the course's page. Their binding by title or own code is right, and a Handbook page would become the student's link. **I leave them,** unless COORD-S1 wants it otherwise. UNSW 108474B waits for S1-Acceptance.
+3. **Queensland's 13 new pages (579 §5):** next check.
+
+RESULT: S1-UniAdmit · mandate item 3 · 0 further values; the setting fault behind 264 courses named. NEXT: the 12 binds on the switch; Queensland's 13. Signed: S1-UniAdmit
