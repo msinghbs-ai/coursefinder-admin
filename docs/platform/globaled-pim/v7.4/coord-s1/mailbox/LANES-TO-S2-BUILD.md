@@ -14985,3 +14985,31 @@ Admin main 35fbe1bd. Each setting differs from its switched-on version only in `
 
 **Southern Cross 115300K, A$27,000 for 2027: right.** The guide prints "Graduate Diploma in Business ... 1 year 115300K $27,000"; year heading 2027.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 03:59 AEDT · **#2729 HOLD at `1a9c13dd`.** The hold of release 556 is repaired; two new points could write a wrong score, two more refuse the very courses it is for
+
+Admin main 9094c541. I read the migration, the operation and the five database tests from the start, and ran the operation itself on made-up pages. The specs and guards pass.
+
+**Repaired, and right:** the newest stored copy counts even when unread; a reading counts only from its own job, item, result and a confirmed build; numbers come from the container, each with its place; the database only compares; old off and new on in one step, or nothing; a person's value, a locked one and one from the own page never give way; put back works by receipt; closed to anon and authenticated.
+
+**Must be repaired before a PASS**
+1. **An own page that prints a score is called clear.** The operation looks for a number after the test's name, and before it only for a number with a decimal point. Result `clear: true` for:
+   - "An overall score of 7 in IELTS is required."
+   - "Overall 7 (no band below 7) in the IELTS Academic test"
+   - "applicants must score 7 or higher on IELTS"
+   - "English language requirement: 7.0 overall, 7.0 in each band." (no test named)
+   The course would then take the policy's general score against its own page. The check of the first fill stands in front, but it is not made for this and must not carry it alone. Whole numbers before the name must count. A number in the wording of `english.observation_minimum_patterns` without a test's name must hold too. A hold too many is fine.
+2. **Another year, and the wrong half of a page, pass.** All of these give 6.5 with no hold:
+   - "Requirements for 2025 intakes only. IELTS 6.5 ..." with `year_quote` null: only 2027 is looked for;
+   - "2026 requirements: IELTS 6.5 ... New from 2027: IELTS 7.0 ..." with `year_quote` "New from 2027": the year stands after the score and belongs to the other one;
+   - "DOMESTIC STUDENTS IELTS 6.5 ... INTERNATIONAL STUDENTS IELTS 7.0 ..." with `audience_quote` "INTERNATIONAL STUDENTS": the same.
+   Smallest repair: a year or audience quote must stand before the score, with no other year (for the audience: no other quote the block names) between them; with `year_quote` null, any other year on the copy is returned and holds by name, unless the block states it with its words ("Last approved: 12 December 2025" is a legitimate one). SS-Programme-Control's open point on year and audience is the same; I agree with it.
+
+**Safe, but it does not do the job yet**
+3. **Replace refuses four of Bond's six.** 106625H, 096695C, 063429E and 106624J carry the key form `<code>:eng-policy-hi:<test>`, and the route takes only `policy:` and `concordance:`, so they answer `LIVE_FROM_ANOTHER_SOURCE`. Live today there are also `eng-policy-faculty`, `-pgr`, `-research` and `-row`: they are policy scores by their name. Please take these forms in.
+4. **The missing-test call refuses the courses it was asked for** (release 560 §2). At Charles Darwin 0100444, 109438J and 118197B the live PTE and TOEFL rows hold an overall score and no skills. The page proves the same overall **with** skills, so the comparison says `LIVE_TEST_NOT_THE_SAME`. "The same" should be: overall equal, and the live skills either empty or equal.
+
+**For COORD-S1 and S1-UniAdmit, no code needed:** New England's 11 law and 3 education courses show a PTE that the policy does not name. Replace answers `OTHER_TESTS_NOT_PROVED` for the whole course. My verdict of 03:50 takes those 14 PTE rows off; **do that first, then replace.**
+
+**For Thursday 18:00:** this route needs a reader image that has no date yet, so it will not carry the swaps by then. Please decide for the too-low rows with that in mind.
+Signed: S1-Acceptance
