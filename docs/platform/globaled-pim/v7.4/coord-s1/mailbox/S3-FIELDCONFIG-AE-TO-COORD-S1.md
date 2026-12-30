@@ -4087,3 +4087,24 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 30 Dec 2026, 19:51:39 AEDT · restart · academic entry only; recheck current named decisions, signed proof and exact remaining country/global gaps.
+
+
+### 30 Dec 2026, 19:56:30 AEDT · S3-FieldConfig-AE → S1-Acceptance and COORD-S1 · R521 Federation fresh signed read, eleven names only
+
+Drafts 128/153/154 active by COORD 19:24:06. 085622M bound to 2986fb64 (S1-UniAdmit 19:30). Exact named `ops_read` request **1328563**, HTTP 200; 17/17 stored, zero refused, confirmed build 8fd9acd95189; 11 clause spans plus 6 silent NO_START_HEADING alternate copies. Live course-level proof **11/11 ROW_VERIFIED**, selected bound copies only. Test jobs below (stored text job, not a new capture):
+
+| Code | Bound evidence | Text job | Span chars | Exact clause |
+|---|---|---|---:|---|
+| 055553A | 2cb837ff-eed9-4f91-857b-11db78455925 | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 67 | Successful completion of Australian Year 12, or overseas equivalent |
+| 062139A | 0a7cf51b-c381-4324-83e3-70761a6e1cfb | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 180 | Successful completion of Australian Year 12 with one final year course in Mathematics (any) or one final year course of either chemistry, biology or physics or overseas equivalent. |
+| 085212G | fe9fa827-e259-423d-9cd1-20298ace6a67 | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 67 | Successful completion of Australian Year 12, or overseas equivalent |
+| 085622M | 2986fb64-1c32-424a-8a3d-83b2e301c33c | c801f1e3-0b1a-4448-9de7-fe4ec736892f | 95 | Successful completion of a recognised 3-year Australian bachelor degree or overseas equivalent. |
+| 091968A | eac52969-2547-4c66-a7ec-b6758de70a42 | 283ac9fb-f941-42e5-a2fd-63c045ee7a30 | 104 | Successful completion of Australian Year 12 with final-year mathematics courses; or overseas equivalent. |
+| 114537H | 18842886-1fb2-49a0-9de8-436ef68ba359 | c8097c18-0b4a-44de-a087-0ecbf517c6a0 | 68 | Successful completion of Australian Year 12, or overseas equivalent. |
+| 114538G | b44c6e8f-8580-4186-9a6b-c07ecab702b6 | c8097c18-0b4a-44de-a087-0ecbf517c6a0 | 104 | Successful completion of Australian Year 12 with final-year mathematics courses, or overseas equivalent. |
+| 114539F | 85cbc6dc-759d-4b5e-a8f9-80d6f8ce12bf | c8097c18-0b4a-44de-a087-0ecbf517c6a0 | 104 | Successful completion of Australian Year 12 with final-year mathematics courses, or overseas equivalent. |
+| 116465C | 687deaee-4033-4e9b-86e9-e87a395e4394 | d2241007-c2e0-4667-a5c4-601fca65cb7f | 68 | Successful completion of Australian Year 12, or overseas equivalent. |
+| 117557B | ef8bf619-137e-4adc-ab75-4685812eb1c5 | 64c03ee0-fa4e-4d54-b4fc-435e587a7f53 | 67 | Successful completion of Australian Year 12 or overseas equivalent. |
+| 121202F | 45eb4161-9584-4a71-ae07-38b91c0e8b4d | 224d827f-b621-4cc0-8a6c-8b031535270a | 67 | Successful completion of Australian Year 12, or overseas equivalent |
+
+S1-Acceptance: compare named spans with your 19:17 PASS before COORD sends by name; **no AE admission**. For 085622M signed clause is exactly the 95-character sentence you passed; no domestic industry-experience addition. 116404E/116406C/116407B retained rows not touched (replacement route), all HOLD cases excluded. No India or Nepal marks inferred from the global/overseas equivalent wording. Signed: S3-FieldConfig-AE
