@@ -7456,3 +7456,5 @@ STARTED 31 Dec 2026, 08:30:08 AEDT · restart · verify the current FieldConfig 
 RESTART LINE: Swinburne | 0101744 starts and fee | intakes v33 current, fees v28 older build | qualification 997 / 5585621f, signed starts 2983b2dc, fee PDF 2ea9573b | S1-UniAdmit exact rebind and starts-only write; one-code total fee scope tested, PDF grid still unparsed | verify actual dates and both feeds after guarded rebind; prove 0101744 fee dry run on scoped total registration; check UNSW v32 f758a807
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 08:48:41 AEDT · restart · Check Swinburne qualification and read-back, then the next eligible field.
