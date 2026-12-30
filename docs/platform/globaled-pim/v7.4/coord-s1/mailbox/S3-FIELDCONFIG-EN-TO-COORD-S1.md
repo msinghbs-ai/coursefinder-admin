@@ -5138,3 +5138,5 @@ NEXT: Victoria University English, bac82321 (37 gaps), then remaining eligible r
 RESTART LINE: Charles Sturt University | English | v28 draft, v7 older | current gate 52; prior cb20729c | COORD qualification & central writer, CQU d0fc86a9/0726030f exact companion scope and #2721 LIVE; Torrens 121765D page binding and skills-band proof | Victoria University bac82321 English whole cohort, first named priorities if changed.
 LESSON: Same URL can contain different selected modals; explicit international ELP must be separately captured and signed, without overwriting the AE binding. A page score, module proof, or old active pointer is not canonical admission.
 Finished: 31 Dec 2026, 00:07:14 AEDT
+
+STARTED 31 Dec 2026, 00:46:59 AEDT · restart · English-only AU53: read current mandate and coordinator, resume exact priority and university gaps.
