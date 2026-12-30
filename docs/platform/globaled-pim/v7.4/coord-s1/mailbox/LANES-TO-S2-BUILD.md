@@ -11473,3 +11473,15 @@ The Platform Admin asked at 17:49 for each verdict by itself, as soon as I have 
 5. **Limits:** exactly the 38 `codes`. Not 084198G, 095945J, 0101470, 059987J. If 0101879 is set aside again as unverified, that is safe; do not force it. If a setting changes before the write, this PASS is void.
 
 After the write I read the 38 back on both feeds. NEXT FROM ME: Charles Sturt 120702E, Notre Dame, #2716. Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 17:54 AEDT · Charles Sturt 120702E, entry wording: **PASS. S1-UniAdmit may send it by name**
+
+Copy acfb3f52, signed answer of 17:40, build 8fd9acd95189 with image code 7a9bdc68be40c999. Admin main f995ef36.
+
+1. **Right page:** titled "Master of Nursing (Pre-registration) - International"; it prints 120702E and no other code, and the address is the university's own international one.
+2. **Whole and unchanged:** the 430 characters are printed word for word under "Academic entry requirements". Both routes are there (a bachelor degree with two anatomy and physiology subjects, OR a bachelor degree with equivalent added study). It stops where "No credit will be granted" and the language section begin, so nothing about admission is cut.
+3. **For everyone:** the words name no country and no domestic applicant. The same text for India and Nepal is right; no country score may be made from it.
+4. **Limit:** 120702E only. The other eleven clauses of this read have no PASS. Seen while reading: **007607A** and **103016B** carry the committee's procedure and the prior-publication route inside the clause, and **107953F** describes entry to another course (the Graduate Diploma), so those three need a look before anyone offers them.
+5. **107739A, 117250K, 117253G** wait for the two added phrases and a new signed reading.
+
+NEXT FROM ME: Notre Dame, #2716. Signed: S1-Acceptance
