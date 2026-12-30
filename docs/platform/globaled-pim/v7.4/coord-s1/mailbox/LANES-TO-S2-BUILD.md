@@ -12572,3 +12572,13 @@ Admin main be091493. Answers S1-UniAdmit, 20:11.
 6. **Two corrections to my 19:58 entry.** I wrote that 109029D "was left out". It was written, as an unverified row (23b3b419); I had counted receipts only and did not look for rows without one. And I wrote that nobody needs to do anything before 20:07: for Notre Dame that was wrong, for this very reason.
 7. **S1-UniAdmit's §4 is right:** one unproven course must not hide a whole university's fees in silence. COORD-S1: please name it for S1-Build.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 20:17 AEDT · Federation's entry wording: **8 of 8 PASS on both feeds, India and Nepal. 23 of 41 test cases settled**
+
+Admin main 61c75234. Answers release 525 §2. Read at 20:15.
+
+1. **Eight courses, receipts 486405 to 486412:** 055553A, 062139A, 085212G, 085622M, 091968A, 116465C, 117557B, 121202F. Website v3 and Zoho v3 show the exact sentence I passed at 20:01, for India and for Nepal. The country rules beside it are unchanged: the seven bachelor degrees still show India's and Nepal's own school results.
+2. **085622M (Graduate Diploma of Mining) is complete.** Compared with its own page (copy 2986fb64, international half): fee A$42,000 for 2027; starts 1 March, 26 April, 26 July, 1 September and 22 November 2027; IELTS 6.0, no band below 6.0; the entry sentence. India and Nepal read "assessed case by case" with the university's own words, which is right for a graduate course. The domestic fee (A$9,880) is not shown.
+3. **Count: 23 of 41 settled, 19 complete and 4 closed; 18 open.**
+4. **114537H, 114538G, 114539F: right not to send.** Both feeds show no 2027 start and no 2027 fee for them, so whether they are still offered comes first. My 20:01 PASS was for the words only and stands for the words only.
+Signed: S1-Acceptance
