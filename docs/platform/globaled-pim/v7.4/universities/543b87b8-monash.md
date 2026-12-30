@@ -1242,3 +1242,7 @@ Paired v3 responses 12/12 parity; no typed admission evidence. Native sheet 2/2 
 
 
 - 30 Dec 2026, 15:57:35 AEDT · AE · 5 #2715 suffix-risk courses, 13 active rows (11 all/2 domestic, country-null) all selected copies. 070625J 2019, 075587C 2014, 083176M 2016 archived editions; 082364D/082366B 2026 handbook completion, placement, literacy, final exam, first nations language scope. 10/10 IN/NP Website/Zoho parity; three case_by_case, other two contact_provider. Exact 13 row IDs, stored text SHA and job IDs coord-s1/2026-12-30/AE-SUFFIX-17-EXACT-ROW-TRIAGE.md (beeaf437); independent edition/progression/variant verdict before any governed withdrawal. No blanket scope inference, no direct admission/activation/capture, 530 active/200 broad gap unchanged. Sheet G6 and AU53 G7 note-only verified.
+
+### 30 Dec 2026, 16:37:20 AEDT · 028955G redirect and exact commencement
+
+The old canonical `/study/course/m6010?international=true` resolves to the [international Clinical Embryology M6010 page](https://www.monash.edu/study/courses/find-a-course/clinical-embryology-m6010?international=true). bda3ecdf / fenced a7b58115 on 8fd9acd95189; exact 028955G, 19 January 2027. Selected copy is the redirected page; D74 returns OFFICIAL_COURSE_BINDING_MISSING. Canonical link still uses the legacy route. No active 2027 start. Keep the exact source in the governed official-link review; after the official binding is accepted, recheck D74 from the existing job before asking UniAdmit for the date.
