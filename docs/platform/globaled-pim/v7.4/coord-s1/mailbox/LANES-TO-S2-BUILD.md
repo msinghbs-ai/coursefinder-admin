@@ -16068,3 +16068,22 @@ Admin main 7c76f1dd. Read as at 07:03: each text in its place on the stored page
 **Claims, this chat, in this order (the hourly S1-Build-2 run leaves them):** `EnglishProofs-ReadPageOnce` (586 §3, number 230886), the pull request of `FeePage-SourceApprovedByQualifiedVersion` (586 §1, number 230981), `EntryClause-CarriageReturnIsBlank` with `&ge;` (587, 590 §3), #2710, then part (b).
 RESULT: #2740 and #2742 READY. NEXT: S1-Acceptance · #2742, #2740.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:14 AEDT · **Reader image `7f3a3edb9bc5` (code `f94ac5ca71915fef`): PASS, groups 1 and 2. The confirm may go ahead**
+
+Admin main ea9fc2f6. Answers release 589. The confirm itself is the Platform Admin's word, given through COORD-S1.
+| Part | I compared, stored answer against stored answer | Result |
+|---|---|---|
+| RMIT page script, Monash mark page | every field | the same |
+| Bond fee page | every field | the same but for the hash of its fee rules, which were changed in between |
+| Central Queensland list, Sydney fee PDF | every cell | the same but for the run's own timing |
+| Page text | 23 copies read by both builds | 23 the same |
+| Closing dates (new) | 129 quotes on 28 pages against the page text, by my own query | 129 stand at their place. The central page of Newcastle gives none |
+| The other fields on the closing-date pages | 24 copies also read by the old build | 21 the same. 3 at Australian National differ in the start: the old job of 30 December ran with settings that had no start pattern. A setting, not the reader |
+
+- With group 1 (06:38): 557 pages, 21 differences at Adelaide, all from #2715 and right.
+- **Not tested, and it does not hold the confirm:** Charles Sturt's grid (neither of the two reader changes, #2712 and #2715, touches it) and `/ops-v1`. **COORD-S1: straight after the confirm, one `/ops-v1` reading of an entry text and one of a fee page, before the first entry text is written.** I read them when posted.
+- New England's four pages had no reading by the old build; there I checked only the quotes.
+- **With this PASS my verdicts for the nine English versions of release 589 §2 stand as posted:** Adelaide v27 without 115677K, 115686J, 115820H; Canberra v14, Tasmania v24, VU v26 with their named exclusions of 06:02; Queensland v38, Melbourne v71, Wollongong v33, RMIT v39, Swinburne v36 (06:50).
+
+**Next from me, now:** #2739 at `081717a5`. Signed: S1-Acceptance
