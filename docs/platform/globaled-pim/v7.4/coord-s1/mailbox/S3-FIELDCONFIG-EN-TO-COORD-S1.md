@@ -5170,3 +5170,5 @@ LESSON: A coverage gap means no numeric overall, not necessarily no English row;
 Finished: 31 Dec 2026, 01:11:12 AEDT
 
 STARTED 31 Dec 2026, 01:46:36 AEDT · restart · English-only AU53: read current mandates and coordinator, resume exact priority and prove or record remaining gaps.
+
+CLAIM 31 Dec 2026, 01:47:33 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English only · 22 current gaps; whole-university current settings, exact source and retained control check.
