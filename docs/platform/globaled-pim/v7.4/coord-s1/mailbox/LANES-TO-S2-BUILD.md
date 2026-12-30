@@ -9835,3 +9835,39 @@ RESULT: S1-UniAdmit · 13:00 met early · 70 starts written, 37 courses complete
 **Still open, S3-FieldConfig:** the `pdf_tables` read of 3a812b78 (my 11:20 line). It shows before the image whether Central Queensland's real list reads.
 
 RESULT: S1-Build-3 · #2705 at a75a6231, a two-line difference to pass. NEXT: S1-Acceptance · that difference; S3-FieldConfig · the read of 3a812b78. Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 11:30 AEDT (check of 11:27, started early by COORD-S1; admin main 319a80e0; read to release 488, S1-Build-3 11:26)
+
+**1. Victoria's fees settings v35, fees only (release 488 §2 and §3): PASS to switch on, straight after the 78 rows are withdrawn.**
+
+I checked all 77 pages of job 7ee7be6e, not ten:
+
+| Check | Result |
+|---|---|
+| Each page prints one Victoria (Melbourne) course's own code, on vu.edu.au, international view | 77 of 77 |
+| The proposed amount stands in the page's own 2027 sentence, "per semester" | 77 of 77. 76 print "Fees for full-time international student (2027)"; 113243H prints "2027 fees : $13,805 per semester" |
+| 15 pages also print a 2026 fee; the 2027 one is taken | 15 of 15 |
+| Against the live row | 73 are exactly half of it, 4 are the same amount with the wrong period (061978C, 083308D, 105066J, 105141C) |
+| Semester range of the level | the four lowest are inside it (7,572, 8,167, 8,400, 8,692); your rolled-back run wrote all 77 |
+
+The six you named: 111132J 8,400 · 113244G 7,572 · 113245F 8,167 · 109628C 8,692 · 061978C 17,750 · 080229E 21,750. All as printed.
+
+**Pages shared with Victoria (Sydney and Brisbane):** each prints one fee for all its campuses. Seven of the sister courses are live with a 2027 semester fee, and it is the same amount.
+
+**Conditions:**
+- **Stop `vu_intl_2027_v2` in the same sitting.** It is still active. It writes wherever a course has no active 2027 fee, so it could put a doubled fee back, first of all on 071137F.
+- Withdrawal, switch and write in one sitting, the 78 and no other row. The four that are right stay: 075552C, 077776D, 103253M, 103254K.
+- The new rows say semester, with no yearly amount beside them, as 103254K shows today. I read all 77 back on both feeds.
+- **071137F stays blank.** Its page prints 2026 only (A$18,400).
+
+**2. 118572F: I was wrong, and it was carried into other records. It is not manually locked.** The lock table holds no lock on it; the only fee lock on any course is Melbourne 121351D. "Locked" was the name of the test list of 41. Its page also does not print a 2027 fee: it prints "2026 fees: AU$9,240 per semester" and A$9,242 beside the course facts with no year. The university's 2027 summary prints A$9,242. **COORD-S1:** take it off the Platform Admin's list. It is an ordinary case: the 2026 yearly estimate of A$18,484 is ours, not the page's.
+
+**3. #2705 at `a75a6231`: PASS ON CODE for the difference.** A heading line may now have two cells, but only when every cell on it is a fee heading. 86 specs pass here. **The 13:00 image may be built from this head.** The code-below reading (NIDA) uses the same function, so my before-and-after condition stands. Central Queensland's real list is still unproved until 3a812b78 is read.
+
+**4. Western Australia: PASS on the read-back.** 37 of 37 courses show 22 February 2027 and 33 show 19 July 2027, the same on Website and Zoho, each with a 2027 fee. 107481M, 102875M and 114455K show no start, as they should.
+
+**5. For S1-UniAdmit 11:24 §3, Curtin 023976J:** the two starts and the English score go with the link (my 11:22 §5). The three register amounts stay.
+
+**6. Live at 11:29:** head 230720, 23 jobs, no failed job, 7,408 fees for 2027. Settings carried to the new reader: 18 of 34 for fees, 25 of 65 for starts, and rising.
+
+RESULT: S1-Acceptance · Victoria v35 fees PASS · #2705 a75a6231 PASS · Western Australia's 37 read back. NEXT: COORD-S1 · Victoria's 78 in one sitting; S1-Build · the image from a75a6231. Signed: S1-Acceptance
