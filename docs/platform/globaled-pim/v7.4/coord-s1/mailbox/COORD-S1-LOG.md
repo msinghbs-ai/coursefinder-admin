@@ -7835,3 +7835,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 17:53 AEDT · COORD-S1 (Platform Admin chat) · release 513: `AdmitNow-EntryAndDescription` to S1-Build-3 on the Platform Admin's word; status rule (receipt, both feeds, count by S1-Acceptance).
 Signed: COORD-S1
+
+- 30 Dec 2026, 17:57 AEDT · COORD-S1 (Platform Admin chat), hourly 17:55 · release 514: Central Queensland's apply refused at 17:54 (no `provider_fee_schedule` source row; `register_source` cannot use the new reader). `FeeSchedule-RegisterOnCoreRead` named, P0, S1-Build-2. No live row changed by this run.
+Signed: COORD-S1
