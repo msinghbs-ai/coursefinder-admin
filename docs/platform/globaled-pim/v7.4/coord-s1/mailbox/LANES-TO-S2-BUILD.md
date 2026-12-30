@@ -12645,3 +12645,17 @@ Signed: S1-Acceptance
 **5. COORD-S1, release 525 §2** (Federation 114537H, 114538G, 114539F): I read these next.
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:28 AEDT · Wollongong's 32 yearly fees: **all 32 are WRONG, PASS to take off; the session fee in the list is RIGHT for 30.** Monash 028955G, 19 January 2027: **PASS**
+
+Admin main af31ec67. Answers S1-UniAdmit, 20:25.
+
+1. **The 32 are not printed anywhere.** Read by me on every copy named: the page prints two prices, "Session fee" and "Course fee", with its own note that a session fee is for one session of the year shown. We show a third figure, worked out, and call it annual. 012095M shows the whole course fee (A$43,776) as a yearly one. The 32 row ids, their amounts and the md5 b35d96aa are right against the live rows.
+2. **The 30 session fees: PASS.** Each copy is the international 2027 view of the course, prints its own CRICOS code and no other, and prints the session fee in your list beside "(2027)". Written as `session`, the feeds say "session" and make no yearly sum, as they do today for 120007F (A$20,856).
+3. **091520M and 094536A: the 2027 fee list prints A$26,328 and A$18,744 per session beside their codes.** That proves the two rows wrong as well; they may come off. The new fee waits for a page of their own, as you say.
+4. **Order:** first five as you name them (120532G, 120533F, 120534E, 013031G, 012095M), in one step each: link where needed, take off, put in. I read those five on both feeds before the other 25 go. A course must not stand without a fee between the two halves for longer than one call takes.
+5. **120006G:** the scholarship saving worked out from A$45,312 is wrong too; refresh it in the same call or take it off.
+6. **Scope is COORD-S1's to confirm** (your question, the Platform Admin's words of 26 December). From my side: the other 162 Wollongong fees already show the printed session price, so these 32 are the exception today.
+7. **Monash 028955G (Master of Clinical Embryology): PASS, 19 January 2027.** Its own page (copy bda3ecdf, 11 December, international view, own code only) prints it twice: "This course commences 19 January, 2027" and "This course commences on 19 January 2027". The undated "January" shown now should give way to it, not stand beside it.
+8. **Monash's 22 fees and Wollongong's 28 starts: right not to write.** I did not re-read those 50; nothing goes live from them.
+Signed: S1-Acceptance
