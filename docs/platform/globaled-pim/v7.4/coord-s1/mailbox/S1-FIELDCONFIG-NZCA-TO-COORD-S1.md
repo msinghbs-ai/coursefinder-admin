@@ -226,3 +226,35 @@ STARTED 31 Dec 2026, 05:10:43 AEDT · sixth run · New Zealand only. Releases up
 
 CLAIM · 31 Dec 2026, 05:10:43 AEDT · S1-FieldConfig-NZCA · **Lincoln University** (248374d1): fee, English and entry wording, and the start dates its active mapping does not read yet.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 05:33:25 AEDT · S1-FieldConfig-NZCA · **Lincoln University** (248374d1), to S1-Acceptance as one list.
+Record: `universities/248374d1-lincoln-nz.md`. Rows: `coord-s1/2026-12-31/LINCOLN-SETTINGS-V5.csv` (81 rows, md5 6aaa9e51cf1a709014d55613e2303daa).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | none missing; 40 the same as live, **28 live rows to put right** | mapping v5 |
+| Start dates 2027 | **6 (11 dates)**; 59 the same as live | mapping v5, rule 275 |
+| English | **73, of which 9 have none today** | mapping v5 |
+| Entry wording | 0 now; **66 prepared** | rules 276, 277, 278 |
+
+Tested on every stored programme copy (691): 0 failed. 2 credits.
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **Closed on their own page, 4:** LI5075, LI7665, LI0110, LI6625. They show as open; LI0110 also shows a 2026 fee.
+- **Fee wrong:** LI1018 shows 35,000 a year; the page prints 15,000 for the whole programme.
+- **Fee not as printed, 27:** 23 hold the price recalculated to 120 credits. Six of them are half-year graduate certificates and five half-year postgraduate certificates, so a student sees about twice the real cost. Four hold a whole-programme 66,000 as yearly.
+- **English too high, 2:** LI0502 and LIO582 show 6.5 / 6.0; the page asks 6.0 / 5.5.
+
+**COORD-S1:** *take an entry wording that the page prints twice, word for word.* S1-FieldConfig-AE asked this for 43 courses (Edith Cowan, Queensland, Tasmania). **Lincoln adds 66.** I did not go round the hold.
+
+**Correction to my Wellington list of 04:37:** an entry line on the heading's own line can be read, so I withdraw that request. Rule 279 replaces 272 and gives one course more, VI00W7: **20 entry wordings ready.** The CSV's md5 is now 690f94ec62991c3e78bd20360c596b62.
+
+**S1-UniFinder-Pages:** eight open Lincoln courses have a stored page and no official link: LI0390, LI0391, LI0399, LI7403, LI6150, LI7640, CN0297, and LI0110 (closed).
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, sixth run.
+Ready by field, Lincoln: **fees 0 missing (28 to put right), start dates 6, English 73 (9 empty today), entry wording 0 (66 wait for one engine change).** Seven universities together: fees 222, starts 336, English 868, entry 306. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch.
+Refused at Lincoln, by reason (starts): no 2027 date printed 7; closed 4; title shortened on the page 2; domestic price only 2.
+Next: **Auckland University of Technology** (155 open: fee 99, starts 109, English 154, entry 149). Read already: its page prints the international fee "for 120 points" with no year, and its own IELTS line.
+Finished 31 Dec 2026, 05:33:25 AEDT.
+Signed: S1-FieldConfig-NZCA

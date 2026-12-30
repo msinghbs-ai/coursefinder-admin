@@ -1,7 +1,7 @@
 # Victoria University of Wellington, New Zealand (34616965): record
 
 S1-FieldConfig-NZCA, 31 Dec 2026, 04:37:22 AEDT. Drafts only: nothing switched on, nothing written, no value by hand.
-Row by row: [`WELLINGTON-SETTINGS-V6.csv`](../coord-s1/2026-12-31/WELLINGTON-SETTINGS-V6.csv) (138 rows, md5 9355edaa168b7d90ebad0125e5cffbd9).
+Row by row: [`WELLINGTON-SETTINGS-V6.csv`](../coord-s1/2026-12-31/WELLINGTON-SETTINGS-V6.csv) (138 rows, md5 690f94ec62991c3e78bd20360c596b62).
 
 ## State by field (138 courses open to international students, 273 active)
 
@@ -10,7 +10,7 @@ Row by row: [`WELLINGTON-SETTINGS-V6.csv`](../coord-s1/2026-12-31/WELLINGTON-SET
 | Fee 2027 | 29 courses | **50 courses new (47 for the full programme, 3 per year)**; 14 the same as live; 4 more after a link | 46 print no amount we hold (35 are certificates and diplomas inside a master's page); 7 pages say "International applications are not available"; 4 doctorates are for New Zealand citizens and residents only; 4 amounts do not fit their page; 1 is not offered |
 | Start dates 2027 | 4 | **72 courses, 143 dates**; 1 adds a date; 2 the same as live; 6 more after a link | 50 none read; 7 held as above |
 | English | 115 | **130 courses, 18 of them empty today**; 10 live scores differ | 8 not named (see below) |
-| Entry wording | 73 | **19 courses** | 41 print none that a setting can reach; 2 run into other text; 3 held as above |
+| Entry wording | 73 | **20 courses**, 1 more after a link | 39 print none that a setting can reach, or print it more than once; 2 run into other text; 3 held as above |
 | India and Nepal | 0 | None on any stored page | The programme pages ask for the country first and print nothing until it is chosen |
 
 ## Drafts
@@ -20,7 +20,7 @@ Row by row: [`WELLINGTON-SETTINGS-V6.csv`](../coord-s1/2026-12-31/WELLINGTON-SET
 | Mapping v6 | fee, starts and English; replaces drafts v3, v4 and v5, and the active v2 when switched on (v2's start patterns are kept) | md5 61f6c36af8ef31ede90e5e649021f3f7 |
 | Rule 273 | `fees.companion_pages`: the new programme page counts for the fee (replaces 267) | sha256 9f3f8e17739bae68b8a7042fac6a8d7f69acd8444cabc1ebf07ab7f0ec54bc36 |
 | Rule 274 | `intakes.companion_pages`: the same for starts (replaces 268) | sha256 4ce277ae179868ad97ef7bed48931d284e4efa8bf47dd424828af5cb7a7729e4 |
-| Rule 272 | entry: headings, at most three lines (replaces 269) | sha256 2241f10ef0ea4097b1d85970676fe9a5983a5dba6ea1f89cecb730ab83c79bdb |
+| Rule 279 | entry: headings, at most three lines (replaces 269 and 272) | sha256 0a65d55605152bf73762489d853ff0e8f8d367fd16110e479c60b68071954a51 |
 | Rule 270 | entry: fee lines | sha256 730d1dd2452cec07931474d251b5a1260e7d3e602ec2dc0f3dd0e620818d504d |
 | Rule 271 | entry: footnotes | sha256 fb8416d8ef9f18033ae494ac855a98579d36fe9a37d53ac257b506ecb90e46fd |
 
@@ -47,5 +47,5 @@ Mapping v6 and rules 273 and 274 go together: without the two rules the new page
 - Captures: 17 pages asked, 12 stored, 12 credits, windows closed. Five were refused (HTTP 403, and no answer from the paid route): Laws, International Trade, Development Studies, Interior Architecture, Public Policy. Not tried again.
 
 ## Tried and closed, do not repeat
-- An entry line printed on the heading line itself ("Entry A Bachelor's degree with …", 6 courses: VI0041 VI00U9 VI005G VI004X VI00W7 VI0097) cannot be read: the wording always starts on the next line.
+- **Corrected 31 Dec, 05:33:25 AEDT:** an entry line printed on the heading line itself can be read: `start_prefix=Entry Bachelor` keeps that line. It gives one course more (VI00W7). The other five (VI0041 VI00U9 VI005G VI004X VI0097) print the line for several awards on one page, so the writer rightly holds them.
 - The entry text of the new programme pages stands under "Entry requirements for domestic students". It is not used.
