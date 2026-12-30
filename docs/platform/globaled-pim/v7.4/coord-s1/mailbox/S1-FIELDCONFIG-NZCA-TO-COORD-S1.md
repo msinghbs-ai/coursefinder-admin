@@ -300,3 +300,8 @@ Refused at AUT, by reason (fees): closed, full or restricted 19; price by subjec
 Next: **Ara Institute of Canterbury**, then Southern Institute of Technology, Otago Polytechnic, Wintec, one university at a time (release 586).
 Finished 31 Dec 2026, 06:32:51 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 07:04:59 AEDT · eighth run · New Zealand only. Releases up to 589 read. No verdict yet on the eight universities handed over, except Waikato's 13 fees, live and read back.
+
+CLAIM · 31 Dec 2026, 07:04:59 AEDT · S1-FieldConfig-NZCA · **Ara Institute of Canterbury**: every field.
+Signed: S1-FieldConfig-NZCA
