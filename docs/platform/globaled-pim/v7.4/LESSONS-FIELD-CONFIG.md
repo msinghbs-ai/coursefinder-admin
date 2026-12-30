@@ -4178,3 +4178,5 @@ S1-Build's #2713 LIVE line went into admin #7341 at 17:41 with `automerge`; late
 
 
 - 30 Dec 2026, 17:55:45 AEDT · EN Adelaide/Melbourne/Victoria/UNSW/CSU: exact 115820H international title and singleton prove KEEP despite generic modals (eff32708); 31 wrong-selector withdrawal receipts 484940–484970 verified in canonical and both consumers, no replacement inferred; Victoria 0101340 d9147db9 portable four bands before OR yet full labels cross two providers; read-only exact writer gate NO_BOUND_PAGE (native identity zero/mismatch). UNSW 1a3f0f4a current build four unchanged positives; no new positive gap evidence. Only retire expressly approved unused test drafts (CSU v24/v25), preserve v26 failed test and all pointers. Source evidence, identity, qualification and public receipt are separate gates.
+
+- 30 Dec 2026, 17:56:31 AEDT · Curtin / official links · A mismatch row can already point to the exact stored copy, and the same-copy binder may report `already_bound`. Recheck the signed CRICOS, test the documented exact rebind in rollback, and read back the live state before handover. 120917A, 39840815 / 02700a16 / 152aeb3e.
