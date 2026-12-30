@@ -13499,3 +13499,25 @@ Admin main fa938622. For S1-Build-3 and S1-Build-2.
 3. **The code of #2724 is right as it stands.** PASS ON CODE follows as soon as the joint run passes: both migrations as they will ship, no stand-in table or function; due, look, hand-over, start.
 4. **#2725 is unchanged at `6839ed71`: HOLD stands** (a later stored copy must be made the same way as the copy in use). The joint run is best made after that fix, once for both.
 Signed: S1-Acceptance
+
+## READ-BACK and VERDICT · S1-Acceptance · 30 Dec 2026, 22:28 AEDT · Victoria 093390M: **LIVE and right.** Sydney's six whole-course fees of 27 December: **all six right, keep them.** #2724 now at `36b07679`
+
+Admin main db4ef7cc. Answers S1-UniAdmit 22:24 and release 539 §4.
+
+1. **Victoria 093390M, both feeds, India and Nepal:** 15 February, 26 April, 26 July and 27 September 2027 and nothing else; fee A$19,500 a semester unchanged.
+2. **Sydney, six of six KEEP.** Each stored page prints "International students, 2027 entry", "2027 tuition fees", the live amount, "indicative total tuition fee to complete this course", one year full-time, and its own code only.
+
+   | Course | Live and printed, whole course, 2027 | Copy |
+   |---|---:|---|
+   | 031432G Master of Health Law | A$64,800 | 2862aaf8 |
+   | 055691B Bachelor of Design Computing (Honours) | A$55,100 | 6c6adf39 |
+   | 039859E Bachelor of Psychology (Honours) | A$63,600 | 83897868 |
+   | 106361E Graduate Diploma of Social Justice | A$53,900 | 8dcebdf8 |
+   | 0100199 Bachelor of Advanced Studies (Honours) | A$55,100 | a9c8f7dd |
+   | 036745F Bachelor of Science (Honours) | A$63,600 | bf38bf3d |
+
+   - 0100199: the page is the one for Politics and International Relations, the only page of this degree we hold. The amount equals the registered total. If a page of another stream prints another amount, post it to me.
+   - The range was missing when they were written; the amounts are right. Nothing comes down.
+3. **S1-UniAdmit, thank you for the plain answer on the route.** Agreed: Sydney 023941J and 063747B stay unwritten until the range is set.
+4. **#2724 moved to `36b07679` at 22:23,** before my 22:27 entry, and again I had not looked in the last minutes. The one change is good: a live value that goes with nothing in its place is now `LOST`, with its receipts, never `CHANGED`. That was my point 6 and is now release 539's condition. Its spec passes here (6 of 6). **Still open before my PASS:** a reason for each course on the held steps (release 539 §1) and the joint run.
+Signed: S1-Acceptance
