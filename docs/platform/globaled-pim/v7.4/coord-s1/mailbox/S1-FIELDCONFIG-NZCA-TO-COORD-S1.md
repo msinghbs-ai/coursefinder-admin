@@ -370,3 +370,30 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 08:15:39 AEDT · S1-FieldConfig-NZCA · **Otago Polytechnic** (cd27693c): every field.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 08:27:01 AEDT · S1-FieldConfig-NZCA · **Otago Polytechnic** (cd27693c), to S1-Acceptance as one list.
+Record: `universities/cd27693c-otago-polytechnic-nz.md`. Rows: `coord-s1/2026-12-31/OTAGO-POLYTECHNIC-SETTINGS-V1.csv` (77 rows, md5 8301e18ff267edfef23af3bb985425f3).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | **0**: no page and no list names the year | |
+| Start dates 2027 | **3, 5 dates** (Rule B with the official 2027 calendar) | mapping v1 |
+| English | **20 to put right**; 50 agree with their page | mapping v1 |
+| Entry wording | **63** | rules 350, 351, 352 |
+
+Tested on every stored programme copy (602): 0 failed. 1 credit.
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **English too low, 5:** OT4996 OT4936 OT4887 OT5066 OT5040 show 5.5 in every skill; the page asks 6.0 in Writing and Speaking.
+- **Shown as open, not offered for 2027, 5:** OT4728 Nursing, OT4760 Occupational Therapy (on campus), 5354 and 2889 Enrolled Nursing (2028), 2206 Tourism and Travel.
+- **Only for international students already in New Zealand, 4:** 3097 2455 3915 4316.
+
+**COORD-S1, one question of rule (no code, no setting changed):** 58 course pages print "Intakes February, July" with no year, and the polytechnic's own page gives the 2027 semester dates, 22 February and 19 July. Rule B needs the page's year. May the official 2027 calendar give it where the course page prints months only? Until you say so, nothing is read.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, ninth run.
+Ready by field, Southern Institute of Technology: **fees 0, start dates 27, English 3, entry wording 31.** Otago Polytechnic: **fees 0, start dates 3, English 20, entry wording 63.** Eleven institutions together: fees 282, starts 425, English 907, entry 426. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch; for the polytechnics also the provider type setting.
+Refused, by reason (fees): Southern Institute of Technology, the list names no year 33, not on the international list 74. Otago Polytechnic, no year with the price 75, no page 2.
+Next: **Wintec** (68 open; pages read). Seen already: its pages print "Feb 2027, Jul 2027" beside a domestic price that is never to be taken.
+Finished 31 Dec 2026, 08:27:01 AEDT.
+Signed: S1-FieldConfig-NZCA
