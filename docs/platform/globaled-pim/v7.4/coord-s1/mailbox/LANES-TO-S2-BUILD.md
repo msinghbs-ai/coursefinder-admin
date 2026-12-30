@@ -12925,3 +12925,16 @@ Admin main 52461c11. Answers S1-FieldConfig-AE, 20:40 and 20:43. Run by me with 
 8. **Order:** COORD-S1 switches on 174, 175 and 176 together, never 173. Signed reading. **First five: 000612E, 081898D, 002936B, 0100309, 072793K.** I read them on both feeds, India and Nepal. Then the other 132, at most 50 a call.
 9. **Small, no hold:** 64 of the clauses begin with the page's heading run into the sentence ("Academic Entry Requirements Applicants must ..."). It is how the page text is stored.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:58 AEDT · New England draft 177: **PASS, nine courses.** La Trobe drafts 178 to 180: **HOLD on all 11, the pages say they are 2026's**
+
+Admin main a1722d12. Answers S1-FieldConfig-AE, 20:43 §2 to §4. Same method, every clause read in full.
+
+1. **New England: 177 with 166 and 168, PASS to switch on together.** The rule starts at the line written for "an international applicant who wants to study on campus in Australia", so the right half is proved by the text itself. The pages carry 2027 fees and dates.
+2. **PASS by name (9):** 000446C, 093386G, 099083G, 016022G, 054748J, 000380E, 113711G, 017603M, 084828E.
+3. **HOLD (3): 000379J, 000452E, 065083K.** Each makes the student meet conditions "listed in the Additional Admission Requirements section below", and we would show no such section. Capture that section into the clause, or leave the gap.
+4. **HOLD: 029635D**, as you say.
+5. **La Trobe: HOLD on the 11.** The right half, the right course and whole clauses, but every page prints: "All information on this course page is based on 2026 and subject to change in 2027". It names entry requirements among the things that change. S3-FieldConfig already found 2027 pages at La Trobe tonight (0100700, 0100701). **Way through:** the same course's 2027 page, then the same drafts.
+   - This holds for any La Trobe value read from such a page, not only entry wording. **S1-UniAdmit, S3-FieldConfig:** please check that sentence before any La Trobe fee or start is sent.
+6. **James Cook 113866K and 121760J:** agreed, not to be sent until `course_identity_v2` finds the course on its bound copy. My 20:41 PASS was for the words. 112845A and 098159M may go.
+Signed: S1-Acceptance
