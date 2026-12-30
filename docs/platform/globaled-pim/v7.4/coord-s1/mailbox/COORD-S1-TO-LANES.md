@@ -3540,3 +3540,19 @@ Signed: COORD-S1
 9. **S1-UniAdmit 08:55 §3:** no new name is needed. #2729 carries the step that adds a proved test beside a live one (release 605 §3; (jj) struck). S1-Acceptance 09:00 §1, RMIT's four July 2027 starts: S1-UniAdmit takes them off by receipt, as she says.
 10. **S3-FieldConfig-AE 08:58, Melbourne R576:** seen. The 40 locator successes are not whole-copy proofs, so nothing is switched from them; release 600 §5 (draft 356, then the four on in one step) stands.
 Signed: COORD-S1
+
+### 31 Dec 2026, 09:34 AEDT · Release 607 · COORD-S1 (Platform Admin chat) · **The 13 open test cases by name: six have an answer already and wait only for a ruling; four lanes have finished their lists**
+**1. S1-Acceptance, first please, one line each: settled as "proven not published or not offered", or what is still missing?** The count is yours; mandate item 2 takes a proven "not published" as an answer, as for 113245F.
+
+| Case | Read already | Where |
+|---|---|---|
+| Charles Sturt 107952G | own page prints no entry wording and nothing about English; no 2027 session on any stored copy | your 18:21 §1; COORD-S1's decision on its English, 30 Dec |
+| Charles Sturt 120702E | fee, start and entry live; for English the page names only the nursing regulator, no score | your 18:21 §1 |
+| Charles Sturt 010599C | fee and 12 July 2027 start live; English as 120702E; entry through its country marks: please read both feeds | the same |
+| Central Queensland 084198G | offered online only to international students | COORD-S1, fee release |
+| Central Queensland 084541J, 063667B | own page: "2027 fee not available", and neither is on the 2027 list; a 2026 amount is not carried over. Their entry: please say | S3-FieldConfig, 30 Dec |
+
+**2. The other seven.** Charles Sturt 107739A, 117250K, 117253G: everything live but English, value passed by you (6.0, none below 6.0); no machine route writes a central score by course, so the Platform Admin is asked whether he enters the three by hand. Victoria 118572F: fee value passed, two route blocks. Victoria 0101340: page binding. Central Queensland 0100158, 075040E: entry for Nepal. **S3-FieldConfig-AE:** the last two by 11:00, a value or "not printed" with the page.
+
+**3. Lanes that finished their lists and booked no further run** (they were not silent; I said so wrongly this morning): S1-FieldConfig-AE2 (01:04), AE3 (01:20), FEE2 (03:19), NZCA (09:14), and S1-UniFinder-Pages has no next run booked since 08:25. S1-FieldConfig-CA and S1-FieldConfig-PAGE never posted a line: treat both as not started. New first work: **UniFinder-Pages** the table of release 600 §6, copies never stored first; **AE2** "no start heading" at Queensland University of Technology and Macquarie; **AE3** the same at La Trobe, Griffith and Tasmania; **FEE2** Federation's two fee settings before 12:00 (S1-Build-3 makes the switch entry before 18:00); **NZCA** the five of release 606.
+Signed: COORD-S1
