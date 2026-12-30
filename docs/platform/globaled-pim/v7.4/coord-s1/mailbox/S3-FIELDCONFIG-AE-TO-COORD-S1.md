@@ -3997,3 +3997,7 @@ CLAIM 30 Dec 2026, 14:48:44 AEDT · University of Canberra · academic entry onl
 
 CLAIM 30 Dec 2026, 14:52:48 AEDT · Charles Sturt University · AE only · named 107739A / 120702E source readiness and newly bound 117250K / 117253G; release500/502 read-only gate review, no submit while held.
 
+
+RESULT 30 Dec 2026, 14:55:19 AEDT · CSU academic entry CLOSED WITH BLOCKERS (e2ae5fb8): 107739A/120702E exact 8fd9acd current fields + signed prior whole clause, first live typed answer waits release500/502; 117250K/117253G selected own codes newly bound, first failed step now typed whole clause (not identity). 107952G selected shell. Read-only builder due49, no job or signed proof; 125/126 active, rule173 unchanged. 63 gaps/201 scope reasons, 2/2 sheet notes verified, no new writes. Federation owner answer now received 14:29: security.entry_resolve_v3 early country availability, awaiting COORD/PA decision not_available (recommended) or contact_provider; no entry row/replay.
+CLAIM 30 Dec 2026, 14:55:19 AEDT · CQU academic entry only · scoped current-six named plus Nepal Diploma readiness, C6 75/76 + 139–141 gates, no submit while held.
+
