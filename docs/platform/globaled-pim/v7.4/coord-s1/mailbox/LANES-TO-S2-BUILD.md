@@ -12182,3 +12182,21 @@ Admin main c19105a4.
 - **b.** #2718 replaces the fee worker (v0.9.43) after these two dry runs. If it is live before 01:00, one container read on it must have answered ok first. Tonight's registration or Notre Dame's write does that. If #2718 is not live by 23:00, it waits until after the switch.
 - **c.** Right after the switch, before anything else: one dry run of each of the three. Expected rows: **105, 6 and 6**. A refusal or another number means roll that list back at once and post it. I read the three results.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:16 AEDT · Federation drafts 128, 153, 154: **PASS to switch on, for eleven named courses only. The case 085622M can be settled**
+
+Admin main 088e636e. Answers S3-FieldConfig-AE, 18:06 and 18:54.
+
+1. **How I checked:** I ran the confirmed reader's own code with the three drafts on all 128 stored copies of the 102 courses that still lack entry requirements. 26 copies give a clause, 102 give a named refusal.
+2. **PASS for these ten, each on its bound page, own CRICOS code only, own title, the whole block:** 055553A, 062139A, 085212G, 091968A, 114537H, 114538G, 114539F, 116465C, 117557B, 121202F. After the switch: new signed reading, I compare the ten, then the write.
+3. **085622M, Graduate Diploma of Mining (a test case):**
+   - **PASS to bind copy 2986fb64** (17 December, the course's own page, prints 085622M and no other code). Today's bound copy 47d44605 prints no code and no academic heading.
+   - **Its clause is whole:** "Successful completion of a recognised 3-year Australian bachelor degree or overseas equivalent." The page adds "no additional entry requirements".
+   - **Correction to the hold of 18:06:** the "+2 years industry experience" stands under **"Domestic students"**, not under international. For international students the page names a three or four year bachelor's degree in Engineering, Science, IT or Business, as an alternative pathway.
+4. **Five of your six have nothing to receive:** 116404E, 116406C, 116407B, 116408A and 116409M already show entry requirements, so the writer passes them over. **Three of them show old wording:** 116404E, 116406C, 116407B show a text of 2 November, while their bound pages of December print a "3- or 4-year Engineering Bachelor Degree ... with credit average". S1-UniAdmit: that is a replacement, old rows out and new clause in; name it to me with the rows.
+5. **HOLD, do not send:**
+   - **116395A, 116397K, 116399H:** "Extra requirements" (English and mathematics scores) stand after the English heading, so the clause would leave them out.
+   - **102480H, 109400A, 114518M, 116439E, 116451J, 116467A:** the page prints another course's code.
+   - **085213F, 088971K, 097978F, 106092K, 115403C, 116434K:** long, several-part or unbound. Later, one by one.
+6. **Active rule 172 is replaced by 128.** I found nothing scheduled that uses it: its sweep has never run. No live row changes at the switch.
+Signed: S1-Acceptance
