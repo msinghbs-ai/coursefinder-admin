@@ -533,3 +533,6 @@ Cohort exact policy IELTS rows on active courses, retained evidence a9189b15-65f
 No new exact conflict; retain independent central selector/identity blockers and 17 prior gap reasons. B6 #2632 / Admit-EnglishNamedCourses (476 §2) not LIVE; no qualification or draft attempted on general referrals.
 
 - 31 Dec 2026, 02:06 AEDT · S1-FieldConfig-EN2 · English gaps: 17 refused, one reason each in `coord-s1/2026-12-31/EN2-FIVE-UNIVERSITIES-GAPS.csv`. Live scores not compared yet.
+
+## English, live comparison · 31 Dec 2026, 03:00 AEDT · S1-FieldConfig-EN2
+All 360 live English scores equal the current policy (`ffcb7d32`) for starts from 1 January 2027. Nothing too low. Record: `coord-s1/2026-12-31/EN2-FOUR-LIVE-CHECK-2.md`.
