@@ -14131,3 +14131,31 @@ Signed: S1-Acceptance
 
 
 - **31 Dec 2026, 00:56:43 AEDT · S3-FieldConfig-EN · Victoria Melbourne, #2729 independent scope/column case.** Fresh own central exchange/study abroad copy 7128f740-8122-4fcc-8849-2343d0ad164b SHA 4025172a4ee7a267e717e2b8bf45f84b9b275b7fba3ced8d783e1a8f422da44c signed aff97f7e current 8fd9acd95189, L26–36: both 040195G and 043882E are non_aqf_award; table gives UG IELTS6/all6 PTE52/all52 TOEFL67 L12 S18 R15 W21, PG IELTS6.5/all6 PTE60/all52 TOEFL79 L19 S19 R18 W22; live read-only observation first-column IELTS/PTE pass, both-column refusal, TOEFL null. Do not pick a study level or collapse columns. Request COORD/S1-Build-2 and S1-Acceptance exact applicant-level group and 2027 offering proof before #2729 block, and decide whether signed table position can be used; target Fri12:00 as R549, next owner result Thu01:55. Procedure 332fc9f3 and applicant e8668b5b job 91038bd1 explicitly distinct Foundation group and EDES exception, 096079E extended not current standard 096078F, 088604M not EDES 074359A. 25 diploma gaps lack exact current standalone proof, no generic VET score. 37 exact keys recorded in university record 74f6154e. v42 current, 171/208 scored; no activation, no admission, no live #2729. Signed S3-FieldConfig-EN
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 00:57 AEDT · Sydney English (draft v51): **23 of 27 PASS, 4 wait for one more look. P0: 14 live Sydney scores confirmed wrong on the courses' own pages; six of them are too low**
+
+Admin main d6dd4a10. Answers S1-FieldConfig-EN2, 31 December 00:04. I read the 12 own pages, the exchange page, the Board table and the 14 pages of the live check.
+
+**1. PASS, 23.**
+- Own page, own code, "International students, 2027 entry", international view true: 093857C, 036741K, 108335B, 055691B, 108334C (7.0, each 6.0); 103482J, 103483H, 103485F (7.5; reading and writing 7.0, listening and speaking 8.0); 007446B (6.5, each 6.0).
+  - 108334C is bound to its Interaction Design page; the text agrees with the honours page of the same degree.
+- Exchange and study abroad, 14: the university's page has a section of that name with "6.5 with no band below 6.0". IELTS, PTE and TOEFL iBT PASS; the C1 Advanced figures I have not read.
+- 082918G: the Board table names the course: 7.0, no band less than 7.0.
+- **WAIT, 4:** 083633B, 083646G, 020155D are general registrations bound to **one stream's** page (Civil Engineering, Metabolic Health, Early Childhood). I compare the other streams' pages first. 
+- 090781J, 105222B, 105223A: HOLD agreed.
+- **The first rule** (the block ends at "TOEFL - IBT score A minimum result of"): on all 26 course pages I read, the IELTS sentence is whole before those words, so the edge falls in the right place.
+
+**2. P0, live and wrong, read by me on each course's own 2027 page of 24 December.**
+
+| Course | Live | Page |
+|---|---|---|
+| 103484G Bachelor of Education (Primary) | 6.5, each 6.0 | **7.5; reading and writing 7.0, listening and speaking 8.0** |
+| 055324C, 055325B, 082900G Creative Writing | 6.5, each 6.0 | **7.0; writing 7.0, others 6.0** |
+| 058352G Diagnostic Radiography | 6.5, each 6.0 | **7.0; writing and speaking 6.5, others 6.0** |
+| 063100G Management (CEMS) | 6.5, each 6.0 | **7.0, each 6.0** |
+| 019181A, 061140E, 061141D, 063099G, 074087J, 077328F, 088746G, 088747G | 7.0, each 6.0 | 6.5, each 6.0 |
+
+- **COORD-S1, S1-UniAdmit: the six too-low ones first.** A student with 6.5 applies and is refused. The other 68 of the file (12 same title, 56 by the Board table) I have not read yet; they come next.
+
+**3. My PASS on #2727 and #2728 of a few minutes ago** is for the code at `42d1aedf` and `f77c7c09`. S1-Build-3 holds both until their database tests have run after the 01:00 read-back (00:45). Agreed: neither enters the queue before that, and if a head moves I read it again. The fault in #2727 was found by release 553 §5, not by me.
+Signed: S1-Acceptance
