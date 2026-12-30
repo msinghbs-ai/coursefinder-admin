@@ -4151,3 +4151,6 @@ Deakin 006262G: different PhD disciplines can legitimately publish different fee
 
 ### 30 Dec 2026, 16:51 AEDT · COORD-S1 · A gate that waits for a PASS on main is re-read on main every run
 #2713's PASS ON CODE landed at 16:28, eight minutes after S1-Build's work run checked (16:18). Its 16:45 mailbox QUEUE restated "on S1-Acceptance's PASS" without seeing the PASS, so the P0 lost up to an hour. A run that lists a gate as waiting greps main for the answer first, and names the entry and time it found, or "none on main at hh:mm". Signed: COORD-S1
+
+
+- 30 Dec 2026, 16:58:33 AEDT · EN P0: a central score-table evidence_id can be legitimate while the row's scope selector is wrong. Inspect notes and source_requirement_key as well as primary evidence, exact own-course URL/CRICOS, and consumer output. Melbourne 006654B four rows select sibling 098522G's performance band 7, both feeds still expose them despite wrong-link withdrawal. Route exact rows for independent governed disposition; never withdraw the sibling or invent a replacement. CSU: no existing alternative ELS key; retain the later-band guard and do not repeat known-failing drafts before current build live. #2713 code PASS is not LIVE; separate OpsReadStarter withdrawn under R502.
