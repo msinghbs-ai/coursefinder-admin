@@ -603,3 +603,6 @@ Release 511 §1 completed: draft 157 (provider f34fae5e, aer.heading_sections) s
 COORD 18:02 confirmed S1-Acceptance 17:54 PASS and separate S1-UniAdmit receipt 484994 for 120702E, both Website v3 and Zoho v3 read back. Broad missing 63→62 (one actual other-lane admission, no AE lane write). Remaining 62 gaps stay recorded under prior reasons; 157 remains draft pending independent review.
 
 LESSON: 30 Dec 2026, 18:09:10 AEDT · Charles Sturt · academic entry · 40 signed entry_clause answers 8fd9acd95189: 22 NO_ENTRY_CLAUSE. Match stored prepared text SHA256, not raw page SHA, before deciding phrase miss. Draft 157 adds only two phrases; 107739A,107740H,117250K,117253G match; same-line progression on 117253G needs boundary proof. Exclude named domestic/dental/HDR by course. 120702E receipt 484994 live both feeds by COORD, global qualification only, not IN/NP score.
+
+
+- 30 Dec 2026, 18:11:06 AEDT · Sheet: Charles Sturt 2027 L12 and Field Configuration AU53 H30 appended EN-only R514 120702E policy line, native value/format/note and adjacent cells matched 5/5, no visual render.
