@@ -7795,3 +7795,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 16:56:00 AEDT · COORD-S1 mailbox run (scheduled 16:49; entries headed 16:51). Records #7329 merged as bf01330ea after one rebase on a lane append to LESSONS-FIELD-CONFIG.md (both sides kept). Read back against main bf01330ea: release 509, the 16:51 log entry and the lesson each present once; no conflict markers; no release 510 taken. Pilot #2713 at 16:55: still open, draft, not merged; S1-Build's 17:14 work run takes it first (509 §1). Live: read only. No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: new, a name (or not) for Reader-IeltsBlockEndsAtAlternative after 6 January, and Victoria 118572F's skip_vet flag with no governed setter.
 Signed: COORD-S1
+
+- STARTED 30 Dec 2026, 17:21 AEDT · COORD-S1 hourly run (scheduled 17:19). No COORD-S1 STARTED line open (16:49 mailbox run Finished 16:56:00). Full run.
+Signed: COORD-S1
