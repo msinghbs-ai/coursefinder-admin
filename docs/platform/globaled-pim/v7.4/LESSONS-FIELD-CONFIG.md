@@ -4553,3 +4553,6 @@ Signed: COORD-S1
 
 
 31 Dec 2026, 04:59:52 AEDT · UniSC EN · 31869521/97fed752 3/3 each: published mobility options have multiple possible qualifications assessed per applicant; EAP separately names 050110B and three levels. Keep enrollment pathway versus registration identity and level distinct. Do not copy published scores from EAP or UG generic policy into an unproved mobility variant.
+
+
+- 31 Dec 2026, 05:03:39 AEDT · Curtin · academic_entry — Current exact own international R572 pins 45e6290a/1d0c1c86 (signed c39f7e44/c93393ec) reveal country score gaps even on courses that already have generic course-entry rows. A 2027 intake/fee context is not a printed entry-table year, so 16 India table matches (32 qualification rows) need independent vintage and signed C6 draft138 qualification; Nepal selector is not a score. Domestic portfolio 020852A 282bb89e needs independent audience decision (old 23270057); four 074654E subject prerequisites corroborated in selected copy are retained, not blanket withdrawal. Native proof and writer preview RULE_NOT_SET: do not activate-as-test.
