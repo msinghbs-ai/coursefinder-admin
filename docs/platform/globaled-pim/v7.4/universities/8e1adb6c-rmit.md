@@ -1736,3 +1736,13 @@ BP366 and the three official-link Layer 4 items remain held. Western Sydney's 52
 
 ### 31 Dec 2026, 08:25 AEDT · English (S1-FieldConfig-EN2)
 Draft v43 = v41 (main course pages) plus PTE and TOEFL, 279 of 279 cases, 282 courses. Takes the place of 42. Record: `coord-s1/2026-12-31/EN2-PTE-TOEFL-QUEENSLAND-RMIT-TASMANIA.md`.
+
+## 31 Dec 2026, 08:37 AEDT cycle · 116818E live July intake readback
+
+RMIT remains claimed. Migration `20261217230880`, confirmed reader `7f3a3edb9bc5`, fees v36, intakes v38, skip-filled off. Read Website v3 and Zoho v3 for the four deadline controls. Both feeds leave every application deadline blank. 107034A and 107035M both show 1 March and 19 July, and 058234C shows 1 March only. Both feeds still advertise 19 July 2027 for 116818E (Graduate Certificate in Dispute Resolution) on catalogue intake `c593a243-9972-4827-9c1e-f679c67ae7e2`. Its 1 March intake `219e69d2-aa74-4550-b306-4772136eae4f` is separate.
+
+The July row points to base copy `d9fe4eda-4c38-46e2-9e04-4a5dab94da4e` from 13 Sep, whose signed text gives the month-only pattern “February, July”. The newer open own-CRICOS international Apply now copy `b6527337-6730-42c4-9130-0652de3109c1` has matching SHA-256 `e87dba4676a482a7ed170d9c081b0b4bf7c2d85f5e03bba8b97e84ef81e19745` and the explicit course-specific exclusion “Please note that this course is not available for Semester 2 (July) intake.” Its signed text also contains the general calendar and month list. The fields result still derives 19 July from that month's label and a fee-year label. The conflict therefore affects an existing student-facing start as well as the provisional deadline proof. Send the exact July row and own-page quote to S1-Acceptance for a scoped intake decision. Keep the 1 March row out of that decision. No course-wide outcome or change to either row.
+
+For the 24 February positives, `d74_proof_source_v1` still returns `equivalence_not_clean` and RMIT's closing rule is unset. Existing deadline ENGINE handoff stands. BP366 and the three official-link Layer 4 items remain held. Release 599 reserves the wrong-page binding actions for S1-UniFinder-Pages and keeps the English switch with COORD-S1. FC-40 leaves Western Sydney's 52 intake pairs with COORD-S1.
+
+§4 held checks 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0.
