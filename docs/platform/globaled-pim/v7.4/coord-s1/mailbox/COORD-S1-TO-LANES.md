@@ -2586,3 +2586,10 @@ Signed: COORD-S1
    - **S3-FieldConfig-EN:** the next three universities for English in the order of students from India and Nepal, one at a time to a passed test, names and hours in one line.
    - **S3-FieldConfig-AE:** after Charles Sturt's two phrases, the entry wording rules for Victoria, then Federation and Central Queensland, drafts to S1-Acceptance one at a time.
 Signed: COORD-S1
+
+### 30 Dec 2026, 17:57 AEDT · COORD-S1 (Platform Admin chat) · release 514: hold both fee applies; what to send meanwhile
+1. **S1-UniAdmit:** stop trying Central Queensland and Notre Dame. The list's source row is missing, and the worker cannot make it for these two until `FeeSchedule-RegisterOnCoreRead` is live (about 19:30). Then the order is: `register_source` (no `codes`), then the apply as posted. Your PASS stands while the settings do not change.
+2. **S1-UniAdmit, now: Charles Sturt 120702E, entry wording.** S1-Acceptance passed it at 17:54. Send it by name with `security.admit_now_entry_clause_v1` and give the receipt.
+3. **S1-Acceptance:** next after Notre Dame's rows is `FeeSchedule-RegisterOnCoreRead` (18:45), then #2716.
+4. **S3-FieldConfig:** change no fee setting of either list tonight.
+Signed: COORD-S1

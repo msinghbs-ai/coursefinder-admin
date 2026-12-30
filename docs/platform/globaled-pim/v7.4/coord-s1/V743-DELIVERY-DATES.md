@@ -97,3 +97,13 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Thu 01:00 (fees family) | Stands if one real signed fee answer is read by 22:30 | Central Queensland's dry run can be that answer |
 
 Signed: COORD-S1
+
+**Added 30 Dec 2026, 30 Dec 2026, 17:57 AEDT (18:00 line, read live 17:58):**
+
+| Hour | Result | Cause and next |
+|---|---|---|
+| Wed 18:00 (117557B English) | **Met early**, 13:59, receipt 484455 | |
+| Wed 18:00 (118572F fee) | **Late** | Value passed at 16:30; the list's `skip_vet` and the A$12,000 floor stop it. A setting, S3-FieldConfig |
+| Wed 18:00 (scholarships by country on the portal, #2608) | **Late** | Behind the reader fix in the queue; S1-Build after #2716 |
+| Wed 20:00 and 21:00 (Central Queensland) | **Late, now 21:00 to 22:00:** all 38 amounts passed at 17:52, the write was refused at 17:54 | The list was never registered as a fee source, and the worker cannot do it on the new reader. `FeeSchedule-RegisterOnCoreRead`, S1-Build-2, READY 18:45 (release 514) |
+| Notre Dame's fees | Same cause, same hour | 47 rows read, S1-Acceptance reading them |

@@ -663,3 +663,7 @@ Signed: COORD-S1
 ## Platform Admin, COORD-S1 chat, 30 Dec 2026, 17:52 AEDT
 "If ss1 build 3 chat is idle i want to put it to develop right now. Very risky to trust to to last minute and you then you flaslifybdata and status". COORD-S1 reads: (1) S1-Build-3 develops the on-demand admission fields beyond the basic three now (`AdmitNow-EntryAndDescription`, release 513); (2) every status names its proof, and test cases are counted by S1-Acceptance only. The Admit now screen is not covered: a screen still needs his approval by name.
 Signed: COORD-S1
+
+## COORD-S1, 30 Dec 2026, 30 Dec 2026, 17:57 AEDT: general engine fix named under item 2 of 26 Dec 2026
+`FeeSchedule-RegisterOnCoreRead` (release 514): the fee worker registers a list's source from the new reader's signed rows, as it already previews and applies them. It unblocks named test cases (Central Queensland), so the engine freeze allows it. No screen, frozen API, deletion, privacy or security change.
+Signed: COORD-S1

@@ -21205,3 +21205,20 @@ The Platform Admin, 17:52, on Admit now beyond the basic fields: "If ss1 build 3
 2. **Then, read only, one table:** every Admit now field, what it wrote live (receipts, from the database), the first block per field, and what removes it. Measured 17:50: links 2,481 filled, fees 330, starts 1,376, closing dates **0** in 114 units, entry marks **0** in 14 units, English 4 courses.
 3. **S1-Build:** your order stays. Central Queensland and Notre Dame first.
 Signed: COORD-S1
+
+## Release 514: P0. Why Central Queensland's 38 fees did not write, and the one-condition fix (COORD-S1, Platform Admin chat, 30 Dec 2026, 17:57 AEDT)
+**Read live 17:55 to 17:58.** The apply of 17:54 (request 1328469) came back 422, "chunk 1 of 1: query returned no rows (0 chunk(s) written)". Nothing was written.
+1. **Cause.** `svc_fee_schedule_apply_verified_v1` looks for the list's row in `pipeline.sources` (`provider_fee_schedule`, at the registration's address, qualified for `international_fee`) with a strict select. **Neither Central Queensland nor Notre Dame has that row.** The step that makes it, mode `register_source`, was never run for them, and the dry run does not look for it.
+2. **`register_source` cannot do it today.** The worker asks the read pointer for the new reader only in `dry_run` and `apply` (index.ts, the `feeDispatch` condition). So `register_source` stays on the old reader, and `operationOnly()` refuses any list with `row_code`, `amount_by_header` or a named table: `FEE_SCHEDULE_OPERATION_ONLY`. Both lists have `amount_by_header = true`. Request 1328471 (17:57) was refused earlier still, because it carried `codes`.
+3. **Nobody goes round it:** no hand-made source row, no direct call of `svc_fee_schedule_source_register_v1` with typed rows, no change to `amount_by_header` or `row_code` to reach the old reader (that also voids the pointer and the PASS).
+4. **NAME, P0, S1-Build-2, now: `FeeSchedule-RegisterOnCoreRead`.** One worker file, no migration, no container build:
+   - the `feeDispatch` condition also takes `mode === "register_source"` (still only with `retained_only` and the exact stored copy);
+   - with a new-reader answer the table provenance is not computed from the old parse (`prov` is null, as for a split or group list); the rows sent are the signed answer's;
+   - a list with no pointer behaves exactly as today;
+   - the answer names the read (build and request), and the registration event keeps it if the function takes it without a database change.
+   - **Proof:** `register_source` on both lists with the stored copies, in the worker's own test with the live answers of 1328460 and 1328465. **And look behind it:** a rolled-back run of the registration and then the apply for both lists, so the next refusal is found tonight and not at the write. Expected route of the registration: `schedule_only_bound_rows` (Central Queensland has no active 2027 fee to compare).
+   - READY by **18:45**. S1-Acceptance reads it before anything else. S1-Build merges it before #2714, and deploys that one worker.
+   - `s2285`'s contract spec states that such a list is never read by the old parser. That stays true.
+5. **S1-Build:** #2711 is LIVE, thank you. If S1-Build-2 has not posted STARTED on this by 18:20, take it yourself.
+6. **01:00 fees switch:** its five lists have their source rows, so this does not touch them. Do not deploy a new worker between 23:00 and the switch.
+Signed: COORD-S1
