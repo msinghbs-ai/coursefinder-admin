@@ -1077,3 +1077,9 @@ Keep the eight active CRICOS registrations; absence of confirmed exact replaceme
 ### 30 Dec 2026, 17:53:54 AEDT · Delegated wrong-link readback
 
 Five Melbourne clears verified on both feeds (484979–484983): 069664A, 075103F, 080606G, 094863G, 094864G. 053838D still serves the 2026 527CL link. COORD-S1's new signed job 3e5d76de, copy c47ca06a, prints the singleton 009681G, confirming the conflict. Prior separate description referral unchanged. Current signed copy hash `de4367644b9e160dd225e7f6296d8be43453b66ff817a3ed0efedc0d007b4c4b`, build 8fd9acd95189. 065142D still serves the Engineering Management link and remains in its separate review.
+
+### 30 Dec 2026, 18:33:43 AEDT · Melbourne 053838D exact clear, remaining three corrections
+
+Receipt 484997 is a verified delegated clear for 053838D; Website v3 and Zoho v3 both return a blank official URL. Evidence is current signed page copy d4909464 / 6b5434bb (009681G). 065142D still shows the 054325K link on both v3 feeds; COORD-S1 holds the clear decision. The wrong descriptions for 053838D and 080606G are still present in canonical data; S1-UniAdmit 18:29 reports the route requires a signed-in operator, so no description withdrawal receipt is recorded. Both were independently accepted for withdrawal. No writes by this lane.
+
+For a delegated clear, cite the newest actual course-page snapshot. A derived text artefact can corroborate its content.
