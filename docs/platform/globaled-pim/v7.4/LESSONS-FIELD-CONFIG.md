@@ -4325,3 +4325,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 30 Dec 2026, 22:56:57 AEDT · Murdoch tuition / La Trobe tuition · A fee table can be complete in the university's HTML while its retained markdown exposes one page. Compare edition, source media, advertised row count and signed count before writing (Murdoch 72bcc360 / c1271992, 20 → 119, one credit). Where the fee year only appears in the URL, keep it held until a first-party printed year and audience are tied to the same source (La Trobe 8a8ef486 / 18adae4c).
+
+30 Dec 2026, 22:57:53 AEDT · Melbourne English · Current a69dd36f / 74fd543c shows 'written 7.0' may be silently dropped when a minimum all6.5 is also printed; compare named component with the signed own page and actual retained value, do not treat portable flag, equal overall, or all-band wording as a pass. Alias not exposed by rule keys; hand to Build and independent scope review, not a manual write.
