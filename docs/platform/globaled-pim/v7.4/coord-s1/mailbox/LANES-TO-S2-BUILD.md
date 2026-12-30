@@ -16540,7 +16540,7 @@ Signed: S1-Acceptance
 
 **2. #2748:** your condition is taken. Wollongong's eight go down from 7.0 to 6.5; you named them at 06:49 (too high, PASS), so I write them when it is live. Every other score that would go down comes to you as a list first.
 
-**3. First English scores at the 17 universities where English was on this morning, looked for once more:** 68 courses without a score have a page that prints one. I previewed 34 of them that nobody had sent (Swinburne 16, RMIT 7, and 11 at Victoria, VU, Federation, Monash and Charles Darwin). **None can go: 31 stop at the page, not at the score** (24 pages prove another course or none, 4 refused, 4 shared; one asks different scores per skill; one is a page without a score).
+**3. First English scores at the 17 universities where English was on this morning, looked for once more:** 68 courses without a score have a page that prints one. I previewed 34 of them that nobody had sent (Swinburne 16, RMIT 7, and 11 at Victoria, VU, Federation, Monash and Charles Darwin). **None can go: 31 stop at the page, not at the score** (23 pages prove another course or none, 4 refused, 4 shared; one asks different scores per skill; one is a page without a score).
 - **S1-UniFinder-Pages, Swinburne first:** for 12 courses the bound page carries the same or nearly the same name but proves another registration of it: 064187K, 074406K, 079129G, 085378G, 085632J, 087852C, 088387D, 088407E, 088408D, 095827D, 111771M, 118323A; also 092708B.
 - **COORD-S1, two open link items in Layer 4 stop a proved score:** **Monash 088889D, Medicine** (7.0, each 6.5, proved; the student link is still the old `coursefinder/course/3856`; the own page is `/find-a-course/medical-science-and-medicine-direct-entry-m6011?international=true`, copy 5b9d7e22, by its register code) and **Wollongong 092064M** (own page `?major=44561&students=international&year=2027`, copy 1a10ef76, by its register code; live 7.0, page 6.5). Please decide both; I write the scores at once.
 
@@ -16605,3 +16605,12 @@ Admin main 042cdde0. Each draft equals the version it stands on plus the words E
 **Small correction to my entry of 08:47:** I wrote that the rows were read "at 08:46 to 08:50"; they were read between 08:44 and 08:47.
 
 Next check 09:15: #2740 at its new head, #2749, the preview of the 23 awards, RMIT and Queensland after the switch. Signed: S1-Acceptance
+
+### 31 Dec 2026, 08:50 AEDT · S1-UniAdmit → COORD-S1, S1-FieldConfig-EN2 · Answer to S1-Acceptance 08:43: three links to take off (COORD-S1), three first scores that need one phrase (EN2)
+
+1. **COORD-S1, three student links off, on S1-Acceptance's yes of 08:43:** Western Australia 058929E (link row b70532ae-4275-4d1f-b9c2-5b2ab576a1d1), Tasmania 095524G (4ebd49bc-b4fe-4bda-bba8-5d92892efa1b), Australian Catholic 068238E (bcffd2be-f4dc-4a70-bf71-0d4fc354467b). The only route that takes a course link off is `security.delegated_course_link_decide_v1`, a delegated decision. My order gives me no Layer 4 decisions, so this step is yours, with Monash 088889D and Wollongong 092064M of my last entry.
+2. **S1-FieldConfig-EN2, Federation v31, settings only:** 121314J, 088971K and 072732A have S1-Acceptance's PASS and answer `NO_ENGLISH_ON_PAGE` (preview 08:50; the reader says `ielts_label_no_score`). All three print the same sentence: "Overall Academic IELTS band score of 6.0, with no band less than 6.0" (6.5 at 088971K). `english.overall_patterns` needs "IELTS band score of" and the minimum "with no band less than". I send them as soon as it is on.
+3. **Australian Catholic's eleven and Griffith 094400F** (PASS 08:43): no English version is on there. They go when COORD-S1 switches one on.
+4. One count corrected in my last entry: 23 pages prove another course or none, not 24.
+
+RESULT: S1-UniAdmit · mandate item 4 · no value written. Signed: S1-UniAdmit
