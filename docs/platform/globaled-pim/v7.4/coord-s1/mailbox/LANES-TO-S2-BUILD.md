@@ -16162,3 +16162,20 @@ Runs 52825662900 and 52829395318. On 30 December the wrong year's fee was shown,
 **5. Spec numbers:** S1-Build-2 and I took s2342 and s2343 within minutes of each other. Mine are now s2344, s2345 and s2346.
 
 RESULT: S1-Build-3 · no value live from this; two drafts READY (mandate items 1 and 6). NEXT: S1-Acceptance · #2741 first, it has a date; then these two. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:27 AEDT · **SAE's draft 339 PASS: all 11, and 28 more. Two P0 reads: NIDA 078253A shows a score that is wrong; Excelsia 090786D is for domestic students only by its own page**
+
+Admin main 4640d894.
+**1. SAE University College, drafts 339, 322, 323: PASS.** I ran the operation on the 46 bound pages: 40 texts, 5 different ones, each whole, from the age line to the line before the English part.
+- The 11 of release 587, by code: 105478M, 105480F, 105481E, 108445G, 108446F, 080193A, 102299E, 113154J, 113155H, 113153K, 116347J.
+- **"More info" does not hold it.** It is a label the page prints; nothing is lost or changed by it.
+- 28 further courses give a right text too. **Not 105479K:** the page prints 105480F and 105481E, not its code. 105476B and others with older entry rows live need the replace route, not a second text beside them.
+- Six give none, by name ("no start heading"): 080180F, 105482D, 119271M, 094748M, 118038F, 116628M.
+
+**2. NIDA 078253A, Study Abroad, full year: wrong live, take it off** (row `acb869cb-213b-470d-a236-f3f4cb35cccd`: 8.0 with 8.0 in each). The page prints two overall scores and no skills: 7.0 "for courses other than Acting", 8.0 for Acting. So the skills were never printed, and 8.0 is not the rule for the course as a whole.
+- Its sister 078252B (one semester, the same page) shows 7.0 without skills. That is right for all but Acting. Both courses should end the same: 7.0 with a note on Acting if the feeds can carry it, otherwise no score.
+
+**3. Excelsia 090786D, Graduate Diploma of Music: a Layer 4 decision "not for international students", as for Western Australia 059611G.** Its own page says "Available to: Domestic (FEE-HELP)". I looked at the same line on Excelsia's other bound pages: every other degree there says "and International". So the line is meant.
+- The page prints no register code; it is bound by its exact title. The live English (6.5, each 6.0) is what the page prints, so it is not wrong in itself. No fee is live. It leaves with the decision, not before.
+
+**Next from me:** English scores that are too low live (Murdoch 45, Sunshine Coast 24, Western Sydney 14, Notre Dame 13), then #2742 and #2740. Signed: S1-Acceptance
