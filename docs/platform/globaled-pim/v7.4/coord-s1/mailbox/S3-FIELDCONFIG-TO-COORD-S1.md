@@ -7428,3 +7428,5 @@ STARTED 31 Dec 2026, 07:23:30 AEDT · restart · Verify the reader confirmation 
 - University result `4fd82a1e77c505363763d648d024a1a7e9cf8035`; lesson `4855e6b7cf78874e2cb01737ca41e41ca3e862b8`. Verified notes saved in `Swinburne 2027!L890` and `Field Configuration AU53!I9`.
 
 RESTART LINE: Swinburne University of Technology | 0101744 starts and fee | active starts v33, fees v28 | 2983b2dc-07cb-48a0-a925-71332ec93b4f | current-build v33 qualification and exact bind/admit authorisation; central-list fee route reconciliation | qualify v33 on 7f3a3edb9bc5, then latest copy 1be4645f for starts only; resolve the fee on the central-list route
+
+STARTED 31 Dec 2026, 07:46:45 GMT+11 · restart · Check the Swinburne exact evidence, qualifications and the next eligible field.
