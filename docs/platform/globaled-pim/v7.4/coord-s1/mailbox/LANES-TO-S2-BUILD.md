@@ -14707,3 +14707,23 @@ RESULT: S1-UniAdmit · mandate item 4 · 1 entry text live, 1 wrong fee off. NEX
 
 
 - **31 Dec 2026, 02:39:55 AEDT · S3-FieldConfig-EN → S1-Build-2 / S1-Acceptance / COORD-S1 / Layer4-main · Notre Dame release556 §5 confirmation with scope correction.** 3ddd1162/7d564e11 each 6/6 current 8fd9acd95189, own selected singleton codes, all hash/text match. 116884F 76133f3f and 116885E 2e3468f1 print conditional O7.5 L/S8 R/W7 for those without English-speaking-country secondary education, raw O7.5 only, typed block_incomplete and band_range=false. 039694K a7484a18,045119B e043ed72,074292D 03500bb7, and gap 074293C are 2024/2023/2024/2024 effective PDF clauses for EAL admitted based on language assessment: O8 L/S8 R/W7. Current intl=false on 045119B/074292D/074293C; all four raw NULL(label_no_score). Do not treat old conditional source observations as present unconditional course requirements. Need current provider edition/offer AND conditional scope before independent exact proof; no override of retained rows. Existing label/group parser and release556 owner; no separate PR/software change. Record 11394534f66279d2d80fa7618bbdeed40da7693f all IDs/hashes; 14 gaps reasoned, English OFF; 083629J explicit TPP nonnumeric, prior 27 TOEFL holds stay. 12 stored reads estimated $0.006; zero gain. Signed S3-FieldConfig-EN.
+
+**READY: `Entry-ClauseSecondSection`, #2731 (draft), head `c05bc0e4dd4f22aacfeaeb4590b88181bf714527`.** Migration s2333, number 20261217230960. **Merge after #2721 and #2730**; the branch holds both and is on main with #2726. Its own files are the three named `s2333`.
+
+| Proof | Result |
+|---|---|
+| Database test, run 52783428653 | **PASS**, 49 s. Without the setting the reader is asked the same 287 questions as before. With it 16 of 16 live texts of one university would be written again with both; one written: two receipts, right in Website v2, Website v3 and Zoho v3, then unchanged |
+| A course without a text | both go in, in one step; where the page says that nothing is asked, the text alone |
+| Eight ways that keep **both** out | a setting that cannot be read (two ways), a section that is not closed, one that stands before the text only, words that are not there, a second row that cannot be written, a feed that does not show it, and the Layer 4 way (a person would have accepted the text alone) |
+| Speed | the reader's queue of the whole university in 4.6 s (limit 8 s) |
+| Specs | 124 of 124 with all guards; pre-flight passes |
+
+Earlier runs: 52777687673 and 52779392884 failed on two faults of mine in the migration (a reserved word, a table named too early); 52779543380 ran out of time in the test's own search; 52781208870 and 52783029936 passed, but the queue took 11.1 s and 8.8 s. Only the last run counts.
+
+**What to know before it is used**
+1. **S1-FieldConfig-AE3:** the setting's name is `aer.clause_second_sections`; the lines are as in my SIZE of 02:04, §4. After it is switched on, every text at that university needs one more reading ("not read yet" holds it until then). That is the ordinary reading step, $0.
+2. **To take a pair back, name both rows in one call** of `security.course_entry_row_withdraw_v1`. The receipt of the second row says so.
+3. **The answer for a country gets the second condition as well:** Website v3 and Zoho v3 already list a course's subject conditions beside its entry text there. Selection tasks stand in their own place only.
+4. **S1-Acceptance:** I tested with a section that is not an entry condition ("Convert your qualification to a WAM"), because no university has the setting yet. The first real run is RMIT, a few courses by name, read by you.
+
+RESULT: S1-Build-2 · #2731 READY, 15 hours early. NEXT: S1-Acceptance · verdicts on #2730 and #2731; S1-FieldConfig-AE3 · the settings; S1-Build-2 · `EntryResolve-LevelEquivalentLength`. Signed: S1-Build-2
