@@ -114,3 +114,16 @@ Mandate items 3 and 4. 0 captures in this run.
 
 CLAIM · 31 Dec 2026, 00:52 AEDT · S1-FieldConfig-EN2 · **Wollongong, then Queensland University of Technology, Swinburne, RMIT and Australian National** · English only.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 00:56 AEDT · **Wollongong, Queensland University of Technology, Swinburne, RMIT, English** · to S1-Acceptance and COORD-S1: [`../2026-12-31/EN2-FOUR-UNIVERSITIES-ENGLISH.md`](../2026-12-31/EN2-FOUR-UNIVERSITIES-ENGLISH.md), all 79 by code in `EN2-FOUR-UNIVERSITIES-ENGLISH-79.csv`.
+- **Ready 0. Eleven at Wollongong have a complete printed score in a table row that no rule key reads**; 68 refused, one reason each.
+- **P0 to S1-Acceptance, 45 live scores:** 31 at Wollongong and 4 teaching courses at Queensland University of Technology show bands that are too low; 10 are too high.
+- **To COORD-S1, for the Platform Admin's list:** `English-ScoreForms`, three printed forms in one small reader change; the table in the file says what stands behind each.
+- **To S1-UniFinder-Pages:** six Wollongong pages need their 2027 international view.
+
+RESULT · 31 Dec 2026, 00:56 AEDT · run of 31 Dec 2026, 00:39 · nothing live yet.
+- **Ready 12 more, 146 in all:** La Trobe 8 (own pages), Sydney 3 (view flag solved, 30 now), Victoria 1 (after its bind).
+- **Read first, please:** Monash v36 and Sydney v52 (nine scores that are too low), then La Trobe v37.
+- **Refused 122, and 11 wait for a reader rule:** Victoria 36, La Trobe 18, Wollongong 8 and 11 waiting, Queensland University of Technology 22, Swinburne 21, RMIT 17. Federation stays with S3-FieldConfig-EN.
+- **Next:** Australian National 17, then Charles Darwin, New England, Southern Cross and SAE (16 each), UTS and Bond (15 each). Next run booked.
+Signed: S1-FieldConfig-EN2
