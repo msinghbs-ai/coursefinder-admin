@@ -1156,3 +1156,6 @@ No new capture, AI, stored-read submission, draft, independent qualification, sw
 
 ### 31 Dec 2026, 07:18 AEDT · English (S1-FieldConfig-EN2) · draft v23, 9 empty courses to fill
 Own page prints the band, Schedule II (`961d8709`) the score. 64 courses; 52 right, 2 gain skills, 113584J too high. Waits for #2729. Record: `coord-s1/2026-12-31/EN2-JAMES-COOK-ENGLISH.md`.
+
+### 31 Dec 2026, 10:04 AEDT · Fees (S1-FieldConfig-FEE2) · draft v24, not switched on
+v23 whole, with the fee read as amount and "2027 estimated annual tuition…" together (the page prints the amount first). Cases 7 of 7 (job 6ac79acc). 126 bound: 58 equal to live, 0 differ, 1 new (031833B, 38,376), 67 held by reason. Never go back to the ordinary `patterns.fee` route here. The amount includes the student services and amenities fee. List: `coord-s1/2026-12-31/JAMES-COOK-FEES-DRAFT-24-FEE2.csv`.

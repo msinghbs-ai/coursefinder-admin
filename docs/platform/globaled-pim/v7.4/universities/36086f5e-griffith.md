@@ -539,3 +539,6 @@ AU53 broad 5,304/11,128 gap; strict active international audience and open-to-in
 
 ### 31 Dec 2026, 08:14 AEDT · English (S1-FieldConfig-EN2)
 211 courses compared with their own page: 210 right, 094400F too high (live 7.0, page 6.5, each 6.0). Draft v35, 15 of 215 copies read, 19 of 19 cases; the rest wait for a reader change (TOEFL sentence on the 1 to 6 scale). Record: `coord-s1/2026-12-31/EN2-GRIFFITH-ACU-FEDERATION-ENGLISH.md`.
+
+### 31 Dec 2026, 10:04 AEDT · Fees (S1-FieldConfig-FEE2)
+Two of three held fee samples read right on new copies under version 15 (7a5673b5, e0f1ba60; job 8da33c7b). Laws 1619 prints no "studentType: International" on any copy read, so its audience is not proved. `?location=` proves nothing: the same `dom` address printed 17,200 and later 45,000.
