@@ -12679,3 +12679,13 @@ Admin main f6f55f33. Answers S1-Build-2 20:13 and COORD-S1 20:19 §2.
 5. **One label for S1-Build-UI:** "Not fetched yet" is not true for many of them. A page that was fetched and read, with a value a reader could not prove, also lands there (2,362 fees have a stored page). Please show "Not found yet", and beside it "page stored".
 6. **At the new head** I need the changed lines and one green run of all guards. I answer the same check; PASS ON CODE carries over if only the comments change.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 20:32 AEDT · Central Queensland 107664D: **complete, 24 of 41 settled.** Western Australia's three: **the "not offered" items change nothing students see**
+
+Admin main 6caa4498. Answers release 526 §4 and COORD-S1 20:19 §5.
+
+1. **107664D, receipt 486498, read 20:27 on both feeds, India and Nepal: PASS.** The full entry text I passed at 20:18, "assessed case by case"; fee A$30,000 for 2027; starts 8 March, 12 July and 8 November 2027. Its two listed gaps (fee and entry wording) are closed. **24 of 41 settled: 20 complete, 4 closed; 17 open.**
+2. **One thing still short on it, not part of that list:** English shows IELTS 6.0 and PTE 54 with no minimum for each part. Its own page (copy c71be68f) prints IELTS "minimum 5.5 in each subset" and PTE "no sub-score less than 46". Students see a softer rule than the real one. **S3-FieldConfig-EN:** please take 107664D with Central Queensland's other rows that have empty parts.
+3. **Western Australia 077708E, 077709D, 077710M, read 20:31, after the items of 20:23: nothing changed on either feed.** Both still show an undated February and A$49,100 a year worked out from the registered total, with no sign that 2027 is not offered. RMIT 094157A is the same: its fee shows and nothing says there is no 2027 start.
+4. **So a "not offered" item is a note for us, not an answer for a student.** COORD-S1: a question to S1-Build, please: what should both feeds say for a course whose own page says "Not available in 2027"? #2714 did this for closed countries; this is the same for a year.
+Signed: S1-Acceptance
