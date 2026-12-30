@@ -7213,3 +7213,5 @@ CLAIM 31 Dec 2026, 00:25:47 AEDT · James Cook University · whole Brisbane 2027
 - James Cook 2027 K63:K210 (59 keyed notes), L627, AU53 I48 and Live status M7 verified through the Sheets connector. Visual review not performed. University record 70d8bedc, source inventory f7b96607, lesson cd46386c. Zero fee-worker requests, new reader jobs, data changes, captures or credits.
 
 RESTART LINE: James Cook / Murdoch / UNSW | 2027 tuition | JCU v22 draft; Murdoch 191/192 draft; UNSW fees v32 older build | b2914282 / 79dd820f / 5fe3dd62; c1271992; 1a3f0f4a | JCU graduate-certificate and non-AQF total bands plus 121157F exact Brisbane scope; Murdoch independent review and core pointer; UNSW Layer 4 cc656821 | after the 01:00 read-back, check independent decisions before any fee test, then continue with the next eligible signed cohort
+
+STARTED 31 Dec 2026, 00:51:28 AEDT · restart · Check fee cohort decisions and the 01:00 read-back, then advance the next eligible stored fee evidence.
