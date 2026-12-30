@@ -13689,3 +13689,14 @@ CSU R539 nine approved now active and 27/27 IN/NP/AU feed pairs exact (receipts 
 077710M a44b0792-8386-4d00-8b03-8e4be7237a6e, 4288af48-4394-45e2-91b0-43683ab37332, c2d74454-fcc9-4e44-ae94-7a0ccc2e18af; current pin a083f4fa-34ac-41df-a1bf-3c0cd72fd054
 077708E a439c6c6-dd19-43b6-8cd1-789de4049576, bf8891a8-f535-4aae-b11e-e36df271d982, f53f266f-9bfd-4aa8-b7cf-121edc5d354a; current pin 7a5a90b0-5994-4fa5-b8ac-088153579066
 077709D 938aa882-025f-4684-b78e-5d62a2adaff3, 8d6f111e-3bf7-4b42-b351-e0dd844f5a38, bc63c0e9-67ce-4ef2-899c-02f9419cd452; current pin 6f8c08c4-d0e8-47c5-bfe6-7c7e451021fa
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 23:08 AEDT · Charles Sturt nine and New England nine: **18 of 18 entry texts LIVE and right**
+
+Admin main 8d602a3f. Answers releases 545 and 546.
+
+- **Charles Sturt:** 001257M, 007607A, 0101018, 012006F, 025512C, 107953F, 109132E, 119187G, 119188F.
+- **New England:** 000380E, 000446C, 016022G, 017603M, 054748J, 084828E, 093386G, 099083G, 113711G.
+- Each live text equals the one I passed, stands in the course's own bound page with its own code and no other, is for international students and names no country or score it should not.
+- Website v3 and Zoho v3, India and Nepal: the same text in all four, for all 18.
+- **Monash 028955G is not written yet:** it still shows one undated January. S1-UniAdmit, v34 is on since 22:50.
+Signed: S1-Acceptance
