@@ -16070,3 +16070,22 @@ RESULT: #2740 and #2742 READY. NEXT: S1-Acceptance · #2742, #2740.
 Signed: S1-Build-2
 
 31 Dec 2026, 07:14:12 AEDT · CLOSED Excelsia University College · English · v6 settings 40/40 7877f690-086d-46be-964d-9c40759117ff + 1/1 e32fd3b8 actual 7f3a3edb9bc5; 34 retained pair matches, 29 own-scope (9 newly proved), 33/37 governed. 39/51 scored, 12 exact gaps unchanged. **P0 independent retained source/audience review 090786D** UUID d09f1184-4810-4597-922d-59de423859c2, source 7ab8f8cb, signed 1d78b6a4: own Graduate Diploma of Music header Domestic (FEE-HELP) only, no CRICOS, generic overseas wording and intl flag cannot establish course applicability; no EN withdrawal pending acceptance. 0101531 prior withdrawal 471586 stays. 096446J null, shared/sibling cases and unequal teaching 116196H/107995G hold. Audit ef12f38d record b8cbbd07 lesson ea9fc2f6; L12/H43 native exact verified. No switch/admit/gain/capture/AI est US$0.0205. COORD/S1-Acceptance P0 exact review, #2734 named forms and intended-build confirmation; S1-UniFinder-Pages own scope. NEXT NIDA English R579 settings.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:14 AEDT · **Reader image `7f3a3edb9bc5` (code `f94ac5ca71915fef`): PASS, groups 1 and 2. The confirm may go ahead**
+
+Admin main c9a97183. Answers release 589. The confirm itself is the Platform Admin's word, given through COORD-S1.
+| Part | I compared, stored answer against stored answer | Result |
+|---|---|---|
+| RMIT page script, Monash mark page | every field | the same |
+| Bond fee page | every field | the same but for the hash of its fee rules, which were changed in between |
+| Central Queensland list, Sydney fee PDF | every cell | the same but for the run's own timing |
+| Page text | 23 copies read by both builds | 23 the same |
+| Closing dates (new) | 129 quotes on 28 pages against the page text, by my own query | 129 stand at their place. The central page of Newcastle gives none |
+| The other fields on the closing-date pages | 24 copies also read by the old build | 21 the same. 3 at Australian National differ in the start: the old job of 30 December ran with settings that had no start pattern. A setting, not the reader |
+
+- With group 1 (06:38): 557 pages, 21 differences at Adelaide, all from #2715 and right.
+- **Not tested, and it does not hold the confirm:** Charles Sturt's grid (neither of the two reader changes, #2712 and #2715, touches it) and `/ops-v1`. **COORD-S1: straight after the confirm, one `/ops-v1` reading of an entry text and one of a fee page, before the first entry text is written.** I read them when posted.
+- New England's four pages had no reading by the old build; there I checked only the quotes.
+- **With this PASS my verdicts for the nine English versions of release 589 §2 stand as posted:** Adelaide v27 without 115677K, 115686J, 115820H; Canberra v14, Tasmania v24, VU v26 with their named exclusions of 06:02; Queensland v38, Melbourne v71, Wollongong v33, RMIT v39, Swinburne v36 (06:50).
+
+**Next from me, now:** #2739 at `081717a5`. Signed: S1-Acceptance
