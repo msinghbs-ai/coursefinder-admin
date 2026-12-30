@@ -4416,3 +4416,5 @@ LESSON: A longer section or relaxed start uniqueness cannot safely rescue compou
 Finished: 31 Dec 2026, 07:07:00 AEDT
 
 STARTED 31 Dec 2026, 07:48:03 AEDT · restart · academic entry only; read live mandates, coverage and last restart, complete remaining authorised cases with India, Nepal and global independent.
+
+CLAIM 31 Dec 2026, 07:51:24 AEDT · Melbourne · academic_entry only · R576 fallback remaining multi-entry-point cohort, exact signed companion proof; exclude COORD accepted cohorts. India, Nepal and global separate.
