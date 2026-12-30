@@ -5301,3 +5301,6 @@ PROGRESS · 31 Dec 2026, 04:16:45 AEDT · New #2734 READY (04:14, head 8caaa387)
 
 
 CLAIM · 31 Dec 2026, 04:17:04 AEDT · S3-FieldConfig-EN · ACAP University College · ac672bf2-086b-4d9f-8aa6-6f3057f58a51 · English only, 6 live gap keys, exact reason and signed source delta.
+
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 04:17:53 AEDT · ACAP English OFF, 21/27, all 6 exact prior reasons confirmed. 07a97dac/4be05d8d no own code or IELTS, other selected mismatch/no pin. Record 1395ab98, sheet L12/H45 [{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8},{"title":"ACAP 2027","ok":true,"metadata":true,"neighbors":11}], no visual render. Zero new jobs/capture/AI/draft/switch/writer/gain. NEXT Murdoch University (5), subject to current rank and named releases.
