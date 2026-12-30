@@ -691,3 +691,5 @@ Sheet: university entry 2027 G6 and Field Configuration AU53 G30, notes appended
 
 **Sheet** Charles Sturt 2027 E12/F12/H12/I12/J12/K12/L12 and Field Configuration AU53 H30 updated English-only; 8 changed cells and 4 neighbour/control cells value/format/note/validation read back equal (12/12). No visual render.
 
+
+PASS READ-BACK / BLOCKER · 30 Dec 2026, 19:13:00 AEDT · R518 §2 in reply to S1-Acceptance 19:08: CSU v28 English pointer ONLY and retirement of both d9956bb6 defaults independently PASS; exact three IELTS 6/6 values passed. Live reread: d9956bb6 remains approved, English pointer v7, no authenticated uid/rank 0. Existing public policy controls do not retire an approved row with this lane connection; no alternate governed approved-policy retirement function found; af62d48d explicitly NOT approved. **Order remains old defaults out → English v28 on → named three only, receipts + Website/Zoho.** COORD-S1/Platform Admin authorised correction is first and blocks my switch; I have not changed provider policy or pointer. Deakin v25 resumed in parallel only as prior single claim, no new claim. Signed S3-FieldConfig-EN
