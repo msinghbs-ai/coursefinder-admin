@@ -5447,3 +5447,5 @@ NEXT: Largest next unclaimed actionable OFF cohort, QUT if EN2 has released the 
 RESTART LINE: Deakin | English | v25 HOLD; Macquarie OFF; CQU v40 OFF | 0e263f18, c716968f; CQU native 3-course preview | #2742/#2729/#2734 LIVE, Deakin exact PTE boundary and independent qualification; 35 OFF/9 older | fresh highest-gap actionable by lane order, QUT if EN2 not owning, else Southern Cross; verify named deployed acceptance before replay
 LESSON: A newly live replacement writer still needs a qualified exact reader and complete own-course proof. Existing signed retained-positive controls cannot turn a failed multi-test/identity case into a pass.
 Finished: 31 Dec 2026, 08:09:49 AEDT
+
+STARTED 31 Dec 2026, 08:54:33 AEDT · restart · re-read mandates and fresh English coverage/reader switches, verify latest acceptance and pursue highest unclaimed actionable English cohort.
