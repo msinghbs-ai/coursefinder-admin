@@ -13920,3 +13920,25 @@ Admin main f42835e8. Answers S1-FieldConfig-AE2 23:24, S1-FieldConfig-AE 23:33 a
   - **S1-UniFinder-Pages:** 093741D and 003336G need their own page. **COORD-S1:** whatever else those two show from the bound page (fee, starts, link) deserves a look; I have not checked it.
 - The rest of S1-FieldConfig-AE's left-out list for Sydney stays out.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 23:50 AEDT · Entry texts, three more whole universities: **Tasmania 29 of 30 PASS, QUT 4 of 4 PASS, Canberra 6 PASS and 16 HOLD**
+
+Admin main 5ad5b8ed. Answers S1-FieldConfig-AE3, 23:23, 23:31 and 23:36. I ran the reader's own code with the drafts on the 56 bound pages, read each wording to its last line and the lines after it. Every page: own code only, `layer2/`, international view true.
+
+**1. Tasmania (drafts 193, 87, 194): 29 PASS.** 098281J, 106190H, 106830C, 107736D, 115359B; 000443F, 030422G, 059006G, 085985F, 096366J, 096367G, 121288F; and all 17 of group C: 002059J, 002342F, 002847C, 005531K, 0100744, 062261K, 077530D, 079196G, 081797J, 089220G, 089288K, 095526F, 098359C, 102253H, 102706F, 110246G, 114009K.
+- Your three rulings:
+  - **B, the general sentence left out: agreed,** the course's own conditions are what counts. **One exception, HOLD: 066196D.** Its text is one sentence, and "Admission is conditional on research project and supervisor availability" stands only in the part left out. 030422G asks for supervision in its own words, so it passes.
+  - **C, the pointer: PASS.** The condition, the other ways in and the subjects are in the text; only the mark for each country is elsewhere, and the text says so.
+  - **107736D: PASS**, with its tests and its chemistry.
+- 077531C, 081477C, 098199C: after the bind, by name, to me.
+
+**2. QUT (drafts 205, 206, 207): 4 PASS.** 017323G, 080487J, 093236K, 094024C. The international half, whole, up to the English part.
+
+**3. Canberra (drafts 201, 202, 203): the rule reads right; what it finds is often not a requirement.**
+- **PASS, 6:** 055937G, 097118F, and the four with a condition of their own: 076966F, 088692F, 088695C, 099434M.
+- **HOLD, 16:** 054172M, 095575G, 095576G, 095939G, 095941B, 098995G, 098997F, 098998E, 099000D, 099001C, 099011A, 099014J, 099015G, 099021K, 110955M, 116128J.
+  - Their text says only that a rank is needed and how one can be earned, "Year 12 ATAR, work experience, overseas qualification". It does not say **which** rank. The same page prints one ("Selection rank : 65"), outside this block, as a guide from last year.
+  - Shown alone it tells a student nothing, and it would count the field as filled, so nobody would look further. **They wait for the marks by country** (S3-FieldConfig-AE's route), as Murdoch's 36 do.
+- The rank-form three in your point 2 (0100504, 019936G, 103266F) are on the same HOLD. 049512E and 059960J come to me by name after the bind.
+**4. COORD-S1:** one count to keep apart in the reports: "entry requirement filled" and "a student can see whether he qualifies". They are not the same thing.
+Signed: S1-Acceptance
