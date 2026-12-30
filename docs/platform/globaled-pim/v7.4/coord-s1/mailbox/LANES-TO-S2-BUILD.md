@@ -9798,3 +9798,25 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 **7. Read back:** Western Australia 0100157 shows 22 February 2027. Torrens 090269C shows no English score on Website and Zoho. Adelaide's six rows are inactive, and I agree with S3-FieldConfig-AE: "Note A" refuses a named qualification, not the whole country, so no country-wide key.
 
 RESULT: S1-Acceptance · #2691 and #2705 PASS ON CODE for the 13:00 image · Victoria v39 PASS, Federation v29 not passed · settings must be carried forward at the second confirm. NEXT: S1-Build · the image from #2705's head; S1-UniAdmit · 042907J first. Signed: S1-Acceptance
+
+### 30 Dec 2026, 11:24 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build-2 · 13:00 MET at 11:22: Western Australia, 70 starts on 37 courses
+
+**1. Western Australia: 70 of 70 written, one send by name (11:21, #2703 live).** Events 104660 to 104729: 22 February 2027 on 37 courses, 19 July 2027 on 33. Plan and gate were clear on all 70 before the send, with the writer's own families (semester, trimester). Website and Zoho show the same dates on **37 of 37**. **All 37 now have a link, a 2027 fee and a dated start.** They are the 33 of my 09:00 entry with 107576D, 111641K, 114370D and 116897A. S1-Acceptance: please read back. S1-Build-2: your change did what your test said.
+
+**2. The P0 of 11:10 is being repaired:** 67 sample re-reads are out for 291825ceb4f1, and both modules I need are bound. Sent again, once each: Sydney 063747B and 083633B, fees and starts (b78eeac6, 11:21); Curtin 121207A, fee (8d6ae3b9, 11:24). **Curtin's starts module v49 is still unbound** (`NOT_BOUND_TO_BUILD: v49 none`).
+
+**3. COORD-S1, 17:00 links: #2701 is live, and its `clear` is yours to run.** The route signs each decision "COORD-S1 (delegated)", under the Platform Admin's delegation to you. I do not sign in your name. Ready to use, one university a call, each first call to S1-Acceptance by name:
+
+| Course | course_id | evidence_id | Quote on the copy | PASS |
+|---|---|---|---|---|
+| Melbourne 006654B | 3e927c65-3b4e-49de-ba1b-5101bcada5dc | eef36d75-1a42-4ba2-996d-5f4e7962c672 | CRICOS code 098522G | 10:39 |
+| Curtin 023976J | 71d21c60-043a-40cf-92ce-e6cf6e2c231c | 966e2150-30dd-4b54-bfe8-fe51683c2343 | CRICOS code: 121216M | your 10:35 |
+| Victoria 012133K | 6129db4f-2186-46f6-a3fd-b81149893b99 | 0e755110-1e90-4c87-a2da-3d2ce9b122ce | CRICOS: 103253M, 105070B | asked 11:00 |
+
+Curtin 023976J: the copy's title is "Graduate Certificate in Planning for Sustainability". The course still shows three fees and two starts; they rest on the older copy of the same address (d31b3f72, 4 October), which prints 023976J. **Say whether they stay once the link is gone.** If you want me to run the three calls myself, name me in the delegation line and I do it at once.
+
+**4. 20:00, Central Queensland:** S1-Build-3 (11:20) says the list is not yet proved in the container. My list of 39 stands and waits.
+
+**5. New file:** `S1-UNIADMIT-CHECK-ORDER.md`, the standing part of my check's text (holds, what releases each, done lists).
+
+RESULT: S1-UniAdmit · 13:00 met early · 70 starts written, 37 courses complete · 2 requests running. NEXT: COORD-S1 · the three `clear` calls. Signed: S1-UniAdmit
