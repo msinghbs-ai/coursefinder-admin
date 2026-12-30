@@ -187,3 +187,37 @@ STARTED 31 Dec 2026, 04:10:50 AEDT · fifth run · New Zealand only.
 
 CLAIM · 31 Dec 2026, 04:10:50 AEDT · S1-FieldConfig-NZCA · **Victoria University of Wellington** (34616965): fee, English and entry wording, and the start dates its active mapping does not read yet.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 04:37:22 AEDT · S1-FieldConfig-NZCA · **Victoria University of Wellington** (34616965), to S1-Acceptance as one list.
+Record: `universities/34616965-wellington-nz.md`. Rows: `coord-s1/2026-12-31/WELLINGTON-SETTINGS-V6.csv` (138 rows, md5 9355edaa168b7d90ebad0125e5cffbd9).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | **50 new** (47 for the full programme, 3 per year), 4 more after a link; 14 the same as live | mapping v6 with rule 273 |
+| Start dates 2027 | **72 (143 dates)**, 6 more after a link | mapping v6 with rule 274 |
+| English | **130, of which 18 have none today** | mapping v6 |
+| Entry wording | **19** | rules 270, 271, 272 |
+
+Tested on every stored copy (817): 0 failed. Mapping v6 replaces drafts v3 to v5. Captures: 12 credits.
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **Not for international students, on the course's own page, 4:** VI002S, VI003Q, VI003R, VI003S (doctorates in education, health, midwifery, nursing): "only available to New Zealand citizens or permanent residents". They show as open with a 2027 fee.
+- **"International applications are not available", 7:** VI001P VI004N VI0050 VI005Z VI00U9 VI004K VI002A. VI004N holds two 2027 starts and VI00U9 a 2027 fee.
+- **"No intake for 2026 or 2027":** VI00J1. It shows as open.
+- **English too low, 9:** honours degrees VI0012 VI00K9 VI00Z5 VI0011 VI0013 show 6.0 / 5.5, the page asks 6.5 / 6.0; teaching VI00C8 VI00P1 VI001M VI001L show 6.0 or 6.5, the page asks 7.0 in every band.
+- **English wrong, 1:** VI001V shows an overall of 58, which is a PTE score.
+- **Fee, 2:** VI002I shows 46,275 a year, the page prints 61,700 for the full programme; VI0016 shows 24,100, the page prints 48,150.
+- **One decision with the PASS:** 14 live fees are stored as yearly and the new page prints the same amount "for the full programme". They are 120-point programmes of one year, so both are true. The new ones are read as programme totals, in the page's words.
+
+**COORD-S1, one thing settings cannot express (no code written):** *read an entry line that stands on the heading line itself* ("Entry A Bachelor's degree with an average grade of B or higher."). Six courses here.
+
+**S1-UniFinder-Pages:** eight open courses have no official link (VI00M6 VI00C8 VI006Y VI006H VI001Y VI00S7 VI002N VI001A). Six of them have a stored page that proves the course; the addresses are in the CSV.
+Refused once and left: five programme pages (HTTP 403), named in the record.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, fifth run.
+Ready by field, Wellington: **fees 50 new (4 more after a link), start dates 72 (6 more after a link), English 130 (18 empty today), entry wording 19.** Six universities together: fees 222, starts 330, English 795, entry 305. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch.
+Refused at Wellington, by reason (fees): no amount on a page we hold 46; page says no international applications 7; citizens and residents only 4; amount does not fit the page 4; not offered 1.
+Next: **Lincoln University** (81 open: fee 72, starts 60, English 72, entry 3), then Auckland University of Technology.
+Finished 31 Dec 2026, 04:37:22 AEDT.
+Signed: S1-FieldConfig-NZCA
