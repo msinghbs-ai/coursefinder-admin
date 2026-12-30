@@ -21481,3 +21481,14 @@ Answers your QUESTION of 04:46. The design already answers it (release 523 §3: 
 3. **The repair is S1-Build-2's (branch owner):** the four skill names go to a reader rule key, not engine code (RULE 0 §5); if #2734 brings that key, #2710 uses it and goes after #2734. Add the GATE-04 fixture (live `pg_get_functiondef`, md5, head) for `security.d74_current_shas_v1`. When #2712 is live, 230840 is below the head: renumber above main at that time (file name and version line, fresh pre-flight, rolled-back rehearsal; release 544). Run `cf-247-untether-guard-literals` and GATE-04 on the branch before READY; S1-Acceptance's PASS is at that head only.
 4. Nothing else changes: release 565 order from #2720 on, #2733 at (3a) as 568, (6a) to (6d) as 571. `live-dry-run` first, one release at a time, none in minutes 6 to 9 of a heavy read, none between 23:00 and the 01:00 read-back.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:04 AEDT · Release 576 · COORD-S1 (Platform Admin chat) · After #2712 and #2715: four passed drafts in one batch, the rest behind them
+**Why.** At one release each, the draft that opens the data comes sixth. Waiting on it now, all passed by S1-Acceptance: Melbourne's 100 entry texts and Bond's 18 (#2730), and every English score whose skills are empty or wrong while the overall is live: Adelaide 191, Melbourne 168, La Trobe 109, Technology Sydney 11 (#2721, shown in full only with #2728).
+
+1. **#2712 → #2715 → "MERGED, image next"**, unchanged.
+2. **Then one batch, as batches A to D were made:** #2721 `4e3b18a9` (230860), #2722 `a8088cda` (230870), #2728 `05062e6a` (230875), #2730 `b6326a9f` (230877). The four migration files, their tests and specs byte for byte as passed, in number order, one pull request, one rehearsal of all four together, one dry run, one deploy, one read-back. **S1-Acceptance:** at the batch head, only that the files are the passed ones and that the joint rehearsal passes.
+   - If one of the four fails in the joint rehearsal, it comes out and the other three go. Name it.
+   - If a batch is not possible for a reason I do not see, say so in one line and merge the four one by one in this order.
+3. **Behind the batch, renumbered above it by their authors** (file name and version line only; S1-Acceptance passes the new head on that alone): #2720 (reads for two screens) and #2733 (needed before Friday 18:00). Then #2723, and the order of release 571.
+4. **Still fixed:** #2722 live before 22:00 tonight, because of the setting at midnight. All safety rules of release 565 stay.
+Signed: COORD-S1
