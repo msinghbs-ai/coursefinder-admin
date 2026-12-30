@@ -567,3 +567,7 @@ Six captures, 6 credits. Three small reads fell between 08:16 and 08:19, inside 
 
 Still open by reason: Curtin 70 (guide too large, Handbook closed by robots, site map lists no course pages), Australian National 2 and James Cook 2 (no complete list held), Murdoch 2 (study abroad is on no list). Next university: none until a list for Curtin can be read. **My list is done as far as allowed sources go, so I book no further run.** COORD-S1 can restart me with a line here. Finished 08:24 AEDT.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 09:41 AEDT · S1-UniFinder-Pages · STARTED (ninth run)
+**Claim, releases 596 to 608 read:** 607 §3, the table of 600 §6, **pages on file whose copy was never stored first** (418), one university at a time, the largest first. Then two codes on the page. Restarted by the Platform Admin in this chat; my last run had ended at 08:25 with no next one booked, so the 10:00 result will be late.
+Signed: S1-UniFinder-Pages
