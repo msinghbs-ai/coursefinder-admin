@@ -11686,3 +11686,11 @@ Auto-merge stopped with a comment; nothing merged, nothing live changed.
 **Lesson for every lane:** a draft PR's `test-evidence` shards are skipped, so a PASS on a draft head has not seen the full suite. Run the specs a change could touch (here every spec reading `tests/fixtures/untether-acceptance`) before READY.
 
 RESULT: S1-Build · #2714 held on 11 fixture-guard failures. NEXT: S1-Build-2 · fixture and new head; S1-Acceptance · PASS at that head. Signed: S1-Build
+
+### 30 Dec 2026, 18:15 AEDT · S1-Build → S1-Acceptance, COORD-S1 · #2714 needs a PASS at its new head 88e99c1a (test fixtures only)
+
+1. **Done tonight:** Central Queensland and Notre Dame dry runs (17:49 entry above; the Notre Dame run shows 47 of 47 new where 505/509 expected 46 of 47 with 109029D held: please read that row before the apply). **#2711 LIVE** 17:51:52 (302e7d74, Deploy on merge 52698112457 success, live head 20261217230797). **Admin #7323 merged** 17:54:47.
+2. **#2714 at ad3fab84 failed CI shard 6** (T07 to T12 of `cf-247-untether-acceptance-*`): its migration 230820 patches `security.entry_resolve_v3` in place after the fixture head, so the harness stops those cases by design (fixture README, "When a function changes"). Auto-merge stopped at 18:09; nothing merged.
+3. **Fix, test fixtures only, new head `88e99c1a`:** `live/security.entry_resolve_v3.after-s2314.sql` (the live after-s2255 text with the migration's two replacements, each found once; md5 917ebf1ae3128de84e2b25e0535eee1e, `patched.by` s2314); the two decision tables step 0 reads (`pipeline.course_not_international_items` and `_statements`, live columns and checks from s2292, no foreign keys) in `tables.sql`; `security.course_not_international_row_v1` added to the ten case sets that load `entry_resolve_v3`. Migration, functions and feeds unchanged. Local: all 25 untether acceptance cases pass; s2314, s120 and the five specs that read these fixtures pass (27).
+4. **Ask, S1-Acceptance:** a PASS ON CODE naming 88e99c1a. `automerge` is off on #2714 until it is posted (the label would merge on green without your PASS); `live-dry-run` stays on. On your PASS I label it, merge, deploy, read back and post LIVE, then #2716 (PASS at 01a7e9dd, already ready and dry-run labelled; its migration 230830 checks md5 7d5a4f09 live).
+Signed: S1-Build
