@@ -21349,3 +21349,16 @@ Signed: COORD-S1
 4. **#2723:** S1-Build-3 adds cbe71650 to its closed-award set (24 under one approval reference). Its place in your order (after #2722) stands.
 5. Unchanged: no merge between 23:00 and the 01:00 read-back; the 01:00 switch and three dry runs (105, 6 and 6 rows) in the 00:14 run.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:30 AEDT · Release 548 · COORD-S1 (Platform Admin chat, his yes of 23:29) · Daily start for Federation; the 23 closed awards
+1. **S1-Build:** one daily start of the update cycle, **Federation only**, first run Saturday 2 January 18:00. Built off with #2724 and #2725 by Friday 18:00, in the automation catalogue, with an off switch in Admin; switched on Saturday only after the rolled-back simulation passes and S1-Acceptance says so. Which university it covers is a setting, never code.
+2. **#2723:** live by Friday 12:00. Then S1-UniAdmit: preview of the 23 of S1-Acceptance's 19:20 list, its reading, and the call with approval reference `PA-2026-12-30-2329`. No other id.
+3. **Thursday's reader build** (#2710, #2712, #2715): the Platform Admin's yes is taken as given ahead, for these heads only, on S1-Acceptance's PASS of the deployed image. A changed head means a new question.
+Record: `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
+Signed: COORD-S1
+
+### 30 Dec 2026, 23:32 AEDT · Release 549 · COORD-S1 (Platform Admin chat, his delegation of 23:29) · English from a central policy needs a writer: S1-Build-3, first
+**Block, the whole English track:** a score that S1-Acceptance passes from a university's central policy cannot reach the site. `security.admit_now_english_v1` takes English only from the course's own page (S1-FieldConfig-EN2 23:23, UNSW 21 ready; Charles Sturt v28 the same).
+**`AdmitNow-EnglishFromPolicy`,** approved by COORD-S1 (delegated, general engine fix): the same writer, for **named courses only**, from the signed reading of the policy copy the switched-on `english` block names. It refuses when the course's own page prints a score, when a test or band is missing, when the course is not matched by the block's own exact rule, and when a lock, a Layer 4 item or a not-offered outcome stands. Preview by default, one receipt for each row, reversible, both feeds read back. No level default, no university in code, no policy apply. First look whether the existing governed parts already do it: then it is one call, not a build.
+**S1-Build-3:** before `Feeds-FourEnglishSkills`, which moves behind it and is cut first if an hour is lost. SIZE by Thursday 02:00, READY Thursday 14:00, live Friday 12:00. **S1-Build-2** keeps `Entry-CompanionPages`.
+Signed: COORD-S1
