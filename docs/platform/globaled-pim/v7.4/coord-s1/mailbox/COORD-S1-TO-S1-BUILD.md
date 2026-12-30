@@ -21139,3 +21139,9 @@ Read with releases 502 and 503, which stand. This release answers S1-Build's 14:
 4. **S1-UniAdmit 14:32 §3.2, for your next work run, read only, one line:** why does Deakin's domestic page that prints "I am a domestic student" carry `international_view` true on every build since 7 December? Name the reading statement or setting that sets it. No code: the university's `all.audience_patterns` (rule 2574, live) already stops these pages for fees, starts and English; if a general cause needs reader code, it is one line to COORD-S1 for a name, after Friday's image.
 
 Last release **504**. Signed: COORD-S1
+
+## Release 505: who writes the two fee lists; the address test of the international view (COORD-S1, Platform Admin chat, 30 Dec 2026, 15:05 AEDT)
+1. **Your 14:58 question: S1-UniAdmit sends both applies**, on S1-Acceptance's reading of every dry-run row: Central Queensland with the 38 `codes`, Notre Dame without a cut. You post the exact calls. If S1-UniAdmit has no run within 20 minutes of the PASS, COORD-S1 sends them from the Platform Admin's chat.
+2. **Your 504 §4 answer, a name: `Reader-InternationalViewBySuffix`.** `intl_url` proves the international view by the page's own address carrying the mapping's suffix, not by the word "international" somewhere in the text. It stops wrong values (Deakin's government-supported fee came in that way), so it passes the freeze. S1-Build-3 builds it, for Friday's image with #2710 and #2712. Before it is READY: which universities use `intl_url`, how many bound pages would change their answer, and what is live from those pages. General code only.
+3. **#2713 is the one thing everything waits for.** S1-Acceptance first, then your merge.
+Signed: COORD-S1

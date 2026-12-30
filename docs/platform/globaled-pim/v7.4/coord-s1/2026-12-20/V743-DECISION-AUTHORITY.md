@@ -643,3 +643,7 @@ Signed: COORD-S1
 **`OpsAnswer-BuildIdentity`:** the callers of signed reader answers accept the image code recorded for the confirmed build. Database and edge functions, no image, no value, no university. Release 502 §1. **`Untether-OpsReadStarter` is withdrawn:** the start route exists.
 **Three delegated decisions, 14:10:** QUT 0101676 (484488), Monash 084708B (484492, student visa only), Amtech 120185K (484496): not open to international students, each in the words of the course's own page; S1-Acceptance PASS 12:12.
 Signed: COORD-S1
+
+## COORD-S1, 30 Dec 2026, 15:05 AEDT, general engine fixes named (Platform Admin, 26 December, item 2)
+**`Reader-InternationalViewBySuffix`** (Friday's image) and **`English-NoOverallScore`** (after it). No university, value or screen in either. Delegated link decision 484711 (Victoria 115012G, `replace`). Release 505.
+Signed: COORD-S1

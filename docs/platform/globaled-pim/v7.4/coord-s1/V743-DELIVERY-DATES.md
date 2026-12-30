@@ -86,5 +86,7 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | **Found 14:11, P0** | **No signed reading could be accepted:** the reader names itself by image code, the callers compare it with the build number | `OpsAnswer-BuildIdentity`, S1-Build-3, READY 15:15, live 16:00, no image (release 502) |
 | Wed 19:00 to 21:00 (Central Queensland) | **At risk:** the dry run needs that fix. If it is live by 16:00 the 20:00 and 21:00 lines stand; every hour later moves them by an hour | S1-Build, S1-Acceptance |
 | Thu 01:00 (fees family) | **Holds only if** the fix is live and one real signed fee answer is read by 22:30 | S1-Build-2 |
+| Wed 14:00 (English versions) | **Done, both:** Federation 13:59, Victoria 15:04 (one hour late) | The test had used a reading older than the setting |
+| Wed 17:00 (Victoria 0101340) | Fee **live 15:05**; its four starts wait for S1-Acceptance; English conditional | COORD-S1 sends on the PASS |
 
 Signed: COORD-S1
