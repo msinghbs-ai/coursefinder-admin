@@ -703,3 +703,24 @@ Saved draft configuration v36 read on the selected bound copies in signed job `7
 | 113662M | `5123e912-c6c5-4bde-8fb5-eab3b5556cd4` | `acf2e8c6-0901-4377-914f-02bdd7036612` | https://www.latrobe.edu.au/courses/bachelor-of-nursing-bachelor-of-psychological-science?studentType=int |
 | 121172G | `ca8dc245-a045-47cf-92f3-21b99ac2944b` | `f99e45f4-ad80-4a07-8f42-39053d6e35a0` | https://www.latrobe.edu.au/courses/bachelor-of-sport-and-exercise-science-bachelor-of-food-and-nutrition?studentType=int |
 | 121271D | `34dd7da9-5faa-49f3-bf97-0142b694dea6` | `052c95d8-d9ec-4998-a215-76f283804565` | https://www.latrobe.edu.au/courses/bachelor-of-artificial-intelligence-engineering-honours?studentType=int |
+
+### 30 Dec 2026, 21:02:48 AEDT · La Trobe · Twelve more exact international link candidates
+
+Confirmed build 8fd9acd95189, job `2279622c-fee4-4c66-bb29-f8619020113f`, 15/15 stored reads. 12/12 matched exact signed hash and single own CRICOS, no link locks/rejections, `course_page_check_v1` passed. In these 12 the exact international copy is not the current selected binding. Eleven governed refind previews return ambiguous with an existing Layer 4 item. One 0100732 case returns already_proven for its current default-view URL, not for the proposed international address. Archive/identity status unchanged.
+
+| Course | Exact signed evidence | Existing decision | Proposed public international address |
+|---|---|---|---|
+| 0100732 | `86484711-9269-41f4-b2e9-102ee8b52349` | Already proved on old default address, exact rebind review | https://www.latrobe.edu.au/courses/bachelor-of-archaeology?studentType=int |
+| 0101684 | `daecc98a-3362-4f03-8cfe-8259130d6a7c` | `e525d349-3778-4129-b2d7-9de4851c9200` | https://www.latrobe.edu.au/courses/master-of-digital-health?studentType=int |
+| 078469G | `8132c676-88e5-4851-bfbd-a441bc083f5e` | `e9c3e1ac-ea7f-4c83-9be9-036956a45293` | https://www.latrobe.edu.au/courses/bachelor-of-civil-engineering-honours?studentType=int |
+| 086278C | `56413144-6fbd-49c9-92fc-ee4dae40785b` | `a15cc432-fc9e-4f4e-9f06-342fa6c7f199` | https://www.latrobe.edu.au/courses/bachelor-of-media-and-communication?studentType=int |
+| 089314B | `a379a3b3-accf-4b27-8fa4-06c7d9ca5ff2` | `67070a3f-ac1c-4aa9-b834-913568f26e4b` | https://www.latrobe.edu.au/courses/bachelor-of-criminology?studentType=int |
+| 092917D | `245d594a-e327-4c57-b34c-f2cf4980f842` | `bfcd6a2c-727c-41fa-a6c8-8303f5f0af71` | https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-computer-science?studentType=int |
+| 093259C | `ac886f8c-05d4-48ca-918e-e379b0dea51b` | `80ea4f70-0165-413e-a14c-4badab3e4d06` | https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-health-sciences?studentType=int |
+| 099396A | `07d63331-b69d-40f7-8ce1-a132d2bbd515` | `e359110f-5737-4af0-a193-b38ac13f9e0e` | https://www.latrobe.edu.au/courses/bachelor-of-commerce-bachelor-of-psychological-science?studentType=int |
+| 106466G | `b80d6df9-a30d-4574-9c97-8e182c911040` | `6f794b85-0759-49b0-9836-42dbc7950768` | https://www.latrobe.edu.au/courses/bachelor-of-outdoor-and-sustainability-education?studentType=int |
+| 106773G | `33034acb-53aa-4a7a-83e8-205a9582bcd8` | `21300216-535b-4f70-b700-dd100e1ff5a4` | https://www.latrobe.edu.au/courses/bachelor-of-laws-honours-bachelor-of-commerce?studentType=int |
+| 110999K | `7dc71b50-f253-4063-b30f-418a506bb59f` | `484d6cf1-9238-4a98-aca9-72fa77f628a8` | https://www.latrobe.edu.au/courses/bachelor-of-education?studentType=int |
+| 112624C | `1d372ae2-cceb-4d39-a8a8-f487290686da` | `fd7f52f5-dae5-433a-be74-45099e1d9e05` | https://www.latrobe.edu.au/courses/global-master-of-business-administration?studentType=int |
+
+Three controls returned no usable exact international code: 0100798 (32227ac7), 085379F (508c39b1) and 106772H (9c5651b0, international view but no exact code). They remain held. Source/evidence reads only, no paid capture, settings or write.
