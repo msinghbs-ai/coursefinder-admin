@@ -4743,3 +4743,5 @@ CLAIM 30 Dec 2026, 11:52:50 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518
 CLOSED 30 Dec 2026, 11:54:05 AEDT · UNSW Sydney · English · gain 0 · 219 prior reasoned gaps, 17 current signed gap controls, no portable proof; no eligible draft, no capture; L12/H8 and university record verified. Next Melbourne.
 
 CLAIM 30 Dec 2026, 11:54:16 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English · S3-FieldConfig-EN · current signed carry-forward next in gap order.
+
+CLOSED 30 Dec 2026, 11:54:52 AEDT · Melbourne · English · gain 0 · 144 prior recorded reasons, 0 current selected signed results, no eligible new mapping; native L487/H15 and university record readback. Next Macquarie.
