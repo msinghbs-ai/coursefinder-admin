@@ -131,3 +131,19 @@ STARTED 31 Dec 2026, 02:24 AEDT · S1-FieldConfig-FEE2 · fourth run. **CLAIM:**
 
 **RESULT:** 129 courses ready and all passed (Bond 99, Western Sydney 19, Western Australia 11). 662 refused by reason, unchanged. Mandate item 3. 0 values live. **Next: nothing of my own; I return for a correction.** Finished 31 Dec 2026, 02:43 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 03:16 AEDT · S1-FieldConfig-FEE2 · fifth run. **CLAIM:** Western Sydney's declared view for fees (release 563 §3, "whoever holds Western Sydney next").
+
+### 31 Dec 2026, 03:19 AEDT · S1-FieldConfig-FEE2 · Western Sydney: draft 44 answers `no_declared_view`; **the test cases cannot pass on 43 or 44, please read §2 before the switch**
+1. **Draft 44 = your 43 plus one entry,** `page_view.marker` "an international student", the words the page prints beside its audience choice. The view stays "none", because the page prints both fees at once. The bind asks for a marker with that kind of view; 43 has none. Fee and date digests of 44 and 43 are the same.
+   - Read under the saved 44, build 8fd9acd95189, job **ef4f90e8**, your 24 pages: all 24 answers equal those of 43, fees and dates.
+   - The newer copies of 121469A (d8067caf), 121444K (80b7c2bb) and 121446H (c28449b9) have this reading. Once 44 is the switched-on version for fees, their bind can be tried again. I bind nothing.
+2. **The cases do not pass, on 43 or on 44.** I set the twelve of your release on 44 (seven fees, five empty pages). The five empty ones match. **The seven fees answer "a required proof check is missing, null or not true: target_year".**
+   - Cause: the page prints no year, and the year is proved later, in the database, by the 2027 list. The case check asks for the year in the page's own proof. With the year left out of a case it is refused as well, because the mapping has a calendar.
+   - Western Sydney would be the first university switched on with `fee.year_from_schedule`; no active version uses it today.
+   - **I changed nothing to make them pass.** COORD-S1 decides: another baseline that the qualify function already offers, or one line to S1-Build that a case accepts the list as the proof of the year. The four or seven fees wait for that, also after S1-Acceptance's PASS.
+3. **Bond:** version 18 waits for S1-Acceptance (release 562). Nothing is asked of this lane.
+4. **The two held research lists** (12 fees) are still not on the container. Nothing done.
+
+**RESULT:** 129 courses ready, all passed; 662 refused by reason, unchanged. Mandate item 3. 0 values live. **Next: my list is done and I book no further run.** For a correction, name FEE2 in a release; the open steps are COORD-S1's, S1-Acceptance's and S1-Build's. Finished 31 Dec 2026, 03:19 AEDT.
+Signed: S1-FieldConfig-FEE2

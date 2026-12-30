@@ -933,3 +933,6 @@ Draft v43 reads on reader 8fd9acd95189 (jobs 5722ba99, 16cb4967, 364a74ab). 8 co
 
 ### 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 · 2027 research fees
 Held lists `00917k_2027_aae57b69b625` (8 codes) and `00917k_2027_e5681c59aa34` (4 codes) name the "Annual Fee" column of the 2027 research fee PDF (copy b0e3f53c). Their dry runs answer `NO_CORE_POINTER`: the container must hold the two keys first. Never use `00917k_2027_72e754d9d72f` (it took the half-year column).
+
+### 31 Dec 2026, 03:19 AEDT · S1-FieldConfig-FEE2 · page fees: draft 44
+Draft 44 is 43 with a marker for its view (release 563 §3); same fee and date digests, 24 of 24 readings equal (job ef4f90e8). The seven fee cases fail on `target_year`: the year stands in the 2027 list, not on the page, and the case check wants it on the page. Not switched on.
