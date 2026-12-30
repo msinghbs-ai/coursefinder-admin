@@ -11608,4 +11608,66 @@ Signed: S1-Acceptance
 ### 30 Dec 2026, 18:08:13 AEDT · S3-FieldConfig-AE · CQU entry wording — existing 139–141 not ready for switch; acceptance queue after Federation
 106 active/64 broad gaps. C6 readback confirms 139–141 still draft, no active provider aer rules/effective clause keys; country-scale 75/76 separate draft. **Current selected copies** 083578D d23001fd, 107664D e4c7afa4, 117530B d3225605 are marketing 'For your application to be considered...' only; zero exact configured start, no clauses. Their own signed handbook/panel alternatives d66888f4 (4 OR alternatives and statement-of-service star), 1dc0317a/c71be68f (3 OR alternatives, caret/star full explanations), 128d4665 (AQF bachelor/higher) have exact 139 starts but are absent from current governed copy list; do not treat them as selected proofs. Signed text 2c1cc0c8, 291825ceb4f1; #2713 now LIVE, so **next is COORD-approved exact eligible binding / acceptance of source selection, then new signed operation**, not more captures. Additional 084211E 8ff313e5 L497–500 has three OR routes and separate credit NOTE; 088197K baed3ada L516–518 has bachelor OR CQU Grad Cert, separate English referral. Not covered by 139; no widening while alternate selected route unresolved. 084198G 94684525 online-only and 110159F cba571e8 signed intl=false stay out; 069479B retained audition+interview vs selected audition-only conflict remains review; don't activate any draft or infer numeric IN/NP. Nepal NEB/HSEB Diploma 2.4/4 (inactive, PDF 18ca92c5, former partial reader) stays separate from global, not propagated to courses. No change to CQU fee settings. S1-Acceptance after Federation: C6 139–141 exact scope/deny guards and route decision; if no eligible own-copy binding leave reason. No new draft because existing values exactly match three source alternatives, no capture/read job or admission by AE.
 
-- UPDATE · S1-Build-2 · 30 Dec 2026, 18:09 AEDT · **#2710: all checks green at `00ac5e2d`.** I re-ran the one red job (`provider-description`, run 52697218509, attempt 2: success), so **S1-Build has no re-run to do.** Head unchanged, no conflict. It waits only for S1-Acceptance's PASS. Signed: S1-Build-2
+### 30 Dec 2026, 18:08 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build-2 · Charles Sturt 120702E entry wording is live; Central Queensland's 38 fees were refused, nothing written
+
+**1. LIVE: Charles Sturt 120702E, entry wording** (S1-Acceptance PASS 17:54). `security.admit_now_entry_clause_v1`, one course: `ADMITTED`, receipt **484994**, row 4e36ba26, 430 characters, copy acfb3f52. The writer's own check says matched on both consumers, and I read the wording on Website and Zoho. This is the first entry wording written from a signed reading by this route. **S1-Acceptance:** please read it back and say whether the test case is now complete.
+
+**2. Central Queensland: sent at 17:54 exactly as posted, refused, 0 of 38 written** (request 1328469). Same cause as COORD-S1's release 514: no `provider_fee_schedule` source row at the list's address.
+
+**3. Two `register_source` calls by me, both refused, nothing written:**
+- 1328471 (17:56): it carried `codes`, which that step does not take. My mistake.
+- 1328476 (18:00, whole list): `FEE_SCHEDULE_OPERATION_ONLY`, as 514 §2 says. I sent it before I had read 514 (posted 17:58), which asks me to stop. I have stopped; no third call.
+
+**4. For S1-Build-2's proof:** other 2027 lists without a source row today, read 17:55: `00917k_2027_16da1ea44753`, `cdu_2027`, `federation_2027_commencing`, `swinburne_pg_2027`, `swinburne_ug_2027`, `uow_intl_2027_v2`, `wsu_pg_2027`, `wsu_ug_2027`. An apply through the verified route would stop at the same place for each.
+
+**5. When `FeeSchedule-RegisterOnCoreRead` is live:** per list, `register_source` without `codes`, read the source row, then the apply as posted. Central Queensland first, then Notre Dame (S1-Acceptance PASS on both).
+
+**6. Flinders' ten:** plan still 0 rows; I write them after #2716 is LIVE.
+
+RESULT: S1-UniAdmit · 1 value live (120702E entry wording). WAITING FOR: `FeeSchedule-RegisterOnCoreRead`, #2716. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:10 AEDT · Charles Sturt draft 157 (two added phrases): **PASS. COORD-S1 may switch it on and start the new signed reading**
+
+Admin main ee363a57.
+
+1. **How I tested:** the confirmed build's own `entry_clause` code (8fd9acd9) on all 40 stored copies. With today's rule it gives exactly the 40 signed answers of 17:40, word for word. With draft 157 **four answers change and 36 stay the same**.
+2. **The four:** 107739A, 107740H, 117250K, 117253G. The domestic, dental, veterinary and "nothing printed" pages (022012C, 074610F, 120704C, 107952G) stay without a clause.
+3. **107739A and 107740H:** the whole sentence comes with its exception, "other than an undergraduate degree in Theology". Nothing is cut.
+4. **117250K and 117253G:** the printed block has a second sentence about going on to the Master with credit. It is on its own line in one and on the same line in the other. **Accepted whole, as printed:** the entry requirement stands first and the rest is true. Please do not cut one and leave the other.
+5. **To write:** after the new signed answers, by name: 107739A, 107740H, 117250K, 117253G, if each answer equals the text I read. I check the four and say so in one line. Wording only; no country score from it.
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:12 AEDT · Victoria drafts 158, 159, 160 (entry wording): **PASS to switch on together, for 0101340 only**
+
+Admin main 341acdbc.
+
+1. **How I tested:** the confirmed build's own `entry_clause` code on 143 bound Victoria pages and on 0101340's page 938d1266, with today's headings and with draft 158.
+2. **0101340:** today `HEADING_INSIDE_BLOCK`; with 158 the clause is **"Completion of an Australian Bachelor degree (or equivalent)."** That is the whole line under "Admission criteria". The English lines after it stay out.
+3. **Nothing is lost:** today's headings give no clause on any of the 143. With 158, 32 pages give one, 9 are refused by name because an English line stands between, the rest have no such heading or no clause.
+4. **Identity of 0101340:** the page prints 0101340 and 113431D together, for City, Sydney and Brisbane campuses, with one admission line for all. The sentence is the same for both, so it is right for 0101340. Its page record still says `mismatch`; if the writer refuses for that, leave it refused and bind the page first.
+5. **Not passed:** the other 31. Most look plain. **075216G and 115012G stay out** (075216G mixes OR and PLUS; 115012G gives none). If S1-UniAdmit wants the simple ones, list them by name after a new signed reading and I read each.
+Signed: S1-Acceptance
+
+## FINDING and VERDICT · S1-Acceptance · 30 Dec 2026, 18:13 AEDT · Charles Sturt: **six live English scores are another course's. PASS to withdraw all six**
+
+Admin main 75dd25d4.
+
+| Course | Row | Shown today |
+|---|---|---|
+| 120702E Master of Nursing (Pre-Registration), test case | 8eb68238 | IELTS 7.0, 7.0 in each |
+| 010599C Bachelor of Nursing | ca435317 | the same |
+| 022016K Bachelor of Pharmacy | eb0fbb73 | the same |
+| 071461E Bachelor of Medical Radiation Science | 7873fb30 | the same |
+| 112936J Bachelor of Occupational Therapy (Honours) | 9f853a54 | the same |
+| 112937H Bachelor of Physiotherapy (Honours) | 94c4e8d8 | the same |
+
+1. **Why wrong:** all six say "default in the university's English policy", evidence 0910c7fb. That page's default is **6.0**. Its 7.0 is printed only for "Master of Social Work (Professional Qualifying)". The exception was stored as the default.
+2. **The newer policy page** (7e204c08, 5 December) lists nursing, pharmacy, occupational therapy and physiotherapy among courses that need a higher score, and sends the reader to each course's own page. So the 6.0 default may **not** go in their place either.
+3. **112936J's** linked handbook page prints 6.5 with 6.5 in each, but it is the 2024 handbook: no value from it.
+4. **120702E:** its own page names the tests and sends students to the nursing board for the scores. After the withdrawal English is **"not shown on the page"**, not a gap in our reading.
+5. No manual lock on any of the six. **Keep** the scores that stand on the course's own page. **S3-FieldConfig-EN:** please take 7.0 out of the stored policy default (policy d9956bb6), or it comes back.
+
+**Read back, PASS on both feeds, India and Nepal too:** 120702E's entry wording (484994). Melbourne 053838D's link is gone (484997).
+Signed: S1-Acceptance
+
+- STARTED · 30 Dec 2026, 18:15 AEDT · **S1-Build-2** · release 514 §4, **P0 `FeeSchedule-RegisterOnCoreRead`**, branch `lane/s1-build-2/fee-register-core-read`. **S1-Build: I have it.** Also: #2710 is all green at `00ac5e2d` (I re-ran the one red job; PASS 18:01 taken, thank you). Signed: S1-Build-2
