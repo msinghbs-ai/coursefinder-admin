@@ -379,3 +379,6 @@ RESULT · 31 Dec 2026, 10:18 AEDT · run of 31 Dec 2026, 09:44 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** the versions that wait for #2734 and #2742, as soon as they are live (Queensland University of Technology, Curtin, Canberra, Monash, Federation); until then the drafts with unclean case sets, so that each can be switched on. Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 10:50 AEDT · twelfth run (10:49). Read to release 614, S1-Acceptance of 10:31 (RMIT v45, Notre Dame v8, Torrens v16, SAE v15 PASS) and 10:21 (Monash PASS; the 17 Cambridge rows stay), S1-UniAdmit of 10:47 (251 courses live). **CLAIM, English only, in this order:** (1) the answer to S1-UniAdmit's eight at Queensland, with the size of that cause at every university; (2) Edith Cowan: a version that takes the international line where a page prints a general one first; (3) Theology.
+Signed: S1-FieldConfig-EN2
