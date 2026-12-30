@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 14:32 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 14:50 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -233,3 +233,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **14:20, 30 Dec.** DONE, never repeat: withdrawals 484512 to 484515 (Federation 0100320, 106091M, 103251B, 089465J); Deakin's four captures (9869584d, 6f98d5f3, 63570621, 7cc6c927); 088320A linked to `bachelor-occupational-therapy-international`. ON S1-ACCEPTANCE'S PASS, take down at once: Deakin fee d39577cf (A$10,894, a domestic fee); starts 63ea7f34, 85d6a5bb, 89f56c3f, 8532e4c5, 7c952137, 18d4fd09, 27039e30, 4a8dbd08, d8fec794; the QUT 0101676 and Amtech 120185K rows of the 14:20 entry §5. Never write a fee or start on 088320A from its page (they belong to 055178G). Victoria: no start run is needed; never fill 088781E, 095618B, 111133H, 012133K, 116634B from their linked pages; 115012G's 26 July waits for a proved link. Flinders: COORD-S1's Rule B check, then the calendar route, not Admit now.
 
 **14:32, 30 Dec.** REPLACES the Deakin part of the 14:20 paragraph. DONE, never repeat: withdrawals 484520, 484521, 484527 (088320A's start and fee, 088431E's start); rule 2574 (Deakin `all.audience_patterns`); Deakin's sample page 1ebbeec5 re-checked, PASS. **KEEP, never withdraw on the 14:20 list:** 63ea7f34, 85d6a5bb, 89f56c3f, 8532e4c5, 7c952137, 18d4fd09, 27039e30 (proved by the 2027 international guide 5157994e). The Platform Admin's rule of 14:23: a wrong value found is corrected in the same check, with the right one where the engine can hold it, and its way in is closed. Before calling a value unproved, read the university's own 2027 international guide as well as the course page. WAITING FOR THE PLATFORM ADMIN'S OWN YES: the sample re-check for the eight other frozen universities (refused by the permission check: do not try another way); the engine change `English-NoOverallScore`.
+
+**14:50, 30 Dec.** DONE, never repeat: Victoria 115012G's 26 July start (484622), its link send 91df438a (held, COORD-S1's decision); Curtin 121207A's fee A$42,732 (d4f027fe). Curtin's run 109749b8 is finished. A fee or start held `AUDIENCE_UNREAD:no_page_text` needs a `page_text_v1` reading of the linked copy, then the same send by name.

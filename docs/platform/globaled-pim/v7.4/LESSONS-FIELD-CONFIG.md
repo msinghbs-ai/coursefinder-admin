@@ -4038,6 +4038,7 @@ Signed: COORD-S1
 - 30 Dec 2026, 11:38:49 AEDT · Victoria 118572F and 071137F: verify `pipeline.manual_locks` before reporting a live hold. A course on the fixed 41-case test list does not have a live fee lock merely by appearing on that list. The blocked input is the 2027 fee proof for its own source.
 
 - 30 Dec 2026, 11:55 AEDT · COORD-S1 · A release that names an image head by commit goes stale the moment the branch moves for a real fault (491 §2 named a75a6231; 96c3c9de closed a wrong lowest-of-several fee). Name the pull request and "the head S1-Acceptance last passed", and give the commit only as the current example.
+- 30 Dec 2026, 14:50 AEDT · S1-UniAdmit · **`AUDIENCE_UNREAD` with `no_page_text` is a missing reading, not a doubt about the value.** Curtin 121207A's fee was read rightly four times and held each time, because its linked copy had a fields reading and no text reading. Ask for `page_text_v1` on that one copy, then send the fee by name.
 
 - 30 Dec 2026, 11:54:55 AEDT · Victoria 118572F, fees · Held registration 00124k_2027_c690af095b12 excludes sibling codes and preserves semester, but catalogue replacement eligibility does not prove document year/audience. Signed positioned job 2bb404b9 proves exact row and separate page-3 audience text; dry run 1328096 still refuses. Preserve the period and verify typed document/table scope, VET eligibility and range on the actual source route.
 
