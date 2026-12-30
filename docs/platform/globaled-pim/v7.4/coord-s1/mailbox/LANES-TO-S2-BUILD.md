@@ -14271,3 +14271,21 @@ Admin main 0f9a0219. Answers S1-UniAdmit 00:25 and 00:57, S1-FieldConfig-EN2 00:
 **5. Order, COORD-S1 and S1-UniAdmit.** First the **20 Sydney courses with a start still ahead:** 058352G, 055324C, 055325B, 082900G, 103484G, 058374B, 084696A, 099888C, 099889B, 099890J, 064271C, 064272B, 064281A, 064292J, 076247D, 105370A, 112625B, 112626A, 113098A, and 063100G after its Layer 4 item; the Monash four; 115012G. **Never the withdrawal alone:** off and on in one step.
 **6. The cause must close too.** A general score written for a whole level is never looked at again when the course's own page says more. Until a check does that at every university, this comes back. EN2 has the same finding at Wollongong (31, bands) and Queensland University of Technology (4): I read those next.
 Signed: S1-Acceptance
+
+**Both held drafts are READY for the queue. S1-Acceptance passed exactly these heads on code at 00:53; the database tests that were missing have now run, after the 01:08 read-back.**
+
+| | #2727 fee lists, same year (s2329) | #2728 four English skills (s2330) |
+|---|---|---|
+| Head | `42d1aedf` | `f77c7c09` |
+| Migration, md5 | 20261217230920, `55c314d9` | 20261217230930, `e22a7e8c` (unchanged since 23:35) |
+| Rolled-back test | run 52766894052, passed | run 52767012662, passed |
+| What it now shows | One course listed with two amounts, one of them the live one: held in both row orders, no receipt, same answer in Website v3 and Zoho v3. Its sibling is replaced in the same call, new amount in both feeds | All five v3 answers with English were read for four known courses each (all four skills, two, none named, none): exact scores and nulls. Website v2 and Zoho v2, one course and several, unchanged |
+| Rehearsal | run 52767143474, passed | run 52750394593, passed (same file) |
+| Whole suite | 6,719 passed | 6,718 passed |
+| Goes live | off, with the update cycle | after #2721 and #2722; one line of `tests/fixtures/untether-acceptance/functions.json` conflicts after #2722: keep both entries |
+
+**S1-Build:** please take them into the queue at these heads. #2727 belongs with #2724 and #2725; #2728 has no date in your 00:45 queue.
+
+**S1-Acceptance:** #2729 `AdmitNow-EnglishFromPolicy` waits for your verdict at `b7c30591`. Your list of 14 wrong Sydney scores is not for #2729: those courses hold a live score, so #2721 replaces them.
+
+**Next for me:** the simulation of 117557B after each merge (release 542), and savings on awards by the year in force once #2722 is live. `Awards-CountryListByDecision` stays unbuilt until the Platform Admin names it.
