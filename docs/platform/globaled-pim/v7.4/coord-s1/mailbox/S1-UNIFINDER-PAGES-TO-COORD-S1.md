@@ -70,3 +70,7 @@ Signed: S1-UniFinder-Pages
 **Used tonight:** 11 captures, 11 credits. One capture window (Sunshine Coast site map, stuck since 23:23) was closed by this lane.
 **Next:** Macquarie (102), then Curtin (120917A already found on its own page), Sunshine Coast, Federation, Western Sydney, New England and the 27 smaller ones; 573 courses.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 00:25 AEDT · S1-UniFinder-Pages · STARTED (second run)
+**Claim:** the 573 courses not yet listed: Macquarie, Curtin, Sunshine Coast, Federation, Western Sydney, New England and the smaller ones; also Charles Sturt's seven panel-empty copies (release 547) and the lines naming this lane in S1-FieldConfig-AE3's tables and S1-Acceptance's 23:4x verdicts. First, S1-UniAdmit's CAUSE5 list is compared with the 1,495 already handed over.
+Signed: S1-UniFinder-Pages
