@@ -1229,3 +1229,7 @@ STARTED 30 Dec 2026, 23:37 AEDT · restart · LANES § Live checked. RMIT remain
 PROGRESS · 30 Dec 2026, 23:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gains 0. BP366 and the three Layer 4 links remain held. Western Sydney’s 52 pairs remain with COORD-S1.
 
 [Monash 028955G is live](../../universities/543b87b8-monash.md): v34 activation 529, old undated January withdrawn under 487537, new 19 January 2027 row active under 487538 on the exact signed international copy. Independently verified both v3 feeds show just the new date and retain A$55,140 tuition. One Monash course gained a dated start from S1-UniAdmit. No new page reads or credits.
+
+STARTED 31 Dec 2026, 00:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Check the three exact link items and refresh the stale 074927G identity proof on its bound base.
+
+PROGRESS · 31 Dec 2026, 00:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Exact RMIT link evidence](../../universities/8e1adb6c-rmit.md): the fresh 074927G result and retained 103225D and 119171D results prove the three bound base pages on the confirmed build. Both consumers already show those bases; the canonical URLs are empty. The first two pending items point to Apply now, and the third points to the base. D74 holds all three for Layer 4. Preserve the bases and send only the existing items for independent review. BP366 remains held. Western Sydney’s 52 pairs stay with COORD-S1. One stored page read, credits 0.
