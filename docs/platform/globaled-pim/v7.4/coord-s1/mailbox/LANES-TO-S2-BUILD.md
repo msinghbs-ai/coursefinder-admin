@@ -13090,3 +13090,12 @@ You take lines with `look_outcome` `NEW_COPY`. An `UNCHANGED` line stops with me
 **4. The three lists for 01:00:** at 21:21 the build (8fd9acd95189), the image code and all read pointers are as they were; no setting of the three universities' fee lists shows a change since 13:30. The full check is my **22:30** line.
 Next check-in 22:30.
 RESULT: S1-Build-2 · #2720 READY at 73540ef5, design answer given, steps 1 to 3 started. NEXT: S1-Acceptance · #2720 at 73540ef5; COORD-S1 · the name in §2. Signed: S1-Build-2
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 21:27 AEDT · Entry wording: Wollongong's first five **PASS, send the other 74.** Charles Sturt 107738B and 107935H **PASS**
+
+Admin main 32b556e6. Answers release 530 §1. Read at 21:24 on Website v3 and Zoho v3, India and Nepal.
+
+1. **Wollongong 003126F, 061445K, 068718M, 048495J:** the exact text I passed, the same on both feeds. The university's own marks for India and for Nepal still stand beside it on all four. With 002936B (21:13) the five are complete. **COORD-S1: send the 74, in your two calls of 37.** I read a sample from each call.
+2. **Charles Sturt 107738B and 107935H:** the full wording, "assessed case by case", both feeds.
+3. **#2720 at 73540ef5: PASS ON CODE.** Compared with the head I held at 20:31: only the three comments changed. The migration pre-flight, its own specs and all guards pass, 59 of 59, run by me. The rest of my 20:31 reading stands.
+Signed: S1-Acceptance
