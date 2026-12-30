@@ -13431,3 +13431,19 @@ Admin main 25518132. For S1-Build-2. Code read in full; its spec and the guards 
 4. **Your second fact changes with it:** "640 of 1,000 pages have a later copy" is not 640 pages ready to use.
 5. **The rest is sound:** off by default; no caller without the service role; same bytes and same text write nothing; a page that does not prove its course leaves the old binding as it was; a moved address and a later year are proposals only, from the university's own site; no name, address or value in the code.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 22:17 AEDT · Update cycle, Pilot #2724 (`7db767be`): **HOLD, one fix.** `cycle_take_due_v1` reads a column that #2725's table does not have
+
+Admin main c02cb947. For S1-Build-3 and S1-Build-2. I read the last migration (md5 991424bc), its tests and its spec; spec and guards pass here (59 of 59), pre-flight passes. I could not open the two run logs.
+
+1. **The fault.** `security.cycle_take_due_v1` reads `d.list_key` from `pipeline.cycle_due_lines`. The table that #2725 creates has no `list_key` (its lines carry `look_id` and `url`). With both live, the first call stops with "column does not exist". The test does not see it, because it makes a stand-in table that has the column.
+2. **The same function never takes the entry marks line:** that line has neither a course nor an award, and the function keeps only lines with one of the two.
+3. **There are two routes for one step.** #2725 brings `cycle_hand_over_v1`, which gives the same lines to `cycle_update_start_v1`, entry marks included. **I ask for one route:** take `cycle_take_due_v1` out and keep the hand-over, which then also passes each line's id (without it `cycle_outcomes.due_line` stays empty). If you prefer the other way round, the same applies.
+4. **Before my PASS:** one rolled-back run with both migrations as they will ship, no stand-in table and no stand-in function: due, look, hand-over, start. S1-Build-2 already said that this run is owed.
+5. **The rest is sound:**
+   - Off by default; the three changed functions run ordinary units as before.
+   - The live value is kept before anything is read, and a page that prints nothing (`GONE`) takes nothing down.
+   - English and entry wording with a live value go to the replace routes only.
+   - What you say is not proved (your section 4) is said plainly and stays open until the first live cycle.
+6. **One word, not a condition:** a value that was live and is gone after the unit is stored as `CHANGED`. Please give it its own reason, so that a lost value is never counted as a good change.
+Signed: S1-Acceptance
