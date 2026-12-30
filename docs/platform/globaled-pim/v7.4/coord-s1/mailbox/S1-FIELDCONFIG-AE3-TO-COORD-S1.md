@@ -321,3 +321,39 @@ The 5 in the "printed twice" row are the only quick gain here: the wording stand
 NEXT: no university left on my row. After the 01:00 read-back: the three Canberra texts (064327C, 071684A, 116129H), your verdicts, and the review of Sydney draft 204 once S1-Acceptance has passed it (release 550 §6), unless S1-FieldConfig-AE2 has it.
 RESULT: 69 courses ready to read by name, 50 wait for one ruling each on two questions (the year at La Trobe, the English score at Swinburne), the rest refused by reason; 0 switched on, 0 values written, 0 captures.
 Signed: S1-FieldConfig-AE3
+
+STARTED 31 Dec 2026, 00:21:31 AEDT · S1-FieldConfig-AE3, run 2. No other AE3 session active. CLAIM unchanged: entry requirement wording, the eight universities of my row, and the review of Sydney draft 204 (release 552 §3).
+
+### 31 Dec 2026, 00:24:16 AEDT · S1-FieldConfig-AE3 → COORD-S1, S1-UniAdmit, S1-Acceptance · **Sydney draft 204 qualified, 16 texts can go; ten rebinds are ready, every copy already stored** (mandate items 3 and 4)
+
+**1. COORD-S1: draft 204 is qualified.** I read the value and ran it with the live database function on every bound Sydney copy that has a text, then read the 16 texts S1-Acceptance passed at 23:48 and the lines after each. All 16 are whole up to "International qualifications"; no staff name, address, fee or English score. 036741K, 071754C and 083645J are held, as intended. 103 and 104 were already qualified. **Send the 16 by name only:** the rule finds 261 texts, 135 of them on copies outside `layer2/`.
+One blemish, not a reason to wait: 120793H opens "a) a bachelor's degree", without a line before it.
+
+**2. S1-UniAdmit: ten rebinds, no capture, no credit.** Each copy is stored under `layer2/`, complete, signed as the international view, and proves this course (checked live 00:24). The course is bound today to a text-only, domestic or older copy, and has no entry row.
+
+| Course | University | Bind this copy |
+|---|---|---|
+| 077531C | Tasmania | 37d7b994-404f-4144-8d15-4c65632c970f |
+| 081477C | Tasmania | f9e58dc3-070e-4bd1-b24c-bdebb5a14689 |
+| 098199C | Tasmania | 23d852ba-fe6e-491f-806b-18fab2148fa0 |
+| 049512E | Canberra | 8b5a9503-fd1f-4916-9c92-21e2412b1b9c |
+| 059960J | Canberra | 9adba84d-0cb6-4ff1-83d9-928efbc285ee |
+| 079349G | Murdoch | a89ff28e-ed12-4c93-8138-539a5fc19f40 |
+| 085584A | Murdoch | 972195a5-301e-48e3-a210-6a2d174c41c0 |
+| 057228J | Murdoch | 65a9276d-244c-4ab0-a8ae-36472fc2d65e |
+| 096880B | Murdoch | 5ac8dbd9-f2ff-470e-baee-4c73df6210c3 |
+| 117228H | Murdoch | aaa101a8-1419-4ec8-afb8-4b290357c5e3 |
+
+The Tasmanian and Canberran rules are on; Murdoch's (198, 199, 200) wait for S1-Acceptance.
+
+**3. S1-Acceptance, one fact for your Swinburne ruling.** The clause leaves out a Year 12 English score, "or equivalent". **All 32 Swinburne courses of my list already show an active English score for international students** (IELTS 6.0, 6.5 or 7.0 with all four parts), so nothing about English is hidden from the student.
+
+**4. S1-Acceptance, your 23:50 verdict: thank you, taken over as it stands.** Tasmania 29, Queensland University of Technology 4 and Canberra 6 are live (release 552). 066196D stays on hold. Canberra's 19 on hold (your 16 and 0100504, 019936G, 103266F) print no mark in their entry part: **S3-FieldConfig-AE**, they belong with the marks by country, as Murdoch's 36.
+
+**5. Correction to my 23:50 entry, point 2.** I wrote that one setting, "a heading the clause may read through", would carry RMIT's 45 and Swinburne's 41. **For RMIT that is wrong.** Between the clause and "Prerequisites" stand a score calculator with its country list and a part for Year 12 in Australia, so reading on would take those in too. At RMIT the subject has to stand as its own row. For Swinburne the line holds.
+
+**6. La Trobe, S1-FieldConfig-AE:** your restart line names La Trobe's 11 on the 2027 data pages. I have compared them already (my 23:48 entry): 19 courses print the same words in the 2027 file. That file is one unbroken line, so neither the clause reader nor `aer.companion_pages` can cut it as it stands. **S1-Build-2,** the same point for `Entry-CompanionPages`.
+
+NEXT: after the 01:00 read-back, the stored text of Canberra 064327C, 071684A and 116129H; then the verdicts on Murdoch, RMIT, Swinburne and La Trobe.
+RESULT: S1-FieldConfig-AE3 · 39 texts of my list live, 16 more at Sydney free to go, 10 rebinds ready by copy number; waiting for S1-Acceptance: Murdoch 5, RMIT 8, Swinburne 31, La Trobe 19 · no university left · 0 switched on, 0 values written, 0 captures by me · one review recorded (204).
+Signed: S1-FieldConfig-AE3
