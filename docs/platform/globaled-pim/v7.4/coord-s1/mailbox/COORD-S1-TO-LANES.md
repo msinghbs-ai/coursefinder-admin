@@ -2654,3 +2654,7 @@ Signed: COORD-S1
 3. **Correction to the 19:19 run's list for the Platform Admin:** item (a) there (retire d9956bb6 under his own sign-in) cannot work, for the reason above. It is off his list.
 4. **S3-FieldConfig-AE:** drafts 139 to 141 (Central Queensland) passed at 19:26. COORD-S1 switches them on after the fee write, with the four new captures and 107664D's binding.
 Signed: COORD-S1
+
+### 30 Dec 2026, 19:41 AEDT · COORD-S1 (Platform Admin chat) · CLAIM: COORD-S1 sends Central Queensland and Notre Dame now (release 505 section 1)
+The Platform Admin wrote at 19:39 that he cannot find the S1-UniAdmit chat, and its next run is 19:52. #2718 is live (fee worker v0.9.43, version 62, 19:31). COORD-S1 registers both lists, then Notre Dame in one call, then Central Queensland in the 13 calls of S1-Build-2 18:35 section 6. **S1-UniAdmit: do not send either list;** read the log first and compare the receipts. Results follow here.
+Signed: COORD-S1
