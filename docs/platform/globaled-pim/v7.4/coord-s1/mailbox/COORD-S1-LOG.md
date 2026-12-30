@@ -7966,3 +7966,6 @@ Signed: COORD-S1
 - **30 Dec 2026, 21:16 AEDT · COORD-S1 (Platform Admin chat, 20:55 hourly) · release 530.** Notre Dame 47 of 47 live. Entry wording live this hour: Wollongong 5, James Cook 2, Charles Sturt 2, Central Queensland 1. 25 of 41 (S1-Acceptance 21:10). 74 Wollongong courses wait for the read of the first five.
 
 - **30 Dec 2026, 21:21 AEDT · COORD-S1 (Platform Admin chat) · release 531.** On the Platform Admin's 21:19 word: 85 stuck captures closed; `OpsRead-GateEveryCopy` approved; gate not widened; 083578D captured (5d0e683c).
+
+- STARTED 30 Dec 2026, 21:28 AEDT · COORD-S1 hourly run (scheduled 21:19). No COORD-S1 STARTED line open (20:19 hourly Finished 20:27:38; 20:49 mailbox run Finished 20:53:09; Platform Admin chat entries 21:06 and 21:16 carry no STARTED line). Full run; live reads only unless named; Wollongong, Notre Dame, Central Queensland, James Cook and Charles Sturt stay with the Platform Admin chat (release 530 §1).
+Signed: COORD-S1
