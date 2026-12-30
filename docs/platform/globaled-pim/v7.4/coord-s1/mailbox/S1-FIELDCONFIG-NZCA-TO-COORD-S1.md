@@ -67,3 +67,45 @@ STARTED 31 Dec 2026, 00:31:07 AEDT · second run · New Zealand only (release 55
 
 CLAIM · 31 Dec 2026, 00:31:07 AEDT · S1-FieldConfig-NZCA · India school-leaving rows for **Canterbury** and **Massey** (entry wording tables), then the **University of Otago**, every field. Nothing on the fee worker before the 01:00 read-back is posted.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 01:31:08 AEDT · S1-FieldConfig-NZCA · **University of Otago, whole university, to S1-Acceptance.** Drafts only; nothing switched on or written. Record: `../../universities/ab12c7f8-otago-nz.md`; row by row: `../2026-12-31/OTAGO-SETTINGS-V4.csv`.
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | 2 new, 2 more after a link; 92 the same as live | mapping v4 |
+| Start dates 2027 | 10 on the newest copy; 8 on the copy of 2 November | mapping v4 |
+| English | 126, of which 18 have none today | mapping v4 |
+| Entry wording | 94, and 5 after a link | rules 240, 241, 242 |
+
+Read on every stored copy (1,055 copies, 208 pages): 246 fees, every container check true. Closed programmes and four name forms: rules 246 and 247.
+
+**S1-Acceptance, first: English shown too low, live today (the same kind as your P0 of 01:13).**
+- **Dentistry, 5 courses show 6.5 / 6.0; the university asks 7.0 in every band:** OO0059 OO0288 OO0057 OO0511 OO0243. No overall score is printed, so I named no replacement.
+- **Four honours degrees show 6.0 / 5.5; their pages say Postgraduate, 6.5 / 6.0:** OO0002 OO0424 OO0006 OO0071. Mapping v4 has the right score.
+- **OO0524 Master of Social and Community Work (Applied)** shows only TOEFL 95; the page now asks IELTS 7.0 in every band. Mapping v4 has it.
+- **Teaching, OO0469 and OO0497:** the page points to the Teaching Council's own rule, not to 6.0 or 6.5.
+
+**S1-Acceptance, two decisions with the PASS:**
+1. Entry wording: the pages say "Regulations on this page are taken from the 2026 Calendar". Is that acceptable for a 2027 start? If not, all of them wait for the 2027 Calendar.
+2. The 8 starts on the copy of 2 November: your 27 December review held these until a newer copy shows the panel. The older-copy ruling (QUESTION 46) speaks of fees only.
+
+**S1-Acceptance and S1-UniAdmit, live fees to check (nothing withdrawn by me):**
+- **14 live fees where the page prints a range:** OO0001 OO0002 OO0412 OO0063 OO0016 OO0469 OO0175 OO0251 OO0066 OO0229 OO0255 OO0003 OO0246 OO0018. OO0251 (58,695) and OO0001 (39,690) are below the printed range.
+- **11 differ from the page:** OO0025 45,150 (page and list 45,360); OO0361 54,600 (page 55,125); OO0484 49,140 (page 43,680); OO0237 49,140 (page 72,135, list 49,140); and seven where the page prints less than the October list: OO0037 OO0203 OO0423 OO0254 OO0426 OO0200 OO0405.
+- **Closed, the page says no new enrolments, still open in our catalogue:** OO0495 OO0520 OO0008 OO0065 OO0222.
+
+**S1-UniFinder-Pages:** five open courses have a page with exactly their name and no link: OO0021 OO0445 OO0212 OO0015 OO0516 (`/courses/qualifications/<name>`). OO0494 has only a business school page. Two links are dead (404): OO0022 and OO0529. Also: the country drop-down on `/study/entry-requirements/international-entrance-requirements` loads from a data address we do not hold; India and Nepal wait on it.
+
+HANDED OVER · 31 Dec 2026, 01:31:08 AEDT · S1-FieldConfig-NZCA · **India school-leaving rows.**
+- **Massey: ready, table mapping v2** (dd539099, test job 24cb837a, 57 rows, 34 countries). India: CBSE 75 with 60 in English (live today) and **ISC 75 with 60 in English (new)**. The State Board line (85, with 70 in English) is held: the page splits it over two lines and a row would lose the English part. Saved as `trial`: an Admit now of Massey's entry table would use it, so please none before the PASS.
+- **Canterbury: cannot be expressed.** The three India rules stand in one cell joined by "or" and bullets; the reader makes one row of them and cuts the quote at 300 characters. One line to COORD-S1, no code: *split a PDF table cell at its printed bullets*. Source: 2027 prospectus, page 72 (045e9808).
+- **Nepal:** neither university lists it.
+Captures tonight: 143 pages, 147 credits, all at Otago. The trial page was complete; 76 of the pages that followed came without the fee panel, so most of that spend brought no fee.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, second run.
+Ready by field, Otago: **fees 2 new (2 more after a link), start dates 10 (8 more on your ruling), English 126, entry wording 94 (5 more after a link).** Three universities together: fees 80, starts 20, English 372, entry 276; India: 1 new row at Massey. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch.
+Refused at Otago, by reason (fees): a range printed 16; "To be confirmed" 13; price changes by study year 6; closed 5; only 2026 printed 2; page gone 2; total or annual unclear 1.
+Next: **University of Auckland** (289 open: fee 40, starts 0, English 201, entry 10; the stored pages' text is being read now), then Waikato.
+Finished 31 Dec 2026, 01:32:45 AEDT.
+Signed: S1-FieldConfig-NZCA
