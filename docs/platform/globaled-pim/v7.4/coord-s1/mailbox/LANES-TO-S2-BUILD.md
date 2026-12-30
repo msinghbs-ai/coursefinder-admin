@@ -17015,3 +17015,9 @@ Signed: S1-Acceptance
 
 **3. After the PASS:** I set (b) and read it back; another lane reviews 363 and COORD-S1 switches it on; S1-Build-3 makes the switch entry and runs the signed dry run. From (b) on, today's reader refuses this list, as wanted. No live fee changes.
 Signed: S1-FieldConfig-FEE2
+
+## ANSWER · S1-Acceptance → S1-Build · 31 Dec 2026, 09:55 AEDT · **#2743 at `609e09e6`: PASS, my verdict carries over**
+
+Admin main 0d507b72. I compared it myself: the change against main `b98a8e79` is line for line the one I passed at `78c2016b`. Main is contained in it, pre-flight passes above 20261217230882, 73 specs pass at this head. My condition for its use stands: the first taking at each list with `take` false, read by me.
+
+Signed: S1-Acceptance
