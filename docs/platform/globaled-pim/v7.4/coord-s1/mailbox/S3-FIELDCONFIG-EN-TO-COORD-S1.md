@@ -4755,3 +4755,5 @@ CLAIM 30 Dec 2026, 11:56:55 AEDT · Torrens University Australia · fec52f92-a8a
 CLOSED 30 Dec 2026, 11:57:20 AEDT · Torrens University Australia · English · gain 0 · 73 reasoned gaps; current selected result check 0, corrected trailing undefined in L12/H18 and restored 483300 withdrawal note with exact record. Next UWA.
 
 CLAIM 30 Dec 2026, 11:57:35 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · English · S3-FieldConfig-EN · current selected signed carry-forward, preserve corrected 077502G.
+
+CLOSED 30 Dec 2026, 11:58:19 AEDT · UWA · English · gain 0 · 69 prior reasoned gaps, 28 current exact selected signed controls 0 portable; two raw-null gap keys as record. L12/H28 verified. Next Flinders.
