@@ -9,11 +9,39 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 |---|---|---|---|---|
 | 1 | v7.4.3 working from end to end | One university goes through every module, twice, with no hand step | Tested in parts; never run whole | Rehearsals Thu 20:00 and Fri 20:00; **Sat 2 Jan 18:00, fixed** |
 | 2 | The 41 student test cases (India, Nepal) | S1-Acceptance counts each one: value live on Website and Zoho, or proven not published | 28 at its 22:00 count | Fri 1 Jan 18:00 |
-| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 35, starts 47, English 3, entry 8 | Date set Thu 10:00, from measured pace |
+| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 35, starts 47, English 3, entry 11 | Date set Thu 10:00, from measured pace |
 | 4 | Every gap ends in an answer | A value, or "not published" with the page or site map as proof | About 16,100 gaps: 4,240 with the words on our page, 5,151 needing a central document, 6,715 with no course page | With 3 |
-| 5 | New Zealand, then Canada | As 3 and 4 | New Zealand starts at 3 universities; Canada none | After first results, Thu 10:00 |
+| 5 | New Zealand, then Canada | As 3 and 4 | New Zealand starts at 3 universities; Canada none. A chat each | After first results, Thu 10:00 |
 | 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The daily start is approved for Federation | First run Sat 18:00 |
 | 7 | Old jobs, routes and screens gone | Switched off, then removed | 78 switched-off jobs have no decision | Decisions Fri 12:00; removal Sat 16 Jan, on his yes |
+
+**The fields each course needs, and where the three countries stand** (Platform Admin, 30 Dec 2026, 23:38: "make sure based on the data fields required for 3 countries, your mandate is aligned"). Live 23:42; active courses open to international students. Value and format of each field: [recipe, section B](RECIPE-ADMIT-NOW-FIELD-CONFIG.md#field-expectations-mandate-for-every-chat-that-configures-tests-or-admits-platform-admin-21-dec-2026-1004). Items 3 and 4 mean **every row of this table**, not only the first four.
+
+| Field | Australia, 53: 11,127 | New Zealand: 6,404 | Canada: 4,228 | Chat, Australia |
+|---|---|---|---|---|
+| Course link | 8,385 | 2,511 | 1,565 | S1-UniFinder-Pages |
+| Fee for 2027 | 6,536 | 688 (2026 only: 539) | 58 (2026 only: 497) | S3-FieldConfig, S1-FieldConfig-FEE2 |
+| Dated start in 2027 | 6,576 | 435 | 5 | S3-FieldConfig-2 |
+| Closing date | **351** | 1 | 0 | S1-FieldConfig-PAGE, after Thursday's reader build |
+| English score | 9,782 | 2,326 | 2,085 | S3-FieldConfig-EN, S1-FieldConfig-EN2 |
+| Entry requirement (course), India and Nepal rows (country) | 5,515 | 429 | 192 | S1 and S3-FieldConfig-AE, AE2, AE3 |
+| Description | 6,950 | 2,058 | 1,767 | S1-FieldConfig-PAGE |
+| Duration | 11,127 | 2,505 | 1,776 | held; register |
+| Campus | 11,111 | 2,607 | 2,324 | held; register |
+| Delivery mode | 8,331 | 2,633 | 2,412 | S1-FieldConfig-PAGE |
+| Scholarships (published awards) | 1,143 | 122 | 182 | S1-Build-3 lists; S1-UniAdmit sends |
+
+**What differs by country, always a setting, never code**
+
+| | Australia | New Zealand | Canada |
+|---|---|---|---|
+| Course matched by | CRICOS code, then own code, then exact title | NZQA number, then own code, then exact title | No national register: the university's own programme code (Ontario: MTCU code where one course has it), then exact title |
+| Year of the fee | calendar 2027 | calendar 2027 | academic 2026-27, **shown as 2026, never as 2027** (27 Dec) |
+| Currency | AUD | NZD | CAD |
+| Domestic price trap | international view of the page | a guide price that is domestic is refused (Wintec) | international column only |
+| Chat | as above | S1-FieldConfig-NZCA, **New Zealand only from now** | **S1-FieldConfig-CA**, new |
+
+Order for going live stays: Australia, New Zealand, Canada (27 Dec). Preparing runs side by side.
 
 **What the simulated run found, and when each fault closes** (Federation 117557B, next year's fee, starts, entry and awards sent through every module, 30 Dec 19:04 to 19:12: [`coord-s1/2026-12-30/SIMULATION-NEXT-YEAR-117557B.md`](coord-s1/2026-12-30/SIMULATION-NEXT-YEAR-117557B.md)). Added 30 Dec 2026, 22:47 AEDT, release 542. These belong to item 6; item 6 is not done while one is open.
 
