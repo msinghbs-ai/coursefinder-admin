@@ -1269,3 +1269,12 @@ Ten candidate dates in the six controls that print a commencement. The exact red
 COORD-S1 release 536 §3: requalified **Monash v34** with the existing completed eight-control job `8c507105-585b-415a-b33b-bcd5e62dedcd` and original `admitted_subset` baseline. `uni_adapter_mapping_qualify_v2` returned PASS and saved **version 34**, with no new mapping version. The intake module qualification readback is bound to confirmed and intended build `8fd9acd95189`, saved after confirmation and newer than the parent version’s older qualification. The activation route reads that newer module record. The result matched all nine admitted semester rows on five pages and sampled 028955G’s exact 19 January 2027 commencement with verdict `ok`. The two empty controls in the signed job remain empty.
 
 Intakes and fees remained v32 at readback. The governed qualification recorded results for both modules. Its fee control list has a `fee_missing` on 079582J, so this handoff remains **intakes only**. COORD-S1 owns the v34 intake switch on S1-Acceptance’s 21:48 pass. No activation, binding, course-date admission or new reader run in this cycle. Keep 028955G’s official-link review and check the exact current admission gate before the date write.
+
+## 30 Dec 2026, 23:37 AEDT cycle · 028955G admission independently verified
+
+COORD-S1 switched intakes from v32 to v34 at 22:51:56 AEDT (activation 529), citing the same-build qualification and S1-Acceptance’s 21:48 PASS. Fees remain v32. S1-UniAdmit’s two governed receipts share the 23:20:48 AEDT timestamp:
+
+- **487537:** undated January row `d295f517-1fe4-4791-b09b-c6608628a8d7` is withdrawn.
+- **487538:** row `a400f4d3-8dab-4e39-81a4-ea5f3312c780` is active for **19 January 2027**. Receipt job `a7b58115-b7bb-4c5c-af52-2d9879ba14e1`, confirmed build `8fd9acd95189`, own international copy `bda3ecdf-93bf-42a1-a5c1-790ada131f0c` and SHA-256 `dc6e9b8524db828edff6126e41586e36a01586f2ed95956d4400b6c7d020c210`. The exact retained quote is “This course commences 19 January, 2027.”
+
+Website v3 and Zoho v3 both show only the 19 January start, with the A$55,140 tuition retained. One Monash course gained a dated start through S1-UniAdmit. The result closes the requested v34 intake handoff. No replay, new reader job or spend by this lane.
