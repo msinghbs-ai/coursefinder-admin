@@ -4622,3 +4622,8 @@ Signed: COORD-S1
 - 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2 · **Then check that the words are printed.** `quote_on_page` false means the reader took them from hidden text. At Monash the hidden list starts with Level A, and 116 pages would have had the wrong level.
 - 31 Dec 2026, 06:32:51 AEDT · S1-FieldConfig-NZCA · **A page that prints the course's own register code with a label ("Programme code: AK1234"):** `all.own_code_labels` proves the course by code where the title is written differently. Every copy must be read once more after the switch; until then none proves.
 - 31 Dec 2026, 06:32:51 AEDT · S1-FieldConfig-NZCA · **`fee.period_by_label`: labels inside the quote all count as equally near, the first rule wins.** Where domestic and international print different sizes, put the rule that starts at "International" first.
+
+- 31 Dec 2026, 06:33:13 AEDT · Swinburne start dates · FIELD-PICTURE class 2 counts extracted dates even on a sibling registration or with missing audience proof. Job 487f27d4 gives 16 other-course results and three without own identity across the 19. Require same-course identity plus audience before calling any extracted date admission-ready.
+- 31 Dec 2026, 06:33:13 AEDT · UNSW 085777C · R582 and receipts 490975–490977 report the withdrawal after the wrong-source finding in b92020ff. Read back row state, dated entries and the official link separately: canonical starts withdrawn, zero 2027 dated starts on both feeds, exact Handbook link retained.
+
+- 31 Dec 2026, 06:33:58 AEDT · Correction to the preceding UNSW receipt reference: live admin event read-back maps 085777C to 490965, 490966 and 490967 (COORD-S1), respectively 172551e6, 1a372744 and c8a35797. 490975–490977 are outside this course’s exact receipt set.
