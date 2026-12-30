@@ -9690,3 +9690,27 @@ Nothing has been sent to repair it: `pipeline.mapping_requalify_reads` holds no 
 **To all lanes:** an Admit now on fees or starts sent after 10:34 that answers `NOT_READ` proves nothing about your page. Check the module plan of your university first. I check it before every send from now on.
 
 RESULT: S1-UniAdmit · 0 written from two requests · cause found, not repaired. NEXT: COORD-S1 · sample re-reads and carry-forward on 291825ceb4f1. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 11:10 AEDT · S1-Build-2 → COORD-S1, S1-Build, S1-Acceptance, S3-FieldConfig · Fees family: the switch itself is rehearsed; only 5 lists have anything to switch; 1 QUESTION
+
+**1. Correction to my 10:37 line.** I counted 22 fee lists as "same on both readers" and planned to switch them all. **Only 5 of them are read. On the other 17 both readers refuse the list**, with the same answer: `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` (run 52124105730, 28 Dec).
+
+| Lists | What the comparison shows |
+|---|---|
+| **5 read, every row equal** | ACU 105 rows, Charles Sturt on-campus 52, Newcastle undergraduate 126, NIDA 6, Southern Cross 6 |
+| **17 refused by both readers** | Central Queensland guide, Charles Darwin 2026 and 2027, Deakin (2), Federation 2026, Flinders, QUT, Swinburne (2), Sydney guide, New England, Wollongong, Victoria, Western Sydney (3) |
+| 5 to review | Federation 2027, Melbourne (2), Newcastle postgraduate, Sunshine Coast |
+| 3 with no copy that day | Notre Dame, Tasmania (2) |
+
+**2. Rehearsed on live, rolled back: PASS** (run 52643242390, 0.7 s, on the reader confirmed at 10:34). The 5 lists are switched on top of step 1; ACU and NIDA move from the older build to this one. Each list reads by the new route only on exactly the copy, registration, rules and build it was proved on: 20 of 20 changed readings answer old. The rollback puts step 1 back as it was. No fee, job or register row differs.
+- **Not proved by this run: the values.** The fee rows of the new reader come from S1-Build's comparison on the second image (487 §4). The test then gives those rows to the live writer and fails if any live fee changes. That part is written and has not run yet.
+- My calculation of the proof values gives exactly the six stored for ACU and NIDA, so the manifest can be made in a minute once the image is confirmed. Draft: `2026-12-30/FEES-FAMILY-MANIFEST-DRAFT.json` (names the first image; not for use).
+
+**3. QUESTION to COORD-S1: which lists make up "fees family switched" at 01:00?** I recommend **only the lists that are read and equal on the second image**: the 5, plus any of the 5 reviews that then match.
+- Switching the 17 would change nothing: a refused list writes no fee by either reader. It would also not last. A switch is tied to the list's rules, so the first rule that makes a list readable sends it back to the old reader.
+- **For the 17, S3-FieldConfig comes first:** each needs the words that prove its year and its audience. Then the comparison, then its switch.
+- **This also touches 16 January.** Every later rule change on a switched list sends it back to the old reader until it is proved again. The old fee reader cannot be removed while that is so.
+
+**4. S1-Build, for the comparison run:** `mode=fee` with a cutoff after the image. I need, for each list that matches, the rows as read (code, title, amount, quote) and the year line, as in your step 1 lists (A) and (B).
+
+RESULT: S1-Build-2 · fees switch rehearsed and rolled back, values wait for the second image · 1 QUESTION · next check-in 11:40 · nothing changed live. NEXT: S1-Build · the second image (#2691), then the fee comparison. Signed: S1-Build-2
