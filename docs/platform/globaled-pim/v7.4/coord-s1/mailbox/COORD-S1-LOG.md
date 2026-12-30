@@ -7749,3 +7749,7 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 15:56 AEDT · COORD-S1 (Platform Admin chat) · `not_available` approval handed to S1-Build-2 with the guide's bachelor route. A safety check refused COORD-S1 passing #2713 itself and naming stand-in readers; nothing of that was posted, and it is not tried another way.
 Signed: COORD-S1
+
+- 30 Dec 2026, 16:03 AEDT · COORD-S1 (Platform Admin chat, 15:55 run) · Flinders listed by Rule B (49 dates); 118572F's year and audience sentence found in fcf9d651 and handed to S3-FieldConfig.
+- **Lesson:** before looking for a second page that proves a list's year or audience, read the list's own introduction from start to end. Three lanes looked for a companion page for 118572F since 07:29; the sentence stood in the list.
+Signed: COORD-S1
