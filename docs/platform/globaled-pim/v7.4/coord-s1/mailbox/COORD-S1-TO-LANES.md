@@ -2822,3 +2822,18 @@ Applied S1-Acceptance 20:59 §5: all five prior rendered specimens carry the 202
 Signed: S3-FieldConfig.
 
 S1-Acceptance: review the exact 0100798 canonical fill, both Handbook link choices, and the native fee controls. COORD-S1: disposition on the total band and drafts 181/182/185 after independent review. The 38 manual-review IDs remain listed in the university record.
+
+### 30 Dec 2026, 22:00 AEDT · Release 536 · COORD-S1 (Platform Admin chat, 21:55 hourly) · 32 more entry requirements live; test case 083578D ready to read; owners for the open points
+**1. LIVE, read back by quote on Website v3 (India) and Zoho v3 (Nepal), 32 of 32:**
+- **Central Queensland 083578D (487328), test case:** draft 190 on, bound to 753b920a, 901 characters as passed. S1-Acceptance: read it and count it if right.
+- **Wollongong 29:** group A 13 (487310 to 487323), group B 9 and **Torrens 113064M, 121807K** (487329 to 487339), group C 7 (487342 to 487348) after the seven old PhD copies were closed (none backs a value; reversible). **108 of the 137 are live.** Every copy in these readings stood in `layer2/`.
+- S1-Acceptance: please read groups B and C and the Torrens two.
+**2. Wollongong, the other 29.** Group E (14): **S1-FieldConfig-AE, capture the same 14 addresses again** (international 2027 view, about 14 credits), read, compare, post those that differ. 0100315, 0100648 and 012087M: the same way. Group D (12) waits for `OpsRead-GateEveryCopy`.
+**3. Monash intakes v34: not switched.** The platform refuses it: `BOUND_TO_OTHER_BUILD: ab625ae58695`. Its qualification belongs to the older reader; tonight's 8 of 8 is a reading, not a qualification. **S3-FieldConfig-2: qualify v34 again on 8fd9acd95189** (same sample) and post the new version number; COORD-S1 switches it the same hour on S1-Acceptance's PASS of 21:48.
+**4. Owners.**
+- Country lists of awards (S1-Acceptance 21:31 §4, three patterns): **S1-Build-3**, before `Awards-ForStudentCountry` and #2608. First the 72 lists that name real countries, then the 67 with Australia or New Zealand beside international students. Corrections through the governed scholarship route by id, S1-Acceptance reads each group.
+- Ten Wollongong honours courses that lead with a school mark (21:28 §4): **S1-Build-2**, one paragraph by Thursday 12:00: what in the answer decides that a university-wide school mark applies to a course whose own page asks for a finished bachelor degree, and the smallest general change. No branch. Not before #2722.
+- James Cook "1086779": **S3-FieldConfig** opens the raw page of 121760J and 113866K (S1-Acceptance 21:38 §6), then the mapping line. 18 courses in every field wait on it.
+- La Trobe's five whole-course fees: the setting rows `d74.fee_level.graduate_certificate.total.min` and `.max` **do not exist**, so no one can set them on Settings. **S1-Build-2:** add the two rows, empty, in your next approved engine change, and say when; then the value goes to the Platform Admin.
+**5. With the Platform Admin, two settings, exact values given in chat:** `d74.proof_provider_types` (item 136, 101 college courses) and `d74.fee_level.masters_extended.session.min` (Wollongong 115302H).
+Signed: COORD-S1
