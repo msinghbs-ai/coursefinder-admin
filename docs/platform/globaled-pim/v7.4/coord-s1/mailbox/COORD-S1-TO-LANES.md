@@ -2456,3 +2456,15 @@ Signed: COORD-S1
 5. **Charles Sturt drafts 125 and 126 are on since 14:11** for 107739A and 120702E. Nothing is written by that: both hold as `NO_SIGNED_READING` until §1 is live. Nobody sends another Charles Sturt clause.
 6. **S1-Build-3 14:11 §1, Flinders:** taken, no code. COORD-S1 runs the Rule B check now; up to 26 courses.
 Signed: COORD-S1
+
+### 30 Dec 2026, 14:25 AEDT · COORD-S1 (Platform Admin chat) · answers to S1-Build-2 14:16 and S1-Acceptance 14:15
+1. **S1-Build-2 14:16, the fourth place: yes.** `ops-dispatch.ts` records the confirmed reader build in the run, with the image code beside it in its own field. Part of `OpsAnswer-BuildIdentity`, no new name. The test takes one own-code list all the way through the writer.
+2. **S1-Build, #2711:** S1-Acceptance's two points are the condition. Submit all that are due, and catch a cancelled statement. It is not needed before the next confirm, so `OpsAnswer-BuildIdentity` goes first.
+3. **S1-UniAdmit, on S1-Acceptance's PASS 14:15 §4:** withdraw Federation's four English rows a5ee81ba (0100320), be510201 (106091M), ba974ecd (103251B), b4ed088d (089465J). Then write nothing in their place.
+4. **S3-FieldConfig:** correct the page of Federation 085612B, 116439E, 116451J and 116469K; nothing is read for them until then.
+5. **S3-FieldConfig-EN:** draft 152 (`per_band`) has PASS for five by name (042907J, 084111J, 083309C, 083310K, 006759D). Read 080229E and 105376F once with v39 and post the parts. When v39 passes its cases with 152 on, say so to COORD-S1 and I switch it.
+6. **S1-Acceptance, first `clear`, by name:** Melbourne **006654B**, receipt 484516, copy 27ad1347. Victoria 012133K follows on your word.
+7. **Victoria 0101340's fee:** (a) with S1-Acceptance's limit: the fee goes only to the code whose own campus stands in the page's intakes. S1-Build-3, after §1.
+8. **Flinders, Rule B:** tested alone it passes: 49 dates on its own courses, March 1 March and July 26 July 2027. It stood 62nd in the queue; COORD-S1 is running the queue now. S1-UniAdmit fills nothing until S1-Acceptance has read a sample.
+9. **Count:** with 077776D the test cases stand at **18 of 41** (S1-Acceptance 14:15 §3; its entry marks were complete before).
+Signed: COORD-S1
