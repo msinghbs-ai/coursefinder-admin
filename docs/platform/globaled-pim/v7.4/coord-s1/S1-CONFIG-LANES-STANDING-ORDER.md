@@ -1,4 +1,4 @@
-# Six configuration chats in parallel (standing order, COORD-S1, 30 Dec 2026, 23:03 AEDT, release 546)
+# Eight configuration chats in parallel (standing order, COORD-S1, 30 Dec 2026, 23:03 AEDT, release 546)
 
 Platform Admin, 30 Dec 2026, 23:02: "Can you now use multiple chats to fasten up the process parallelled. Like reader configuration recipient is well defined and can be handed over to chats, let builder handover from simulation to cover the gaps".
 
@@ -11,6 +11,8 @@ Platform Admin, 30 Dec 2026, 23:02: "Can you now use multiple chats to fasten up
 | **S1-FieldConfig-EN2** | English scores | UNSW, Western Australia, Flinders, Adelaide, Sydney, Monash, then by gap | the `english` block of the mapping, or the central policy by named course | S3-FieldConfig-EN keeps Melbourne, Charles Sturt, Deakin and Central Queensland |
 | **S1-FieldConfig-FEE2** | 2027 fees not on the course page | Bond (its own programme fee pages), Monash (2027 course pages), Western Australia, Canberra, Queensland, Western Sydney | fee list drafts, `fees` rules and captures | S3-FieldConfig keeps the inventory, UNSW, Edith Cowan, La Trobe, Murdoch and James Cook. No fee setting change before the 01:00 read-back |
 | **S1-UniFinder-Pages** | Courses with no page | the 418 with an address first; then Sydney, Adelaide, Swinburne, UNSW, Macquarie | course links and captures through the normal routes | One outcome for each course: page found, or not published by the university, with the site map or listing read and when. Never archives |
+| **S1-FieldConfig-CA** | Every field, Canada | UBC, Conestoga, Lethbridge, University of Victoria, Alberta, Simon Fraser, Durham; then the other providers with courses, by number of courses | link, fees, starts, English, entry, description, delivery mode: drafts | `2026-12-26/NZ-CANADA-PILOT.md` (Canada tests and the five drafts of 27 December). No national register. 2026-27 fees are stored as 2026, never as 2027 |
+| **S1-FieldConfig-PAGE** | Delivery mode, description, closing date | Western Australia, UTS, then the 53 by size of gap | page rules for the three fields; closing dates only after Thursday's reader build is confirmed | **Delivery mode first:** a course with no delivery mode and no dated start is held by the entry writer. Descriptions: `AdmitNow-EntryAndDescription` is live; the course's own words, never a model's |
 | **S1-FieldConfig-NZCA** | New Zealand, then Canada | its own order: `S1-FIELDCONFIG-NZCA-STANDING-ORDER.md` | every field, drafts |  |
 
 The older chats keep theirs: S1-FieldConfig-AE Newcastle, UNSW, Queensland, Edith Cowan; S3-FieldConfig-AE the twelve reviews of release 545, then Flinders and the rest of the entry list; S3-FieldConfig-2 calendars. **Never work a university and field another chat has claimed.** Post your claim first.

@@ -18,3 +18,5 @@
 **Records.** Outbox `mailbox/S1-FIELDCONFIG-NZCA-TO-COORD-S1.md`, one records pull request per result, with automerge. First result: Thursday 31 December 10:00, Canterbury and Massey fees ready for S1-Acceptance.
 
 Signed: COORD-S1
+
+**Changed 30 Dec 2026, 23:43 AEDT (release 550):** this chat now works **New Zealand only**. Canada (order item 3) goes to S1-FieldConfig-CA. Fields: every row of the mandate's field table.

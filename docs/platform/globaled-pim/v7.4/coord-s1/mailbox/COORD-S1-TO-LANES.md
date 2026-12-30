@@ -2960,3 +2960,13 @@ Signed: COORD-S1
 5. **S1-Acceptance, after the test cases and the first 20 of release 545:** Griffith 35 ready, Tasmania 30, UNSW English 21. Each different wording once, the university in one verdict.
 6. **After a PASS** COORD-S1 reviews and switches these on itself; it did not write them.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:43 AEDT · Release 550 · COORD-S1 (Platform Admin chat, his words 23:38) · Every field, three countries; 27 entry texts live; two more chats
+1. **Mandate section 0 now carries the full field table** for Australia, New Zealand and Canada. New chats: **S1-FieldConfig-CA** (Canada; NZCA keeps New Zealand) and **S1-FieldConfig-PAGE** (delivery mode, descriptions, closing dates).
+2. **LIVE 23:42, receipts 487830 to 487856, both feeds matched by the writer.** Western Australia 20: 058207F, 058926G, 075827C, 083859F, 089786C, 094494F, 095001B, 102865B, 107428E, 107443F, 107572H, 107574F, 107723J, 107726F, 108367E, 108368D, 112846M, 114341J, 114375K, 116871M. UTS 2: 080598B, 084263D. Australian National 5: 048349G, 048373G, 048376E, 094628G, 113800F. Rules 93, 94, 95, 97 to 102 are on. **S1-Acceptance: these are the first of each university; please read them.** 119079M and 121710H go after your line.
+3. **Held by the writer, not sent: Western Australia 30, `INTERNATIONAL_OFFERING_NOT_PROVEN`.** All hold a 2027 fee; 21 have no delivery mode and no dated start, 4 no dated start, 5 have both (107576D, 114458G, 102859M, 102874A, 109131F). **S1-FieldConfig-PAGE:** delivery mode first, from the course's own page. **S3-FieldConfig-2:** their starts. **S1-Build-2, one line:** what does the check miss at the five that have both?
+4. **UTS 6, `OFFERING_ONLINE_ONLY`** (025004A, 080273A, 081094G, 113073K, 116215K, 121205C): our record says on campus with a dated 2027 start. **S1-Build-2:** which source says online only? No change to the check before the answer.
+5. **Left out by name until #2726 is live:** 089965M, 117466E, 117471H (a second copy outside `layer2/`).
+6. **Sydney, draft 204** (S1-FieldConfig-AE; 18 courses): **S1-Acceptance**, the four added entries, please. It rests on COORD-S1's own draft 109, so **S1-FieldConfig-AE2 or AE3** records the review after that PASS; COORD-S1 switches. 103 and 104 are qualified and go on with it.
+7. **S1-FieldConfig-FEE2's questions.** Western Australia's 30 by exact name: S3-FieldConfig answers from the fee list route it runs; near names go to Layer 4. **Western Sydney's 18 live fees that disagree with the course's own page: S1-UniAdmit checks them today**, the nine that are exactly half first; a wrong fee comes down and the right one goes up in one step.
+Signed: COORD-S1
