@@ -5077,3 +5077,11 @@ Finished: 30 Dec 2026, 20:55:23 AEDT
 Signed: S3-FieldConfig-EN
 
 STARTED 30 Dec 2026, 21:55:32 AEDT · restart · English lane: fresh mandate, current qualification and coverage, resume last recorded proof.
+
+
+RESULT: CSU / Deakin / CQU, English: CSU 22:00 target missed, v7 remains active, v28 qualification absent, cb20729c proof/99618–20 retained; COORD must qualify and nominate governed central writer. Deakin v25 HOLD 9/10. CQU fresh 117530B exact international modal gives two new source-worded empty components (PTE54/all46, TOEFL iBT75/all17), differing from central v40; current gate ENGLISH_ALREADY_LIVE masks partial rows, v40 OFF. Exact signed tests 6f67c68a/cf7e1f9c; 14 of 105 empty rows source-worded leads, 91 other holds. Handoff e30fb166; no new activation or admission. AU53 baseline 9,783/11,128 scored, 1,345 gaps across 50 providers, 32 general reader-status exceptions; CSU 15/67, Deakin 207/236, CQU 73/106. No new reader submissions, capture credits or AI. 8 sheet cells updated with 17/17 readback, no visual render, both university records and lessons committed. Goal not reached.
+NEXT: Charles Sturt University — English qualification and named central writer; Deakin boundary and CQU independent exact exception review when eligible.
+RESTART LINE: Charles Sturt / Deakin / CQU | English | CSU v28 unqualified; Deakin v25 HOLD 9/10; CQU v40 off | CSU cb20729c-c0aa-4ab0-b773-4a11aa62b4ec; CQU 6f67c68a-b44d-4e21-89f7-8fc1d5b175ea/cf7e1f9c-c0a1-4370-96f2-027cffa90179 | COORD independent qualification and named central writer; Deakin R521 PTE boundary; CQU 117530B exact component conflict and #2721 LIVE | read latest COORD and independent decisions; CSU returned-version switch only on authority, named three via approved central route; CQU review exact two named rows before any draft or write; no new claim until accepted/reordered
+LESSON: A signed saved draft is not independent qualification; course-level ENGLISH_ALREADY_LIVE is not complete test-group proof; exact own-course bands must not be replaced by central defaults.
+Finished: 30 Dec 2026, 22:03:54 AEDT
+Signed: S3-FieldConfig-EN
