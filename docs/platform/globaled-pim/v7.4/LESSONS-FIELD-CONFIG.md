@@ -4520,3 +4520,7 @@ Signed: COORD-S1
 
 31 Dec 2026, 04:06:35 AEDT · Tasmania English 093656A · d5e93ec6/0fb10599 signed typed proof picks IELTS 6.5/all6.5 from named double degree, same bytes b5773ecc print single master 6.5/all6. Exact CRICOS and all-pass field checks insufficient when block offering differs. Independent scope test and general boundary, no correction until governed.
 
+
+
+31 Dec 2026, 04:08:36 AEDT · Canberra English · signed fields 7391a042 plus matching nontruncated signed texts for 10 exact own intl rows show nonstandard L/S8 or R/W7 above all-band floors, typed English absent. Keep higher named floors, exact alternatives, and separate domestic/wrong-sibling holds. Independent handoff f0340572.
+
