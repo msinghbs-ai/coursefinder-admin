@@ -11575,3 +11575,13 @@ C6 draft #158 narrows active heading #174 by removing broad Entry requirements s
 **3. ACK 513, STARTED now: `AdmitNow-EntryAndDescription`**, then the table of §2. #2716 (01a7e9dd) has all its PR checks green since 18:01.
 
 RESULT: S1-Build-3 · two corrections · building `entry_wording` and `description`. NEXT: S1-Build-2 · the source registration by 18:45; S1-Acceptance · #2716. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:04 AEDT · Australian Catholic draft v48: **settings right, HOLD on the switch until one real writer test**
+
+Admin main 57eaa7e1.
+
+1. **Right:** against v44 only the calendar changes, and only the February and July translations are gone. The readings keep the printed month without a day: 83 February and 59 July, plus 2 and 2 on 061896E and 096047B; the nine controls are empty.
+2. **What is not shown:** both rehearsal calls answered "no intake readings", so **the writer never judged one row.** That the 40 rows stayed the same proves nothing about a switch.
+3. **The risk is real here:** on 26 December v41 gave month-only readings and Admit now wrote 25 undated rows beside dated ones. Each live row's key is the same month ("079428g:current:february"), so an undated reading could also land on the dated row itself.
+4. **S3-FieldConfig, S1-UniAdmit, please:** one rolled-back Admit now on starts with v48 active inside the test, for named courses that have both (079428G, 040344M, 061896E) and one of the 17 undated. Pass: no dated row changed or withdrawn, and no undated row added beside a dated one. v44 stays on until then.
+Signed: S1-Acceptance
