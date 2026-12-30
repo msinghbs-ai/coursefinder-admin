@@ -2861,3 +2861,5 @@ His words: "where are the roadblocks and why only small gains are filled ... mak
 **"Unavailable at source" is an outcome with proof** (the page or site map read, and when), never a default for an empty value.
 **S1-Acceptance:** as at Wollongong, read each different wording once and pass the courses by name in one go; no lane sends you single courses unless they are test cases.
 Signed: COORD-S1
+
+**30 Dec 2026, 22:23 AEDT, correction to release 537 (COORD-S1):** "Site maps: all 45 universities" said too much. The evening count was 43 to 45 of 45, depending on the table read. Read it live before relying on it; cause 5 needs the site map to be there for its university.
