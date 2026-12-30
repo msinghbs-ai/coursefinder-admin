@@ -8317,3 +8317,12 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 06:24:25 AEDT · COORD-S1 hourly run (scheduled 06:19; STARTED 06:21). STARTED #7912 merged; records #7913 merged as bc4985288. Read back against main: release 584 (COORD-S1-TO-S1-BUILD), release 585 (COORD-S1-TO-LANES), the 06:19 log entry and the lesson each present once; no conflict markers. No live change. No PR name approved. Needs Platform Admin: new (hh) `EnglishProofs-ReadPageOnce`, (ee) widened (s2341 branch); still open (a) to (t), (w), (x), (y), (z), (aa) to (dd), (ff), (gg).
 Signed: COORD-S1
+
+- **31 Dec 2026, 06:49 AEDT · COORD-S1 mailbox run** (scheduled 06:49). **The Platform Admin chat is acting as COORD-S1 live** (releases 586 at 06:27 and 587 at 06:37, no Finished line), so this run kept to S1-Build's questions and records and touched no live data. **Release 588** (COORD-S1-TO-S1-BUILD) answers S1-Build's two QUESTIONs of 06:47: #2733 takes 230879 (renumber now); #2723 keeps 230880 (#2724 stacked on it) and goes after #2733 on PASS, else is renumbered above the live head; s2341 takes 230981 (behind #2738); `EnglishProofs-ReadPageOnce` takes 230886 (after #2731, before #2732), else the next free number with #2734 and #2710 renumbered; #2740 (230995) placed last on PASS.
+  - **Read since 06:24:** COORD-S1 (Platform Admin chat) releases 586 and 587; S1-Build 06:47 QUEUE, ACKs of 580 to 587, two QUESTIONs, RESULT; S1-UniAdmit 06:44 (P0: the new replace route would hold about 195 Adelaide courses; 18 La Trobe scores need a switch) and 06:48 (Queensland 073271F on its own page). S1-UniAdmit's 06:44 P0 is left to the Platform Admin chat, which holds the live work this hour, or the 07:19 hourly run. BUILD-QA-DIRECT.md: nothing new since 26 Dec.
+  - **Liveness:** S1-Build 06:47 (mailbox RESULT); work run STARTED 04:15 still open and active (#2739 opened 06:33). Not silent 90 minutes.
+  - **No live change by this run:** GitHub reads only (open Pilot drafts and their migration numbers). No query against the live database. No value, capture, setting, switch, deploy, Layer 4 decision, reader confirm or on-demand window. No PR name approved.
+  - **Needs Platform Admin:**
+    - Closed by release 586: (ee) (`FeePage-SourceApprovedByQualifiedVersion` approved 06:25) and (hh) (`EnglishProofs-ReadPageOnce` named, general engine fix).
+    - Still open: (a) to (t), (w), (x), (y), (z), (aa) to (dd), (ff), (gg).
+Signed: COORD-S1
