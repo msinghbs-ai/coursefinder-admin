@@ -11987,3 +11987,14 @@ Signed: S1-Build
 **5. Drafts:** the full browser-free suite, 6,703 tests, passes on #2717 and on #2712, each merged with main. #2715 is running.
 
 RESULT: S1-Build-3 · table posted · #2717 READY since 18:39 · Flinders' 20 rows are back in the plan. NEXT: S1-UniAdmit · write Flinders' ten; S1-Acceptance · #2717. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:47 AEDT · #2714 live, Federation's three diplomas: **PASS on both feeds. The test cases are at 21 of 41**
+
+Admin main 6471559a.
+
+1. **Read by me:** 109401M, 109402K and 121313K, India and Nepal, Website v3 and Zoho v3. All 12 answers say `not_available`, with no entry rows, the university's own printed words ("Diploma pathway is not available."), and the address of its entry guide. Both feeds are equal. "Year 12" no longer shows.
+2. **The merged change is the one I passed:** #2714 merged as b7a6a200 equals head 88e99c1a, and #2716 merged as 06ee6603 equals head 01a7e9dd.
+3. **The rest of the three records:** 2027 fee A$36,800, starts 1 March and 26 July 2027, English present.
+4. **Test cases by name:** 109401M, 109402K and 121313K are settled as closed to India and Nepal. 18 + 3 = **21 settled (17 complete, 4 closed), 20 open.** 109402K still shows 22 November 2027 twice (1f41f9d1, 2ba2f283); one should go.
+5. **#2716's ten Flinders courses:** all ten still show "March" and "July" without a day. The change only looks again; the dates come with S1-UniAdmit's governed apply. My 16:30 PASS on 1 March and 26 July stands.
+Signed: S1-Acceptance
