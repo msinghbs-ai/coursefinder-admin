@@ -4105,3 +4105,39 @@ BLOCKER · Flinders · English · 077361E · layer4 · 490932–490936, item 961
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 Policy block v59: the two evidence lists for #2729; year words are the table's heading. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+
+### 31 Dec 2026, 06:57:44 AEDT · AE · R586 Flinders provider matrix and current 2027 guide qualification preflight
+
+31 Dec 2026, 06:57:44 AEDT · Flinders AE R586 — current signed 2027 guide e47a7b8b / 6cc69328 (8fd9acd95189) independently corroborates 24/24 numeric provider matrix cells: 8 SBSE, 8 CBSE, 8 NEB across ATAR 60–95. Existing 28 Dec run 04a43d87 done 24 admitted/0 dropped (not this lane's gain); v4 3a025f20 remains trial/unqualified, no AE module. Guide inserts WASSC before MUFY so NEB column shifts; bind by header, not position. NEB active label GPA; neither own table explicitly prints denominator/scale, old superseded points label not authority; preserve existing rows and seek independent scale review, no inference. 7 exact course candidates remain blank; provider-level values not blanket enrolment minima. India/Nepal/global separate.
+
+Source: `e47a7b8b-2b3a-4d3e-b5cc-270056509ac0` SHA `efeff19f4f319a8df13f4f3a07dd2ed33ae617d1c7703488f0e2aad1edab555f`; same-byte complete stored page text job `6cc69328-b356-450a-9e02-1edf9b351cd4` on intended build 8fd9acd95189; previous central `578c3850-f475-4987-909e-73e2a9ec347b` SHA `203c47bbc95d0a1e02509ac566ae6c8f93b4da996f14dea44df885cb99c58734`, signed `8385cbd9-4202-484d-8380-b6bb3a68967a` older build. All active rows have course_id, edition and intake_year NULL. Exact run `04a43d87-4215-4c3f-8cfc-ff5085f5a6cd` provider matrix (28 Dec; no new receipt in this run).
+
+| ATAR | system | qualification | 2027 table number = live | live id | live scale |
+|---:|---|---|---:|---|---|
+| 60 | IN | Indian SBSE | 70 | 3243fdb3-c3d8-4a18-a8af-8f2ec9b23ab8 | percentage |
+| 60 | IN | Indian CBSE | 65 | bac46a87-2dec-4c8d-91ef-d0dd22b3db1c | percentage |
+| 60 | NP | NEB | 2.61 | 8023a1b5-a228-4608-a180-0d5b9c860943 | gpa |
+| 65 | IN | Indian SBSE | 70 | 6e7ea503-c670-4bbd-b57b-0ecf40d273f0 | percentage |
+| 65 | IN | Indian CBSE | 65 | e56da4fb-2a84-4318-84fc-75531ae1b201 | percentage |
+| 65 | NP | NEB | 2.61 | 040ea5d8-2912-4d24-88d9-414f5e288e0e | gpa |
+| 70 | IN | Indian SBSE | 75 | 3b03b28d-c885-4ca8-9a2c-99754f6364e3 | percentage |
+| 70 | IN | Indian CBSE | 70 | 6e575824-8a72-44af-9bec-5efdb07e5de6 | percentage |
+| 70 | NP | NEB | 2.81 | 82856020-fa67-4f41-a6af-8237e0a6598a | gpa |
+| 75 | IN | Indian SBSE | 80 | b14b14b4-aad9-4806-84a4-4df0233944bd | percentage |
+| 75 | IN | Indian CBSE | 75 | 040bcd75-f7c5-4ee8-a711-091206255cbc | percentage |
+| 75 | NP | NEB | 3.01 | 4e92496c-05c0-4c67-a1ed-9bae4b303399 | gpa |
+| 80 | IN | Indian SBSE | 85 | 201b9a92-dea8-4873-97dc-8709501c3b9a | percentage |
+| 80 | IN | Indian CBSE | 80 | 782906d2-d00b-483d-9594-73e4929ac1e5 | percentage |
+| 80 | NP | NEB | 3.21 | d11c6707-bfe1-4717-ac3f-4c06de5ca030 | gpa |
+| 85 | IN | Indian SBSE | 90 | 5be09155-3afc-4817-9d16-63be155fd7b0 | percentage |
+| 85 | IN | Indian CBSE | 85 | b7319318-d43d-479e-91a4-267b2a803673 | percentage |
+| 85 | NP | NEB | 3.41 | a8a7e97a-0c1a-4844-8ce8-bd2cc7f1aa7a | gpa |
+| 90 | IN | Indian SBSE | 95 | faed0abc-6101-48fe-a6b4-490deed409ec | percentage |
+| 90 | IN | Indian CBSE | 90 | 2c2b27d2-9d77-467c-af5d-7feabdc5a1f0 | percentage |
+| 90 | NP | NEB | 3.61 | f9bead6e-2f98-44a5-a681-5cad193e8ed0 | gpa |
+| 95 | IN | Indian SBSE | 95 | 39e80cd6-3aea-4d3c-aa40-73df55904676 | percentage |
+| 95 | IN | Indian CBSE | 95 | f8a6489d-d856-40fe-995d-0ed6a8a9f04b | percentage |
+| 95 | NP | NEB | 3.81 | 615a9b04-52e4-48dd-a6a1-3a30383853b7 | gpa |
+
+COORD's existing v4 `3a025f20-af4f-4ab2-a3a9-61d03a58f7fd` is correct narrow named header mapping shape for the 24 numbers, but native state is trial and qualification NULL. No save or duplicate rule. S1-Acceptance/COORD review source scale, year/qualification, independent full signed mapping proof on current build after confirm. The seven earlier exact course candidates 005195K,020920E,028940C,083453F,113275M,113537E,119233F all live international, zero course AE and zero course IN/NP native rows. 0 active course-specific matrix rows; no course bank join supported from a provider band alone. Their exact identity/audience/variant/prerequisite reasons remain as previously recorded. 477 courses, 289 broad and 292 strict gaps unchanged; no new jobs, credits, switches, course admissions or mutation. Existing draft184 wording separate. Do not claim full course-coverage or independent qualification.
