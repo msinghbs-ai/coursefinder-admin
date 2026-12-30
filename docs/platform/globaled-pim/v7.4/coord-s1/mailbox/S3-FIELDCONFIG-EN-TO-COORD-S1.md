@@ -5152,3 +5152,6 @@ CLOSED with blockers · 31 Dec 2026, 01:02:05 AEDT · Deakin English · correct 
 
 
 CLAIM 31 Dec 2026, 01:02:20 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · English only · S3-FieldConfig-EN · 26 current gaps; exact policy/own page first, no repeating prior held work.
+
+
+CLOSED with blockers · 31 Dec 2026, 01:06:23 AEDT · La Trobe English · 212/238 scored, 26 exact reasons (19 unqualified, 5 no bound, 1 shared, 1 identity); EN2 same-hour v37 single owner, 8 own-page candidates/109 missing bands independent acceptance pending. 0100798 exact phrase reproduced NULL, synthetic only adding overall succeeds; reader extraction not D74 quote key, narrow existing owner handover 2ee490ce3fe5796e6e73b6b226c6afdefaf41a47; four exchange/Study Abroad thresholds not specifically published in checked material. Record a21f1c4dec632e32da24078935a7a2e08479441f; lesson 33b18852892c2fd66e052cd84d525225a497443d; Sheets H39/L12 2/2 values and formats, 13 adjacent cells unchanged. Zero duplicate reader work/capture/AI/switch/receipts. Next ACU (23 gaps) unless named higher-priority decision. Signed S3-FieldConfig-EN
