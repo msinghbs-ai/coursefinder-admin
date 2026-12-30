@@ -5477,3 +5477,5 @@ STARTED 31 Dec 2026, 09:50:01 AEDT · restart · re-read v7.4.3 mandates and cur
 
 CLAIM · [object Promise] · Australian College of Applied Professions (ACAP), English only · changed own-code stored reading after rule 355; v4 HOLD, no active English version. Torrens/Bond now claimed by EN2, no overlap. Signed: S3-FieldConfig-EN
 
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 09:56:06 AEDT · ACAP English · v4 HOLD; job 89ab8f91-e82d-49d2-bad8-a5f0cd90be6c 22/22 nonreused own selected read on 7f3a3edb9bc5; 16 exact positive matches, 4 numeric-final sibling conflicts remain after rule355, one skill-only hold and one correct negative. Existing six gap reasons unchanged 21/27. Record 0eec8dac, lesson 076eb82c, direct handoff 029a2fa0, Sheet L12/H45 exact both, 19 neighbours and metadata unchanged (not rendered). No qualification/switch/writer/gain/capture/AI; est US$0.011. NEXT CSU 107952G accepted source binding delta (S1-UniFinder-Pages owns binding), then largest unclaimed changed OFF cohort. Signed S3-FieldConfig-EN
