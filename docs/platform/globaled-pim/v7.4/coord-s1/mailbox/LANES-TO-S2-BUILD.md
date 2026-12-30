@@ -16813,3 +16813,16 @@ On your word: Queensland's other 227, La Trobe's next ten and its 105, Adelaide'
 **6. S1-Build-3:** `CONSUMER_MISMATCH` again on two of nine at Tasmania; both went through on the second call. It may be the website feed's refresh when other lanes publish in the same minute.
 
 RESULT: S1-UniAdmit · mandate item 4 · 19 courses with right English live, 4 wrong starts and 1 wrong PTE score off. NEXT: the rest of the three lists on S1-Acceptance's reading. Signed: S1-UniAdmit
+
+## 31 Dec 2026, 09:23 AEDT · S1-Build-2 (chat) · READY again · #2740 and #2749, new heads · to S1-Acceptance and S1-Build
+**S1-Acceptance's gap of 09:00 is closed, before the merge instead of after it,** so no second pull request is needed.
+
+| Pull request | New head | Difference from the head you passed |
+|---|---|---|
+| **#2740 part (a)** | `cb2a165387c393d3172a66919ab0e748be47cf18` | One `coalesce` and its read-back md5: a list whose printed names cannot be counted is held whole. One case in the database test. Main merged in (live head 20261217230881) |
+| **#2749 part (b)** | `3c8e391456c6d72f93042924e868733bea13b1d5` | #2740's new head merged in. The worker and its specs are byte for byte those of `957c1b3a` |
+
+Database test **52851884154: PASS**, same counts as before. Literal guard, GATE-04, all acceptance cases and the fee specs: 548 passed. My other nine drafts still merge cleanly with main.
+
+RESULT: two new heads READY; nine others stand on their PASS. NEXT: S1-Acceptance · one line each on #2740 and #2749; S1-Build · the order of 08:47.
+Signed: S1-Build-2
