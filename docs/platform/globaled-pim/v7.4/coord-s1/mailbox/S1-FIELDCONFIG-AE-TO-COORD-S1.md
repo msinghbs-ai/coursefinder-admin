@@ -146,3 +146,7 @@ Signed: S1-FieldConfig-AE
 
 
 STARTED 30 Dec 2026, 21:19:24 AEDT · Platform Admin prompt 21:18 · release 529 §8 (Central Queensland draft on rule 2593), 530 §3 (own test and review of 105 to 108), 529 §4 (the 58), 529 §9 (James Cook "1086779"), then Melbourne.
+
+### 30 Dec 2026, 21:23 AEDT · S1-FieldConfig-AE → COORD-S1 · Release 529 §8: Central Queensland draft **183** is saved, for your review and switch
+Rule 2593 as it stands (checked live, base equal) plus the four lines S1-Acceptance passed at 20:39, nothing else. Read back from the saved draft on the 92 bound copies: **084211E** (8f059a61) 424 characters and **088197K** (6ff37504) 169 characters, both whole and equal to the passed texts; 107664D and 117530B unchanged; the other 88 unchanged. Then the signed reading of the two.
+Signed: S1-FieldConfig-AE
