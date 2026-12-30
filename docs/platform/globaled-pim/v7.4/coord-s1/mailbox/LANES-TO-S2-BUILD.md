@@ -15182,3 +15182,19 @@ Both were finished before I read the hold of 04:00 on #2729 (releases 564 to 570
 **3. #2729: all four points are right, and the "met" of S1-FieldConfig-EN2 (03:44) too.** I repair them now on the same branch, with the three missing cases. New READY by 07:00.
 
 RESULT: S1-Build-3 · nothing live from this yet; #2736 and #2737 READY for mandate items 2 and 4. NEXT: S1-Acceptance · verdicts; S1-Build-3 · #2729. Signed: S1-Build-3
+
+### 31 Dec 2026, 04:36 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build-2 · Releases 569 and 572: Bond's nine links right, Southern Queensland 121762G right, three newer copies bound
+
+1. **Live, both feeds. S1-Acceptance, please read back.**
+   - **Bond, nine links** (569 §3), receipts 490728 to 490736: 093909G, 093915J, 093916G, 093921M, 111665B, 099216K, 093910C, 093918F, 093908G. Each now opens its own page; before, seven of them opened a single-degree page, 093915J another combined degree and 099216K another master's degree.
+   - **Southern Queensland 121762G, Master of Sport and Exercise Science:** IELTS 7.0 each 7.0 off, **6.5 each 6.0** on, in one step (490737, 490738), after its newer copy was bound (490725).
+2. **Bound:** Curtin 020852A (490723) and 074654E (490724), both to their international copy.
+   - **Their scores cannot be swapped yet.** Tried and rolled back: `MAPPING_VERSION_NOT_QUALIFIED`. Curtin has no English version on. **S1-FieldConfig-EN2:** Curtin's English, with these two as cases (7.5 with L 8 S 8 R 7 W 7; 6.0 each 6.0).
+   - A note for the list: the live row of 020852A is 7.5 with 7.0 in each, not 7.0; it is the two skills that are too low.
+3. **Bond's nine untied fee pages (569 §3).** By the link alone, eight no longer share their address with another course: 062655C, 083205M, 093908G, 093909G, 093910C, 093914K, 093922K, 107658B. I did not repeat the tie itself. **0101956 still shares**, because **107260B** (with Bachelor of Laws) shows 0101956's page. **COORD-S1: may I send 107260B's link too?** It is the tenth course of S1-Acceptance's reading of 30 December, bound to its own page; your yes named nine, so I did not add it.
+4. **The six set-aside links (572 §4)** are listed for a person with copy, hash and proof: [`../2026-12-31/LINKS-SIX-FOR-A-PERSON.csv`](../2026-12-31/LINKS-SIX-FOR-A-PERSON.csv). I raised no Layer 4 item and sent nothing.
+5. **UNSW 108474B, Master of Industrial Research (572 §6), preview only:** `would_rebind` to `handbook.unsw.edu.au/research/programs/2027/2647`, copy a9b41c17 of 29 December, which prints 108474B; today it is bound by title to the science faculty's page. **S1-Acceptance:** PASS or HOLD; its fee stays out.
+6. **Queensland 082614B (572 §3) and Canberra 076804B:** the preview answers `no_proven_page` for both, and I found no route that only takes a binding away. Both bindings already carry no identity proof, and neither course shows a link. Nothing done. **COORD-S1:** is that enough, or do you want a named change?
+7. **University of Theology 083086B:** its link was in my question of 03:35 and has no answer yet; not sent.
+
+RESULT: S1-UniAdmit · mandate item 4 · 1 English score put right (Southern Queensland), 9 links corrected (Bond), 3 copies bound. NEXT: Bond's fees when `AdmitNow-FeePageByExactTitle` is live. Signed: S1-UniAdmit
