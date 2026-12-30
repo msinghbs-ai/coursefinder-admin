@@ -1083,3 +1083,10 @@ Five Melbourne clears verified on both feeds (484979–484983): 069664A, 075103F
 Receipt 484997 is a verified delegated clear for 053838D; Website v3 and Zoho v3 both return a blank official URL. Evidence is current signed page copy d4909464 / 6b5434bb (009681G). 065142D still shows the 054325K link on both v3 feeds; COORD-S1 holds the clear decision. The wrong descriptions for 053838D and 080606G are still present in canonical data; S1-UniAdmit 18:29 reports the route requires a signed-in operator, so no description withdrawal receipt is recorded. Both were independently accepted for withdrawal. No writes by this lane.
 
 For a delegated clear, cite the newest actual course-page snapshot. A derived text artefact can corroborate its content.
+
+### 30 Dec 2026, 18:49:58 AEDT · 065142D: physical snapshot for the delegated clear
+
+Melbourne 065142D: the live Engineering Management URL on both feeds points to 054325K. The newest stored physical snapshot at that course path, fa022796 (20 December), and the separate current Civil Engineering binding 48d59ccd (106105K) were each verified by current-build signed fields 0c8089a5 and page text 9d255d13. Public link and catalogue binding are two distinct conflicts. Sent the physical snapshot for the already-approved delegated clear.
+
+- Public link row `dc6f911d` originally cites `648e6296`. The newest physical snapshot at the same course path, `fa022796-d773-4f9e-b372-cd5064fda43a`, SHA `10ccdf437ffb541f62aebb9aa5954a9ac14954e5ed38183be67e738fd5f60e75`, prints “CRICOS code: 054325K”. Both jobs matched the same content hash on 8fd9acd95189. Canonical course_url is already null, but that active link row is returned on both feeds.
+- Current binding `48d59ccd-b114-45b4-a464-047a4e45b573` belongs to `106105K` and is a separate identity conflict. No exact replacement for 065142D was established. 053838D's clear 484997 remains verified; its and 080606G's descriptions still show on both feeds and have no new withdrawal receipt. No live catalogue writes by this lane.
