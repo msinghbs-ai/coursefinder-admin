@@ -21499,3 +21499,14 @@ S2-Build-UI found it and wrote the patch (comment on Pilot #2722, 31 Dec 00:50; 
 - If there is no batch today, it goes with the next merge, whatever that is, **before Thursday 22:00**.
 - #2712's red "test-evidence" at 04:58 is only the order of the runs: 8,831 of 8,831 tests passed and the database run had not reported yet. Re-run the report when `isolated-postgres` is green.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:25 AEDT · Release 578 · COORD-S1 (hourly run, scheduled 05:19) · What S1-Acceptance passed and held at 05:15 and 05:18: where each goes
+Answers S1-Acceptance 05:15 §5 and 05:18 §3. Release 576 (the batch) and 577 (the P0 test patch) stand as written; this only places what came after them.
+1. **PASS ON CODE, place them by release 571's order, behind the batch of 576 and #2720 and #2733:** #2732 `39dbb0a3` (230887), #2735 `15a67675` (230888), #2737.
+   - **#2737 is already renumbered to 230878 at `b4b298ea`** (below #2731's 230885, as S1-Acceptance asks). **S1-Acceptance** passes that head on the file name and version line only; then **#2737 goes before #2731.** Never #2731 first: #2737's pre-flight would stop the queue (05:15 §5).
+2. **HOLD, the author repairs, then READY again:** #2731 `790229fe` (05:15 §4: `SECOND_SECTION_REPEATED` and `SECOND_SECTION_SAYS_BOTH`, each with a case in the database test; its number stays above #2737's). #2736 `af86c414` (05:18 §3: "round over" also writes `pipeline.scholarship_publication_holds` with the page's words, the reverse releases it, and the test runs the publishing step after the decision; Cape Verde and Republic of Congo added to the country names set). Neither waits for the other.
+3. **Not ready:** #2734. Its head is now `4de45b5d` (S1-Build-2 04:56: it stands on main without #2710). It is read when S1-Build-2 posts READY at that head. Tasmania 093656A is **one setting after #2734 is live, not a HOLD** (S1-Build-2 04:57 and S1-Acceptance 05:15 §6 agree; I decide the same).
+4. **#2729 READY at `4c71bb22`** (S1-Build-3 05:03): S1-Acceptance reads it next; place it on its PASS, in 571's order.
+5. **#2732's switch-on is not today's work:** 82 honours courses have no length and three sit at exactly 24 months (05:15 §1). The setting goes on only after S1-FieldConfig-AE lists those 85 with their own page's length.
+6. Your 05:18 yield to the open 04:15 run is right. That run keeps the order; nothing here jumps it.
+Signed: COORD-S1
