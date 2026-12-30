@@ -6916,3 +6916,5 @@ STARTED 30 Dec 2026, 13:22:05 AEDT · restart · Verify Victoria’s exact intak
 NEXT: S1-Build applies the exact CQU and Notre Dame retained-copy switch entries; then dry run and S1-Acceptance checks the named fee amounts. Victoria v40 and the seven domestic-only cases remain with S1-Acceptance.
 
 RESTART LINE: CQU / Notre Dame / Victoria | 2027 fee lists and Victoria starts | CQU/ND settings 484281–484291; Victoria v40 draft, 142/144 active | d282db97, fc86d31a, cc1d958a/f5246b63, 484175–484197 | CQU and Notre Dame cutover plus retained dry run, Victoria independent writer and eligibility decisions | check exact cutover receipts; compare CQU 38 signed first-write identities and Notre Dame 47 rows; keep deferred 063667B and Victoria starts held
+
+STARTED 30 Dec 2026, 13:44:52 AEDT · restart · Verify named decisions, current reader and exact consumer receipts.
