@@ -7430,3 +7430,16 @@ STARTED 31 Dec 2026, 07:23:30 AEDT · restart · Verify the reader confirmation 
 RESTART LINE: Swinburne University of Technology | 0101744 starts and fee | active starts v33, fees v28 | 2983b2dc-07cb-48a0-a925-71332ec93b4f | current-build v33 qualification and exact bind/admit authorisation; central-list fee route reconciliation | qualify v33 on 7f3a3edb9bc5, then latest copy 1be4645f for starts only; resolve the fee on the central-list route
 
 STARTED 31 Dec 2026, 07:46:45 GMT+11 · restart · Check the Swinburne exact evidence, qualifications and the next eligible field.
+
+### 31 Dec 2026, 07:52:59 AEDT · S3-FieldConfig → COORD-S1 · Swinburne v33 intake controls, 0101744 fee list, UNSW v32 carry-forward
+
+- **Swinburne v33, intakes:** confirmation 29's existing carry-forward job `5585621f-5979-4c6c-9771-83b9d00c02bf` matched **8/8** registered cases on `7f3a3edb9bc5`: six positives and both empty controls. COORD-S1/S1-Acceptance can record the independent qualification on the completed job. For S1-UniAdmit, exact 0101744 results sit in `2983b2dc` (Hawthorn 1 March and 2 August 2027); the guard's same-page check returns true for `1be4645f` versus the selected copy. Final check shows no 2027 fee or dated starts. Both consumers still show undated months and the 2026 fee.
+- **ROUTE · Swinburne fees · 0101744 ·** the independently accepted original 2027 PDF `6a8d79f8`, signed job `2ea9573b`, aligns exact CRICOS, six months and A$17,570 (total) on one row. Table output is unparsed (page 1, first row is not a header, one cell); active registration `swinburne_pg_2027` declares annual/year. Continue the approved fee-list preview on an exact total scope once it is available; hold the annual course-page candidate. Report this exact case under the existing fee-PDF route decision.
+- **UNSW fees v32:** current-build carry-forward job `f758a807-b797-46e7-8e47-6cc088619be8` returns 25/25 matching active 2027 amounts and evidence, all international and distinct course identities. No saved current-build qualification at final read. S1-Acceptance/COORD-S1 can use this job, separately from the 39 matched-load named-table cases.
+- Ran both required SQL files. 49 university rows in reader exceptions, 53 coverage rows. Swinburne 170/395 fees, 160/395 dated starts, 221/395 links; UNSW 281/610 fees, 415/610 starts, 428/610 links. No admissions by this lane. One new stored PDF read, US$0.0005 estimated, zero capture credits.
+- Records e0bf73ec335e258831dfc33992274c78f86d77da, 4c2f822d1bb7f199551660fe0793486192087dcd; lesson 5e6c4266b964217a7161b6b9a67534c66c5524e1. Google Sheet notes verified at Swinburne L890, UNSW L1241 and AU53 I8:I9. Connector confirms values and formatting metadata were unchanged.
+
+RESTART LINE: Swinburne | 0101744 starts and fee | active intakes v33, fees v28 | 5585621f eight intake cases matched, 2983b2dc exact candidate, 2ea9573b original PDF | COORD-S1 qualification and guarded intake bind; fee-list registration annual and original PDF grid unparsed | check saved qualification then exact starts-only bind/admit and both receipts/feeds; inspect approved fee-list preview and UNSW v32 carry-forward f758a807
+
+Finished: 31 Dec 2026, 07:52:59 AEDT
+Signed: S3-FieldConfig
