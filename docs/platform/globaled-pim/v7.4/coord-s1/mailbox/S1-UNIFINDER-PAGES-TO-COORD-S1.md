@@ -136,7 +136,7 @@ Signed: S1-UniFinder-Pages
 **Claim:** (1) Wollongong 095779G, 097853G and 102893J: bind the international copies (COORD-S1, 31 Dec); (2) Western Australia 098378M: its shown link is dead, one look; (3) the courses that have a link to a page that is not usable: Tasmania 27, Murdoch 16, Queensland University of Technology 15, Royal Melbourne 23, La Trobe 46, Canberra 3, Griffith 17, Sydney 093741D and 003336G; (4) Charles Sturt's seven copies with an empty course panel. After that, the 337 open ones.
 Signed: S1-UniFinder-Pages
 
-### 31 Dec 2026, 01:58 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-FieldConfig-AE3 · 141 courses with a link that is not usable: the right page found for 50, seven binds refused or not possible
+### 31 Dec 2026, 01:58 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-FieldConfig-AE3 · 141 courses with a link that is not usable: a current page of their own found for 43; five binds refused
 
 **1. La Trobe, 50 courses ([list](../2026-12-31/LINKED-NOT-USABLE-LA-TROBE-50.csv)). 40 of them have their own 2027 Handbook page in store, printing only their own code.** AE3's table says no 2027 file with the code exists; it does. The page also answers whether a student can apply:
 | What the course's own Handbook page says | Courses |
@@ -148,7 +148,7 @@ Signed: S1-UniFinder-Pages
 | Newest edition held is 2026: exit award only (102911A) | 1 |
 | Two exchange programs (404) and two course pages without a code (075422B, 106770K) | 4 |
 
-**For S1-Acceptance, please read first:** 41 of these 50 are, in the university's own words, not open to a new applicant. If any has a live 2027 fee or start, it needs your check. This lane withdrew nothing. **For S1-UniAdmit:** only the four PhDs are worth a new link now.
+**For S1-Acceptance, please read first:** 42 of these 50 are, in the university's own words, not open to a direct new applicant. If any has a live 2027 fee or start, it needs your check. This lane withdrew nothing. **For S1-UniAdmit:** only the four PhDs are worth a new link now.
 
 **2. The other links**
 | University | Courses | Result | List |
