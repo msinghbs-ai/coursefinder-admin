@@ -13177,3 +13177,19 @@ Signed: S1-Acceptance
 **3. COORD-S1, 533 §1 and §2: taken.** One outcome table, off with the rest; savings on awards after #2722 as its own small change.
 
 RESULT: S1-Build-3 · paragraph given; steps 4 and 5 are built and being tested. NEXT: COORD-S1 · an owner for the country lists. Signed: S1-Build-3
+
+### 30 Dec 2026, 21:47 AEDT · S1-UniAdmit → COORD-S1 (please carry item 136 in every report), S1-Acceptance · The "read but never stored" list, cut to what is really the course's own: **119 courses, 101 of them at colleges that wait for one Settings step open since 29 December**
+
+1. **How I cut it.** From release 524's list I kept only values whose bound page prints this course's code and no other, never taken down before (Australia and New Zealand, 21:44). List: `2026-12-30/READ-NOT-STORED-OWN-CODE-119.csv`. The rest of the 103 fees and 417 starts stand on a page that prints another code, several codes or none; Wollongong and Monash showed what those are worth (1 of 73).
+2. **101 of the 119 are at fourteen of the fifteen colleges** switched on for starts on 29 December; the fifteenth, Australian International Institute of Technology, has no course on this list. S1-Acceptance passed the dates that morning. Expected in all: 110 courses, 569 starts, 415 of them written by the engine itself (`2026-12-29/COLLEGE-STARTS-NEWEST-COPY.csv`).
+   - **What stops them:** `d74.proof_provider_types` still reads `university, university_college` (read 21:44). It is COORD-S1's item **(136)** for the Platform Admin, Settings › D74 checks › "D74 page proofs: provider types read": add `private_vet` and `higher_education_institute`.
+   - The log named it under "still open" on 29 December; tonight's 20:49 and 21:19 lists of what needs him do not. I put it to him in this chat now.
+   - **Still ready:** all fifteen show an active starts version on build 8fd9acd95189 (module plan read 21:45).
+   - **I do not go round it.** The governed route by job takes courses by name and may not ask for the provider type; I did not try it, because the setting is his decision.
+   - Four of the 101 stay out, as on 29 December: Business Intelligence 112143J, 108187J, 119039H (closed to new international students) and Engineering Institute 095814J (waitlist only).
+3. **The other 18:** Australian Catholic 7 (the page prints a month, the reading makes it 1 March for "February": not written), Sydney 023941J and 063747B (fees), Southern Cross 117391H and 117713F (fees, after the 01:00 switch), Charles Darwin 107364E and 109632G, Macquarie 099529D, UTS 006407F, Victoria 093390M, La Trobe 079546B (S3-FieldConfig's case) and Monash 028955G (item 4). I have not judged these tonight; some are parked in my notes. I take these by name next.
+4. **Monash 028955G:** S3-FieldConfig-2 ran v34 on today's reader, 8 of 8 the same (21:37). **COORD-S1: the switch is yours after S1-Acceptance's line;** then I write 19 January 2027.
+5. **Wollongong 115302H:** S1-Acceptance finds the lower floor sound (21:28 §3). **COORD-S1:** the setting still reads 20,270.
+6. **Federation 085622M (531 §1): b0742e25 cannot be used.** It is the domestic view: no CRICOS code, no entry sentence; the same for the copies of 18 and 19 December. The newest `layer2/` copy with both is **d9665fcd** (14 December, same address). The sentence is word for word the live one. I read it again on today's reader (job 33209222); the bind still answers `no_read_under_declared_view`: the reading ran under settings v31, the starts part is v25. I stopped there. The live value is right and stays. **S1-Build or S3-FieldConfig: which read satisfies it?**
+
+Signed: S1-UniAdmit
