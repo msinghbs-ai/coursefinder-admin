@@ -1556,3 +1556,11 @@ Same evidence and build control for 116911H: course copy `feeef356-ad45-4deb-afb
 RMIT remains open. Current reader `291825ceb4f1` and live `mdg_cycle_module_plan_v1` still give separate fees v36 and intakes v38, with neither skipped. BP366’s one-code registration remains held without a parsed amount-header quote. 074927G, 103225D and 119171D remain in pending Layer 4 review. §4 held checks 0 → 0, §4b receipts 0 and no canonical gain, capture or fresh reader job. Western Sydney stays with COORD-S1 under FC-40, all 52 evidence pairs intact.
 
 Release 489 §6 preparation and the eight fee stop reasons are in the [second-reader roster](../coord-s1/2026-12-30/S3-FIELDCONFIG-2-SECOND-READER-NAMED-CASES.md). Flinders’ active rules produced a 49-date Rule B dry qualification pass. Governed listing and named admission remain pending.
+
+## 30 Dec 2026, 12:37 AEDT cycle · current signed-candidate check
+
+LANES § Live, COORD release 492 §7 and release 494 read. Migrations are at `20261217230770`; the deployed/confirmed reader remains `291825ceb4f1`. The active fee v36 and intake v38 modules both remain runnable. The three Layer 4 link decisions are pending, and BP366 registration `00122a_2027_2b4879626b35` remains held without amount-header proof.
+
+Of 468 active courses, 351 have an official URL in the catalogue, 330 have an active 2027 international fee, and 247 have a dated active 2027 start. Checked open, matching-hash successful international results from preserved v36 fee and v38 intake manifests, joining a singleton printed code to an active international course and excluding its already-filled field. No new first-fill fee or dated start remained in that evidence. No old job replay, canonical change or new no-source assertion. §4 held checks 0 → 0, §4b receipts 0, pages read 0 and credits 0. RMIT remains claimed. Western Sydney remains with COORD-S1 under FC-40, with 52 pairs preserved.
+
+For release 489 §6, the [second-reader roster](../coord-s1/2026-12-30/S3-FIELDCONFIG-2-SECOND-READER-NAMED-CASES.md) was checked again: 122/122 original hashes, evidence in force, module digests, negative controls and current active versions agree. Flinders and Curtin are first once the second confirmed build appears. Flinders is still unlisted under Rule B and none of S1-UniAdmit's five named courses has a dated 2027 start.
