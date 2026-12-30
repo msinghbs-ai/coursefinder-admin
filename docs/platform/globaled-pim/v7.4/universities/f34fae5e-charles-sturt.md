@@ -716,3 +716,24 @@ Live current entry proof gives ROW_VERIFIED on three additional R515-era signed 
 No new reader invocation; rechecked retained signed operation and exact text context. 58/67 broad gaps, India and Nepal numeric country proposals remain inactive and separate. COORD may send only named approved rows after acceptance; no inferred numeric minimum. CQU captures 3 by separate S1-AE chat, 083578D stuck 7a27dfa4; no repeat. Signed: S3-FieldConfig-AE
 
 Sheet: Charles Sturt entry 2027 G6, Charles Sturt 2027 J6 and Field Configuration AU53 academic entry note appended; 3/3 verified, value/validation/wrap and neighbours unchanged; no visual render. No AE canonical write or activation. Signed: S3-FieldConfig-AE
+
+
+### 30 Dec 2026, 21:55:12 AEDT · S3-FieldConfig-AE · academic entry named nine independent review
+**Charles Sturt:** 107738B receipt 486824 / 107935H 486823 and CQU 084211E 487112 / 088197K 487111: live active international country-null, 12/12 IN/NP/AU Website+Zoho pairs match full note and null numeric minima. COORD has already sent; do not resend.
+Current signed proof on all 67 CSU shows 11 already live, 12 ROW_VERIFIED, 21 NO_ENTRY_CLAUSE, 15 NO_BOUND_PAGE, 5 IDENTITY_NOT_THIS_COURSE, 2 NO_START_HEADING, 1 HEADING_INSIDE_BLOCK. **Independent review request for NINE named candidates, not automatic admission:** each current bound layer2/ open, exact singleton own CRICOS and same-hash stored text, exact clause present, current fields 8fd9acd95189 (7ce04475 / 549dc35c) intl=true, dated 2027 sessions, positive Key information on-campus + international fee. The generic selector prints all three negative widget strings (same pattern as prior approved 107738B/107935H); validate actual offering independently before send. All nine have no live international entry. No country minima inferred; preserve full alternatives including prerequisites, not a single score.
+
+| CRICOS | Evidence | Text job | Chars | Scope / actual offer |
+|---|---|---|---:|---|
+| 001257M | 9daf041d-781f-4744-8293-f172f96a8456 | 809662de-9bb7-45c7-b219-fec3ea767809 | 1645 | Bachelor 3 yrs GPA5 OR honours 4 yrs OR suitable combination+research; basis of research approval retained; Uni Wide on campus. |
+| 007607A | ccc98c9b-f0fa-46e0-af1d-768777cfb974 | 88296ef0-4c46-4c8a-ad8e-115cb7246b78 | 2103 | Normal doctorate only, research approval and five qualification alternatives, no prior-publication branch; Uni Wide on campus. |
+| 0101018 | db07db9a-b085-4afc-b605-00a8ac28bc63 | 1e515f49-ee41-4e51-934e-0fd8b46c45c7 | 502 | Relevant degree OR honours degree OR 5 years relevant experience with resume; Key information Albury-Wodonga, 15 Nov 2027. |
+| 012006F | f3a9fd05-0d16-4e80-9d52-c058fe6f04ab | 1e515f49-ee41-4e51-934e-0fd8b46c45c7 | 811 | Six HSC/tertiary/VET/pathway/experience alternatives; Key information ATAR55 is not a national equivalent; Melbourne/Sydney. |
+| 025512C | 91f02e0a-c27f-44c8-b91a-60e19f9d4318 | 5747e054-3577-407c-af22-5acdb2a03c59 | 154 | Theology bachelor OR credit average in Grad Diploma Theology/Divinity; United Theological College/Canberra. |
+| 107953F | 132ff725-fed0-46d4-9913-b36984074853 | cc361d83-62f0-4235-bace-f176d7f68f46 | 698 | Bachelor/equivalent OR Graduate Diploma pathway with 3-year tertiary equivalent Associate Degree, then progression; Melbourne/Sydney. |
+| 109132E | 7f4dbc83-4acc-47cc-b123-f0d51bfa18dd | 1e515f49-ee41-4e51-934e-0fd8b46c45c7 | 510 | Relevant bachelor OR Graduate Certificate in Agriculture OR Graduate Diploma in Agriculture OR 3 years relevant industry/equivalent; Wagga Wagga. |
+| 119187G | 4dc8bb38-e5aa-45c9-ae48-61c0e80d5a79 | 1e515f49-ee41-4e51-934e-0fd8b46c45c7 | 529 | Four alternatives, incl relevant VET + 1 year experience or 3 years experience or bachelor prerequisite route; Melbourne/Sydney. |
+| 119188F | c0eb3836-c17b-4667-b076-0c8de72f4046 | 8c522990-6b52-42eb-b298-6c612f3d4677 | 791 | AQF7 bachelor AND 1 year social/behavioural sciences; Graduate Certificate or single subjects only meet prerequisite, never replace bachelor; Melbourne/Sydney. |
+
+Hold 074611E 0233229c (975 chars; 2026 only and no 2027 offering, relaunched online), 103016B 41db1c7b (3788 chars), 103018M 05eca80e (4298 chars), both mixed ordinary and prior-publication doctorate not proved by registration. Need exact scope before separating; do not resend. 56/67 broad gaps until receipts. Please independently decide the nine, then COORD sends approved names only.
+
+LANES handoff f371ae4b. Sheet: entry 2027 G6, university 2027 J6, Field Configuration AU53 G row note appended and verified; exact notes, unchanged values/validation/wrap and both neighbors. Native visual render not available. No direct canonical write, new reader submission, capture or credit. Signed: S3-FieldConfig-AE
