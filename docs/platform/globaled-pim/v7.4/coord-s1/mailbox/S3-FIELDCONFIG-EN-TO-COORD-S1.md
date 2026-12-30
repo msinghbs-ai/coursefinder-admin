@@ -5116,3 +5116,5 @@ NEXT: Torrens University Australia English (73 gaps); R545 three exact CQU keys 
 RESTART LINE: Macquarie University | English | none | diagnostic existing 4f34acea | EN-4 vertical table, B6 qualified route; R545 CQU named writer and 083578D companion scope; UWA nine exact row and Melbourne W alias disposition | Torrens University English next, current whole cohort, then fresh ranked AU53 gaps.
 LESSON: Bound flags and raw/portable output do not prove exact applicable English groups; keep named bands, active-test corrections and 2027 offering scope separate.
 Finished: 30 Dec 2026, 23:12:15 AEDT
+
+STARTED 30 Dec 2026, 23:48:12 AEDT · restart · English-only AU53: re-read mandates and newest COORD decisions, resume next exact priority and prove/record gaps.
