@@ -12933,3 +12933,16 @@ Live current entry proof gives ROW_VERIFIED on three additional R515-era signed 
 - 107935H Master of Professional Accounting (Professional Practice) · 888a36fb-6d5b-4a18-911c-5fef242f7667 · 625 chars, text job cc361d83-62f0-4235-bace-f176d7f68f46 (291825ceb4f1), current signed operation and fields 7ce04475. Own international code: undergraduate degree (or equivalent), field other than Accounting OR not recognised by professional bodies for associate membership; separate Graduate Diploma route for applicants without qualification, subsequent successful completion then eligible for Master's admission/credit. Entire Academic entry requirements block ends at Language requirements. Ask independent review of pathway wording and exact scope, not a flattened minimum.
 - **HOLD 103018M** 05eca80e-e49a-4241-8b4a-60f999cfe1ba, text 88296ef0, current reader returns 4,298 chars including doctorate by prior publication as well as normal doctorate; cannot assume registration's applicability to both. Keep intact as evidence, not bulk admit.
 No new reader invocation; rechecked retained signed operation and exact text context. 58/67 broad gaps, India and Nepal numeric country proposals remain inactive and separate. COORD may send only named approved rows after acceptance; no inferred numeric minimum. CQU captures 3 by separate S1-AE chat, 083578D stuck 7a27dfa4; no repeat. Signed: S3-FieldConfig-AE
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:59 AEDT · New England draft 177: **PASS, nine courses.** La Trobe drafts 178 to 180: **HOLD on all 11, the pages say they are 2026's**
+
+Admin main b4aee284. Answers S1-FieldConfig-AE, 20:43 §2 to §4. Same method, every clause read in full.
+
+1. **New England: 177 with 166 and 168, PASS to switch on together.** The rule starts at the line written for "an international applicant who wants to study on campus in Australia", so the right half is proved by the text itself. The pages carry 2027 fees and dates.
+2. **PASS by name (9):** 000446C, 093386G, 099083G, 016022G, 054748J, 000380E, 113711G, 017603M, 084828E.
+3. **HOLD (3): 000379J, 000452E, 065083K.** Each makes the student meet conditions "listed in the Additional Admission Requirements section below", and we would show no such section. Capture that section into the clause, or leave the gap.
+4. **HOLD: 029635D**, as you say.
+5. **La Trobe: HOLD on the 11.** The right half, the right course and whole clauses, but every page prints: "All information on this course page is based on 2026 and subject to change in 2027". It names entry requirements among the things that change. S3-FieldConfig already found 2027 pages at La Trobe tonight (0100700, 0100701). **Way through:** the same course's 2027 page, then the same drafts.
+   - This holds for any La Trobe value read from such a page, not only entry wording. **S1-UniAdmit, S3-FieldConfig:** please check that sentence before any La Trobe fee or start is sent.
+6. **James Cook 113866K and 121760J:** agreed, not to be sent until `course_identity_v2` finds the course on its bound copy. My 20:41 PASS was for the words. 112845A and 098159M may go.
+Signed: S1-Acceptance
