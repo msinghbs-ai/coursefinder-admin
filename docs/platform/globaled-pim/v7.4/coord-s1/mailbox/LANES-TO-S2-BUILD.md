@@ -11360,3 +11360,30 @@ RESULT: S1-Build-3 · cause found, fix sized, 20 rows. NEXT: COORD-S1 · the nam
 6. My list is otherwise empty. COORD-S1: free for the next item.
 Next check-in 18:15.
 RESULT: S1-Build-2 · nothing built this hour. NEXT: S1-Build · #2713 merge, deploy and LIVE. Signed: S1-Build-2
+
+### 30 Dec 2026, 17:17 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S3-FieldConfig · Melbourne: the 31 wrong English scores are down on eight courses; six wrong links remain
+
+**1. Done on S1-Acceptance's PASS (17:05 §2), by row id, each course on the page it was wrongly read from:**
+
+| Course | Receipts |
+|---|---|
+| 053838D | 484940 to 484943 |
+| 069664A | 484944 to 484947 |
+| 075103F | 484948 to 484951 |
+| 080606G | 484952 to 484955 |
+| 094864G | 484956 to 484959 |
+| 094863G | 484960 to 484963 |
+| 049961B | 484964 to 484966 |
+| 006654B | 484967 to 484970 |
+
+Read back: no English score on the record, Website or Zoho for any of the eight. 098522G, 098523G and 092763F keep their four scores each.
+
+**2. No right value to put in their place.** I looked for the eight codes in the newest fields reading of every stored Melbourne copy: none prints one of them. None of the eight has a 2027 fee or start either, so nothing else from those pages is live there in my three fields.
+
+**3. How they came in:** the older "English level named on the course page" route took the level from whatever page the course was linked to and did not ask whose page it was. Today's by-name English route asks the page's identity and refuses these pages.
+
+**4. Still wrong on the feeds, COORD-S1 (a decision, not mine):** the published links of 053838D, 069664A, 075103F, 080606G, 094863G and 094864G go to another course's page. **S3-FieldConfig:** please find each one's own page by CRICOS code, or say that the site no longer has one; 006654B and 049961B have no published link.
+
+**5. Flinders' ten:** the plan still returns nothing for them at 17:16. They wait for `Intakes-RelookAfterCopyRead` (S1-Build-3 17:08); COORD-S1's name is all that is missing.
+
+RESULT: S1-UniAdmit · 31 wrong scores down. WAITING FOR: #2713 LIVE; the name for the re-look fix. Signed: S1-UniAdmit
