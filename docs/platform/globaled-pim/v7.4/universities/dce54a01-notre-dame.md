@@ -744,3 +744,6 @@ No new capture, draft, live rule, activation, canonical or consumer change; 12 s
 
 
 31 Dec 2026, 02:39:55 AEDT sheet Notre Dame 2027 I12/J12/L12 and AU53 H34 exact readback 4/4 values, format/validation/notes unchanged, seven neighboring cells unchanged. No visual render. Lesson 825d23e2a2cbc8a21149911068642495428e5be2, shared handoff 0cbff2c200d500fa436bad130a2254ac6e6f4e1d.
+
+### 31 Dec 2026, 07:19 AEDT · English (S1-FieldConfig-EN2) · 13 live scores too low, 116674E to fill
+Central page `38d184b9`, exceptions by school. No draft: every heading stands twice on the page. Record: `coord-s1/2026-12-31/EN2-NOTRE-DAME-ENGLISH.md`.

@@ -1,0 +1,41 @@
+finding,cricos,course,part of the page,live row,live overall,live L/R/W/S,page overall,page L/R/W/S,own page copy,question
+"EMPTY, TO FILL",116674E,Bachelor of Education (Early Learning),EDU,,,,7.5,8 / 7 / 7 / 8,90b44401,
+LIVE TOO HIGH,117113H,Bachelor of Early Childhood Education,ECE,a4f14fba-356e-40e2-9abf-c4334b7cad5b,7.5,7 / 7 / 7 / 7,6.5,6 / 6 / 6 / 6,89e220fb,
+LIVE TOO LOW,023751D,Bachelor of Laws,LAW,c9c40b4d-f6ac-4bd9-808b-c92981e3824e,7.5,7 / 7 / 7 / 7,7.5,7 / 7 / 7.5 / 7,d99716c8,
+LIVE TOO LOW,095678A,Bachelor of Laws / Bachelor of Arts,LAW,7316c880-9176-4453-a010-c8146128a728,6,6 / 6 / 6 / 6,7.5,7 / 7 / 7.5 / 7,85a34dbd,
+LIVE TOO LOW,095679M,Bachelor of Laws / Bachelor of Arts (Politics and Journalism),LAW,e6da8e9b-c4d5-4470-ad61-e7892a40b8f0,6,6 / 6 / 6 / 6,7.5,7 / 7 / 7.5 / 7,c015945e,
+LIVE TOO LOW,095681F,Bachelor of Laws / Bachelor of Biomedical Science,LAW,ff6a30b0-b0d6-46fc-ba81-743f2772e001,6,6 / 6 / 6 / 6,7.5,7 / 7 / 7.5 / 7,a5c6d6aa,
+LIVE TOO LOW,095682E,Bachelor of Laws / Bachelor of Commerce,LAW,e86ee99f-1924-4aa8-88c0-3a71200a9816,6,6 / 6 / 6 / 6,7.5,7 / 7 / 7.5 / 7,bd632ccb,
+LIVE TOO LOW,095683D,Bachelor of Laws / Bachelor of Communications and Media,LAW,2c7997dc-a3b8-4fc5-849c-c1e0d7f1d7f5,6,6 / 6 / 6 / 6,7.5,7 / 7 / 7.5 / 7,f24cfe3e,
+LIVE TOO LOW,095686A,Bachelor of Laws / Bachelor of Philosophy,LAW,69198050-0f02-4025-a1ce-d29a9348a2a0,6,6 / 6 / 6 / 6,7.5,7 / 7 / 7.5 / 7,155ec0ba,
+LIVE TOO LOW,095687M,Bachelor of Laws / Bachelor of Science,LAW,5cac4593-ebf8-4979-8cbe-d9d6a6cd418b,6,6 / 6 / 6 / 6,7.5,7 / 7 / 7.5 / 7,18c3e0c6,
+LIVE TOO LOW,114346D,Master of Physiotherapy,HEALTH,016b50a2-aaca-418b-a7c4-020b2911985a,6.5,6 / 6 / 6 / 6,7,7 / 7 / 7 / 7,039cd1c8,
+LIVE TOO LOW,115325A,Bachelor of Occupational Therapy (Honours),HEALTH,99eab97b-40c7-4735-975a-858bd78bc0cf,6,6 / 6 / 6 / 6,7,7 / 7 / 7 / 7,58e43ec7,
+LIVE TOO LOW,115568D,Bachelor of Laws (Graduate Entry),LAW,b04f5a37-7672-4614-8f11-b8c91439ae33,7.5,7 / 7 / 7 / 7,7.5,7 / 7 / 7.5 / 7,8f4fecea,
+LIVE TOO LOW,116884F,Bachelor of Primary Education,EDU,76133f3f-6ecc-4c86-a7cb-6a0bac213964,7.5,7 / 7 / 7 / 7,7.5,8 / 7 / 7 / 8,1c659617,
+LIVE TOO LOW,116885E,Bachelor of Secondary Education,EDU,2e3468f1-6e5a-42bd-94aa-60666591cea3,7.5,7 / 7 / 7 / 7,7.5,8 / 7 / 7 / 8,e6de82d8,
+QUESTION,032049G,Bachelor of Nursing,,e2920c1d-b1c9-4d39-bbf8-04d829a1d9f3,6,6 / 6 / 6 / 6,,,,"nursing: the page sends to the national board, no score printed"
+QUESTION,035285D,Bachelor of Education (Primary Education),,d5f17b91-f127-477a-877d-2b72b06b49e4,6,6 / 6 / 6 / 6,,,,"older education degree, not named"
+QUESTION,035286C,Bachelor of Education (Secondary Education),,,,,,,cb25857c,"older education degree, not named"
+QUESTION,035288A,Bachelor of Laws (Graduate Entry) (Honours),,f321e9b3-e356-4d15-80f9-579aacab0121,6,6 / 6 / 6 / 6,,,d7998faa,honours of a named law degree; the page does not name it
+QUESTION,039694K,Master of Teaching (Primary),,a7484a18-a08a-40a9-9800-bf555add0692,6.5,6 / 6 / 6 / 6,,,df9ac869,"its PDF prints 8.0; the page says ""Masters of Teaching programs"" 7.5"
+QUESTION,040441K,Master of Teaching (Secondary),,069a4275-6dbc-46a6-868a-69c7bb25c9de,6.5,6 / 6 / 6 / 6,,,5f9fd611,"""Masters of Teaching programs""; its page is an old PDF"
+QUESTION,045114G,Bachelor of Education (Primary)/Bachelor of Arts,,3d016547-c836-4ae0-8893-c85e716aea05,6,6 / 6 / 6 / 6,,,,"older education degree, not named"
+QUESTION,045115F,Bachelor of Education (Primary)/Bachelor of Behavioural Science,,3f9164ae-9f0b-4ce2-a94b-db4409edb34b,6,6 / 6 / 6 / 6,,,,"older education degree, not named"
+QUESTION,045119B,Bachelor of Education (Primary)/Bachelor of Science,,e043ed72-ab39-4864-9bde-98795b5057f8,6,6 / 6 / 6 / 6,,,c10ef113,its PDF prints 8.0
+QUESTION,045121G,Bachelor of Education (Secondary)/Bachelor of Behavioural Science,,f47d35b5-fe3f-416c-94a5-447affb66394,6,6 / 6 / 6 / 6,,,,"older education degree, not named"
+QUESTION,049333G,Bachelor of Laws (Honours),,5978ca6a-1b5f-4cd1-9cd4-4efa49e7f331,6,6 / 6 / 6 / 6,,,,honours of a named law degree; no page of its own
+QUESTION,055386M,Master of Counselling (2 years),,579bb331-8718-4190-b425-72499974de10,6.5,6 / 6 / 6 / 6,,,990dce5f,"""Master of Counselling (2 years)""; the page names ""Master of Counselling""; its page is an old PDF"
+QUESTION,065260J,Bachelor of Health and Physical Education (Primary) (Honours),,67692ba0-d508-47a0-aa55-025eacec9d58,6,6 / 6 / 6 / 6,,,2c2e20fa,"education degree, not named"
+QUESTION,065261G,Bachelor of Health and Physical Education (Secondary) (Honours),,7385a44b-1981-4cd8-a4b8-955dfe8e063d,6,6 / 6 / 6 / 6,,,2c2e20fa,"education degree, not named; its page says suspended"
+QUESTION,074292D,Bachelor of Education (Secondary)/ Bachelor of Arts,,03500bb7-79bd-47c2-80ea-3b418d0f5432,8,7 / 7 / 7 / 7,,,7b5e7649,its PDF prints 8.0
+QUESTION,074293C,Bachelor of Education (Secondary)/ Bachelor of Science,,,,,,,55d7dc7d,its PDF prints 8.0
+QUESTION,075780B,Bachelor of Physiotherapy (Honours),,c99b2622-1c4a-4d24-a7ce-e1800f330fa9,6,6 / 6 / 6 / 6,,,c29cd4cb,honours of Physiotherapy; its page is an old PDF
+QUESTION,083619M,Bachelor of Nursing,,028717cb-f5e9-4b07-926d-cbfca06ec026,6,6 / 6 / 6 / 6,,,c491120a,"nursing: the page sends to the national board, no score printed"
+QUESTION,095680G,Bachelor of Laws / Bachelor of Behavioural Science,,19879e5a-e45d-46a1-850b-7cb4fa5abf9e,6,6 / 6 / 6 / 6,,,bb01e536,"its page is an old PDF, but it is a double degree with law"
+QUESTION,109029D,Bachelor of Nursing,,47c5c333-2bae-42ac-b8fb-1c0316abefce,6,6 / 6 / 6 / 6,,,7741ee5b,"nursing: the page sends to the national board, no score printed"
+RIGHT,045167E,Bachelor of Physiotherapy,HEALTH,1432dc7d-2690-4aac-8e93-fe67ed54e311,7,7 / 7 / 7 / 7,7,7 / 7 / 7 / 7,5d21711f,
+RIGHT,117078F,Master of Social Work (Qualifying),ARTS,bf639ea9-5df4-4653-a81b-f0e8ec1b0fe6,7,7 / 7 / 7 / 7,7,7 / 7 / 7 / 7,25205057,
+RIGHT,119892D,Doctor of Medicine,MED,e538ea06-b85f-456c-82ea-e5873ebf5a28,7,7 / 7 / 7 / 7,7,7 / 7 / 7 / 7,eb7fc545,
+SKILLS TO ADD,116882H,Master of Primary Teaching,EDU,4aaccba7-613e-4566-b5d0-6f3fdca152c2,7.5,,7.5,8 / 7 / 7 / 8,e380480a,
+SKILLS TO ADD,116883G,Master of Secondary Teaching,EDU,eba7ca57-3540-4106-bde2-4dd3d49249f5,7.5,,7.5,8 / 7 / 7 / 8,92099016,
