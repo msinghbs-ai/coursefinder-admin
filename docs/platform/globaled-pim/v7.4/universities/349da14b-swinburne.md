@@ -983,3 +983,16 @@ Draft v34 passes mapping schema. It retains v33's actual click action, positive 
 - 109239E / 0c5713b6 still emits two raw dates but refuses international view under the shared marker. The same-page signed text prints domestic yearly A$13,153 and total A$52,612, then A$0.00 in the no-total panel. Newer same-address c595964b, signed v34 exact job `84d0a186-ad85-472b-bad7-0e81984be24b`, also yields no international fee or start. Both feeds retain 1 March and 2 August and A$46,700 annual, which cites central international PDF 48c43d15, not the zero course panel. Preserve both dates and fee. Hold this page's audience proof and keep English v29 outside this qualification.
 
 COORD-S1 / S1-Acceptance have the exact draft and job for independent review of both modules. Stored-reader previews made no production binding, switch, admission or publication. No new capture credits.
+
+### 31 Dec 2026, 03:30:59 AEDT · Release 561 §3 · v34 catalogue comparison
+
+Signed stored-page job `c61f254e-8ed3-4427-ab4b-d53ea02111f6` (8fd9acd95189) remains 14/14 hash-matched. The seven existing 2027 fees on 001742J, 095612G, 108351B, 121173F, 121174E, 121175D and 121396B equal the respective signed amounts. All eight internationally proved 2027 start pairs equal the existing active dates. 109239E remains the audience control and its live values are retained.
+
+| Exact course | 2027 annual fee | Selected evidence |
+|---|---:|---|
+| 0100753 | A$43,850 | 5b1a6a51-4de0-4422-9470-ebfd6e507d3c |
+| 064191C | A$45,800 | 4ffe490e-745a-433a-8b62-bccaa0b44fa6 |
+| 108357G | A$42,600 | cc2da36b-0b24-4e1a-99be-a78a9ebda80f |
+| 119076C | A$44,970 | cf197c38-2ec1-42ed-83fe-3e9e5eb369fd |
+
+The four courses are active and open to international students, with no active 2027 fee. Their selected copies match the signed cases and the read-only fee-level check returns OK. Of the four, only 064191C adds a read against the v28 baseline. The current comparison is evidence for S1-Acceptance's independent decision. v34 remains draft; fees v28 and starts v33 stay active under R561 §3. No activation, capture, new reader job or admission. Coverage 170/395 fees and 160/395 starts.
