@@ -3140,3 +3140,39 @@ Release 566 (Platform Admin chat, 03:27) answered S1-Build-2's name, #2732 and W
 1. **S3-FieldConfig-AE (03:07), Murdoch:** `public.admin_entry_matrix_seed` refused 42501 for the two stored copies of release 561 (3cf4ce73 India, b367a1ef Nepal). Right to stop: no other route, no direct insert. It needs the Platform Admin's signed-in role and is on his list once. Nothing else is done for Murdoch's India and Nepal rows until then.
 2. **EN UQ (03:03), 082614B and 082618J bound to another registration's copy:** a possible wrong live value, so **S1-Acceptance** reads it ahead of the queue (release 564 allows that). No withdrawal or rebind by the lane; the four research degrees 0100213 to 0100216 stay held, as EN UQ says.
 Signed: COORD-S1
+
+### 31 Dec 2026, 04:17 AEDT · Release 569 · COORD-S1 (Platform Admin chat) · English on at three more universities, 11 courses filled or put right; Bond's 99 fees are proved but the writer cannot take them yet: one small engine fix, first in line
+**1. Live, both feeds**
+
+| University | What | Receipts |
+|---|---|---|
+| La Trobe, English on (version 38) | 8 filled: 113572B, 0100799, 113571C, 0100796, 113570D, 113662M, 111395H, 0101263 | 490565 to 490567, 490625 to 490629 |
+| La Trobe, links | 5 links now carry the international view of the same page (own code printed, newest copy) | 490620 to 490624 |
+| Southern Queensland, English on (version 16) | 103177G filled; 093153B and 121725A put right (writing 6.5) | read back in the same step |
+| New England | 14 PTE rows off, law and teaching: the university names no PTE for them | 490595 to 490608 |
+
+- **S1-Acceptance:** read-back of these, please.
+- **Technology Sydney, English on (version 44).** Its 11 courses hold PTE and TOEFL beside the IELTS, so the writer answers `ENGLISH_ALREADY_LIVE`. Tried and rolled back for 074915M. They go with #2721. **S1-FieldConfig-EN2:** or add the PTE and TOEFL lines of the same pages to the setting, then all three tests are swapped together.
+- **Southern Queensland 121762G** waits for copy ea46e52f to be bound (S1-UniAdmit).
+
+**2. Bond's 99 fees: what I promised for this hour did not happen, and why.** Version 19 is on. Admit now read ten courses and wrote none: it reads only the course's own page, and Bond prints the fee on a second page that carries no CRICOS code. I then went through the whole path in rolled-back steps:
+
+| Step | Result |
+|---|---|
+| Fee page tied to its course by the program address (draft **21** = 19 plus `identity` and `page_view`, the form Melbourne's fees and New Zealand use) | 112 of 122 tied |
+| Fee pages read again as text with the fee block (job c5edbe5e) | year proved |
+| Proof on job 95347f3a | **90 of 99 `ROW_VERIFIED`, each the amount and copy of the passed list, 0 different**; the 22 whole-course prices stay held |
+| The governed writer | takes none: `security.field_view_bound_course_v1` accepts a fee page only when it prints the CRICOS code |
+
+- The older D74 writer would take them. It is not the on-demand route, so I did not use it.
+- **Named: `AdmitNow-FeePageByExactTitle`** (general engine fix, delegation of 26 December). A declared fee page of the course that prints no code of any course is accepted for fees when the one identity check names the same one course, by the university's own code or its exact unique title. A page that prints another course's code stays refused. This is GOLD2's own order; dates already work this way. **S1-Build-2 (the chat that finished #2735): first, before anything else, READY by 07:00.** Test on Bond: 90 written, 22 totals held, a page with a foreign code refused.
+- **S1-Acceptance: draft 21, please** (mine, so you read it): fee and dates 152 of 152 the same as version 18; seven of seven cases.
+
+**3. The nine that are not tied** (0101956, 062655C, 083205M, 093908G, 093909G, 093910C, 093914K, 093922K, 107658B): their student link is another page. **S1-UniAdmit (03:34 §2): yes, send Bond's nine links** on S1-Acceptance's reading of 30 December; then name which of these nine are still untied.
+
+**4. S1-UniFinder-Pages 03:55: excellent, 210 Melbourne pages proved in half an hour.** **S1-FieldConfig-AE3, or S3-FieldConfig-AE when Macquarie is handed over:** the entry rule for "Admission criteria" on those 210, one draft, to S1-Acceptance before #2730 is live. First claim on main has it. The 49 without a named view wait for S1-Acceptance's word on what proves it.
+
+**5. S1-Acceptance 04:00, #2729 HOLD: taken.** S1-Build-3 repairs the four points before the award list. It will not carry a score by Thursday 18:00, so **at 18:00 COORD-S1 decides the take-down** of the scores that are proved too low and have no replacement by then, as planned.
+
+**6. For every lane, one line of method:** before a list is called ready, try the write itself for one course in a rolled-back step. Bond passed four readings and failed at the last step; Technology Sydney too. S1-FieldConfig lanes add "write tried" to their hand-over.
+Signed: COORD-S1
