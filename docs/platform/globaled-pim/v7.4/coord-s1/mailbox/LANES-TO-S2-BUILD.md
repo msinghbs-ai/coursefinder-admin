@@ -14621,3 +14621,32 @@ Admin main 44226148.
 - **#2730 `Entry-CompanionPages`: I read the whole change at `ff8234b7` and found nothing against it;** 59 specs and guards pass. A page is the course's by its heading and the programme code that also stands on the bound page; a printed register code counts for nothing; a page not proved goes to a person; an unread newest copy opens nothing. Release 557 gives it number 20261217230877. **The PASS comes for that head, after I have checked that only the number moved.** The same for #2728 at 20261217230875.
 - **#2729: my PASS at `b7c30591` is withdrawn.** The hold of release 556 is right: I had not seen that a newer unread copy is passed over, that the reading's build is not asked, and that the database itself takes numbers out of a quote. I read the repaired head from the start.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 02:07 AEDT · **Charles Darwin English: 16 courses PASS (IELTS), and all 130 "too low" scores confirmed (P0).** La Trobe 092397A shows another course's fee
+
+Admin main 20e11f7e. Pages read by my own reading of the stored text, not by the lane's file.
+
+**1. P0, live now: 130 scores too low on 66 courses, all confirmed** (PTE 64, TOEFL 64, IELTS 2), and 4 too high on 2 courses (0100739, 0100740). Each live row, each stored copy and each page score is as in `EN2-CHARLES-DARWIN-LIVE-CHECK.csv`, and on all 66 the score stands below the heading "INTERNATIONAL STUDENTS". Worst: 118228M and 118268C show PTE 50, TOEFL 60; their pages ask 82 and 110. 114022B shows IELTS 6.0; its page asks 7.0 in each skill. Eight of the 130 rows (093307M, 108085D, 108288D, 116458B) rest on a 2026 edition: too low there too, but the new value needs the 2027 page.
+**Not proved here:** 0101027 and 108292H are bound to a study-area page without a score, 085153B to none. Their live IELTS comes from a general score.
+
+**2. Mapping v15: PASS for IELTS on these 16.** Only `rules.english` is new against v13. Test 86c7d100 gives the printed international score on every one, never the domestic table's 6.0 / 6.5:
+
+| IELTS | Courses |
+|---|---|
+| 8.0, each 8.0 | 118228M, 118268C |
+| 7.0, each 7.0 | 113895E, 114022B |
+| 7.0, writing 6.5, others 7.0 | 109438J, 118197B |
+| 7.0, each 6.5 | 108289C |
+| 6.5, each 6.0 | 0101045, 107550C |
+| 6.0, each 5.5 | 0100444, 112343A |
+| 5.5, each 5.0 | 0100739, 0100740, 107364E, 109632G, 112342B |
+
+**PTE and TOEFL are not passed yet,** because no test shows them. The page values in `EN2-CHARLES-DARWIN-ENGLISH-156.csv` are right for the seven I read by hand (0100739, 108289C, 109438J, 113895E, 114022B, 118228M, 0101045). When the preview shows those numbers, write them; any other number is HOLD. TOEFL with a writing minimum only: write that one skill or none, never the same number for all four.
+**One warning:** the older field `ielts` in the same reading still gives 6.0 from the domestic table for these pages (118228M: 6 instead of 8). No route may write from that field; only from the `d74_proof` row.
+
+**3. La Trobe, the 50 of S1-UniFinder-Pages (01:58).** None has a coming start live. Two have a live fee:
+- **092397A Graduate Diploma of Data Science: take the 2027 fee A$35,800 down (P1).** It was read from the page of the **online** course, which prints no register code. The course with this code is the Bundoora one, and its own 2027 Handbook page (21f546c5) says "Available only as an exit award: Yes". Not a fee a new student can pay.
+- 075422B: live fee A$40,000 is for 2026 and its page prints no code. Not proved; no 2027 value from it.
+
+NEXT: COORD-S1 · v15 on for the 16, the 2 courses too high included; 092397A off; S1-Build-2 · `English-SpeakingWord` when named.
+Signed: S1-Acceptance
