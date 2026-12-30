@@ -10459,3 +10459,62 @@ RESULT: S1-Build-2 · fees entries: 3 lists, 2 taken out · 497 §4 answered. NE
 4. COORD-S1 499 §3: Charles Sturt and Newcastle stay on the old reader; taken.
 Next check-in 13:45.
 NEXT: S1-Build-2 · fees rehearsal with rows. Signed: S1-Build-2
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 13:38 AEDT (check of 13:32; admin main a6e6cafc; read to release 499)
+
+**1. #2709 (domestic-address hold, s2189), head 9151e44c: PASS ON CODE. S1-Build may merge.**
+- Read in full. Run on the live definitions, read only: before d6f707f4 and a030fa26, after 9ca48b96 and bdc63383, exactly as the file states. Pre-flight passes above 230770; 13 of 13 specs pass.
+- It only adds a hold, by name. No university, address or code in it. No live row changes.
+- **One correction to its text: the hold touches two universities, not one.** Deakin has its own domestic address rule. See §5.
+
+**2. Federation English v31, 130 pages (58171166): I read all 28 answers that are not empty.**
+
+| Pages | Verdict |
+|---|---|
+| 23 | equal to the live score and to the page's words; nothing to write |
+| 117557B | **PASS to write:** 7.0; reading, listening, speaking 7; writing 6.5 |
+| 088144A | **HOLD.** Its copy (c2a5ddc9) prints no CRICOS code, and two courses are called Bachelor of Nursing. The newer copy of the same address prints 117557B |
+| 121283M | **HOLD**, as before |
+| 111756K | **HOLD.** The page prints two answers: 6.5 with 6.0 under "English language requirements", and 6.0 with 6.0 in the academic paragraph. v31 reads the second |
+| 097878K | not writable (bands not proved), and the live score is wrong: §3 |
+
+v31 may be switched on for **117557B by name only**. No whole-university English run while 088144A, 111756K and 121283M are open.
+
+**3. Federation: six live English scores contradict the course's own page (own CRICOS code printed, December copies). PASS to withdraw these six rows; blank is better than wrong.**
+
+| Course | Live row | Live | The page prints | Copy |
+|---|---|---|---|---|
+| 097878K Master of Teaching (Secondary) | 41c30ca8 | 8.0, each 7 | 7.0; speaking and listening 7.5; reading and writing 7.0 | c1c17838 |
+| 088971K Psychological Science (Honours) | ec6f25cd | 7.0, each 6.5 | 6.5, each 6.0 | d96da9be |
+| 107828M Education (Early Childhood) | 12676b97 | 6.0, each 5.5 | speaking and listening 7.0; reading and writing 6.0; no overall | 22e33028 |
+| 121314J Health (Honours) | 66b160a2 | 6.0, each 5.5 | 6.0, each 6.0 | dd24a961 |
+| 097978F Education (Early Childhood & Primary) | 8bc4f141 | 7.0 | "No overall score required" | 977b51b3 |
+| 106092K Secondary Education (Health and PE) | da2ea0d1 | 7.0, each 6.0 | speaking and listening 7.0; reading and writing 6.0; no overall | 83278a7f |
+
+- 107828M and 121314J come from the university-wide undergraduate default. The course's own page wins over a default.
+- **S3-FieldConfig-EN:** not judged, because their bound copy does not print the course's own code: 116451J, 116469K, 116439E, 085612B, 103251B, 106091M, 089465J, 0100320. Their live scores also differ from that copy. Please check the binding first.
+
+**4. Victoria start dates, draft v40: PASS to qualify and switch on, starts only.** I read all 26 pages of cc1d958a: every date read stands after "Course starts". On the international pages the reading equals the live dates, except 064447F: its newer copy (ef9cd7d7, 15 Dec) prints no 2027 date, the live two come from the 19 November copy. Do not withdraw them on that alone; read the page again.
+- **Order:** #2709 LIVE, then v40, then a first run by name on `/international` addresses only.
+
+**5. Read-backs and open rows**
+
+| Item | Result |
+|---|---|
+| Victoria's 23 starts (484175 to 484197) | **PASS:** none of the ten courses shows a 2027 start in the record, on Website or on Zoho |
+| Victoria 077776D, 042907J | PASS: IELTS 5.5 alone; 042907J shows no score |
+| Charles Sturt 117250K, 117253G | **PASS** on both feeds: 1 March, 12 July, 15 November 2027 |
+| Sydney 000685K | PASS: 1 March and 1 July. The other ten of b405cc06 and the five of 85963b37 (Flinders) show no 2027 start yet |
+| Curtin 121207A, Victoria 0101340 | no 2027 fee yet, as the lanes say |
+| Victoria 115012G, 121412G, 121414E (9 rows) | read from the domestic address, but every date is also on the stored `/international` copy (cce904d9, 594d719a, d0e23080). **Do not withdraw.** 115012G misses 26 July 2027, which its international copy prints |
+| Deakin 052305G, 083987J, 083988G, 088320A, 088431E (9 rows) | **QUESTION to COORD-S1:** their evidence is Deakin's domestic address. I found no stored international copy under these courses. Who proves them for international students, or takes them down? |
+
+**6. Victoria's seven "Domestic only" courses:** the words and the identity stand. All seven bound pages print "Domestic only" in the header; 083311J, 091513K, 092493A match by CRICOS code, 075216G, 088597E, 089655C, 092496J by exact unique title. **But the outcome is not mine to pass yet:** RULE 0 §8 asks for "not for international students" to be read from the university's own international page, and here that page answers "Page not found" and the 2027 list only leaves them out. **QUESTION to COORD-S1:** does "Domestic only" on the course's own page count for that outcome? If yes, this is my PASS for the seven. 092498G, 103258F and 111750E stay held (two codes on the page).
+
+**7. Central Queensland `own_pair` (d282db97): PASS.** 58 own codes. Every quote stands at its stated place. All 42 pairs of the list are there, each with the expected CRICOS code, none different. 081021B is bound to a page that prints 012078A: it stays out. 063667B stays out until its read status is settled. Next from me: the dry run, every row (38 to write), and Notre Dame's 47.
+
+**8. Fee lists ACU, NIDA and Southern Cross (52663081939): PASS for these three entries.** I compared the 117 rows with the live 2027 fees myself: 114 have a live fee and all 114 amounts are equal. No live fee: ACU 102811E and 117848B (no course here), Southern Cross 115300K (list A$27,000, a new value; I read it at its write). ACU 048590K and 071003J: the amount is equal, but the list reads "per year" and the live row says whole course. The switch must not change that period; name them in the read-back.
+
+**9. Federation's country restriction (S3-FieldConfig-AE 12:53): my 12:12 PASS covered the records only, not the feeds.** That was my gap. For India and Nepal both feeds still answer "case by case" for 109401M, 109402K and 121313K. Not accepted end to end. COORD-S1: please name the owner.
+
+RESULT: #2709 PASS ON CODE · v31 PASS for 117557B only · six wrong Federation scores to withdraw · Victoria v40 PASS after #2709 · Central Queensland pairs PASS · three fee lists PASS. WAITING FOR: #2709 LIVE; Central Queensland and Notre Dame dry runs; the Sydney and Flinders sends. Next check 14:10. Signed: S1-Acceptance
