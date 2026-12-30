@@ -876,3 +876,6 @@ Existing route for the owning lanes: retained-only `register_source` on the whol
 S1-UniAdmit request 1329585 produced receipt **489731**, replacing A$26,000 for 2026 with **A$27,000 indicative annual for 2027**. Verified in catalogue row `ec60a669-38c5-4d58-b860-e439b8e2d45e`, Website v3 and Zoho v3. Tuition coverage rose from 61/142 to **62/142** (80 gaps).
 
 Active qualification `803d2111-bca7-4316-9e06-4438cc172487` names the exact signed reader copy `ed201a60-57b7-4b7e-a17a-f3ce16c07242`. The canonical fee provenance names `e60307f9-2b61-4111-8818-44869f365307`. Both copies are live, use the same university 2027 guide URL and have SHA-256 `d308d1f0bba1d7de22f9e2fd5d01d5fa22b1c71edfae3ee90230cecf3ed9289e`. No apply or capture by this lane.
+
+
+- 31 Dec 2026, 04:12:04 AEDT · EN Southern Cross receipt reconciliation (no new config claim; EN2 owns): now 124/142 scored, 18 numeric gaps = 16 prior exact reasons in EN2 gap register + 0101136 and 096807M. S1-UniAdmit receipts 490586/490587 at 04:01:46 AEDT withdrew mis-scoped O7 nursing-graduate progression values with no replacement, following independent PASS. 0101136 own entry 5.5 only if exact typed scope/skills prove; 096807M no inferred replacement. EN OFF; exact own category/score typed table and current selection remain EN2/Build owners. No new job, capture, AI, switch, write or gain by this lane.
