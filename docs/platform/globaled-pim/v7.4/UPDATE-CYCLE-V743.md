@@ -46,11 +46,11 @@ Times are settings on Settings › Pipeline settings, never code. Proposed start
 ## 5. The pieces
 | # | Piece | Gap it closes (simulation step) | Owner | READY | State |
 |---|---|---|---|---|---|
-| 1 | `Fees-ShowYearInForce` | 6 | S1-Build-2 | Thu 18:00 | named |
-| 2 | `Admit-ReplaceChangedEnglishAndEntry` | 9 | S1-Build-3 | Thu 18:00 | named |
-| 3 | `Scholarship-SeriesAcrossYears`, with taking closed awards off **by a named list of ids** | 10, 11 | S1-Build-3 | Thu 21:00 | named |
-| 4 | `Cycle-UpdateAllFields`: steps 1 to 5 over the existing cycle, Admit now steps and settings | 2, 3 | S1-Build-2 (steps 1 to 3), S1-Build-3 (steps 4 and 5) | Fri 18:00 | named; ships **off** |
-| 5 | New reader's proof accepted, so the old database proof can go | 4 | S1-Build with S1-Acceptance | before 16 January | question open |
+| 1 | `Fees-ShowYearInForce` | 6 | S1-Build-2 | Thu 18:00 | #2722, code passed 20:50; live Thu 22:00 |
+| 2 | `Admit-ReplaceChangedEnglishAndEntry` | 9 | S1-Build-3 | Thu 18:00 | #2721, code passed 20:48; live Thu 22:00 |
+| 3 | `Scholarship-SeriesAcrossYears`, with taking closed awards off **by a named list of ids** | 10, 11 | S1-Build-3 | Thu 21:00 | #2723, code passed 21:06; live Fri 12:00 |
+| 4 | `Cycle-UpdateAllFields`: steps 1 to 5 over the existing cycle, Admit now steps and settings | 2, 3 | S1-Build-2 (steps 1 to 3), S1-Build-3 (steps 4 and 5) | Fri 18:00 | #2725 on hold for one fix, #2724 waits for the joint test; ships **off** |
+| 5 | New reader's proof accepted, so the old database proof can go | 4 | S1-Build with S1-Acceptance | answer Mon 4 Jan 12:00 | question open |
 
 **None goes before the 41 test cases or the 01:00 fees switch.**
 
