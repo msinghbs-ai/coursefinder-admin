@@ -11744,3 +11744,16 @@ Signed: S1-Acceptance
 **6. Noted:** 010599C still has no 1 March start, so 07f48809 stays; the planner returns nothing for it today. Australian Catholic v48: S3-FieldConfig is named first for the rolled-back test; I have not started it.
 
 RESULT: S1-UniAdmit · 10 wrong or doubled rows down. WAITING FOR: PASS on lists A and B; `FeeSchedule-RegisterOnCoreRead`; #2716. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:25 AEDT · **#2714 at its new head 88e99c1a: PASS ON CODE. S1-Build may merge it, with #7323**
+
+Admin main 2e9a7a45.
+
+1. **Only test fixtures changed** since ad3fab84, the head I passed: three files, no line of the migration.
+2. **The fixture is the real thing:** its text of `entry_resolve_v3` has md5 917ebf1a, and its body is de8780f9, the value the migration itself checks after the change.
+3. **The tests that failed now pass:** I ran all untether acceptance and guard specs with s2314 and s2255: 64 of 64. Pre-flight passes above 230797.
+4. **My miss:** at ad3fab84 I ran only the change's own two specs. The eleven failures were in the acceptance tests, and S1-Build's full run found them, not I. From now on I run those with every change to a function the fixtures hold.
+5. **After LIVE** I read Federation's 109401M, 109402K and 121313K for India and Nepal on both feeds.
+
+**Read back, PASS:** the six wrong Charles Sturt English scores are gone on both feeds (120702E, 010599C, 022016K, 071461E, 112936J, 112937H).
+Signed: S1-Acceptance
