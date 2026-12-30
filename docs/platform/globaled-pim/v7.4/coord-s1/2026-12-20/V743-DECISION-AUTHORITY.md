@@ -694,3 +694,6 @@ Asked in the message before it, 23:18: "Do you approve the daily update start fo
 
 Not read into it: the protected settings, which only his own sign-in can save (provider types; Masters Extended session fee; certificate III band); deletions on 16 January, which are asked again with the list; questions other chats asked him; the frozen API; screens.
 Signed: COORD-S1
+
+## COORD-S1, 31 Dec 2026, 01:21 AEDT, general engine fixes named (Platform Admin, 26 December, item 2)
+**`EntryClause-OfferingFromPage`**, **`Entry-ClauseSecondSection`**, **`EntryResolve-LevelEquivalentLength`**. Database only; no screen, frozen API, deletion, privacy or security change. The first changes how the offering is proved: S1-Acceptance reads it with 059611G as the counter-case. Delegated link decisions at La Trobe, seven, accept, rule 1: receipts 488607 to 488613. Release 554.

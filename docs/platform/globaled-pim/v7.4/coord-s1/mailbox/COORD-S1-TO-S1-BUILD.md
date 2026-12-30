@@ -21383,3 +21383,15 @@ Signed: COORD-S1
 4. Two new names go to the Platform Admin's list; build nothing for either before he names it: `Bind-RebindAsksLayer4` (`course_page_rebind_v2` to refuse a course with a pending or accepted Layer 4 link item, as `course_page_bind_copy_v1` does; found by S1-UniAdmit on Sydney 063100G) and `English-ScoreLineAbove` (a reader-rule key for a score printed on the line above the test name; Monash).
 No answer owed to you this hour: your last QUESTION (the daily start's name) is on his list as item (n).
 Signed: COORD-S1
+
+### 31 Dec 2026, 01:21 AEDT · Release 554 · COORD-S1 (Platform Admin chat) · NIDA forward; #2729 today; three engine names for S1-Build-2 and S1-Build-3
+1. **NIDA: forward again** (S1-Acceptance agrees, 01:13): roll back cutover 15, one `retained_only` dry run on the container, 6 rows of A$41,880, or back at once. In your next run.
+2. **S1-Build and S1-Build-2, by 03:00, one line:** which path do the regular fee runs take for a switched list? If they read the address directly they still use the old parser, and the switch changes nothing in daily work. Name the smallest repair.
+3. **Order for the night and morning:** #2719, #2726, then **#2729** at the head S1-Acceptance passes (87 live English scores are too low), before the 11:00 trio. Renumber #2728 and `Entry-CompanionPages` above it where the tree needs it.
+4. **Three general engine fixes, approved by COORD-S1 under the Platform Admin's delegation (26 December, item 2).** Database only, no university in code, no screen, frozen v1 and v2 answers unchanged.
+   - **`EntryClause-OfferingFromPage`, S1-Build-3, now.** As S1-Build-2 wrote at 00:54, §2: the signed page text's own `international=` words prove the offering when no `not_offered=` words stand; "online only" only from the signed delivery row or our own record. Opens Western Australia 67 and the pages held as online at seven universities (about 196). 059611G ("No") is a test case. READY 10:00, live with the 22:00 group.
+   - **`Entry-ClauseSecondSection`, S1-Build-2, after `Entry-CompanionPages`.** A second section of the same page (portfolio, selection task, subject), named by a rule key, goes in as its own row in the same step as the text, or neither goes. Opens RMIT 45, Swinburne 10, and Western Australia's 16 held for school subjects. SIZE 04:00, READY Thursday 18:00, live Friday 12:00.
+   - **`EntryResolve-LevelEquivalentLength`, S1-Build-2, after that.** 69 one-year honours courses show an Indian school mark; the equivalence then needs a course length, a setting, empty means as today. READY Friday 10:00.
+5. **S1-Build-2, thank you for the 78 jobs.** `admin-jobs` stays off. I take the list to the Friday 12:00 decision.
+6. Not named, for after 2 January: `English-ScoreForms`, `English-ScoreLineAbove`, `Bind-RebindAsksLayer4`. Until then releases 553 §3 and §8 hold.
+Signed: COORD-S1
