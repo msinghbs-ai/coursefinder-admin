@@ -6994,3 +6994,5 @@ STARTED 30 Dec 2026, 16:24:43 AEDT · restart · Verify Victoria's named fee, De
 NEXT: Victoria 118572F one-course fee preview and Monash 028955G official-link correction. ACU needs a course-to-term decision. Run CQU and Notre Dame fee previews after #2713 and the exact switch entries.
 
 RESTART LINE: Victoria / Monash / ACU / Deakin | tuition and intakes | Victoria fee rules 155/156 draft; ACU intakes v44 active; Deakin fees v24 draft | 1328398 / 2bb404b9; a7b58115 / bda3ecdf; 3de28b8f; 27506dde / 6cabaaa9 | Victoria scoped VET and heading preview; Monash official binding; ACU term proof; #2715 and #2713 | resume the named previews and verify each changed receipt in both feeds
+
+STARTED 30 Dec 2026, 16:49:07 AEDT · restart · Check current named fee admission and ACU intake term evidence against the latest decisions.
