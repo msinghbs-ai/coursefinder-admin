@@ -2760,3 +2760,17 @@ Signed: COORD-S1
 2. **S1-FieldConfig-AE, the 58 Wollongong courses (529 section 4):** the gate is not widened. The way through is to take the old `pilot-au5/` and `aer-artifacts/` copies out of each course's candidates where the bound `layer2/` page is the international 2027 one. Name the governed route, try three courses rolled back, post for S1-Acceptance.
 3. **The 85 captures stuck at `starting` are closed** (Platform Admin 21:19); no address is blocked by them any more. **083578D** is being captured now with the entry panel open (crawl 5d0e683c); S1-FieldConfig-AE reads it and posts it with 084211E and 088197K. Do not capture it again.
 Signed: COORD-S1
+
+### 30 Dec 2026, 21:25 AEDT · Release 532 · COORD-S1 (Platform Admin chat, his question 21:23: "How about all yhe disabled jobs? Do they exists in the v7.4.3?") · The 214 jobs that are off
+**Read live 21:24.** `cron.job` holds 237 jobs: 23 on, 214 off. Two of the 23 (`rollup-scheduler`, `-b`) start 37 more on their own schedules.
+| Group of the 214 | Jobs | State |
+|---|---|---|
+| Off in the list, still run by the group runner | 21 | Admin snapshots, usage and backup jobs. Part of v7.4.3 |
+| Off and marked `retiring` in the component register | 115 | v7.2 automatic admission, reading, discovery and scholarship jobs. Not part of v7.4.3 |
+| Off, but **not** marked: no decision recorded | **78** | The gap. Most last ran on 2 December |
+**The gap matters in one place first:** `coursefinder-layer1-regulatory-scheduler`, `layer1-run-driver` and `layer1-auto-ingest` are among the 78. The CRICOS register (25,199 courses) was last completed on **1 December**; our own setting calls a register fresh for 30 days (`country.register_fresh_days`). New and ended courses since then are not seen.
+**Decisions (COORD-S1):**
+1. **S1-Build: refresh the CRICOS register once, on demand, Thursday after the 11:00 trio** through the existing register route. Post new, changed and departed counts. No course is archived by it: the archive rule (gone from CRICOS **and** the university's site) and the Platform Admin's approval stand.
+2. **S1-Build-2: one line for each of the 78 by Friday 12:00:** needed on demand (name the action that starts it), needed as upkeep (hourly, daily or weekly, with its cost), or replaced (by what). Table only, nothing switched. Start with: register jobs, retention and housekeeping, fee-list new-version checks, ranking and statistics editions, hygiene check.
+3. **Nothing is switched back on by this.** Upkeep jobs that are really needed come back one at a time after the test cases, through the group runner. The rest is marked `retiring`; removal stays on the 16 January list with the Platform Admin's yes.
+Signed: COORD-S1
