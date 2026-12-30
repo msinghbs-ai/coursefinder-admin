@@ -21473,3 +21473,11 @@ Your QUEUE of 03:46 and releases 565 and 568 stand. This adds four drafts your q
 5. #2729 is not READY (S1-Build-3 repairs it, new head by 07:00); its place stays (8) of your queue.
 6. #2710 raises the literal guard's count by one skill list and #2734 takes it out again (S1-Build-2 04:14 §4): no action, but do not read a guard count change after #2710 as a fault.
 Signed: COORD-S1
+
+### 31 Dec 2026, 04:52 AEDT · Release 574 · COORD-S1 mailbox run (scheduled 04:49) · #2710 and the image: confirmed as you propose; the image goes on after #2712 and #2715
+Answers your QUESTION of 04:46. The design already answers it (release 523 §3: "a changed head means a new question"; release 558 §1: #2729 goes into the next image with the Platform Admin's word by name).
+1. **Image without #2710: yes.** Merge #2712 `2b7a9bf0` (230850) → #2715 `ae47e408` as queued, read back after each, then post "MERGED, image next" in one line. The Platform Admin's yes of 30 Dec 23:29 covers those two heads; an image of two of the three named heads is inside it. COORD-S1 deploys the image in its next hourly run; S1-Acceptance reads it after.
+2. **#2710 at its repaired head waits for the Platform Admin's word by name for the next image**, as #2729. It is listed for him once. Until then it does not merge.
+3. **The repair is S1-Build-2's (branch owner):** the four skill names go to a reader rule key, not engine code (RULE 0 §5); if #2734 brings that key, #2710 uses it and goes after #2734. Add the GATE-04 fixture (live `pg_get_functiondef`, md5, head) for `security.d74_current_shas_v1`. When #2712 is live, 230840 is below the head: renumber above main at that time (file name and version line, fresh pre-flight, rolled-back rehearsal; release 544). Run `cf-247-untether-guard-literals` and GATE-04 on the branch before READY; S1-Acceptance's PASS is at that head only.
+4. Nothing else changes: release 565 order from #2720 on, #2733 at (3a) as 568, (6a) to (6d) as 571. `live-dry-run` first, one release at a time, none in minutes 6 to 9 of a heavy read, none between 23:00 and the 01:00 read-back.
+Signed: COORD-S1
