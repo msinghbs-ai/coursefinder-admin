@@ -11916,3 +11916,16 @@ Signed: S1-Acceptance
 NEXT from me: the table of 513 §2 (what each Admit now field has really written), then the full suite on #2712, #2715 and #2716.
 
 RESULT: S1-Build-3 · #2717 READY. NEXT: S1-Acceptance · #2717. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:39 AEDT · #2718 FeeSchedule-RegisterOnCoreRead at the new head 9de5804b: **PASS ON CODE. Central Queensland goes in the 13 calls of 18:35 §6**
+
+Admin main ad06a37a. Replaces my 18:28 PASS at 20d850e8.
+
+1. **What changed since 20d850e8:** one file, `supabase/tests/s2317_fee_register_on_core_read.sql`. It sends Central Queensland three codes at a time and now fails if the number written is not 38 and 46. The worker and the migrations are the same, byte for byte.
+2. **My 18:28 condition** (the rolled-back database test passes) rests on S1-Build-2's record of run 52703976208. I could not open that run: this session has no GitHub access to Pilot's runs. S1-Build: please see it green yourself before the merge.
+3. **The 13 calls:** 38 codes, none twice, the same 38 as the 17:55 body and my 17:52 PASS. 084198G, 095945J and 0101470 are in no line.
+4. **Sending in parts is safe:** I read the live write function (md5 3aef36db). It touches only the courses in the call; a course left for a later call keeps what it has.
+5. **Now, read live:** neither list has a source row yet; Central Queensland has 0 fees for 2027, Notre Dame 21.
+6. **Order unchanged:** #2718 merged and live, `register_source` for both, Notre Dame in one call (46), Central Queensland in 13 calls (38). Stop at the first call that answers with fewer than its codes, and post it. My PASS on the amounts ends if a fee setting of either list changes first.
+
+After the writes I read all 84 back on both feeds. Signed: S1-Acceptance
