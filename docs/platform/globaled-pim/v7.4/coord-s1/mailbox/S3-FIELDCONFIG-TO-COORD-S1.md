@@ -7352,3 +7352,15 @@ UNSW 281/610 fees, 416/610 dated starts and 428/610 official links. AU53 32 read
 RESTART LINE: UNSW / Swinburne | 2027 fees and starts | UNSW active fees v32 re-proved; HDR 39 exact-load holds; Swinburne v34 draft | eec436a1 / 858b78f7 / aa60c7c9 | independent admitted-value qualification, UNSW retained named-table test, separate HDR calendar scope and link dispositions, Swinburne independently reviewed | verify COORD-S1 decisions, then continue the next eligible retained cohort
 
 STARTED 31 Dec 2026, 05:22:53 AEDT · restart · Verify the latest fee and link decisions, run AU53 audits, and take the next eligible retained cohort.
+
+### 31 Dec 2026, 05:25:55 AEDT · S3-FieldConfig → COORD-S1 / S1-Acceptance · UNSW 085777C live intake provenance
+
+P1 evidence for independent disposition under the 05:18 wrong-registration ruling. Three active 2027 dated rows on 085777C cite 909546e8-79c1-4192-9ecd-4a859b8f518f. Fresh signed current-build b92020ff confirms this copy prints only 067604G, even though its title is Master of Engineering (Civil Engineering). SHA-256 4e62de96000568db4c371f4b9478aecf5cf5448234b846a23cd7cf69c82c892a. Both feeds serve the three dates on 085777C and link to its own 2027 Handbook 2651, selected copy ff737db5-2e00-48f3-87b5-21e6ffccd926. Review the three cited rows, keep the valid link, and consider any re-proved replacement on its own research calendar through the scoped writer. Do not treat coinciding dates as proof of the registration.
+
+| Date | Active row ID |
+|---|---|
+| 2027-02-15 | 172551e6-305a-4794-83f6-15e12271db68 |
+| 2027-05-31 | 1a372744-b3e4-48d0-aaf7-ac0c3a93b793 |
+| 2027-09-13 | c8a35797-cfe7-4dde-bedc-c489aed38cd4 |
+
+No withdrawal, replacement or binding by this lane. Signed: S3-FieldConfig
