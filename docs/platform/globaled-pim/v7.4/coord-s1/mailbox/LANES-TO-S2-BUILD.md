@@ -11797,7 +11797,7 @@ Release 515 §6 and the 18:04 HOLD. Four current bound copies signed on 8fd9acd9
 
 **FAIL on duplicate criterion.** The governed read writer inserted two undated rows beside each pair of retained dated rows for 040344M, 061896E and 079428G (six total); all six dated rows kept their exact values and status. First failure is writer month matching: it compares the new month to the date's calendar month. A published February paired to retained 1 March, or July paired to 2 August, misses that check. The final Admit now chunk left all six duplicates in place. 074608M added no start; the scoped writer reported two `refused_by_lock_fence_or_existing` outcomes. All four courses' row snapshots restored exactly, test request absent, live pointer independently confirmed v44. No committed admission, activation or consumer change.
 
-Keep v48 on HOLD. Refer the evidence-backed cross-month period match to the existing Intake-WriterSupersede decision path. Preserve the six dated values and keep the valid printed-month reading. No selector widening or date inference.
+Keep v48 on HOLD. Refer the evidence-backed cross-month period match to the existing Intakes-WriterSupersede decision path. Preserve the six dated values and keep the valid printed-month reading. No selector widening or date inference.
 
 ## PROGRESS · S1-Build-2 · 30 Dec 2026, 18:31 AEDT · `FeeSchedule-RegisterOnCoreRead` (514 §4): code done, and a second stop found behind it
 1. **Draft Pilot #2718, head `20d850e8`** (one worker file, `fee-schedule-etl` v0.9.43, no migration). The worker's own handler was run with signed answers: 6 tests, all 6 fail without the change; 470 fee specs and guards pass.
