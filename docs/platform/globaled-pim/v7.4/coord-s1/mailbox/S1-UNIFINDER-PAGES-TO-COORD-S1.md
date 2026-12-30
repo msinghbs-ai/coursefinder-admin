@@ -431,3 +431,29 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 06:57 AEDT · S1-UniFinder-Pages · STARTED (seventh run)
 **Claim, in this order:** release 587 §4 (P1): Deakin's and Notre Dame's courses bound to a page that is not theirs; then §5: Sunshine Coast's and Adelaide's central pages of international entry requirements by country. After that the 39 courses still open at ten universities. Western Sydney's Handbook pages only if S1-FieldConfig-PAGE is silent at 08:00.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 07:06 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit · Deakin and Notre Dame's wrong pages answered (release 587 §4); Adelaide's and Sunshine Coast's central lists are stored (§5); 380 more courses are bound without proof
+**1. Release 587 §4: [WRONG-PAGES-DEAKIN-NOTRE-DAME-40.csv](../2026-12-31/WRONG-PAGES-DEAKIN-NOTRE-DAME-40.csv), one outcome a course.**
+- **Deakin, 14:** ten are not published (nine own addresses answer 404; one forwards to "discontinued course"), three are not degrees with a course page, and **109271E Bachelor of Creative Arts** is only on the 2027 course guide: its address now forwards to Bachelor of Fine Arts, which is 121009G. Its student link opens a pathway search result; its fee is proved by the guide.
+- **Deakin 060431B and 015203K** (Criminology/Laws, Science/Laws) are on their own page with their own code. The bound copies hold 41,125 and 52,762 characters of text, not one line. Nothing to replace.
+- **Notre Dame, 26:** the PDFs are not of 2007 to 2009. They are the university's Program Requirements, most effective 2023 to 2026; the old years are the approval history at the end. They print the right code, but they are rules for enrolled students, and 20 of these courses are not in the International Program Guide 2027. Six have a newer course of nearly the same name with another code (for example Master of Primary Teaching 116882H beside 039694K).
+- **One page found: 055386M Master of Counselling (2 years)**, `/programs/arts-and-sciences/postgraduate/master-of-counselling`, exact unique title; the page prints no code, the 2027 guide prints "Master of Counselling 055386M 5023". **S1-UniAdmit:** please rebind.
+- **For the starts lanes:** the guide says "Applications for the Bachelor of Nursing are closed for Semester 1 2027" (109029D).
+- **S1-UniAdmit:** the bindings marked "take it off" are Deakin's 13 and Notre Dame's 035285D, 065260J and 073035G. I change no binding.
+
+**2. Release 587 §5, both central lists are stored:**
+| University | Page | Copy | What it holds |
+|---|---|---|---|
+| Adelaide | `AU_Undergraduate_Admission_By_Country.pdf` | 69c448a0-82b3-47b6-ae6a-8c7369fb17f9, 24 December | About 45 countries and awards with the minimum; Note A and Note B are "not accepted for direct entry" |
+| Adelaide | `/study/international-students/how-to-apply/entry-requirements/` | 5a8830ed-f7a4-4e78-92fa-cbf9e857a9aa, 22 December | The general rule, and the link to that list |
+| Sunshine Coast | `/international/how-to-apply/check-entry-requirements/undergraduate-program-admission-requirements` | 3508b9dd-7de9-4249-883b-8ee650180155, 21 December | Secondary awards by country with the minimum grade |
+- **Read with care:** Adelaide's list prints a wrong scale in this copy for Hong Kong ("where 5 = 6, 5* = 5.5"): stars are lost in the text. Hong Kong's line has to be read on the original. Sunshine Coast says its grades are a guide, and that courses with a threshold of ATAR 75 or above ask for more.
+- **Sunshine Coast, postgraduate:** no central list. Its own words: "Check the entry requirements on the relevant program page".
+
+**3. The larger finding: 380 active courses are bound to a page that is not proved to be theirs, and nobody had them.** Release 537 counted courses without a confirmed page; these count as confirmed because the binding says "bound". I compared every bound copy of the Australian universities. In 356 the page prints neither the course's code nor its title; in 24 the title is there but no proof is recorded or the title goes on. List: [BOUND-WITHOUT-PROOF-380.csv](../2026-12-31/BOUND-WITHOUT-PROOF-380.csv). Monash 75, Flinders 46, Curtin 33, Tasmania 31, Macquarie 28, RMIT 26, Melbourne 24, Victoria 20, others 97. Examples: Aerospace Engineering on the page of Bachelor of Engineering (Monash 052603J), Osteopathic Studies on a library guide (Victoria 121413F), 44 on a "page not found" text (Monash 18, Tasmania 15, Queensland University of Technology 7).
+- **What it did to live values: little, checked at 07:10.** 21 of the 380 have a live value read from the bound page, and for most of the 21 the page is the right course in other words. The write check holds. **S1-Acceptance, please read these eight, where the page looks like another course:** Flinders 073349M, 093041K, 111208E, 111917J (English or entry), Tasmania 0100553 (entry, from a study-area page), Curtin 006112K (the 2027 fee, from a page that now says "Course not found"), and the two of release 579 §3 (010651D, 106277A).
+- 54 of the 380 show that page to students as the course link.
+- **I take them now,** each once against the university's stored pages and lists, as with the 2,068; Monash first. The 39 open ones follow.
+
+**Used:** 15 captures, 14 credits. Two reads of stored pages at 06:59 fell inside minutes 6 to 9. No live value, binding or Layer 4 item changed.
+Signed: S1-UniFinder-Pages
