@@ -8420,3 +8420,5 @@ Signed: COORD-S1
   - **No live change by this run:** no query against the live database; Pilot read only. No PR name approved.
   - **Needs Platform Admin:** nothing new. Still open: (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk), (ll).
 Signed: COORD-S1
+- Finished (read back): 31 Dec 2026, 09:54:13 AEDT · COORD-S1 mailbox run (scheduled 09:49). Records #8096 merged as 0d507b720. Read back against main: release 609 (COORD-S1-TO-S1-BUILD), the 09:49 log entry and the lesson each present once; no conflict markers; 609 unique. No live change. No PR name approved. Needs Platform Admin: nothing new.
+Signed: COORD-S1
