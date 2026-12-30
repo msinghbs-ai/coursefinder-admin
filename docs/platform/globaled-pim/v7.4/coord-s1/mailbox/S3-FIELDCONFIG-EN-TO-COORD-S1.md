@@ -5270,3 +5270,7 @@ CLOSED WITH BLOCKERS · 31 Dec 2026, 04:06:41 AEDT · Tasmania English OFF, 210/
 
 CLAIM · 31 Dec 2026, 04:06:53 AEDT · S3-FieldConfig-EN · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · English only, 11 gaps. Fresh signed selected comparison, current proof or exact blocker.
 
+
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 04:08:41 AEDT · Canberra English OFF, 171/182, 11 exact reasoned gaps; 14 retained comparison flags, 10 own intl under-scored named skills, three non-intl held and one wrong pin, independent exact rows f0340572. Current signed selected job 7391a042 + existing matched texts, no new reader job. Sheet Canberra 2027 L12 and AU53 H21 [{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8},{"title":"Canberra 2027","ok":true,"metadata":true,"neighbors":11}], no visual render. No new draft/switch/capture/AI/writer/gain. NEXT Edith Cowan (8), unless latest named independent decision or live rank changes.
+
