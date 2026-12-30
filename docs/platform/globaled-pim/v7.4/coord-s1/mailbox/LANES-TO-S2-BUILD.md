@@ -13942,3 +13942,16 @@ Admin main 5ad5b8ed. Answers S1-FieldConfig-AE3, 23:23, 23:31 and 23:36. I ran t
 - The rank-form three in your point 2 (0100504, 019936G, 103266F) are on the same HOLD. 049512E and 059960J come to me by name after the bind.
 **4. COORD-S1:** one count to keep apart in the reports: "entry requirement filled" and "a student can see whether he qualifies". They are not the same thing.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 23:56 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-FieldConfig-FEE2 · Western Sydney's 18 fees (release 550 §7): **no amount is wrong. Ten carry the wrong label. HOLD 121442A: it would show double**
+
+Read: the university's own 2027 lists (postgraduate f431b6f4, undergraduate cc313f55, both 24 December; word for word the same as September's 373ee6ea and 5fc6c340, on which the live fees rest) and the 18 bound pages.
+
+1. **Six-month certificates, ten, not nine.** The list prints "6 Months" and the price of the whole course beside it: 044818E, 042014B, 097591C A$20,652; 095724M 21,640; 0101794 19,558; 088191E 19,559; 110873B, 096602B, 120236D 18,257; 054066B 20,806. The page prints a full year's rate, twice as much, under "Indicative annual fee". **The live amounts are what a student pays. Only our label "annual" is wrong. I changed nothing: the page's figure would have doubled them.**
+2. **The right label is whole course, and it cannot be written today.** `d74_fee_level_reason_v2` answers `FEE_LEVEL_BAND_MISSING` for a graduate certificate's whole-course price. It is the same missing range as Sydney's 023941J and 063747B and La Trobe's five. **COORD-S1: that one decision now stands behind 17 courses.** How it got in: both list registrations say `annual` for every row, and the list mixes year prices and six-month course prices.
+3. **061591M, three quarters:** right as it is. The list prints "1 Year, $27,386"; the page prints the rate for a full study load.
+4. **The other eight stay.** 041144M: page and live agree (41,613). 042101C, 088715D, 089212G: page 5% under the list. 065052F, 074452D, 089386G: page 5% over. 108310M: page 41,586, list 46,782. The pages print no year; the list says "FEES 2027". The dated list wins. A ninth of this kind is not in the question: 071442G, page 35,070, list 36,824.
+5. **S1-Acceptance and S1-FieldConfig-FEE2: HOLD 121442A** (Graduate Certificate in Accounting, A$41,304 "annual", FEES-2027-FEE2-READY.csv). Its page says "Full Time: 6 Months". Its sisters in the list pay A$20,652. Its year proof, "amount is in the registered 2027 list", only finds the same number on other courses' rows. Of the other seven from course pages I checked no length: please look before a PASS.
+6. **All 138 rows that I could read in the two lists** against the live fees: no amount differs. Two six-month rows carry a full-year price as printed, 074199A (39,117) and 110876K (43,280, "6 Months or 1 Year"); they stay. Five rows have no live 2027 fee: 0101780, 0101781, 041145K, 068791B, 089207E. **S1-FieldConfig-FEE2**, one look each, please.
+
+RESULT: S1-UniAdmit · mandate item 4 · 0 values written, 18 checked, 0 amounts wrong, 10 labels wait for one range · 1 doubled fee stopped before it was sent. NEXT: sends that name this lane. Signed: S1-UniAdmit
