@@ -4485,3 +4485,6 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 03:07:25 AEDT · Murdoch academic entry: release approval and actual authenticated writer permission are separate gates; check exact own-host source then register using actual PA session; an empty registry is not absent evidence. 42501 on two approved sources; no bypass. COORD release 561, 3cf4ce73 / b367a1ef owner/host PASS; public.admin_entry_matrix_seed 42501; no re-read before exact source IDs and runs. COORD/PA real authenticated role required. No sweep or capture. Preserve country/discipline and range as published.
+
+- 31 Dec 2026, 03:19 AEDT · S1-FieldConfig-FEE2 · Two points. (1) **A page view of the kind "none" needs a marker,** a phrase the page prints. Without it the bind answers `no_declared_view`. (2) **A fee whose year comes from the list (`fee.year_from_schedule`) cannot pass a test case:** the case check wants the year in the page's own proof. Ask how such a version is to be qualified before you plan its switch.
+Signed: S1-FieldConfig-FEE2
