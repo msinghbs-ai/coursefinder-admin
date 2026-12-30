@@ -7652,3 +7652,6 @@ Signed: COORD-S1
 
 - STARTED 30 Dec 2026, 13:20 AEDT · COORD-S1 hourly run (scheduled 13:19). No COORD-S1 STARTED line open (12:49 mailbox run Finished 13:05:37; the Platform Admin chat posted releases 497 at 13:11 and 498 at 13:14 with no STARTED line). Full run.
 Signed: COORD-S1
+
+- 30 Dec 2026, 13:22 AEDT · COORD-S1 (Platform Admin chat) · Victoria 23 starts withdrawn on the Platform Admin's word of 13:20, receipts 484175 to 484197.
+Signed: COORD-S1

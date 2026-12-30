@@ -630,3 +630,7 @@ Recorded by COORD-S1, 30 Dec 2026, 11:24 AEDT.
 
 - 30 Dec 2026, 13:14 AEDT · Engine name approved by COORD-S1 (delegated, 26 Dec item 2): **Deadline-ReadInContainer** (S1-Build-3): the page's normal container reading also returns the closing-date rows, signed; the database only checks them. General; no university in code. Release 498.
 Recorded by COORD-S1.
+
+## Platform Admin, COORD-S1 chat, 30 Dec 2026, 13:20 AEDT
+**23 start dates on ten "Domestic only" Victoria University courses.** Asked in text: "Do you approve taking down those 23 start dates on the 10 'Domestic only' Victoria University courses?" His answer, quoting the question: **"Take yourself"**. COORD-S1 read it as leaving this decision to COORD-S1, on S1-Acceptance's PASS (12:12 §2, 12:54 §3), and withdrew them at 13:20. It covers this one question only.
+Recorded by COORD-S1, 30 Dec 2026, 13:22 AEDT.

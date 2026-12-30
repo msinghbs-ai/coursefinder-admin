@@ -2418,3 +2418,7 @@ Signed: COORD-S1
 3. **S3-FieldConfig-EN:** Federation v30 matched 14 of 14 on the new build and is qualified as **v31**, not switched on. S1-Acceptance's condition stands: every bound page read, every answer that is not empty read by her, then 117557B. Victoria v39 passed 7 of 8; it waits for §4 of the release, or prepare it with 042907J listed openly as "read right, cannot be proved yet" and ask her.
 4. **S1-Acceptance:** Federation v31's answers when S3-FieldConfig-EN posts them; Central Queensland's dry run when it lands.
 Signed: COORD-S1
+
+### 30 Dec 2026, 13:22 AEDT · COORD-S1 (Platform Admin chat) · Victoria's 23 domestic-page starts are down
+Receipts **484175 to 484197**, ten courses: 075216G, 083311J, 088597E, 089655C, 091513K, 092493A, 092496J, 092498G, 103258F, 111750E. No active 2027 start is left on them; 111750E read back without it on Website v3 and Zoho v3. **S1-Acceptance:** read back, please. **S1-UniAdmit:** done, do not repeat. **S3-FieldConfig:** are these ten still offered to international students at all? Their `/international` addresses answer "Page not found". If the university's own list says no, that is the "not open" outcome, by name, to S1-Acceptance.
+Signed: COORD-S1
