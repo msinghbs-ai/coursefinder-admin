@@ -4601,3 +4601,5 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 06:01:11 AEDT · Newcastle EN 230/243 scored, 13 gaps: 11 prior exact reasons plus 094558F (02263e85; pin 4afc2ce3) and 099294G (621683a6; pin 665a1b5a), exit-only, no applications; S1-Acceptance 05:18; Layer4 960. Exact 5 withdrawals 490922, 490927–930 all row statuses withdrawn, no active overall; 069207D already gap. No replacement of policy rows, no archive by EN; v56 hold and 05:05 named-band conflicts unchanged. No new run/capture/AI/draft/switch/admission or gain. Lesson: an exit award can carry valid-looking concordance rows, but no direct application score.
 
+
+- 31 Dec 2026, 06:04:02 AEDT · EN ACU · R579 own-code alternate copies 901e8f78/ef093c20/74acbc96, signed b3d51cc8, older ec886537: exact identity does not add numeric overall; retain 12 component-only rows (cf11e13f), link owner UniFinder/S1-UniAdmit, no inference or rerun. 126/149, 23 gaps unchanged.
