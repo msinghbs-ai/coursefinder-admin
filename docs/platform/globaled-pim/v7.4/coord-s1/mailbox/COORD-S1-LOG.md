@@ -8315,3 +8315,5 @@ Signed: COORD-S1
     - (ee) widened: with the name of `FeePage-SourceApprovedByQualifiedVersion`, say whether its branch, pushed before the name, stays until then or is taken away.
     - Still open: (a) to (t), (w), (x), (y), (z), (aa) to (dd), (ff), (gg).
 Signed: COORD-S1
+- Finished (read back): 31 Dec 2026, 06:24:25 AEDT · COORD-S1 hourly run (scheduled 06:19; STARTED 06:21). STARTED #7912 merged; records #7913 merged as bc4985288. Read back against main: release 584 (COORD-S1-TO-S1-BUILD), release 585 (COORD-S1-TO-LANES), the 06:19 log entry and the lesson each present once; no conflict markers. No live change. No PR name approved. Needs Platform Admin: new (hh) `EnglishProofs-ReadPageOnce`, (ee) widened (s2341 branch); still open (a) to (t), (w), (x), (y), (z), (aa) to (dd), (ff), (gg).
+Signed: COORD-S1
