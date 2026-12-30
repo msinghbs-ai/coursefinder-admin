@@ -8359,3 +8359,4 @@ Signed: COORD-S1
 STARTED 31 Dec 2026, 08:21 AEDT · COORD-S1 hourly run (scheduled 08:19). The Platform Admin chat is acting as COORD-S1 live (06:55 run; release 595 at 08:05, no Finished line), so this run keeps to lane answers and records only, touching no live data.
 Signed: COORD-S1
 - **31 Dec 2026, 08:21 AEDT · COORD-S1 (Platform Admin chat)** · release 596: roadblock scan over all 53 (3,794 courses); own-code label drafts 353 Bond, 354 Torrens, 355 ACAP (271 pages proved); mandate section 0: English 18, hourly roadblock scan.
+- **31 Dec 2026, 08:23 AEDT · COORD-S1 (Platform Admin chat)** · release 597: `English-CompanionPages` named; S1-Acceptance reads #2748 first.
