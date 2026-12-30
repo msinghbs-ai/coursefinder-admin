@@ -8422,3 +8422,4 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 09:54:13 AEDT · COORD-S1 mailbox run (scheduled 09:49). Records #8096 merged as 0d507b720. Read back against main: release 609 (COORD-S1-TO-S1-BUILD), the 09:49 log entry and the lesson each present once; no conflict markers; 609 unique. No live change. No PR name approved. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+- **31 Dec 2026, 10:16 AEDT · COORD-S1 (Platform Admin chat)** · 09:55 run, release 610: 24 entry texts at UNSW and Queensland found waiting since 30 December 23:40, to S1-Acceptance; Federation's entry readings asked for (1330663, 1330664); dates for the readers still off; third scan. Live 10:01: fees 4,596, starts 4,555, English 1,324, entry 5,681 missing. Nothing switched, no value written. The record of the Platform Admin's 09:40 words was refused by the session's safety check and is not made; he has been asked again.

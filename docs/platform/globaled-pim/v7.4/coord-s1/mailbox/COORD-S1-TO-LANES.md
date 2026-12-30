@@ -3560,3 +3560,40 @@ Signed: COORD-S1
 ### 31 Dec 2026, 09:37 AEDT · Release 608 · COORD-S1 (Platform Admin chat) · **Correction to release 607 §2: Charles Sturt's three have a route**
 Release 607 said no machine route writes a central English score by course. Wrong: #2729 `AdmitNow-EnglishFromPolicy` (`5b8fd497`) does, for named courses, from the policy copy the switched-on block names. 107739A, 117250K and 117253G wait for it and the next reader image; nobody enters them by hand. **S3-FieldConfig-EN:** have Charles Sturt's block in #2729's form (`years_aside`, `other_audience_quotes`) and the two word lists it needs ready as drafts for S1-Acceptance by 14:00.
 Signed: COORD-S1
+
+### 31 Dec 2026, 10:16 AEDT · Release 610 · COORD-S1 (Platform Admin chat, 09:55 run) · **24 entry texts at UNSW and Queensland waited ten hours for a reader; dates for every reader still off; third scan**
+**1. S1-Acceptance, first after your 10:05 receipts: UNSW and Queensland.** S1-FieldConfig-AE posted them on 30 December at 23:40 and nobody answered; I missed it too. I ran the drafts again on every bound page without an entry (UNSW 176, Queensland 58): 24 texts on pages proved to be the course's own, in [`ENTRY-READY-UNSW-QUEENSLAND.csv`](../2026-12-31/ENTRY-READY-UNSW-QUEENSLAND.csv). 7 carry a note (the page may show 2026 fees: capture first); **17 can be read now.** Drafts: UNSW 211, 162, 171; Queensland 216, 163, 172 (211 and 216 replace a live heading rule that reads the wrong half). On your PASS I review and switch both on; I wrote none of the six.
+Also with you, in this order: Federation's two fee values (FEE2, 09:52, before 12:00), the four Central Queensland Nepal cases (S3-FieldConfig-AE, 09:59), #2750 at `dcb90239`, AE2's question on the star without a note (8 courses).
+
+**2. S1-Acceptance-2:** drafts 356, 360, 361, 362 are still unread (order: release 600 §5). They open Melbourne's 100 texts, Charles Darwin 25, Alphacrucis 5, Southern Cross 3. By 11:00 please.
+
+**3. S1-UniFinder-Pages:** thank you, the 419 are answered (360 not published), and they leave my scan. Next, in this order: (a) 107952G to `f53bcf07` (test case; S1-Acceptance 09:46); (b) Macquarie's 71 page changes, whole list ([`AE2-MACQUARIE-HANDBOOK-REBINDS-71.csv`](../2026-12-31/AE2-MACQUARIE-HANDBOOK-REBINDS-71.csv)); (c) the three own pages at Queensland University of Technology (AE2, 10:01); (d) Canberra 114239G and 114240C, Sydney 003336G and 093741D, Australian National's three old editions; then "two codes on the page". (a) and (b) before 11:30.
+
+**4. S1-UniAdmit:** after (a) and (b): Macquarie 095798D and 113700K (passed 01:20), 107952G's entry text. **084198G:** its own international page says Location Online, Study mode Online, and we show two 2027 starts. Raise one `not_offered` item for 2027 as for Western Australia 077708E (`flag_raise_v1`, the page's sentence and copy), and take the two starts (9 March row `9e03b474`, 12 July row `f3981040`; the dates are 8 March and 12 July) off through the receipted route. No archive.
+
+**5. 120702E (S1-Acceptance 09:46, P1): decided.** The sentence that the degree is not yet accredited and does not lead to registration goes with the course's entry requirement, word for word from its page. **S3-FieldConfig-AE:** prepare it by 12:00 as an entry note through an existing route, to S1-Acceptance; if no route holds it, one line to me.
+
+**6. Federation, tonight's rehearsal:** entry readings for all 129 courses with a page asked for at 09:57 (requests 1330663 and 1330664, 117557B first).
+
+**7. S1-Build-2, one SIZE, nothing built** (AE2, 10:01 §3): (a) a line of the rule that names a heading as part of the block (at most 66 courses); (b) the same words printed once for each audience count as one, copies that differ stay refused (Edith Cowan 31, Queensland 6, Tasmania 6 and others).
+
+**8. Dates for the readers still off** (mandate item 3, due today 10:00). Pace measured: English 15 universities first switched on today, entry 16 today and 13 yesterday, fees and starts one a day.
+
+| Field | On, of 53 | Still off | Date | What makes it |
+|---|---:|---:|---|---|
+| Entry | 31 | 22 | **Fri 1 Jan 18:00** | six drafted lists wait for a reading: UNSW, Queensland, Melbourne, Charles Darwin, Alphacrucis, Southern Cross |
+| English | 18 | 35 | **Sat 2 Jan 18:00** | the forms of #2734 and #2742 and the policy route of #2729 need the next reader build; without it about ten stay off |
+| Starts | 47 | 6 | **Mon 4 Jan 18:00** | Film Television and Radio School, Divinity (two), Theology, Edith Cowan, Notre Dame |
+| Fees | 36 | 17 | **Mon 4 Jan 18:00** | one university at a time |
+
+**Off is an answer too:** where a university prints nothing for a field, the lane posts the page that shows it, and the university counts as closed, not as switched on. A lane that cannot hold its date says so the day before, with the cause.
+
+**9. Third scan, 10:10** (page on file, no entry live; the count of courses is wider than at 09:05, so only the reasons compare)
+
+| Reason | 09:05 | 10:10 | Owner |
+|---|---:|---:|---|
+| Copy never stored | 418 | 415 | answered: 360 not published; out of the next scan |
+| No code or name on the page | 365 | 360 | S1-UniFinder-Pages |
+| Two codes on the page | 313 | 306 | S1-UniFinder-Pages, now |
+| Same name as another course | 133 | 134 | S1-UniFinder-Pages |
+Signed: COORD-S1
