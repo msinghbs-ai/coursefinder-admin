@@ -4550,3 +4550,6 @@ Signed: COORD-S1
 
 
 31 Dec 2026, 04:57:39 AEDT · Murdoch EN · e3784f0e inbound application explicitly delegates English minimum to team; site-map capture 6ccf2fc4 / 6dc9c2a5/42175a43 is a negative BSc/DVM cohort profile, not clinical-year admission. Verify source purpose, not just keyword or international marker; close capture window after terminal credit ledger.
+
+
+31 Dec 2026, 04:59:52 AEDT · UniSC EN · 31869521/97fed752 3/3 each: published mobility options have multiple possible qualifications assessed per applicant; EAP separately names 050110B and three levels. Keep enrollment pathway versus registration identity and level distinct. Do not copy published scores from EAP or UG generic policy into an unproved mobility variant.
