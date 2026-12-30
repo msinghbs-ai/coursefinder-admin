@@ -7273,3 +7273,5 @@ STARTED 31 Dec 2026, 02:20:48 AEDT · restart · Check independent decisions and
 - Verified 122 course notes, UNSW L1241, AU53 I8 and the lesson through the Sheets connector. Visual review not performed. University record b799bbdd, lesson 020401f8. One stored-page text item, zero captures or admissions.
 
 RESTART LINE: UNSW / Southern Cross / NIDA | 2027 tuition | UNSW HDR drafts 258–261; active UNSW fees v32 | f35ccc7d / 1415956a / c8598e16; Southern Cross 1329405; NIDA 1329394 | UNSW named-table group read and scoped doctorate range; UNSW 110672M Layer 4 cc656821; exact source qualification for Southern Cross and NIDA | secure a retained-only UNSW dry run selecting just Tuition Fees 2027, verify scope and holds, and meanwhile progress the next eligible signed cohort
+
+STARTED 31 Dec 2026, 02:46:03 AEDT · restart · Advance the next eligible stored UNSW fee cohort and check exact fee-source decisions.
