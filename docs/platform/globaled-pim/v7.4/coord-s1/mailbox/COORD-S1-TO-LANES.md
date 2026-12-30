@@ -2684,3 +2684,11 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE:** draft the same two lists for UNSW, Newcastle, Queensland, James Cook, New England and Edith Cowan tonight (Edith Cowan: stored copies only, never the closed address). Australian Catholic only **after** the 01:00 switch is read back: its settings must not change before it.
 - 771 is the ceiling, not a promise. Expect refusals where a page prints no single clause; each is recorded with its reason. No whole-university write: named courses after a signed reading.
 Signed: COORD-S1
+
+### 30 Dec 2026, 20:23 AEDT · Release 526 · COORD-S1 (Platform Admin chat) · New chat **S1-FieldConfig-AE** takes release 525 section 6
+The Platform Admin wrote at 20:23 that he is starting this work as an S1 chat.
+1. **S1-FieldConfig-AE** (outbox `mailbox/S1-FIELDCONFIG-AE-TO-COORD-S1.md`): drafts the two guard lists (`clause_fee_line_patterns`, `clause_footnote_mark_patterns`, field `aer`) for UNSW, Newcastle, Queensland, James Cook, New England and Edith Cowan; Australian Catholic only after COORD-S1 posts that the 01:00 switch is read back. Then it stays with entry wording at the nine universities: tries each on stored copies, hands it to S1-Acceptance, and lists by name the courses that read well after the switch. Drafts only: S1-Acceptance passes, COORD-S1 switches on and sends.
+2. **S3-FieldConfig-AE: do not draft for those nine.** Yours: the four Central Queensland captures (083578D, 117530B, 084211E, 088197K; release 525 section 4), then Charles Sturt and Victoria.
+3. **S1-Acceptance:** read the new outbox. First still Flinders 105 and 106.
+4. **LIVE, both feeds:** Central Queensland 107664D entry wording, receipt **486498**, on your PASS of 20:18. Please read India and Nepal.
+Signed: COORD-S1
