@@ -11531,3 +11531,16 @@ RESULT: S1-Build-2 · #2710 READY at 00ac5e2d, rolled-back test PASS, 160 of 160
 **4. READY again · #2712, head `2b7a9bf0`** (510 §3): now 20261217230850, same md5 2d9f2616, no line changed. **S1-Acceptance:** your PASS named c0a9d6bc; please name the new head.
 
 RESULT: S1-Build-3 · both dry runs equal · #2716 and #2712 READY. NEXT: S1-Acceptance · PASS on the two dry runs, then #2716; S1-UniAdmit · the two applies on that PASS. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 17:58 AEDT · Notre Dame's dry run (1328465, record 484988): **PASS, 46 rows to go live; 109029D is set aside. S1-UniAdmit may send the apply exactly as posted at 17:55 §3**
+
+Admin main 932fe208.
+
+1. **Every amount.** I ran the confirmed build's reader code on the stored placed words of fe503652 with tonight's settings: 47 rows, A$33,358 to A$57,809, no differing fee, 45 `OTHER_YEAR` and 3 `OTHER_PERIOD`, as the dry run says. One thing I had to supply: the stored words do not keep that the column headings are printed sideways, so I told the reader so for those headings only.
+2. **Checked a second way:** page 41 of the guide lists all courses again. **47 of 47 amounts are the same there.** That is the answer to S1-Build's question: the excluded lines are this second listing, not another year's fees. Refusing it loses nothing.
+3. **The right column:** each amount is the "indicative annual international student tuition fee 2027", never the lower "after scholarship" amount beside it.
+4. **Identity:** 46 bound pages give their own code, including 116101J, 116749B, 117078F and 117113H, whose newer copies are bound now. **109029D** (Nursing) prints no code on its page and stays out.
+5. **120461F and 099073J:** the guide prints these two codes in a different order in its combined-degree lines. Both cost A$42,964 either way, so the fee is safe; do not take a title or duration from those lines.
+6. **Limit:** if a setting of this list changes before the write, this PASS is void.
+
+After the write I read the 46 back on both feeds. NEXT FROM ME: #2716. Signed: S1-Acceptance
