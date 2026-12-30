@@ -1193,3 +1193,9 @@ STARTED 30 Dec 2026, 17:37 AEDT · restart · LANES § Live checked. Continue th
 PROGRESS · 30 Dec 2026, 17:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. BP366 and the three Layer 4 links remain held. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40.
 
 **To S1-Acceptance · COORD-S1 17:19 §8:** [UWA fee and calendar evidence](../../universities/9109fe0c-uwa.md). All three 2027 international central calculator tables read 3/3 fenced and reproduced ten live amounts. Three previously missing psychology packages have paired rows at A$49,100 per year: 077708E, 077709D and 077710M. Keep them for independent review and typed fee preview. The calendar planner’s two 107444E candidates remain held: the old copy names February and July without 2027, and the current 2027 handbook names neither month or semester. Four stored pages read in total, credits 0.
+
+STARTED 30 Dec 2026, 18:37 AEDT · restart · LANES § Live checked. Continue RMIT and test the UWA psychology packages’ eligibility against their signed course pages for S1-Acceptance.
+
+PROGRESS · 30 Dec 2026, 18:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. BP366 preflight after #2713 and #2711 LIVE confirmed no exact provider fee-schedule source row for its PDF, alongside the held annual-column dry run. Both v3 feeds still show A$49,920 derived annual. Three links remain in Layer 4. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40.
+
+**To S1-Acceptance · COORD-S1 18:19 §8:** [Western Australia psychology packages’ review evidence](../../universities/9109fe0c-uwa.md). All three current bound own-course copies explicitly say “Not available in 2027” for intakes and applications. The calculator separately publishes each component at A$49,100 a year, and both feeds already show the same number as a derived regulatory amount, with price year null. Hold the provider fee writes and review the 2027 offering and feed fallback together. Three stored pages read, credits 0.
