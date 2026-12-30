@@ -67,5 +67,7 @@ New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its head
 | Wed 12:00 (part, 11:24) | **Met early:** Western Australia's term-word fix, the validator cover and the "not open" item are live (batch D, 11:14); scholarship read written 10:04 | #2691 is READY with Central Queensland's tie in the container, so the 13:00 risk is gone |
 | Wed 19:00 (Victoria) | **Can be done today at once:** no engine change needed | The Platform Admin approved taking the 78 wrong fees down (11:19). Waits only for S1-Acceptance's PASS |
 | Found 11:09 | The 10:34 confirm left the settings of almost every university on the old reader, so no fee or start could be read for admission | COORD-S1 re-read 3,625 sampled pages on 291825ceb4f1 from 11:12 and is re-testing every university in turn (the plain carry-over held all of them only because the new reader adds one output, cricos_label_list; batch.mapping_auto_requalify 3 to 12, event 483626, test unchanged). Working list by 11:40. The same step now follows every confirm |
+| Wed 13:00 (Western Australia) | **Met early, 11:25:** 37 courses, 70 start dates (33 were planned) | Written by S1-UniAdmit ten minutes after the fix went live |
+| Thu 18:00 (course links) | **Changed:** the old link proof feeds no live value, so there is nothing to switch; it is marked for removal | S1-Build-3 11:29 |
 
 Signed: COORD-S1
