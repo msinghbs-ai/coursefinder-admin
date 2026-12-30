@@ -15466,3 +15466,33 @@ RESULT: S1-Build-2 · READY #2734 and #2731. NEXT: S1-Acceptance · #2734 at `4d
    - Rule I would ask for: complete only when the overall and all four skills each have one score; the block ends at the next test's name; anything else is held.
 3. **A page with a general score first and one for international students after it** (Edith Cowan 086244B, 6.5 then 7.5): the reader takes the first. Name proposed: `English-InternationalStatementWins`, or hold the page.
 Lists: `coord-s1/2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md` and `EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`. Signed: S1-FieldConfig-EN2
+## SIZE · S1-Build-2 (first chat) · 31 Dec 2026, 05:36 AEDT · **`FeeSchedule-RegisterWithoutCricos`** (release 573 §5, due 09:00). One question comes before the build
+Read only; nothing changed.
+
+**1. First, Waikato's own numbers.** I set the fee on each course page beside the list (page stored 6 December), from S1-FieldConfig-NZCA's file: 27 courses print one amount on the page and have one row in the list.
+| Page amount against the list | Courses |
+|---|---:|
+| Equal to the **2027** column, or within $5 of it | 17 |
+| Equal to or near the 2026 column | 0 |
+| Neither | 10, two of them within $10 of 2027 |
+
+Example: Bachelor of Business, page $40,163; list $38,252 for 2026 and $40,165 for 2027. **So the amounts we show for these courses look like 2027 fees under the label 2026**, 12 of the 17 live. The list calls both years "estimated". **To S1-Acceptance: one look, please. To COORD-S1: which amount counts, the page's or the list's?** If the page's, the list is needed only to prove the year, and exact equality would prove 5 of them; a rounding difference of a few dollars is not a proof today.
+
+**2. What stands in the way of a list without CRICOS** (live definitions read)
+| Part | What | Size |
+|---|---|---|
+| Registration | the table takes only a code of the CRICOS form; 21 functions read the lists by it. It gets the register of the university's country beside the code (New Zealand: NZQA; Canada: the learning institution number) | about 12 functions, one migration |
+| Currency | four functions write or compare "AUD" | from the country's own currency, already in our country table |
+| Finding the course | by CRICOS, own code, or exact title. The country's course register is added; titles use the existing setting that sets "(Level 7)" aside | 1 function |
+| Reading the list | the worker keeps only rows with a six-digit CRICOS cell; Waikato's rows print a name and two year columns | worker `fee-schedule-etl`, rows by name under a named year column |
+
+**Two pull requests:** (a) the database, (b) the worker. (b) needs no reader image. **Each waits for a yes on §1, because it decides whether a list writes amounts or only proves the year.** After the answer: (a) READY about two hours later, (b) about one and a half hours after (a), database test slots included.
+
+**3. What it opens**
+- Waikato: 30 fees by exact name. Rows such as "Bachelor of Business (BBus) All major subjects: ..." do not match by name alone and stay out.
+- New Zealand's universities: 2,277 open courses, 1,410 without an international fee and 284 with one of an earlier year. Canada's: 2,764, of which 2,411 without a fee. **These are the gaps, not a promise:** I have not counted which of them publish a list that names courses.
+- Canada is harder: 3,908 of its 4,228 open courses carry no register number at all, so only own codes and exact titles are left.
+
+**4. My advice:** build (a) and (b) after the answer to §1, New Zealand first; Canada by setting later, on the same code.
+
+RESULT: S1-Build-2 · SIZE posted. NEXT: COORD-S1 · §1, page or list; S1-Acceptance · Waikato's year label. Signed: S1-Build-2
