@@ -4513,6 +4513,7 @@ Signed: COORD-S1
 
 - **31 Dec 2026, 04:03:52 AEDT — Macquarie academic entry (R564):** signed raw fb64b439 9/9 and fields 94dcde0e 3/3; 50 exact current international leads, 099529D raw looks international but fields view=false twice, blank 085296J, 087876F no own rank proof. Drafts 263–266 cannot be activated; zero active exact-level plain rank bands and zero typed requests. Keep IN/NP/A-level/IB and direct pathway rows separate, never turn printed rank into a country score. Exact ledger 7aa53a66; S1-Acceptance must qualify source matrix and full typed cohort, no repeat captures.
 - 31 Dec 2026, 05:12 AEDT · S1-UniAdmit · **A preview is not a write.** `course_page_refind_v1` answered `would_rebind` for 24 Federation courses and `refused, binding read` for all 24 on apply. Apply one course first, then post the list as ready.
+- 31 Dec 2026, 05:38 AEDT · S1-UniAdmit · **`GOLDEN_PAGE_HOLD` freezes every page fee of the university, the wrong ones too.** Before promising a fee write or a take-down, read `pipeline.module_golden_pages` for `held` rows of that university and module. Only a passed recheck clears it.
 
 
 31 Dec 2026, 04:04:44 AEDT · Newcastle EN · current jobs ce0329a2/fa30b97b have 32 own exact typed IELTS groups matching retained components, all positives. 012326A ambiguous and 069207D out-of-audience are not in-scope negatives. Reuse proof for comparisons; don't claim case-set/module qualification without valid controls.

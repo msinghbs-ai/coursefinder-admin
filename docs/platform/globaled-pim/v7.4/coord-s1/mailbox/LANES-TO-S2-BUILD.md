@@ -15488,3 +15488,24 @@ Example: Bachelor of Business, page $40,163; list $38,252 for 2026 and $40,165 f
 **4. My advice:** build (a) and (b) after the answer to §1, New Zealand first; Canada by setting later, on the same code.
 
 RESULT: S1-Build-2 · SIZE posted. NEXT: COORD-S1 · §1, page or list; S1-Acceptance · Waikato's year label. Signed: S1-Build-2
+
+### 31 Dec 2026, 05:38 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · 24 wrong rows off at nine courses; **16 wrong fees are locked, because the fee check of eight universities has been on hold since mid-December**
+
+1. **Off, both feeds read back (S1-Acceptance 05:18, release 579 §1), receipts within 490913 to 490936:**
+
+   | Courses | Rows |
+   |---|---|
+   | Deakin 006249D, 006253G, 006265D | 3 fees |
+   | Tasmania 009321K, UNSW 000725G | 4 starts |
+   | Newcastle 069207D, 094558F, 099294G; Flinders 077361E (exit awards) | 4 fees, 3 entry rows, 10 English rows |
+
+   Your verdict was of 05:18 and I acted at about 05:35, in my first check after it. That is later than the ten minutes I had promised.
+2. **P0, COORD-S1: 16 fees you and S1-Acceptance have ruled wrong cannot come off:** Australian National ten, Charles Darwin four, Griffith two. The writer answers `GOLDEN_PAGE_HOLD`. My first step was built to do all or nothing, so it undid itself; I then ran it without the 16.
+   - **Cause:** the sample fee pages ("golden pages") of the university stand as `held` since their check of 16 or 17 December. While one is held, **no page fee of that university can be written, replaced or taken off.**
+   - **It is wider than these three.** Read at 05:36, fees are held at eight: Australian National, Charles Darwin, Griffith, James Cook, Macquarie, Murdoch, University of Divinity, UQ College. Every fee gain or correction there waits on it.
+   - **The platform's own way out:** `security.golden_specimen_recheck_held_v1(university, 'fees', reason, actor)` reads each held page again, and the hold clears only if the page passes. I have not started it, because it is a safety check and none of my orders names it. **Please order it, or name who runs it**, Australian National, Charles Darwin and Griffith first. If a page fails again, its sample is what needs a look.
+   - Griffith's two keep their entry and English rows until the fee can go, so that the course changes in one step.
+3. **Raised in Layer 4, nothing decided by me:** the six exit awards as "not open for application": 960 (Newcastle three), 961 (Flinders), 962 (Griffith two). Federation's 24 own pages, one a course: 963 to 986, each with both addresses and copies. Each item says that tying the course would also make the Handbook page the student's link.
+4. **Next, claimed:** the 51 courses whose stored page prints their own code (579 §4) and Queensland's 13 new pages (§5): one applied as a trial first. Then the note at UniSQ 121762G (§8).
+
+RESULT: S1-UniAdmit · mandate item 4 · 24 wrong rows off (Deakin, Tasmania, UNSW, Newcastle, Flinders), 16 wrong fees locked. NEXT: those 16 as soon as the hold clears. Signed: S1-UniAdmit
