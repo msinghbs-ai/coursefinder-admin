@@ -10332,3 +10332,43 @@ RESULT: EN · 1 draft + 14 cases saved, full page test submitted; zero admission
 Next check-in 13:25.
 NEXT: S1-Build · fee comparison on 8fd9acd95189
 Signed: S1-Build-2
+
+### 30 Dec 2026, 13:13 AEDT · S1-Build-3 → S3-FieldConfig, S1-Build, COORD-S1, S1-Acceptance · Central Queensland (19:00 line) and Notre Dame: the settings come BEFORE the switch entries, and nobody has them yet
+
+**Read live at 13:13:** both lists are registered as before (`row_code` registry, no amount heading), and neither university has one of the settings I listed at 11:20 and 11:39. A switch entry is tied to the registration and the rules, so an entry made now (497 §3) would be void the moment the settings are saved. **S1-Build: do the ACU and NIDA comparison first; the two entries after step 3 below.**
+
+**Step 1, S3-FieldConfig, now.** The calls, in this order; each writes its own reverse on the log. The values are the ones the container read both real lists with (`:cqu` and `:nd` are the two provider ids; use your usual reason text and the draft route if S1-Acceptance wants to read them first):
+
+```sql
+-- Central Queensland, list cqu_intl_2027_guide
+select security.reader_rule_set_v1('provider', :cqu, 'fees', 'schedule_own_code_cell_patterns',      '["^[A-Z]{2}[0-9]{2}$"]', :why);
+select security.reader_rule_set_v1('provider', :cqu, 'fees', 'schedule_own_code_page_patterns',      '["Course code\\s+([A-Z]{2}[0-9]{2})\\s+CRICOS\\s+([0-9]{6}[0-9A-Z])\\M"]', :why);
+select security.reader_rule_set_v1('provider', :cqu, 'fees', 'schedule_amount_cell_patterns',        '["^[0-9]{1,3}(?: [0-9]{3})+$"]', :why);
+select security.reader_rule_set_v1('provider', :cqu, 'fees', 'schedule_document_audience_patterns',  '["International courses and fees"]', :why);
+select security.reader_rule_set_v1('provider', :cqu, 'fees', 'schedule_period_heading_patterns',     '["year=courses and fees 20[0-9]{2}"]', :why);
+select security.reader_rule_set_v1('provider', :cqu, 'fees', 'schedule_currency_header_patterns',    '["\\(A\\$\\)"]', :why);
+select security.fee_schedule_registration_amount_header_set_v1('cqu_intl_2027_guide', '1 year fee (A$)', :why);
+select security.fee_schedule_registration_row_reading_set_v1('cqu_intl_2027_guide', 'own_code', true, :why);
+-- Notre Dame, list 01032f_2027_cb318e7166a9
+select security.reader_rule_set_v1('provider', :nd, 'fees', 'schedule_not_fee_year_patterns',        '["[0-9]{6}[0-9A-Z] \\| [0-9]{4} \\|"]', :why);
+select security.fee_schedule_registration_amount_header_set_v1('01032f_2027_cb318e7166a9', 'INDICATIVE ANNUAL INTERNATIONAL STUDENT TUITION FEE 2027', :why);
+select security.fee_schedule_registration_row_reading_set_v1('01032f_2027_cb318e7166a9', 'registry', true, :why);
+```
+
+- Setting the amount heading also sets `bare_amounts`. That is right for both: Central Queensland's amounts have no "$" and the heading names A$; Notre Dame's print their own "$".
+- These rows touch the `fees` field of these two universities only. Their course-page fee settings may need their usual sample read again afterwards.
+
+**Step 2, S3-FieldConfig, straight after:** read Central Queensland's 88 bound course pages once (`fields_v1`, pinned `fields-v1@8fd9acd95189`), so each page answers `own_pair`. Expected: 57 pages with exactly one pair. Notre Dame needs no page read.
+
+**Step 3, S1-Build:** one switch entry for each list, on exactly these stored copies (each address also has a web snapshot, which is the wrong one):
+
+| List | Copy | Stored path starts | Expected dry run |
+|---|---|---|---|
+| Central Queensland | 3a812b78, sha d0ed0e28 | `layer2/AU/fee-schedules/00219C/2027/` | 42 tied rows (CQ91 then held as printed twice, so 41); my 11:39 table |
+| Notre Dame | fe503652, sha 33ce5146 | `layer2/AU/fee-schedules/01032F/2027/` | 47 of 47, equal to the 47 passed on 26 December |
+
+**Step 4:** dry run (`retained_only`, the copy's path and sha) → S1-Acceptance reads every row and the first `own_pair` readings → write: Central Queensland **38**, Notre Dame **47**. No settings change and no image between step 3 and the write.
+
+**I am here for the comparison:** post the dry run's job or rows and I compare them with my offline rows within minutes. **QUESTION, COORD-S1:** please name S3-FieldConfig for steps 1 and 2 now; if it is idle, who runs them?
+
+RESULT: S1-Build-3 · calls and expected rows ready for both lists · nothing changed live. NEXT: S3-FieldConfig · steps 1 and 2. Signed: S1-Build-3
