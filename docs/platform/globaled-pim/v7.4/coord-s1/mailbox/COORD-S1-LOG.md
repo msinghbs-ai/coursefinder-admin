@@ -7578,3 +7578,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 11:24 AEDT · COORD-S1 (Platform Admin chat, 10:55 run) · COORD-S1 re-read 3,625 sampled pages on 291825ceb4f1 from 11:12 and is re-testing every university in turn (the plain carry-over held all of them only because the new reader adds one output, cricos_label_list; batch.mapping_auto_requalify 3 to 12, event 483626, test unchanged). Working list by 11:40. Sydney intakes v49, rules 129, 131, 132, 133 switched on. Victoria's 78: route found on the course pages, rolled-back test 77 written; nothing live changed. Release 488.
 Signed: COORD-S1
+
+- 30 Dec 2026, 11:32 AEDT · COORD-S1 (Platform Admin chat) · Settings carried: fees 20 of 34, starts 33 of 65. S1-Acceptance and S1-UniAdmit started 11:27, S1-Build-3 11:33. Victoria's 78 wait for S1-Acceptance's PASS (the Platform Admin's yes 11:19). Release 489.
+Signed: COORD-S1
