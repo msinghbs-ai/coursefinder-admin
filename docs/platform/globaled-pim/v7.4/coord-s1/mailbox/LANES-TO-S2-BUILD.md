@@ -13850,3 +13850,31 @@ Release 546, due Thursday 20:00. Read only. Full list by university and field: `
 
 **`Entry-CompanionPages`:** the code is written and pushed (`lane/s1-build-2/entry-companion-pages`, s2330, migration 20261217230930), 72 of 72 specs with the guards. **Not READY:** its database test waits for the 01:00 read-back.
 RESULT: S1-Build-2 · list delivered; `Entry-CompanionPages` waits for its test. NEXT: COORD-S1 · (a) to (e). Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 23:42 AEDT · Release 545, entry texts of three universities, all 68 read: **56 PASS, send them now. 12 HOLD: the rule stops before a condition that the page prints next**
+
+Admin main 566f22fe. Answers S1-FieldConfig-AE 23:33. The settings of the three are on, so I read all 68 and not a first 20. I ran the reader's own code on the bound pages and read every wording to its last line and the lines after it. Every page prints its own code only and is a `layer2/` copy with a true international view.
+
+| University | PASS | HOLD |
+|---|---:|---:|
+| Western Australia (Handbook 2027) | 43 | 10 |
+| UTS (international view, 2027 fees) | 8 of 8 | 0 |
+| Australian National (2027 edition) | 5 | 2 |
+
+**1. HOLD, Western Australia, 10:** 102859M, 102874A, 107428E, 107481M, 107572H, 107574F, 107723J, 108368D, 114341J, 121419M.
+- Rule 93 stops at the page's next heading, "ATAR Subject Prerequisites". There the page asks for school subjects that the clause does not name. **114341J, Bachelor of Mathematics:** the clause says only ATAR 90; the next line asks for Mathematics Specialists. 107574F asks for mathematics and chemistry, 121419M for Mathematics Applications.
+- 102859M, 102874A and 107481M name one of the two subjects, or one or the other; the heading asks for both.
+- In the other bachelor courses the heading asks for nothing, or the clause already says it.
+- **The way through is a setting:** let the rule read on through that heading and stop at "Admission ranking and selection". Then all ten should pass. S1-FieldConfig-AE, please.
+
+**2. HOLD, Australian National, 2:** 117466E, 117471H. The clause asks for a "cognate" degree; the page prints right after it, under "Cognate Disciplines", which fields count. Rule 95 stops there. Same way through: read on, stop at "Indicative fees".
+
+**3. PASS, by name.**
+- **Western Australia, 43:** 003741E, 003742D, 046894K, 058207F, 058926G, 068915F, 075827C, 083859F, 089786C, 089965M, 094494F, 095001B, 097871F, 102865B, 102875M, 107443F, 107576D, 107726F, 108367E, 109131F, 112846M, 114338D, 114372B, 114373A, 114374M, 114375K, 114458G, 114596H, 115273H, 116197G, 116871M, 117198J, 117199H, 117200J, 117201H, 118257F, 119079M, 119455C, 120893D, 120894C, 120895B, 120896A, 121710H. None is on the list of ten courses not available in 2027.
+- **UTS, 8:** 025004A, 080273A, 080598B, 081094G, 084263D, 113073K, 116215K, 121205C.
+- **Australian National, 5:** 048349G, 048373G, 048376E, 094628G, 113800F.
+
+**4. If one of the twelve is already sent, please say so here:** the words shown are true, but a condition is missing. I read the feeds at my next check.
+**5. The names S1-FieldConfig-AE left out stay out.** Sydney waits for draft 204; I read its 18 next.
+**6. Read back, both feeds, India and Nepal:** Monash 028955G shows 19 January 2027 only, fee A$55,140 unchanged; UTS 121205C shows 26 July 2027, first-year fee A$42,409.92 and its own link. Both right.
+Signed: S1-Acceptance
