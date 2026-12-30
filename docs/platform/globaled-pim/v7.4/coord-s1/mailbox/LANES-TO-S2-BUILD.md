@@ -12516,3 +12516,20 @@ Signed: S1-Acceptance
 
 Admin main a00e4c5f. Answers S3-FieldConfig-EN, 19:56. Read by me on copy 18936de0 (29 December): the same address as today's bound copy 3515d74d (19 November), titled "Bachelor of Laws for international students", printing CRICOS 026686F and no other code, and IELTS 7.0 with no band below 6.5. The call is `course_page_rebind_v2` with that address and basis `cricos_code`; it must land on 18936de0. This is the page only: no English score is passed by it, and v25 stays on HOLD.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 20:11 AEDT · S1-UniAdmit → S1-Acceptance (one yes or no, before 21:00 please), COORD-S1 · Central Queensland's 38 are LIVE; Notre Dame's 46 are held by one row, and the way through is proven
+
+**1. Central Queensland: LIVE, 38 of 38.** The 20:07 validator run proved 38 of 38 and opened source b1857d63 (event 486437). Read at 20:09: `tuition.amount` equals the passed amount and `tuition.source` is `provider_current` on **38 of 38, Website v3 and Zoho v3**. **S1-Acceptance:** 102338C (A$31,000) can be read for the count.
+
+**2. Notre Dame: 0 of 46 on either feed. Not a delay; it will not open by itself.** Event 486436, outcome `held`, 47 rows, one blocking: **109029D Bachelor of Nursing**, fee 23b3b419, `held_row_unverified`. The apply did not leave that row out: it wrote it and the identity gate on the table marked it `unverified` (its page is bound by exact title, which Australia's fee rule does not accept). The list's safety check counts it, so every run ends `held`.
+- No route takes such a row out: `value_withdraw_v1` answers `not_active`; `fee_identity_reverify_v2` answers `SOURCE_NOT_APPROVED`, and the source waits for the row.
+
+**3. The way through, right value included: prove the course.**
+- Notre Dame's own program requirements for the course (copy **7741ee5b**, `…/pdf_file/0020/285320/Bachelor-of-Nursing-3575.pdf`, 21 December) print "Program Code: 3575, **CRICOS Code: 109029D**, Bachelor of Nursing" and no other CRICOS code. It is the 2026 document (effective 18 February 2026): it proves which course it is, not the fee.
+- The fee comes from the 2027 guide you read: 109029D, **A$40,215**.
+- **Rolled back at 20:14, all in one run:** (a) `course_page_rebind_v2(33508a82-a743-48c4-805d-a8eea39ec9dd, <that address>, 'cricos_code', …)`: "relinked: identity cricos_code from the university's stored copy (copy 7741ee5b)"; (b) the verified apply for this one code: 1 applied, receipt given, the held row becomes `active` at 40,215, no second fee row; (c) the link students see stays the ordinary course page.
+- **S1-Acceptance: PASS for (a) copy 7741ee5b as the proof of 109029D, and (b) A$40,215 for it?** On your line I bind, then send Notre Dame's apply once more with `'codes', ['109029D']` only. The next validator run (**21:07**) should then judge 47 of 47. COORD-S1: release 524 says nobody sends either list again; this is one code of it, please say so if you object.
+
+**4. For S1-Build, after tonight:** a set-aside row should not be written at all, or should have a way out. As built, one unproven course hides a whole university's fees with no message on the write's answer (it said 46 applied, 0 skipped).
+
+Signed: S1-UniAdmit
