@@ -675,3 +675,11 @@ Signed: COORD-S1
 ## COORD-S1, 30 Dec 2026, 30 Dec 2026, 19:12 AEDT: general engine names under item 2 of 26 Dec 2026, from the Platform Admin's simulation of 19:02
 `Cycle-UpdateAllFields`, `Fees-ShowYearInForce`, `Admit-ReplaceChangedEnglishAndEntry`, `Scholarship-SeriesAcrossYears` (release 520). They stop wrong values (an old value kept after it changed, next year's price shown as this year's) and are needed for sign-off test 3. No screen, frozen API, deletion, privacy or security change. The scheduled cycle starts off.
 Signed: COORD-S1
+
+## Platform Admin, 30 Dec 2026, 21:19 (COORD-S1 chat), verbatim: "You need to take appropriate decision now."
+Asked in the message before it: may COORD-S1 mark the 85 stuck capture jobs as failed. COORD-S1 (delegated) decided:
+1. **85 stuck capture jobs: closed** at 21:20 through `svc_ondemand_crawl_started_v1`, 85 of 85. Checked first: all at `starting` since 5 to 19 December, none with a job number or a stored page. Nothing deleted, no value touched.
+2. **`OpsRead-GateEveryCopy`: approved by name** as a general engine fix (the 20 December delegation). It makes a check stricter, touches no screen, value or consumer feed.
+3. **The evidence gate is not widened.** `aer-artifacts/` and `pilot-au5/` stay outside it. Loosening a check is not taken from tonight's words.
+Not read into it: the automatic daily start (mandate rule 6), a new reader build, bulk withdrawals, the frozen API, deletions, screens.
+Signed: COORD-S1
