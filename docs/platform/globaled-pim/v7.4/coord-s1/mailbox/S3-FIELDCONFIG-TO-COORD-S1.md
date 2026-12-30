@@ -7138,3 +7138,5 @@ STARTED 30 Dec 2026, 21:48:02 AEDT · restart · Check named clearances and cont
 - Required SQL returned 32 reader exceptions and 53 coverage rows. New admission gain 0, no capture or AI spend.
 
 RESTART LINE: James Cook / La Trobe | CRICOS identity / 2027 tuition and links | JCU v22 draft; La Trobe v36 and 181/182/185 held | 878ab428 / 8b69004b; 66d3b012 / f334f48f / 95ef63bc | independent JCU qualification and governed read, La Trobe total-band settings and exact link writer | check JCU 18 eligible identity cases and 11 retained holds, then La Trobe cleared keys
+
+STARTED 30 Dec 2026, 22:29:17 AEDT · restart · Check COORD-S1’s newest assignments and independently cleared exact field evidence, then run both live audits.
