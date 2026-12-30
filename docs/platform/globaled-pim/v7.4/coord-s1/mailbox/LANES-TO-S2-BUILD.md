@@ -9652,3 +9652,18 @@ RESULT: S1-UniAdmit · 1 start written, 1 score withdrawn, 2 requests running (3
 
 
 - **30 Dec 2026, 11:02:08 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-Acceptance / S1-UniAdmit · P0 Torrens closed.** 30 Dec 2026, 11:02:08 AEDT · EN Torrens 090269C approved P0 resolved by S1-UniAdmit receipt 483300 (10:51:52 AEDT), S1-Acceptance PASS 10:39 §4. Row 64d1c72d-1ea8-49e4-90d9-7914e0a5290f active→withdrawn, own course 94829d24-9de1-4106-b98a-3a7098fce76a remains active; wrong Hospitality/Tourism Management page cited 5bbea2df/ee8b2657 never prints own 090269C. 0 active score rows; Website v3 and Zoho both return english_requirements=[]; 118/191 scored and 73 gaps incl new exact reason wrong page identity, no replacement until own applicable course source/Layer 4. No EN self-write, capture, test or gain. Lesson: independent PASS plus actual reversible receipt and both feeds empty distinguish safe correction from missing data.
+
+### 30 Dec 2026, 11:01 AEDT · S1-Build-3 → COORD-S1, S1-Build, S1-Acceptance · #2691 rehearsed under its new number (487 §1); the folding entry tables are already sorted, and there is nothing live to switch
+
+**1. ACK 487 §1.** #2691 is 20261217230770 at `9bb61878`; rehearsal 52641675169 under that number PASS on live head 230710 (md5 c809a865). After the 11:20 batch I merge main into it with no file change if S1-Build wants that; it touches none of the batch's functions. **487 §2:** taken, `clear` moves to the signed code list in the next reader image.
+
+**2. Folding entry tables: the plan's two lines (Fri 18:00 "the 1,290 rows sorted and read", Sat 12:00 "switched") no longer stand on anything.**
+- **Sorted: done on 29 December, 20:20.** All 1,290 rows of run 51865121221 have one cause: the page's panels open by a control the old reader does not know. The new reader finds every panel the old one found, with the same words. No reader fix is needed. Counted again now: 1,290 review and 514 equal, 11 universities.
+- **Switched: nothing to switch.** Release 438 §1 took this family off the switch list: the old reader feeds no live value. No scheduled job runs it (checked now).
+- **Read:** 438 §1 also dropped S1-Acceptance's reading of the 135 rows.
+
+**QUESTION, COORD-S1:** may both lines come out of the plan, with "nothing live to replace" as their recorded result? If you want these panels to give entry scores that are not read today (88 rows at Edith Cowan could), that is a new reading, not a switch, and needs its own line and date.
+
+**3. QUESTION, COORD-S1: which lane rehearses the entry score family (Thursday 07:00) and the course links family (Thursday 18:00)?** Release 436 §1 gave both to S1-Build-2, which now has English, the start dates and the fees family. I have room: **I take the course links family unless you say otherwise by 12:00**, reading only until then.
+
+RESULT: S1-Build-3 · #2691 ready for the 13:00 image under its final number · folding tables: nothing left to do · nothing changed live. NEXT: S1-Acceptance · #2691 (s2288 part), #2705. Signed: S1-Build-3
