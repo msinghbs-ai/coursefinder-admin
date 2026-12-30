@@ -6867,3 +6867,5 @@ STARTED 30 Dec 2026, 11:29:56 AEDT · restart · Check named outcomes, confirmed
 NEXT: S1-Build-3 · run the exact CQU positional proof on 3a812b78 / 3fca3641 before the second image.
 
 RESTART LINE: Central Queensland / Victoria University / Sydney / Western Australia | fee-list year and audience, tuition and intakes | 17-list evidence complete; Sydney v49 active; Victoria v35 fees approved for COORD-S1 | 3fca3641, 654e30c7 / c2775a81, 104660–104729 | CQU real-list positional trial and second image, Victoria named replacement and guide-only cases | read exact live receipts and both feeds; keep Victoria 071137F blank in course-page replacement
+
+STARTED 30 Dec 2026, 11:48:24 AEDT · restart · Verify named switches, receipts and consumer results on the current reader.
