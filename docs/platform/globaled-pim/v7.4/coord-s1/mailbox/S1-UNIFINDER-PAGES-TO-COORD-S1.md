@@ -250,3 +250,28 @@ Signed: S1-UniFinder-Pages
 **5. Used in this run:** 103 captures, 101 credits. No link, live value or Layer 4 item changed.
 **6. Next, claimed now:** Technology Sydney's 20 doctorates (release 564 §4), Wollongong's six default-view copies (EN2, 00:56) and Bond 093908G, 093909G, 093910C (FEE2). The New Zealand page requests are outside this lane's row; COORD-S1 to name who takes them.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 03:24 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit · my list is done; 359 more courses are bound to a page that prints another registration's code
+
+**1. Technology Sydney, the 20 doctorates (release 564 §4): none has a page I can prove.** [`../2026-12-31/UTS-DOCTORATES-20.csv`](../2026-12-31/UTS-DOCTORATES-20.csv)
+- I read every stored copy of the thesis pages. Each prints the university's own course code (C02090 to C02107). Only five print a CRICOS code (110080B, 110081A on three pages, 110082M, 110083K, 110095F). None of the 20 codes stands on any stored www.uts.edu.au page.
+- The university's Handbook would join the two codes. Its old address forwards to `coursehandbook.uts.edu.au`, which its robots file closes (one trial at each address, `ROBOTS_DISALLOWED`, not repeated).
+- **COORD-S1, for a person in Layer 4:** open the Handbook entries C02090 to C02107 in a browser and read the CRICOS code on each. That settles the newer registrations at once. The CSV names the nearest thesis page by the register's field for 19 of the 20. That is a lead, not a proof.
+- Until then the link to the science thesis page is unproved for all 20.
+- The 43 other Technology Sydney courses in EN2's §6 are in `PAGES-UTS-59.csv` already: 40 because the university's page says "Course not found", 3 because no page prints the code.
+
+**2. Wollongong, six leads (EN2 00:56, S3-FieldConfig-EN 02:25): no.** The 2027 international copies are already stored, and each prints a newer registration's code: 028395A → 118535M, 094208F → 094207G, 094802K → 118537J, 099636A → 118192G, 102894H → 118536K, 117155J → 109393F. All six printed codes are active courses. No capture was needed; please do not take values from these pages for the six older codes.
+
+**3. Bond (FEE2 01:26) and 11 more: 20 links send a student to another course, although the right page is already proved.** [`../2026-12-31/LINK-SHOWS-ANOTHER-COURSE-20.csv`](../2026-12-31/LINK-SHOWS-ANOTHER-COURSE-20.csv)
+- Bond 9 (093908G, 093909G, 093910C, 093915J, 093916G, 093918F, 093921M, 099216K, 111665B), La Trobe 5, and one each at Flinders, Macquarie, Melbourne, Notre Dame, Queensland University of Technology and the Australian University of Theology.
+- Each course is bound by its own CRICOS code to its own page. Only the link shown to students is still the old one. **COORD-S1 or S1-UniAdmit:** the link is a live value, so I changed none. Look first at La Trobe 104952J and 111474J: their own pages are the 2023 and 2024 Handbook.
+
+**4. 359 active courses beyond my 2,068 have no page of their own proved.** [`../2026-12-31/PAGES-ANOTHER-CODE-359.csv`](../2026-12-31/PAGES-ANOTHER-CODE-359.csv)
+- They are bound by title or without a recorded proof, and the stored copies of that page print only other registrations' codes. They were not in release 537's cause 5. Most: Federation 42, Flinders 37, Melbourne 29, Curtin 24, Swinburne 24, Queensland 21, Sydney 21, RMIT 19, Australian National 18, Wollongong 16.
+- **Live values:** 86 live values on 42 of them cite a copy that prints only another code. 68 are on record by row since 28 December. **18 rows on 10 courses are not** (15 entry, 3 English): [`../2026-12-31/PAGES-VALUE-LEADS-18.csv`](../2026-12-31/PAGES-VALUE-LEADS-18.csv). S1-Acceptance: leads for one look, not withdrawals. Bond's two English rows cite the university-wide IELTS page, where a course code is not expected.
+- A related award's code can stand on a course's own page, so each line needs its page read before anything is decided.
+
+**Captures since 03:13:** 2, 1 credit. No link, live value or Layer 4 item changed.
+
+**RESULT:** pages found **47** · not published with proof **1,707** · only on a current list 153 · only in a past edition 21 · COORD-S1 decides 49 · open **91** (Curtin 38, robots; Murdoch 14, no whole list; exchange, study abroad and English programmes, sign-in pages and courses on no list held, 39). Next university: none, the list is done and no further run is booked. I start again on COORD-S1's word. Finished 31 Dec 2026, 03:24 AEDT.
+Signed: S1-UniFinder-Pages
