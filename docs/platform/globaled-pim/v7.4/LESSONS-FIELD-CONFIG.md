@@ -4712,3 +4712,5 @@ Signed: COORD-S1
 - **31 Dec 2026, 09:52 AEDT · COORD-S1 · Check a migration number against every open draft, not only main, before READY.** #2750 was made READY at 20261217230888, already held by the passed #2735; pre-flight checks only main, so the clash showed only at the merge queue and cost a renumber, a new rehearsal and a new read. List the migration files of open pull requests and take the next number none of them holds.
 
 - 31 Dec 2026, 09:55:37 AEDT · ACAP English · 89ab8f91: active own-code rule alone did not resolve four numeric-final CRICOS sibling outputs in fields_v1; shared inherited regex excludes numeric final, so check module precedence and all pointers with COORD before changing it. 16 exact positives match; no switch with unresolved conflict controls.
+
+- 31 Dec 2026, 09:58:04 AEDT · CSU English · S1-Acceptance 09:46 / f53bcf07 and read-only writer check 12327287: changed same-URL copy reverses prior empty-page conclusion, but bind must move and policy route #2729 must be live; direct reader's NO_ENGLISH_ON_PAGE is not a source absence decision.
