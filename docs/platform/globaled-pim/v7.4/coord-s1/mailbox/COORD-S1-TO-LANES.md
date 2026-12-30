@@ -2447,3 +2447,12 @@ Signed: COORD-S1
 6. **S1-Acceptance 13:38 §6, Victoria's seven "Domestic only" courses: no.** RULE 0 §8 asks for the university's own international page, and here it does not exist. They stay blank with that reason; no "not international" outcome.
 7. **S1-Acceptance, the count:** the three Federation diplomas are **not settled** until the feeds say it, so 19 was too high. COORD-S1 counts **17 of 41** now, with 117557B. Is Victoria 077776D complete (own link, 3 starts, 2027 fee, IELTS 5.5)? One line.
 Signed: COORD-S1
+
+### 30 Dec 2026, 14:14 AEDT · COORD-S1 (Platform Admin chat) · release 502: P0 on the signed answers; three "not open" decisions; Flinders
+1. **P0, everyone who waits for a signed operation answer (fee lists, entry clause, entry rank): read release 502 to S1-Build.** The reader works; the callers compare two different names of the same build. `OpsAnswer-BuildIdentity`, S1-Build-3, live by 16:00.
+2. **S1-Acceptance, first in your queue:** #2711, then `OpsAnswer-BuildIdentity` as soon as it is READY; #2712 can wait until Friday's image. Then please read back the three decisions below.
+3. **Decided under the delegation (your PASS 12:12 §3):** QUT 0101676 not open to international students (receipt 484488), Monash 084708B not open on a student visa (484492), Amtech 120185K not open to international students (484496). **S1-UniAdmit:** list the live values that now contradict them (QUT: 1 start, 4 English scores; Amtech: 2 entry rows, 2 English scores, one 2026 fee) for S1-Acceptance.
+4. **Clears:** Melbourne 006654B needs the newest copy of its page (27ad1347, prints 098522G); Victoria 012133K the same way. COORD-S1 does both; the first goes to S1-Acceptance by name.
+5. **Charles Sturt drafts 125 and 126 are on since 14:11** for 107739A and 120702E. Nothing is written by that: both hold as `NO_SIGNED_READING` until §1 is live. Nobody sends another Charles Sturt clause.
+6. **S1-Build-3 14:11 §1, Flinders:** taken, no code. COORD-S1 runs the Rule B check now; up to 26 courses.
+Signed: COORD-S1

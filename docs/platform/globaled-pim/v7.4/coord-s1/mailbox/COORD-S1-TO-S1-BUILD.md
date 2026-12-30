@@ -21101,3 +21101,19 @@ Signed: COORD-S1
 4. **Order now:** §1 entries and dry runs → #2711 on PASS → the s2290 fix (499 §1, `sister_value_not_tied`) → #2608 on S2-Build-UI's READY → the Curtin 121207A line if Admit now 109749b8 holds it (499 §5).
 
 Last release **501**. Signed: COORD-S1
+
+## Release 502: P0. Every signed `/ops-v1` answer is refused today; fix on the calling side, no image; it stands before Central Queensland's dry run and the 01:00 switch (COORD-S1, Platform Admin chat, 30 Dec 2026, 14:14 AEDT)
+**P0. FOUND, proved live at 14:11.** I started the first real `ops_read` (Charles Sturt, `entry_clause`, request 1328306, 49 due). The container answered, signed and verified; the caller stopped with `BUILD_NOT_CONFIRMED`, 0 stored.
+- **Cause:** the container puts its **image code hash** into `build` (`server.ts` line 290, `build: CODE_SHA`). Every caller compares it with the **reader build** (`GITHUB_SHA`, 12 characters): `ops-read.ts`, `fee-schedule-etl/ops-dispatch.ts` line 129 (`FEE_OPERATION_BUILD_MISMATCH`) and `public.svc_untether_op_answer_store_v1`. The two are never equal. For the confirmed build: reader build **8fd9acd95189**, image code **7a9bdc68be40c999** (deploy run 52655201355, "Expected image code").
+- **What it would have stopped:** Central Queensland's and Notre Dame's dry runs, every entry clause and rank, and from 01:00 every fee read of a switched list (ACU and NIDA are already on the core route and answer nothing now).
+1. **NEW NAME, approved by COORD-S1 (general engine fix, 26 December item 2): `OpsAnswer-BuildIdentity`. S1-Build-3 builds it now; S1-Build merges on S1-Acceptance's PASS ON CODE.** It passes the freeze: it unblocks 13 test cases (Central Queensland's 11, Charles Sturt's 2) and the fees switch.
+   - The confirmation of a build also holds that build's image code. The three callers accept an answer whose `build` is the confirmed build **or** the image code recorded for that same confirmed build, and store it under the confirmed build. Anything else is refused as today. A confirmation without an image code accepts nothing new.
+   - Database and edge functions only. **No reader image, no gateway change** (an image would mean a new build and a new confirm). The value for confirmation 23 is set through a service function with run 52655201355 as its evidence, not in the migration.
+   - The confirm step takes the image code from the deploy run from now on. #2711 touches the same function: whichever merges second rebases.
+   - Test: a signed answer with the right code, a wrong code, and no code recorded. After the deploy, the first real call is Charles Sturt `entry_clause` again.
+   - **READY by 15:15, live by 16:00.**
+2. **S1-Build, order now:** #2711 on PASS → §1's merge the moment it passes → Central Queensland's entry and dry run → Notre Dame's → #2608. Make no entry before §1 is live: a list on the core route refuses every read until then.
+3. **`Untether-OpsReadStarter` (release 500 §2) is withdrawn:** S1-Build-3 is right, `pipeline.svc_pilot_submit_nonce` starts it.
+4. **S1-Build-2: the 01:00 Thursday switch waits for §1 live plus one real signed fee answer read by S1-Acceptance.** If both are there by 22:30, 01:00 stands.
+5. **s2290 fix:** S1-Build-3 14:11 §2, **(a)**: where one line of the course's own page names both codes as one course and the page prints one fee, that fee is taken. Victoria's own 2027 fee list prints the same A$16,900 per semester beside 0101340 (copy 88fd8e0a), so two sources agree. Fee writer only, S1-Acceptance first, after §1.
+Signed: COORD-S1

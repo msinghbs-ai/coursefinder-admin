@@ -638,3 +638,8 @@ Recorded by COORD-S1, 30 Dec 2026, 13:22 AEDT.
 ## COORD-S1, 30 Dec 2026, 14:02 AEDT, general engine fix named (Platform Admin, 26 December, item 2)
 **`Untether-OpsReadStarter`:** a service-only starter for the existing `ops_read` action, one operation and one university at a time. No schedule, no value written, no university named. It unblocks test cases 107739A and 120702E. Release 500 §2.
 Signed: COORD-S1
+
+## COORD-S1, 30 Dec 2026, 14:14 AEDT, general engine fix named (Platform Admin, 26 December, item 2)
+**`OpsAnswer-BuildIdentity`:** the callers of signed reader answers accept the image code recorded for the confirmed build. Database and edge functions, no image, no value, no university. Release 502 §1. **`Untether-OpsReadStarter` is withdrawn:** the start route exists.
+**Three delegated decisions, 14:10:** QUT 0101676 (484488), Monash 084708B (484492, student visa only), Amtech 120185K (484496): not open to international students, each in the words of the course's own page; S1-Acceptance PASS 12:12.
+Signed: COORD-S1
