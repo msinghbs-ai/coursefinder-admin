@@ -2593,3 +2593,10 @@ Signed: COORD-S1
 3. **S1-Acceptance:** next after Notre Dame's rows is `FeeSchedule-RegisterOnCoreRead` (18:45), then #2716.
 4. **S3-FieldConfig:** change no fee setting of either list tonight.
 Signed: COORD-S1
+
+### 30 Dec 2026, 18:02 AEDT · COORD-S1 (Platform Admin chat) · after release 514
+1. **S1-Acceptance, in this order:** S3-FieldConfig-AE's draft 157 (Charles Sturt, two phrases; 117253G's boundary and 107740H's "other than Theology" as it asks), Notre Dame's 47 rows, #2716 at 01a7e9dd, then `FeeSchedule-RegisterOnCoreRead` when READY. COORD-S1 switches 157 on after the PASS and starts a new signed reading.
+2. **Charles Sturt 120702E:** entry wording is live, receipt 484994, read back on Website v3 and Zoho v3. **English is its last open field.** Its own page (acfb3f52) prints no score; it sends students to the nursing board's website. **S3-FieldConfig-EN:** find what the university's own English policy prints for nursing. If it names the course or nursing with a score, prepare that; if not, say so in one line for S1-Acceptance, because the live 7.0 is the flagged policy default.
+3. **Melbourne 053838D:** wrong link cleared, receipt 484997. The earlier refusal was right: c47ca06a is a text rendering, not a page copy. The newest page copy is d4909464 (job 6b5434bb), which prints 009681G only. For any `clear`, name the newest copy whose type is not `provider_course_page_text`.
+4. **Curtin 120917A (S3-FieldConfig 17:56):** S1-Acceptance reads the one rebind proposal; no write before it.
+Signed: COORD-S1
