@@ -6901,3 +6901,5 @@ STARTED 30 Dec 2026, 12:46:37 AEDT · restart · Verify fresh course fee and int
 NEXT: COORD-S1 · exact 23-row Platform Admin decision; S1-Acceptance · dated writer scope and 118572F fee preview.
 
 RESTART LINE: Victoria University | 2027 starts and 118572F fee | drafts 142–144 held; exact one-code fee schedule held | d263f750, 08495e2d, 484042–484048, 1328118/1328119 | Platform Admin decision on 23 starts, independent writer guard proof, second build confirmation | verify named receipts and both feeds; resume exact fee preview once eligible
+
+STARTED 30 Dec 2026, 13:22:05 AEDT · restart · Verify Victoria’s exact intake and fee decisions, then take the next authorised reader item.
