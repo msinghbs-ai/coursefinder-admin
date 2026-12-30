@@ -1253,3 +1253,7 @@ PROGRESS · 31 Dec 2026, 04:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [
 STARTED 31 Dec 2026, 05:37 AEDT · restart · LANES § Live checked. Continue RMIT and compare official-link previews with the current stored sitemap and course-page evidence.
 
 PROGRESS · 31 Dec 2026, 05:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Link preview and current sitemap](../../universities/8e1adb6c-rmit.md): 11 search-results proposals withheld under the existing page-role issue; no exact replacement found there. The sole exact dated candidate in the stored check was 094157A's already-withdrawn start. BP366 and three Layer 4 link reviews still held. FC-40 retains Western Sydney's 52 intake pairs with COORD-S1. New reader pages and credits 0.
+
+STARTED 31 Dec 2026, 06:37 AEDT · restart · LANES § Live checked. Continue RMIT and prove the central international application deadline scope on its own page.
+
+PROGRESS · 31 Dec 2026, 06:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Signed central deadline source](../../universities/8e1adb6c-rmit.md) separates application, acceptance and selection dates. Four named Semester 1 leads have a live matching start; 3 March fails the pre-start check on four controls and Semester 2 remains unpublished. RMIT closing rule is unset and the deployed image awaits confirmation. One stored page read, one Firecrawl credit. BP366 and three Layer 4 links remain held. FC-40 retains Western Sydney's 52 pairs with COORD-S1.
