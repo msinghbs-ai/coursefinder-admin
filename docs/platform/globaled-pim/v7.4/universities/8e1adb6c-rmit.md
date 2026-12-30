@@ -1696,3 +1696,22 @@ The stored signed current-build check on linked evidence with open, hash-matched
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 First English version, draft v39, ready: 127 of 127 cases, job `b8fd83c5`. 172 pages do not prove the international view. 114236K writing is too high live. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+## 31 Dec 2026, 06:37 AEDT cycle · central international application deadline proof
+
+RMIT remains claimed. Migration `20261217230870`, confirmed reader `8fd9acd95189`, fees v36 and intakes v38, skip-filled off. Release 582 permits diagnostic readings on deployed `7f3a3edb9bc5` while confirmation is pending. Release 586's source check found the RMIT international application calendar had no stored copy. Governed capture `c59377ad-94c9-467f-9c1e-58ffc3d6d8d8` stored one page. The `page_text_v1` job `7f46d9e9-83c6-46a0-889b-51e7769e8308` completed 1/1 on the deployed image, untruncated, with evidence `32ffbca3-2ffc-4020-8e3a-238080f3d761` and matching SHA-256 `78c2d4fce95e7165a45cc9567ac8923647664677dfa7e156b91f0307fee909ad`. The page explicitly identifies the deadline column, gives separate acceptance and interview dates, limits the table to Semester 1 2027 and says Semester 2 and 3 dates are forthcoming. It excludes programmes with late-enrolment restrictions from its general deadlines.
+
+The four earlier Apply now cases (006591A, 0100714, 060830J, 110982H) all start 1 March. Their 3 March deadline is too late under the writer's pre-start check, and this central page leaves the July dates unpublished. The general vocational 10 February row likewise cannot be used for an 8 February start. Keep interview, credit-assessment and offer-acceptance columns out.
+
+Four specifically named lead cases have a live 1 March Semester 1 start and no application deadline. Retain the following printed dates as test expectations, subject to exact course and offering proof, the late-enrolment exception and the governed closing-date gate:
+
+| CRICOS | Named qualification | Semester 1 application deadline printed |
+|---|---|---|
+| 058234C | Master of Social Work | 17 February 2027 |
+| 107035M | Graduate Diploma in Occupational Health and Safety | 24 February 2027 |
+| 107034A | Master of Occupational Health and Safety | 24 February 2027 |
+| 116818E | Graduate Certificate in Dispute Resolution | 27 November 2026 |
+
+The same 24 February row names 0100711 (Graduate Diploma in Early Childhood Education); it has no active dated 2027 start to match. No dates were written. `closing_rows_rule_v1` returned null for RMIT. Test the named qualification, the Application deadline column and the Semester 1 heading in the RMIT closing setting after the new reader is confirmed, with 3 March and July as refusals. Verify the live writer before committing a deadline.
+
+BP366 still has no enforced exact-course scope, qualified fee source or signed annual-column receipt. Three official links remain pending Layer 4. Western Sydney's 52 pairs stay with COORD-S1 under FC-40. RMIT §4 held checks 0 → 0, §4b receipts 0, gain 0 courses. One new page captured and read. Window `03a56a8d-4752-42f4-af4e-1ab62ea35137` closed. Capture receipt and plan balance 38,311 → 38,310 reconcile to one Firecrawl credit despite zero in the window tally. No AI charge.
