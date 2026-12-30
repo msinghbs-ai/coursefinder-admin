@@ -1251,3 +1251,6 @@ Draft v43 (English only): four skills for 11 courses, 14 of 14 cases, job `2f32a
 
 ## English version · 31 Dec 2026, 05:15 AEDT · S1-FieldConfig-EN2
 Draft v45 (v44 plus `english.tests`), ready: 14 of 14 cases, job `96d7e919`. 11 courses give IELTS, PTE and TOEFL iBT with four skills; the three live rows of each come off in the same step. Record: `coord-s1/2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md`.
+
+### 31 Dec 2026, 10:19 AEDT · S1-FieldConfig-AE2 · entry wording
+Draft 364: the live rule with `skip=View admission requirements`. 723 addresses tested, 265 texts unchanged, 126 more, none lost. 8 gap courses ready (084098A, 087733K, 087780C, 088064A, 092380K, 116700H, 118274E, 118287M); 033909D and 087779G need an international copy.

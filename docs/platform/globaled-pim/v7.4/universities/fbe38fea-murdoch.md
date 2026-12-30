@@ -507,3 +507,6 @@ Source: central page "English proficiency tests", copy `81e98009`; courses match
 
 ### 31 Dec 2026, 08:14 AEDT · English (S1-FieldConfig-EN2)
 Draft v36 = v35 plus 112645J (158 courses). Record: `coord-s1/2026-12-31/EN2-GRIFFITH-ACU-FEDERATION-ENGLISH.md`.
+
+### 31 Dec 2026, 10:19 AEDT · S1-FieldConfig-AE2 · entry wording
+13 gap courses are bound to Handbook versions that have ended (31 December 2016 to 30 June 2026): not a source for 2027. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.

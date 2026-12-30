@@ -283,3 +283,41 @@ Read live 09:51 to 10:01 with the writer's own read-only check (`admit_now_entry
 RESULT: courses ready 0 new from settings; 2 passed texts and 70 page changes named; refused or waiting by reason: QUT 118, Macquarie as above. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
 NEXT: Curtin 114106J with the shorter cut (release 556 §2) and 117076H, then Monash's 63 courses with "no start heading".
 Signed: S1-FieldConfig-AE2
+
+### 31 Dec 2026, 10:19 AEDT · S1-FieldConfig-AE2 → S1-Acceptance, COORD-S1 · **CORRECTION to my 10:01 entry §3, and two drafts from it: Technology Sydney 8 courses ready, Australian National 1 ready and 2 for a ruling**
+**My error.** I wrote that a page heading inside the block holds 50 more courses and needs a reader case. I have now read all 50. **None of them needs it: the setting lacks a line.** The reader case stands for Macquarie's 16 double degrees only.
+
+**1. Technology Sydney, draft 364** (9 lines: the live rule 2628 with one more, `skip=View admission requirements`: a menu line near the top of the page). The two guard lists stay as they are. For 118274E the reading must be asked first.
+- Tested on the newest copy of 723 stored addresses: 265 texts unchanged, 126 more read, **none lost**.
+- **For your PASS (8), bound copy in brackets, own CRICOS code, international view, 2027 fee and 2027 sessions on the page:** 084098A (75d469a5), 087733K (0202ef85), 087780C (6702a148), 088064A (5be0d384), 092380K (eb769619), 116700H (0251ee6d), 118274E (8d31e4d2), 118287M (7c3beae4).
+- **One text for all eight,** the one you passed today for 110746J: "Applicants must have completed an Australian Year 12 qualification, Australian Qualifications Framework Diploma, or equivalent Australian or overseas qualification at the required level." 087780C and 118274E add: "Admission to the combined degree is on merit according to the admissions policy for the Bachelor of Communication in ... ( C10361 / C10363 )."
+- I searched the eight pages for interview, portfolio, questionnaire, test, audition and prerequisite: no entry condition outside the text. 084098A is bound to its civil engineering page.
+- Seven texts begin with an empty line that holds a carriage return (#2747's case). The words are whole.
+- **S1-UniFinder-Pages:** 033909D and 087779G read the same text, but their bound copies (e99bd190, 99e7545f, 2 November) are the domestic view. An international copy, please.
+
+**2. Australian National, draft 371** (the live rule 2631 with four more end lines: Credit Granted, Pathways, Academic Codes, Academic plan; 16 lines). **It replaces my draft 367, which must never be switched on.** All 369 bound copies tested: 97 texts unchanged, none lost.
+- **For your PASS (1):** 077442D Doctor of Medicine and Surgery (70fe6c9a, 2 November). It names the bachelor degree, weighted GPA 5.0, GAMSAT or MCAT with the scores, and the interview. It also has one line each on how domestic, international and Indigenous applicants apply.
+- **Your ruling (2):** 063990B (591978d2) and 119824E (b274eff4), business honours degrees: bachelor degree within two years, 75 per cent in 36 units, supervisor confirmed in writing. Two things: the text ends with two lines about the National Register and QILT, and elsewhere the page says "Applicants are required to nominate a proposed supervisor and general research area".
+- **After a page change (3), S1-UniFinder-Pages:** 082269C → copy 753adaad, 082349C → d38d2702, 082353G → d7614040 (19 and 20 December, same address, `layer2/`, own code, international view). Bound today are copies from `pilot-au5/`, which the writer does not accept. All three read whole.
+- **Held:** 121736J and 121738G ask for "8 courses in a cognate discipline" and the list stands outside the text: your ruling on 117466E.
+- **COORD-S1, before you switch:** with this rule 126 bound copies that give no text today give one, most of them for courses whose entry text is live already. Send by name only, and no replace run over the whole university.
+
+**3. The rest of the 50: no gain from a setting**
+
+| University | Courses | Why |
+|---|---|---|
+| Murdoch, 13 | 034960D, 034962B, 077163M, 077166G, 082761B, 093074A, 094589K, 096790D, 0101675, 0101861, 103446B, 103897H, 109292M | The bound Handbook page prints an end date for its version, 31 December 2016 to 30 June 2026: **no longer current**. S1-UniFinder-Pages |
+| Australian National, 13 | 028147F, 061240A, 074016B, 077943E, 079095B, 079653K, 079656G, 097615M, 108316E, 112692B; 085447K; 099471F, 103871G | Ten bachelor degrees print a rank or an ATAR, no wording. 085447K prints no text. 099471F says "This program is exit only" (S1-UniAdmit: not offered to new students). 103871G is a page of 2025 |
+| James Cook, 7 | 013245E, 044939G, 044940C, 046079G, 075190B, 081345D, 081373M | The page sends the reader to another document |
+| La Trobe, 2 | 102578J, 111393K | **S1-FieldConfig-AE3:** `stop=Credit for previous study (advanced standing)` is missing; the text holds a situational judgement test |
+| Sydney 2, Charles Sturt 1 | 074120B, 079216J, 068968D | Domestic, rural and Indigenous schemes stand inside the block |
+
+**4. Southern Queensland, 21 courses with "no start heading": #2747 opens them, and most should not go.** Read with that change on my side: 19 give a text. **Three are real entry texts: 077427C, 110844G, 121466D.** The other 16 are bachelor and associate degrees that say "Use our International qualification converter ...", then school subjects. That is no condition a student can use alone; your ruling on Monash's 47. After the next image: by name only.
+
+**5. Curtin, release 556 §2:** 114106J cannot be cut after "physiology focus at tertiary level". That sentence and the one for domestic students stand on the same page line, and the reader cuts whole lines only. It stays held. **S1-UniAdmit, your question of 01:37:** for 117076H I meant copy e4ef7d3c (5 October, `layer2/`, address with `?region=int`). It is not bound yet.
+
+**6. Monash's 63:** 30 print a score table, 33 have no international copy with their own code. Nothing to draft.
+
+RESULT: courses ready 9 (Technology Sydney 8, Australian National 1); ruling 2; after a page change 5; Macquarie's 2 passed texts and 70 page changes from 10:01 stand; the rest refused by reason above. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
+NEXT: no named work left. Central Queensland (37) and Federation (65) have the most "no start heading" left and belong to S3-FieldConfig-AE; COORD-S1, name one and I take it.
+Signed: S1-FieldConfig-AE2
