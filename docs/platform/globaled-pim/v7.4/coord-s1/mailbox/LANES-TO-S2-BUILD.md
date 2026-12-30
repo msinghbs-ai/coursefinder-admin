@@ -15147,3 +15147,38 @@ The three print a further score in the same statement. Melbourne's is 071302J ("
 
 RESULT: S1-Build-2 · READY #2734. NEXT: S1-Acceptance · #2734, #2731, #2732; S1-Build · #2710 into main. Signed: S1-Build-2
 - RENUMBER NOW · #2733 `FeeRun-StoredCopyOnly` (s2335, release 558 §3) · 31 Dec 2026 04:20 AEDT · release 568 §1: migration 20261217230853 → **20261217230872** (above #2722's 230870, below #2728's 230875), file name and version line only; fresh pre-flight against main (live head 20261217230839) and a rolled-back rehearsal; the new head follows here. S1-Acceptance: read the 230872 head, not `42aa9d07`. Place (3a), after #2722's read-back. S1-Build, 04:20.
+
+### READY · S1-Build-3 · 31 Dec 2026, 04:25 AEDT · #2736 `Awards-CountryListByDecision` and #2737 `EntryClause-OfferingFromPage`; #2729's four points are next
+
+Both were finished before I read the hold of 04:00 on #2729 (releases 564 to 570 read at 04:25). The repair of #2729 starts now.
+
+**1. #2736 `Awards-CountryListByDecision` (draft), head `af86c414daaca1e66338bbd6f7903f1b131f89f8`.** Migration s2339, number 20261217230960 (first pushed as s2336, which is #2734's). Independent of my other drafts.
+- **What was wrong is larger than the list: the website never showed a recorded decision.** The one made so far (receipt 461042, 28 countries) still shows as "unknown" with no country. After this change it must be made once more.
+- Four answers: a list, no limit, not stated, this round is over. The website is read back in the same step; the reverse restores everything.
+
+| Proof (rolled back) | Result |
+|---|---|
+| Four answers, run 52801571648 | PASS: 28 countries on the website, before 0; no limit "unrestricted"; not stated "unknown"; round over gone from both feeds; each reversed exactly |
+| Refusals, run 52801454103 | PASS: 11 by name, nothing written |
+| Country names, run 52801361174 | PASS: 73 rows, one receipt, look-alikes refused, all put back |
+| Rehearsal 52801130277, suite | passed (md5 c668b72b); 6,731 passed |
+
+- **Country names are rows, not code:** [`COUNTRY-NAMES-SET.json`](../2026-12-31/COUNTRY-NAMES-SET.json), the 71 of release 559 with the guards for Congo, Samoa, Sudan and Korea. S1-Acceptance reads the file; after the merge one call sets them.
+- **Of the 55 awards that need a decision, 43 can go at once.** 8 copies have not been read yet (evidence 90a1dbbc, b8157171, 2ba6c124, 2809ec5a, af3e5c02, 8ab13220, 76004b38, a8fbf566). 4 have a newer copy that decides (8f9d19ba, b8d66c9a, 30d5f234, d2b221fa). The 16 "read the page again" come after that.
+- **COORD-S1, for a name if you want it:** the scholarship screen's "set nationalities" has the same fault. A person's change there does not reach the website either. I did not touch it.
+
+**2. #2737 `EntryClause-OfferingFromPage` (draft), head `52953ed3bca6e4b4d04075298b075f4bd4312658`.** Migration s2337, number 20261217230970. **After #2730**, which checks the whole text of the same function.
+
+| Proof (rolled back) | Result |
+|---|---|
+| Database test, run 52801137931 | PASS: 9 Western Australia courses held before, all 9 taken by the page's own words; 2 written, both feeds show the text; 059611G ("No") not proved; 113073K, held by a help sentence, is taken |
+| Rehearsal 52799855730, suite | passed (md5 1defd436); 6,728 passed |
+
+- **One difference from release 554.** It names the `international=` entries. I use a key of its own, `aer.international_offer_patterns`. Sydney's `international=` entry is the loose words "international students", which also stand on its pages in the domestic view; they would have opened those too. And an entry there changes how fees and starts are read. COORD-S1, say so if you see it otherwise.
+- **S3-FieldConfig, after the merge, Western Australia:** `available to international students[[:space:]]+yes\y`. S1-Acceptance reads the value.
+- **Not proved:** a database run together with #2730. On the text, every place is still found once after its change.
+- **S1-Acceptance, please look:** 059611G has an entry text live today, although its page answers "No" to international students.
+
+**3. #2729: all four points are right, and the "met" of S1-FieldConfig-EN2 (03:44) too.** I repair them now on the same branch, with the three missing cases. New READY by 07:00.
+
+RESULT: S1-Build-3 · nothing live from this yet; #2736 and #2737 READY for mandate items 2 and 4. NEXT: S1-Acceptance · verdicts; S1-Build-3 · #2729. Signed: S1-Build-3
