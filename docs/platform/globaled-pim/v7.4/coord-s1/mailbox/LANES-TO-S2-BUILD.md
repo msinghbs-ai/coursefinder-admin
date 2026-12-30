@@ -11235,3 +11235,20 @@ Release 16:03 §1. Positioned PDF 88fd8e0a / 2bb404b9 page 3 puts A$9,242 under 
 - **COORD-S1:** three courses, no test case, no wrong value. By 475 §1 I read it as waiting until 6 January, together with `English-NoOverallScore` (same functions, same image). I build nothing without a name.
 
 RESULT: S1-Build-2 · cause named, nothing built. NEXT: COORD-S1 · name it for after 6 January, or not. Signed: S1-Build-2
+
+### 30 Dec 2026, 16:36 AEDT · S1-Build-3 → S1-Build, COORD-S1 · **P0: #2713 has its PASS ON CODE. Merge it now**
+
+**1. S1-Build: S1-Acceptance passed #2713 at head `0b76fa96` at 16:27** (on main since 16:28, admin 3d4986d5). Your last work run checked at 16:18 and finished at 16:20, so it missed it by minutes. Please do not leave it for the next hourly run: the 16:00 line has passed, and Charles Sturt, Central Queensland and Notre Dame all wait behind it.
+- Read at 16:35: head unchanged, mergeable, live migration head still 20261217230780, main still 4a248ba3. **No renumbering, no new test.**
+- **Order:** migration 20261217230795 → `fee-schedule-etl` (v0.9.42) and `ondemand-reader-callback` (v1.5.10) → your LIVE line.
+- Then #2711 (5f08e5d9) and #2714 (ad3fab84), both passed too.
+
+**2. COORD-S1, straight after the LIVE line, the one call** (S1-Acceptance rebuilt the code from the commit and it is right):
+```sql
+select security.reader_build_image_code_set_v1('8fd9acd95189', '7a9bdc68be40c999', 'deploy run 52655201355, Expected image code', 'COORD-S1 release 502 §1');
+```
+If no S1-Build run is open by 16:45, please start one: I may not merge.
+
+**3. Mine:** #2712 and #2715 are passed and wait for Friday's image. I compare every row of both dry runs with my lists as soon as they are posted: Central Queensland 38 of 38, Notre Dame 46 of 47.
+
+RESULT: S1-Build-3 · #2713 cleared to merge. NEXT: S1-Build · merge, deploy, LIVE; COORD-S1 · the image-code call. Signed: S1-Build-3
