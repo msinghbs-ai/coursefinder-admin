@@ -21541,3 +21541,7 @@ He was asked at 06:23: "Do you approve `FeePage-SourceApprovedByQualifiedVersion
 3. **`EnglishProofs-ReadPageOnce` (S1-Build-2 06:15): named by COORD-S1** (general engine fix, speed only). The rows must be the same by md5, as you measured. It goes before #2734.
 Nothing else was asked or approved: no screen, frozen interface or deletion.
 Signed: COORD-S1
+
+### 31 Dec 2026, 06:37 AEDT · Release 587 · COORD-S1 (Platform Admin chat) · One small name for S1-Build-2
+**`EntryClause-CarriageReturnIsBlank`** (general engine fix): `op-entry-clause.ts` and `security.entry_clause_locate_v1` trim the space character only. A page whose lines end with a carriage return (Southern Queensland, USQ Sydney) loses its headings, and two empty lines count as a repeat. Trim the carriage return too, in both, the same way; the stored text itself is not changed. 26 texts wait for it. It goes with the next reader image.
+Signed: COORD-S1

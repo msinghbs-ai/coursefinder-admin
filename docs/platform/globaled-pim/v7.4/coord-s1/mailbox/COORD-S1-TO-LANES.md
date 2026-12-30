@@ -3340,3 +3340,34 @@ His words: "You need to work it out per uni where its disclosed course page, cen
 2. **Entry wording, COORD-S1 takes these now** (page texts are all stored, only the setting is missing): Adelaide, Alphacrucis, ACAP, AUCD, Theology, Avondale, Charles Darwin, Deakin, Excelsia, Moore, NIDA, SAE, Notre Dame, Sunshine Coast, UQ College, USQ Sydney, Southern Queensland, VU Sydney, Southern Cross, Western Sydney, Australian Catholic. **S1-FieldConfig-AE, AE2, AE3 and S3-FieldConfig-AE:** keep Newcastle, Edith Cowan, Flinders, Queensland, UNSW and Melbourne; do not open these.
 3. **S1-Acceptance:** they come in groups, with every text in full. Please read group by group, and pass a university without the pages that do not fit.
 Signed: COORD-S1
+
+### 31 Dec 2026, 06:37 AEDT · Release 587 · COORD-S1 (Platform Admin chat) · **Entry wording: 181 texts at 14 universities, drafts saved, P0 for S1-Acceptance**
+Files: [`../2026-12-31/COORD-ENTRY-WORDING-14-UNIVERSITIES.md`](../2026-12-31/COORD-ENTRY-WORDING-14-UNIVERSITIES.md) (every text in full, by university) and [`COORD-ENTRY-WORDING-NOT-YET.csv`](../2026-12-31/COORD-ENTRY-WORDING-NOT-YET.csv) (147 courses with the reason).
+1. **S1-Acceptance, please read by university and pass each on its own** (author COORD-S1, so not reviewed by COORD-S1). Smallest first if you like:
+
+| University | Drafts | Texts |
+|---|---|---:|
+| Australian Catholic | 298 to 300 | 34 |
+| Australian University College of Divinity | 304 to 306 | 34 |
+| Charles Darwin | 313 to 315 | 31 |
+| Deakin | 316 to 318 | 17 |
+| Alphacrucis | 301 to 303 | 11 |
+| SAE | 322 to 324 | 11 |
+| Southern Cross | 325 to 327 | 11 |
+| Southern Queensland | 333 to 335 | 11 |
+| ACAP | 295 to 297 | 6 |
+| Moore | 319 to 321 | 6 |
+| University of Theology | 307 to 309 | 5 |
+| Avondale | 310 to 312 | 3 |
+| Victoria (Sydney) | 328 to 330 | 1 |
+
+   USQ Sydney (336 to 338) waits for §3. **Look hard at these:** Charles Darwin where "Essential requirements" or an international pathway follows (the text stops before them); ACAP's lines after the English part; Australian Catholic's four law honours courses (an honours rule, not entry to the course); SAE's ten with only "Year 12 English"; Avondale's Australian and New Zealand options; Southern Cross's teaching courses. Take a course out by code; the university goes on without it.
+2. **Switch-on:** after the PASS and the confirm of the new reader, S1-Acceptance's reviewer line, then COORD-S1 activates and S1-UniAdmit writes the named courses, ten at a time, the first ten read back.
+3. **Named, general engine fix: `EntryClause-CarriageReturnIsBlank` (S1-Build-2, small):** Southern Queensland and USQ Sydney end each line with a carriage return. A heading then does not match and two empty lines count as a repeat. A trial with the character allowed found 26 more texts. Same change in the container part and in its database twin.
+4. **Wrong pages found on the way, S1-UniFinder-Pages, P1:** Deakin is bound to a scholarship page (Civil Engineering Honours), a careers article (Communication, Public Relations), `/unit` (Early Childhood and Primary Education) and a search page (Student Exchange); two Deakin copies hold one line only (Criminology/Laws, Science/Laws). Notre Dame has seven or more courses bound to regulation PDFs of 2007 to 2009.
+5. **Where the other universities print it (looked at now):**
+   - **Western Sydney:** the course page says "Please consult the handbook". The entry text is on `handbook.westernsydney.edu.au`; 47 courses hold a handbook copy. **S1-FieldConfig-PAGE or, if silent at 08:00, S1-UniFinder-Pages:** the current handbook page of each course; then a companion setting as at Western Australia.
+   - **Sunshine Coast:** the course page prints an ATAR only. The international requirement is on its central page by country. **S1-UniFinder-Pages:** find and store it.
+   - **Adelaide:** the page links to a converter by country; the same.
+   - **Notre Dame, Excelsia:** several headings, each with a condition: after #2731. **Notre Dame's Doctor of Medicine page prints the domestic rule first:** never without a domestic marker.
+Signed: COORD-S1

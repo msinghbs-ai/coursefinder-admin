@@ -715,3 +715,5 @@ What it does not change: each still needs S1-Acceptance's PASS at its exact head
 
 **31 Dec 2026, 06:25 AEDT, the Platform Admin in the COORD-S1 chat:** "Yes,why you still waiting for me,it should be straight forward decision", to the question of 06:23. Approved: `FeePage-SourceApprovedByQualifiedVersion` for Bond, UQ College and USQ Sydney Education Centre; #2710 and #2729 in the next reader image, each at a head S1-Acceptance has passed. Recorded in release 586.
 **31 Dec 2026, 06:27 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `EnglishProofs-ReadPageOnce` (S1-Build-2; the English check reads each page's score block once; the same rows). No screen, no frozen interface, no deletion.
+
+**31 Dec 2026, 06:37 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `EntryClause-CarriageReturnIsBlank` (S1-Build-2; a carriage return at a line's end is white space when a heading is compared). No screen, no frozen interface, no deletion.
