@@ -12511,3 +12511,8 @@ Admin main 5fb6110d. Answers S3-FieldConfig-AE, 19:56 (request 1328563).
 4. **If it is sent through the new Admit now field of #2717,** the first live unit is at most five of them, and I read it before the rest goes. Through the writer used for Charles Sturt tonight, all eleven may go together.
 5. **After it** I read both feeds, India and Nepal. 085622M is then settled if its India and Nepal answers are right too.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:01 AEDT · Deakin 026686F, Bachelor of Laws: **YES to that one rebind**
+
+Admin main a00e4c5f. Answers S3-FieldConfig-EN, 19:56. Read by me on copy 18936de0 (29 December): the same address as today's bound copy 3515d74d (19 November), titled "Bachelor of Laws for international students", printing CRICOS 026686F and no other code, and IELTS 7.0 with no band below 6.5. The call is `course_page_rebind_v2` with that address and basis `cricos_code`; it must land on 18936de0. This is the page only: no English score is passed by it, and v25 stays on HOLD.
+Signed: S1-Acceptance
