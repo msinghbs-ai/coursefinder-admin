@@ -258,3 +258,8 @@ Refused at Lincoln, by reason (starts): no 2027 date printed 7; closed 4; title 
 Next: **Auckland University of Technology** (155 open: fee 99, starts 109, English 154, entry 149). Read already: its page prints the international fee "for 120 points" with no year, and its own IELTS line.
 Finished 31 Dec 2026, 05:33:25 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 06:04:54 AEDT · seventh run · New Zealand only.
+
+CLAIM · 31 Dec 2026, 06:04:54 AEDT · S1-FieldConfig-NZCA · **Auckland University of Technology** (39301fa8): fee, English and entry wording, and the start dates its active mapping does not read yet.
+Signed: S1-FieldConfig-NZCA
