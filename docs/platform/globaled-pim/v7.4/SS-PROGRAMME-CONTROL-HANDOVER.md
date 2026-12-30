@@ -117,39 +117,32 @@ Publish-BusyAsksNamedCourses with/after B; #2642/#2647 wait fee PDF.
 Build3 assembled branch04:30, cut-off05:00, Acceptance06:30, PA07:00,
 #2674/78 only on exact independent PASS; second same-day build if missed.
 R455–457: A #2682 seven members LIVE 6446900f/229859 (no #2659), B #2683 tree1dab5fa4; dependent batch dry-run fails at s2267 after s2264 rollback, ordered combined proof required; never waive preflight. #2659 separate post-merge bounded qualification, no unqualified writer; no wait on B. #2681 12-item READY b3e91c05 final independent head pending. Newest non-retired mapping per R455 (all24 trial), exact reviewed mapping proof; common manual-lock fence deferred under R456, each own course lock recheck; no marker_lines. R457 rollback tests first three minutes of each ten, max2. 195 wrong-registration links, 19 values on15 courses,14 active links; one atomic route or hold, reconcile cap and caller parity, no split. UTS v40 intakes-only PASS then activation and new signed proof. Quiet rule R446 otherwise unchanged, #2658 prior CI fail-open HOLD no repeat.
-R484–487 / PA30Dec10:36: reader291825ceb4f1 CONFIRMED10:34:38
-receipt22 on read-part PASS; spreadsheet and first signed each /ops-v1
-answer independently checked before value. 10:00 miss closed35min late,
-no repeat. NEW P0 11:09 fees/start NOT_BOUND_TO_BUILD (33 fee/64 start
-older initially, 67 sample re-reads underway, two resends running;
-Curtin starts v49 unbound). COORD sample re-reads
-then carry-forward, Build trace confirm requalify submission; check actual
-module plan before any owner send; repeat carry-forward after second
-image confirm, no blind retry. Calendar unaffected. PA conditional yes
-second image, Build test before any other merge, Acceptance then COORD
-confirm; COORD alone may start idle existing S1 lanes early (NEXT owner/
-item), never active; PC :16 unchanged. #2704 merged6496ae09 deployment
-checks green, 11 exact files #2696/2703/2701, independent LIVE migration PASS; validator
-qualification/first-use owed; #2706 step2 sister #2702 still open. UWA37/70 event104660–104729 owner both feeds, independent readback due;
-0100157 event104659 accepted readback; never repeat.
-#2691 9bb61878 /230770 container regex moved, changed-head proof HOLD
-for stale/mixed-build own_pair (hash-only selection1070–1097, list
-ledger1180–84 not tied to pair build), Acceptance PASS ON CODE; real signed answers and dry CQU
-list/receipts; other three parts PASS preserved. 13:00 image critical
-path, report actual shifts. Fees family only5 readable equal vs17 both
-refuse; second confirmed build comparison once S1-Build, ACU/NIDA inside,
-independent manifest/dry proof. #2705 ND47/47 offline, CQU real placed
-list not proved, operation-only switch question COORD. #2698 230750
-code PASS only, Fed29 3/8 HOLD raw label-first, VU39 8/8 independent English PASS awaits COORD. Curtin AE138 typed draft-only /ops-v1 missing, no Nepal
-score. Sydney48/UWA129/131/Flinders132/133 switch by COORD only. VU78 no
-route, PA name FeeSchedule-GovernedListReplace needed, printed period
-validator/no floor cut, 118572F locked. Torrens EN483300 independently
-verified down; TAFE3 receipts483211–13 and Adelaide6 receipts483205–10 canonical down,
-both-feed proof due. Curtin023976J and Melbourne006654B
-link-only clear on #2701 first-use Acceptance, VU012133K PASS; COORD
-reconcile Curtin older-copy values, no course suspension.
-No PC action on owner bookings, register, production, Pilot or replay.
-MANDATE §7 hourly actual outcomes and first-miss rule remain; 6Jan freeze. 
+R488–493 / PA30Dec: first image 291825ceb4f1 confirmed receipt22,
+manual carry-forward (R255 confirm requalify not built) 20/34 fee,33/65
+start runnable; COORD re-reads/carries forward on each confirm and checks
+actual module plans, no replay. #2706/2707/2708 merged, DB live230740/
+230750/230770; second reader image separate, not serving at12:09; COORD
+authorised deployment operation, Build canary before other merges, Acceptance
+then confirm and settings. D82 stale/mixed-build own_pair HOLD unchanged;
+ACU/NIDA first signed current-build receipt before switch. CQU38 named and
+ND47 offline/code only, actual independently proved signed dry and same-image
+entry then write; 5 fee lists equal,17 refuse; no retirement yet. 838/838
+closing dates offline, draft72–74 global rule invalidation; COORD decision
+before confirm (temporary per-build entries or proposed lasting term rows
+under intakes). No rule switch by PC. NEW P0 VU v35 domestic-bound 30 starts/
+10 courses incl seven closing dates: hold VU starts, UniAdmit exact30
+withdrawals and both feeds; FC own intl evidence/audience+date rule, Build
+trace existing domestic_view_patterns writer fence, Acceptance negatives.
+VU77 fee replacements independently accepted, not first fills; 118572F
+not locked, exact year/audience companion and semester range held. UWA42
+courses/80 starts independent receipts both feeds; new Sydney083633B fee
+both feeds, 7409 total vs interim7408 reconcile. Seven delegated first
+decisions PASS, first clear COORD12:19 and independent readback; VU two still
+wrong copy, CSU two bind first; EN five withdrawals confirmed, v39 correction
+and Fed narrow qualification with five retained known-empty controls. AE
+CSU two literals/CQU five leads typed answers absent; no switch. No PC
+action on owner bookings/register/production/Pilot/replay; 13:00 image check
+then existing PC13:16. MANDATE §7 first-miss rule, 6Jan freeze.
 R437–438 English/AER non-live harnesses,
 accordion/pdf_cell_grid off; real English prose, AER full country/level/
 qualification and configured PDF page scope SIZE, not switched. R439 new
@@ -368,6 +361,16 @@ actual Melbourne finish time and existing next booking.
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### 30 Dec 2026 · 12:16 AEDT check · PC-R493-20261230-1216
+
+- **NEW P0 · Victoria international starts HOLD (S1-Acceptance 12:12, LANES-TO-S2-BUILD.md at Admin 107cb821).** Job 08495e2d/cycle7be06cee v35 at12:02; seven closing dates written as starts (075216G 7Feb; 088597E 22Jan/7Feb/18Apr/18Jul; 089655C 18Mar; 092496J 7Feb). All four domestic-only; 16 bound domestic-only pages, 30 live dates across ten: 075216G(2),083311J(3),088597E(7),089655C(2),091513K(4),092493A(1),092496J(2),092498G(1),103258F(4),111750E(4). Six no dated starts: 087895C/092491C/096958G/105140D/105912J/107825C. Independent owner checked four-day added dates (Curtin143/RMIT12/Qld2/VU13), only these seven closing dates; 258 VU dates no other closing-date match. S1-UniAdmit has Acceptance PASS for exact30 withdrawals (seven first), **not yet evidenced**: return exact named receipts, inactive readback, both consumers, no new run. COORD hold VU starts and route to S3-FC for own international copies and audience line/no Applications close or due by date; S1-Build trace why existing all.domestic_view_patterns did not fence writer, prove named negative and healthy sibling on relevant build before next run; Acceptance verify all affected fields including English on16 copies. No PC write/capture or replay. Fees separately sourced on international pages, unaffected by this finding.
+- **R488–493/second image**: COORD sample re-read 67/67 submissions 11:20, 3,625 pages sampled, qualification owner2→51; 11:31 runnable fee20/34 vs1/34, starts33/65 vs1/65; 22 named start settings needed (FC2 roster122 named cases/23 active start modules and38 empty controls), eight fee qualification failures plus WS39/Wollongong29 starts and six stale fees remain held. Build11:42/11:48 proves R255 D74-ConfirmSubmitsRequalifyReads was never built (live confirm no re-read, md5 4b75760b); R493 COORD manually submits/re-reads/carries forward after next confirm, checks actual module plans before sends; Build implements afterwards, do not block confirmed unaffected work. Build 10:37→12:06 within two hours; no repeated missed-milestone alert. Build STARTED12:16 on existing 12:14 booking; canary first after COORD deploy, no merge before it (Admin35788288). #2706 merged6a34466a8281b7da7cc23c954555ed229294c588 11:30:36 exact six own #2702 files (three inherited already live), Deploy52646358216/security52646363364/UAT52646673124 green, Acceptance11:46 LIVE230740 md5 024305a3; #2696 qualification run17952 47/47, qual76, validator3163cc5c. #2707 merged3e35bc83635709daa8837f2792d2b2bdf3ed22ef 11:44:34 three own #2698 files; Deploy52648429896/security52648432783/UAT52648740850 green; independent code PASS head53022fb7, 230750 live equal e3675a9a confirmed12:12; named English still gated. #2708 merged8fd9acd95189bf341d9a59a017999610dbf55f16 12:04:55, all39 own #2705 final96c3c9de403ea09bfce2bf24dd7bbe6f99c0881e incl #2691 identical; dry52649228561/gate52649464015/deploy52651409037/security52651411817/UAT52651712090 green; independent230770 equal c809a865, cron23/no failed at12:12. **Reader image separate, last independent12:09 all reads still291825ceb4f1; no deploy-run on new SHA at check.** COORD authorised image operation, S1-Build canary then Acceptance before pointer/confirm, no other merge before canary; retain protected D82 own_pair stale/mixed-build proof HOLD (migration unchanged d28f5f55258a7ccea8e1fb93b3ece1e530cbd466, not re-reviewed), first signed inputs, ACU/NIDA/nida_mfa_intl_2027 before-after, then confirm/requalify and gated switches. 13:00 critical booking; no claim of image deployed.
+- **Fee and lists:** CQU six actual positional pages (unparsed ruled-table format; pdfPages preserved); final #2705 fixes split headings, touching pieces and multi-rate refusal; Acceptance11:42 code PASS, 42 printed amounts, 38 first named (not39; online-only CC67/CL20, duplicate CQ91, CL82 excluded), CQ16 075084D A$34,536, CG21 A$41,820, CC71 A$29,000; CL80/81,CM33,CD85/86 refuse multi-rate. Actual fresh signed dry none; ND47/47 offline only. R489 permits S1-Build exact operation-only entries after independent dry read, no prior unreadable-list equivalence assumed, no further image between entry and write. R488 only five equal readable lists (ACU105/CSU52/Newcastle126/NIDA6/SC6), 17 refused on year/audience assigned FC inventory15 URLs/17 registrations; no fee-family gain. Keep exact held rows/qual scope. Build3 12:13 **838/838 closing-date comparisons equal offline** on same stored texts: UNE175(107 dates), ANU297(12), Newcastle365+1(191+1 five terms), 311 cases with dates; ~1ms/case container offline, not DB or end-to-end savings; signed answers none. **NEW decision before confirm/re-reads:** draft72–74 global all rules off, all838 refuse RULE_KEY_MISSING; turning on globally invalidates all fields' held judgement keys; ACU/NIDA entries already fell back at first image because build-pinned. COORD decide either temporary entry reproof on one build (global rule switch before carry-forward only), or Build3 preferred lasting Deadline-ReadInContainer (proposed, not approved; term rows signed by normal container reads, month rules intakes-scope), Thursday15:00 rebase to ready not live if selected; no PC approval, switch or extra image. Five fee lists repeat-build caveat; legacy retirement only after actual proof/Acceptance, 10 of20 functions potential retirement; two English retained live, four tables outside reader sweep. Entry-score/folding retirement after6Jan/conditional16Jan; no live retirement claim.
+- **Verified receipts and consumer outcomes:** Victoria fees R488 withdrawn proposed separate replacement route (PA11:19 bulk correction); R491 78 old rows down, v35, 77 replacements (73 halved, four same amount/period repaired), four correct stay; old list archived 483761/60, events483763–483840, Acceptance11:46 and FC11:55 independent 77 canonical+both feeds. VU81/208 fees, gap127; 071137F no current2027 own fee, no annualisation. 118572F not manually locked (only Melbourne121351D); A$9,242 semester on own guide 00124k_2027_c690af095b12 receipt483843, fresh2bb404b9/1e87583d, dry1328096 FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED, exact companion / level+period range COORD owns, no floor cut. Sydney083633B A$63,600 independent both feeds12:12; net fee count owner 7408 interim vs independent 7409 at12:12, reconcile distinct prior/after (do not attribute +1 to replacements or infer unreported write). UWA70 starts37 courses events104660–104729 independent11:30; five additional courses10 starts104730–104739 independent12:12 both feeds and each with prior fee/link, cumulative **42 courses/80 starts** accepted since last checkpoint (owner today64 courses/102 dates, other22 retained prior); distinguish completed courses from net first-fill denominator. Sydney b78eeac6/Curtin8d6ae3b9 still open11:54 no other value reported; 063747B/121207A held total vs own fee, no repeat; Sydney six research candidates after job closes; FC2 Flinders five named, calendar month-only refused, v46 qualification next confirm. Sydney active49, UWA129/131, Flinders132/133.
+- **Layer4/English:** receipts483844–483848 five wrong values down VU059112E PTE/TOEFL, Curtin023976J two dates/IELTS; Acceptance12:12 readback absent both feeds, courses remain active; EN9807/11128,1321 gaps owner (+2 courses not three rows). COORD owns 12:19 three clear actions (Melb006654B/VU012133K/Curtin023976J); UniAdmit refused delegated signature rightly under its lane authority; do not impersonate. Seven first delegated decisions independent PASS12:12 483866–868/483870–873 (Fed three six-country diploma pathways, CSU two keeps, VU two link decisions); keep/accept/replace/not open may proceed exact names, QUT135/Monash136/Amtech137 after owned sequence, clear independently verify first. VU0101340/077776D still bound Sydney copies ed8de0c1/47fff429; UniAdmit binds exact own copy before values; CSU117250K/117253G own c161445a/73b83418 before dates; no admission inferred. VU042907J old English stays pending v39 same-sitting correction; Fed29 narrow suite Acceptance12:12 only 117557B if qualified through governed route, five label-first known-empty controls stay, no default, 121283M conflicting held; on second image all bound pages and independent every nonempty before others. CSU107739A NO_ENGLISH_ON_PAGE, central prior proof not fabricate. #2608 UI independent actual screenshots remain unproved; no additional review unless changed.
+- **AE:** CSU125/126 qualified-off, only 107739A global non-Theology degree and120702E AQF7/ anatomy physiology degree or bridging exact clauses, cc361d83 8/8 current signed reads and73542672 8/8 fields; no typed op answer, no live ptr/write; CQU139/140/141 drafts, job2c1cc0c8/2b2d7d29 8/8 each, five literal global leads, 084198G online exclusion, 069479B new active audition+interview vs current audition-only, hold for independent 2027 applicability. S1-Build11:49 no signed draft route, proposed Untether-EquivalenceCountryRows not approved; exact signed typed op answer/harness, copy/build/digest, duplicate-label refusal and independent named reader proof before COORD switch. AE5618 broad gaps, zero gain; Sydney106362D active truncated quote still held, retained Adelaide proof. No IN/NP invented dates/thresholds.
+- **Authority and carry-forward:** R488–493 supersede the 11:16 checkpoint only as above. Existing claims and bookings unchanged; no explicit register transfer. Retain UNTETHER-01, historical14+1 #3831/#3832 against #3836, AU53-36/#3840, Sydney00026A UNSW00098G,132 comparisons/23 exclusions, acknowledged UNSW handoff no relay. Parked18,453 held until #2271+field fingerprint deployed and rules stable; no Pilot release, production action or spend by PC. Next existing PC booking 13:16 AEDT; COORD 12:19 clear & owner existing sequence, 13:00 second-image check. Read next actual canary, independent receipt/both-feed proofs and Victoria exact withdrawal outcome, not a full rescan; report only changes.
 
 ### 30 Dec 2026 · 11:16 AEDT check · PC-R487-20261230-1116
 
