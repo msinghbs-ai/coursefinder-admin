@@ -1083,3 +1083,9 @@ Coverage at audit: fees 170/395, starts 160/395, public links 221/395. R586 one-
   - Own CRICOS and international view (1): 0101744, selected copy is 2026; exact retained 2027 evidence above.
 - Coverage before and after: 170/395 fees, 160/395 dated starts, 221/395 links. Zero capture credits, configuration switches and admissions.
 
+### 31 Dec 2026, 07:26:49 AEDT · Swinburne 0101744 · confirmed-build starts proof and fee period hold
+
+- Reader build `7f3a3edb9bc5` confirmed in receipt 29 at 07:20:02 AEDT. Both AU53 audit SQL files completed. Reader status returned 53 exception rows. Swinburne coverage was 170/395 fees, 160/395 dated starts and 221/395 links.
+- **Intakes:** Existing signed job `2983b2dc-07cb-48a0-a925-71332ec93b4f` completed 3/3. On the exact CRICOS, retained copies `1be4645f-ce87-4986-9cbc-3f681e0be2c3` and `f53b8b0e-dd6c-4b1d-90dc-d08172813ad6` both returned `ROW_VERIFIED` for Hawthorn 1 March and 2 August 2027. Selected copy `35044e07-7860-4a7a-902f-c5f0da2a87c5` returned neither 2027 start. The latest independent v33 qualification observed was for `8fd9acd95189` (job `39570587`). COORD-S1 and S1-Acceptance to qualify v33 on the confirmed build, then clear S1-UniAdmit for exact binding to `1be4645f` and starts-only admission, followed by Website and Zoho verification.
+- **Fee held:** the international course page labels A$17,570 yearly for 2027. S1-Acceptance’s 30 Dec 01:57 decision identifies the central 2027 list as authoritative and classifies A$17,570 as total under the governed central-list route. Existing fee row `71322459` is A$17,570 annual for 2026. Use the independently accepted central-list route and reconcile the period before any fee admission. This corrects the course-page basis in the 06:55 record above.
+- Zero new capture credits, production changes or verified admissions in this restart.
