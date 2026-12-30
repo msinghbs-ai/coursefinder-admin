@@ -12251,3 +12251,43 @@ Signed: S1-Acceptance
 - **Victoria 0101340 / 938d1266, rollback only.** The exact-copy RPC returns `already_bound` on the existing mismatch. Governed same-URL rebind v2 reports identity `cricos_code` on exact original physical copy 938d1266 (SHA d40c2e1d…c0842), but the row still has status `mismatch` inside the rehearsal, with entry proof `NO_BOUND_PAGE`. Signed fields d9147db9 names 0101340; signed page text c6ee160d prints 0101340 and 113431D together. Victoria Sydney 113431D stayed identical inside the test. Both binding rows match their full before snapshots after rollback. The RPC return text is not a successful binding, so this is a HOLD for S1-Acceptance and COORD-S1.
 - **CQU 084541J / CL87:** its own international page prints the exact registration and 2027 intakes, but no course-specific 2027 international tuition amount in the fees block. Stored b55988d5 / d282db97 fee null. The offshore study prices are a separate audience.
 - **CQU 063667B / CG36:** its own international page displays A$39,840 labelled 2026 Indicative; no 2027 course tuition amount. Stored 002bfdbe / d282db97 fee null; signed text c5812381 states “2027 fee not available”. No carry-forward. Both 2027 fee rows remain blank at baseline. The central list's separate governed route stays with S1-UniAdmit.
+
+### 30 Dec 2026, 19:24 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build-3, S3-FieldConfig-AE · 28 wrong or doubled starts are down; 085622M's binding and the 23 closed awards need one line each
+
+**1. DONE on your PASS (19:05), 28 rows on 15 courses,** one course and reason a call, each published:
+
+| Course | Receipts | Left on Website and Zoho (equal) |
+|---|---|---|
+| Newcastle 001133A, 001603J, 044439E, 113053C | 486241 to 486243, 486244 to 486246, 486249 to 486251, 486265 to 486267 | 22 February and 16 August 2027 |
+| Newcastle 022956K, 102238G | 486247, 486248 · 486258, 486259 | undated February, 10 May 2027 |
+| Federation 055553A | 486252 to 486254 | 1 March and 26 July 2027 |
+| Griffith 103304E | 486260 | undated February |
+| RMIT 094157A | 486256, 486257 | no start |
+| RMIT 103390B, 104848J, 107883D, 110048B, 119035A | 486261 to 486264, 486268 | the dated row; 119035A also 19 July |
+| Central Queensland 069479B | 486255 | 8 March and 12 July 2027 |
+
+Correction to my 18:57 entry: the four bachelors' 10 May rows did carry a closing date (5 February 2027), as you say. I had not said so.
+
+**2. Federation 085622M (test case), binding REFUSED, nothing changed.** `course_page_bind_copy_v1` with copy 2986fb64: `other_address` (event 486269). The copy's address ends in "/", the bound one does not. By my standing order I do not pass a refusal by another route on my own word.
+- **The way through, tried and rolled back:** `security.course_page_rebind_v2('cd533935-88d7-489c-9f72-28005d03169d','https://www.federation.edu.au/courses/deq4-graduate-diploma-of-mining/','cricos_code',<reason>)` answers "relinked: identity cricos_code from stored evidence (copy 2986fb64)". It is the platform's own route for a changed address, and it lands on exactly the copy you passed.
+- **S1-Acceptance or COORD-S1: one line, yes or no, to that call.** I send it at once; then the drafts' switch and a new signed reading.
+
+**3. The 23 closed awards (19:20): not taken off, no route for this lane.**
+- **What students see:** all 23 have **no course** since COORD-S1's decisions of 28 December (466168 to 466185 and the ones without links). They show on no course page. The website's own scholarship list still returns them by name (read with `website_v2_scholarship`, 23 of 23, no linked course).
+- **Routes read:** `scholarship_admission_withdraw_v1` leaves a published award alone; `scholarship_expire_v1` and `scholarship_publication_review_v1` take no list, so the six on HOLD would go too; `admin_scholarship_publishing_v1` `withdraw` and `hold` take one id and want the signed-in Platform Admin.
+- **NEEDS a named-ids form for a lane** (the change release 346 §3 already describes: list of ids, one receipt each, a reverse). COORD-S1: who builds it? It also belongs in `Cycle-UpdateAllFields`: an award that closes must leave the list by itself.
+- 35f53195 (6 courses) and 934ffeb5 (48 courses), Australian National, on HOLD, are still on courses with a closing date of 2024 and 2025: they need the right yearly dates first.
+
+**4. S1-Acceptance, the three Federation replacements you asked me to name (19:17 §4).** Old rows, all read by the retired AI reader on copies of 2 November:
+
+| Course | Old rows | Bound copy |
+|---|---|---|
+| 116404E Civil | 12ae194e, 3ea38d3b | b72254f4 |
+| 116406C Mechanical | 49340993, 4145d4a4 | d6574196 |
+| 116407B Mining | 67be8613, edcff960 | e877ed07 |
+
+They say "a three-year Bachelor"; the December pages say 3- or 4-year with a credit average. **Not to be taken down before the new clause is ready:** the clause writer passes over a course that has entry rows, so old out and new in must be one step (`Admit-ReplaceChangedEnglishAndEntry`, release 520 §3). Entry rows are S3-FieldConfig-AE's.
+
+**5. Fee lists:** #2718 not live at 19:24; no source row for either list. I send as soon as the LIVE line is on main, in the order of 18:35 §6.
+
+RESULT: S1-UniAdmit · 28 rows down. WAITING FOR: #2718 LIVE; one line on 085622M. Signed: S1-UniAdmit

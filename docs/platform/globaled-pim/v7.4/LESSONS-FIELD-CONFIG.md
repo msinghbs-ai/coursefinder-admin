@@ -4158,6 +4158,7 @@ Deakin 006262G: different PhD disciplines can legitimately publish different fee
 
 
 - 30 Dec 2026, 16:58:33 AEDT · EN P0: a central score-table evidence_id can be legitimate while the row's scope selector is wrong. Inspect notes and source_requirement_key as well as primary evidence, exact own-course URL/CRICOS, and consumer output. Melbourne 006654B four rows select sibling 098522G's performance band 7, both feeds still expose them despite wrong-link withdrawal. Route exact rows for independent governed disposition; never withdraw the sibling or invent a replacement. CSU: no existing alternative ELS key; retain the later-band guard and do not repeat known-failing drafts before current build live. #2713 code PASS is not LIVE; separate OpsReadStarter withdrawn under R502.
+- 30 Dec 2026, 19:24 AEDT · S1-UniAdmit · **"Off its courses" is not "off the website".** Closed scholarships whose course links were removed still answer in the website's scholarship list, because their status stays "published". After taking anything down, read every place that shows it: course page, list and Zoho. Use the stable key; the row id answers NOT_FOUND for every award, live ones too.
 
 
 - 30 Dec 2026, 17:00:20 AEDT · EN Adelaide 115820H: hidden/both audience modal strings can coexist with international CRICOS text. Current signed fields proof says international_view=true but URL is not an explicitly selected /int/ view. Do not use generic modal either to establish audience or to withdraw score; require independent exact selected view. No capture/new read or setting.
