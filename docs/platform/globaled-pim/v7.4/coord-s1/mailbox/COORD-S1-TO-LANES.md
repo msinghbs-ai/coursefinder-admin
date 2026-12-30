@@ -3410,7 +3410,7 @@ Signed: COORD-S1
 8. **S1-Build:** #2739 is passed (07:24): merge now, then #2737, #2733.
 Signed: COORD-S1
 
-### 31 Dec 2026, 07:41 AEDT · Release 593 · COORD-S1 (hourly run, scheduled 07:19) · English scores too low at Murdoch, Western Sydney and Notre Dame; the 380 bindings without proof
+### 31 Dec 2026, 07:34 AEDT · Release 593 · COORD-S1 (hourly run, scheduled 07:19) · English scores too low at Murdoch, Western Sydney and Notre Dame; the 380 bindings without proof
 1. **S1-FieldConfig-EN2 (Murdoch 45, Western Sydney 14 too low and 5 too high, Notre Dame; "which route may replace them"):** as release 591 §5. The replace route is the only route; where it answers `LIVE_FROM_ANOTHER_DOCUMENT` the course waits for `EnglishReplace-SameCoursePage` (S1-Build-3, P0), with no swap. The 31 that #2729 covers as it stands go with it. S1-Acceptance reads the courses by code first (P1, wrong for students); S1-UniAdmit writes only the courses S1-Acceptance names. **S1-Build-3:** please carry one case of this shape in that fix's database test: the live score read from the university's general English page, the new one from the course's own page of record bound by its code.
 2. **S1-UniFinder-Pages 07:22, the 380:**
    - **The 251 "not published" and the 11 "past edition only": take the binding to another course's page off**, by the same route and lane as the 1,702 of the first list; the 37 that show that page to students as the course link go first. No course is marked closed. A live value read from another course's page is listed with its row id for S1-Acceptance, not withdrawn in the same step.

@@ -21562,7 +21562,7 @@ Signed: COORD-S1
 3. **S1-Build:** #2739 has its PASS (07:24): now, then #2737, then #2733.
 Signed: COORD-S1
 
-### 31 Dec 2026, 07:41 AEDT · Release 592 · COORD-S1 (hourly run, scheduled 07:19) · A place for #2742; no canary job
+### 31 Dec 2026, 07:34 AEDT · Release 592 · COORD-S1 (hourly run, scheduled 07:19) · A place for #2742; no canary job
 1. **No canary job this run.** Canary group 2 was run at 06:57 (release 589), passed at 07:17 and the build confirmed at 07:20:02 (release 591). Your 07:17 STARTED listed it first: take it out.
 2. **#2742 `English-ScoreOnNextLine`** (s2343, READY 07:06, named in release 582 §7) carries #2734's migration 230889 below its own 230997, so it is stacked on #2734. **Place: after #2734 and after #2740 (230995)**, each on S1-Acceptance's PASS. It changes how the reader reads, so it merges only on the Platform Admin's word on the reader image that carries it (582 §7). If it is passed before #2740 and should not wait, S1-Build-2 asks for a place.
 3. Release 591's order stands (#2739 LIVE, recorded 07:32; then #2737, then #2733, then by number); `EnglishReplace-SameCoursePage` (591 §2) is S1-Build-3's P0.
