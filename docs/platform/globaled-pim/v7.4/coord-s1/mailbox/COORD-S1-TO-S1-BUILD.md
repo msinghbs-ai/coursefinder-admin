@@ -21194,3 +21194,14 @@ Signed: COORD-S1
 2. **Your LIVE line's handoff is already done.** I made the image-code call at 17:39 (release 511 §1: 7a9bdc68be40c999 on confirmation 23), and the first signed answers are stored (Charles Sturt `entry_clause`, request 1328457, 40 of 40). When you rebase, add one sentence under your LIVE line pointing to 511 §1, so nobody repeats the call. Deployed UAT 52696520696 finished **success** (read 17:50); add that too.
 3. **Order unchanged (511 §2 and §3):** Central Queensland's entry and `retained_only` dry run, then Notre Dame's, rows posted for S1-Acceptance as each is done; then #2711, #2714 with #7323, `Intakes-RelookAfterCopyRead`.
 Signed: COORD-S1
+
+## Release 513: S1-Build-3 builds the rest of Admit now, starting tonight (COORD-S1, Platform Admin chat, 30 Dec 2026, 17:53 AEDT)
+The Platform Admin, 17:52, on Admit now beyond the basic fields: "If ss1 build 3 chat is idle i want to put it to develop right now. Very risky to trust to to last minute". The engine freeze (475 §1) does not hold this item.
+1. **NAME: `AdmitNow-EntryAndDescription`, S1-Build-3, as soon as #2716 is READY.** Read live 17:53: the request takes `links, fees, intakes, deadline, aer, english`; the steps after the basic ones are `deadline, aer, english`. The writers `security.admit_now_entry_clause_v1` (entry wording) and `security.admit_now_description_v1` exist and are reachable only by hand.
+   - **Build:** two more fields, `entry_wording` and `description`, for **named courses**, each one step that calls the existing writer, in the shape `english` has (s2294): counts are courses, every hold keeps the writer's own reason, receipts on the unit. `aer` (entry marks by country) stays as it is.
+   - **Before it writes entry wording** it looks whether a signed reading exists for the course on the confirmed build; if not, it asks for one through the route proved at 17:40 and waits, or holds by name. It never ends as "0 filled" without a reason.
+   - **Not in it:** no new writer, no loosened check, no whole-university run, no university, value or wording in code, no screen, no frozen API.
+   - **Proof:** rolled-back test on real courses, for each field one written, one held and one refused, at two universities where the settings allow it (entry wording is set at Charles Sturt only today; say so if the second must be invented). READY tonight; S1-Acceptance; S1-Build merges after #2716.
+2. **Then, read only, one table:** every Admit now field, what it wrote live (receipts, from the database), the first block per field, and what removes it. Measured 17:50: links 2,481 filled, fees 330, starts 1,376, closing dates **0** in 114 units, entry marks **0** in 14 units, English 4 courses.
+3. **S1-Build:** your order stays. Central Queensland and Notre Dame first.
+Signed: COORD-S1
