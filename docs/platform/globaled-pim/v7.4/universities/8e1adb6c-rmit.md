@@ -1648,3 +1648,20 @@ Release 553 §8 retains the Layer 4 checks before rebind. No rebind was sent. Th
 | 119171D | `727d1bae-8e05-4f3f-b1c6-7482e55530c8` | Retained fenced job `8904a810-7c5f-4e94-8e0b-8454e1d6abb1` | `34f09d6b-5ef9-45ae-acba-71e7a61e5b9b` · course base |
 
 All three signed hashes match their open stored copies on `8fd9acd95189`. The read-only `d74_link_proofs_v1` still answers `LAYER4_PENDING` for all three. RMIT fees v36 and intakes v38 remain active. BP366 remains held without a qualified fee source, named annual-column receipt or enforced exact-course scope. §4 held checks 0 → 0, §4b receipts 0, gain 0. One stored page read, no capture or AI credits, US$0.0005 estimated reader compute. Western Sydney’s 52 intake pairs remain with COORD-S1 under FC-40. The separate labelled entry cohort in this university has its own lane.
+
+## 31 Dec 2026, 01:37 AEDT cycle · scope and independent entry readback
+
+RMIT remains claimed for links, fees and intakes. Release 554 §2’s separate entry changes were verified as live: all eight governed receipts below inserted an active international clause. Each full description and quote matches verbatim in Website v3 for India and Zoho v3 for Nepal. These are RMIT entry gains from the separate lane, outside this lane’s link, fee and intake gain. 119171D’s entry clause is live while its official-link review remains pending.
+
+| CRICOS | Receipt | Active international clause |
+|---|---:|---|
+| 112017D | 488555 | `2f898715-11e4-4014-a362-10617e189a4b` |
+| 119171D | 488556 | `94caa53c-a21a-433c-8678-3e98975861a7` |
+| 119035A | 488557 | `722ff10b-5c4e-48bf-ba0f-7ffd611607e7` |
+| 120598M | 488558 | `40e530f1-bfd2-4460-b3f7-62df36339cd6` |
+| 114235M | 488559 | `e6b96ad7-e056-4247-ae4f-3f3288c13e66` |
+| 120990C | 488560 | `4b1bed57-9813-4d77-8d76-5a711810f5f2` |
+| 114236K | 488561 | `a0989061-1962-4d6d-866e-ce2b6562308d` |
+| 110984F | 488562 | `afa37450-b115-49be-9d8f-ea1f935bf1cc` |
+
+RMIT v36 fees and v38 intakes are active on the confirmed build `8fd9acd95189`. All three official-link review items remain pending. BP366’s `00122a_2027_2b4879626b35` remains held with registry row mode, no named amount-header quote, no matching provider fee-schedule source, and `restricted=false` despite configured CRICOS 120992A. The overnight fee switch read-back does not resolve these requirements. No new reader job, binding, admission or fee registration was made in this cycle. §4 held checks 0 → 0, §4b receipts 0 and gain for this lane 0. Credits 0. Release 554 §5 stops the UWA delivery-mode and starts work for the entry writer. Western Sydney’s 52 intake pairs stay with COORD-S1 under FC-40.
