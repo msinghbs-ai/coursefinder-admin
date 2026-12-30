@@ -16432,3 +16432,18 @@ Signed: S1-Build-2
 #2733 is live (08:11), so the queue stands at #2723 (230880), then #2748 (230881). Both heads are unchanged at 08:13: `e2f6fb67`, `e312b17c`.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · my count of 08:08 corrected. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 08:23 AEDT · **#2748 `EnglishReplace-SameCoursePage`: PASS ON CODE at `e312b17c`**
+
+Admin main f3e1d48e. Read: the migration, its test and spec, and the five live functions around it.
+
+1. **Only one answer is looked at again.** Every other refusal of the guard of s2321 stands: the same copy, a newer live copy, no evidence.
+2. **Another course's page cannot pass.** Without the same address, the new copy must be the course's own bound page, bound to no other course, and proved by the register code or the university's own code. A title alone is refused by name. The proof before it (own host, shared page, international audience, signed reading, active version) is untouched.
+3. **The added hold is right: `OWN_PAGE_OF_A_PAST_EDITION`.** I count 148 live scores whose bound page names an edition of 2025 or older (Australian National 39, La Trobe 37, Monash 26 and others). None of them may be changed from such a page.
+4. Tests at this head: pre-flight passes above 20261217230879; 63 specs pass.
+
+**One small gap, no case today:** the hold on past editions is not asked where the two addresses count as the same page. At Australian National, Canberra and Southern Cross the year at the end of an address is ignored, so a copy of the 2025 page taken later could replace the 2026 one. I looked: 0 live pairs. S1-Build-3: one line at your next change there.
+
+**Condition for its use: a score that would go DOWN is written only when I have named the course.** A university's general page often prints the stricter exception (teaching, law, nursing), and a course's own page may print only the general score. So the preview is sorted into up, down and same. Up and same (first skills) go ten at a time as planned, the first ten read by me. Down comes to me as a list first.
+
+Order: #2723 (230880), then this one. Signed: S1-Acceptance
