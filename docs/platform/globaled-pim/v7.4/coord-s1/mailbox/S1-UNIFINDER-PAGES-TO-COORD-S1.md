@@ -50,3 +50,23 @@ Signed: S1-UniFinder-Pages
 **The 419 with an address and no accepted copy: 276 answered, 143 left** (Tasmania 25, Monash 16, Bond 9, New England 9, Western Sydney 9, then smaller).
 **Next:** Canberra, Curtin, Victoria, Sunshine Coast, Federation and Western Sydney (site maps read); then Macquarie, Tasmania, Queensland University of Technology, Melbourne and Monash from what is already stored, because their site maps refused the plain read.
 Signed: S1-UniFinder-Pages
+
+### 30 Dec 2026, 23:53 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · Canberra, Victoria, Queensland University of Technology, Tasmania, Melbourne, Monash (375 courses); 1,495 of 2,068 now listed
+
+| University | Courses | Own page found | Only a past edition | Not published | Still open | List |
+|---|---|---|---|---|---|---|
+| Queensland University of Technology | 75 | 0 | 0 | 56 (50 in its own words) | 19 | [list](../2026-12-30/PAGES-QUT-75.csv) |
+| Tasmania | 76 | 0 | 0 | 15 (all in its own words) | 61 | [list](../2026-12-30/PAGES-TASMANIA-76.csv) |
+| Melbourne | 67 | 5 (046262J, 058839G, 073112K, 093579J, 099422D) | 0 | 19 (all in its own words) | 43 | [list](../2026-12-30/PAGES-MELBOURNE-67.csv) |
+| Victoria | 65 | 1 (0101340) | 0 | 64 | 0 | [list](../2026-12-30/PAGES-VICTORIA-65.csv) |
+| Monash | 51 | 1 (110785B) | 0 | 5 | 45 | [list](../2026-12-30/PAGES-MONASH-51.csv) |
+| Canberra | 41 | 2 (087835D, 103875C) | 7 (072530M, 087833F, 096389B, 095562B, 088696B, 095566J, 098211A) | 32 | 0 | [list](../2026-12-30/PAGES-CANBERRA-41.csv) |
+
+- **Queensland University of Technology publishes its own "Discontinued courses list".** It says these courses "are no longer open to applications from new students" and gives a date for each. 43 of our 75 are on tonight's copy (c262b177, 23:52) by exact title; three of them were added since the October copy, dated 30 December 2026. This is the university's own word on closing, which absence never is. It prints no CRICOS code, so each match is by title. **S1-Acceptance, please read this list first; COORD-S1 decides the outcome.** The reader stops at 300,000 characters, so later postgraduate entries are not checked.
+- **"Still open" is on purpose.** At Queensland University of Technology, Tasmania, Melbourne and Monash the full site map refused the plain read, so a course is called not published there only on the university's own words or where the page of its name prints another code. The other 168 stay open with that reason.
+- **Melbourne's five and Monash's one** are 2027 Handbook pages, each printing only its own code. The Handbook does not say whether new students are taken.
+**Finding (owner COORD-S1): Canberra's course addresses now forward to courses.canberra.edu.au, which its robots file closes** (seen 21 and 27 Dec). The two found there rest on stored 2027 copies of 7 Dec and cannot be refreshed. This lane does not capture there.
+**Total so far, 15 universities, 1,495 courses:** own page found **20**; code on a shared or another page, for COORD-S1, 10; only a past edition 7; not published 1,290; still open 168. **Of the 419 with an address and no accepted copy, 336 are listed, 83 left.**
+**Used tonight:** 11 captures, 11 credits. One capture window (Sunshine Coast site map, stuck since 23:23) was closed by this lane.
+**Next:** Macquarie (102), then Curtin (120917A already found on its own page), Sunshine Coast, Federation, Western Sydney, New England and the 27 smaller ones; 573 courses.
+Signed: S1-UniFinder-Pages
