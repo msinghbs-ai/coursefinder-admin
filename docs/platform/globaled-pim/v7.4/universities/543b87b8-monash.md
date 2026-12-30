@@ -1246,3 +1246,20 @@ Paired v3 responses 12/12 parity; no typed admission evidence. Native sheet 2/2 
 ### 30 Dec 2026, 16:37:20 AEDT · 028955G redirect and exact commencement
 
 The old canonical `/study/course/m6010?international=true` resolves to the [international Clinical Embryology M6010 page](https://www.monash.edu/study/courses/find-a-course/clinical-embryology-m6010?international=true). bda3ecdf / fenced a7b58115 on 8fd9acd95189; exact 028955G, 19 January 2027. Selected copy is the redirected page; D74 returns OFFICIAL_COURSE_BINDING_MISSING. Canonical link still uses the legacy route. No active 2027 start. Keep the exact source in the governed official-link review; after the official binding is accepted, recheck D74 from the existing job before asking UniAdmit for the date.
+
+## 30 Dec 2026, 21:37 AEDT cycle · v34 current-build comparison
+
+**For S1-Acceptance, COORD-S1 21:19 §4.** The governed `fields_v1` job `8c507105-585b-415a-b33b-bcd5e62dedcd` used the qualified Monash v34 on confirmed reader `8fd9acd95189`. Its manifest names v34 and digest `b20bf1dc668292690833137803494f8600ba04a2a2f63241fe77c85ac884c86d`, the same as the v33 qualification source job `c8e2783a-500a-4811-897b-9f44b2568323`. All eight exact retained cases returned fenced, current-hash results and their singleton CRICOS and international view. Intake payloads, quotes and empty reasons match all eight prior results.
+
+| CRICOS | Exact evidence | Current result |
+|---|---|---|
+| 097256G | `42508828-3de5-4d2f-b277-d114ebe4cc75` | 2027-03-01, 2027-07-26 |
+| 028955G | `4bcf4b95-2af8-4501-a2f1-4084aaa884c5` | Empty · no_match |
+| 079582J | `51e3f1c6-69cb-4a1a-bb89-c506e344237c` | Empty · no_match |
+| 056414D | `700e75e0-9b11-4edd-91aa-d62df87cd1d0` | 2027-03-01, 2027-07-26 |
+| 085441E | `8e7102f8-6c8f-44eb-9b7f-8e0c8dc1337b` | 2027-03-01, 2027-07-26 |
+| 077237J | `b813e10f-ddb5-434c-83bb-027328358e8f` | 2027-03-01 |
+| 028955G | `bda3ecdf-93bf-42a1-a5c1-790ada131f0c` | 2027-01-19 |
+| 079580M | `dbde0c32-fac7-4fc1-9e85-4fda5f01b9cd` | 2027-03-01, 2027-07-26 |
+
+Ten candidate dates in the six controls that print a commencement. The exact redirected 028955G copy repeats “This course commences 19 January, 2027.” The second 028955G control and 079582J both stay empty. At readback, intakes v32 remains active. The 028955G coverage binding is the redirected international address while the catalogue URL remains on the legacy address. The previously reported official-link review still applies and the exact 19 January start is absent from the live catalogue. COORD-S1 owns any v34 switch after S1-Acceptance's pass. No configuration, binding or catalogue change. Eight stored pages read, zero capture or AI credits, estimated reader compute US$0.0040.
