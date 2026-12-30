@@ -4692,3 +4692,6 @@ NEXT: S1-Acceptance · Victoria v39 independent proof; Federation v29 failed raw
 
 
 CLAIM · Torrens University Australia · English · 30 Dec 2026, 11:00:53 AEDT · read back 090269C exact P0 independent PASS 10:39 and governed receipt only; no self-write.
+
+
+CLOSED · Torrens University Australia · English · 30 Dec 2026, 11:02:26 AEDT · 30 Dec 2026, 11:02:08 AEDT · EN Torrens 090269C approved P0 resolved by S1-UniAdmit receipt 483300 (10:51:52 AEDT), S1-Acceptance PASS 10:39 §4. Row 64d1c72d-1ea8-49e4-90d9-7914e0a5290f active→withdrawn, own course 94829d24-9de1-4106-b98a-3a7098fce76a remains active; wrong Hospitality/Tourism Management page cited 5bbea2df/ee8b2657 never prints own 090269C. 0 active score rows; Website v3 and Zoho both return english_requirements=[]; 118/191 scored and 73 gaps incl new exact reason wrong page identity, no replacement until own applicable course source/Layer 4. No EN self-write, capture, test or gain. Lesson: independent PASS plus actual reversible receipt and both feeds empty distinguish safe correction from missing data. Native sheet L12/H18 verified, 6 neighbours unchanged, no visual render.
