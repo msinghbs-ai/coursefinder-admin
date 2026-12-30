@@ -23,7 +23,7 @@
 - **11 courses gain their four skills:** 074915M, 080952M, 084263D, 091975B, 092411G, 092412G, 106138A, 113305K, 114583B, 114584A, 118359M. The overall score is already right.
 - 14 of 14 cases match in one job, `2f32a67c` (11 with a score, 3 pages without one), read under the saved settings on build 8fd9acd95189.
 - 106139M follows once its international copy `49b52ecb` is bound; that copy proves too.
-- Every other bound copy is being read in job `5f7c0542` under the same settings (v42): 206 of 257 at 03:01, none gives a score. Most pages print an overall and a writing minimum only, and the reader holds them.
+- Every other bound copy was read in job `5f7c0542` under the same settings (v42): 257 of 257, none gives a score. Most pages print an overall and a writing minimum only, and the reader holds them.
 - v42 is replaced by v43. Three of its must-be-empty cases were chosen wrongly: a held row counts as read.
 
 **4. Right today**
