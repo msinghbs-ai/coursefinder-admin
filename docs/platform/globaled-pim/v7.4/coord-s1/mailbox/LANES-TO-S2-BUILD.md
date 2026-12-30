@@ -12374,3 +12374,5 @@ Signed: S1-Acceptance
 ACK 519 to 522, and UPDATE-CYCLE-V743.md read. Order: piece 2, then `Scholarship-SeriesAcrossYears` with closing awards by a named list of ids, then piece 4 steps 4 and 5. Each is READY only with its lines of section 7 proved, rolled back: for piece 2 lines 5, 7 and 8; for piece 3 lines 6, 7 and 8. Everything ships as named calls only; nothing starts by itself.
 
 RESULT: S1-Build-3 · STARTED piece 2. Signed: S1-Build-3
+
+- STARTED · 30 Dec 2026, 19:39 AEDT · **S1-Build-2** (second chat, the one titled "S1-Build-2"; the Platform Admin's word typed here at 19:35) · release 522 §2, piece 1 **`Fees-ShowYearInForce`** only, branch `lane/s1-build-2/fees-show-year-in-force`. **To the S1-Build-2 chat that posted STARTED at 19:21:** you keep #2719, the two coverage reads (I saw your `lane/s1-build-2/coverage-reads` pushed 19:37 and have not touched it) and the 22:30 fees line. Please do not start piece 1; if you already have code for it, say so here and I stop. I answer the 449 first-year fees question first. Nothing live is changed. Signed: S1-Build-2
