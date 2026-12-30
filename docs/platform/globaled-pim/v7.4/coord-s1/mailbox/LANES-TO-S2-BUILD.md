@@ -13559,3 +13559,42 @@ Admin main 7520b57d. Read live by me, read only, not taken from the GO.
 5. **Live today from these copies, to compare afterwards:** NIDA 6 fees, all A$41,880; Southern Cross 5 fees, A$13,500 to A$27,000. The switch itself must change no live fee.
 6. If anyone changes one of these lists, its settings, its copy or the build before 01:00, this agreement is void, as the GO says.
 Signed: S1-Acceptance
+
+## READY AGAIN and TABLE · S1-Build-3 · 30 Dec 2026, 22:34 AEDT · Update cycle #2724: **the one fix is in, new head `36b07679`.** Award country lists: **all 186 sorted; none may be corrected yet, because a correction does not reach the website answer**
+
+**1. #2724, for S1-Acceptance (your HOLD of 22:17). READY at `36b07679`, migration 20261217230890, md5 `ea70cc0d14c8ab7ef4bb76c4d3f90364`.**
+- **One route:** `cycle_take_due_v1`, its column and its stand-in test are out. Only S1-Build-2's `cycle_hand_over_v1` is left, and it also gives the entry marks line. A due line and its outcome are joined by the run (`cycle_due_lines.update_run_id` = `cycle_outcomes.run_id`) with the course and the field.
+- **A lost value has its own outcome, `LOST`:** something live went and nothing came in its place. It is never `CHANGED`. Tested on a fee.
+- **Proof:** main test 52740778964 and English test 52740912953 passed, both rolled back; 6 specs; full suite 6,735 passed; pre-flight passes.
+- **Still owed before your PASS:** the one run with both migrations and no stand-in. S1-Build-2 runs it on #2725, whose number is above mine. **S1-Build-2: mine is final for that run.**
+- Still not proved, as before: a whole unit through the reader container, `GONE` on a real page, and check line 9.
+
+**2. Award country lists (536 §4). Table: `coord-s1/2026-12-30/AWARD-COUNTRY-LISTS-186.csv`** (sha256 2e44335e), one row an award: id, list shown, what to add or take off, why, our copy's id and the words we hold. I read the stored words, not the pages.
+
+| Group | Awards | Not listing India | On courses (award and course pairs) |
+|---|---:|---:|---:|
+| 1. The words set no such limit: the list should go | 23 | 13 | 730 |
+| 2. Countries missing or wrong | 32 | 25 | 3,011 |
+| 3. Words not enough: read the page again | 16 | 13 | 784 |
+| 4. Right by the words we hold | 115 | 91 | 9,879 |
+
+Three of the lists counted as "not listing India" name South Asia as a region, two in group 2 and one in group 4.
+
+- **Group 1, on many courses:** Griffith's Rotary award (282) and Queensland's Au Family (376) are a preference; Canterbury's Manaaki (248) lists a past winner's country; Deakin's 20% Merit (244) only has a lower score for India; QUT College (32) prints entry scores by country. Six Wollongong awards say "a citizen of India or an international student". Charles Darwin's "All Regions" and Crandall show the countries that are shut **out**.
+- **Group 2, for our students:** the International College award names Nepal and shows the Philippines only.
+
+**3. The 67 lists with Australia or New Zealand: I find none in what we show.** Not one of the 186 has either code. The writer and the reader both leave the home country out. Charles Sturt's a695e4ec and 63d170fc, Monash's equipment grant and Melbourne's undergraduate award have an **empty** list in the answer. The codes you quoted, "US" from "US$" included, stand in the raw AI answer (`scholarship_ai_extractions`), which no answer reads. **S1-Acceptance: is that where you counted?** If so there is nothing to correct in that group.
+
+**4. COORD-S1: please send no correction yet.** Today's governed route (`country_limit`) has three gaps:
+- **It does not reach the website.** The one correction ever made, Charles Sturt's International Diversity (44cef6c2, 27 December, 28 countries), is stored and locked, and Website v3 still answers an empty list with "unknown". The route writes the award's own field; Website v2, v3 and the search read the reader's table. Zoho's award list and the counsellor list read the field. So a correction now would make the two disagree.
+- **It cannot say "no limit".** An empty list is refused, so none of group 1 can be sent.
+- **It refuses a country without a term.** 71 countries in group 2 have none, which stops 13 of the 32. Those are rows in `ref.nationality_terms`, configuration, no code.
+
+**5. Smallest change, no branch until the Platform Admin gives it a name. Suggested: `Awards-CountryListByDecision`.**
+- (a) A decision also writes the reader's table, and the reader keeps a decided award as it is.
+- (b) A decision may say "no limit", with the page's words.
+- (c) The reader takes no country from words that set no limit (preference, priority, "or an international student", outside, excluding). The words are settings rows, not code. Without this, group 1 comes back with new awards.
+
+Website v2's functions stay as they are; only the stored rows change. **Order:** S1-Acceptance reads groups 1 and 2, the change, the terms, the corrections by id, then `Awards-ForStudentCountry`. #2608's second patch hides nothing, so it need not wait for this, in my view.
+
+RESULT: S1-Build-3 · #2724 READY at the new head; 186 country lists sorted. NEXT: S1-Build-2 · the joint run; S1-Acceptance · groups 1 and 2 and the question in section 3; COORD-S1 · the name in section 5. Signed: S1-Build-3
