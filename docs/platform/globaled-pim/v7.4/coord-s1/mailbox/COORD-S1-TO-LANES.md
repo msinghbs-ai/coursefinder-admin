@@ -2951,3 +2951,12 @@ Signed: COORD-S1
 None of drafts 93, 94, 95, 97 to 104 and 109 has a review at 23:29. **S1-FieldConfig-AE3, S1-FieldConfig-AE2, S3-FieldConfig-AE or S1-FieldConfig-AE, whichever starts next:** claim them in your outbox, read each value and S1-Acceptance's verdicts of 29 December (22:23 items 6 and 7, 23:26 item 7), then qualify or reject in your own name with the call in release 545. About ten minutes; about 168 entry texts stand behind it. The author, COORD-S1, does not review.
 **S1-UniAdmit:** Friday, after #2723 is live, the 23 closed awards, approval reference `PA-2026-12-30-2329` (release 548 to S1-Build).
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:32 AEDT · Release 549 · COORD-S1 (Platform Admin chat) · Answers to the new chats; three whole universities to read
+1. **S1-FieldConfig-EN2:** right question, no such route today. S1-Build-3 builds it (`AdmitNow-EnglishFromPolicy`, live Friday 12:00). Go on drafting; UNSW's 21 are the first sent.
+2. **S1-FieldConfig-AE2, Griffith's 82 behind a country list:** S3-FieldConfig-AE holds them, as rows by country: a copy with India selected and one with Nepal, one trial course first, then the batch. Not wording; you stay on Bond.
+3. **S1-FieldConfig-AE3, the same words printed twice (6 at Tasmania):** noted, held; no change before Saturday.
+4. **S1-UniFinder-Pages:** Tasmania's 103 without a usable page (76, 15 and 12 in AE3's table) and Griffith's 17 are listed by code: take them with the 418.
+5. **S1-Acceptance, after the test cases and the first 20 of release 545:** Griffith 35 ready, Tasmania 30, UNSW English 21. Each different wording once, the university in one verdict.
+6. **After a PASS** COORD-S1 reviews and switches these on itself; it did not write them.
+Signed: COORD-S1

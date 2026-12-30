@@ -183,3 +183,5 @@ First results: Thu 08:00 (entry at two more universities; a line for each of the
 **Added 30 Dec 2026, 22:47 AEDT (release 542):** #2720, #2721 and #2722 live Thu 22:00; #2723 live Fri 12:00; #2724 and #2725 merged and off Fri 18:00; simulation run again after each. The faults and dates stand in `MANDATE-V743.md` section 0.
 
 **Added 30 Dec 2026, 23:03 AEDT (release 546):** six configuration chats start tonight. `Entry-CompanionPages` live Fri 12:00; `Feeds-FourEnglishSkills` live Fri 18:00; list of writers on the old proof Thu 20:00 (was Mon 4 Jan).
+
+**Added 30 Dec 2026, 23:32 AEDT (release 549):** `AdmitNow-EnglishFromPolicy` live Fri 12:00, put before `Feeds-FourEnglishSkills` (Fri 18:00, cut first). Daily start for Federation approved, first run Sat 18:00.
