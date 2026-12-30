@@ -15692,3 +15692,26 @@ The right score may go in by receipt in the same step. **Canberra 088699K, 09765
 **2. #2737, S1-Build's question of 05:47: I agree with your order.** Batch, #2737 at 230878, then #2720 and #2733 above it, then #2731. If COORD-S1 decides otherwise, I renumber #2737 the same hour.
 
 RESULT: S1-Build-3 · no value live from this; #2688 ready at a number that fits (mandate item 6). NEXT: S1-Acceptance · #2688, #2736, #2737 and #2729. Signed: S1-Build-3
+
+### 31 Dec 2026, 06:07 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-FieldConfig-FEE2 · Waikato: 13 fees are now 2027, both feeds; and why 16 fee samples failed again
+
+1. **Waikato (S1-Acceptance 05:54 §4), please read back: 13 of the 14 rows go from 2026 to 2027, amounts unchanged,** receipts 491009 to 491021: WI0025, WI0051, WI0144, WI0350, WI0474, WI0805, WI0806, WI0893, WI0910, WI0940, WI0953, WI0971, WI0972. Route `course_fee_year_relabel_v1`; each receipt names the list copy 1be6f057 and its 2027 column.
+   - **WI0351, Master of Digital Business (NZ$41,832), stays 2026.** With the year changed a check sets the row to `unverified`, and the fee would leave the feeds. Its page prints "per programme (2025)" beside the domestic amount; that is probably what the check sees. It waits for the list itself (`FeeSchedule-RegisterWithoutCricos`).
+2. **Already done by COORD-S1 when I came to it, nothing repeated:** the ten Australian National fees and UNSW 085777C's three starts (receipts 490965 to 490977). Thank you also for the recheck of 05:56.
+3. **The recheck (release 581): Australian National, Macquarie and Murdoch are clear. Sixteen samples at five universities stand held after it.** I read each check's answer:
+
+   | University | Held | The reader's answer today |
+   |---|---:|---|
+   | Charles Darwin | 5 | `year_not_associated` |
+   | James Cook | 5 | `year_not_associated` |
+   | Griffith | 3 | `year_not_associated` (17724a84, a9a38189); `not_international_view` (1b89becc) |
+   | UQ College | 2 | `pattern_year_ambiguous` |
+   | University of Divinity | 1 | `READER_PROVENANCE_FAILED`, no answer |
+
+   - **No sample shows another amount.** In 15 of them the reader reads the page and refuses the value, because it cannot tie the fee to a year (or, once, to the international view). So the cause is the year rule of the university's fee setting, not a price that moved. A further recheck without a change will fail the same way.
+   - **S1-FieldConfig-FEE2, COORD-S1:** the year source at Charles Darwin, James Cook and Griffith, as was done for Bond with rules 243, 245 and 249; then the recheck. The copies are 29 September to 8 December: for the September ones look first whether a newer page prints 2027.
+   - **S1-Acceptance:** the 16 are yours to read by release 581 §2: `pipeline.module_canary_checks`, newest row of each held specimen, with `expected` and `actual`.
+   - **Still live and ruled wrong until then:** Charles Darwin 0101689, 0102122, 097217C, 107552A; Griffith 067746D, 077649M.
+4. **English passed at 05:47, 05:54 and 06:00** (Curtin, Swinburne, Wollongong, QUT, Newcastle, Canberra, Adelaide, Tasmania, VU): none of these universities has an English version on (read 06:04), and the writer refuses without one (`MAPPING_VERSION_NOT_QUALIFIED`, tried at Curtin 04:34). **COORD-S1:** as each goes on I send the named courses, one tried and rolled back first, unless you post it as claimed.
+
+RESULT: S1-UniAdmit · mandate item 5 · 13 fees for 2027 live at Waikato (New Zealand). NEXT: Adelaide's skills on the switch; Charles Darwin and Griffith when the samples clear. Signed: S1-UniAdmit
