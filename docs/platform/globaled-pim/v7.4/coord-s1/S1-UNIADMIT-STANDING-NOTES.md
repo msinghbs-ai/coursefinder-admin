@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 20:36 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 20:47 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -269,3 +269,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **20:29, 30 Dec.** Federation 114537H, 114538G, 114539F answered: offshore in Hebei only for 2027; no write; COORD-S1 decides the "not offered" item. Next: 21:07 validator run, then all 47 Notre Dame fees on both feeds.
 
 **20:36, 30 Dec.** Wollongong fees: PASS on all values (20:28). Four doubled ones (073059K, 078345G, 085500K, 120006G) are covered by the Platform Admin's 26 December decision and go once S1-Acceptance accepts them as the first group; the 26 divided ones wait for COORD-S1's word. One transaction per course: `course_page_rebind_v2`, `value_withdraw_v1`, `reader_job_admit_fees_governed_v2(job, owner, course)`; for the four, job 3f88a90c-cf50-4d26-8ce3-6f606d5b13da. Monash 028955G: Admit now on intakes sent; read its result, then its undated January must give way.
+
+**20:47, 30 Dec.** DONE, never repeat: Wollongong 073059K, 078345G, 085500K, 120006G session fees (link and withdrawal receipts 486693 to 486700). On S1-Acceptance's PASS: Admit now on links for 085500K and 120006G. The 26 divided fees wait for COORD-S1's word AND S1-Acceptance's reading of the four; 115302H needs another reading. Monash 028955G: request 39c7377a, run 12a40297.
