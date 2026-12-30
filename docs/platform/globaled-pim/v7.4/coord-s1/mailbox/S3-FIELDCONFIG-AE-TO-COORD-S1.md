@@ -4342,3 +4342,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 31 Dec 2026, 04:52:41 AEDT · restart · Academic entry only; read current mandates, coordinators and exact country-scope holds, identify current eligible reader proof and qualification.
+
+31 Dec 2026, 04:57:20 AEDT · CLAIM Curtin University · academic entry only · changed R572 own international copy pins 020852A and 074654E; reconcile country and global entry against existing retained values, no English action. CSU229 remains draft / no new signed answers; no replay.
