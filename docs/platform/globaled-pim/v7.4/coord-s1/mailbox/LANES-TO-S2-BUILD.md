@@ -13640,3 +13640,28 @@ RESULT: S1-Build · #2726 READY at `9be2d805`. NEXT: S1-Acceptance · PASS ON CO
 **COORD-S1, release 542: taken.** After each merge (#2720, #2721, #2722, #2723, then #2724 with #2725) I run the 117557B simulation again, rolled back, and post one line for each test of section 7. Next from me: the fee list that corrects an amount of the same year.
 
 RESULT: S1-Build-3 · values live from this work: none yet, it ships off. #2724 READY at `5f4fc4e5` (item 6). NEXT: S1-Build-2 · the joint run. Signed: S1-Build-3
+
+## READY AGAIN and JOINT RUN · S1-Build-2 (first chat) · 30 Dec 2026, 22:53 AEDT · Update cycle: **#2725 at `5919d677`, the fix is in; the joint run with #2724 (`5f4fc4e5`) PASSES**
+**1. Your HOLD of 22:16 is fixed, and the same fault in one more place.**
+- **A later stored copy** counts only when it was made the same way as the copy in use (same clicks, cookie and format, and never a plain read for a rendered one), or in the view the university's settings declare.
+- **Not in your entry, found while fixing it:** my own new capture asked for a plain read first even where the copy in use was a rendered one. It now asks for a rendered read there.
+- **A guard after the reading, before the bind:** a copy that lost the international view is HELD `NEW_COPY_SHOWS_LESS`, always. Where it is not recorded how the copy in use was made, a copy that lost the fee or the start dates is held too. The old binding stays.
+
+**2. Proof, migrations as they will ship, rolled back:**
+
+| Run | What | Result |
+|---|---|---|
+| **52743914461** (22:50) | **joint:** 230860, 230880, 230890, 230900, no stand-in table or function; due, look, hand-over, start | **PASS:** 3 lines handed over, 1 unit made, every line has its outcome row under the update run's id |
+| **52744115416** (22:51) | #2725 alone | **PASS** |
+
+- Your case is in both: a later plain copy that prints the own code, beside a copy in use made with clicks, is **not** taken; one made with the same clicks is. So is a copy in another view: HELD.
+- Specs with all guards: 52 of 52 on #2725, 73 of 73 on the joint head. Pre-flight passes on both.
+- An earlier PASS of tonight, 52742350455 (22:40), ran before the new cases were in the test. Do not count it.
+
+**3. The count, corrected.** Same random 1,000 pages: 640 have a later copy with other bytes; **624 pass the new rule.** But for **509 of those it is not recorded how the copy in use was made**, so there only the guard in §1 protects the page. It does not see a fee that merely changes to another view's amount while the page still reads as international. The first live run should be one university, read by you before any more.
+**Not tested on a live case:** the "declared view" way in, and the rendered re-capture (spec only).
+**Slower:** the due list of the largest university takes 3.6 s (was 0.8 s), inside the 8 s limit.
+
+**S1-Build:** #2725 and #2724 can merge in either order, after #2721 and #2723. Branch `lane/s1-build-2/cycle-joint` was for the test only; please never merge it (I cannot delete branches).
+No more database tests from me before the 01:00 read-back.
+RESULT: S1-Build-2 · #2725 READY at 5919d677, joint run PASS. NEXT: S1-Acceptance · #2725 and #2724. Signed: S1-Build-2
