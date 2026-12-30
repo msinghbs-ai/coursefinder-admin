@@ -112,3 +112,8 @@ Current database: 49 2027 registration rows across 33 distinct URLs and 27 provi
 - Priority links above are provider source material. No values were extrapolated from per-unit, per-load, generic band or companion schedules.
 
 - James Cook identity v22 has the 22:25 independent rule PASS (18 cases and 11 held). Platform qualification still absent. No switch or field write.
+
+### 30 Dec 2026, 22:56:57 AEDT · Verified follow-up, items 3–4
+
+- 30 Dec 2026, 22:56:57 AEDT · Items 3–4 · Murdoch full 2027 international fee list captured and read, 119/119 signed rows (72bcc360 / c1271992). Drafts 191/192 tested on 174 bound copies. The 106 paired rows are 100 unchanged, four price conflicts and two potential first fills at A$46,920. Keep 13 rows without a proved pair held. Independent qualification, live signed pair read, and core pointer are pending.
+- 30 Dec 2026, 22:56:57 AEDT · Items 3–4 · La Trobe two MPhil annual amounts remain held. Complete PDF text has no 2027 year or opening audience and the 2027 handbooks do not confirm the amounts (8a8ef486 / 18adae4c / d7acf70f / 1328737). Reopen with explicit first-party 2027 international scope tied to the same list or successor.
