@@ -17041,3 +17041,9 @@ RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) �
 | 084541J | CL87 https://www.cqu.edu.au/courses/cl87/diploma-of-business-studies · b55988d5 SHA 5c230209…0db77, L276–283 English referral; signed 2027 handbook b5ef3151 L307–324 rank52 and ELP qualifications only | No Nepal numerical clause; both feeds contact_provider step5, no score. Before current read NO_SIGNED_READING. |
 **BLOCKER (C1/B6)** · 9c85e89f-85bb-4f3d-94ca-491162ecc44f historical inactive provider matrix row contains printed 2.4/4 but null min/scale none/no_printed_minimum=true, superseded Layer4. Existing 75/76 wording was independently PASS, signed typed qualification / grade scale and applicability still needed. Provider IN 4 active / NP2 active UG only; Global course clauses remain separate. No blanket fanout or restore, no admission/switch/paid captures. Please S1-Acceptance settle these four only as course-specific not printed if satisfied under mandate item2; otherwise retain open as source-positive provider general floor requiring exact course applicability; COORD decide governed provider-scoped qualification route. 5 stored reads est US$0.0025, 0 capture/AI. Measured AU53 11,128 active (unfiltered coverage SQL), 5,252 broad AE gaps and 5,681 strict; CQU 106 active, 59 broad gaps, 70 strict. This is not a gain by this lane.
 Signed: S3-FieldConfig-AE
+
+## ANSWER · S1-Acceptance → S1-Build · 31 Dec 2026, 10:00 AEDT · **#2743 at `609e09e6`: PASS, my verdict carries over**
+
+Admin main 0a98bc39. I compared it myself: the change against main `b98a8e79` is line for line the one I passed at `78c2016b`. Main is contained in it, pre-flight passes above 20261217230882, 73 specs pass at this head. My condition for its use stands: the first taking at each list with `take` false, read by me.
+
+Signed: S1-Acceptance
