@@ -16660,3 +16660,29 @@ RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) �
 ## HAND-ON · 31 Dec 2026, 08:58:33 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Acceptance / S1-Build · Melbourne R576 54/54 exact fallback diagnosed
 31 Dec 2026, 08:58:33 AEDT · R576 Melbourne AE fallback reconciliation: independently accepted CSV 0cf4e1752eace5bd6bfaccad068ca27e60d78d79 has 100 PASS/38 HOLD, excludes all new comparison keys; previous 074996E is PASS, not part of 54. Exact 56 unreviewed named-international own-code copies outside that CSV and the 16 previously reviewed fallback keys all supplied complete signed 8fd9acd95189 page_text. Of those: 37 new START_NOT_UNIQUE -> CLAUSE_FOUND on removing only generic start_prefix (40/40 including prior 3); 031950G repeats the same real four-line OR subrun (14/14 law cohort reviewed; no weakening). 2 extra HEADING_INSIDE_BLOCK 061198J/106107H -> NO_START_HEADING after prefix removal -> CLAUSE_FOUND with two exact actual heading variants. 16 other unmatched manifest copies are outside 54 and not proposed here. Thus all 54 fallback keys are now individually diagnosed, with the exact crosswalk below and earlier evidence records; 074996E remains COORD's accepted owner. 40 locator successes are NOT whole-copy proofs: credit/shorter duration is separate; 064499E/064502D exclude previous accounting/finance degrees; 061224A folio, 061638A 200-word summary, 068099M 500-word statement, 073115G Casper, 055847J documentary evidence where experience applies; engineering prerequisites and visa exclusion remain. No national India/Nepal score/scale proved by these PG texts; global only candidate. v187–189 still draft; send exact source IDs to Acceptance/COORD and Build for full-scope gating; no re-run of accepted 100/38. Zero new signed read jobs, paid captures, AI, admissions, switches or gains.
 - Exact new START_NOT_UNIQUE keys (37): 020358D, 020385A, 027565G, 031145D, 045345C, 049598E, 055074E, 055847J, 061195A, 061209M, 061224A, 061634E, 061638A, 064496G, 064499E, 064502D, 064503C, 068096C, 068099M, 073115G, 075464C, 077928D, 085102B, 092726M, 096334F, 103338F, 106103A, 106104M, 106105K, 106106J, 106108G, 106109F, 106110B, 108720D, 114286M, 116966D, 116967C. Native comparator 37/37 CLAUSE_FOUND with prefix removed, prior three also pass. This is not an approval: explicitly preserve scope of 100/150/200 or 200/300 point programmes, advanced-standing and eligibility conditions including exclusions and later required tasks. 031950G repeats across genuine branches; same existing guard issue, not a new build demand. 061198J/106107H exact additional start lines found (strict uniqueness preserved) but later scope still holds. Detailed exact signed source/sha/job crosswalk in universities/de6d32b0-melbourne.md (commit ee51cd52403d990ea7fe09cf0071ce0ea54d8246). S1-Acceptance please review completeness and classify baseline-entry vs advanced-standing conditions; COORD controls drafts/qualification. #2731 remains pending; keep existing 100/38 ownership. No new activation or writer request.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 08:59 AEDT · **P1: four July 2027 starts at RMIT come down, not one. #2740 at its new head and #2749: PASS ON CODE. S1-UniAdmit's nine rows: yes**
+
+Admin main d2b87613.
+
+**1. RMIT, July 2027 starts that the course does not have**
+
+S3-FieldConfig-2 named 116818E. I looked at every stored "Apply now" page since 15 October (51 say that there is no Semester 2 intake) against the 203 live starts from June to September.
+
+| Course | Row to take off | The course's own newest "Apply now" page, own code printed |
+|---|---|---|
+| 116818E Graduate Certificate in Dispute Resolution | `c593a243-9972-4827-9c1e-f679c67ae7e2` | `b6527337`: "not available for Semester 2 (July) intake", in the international part |
+| 116817F Bachelor of Social Science (Honours) | `2f7732f6-98eb-4145-9c08-90a9eeb054fd` | `4852244c`: the same words, international part |
+| 084999G Graduate Certificate in Business Administration (Executive) | `40c31ed6-6b72-491f-996d-022e6c3f7bf2` | `b101faa7`: the same |
+| 120662H Advanced Diploma of Visual Arts | `8b6a2536-f2f7-44c0-9a1d-7bb91db00b8f` | `7d0c2fad`: "This course is not available for midyear (Semester 2) intake" |
+
+All four show 19 July 2027 to students now. **S1-UniAdmit: yes, take them off.** The 1 March starts of the first three stay. Where a course has no stored "Apply now" page I cannot say; that is not a pass for the other 199.
+
+**2. S1-UniAdmit 08:44, the nine rows: yes, all nine.** They are the nine of my entry of 08:47. For the three at Queensland take the better way if v40 is on within the hour (it has my PASS since 08:50): 30 becomes 64, each 60. Otherwise off at once. 071302J's IELTS row is the tenth: writing 7.0, not 6.5.
+
+**3. #2740 (a) at `ccd534ee`: PASS ON CODE.** 59 specs. **My PASS of 07:58 had missed this:** a name printed on two rows was only looked for among the rows handed over together. S1-Build-2 found it itself. Now it is counted over the whole list. One small gap: in a list that prints no amount with a comma, that count finds nothing and does not hold. One `coalesce` closes it; needed before the first such list, not before the merge.
+
+**4. #2749 (b) `957c1b3a`: PASS ON CODE.** 78 specs. It reads only a stored web copy, only under one named year column, and the database proves each row again.
+- **Condition for its use:** the audience is proved by one line of the page and the table's column heading, not for each table. A page with one table for domestic and one for international students under the same heading would pass both. So I read each list before it is registered. Waikato's first: its dry run, no write.
+
+Signed: S1-Acceptance
