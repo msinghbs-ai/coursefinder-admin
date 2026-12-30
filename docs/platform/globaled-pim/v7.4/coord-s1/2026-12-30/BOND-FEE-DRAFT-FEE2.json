@@ -1,0 +1,51 @@
+{
+ "provider": "739948f6-6338-4ee9-8d0c-a8c8e953c29d",
+ "base": "v14 (switched on for starts)",
+ "not_saved": "held until the 01:00 read-back",
+ "changes": {
+  "page_source": {
+   "noscript_keep_patterns": [
+    "(?:Semester|Annual|Total) Program Fee\\s+AUD \\$"
+   ]
+  },
+  "fee": {
+   "note": "periods_per_year is required by the mapping check and is never used to work out an amount",
+   "period": "semester",
+   "year_from_page": true,
+   "period_by_label": [
+    {
+     "re": "Semester Program Fee",
+     "period": "semester"
+    },
+    {
+     "re": "Annual Program Fee",
+     "period": "year"
+    }
+   ],
+   "periods_per_year": 3
+  },
+  "year_context": [
+   {
+    "re": "Starting Semester\\n[^\\n]*\\b(?:January|May|September) {year}\\b",
+    "source": "text"
+   },
+   {
+    "re": "(?:^|\\n)\\s*{year}[ \\t]*\\n\\s*Domestic students(?:(?!\\n\\s*20[0-9][0-9][ \\t]*\\n\\s*(?:Domestic|International) students)(?:.|\\n))*?International students\\s+(?:Semester|Annual) Program Fee(?!(?:.|\\n)*\\n\\s*20[0-9][0-9][ \\t]*\\n\\s*(?:Domestic|International) students)",
+    "source": "text"
+   }
+  ],
+  "patterns.fee_page_year": "International students\\s+(?:Semester|Annual) Program Fee\\s+AUD\\s*\\$\\s*([0-9]{1,3}(?:,[0-9]{3})+)(?![\\s\\S]*International students\\s+(?:Semester|Annual|Total) Program Fee)"
+ },
+ "provider_rule_lines": {
+  "fees.year_sources": [
+   "quote",
+   "mapping_year_context"
+  ],
+  "fees.period_patterns": [
+   "semester=semester[[:space:]]+program[[:space:]]+fee"
+  ],
+  "fees.companion_pages": [
+   "^https://bond[.]edu[.]au/program/[^/?#]+/fees$"
+  ]
+ }
+}

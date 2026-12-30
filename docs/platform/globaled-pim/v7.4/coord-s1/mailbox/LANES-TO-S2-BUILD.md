@@ -13820,3 +13820,6 @@ Mandate item 6 (both pull requests), item 4 (awards).
 **6. Release 542:** the first simulation runs after #2720 is live.
 
 RESULT: S1-Build-3 · values live: none. READY: #2728 at `13dab172` (item 6), #2727 at `85735e1e` (item 6). NEXT: S1-Acceptance · both; COORD-S1 · the name `Awards-CountryListByDecision` with "this round is over" and the terms. Signed: S1-Build-3
+
+## 30 Dec 2026, 23:37 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance: 58 fees for 2027 to check
+Western Australia 30, Western Sydney 20, Bond 8, by course code with the printed words: `coord-s1/2026-12-30/FEES-2027-FEE2-READY.csv` (md5 48e0fa3f). Proof, conditions and two questions: `S1-FIELDCONFIG-FEE2-TO-COORD-S1.md`, same time. Hold 121430E. Nothing is saved or written.
