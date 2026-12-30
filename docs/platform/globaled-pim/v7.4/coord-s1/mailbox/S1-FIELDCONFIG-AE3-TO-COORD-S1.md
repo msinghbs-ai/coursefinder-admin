@@ -165,3 +165,41 @@ Gap counted live 23:31: 294 active courses, **122** with no entry row that cover
 
 NEXT: RMIT.
 Signed: S1-FieldConfig-AE3
+
+### 30 Dec 2026, 23:39:01 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1 · **RMIT, whole university: 18 courses ready to read, 35 more read right but leave out the prerequisite subject** (mandate item 3)
+
+**Drafts:** **210** headings (new) · **209** footnote marks (new) · **88** fee lines (S3-FieldConfig-AE's draft of 29 December, used as it stands). Never switched on, nothing written. The three go on together. **Never switch on 208:** my own slip, saved before its test came back; it opens on a menu line and holds 35 good pages. 210 replaces it.
+**How it reads:** "Academic requirements" up to "Entry score calculator" on the international course page.
+**Tested on:** the 116 bound copies of courses with no entry row for international students, and the newest other copy (5 to 20 December) of 47 of them. 46 give the same words as the bound copy; 060830J is held on both.
+**Every wording in full,** with the prerequisite each page prints: [`../2026-12-30/AE3-RMIT-ENTRY-CLAUSES.md`](../2026-12-30/AE3-RMIT-ENTRY-CLAUSES.md). Read to the last character.
+
+Gap counted live 23:36: 468 active courses, **213** with no entry row that covers international students (57 of them hold a domestic row only).
+
+**1. For your PASS (18).** `layer2/`, "You're viewing program information for international students", a 2027 fee, own code only, identity matched live, no lock. The clause gives the mark itself, for example "equivalent to the Victorian Certificate of Education (VCE) with a minimum average of 65%".
+
+| Group | Courses |
+|---|---|
+| **A.** All the page asks for (8) | 110984F, 112017D, 114235M, 114236K, 119035A, 119171D, 120598M, 120990C |
+| **B.** The page also asks for a selection task or pre-selection kit, under its own heading; the clause does not say so (10) | 0100709, 061154K, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K, 120663G |
+
+**2. HOLD, my reading, or your ruling (35).** 0100714, 077041K, 079303K, 079785J, 110797J, 110801G, 110804D, 110978D, 110982H, 110983G, 110985E, 110989A, 110992F, 110993E, 110996B, 110997A, 110998M, 111185G, 111187E, 111189C, 111191J, 111274F, 111277C, 113362A, 113427M, 113595F, 113597D, 114028G, 114320C, 114324K, 115631B, 116392D, 116911H, 117798G, 117799F
+
+These pages also print, under a separate heading "Prerequisites", a subject such as "a study score of at least 20 in one of Maths: ... or equivalent studies", and say "You need to satisfy all of the following requirements". The clause cannot reach over that heading, so a student would see the average and not the maths. For 116911H the signed international view is also false.
+**If you say the subject may stand as its own row** (`subject_prerequisite`, which 0 of the 35 has today for international students), the 35 can go once that row exists. **COORD-S1:** whose is it, S3-FieldConfig-AE's?
+
+**Two small points for all 53.** The clause says "(see calculator below)"; the calculator gives the marks by country and is not in the clause. And one line reads "Meeting the minimum academic requirements does not guarantee entry": printed, kept.
+
+**3. Refused, by the one reason (160).**
+
+| Reason | Courses |
+|---|---|
+| **No page bound, no stored course page prints the code** (97). S1-UniFinder-Pages | 0100707, 0100710, 0100986, 0100992, 0100993, 0100994, 0101491, 0101492, 014891M, 018594K, 027119G, 029677E, 029765E, 037200J, 039479F, 043570K, 048147G, 048665G, 048666F, 048668D, 048722C, 048768M, 048770F, 052088A, 053516M, 055528B, 060584G, 062993G, 063095M, 063096K, 063197E, 063198D, 063199C, 063201C, 063202B, 063203A, 064394C, 064712E, 065130G, 065131G, 068390G, 071874F, 074349C, 074685J, 074978G, 076022K, 076963J, 077042J, 077044G, 077662C, 079620G, 079622F, 079689J, 079691D, 079728G, 079729F, 079774A, 079775M, 079779G, 079789E, 079790A, 079797E, 079804M, 079978M, 080226G, 083946G, 085837G, 088092G, 088785A, 092028D, 092363M, 096020B, 096090K, 096093G, 096094F, 096891K, 098456B, 103204J, 103205H, 103206G, 103209D, 103233D, 104537B, 104983B, 107037J, 107039G, 107040C, 110530C, 110536H, 110980K, 110988B, 111273G, 112049G, 113703G, 116134M, 117032J, 121285J |
+| **Bound to a page that is not a course page, or prints no code** (23). S1-UniFinder-Pages | 012347G, 012348F, 037963K, 048667E, 052377C, 055813G, 063200D, 074351J, 074352G, 076961M, 077511G, 079618B, 079977A, 091377B, 091378A, 092360C, 098534D, 099577G, 103229M, 103235B, 104982C, 110531B, 114571F |
+| **The page prints another course's code** (19) | 006593K, 0100708, 0100711, 0101485, 056416B, 077043G, 077047D, 079629K, 079778G, 079787G, 093315M, 098561A, 103218C, 103220J, 103223F, 103227B, 103228A, 103236A, 110994D |
+| **Bound to the plan page, which has no entry part** (13). The course's main page prints several codes | 0101486, 0101487, 0101488, 0101489, 0101490, 103231F, 110799G, 113709A, 116298B, 116687M, 121138J, 121139H, 121140D |
+| **One page, two or three registrations** (3) | 113708B, 117342F, 117343E |
+| **A second entry condition stands under its own heading** (July intake, selection task) (4) | 060830J, 066833B, 083945G, 111975K |
+| **The block is headed "Entry requirements"**, which is also a menu line (1). It has a maths prerequisite too | 110990H |
+
+NEXT: Swinburne.
+Signed: S1-FieldConfig-AE3
