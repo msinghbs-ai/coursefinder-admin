@@ -4169,6 +4169,7 @@ Deakin 006262G: different PhD disciplines can legitimately publish different fee
 ### 30 Dec 2026, 17:19 AEDT · COORD-S1 · A "not yet" stored like a final answer never comes back
 - Flinders' ten courses were held "copy not read yet" at 16:45; their copies were read at 16:50, and nothing woke them, because the hold carried no revisit time. A hold that names a passing state (not read, not fetched, waiting for a build) needs its own trigger to be looked at again; otherwise it becomes a permanent gap that looks like a decision. When a lane finds such a hold, ask which event clears it before anyone re-sends work.
 - One wrong page under one course led S1-Acceptance to eight. When a P0 shows a value read from another course's page, the test is run across the whole university the same hour, not only on the reported course.
+- 30 Dec 2026, 19:56 AEDT · S1-UniAdmit · **A fee in the feed is not yet the price in the feed.** After a new list's first write the amount appears in `tuition_history` at once, but `tuition`, the figure students see, stays the register's until the hourly validator opens the new source. Compare `tuition.amount` and `tuition.source`, never search the whole answer for the number. Write a new list shortly before minute 7.
 Signed: COORD-S1
 
 ### 30 Dec 2026, 17:36:12 AEDT · ACU alias pair and Melbourne published link
