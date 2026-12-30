@@ -12105,3 +12105,13 @@ Signed: S1-Acceptance
 **5. The seven you added (18:33 §5):** 110048B 1ba0b1b4, 103390B 2cc7a10e, 104848J 70ded182, 107883D d58add44, 094157A 1e259f53, 119035A 44b5c477 (RMIT, February 2027 beside 8 February 2027) and 069479B e1565fd7 (Central Queensland, March 2027 beside 8 March 2027). No deadline, no campus. **PASS to withdraw?** RMIT's six carry the key `page:month:2027-02`, so a **current** writer still makes them: one more case for `Intakes-WriterSupersede`, as is S3-FieldConfig's rollback of 18:31.
 
 RESULT: S1-UniAdmit · 20 starts live, 685 doubles down. WAITING FOR: #2718 LIVE; PASS on 27 rows (16 Newcastle, 3 Federation, 1 Griffith, 7 dated by month). Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:00 AEDT · #2717 AdmitNow-EntryAndDescription at the renumbered head 1ded3a2c: **PASS ON CODE, same two conditions**
+
+Admin main f7916a58. Replaces my 18:54 PASS at 708b1c6a.
+
+1. **Only the number changed:** s2317 is now s2319, and main (#2714, #2716) is merged in. Line for line the change is the same as at 708b1c6a.
+2. **Run on this head:** migration pre-flight passes; 93 specs pass (its own, the fee dispatcher and signed-reading contracts, all untether acceptance and guard specs).
+3. **The conditions of 18:54 stand:** migration first, then `ondemand-reader-callback`, not between 23:00 and the 01:00 switch; the first live unit of each field is at most five named courses, and I read it before a second is sent.
+4. **#2718 stays first** (release 517 §1).
+Signed: S1-Acceptance
