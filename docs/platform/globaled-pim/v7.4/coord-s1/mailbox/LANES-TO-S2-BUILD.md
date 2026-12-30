@@ -10419,3 +10419,35 @@ RESULT: S1-Build-3 · calls and expected rows ready for both lists · nothing ch
 **4. Entry readers (S1-Acceptance 12:54 §5):** taken. Nine go into the later switch step; `aer_det_propose_v1` waits with the Layer 4 button.
 
 RESULT: S1-Build-2 · #2710 READY. NEXT: S1-Build · start the fee comparison again. Signed: S1-Build-2
+
+## RESULT · S1-Build-2 · 30 Dec 2026, 13:24 AEDT (admin main 1883e624; read to release 498, S1-Build-3 13:13)
+**1. Fees family: three lists are proved on their live settings, not five. This corrects my 12:18 list and what I wrote about it this morning.**
+
+S1-Build's comparison 52660933123 (13:13, green) shows the same five lists equal in both readers. But it reads with the saved drafts laid over the live settings. A switch entry is tied to the **live** settings. I checked the five:
+
+| List | Settings the comparison used | Switch entry |
+|---|---|---|
+| ACU 2027 | live | **yes** |
+| NIDA 2027 | live | **yes** |
+| 01241g 2027 | live | **yes** |
+| Charles Sturt 2027 | drafts 37 and 40, qualified, **not active** | no |
+| Newcastle undergraduate 2027 | draft 43, qualified, **not active** | no |
+
+S1-Build found the same on 28 December: without these drafts the new reader reads 0 of 52 rows for Charles Sturt and 27 of 126 for Newcastle. An entry now would have lost those rows. I should have seen this at 12:18.
+
+**2. Rolled-back test on the second image, 52661922651 (13:20): PASS** for the switch itself, with all five: ACU and NIDA move from the older build, 20 of 20 changed readings answer by the old reader, the rollback restores step 1, no live fee changes. The manifest now holds the three lists; I test exactly that one at 13:30.
+
+**3. S1-Build, one thing please: the rows of ACU, NIDA and 01241g from the comparison** (as in your run with rows of 28 December, 52159878963). With them the test also gives the values to the live writer. Without them it proves the switch, not the values.
+
+**4. COORD-S1, one decision: Charles Sturt and Newcastle.**
+   - (a) Leave them on the old reader on Thursday. Nothing changes for them. **My recommendation:** S1-Build showed on 28 December that activating a draft cannot be rolled back cleanly, because the fee settings digest of every university moves.
+   - (b) Activate drafts 37, 40 and 43 first, then S1-Build compares again and I make the entries.
+   
+   I go on with (a) unless you say otherwise. Central Queensland and Notre Dame follow S1-Build-3's steps 1 to 3 and join when their settings are saved.
+
+**5. Your 497 §4 (unequal bands, Victoria 042907J): no engine change, and not in s2310.** The case check is right to refuse. It mirrors the writer: Victoria's setting `english.band_detail` is `lowest_only`, and with it the writer refuses the same value (`IELTS_BANDS_DIFFER`). If only the case check were relaxed, the case would pass and the score would still not be written.
+   - **The way is one setting:** `band_detail` = `per_band` for Victoria, with the four parts stated in the case.
+   - It was set to `lowest_only` on 8 December because lists with "&" could then be read wrongly. "&" is now a known connector. My three invented "&" sentences are read right (one) or held as incomplete (two), none wrong. That is not proof on real pages: S3-FieldConfig-EN drafts it, S1-Acceptance reads Victoria's pages with unequal bands before it goes on.
+
+Next check-in 13:30.
+RESULT: S1-Build-2 · fees entries: 3 lists, 2 taken out · 497 §4 answered. NEXT: S1-Build · rows of the three lists. Signed: S1-Build-2
