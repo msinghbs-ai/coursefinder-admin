@@ -7401,3 +7401,5 @@ RESTART LINE: Swinburne / UNSW | 2027 tuition and starts | Swinburne fees v28, s
 
 Finished: 31 Dec 2026, 06:34:24 AEDT
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 06:48:45 AEDT · restart · Check current receipts and progress the next eligible signed cohort.
