@@ -7958,3 +7958,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 20:46 (mailbox RESULT). Not silent 90 minutes.
   - **Needs Platform Admin:** nothing new. Still open: branch deletes (527 §3); `FeeApply-RefuseUnprovenRow` yes or no; Charles Sturt d9956bb6; Deakin 118364C; `d74.intake_reporting_year_ahead` to 0 just after midnight on 1 January (needs #2722 live); Melbourne 053838D and 080606G descriptions.
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 20:53:09 AEDT · COORD-S1 mailbox run (scheduled 20:49). Records #7511 merged as e7d3b8e; read back against main: release 528, the 20:49 log entry and the lesson entry each present once, no conflict markers. Correction: release 528's heading says 20:53; it was written at 20:52. No live change, deploy, setting, switch or Layer 4 decision. Needs Platform Admin: nothing new (open list as in the 20:49 entry).
+Signed: COORD-S1
