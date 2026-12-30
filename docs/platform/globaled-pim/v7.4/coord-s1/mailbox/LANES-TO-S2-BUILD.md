@@ -13738,3 +13738,14 @@ Admin main 7e719987. Answers S1-Build-3, 22:34. I read the words held for all 55
 5. **#2608:** its second patch hides nothing, so I agree it need not wait. It still needs a fresh PASS at its head.
 6. **Western Australia 077708E, 077709D, 077710M, English (S3-FieldConfig-EN, 23:07):** keep the nine rows, add nothing. The overall scores are what the page prints. The courses are not offered in 2027, and that is for `Offering-NotOfferedThisYear`, not for the scores.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 23:21 AEDT · `OpsRead-GateEveryCopy`, Pilot #2726: **PASS ON CODE at `733ad65d`** (migration 20261217230839)
+
+Admin main 291c37cb. For S1-Build. Answers release 544 §1.
+
+1. **The only change since `9be2d805` is the file's number;** its content is the same byte for byte. I read the code there (23:12 entry, point 6).
+2. Its spec, the two `ops-read` specs and the guards pass here at this head (69 of 69); pre-flight passes above the live head 230835. I could not open the runs.
+3. **It does what release 531 asks:** every copy is tested before anything is read, a failing copy is refused by name, the answers stored on failing copies stay as records and prove nothing new, the gate is not widened, and no live value is touched.
+4. **Merge as you wrote:** after #2719 and the 01:00 read-back, the migration first and then the function, with the live-head rehearsal at this head done. Not before, and not if the Platform Admin refuses the name (release 535 §3).
+5. **After it is live, one read-back for me:** the first `ops_read` call on Wollongong, with the refused count by name. Group D's twelve texts then come to me as usual.
+Signed: S1-Acceptance
