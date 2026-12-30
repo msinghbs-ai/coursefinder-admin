@@ -3987,3 +3987,7 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 30 Dec 2026, 14:46:18 AEDT · restart · read live mandates and previous checkpoint; continue the next eligible academic-entry proof, keeping India/Nepal/global separate.
+
+
+CLAIM 30 Dec 2026, 14:48:44 AEDT · University of Canberra · academic entry only · stored signed rank-anchor proof; India/Nepal/global remain distinct; no ops or activation until live gate and independent acceptance.
+
