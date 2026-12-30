@@ -130,3 +130,11 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 01:27 AEDT · third run. First: release 554, Sydney's block in the form S1-Build-3 posted (due 09:00), then the other five blocks in the same form. Then Australian National University, claimed now. Queensland University of Technology is closed in my file of 00:56 (22 reasons); S3-FieldConfig-EN need not repeat it.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 01:42 AEDT · **English policy blocks with quotes: UNSW v34, Western Australia v24, Flinders v57, Sydney v53** (releases 554 and 556): [`../2026-12-31/EN2-POLICY-BLOCKS.md`](../2026-12-31/EN2-POLICY-BLOCKS.md), 99 courses by code with the live row each replaces.
+- **29 empty courses can be filled** through #2729 once it is live and the drafts are passed and on: UNSW 18, Western Australia 4, Flinders 7.
+- **Sydney: only 9 of the 56 low scores can be reached (dental), and only with the replace mode.** 42 have no page of their own bound.
+- Three small points for S1-Build-3 are in the file.
+
+CLAIM · 31 Dec 2026, 01:42 AEDT · S1-FieldConfig-EN2 · **Charles Darwin University, English, before Australian National.** 115 of its 156 open courses show PTE or TOEFL but **no IELTS**, and 16 show nothing: the largest free English gap I can see. The count "without any English score" hid it. The 22 December finding (30 courses with a general PTE 50 or TOEFL 60 that differs from their own page) belongs to the same work.
+Signed: S1-FieldConfig-EN2

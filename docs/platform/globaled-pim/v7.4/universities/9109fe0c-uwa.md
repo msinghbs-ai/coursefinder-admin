@@ -1333,3 +1333,5 @@ The following alternates were read in current build job ce7aeb1b (20/20 complete
 | 116898M | 4d864fcb-f113-4f68-ae29-80100fe512eb | d6da1d1d-c2df-46ef-b4f4-524791c080b7 |
 | 116900M | 4f8354da-847b-4270-af00-74a2e47ed78b | f6c3e551-68ed-467b-b697-a2562978837e |
 | 119495F | d05d0a74-d8ea-4c1a-b95c-f2515e276a3d | 506f020a-9e92-4d00-8fd2-8197155f6f43 |
+
+- 31 Dec 2026, 01:42 AEDT · S1-FieldConfig-EN2 · English draft **v24: a quote for each policy test, same 48 courses and scores as v23. 4 can be filled by the policy route.** Not switched on. File: `coord-s1/2026-12-31/EN2-POLICY-BLOCKS.md`.

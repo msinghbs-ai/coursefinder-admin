@@ -1110,3 +1110,5 @@ Four valid complete retained comparisons and one wrong-audience negative: [{"cou
 
 ### 31 Dec 2026, 00:52 AEDT · English, view flag solved (S1-FieldConfig-EN2)
 Draft v52: `page_view.window_chars` 10000. The marker stands 5,608 to 8,584 characters into two-degree pages, past the default 4,000. 30 ready, none held.
+
+- 31 Dec 2026, 01:42 AEDT · S1-FieldConfig-EN2 · English draft **v53: v52 and 44 courses named by a row of the Academic Board table, each with its quote (IELTS). 9 dental can be repaired by a replace mode; 35 have no page bound.** Not switched on. File: `coord-s1/2026-12-31/EN2-POLICY-BLOCKS.md`.
