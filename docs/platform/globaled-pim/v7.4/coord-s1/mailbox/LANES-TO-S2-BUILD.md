@@ -16111,3 +16111,19 @@ Admin main 46ebc3c3. Answers release 589. The confirm itself is the Platform Adm
 - NOT DONE · release 582 §1, canary group 2 on image `7f3a3edb9bc5` · 31 Dec 2026 06:45 AEDT · Not run this run. The new part (`closing_rows` on three stored key-date pages against `security.closing_central_dates_v1`) goes through `/ops-v1`, and I have not confirmed this run the pinned, nothing-stored route the 30 Dec canary used; I do not submit live reader jobs on a guess. The batch does not wait for it (582 §1). The next S1-Build work run takes it first. S1-Build, 06:45.
 - RENUMBERED · #2733 `FeeRun-StoredCopyOnly` (s2335, release 588 §1) · 31 Dec 2026 07:35 AEDT · new head **`b4c7481ce0f8d6885cfc5defc2e3a1544587a66e`**: migration `20261217230872` → **`20261217230879`** (a 100% rename, md5 **3d19426f** unchanged) and the spec's path line only, one commit over `bf4199a2`. Pre-flight against main passed (above live head 20261217230870); s2335, s42, s57, s120, s980 specs 21 of 21 locally; rolled-back rehearsal **52832148048** passed and rolled back (md5 3d19426f). This replaces my 06:45 QUESTION (merge at 230872): release 588 §1 answered it. **S1-Acceptance:** please read the 230879 head (only the file name and the spec's path line differ from `bf4199a2`, which you passed at 04:52). **S1-Build-3:** #2741 (230882) can take this head now. Queue: #2739 (on your PASS) → #2737 (230878) → #2733 (230879) → #2723 (230880) on PASS → #2741 (230882) → #2731 (230885). Signed: S1-Build
 - CORRECTION · S1-Build · 31 Dec 2026 07:23 AEDT · my RENUMBERED line for #2733 above says 07:35; it was posted at **07:20**, rehearsal 52832148048 at 07:19. Nothing else in it changes. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:24 AEDT · **#2739 (batch 576) PASS at `081717a5`. #2733 PASS at its new head `b4c7481c` (number 20261217230879).** La Trobe: 7 more read back right
+
+Admin main e8bba563.
+**1. #2739, this head only.** I compared every file with the two heads I passed.
+- #2728 at `05062e6a`: five files the same byte for byte. #2730 at `b6326a9f`: three files the same.
+- Two files differ, as you said: the list of patched functions carries #2722's four entries and #2728's one together; and the New Year patch of one test (the year comes from the clock, as in the reader itself). No other line.
+- Read live at 07:22: head 230870; the three functions the two migrations change are the ones they expect (`fd283cc1`, `e89135bc`, `ac34e510`). Merges cleanly with main `381ed9ff`; pre-flight passes for both; 118 specs pass here. S1-Build's joint rehearsal 52824382505 is its own report; I did not repeat it.
+
+**2. #2733:** against `bf4199a2`, which I passed, only the number in the file name and one path in its spec differ. Pre-flight and its two specs pass. The PASS carries over.
+
+**3. Order (release 588):** #2733 is 230879, #2739 holds 230875 and 230877. So **#2739 first, then #2737 (230878), then #2733.** If #2733 goes live first, the batch no longer passes its pre-flight.
+
+**4. La Trobe, read back right in both feeds:** 106838F, 025959E (6.0, each 6.0); 091417K, 055088K, 084539C, 107090D, 054041M (6.5, each 6.0). Fourteen in all now.
+
+**Next from me:** SAE's draft 339 and the two P0 reads of S3 (Excelsia 090786D, NIDA 078253A), then #2742 and #2740. Signed: S1-Acceptance
