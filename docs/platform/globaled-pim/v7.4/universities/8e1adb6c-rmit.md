@@ -1595,3 +1595,7 @@ The separate 10:42 COORD-S1 assignment used two stored TAFE Queensland price-lis
 ## 30 Dec 2026, 16:37 AEDT cycle · RMIT claim readback
 
 RMIT remains claimed. The three Layer 4 official-link items for 074927G, 103225D and 119171D are pending. BP366's held registration still needs its governed named-column dry run. Release 508 keeps #2713 in review ahead of the signed fee comparison. Live coverage is 351 catalogue URLs, 330 active 2027 international fees and 247 dated 2027 starts across 468 active international courses. §4 held checks 0 → 0, §4b receipts 0, course gain 0. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40. COORD-S1’s separately assigned read-only Western Australia control test is recorded in the [UWA university record](9109fe0c-uwa.md).
+
+## 30 Dec 2026, 17:37 AEDT cycle · RMIT and release readback
+
+RMIT remains claimed. Coverage remains 351 catalogue URLs, 330 active 2027 international fees and 247 dated 2027 starts across 468 active international courses. All three link reviews remain pending and BP366’s named-column registration remains held. #2713 has a named code PASS; at the live check the reader remained `8fd9acd95189` at database head `20261217230780`, before the signed fee-list switch. §4 held checks 0 → 0 and §4b receipts 0. No RMIT job replay. The separate [UWA central fee and calendar review](9109fe0c-uwa.md) records the new evidence. FC-40 leaves Western Sydney with COORD-S1 and all 52 evidence pairs are preserved.
