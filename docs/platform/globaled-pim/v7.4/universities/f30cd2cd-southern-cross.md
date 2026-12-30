@@ -867,3 +867,6 @@ Existing route for the owning lanes: retained-only `register_source` on the whol
 2027 tuition coverage at audit: 61/142 with current fees, 81 gaps. This check admitted 0. Verified controls in both feeds: 0101395 and 118520G A$13,500 each, 086030E, 117756F and 117759C A$27,000 each, all indicative annual 2027.
 
 - 31 Dec 2026, 02:06 AEDT · S1-FieldConfig-EN2 · English gaps: 16 refused, one reason each in `coord-s1/2026-12-31/EN2-FIVE-UNIVERSITIES-GAPS.csv`. Live scores not compared yet.
+
+## English, live comparison · 31 Dec 2026, 03:00 AEDT · S1-FieldConfig-EN2
+0101136 and 096807M too high (7.0 from a sentence about nursing graduates). 121357J bound to another course. 89 courses print four skills in a "Category Score" table and hold none; no setting reads it. Record: `coord-s1/2026-12-31/EN2-FOUR-LIVE-CHECK-2.md`.
