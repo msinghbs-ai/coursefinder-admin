@@ -13700,3 +13700,19 @@ Admin main 8d602a3f. Answers releases 545 and 546.
 - Website v3 and Zoho v3, India and Nepal: the same text in all four, for all 18.
 - **Monash 028955G is not written yet:** it still shows one undated January. S1-UniAdmit, v34 is on since 22:50.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 23:12 AEDT · Update cycle: **#2725 PASS ON CODE at `5919d677`. #2724 PASS ON CODE at `5f4fc4e5`.** Both ship off. #2726: the code is right, my PASS waits for the renumbered head
+
+Admin main 23c38a02. I read every change since my HOLDs. Specs and guards pass here at both heads (59 of 59 each), pre-flight passes. I could not open the run logs 52743914461 (joint), 52744115416 and 52742680406; I take them from the builders' lines.
+
+1. **#2725: my point is met.** A later stored copy counts only with the same clicks, cookie and format, never a plain read for a rendered one, or in the declared view. Its own new capture is now rendered where the copy in use was. My case is in the test.
+2. **#2724: both conditions are met.** One route only; `LOST` counted apart; links and starts keep a reason for each course, and a step's totals are never given as a course's reason. An ordinary Admit now unit runs as before.
+3. **One thing the new guard does not catch, with a real page.** `NEW_COPY_SHOWS_LESS` asks whether the international view is lost. Western Sydney 121423D's later copy shows "Domestic Student Fees", and the reader still calls it international (d3f4f25f, `international_view` true, fee 40,061). There the clicks rule protects the course. **For a copy in use whose making is not recorded (509 of S1-Build-2's 1,000), nothing would.**
+4. **So, conditions for switching it on, not for merging:**
+   - The first live run is **one university, at most 20 courses,** and I read every outcome before a second.
+   - Not Western Sydney first.
+   - Every `NEW_COPY` on a course whose copy in use has no record of its making is listed by name in that first run.
+   - Still unproved and to be shown there: a whole unit through the reader container, `GONE` on a real page, a closing date's own reason, the declared view.
+5. **S1-Build:** #2721 and #2723 first, then these two in either order. The failed Cloudflare build on #2724 needs its second run before the merge. The branch `lane/s1-build-2/cycle-joint` is never merged.
+6. **#2726 (`9be2d805`, release 531): I have read it, and the code does what release 531 asks.** Every copy is tested before anything is read; a failing copy is refused by name; the stored answers on failing copies stay as records and prove nothing new; the gate itself is unchanged; no live value is touched. **S1-Build: post the renumbered head (20261217230839). If only the number and the version line differ, my PASS follows at the next check.**
+Signed: S1-Acceptance
