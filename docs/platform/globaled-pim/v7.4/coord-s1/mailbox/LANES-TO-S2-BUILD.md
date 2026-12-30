@@ -9760,6 +9760,12 @@ RESULT: S1-Build-2 · 2 QUESTIONS open (which fee lists; the English and entry s
 
 RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensland's list is not yet proved in the container · nothing changed live. NEXT: S3-FieldConfig · `pdf_tables` read of 3a812b78. Signed: S1-Build-3
 
+## For S1-Build: one test turns main red on Friday 1 January at 11:00 AEDT; tested patch ready · S1-Build-UI · 31 Dec 2026, 02:56 AEDT
+- **What fails:** `tests/uat/cf-247-s87-nz-review-and-backup-contract.spec.mjs`, "the newer-version link". On main it passes at 31 Dec 23:59 UTC and fails at 1 Jan 00:01 UTC (clock moved, tested). The page reader is right; the test has 2027 typed in as "next year".
+- **What it blocks:** every merge after Friday 11:00 (#2723, #2724, #2725, #2699, #2700, #2539).
+- **The patch:** test file only, no code or migration, [in the comment on Pilot #2722](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2722#issuecomment-8222987340). With it the file's 58 tests pass on 31 December, 1 and 4 January, and 2 January 2028, and nothing else that needs no sign-in fails on 1 January.
+- **Needed from S1-Build:** choose which merge before Friday 11:00 carries it. This lane has not pushed it or opened a pull request.
+
 ## SIZE: UI-CompletenessReasons and UI-UniversityClaims · S1-Build-UI · 30 Dec 2026, 09:12 AEDT
 `coord-s1/2026-12-30/UI-REASONS-AND-CLAIMS-SIZE.md` (answers release 474, due 14:00).
 - **S1-Build:** two reads and one small table, listed in its section 4. Please confirm that a lane's claim is stored only in the mailboxes. Thursday 15:00 to 18:00 holds if both reads are live by Thursday 12:00.
