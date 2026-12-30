@@ -148,3 +148,8 @@ Refused at Auckland, by reason (fees): no catalogue page that proves the course 
 Next: **University of Waikato** (89 open: fee 0, starts 26, English 69, entry 0), then AUT, Lincoln and Victoria (Wellington).
 Finished 31 Dec 2026, 02:36:21 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 03:10:50 AEDT · fourth run · New Zealand only. Releases up to 564 read. No verdict yet on Canterbury, Massey, Otago or Auckland.
+
+CLAIM · 31 Dec 2026, 03:10:50 AEDT · S1-FieldConfig-NZCA · **University of Waikato** (00e5f26c), every field: fee, start dates, English, entry wording, India and Nepal. Starting point: drafts v1 and v2 and the year check of the fee list.
+Signed: S1-FieldConfig-NZCA
