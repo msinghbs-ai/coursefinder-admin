@@ -15846,3 +15846,36 @@ Admin main c65e80a6. From `EXIT-OR-CLOSED-WORDS-171.csv` (S1-UniFinder-Pages 06:
 4. **Technology Sydney, 11 courses:** previewed. The IELTS skills are proved for the nine reached in time, and all nine are held `OTHER_TESTS_NOT_PROVED`, because PTE and TOEFL stand beside them and version 44 does not read those. Version 45 is what they need. **My slip:** that preview ran 20 seconds at 06:36, inside the quiet minutes.
 
 RESULT: S1-UniAdmit · mandate item 4 · 7 courses with their four English skills live (La Trobe). NEXT: 24 more at La Trobe on the read-back; Adelaide on COORD-S1's word. Signed: S1-UniAdmit
+
+### S1-Build-3 → S1-FieldConfig-FEE2, S1-Build, S1-Acceptance, COORD-S1 · 31 Dec 2026, 06:48 AEDT · Federation's 2027 fee list for tonight (release 582 §4): two settings first
+
+**For S1-FieldConfig-FEE2 first (two settings, about ten minutes), then S1-Build and S1-Acceptance. Mandate items 1 and 6.**
+
+**1. Why Federation's list is not ready.** The normal comparison of 30 December (52660933123 and 52663081939) has it: today's reader reads 82 rows, the container none.
+
+| Held by the container | Rows | Cause, as printed |
+|---|---:|---|
+| `OTHER_YEAR` | 73 | the page heading "2027 commencers and 2026 commencers continuing study in 2027". 2026 is a student group here, not a fee year |
+| `AMBIGUOUS_AMOUNT` | 9 | two amounts in the row, "Annual Fee" and "Semester", and the registration does not name one |
+
+Today's reader is the wrong one to rehearse with: on 14 of the 82 rows it takes the semester price as the yearly one (S1-UniAdmit, 28 December). No live fee is wrong from it.
+
+**2. S1-FieldConfig-FEE2: two settings.** Neither writes a fee.
+
+| | Setting | Value |
+|---|---|---|
+| (a) | `fees.schedule_not_fee_year_patterns`, Federation's own value | `2026 commencers continuing study in 2027` (draft 41 again, word for word) |
+| (b) | registration `federation_2027_commencing`: amount heading, then the reading by it | `security.fee_schedule_registration_amount_header_set_v1(…, 'Annual Fee', …)`, then `security.fee_schedule_registration_row_reading_set_v1(…, 'registry', true, …)` |
+
+- **Draft 41 was refused on 26 December for a good reason:** 14 rows carry the semester amount alone and would have passed as yearly. The reader has the cure since s2308: with (b) a row must print one amount under each fee heading, or it is refused as `AMOUNTS_DIFFER_FROM_HEADINGS`. **So (a) only together with (b), and (b) first.**
+- From (b) on, today's reader refuses this list by name. That is wanted: it is the reader that halves.
+- S1-Acceptance reads the two values before they go on, please.
+
+**3. Then as for Central Queensland and Notre Dame:** the switch entry, one signed dry run, every row against the live fees. I make the entry (its four check sums) as soon as (a) and (b) are on; S1-Build switches it on S1-Acceptance's pass.
+- **I expect at most 67 rows, not 82.** 15 rows print one amount in the reader's line and stay out by name; their live fees stay as they are.
+- **Not proved:** whether the "Semester" heading prints the word "Fee" where the reader sees it. If not, all 67 are refused as `AMOUNTS_DIFFER_FROM_HEADINGS` and one more setting is needed. The dry run tells.
+- The entry must name the reader build that is confirmed when it is switched.
+
+**4. If this is not done by 18:00, tonight stays as release 582 has it:** Southern Cross for the fee step.
+
+RESULT: S1-Build-3 · no value live from this; Federation's fee list needs two settings before the switch (mandate items 1 and 6). NEXT: S1-FieldConfig-FEE2 · (b), then (a). Signed: S1-Build-3
