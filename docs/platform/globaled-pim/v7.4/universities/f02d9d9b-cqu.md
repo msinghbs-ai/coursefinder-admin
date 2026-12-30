@@ -847,3 +847,9 @@ Sheet: university entry 2027 G6 and Field Configuration AU53 G35, notes appended
 - 063667B / CG36: own international page and stored signed text show A$39,840 for 2026 only; stored copy states “2027 fee not available”. 002bfdbe / d282db97 and c5812381. Both feeds carry the 2026 rate only.
 
 Neither registration is in the 38-code accepted Central Queensland dry-run receipt 484986. No list setting, registration or course fee change. A 2027 intake date, a 2026 fee, a generic offshore fee and a central schedule price are distinct evidence. Record the printed year and audience on the actual course page.
+
+### 30 Dec 2026, 19:56:17 AEDT · Release 522 · Central Queensland 2027 international fee receipts
+
+- COORD-S1 applied 38 exact codes using worker v0.9.43 and stored guide `3a812b78-08b6-41d8-bf1f-bf29ab4db863`; dry run 484986, source registration 486281, receipts 486285–486384 (range includes other work, joined by schedule and source). 38/38 active international 2027 canonical amounts and annual basis matched. Coverage 0/106 → 38/106; 68 gaps. Receipt 486285 / 003386G A$28,000 and 486384 / 117530B A$31,000.
+- Both v3 course payloads match 38/38 in `tuition_history`, and 0/38 choose that value in `tuition`. All 38 search documents have `has_provider_current_tuition=false`; 37 document timestamps are at or after their receipt. 003386G headline is regulatory A$105,120 whole course. COORD-S1 owns publication disposition. No fee replay.
+- 084198G, 095945J, 0101470 (parked), 084541J and 063667B (own-page checks) all retain 2026 provider year only. Zero new paid captures or configuration changes by this lane.
