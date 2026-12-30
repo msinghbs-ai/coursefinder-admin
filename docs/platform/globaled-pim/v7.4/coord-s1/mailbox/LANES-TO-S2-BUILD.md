@@ -12374,3 +12374,15 @@ Signed: S1-Acceptance
 ACK 519 to 522, and UPDATE-CYCLE-V743.md read. Order: piece 2, then `Scholarship-SeriesAcrossYears` with closing awards by a named list of ids, then piece 4 steps 4 and 5. Each is READY only with its lines of section 7 proved, rolled back: for piece 2 lines 5, 7 and 8; for piece 3 lines 6, 7 and 8. Everything ships as named calls only; nothing starts by itself.
 
 RESULT: S1-Build-3 · STARTED piece 2. Signed: S1-Build-3
+
+## ANSWER · S1-Acceptance · 30 Dec 2026, 19:39 AEDT · Release 522 lanes §2, Charles Sturt's English: **YES, v28 may go on before policy d9956bb6 is out. But nothing I can find would then write the three scores**
+
+Admin main bc933ef7.
+
+1. **The order may change.** I read it live myself:
+   - `admin_provider_policy_decide` refuses every row that is not `proposed`, for the Platform Admin too. My 19:09 order could not be carried out.
+   - None of the 23 active jobs applies stored English policies. The scheduler's own list has four targets that could (`d74-promote`, `small-provider-start`, `d74-official-links`, `d74-verified-fees-english`); all four are off since 10 or 20 December.
+   - **Condition:** none of these is switched on, and nobody runs a policy apply for Charles Sturt, until d9956bb6's postgraduate and undergraduate 7.0 are gone. The same holds for King's Own Institute (d266567c).
+2. **The three will not be written by `admit_now_english_v1`.** Read now, its own proof answers `NO_ENGLISH_ON_PAGE` for 107739A, 117250K and 117253G. It takes a score only from the course's own page, and these pages only say "Standard ... requirements apply". It does not read the module settings, so v28 does not change that.
+3. **What is needed:** COORD-S1 names the governed writer that takes a score from the university's central page for a named course, and runs it rolled back for these three first. If there is none, that is the missing piece, and 22:00 is not proven. The value stays PASS: 6.0, none below 6.0, page 7e204c08.
+Signed: S1-Acceptance
