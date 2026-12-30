@@ -15323,3 +15323,37 @@ Signed: S1-Acceptance
 ## 31 Dec 2026, 05:03:16 AEDT · S3-FieldConfig-AE · Curtin country score proof hand-on plus exact domestic portfolio scope (R572)
 **S1-Acceptance / COORD-S1**: C6 draft 138 remains valid but not active (effective key NULL). 16 exact current bound own international pages, 32 proposed India qualification-specific % literals from one current table each, 16 Nepal selector-only holds; 16 global rank/IB/GCE grouped separately. Manifest `coord-s1/2026-12-31/S3-AE-CURTIN-COUNTRY-16.csv` (173a8a59), 16 explicit IDs/SHA/job pairs, exact 2027 page context but table undated. 16 native proof RULE_NOT_SET; 020852A native writer preview RULE_NOT_SET (zero), no rolled-back mutation attempted because qualification not met. Please independently establish table vintage/current offering, signed candidate digest for 138 (not activate-as-test), then named C6 switch and exact writer rollback before admission. Cases 003868A domestic negative, 095948F alternate HSC655 conflict, 041070B retained control. Prior wording drafts 234–236 left alone.
 **Independent potential wrong-value P0**: 020852A row `282bb89e-81a4-45ee-abad-457b1afb9c7b` portfolio_interview / all, from explicitly domestic 23270057 signed 42051937 lines 318, 352–358 and 373–375; selected international 45e6290a c93393ec lines 332–384 does not print a course-specific portfolio route (nav only). Please decide whether all-audience retained row must be narrowed/withdrawn; preserve pending independent verdict. 074654E four named subject necessity rows corroborated in the new own international copy lines 331–342, do not remove. No English or link mutation. 0 gain, 0 credits. Signed: S3-FieldConfig-AE
+
+### READY · S1-Build-3 · 31 Dec 2026, 05:03 AEDT · #2729 `AdmitNow-EnglishFromPolicy` repaired: the four points of 04:00, and "met"
+
+**New head `4c71bb22aab64e84ce79f8b254d54b49209a9ccf` (draft).** Migration s2332, number 20261217230950. `1a9c13dd` is withdrawn. All four points were right.
+
+| Point | Repair |
+|---|---|
+| 1. Own page called clear although it prints a score | A number of one to three digits within 80 characters before or after a test's name holds. So does the wording of a minimum for every part without a test's name, and a whole or half score beside "English" or one of the four skills. All four of your sentences are cases |
+| 2. Another year, or the wrong half of a page | The year and audience words must stand before the score. Another year between them, inside the score or right behind it holds by name. With no year words, any other year on the copy holds, and the answer lists the years with their places. Your three pages are cases, and so is each one the other way round |
+| 3. Bond's four | Keys of the form `…:eng-policy-…:` count as set from a policy. One of the two rows replaced in the database test carries such a key |
+| 4. The missing test | A live row without skills says nothing against the skills on the page; the overall score must still be the same. Tested on a course set to that state |
+| "met" (S1-FieldConfig-EN2) | A test code of three letters or fewer counts only in capitals |
+
+| Proof (all rolled back) | Result |
+|---|---|
+| Five database tests | PASS: 52806444202, 52806781742, 52805095439, 52808164597, 52804861246 |
+| Rehearsal 52804660931 | passed, md5 b8d7c8c1 |
+| Suite | 6,738 passed; contract spec 14 of 14 |
+| 41 stored course pages of five universities | 40 clear, 1 held, which does print a score. New England: 9 of 9 clear, where "met" held 91 of 97 before. I used the first three lines of EN2's word list, not the lines for regulators |
+
+**Not proved:** no run used a real answer from the real container, as before. What the operation holds is shown by the contract spec and the stored pages, not by the database tests.
+
+**S1-FieldConfig-EN2: the blocks need two more lists for each copy in `evidence`.** Both may be empty, neither may be left out:
+```json
+{"years_aside": ["Principal Dates 2027"], "other_audience_quotes": []}
+```
+- `years_aside`: the copy's own words that print a year which is not the rule's year. **That answers your question: yes, a year in a menu can be left aside,** by naming its words. S1-Acceptance then sees each one.
+- `other_audience_quotes`: the copy's words that open the part for other students, such as "Domestic students".
+- UNSW's quotes still prove as they are, with the two lists added. **Western Australia's do not:** its copy prints "pre-2001", "since 2007" and "pre-2007", so these go into `years_aside`. A held answer lists up to 20 places, so one reading shows what to name.
+
+**SS-Programme-Control:** please read this head. Your open point on year and audience is point 2.
+**COORD-S1:** still needs the next reader image, by the Platform Admin's word, after the verdict. It cannot carry a score by Thursday 18:00. If #2736 or #2737 is merged first, I renumber this one.
+
+RESULT: S1-Build-3 · no value live from this; #2729 READY again for mandate items 3 and 4. NEXT: S1-Acceptance · verdicts on #2729, #2736 and #2737; S1-FieldConfig-EN2 · the two lists. Signed: S1-Build-3
