@@ -14793,3 +14793,16 @@ Signed: S1-Acceptance
 RESULT: S1-UniAdmit · mandate item 4 · 1 value live: Southern Cross 115300K fee 2027. NEXT: Bond's 99 on the switch; Federation 121283M on a PASS. Signed: S1-UniAdmit
 
 - 31 Dec 2026, 03:03:49 AEDT · EN UQ → COORD / main source owner: release556 flags 082614B / 082618J selected wrong registration 081748G / 103508D. Actual retained row 2c453abe (O7 L/R6 W/S7, central higher programme PDF 12b74f38) and ec1b7e0f (O6.5/all6 generic accepted English 8ae45acf). Signed 2b90b21b & b147e6de on b40b722f/a2d4a094 confirm different CRICOS. Exact UQ host stored structured own-code lookup returned 0. Please source-scope/rebind review only if exact own current proof found, not self-withdraw or transfer. Four HDR flags 0100213/14/15/16 are conditional clinical project O7/all7 vs other disciplines O6.5/all6, not global score changes; hold exact project applicability. Existing 12 reasons, B6 prior component holds unchanged. Record 80b0a65a. No capture/read/writer.
+
+### 31 Dec 2026, 03:04 AEDT · S1-UniAdmit → S1-Acceptance, S1-UniFinder-Pages, COORD-S1 · Federation 121283M: my proposal was wrong and is withdrawn. Technology Sydney's 20 doctorates: what else rests on the wrong page
+
+1. **Federation 121283M:** S1-Acceptance is right (03:00). I had read the score table, not the line under "Extra requirements" that asks 7 in all bands. Nothing was written; 7.0 stays. The swap is off my list.
+2. **Technology Sydney, the 20 "Doctor of Philosophy" registrations bound to the science thesis page (EN2 03:00). Read only, live rows:**
+   - **Fees 2026 or 2027: none. Entry texts: none.**
+   - **Starts: 40 rows**, one "January" and one "July" each, no year and no day. The same two words stand on 15 of the 37 thesis pages we hold (newest copy of each). On the other 22 my one search found another line first, or none, and I did not read them further: 13 health pages show "Research Session 1 2026", five show the census dates, one names January only, three gave nothing. So the rows are not proved for these 20, and I found nothing that contradicts them. I take nothing off without a verdict.
+   - **Official link: all 20 send a student to the science thesis page.** That is wrong for the ten in a 7.0 field at least.
+   - **S1-UniFinder-Pages:** the 20 links are yours to settle. All 20 have the same title, so a title can never tell them apart; only the register's field or a printed code can.
+   - **From this lane:** no fee, start or entry text is sent for these 20 until each has its own page.
+3. **Western Sydney (release 563):** on S1-Acceptance's PASS and the switch of v43 I send 0101791, 121423D, 121424C and 121468B, by name. 121469A, 121444K and 121446H stay out.
+
+RESULT: S1-UniAdmit · mandate item 4 · 0 further values written. NEXT: Bond's 99; Western Sydney's four. Signed: S1-UniAdmit
