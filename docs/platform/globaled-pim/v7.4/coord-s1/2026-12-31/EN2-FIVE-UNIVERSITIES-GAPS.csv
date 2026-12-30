@@ -1,0 +1,80 @@
+university,cricos,course,outcome,reason,stored copy
+Australian National,002305M,"Non Award (Humanities, Asian Studies, Law)",REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",83383d44
+Australian National,002307J,"Non Award (Science, Engineering)",REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",173e6d04
+Australian National,003132G,Study Abroad (Non-Degree/Semester),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",e50e41f5
+Australian National,023800M,Study Abroad (Non Award),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",0e207d17
+Australian National,025702G,Exchange (Non-Degree),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",ce170d33
+Australian National,037425C,Exchange (Non-Degree),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",7d8ad191
+Australian National,048334D,Non-Award (Humanities; Asian Studies; Law),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",319b70b9
+Australian National,048336B,Non-Award (Economics & Commerce; IT; Visual Arts & Music),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",59d750b8
+Australian National,048421E,Graduate Non-Award (Science),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",782c0439
+Australian National,048422D,"Graduate Non-Award Culture, History and Language",REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",83460a16
+Australian National,048423C,Graduate Non-Award (Economics and Commerce; Visual Arts and Music),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",7f0154c7
+Australian National,048424B,Graduate Non-Award (Law),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",46e34174
+Australian National,048425A,Graduate Non-Award  (Engineering; IT),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",7dcf2b20
+Australian National,062232D,Global Summer Program (Postgraduate),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",518fd519
+Australian National,062233C,Global Summer Program (Undergraduate),REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",9d8e2864
+Australian National,069088F,Non Award-Joint Degree NUS-ANU,REFUSED,"non-award or exchange: its page prints no score, and the English policy gives scores for four other levels only",da4b6075
+Australian National,093289G,Master of Public Policy (ANU/UT),REFUSED,only for students already enrolled in its Master of Public Policy,077a4dcb
+Bond,063196F,Non Award Non Degree Study,REFUSED,no page of its own (not published: no page prints its code),
+Bond,093923J,Juris Doctor,REFUSED,"""All other ... master's programs"" may cover it, but the page does not name the Juris Doctor",365090cb
+Bond,103878M,English,REFUSED,score depends on the level (3.0 to 6.0),926ec858
+Bond,106641H,Graduate Certificate in Occupation and Health,REFUSED,"""Program not available for international students""",e4012f85
+Bond,108511B,Business Extension Studies (UG),REFUSED,no page of its own (not published: no page prints its code),
+Bond,108512A,Business Extension Studies (PG),REFUSED,no page of its own (not published: no page prints its code),
+Bond,108513M,Study Abroad Program - Undergraduate,REFUSED,"its page asks for ""Proof of English skills"", no score",2d648032
+Bond,108514K,Study Abroad Program - Postgraduate,REFUSED,"its page asks for ""Proof of English skills"", no score",39453221
+Bond,108515J,Allied Health Bridging Studies,REFUSED,no page prints a score for it,01405358
+Bond,108516H,Overseas Academic Legal Qualification Pathway for Admission as a Legal Practitioner in Queensland,REFUSED,no page prints a score for it,e7c36fb7
+Bond,108517G,Exchange Program - Undergraduate,REFUSED,no page of its own (not published: no page prints its code),
+Bond,108518F,Exchange Program - Postgraduate,REFUSED,no page of its own (not published: no page prints its code),
+Bond,108815H,"Bachelor of Health Sciences (Honours, Intensive)",REFUSED,"the page names the Honours degree, not the intensive one",df107ead
+Bond,111161D,Professional Doctorate of Occupational Therapy,REFUSED,"the page names the Master of Occupational Therapy, not this doctorate",9864ec08
+Bond,120427H,Professional Doctorate of Physiotherapy,REFUSED,"the page names the Doctor of Physiotherapy, not this doctorate",bea4f2fe
+SAE,080180F,Associate Degree of Design and Visual Communication,REFUSED,its page does not print the code or a score,da69ef8b
+SAE,094748M,Diploma of Graphic Design,REFUSED,its page does not print the code or a score,8427d7a9
+SAE,099435K,Diploma of Augmented and Virtual Reality,REFUSED,no page of its own (not published: its address shows another page),
+SAE,102339B,Bachelor of Audio (Studio Production),REFUSED,no page of its own (not published: no page prints its code),
+SAE,102342G,Bachelor of Animation (Visual Effects),REFUSED,no page of its own (not published: no page prints its code),
+SAE,102343F,Bachelor of Design (Web Design),REFUSED,no page of its own (not published: no page prints its code),
+SAE,102833K,Bachelor of Animation (3D Modelling),REFUSED,no page of its own (not published: no page prints its code),
+SAE,102834J,Bachelor of Animation (Character Animation),REFUSED,no page of its own (not published: no page prints its code),
+SAE,102835H,Bachelor of Audio (Post Production),REFUSED,no page of its own (not published: no page prints its code),
+SAE,102836G,Bachelor of Design (Graphic Design),REFUSED,no page of its own (not published: no page prints its code),
+SAE,102837F,Bachelor of Film (Post Production),REFUSED,no page of its own (not published: no page prints its code),
+SAE,105150B,Associate Degree of Songwritng and Music Production,REFUSED,no page of its own (not published: no page prints its code),
+SAE,105153K,Bachelor of Songwriting and Music Production,REFUSED,no page of its own (not published: its address shows another page),
+SAE,105479K,Bachelor of Audio,REFUSED,its page does not print the code,a36c39bd
+SAE,105482D,Bachelor of Design and Visual Communication,REFUSED,its page does not print the code or a score,44104b3d
+SAE,119271M,Diploma of Cyber Security,REFUSED,its page does not print the code or a score,20f21d7b
+Southern Cross,016179G,Master of Business,REFUSED,no page of its own (not published: no page prints its code),
+Southern Cross,019863G,Study Abroad Program,REFUSED,"one page for three programs, no score",5e9b4d80
+Southern Cross,019864G,Semester Study Abroad Program,REFUSED,no page of its own (not published: no page prints its code),
+Southern Cross,051066D,Master of Science (ES&M),REFUSED,no page of its own (not published: no page prints its code),
+Southern Cross,064046A,Cross Institutional Exchange 12 Month Program,REFUSED,no page of its own (not published: no page prints its code),
+Southern Cross,064715B,English Language Program,REFUSED,"English course, no entry score on its page",ca35e856
+Southern Cross,082682A,Cross Institutional Exchange Program,REFUSED,no page of its own (not published: no page prints its code),
+Southern Cross,082683M,Doctor of Philosophy (Business),REFUSED,no page of its own (not published: no page prints its code),
+Southern Cross,086030E,Diploma of Business,REFUSED,"bound page is the 2017 edition; the 2026 English page names it: 5.5, each 5.0",a31c77e6
+Southern Cross,091558G,Undergraduate Qualifying Program,REFUSED,"bound page is the 2021 edition; the 2026 English page names it: 5.5, each 5.0",0bcc9323
+Southern Cross,110694E,Undergraduate Certificate in Business,REFUSED,bound page is the 2022 edition,a7a22877
+Southern Cross,114985F,Study Abroad Program (Internship),REFUSED,"one page for three programs, no score",5e9b4d80
+Southern Cross,114986E,Semester Study Abroad Program (Internship),REFUSED,"one page for three programs, no score",5e9b4d80
+Southern Cross,115096J,Associate Degree of Business (Exit award),REFUSED,no page of its own (not published: no page prints its code),
+Southern Cross,115097H,Diploma of Arts,REFUSED,bound page is the 2026 edition of another title,579ed0ca
+Southern Cross,115655E,Postgraduate Social Work Pathway Program,REFUSED,no page of its own (not published: no page prints its code),
+UTS,012083D,Study Abroad - 1 Semester,REFUSED,no page of its own (not published: the university says so),
+UTS,018126E,Study Abroad - 2 Semesters,REFUSED,no page of its own (not published: the university says so),
+UTS,025688A,Exchange,REFUSED,no page of its own (not published: the university says so),
+UTS,059726G,Bachelor of Information Technology Bachelor of International Studies,REFUSED,no page of its own (not published: the university says so),
+UTS,063721A,Bachelor of Business (SILC),REFUSED,no page of its own (not published: the university says so),
+UTS,071646G,Bachelor of Design in Interior Architecture Bachelor of International Studies,REFUSED,no page of its own (not published: the university says so),
+UTS,077341J,Bachelor of Design in Visual Communication Bachelor of International Studies,REFUSED,no page of its own (not published: the university says so),
+UTS,080271C,Master of Landscape Architecture,REFUSED,no page of its own (not published: the university says so),
+UTS,081089D,Master of Environmental Engineering Management,REFUSED,no page of its own (not published: the university says so),
+UTS,082432G,UTS Foundation Studies (Standard),REFUSED,bound page is another page and does not print the code,6d0f06ba
+UTS,082433G,UTS Foundation Studies (Extended),REFUSED,no page of its own (not published: no page prints its code),
+UTS,086291F,Master of Clinical Psychology (Research),REFUSED,no page of its own (not published: the university says so),
+UTS,088876J,Graduate Diploma in Planning,REFUSED,no page of its own (not published: the university says so),
+UTS,110088E,Doctor of Philosophy (Pharmacy),REFUSED,no page of its own (not published: the university says so),
+UTS,110893J,Bachelor of Public Health Bachelor of Creative Intelligence and Innovation,REFUSED,no page of its own (not published: the university says so),

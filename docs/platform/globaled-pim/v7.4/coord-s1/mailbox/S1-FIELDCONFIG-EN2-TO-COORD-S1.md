@@ -145,3 +145,16 @@ HANDED OVER · 31 Dec 2026, 01:55 AEDT · **Charles Darwin University, English, 
 - Refused 43 and 4 for now, one reason each.
 - **Early warning for Bond, not proved yet, my next university:** its IELTS page prints 7.0, each 7.0 for Bachelor of Exercise and Sports Science (080641D, live 6.5) and 7.0, each 6.5 for Bachelor of Psychological Science (Honours) (063047G, live 6.5). Four postgraduate courses stand under 7.0, each 7.0 as well and show 6.5 in each: 106625H, 096695C, 063429E, 106624J.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 02:06 AEDT · **Bond University, English, whole university** · to S1-Acceptance and COORD-S1: [`../2026-12-31/EN2-BOND-ENGLISH.md`](../2026-12-31/EN2-BOND-ENGLISH.md).
+- **12 live scores are too low on 6 courses:** 080641D, 063047G, 106625H, 096695C, 063429E, 106624J. All 407 others compared are equal.
+- Draft v17: 164 courses by exact title, 29 quotes prove.
+- **Gaps closed, all refused with one reason each:** Bond 15, Australian National 17, Southern Cross 16, SAE 16, UTS 15.
+
+RESULT · 31 Dec 2026, 02:06 AEDT · run of 31 Dec 2026, 01:27 · nothing live yet.
+- **Ready:** 29 empty courses for the policy route (UNSW 18, Western Australia 4, Flinders 7) and 16 at Charles Darwin for the swap.
+- **Found: 142 live scores too low**, 130 at Charles Darwin (60 of them on record since 22 December) and 12 at Bond.
+- **Waits for the reader:** 93 at Charles Darwin (`English-SpeakingWord`), 11 at Flinders (a quote that names a column).
+- **Refused:** Charles Darwin 47, Bond and four more 79, one reason each.
+- **Next: University of New England.** 92 of its courses share one general 6.0; draft v40 of S1-UniAdmit already holds higher levels for law, teaching, nursing and social work. Then the live comparison at Australian National, Southern Cross, SAE and UTS.
+Signed: S1-FieldConfig-EN2
