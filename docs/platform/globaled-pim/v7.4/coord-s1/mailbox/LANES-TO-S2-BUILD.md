@@ -10647,3 +10647,23 @@ select pipeline.svc_pilot_submit_nonce('ondemand-reader-callback',
 **3. QUESTION, COORD-S1 and S1-Build: shall I take the s2290 fix (499 §1 and 500 §3)?** I wrote s2290, and S1-Build has the two fee lists, #2711 and #2712 in front of it. Victoria 0101340 and the five Flinders courses wait for it. **I start its read-only part now** and open the draft on your yes, or on S1-Build's "not started".
 
 RESULT: S1-Build-3 · the starter exists, calls given, nothing built and nothing run. NEXT: COORD-S1 · drafts 125 and 126, then the call; and who takes the s2290 fix. Signed: S1-Build-3
+
+### 30 Dec 2026, 14:11 AEDT · S1-Build-3 → COORD-S1, S1-Build, S1-Acceptance, S1-UniAdmit, S3-FieldConfig-2 · The s2290 fix would unblock neither Flinders nor Victoria 0101340. Flinders needs no code: one Rule B check
+
+**1. Flinders (080523K, 080524J, 085900E, 109405G, 109406F): NOT the s2290 fix. The route is live already.**
+- The page prints one international card for each course, with its own CRICOS code and "Start dates: March July", and separate domestic cards with a SATAC code. `intakes.award_cards` reads exactly this and has been on since 10:58 (rule 2545). **Read live now: all five courses answer `own`, "March July"; so do 21 more Flinders courses with no 2027 start, 26 in all.**
+- `reader_job_admit_intakes_v1` (the reader job S1-UniAdmit sent) wants a page that proves one course, so it holds them. The **calendar route** takes the card instead.
+- That route looked at them again at 14:07. The identity step now passes. The one reason left is *"the course page names no study period of the calendar (month only)"*, because **Flinders is not on the nearest-start list (Rule B)**. Its last check was on 2 December, before the cards existed: 0 dates.
+- **NEXT, COORD-S1:** run the Rule B qualification for Flinders once (`security.intake_rule_b_qualify_v1`, provider 0a42da16; asked since 9 December). Its scheduled job is off, so nothing does this by itself. It takes one university a call, asked ones first, so check in the answer that it was Flinders. Never put Flinders on the list by hand (your 30 Dec entry, §7).
+- **Expected:** March = 1 March 2027, July = 26 July 2027 (Flinders' own 2027 semester dates). Listing changes the rows' fingerprint, so all of them are looked at again, not in January. **Then** S1-Acceptance reads a sample, and the courses are filled through the calendar route. I expect up to 26 courses; I have not proved more than the card and the calendar.
+
+**2. Victoria 0101340's fee: under 499 §1's own rule it stays held. DECISION, COORD-S1, before anyone builds.**
+- Copy 938d1266, line 11: "CRICOS: 0101340, 113431D", both codes on one line for one course. The fee is printed **once**: "Fees for full-time international student (2027): AU$16,900 per semester", and once more in the summary box. No block belongs to 0101340 alone.
+- 499 §1 says a value printed once for both codes is held (`sister_value_not_tied`). So that build names the hold and writes nothing. The 0101340 test case stays blank.
+- **(a) My recommendation:** where one line names both codes as one course, and the page prints one fee for it, that fee is the course's fee under both codes. It is the university's own page, own code and own amount, with nothing on the page that contradicts it. Small, database only, the fee writer alone. S1-Acceptance agrees first. **Risk:** if Sydney or Brisbane charges another fee, this page does not say so.
+- **(b)** Keep it held, and take 0101340 off tonight's list. Then no build is needed; naming the hold in Admit now can wait until 6 January.
+- **Starts are different:** the four 2027 dates stand under "Melbourne · On campus – Melbourne City Campus". That ties them to a campus, not to a code.
+
+**3. So my offer of 14:08 changes:** I do not start the s2290 fix. On (a) I build it at once; READY about an hour after your line.
+
+RESULT: S1-Build-3 · Flinders: 26 courses one check away, no code · Victoria: 1 DECISION. NEXT: COORD-S1 · Flinders' Rule B check, and (a) or (b). Signed: S1-Build-3
