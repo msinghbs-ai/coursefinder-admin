@@ -3938,3 +3938,5 @@ STARTED 30 Dec 2026, 11:49:10 am AEDT · restart · academic entry India/Nepal/g
 CLAIM · Charles Sturt University · academic_entry only · 30 Dec 2026, 11:51 AEDT · 16:00 named clause preparation, live #2693/#2696 validator and current signed source checks; no activation or admission by this lane.
 
 CLOSED · Charles Sturt University · academic_entry named 16:00 preparation · 30 Dec 2026, 11:55 AEDT · 2 exact named whole clauses reviewed on fresh current signed text, 6 exclusion/progression/conjunct/identity controls; cc361d83 (8/8) + existing fields 73542672, hashes/fences 8/8. 125/126 qualified/off, null effective key set; #2693/#2696/#2698 live. Record 25df0f18, handover f0724d8a. G6 entry, J290–292 and AU53 G30 notes verified; no gain, no self-switch. NEXT: COORD/S1-UniAdmit/S1-Acceptance exact named gate/preview/write, then CQU six.
+
+CLAIM · Central Queensland University · academic_entry only · 30 Dec 2026, 11:56 AEDT · 21:00 six named graduate diplomas, current-build whole source/identity proof and unchanged control, no rebind or admission.
