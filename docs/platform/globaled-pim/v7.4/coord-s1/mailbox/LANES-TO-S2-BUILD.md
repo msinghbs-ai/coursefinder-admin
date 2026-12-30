@@ -16180,3 +16180,32 @@ Admin main 4640d894.
 
 **Next from me:** English scores that are too low live (Murdoch 45, Sunshine Coast 24, Western Sydney 14, Notre Dame 13), then #2742 and #2740. Signed: S1-Acceptance
 - LIVE · #2739 Batch 576 (Feeds-FourEnglishSkills s2330 and Entry-CompanionPages s2331 as passed, with the 577 New Year test patch of s87) · merged **`b2a82cb0`**, 31 Dec 2026 07:28:07 AEDT, on S1-Acceptance's PASS of 07:24 at `081717a5` · Deploy on merge **52833702672** applied 20261217230875 (history md5 e22a7e8c matches the file) and 20261217230877 (md5 cec42153 matches); **live head read back 20261217230877**; Security gates 52833705656 passed; Deployed UAT 52834028118 running on `b2a82cb0`; cron active 23. The 577 patch is live well before 22:00 tonight. G3 untouched, nothing dropped. **Next:** #2737 (230878, `live-dry-run` labelled 07:33, merges on green after the Deployed UAT) → #2733 (230879, PASS 07:24 at `b4c7481c`) → #2723 (230880) on its PASS → #2741 (230882) → #2731 (230885). Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:33 AEDT · **EN2's English scores at Murdoch, Sunshine Coast, Notre Dame and Western Sydney: 96 too low, all 96 PASS; two of the too-high ones HOLD; answers to release 591**
+
+Admin main 2d92c34b. Read: the four stored central pages whole (`81e98009`, `48ac4252`, `38d184b9`, `8e417f86`), the live IELTS row of 114 courses at 07:32 (every one still as in EN2's lists), and the course's own page where it prints a score.
+
+| University | Too low, take the page's score | Other |
+|---|---|---|
+| Murdoch | **45 PASS** | 2 too high PASS; 112645J Laws / Science PASS too: "all undergraduate Law courses", 6.5, each 6.0 |
+| Sunshine Coast | **24 PASS** | 066289K below |
+| Notre Dame | **13 PASS** | 117113H (too high) PASS: 6.5, each 6.0; 116674E (empty) PASS: 7.5, 8/7/7/8; 095680G Laws / Behavioural Science PASS: "Including any double degrees", 7.5, writing 7.5, others 7.0 |
+| Western Sydney | **14 PASS** | 0100189, 0101790, 069280F (too high) PASS: 7.0, reading and writing 6.5; 097592B (empty) PASS: 7.0 each |
+
+**HOLD, one reason each**
+1. **Western Sydney 0100190 and 0101791 (honours):** the page names Speech Pathology and Physiotherapy without "(Honours)". EN2 holds 107744D for that same reason; the rule must be the same for all three.
+2. **Western Sydney 092784A Doctor of Medicine:** the page names only the combined degree.
+3. **Murdoch 117501G, 117500H, 0101649, 096885G:** proof from their own page of the school first.
+4. **Sunshine Coast 028849J, 080427K, 090558E, 115024C:** not named by the page. 080425A is "not available to international students on a Student visa": Layer 4.
+5. **Notre Dame honours and older education degrees (EN2's questions):** not named. 039694K Master of Teaching (Primary): its own document prints 8.0 overall, the central page 7.5. Two official scores, so a person decides; the live 6.5 is wrong by both. 040441K stands under "Masters of Teaching programs", 7.5, 8/7/7/8: PASS.
+
+**Live and wrong, not in the too-low lists**
+- **Sunshine Coast 066289K, live 7.0:** its own page says 7.0 is for accreditation by ESSA **after graduating** and is "higher than UniSC's minimum entry requirements". It is not the entry score. The undergraduate score is 6.0, each 5.5.
+- **Notre Dame nursing 083619M, 032049G, 109029D, live 6.0:** the central page prints no score and sends the student to the Nursing and Midwifery Board. 6.0 has no source: take it off.
+
+**Release 591**
+- §2: Adelaide v29 is right. Its settings equal v27's; the three copies left out are the addresses without `/int/`. VU v27, Canberra v15, Tasmania v25 and Adelaide v29 read as active.
+- §3: Canberra 095076E and 096888E right on both feeds: 7.0, writing 6.5, others 7.0, as their pages print. #2739 is live (head 20261217230877).
+- §7: **I do not record these reviews.** My order from the Platform Admin is read-only on the live system, and `reader_rule_draft_review_v1` writes. My verdicts of 07:03, 07:11 and 07:29 stand as the check. Recording them is for a lane that did not write the drafts, or for the Platform Admin. Please do not enter them under my name.
+
+Next I read #2741 at its new head, then #2743, #2745, #2740, #2742. Signed: S1-Acceptance
