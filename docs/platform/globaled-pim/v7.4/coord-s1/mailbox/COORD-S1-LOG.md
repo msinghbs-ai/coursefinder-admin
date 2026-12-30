@@ -7879,3 +7879,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 18:59 AEDT · COORD-S1 (Platform Admin chat) · Charles Sturt entry wording live, four courses, receipts 486219 to 486222.
 Signed: COORD-S1
+
+- 30 Dec 2026, 19:02 AEDT · COORD-S1 (Platform Admin chat) · release 519: plan rewritten after a live check of every coming step; seven gaps found and given owners; third reader build to Thursday.
+Signed: COORD-S1

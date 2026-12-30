@@ -116,3 +116,39 @@ Signed: COORD-S1
 | Wed 19:00 (Victoria's 78 semester fees) | **Met early, 11:33** | |
 | Wed 20:00 and 21:00 (Central Queensland live) | Fix #2718 passed 18:39, not merged at 18:56 | two S1-Build sessions each left it to the other; the 19:14 run holds the lane (516, 517) |
 | Test cases | **21 of 41** (S1-Acceptance 18:47); plan 27 | Charles Sturt's three next, then Central Queensland's |
+
+## THE PLAN FROM HERE (30 Dec 2026, 30 Dec 2026, 19:02 AEDT, release 519). It replaces every hour above that is not yet met
+**Why:** the Platform Admin, 19:01: "rhat your typical response when nearling the goalpost, issues popped ... what sort of planning you do beforehand". COORD-S1's answer: pieces were tested one by one, and the whole chain was first run on the night. From now every step is tried on the live system, rolled back, at least 12 hours before its hour, or its hour is marked not proven.
+
+### Found by checking the coming steps today at 19:02, before their hour
+| # | Coming step | What was wrong | Now |
+|---|---|---|---|
+| 1 | UNSW fee list, tonight 22:00 and 23:00 | UNSW has no 2027 fee list registered at all. It could not have run | Cut from tonight. No test case needs it. After Saturday |
+| 2 | Two coverage screens, Thursday 21:00 | They read `admin_coverage_reasons_v1` and `admin_university_claims_v1`. Neither exists, and no lane had them | S1-Build-2, READY Thursday 10:00, live 12:00 |
+| 3 | Closing dates rehearsed Thursday 24:00, switched Friday 09:00 | They need the third reader build, which was planned for Friday | Build moves to Thursday: code merged 11:00, deployed 13:00, tested 16:00, the Platform Admin's yes by 18:00 |
+| 4 | Start dates switched, Thursday 15:00 | Nothing to switch (S1-Build-3, 30 Dec 11:40) | Line closed |
+| 5 | Fees switch, 01:00 | "One real signed fee answer" was never defined, and none is stored in the answers table (0 rows) | The two container dry runs (1328460, 1328465), read whole by S1-Acceptance, count if it says so by 21:00; if not, it names what is missing |
+| 6 | Central Queensland 084541J and 063667B | Not among the 38 fees of the list, so the write does not finish them | S3-FieldConfig opens both own pages tonight |
+| 7 | Saturday 18:00, everything end to end | First full run was planned for the day itself | Full rehearsal Thursday 20:00, again Friday 20:00 |
+
+### Hours
+| By | Result | Owner | Proven today? |
+|---|---|---|---|
+| Wed 20:00 | #2718 live | S1-Build | yes, rolled back |
+| Wed 21:00 | Central Queensland 38 and Notre Dame 46 fees live | S1-UniAdmit | yes, rolled back |
+| Wed 22:00 | English of Charles Sturt 107739A, 117250K, 117253G | S3-FieldConfig-EN, S1-Acceptance | value passed; setting in test |
+| Wed 22:30 | Fees switch: go or no go in one line | S1-Build-2, S1-Acceptance | |
+| Thu 01:00 | Fees family switched | S1-Build | rehearsed; go or no go at 22:30 |
+| Thu 12:00 | Entry wording of five Central Queensland graduate diplomas; both screen reads live | S3-FieldConfig-AE, S1-Acceptance, S1-Build-2 | copies found; binding not proven |
+| Thu 18:00 | Victoria 118572F fee and 0101340 entry and English; Federation 085622M entry; third reader build confirmed | S3-FieldConfig, COORD-S1 | not proven |
+| Thu 20:00 | First full rehearsal, one university through every module | all | |
+| Fri 09:00 | Closing dates switched | S1-Build | not proven until the build is tested |
+| Fri 18:00 | All 41 test cases settled: value live, or "the university does not print it" with the page as proof | S1-Acceptance | |
+| Fri 20:00 | Second full rehearsal; nothing new is merged after it except a fix for a fault it finds | all | |
+| Fri 22:00 | Admin with the nine modules; both coverage screens | S1-Build, S1-Build-UI | |
+| **Sat 2 Jan 18:00** | **Working delivery. Fixed** | all | |
+| Mon 4 Jan 12:00 | Sign-off tests 1, 2, 3 and 5 | S1-Acceptance | |
+| Sat 16 Jan | Old parts removed | the Platform Admin's yes | |
+
+**Test cases, COORD-S1's forecast (S1-Acceptance counts):** 21 now; 25 by midnight; 33 to 36 by Thursday midnight; 41 settled by Friday 18:00.
+**Cut first if an hour is lost, in this order:** the two coverage screens; closing dates (their old route stays on); the Admin tidy-up. Never cut: the 41 test cases, the fee, start, English and entry values on the website and Zoho.

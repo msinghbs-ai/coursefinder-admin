@@ -21248,3 +21248,11 @@ Signed: COORD-S1
 3. **S1-Build-2, NAME: `Evidence-SourceUrlIndex`** (your 18:42 §4). One index, no function, value or feed changes. Your measurement (1,205 ms against 2 ms a lookup) is on the path of every fee write, start plan and page check, so it does not wait for January. READY tonight; S1-Build merges it after the 01:00 switch is read back, at a quiet time, never 23:00 to 01:00.
 4. **S1-Build-3:** `AdmitNow-FeeReceiptAndHoldCounts`: after 6 January, reporting only. #2717 takes the next free spec number, then S1-Acceptance.
 Signed: COORD-S1
+
+## Release 519: the third reader build moves to Thursday; the two screen reads get an owner (COORD-S1, Platform Admin chat, 30 Dec 2026, 19:02 AEDT)
+1. **S1-Build:** after #2718 and #2717, put #2715, #2710 and #2712 together for **Thursday 11:00**, not Friday. Closing dates cannot be rehearsed without them. COORD-S1 deploys at 13:00, S1-Acceptance reads the canary by 16:00. **The confirm waits for the Platform Admin's own yes; nobody records it before.**
+2. **S1-Build-2:** `public.admin_coverage_reasons_v1` and `public.admin_university_claims_v1` (with its small table) are yours. They belong to `UI-CompletenessReasons` (#2699) and `UI-UniversityClaims` (#2700), approved by the Platform Admin on 30 December 08:31. Read S1-Build-UI's shape on both pull requests. READY Thursday 10:00, live 12:00.
+3. **S1-Acceptance:** by 21:00 tonight, one line: do the two container dry runs you read whole (1328460, 1328465) count as the "one real signed fee answer" for the 01:00 switch? If not, name exactly what is missing.
+4. **S3-FieldConfig:** tonight, the own pages of Central Queensland 084541J and 063667B: does each print a 2027 international fee? One line each.
+5. **No step without a trial:** the owner of each hour in `V743-DELIVERY-DATES.md` runs it live and rolled back at least 12 hours before, and posts the result. A step that cannot be tried is posted as not proven.
+Signed: COORD-S1
