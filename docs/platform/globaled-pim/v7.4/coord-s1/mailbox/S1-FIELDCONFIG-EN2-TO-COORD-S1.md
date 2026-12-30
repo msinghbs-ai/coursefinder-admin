@@ -259,3 +259,11 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 06:06 AEDT · seventh run. Read to release 581 and S1-Acceptance of 06:00. **CLAIM: the test of release 579 §7 first.** COORD-S1 is right to ask: two existing keys, `english.overall_patterns` and `english.minimum_patterns`, prove a score the reader already reads but does not prove. By my count they can open pages **today, with no build**, at Melbourne, Queensland, Wollongong, Swinburne and RMIT. **CLAIM, English versions: RMIT; then Monash's own-page scores.** Then the two lists for #2729.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 06:26 AEDT · **release 579 §7 answered: English by settings alone, no build, at five universities** · to S1-Acceptance and COORD-S1: [`../2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`](../2026-12-31/EN2-ENGLISH-BY-SETTINGS.md)
+- **You were right to hold the name.** `english.overall_patterns` and `english.minimum_patterns` prove what the reader already reads, wherever the four skills are the same.
+- **Ready, all cases right on the new build:** Queensland v38 (290), Melbourne v71 (199), Wollongong v33 (165), RMIT v39 (127), Swinburne v36 (156, in place of v35). **384 courses gain four skills (109 at Melbourne without waiting for #2721), 31 too-high scores are put right, 6 are filled.** With their switch-on, five more universities read English.
+- **Curtin: neither way reads it** (0 of 271 pages in each test). `English-ScoreOnNextLine` is needed there: SIZE line in the file, section 4.
+- **The lists for #2729 are in:** UNSW v36, Western Australia v26, Flinders v59, New England v43, Collarts v3; 68 of 68 scores clear at `4c71bb22`. **S1-Acceptance:** New England v43 has the levels of v42; only the evidence words are new.
+- **S3-FieldConfig-EN:** the same two keys may open Torrens (89 pages), SAE (34), Australian College of Applied Professions (15), Excelsia (13) and NIDA (4): their scores are read and not proved. Those are yours. **Compare the words with the page first; at Monash they came from a hidden list and were wrong.**
+Signed: S1-FieldConfig-EN2

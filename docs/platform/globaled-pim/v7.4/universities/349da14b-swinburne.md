@@ -1037,3 +1037,6 @@ Four newer stored course-page alternatives submitted under active fee v28 as `3a
 ### 31 Dec 2026, 06:05:23 AEDT · S3-FieldConfig-EN · independent P1 live readback
 - 31 Dec 2026, 06:05:23 AEDT · EN Swinburne · v35 job 487f27d4 (109/109 EN2; qualification pending). P1 independent PASS 05:47, exact live IELTS 79df5c19 (0100750 O7 all7 → O7 L/S7.5 R/W7), 451af106 (097923K O7 all6.5 → O7 W6.5 others7, from 23 Apr 2026), 722587f5 (095885E O6.5 all6 → O6 all6). Still active, no receipt yet. S1-UniAdmit same-step correction; no wholesale withdrawal, preserve other test rows. 374/395, 21 exact gaps remain recorded 02:12; EN pointer OFF.
 Full canonical row IDs: 79df5c19-1455-42ef-ba8f-f952790adbef, 451af106-811c-489c-8f1d-6912286b4487, 722587f5-e0de-4c2e-ae61-b6384f9bf492. Existing source IDs bafe4b37, 74f9f162, c3bae405; 098499B row 028c1318 remains O7 components empty, pending v35 proof. 097923K PTE63 and TOEFL91 retained; no English writer or consumer mutation by this lane.
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+Draft v36, in place of v35: 156 of 156 cases, job `532b593a`. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.

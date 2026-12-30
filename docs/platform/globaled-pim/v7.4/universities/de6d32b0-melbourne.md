@@ -1132,3 +1132,6 @@ Draft v70 (page view = Entry requirements tab) with 211 cases waits for the form
 
 No assertion of consumer parity or new admission; the accepted but missing three rows are not a change in the numeric-course coverage denominator.
 
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+Draft v71, ready: 199 of 199 cases, job `3bc20ae9`; four skills for 145 courses, 20 too high put right, 121407D filled, with settings alone. 9 with different skills wait for the build. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.

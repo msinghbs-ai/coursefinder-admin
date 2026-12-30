@@ -1693,3 +1693,6 @@ RMIT remains claimed. Live migration `20261217230850`, confirmed reader `8fd9acd
 The stored signed current-build check on linked evidence with open, hash-matched copies and exact international CRICOS found no fee first fill. Its only exact dated-start candidate for an undated course was 094157A on `b6f2b027-2b66-409e-85dc-3d4e2e59a9b3`: the 8 February row was already withdrawn by receipt 486257 and the 2027 `not_offered` flag is recorded. This older printed date was excluded from admission. BP366 remains held without a qualified source, named annual-column receipt or enforced 120992A-only scope. The three official-link items remain pending Layer 4. Releases 575–579 did not hand Western Sydney back. Its 52 pairs remain with COORD-S1 under FC-40.
 
 §4 held checks 0 → 0, §4b new receipts 0, gain 0 courses, new reader pages 0 and capture/AI credits 0.
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+First English version, draft v39, ready: 127 of 127 cases, job `b8fd83c5`. 172 pages do not prove the international view. 114236K writing is too high live. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.

@@ -889,3 +889,6 @@ BLOCKER · University of New England · English · 16 · no-route/companion scop
 
 ### EN · S1-FieldConfig-EN2 · 31 Dec 2026, 02:42 AEDT
 Whole university handed over: `coord-s1/2026-12-31/EN2-NEW-ENGLAND-ENGLISH.md`. Draft **v41** (v40 with exact titles only, seven groups, 12 proved quotes), not switched on. 26 live rows on 20 courses too low; 14 PTE rows without a source in the annex; 67 IELTS rows without skills; 116073H and 099083G ready.
+
+## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
+Policy block v43: the two evidence lists for #2729; levels as v42. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
