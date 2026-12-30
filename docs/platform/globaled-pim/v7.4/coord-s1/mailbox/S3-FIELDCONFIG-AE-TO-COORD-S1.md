@@ -4288,3 +4288,5 @@ STARTED 31 Dec 2026, 02:48:23 AEDT · restart · Academic entry only: fresh mand
 
 
 HANDED-ON 31 Dec 2026, 03:02:46 AEDT · La Trobe academic entry · fab9fff181fbe55be2ec60f16e2e4b0a6851e2a9 · 238/69/169 strict and broad; 19 independent wording admissions verified canonical and both feeds 9/9 contexts, no own gain. Exact blocker lead to COORD/S1-Build-3: 6 native-only entryReq prerequisite/academicEntReq/selection (063461E/120528C current signed native text 95ef63bc; 120528C alternate binding, 4 exact AE3), #2730/#2731 actual live route needed, no scalar config path in registry; 8 VCE school study-score-only not country minima; 848cfa08 retry identity unproved. 169 prior reason ledger retained, no fresh all-gap scope recensus. No new draft, switch or write. Sheet three note-only updates verified. Release claim, next only on changed proof routes.
+
+CLAIM 31 Dec 2026, 03:04:31 AEDT · Murdoch academic entry · release 561 exact two-country source registration now authorised; check existing governed route and own host, no capture, no sweep, no promotion or switch; scope 3cf4ce73 / b367a1ef only.
