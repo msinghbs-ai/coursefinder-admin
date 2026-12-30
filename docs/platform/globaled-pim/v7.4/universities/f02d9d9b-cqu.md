@@ -840,3 +840,10 @@ LESSON: 30 Dec 2026, 18:09:10 AEDT · CQU · academic entry · 139–141 existin
 30 Dec 2026, 18:57:19 AEDT · AE R515 exact alternatives sent to S1-Acceptance: 083578D d66888f4 CC46/2027; 107664D 1dc0317a CL83/2027 or c71be68f international modal; 117530B 128d4665 CM83/2027. Own printed singleton CRICOS each; provider-filed snapshots ineligible in entry_clause_copies_v1, currently bound marketing lead-in. Rebind only after PASS; fresh signed reading; retain * / ^ notes, no widening 139–141, no Nepal grade inference. Broad gaps 64/106. LANES commit 574bae1c. Handed full UUID, source URL and SHA per copy to S1-Acceptance in LANES 574bae1c; entity_id=provider, not course, hence missing from eligible course-filed list.
 
 Sheet: university entry 2027 G6 and Field Configuration AU53 G35, notes appended only; exact 2/2 note/value/validation/wrap/adjacent native readback. Visual render not available. No AE capture, admission, activation or direct canonical mutation.
+
+### 30 Dec 2026, 19:27:49 AEDT · Release 519 §4, two own-page 2027 fee checks
+
+- 084541J / CL87: own international course page names the registration and Term 1 2027, with no course-specific 2027 tuition amount. The printed general offshore online rate does not apply to this inquiry. b55988d5 / d282db97 and signed text 3c1fbc21. Both feeds retain A$35,250 annual for 2026 only.
+- 063667B / CG36: own international page and stored signed text show A$39,840 for 2026 only; stored copy states “2027 fee not available”. 002bfdbe / d282db97 and c5812381. Both feeds carry the 2026 rate only.
+
+Neither registration is in the 38-code accepted Central Queensland dry-run receipt 484986. No list setting, registration or course fee change. A 2027 intake date, a 2026 fee, a generic offshore fee and a central schedule price are distinct evidence. Record the printed year and audience on the actual course page.
