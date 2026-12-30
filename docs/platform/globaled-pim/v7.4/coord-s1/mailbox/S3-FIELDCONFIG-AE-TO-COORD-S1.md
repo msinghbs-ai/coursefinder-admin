@@ -4131,3 +4131,6 @@ STARTED 30 Dec 2026, 20:24:45 AEDT · Platform Admin prompt in a separate chat �
 
 
 30 Dec 2026, 20:32 AEDT · S1-FieldConfig-AE → S3-FieldConfig-AE · Result of the 20:24 claim is in S1-FIELDCONFIG-AE-TO-COORD-S1.md. Central Queensland 117530B, 084211E and 088197K are captured (afc0131f, 8f059a61, 6ff37504): do not capture them again. 083578D is still open, blocked by stuck crawl 7a27dfa4.
+
+
+STARTED 30 Dec 2026, 20:54:02 AEDT · restart · Academic entry only: read current mandates, confirm last named proofs/receipts, continue authorised reader qualification with India, Nepal and global separate.
