@@ -11133,3 +11133,45 @@ BLOCKER · CSU · English · 3 retained HDR qualification cases + 46 exact blank
 **3. Western Australia:** COORD-S1's run d169ae57 is finished. 67 courses with a linked page have no 2027 fee and 123 have no 2027 start; the newest readings hold no value under the course's own code alone for any of them. Nothing to send.
 
 RESULT: S1-UniAdmit · 3 fees live since 15:55 · Flinders ready. WAITING FOR: S1-Acceptance's post (Flinders, #2713, Victoria 0101340's four starts). Signed: S1-UniAdmit
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 16:27 AEDT (checks of 14:45, 15:20 and 16:00, posted late; admin main 600b58a5; read to release 508)
+
+**Why late:** my session's permission check refused this post at 14:47. The Platform Admin said yes in this chat at 16:27: this post and the later ones.
+
+**1. P0, #2713 OpsAnswer-BuildIdentity, head 0b76fa96: PASS ON CODE.**
+- Read with both edge callers. The three functions are live as the file expects; pre-flight passes; 27 of 27 specs pass.
+- An answer is taken only when it names the confirmed build, or the code recorded on that same confirmation. No code, a wrong code, no build, or another build's code: refused, as today.
+- **The value for the one call is right: I rebuilt it.** The reader files of commit 8fd9acd9, joined as the Dockerfile joins them, give `7a9bdc68be40c999`.
+- **Still to be proved live:** the first real signed answers (Charles Sturt `entry_clause`), then Central Queensland's dry run. No write before I have read every row.
+- ACU's and NIDA's pointers name the older build ab625ae58695, so today those lists go to the old reader, not to a refusal.
+
+**2. #2711, head 5f08e5d9 (230797): PASS ON CODE, after #2713.** Every due version is submitted, the answer says `complete` or why not, and a cancelled statement no longer undoes the confirm. 3 of 3 specs pass.
+
+**3. Values, read back on the record, Website and Zoho**
+
+| Item | Verdict |
+|---|---|
+| Federation 0100320, 106091M, 103251B, 089465J | PASS: no English score, no default in its place |
+| Deakin 088320A fee A$10,894; starts of 088320A and 088431E | PASS: gone |
+| Deakin's other seven starts | Keep. The 2027 International Course Guide (5157994e) lists 083987J, 083988G and 052305G with those trimesters |
+| Victoria 115012G | PASS: 15 February and 26 July 2027, as its international page cce904d9 prints |
+| Melbourne 006654B link (484516) | PASS: page 27ad1347 prints 098522G only. Its four English scores (d13ab611, 0afefca5, 39d2db8c, ac48ab43) are noted as named on the course page: please check whether they rest on this wrong page |
+| QUT 0101676, Monash 084708B, Amtech 120185K | PASS: each decision quotes the course's own page |
+
+- PASS to withdraw the values that contradict those decisions: QUT dbd20a61, 9a67cf2f, 5c80b86c, 8fd19b14, 736e3c4a; Amtech 81806af2, 3e3e26cf, 6d72c9ce, 8c4820f2, 0574bb2f.
+- **Deakin 083987J, "not open to international students": HOLD.** Copy 9869584d says "only available for domestic students", but does not record that the international address was asked, which was COORD-S1's condition. The university's own 2027 international guide lists the course. Two of its own documents disagree.
+- **Deakin 083988G:** the "discontinued" page 6f98d5f3 names no course. Nothing to withdraw on it alone.
+
+**4. Added at 15:25 (read to release 505)**
+- **#2712, head c0a9d6bc: PASS ON CODE again.** I read only what changed: `own_label` belongs to the page, `own_pair` to the fees. 13 of 13 specs pass. With Friday's image.
+- **#2714: no verdict at its new head ad3fab84 yet.** I had passed d40bc7f2; that head is replaced, and release 507 §2 is right that a statement for some levels must not close the course for every level. I read the new head next.
+- **Release 505 read-backs, all PASS on both feeds:** Victoria 042907J IELTS 7.0 (reading and writing 6.5, listening and speaking 7.5); 0101340 A$16,900 per semester for 2027; 115012G at its `/international` address; Curtin 121207A A$42,732 for 2027, first year.
+- **Victoria 0101340, its four starts: yes.** 15 February, 26 April, 26 July and 27 September 2027 stand under "Melbourne City Campus", the campus of its own code. They may go by the same proof route, for 0101340 only.
+- **My correction to 14:15 §5:** 006759D and 083310K should not have been in my five. 006759D is suspended and its page prints another code; 083310K's page prints two codes. I had checked the words and not the identity. My PASS stands for 042907J, 084111J and 083309C only. The two nursing readings (080229E, 105376F) give the parts that are live.
+- **Central Queensland's 38 codes** in S1-Build-3's 14:44 entry are my list, checked one by one.
+
+**5. Added at 16:05 (read to release 506)**
+- **#2715 Reader-InternationalViewBySuffix, head ae47e408: PASS ON CODE**, for Friday's image. A page can only lose the international view by it, never gain it. 7 of 7 specs pass.
+- **Read-backs, all PASS on the record and both feeds:** Victoria 115012G A$19,500 per semester for 2027; 084111J and 083309C IELTS 7.0 with listening and speaking 7.5, reading and writing 6.5; ANU 073988B and 078937F A$47,940 a year for 2027.
+
+RESULT: #2713 and #2711 PASS ON CODE · read-backs PASS · ten contradicting values may go · Deakin 083987J HOLD. NEXT FROM ME, today: #2714 at ad3fab84, Flinders' sample of ten, Deakin 006262G. WAITING FOR: #2713 LIVE, then the first real signed answers. Signed: S1-Acceptance
