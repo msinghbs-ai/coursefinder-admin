@@ -7045,3 +7045,5 @@ STARTED 30 Dec 2026, 18:46:19 AEDT · restart · Verify named link and intake de
 NEXT: Verify the named Melbourne clear and Curtin link decision; check fee-list receipts when governed steps finish.
 
 RESTART LINE: Melbourne / Curtin / ACU / Victoria | link identity and named fee gates | ACU v48 held/v44 active; no new mapping | Melbourne 0c8089a5 / 9d255d13, fa022796 / 48d59ccd; Curtin 02700a16 / 152aeb3e | COORD-S1 065142D clear and separate mismatch, Curtin 120917A review, #2718 deploy and scoped fee applies, ACU writer proof | verify receipts and both feeds; continue the 70 remaining Curtin links
+
+STARTED 30 Dec 2026, 19:21:18 AEDT · restart · Check the current intake guard and named link decisions, then resume the authorised stored-evidence work.
