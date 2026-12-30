@@ -1245,3 +1245,7 @@ PROGRESS · 31 Dec 2026, 02:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [
 STARTED 31 Dec 2026, 03:37 AEDT · restart · LANES § Live checked. Continue RMIT and check the fee and link gates against the live release.
 
 PROGRESS · 31 Dec 2026, 03:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Live checkpoint](../../universities/8e1adb6c-rmit.md): BP366 remains held and unqualified; three Layer 4 official-link items remain pending. Release 565’s queue is ahead of any new reader confirmation. FC-40 retains Western Sydney’s 52 intake pairs with COORD-S1. No new page reads or credits.
+
+STARTED 31 Dec 2026, 04:37 AEDT · restart · LANES § Live checked. Continue the RMIT claim and reconcile current and older intake candidates against the published date evidence.
+
+PROGRESS · 31 Dec 2026, 04:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Current candidate and retained cohorts](../../universities/8e1adb6c-rmit.md) separates the one current-build July inference on 119171D and 28 older-build fee-year inferences from eligible starts. BP366 remains held pending the scoped annual-column dry run and exact-copy qualification; three link items remain in Layer 4. Western Sydney's 52 pairs stay with COORD-S1 under FC-40. No fresh reader pages or credits.

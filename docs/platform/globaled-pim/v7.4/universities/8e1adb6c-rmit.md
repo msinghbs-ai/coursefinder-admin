@@ -1675,3 +1675,13 @@ Follow the governed signed annual-column dry run and exact-copy source qualifica
 ## 31 Dec 2026, 03:37 AEDT cycle · open claim checkpoint
 
 RMIT remains claimed under FC-40. Live head `20261217230839`, confirmed reader `8fd9acd95189`, skip-filled off. BP366 remains held with `restricted=false`, no amount-header receipt and zero qualified rows for its schedule. All three official-link items are pending. Release 565 advances the image merge queue; it does not change the confirmed reader or clear the RMIT gates. Release 566’s Western Sydney case-year decision is for its seven held fee cases under the separate fee lane. The 52 intake evidence pairs remain with COORD-S1. §4 held checks 0 → 0, §4b receipts 0, gain 0, fresh page reads 0 and credits 0. Continue the exact BP366 dry-run and source qualification when the scoped request becomes available.
+
+## 31 Dec 2026, 04:37 AEDT cycle · current intake candidate and retained cohorts
+
+RMIT remains claimed. Live migration `20261217230839`, confirmed reader `8fd9acd95189`, `read.skip_filled=off`. FIELD-PICTURE found 351 catalogue URLs, 330 active 2027 fees and 246 dated 2027 starts across 468 active courses. The gap summary and request preview count 364 official links on their respective surfaces. Keep that measure separate from the 351 non-null catalogue URLs. The preview found no open RMIT run and estimated 1,051 container items and zero capture credits for a whole-university replay.
+
+The single current-build intake in FIELD-PICTURE class 2 is 119171D, job `8904a810-7c5f-4e94-8e0b-8454e1d6abb1` on bound evidence `727d1bae-8e05-4f3f-b1c6-7482e55530c8`. Its result combines the course's printed “July” and the fee label “(2027 total indicative)” into 19 July 2027. Receipt 442662 withdrew that day. The 28 older-build class-3 courses return the same inferred day, with the year drawn from annual or total fee labels. None went to the intake writer. Next usable evidence is a separately proved commencement date for the exact course and offering.
+
+BP366 schedule `00122a_2027_2b4879626b35` remains held with `restricted=false`, no named amount-header quote and zero qualified source rows. Continue with the scoped 120992A annual-column dry run and exact-copy source qualification when the governed worker request is available. The three RMIT official-link items remain pending Layer 4 review. Releases 569 and 572 did not reopen those decisions. Western Sydney's 52 intake evidence pairs remain with COORD-S1 under FC-40.
+
+§4 held checks 0 → 0, §4b new receipts 0, gain 0 courses, fresh project reader pages 0, Firecrawl and AI credits 0.
