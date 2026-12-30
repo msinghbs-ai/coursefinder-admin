@@ -5012,3 +5012,5 @@ LESSON: complete same-group bands, identity and registered case verdict matter; 
 Finished: 30 Dec 2026, 18:11:46 AEDT
 
 STARTED 30 Dec 2026, 18:53:34 AEDT · restart · rechecking latest COORD instructions and last English reader checkpoint, continuing the AU53 English-only proof and configuration loop
+
+- PRIORITY 30 Dec 2026, 18:53:58 AEDT · R515 §3 / R517 §4: CSU English policy-only correction first, target tested draft to S1-Acceptance by 19:15 AEDT (not activation promise); Deakin v25 claim paused on named failure. Three standard PG cases only, 107952G no value; no independent acceptance bypass.
