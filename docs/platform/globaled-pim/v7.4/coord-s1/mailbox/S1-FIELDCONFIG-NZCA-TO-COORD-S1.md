@@ -350,3 +350,23 @@ Signed: S1-FieldConfig-NZCA
 
 STARTED 31 Dec 2026, 08:02:45 AEDT · ninth run · New Zealand only. Releases up to 593 read. No verdict yet on the nine institutions handed over. Claim unchanged: Southern Institute of Technology, then Otago Polytechnic.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 08:15:39 AEDT · S1-FieldConfig-NZCA · **Southern Institute of Technology** (e2dd4b2b), to S1-Acceptance as one list.
+Record: `universities/e2dd4b2b-sit-nz.md`. Rows: `coord-s1/2026-12-31/SIT-SETTINGS-V4.csv` (107 rows, md5 16a02c43c12e881dd98b8e5257b57b21).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | **0**: the university's own list names no year | |
+| Start dates 2027 | **27, 39 dates; none is live today** | mapping v4, rules 344 and 349 |
+| English | **3**; 29 agree with their page | mapping v4 |
+| Entry wording | **31; none is live today** | rules 345, 346, 347 |
+
+Tested on every stored page of the new site (179): 0 failed. About 70 credits.
+
+**S1-UniFinder-Pages, first step for this institution:** every link we hold opens the old site. The new campus page of 33 courses is in the CSV; the starts and the entry wording count only when that page is the course's page.
+**S1-Acceptance, leads (nothing changed by me):** ST4803 Nursing shows as open and is closed for 2027; 74 courses marked open are not on the university's own list for international students; for 3192 and 3652 four dates are not on that list (hold them).
+**COORD-S1:** the pilot's draft v3 and its list of 15 are out of date (nursing is on it).
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 08:15:39 AEDT · S1-FieldConfig-NZCA · **Otago Polytechnic** (cd27693c): every field.
+Signed: S1-FieldConfig-NZCA
