@@ -3932,3 +3932,5 @@ NEXT: S1-Build · Curtin draft 138 signed draft-only course_country_rows operati
 RESTART LINE: Curtin | academic_entry IN/Nepal/global distinct | C6 138 draft unreviewed, prior source-only 792 unchanged, Adelaide qualification-only outcome not broad key | 0ce358be/e24e8b08/c7fccb6a confirmed 291825ceb4f1 | no signed typed op answers & active-only builder, independent first op pass; #2696 not live head 230710; Adelaide note-reference route | S1-Build draft test & independent acceptance then COORD switch, CSU/CQU/Federation/Canberra named clauses/ranks when exact route live, Sydney correction on receipt.
 LESSON: Proven source text is not a typed operation test; do not silently qualify from raw scores, or infer 2027 threshold from fee context. Qualification-specific direct-entry refusal is not a nationality-wide course closure.
 Finished: 30 Dec 2026, 11:01:19 AEDT
+
+STARTED 30 Dec 2026, 11:49:10 am AEDT · restart · academic entry India/Nepal/global; re-read current mandates and mailbox, run status/coverage, continue next authorised reader proof and sheet reconciliation.
