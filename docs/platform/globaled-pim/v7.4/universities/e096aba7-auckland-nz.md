@@ -10,7 +10,7 @@ Row by row, with copies, quotes and entry wording: [`AUCKLAND-SETTINGS-V5.csv`](
 | Fee 2027 | 40 | **92 new**; 37 more once their page is linked; 17 the same as live | 40 print a range; 27 are 60-point certificates; 63 have no catalogue page that proves the course (13 of them hold a fee already); 9 print no fee; 3 print only 2026; medicine prints one figure for a price that changes by year |
 | Start dates 2027 | 0 | **189** (149 catalogue, 40 programme page); 50 more once linked | 50 print none |
 | English | 201 | **215 courses, 42 of them empty today** | 56 have no page of their own that prints a score; 13 are at 7.0 or above or an unusual pair; 5 print two scores |
-| Entry wording | 10 | **10 courses today.** The wording is found for 122 open courses that have none | The entry writer reads only the page filed under the course, and that is the short form for most (see below) |
+| Entry wording | 10 | **10 courses today.** For 122 more the wording is found on the catalogue page | The entry writer reads only the page filed under the course, and that is the short form for most (see below) |
 | India | 34 rows proposed, none live | See below | Not a settings question |
 | Nepal | 0 | none | Not listed by the university |
 
@@ -48,5 +48,5 @@ Order: 250 and 251 first, then the pages read again, then 252 and 253, then mapp
 - The entry writer reads one copy per address, the one filed under the course. A wording found on an older or another copy does not reach it.
 
 ## Entry wording and India
-- Rules 255 to 257 find the wording on 125 catalogue pages of open courses, 122 of which have no entry requirement live. The writer reaches it for 10 of those today (AU5557 AU5503 AU5607 AU5652 AU5583 AU5610 AU5167 AU0031 AU0032 AU5659). The rest need the catalogue page to count for entry, and there is no rule key for that.
+- Rules 255 to 257 find the wording on 125 catalogue pages of open courses, 122 of which have no entry requirement live. The writer cannot reach any of those 122. It does read the wording of 10 other courses, on their own programme page (AU5557 AU5503 AU5607 AU5652 AU5583 AU5610 AU5167 AU0031 AU0032 AU5659). The 122 need the catalogue page to count for entry, and there is no rule key for that.
 - **35 catalogue pages of open courses print a table by country** (about 20 countries, with the board, the grade and the note). India: ISC, AISSC and the Karnataka, Maharashtra and West Bengal boards 82, all other boards 86 on most double degrees; 85 and 88 with mathematics and physics on engineering. Four courses are also in the university's 2027 PDF (AU0047 AU5703 AU4025 AU5557) and all four agree. The 34 India rows already proposed come from that PDF and wait for a person.

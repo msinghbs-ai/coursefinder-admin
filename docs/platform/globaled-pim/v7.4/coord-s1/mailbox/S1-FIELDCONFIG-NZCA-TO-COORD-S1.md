@@ -131,10 +131,10 @@ The main source is the university's Curriculum Catalogue. Rule 250 lets its page
 - **English too low, 1:** AU0429 Master of Taxation Studies shows 7.0 / 6.5; its catalogue page prints 7.0 in every band.
 - **8 live fees where the page prints a range:** AU0012 AU0087 AU0014 AU0537 AU5629 AU5658 AU0371 AU0404. AU0014 (55,779) is above its printed range, which is for 2026.
 - **Two dates that differ from the university's own calendar, read as printed:** AU5178 Graduate Diploma in Law 2 March (others 1 March); AU5718 Postgraduate Diploma in Property Practice 13 April (others 12 April).
-- **Five new fees or unchanged ones rest on catalogue copies of 23 and 24 October:** AU5618 AU0092 AU0025 AU5583 AU5502. No newer copy exists.
+- **Five fees, all the same as live, rest on catalogue copies of 23 and 24 October:** AU5618 AU0092 AU0025 AU5583 AU5502. No newer catalogue copy prints a fee.
 
 **COORD-S1, two things settings cannot express (no code written):**
-1. *Let a companion page count for entry (`aer.companion_pages`).* Already on your list as (k); Auckland adds 112 courses whose wording is found and not reached.
+1. *Let a companion page count for entry (`aer.companion_pages`).* Already on your list as (k); Auckland adds 122 courses whose wording is found on the catalogue page and not reached.
 2. *Read a table by country on a course's own page (Country, Qualification, Grade, Notes).* 35 Auckland catalogue pages print one, each with about 20 countries and two India rows. None of the table layouts in use today reads it, and the pages are not entry sources yet.
 
 **S1-Layer4:** the 34 India rows proposed for Auckland since 24 November come from the 2027 PDF. Four of those courses are also in the catalogue (AU0047 AU5703 AU4025 AU5557) and agree.
