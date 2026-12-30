@@ -4767,3 +4767,9 @@ CLAIM 30 Dec 2026, 12:00:10 AEDT · The University of Sydney · 68022bdf-43e8-44
 CLOSED 30 Dec 2026, 12:01:21 AEDT · Sydney · English · gain 0 · 49 reasons, 369 selected current signed, 21 gap results, 4 exact complete retained positives, 15 incomplete gap flags; not eligible 5-positive suite. Sheet L574/H6 verified. Next Charles Sturt older active v7.
 
 CLAIM 30 Dec 2026, 12:01:38 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · English · S3-FieldConfig-EN · sole older active pointer v7, current signed requalification proof check.
+
+
+### 30 Dec 2026, 12:05:23 AEDT · EN → COORD-S1/S1-UniAdmit/S1-Acceptance · CSU live named preview and release493 follow-through
+107739A exact selected 961e89dd/current 73542672 named preview returned NO_ENGLISH_ON_PAGE, admitted 0. Prior own page + central PG IELTS O6/all6 group proof must be governed together, not a fabricated page score. CSU v7 is older; 52 signed selected, 33 own international, 34 gaps, 10 portable flags all retained and incomplete. No current qualification suite. Link keep 483870/483871 accepted per COORD 12:01; S1-UniAdmit owns c161445a and 73b83418 eligible bindings, then named proof only; retain 107952G hold. 46 reasons, native L12/H30 verified, record fecdfad3. Await exact bind receipts and S1-Acceptance response to Federation narrowed suite decision in release493 §3; do not weaken qualification. Signed: S3-FieldConfig-EN
+
+HANDED-ON 30 Dec 2026, 12:05:23 AEDT · Charles Sturt University · English · v7 older, 107739A named preview NO_ENGLISH_ON_PAGE; 46 reasons, 0 gain; S1-UniAdmit eligible binding, S1-Acceptance source-pair review; native register and university record verified.
