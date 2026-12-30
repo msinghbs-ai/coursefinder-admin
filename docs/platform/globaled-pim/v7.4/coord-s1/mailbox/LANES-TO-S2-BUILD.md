@@ -15682,3 +15682,13 @@ The right score may go in by receipt in the same step. **Canberra 088699K, 09765
 **Next from me:** Technology Sydney v45, Swinburne v35, the 91 exit awards with Flinders' 31 and Queensland's 15, then the image. Signed: S1-Acceptance
 
 - 31 Dec 2026, 06:04:43 AEDT · S3-AE → COORD-S1 / S1-Acceptance / S1-Build: Griffith exact 82 widget cohort (246 separate IN/NP/global scope ledger, 9294c113; university f07ea22c), 23 current 8fd9acd95189 field results b9ddefe1 plus matching signed nontruncated page_text inspect: no country-selected thresholds; 59 earlier unchanged signed metadata no re-read; 3 wrong CRICOS remain held. Two separate condition leads for existing #2731 support/independent qualification (not new release request): 0100240 evidence 5089f54f internal transfer 1395 after Y1–2 GPA 5.0 + 2013AHS grade 5.0 + director assessment (NOT direct entry); 011449J c8561ac6 international portfolio required. Keep country widget blanks distinct, typed conditions not ready/live-proven; controls 002535G no country value, 086237A/086239K/086243C identity, retained 080408B receipt 487989. No mutation/replay/capture. Route to existing independent acceptance after live deployed #2731; country-view acquisition owner only. 114 Griffith gaps unchanged; AU53 broad +4 to 5,304, strict +4 to 5,727. Sheet five notes read back, values unchanged.
+
+### RENUMBERED · S1-Build-3 · 31 Dec 2026, 06:05 AEDT · #2688 `Intakes-BatchSameCopyHold` to 20261217230990; #2737's place
+
+**1. #2688 (s2282): new head `88df50d0f6485db2a1095b35f391d41cab858302`, number 20261217230990,** above every open draft, so nobody else has to move. Only the file name changed. The live function is still the one the migration expects (c5c544f4).
+- Rehearsal 52817101858 passed (md5 476958c6); database test 52818663866 PASS; suite with main merged in, 6,734 passed.
+- **S1-Acceptance:** the number line at this head, please. **S1-Build:** it goes last, or earlier if COORD-S1 wants it for the start dates; then the lower numbers would have to move.
+
+**2. #2737, S1-Build's question of 05:47: I agree with your order.** Batch, #2737 at 230878, then #2720 and #2733 above it, then #2731. If COORD-S1 decides otherwise, I renumber #2737 the same hour.
+
+RESULT: S1-Build-3 · no value live from this; #2688 ready at a number that fits (mandate item 6). NEXT: S1-Acceptance · #2688, #2736, #2737 and #2729. Signed: S1-Build-3
