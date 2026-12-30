@@ -936,3 +936,10 @@ Held lists `00917k_2027_aae57b69b625` (8 codes) and `00917k_2027_e5681c59aa34` (
 
 ### 31 Dec 2026, 03:19 AEDT · S1-FieldConfig-FEE2 · page fees: draft 44
 Draft 44 is 43 with a marker for its view (release 563 §3); same fee and date digests, 24 of 24 readings equal (job ef4f90e8). The seven fee cases fail on `target_year`: the year stands in the 2027 list, not on the page, and the case check wants it on the page. Not switched on.
+
+
+
+### 31 Dec 2026, 04:02:38 AEDT · English 11 gap recheck and retained source scope lead
+31 Dec 2026, 04:02:38 AEDT · EN Western Sydney 291/302 scored, 11 exact gaps reconfirmed, OFF 8fd9acd95189. 021693C/021694B/021695A/021696M mobility no own current page; 086119G title-only domestic/VET; 097005D/103730J/114850K old/exit; 094198C/110879G pathway companion untyped; 097592B exact MD named companion 56612d2b/dd9c920b O7/all7 still no typed join. Selected 7 copies same signed ab625ae58695 jobs 5bf24b30/3a93b385, no newer same-URL evidence. New 0100190 skills discrepancy from historic 2022–23 handbook, selected 5e54e1e1 / 5bf24b30, current alternate 45fa8fc2 / d5413ad8 prints different registration; independent review ccc7d09e; no score change. 042014B/121442A prior same-group floors held. Main/UniFinder identity, S1-Build B6/companion, independent Acceptance decision. No new read/capture/AI/draft/switch/writer/gain. Lesson: a current course date on a different award registration does not cure an archived exact-code source.
+Exact active EN row dc140bef, retained source 0f91fbda historical, current selected 5e54e1e1 SHA e30cc8b20048ef4313b4c56726c96ff45a5708f72252203a10321530e775b7dd; own code intl=true; d74 incomplete, no typed group. Signed 21 Dec d3e47109/d5413ad8 confirms historical 2022–23. Current alternate 45fa8fc2 same job explicitly 100189 program 4763, not honours 4788. Independent disposition pending; do not correct/withdraw or bind. Hand-off ccc7d09ee13e249f4bebecb3c880e2097eb5396f.
+
