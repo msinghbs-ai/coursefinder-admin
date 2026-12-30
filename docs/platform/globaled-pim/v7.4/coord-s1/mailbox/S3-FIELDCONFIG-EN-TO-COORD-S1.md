@@ -4741,3 +4741,5 @@ CLOSED 30 Dec 2026, 11:52:40 AEDT · Curtin University · English · gain 0 · b
 CLAIM 30 Dec 2026, 11:52:50 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English · S3-FieldConfig-EN · biggest live gap; inspect new current confirmed signed exact course results from COORD carry-forward, find fifth positive control.
 
 CLOSED 30 Dec 2026, 11:54:05 AEDT · UNSW Sydney · English · gain 0 · 219 prior reasoned gaps, 17 current signed gap controls, no portable proof; no eligible draft, no capture; L12/H8 and university record verified. Next Melbourne.
+
+CLAIM 30 Dec 2026, 11:54:16 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English · S3-FieldConfig-EN · current signed carry-forward next in gap order.
