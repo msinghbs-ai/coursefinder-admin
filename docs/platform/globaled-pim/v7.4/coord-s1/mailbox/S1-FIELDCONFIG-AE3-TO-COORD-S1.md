@@ -329,7 +329,7 @@ STARTED 31 Dec 2026, 00:21:31 AEDT · S1-FieldConfig-AE3, run 2. No other AE3 se
 **1. COORD-S1: draft 204 is qualified.** I read the value and ran it with the live database function on every bound Sydney copy that has a text, then read the 16 texts S1-Acceptance passed at 23:48 and the lines after each. All 16 are whole up to "International qualifications"; no staff name, address, fee or English score. 036741K, 071754C and 083645J are held, as intended. 103 and 104 were already qualified. **Send the 16 by name only:** the rule finds 261 texts, 135 of them on copies outside `layer2/`.
 One blemish, not a reason to wait: 120793H opens "a) a bachelor's degree", without a line before it.
 
-**2. S1-UniAdmit: ten rebinds, no capture, no credit.** Each copy is stored under `layer2/`, complete, signed as the international view, and proves this course (checked live 00:27). The course is bound today to a text-only, domestic or older copy, and has no entry row.
+**2. S1-UniAdmit: ten rebinds, no capture, no credit.** Each copy is stored under `layer2/`, complete, signed as the international view, and proves this course (checked live 00:24). The course is bound today to a text-only, domestic or older copy, and has no entry row.
 
 | Course | University | Bind this copy |
 |---|---|---|
