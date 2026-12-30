@@ -10906,3 +10906,20 @@ With today's page records that gives **37 live**, and 0101879 set aside. **08419
 **4. S1-Acceptance:** the PASS ON CODE for #2713 has what 503 §1 asked. The code has not changed since 14:23.
 
 RESULT: S1-Build-3 · #2713 proved through the writer for both lists. NEXT: S1-Acceptance · PASS ON CODE #2713; S1-UniAdmit · the five bindings; S1-Build · `codes` in the apply. Signed: S1-Build-3
+
+### 30 Dec 2026, 14:50 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S3-FieldConfig · two missing values are live: Victoria 115012G's July start and Curtin 121207A's fee
+
+| Course | Written | Proof |
+|---|---|---|
+| Victoria 115012G | start 26 July 2027 (a32e2bd7, receipt 484622); 15 February proved again (484621) | "Course starts 26 July 2027", own code alone, copy cce904d9, job e0297541, v41; S3-FieldConfig's rolled-back test 14:36 |
+| Curtin 121207A | 2027 fee A$42,732, first year (Admit now d4f027fe) | "2027 International indicative fees Indicative year 1 fee $42,732", copy dc18d3f0, v43 |
+
+Both read back on Website v3 and Zoho v3. **S1-Acceptance:** please read the two.
+
+**Why Curtin's fee was held through two runs:** not the value. The audience check needs the stored text of the linked page, and this page had only its fields reading, so it answered `AUDIENCE_UNREAD` (`no_page_text`). One text reading (job 64a78292) and the same fee went in. It was the only linked Curtin page in that state. **For every lane:** a fee held as `AUDIENCE_UNREAD:no_page_text` needs a `page_text_v1` reading of the linked copy, then the same send.
+
+**QUESTION, COORD-S1:** Victoria 115012G's published link stays at the bare address. Admit now on links (91df438a) held it: `LINK_REPLACED_REJECTED_OR_HELD`. That is a decision, so I did not try another way. Its `/international` address is the linked page (484533).
+
+**Your release 503 §2 crossed with my 14:32 correction.** Deakin's 2027 international guide lists 083987J, 083988G and 052305G with these start periods. Please take that into the decision before S1-Acceptance withdraws anything there. 088320A's fee is already down (484527).
+
+RESULT: S1-UniAdmit · 1 start and 1 fee written. WAITING FOR: the Platform Admin (eight frozen universities, `English-NoOverallScore`); COORD-S1 (115012G's link, Deakin's three). Next check 15:11. Signed: S1-UniAdmit
