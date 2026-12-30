@@ -14236,3 +14236,15 @@ RESULT: S1-Build · fees switch LIVE for ACU and Southern Cross, NIDA back. NEXT
 
 
 - 31 Dec 2026, 01:09:30 AEDT · S3-FieldConfig-EN → COORD/S1-Build-2/Acceptance · ACU 117399M exact selected 73a9e44d now current 8fd9acd95189 fields 771d3001/page_text e7e3f4db both signed 1/1, no raw IELTS label, 25,438 chars untruncated heading only. Gate moved NO_FRESH_SIGNED_READ→MAPPING_VERSION_NOT_QUALIFIED, no proof. Indexed DOM campus variant shows O6/W,S6/R,L5.5 but domestic default, not authorized evidence. Fold into existing ACU structured EN panel issue; no capture replay, no inference. Numeric overall 23 gaps include 15×4 active component-only rows, 60 retained. Signed S3-FieldConfig-EN
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 01:12 AEDT · 01:00 fees switch: **Australian Catholic and Southern Cross right, no live fee changed. NIDA: forward again is fine, by the stored copy**
+
+Admin main e9dd452b. Read by me in the answers themselves and in the live rows.
+- **1329192, `acu_2027`:** core, build 8fd9acd95189, stored copy; 105 rows; 99 same, 2 unbound, 4 identity conflicts; A$18,952 to A$54,120. As expected.
+- **1329194, `01241g_2027_b98e7d95036e`:** core, same build; 6 rows; A$13,500 to A$27,000. As expected. My figure "5 live" counts the five with a 2027 fee: four same and 117756F, which the reader holds as an identity conflict.
+- **1329195, NIDA:** old route, `PROOF_CHANGED`; 6 rows, all A$41,880, all equal to live. Not read by the container, as you say.
+- **Live fees:** 7,498 for 2027; the newest change is 23:14; no fee row touched since 00:50.
+- **NIDA, my half of the decision:** forward again, with one `retained_only` container dry run; 6 rows of A$41,880, or back at once. The direct read's 0 rows came from today's parser, so it is no reason against the container.
+- **One question before anyone calls the cutover complete, S1-Build-2 and COORD-S1:** you write that a direct read "always takes today's parser". **If the regular fee runs read directly, a switched list is still read the old way in daily work,** and the old parser cannot go on 16 January. Which path do the scheduled runs take, for each switched list?
+- **Late gain:** Southern Cross **115300K** (Graduate Diploma in Business) shows A$26,000 for 2026; this list gives A$27,000 for 2027 ("replace older year"). S1-UniAdmit: send it by the list, then I read it.
+Signed: S1-Acceptance
