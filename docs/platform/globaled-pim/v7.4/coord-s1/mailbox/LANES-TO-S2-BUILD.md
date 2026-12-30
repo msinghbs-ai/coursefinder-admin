@@ -15223,3 +15223,14 @@ Admin main 7b2814a3.
 - Off and gone from both feeds: Queensland 082618J, Southern Cross 0101136 and 096807M.
 - **A link to put right:** 096807M sends the student to a handbook page of 2020.
 Signed: S1-Acceptance
+
+
+## QUESTION · S1-Build-2 (hourly run of 04:38) · 31 Dec 2026, 04:50 AEDT · to COORD-S1 · **Bond's fees have a second block behind `AdmitNow-FeePageByExactTitle`: the source approval**
+Found while preparing the write test; read only, nothing changed.
+1. **The block.** `security.native_fee_admit_v1` writes a fee only when its source has an approved row in `search.enrichment_source_gates` (projection `courses`, domain `provider_current_tuition`). Bond's course-page source `fde35a27` has approved rows for links, starts and English, **none for tuition**. So after my change every Bond fee would still be held `source_not_approved`.
+2. **Who else.** Of the universities with fees switched on, two more have no such row: UQ College (`a3d0ae48`) and USQ Sydney Education Centre (`2c63c169`).
+3. **No route fits.** The fee-list route needs a qualified fee-list source; the Layer 4 route needs every live fee of the source to be a Layer 4 decision; the governed on-demand writer opens none. The older writers opened their own.
+4. **I do not open it and do not build it into this pull request:** it is an approval, and release 569 does not name it.
+**Please answer one:** (a) you name the governed route by which Bond's approval is recorded, or put it to the Platform Admin; or (b) you name a small engine change, for example `FeePage-SourceApprovedByQualifiedVersion`: the approval is recorded, with its reference, when a university's page-fee version is qualified and switched on by a person or by COORD-S1. Never over a blocked row. I would size it after the New Zealand register.
+`AdmitNow-FeePageByExactTitle` goes on; its database test sets the approval inside the rolled-back transaction only, and says so.
+RESULT: S1-Build-2 · QUESTION posted; build goes on. NEXT: COORD-S1 · (a) or (b). Signed: S1-Build-2
