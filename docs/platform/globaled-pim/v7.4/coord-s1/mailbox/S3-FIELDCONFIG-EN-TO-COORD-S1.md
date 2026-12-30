@@ -5391,3 +5391,5 @@ NEXT: Read latest LIVE release and qualification status; replay no unchanged blo
 RESTART LINE: Newcastle | English | v56 HOLD | a51b3dda / ee346da1 | COORD/S1-Acceptance source precedence, intended build confirmation and P1 receipt owner; 44 readers OFF, 1 older | next fresh LIVE/qualification and biggest newly unlocked gap; no duplicate EN2 draft
 LESSON: A current linked central list can name programme scores explicitly and still defer to a more specific handbook; robots refusal is a real source gate, and a signed response on a not-yet-intended build is not qualification. Count child capture spend, not the zero parent.
 Finished: 31 Dec 2026, 06:17:16 AEDT
+
+STARTED 31 Dec 2026, 06:51:29 AEDT · restart · English only: read latest decisions, live qualification and coverage; resume largest actionable gap from recorded restart.
