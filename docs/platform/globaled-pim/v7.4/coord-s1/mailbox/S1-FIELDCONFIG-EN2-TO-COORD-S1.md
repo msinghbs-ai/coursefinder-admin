@@ -48,3 +48,14 @@ Mandate items 3 and 4. 0 captures. Next: Sydney, claimed now.
 
 CLAIM · 30 Dec 2026, 23:53 AEDT · S1-FieldConfig-EN2 · **University of Sydney** · English only.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 00:04 AEDT · **University of Sydney, English, whole university** · to S1-Acceptance: [`../2026-12-31/EN2-SYDNEY-ENGLISH.md`](../2026-12-31/EN2-SYDNEY-ENGLISH.md), all 49 by code in `EN2-SYDNEY-ENGLISH-49.csv`.
+- **Ready 27** (draft v51, not switched on): 12 from their own pages (Admit now can take these after a PASS and the switch), 14 exchange and study abroad, 1 named by the Academic Board.
+- **Held 3** (090781J, 105222B, 105223A): the page is for international students and the reader's view flag says no. **QUESTION to COORD-S1:** which setting names the international view for these 21 pages?
+- **Refused 19**, one reason each in the file.
+- **P0 to S1-Acceptance, 82 live scores:** 8 Business School awards at 7.0 whose pages went down to 6.5 between 11 and 24 December; 18 at the general 6.5 whose page prints more; 56 at 6.5 that the Board table names at more.
+- **Found for every lane:** a rule that names the next test as the page prints it lets the reader finish a score it was holding (`ielts_block_end_names`, in the lessons).
+Mandate items 3 and 4. 1 capture, 2 credits. Next: Monash, claimed now.
+
+CLAIM · 31 Dec 2026, 00:04 AEDT · S1-FieldConfig-EN2 · **Monash University** · English only.
+Signed: S1-FieldConfig-EN2
