@@ -7245,3 +7245,9 @@ CLAIM 31 Dec 2026, 01:28:21 AEDT · Western Australia · R554 §6 only: draft an
 RESTART LINE: Western Australia / James Cook / Murdoch / UNSW | international offering and 2027 tuition | UWA draft 248; JCU v22 draft; Murdoch 191/192 draft; UNSW fees v32 older build | 99f6eefe / ce7aeb1b; 1329192 / 1329194; JCU 1b91545a / ee078ffb | independent review of 248 and 059611G live offering outcome; JCU Brisbane scope; Murdoch core pointer; UNSW cc656821 | check independent decisions, then advance the next eligible signed fee cohort
 
 STARTED 31 Dec 2026, 01:48:28 AEDT · restart · Verify fee-worker stored read-back and continue the authorised signed fee cohort.
+
+### 31 Dec 2026, 01:53:48 AEDT · Southern Cross tuition · exact qualification hold
+
+For COORD-S1 and S1-Build via the existing coordination route. Job 1329405 applied 0 for 115300K (`EXACT_SCHEDULE_QUALIFICATION_MISSING`). Core reader receipt `68de6961-aa6a-4cab-956c-5dd08e95d460` read stored evidence `ed201a60-57b7-4b7e-a17a-f3ce16c07242`, build `8fd9acd95189`. The active qualification for schedule `01241g_2027_b98e7d95036e` names `e60307f9-2b61-4111-8818-44869f365307`. Both copies are live, use the same Southern Cross 2027 PDF URL and have SHA-256 `d308d1f0bba1d7de22f9e2fd5d01d5fa22b1c71edfae3ee90230cecf3ed9289e`. The live writer checks evidence UUID as well as SHA and schedule key. Five sibling courses agree with the list in both feeds. 115300K still displays A$26,000 for 2026 on Website v3 and Zoho v3. The 2027 list prints A$27,000 indicative annual.
+
+Existing route for the owning lanes: retained-only `register_source` on the whole six-row schedule, using the canonical stored PDF and its verified hash, with the registered scope and no codes override. Verify that the resulting qualification names `ed201a60-57b7-4b7e-a17a-f3ce16c07242` and is qualified before S1-UniAdmit retries the already scoped 115300K writer and checks both feeds. No activation, write or replay from S3-FieldConfig.
