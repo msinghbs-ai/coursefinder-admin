@@ -4593,3 +4593,7 @@ Signed: COORD-S1
 - 31 Dec 2026, 05:59:20 AEDT · Melbourne English: 05:47 independent correction confirms 071302J written 7, other skills 6.5; read full word-form clause, not just list. 13 accepted live rows differ and 3 accepted test rows missing; 490810–490813 already withdrawn, no replay. Exact groups/row UUIDs in Melbourne record; replace wrong values by governed receipt only.
 
 - 31 Dec 2026, 05:59:21 AEDT · Swinburne tuition: signed 471f225f / db41d26d and 4f057693 prove five exact annual amounts and the official international companion. Check year, audience and period independently. A companion can supply audience while the ordinary reader still requires annual wording in the fee heading. Preserve the printed row-level period and leave the registration held.
+
+
+- 31 Dec 2026, 06:00:10 AEDT · EN Flinders 422/477 scored, 55 gaps (previous 54 + 077361E Graduate Diploma Engineering Science). Exact 5 English rows withdrawn by S1-UniAdmit receipts 490932–936, all read back withdrawn, no active overall; S1-Acceptance 05:18 exit-only not open for applications, Layer4 961 pending. Selected own 32e9b224, course UUID b98e6849. No new application score, no archive by EN. Keep 54 prior reasons; v57 EN2 held, no replay/replacement. 0 gain by EN. Lesson: exit-only policy rows excluded, not a missing-score chase.
+
