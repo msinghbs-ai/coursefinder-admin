@@ -4451,3 +4451,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 31 Dec 2026, 09:53:22 AEDT · restart · academic entry: read latest coordinator directions and exact remaining source cohorts, prove configurations/record gaps, India Nepal global separately.
+
+CLAIM 31 Dec 2026, 09:55:49 AEDT · Central Queensland University · academic entry Nepal only · R607 §2 / S1-Acceptance 09:46: four named P0 test cases; 0100158, 075040E, 063667B, 084541J; check exact pages and country document; no speculative threshold.
