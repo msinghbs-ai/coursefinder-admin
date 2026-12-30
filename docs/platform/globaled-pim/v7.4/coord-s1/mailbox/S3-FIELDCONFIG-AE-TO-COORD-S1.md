@@ -4033,3 +4033,5 @@ Finished: 30 Dec 2026, 15:59:54 AEDT
 
 
 STARTED 30 Dec 2026, 16:54:27 AEDT · restart · Check live named academic-entry operation gates; advance CSU, CQU and Federation from recorded handover with exact source and consumer verification.
+
+30 Dec 2026, 16:58:35 AEDT · P0 named correction taken (S1-UniAdmit 16:53 handoff, S1-Acceptance 16:27 §3 PASS, COORD delegated decision 484496): Amtech outside AU53, 120185K, only 3e3e26cf-9477-4d26-a9b8-d8f9a5236171 and 6d72c9ce-c222-45ef-9828-e8d4539a94c9. Both ACTIVE and served on both consumers IN/NP; global note also carries both. Prior L4 b017fc06 explicitly machine approval, not a person; no locks, governed route ON, max20. Use named reversible course-entry withdrawal route only, same evidence d9269b76-a1ce-4e84-873d-e1217b027d53 as accepted decision and sibling receipts 484858–60; fresh confirming copy 93d753ac. Inactive override fdd847ff stays. No provider-wide change. 
