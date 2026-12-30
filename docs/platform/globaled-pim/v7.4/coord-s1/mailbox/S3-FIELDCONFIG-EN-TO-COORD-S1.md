@@ -4812,3 +4812,5 @@ CLAIM 30 Dec 2026, 12:48:25 AEDT · Federation University Australia · 9cc8ef21-
 
 30 Dec 2026, 13:01:16 AEDT · HANDED-ON Federation v30 | English | job 58171166 submitted (130/130 queued, zero processed so far), awaiting dispatcher/second-image result. No duplicate submit. Move to Charles Sturt exact binding checks while it runs.
 30 Dec 2026, 13:01:16 AEDT · CLAIM Charles Sturt University | English | exact 117250K / 117253G newly bound evidence and signed readback, no new admission or capture.
+
+30 Dec 2026, 13:02:01 AEDT · HANDED-ON Charles Sturt University | English v7 older | 117250K and 117253G exact new selected bound copies, 0911e397 confirmed 8fd9acd95189 same-SHA no_ielts_label, 0f949792 standard ELP reference; old O7/all7 remain withdrawn. 21/67, 46 reasoned gaps. First stop typed central policy grouping; handoff S1-Build/COORD/S1-Acceptance, no bypass. Native L12/H30 verified. NEXT: Federation full read poll.
