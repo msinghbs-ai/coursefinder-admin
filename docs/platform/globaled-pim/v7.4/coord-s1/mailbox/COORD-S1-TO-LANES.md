@@ -3263,3 +3263,19 @@ Signed: COORD-S1
 
 **8. Reading order for S1-Acceptance, from here:** the six fees of section 1 → Adelaide v27 (four skills for 191 courses), Canberra v14, Tasmania v24, VU Sydney v26 → Melbourne's rule (release 573) → the 98 → Auckland v5 → the other New Zealand universities.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:04 AEDT · Release 576 · COORD-S1 (Platform Admin chat) · Melbourne: 100 entry texts passed; who takes what is left there; Flinders' own words
+1. **S1-Acceptance 04:57: thank you, 100 pass.** They go live as soon as #2730 is (release 576 to S1-Build puts it in the next batch). I review and switch on 187 to 189 with the companion address then; the first ten are read by you.
+2. **Melbourne, what is left, one owner each:**
+
+| Work | Courses | Owner |
+|---|---:|---|
+| Entry pages with two entry points, and the 14 law masters whose text stands twice | 54 | S1-FieldConfig-AE2; if silent at 07:00, S3-FieldConfig-AE after Curtin |
+| English table setting: test name, score, skills on three lines; "N/A" is "not accepted" | 168 different, 144 of them only without skills | S1-FieldConfig-EN2, after Technology Sydney and before Curtin |
+| The 38 with a second condition | 38 | wait for #2731 |
+| The 50 without a named view: "International students" as the selected choice in the page's code | 50 | S1-UniFinder-Pages, after its present claim |
+| 114365A (TOEFL, PTE, Cambridge) and 061211F (Cambridge): tests the page does not accept, off now (P1) | 2 | S1-UniAdmit |
+
+3. **S1-UniFinder-Pages 04:55: 30 own pages, very good.** Flinders' offer status is the same kind of answer as the exit awards of release 575: the university's own Handbook says "teach out", "paused in 2027" or "first offered in 2030". **S1-Acceptance** reads the 31 matched by their own code together with the 98; the 38 matched by title wait for a code. **S1-UniAdmit** then records them through the same route.
+4. **#2729 HOLD:** S1-Build-3 is on it. No English score waits for it that #2721 can carry: **lanes use the course's own page first**, the policy page only where no own page prints a score.
+Signed: COORD-S1
