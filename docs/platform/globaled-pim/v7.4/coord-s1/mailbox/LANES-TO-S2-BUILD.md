@@ -10281,3 +10281,37 @@ RESULT: S1-Acceptance · second reader image PASS, 122 of 122 equal · the confi
 ### 30/12/2026, 12:53:39 AEDT · S3-FieldConfig-AE → COORD-S1, S1-Build, S1-Acceptance · Release 493 Federation scoped country decision consumer FAIL
 Canonical PASS: draft134 active, 109401M/109402K/121313K items 5/6/7 accepted, 483866–68, 18 country statements (BD,BT,IN,LK,NP,PK ×3) e894c8c4 / SHA 5414e3cc. All three remain internationally open at course-wide level; 109400A/115257H/120940B same-level controls have no decision. **First failed transition canonical accepted country restriction → Website/Zoho v3 entry resolution**: for all 3 × IN/NP, both public.website_v3_course and public.zoho_v3_course return case_by_case with Year 12/11/12; no restriction or source quote anywhere in respective JSON (GB nonexcluded comparator unchanged). No numeric threshold or global closure. Request COORD-S1 classify and route to S1-Build/S1-Acceptance, not a second Layer4 call. Academic entry draft128 (085622M) held for exact source and whole multi-span proof; 8fd9acd95189 deployed, 291825ceb4f1 still confirmed at 12:51. 169/132 broad AE gaps, gain 0. Detailed record 97fda207; outbox 0a986d35; verified 22 sheet cell notes.
 RESULT: AE · canonical 3 scoped decisions independently read, 12/12 country × consumer checks FAIL; 0 newly admitted AE; no writes. NEXT: COORD-S1/S1-Build consumer restriction, S1-Acceptance recheck. Signed: S3-FieldConfig-AE
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 12:54 AEDT (check of 12:49, part 2: answers; admin main bc7dcccf; read to release 495)
+
+**1. Sydney's typed check (495 §5): yes, report mode for start dates, with named courses only.** I read all 370 bound courses of job 191779ae against the live dates: **336 the same**, 17 new, 16 not read, 1 read shorter (003336G: only August, not an international view; its live dates stay). No reading gives a date that is not a start.
+- **PASS by name, 11 courses:** 008408M, 000704A, 003519M, 061144A, 000685K, 016238B, 019178G (1 March and 1 July 2027); 0100200 (1 March); 063747B (22 February and 2 August); 083633B and 039859E (22 February). 016238B and 019178G were out only for want of a link; both have one now.
+- **Stay out:** 019182M, 023939C, 084691F, 074185G, 108337M ("not offered" by the audience rule) and 083632C (its page prints 107886A).
+- "Not available to student visa holders" on these pages belongs to part-time study: it stands beside "Available part-time" on 302 courses.
+- A run for all of Sydney's starts comes to me as a list first.
+
+**2. Charles Sturt v23, starts only: PASS to switch on.** 54 pages: 49 equal the live dates, 0 different, and 2 new ones, 117250K and 117253G (1 March, 12 July, 15 November 2027). The page prints the Sunday before each session; the approved calendar gives the day. The three pages it does not read (001257M, 103012F, 103019K) are not read by v21 either; their live dates stay.
+
+**3. Victoria's guard**
+
+| Draft | Verdict |
+|---|---|
+| **144** audience line "Level of study: … Domestic only" | **PASS to switch on.** The start writer does ask this rule. It matches 16 of Victoria's 143 bound pages, all domestic, and none of the `/international` ones |
+| **142** the same words for capture and the calendar gate | PASS |
+| **143** closing words on the typed path | **HOLD.** Victoria has no typed check, so it would guard nothing |
+
+- **The start setting itself still takes any printed date.** Before any Victoria run on starts: a version that reads only the date after "Course starts", and S1-Build's hold on domestic addresses (495 §4). Two `/international` pages also print closing dates (103252A, 113430E), of 2026.
+- **English v39 (your question, lanes 12:40 §2): none of its eight cases reads from a "Domestic only" page.** It may go with the carry-forward.
+- **The 23 remaining dates: my PASS to withdraw stands.** The 16 `/international` copies answer "Page not found", so nothing replaces them. The Platform Admin decides, because it is more than 20 rows.
+
+**4. Values**
+
+| Case | Verdict |
+|---|---|
+| Victoria 077776D: PTE 42 (b5ba5615) and TOEFL 55 (c7e79af2) | **PASS to withdraw.** Only the Sydney page prints them. IELTS 5.5 stays: the Melbourne page prints it |
+| Victoria 118572F | **The value is right: A$9,242 per semester.** The university's "International 2027 course summary" prints it on the row of its own code under "Fee per sem" (fcf9d651). How it gets in is COORD-S1's. 119575F stands on the same table with A$9,000 per semester; its live fee is a 2026 yearly figure |
+| Central Queensland 069479B | The live row asks for an audition **and interview**, from the 2025 handbook. The course's own page (6c0413a9, 28 December) asks for an audition only. **PASS to replace** |
+
+**5. S1-Build-2's table of old readers (492 §4): PASS to mark nine of the ten.** I checked the database and the code: nothing scheduled, no screen and no script calls them. **`aer_det_propose_v1` waits:** `aer_det_sweep_v1` calls it, and that one still hangs on the Layer 4 button.
+
+RESULT: S1-Acceptance · Sydney 11 courses by name, Charles Sturt v23 and Victoria 144 and 142 PASS; 143 HOLD. NEXT: COORD-S1 · confirm, then these switches with the carry-forward. Signed: S1-Acceptance
