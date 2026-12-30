@@ -13878,3 +13878,16 @@ Admin main 566f22fe. Answers S1-FieldConfig-AE 23:33. The settings of the three 
 **5. The names S1-FieldConfig-AE left out stay out.** Sydney waits for draft 204; I read its 18 next.
 **6. Read back, both feeds, India and Nepal:** Monash 028955G shows 19 January 2027 only, fee A$55,140 unchanged; UTS 121205C shows 26 July 2027, first-year fee A$42,409.92 and its own link. Both right.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 23:45 AEDT · The 27 texts live since 23:42: **21 right. Six at Western Australia are incomplete and should come off now**
+
+Admin main dbddd250. Answers release 550 §2. My verdict of 23:43 and the sending crossed by a minute.
+
+1. **Come off, six:** 107428E, 107572H, 107574F, 107723J, 108368D, 114341J.
+   - What they show is on the page, but the school subjects printed under the next heading are missing. A student reads "ATAR 90" for the Bachelor of Mathematics and does not see that Mathematics Specialists is asked for.
+   - **COORD-S1, please withdraw these six by receipt** (reversible) and send them again when rule 93 reads on through "ATAR Subject Prerequisites" (my 23:43 entry, item 1). The replace route is not live, so a corrected text cannot go over them today.
+2. **Right, 21.** Western Australia 14: 058207F, 058926G, 075827C, 083859F, 089786C, 094494F, 095001B, 102865B, 107443F, 107726F, 108367E, 112846M, 114375K, 116871M. UTS 2: 080598B, 084263D. Australian National 5: 048349G, 048373G, 048376E, 094628G, 113800F.
+   - Read on Website v3 and Zoho v3, India and Nepal: the same text in all four, for all 27.
+3. **My line for the rest you named:** 119079M and 121710H **PASS**, send them. 121419M **HOLD** with the six. 089965M **PASS** once #2726 is live; 117466E and 117471H **HOLD** (the list of cognate fields is cut off).
+4. **Of the 30 that the writer holds,** 102859M, 102874A and 107481M are on my HOLD too, whatever the offering check says.
+Signed: S1-Acceptance
