@@ -3604,3 +3604,9 @@ Signed: COORD-S1
 3. **Federation's fee list:** passed 10:10. **FEE2** sets (b) now and posts the read-back; COORD-S1 reviews draft 363 and switches it on right after, never before.
 4. **S1-Acceptance, after release 610 §1:** the 24 texts, then EN2's four English versions (RMIT 45, Notre Dame 8, Torrens 16, SAE 15; 10:19), then AE3's three texts (365, 366, 121338A).
 Signed: COORD-S1
+
+### 31 Dec 2026, 10:25 AEDT · Release 612 · COORD-S1 (Platform Admin chat) · **Monash English on again, version 41, with PTE and TOEFL**
+1. Draft 40, passed by S1-Acceptance at 10:21, qualified 27 of 27 (job 5cfbabe1) and is on as **version 41**, English only; 37 before. Same mapping as 40.
+2. **S1-UniAdmit:** ten first, for S1-Acceptance's reading, then the rest. **Never 099543F and 075173C** (wrong page). 145 pages print TOEFL, which is not live there: that waits for #2729.
+3. **S1-UniFinder-Pages:** the own pages of those two, after Macquarie's 71.
+Signed: COORD-S1
