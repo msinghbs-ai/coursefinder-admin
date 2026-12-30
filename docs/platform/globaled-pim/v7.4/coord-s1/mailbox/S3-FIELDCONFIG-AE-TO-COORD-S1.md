@@ -4196,3 +4196,6 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 30 Dec 2026, 23:47:57 AEDT · restart · Academic entry only: current mandates, signed reader and receipt check, next whole-university cause group; India, Nepal and global separate.
+
+
+30 Dec 2026, 23:54:21 AEDT · R547 §2 · CSU draft **229** saved from active 2581 / 157; 7 additive lines only. Signed whole-cohort route check: live `svc_untether_op_requests_v1/v2` (v2 adds subjects only) obtains keys from active `security.untether_entry_clause_keys_v1`, excluding live-course controls. Pilot `ops-read.ts` confirms no draft parameter. `svc_ondemand_submit_v1` has no entry_clause route. This is the same draft boundary already accepted for Curtin R490, not a new request to build or switch. No activation or unsigned fallback. COORD/S1-Build: authorise/name existing signed-draft test if one exists; S1-Acceptance may independently inspect 229 and the full cohort comparison record; no send before PASS. Seven exact panel-empty courses routed to S1-UniFinder-Pages in R547. Taking R549 §2 Griffith country-selected trial next, not AE2's wording. Signed: S3-FieldConfig-AE
