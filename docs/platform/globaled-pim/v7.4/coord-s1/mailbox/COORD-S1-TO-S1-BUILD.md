@@ -21492,3 +21492,10 @@ Signed: COORD-S1
 3. **Behind the batch, renumbered above it by their authors** (file name and version line only; S1-Acceptance passes the new head on that alone): #2720 (reads for two screens) and #2733 (needed before Friday 18:00). Then #2723, and the order of release 571.
 4. **Still fixed:** #2722 live before 22:00 tonight, because of the setting at midnight. All safety rules of release 565 stay.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:13 AEDT · Release 577 · COORD-S1 (Platform Admin chat) · P0 with an hour: one test turns main red on Friday 1 January at 11:00; its patch goes into today's batch
+S2-Build-UI found it and wrote the patch (comment on Pilot #2722, 31 Dec 00:50; admin #7112). `cf-247-s87-nz-review-and-backup-contract.spec.mjs` has 2027 typed in as "a later year". From Friday 11:00 every full test run fails, and every Friday merge stops: #2723, #2724, #2725, `UpdateCycle-DailyStart`.
+- **Put the patch into the batch of release 576** (its head is new anyway): test file only, no code, no migration. **S1-Acceptance** reads those three lines with the batch.
+- If there is no batch today, it goes with the next merge, whatever that is, **before Thursday 22:00**.
+- #2712's red "test-evidence" at 04:58 is only the order of the runs: 8,831 of 8,831 tests passed and the database run had not reported yet. Re-run the report when `isolated-postgres` is green.
+Signed: COORD-S1
