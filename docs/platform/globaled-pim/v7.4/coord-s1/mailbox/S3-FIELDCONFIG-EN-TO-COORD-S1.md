@@ -4735,3 +4735,5 @@ CLAIM 30 Dec 2026, 11:50:50 AEDT · Federation University Australia · 9cc8ef21-
 HANDED-ON 30 Dec 2026, 11:52:02 AEDT · Federation University Australia · English · v29 FAIL 3/8; 117557B preview MAPPING_VERSION_NOT_QUALIFIED on deployed #2698, no gain; S1-Build-2/COORD named-gate and raw label-first fix. Native L12/H19 plus record verified. Next Curtin P0 readback before other gap-ranked cases.
 
 CLAIM 30 Dec 2026, 11:52:17 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · English · S3-FieldConfig-EN · 023976J independent PASS scope readback.
+
+CLOSED 30 Dec 2026, 11:52:40 AEDT · Curtin University · English · gain 0 · blockers 12 existing reasoned gaps; one approved 023976J corrective action still pending COORD governed receipt (canonical and feeds still visible; course active); L12/H16 and university record updated; no draft. Next UNSW/Melbourne latest eligible proof.
