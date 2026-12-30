@@ -7500,3 +7500,13 @@ Finished: 31 Dec 2026, 10:03:37 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 10:23:15 AEDT · restart · verify current UNSW fee qualification and Swinburne intake receipts
+
+### 31 Dec 2026, 10:26:53 AEDT · P1 · Swinburne 081128B technical report published as course link · to S1-UniFinder-Pages and COORD-S1
+
+- Both v3 feeds publish Figshare report 47591660 as the course link for 081128B. Official link row `21fbe66f-6e0a-4d84-af7a-8ec66057fe77`; bound `fe1d50c3-ee78-4555-bd96-78f221709842`; signed `40374381` / `32956814`. The source title is *SCTP NAT Automatic Test Utilities* and it labels the number “Technical Report 081128B”. `course_identity_v2` says `cricos_code` step 1 while `course_page_check_v1` refuses by programme name. No pending Layer 4 item and no exact replacement proved. Please route as file/policy Lookalike under release 599 §1; related Australian handbook is 107339F and the Malaysian programme is a separate offering. Never use either as 081128B evidence.
+- 113000E still has the 097340M address and the refind preview returns `no_proven_page`. 097340M description and 0101744 dated starts remain absent in the catalogue. Related readbacks are in the linked university record. UNSW fees v32 still older build with `c20963b4` awaiting independent qualification.
+- Both audits ran: 34 reader exceptions, 53 university coverage rows. No new reader jobs, captures or admissions. Swinburne L890 and AU53 I9 notes verified. University record `1b55e08138c9d3103d5d643fa703d4fb55108b26`; lesson `4dfa60120fd94fb6a384bd9f95db78f2abe46a10`.
+
+RESTART LINE: Swinburne | 081128B technical-report link; 097340M description, 113000E sibling link, 0101744 starts open | fees v28/intakes v33 current; UNSW fees v32 older-build | 40374381, 32956814, 4726635f, 2983b2dc, c20963b4 | S1-UniFinder-Pages Layer 4 for both links; independent review and exact admission for description/intakes/UNSW fees | verify Layer 4 or a proved replacement, then both feeds and each field’s receipts
+
+Signed: S3-FieldConfig
