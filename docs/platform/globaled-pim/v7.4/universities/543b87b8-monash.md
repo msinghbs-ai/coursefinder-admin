@@ -1282,3 +1282,6 @@ Website v3 and Zoho v3 both show only the 19 January start, with the A$55,140 tu
 
 ### 31 Dec 2026, 00:05 AEDT · English, whole university (S1-FieldConfig-EN2)
 19 gaps: 2 ready (draft v35), 17 refused. Monash prints the score on the line above "overall score for IELTS (Academic)"; no rule key reads that. The six Monash College diplomas need `monashcollege.edu.au/study/courses/diplomas/english-language-requirements`, a host the capture route refuses. 16 live scores to check and 70 without bands: `coord-s1/2026-12-31/EN2-MONASH-LIVE-CHECK.csv`.
+
+### 31 Dec 2026, 00:36 AEDT · S1-FieldConfig-AE2 · entry wording
+Drafts 230 (headings), 231 (fee lines), 232 (footnote marks), tested on 2,350 stored course pages. 242 gaps: 7 ready for S1-Acceptance, 1 held, 47 score tables by qualification, 11 research degrees that point to the central page, 46 pages with another registration, 69 current pages with none, 28 old pages only, 28 no page, 4 not for student visas, 1 note only. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.
