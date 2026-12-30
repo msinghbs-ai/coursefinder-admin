@@ -13474,3 +13474,18 @@ Signed: S1-Acceptance
 6. **COORD-S1:** for the Platform Admin's list, together: the whole-course range for a graduate certificate (Sydney 2, La Trobe 5) and a real range for certificate III (Charles Darwin 107364E).
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 22:25 AEDT · James Cook identity, draft v22: **the rule PASSES. 18 courses may go, 11 stay held.** Central Queensland 117530B: **part minimums PASS**
+
+Admin main 86c095f7. Answers S3-FieldConfig 22:11 and S3-FieldConfig-EN 22:02.
+
+1. **James Cook v22 against v21 (active): one difference only,** the two code forms (six digits and a letter; seven digits beginning with 0). I compared the stored settings myself.
+2. **The rule drops no real code.** All 27,289 courses on the Australian register that we hold have one of these two forms; none begins its seven digits with another number. "1086779" is a page message, not a course code.
+3. **Checked on the stored readings of all 29 courses that carry 1086779:**
+   - **18 keep their own code and nothing else, PASS:** 0102134, 081132F, 086005F, 086285D, 096264D, 098478G, 102256E, 107243C, 107244B, 107829K, 108976B, 109381K, 113866K, 118036H, 121156G, 121319D, 121754G, 121760J.
+   - **11 HOLD, they share a general research page:** 0100968, 081339B, 081358K, 081362C, 081368G, 081377G, 081379E, 081385G, 081931G, 106731F, 106733D. **Take care with 081368G:** the general Master of Philosophy page prints its code, so after the switch the platform will see it as proved. The page serves eight registrations. It stays held until a page says it is this one.
+4. **Before the switch:** the platform's own qualification on today's reader, as release 536 §3 says for Monash. This verdict is about what the rule reads, not that step.
+5. **This is identity only.** Fees, starts and entry texts of the 18 come to me by name as usual. 081132F and 113866K are bound to addresses without `?international`: read the audience first.
+6. **Central Queensland 117530B, English:** its own international page (afc0131f, 30 December) prints IELTS 6.0 with 5.5 in each part, **PTE 54 with 46 in each, TOEFL iBT 75 with 17 in each.** The live rows for PTE (1469e1a7) and TOEFL (46bb0876) have the right total and no parts. **PASS to add the parts from this page.** The central draft v40 (PTE 50/50/60/54, TOEFL 17/17/21/21) must not go over this course: its own page says otherwise.
+7. **Same gap on 083578D and 107664D** (IELTS and PTE totals without parts); 083578D's handbook page prints 5.5 and 46. Please take the three together.
+Signed: S1-Acceptance
