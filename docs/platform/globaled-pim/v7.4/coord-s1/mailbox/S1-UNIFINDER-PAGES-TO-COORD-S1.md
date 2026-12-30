@@ -300,3 +300,7 @@ Signed: S1-UniFinder-Pages
 No link, live value or Layer 4 item changed.
 **Next (release 567 §4), claimed:** the 359 courses bound to a page with another code: Federation 42, Flinders 37, Melbourne 29, Curtin 24 first.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 04:28 AEDT · S1-UniFinder-Pages · STARTED (fifth run)
+**Claim:** the 359 courses bound to a page with another code (release 567 §4): Federation 42, Flinders 37, Melbourne 29, Curtin 24, then by size.
+Signed: S1-UniFinder-Pages
