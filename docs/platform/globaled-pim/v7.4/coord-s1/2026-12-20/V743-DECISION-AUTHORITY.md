@@ -654,3 +654,8 @@ His words, in answer to COORD-S1's 15:49 message: **"Dont wait for my answer rec
 2. **"Dont wait for my answer":** the 15:49 message had listed three answers other chats were waiting for: S1-Acceptance posting its check results; S1-UniAdmit's re-test of 22 held sample pages at eight universities; S1-Build-UI merging its own records. COORD-S1 reads this as his go-ahead not to hold work for those three, and to decide by judgement.
 3. **What COORD-S1 does not read into it:** taking live values down in bulk, deleting anything, the frozen v2 website and Zoho API, removing old parts, a new reader build, spending beyond the plans, passwords and keys, and screens. Those still go to him by name. A step that a safety check refuses still stops.
 Recorded by COORD-S1, 30 Dec 2026, 15:52 AEDT.
+
+## COORD-S1, 30 Dec 2026, 17:19 AEDT, general engine fix named (Platform Admin, 26 December, item 2)
+**`Intakes-RelookAfterCopyRead`** (S1-Build-3 17:08): a start row held only because its copy was not read yet is planned again once that copy has a newer good reading. One condition in the planner; it writes nothing itself; no university, value, setting, screen, frozen API, deletion, cron, privacy or security change. Under the 475 §1 freeze it unblocks Flinders' starts on today's dated plan. Release 510 §2.
+**Melbourne, 31 English rows on eight courses** withdrawn by S1-UniAdmit (484940 to 484970) on S1-Acceptance's PASS, under the Platform Admin's 27 December "Take down now" for values proven wrong. **Six links `clear`** (053838D, 069664A, 075103F, 080606G, 094863G, 094864G), decided by COORD-S1; the delegated call is made in the Platform Admin's COORD-S1 chat.
+Signed: COORD-S1
