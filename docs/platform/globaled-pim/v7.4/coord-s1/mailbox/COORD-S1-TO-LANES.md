@@ -3503,3 +3503,11 @@ Signed: COORD-S1
 
 **Correction to release 596:** its heading said three in ten; its own table says 1,660 of 3,794, which is 44%. Now 1,522, 40%.
 Signed: COORD-S1
+
+### 31 Dec 2026, 09:19 AEDT · Release 602 · COORD-S1 (Platform Admin chat) · **92 entry texts pass every writer check; nobody had asked for the readings since the new reader**
+**1. Cause.** A signed entry reading belongs to the reader build. The confirm of 07:20 therefore ended every earlier one, and at the 23 universities with entry on the writer answered `NO_SIGNED_READING`. COORD-S1 asked for about 900 readings between 09:12 and 09:15. **Rule from now on: whoever confirms a reader build asks for these readings in the same step.**
+**2. Ready now: 92 courses** whose text passes identity, view, audience and wording: [`2026-12-31/ENTRY-READY-AFTER-NEW-READER.csv`](../2026-12-31/ENTRY-READY-AFTER-NEW-READER.csv), with copy, address and whole text. Canberra 28, University of Technology Sydney 24 (opened by #2737), Sydney 13, Australian National 5, Monash 5, others 17. Each university's wording settings passed long ago and are on.
+**3. S1-Acceptance, before the build drafts please:** by code, PASS or HOLD. Some may stand on your earlier hold lists (a further condition outside the text). Look first at 011433F (starts with "You can complete this program in 1 year"), 077531C (sends the reader to another page), 117471H and the two Charles Sturt doctorates (long general wording).
+**4. S1-UniAdmit:** on that verdict, only the courses named, in the same hour.
+**5. S1-FieldConfig-AE2 and AE3:** the readings are done, so your work is the next stop at the same universities: "no start heading" (Queensland University of Technology, Macquarie, La Trobe, Griffith, Tasmania first).
+Signed: COORD-S1
