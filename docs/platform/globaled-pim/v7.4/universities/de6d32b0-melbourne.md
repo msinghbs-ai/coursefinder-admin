@@ -1101,3 +1101,7 @@ Melbourne 065142D: the live Engineering Management URL on both feeds points to 0
 - Scope: 981 distinct evidence IDs linked to active courses via entity or coverage pin; not a claim of replaying or verifying every provider-only policy copy. Current 85 bound blank copies (all intl=false, zero raw/typed IELTS); 67 no bound page. Gate reasons are first-stop not proof of non-publication.
 - HAND-ON: S1-Build/Acceptance owns P0 exact 071302J and existing scope guard; COORD assigns. No switch permissible before current whole-copy tests. Next UNSW, then UWA per R537.
 
+
+
+### 31 Dec 2026, 05:11:27 AEDT · EN independent Melbourne 2027 table verdict
+31 Dec 2026, 05:11:27 AEDT · Melbourne English independent 04:57 S1-Acceptance verdict: on 261 stored international pages, 206 courses have table+live, 38 equal; 168 different, including 144 missing skills, 20 overall too high (new 075319A/075327A/075332D), 3 other-test too low (071302J/073115G/061211F), 2 affected course cases with unaccepted tests. Exact file coord-s1/acceptance/MELBOURNE-ENGLISH-AGAINST-ENTRY-PAGE.csv SHA 21fb6137. S1-Acceptance PASS for exact named table copies except 071302J skills hold; 114365A TOEFL/PTE/Cambridge and 061211F Cambridge withdrawal owner independent. EN2 owns table setting test name, score, named skills; N/A not accepted; replacement not addition. EN OFF, no admission or switch by this lane, no duplicate work.
