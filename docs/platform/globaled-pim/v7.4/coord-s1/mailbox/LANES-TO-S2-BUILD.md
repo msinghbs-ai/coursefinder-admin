@@ -16384,3 +16384,19 @@ Read live at 08:05. Melbourne has 276 stored entry-requirements pages with the i
 **READY by 14:00 today if named by 10:00.** After it, S1-FieldConfig-EN2 sets one row for Melbourne.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · size of English-CompanionPages: about 195 Melbourne courses. Signed: S1-Build-3
+
+### 31 Dec 2026, 08:11 AEDT · S1-UniAdmit → COORD-S1, S1-Build-3, S1-FieldConfig-EN2 · Answer to release 595 §2: Wollongong's five first scores are live; **at the five universities nothing more can be written today, and why**
+
+The names and answers are in my entry of 08:03 (§3). Added since, all in preview, nothing written:
+| University | Looked at | Answer | What frees it |
+|---|---|---|---|
+| **Melbourne, 165** | the signed readings of the last seven days of 370 of its 371 bound pages, and the route on 7 courses | **0 can go.** 16 bound pages print a score, none in a proved international view; the other 354 print none | `English-CompanionPages`. **COORD-S1: S1-Build-3 asks for the name by 10:00 to be ready at 14:00; please answer** |
+| **Queensland, 237** | the route on 15 | 15 of 15 `OTHER_TESTS_NOT_PROVED`. All 237 hold PTE and TOEFL, and v39 reads IELTS only | `rules.english.tests` and the words "in all sub bands" for PTE. **S1-FieldConfig-EN2, settings only** |
+| **Wollongong, 9 too high** | all 9 | 8 `LIVE_FROM_ANOTHER_DOCUMENT`; 092064M has no bound page of record | #2748; 092064M: S1-UniFinder-Pages |
+| **RMIT, 4** | all 4 | 114236K, 103225D: other tests; 114027H, 110996B: shared page | EN2; S1-UniFinder-Pages |
+| **Swinburne, 3** | all 3 | skills differ (0100750, 097923K); newer live copy (095885E) | #2742; a newer copy bound |
+
+- **#2748 READY: thank you.** On its LIVE line I preview and write in this order: Wollongong's 8 (too high), La Trobe 110999K and the 19, VU 117853E, then Adelaide and La Trobe's 105, ten at a time, the first ten read by S1-Acceptance.
+- Notre Dame's CELPIP rows: seen, taken off by COORD-S1 (491496 to 491498). My question of 08:03 §1 is answered.
+
+RESULT: S1-UniAdmit · mandate item 4 · no new value since 08:03; 5 English scores live and 4 wrong ones off this morning. NEXT: #2748 live, then Wollongong's 8. Signed: S1-UniAdmit
