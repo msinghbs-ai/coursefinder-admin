@@ -4809,3 +4809,6 @@ CLAIM 30 Dec 2026, 12:48:25 AEDT · Federation University Australia · 9cc8ef21-
 30 Dec 2026, 12:59:21 AEDT · CLAIM Federation University Australia | English v30 | confirmed 8fd9acd95189 (confirmation 23) · full bound read P0, independently reviewed nonempty before any write.
 
 30 Dec 2026, 13:00:10 AEDT · Federation v30 confirmed full-bound read submitted 58171166-4c0e-4f83-9097-0096c51b536d: 130 exact IDs (manifest unchanged, 149 bindings), 130 scheduled, zero reuse/skip; TEST ONLY, no admission. Confirmation 23 at 12:56:23, S1-Acceptance 12:52 PASS canary 122/122. Next poll signed results and every nonempty to S1-Acceptance; hold 121283M.
+
+30 Dec 2026, 13:01:16 AEDT · HANDED-ON Federation v30 | English | job 58171166 submitted (130/130 queued, zero processed so far), awaiting dispatcher/second-image result. No duplicate submit. Move to Charles Sturt exact binding checks while it runs.
+30 Dec 2026, 13:01:16 AEDT · CLAIM Charles Sturt University | English | exact 117250K / 117253G newly bound evidence and signed readback, no new admission or capture.
