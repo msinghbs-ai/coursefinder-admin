@@ -873,3 +873,53 @@ Claim made before reading EN2's 00:52 handoff; EN2 owns v37, no second draft or 
 - IDENTITY_NOT_THIS_COURSE (1): 069741D
 0100798 642d4a17/e96f3d80: independently reproduced the exact recorded phrase (IELTS (Academic) score of 7.0 with no individual band score less than 6.5) using live security.ielts_named_block_v2 with security.ielts_block_rules_v1() and policy observation: both NULL. Synthetic diagnostic control adds ONLY 'overall' after (Academic): native completes O7/all6.5, policy observation O7 without bands; not source text, never admit. Score-before-name 6.5 IELTS (Academic) with no individual band less than 6.0 works on native defaults. Actual SQL score-after-name expression is fixed; reader_rule_keys overall_patterns validates D74 quotes, not source extraction; score_lead_patterns only score before test name. No rule for this exact missing label at extraction. S1-Build-2/COORD existing English boundary owner: narrow label fix or approved configuration key, with controls; EN2 retains v37 custody.
 Four Exchange/Study Abroad keys: current official landing page https://www.latrobe.edu.au/international/study/study-abroad points to language requirements without a numerical threshold; central https://www.latrobe.edu.au/international/applying/entry-requirements has multiple IELTS alternatives and requires knowing the course-specific score. The signed guide c7f43721 and landing 51c14a3c were checked already; no specific published grouping established, no duplicate capture, no blanket score. 18 exact reasoned holds per EN2, 8 only await qualification, 109 band-only corrections require governed writer. No new reader items, draft, switch, capture, AI or admission. Signed S3-FieldConfig-EN
+
+
+### 31 Dec 2026, 03:01:52 AEDT · S3-FieldConfig-AE · independent 19 wording readback and remaining native 2027 cohort
+Claim 02:51:53. Exact READER-STATUS.sql / FIELD-COVERAGE-ALL.sql at restart: AU53 11,128 lifecycle active, 5,827 broad filled/5,301 gaps; strict international-open 11,127, 5,394 filled/5,733 gaps. La Trobe 238 active/open, 69 filled, 169 broad and strict gaps (188→169, 19 independent wording admissions, no new admission by this chat). Active scoped wording rules 2649–2651 (00:56:33 AEDT), AE3 versions 178–180, not a country mapping. No explicit active course-country India or Nepal row; never equate global wording with a country-specific minimum. Previously reasoned A1747:L1923 and crosswalk 188×3 scope decisions still apply except 19 settled international wording; not a fresh recensus of all 169. Source: [AE3 exact comparison](../coord-s1/2026-12-30/AE3-LA-TROBE-ENTRY-CLAUSES.md).
+
+All 19 current international, country-null and numeric min null; normalized punctuation/case/spacing comparison against AE3 text 19/19 agrees, independently accepted at 00:32. Current canonical row/evidence/reading/length:
+
+| CRICOS | current row | evidence | reading | chars |
+|---|---|---|---|---:|
+| 0100864 | 56540b56-6c56-4dbb-826e-2ee126294306 | 3a633b8d-918e-48c0-9220-fbb7a5290f03 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 656 |
+| 0101141 | a45c2051-c553-47af-bc43-0d317771e84a | 5c469f9c-4d1d-42a8-b67c-43f1fbd55fed | 886565b3-ba83-4cf5-a74e-df6a9e2bf4d8 | 1674 |
+| 0101684 | 05c8d2ae-de3f-4fbb-8538-dcc51d90cee5 | daecc98a-3362-4f03-8cfe-8259130d6a7c | f999397f-0fc5-4f4b-b240-338c28f18fdf | 383 |
+| 017544F | 5de6a717-2e47-485a-b0f1-24180e5d1ecc | c79f1cf7-44f0-4701-b247-7a8a7a1e232b | f999397f-0fc5-4f4b-b240-338c28f18fdf | 1384 |
+| 019986G | d8dd1c6f-ce50-4d4c-9f1e-382865f8ece0 | 44b50812-94a1-4d81-8130-309c33422036 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 965 |
+| 029305M | aa5323ce-60ba-4dca-ab5c-6b413ac40659 | 9934474d-daaf-4fc1-8657-550e487ef1a8 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 1373 |
+| 055085B | b27ee452-dc41-447a-aa20-3015d6b26a36 | 6abd4e3c-1338-4456-adb1-50e1fd8955ce | f999397f-0fc5-4f4b-b240-338c28f18fdf | 1003 |
+| 062795B | 2d486353-ee3b-44f4-9ebc-4ce896cabdf2 | b68e5136-3fef-464c-8b81-c8cadcaa61e5 | b28e11d4-79c3-4078-bc50-fc0e354d98a8 | 300 |
+| 071896M | 4bb32062-7d90-455c-a7d0-0cac84a2cf43 | d5765cf9-8ecf-4a19-8096-d300e0c66a45 | 886565b3-ba83-4cf5-a74e-df6a9e2bf4d8 | 1024 |
+| 077479B | 56f4c8af-279d-4c64-a56a-1aad27fafafd | 5ff2e4dd-4a3d-46f3-b42d-f5704fb153bb | 648c7940-8851-40f2-b04b-e163b86f01e9 | 1151 |
+| 092396B | a77dcfe1-1035-47d1-8375-8e82c2e98ef2 | 20d8d5dc-d282-40b0-b4d8-285cbfebbe84 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 278 |
+| 107140K | e98cb530-9ae4-4bb7-97dd-d33ffe7de9a8 | 20a5e3f7-0965-491b-a0d7-0fac8cb38e94 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 983 |
+| 107439B | 518ed006-8044-4d10-91b4-ee297766ad4d | 8304cc91-a92c-4d91-b0b9-916d75ec3cf0 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 1147 |
+| 110240B | f4495eb6-9209-4858-8885-0d27d061a360 | c0d6783e-84b5-4500-93ac-fb7bf3abf441 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 478 |
+| 111850A | 128e77c4-4558-477d-8ac1-7cd2e451abf5 | b4b3325e-c653-42e3-9e7b-f18c4d02bb16 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 926 |
+| 112553B | 92dad95b-dd75-4f6b-ac3c-efa09e3c793f | e190ed46-db4a-489c-9a1c-d0473907a3ab | f999397f-0fc5-4f4b-b240-338c28f18fdf | 1138 |
+| 113898B | a9cf1aef-6639-49ac-ad0b-eb1738bf1080 | 943d9436-ef85-44ba-b8ee-b807610f88a5 | 7cabc781-e255-4bbb-91bf-120a7c7034c8 | 1319 |
+| 117009H | 3827d4ed-0c9b-4cef-bea8-7ebfca19d9a0 | a54539b3-38b5-40fb-a58d-2484ecc1ec55 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 902 |
+| 117332H | 0a36b46e-c36a-49ac-98b3-7f0534493249 | d015567d-24c1-40fe-8d8c-16f06b394bc3 | f999397f-0fc5-4f4b-b240-338c28f18fdf | 1269 |
+
+Website v3/Zoho v3 combined country-context feed readback for 0100864, 0101141 and 062795B, India/Nepal/AU, 9/9 requirements_note matches active wording, min_score null (no country inference). Prior outbox reported receipts 488626–488637, 488758–488764; not independently located by those IDs in queried machine/bulk/trace tables; canonical and feed proof independent, receipt numbers remain attributed to prior acceptance. No replay.
+
+Current 11 evidence copies: f2f6de32-0d7a-405a-9e4a-edeb8cbb650e calls description_v1 (8fd9acd95189), 11 no_section, not an academic entry test. Ten matching current signed stored texts in 95ef63bc-6c08-46c4-8fb1-ba051e0d8189; evidence hashes equal stored source hashes. Nine are selected own offers, one exact alternate. All ten courses international-open and strict AER gaps. Exact evidence and reasons:
+
+| CRICOS | evidence | SHA256 | reason / exact lead (not admitted) |
+|---|---|---|---|
+| 0100732 | fa08840f-2fea-45da-bf50-858825afe3ad | 75ec011134877d3fe52640f913934f6d9153b305d9ec4d226985517b11b04a19 | VCE EAL 25 or other English 20; no academic threshold |
+| 063461E | 19e3d6ff-f7c0-42c8-b674-b1ef83e01c51 | ea43c0b21879e7fbc14e1bec3178a3a3f3358715923808aecd1c2c5f6acf5439 | 70% third-year WAM, preferred 80% discipline, signed supervisor/school, discretion |
+| 006171K | a00a2e54-5437-41d2-8f2e-4bb8f24ef4b3 | 9953877ac13781f9000168f560ddadc87bfac2c093a9f4caffc6fdd7456f6cef | VCE EAL 25 or other English 20; no academic threshold |
+| 084537E | 9ceb2c62-c83d-4c0a-9ddd-dc2f4e00d68a | d480320549e736a43b8d3139cef4765d990d7145e4e95288ae0e9ba685e47402 | VCE EAL 25 or other English 20; no academic threshold |
+| 116675D | a2f7f93f-c8f5-4a3d-a06c-64ce3ac78b45 | 42c789c1459720895decc7f773bae0085259997ca41c4efda20e64fd7375b925 | VCE EAL 25 or other English 20; no academic threshold |
+| 0100860 | 894b4d6c-7eef-4bed-96eb-8785765001e9 | 50605a7fc30cb9b73ed9f599ee30c3efc475dce7b0722b902d860b04b2f63da5 | VCE EAL 25 or other English 20; no academic threshold |
+| 0100861 | 1e8e1613-e22d-4b90-813f-fb083e1b4dd6 | d532ab8167c12eb011883603e888f934f1c5f7bd7cb61461d36d809c70c1377a | VCE EAL 25 or other English 20; no academic threshold |
+| 106465H | 77ce6719-52a4-415a-aa06-95892c7bda36 | b6e8426001282579d67ad27ab6b9873476d283749cf54c28030008b8303845ab | VCE EAL 25 or other English 20; no academic threshold |
+| 120528C (alternate) | 2d15ed77-ab45-4ce5-9563-c477e2a0c98b | 2f00f1b757ea7124cbfbbab02a0328a5b62dfa89fff5edf998af9e19774504fa | 65% WAM relevant Bachelor; supervisor acknowledgement; selected 63c80607 differs |
+| 0100798 | 642d4a17-99b6-421f-a767-00d2e5f3c4a7 | 8287e4576a839f9aef1c98237870193796dde35e046448ff71abd89b27a821c7 | VCE EAL 30 or other English 25; no academic threshold |
+| unproved CRICOS | 848cfa08-c5f0-4ca5-97b6-57a6e7d9ab1b | 5c0a70f8f19f2515a63c9bd14323691eb1c1ebc0bff819e9baa2b08e75490001 | retry/error; 172 chars; no offer proof |
+
+India/Nepal: no IN or NP equivalence is present in those native properties; never translate a VCE study score or an Australian WAM into a country score. Global: two honours prerequisites/selection support exact course wording, not a portable minimum. Eight VCE study-score leads cannot fill global academic minima. Native .data.entryReq.prerequisite / .academicEntReq / selection and .rse.prerequisite must remain distinct; all eight .rse.admCriAtarStmt empty. The six native-only AE3 keys 063461E,111395H,084540K,119510A,111393K,120528C remain held; two wording conflicts 006277M (order) and 107440J (clinical restriction) remain separate. Retain full alternatives and campus scope. No duplicate capture of current copy, no conclusion of not-published for failed 848cfa08. Existing registry enumerates AER heading_sections/fee-line/footnote, rank, country rows, sources, minimum and scale; no native scalar-entryReq path key in that registry. #2730 companion and #2731 dependent release readiness not verified live; no qualifying 5+/negative/conflict/unchanged test. Shared COORD overlap gate, no live mutation. 
+
+ENGINE/CONFIG-CANNOT-EXPRESS handover (not a new settled gap status): COORD/S1-Build-3: La Trobe six native scalar entryReq prerequisite/academicEntReq/selection cases (two exact current above; four AE3 existing), require current signed exact native source path/companion identity and independent C6 controls for all full alternatives, not use description_v1 no_section as academic absence. 120528C exact alternate vs selected binding must be resolved by approved companion route; 1029485d retry 848cfa08 requires confirmed own offer identity. Reopen on changed route/build or source identity; no new switches, admissions, capture/AI/Firecrawl credits. Google Sheet verified note-only G6 entry, J6 owner note, AU53 G39; existing values, neighbouring cells, formats and validation unchanged. 31 Dec 2026, 03:00:12 AEDT · S3-FieldConfig-AE · La Trobe academic entry: a description_v1 no_section is not AER absence; signed native JSON shows prerequisite/selection fields even when academicEntReq is empty. Victorian EAL/English study scores are not IELTS or IN/NP equivalence. Preserve own offer, all alternatives and exact path; don't replay the separately accepted 19.
