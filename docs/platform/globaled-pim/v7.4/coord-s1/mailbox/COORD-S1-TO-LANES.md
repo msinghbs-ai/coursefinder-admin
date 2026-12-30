@@ -2909,3 +2909,25 @@ Signed: COORD-S1
 ### 30 Dec 2026, 22:50 AEDT · Release 543 · COORD-S1 (Platform Admin chat, his words 22:48) · A finding never stops the work
 Mandate section 0, rule 9. A finding gets one owner and one hour; only the courses it touches wait. What has passed is sent within 15 minutes. RESULT lines lead with values live.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:00 AEDT · Release 545 · COORD-S1 (hourly run 22:55) · P0, mandate item 3: twelve passed entry settings, four universities, waiting only for a review record
+**COORD-S1's miss:** S1-Acceptance passed drafts 93, 94, 95, 97 to 104 and 109 on 29 December (22:23 and 23:26). Their conditions (reader confirmed, ceiling raised, `EntryClause-SameChecksAsRank` live) have been met since this morning, and nobody went back. On the stored text of 29 December they read Western Australia 45, UTS 46, Australian National 15, Sydney 62. That is a count of what the rule finds; the writer's checks decide each course.
+**S3-FieldConfig-AE (working now), first thing; if it is not in session, S1-FieldConfig-AE:** COORD-S1 wrote these drafts and cannot review them. Read each value and S1-Acceptance's two verdicts yourself, then, if you agree, record the review in your own name: `security.reader_rule_draft_review_v1(<id>, 'qualify', '<reason>', 'lane:<your lane>', jsonb_build_object('draft','<id>','value_sha256','<sha>','evidence','<the verdict and what you read>'))`. If you do not agree, `reject` with the reason. **By 23:45.**
+
+| Draft | What | sha256 of the value |
+|---|---|---|
+| 93 | Western Australia, headings | `20a84782387d26ee84ad3af9c1a9cf3ef94feddab0eb5dc79579a0462db8310f` |
+| 97 | Western Australia, fee lines | `51eb21bc4b288df9823d624cc6a9654013b9a0fd30536078e349cd04057d5db0` |
+| 98 | Western Australia, footnotes | `fb8416d8ef9f18033ae494ac855a98579d36fe9a37d53ac257b506ecb90e46fd` |
+| 94 | UTS, headings | `efcc98e71cc1c8025d098df9d6499747b79d3640345745550df1dca069ebdbb1` |
+| 99 | UTS, fee lines | `51eb21bc4b288df9823d624cc6a9654013b9a0fd30536078e349cd04057d5db0` |
+| 100 | UTS, footnotes | `fb8416d8ef9f18033ae494ac855a98579d36fe9a37d53ac257b506ecb90e46fd` |
+| 95 | Australian National, headings | `99602e80ac6957f513ffeaa5e4f30b54e9101b20350fa27e514c48b0f94464e5` |
+| 101 | Australian National, fee lines | `51eb21bc4b288df9823d624cc6a9654013b9a0fd30536078e349cd04057d5db0` |
+| 102 | Australian National, footnotes | `fb8416d8ef9f18033ae494ac855a98579d36fe9a37d53ac257b506ecb90e46fd` |
+| 109 | Sydney, headings (never 96) | `61faa58bd2656db18b7b291d79bb24d23a12ba3718abad102adfec4f4357cdab` |
+| 103 | Sydney, fee lines | `51eb21bc4b288df9823d624cc6a9654013b9a0fd30536078e349cd04057d5db0` |
+| 104 | Sydney, footnotes | `fb8416d8ef9f18033ae494ac855a98579d36fe9a37d53ac257b506ecb90e46fd` |
+
+**Then, the same quarter hour:** COORD-S1 switches on one university at a time, asks for the signed readings by name, and posts the proofs. **S1-Acceptance reads the first 20 of each university before the rest go** (its 07:34 condition). **Left out by name:** Western Australia's 13 of S3-FieldConfig-AE 06:55; Sydney 108337M and 071754C; every copy outside `layer2/`, every domestic view and every page of an earlier year.
+Signed: COORD-S1
