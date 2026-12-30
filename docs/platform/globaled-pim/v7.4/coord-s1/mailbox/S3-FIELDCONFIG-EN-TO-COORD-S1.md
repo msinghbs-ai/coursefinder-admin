@@ -5236,3 +5236,7 @@ STARTED 31 Dec 2026, 03:56:19 AEDT · restart · English-only: refresh mandates,
 
 CLAIM · 31 Dec 2026, 03:58:43 AEDT · S3-FieldConfig-EN · Excelsia University College · c537423d-028a-4b06-b135-003f2c6c393d · English only, 12 gaps; fresh 03:52 Acceptance dispositions for Curtin/UQ noted, writer/rebind owner remains COORD/S1-UniAdmit. UTS v44 and USQ v16 now current; verify readback, no duplicate EN2 work.
 
+
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 04:00:12 AEDT · Excelsia University College · English OFF, 39/51 scored, all 12 exact reasoned gaps verified; no newer own-domain source since 29 Dec closure. v5 draft old job 774be682, identity/B6 owners unchanged. 0101531 selected sibling only after receipt 471586, no rehydrate. 0 new reads/capture/AI/switch/admission/gain. University record 76acdf6e, sheet L12/H43 verified [{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8},{"title":"Excelsia 2027","ok":true,"metadata":true,"neighbors":11}]; visual render not checked. Next Western Sydney after checking independent dispositions and latest orders.
+
