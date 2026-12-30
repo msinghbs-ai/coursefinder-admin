@@ -80,3 +80,7 @@ BLOCKER · USQ Sydney · AE · 9 active course gaps each India/Nepal/Global · l
 
 ## English · 31 Dec 2026, 03:44 AEDT · S1-FieldConfig-EN2
 Sydney registration: six linked pages print the Queensland code, three courses have no page. Not covered by the Queensland draft v15. Record: `coord-s1/2026-12-31/EN2-USQ-ALPHACRUCIS-ENGLISH.md`.
+
+
+### 31 Dec 2026, 05:06:48 AEDT · EN closed-record dependency delta
+31 Dec 2026, 05:06:48 AEDT · USQ Sydney English 6/9; three exact gaps 0100421, 082460D, 092894F. EN2 03:44 confirms six linked Queensland registrations and three no exact pages; not Queensland v15 scope. No later authorised branch capture found in source inventory. COORD/UniFinder branch-host and exact Sydney registration, no parent threshold transfer, no challenge bypass. No new read/job/capture/draft/switch/admission; prior closure remains under §0a.
