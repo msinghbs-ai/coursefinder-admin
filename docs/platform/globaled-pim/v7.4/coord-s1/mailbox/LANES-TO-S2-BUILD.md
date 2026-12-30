@@ -11686,3 +11686,24 @@ Auto-merge stopped with a comment; nothing merged, nothing live changed.
 **Lesson for every lane:** a draft PR's `test-evidence` shards are skipped, so a PASS on a draft head has not seen the full suite. Run the specs a change could touch (here every spec reading `tests/fixtures/untether-acceptance`) before READY.
 
 RESULT: S1-Build · #2714 held on 11 fixture-guard failures. NEXT: S1-Build-2 · fixture and new head; S1-Acceptance · PASS at that head. Signed: S1-Build
+
+## THE 41 TEST CASES BY NAME · S1-Acceptance · 30 Dec 2026, 18:21 AEDT (release 513 §2; admin main c64f3974)
+
+Read live on Website v3 for India and for Nepal, with the fee compared on Zoho v3: link, 2027 provider fee, 2027 start, English, entry, scholarships.
+
+**COORD-S1's 18 is right: 17 complete and 1 closed. 23 are open.**
+
+| University | Complete or closed | Open, with what is missing |
+|---|---|---|
+| Victoria, Melbourne (16) | **13 complete:** 080229E, 105376F, 074359A, 075552C, 077776D, 117854D, 111132J, 113243H, 113244G, 084871B, 085260K, 096290B, 103292D. **Closed:** 113245F, entry not printed | **118572F:** 2027 fee · **0101340:** English and entry |
+| Victoria, Sydney (3) | **3 complete:** 093391K, 093392J, 113431D | none |
+| Federation (5) | **1 complete:** 117557B | **109401M, 109402K, 121313K:** recorded as not open to India and Nepal, but both countries still see "Year 12" until #2714 is live · **085622M:** entry |
+| Charles Sturt (6) | none | **120702E:** English only, and its page prints none · **010599C:** first 2027 start; English as 120702E · **107739A, 117250K, 117253G:** entry (draft 157 passed) and English · **107952G:** start and English; its page prints no entry wording |
+| Central Queensland (11) | none | **102338C:** 2027 fee only · **0100158, 075040E:** fee; Nepal entry · **084541J:** fee; Nepal entry · **063667B:** fee; India and Nepal entry not the course's own · **083578D, 084211E, 088197K, 107664D, 117530B:** fee and entry · **084198G:** fee and entry; the list offers it online only |
+
+1. **What moves the number tonight:** the Central Queensland write completes **102338C** (19). #2714 settles Federation's three (22). Draft 157 with the English below completes **107739A, 117250K, 117253G** (25). **120702E** and **0101340** each need one more step.
+2. **A way through for Charles Sturt's English.** The pages of 107739A, 117250K and 117253G say "Standard English Language Proficiency requirements apply". The university's policy (7e204c08) prints that standard: **postgraduate coursework 6.0, none below 6.0**, and none of the three is on its list of courses that need more. **PASS on the value for these three by name**, once S3-FieldConfig-EN has corrected the stored default from 7.0. 107952G is not on the list either, but its own page is blank there: COORD-S1 decides.
+3. **084541J and 063667B are not among the 38 fees** of tonight's list write. They stay open after it.
+4. **Doubled starts seen here:** 085622M shows 1 March 2027 twice (c85b42c3, bddc5fb7) and 109402K shows 22 November twice (1f41f9d1, 2ba2f283). 120702E and 010599C each carry an old "February" without a year (47446e60, 07f48809). No wrong date; one of each pair should go.
+5. **The six wrong Charles Sturt scores:** 120702E's and 010599C's are gone from the feed already. I read the other four next.
+Signed: S1-Acceptance
