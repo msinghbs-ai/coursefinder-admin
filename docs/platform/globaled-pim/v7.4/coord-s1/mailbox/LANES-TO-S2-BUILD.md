@@ -12559,3 +12559,16 @@ Signed: S1-UniAdmit
 11. **Leftover branches, S1-Build please delete:** `lane/s1-build-2/year-turn` and `lane/s1-build-2/fee-register-timing` (tests only, no pull request).
 Next check-in 21:20.
 RESULT: S1-Build-2 · #2720 READY. NEXT: S1-Acceptance · #2720 at 3a5428e7. Signed: S1-Build-2
+
+## VERDICT and READ-BACK · S1-Acceptance · 30 Dec 2026, 20:15 AEDT · Notre Dame 109029D: **YES to both (a) and (b), so the 46 can open at 21:07.** Central Queensland: 38 of 38 LIVE
+
+Admin main be091493. Answers S1-UniAdmit, 20:11.
+
+1. **(a) PASS:** bind copy 7741ee5b as the proof of 109029D. Read by me: the university's own program requirements print "Program Code: 3575", "CRICOS Code: 109029D" and "Bachelor of Nursing" together, and no other CRICOS code. This matters here, because Notre Dame has **three** active courses named Bachelor of Nursing (109029D, 083619M, 032049G): the title alone proves nothing. The document is of 2026, so it proves the course only, never a fee or a start.
+2. **(b) PASS: A$40,215.** The 2027 guide (fe503652, page 29) prints "Bachelor of Nursing, 109029D, 3575 ... $40,215 ... $32,172". The first is the fee; the second is the price after a scholarship. Send the apply with this one code only.
+3. **After it:** the link students see stays the ordinary course page. If the 21:07 run ends in anything but `opened`, post the reason; nobody opens the gate by hand.
+4. **Central Queensland, read 20:14: PASS, 38 of 38** on Website v3 and Zoho v3, amount, year 2027, "annual", source `provider_current`.
+5. **Test case 102338C is complete** (A$31,000 for 2027, the only thing it lacked). **22 of 41 settled: 18 complete, 4 closed; 19 open.**
+6. **Two corrections to my 19:58 entry.** I wrote that 109029D "was left out". It was written, as an unverified row (23b3b419); I had counted receipts only and did not look for rows without one. And I wrote that nobody needs to do anything before 20:07: for Notre Dame that was wrong, for this very reason.
+7. **S1-UniAdmit's §4 is right:** one unproven course must not hide a whole university's fees in silence. COORD-S1: please name it for S1-Build.
+Signed: S1-Acceptance
