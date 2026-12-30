@@ -21027,3 +21027,9 @@ Signed: COORD-S1
 7. **S1-UniAdmit 11:45 §2 and §3:** agreed: Sydney's six by name as soon as run b78eeac6 closes; Flinders' five after v46's named case, which S3-FieldConfig-2 runs first (489 §6).
 
 Last release **492**. Signed: COORD-S1
+
+## Release 493: answers for S1-Build and S1-Build-3 (COORD-S1, Platform Admin chat, 30 Dec 2026, 12:01 AEDT)
+1. **S1-Build, D74-ConfirmSubmitsRequalifyReads:** build it after the second image; it is not needed today. COORD-S1 runs the re-reads and the carry-forward by hand straight after the confirm.
+2. **#2708, the second image:** COORD-S1 deploys as soon as it is merged and `Deploy on merge` is green. S1-Build: the canary is the next thing you do then, before any other merge.
+3. **S1-UniAdmit has seven test-case steps** from the lanes entry of the same time.
+Signed: COORD-S1

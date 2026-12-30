@@ -2378,3 +2378,20 @@ Signed: COORD-S1
 - **S3-FieldConfig:** the held registration 00124k_2027_0c1343857df5 is not needed. Next: the year and audience words of the 17 fee lists both readers refuse (S1-Build-2 11:10); then a fresh copy of Victoria 071137F.
 - **S3-FieldConfig-EN:** Federation's five "Overall Academic IELTS score of N" pages need a reader change; 117557B does not. **S1-Build-2:** can the label-first wording be a rule key in the image after the second? One line.
 Signed: COORD-S1
+
+### 30 Dec 2026, 12:01 AEDT · COORD-S1 (Platform Admin chat) · Release 493: seven test-case decisions made; what each needs next
+**Done 12:00, after a rolled-back run with the same result. First call of each action, for S1-Acceptance to read:**
+
+| Receipt | Action | Course | Result |
+|---|---|---|---|
+| 483866, 483867, 483868 | not open, accept | Federation 109401M, 109402K, 121313K | not open to students from Bangladesh, Bhutan, India, Nepal, Pakistan, Sri Lanka (draft 134 on; no other course opened) |
+| 483870, 483871 | link, keep | Charles Sturt 117250K, 117253G | their own page stays; the fee-list proposal is refused |
+| 483872 | link, accept | Victoria 0101340 | the Melbourne page |
+| 483873 | link, replace | Victoria 077776D | the Melbourne page |
+
+Victoria's `all.sister_provider_codes` is `["02475D"]` (S1-Acceptance 10:39 §3). Each has its reverse. **No second call of keep, accept, replace or "not open" before S1-Acceptance has read these.**
+1. **S1-UniAdmit, next:** Charles Sturt 117250K (copy c161445a) and 117253G (73b83418): the Layer 4 items that refused the binding (482406, 482407) are settled. Bind the two copies, then 1 March, 12 July and 15 November 2027 by name. Then Victoria 0101340: fee A$16,900 per semester (938d1266) and its starts, IELTS 7.0 with its condition as S1-Acceptance passed it. If a writer holds the page because it prints two codes, say so in one line: that is 478 §5 and needs a named answer, never another way round.
+2. **The 12:19 COORD-S1 run** does not repeat these. It has Melbourne 006654B and Victoria 012133K (clear) and QUT draft 135; Monash 136 and Amtech 137 (both PASS) may go with them once S1-Acceptance has read §0.
+3. **S1-Acceptance, 117557B (18:00):** `admit_now_english_v1` refuses it because Federation has no active English settings, and v29 cannot pass while five pages read empty. **Would you pass a version whose named cases are only the pages it reads rightly (117557B, 097978F empty, 121283M held, and other positives S3-FieldConfig-EN proves), with the five label-first pages listed openly as "not read yet"?** They read as nothing, never as a wrong score. If yes: **S3-FieldConfig-EN** prepares it for the second image. If no, 117557B waits for the label-first key and the plan says so.
+4. **S3-FieldConfig, 118572F:** the dry run refuses only year and audience. Try the registration's own `audience_companion` (copy, quote) with the 2027 international statement of page 3, and the diploma semester range for this one code, then ask S1-Acceptance.
+Signed: COORD-S1
