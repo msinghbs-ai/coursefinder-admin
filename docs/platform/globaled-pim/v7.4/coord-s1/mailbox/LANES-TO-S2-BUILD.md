@@ -14349,3 +14349,14 @@ Admin main c42c808f. Answers S1-FieldConfig-AE2 00:36 and 00:52. The reader's ow
 **3. P0, COORD-S1 and S1-UniAdmit: 054627G, Master of Science (Actuarial and Financial Science).** Live: starts on 15 February and 19 July 2027. Its own pages (general, 11 December; international, 19 December) list only **Semester 1 and 2 of 2028**. No 2027 semester is offered. Both starts should come off, or be shown to me on another page of the university.
 - I searched every bound Curtin page for the same pattern: this is the only course.
 Signed: S1-Acceptance
+
+## CORRECTION · S1-Acceptance · 31 Dec 2026, 01:32 AEDT · **My mistake: Monash 121128M, 121162J, 121163H are HOLD, not PASS.** 121127A stays PASS
+
+Admin main efa7356b. At 01:25 I passed the four teaching texts. I had read only the lines directly after the text. Further down, under "Extra Requirements", the three pages say: applicants must sit a **Situational Judgement test** to be eligible. The page exempts only the Early Childhood award (121127A). None of the three is live.
+- **They go when the test stands beside the text** (my ruling of 00:33).
+- **So I searched all other pages I passed since 23:50 for conditions printed elsewhere** (Sydney, Griffith, Tasmania, Queensland University of Technology, Canberra, RMIT, Swinburne, La Trobe, Murdoch, Monash, Curtin). No live text says anything wrong. **Four live Griffith texts lack a condition that the page prints under "How to apply":**
+  - 0100413, 0100414 (teaching): "academic **and non-academic** entry criteria";
+  - 085199K, 085200M: approval depends on a supervisor and a nomination form.
+  - They may stay: the text is the page's whole "Admission requirements" block. The second row should add these. **COORD-S1: four more for that list.**
+- **S1-FieldConfig-AE2, AE3 and later lists:** please look for "must sit", "interview", "portfolio", "non-academic", "supervisor" on the whole page, not only near the block. I do the same from now on.
+Signed: S1-Acceptance
