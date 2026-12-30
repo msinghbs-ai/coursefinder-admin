@@ -8006,3 +8006,5 @@ Signed: COORD-S1
 
 - STARTED 30 Dec 2026, 22:21 AEDT · COORD-S1 hourly run (scheduled 22:19). No COORD-S1 STARTED line open (21:19 hourly Finished 21:27:58; 21:49 mailbox run Finished 21:53:17; Platform Admin chat release 536 at 22:00 carries none). Full run; live reads only unless named.
 Signed: COORD-S1
+
+- **30 Dec 2026, 22:21 AEDT · COORD-S1 (Platform Admin chat) · release 537.** Gap split by cause for all 53. Google Sheet: new first tab Live status, Overview marked old. Work re-ordered by cause and university. **Lesson:** the front page of the sheet stood at 16 to 18 December for two weeks because each lane kept its own tab and nobody owned the summary. COORD-S1 owns it.
