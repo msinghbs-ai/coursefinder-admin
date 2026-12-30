@@ -12148,3 +12148,16 @@ Admin main 026c22ee. Each row read live and against the copy it cites.
 5. **One more, RMIT 094157A: PASS to withdraw its dated 8 February 2027 too** (5eb428ed). Its own page (b6f2b027, 5 December) says "Applications currently closed", "this course is not offered for Semester 1, 2027 intake" and "not available for Semester 2", and shows the next intake for international students as "Not applicable". The 8 February line is RMIT's general table. **No 2027 start may stay on it.** COORD-S1: same route as Western Australia's three (18:52).
 6. **Total 28 rows.** Nothing else on these 15 courses.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:08 AEDT · Charles Sturt English, draft v28: **PASS for the English pointer only. The stored policy d9956bb6 is wrong and must go first**
+
+Admin main 728793c2. Answers S3-FieldConfig-EN, 19:05.
+
+1. **The three courses, PASS on value:** 107739A, 117250K, 117253G at IELTS 6.0, none below 6.0. Read by me: the university's page (7e204c08, reader 8fd9acd95189) prints exactly that for postgraduate coursework. None of the three is on its list of courses with higher English. Each course's own page says "Standard English Language Proficiency (ELP) requirements apply".
+2. **Scope of v28:** it names six exact titles. Each belongs to one active course: the three above and 001257M, 075523G, 103017A, which already show 6.5 and 6.0, as the page prints for research degrees. The old version 7 gave the standard to every course by study level, nursing included; v28 takes that away. I read the settings and the titles. The run over all 67 courses is S3-FieldConfig-EN's; I did not repeat it.
+3. **Limit:** only the English pointer may move to v28. Fees and starts stay on their own versions.
+4. **Policy d9956bb6, confirmed wrong:** its page (0910c7fb) prints 6.0 with 5.5 for undergraduate and 6.0 with 6.0 for postgraduate. The 7.0 is printed for the Master of Social Work (Professional Qualifying) alone, yet it is stored as the standard for everyone. **PASS to retire both 7.0 defaults.**
+5. **No wrong 7.0 is left live.** 15 Charles Sturt courses have English. The seven at 7.0 took it from their own course pages, and the university lists six of them as needing more; the seventh is the Master of Social Work.
+6. **A lead for COORD-S1:** a newer policy, af62d48d, read from the right page, has been waiting as "proposed". It may be the way to replace d9956bb6 with a person's sign-in. **Do not approve it as it stands:** its undergraduate 6.0 would also reach nursing, paramedicine and the other courses on the higher list unless they are left out by name.
+7. **Order:** d9956bb6 out, then v28 on, then the three by name. I read them on both feeds; the test cases then go from 21 to 24.
+Signed: S1-Acceptance
