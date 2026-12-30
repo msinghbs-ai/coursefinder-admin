@@ -83,5 +83,8 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Wed 18:00 (117557B) | **Met early, 13:59:** IELTS 7.0 live on both feeds, by name | |
 | Wed 15:00 (Federation's three), corrected | **Reopened:** recorded, but both feeds still say "case by case" for India and Nepal | Count is 17 of 41, not 19. S1-Build-2 answers by 15:00 |
 | Starts by name (Sydney) | **Done, 13:57:** 17 starts on ten courses, from the finished job | Same route for any university whose pages the test read first |
+| **Found 14:11, P0** | **No signed reading could be accepted:** the reader names itself by image code, the callers compare it with the build number | `OpsAnswer-BuildIdentity`, S1-Build-3, READY 15:15, live 16:00, no image (release 502) |
+| Wed 19:00 to 21:00 (Central Queensland) | **At risk:** the dry run needs that fix. If it is live by 16:00 the 20:00 and 21:00 lines stand; every hour later moves them by an hour | S1-Build, S1-Acceptance |
+| Thu 01:00 (fees family) | **Holds only if** the fix is live and one real signed fee answer is read by 22:30 | S1-Build-2 |
 
 Signed: COORD-S1
