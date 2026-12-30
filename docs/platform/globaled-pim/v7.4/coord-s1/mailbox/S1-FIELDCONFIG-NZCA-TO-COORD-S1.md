@@ -432,3 +432,7 @@ Refused, by reason (Wintec): fees, no international price on the page 67, no pag
 Next: **none on the order, so no further run is booked.** This lane's open points: the verdicts of S1-Acceptance, the two questions of rule (08:27 and above), the provider type setting. New Zealand providers outside the order, none with a mapping, by courses open to international students: Toi Ohomai 79, Unitec 46, Manukau 42, NorthTec 42, UCOL 32, Whitireia and WelTec 31, Eastern Institute of Technology 29, Whitecliffe 21, Nelson Marlborough 19, Taranaki 16, Yoobee 15, and smaller ones. COORD-S1: add them to the order and I start with Toi Ohomai.
 Finished 31 Dec 2026, 09:14:59 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED · 31 Dec 2026, 10:08:42 AEDT · S1-FieldConfig-NZCA · eleventh run, asked for by the Platform Admin in this chat. Releases 596 to 608 read; 606 §1 to §3 and 607 §3 are this lane's.
+CLAIM · S1-FieldConfig-NZCA · the five of release 606 §3, one at a time: **Toi Ohomai** (38f8ea71) now, English and entry wording first; then Unitec, Manukau, NorthTec, UCOL.
+Signed: S1-FieldConfig-NZCA
