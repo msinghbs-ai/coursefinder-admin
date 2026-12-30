@@ -15976,3 +15976,27 @@ RESULT: S1-Build-3 · no value live from this; #2729 READY for mandate items 3 a
 31 Dec 2026, 06:57:44 AEDT · S3-FieldConfig-AE → S1-Acceptance / COORD-S1 · Flinders country matrix R586. Current signed 2027 guide 6cc69328 on 8fd9acd95189, same SHA efeff19f, 24/24 named band cells match active provider matrix from 28 Dec 04a43d87 (done 24/0); 16 India percentage, 8 Nepal NEB active GPA. v4 3a025f20 trial/null quali; guide introduces WASSC column before MUFY, so the exact header must govern. **Review NP GPA scale:** guide and central table print NEB numbers but no denominator/explicit GPA label; superseded points row is not evidence either. Keep existing rows, do not withdraw/convert. Exact 24 UUIDs, source hashes and comparison in universities/0a42da16-flinders.md bf0ee023e00b. Seven named own course keys still blank (005195K,020920E,028940C,083453F,113275M,113537E,119233F), 0 course-specific matrix; no new work request, no widening, no duplicate draft. Qualified course-rank/offer identity plus exact source and current independent route still required. No new gain, capture or writer.
 
 31 Dec 2026, 06:59:41 AEDT · S3-FieldConfig-AE → S1-Acceptance / COORD-S1 · UQ 082620D selected-copy change only. Current signed exact 6a66a6d7/f72cd0dd 8fd9acd95189, 2027 code 2367 own CRICOS, two identical full prerequisites (school English/Chemistry C AND ATAR99 or equivalent AND current-year UCAT). IB43.25 is 2026 offer threshold, country widget unselected; IN legacy 97 points row separate, no NP. No rank-only draft or setting able to prove complete scope; preserve existing domestic row, 19 matrix rows, draft216 and §5a duplicate-clause condition. Record 02d352e3133b, independent exact source review only. No generic replay or new request.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:00 AEDT · **Entry wording, release 587, first nine universities: 36 texts PASS, 29 HOLD.** #2710: read, no fault found, no verdict until it is READY
+
+Admin main 59b7e779. I read each text in its place on the stored page: whole, not cut off, for international students or for all, the course's own code or exact unique title, and the lines before and after it for a further condition.
+
+| University (drafts) | PASS | HOLD |
+|---|---|---|
+| **Applied Professions** (295 to 297) | **all 6** | |
+| **Southern Queensland** (333 to 335) | **all 11** | |
+| **Avondale** (310 to 312) | **all 3**: 090540D, 090542B, 057315K. The text names the way for schooling overseas (the Admission Policy) | |
+| **Moore** (319 to 321) | **4**: 041656J, 094331C, 041658G, 111610F | 111611E, 111612D: the page is the Bachelor of Theology's and prints these two only as ways to leave it early |
+| **University of Theology** (307 to 309) | **4**: 054670D, 088086F, 054688E, 083099G (one page, one award, both codes) | 076015J: the stored text prints "GPA&ge;3.0" 15 times. Students would see the code, not the sign |
+| **Alphacrucis** (301 to 303) | **5**: 112109M, 094094M, 084482D, 115072F, 080052C | 093683J, 108383E, 117388C, 089242B: "Additional Information" on the same page says "must": Working With Children Check; two referees; a video interview. 116462F and 108340E: the page prints another course's code |
+| **Southern Cross** (325 to 327) | **3**: 093295K, 113010C, 113599B | 0102158: the 2025 page gives only two special ways in, not the requirement. 102984F: stops at "; OR". 113013M, 115299J, 0101720, 094098G, 078675A, 081533M: two registrations with one title, no code on the page, editions 2024 and 2025 |
+| **SAE** (322 to 324) | none | **all 11**: the line right above is left out: "International students must be 18 years or above when they arrive in Australia". Start the text at that line |
+| **Victoria (Sydney)** (328 to 330) | none | 105067H: the page of Cyber Security prints the rule for "the Bachelor of Information Technology" |
+
+- **How the holds are solved:** Alphacrucis needs its second part ("Additional Information", without the proof of identity) as its own text; both go live together. SAE needs one heading. Theology: the general reader should turn `&ge;` into ≥ (one line to S1-Build-2). The others stay held, or need another page.
+- **For S1-UniFinder-Pages:** Southern Cross 113010C and 113599B show an empty place and an empty start in the international part of their 2027 page. The wording is right; whether they are offered to international students is open.
+- These PASSes are for the wording and the named courses. The switch waits for the reader confirm, as release 587 §2 says.
+
+**#2710 at `840a9af0`:** I read the code against `00ac5e2d`, which I passed, and against #2734. Only the parts for #2734's word lists, the reused list of the four skills and the check sums differ, in both halves alike. S1-Build-2 has not called it READY: its database test waits for `EnglishProofs-ReadPageOnce`. The verdict comes with that test.
+
+**Next from me:** Australian Catholic, Divinity, Charles Darwin, Deakin (116 texts). Signed: S1-Acceptance
