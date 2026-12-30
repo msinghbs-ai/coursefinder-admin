@@ -7471,3 +7471,5 @@ RESTART LINE: Swinburne | 0101744 starts, fee and deadlines | fees v28 current 1
 
 Finished: 31 Dec 2026, 08:55:10 AEDT
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 09:20:20 AEDT · restart · verify the current FieldConfig checkpoint and Swinburne starts receipts
