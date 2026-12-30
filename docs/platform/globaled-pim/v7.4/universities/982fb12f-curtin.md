@@ -1354,3 +1354,17 @@ Course id 71d21c60-043a-40cf-92ce-e6cf6e2c231c, current disproof evidence 966e21
 ### 30 Dec 2026, 12:07:08 AEDT · EN governed corrective receipt readback
 30 Dec 2026, 12:07:08 AEDT · EN receipt readback: 023976J IELTS withdrawal 483848 (two start withdrawals 483846/483847; separate lane). Canonical withdrawn b07f1ab6, Website/Zoho v3 [], course active. New gap reason wrong linked course/disproved source; 352/365, 13 gaps. COORD 12:19 owns separate clear; maintain register fees. No EN write.
 Native note readback {"targets":[{"target":true,"title":"Field Configuration AU53","r":15,"c":7,"match":true},{"target":true,"title":"Curtin 2027","r":11,"c":11,"match":true}],"neighbors":13,"neighbors_match":true}. S1-UniAdmit 12:00 receipts; canonical and both v3 consumer stable-key detail checked independently after receipt. Historical earlier counts retained as dated snapshots.
+
+### 30 Dec 2026, 17:56:31 AEDT · 71 identity holds: exact 120917A link proof
+
+Curtin: one exact 120917A international link candidate from the 71 active identity-unresolved fee keys. Copy 39840815, fields 02700a16, text 152aeb3e, matched singleton CRICOS and hashes. Existing row is mismatch. The exact approved rebind function accepted the CRICOS in a rollback rehearsal. Official URL stays blank until COORD-S1 approves. No 2027 fee or dated start was extracted.
+
+Course `ac1588ca-3b9a-4312-897a-2c9eb6e558dd`, evidence `39840815-e469-4509-9d0c-b4157f14690a`, SHA `557760a7fc045370a53eacf9a76e9a5970d2f3b3eddcca21a14c8d8a537b84ce`. [Curtin's own address](https://www.curtin.edu.au/study/offering/t--GC-ISYMGT/?region=int) prints “Curtin course code: GC-ISYMGT” and “CRICOS code: 120917A”. Signed fields `02700a16-1170-4729-9b8e-5e21379f462e`; signed page text `152aeb3e-1527-4e7b-a506-e6de017d9d1e`; confirmed build 8fd9acd95189. `course_identity_outcome_v2` matched the exact course by CRICOS; no audience exclusion. Current official URL is blank on both v3 feeds. Guarded exact-copy test returned `already_bound` although the status is mismatch; exact CRICOS `course_page_rebind_v2` accepted the same proof in a rollback rehearsal. The live binding stayed unchanged. The reader gave fee `no_match` and intake `no_intake_pattern`; submit the link only if independently approved.
+
+| Other 70 bound-copy outcomes | CRICOS codes |
+|---|---|
+| Signed another code (18) | 003779B, 003875B, 0100585, 0101366, 046656B, 056083G, 061489J, 061498G, 074660G, 074661F, 074662E, 088117D, 097867B, 103848F, 107678J, 112417K, 114385H, 116201E |
+| Signed, no exact code proved (20) | 006093G, 0100482, 0101368, 030948K, 030949J, 032988G, 043955D, 043993J, 044636M, 049886G, 058470B, 107622C, 107624A, 107666B, 107670F, 110734B, 110825K, 111195E, 111311F, 114123H |
+| No successful signed read on the bound copy (32) | 003887J, 006827G, 0101365, 0101367, 018029F, 027250D, 046654D, 049883M, 050345E, 051619J, 051622C, 051784G, 061508M, 061542J, 068621J, 084800F, 094637G, 096307J, 098315D, 102740D, 103293C, 103849E, 103854H, 107620E, 107623B, 107668M, 107683A, 108521M, 108525G, 111434F, 113653A, 114386G |
+
+Newest stored map `79b5a1e4` has 320 addresses. Exact title-slug screen yielded no additional candidate. Current exact search for 107623B and 107624A returned older indexed pages. Their exact international addresses failed both direct HTTP and Firecrawl with 404 on 21 Dec; no repeat capture. Both remain active in the register. The 71-key search continues; no value, link or status changed.
