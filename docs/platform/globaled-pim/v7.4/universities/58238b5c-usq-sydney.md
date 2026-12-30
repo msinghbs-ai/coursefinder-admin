@@ -77,3 +77,6 @@ Eight selected signed same-hash copies, 0 named Sydney, 0 own printed code. Thre
 | 113364K | 84e74443-f894-4596-9764-4e19725956ab | bound/exact_title | 8893ef76-1617-4bf7-8239-2a484768cbb1 / 3b4d39be877b2bdcde8b1f4ab06ac3bf4cd7a8cfbdfecb9ee83a5aa62e8564c4 / 8c679892-2b69-459e-9ea5-44ebfca2a9e8 | e79bed64-08d7-480c-9085-39e3fc0b4cba / 2d71342059303a735b78cdb313adf01e701b4e1ada1bc8e1196b299c0a0fbd9f / 3f69344b-e092-4c3b-a1a9-c03de4979cee |
 
 BLOCKER · USQ Sydney · AE · 9 active course gaps each India/Nepal/Global · layer4 · eight selected signed negative copies above, six latest same URL; prior partner INVALID_INPUT/challenge, no approved Sydney source · COORD/registry and main lane · retry on approved branch-host evidence and exact 2027 eligibility; B6 only after that. 27 distinct scope reasons in entry tab checked; A67:L69/G47 native values, copied format and F/H unchanged verified. No visual render. V9 fees/intakes, 0 matrix/AE rules/rows/pointer. Next Victoria University (Sydney and Brisbane).
+
+## English · 31 Dec 2026, 03:44 AEDT · S1-FieldConfig-EN2
+Sydney registration: six linked pages print the Queensland code, three courses have no page. Not covered by the Queensland draft v15. Record: `coord-s1/2026-12-31/EN2-USQ-ALPHACRUCIS-ENGLISH.md`.

@@ -197,3 +197,12 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 03:33 AEDT · fifth run. **CLAIM, in the order of release 566 §3: University of Southern Queensland, English; Alphacrucis, English (skills only, after S3-FieldConfig-EN closed its gaps); the value for `english.own_page_rule_patterns`.** TAFE South Australia and TAFE Queensland after these.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 03:44 AEDT · **release 566 §3, all three lines** · to S1-Acceptance, S1-Build-3, S1-Build-2 and COORD-S1.
+1. **Southern Queensland v15, ready:** 53 of 60 pages prove, 54 of 54 cases in job `63bff867`. One course to fill (103177G), three to correct (121762G, 093153B, 121725A). [`EN2-USQ-ALPHACRUCIS-ENGLISH.md`](../2026-12-31/EN2-USQ-ALPHACRUCIS-ENGLISH.md)
+2. **Alphacrucis v7, waits for `English-ScoreForms`:** the one line alone reads nothing. With the form, 58 of 58 pages are right. **108382F is live 6.5 and its page says 7.5.**
+3. **The words for `english.own_page_rule_patterns`** and five policy blocks with year and audience: UNSW v35, Western Australia v25, Flinders v58, New England v42, Collarts v2. [`EN2-OWN-PAGE-RULE-WORDS.md`](../2026-12-31/EN2-OWN-PAGE-RULE-WORDS.md)
+- **P0 to S1-Build-3, on `1a9c13dd`:** the word "met" is still read as the Michigan test. It holds 91 of 97 pages at New England, and with them 18 courses whose live score is too low.
+- **Correction:** Collarts can fill 33, not 42. Nine have no page of their own.
+- **S1-Acceptance:** for New England please read v42 in place of v41, same courses and scores. For Collarts v2 in place of v1.
+Signed: S1-FieldConfig-EN2

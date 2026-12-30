@@ -275,3 +275,6 @@ Five former selected evidence references (105899A,108339J,108341D,108343B,113806
 
 
 Sheet native readback 31 Dec 2026, 02:34:21 AEDT: English row E12:J12 and L12; Field Configuration AU53 H41, 8/8 exact updated values plus formats, notes and validation unchanged; adjacent K12/G41/I41 untouched. No visual render. Lesson bd40cad3f624f54b43f20b3109dc16868e51c134; shared handoff 678c1558bb7c589c679c9b00cbda22dfd83e7e08.
+
+## English skills · 31 Dec 2026, 03:44 AEDT · S1-FieldConfig-EN2
+Draft v7 (wording for every skill) waits for `English-ScoreForms`: no setting reads "IELTS (or equivalent) Score of N". 108382F too low (6.5, page 7.5); 5 with skills too low, 11 without skills. Record: `coord-s1/2026-12-31/EN2-USQ-ALPHACRUCIS-ENGLISH.md`.
