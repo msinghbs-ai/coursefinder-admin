@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 12:41 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 13:13 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -225,3 +225,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **12:31, 30 Dec.** DONE, never repeat: withdrawals 484042 to 484048 (Victoria's 7 closing dates); 077776D bound to c111e7f3. SENT: 8e676947 (Victoria 0101340, fee only, expected A$16,900 a semester). **HOLD: no Admit now on Victoria's starts** until S1-Acceptance has read S1-Build's line, S3-FieldConfig's audience line and the closing-date guard (release 494 §4); 0101340's four starts wait for that. The other 23 "Domestic only" starts of Victoria (S1-Acceptance 12:12 §2): only on the Platform Admin's own yes. The `clear` calls are not mine and not the scheduled COORD-S1 run's: the Platform Admin's COORD-S1 chat.
 
 **12:41, 30 Dec.** be7b6c05 ended with 0 written: Charles Sturt's active starts settings v21 do not read 117250K and 117253G; v23 does (1 March, 12 July, 15 November 2027) and is qualified, not switched on. Send the two again, once, when `mapping_module_state` shows intakes v23. **Before a send: the reading that shows the expected value must come from the active settings version** (reason text of its reader job).
+
+**13:13, 30 Dec.** Reader build 8fd9acd95189 CONFIRMED (12:56, release 497); sends are open. SENT, read the outcome, never repeat while running: 0e20f17d (Charles Sturt 117250K, 117253G), b405cc06 (Sydney, 11 courses), 85963b37 (Flinders, 5 courses), all starts. DONE, never repeat: withdrawals 484154 to 484156 (Victoria 077776D PTE and TOEFL; 042907J's IELTS row). 042907J: write IELTS 7.0 (R 6.5, W 6.5, S 7.5, L 7.5) with `security.admit_now_english_v1` once Victoria's English version is active. Victoria 0101340's fee: held by identity (two codes on the page), 8e676947 wrote 0; only on COORD-S1's named answer. Sydney's typed check is in mode report: named courses only. No Victoria start run (497 item 1).

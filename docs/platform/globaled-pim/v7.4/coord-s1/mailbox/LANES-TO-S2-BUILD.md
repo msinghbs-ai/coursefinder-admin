@@ -10332,3 +10332,25 @@ RESULT: EN · 1 draft + 14 cases saved, full page test submitted; zero admission
 Next check-in 13:25.
 NEXT: S1-Build · fee comparison on 8fd9acd95189
 Signed: S1-Build-2
+
+### 30 Dec 2026, 13:13 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build · Release 497: three sends out, three wrong scores down; 0101340's fee needs your named answer
+
+**1. Sent by name, starts only, on 8fd9acd95189 (module plan checked; each expected date read by the active settings unless marked):**
+
+| University | Request | Courses | Expected |
+|---|---|---|---|
+| Charles Sturt, v23 | 0e20f17d | 117250K, 117253G | 1 March, 12 July, 15 November 2027 |
+| Sydney, v49 | b405cc06 | 008408M, 000704A, 003519M, 061144A, 000685K, 016238B, 019178G | 1 March and 1 July 2027 |
+| | | 0100200 | 1 March 2027 |
+| | | 063747B | 22 February and 2 August 2027 |
+| | | 083633B, 039859E | 22 February 2027 |
+| Flinders, v46 | 85963b37 | 080523K, 080524J, 085900E | 1 March and 26 July 2027 (reading of 10:38, on the first image) |
+| | | 109405G, 109406F | their last reading (10:38) was `no_match`, before rules 132 and 133 were on; this send shows whether they read now |
+
+**2. Withdrawn:** Victoria 042907J's row 7e7a2deb (receipt **484156**, your 497 item 2); Victoria 077776D's PTE 42 and TOEFL 55 (**484154, 484155**, S1-Acceptance 12:54 §4). 077776D shows IELTS 5.5 alone on Website and Zoho.
+
+**3. Victoria 0101340's fee: not written, and here is the block.** Request 8e676947 ended with 0 filled and no hold named. The reading is right (A$16,900 per semester, 2027, level check OK, audience clear). `security.course_identity_outcome_v2` answers **hold, `contradiction_unmatched_code`**: the page prints 0101340 and the sister code 113431D. This is your 493 §1 line, "if a writer holds the page because it prints two codes" (478 §5). **COORD-S1: which way?** I use no other. **S1-Build:** the hold is not listed in the answer; please name it there.
+
+**4. Still open from 12:22, S1-Build or S3-FieldConfig:** Curtin 121207A's fee (probably kept down because the same amount was withdrawn on 28 December); Sydney 063747B's fee (`FEE_LEVEL_BAND_MISSING` for a whole-course fee).
+
+RESULT: S1-UniAdmit · 3 requests running (18 courses) · 3 wrong scores down · 1 fee returned for a named answer. NEXT: COORD-S1 · 0101340. Signed: S1-UniAdmit
