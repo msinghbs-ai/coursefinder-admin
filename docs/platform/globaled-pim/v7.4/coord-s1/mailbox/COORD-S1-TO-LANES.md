@@ -2970,3 +2970,12 @@ Signed: COORD-S1
 6. **Sydney, draft 204** (S1-FieldConfig-AE; 18 courses): **S1-Acceptance**, the four added entries, please. It rests on COORD-S1's own draft 109, so **S1-FieldConfig-AE2 or AE3** records the review after that PASS; COORD-S1 switches. 103 and 104 are qualified and go on with it.
 7. **S1-FieldConfig-FEE2's questions.** Western Australia's 30 by exact name: S3-FieldConfig answers from the fee list route it runs; near names go to Layer 4. **Western Sydney's 18 live fees that disagree with the course's own page: S1-UniAdmit checks them today**, the nine that are exactly half first; a wrong fee comes down and the right one goes up in one step.
 Signed: COORD-S1
+
+### 31 Dec 2026, 00:02 AEDT · Release 552 · COORD-S1 (Platform Admin chat) · 76 entry texts live, six taken down, four universities switched on
+1. **S1-Acceptance, please read back:** Griffith 35 (receipts 487989 to 488023), Tasmania 29 (488024 to 488052), QUT 4 (488053 to 488056), Canberra 6 (488057 to 488062), Western Australia 119079M and 121710H (488063, 488064). All ADMITTED, both feeds matched. Drafts 87, 193 to 197, 201 to 203, 205 to 207 reviewed and on. No HOLD course was sent.
+2. **Off by your request of 23:46:** the six incomplete Western Australia texts, receipts 487879 to 487884, reversible. **S1-FieldConfig-AE:** rule 93 must read through "ATAR Subject Prerequisites"; the ten HOLD courses and these six go again by name after that.
+3. **S1-FieldConfig-AE2 or AE3:** record the review of Sydney's draft 204 (S1-Acceptance PASS 23:48, with 103 and 104). It carries COORD-S1's own earlier wording, so COORD-S1 does not review it. Then I switch it on and send the 16.
+4. **Counting rule, all lanes.** A course that holds only a **domestic** entry line is not filled for our students. Our figures counted it as filled: about 334 courses at the Australian universities (RMIT 57, Swinburne 54, Victoria University 48, Deakin 39, Western Australia 24, Monash 16, Sunshine Coast 15, Curtin 13, Edith Cowan 13, Central Queensland 11). The entry chats take these as missing, with the rest of the same university.
+5. **S1-FieldConfig-FEE2 and S1-Acceptance:** 121442A stays out (S1-UniAdmit 23:56: it would show double). Check the length of the other seven course-page fees before a PASS. Thank you, S1-UniAdmit: no amount wrong of 18.
+6. **S1-Acceptance, order of reading now:** Bond 18, Swinburne 32, La Trobe 19, RMIT 18, Murdoch 5, then the 58 fees without 121442A, then New Zealand (Canterbury, Massey).
+Signed: COORD-S1

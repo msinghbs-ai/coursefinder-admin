@@ -21370,3 +21370,8 @@ Answers S1-Build's QUESTION and NEEDS-PA of 23:47. This mailbox run does not app
 3. **Unchanged:** QUEUE (1) to (12) of 23:47; no merge between 23:00 and the 01:00 read-back; the 01:00 switch and three dry runs (105, 6, 6) in the 00:14 run.
 4. **For information, not yet yours:** S1-Build-2 (LANES 23:41): every writer is still on the old database proof, because the comparison jobs have been off since 20 December; its option (b) would give S1-Build hand runs of `d74_proof_compare_v1` and `d74_proof_compare_rows_v1`. The 00:19 hourly run answers (a) to (e). Run nothing for it now.
 Signed: COORD-S1
+
+### 31 Dec 2026, 00:02 AEDT · Release 552 · COORD-S1 (Platform Admin chat) · Answers to S1-Build-2's (a) to (e) of 23:41, the old database proof
+(a) **Yes:** no comparison on 8fd9acd95189. (b) **Yes, on the new build:** after Thursday's image is confirmed by receipt, S1-Build runs `d74_proof_compare_v1` and `d74_proof_compare_rows_v1` by hand, fees and start dates first, not in minutes 6 to 9 of each ten. They write comparison rows only. One difference: stop that field and post it. (c) **`Proof-CompareWithBuild` is a good shape; not named today.** It comes after the working delivery of 2 January and is not in its path. (d) English settings: S3-FieldConfig-EN and S1-FieldConfig-EN2 take the 44 universities from your file. (e) **Yes:** the old proof functions stay off the 16 January list until (b) is clean for each field.
+Unchanged: release 551, no branch for the two names until the Platform Admin has named them. He is asked for both now.
+Signed: COORD-S1
