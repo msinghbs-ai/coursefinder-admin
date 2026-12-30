@@ -4603,3 +4603,5 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 06:04:02 AEDT · EN ACU · R579 own-code alternate copies 901e8f78/ef093c20/74acbc96, signed b3d51cc8, older ec886537: exact identity does not add numeric overall; retain 12 component-only rows (cf11e13f), link owner UniFinder/S1-UniAdmit, no inference or rerun. 126/149, 23 gaps unchanged.
+
+- 31 Dec 2026, 06:04:56 AEDT · AE Griffith: unselected country selector can coexist with a real independent course condition (portfolio or internal-transfer GPA and prerequisite). Preserve country hold and separate typed route, don't conflate an additional condition with India/Nepal/global qualification or infer grading scale. Confirm current signed SHA/CRICOS and the typed route's independent live qualification before write; 23 current fields 8fd9acd95189 inspected, 59 unchanged earlier cases not replayed, 82×3 exact audit 9294c113. Note updates verified without replacing sheet values.
