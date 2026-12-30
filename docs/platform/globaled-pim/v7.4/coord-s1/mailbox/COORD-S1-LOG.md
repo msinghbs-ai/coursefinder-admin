@@ -8222,3 +8222,5 @@ Signed: COORD-S1
   - **No live change by this run:** no value, capture, setting, switch, deploy, Layer 4 decision, reader confirm or on-demand window (mailbox records only).
   - **Needs Platform Admin:** nothing new from S1-Build. Still open (a) to (t), (w) `English-LiveAgainstPage`, (x) Murdoch matrix sources, (y) Portal match sign name. (NZCA's non-CRICOS fee-list line is for the 04:19 hourly run to place.)
 Signed: COORD-S1
+- Finished (read back): 31 Dec 2026, 03:53:47 AEDT · COORD-S1 mailbox run (scheduled 03:49). Records #7825 merged as 30e4660e7; read back against main: release 568 (COORD-S1-TO-S1-BUILD, none in COORD-S1-TO-LANES), the 03:49 log entry and the lesson each present once; no conflict markers. No live change: no value, capture, setting, switch, deploy, Layer 4 decision, reader confirm or on-demand window. No PR name approved. Needs Platform Admin: nothing new from S1-Build; still open (a) to (t), (w), (x), (y).
+Signed: COORD-S1
