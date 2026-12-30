@@ -4145,3 +4145,5 @@ Signed: COORD-S1
 Victoria University 118572F (fees): compare the PDF’s positioned international 2027 note and the target table’s own `Fee per sem` header before applying a document rule. Signed PDF 88fd8e0a / job 2bb404b9 puts the note in the opposite column below the first row, while fcf9d651 puts it before the row in text order. Dry run 1328398 refused audience/year. Check the one-code VET switch and schedule parser amount floor independently of the D74 diploma semester band.
 
 Deakin 006262G: different PhD disciplines can legitimately publish different fees. Follow the singleton CRICOS through signed evidence 85d1bdfc to canonical fee 6cabaaa9 and receipt 27506dde, then read back the exact year and basis on both v3 feeds.
+
+- 30 Dec 2026, 16:52:39 AEDT · ACU / 2027 intakes · Check that the month printed on the course page matches the calendar start month. Preserve the university’s month label when a day cannot be proved, and trace any live date back to its exact course quote. v47 same-copy jobs 34a5017c / 85c49a4c; retained rows trace to calendar 852204a5.
