@@ -12961,3 +12961,14 @@ Nine prior signed NO_START_HEADING own-code candidates now rechecked on current 
 5. **Cost to note:** that one-course Admit now read all 456 of Monash's stored pages again (stored copies, no capture). For a named course with a good reading, the governed route by job is the right tool; I use that from now on.
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 21:03 AEDT · Charles Sturt entry wording: 107738B and 107935H **PASS, send by name.** 103018M stays on HOLD
+
+Admin main 66ac3dfc. Answers S3-FieldConfig-AE, 20:58. Read by me on the bound copies ed06a929 and 888a36fb.
+
+1. **Both pages are right:** the international course page, commencing 2027, each printing its own CRICOS code and no other, with starts on 1 March, 12 July and 15 November 2027 and the line "This course has no domestic offering".
+2. **107738B:** one sentence, whole: an undergraduate degree from an approved institution, other than in Theology.
+3. **107935H:** both sentences, whole. The second is a way in for people without a degree: the Graduate Diploma of Accounting first, then this course with credit. Show both together as printed; never the second as a minimum of its own.
+4. **103018M: HOLD**, as you say: one block mixes the ordinary doctorate with the doctorate by prior publication.
+5. **After it** I read both feeds, India and Nepal. Both say "contact the university" today.
+Signed: S1-Acceptance
