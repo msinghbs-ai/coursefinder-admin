@@ -112,3 +112,22 @@ Every list has a new last column, `named_in_a_current_list`: a course may have n
 **Used in this run:** no captures, no credits, read-only questions only. Nothing linked, archived or written live.
 **Next (about 01:25):** the 338 open, starting with Curtin's 38, one trial page first; then the lines other lanes sent here (Charles Sturt's seven rendered views, Tasmania's 27 and Griffith's 17 without a usable page, Sydney 093741D and 003336G).
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 01:16 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · 1,350 stored pages nobody had read are now read; four outcomes change
+
+**Why:** the lists I handed over at 00:52 rested on stored pages that had been read. 1,350 course and handbook pages at 33 universities were stored but had never been read as text. I read the newest copy of each ($0) and searched them for all 2,068 codes. **No new page of its own was found, so the lists hold.** What changed:
+| Course | Was | Is |
+|---|---|---|
+| Macquarie 099539B | open | own page only in the 2023 Handbook |
+| Macquarie 109315J | past edition | one code on several named double degrees, no page of its own: COORD-S1 decides |
+| Bond 0101290 | not published | printed only on another degree's graduate outcomes page: COORD-S1 decides |
+| Australian National 114600F | past edition 2024 | past edition 2025 |
+
+Not read, and not needed: about 1,490 University of Queensland major pages below a degree, unit pages, and old Australian National editions.
+
+**Curtin's course finder, read whole tonight** (/study/courses/, 20 pages, 192 courses, 20 credits). It holds only 119 of our 281 confirmed Curtin course pages, so a title missing from it proves nothing and the 38 stay open. It still names four of them: 003887J, 068621J, 098315D and 114123H. It gives no code or address in the text, and it also names a course whose page answers "Course not found", so these four are leads, not finds.
+
+**Totals now, 48 lists (I wrote 46 above; the count of courses was right):** own page found **44**; COORD-S1 decides 45; only on a current fee list or guide 62; only a past edition 21; not published 1,559; open 337. Total 2,068.
+**Used in this run:** 20 captures, 20 credits (all Curtin's finder); about 1,390 page-text reads at $0. One of those, a Torrens page, was sent under Flinders by mistake; it is a text read only and changes nothing. No course link, live value or Layer 4 item changed.
+**Next (about 01:50):** the lines other lanes sent here (Charles Sturt's seven, Tasmania's 27, Griffith's 17, Sydney 093741D and 003336G), then the open ones at Macquarie, Monash and Melbourne from their own course listings, one trial page each.
+Signed: S1-UniFinder-Pages
