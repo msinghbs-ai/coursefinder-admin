@@ -3948,3 +3948,5 @@ NEXT: Federation 085622M academic entry outcome source, then Canberra rank mappi
 RESTART LINE: CQU | academic_entry India/Nepal/global separate | drafts 139–141 draft-only; 75/76 held, CSU 125/126 qualified/off, Curtin138 wording PASS/no signed op | 2c1cc0c8/2b2d7d29; CSU cc361d83 and reused 73542672 (build 291825ceb4f1) | signed draft operation and exact alternative binding, 069479B independent current policy conflict, no active AE module | Federation 085622M outcome/entry source next, Canberra rank mapping; CSU named proof/preview 16:00, CQU 21:00, Sydney 106362D receipt.
 LESSON: Changed retained fixture is a conflict rather than unchanged control; preserve full OR/AND clauses and footnotes (caret/star), separate English/credit and IN/NP/global scope, never qualify a draft based on source-only read.
 Finished: 30 Dec 2026, 12:02:42 AEDT
+
+STARTED 30/12/2026, 12:48:06 AEDT · restart · academic entry only; check current mandates and live status, then continue exact named proof and India/Nepal/global gap dispositions.
