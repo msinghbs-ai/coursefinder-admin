@@ -4029,3 +4029,6 @@ Signed: COORD-S1
 - 30 Dec 2026, 11:40 AEDT · COORD-S1 · A plan line named after a family ("English family switched") can stand on nothing once a release has taken the family off the switch list. Change the plan line in the same run as the release that removes the family, so no hour is reported as met on work that does not exist.
 
 - 30 Dec 2026, 11:40 AEDT · COORD-S1 · Before running a governed step a lane asks for, read the live tables: the re-reads and the carry-forward were already running from the other session, and a second run would only have waited on its lock.
+
+- 30 Dec 2026, 11:37:56 AEDT · Central Queensland 3a812b78/3fca3641 and Swinburne positional results 4c383ce1/ce51d41e: an unparsed ruled-table verdict can coexist with all original placed words. Verify `pdfPages` and its signed hash separately. Raw positions preserve the audience title cells omitted by the plain-text rendering. The 17-registration matrix records source wording and follow-up proof, not a switch qualification.
+- 30 Dec 2026, 11:37:56 AEDT · Victoria 071137F 4705e93e and jobs 654e30c7/c2775a81: a fresh exact international capture can still print last year's fee. Compare its edition to the 2027 guide; preserve the printed billing period. Sydney 063747B and Curtin 121207A currently show CRICOS totals, which cannot be counted as a 2027 provider fee.
