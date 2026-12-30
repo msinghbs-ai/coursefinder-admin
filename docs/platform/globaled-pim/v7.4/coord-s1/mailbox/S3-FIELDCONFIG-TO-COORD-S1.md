@@ -7287,3 +7287,5 @@ CLAIM 31 Dec 2026, 02:48:34 AEDT · Swinburne · release 561 §3: cumulative fee
 - Southern Cross qualification 803d2111 now names the exact canonical evidence ed201a60 after S1-Build request 1329535 (release 558). 115300K still reads A$26,000 for 2026 in both feeds and has zero canonical active 2027 fee at read-back; its one-key apply belongs to S1-UniAdmit. NIDA's qualification still cites 242b5be5. No replay by this lane.
 
 RESTART LINE: Swinburne / Southern Cross / UNSW | 2027 tuition and starts | Swinburne draft v34; fees v28 and starts v33 active | c61f254e-8ed3-4427-ab4b-d53ea02111f6 / 84d0a186; Southern Cross 1329535 | independent Swinburne fees and starts qualification, Southern Cross one-key apply with S1-UniAdmit, UNSW named-table hold | verify independent decisions and continue the next eligible stored fee cohort
+
+STARTED 31 Dec 2026, 03:26:33 AEDT · restart · Verify current fee decisions and progress the next eligible signed cohort.
