@@ -4747,3 +4747,5 @@ CLAIM 30 Dec 2026, 11:54:16 AEDT · The University of Melbourne (UniMelb) · de6
 CLOSED 30 Dec 2026, 11:54:52 AEDT · Melbourne · English · gain 0 · 144 prior recorded reasons, 0 current selected signed results, no eligible new mapping; native L487/H15 and university record readback. Next Macquarie.
 
 CLAIM 30 Dec 2026, 11:55:05 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · English · S3-FieldConfig-EN · current build signed selected course evidence.
+
+CLOSED 30 Dec 2026, 11:56:24 AEDT · Macquarie University · English · gain 0 · 85 existing reasons; two current signed partial-table results, zero complete groups; prior EN-4 and scope hold remain. L12/H10, record updated. Next Torrens/UWA in gap order.
