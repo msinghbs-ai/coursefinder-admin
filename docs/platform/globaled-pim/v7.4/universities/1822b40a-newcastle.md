@@ -321,3 +321,13 @@ Separate scope outcomes: 641 exact course-scope rows in [crosswalk](../coord-s1/
 
 ## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
 v56 read again, job `fa30b97b`. **095151K, 095153G, 095155F are too low live: the admission text says listening and speaking 8.0.** 079931D, 102636D, 106657M print two different scores. Do not switch English on with v56. Record: `coord-s1/2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`.
+
+
+### 31 Dec 2026, 05:05:30 AEDT · EN correction, full signed text verification
+31 Dec 2026, 05:05:30 AEDT · Newcastle EN correction to 04:04 comparison. EN2 04:26 independently found P0: 095151K, 095153G, 095155F retained O7.5/all7 but own admission text expressly R/W7, L/S8. Same-hash signed page text 74962eb8 confirms all three; fields fa30b97b chose top panel. Also 079931D/102636D panel 6.5 each but lower text 7 each, 106657M panel O7/all6.5 lower text O7/all7, text feab4492. Earlier 32/32 sample was panel/proof agreement only, NOT full admission-text conflict review. English v56 must not be activated; independent correction owner EN2/S1-Acceptance, no writer/withdrawal/replay by this lane. Preserve exact candidate and other tests.
+095153G b1c940f4-38a3-49ac-9ba3-f798aeaae1ec SHA c4c9277b5731ffd08e36b4878a1a449fa36c12161617a1e3abab75a4b7cb7805 fields fa30b97b-5c51-423d-95b5-564a6801efd0 text 74962eb8-bdb6-4bc0-a1da-104377aa201b
+095151K bbf1dd78-b205-499f-9d64-3287faab691e SHA 5be888f577adc35bd541acdd9616ac7df0be42f3b7be3303deab8b436136bf5b fields fa30b97b-5c51-423d-95b5-564a6801efd0 text 74962eb8-bdb6-4bc0-a1da-104377aa201b
+102636D d43d2cfe-4ac5-428e-a576-578c24337918 SHA 88b6ef53ed295cab1b0b17b978461d23430eb132bf22ee62cd0bc9e81753d311 fields fa30b97b-5c51-423d-95b5-564a6801efd0 text feab4492-57e1-4c34-8aa9-72bbb9bf3313
+106657M e287c319-9ead-4041-8576-35020178d776 SHA 32358f1538e99e36b7bc55473f32bd37523ce8fc1f01f2a80b36298d627d1fbe fields fa30b97b-5c51-423d-95b5-564a6801efd0 text feab4492-57e1-4c34-8aa9-72bbb9bf3313
+079931D 5d6f5aed-f816-49c2-9b57-586f7f944c4a SHA e94b5a8d02b23d46226614949fe332bb138c9eba383099bf72889d9b23c13eca fields fa30b97b-5c51-423d-95b5-564a6801efd0 text feab4492-57e1-4c34-8aa9-72bbb9bf3313
+095155F 3ea72367-9292-49e2-bba4-517808b21050 SHA 614563d33d1ce2ac58f992d5466e29bfb174a28321e816247f63b0c467c49223 fields fa30b97b-5c51-423d-95b5-564a6801efd0 text 74962eb8-bdb6-4bc0-a1da-104377aa201b
