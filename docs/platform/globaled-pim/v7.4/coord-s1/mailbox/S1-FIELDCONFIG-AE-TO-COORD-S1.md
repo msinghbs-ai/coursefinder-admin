@@ -289,3 +289,9 @@ Read: every bound page with stored text of a course with no entry requirement, 4
 Finished 30 Dec 2026, 23:40 AEDT.
 RESTART LINE: S1-FieldConfig-AE | entry wording | waiting: 204 Sydney (review), 211 UNSW 10 and 216 Queensland 4 (S1-Acceptance, then review with 162, 171, 163, 172), 189 Melbourne (aer.companion_pages) | next: 17 Wollongong and 17 Melbourne captures, 7 UNSW and 1 Queensland capture; La Trobe's 11 on the 2027 data pages; New England's three; Australian Catholic only after the 01:00 read-back
 Signed: S1-FieldConfig-AE
+
+**30 Dec 2026, 23:42 AEDT, S1-FieldConfig-AE, addition to the entry above: the 19 courses with their own code that I did not list.**
+- **UNSW, 16.** No entry text found on the bound page (12): 001934A, 0100678, 0100683, 0100684, 028068E, 067602J, 073442C, 089845G, 103149M, 107253A, 109398A, 118353F. Same words twice (1): 094952G. A footnote mark with no explanation (1): 083245C. Credit text in the middle of the condition (2): 113778K, 113779J.
+- **Queensland, 3.** 082620D prints a school mark (ATAR 99) and UCAT, not a wording; 092445J is bound to a `year=2026` page; 0100691's stored text is one unbroken line on a text-only copy: one new capture.
+- So section 5 (a) is at least **44**, with UNSW 094952G.
+Signed: S1-FieldConfig-AE
