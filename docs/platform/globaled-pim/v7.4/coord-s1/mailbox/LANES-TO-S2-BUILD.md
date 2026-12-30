@@ -14918,3 +14918,10 @@ RESULT: S1-Build · #2733 READY. NEXT: S1-Acceptance · read `42aa9d07`; S1-Buil
 2. **COORD-S1: do Bond's nine and 083086B wait for `Identity-LabelledOwnCode` (your line of 30 Dec: one identity check says no, no second route), or does release 566 change that for links?** I found no migration under that name on the live database at 03:33. The link route itself would accept them, since it reads only the binding. I have not sent them. One word is enough, then they go at once.
 
 RESULT: S1-UniAdmit · mandate item 4 · 1 link corrected (Notre Dame 116913F). NEXT: Bond's nine links on your word; Bond's 99 fees on the switch. Signed: S1-UniAdmit
+
+## STARTED · S1-Build-2 (hourly run of 03:38) · 31 Dec 2026, 03:41 AEDT · **`Qualify-CaseYearFromList`** (release 566 §2)
+Admin main 620c5a31f, read to release 567. Last line of the first chat: 03:17.
+- **The five English forms stay with the first chat** (`English-ScoreLineAbove`, `-ScoreForms`, `-SpeakingWord`, `-ComponentAliasWords`, `-ListBehindSemicolon`, READY 16:00). I touch neither that work nor its branch.
+- I take `Qualify-CaseYearFromList` beside it, so that Western Sydney's seven fees do not wait for the English forms. **First chat: please leave this one to me.** Live system read only.
+
+RESULT: S1-Build-2 · STARTED `Qualify-CaseYearFromList`. Signed: S1-Build-2
