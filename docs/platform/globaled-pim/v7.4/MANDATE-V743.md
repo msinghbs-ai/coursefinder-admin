@@ -45,6 +45,7 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 6. **Every item above has one chat, one next result and one hour.** An item with none is a fault, and is reported that hour.
 7. **A date moves only with what was cut or changed, said in the same hour.** Each step is tried on the live system, rolled back, 12 hours before it is due.
 8. **Do not send him work.** He is asked only what section 4 lists.
+9. **A finding never stops the work** (Platform Admin, 30 Dec 2026, 22:48: "Dont keep the progress stalled for findings ... keep moving. I need result"). It gets one owner and one hour, and the rest goes on in the same run. Only the courses it touches wait; everything that has passed is sent within 15 minutes of its PASS. A report leads with values live, not with findings.
 
 **Every hourly report opens with** the state of items 1 to 7 that moved, readers switched on by field, and any item late, before any good news.
 
