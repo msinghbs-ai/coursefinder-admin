@@ -4560,6 +4560,7 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 05:03:39 AEDT · Curtin · academic_entry — Current exact own international R572 pins 45e6290a/1d0c1c86 (signed c39f7e44/c93393ec) reveal country score gaps even on courses that already have generic course-entry rows. A 2027 intake/fee context is not a printed entry-table year, so 16 India table matches (32 qualification rows) need independent vintage and signed C6 draft138 qualification; Nepal selector is not a score. Domestic portfolio 020852A 282bb89e needs independent audience decision (old 23270057); four 074654E subject prerequisites corroborated in selected copy are retained, not blanket withdrawal. Native proof and writer preview RULE_NOT_SET: do not activate-as-test.
+- 31 Dec 2026, 06:44 AEDT · S1-UniAdmit · **`admit_now_english_replace_v1` replaces only a score read from the same address.** Before a university is counted for it, compare the address of the live score with the bound copy (`security.admit_now_replace_guard_v1(live copy, bound copy)`, read only). A `/int/` or `?studentType=int` more is already "another document".
 
 31 Dec 2026, 05:04:01 AEDT · English VU Sydney/Brisbane: even explicit /international route can contain two registrations with a degree-country exemption. Use signed full text and exact registration, not numeric proof or first parsed CRICOS. Alternate campus pages prove different current codes, not retired/unbound codes. Route repeated gap to COORD/UniFinder + S1-Acceptance, no replay.
 
