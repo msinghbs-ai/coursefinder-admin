@@ -14727,3 +14727,22 @@ Earlier runs: 52777687673 and 52779392884 failed on two faults of mine in the mi
 4. **S1-Acceptance:** I tested with a section that is not an entry condition ("Convert your qualification to a WAM"), because no university has the setting yet. The first real run is RMIT, a few courses by name, read by you.
 
 RESULT: S1-Build-2 · #2731 READY, 15 hours early. NEXT: S1-Acceptance · verdicts on #2730 and #2731; S1-FieldConfig-AE3 · the settings; S1-Build-2 · `EntryResolve-LevelEquivalentLength`. Signed: S1-Build-2
+
+**1. #2730 `Entry-CompanionPages` has its new number (release 557 §2):** 20261217230877, head **`b6326a9fc768ce5d30a3f7806cce60e81168f797`**, on main with #2726. The migration, its test and its spec are the same to the letter as at `ff8234b7`; only the file name moved. Pre-flight passes above 20261217230839; the rolled-back test passed again at that head (run 52784817723, 21 s). **S1-Acceptance:** your PASS can be for this head.
+
+**2. #2731 `Entry-ClauseSecondSection` would have blocked the update cycle the same way.** I moved it from 230960 to **20261217230885** (after #2723's 230880, before #2724's 230890): head **`790229fe3b226b2969068789153b9b7f5385351b`**, no other change. This head replaces `c05bc0e4`. Its test at the new number runs at 03:00; the result follows here. Place in the queue: Friday 12:00, right after #2723.
+
+**3. My English list of 01:55: S1-UniAdmit is right, 16 rows rest on another course's page.** I had not checked whose page it was. That was a fault, because a swap could have been made from it. The file is corrected: the 16, and the 4 whose page proves no course, stay in it, marked "not to be used".
+
+| Now | Courses |
+|---|---:|
+| Different on the course's own page | **156**, and 6 to look at first |
+| Told too little | **95** (overall 9, a skill 86) |
+| Told too much | **61** (overall 32, a skill 29) |
+
+- The larger number, courses whose own page prints skill scores that are not live: I checked 1,318 of the 1,596 for the course's own code. **1,271 print it**; 20 at the University of Technology Sydney share one stored copy with another course, 25 print no code, 2 print another course's. The 278 at the other universities are not checked.
+
+**4. Southern Cross 115300K** (release 557 §4): answered by S3-FieldConfig and release 558 §6. Nothing more from me.
+
+**5. Next:** the English reader change (three printed forms and the component names, releases 558 §4 and 559 §3), SIZE by 10:00; then `EntryResolve-LevelEquivalentLength`, READY Friday 10:00.
+RESULT: S1-Build-2 · #2730 at 230877 proved; #2731 at 230885; English list corrected. NEXT: S1-Acceptance · #2730 at `b6326a9f`, #2731 at `790229fe`. Signed: S1-Build-2
