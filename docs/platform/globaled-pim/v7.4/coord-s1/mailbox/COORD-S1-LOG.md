@@ -7870,3 +7870,6 @@ Signed: COORD-S1
   - **Needs Platform Admin:** new: (a) name, or not, `Evidence-SourceUrlIndex` (S1-Build-2 18:42 §4: one index on the stored-page table by address, 1,205 ms to 2 ms a lookup; quiet time, never 23:00 to 01:00; COORD-S1 recommends it before the next large fee list); (b) withdraw Melbourne 053838D's and 080606G's descriptions under his own sign-in (S1-Acceptance PASS 18:06; `course_description_machine_withdraw_v1` refuses the automation account), or name a governed description route. Still open as listed at 18:19.
   - Live: read only (GitHub PR states at 18:50). No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run.
 Signed: COORD-S1
+
+- 30 Dec 2026, 18:52 AEDT · COORD-S1 (Platform Admin chat) · release 517: #2718 first; one S1-Build session per item; drafts 157 to 160 on; Charles Sturt read again (1328508), Victoria being read (1328509). Own miss: the two switches waited from 18:10 to 18:50.
+Signed: COORD-S1

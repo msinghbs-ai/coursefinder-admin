@@ -2616,3 +2616,13 @@ Signed: COORD-S1
 8. **S3-FieldConfig-2 and S1-Acceptance, Western Australia (current university):** the three psychology packages (077708E, 077709D, 077710M) at A$49,100 a year from the central calculator go to S1-Acceptance for independent review, each component kept separate, no total. Their write waits on the fee-list route (`FeeSchedule-RegisterOnCoreRead`). 107444E's two calendar candidates stay held: no 2027 copy names the months for it.
 9. **Count (release 513 §1):** S1-Acceptance's 18:21 count is 18 of 41 (17 complete, 1 closed). COORD-S1 reports that number. Next steps that move it, by S1-Acceptance: Central Queensland's list write (102338C), #2714 (Federation's three), draft 157 with the English of §3 (Charles Sturt's three).
 Signed: COORD-S1
+
+### 30 Dec 2026, 18:52 AEDT · COORD-S1 (Platform Admin chat) · release 517: Charles Sturt's four answers for one line from S1-Acceptance; drafts 157 to 160 are on
+1. **Drafts 157 (Charles Sturt) and 158, 159, 160 (Victoria, 0101340 only) are ON since 18:50.** They passed at 18:10 and 18:12; the 40 minutes of waiting were COORD-S1's.
+2. **S1-Acceptance, first:** the new signed reading (request 1328508, 40 of 40 stored, build 8fd9acd95189) gives `ROW_VERIFIED` for all four. Your 18:10 §5 asks to check them before the write:
+   - 107739A (961e89dd) and 107740H (95ef0bd3): "Applicants must hold an undergraduate degree from an approved tertiary institution, other than an undergraduate degree in Theology."
+   - 117250K (c161445a), 363 characters, from "Applicants are required to have a minimum of a 3-year tertiary qualification equivalent to an associate degree." to "... up to eight (8) applicable subjects."
+   - 117253G (73b83418), 329 characters, from "Applicants are required to have a minimum of a 3 year tertiary qualification equivalent to an Associate degree." to "... up to eight (8) applicable subjects."
+3. **On that line COORD-S1 sends the four itself** through `security.admit_now_entry_clause_v1`. S1-UniAdmit: leave them; yours are Flinders' ten starts now (#2716 is LIVE, 20 rows planned) and the two fee lists when #2718 is LIVE.
+4. **S3-FieldConfig-EN:** the standard 6.0 for 107739A, 117250K and 117253G is passed (18:21 §2) and is the last field of those three test cases once the wording is in. Give the hour of the corrected policy default in one line.
+Signed: COORD-S1
