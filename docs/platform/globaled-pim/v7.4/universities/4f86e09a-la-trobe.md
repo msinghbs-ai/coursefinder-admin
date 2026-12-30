@@ -652,3 +652,18 @@ Signed guide `8a8ef486` and text `18adae4c`: 6 exact active missing-fee keys amo
 - Flinders dry-run `1328590`: the same signed PDF proves 2027 and international commencement, but the document gives no explicit per-year or full-time-year label. Companion `5c612f24` calls course-page prices “estimated commencing year tuition fees” and defers to the approved schedule. That wording does not establish that the PDF’s rows qualify under the current annual registration. No relabelling or replay on that assumption.
 
 **Lesson.** At La Trobe, the line labelled “Annual tuition fee” explicitly says “full course duration” for four short awards. Use the printed full-course period, retain the amount, and require the exact award’s own signed source. A pending item with the same amount can cite a sibling.
+
+### 30 Dec 2026, 20:55:21 AEDT · Release 526 · La Trobe full-course fees, draft v36 held before qualification
+
+Cumulative mapping v36 saved full config from v35 (live intakes v35; live fee pointer v33, same fee settings as v35). Only fee pattern and fee period-by-label changed. Readers on build 8fd9acd95189. Scope remains exact, international and 2027.
+
+| Course | Evidence | Draft reading |
+|---|---|---:|
+| 079546B | 5e3647ba | A$24,500 full course |
+| 102426C | 38534527 | A$21,500 full course |
+| 106771J | 161e424f | A$24,500 full course |
+| 107148B | 4757c158 | A$24,500 full course |
+
+`e586af8c-49bf-439f-8e1b-288a5262e183` and `aed2a153-55aa-4c45-b989-25880595687c`: 14/14 read; 4 exact total and 4 matching retained annual 006277M 47,800 / 0100799 86,000 / 0101141 43,800 / 069561G 51,600; code, exact stored hash and target year checked on the four total rows. Negative 0100700 / 5030af07 has no amount on its handbook page; conflict c06e456a default copy of 079546B has no international identity or fee. No additional fee from the other stored controls. Signed source text `79d84fa2` and reused `4d31e02c`/`7eb917db`.
+
+Live portable proof on the four totals: AUD, 2027, quoted amount and international view pass; `basis_proved=false` and `period_allowed=false`. Provider rule drafts **181** (keep current `allowed_periods` plus `total`) and **182** (exact whole-course 60-point phrase) saved draft. The existing `security.d74_fee_level_reason_v2` also independently returned `FEE_LEVEL_BAND_MISSING` for all four. Keys `d74.fee_level.graduate_certificate.total.min` and `.max` return null. Existing band is platform-level. COORD-S1 disposition through existing setting and independent qualification route. 107148B's prior sibling-source Layer 4 item remains held; three earlier link proposals pending independent review. Coverage 143/238 fees, 173/238 links, unchanged in this lane. No take-on of the two annual MPhil fees in this draft.
