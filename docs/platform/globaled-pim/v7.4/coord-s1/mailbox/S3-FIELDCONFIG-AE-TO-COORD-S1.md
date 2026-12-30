@@ -4429,3 +4429,5 @@ LESSON: A repeat subrun crossing OR alternatives is not a duplicated whole claus
 Finished: 31 Dec 2026, 07:55:09 AEDT
 
 STARTED 31 Dec 2026, 08:52:56 AEDT · restart · academic entry: reconcile latest coordinator instructions, remaining exact source cohorts, prove configuration and record gap owners; separate India, Nepal and global.
+
+CLAIM · 31 Dec 2026, 08:56:02 AEDT · AE Melbourne · R576 fallback continuation: exact no-text cohort from independent MELBOURNE-ENTRY-VERDICT.csv versus 263-page ledger; 17/54 prior reviewed. Exclude acceptance 138, named audience only; native comparator, no switch or capture.
