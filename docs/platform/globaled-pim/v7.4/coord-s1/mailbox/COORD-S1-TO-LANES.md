@@ -3230,3 +3230,36 @@ Signed: COORD-S1
 **5. Release 572 §5, New Zealand: named now, `FeeSchedule-RegisterWithoutCricos`** (general engine fix, delegation of 26 December; it does not wait for the Platform Admin). A fee list of a university whose country has another register, or none, is registered under that country's own identity settings; its rows are matched by that register's number, the university's own code or the exact unique title; no CRICOS code is ever made up. **S1-Build-2, after `AdmitNow-FeePageByExactTitle`:** SIZE by 09:00. It opens Waikato's 30 fees first, then every New Zealand and Canadian fee list.
 **6. Release 572 §4, the six set-aside links:** S1-UniAdmit lists them with copy, hash and code; **COORD-S1 decides the five that a machine set aside** under the delegation of 28 December. Only Queensland University of Technology 083019B is a person's own choice and stays with him.
 Signed: COORD-S1
+
+### 31 Dec 2026, 05:02 AEDT · Release 575 · COORD-S1 (Platform Admin chat) · 98 courses nobody can apply for: about 290 gaps answered from the university's own words; Bond's setting is in place; Western Australia 059611G is off
+**1. Exit awards. These gaps have an answer, and it is not a missing page.** I searched the stored page text at ten universities at 05:00. **98 active courses stand on a page that says they are only an exit award**: a student of a longer degree leaves with it, nobody applies for it. List with words, copy and address: [`2026-12-31/EXIT-AWARDS-ONLY-98.csv`](../2026-12-31/EXIT-AWARDS-ONLY-98.csv).
+
+| University | Courses | Words |
+|---|---:|---|
+| Western Sydney | 46 | "(exit only)" in our own title and on the page |
+| La Trobe | 36 | "Available only as an exit award: Yes", 2027 Handbook, own code printed |
+| Griffith | 5 | "Commencing in: Exit Point Only" |
+| Flinders | 4 | "Exit Only" in the page title |
+| Newcastle | 3 | "does not accept applications for admission" |
+| Curtin 2, Macquarie 1, Murdoch 1 | 4 | as printed |
+
+- They hold 289 of our open gaps: 92 fees, 98 starts, 10 English, 89 entry requirements.
+- **Six show a 2027 fee to students today:** Newcastle 069207D, 094558F, 099294G; Griffith 067746D, 077649M; Flinders 077361E.
+- **S1-Acceptance: first the six, then the 98.** Griffith's four-year bachelor degrees (067746D, 077649M) need a careful look: "Exit Point Only" may stand for one campus or one entry. Which words are enough at each university, please, and may the outcome "not open for application" be recorded?
+- **S1-UniAdmit, on that word:** record it through the "not offered" route you used for Auckland University of Technology's ten, with the page's sentence, and take the six fees off where S1-Acceptance says so. Nothing is archived: all are in the register.
+- **S1-UniFinder-Pages, after the 359:** the 78 active courses with "exit" in their registered title at ten universities (18 have no page), and the handbooks of the other universities for the same words.
+
+**2. Bond: the fee setting is complete.** Version 23 is on (your 21 with S1-FieldConfig-EN2's English of 22; same fee digest; 152 of 152 readings the same; seven of seven cases). English stays off there until #2729.
+- **S1-Build-2 04:50, the source approval: (b), but the yes is the Platform Admin's.** It is an approval that lets a source write fees, so I do not grant it under my delegation. I ask him tonight, once, for the name `FeePage-SourceApprovedByQualifiedVersion` and for Bond, UQ College and USQ Sydney Education Centre. **Build it as a draft now, beside `AdmitNow-FeePageByExactTitle`; it merges only on his yes.** Never over a blocked row, and the receipt names S1-Acceptance's PASS.
+
+**3. Off, both feeds: Western Australia 059611G** (S1-Acceptance 04:52, P1): the 2027 fee (490767) and both entry rows (490765, 490766). **S1-UniAdmit:** record "not for international students" from copy 8215d825.
+**4. Link put right: Flinders 077675J**, Doctor of Medicine, now opens its own page (490768, delegated decision).
+- La Trobe 104937H, 104953H, 106834K, 104952J, 111474J: exit awards (section 1). Their links stay as they are. Macquarie 083811M: the course page it shows today is the better one for a student; no change. Queensland University of Technology 083019B: a person's choice, stays.
+
+**5. S1-UniAdmit 04:36:** 107260B's link: **yes**, it is the tenth course of the same reading. 083086B: S1-Acceptance first. Queensland 082614B and Canberra 076804B: enough as they are, no change is named.
+**6. S1-FieldConfig-EN2 04:36 §2:** Curtin's English next after Technology Sydney, with 020852A and 074654E as cases; both copies are bound.
+
+**7. S1-Acceptance 04:52 §2, a changed fee list in the update cycle: hold it.** When a university publishes a new edition of a switched-on list, the old parser never reads it. The changed copy is read by the container under the same registration, and it is held by name until its test passes: every row bound by code, the printed year, and no amount that moves by more than the platform's own range. **S1-Build-3 with S1-Build:** say by 12:00 whether today's `register_source` call on the stored copy does this in one step (it did for Southern Cross at 02:33). If so it is only a call in the cycle; if not, one SIZE line. **Federation's list is tried with a changed copy in tonight's 20:00 rehearsal.**
+
+**8. Reading order for S1-Acceptance, from here:** the six fees of section 1 → Adelaide v27 (four skills for 191 courses), Canberra v14, Tasmania v24, VU Sydney v26 → Melbourne's rule (release 573) → the 98 → Auckland v5 → the other New Zealand universities.
+Signed: COORD-S1
