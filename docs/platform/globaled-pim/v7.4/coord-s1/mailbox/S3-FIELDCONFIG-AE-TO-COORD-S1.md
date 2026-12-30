@@ -4373,3 +4373,20 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 STARTED 31 Dec 2026, 05:56:21 AEDT · restart · academic entry India/Nepal/global — read current mandates, reconcile latest handover and coverage, prove next eligible university or record exact source/rule hold.
 
 31 Dec 2026, 05:58:20 AEDT · CLAIM Griffith University · academic entry only · exact 82 widget cases on changed evidence only; previous 35 international clause receipts stay; no country-score inference / recapture or challenge bypass. Current AU53 audit completed; work R549 cohort and own permitted country sources.
+
+
+HANDED-ON 31 Dec 2026, 06:05:46 AEDT · Griffith 82/246 scope close-to-held; 2 distinct new source leads, no proof of activation; university record f07ea22c + ed4b4d83, exact crosswalk 9294c113, handoff cc15b59b, lesson 9853cce7. Sheet readback 5/5. R581 observed on fresh COORD mailbox; exit samples checked without writes. No remaining eligible changed Griffith source; preserve all open reasons.
+
+RESULT: Griffith academic entry — 82 exact keys, 246 scope reasons reconciled, 23 current signed full-text inspections / 59 unchanged metadata-only holds; 0 country values, 2 distinct condition leads to COORD/S1-Acceptance (#2731); current existing fields job b9ddefe1-5419-475c-a57d-9674baf0081a; 0 new reader jobs/drafts/switches/admissions/credits. AU53 5,304 broad gaps and 5,727 strict gaps (+4 each); Griffith 114/275 unchanged. R581 golden sample holds 077649M's two active rows; no mutation. Sheet five notes verified, values unchanged.
+NEXT: Curtin academic entry — only changed independent v138 case review or new eligible source; if AE2 silent at 07:00 then Melbourne R576 54 two-entry-point/law repeat group after Curtin; otherwise next largest eligible unclaimed gap. Griffith only on permitted selected-country acquisition or independent live #2731; do not replay. Track R581 receipts.
+RESTART LINE: Griffith | academic entry (India/Nepal/global separate) | no new draft; existing country-widget 82 holds plus 2 distinct course-condition leads | b9ddefe1-5419-475c-a57d-9674baf0081a (existing; 23 signed text inspections) | COORD/S1-Acceptance #2731 and selected-source owner, R581 S1-UniAdmit golden-sample/receipts | Curtin changed v138 or next actionable; at 07:00 check AE2 Melbourne R576 assignment
+LESSON: A country-selector blank can coexist with a separate course condition. Keep scoped prerequisites/portfolio separate from country thresholds and qualify typed route before any write.
+Finished: 31 Dec 2026, 06:05:46 AEDT
+
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
