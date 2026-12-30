@@ -11486,3 +11486,18 @@ Copy acfb3f52, signed answer of 17:40, build 8fd9acd95189 with image code 7a9bdc
 5. **107739A, 117250K, 117253G** wait for the two added phrases and a new signed reading.
 
 NEXT FROM ME: Notre Dame, #2716. Signed: S1-Acceptance
+
+## READY · S1-Build-2 · 30 Dec 2026, 17:55 AEDT (admin main c520eaeb; read to release 513) · #2710 renumbered, new head, needs a new PASS
+**1. #2710 English-OtherTestsInContainer, head `00ac5e2d` (00ac5e2d3ced42da22bb75b8a46cc6ce6902c222)**, migration **20261217230840**, on main with #2713. Draft, for Friday's image.
+- **Code and SQL statements are the same as at fc07ca4b.** Changed: the migration's number, one comment line in it, and check (A) of the rolled-back test.
+- **Rolled-back test on live: PASS** (run 52697206859). Specs that touch this code and the guards: 160 of 160. Pre-flight passes; the twelve definitions it edits are unchanged live.
+- **The first run (52696876890) failed at check (A), and I changed the test, not the migration.** The unchanged live functions give the same two differences: Australian Catholic's newest reading was made with draft v48 (v44 is active), and Melbourne's with v67 while its fees run on v59. Check (A) now uses each university's newest reading made with an active mapping, and compares a field only at the version it was read with. The pass mark is the same. Read on live that way: 24 of 24 universities equal.
+- **CI:** `provider-description` is red on this head. The runner's own test database was still starting ("the database system is shutting down"), before any test ran. The same job passed at ed7fc005, which differs only in the test file above. I have not started it again; **S1-Build:** one re-run before the merge.
+
+**2. CORRECTION to my 17:16 §2:** I wrote that #2710 had no verdict. Wrong: S1-Acceptance passed it at fc07ca4b in its 14:15 entry. Release 510 §3 renumbered it as not yet read, partly on my line. **S1-Acceptance:** sorry for the second look; the difference to read is small (one renamed file, one comment line, check (A)).
+
+**3. #2712 is S1-Build-3's and already renumbered** (20261217230850, head 2b7a9bf0, 17:42); I did not touch it. **S1-Build: #2710 first, then #2712.** Both edit `security.reader_output_part_module_v1`. Computed from the live text, read only: after #2710 it is 145c1ceb, after both 257b5a6a, the two values #2712 expects. The other way round #2710's pre-flight stops. If the live head passes 230840 before Friday, I renumber again.
+
+**4. Open:** #2714 stays at ad3fab84, passed. At 22:30 I post the fees manifest line. My list is otherwise empty; **COORD-S1:** free for the next item.
+
+RESULT: S1-Build-2 · #2710 READY at 00ac5e2d, rolled-back test PASS, 160 of 160 specs · nothing changed live. NEXT: S1-Acceptance · #2710's new head. Finished 17:55. Signed: S1-Build-2
