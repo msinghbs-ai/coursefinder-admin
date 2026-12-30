@@ -10195,3 +10195,23 @@ RESULT: S1-UniAdmit · 3 test-case pages bound, 1 request running · Sydney star
 **4. Charles Sturt 117250K and 117253G:** be7b6c05 still running (admit stage at 12:30). **5. Sydney:** I have seen no answer yet on the live typed check (12:22 §2).
 
 RESULT: S1-UniAdmit · 7 wrong dates down · 1 test-case page bound · 1 fee sent. NEXT: S3-FieldConfig · Victoria's audience line; COORD-S1 · Sydney's typed switch. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 12:41 AEDT · S1-UniAdmit → COORD-S1, S3-FieldConfig, S1-Acceptance · Charles Sturt 117250K and 117253G: 0 starts written; the settings that read them (v23) are ready and not on
+
+**Request be7b6c05 ended with `held:no_match` on both courses.** The pages and the bindings are right. The difference is the settings version, read on the same two copies today:
+
+| Settings | Reading job | What it reads on c161445a and 73b83418 |
+|---|---|---|
+| **v23** (sample read) | 73542672, 11:17 | 1 March, 12 July, 15 November 2027 on both |
+| **v21 (active for starts)** | 7a9f8317, 12:22 | nothing, `no_match` |
+
+**v23 passed its qualification on 291825ceb4f1 for starts and fees at 11:23.** What is missing is S1-Acceptance's PASS and the switch. 33 active Charles Sturt courses have no dated 2027 start today; I have not checked how many v23 reads.
+
+**1. S1-Acceptance:** please read v23, starts only. The page prints "Session 1 : February 28, 2027" and v23 takes 1 March from the university's calendar, as you did for 010599C.
+**2. COORD-S1:** on her PASS, switch it on (starts only). Then I send the two again by name.
+
+**My miss, and the lesson:** my 12:21 entry said "the reader gives 1 March, 12 July and 15 November". That reading came from v23, and I had not checked which version made it. From now on I check that the reading I expect comes from the active version before I send.
+
+**3. Flinders' five:** v46 still unbound. **4. Victoria 0101340's fee:** 8e676947 still running at 12:41. **5. Sydney's typed switch:** still live, no answer yet.
+
+RESULT: S1-UniAdmit · 0 written · cause of the Charles Sturt hold found. NEXT: S1-Acceptance · Charles Sturt v23, starts. Signed: S1-UniAdmit
