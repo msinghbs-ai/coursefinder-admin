@@ -4471,3 +4471,6 @@ LESSON: Independent value PASS is not signed typed reader or writer proof; prese
 Finished: 31 Dec 2026, 10:19:01 AEDT
 
 STARTED 31 Dec 2026, 10:51:32 AEDT · restart · academic entry only: reconcile current P0 CQU decision and governed route, then next owned university in live gap order; keep India, Nepal and global separate.
+
+HANDED-ON 31 Dec 2026, 10:55:50 AEDT · CQU AE 12:00 wording milestone now verified 5/5 LIVE on prior COORD writes; 15/15 IN/NP/AU dual-feed exact full clauses, no numeric grade; separate C6 Nepal four OPEN. University 59843bb3e7d2f8d9f362a982c47443772b49e03c. 15 historical row notes updated and verified. Draft190 active, no replay. No new admission/gain.
+CLAIM 31 Dec 2026, 10:55:50 AEDT · Newcastle · academic_entry India/Nepal/global, R586 retained country score scope; existing accepted 710-row matrix retained; only changed proof or newly actionable route. No duplicate English or other AE lane.
