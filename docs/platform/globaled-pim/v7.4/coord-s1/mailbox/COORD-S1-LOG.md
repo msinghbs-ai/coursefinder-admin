@@ -8001,3 +8001,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 21:53:17 AEDT · COORD-S1 mailbox run (scheduled 21:49). Records #7554 merged as 3d1544c3e; read back against main: release 535, the 21:49 log entry and the lesson entry each present once, no conflict markers. No live change, deploy, setting, switch or Layer 4 decision. Needs Platform Admin: new (h) `Awards-ForStudentCountry` and (i) item 136 `d74.proof_provider_types`; still open as in the 21:49 entry.
 Signed: COORD-S1
+
+- **30 Dec 2026, 22:00 AEDT · COORD-S1 (Platform Admin chat, 21:55 hourly) · release 536.** 32 entry requirements live (Wollongong 29, Torrens 2, Central Queensland 1). Drafts 107, 108, 190 on. Seven old copies closed. Monash v34 refused, bound to the older build. 27 of 41 (S1-Acceptance 21:36), 083578D waiting. **Lesson:** a re-run on the new reader is not a new qualification; ask the switch, rolled back, before telling anyone a version is ready.
