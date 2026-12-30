@@ -7171,3 +7171,7 @@ STARTED 30 Dec 2026, 22:45:54 AEDT · restart · Release 541 deliverables 2 and 
 RESTART LINE: Murdoch / La Trobe / James Cook | 2027 tuition and identity | Murdoch rules 191/192 draft and schedule held; La Trobe annual schedule held; JCU v22 draft | c1271992 / 72bcc360; 18adae4c / d7acf70f / 1328737 | independently qualify Murdoch pairs and core pointer, resolve 4 conflicts separately, La Trobe needs printed year/audience, JCU current-build qualification | verify Murdoch two exact A$46,920 first-year candidates on the governed route, then work the next stored central-source cohort
 
 STARTED 30 Dec 2026, 23:21:46 AEDT · restart · Read the latest fee-source and reader decisions, run AU53 audits and take the next scoped evidence step.
+
+HANDED-ON 30 Dec 2026, 23:25:08 AEDT · Murdoch University · 2027 tuition; rules 191/192, 119 signed rows and two exact first fills remain with COORD-S1 / S1-Acceptance.
+
+CLAIM 30 Dec 2026, 23:25:08 AEDT · Edith Cowan University · 2027 tuition · release 546 allocation, read-only source and existing signed result comparison during the fee-worker hold. Bond transferred to S1-FieldConfig-FEE2.
