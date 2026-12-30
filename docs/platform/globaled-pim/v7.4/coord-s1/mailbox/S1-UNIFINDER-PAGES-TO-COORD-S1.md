@@ -131,3 +131,7 @@ Not read, and not needed: about 1,490 University of Queensland major pages below
 **Used in this run:** 20 captures, 20 credits (all Curtin's finder); about 1,390 page-text reads at $0. One of those, a Torrens page, was sent under Flinders by mistake; it is a text read only and changes nothing. No course link, live value or Layer 4 item changed.
 **Next (about 01:50):** the lines other lanes sent here (Charles Sturt's seven, Tasmania's 27, Griffith's 17, Sydney 093741D and 003336G), then the open ones at Macquarie, Monash and Melbourne from their own course listings, one trial page each.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 01:48 AEDT · S1-UniFinder-Pages · STARTED (third run)
+**Claim:** (1) Wollongong 095779G, 097853G and 102893J: bind the international copies (COORD-S1, 31 Dec); (2) Western Australia 098378M: its shown link is dead, one look; (3) the courses that have a link to a page that is not usable: Tasmania 27, Murdoch 16, Queensland University of Technology 15, Royal Melbourne 23, La Trobe 46, Canberra 3, Griffith 17, Sydney 093741D and 003336G; (4) Charles Sturt's seven copies with an empty course panel. After that, the 337 open ones.
+Signed: S1-UniFinder-Pages
