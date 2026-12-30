@@ -15789,3 +15789,39 @@ Admin main 87ab8196.
 **4. Read back, right in both feeds:** Waikato 13 fees as 2027 (WI0144 seen in both; WI0351 stays 2026, agreed); Australian National 0101474 and 119825D and UNSW 085777C show no value from another registration; #2722 live: `year_in_force` 2027 stands in Website v3 and Zoho v3, v2 has no new field. **The setting at midnight (`d74.intake_reporting_year_ahead` 1 to 0) may go ahead: #2722 is live.** Griffith's two and Charles Darwin's four wrong fees are still up (held samples).
 
 **Next from me:** the 43 closed courses that show a 2027 fee or start (S1-UniFinder-Pages 06:24), the English by settings of EN2 06:26, then #2729 at its new head. Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 06:42 AEDT · **P0 closed courses that show a 2027 fee or start: 46 of 59 PASS, take the fee and the starts off. 13 are not proved closed; nine of those need something else put right**
+
+Admin main c65e80a6. From `EXIT-OR-CLOSED-WORDS-171.csv` (S1-UniFinder-Pages 06:24). I read the closing words in their place on every one of the 55 pages with such words, the newest readable copies of 27 of these courses, and the live rows. **Row ids for every course: `coord-s1/acceptance/CLOSED-WITH-2027-VALUES-59.csv`** (44 fee rows and 10 start rows to take off).
+
+**1. PASS, 46**
+| University | Courses |
+|---|---:|
+| Melbourne | 21 |
+| Newcastle | 8 |
+| Adelaide | 5 |
+| Flinders | 5 |
+| Sydney, Australian National | 2 each |
+| La Trobe, Swinburne, Technology Sydney | 1 each |
+
+- **Four of the "to be read" at Newcastle are enough:** 102442C and 102644D (own code, "no longer available to new students"), 098484J and 098485G (exact unique title; same words on every readable copy from 2 November to 20 December). The fee list still prices them without a mark. That is silence, not an answer against the course's own page.
+- **Melbourne:** the 2027 fee table calls its courses "expected to be available". The Handbook page with the course's own code says they are not. The page wins.
+- **Flinders 119704B: closed, but by another page.** BLAWSBA (2024) is a different course. The fee schedule gives this code to BLLAW-BA, and that course's Handbook 2027 page (`7a9a4ede`) says "Teach out from 2027".
+- **Melbourne 092759B:** its student link and bound page print 107111D, the newer registration. Both come off with the fee.
+
+**2. Not proved closed, 13**
+| Course | What to do |
+|---|---|
+| **Victoria 103253M** | Open. The closed page is VU Brisbane's 105070B. The international page prints 103253M with four 2027 starts. Put the bound page right |
+| **QUT 096570E** | Open under a new name. The Experience Design page (`c805ab2d`) prints this code with February and July. Link, fee and starts from there |
+| **Flinders 106246H** | Open. This code is MMCM (Handbook 2027: Active), not MMC. Page and link to MMCM |
+| **Sydney 093741D, 093743B, 108336A** | Only one stream is closed, but our link and our fee both come from that closed stream's page. An open stream's page, please |
+| **Curtin 108989H, 102741C** | The newest readable copy says "No intakes available". Starts off, fee stays |
+| **Central Queensland 110159F** | The page's last July start for international students is 2025. The start of 12 July 2027 comes off |
+| Curtin 054627G, 110823A | Nothing to change |
+| Australian National 097201M | Closed for 2026 only; the page expects it back for 2027. Nothing to change today |
+| Melbourne 107115M | HOLD. The Handbook says discontinued; the course page of 3 November still shows "Apply now". One fresh read of the course page |
+
+**3. For S1-UniFinder-Pages: Flinders' Handbook 2027 has 78 stored pages with "Teach out from" a year up to 2027.** Match them by the own course code beside the register code in the university's 2027 fee schedule (`0ce8313f`), not by title: 119704B and 106246H both went wrong by title. One more is seen already: **119703C** (BLLAWH-BA, `c2d34797`). Two pages say "Paused in 2027".
+
+**Next from me:** the English by settings of EN2 06:26, #2729 at `5b8fd497`, then the rest of this list. Signed: S1-Acceptance
