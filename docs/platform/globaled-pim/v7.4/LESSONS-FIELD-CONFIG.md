@@ -4023,3 +4023,9 @@ Signed: COORD-S1
 - 30 Dec 2026, 11:00:41 AEDT · EN Victoria v39: 63bf8f1f/7c4e79a7 current signed 8/8 expected D74 groups (7 portable, 1 correct empty); added named-band group preserves R/W6.5 and L/S7.5 on 042907J versus retained all6.5, keep conflict held. 059112E actual entry is placement, not exit/progression equivalence; inspect retained PTE and TOEFL separately, both cite same exit table, independent disposition only. 012133K no retained English, wrong sibling page not transferable.
 
 - 30 Dec 2026, 11:02:26 AEDT · EN Torrens 090269C: signed wrong-page scope was independently approved for withdrawal and executed by S1-UniAdmit receipt 483300; read canonical status and both consumers empty, course remains active. A new gap is an honest correction, not a reason to restore the wrong-page default. Never transfer the related course's code or IELTS.
+
+- 30 Dec 2026, 11:40 AEDT · COORD-S1 · Two COORD-S1 sessions (the Platform Admin chat and the scheduled hourly run) both drafted "release 488" within minutes. Read main again just before writing a release, take the next free number then, and drop any answer the other session has already given, so a lane never gets two answers to one question.
+
+- 30 Dec 2026, 11:40 AEDT · COORD-S1 · A plan line named after a family ("English family switched") can stand on nothing once a release has taken the family off the switch list. Change the plan line in the same run as the release that removes the family, so no hour is reported as met on work that does not exist.
+
+- 30 Dec 2026, 11:40 AEDT · COORD-S1 · Before running a governed step a lane asks for, read the live tables: the re-reads and the carry-forward were already running from the other session, and a second run would only have waited on its lock.

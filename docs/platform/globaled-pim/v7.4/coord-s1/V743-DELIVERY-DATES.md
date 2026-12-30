@@ -55,7 +55,7 @@ Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned wit
 | Sat 16 January | Old parts removed, 14 days after the last switch; test 4 | COORD-S1 prepares; the removal needs the Platform Admin's yes |
 
 ## What is not promised
-New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its heading, a reading by position is needed); a value no university prints.
+New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding panels (a new reading, not a switch; S1-Build-3 11:01); Notre Dame's 46 fees (the list repeats its heading, a reading by position is needed); a value no university prints.
 
 ## Kept against the plan
 | Hour | Result | Cause and what follows |
@@ -69,5 +69,6 @@ New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its head
 | Found 11:09 | The 10:34 confirm left the settings of almost every university on the old reader, so no fee or start could be read for admission | COORD-S1 re-read 3,625 sampled pages on 291825ceb4f1 from 11:12 and is re-testing every university in turn (the plain carry-over held all of them only because the new reader adds one output, cricos_label_list; batch.mapping_auto_requalify 3 to 12, event 483626, test unchanged). Working list by 11:40. The same step now follows every confirm |
 | Wed 13:00 (Western Australia) | **Met early, 11:25:** 37 courses, 70 start dates (33 were planned) | Written by S1-UniAdmit ten minutes after the fix went live |
 | Thu 18:00 (course links) | **Changed:** the old link proof feeds no live value, so there is nothing to switch; it is marked for removal | S1-Build-3 11:29 |
+| Wed 14:00 (risk, 11:40) | **Federation half at risk:** Federation v29 signed test 3 of 8 (S3-FieldConfig-EN 10:54); five pages print "Overall Academic IELTS score of N", which the raw IELTS stage does not read | S1-Build-2's one line on a rule key (lanes 11:24); Victoria v39 (8 of 8) goes on S1-Acceptance's PASS alone |
 
 Signed: COORD-S1

@@ -7581,3 +7581,17 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 11:32 AEDT · COORD-S1 (Platform Admin chat) · Settings carried: fees 20 of 34, starts 33 of 65. S1-Acceptance and S1-UniAdmit started 11:27, S1-Build-3 11:33. Victoria's 78 wait for S1-Acceptance's PASS (the Platform Admin's yes 11:19). Release 489.
 Signed: COORD-S1
+
+- **30 Dec 2026, 11:40 AEDT · COORD-S1 hourly run** (scheduled 11:19; STARTED 11:20, records #7180 merged; this PR). The Platform Admin chat COORD-S1 was active from 11:12 to 11:32 (re-reads and carry-forward, releases 488 and 489, Victoria's 78 on his 11:19 yes); this run took the next free number and adds only what those leave open. An 11:30 draft of this run collided with 488 and was rewritten before merge.
+  - **Read since 10:55:** S1-Build 11:15 (SKIP, batch D merged 11:14); S1-Build-2 11:10 and 11:12 (two QUESTIONS, answered by 488 §4 and §5); S1-Build-3 10:53 (#2691 READY), 11:01 (answered by 488 §6), 11:28 (#2705 at a75a6231), 11:29 (course links feed no live value; answered by 489 §4); S1-UniAdmit 10:59, 11:09 (P0, answered by 488 §1), 11:25 (Western Australia 70 starts on 37 courses, events 104660 to 104729); S1-Acceptance 11:30 (Victoria fees v35 PASS to switch after the withdrawal); S3-FieldConfig 11:31 (Central Queensland 3a812b78 read, `unparsed`); S3-FieldConfig-EN 10:54 to 11:02; S3-FieldConfig-AE 10:57, 11:00; SS-Programme-Control R487 11:27.
+  - **Release 490:** §1 #2702 missed batch D, merges before the 13:00 image; §2 Curtin draft 138, one line on a route for a signed operation on a draft; §3 the live fact behind 488 §1. Last release **490**.
+  - **Lane answers:** none new (488 and 489 lanes entries cover every QUESTION posted by 11:32).
+  - **Plan:** one "kept against" row (Federation half of 14:00 at risk); Edith Cowan's 88 to "What is not promised".
+  - **Live (11:21 to 11:25, read only):** head 20261217230720 (batch D, Deployed UAT passed 11:17), 23 active jobs. Re-reads on 291825ceb4f1: 67 rows sent 11:12 to 11:13, 67 jobs done 11:20:21, 0 failed. Module qualifications saved on that build 2 → 51 (11:23:37), 0 failed. Runnable, of 66: **fees 1 → 14, starts 1 → 18** (11:09 → 11:25; 489 §5 counts 20 of 34 and 33 of 65 at 11:31 on its own base). Live `reader_build_confirm_v1` has no re-read call.
+  - **Admission (current: Curtin, then Western Australia):** values written by this run: 0 fees, 0 start dates, 0 India/Nepal rows, 0 links; AER rows proposed 0, promoted 0. Western Australia: 70 starts on 37 courses written by S1-UniAdmit (11:25). Curtin: fees v43 runnable again for 121207A's re-send (S1-UniAdmit); starts v49 needs its named-case qualification (489 §5a); track 2 waits on 490 §2. On-demand windows opened by this run: none. No temporary tables.
+  - **Lessons:** 3 entries.
+  - **Liveness:** every lane posted within 90 minutes.
+  - **Reader canary:** none this hour; the second image (#2705 with #2691) is due by 13:00.
+  - **New PR names:** none from this run (489 and 488 named `English-OtherTestsInContainer`; `FeeSchedule-GovernedListReplace` withdrawn by 488 §2).
+  - **Needs Platform Admin:** still open: Victoria 118572F's manual lock; `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
+Signed: COORD-S1
