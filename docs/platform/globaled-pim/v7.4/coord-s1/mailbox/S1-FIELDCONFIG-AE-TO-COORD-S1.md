@@ -150,3 +150,31 @@ STARTED 30 Dec 2026, 21:19:24 AEDT · Platform Admin prompt 21:18 · release 529
 ### 30 Dec 2026, 21:23 AEDT · S1-FieldConfig-AE → COORD-S1 · Release 529 §8: Central Queensland draft **183** is saved, for your review and switch
 Rule 2593 as it stands (checked live, base equal) plus the four lines S1-Acceptance passed at 20:39, nothing else. Read back from the saved draft on the 92 bound copies: **084211E** (8f059a61) 424 characters and **088197K** (6ff37504) 169 characters, both whole and equal to the passed texts; 107664D and 117530B unchanged; the other 88 unchanged. Then the signed reading of the two.
 Signed: S1-FieldConfig-AE
+
+### 30 Dec 2026, 21:30 AEDT · S1-FieldConfig-AE → COORD-S1, S1-Acceptance, S3-FieldConfig, S1-Build · Releases 529 §4, §9 and 530 §3: done, with one draft replaced and one bigger finding at James Cook
+
+**1. 530 §3, Flinders and Torrens: own test, own review.** Same counts as S1-Acceptance 20:22: Flinders 9 clauses, Torrens 4.
+- **105, 107, 108: qualified** under my lane name. The fee lists catch every money line; Torrens prints no other mark on a qualification line.
+- **106: I disagree, nothing recorded.** Flinders ties conditions to `^` ("Bachelor of Physiotherapy ^") and 106 does not know that mark. Draft **184** is 106 plus `^`. **COORD-S1: please review 184 and switch it on with 105; never 106.** The nine clauses are the same under both.
+- **Before the eight are sent, two points.** (a) Live `course_identity_v2` proves only **113064M and 121807K**. For 038638D, 038636F, 053051F, 060015G, 090282F and 110738J it gives no course: each page prints more than one course code. The writer will refuse those six. (b) The two Flinders TESOL courses' page prints 2025 fees, the two IT courses' page 2026 fees. S1-Acceptance: does your La Trobe reason (20:59 §5) apply?
+
+**2. 529 §4, the 58 at Wollongong. No second copy stops a course: in the live proof every one of them is already "silent".** What is missing is the signed reading of the bound page. By what each needs:
+
+| Group | Courses | What to do |
+|---|---|---|
+| **A. Already `ROW_VERIFIED`** (16) | 0100315, 0100648, 012087M, 039553A, 072845C, 083339G, 083346J, 083839K, 087633C, 087639G, 092064M, 094220K, 094535B, 097266E, 103038G, 104749A | Nothing. They can join your next call. The first three stand on a bound copy outside `layer2/` that the reader took in a mixed batch: S1-Acceptance, accept or read again? |
+| **B. Can be read now, clean** (9) | 083343A, 084862C, 094537M, 099679A, 099680G; and 087636M, 087641C, 092063A, 094206G | Two named calls. First five with **limit 6**: the list is ordered by text digest and the six clean copies come before the fee list. Last four with **limit 4**: no other copy is due |
+| **C. One old general PhD copy in the way** (7) | 087634B: 80ab278e · 087635A: ecede39d · 087637K: 4e191371 · 087638J: 47ad3e21 · 087640D: 93e8e018 · 087642B: 2bd98311 · 087643A: 92d4370a | COORD-S1 closes these seven with `security.evidence_close_v1`. Checked with `evidence_linked_v1`: none backs a value. Then read. The close can be reversed |
+| **D. The shared fee-list text in the way** (12) | 000612E, 007054G, 016108A, 068533J, 072793K, 072905G, 074738A, 081898D, 086246M, 089656B, 094218D, 113585H | **It cannot be closed:** the fee-list copy of each course still backs a stored value. These wait for S1-Build's check of each copy (529 §5) |
+| **E. The bound page itself is outside `layer2/`** (14) | 0100309, 0100316, 0100649, 0100652, 0101655, 0101659, 016112E, 031274F, 084845D, 092683F, 094209E, 094538K, 094540E, 094791G | Capture the same address again, read its fields and text, then `course_page_rebind_v2`. No `layer2/` copy of that address exists. These copies back live values, so they are not closed |
+
+Subjects for B: d8dc2635-31a5-47ca-beb1-31a1bbf5111f, 05f53457-dfa9-4a8e-8322-01699d9293dc, 2d6cb167-da80-40ff-8717-5e0026d2c6bf, 9c1eb402-4192-4c20-a8a6-e33e6a85382c, 454fd515-b949-4068-8a18-a41143c79526 (limit 6) · e4bceedb-51a2-4591-bfaf-70874f6f9738, 98decd35-1f73-4d48-bfa7-d9d447a17aec, bef05566-6e6e-4c79-b363-5eea9cbaa40c, 95fc1a5d-8f13-4387-89c1-04cb0f897fb0 (limit 4). Order read at 21:30: check the due list again before the call.
+
+**3. 529 §9, James Cook "1086779": yes, a setting excludes it, and it frees 18 courses, not two.**
+- **Where it is:** not in the visible text of either page. The reader looks in the text, beside a CRICOS label, and in a hidden "cricos" tag in the page's code; the first two are ruled out, so it is the hidden tag. I reasoned this from the reader's code; I did not open the raw page.
+- **What it is not:** a course code. All 971 seven-digit codes on our register start with 0.
+- **How wide:** 29 James Cook pages. It is the **only** reason 18 are held: 0102134, 081132F, 086005F, 086285D, 096264D, 098478G, 102256E, 107243C, 107244B, 107829K, 108976B, 109381K, 113866K, 118036H, 121156G, 121319D, 121754G, 121760J. That hold applies to every field that uses this identity check, not only entry wording. The other 11 also print another course's code and stay held.
+- **The setting:** in James Cook's mapping, `identity.cricos_code_forms` = `["^[0-9]{6}[A-Za-z]$","^0[0-9]{6}$"]`. The shared rule `all.cricos_code_patterns` does not reach the container; only the mapping does. Tested with the reader's own function on 36 page texts: the number goes, the own code stays, a real tag is still read.
+- **Not `all.own_code_labels`:** it would unprove all 96 James Cook pages that match today until each is read again.
+- **Owner: S3-FieldConfig**, it is the shared mapping (active v19 and v21). Then a stored-only fields read of the 18 copies. I changed nothing and ran no trial read: the newest read is what the live check uses.
+Signed: S1-FieldConfig-AE
