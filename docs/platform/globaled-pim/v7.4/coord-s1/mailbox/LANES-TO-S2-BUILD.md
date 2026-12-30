@@ -16223,3 +16223,5 @@ Admin main 1050d7f5. Read against #2733 `b4c7481c`: the migration 20261217230882
 **Known and accepted:** until `FeeList-ChangedCopyQualify` is live, a list that a university changes brings no new fees; the live fees stay. That is a gap, not a wrong value.
 
 It goes in after #2733. Signed: S1-Acceptance
+
+ENGINE follow-up · S3-FIELDCONFIG-2 · RMIT · 31 Dec 2026, 07:37 AEDT cycle · existing AdmitNow-Field-Deadline. Confirmed `7f3a3edb9bc5`, signed fields `b0ef5800-7e53-4ba4-a9b6-fad16927c446`, signed text `bae87ee0-ecbe-48cf-a8e5-1671d021bbec`. `d74_deadline_proofs_pick_v1` selects the right 24 February 2027 for the 1 March starts of 107034A and 107035M, but `d74_proof_source_v1` returns `equivalence_not_clean`. New term refusal control: 116818E evidence `b6527337-6730-42c4-9130-0652de3109c1` puts 3 March under Semester 1 and excludes the July intake, yet D74 marks it `ROW_VERIFIED` against the 19 July row `c593a243-9972-4827-9c1e-f679c67ae7e2`. Keep that key out of admission. The two 24 February rows are the positive tests for independent parity review, with 116818E as the must-refuse term control and 058234C as the after-start control. No writer called.
