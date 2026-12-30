@@ -4501,3 +4501,7 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 03:52 AEDT · COORD-S1 · **When a merge queue is brought forward, re-place every READY PR whose migration number sits inside it before its PASS, not after.** #2733 was READY at 230853 (between the trio and #2720) with no PASS when release 565 moved the queue from 11:00 to 04:14. Naming a free number above the next PR in line (230872) at once means one PASS at the final head instead of two, and no PR is refused by the pre-flight later.
 Signed: COORD-S1
+
+
+31 Dec 2026, 03:59:57 AEDT · Excelsia English · 0101531 selected a1e8c49e / 9675ac31 matches sibling 104943K only, receipt 471586 remains reasoned gap; 113562D 36f63327 level entry and exit not one requirement. Reuse unchanged signed evidence and don't replay removed scores; current v5 remains draft.
+
