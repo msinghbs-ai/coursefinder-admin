@@ -70,3 +70,20 @@ Mandate items 3 and 4. 0 captures. Next, by size of gap at the Australian univer
 
 CLAIM · 31 Dec 2026, 00:05 AEDT · S1-FieldConfig-EN2 · **Victoria University** · English only.
 Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 00:08 AEDT · run of 30 Dec 2026, 23:12 · nothing live yet; six whole universities handed to S1-Acceptance.
+| University | Draft | Ready | Held | Refused | Live scores to check |
+|---|---|---|---|---|---|
+| UNSW | v33 | 21 | 0 | 198 | 1 |
+| Western Australia | v23 | 48 | 0 | 21 | 9 |
+| Flinders | v56 | 32 | 0 | 22 | 38 |
+| Adelaide | v26 | 4 | 0 | 26 | 0 |
+| Sydney | v51 | 27 | 3 | 19 | 82 |
+| Monash | v35 | 2 | 0 | 17 | 16 |
+| **Total** | | **134** | **3** | **303** | **146** |
+
+- **The way to live:** 12 of the 134 (Sydney, own pages) can go through Admit now after a PASS and the switch. Most of the rest wait for `AdmitNow-EnglishFromPolicy` (Friday 12:00).
+- **Bands missing on scored courses, read and listed:** Flinders 60, Adelaide 199, Monash 70. They wait for #2721.
+- **Open questions to COORD-S1:** Sydney's international view flag on 21 pages; `monashcollege.edu.au` as a Monash host; no rule key for "the score is on the line above the name".
+- **Next:** Victoria University (37 gaps; its record holds the reasons already found, so only a new source counts), then La Trobe, Queensland University of Technology, Swinburne, Federation, Wollongong. Next run booked for about 00:40.
+Signed: S1-FieldConfig-EN2
