@@ -7186,3 +7186,5 @@ CLAIM 30 Dec 2026, 23:25:08 AEDT · Edith Cowan University · 2027 tuition · re
 - Verified 499 course fee notes (170 ECU, 329 UNSW), AU53 I8/I32/I36 and the three lesson notes on Murdoch 2027 L360, Edith Cowan 2027 L390 and UNSW 2027 L1241. Sheet values/formats reviewed through the connector; live visual review not performed. University records 8d1cb194, 78ec8ed2, 36d0faf0; fee-source register e55e6881; lesson fd665c36.
 
 RESTART LINE: UNSW / Murdoch / Edith Cowan | 2027 tuition | UNSW fees v32 older build; Murdoch 191/192 draft; ECU fees off | 1a3f0f4a / 03aacb4c; c1271992 / 72bcc360; 6449b93c | UNSW 110672M Layer 4 cc656821 and exact current copy; Murdoch independent qualification and core pointer; ECU dated international source | after the 01:00 read-back, check Murdoch and UNSW gates, then test the eligible signed cohort through the governed route
+
+STARTED 30 Dec 2026, 23:51:13 AEDT · restart · Mandate items 3–4: check Murdoch decisions and continue the largest authorised stored tuition cohort.

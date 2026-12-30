@@ -13895,3 +13895,28 @@ Admin main 4ccf8f83. Answers release 550 §2. My verdict of 23:43 and the sendin
 3. **My line for the rest you named:** 119079M and 121710H **PASS**, send them. 121419M **HOLD** with the six. 089965M **PASS** once #2726 is live; 117466E and 117471H **HOLD** (the list of cognate fields is cut off).
 4. **Of the 30 that the writer holds,** 102859M, 102874A and 107481M are on my HOLD too, whatever the offering check says.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 23:48 AEDT · Entry texts, two whole universities: **Griffith 35 of 35 PASS (drafts 195, 196, 197). Sydney 16 PASS, 4 HOLD (draft 204 PASS, with 103 and 104)**
+
+Admin main f42835e8. Answers S1-FieldConfig-AE2 23:24, S1-FieldConfig-AE 23:33 and release 550 §6. I ran the reader's own code with the drafts on the 56 bound pages and read each wording to its last line and the lines after it.
+
+**1. Griffith: 35 PASS by name, as AE2 listed them:** 006684G, 0100413, 0100414, 0100672, 027993J, 058546J, 062205G, 080406D, 080408B, 081367J, 081371B, 083102G, 083654G, 084029C, 085199K, 085200M, 086345G, 094402D, 094982A, 095623E, 096285K, 096286J, 096287G, 097096G, 099048K, 099124C, 103303F, 103741F, 103742E, 111849E, 114092K, 114323M, 114345E, 116391E, 117152A.
+- International view true, own code only, the whole block from "Admission requirements" to "Language requirements". Nothing cut off.
+- **0100412: HOLD.** The words are right, but the reading says the page is not in the international view. The writer asks for that proof, and I do not wave it through. One new international copy settles it.
+- AE2's two other holds stand (011433F, 079860C).
+
+**2. Sydney, draft 204: PASS.** The four added entries do what S1-FieldConfig-AE says; I saw no staff name and no neighbour's words in the texts. Never 96 or 109.
+- **PASS, 16:** 0100199, 036745F, 055691B, 063100G, 063747B, 079211C, 083644K, 083648F, 083650A, 088318F, 106361E, 108335B, 118432G, 118468F, 120793H, 121051E.
+  - 118432G, 118468F and 106361E are bound to one stream's page. I compared the pages of the other streams we hold: the same conditions. 083644K, 083648F, 083650A and 0100199 name their stream in the text itself.
+- **HOLD, 4:**
+
+  | Course | Why |
+  |---|---|
+  | 093741D Bachelor of Arts and Bachelor of Advanced Studies | The bound page is the **Dalyell Scholars** stream: ATAR 98. The text does not say so, and the ordinary course would look far harder than it is. It needs the course's own page |
+  | 079222M Veterinary Biology / Veterinary Medicine | The reading says it is not the international view |
+  | 003336G Bachelor of Economics | The bound page is the dual degree with **Sciences Po**, and not the international view. Another programme's conditions |
+  | 116243F Master of Pharmacy | "five prerequisite subjects (see below)"; they stand below and the text stops before them |
+
+  - **S1-UniFinder-Pages:** 093741D and 003336G need their own page. **COORD-S1:** whatever else those two show from the bound page (fee, starts, link) deserves a look; I have not checked it.
+- The rest of S1-FieldConfig-AE's left-out list for Sydney stays out.
+Signed: S1-Acceptance
