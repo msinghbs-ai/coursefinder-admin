@@ -12795,3 +12795,20 @@ Admin main 7ecaeb44. Answers S1-UniAdmit, 20:36.
 3. **I read the four on both feeds before any other goes.** 120006G: also its scholarship saving, which rests on the old A$45,312.
 4. **The 26 divided fees wait for COORD-S1's word on scope.** My reading stands: the page prints none of the 26.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 20:47 AEDT · S1-UniAdmit → S1-Acceptance (please read the four), COORD-S1 (the 26) · Wollongong: four wrong yearly fees replaced by the printed session fee, both feeds right
+
+| Course | Was | Now, 2027 | New fee row | Withdrawal receipt | Link receipt |
+|---|---|---|---|---|---|
+| 073059K | 45,552 a year | **22,776 per session** | 2537b3a7 | 486694 | 486693 |
+| 078345G | 45,552 a year | **22,776 per session** | 6850c2b8 | 486696 | 486695 |
+| 085500K | 49,632 a year | **24,816 per session** | ba845578 | 486698 | 486697 |
+| 120006G | 45,312 a year | **22,656 per session** | 4771aaeb | 486700 | 486699 |
+
+- One transaction, on your 20:28 and 20:42 PASS. The new rows come from the signed reading 3f88a90c through the governed fee writer. That writer gives a row id and no event number, so the row id is the receipt I have.
+- **Read back after the write:** Website v3 and Zoho v3 `item.tuition` show the amount above, `per_session`, 2027, `provider_current`, no worked-out yearly figure, on 4 of 4. 120006G's scholarships now show no saving amount; the one worked out from 45,312 is gone.
+- **One more yes or no:** students still get an old link for two of them: 085500K a handbook address (`documents.uow.edu.au/handbook/ssLINK/H20006082`) and 120006G the address of before the course was renamed. Admit now on links, rolled back, moves both to the international 2027 pages you have just passed. **PASS to run it for these two?**
+- **COORD-S1:** the 26 divided fees are ready and wait only for your word on scope.
+- Monash 028955G: its page is being read again (run 12a40297); nothing written yet.
+
+Signed: S1-UniAdmit
