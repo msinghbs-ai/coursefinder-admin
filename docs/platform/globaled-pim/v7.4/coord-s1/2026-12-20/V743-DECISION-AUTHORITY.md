@@ -647,3 +647,10 @@ Signed: COORD-S1
 ## COORD-S1, 30 Dec 2026, 15:05 AEDT, general engine fixes named (Platform Admin, 26 December, item 2)
 **`Reader-InternationalViewBySuffix`** (Friday's image) and **`English-NoOverallScore`** (after it). No university, value or screen in either. Delegated link decision 484711 (Victoria 115012G, `replace`). Release 505.
 Signed: COORD-S1
+
+## Platform Admin, COORD-S1 chat, 30 Dec 2026, 15:51 AEDT
+His words, in answer to COORD-S1's 15:49 message: **"Dont wait for my answer record and keep moving with logical sense. If they are not jot avaiable what else we can use? Not available is fine."**
+1. **Approved: the entry outcome `not_available` on Website v3 and Zoho v3** (the question put to him: "Do you approve adding a 'not available' entry answer to the version 3 website and Zoho feeds?"). The frozen v2 surface is not touched. #2714 may merge once its code is read; the v3 developer guide names the new word in the same release.
+2. **"Dont wait for my answer":** the 15:49 message had listed three answers other chats were waiting for: S1-Acceptance posting its check results; S1-UniAdmit's re-test of 22 held sample pages at eight universities; S1-Build-UI merging its own records. COORD-S1 reads this as his go-ahead not to hold work for those three, and to decide by judgement.
+3. **What COORD-S1 does not read into it:** taking live values down in bulk, deleting anything, the frozen v2 website and Zoho API, removing old parts, a new reader build, spending beyond the plans, passwords and keys, and screens. Those still go to him by name. A step that a safety check refuses still stops.
+Recorded by COORD-S1, 30 Dec 2026, 15:52 AEDT.

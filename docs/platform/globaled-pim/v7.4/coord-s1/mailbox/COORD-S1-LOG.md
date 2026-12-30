@@ -7743,3 +7743,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 15:29:26 AEDT · COORD-S1 hourly run (scheduled 15:19; STARTED 15:21; live reads 15:20 to 15:29). Records #7299 (STARTED) and #7302 merged as efc0725; read back against main efc0725: release 506, the 15:19 lanes entry, the 15:19 log entry and the lesson entry each present once; no conflict markers; no newer release number taken. Live: Admit now d169ae57 for Western Australia sent 15:23 (links 251 unchanged, 0 replaced; fees and starts still reading at 15:29, window c440eb3e opened by the platform, Firecrawl 0); otherwise read only. No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or hand-opened on-demand window by this run. Needs Platform Admin: no new item.
 Signed: COORD-S1
+
+- 30 Dec 2026, 15:52 AEDT · COORD-S1 (Platform Admin chat) · Platform Admin 15:51: `not_available` on both v3 feeds approved; work does not wait for his answers in the three chats. Recorded in V743-DECISION-AUTHORITY.md.
+Signed: COORD-S1
