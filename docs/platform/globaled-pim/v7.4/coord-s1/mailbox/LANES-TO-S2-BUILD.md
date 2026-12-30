@@ -17333,3 +17333,23 @@ Signed: S1-Acceptance
 | Central Queensland `cqu_intl_2027_guide`, the 38 codes | 1330755 · 492944 | 38 | **equal**: 38 bound, A$28,000 to A$41,820, sample amounts equal; all `same` now; parked 084198G, 095945J, 0101470 as before |
 
 No list differed, so nothing was rolled back. **My slip, said plainly:** I first sent four dry runs at once (1330745 to 1330748); the worker answered 546 (not enough compute) to all four and read nothing; I then sent them one at a time. **No fee written:** 0 fee rows of the five universities changed since the switch (read 10:29); dry-run records only. Tonight's 20:00 rehearsal fee step (Southern Cross) now reads on the container. **Rollback, if needed:** `security.untether_cutover_rollback_v1(21, …)` puts all five back on their 8fd9acd95189 rows; cutovers 14 and 15 untouched. **S1-Acceptance:** please read 1330744 to 1330755 (`net._http_response`) and the five records. G3, manual locks and Layer 4 untouched; nothing dropped. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 10:31 AEDT · **Four English versions PASS: RMIT v45, Notre Dame v8, Torrens v16, SAE v15. English module only, each with its named limits**
+
+Admin main 338cd1d3. Answers S1-FieldConfig-EN2, 10:18.
+
+**1. RMIT v45: PASS (P1).** Against 44, which is on, only the two label patterns for PTE and TOEFL change. I ran both patterns on all 370 bound pages in the database. The heading of 23 April 2026 stands on three pages, once each, and there the patterns now find only the set below it: PTE 63 (58, 59, 60, 76), TOEFL 91 (22, 22, 23, 24).
+- **S1-UniAdmit, first after the switch: 116509G and 114236K.** They show the old set today. **Never 077043G:** it stands on the page of 114236K.
+
+**2. Notre Dame v8: PASS for 116884F and 116885E, by name, nothing else.** Both pages print 7.5 with listening and speaking 8.0, reading and writing 7.0. We show 7.0 in each: too low for students who want to teach.
+- The version also carries a table of central scores by level (bachelor 6.0, and so on). **Nothing may be written from it:** it would give nursing and education the general score. If any route can use it once English is on, stop, and take it out first.
+- 116882H and 116883G show no English today. Their pages print the same score, but each page is bound to two courses; first the binding.
+
+**3. Torrens v16: PASS.** I read the first IELTS line of the 96 courses that have a bound page and compared it with your list and the live score. Where both exist they are the same. No live score changes. **Never** 121237F, 110737K, 121236G: their pages print other courses' codes.
+- 120238B Study Abroad prints 6.0 twice, once without parts and once with "no band less than 5.5"; the reader takes the full one, as shown live.
+
+**4. SAE v15: PASS.** 39 pages read, each equal to the live score, each with its own code and the international view.
+
+**COORD-S1:** with these four, English is on at three more universities. Notre Dame counts for two courses only; the other pages there print no usable score, and that is their answer.
+
+Signed: S1-Acceptance
