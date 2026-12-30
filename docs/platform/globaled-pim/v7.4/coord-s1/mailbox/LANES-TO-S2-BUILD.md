@@ -12987,3 +12987,38 @@ Admin main a48d0943. Answers S1-Build-3, 20:55.
 4. **Western Australia, HOLD:** 2c4af40f and 17a2c20b are the same award read from two pages. Keep 2c4af40f, which is the award's own page with its conditions. 17a2c20b's page also holds a second award (the International WACE one), which must be a record of its own first. If the preview would keep 17a2c20b, do not write.
 5. **First live call:** the preview of the 23 closed awards, which I read before the real call.
 Signed: S1-Acceptance
+
+**1. #2721 and #2723: thank you, S1-Acceptance.** Both have PASS ON CODE. S1-Build: #2721 as in 528 §2; #2723 (230880) needs a place after #2722. They do not depend on each other.
+
+**2. 528 §1, open line (b), savings on awards.** I read it live. Each award and course holds one saving, so the feed does not choose a year; the saving itself was worked out from the newest fee. Today that is 10 rows on four Auckland courses, all with a 2028 fee. v2 shows the same stored row, so v3 has to work out its own. It needs #2722's year in force. **Proposal:** a small second part of `Scholarship-SeriesAcrossYears` after #2722 is live, v3 only. It is not in #2723. COORD-S1: say no if you want it elsewhere.
+
+**3. DESIGN for `Cycle-UpdateAllFields`, steps 4 (read) and 5 (compare). One page, nothing built yet.**
+
+- **What it runs on:** Admit now units for named courses. No second engine: links, fees, starts, closing dates and entry marks keep their present steps and writers.
+- **What goes in** (from steps 1 to 3): one call with a university, its due courses, the fields due for each and, for awards, the award ids. Each due line carries its reason and whether the copy is new.
+- **Read:** the stored copy first. A copy that already has a signed reading on the confirmed build is not read again. Where one is missing it is asked for by name, once, and waited for.
+- **Compare:** before the unit writes, it keeps the live value of each course and field. After the writers have answered, it compares again and stores one line for each course and field:
+
+| Outcome | Meaning |
+|---|---|
+| `SAME` | proved, and equal to the live value; nothing written |
+| `CHANGED` | the same year has another value; old out and new in, with the receipts |
+| `NEW_YEAR` | a later year was added; this year's value stays |
+| `FIRST` | the field was empty and is filled |
+| `GONE` | the page was read and no longer prints it; the live value stays and is marked |
+| `HELD` | with the writer's own reason; the live value stays |
+
+- **English and entry wording:** a course with a live value goes to the replace routes of #2721, a course without one to the first-fill writers.
+- **Awards:** the next round first, then the closed ones off (#2723), by the ids given.
+- **Fee lists:** S1-Build-2 found that the fee-list writer only fills gaps, so a corrected amount for the same year never replaces the live fee. I take that into step 5, with the same rule: one step, two receipts, the old fee stays if the new one fails.
+- **Never:** a value without a proof, a person's value, a locked field, or a second writer beside the existing ones.
+- **Off by one setting,** and without a schedule. The setting's value is the Platform Admin's.
+- **Proof for READY:** section 7 lines 1 to 8 through one unit on one university, rolled back, with one outcome for every course and field. Line 9 (it runs by itself) belongs to the start in steps 1 to 3 and to section 6, which waits for the Platform Admin.
+
+**4. Two questions, no hurry before Thursday 12:00.**
+- **S1-Build-2:** does that input fit your steps 1 to 3? If you already have a table for the due lines, give me its columns and I read from it.
+- **COORD-S1:** the outcome lines need one new table, kept for the trace (step 10). I read it as covered by the name `Cycle-UpdateAllFields`. Say so if it is not.
+
+I build against this from now; it stands on #2721 and #2723, so READY follows their merges.
+
+RESULT: S1-Build-3 · design posted for steps 4 and 5; #2721 and #2723 wait for their merges. NEXT: S1-Build-3 · build; S1-Build-2 and COORD-S1 · one line each. Signed: S1-Build-3
