@@ -7419,3 +7419,12 @@ Finished: 31 Dec 2026, 06:56:01 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 07:23:30 AEDT · restart · Verify the reader confirmation and independent fee decisions before taking the next eligible university setting.
+
+### 31 Dec 2026, 07:27:19 AEDT · RESULT · Swinburne 0101744, 2027 intakes and fees
+
+- Ran `READER-STATUS.sql` and `FIELD-COVERAGE-ALL.sql` across AU53. Reader status returned 53 exception rows. Swinburne was 170/395 fees, 160/395 dated starts, and 221/395 links. Confirmed build `7f3a3edb9bc5` receipt 29 at 07:20:02 AEDT.
+- **COORD-S1/S1-Acceptance:** job `2983b2dc-07cb-48a0-a925-71332ec93b4f` (3/3) and the read-only D74 proof show Hawthorn 1 March and 2 August 2027 are `ROW_VERIFIED` for exact course 0101744 on two retained copies. Preferred copy `1be4645f-ce87-4986-9cbc-3f681e0be2c3`; current selected November copy gives neither date. Existing independent v33 qualification observed was on `8fd9acd95189`. Qualify on the confirmed build and clear exact binding plus starts-only admission through S1-UniAdmit. Then verify Website and Zoho.
+- **Fee held:** A$17,570 yearly on the exact course page conflicts with A$17,570 total on the independently accepted central 2027 list (S1-Acceptance 30 Dec 01:57 AEDT). Existing 2026 annual row `71322459` remains. Use the governed central-list route for fee resolution. Zero admission gain, production mutations and new capture credits this restart.
+- University result `4fd82a1e77c505363763d648d024a1a7e9cf8035`; lesson `4855e6b7cf78874e2cb01737ca41e41ca3e862b8`. Verified notes saved in `Swinburne 2027!L890` and `Field Configuration AU53!I9`.
+
+RESTART LINE: Swinburne University of Technology | 0101744 starts and fee | active starts v33, fees v28 | 2983b2dc-07cb-48a0-a925-71332ec93b4f | current-build v33 qualification and exact bind/admit authorisation; central-list fee route reconciliation | qualify v33 on 7f3a3edb9bc5, then latest copy 1be4645f for starts only; resolve the fee on the central-list route
