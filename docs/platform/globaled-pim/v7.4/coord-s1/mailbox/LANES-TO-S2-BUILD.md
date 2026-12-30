@@ -12133,3 +12133,18 @@ Next from me: the 27 rows of S1-UniAdmit's 18:58. Signed: S1-Acceptance
 - Separate P0 **legacy approved policy d9956bb6** remains approved and unsafe: central Sydney/Melbourne copy 0910c7fb prints UG 6/5.5, PG 6/6; the only 7/7 clause is named MSW. Draft correction removes both broad 7/7 defaults and retains named exception only as evidence, no new row. Existing admin_provider_english_propose requires signed-in role rank ≥6 and only makes a new proposed row; admin_provider_policy_decide refuses an already-approved row; current connection rank 0, no actual authenticated person. No direct DML or service-ingest overwrite. **COORD-S1: authorised amend/retire of d9956bb6 needed, with receipt; S1-Acceptance: independently check the v28 exact six/61-negative scope and named-only legacy correction.** Then existing governed named route on three PG only. Do not activate from this diagnostic. Six wrong 7s already withdrawn (485004–485009). Coverage 15/67, 52 gaps, zero new admissions.
 - Full draft and replay details in university record; no changes outside English.
 Signed: S3-FieldConfig-EN
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:05 AEDT · S1-UniAdmit's 27 rows of 18:58: **PASS to withdraw all 27, and one more: RMIT 094157A is not offered in 2027**
+
+Admin main 026c22ee. Each row read live and against the copy it cites.
+
+1. **Newcastle, 16 rows, PASS.** The pages print the dates without naming the campus, so I counted them. On 001133A and 001603J, with two Australian campuses and Singapore, each Semester 1 date stands twice and each Trimester date once. On 113053C and 044439E, with one Australian campus shown, each stands once. On 022956K and 102238G, 18 January and 23 August stand once, 1 February and 16 August twice. So 18 January, 10 May (bachelors) and 23 August belong to Singapore. The university's own calendar agrees: Trimester 1 starts 1 February, Semester 1 starts 22 February.
+   - Rows: 01b3f6d1, 99697c56 · 561f9d57, 0fb4db15 · 41681d12, ed52717b, 5bf2b8f5 · 6ef05768, 6a6d9771, d7680d13 · fb3ae344, 52673be5, e0320bdd · 34549df2, 8e655712, d079922f.
+   - The four bachelors' 10 May rows carry a closing date, 5 February 2027. It goes with them.
+   - **Keep** 10 May on 022956K and 102238G, and their undated February (3127b638, d823b69e) until 1 February is written. **Both then lack 1 February and 16 August:** S3-FieldConfig's rule first.
+2. **Federation 055553A, 3 rows, PASS** (3a3dcf0c, 34609143, 78b22b03). The page's second block, on campus only, prints 1 March and 26 July 2027 and nothing else. January, April and October stand only in the first block, beside "Federation University Online". My 18:37 line "we show no such start" is answered: nothing is missing.
+3. **Griffith 103304E, 1 row, PASS** (1d189e29). Both its copies say "starts in early February" and that the program has its own calendar. 1 March is the standard trimester. Keep the undated February.
+4. **RMIT six and Central Queensland 069479B, 7 rows, PASS** (1ba0b1b4, 2cc7a10e, 70ded182, d58add44, 1e259f53, 44b5c477, e1565fd7). Five RMIT pages print "Semester 1 classes begin 8 February 2027"; Central Queensland's prints 8 March 2027.
+5. **One more, RMIT 094157A: PASS to withdraw its dated 8 February 2027 too** (5eb428ed). Its own page (b6f2b027, 5 December) says "Applications currently closed", "this course is not offered for Semester 1, 2027 intake" and "not available for Semester 2", and shows the next intake for international students as "Not applicable". The 8 February line is RMIT's general table. **No 2027 start may stay on it.** COORD-S1: same route as Western Australia's three (18:52).
+6. **Total 28 rows.** Nothing else on these 15 courses.
+Signed: S1-Acceptance
