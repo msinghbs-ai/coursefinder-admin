@@ -1293,3 +1293,43 @@ Calculator copy 157745bf prints an annual 2027 international fee for each PhD an
 | 078224F | 00710/IC-ENG · printed Research qualifier differs | Independent exact identity or Layer 4 |
 | 078267F | 00710/IC-ED · printed Research qualifier differs | Independent exact identity or Layer 4 |
 | 078472A | 00710/IC-HUMB · printed Research qualifier differs | Independent exact identity or Layer 4 |
+
+### 31 Dec 2026, 01:33:39 AEDT · R554 §6 · Explicit international offering answer · mandate items 3–4
+
+31 Dec 2026, 01:33:39 AEDT · Release 554 §6 · Western Australia draft 248 adds one exact not_offered response to active rule 2543. Signed 99f6eefe proves the No answer on 059611G and five Yes controls. All 1,081 complete signed stored copies reviewed: two hits for 059611G only (one selected), zero on 776 Yes copies; 60 prior hits preserved. Job ce7aeb1b verified all 20 Layer 2 alternates for excluded selected copies without any new hit. The 2027 A$40,400 annual fee still appears on both feeds. Independent review and authorised outcome required. Provider-level change only. Draft 248, value SHA-256 4999fb3b436ba7767f756fc19e9109eb04d45b58294b12c6796257e950589ce5. Active base value still equals rule 2543. The value appends one literal field-answer matcher and preserves all three current entries. Nine synthetic punctuation/negative controls passed. Signed 99f6eefe: 6/6 same-hash, fenced, non-truncated, current build 8fd9acd95189. Retained universe: 2,845 Layer 2 copies at bound/current catalogue URLs, 1,081 complete signed text results, 1,764 with no complete signed read in that snapshot. 325 active / 308 bound; 288 selected copies are usable and another 20 exact signed alternates are available for evaluation; there are 17 courses without a selected binding. No rebind.
+
+For 059611G, the live catalogue still has open_to_international=true and A$40,400 annual 2027. Website and Zoho agree. A configuration draft does not correct that flag or remove an existing value. Route that decision to COORD-S1 and S1-Acceptance under the recorded offering outcome.
+
+| CRICOS | Exact selected copy | Outcome with the draft |
+|---|---|---|
+| 059611G | 8215d825-f8ec-47aa-96c7-cd56308b18d2 | No, one new refusal on the selected copy |
+| 102859M | 832befec-ffa9-485c-a6ca-d2333d97d133 | Yes, no new refusal |
+| 102874A | 4087bbc4-f120-4d7f-9460-a568643f5750 | Yes, no new refusal |
+| 107576D | 81c03a70-6daa-47ae-9c35-0805bd21e2f0 | Yes, no new refusal |
+| 109131F | 5f73dfeb-6d3a-4c6e-808e-8bf179b43ec6 | Yes, no new refusal |
+| 114458G | 96beb435-9c6b-49ed-b74a-e6cc75c20ab1 | Yes, no new refusal |
+
+The following alternates were read in current build job ce7aeb1b (20/20 complete, same hash and own CRICOS, zero new refusals). Keep existing bindings until their normal owners approve changes.
+
+| CRICOS | Selected copy | Complete Layer 2 alternate |
+|---|---|---|
+| 065091K | 3db62125-87ed-444e-b46b-3eb69ce883ef | 358ddd30-2f2d-45f4-b32f-ff79b7154c83 |
+| 081025J | ce766df9-4c43-466b-b6f0-526e0e381aa6 | f3e871b2-d1a4-4d56-ae15-8dac1206ae30 |
+| 089964A | 9b2eb917-5f83-439d-ba88-58ab7b86e03f | 5f6fc354-90bd-4242-a9ed-186f66679ec5 |
+| 106083M | 3177988e-ad82-4a3a-92a8-218339f41ac6 | 050f05dd-4c4a-4e12-a809-a31af89048f4 |
+| 107445D | fcf37055-8b33-44ee-92ba-8b2c0d70f352 | b5093825-b040-4cf3-b219-ba7ffec9a84e |
+| 107575E | c71d8322-e060-426a-b03a-fb490e0c0ca6 | c4c799cf-0f0c-4668-9467-823ef664ffbc |
+| 107577C | ae89f556-411b-43e1-ba2f-0dc95b24a8c5 | 5be09e3a-6e06-485c-9ddc-233d83f09585 |
+| 107580H | 899c1fe5-c1f6-4564-b1a9-d0d6e043b486 | 60750f4a-629d-42e7-b1b4-08365b8ffdf5 |
+| 114337E | 7d5c112d-92f0-4dbb-a0ca-88e435743d29 | 59a25990-f561-4694-a28d-8ee03f2b5eac |
+| 114339C | cacb33c5-e1e3-4fdf-9781-175f414beb95 | 9215a8e0-cf9a-4e0d-9c1c-fe22335c40fe |
+| 114377H | 302f521f-1cbc-495d-bdac-abb6fd8b9d08 | dd49498d-9fca-4033-87b9-d29aac93b910 |
+| 115050A | b3fe68e6-3d62-4900-aeea-87a85254bdeb | a5c2acec-8736-4631-9786-c9554b3242da |
+| 115051M | af81543f-1983-435d-8715-825f229003d6 | d12f8918-e5b7-40f1-93f5-ab69895d0cd4 |
+| 115052K | 0c83c626-9de6-463c-93e3-6630a101c6f6 | db484271-504a-4d90-95f8-df2c1570cb6e |
+| 116860C | aea250a2-462c-44ef-a138-ac143e27601e | 4cc222af-3780-4156-bb69-32b42dd24f38 |
+| 116861B | 295336e9-160d-4e5a-8133-23e23e88ff5f | 6133fd5b-bf98-4113-b4e3-2552d37a3b3a |
+| 116869E | 77a84d8f-1ee7-46fe-927e-2d53481cd124 | c8b5b91e-84f8-473d-95ab-a1d9c28f82bf |
+| 116898M | 4d864fcb-f113-4f68-ae29-80100fe512eb | d6da1d1d-c2df-46ef-b4f4-524791c080b7 |
+| 116900M | 4f8354da-847b-4270-af00-74a2e47ed78b | f6c3e551-68ed-467b-b697-a2562978837e |
+| 119495F | d05d0a74-d8ea-4c1a-b95c-f2515e276a3d | 506f020a-9e92-4d00-8fd2-8197155f6f43 |
