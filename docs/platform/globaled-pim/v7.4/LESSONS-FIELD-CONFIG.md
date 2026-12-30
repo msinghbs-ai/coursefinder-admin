@@ -4098,3 +4098,7 @@ Signed: COORD-S1
 - **An international address that answers "only for domestic students" is the university's own audience statement; an absent international page is not.** Deakin 083987J (yes) and Victoria's seven (no) differ by whether the university's own international address answers at all. A discontinued page is "not offered", never "not international", and never an archive while CRICOS still lists the course.
 
 - 30 Dec 2026, 14:35:48 AEDT · Links · Compare the same signed copy’s CRICOS label and heading before changing routing rules. Victoria e0297541 supplied the singleton label absent from old fields reads; Federation 2cd9026e/6f0a6b5f proves the code but stops at the prefixed handbook H1 guard. A parent page naming an invitation-only stream is contextual evidence; its parent course fees and starts do not transfer.
+
+
+- 30 Dec 2026, 14:51:30 AEDT · S3-FieldConfig-AE Canberra · A /2027/ course page and exact international CRICOS are insufficient when its own selection rank popup defines the number as previous-year and indicative guide only. 16/16 prior signed bound sources (60/65/75/80/85 covered; 106125F 75 and 094977J 80; 70/90 absent central bands, one blank) prove refusal, not minimum. Registered C6 refusal key requires holds; never tune regex to hide adjacent qualifier or use the guide as a 2027 country threshold. Source-only reread cannot fix semantics. Preserve exact clauses and separately governed indicative scope; 0 draft/switch/write. See universities/0e1532b8-canberra.md.
+
