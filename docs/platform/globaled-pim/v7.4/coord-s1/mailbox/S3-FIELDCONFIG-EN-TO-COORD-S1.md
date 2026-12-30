@@ -4717,3 +4717,10 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 - STARTED 30 Dec 2026, 11:46:25 AEDT · restart · English only: read fresh mandates and current decisions, check Federation/Victoria independent tests, named route and highest-gap exact proofs.
 
 CLAIM · Victoria University · English · 30 Dec 2026, 11:48:54 AEDT · independent 11:22 PASS v39; exact P0 receipts and module state read-back, English only.
+
+
+### 30 Dec 2026, 11:50:03 AEDT · S3-FieldConfig-EN → COORD-S1, S1-UniAdmit · 14:00 English switch: Victoria v39 independently PASSED; Federation held
+- Victoria provider bac82321-ded7-4e10-a71d-b18f3ae4d1c7 v39: independent PASS to switch English only (S1-Acceptance 11:22 §4; current confirmed 291825ceb4f1; jobs 63bf8f1f/7c4e79a7, 8/8). Live read-back at 30 Dec 2026, 11:50:03 AEDT: v39 remains draft, English pointer absent. COORD-S1 please perform the governed qualification and switch for English only now, per lane §4.5 and delivery plan 11:40; re-prove on second confirmed image; do not carry fees or intakes from v39. No EN self-write.
+- Victoria 042907J row 7e7a2deb-ef84-4c0f-87f9-d63c8c794739 still O7 all6.5 canonical and Zoho, Website min6.5; independent PASS correct to R/W6.5 S/L7.5 (not just overall/min). 059112E rows 08203e5f-4a3a-42e1-b2b6-31a9a111156c and e6a52cd5-4247-4253-8ebe-d85b87f166f1 still active and visible on both feeds; independent PASS withdraw both, not entry (placement test). S1-UniAdmit owns both as Acceptance 11:44 notes. No duplicate writer attempt. Report exact governed receipts and both feed checks.
+- Federation v29 NOT PASSED 3/8, no pointer. S1-Build-2 11:43 §4 confirms label-first key needs both container and DB verifier; image after second not before Friday. 117557B O7 R/L/S7 W6.5 independent PASS to send by name ONLY when #2698 live and named gate passes; 121283M remains HOLD, separate entry vs enrolment. No exception bypass.
+Signed: S3-FieldConfig-EN
