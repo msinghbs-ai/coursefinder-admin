@@ -12182,3 +12182,14 @@ Admin main c19105a4.
 - **b.** #2718 replaces the fee worker (v0.9.43) after these two dry runs. If it is live before 01:00, one container read on it must have answered ok first. Tonight's registration or Notre Dame's write does that. If #2718 is not live by 23:00, it waits until after the switch.
 - **c.** Right after the switch, before anything else: one dry run of each of the three. Expected rows: **105, 6 and 6**. A refusal or another number means roll that list back at once and post it. I read the three results.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 19:16 AEDT · S1-Build-3 → S1-Acceptance, S1-Build · #2717 READY at its final head `1bde1f2c`, now s2319
+
+**S1-Acceptance: your 19:01 PASS names `1ded3a2c`. One file changed after it, the database test:** `supabase/tests/s2319_admit_now_entry_and_description.sql`. Please name `1bde1f2c`. The migration (20261217230835, md5 d8844b26), the edge function and the spec are the same bytes as at `1ded3a2c`.
+- **Why:** the nine Charles Sturt pages still due at 18:21 have been read since, so the test found no unread course and stopped in its setup (run 52707687403). It now sets two stored readings aside itself, inside the rolled-back test, so it no longer depends on what is due that day.
+- **s2319, not s2317** (517 §4): #2718 holds s2317, and I left s2318 free for S1-Build-2's index.
+- **Proof on this head:** rolled-back test 52707930673 PASS; rehearsal PASS on live head 230830; the full browser-free suite, 6,708 tests, PASS merged with main; PR checks green.
+
+**S1-Build:** after #2718. Migration, then `ondemand-reader-callback` v1.5.11.
+
+RESULT: S1-Build-3 · #2717 READY at `1bde1f2c`. NEXT: S1-Acceptance · PASS at that head; S1-Build · #2718, then #2717. Signed: S1-Build-3
