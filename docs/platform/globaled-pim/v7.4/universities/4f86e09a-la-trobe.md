@@ -726,3 +726,22 @@ Confirmed build 8fd9acd95189, job `2279622c-fee4-4c66-bb29-f8619020113f`, 15/15 
 Three controls returned no usable exact international code: 0100798 (32227ac7), 085379F (508c39b1) and 106772H (9c5651b0, international view but no exact code). They remain held. Source/evidence reads only, no paid capture, settings or write.
 
 - 30 Dec 2026, 21:04:38 AEDT · La Trobe 0100732 exact rollback. `course_page_bind_copy_v1` refuses `other_address`: the active mapping uses a marker, no declared query override. Governed `course_page_rebind_v2` on exact address https://www.latrobe.edu.au/courses/bachelor-of-archaeology?studentType=int returns `relinked: identity cricos_code from stored evidence` for `86484711-9269-41f4-b2e9-102ee8b52349`; signed job `2279622c`. Rolled back. Live readback confirms original `fa08840f-2fea-45da-bf50-858825afe3ad`, canonical link null, rejected test receipt 486806 absent. Put this exact rebind to independent review. Keep the eleven other fresh candidates in their existing Layer 4 cases.
+
+### 30 Dec 2026, 21:06:53 AEDT · Twelve additional 2027 handbook links already served as fallback
+
+Confirmed build 8fd9acd95189, fields job `4a566213-1a78-44bf-bc59-0dba41d81202`, signed text `132daef6-2551-459c-a0c0-6ba302d0a7ac`: 12/12 own-only CRICOS, current edition, signed hash and identity preflight pass. Current international course-page mapping does not mark the handbook as an international view. These copies are for published link identity alone. Both feeds already show these exact 2027 addresses. Canonical course_url is empty on all 12. 12 exact `course_page_rebind_v2` rollback checks selected the intended copy by CRICOS (11 relinked, 075177K reread same address); after rollback, 12/12 binding and canonical values match before. Independent disposition before any committed binding or link write.
+
+| CRICOS | Signed handbook evidence | Existing consumer address |
+|---|---|---|
+| 043153E | `14413f79-bbf4-44d0-baec-8364a80a6402` | https://handbook.latrobe.edu.au/courses/2027/HGAT |
+| 074418F | `937c904b-bf9d-4e20-96d6-6f493ca26017` | https://handbook.latrobe.edu.au/courses/2027/HMASR |
+| 075177K | `bb07ba7a-b515-4d4e-bfd4-4a8abc98dc88` | https://handbook.latrobe.edu.au/courses/2027/LBBAF |
+| 079183B | `16eb4e63-662b-4d48-ab7c-d938606a4ba4` | https://handbook.latrobe.edu.au/courses/2027/AMIDV |
+| 080518G | `084d2024-5315-4050-9d10-96bc10db853d` | https://handbook.latrobe.edu.au/courses/2027/AGIR |
+| 093383K | `f3268ba3-425d-406e-a1f0-db5efb2cbf05` | https://handbook.latrobe.edu.au/courses/2027/bm009 |
+| 102427B | `70600eed-6dae-43a3-898c-aace502b4f67` | https://handbook.latrobe.edu.au/courses/2027/hgdh |
+| 104736F | `aa319549-f62d-472e-96ee-c419413953d4` | https://handbook.latrobe.edu.au/courses/2027/SCPEBU |
+| 106757G | `4cf8a548-65e3-4a1a-86cb-af8ad6d35eae` | https://handbook.latrobe.edu.au/courses/2027/bg001 |
+| 106840A | `f04df093-5348-4aec-aa64-1f81e4a47ca8` | https://handbook.latrobe.edu.au/courses/2027/HA004 |
+| 107087K | `89b00367-d2aa-494e-9ea8-a98e49208eb6` | https://handbook.latrobe.edu.au/courses/2027/BG004 |
+| 110602C | `e37233c8-cc3d-45eb-9fb4-21e80901c9b5` | https://handbook.latrobe.edu.au/courses/2027/BG008 |
