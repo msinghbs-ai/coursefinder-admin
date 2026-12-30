@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 14:50 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 15:14 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -235,3 +235,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **14:32, 30 Dec.** REPLACES the Deakin part of the 14:20 paragraph. DONE, never repeat: withdrawals 484520, 484521, 484527 (088320A's start and fee, 088431E's start); rule 2574 (Deakin `all.audience_patterns`); Deakin's sample page 1ebbeec5 re-checked, PASS. **KEEP, never withdraw on the 14:20 list:** 63ea7f34, 85d6a5bb, 89f56c3f, 8532e4c5, 7c952137, 18d4fd09, 27039e30 (proved by the 2027 international guide 5157994e). The Platform Admin's rule of 14:23: a wrong value found is corrected in the same check, with the right one where the engine can hold it, and its way in is closed. Before calling a value unproved, read the university's own 2027 international guide as well as the course page. WAITING FOR THE PLATFORM ADMIN'S OWN YES: the sample re-check for the eight other frozen universities (refused by the permission check: do not try another way); the engine change `English-NoOverallScore`.
 
 **14:50, 30 Dec.** DONE, never repeat: Victoria 115012G's 26 July start (484622), its link send 91df438a (held, COORD-S1's decision); Curtin 121207A's fee A$42,732 (d4f027fe). Curtin's run 109749b8 is finished. A fee or start held `AUDIENCE_UNREAD:no_page_text` needs a `page_text_v1` reading of the linked copy, then the same send by name.
+
+**15:14, 30 Dec.** DONE, never repeat: the page records of Notre Dame 117078F, 117113H, 116749B, 116101J and Central Queensland 0101879, 0101470 (own code); Victoria 0101340 linked again, still `mismatch`. TONIGHT, on S1-Acceptance's PASS of every dry-run row: I send both fee applies (release 505 §1), Central Queensland with exactly the 38 `codes` of S1-Build-3's 14:44 entry (never 084198G, 095945J), Notre Dame without a cut; S1-Build posts the calls. If I have no run within 20 minutes of the PASS, COORD-S1 sends them: check the log first. DONE by COORD-S1: Victoria 042907J's IELTS 7.0 (484725), 0101340's fee (484727), 115012G's link (484711). `English-NoOverallScore` is named by COORD-S1 for after Friday's image. A Central Queensland re-link goes to the `?audience=INTERNATIONAL` address, never the plain one.
