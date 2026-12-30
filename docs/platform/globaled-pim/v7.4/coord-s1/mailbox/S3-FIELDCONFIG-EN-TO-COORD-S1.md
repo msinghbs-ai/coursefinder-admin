@@ -5065,3 +5065,5 @@ RESTART LINE: Charles Sturt University / Deakin | English | CSU v28 unqualified;
 LESSON: Prove exact saved manifest, not a diagnostic mapping; pointer PASS is separate from central writer authority, and rolled-back rebind is not a live change.
 Finished: 30 Dec 2026, 19:59:26 AEDT
 Signed: S3-FieldConfig-EN
+
+STARTED 30 Dec 2026, 20:47:09 AEDT · restart · English lane: read current mandates, resume latest recorded university proof/qualification and coverage.
