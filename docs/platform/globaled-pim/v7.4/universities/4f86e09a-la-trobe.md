@@ -794,3 +794,7 @@ Applied S1-Acceptance 20:59 §5: all five prior rendered specimens carry the 202
 
 **Lesson.** A selected 2027 label does not override a rendered 2026 disclaimer. The exact native year-and-audience URL and signed cohort price can establish the source; fee-period, amount-band and companion-link gates still decide whether it can be admitted.
 Signed: S3-FieldConfig.
+
+### 30 Dec 2026, 21:36:06 AEDT · La Trobe · 12 date leads reviewed
+
+The 12 current-reader intake leads use default-audience rendered copies. Every copy has the 2026 disclaimer, no singleton CRICOS in the candidate output and zero literal dated starts. The stored link-slug search for the 11 cases eligible for checking found two native 2027 copies: 062906M's copy 2d15ed77 names 120528C; 106837G's copy ed0d7b59 has no exact international identity or start. Nine had no exact-path retained data copy. 119510A stays under the prior COORD-S1 decision. The 12 cases: 062804F (cb903185), 062906M (63c80607), 069741D (ab67af78), 087774A (3aa92d75), 102578J (c195edc7), 104800C (341a2cc6), 106754K (20656d0a), 106836H (e9e8c7a5), 106837G (5ce152c3), 116915D (8ba907e8), 119013G (139a4ad9), 119510A (033749fd). No value sent.
