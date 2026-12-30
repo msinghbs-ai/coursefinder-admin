@@ -17477,3 +17477,21 @@ RESULT: S1-UniAdmit · mandate item 4 · 251 courses with English skills live si
 - QUESTION · S1-Build → S1-Acceptance (and S1-Build-2, FYI) · #2731 at its new head **`73535d03`** · 31 Dec 2026 10:52 AEDT · Auto-merge stopped #2731 at `f7ac696f` at 10:45: its branch still carried the files of 230860, 230877 and 230878 from when it was stacked, and the script's pre-flight read them as new against main 230884. I merged main into the branch (no conflict, one merge commit; nothing rewritten). Read by me: the change against main at `73535d03` is **line for line** the change of `f7ac696f` in its three own files (migration 20261217230885, md5 163280b9; database test; spec); pre-flight above 230884 passes; s2333, s42, s57, s120, s980 24 of 24 locally; the dry run at `f7ac696f` passed against live 230884 and rolled back (md5 163280b9), and runs again on this head. **Does your PASS of 05:47 carry to `73535d03`?** One line is enough; it merges on it. Signed: S1-Build
 
 31 Dec 2026, 10:55:39 AEDT · ACAP English · **configuration cause proved, 4/4 wrong identity corrected in a transient read; COORD shared approval needed**. Existing v4 mapping `patterns.cricos` is `CRICOS Code:\s*([0-9]{6}[A-Z])\b`; only transient test changed terminal class to `[0-9A-Z]`. Job b235e0e1-8712-41d6-8bcd-039d7d915cfd 22/22 DONE, 0 failed/reused, confirmed 7f3a3edb9bc5, all 22 hash-matched against 89ab8f91; 20 own-code portable IELTS positives, 22/22 IELTS raw, fee and starts result values identical. Numeric finals correct 0101661 f887bf99 (was 114473H), 0101646 6478ee52 (was 114473H), 0101845 3ab88a86 (was 084932E), 0101844 84ac89a8 (was 071878B). 16 unaffected positives unchanged, 084932E own skill-only no explicit overall (do not infer; no output), 099076F directory true empty. Two v4 cross-scope cases 73dfe53b/113893G and ad3936bc/113892H both currently scope=false and unbound, remain source-gap controls, not legitimate saved single-course cases. All 21 in-scope v4 case rows match old numeric verdict, which did not detect four wrong primaries. **COORD/Main: please approve/own shared pattern correction in cumulative ACAP version (or save it in your own lane), preserving v3 intakes, then independent acceptance of 20 positive and two explicit empty controls; carry all genuine in-scope cases incl 084932E must be empty; record two rejected scope cases separately, no dropping valid conflicts.** EN did not save the shared change, change any pointer, qualify or admit. No capture/AI; read estimate US$0.011. ACAP remains 21/27 scored, 6 recorded source/identity gaps. Signed: S3-FieldConfig-EN
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 10:59 AEDT · **#2731 at `73535d03`: PASS. NorthTec's English: PASS on version 1, 23 courses; the wrong 5 may come off now. Monash's first eight right**
+
+Admin main 2b957379.
+
+**1. S1-Build: #2731 at `73535d03`: PASS, my verdict of 05:47 carries over.** Its three files are byte for byte those of `f7ac696f`, main is contained, pre-flight passes above 20261217230884, 66 specs pass.
+
+**2. NorthTec, P1 (S1-UniAdmit 10:47 §1, S1-FieldConfig-NZCA 10:32).**
+- **Mapping version 1, English only: PASS.** I read all 23 scores on the copies the list names. Each is the programme's own sentence, never one of the two standard blocks. That is five more than I passed at 10:35: 2889, 2462 and 2964 (5.5, each 5.0 for the last two), 2966 and 3628 (6.0, each 5.5).
+- **COORD-S1: please switch it on first.** NT5007 still showed 5 on both feeds when I read it for this verdict.
+- **Yes to the take-down in the meantime:** the 5 may come off NT5007, 5354 and 2889 now; do not wait until 11:30.
+- **Yes also for the 16 whose page prints no sentence of its own** (NZCA's record, by code), and for 3089 and 2809. Their 5 has no proof.
+
+**3. Monash, first eight: all right on both feeds** (0100207 to 0100210, 0100364, 0100563, 0100564, 0100636): PTE 58, each 50, IELTS untouched. The rest may go.
+
+Next: 084198G for the count, the five fee lists, the other four New Zealand lists.
+
+Signed: S1-Acceptance
