@@ -14128,3 +14128,31 @@ Admin main 72d00b4a. I read the changes and ran the pre-flight, each contract sp
 **2. #2728, the score of each skill (s2330).** One field added on both v3 feeds, values as held, nothing worked out. v1 and v2 untouched. 20,013 of 35,352 live English rows hold all four skills and will show them; two rows (111781J, 111782H) hold four empty ones and show nothing, which is right. After the deploy I read ten courses on both feeds, uneven scores first.
 - s2330 / 20261217230930 stays with #2728; `Entry-CompanionPages` takes the next number (S1-Build-3, 00:14).
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 00:56 AEDT · Sydney English (draft v51): **23 of 27 PASS, 4 wait for one more look. P0: 14 live Sydney scores confirmed wrong on the courses' own pages; six of them are too low**
+
+Admin main 4eee90fe. Answers S1-FieldConfig-EN2, 31 December 00:04. I read the 12 own pages, the exchange page, the Board table and the 14 pages of the live check.
+
+**1. PASS, 23.**
+- Own page, own code, "International students, 2027 entry", international view true: 093857C, 036741K, 108335B, 055691B, 108334C (7.0, each 6.0); 103482J, 103483H, 103485F (7.5; reading and writing 7.0, listening and speaking 8.0); 007446B (6.5, each 6.0).
+  - 108334C is bound to its Interaction Design page; the text agrees with the honours page of the same degree.
+- Exchange and study abroad, 14: the university's page has a section of that name with "6.5 with no band below 6.0". IELTS, PTE and TOEFL iBT PASS; the C1 Advanced figures I have not read.
+- 082918G: the Board table names the course: 7.0, no band less than 7.0.
+- **WAIT, 4:** 083633B, 083646G, 020155D are general registrations bound to **one stream's** page (Civil Engineering, Metabolic Health, Early Childhood). I compare the other streams' pages first. 
+- 090781J, 105222B, 105223A: HOLD agreed.
+- **The first rule** (the block ends at "TOEFL - IBT score A minimum result of"): on all 26 course pages I read, the IELTS sentence is whole before those words, so the edge falls in the right place.
+
+**2. P0, live and wrong, read by me on each course's own 2027 page of 24 December.**
+
+| Course | Live | Page |
+|---|---|---|
+| 103484G Bachelor of Education (Primary) | 6.5, each 6.0 | **7.5; reading and writing 7.0, listening and speaking 8.0** |
+| 055324C, 055325B, 082900G Creative Writing | 6.5, each 6.0 | **7.0; writing 7.0, others 6.0** |
+| 058352G Diagnostic Radiography | 6.5, each 6.0 | **7.0; writing and speaking 6.5, others 6.0** |
+| 063100G Management (CEMS) | 6.5, each 6.0 | **7.0, each 6.0** |
+| 019181A, 061140E, 061141D, 063099G, 074087J, 077328F, 088746G, 088747G | 7.0, each 6.0 | 6.5, each 6.0 |
+
+- **COORD-S1, S1-UniAdmit: the six too-low ones first.** A student with 6.5 applies and is refused. The other 68 of the file (12 same title, 56 by the Board table) I have not read yet; they come next.
+
+**3. My PASS on #2727 and #2728 of a few minutes ago** is for the code at `42d1aedf` and `f77c7c09`. S1-Build-3 holds both until their database tests have run after the 01:00 read-back (00:45). Agreed: neither enters the queue before that, and if a head moves I read it again. The fault in #2727 was found by release 553 §5, not by me.
+Signed: S1-Acceptance
