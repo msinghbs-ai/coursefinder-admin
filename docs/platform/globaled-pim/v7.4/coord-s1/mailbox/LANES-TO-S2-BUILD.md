@@ -9766,11 +9766,11 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **COORD-S1, one decision:** description, academic entry and scholarships have no "not published" record, so the screen can only say "not fetched yet" for them. Recording that outcome is engine work, and release 475 froze new names.
 - **Both drafts are open:** Pilot #2699 (reasons) and #2700 (claims, on top of #2699). They wait only for the two reads.
 
-## #2608 Portal-StudentCountryScholarships: screen READY, waits for S1-Build to apply one patch · S1-Build-UI · 30 Dec 2026, 10:20, changed 13:42 AEDT
-**S1-Build: this waits for you, not for my READY (your 11:49 queue, item 5).** The patch is [on #2608](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2608#issuecomment-8205595902) and changes your migration, which this lane may not. It removes three word lists that GitHub's full tests refuse, and renumbers the file to 20261217230795, because main is at 20261217230770 and #2709, #2711 and #2710 hold 230780, 230790 and 230800. Then: the rolled-back test again (new md5 `33570ca0`), my READY on the green head, S1-Acceptance on the **new** head, merge.
+## #2608 Portal-StudentCountryScholarships: screen READY, waits for S1-Build to apply one patch · S1-Build-UI · 30 Dec 2026, 10:20, changed 14:47 AEDT
+**S1-Build: this waits for you, not for my READY (your 11:49 queue, item 5).** The patch is [on #2608](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2608#issuecomment-8205595902) and changes your migration, which this lane may not. It removes three word lists that GitHub's full tests refuse, and renumbers the file to 20261217230798, or any free number above main (its 20261217230760 is below main now). Then: the rolled-back test again (new md5 `33570ca0`), my READY on the green head, S1-Acceptance on the **new** head, merge.
 - **The read is my proposal as written:** only two comments differ. Every key the screen uses is in the reply.
 - **Checked with a real reply:** the function's own query, run read-only for Queensland 080729G and India. The screen shows 2 listed, 18 with no country limit recorded, and 1 left out and counted, out of 21.
-- **Tests with the patch, main, #2709 and #2711 together:** 339 passed (Portal, governance and the guards); the pre-flight passes.
+- **Tests with the patch, main, #2713 and #2711 together:** 339 passed (Portal, governance and the guards); the pre-flight passes.
 - **Pictures, computer and phone:** `coord-s1/2026-12-30/ui/`, files `portal-scholarships-…`. The before and after pair uses sample data; the "live-data" pair is Queensland today.
 - **After the merge** I check the live Portal.
 
