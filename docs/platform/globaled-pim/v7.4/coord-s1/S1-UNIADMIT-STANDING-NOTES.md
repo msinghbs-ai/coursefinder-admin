@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 10:21 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 10:59 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -207,3 +207,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **10:10, 30 Dec.** DONE, never repeat: withdrawals 483143 to 483148 (Western Australia 077502G's five English defaults; Torrens 090269C's November row 91c47a9e). Curtin 121207A: link done, fee `held:read_missing`; no second send until S1-Build answers. Torrens 64d1c72d (IELTS 6.0, wrong page): only on S1-Acceptance's PASS. Victoria's 78: PASS with conditions (all in one action, `vu_intl_2027_v2` stopped in the same step, the A$12,000 floor settled for four amounts); not before all three are met.
 
 **10:21, 30 Dec.** Links route #2701 is READY, not live. When live: 117250K, 117253G (S1-Build-3's cases), and clear 006654B on S1-Acceptance's PASS. Same title, links stay, never clear: 094864G, 0101474, 120362J, 061210G.
+
+**10:59, 30 Dec.** The reader build 291825ceb4f1 is CONFIRMED (10:34, release 485): reads on it may be admitted. DONE, never repeat: Western Australia 0100157's 22 February start (event 104659); withdrawal 483300 (Torrens 64d1c72d). SENT, read the outcome, never repeat while running: 261a0e90 (Curtin 121207A fee), 09414824 (Sydney 063747B, 083633B fees and starts). TAFE Queensland's three fees and Adelaide's six country rows were withdrawn by COORD-S1 on the Platform Admin's yes (10:42): closed for this lane. WAITING: #2703 live, then Western Australia's 33 with 107576D, 111641K, 114370D, 116897A in one send (37 courses, 70 starts); #2701 live, then clear 006654B (PASS), 023976J (COORD-S1 10:35), 012133K (PASS asked). 083580K's second link and 109400A's binding: no change. Victoria's 78: no route until the Platform Admin names FeeSchedule-GovernedListReplace. `intake_dates_plan_v3` takes course ids, not start-row ids.
