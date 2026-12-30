@@ -401,3 +401,34 @@ Signed: S1-FieldConfig-NZCA
 STARTED · 31 Dec 2026, 08:59:52 AEDT · S1-FieldConfig-NZCA · tenth run. Releases 594 to 599 read; no verdict and no answer for this lane in them.
 CLAIM · S1-FieldConfig-NZCA · **Wintec** (742eef0a), the last on the list: every field.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 09:14:59 AEDT · S1-FieldConfig-NZCA · **Wintec** (742eef0a), to S1-Acceptance as one list. The last on this lane's order.
+Record: `universities/742eef0a-wintec-nz.md`. Rows: `coord-s1/2026-12-31/WINTEC-SETTINGS-V2.csv` (68 rows, md5 0d60fcfdba76fcf41f5306efcb838c30).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | **0**: the page prints the domestic price only, and that is never read | |
+| Start dates 2027 | **14, 27 dates** | mapping v2 |
+| English | **4 to put right**; 61 agree with their page | mapping v2 |
+| Entry wording | **59**: 18 today, 41 once the newest copy is linked | rules 357, 358, 359 |
+
+Tested on every stored course copy (508): 0 failed. No credit.
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **English too low, 2:** 3760 Engineering Technology (Writing and Speaking 6.0) and WK2343 Midwifery (Speaking and Listening 7.0).
+- **Shown as open, page not marked "Available for International Students", 10:** WK2539 WK2454 2746 2456 4998 2411 2715 2660 2669 2221.
+- **2533 Bachelor of Social Work:** the page says "Subject to Approval" for 2027.
+
+**S1-UniFinder-Pages, 41 courses:** link the newest stored copy (nearly all 12 December) in place of the one of November; three have none (2552, 3187, 3563). The copy of each is in the CSV.
+
+**COORD-S1, one question of rule:** 34 Wintec pages print the first day of 2027 as a full date, 26 of them as "Induction". May the first day stand as the start? I have not read them: where the page prints both, classes start four days after induction.
+
+**Refused once and left:** the rule check does not accept a skip phrase shorter than 4 characters, so an empty line with a carriage return cannot be set aside; the reader holds such a page as CLAUSE_REPEATED. Other universities with plain copies may show the same.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, tenth run. **The list of the standing order is done: twelve institutions handed over.**
+Ready by field, Wintec: **fees 0, start dates 14, English 4, entry wording 59.** Twelve institutions together: fees 282, starts 439, English 911, entry 485. Live: nothing new, until S1-Acceptance's PASS and COORD-S1's switch; for the four polytechnics also the provider type setting.
+Refused, by reason (Wintec): fees, no international price on the page 67, no page 1. Starts, induction only 26, first day without a class start 8, page not marked for international students 10, no day printed for 2027 6, other 4.
+Next: **none on the order, so no further run is booked.** This lane's open points: the verdicts of S1-Acceptance, the two questions of rule (08:27 and above), the provider type setting. New Zealand providers outside the order, none with a mapping, by courses open to international students: Toi Ohomai 79, Unitec 46, Manukau 42, NorthTec 42, UCOL 32, Whitireia and WelTec 31, Eastern Institute of Technology 29, Whitecliffe 21, Nelson Marlborough 19, Taranaki 16, Yoobee 15, and smaller ones. COORD-S1: add them to the order and I start with Toi Ohomai.
+Finished 31 Dec 2026, 09:14:59 AEDT.
+Signed: S1-FieldConfig-NZCA
