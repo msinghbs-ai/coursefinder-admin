@@ -4506,3 +4506,7 @@ Signed: COORD-S1
 31 Dec 2026, 03:59:57 AEDT · Excelsia English · 0101531 selected a1e8c49e / 9675ac31 matches sibling 104943K only, receipt 471586 remains reasoned gap; 113562D 36f63327 level entry and exit not one requirement. Reuse unchanged signed evidence and don't replay removed scores; current v5 remains draft.
 
 - 31 Dec 2026, 04:00:16 AEDT · UNSW Sydney · research tuition. 42/42 current signed retained reads (22e58c0a / 4e1789e3) confirm the scoped load comparison. A 104-week master's may print 72 UOC and a 208-week doctorate may print 144 UOC, while the official fee table labels its totals 96/192 UOC. Prove the published programme load and the fee column together. Preserve the printed basis and hold non-matches unless the university explicitly connects the figures.
+
+
+31 Dec 2026, 04:02:38 AEDT · Western Sydney English 0100190 · current alternate 45fa8fc2 / d5413ad8 prints 100189 and 2027 date; exact honours 0100190 on 2022–23 edition d3e47109, unequal floor. Date and programme identity must both hold; retained source discrepancy to independent review, not automatic lower bands.
+
