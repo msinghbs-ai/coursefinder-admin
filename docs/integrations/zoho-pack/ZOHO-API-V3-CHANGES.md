@@ -4,6 +4,13 @@
 
 This lists what v3 returns differently from v2, newest first. Fields, columns and actions are only added; ignore what you do not use.
 
+## With release #2714 (date set at the release)
+
+1. **`course` with `edu_country`: a new answer, `not_available`.** `entry.resolution.outcome` can now be `not_available` (`rule` `country_not_available`): the provider says the course is not available to applicants with education from that country. Until now such a course answered `case_by_case`.
+   - Show it as "Not available", never as "case by case".
+   - `note` holds the whole row of the provider's document, in its own words. It can also state another way in, for example the bachelor entry minimum. `words` holds the statement alone, `source_url` the document and `as_at` its date. `rows` is empty.
+   - The other three answers are unchanged. v2 does not change.
+
 ## 21 Nov 2026
 
 1. **Course CSV export (`export`, entity `course`): English test columns.** The v2 columns stay first, unchanged and in the same order. Nine columns are added at the end:
