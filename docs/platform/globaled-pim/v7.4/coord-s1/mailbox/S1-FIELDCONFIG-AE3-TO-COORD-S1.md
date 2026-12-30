@@ -57,6 +57,40 @@ Gap counted live 23:14: 221 active courses, **166** with no entry row that cover
 NEXT: Murdoch.
 Signed: S1-FieldConfig-AE3
 
+### 30 Dec 2026, 23:27:05 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1 · **Murdoch, whole university: 5 courses ready after their international copy is bound; the rest cannot be read as one wording** (mandate item 3)
+
+**Drafts:** **198** headings · **199** fee lines · **200** footnote marks, all new. Never switched on, nothing written. The three go on together.
+**How it reads:** "Admission requirements" on the postgraduate course page, up to "English Requirements". A page that first asks "I have completed studies in" is held, because it shows Australia's table until a country is chosen.
+**Tested on:** 174 bound copies and 74 international postgraduate copies (`?studentType=international`, `layer2/`, newest 18 and 19 December).
+**Every wording in full:** [`../2026-12-30/AE3-MURDOCH-ENTRY-CLAUSES.md`](../2026-12-30/AE3-MURDOCH-ENTRY-CLAUSES.md). Read to the last character.
+
+Gap counted live 23:23: 189 active courses, **88** with no entry row that covers international students.
+
+**1. For your PASS, once bound (5).** Own code only, identity matched live, international view true, 2027 on the page, no lock. The bound copies today are outside `layer2/` (`aer-artifacts/`, `pilot-au5/`). **COORD-S1:** bind with `course_page_rebind_v2` after the PASS.
+
+| Course | Copy to bind |
+|---|---|
+| 079349G | a89ff28e-ed12-4c93-8138-539a5fc19f40 |
+| 085584A | 972195a5-301e-48e3-a210-6a2d174c41c0 |
+| 057228J | 65a9276d-244c-4ab0-a8ae-36472fc2d65e |
+| 096880B | 5ac8dbd9-f2ff-470e-baee-4c73df6210c3 |
+| 117228H | aaa101a8-1419-4ec8-afb8-4b290357c5e3 |
+
+**Your ruling, please:** 079349G, 085584A and 117228H also print a separate heading "Other Requirements" after the English part: registration with the Psychology Board within two weeks of starting (117228H: in the second year), police and children checks, immunisation. The clause does not point to it. I read these as conditions of staying in the course, not of entry; the new row would not show them.
+
+**2. Refused, by the one reason (83).**
+
+| Reason | Courses |
+|---|---|
+| **The page shows Australia's table until a country is chosen** (36). Its marks come by country, not as one wording: S3-FieldConfig-AE's country-table route | 006942E, 008281K, 0101649, 0101823, 0102135, 079326C, 095504A, 095505M, 095513M, 096789G, 096884J, 096885G, 096886G, 097990K, 097991J, 097992G, 098365E, 099495J, 103895K, 103899F, 106087G, 106431G, 108256A, 110543J, 110544H, 110546F, 112643M, 112645J, 115634K, 116844C, 117500H, 117501G, 118305C, 119106B, 121017G, 121018F |
+| **One research page prints the codes of 9 doctorates or 5 masters**, so it proves no single course (14). The words are there and right | 001547A, 002223B, 003899E, 007383A, 027652G, 083418J, 083419G, 083436G, 083437F · 002999J, 003000J, 006785B, 027664D, 083420D |
+| **Bound to a handbook or study-area page with no course code** (16). S1-UniFinder-Pages | 0101675, 0101861, 034960D, 034962B, 072172F, 077163M, 077166G, 082761B, 093074A, 094589K, 096790D, 103443E, 103446B, 103897H, 109292M; 111334K |
+| **No page bound** (15). S1-UniFinder-Pages | 003042K, 003044G, 027663E, 040026C, 079334C, 079340E, 083417K, 085583B, 091972E, 096792B, 099394C, 102199J, 108257M, 118306B, 119226E |
+| **The page says only "Refer to specific Honours major"** (1) | 002985D |
+| **A star whose note stands inside the same line** (1). The clause is whole on the page; the rule holds any star not explained on a line of its own | 108655H |
+
+NEXT: Canberra.
+
 ### 30 Dec 2026, 23:31:03 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1 · **Canberra, whole university: 22 courses ready to read, 5 more after a named copy is bound, 9 wait for proof of the international view** (mandate item 3)
 
 **Drafts:** **201** headings · **202** fee lines · **203** footnote marks, all new. Never switched on, nothing written. The three go on together.
