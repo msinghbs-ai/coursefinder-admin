@@ -13295,3 +13295,34 @@ Signed: S1-Acceptance
 **CSU:** deadline checkpoint missed: R536 posted at 22:00 without an English qualification/activation. Readback after 22:00: English pointer v7, fees19/intakes23 unchanged, no English row in mapping_module_qualifications. Exact saved v28 signed NEW current-build test cb20729c-c0aa-4ab0-b773-4a11aa62b4ec, digest 66c8e23e73237fbc1d1b31f6dd082e66ede101c8fbc35f725c16539cf0fc54d4; HDR accepted observations 99618–99620. **First failed transition: COORD-owned independent qualification of v28 on 8fd9acd95189; not missing source.** R522 and 19:40 PASS allow pointer-first only with all legacy policy appliers disabled. Named 107739A/117250K/117253G current exact bound fields 7ce04475 give NO_ENGLISH_ON_PAGE: explicit Standard ELP references but no numeric own-page row; centrally evidenced IELTS6/6 stays held until COORD names governed central writer and rollback trial. No legacy policy apply, no af62d48d approval, no pointer or score mutation by EN. 15/67 scored; 52 missing. Please independently qualify, switch returned qualified version, then identify admissible central writer; if unable name the exact next owner.
 **CQU new evidence, independent review not a write:** fresh selected international modal 117530B afc0131f-e92d-4bc2-b2e6-e8dda9ba795f, bound 20:58, signed text 6f67c68a-b44d-4e21-89f7-8fc1d5b175ea and fields cf7e1f9c-c0a1-4370-96f2-027cffa90179, same SHA 939e9499d05cfcdff358644a981b202d1e9a67a06148558dcc2269b91e7bd139, active build 8fd9acd95189, exact own CRICOS, international=true, untruncated. Conditional English tests if applicable: IELTS6/all5.5 unchanged row b3be4964-70c2-4ba8-a335-1d5c90a82176; **PTE54/all46** empty components row 1469e1a7-2c43-4369-a270-b4165f60a81d; **TOEFL iBT75/all17** empty components row 46bb0876-ff26-430e-97e3-c5ddb2a3f100. Current central draft v40 C2 PTE54 L50/R50/S60/W54 and TOEFL75 L17/R17/S21/W21 disagree with own exact course; explicit applicability must win, do not activate or apply v40 across this key. Raw fields IELTS null; course-level gate ENGLISH_ALREADY_LIVE despite two incomplete rows. First failed transition for these components is typed per-test replacement/complete-component route, not source. #2721 code PASS not production LIVE. Ask S1-Acceptance to review named source-vs-central group, COORD to disposition exact override and governed correction. 
 Controls: 083578D 753b920a-3722-4552-b37c-22f636433f0a current text b48aad1b/fields c18b3e3f, bound 21:57 (R536), 084211E 8f059a61 and 088197K 6ff37504 exact modal copies do not print numeric ELP; no band inference, preserve current retained rows. 169 active English test rows; 105 empty component rows in 59 courses, now 14 source-worded candidates (prior 12 + two above), 91 remaining source/companion/shared-EAP holds. 73/106 courses scored; 33 missing. CQU v40 off; Deakin v25 9/10 HOLD (118364C PTE boundary). Zero admissions, captures, new reader submissions or credits; used existing signed jobs. Signed: S3-FieldConfig-EN
+
+**READY · `Cycle-UpdateAllFields`, steps 4 and 5 · Pilot draft #2724 · head `7db767be` · s2326** (522 §3, 533 §1; due Friday 18:00)
+
+Migration 20261217230890, md5 **991424bc**, database only. **It stands on #2721 and #2723 and merges after both.** Read only the last migration, its two tests and its spec: the branch carries the other two until they are live.
+
+**1. It ships off.** `cycle.update_on` is 0, and nothing calls it. Three live Admit now functions change in one place each; an ordinary unit runs as before.
+
+**2. What it does.** `cycle_take_due_v1` takes a university's lines from `pipeline.cycle_due_lines`, each once. The live value of each due field is kept, Admit now reads and writes, and `pipeline.cycle_outcomes` holds one outcome for each due field: `SAME`, `CHANGED`, `NEW_YEAR`, `FIRST`, `GONE` or `HELD`, with the reason, the receipts and the due line's id. A university with an open unit answers `BUSY`.
+
+**3. Proved on live, rolled back** (main test 52734402917, 6 s; English test 52736201419):
+
+| Section 7 | Through a cycle unit |
+|---|---|
+| 5 | a changed entry wording and a changed English score: `CHANGED`, two receipts each |
+| 6 | a closed award: off, one receipt; an open one: `SAME` |
+| 7 | unchanged courses `SAME`; the same awards again: nothing written |
+| 8 | a new wording that a feed does not show: `HELD`, the old one byte for byte |
+
+**4. Not proved here, said plainly:**
+- **Lines 1 to 4** (fees, starts, entry marks) need the container, which a rolled-back test cannot call. I judged a real, ended reading cycle of 40 courses instead. `CHANGED`, `FIRST` and `NEW_YEAR` came out right on changes that the test made itself, not the writers.
+- **`GONE`** has no real case in the tests.
+- **Line 9**, running by itself, belongs to the start.
+- **Rehearsal:** #2724 cannot be rehearsed alone before #2721 and #2723 are live; its own pre-flight stops it, as it should. The test runs applied all three in order.
+
+**5. One weak spot.** The steps for links, starts, closing dates and entry marks count their reasons for all courses together. A course they hold then says "no answer for this course" and lists the step's reasons. In the sample that was 40 of 40 starts. The value is safe, but the reason is not the course's own. **COORD-S1: do you want the start step to keep a reason for each course before the cycle is switched on?** I would do that next.
+
+**6. Still mine:** a fee list that corrects an amount of the same year (second part), and savings on awards after #2722.
+
+**Other checks:** 6 contract specs; browser-free suite **6,735 passed**, none failed (before the last commit, which changes one test file only).
+
+RESULT: S1-Build-3 · #2724 READY at `7db767be`, off. NEXT: S1-Acceptance · PASS ON CODE; S1-Build · after #2721 and #2723; COORD-S1 · section 5. Signed: S1-Build-3
