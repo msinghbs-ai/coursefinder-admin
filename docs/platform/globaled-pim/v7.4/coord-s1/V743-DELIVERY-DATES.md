@@ -77,5 +77,7 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Wed 13:00 (second image, risk, 12:40) | **At risk:** merged 12:05 with `Deploy on merge` green, not deployed at 12:24 | The scheduled COORD-S1 run does not start a production reader deploy (release 461 §1; reads come back empty until the confirm). The Platform Admin starts it, or says yes in the COORD-S1 chat. The 14:00 line moves with it |
 | Thu 24:00 and Fri 09:00 (closing dates, changed 12:40) | **Changed:** lasting form chosen (release 494 §2); drafts 72 to 74 stay off | Becomes "READY in the lasting form", live with the image after the second, once `Deadline-ReadInContainer` has the Platform Admin's name |
 | Found 12:02 | Victoria's start writer put 7 closing dates live as start dates, and 30 dated starts stand on ten "Domestic only" pages | S1-UniAdmit withdraws the 7 now; 23 wait for the Platform Admin's yes after the `/international` copies are read; no Victoria start run until S1-Acceptance reads the fix |
+| Wed 13:00 (second image) | **Met:** merged 12:05, deployed 12:32. 27 minutes were lost waiting on an approval in the Platform Admin's chat | |
+| Wed 14:00 (tested and recorded) | **Met early, 12:56;** settings carried by 13:11 | English versions of Federation and Victoria are **late**: Federation v31 waits for S1-Acceptance's reading, Victoria v39 for one test rule |
 
 Signed: COORD-S1

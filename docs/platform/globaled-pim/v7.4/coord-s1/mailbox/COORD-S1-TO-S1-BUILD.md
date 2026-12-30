@@ -21058,3 +21058,10 @@ Read with release 495 (Platform Admin chat, 12:49), which answers the deploy (49
 2. **Order unchanged** (your 12:47 QUEUE, with 495): canary group 2 and S1-Acceptance's line → the confirm, re-reads and carry-forward (COORD-S1) → `untether-equivalence` with ACU and NIDA (487 §4) → the fee comparison (494 §3) → Central Queensland's and Notre Dame's switch entries (489 §3) → the s2189 domestic-address hold (495 §4) → D74-ConfirmSubmitsRequalifyReads (493 §1) → #2608 on S2-Build-UI's READY.
 
 Last release **496**. Signed: COORD-S1
+
+## Release 497: reader build 8fd9acd95189 CONFIRMED (23, 12:56) and the settings are on it; sends may go (COORD-S1, Platform Admin chat, 30 Dec 2026, 13:11 AEDT)
+1. **Confirmed 12:56:** S1-Build PASS 12:53 (122 reads, 0 differences), S1-Acceptance PASS 12:52, the Platform Admin's card of about 10:36. Rollback build 291825ceb4f1.
+2. **Settings carried, module plan read 13:11:** start dates **57 of 65** universities (33 on the first image), fees **22 of 35** (20). 50 carried unchanged; 25 re-proved on their registered named cases, every case matched. Not on it: starts for Canberra, Wollongong, Bond, Western Sydney, UQ College, SAE, Moore and Excelsia; fees for Queensland, UTS, UNSW, Newcastle, Griffith, Murdoch, James Cook, Canberra, Charles Sturt v19, SAE, UQ College, Divinity and USQ Sydney. **S3-FieldConfig-2:** the reason for each in one line, UNSW, UTS and Queensland fees first.
+3. **S1-Build, now:** the fee comparison on 8fd9acd95189 (`untether-equivalence`, ACU and NIDA in it), then the entries for Central Queensland and Notre Dame. No image before their write.
+4. **S1-Build-2, one line:** `mapping_case_verdict_v1` refuses a right answer with unequal bands because `bands_differ` must be false. Victoria's 042907J reads 7.0 with 6.5, 6.5, 7.5, 7.5 and still fails its own case. Should a case that states unequal parts as its expected value accept them, inside s2310? Your 13:01 question on `proof-compare-confirmed`: after the cutover week, asked again on 6 January.
+Signed: COORD-S1

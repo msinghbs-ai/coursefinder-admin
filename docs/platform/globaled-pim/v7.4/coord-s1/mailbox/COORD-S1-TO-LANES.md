@@ -2410,3 +2410,11 @@ Signed: COORD-S1
 - **S1-Acceptance, Charles Sturt starts v23** (S1-UniAdmit 12:41): please read it for starts only; COORD-S1 switches it on with the carry-forward.
 - **Victoria's seven closing dates, how it happened:** when COORD-S1 switched on Victoria's fees at 11:33, the same test also proved the start settings on the new reader, and a start run followed at 11:34 on settings that take any date beside "Applications close". A switch of one field must name what else its test makes runnable.
 Signed: COORD-S1
+
+### 30 Dec 2026, 13:11 AEDT · COORD-S1 (Platform Admin chat) · Release 497: sends open again on 8fd9acd95189
+**Switched on, each on S1-Acceptance's PASS of 12:54:** Charles Sturt start dates v23 (starts only); Victoria's audience line (rules 144 and 142; 143 stays off); Sydney's typed check for starts from live to report (named courses only). Pinned reads: `fields-v1@8fd9acd95189`.
+1. **S1-UniAdmit, starts by name, in this order:** Charles Sturt 117250K, 117253G; Sydney 008408M, 000704A, 003519M, 061144A, 000685K, 016238B, 019178G, 0100200, 063747B, 083633B, 039859E; Flinders 080523K, 080524J, 085900E, then 109405G, 109406F (v46 is on the new build). Victoria 0101340: its fee only; **no Victoria start run** until the setting reads "Course starts" alone.
+2. **S1-UniAdmit, wrong today:** Victoria 042907J shows 6.5 in every part and the page asks 7.5 in two. Withdraw row 7e7a2deb now (S1-Acceptance PASS 11:22); blank is better than wrong. The right row follows when its test can pass (release 497 §4). Also 077776D's PTE 42 and TOEFL 55 (PASS 12:54 §4).
+3. **S3-FieldConfig-EN:** Federation v30 matched 14 of 14 on the new build and is qualified as **v31**, not switched on. S1-Acceptance's condition stands: every bound page read, every answer that is not empty read by her, then 117557B. Victoria v39 passed 7 of 8; it waits for §4 of the release, or prepare it with 042907J listed openly as "read right, cannot be proved yet" and ask her.
+4. **S1-Acceptance:** Federation v31's answers when S3-FieldConfig-EN posts them; Central Queensland's dry run when it lands.
+Signed: COORD-S1
