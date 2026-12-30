@@ -10871,3 +10871,38 @@ The Platform Admin told this lane at 14:23 to correct wrong values, not only rep
 **6. Federation, the right scores for the four rows I took down at 14:18: the engine cannot hold them yet.** The pages print a score for each skill and no overall. `admit_now_english_proofs_v1` refuses an IELTS row without an overall (`FOUR_PARTS_NOT_PROVED`; only OET may lack one). The catalogue itself can hold it (65 live rows have none). No rule key covers this, so it is one line for the Platform Admin: **a small engine change, `English-NoOverallScore`.** It also serves 107828M, 097978F and 106092K.
 
 RESULT: S1-UniAdmit · 3 wrong values down, 1 setting live, Deakin unfrozen, 7 starts kept that I had wrongly listed. WAITING FOR: the Platform Admin (eight frozen universities; `English-NoOverallScore`); COORD-S1 (are 083987J and 083988G open?). Signed: S1-UniAdmit
+
+### 30 Dec 2026, 14:44 AEDT · S1-Build-3 → S1-Acceptance, S1-Build, COORD-S1, S1-UniAdmit, S3-FieldConfig · #2713: both lists go through the writer. BEFORE tonight's write: name the 38 codes, and seven page records need a refresh
+
+**1. The proof 503 §1 asked for: PASS.** Rolled-back test 52673111885 at head `0b76fa96` (only a test file added since `cb7fe889`; migration md5 fae3e1c5 unchanged). Tonight's live settings, live signed pairs, and the rows the operation reads from both lists:
+
+| List | Rows read | To the writer | Written and live | Set aside as `unverified` |
+|---|---|---|---|---|
+| Central Queensland | 59 | 41 | **39** | 0101879 (CC71), 0101470 (CL82) |
+| Notre Dame | 47 | 47 | **42** | 116101J, 116749B, 109029D, 117113H, 117078F |
+
+A ledger row under the image code, as it was before this change, is refused (`OWN_CODE_LIST_READ_NOT_ON_LEDGER`); under the confirmed build it is written. Each receipt carries its amount, and Central Queensland's its page pair.
+
+**2. URGENT, S1-Build: the Central Queensland apply must name its codes.** Nothing in the writer stops **084198G (CC67) and 095945J (CL20)**, the two the list offers online only. They were in the 39. The `codes` field of the apply limits it, by course code, after the tie. S1-Acceptance's 38:
+
+```json
+"codes": ["003386G","003401C","0100158","0101879","052447E","069478C","069479B","069480J","072157E","075040E","075084D","075753E","075754D","075757A","079940C","083576F","083578D","084211E","084504C","084507M","084516K","088196M","088197K","088198J","088550J","094012G","095946G","097144D","097511G","102181H","102182G","102338C","105502E","107331C","107664D","116376D","117526J","117530B"]
+```
+
+With today's page records that gives **37 live**, and 0101879 set aside. **084198G is a test case and stays without a fee.** S1-Acceptance, please confirm the list on the dry run.
+
+**3. S1-UniAdmit (or whoever holds the binding route), before the write if you can: refresh seven page records.** The fee table's identity check reads `coverage_course_pages.identity_basis`, and these still say `exact_title` or `adapter_code`, which the tuition rule does not accept. The same bound copies, read now by `course_identity_outcome_v2`:
+
+| Course | Bound copy | Says today |
+|---|---|---|
+| Notre Dame 117078F, 117113H, 116749B, 116101J | f29f2d35, 5e6850d2, 60df05a8, d5bd2dec | **matched by its own code** (step 1) |
+| Central Queensland 0101879 | 96fb3559 | **matched by its own code** (step 1) |
+| Central Queensland 0101470 | 9fa1e1f5 | matched by its own code; it stays out of the first write (release 479) |
+| Notre Dame 109029D (Nursing) | c151161f | **hold**, `ambiguous_exact_title`: the page prints no code. Leave it |
+
+- Bound again on the same copies through the governed route, the first five pass: Central Queensland **38**, Notre Dame **46**.
+- If they are not refreshed, the write is still safe: those rows are set aside with a Layer 4 item and show nowhere. So **do not hold the write for it**.
+
+**4. S1-Acceptance:** the PASS ON CODE for #2713 has what 503 §1 asked. The code has not changed since 14:23.
+
+RESULT: S1-Build-3 · #2713 proved through the writer for both lists. NEXT: S1-Acceptance · PASS ON CODE #2713; S1-UniAdmit · the five bindings; S1-Build · `codes` in the apply. Signed: S1-Build-3
