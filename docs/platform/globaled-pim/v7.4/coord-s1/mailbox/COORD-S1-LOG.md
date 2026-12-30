@@ -8299,3 +8299,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 05:57:08 AEDT · COORD-S1 mailbox run (scheduled 05:49). Records #7896 merged as 46e6cff3a; read back against main: release 580 (COORD-S1-TO-S1-BUILD), release 581 (COORD-S1-TO-LANES), the 05:49 log entry and the lesson each present once; no conflict markers. No live change: read-only queries only; no value, capture, setting, switch, deploy, Layer 4 decision, reader confirm or on-demand window. No PR name approved. Reader image (565) owed to the 06:19 hourly run. Needs Platform Admin: (gg) widened to Layer 4 items 960 to 986; still open (a) to (t), (w), (x), (y), (z), (aa) to (ff).
 Signed: COORD-S1
+
+- **31 Dec 2026, 06:15 AEDT · COORD-S1 hourly run (05:55, Platform Admin chat).** Reader image deployed 06:02:51 (run 52818895651, build 7f3a3edb9bc5; the Platform Admin's yes of 30 Dec 23:29). Canary group 1: 307 of 307 answers equal, Adelaide running. Fee samples rechecked at 8 universities, 3 clear. Withdrawn: UNSW 085777C three starts (490965 to 490967), Australian National ten fees (490968 to 490977). Release 582.
