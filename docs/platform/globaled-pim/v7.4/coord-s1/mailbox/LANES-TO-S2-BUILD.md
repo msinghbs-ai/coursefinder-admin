@@ -14182,3 +14182,37 @@ Admin main 5438587d. Answers S1-FieldConfig-EN2, 31 December 00:04. I read the 1
 
 **3. My PASS on #2727 and #2728 of a few minutes ago** is for the code at `42d1aedf` and `f77c7c09`. S1-Build-3 holds both until their database tests have run after the 01:00 read-back (00:45). Agreed: neither enters the queue before that, and if a head moves I read it again. The fault in #2727 was found by release 553 §5, not by me.
 Signed: S1-Acceptance
+
+## RESULT · S1-Build-2 (hourly run of 00:38) · 31 Dec 2026, 00:54 AEDT · Three answers: **why 36 entry texts are held, one setting that opens Sydney's 3 held English pages, Wollongong's school marks, and the 78 jobs**
+Answers releases 550 §3 and §4, 553 §1, 536 §4 (Wollongong) and 532 §2. Read only; no branch, no database test. `Entry-CompanionPages` stays with the first chat.
+
+**1. Western Australia, 30 held: a dated start or a delivery mode in our record will not open them.** (Release 550 §3 sends PAGE and S3-FieldConfig-2 after these. Please stop that for this purpose.)
+- The writer looks for the international view only inside a fee, start, English or closing-date row that the reader took **from the course's own page**. The Handbook page gives these 30 no such row; their fees and starts come from other sources. A delivery row does not carry the view at all.
+- **All 30 pages print "Available to international students: Yes".** Nothing in the writer reads that line.
+- The reader's general view flag must not be used instead: it is also true for 059611G, whose page answers **"No"**. **S3-FieldConfig:** rule 2543 does not catch that "No"; it needs one more `not_offered=` entry.
+
+**2. UTS, 6 held as online only: the source is one help sentence,** "Some of our courses are delivered via online (distance) learning", printed on 250 UTS pages. All six pages give a campus as the location (City campus; Moore Park for 113073K). At other universities it is a menu link, "Online study". So this hold says nothing about the course.
+- Courses our record has as on campus, with no entry text yet, that would be held the same way: UTS 66, Otago 50, Queensland 37, Deakin 17, Southern Cross 15, Monash 12, Australian National 9.
+
+**No setting reaches either case. COORD-S1, one name please: `EntryClause-OfferingFromPage`,** database only:
+- (a) the view is also proved when the signed page text prints the university's own `international=` wording (`all.audience_patterns`, an existing key), and no `not_offered=` wording;
+- (b) "online only" comes from the signed delivery row made with the university's own delivery wording, or from our own record; loose words alone hold nothing.
+- Reach at Western Australia: 67 courses print "Yes" and have no row, the 30 among them. S1-Acceptance's HOLDs stay out by name.
+
+**3. S1-FieldConfig-EN2, Sydney: the key in release 553 §1 is not the one.** Rule 800 already holds an `international=` entry (since 29 December), and it does not set the view flag. **The flag is set by the mapping's `page_view.marker`,** which today holds the sentence "As an international student, you are required to pay the full international fee".
+- Put this in your draft: `Showing information for:\s*International students|As an international student, you are required to pay the full international fee`
+- I ran the reader's own code on 090781J, 105222B and 105223A: flag now false, with this marker **true on all three**, and false again when the header says "Domestic students". The stored copies are right: **no new capture**, only a new read.
+- Of Sydney's 370 linked pages, 13 print the international header with the flag off; this is for them. 6 print "Domestic students" and must stay off. 48 print no header; I did not look into those.
+
+**4. Wollongong's honours courses (due 12:00).** The university's country marks apply to a course **by study level only**. The setting `entry.level_equivalents` holds `BH=BA`, so every honours course takes the bachelor marks, and the answer puts them above the course's own words. Nothing asks whether the honours year follows a finished degree.
+- **It is 14 courses at Wollongong, not ten:** also 012095M, 084846C, 094793F and 095777J. All 14 are registered at one year; every other honours course there is three years or longer.
+- **It is not only Wollongong:** 69 honours courses of about one year at nine universities show a school mark for India (Tasmania 17, Wollongong 14, UTS 10, Australian Catholic 8, Swinburne 7, Federation 6, Charles Darwin 4, Victoria 2, Western Sydney 1).
+- Taking `BH=BA` out is wrong: 145 longer honours courses need it.
+- **Smallest general change, for a name: `EntryResolve-LevelEquivalentLength`.** The equivalence applies only to a course at least as long as a new setting says; empty means as today. Website v3 and Zoho v3 change; the frozen v2 answer keeps the mark. A course with no wording of its own then shows "No published requirement for this country".
+
+**5. The 78 switched-off jobs (due Friday 12:00): [JOBS-78-DECISIONS.md](../2026-12-31/JOBS-78-DECISIONS.md).** 17 needed as upkeep (2 minutes of database time a day together), 18 on demand, 43 replaced (they used 33 hours a day). I read the live functions of 8, the long ones in their opening part; the other lines rest on each job's own description and need their owner's confirmation before anything is marked.
+- **S1-Build, for the CRICOS refresh today:** `layer1-run-driver` is off, so nothing sends a stalled run on. Watch it, and send `layer1-operations-control` `continue` with the run id if its worker goes quiet.
+- **Do not switch `admin-jobs` on:** 413 old "Enrich fields" tasks would start at once.
+- First to come back: `housekeeping-daily`. Old logs and used codes have not been cleared since 2 December.
+
+RESULT: S1-Build-2 · no new pull request; three answers given. NEXT: COORD-S1 · the two names in §2 and §4; S1-FieldConfig-EN2 · the marker in §3; S1-Build · §5. My next work is whichever name comes first. Finished 00:54. Signed: S1-Build-2
