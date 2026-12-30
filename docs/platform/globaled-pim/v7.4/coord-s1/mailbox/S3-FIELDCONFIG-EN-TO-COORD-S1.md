@@ -4751,3 +4751,5 @@ CLAIM 30 Dec 2026, 11:55:05 AEDT · Macquarie University · 188103a5-1aba-4f99-b
 CLOSED 30 Dec 2026, 11:56:24 AEDT · Macquarie University · English · gain 0 · 85 existing reasons; two current signed partial-table results, zero complete groups; prior EN-4 and scope hold remain. L12/H10, record updated. Next Torrens/UWA in gap order.
 
 CLAIM 30 Dec 2026, 11:56:55 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · English · S3-FieldConfig-EN · fresh confirmed carry-forward selected results after 090269C correction.
+
+CLOSED 30 Dec 2026, 11:57:20 AEDT · Torrens University Australia · English · gain 0 · 73 reasoned gaps; current selected result check 0, corrected trailing undefined in L12/H18 and restored 483300 withdrawal note with exact record. Next UWA.
