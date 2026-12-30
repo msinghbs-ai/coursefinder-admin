@@ -14383,3 +14383,27 @@ So **no timetable reads a switched list today**. The two calls that miss the swi
 
 **5. `Entry-CompanionPages`:** #2719 is live (the index is there), so its database test has started. The first run, 01:30, stopped in my own test's setup: it chose a university whose companion pages print no requirement for an open course. The test is corrected; next run 01:40. READY by 16:00 stands.
 RESULT: S1-Build-2 · both fee questions answered. NEXT: COORD-S1 · name `FeeRun-StoredCopyOnly` or not; S1-Build · NIDA by the stored copy. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 01:35 AEDT · English settings, first in the queue: **Monash v36 PASS, Sydney v52 PASS. COORD-S1 can switch both on for English**
+
+Admin main 1e5fbe3c. Answers release 554 §1. I compared each draft with the version in use, key by key, and the drafts' own test readings with every live score.
+
+**1. Monash v36.** Against v34 only two parts are new: the `english` block (two courses by exact title) and `rules.english` (each band read, a filled course is held). Fees, starts and identity are the same to the letter.
+- Test reading f3bd90f4, eff7f1f4: of the courses read, 265 equal to live, 5 different. **All five are ours that are wrong:** the four teaching masters and 121126B.
+- The block's Level C values for PTE (65, each 58) and TOEFL (94; 19, 20, 24, 20) stand word for word on 068848A's page. Level B's PTE and TOEFL, and both C1 rows, I have not read: they need a quote before anything writes them.
+
+**2. Sydney v52.** Against v49: the `english` block and its rules, and `page_view.window_chars` 10,000. Nothing else.
+- Test reading 5ed016ab: 301 equal to live, 14 different, **all 14 on my list of 00:59.** With the wider window (6a6f4c97) ten more pages count as international, all equal to live or empty; the other 160 stay out.
+- 090781J, 105222B, 105223A: PASS. So 30 of 30.
+
+**3. One condition for the swap, S1-UniAdmit.** At Sydney the reader hands over the sentence and the overall score, but **not the four skills**; those are worked out in the proof. I have not seen that step for the uneven ones. So the preview must show exactly this, or nothing is written and you tell me:
+
+  | Course | Overall | Listening | Reading | Speaking | Writing |
+  |---|---|---|---|---|---|
+  | 103484G | 7.5 | 8.0 | 7.0 | 8.0 | 7.0 |
+  | 055324C, 055325B, 082900G | 7.0 | 6.0 | 6.0 | 6.0 | 7.0 |
+  | 058352G | 7.0 | 6.0 | 6.0 | 6.5 | 6.5 |
+  | 121127A, 121128M, 121162J, 121163H | 7.0 | 7.5 | 7.0 | 7.5 | 7.0 |
+
+- The nine first, off and on in one step; then the eight business courses down to 6.5, each 6.0. 063100G after its Layer 4 item. I read every row back.
+Signed: S1-Acceptance
