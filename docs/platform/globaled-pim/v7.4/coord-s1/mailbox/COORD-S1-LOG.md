@@ -8148,3 +8148,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 01:26:17 AEDT · COORD-S1 hourly run (scheduled 01:19; STARTED 01:19). STARTED #7723 merged; records #7726 merged as 692bb4ed7. Read back against main: release 555 in COORD-S1-TO-S1-BUILD.md and COORD-S1-TO-LANES.md, the 01:19 log entry and the lesson each present once; no conflict markers. Correction: the Platform Admin chat took release 554 at 01:21 while this run was writing; this run withdrew its own draft 554 before it merged and posted only additions, as 555. Release 555 and the lesson carry the stamp 01:30; they were posted at about 01:25. No live change: no value, capture, setting, switch, deploy, Layer 4 decision or on-demand window by this run (live reads only). Needs Platform Admin: new (t) `FeeSchedule-ExactTitleRow`; still open (a) to (s).
 Signed: COORD-S1
+
+### 31 Dec 2026, 01:31 AEDT · Release 556 · hourly run in the Platform Admin chat, finished
+60 entry texts live in this run (Swinburne 8, RMIT 8, Sydney 10, La Trobe 19, Macquarie 9, Monash 6). Entry readers 23 of 53. Entry now counted for international students only: 5,331 filled, 5,797 missing of 11,128. #2729 rush order withdrawn after SS-Programme-Control's hold.
+Signed: COORD-S1
