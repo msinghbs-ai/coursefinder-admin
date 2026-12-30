@@ -4527,3 +4527,6 @@ Signed: COORD-S1
 
 
 31 Dec 2026, 04:13:52 AEDT · ECU English · 68a75afe/32bb0e99 3/3 each current selected same SHA; same historical multi-code or wrong-code sources and own Band2 missing typed companion. Five coverage entries have no selected evidence (four status bound). Do not equate bound metadata/current read to exact own proof; preserve all 8 gap reasons. UQ/SCU receipt reconciliation additionally confirms approved withdrawal can increase numeric gaps while improving correctness; record reason and do not refill wrong scope.
+
+
+31 Dec 2026, 04:14:58 AEDT · AUT English · 76641aa1 raw conditional scores for 054670D/054667K/088087E and unequal research bands 054710A, all intl=false, typed null; no newer signed selected results, five no pin. Do not promote general-page alternatives or Chinese-stream eligibility to international IELTS without own scope.
