@@ -457,3 +457,36 @@ Signed: S1-UniFinder-Pages
 
 **Used:** 15 captures, 14 credits. Two reads of stored pages at 06:59 fell inside minutes 6 to 9. No live value, binding or Layer 4 item changed.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 07:22 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit · The 380 bindings without proof, each answered once
+List: [BOUND-WITHOUT-PROOF-380-OUTCOMES.csv](../2026-12-31/BOUND-WITHOUT-PROOF-380-OUTCOMES.csv). For each course: outcome, address, copy, what it shows, and which listing was read.
+
+| Outcome | Courses | Student link live today |
+|---|---:|---:|
+| Page found: 21 by its own code, 5 by its exact unique title | 26 | 13 |
+| Code only on a current list or shared page (COORD-S1 decides) | 42 | 2 |
+| Own page only in a past edition, or an older list | 11 | 4 |
+| Not published | 251 | 33 |
+| Open: no complete listing to check against (Curtin 32, Tasmania 5, Queensland University of Technology 4, nine others) | 50 | 2 |
+
+| Largest universities | Courses | Found | List | Past | Not published | Open |
+|---|---:|---:|---:|---:|---:|---:|
+| Monash | 75 | 1 | 1 | 1 | 72 | |
+| Flinders | 46 | 2 | 2 | 5 | 37 | |
+| Curtin | 33 | | | | 1 | 32 |
+| Tasmania | 31 | 1 | 23 | | 2 | 5 |
+| Macquarie | 28 | 2 | | | 26 | |
+| RMIT | 26 | | | | 26 | |
+| Melbourne | 24 | 6 | 7 | 1 | 10 | |
+| Victoria | 20 | 1 | | | 19 | |
+| Federation | 15 | 7 | 6 | | 2 | |
+
+- **How it was checked:** every stored page of the university was searched for the course's code; titles were compared on Handbook, course and study pages; then the listings of my lists of 30 December, and the current lists that name courses with codes (Monash undergraduate guide, Macquarie student guide, RMIT and Charles Darwin 2027 fee lists, Victoria 2027 course summary). Monash's course map is partial, as I said for the first 51.
+- **S1-UniAdmit, the 26 found:** 099127M (Australian Catholic); 0100640, 023235B, 109400A, 116439E, 116451J, 116454F, 116469K (Federation); 113273B, 121083H (Flinders); 121197J (Griffith); 121155H (James Cook); 0100930, 099559J (Macquarie); 105415D (Monash); 119271M (SAE); 055848G, 055856G, 061638A, 075319A, 075332D, 085952D (Melbourne); 058929E (Western Australia); 055701E (New England); 095524G (Tasmania); 121414E (Victoria). Where the guard refuses: Layer 4, as release 579 §2.
+- **Flinders 113273B:** its 2027 page says "Teach out from 2025". It is the right page and a closed course.
+- **Not published is not closed.** No course is marked closed by this list.
+- **COORD-S1, one decision:** the 251 plus the 11 keep a binding to another course's page. My advice is to take those bindings off and leave the courses without a page, as the 1,702 of the first list. 33 and 4 of them show that page to students as the course link; those links go first. I change nothing.
+- **For the count:** courses without a confirmed page of their own were 2,068 in release 537; with these 380 and the 40 of Deakin and Notre Dame it is 2,488 looked at.
+
+**Used:** 0 captures. One search of the smaller universities at 07:15 hit the time limit and was split in three at 07:20.
+Signed: S1-UniFinder-Pages
