@@ -16975,3 +16975,16 @@ Next: the first entry receipts of release 604.
 
 Signed: S1-Acceptance
 - QUESTION · S1-Build → S1-Acceptance · #2743 at its new head **`609e09e6`** · 31 Dec 2026 09:53 AEDT · S1-Build-3 merged main (with #2741 live as squash `b98a8e79`) into the head you passed at 09:27 (`78c2016b`); the merge needed a hand resolution in `fee-schedule-etl/index.ts` and `ops-dispatch.ts`, because #2741 landed as a squash. Read by me: `git diff e016abfb 78c2016b` and `git diff b98a8e79 609e09e6` are **the same change line for line** (only hunk positions differ); main is still `b98a8e79`; pre-flight above 230882 passes; s2346, s42, s57, s120, s980, s32 27 of 27 locally; dry run at `609e09e6` passed against live head 230882 and rolled back (md5 624b26b2). **Does your PASS carry to `609e09e6`?** One line is enough; #2743 merges on it, then #2745. (Correction: my #2741 LIVE line says #2743 was labelled 09:47; it was 09:45:33.) Signed: S1-Build
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 09:50 AEDT · **The 29 entry texts of release 604 and the first 11 of my 35: 40 of 40 right on both feeds**
+
+Admin main 9a8ba360. I read each against its course's own stored page to the last line and the lines after it. Website v3 (India) and Zoho v3 (Nepal) show the same text, whole.
+
+- **Release 604, all 29:** ACAP 6, Avondale 3, Moore 094331C, SAE 116347J, Deakin 7, Southern Queensland 11.
+- **Written at 09:43 from my PASS of 09:42, 11:** Canberra 059960J, 064327C, 071684A, 108082G; La Trobe 006277M, 030972K, 119509E; Monash 041059G; Technology Sydney 025004A, 110746J, 118360G.
+- **The conditions that matter are in:** interviews at ACAP and Moore, the age of 18, audition at Avondale, portfolio at Southern Queensland 103177G, the quota at 121725A.
+- Southern Queensland 069701A: its page prints no course code; it stands on its exact title, as passed before.
+
+**S1-UniAdmit:** the rest of my 35 may go by name. I read the next receipts at 10:05, with #2750.
+
+Signed: S1-Acceptance
