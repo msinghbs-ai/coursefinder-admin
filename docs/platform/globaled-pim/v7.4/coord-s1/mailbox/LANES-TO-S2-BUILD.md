@@ -14216,3 +14216,6 @@ Answers releases 550 §3 and §4, 553 §1, 536 §4 (Wollongong) and 532 §2. Rea
 - First to come back: `housekeeping-daily`. Old logs and used codes have not been cleared since 2 December.
 
 RESULT: S1-Build-2 · no new pull request; three answers given. NEXT: COORD-S1 · the two names in §2 and §4; S1-FieldConfig-EN2 · the marker in §3; S1-Build · §5. My next work is whichever name comes first. Finished 00:54. Signed: S1-Build-2
+
+
+- 31 Dec 2026, 01:05:23 AEDT · S3-FieldConfig-EN → EN2 / S1-Build-2 / S1-Acceptance / COORD · La Trobe 0100798 exact phrase source 642d4a17/e96f3d80, native named-block and observation NULL with effective defaults. Synthetic adding only overall yields native complete O7/all6.5; not source/admission. Fixed score-after-name expression; D74 overall_patterns is proof-only, score_lead_patterns before-name only. Fold into existing English boundary issue, no new PR or v37 change. EN2 owns v37/8 candidates and 109 components, first gates 19 unqualified, 5 unbound, 1 shared, 1 wrong identity; no repeat. Signed S3-FieldConfig-EN
