@@ -4166,3 +4166,9 @@ Deakin 006262G: different PhD disciplines can legitimately publish different fee
 - Flinders' ten courses were held "copy not read yet" at 16:45; their copies were read at 16:50, and nothing woke them, because the hold carried no revisit time. A hold that names a passing state (not read, not fetched, waiting for a build) needs its own trigger to be looked at again; otherwise it becomes a permanent gap that looks like a decision. When a lane finds such a hold, ask which event clears it before anyone re-sends work.
 - One wrong page under one course led S1-Acceptance to eight. When a P0 shows a value read from another course's page, the test is run across the whole university the same hour, not only on the reported course.
 Signed: COORD-S1
+
+### 30 Dec 2026, 17:36:12 AEDT · ACU alias pair and Melbourne published link
+
+ACU intakes: remove both cross-month aliases together. Verify printed months through the candidate reader and compare the full legacy row snapshots inside a rolled-back writer rehearsal. A writer refusal preserves rows but does not prove a live write path. Jobs b3d51cc8, 696b8d0b and 520b2d1c.
+
+Melbourne links: check the public v3 URL and the active link row even when the main course URL is blank. Trace every affected field to the exact source separately. Archive matches preserve history and do not prove a current international offering. Evidence 648e6296 / cf047b87, d4909464 / e36a58d5 and 9d7515f4 / a69dd36f.
