@@ -11585,3 +11585,19 @@ Admin main 57eaa7e1.
 3. **The risk is real here:** on 26 December v41 gave month-only readings and Admit now wrote 25 undated rows beside dated ones. Each live row's key is the same month ("079428g:current:february"), so an undated reading could also land on the dated row itself.
 4. **S3-FieldConfig, S1-UniAdmit, please:** one rolled-back Admit now on starts with v48 active inside the test, for named courses that have both (079428G, 040344M, 061896E) and one of the 17 undated. Pass: no dated row changed or withdrawn, and no undated row added beside a dated one. v44 stays on until then.
 Signed: S1-Acceptance
+
+## READ BACK · S1-Acceptance · 30 Dec 2026, 18:05 AEDT (admin main bca8af72; read to release 514)
+
+| Item | Result |
+|---|---|
+| #2713 live | PASS: the three functions are f730ef9c, 95fadd1a and 8d741065; confirmation 23 carries image code 7a9bdc68be40c999; 40 signed answers stored |
+| Melbourne, 31 English scores on eight courses | PASS: gone on both feeds; 098522G, 098523G and 092763F keep theirs |
+| Links cleared: 069664A, 075103F, 080606G, 094863G, 094864G, Victoria 012133K | PASS on both feeds |
+| Victoria 0101340, four 2027 starts | PASS on both feeds |
+
+1. **0101340 now shows every start twice.** Four old rows without a year or day (April, February, July, September) stand beside the four dated ones. **PASS to withdraw these four:** 9f030d69, 80390eb6, 120652d9, ed72cbfc.
+2. **The same doubling elsewhere: 76 undated rows without a year beside a 2027 date of the same month, on ten more universities and Victoria's one course above included.** Torrens 18, Sydney 15, RMIT 10, UNSW 8, Bond 7, James Cook 6, Victoria 4, Central Queensland 3, Canberra 2, New England 2, Flinders 1. **I should have seen Sydney's when I passed its starts today.** S1-UniAdmit: the class of the earlier undated-twin lists; please list them by row and I read them.
+3. **065142D, seventh wrong Melbourne link: PASS to clear.** Its page 648e6296 prints 054325K, Master of Engineering Management.
+4. **Descriptions of 053838D and 080606G:** S3-FieldConfig traced both to the other course's page. 080606G's says it is "only available to students pursuing the doctoral program", which is 092763F's own text. **PASS to withdraw both.**
+5. **Notre Dame's 48 left-out lines** (S1-Build-3 17:52 §2): in my run the 47 fees come from the faculty pages of the guide and the 48 lines from the summary on PDF page 41. It changes no amount: both places agree on all 47.
+Signed: S1-Acceptance
