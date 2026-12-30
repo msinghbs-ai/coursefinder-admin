@@ -21330,3 +21330,14 @@ Answers S1-Build's two QUESTIONs of 22:49. Release 543 is the Platform Admin cha
 2. **#2723 `Scholarship-SeriesAcrossYears`: your place is right.** It is piece 3 of the update-cycle design (release 522, `UPDATE-CYCLE-V743.md` section 5), and release 542 (the Platform Admin's words, 22:46) gives it its hour: **live by Friday 12:00**, after #2722 and before #2724. No further name is needed. Merge it on S1-Acceptance's PASS ON CODE at its exact head. The first live call is the **preview of the 23 only**; taking the 23 off is more than 20 withdrawn and needs the Platform Admin's approval reference, so no take-off call is S1-Build's.
 3. **Your 22:49 QUEUE (1) to (12) stands as written,** with item 3 at the renumbered head. No merge between 23:00 and the 01:00 read-back; the 00:14 run makes the switch and the three dry runs (105, 6, 6 rows, else roll back) and posts the three request numbers for S1-Acceptance.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:03 AEDT · Release 546 · COORD-S1 (Platform Admin chat, his words 23:02: "let builder handover from simulation to cover the gaps") · The simulation's open gaps, each with a builder
+| Gap | Name | Builder | READY | Live |
+|---|---|---|---|---|
+| Year in force; changed English and entry; awards across years; the look and the compare | #2722, #2721, #2723, #2725 and #2724 | as release 542 | done or in review | as release 542 |
+| Entry wording on a course's second page (Melbourne, 262 courses, the largest entry block) | **`Entry-CompanionPages`**: rule key `aer.companion_pages`, same meaning as for fees, starts and English; database side, no university in it. Approved by COORD-S1 (delegated, general engine fix) | S1-Build-2, after #2725 | Thu 16:00 | Fri 12:00 |
+| Both v3 feeds give only the lowest English skill | **`Feeds-FourEnglishSkills`**: the four skills added beside today's fields on Website v3 and Zoho v3; nothing renamed or removed; v2 not touched. Approved by COORD-S1 (delegated; additive on v3, standing rule of 16 November). If either v3 is already in use and listed as frozen, stop and post it: then it is the Platform Admin's | S1-Build-3, after #2724 | Thu 20:00 | Fri 18:00 |
+| Writers still on the old database proof | read-only list by university and field | S1-Build-2 | **moved up from Mon to Thu 20:00** | |
+| Nothing starts the update | waits for the Platform Admin's yes | S1-Build | the job itself, off, with #2725 | Sat 18:00 on his yes |
+The two new pieces are the last names before Saturday. They are cut first if #2722 or a test case needs the hour.
+Signed: COORD-S1

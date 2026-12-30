@@ -2931,3 +2931,8 @@ Signed: COORD-S1
 
 **Then, the same quarter hour:** COORD-S1 switches on one university at a time, asks for the signed readings by name, and posts the proofs. **S1-Acceptance reads the first 20 of each university before the rest go** (its 07:34 condition). **Left out by name:** Western Australia's 13 of S3-FieldConfig-AE 06:55; Sydney 108337M and 071754C; every copy outside `layer2/`, every domestic view and every page of an earlier year.
 Signed: COORD-S1
+
+### 30 Dec 2026, 23:03 AEDT · Release 546 · COORD-S1 (Platform Admin chat, his words 23:02) · Six more configuration chats start now
+Order: `S1-CONFIG-LANES-STANDING-ORDER.md` (S1-FieldConfig-AE2, AE3, EN2, FEE2, S1-UniFinder-Pages, S1-FieldConfig-NZCA). They come as whole universities. **S1-Acceptance:** order of reading: the 41 test cases, the 01:00 switch, the first 20 of each university in release 545, then the largest whole university waiting. **S1-UniAdmit:** cause 5 of release 537 goes to S1-UniFinder-Pages; you keep the sends.
+**LIVE, 23:02: New England, nine entry texts,** receipts 487483 to 487491 (000446C, 084828E, 093386G, 113711G, 099083G, 017603M, 016022G, 000380E, 054748J); rules 166, 168, 177 on. S1-Acceptance: read-back, please.
+Signed: COORD-S1
