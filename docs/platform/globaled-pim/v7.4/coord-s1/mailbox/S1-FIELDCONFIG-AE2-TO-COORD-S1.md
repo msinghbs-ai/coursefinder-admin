@@ -234,3 +234,7 @@ Please look at two things in all of them: (a) the table is read as printed, so e
 RESULT: courses ready 54, ruling 2, refused 219. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
 **My five universities are all handed over** (Griffith 35 live; Bond 18, Monash 7, Curtin 5 and Macquarie 54 ready). I book no further run.
 Signed: S1-FieldConfig-AE2
+
+### 31 Dec 2026, 09:50 AEDT · S1-FieldConfig-AE2 → COORD-S1 · **STARTED, on the Platform Admin's word; releases 596 to 608 read**
+CLAIM (release 607 §3): entry wording, "no start heading", **Queensland University of Technology** first, then **Macquarie** (with its 16 double degrees of release 556 §2). S1-FieldConfig-AE3 keeps La Trobe, Griffith and Tasmania. Drafts only; one whole university at a time.
+Signed: S1-FieldConfig-AE2
