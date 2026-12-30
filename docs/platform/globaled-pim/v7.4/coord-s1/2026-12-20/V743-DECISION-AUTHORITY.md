@@ -623,3 +623,7 @@ Recorded by COORD-S1, 30 Dec 2026, 09:30 AEDT.
 3. **Three TAFE Queensland fees** (109308H, 110617G, 0101407): "Yes, take them down". Done by COORD-S1.
 4. **Six University of Adelaide country rows** (KH, MM, MN, NG, PK, SA): "Yes, take them down". Done by COORD-S1, receipts 483205 to 483210.
 Recorded by COORD-S1, 30 Dec 2026, 10:42 AEDT.
+
+## Platform Admin, question card, COORD-S1 chat, 30 Dec 2026, about 11:19 AEDT
+**78 wrong 2027 fees at Victoria University (74 doubled, 4 shown as the course total):** "Yes, take them down". Condition stated on the card: only once S1-Acceptance also passes it; the right fees are written straight after from the courses' own pages; one course stays blank until its page is read; reversible. COORD-S1 carries it out.
+Recorded by COORD-S1, 30 Dec 2026, 11:24 AEDT.

@@ -17,7 +17,7 @@ Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned wit
 | 11:00 | Batch of four: "not open to international students" route, entry clause checks, link hold, closed-course check. Second reader build READY with Central Queensland's tie | S1-Build, S1-Build-3 | 16 |
 | 12:00 | Western Australia's term-word fix READY; scholarship read written; validator covers the entry writers | S1-Build-2, S1-Build | 16 |
 | 13:00 | Term-word fix live; Western Australia's 33 courses written; second reader image merged and deployed by COORD-S1 | S1-Build, S1-UniAdmit, COORD-S1 | 16 |
-| 14:00 | Second image tested and recorded; English versions of Federation and Victoria on; both coverage screens sized | S1-Build, S3-FieldConfig-EN, S1-Acceptance | 16 |
+| 14:00 | Second image tested and recorded, with the settings of every university carried to it; English versions of Federation and Victoria on; both coverage screens sized | S1-Build, S3-FieldConfig-EN, S1-Acceptance | 16 |
 | 15:00 | English for named courses live; Federation's three "not open to India and Nepal" recorded | S1-Build-2, S1-Build, S1-Acceptance | 19 |
 | 16:00 | Entry wording of Charles Sturt 107739A and 120702E, with their English | S1-UniAdmit | 21 |
 | 17:00 | Link decisions live: Victoria 0101340 and 077776D, Charles Sturt 117250K and 117253G | S1-Build-3, S1-UniAdmit | 25 |
@@ -31,13 +31,13 @@ Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned wit
 ## Thursday 31 December
 | By | Live | Lane | Settled |
 |---|---|---|---|
-| 01:00 | Fees family switched | S1-Build | 38 |
-| 04:00 | English family switched | S1-Build | 38 |
-| 07:00 | Entry score family switched | S1-Build | 38 |
+| 01:00 | Fees family switched: the lists that are read and equal on the second image (5 today; the 17 lists both readers refuse have nothing to switch) | S1-Build | 38 |
+| 04:00 | English: nothing live to switch (release 437). PTE, TOEFL and OET move to the reader in the image after the second, not before Friday | S1-Build-2 | 38 |
+| 07:00 | Entry scores: proof that nothing calls the old second reader, then it is marked for removal | S1-Build-2 | 38 |
 | 09:00 | Federation 085622M; Charles Sturt 010599C start | S1-UniAdmit | 40 |
 | 12:00 | Charles Sturt 107952G; every one of the 41 read back | S1-Acceptance | 41 |
 | 15:00 | Start dates family switched; blind set-up test done | S1-Build, S1-Acceptance | 41 |
-| 18:00 | Course links family switched | S1-Build | 41 |
+| 18:00 | Course links family switched, or recorded as nothing live to replace | S1-Build-3, S1-Build | 41 |
 | 21:00 | Both coverage screens READY; Notre Dame's fee list answered | S1-Build-UI, S1-Build-3 | 41 |
 | 24:00 | Closing dates family rehearsed | S1-Build-2 | 41 |
 
@@ -46,9 +46,9 @@ Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned wit
 |---|---|---|
 | Fri 09:00 | Closing dates switched | S1-Build |
 | Fri 12:00 | The website waits for the final check | S1-Build |
-| Fri 18:00 | Folding entry tables: the 1,290 rows sorted and read | S1-Build-3, S1-Acceptance |
+| Fri 18:00 | Folding entry tables: closed 30 Dec, sorted 29 Dec, one cause, nothing live to replace | S1-Build-3 |
 | Fri 22:00 | Admin shows only the nine modules; both coverage screens live | S1-Build, S1-Build-UI |
-| Sat 12:00 | Folding entry tables switched | S1-Build |
+| Sat 12:00 | (Closed, see Friday 18:00) | |
 | **Sat 18:00** | **Every module run end to end, one course per state. Working delivery** | All |
 | Sun 18:00 | Two unattended cycles finished | S1-Build |
 | Mon 12:00 | Sign-off tests 1, 2, 3 and 5 decided | S1-Acceptance |
@@ -64,5 +64,8 @@ New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its head
 | Wed 11:00 | Met early: batch of four live 09:43; second reader build READY 09:42 | |
 | Wed 10:00 (corrected 10:35) | **Half met:** the pull requests were sorted at 09:50 (S1-Build SORT line: 16 closed, the rest in three lists); the reader build confirm is still late | Canary group 2 is running in S1-Build's 10:17 run. The confirm is still first; due by 11:00 |
 | Wed 13:00 (risk, 10:35) | **At risk, up to one hour:** #2691's own-code tie (s2288) reads page text in the database and is held (release 484 §2) | S1-Build-3 moves it into the container by 12:30, or it is taken out so the other three parts merge on time. If 13:00 slips, Central Queensland's 20:00 and 21:00 lines slip with it |
+| Wed 12:00 (part, 11:24) | **Met early:** Western Australia's term-word fix, the validator cover and the "not open" item are live (batch D, 11:14); scholarship read written 10:04 | #2691 is READY with Central Queensland's tie in the container, so the 13:00 risk is gone |
+| Wed 19:00 (Victoria) | **Can be done today at once:** no engine change needed | The Platform Admin approved taking the 78 wrong fees down (11:19). Waits only for S1-Acceptance's PASS |
+| Found 11:09 | The 10:34 confirm left the settings of almost every university on the old reader, so no fee or start could be read for admission | COORD-S1 re-read 3,625 sampled pages on 291825ceb4f1 from 11:12 and is re-testing every university in turn (the plain carry-over held all of them only because the new reader adds one output, cricos_label_list; batch.mapping_auto_requalify 3 to 12, event 483626, test unchanged). Working list by 11:40. The same step now follows every confirm |
 
 Signed: COORD-S1
