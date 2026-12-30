@@ -3950,3 +3950,5 @@ LESSON: Changed retained fixture is a conflict rather than unchanged control; pr
 Finished: 30 Dec 2026, 12:02:42 AEDT
 
 STARTED 30/12/2026, 12:48:06 AEDT · restart · academic entry only; check current mandates and live status, then continue exact named proof and India/Nepal/global gap dispositions.
+
+CLAIM 30/12/2026, 12:50:23 AEDT · Federation University Australia · academic entry only (IN/NP/global separate) · resumed prior hand-on; independently read back release 493 exact scoped exclusions and 085622M whole-clause gate; no replay or self-approval.
