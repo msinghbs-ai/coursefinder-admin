@@ -4044,3 +4044,5 @@ NEXT: Charles Sturt named entry_clause signed results only after #2713 LIVE and 
 RESTART LINE: CSU / CQU / Federation | academic entry India, Nepal, global separately | CSU 125/126 on (not AE module switch); UWA 113–117 prior drafts | no new reader job; Amtech correction 484938/484939; UWA stored signed e74898fc / 770e4fe3 | #2713 LIVE plus signed native entry_clause and independent PASS, CQU route, #2714 publication (country-free separate check), Amtech independent readback; #2715 Friday own-selector cases | no replay; process named accepted result, then next gap order. 
 LESSON: Exact accepted withdrawal removes incorrect values, not admission gain; verify consumer display separately. A country mention is not a country qualification; keep India CBSE/CISCE, Nepal and country-free global distinct.
 Finished: 30 Dec 2026, 17:04:42 AEDT
+
+STARTED 30 Dec 2026, 17:55:10 AEDT · restart · fresh academic-entry coverage, signed operation/reader gates and exact accepted correction readback; India, Nepal and global kept separate.
