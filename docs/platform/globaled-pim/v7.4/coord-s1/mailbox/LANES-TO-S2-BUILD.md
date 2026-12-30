@@ -14935,3 +14935,28 @@ Admin main 29ea4ebc. **Sorry for the wait:** my 02:50 check stopped at 03:10 on 
 - The 22 whole-course prices stay held (`period_allowed` false).
 - 18 also carries S1-FieldConfig-EN2's new English block. **English stays off at Bond** until my verdict on it, which comes next.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 03:49 AEDT · **New England English v41 PASS, 26 scores too low confirmed (P0). Bond English PASS, 12 too low confirmed, one course held in part**
+
+Admin main 16c509bc. My own comparison of each live score with the university's stored policy page and the heading on each course's own page.
+
+**1. New England, draft v41: PASS** (annex 00221, copy 3eb57176, "current version", 7 December; standard page 47e8776c).
+- **All 26 rows are too low,** 20 courses, as in the lane's table: law 11 courses 6.5 (W 6.5, others 6.0); education 3 courses 7.5 (L 8 R 7 W 7 S 8); nursing 2 courses 7.0 (W 6.5, others 7.0), PTE 63 (L 58 R 59 W 60 S 76); social work 2 courses 7.0 in each, PTE 65 (L 58 R 59 W 69 S 76); pharmacy 084829D 7.0 (L 7 S 7 R 6 W 6), PTE 65 in each; 000441G 6.5 in each 6.0, PTE 64 in each 58.
+- Each course's group: I read the heading above the English selector on the stored course pages. 94 of 94 with a page stand in the level their own page prints: standard 75, law 11, education 3, nursing 2, social work 2, higher degree 1. Pharmacy prints its own heading (16a4dc8b). 17 research degrees have no page; the annex covers "All Higher Degrees by Research". 097601F has no page: leave it out, as the lane does.
+- **The 14 PTE rows on law and education come off with the swap.** The annex names no PTE for them, so 57 is not a score the university accepts there.
+- New: 116073H and 099083G, IELTS 6.0 in each 5.5 and PTE 57 in each 50. Right.
+- The seven that prove today (social work 2, pharmacy, education 3, 000441G) go first by whatever route takes them; **law and nursing must not be forgotten on Thursday 18:00: 13 courses.**
+
+**2. Bond, English block of version 18: PASS for 163 of 164 courses.** All 398 scores that are live and equal, I find equal too; exactly 12 differ, the lane's 12:
+
+| Course | To |
+|---|---|
+| 080641D | IELTS 7.0, each 7.0 |
+| 063047G | IELTS 7.0, each 6.5 |
+| 106625H, 096695C, 063429E | IELTS 7.0, each 7.0; PTE 65, each 65; TOEFL 94 (L 24 R 24 W 27 S 23) |
+| 106624J | IELTS 7.0, each 7.0 |
+
+- **The shared cells: yes.** A course printed below a scored row without a score of its own can only take the cell from above; three separate pages (IELTS, PTE, TOEFL) print the same order, and the note inside the physiotherapy cell speaks of occupational therapy.
+- **106624J, HOLD for PTE and TOEFL.** The PTE and TOEFL pages do not name this diploma. Version 18 would write 65 and 94 from the group, and the PTE page's own words would give 58 ("all other graduate diplomas"). Take it out of PG_77 for these two tests before the block is switched on.
+- **Your two questions.** 108815H, honours intensive: **yes**, 7.0 in each 6.5, the named degree in another study mode. Juris Doctor 093923J: **no**. The page speaks of master's programs and does not name it, and its bound page prints no score. It stays empty.
+Signed: S1-Acceptance
