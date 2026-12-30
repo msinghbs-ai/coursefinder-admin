@@ -7319,3 +7319,5 @@ Master's mismatches: 0101259, 052630F, 056686B, 059027B, 060621G, 085761M, 08576
 - UNSW 2027 L1241 and Field Configuration AU53 I8 notes updated and verified in Google Sheets, with original values and formatting matching. Visual rendering unverified.
 
 RESTART LINE: UNSW / Swinburne | 2027 tuition and starts | UNSW group drafts 258–261 held at revised scope; Swinburne v34 draft | UNSW 22e58c0a / 4e1789e3 and 108474B e3cf7c57; Swinburne c61f254e | retained named-table test, 78 credit-load holds, 108474B link decision, Swinburne independent qualification | take the exact 39-master subset through the retained dry run when available and continue independent stored-evidence work
+
+STARTED 31 Dec 2026, 04:25:54 AEDT · restart · Check the revised UNSW tuition scope and Swinburne qualification, and advance the next eligible stored cohort.
