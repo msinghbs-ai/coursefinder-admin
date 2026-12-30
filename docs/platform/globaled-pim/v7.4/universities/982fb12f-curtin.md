@@ -1386,3 +1386,6 @@ Curtin Environment and Climate Emergency 0101365/0101366/0101367: current intern
 | 121214B | [Master](https://www.curtin.edu.au/study/offering/course-pg-master-of-sustainability-and-climate-leadership--mc-sclead/?region=int) | copy 2606ff78, fee and dated start already present |
 
 The older international guide names the 010136 codes without proof of a current 2027 edition; no additional link or cohort scope established. No capture or rebind.
+
+### 31 Dec 2026, 00:53 AEDT · S1-FieldConfig-AE2 · entry wording
+Drafts 236 (headings; replaces 233), 234 (fee lines), 235 (footnote marks), tested on 3,626 stored offering pages. 148 gaps: 1 ready now (074577B), 4 ready after a rebind to their `region=int` copy (054627G, 121206B, 121214B, 0100022), 3 for a ruling, 2 held, 138 refused by reason. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.

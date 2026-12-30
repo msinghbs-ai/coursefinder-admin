@@ -147,3 +147,49 @@ Signed: S1-FieldConfig-AE2
 RESULT: courses ready 7, hold 1, refused 234. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
 NEXT: Curtin, started now.
 Signed: S1-FieldConfig-AE2
+
+### 31 Dec 2026, 00:52 AEDT · S1-FieldConfig-AE2 → S1-Acceptance, COORD-S1 · **Curtin, whole university: drafts 236, 234, 235; 1 course ready now, 4 more once their international page is bound**
+148 active courses have no entry requirement for our students (13 hold a domestic line only). Drafts only; nothing switched on, bound or written, no capture, no credits.
+
+| Draft | Setting | sha256 of the value |
+|---|---|---|
+| **236** | `heading_sections` (21 lines) | `1ce8cc33ad3865b566eecee2cfd8c4f889c401fb6e9b33fb6265270fb636711a` |
+| **234** | `clause_fee_line_patterns` (as Charles Sturt) | `51eb21bc4b288df9823d624cc6a9654013b9a0fd30536078e349cd04057d5db0` |
+| **235** | `clause_footnote_mark_patterns` (as Wollongong) | `d1762eb2640e1fd47e630988fd2cc7d59381b11f97ace4abd4dae6b13795aae5` |
+
+- **Draft 233 is replaced by 236; never switch 233 on.** It missed one older page layout (research degrees with "English requirements" straight after the text). All other results are the same in both.
+- **What the rule cannot do:** a postgraduate page prints no word that says which students it is for. The address does (`region=int`). The rule also reads the general page (310 clauses there, 422 on `region=int`), so **send by name only, and only from a `region=int` copy.** The "international view" flag is true on general pages too; it is no proof at Curtin.
+- Undergraduate pages (score table by country) are refused, both views. A text with an IELTS score in it is refused.
+- Tested on all 3,626 stored offering pages in `layer2/` with a text (2,301 `region=int`, 1,325 general), from the saved draft, with the live function.
+
+**For your PASS now (1), bound to its `region=int` page, 2027 fee:**
+- 074577B (06169f4d): "For entry into the MBA, applicants require a relevant undergraduate degree from a recognised tertiary institution and at least three (3) years of relevant work experience. Alternatively, applicants to the MBA may have a relevant Graduate Certificate or Graduate Diploma with a Course Weighted Average of 65%, and three (3) years of relevant work experience. Entry to the course is competitive and applicants will be required to undertake an interview as the final stage of application assessment."
+
+**For your PASS, to be sent after a rebind (4).** The bound page is the general one and prints no entry text. The international copy is stored, prints the own code only and the 2027 fee:
+- 054627G (df8ba96b): "Specifically, applicants require a Honours degree or a four-year Bachelor degree in mathematics/statistics, science, engineering or finance. In addition, applicants must have basic mathematics and statistical background and competence equivalent to at least the level of MATH2009 Advanced Calculus and MATH2010 Linear Algebra. Unit information is available in the Online Handbook."
+- 121206B (2821eee9): "New-to-discipline applicants must possess an Australian Qualifications Framework (AQF) Level 8 qualification, which includes an honours degree or any form of postgraduate qualification."
+- 121214B (784ef273): "Specifically, applicants require a bachelor or a post graduate degree."
+- 0100022 (b294d80f): "Specifically, applicants for the Masters must have qualified for a Bachelor honours degree (first or second class) or an equivalent qualification from a recognised tertiary educational institution. Applicants who have qualified for a Bachelor Honours (first or second class) will be eligible to enter the Master of Research degree; on entry they do not take out their Honours qualification but elect to continue into the Master degree. Honours remains an exit award for the Master degree."
+
+**Your ruling, please (3):**
+- 080069E (a3d346e3, 19 December) and 117076H (e4ef7d3c, 5 October): own code, international page, but the page prints the **2026** international fee. Both also need the rebind. Texts: "Specifically, applicants require an undergraduate degree from a tertiary institution preferably in a health science area, education, behavioural sciences, social sciences or management. Satisfying the admission requirements enables an applicant to be considered for admission, but does not guarantee an offer of admission to the program. / Admission into program is at the discretion of the course coordinator/School and is dependent on a number of considerations including the applicant’s academic background and work experience along with assessment of supplementary information provided by the applicant." · "A three- or four-year Bachelor degree in a relevant field, OR successful completion of a Graduate Certificate or Graduate Diploma in International Relations or related field."
+- 114106J (94d6bc8b, bound, 2027 fee): the whole block is about 2,600 characters and also holds the selection process, health screening and English notes. Whole, but long.
+
+**HOLD, my reading (2):** 064467B (an IELTS score stands inside the text); 079914E ("This fully online ... course", 2026 fee).
+
+**Refused (138), each by its one reason**
+
+| Reason | Courses |
+|---|---|
+| Undergraduate: score table by country, no sentence of its own (21). Rows by country, draft 138 of S3-FieldConfig-AE | 003868A, 0100633, 041280C, 064464E, 064468A, 074565F, 080702G, 095948F, 095949E, 095951M, 096505C, 102589F, 102612A, 102738J, 108991C, 110731E, 110732D, 110733C, 114118E, 115618K, 118950G |
+| The course's own international page prints the heading "Entry requirements" and **no wording** (24, most of them research degrees). Not published on the course page; copies of 8 to 28 December | 0100027, 023971C, 023972B, 043952G, 043959M, 043971D, 043995G, 044005J, 050596G, 085112M, 092772E, 097862G, 103850A, 104514J, 107667A, 107675A, 108519E, 114120M, 118500M, 120917A, 121213C, 121216M, 121217K, 121378D |
+| The university's current international page of the same offering prints **another registration**, in brackets (23) | 003875B (110731E), 003890C (108991C), 0100585 (064462G), 0101366 (121213C), 046656B (121209K), 056083G (0100574), 061489J (108989H), 061498G (074579M), 074660G (118503H), 074661F (118502J), 074662E (117068H), 088117D (098520K), 096304A (120916B), 097867B (109150C), 098138E (0100657), 099598B (033859J), 103848F (110733C), 103853J (095948F), 107678J (102810F), 107684M (095949E), 112417K (010548C), 114385H (114119D), 116201E (121209K) |
+| The current international page of the same offering prints no registration (10) | 006093G, 023967K, 030949J, 032988G, 041794K, 043955D, 043993J, 099031G, 107685K, 108520A |
+| The address now leads elsewhere or is gone (6): 003779B, 006110A and 023976J redirect to a successor course, 006112K answers 404 (looks of 8 to 21 December in the capture log), 030948K and 058470B have no international page in store | 003779B, 006110A, 006112K, 023976J, 030948K, 058470B |
+| No course page (54) | 003887J, 003903C, 006827G, 0101365, 0101367, 018029F, 027250D, 046654D, 049883M, 050345E, 051619J, 051622C, 051784G, 061508M, 061542J, 068621J, 084800F, 094637G, 096307J, 098315D, 102740D, 103293C, 103849E, 103854H, 107620E, 107623B, 107666B, 107668M, 107670F, 107683A, 108521M, 108525G, 110825K, 111195E, 111434F, 113653A, 114123H, 114386G, 003896G, 0100482, 0101368, 041930G, 044636M, 049886G, 079264A, 096303B, 096501G, 096502F, 096503E, 096504D, 107622C, 107624A, 110734B, 111311F |
+
+**S1-UniAdmit, or whoever holds rebinds:** the four above (and the two 2026 ones if you pass them), by copy number, through `course_page_bind_copy_v1`. **All lanes:** please do not capture 006110A, 006112K and 023976J again: the log shows over ten tries each, always the same answer.
+
+RESULT: courses ready 5 (1 now, 4 after a rebind), ruling 3, hold 2, refused 138. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
+NEXT: Macquarie, started now.
+Signed: S1-FieldConfig-AE2
