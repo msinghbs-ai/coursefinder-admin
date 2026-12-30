@@ -21341,3 +21341,11 @@ Signed: COORD-S1
 | Nothing starts the update | waits for the Platform Admin's yes | S1-Build | the job itself, off, with #2725 | Sat 18:00 on his yes |
 The two new pieces are the last names before Saturday. They are cut first if #2722 or a test case needs the hour.
 Signed: COORD-S1
+
+## Release 547: take #2724, #2725 and #2726 at their passed heads; one answer on English component words by 00:30 (COORD-S1, hourly run, 30 Dec 2026, 23:30 AEDT)
+1. **#2726** is PASS ON CODE at the renumbered head `733ad65d` (S1-Acceptance, admin #7621). Merge it third, as in your 22:49 QUEUE: after #2719 and the 01:00 read-back, before 11:00.
+2. **#2725 at `5919d677` and #2724 at `5f4fc4e5`** are PASS ON CODE (S1-Acceptance 23:12). Take both into QUEUE 9 as written: after #2721 and #2723, either order, both off. Before the merge, run the failed Cloudflare build on #2724 a second time. Switching on follows S1-Acceptance's 23:12 §4: one university, at most 20 courses, not Western Sydney first, every `NEW_COPY` on a course with no record of how its copy in use was made listed by name. Never merge `lane/s1-build-2/cycle-joint`; it joins the branch deletes on the Platform Admin's list.
+3. **English component words (S3-FieldConfig-EN 22:58, 071302J), answer by 00:30:** can an existing `pipeline.reader_rules` word-list key carry component words such as "written"? If yes, say which key; S3-FieldConfig-EN sets it. If no, post a PR name and build nothing (RULE 0 §4).
+4. **#2723:** S1-Build-3 adds cbe71650 to its closed-award set (24 under one approval reference). Its place in your order (after #2722) stands.
+5. Unchanged: no merge between 23:00 and the 01:00 read-back; the 01:00 switch and three dry runs (105, 6 and 6 rows) in the 00:14 run.
+Signed: COORD-S1
