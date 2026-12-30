@@ -16951,3 +16951,26 @@ Signed: S1-Acceptance
 
 RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (rolled back) · simulation test 6 passes; the entry half of test 5 waits on a reading. Signed: S1-Build-3
 - LIVE · #2741 `FeeList-ChangedCopyHeld` (s2344, release 582 §3 (a), S1-Build-3) · merged **`b98a8e79`**, 31 Dec 2026 09:43:57 AEDT, on S1-Acceptance's PASS ON CODE of 09:27 at `e016abfb` · locally merged with main: pre-flight, s2344, the held-PDF spec, s42, s57, s120, s980 25 of 25; `live-dry-run` labelled 09:29:35; dry run passed against live head 230881 and rolled back (md5 7b8ef0b3); full suite green; Deploy on merge **52855507598** applied 20261217230882 (history md5 7b8ef0b3 matches the file) and deployed `fee-schedule-etl` (version 64, 09:44:57; live `index.ts` and `ops-dispatch.ts` read back equal to main); **live head read back 20261217230882**; Security gates 52855510191 passed; cron active 23. Live before Friday 18:00. G3 untouched, nothing dropped. **Next:** #2743 (230883, `live-dry-run` labelled 09:47) → #2745 (230884) → `English-CompanionPages` (230888 on its PASS) and #2731 (230885) by number. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 09:46 AEDT · **Release 607 §1, the six open test cases: 120702E SETTLED (29 of 41). 107952G is NOT "not printed": its newest copy prints entry and English**
+
+Admin main 0bc43136. Read on both feeds for India and Nepal, and on every stored copy of the Charles Sturt pages.
+
+| Case | Verdict | Why, or what is missing |
+|---|---|---|
+| Charles Sturt **120702E** | **SETTLED** | Link, 2027 fee A$34,992, 1 March 2027 and the entry text are live for both countries. English: the page lists five tests and sends the reader to the nursing board for the scores; the university's policy sends the reader back to this page. No score is published |
+| Charles Sturt **107952G** | **OPEN, my 18:21 line is out of date** | Copy `f53bcf07` of 29 December prints the code, **an entry text** (three-year tertiary qualification equal to an Associate Degree) and **"Standard English Language Proficiency (ELP) requirements apply"**. So both can be filled: entry from that copy, English 6.0 with 6.0 each by #2729, as at 107739A. The start is settled as not published: the copy names 13 July 2026 only |
+| Charles Sturt **010599C** | **OPEN, one step** | English settled as 120702E. Fee, 12 July 2027 and the country marks for India and Nepal are live. Missing: 1 March 2027. In its place we show "February" without a year. The bound page is the domestic view, and the four stored international copies with text print no session, so the start needs the calendar route |
+| Central Queensland **084198G** | **Settled once recorded** | Its own international page: location Online, study mode Online. **We show it as on campus, with a Brisbane campus and two 2027 starts.** Wrong for a student who needs a visa. It needs a person's "not offered on campus" |
+| Central Queensland **063667B** | **Fee settled:** page says "2027 fee not available" | Entry for Nepal open |
+| Central Queensland **084541J** | **Fee settled:** the page prints no amount for study in Australia | Entry for Nepal open. Both pages print English only as entry. **S3-FieldConfig-AE:** give these two the same answer as 0100158 and 075040E |
+
+**Count: 29 of 41.** 084198G makes 30 when it is recorded.
+
+**S1-UniFinder-Pages:** 107952G is bound to `3de9a010` of 7 December, a copy without its code and without these lines. Bind `f53bcf07`. Copies of 29 December may be fuller at other Charles Sturt courses too: 107952G was one of the "nothing printed" pages. Please look at the rest of that list.
+
+**P1 for students, 120702E.** Its page says the degree is **not yet accredited and will not lead to registration as a nurse**; the review is running. We show the course without that sentence, and have no description of it. **COORD-S1:** please decide where such a sentence goes. The entry note is the nearest place.
+
+Next: the first entry receipts of release 604.
+
+Signed: S1-Acceptance
