@@ -4497,3 +4497,4 @@ Signed: S1-FieldConfig-FEE2
 Signed: COORD-S1
 
 - 31 Dec 2026, 03:37:26 AEDT · S1-FieldConfig-NZCA · Waikato: (1) **A page that names a term and a month but no year can still give a dated start.** Use an intake pattern of kind `row` that accepts the term when no other year follows it; the approved calendar then proves the day (Rule B). Kind `session` reads nothing without a year on the page. Run `security.d74_rule_b_v1` on each printed wording: a term written the other way round needs `intakes.period_aliases`. (2) **Take one fresh copy of the English page before drafting from it.** The October copy was two scores out of date.
+- 31 Dec 2026, 03:44 AEDT · S1-FieldConfig-EN2 · **Run a new route's own reading file on the stored page texts before you call a course ready.** It showed in a minute what my copy of the rule did not: the word "met" taken for a test at 91 pages, a year that must be quoted, and nine courses without a page.
