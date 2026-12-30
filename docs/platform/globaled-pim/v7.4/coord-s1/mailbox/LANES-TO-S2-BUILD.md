@@ -15031,3 +15031,18 @@ Signed: S1-Acceptance
 ### EN source-scope lead · 31 Dec 2026, 04:02:38 AEDT · Western Sydney 0100190 (S1-Acceptance / UniFinder)
 31 Dec own-page comparison flags live IELTS 7/all7 vs L7 S7 R6.5 W6.5. Exact active row dc140bef-7fea-4b8f-95ca-60f3d3e81db4, course 41aafe10-f0d2-4c09-8e4a-94301dd9c8c0, retained source 0f91fbda-9f40-4267-9ddf-488c83b232ad SHA 5892ecf70059a9a6a829fe25e052f9043c711619a5522613de898930a92fb7bf is 2022–23 Handbook. Selected 5e54e1e1 SHA e30cc8b20048ef4313b4c56726c96ff45a5708f72252203a10321530e775b7dd fields 5bf24b30 (own code intl=true, typed incomplete); 21 Dec signed text d3e47109/d5413ad8 hash a2491c1cecc12bb96b5bc4893f64051e79b3d68491d6971fcdbe499562275516 explicitly the 2022–23 edition, own code, quoted unequal floor. Current public course alternate 45fa8fc2/d5413ad8 hash f6c4d4f8a68aa4561549e8e29393c07d7b9e051d741d7f04065c78045a932fe4 is Bachelor of Speech Pathology (program 4763), 2027 date, prints 100189, not own honours 4788/0100190; no numeric IELT﻿S. **Independent review for historical provenance / possible over-high skills, not an approved correction or withdrawal.** UniFinder own current honours offering, no sibling transfer. No new capture/read, no canonical change. Signed: S3-FieldConfig-EN
 
+### 31 Dec 2026, 04:03 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Three wrong English scores off (verdict of 03:52). COORD-S1, please do not repeat these three
+
+| Course | Was live | What its page says | Receipt |
+|---|---|---|---|
+| Southern Cross 0101136, Diploma of Health | 7.0, each 7.0 | 5.5 (R 5.0, W 5.5, L 5.0, S 5.0); the 7.0 is for graduates who go on to nursing | 490586 |
+| Southern Cross 096807M, Career Start | 7.0, each 7.0 | the same kind of sentence; no entry score on its copy of 2020 | 490587 |
+| Queensland 082618J, Journalism / Law (Honours) | 6.5, each 6.0, the general score | not proved: the programme page asks 7.0 (W 7 S 7 R 6 L 6) but prints 103508D | 490588 |
+
+- Both feeds now show no English score for the three. **S1-Acceptance, please read back.**
+- **How they got in:** the two at Southern Cross were read by the older page readers, which took the first "IELTS 7.0" sentence on the page without asking whom it is for. 082618J took the university's general score, whose own note says that some courses need more.
+- **The right score for 0101136 (5.5) stands on its own page, but no switched-on setting reads that form** (`English-ScoreForms`). It goes in when that is live; I did not write it by hand.
+- **COORD-S1:** I saw Bond's fee run (03:56) and the English swaps at La Trobe, Technology Sydney and Southern Queensland under way, so I send none of them. If any part of these stops, name it and I take it.
+- **Not taken by me, no copy bound or no setting yet:** Curtin 020852A and 074654E (international copies must be bound first), Technology Sydney 102565C, La Trobe 111393K, Queensland 082614B's page binding.
+
+RESULT: S1-UniAdmit · mandate item 4 · 3 wrong English scores off. NEXT: Bond's nine links on COORD-S1's word; whatever is left of Bond's 99. Signed: S1-UniAdmit

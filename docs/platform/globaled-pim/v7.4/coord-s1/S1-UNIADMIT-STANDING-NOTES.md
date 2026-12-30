@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 03:34 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 04:03 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -303,3 +303,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **03:04, 31 Dec 2026.** **Federation 121283M: HOLD by S1-Acceptance 03:00, never lower it; 7.0 in each skill stays. This replaces every earlier line that calls its swap ready.** Western Sydney v43 (release 563): on the PASS and the switch send 0101791, 121423D, 121424C, 121468B by name, only these four; a page fee there only when its amount stands in no row of the 2026 list. Technology Sydney, no value for these 20 doctorates until each has its own page: 008663G, 008681E, 009469A, 032320G, 036570B, 058666A, 085255G, 102188A, 110084J, 110085H, 110086G, 110087F, 110089D, 110090M, 110091K, 110092J, 110093H, 110094G, 110096E, 110461M.
 
 **03:34, 31 Dec 2026.** The 20 student links of release 566 §4: DONE Notre Dame 116913F (489985). Never send again as they stand: Flinders 077675J, La Trobe 104937H, 104953H, 106834K, Queensland University of Technology 083019B, Macquarie 083811M (`LINK_REPLACED_REJECTED_OR_HELD`; need a Layer 4 decision or a named engine change). Waiting for COORD-S1's word: Bond 093908G, 093909G, 093910C, 093915J, 093916G, 093918F, 093921M, 099216K, 111665B and University of Theology 083086B, by Admit now `links`, by name. Hold: Melbourne 085950F (Layer 4 open), La Trobe 104952J, 111474J. Before any link: `security.course_link_hold_basis_v1(course, 'official_course', address, null)` read only. Western Sydney: version 44 takes the place of 43, and its fees wait for `Qualify-CaseYearFromList` (release 566 §2); the four are not sent before that.
+
+**04:03, 31 Dec 2026.** DONE, never repeat: English off at Southern Cross 0101136 (490586), 096807M (490587) and Queensland 082618J (490588), on S1-Acceptance's verdict of 03:52. The right 5.5 for 0101136 waits for `English-ScoreForms`. **COORD-S1 is sending Bond's 99 fees (unit of 03:56) and the English swaps at La Trobe v38, Technology Sydney v44 and Southern Queensland v16: read the live rows before sending anything there.** Open after that: Curtin 020852A (7.5, L 8 S 8 R 7 W 7, copy 45e6290a) and 074654E (6.0 each 6.0, copy 1d0c1c86) once bound; Technology Sydney 102565C; La Trobe 111393K.
