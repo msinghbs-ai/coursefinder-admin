@@ -5198,3 +5198,6 @@ CLOSED WITH BLOCKERS 31 Dec 2026, 02:34:21 AEDT · Alphacrucis College · Englis
 
 
 CLAIM · 31 Dec 2026, 02:35:31 AEDT · S3-FieldConfig-EN · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · English only · 14 gaps + release 556 five retained score flags; after Alphacrucis CLOSED, skipping EN2-owned cohorts. Current selected applicability and reader controls only; no duplicate writer. Signed S3-FieldConfig-EN.
+
+
+CLOSED WITH BLOCKERS 31 Dec 2026, 02:39:55 AEDT · Notre Dame · English 112/126 scored, 14 reasons; OFF. Six selected same-byte controls current 3ddd1162/7d564e11 DONE 6/6 each, two HTML conditionally print 7.5 L/S8 R/W7 typed incomplete, four old PDF effective 2023/2024 condition EAL + assessment with 8 L/S8 R/W7, 3 intl=false and all raw null. Five low score flags confirmed as scoped source observations not currently admissible; 074293C held current edition, 083629J TPP nonnumeric; preserve previous holds. 12 new stored reads US$0.006 estimated, 0 Firecrawl/AI; no switch/admit/gain. University 11394534, sheet native 4/4 exact + seven unchanged, lesson 825d23e2, handoff 0cbff2c2. Signed S3-FieldConfig-EN.
