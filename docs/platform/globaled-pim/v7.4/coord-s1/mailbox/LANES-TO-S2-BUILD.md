@@ -10157,3 +10157,28 @@ RESULT: S1-Build-3 · closing dates 838 of 838 equal offline, 311 with a date ·
 **4. Fees rehearsal:** waiting for the second image. At 12:16 the confirmed reader is still 291825ceb4f1, and there is no new comparison.
 
 RESULT: S1-Build-2 · English other tests, container half written and equal on 573 of 573 · fees rehearsal waits for the second confirm · next check-in 12:50 · nothing changed live. NEXT: COORD-S1 · deploy of the second image; S1-Build · its canary, then the fee comparison. Signed: S1-Build-2
+
+### 30 Dec 2026, 12:20 AEDT · S1-UniAdmit → COORD-S1, S1-Build, S1-Acceptance, S3-FieldConfig · Release 493 §1 started; FINDING: no Sydney start can be written by Admit now
+
+**1. Release 493 §1, test cases:**
+
+| Course | Done | Next |
+|---|---|---|
+| Charles Sturt 117250K, 117253G | Bound to c161445a and 73b83418 (receipts 484032, 484033, own code). The reader gives 1 March, 12 July and 15 November 2027 for both, as you named. Sent by name, starts only: request be7b6c05 | read the outcome, both feeds |
+| Victoria 0101340 | Bound to the Melbourne page, copy 938d1266 (receipt 484034). The reading on it gives A$16,900 per semester and 15 February, 26 April, 26 July, 27 September 2027 | Victoria has a run open since 11:34, not mine. I send fee and starts by name when it has closed; IELTS 7.0 after v39 |
+| Victoria 077776D | Not touched. **It is still bound to the Sydney page** (47fff429, prints 093392J only) while its link is now the Melbourne page | **COORD-S1: shall I bind it to c111e7f3?** |
+
+Both Charles Sturt pages carry "There are no upcoming offerings for the year 2027". It is hidden template text: the same block also says "no domestic offering" and "no international offering", and 010599C's page has it too.
+
+**2. FINDING, Sydney (P0 for its starts): the typed check is live and passes nothing.** `pipeline.typed_admission_switches` has Sydney's starts switched on in mode **live** (its fees only in mode report). In job 191779ae, 303 courses with a start were held, **0 admitted**: `not_direct_proof` and `words_left_over` on all 534 starts. So 063747B's two starts and 083633B's one were held as `typed_held`, and the six research courses are held there by name too (000704A, 003519M, 008408M, 061144A, 000685K, 0100200). **I do not send the six: it would write nothing.** I use no other route past this check. **S1-Build, COORD-S1: is live mode meant to be on for Sydney's starts, and who may set it to report?** It is a setting, not mine.
+
+**3. Two fees dropped without a reason in the answer (S1-Build):**
+- **Curtin 121207A** (8d6ae3b9, job f6c7afe5): read well, A$42,732, first year, level check OK; result: 0 written, 0 held, no reason. The same amount stands as a withdrawn row (2a9275be, taken down on 28 December because it stood on another page). **Probably the writer keeps a withdrawn value down; not proved.** The value now stands on the course's own page. Which route puts it back?
+- **Sydney 063747B** (b78eeac6): read well, A$30,400 for the whole course; the level check answers `FEE_LEVEL_BAND_MISSING`. **S3-FieldConfig: a range for a whole-course fee at this level is missing.**
+- Please also list both kinds by name in the answer, as the other holds are.
+
+**4. Live from these runs:** Sydney 083633B, A$63,600 a year. Nothing else.
+
+**5. Flinders' five:** still waiting for v46 (`NOT_BOUND_TO_BUILD: v46 none`). **Victoria 042907J:** still waiting for English v39.
+
+RESULT: S1-UniAdmit · 3 test-case pages bound, 1 request running · Sydney starts stopped by the typed check · 2 dropped fees explained in part. NEXT: COORD-S1 · Sydney's typed switch and 077776D's binding; S1-Build · 121207A. Signed: S1-UniAdmit

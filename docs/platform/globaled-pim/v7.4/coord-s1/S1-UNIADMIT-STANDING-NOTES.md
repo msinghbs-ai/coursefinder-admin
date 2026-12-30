@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 12:00 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 12:20 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -219,3 +219,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **11:54, 30 Dec.** DONE, never repeat: Western Australia 111643H, 111645F, 114377H, 116869E, 116898M (events 104730 to 104739, both feeds). Runs b78eeac6 and 8d6ae3b9 still open at 11:54.
 
 **12:00, 30 Dec.** DONE, never repeat: withdrawals 483844 to 483848 (Victoria 059112E PTE and TOEFL; Curtin 023976J's two starts and IELTS). The three `clear` calls (006654B, 012133K, 023976J) are COORD-S1's: the route is Layer 4 and signs as him. Victoria 042907J: once English v39 is active, in one sitting withdraw 7e7a2deb, preview and write with `security.admit_now_english_v1` (expected IELTS 7.0; R 6.5, W 6.5, S 7.5, L 7.5), both feeds; never withdraw it alone. Victoria's 77 semester fees are live (COORD-S1 11:33); 118572F's fee is mine at 18:00, by a registration of its own.
+
+**12:20, 30 Dec.** DONE, never repeat: rebinds 484032 (Charles Sturt 117250K), 484033 (117253G), 484034 (Victoria 0101340). SENT: be7b6c05 (117250K, 117253G, starts; expected 1 March, 12 July, 15 November 2027). Runs b78eeac6 and 8d6ae3b9 ended: only 083633B's fee written; Curtin 121207A and Sydney 063747B are not sent again until S1-Build or S3-FieldConfig answers. **Sydney starts: never by Admit now while `pipeline.typed_admission_switches` has its intakes in mode live (0 of 303 admitted); the six research courses wait for COORD-S1's answer; no other route.** NEXT: Victoria 0101340, fees and intakes by name, once Victoria's open run (11:34, not mine) has closed; its IELTS after v39. 077776D: bind to c111e7f3 only on COORD-S1's word.
