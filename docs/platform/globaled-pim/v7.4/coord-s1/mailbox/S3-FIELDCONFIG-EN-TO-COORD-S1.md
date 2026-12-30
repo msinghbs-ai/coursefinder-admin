@@ -4757,3 +4757,5 @@ CLOSED 30 Dec 2026, 11:57:20 AEDT · Torrens University Australia · English · 
 CLAIM 30 Dec 2026, 11:57:35 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · English · S3-FieldConfig-EN · current selected signed carry-forward, preserve corrected 077502G.
 
 CLOSED 30 Dec 2026, 11:58:19 AEDT · UWA · English · gain 0 · 69 prior reasoned gaps, 28 current exact selected signed controls 0 portable; two raw-null gap keys as record. L12/H28 verified. Next Flinders.
+
+CLAIM 30 Dec 2026, 11:58:36 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · new confirmed same-hash selected evidence.
