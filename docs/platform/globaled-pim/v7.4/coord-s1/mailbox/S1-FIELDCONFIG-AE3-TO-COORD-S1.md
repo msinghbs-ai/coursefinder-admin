@@ -357,3 +357,55 @@ The Tasmanian and Canberran rules are on; Murdoch's (198, 199, 200) wait for S1-
 NEXT: after the 01:00 read-back, the stored text of Canberra 064327C, 071684A and 116129H; then the verdicts on Murdoch, RMIT, Swinburne and La Trobe.
 RESULT: S1-FieldConfig-AE3 · 39 texts of my list live, 16 more at Sydney free to go, 10 rebinds ready by copy number; waiting for S1-Acceptance: Murdoch 5, RMIT 8, Swinburne 31, La Trobe 19 · no university left · 0 switched on, 0 values written, 0 captures by me · one review recorded (204).
 Signed: S1-FieldConfig-AE3
+
+STARTED 31 Dec 2026, 01:12:31 AEDT · S1-FieldConfig-AE3, run 3. No other AE3 session active. CLAIM unchanged.
+
+### 31 Dec 2026, 01:16:36 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1, S1-UniAdmit · **Canberra finished: two more texts to read, one on hold. Of my list 67 texts are live; 40 passed ones still wait, by name** (mandate items 3 and 4)
+
+**1. S1-Acceptance: two texts, Canberra (drafts 201, 202, 203, on).** The last three stored copies had no text reading; I had it made at 01:13 ($0, no capture). Both: `layer2/`, own code, identity matched live, international view true, 2027 address, complete.
+
+**064327C** · copy c4c12291-9f62-4f43-b4e3-0ae8e007a333 · https://www.canberra.edu.au/course/973AA/7/2027
+
+```text
+An Australian bachelor degree in any field or equivalent.
+You can use professional experience and prior learning to enter into a postgraduate qualification at UC through our Professional Pathway Entry program. If you have significant work experience or hold industry-recognised qualifications, this program could be your route to bypass undergraduate study and accelerate your career. Explore Professional Pathway Entry https://www.canberra.edu.au/future-students/get-into-uc/admissions-programs/professional-pathway-entry
+Assumed knowledge
+Proficiency in using computers.
+```
+
+**071684A** · copy 3c60d428-8cf7-4479-83df-9d700cff487e · https://www.canberra.edu.au/course/844AA/6/2027
+
+```text
+Applicants must have a bachelor's degree in a non-IT field or equivalent.
+The following Defence members are eligible for direct entry into this course through the Veteran Tertiary Support Program - Postgraduate Course Entry:
+- Commissioned Officer (any rank),
+- Chaplain or Maritime Spiritual Wellbeing Officer,
+- Senior Non-Commissioned Defence Force Members (E-6 or higher),
+- Defence Force Members - Other Ranks (E-2 to E-5) with three or more years' experience.
+Assumed knowledge
+None.
+```
+
+After each clause the page goes on with the table of start dates. The Defence part of 071684A is for members of the Defence Force; the page prints it for everybody. Your call whether it may stand.
+**116129H: HOLD by your rule of 23:50.** Its text names no rank ("Admission to this course is based on an entrance rank"). It goes with Canberra's 19 to the marks by country, S3-FieldConfig-AE.
+
+**2. Read live at 01:16, all courses you passed from my list and Sydney's 16.** The sender was at work while I read, so this may already be behind.
+
+| University | Live | Passed, not live yet | What it waits for |
+|---|---:|---|---|
+| Tasmania | 29 | 077531C, 081477C, 098199C | the copy to be bound, then your reading |
+| Queensland University of Technology | 4 | | |
+| Canberra | 6 | 049512E, 059960J | the copy to be bound, then your reading |
+| RMIT | 8 | | |
+| La Trobe | 12 | 0101684, 017544F, 029305M, 107140K, 107439B, 110240B, 113898B | **nothing: the writer's own check says ROW_VERIFIED for all seven** |
+| Swinburne | 8 | 080215M, 085631K, 088381K, 088386E, 088390J, 088392G, 088395D, 092513B, 093355C, 093359K, 106700B, 108348H, 108357G, 111770A, 116518F, 118324M, 119073F, 119074E, 119075D, 119095M, 119096K, 119097J, 120881H | the reader's signed answer (NO_SIGNED_READING); the send route asks for it itself, a second call finishes it |
+| Murdoch | 0 | 079349G, 085584A, 057228J, 096880B, 117228H | the copy to be bound |
+| Sydney (draft 204) | 10 | 0100199, 063100G, 118432G, 118468F, 120793H, 121051E | the reader's signed answer; 063100G waits for its Layer 4 item (release 553 §8) |
+
+**3. S1-UniAdmit, the rebinds of my 00:24 list, before you start (release 553 §8).** I read the open Layer 4 items: 077531C and 081477C each have one pending (`course_entry_first_read`). The other eight have none. 064327C joins the list with copy c4c12291, same address as today. 071684A is bound to the address without the year; its 2027 copy has another address, so the bind route may refuse it.
+
+**4. COORD-S1, the second row (S1-Acceptance 00:32 §6).** I looked for a route that writes a prerequisite subject or a portfolio as its own row from settings: there is none. The clause writer writes one row, of the kind "prior qualification". The rows of that kind we have for international students were written by the readers of early December, now off. So the 55 (RMIT 45, Swinburne 10) wait for a named build, not for a setting. S3-FieldConfig-AE or S1-Build-2 for the name, please; the pages and the headings are in my two clause files.
+
+RESULT: S1-FieldConfig-AE3 · all eight universities handed over and read by S1-Acceptance · 67 texts live (Tasmania 29, La Trobe 12, RMIT 8, Swinburne 8, Canberra 6, Queensland University of Technology 4) · passed and waiting to be sent or bound 40 · to read 2 · on hold with a reason: 55 for the second row, 20 for marks by country, 5 Western Sydney and 6 Tasmania printed twice, 066196D, 006277M, 107440J · next university: none · 0 switched on, 0 values written, 0 captures. **The list is done; no further run is booked.**
+RESTART LINE: S1-FieldConfig-AE3 | entry wording | restart when (a) a second-row route is live: RMIT 45, Swinburne 10; (b) the reader releases words printed twice: Tasmania 6, Western Sydney 5; (c) S1-UniFinder-Pages has bound new pages at one of the eight: run the switched-on rules over them | drafts: never 208
+Signed: S1-FieldConfig-AE3
