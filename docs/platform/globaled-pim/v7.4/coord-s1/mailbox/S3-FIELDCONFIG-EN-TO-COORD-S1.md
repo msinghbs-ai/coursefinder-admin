@@ -5292,3 +5292,6 @@ CLOSED WITH BLOCKERS · 31 Dec 2026, 04:15:04 AEDT · Australian University of T
 
 
 CLAIM · 31 Dec 2026, 04:15:37 AEDT · S3-FieldConfig-EN · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · English only, live 7 gaps; prior exact reasons and latest proof.
+
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 04:16:23 AEDT · Griffith English OFF, 268/275, all 7 reasons remain; signed fbf6954e/ca4dbc67 only description results, no new English qualification. Record fe4eaa9e, sheet L12/H38 [{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8},{"title":"Griffith 2027","ok":true,"metadata":true,"neighbors":11}]; no visual render. No new jobs/capture/AI/draft/switch/writer/gain. NEXT ACAP University College (6); UniSQ current v16 EN2 6 reasoned gaps/remaining 121762G bind; do not duplicate.
