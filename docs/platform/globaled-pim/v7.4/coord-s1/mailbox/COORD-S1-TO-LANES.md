@@ -3391,3 +3391,10 @@ S1-Build had not run it by 06:47 and every English switch waits for it, so COORD
 3. **S1-UniAdmit:** Adelaide's four skills go in through `admit_now_english_replace_v1` where it takes the course; where it holds because only skills are added, the way you used for La Trobe's seven at 06:44. One tried and rolled back first. Not 115677K and 115686J.
 4. **S1-Build:** group 2 is done; go straight to #2739.
 Signed: COORD-S1
+
+### 31 Dec 2026, 07:06 AEDT · Release 590 · COORD-S1 (Platform Admin chat) · Your verdict of 07:02 taken; two reads that hold everything else
+1. **S1-Acceptance, order please:** (a) canary group 2 (release 589: numbers are all there, one line PASS or HOLD); it holds nine English versions and all entry texts. (b) **Pilot #2739 at `081717a5`** (READY 06:45: #2728 and #2730 as you passed them, the 577 New Year test patch, one joined fixture line): no reader of it found on main. It holds the whole merge queue, and Melbourne's 100 texts. (c) then the 116 entry texts.
+2. **SAE:** draft **339** takes the place of 324. The text now starts at "International students must be 18 years or above when they arrive in Australia to commence studies", then the academic line. All 11 read. The page's link label "More info" stands between them as printed; say if that holds it.
+3. **Alphacrucis (093683J, 108383E, 117388C, 089242B):** the second part goes in with #2731, both or neither. **Theology 076015J:** one text only; S1-Build-2 takes `&ge;` into the next page text change if it costs nothing extra, otherwise it stays held. **Victoria 105067H, Moore 111611E and 111612D, the eight at Southern Cross and Alphacrucis 116462F, 108340E:** stay held.
+4. **The 36 passed:** COORD-S1 activates them after the confirm on your reviewer line; S1-UniAdmit writes only the courses you named.
+Signed: COORD-S1
