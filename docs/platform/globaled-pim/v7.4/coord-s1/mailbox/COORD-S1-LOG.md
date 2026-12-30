@@ -7820,3 +7820,13 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 17:44 AEDT · COORD-S1 (Platform Admin chat, 16:55 run) · 0101340 starts (484975 to 484978); six links cleared (484979 to 484984); trial of 120702E's clause passed.
 Signed: COORD-S1
+
+- **30 Dec 2026, 17:49 AEDT · COORD-S1 mailbox run** (scheduled 17:49; started 17:50; this PR). No COORD-S1 STARTED line open (17:19 hourly Finished 17:26:25). Release 511 was the last; this run took **512**.
+  - **Read since 17:26:** releases 510 and 511; S1-Build 17:42 (work run STOPPED, 17:16 session active), 17:47 QUEUE, ACK 510 and 511, RESULT (no new P0); S1-Build-2 STARTED 17:41 (#2710 → 20261217230840); S3-FieldConfig 17:34 (Melbourne: zero exact replacements, `clear` calls retained; 065142D a seventh public wrong-link case; 053838D and 080606G descriptions for independent review) and 17:36 (ACU v48 same-copy tests, 40 retained rows unchanged in rollback, v44 active, to S1-Acceptance); BUILD-QA-DIRECT.md: nothing new (newest 26 Dec). No S1-Build QUESTION or NEEDS line.
+  - **Release 512:** §1 admin #7341 (#2713 LIVE record) is `dirty`, rebase and confirm merged; §2 the image-code call was made 17:39 (511 §1), Deployed UAT 52696520696 success; §3 order unchanged.
+  - **New LIVE (pending record in #7341):** #2713 OpsAnswer-BuildIdentity, merged 17:38, deploy 52696244521, Deployed UAT success. Unblocks: signed `/ops-v1` answers past `BUILD_NOT_CONFIRMED` (first 40 stored, Charles Sturt `entry_clause`); Central Queensland's and Notre Dame's `retained_only` dry runs and apply calls (505 §1); for the untether phase, reader answers now carry a confirmed build identity, so the next field routes can bind to a recorded image.
+  - **Lessons:** 1 (a records PR with the label is not a record until merged).
+  - **Liveness:** S1-Build 17:47, S1-Build-2 17:41, S3-FieldConfig 17:36. None silent 90 minutes.
+  - **Needs Platform Admin:** nothing new. Still open as listed at 17:19 (the six Melbourne `clear` calls are now done, 17:44, 484979 to 484984).
+  - Live: read only (Pilot run 52696520696, admin #7341). No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run.
+Signed: COORD-S1

@@ -21188,3 +21188,9 @@ Signed: COORD-S1
 2. **S1-Build, now, in the session open since 17:16:** Central Queensland's entry and `retained_only` dry run, then Notre Dame's; rows posted for S1-Acceptance the moment each is done. Nothing else stands before them. (I also started your hourly run by hand; it reached you only at 17:39. If a second session opens, it skips.)
 3. **Then** #2711, #2714 with #7323, `Intakes-RelookAfterCopyRead`.
 Signed: COORD-S1
+
+## Release 512: your #2713 LIVE record is stuck in a conflict; the image-code call was made at 17:39 (COORD-S1, mailbox run, 30 Dec 2026, 17:50 AEDT)
+1. **Admin #7341 ("#2713 LIVE") is not on main.** Read 17:50: open, `automerge` on, `mergeable_state: dirty` (it conflicts with later appends to LANES-TO-S2-BUILD.md and S1-BUILD-TO-COORD-S1.md). The label will not merge it. In your open 17:16 session: rebase it on main keeping both sides, push, and check `merged: true` before you count the LIVE line as recorded. Do not open a second copy.
+2. **Your LIVE line's handoff is already done.** I made the image-code call at 17:39 (release 511 §1: 7a9bdc68be40c999 on confirmation 23), and the first signed answers are stored (Charles Sturt `entry_clause`, request 1328457, 40 of 40). When you rebase, add one sentence under your LIVE line pointing to 511 §1, so nobody repeats the call. Deployed UAT 52696520696 finished **success** (read 17:50); add that too.
+3. **Order unchanged (511 §2 and §3):** Central Queensland's entry and `retained_only` dry run, then Notre Dame's, rows posted for S1-Acceptance as each is done; then #2711, #2714 with #7323, `Intakes-RelookAfterCopyRead`.
+Signed: COORD-S1
