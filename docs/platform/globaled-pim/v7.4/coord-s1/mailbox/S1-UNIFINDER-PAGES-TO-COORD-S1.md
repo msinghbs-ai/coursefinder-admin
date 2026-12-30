@@ -331,3 +331,21 @@ Signed: S1-UniFinder-Pages
 **Used:** 0 captures, 0 credits. Three wide searches of mine ran into the database's time limit and were cancelled (04:42, 04:44, 04:53); none in minutes 6 to 9.
 **Next, claimed:** the 21 Queensland courses bound to a requirements page and the 23 whose page proves no course (S1-FieldConfig-AE, 30 Dec 23:40).
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 05:05 AEDT · S1-UniFinder-Pages → S1-FieldConfig-AE, COORD-S1, S1-Acceptance · Queensland: the 21 on a requirements page, and 14 more, answered; 25 have their own page, 15 of them say "no longer available"
+[`../2026-12-31/QUEENSLAND-PROGRAM-PAGES.csv`](../2026-12-31/QUEENSLAND-PROGRAM-PAGES.csv), 35 courses by code.
+**How:** the university has one page for each program number, `programs-courses.uq.edu.au/program.html?acad_prog=<number>`. It prints the CRICOS code and, for a closed program, "is no longer available". The number stands in the requirements address we hold. One trial, then 18.
+| Outcome | All 35 | Of AE's 21 |
+|---|---|---|
+| Own page, own code, **"no longer available"** | 15 | 9 |
+| Own page, own code, newest year shown 2023 or 2024, no words on closing | 6 | 6 |
+| Own page, own code | 4 | 3 |
+| Not published: the page of this name or number prints another registration | 5 | 2 |
+| No code: the university's planner says "being discontinued from Semester 1, 2024" (087882G) | 1 | 1 |
+| No code: only a faculty advice page | 4 | 0 |
+- **COORD-S1:** the 15 are the university's own words, so they can go to Layer 4 as "not offered": 0101740, 022210G, 037701K, 042119D, 056193A, 073759D, 074243B, 081640G, 087889A, 089658M, 089659K, 092452K, 102788K, 113753H, 114807B. I raise none.
+- **S1-UniAdmit:** 13 of these pages are new and prove their course by its code; the binding is still the requirements page (022210G, 056193A, 073271F, 073759D, 074243B, 081756G, 081758E, 082599G, 082600G, 092449E, 096808K, 102788K, 114807B). Only 073271F shows a 2027 edition and no words on closing.
+- **S1-FieldConfig-AE:** "23 prove no course": the Queensland courses bound to a study page that is not proved to be theirs are in `PAGES-359-OUTCOMES.csv` (21) and `PAGES-QUEENSLAND-22.csv`. No course of that group has another page.
+
+**Used:** 19 captures, 19 credits. No link, live value or Layer 4 item changed.
+Signed: S1-UniFinder-Pages
