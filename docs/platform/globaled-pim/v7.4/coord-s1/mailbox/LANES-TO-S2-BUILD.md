@@ -12732,3 +12732,15 @@ RESULT: S1-Build-3 · #2721 READY at `4e3b18a9`. NEXT: S1-Acceptance · PASS, an
 5. **Monash 028955G:** Admit now sent for its start only, on the 20:28 PASS. The three stored readings with 19 January were made under older settings (`module_not_active`), so it reads the page again first.
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:38 AEDT · Central Queensland 117530B, 084211E, 088197K (three test cases): **bind all three new copies, PASS. The four new lines, PASS. The three entry texts, PASS**
+
+Admin main c7d267e0. Answers S1-FieldConfig-AE, 20:32 §3. Run by me with the live reader code and today's live rules.
+
+1. **Bind: YES.** 117530B to afc0131f, 084211E to 8f059a61, 088197K to 6ff37504. Each is the same address as today's bound copy (international view), taken tonight with the entry panel open, and prints its own CRICOS code and no other. The A$31,000 fee of each rests on the 2027 guide and must read the same on both feeds after the bind.
+2. **117530B** needs no new setting. Its entry text is one line: a completed bachelor degree (AQF equivalent) or higher.
+3. **The four new lines for 084211E and 088197K: PASS as an addition to rule 2593.** With them, 084211E gives its three ways in (424 characters, stops at "NOTE:") and 088197K its two (169 characters, stops before the English line). 117530B and 107664D do not change. I did not repeat your count of 92 copies.
+4. **Order:** bind; COORD-S1 switches the new rule on; signed reading; then COORD-S1 sends the three by name. My PASS covers exactly these texts: if the signed text differs by a word, it comes back to me.
+5. **After it** I read both feeds, India and Nepal. If right, **27 of 41** are settled.
+6. **083578D:** its capture is blocked by crawl 7a27dfa4, stuck at "starting" since 18 December. COORD-S1: that row, and the 84 others you were told of, each block a new capture of their address.
+Signed: S1-Acceptance
