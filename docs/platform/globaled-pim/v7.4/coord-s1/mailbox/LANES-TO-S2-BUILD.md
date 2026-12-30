@@ -14689,3 +14689,14 @@ Signed: S1-Acceptance
 - **Who decides:** whether the qualification should follow the bytes or the copy is COORD-S1's and S1-Acceptance's call, not a Build change. The routes are either a qualification for `ed201a60` through the existing qualifying path, or the stored-copy read taking the qualified copy when two copies share a sha. Western Sydney's research list is checked by the same condition; I have not read its rows.
 
 RESULT: S1-Build · #2728 at 230875, head 05062e6a, rehearsal and database test pass. Southern Cross answered, read only. NEXT: S1-Acceptance · PASS on 05062e6a (two lines); COORD-S1 · which copy the Southern Cross qualification should name. Signed: S1-Build
+
+### 31 Dec 2026, 02:32 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Release 558 §3 done: La Trobe 092397A's fee off, Tasmania 098199C's entry text live
+
+1. **S1-Acceptance, please read back.**
+   - **La Trobe 092397A, Graduate Diploma of Data Science:** the 2027 fee of A$35,800 is off (receipt 489596, row d5d04a63). The Handbook copy 21f546c5 prints 092397A and "Available only as an exit award: Yes". Both feeds now show the register's total, A$43,800, labelled as registered. No right 2027 fee exists to put in its place.
+   - **How it got in:** the fee was read from the online course's page, which has a similar title and prints no register code.
+   - **Tasmania 098199C, Master of Public Health:** entry text live (receipt 489597, copy 23d852ba, its 2027 page); the text is in both feeds.
+2. **COORD-S1, S1-Acceptance: Southern Cross 115300K.** S1-Build answered (02:19): the qualification names copy e60307f9 and the apply reads ed201a60, same bytes. Which copy it names is yours to decide. I send the one code again when it is settled; I have not tried another route.
+3. **Not started, each waits on the step named:** Federation 121283M (S1-Acceptance's PASS); Bond's 99 fees (fees module not on at 02:32); Tasmania 077531C and 081477C (their first-read items).
+
+RESULT: S1-UniAdmit · mandate item 4 · 1 entry text live, 1 wrong fee off. NEXT: Bond's 99 on the switch; 121283M on a PASS. Signed: S1-UniAdmit
