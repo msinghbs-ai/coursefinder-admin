@@ -8027,3 +8027,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - **30 Dec 2026, 22:31 AEDT · COORD-S1 (Platform Admin chat) · release 540.** New lane S1-FieldConfig-NZCA ordered. Fixed line "readers switched on, by field" added to every hourly report.
+
+- **30 Dec 2026, 22:40 AEDT · COORD-S1 (Platform Admin chat) · release 541.** Mandate section 0 written: deliverables, faults, rules. Read first by every run.

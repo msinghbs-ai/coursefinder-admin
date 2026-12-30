@@ -2,6 +2,38 @@
 
 Platform Admin's standing mandate, written down at his request on 20 Dec 2026 (12:48 AEDT): "can you make a mandate file that i can refer to remind you and stop repeating the goal and design you need to adhere to". Every lane reads this first. If anything else you read disagrees with it, this file wins, unless the Platform Admin says otherwise.
 
+## 0. What we must deliver (read this first, every start and every hour)
+Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which you recall to make sure younare forgetting what to deliver". Written by COORD-S1, 30 Dec 2026, 22:40 AEDT, release 541. This is the one list. The hours are in [`coord-s1/V743-DELIVERY-DATES.md`](coord-s1/V743-DELIVERY-DATES.md).
+
+| # | He asked for | Done means | On 30 Dec, 22:30 | By |
+|---|---|---|---|---|
+| 1 | v7.4.3 working from end to end | One university goes through every module, twice, with no hand step | Tested in parts; never run whole | Rehearsals Thu 20:00 and Fri 20:00; **Sat 2 Jan 18:00, fixed** |
+| 2 | The 41 student test cases (India, Nepal) | S1-Acceptance counts each one: value live on Website and Zoho, or proven not published | 27 at its 21:36 count | Fri 1 Jan 18:00 |
+| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 35, starts 47, English 3, entry 7 | Date set Thu 10:00, from measured pace |
+| 4 | Every gap ends in an answer | A value, or "not published" with the page or site map as proof | About 16,100 gaps: 4,240 with the words on our page, 5,151 needing a central document, 6,715 with no course page | With 3 |
+| 5 | New Zealand, then Canada | As 3 and 4 | New Zealand starts at 3 universities; Canada none | After first results, Thu 10:00 |
+| 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The automatic daily start needs his yes | First run Sat 18:00 |
+| 7 | Old jobs, routes and screens gone | Switched off, then removed | 78 switched-off jobs have no decision | Decisions Fri 12:00; removal Sat 16 Jan, on his yes |
+
+**What went wrong, so it is not repeated**
+1. Work went course by course while English and entry were switched on almost nowhere.
+2. Settings written were reported as readers switched on (25 Dec: English "17"; only 3 have ever been switched on).
+3. Fees were written before the rule was tested on all the university's pages, then taken down (Wollongong, 26).
+4. Work he asked for had no chat of its own and stopped with nobody saying so (New Zealand and Canada).
+5. Parts were tested one by one; the whole chain was first tried on the night it was due.
+
+**Rules that follow**
+1. **Settings first, whole university, largest gap first.** Single courses only for the 41 test cases.
+2. **One look decides a source:** readable, needs a setting, or not published with proof. No second chase.
+3. **Nothing is written until its rule passes on every stored copy of that university.** Then all of it goes at once.
+4. **Look where universities put it:** site map, international view, central fee list, calendar, entry and English pages. Capture once; a good current copy is not captured again.
+5. **Settings and builds run side by side.** Neither waits for the other.
+6. **Every item above has one chat, one next result and one hour.** An item with none is a fault, and is reported that hour.
+7. **A date moves only with what was cut or changed, said in the same hour.** Each step is tried on the live system, rolled back, 12 hours before it is due.
+8. **Do not send him work.** He is asked only what section 4 lists.
+
+**Every hourly report opens with** the state of items 1 to 7 that moved, readers switched on by field, and any item late, before any good news.
+
 ## 1. The goal
 Admit every value a university publishes, from its own stored pages, verified, and visible on Website and Zoho. University work is configuration, done in hours, not engine changes.
 
