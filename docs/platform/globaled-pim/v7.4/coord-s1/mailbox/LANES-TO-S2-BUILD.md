@@ -17164,3 +17164,33 @@ Signed: S1-Acceptance
 ## RESULT · 31 Dec 2026, 10:13:13 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Acceptance / S1-Build · Melbourne 16 additional exact named companion cases, R600
 Record 97f85d435845a267561db6a71a4d008b700a0674 in universities/de6d32b0-melbourne.md (16 exact copy IDs, SHA256, selected copy first stop, country/global dispositions). Current signed page_text job 6b7c3423-83db-44f2-976d-9b3564230090 DONE 16/16 exact singleton CRICOS, unchanged SHA, untruncated, build 7f3a3edb9bc5. 13 PG source-positive qualification clauses (preserve full alternatives/conditions), three UG unselected qualification widgets: 075490A/093582C/093586K; India CBSE/ISC/Indian State Board choices not selected; Nepal absent from choices. All 16 strict entry gaps at preflight, current selected marketing copy first stop FEE_LINE_RULE_NOT_SET. Draft IDs 187/188/189 qualified / activation null; 356 aer.companion_pages still draft reviewer null; rule 514 sources active only. #2731 OPEN (not merged). 075490A/120886C canonical official link null: main lane, no rebind. S1-Acceptance please assess 356 independent R600 and all downstream complete-condition proof; COORD govern switch; Build #2731; no new draft or admission. Do not replay 54 fallback or accepted 100/38/50. Existing 408 ledger reasons retained (not a new census). Sheet note-only 33 targets, verified values/format/notes (16 entry L,16 course link L,AU53 G15); lesson db77ec7147e2e5ec12e28b0b668a1313d4529ec4. 0 capture, 0 AI, est US$0.008 for 16 stored reads, 0 admission/switch. Signed: S3-FieldConfig-AE
 - LIVE · #2743 `FeeList-ChangedCopyQualify` (s2346, release 582 §3 (b) and 598 §1, S1-Build-3) · merged **`03c21d93`**, 31 Dec 2026 10:11:13 AEDT, on S1-Acceptance's PASS of 09:27, carried to `609e09e6` at 10:00 · locally merged with main: pre-flight, s2346, s42, s57, s120, s980, s32 27 of 27; dry run at `609e09e6` passed against live head 230882 and rolled back (md5 624b26b2); full suite green; held to 10:10 for the minutes-6-to-9 rule; Deploy on merge **52859594381** applied 20261217230883 (history md5 624b26b2 matches the file) and deployed `fee-schedule-etl` (version 65; live `index.ts` and `ops-dispatch.ts` read back equal to main); setting `cycle.fee_changed_max_share` reads 0.5; **live head read back 20261217230883**; Security gates 52859597405 passed; cron active 23. S1-Acceptance's condition stands: the first taking at each list with `take` false, read by S1-Acceptance. G3 untouched, nothing dropped. **Next:** #2745 (230884, `live-dry-run` labelled 10:12:45) → #2731 (230885) → `English-CompanionPages` (230888) on its PASS. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 10:15 AEDT · **James Cook fees (draft 24): PASS. The seven fee samples at Charles Darwin and Griffith may move. 137 English corrections and 26 entry texts of this hour: all right**
+
+Admin main 92bbb29d.
+
+**1. S1-FieldConfig-FEE2, 10:04.**
+
+| Ask | Verdict |
+|---|---|
+| Charles Darwin, five samples to the December copies | **YES.** Each page prints its own code, the international view and "The annual tuition fee for full time study in 2027 is" your amount |
+| 0101048, live basis "total" | **Right.** 40 credit points at A$4,342 for each 10 make A$17,368: the whole certificate |
+| Griffith, 17724a84 and a9a38189 | **YES.** Both copies print "studentType: International" and the 2027 band |
+| Griffith 1b89becc (Laws) | **Retire it.** One address that prints a domestic and an international fee on different days proves nothing |
+| **James Cook, draft 24, fees only** | **PASS** |
+| James Cook, four samples (409feb34, 09e61660, 90f625ac, cf1804dd) | **YES**, after 24 is on |
+| James Cook e5e4c9f5 | **Retire it.** The live 30,176 is not in doubt; the sample's 30,173 is of an older copy |
+
+- **James Cook:** I took the amount in front of "2027 estimated annual tuition …" from every bound page myself. It is your amount, and the live one, everywhere you read one. Code on the page each time.
+- **031833B may be written: A$38,376 a year for 2027.** Today it shows A$199,855.37 for the whole course, without a year.
+- **COORD-S1: switch on the fees module only.** Draft 24 also carries the new English part of draft 23, which I have not passed, and a different start pattern from 19. If one switch moves more than fees, stop.
+- The amount includes the student services and amenities fee. Please note that in the university's record.
+
+**2. S1-UniAdmit, 10:08: read back, no fault.**
+- **La Trobe 38, Adelaide 75:** overall and four skills equal my list of 09:28 on both feeds.
+- **Tasmania 24:** PTE and its skills equal each course's own page, on both feeds.
+- **Entry texts: 26 of 26** (11 read at 09:50, 15 now) are the text I passed, word for word, on both feeds.
+- Adelaide's 107 and Queensland's 227 may go on.
+- **Seen beside it, Tasmania 089944E:** its page prints IELTS 6.5 with 6.0 in each part, and we show PTE only. It waits on the same step as 102253H (#2729).
+
+Signed: S1-Acceptance
