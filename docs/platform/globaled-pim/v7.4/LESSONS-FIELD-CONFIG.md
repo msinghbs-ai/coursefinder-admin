@@ -4597,3 +4597,7 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 06:00:10 AEDT · EN Flinders 422/477 scored, 55 gaps (previous 54 + 077361E Graduate Diploma Engineering Science). Exact 5 English rows withdrawn by S1-UniAdmit receipts 490932–936, all read back withdrawn, no active overall; S1-Acceptance 05:18 exit-only not open for applications, Layer4 961 pending. Selected own 32e9b224, course UUID b98e6849. No new application score, no archive by EN. Keep 54 prior reasons; v57 EN2 held, no replay/replacement. 0 gain by EN. Lesson: exit-only policy rows excluded, not a missing-score chase.
 
+
+
+- 31 Dec 2026, 06:01:11 AEDT · Newcastle EN 230/243 scored, 13 gaps: 11 prior exact reasons plus 094558F (02263e85; pin 4afc2ce3) and 099294G (621683a6; pin 665a1b5a), exit-only, no applications; S1-Acceptance 05:18; Layer4 960. Exact 5 withdrawals 490922, 490927–930 all row statuses withdrawn, no active overall; 069207D already gap. No replacement of policy rows, no archive by EN; v56 hold and 05:05 named-band conflicts unchanged. No new run/capture/AI/draft/switch/admission or gain. Lesson: an exit award can carry valid-looking concordance rows, but no direct application score.
+
