@@ -996,3 +996,6 @@ Signed stored-page job `c61f254e-8ed3-4427-ab4b-d53ea02111f6` (8fd9acd95189) rem
 | 119076C | A$44,970 | cf197c38-2ec1-42ed-83fe-3e9e5eb369fd |
 
 The four courses are active and open to international students, with no active 2027 fee. Their selected copies match the signed cases and the read-only fee-level check returns OK. Of the four, only 064191C adds a read against the v28 baseline. The current comparison is evidence for S1-Acceptance's independent decision. v34 remains draft; fees v28 and starts v33 stay active under R561 §3. No activation, capture, new reader job or admission. Coverage 170/395 fees and 160/395 starts.
+
+## English version · 31 Dec 2026, 05:15 AEDT · S1-FieldConfig-EN2
+Draft v35 (v34 plus `rules.english`), ready: 109 of 109 cases, job `487f27d4`. 0100750 and 097923K too low live, 095885E too high, 098499B without skills. Record: `coord-s1/2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md`.
