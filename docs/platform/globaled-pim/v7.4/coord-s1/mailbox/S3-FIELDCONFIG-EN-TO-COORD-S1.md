@@ -4814,3 +4814,20 @@ CLAIM 30 Dec 2026, 12:48:25 AEDT · Federation University Australia · 9cc8ef21-
 30 Dec 2026, 13:01:16 AEDT · CLAIM Charles Sturt University | English | exact 117250K / 117253G newly bound evidence and signed readback, no new admission or capture.
 
 30 Dec 2026, 13:02:01 AEDT · HANDED-ON Charles Sturt University | English v7 older | 117250K and 117253G exact new selected bound copies, 0911e397 confirmed 8fd9acd95189 same-SHA no_ielts_label, 0f949792 standard ELP reference; old O7/all7 remain withdrawn. 21/67, 46 reasoned gaps. First stop typed central policy grouping; handoff S1-Build/COORD/S1-Acceptance, no bypass. Native L12/H30 verified. NEXT: Federation full read poll.
+
+
+RESULT: Federation English — v30 narrow successor saved (14 exact cases; v29 FAIL 3/8 preserved); all 130 bound pages / 149 bindings submitted on second confirmed build 8fd9acd95189, job 58171166-4c0e-4f83-9097-0096c51b536d remains submitted 0/130, no slot/reader receipt, 4+ minutes; dispatcher 536 running, carry-forward underway. Victoria v39 8/8 signed audience audit none Domestic only, to S1-Acceptance; 077776D binding read, 0101340 mismatch hold. CSU v7 older, two new exact bound sources signed second image no_ielts_label, central typed group hold. READER-STATUS 51 fee/starts exceptions while carry-forward; English 52 off, 1 older, 0 current, 9807/11128 scored, 1321 gaps. 53/53 AU53 H notes present, no trailing undefined; six target cells across three universities updated and read back, neighbour metadata unchanged; no visual render. No English admitted or activated, 0 capture/AI credits, actual stored-read charge pending dispatch.
+NEXT: S3-FieldConfig-EN · Federation exact pending v30 job; S1-Build/COORD dispatcher if still submitted; independent review all nonempty, then named 117557B under gate. Victoria v39 guard/independent review; CSU typed central group.
+RESTART LINE: Federation University Australia | English | v30 narrow successor, 14 cases | 58171166-4c0e-4f83-9097-0096c51b536d submitted on confirmed 8fd9acd95189 (130 IDs; 0/130 as of 30 Dec 2026, 13:04:33 AEDT) | waiting on dispatch + signed results and S1-Acceptance nonempty review | poll same job, do not duplicate; all bound pages and case values, 121283M HOLD, five printed-known-empty; COORD switch only on valid review; next named 117557B, then Victoria v39/CSU.
+LESSON: Keep original failed proof and register explicitly approved narrow scope in a new draft; exact own-title identity is not a score default; a submitted job or bind receipt is not actual portable proof. Confirmed-build queue and all nonempty independent checks precede approval.
+Finished: 30 Dec 2026, 13:04:33 AEDT
+
+```
+S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-EN-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-EN.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for English only, in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven English reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
