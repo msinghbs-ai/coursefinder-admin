@@ -545,3 +545,6 @@ Two of three held fee samples read right on new copies under version 15 (7a5673b
 
 
 31 Dec 2026, 10:16:57 AEDT · Entry requirement wording, "no start heading" (S1-FieldConfig-AE3, release 607 §3). 114 courses without entry wording read one by one. No draft: every page with a wording is read; 79 wait for marks by country, 15 have no page, 6 pages print a newer registration.
+
+### 31 Dec 2026, 10:44 AEDT · Fees (S1-FieldConfig-FEE2)
+Two fee samples passed on their new copies at 10:42; 1b89becc is retired; no fee hold is left.

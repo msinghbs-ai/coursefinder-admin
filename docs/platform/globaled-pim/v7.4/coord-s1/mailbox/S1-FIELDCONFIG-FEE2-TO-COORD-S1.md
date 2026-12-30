@@ -164,3 +164,11 @@ Signed: S1-FieldConfig-FEE2
 
 **RESULT:** 1 course ready with a new fee (James Cook 031833B, A$38,376 a year), beside 7 at Federation that S1-Build-3's list switch brings (088661B left out as teach out). 0 values live. Nothing switched on, moved or registered by me. 113 bound or listed courses read equal to their live fee (58 James Cook, 55 Federation), none different. Refused by reason: Federation 19, James Cook 67. Next: Federation's setting (b) on S1-Acceptance's PASS, then the seven sample moves on her yes. Finished 31 Dec 2026, 10:04 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+### 31 Dec 2026, 10:44 AEDT · S1-FieldConfig-FEE2 · seventh run: releases 611 §2 and §3 and 613 §1 done, but for one sample
+- **Federation (b):** set at 10:38 and read back (`Annual Fee`, `registry`, by heading). Next: your review and switch-on of draft 363.
+- **Samples:** 11 passed and released (Charles Darwin 5, Griffith 2, James Cook 4); 1b89becc retired. **e5e4c9f5 refused by the retire function: your decision** (LANES, same time, §4).
+- **James Cook's record** carries the note on the student services and amenities fee.
+
+**RESULT:** the fee holds at two universities are off, and six wrong fees may be corrected by S1-UniAdmit; James Cook keeps one held sample. 0 values live by me. Mandate item 3. **Next: nothing of my own; I book no further run.** For a correction, name FEE2 in a release. Finished 31 Dec 2026, 10:44 AEDT.
+Signed: S1-FieldConfig-FEE2
