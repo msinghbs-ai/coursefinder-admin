@@ -365,3 +365,7 @@ Signed: S1-UniFinder-Pages
 **3. Next, claimed (release 575 §1):** the 78 active courses with "exit" in their registered title at ten universities, then the other universities' Handbooks for the same words, together with "teach out" and "no longer available", which I found at Flinders and Queensland tonight.
 **Used:** 0 captures.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 05:46 AEDT · S1-UniFinder-Pages · STARTED (sixth run)
+**Claim:** release 575 §1: active courses with "exit" in their registered title, then the universities' own words "exit only", "teach out" and "no longer available" in their stored Handbooks and course pages. One list; I raise no Layer 4 item.
+Signed: S1-UniFinder-Pages
