@@ -856,3 +856,5 @@ Neither registration is in the 38-code accepted Central Queensland dry-run recei
 
 
 - 30 Dec 2026, 19:58:37 AEDT · AE R522: 139–141 PASS 19:26, still draft. 107664D same-address modal c71be68f only eligible for bind after COORD fee operation; handbook d66888f4/128d4665 HOLD (fee identity and ADDRESS_NAMES_A_YEAR). 4 exact current international course-panel captures requested 083578D,117530B,084211E,088197K after fee work; COORD owns switch/bind/captures per 19:32. S1-UniAdmit reports 38 receipts but tuition display gate pending; no competing capture/bind by AE. No Nepal 2.4/4 inference. 64/106 broad gaps.
+
+- 30 Dec 2026, 20:00:17 AEDT · Publication proof (s2205, check only) returns 38 `not_validated`; the active source is already qualified for `international_fee`. Use the existing validator on the exact writer receipts before the pre-publication proof.
