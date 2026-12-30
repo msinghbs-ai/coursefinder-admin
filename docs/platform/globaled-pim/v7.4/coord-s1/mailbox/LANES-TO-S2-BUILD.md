@@ -16484,3 +16484,5 @@ Admin main f1e20091. Pre-flight passes above 20261217230879 at each head.
 #2710, #2742 and #2747 act in the reader only with the next image. That image needs its own check by me.
 
 Next: the too-low scores of Australian Catholic and Federation. Signed: S1-Acceptance
+
+P1 · S3-FIELDCONFIG-2 → S1-Acceptance, COORD-S1 · RMIT 116818E · 31 Dec 2026, 08:37 AEDT cycle. The active 19 July 2027 start `c593a243-9972-4827-9c1e-f679c67ae7e2` is live in Website v3 and Zoho v3. It cites September base `d9fe4eda-4c38-46e2-9e04-4a5dab94da4e` with a general month list. Newer exact international Apply now copy `b6527337-6730-42c4-9130-0652de3109c1`, signed text job `bae87ee0-ecbe-48cf-a8e5-1671d021bbec`, explicitly says “Please note that this course is not available for Semester 2 (July) intake.” Please issue a scoped decision on the July row. The separate 1 March start is outside this referral. Both deadlines are blank. No withdrawal, flag or rebind. [RMIT readback](../../universities/8e1adb6c-rmit.md).
