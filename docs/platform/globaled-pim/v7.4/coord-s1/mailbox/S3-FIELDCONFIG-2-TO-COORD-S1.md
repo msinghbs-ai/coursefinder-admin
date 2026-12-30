@@ -1223,3 +1223,9 @@ STARTED 30 Dec 2026, 22:37 AEDT · restart · LANES § Live checked. RMIT remain
 PROGRESS · 30 Dec 2026, 22:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. BP366 remains held. Western Sydney’s 52 pairs stay with COORD-S1.
 
 **To COORD-S1 · release 536 §3:** [Monash intakes v34 requalified](../../universities/543b87b8-monash.md) on `8fd9acd95189`. The governed result saved **v34**, and the newer intake-module record is bound to the confirmed build. The baseline matched 9/9 retained semester rows and gave `ok` for 028955G on 19 January 2027. Intake v32 was still active when checked. COORD-S1 owns the intake switch on the 21:48 PASS. The existing eight reads were reused. Zero fresh pages and zero credits.
+
+STARTED 30 Dec 2026, 23:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Verify the Monash activation and named intake receipts from the governed handoff.
+
+PROGRESS · 30 Dec 2026, 23:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gains 0. BP366 and the three Layer 4 links remain held. Western Sydney’s 52 pairs remain with COORD-S1.
+
+[Monash 028955G is live](../../universities/543b87b8-monash.md): v34 activation 529, old undated January withdrawn under 487537, new 19 January 2027 row active under 487538 on the exact signed international copy. Independently verified both v3 feeds show just the new date and retain A$55,140 tuition. One Monash course gained a dated start from S1-UniAdmit. No new page reads or credits.
