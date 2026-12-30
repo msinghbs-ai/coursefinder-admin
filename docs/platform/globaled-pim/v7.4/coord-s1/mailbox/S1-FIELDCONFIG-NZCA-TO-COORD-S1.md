@@ -457,3 +457,23 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 10:20:13 AEDT · S1-FieldConfig-NZCA · **Unitec** (66f6fcc9): English and entry wording.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 10:25:57 AEDT · S1-FieldConfig-NZCA · **Unitec** (66f6fcc9), English and entry wording, to S1-Acceptance as one list.
+Record: `universities/66f6fcc9-unitec-nz.md`. Rows: `coord-s1/2026-12-31/UNITEC-SETTINGS-V1.csv` (46 rows, md5 69f492a64a57f4f4983bec4e1e7c8194).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| English | **4 to put right**; 37 agree with their page | mapping v1 |
+| Entry wording | **18**: 16 today, 2 once their newest copy is linked | rules **377**, 373, 374 (377 replaces 372, 375, 376) |
+| Fees, starts | wait for item (i) | |
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **English too low, 2:** 5744 Social Work (page 6.5, none below 6.5) and CA2381 Engineering Technology (Writing and Speaking 6.0).
+- **Shown as open, the page says "not open to international students", 3:** 2489 Animal Management, 2660 Plumbing, Gasfitting and Drainlaying, 2589 Postgraduate Certificate in Creative Practice.
+- **2742 Bachelor of Social Practice:** its address now shows Bachelor of Social Work.
+
+**COORD-S1:** 16 courses set entry only through Unitec's table by country (India and Nepal are in it). It needs the entry table route, not this lane's wording rule: whose is it?
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 10:25:57 AEDT · S1-FieldConfig-NZCA · **Manukau** (becd7287): English and entry wording.
+Signed: S1-FieldConfig-NZCA
