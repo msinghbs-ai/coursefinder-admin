@@ -1374,3 +1374,15 @@ Newest stored map `79b5a1e4` has 320 addresses. Exact title-slug screen yielded 
 120917A continues to serve no link on either v3 feed and awaits S1-Acceptance on the named rebind (COORD 18:02 §4). Reviewed the 32 courses with no successful signed read on their existing binding: 21 archive URLs, 11 other URLs, 31 without a stored copy on that row. The lone copy (107623B, 47fc1766) is a general postgraduate communications area page. The latest good, hash-matching read of each own-site stored copy in the last 45 days yielded zero international=true exact singleton results for the remaining 70 CRICOS codes. Public candidates 0101365/0101367 have own-code guide entries without a verified current edition and matching historical handbook entries. The 049883M and 051622C results are old Curtin PDFs. No additional exact course link supported. No new capture, rebind, course lifecycle change or fee write.
 
 An archive or an undated course guide can establish identity history. Verify the edition and find a current own-course page before it becomes an official-link replacement.
+
+### 30 Dec 2026, 18:49:58 AEDT · Climate Emergency degree family: current own-site identity controls
+
+Curtin Environment and Climate Emergency 0101365/0101366/0101367: current international Sustainability and Climate Leadership pages for 121206B, 121213C and 121214B carry distinct registrations which already have their own live links, 2027 fees and dated starts. Those pages do not clear the three legacy gaps. 0101366 is bound to the 121213C page; the other two have archive/mismatch bindings. Three courses remain active; no lifecycle or published change. The 120917A named rebind is still with S1-Acceptance.
+
+| Course | Official current source checked | Existing 2027 evidence |
+|---|---|---|
+| 121206B | [Master of Applied Science](https://www.curtin.edu.au/study/offering/course-pg-master-of-applied-science-sustainability-and-climate-leadership--mc-sclead1/?region=int) | copy 5b61cd05, fee and dated start already present |
+| 121213C | [Graduate Diploma](https://www.curtin.edu.au/study/offering/course-pg-graduate-diploma-in-sustainability-and-climate-leadership--gd-sclead/?region=int) | copy 0958ab4c, fee and dated start already present |
+| 121214B | [Master](https://www.curtin.edu.au/study/offering/course-pg-master-of-sustainability-and-climate-leadership--mc-sclead/?region=int) | copy 2606ff78, fee and dated start already present |
+
+The older international guide names the 010136 codes without proof of a current 2027 edition; no additional link or cohort scope established. No capture or rebind.
