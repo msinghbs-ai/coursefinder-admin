@@ -7004,3 +7004,5 @@ STARTED 30 Dec 2026, 16:49:07 AEDT · restart · Check current named fee admissi
 NEXT: ACU exact decision and independent review; Monash link or Victoria governed preview when ready; Deakin and retained fee-list gates as posted.
 
 RESTART LINE: Australian Catholic / Monash / Victoria / Deakin | ACU month and date proof; named links and fees | ACU v47 draft, v44 active; Deakin v24 held | 34a5017c / 85c49a4c; ACU retained-row trace; Deakin 27506dde / 6cabaaa9 | S1-Acceptance and COORD-S1 for ACU February plus exact July review; #2715 and #2713 | verify decisions and exact row receipts, then continue named stored tests
+
+STARTED 30 Dec 2026, 17:28:54 AEDT · restart · Check the latest named fee and intake dispositions, then verify the live AU53 picture.
