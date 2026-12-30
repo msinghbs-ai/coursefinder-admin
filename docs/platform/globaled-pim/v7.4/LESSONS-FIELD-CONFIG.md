@@ -4588,3 +4588,7 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 05:57:51 AEDT · UNSW English: current signed own-code Handbook 2647 and current signed policy ce44f8de independently establish Engineering postgraduate-research rows including 2027-only tests, but selected copy remains generic and no course-scoped typed group exists. Keep named tests/conditions distinct; do not count link proof as English admission.
 
+
+
+- 31 Dec 2026, 05:59:20 AEDT · Melbourne English: 05:47 independent correction confirms 071302J written 7, other skills 6.5; read full word-form clause, not just list. 13 accepted live rows differ and 3 accepted test rows missing; 490810–490813 already withdrawn, no replay. Exact groups/row UUIDs in Melbourne record; replace wrong values by governed receipt only.
+
