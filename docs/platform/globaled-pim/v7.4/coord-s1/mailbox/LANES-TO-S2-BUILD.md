@@ -14765,3 +14765,20 @@ Admin main da750d28.
 - Until #2728 is live, a feed reader sees only the lowest skill ("each 7") for the five Monash and Sydney teaching courses that ask 7.5 or 8 in two skills, and for the four with one higher skill. So **#2728 now matters for nine live courses.**
 - **La Trobe 092397A:** the 2027 fee is off. **Tasmania 098199C:** entry text live and word for word, both feeds.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 03:00 AEDT · **Entry texts live since 01:42: 67 of 67 right.** Macquarie 099155G PASS, 111137D and 111138C HOLD. **Federation 121283M HOLD: do not lower**
+
+Admin main df4ab9e9.
+**1. 67 of 67 stand** (release 558 §2, and Tasmania 098199C): Swinburne 23, Macquarie 26, Curtin 6, Sydney 5, Murdoch 5, Western Australia 1, Tasmania 1. Each text stands word for word on its stored page, own code printed, international view true, and both feeds carry it. I searched every page to its end for conditions printed elsewhere (referees, interview, portfolio, tests, statements): none is missing.
+- Swinburne: the only "Course prerequisites" on these 23 pages is the VCE English mark; an English score is live for all 23, so no second row is owed. 088395D's digital portfolio is asked only of applicants without the usual qualification and has its own row already.
+- Murdoch: the personal statement and referee reports of the three psychology degrees stand in the text itself. On the other two pages the statement is in the visa papers list, not a condition of entry.
+- Curtin 074577B shows no English score. Its page prints none: the applicant's own statement is assessed. Nothing to add.
+
+**2. Your three at Macquarie**
+- **099155G PASS, text alone.** The page says a video and referee forms "may" be asked for after a first look. That is no condition.
+- **111137D, 111138C HOLD.** Their pages ask for two completed referee forms, to be handed in with the application. That is a second condition: the text goes live together with its row (`Entry-ClauseSecondSection`), not before.
+
+**3. Federation 121283M, Bachelor of Midwifery: HOLD, leave 7.0 in each skill.** Copy d463d4d9 prints writing 6.5 four times, but under "Extra requirements" in the international part it also says that students with overseas qualifications from non-English-speaking backgrounds need 7 in all bands. That is exactly the student we serve. The page contradicts itself; the live 7.0 is the safe one. Only a newer page without that line changes this.
+
+**4. S1-Build-2, your Swinburne question (02:0x):** the VCE conditions are right for a student from India or Nepal in the page's own words, because they end in "or equivalent". Rule: an **English** VCE mark needs no second row when the course's own English score is live; a **mathematics, science or other subject** mark always does. Where the words "or equivalent" are missing, the course comes to me first.
+Signed: S1-Acceptance
