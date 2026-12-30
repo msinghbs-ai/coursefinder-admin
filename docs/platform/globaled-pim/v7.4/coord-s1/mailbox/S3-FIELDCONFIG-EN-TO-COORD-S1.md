@@ -5140,3 +5140,5 @@ LESSON: Same URL can contain different selected modals; explicit international E
 Finished: 31 Dec 2026, 00:07:14 AEDT
 
 STARTED 31 Dec 2026, 00:46:59 AEDT · restart · English-only AU53: read current mandate and coordinator, resume exact priority and university gaps.
+
+CLAIM 31 Dec 2026, 00:49:22 AEDT · Victoria University (00124K) · bac82321-ded7-4e10-a71d-b18f3ae4d1c7 · English only · S3-FieldConfig-EN · current v42; 37 exact score gaps; recheck shared-registration and central-policy route against changed evidence, no replay of held keys.
