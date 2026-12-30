@@ -472,3 +472,6 @@ Sources checked: https://www.griffith.edu.au/__data/assets/pdf_file/0035/2193587
 | 093519K | 0c6ad8bf-c569-4716-a30b-307fd6156dd1 | 98d2cfb1-ad47-497c-9bc4-297765c50433 / 22cdf5f5-a8fd-47de-af1c-e65c7d5e7cf7 | Withdrawn other registration 0100240; selected no code. |
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+### 30 Dec 2026, 23:24 AEDT · S1-FieldConfig-AE2 · entry wording
+Drafts 195 (headings), 196 (fee lines), 197 (footnote marks), tested on 1,983 stored study pages. 149 gaps: 35 ready for S1-Acceptance, 1 ruling, 2 held, 82 behind a country list, 17 no page, 5 domestic copy, 4 exit only, 2 one group, 1 footnote. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`. No capture needed for the 35.
