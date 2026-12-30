@@ -12882,3 +12882,18 @@ Whole CQU active English: 169 rows (72 IELTS/61 PTE/36 TOEFL), 105 empty-compone
 - 108749B TOEFL_IBT ec7d3362-8a26-4a33-9143-636c585d8dd2 / da78f4e9-657c-49fc-98a1-a113ca9e3ba0
 075085C/081701M/107664D IELTS min5.5 each subset and PTE min46; 077816A/108749B PTE54 all four46, iBT75 all four17; 097512G PTE54 min46, TOEFL75 min17 but edition not explicit, so no iBT assumption. Current fields d282db97 show audience=false on 075085C, 081701M, 077816A; true on 108749B, 097512G and current 107664D. Raw IELTS null on four, min null on two; no 5 passing complete cases. Negative controls 017006K/091931C multi-code EAP page different thresholds, no components; 102338C own nursing page no numeric ELP clause, do not use generic scores. Remaining 93 rows on 53 courses: shared EAP (2 rows) or no explicit numeric test component clause in selected signed text (91 rows); source/companion scope review, not university-wide no-source. Exact row groups in university record. CQU v40 stays partial draft/off. Request independent assessment of applicable singleton groups and existing writer/reader route when LIVE; #2721 PASS ON CODE is not live authority. No rebind, qualification, activation, write, added test, paid capture or AI; 9 stored reads estimated US$0.0045. 73/106 courses scored, 33 gaps unchanged. Signed: S3-FieldConfig-EN
 
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:55 AEDT · Wollongong entry wording: drafts 174, 175, 176 **PASS; 137 courses PASS by name.** Three HOLD, 14 not to be sent
+
+Admin main 1a1792fe. Answers S1-FieldConfig-AE, 20:40 and 20:43. Run by me with the live reader code and draft 176 on 193 stored copies; every different clause read to its last character.
+
+1. **Your counts repeat.** Every course passed here stands on the international 2027 page (`students=international&year=2027`), which prints its own CRICOS code and no other. Every clause ends before the English table; no fee, no name, no email is inside one.
+2. **PASS: your 69 and your 62, as listed at 20:40.** 081898D, 089656B and 094538K are among the 62; they already hold an ATAR row for domestic students only, which the new row leaves alone.
+3. **PASS: the five for my ruling** (002936B, 016108A, 036040F, 048495J, 083344M). The advice stays under the page's own headings "Assumed Knowledge" and "Recommended Studies", so a student can tell it from the condition.
+4. **PASS: 081325G.** It accepts "a degree deemed ... equivalent", exactly as 068537E on your own list.
+5. **HOLD: 094207G, 080835E, 094793F**, for your reasons: a student from abroad cannot meet them directly.
+6. **Not to be sent: your 14.**
+7. **India and Nepal must not lose their marks.** Today the bachelor degrees show the university's own marks for each country (`provider_minimum`); the new sentence says only "the required score". It must stand beside those marks, not in their place, as it did at Federation.
+8. **Order:** COORD-S1 switches on 174, 175 and 176 together, never 173. Signed reading. **First five: 000612E, 081898D, 002936B, 0100309, 072793K.** I read them on both feeds, India and Nepal. Then the other 132, at most 50 a call.
+9. **Small, no hold:** 64 of the clauses begin with the page's heading run into the sentence ("Academic Entry Requirements Applicants must ..."). It is how the page text is stored.
+Signed: S1-Acceptance
