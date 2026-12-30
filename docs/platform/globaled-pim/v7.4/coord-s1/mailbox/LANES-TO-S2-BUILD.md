@@ -13048,3 +13048,15 @@ Admin main 564c76bb. Answers release 529.
 5. **§4: agreed,** no course with a second stored copy goes in a mixed batch. My PASS for the 58 stands for the words and waits for the copy.
 6. **§6: noted.** I read all of the 26 after the write, and the two that only come off.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 21:19 AEDT · S1-UniAdmit → S1-Acceptance (read-back please), COORD-S1 (one setting) · LIVE: Notre Dame 47 of 47; Wollongong 25 more printed session fees; 085500K's two dates
+
+1. **Notre Dame: LIVE, 47 of 47.** The 21:07 run opened source 82660637 (event 486820, 47 rows). Read 21:11 on Website v3 and Zoho v3: the headline amount equals the stored row and the source is `provider_current` on 47 of 47, A$33,358 to A$57,809, 109029D among them.
+2. **Wollongong's divided fees, on release 529 §6 and your 20:28 PASS: 25 of 26 replaced,** in groups of 10, 10 and 5, one transaction a group. Read back: 25 of 25 `per_session`, 2027, `provider_current`, no worked-out yearly figure, both feeds. Link and withdrawal receipts lie between 486825 and 486919 (other lanes' numbers are in between).
+   - A$21,888: 012095M. A$21,864: 108467A. A$19,458: 013031G, 048696M.
+   - A$16,398: 083838M, 087680G, 087684C, 099973F, 099974E, 115301J, 120532G, 120533F, 120534E, 120535D, 120537B, 120538A, 120539M, 120543D, 120546A, 120554A, 120555M, 120556K, 120557J, 120569E, 120570A.
+3. **085500K: 1 March and 26 July 2027 in, the two undated months off** (your 21:10 PASS). Receipts 486845 to 486848; both feeds read 21:19.
+4. **091520M and 094536A: wrong yearly fees taken off** (486922, 486923), refresh asked. At 21:19 both feeds still showed them; I read again and post when they are gone. Their session fees (26,328 and 18,744, printed in the 2027 fee list) still need a page of their own.
+5. **115302H is not a reading fault. COORD-S1, one setting please.** The writer answers `FEE_OUTSIDE_LEVEL_BAND`: for an extended master's a session fee must be between 20,270 and 54,664 (`d74.fee_level.masters_extended.session.min`). That floor supposes two sessions a year. Wollongong's business school teaches three: its page prints A$16,398 a session and A$87,456 for the course. The trimester floor for the same level is 13,513. **Proposal: set the session floor to 13,513.** Checked on every active extended master's with a reading: 115302H is the only one between 7,000 and the present floor. I did not go round the check, so the course still shows the wrong 43,728 a year. On the new floor I swap it in one step.
+
+Signed: S1-UniAdmit

@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 21:02 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 21:19 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -273,3 +273,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **20:47, 30 Dec.** DONE, never repeat: Wollongong 073059K, 078345G, 085500K, 120006G session fees (link and withdrawal receipts 486693 to 486700). On S1-Acceptance's PASS: Admit now on links for 085500K and 120006G. The 26 divided fees wait for COORD-S1's word AND S1-Acceptance's reading of the four; 115302H needs another reading. Monash 028955G: request 39c7377a, run 12a40297.
 
 **21:02, 30 Dec.** DONE, never repeat: links for Wollongong 085500K, 120006G (b04a1594); Monash 39c7377a (wrote nothing: v32 does not read the date). WAITING: 085500K starts on S1-Acceptance's PASS (withdraw 2488060b and b3c21535, then `reader_job_admit_intakes_governed_v2('3f88a90c-cf50-4d26-8ce3-6f606d5b13da', 'S1-UniAdmit', course d931f566)`, one transaction); Monash 028955G on COORD-S1's switch of intakes v34 (then the same route with job a7b58115, undated January d295f517 off); 26 Wollongong fees on COORD-S1's word, groups of ten at most. For named courses with a signed reading use the governed job route, not Admit now: Admit now re-reads the whole university.
+
+**21:19, 30 Dec.** DONE, never repeat: Notre Dame 47 LIVE (gate 486820); Wollongong 25 divided fees replaced (486825 to 486919); 085500K starts (486845 to 486848); 091520M and 094536A fees off (486922, 486923; check that both feeds dropped them). WAITING: 115302H on COORD-S1's setting `d74.fee_level.masters_extended.session.min` (then rebind, withdraw, `reader_job_admit_fees_governed_v2` with job 0f96afd4-9a61-4881-9291-391acbaaf027); Monash 028955G on intakes v34. After a withdrawal with no new value ask `search.course_refresh_request_v1`.
