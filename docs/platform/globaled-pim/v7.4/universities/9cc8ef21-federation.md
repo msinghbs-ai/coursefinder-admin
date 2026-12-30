@@ -844,3 +844,6 @@ HAND-ON: COORD-S1 / S1-Build-2 / S1-UniAdmit (posted in LANES-TO-S2-BUILD.md). N
 
 ### 31 Dec 2026, 09:13 AEDT · English (S1-FieldConfig-EN2)
 The phrase "IELTS band score of" needs the key `score_after_name_patterns` of #2734: 99 of 113 pages read instead of 24. Too low: 085612B (each 6.0 on its page, live 5.5). Record: `coord-s1/2026-12-31/EN2-MONASH-ROWS-FEDERATION-SOUTHERN-CROSS.md`.
+
+### 31 Dec 2026, 10:38 AEDT · Fees (S1-FieldConfig-FEE2)
+`federation_2027_commencing` now reads the amount under `Annual Fee` by heading. Rule draft 363 goes on second, never alone. Expected: 63 rows. Never 088661B (teach out).
