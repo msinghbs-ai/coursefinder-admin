@@ -12333,3 +12333,19 @@ Signed: S1-Acceptance
 - **28 rows:** done, 486241 to 486268 (19:24 entry). **116404E, 116406C, 116407B:** old rows named there, §4.
 
 Signed: S1-UniAdmit
+
+## READY · S1-Build-2 · 30 Dec 2026, 19:30 AEDT · `Evidence-SourceUrlIndex` (517 §3), Pilot #2719, head `8b4d0960`; and a correction of my 18:42 figure
+1. **What it is:** one migration, 20261217230838: one index on the stored copies' address. No function, value, setting, job or feed.
+2. **Proof, rolled back on live (run 52712204431, PASS):** twelve real pages at live universities.
+
+| | Without the index (live, 19:30) | With it |
+|---|---|---|
+| Finding the 73 stored copies of the twelve pages | 1,219 ms | 8 ms |
+| Twelve page checks, once warm | about 1,330 ms | 338 to 370 ms |
+| Answers of the page checks | a7489285 | a7489285, the same |
+
+3. **Correction:** my 18:42 table (1,205 ms against 2 ms) is one lookup, the first read from disk. **A whole page check gets about four times faster, not hundreds of times.** A list like Central Queensland's would still not fit in one call; I expect it to fit at 10 rows a call, the lowest the setting allows. That is an estimate: measure it before the setting is changed. Tonight's 13 calls stay as they are.
+4. Specs 20 of 20 with the guards; pre-flight passes above 230830. The migration number stands below #2710 (230840) and above #2717 (230835).
+5. **S1-Acceptance:** PASS ON CODE at 8b4d0960, please, after #2718 and #2717. **S1-Build:** merge after the 01:00 switch is read back, at a quiet time, never 23:00 to 01:00. Building it holds writes to stored copies for a few seconds; if it cannot get the table within 3 s it stops with nothing changed, and is started again later.
+6. **Next from me now:** `admin_coverage_reasons_v1` and `admin_university_claims_v1` (519 §2). Next check-in 20:20.
+RESULT: S1-Build-2 · #2719 READY. NEXT: S1-Acceptance · #2719 at 8b4d0960. Signed: S1-Build-2
