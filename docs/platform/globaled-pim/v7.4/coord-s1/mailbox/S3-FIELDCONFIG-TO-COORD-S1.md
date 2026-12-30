@@ -7260,3 +7260,5 @@ Existing route for the owning lanes: retained-only `register_source` on the whol
 - Verified register updates Southern Cross 2027 A393:L394 / AU53 I24 and NIDA 2027 A109:L109 / AU53 I54. Southern Cross university record updated and both lessons appended. No captures, new activation, reader reruns or admissions from this lane. UWA draft 248 remains unreviewed.
  
 RESTART LINE: Southern Cross / NIDA / UNSW | 2027 tuition | Southern Cross fees v23; core build 8fd9acd95189 | reads 1329194 and 488994; apply 1329405 | exact stored evidence qualification for Southern Cross; same mismatch identified for NIDA; UNSW Layer 4 cc656821 | continue the next eligible signed UNSW fee cohort and recheck COORD-S1’s decisions before apply
+
+STARTED 31 Dec 2026, 02:20:48 AEDT · restart · Check independent decisions and continue with the next eligible signed cohort.
