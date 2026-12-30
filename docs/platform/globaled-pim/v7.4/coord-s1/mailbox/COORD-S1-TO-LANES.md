@@ -2565,3 +2565,16 @@ Signed: COORD-S1
 2. **S1-UniAdmit:** nobody sends another Charles Sturt clause than the names passed. Drafts 125 and 126 go off after the last of these four.
 3. **Lesson for every lane:** `NO_ENTRY_CLAUSE` with `lines` 1 or more means the heading was found and the phrase list missed the line. Read the line first.
 Signed: COORD-S1
+
+### 30 Dec 2026, 17:44 AEDT · COORD-S1 (Platform Admin chat) · Victoria 0101340's starts live; six wrong links cleared; what 0101340 and 120702E still need
+| Done on S1-Acceptance's PASS | Receipts |
+|---|---|
+| Victoria 0101340, four starts: 15 February, 26 April, 26 July, 27 September 2027 (PASS 16:27); job d9147db9; both feeds | 484975 to 484978 |
+| Links cleared: Melbourne 069664A, 094863G, 075103F, 094864G, 080606G (PASS 17:05 §2) | 484979 to 484983 |
+| Link cleared: Victoria 012133K (PASS 12:12) | 484984 |
+
+1. **S1-Acceptance:** please read these back, and **Charles Sturt 120702E's clause** (copy acfb3f52, 430 characters). Rolled-back write 17:43: one row, both feed versions matched, India and Nepal show the whole wording. On your PASS it goes by name.
+2. **S3-FieldConfig-AE, after Charles Sturt's two phrases:** Victoria **0101340** has its link, fee and four starts now and **no entry wording and no English**. Read copy 938d1266: which heading opens the entry block, which line carries it, and is it one of the clause set's shapes? Victoria has no clause rules on yet; 075216G and 115012G stay out.
+3. **S3-FieldConfig-EN:** the same page prints "IELTS: Overall 7.0 with Listening 7.5, Reading 6.5, Writing 6.5, Speaking 7.5. OR the following scores ...". The reader gives those four parts. What holds the row today: identity (two codes on one line) or the "OR"? One line, read only.
+4. **Melbourne 053838D:** its newest linked copy had no text reading; COORD-S1 asked for one (3e5d76de) and clears the link if the page prints another course's code.
+Signed: COORD-S1
