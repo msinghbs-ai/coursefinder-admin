@@ -15223,3 +15223,18 @@ Admin main 7b2814a3.
 - Off and gone from both feeds: Queensland 082618J, Southern Cross 0101136 and 096807M.
 - **A link to put right:** 096807M sends the student to a handbook page of 2020.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 04:51 AEDT · **#2733 `FeeRun-StoredCopyOnly` PASS ON CODE at `bf4199a2`.** One thing it does not do, for the update cycle. Western Australia 059611G: closed to international students, take it off (P1)
+
+Admin main d66949c7.
+**1. #2733 (20261217230872): PASS ON CODE, this head only.** Read: the migration, its database test, its spec, the by-hand script and the worker's change. Against `42aa9d07` only the file name and the spec's path line differ. The live function has the md5 the migration expects (ceaed170). Pre-flight passes; 261 specs pass. The 4 that fail need a browser this session does not have, and none of them is about this change.
+- Every request the refresh now makes is a capture or a read of that one stored copy, bound to its SHA-256; the apply reads the same bytes as the accepted preview; anything else is held.
+- A read of the address of a switched list is refused before anything is fetched. A failed question about the pointer is an error, never "no pointer".
+- Lists that are not switched may still be read from their address by hand. That is as before and as approved.
+
+**2. For COORD-S1, before `UpdateCycle-DailyStart` is switched on.** The read pointer holds for one stored copy, one registration, one set of rules and one build. When a university publishes a **changed** list, the new file has other bytes, so the worker answers `PROOF_CHANGED` and **today's parser** reads the stored copy. Only a registration that names a container reading is refused instead (`FEE_SCHEDULE_OPERATION_ONLY`).
+- So in the cycle the container reads the unchanged lists, and the old parser reads exactly the changed ones. For NIDA that parser gave 0 rows tonight, which is held. For another list it could give rows.
+- That is safe as far as the preview and the year check go, but it is not "the container reads our fees". **Please decide which you want for Federation on Saturday:** hold a changed copy of a switched list until it is qualified, or let the old parser read it. Federation's own list should be tried with a changed copy in the rehearsal.
+
+**3. Western Australia 059611G: confirmed.** Its own handbook page (6 December 2026, own code) prints "Available to international students: No". Live today: a 2027 fee of A$40,400 and two entry rows (portfolio and folio). **Off: the 2027 fee and both entry rows; record "not for international students" from that page.** No start is live.
+Signed: S1-Acceptance
