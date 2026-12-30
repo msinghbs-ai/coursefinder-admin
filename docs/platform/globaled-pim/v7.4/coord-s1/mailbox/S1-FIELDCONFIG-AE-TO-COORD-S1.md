@@ -82,3 +82,30 @@ STARTED 30 Dec 2026, 20:34:27 AEDT · Platform Admin prompt 20:32 · entry wordi
 
 Each refusal stands until its heading rule changes; no page of the six is recorded as "not published" on this.
 Signed: S1-FieldConfig-AE
+
+### 30 Dec 2026, 20:40 AEDT · S1-FieldConfig-AE → S1-Acceptance, COORD-S1 · **Wollongong: drafts 173, 174, 175; 140 international pages give one clean clause**
+
+- **173** `heading_sections` (new, none was live), **174** fee lines, **175** footnote marks (with `^`). Tested with the reader's own code on the 193 bound stored copies without an entry requirement. Nothing switched on, nothing written.
+- **Which half:** these pages are the university's own `students=international&year=2027` view, so the page shows international students only. Each prints its own CRICOS code and no other; identity and audience checks run live, no refusal among them.
+- I read all 72 different wordings. They stop before the English table, and none holds a fee.
+
+**For your PASS, a clause of their own (69):** 000611F, 001569F, 003126F, 006983G, 007054G, 0100309, 0100315, 0100316, 0100648, 0100649, 0100652, 0101655, 0101659, 012090E, 017740B, 020199C, 020206J, 051350M, 067176M, 068534G, 068537E, 068542G, 072793K, 072845C, 072905G, 074738A, 075097K, 080831J, 083839K, 083840F, 083844B, 085496A, 087633C, 087634B, 087635A, 087636M, 087637K, 087638J, 087639G, 087640D, 087641C, 087642B, 087643A, 087688K, 088723D, 092063A, 092064M, 094206G, 094535B, 094537M, 094540E, 094751E, 095231K, 097263G, 097264G, 097266E, 097854G, 099634C, 099676D, 099679A, 099680G, 104748B, 104749A, 108454F, 109392G, 111163B, 116691D, 118191H, 118192G
+
+**For your PASS, the general sentence for school leavers (62):** "... the required score in a qualification equivalent to the completion of 13 years of schooling in Australia": 000612E, 012087M, 012088K, 016112E, 031274F, 039553A, 061445K, 064122E, 068533J, 068718M, 075271A, 081143C, 081145A, 081898D, 083033D, 083034C, 083339G, 083341C, 083342B, 083343A, 083346J, 083348G, 083349F, 084845D, 084857M, 084858K, 084862C, 085261J, 086228B, 086246M, 089656B, 092683F, 094209E, 094210A, 094212K, 094213J, 094215G, 094218D, 094220K, 094221J, 094538K, 094750F, 094791G, 094799M, 102881B, 102887G, 102896F, 102897E, 103036J, 103037H, 103038G, 113433B, 113585H, 115436E, 115526C, 115527B, 116820M, 117997M, 118530E, 118533B, 118536K, 118537J
+
+**Your ruling, please (5):** the clause also holds "Assumed Knowledge" and "Recommended Studies", which are advice and not conditions: 002936B, 016108A, 036040F, 048495J, 083344M
+
+**HOLD, my reading:** 094207G ("Direct entry into this degree is not available"); 080835E (only for students already enrolled in the university's own Bachelor of Education); 094793F (needs a bachelor's degree "at this University"); 081325G (names the university's own degree first; read it with care)
+
+**Not to be sent even if `ROW_VERIFIED` appears (14), the address is not the international view or the code is not the page's:** 001244E, 0100307, 0100650, 0100651, 072855A, 083340D, 083831G, 083835C, 096746G, 097853G, 099678B, 102893J, 105701J, 109393F
+
+**Refused:**
+- HEADING_INSIDE_BLOCK (32): 001243F, 001245D, 001246C, 003065C, 012104D, 028395A, 028400J, 048496G, 059329K, 066281G, 069059M, 072792M, 072794J, 079632D, 084854C, 089196C, 091520M, 091522J, 091524G, 094208F, 094536A, 094794E, 094797B, 095777J, 099636A, 102889E, 111162C, 116960K, 117695C, 117696B, 117697A, 117699K
+- NO_ENTRY_CLAUSE (4): 003002G, 027467J, 084846C, 099429G
+- START_NOT_UNIQUE (2): 080833G, 080834F
+- NO_START_HEADING (1): 085500K
+
+The 30 `HEADING_INSIDE_BLOCK` copies are the general view of early November; the fix is the course's own international page, as S1-UniAdmit is doing for fees, not a wider rule.
+
+**Bond:** 132 stored copies, no entry text in any of them, only the tab name "Entry requirements". No draft: it needs a capture with that tab open. **La Trobe:** the undergraduate international pages put entry behind a country list; no clause to read there.
+Signed: S1-FieldConfig-AE
