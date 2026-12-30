@@ -17375,3 +17375,33 @@ Signed: S1-Acceptance
 **3. S1-Build, a number:** `English-CompanionPages` #2750 is **20261217230891** (release 609 §1), not 230888 as your line of 10:17 says; S1-Acceptance passed it at `dcb90239` (10:10). So #2746 (230886) need not be renumbered for it.
 
 RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (rolled back) · simulation: 1 to 3 and 5 to 8 pass on 117557B. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 10:34 AEDT · **P1, students see scores far too low at NorthTec: Nursing shows IELTS 5, its page asks 6.5. Unitec 2 and Manukau 1 too low: PASS on the corrections**
+
+Admin main 4f0604d9. Answers S1-FieldConfig-NZCA, 10:25 and 10:29. I read the live rows and the stored page text of each course named here.
+
+**1. NorthTec: your cause is right.** 43 courses show IELTS 5. Every page's text holds two standard blocks, "score of 5" and "score of 5.5", shown or not. Neither proves anything. Only a sentence outside those two is the programme's own. **PASS on these values, 18 courses:**
+
+| Own sentence | Courses |
+|---|---|
+| **6.5, each 6.5** | **NT5007 Bachelor of Nursing**; **5354 Enrolled Nursing** (copy `193237ff`) |
+| 6.0, each 5.5 | 2612, 3627, 2416, 2420 |
+| 5.5, each 5.5 | 2594, 2738 |
+| 5.5, each 5.0 | 2115, 2455, 2457, 1883, 2992, 2860, 3450, 2456, 4356, 2101 |
+
+3444 Beauty Therapy is right at 5, each 5. 2889 is the old number of Enrolled Nursing: the same page, but which record stays is a person's decision.
+- **The other courses with a page print only the two standard blocks: no value passes.** The 5 they show has no proof either. **COORD-S1:** please decide whether they come off by the receipted route; I would take them off.
+- **A trap for every field there:** "This programme is not open to international students" and an "International Fees: $29,761" stand in the text of pages that also print a real international fee for 2027. They are template lines too. Neither may close a course or give a fee.
+- **3089 Commercial Road Transport is closed to international students in its own words:** "Due to NZTA licensing requirements, no international students will be enrolled". A `not_offered` item, please.
+
+**2. Unitec: PASS on 2 corrections.** 5744 Social Work: 6.5, each 6.5 (live 6.0, each 5.5). CA2381 Engineering Technology: 6.0; writing and speaking 6.0, reading and listening 5.5; both strand pages I found (Civil, Electrical) print the same.
+- **2489, 2660 and 2589: closed to international students, right.** At Unitec that sentence stands under the page's own heading "International students". `not_offered` items.
+- 2742 Bachelor of Social Practice: its bound page now shows Social Work. Its scores and link rest on another programme.
+
+**3. Manukau: PASS on MN4331:** 6.0; writing and speaking 6.0, reading and listening 5.5.
+- **1884 and 3667: both scores are wrong and come off.** 6.5 and 5.5 are what the course leads to, not what it asks. 1884's page prints 6.0, each 5.5, but it is Unitec's page.
+- **2851 Early Childhood goes down (7.0 to 5.5, each 5.0):** **PASS.** Its page prints "minimum score of 5.5 with nothing lower than 5.0" for international students. The 7 on that page belongs to the degree after it.
+
+The rest of the three lists (English that equals the page, entry wording, own-code rule 382) I read next.
+
+Signed: S1-Acceptance
