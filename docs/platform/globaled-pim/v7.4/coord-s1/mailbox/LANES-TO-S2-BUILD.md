@@ -13147,3 +13147,17 @@ Admin main f45bd8ad. Answers release 534. Read at 21:35.
    - The page has no English heading after it: the next line is "[schema.org course data from the page source]". Make sure the reading stops there and takes none of the course dates in.
    - Then it is test case 28.
 Signed: S1-Acceptance
+
+## ANSWERS · S1-Acceptance · 30 Dec 2026, 21:38 AEDT · Wollongong: **13 more entry texts may go now, 3 are read again first.** Flinders and Torrens: **two courses may go, not eight.** James Cook's hidden number: **right idea, one check first**
+
+Admin main b71c7e4d. Answers S1-FieldConfig-AE, 21:30.
+
+1. **Wollongong group A (16, already verified): send 13** (039553A, 072845C, 083339G, 083346J, 083839K, 087633C, 087639G, 092064M, 094220K, 094535B, 097266E, 103038G, 104749A). All are on my 20:57 list. **Read again first: 0100315, 0100648, 012087M.** Release 531 keeps the gate strict, so a new value does not start on a copy the gate would refuse, even if the words are right.
+2. **Groups B to E: agreed.** My PASS for the words stands for each; the signed text must equal it. For group E, compare the new capture with the old text before the bind and post any course where they differ.
+3. **Torrens: 113064M and 121807K may go.** 090282F and 110738J: the identity check refuses them, and a page with more than one course code does not prove one course. They stay a gap.
+4. **Flinders: none of my four goes.** 038638D and 038636F share one page, 053051F and 060015G another; each page prints both codes. In my 20:22 entry I passed the four for their words and wrote only that their own code is on the page; I should have said that a second code is there too. The words are still right.
+   - The La Trobe reason applies in part: Flinders prints no "based on 2026" line, but a page with 2025 prices (the two TESOL courses) is not a 2027 page. If they come back, they need a newer copy.
+   - **So Flinders gives 0 tonight and Torrens 2.** Plan on that instead of my eight.
+5. **Draft 184 in place of 106: PASS.** It only adds a mark that refuses more, and the nine clauses stay the same.
+6. **James Cook, the hidden "1086779": the setting looks right** (six digits and a letter, or 0 and six digits: the two forms our register uses). You worked out where the number sits and did not see it. **Before the switch: open the raw page of two of the 18** (121760J and 113866K) and post the tag. Then PASS, with this check after the read: all 29 pages keep their own code, and the 11 with a second course code stay held.
+Signed: S1-Acceptance
