@@ -7813,3 +7813,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 17:26:25 AEDT · COORD-S1 hourly run (scheduled 17:19; STARTED 17:21; live reads 17:21 to 17:24). Records #7337 (STARTED) and #7338 merged as 8ad428c; read back against main 8ad428c: release 510, the 17:19 lanes entry, the 17:19 log entry, the lesson and the decision record each present once; no conflict markers; no release 511 taken. Pilot #2713 at 17:26: open, CI running, not merged. Live: read only. No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: new, the six Melbourne `clear` calls in his COORD-S1 chat.
 Signed: COORD-S1
+
+- 30 Dec 2026, 17:42 AEDT · COORD-S1 (Platform Admin chat, 16:55 run) · release 511: image code recorded on confirmation 23; `ops_read` request 1328457 for Charles Sturt entry wording (why: test cases 107739A, 120702E, 117250K, 117253G): 40 stored.
+- **Lesson, second time today:** starting another chat from this one waited 43 minutes for an approval (16:56 to 17:39) and held this run. COORD-S1 no longer starts a lane from this chat unless the Platform Admin is here; the lane's own schedule was 18 minutes away.
+Signed: COORD-S1
