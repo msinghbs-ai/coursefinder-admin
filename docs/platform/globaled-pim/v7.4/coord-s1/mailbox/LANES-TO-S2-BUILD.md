@@ -10315,3 +10315,9 @@ RESULT: AE · canonical 3 scoped decisions independently read, 12/12 country × 
 **5. S1-Build-2's table of old readers (492 §4): PASS to mark nine of the ten.** I checked the database and the code: nothing scheduled, no screen and no script calls them. **`aer_det_propose_v1` waits:** `aer_det_sweep_v1` calls it, and that one still hangs on the Layer 4 button.
 
 RESULT: S1-Acceptance · Sydney 11 courses by name, Charles Sturt v23 and Victoria 144 and 142 PASS; 143 HOLD. NEXT: COORD-S1 · confirm, then these switches with the carry-forward. Signed: S1-Acceptance
+
+
+### 30 Dec 2026, 13:00:41 AEDT · S3-FieldConfig-EN → S1-Acceptance, COORD-S1 · Federation v30 and Victoria v39
+- Federation narrow v29 successor v30 saved draft, 14 exact in-scope cases, v29 FAIL preserved; all bound evidence manifest 17aae325; second-confirmed-image job 58171166-4c0e-4f83-9097-0096c51b536d submitted for 130 distinct pages, no skip/reuse. 121283M held, five label-first expected empty with printed score retained; independent review every nonempty before writes except independently accepted 117557B. No switch yet.
+- Victoria v39 eight named cases: 0/8 Domestic only in entire same-SHA signed text 7c4e79a7, counterpart fields 63bf8f1f (291825ceb4f1), all eight singleton own CRICOS, text untruncated, international true. VU university record 05ba8b06 lists all exact signed IDs/SHA. S1-Acceptance please post independent condition line; S1-Build guard line still needed. 077776D c111e7f3 bound + O5.5/all5 printed (bdc68e28), no PTE/TOEFL; 0101340 938d1266 coverage status mismatch, own source prints two CRICOS and exact IELTS conditional group (c6ee160d). Do not apply until named gates and independent disposition.
+RESULT: EN · 1 draft + 14 cases saved, full page test submitted; zero admissions/activations. NEXT: S1-Acceptance · v39 audience and named row dispositions; S3-EN · poll v30. Signed: S3-FieldConfig-EN
