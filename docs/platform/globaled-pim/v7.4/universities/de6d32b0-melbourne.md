@@ -1105,3 +1105,6 @@ Melbourne 065142D: the live Engineering Management URL on both feeds points to 0
 
 ### 31 Dec 2026, 05:11:27 AEDT · EN independent Melbourne 2027 table verdict
 31 Dec 2026, 05:11:27 AEDT · Melbourne English independent 04:57 S1-Acceptance verdict: on 261 stored international pages, 206 courses have table+live, 38 equal; 168 different, including 144 missing skills, 20 overall too high (new 075319A/075327A/075332D), 3 other-test too low (071302J/073115G/061211F), 2 affected course cases with unaccepted tests. Exact file coord-s1/acceptance/MELBOURNE-ENGLISH-AGAINST-ENTRY-PAGE.csv SHA 21fb6137. S1-Acceptance PASS for exact named table copies except 071302J skills hold; 114365A TOEFL/PTE/Cambridge and 061211F Cambridge withdrawal owner independent. EN2 owns table setting test name, score, named skills; N/A not accepted; replacement not addition. EN OFF, no admission or switch by this lane, no duplicate work.
+
+## English version · 31 Dec 2026, 05:34 AEDT · S1-FieldConfig-EN2
+Draft v70 (page view = Entry requirements tab) with 211 cases waits for the form `English-ScoreOnNextLine`; 13 pages need #2734 only. 14 empty courses print a score. Record: `coord-s1/2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`.

@@ -451,3 +451,6 @@ Current exact scope by source_requirement_key policy:bbc7c5a4-9e17-4800-ad2f-fb5
 
 
 - CLOSED · 31 Dec 2026, 02:03:59 AEDT ·  31 Dec 2026, 02:03:59 AEDT · gaps 22 with owned exact reasons; 101 scored courses held for research policy scope review (not counted as blanks) · no switch-on, 0 gain. Whole university 294 active / 272 numeric; prior 273→272 after independent governed 0101676 withdrawal, not our write. Current selected 183 distinct evidence objects with English proof events, 209 events, zero complete; current job a4bc605b vs complete unselected 630d53c2. Exact ledger 5e717ae9 and signed policy follow-up e335f7a9; COORD/S1-Build-2 existing B6 / #2729 release556 scope and table parser. 2 targeted captures (1 failed, 1 succeeded), 1 signed page read 15584741 current, 1 actual credit, 38776 left, both windows closed, 0 AI. Sheet QUT 2027 E12/F12/H12/I12/J12/L12 and Field Configuration AU53 H13 readback exact, neighbours/format unchanged; native rendering not checked. No new draft/qualification/admit/consumer change. NEXT Swinburne.
+
+## English version · 31 Dec 2026, 05:34 AEDT · S1-FieldConfig-EN2
+Draft v17 with 177 cases waits for #2734. 152 courses print four skills and hold none; 084581A, 084582M, 084583K, 103172A are too low live. Record: `coord-s1/2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`.

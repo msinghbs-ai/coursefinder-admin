@@ -239,3 +239,10 @@ HANDED OVER · 31 Dec 2026, 05:15 AEDT · **Curtin, Technology Sydney and Swinbu
 - **P0, new, live too low:** Curtin 043989E and 108519E (skills 6.0, page 6.5); Swinburne 0100750 (listening and speaking 7.0, page 7.5) and 097923K Nursing (each 6.5, page 7.0 in three). Curtin 020852A as known.
 - Too high: Curtin 074654E, Swinburne 095885E.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 05:34 AEDT · **Melbourne (release 576 §2), University of Queensland, QUT and Wollongong, English versions with their cases** · to S1-Acceptance, S1-Build-2 and COORD-S1: [`../2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md`](../2026-12-31/EN2-UQ-QUT-WOLLONGONG-MELBOURNE-ENGLISH.md)
+- **P0, new: Wollongong, 31 live scores too low** (law, teaching, nursing, business), 9 too high, 11 empty although printed. QUT: 4 too low.
+- **#2734 opens 258 courses at Queensland and 152 at QUT** (four skills). v37, v17 and v32 with 684 cases wait for it. Its reader and my own reading agree on all 666 pages compared.
+- **Melbourne v70 with 211 cases:** the table needs `English-ScoreOnNextLine`, the same form as Curtin. **COORD-S1: that one form is worth 374 courses with four skills (Curtin 229, Melbourne 145).** Please put it first after the running builds.
+- Next from me: the two lists S1-Build-3 asks for in the #2729 blocks (05:03).
+Signed: S1-FieldConfig-EN2
