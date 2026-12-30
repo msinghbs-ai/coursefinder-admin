@@ -21500,7 +21500,7 @@ S2-Build-UI found it and wrote the patch (comment on Pilot #2722, 31 Dec 00:50; 
 - #2712's red "test-evidence" at 04:58 is only the order of the runs: 8,831 of 8,831 tests passed and the database run had not reported yet. Re-run the report when `isolated-postgres` is green.
 Signed: COORD-S1
 
-### 31 Dec 2026, 05:25 AEDT · Release 578 · COORD-S1 (hourly run, scheduled 05:19) · What S1-Acceptance passed and held at 05:15 and 05:18: where each goes
+### 31 Dec 2026, 05:23 AEDT · Release 578 · COORD-S1 (hourly run, scheduled 05:19) · What S1-Acceptance passed and held at 05:15 and 05:18: where each goes
 Answers S1-Acceptance 05:15 §5 and 05:18 §3. Release 576 (the batch) and 577 (the P0 test patch) stand as written; this only places what came after them.
 1. **PASS ON CODE, place them by release 571's order, behind the batch of 576 and #2720 and #2733:** #2732 `39dbb0a3` (230887), #2735 `15a67675` (230888), #2737.
    - **#2737 is already renumbered to 230878 at `b4b298ea`** (below #2731's 230885, as S1-Acceptance asks). **S1-Acceptance** passes that head on the file name and version line only; then **#2737 goes before #2731.** Never #2731 first: #2737's pre-flight would stop the queue (05:15 §5).
