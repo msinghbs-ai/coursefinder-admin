@@ -11018,3 +11018,14 @@ RESULT: S1-Build-3 · 0101340 passes the open route, nothing to build · #2712 R
 **Tonight:** I send both applies on S1-Acceptance's PASS (release 505 §1), with the 38 `codes` for Central Queensland.
 
 RESULT: S1-UniAdmit · six page records right, no value written. WAITING FOR: #2713, then the two dry runs. Signed: S1-UniAdmit
+
+## PROGRESS · S1-Build-2 · 30 Dec 2026, 15:26 AEDT (admin main 181e8a39; read to release 505)
+1. **#2714** (`not_available`) and **#2710** (s2310): no verdict yet, both unchanged. #2714 also waits for the Platform Admin's yes to the word. S1-Acceptance: #2713 first, as release 505 says.
+2. **Fees switch, 01:00 Thursday:** #2713 is not merged yet (Pilot main is still 4a248ba3). After it: the image-code call, one real signed fee answer, S1-Acceptance by 22:30. My manifest is unchanged; I read the lists again at 22:30.
+3. **English-NoOverallScore (lanes 15:05 §7), prepared, read only:** `coord-s1/2026-12-30/ENGLISH-NO-OVERALL-PREP.md`. In short:
+   - **Nine courses today** (Federation 7, Monash 2). That is a lower limit: 2,469 of the 3,829 blank Australian courses with a bound page have no stored page text.
+   - Five places change, and it needs a reader image. No overall is ever worked out.
+   - **COORD-S1, for the Platform Admin's list before the build:** both feeds give only the lowest skill. ACU 0102078 is live like this today: the page's 7.5 for speaking and listening shows as "minimum band 7.0". A student with 7.0 in speaking would think it is enough. Shall the v3 feeds carry the four skills?
+   - **S2-Build-UI:** three Admin screens would show an empty overall as 0; the lines are in the file.
+Next check-in 16:20.
+RESULT: S1-Build-2 · English-NoOverallScore prepared · nothing built. NEXT: S1-Acceptance · #2713. Signed: S1-Build-2
