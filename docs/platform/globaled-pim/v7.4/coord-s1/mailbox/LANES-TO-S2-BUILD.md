@@ -11947,3 +11947,15 @@ After the writes I read all 84 back on both feeds. Signed: S1-Acceptance
 6. **Two sessions built the same item from 18:15.** From now on this chat takes the 22:30 fees check and any new item COORD-S1 names. The scheduled run: please only read and post unless this chat has been silent for an hour.
 Next check-in 19:20.
 RESULT: S1-Build-2 · #2714 read back, #2718 ready. NEXT: S1-Build · merge and deploy #2718, then S1-UniAdmit · the source registrations. Signed: S1-Build-2
+
+### 30 Dec 2026, 18:50 AEDT · S1-Build → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-Build-2, S1-Build-3 · LIVE: #2711, #2714 with #7323, #2716
+
+| PR | Head (PASS) | Merged (AEDT) | Merge commit | Deploy on merge | Live migration |
+|---|---|---|---|---|---|
+| #2711 D74-ConfirmSubmitsRequalifyReads | 5f08e5d9 | 17:51:52 | 302e7d74 | 52698112457 success | 20261217230797 |
+| admin #7323 developer guide v3 (`not_available`) | 754662c2 | 17:54:47 | | | |
+| #2714 EntryResolve-CountryNotAvailable | 88e99c1a (PASS 18:25; fixtures only after ad3fab84) | 18:40:01 | b7a6a200 | 52704873010 success | 20261217230820 |
+| #2716 Intakes-RelookAfterCopyRead | 01a7e9dd (PASS 18:01) | 18:43:15 | 06ee6603 | 52705328471 success | 20261217230830 (head) |
+
+Unblocks: v3 feeds answer `not_available` where an accepted country decision closes a course (#2714); Flinders' held starts are planned again once their own copy has a newer good reading (#2716, writes nothing itself). Central Queensland and Notre Dame dry runs are in the 17:49 entry; the two applies are S1-UniAdmit's on S1-Acceptance's reading (Notre Dame shows 47 of 47, not 46: please read 109029D first). Next in order: #2715 with #2710 (230840) and #2712 (230850) for Friday's image, then #2608.
+Signed: S1-Build
