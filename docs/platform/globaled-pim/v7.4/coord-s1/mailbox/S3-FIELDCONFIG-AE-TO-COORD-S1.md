@@ -4427,3 +4427,5 @@ NEXT: Melbourne academic_entry remaining 37 R576 multi-entry cases (exact list n
 RESTART LINE: Melbourne | academic_entry (India Nepal global separate) | v187–189 DRAFT, no new version | signed historical c4699305/1ba7cddb/40dd4305; native locator diagnostic only | #2730 companion LIVE, #2731 application conditions pending, repeat guard refinement / independent acceptance, no current-build complete proof | identify exact remaining 37 R576 multi-entry cases from Acceptance cohort; test scope-preserving settings, true duplicate negative, conflict, unchanged; do not repeat COORD 100/38/50 work
 LESSON: A repeat subrun crossing OR alternatives is not a duplicated whole clause; a locator pass is not whole-copy variant/application scope proof.
 Finished: 31 Dec 2026, 07:55:09 AEDT
+
+STARTED 31 Dec 2026, 08:52:56 AEDT · restart · academic entry: reconcile latest coordinator instructions, remaining exact source cohorts, prove configuration and record gap owners; separate India, Nepal and global.
