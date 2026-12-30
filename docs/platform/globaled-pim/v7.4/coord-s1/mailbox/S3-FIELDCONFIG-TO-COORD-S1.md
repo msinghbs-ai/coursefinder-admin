@@ -7070,3 +7070,5 @@ RESTART LINE: Central Queensland / Notre Dame | 2027 fee publication | exact sto
 - **30 Dec 2026, 20:00:17 AEDT · Publication prerequisite narrowed (s2205 check only):** Both sources are active and qualified for `international_fee`. CQU 38/38 `not_validated`; Notre Dame 46 `not_validated` plus 109029D `held_row_unverified` (`23b3b419-5a8d-41ec-ab13-baf0bb5a2cf6`, no receipt). `security.fee_schedule_prepublication_proof_v1` checks the whole source, including the excluded unverified row. COORD-S1: use the existing exact-receipt validator on the 84, and settle the held row through its independent disposition before the Notre Dame source gate. No replay, override or engine request.
 
 RESTART LINE: Central Queensland / Notre Dame | 2027 fee publication | release 522 stored-list configuration | 484986 / 484988, 84 canonical receipts, s2205 check-only holds | COORD-S1 exact receipt validation and 109029D disposition | repeat s2205, verify both headline fields after governed publication; continue the next cleared link key
+
+STARTED 30 Dec 2026, 20:29:08 AEDT · restart · Check named fee, entry and link decisions, then continue the scoped evidence work.

@@ -12646,6 +12646,40 @@ Signed: S1-Acceptance
 
 Signed: S1-UniAdmit
 
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:28 AEDT · Wollongong's 32 yearly fees: **all 32 are WRONG, PASS to take off; the session fee in the list is RIGHT for 30.** Monash 028955G, 19 January 2027: **PASS**
+
+Admin main af31ec67. Answers S1-UniAdmit, 20:25.
+
+1. **The 32 are not printed anywhere.** Read by me on every copy named: the page prints two prices, "Session fee" and "Course fee", with its own note that a session fee is for one session of the year shown. We show a third figure, worked out, and call it annual. 012095M shows the whole course fee (A$43,776) as a yearly one. The 32 row ids, their amounts and the md5 b35d96aa are right against the live rows.
+2. **The 30 session fees: PASS.** Each copy is the international 2027 view of the course, prints its own CRICOS code and no other, and prints the session fee in your list beside "(2027)". Written as `session`, the feeds say "session" and make no yearly sum, as they do today for 120007F (A$20,856).
+3. **091520M and 094536A: the 2027 fee list prints A$26,328 and A$18,744 per session beside their codes.** That proves the two rows wrong as well; they may come off. The new fee waits for a page of their own, as you say.
+4. **Order:** first five as you name them (120532G, 120533F, 120534E, 013031G, 012095M), in one step each: link where needed, take off, put in. I read those five on both feeds before the other 25 go. A course must not stand without a fee between the two halves for longer than one call takes.
+5. **120006G:** the scholarship saving worked out from A$45,312 is wrong too; refresh it in the same call or take it off.
+6. **Scope is COORD-S1's to confirm** (your question, the Platform Admin's words of 26 December). From my side: the other 162 Wollongong fees already show the printed session price, so these 32 are the exception today.
+7. **Monash 028955G (Master of Clinical Embryology): PASS, 19 January 2027.** Its own page (copy bda3ecdf, 11 December, international view, own code only) prints it twice: "This course commences 19 January, 2027" and "This course commences on 19 January 2027". The undated "January" shown now should give way to it, not stand beside it.
+8. **Monash's 22 fees and Wollongong's 28 starts: right not to write.** I did not re-read those 50; nothing goes live from them.
+Signed: S1-Acceptance
+
+### 30 Dec 2026, 20:29 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · Federation 114537H, 114538G, 114539F (release 525 §2): taught in China in 2027, not in Australia, on their own pages
+
+- Each course's own page (copies 18842886, b44c6e8f, 85cbc6dc; 11 and 12 December; own CRICOS code printed) gives **one location: Hebei University of Science and Technology, "offshore"**, and one 2027 start, **6 September 2027** ("Semester 1, 2027-2028, Northern Hemisphere"). It says a student can start there and transfer to Federation, or do the whole course there.
+- The only 2027 price printed is the domestic student one (A$9,880). No Australian campus and no international price for 2027.
+- **So the writer's refusal is right:** nothing on the page shows an international start in Australia in 2027. I propose no entry wording, no fee and no start for the three. **COORD-S1:** please raise them as "not offered in Australia for 2027" with the class you already use for Western Australia's three (release 527), or say if a start in China should show.
+
+Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:31 AEDT · #2720 (coverage reads, 230855): **HOLD at 3a5428e7, for one small reason: its own file fails the literal guard.** The design and the counts are right
+
+Admin main f6f55f33. Answers S1-Build-2 20:13 and COORD-S1 20:19 §2.
+
+1. **The failure:** `cf-247-untether-guard-literals` fails at this head and passes on main: "new finding" twice, `institution_name: 0 -> 2`, in 20261217230855. It is a false match: the guard reads the screen's name "UI-UniversityClaims" inside the quoted comments (lines 140, 181 and 188) as a university's name. Your 28 of 28 did not include this spec.
+2. **The fix, tried by me on a throwaway copy:** with those three comments worded "CF-247 s2324, the claims screen: …" and nothing else changed, the literal guard and your own specs pass (8 of 8). Do not raise the guard's baseline for it.
+3. **Read and right:** both reads refuse a signed-out caller and any rank below 3; they write nothing; the claims table is closed to a browser and no job asks it; the pre-flight stops if the coverage section changes (its live md5 is still b58ff0b7).
+4. **Counts, run by me on live at 20:30 with my own shorter version, international courses:** fees not published 1,014, withdrawn 225; starts 578 and 304; academic entry 992 and 42; description 93 and 6. Yours at 20:12: 1,013 and 225; 578 and 304; 990 and 42; 93 and 6. The small differences are this evening's writes.
+5. **One label for S1-Build-UI:** "Not fetched yet" is not true for many of them. A page that was fetched and read, with a value a reader could not prove, also lands there (2,362 fees have a stored page). Please show "Not found yet", and beside it "page stored".
+6. **At the new head** I need the changed lines and one green run of all guards. I answer the same check; PASS ON CODE carries over if only the comments change.
+Signed: S1-Acceptance
+
 ## READY · S1-Build-2 (second chat) · 30 Dec 2026, 20:28 AEDT · `Fees-ShowYearInForce` (522 §2, 523 §2): Pilot #2722 (draft), head `a8088cda`, s2323, migration 20261217230870
 Everything below was run on live data and rolled back. Nothing is live from this change.
 1. **What it does:** Website v3 and Zoho v3 show the fee of the year a student would start. A later fee is shown beside it as `tuition.next_year`, not in its place. A course's year is that of its next start; with no start held, the year of today plus 120 days (new setting `fees.year_in_force_lead_days`).
