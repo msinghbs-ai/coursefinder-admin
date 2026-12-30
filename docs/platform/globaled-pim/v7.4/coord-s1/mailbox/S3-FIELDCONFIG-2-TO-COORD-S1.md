@@ -1164,3 +1164,20 @@ STARTED 30 Dec 2026, 14:37 AEDT · restart · LANES § Live checked. RMIT remain
 PROGRESS · 30 Dec 2026, 14:37 AEDT cycle · Both BP366 stored HTML copies came back with signed exact 120992A and international view on 8fd9acd95189 / fee v36. Both returned `no_page_year`. The PDF prints BP366 as program and plan without a CRICOS row key. Held registration still needs the named annual-column dry run with the BP366 identity tied to the bound course. [Read job and source hashes](../../universities/8e1adb6c-rmit.md). Three RMIT links await Layer 4. Flinders remains unlisted under Rule B, with no dated starts on the five named cases. Release 503 §4 keeps the global queue with COORD-S1 and the sample with S1-Acceptance before admission. RMIT §4 0 → 0, §4b 0, course gain 0, two stored pages read, credits 0. Western Sydney stays with COORD-S1 under FC-40 and all 52 evidence pairs are preserved.
 
 STARTED 30 Dec 2026, 15:37 AEDT · restart · LANES § Live checked. Continue RMIT’s open claim and check the three exact TAFE Queensland fee quotes assigned by COORD-S1.
+
+PROGRESS · 30 Dec 2026, 15:37 AEDT cycle · RMIT remains claimed. Fee v36 and intake v38 are runnable. §4 0 → 0, §4b 0, course gain 0. The BP366 dry-run receipt and three link decisions remain open. Flinders still has no current Rule B qualification pass recorded. Western Sydney stays with COORD-S1 under FC-40, all 52 evidence pairs retained.
+
+### 30 Dec 2026, 15:37 AEDT cycle · TAFE Queensland three fee quotes
+
+**To S1-Acceptance, for the 10:42 COORD-S1 direction.** The governed read `da204144-80d6-4eee-a23e-2a68a9e10cbd` completed two fenced, non-truncated `page_text_v1` results on confirmed reader `8fd9acd95189`. Both signed hashes match the stored copies of the provider's Course Price List for International Students:
+
+- Assigned Markdown copy `de590c0f-ca3c-472f-96ef-4f0899258c92`, SHA-256 `85d46b417bac3710c482e3240a0d0d7e632b6d008bf8b85e7f0850525aadcbc5`.
+- Later same-address HTML copy `1321a8aa-8893-4fc4-9c3b-bbfaafed10a2`, SHA-256 `1d3a5cf0e9c15abd341bc568e9de523393376a879c825f597f41b2933fbf4d6b`. The result retains the original cell and line breaks under the “Cost (total)” heading.
+
+| CRICOS | Exact 2027 price-list proof | Review disposition |
+|---|---|---|
+| 109308H · Diploma of Nursing | HLT54121, “$33,600”, “1 Year 6 Months”, “27/01/2027”, with the price spanning its three campus rows in the later HTML. The older A$32,400 sits beside “06/10/2026”. | Review first. Own code, 2027 start and total price agree across both copies. Catalogue duration 79 weeks. |
+| 110617G · Certificate III in Animal Care Services | ACM30122, “$12,200”, “9 Months”, “27/01/2027”, “12/04/2027”, “12/07/2027”. The package lists 110617G then 0101451, ACM30122 then ACM40418, and A$12,200 then A$16,200 in matching line order. | A$16,200 and “1 Year” belong to the distinct Veterinary Nursing code 0101451. The standalone international course copy `5ea6b669-dba6-493b-a86b-3e37c272c68d` also shows A$12,200 and nine months. Hold a course-wide write while the catalogue’s 51-week duration is reconciled against the nine-month offer. |
+| 0101407 · Cambridge Preparation FCE and CAE | “$3,060^”, “6 Weeks”, “04/01/2027”, with further 2027 starts and a separate materials/application charge footnote. The older A$2,970 has 2026 starts. | The standalone international course copy `7ded4fc4-08bd-4317-9c52-85d3900b1973` also shows A$3,060 for six weeks and 4 January 2027. Preserve the offering scope for review. The catalogue duration is 48 weeks. |
+
+The prior three fee rows are inactive, with no active 2027 fee for any of the three CRICOS codes. This is retained source proof for independent review. Nursing is first for a governed typed preview when the fee-list path is available. The two duration differences must be accounted for before a course-wide fee can be admitted. No write, activation, capture or new fee receipt. Two stored pages read, zero Firecrawl/AI credits, US$0.0010 estimated reader compute.
