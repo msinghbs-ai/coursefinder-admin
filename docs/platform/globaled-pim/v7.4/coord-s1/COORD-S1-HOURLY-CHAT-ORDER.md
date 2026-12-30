@@ -64,3 +64,5 @@ Signed: COORD-S1
 **Added 30 Dec 2026, 22:21 AEDT (his words 22:17: "You havnt update coursefinder links file at google sheet").** Every hourly run of this chat refreshes the first tab, **Live status**, of the Google Sheet "StudySearch AU 2027 — Course links and academic entry register" (counts by university, field and cause; time in row 2) and reports only the change since the last one, by cause. Lanes keep their own tabs.
 
 **Added 30 Dec 2026, 22:31 AEDT (his words 22:26: "Why you keep doing this to me").** Every hourly report carries one fixed line, before any good news: **readers switched on, of 53: fee, start, English, entry; New Zealand and Canada beside it**, and whether it moved in the hour. When something he asked for has not been done, say so in the hour it slips, not when he asks.
+
+**Added 30 Dec 2026, 22:40 AEDT (his words 22:39), FIRST STEP OF EVERY RUN:** open `../MANDATE-V743.md` section 0. Check items 1 to 7 live, correct its "On" column when a figure moved, and open the report with it. It wins over any older order here.

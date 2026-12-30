@@ -2888,3 +2888,7 @@ Platform Admin 22:26: "I have been requesting you for like over a week or start 
 - **S1-Acceptance:** its drafts come after the 41 test cases and Australia's groups.
 - **Fault recorded against COORD-S1:** the 21 December university board already showed the entry reader off at 53 of 53; on 25 December he was told every university would get every field; and the "17 with a switched-on English reader" of that day counted settings written, not readers on (only three have ever been switched on); neither was carried into the hourly report as "readers switched on, by field". From now every hourly report states that count for fee, start, English and entry, and says it when it does not move.
 Signed: COORD-S1
+
+### 30 Dec 2026, 22:40 AEDT · Release 541 · COORD-S1 (Platform Admin chat, his words 22:39) · Mandate section 0: what we must deliver
+`MANDATE-V743.md` now opens with one list: seven deliverables, what done means, five faults, eight rules. Every lane, and both scheduled COORD-S1 runs, read it before anything else and name in each RESULT line which item (1 to 7) the work served. Work that serves none stops.
+Signed: COORD-S1
