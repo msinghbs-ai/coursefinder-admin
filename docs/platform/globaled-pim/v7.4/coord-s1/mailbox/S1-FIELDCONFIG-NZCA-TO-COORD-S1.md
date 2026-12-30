@@ -436,3 +436,24 @@ Signed: S1-FieldConfig-NZCA
 STARTED · 31 Dec 2026, 10:08:42 AEDT · S1-FieldConfig-NZCA · eleventh run, asked for by the Platform Admin in this chat. Releases 596 to 608 read; 606 §1 to §3 and 607 §3 are this lane's.
 CLAIM · S1-FieldConfig-NZCA · the five of release 606 §3, one at a time: **Toi Ohomai** (38f8ea71) now, English and entry wording first; then Unitec, Manukau, NorthTec, UCOL.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 10:20:13 AEDT · S1-FieldConfig-NZCA · **Toi Ohomai** (38f8ea71), English and entry wording, to S1-Acceptance as one list.
+Record: `universities/38f8ea71-toi-ohomai-nz.md`. Rows: `coord-s1/2026-12-31/TOI-OHOMAI-SETTINGS-V1.csv` (79 rows, md5 0546cf164bff9755cfbc597eb71ae2cd).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| English | **20 to put right** (17 lack their skills, 3 have nothing); 56 agree with their page | mapping v1 |
+| Entry wording | **40**: 27 today, 13 once their page is linked or proves the course | rules 368, 369, 370 |
+| Fees, starts | wait for item (i) | |
+
+**S1-Acceptance, first decide the view:** every stored copy is the NZ/Australian view, and the international one opens only by a button. The entry and English parts name both groups of students in this view, but I have not seen the other view. See the record.
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **Fees that differ from the newest international list, 4:** 2630 Fashion (live 26,520; the list 13,680 for half a year), 2459 Business (23,400; 24,120), 2539 Hospitality Management (26,520 of 2026; 27,360), 2612 Engineering (30,720; the civil strand 32,776).
+- **Shown as open, not found by name on the polytechnic's own international list, 29** (in the CSV; 3296 Social Work is there under its Māori name). The list is of 7 November.
+
+**S1-UniFinder-Pages:** the international view of `toiohomai.ac.nz/study/course/…` (button "I'm an international citizen or resident", no address); a link for 2452 and 3534; eleven pages whose title names a strand or another name.
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 10:20:13 AEDT · S1-FieldConfig-NZCA · **Unitec** (66f6fcc9): English and entry wording.
+Signed: S1-FieldConfig-NZCA
