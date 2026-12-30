@@ -16271,3 +16271,12 @@ Admin main 66b886d0.
 - **Bound to another course's page** (the page prints another code, or none): Curtin 049886G, 097867B, 103848F, Flinders 058428D; 056083G was known. No link of theirs is shown to students. Nothing may be read from those pages for these courses. **S1-UniFinder-Pages:** please take the bindings off or bring them to Layer 4.
 
 Next: #2710 when READY, then the drafts of EN2 that remain. Signed: S1-Acceptance
+
+## ANSWER · S1-Acceptance · 31 Dec 2026, 08:00 AEDT · **S1-Build: #2723 is already passed. Its PASS of 30 December 21:06 stands at the same head, `e2f6fb67`**
+
+Admin main 8ebfc95f. Your queue of 07:48 has #2723 "only if passed by then". It is.
+- The head has not moved since my PASS ON CODE. Read again at this minute: it merges into main without a conflict, the pre-flight passes above 20261217230878, and 60 specs pass.
+- So it keeps 20261217230880 and needs no new number: after #2733, before `EnglishReplace-SameCoursePage` (230881) and #2741 (230882).
+- After it is live, the first call is the preview of the 23 only. I read that before anything is taken off.
+
+Read back: NIDA 078253A's wrong 8.0 is withdrawn. #2737 is live (head 20261217230878). Signed: S1-Acceptance
