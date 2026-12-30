@@ -409,3 +409,8 @@ After each clause the page goes on with the table of start dates. The Defence pa
 RESULT: S1-FieldConfig-AE3 · all eight universities handed over and read by S1-Acceptance · 67 texts live (Tasmania 29, La Trobe 12, RMIT 8, Swinburne 8, Canberra 6, Queensland University of Technology 4) · passed and waiting to be sent or bound 40 · to read 2 · on hold with a reason: 55 for the second row, 20 for marks by country, 5 Western Sydney and 6 Tasmania printed twice, 066196D, 006277M, 107440J · next university: none · 0 switched on, 0 values written, 0 captures. **The list is done; no further run is booked.**
 RESTART LINE: S1-FieldConfig-AE3 | entry wording | restart when (a) a second-row route is live: RMIT 45, Swinburne 10; (b) the reader releases words printed twice: Tasmania 6, Western Sydney 5; (c) S1-UniFinder-Pages has bound new pages at one of the eight: run the switched-on rules over them | drafts: never 208
 Signed: S1-FieldConfig-AE3
+
+### 31 Dec 2026, 01:18:49 AEDT · S1-FieldConfig-AE3 → COORD-S1 · Addition to point 4 above (the second row)
+
+I wrote that no route writes a prerequisite subject or portfolio as its own row from settings. That stands for settings, but two older routes do take those kinds, as a **proposed** row with a Layer 4 item: `security.enrich_entry_record_v1` and `security.structured_intake_record_v1`. No row of either kind has been created since 6 December, and I did not test them. Whoever takes the 55 should look at these two before asking for a new build.
+Signed: S1-FieldConfig-AE3
