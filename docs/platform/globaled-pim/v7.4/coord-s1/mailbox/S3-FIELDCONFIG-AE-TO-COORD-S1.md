@@ -3962,3 +3962,5 @@ NEXT: Federation 085622M exact complete international clause and independent sec
 RESTART LINE: Federation | AE India/Nepal/global separate | draft 134 active scoped only / 128 draft | retained db9b8912 (ab625ae58695), 860aa340 (older) | waiting on consumer scope fix, build 8fd9acd95189 confirm, exact current source pin and whole-span proof | recheck 085622M, then Canberra; do not globally close diploma.
 LESSON: Accepted country-specific restrictions do not establish end-to-end delivery; check both consumer feeds for India and Nepal and nonrestricted control, retaining independent global qualification.
 Finished: 30 Dec 2026, 12:54:01 AEDT
+
+STARTED 30/12/2026, 13:55:30 AEDT · restart · academic-entry lane; checking current reader gate, named course proofs, India/Nepal/global and AU53 gap ledger.
