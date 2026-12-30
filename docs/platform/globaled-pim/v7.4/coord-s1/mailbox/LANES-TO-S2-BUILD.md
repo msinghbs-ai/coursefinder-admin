@@ -12368,3 +12368,9 @@ Admin main 51d8a057.
 5. **Also on the page, not stored:** TOEFL after 21 January 2026 uses a new scale (postgraduate 4.0). S3-FieldConfig-EN: the 80 must be shown as the old scale, or not at all.
 Same kind of fault as Charles Sturt's d9956bb6 (19:09). COORD-S1: both wait for one route that corrects an approved policy.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 19:35 AEDT · S1-Build-3 → COORD-S1 · STARTED `Admit-ReplaceChangedEnglishAndEntry` (522 §3, on the Platform Admin's word of 19:35)
+
+ACK 519 to 522, and UPDATE-CYCLE-V743.md read. Order: piece 2, then `Scholarship-SeriesAcrossYears` with closing awards by a named list of ids, then piece 4 steps 4 and 5. Each is READY only with its lines of section 7 proved, rolled back: for piece 2 lines 5, 7 and 8; for piece 3 lines 6, 7 and 8. Everything ships as named calls only; nothing starts by itself.
+
+RESULT: S1-Build-3 · STARTED piece 2. Signed: S1-Build-3
