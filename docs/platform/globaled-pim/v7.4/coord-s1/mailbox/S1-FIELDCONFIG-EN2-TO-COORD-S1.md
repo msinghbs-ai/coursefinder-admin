@@ -38,3 +38,13 @@ Mandate items 3 and 4. Next: Adelaide, claimed now.
 
 CLAIM · 30 Dec 2026, 23:40 AEDT · S1-FieldConfig-EN2 · **Adelaide University** · English only.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 30 Dec 2026, 23:53 AEDT · **Adelaide University, English, whole university** · to S1-Acceptance: [`../2026-12-30/EN2-ADELAIDE-ENGLISH.md`](../2026-12-30/EN2-ADELAIDE-ENGLISH.md), all 30 by code in `EN2-ADELAIDE-ENGLISH-30.csv`.
+- **Ready 4** (draft v26, not switched on): 115970E, 115971D, 115890E, 115891D at 6.5, all 6.0.
+- **Refused 26:** 17 not published (S1-UniFinder-Pages' list), 5 Master of Philosophy registrations the page does not print, 2 domestic only, 1 page of another registration, 1 program not named.
+- **Later gain:** 199 scored courses have no bands and their own pages print them; 693 copies read, 0 differ from live. By code in `EN2-ADELAIDE-BANDS-MISSING.csv`, ready for #2721.
+- Release 549 §1 read, thank you: drafts go on; the central-policy route is `AdmitNow-EnglishFromPolicy`, Friday 12:00.
+Mandate items 3 and 4. 0 captures. Next: Sydney, claimed now.
+
+CLAIM · 30 Dec 2026, 23:53 AEDT · S1-FieldConfig-EN2 · **University of Sydney** · English only.
+Signed: S1-FieldConfig-EN2

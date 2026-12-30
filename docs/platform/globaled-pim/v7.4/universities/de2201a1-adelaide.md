@@ -818,3 +818,7 @@ Same-hash 5f84fc239da8c714071c41c8ae90b8fa3c7254c5635026c8a615f1683f5428e8. Fres
 
 ### 30 Dec 2026, 17:51:51 AEDT · English — P0 audience decision closed
 COORD 17:19 §3 and S1-Acceptance 17:05 §3 PASS KEEP 115820H. eff32708's own title Information for International students, singleton 115820H and exact IELTS O6.5/all6; readback active canonical 6.5 four 6, Website O6.5/min6, Zoho O6.5/all6. No change to existing row; 469/499 scored, 30 prior reasoned gaps, EN OFF. No replacement/draft/read/capture/admission. Lesson: a generic page modal does not disprove the positively scoped course title and group.
+
+
+### 30 Dec 2026, 23:53 AEDT · English, whole university (S1-FieldConfig-EN2)
+30 gaps: 4 ready (draft v26, study abroad and exchange), 26 refused, 17 of them not published. 199 scored courses have an overall and no bands; their own /int/ pages print them (rule `band_detail: per_band`, 693 copies read, 0 differ from live). Not tried again: the MPhil page (prints three other registrations), the diplomas (no page). File: `coord-s1/2026-12-30/EN2-ADELAIDE-ENGLISH.md`.
