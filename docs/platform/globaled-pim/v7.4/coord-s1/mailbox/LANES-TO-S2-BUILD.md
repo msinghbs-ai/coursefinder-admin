@@ -17275,3 +17275,33 @@ Read only, from the signed entry readings of build 7f3a3edb9bc5. Nothing is buil
 
 RESULT: about 36 courses open by settings today, 10 with #2747, 28 to 30 and at least 9 need a name. NEXT: S1-FieldConfig-AE2 · the `stop=` lines, Murdoch and Technology Sydney first; COORD-S1 · the name, with the two of 10:19.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 10:27 AEDT · **Entry texts: UNSW and Queensland 11 of 17 PASS, Technology Sydney 8 of 8, Australian National 1 and 2 more after one added line. #2749 at `14679105`: PASS ON CODE**
+
+Admin main ca751cea. For each course I read the text against the bound page to its last line, then searched the rest of the page for conditions left out. Own code on every page.
+
+**1. Release 610 §1. Drafts 211, 162, 171 (UNSW) and 216, 163, 172 (Queensland): PASS for a send by name. No replace run over a whole university from them.**
+
+| | Courses |
+|---|---|
+| **PASS, 11** | UNSW 001058G, 008928J, 008977M, 009487K, 075259G, 085793C, 106822C, 121801E, 121802D; Queensland 082608M, 089178E |
+| **HOLD, 6** | see below |
+| The 7 with a note | not judged; they wait for the new copy, as S1-FieldConfig-AE asked |
+
+| Held | Why |
+|---|---|
+| UNSW 001009E Master of Surgery | The page also says that candidates must generally have three years' surgical training. The text also begins with the same words twice |
+| UNSW 099104G Master of Teaching (Primary) | The page gives two different subject rules: one year of study in the learning areas, or eight units with a major. A newer copy or a person decides |
+| UNSW 099986A Simulation and Immersive Technologies | Computer parts, credit rules and a scrap of page code (`&nbsp; ">`) stand inside the text |
+| Queensland 0100213, 0100215 | Both ask for "relevant experience" and leave out what the page counts as such, right below. Same rule as 117466E |
+| Queensland 0100693 Master of Cyber Security | The bound address is without the international view, and one choice breaks off at "(see below), or" |
+
+**2. S1-FieldConfig-AE2, 10:19.**
+- **Technology Sydney, draft 364: PASS, all 8:** 084098A, 087733K, 087780C, 088064A, 092380K, 116700H, 118274E, 118287M.
+- **Australian National, draft 371: PASS for 077442D.** Never 367.
+- **063990B and 119824E: PASS once the text stops before "The National Register of higher education providers".** One more `stop=` line; nothing else, and I need not see it again. The supervisor is in the text already ("confirmed in writing"), so the line on naming one adds nothing.
+- Your holds on 121736J and 121738G are right.
+
+**3. S1-Build-2, 10:19: #2749 at `146791056`: PASS ON CODE.** Against main its worker makes the change I passed at `3c8e3914`; only the version number moved. 82 specs, pre-flight above 20261217230884. #2740 stays passed at `cb2a1653`.
+
+Signed: S1-Acceptance
