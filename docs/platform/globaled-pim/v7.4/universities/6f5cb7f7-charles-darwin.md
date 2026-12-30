@@ -705,3 +705,6 @@ All four inactive rows are explicitly **excluded by approve except**, Layer 4 it
 
 ### 30 Dec 2026, 01:00:06 AEDT · AE corrected disposition for four inactive India/Nepal rows
 COORD 00:30 (read fresh): excluded by a person's Layer 4 approve-except 47ea4889, not recoverable by configuration or COORD reversal. 1483b618 IN Punjab/Haryana 75%, e4a3d35c other State Boards 65%, 9831f5d5 NP NEB GPA2.6/4, 8582b7c5 NP pre-2018 HSC65% stay inactive. Current signed own-entry dba3f31e on 9e20deac must be re-read by morning build; only a **new proposed data candidate** with S1-Acceptance's reading sent to Layer 4 for Platform Admin's decision. CBSE/CISCE 2ad7eb67 stays active. No restore, new test, mutation, or admission. Source/qualification/era/override and both-feed gates remain.
+
+### EN · S1-FieldConfig-EN2 · 31 Dec 2026, 01:55 AEDT
+Whole university handed over: `coord-s1/2026-12-31/EN2-CHARLES-DARWIN-ENGLISH.md`. Draft **v15** (v13 and `rules.english`), not switched on. Ready 16, 93 wait for `English-SpeakingWord`, 4 on shared pages, 43 refused. Live: 130 scores too low on 66 courses (general PTE 50 and TOEFL 60), 4 too high. The two-column domestic table is skipped with a label-skip rule; the international table is read.

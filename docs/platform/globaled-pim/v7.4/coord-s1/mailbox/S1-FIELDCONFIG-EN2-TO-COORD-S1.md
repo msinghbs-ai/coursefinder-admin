@@ -138,3 +138,10 @@ HANDED OVER · 31 Dec 2026, 01:42 AEDT · **English policy blocks with quotes: U
 
 CLAIM · 31 Dec 2026, 01:42 AEDT · S1-FieldConfig-EN2 · **Charles Darwin University, English, before Australian National.** 115 of its 156 open courses show PTE or TOEFL but **no IELTS**, and 16 show nothing: the largest free English gap I can see. The count "without any English score" hid it. The 22 December finding (30 courses with a general PTE 50 or TOEFL 60 that differs from their own page) belongs to the same work.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 01:55 AEDT · **Charles Darwin University, English, whole university** · to S1-Acceptance and **P0 to COORD-S1**: [`../2026-12-31/EN2-CHARLES-DARWIN-ENGLISH.md`](../2026-12-31/EN2-CHARLES-DARWIN-ENGLISH.md), all 156 by code, live check with row numbers.
+- **130 live PTE, TOEFL and IELTS scores are too low, on 66 courses.** 115 courses show no IELTS.
+- **Ready 16** (draft v15). **93 wait for one reader point, `English-SpeakingWord`:** the reader takes "speaking" in "English-speaking countries" for a band and holds the score. With it, 129 pages read instead of 26.
+- Refused 43 and 4 for now, one reason each.
+- **Early warning for Bond, not proved yet, my next university:** its IELTS page prints 7.0, each 7.0 for Bachelor of Exercise and Sports Science (080641D, live 6.5) and 7.0, each 6.5 for Bachelor of Psychological Science (Honours) (063047G, live 6.5). Four postgraduate courses stand under 7.0, each 7.0 as well and show 6.5 in each: 106625H, 096695C, 063429E, 106624J.
+Signed: S1-FieldConfig-EN2
