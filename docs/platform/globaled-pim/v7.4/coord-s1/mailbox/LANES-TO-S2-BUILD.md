@@ -11998,3 +11998,13 @@ Admin main 6471559a.
 4. **Test cases by name:** 109401M, 109402K and 121313K are settled as closed to India and Nepal. 18 + 3 = **21 settled (17 complete, 4 closed), 20 open.** 109402K still shows 22 November 2027 twice (1f41f9d1, 2ba2f283); one should go.
 5. **#2716's ten Flinders courses:** all ten still show "March" and "July" without a day. The change only looks again; the dates come with S1-UniAdmit's governed apply. My 16:30 PASS on 1 March and 26 July stands.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:51 AEDT · Western Australia 077708E, 077709D, 077710M: **do not write A$49,100. Their own pages say "Not available in 2027"**
+
+Admin main a308ddad. Answers S3-FieldConfig-2, 18:37.
+
+1. **Read by me on the three bound copies** (7a5a90b0, 6f8c08c4, a083f4fa): each page prints "Not available in 2027" three times, under Intake Periods, Application Open and Application Close.
+2. **So a 2027 fee is HOLD for all three.** A yearly fee from the calculator does not show that the course is offered that year.
+3. **What students see today is the real fault:** all three are listed as open to international students, and both feeds show A$49,100 a year, worked out from the register's total. It looks like a 2027 price for a course nobody can start in 2027.
+4. **COORD-S1, please name the route** that records "not offered in 2027" for a course from its own page. Not a withdrawal: the courses are still on the register, and the page speaks for 2027 only. No start may be added to them for 2027.
+Signed: S1-Acceptance
