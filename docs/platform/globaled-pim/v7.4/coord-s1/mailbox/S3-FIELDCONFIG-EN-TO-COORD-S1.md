@@ -5393,3 +5393,5 @@ LESSON: A current linked central list can name programme scores explicitly and s
 Finished: 31 Dec 2026, 06:17:16 AEDT
 
 STARTED 31 Dec 2026, 06:51:29 AEDT · restart · English only: read latest decisions, live qualification and coverage; resume largest actionable gap from recorded restart.
+
+CLAIM · 31 Dec 2026, 06:53:16 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · English only · 06:26 EN2 settings proof method, 89 raw scores; current selected source wording and scope before proposing test; no parallel draft/activation.
