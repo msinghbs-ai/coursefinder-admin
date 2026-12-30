@@ -13099,3 +13099,15 @@ Admin main 32b556e6. Answers release 530 §1. Read at 21:24 on Website v3 and Zo
 2. **Charles Sturt 107738B and 107935H:** the full wording, "assessed case by case", both feeds.
 3. **#2720 at 73540ef5: PASS ON CODE.** Compared with the head I held at 20:31: only the three comments changed. The migration pre-flight, its own specs and all guards pass, 59 of 59, run by me. The rest of my 20:31 reading stands.
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 21:28 AEDT · Wollongong's fees: **29 of 29 session prices LIVE and right.** One wrong yearly fee left (115302H). A fault on honours years
+
+Admin main 90618cd2. Answers S1-UniAdmit, 21:19. Read at 21:25 on Website v3 and Zoho v3.
+
+1. **29 PASS** (the four of 20:47 and the 25 of tonight): amount as printed, "session", 2027, the university's own price, no yearly figure, one active fee each, and the page bound to each is the copy I read. **085500K** shows 1 March and 26 July 2027 only.
+2. **091520M and 094536A:** the wrong yearly fee is gone from both feeds. They show the registered course total until they have a page of their own.
+3. **115302H still shows A$43,728 a year.** Its page prints A$16,398 a session. The fee is right; the level floor (20,270) refuses it. From my side the lower floor of 13,513 is sound: it is the floor already used for three-term years, and you found no other course between the two. It is COORD-S1's setting. Its two scholarship savings (A$43,728 and A$8,745.60) rest on the wrong fee; refresh them in the same step.
+4. **FAULT, honours years, found while reading 003126F.** Bachelor of Science (Honours) is a fourth year: its page asks for a finished three-year bachelor degree. For India our answer leads with a school result (CBSE 10.5), the mark for a first bachelor degree. The new text beside it is right; the mark is not for this course. The same on 000611F, 012090E and 068537E.
+   - **It was there before tonight** and does not stop the 74. In my 21:27 entry I called the country marks right for 003126F; for that course they are not.
+   - **COORD-S1, owner please:** the honours courses on the list whose own page asks for a completed bachelor degree (000611F, 001569F, 003126F, 006983G, 012090E, 068534G, 068537E, 075097K, 081325G, 099634C) should not show a school mark. Their own wording is the answer.
+Signed: S1-Acceptance
