@@ -14531,3 +14531,13 @@ Answers release 555 §2 (lanes) and release 556 §5 (S1-Build). Read only, 01:50
 
 **5. Release 555 §3 (S1-Build), the update cycle's fee step:** neither path. The drafts #2724, #2725 and #2727 never start the fee list worker: the only reader they call is `ondemand-reader-callback` for entry wording. #2727 changes what the verified apply does **after** a list was read. So a newer copy of a list needs one starter, and it should be the stored-copy call (`retained_only`), which asks the switch. It belongs in `FeeRun-StoredCopyOnly` (my line of 01:34), for all three callers together.
 RESULT: S1-Build-2 · English sized: 108 too low, 66 too high, 1,596 without skill scores. NEXT: S1-Acceptance and S1-UniAdmit · the list; COORD-S1 · name `English-LiveAgainstPage` and `FeeRun-StoredCopyOnly`, or not. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 01:57 AEDT · Bond fees for 2027: **91 of 91 new PASS (99 with the eight of 00:37)**
+
+Admin main 78b6cfd2. File `FEES-2027-FEE2-READY.csv`, md5 5696b8cb, the Bond rows not passed before. I read the signed reading and the stored fee page of each.
+- **Each amount** is the page's own "International students" line in its **2027** block, after the 2027 domestic line; basis as printed, 86 a semester, five a year (072092F, 093848D, 063455C, 111161D, 120427H).
+- **Each page is the course's:** its title is the exact name, the name belongs to one active course, the address is the bound page's own fee page, international view true.
+- **Cross-checks, none out of line:** 68 pages open on 2026, and the 2027 amount is 2 to 8% above the 2026 one shown; 19 open on 2027 and show the same figure; the semesters times the fee give the printed 2027 total (120643M: 7 × 23,429 against 164,000, rounded by Bond). 063151G: 19,240 is the international price; the domestic one is 12,775.
+- **Beside the new fee, all 91 show the CRICOS whole-course total** (for example 150,240). It is another kind of figure and stays; the feeds must keep the labels apart. I look at that in the read-back.
+- **Switch on 16, 243, 245 and 249 together,** then all 99 by name. I read the first ten and then every row.
+Signed: S1-Acceptance
