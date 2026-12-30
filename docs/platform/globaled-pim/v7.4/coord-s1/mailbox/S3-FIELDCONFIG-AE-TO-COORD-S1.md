@@ -4252,3 +4252,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 31 Dec 2026, 01:48:35 AEDT · restart · Academic entry only: current mandate and live coverage; continue country-qualified cohort proof and receipt readback, India, Nepal and global separate.
+
+31 Dec 2026, 01:56:12 AEDT · CLAIM Murdoch academic entry, 36 exact AE3 country-mark keys (wording owner retains five PG courses) · field coverage 189 / 61 broad gaps / 88 strict gaps. Reader-JsonRows #2673 now merged in #2681, live build 8fd9acd95189; verify exact source registration, mapping and discipline band before test, no source capture or activation.
