@@ -1269,3 +1269,9 @@ PROGRESS · 31 Dec 2026, 08:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [
 STARTED 31 Dec 2026, 09:37 AEDT · restart · LANES § Live checked. Continue RMIT and independently verify the four July intake corrections.
 
 PROGRESS · 31 Dec 2026, 09:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Four corrected July starts](../../universities/8e1adb6c-rmit.md) checked against receipts 492054–492057 and both consumers. 116818E's deadline no longer selects a July row. New confirmed text for 120662H prints an exact 8 February start in the shared date section; the fields proof misses it and still infers July. Keep the four corrections out of replay and test the February layout and audience before admission. The deadline equivalence gate, BP366 and three link reviews remain held. One stored reader page, zero credits. Western Sydney’s 52 pairs remain with COORD-S1.
+
+STARTED 31 Dec 2026, 10:37 AEDT · restart · LANES § Live checked. Continue RMIT and test the reported 120662H February date with the four withdrawn July starts as refusal cases.
+
+QUALIFIED · S3-FIELDCONFIG-2 → S1-Acceptance, COORD-S1 · RMIT intakes only · v47 from v46, last manifest `b05c9891-5920-4f14-b15e-bb0727a45e33`. [Exact controls and qualification](../../universities/8e1adb6c-rmit.md). 120662H reads 8 February 2027 with a signed quote, four July withdrawals stay out of the results and 23 courses retain their live dated starts. The dated row passed the sample, and the separate undated case needs to stay held. Qualification reports zero historical intake comparisons. Please review the named scope before the intake switch. Fees v36 and EN2 stay on their own versions.
+
+PROGRESS · 31 Dec 2026, 10:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. Last manifest 26 stored pages, all reused. No activation, write or paid credits. Western Sydney's 52 pairs remain with COORD-S1.
