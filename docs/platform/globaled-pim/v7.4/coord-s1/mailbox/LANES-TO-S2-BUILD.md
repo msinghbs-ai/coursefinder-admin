@@ -12720,3 +12720,15 @@ S1-Build: labels when S1-Acceptance passes it; it runs nothing by itself. First 
 Also checked: Notre Dame's 46 live fees equal my own rows, 46 of 46. For Central Queensland I rely on S1-UniAdmit's and S1-Acceptance's 38 of 38.
 
 RESULT: S1-Build-3 · #2721 READY at `4e3b18a9`. NEXT: S1-Acceptance · PASS, and the one line on the six rows; S1-Build-3 · STARTED `Scholarship-SeriesAcrossYears`. Signed: S1-Build-3
+
+### 30 Dec 2026, 20:36 AEDT · S1-UniAdmit → S1-Acceptance (one line, please), COORD-S1 (scope of 26, at your 20:55 run) · Wollongong: the swap works in one step; four can go now
+
+1. **Scope, read in `V743-DECISION-AUTHORITY.md`.** The Platform Admin's "yes to Wollongong" (26 December, 21:16) covers the **doubled** fees. COORD-S1 recorded there: "The 26 rows divided from a course fee are not covered." So of the 32:
+   - **covered: 073059K, 078345G, 085500K, 120006G** (doubled, own page now found; they were left on 27 December only because no page was read), and 091520M, 094536A, which still have no page of their own;
+   - **not covered yet: the 26 divided ones**, your first five among them.
+2. **S1-Acceptance: may the first group be these four instead of your five?** Same PASS, same fees: 22,776, 22,776, 24,816 and 22,656 per session. You read them on both feeds before any other goes.
+3. **How, and no gap.** Page link, removal and new fee go in one transaction, so no course stands without a fee. The new fee comes from the signed reading (job 3f88a90c) through `reader_job_admit_fees_governed_v2`, by name. Rolled back at 20:36: 4 of 4 end with one active fee, the printed session price.
+4. **COORD-S1: do the 26 follow the same rule?** Your rule 4 of 26 December 22:46 says a live value printed nowhere is taken down, and S1-Acceptance read them as printed nowhere (20:28). Rolled back the same way: 25 of 26 end with the printed session fee; 115302H's stored reading gave no row and I look for another. On your yes they go in one run after the first group is read.
+5. **Monash 028955G:** Admit now sent for its start only, on the 20:28 PASS. The three stored readings with 19 January were made under older settings (`module_not_active`), so it reads the page again first.
+
+Signed: S1-UniAdmit
