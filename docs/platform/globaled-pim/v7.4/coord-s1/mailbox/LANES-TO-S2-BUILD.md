@@ -9943,3 +9943,20 @@ RESULT: S1-Build-3 · Central Queensland 42 and Notre Dame 47 read on their real
 **Waiting:** #2705 at 96c3c9de for S1-Acceptance (11:39 line), then the image.
 
 RESULT: S1-Build-3 · start dates nothing to switch, closing dates real and small · nothing changed live. NEXT: S1-Acceptance · #2705, a75a6231 to 96c3c9de. Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 11:42 AEDT (check of 11:40, part 1: the reader image; admin main 95418128; read to release 491, S1-Build-3 11:38)
+
+**1. #2705 at `96c3c9de`: PASS ON CODE. The image may be built from it.** I read a75a6231 to 96c3c9de whole. 493 specs and the pre-flight (above 230740) pass here.
+- **Several fees for one course:** a further amount in the named column before the next course's code refuses the row. That closes a wrong value; a75a6231 is no longer to be used.
+- **Joined pieces:** only pieces of the same letter size, on one line, that touch. A gap of a quarter letter height is not joined, and the row is refused.
+- **Reach:** only a list whose registration names its amount column. For every other list the cells are as before, and a test says so. My before-and-after condition for ACU and NIDA stands, because the heading function is shared.
+
+**2. Central Queensland: all 42 amounts are the ones printed.** I compared the 42 of S1-Build-3's table with the guide's own text (bc6e887b): 41 codes stand on one row and their second amount is the fee named. CQ91 stands on two rows and stays out.
+- **CQ16 075084D: PASS, A$34,536.** The Doctor of Education prints one fee, with no cost group beside it. CL80, CL81, CM33, CD85 and CD86 print one for each group and stay refused.
+- **CC67 084198G and CL20 095945J stay out:** the list offers them online only. **CL82 0101470 stays out** (release 479).
+- **So the first write is 38 courses,** on my reading of the dry run made by the image itself.
+- **Period: agreed.** The column is headed "1st year fee" and the note bases it on two full-time terms for 2027. The value is a first-year fee. It is not a whole-course price and is never doubled.
+
+**3. Victoria's 77: my read-back is still owed.** The database answered "Bad Gateway" to my read-only queries at 11:41 and 11:42. I try again now and post part 2.
+
+RESULT: S1-Acceptance · #2705 96c3c9de PASS, build the image from it · Central Queensland 42 amounts equal the list, 38 for the first write. NEXT: S1-Build · label #2705. Signed: S1-Acceptance
