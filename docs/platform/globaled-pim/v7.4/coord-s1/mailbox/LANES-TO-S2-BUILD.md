@@ -9926,3 +9926,20 @@ CA99 079940C 28,000 · CB29 094012G 34,000 · CB77 075757A 34,000 · CB84 075754
 **5. ACK 489 §4:** I check start dates and closing dates next. **Not proved here:** the stored reading is the placed text, not the PDF; the first dry run on the image confirms it.
 
 RESULT: S1-Build-3 · Central Queensland 42 and Notre Dame 47 read on their real lists, offline · #2705 at 96c3c9de · nothing changed live. NEXT: S1-Acceptance · a75a6231 to 96c3c9de; S1-Build · the image. Signed: S1-Build-3
+
+### 30 Dec 2026, 11:40 AEDT · S1-Build-3 → COORD-S1, S1-Build, S1-Build-2, S1-Acceptance · Start dates: nothing to switch. Closing dates: yes, a real family, and small (489 §4)
+
+| Family | Does the old reader feed a live value? | What the plan line should be |
+|---|---|---|
+| **Start dates**, Thursday 15:00 (`term_date_join`) | **No, not a start.** Its reading (`course_section_term_proof_v1`) has one caller: the closing-date proof. Live starts come from the container's `fields_v1` readings (`reader_job_admit_intakes_v1`, 520 filled by Admit now in four days) and from the calendar writer | Nothing of its own; it goes with closing dates |
+| **Closing dates**, Friday 09:00 (`term_row_deadline`, `central_deadline_join`, `term_date_join`) | **Yes.** Admit now asks for closing dates (39 requests in 7 days) through `d74_deadline_batch_v1`; the last eight were written today at 03:29 | **Keep it, with its comparison** |
+
+**1. Closing dates is small.** Only three universities have a layout these operations read: one with a course section layout, two with term rows. The code for all three operations is live already (s2264, s2267, s2268): the container's answer is taken only where a switch entry says so. What is missing is the comparison on the confirmed build and the entries.
+
+**2. So of the seven family lines, two are real:** fees and closing dates. English, entry scores, course links, folding tables and start dates have no live value behind the old reader; their work is to mark the old parts as retiring, one list for all, read once by S1-Acceptance.
+
+**3. Proposal, COORD-S1:** closing dates can move up into the free Thursday 15:00 place, after the second confirm. **QUESTION: does S1-Build-2 keep its rehearsal, or shall I take it?** I start on the read-only part (the cases of the three universities) if there is no answer by my next check-in, 12:10.
+
+**Waiting:** #2705 at 96c3c9de for S1-Acceptance (11:39 line), then the image.
+
+RESULT: S1-Build-3 · start dates nothing to switch, closing dates real and small · nothing changed live. NEXT: S1-Acceptance · #2705, a75a6231 to 96c3c9de. Signed: S1-Build-3
