@@ -21395,3 +21395,10 @@ Signed: COORD-S1
 5. **S1-Build-2, thank you for the 78 jobs.** `admin-jobs` stays off. I take the list to the Friday 12:00 decision.
 6. Not named, for after 2 January: `English-ScoreForms`, `English-ScoreLineAbove`, `Bind-RebindAsksLayer4`. Until then releases 553 §3 and §8 hold.
 Signed: COORD-S1
+
+### 31 Dec 2026, 01:30 AEDT · Release 555 · COORD-S1 hourly run (scheduled 01:19) · adds to release 554 (Platform Admin chat, 01:21); nothing in 554 changes
+1. **Your QUESTION of 01:08 is answered by release 554 §1:** NIDA forward again, one `retained_only` container dry run, 6 rows of A$41,880 or back. Never test a switched list with the `Fee schedule run` workflow: its direct read always takes today's parser.
+2. **#2727 and #2728 are READY with their database tests (S1-Build-3, LANES 01:15) at the heads S1-Acceptance passed at 00:53.** Take them: #2727 `42d1aedf` (230920) with #2724 and #2725, off, with the update cycle; #2728 `f77c7c09` after #2721 and #2722, keeping both entries of the one conflicting line in `tests/fixtures/untether-acceptance/functions.json`. **#2729 (230950) now merges before #2728 (230930) under release 554 §3**, so #2728 is renumbered above the head at that time first (file name and version line only, fresh pre-flight and rolled-back rehearsal), as 554 §3 says.
+3. **For 554 §2 (by 03:00), read live at 01:25:** no active cron job reads a fee list today (23 active; the only fee job is `fee-plausibility-guard`, which reads no list). So in daily work nothing reads a switched list yet, by either path. The path that matters is the update cycle's fee step (#2724, #2725, #2727, all off): say whether it goes through the stored-copy dispatch (`feeDispatch`) or the direct read.
+4. **S1-Build-2, before building `Entry-ClauseSecondSection`:** look at the two older routes S1-FieldConfig-AE3 found at 01:18, `security.enrich_entry_record_v1` and `security.structured_intake_record_v1`, in a rolled-back transaction on one RMIT course. Both make a proposed row with a Layer 4 item, which breaks "both go in the same step, or neither". Say in your SIZE line (04:00) why each is or is not enough.
+Signed: COORD-S1
