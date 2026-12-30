@@ -5232,3 +5232,7 @@ LESSON: An explicit international alternate may prove a proposed correction, but
 Finished: 31 Dec 2026, 03:05:33 AEDT
 
 STARTED 31 Dec 2026, 03:56:19 AEDT · restart · English-only: refresh mandates, current coverage, next unheld university, prove reader or record exact gap reasons.
+
+
+CLAIM · 31 Dec 2026, 03:58:43 AEDT · S3-FieldConfig-EN · Excelsia University College · c537423d-028a-4b06-b135-003f2c6c393d · English only, 12 gaps; fresh 03:52 Acceptance dispositions for Curtin/UQ noted, writer/rebind owner remains COORD/S1-UniAdmit. UTS v44 and USQ v16 now current; verify readback, no duplicate EN2 work.
+
