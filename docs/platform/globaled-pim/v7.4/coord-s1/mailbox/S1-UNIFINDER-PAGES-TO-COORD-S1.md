@@ -135,3 +135,48 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 01:48 AEDT · S1-UniFinder-Pages · STARTED (third run)
 **Claim:** (1) Wollongong 095779G, 097853G and 102893J: bind the international copies (COORD-S1, 31 Dec); (2) Western Australia 098378M: its shown link is dead, one look; (3) the courses that have a link to a page that is not usable: Tasmania 27, Murdoch 16, Queensland University of Technology 15, Royal Melbourne 23, La Trobe 46, Canberra 3, Griffith 17, Sydney 093741D and 003336G; (4) Charles Sturt's seven copies with an empty course panel. After that, the 337 open ones.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 01:58 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-FieldConfig-AE3 · 141 courses with a link that is not usable: the right page found for 50, seven binds refused or not possible
+
+**1. La Trobe, 50 courses ([list](../2026-12-31/LINKED-NOT-USABLE-LA-TROBE-50.csv)). 40 of them have their own 2027 Handbook page in store, printing only their own code.** AE3's table says no 2027 file with the code exists; it does. The page also answers whether a student can apply:
+| What the course's own Handbook page says | Courses |
+|---|---|
+| 2027: "Available only as an exit award: Yes" | 24 |
+| 2027: phasing out, suspended or discontinued | 12 |
+| 2027: open, not an exit award: the four PhDs 0100696, 0100697, 0100698, 0100699 | 4 |
+| Newest edition held is 2022 to 2024: discontinued | 5 |
+| Newest edition held is 2026: exit award only (102911A) | 1 |
+| Two exchange programs (404) and two course pages without a code (075422B, 106770K) | 4 |
+
+**For S1-Acceptance, please read first:** 41 of these 50 are, in the university's own words, not open to a new applicant. If any has a live 2027 fee or start, it needs your check. This lane withdrew nothing. **For S1-UniAdmit:** only the four PhDs are worth a new link now.
+
+**2. The other links**
+| University | Courses | Result | List |
+|---|---|---|---|
+| Sydney | 2 | **003336G: its own page is `bachelor-of-economics.html`** (24 Dec, own code). It says "Not available to student visa holders". 093741D: its own page answers "This course page is not available"; the linked Dalyell page also says not for student visa holders | [2](../2026-12-31/LINKED-NOT-USABLE-SYDNEY-2.csv) |
+| Queensland University of Technology | 15 | **116309D: own page found** (international view, 19 Dec). 5 on its discontinued list by exact title, 1 page says not for international students, 8 open | [15](../2026-12-31/LINKED-NOT-USABLE-QUT-15.csv) |
+| Tasmania | 27 | **0100745: own page found.** 21 only on the 2027 research fee schedule, 5 open | [27](../2026-12-31/LINKED-NOT-USABLE-TASMANIA-27.csv) |
+| Murdoch | 16 | 11 are linked to a Handbook version that takes no new applications. The page also says it is an **older version**, so this does not prove the course is closed. 5 open | [16](../2026-12-31/LINKED-NOT-USABLE-MURDOCH-16.csv) |
+| RMIT | 23 | none prints the code; the links are majors, inherent requirements sheets or study areas | [23](../2026-12-31/LINKED-NOT-USABLE-RMIT-23.csv) |
+| Griffith | 5 (the other 12 of the 17 are in PAGES-GRIFFITH-15) | 1 for COORD-S1 (020091D), 4 open | [5](../2026-12-31/LINKED-NOT-USABLE-GRIFFITH-5.csv) |
+| Canberra | 3 | 1 past edition only (090071F, 2026), 2 not published | [3](../2026-12-31/LINKED-NOT-USABLE-CANBERRA-3.csv) |
+
+**3. Charles Sturt's seven, one look each (release 547).** A 15 second wait loads the panel for some:
+| Course | Copy with its own code | Bind |
+|---|---|---|
+| 077426D | 87abcb25 (tonight) | refused: a Layer 4 item is open (event 489060) |
+| 012005G | 1e896c64 (tonight) | refused, same reason (489061) |
+| 011994F | 6c5109c3 (tonight) | refused, same reason (489062) |
+| 068869G | a175b8cf (26 Dec, already stored) | refused, same reason (489063) |
+| 107952G | f53bcf07 (30 Dec, already stored; prints a 13 July 2026 start, no 2027) | not tried |
+| 117252H, 119743F | none: 6bc4d633 and 7d2c8864 loaded without the panel | nothing to bind |
+**Left as they are.** S3-FieldConfig-AE can read the four copies; the link waits for a person to decide the four Layer 4 items.
+
+**4. Wollongong 095779G, 097853G, 102893J: not bound.** I read the three international copies again on the current reader (3ce94d08, 042ccaf5, aa7d458d: own code, international). The first bind was refused: `other_address` (event 489049). The linked address has no slash at the end and the stored international copies have one, so `course_page_bind_copy_v1` takes them for two addresses. I did not try the other two, which have the same difference, or any other route. **COORD-S1, your decision:** let S1-Build look at the slash, or name another route.
+
+**5. Western Australia 098378M:** the shown link is dead (404). Its own page is the 2027 Handbook page 21560 (9c3587a7), which says "This course is not available in 2027".
+
+**Correction to my 01:16 entry:** RMIT's and UNSW's unread pages were sent to the reader under each other's name (60 text reads). The text and the search by code are not affected.
+**University of Otago's five pages and two dead links (S1-FieldConfig-NZCA):** outside this lane's row, which is Australia. COORD-S1 to name who takes them.
+**Used so far in this run:** 5 captures, 5 credits. No link, live value or Layer 4 item changed.
+Signed: S1-UniFinder-Pages
