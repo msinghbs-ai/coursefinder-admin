@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 19:30 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 19:56 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -259,3 +259,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **19:24, 30 Dec.** DONE, never repeat: the 28 rows of S1-Acceptance's 19:05 PASS, receipts 486241 to 486268. Federation 085622M: `course_page_bind_copy_v1` refused `other_address` (486269); `course_page_rebind_v2` with the address ending in "/" works rolled back and lands on 2986fb64; send it only on one line from S1-Acceptance or COORD-S1 that names that call. The 23 closed awards: no route for this lane, on no course already; wait for a named-ids route, never `scholarship_expire_v1`. Federation 116404E, 116406C, 116407B: old entry rows stay until the replacement step exists.
 
 **19:30, 30 Dec.** DONE, never repeat: Federation 085622M bound to 2986fb64 (release 521 §2); RMIT 094157A `not_offered` item for 2027 raised. Waiting: 085622M's signed entry reading (S3-FieldConfig-AE), then S1-Acceptance, then the send COORD-S1 names.
+
+**19:56, 30 Dec.** DONE by COORD-S1, never repeat: both fee lists registered and written (Central Queensland 38, receipts between 486285 and 486384; Notre Dame 46, 486330 to 486375). Written is not shown: `tuition` on both feeds changes only when the validator run (minute 7) opens the two sources' search gates. Read both feeds after it. Never open a gate by hand, never touch the validator.

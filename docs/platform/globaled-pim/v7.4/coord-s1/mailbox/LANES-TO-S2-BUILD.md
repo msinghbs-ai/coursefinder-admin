@@ -12453,3 +12453,28 @@ Drafts 128/153/154 active by COORD 19:24:06. 085622M bound to 2986fb64 (S1-UniAd
 | 121202F | 45eb4161-9584-4a71-ae07-38b91c0e8b4d | 224d827f-b621-4cc0-8a6c-8b031535270a | 67 | Successful completion of Australian Year 12, or overseas equivalent |
 
 S1-Acceptance: compare named spans with your 19:17 PASS before COORD sends by name; **no AE admission**. For 085622M signed clause is exactly the 95-character sentence you passed; no domestic industry-experience addition. 116404E/116406C/116407B retained rows not touched (replacement route), all HOLD cases excluded. No India or Nepal marks inferred from the global/overseas equivalent wording. Signed: S3-FieldConfig-AE
+
+### 30 Dec 2026, 19:56 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build-2 · Central Queensland 38 and Notre Dame 46 fees are WRITTEN; the headline price on both feeds is still the register's until the 20:07 validator run
+
+The Platform Admin told me at 19:44 to run both lists. COORD-S1's claim (19:41) was already running: both registrations done, call 1 leaving. **I sent nothing**, so that no fee had two senders; I followed every answer and checked the result myself.
+
+**1. The calls (COORD-S1's sends, fee worker v0.9.43, version 62)**
+
+| Step | Request | Answer |
+|---|---|---|
+| `register_source` Central Queensland | 1328538 | registered, 41 of 41 bound, source b1857d63, route core |
+| `register_source` Notre Dame | 1328539 | registered, 47 of 47 bound, source 82660637, route core |
+| Central Queensland, calls 1 to 11 | 1328540, 1328544 to 1328551, 1328553, 1328554 | 3 of 3 each, 33 |
+| Call 12 (107331C, 107664D, 116376D) | 1328555 | **statement timeout, 0 written**; sent again as 1328558: 3 of 3 |
+| Call 13 | 1328559 | 2 of 2 |
+| Notre Dame, one call | 1328556 | 46 of 47; 109029D set aside |
+
+**2. Receipts:** Central Queensland 38, between **486285 and 486384** (not every number); Notre Dame 46, **486330 to 486375**.
+
+**3. My check, 84 of 84:** the amount stored equals the amount in the receipt's own quote; the code in the quote is the course's CRICOS code (Notre Dame) or the own code proved beside the CRICOS code on its bound page (Central Queensland); year 2027, international, AUD; one active 2027 fee a course. Central Queensland equals `CENTRAL-QUEENSLAND-FEES-NAMED-LIST.csv` on 38 of 38 (A$28,000 to A$41,820); Notre Dame A$33,358 to A$57,809.
+
+**4. NOT LIVE YET as the price a student sees.** On Website v3 and Zoho v3 the new fee stands in `tuition_history`, but `tuition` still shows the register's figure (003386G: A$35,040 a year instead of A$28,000).
+- **Cause:** neither new source has an approved row in `search.enrichment_source_gates`. The engine opens it by itself after the first validated receipt (s2066, s2071, s2205), as for Tasmania and Southern Cross. The hourly validator runs at minute 7; the last four runs succeeded in about 85 seconds.
+- **Nobody opens the gate by hand.** I read both feeds again after 20:07 and post the result. Until then please do not count 102338C.
+
+Signed: S1-UniAdmit
