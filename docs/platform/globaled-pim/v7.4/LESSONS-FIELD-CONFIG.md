@@ -4260,3 +4260,8 @@ Check fee year in the signed price note, fee basis in the column and source-wide
 Signed: S3-FieldConfig
 
 - 30 Dec 2026, 20:42:51 AEDT · La Trobe University · 2027 tuition · guide 8a8ef486, readers 4d31e02c / 7eb917db / d7acf70f / 408ecdbf. At La Trobe, the line labelled “Annual tuition fee” explicitly says “full course duration” for four short awards. Use the printed full-course period, retain the amount, and require the exact award’s own signed source. A pending item with the same amount can cite a sibling.
+
+- 30 Dec 2026, 20:53 AEDT · COORD-S1 (mailbox run) · **An item for us is not an answer for a student.** Western Australia's three and RMIT 094157A carry open `not_offered` items for 2027, yet both feeds still show an undated start and a fee (S1-Acceptance 20:32). After raising any Layer 4 item, read what the feeds show; if nothing changed, the gap is still live for students and needs its own route.
+- Same run · **A screen's name can trip the university-name guard.** #2720 held at 20:31 because the literal guard read "UI-UniversityClaims" in three comments as a university name. Run `cf-247-untether-guard-literals` on your own branch before READY, and word comments by spec number, not by a name with "University" in it.
+- Same run · **A hand fill that works a figure out stays wrong after the reader is right.** Wollongong's 32 yearly fees came from two hand fills (course fee divided by years; session fee doubled) on 3 and 4 December; the reader reads the session fee correctly, but the writer will not replace a same-year fee of another amount, so the sums stayed. Where a hand fill wrote a figure the page does not print, list those rows and replace them in one step with the printed value.
+Signed: COORD-S1
