@@ -4712,3 +4712,6 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 (4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for English only, in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven English reader switched on or its gap is recorded with a reason.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
+
+
+- STARTED 30 Dec 2026, 11:46:25 AEDT · restart · English only: read fresh mandates and current decisions, check Federation/Victoria independent tests, named route and highest-gap exact proofs.
