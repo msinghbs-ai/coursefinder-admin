@@ -211,3 +211,42 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 02:54 AEDT · S1-UniFinder-Pages · STARTED (fourth run)
 **Claim:** the 274 open courses, by the universities' own course list pages, one trial page each: Monash, Queensland University of Technology, Tasmania, Deakin, Griffith, Murdoch, Notre Dame, Macquarie, then the rest. Also Wollongong's six page leads in S3-FieldConfig-EN's 02:25 entry, if they have no owner.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 03:16 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · every course now has its answer; 91 stay open because the university's own list cannot be read whole
+
+**1. Totals, 48 lists, 2,068 courses** (`../2026-12-30/PAGES-<UNIVERSITY>-<n>.csv`, updated):
+| Outcome | Before this run | Now |
+|---|---|---|
+| Own page found | 44 | **47** |
+| COORD-S1 decides (page of the exact title without a code, or a shared page) | 45 | **49** |
+| Only on a current fee list, guide or program document | 153 | 153 |
+| Own page only in a past edition | 21 | 21 |
+| Not published, with proof | 1,531 | **1,707** |
+| Open, reason given | 274 | **91** |
+
+**2. New pages, own code on Monash's 2027 Handbook:** 077238G (F6005), 077239G (C6005), 077240C (E6005), all `https://handbook.monash.edu/2027/courses/<code>`. They need the normal link route.
+**COORD-S1 decides:** Monash 084616F, 111363E, 111364D (Handbook L8001, exact title, no code printed); Tasmania 098361J (53H Bachelor of Nutrition Science, exact title, no code printed).
+
+**3. How the 183 were closed.** The proof and the copy are on each line.
+- **78: the address made from the course's own title, or from its own Handbook code, answers 404.** How far this can be trusted, measured on courses whose page is confirmed: La Trobe 151 of 160, Queensland University of Technology 177 of 203, Charles Sturt 39 of 45, Deakin 182 of 211, James Cook 72 of 86, Notre Dame 71 of 87, Australian Catholic 90 of 137. So it is strong, not certain, and weakest at Australian Catholic. A page under an unusual address can still exist.
+- **55: not in the current guide and course search S1-Acceptance read on 29 December.**
+- The rest: the page of that name prints another registration; the address forwards to another course or to the program search; or the university's own list does not name it.
+- Two standards are weaker, so read them that way: **Griffith 8** (our course map holds 232 of 258 confirmed pages) and **Central Queensland 5** (the Handbook list holds 74 of 88).
+- **"Not published" means no page of its own. It never means the course is closed**, and nothing is to be withdrawn or archived on this list alone.
+
+**4. The 91 open, with the reason**
+| University | Open | Why |
+|---|---|---|
+| Curtin | 38 | Its Handbook is closed by its robots file (one trial, refused, not repeated). Its course search says 923 results and shows only the first ten at every address tried. |
+| Murdoch | 14 | No site map, and the Handbook list shows only its first ten rows. "Discontinued" on an older Handbook version does not prove closure. |
+| Tasmania | 8 | Exchange and study abroad 4; four others not in any list held. |
+| Notre Dame | 7 | 049333G, 061709B, 099065J and 045242K: the address goes to a sign-in page; left there. Three are study abroad or cross-institutional. |
+| Macquarie | 5 | Four exchange programs, one combined master's. |
+| Monash, Charles Sturt | 4 each | Named courses on no list held. |
+| Deakin, Griffith | 3 each | English programmes; three Griffith courses the 2026 guide names. |
+| Australian National, James Cook | 2 each | No full list held. |
+| La Trobe | 1 | 028920G, study abroad. |
+
+**5. Used in this run:** 103 captures, 101 credits. No link, live value or Layer 4 item changed.
+**6. Next, claimed now:** Technology Sydney's 20 doctorates (release 564 §4), Wollongong's six default-view copies (EN2, 00:56) and Bond 093908G, 093909G, 093910C (FEE2). The New Zealand page requests are outside this lane's row; COORD-S1 to name who takes them.
+Signed: S1-UniFinder-Pages
