@@ -635,3 +635,24 @@ BLOCKER · Deakin · English · 29 missing · existing 27 reasons +2 no-route/La
 30 Dec 2026, 15:24:08 AEDT · Release 505 §4: Deakin's official course search with International and Courses selected returned Courses (0) for exact CRICOS 083987J, 083988G and 052305G. The broader Writing and Literature search returned 248, with the international master's first. The 2027 guide (5157994e) still conflicts with own domestic-only course pages. Keep all values held pending decision; 052305G is already inactive in catalogue, with three active child intake rows and one 2027 fee row still recorded. Zero paid captures.
 
 Exact international course searches: [083987J](https://www.deakin.edu.au/search?facet_name=course&filter_student-type=International&query=083987J), [083988G](https://www.deakin.edu.au/search?facet_name=course&filter_student-type=International&query=083988G), [052305G](https://www.deakin.edu.au/search?facet_name=course&filter_student-type=International&query=052305G).
+
+### 30 Dec 2026, 15:57:35 AEDT · Fees v24 suffix and 006262G exact scope
+
+Deakin fees v24 draft carries -international from active intakes v22; fees v19 stays live. v24/v19 fields and page-text each complete 10/10 with matching hashes on 8fd9acd95189. Five positives and 001816G retained control agree. Raw draft still marks 079999F, 079997G and 0101803 international and returns A$8,576/A$8,456/A$10,160 from domestic pages; all three rejected by current page-audience check. 088320A returns the parent amount A$48,800; identity holds contradiction_other_active_code. Keep v24 off until #2715 is deployed, the same negatives stop and COORD-S1 independently qualifies it.
+
+Fields v24 `50f6b935-c807-4474-8337-cfd56614f626` + reused `af18fad5-b018-4e86-a749-486a8106acde`; page text `4be334bf-3c19-4f5f-89c8-da1038d86517` + reused `30ce849c-33f7-4813-a330-3f61a51ce130`; v19 baseline `7298779c-bddb-48b8-8564-5e58a5a1e8a1` + reused `291a72c4-4d43-4783-a15f-0bcb0fdd633f`. All fees, intake outputs and IELTS equal on the 10 comparisons. Draft saved with base fees 19 and intakes 22; v24 mapping equals v22, and its fee rules equal v19. Only the fees pointer is in scope for independent approval. Existing v23 intake boundary draft stays separate.
+
+| CRICOS | Role | Stored copy | SHA-256 | Raw AUD | Result |
+|---|---|---|---|---:|---|
+| 111442F | positive | `e1d66652` | `e275c747eb2b270ede0cfebca3e83ef9521f601140e105ac31f6cf4fe412a902` | 43800 | Own CRICOS, 2027 AUD annual and signed proof |
+| 0100304 | positive | `7714f35d` | `b3fcda5f6275a43cc24fbd0150cbe073a6410ff74b161f5d48821bb7e3d1881e` | 43800 | Own CRICOS, 2027 AUD annual and signed proof |
+| 107525D | positive | `6e78eae0` | `5d87f129c781acccb499d439f923e5948d80954b8447fe717425fa1eddd2c03a` | 43800 | Own CRICOS, 2027 AUD annual and signed proof |
+| 015206G | positive | `30053ab6` | `657af63e8b48af808c1caeb259569549ac01dc21e8770c2b5d40a33437b1803e` | 47000 | Own CRICOS, 2027 AUD annual and signed proof |
+| 085868M | positive | `bda99b19` | `370713b5f9bb1b0a3526bc838d70390483d292b05578b95ea02263fccc21dd21` | 44800 | Own CRICOS, 2027 AUD annual and signed proof |
+| 001816G | unchanged | `81497eb8` | `8a898143460b3989c0d45efe412d0f05678f815644a0d6d1169fe5ae082865cf` | 38200 | Own CRICOS, 2027 AUD annual and signed proof |
+| 0101803 | negative | `ea3359f2` | `d379bdd36045ebbbd25f2ae2de2e8a0d838755a29a6c1b66df2e4b3b4e8c803f` | 10160 | Domestic, page audience not_offered |
+| 079997G | negative | `8fdcf917` | `d3496002491fa7be2b650678e9dbf13eb42c35f2b388230f128a950f661bc4cd` | 8456 | Domestic, page audience not_offered |
+| 079999F | negative | `1fa2e1be` | `7079e3c01d25867eb05349e18323cd2f3eee45fc54e13e36c86d8b2b6257c35f` | 8576 | Domestic, page audience not_offered |
+| 088320A | conflict | `63570621` | `08789123c3da5fff301c95eb93fb01906e502769a8531f121514f881f9a1a387` | 48800 | Parent 055178G and child 088320A, identity HOLD |
+
+006262G / S911 2027 Biology and Chemistry PhD: A$46,600 for one full-time year, current signed job 4758958f, evidence 85d1bdfc and ROW_VERIFIED. Six A$48,200 signed pages in 3fe39437 print different exact CRICOS (006256E, 018829G, 061693E, 090790G, 018830C, 018831B). The older Arts page carries 006239F. Submitted for one named review/admission; 2027 catalogue fee still absent. The [2027 S911 handbook](https://course-search.apps.deakin.edu.au/course.php?course=S911&version=2&year=2027) corroborates the exact registration and faculty. [Deakin’s own international course page](https://www.deakin.edu.au/course/doctor-philosophy-biology-chemistry-international) prints the amount for 006262G. Current 2027 fees coverage 204/236 (32 gaps), dated starts 181/236. Retain the separate international availability flags 17679346, 17679345 and 17679344 pending decision. No activation or canonical write by this lane. Zero Firecrawl; 29 fresh container reads and 8 fenced reuses across baseline, draft, page text and the PhD comparisons; estimated US$0.0145.
