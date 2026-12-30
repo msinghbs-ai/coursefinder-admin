@@ -7882,3 +7882,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 19:02 AEDT · COORD-S1 (Platform Admin chat) · release 519: plan rewritten after a live check of every coming step; seven gaps found and given owners; third reader build to Thursday.
 Signed: COORD-S1
+
+- 30 Dec 2026, 19:12 AEDT · COORD-S1 (Platform Admin chat) · release 520: next-year simulation on Federation 117557B: 4 pass, 1 works on an old part, 6 fail; owners named. All rolled back.
+Signed: COORD-S1
