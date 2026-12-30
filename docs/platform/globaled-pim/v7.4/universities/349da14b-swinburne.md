@@ -1014,3 +1014,21 @@ The PDF separately carries the international title, year, own CRICOS and annual 
 
 - 31 Dec 2026, 05:32:13 AEDT · Current signed PDF job db41d26d, original source 4ec58bc5, matches SHA e639f612. The 3 pages place International Undergraduate and Course Fees _2027 in the heading. Exact CRICOS in the fee row confirms 0100753 A$45,600/year, 108357G A$44,300/year and 119076C A$46,300/year. Repeated rows agree and 108351B control A$38,430/year agrees. The held five-code registration still has no audience companion. All four v34 fee keys remain blank in the catalogue. Retained source qualification to S1-Acceptance; no list writer or activation.
 - PDF positioning at 119076C p2 separates the two side-by-side tables. CRICOS x=892.9 and fee x=1067.7 sit on the same row. Ignore the A$48,300 on the left block for 107339F. 0100753 pages 1 and 3 agree, and 108357G’s title wraps on page 2. At read-back 05:31, v34 and v35 were draft, both unqualified, with fees v28 and intakes v33 still active. Job 1/1 on 8fd9acd95189, US$0.0005 estimated.
+
+### 31 Dec 2026, 05:59:21 AEDT · Swinburne held five-code undergraduate tuition schedule
+
+Research output only; registration `00111d_2027_7cdf6510b554` stays held. Exact first-party PDF `4ec58bc5-12a2-4535-a500-cbce990419b5`, SHA-256 `e639f612bc6501542e70dc2b5147374416c233558889e65ad0ab2ab235f52128`: positioned job `db41d26d-4e0d-40e9-920f-4dbcaa37d4f9` and plain text job `471f225f-3c66-4074-b3db-92adcc420e4d` sign the same bytes on 8fd9acd95189.
+
+| CRICOS | Published 2027 AUD per year | PDF pages |
+|---|---:|---|
+| 0100753 | 45,600 | 1, 3 |
+| 108352A | 44,300 | 2 |
+| 108357G | 44,300 | 2 |
+| 108360A | 46,300 | 3 |
+| 119076C | 46,300 | 1, 2 |
+
+All five amounts are within the live schedule range A$12,000–150,000. The same-page unrelated 107339F A$48,300 is excluded; 108351B's A$38,430 yearly agrees with live and remains outside the held scope. 064191C is absent from this undergraduate PDF and remains the separate discipline fee hold. Both feeds currently show a derived regulatory amount on all five and no active 2027 provider annual fee.
+
+Companion candidate: `3de8881a-9400-4115-980e-e48351a826f1`, SHA-256 `f05e7224610c0d6afe63c78fa61eb46be6b32809c450e6aa890a30d2e21b80ec`, fresh signed `4f057693-1d93-4205-8a74-9ea354280b75`. Exact printed quote **Course fees for international students**; the undergraduate 2027 section links the exact PDF. Own host proved. The current registration has no companion and its effective document-audience rule is unset. The ordinary retained worker requires annual wording in the 2027 fee heading; the signed text has no such heading and prints `/year` in the course fee cells. A companion provides audience only. No attachment, activation, source registration or apply. The five rows remain on evidence review until a governed route proves their printed row period.
+
+Four newer stored course-page alternatives submitted under active fee v28 as `3a8e6225-cb71-4506-adb3-b3f9b0ed18ec`; read from that job before considering any binding. No newer stored candidate surfaced for 108357G in the bounded entity/exact-address check. 170/395 current tuition coverage, no gain.
