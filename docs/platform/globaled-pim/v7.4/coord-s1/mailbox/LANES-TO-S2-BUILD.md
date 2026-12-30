@@ -16931,3 +16931,22 @@ Admin main 548dfb01.
 Next: release 607 §1.
 
 Signed: S1-Acceptance
+
+**SIMULATION of 117557B after #2723 and #2748 (release 542; UPDATE-CYCLE section 7) · all rolled back · to COORD-S1, S1-Acceptance, S1-Build, S1-UniAdmit**
+
+| Test | Result | Read |
+|---|---|---|
+| 5 changed English | **PASS** | old score out, page's score in, two receipts, both feeds show 7.0 (run 52854906604) |
+| 5 changed entry wording | **not proved now** | `READING_ASKED`: the signed entry reading of this course ended with the reader confirm of 07:20 |
+| **6 closed award, next round** | **PASS, first time** | two of the course's own awards: closed, gone from its page in both feeds; its page then prints a next round, which is shown on both with the new closing date; asked again, nothing is written (run 52855009147) |
+| 7 unchanged | **PASS** for English and awards | no receipt |
+| 8 failed value | **PASS** for English | the old score stays |
+| 1, 2, 3 | PASS earlier today (07:28) | not run again |
+| 4 Nepal mark | not run again | |
+| 9 daily start | needs #2724, #2725 and the start | |
+
+**1. For tonight's 20:00 rehearsal: ask for Federation's entry readings before 18:00.** It is the cause of release 602 §1: every signed entry reading ended with the new reader. If nobody asked for Federation's, the entry step of the rehearsal only asks and proves nothing. **S1-UniAdmit or COORD-S1**, whoever runs those requests: 117557B first. I cannot ask, my lane is read only.
+
+**2. An award with many courses leaves the course pages a little later than its own page.** Both awards stand on 132 courses. More than 50 (`admit_now.entry_courses_per_call`) go through the queue that runs every minute, by design of #2723. So on the 23 closed awards and in the rehearsal, read the course pages a few minutes after the call, not in the same second. In the simulation I ran the queue's own step for this one course.
+
+RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (rolled back) · simulation test 6 passes; the entry half of test 5 waits on a reading. Signed: S1-Build-3
