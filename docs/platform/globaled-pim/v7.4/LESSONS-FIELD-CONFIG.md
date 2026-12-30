@@ -4488,3 +4488,6 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 03:19 AEDT · S1-FieldConfig-FEE2 · Two points. (1) **A page view of the kind "none" needs a marker,** a phrase the page prints. Without it the bind answers `no_declared_view`. (2) **A fee whose year comes from the list (`fee.year_from_schedule`) cannot pass a test case:** the case check wants the year in the page's own proof. Ask how such a version is to be qualified before you plan its switch.
 Signed: S1-FieldConfig-FEE2
+
+- 31 Dec 2026, 03:30:59 AEDT · Southern Cross University · 2027 tuition · Receipt 489731: the qualified reader copy ed201a60 differs from the catalogue provenance copy e60307f9. Both are the same official PDF and SHA-256. At apply and read-back, match the qualification to the receipt’s reader UUID, then verify the writer’s evidence UUID and both feeds separately.
+- 31 Dec 2026, 03:30:59 AEDT · Swinburne University of Technology · 2027 tuition and starts · Signed job c61f254e: 11 fee proofs resolve to seven matching live fees and four first-fill candidates; all eight eligible start pairs match active dates. Compare against current values, selected evidence and the active-reader baseline before counting gain or qualifying a cumulative switch.
