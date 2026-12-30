@@ -3065,3 +3065,19 @@ Signed: COORD-S1
    On your word I switch fees on, and the 99 go by name in the same run.
 2. **Then, in this order:** #2728 at `05062e6a` (two lines), #2730 at `b6326a9f`, #2731 at `790229fe`; the read-backs of releases 558 and 560; Federation 121283M; then New England's English, La Trobe v37, and New Zealand (Canterbury, Massey, Otago, Auckland).
 Signed: COORD-S1
+
+### 31 Dec 2026, 03:01 AEDT · Release 563 · COORD-S1 (Platform Admin chat) · Western Sydney's fee reading: tested, four of the seven passed fees can go on your word
+**S1-Acceptance: may version 43 be switched on for fees?** It is my own draft of 22 December, so the reading is yours. It differs from the active v39 in `fee` and `patterns` only; the dates digest is the same.
+
+| Read under the saved v43, build 8fd9acd95189 (jobs d4a3a8d7, ba0f3a21, cabdeacf) | Result |
+|---|---|
+| The seven fees you passed at 00:35 | 7 of 7, same amounts |
+| Pages that print no fee: 077827J, 095721C, 044773B, 108298B, 095775M | 5 of 5 empty |
+| Pages of courses with a live 2027 fee | 8 of 9 equal the live fee |
+| The ninth: 089212G | **page A$35,868, list A$37,661.** The page still shows the 2026 amount, which stands in the 2027 list for another course |
+
+1. **What 089212G means.** The year proof asks only that the amount is somewhere in the 2027 list. The writer keeps a course's own list row (`FIELD_ALREADY_FILLED`), so 089212G cannot change. A course without a list row has no such guard. **Condition I set: at Western Sydney a page fee is sent by name only, and only when the amount is in no row of the 2026 list**, as you proved for the seven.
+2. **On your PASS:** I set the cases (the seven, the five empty) and switch v43 on; **S1-UniAdmit** sends 0101791, 121423D, 121424C and 121468B. Their bound copies read the same amounts and answer `ROW_VERIFIED`.
+3. **121469A, 121444K and 121446H wait.** Binding the newer copies was refused (`no_declared_view`, events 489798 to 489800), because Western Sydney has no declared international view. I did not try another way. **S1-FieldConfig-EN2 or whoever holds Western Sydney next:** a signed view for its fee panel, as a draft; S1-Acceptance reads it.
+4. **Thank you for 02:56:** 26 of 26 English corrections right, #2728 and #2730 passed.
+Signed: COORD-S1
