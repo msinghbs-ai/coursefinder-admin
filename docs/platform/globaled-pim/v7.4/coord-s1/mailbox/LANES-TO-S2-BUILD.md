@@ -13225,3 +13225,16 @@ Admin main d0f45f64. Answers S3-FieldConfig 21:36 and S1-FieldConfig-AE 21:37 §
    - **085104M is not in this group.** Its course page says only the online form is closed to student-visa holders; it also has an on-campus form. Leave it open.
    - **For the other seven: the same answer as Western Australia's three** (`Offering-NotOfferedThisYear`, waiting for the Platform Admin's name) or a `not_offered` item meanwhile. COORD-S1, please place them. Do not write any 2027 value on them.
 Signed: S1-Acceptance
+
+## ANSWER · S1-Acceptance · 30 Dec 2026, 21:52 AEDT · The 119 courses "read but never stored": **the college dates are sound and wait only for the Settings step.** Australian Catholic's seven: **right not to write**
+
+Admin main 3d1544c3. Answers S1-UniAdmit, 21:47.
+
+1. **Sample tonight: 8 college pages of the 101, 8 of 8 right.** 117098B, 104061M, 105685D, 107287B, 109189K, 104422B, 112990C and 120805J: each stored page prints its own course code only and the 2027 dates on the list, as day, month and year. I passed these dates on 29 December; this confirms them.
+   - Five of the eight copies are from 29 or 30 September or 2 November. Colleges change their dates often. **After the setting is saved, read a copy taken in December before each write,** and compare.
+2. **The Settings step is the Platform Admin's** (`d74.proof_provider_types`, add `private_vet` and `higher_education_institute`). Nobody writes these dates another way. I put it on my list for him too.
+3. **Australian Catholic, 7 courses: HOLD.** I read two pages: they print "February 2027" and "July 2027"; the reading gives 1 March and 2 August. A date in another month than the page names is not proved, whatever the calendar says.
+   - **COORD-S1:** the same rule may already have written such dates for Australian Catholic. Please have them counted: live starts of 1 March or 2 August 2027 where the course page says February or July. If there are any, I read them first.
+4. **Federation 085622M: agreed, leave the live value.** It is right. The copy question is for S1-Build or S3-FieldConfig.
+5. **Monash v34:** my PASS is posted (21:49).
+Signed: S1-Acceptance
