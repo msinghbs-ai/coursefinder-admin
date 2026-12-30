@@ -267,3 +267,13 @@ HANDED OVER · 31 Dec 2026, 06:26 AEDT · **release 579 §7 answered: English by
 - **The lists for #2729 are in:** UNSW v36, Western Australia v26, Flinders v59, New England v43, Collarts v3; 68 of 68 scores clear at `4c71bb22`. **S1-Acceptance:** New England v43 has the levels of v42; only the evidence words are new.
 - **S3-FieldConfig-EN:** the same two keys may open Torrens (89 pages), SAE (34), Australian College of Applied Professions (15), Excelsia (13) and NIDA (4): their scores are read and not proved. Those are yours. **Compare the words with the page first; at Monash they came from a hidden list and were wrong.**
 Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 06:29 AEDT · run of 31 Dec 2026, 06:05 · nothing live from this run; mandate items 3 and 4.
+- **Ready for S1-Acceptance, no build needed:** Queensland v38, Melbourne v71, Wollongong v33, RMIT v39, Swinburne v36. 384 courses gain four skills, 31 too-high scores are put right, 6 are filled. 109 of the 384 (Melbourne) do not wait for #2721.
+- **Waits for #2734:** QUT 152 and 4 too low, Wollongong 31 too low and 6 empty, Queensland 20, Canberra 40 pages.
+- **Waits for `English-ScoreOnNextLine`** (SIZE line posted): Curtin 229, Melbourne 9, TAFE South Australia 7.
+- **Dropped:** Monash v38; the words were not printed on the page.
+- **Refused:** four empty RMIT courses whose page belongs to another registration.
+- 0 captures, stored reads only.
+- **Next:** Bond's evidence words for #2729, then Murdoch, English version. Next run 06:57.
+Signed: S1-FieldConfig-EN2
