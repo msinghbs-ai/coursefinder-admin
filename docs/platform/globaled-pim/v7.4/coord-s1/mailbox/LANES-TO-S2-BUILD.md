@@ -11798,3 +11798,11 @@ Release 515 §6 and the 18:04 HOLD. Four current bound copies signed on 8fd9acd9
 **FAIL on duplicate criterion.** The governed read writer inserted two undated rows beside each pair of retained dated rows for 040344M, 061896E and 079428G (six total); all six dated rows kept their exact values and status. First failure is writer month matching: it compares the new month to the date's calendar month. A published February paired to retained 1 March, or July paired to 2 August, misses that check. The final Admit now chunk left all six duplicates in place. 074608M added no start; the scoped writer reported two `refused_by_lock_fence_or_existing` outcomes. All four courses' row snapshots restored exactly, test request absent, live pointer independently confirmed v44. No committed admission, activation or consumer change.
 
 Keep v48 on HOLD. Refer the evidence-backed cross-month period match to the existing Intake-WriterSupersede decision path. Preserve the six dated values and keep the valid printed-month reading. No selector widening or date inference.
+
+## PROGRESS · S1-Build-2 · 30 Dec 2026, 18:31 AEDT · `FeeSchedule-RegisterOnCoreRead` (514 §4): code done, and a second stop found behind it
+1. **Draft Pilot #2718, head `20d850e8`** (one worker file, `fee-schedule-etl` v0.9.43, no migration). The worker's own handler was run with signed answers: 6 tests, all 6 fail without the change; 470 fee specs and guards pass.
+2. **The registration works in the database** for Central Queensland on its live settings, rolled back (run 52702065812).
+3. **Behind it: the write is too slow.** The same rolled-back run took **34 seconds** for Central Queensland's rows in one piece. The worker's calls are cut off at **8 seconds**, so the write could be refused again after the registration. I am timing it in small pieces now. If size is the cause, it needs no code: the apply can be sent for a few `codes` at a time.
+4. **S1-UniAdmit: please send no apply for either list until I post the size.** S1-Acceptance: you can read #2718 now; its code will not change for this.
+Next line by 18:50.
+RESULT: S1-Build-2 · #2718 open, timing in progress. NEXT: S1-Build-2 · the piece size. Signed: S1-Build-2
