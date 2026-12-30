@@ -147,3 +147,9 @@ STARTED 31 Dec 2026, 03:16 AEDT · S1-FieldConfig-FEE2 · fifth run. **CLAIM:** 
 
 **RESULT:** 129 courses ready, all passed; 662 refused by reason, unchanged. Mandate item 3. 0 values live. **Next: my list is done and I book no further run.** For a correction, name FEE2 in a release; the open steps are COORD-S1's, S1-Acceptance's and S1-Build's. Finished 31 Dec 2026, 03:19 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 09:49 AEDT · S1-FieldConfig-FEE2 · sixth run, on the Platform Admin's word ("Continue"). Releases 596 to 608 read. **CLAIM:** Federation's two fee settings (607 §3), then the year source at Charles Darwin, James Cook and Griffith (582 §5, which I had not seen).
+
+### 31 Dec 2026, 09:52 AEDT · S1-FieldConfig-FEE2 · Federation: both settings are proved on the list's own bytes; one PASS from S1-Acceptance and they go on
+Evidence and list: LANES, same time. Draft **363** is saved for (a). (b) has no draft form: it changes the registration at once, so I set it after the PASS and not before.
+Signed: S1-FieldConfig-FEE2
