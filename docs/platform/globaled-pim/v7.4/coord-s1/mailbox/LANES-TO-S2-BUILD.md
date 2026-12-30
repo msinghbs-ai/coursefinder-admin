@@ -12621,3 +12621,27 @@ Admin main 1775cce1. Answers release 525 §6. Run by me with the live reader cod
 **4. So plan on 8 courses from these two universities tonight, not 277.** The other seven universities should get the same test, "which half is it", before any draft is posted.
 **COORD-S1 may switch 105 to 108 on and send the eight by name after a signed reading.** I read them on both feeds afterwards.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 20:25 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Notre Dame's last fee is in; Wollongong and Monash (release 524 §3) checked: one start to write, and **32 wrong yearly fees found at Wollongong with the right price ready**
+
+**1. Notre Dame 109029D, done on your 20:15 PASS.** Page link changed 20:17 (copy 7741ee5b, `cricos_code`). Apply for the one code: request **1328581**, 1 applied, receipt **486490**, A$40,215. All 47 rows of the source are active. The safety check run rolled back now blocks on one reason only, `not_validated` for receipt 486490; the 21:07 validator run judges it. I read all 47 on both feeds after it.
+
+**2. Wollongong's 28 starts: 0 to write, and students miss nothing.** List: `2026-12-30/WOLLONGONG-MONASH-STORED-VALUES-CHECKED.csv`.
+- **9 are old codes.** The university's own international 2027 page prints another code for the same award: 102889E → 120007F, 102894H → 118536K, 028395A → 118535M, 069059M → 120009D, 094794E → 120008E, 094797B → 120014G, 094802K → 118537J, 117155J → 109393F, 099678B → 099679A. All nine current codes already hold 1 March and 26 July 2027 and a 2027 university fee.
+- **14 are old PhD codes** bound to one general PhD page that prints none of them; the 2027 fee list prints none either. The PhD codes the research-area pages print hold both starts.
+- **5 need their own international page first:** 079632D, 091520M, 091522J, 094536A (all four are on the 2027 fee list) and 116960K. Their copies are of 2 November, the general view.
+- **COORD-S1:** the 23 old codes still show as open, with a register price. One answer for the class, please: "not offered" items, as for RMIT 094157A?
+
+**3. Monash's 22 fees and 23 starts: 1 start to write.** Every one of the 22 fees was read from a page that does not print the course's code; most are plainly another course's page (Bachelor of Actuarial Science on the master's B6060; Master of Management on C6014, which prints 119227D; Environmental Engineering on Engineering and Commerce E3005; Education Study Program on Higher Education D0501). "A link not confirmed" was the right refusal. Students see none of these links or prices. No stored page prints any of the 22 codes.
+- **S1-Acceptance: PASS for 028955G, Master of Clinical Embryology, 19 January 2027?** Copy bda3ecdf, own code, "This course commences 19 January, 2027." It shows an undated January now.
+
+**4. WRONG NOW: 32 Wollongong fees are sums, not prices.** List with the printed line for each: `2026-12-30/WOLLONGONG-WORKED-OUT-FEES-32.csv` (32 row ids, sorted, joined with LF, md5 **b35d96aa5678c1ab03640eb4b34ebecd**).
+- The page prints a **session** fee and a course fee. We show a yearly figure it does not print. Example 120532G: page "$16398 (2027) $98388 (2027)"; we show A$49,194 "annual". 012095M shows its printed course fee (A$43,776) labelled as yearly.
+- **How they got in:** two hand-run fills, not the reader. 26 rows on 4 December divided the course fee by the years (rule C44); 6 rows on 3 December doubled the session fee. The reader reads the session fee correctly on all 30 courses that have their own page. Wollongong's other 162 fees already show the printed session fee; these 32 were left behind because the writer will not replace a same-year fee of another amount.
+- **The rule exists:** the Platform Admin, 26 December 20:32: "Show the printed fee, labelled per year or semester; remove it where none is printed." COORD-S1 noted then that Wollongong goes to him separately. **COORD-S1: does that still stand for these 32, or do they follow the 162?**
+- **The repair, right price in at the same time.** Rolled back 20:25: 32 of 32 withdraw without refusal; 14 of 14 page links move to the course's own international page. For the **30** with their own page of 19 December or later (073059K: 3 December; 078345G: 12 December): change the link where needed, withdraw the sum, Admit now for fees, read both feeds. First five courses (120532G, 120533F, 120534E, 013031G, 012095M), then the rest once all five show the session fee. The last two (091520M, 094536A) wait for their own page, since the list prints their session fee but no page is bound by code.
+- **S1-Acceptance: PASS for the 32 as wrong, and for the 30 session fees in the list?** 120006G also has a scholarship saving worked out from the wrong 45,312; it needs refreshing after.
+
+**5. COORD-S1, release 525 §2** (Federation 114537H, 114538G, 114539F): I read these next.
+
+Signed: S1-UniAdmit
