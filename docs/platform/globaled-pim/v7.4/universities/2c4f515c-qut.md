@@ -305,3 +305,143 @@ The COORD-S1 07:01 cohort reproduced at 71 of 294 active courses without a match
 Before/after: 223 matched, 71 unmatched, §4 held 0 → 0, gain 0, new reader pages 0, capture credits 0. No binding, admission or Layer 4 item. Hand the three files to S1-Acceptance for sampling. The RMIT starts claim remains open. The 09:40 RMIT 110994D correction is with S1-UniAdmit. Western Sydney’s 52 earlier evidence pairs remain recorded.
 
 30 Dec 2026, 23:36:32 AEDT · S1-FieldConfig-AE3 · Queensland University of Technology entry wording: drafts 205 (headings), 206 (fee lines), 207 (marks), tested on 47 bound and 46 other stored copies. 4 courses handed to S1-Acceptance (017323G, 080487J, 093236K, 094024C), 118 refused by reason. Lists by code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE3-TO-COORD-S1.md`; clauses: `../coord-s1/2026-12-30/AE3-QUT-ENTRY-CLAUSES.md`. Nothing switched on, no value written.
+
+
+### 31 Dec 2026, 02:00:14 AEDT · EN · QUT changed scope and reader readiness checkpoint
+
+- Live 294 active, 272 with numeric English, 22 gaps (21→22 from 0101676's four governed withdrawals, not admission gain). Independent S1-Acceptance confirmed receipts 484854–484857 and both feeds without English for 0101676; verified all four canonical rows withdrawn, CRICOS remains active/open. Do not restore general policy. English OFF; fees/intakes v16 only. No draft, first-positive gate fails; no activation/admission.
+- Current 8fd9acd95189 job a4bc605b-c412-4b1a-ba7e-10d721432ed9 shows 096567M 3154f7d2 and 113182E 2a01e2e7 own selected CRICOS with partial IELTS 6.5/Listening6; same hash nontruncated page-text 4fac03fc and 895de442 independently show all L/R/W/S6 in labelled adjacent lines, then responsive table. 096570E new unselected 630d53c2 complete typed O6.5 all6; selected a47ba783 was incomplete; no rebind. 209 English proof events for 183 distinct exact selected evidence artifacts on 8fd9acd95189/c769bd8e2940/ab625ae58695/291825ceb4f1, 0 complete, 204 printed own-code events; this is a reader-scope deficit, not a gap count. Do not lower 5-positive criterion or infer remaining bands. Supported English keys do not solve line-continuation; table roles and label-first repair require S1-Build-2/Acceptance. Shared message 63c1102169630269edff74a54c824ef47141ece3. No replay #2721/#2729 deactivated/held.
+- S1-Acceptance requested QUT own policy for 101 course defaults from research policy bbc7c5a4 / 719d9b21. Current QUT international application page explicitly refers students to each course's scores; formal MOPP Admission of Students Policy §6(11) is course-specific. Postgrad guide only says most and covers domestic pathways; no blanket substitution. Public discovery not signed evidence. MOPP direct-first capture 13559298-7113-4b4c-81f9-694adeeec87f FAILED 0 pages `FIRECRAWL_NOT_ACCEPTED_500; DIRECT_FAILED`, credits null, no retry. International applying targeted refresh crawl 66383ae6-a459-41a3-b42b-9df446a814a4 pending; no proof/admission yet.
+
+#### 22 current exact blank registrations (all owned reasons)
+| CRICOS | Course UUID | selected evidence | gate | reason |
+|---|---|---|---|---|
+| 0100530 | 163504bd-3cb5-49f8-82ca-f3e775eff369 | 64b75561-4b4d-44be-8b45-d42c023ff357 | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 0100531 | 2ad781ec-cf4d-409b-9aef-9ca14f5fecc8 | 257edb32-589d-4ba5-bd51-e2eb5b452971 | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 0101676 | 28e27b4a-6975-4898-8362-d541a1014aeb | 77595e1f-e4e6-4bf9-8e13-ff21a838ae71 | NO_FRESH_SIGNED_READ | Governed withdrawal; current page explicit international offer unavailable |
+| 022138M | 21a3ad41-f524-4740-b028-8157bdcdc634 | none | NO_BOUND_PAGE | No current exact selected page; registration/Layer4 |
+| 056390G | bbcd243d-e968-47c0-a99f-67af88114290 | none | NO_BOUND_PAGE | No current exact selected page; registration/Layer4 |
+| 062077K | addd1618-0a68-4283-85e7-616a4eb98d94 | 8d121a44-30fa-41ad-90d1-66238e652f20 | NO_FRESH_SIGNED_READ | General English no numeric prerequisite/placement |
+| 077697C | 6957480d-397f-4b0f-9cd6-d5ea9d3d3cf1 | 4150f2d1-c396-44d6-9dd6-3045bc649b9e | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 077698B | a4ce191c-88ac-46d1-9d82-15cd50a7fd4e | 85bac696-ed7e-41f6-b891-faee19fa6520 | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 077699A | 2b49e59d-36a2-4d2e-be43-0e36be04a33b | 77a9ed1c-d449-4d21-9cdb-7c8e335c1e0a | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 077700B | 48f8c13a-6cb2-42c8-b502-e35fcf4c0e15 | 59790998-f818-4300-b188-fc1f96f0b44f | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 077701A | 8186f1eb-bc3c-40b7-9f91-081965e0377c | 47a16ada-b1ef-4865-8edd-cc0a1861b1ef | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 094986G | e0c3ef63-0579-4ba1-b706-39d6fc93ff87 | none | NO_BOUND_PAGE | No current exact selected page; registration/Layer4 |
+| 096698M | 59449946-cbe1-4c0a-a287-5a5b769b23d9 | 6e432d98-6695-4ea3-ab0b-ec3adcca174a | NO_FRESH_SIGNED_READ | Partner-dependent or no fixed numeric |
+| 096699K | df294578-09f4-4598-b956-7ee8c5f88939 | 518c94f7-9c11-4df5-86d3-34b06b3b10bf | NO_FRESH_SIGNED_READ | Partner-dependent or no fixed numeric |
+| 103171B | 08472048-a939-4dea-858f-cc5e75048a57 | 6fa42495-5f97-4072-afbc-5e71bddc805e | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 103173M | 8f10037f-09b3-4817-a385-fb3e6dcc1bf6 | 6245d0a0-782c-427b-8478-d8a7cad8e20f | NO_FRESH_SIGNED_READ | Own multi-major variants O7.5 L/S8 R/W7; incomplete proof, no major selected |
+| 103174K | 7f796f1b-4005-45a1-9a32-0371c096626c | 8ffbb99e-976a-442e-8b24-fb43f16c32ff | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 114461A | 0cae1b3f-ba02-4ea0-bdb2-db3a2a6ecc12 | none | NO_BOUND_PAGE | No current exact selected page; registration/Layer4 |
+| 114462M | f997ab54-5f3c-4835-8898-3bb937e9004d | c722f394-c710-4dc8-a353-cab84fcffe27 | IDENTITY_NOT_THIS_COURSE | Wrong or absent own code; Layer4 |
+| 114466G | 330c2fb7-eb9f-4471-ac64-909f909ed470 | none | NO_BOUND_PAGE | No current exact selected page; registration/Layer4 |
+| 114469D | e60c1f7e-ddd6-4b45-8d70-090bf8f62b05 | none | NO_BOUND_PAGE | No current exact selected page; registration/Layer4 |
+| 114470M | a043bb49-906a-40bf-ae17-49f83ede8115 | none | NO_BOUND_PAGE | No current exact selected page; registration/Layer4 |
+
+#### 101 retained policy-scope courses — no replacement sanctioned
+Current exact scope by source_requirement_key policy:bbc7c5a4-9e17-4800-ad2f-fb511a43fe79; 62 mismatched selected bindings and 39 bound (4 no fields, 12 incomplete, 23 no complete typed). None are established as a proven replacement; if retained policy score happens to match, provenance is still wrong. Courses stay held pending own international course-specific complete proof or independent exact applicability and governed replace approval. Below is the exact cohort; latest field result may be older and is not proof.
+| CRICOS | Course UUID | binding | selected evidence | latest build / job | typed status |
+|---|---|---|---|---|---|
+| 003486D | a0e7a1d3-80ee-462b-9566-8334ff7b2ce8 | mismatch | d5d78767-2997-4ab4-b53f-e7297eed24dd | none / none | identity mismatch |
+| 006117E | 898547ba-4716-4f5d-ac49-4bc7d1fb6604 | bound | b1d74769-4997-408f-bb49-4100125e69b0 | c769bd8e2940 / 14009518-3380-4a4f-bc65-72e6e4e9243f | no complete typed proof |
+| 006380A | 09ec7f8d-19d0-403b-a263-028ca71ebc78 | mismatch | none | none / none | identity mismatch |
+| 006384G | d6960f5e-12a3-4ac9-96df-36ddd62cc8e1 | mismatch | none | none / none | identity mismatch |
+| 009038B | 3d87199c-90db-49b6-af87-b6502971b983 | bound | 11c6d873-1c04-4f59-80dd-88727db92c40 | c769bd8e2940 / c8d8adb7-bcfb-4df3-9733-2f715d65192d | no complete typed proof |
+| 0101552 | bf9a00fc-4f54-442a-b329-403d2f4fcee7 | bound | 50ece7b3-c8e6-4842-9a34-326b97f1629d | c769bd8e2940 / a90c96fc-9064-4c67-a735-0f7b0a979ed2 | no complete typed proof |
+| 0101553 | 3568bf32-b7b3-4199-a864-78d14db3b577 | bound | 50c7ace2-b020-4489-9160-02f3a5071045 | c769bd8e2940 / a90c96fc-9064-4c67-a735-0f7b0a979ed2 | no complete typed proof |
+| 0101554 | 6e7932bd-4c60-41e0-b6dd-635857bb963a | mismatch | 3a9d953c-25c6-487c-97b3-bfe57c0e2db7 | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 0102144 | 822d3635-3b9e-4e05-ac65-03ae216db930 | mismatch | none | none / none | identity mismatch |
+| 020315D | c3f22696-f8fe-4d0b-903f-08e50d86c191 | bound | 9fe3609e-90b5-4f11-880b-b0e2fa581118 | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 022140F | 0d7cae8c-1a8b-42a3-9652-83cda64cb363 | mismatch | 7b614c1f-fc1e-4576-a328-c101d10e71aa | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 027285D | ea5c07e4-63e8-40ba-a168-34cd6b0b5cef | mismatch | none | none / none | identity mismatch |
+| 031575D | 9853fd94-0a50-4c38-8433-8cc1f5b5b43f | bound | 4696e9c9-a427-4be6-a052-25c719dc57f5 | c769bd8e2940 / a90c96fc-9064-4c67-a735-0f7b0a979ed2 | no complete typed proof |
+| 031769E | 0a2b28a3-8fc1-47e0-8463-30ab1def9684 | mismatch | 05721bd8-04a4-4bed-b8f2-51587fd77547 | none / 2fa886d0-baeb-40ed-8588-7fbe315a09bc | identity mismatch |
+| 037542J | 3552e806-ccbe-431a-a033-484216191f1a | mismatch | 1fd84481-c981-48ca-b64e-58b31bb865c4 | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 040293F | 4266f38d-cc38-4288-83b8-0f96cb8a3b41 | mismatch | none | none / none | identity mismatch |
+| 043548G | 0735f3ef-b391-4332-af48-569d5e5b2a46 | bound | 9fe3609e-90b5-4f11-880b-b0e2fa581118 | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 045502F | 36b5187f-89dc-4d91-915b-052c25f56968 | bound | c87929e1-6d96-4c2a-8dab-6838d591475a | c769bd8e2940 / a90c96fc-9064-4c67-a735-0f7b0a979ed2 | no complete typed proof |
+| 049433D | 584de0f6-26da-4558-bf19-110e89de15ea | bound | ff1b7b41-fce1-4e86-9039-27d9560b8d52 | c769bd8e2940 / c8d8adb7-bcfb-4df3-9733-2f715d65192d | no complete typed proof |
+| 056185A | a20d95c6-7f02-4795-bcff-f9aec9448fcc | mismatch | none | none / none | identity mismatch |
+| 056186M | 9a0b5500-c634-448f-b100-31a7e3611fd1 | bound | 156eca40-2189-4719-b648-caab48492dde | c769bd8e2940 / a90c96fc-9064-4c67-a735-0f7b0a979ed2 | no complete typed proof |
+| 056529D | 38391f60-baaa-4659-ab63-df49e1935d4c | mismatch | none | none / none | identity mismatch |
+| 058291E | 7dfbc413-aea6-42ca-b991-7efb641da9b0 | mismatch | none | none / none | identity mismatch |
+| 059227E | 371b39eb-6135-4ff9-a527-eb9126ce4283 | mismatch | c50832d7-dbf3-45a5-9007-2915be7b698d | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 059596B | c47ee12b-e0a7-4e16-920a-0a2f2834e495 | bound | none | none / none | no fields |
+| 060811A | 1ee0d311-2651-446a-9ce4-14e3e692b80f | mismatch | none | none / none | identity mismatch |
+| 061649J | 3be62787-ece4-4cd0-8b81-9797f9f01e41 | mismatch | none | none / none | identity mismatch |
+| 062622A | d0f39a4e-1e1d-4a4a-a61b-ec6f13ac83a2 | mismatch | none | none / none | identity mismatch |
+| 064644A | 8963ac5f-aa11-49b6-bac3-f6a92d8bcc51 | mismatch | none | none / none | identity mismatch |
+| 064809G | 21a53f34-16cd-4958-bba0-64e85034d824 | mismatch | none | none / none | identity mismatch |
+| 064813M | b8d7be27-de8b-4857-b301-04b26b8308e6 | mismatch | none | none / none | identity mismatch |
+| 065614K | 7c38ae82-400c-4a23-8358-ad459321c65b | bound | be63a854-082e-4654-b1d0-03daf6733ae7 | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 069962B | 343e1ba1-30bf-4ab7-a010-32a73461d388 | mismatch | none | none / none | identity mismatch |
+| 070078J | 05bcb2fe-713f-4c9d-a5b0-a37fe26b3bfc | mismatch | f6a30ecd-eef1-482c-bc89-b5a29377960c | none / none | identity mismatch |
+| 073552G | 13eaac22-46ab-4e48-a09f-3eff61df6c5f | mismatch | e27b61a3-94e9-435d-a45e-3d89b9f27b67 | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 075798C | d7d6ade1-d43d-4083-be64-da865b2512b2 | bound | b73c84ba-239e-4a48-a338-b45f56698f2b | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 077108G | d563ac88-d9e8-4a38-96b8-39f225f6647d | bound | 6b189274-d599-435c-aecd-9870b48cc1ab | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 077687E | 44dc57c0-b488-4d65-a000-8d6461bd91bc | bound | 84c63a02-fead-43d7-b549-fd9d84e63226 | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 077691J | b360cada-ce34-46b6-84bb-298b3b4f52f5 | mismatch | none | none / none | identity mismatch |
+| 077696D | f2830ca1-688b-425a-9865-b8233f071932 | bound | 72078d46-3988-4028-9ceb-e4371e8a56dc | none / none | no fields |
+| 077705G | ff55c57c-3941-4676-9d39-65239773e087 | bound | b772b42c-500c-47b9-b0a0-de117dbc400d | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 079947G | eebc9069-7255-4600-969d-d5a9b1f08d97 | mismatch | none | none / none | identity mismatch |
+| 080479J | d94ce371-874c-4751-94ac-f469b140b9e9 | mismatch | none | none / none | identity mismatch |
+| 080482C | aef5db58-db48-45e4-88c8-c22ed9f87394 | mismatch | none | none / none | identity mismatch |
+| 080485M | 16225428-8472-47c8-acad-6d0036024fd2 | mismatch | none | none / none | identity mismatch |
+| 080487J | b32002d9-aea9-4ef8-998a-700d7d0c24c2 | bound | cc8b3668-ac05-4e0a-bd60-f480bc58a93d | c769bd8e2940 / c99ee635-47b5-4ff4-bca8-1405e25128c8 | incomplete |
+| 083023F | 709225ec-7546-4e7e-8472-eb93fcd9e155 | mismatch | none | none / none | identity mismatch |
+| 083024E | 27b2f547-b76a-45d8-9621-e801e33fe06c | mismatch | none | none / none | identity mismatch |
+| 083026C | 07cb422a-89f6-418f-93f4-cc68a97f0c50 | mismatch | none | none / none | identity mismatch |
+| 083028A | 5e1bbbad-7fbe-4aad-ad24-6a29acd2ad4c | mismatch | none | none / none | identity mismatch |
+| 084921G | e0c46ade-6599-4354-96fb-59eb2c97fc78 | bound | 1a561b27-4654-4b72-a705-ebf0c09f93b1 | 8fd9acd95189 / a4bc605b-c412-4b1a-ba7e-10d721432ed9 | no complete typed proof |
+| 084926C | 52d47d20-a8f5-4288-969f-074df61ee374 | bound | 01ccfc23-471e-4ef5-8d62-59647bae791b | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+| 084927B | 94c7971d-0df3-4299-b9d1-d7df6eb6f076 | bound | fd21c7ee-fdd7-42df-85ef-a5ed47a2f9b9 | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+| 084929M | cd5844bc-53e2-4196-9d20-89a0eb5c4229 | bound | 7ca3fb81-65a4-45e6-9174-0cbce4b0d208 | c769bd8e2940 / a90c96fc-9064-4c67-a735-0f7b0a979ed2 | no complete typed proof |
+| 085448J | 8b944a96-98eb-4d8b-84f3-8ccb0f615d05 | bound | 62450392-3399-4254-b322-b298fce3bb37 | c769bd8e2940 / 1d24dc3e-47cd-4105-a1fb-bc8a9d7310d3 | no complete typed proof |
+| 085449G | 50acbdf3-e930-46ee-a429-46cabfd20d88 | mismatch | none | none / none | identity mismatch |
+| 086328J | 49e3b557-4bf1-4460-a9d0-33f0a63620bc | mismatch | none | none / none | identity mismatch |
+| 088346B | 9fe82700-a5a0-4095-aac6-4cdc89eb3dd3 | mismatch | none | none / none | identity mismatch |
+| 089124G | 7454fff0-65e3-4bc0-83dc-d04d05c073dd | bound | none | none / none | no fields |
+| 089125G | 8d2eb81d-d869-4d01-a08c-eb23a69bf718 | mismatch | none | none / none | identity mismatch |
+| 093232C | 3965188c-a778-4557-bd0a-623e8e9d7ee8 | mismatch | none | none / none | identity mismatch |
+| 093729M | 8b439c7d-1342-448a-8069-718c1968dc7c | bound | b767cccf-523a-43f2-b387-47c25fb5aa01 | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+| 094024C | 5763a648-79f5-4464-84d8-1e8e9bb4d026 | bound | eacc7da9-273f-4b28-a082-5a231e79e6ea | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | incomplete |
+| 094204K | 394296e7-7070-440f-a034-35632d9f8853 | mismatch | none | none / none | identity mismatch |
+| 096266B | b8ee2b21-3824-4e50-a3a8-b2c46a6b24be | mismatch | none | none / none | identity mismatch |
+| 096267A | fc0e42eb-7180-4023-979e-97d95dfd8a88 | mismatch | none | none / none | identity mismatch |
+| 096568K | 6f7e4cbe-c4b1-4355-ab4b-8c57762c4ec8 | mismatch | 978b9d5f-3072-467d-aab5-5cf31cd1e606 | none / none | identity mismatch |
+| 096571D | 2ad912b4-c8f7-45f3-9701-7667e1843744 | mismatch | none | none / none | identity mismatch |
+| 096572C | 37164e0c-0476-4057-9eef-4398d0aded20 | mismatch | none | none / none | identity mismatch |
+| 096573B | 340bfe1f-7610-4556-920b-0bc2a0b2e715 | mismatch | none | none / none | identity mismatch |
+| 096574A | fb5fcad8-0f13-4fef-b811-ed7761f0fcff | mismatch | none | none / none | identity mismatch |
+| 096575M | 8484faf0-770f-4dd4-9cf6-7d886cd16d83 | mismatch | 485fb8ca-8021-48e7-8cf7-d7484a83788f | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 096576K | 1e4dbc66-d881-4928-a3ad-490ab1975bab | mismatch | none | none / none | identity mismatch |
+| 096578G | eec6f61a-7c89-41bc-8189-071f8ec7e0a0 | bound | f0e17b75-9627-4fc5-aa3e-f2f0b19de4d5 | c769bd8e2940 / deb71812-9b22-4d4c-a591-42307ecbbc2a | incomplete |
+| 096580C | 26a4286d-eb4d-4259-8694-0fad4f150a08 | mismatch | none | none / none | identity mismatch |
+| 096581B | 94fb774b-4792-46dd-8419-bdc8c3c39a77 | mismatch | none | none / none | identity mismatch |
+| 096582A | cfe1460b-a857-422a-a84d-ace5e7d9d224 | mismatch | none | none / none | identity mismatch |
+| 096583M | e14c38f1-822a-486e-9507-a53b6a92e709 | mismatch | none | none / none | identity mismatch |
+| 096584K | 25cbfbae-dc02-464b-a8fa-673626a3c621 | mismatch | none | none / none | identity mismatch |
+| 096755G | 9c200397-243e-4616-82f6-e9a0d04437b2 | mismatch | none | none / none | identity mismatch |
+| 098600K | 2388756e-f32d-43ec-998c-70fe96d21501 | mismatch | b4eb481c-61b6-46f9-814e-4d4555b1827e | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 098601J | 02f3c682-724b-48e6-bd03-a19f20ad5f20 | mismatch | 4c9d2e29-9db4-47f7-8113-c377f042cfd2 | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 099057J | d1a2f119-ed63-4235-a5cb-98bde1c8da76 | mismatch | none | none / none | identity mismatch |
+| 099058G | 98890bd3-220b-4f1b-83b3-5676976b39b4 | mismatch | none | none / none | identity mismatch |
+| 099059G | 54372f70-fa71-4e9d-80c4-8d35fec12099 | mismatch | 9abcd0e8-4239-4547-97db-6ae1ed644142 | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 102712H | 6f5c75c6-7e07-43e6-bc7c-03ef30de7a76 | mismatch | none | none / none | identity mismatch |
+| 102820D | 970aa104-285d-4136-a4d4-1edc373a3d16 | bound | 0047e93d-5d7a-4468-8a7f-dd62fac308ca | c769bd8e2940 / c8d8adb7-bcfb-4df3-9733-2f715d65192d | no complete typed proof |
+| 103170C | 47a5d362-06ee-4824-9521-2f37d9d522b4 | bound | 2da69972-a817-4364-bed0-f8323a13c957 | c769bd8e2940 / c8d8adb7-bcfb-4df3-9733-2f715d65192d | no complete typed proof |
+| 103858D | 7f6c6a63-d4a1-4192-8cc1-14f7404acc0e | bound | ff1f35d1-3194-4a0d-9c5b-60f8d0c451e7 | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 103859C | 04256e2f-48f1-4df4-b94e-ec39c4b1f657 | mismatch | ecb56ebd-c016-4381-985d-b88c9d0cbaf4 | ab1854077cc9 / ff2a64da-fe8a-4e16-97a4-e122cac46ca4 | identity mismatch |
+| 103860K | f6e36f75-9343-4479-b193-8354610d2ab2 | mismatch | 2b7e1d0f-e5f0-401f-84e1-611d99cfa171 | ac3969b4bb6c / 10e1cbdf-5655-4a7f-b802-0ea69440726b | identity mismatch |
+| 103861J | 24990f31-44e3-41be-8e73-88e5abd8d5a7 | bound | 038e1aab-aa99-41d9-872c-f340aba98829 | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 114086H | 406ade1a-cf01-4dca-8adc-a86cbb57d8bb | mismatch | 432c0eb9-5563-4eaa-8c0e-db376f3fef36 | none / 2fa886d0-baeb-40ed-8588-7fbe315a09bc | identity mismatch |
+| 114882B | 01c030d1-0ca1-427b-a1fc-bcabb3719921 | bound | 7e8ddddd-f6a9-4223-8a27-7539623e2259 | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+| 115459J | a4dd0a75-4dd7-4d71-8408-655198897870 | bound | c001939e-0f84-4056-885c-4dd822ee1c13 | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+| 115460E | 8a1fef4b-aaec-4759-819d-ab0f48940406 | bound | e71b1e42-be3d-44cb-8507-f20302d31448 | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+| 115461D | ee7c7b9a-75db-4521-b2ec-2f2f7f48eb14 | bound | 0e0639f8-16c5-4626-abba-4a322fb27ec6 | c769bd8e2940 / ece8dc01-5f92-4ac1-a1cc-6b5661dbc656 | incomplete |
+| 116309D | ac0f33f9-59d4-4b48-ac25-66b8692f6165 | bound | 7ded49b5-6b1e-4cdb-9353-93eef6637da4 | c769bd8e2940 / c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | no complete typed proof |
+| 116755D | cb201c69-880b-4454-a6e9-b0b2db6c07ac | bound | adf99178-2476-4c2d-a42c-25ac7b416def | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+| 119220M | 7daff036-14b4-46d4-b9ec-256b7757d19a | bound | none | none / none | no fields |
+| 120799B | e29139ed-9157-4a92-8dfb-c9cb13076256 | bound | 80f6ca52-69b2-49d1-9a04-ee50a25b109d | c769bd8e2940 / 4dff9527-a85a-4e75-89fb-89a0e5cef2bb | incomplete |
+
