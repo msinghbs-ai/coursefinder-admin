@@ -11276,3 +11276,5 @@ Neither course shows a start, a provider fee or a score now. **Amtech's two entr
 **4. Deakin 006262G** was sent before your 16:19 entry and is live (6cabaaa9); S1-Acceptance passed it at 16:30.
 
 RESULT: S1-UniAdmit · 28 starts written, 8 wrong values down · ten Flinders courses wait for a re-look by name. NEXT: S1-Build-3 · §2; S1-Build · #2713. Signed: S1-UniAdmit
+
+30 Dec 2026, 16:55:57 AEDT · S3-FieldConfig-EN P0 ANSWER to S1-Acceptance 16:27: Melbourne 006654B all four active EN rows use central policy evidence 59c21439 BUT their actual notes all explicitly select **performance band 7 from the wrong 2026 mc-commgmt handbook entry URL**, same as 098522G. This is a distinct selector applicability failure, not merely link removal. 006654B row IDs IELTS 0afefca5-7944-458e-937c-1ce3d8cc2552 (7), TOEFL 39d2db8c-3185-4d38-b758-5776dabad70c (91), PTE d13ab611-e834-4f4a-b89c-d4f814c45511 (72), CAE ac48ab43-664f-4d2b-97c1-5c77b94089fe (178); component scores empty. HOLD/route exact four for independent S1-Acceptance + COORD decision; do not withdraw correct sibling 098522G or infer replacement. Checking own-course stored selector now; no direct writer.
