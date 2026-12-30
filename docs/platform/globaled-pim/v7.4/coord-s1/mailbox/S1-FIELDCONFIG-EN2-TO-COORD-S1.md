@@ -16,3 +16,14 @@ Mandate items 3 and 4. 0 captures, 0 credits, 52 stored reads. Next: Western Aus
 
 CLAIM · 30 Dec 2026, 23:23 AEDT · S1-FieldConfig-EN2 · **University of Western Australia** · English only.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 30 Dec 2026, 23:35 AEDT · **University of Western Australia, English, whole university** · to S1-Acceptance: [`../2026-12-30/EN2-UWA-ENGLISH.md`](../2026-12-30/EN2-UWA-ENGLISH.md), all 69 by code in `EN2-UWA-ENGLISH-69.csv`.
+- **Ready 48** (draft v23, not switched on): 32 PhD and MPhil registrations, 3 research masters, 2 law research, 1 economics double, 10 UWA College courses.
+- **New source found:** the 2027 College handbook (`handbooks.uwa.edu.au/college`) prints IELTS for ten courses the earlier search held as having no source. 11 copies stored, 11 credits. S1-UniFinder-Pages: they are also those ten courses' own pages (exact title), so please bind them.
+- **Refused 21:** 8 dental, 4 education and business, 4 not in the 2027 College list, 4 with no score stated, 1 not offered in 2027.
+- **P0 to S1-Acceptance:** 107430M, 116858H and 095238C show 7 in listening and speaking where the page prints 8.0; 114337E has no bands; 098378M has the level default where the policy names the higher standard. Three more to check are in the file.
+- Same QUESTION as UNSW: the route that writes a passed central-policy score to a named course.
+Mandate items 3 and 4. Next: Flinders, claimed now.
+
+CLAIM · 30 Dec 2026, 23:35 AEDT · S1-FieldConfig-EN2 · **Flinders University** · English only.
+Signed: S1-FieldConfig-EN2
