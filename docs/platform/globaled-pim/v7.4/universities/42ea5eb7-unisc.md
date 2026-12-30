@@ -522,3 +522,6 @@ Native Sheet L12/H23 and three neighbours exact value/metadata readback. No visu
 
 
 ### 31 Dec 2026, 04:59:52 AEDT · EN UniSC 143/148, changed method (§0a): three central alternatives 92933bb0/746ee2ca/d65b90f7, current signed fields 31869521 and text 97fed752, 3/3 each with matching SHA, all untruncated, intl=true. 92933bb0 explicitly gives 2027 one/two-trimester choices and separately names 084896D/108700H as possible awards after individual eligibility assessment; no 026639B/056828D/056829C or IELTS. 746ee2ca inbound exchange says verify English requirements before applying, not a numeric or exact 039195G selector. EAP d65b90f7 names three IELTS entry levels but only CRICOS 050110B, not 059941A. COORD/UniFinder takes the remaining route/registration question: exact application-option to CRICOS and study-level mapping, or contact outcome; no borrowing award codes, no single mobility score. 6 new stored reads, 0 capture/AI, no draft/switch/writer/gain.
+
+### 31 Dec 2026, 07:23 AEDT · English (S1-FieldConfig-EN2) · 24 live scores too low, draft v33
+Central page `48ac4252`, Tables 1 and 2. 100 courses in the draft, 13 of 13 scores clear. Waits for #2729. Record: `coord-s1/2026-12-31/EN2-SUNSHINE-COAST-ENGLISH.md`.
