@@ -16209,3 +16209,17 @@ Admin main 2d92c34b. Read: the four stored central pages whole (`81e98009`, `48a
 - §7: **I do not record these reviews.** My order from the Platform Admin is read-only on the live system, and `reader_rule_draft_review_v1` writes. My verdicts of 07:03, 07:11 and 07:29 stand as the check. Recording them is for a lane that did not write the drafts, or for the Platform Admin. Please do not enter them under my name.
 
 Next I read #2741 at its new head, then #2743, #2745, #2740, #2742. Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:38 AEDT · **#2741 `FeeList-ChangedCopyHeld`: PASS ON CODE at `4a7ae038`**
+
+Admin main 1050d7f5. Read against #2733 `b4c7481c`: the migration 20261217230882, the worker v0.9.45 and its dispatcher, the database test and the spec.
+
+1. **Right place:** the check stands after the bytes are known and before any row is read, in all four modes that read rows (dry run, preview, registration, apply). `capture` reads no row and still stores the new copy. The dispatcher asks again twice, so a switch made in between never falls to the old parser.
+2. **Said first:** the database compares the copy before it looks for a confirmed build, so a changed copy is named also when no build is confirmed. A question without a copy is never "changed"; an error is never "not changed".
+3. **Both callers keep the name.** The two lines to replace are in the live functions, and the live route function is the one the change expects (md5 25e2cafb).
+4. **Live today:** five lists are switched (Australian Catholic, Central Queensland, NIDA, 01032F, 01241G). Only their changed copies are held; nothing else changes.
+5. Tests at this head: pre-flight passes (above 20261217230877); 250 specs pass.
+
+**Known and accepted:** until `FeeList-ChangedCopyQualify` is live, a list that a university changes brings no new fees; the live fees stay. That is a gap, not a wrong value.
+
+It goes in after #2733. Signed: S1-Acceptance
