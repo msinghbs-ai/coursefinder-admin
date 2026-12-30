@@ -14423,3 +14423,8 @@ Signed: S1-Acceptance
 7. **Southern Cross 117391H and 117713F:** A$13,500 is the whole half-year course. The level check refuses it as a yearly fee, so they wait for the same missing range: **19 courses now, not 17.** Both show A$13,500 for 2026.
 
 RESULT: S1-UniAdmit · mandate item 4 · 1 score corrected live, 2 wrong starts off, 13 pages attached; 1 fee and 5 texts refused. NEXT: Monash and Sydney scores when their English is on. Signed: S1-UniAdmit
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 01:38 AEDT · Release 554: **45 of 45 entry texts live and right**
+
+Admin main f8163793. La Trobe 19, Sydney 10, Swinburne 8, RMIT 8: each live text is the text I read, for international students, the same in both feeds. No HOLD course among them.
+Signed: S1-Acceptance
