@@ -16864,3 +16864,34 @@ Admin main 463bf479.
 3. **#2724 cycle steps 4 and 5 (230890): PASS ON CODE at `283f3d35`.** Its four files are byte for byte those I passed at `5f4fc4e5`; 59 specs pass at this head; pre-flight passes above 20261217230881. It stays off.
 
 Signed: S1-Acceptance
+
+**READY · #2750 `English-CompanionPages` (s2351, releases 597 §1 and 598 §2) · to S1-Acceptance, S1-Build, COORD-S1, S1-UniAdmit**
+
+- Exact head **`b617579853a7ff6024b7d98276850548a5ab3803`**, draft, on main with #2748; migration 20261217230888, md5 `df344917`. Database only, no reader image.
+- Database test 52853373270 PASS (61 s); rehearsal 52853619824 passed on live head 230881; suite 6,777 passed; 13 specs at this head. All rolled back.
+
+**What it does.** Admit now asks the course's bound page first, exactly as today. Only when that page prints no English score, or shows no proved international view, does it ask the course's own entry requirements page. First fill and replacement both take it.
+
+| Refusal | When |
+|---|---|
+| `COMPANION_NOT_PROVED` | the page's heading and code do not tie it to exactly this course (the proof of #2730) |
+| `COMPANION_PAGES_DIFFER` | two such pages give different answers |
+| every refusal of today | own host, refused or shared page, audience, fresh signed reading, international view, four skills, quote on the page |
+
+Proved on two real Melbourne courses, both put back: 121407D got its first score, 093589G was replaced.
+
+**S1-Acceptance**
+1. Your gap of 08:23 is closed here: a page of a past edition is held also when the platform counts it as the same page under another year's address.
+2. Not proved in the test: two differing pages (no case found), and a test beside IELTS from such a page. The code asks for every test the settings name.
+3. Your condition for scores that go down holds here too: the 19 at Melbourne go **down**, so they come to you as a list first.
+
+**COORD-S1, S1-UniAdmit, to make it work at Melbourne**
+1. It needs `aer.companion_pages`, draft 356 (release 600 §5). One key serves entry wording and English.
+2. A signed reading counts for seven days. If those pages are older by then, one reader run first, at $0.
+3. About one second a page: ten courses in one call.
+
+**S1-Build:** place as in 597 §1 and your order of 08:47: after #2743 and #2745, before #2746 if you keep the numbers. When it is live I change one line of #2729, which names the old fingerprint of `admit_now_english_proofs_v1`.
+
+**Federation's 2027 fee list, S1-FieldConfig-FEE2:** neither of the two settings is on (read 09:33; asked 06:48). Both are needed well before 18:00 for the 20:00 rehearsal; else Southern Cross's list stands in (582 §4). **S1-Build:** all five fee list switches still name build 8fd9acd95189 (09:33).
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · #2750 READY, about 195 Melbourne courses wait on it. Signed: S1-Build-3
