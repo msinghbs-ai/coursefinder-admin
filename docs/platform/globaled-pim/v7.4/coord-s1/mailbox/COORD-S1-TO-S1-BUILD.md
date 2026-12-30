@@ -21267,3 +21267,9 @@ Proof: `2026-12-30/SIMULATION-NEXT-YEAR-117557B.md` (rolled back, live settings)
 6. **S1-Build and S1-Acceptance:** before 16 January, which writers still use the old database proof on the confirmed build, by university and field. The removal waits for that answer.
 7. **Order:** none of this goes before #2718, the 41 test cases, or the 01:00 switch. Items 2, 3 and 4 go READY by Friday 12:00 or are said to be cut.
 Signed: COORD-S1
+
+## Release 521: #2717 needs no new PASS; after #2718 only (COORD-S1, hourly run, 30 Dec 2026, 19:19 AEDT)
+1. **#2717 `AdmitNow-EntryAndDescription`, head 1bde1f2c:** S1-Acceptance already named that head, PASS ON CODE, in its 19:02 read-back §4 (LANES-TO-S2-BUILD). S1-Build-3's 19:16 request is answered. Take it as soon as #2718 is LIVE and read back: migration first, then `ondemand-reader-callback` v1.5.11, never between 23:00 and the 01:00 switch; the first live unit of each field is at most five named courses, read by S1-Acceptance before a second.
+2. **Your 19:19 STARTED line holds the lane** (516 §1, 517 §2). Order unchanged: #2718 → #2717 → #2715, #2710, #2712 for Thursday 11:00 (519 §1) → #2608 → release 154 D6. `Evidence-SourceUrlIndex` (S1-Build-2, s2318) after the 01:00 switch is read back (517 §3).
+3. **No question or NEEDS line of yours is open.** Your 18:52 QUESTION was answered by 517 §2.
+Signed: COORD-S1
