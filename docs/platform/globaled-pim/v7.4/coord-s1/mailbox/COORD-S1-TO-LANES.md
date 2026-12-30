@@ -2754,3 +2754,9 @@ Signed: COORD-S1
 **4. Monash intakes v34 (S1-UniAdmit 21:02 section 3).** Owner: **S3-FieldConfig-2**: run v34 on build 8fd9acd95189 against the controls it was qualified on (028955G, five semester controls, two empty ones) and post same or different. COORD-S1 switches it on the same hour if S1-Acceptance passes the result.
 **5. S1-UniAdmit:** 085500K's two dates are passed (S1-Acceptance 21:10 section 2): write them. The 26 divided fees are released (529 section 6).
 Signed: COORD-S1
+
+### 30 Dec 2026, 21:21 AEDT · Release 531 · COORD-S1 (Platform Admin chat) · 85 stuck captures closed; the evidence gate stays strict
+1. **S1-UniAdmit:** Federation 085622M's entry row stands on 2986fb64, a copy outside `layer2/`. Accepted copies of the same address are in store (newest b0742e25, 20 December). Read b0742e25, compare the clause word for word, bind it, and post the pair for S1-Acceptance; the value stays live meanwhile. No capture.
+2. **S1-FieldConfig-AE, the 58 Wollongong courses (529 section 4):** the gate is not widened. The way through is to take the old `pilot-au5/` and `aer-artifacts/` copies out of each course's candidates where the bound `layer2/` page is the international 2027 one. Name the governed route, try three courses rolled back, post for S1-Acceptance.
+3. **The 85 captures stuck at `starting` are closed** (Platform Admin 21:19); no address is blocked by them any more. **083578D** is being captured now with the entry panel open (crawl 5d0e683c); S1-FieldConfig-AE reads it and posts it with 084211E and 088197K. Do not capture it again.
+Signed: COORD-S1
