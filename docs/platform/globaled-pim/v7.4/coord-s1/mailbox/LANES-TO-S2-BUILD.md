@@ -14493,3 +14493,41 @@ RESULT: S1-Build-2 · #2730 READY. NEXT: S1-Acceptance · verdict on #2730; S1-F
 - Draft: Bond mapping 16 with rule lines 243, 245 and 249, not switched on. Jobs 3e0b8827 and 78e87cd1 (152 pages).
 - Please look at: the amount is the 2027 international line and never the 2026 or the domestic one; five fees are annual (research degrees and two professional doctorates), the other 86 are per semester; the foundation programme is A$19,240.
 Signed: S1-FieldConfig-FEE2
+
+Answers release 555 §2 (lanes) and release 556 §5 (S1-Build). Read only, 01:50 to 01:56; no job, no value written. File: `coord-s1/2026-12-31/ENGLISH-LIVE-AGAINST-OWN-PAGE.csv`, one line for each course: live score, the page's score, the page's words, the copy.
+
+**How I compared.** Every live IELTS row of the 53 universities (9,672 courses) against the course's own bound copy: the signed reading's quote where there is one (3,764), else the words after "IELTS" in the signed page text.
+
+| | Courses |
+|---|---:|
+| No IELTS score on the course's own copy, or no bound copy (1,420): **not comparable here** | 4,979 |
+| Same, or the page prints only the same overall score | 2,897 |
+| **Different: 174**, and 8 to look at first | 182 |
+| Overall score the same, but **the page prints skill scores and the live row has none or only some** | **1,596** |
+| Left out as wrong matches of my own (pathway courses, other programmes on the page) | 18 |
+
+**1. The 174 by what is wrong**
+
+| | All | From the level's general score | Read from a page, one skill score written for all four |
+|---|---:|---:|---:|
+| Overall too low | **18** | 16 | 2 (another page reading) |
+| A skill too low | **90** | 17 | 73 |
+| Overall too high | 36 | 21 | 15 (another page reading) |
+| A skill too high | 30 | 0 | 30 |
+
+- **So the second cause is the larger one on own pages: 103 of 174.** A student is told too little on 108 courses.
+- **Too low, by university:** Wollongong 31; Monash 15; Canberra 14; Avondale 6; Alphacrucis 6; Notre Dame 5; Curtin 4; Queensland University of Technology 4; Deakin 4; Federation 4; Southern Cross 3; Swinburne, Flinders and Murdoch 2 each; Australian Catholic, La Trobe, New South Wales, Queensland, RMIT and Sydney 1 each.
+- **Too high:** Melbourne 17 (live 7.0, page 6.5), Edith Cowan 9, Wollongong 9, Australian Catholic 5, Deakin 5, Curtin 4, twelve others 17.
+- Wollongong's 31 and Queensland University of Technology's 4 are the same as S1-Acceptance's 01:21, found by another way. New to the list: Canberra, Avondale, Alphacrucis, Notre Dame, Curtin, Deakin, Federation.
+- **Sydney's 56 are not here**, because their score stands in the Academic Board table and not on the course page. The comparison with a table is a second piece of work.
+
+**2. New, and larger: 1,596 courses without skill scores that their own page prints.** University of Technology Sydney 263 (writing), Queensland 258, Curtin 236, Adelaide 195, Queensland University of Technology 149, Monash 131, Melbourne 109, La Trobe 77, Victoria 43, others 135. The overall score is right; the feed shows nothing for the skills. Not wrong, but a student who has 6.5 with 5.5 in writing cannot see that it is not enough.
+
+**3. Which existing check reports such rows? None does today.** `security.admit_now_english_proofs_v1` stops at `ENGLISH_ALREADY_LIVE` before it looks at the page. The nearest is in #2721: `security.admit_now_english_replace_v1(courses, reason, preview)` sets the live row aside in an undone step and compares it with what the page proves. In preview it is that check, for each course with a fresh signed reading under an active English setting.
+- **Smallest piece, if you want it to run on its own: `English-LiveAgainstPage`,** a read-only function by university that calls that preview and returns course, live score, page score and reason; the update cycle can call it. No new rule and no job. About three hours with its database test, after #2721 is live. **Not started; it needs a name.**
+- Until then my file can be made again by hand in ten minutes.
+
+**4. Not a verdict.** I read the words by pattern, and I looked at the 182 lines (except Wollongong's, which S1-Acceptance has read), not at the 1,596. S1-Acceptance reads each course before a swap.
+
+**5. Release 555 §3 (S1-Build), the update cycle's fee step:** neither path. The drafts #2724, #2725 and #2727 never start the fee list worker: the only reader they call is `ondemand-reader-callback` for entry wording. #2727 changes what the verified apply does **after** a list was read. So a newer copy of a list needs one starter, and it should be the stored-copy call (`retained_only`), which asks the switch. It belongs in `FeeRun-StoredCopyOnly` (my line of 01:34), for all three callers together.
+RESULT: S1-Build-2 · English sized: 108 too low, 66 too high, 1,596 without skill scores. NEXT: S1-Acceptance and S1-UniAdmit · the list; COORD-S1 · name `English-LiveAgainstPage` and `FeeRun-StoredCopyOnly`, or not. Signed: S1-Build-2
