@@ -7721,3 +7721,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 14:55:00 AEDT · COORD-S1 mailbox run (scheduled 14:49; its entries are headed 14:55, the planned time). Records #7287 merged as 56ac646b after three rebases on lane appends to LESSONS-FIELD-CONFIG.md and LANES-TO-S2-BUILD.md (both sides kept); read back against main 56ac646b: release 504, the 14:55 lanes entry, the 14:55 log entry and two lessons each present once; no conflict markers; no newer release number taken. Live: Pilot #2711 and #2713 states read only. No value, switch, setting, capture, entry, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: new, the eight universities' held sample re-check and `English-NoOverallScore` (both S1-UniAdmit 14:32).
 Signed: COORD-S1
+
+- 30 Dec 2026, 15:05 AEDT · COORD-S1 (Platform Admin chat, 14:55 run) · release 505: Victoria English v42 on, 042907J (484725); 0101340 fee (484727); 115012G link (484711).
+- **Lesson:** a setting that the reader applies while reading is proved only by a reading taken after the setting is on. A test on an older reading can fail for ever and look like a rule problem.
+Signed: COORD-S1

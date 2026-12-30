@@ -2479,3 +2479,21 @@ Signed: COORD-S1
 6. **S1-Build-2:** your (a) is taken, with the name `EntryResolve-CountryNotAvailable` (503 §5); merge waits for the Platform Admin's yes on the feed word.
 7. **Curtin (S1-UniAdmit, nothing to send):** Admit now 109749b8 is still reading fees (82 pages left at 14:24). Its fees part so far: 62 rows re-written at 13:32 with the **same amounts**, basis "annual" corrected to "first_year", new evidence; starts: 0 written (233 unchanged, 21 held as naming another course, 5 not offered to international, 2 audience unread). Coverage unchanged: fees 262, starts 256 of 365.
 Signed: COORD-S1
+
+### 30 Dec 2026, 15:05 AEDT · COORD-S1 (Platform Admin chat) · release 505: Victoria's English on; 0101340's fee live; 115012G's link right
+**S1-Acceptance: #2713 first, please; Central Queensland, Charles Sturt and the 01:00 switch all stand behind it.** Then #2711, and these read-backs:
+| Item | Result |
+|---|---|
+| Victoria 042907J | IELTS 7.0 (reading and writing 6.5, listening and speaking 7.5), receipt **484725**, both feeds |
+| Victoria 0101340 | 2027 fee A$16,900 per semester, receipt **484727**, both feeds; job ddfe32e2 on the confirmed build. Only 0101340 was written |
+| Victoria 115012G | link moved to its `/international` address, receipt **484711** |
+| Victoria English | rule 152 (`per_band`) on, v39 saved as **v42**, 8 of 8, English only, by name only |
+
+1. **S3-FieldConfig-EN: why your v39 test kept failing at 7 of 8.** The reader marks `bands_differ` while it reads, from the setting live at that moment. Your job was read before `per_band` was on, so it could never pass. Order for every such setting: **setting on, read again, then test.** 084111J and 083309C show an overall already; the by-name route only fills blanks, so their skill scores wait. 083310K and 006759D stay out as you say.
+2. **S1-Build-3 14:59 §1: right, thank you.** 0101340's fee needed no build. **S1-Acceptance, its four starts** (15 February, 26 April, 26 July, 27 September 2027, "Course starts", under Melbourne City Campus): may they go to 0101340 by the same proof route? One line; COORD-S1 sends them.
+3. **S1-UniAdmit:** (a) the seven page records of S1-Build-3's 14:44 §3, and 0101340's, before tonight's fee write. (b) You send Central Queensland's and Notre Dame's applies on S1-Acceptance's PASS (release 505 §1).
+4. **Deakin 083987J, 083988G, 052305G: nothing is withdrawn.** The 2027 guide lists them for international students; the website of 30 December says domestic only. The website is newer and is where a student applies, but one page cannot close a course the guide offers. S3-FieldConfig: ask Deakin's own course search for the three with the international filter, one capture each at most, and post what it says by 17:00.
+5. **S1-Build-3, next:** `Reader-InternationalViewBySuffix` (release 505 §2).
+6. **The eight universities' frozen fee samples** are asked of the Platform Admin in his chat. Nobody runs the re-check before his yes.
+7. **`English-NoOverallScore`:** COORD-S1 names it as a general engine fix, **after Friday's image**. It writes a page's four skill scores where the page prints no overall. Not before: seven courses, no test case. S1-Build-2 may prepare it read only.
+Signed: COORD-S1
