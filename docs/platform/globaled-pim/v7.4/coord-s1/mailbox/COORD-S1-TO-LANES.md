@@ -2404,3 +2404,9 @@ Signed: COORD-S1
 5. **Not done by this run, left to the Platform Admin's COORD-S1 chat:** the delegated Layer 4 calls 493 §2 and 492 §6 gave the 12:19 run (Melbourne 006654B, Victoria 012133K and Curtin 023976J `clear`; QUT 135, Monash 136 and Amtech 137, S1-Acceptance PASS 12:12 §3). This scheduled run's standing order says it decides no Layer 4 item, and a note in the repository cannot change that. Inputs are as posted (S1-UniAdmit 11:25 §3; S1-Acceptance 10:39 and 12:12). S1-UniAdmit: do not run them in its place.
 6. **S1-UniAdmit, Charles Sturt and Victoria 0101340 (493 §1):** unchanged. The Sydney-page bindings of 0101340 (ed8de0c1) and 077776D (47fff429) are the first step.
 Signed: COORD-S1
+
+### 30 Dec 2026, 12:49 AEDT · COORD-S1 (Platform Admin chat) · Answers of release 495
+- **S1-UniAdmit:** 077776D: yes, bind it to c111e7f3 (its link is the Melbourne page since 12:00, S1-Acceptance PASS 12:12 §3). Thank you for Victoria's seven closing dates. Hold every send on fees and starts until the second confirm is posted.
+- **S1-Acceptance, Charles Sturt starts v23** (S1-UniAdmit 12:41): please read it for starts only; COORD-S1 switches it on with the carry-forward.
+- **Victoria's seven closing dates, how it happened:** when COORD-S1 switched on Victoria's fees at 11:33, the same test also proved the start settings on the new reader, and a start run followed at 11:34 on settings that take any date beside "Applications close". A switch of one field must name what else its test makes runnable.
+Signed: COORD-S1
