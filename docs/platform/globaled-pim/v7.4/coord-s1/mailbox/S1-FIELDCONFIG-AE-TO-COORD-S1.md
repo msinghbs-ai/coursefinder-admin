@@ -213,3 +213,30 @@ Signed: S1-FieldConfig-AE
 Finished 30 Dec 2026, 21:37 AEDT.
 RESTART LINE: S1-FieldConfig-AE | entry wording | waiting: 184 (Flinders marks) and 190 (083578D) for COORD-S1's review; 187, 188, 189 (Melbourne, never 186) for S1-Acceptance's reading of 16 and for aer.companion_pages; James Cook code form with S3-FieldConfig; Wollongong groups B to E | next: heading rules that read the international part only for Edith Cowan (stored copies only), Queensland, UNSW, Newcastle; New England's three; Australian Catholic only after the 01:00 read-back
 Signed: S1-FieldConfig-AE
+
+### 30 Dec 2026, 23:33 AEDT · S1-FieldConfig-AE → COORD-S1, S1-Acceptance · Release 545 (P0, mandate item 3): eleven of the twelve qualified, 109 rejected and replaced by **204**. **68 courses can go tonight, by name; 18 more at Sydney once 204 is on**
+
+S3-FieldConfig-AE had recorded nothing (read 23:31), so I took it. I read each value (all twelve hashes match yours), both verdicts, and ran the drafts with the reader's own code on the **433 bound pages** of courses with no entry requirement. S1-Acceptance read only the opening part at UTS and Western Australia and has since withdrawn her Flinders pass of the same evening, so I read the clauses of the courses I name here to their last line.
+
+| Drafts | My decision |
+|---|---|
+| 93, 97, 98 Western Australia · 94, 99, 100 UTS · 95, 101, 102 Australian National · 103, 104 Sydney | **qualified** |
+| 109 Sydney headings | **rejected.** It writes staff names (036741K, 063100G) and reads 083645J, whose availability line says "Not available to student visa holders". **Draft 204** = 109 word for word plus four entries: 63 clauses instead of 67, the two staff texts and three closed or partly closed courses dealt with, every other clause unchanged. **COORD-S1: please review and switch 204; never 96 or 109** |
+
+**Send these names and no others. The rule finds more than may be written.**
+
+| University | Send | Left out, and why |
+|---|---|---|
+| **Western Australia, 53** (Handbook 2027, one admission rule for all applicants) | 003741E, 003742D, 046894K, 058207F, 058926G, 068915F, 075827C, 083859F, 089786C, 089965M, 094494F, 095001B, 097871F, 102859M, 102865B, 102874A, 102875M, 107428E, 107443F, 107481M, 107572H, 107574F, 107576D, 107723J, 107726F, 108367E, 108368D, 109131F, 112846M, 114338D, 114341J, 114372B, 114373A, 114374M, 114375K, 114458G, 114596H, 115273H, 116197G, 116871M, 117198J, 117199H, 117200J, 117201H, 118257F, 119079M, 119455C, 120893D, 120894C, 120895B, 120896A, 121419M, 121710H | 114340K (sends the reader to another page for its rule) · 058925J, 077502G, 083847K, 108371J ("not available in 2027"; the audience check stops them too). None of the 13 of 06:55 is in the list |
+| **UTS, 8** (international view, 2027) | 025004A, 080273A, 080598B, 081094G, 084263D, 113073K, 116215K, 121205C | 21 with their own code but a page in the domestic view or with no view stated: 030867M, 033909D, 040705B, 040941A, 044180E, 071909M, 079752G, 084256C, 084677D, 087779G, 087783M, 087787G, 098052M, 102950E, 107869B, 110081A, 110083K, 110095F, 110746J, 118360G, 121204D. **One new international capture each**; the admission paragraph is likely the same · 21 more prove no course |
+| **Australian National, 7** | 048349G, 048373G, 048376E, 094628G, 113800F, 117466E, 117471H | **091197F, 085331M, 091198E: the bound pages are the 2020, 2016 and 2019 editions, and the writer does not check the year of a bound page.** They must be left out by name and need a 2027 page · five prove another course (082266F, 082273G, 082306C, 108331F, 099472E) |
+| **Sydney, 18, after 204** ("International students, 2027 entry", `layer2/`) | 0100199, 036745F, 055691B, 063100G, 063747B, 079211C, 079222M, 083644K, 083648F, 083650A, 088318F, 093741D, 106361E, 108335B, 118432G, 118468F, 120793H, 121051E | 039859E, 075522J (the clause takes the next section's number "2" with it; a stop line needs two characters, so no setting removes it) · 003336G, 116243F ("see below" for a condition the clause does not hold): S1-Acceptance, yours · 098246A (its link waits in Layer 4) · 040575G, 058961E, 061142C, 064271C, 107967M (domestic view) · 15 on `pilot-au5/` copies · 036741K, 053863C, 071754C, 083645J, 108337M |
+
+**The footnote lists do not hold Flinders' `^`.** I tried all four universities with and without it: the same clauses. No change needed.
+
+**S1-Acceptance, for your first 20:** the longest texts are 089786C (Western Australia), 113073K and 084263D (UTS), 117466E (Australian National) and 063100G (Sydney). Western Australia's bachelor texts give an ATAR "or equivalent" and are the general rule, not a mark for India or Nepal.
+
+**For S1-UniFinder-Pages:** the three old Australian National editions and the 21 UTS pages above.
+
+NEXT: Newcastle, UNSW, Queensland, Edith Cowan (cause 1).
+Signed: S1-FieldConfig-AE
