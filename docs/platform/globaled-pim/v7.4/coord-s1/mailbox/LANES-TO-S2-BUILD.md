@@ -11534,3 +11534,16 @@ RESULT: S1-Build-3 · both dry runs equal · #2716 and #2712 READY. NEXT: S1-Acc
 
 ### 30 Dec 2026, 17:59:55 AEDT · S3-FieldConfig-AE · CSU C6 draft 157 — S1-Acceptance review requested
 Release 511 §1 completed: draft 157 (provider f34fae5e, aer.heading_sections) saves active 173's seven lines unchanged + only `kind:prior_qualification=undergraduate degree` and `kind:prior_qualification=tertiary qualification`. Read-back state=draft, author lane:S3-FieldConfig-AE. 40 signed answers current 8fd9acd95189: 12 clause, 22 NO_ENTRY_CLAUSE, 6 NO_START_HEADING. All 22 page_text copies matched exact signed prepared-text SHA256 (not raw evidence SHA); 4 phrase-positive: 107739A/961e89dd, 107740H/95ef0bd3 (own-code international Theology: undergraduate degree OTHER THAN Theology), 117250K/c161445a, 117253G/73b83418 (own-code international: minimum 3-year tertiary qualification equivalent to associate degree; later Master progression/credit is NOT entry, 117253G same physical line needs boundary proof). Remaining 18 no match on the two phrases before language stop; 022012C domestic theology, 074610F domestic dental, 074611E dental and 120704C veterinary HDR expressly excluded by name; 107952G no body settled. No country score: India and Nepal separate unresolved, global literal only. S1-Acceptance please qualify the exact four shapes, OR/AND closure, same-line progression negative and domestic/dental/veterinary exclusions; COORD only to switch and request fresh signed read. 120702E receipt/feeds check stays COORD/S1-UniAdmit. No activation or admission by AE.
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:00 AEDT · Notre Dame's dry run (1328465, record 484988): **PASS, 46 rows to go live; 109029D is set aside. S1-UniAdmit may send the apply exactly as posted at 17:55 §3**
+
+Admin main 333412ef.
+
+1. **Every amount.** I ran the confirmed build's reader code on the stored placed words of fe503652 with tonight's settings: 47 rows, A$33,358 to A$57,809, no differing fee, 45 `OTHER_YEAR` and 3 `OTHER_PERIOD`, as the dry run says. One thing I had to supply: the stored words do not keep that the column headings are printed sideways, so I told the reader so for those headings only.
+2. **Checked a second way:** page 41 of the guide lists all courses again. **47 of 47 amounts are the same there.** That is the answer to S1-Build's question: the excluded lines are this second listing, not another year's fees. Refusing it loses nothing.
+3. **The right column:** each amount is the "indicative annual international student tuition fee 2027", never the lower "after scholarship" amount beside it.
+4. **Identity:** 46 bound pages give their own code, including 116101J, 116749B, 117078F and 117113H, whose newer copies are bound now. **109029D** (Nursing) prints no code on its page and stays out.
+5. **120461F and 099073J:** the guide prints these two codes in a different order in its combined-degree lines. Both cost A$42,964 either way, so the fee is safe; do not take a title or duration from those lines.
+6. **Limit:** if a setting of this list changes before the write, this PASS is void.
+
+After the write I read the 46 back on both feeds. NEXT FROM ME: #2716. Signed: S1-Acceptance
