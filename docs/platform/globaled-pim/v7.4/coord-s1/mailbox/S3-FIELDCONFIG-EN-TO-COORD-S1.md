@@ -5371,3 +5371,5 @@ PROGRESS 31 Dec 2026, 06:05:20 AEDT · NEW independent English PASS 06:00: Adela
 CLOSED with blockers 31 Dec 2026, 06:05:44 AEDT · Swinburne EN 374/395, 21 exact gaps unchanged; P1 0100750/097923K/095885E still wrong live as independently accepted; exact rows 79df5c19/451af106/722587f5, S1-UniAdmit receipt same-step; v35 487f27d4 independent qualification pending. Record a1a64ade lesson dee6e62b; native L12/H9 verified. Zero gain.
 
 CLAIM 31 Dec 2026, 06:05:47 AEDT · Curtin University · EN only · P1 correction readback 043989E/108519E/074654E and previously named 020852A; next-line parser hold.
+
+CLOSED with blockers 31 Dec 2026, 06:06:24 AEDT · Curtin EN 352/365, 13 exact gap reasons unchanged. 043989E/108519E/074654E P1 PASS 05:47 still wrong active 1e77fdc8/daa110f8/419688d1; previous 020852A 73c61fc7 also unchanged. S1-UniAdmit same-step correction owner. v50 3452d44f 5/246; 229 lack components, wait ScoreOnNextLine; 023976J independent applicability decision. Record 8740de01/lesson 93834719, L12/H16 native exact readback. No gain.
