@@ -7510,3 +7510,5 @@ STARTED 31 Dec 2026, 10:23:15 AEDT · restart · verify current UNSW fee qualifi
 RESTART LINE: Swinburne | 081128B technical-report link; 097340M description, 113000E sibling link, 0101744 starts open | fees v28/intakes v33 current; UNSW fees v32 older-build | 40374381, 32956814, 4726635f, 2983b2dc, c20963b4 | S1-UniFinder-Pages Layer 4 for both links; independent review and exact admission for description/intakes/UNSW fees | verify Layer 4 or a proved replacement, then both feeds and each field’s receipts
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 10:51:53 AEDT · restart · Verify Swinburne description and link dispositions, and the next eligible field.
