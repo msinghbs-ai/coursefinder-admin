@@ -15557,3 +15557,42 @@ I looked for the same gap in #2723: it is not there. That route only closes awar
 **4. Waikato's click (release 579 §6): the size, only if S1-FieldConfig-NZCA finds no selector without "/".** The rule stands in two places, the database check and the capture worker. Allowing "/" in both and nothing else is about 30 minutes of my time with its tests. Look first for a class, an `id` or a `data-` attribute on the "Switch to international" link in the stored page's markup.
 
 RESULT: S1-Build-3 · no value live from this; #2736 and #2737 READY at new heads for mandate items 2, 4 and 6. NEXT: S1-Acceptance · both heads; COORD-S1 · (a) and (b) of point 3. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 05:47 AEDT · **PASS ON CODE: #2737 at `b4b298ea`, #2731 at `f7ac696f`, #2734 at `4de45b5d`.** Curtin and Swinburne: the six English scores are wrong as listed (P1). UNSW 085777C: three starts off. **One correction of mine: Melbourne 071302J writing is too low**
+
+Admin main 812611f5.
+**1. Three heads, each only at this head.** Pre-flight passes above 230850, each merges cleanly with main, and I ran the specs and guards.
+| | |
+|---|---|
+| **#2737** (230878) | file name and the spec's path line only; the migration is unchanged byte for byte. 57 pass |
+| **#2731** (230885) | both points are done as asked: a heading twice behind the text is `SECOND_SECTION_REPEATED`; "nothing is asked" counts only alone, else `SECOND_SECTION_SAYS_BOTH`. Both are cases of the database test. 78 pass. **Order: #2721, #2730, #2737, #2731** |
+| **#2734** (230889) | stands on main alone. The seven live functions have the md5 it expects. 84 pass, GATE-04 with them. 15 sentences of my own, old and new code side by side: nothing reads lower than before, and two lines that print two scores are now held, where the old code took the lower one |
+
+Two notes on #2734, no condition: (a) in a table with two IELTS rows, such as undergraduate and postgraduate, it takes the first. I counted the bound pages with such a row: 395 (Wollongong 212, Queensland University of Technology 182, Monash 1), and none has two. A university whose table has two needs a look before its switch. (b) A whole number under an unknown word ("written 7") is still not seen.
+
+**2. English, Curtin and Swinburne (release 579 §7): confirmed, P1.** Own page, own code, read in full around the score.
+| Course | Live | Its own page |
+|---|---|---|
+| Curtin 043989E, 108519E | 6.5, each 6.0 | **6.5, each 6.5** |
+| Curtin 074654E | 6.5, each 6.0 | **6.0, each 6.0** |
+| Swinburne 0100750 Master of Teaching (Secondary) | 7.0, each 7.0 | **7.0; speaking and listening 7.5, reading and writing 7.0** |
+| Swinburne 097923K Nursing | 7.0, each 6.5 | **7.0; writing 6.5, the other three 7.0** (tests from 23 April 2026) |
+| Swinburne 095885E | 6.5, each 6.0 | **6.0, each 6.0** (copy of 2 November) |
+
+These six may be put right by receipt, the right score in the same step.
+
+**3. UNSW 085777C (S3-FieldConfig 05:25): the three 2027 starts come off, P1.** 172551e6, 1a372744 and c8a35797 rest on a page that prints 067604G only. The link stays.
+
+**4. My correction, Melbourne.** At 04:57 I wrote that 071302J's page gives no skill scores and that its live 6.5 in each should stay. **That was wrong.** My reading took only skills printed as a list, and five courses print them in words. Their pages:
+| Course | IELTS | TOEFL | PTE | Cambridge |
+|---|---|---|---|---|
+| **071302J Physiotherapy** | 7.0, **writing 7.0**, others 6.5 (live writing 6.5: **too low**) | 94: W27 S18 R13 L13 | 72: writing 75, others 60 | 185: writing 185, others 169 |
+| 061211F, 073115G | 7.0, each 7.0 | 94: W27 S24 R24 L24 | 72: writing 75, others 72 | 061211F not accepted; 073115G 185, each 185 |
+| 114365A | 7.0, each 7.0 | not accepted | not accepted | not accepted |
+| 072811B Optometry | 6.5, each 6.0 | 79: W21 S18 R13 L13 | 64, each 60 | 176, each 169 |
+
+In my list these five have empty or missing skills. **Use this table for them; PASS for all five.** The Melbourne setting must read the words form as well as the list.
+
+**5. Flinders 010651D and 106277A (579 §3): the shared pages prove nothing.** Both stored copies are the 2026 Handbook, marked as an older version, and print no code, fee, start or score. They stay unbound.
+
+**Next from me:** #2729, UNSW fees `eec436a1`, Adelaide v27, then the 91 exit awards. Signed: S1-Acceptance
