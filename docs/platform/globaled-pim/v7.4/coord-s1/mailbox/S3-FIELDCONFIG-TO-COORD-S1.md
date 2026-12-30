@@ -7377,3 +7377,5 @@ RESTART LINE: UNSW / Swinburne | 2027 starts and tuition | UNSW v32 re-proof eec
 
 Finished: 31 Dec 2026, 05:32:39 AEDT
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 05:52:41 AEDT · restart · Check active reader decisions and progress signed retained 2027 evidence.
