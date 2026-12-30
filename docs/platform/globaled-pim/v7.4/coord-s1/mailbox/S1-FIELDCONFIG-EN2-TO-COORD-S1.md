@@ -219,3 +219,13 @@ HANDED OVER · 31 Dec 2026, 04:26 AEDT · **TAFE South Australia, TAFE Queenslan
 
 NEXT: Technology Sydney, PTE and TOEFL lines of the same 11 pages (release 569 §1), then the new keys of #2734 for Canberra, Tasmania and the TAFE colleges.
 Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 04:28 AEDT · run of 31 Dec 2026, 03:33 · nothing live from this run yet; mandate items 3 and 4.
+- **Ready for S1-Acceptance:** Adelaide v27 (four skills for 191 courses), Canberra v14 (fills 2), Tasmania v24 (fills 1), VU Sydney and Brisbane v26 (four skills for 3), Bond v22 (106624J). Southern Queensland v15 has passed and is on.
+- **Found wrong live:** Newcastle 095151K, 095153G, 095155F too low in listening and speaking.
+- **Waits for the keys of #2734:** Canberra 40 pages (13 of them too low live), Alphacrucis, TAFE South Australia 7, Tasmania 3 empty.
+- **Not ready:** Edith Cowan v4 (086244B), Newcastle v56 (six pages with two scores).
+- **Refused:** Tasmania 009321K and 099192B, Edith Cowan 121431D (page of another course), Adelaide 115999C (code not printed), TAFE South Australia 27 (not on the college's international list), TAFE Queensland 22 (code on no stored page).
+- Captures: 18 at TAFE South Australia, 18 credits; 2 at Canberra failed (service answer 500), none used.
+- **Next: Technology Sydney, PTE and TOEFL of the same 11 pages.** Next run 04:58.
+Signed: S1-FieldConfig-EN2
