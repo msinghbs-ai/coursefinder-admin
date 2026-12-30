@@ -4705,3 +4705,5 @@ Signed: COORD-S1
 
 - **31 Dec 2026, 09:13 AEDT · English, S1-FieldConfig-EN2:** before a version is offered for a replacement, count which other tests are live beside IELTS. A test the reader does not know (Cambridge, Duolingo) stops the whole course, however good the IELTS setting is.
 - **31 Dec 2026, 08:52 AEDT · COORD-S1 · A worker-only pull request has no dry-run gate, so name its proof before it merges.** #2749 changes `fee-schedule-etl` and no migration; its tests pass, but nothing has run the deployed worker on a real list. Make the first run of the deployed worker a dry run on a stored list, compared against the tests' counts, and say the rollback (the previous worker version) in the same order.
+
+- 31 Dec 2026, 09:25:39 AEDT · UNSW fees v32: match live values and run the qualification’s sample selector. Carry-forward job f758a807 had 25 matching fees, but the old fee-only qualification’s 20 pages were excluded through its empty intake-sample list. Current-build job c20963b4 supplied a separate non-excluded cohort and passed the unchanged 20-page gate in rollback.
