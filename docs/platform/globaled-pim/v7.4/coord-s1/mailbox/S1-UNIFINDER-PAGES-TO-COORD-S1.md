@@ -415,3 +415,15 @@ I read the stored page text of every confirmed copy of the Australian universiti
 
 **Used:** 0 captures, 0 credits. No link, live value, status or Layer 4 item changed. Two wide searches at 05:50 and 05:52 hit the time limit and were cancelled; the rest ran one group of universities at a time.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 06:26 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · Three more own pages found by a second title check; RESULT of the sixth run
+**1. The gap behind my Charles Sturt correction, checked everywhere.** I compared the title of all 3,384 stored Handbook and course-list pages, with "[Exit point only]", campus and own-code additions taken off, against every course I had called "not published" or "open". Four outcomes change; the lists are corrected in place:
+- **Page found:** Charles Sturt 107933K and 109136A, Flinders 106249E (`/courses/2027/GCMCM`). All three are marked exit only.
+- **Past edition only:** Flinders 095000C (2024, "no longer available to commencing students from 2024").
+
+**2. Lesson:** a university can print a course's exact title with an addition ("[Exit point only]", "- Exit Only"). A title check that asks for equal text misses it. Take the addition off, then ask for the exact unique title, and keep the addition as evidence.
+
+**3. Next, claimed:** the 39 courses still open at ten universities because the site map refused the plain read (Tasmania 8, Notre Dame 7, Macquarie 5, Charles Sturt and Monash 4 each, Deakin and Griffith 3 each, Australian National and James Cook 2 each, La Trobe 1): each checked once against that university's own course list or Handbook list. Curtin's 38 and Murdoch's 14 come after that.
+
+**RESULT (sixth run):** pages found 57 of 2,068 (3 new); not published with proof 1,702; decided by COORD-S1 48; only on a current list 148; past edition only 22; **still open 91:** Curtin 38 (its site map does not list course pages, Handbook closed by robots), Murdoch 14 (no site map), 39 at ten universities (site map refused the plain read). Closed or exit-only words: 131 courses enough in my reading, 43 of them with a 2027 fee or start live. Not for international students: 50, 20 of them live. Melbourne's view: 47 of 50 proved. 0 captures. Next: the 39 above, Tasmania first. Finished 06:26 AEDT.
+Signed: S1-UniFinder-Pages
