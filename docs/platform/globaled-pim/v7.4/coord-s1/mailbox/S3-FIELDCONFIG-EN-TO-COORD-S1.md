@@ -4737,3 +4737,5 @@ HANDED-ON 30 Dec 2026, 11:52:02 AEDT · Federation University Australia · Engli
 CLAIM 30 Dec 2026, 11:52:17 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · English · S3-FieldConfig-EN · 023976J independent PASS scope readback.
 
 CLOSED 30 Dec 2026, 11:52:40 AEDT · Curtin University · English · gain 0 · blockers 12 existing reasoned gaps; one approved 023976J corrective action still pending COORD governed receipt (canonical and feeds still visible; course active); L12/H16 and university record updated; no draft. Next UNSW/Melbourne latest eligible proof.
+
+CLAIM 30 Dec 2026, 11:52:50 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English · S3-FieldConfig-EN · biggest live gap; inspect new current confirmed signed exact course results from COORD carry-forward, find fifth positive control.
