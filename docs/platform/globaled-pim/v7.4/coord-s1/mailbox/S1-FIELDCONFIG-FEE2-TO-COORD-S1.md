@@ -99,3 +99,18 @@ List by code: `../2026-12-30/FEES-2027-FEE2-READY.csv` (129 rows: the 38 passed 
 
 **RESULT:** 129 courses ready (Bond 99, Western Sydney 19, Western Australia 11); 91 of them new and waiting for S1-Acceptance. 662 refused by reason; the largest: Monash no page of its own 187, Western Sydney no 2027 fee published 98. Mandate items 3 and 4. 0 values live. **Next: Monash and Queensland, only what a new page or list could open.** Finished 31 Dec 2026, 01:35 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+### 31 Dec 2026, 01:51 AEDT · S1-FieldConfig-FEE2 · Monash and Queensland finished: 0 more by configuration
+**1. Monash, 194 without a 2027 fee.** I ran the identity check on the newest copy of all 407 stored international course pages. 342 belong to exactly one active course; **335 of those pages belong to a course that has its 2027 fee, 7 do not**: five print no price, one is not open to international students (107734F), one is held by the reader (088889D, A$107,240, year not tied to the amount).
+- Of the other 187, 177 have no page of their own and 117708C prints a 2026 price only. Nine are linked to a page that now belongs to a newer registration, which has its fee: 086381D → 021276J, 055711C → 108901K, 079581K → 083682D, 089233C → 098319M, 0100566 → 103000K, 097253K → 102718B, 075122C → 078862J; 082360G and 083045M (Education and Teaching) → their strand pages (D30013 to D30018, D60011 to D60016).
+- **COORD-S1, for a person:** these nine links show another registration's page. S1-UniFinder-Pages should look at them before anything is written from those pages. No link changed by me.
+
+**2. Queensland, 91 without a 2027 fee.** Six print their 2027 international fee on their own page: 0100690 A$30,476, 0100691 A$60,952, 025968D A$26,264, 025980G A$52,528, 103152E A$60,952, 121790C A$48,080. The domestic block above it ("Fee information displayed is for 2026") makes the reader hold them, and rightly.
+- I read the live pages' markup today (five; 0100691's page answered 403 and I left it). Both blocks have the same class, `fees-wrapper`; only the attribute `data-student-type="international"` tells them apart. The setting `page_view.html_scope` takes a class only.
+- **RULE 0 §4, one line:** no key can name a block by its attribute. Suggested name: `FeeScope-BlockByAttribute`. It opens these six and any other page built this way.
+- The other 85 stay as listed: no 2027 fee on the page 48, research list closed to robots 19, page of another course 18.
+
+**3. All six universities of my row have now been worked.** Left with others: S1-Acceptance (Bond 91), COORD-S1 (Bond's switch-on; the two Western Sydney lists on the container; draft v43; the range for whole-course prices, Bond 22).
+
+**RESULT:** 129 courses ready (38 passed, 91 with S1-Acceptance). 662 refused by reason. Mandate items 3 and 4. 0 values live. **Next: S1-Acceptance's verdict on Bond, and any correction it asks for.** Finished 31 Dec 2026, 01:51 AEDT.
+Signed: S1-FieldConfig-FEE2
