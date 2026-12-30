@@ -745,3 +745,24 @@ Confirmed build 8fd9acd95189, fields job `4a566213-1a78-44bf-bc59-0dba41d81202`,
 | 106840A | `f04df093-5348-4aec-aa64-1f81e4a47ca8` | https://handbook.latrobe.edu.au/courses/2027/HA004 |
 | 107087K | `89b00367-d2aa-494e-9ea8-a98e49208eb6` | https://handbook.latrobe.edu.au/courses/2027/BG004 |
 | 110602C | `e37233c8-cc3d-45eb-9fb4-21e80901c9b5` | https://handbook.latrobe.edu.au/courses/2027/BG008 |
+
+### 30 Dec 2026, 21:09:34 AEDT · La Trobe · Remaining 14 link gaps after 51 exact candidates
+
+| CRICOS | Retained source outcome |
+|---|---|
+| 0100798 | Bound data payload proves own code. New rendered international copy 32227ac7 returned no code and no recognised international view. Public link needs exact current rendered proof. |
+| 0100862 | Selected copy is 2024 handbook. No current retained same-course 2027 handbook or shown rendered replacement in this comparison. |
+| 028919M | Existing routed Study Abroad link has no stored bytes on the binding or matching retained URL variants checked. |
+| 028920G | Existing routed Study Abroad link has no stored bytes on the binding or matching retained URL variants checked. |
+| 048207M | Existing routed Exchange link has no stored bytes on the binding or matching retained URL variants checked. |
+| 048208K | Existing routed Exchange link has no stored bytes on the binding or matching retained URL variants checked. |
+| 075223J | Selected copy is 2024 handbook. No current retained same-course 2027 handbook or shown rendered replacement in this comparison. |
+| 075423A | Selected copy is default view. Latest retained international-parameter copy cf8dbc4c returned no code and no recognised international view. |
+| 085379F | Selected copy is default view. Alternate 508c39b1 returned no code and no recognised international view. |
+| 093397D | Selected copy is 2022 handbook. No current retained same-course 2027 handbook or shown rendered replacement in this comparison. |
+| 106772H | Alternate 9c5651b0 returned international view but no exact registration code. Require own registration evidence or independently permitted unique-title proof. |
+| 107148B | Retained exact international copy 4757c158 and prior link preflight already sent for independent review. Existing tuition review cites a sibling and stays separate. |
+| 107437D | Selected copy is 2023 handbook. No current retained same-course 2027 handbook or shown rendered replacement in this comparison. |
+| 121170J | Binding mismatch. Alternate signed 5e3647ba names 079546B, a different registration. New exact source needed. |
+
+These are file-level findings from the stored sources checked here. Current official-site discovery, capture and independent identity checks remain for cases without current exact evidence. No course lifecycle conclusion. Total 65 canonical link gaps.
