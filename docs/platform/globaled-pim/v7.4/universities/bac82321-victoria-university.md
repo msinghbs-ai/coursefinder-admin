@@ -1021,3 +1021,5 @@ Signed fields b7e77b80-bf06-4e41-b32e-12e8e9fafa77, page text ad4d772f-7b2e-4622
 | 083310K, 117853E | d0808c49-5035-4cb4-b781-6d85d4d6454c | 46cc6a4d2ae5f979b0e27100c350927658ccc76d18fc3814e9f4168cb64183bf | 7 | 7/6.5/6.5/7 | sister identity HOLD |
 
 C6 draft 152 unreviewed; live provider band_detail lowest_only rule 156. Qualification and switch require independent reviewer; no activation or admissions by EN. No cost for captures; 0 credits, signed container estimate US$0.0155. Native sheet L12/H14 exact value+format readback, neighbouring cells unchanged (combined four targets / 10 adjacent cells).
+
+30 Dec 2026, 15:24:08 AEDT · 115012G international official link 484711 and 26 July 2027 start 484622 verified on Website and Zoho readbacks; 15 February retained. Signed e0297541 and cce904d9 pass current mapping and D74 ROW_VERIFIED for A$19,500 per semester 2027. Named governed fee rehearsal succeeded with zero holds and was rolled back; submitted to S1-UniAdmit for the first fee. 0101340 A$16,900 per semester, receipt 484727, and 042907J IELTS 7.0 (R/W 6.5, L/S 7.5), receipt 484725, independently verified on both feeds.
