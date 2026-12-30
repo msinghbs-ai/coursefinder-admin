@@ -1117,3 +1117,16 @@ Fresh signed fields job acfbf8d7-580e-4eb1-b33a-032ea8d75c72, no new English job
 | 121319D | d2473535 | 2473a39c | 121319D | contradiction_unmatched_code |
 | 121754G | 62cd4921 | 878ab428 | 121754G | contradiction_unmatched_code |
 | 121760J | 152b6bab | 878ab428 | 121760J | contradiction_unmatched_code |
+
+### 31 Dec 2026, 00:27:09 AEDT · Brisbane tuition schedule, mandate items 3–4
+
+James Cook 2027 fee audit: 70/129 covered; 59 gaps (56 bound, no proved 2027 fee and three without a bound page). Brisbane signed list (b2914282 / 79dd820f) reconciled against all 23 active Brisbane campus-linked registrations: 15 published annual amounts match live; three fee gaps in list scope; five outside list scope. 060146G A$19,096 total and 118036H A$20,260 total hit FEE_LEVEL_BAND_MISSING. 121157F held for exact mapping between the successor's 1.5-year row and the older list's separately priced 36cp row. Both native v3 consumers show regulatory fallbacks on the three gaps: A$18,268.47, A$19,574 and A$59,309 total, respectively, all with no provider fee year. No activation, capture or admission.
+
+| CRICOS | Signed or supported fee | First failed check |
+|---|---|---|
+| 060146G | A$19,096 estimated total, four subjects | `FEE_LEVEL_BAND_MISSING`. A$38,192 is the eight-subject annual rate |
+| 118036H | A$20,260 estimated total, four subjects | `FEE_LEVEL_BAND_MISSING`. A$40,520 is the eight-subject annual rate |
+| 121157F | A$40,520 annual / A$60,780 estimated total under the 1.5-year label in v2.1.1. v2.1 also prints a separate 36cp row at A$40,512 annual / A$60,768 total | Both annual amounts pass the level band alone; the signed current PDF does not print CRICOS or a separate 36cp row. The own course page names CRICOS 121157F and 1.5 years but supplies no Brisbane fee. COORD-S1 owns exact scope. |
+
+- Retained same-hash [Brisbane fees v2.1.1](https://www.jcu.edu.au/__data/assets/pdf_file/0006/2374764/Tuition-Fees-2027_v2.1.1.pdf), `b2914282-603e-45d7-9b9e-4ced0e774a09` / `79dd820f-89e4-4ac3-bd8a-68f1a3dad8ef` and table job `5fe3dd62`. Compare [v2.1](https://www.jcu.edu.au/__data/assets/pdf_file/0004/2373907/Tuition-Fees-2027_v2.1.pdf) and the [exact international course page](https://www.jcu.edu.au/courses/master-of-business-administration?international).
+- Retained annual controls (code/AUD): 0101080/38192, 0101385/38192, 010438J/38376, 026830C/36896, 053817J/39528, 055156C/40520, 063678K/40520, 081132F/40520, 081135C/40520, 084823K/39528, 096264D/40712, 102256E/39904, 107829K/40520, 109381K/43208, 121760J/40520. Three Brisbane pathway diplomas and two study-abroad courses are outside this schedule. Fees v19 older build and v22 still draft with structure check only.
