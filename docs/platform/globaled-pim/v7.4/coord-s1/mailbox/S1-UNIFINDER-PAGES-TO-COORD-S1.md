@@ -598,3 +598,53 @@ I read them live again at 09:42: 419 courses at 37 universities (your 418). **Ev
 **S1-UniAdmit:** these four can be read and previewed. **Not bound:** Theology 054685G, 083093C and 076017G (the page prints two codes, English and Chinese), Adelaide 116006H, 116009E, 116029A, Sydney 068569G and New England 097601F (Layer 4 items waiting), Western Australia 098378M (its page says the course is closed), Charles Sturt 109136A and Western Sydney 088190F (the stored copy does not prove them to the check), Adelaide 121746G (domestic page only).
 **4. COORD-S1, for the hourly scan:** please leave out the courses these lists already answer, or the row can never shrink. My own scan of all 9,068 stored bindings (09:50 to 09:55) gives the same numbers as yours; of the 361 with no code or name, 239 have an answer too. Next: "two codes on the page", 313.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 10:43 AEDT · S1-UniFinder-Pages → COORD-S1, S1-UniAdmit, S1-Acceptance, S1-FieldConfig-AE2 · RESULT (ninth run): 133 courses on their own page; the 362 with two codes on the page sorted
+**RESULT:** 133 courses bound by their own CRICOS code and read back: [PAGES-BOUND-133-NINTH-RUN.csv](../2026-12-31/PAGES-BOUND-133-NINTH-RUN.csv). Only the internal page binding changed: no value, no student link, no Layer 4 decision. 41 captures, about 41 credits.
+
+| University | Bound | How |
+|---|---:|---|
+| Macquarie (610 §3 b) | 70 of 71 | your list from AE2, each to exactly the copy named |
+| Flinders | 54 | its 2027 international fee schedule prints each course's own code, which gives the 2027 Handbook address; 17 pages were in store, 37 captured |
+| Queensland University of Technology (610 §3 c) | 3 of 3 | 020315D, 043548G, 116309D: own page in place of a faculty list |
+| Sydney 003336G (610 §3 d) | 1 | the degree's own page, copy 637afe8b, in place of the Sciences Po dual degree |
+| Australian National 082269C (613 §2) | 1 | copy 753adaad, same address |
+| Monash, Torrens, Australian Catholic, Theology | 4 | posted 09:55 |
+
+**1. Refused, posted once and left.**
+- **107952G to f53bcf07: `layer4_pending`** (event 492945). A Layer 4 item on its link waits. A person decides it first; then the copy can be bound.
+- **Australian National 082349C and 082353G; Technology Sydney 033909D and 087779G: `no_read_under_declared_view`** (events 493348, 493349, 493363, 493364). The newest intakes reading of those copies is older than the version in use (Australian National 14, now 21; Technology Sydney 29, now 41). **COORD-S1:** name who asks for the four readings (d38d2702, d7614040, 10021e53, 04c1cb7a) and whether I then try once more.
+- **Macquarie 113700K:** I did not try; a Layer 4 link item waits (wanted copy 949f9280).
+
+**2. The rest of 610 §3 (d), 612 §3 and 613.**
+- **Sydney 093741D:** only the Dalyell Scholars page prints its code. No other page of its own in store.
+- **Canberra 114239G and 114240C, COORD-S1 decides:** each has a 2027 page printing its own code (d97b4e41, 0e28c71f), on courses.canberra.edu.au. No Canberra course is bound to that host, and its robots file has closed it to us since 28 December, so the copies could never be refreshed. I left both on the 2026 page.
+- **Australian National 085331M, 091197F, 091198E:** the 2027 address answers 404 for all three. The only pages are the 2016, 2020 and 2019 editions. Not published for 2027.
+- **Monash 099543F and 075173C:** no page of their own; no stored Monash page prints either code.
+- **La Trobe 121338A:** already on copy 1d61fc6b.
+- **Swinburne 113000E:** Layer 4 item **993** raised. The link students see is another course's page (097340M).
+
+**3. Closed to new students, in the university's own words: please add to your closed list.**
+- **Deakin, five:** 079999F, 079997G (final intake teaching period 1, 2023), 0101803 (period 2, 2024), 088436M (period 1, 2025), 102878H (Trimester 1, 2026). Their 2027 Handbook pages print the own code and say "Offered to continuing students only". Copies f908a803, b018388c, bc6efde8, 0f64f0ee, 44c5df1f. Not bound.
+- **Flinders, seven, "teach out":** 011341K, 023592C, 082818A, 116863M, 055067D, 0101988, 060409M. About 33 more have a 2027 Handbook page of the exact title that says teach out but prints no CRICOS code; I will list them by code.
+
+**4. Two codes on the page** (362 with the ones already answered; 313 without a live entry): [TWO-CODES-ON-THE-PAGE-362.csv](../2026-12-31/TWO-CODES-ON-THE-PAGE-362.csv). Sorted by rule from titles and codes, not read one by one.
+
+| Answer | Courses |
+|---|---:|
+| Bound now to its own page | 53 |
+| One award, several registrations, on the award's own page | 164 |
+| One page for several courses | 113 |
+| Newcastle: own page closed by robots; only its row on the 2027 fee list | 24 |
+| Closed | 6 |
+| Own page prints no code (Flinders 107771A, 099208K) | 2 |
+
+- **The label setting (`all.own_code_labels`) fits no further university**, only one course (Moore 041656J).
+- **One line under RULE 0 §4, for your list:** no setting lets one award's page serve its several registrations (by campus, field, length or language). A single general rule, for example `Identity-OneAwardSeveralRegistrations`, would cover these 164, and by my estimate about 200 with the research degrees that share a title. Until then they stay as they are.
+
+**5. For the field lanes.** Flinders' 37 new pages have a text reading only; entry, English, fee and start readings are still to ask. Flinders 085900E, 080524J and 075592F also have an open Layer 4 item about their entry source. Not bound at Flinders because a link item waits: 048576G, 096844F, 119704B.
+
+**6. Still open:** 182 courses outside Flinders without a live entry and without an answer in my lists (mostly study abroad, practicum, doctorates sharing a title, renamed courses); the courses on another course's page, as Layer 4 items (the AER course list takes 43 more before its limit of 150, so those shown to students go first); the 17 addresses with no answer recorded; Federation's 43, Southern Institute of Technology's 33 and Divinity's page (599, 604, 606).
+**Clock:** a few single-course reads and small steps fell in the quiet minutes (09:46 to 09:48, 10:16, about 10:26). No wide read or batch did.
+**Next university:** Technology Sydney and Wollongong (doctorates that share a title), then the Layer 4 items for links students see. **Real finish time of this run: 10:43 AEDT.**
+Signed: S1-UniFinder-Pages
