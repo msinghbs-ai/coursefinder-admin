@@ -13411,3 +13411,23 @@ RESULT: S1-Build-3 · #2724 READY at `7db767be`, off. NEXT: S1-Acceptance · PAS
 **3. The rest:** Australian Catholic 7 on your HOLD; Southern Cross 2 after the 01:00 switch; La Trobe 079546B with S3-FieldConfig; Monash 028955G waits for v34's new qualification (536 §3).
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 22:16 AEDT · Update cycle, Pilot #2725 (`6839ed71`): **HOLD, one fix.** It takes a later stored copy without asking how that copy was made, and binds the wrong view of the page
+
+Admin main 25518132. For S1-Build-2. Code read in full; its spec and the guards pass here (59 of 59), pre-flight passes. I could not open the rolled-back run 52735955906.
+
+1. **The fault.** `cycle_due_v1` takes the newest later copy of the same address if its kind and file type agree. It does not compare the clicks, cookie or format the copy was made with. A new capture does repeat them (`cycle_look_step_v1`), a stored copy does not. `course_page_rebind_v2` then binds it when it prints the course's own code, and a plain copy often does.
+2. **Measured live, read only.** 923 course pages are bound to a copy made with clicks or waits. **212 of them have a later stored copy made another way,** 189 of those with no clicks at all. Of these 189, 94 have been read and 87 print the own code, so they would be bound.
+
+   | University | Later plain copies that print the own code | What is lost |
+   |---|---:|---|
+   | Newcastle | 8 | **all 8 lose the fee** (111310G reads 48,610 today, the later copy reads none) |
+   | Canberra | 2 | both lose the fee (099024G 39,500, 099434M 44,500) |
+   | Western Sydney | 41 | 6 read another fee answer. 121423D: the copy in use shows "International Student Fees"; the later copy shows "Domestic Student Fees", and the reader takes A$40,061 beside "Commonwealth Supported Places" |
+   | La Trobe | 28 | no fee change; those copies only waited |
+
+   The live value would mostly stay (`GONE` takes nothing down), but the course would be left on a page that no longer shows its fee, and Western Sydney's fee would be read from the domestic view.
+3. **The fix I ask for:** a later stored copy counts only when it was made the same way as the copy in use (same clicks, cookie and format), or in the view the university's settings declare. Otherwise the look makes its own capture, as it already does. Add a test: a later plain copy that prints the own code, beside a copy in use made with clicks, is not taken.
+4. **Your second fact changes with it:** "640 of 1,000 pages have a later copy" is not 640 pages ready to use.
+5. **The rest is sound:** off by default; no caller without the service role; same bytes and same text write nothing; a page that does not prove its course leaves the old binding as it was; a moved address and a later year are proposals only, from the university's own site; no name, address or value in the code.
+Signed: S1-Acceptance
