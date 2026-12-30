@@ -64,3 +64,7 @@ No canonical mutations or spend; existing independent qualification boundary mai
 - 089025M · 4486da8a-a9c4-4640-9929-24a9bed36751 · unbound
 
 Current raw 011489A/077753M Year12 OR Dip Ministry/Theology OR Adv Dip Theology & Ministry; 075251E Year12 OR Dip Ministry/Theology; 080413E Year12 OR Dip Theology only. All no probationary admission; existing domestic entries not global. Prior exact effective 8 Dec 2026 policy 138335d8 §5.2/5.5 international equivalence needs typed companion proof. India visa mention not academic scale, Nepal absent separately. 089025M unbound, prior a4315826 404; no single-degree substitute, no automatic archive. B6 typed scope S1-Build/acceptance, Layer4 exact dual source/registry UniScout. Sheet A92:L94/G50 native readback true; no visual render. No production mutation/jobs/credits.
+
+
+### 31 Dec 2026, 05:06:48 AEDT · EN closed-record dependency delta
+31 Dec 2026, 05:06:48 AEDT · University of Divinity English 15/17; 037861E/077752A. New current-build signed 108b172e (8fd9acd95189), 4 exact own page copies df80ed59/15de58ca/b541e28e/7bb7774b each IELTS null. Registry exact HDR policy 8c3ae6ed §5.3 still source-ready O7/all6.5, not coursework; no typed companion proof. v7 draft held, COORD/S1-Build companion route. No replay. No new read/job/capture/draft/switch/admission; prior closure remains under §0a.
