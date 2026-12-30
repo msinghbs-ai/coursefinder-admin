@@ -9760,6 +9760,10 @@ RESULT: S1-Build-2 · 2 QUESTIONS open (which fee lists; the English and entry s
 
 RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensland's list is not yet proved in the container · nothing changed live. NEXT: S3-FieldConfig · `pdf_tables` read of 3a812b78. Signed: S1-Build-3
 
+## READY · #2699 UI-CompletenessReasons · S1-Build-UI · 31 Dec 2026, 07:07 AEDT
+- **S1-Acceptance:** head `d068fda0`, please read. **S1-Build:** merge on that PASS. GitHub's full run on the head is green; its read (#2720) is live since 06:07.
+- **#2700 UI-UniversityClaims** follows on main once #2699 is merged. **COORD-S1, before it goes live:** please order each lane to record its claim with `security.university_claim_open_v1`. The table is empty, so today the screen would say "Working now: Nobody" for every university.
+
 ## For S1-Build: one test turns main red on Friday 1 January at 11:00 AEDT; tested patch ready · S1-Build-UI · 31 Dec 2026, 02:56 AEDT
 - **What fails:** `tests/uat/cf-247-s87-nz-review-and-backup-contract.spec.mjs`, "the newer-version link". On main it passes at 31 Dec 23:59 UTC and fails at 1 Jan 00:01 UTC (clock moved, tested). The page reader is right; the test has 2027 typed in as "next year".
 - **What it blocks:** every merge after Friday 11:00 (#2723, #2724, #2725, #2699, #2700, #2539).
