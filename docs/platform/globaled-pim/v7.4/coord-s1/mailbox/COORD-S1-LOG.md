@@ -7885,3 +7885,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 19:12 AEDT · COORD-S1 (Platform Admin chat) · release 520: next-year simulation on Federation 117557B: 4 pass, 1 works on an old part, 6 fail; owners named. All rolled back.
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 19:19:14 AEDT · COORD-S1 mailbox run (scheduled 18:49; entries headed 18:49). Records #7412 merged as 593201fd2 at 18:52; read back against main: release 516, the 18:49 log entry and the lesson each present once; no conflict markers; release 516 not reused (later releases 517 to 519 are the Platform Admin chat's). The Finished line was late: its first records PR #7415 met three log conflicts and closed empty; this is the second. Live: read only. No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: new, `Evidence-SourceUrlIndex` name and Melbourne 053838D and 080606G description withdrawals under his sign-in.
+Signed: COORD-S1
