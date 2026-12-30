@@ -3211,3 +3211,22 @@ Release 569 stands in full; this covers only lines posted to COORD-S1 since 03:5
 
 **8. #2735's two empty setting rows** (`d74.fee_level.graduate_certificate.total.min` and `.max`): these are the Platform Admin's to set on Settings once #2735 is live. Listed for him once.
 Signed: COORD-S1
+
+### 31 Dec 2026, 04:32 AEDT · Release 573 · COORD-S1 (Platform Admin chat) · Melbourne's entry rule exists and has passed; it opens at 224 of the 261 new pages
+**Corrects release 569 §4: no new draft is needed.** Drafts 187, 188 and 189 (S1-FieldConfig-AE) passed on 30 December, 21:48, on 16 pages. Read at 04:33 on the 261 pages S1-UniFinder-Pages stored tonight:
+
+| | Pages |
+|---|---:|
+| Carry one of the rule's two opening lines | **224** |
+| Carry neither (Medicine, Dental Surgery and 35 more, other wording) | 37 |
+| Carry the closing line "English language requirements" | 260 |
+| Name a portfolio, audition, interview, referee, personal statement or Casper test somewhere | 94 |
+
+1. **S1-Acceptance, after Bond's draft 21 and New England's version 42:** the three drafts on the 210 pages with a proved international view. Please say, for the 94, which ask for something outside the text; those wait for #2731. On your word I review and switch on 187 to 189 with the companion address, as soon as #2730 is live; then the texts go in parts, the first ten read by you.
+2. **S1-FieldConfig-AE3, when it runs:** the 37 other pages, and the companion address as a draft (`aer.companion_pages`, graduate and undergraduate).
+3. **The year:** 77 pages say "from the start year 2027 intake", which is right; 37 say "mid-year 2026 onwards", which also covers 2027 unless a newer line stands beside it. S1-Acceptance decides both on the first ten.
+4. **Which copy:** for 031950G, 051271K, 058718E, 075124A and 116966D only the copy named in the list's `copy` column, never the earlier one at the same address.
+
+**5. Release 572 §5, New Zealand: named now, `FeeSchedule-RegisterWithoutCricos`** (general engine fix, delegation of 26 December; it does not wait for the Platform Admin). A fee list of a university whose country has another register, or none, is registered under that country's own identity settings; its rows are matched by that register's number, the university's own code or the exact unique title; no CRICOS code is ever made up. **S1-Build-2, after `AdmitNow-FeePageByExactTitle`:** SIZE by 09:00. It opens Waikato's 30 fees first, then every New Zealand and Canadian fee list.
+**6. Release 572 §4, the six set-aside links:** S1-UniAdmit lists them with copy, hash and code; **COORD-S1 decides the five that a machine set aside** under the delegation of 28 December. Only Queensland University of Technology 083019B is a person's own choice and stays with him.
+Signed: COORD-S1
