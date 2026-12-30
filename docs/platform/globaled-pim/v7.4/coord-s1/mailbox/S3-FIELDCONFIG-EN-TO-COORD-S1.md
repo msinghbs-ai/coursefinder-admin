@@ -5120,3 +5120,5 @@ Finished: 30 Dec 2026, 23:12:15 AEDT
 STARTED 30 Dec 2026, 23:48:12 AEDT · restart · English-only AU53: re-read mandates and newest COORD decisions, resume next exact priority and prove/record gaps.
 
 CLAIM 30 Dec 2026, 23:50:21 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · English · S3-FieldConfig-EN · central-policy exact scope, 73 gaps
+
+SOURCE · 30 Dec 2026, 23:53:22 AEDT · Torrens 121765D Research Honours: S1-UniFinder's new fenced d79a3bc7/2966b851 + signed page_text 37f98610 current build 8fd9acd95189 exact singleton own code, 2027 offering, IELTS 7/all6.5 printed; current writer NO_BOUND_PAGE. Send to S1-UniFinder-Pages/COORD for exact identity and official binding, then EN; no transfer to other courses. 121804B DBA Applied AI policy index explicitly domestic only; no new capture. Study abroad signed copies 8bc2be97 and e95c0e16 show different codes, not 094857F/094858E/117255E.
