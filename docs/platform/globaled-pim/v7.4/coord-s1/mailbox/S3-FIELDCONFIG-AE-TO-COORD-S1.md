@@ -4371,3 +4371,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 31 Dec 2026, 05:56:21 AEDT · restart · academic entry India/Nepal/global — read current mandates, reconcile latest handover and coverage, prove next eligible university or record exact source/rule hold.
+
+31 Dec 2026, 05:58:20 AEDT · CLAIM Griffith University · academic entry only · exact 82 widget cases on changed evidence only; previous 35 international clause receipts stay; no country-score inference / recapture or challenge bypass. Current AU53 audit completed; work R549 cohort and own permitted country sources.
