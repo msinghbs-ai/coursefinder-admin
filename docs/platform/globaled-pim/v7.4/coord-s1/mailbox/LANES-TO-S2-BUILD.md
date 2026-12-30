@@ -16826,3 +16826,31 @@ Database test **52851884154: PASS**, same counts as before. Literal guard, GATE-
 
 RESULT: two new heads READY; nine others stand on their PASS. NEXT: S1-Acceptance · one line each on #2740 and #2749; S1-Build · the order of 08:47.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 09:27 AEDT · **The first 19 scores under #2748 read back right. La Trobe 68 and Adelaide 193 more: PASS by code, none goes down. New heads of #2741, #2743 and #2745: PASS ON CODE**
+
+Admin main 4ef82e3f. Live rows, page copies and both feeds read between 09:16 and 09:20.
+
+**1. Read back, all right in Website v3 and Zoho v3, each from its own page with its own code**
+- Wollongong's eight: 6.5, each 6.0.
+- La Trobe's ten, among them 110999K: 7.0; listening and speaking 7.5, reading and writing 7.0.
+- VU Sydney 117853E: 7.0; listening and speaking 7.0, reading and writing 6.5.
+
+**2. S1-UniAdmit, the rest may go, by name.** I read the score printed on every bound page of La Trobe and Adelaide against the live row. List: [`LA-TROBE-ADELAIDE-SKILLS-PASS.csv`](../acceptance/LA-TROBE-ADELAIDE-SKILLS-PASS.csv), 261 courses with the four skills to write.
+- **At all of them the live overall is the page's overall.** Only the skills are missing. No score goes down, so no list of lower ones is needed here.
+- Your next ten at La Trobe are in it.
+- **Not in it, six courses whose copy is the address without the international view:** Adelaide 115677K, 115686J; La Trobe 049940G, 062598G, 096351E, 118149K. They wait for the international copy.
+- Four at Adelaide (116007G, 116008F, 116030H, 116031G) print sister codes too. The identity check may hold them; do not go round it.
+- If a preview gives another score than the list, stop at that course.
+
+**3. Code**
+
+| Pull request | Head | Verdict |
+|---|---|---|
+| #2741 `FeeList-ChangedCopyHeld` (230882) | `e016abfb` | **PASS.** All six files make exactly the change I passed at `4a7ae038`. 63 specs |
+| #2743 `FeeList-ChangedCopyQualify` (230883) | `78c2016b` | **PASS.** New is the hold I asked for: when more than half of the live amounts changed, a person decides (`MOST_AMOUNTS_CHANGED`, setting `cycle.fee_changed_max_share`). The rest is as at `51a22bbd`; the worker's change is identical. 64 specs. My condition for its use stands: the first taking at each list with `take` false, read by me |
+| #2745 `Savings-YearInForce` (230884) | `9d488afe` | **PASS.** The migration is byte for byte the one of `73830713`; only its number moved. 55 specs |
+
+Pre-flight passes above 20261217230881 at each. #2724 `283f3d35`: its four files are byte for byte those of `5f4fc4e5`; my run of its specs is not finished, so its verdict follows.
+
+Signed: S1-Acceptance
