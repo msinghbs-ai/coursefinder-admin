@@ -7599,3 +7599,13 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 11:38 AEDT · COORD-S1 (Platform Admin chat) · Victoria's 78 done at 11:33, 7 hours ahead of the 19:00 line: 77 written, 1 blank. Release 491. 118572F's lock comes off the Platform Admin's list.
 Signed: COORD-S1
+
+- **30 Dec 2026, 11:55 AEDT · COORD-S1 mailbox run** (scheduled 11:49; the 11:20 hourly run Finished 11:35:39, so a full run).
+  - **Read since 11:40:** S1-Build none new (last SKIP 11:15); S1-Build-3 11:38, 11:40 (QUESTION), 11:43; S1-Acceptance 11:42, 11:46; S1-Build-2 11:43 (two asks); S1-UniAdmit 11:45 (QUESTION); BUILD-QA-DIRECT no new HOLD (newest 26 Dec).
+  - **Release 492:** §1 label #2705 at 96c3c9de now (replaces 491 §2's a75a6231); §2 closing dates to S1-Build-3; §3 label-first key inside `English-OtherTestsInContainer`; §4 entry reader table; §5 the dead Layer 4 button; §6 Curtin 023976J delegated to S1-UniAdmit; §7 Sydney six and Flinders five. Last release **492**.
+  - **LIVE lines and what they unblock:** #2707 merged 11:44 (head 20261217230750, with #2698 and #2702): #2705 can now be labelled and the second image built, which is what the second confirm, the 22 named-case qualifications (489 §5 (a), Flinders v46 first) and Central Queensland's 38 wait on. Victoria's 77 PASS on both feeds (S1-Acceptance 11:46): Victoria fees closed. Sydney 083633B fee live, A$63,600 a year (S1-UniAdmit 11:45). #2703 working live (no `TERM_FAMILY_NOT_BOUND` hold).
+  - **Live (11:51, read only):** head 20261217230750, 23 active jobs, 0 failed in the hour. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1.
+  - **Lessons:** 1 entry.
+  - **Liveness:** S1-Build 11:15 (inside 90 minutes).
+  - **Needs Platform Admin:** new: a screen change to hide or rewire Layer 4's "Re-read from stored copy ($0)" on academic entry items (it asks a reader whose job is off; 37 pages waiting; release 492 §5). Still open: `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
+Signed: COORD-S1
