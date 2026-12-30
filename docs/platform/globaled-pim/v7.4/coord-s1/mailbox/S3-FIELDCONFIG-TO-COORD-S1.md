@@ -7157,3 +7157,5 @@ STARTED 30 Dec 2026, 22:29:17 AEDT · restart · Check COORD-S1’s newest assig
 - Lesson recorded 56f21887. Evidence handover 0f3822b5. Finished 30 Dec 2026, 22:41:59 AEDT.
 
 RESTART LINE: AU53 cause 2 / La Trobe / Murdoch / James Cook | central 2027 tuition and signed identity | La Trobe 00115m_2027_ddae565bf4f4 held, Murdoch 00125j_2027_f536ec45aa65 held, JCU v22 draft | fee source inventory 4e14f6c3; dry runs 1328737 / 1328742 | La Trobe document year/audience proof, Murdoch signed own-code pairs and core pointer, JCU current-build qualification | continue the signed central fee-source inventory, compare La Trobe’s printed annual header and stage Murdoch’s exact course-pair settings
+
+STARTED 30 Dec 2026, 22:45:54 AEDT · restart · Release 541 deliverables 2 and 4; verify the two La Trobe MPhil tuition rows and continue exact signed fee-source settings.
