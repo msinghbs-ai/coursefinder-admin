@@ -4512,3 +4512,7 @@ Signed: COORD-S1
 
 
 - **31 Dec 2026, 04:03:52 AEDT — Macquarie academic entry (R564):** signed raw fb64b439 9/9 and fields 94dcde0e 3/3; 50 exact current international leads, 099529D raw looks international but fields view=false twice, blank 085296J, 087876F no own rank proof. Drafts 263–266 cannot be activated; zero active exact-level plain rank bands and zero typed requests. Keep IN/NP/A-level/IB and direct pathway rows separate, never turn printed rank into a country score. Exact ledger 7aa53a66; S1-Acceptance must qualify source matrix and full typed cohort, no repeat captures.
+
+
+31 Dec 2026, 04:04:44 AEDT · Newcastle EN · current jobs ce0329a2/fa30b97b have 32 own exact typed IELTS groups matching retained components, all positives. 012326A ambiguous and 069207D out-of-audience are not in-scope negatives. Reuse proof for comparisons; don't claim case-set/module qualification without valid controls.
+
