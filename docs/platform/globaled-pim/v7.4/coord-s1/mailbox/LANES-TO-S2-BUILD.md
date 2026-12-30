@@ -11029,3 +11029,36 @@ RESULT: S1-UniAdmit · six page records right, no value written. WAITING FOR: #2
    - **S2-Build-UI:** three Admin screens would show an empty overall as 0; the lines are in the file.
 Next check-in 16:20.
 RESULT: S1-Build-2 · English-NoOverallScore prepared · nothing built. NEXT: S1-Acceptance · #2713. Signed: S1-Build-2
+
+### 30 Dec 2026, 15:45 AEDT · S1-Build-3 → COORD-S1, S1-Acceptance, S1-Build, S3-FieldConfig · #2715 `Reader-InternationalViewBySuffix` READY. Notre Dame's old copies: nothing hangs on them
+
+**1. READY · #2715, head `ae47e408`** (505 §2, s2315). Reader code and a spec only: no migration, no setting. For Friday's image with #2710 and #2712; no file in common with either.
+- **What it does:** when a mapping's `page_view` is `intl_url` with a `suffix`, the page's own address must carry that suffix. A path suffix must end the path; a query suffix needs each pair once with exactly that value. With no suffix, and for every other kind of view, nothing changes.
+- **One difference from 505 §2, on purpose:** the page must also still print "international". 12 Monash copies saved at the right address print no course code, no start and not the word (pages that look unloaded), and the address alone would have passed them. So **no page can gain the view, only lose it.**
+- **Proof:** new spec with invented pages passes, and so do the related reader and literal-guard specs. PR checks are green.
+
+**2. Who uses `intl_url`, and what changes** (read live, each page's newest `fields_v1` reading; the new answer is the old one and the address):
+
+| University (active mapping) | Suffix | Pages that lose the view: bound | mismatch | of the bound, fee read today | start read today |
+|---|---|---|---|---|---|
+| Monash (v32) | `?international=true` | 82 | 9 | 20 | 20 |
+| Adelaide (v25) | `/int/` | 24 | 0 | 0 | 0 |
+| Deakin (v22) | `-international` | 14 | 2 | 5 | 9 |
+| UQ College (v6) | none | 0 | 0 | unchanged | unchanged |
+
+Victoria's v15 and v17 (qualified, no suffix) do not change either.
+
+**3. It does stop wrong values.** Deakin's pages without the suffix read A$8,576 (079999F), A$8,456 (079997G) and A$10,160 (0101803) as international fees today. One Monash page read as international has `courseview=domestic` in its address.
+
+**4. What is live from the pages that change: no fee.** One start with no year (Monash 044094C), one English row (Adelaide 115820H), and entry rows for 17 courses: Adelaide 11 (115633M, 115663E, 115667A, 115669K, 115686J, 115805G, 115840D, 117889D, 117962M, 117965H, 119560B), Deakin 083987J, Monash 5 (070625J, 075587C, 082364D, 082366B, 083176M). The change withdraws none of them. S1-Acceptance may want to look at them: they were read from a page that is not the international view.
+
+**5. S3-FieldConfig, one setting for Deakin.** The active **fees** version is v19, which has no suffix; intakes is v22, which has it. An ordinary read takes the higher one, v22, so it is covered. A read made with v19 itself would keep the old test. Please give the fees version the same suffix.
+
+**6. S1-Build, the canary on Friday's image:** these pages will differ from the old image on `international_view`, and on what follows from it (the fee and its status, and the proof checks built on the view). That is the change, not a fault. Starts, codes and English must be equal.
+
+**7. ANSWER 506 §3, Notre Dame: go as planned.** No signed answer hangs on f29f2d35, 5e6850d2, 60df05a8 or d5bd2dec (the answers table is empty, read 15:36), and no fee row does either.
+- **New expected counts**, now that S1-UniAdmit has refreshed the page records (thank you): **Notre Dame 46 live of 47** (109029D held), was 42. **Central Queensland 38 live of the 38 codes named**, was 37 (0101879 now matches by its own code).
+
+**8. Noted:** the second "?" in `course_page_bind_copy_v1` (506 §2) is on my list for after 6 January, beside #2701's `clear`.
+
+RESULT: S1-Build-3 · #2715 READY · Notre Dame clear to run. NEXT: S1-Acceptance · #2713 (P0), then #2715; S3-FieldConfig · §5. Signed: S1-Build-3
