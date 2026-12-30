@@ -7596,3 +7596,6 @@ Signed: COORD-S1
   - **Needs Platform Admin:** still open: Victoria 118572F's manual lock; `validator.revalidate_hours` 1 → 24; the graduate certificate fee band (Sydney 023941J).
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 11:35:39 AEDT · COORD-S1 hourly run (scheduled 11:19; its entries are headed 11:40). Records #7180 (STARTED) and #7192 merged as 546845e7, read back against main: release 490, the 11:40 log entry, one plan row, the Edith Cowan line and three lessons each present once; no conflict markers. #7185 (an 11:30 draft that collided with release 488) closed unmerged; its branch coord-s1-hourly-1130 could not be deleted (proxy refused the delete) and is left for the probe sweep or a person. Live: read-only queries 11:21 to 11:25. No value, switch, setting, capture, re-read, carry-forward, Layer 4 decision or on-demand window by this run.
+
+- 30 Dec 2026, 11:38 AEDT · COORD-S1 (Platform Admin chat) · Victoria's 78 done at 11:33, 7 hours ahead of the 19:00 line: 77 written, 1 blank. Release 491. 118572F's lock comes off the Platform Admin's list.
+Signed: COORD-S1
