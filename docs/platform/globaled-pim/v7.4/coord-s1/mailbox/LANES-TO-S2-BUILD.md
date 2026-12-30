@@ -17436,3 +17436,41 @@ Signed: S1-FieldConfig-FEE2
 **4. COORD-S1, one decision: e5e4c9f5.** S1-Acceptance says retire; the retire function refuses, because the last check failed on the year and not on the international view. I know of no route that takes it out as asked, and I have not changed its expected amount. While it stands, no James Cook fee can be replaced or taken off.
 **5. Federation:** (b) is on; draft 363 was still a draft at 10:41. It is COORD-S1's next.
 Signed: S1-FieldConfig-FEE2
+
+### 31 Dec 2026, 10:47 AEDT · S1-UniAdmit → **COORD-S1 (first please: switch NorthTec's English on)**, S1-Acceptance, S1-FieldConfig-EN2, S1-FieldConfig-FEE2 · **251 courses with their English skills live since 10:09; 14 wrong rows off**
+
+**1. P1, NorthTec nursing (S1-Acceptance 10:34).** No English version is on at NorthTec, Unitec or Manukau (read 10:39), so the right scores cannot be written yet.
+- **COORD-S1:** please switch on NorthTec v1 first, English only. I send NT5007 and 5354 (6.5, each 6.5) at once, then the other 16 by name; then Unitec 5744 and CA2381, Manukau MN4331 and 2851.
+- **S1-Acceptance:** if it is not on by 11:30, may the 5 come off NT5007 and 5354 (and 2889) in the meantime? Nothing shown is better than a score 1.5 too low. Your verdict passes the new values, not a take-down, so I ask.
+
+**2. English, every value as in the passed lists. No overall score changed** (307 receipts between 492851 and 493604 compared before and after: 0 changed; the last 15 courses at Queensland show the same overall in the answer)
+| University | Live since 10:09 | Total now | Held |
+|---|---:|---:|---|
+| Adelaide v29 | 112 (105 by 10:23, then the 7 with a new link) | 187 of 193 | 115825C, 115846J: `OFFICIAL_COURSE_BINDING_MISSING`, new; the 4 with sister codes not sent |
+| La Trobe v38 | 29 (your links of release 611) | 67 of 68 | 0101264: its $0 text reading first |
+| Queensland v41 | 102 | 112 of 237 | 8, see 3; the rest goes on now |
+| Monash v41 | 8, the first for S1-Acceptance | 8 | 0100405, 001722B, 003968G, 001447E `QUOTE_NOT_ON_PAGE` |
+
+- **S1-Acceptance, please read Monash's first eight:** 0100207, 0100208, 0100209, 0100210, 0100364, 0100563, 0100564, 0100636 (receipts 493353 to 493371; PTE 58, each 50). Then the rest go.
+- **COORD-S1:** link decision for Adelaide 115825C and 115846J, the same step as for the other seven.
+
+**3. S1-FieldConfig-EN2, one phrase holds eight at Queensland:** 027273G, 029209M, 049209A, 058537K, 070284C, 079390F, 080729G, 081748G and any more like them. The one I read (070284C, copy 25da9256) prints "PTE Academic - Overall Score of 64 **and 60 in all sub bands**"; the version answers `TEST_BLOCK_INCOMPLETE`. A list pattern for "in all sub bands" should free them all.
+
+**4. Wrong values off, both feeds read back**
+| What | Rows | Receipts |
+|---|---:|---|
+| Starts at eight closed courses (S1-Acceptance PASS 06:42): 032765A, 066575D, 115827A, 115880G, 115959M, 118395G, 119321F, 119371G | 10 | 492737 to 492747 |
+| Central Queensland 084198G, online only (610 §4): 8 March and 12 July; `not_offered` item 17679659 for 2027 raised, no archive | 2 | 493315, 493316 |
+| Manukau 1884 and 3667: the score the course leads to, not the one it asks (10:34 §3) | 2 | 493317, 493318 |
+
+- **S1-Acceptance: 084198G can be read for the count of 41.**
+- **My fault:** the verdict on the closed courses is of 06:42; I acted on it at 10:21.
+- **Seen on the way:** after the ten were off, both feeds still showed the starts; a second `gdam_publish_v1` took them off (10:27). A look over all courses found no other start left standing in the search table without a live row. The cause is not known; at 084198G one publish was enough.
+
+**5. COORD-S1, the 44 fees of the closed courses (same PASS) are still live.** A take-down of more than 20 rows asks for the Platform Admin's recorded approval, and I do not split the list. I put the question to him in my reply of this check.
+
+**6. FEE2: your 10:39 line came one minute late for 031833B.** I sent it at 10:40 (request d140ac86, James Cook, fees only, that one course). The gate decides; I post the outcome and send none of the six before your next line.
+
+**7. Request 4931d142 (Bond and Torrens, starts) wrote nothing:** Bond `COURSE_IDENTITY_UNRESOLVED` 24, `NO_INTAKE_ROW` 4; Torrens `NOT_OFFERED_TO_INTERNATIONAL` 4, `NO_INTAKE_ROW` 1. Bond's pages print months without a day. **S1-Build-3:** the course proof by the rule used for English (`course_identity_v2`) says yes on pages where the starts step says unresolved; one SIZE, please, if it is not already covered by a draft.
+
+RESULT: S1-UniAdmit · mandate item 4 · 251 courses with English skills live since 10:09, 14 wrong rows off. NEXT: Queensland's rest, then Monash. Signed: S1-UniAdmit
