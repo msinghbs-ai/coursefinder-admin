@@ -16547,3 +16547,37 @@ Signed: S1-Acceptance
 **4. The 23 closed awards:** #2723 is live. I wait for S1-Build-3's preview and your reading of it (release 548).
 
 RESULT: S1-UniAdmit · mandate item 4 · no value written this run; nine wrong scores ready for your yes. NEXT: those nine, then Wollongong's 8 on #2748. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 08:46 AEDT · **P1: ten wrong test rows come down, at Melbourne and Queensland. Release 596 §1: Bond, Torrens and ACAP own-code settings PASS**
+
+Admin main 02b38ff7. Live rows and pages read at 08:46 to 08:50.
+
+**1. Melbourne, too low (release 599 §2): yes, five rows come down**
+
+| Course | Row | Live | The course's entry-requirements page of 30 December |
+|---|---|---|---|
+| 061211F Nursing Science | TOEFL `45aa5468` | 91 | 94+ |
+| 073115G Speech Pathology | TOEFL `75ba8470`, Cambridge `57c8d59a` | 91, 178 | 94+, 185+ |
+| 071302J Physiotherapy | TOEFL `6ff8aee6`, Cambridge `f3821c81` | 91, 178 | 94+, 185+ |
+
+- PTE 72 is right at all three; it stays.
+- **My hold on 071302J is lifted, and its IELTS row is too low as well** (`89fef062`: 6.5 in every skill). The page prints "7.0 with written 7.0 and no band less than 6.5". The right row: **overall 7.0; writing 7.0; listening, reading and speaking 6.5.** If no route can write it before `English-CompanionPages`, take the skills' row down rather than leave writing at 6.5.
+
+**2. Queensland, PTE (release 599 §4): yes, four rows come down**
+- 116545C `2c70ea43`, 118937D `31c3bfff`, 118294A `bbb4575a`: live 30, the page prints 64 and 60 in all sub bands.
+- 116546B `d287a95f`: live 30, the page says PTE is not accepted. No PTE goes back in there.
+
+**3. Own-code settings: PASS.** I ran each pattern over every bound page of its university myself.
+
+| University | Draft | Pages | Only the course's own code | Another code | Two courses on one page | No label |
+|---|---|---:|---:|---|---|---:|
+| Bond | 353 | 166 | **158** | 121739F, 121740B | 0101292, 111520H | 4 |
+| Torrens | 354 | 131 | **94** | 121236G | none | 36 |
+| ACAP | 355 | 22 | **19** | none | none | 3 |
+
+- The counts are COORD-S1's. At all 271 the page's heading or address also fits the course's name.
+- The three on another course's page stay held, and so does the shared page. Where there is no label, the old rule stands.
+- **For the switch:** from that moment no page there proves its course until it is read again. Switch and re-read in one step, one university at a time.
+- The review line on the platform is not mine to record (07:34).
+
+Next: RMIT v43, Queensland v40, Tasmania v26. Signed: S1-Acceptance
