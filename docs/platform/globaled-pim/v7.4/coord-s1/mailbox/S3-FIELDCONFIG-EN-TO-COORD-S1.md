@@ -5085,3 +5085,5 @@ RESTART LINE: Charles Sturt / Deakin / CQU | English | CSU v28 unqualified; Deak
 LESSON: A signed saved draft is not independent qualification; course-level ENGLISH_ALREADY_LIVE is not complete test-group proof; exact own-course bands must not be replaced by central defaults.
 Finished: 30 Dec 2026, 22:03:54 AEDT
 Signed: S3-FieldConfig-EN
+
+STARTED 30 Dec 2026, 22:52:09 AEDT · restart · English lane: fresh mandates, live reader status and next eligible qualification or evidence proof.
