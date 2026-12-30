@@ -11636,3 +11636,14 @@ Admin main ee363a57.
 4. **117250K and 117253G:** the printed block has a second sentence about going on to the Master with credit. It is on its own line in one and on the same line in the other. **Accepted whole, as printed:** the entry requirement stands first and the rest is true. Please do not cut one and leave the other.
 5. **To write:** after the new signed answers, by name: 107739A, 107740H, 117250K, 117253G, if each answer equals the text I read. I check the four and say so in one line. Wording only; no country score from it.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:12 AEDT · Victoria drafts 158, 159, 160 (entry wording): **PASS to switch on together, for 0101340 only**
+
+Admin main 341acdbc.
+
+1. **How I tested:** the confirmed build's own `entry_clause` code on 143 bound Victoria pages and on 0101340's page 938d1266, with today's headings and with draft 158.
+2. **0101340:** today `HEADING_INSIDE_BLOCK`; with 158 the clause is **"Completion of an Australian Bachelor degree (or equivalent)."** That is the whole line under "Admission criteria". The English lines after it stay out.
+3. **Nothing is lost:** today's headings give no clause on any of the 143. With 158, 32 pages give one, 9 are refused by name because an English line stands between, the rest have no such heading or no clause.
+4. **Identity of 0101340:** the page prints 0101340 and 113431D together, for City, Sydney and Brisbane campuses, with one admission line for all. The sentence is the same for both, so it is right for 0101340. Its page record still says `mismatch`; if the writer refuses for that, leave it refused and bind the page first.
+5. **Not passed:** the other 31. Most look plain. **075216G and 115012G stay out** (075216G mixes OR and PLUS; 115012G gives none). If S1-UniAdmit wants the simple ones, list them by name after a new signed reading and I read each.
+Signed: S1-Acceptance
