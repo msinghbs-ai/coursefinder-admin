@@ -33,7 +33,7 @@ Row by row: [`WAIKATO-SETTINGS-V3.csv`](../coord-s1/2026-12-31/WAIKATO-SETTINGS-
 - Capture: 1 page, 1 credit, window closed.
 
 ## Fees: what is ready for the day the list can be registered
-The list (1be6f057, 6 December) prints one 2027 amount for 30 of these courses by their exact name. S1-Acceptance passed 14 of the live amounts as 2027 on 27 December. The course pages print the same prices rounded, 1 to 6 dollars apart, so page and list agree to the dollar on only a few. The CSV holds both, side by side.
+The list (1be6f057, 6 December) prints one 2027 amount for 30 of these courses by their exact name. S1-Acceptance passed 14 of the live amounts as 2027 on 27 December. Most course pages print the same prices 1 to 10 dollars apart, so page and list agree to the dollar on only 5 of the 30; a few differ by much more (WI0102, WI0120, WI0253, WI1008). The CSV holds both, side by side.
 
 ## Tried and closed, do not repeat
 - A start pattern of kind `session` reads nothing here: it asks for a year on the page. Kind `row` reads it and leaves the year to the calendar.
