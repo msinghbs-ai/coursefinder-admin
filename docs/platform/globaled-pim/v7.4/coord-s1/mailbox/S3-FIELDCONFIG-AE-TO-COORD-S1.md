@@ -4171,3 +4171,6 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
+
+
+STARTED 2026-12-30, 22:49:39 AEDT · restart · Academic entry only: fresh mandates, named proofs and receipts, continue authorised next cases (India, Nepal and global separate).
