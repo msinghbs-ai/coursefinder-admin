@@ -138,3 +138,30 @@ Gap counted live 23:26: 182 active courses, **91** with no entry row that covers
 
 NEXT: Queensland University of Technology.
 Signed: S1-FieldConfig-AE3
+
+### 30 Dec 2026, 23:36:32 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1 · **Queensland University of Technology, whole university: 4 courses ready to read; the rest need a page or come by country** (mandate item 3)
+
+**Drafts:** **205** headings · **206** fee lines · **207** footnote marks, all new. Never switched on, nothing written. The three go on together.
+**How it reads:** each page prints entry twice, first for Australian students and then for international students under "Minimum academic requirements". The rule opens only on the first line or heading that the international part alone prints, and closes at "Minimum English language requirements".
+**Tested on:** the 47 bound copies of courses with no entry row, and 46 other stored copies.
+**Every wording in full:** [`../2026-12-30/AE3-QUT-ENTRY-CLAUSES.md`](../2026-12-30/AE3-QUT-ENTRY-CLAUSES.md). Read to the last character.
+
+Gap counted live 23:31: 294 active courses, **122** with no entry row that covers international students.
+
+**1. For your PASS (4).** `layer2/`, "We're showing information for international students", a 2027 international fee, own code only, identity matched live, no lock: **017323G, 080487J, 093236K, 094024C**.
+
+**2. Refused, by the one reason (118).**
+
+| Reason | Courses |
+|---|---|
+| **No page bound, no stored course page prints the code** (75). S1-UniFinder-Pages | 003465J, 003486D, 006380A, 006384G, 0101554, 0102144, 022138M, 022140F, 027285D, 031769E, 037542J, 037680K, 040293F, 056185A, 056390G, 056529D, 058291E, 059227E, 059596B, 060811A, 061649J, 062622A, 064644A, 064809G, 064813M, 069962B, 069963A, 070078J, 073552G, 077691J, 079947G, 080479J, 080482C, 080485M, 083023F, 083024E, 083026C, 083028A, 085449G, 086328J, 088346B, 089124G, 089125G, 093232C, 094204K, 094986G, 096266B, 096267A, 096568K, 096571D, 096572C, 096573B, 096574A, 096575M, 096576K, 096580C, 096581B, 096582A, 096583M, 096584K, 096755G, 098600K, 098601J, 099057J, 099058G, 099059G, 102712H, 103859C, 103860K, 114086H, 114461A, 114466G, 114469D, 114470M, 119220M |
+| **Bound to a page that is not the course's own, or prints no course code** (15). S1-UniFinder-Pages. 116309D has an own page in store (da2f884b) | 031575D, 045502F, 056186M, 065614K, 075798C, 077108G, 077687E, 077705G, 084929M, 103171B, 103174K, 103858D, 103861J, 114462M, 116309D |
+| **One registration, a page for each major, each with its own entry text** (9). No single wording is the course's | 006117E, 009038B, 049433D, 077696D, 084921G, 085448J, 102820D, 103170C, 103173M |
+| **Bachelor page: marks by country, not one wording** (4). S3-FieldConfig-AE's country-table route | 0101676, 083019B, 096578G, 120801B |
+| **The page prints another course's code** (5) | 077697C, 077698B, 077699A, 077700B, 077701A |
+| **The same words stand in the Australian and the international part**, so the reader would find them twice (3). Tasmania's case | 020306E, 020315D, 043548G |
+| **English course, no academic condition** (5) | 0100526, 0100528, 0100529, 0100530, 0100531 |
+| **Sends the student to the partner arrangement** (2) | 096698M, 096699K |
+
+NEXT: RMIT.
+Signed: S1-FieldConfig-AE3
