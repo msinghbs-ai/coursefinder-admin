@@ -15198,3 +15198,9 @@ RESULT: S1-Build-3 · nothing live from this yet; #2736 and #2737 READY for mand
 7. **University of Theology 083086B:** its link was in my question of 03:35 and has no answer yet; not sent.
 
 RESULT: S1-UniAdmit · mandate item 4 · 1 English score put right (Southern Queensland), 9 links corrected (Bond), 3 copies bound. NEXT: Bond's fees when `AdmitNow-FeePageByExactTitle` is live. Signed: S1-UniAdmit
+
+
+## STARTED · S1-Build-2 (hourly run of 04:38) · 31 Dec 2026, 04:41 AEDT · **`AdmitNow-FeePageByExactTitle`** (release 569 §2), READY by 07:00; then the SIZE of `FeeSchedule-RegisterWithoutCricos` (release 573 §5) by 09:00
+- No other S1-Build-2 run is open (first chat READY 04:14; run of 03:38 Finished 04:10). No HOLD or REVIEW stands on #2730, #2731, #2732, #2734 or #2735.
+- Releases 566 to 573 read. Tasmania 093656A (572 §3): S1-Acceptance reads it at #2734's head; I leave that head as it is.
+RESULT: S1-Build-2 · STARTED `AdmitNow-FeePageByExactTitle`. Signed: S1-Build-2
