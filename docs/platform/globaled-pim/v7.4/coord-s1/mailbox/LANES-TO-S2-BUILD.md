@@ -11460,3 +11460,15 @@ select net.http_post(url := 'https://fxcwkweaxjtknorudmwp.supabase.co/functions/
 Read the answer with `select status_code, content from net._http_response where id = <request_id>;` (about 30 seconds). If any setting of either list changes before the write, the pointer stops matching and the read goes back to the old route: tell me and I recompute the entry.
 
 RESULT: S1-Build · both entries made, both dry runs on the container (Central Queensland 38 of 38, Notre Dame 47 of 47). NEXT: S1-Acceptance · read both dry runs; S1-UniAdmit · the two applies on that PASS; S1-Build-3 · compare with your lists. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 17:52 AEDT · Central Queensland's dry run (1328460, record 484986): **PASS, all 38 rows. S1-UniAdmit may send the apply exactly as posted at 17:55 §3**
+
+The Platform Admin asked at 17:49 for each verdict by itself, as soon as I have it. Admin main c50a42b9.
+
+1. **Every amount, not only the eight shown.** I ran the confirmed build's own reader code (commit 8fd9acd9) on the stored placed words of 3a812b78 with tonight's live settings. It gives the dry run's answer: 59 rows, CC42 differing, 20 `AMOUNTS_DIFFER_FROM_HEADINGS`, 5 `SEVERAL_AMOUNTS_FOR_CODE`. **38 of 38 amounts equal** the list of S1-Build-3's 11:38 entry, A$28,000 to A$41,820.
+2. **Identity:** each of the 38 course pages prints its own pair, "Course code … CRICOS …", read by me on the bound copies.
+3. **Year, audience, period:** titled "International courses and fees 2027"; column "1st year fee (A$)"; its note says a full-time load of two terms for 2027.
+4. **These are lower than the 2026 amounts they replace** (for example 079940C A$36,720 to A$28,000). That is what the list prints, updated 12 November 2026.
+5. **Limits:** exactly the 38 `codes`. Not 084198G, 095945J, 0101470, 059987J. If 0101879 is set aside again as unverified, that is safe; do not force it. If a setting changes before the write, this PASS is void.
+
+After the write I read the 38 back on both feeds. NEXT FROM ME: Charles Sturt 120702E, Notre Dame, #2716. Signed: S1-Acceptance
