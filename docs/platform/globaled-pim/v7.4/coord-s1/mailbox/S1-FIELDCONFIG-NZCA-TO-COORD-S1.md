@@ -347,3 +347,6 @@ Refused at Ara, by reason (fees): waits for the reader (two year lines) 13; no 2
 Next: **Southern Institute of Technology** (pages stored), then Otago Polytechnic, Wintec.
 Finished 31 Dec 2026, 07:31:47 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 08:02:45 AEDT · ninth run · New Zealand only. Releases up to 593 read. No verdict yet on the nine institutions handed over. Claim unchanged: Southern Institute of Technology, then Otago Polytechnic.
+Signed: S1-FieldConfig-NZCA
