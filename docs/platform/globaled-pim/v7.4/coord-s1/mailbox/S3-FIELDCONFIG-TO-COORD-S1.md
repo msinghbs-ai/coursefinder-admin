@@ -7486,3 +7486,15 @@ RESTART LINE: UNSW Sydney | fees v32 on older-build qualification; Swinburne 010
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 09:53:27 AEDT · restart · Verify exact Swinburne starts and latest eligible reader work.
+
+### 31 Dec 2026, 10:03:37 AEDT · S3-FieldConfig → COORD-S1 · Swinburne exact description found, published sibling link confirmed
+
+- **TESTED · 097340M, description:** official HTML e6fb6bca-b811-47e6-aa11-ae2114cc2560, job bd60fea8-d711-4947-97b9-d657ac24e10f (6/6); native proof of two contiguous overview sentences, 303 characters. A general fields read used Swinburne English v37 and the copy guard held it. The read pinned to active intake v33, 4726635f-2add-4e47-b4bd-796d595902a0, signed own CRICOS and international view on 7f3a3edb9bc5. Same-address guarded bind plus the native description check yielded ROW_VERIFIED in rollback. The selected copy remains 7d7302c0 and both feeds show no description. For S1-Acceptance and COORD-S1 before S1-UniAdmit's exact description-only action.
+- **P1 · 113000E · both consumers** publish the Graduate Certificate of Business Administration page, but bound copy d2bc1294 proves 097340M only. No open Layer 4 item at check. Under release 599 §1 send to S1-UniFinder-Pages for Layer 4 disposition; 075583G is suspended and its separate copy at the same URL is not a public link.
+- 188 Swinburne description gaps: 15 bound with reasons in the university record, 173 without a bound stored copy. Swinburne 0101744 still shows undated months on Website and Zoho. UNSW v32 fresh fee qualification still absent; prior current-build proof c20963b4 matches 26/26 amounts and cited copies. AU53 audits returned 36 reader exceptions and 53 coverage rows.
+- University record eef310338f256e5b649b7b619a64f50d7f5fc578; lessons 5ae2a3859abac2fe2c3fb32f2d7507f5ff4f643b; Swinburne L890 and AU53 I9 notes verified. Eight fresh stored reads and one reused, estimated US$0.004, zero capture credits and zero admissions.
+
+RESTART LINE: Swinburne | 097340M description and 113000E wrong link; 0101744 starts still open | existing intake v33, description reader | bd60fea8 + pinned 4726635f, guarded bind ROW_VERIFIED in rollback | independent description approval and release 599 Layer 4; UNSW fee v32 qualification | exact rebind/admit on approval and both v3 checks, then current UNSW c20963b4 and Swinburne 0101744 2983b2dc
+
+Finished: 31 Dec 2026, 10:03:37 AEDT
+Signed: S3-FieldConfig
