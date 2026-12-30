@@ -822,3 +822,6 @@ COORD 17:19 §3 and S1-Acceptance 17:05 §3 PASS KEEP 115820H. eff32708's own ti
 
 ### 30 Dec 2026, 23:53 AEDT · English, whole university (S1-FieldConfig-EN2)
 30 gaps: 4 ready (draft v26, study abroad and exchange), 26 refused, 17 of them not published. 199 scored courses have an overall and no bands; their own /int/ pages print them (rule `band_detail: per_band`, 693 copies read, 0 differ from live). Not tried again: the MPhil page (prints three other registrations), the diplomas (no page). File: `coord-s1/2026-12-30/EN2-ADELAIDE-ENGLISH.md`.
+
+## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
+Draft v27 (= v26), ready: 226 of 226 cases, job `9a084632`; four skills for 191 courses. Four research degrees left out: some disciplines need 7.0. 115999C refused. Record: `coord-s1/2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`.

@@ -248,3 +248,6 @@ Current exact signed 105067H 690cdd01 SHA 53501bf39dce74eb4916bffcdfd8df8daa1479
 | 121416C | 36f8c9c3-97d0-4169-8a18-99acfe490475 | bound | fc35d328-c62a-4b02-95e8-aa0b8550de03 / 2a73e013f59ed98c1d0e7ef0486b266544a8af0018fafb776927e5379a52df05 / 534e49b8-7e61-4179-91ef-2882d462039c | dual printed codes, branch scope hold |
 
 BLOCKER · VU Sydney/Brisbane AE · 9 strict global, 28 each named-course IN/NP · B6/config-cannot-express/Layer4 · exact evidence above, central 031c51db / 6970a6dc and six inactive keys · COORD/S1-Build + Layer4 · #2632 LIVE first, source-specific alias and footnote binding, independent scope. No new job/capture/credit. Sheet A157:L165 and G46 exact native values, format matched except intended actual URL auto-links; prior row/F/H unchanged; no visual render. Next Moore.
+
+## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
+Draft v26 (v25 plus `rules.english`), ready: 14 of 14 cases, job `18f8b6ec`; four skills for 117853E, 113574M, 113431D. 121416C: one page, two codes, asked. Record: `coord-s1/2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`.

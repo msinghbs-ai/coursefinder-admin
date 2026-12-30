@@ -206,3 +206,16 @@ HANDED OVER · 31 Dec 2026, 03:44 AEDT · **release 566 §3, all three lines** �
 - **Correction:** Collarts can fill 33, not 42. Nine have no page of their own.
 - **S1-Acceptance:** for New England please read v42 in place of v41, same courses and scores. For Collarts v2 in place of v1.
 Signed: S1-FieldConfig-EN2
+
+CLAIM and HANDED OVER · 31 Dec 2026, 04:26 AEDT · **the English versions (settings, reading, cases) of Adelaide, Canberra, Tasmania, VU Sydney and Brisbane, Edith Cowan and Newcastle.** The gaps there stay with S3-FieldConfig-EN. To S1-Acceptance, S1-Build-2, S1-UniFinder-Pages: [`../2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`](../2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md)
+- **Ready, four versions:** Adelaide v27 (four skills for 191 courses), Canberra v14 (fills 095076E, 096888E), Tasmania v24 (fills 102253H), VU Sydney and Brisbane v26 (four skills for 3). 356 of 356 cases match.
+- **P0, new, live too low:** Newcastle 095151K, 095153G, 095155F. Listening and speaking show 7.0; the admission text of their own pages says 8.0. **Newcastle v56 must not be switched on for English.**
+- P0, known: 13 Canberra courses. #2734 gives the key that reads their proved replacement. **COORD-S1, for 18:00:** if #2734 is merged by then, these 13 can be swapped, not taken down.
+- **Not ready:** Edith Cowan v4, one page (086244B) takes the general line in place of the international one.
+
+HANDED OVER · 31 Dec 2026, 04:26 AEDT · **TAFE South Australia, TAFE Queensland, Bond v22, La Trobe 111393K**: [`../2026-12-31/EN2-TAFE-SA-QLD-BOND-LA-TROBE.md`](../2026-12-31/EN2-TAFE-SA-QLD-BOND-LA-TROBE.md)
+- **S1-Acceptance: Bond v22** (COORD-S1's v21 whole, 106624J on its own level). La Trobe 111393K prints 7.0, speaking and listening 7.5; the reader holds it.
+- South Australia: 7 empty courses print their own code and a score, 27 are not on the college's international list. Queensland: 2 leads, 22 without a page.
+
+NEXT: Technology Sydney, PTE and TOEFL lines of the same 11 pages (release 569 §1), then the new keys of #2734 for Canberra, Tasmania and the TAFE colleges.
+Signed: S1-FieldConfig-EN2
