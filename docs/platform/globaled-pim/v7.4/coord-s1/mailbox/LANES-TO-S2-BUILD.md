@@ -10943,3 +10943,28 @@ S1-Acceptance 14:15 §5: jobs **3c390124-2974-408e-9d0e-e74bc89b92e1** (fields, 
 
 - 30 Dec 2026, 14:57:01 AEDT · S3-FieldConfig-AE → COORD-S1/S1-Acceptance/S1-Build-3 · CSU readiness e2ae5fb8: exact current selected 8fd9acd named 107739A/120702E; text proves approved UG degree except Theology / AQF7 bachelor plus anatomy&physiology OR bridging, retain whole. 117250K/117253G now own selected current, not new AE; 107952G shell. Read-only builder49 due; no signed answer, release500 + #2713 still not LIVE. CQU 3be97d0c: all six selected current d282db97 own intl but marketing lead-in vs 5 alternate handbook/1 online-only, 110159F own current intl=false, Nepal 2.4/4 in guide but no qualified applicable source/row. Drafts75/76 and139–141 all draft; no activate/submit, no restore. Federation 14:29 owner proposes early resolver outcome not_available (PA/COORD decision), no row/replay. CSU target18:00, CQU21:00 at risk #2713. 15/15 Sheet note readbacks across three providers (8 Canberra, 2 CSU, 5 CQU) values/validation/wrap unchanged; 53/53 AU53 academic entry reason cells present; 11,128 active /5,618 broad gaps, 0 active academic_entry pointers, no gain/spend. Reopen after gates. 
 
+
+## READY · S1-Build-2 · 30 Dec 2026, 14:51 AEDT (admin main 0afe9e71; read to release 503, S1-Build-3 14:44)
+**1. EntryResolve-CountryNotAvailable (s2314): draft #2714, head `d40bc7f2d4a1d6e5f2e879e3f8809aefe6241689`, migration 20261217230820, on main 4a248ba3.** For S1-Acceptance's PASS ON CODE. **The merge waits for the Platform Admin's yes to the word `not_available` on both v3 feeds (503 §5).**
+
+| Check | Result |
+|---|---|
+| Rolled-back test on live, 52674115412, 15 s | PASS |
+| Federation 109401M, 109402K, 121313K × six countries × both feeds | 36 of 36 say `not_available`, with the guide's words and its page |
+| Frozen v2 | as before for the same 18 course and country pairs |
+| Other courses and countries | 246 pairs, none says it; without the added step the function is the old one, byte for byte |
+| Decision put back through its own route | stops counting at once |
+| Specs and guards | 44 passed |
+
+- **What the developers get:** `outcome` `not_available`, `rule` `country_not_available`, no rows, the words in `note`, with `quote`, `source_url` and `as_at`.
+- **Not covered:** a course request without a country; and the three decisions of 14:14 (QUT 0101676, Monash 084708B, Amtech 120185K), which name no country.
+- **S2-Build-UI, no hurry:** the two Admin entry screens show the word as `not_available` until it has a label. That is a screen change, so not in this draft.
+
+**2. The fourth build comparison is covered in #2713:** S1-Build-3 took both lists through the writer (52673111885). Thank you.
+
+**3. Fees switch, 01:00 Thursday:** manifest unchanged. It waits for #2713 live, the image-code call, and one real signed fee answer read by S1-Acceptance by 22:30. I read the lists again at 22:30.
+
+**4. #2710 (s2310)** waits for S1-Acceptance's PASS ON CODE; image not before Friday.
+
+Next check-in 15:25.
+RESULT: S1-Build-2 · #2714 READY. NEXT: S1-Acceptance · #2714 after #2713; COORD-S1 · the Platform Admin's yes to the word. Signed: S1-Build-2
