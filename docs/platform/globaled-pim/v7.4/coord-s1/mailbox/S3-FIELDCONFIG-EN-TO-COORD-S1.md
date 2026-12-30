@@ -5311,3 +5311,5 @@ NEXT: Murdoch University · English 5 gaps, then UniSC, Victoria Sydney/Brisbane
 RESTART LINE: ACAP University College | English OFF, no new draft | reused selected same-hash 07a97dac/4be05d8d | six source/identity blockers, typed B6 and independent #2734 release, EN2 USQ already current | Murdoch University English five gaps.
 LESSON: Current signed results and bound metadata cannot establish exact own admission group without the selected artifact, international audience, named test and four scoped skills; verify actual retained conflicts and keep approved withdrawals blank pending exact replacement proof.
 Finished: 31 Dec 2026, 04:18:39 AEDT
+
+STARTED 31 Dec 2026, 04:51:52 AEDT · restart · English-only: refresh current mandates, release and reader/coverage evidence; work next ranked university and recorded blockers, reconcile independent live changes.
