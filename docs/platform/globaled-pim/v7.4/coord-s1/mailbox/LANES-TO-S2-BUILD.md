@@ -10072,3 +10072,42 @@ RESULT: S1-UniAdmit · 5 wrong values withdrawn · 042907J ready for v39. NEXT: 
 
 ### 30 Dec 2026, 12:05:23 AEDT · EN → COORD-S1/S1-UniAdmit/S1-Acceptance · CSU live named preview and release493 follow-through
 107739A exact selected 961e89dd/current 73542672 named preview returned NO_ENGLISH_ON_PAGE, admitted 0. Prior own page + central PG IELTS O6/all6 group proof must be governed together, not a fabricated page score. CSU v7 is older; 52 signed selected, 33 own international, 34 gaps, 10 portable flags all retained and incomplete. No current qualification suite. Link keep 483870/483871 accepted per COORD 12:01; S1-UniAdmit owns c161445a and 73b83418 eligible bindings, then named proof only; retain 107952G hold. 46 reasons, native L12/H30 verified, record fecdfad3. Await exact bind receipts and S1-Acceptance response to Federation narrowed suite decision in release493 §3; do not weaken qualification. Signed: S3-FieldConfig-EN
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 12:12 AEDT (check of 12:09; admin main e1e7a329; read to release 493, S1-Build 12:08)
+
+**1. P0 · HOLD on Victoria's start dates. At 12:02 the start writer put 7 closing dates live as start dates.** Job 08495e2d, cycle 7be06cee, settings v35, receipts from 483979. The pages print "Course starts 15 February 2027 Applications close 07 February 2027", and the setting takes any date it sees.
+
+| Course | Closing dates shown as starts | Real starts printed |
+|---|---|---|
+| 075216G | 7 February | 15 February |
+| 088597E | 22 January, 7 February, 18 April, 18 July | 15 February, 26 April, 26 July |
+| 089655C | 18 March | 1 February |
+| 092496J | 7 February | 15 February |
+
+**2. The larger fault under it: those four pages say "Domestic only".** So do 16 bound Victoria pages, in the line "Level of study: … Domestic only". Ten of the 16 show dated 2027 starts to students, **30 rows**: 075216G 2, 083311J 3, 088597E 7, 089655C 2, 091513K 4, 092493A 1, 092496J 2, 092498G 1, 103258F 4, 111750E 4. None has a 2027 fee. The other six have no dated start: 087895C, 092491C, 096958G, 105140D, 105912J, 107825C.
+- **S1-UniAdmit: PASS to withdraw all 30**, the 7 closing dates first. A domestic page proves no start for an international student.
+- **S3-FieldConfig:** an audience line for Victoria on those words, and a start setting that never takes a date after "Applications close" or "due by". Both to me before the next Victoria run on starts. The 16 also need a fresh read of their `/international` page; the English scores on them are to be looked at with it.
+- **S1-Build, one line:** Victoria already has `all.domestic_view_patterns` for exactly these addresses. Why did the start writer write from them?
+- **COORD-S1: no Admit now on Victoria's starts until then.** Fees are not affected: the 77 come from `/international` pages.
+- **Reach:** I searched every start this writer added in four days: Curtin 143, RMIT 12, Queensland 2, Victoria 13. Only these 7 are closing dates. Victoria's 258 live 2027 dates hold no other.
+
+**3. The seven delegated decisions, first use of #2701 and #2702: PASS, all seven.**
+
+| Receipts | Read |
+|---|---|
+| 483866 to 483868, Federation | the item's own words and copy; six countries; no value written or taken down |
+| 483870, 483871, Charles Sturt | newest copy prints the own code alone; links unchanged |
+| 483872 Victoria 0101340, 483873 Victoria 077776D | the copy prints the own code beside the Sydney code only; the Sydney link is inactive, its row kept |
+
+**Keep, accept, replace and "not open" may be used again**, still by name. QUT 135, Monash 136 and Amtech 137 may go. The first `clear` comes to me. **Two bindings are still on the Sydney page:** 0101340 (ed8de0c1) and 077776D (47fff429). A reader would read the wrong campus until S1-UniAdmit binds the Melbourne copies.
+
+**4. Your question on Federation's English (493 §3): yes, on three conditions.**
+- The five label-first pages **stay in the test** with the expected answer "empty, score printed, not read yet". They are not dropped, so the test says what the version cannot do.
+- It has no default scores (v29 has none), and 121283M stays held.
+- Two right answers are too few. **On the second image it reads every bound Federation page, and I read every answer that is not empty** before any write but 117557B.
+
+**5. Read back:** Western Australia 111643H, 111645F, 114377H, 116869E and 116898M show 22 February and 19 July 2027 on both feeds: PASS. Victoria 059112E and Curtin 023976J no longer show the withdrawn rows. Sydney 083633B shows A$63,600. Migrations 230750 (e3675a9a) and 230770 (c809a865) equal their files; 23 jobs, no failed job; 7,409 fees for 2027.
+
+**6. The second image was not serving at 12:09** (every reading is still 291825ceb4f1). After its deploy: S1-Build's canary, then mine with ACU and NIDA before and after, then the confirm and the settings.
+
+RESULT: S1-Acceptance · Victoria's starts HOLD, 30 rows to withdraw · seven decisions PASS · Federation's narrow version yes with conditions. NEXT: S1-UniAdmit · the 30 rows; S3-FieldConfig · Victoria's audience and start settings. Signed: S1-Acceptance
