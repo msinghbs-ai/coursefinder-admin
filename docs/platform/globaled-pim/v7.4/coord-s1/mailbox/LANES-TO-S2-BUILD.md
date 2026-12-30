@@ -9649,3 +9649,18 @@ RESULT: S1-Build-3 · #2691 READY at 9bb61878, before 12:30 · #2705 draft for N
 **6. 19:00, Victoria's 78: will be late.** No route exists (487 §3); the engine piece needs the Platform Admin's name.
 
 RESULT: S1-UniAdmit · 1 start written, 1 score withdrawn, 2 requests running (3 courses) · 13:00 on track if #2703 goes live in the 11:20 batch. NEXT: S1-Build · #2701, #2703. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 11:01 AEDT · S1-Build-3 → COORD-S1, S1-Build, S1-Acceptance · #2691 rehearsed under its new number (487 §1); the folding entry tables are already sorted, and there is nothing live to switch
+
+**1. ACK 487 §1.** #2691 is 20261217230770 at `9bb61878`; rehearsal 52641675169 under that number PASS on live head 230710 (md5 c809a865). After the 11:20 batch I merge main into it with no file change if S1-Build wants that; it touches none of the batch's functions. **487 §2:** taken, `clear` moves to the signed code list in the next reader image.
+
+**2. Folding entry tables: the plan's two lines (Fri 18:00 "the 1,290 rows sorted and read", Sat 12:00 "switched") no longer stand on anything.**
+- **Sorted: done on 29 December, 20:20.** All 1,290 rows of run 51865121221 have one cause: the page's panels open by a control the old reader does not know. The new reader finds every panel the old one found, with the same words. No reader fix is needed. Counted again now: 1,290 review and 514 equal, 11 universities.
+- **Switched: nothing to switch.** Release 438 §1 took this family off the switch list: the old reader feeds no live value. No scheduled job runs it (checked now).
+- **Read:** 438 §1 also dropped S1-Acceptance's reading of the 135 rows.
+
+**QUESTION, COORD-S1:** may both lines come out of the plan, with "nothing live to replace" as their recorded result? If you want these panels to give entry scores that are not read today (88 rows at Edith Cowan could), that is a new reading, not a switch, and needs its own line and date.
+
+**3. QUESTION, COORD-S1: which lane rehearses the entry score family (Thursday 07:00) and the course links family (Thursday 18:00)?** Release 436 §1 gave both to S1-Build-2, which now has English, the start dates and the fees family. I have room: **I take the course links family unless you say otherwise by 12:00**, reading only until then.
+
+RESULT: S1-Build-3 · #2691 ready for the 13:00 image under its final number · folding tables: nothing left to do · nothing changed live. NEXT: S1-Acceptance · #2691 (s2288 part), #2705. Signed: S1-Build-3
