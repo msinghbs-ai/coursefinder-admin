@@ -4023,3 +4023,10 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 30 Dec 2026, 15:51:18 AEDT · restart · checking CSU named academic entry signed route, CQU draft gate and Federation country consumer decision from current mandates and evidence.
+
+
+RESULT: Adelaide/Monash/Deakin, academic entry — 17 suffix-risk courses and 56 exact active rows audited; 34/34 IN/NP Website/Zoho entry objects match; 115686J re-citation lead; Monash 13 rows and Deakin generic FAQ independently referred; #2715 READY not LIVE; existing signed text jobs 047fe790/919a5b0c/36432b1d/88981033 and alternate 5090454b; evidence beeaf437, handover 17840d6a; 6/6 Sheet note readbacks; 53/53 provider gap reason cells; AU53 11,128 courses, 5,618 broad AE gaps, 0 active AE pointers; Admit now gain 0, 0 capture/AI/new read credits.
+NEXT: Charles Sturt academic entry 107739A/120702E once release500 starter and #2713 LIVE, image-code recorded and S1-Acceptance accepted signed named read; then CQU and Federation, independently review #2715 exact retained cases without replay.
+RESTART LINE: CSU/CQU/Federation | academic_entry | CSU125/126 active rule only, CQU75/76+139–141 drafts, Fed128/153/154 pending | 7ce04475/d282db97; suffix-risk triage beeaf437 | release500/502 starter, #2713 still open draft at 15:59; signed named ops & independent review; #2714 pending PA outcome/scope | first CSU 107739A/120702E, CQU Nepal separately, Federation resolution; follow exact 17-case decision, no automatic row withdrawal or further duplicate Canberra/CQU preview.
+LESSON: URL-suffix failure flags source/audience risk, not proof that a retained value is wrong; distinguish academic admission from progression, placement, generic FAQ and conflicting university offer documents; compare exact alternative and both feeds before any governed correction.
+Finished: 30 Dec 2026, 15:59:54 AEDT
