@@ -7024,3 +7024,5 @@ STARTED 30 Dec 2026, 17:49:09 AEDT · restart · Check ACU exact-date decisions,
 NEXT: Verify Curtin’s exact link decision and the Melbourne clear. Continue the remaining Curtin link keys and check the named fee-list results after S1-Build posts.
 
 RESTART LINE: Curtin / Melbourne / Victoria / Australian Catholic | official-link identity, named starts and fees | Curtin existing mapping; ACU v48 draft/v44 active | Curtin 39840815 / 02700a16 / 152aeb3e; Victoria 484975–484984; Melbourne 3e5d76de | COORD-S1 exact Curtin rebind and Melbourne clear; Victoria 118572F fee route; ACU acceptance | verify exact receipts, check S1-Build fee-list dry runs under release 511, continue stored Curtin key search
+
+STARTED 30 Dec 2026, 18:27:10 AEDT · restart · Verify the named ACU and Melbourne outcomes and the live fee gates.
