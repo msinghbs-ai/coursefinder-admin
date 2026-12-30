@@ -1572,3 +1572,16 @@ Read back the second reader, `8fd9acd95189`, confirmed 12:56 AEDT. RMIT remains 
 The new confirmed reader read the one existing RMIT onshore PDF, evidence `aa83815e-3ce5-4a18-916f-bc417d9e2d7b`, in fenced `pdf_tables` job `14079139-990c-40cd-954f-3a6f9957884d`, SHA-256 `e5cdca8270fdd212b66c794f969b4600cec56193496c0ec69b53a0cfced951e9`. The PDF has 10 pages. On physical page 4 the signed placed text repeats BP366 as both program and plan, then Bachelor of Digital Design. On the same printed row, A$48,000 lies in the 638–689.9 annual-column band (amount y=666.8), and A$500 lies in the separate 689.9–739.8 per-credit-point band (amount y=716.7). The annual band prints 2027, International Onshore, indicative annual tuition and fee. This is signed placement evidence, not a typed schedule dry-run or a canonical fee. Exact registration `00122a_2027_2b4879626b35` remains held. It still needs the governed named-column dry-run receipt and the comparison/activation process in release 494 §3. No registration switched on, and no value written. No Firecrawl or AI credits; reader estimate US$0.0005.
 
 [Second-reader hold review](../coord-s1/2026-12-30/S3-FIELDCONFIG-2-SECOND-READER-HOLDS.md) reconciled 21 remaining settings and verified all 122 named intake cases. Western Sydney stays with COORD-S1 under FC-40, with 52 evidence pairs retained.
+
+## 30 Dec 2026, 14:37 AEDT cycle · BP366 course-page identity and fee hold
+
+Live reader `8fd9acd95189`, database head `20261217230780`. RMIT fee v36 and intake v38 remain runnable with `read.skip_filled` off. The governed `svc_ondemand_submit_v1` fee v36 job `873edb6d-e08a-4621-b5ba-bded0c66be8f` completed two fenced reads on existing copies for active course 120992A (Bachelor of Digital Design, BP366).
+
+| Stored source | Evidence | SHA-256 | Signed result |
+|---|---|---|---|
+| Official BP366 course parent | `5b828d10-3d63-4834-8ef9-5af17a71cbf8` | `f71d7ff2232c4e868a989340e1458a2d08cce72e61950d0ceaf0bb620a8f27a6` | Exact 120992A, international, fee held as `no_page_year` |
+| Bound BP366AUSCY plan | `7efa9824-997b-47a7-a068-878431ba88f4` | `d85c9af50b7e5c3627f64baa1b9cf6910cd88642f8e39394fd6eb4e03d207776` | Exact 120992A, international, fee held as `no_page_year` |
+
+The official parent passes the course identity check but the same-page gate separates it from the bound plan. Keep the bound plan and existing PDF source. The PDF signed in the preceding cycle prints BP366 as program and plan. The row carries no printed CRICOS, so the current `registry` row lookup cannot tie it to the course by CRICOS. Registration `00122a_2027_2b4879626b35` remains held with just 120992A in scope, no pinned amount header and no eligible dry-run receipt. The next governed step under release 494 §3 is the named annual-column dry run with the printed BP366 identity tied to the bound course. Compare the annual A$48,000 against the adjacent A$500 per credit point before switch-on. The positive PDF evidence keeps the fee open.
+
+The three RMIT links 074927G, 103225D and 119171D continue to await Layer 4 review. §4 held checks 0 → 0, §4b new receipts 0, course gain 0. Two stored pages read, zero capture or AI credits, estimated reader compute US$0.0010. Western Sydney remains with COORD-S1 under FC-40, with all 52 evidence pairs preserved.
