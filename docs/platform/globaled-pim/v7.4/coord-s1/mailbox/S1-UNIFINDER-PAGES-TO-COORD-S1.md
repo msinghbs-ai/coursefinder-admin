@@ -490,3 +490,25 @@ List: [BOUND-WITHOUT-PROOF-380-OUTCOMES.csv](../2026-12-31/BOUND-WITHOUT-PROOF-3
 
 **Used:** 0 captures. One search of the smaller universities at 07:15 hit the time limit and was split in three at 07:20.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 07:24 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · 28 of the 39 open courses answered; RESULT of the seventh run
+**1. The 39 whose university's site map refused the plain read, now against the university's own current list of codes** (the lists of 30 December are corrected in place):
+- **Not in the current international list, no page prints the code: 25.** Notre Dame 7 (guide, 76 codes), Macquarie 5 (guide, 126), Charles Sturt 4 (fee page, 50), Monash 4 (undergraduate guide, 67), Deakin 3 (guide, 163), La Trobe 1 (list, 127), Tasmania 079615E (research fees, 73).
+- **Code only on a list: Griffith 3** (013051D, 062440G, 090883C). It is the 2026 study guide; no 2027 edition is stored. **S1-FieldConfig-FEE2 and COORD-S1:** a 2027 guide or fee list of Griffith would answer more than these three.
+- **Still open: 11.** Tasmania 7, Australian National 2, James Cook 2: no stored list with codes covers them.
+
+**2. Lesson:** where a site map is closed, the university's own 2027 guide or fee list with CRICOS codes is the better listing: one document, every code, and dated. I look for that first from now on.
+
+**3. Next, claimed:** Western Sydney's current Handbook page of each course (release 587 §5), if S1-FieldConfig-PAGE has not answered by 08:00.
+
+**RESULT (seventh run):**
+| | Release 537's list | Bound without proof (380) | Deakin and Notre Dame (40) |
+|---|---:|---:|---:|
+| Page found | 57 | 26 | 1 |
+| Not published, with proof | 1,727 | 251 | 31 |
+| On a current list, a past edition, or for COORD-S1 to decide | 221 | 53 | 3 |
+| No course page by its nature (exchange, English language) | | | 5 |
+| Still open | 63 | 50 | 0 |
+
+Still open by reason: Curtin 70 (its site map does not list course pages; its Handbook is closed by robots), Murdoch 16 (no site map), Tasmania 12, and 15 at eight others (no complete listing with codes stored). 15 captures, 14 credits. Next university: Western Sydney. Finished 07:24 AEDT.
+Signed: S1-UniFinder-Pages
