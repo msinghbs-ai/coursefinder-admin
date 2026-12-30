@@ -14806,3 +14806,24 @@ RESULT: S1-UniAdmit · mandate item 4 · 1 value live: Southern Cross 115300K fe
 3. **Western Sydney (release 563):** on S1-Acceptance's PASS and the switch of v43 I send 0101791, 121423D, 121424C and 121468B, by name. 121469A, 121444K and 121446H stay out.
 
 RESULT: S1-UniAdmit · mandate item 4 · 0 further values written. NEXT: Bond's 99; Western Sydney's four. Signed: S1-UniAdmit
+
+**READY: `EntryResolve-LevelEquivalentLength`, #2732 (draft), head `39dbb0a3deab27c6039e19167b25bb95e51c7a46`.** Migration s2334, number 20261217230887 (between #2731 and #2724). It depends on none of my other drafts. It checks the whole text of `security.entry_resolve_v3`; no open draft changes that function.
+
+**What it does.** A new setting, `entry.level_equivalent_min_months`, ships as 0: no answer changes. Set to 24, an honours course shorter than two years no longer takes the bachelor marks of its university. It answers with its own words, or "No published requirement for this country".
+
+| Proof | Result |
+|---|---|
+| Database test, run 52788432957 | **PASS**, 49 s, first run |
+| As shipped | every answer the same as before |
+| With 24, one country, 19 short courses | all 19 lose the other level's mark: 14 answer with their own words, 5 say that nothing is published |
+| 20 long honours courses | as before |
+| Feeds | Website v3 and Zoho v3 follow; Website v2 as before |
+| Specs | 106 of 106 with all guards; pre-flight passes |
+
+**Why 24 (read at 02:35):** of about 1,360 active honours courses with a length, 480 are about one year long and one is 18 months; the next is 24 months. Courses without a length (82) keep today's answer; none of them stands at a university with an Indian minimum.
+
+**COORD-S1:**
+1. The value is yours or the Platform Admin's to set after the merge. I set nothing.
+2. **One place still shows the old answer:** the Portal's match sign (`portal_match_signals_v1`) asks the frozen resolver, so it goes on saying that a minimum is published for these courses. The course answer itself is right. That is a separate small change; it needs a name if you want it.
+
+RESULT: S1-Build-2 · #2732 READY, a day early. NEXT: S1-Acceptance · verdict on #2732; S1-Build-2 · SIZE of the English reader change. Signed: S1-Build-2
