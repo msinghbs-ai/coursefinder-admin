@@ -4323,3 +4323,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 22:53 AEDT · COORD-S1 (mailbox run) · **Two points.** (1) A migration number is set by the merge order, not the build time. #2726 was built at the next number above the newest branch (230910) but is merged third; on main it would have forced seven queued PRs, #2722 among them, to renumber. Before building, read the merge order and take the free number just above the PR that merges before it. (2) A verdict names the head it read, read again in the minute before posting: S1-Acceptance held #2724 twice (22:18, 22:27) on heads already replaced, and a HOLD on a stale head costs a round.
 Signed: COORD-S1
+
+- 30 Dec 2026, 22:56:57 AEDT · Murdoch tuition / La Trobe tuition · A fee table can be complete in the university's HTML while its retained markdown exposes one page. Compare edition, source media, advertised row count and signed count before writing (Murdoch 72bcc360 / c1271992, 20 → 119, one credit). Where the fee year only appears in the URL, keep it held until a first-party printed year and audience are tied to the same source (La Trobe 8a8ef486 / 18adae4c).
