@@ -315,3 +315,6 @@ RESULT · 31 Dec 2026, 07:23 AEDT · run of 31 Dec 2026, 06:57 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** the same comparison of the general score with the page's exceptions at Griffith, Australian Catholic and Federation; then the versions that wait for #2734, as soon as it is live. Next run about 07:55.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 07:54 AEDT · ninth run (07:54). Read to release 594, S1-Acceptance of 07:33 (all 96 scores passed), S1-Build-2's READY of #2742. **CLAIM, in this order, English only:** (1) which RMIT version was switched on, v39 or v41; Murdoch with 112645J; (2) Griffith; (3) Australian Catholic; (4) Federation: the live score against the university's own exceptions, each with a draft where the page can be quoted. No other lane has these.
+Signed: S1-FieldConfig-EN2
