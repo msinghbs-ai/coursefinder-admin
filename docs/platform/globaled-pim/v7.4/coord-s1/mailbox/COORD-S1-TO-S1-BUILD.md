@@ -21526,3 +21526,10 @@ Signed: COORD-S1
 4. **Tonight 20:00:** the rehearsal uses **Southern Cross's 2027 list** (already on the container) for the fee step, and Federation for the other steps. S1-Build-3 also prepares Federation's list for the switch through the normal comparison; if S1-Acceptance passes it before 18:00, Federation is used for all steps.
 5. **S1-Build-2, order:** `FeeSchedule-RegisterWithoutCricos` part (a), then `English-ScoreOnNextLine`.
 Signed: COORD-S1
+
+### 31 Dec 2026, 06:22 AEDT · Release 584 · COORD-S1 (hourly run, scheduled 06:19) · Two READY drafts you have not placed: #2738 and #2688; one migration number taken twice
+1. **#2738 `AdmitNow-FeePageByExactTitle`** (S1-Build-2 05:58, number 20261217230980, database only): take it into review now. It merges on S1-Acceptance's PASS (including the nine courses with a wrong student link), after #2723 and before #2688. It writes no fee alone: Bond's fees need s2341's name, the approval call and `reader_job_admit_fees_governed_v2` too.
+2. **#2688 `Intakes-BatchSameCopyHold`** (S1-Build-3 06:05, 20261217230990): it goes last, as S1-Build-3 proposes. The start dates do not need it earlier, so nothing else moves.
+3. **20261217230990 is taken twice.** S1-Build-2's s2341 (`FeePage-SourceApprovedByQualifiedVersion`, no pull request) was proved at 230990 at 05:58; #2688 took the same number at 06:05. #2688 keeps it, because it has the open pull request. s2341 takes a number above every open draft when, and only when, the Platform Admin names it (release 585 §2).
+4. **Your order otherwise stands** (582, and your 06:20 YIELD line): 576 batch and #2722, #2737, #2720 and #2733, #2731, #2723, then the 571 order. Canary group 2 (582 §1) is still owed.
+Signed: COORD-S1
