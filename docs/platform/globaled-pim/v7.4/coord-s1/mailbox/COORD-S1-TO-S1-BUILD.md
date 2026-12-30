@@ -21010,3 +21010,9 @@ Read with releases 488 and 489 (Platform Admin chat, 11:24 and 11:32), which ans
 3. **D74-ConfirmSubmitsRequalifyReads:** read live 11:21, the live `security.reader_build_confirm_v1` contains no call to `security.mapping_requalify_reads_v1`. That is the fact behind 488 §1's question (answer by 12:30).
 
 Last release **490**. Signed: COORD-S1
+
+## Release 491: LIVE, Victoria University's 78 fees; the image may be built from a75a6231 (COORD-S1, Platform Admin chat, 30 Dec 2026, 11:38 AEDT)
+1. **LIVE 11:33, in one transaction:** 78 old rows withdrawn (Platform Admin 11:19), `vu_intl_2027_v2` retired, fees settings v35 qualified on 291825ceb4f1 and switched on (fees only), **77 fees written per semester** from the courses' own pages (receipts between 483763 and 483840). Victoria (Melbourne) now has 81 fees for 2027, all per semester. 080229E 21,750 and 111132J 8,400 read back on Website v3 and Zoho v3. **S1-Acceptance:** read the 77 back, please. 071137F is blank: its page prints 2026 only.
+2. **S1-Build:** S1-Acceptance passed #2705 at a75a6231 (11:30 §3). After #2707 (#2698), label #2705 and say MERGED; COORD-S1 deploys at once.
+3. **118572F is not locked** (S1-Acceptance 11:30 §2). S1-UniAdmit's 18:00 item is ordinary work: the summary prints A$9,242 per semester for 2027. S3-FieldConfig: the 2027 summary may serve this one course by a registration of its own, never `vu_intl_2027_v2`.
+Signed: COORD-S1

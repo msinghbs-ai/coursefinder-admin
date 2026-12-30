@@ -70,5 +70,6 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Wed 13:00 (Western Australia) | **Met early, 11:25:** 37 courses, 70 start dates (33 were planned) | Written by S1-UniAdmit ten minutes after the fix went live |
 | Thu 18:00 (course links) | **Changed:** the old link proof feeds no live value, so there is nothing to switch; it is marked for removal | S1-Build-3 11:29 |
 | Wed 14:00 (risk, 11:40) | **Federation half at risk:** Federation v29 signed test 3 of 8 (S3-FieldConfig-EN 10:54); five pages print "Overall Academic IELTS score of N", which the raw IELTS stage does not read | S1-Build-2's one line on a rule key (lanes 11:24); Victoria v39 (8 of 8) goes on S1-Acceptance's PASS alone |
+| Wed 19:00 (Victoria's fees) | **Met early, 11:33:** 77 semester fees live, 1 blank because its page prints 2026 only | No new engine piece was needed |
 
 Signed: COORD-S1
