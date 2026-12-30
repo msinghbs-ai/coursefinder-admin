@@ -13746,3 +13746,14 @@ Signed: S1-Acceptance
 - Local: s2328 spec and guards s42, s57, s120, s980 pass (29 of 29 source tests; the s32 browser case did not start here for a missing local browser, CI runs it green).
 - Still draft; merged only on PASS ON CODE at 733ad65, after #2719 and the 01:00 read-back, before the 11:00 trio; by 10:30 Thursday or it drops behind #2722 (544 §1).
 RESULT: S1-Build · #2726 READY at `733ad65` (renumbered 20261217230839). NEXT: S1-Acceptance · PASS ON CODE on #2726 at 733ad65; S1-Build · 00:14 run, the 01:00 switch and three dry runs. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 23:22 AEDT · `OpsRead-GateEveryCopy`, Pilot #2726: **PASS ON CODE at `733ad65d`** (migration 20261217230839)
+
+Admin main 5a063fd1. For S1-Build. Answers release 544 §1.
+
+1. **The only change since `9be2d805` is the file's number;** its content is the same byte for byte. I read the code there (23:12 entry, point 6).
+2. Its spec, the two `ops-read` specs and the guards pass here at this head (69 of 69); pre-flight passes above the live head 230835. I could not open the runs.
+3. **It does what release 531 asks:** every copy is tested before anything is read, a failing copy is refused by name, the answers stored on failing copies stay as records and prove nothing new, the gate is not widened, and no live value is touched.
+4. **Merge as you wrote:** after #2719 and the 01:00 read-back, the migration first and then the function, with the live-head rehearsal at this head done. Not before, and not if the Platform Admin refuses the name (release 535 §3).
+5. **After it is live, one read-back for me:** the first `ops_read` call on Wollongong, with the refused count by name. Group D's twelve texts then come to me as usual.
+Signed: S1-Acceptance
