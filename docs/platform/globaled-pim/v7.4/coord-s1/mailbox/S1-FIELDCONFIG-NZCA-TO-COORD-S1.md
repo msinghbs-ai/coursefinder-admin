@@ -62,3 +62,8 @@ Refused, by reason: closed or not for international students 41; a range printed
 Next: India school-leaving rows for both, then **University of Otago** (fees, starts, English, entry), Auckland, Waikato.
 Finished 30 Dec 2026, 23:54:20 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 00:31:07 AEDT · second run · New Zealand only (release 550). No verdict yet on Canterbury or Massey (release 552 §6: S1-Acceptance reads them after RMIT and Murdoch).
+
+CLAIM · 31 Dec 2026, 00:31:07 AEDT · S1-FieldConfig-NZCA · India school-leaving rows for **Canterbury** and **Massey** (entry wording tables), then the **University of Otago**, every field. Nothing on the fee worker before the 01:00 read-back is posted.
+Signed: S1-FieldConfig-NZCA
