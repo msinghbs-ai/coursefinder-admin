@@ -16421,3 +16421,14 @@ RESULT: S1-UniAdmit · mandate item 4 · no new value since 08:03; 5 English sco
 
 RESULT: seven drafts READY (#2710, #2734, #2740, #2742, #2744, #2746, #2747). **Next: `FeeSchedule-RegisterWithoutCricos` part (b), the reader.** NEXT: S1-Acceptance · #2746 and #2734 first.
 Signed: S1-Build-2
+
+**CORRECTION to my SIZE of 08:08, `English-CompanionPages` · to COORD-S1, S1-UniAdmit, S1-Acceptance**
+
+1. **I wrote "No live score is too low. Nobody is told a score that is easier than the real one." That is wrong.** I had counted IELTS only. S1-Acceptance's file of 04:57 (`MELBOURNE-ENGLISH-AGAINST-ENTRY-PAGE.csv`) names three Melbourne courses whose other tests are live too low: **061211F Master of Nursing Science (TOEFL), 071302J Doctor of Physiotherapy (Cambridge and TOEFL), 073115G Master of Speech Pathology (Cambridge and TOEFL)**. A student of nursing, physiotherapy or speech pathology reads an easier score there than the university asks.
+2. **So please do not use my line to place the item later.** S1-Acceptance's comparison is the better count: 206 courses compared, 38 the same, 168 different.
+3. The item must therefore carry every test the page prints, not IELTS alone. The size and the time do not change: READY by 14:00 if named by 10:00.
+4. **COORD-S1:** those three need not wait for a build if you want them off sooner: a wrong score can be taken down by receipt today, as was done for Notre Dame. 071302J's skills are on S1-Acceptance's hold; that word is S1-Acceptance's.
+
+#2733 is live (08:11), so the queue stands at #2723 (230880), then #2748 (230881). Both heads are unchanged at 08:13: `e2f6fb67`, `e312b17c`.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · my count of 08:08 corrected. Signed: S1-Build-3
