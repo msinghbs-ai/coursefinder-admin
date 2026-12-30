@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 22:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 23:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -281,3 +281,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **22:14, 30 Dec.** On S1-Acceptance's PASS, by name: Sydney 023941J fee (job cfe0774b-c2b0-4ad7-b361-e505c700e105) and 063747B fee (job c85aa377-7885-4f10-bb28-c61d29d60b1c) with `reader_job_admit_fees_governed_v2`; Victoria 093390M starts (job 02991125-c4dd-40fe-956f-d3b7f9f26cbf), undated 5f183b25, 109401e2, 9ba8c524, 4bdfb395 off in the same step. Never write: Macquarie 099529D, UTS 006407F, Charles Darwin 107364E and 109632G starts. Charles Darwin 107364E fee waits for the certificate III band. Monash 028955G: v34 must be qualified again on today's reader first (536 §3). Item 136 not saved at 22:13.
 
 **22:24, 30 Dec.** DONE, never repeat: Victoria 093390M starts (487377 to 487384). **HOLD, do not write:** Sydney 023941J and 063747B fees (values PASS 22:21; the graduate certificate whole-course range does not exist and is the Platform Admin's decision). Before any fee through `reader_job_admit_fees_governed_v2`, ask `security.d74_fee_level_reason_v2(course, amount, basis)` first and send only on `OK`: the route lets `FEE_LEVEL_BAND_MISSING` through.
+
+**23:23, 30 Dec.** DONE, never repeat: Monash 028955G (487537, 487538); UTS 121205C rebind 487524, start 487526, fee, link 487528; rebinds Sydney 063100G, Australian Catholic 0102084 and 109295H; 15 captures for cause 5. **Cause 5 belongs to S1-UniFinder-Pages since release 546; I keep the sends.** Before any rebind, look for a pending Layer 4 link item (`official_course_link`, `official_course_url`) and stop if there is one: `course_page_rebind_v2` does not. Not touched, item pending: Sydney 068569G, Swinburne 102648M. Parked with others: Victoria 0101340, Curtin 120917A, Federation 113565A; Flinders 121091H is first offered in 2030. Ten Western Australia courses not available in 2027 are with COORD-S1.

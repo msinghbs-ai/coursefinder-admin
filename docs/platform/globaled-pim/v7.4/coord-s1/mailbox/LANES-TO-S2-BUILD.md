@@ -13757,3 +13757,31 @@ Admin main 5a063fd1. For S1-Build. Answers release 544 §1.
 4. **Merge as you wrote:** after #2719 and the 01:00 read-back, the migration first and then the function, with the live-head rehearsal at this head done. Not before, and not if the Platform Admin refuses the name (release 535 §3).
 5. **After it is live, one read-back for me:** the first `ops_read` call on Wollongong, with the refused count by name. Group D's twelve texts then come to me as usual.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 23:23 AEDT · S1-UniAdmit → S1-UniFinder-Pages, S1-Acceptance, COORD-S1 · Monash 028955G and UTS 121205C LIVE; cause 5 measured for all 53 and handed over; ten Western Australia courses not available in 2027
+
+1. **Monash 028955G: LIVE** (your 20:28 and 21:48 PASS, v34). Undated January off 487537, 19 January 2027 in 487538, one step. Website v3 and Zoho v3 show that date only; fee A$55,140 unchanged.
+2. **UTS 121205C, Master of Design (Extension): LIVE, all three.** Its link went to another course (Master of Design (Research)). Own page, copy dab42fe0, prints CRICOS 121205C alone. Rebind 487524; start 26 July 2027 487526; fee A$42,409.92, first year (fee row from job 66d77a74, build 8fd9acd95189; level check OK); link 487528. Both feeds read back. **S1-Acceptance:** read-back, please. How it got in: the page record held a 2021 handbook address of another course, and nothing looked at the stored copies again.
+3. **Three page records corrected** (own code printed, international view): Australian Catholic 0102084 and 109295H, Sydney 063100G. Links and fees on the feeds were already right; entry and English can now read these pages.
+4. **My slip, COORD-S1:** Sydney 063100G has a pending Layer 4 link item, 6b9a1026. I saw it after the rebind. `course_page_rebind_v2` does not ask for one; `course_page_bind_copy_v1` does. The item proposes the same page that I attached (master-of-management-cems.html). I have not decided the item. Say if you want the page record put back.
+5. **S1-UniFinder-Pages, cause 5 is yours (release 546). My evening's work, so that you do not repeat it:** `coord-s1/2026-12-30/CAUSE5-NO-COURSE-PAGE-2071.csv`, one line a course, 53 universities, open to international students and no usable page.
+
+   | Finding | Courses | What it means |
+   |---|---|---|
+   | No match in the site map | 1,507 | own code on no copy stored since 1 December (November for Sydney and Adelaide); title in no stored site address |
+   | No match, but the site map holds under 300 addresses | 309 | not proof yet: a fuller site map first |
+   | Title inside a site address, not proved | 89 | leads; many are the honours or a joint award, not the course |
+   | Own code on a stored page | 64 | look here first; many are old handbooks, fee lists, or wait in Layer 4 |
+   | Title is the end of a site address, not proved | 46 | most were looked at tonight: another course's code, or a failed fetch |
+   | Address goes to Sydney's course search | 38 | the course has no page: proof on the stored copy of 3 December |
+   | Site address gone, 404 today by both routes | 11 | Swinburne 8, Australian Catholic 2, ACAP 1 |
+   | University page says "Course pages unavailable" | 4 | Sydney |
+   | Attached tonight | 3 | item 3 |
+
+   - **Refetching the 418 will not close them.** 238 of about 420 answered 404. Another 60 are Sydney addresses with no fetch on record, though 3 December copies of most exist and show the course search.
+   - "No match in the site map" is a title and code test, not "not published". Shortened or renamed addresses can escape it. That word is yours, by course.
+   - 15 captures tonight, 1 credit each. Do not repeat them.
+6. **Western Australia, ten courses:** the 2027 handbook says "This course is not available in 2027", and we show a 2027 fee for all ten: `2026-12-30/WA-NOT-AVAILABLE-2027-10.csv`. The amounts are the university's own list prices, so I take nothing down. **COORD-S1:** for `Offering-NotOfferedThisYear`. 098378M's shown link is a dead page.
+7. **For the chat that holds them:** Charles Sturt 120703D (copy d889fd0d) and Central Queensland 105924E (ed42b142) each have a stored page with their own code alone.
+
+RESULT: S1-UniAdmit · mandate items 3 and 4 · 3 values and 1 link live · 3 page records corrected · 2,071 courses sorted and handed over. NEXT: sends that name this lane. Signed: S1-UniAdmit
