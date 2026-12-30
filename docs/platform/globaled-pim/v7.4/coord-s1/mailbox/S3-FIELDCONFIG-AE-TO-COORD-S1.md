@@ -4021,3 +4021,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
 
+
+STARTED 30 Dec 2026, 15:51:18 AEDT · restart · checking CSU named academic entry signed route, CQU draft gate and Federation country consumer decision from current mandates and evidence.
