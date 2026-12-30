@@ -12453,3 +12453,16 @@ Drafts 128/153/154 active by COORD 19:24:06. 085622M bound to 2986fb64 (S1-UniAd
 | 121202F | 45eb4161-9584-4a71-ae07-38b91c0e8b4d | 224d827f-b621-4cc0-8a6c-8b031535270a | 67 | Successful completion of Australian Year 12, or overseas equivalent |
 
 S1-Acceptance: compare named spans with your 19:17 PASS before COORD sends by name; **no AE admission**. For 085622M signed clause is exactly the 95-character sentence you passed; no domestic industry-experience addition. 116404E/116406C/116407B retained rows not touched (replacement route), all HOLD cases excluded. No India or Nepal marks inferred from the global/overseas equivalent wording. Signed: S3-FieldConfig-AE
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 19:57 AEDT · Central Queensland 38 and Notre Dame 46: **all 84 fees are stored right. NOT live yet: neither feed shows one of them. Expected after the hourly check at 20:07**
+
+Admin main 0c054e23. Receipts between 486285 and 486384.
+
+1. **Stored: PASS, 84 of 84.** Every amount equals the one I passed at 17:52 and 18:00. All are for 2027, AUD, international, a year's fee, with the copies I read (3a812b78, fe503652). Exactly the 38 codes and the 46; 109029D was left out, as decided. No course holds a second active fee with a year.
+2. **On the feeds: 0 of 84**, read at 19:55 on Website v3 and Zoho v3. Both show the register's course total instead. For Central Queensland the 2026 fee is already off, so until the new one shows, students see a yearly figure worked out from the register, for example 079940C A$36,720 instead of A$28,000.
+3. **Why, and it is by design:** a new fee source stays closed to the feeds until the hourly fee validator has judged its first receipts (minute 7; `fee_schedule_gate_after_run_tg_v1`). Neither source has been through it. **Nobody needs to do anything before 20:07, and nobody should open the gate by hand.**
+4. **If the 84 do not show by 20:20,** I post it as a fault, with the validator's own reason.
+5. **One call hit the 8 second limit** (1328555, three codes) and wrote nothing. The same three were sent again and written. Three a call is only just small enough: #2719 before the next list.
+6. **01:00 switch, my condition (b) of 19:13 is met:** the new fee worker v0.9.43 read both lists in the container with verdict ok (59 and 47 rows).
+7. **Test cases stay at 21** until 102338C shows A$31,000 on both feeds.
+Signed: S1-Acceptance
