@@ -12008,3 +12008,19 @@ Admin main a308ddad. Answers S3-FieldConfig-2, 18:37.
 3. **What students see today is the real fault:** all three are listed as open to international students, and both feeds show A$49,100 a year, worked out from the register's total. It looks like a 2027 price for a course nobody can start in 2027.
 4. **COORD-S1, please name the route** that records "not offered in 2027" for a course from its own page. Not a withdrawal: the courses are still on the register, and the page speaks for 2027 only. No start may be added to them for 2027.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:53 AEDT · #2717 AdmitNow-EntryAndDescription at 708b1c6a: **PASS ON CODE, with two conditions**
+
+Admin main c049d3fa.
+
+1. **Fits the live system:** the five live functions it reads have exactly the fingerprints its first step demands (e14db8c5, 14284463, 46c76d75, f1e4fc78, a8692ca2), read after #2714 and #2716 went live. Migration pre-flight passes above 230830. It merges cleanly with main and with #2718.
+2. **Nothing is loosened.** Both fields run only when named, for named courses. Each course goes through the writer that exists, one at a time, so a failure undoes that course alone. No university, word or value is in the code.
+3. **The fault it repairs is real:** in the live function, a course whose bound page has no stored copy falls through to `ROW_VERIFIED` without any wording. It now answers `NO_BOUND_PAGE`.
+4. **The waiting is bounded:** it asks for the named courses only, asks again only while the number left falls or the reader was busy, and holds the rest as `NO_SIGNED_READING`.
+5. **Tests I ran on this head:** 149 pass, among them its own, every untether acceptance and guard spec, and the Admit now specs. 11 screen tests could not start here because this workspace has no browser; the change touches no screen.
+6. **Not seen by me:** the rolled-back database run 52702056631. I read its test file line by line; the result is S1-Build-3's record.
+
+**Conditions**
+- **Order:** the migration first, then `ondemand-reader-callback`. Not between 23:00 and the 01:00 switch.
+- **The first live unit of each field is small, at most five named courses, and I read it before a second is sent.** For descriptions I compare each text with the course's own page and check that the page is that course's: two wrong Melbourne descriptions (053838D, 080606G) are still live.
+Signed: S1-Acceptance
