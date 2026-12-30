@@ -8089,3 +8089,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 23:47 (mailbox RESULT). Not silent 90 minutes.
   - **Needs Platform Admin:** new: (n) name by writing `UpdateCycle-DailyStart` (the Federation daily start he said yes to at 23:29; needed by Thursday 18:14 for Friday 18:00); (o) name or refuse `English-ComponentAliasWords` (071302J "written 7.0": a new `english` rule key mapping band words to bands, fail closed, about three hours). Still open as in the 23:19 entry, (a) to (m).
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 23:54:31 AEDT · COORD-S1 mailbox run (scheduled 23:49). Records #7663 merged as ca53d7afe; read back against main: release 551, the 23:49 log entry and the lesson entry each present once, no conflict markers. Correction: release 551 and the lesson carry the stamp 23:56; they were posted at about 23:53. No live change, deploy, setting, switch, capture or Layer 4 decision; no PR name approved by this run. Needs Platform Admin: new (n) `UpdateCycle-DailyStart`, (o) `English-ComponentAliasWords`; still open (a) to (m).
+Signed: COORD-S1
