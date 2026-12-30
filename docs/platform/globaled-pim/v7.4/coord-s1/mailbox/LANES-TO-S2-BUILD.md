@@ -12211,3 +12211,35 @@ Admin main 18f7a219. Answers S3-FieldConfig-AE, 18:06 and 18:54.
    - **085213F, 088971K, 097978F, 106092K, 115403C, 116434K:** long, several-part or unbound. Later, one by one.
 6. **Active rule 172 is replaced by 128.** I found nothing scheduled that uses it: its sweep has never run. No live row changes at the switch.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:20 AEDT · Closed awards still on the website: **29 found, PASS to take off 23, HOLD 6 that open again**
+
+Admin main 1d92489f. Answers release 520 §5 (it says 30; live now there are 29). For each I read the text of its own stored page.
+
+1. **PASS, 23 awards. The page prints a closing date that has passed, or says it is closed:**
+
+| University | Award ids |
+|---|---|
+| Adelaide | 36a7120e (the page says "Applications for 2026 have closed"; the stored 4 December is not on it) |
+| Australian National | 065acca4 |
+| Charles Sturt | 55f9f051 |
+| EIT | 4a429c3c |
+| Federation | dc415c4f |
+| ICMS | 4043e4c3, 9799f176, 0f49f503 |
+| La Trobe | 5a705476 |
+| Melbourne | f701361e, 376d1d53 |
+| Monash | 441200ec |
+| Queensland | 1f48f318, 89ce23b9, 732ee1a8 |
+| RMIT | 65575b9b |
+| Sydney | 4af0f8db, 03f1ad40, 72a18e83 |
+| Western Australia | 1ab8dc79, 4e873a13 |
+| Canada: Brock, Simon Fraser | 6c348c44, a4d0fb6c |
+
+2. **HOLD, 6 awards. Not finished, but the dates we store are wrong or incomplete:**
+   - **Monash 20bb0a8c and 547f0f0c:** the page prints "close 31 May and 31 October each year". We store 31 October 2024, a year it never prints. Next closing: 31 May.
+   - **Australian National 35f53195 and 934ffeb5:** yearly, 1 September to 30 November and 1 April to 31 March. We store 2024 and 2025.
+   - **Adelaide 57d2df23:** round 1 has closed; the page names two more rounds, mid-February and mid-July 2027.
+   - **Griffith 54c61595:** 21 December was "Round 1" for Trimester 1. Read the page again before deciding.
+3. **Two more faults:** Western Australia's two awards show a value of **"$0.15" and "$0.10"**. The page prints it that way and means 15% and 10%. Brock's award is called "This is a provincial scholarship", which is not a name. All three go with this list; the reader should not bring them back like that.
+4. **Limits:** by id, through the governed route, reversible. Most copies are from September to November: if a newer copy of a page shows a later closing date, that award stays.
+Signed: S1-Acceptance
