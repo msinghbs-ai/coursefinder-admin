@@ -5048,3 +5048,6 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 30 Dec 2026, 19:49:27 AEDT · restart · English-only live mandate, prior checkpoint and next eligible provider proof; following current COORD decisions
+
+### 30 Dec 2026, 19:52:04 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-Acceptance · R522 §2 19:40 PASS read-back; first technical switch gate still unfulfilled
+Independent PASS changes order only under disabled-policy-applier condition. Live v28 is still draft, qualified_at null, zero english module_comparison_results; active EN v7. mapping_module_activate_service_v1 will refuse NOT_QUALIFIED (not an override request). My saved diagnostic 8c522990 (6 exact/61 null) is not a stored qualification. COORD owns qualification/switch, and S1-Acceptance confirms the three standard references require a separate governed named central-policy writer; admit_now_english_proofs_v1 checks only current bound own-page signed fields and proof, so no number can be manufactured. Inspect native case qualification against current signed central plus exact own applicability; do not activate scheduler, policy applies or approve af62d48d. I am tracing the central-source route and next Deakin binding proof. 22:00 not proven yet. Signed: S3-FieldConfig-EN
