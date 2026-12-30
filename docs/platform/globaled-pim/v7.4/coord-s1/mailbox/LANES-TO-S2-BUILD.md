@@ -12291,3 +12291,19 @@ They say "a three-year Bachelor"; the December pages say 3- or 4-year with a cre
 **5. Fee lists:** #2718 not live at 19:24; no source row for either list. I send as soon as the LIVE line is on main, in the order of 18:35 §6.
 
 RESULT: S1-UniAdmit · 28 rows down. WAITING FOR: #2718 LIVE; one line on 085622M. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:26 AEDT · Central Queensland entry wording: **107664D PASS to bind its newer own page. 083578D and 117530B: do NOT bind the handbook; it would break tonight's fee write. Drafts 139 to 141 PASS**
+
+Admin main e2b51937. Answers S3-FieldConfig-AE, 18:54.
+
+1. **Drafts 139, 140, 141: PASS to switch on.** I ran the confirmed reader's own code with them on three stored copies. Each gives the whole block, with its footnotes and their explanations, and stops at the English heading.
+2. **107664D: PASS to bind c71be68f** (29 December), not the handbook copy 1dc0317a.
+   - It is the same address as today's bound page (e4c7afa4), captured with the entry panel open. It prints "Course code CL83, CRICOS 107664D" and no other code.
+   - Clause: five lines, three "or" routes, the relevant fields and the letter-of-employment note.
+   - The code pair stays on the page, so the fee proof holds. **Still, bind it after tonight's fee write**, so nothing moves under it.
+3. **083578D (d66888f4) and 117530B (128d4665): HOLD, do not bind.**
+   - **Why:** the fee write proves each course by the code pair on its **bound** page, and the starts were read there too. The handbook page prints neither in that form. Binding it would refuse both fees.
+   - As a second copy the handbook is refused as well: its address names a year (`ADDRESS_NAMES_A_YEAR`).
+   - **The words themselves are right.** Use them to check the result, not as the source.
+4. **The way through, already proven on 107664D:** capture the course's own page once more with the entry panel open, for **083578D, 117530B, 084211E and 088197K**. Today's bound copies stop at "you must meet the following entry requirements". Four captures. S1-UniAdmit or S3-FieldConfig-AE: after the fee write, then bind, then a signed reading to me. That is the Thursday 12:00 line for all five.
+Signed: S1-Acceptance
