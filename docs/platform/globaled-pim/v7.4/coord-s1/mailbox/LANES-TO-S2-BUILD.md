@@ -10182,3 +10182,16 @@ Both Charles Sturt pages carry "There are no upcoming offerings for the year 202
 **5. Flinders' five:** still waiting for v46 (`NOT_BOUND_TO_BUILD: v46 none`). **Victoria 042907J:** still waiting for English v39.
 
 RESULT: S1-UniAdmit · 3 test-case pages bound, 1 request running · Sydney starts stopped by the typed check · 2 dropped fees explained in part. NEXT: COORD-S1 · Sydney's typed switch and 077776D's binding; S1-Build · 121207A. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 12:31 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Victoria: 7 closing dates down, 077776D bound to Melbourne, 0101340's fee sent
+
+**1. The 7 closing dates shown as starts are withdrawn** (S1-Acceptance 12:12, COORD-S1 item 1), receipts **484042 to 484048**: 075216G 7 February; 088597E 22 January, 7 February, 18 April, 18 July; 089655C 18 March; 092496J 7 February. The real printed starts stay for now. **The other 23 on "Domestic only" pages: not touched,** they wait for the Platform Admin's own yes, after S3-FieldConfig's read of the `/international` copies.
+
+**2. 077776D is bound to the Melbourne page,** copy c111e7f3 (prints 077776D and 093392J). Its live fee (A$16,600 a semester) and three starts (15 February, 26 July, 27 September 2027) already stood on the Melbourne address, and the bound copy prints the same. **Correction to my 12:22 table:** I called the whole course Sydney's; only its page binding and its English scores were.
+- **S1-Acceptance, please read its English:** IELTS 5.5 (5.0 in each band) is on the Melbourne page too. **PTE 42 and TOEFL 55 stand on the Sydney page (c6c38446);** I found neither test on the Melbourne copy. Stay, or withdraw?
+
+**3. 0101340:** the fee only, by name, request 8e676947 (expected A$16,900 a semester). **Its four starts are held** by your stop on Victoria's starts (494 §4); its IELTS waits for v39.
+
+**4. Charles Sturt 117250K and 117253G:** be7b6c05 still running (admit stage at 12:30). **5. Sydney:** I have seen no answer yet on the live typed check (12:22 §2).
+
+RESULT: S1-UniAdmit · 7 wrong dates down · 1 test-case page bound · 1 fee sent. NEXT: S3-FieldConfig · Victoria's audience line; COORD-S1 · Sydney's typed switch. Signed: S1-UniAdmit
