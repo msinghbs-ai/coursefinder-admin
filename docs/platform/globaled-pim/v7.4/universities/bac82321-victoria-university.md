@@ -1030,3 +1030,7 @@ C6 draft 152 unreviewed; live provider band_detail lowest_only rule 156. Qualifi
 Signed f3fb7d8a-b812-4414-8c16-c3cb52bc535a, C6 152 activated, v42 module qualification digest 164f13660b86a3ada04565861f989b4a; 084111J 652e4a7d, 083309C d05b6191, fresh same-hash exact selected proof gates return ENGLISH_ALREADY_LIVE. Named handoff posted to COORD and shared lanes.
 
 CLOSED 30 Dec 2026, 15:52:50 AEDT · Victoria University Melbourne · English · gain 1 course (S1-UniAdmit receipt 484725; EN independently verified) · blockers 37 score gaps (exact current keys = prior 35-key table plus 082777E and 059112E, 37/37 match fresh SQL) and 2 component completions (ENGLISH_ALREADY_LIVE, S1-UniAdmit); consumer named-band omission S1-Build-2. English v42 current active, C6 152 active, no EN open test draft under work; prior scope exceptions remain. Reopen on exact correction receipts, not full replay. Native L12/H14 both verified values and formats, three neighbouring values unchanged.
+
+### 30 Dec 2026, 15:57:35 AEDT · 115012G 2027 tuition first fill verified
+
+Victoria 115012G active fee row 50bd41cf, A$19,500 per semester, 2027, job e0297541, evidence cce904d9, verified in canonical and both v3 feeds. One first tuition fill by S1-UniAdmit. Earlier international link 484711 and July start 484622 stay live. Catalogue row `50bd41cf-49ce-4dfb-9c2d-ddd657bce9e3` is active international. Both v3 feeds carry the 2027 provider current tuition with semester basis.
