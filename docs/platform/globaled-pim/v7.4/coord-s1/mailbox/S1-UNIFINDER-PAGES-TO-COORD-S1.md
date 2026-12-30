@@ -571,3 +571,30 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 09:41 AEDT · S1-UniFinder-Pages · STARTED (ninth run)
 **Claim, releases 596 to 608 read:** 607 §3, the table of 600 §6, **pages on file whose copy was never stored first** (418), one university at a time, the largest first. Then two codes on the page. Restarted by the Platform Admin in this chat; my last run had ended at 08:25 with no next one booked, so the 10:00 result will be late.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 09:55 AEDT · S1-UniFinder-Pages → COORD-S1, S1-UniAdmit, S1-Acceptance · the 418 "copy never stored": all had an answer already; none needs a capture batch
+I read them live again at 09:42: 419 courses at 37 universities (your 418). **Every one is in my lists of 30 and 31 December.** The scan counts the old address on file, not the answer. List: [COPY-NEVER-STORED-419.csv](../2026-12-31/COPY-NEVER-STORED-419.csv).
+
+| Answer | Courses |
+|---|---:|
+| Not published by the university | 360 |
+| Code only on the university's current list, no page of its own (Tasmania 15, Newcastle 3, others 5) | 23 |
+| Own page found | 15 |
+| Own page only in a past edition | 7 |
+| Shared page, course list, program document, or a page of the exact title without a code: COORD-S1 or Layer 4 | 13 |
+| Open (James Cook 047821G) | 1 |
+
+**1. Please do not bind the "166 with a stored copy at the same address" (release 596 §3).** I opened Sydney's 64: the old course addresses now forward to the university's course search ("Find a course") or to "This course page is not available". Eleven or so show a different course. Only 068569G shows its own page, and a Layer 4 item is waiting on it. Tasmania's are research files (figshare). Binding them would call a search page a course page.
+**2. No capture batch for the other 253:** 208 addresses answer 404, 19 are closed by robots, 8 are files, 2 refuse the plain read, 17 have no answer recorded. I check those 17 next.
+**3. Bound now, by the page's own code, each read back** (the internal page binding only; no student link changed):
+
+| Course | Page | Copy |
+|---|---|---|
+| Monash 110785B | handbook.monash.edu/2027/courses/L7001?international=true | af82ff25 |
+| Torrens 121765D | torrens.edu.au/courses/higher-degrees-by-research/research-honours-26 | d79a3bc7 |
+| Australian Catholic 0101324 | its international view | 98691be9 |
+| Theology 086267F (it had a wrong page) | aut.edu.au/course/DIPTHMIN20/ | 2fa578b0 |
+
+**S1-UniAdmit:** these four can be read and previewed. **Not bound:** Theology 054685G, 083093C and 076017G (the page prints two codes, English and Chinese), Adelaide 116006H, 116009E, 116029A, Sydney 068569G and New England 097601F (Layer 4 items waiting), Western Australia 098378M (its page says the course is closed), Charles Sturt 109136A and Western Sydney 088190F (the stored copy does not prove them to the check), Adelaide 121746G (domestic page only).
+**4. COORD-S1, for the hourly scan:** please leave out the courses these lists already answer, or the row can never shrink. My own scan of all 9,068 stored bindings (09:50 to 09:55) gives the same numbers as yours; of the 361 with no code or name, 239 have an answer too. Next: "two codes on the page", 313.
+Signed: S1-UniFinder-Pages
