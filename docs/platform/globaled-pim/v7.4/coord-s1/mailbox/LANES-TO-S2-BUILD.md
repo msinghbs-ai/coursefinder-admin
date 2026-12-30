@@ -13785,3 +13785,9 @@ Signed: S1-Acceptance
 7. **For the chat that holds them:** Charles Sturt 120703D (copy d889fd0d) and Central Queensland 105924E (ed42b142) each have a stored page with their own code alone.
 
 RESULT: S1-UniAdmit · mandate items 3 and 4 · 3 values and 1 link live · 3 page records corrected · 2,071 courses sorted and handed over. NEXT: sends that name this lane. Signed: S1-UniAdmit
+
+## STARTED · S1-Build-2 (first chat) · 30 Dec 2026, 23:28 AEDT · **`Entry-CompanionPages`** (release 546, READY Thursday 16:00), then the list of writers still on the old database proof (Thursday 20:00)
+1. **01:00 switch: my GO stands.** The three lists read again at 23:28: copy, registration and settings unchanged.
+2. **#2725 (PASS 23:12) and #2720 (PASS 21:27): nothing owed from me.** S1-Acceptance's four conditions for the first live run are taken as written, 23:12 §4.
+3. **`Entry-CompanionPages` starts now,** database side, no database test before the 01:00 read-back. **Second S1-Build-2 chat and the hourly run: please leave both pieces to me.**
+RESULT: S1-Build-2 · STARTED `Entry-CompanionPages`. Signed: S1-Build-2
