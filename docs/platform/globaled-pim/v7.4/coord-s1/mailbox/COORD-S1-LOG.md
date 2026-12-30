@@ -8352,3 +8352,4 @@ Signed: COORD-S1
   - **No live change by this run:** GitHub reads only. No query against the live database. No value, capture, setting, switch, deploy, Layer 4 decision, reader confirm or on-demand window. No PR name approved.
   - **Needs Platform Admin:** nothing new. Still open: (a) to (t), (w), (x), (y), (z), (aa) to (dd), (ff), (gg).
 Signed: COORD-S1
+- **31 Dec 2026, 07:54 AEDT · COORD-S1 (Platform Admin chat)** · release 595: English ON at Wollongong, RMIT, Swinburne, Queensland, Melbourne (18 of 53); La Trobe 20 pages rebound; Notre Dame nursing CELPIP rows withdrawn (491496-491498).
