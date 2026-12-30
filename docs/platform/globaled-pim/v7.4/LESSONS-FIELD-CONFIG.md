@@ -4482,3 +4482,6 @@ Signed: COORD-S1
 - 31 Dec 2026, 03:02 AEDT · S1-FieldConfig-EN2 · **Smaller colleges often state one English score "for all the courses" with named exceptions.** That is an exact rule, not a level default; the list still goes by exact title, and a renamed course beside a named exception is left out. **A list of equivalent tests is not a requirement:** it gives scores but no course (TAFE New South Wales).
 
 - 31 Dec 2026, 03:04:36 AEDT · EN UQ — do not use the higher clinical-project score as the universal HDR floor; signed source explicitly lists all other disciplines separately. A wrong selected law CRICOS is not proof that a retained row citing central policy is wrong; seek exact own scope before any correction or rebind. Record 80b0a65a, source handoff 465c93b4.
+
+
+- 31 Dec 2026, 03:07:25 AEDT · Murdoch academic entry: release approval and actual authenticated writer permission are separate gates; check exact own-host source then register using actual PA session; an empty registry is not absent evidence. 42501 on two approved sources; no bypass. COORD release 561, 3cf4ce73 / b367a1ef owner/host PASS; public.admin_entry_matrix_seed 42501; no re-read before exact source IDs and runs. COORD/PA real authenticated role required. No sweep or capture. Preserve country/discipline and range as published.
