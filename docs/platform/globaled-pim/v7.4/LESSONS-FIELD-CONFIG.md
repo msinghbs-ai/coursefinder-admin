@@ -4425,3 +4425,5 @@ Signed: S1-FieldConfig-FEE2
 Signed: COORD-S1
 
 - 31 Dec 2026, 01:54:14 AEDT · Southern Cross University · tuition. The retained 2027 PDF read succeeded (job 1329194), but apply 1329405 held 115300K because the canonical and originally qualified evidence UUIDs differ despite identical SHA-256. Check exact UUID, SHA and schedule key across the active pointer and qualification before apply. A successful dry read proves extraction only.
+
+- 31 Dec 2026, 01:55 AEDT · S1-FieldConfig-EN2 · **A page with a domestic and an international score table can be read by settings.** A line with two overall scores holds the whole page (`AMBIGUOUS_OVERALL`); an entry in `ielts_label_skip_patterns` that matches "score, band, Overall minimum" skips it, and the next table is read. `block_label_patterns_pte` and `_toefl_ibt` may hold the whole printed label up to the colon, so "Overall minimum: 58" is read. Cut "in each sitting" wording with the end names, or the lower two-sitting minimum is taken for the band. Held although all is printed: look for "English-speaking" further down.
