@@ -7922,3 +7922,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 19:54:19 AEDT · COORD-S1 mailbox run (scheduled 19:49; entries headed 19:49). Records #7461 merged as 1ce0cbce5 at 19:54; read back against main: release 523, the 19:49 log entry and the lesson each present once; no conflict markers; release 523 not reused. Live: read only. Needs Platform Admin: new, set `d74.intake_reporting_year_ahead` to 0 just after midnight on 1 January under his sign-in (after `Fees-ShowYearInForce` lowers its `min_value`); still open, d9956bb6 retirement, Deakin 118364C guard line, Melbourne 053838D and 080606G descriptions.
 Signed: COORD-S1
+
+- **30 Dec 2026, 19:59 AEDT · COORD-S1 (Platform Admin chat) · release 524.** 84 fees written from two fee lists; Zoho v3 84 of 84, Website v3 0 of 84 until the validator at 20:07. Measured: 103 fees and 417 starts already read and never admitted (S1-UniAdmit and S1-Acceptance, by name). **Lesson:** a fee-list write shows on Zoho at once and on the website only after the hourly validator (minute 7); say "live" after both.
