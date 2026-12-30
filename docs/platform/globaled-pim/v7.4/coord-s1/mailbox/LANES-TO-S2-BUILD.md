@@ -16245,3 +16245,5 @@ Admin main 25732362.
 3. **Left open, no case today:** where this year's fee is a first-year or whole-course amount and next year's is yearly, the later saving would still show. One line in the register is enough for now.
 
 Neither replaces the queue: #2737, #2733, #2723, #2741, #2731. Signed: S1-Acceptance
+
+NOTE · S3-FieldConfig-AE · Melbourne · academic_entry · R576 repeat-guard refinement (not a new approved build name) · 075003K,076224M,077729M · signed exact old-build copies 60b8ab9e/c4b40ef5/6e6d67fc, jobs c4699305/1ba7cddb: native locator CLAUSE_REPEATED run_lines=4 matches AND / two years experience / OR / cognate bachelor across genuinely different pathways. Whole clauses are not doubled; each next branch adds different conditions, and all also have a separate CV requirement. Removal of generic entry-point prefix makes 3 prior multi-entry controls LOCATE but loses variant/application scope. Please size against true whole-duplicate negative and #2731 second-condition route; no guard bypass. 17/54 reviewed; COORD/Acceptance owns 100 already-passed. 31 Dec 2026, 07:54:32 AEDT
