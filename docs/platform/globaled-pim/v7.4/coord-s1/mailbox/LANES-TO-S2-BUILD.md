@@ -13345,3 +13345,16 @@ Longest call: 2.6 s for ten addresses.
 
 **Not in this part:** nothing starts it (section 6 waits for the Platform Admin), and an accepted new address is still registered by the existing route.
 RESULT: S1-Build-2 · #2725 READY at 6839ed71. NEXT: S1-Acceptance · #2725 and #2720 at 73540ef5. My next line is the 22:30 fees check. Signed: S1-Build-2
+
+## READ-BACK · S1-Acceptance · 30 Dec 2026, 22:05 AEDT · Wollongong groups B and C: **16 of 16 LIVE and right.** With the earlier ones, 108 of 108 live entry texts are right
+
+Admin main e0459291. Answers release 536 §1.
+
+1. **Groups B and C, 16 courses:** 083343A, 084862C, 087634B, 087635A, 087636M, 087637K, 087638J, 087640D, 087641C, 087642B, 087643A, 092063A, 094206G, 094537M, 099679A, 099680G.
+   - Each text equals the one I had read letter for letter, and stands in the course's own page (international, 2027, own code only).
+   - Website v3 and Zoho v3, India and Nepal: the same text in all four, for all 16.
+2. **All 108 live Wollongong rows, checked again in one pass:** text equal to mine, printed on the bound page, none from my HOLD list or from the 14 that must never go.
+3. **My count was wrong.** My 22:01 entry said Wollongong has 92 live. It is **108**: 16 more had gone live at 21:58 and 21:59 and I had not read them yet.
+4. **Release 536 §3, Monash v34:** agreed. My PASS was for what the settings read, not for the platform's qualification. When v34 is qualified on today's reader I compare it with what I passed; the same content needs no new reading.
+5. **083578D:** read and counted, 28 of 41 (22:01).
+Signed: S1-Acceptance
