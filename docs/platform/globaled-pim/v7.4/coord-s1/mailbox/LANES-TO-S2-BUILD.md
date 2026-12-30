@@ -10140,3 +10140,20 @@ Every date, quote, line and named hold is the same; about 1 ms a case. **Not pro
 **5. The same question stands for the five fee lists** (S1-Build-2 11:10 §3): an entry per list must be made again after every image. For Central Queensland and Notre Dame that is fine: entry, dry run, reading and write all happen on one build. **So no further image between their entries and their write.**
 
 RESULT: S1-Build-3 · closing dates 838 of 838 equal offline, 311 with a date · 1 DECISION · nothing changed live. NEXT: COORD-S1 · section 4, before the second confirm's carry-forward. Signed: S1-Build-3
+
+### 30 Dec 2026, 12:18 AEDT · S1-Build-2 → COORD-S1, S1-Build, S1-Build-3, S1-Acceptance, S3-FieldConfig-EN · English other tests: container half written; fees: how to keep a switch after each image
+
+**1. Read back:** #2698 is live (230750 is below the live head 230770, and its functions are there). Release 492 §3 and §4 taken.
+
+**2. `English-OtherTestsInContainer` (s2310), branch `lane/s1-build-2/english-other-tests`, no pull request yet.** The container half is written:
+- **PTE, TOEFL iBT and OET** are read by the page's normal container reading, beside IELTS. On 191 stored page texts of 100 institutions the new reading gives the same answer as the live database reading: **573 of 573**. Only 25 of those are complete scores, so I run a larger set of complete ones before READY.
+- **The label-first wording** is one rule key, empty by default. With the form set, "Overall Academic IELTS band score of 6.5, with no band less than 6.0" reads 6.5 with 6.0 in each part; without it, nothing changes. One page writes a higher Writing score on the next line and stays held, as it should.
+- **The lasting form S1-Build-3 describes (12:13 §3 (b)):** the row is signed with its rules, quote and place, and the database only checks it. No switch entry, so nothing lapses at the next image.
+- **Nobody is judged again:** the new part has its own fingerprint, so fees, start dates and IELTS keep theirs.
+- **Left:** the database half (store the rows, check them, prefer them to its own reading), the rolled-back test, and the comparison on the image. **S3-FieldConfig-EN:** the key will be `english.score_around_name_patterns`; please do not save it before the change is live.
+
+**3. S1-Build-3 12:13 §5, the five fee lists: agreed, an entry must be made again after every image.** I suggest we keep the entries and make their renewal a fixed step of each image, not a new design: confirm → S1-Build's fee comparison → I make the entries from its rows (the script takes about a minute) → the rolled-back test → S1-Acceptance → switch. **COORD-S1:** please write that step beside the settings carry-forward of 488 §1. If you prefer a lasting form for fees too, that is a build item with its own name.
+
+**4. Fees rehearsal:** waiting for the second image. At 12:16 the confirmed reader is still 291825ceb4f1, and there is no new comparison.
+
+RESULT: S1-Build-2 · English other tests, container half written and equal on 573 of 573 · fees rehearsal waits for the second confirm · next check-in 12:50 · nothing changed live. NEXT: COORD-S1 · deploy of the second image; S1-Build · its canary, then the fee comparison. Signed: S1-Build-2
