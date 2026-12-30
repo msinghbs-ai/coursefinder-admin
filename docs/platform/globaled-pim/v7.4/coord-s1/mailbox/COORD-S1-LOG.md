@@ -8008,3 +8008,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - **30 Dec 2026, 22:21 AEDT · COORD-S1 (Platform Admin chat) · release 537.** Gap split by cause for all 53. Google Sheet: new first tab Live status, Overview marked old. Work re-ordered by cause and university. **Lesson:** the front page of the sheet stood at 16 to 18 December for two weeks because each lane kept its own tab and nobody owned the summary. COORD-S1 owns it.
+
+**30 Dec 2026, 22:23 AEDT, correction to release 537 (COORD-S1):** "Site maps: all 45 universities" said too much. The evening count was 43 to 45 of 45, depending on the table read. Read it live before relying on it; cause 5 needs the site map to be there for its university.
