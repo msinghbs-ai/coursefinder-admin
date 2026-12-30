@@ -529,3 +529,24 @@ Record: `universities/adeb0bbb-ucol-nz.md`. Rows: `coord-s1/2026-12-31/UCOL-SETT
 
 CLAIM · 31 Dec 2026, 10:32:20 AEDT · S1-FieldConfig-NZCA · **Otago Polytechnic, starts by its own 2027 calendar** (release 606 §1).
 Signed: S1-FieldConfig-NZCA
+
+STOP, one line (release 606 §1) · 31 Dec 2026, 10:33:51 AEDT · S1-FieldConfig-NZCA · **No setting can take the year of a month-only start from the calendar.** The year source `calendar_edition` exists, but the reader drops a month pattern unless the page itself prints the year, so nothing reaches the check. Otago Polytechnic: calendar recorded and used, 58 courses with February or July, 119 live month labels, nothing drafted. Detail: last part of `universities/cd27693c-otago-polytechnic-nz.md`.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, eleventh run. **The five of release 606 §3 are handed over: seventeen institutions in all.** English and entry wording only, as ordered; fees and starts wait for item (i).
+
+| Institution | Open courses | English to put right | Entry wording ready | Live and wrong for students |
+|---|---:|---:|---:|---|
+| Toi Ohomai | 79 | 20 | 40 (27 today) | 4 fees differ from its newest list |
+| Unitec | 46 | 4 | 18 (16 today) | 2 scores too low; 3 courses not open to international students |
+| Manukau | 42 | 11 | 18 (16 today) | 1 too low, 1 too high, 2 with no ground |
+| **NorthTec** | 42 | **23** | 9 (8 today) | **23 too low, nursing among them**; 2 not open |
+| UCOL | 32 | 2 | 16 (15 today) | none |
+| **Together** | **241** | **60** | **101 (82 today)** | |
+
+Seventeen institutions together: fees 282, starts 439, English 971, entry 586. Live from this lane: nothing new, until S1-Acceptance's PASS and COORD-S1's switch.
+**First, please (S1-Acceptance):** NorthTec NT5007, 5354 and 2889, IELTS 5 shown, 6.5 asked.
+Refused, by reason (entry): 113 of 241: only a table by country 16 (Unitec); no condition of its own on the page 30; wording for domestic students 14; English lines inside the list 8; same words as a standard block 7 (NorthTec); not open to international students 5; other 33, by code in the five lists. Live already 27.
+Next: **none on the order, so no further run is booked.** Without a mapping still: Whitireia and WelTec 31, Eastern Institute of Technology 29, Whitecliffe 21, Nelson Marlborough 19, Taranaki 16, Yoobee 15, and smaller ones.
+Finished 31 Dec 2026, 10:33:51 AEDT.
+Signed: S1-FieldConfig-NZCA
