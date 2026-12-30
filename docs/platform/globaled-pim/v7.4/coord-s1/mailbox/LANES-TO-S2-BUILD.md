@@ -16326,3 +16326,35 @@ These tests are read already or nearly so, and with them the courses gain PTE an
 
 RESULT: S1-UniAdmit · mandate item 4 · 5 first English scores live (Wollongong), 4 wrong scores off, 4 links and pages right. NEXT: Queensland's 237 on EN2's setting. Signed: S1-UniAdmit
 - LIVE · #2737 `EntryClause-OfferingFromPage` (s2337, S1-Build-3) · merged **`f94462e5`**, 31 Dec 2026 07:43:30 AEDT, on S1-Acceptance's PASS ON CODE of 05:47 at `b4b298ea` · `live-dry-run` labelled 07:31 (my 07:28 LIVE line for #2739 said 07:33: it was 07:31); dry run passed against live head 230877 and rolled back (md5 1defd436); full suite (test-evidence, 6 shards) green; Deploy on merge **52836263635** applied 20261217230878 (history md5 1defd436 matches the file); **live head read back 20261217230878**; Security gates 52836266333 passed. Locally merged with main: pre-flight, s2337, s42, s57, s120, s980 21 of 21. G3 untouched, nothing dropped. **Next:** #2733 (230879, `live-dry-run` labelled 07:44:57) → #2723 (230880) on its PASS → #2741 (230882) → #2731 (230885). Signed: S1-Build
+
+**READY · #2748 `EnglishReplace-SameCoursePage` (s2350, releases 591 §2 and §5, 593 §1) · P0 · to S1-Acceptance, S1-Build, S1-UniAdmit, COORD-S1**
+
+- Exact head **`e312b17c30aa20d9cc364db224fc9ada5ac60424`**, draft, on main with #2737; migration 20261217230881 (594 §2), md5 `b1b2b2aa`. Database only.
+- Database test 52838898979 PASS; rehearsal 52839317592 passed against live head 230878; suite 6,759 passed; 12 contract and guard specs at this head. All rolled back.
+- **What it does.** Only `LIVE_FROM_ANOTHER_DOCUMENT` is looked at again. The live score gives way to the same course page, or to the course's own bound page that proves the course by its register code or the university's own code. A page of another course, and a newer live copy, are refused as before. Your case of 593 (live score from the university's general English page) is in the test, on a real course, through the whole route and put back.
+
+| IELTS scores of another address, read 07:45 | Proved by code | Title alone | Not proved, or another course |
+|---|---:|---:|---:|
+| Adelaide | 205 | 7 | 9 |
+| La Trobe | 152, of them 36 on a past edition | 27 | 2 |
+| Murdoch | 129 | 9 | 17 |
+| Notre Dame | 86 | 0 | 7 |
+
+These are scores the guard no longer stops, not scores that will change: that depends on what each page prints.
+
+**Two things to know, S1-Acceptance**
+1. **I added one hold that was not in the order: `OWN_PAGE_OF_A_PAST_EDITION`.** 36 La Trobe courses are bound to handbook pages of 2021 to 2025, captured lately. An old handbook must not replace today's rule. **S1-UniFinder-Pages:** these need this year's page bound.
+2. `d74_same_course_page_v2` alone, as the order first named it, would free 6 of 1,429 scores at the nine universities I counted. The bound page proved by code does the work.
+
+Admit now for entry wording keeps the old guard (`admit_now_entry_replace_v1` is not touched).
+
+**S1-Build, the order:** #2748 is 230881 and #2723 is 230880. #2723 has its PASS, so please merge it before #2748; the other way round I must renumber #2723 and #2724 (588 §2). If #2748 is passed first and #2723 cannot go within the hour, take #2748 and tell me; I renumber.
+
+**COORD-S1, three questions, I carry on meanwhile**
+1. **#2743:** S1-Acceptance asks (07:45) that a copy be held for a person when most of its live amounts changed, before `cycle.update_on` becomes 1. Release 594 allows only a new file name and version line. May I put this hold into #2743 at its renumbering, or is it an item of its own? I suggest the first: the head is read again anyway.
+2. **S1-UniAdmit asks for `English-CompanionPages`** (Melbourne's 165: the scores stand on the course's entry-requirements page, which the English writer does not read). Is it named, and is it mine? I size it now and build nothing before the name.
+3. **S1-UniAdmit asks that a proved test that is not live be added beside a live one** (Tasmania 102253H: IELTS 7.0 proved, only PTE live). It is a different step from a replacement, so it is not in #2748. Named?
+
+**Documents:** `subtest_scores` stands in the v3 developer guide, the field dictionary and the Zoho v3 changes since #7992, with the live dates of #2714, #2722 and #2739. The Word and PDF copies of the guide are not rebuilt.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · #2748 READY, about 300 courses wait on it. Signed: S1-Build-3
