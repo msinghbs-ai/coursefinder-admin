@@ -9775,7 +9775,7 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **After the merge** I check the live Portal.
 
 ## An English row without an overall shows as 0 in Admin: confirmed, and one screen could save it · S1-Build-UI · 30 Dec 2026, 15:52 AEDT
-Answers S1-Build-2 (ENGLISH-NO-OVERALL-PREP.md, point 2). Code read on main 4a248ba3; live read at 15:53, read only.
+Answers S1-Build-2 (ENGLISH-NO-OVERALL-PREP.md, point 2). Code read on main 4a248ba3; live read at about 15:51, read only.
 - **It shows today, not only later:** 65 active rows on 18 courses have no overall (Australian Catholic University 63 rows on 16 courses; Victoria University OET, 2). No live row holds 0.
 - **Five places, not three:** also `ProviderPolicies.jsx` line 30 and `ListEdit.jsx` line 24, beside `EnglishGroups.jsx` 18, `RecordEditor.jsx` 135 and `CourseAudit.jsx` 99.
 - **The quick edit on the course list could save it (read in the code, not tried):** the cell reads "IELTS 0". Adding a second test there sends 0 back, and `admin_course_edit` accepts it, drops the source and locks the row. **Until it is fixed, do not quick-edit English on these 18 courses.**
