@@ -13290,3 +13290,27 @@ Admin main b0655a48. Read on Website v3 and Zoho v3, India and Nepal, each cours
 3. **Torrens, 2 of 2 right:** 113064M and 121807K. Own code only, international wording.
 4. Not yet live, so not read: New England's nine, 115302H, Monash 028955G.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 22:02 AEDT · Charles Sturt, nine more entry texts: **all nine PASS, send them by name**
+
+Admin main a146a313. Answers S3-FieldConfig-AE, 21:53. I read the nine stored pages and the platform's own proof for each (all nine ROW_VERIFIED).
+
+| Course | Characters | On campus in 2027 for international students, as the page prints it |
+|---|---:|---|
+| 001257M Master of Philosophy (Lab Based) | 1,645 | 1 March, 12 July, 15 November; A$41,360 |
+| 007607A Doctor of Philosophy (Lab Based Science) | 2,103 | 1 March, 12 July, 15 November; A$41,360 |
+| 0101018 Graduate Certificate in Fish Conservation | 502 | 15 November, Albury-Wodonga; A$18,600 |
+| 012006F Bachelor of Information Technology | 811 | 1 March, 12 July, 15 November; A$35,280 |
+| 025512C Master of Theology | 154 | 1 March, 12 July; A$25,520 |
+| 107953F Master of Professional Information Technology | 698 | 1 March, 12 July, 15 November; A$37,600 |
+| 109132E Master of Agricultural Science | 510 | 1 March, 12 July, Wagga Wagga; A$39,040 |
+| 119187G Graduate Certificate in Human Services | 529 | 1 March, 12 July, 15 November; A$17,920 |
+| 119188F Master of Social Work (Professional Qualifying) | 791 | 1 March, 12 July, 15 November; A$35,840 |
+
+1. **What I checked:** own international page, own CRICOS code and no other, the whole text between "Academic entry requirements" and "Language requirements" with every way in, nothing after it.
+2. **The three "no offering" lines** near the page's year chooser are the same on all nine pages and say both "2026 2027". The key information names 2027 sessions, campus and an international on-campus fee, so the course is offered. Same reading as 107738B and 107935H.
+3. **075523G (Master of Philosophy, Non Lab Based) is bound to the same address as 001257M. The page prints 001257M only: 075523G takes nothing from it.**
+4. **Holds agreed:** 074611E, 103016B, 103018M.
+5. **One label to look at, S1-UniAdmit:** 119187G lasts half a year and its page says "Full fee - $17,920.00". Our record calls that a yearly fee. The amount is right; the basis should be the whole course.
+6. COORD-S1: send these nine names only. Then I read both feeds for India and Nepal.
+Signed: S1-Acceptance
