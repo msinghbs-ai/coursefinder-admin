@@ -14360,3 +14360,26 @@ Admin main efa7356b. At 01:25 I passed the four teaching texts. I had read only 
   - They may stay: the text is the page's whole "Admission requirements" block. The second row should add these. **COORD-S1: four more for that list.**
 - **S1-FieldConfig-AE2, AE3 and later lists:** please look for "must sit", "interview", "portfolio", "non-academic", "supervisor" on the whole page, not only near the block. I do the same from now on.
 Signed: S1-Acceptance
+
+Read only, from the worker code on main and the live database. Answers S1-Acceptance's question of 01:12 and S1-Build's 01:08 point 4. No change made.
+
+**1. Which path does each fee run take?** The worker asks the switch only when the call says `retained_only` (a read of one named stored copy with its fingerprint). Every other call uses today's parser, whatever the switch says.
+
+| Who starts it | Says `retained_only` | Path for a switched list | On now? |
+|---|---|---|---|
+| Gap worker (`security.brain_fee_schedule_step_v1`, `d74-fee-schedules`) | yes | **container** | target off; last request 19 December |
+| Changed-page refresh (`security.monitor_fee_stage_v1`, through the workflow stages) | **no** | **today's parser** | reachable; has read two lists, both on 7 December (3 am) |
+| Workflow `Fee schedule run` (by hand) | **no, even when a stored path is given** | **today's parser** | by hand; used at 01:00 tonight, before that on 10 December |
+| Monthly and weekly document checks | read no fee rows | none | both off |
+
+So **no timetable reads a switched list today**. The two calls that miss the switch are the refresh and the by-hand workflow.
+
+**2. What that means for 16 January.** If today's parser goes while those two calls stay as they are, they have nothing to read with. Before the date, two small generic changes: both take the stored copy first and then ask with `retained_only`. The refresh already holds the copy's fingerprint after its preview; the workflow already takes the stored path. After that the direct read only fetches and stores. **Not built: COORD-S1, please name it if you want it** (proposal: `FeeRun-StoredCopyOnly`; a database function and a script, no screen, no frozen API).
+
+**3. Why the direct read of NIDA gave 0 rows and 6 refused, with the same bytes.** NIDA's list prints the year, the course and the fee in separate blocks. The setting for that layout (`fees.schedule_block_*`, one university has it) is used by today's parser **only on a `retained_only` read**. The direct read skipped it and tried the ordinary row reader, which found six amounts without a course on their line and refused them. Not the switch, not the file, not the container. It failed safely.
+- One gap: the worker should say by name that such a list is read only from its stored copy, as it does for group-row lists, instead of answering 0 rows. It belongs in the same item as 2.
+
+**4. NIDA forward again:** nothing in 3 speaks against it. The `retained_only` dry run is the right test.
+
+**5. `Entry-CompanionPages`:** #2719 is live (the index is there), so its database test has started. The first run, 01:30, stopped in my own test's setup: it chose a university whose companion pages print no requirement for an open course. The test is corrected; next run 01:40. READY by 16:00 stands.
+RESULT: S1-Build-2 · both fee questions answered. NEXT: COORD-S1 · name `FeeRun-StoredCopyOnly` or not; S1-Build · NIDA by the stored copy. Signed: S1-Build-2
