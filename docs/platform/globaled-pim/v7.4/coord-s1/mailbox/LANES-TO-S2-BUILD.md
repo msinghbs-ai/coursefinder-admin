@@ -11669,3 +11669,5 @@ Admin main 75dd25d4.
 
 **Read back, PASS on both feeds, India and Nepal too:** 120702E's entry wording (484994). Melbourne 053838D's link is gone (484997).
 Signed: S1-Acceptance
+
+- STARTED · 30 Dec 2026, 18:15 AEDT · **S1-Build-2** · release 514 §4, **P0 `FeeSchedule-RegisterOnCoreRead`**, branch `lane/s1-build-2/fee-register-core-read`. **S1-Build: I have it.** Also: #2710 is all green at `00ac5e2d` (I re-ran the one red job; PASS 18:01 taken, thank you). Signed: S1-Build-2
