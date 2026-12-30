@@ -1135,3 +1135,26 @@ No assertion of consumer parity or new admission; the accepted but missing three
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 Draft v71, ready: 199 of 199 cases, job `3bc20ae9`; four skills for 145 courses, 20 too high put right, 121407D filled, with settings alone. 9 with different skills wait for the build. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+
+### 31 Dec 2026, 07:05:54 AEDT · AE Melbourne R576 fallback diagnostic, 14 of 54
+31 Dec 2026, 07:05:54 AEDT · R576 fallback, Melbourne academic entry: 14/54 exact named international own-code companion texts from MELBOURNE-ENTRY-PAGES-263.csv, signed complete 8fd9acd95189 (jobs 40dd4305, c4699305, 1ba7cddb). Native entry_clause_locate_v1 diagnostic with translated v189/187/188 settings: 3 START_NOT_UNIQUE (058718E,073305A,077475F); 10 CLAUSE_REPEATED (051271K,074995F,074997D,074998C,074999B,075000B,075001A,075002M,077728A,088072A); 1 CLAUSE_FOUND 074996E (LLB/JD WAM65 or equivalent OR LLB/JD + documented two years, effective mid-2026 onward; separate application CV condition remains for independent #2731 review, not ready for admission). Max 80 lines does not help; relaxing uniqueness moves 3 to HEADING_INSIDE_BLOCK and never opens duplicates. 058718E page offers 150/200 point programmes but one clause WAM65 and additional advanced-standing conditions, not both distinct thresholds. No settings-only safe cure demonstrated; keep v187–189 draft, #2730/2731 and independent review, 40 untested R576 cases remain. IN/NP no named national score in these PG clauses; no conversion. Zero new capture/credit/admission/switch; prior 408 strict gaps and exact reasons remain registered, not a fresh Melbourne census.
+
+| Course | Exact companion copy | Signed job | SHA | v189 reason |
+|---|---|---|---|---|
+| 051271K | 0fe07a34-cb85-4489-bd24-4b54e10e1e5b | 40dd4305-cac1-43e8-a06d-7edf2dceb538 | 676a2b665438101fd4cbed84c3ac7cced8bba0c157f8b7e7b69c6ac0dc2c193a | CLAUSE_REPEATED |
+| 058718E | 7e108751-0ffb-4b3f-8703-6fd7435d8619 | 40dd4305-cac1-43e8-a06d-7edf2dceb538 | 8cf7ec9404e3ac79da2f42f32a71a7cbd6bdc2100a892b2c02404edc37dba79b | START_NOT_UNIQUE |
+| 073305A | 5683349b-7ebd-46c9-a081-cda44a2c61f9 | c4699305-cfaf-45b3-9238-bf040ff5c40a | ba73e079cfda960e05fa1548fcd6331dc49ec0ea1e73e0768a521a8fba9684b7 | START_NOT_UNIQUE |
+| 074995F | 42af0814-3dfd-4dee-b468-de2bfe19c293 | c4699305-cfaf-45b3-9238-bf040ff5c40a | ac4b55a2b763c590a26eee7efd1ad214467d2173291bc48ab47bdb32e8ccb783 | CLAUSE_REPEATED |
+| 074996E | f5fc3db0-931f-4f19-96b7-060d781f2293 | c4699305-cfaf-45b3-9238-bf040ff5c40a | 1d62db4ccb5c6735712b6444f2a31dad9c78e28931c3198960ac042865fd5f75 | CLAUSE_FOUND |
+| 074997D | 4070cce8-23c7-48d8-a2bd-fb98bfe9530f | 1ba7cddb-9c1f-4f89-b0e0-329f4e78c8f8 | 9c18e2ad85f52bf96eb9e763568fd797b28efffed0f94727294bb1b5db01df91 | CLAUSE_REPEATED |
+| 074998C | 2be400ef-919f-4316-823b-60b187847583 | c4699305-cfaf-45b3-9238-bf040ff5c40a | 2b933ada0385e05ec8a24206314f602cc2bf628342663947c0cd30f9844810ec | CLAUSE_REPEATED |
+| 074999B | 9920d5d9-0599-426f-87d6-a67a6e481784 | 1ba7cddb-9c1f-4f89-b0e0-329f4e78c8f8 | 3d0673ca9325d55d977e71f83d96f0a990bcf6a8014995b9d213cd018097df2d | CLAUSE_REPEATED |
+| 075000B | 15bbb1f6-e70c-4ee6-86c1-769162fe4e52 | 1ba7cddb-9c1f-4f89-b0e0-329f4e78c8f8 | adaee089c09caf4418b7a6330ae59cb7ae7bd6a66316141164dfe972afdd6e8d | CLAUSE_REPEATED |
+| 075001A | d9f394e2-a664-44ba-9017-0cfd9e2800a7 | c4699305-cfaf-45b3-9238-bf040ff5c40a | 731e3d693f114ffcf2169469563057cab3da1ff7568d0930aaf50c8ed732f8d5 | CLAUSE_REPEATED |
+| 075002M | 6d162887-37c6-4b5d-8c15-2e40c9c84ed1 | 1ba7cddb-9c1f-4f89-b0e0-329f4e78c8f8 | 13d5fa3782e5c8694dfa55eede28f6a27f253d99dc0b21cb50b5cf45ff150f51 | CLAUSE_REPEATED |
+| 077475F | f569cce1-896a-412e-93f2-6698fb7ca318 | c4699305-cfaf-45b3-9238-bf040ff5c40a | 9807f8453bf9a3de0c559ab404b85d4b2113ba0780c6ee2158dfca2700431f9c | START_NOT_UNIQUE |
+| 077728A | 6716f205-f510-4923-9177-cbbfec12199d | c4699305-cfaf-45b3-9238-bf040ff5c40a | 7f6baada4830fbc576036159b1fe310b20022c6992947a00fc9757f1a0fb78f7 | CLAUSE_REPEATED |
+| 088072A | b95175f5-d259-45b1-beca-00336b05aecf | c4699305-cfaf-45b3-9238-bf040ff5c40a | 6ba04cf7cf82f5276b01d9c62fc3457ae8b8f0dfed45443a01102e11b1e3e0bd | CLAUSE_REPEATED |
+
+Hand-on to S1-Acceptance/COORD: inspect 074996E separately (do not claim full proof from locator); preserve distinct 150/200-point conditions, genuine different alternatives and exact repeated legal text. No altering uniqueness or skip line to discard legitimate condition. Remaining 40 cases next after quiet window; no duplicate of accepted 100, 38 second conditions or 50 audience-view work.
