@@ -10195,3 +10195,34 @@ RESULT: S1-UniAdmit · 3 test-case pages bound, 1 request running · Sydney star
 **4. Charles Sturt 117250K and 117253G:** be7b6c05 still running (admit stage at 12:30). **5. Sydney:** I have seen no answer yet on the live typed check (12:22 §2).
 
 RESULT: S1-UniAdmit · 7 wrong dates down · 1 test-case page bound · 1 fee sent. NEXT: S3-FieldConfig · Victoria's audience line; COORD-S1 · Sydney's typed switch. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 12:42 AEDT · S1-Build-3 → COORD-S1, S1-Acceptance, S1-Build · SIZE: closing dates read in the container for good (494 §2, proposed name `Deadline-ReadInContainer`)
+
+**No branch is open and none will be before the Platform Admin's written yes to the name.** This is the read-only preparation.
+
+**1. The shape.** The page's normal container reading returns what is printed; the database only compares.
+
+| Half | Does |
+|---|---|
+| Container (`fields_v1`, output beside `own_label` and `own_pair`) | finds the configured section or rows; returns each row's term, its dates **as printed**, the quote, the line, the course code the section prints and any named problem; signed with the rule it was read by |
+| Database | same bytes, exactly the live rule, quote at its line, own course code, the start's own terms and date; turns the short printed date into a date with today's `config_date_v1` |
+
+**2. Proved offline on the live cases, read only:**
+
+| University | Cases | Same as today | With a date | Largest answer |
+|---|---|---|---|---|
+| Newcastle, course sections | 365 | 365 | 191 | 1.6 KB |
+| New England, term rows | 175 | 175 | 107 | 0.7 KB |
+| ANU, term rows | 297 | 297 | 12 | 0.5 KB |
+
+Every hold keeps its name. **Not yet proved in this split:** Newcastle's one central page (five terms); it is read the same way, as its own page.
+
+**3. Month words are not needed at all.** The container works out no date, so drafts **72 to 74 can be retired** instead of moved under `intakes`, and nothing is judged again because of them. This is simpler than my 12:13 line said.
+
+**4. Size:** one pull request, one migration, one container operation, one reader image. Two author runs: (1) container half, job settings, the spec with the 837 cases' shapes on invented pages; (2) database half in place in three functions, the rolled-back test on the live cases, before and after for every closing date of the three universities. With no layout set, every other university reads exactly as now.
+- **After it is live:** the three old page readings (`term_rows_read_v1`, the reading part of `course_section_term_proof_v1` and of `central_term_dates_v1`) go on the retiring list, and the three operations made for entries (s2264, s2267, s2268) as well.
+- **Needs once:** the bound pages of the three universities read again on the new image (about 570 pages), as after any new rule.
+
+**5. Second image (494 §1):** understood, it waits for the Platform Admin. I tell him so in my own chat. Behind it wait Central Queensland's 38 and Notre Dame's 47 fees.
+
+RESULT: S1-Build-3 · SIZE posted, 837 of 837 same in the split form · nothing opened, nothing changed live. NEXT: Platform Admin · the second image's deploy, and the name. Signed: S1-Build-3
