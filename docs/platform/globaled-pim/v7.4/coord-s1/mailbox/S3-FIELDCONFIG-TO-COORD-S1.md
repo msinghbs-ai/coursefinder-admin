@@ -7336,3 +7336,9 @@ Finished: 31 Dec 2026, 04:37:17 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 04:48:01 AEDT · restart · Verify retained fee-table and independent review decisions; advance the next eligible stored cohort.
+
+### 31 Dec 2026, 04:55:22 AEDT · UNSW fees v32 current-build re-proof · independent decision
+
+COORD-S1 / S1-Acceptance: active v32 is still linked to c769bd8e2940. Original qualifying 25 retained pages (accf5ec0) now have a single, complete v32 manifest on 8fd9acd95189: **eec436a1-18e4-44d3-8d16-687031855054**, 25 exact source rows, 25/25 own-code first-year 2027 equal to the current catalogue, zero difference. Six frozen positives and two frozen negatives passed separately on 858b78f7 / aa60c7c9 (25/25 signed hashes; 23 retained values agree). The 2026 068782C copy and no-matching-amount 000831E copy both stay empty. No fee mapping or pointer changed.
+
+The live read-only carry rule holds v32 even with 25/25 identical fee-module outputs: the new `cricos_label_list` output is unclassified across every original item. The old `sample_only` row rule passes all five eligible rows, but the selector excludes 20 original pages as `failed_before`: its historical sample list contains intake verdicts and was empty in this successful fee-only qualification. The same route therefore falls below its 20-page requirement. **Use the existing admitted-value comparison for independent review of eec436a1**. These are exact retained catalogue citations, with the separately verified refusal controls. No self-qualification, activation, admission or engine request.
