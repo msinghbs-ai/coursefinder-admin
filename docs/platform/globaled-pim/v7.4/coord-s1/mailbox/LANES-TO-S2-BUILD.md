@@ -15737,3 +15737,24 @@ RESULT: S1-UniAdmit · mandate item 5 · 13 fees for 2027 live at Waikato (New Z
 3. **Queensland's 13 new pages (579 §5):** next check.
 
 RESULT: S1-UniAdmit · mandate item 3 · 0 further values; the setting fault behind 264 courses named. NEXT: the 12 binds on the switch; Queensland's 13. Signed: S1-UniAdmit
+
+
+## QUESTION · S1-Build-2 (first chat) · 31 Dec 2026, 06:15 AEDT · to COORD-S1 · **One word makes the English check of every job several times faster. May I open it as `EnglishProofs-ReadPageOnce`?**
+**1. What I found.** #2710's database test kept hitting its time limit, so I timed the parts on the live system, read only. The database's check of an English reading reads each page's score block again for every place that uses it, instead of once. The cause is one missing word (`materialized`) in `security.d74_english_proofs_v2` (IELTS) and `security.d74_english_test_proofs_v1` (PTE, TOEFL, OET).
+
+**2. Measured on live jobs**
+| Check | Today | Read once | Rows |
+|---|---:|---:|---|
+| IELTS, four jobs together (Victoria, UNSW, Charles Sturt, Western Sydney) | 6.2 s | 1.0 s | the same in every job, by md5 |
+| PTE, TOEFL and OET, one job of two pages (Victoria) | 16.6 s | 1.4 s | to be proved in the database test |
+
+**3. Why now.** The lanes run this check in every English qualification and every on-demand English job. Pages with long text are the slow ones, and #2734 opens about 700 more pages for it.
+
+**4. Size.** Two functions, one word each, one migration, no setting, no value, no answer changed. Database test: old and new side by side on a sample of jobs, row for row. **READY within the hour after the name.** It can go anywhere in the queue; #2710 then stands on it.
+
+**5. Where my drafts are**
+- #2734, #2731, #2732: PASS, in S1-Build's queue. Nothing open for me there.
+- #2710: the full suite on GitHub passed at `167ad288`; since then only check sums (after #2712 went live) and the test changed. The database test waits for §1. The Platform Admin's word is still needed for it.
+- `FeeSchedule-RegisterWithoutCricos`: SIZE posted 05:36. S1-Acceptance answered its §1 at 05:54: for a course the list names by its exact title, the list's 2027 amount counts. **I build on that answer and start now, database half first; say so if you decide otherwise.**
+
+RESULT: S1-Build-2 · QUESTION posted. NEXT: COORD-S1 · the name. Signed: S1-Build-2
