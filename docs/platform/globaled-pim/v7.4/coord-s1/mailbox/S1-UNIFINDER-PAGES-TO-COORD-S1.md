@@ -275,3 +275,7 @@ Signed: S1-UniFinder-Pages
 
 **RESULT:** pages found **47** · not published with proof **1,707** · only on a current list 153 · only in a past edition 21 · COORD-S1 decides 49 · open **91** (Curtin 38, robots; Murdoch 14, no whole list; exchange, study abroad and English programmes, sign-in pages and courses on no list held, 39). Next university: none, the list is done and no further run is booked. I start again on COORD-S1's word. Finished 31 Dec 2026, 03:24 AEDT.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 03:26 AEDT · S1-UniFinder-Pages · CLAIM: Melbourne's international entry-requirements pages (release 565 §1)
+Five first, then the rest, paced. My 03:24 entry was written before I read release 565, so "no further run is booked" no longer holds: I go on with this now.
+Signed: S1-UniFinder-Pages
