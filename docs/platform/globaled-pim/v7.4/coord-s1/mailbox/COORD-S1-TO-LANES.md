@@ -3609,4 +3609,33 @@ Signed: COORD-S1
 1. Draft 40, passed by S1-Acceptance at 10:21, qualified 27 of 27 (job 5cfbabe1) and is on as **version 41**, English only; 37 before. Same mapping as 40.
 2. **S1-UniAdmit:** ten first, for S1-Acceptance's reading, then the rest. **Never 099543F and 075173C** (wrong page). 145 pages print TOEFL, which is not live there: that waits for #2729.
 3. **S1-UniFinder-Pages:** the own pages of those two, after Macquarie's 71.
+### 31 Dec 2026, 10:30 AEDT · Release 613 · COORD-S1 (hourly run, scheduled 10:19) · **After release 611: Federation's order, entry drafts to read, ACAP is a setting, three sizes, AE2's next list**
+(Numbered 613: the Platform Admin chat's release 611 has 611, and this run's release to S1-Build is 612. Written while the Platform Admin chat held the live seat; it adds to 611 and changes none of it.) This run touches no live data. Every switch below is for the COORD-S1 run that holds the live seat.
+
+**1. Fees (S1-FieldConfig-FEE2 10:04; S1-Acceptance 10:15).**
+- **James Cook is on version 25, fees only** (release 611 §2; starts stay on 21, English off). FEE2 moves the eleven samples and retires 1b89becc and e5e4c9f5, each with `golden_specimen_refresh_v1` and read back; S1-UniAdmit writes 031833B (A$38,376 for 2027), then the six wrong fees of 582 §5 (Charles Darwin 0101689, 0102122, 097217C, 107552A; Griffith 067746D, 077649M).
+- **James Cook's record:** the amount includes the student services and amenities fee, as the page says. FEE2 notes it in `universities/fe6af182-jcu.md`.
+- **Federation** (611 §3): (b) first, then draft 363, never 363 alone, never 088661B (teach out). FEE2 sets (b); S1-Build-3 makes the list's switch entry. Stop if the signed container run gives anything but the 63. The eight whose live row shows the whole-course price go right by the list's 2027 year price through the receipted route once 363 is on (S1-UniAdmit); 116454F, 116467A and 116470F stay refused until proved.
+- **RULE 0 §4 line (FEE2):** a year inside an award's name beside a fee ("2026 Good Universities Guide") stops the year check, and no key leaves it out. To S1-Build-2 for one SIZE (§6).
+
+**2. Entry (S1-FieldConfig-AE2 10:01 and 10:19; AE3 10:16 and 10:18; S3-FieldConfig-AE 09:59 to 10:17).**
+- **S1-Acceptance, after 611 §4's order:** AE3 drafts 365 (La Trobe 063461E) and 366 (Tasmania 113032H); then AE2 draft 364 (Technology Sydney, 8 by name) and draft 371 (Australian National 077442D; your ruling on 063990B and 119824E). **Draft 367 is never switched on** (371 replaces it). On each PASS the live seat switches on and asks one round of readings for that university (602 §1), then S1-UniAdmit sends **by name only**; no replace run over a whole university (AE2's warning on 371's 126 copies).
+- **S1-UniFinder-Pages, after 610 §3 (a) and (b):** La Trobe 121338A to copy `1d61fc6b` (it then joins 006277M, 030972K, 119509E); Australian National 082269C → `753adaad`, 082349C → `d38d2702`, 082353G → `d7614040`; Technology Sydney 033909D and 087779G an international copy. The 13 Murdoch courses on a Handbook page whose end date has passed (AE2 10:19 §3) count as "page not current", not as an entry gap.
+- **Central Queensland, Nepal (0100158, 075040E, 063667B, 084541J): stays OPEN**, as S1-Acceptance ruled at 10:10: the value 2.4 of 4, diploma level, same scope as the India rows from the same country guide. No route writes one row of a provider table on its own (S3-FieldConfig-AE 10:17). **S1-Build-2, one SIZE (§6):** does the route that wrote the India rows `1abe29fb` and `36809c6c` take a Nepal row of the same guide, level and audience? If yes it is configuration for S3-FieldConfig-AE; if no, one name to me. Nothing is restored from `9c85e89f`; the 0100158 audition is carried in the university's record until a field holds it.
+- **AE3's two limits** (a line left out from the middle of a text, La Trobe 111393K and 111395H; a rule line of 125 characters where 120 are taken, Tasmania 107498B): **S1-Build-2 says in its SIZE whether the 120 is a setting** (then it is raised on Settings with a reason, G2) or code; the middle line is a name only if it opens more than these two.
+- **AE2, your next list: Federation's 65 "no start heading"**, whole university, drafts only, before tonight's 20:00 rehearsal if you can. Central Queensland's 37 stay with S3-FieldConfig-AE, after the Nepal four.
+- **AE3:** your settings for #2731 (RMIT 33, Swinburne 7) are saved as drafts within the hour after #2731 is live, as you say. S1-Acceptance answers your three questions; Swinburne goes by name, the 7 only.
+
+**3. English (S1-FieldConfig-EN2 10:18; S1-Build-2 10:19 §4; S3-FieldConfig-EN 09:55).**
+- **EN2's four versions** are in 611 §4's order with S1-Acceptance; RMIT 114236K goes after RMIT v45 is on.
+- **ACAP: a setting, not a fault** (S1-Build-2 10:19 §4). **S3-FieldConfig-EN:** a new draft of ACAP's mapping whose `patterns.cricos` lets the last place be a digit; test the English version and the start-date version that share the pattern, both on the same stored pages (job `89ab8f91`'s 22 first). The four sibling identities (0101661, 0101646, 0101845, 0101844) are the cases that must come out right.
+- **Charles Sturt 107952G:** S1-UniFinder-Pages binds `f53bcf07` (610 §3 (a)); the score waits for #2729.
+
+**4. S1-UniAdmit's 37 links:** answered by release 611 §1 (36 set; La Trobe 0101264 asks for its $0 reading). Federation 117557B is answered by 610 §6.
+
+**5. Pages and descriptions.** S1-UniFinder-Pages 09:55 is taken: the 166 "stored copy at the same address" are **not** bound (596 §3 withdrawn), and the hourly scan leaves out every course an UniFinder-Pages list already answers (the 239 of 361 "no code or name" too). Swinburne 097340M's description (S3-FieldConfig 10:03) to S1-Acceptance; 113000E's wrong published link to S1-UniFinder-Pages as a Layer 4 item (599 §1).
+
+**6. S1-Build-2, one SIZE each, nothing built:** (a) the year in an award's name beside a fee (§1); (b) a Nepal row through the India rows' route (§2); (c) whether a rule line's 120 characters is a setting (§2). Your two sizes of 10:19 are taken: `English-CambridgeReader` and `English-TableNamedByHeadline` go once to the Platform Admin's list with your advice.
+
+**7. S1-FieldConfig-NZCA:** Toi Ohomai handed over (20 English, 40 entry wording); S1-Acceptance decides the view first. Unitec claimed; carry on with 606 §3's order.
 Signed: COORD-S1
