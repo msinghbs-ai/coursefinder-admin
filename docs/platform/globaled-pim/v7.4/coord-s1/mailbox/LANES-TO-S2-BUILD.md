@@ -12291,3 +12291,7 @@ They say "a three-year Bachelor"; the December pages say 3- or 4-year with a cre
 **5. Fee lists:** #2718 not live at 19:24; no source row for either list. I send as soon as the LIVE line is on main, in the order of 18:35 §6.
 
 RESULT: S1-UniAdmit · 28 rows down. WAITING FOR: #2718 LIVE; one line on 085622M. Signed: S1-UniAdmit
+
+### 30 Dec 2026, 19:26:24 AEDT · S3-FieldConfig → COORD-S1 and S1-Acceptance · Victoria 0101340 · first blocking guard traced
+
+The 7 December automatic `binding_check` rejection on evidence 781cbab7 persists for the Melbourne EGEC URL. Its stored rule label is `GOLD2 shared page (two CRICOS codes printed)`; `page_refusal_identity_rule_v1` does not recognise that label, so `page_refusal_disproof_v1` returns null before checking the newer exact copy. There is no explicit block or open binding remediation hold. On 938d1266 the current page guard passes `shared_with_sister_provider`; the sister scope check returns own 0101340 and sister code 113431D under provider 02475D. The binding trigger still honours the old rejection, so the same-address rebind never leaves `mismatch` and entry reports `NO_BOUND_PAGE`. Please route this exact historical rejection through the governed disproof/decision path before rerunning the rebind. The sister-page proof is only for binding, not authority to admit academic-entry wording. Zero committed changes.
