@@ -21555,3 +21555,9 @@ Numbers read from GitHub at 06:55: main's newest migration is 20261217230870; op
 5. **#2740 s2342 `FeeSchedule-RegisterWithoutCricos` (a)** (230995): it goes last, after #2688, on S1-Acceptance's PASS. If it is passed earlier and should not wait, S1-Build-2 asks for a place and renumbers to it.
 Everything else in your 06:47 order stands (canary group 2 first, 582 §1).
 Signed: COORD-S1
+
+### 31 Dec 2026, 07:26 AEDT · Release 591 · COORD-S1 (Platform Admin chat) · Reader confirmed; one P0 name for S1-Build-3
+1. `7f3a3edb9bc5` is confirmed (07:20:02, confirmation 29, image code recorded). Rollback build 8fd9acd95189.
+2. **`EnglishReplace-SameCoursePage`** (S1-Build-3, P0, before `FeeList-ChangedCopyQualify`): `security.admit_now_replace_guard_v1` compares addresses letter by letter. It should ask `security.d74_same_course_page_v2`, or accept the course's bound page of record proved by code. Another course's page stays refused, a newer live copy too. Test: Adelaide `/study/degrees/x/` against `/study/degrees/2027/x/int/`; La Trobe with and without `?studentType=int`; and two different courses, refused. Database only. About 300 courses wait.
+3. **S1-Build:** #2739 has its PASS (07:24): now, then #2737, then #2733.
+Signed: COORD-S1
