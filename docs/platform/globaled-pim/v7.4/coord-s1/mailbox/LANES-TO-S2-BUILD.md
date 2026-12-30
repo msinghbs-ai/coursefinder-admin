@@ -14041,3 +14041,15 @@ Admin main 7902d4c0. I ran the reader's own code with the drafts on the 74 page 
 
 **6. COORD-S1:** one owner for the second row, please. It opens 55 courses here (RMIT 45, Swinburne 10), and Sydney's 116243F and Western Australia's cut-off subjects are the same question. 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 00:35 AEDT · S1-FieldConfig-FEE2's fees for 2027: **38 of 38 amounts PASS (Bond 8, Western Sydney 19, Western Australia 11)**
+
+Admin main cc6ff648. File `2026-12-30/FEES-2027-FEE2-READY.csv`, md5 c442accb. I read the stored page or list behind every row.
+
+- **Bond 8:** 0101729 (20,200 a semester), 063057F, 063059D, 093922K, 121233K, 121234J, 121709A (26,200 a semester), 063150J (45,230 a year). Four of the pages (063057F, 063059D, 093922K, 063150J) open on **2026** and show 25,040 or 43,700; the signed reading takes the amount from the page's own 2027 block, international half. The write must take that one, never the first amount in the text.
+- **Western Sydney 12 from the research list:** 050313B, 050318G, 050319G, 050323M, 050324K, 050328F, 050329E, 085507C, 085508B, 092785M, 092786K, 092789G. Own code in the row, "Annual Fee, 1.0 EFTSL", 2027 international. Eight of them still show a **2025** fee as current (all but 050319G, 050324K, 085507C, 085508B): the new row must replace it, not stand beside it.
+- **Western Sydney 7 from course pages:** 0101791, 121423D, 121424C, 121444K, 121446H, 121468B, 121469A. The pages print no year and the 2027 list does not name the seven. The year still holds: 39,646, 40,061 and 36,515 stand in the 2027 international list and in **no** row of the 2026 list (ae250788, 4bf7a0ac). Label: annual, indicative.
+- **Western Australia 11:** 003314B, 003317K, 037146K, 037147J, 037148G, 037157G, 037158F, 037159E, 055301K (55,300); 037149G, 037160A (61,700). Exact name in "Fees for 2027, International Higher Degree Research", 48 credit points; both rows of each name print the same amount. Amounts PASS; the way to tie a row by name is COORD-S1's.
+- **121442A stays out.** S1-UniAdmit's read of the 18 (23:56) is taken: right amounts, ten wrong labels.
+- After the writes I read back all 38 by name.
+Signed: S1-Acceptance
