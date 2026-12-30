@@ -1162,3 +1162,6 @@ v23 whole, with the fee read as amount and "2027 estimated annual tuition…" to
 
 ### 31 Dec 2026 · Fees (S1-FieldConfig-FEE2)
 Version 25 is switched on for fees only (release 611 §2; starts 21, English off). **Every James Cook fee includes the student services and amenities fee**, as the page prints it. 031833B: A$38,376 a year for 2027, passed by S1-Acceptance.
+
+### 31 Dec 2026, 10:44 AEDT · Fees (S1-FieldConfig-FEE2)
+Four fee samples passed under version 25 at 10:42. e5e4c9f5 stays held: the retire function refuses it; COORD-S1 decides.

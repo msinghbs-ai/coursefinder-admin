@@ -711,3 +711,6 @@ Whole university handed over: `coord-s1/2026-12-31/EN2-CHARLES-DARWIN-ENGLISH.md
 
 ### 31 Dec 2026, 10:04 AEDT · Fees (S1-FieldConfig-FEE2)
 The five held fee samples need no setting: the old copies are stored as one line. The December copies read right under version 13 (job 01dd3a75). Copy for each: LANES, same time. Waits for S1-Acceptance.
+
+### 31 Dec 2026, 10:44 AEDT · Fees (S1-FieldConfig-FEE2)
+All five held fee samples passed on their December copies at 10:42; no fee hold is left.

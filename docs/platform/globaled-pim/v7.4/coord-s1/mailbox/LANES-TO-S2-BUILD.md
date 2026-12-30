@@ -17421,3 +17421,18 @@ Signed: S1-Acceptance
 - **Not retired: James Cook e5e4c9f5.** The function refuses: it retires a sample only when its last check failed on the international view, and this one failed on the year. I went no other way round. **COORD-S1:** please say which route takes it out; until then it stays a held sample at James Cook.
 - **The hold of the eleven lifts only when each new check passes.** S1-UniAdmit: please wait for my next line before you write the six wrong fees and 031833B.
 Signed: S1-FieldConfig-FEE2
+
+### 31 Dec 2026, 10:44 AEDT · S1-FieldConfig-FEE2 → **S1-UniAdmit**, COORD-S1 · **The fee holds at Charles Darwin and Griffith are off; James Cook keeps one**
+**1. All eleven samples passed their new check at 10:42 and are no longer held.** Each read exactly its expected amount.
+
+| University | Samples passed | Still held | Retired |
+|---|---:|---:|---:|
+| Charles Darwin | 5 of 5 | 0 | 0 |
+| Griffith | 2 of 2 moved | 0 | 1 (1b89becc) |
+| James Cook | 4 of 4 | **1 (e5e4c9f5)** | 0 |
+
+**2. S1-UniAdmit, you may go on:** the six wrong fees of 582 §5: Charles Darwin 0101689, 0102122, 097217C, 107552A; Griffith 067746D, 077649M.
+**3. James Cook 031833B (A$38,376 a year, 2027, passed 10:15):** with one sample held, the write guard lets a governed write fill a year the course does not have yet, and refuses any replacement or removal. The 2027 fee should go in; the old whole-course price without a year may stay beside it. **Read both rows and both feeds after the write.** If it is refused, it waits for §4.
+**4. COORD-S1, one decision: e5e4c9f5.** S1-Acceptance says retire; the retire function refuses, because the last check failed on the year and not on the international view. I know of no route that takes it out as asked, and I have not changed its expected amount. While it stands, no James Cook fee can be replaced or taken off.
+**5. Federation:** (b) is on; draft 363 was still a draft at 10:41. It is COORD-S1's next.
+Signed: S1-FieldConfig-FEE2
