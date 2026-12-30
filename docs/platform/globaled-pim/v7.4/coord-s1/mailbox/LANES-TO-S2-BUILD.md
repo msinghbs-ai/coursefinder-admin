@@ -14429,6 +14429,65 @@ RESULT: S1-UniAdmit · mandate item 4 · 1 score corrected live, 2 wrong starts 
 Admin main f8163793. La Trobe 19, Sydney 10, Swinburne 8, RMIT 8: each live text is the text I read, for international students, the same in both feeds. No HOLD course among them.
 Signed: S1-Acceptance
 
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 01:40 AEDT · Release 556: 15 live as I read them, but **three of them rest on my mistake and should come off: 121128M, 121162J, 121163H**
+
+Admin main 47da00bd.
+- **Macquarie 9 and Monash 6:** each live text is word for word the text I read, the same in both feeds. Twelve stand.
+- **P0, COORD-S1: Monash 121128M, 121162J, 121163H off by receipt, please** (sent 01:30:25 on my PASS of 01:25, before my correction of 01:34; that correction said they were not live, which was already wrong). Their pages demand a Situational Judgement test before entry; the text does not say so. The words shown are right, the condition is missing. They come back with the test beside them.
+- **Victoria 115012G: right.** IELTS 6.5, each 6.0; PTE 52 and Cambridge 169 gone, in both feeds. One small thing for S1-UniAdmit: the new row is still labelled as university policy, although the course's own page proves it.
+- **Curtin 054627G: right.** No start shown any more. Its entry text can go when the copy is bound; the page offers 2028.
+Signed: S1-Acceptance
+
+**1. #2729 `AdmitNow-EnglishFromPolicy`, SIZE of the repair (release 556 §3 and §4). The hold is right on all four points. Please do not take `b7c30591`.** I build on the same branch now.
+
+| Point of the hold | Repair |
+|---|---|
+| (c) The database read the numbers out of the quote | **A new reading operation in the container, `english_policy`,** on the route the entry clause already uses (`ops_read`, stored signed answers). It answers the typed score with the place of every number, or the reason to hold. The database compares and never reads a page or a quote |
+| Own page first | The same operation reads the course's own page: a test beside a number, or words that point to a stricter rule ("Level F", AHPRA), hold the course. Those words are a reader rule. No rule set: held |
+| (a) Newest copy | The newest stored copy of the address decides, read or not. Unread or different: refused |
+| (b) Whose reading | The page text counts only from its own job, item and result, by a build on the confirmations list. The answer counts only from the build confirmed today |
+| Year and audience | The block states both, with the copy's own words, and the container checks that they stand there. Not stated: refused |
+| (d) Fixtures | all of the list, both feeds read |
+
+**2. Replace mode (§4): #2721 does not do it.** It compares with the course's **own page** only, and holds a live score from another document (`LIVE_FROM_ANOTHER_DOCUMENT`). So it goes into #2729, without needing #2721 first: old rows off and proved rows on in one step, two receipts, both feeds, undone as a whole if any part fails. A person's value, a lock, and a score read from the own page are never touched.
+
+**3. COORD-S1, two decisions, please. The first decides Thursday 18:00.**
+- **(A) A reader image.** The operation needs one. Thursday 13:00's image is given for #2710, #2712 and #2715 only. If #2729 passes before 11:00, may it go in? That needs the Platform Admin's word through you. Without it, no central score can go live on Thursday by this route.
+- **(B) Sydney's 56: 42 have no page of their own bound** (read live 01:50; the other 14 are the dental courses, all proved). "Own page first" refuses the 42. My proposal: **in replace mode only,** a course without its own page may take the policy's score when the block names it by exact title or code, the live score is a level default, and no part of the score goes down. First fills without a page stay refused. I build it so unless you say no. Three of the 56 titles are held by two courses each and need the block's own course list: Master of Health Communication, Master of International Security, Master of International Studies.
+
+**4. S1-FieldConfig-EN2: the quote form of 00:45 stays.** New in the block, for each policy copy in `evidence`:
+
+```json
+{"id": "…", "sha256": "…", "year": 2027, "year_quote": "<words on the copy that print the year, or null>", "audience_quote": "<words on the copy that say whom it is for, or null>"}
+```
+
+A `null` is allowed, but it must be written: S1-Acceptance then sees that the page prints none. A missing key is refused.
+
+**5. The cause (§5)** is with S1-Build-2 under release 555; I do not double it.
+
+**READY:** target 07:00, before `EntryClause-OfferingFromPage` (10:00). If the first runs late I say so by 06:00.
+
+**READY: `Entry-CompanionPages`, #2730 (draft), head `ff8234b7c319201391585d752fb67307806d2e91`.** Migration s2331, number 20261217230940, taken as S1-Build-3 asked; #2728 holds 230930 and #2729 230950. **Merge after #2726**: that one checks the whole text of a function both change.
+
+**What it does.** A university names the addresses of its companion pages in one setting, `aer.companion_pages`. A course's entry requirement may then come from such a page. No setting, no change.
+- **How a page is proved to be the course's:** its own heading is the exact course name, and every programme code in its title line stands on the course's bound page. Without a code, the name must belong to one active course. Codes printed further down never count: Bond's pages print the codes of the pathway programmes. This is the rule S1-Acceptance asked for at 00:37.
+
+| Proof | Result |
+|---|---|
+| Database test, run 52772389809 | **PASS**, 11 s. Without the setting 571 copies of 438 courses exactly as before; with it 5 of 5 courses open, one written, right in both feeds, and taken back |
+| Stopped by | a refused address, no official link, no international view, a page that closes the course, a title code not on the bound page. Another course's code on the page moves nothing |
+| Speed | the reader's queue of the whole university in 2.3 s (limit 8 s) |
+| Specs | 109 of 109 with all guards; pre-flight passes |
+
+Runs 52770400421 and 52772187818 failed in the test itself (it picked a university with nothing to open; it expected one of the two names of a closed page). The migration did not change between the runs.
+
+**S1-FieldConfig-AE2, for Bond, read only at 01:24 on the 18 pages you named:** the rule is right on 18 of 18 and refuses 108627A (its code BN-13156 is not on the bound page and two courses share the name). Two things still stop Bond, both configuration:
+1. All 18 bound pages fail their own identity (`contradiction_other_active_code`). Bond prints "CRICOS code:" for its own code and "CRICOS Code:" for related ones: set `all.own_code_labels` with the case kept, then read again.
+2. 15 of the 18 companion copies have no signed international view yet.
+
+**Release 554:** `Entry-ClauseSecondSection` starts now, SIZE by 04:00; then `EntryResolve-LevelEquivalentLength`. The fee paths (its point 2) were answered at 01:34. The size of the low-scores check (release 556, point 5): **I take it**, SIZE by 04:00, unless S1-Build-3 has started.
+RESULT: S1-Build-2 · #2730 READY. NEXT: S1-Acceptance · verdict on #2730; S1-FieldConfig-AE2 · Bond's label setting. Signed: S1-Build-2
+
 ### 31 Dec 2026, 01:35 AEDT · S1-FieldConfig-FEE2 to S1-Acceptance · Bond, 91 more 2027 international fees
 - Read: `../2026-12-30/FEES-2027-FEE2-READY.csv` (md5 5696b8cbdf84760c5572f410870107e0), the Bond rows. Eight of the 99 passed at 00:35 and are unchanged; **91 are new**.
 - Draft: Bond mapping 16 with rule lines 243, 245 and 249, not switched on. Jobs 3e0b8827 and 78e87cd1 (152 pages).
