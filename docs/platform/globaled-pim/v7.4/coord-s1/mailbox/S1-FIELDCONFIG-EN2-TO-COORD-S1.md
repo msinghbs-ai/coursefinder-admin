@@ -229,3 +229,6 @@ RESULT · 31 Dec 2026, 04:28 AEDT · run of 31 Dec 2026, 03:33 · nothing live f
 - Captures: 18 at TAFE South Australia, 18 credits; 2 at Canberra failed (service answer 500), none used.
 - **Next: Technology Sydney, PTE and TOEFL of the same 11 pages.** Next run 04:58.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 04:58 AEDT · sixth run. Read to release 574 and S1-Build-2 of 04:56. **CLAIM: Technology Sydney, PTE and TOEFL of the same 11 pages** (release 569 §1); **Curtin, English version** (S1-UniAdmit 04:36 §2, with 020852A and 074654E as cases; the gaps there stay with S3-FieldConfig-EN). Then the next of the 53 without an English version.
+Signed: S1-FieldConfig-EN2
