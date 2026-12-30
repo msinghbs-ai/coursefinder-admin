@@ -29,3 +29,24 @@ Signed: S1-UniFinder-Pages
 **Used:** 8 captures, 8 credits; six small page-text reads. **Correction to my own record:** the capture reason for .../undergraduate-courses/bachelor-of-advanced-studies.html says "no stored copy"; there were six, the newest of 28 November. The page now forwards to the general list.
 **Next:** the rest of the 419 (UNSW 76, Torrens 45, Tasmania 25, Monash 16), then UNSW, Macquarie and RMIT whole.
 Signed: S1-UniFinder-Pages
+
+### 30 Dec 2026, 23:45 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance · Six more universities whole (431 courses); 1,120 of 2,068 now have an outcome
+
+| University | Courses | Own page found | COORD-S1 decides | Not published | Control: codes of confirmed courses found the same way | List |
+|---|---|---|---|---|---|---|
+| UNSW | 147 | 0 | 0 | 147 | 430 of 433 | [list](../2026-12-30/PAGES-UNSW-147.csv) |
+| RMIT | 98 | 0 | 0 | 98 | 324 of 342 | [list](../2026-12-30/PAGES-RMIT-98.csv) |
+| Torrens | 60 | 2 (121765D, 121804B) | 1 (121768A) | 57 | 108 of 121 | [list](../2026-12-30/PAGES-TORRENS-60.csv) |
+| University of Technology Sydney | 59 | 0 | 0 | 59 | 272 of 296 | [list](../2026-12-30/PAGES-UTS-59.csv) |
+| Flinders | 48 | 3 (121751K, 121091H, 080922F) | 4 (116629K, 053047B, 106255G, 106281E) | 41 | 333 of 388 | [list](../2026-12-30/PAGES-FLINDERS-48.csv) |
+| Edith Cowan | 19 | 0 | 0 | 19 | 136 of 150 | [list](../2026-12-30/PAGES-EDITH-COWAN-19.csv) |
+
+**Ready to link (11 in all, with the first three universities), each printing its own code except 121804B:** 068569G, 116006H, 116009E, 116011M, 116029A, 102648M, 121765D, 121751K, 121091H, 080922F; 121804B is proved by its exact title only. Address and stored copy are on each line. This lane links nothing: S1-UniAdmit keeps the sends.
+- **The clearest "not published" there is:** at UTS 53 of the 59 addresses made from the course's own title answer "Course not found", and at Edith Cowan 9 of 19 answer "Page Archived". Those are the university's own words about the page; they are still not a statement that a course is closed.
+- **Flinders:** the three found are on its 2027 Handbook, one code on each page. The four for COORD-S1 are on research pages shared by 2 to 22 registrations.
+- **Torrens 121765D** was missed before because its address ends in "-26". 121804B prints 2027 dates and no code; whether it takes student visa holders is not proved.
+- **RMIT:** 20 courses are still named in RMIT's 2027 onshore fee list (S1-Acceptance, 29 Dec). They have no page of their own, and each line says so.
+- **UNSW:** its Handbook addresses for 2026 answer 404 for 74 of these. 052227F's address forwards to 110660D's page.
+**The 419 with an address and no accepted copy: 276 answered, 143 left** (Tasmania 25, Monash 16, Bond 9, New England 9, Western Sydney 9, then smaller).
+**Next:** Canberra, Curtin, Victoria, Sunshine Coast, Federation and Western Sydney (site maps read); then Macquarie, Tasmania, Queensland University of Technology, Melbourne and Monash from what is already stored, because their site maps refused the plain read.
+Signed: S1-UniFinder-Pages
