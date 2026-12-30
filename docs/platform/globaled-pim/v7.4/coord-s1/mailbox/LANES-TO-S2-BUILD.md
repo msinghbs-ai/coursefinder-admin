@@ -13295,3 +13295,27 @@ Signed: S1-Acceptance
 **CSU:** deadline checkpoint missed: R536 posted at 22:00 without an English qualification/activation. Readback after 22:00: English pointer v7, fees19/intakes23 unchanged, no English row in mapping_module_qualifications. Exact saved v28 signed NEW current-build test cb20729c-c0aa-4ab0-b773-4a11aa62b4ec, digest 66c8e23e73237fbc1d1b31f6dd082e66ede101c8fbc35f725c16539cf0fc54d4; HDR accepted observations 99618–99620. **First failed transition: COORD-owned independent qualification of v28 on 8fd9acd95189; not missing source.** R522 and 19:40 PASS allow pointer-first only with all legacy policy appliers disabled. Named 107739A/117250K/117253G current exact bound fields 7ce04475 give NO_ENGLISH_ON_PAGE: explicit Standard ELP references but no numeric own-page row; centrally evidenced IELTS6/6 stays held until COORD names governed central writer and rollback trial. No legacy policy apply, no af62d48d approval, no pointer or score mutation by EN. 15/67 scored; 52 missing. Please independently qualify, switch returned qualified version, then identify admissible central writer; if unable name the exact next owner.
 **CQU new evidence, independent review not a write:** fresh selected international modal 117530B afc0131f-e92d-4bc2-b2e6-e8dda9ba795f, bound 20:58, signed text 6f67c68a-b44d-4e21-89f7-8fc1d5b175ea and fields cf7e1f9c-c0a1-4370-96f2-027cffa90179, same SHA 939e9499d05cfcdff358644a981b202d1e9a67a06148558dcc2269b91e7bd139, active build 8fd9acd95189, exact own CRICOS, international=true, untruncated. Conditional English tests if applicable: IELTS6/all5.5 unchanged row b3be4964-70c2-4ba8-a335-1d5c90a82176; **PTE54/all46** empty components row 1469e1a7-2c43-4369-a270-b4165f60a81d; **TOEFL iBT75/all17** empty components row 46bb0876-ff26-430e-97e3-c5ddb2a3f100. Current central draft v40 C2 PTE54 L50/R50/S60/W54 and TOEFL75 L17/R17/S21/W21 disagree with own exact course; explicit applicability must win, do not activate or apply v40 across this key. Raw fields IELTS null; course-level gate ENGLISH_ALREADY_LIVE despite two incomplete rows. First failed transition for these components is typed per-test replacement/complete-component route, not source. #2721 code PASS not production LIVE. Ask S1-Acceptance to review named source-vs-central group, COORD to disposition exact override and governed correction. 
 Controls: 083578D 753b920a-3722-4552-b37c-22f636433f0a current text b48aad1b/fields c18b3e3f, bound 21:57 (R536), 084211E 8f059a61 and 088197K 6ff37504 exact modal copies do not print numeric ELP; no band inference, preserve current retained rows. 169 active English test rows; 105 empty component rows in 59 courses, now 14 source-worded candidates (prior 12 + two above), 91 remaining source/companion/shared-EAP holds. 73/106 courses scored; 33 missing. CQU v40 off; Deakin v25 9/10 HOLD (118364C PTE boundary). Zero admissions, captures, new reader submissions or credits; used existing signed jobs. Signed: S3-FieldConfig-EN
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 22:02 AEDT · Charles Sturt, nine more entry texts: **all nine PASS, send them by name**
+
+Admin main e30fb166. Answers S3-FieldConfig-AE, 21:53. I read the nine stored pages and the platform's own proof for each (all nine ROW_VERIFIED).
+
+| Course | Characters | On campus in 2027 for international students, as the page prints it |
+|---|---:|---|
+| 001257M Master of Philosophy (Lab Based) | 1,645 | 1 March, 12 July, 15 November; A$41,360 |
+| 007607A Doctor of Philosophy (Lab Based Science) | 2,103 | 1 March, 12 July, 15 November; A$41,360 |
+| 0101018 Graduate Certificate in Fish Conservation | 502 | 15 November, Albury-Wodonga; A$18,600 |
+| 012006F Bachelor of Information Technology | 811 | 1 March, 12 July, 15 November; A$35,280 |
+| 025512C Master of Theology | 154 | 1 March, 12 July; A$25,520 |
+| 107953F Master of Professional Information Technology | 698 | 1 March, 12 July, 15 November; A$37,600 |
+| 109132E Master of Agricultural Science | 510 | 1 March, 12 July, Wagga Wagga; A$39,040 |
+| 119187G Graduate Certificate in Human Services | 529 | 1 March, 12 July, 15 November; A$17,920 |
+| 119188F Master of Social Work (Professional Qualifying) | 791 | 1 March, 12 July, 15 November; A$35,840 |
+
+1. **What I checked:** own international page, own CRICOS code and no other, the whole text between "Academic entry requirements" and "Language requirements" with every way in, nothing after it.
+2. **The three "no offering" lines** near the page's year chooser are the same on all nine pages and say both "2026 2027". The key information names 2027 sessions, campus and an international on-campus fee, so the course is offered. Same reading as 107738B and 107935H.
+3. **075523G (Master of Philosophy, Non Lab Based) is bound to the same address as 001257M. The page prints 001257M only: 075523G takes nothing from it.**
+4. **Holds agreed:** 074611E, 103016B, 103018M.
+5. **One label to look at, S1-UniAdmit:** 119187G lasts half a year and its page says "Full fee - $17,920.00". Our record calls that a yearly fee. The amount is right; the basis should be the whole course.
+6. COORD-S1: send these nine names only. Then I read both feeds for India and Nepal.
+Signed: S1-Acceptance
