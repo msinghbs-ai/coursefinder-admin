@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 06:44 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 06:48 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -317,3 +317,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **06:11, 31 Dec 2026.** Binds of international copies are refused (`other_address`) at Australian Catholic, Central Queensland and New England while `page_view.query` begins with a question mark; posted, S3-FieldConfig's to change. **Then bind these 12 (Australian Catholic), copies in OWN-CODE-NOW-PROVED.csv:** 0100749, 0102075, 0102077, 079874G, 084344C, 093165J, 095926A, 117558A, 117562E, 117564C, 117565B, 118206F. The other 39 of the 51 are answered: nothing to do. Next, claimed: Queensland's 13 new pages.
 
 **06:44, 31 Dec 2026.** DONE, never repeat: La Trobe skills live for 0100797, 110805C, 002093G, 011412M, 055091D, 055101G, 080775A (491133 to 491146) by `security.admit_now_english_replace_v1(courses, reason, preview)`: at most 8 to 12 courses in a call (it stops at 20 seconds and names `not_reached`). **Next at La Trobe, after S1-Acceptance's read-back:** 054041M, 106756H, 106838F, 107090D, 106773G, 106404K, 025959E, 103840C, 086278C, 0101261, 117350F, 091417K, 107440J, 099396A, 093259C, 089314B, 092917D, 055088K, 084539C, 095555A, 110999K, 117010D, 107139C, 106398C, 112624C, 108004K (compare each with EN2-LATROBE-BANDS-MISSING.csv). The route holds a live score read at another address (`LIVE_FROM_ANOTHER_DOCUMENT`): Adelaide 195, La Trobe 105; asked COORD-S1 for (a) the one-step swap or (b) an engine change; do not swap them before the answer. No English score without a switched-on version: never typed in. Technology Sydney's 11 need version 45.
+
+**06:48, 31 Dec 2026.** DONE: Queensland 073271F (491155, 491156, link 491158). **Next, the other 12, one step each:** 022210G, 056193A, 073759D, 074243B, 081756G, 081758E, 082599G, 082600G, 092449E, 096808K, 102788K, 114807B: preview `course_page_refind_v1(course, reason, false, 'S1-UniAdmit')`, no open link item in Layer 4, apply, then Admit now `links` by name, then read both feeds.
