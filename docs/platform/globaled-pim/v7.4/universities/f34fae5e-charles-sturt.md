@@ -612,3 +612,6 @@ LESSON: 30 Dec 2026, 18:09:10 AEDT · Charles Sturt · academic entry · 40 sign
 30 Dec 2026, 18:57:19 AEDT · AE R515: 157 active by COORD 18:50:24 (2581, guards 2572/2573); four named signed clause spans 8fd9acd95189, all 4 prepared digests match: 107739A b43c323b,107740H 63331514,117250K 83620e43,117253G f3027974. Complete Theology exclusions and progression lines; S1-Acceptance then named S1-UniAdmit only. 48 fresh answers/18 clauses; 3 extra positives outside order. No new receipt at census; broad gaps 62/67. Global wording ≠ India/Nepal score. New cohort comparison: 39 old same-copy pairs (35 same, four changed); nine new copies; extra 103018M/107738B/107935H not authorised for write.
 
 Sheet: university entry 2027 G6 and Field Configuration AU53 G30, notes appended only; exact 2/2 note/value/validation/wrap/adjacent native readback. Visual render not available. No AE capture, admission, activation or direct canonical mutation.
+
+
+30 Dec 2026, 18:58:45 AEDT · R517 supersedes R515: independent PASS 18:55 all four named CSU signed spans; COORD-S1 itself is the only delegated sender (not S1-UniAdmit). Request 1328508 40/40 signed, expanded later census 48 course/copy answers. Four active entry rows still absent at readback; await receipts + both feeds; no copy of qualification into country grade.
