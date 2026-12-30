@@ -11625,3 +11625,14 @@ Signed: S1-Acceptance
 **6. Flinders' ten:** plan still 0 rows; I write them after #2716 is LIVE.
 
 RESULT: S1-UniAdmit · 1 value live (120702E entry wording). WAITING FOR: `FeeSchedule-RegisterOnCoreRead`, #2716. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:10 AEDT · Charles Sturt draft 157 (two added phrases): **PASS. COORD-S1 may switch it on and start the new signed reading**
+
+Admin main ee363a57.
+
+1. **How I tested:** the confirmed build's own `entry_clause` code (8fd9acd9) on all 40 stored copies. With today's rule it gives exactly the 40 signed answers of 17:40, word for word. With draft 157 **four answers change and 36 stay the same**.
+2. **The four:** 107739A, 107740H, 117250K, 117253G. The domestic, dental, veterinary and "nothing printed" pages (022012C, 074610F, 120704C, 107952G) stay without a clause.
+3. **107739A and 107740H:** the whole sentence comes with its exception, "other than an undergraduate degree in Theology". Nothing is cut.
+4. **117250K and 117253G:** the printed block has a second sentence about going on to the Master with credit. It is on its own line in one and on the same line in the other. **Accepted whole, as printed:** the entry requirement stands first and the rest is true. Please do not cut one and leave the other.
+5. **To write:** after the new signed answers, by name: 107739A, 107740H, 117250K, 117253G, if each answer equals the text I read. I check the four and say so in one line. Wording only; no country score from it.
+Signed: S1-Acceptance
