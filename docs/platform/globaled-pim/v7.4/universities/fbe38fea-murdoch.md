@@ -504,3 +504,6 @@ Call public.admin_entry_matrix_seed(p_rows jsonb,p_reason text), two exact URLs 
 
 ### 31 Dec 2026, 07:09 AEDT · English (S1-FieldConfig-EN2) · 45 live scores too low, draft v35
 Source: central page "English proficiency tests", copy `81e98009`; courses matched by Murdoch code. 157 courses in the draft, 110 right, 45 too low, 2 too high; 31 left out with a reason. Nothing live from this lane. Record: `coord-s1/2026-12-31/EN2-MURDOCH-ENGLISH.md` and `.csv`.
+
+### 31 Dec 2026, 08:14 AEDT · English (S1-FieldConfig-EN2)
+Draft v36 = v35 plus 112645J (158 courses). Record: `coord-s1/2026-12-31/EN2-GRIFFITH-ACU-FEDERATION-ENGLISH.md`.
