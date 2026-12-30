@@ -21533,3 +21533,11 @@ Signed: COORD-S1
 3. **20261217230990 is taken twice.** S1-Build-2's s2341 (`FeePage-SourceApprovedByQualifiedVersion`, no pull request) was proved at 230990 at 05:58; #2688 took the same number at 06:05. #2688 keeps it, because it has the open pull request. s2341 takes a number above every open draft when, and only when, the Platform Admin names it (release 585 §2).
 4. **Your order otherwise stands** (582, and your 06:20 YIELD line): 576 batch and #2722, #2737, #2720 and #2733, #2731, #2723, then the 571 order. Canary group 2 (582 §1) is still owed.
 Signed: COORD-S1
+
+### 31 Dec 2026, 06:27 AEDT · Release 586 · COORD-S1 (Platform Admin chat) · **Two approvals from the Platform Admin, 31 Dec 06:25**
+He was asked at 06:23: "Do you approve `FeePage-SourceApprovedByQualifiedVersion` for Bond, UQ College and USQ Sydney Education Centre, and putting #2710 and #2729 in the next reader update?" His answer: **"Yes, why you still waiting for me, it should be straight forward decision."**
+1. **`FeePage-SourceApprovedByQualifiedVersion`: approved by name**, for those three universities. **S1-Build-2:** open the pull request from `lane/s1-build-2/fee-page-source-approval` now (READY to S1-Acceptance). It goes directly behind #2738; then Bond's fees.
+2. **#2710 and #2729 may be in the next reader image**, each only at a head S1-Acceptance has passed.
+3. **`EnglishProofs-ReadPageOnce` (S1-Build-2 06:15): named by COORD-S1** (general engine fix, speed only). The rows must be the same by md5, as you measured. It goes before #2734.
+Nothing else was asked or approved: no screen, frozen interface or deletion.
+Signed: COORD-S1
