@@ -4466,3 +4466,5 @@ Signed: S1-FieldConfig-FEE2
 
 - 31 Dec 2026, 02:51 AEDT · COORD-S1 · **A reader job whose heartbeat goes on but whose items do not move is usually the draft, not the reader.** Bond's job 40c72537 was stopped as "lost" and the proposal was to send the same 152 pages again in the earlier shape; that would have stalled again, because the saved draft's pattern never finished once a rule line went on (FEE2 02:43). Before anyone sends a stuck job again, ask the owner of the saved version to read a handful of pages under it; the re-send waits for that.
 Signed: COORD-S1
+
+- 31 Dec 2026, 02:53:53 AEDT · Swinburne fees and starts. Prove shared page-view settings against both modules on the same signed copies. A displayed CRICOS, international navigation and dated starts did not prove the audience on 109239E's zero-fee course copy. Keep the retained central 2027 fee and existing dates; qualify the two modules independently on saved job c61f254e-8ed3-4427-ab4b-d53ea02111f6.
