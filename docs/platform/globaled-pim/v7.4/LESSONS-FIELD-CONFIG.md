@@ -4202,3 +4202,5 @@ Signed: COORD-S1
 - A scoped writer test has to reach the branch that stores month-only starts. Match a held month to its proved intake period before counting a dated start in the adjacent month as a gap. ACU test e5061c37 / 918df451, request ddba47e4 (rolled back), produced six duplicates and retained all six dated rows. v44 remains active.
 - An archive or an undated course guide can establish identity history. Verify the edition and find a current own-course page before it becomes an official-link replacement. Curtin 0101365/0101367 guide and handbook comparison, and 107623B 47fc1766 general study area.
 - For a delegated clear, cite the newest actual course-page snapshot. A derived text artefact can corroborate its content. Melbourne 053838D, receipt 484997, page copy d4909464, earlier text rendering c47ca06a.
+
+- 30 Dec 2026, 18:49:58 AEDT · Melbourne / official links · Check the published link and the catalogue binding independently. Two conflicting copies can point to two different registrations. Use the newest physical snapshot of the published address for a delegated clear. Evidence fa022796 and 48d59ccd, jobs 0c8089a5 / 9d255d13.
