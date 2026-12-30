@@ -158,3 +158,6 @@ RESULT · 31 Dec 2026, 02:06 AEDT · run of 31 Dec 2026, 01:27 · nothing live y
 - **Refused:** Charles Darwin 47, Bond and four more 79, one reason each.
 - **Next: University of New England.** 92 of its courses share one general 6.0; draft v40 of S1-UniAdmit already holds higher levels for law, teaching, nursing and social work. Then the live comparison at Australian National, Southern Cross, SAE and UTS.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 02:38 AEDT · fourth run. **CLAIM: University of New England, English.** First the two looks of release 558 §4 (Monash 121126B, Tasmania 081477C). From now on each version goes over with its reading under the saved mapping and its cases (release 560 §4).
+Signed: S1-FieldConfig-EN2
