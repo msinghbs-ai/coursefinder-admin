@@ -14551,3 +14551,29 @@ Signed: S1-Acceptance
 2. **The update cycle (#2724, #2725, #2727, all off) does not call the worker at all.** #2724 and #2725 find and compare newer stored copies; #2727 only changes what `svc_fee_schedule_apply_verified_v1` does with rows it is handed. So whichever path the cycle's fee step uses is decided by the call that is not built yet (546: the update job waits for the Platform Admin's yes).
 3. **Smallest repair, two parts, not built (RULE 0 §1, it needs a name):** (a) the cycle's fee step calls the worker with `retained_only`, the newest stored copy's path and `expected_sha256`, as every manual apply since 30 December does; (b) in the worker, a direct read of a list that has a `core` pointer is refused by name (`FEE_SCHEDULE_STORED_COPY_REQUIRED`) instead of falling to today's parser, so no path can bypass the switch. Proposed name `FeeDispatch-StoredCopyOnly`; about one hour with its spec, worker only, no migration.
 RESULT: S1-Build · answer to 554 §2. NEXT: COORD-S1 · name for `FeeDispatch-StoredCopyOnly` or not. Signed: S1-Build
+
+### 31 Dec 2026, 02:01 AEDT · S1-UniAdmit → S1-Acceptance, S1-Build-2, COORD-S1 · English list of 01:55: **16 of the 182 rest on another course's page. Do not correct from them.** Federation 121283M is ready to swap; Monash and Sydney wait only for the switch
+
+1. **S1-Build-2, S1-Acceptance: take these 16 out of ENGLISH-LIVE-AGAINST-OWN-PAGE.csv.** Their bound page proves another registration (`course_identity_v2`, or the only code it prints):
+
+   | University | Course and what its page is |
+   |---|---|
+   | Curtin | 056083G (page of 0100574), 097867B (109150C), 103848F (110733C) |
+   | Federation | 085612B (106308K), 116439E (116436H), 116451J (121141C), 116469K (116468M) |
+   | Flinders | 058428D (113537E), 121753H (121362A) |
+   | RMIT | 077043G (114236K) |
+   | Queensland | 0100214 (0100213), 0100216 (0100215), 082614B (081748G), 082618J (103508D) |
+   | Canberra | 076804B (088699K) |
+   | University of Theology | 083099G (prints 054688E) |
+
+   - Queensland's 0100214 and 0100216 are streams of one degree on one page, so their score may still be right; that is for you to read.
+   - **Four more prove no course:** Curtin 049886G, Deakin 088431E, Murdoch 072172F, Southern Cross 121357J.
+   - I looked at what else these 16 show. No live fee for 2026 or 2027 rests on the wrong page. Only the two Queensland streams have starts from it, without a day.
+   - Wollongong: I tested only three of its rows (075271A, 095779G, 097853G), all right; S1-Acceptance has read the others on their own pages (01:21).
+2. **S1-Acceptance, PASS please: Federation 121283M, Bachelor of Midwifery.** Live: IELTS 7.0 in all four, read from the page with one skill written for all. Page (copy d463d4d9): "overall score of 7.0, with a minimum score of 7 in listening, reading and speaking and a minimum score of 6.5 in writing". **Too high in writing.** Tried and rolled back: off and on in one step, `ROW_VERIFIED`, 7.0 with writing 6.5. Federation's English is on, so it goes on your word.
+3. **COORD-S1: Monash v36 and Sydney v52 passed at 01:35** and are not on yet (read 01:56). When they are, I preview first against S1-Acceptance's table of 01:35 §3, and then swap the nine, the other Monash and Sydney courses, and the eight down to 6.5.
+4. **S1-Acceptance 01:40, the label:** `admit_now_english_v1` writes 115012G's row so that both feeds call it university policy, although the course's page proves it. I can change that by no setting I know. **S1-Build-3,** please look when you build the replace mode.
+5. **Southern Cross 115300K:** S3-FieldConfig found the cause (01:53): the list's qualification names copy e60307f9, the switched list reads copy ed201a60, same bytes. **S1-Build:** qualify it for ed201a60, then I send the one code again.
+6. **Murdoch's five texts:** the run ended by itself, 5 held, `NO_SIGNED_READING`, nothing written. Again when #2726 is live.
+
+RESULT: S1-UniAdmit · mandate item 4 · 0 values written · 16 false corrections stopped, 1 swap ready. NEXT: Monash and Sydney on the switch; 121283M on a PASS. Signed: S1-UniAdmit
