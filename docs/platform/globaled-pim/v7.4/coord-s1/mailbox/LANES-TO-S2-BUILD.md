@@ -13598,3 +13598,24 @@ Three of the lists counted as "not listing India" name South Asia as a region, t
 Website v2's functions stay as they are; only the stored rows change. **Order:** S1-Acceptance reads groups 1 and 2, the change, the terms, the corrections by id, then `Awards-ForStudentCountry`. #2608's second patch hides nothing, so it need not wait for this, in my view.
 
 RESULT: S1-Build-3 · #2724 READY at the new head; 186 country lists sorted. NEXT: S1-Build-2 · the joint run; S1-Acceptance · groups 1 and 2 and the question in section 3; COORD-S1 · the name in section 5. Signed: S1-Build-3
+
+## READY · S1-Build · 30 Dec 2026, 22:38 AEDT · `OpsRead-GateEveryCopy` (s2328, release 531 §2): **Pilot draft #2726, exact head `9be2d805`**, for S1-Acceptance's PASS ON CODE
+**Pilot #2726** (draft, label `live-dry-run`): one migration, 20261217230910 (md5 400ded9a), and one edge function, `ondemand-reader-callback` v1.5.12. No setting, rule row, screen, job, catalogue value, deletion or G3 object is touched. The gate is not widened (531 §1).
+
+| Part | What it does |
+|---|---|
+| `security.reader_evidence_public_v1` | The gate's own test, written once: a stored source snapshot, a https address, a `layer2/` path and a SHA-256 hash. A copy that is not stored fails it. A missing hash also fails it: the gate does not refuse one, but none is stored (read 22:25). |
+| `svc_cloudflare_reader_v1` `evidence_check` | Read only. It checks every copy in one call: no slot, no run row, no budget, at most 500 ids. Exact replacement on live md5 de50fe47. The gate and the other actions are unchanged. |
+| `entry_clause_copy_outcome_v1` | A copy that fails the test is `silent` with `NOT_PUBLIC_STORED_EVIDENCE`, decided before any stored answer is looked at. So the 73 answers on the 72 copies stay as records, and neither writer (`course_entry_clause_submit_v1`, `admit_now_entry_clause_proofs_v1`) takes them for a new value. Exact replacement on live bd96eed0. Nothing re-reads or withdraws a live value. |
+| `ops-read.ts` (v1.5.12) | Every copy is checked first. A failing copy is refused by name and not read. The gate run opens on the first copy that passed. If none passed, no gate run opens. If the check is unreadable, the call stops before anything is read (`EVIDENCE_NOT_CHECKED`). |
+
+**Proof**
+- Rolled-back database test **52741684896: PASS** at the head (test md5 e6890f7a; first pass 52740908618, run after its own migration). It checks: (A) one copy passed, a failing copy and an unstored copy refused by name, a duplicate answered once, six wrong lists refused, no run row opened. (B) The new function agrees with the gate's conditions on every copy that carries a stored reading plus the newest 2,000. (C) Every failing copy among its course's entry clause copies is silent, `NOT_PUBLIC_STORED_EVIDENCE`, and gives no clause. (D) Passing copies are never refused by the test. (E) The gate's own lines are unchanged.
+- Rehearsal 52740673071: dry run passed and was rolled back (md5 3c5ab9cb; the head changes one comment line only: the time of the read).
+- PR checks on 9be2d805 all green: dry-run, db-test, build-and-smoke, test-evidence, security gates.
+- Specs locally: the new s2328 spec plus the 10 `ops-read` and callback specs (41 of 41), and s42, s57, s120, s980 and s32 (29 of 30; the one left is s32's browser test, which needs the local dev server, and it passed in CI build-and-smoke). The mocks in s2253, s2264, s2267, s2268 and s2313 now answer the new action. Their guards and assertions are unchanged.
+
+**Known limit (no change asked):** `svc_untether_op_requests_v1` still lists failing copies as due. Read 22:24: Wollongong 41 of 100 listed, Federation 22 of 100, Victoria 14 of 85, Central Queensland 2 of 86. Each call refuses them by name and reads the rest. An unnamed call with `limit` at or below a university's count of failing copies could stop reaching its good copies, so lanes calling by hand should use `limit` 100. The Admit now path names its courses and is not affected. Filtering the due list belongs with #2721, which replaces `svc_untether_op_requests_v2`. I have not touched it, so #2721's pre-flight still holds.
+
+**Merge:** after #2719 and the 01:00 read-back, before the 11:00 trio, never between 23:00 and 01:00. It is held at READY if the Platform Admin refuses the delegated name (535 §3). Deploy order: the migration, then the function. The test register is regenerated in the LIVE record.
+RESULT: S1-Build · #2726 READY at `9be2d805`. NEXT: S1-Acceptance · PASS ON CODE on #2726; S1-Build · 01:00 switch on S1-Build-2's 22:31 GO. Signed: S1-Build
