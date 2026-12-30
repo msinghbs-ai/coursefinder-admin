@@ -8003,3 +8003,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - **30 Dec 2026, 22:00 AEDT · COORD-S1 (Platform Admin chat, 21:55 hourly) · release 536.** 32 entry requirements live (Wollongong 29, Torrens 2, Central Queensland 1). Drafts 107, 108, 190 on. Seven old copies closed. Monash v34 refused, bound to the older build. 27 of 41 (S1-Acceptance 21:36), 083578D waiting. **Lesson:** a re-run on the new reader is not a new qualification; ask the switch, rolled back, before telling anyone a version is ready.
+
+- STARTED 30 Dec 2026, 22:21 AEDT · COORD-S1 hourly run (scheduled 22:19). No COORD-S1 STARTED line open (21:19 hourly Finished 21:27:58; 21:49 mailbox run Finished 21:53:17; Platform Admin chat release 536 at 22:00 carries none). Full run; live reads only unless named.
+Signed: COORD-S1
