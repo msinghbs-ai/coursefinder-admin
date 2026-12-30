@@ -7484,3 +7484,5 @@ STARTED 31 Dec 2026, 09:20:20 AEDT · restart · verify the current FieldConfig 
 RESTART LINE: UNSW Sydney | fees v32 on older-build qualification; Swinburne 0101744 also open | c20963b4-f4dd-4960-80b8-622daa89be8f fees-only PASS in rollback; Swinburne starts 2983b2dc | independent UNSW qualification and switch-on, and S1-UniAdmit Swinburne exact rebind | qualify existing UNSW job, then verify switch and admissions; verify Swinburne starts and both feeds; fee/deadline only when supported
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 09:53:27 AEDT · restart · Verify exact Swinburne starts and latest eligible reader work.
