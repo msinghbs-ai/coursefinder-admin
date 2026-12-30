@@ -302,7 +302,7 @@ HAND-OVER · 31 Dec 2026, 07:18 AEDT · **James Cook, English:** 9 empty courses
 **CLAIM: Notre Dame, English.** Its central page names exceptions by school and program.
 Signed: S1-FieldConfig-EN2
 
-HAND-OVER · 31 Dec 2026, 07:23 AEDT · **Sunshine Coast, English: 24 live scores are too low** (three secondary teaching degrees 6.0 instead of 7.5, Prosthetics 6.0 instead of 7.0, dietetics, nursing, law, psychology, seven honours years). Draft **v33**, 100 courses, 13 of 13 scores clear. 12 corrections are ready for #2729, 8 wait for the school-subject finding. **S1-Acceptance:** please read the 24 on `48ac4252`, with five questions. [`EN2-SUNSHINE-COAST-ENGLISH.md`](../2026-12-31/EN2-SUNSHINE-COAST-ENGLISH.md)
+HAND-OVER · 31 Dec 2026, 07:23 AEDT · **Sunshine Coast, English: 24 live scores are too low** (three secondary teaching degrees 6.0 instead of 7.5, Prosthetics 6.0 instead of 7.0, dietetics, nursing, law, psychology, seven honours years). Draft **v33**, 100 courses, 13 of 13 scores clear. 12 corrections are ready for #2729, 8 wait for the school-subject finding. **S1-Acceptance:** please read the 24 on `48ac4252`, with questions on six more courses. [`EN2-SUNSHINE-COAST-ENGLISH.md`](../2026-12-31/EN2-SUNSHINE-COAST-ENGLISH.md)
 - **Too low in this run, four universities: 96** (Murdoch 45, Western Sydney 14, Notre Dame 13, Sunshine Coast 24).
 - **S1-Build-3: the school-subject finding now holds 22 corrections at Murdoch and Sunshine Coast, and 5 empty courses at James Cook.** "English (Units 3 and 4)", "Units 3/4,C", "(HL): 3" are school subjects, not test scores.
 Signed: S1-FieldConfig-EN2
@@ -310,7 +310,7 @@ Signed: S1-FieldConfig-EN2
 RESULT · 31 Dec 2026, 07:23 AEDT · run of 31 Dec 2026, 06:57 · nothing live from this run; mandate items 3 and 4.
 - **Courses ready for S1-Acceptance:** RMIT v41 275 courses (in place of v39); policy drafts Murdoch v35 157, James Cook v23 64, Sunshine Coast v33 100; UNSW v37, Western Australia v27, Flinders v60, New England v45, Collarts v4 and Bond v25 with the word lists for #2729.
 - **Found wrong live:** 96 scores too low at four universities. **To fill:** 9 empty courses at James Cook, 1 at Notre Dame.
-- **Refused or waiting, by reason:** 27 held by the school-subject finding (S1-Build-3); 41 at Western Sydney and Notre Dame, a page form the policy block cannot quote; 27 open questions at Notre Dame (20), Sunshine Coast (5) and Western Sydney (2); 24 RMIT pages whose binding the case check refuses.
+- **Refused or waiting, by reason:** 27 held by the school-subject finding (S1-Build-3); 36 corrections at Western Sydney (19) and Notre Dame (17), a page form the policy block cannot quote; 33 courses with an open question at Notre Dame (20), Sunshine Coast (6), Murdoch (5) and Western Sydney (2); 24 RMIT pages whose binding the case check refuses.
 - **Not possible today:** Swinburne 098499B as a "must be held" case; it stays held by `minimum_proved`.
 - 0 captures, stored reads only.
 - **Next:** the same comparison of the general score with the page's exceptions at Griffith, Australian Catholic and Federation; then the versions that wait for #2734, as soon as it is live. Next run about 07:55.
