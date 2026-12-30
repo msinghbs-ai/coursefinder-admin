@@ -7725,3 +7725,6 @@ Signed: COORD-S1
 - 30 Dec 2026, 15:05 AEDT · COORD-S1 (Platform Admin chat, 14:55 run) · release 505: Victoria English v42 on, 042907J (484725); 0101340 fee (484727); 115012G link (484711).
 - **Lesson:** a setting that the reader applies while reading is proved only by a reading taken after the setting is on. A test on an older reading can fail for ever and look like a rule problem.
 Signed: COORD-S1
+
+- STARTED 30 Dec 2026, 15:21 AEDT · COORD-S1 hourly run (scheduled 15:19). No COORD-S1 STARTED line open (14:49 mailbox run Finished 14:55:00; the Platform Admin chat posted release 505 at 15:05 with no STARTED line). Full run.
+Signed: COORD-S1
