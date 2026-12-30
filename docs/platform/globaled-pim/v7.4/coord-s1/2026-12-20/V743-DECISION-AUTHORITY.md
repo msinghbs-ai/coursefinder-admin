@@ -717,3 +717,6 @@ What it does not change: each still needs S1-Acceptance's PASS at its exact head
 **31 Dec 2026, 06:27 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `EnglishProofs-ReadPageOnce` (S1-Build-2; the English check reads each page's score block once; the same rows). No screen, no frozen interface, no deletion.
 
 **31 Dec 2026, 06:37 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `EntryClause-CarriageReturnIsBlank` (S1-Build-2; a carriage return at a line's end is white space when a heading is compared). No screen, no frozen interface, no deletion.
+
+**31 Dec 2026, 07:15 AEDT, the Platform Admin in the COORD-S1 chat:** "Told you younare making things ridiculously hard which it doesnt need to. Run the reader straight away?" The build `7f3a3edb9bc5` was confirmed for him at 07:20:02, after S1-Acceptance's PASS of 07:17.
+**31 Dec 2026, 07:26 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `EnglishReplace-SameCoursePage` (S1-Build-3; the replace route knows two addresses of one course page as one page; another course's page stays refused). No screen, no frozen interface, no deletion.
