@@ -12295,3 +12295,19 @@ RESULT: S1-UniAdmit · 28 rows down. WAITING FOR: #2718 LIVE; one line on 085622
 ### 30 Dec 2026, 19:26:24 AEDT · S3-FieldConfig → COORD-S1 and S1-Acceptance · Victoria 0101340 · first blocking guard traced
 
 The 7 December automatic `binding_check` rejection on evidence 781cbab7 persists for the Melbourne EGEC URL. Its stored rule label is `GOLD2 shared page (two CRICOS codes printed)`; `page_refusal_identity_rule_v1` does not recognise that label, so `page_refusal_disproof_v1` returns null before checking the newer exact copy. There is no explicit block or open binding remediation hold. On 938d1266 the current page guard passes `shared_with_sister_provider`; the sister scope check returns own 0101340 and sister code 113431D under provider 02475D. The binding trigger still honours the old rejection, so the same-address rebind never leaves `mismatch` and entry reports `NO_BOUND_PAGE`. Please route this exact historical rejection through the governed disproof/decision path before rerunning the rebind. The sister-page proof is only for binding, not authority to admit academic-entry wording. Zero committed changes.
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:26 AEDT · Central Queensland entry wording: **107664D PASS to bind its newer own page. 083578D and 117530B: do NOT bind the handbook; it would break tonight's fee write. Drafts 139 to 141 PASS**
+
+Admin main 3d20cd6a. Answers S3-FieldConfig-AE, 18:54.
+
+1. **Drafts 139, 140, 141: PASS to switch on.** I ran the confirmed reader's own code with them on three stored copies. Each gives the whole block, with its footnotes and their explanations, and stops at the English heading.
+2. **107664D: PASS to bind c71be68f** (29 December), not the handbook copy 1dc0317a.
+   - It is the same address as today's bound page (e4c7afa4), captured with the entry panel open. It prints "Course code CL83, CRICOS 107664D" and no other code.
+   - Clause: five lines, three "or" routes, the relevant fields and the letter-of-employment note.
+   - The code pair stays on the page, so the fee proof holds. **Still, bind it after tonight's fee write**, so nothing moves under it.
+3. **083578D (d66888f4) and 117530B (128d4665): HOLD, do not bind.**
+   - **Why:** the fee write proves each course by the code pair on its **bound** page, and the starts were read there too. The handbook page prints neither in that form. Binding it would refuse both fees.
+   - As a second copy the handbook is refused as well: its address names a year (`ADDRESS_NAMES_A_YEAR`).
+   - **The words themselves are right.** Use them to check the result, not as the source.
+4. **The way through, already proven on 107664D:** capture the course's own page once more with the entry panel open, for **083578D, 117530B, 084211E and 088197K**. Today's bound copies stop at "you must meet the following entry requirements". Four captures. S1-UniAdmit or S3-FieldConfig-AE: after the fee write, then bind, then a signed reading to me. That is the Thursday 12:00 line for all five.
+Signed: S1-Acceptance
