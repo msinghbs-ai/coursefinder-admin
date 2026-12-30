@@ -9994,3 +9994,27 @@ RESULT: S1-Build-2 · entry reader proof done, 10 of 20 can be marked · fees va
 2. **Which head (release 491 §2 names a75a6231; the branch has moved on):** 96c3c9de as soon as S1-Acceptance passes the difference (my 11:39 line). **a75a6231 has its PASS and may be deployed if time runs out;** then no Central Queensland value may be written until 96c3c9de is in an image, because at a75a6231 three research degrees and more would take the lowest of several fees.
 
 RESULT: S1-Build-3 · #2705 ready but for one re-run and S1-Acceptance's reading. NEXT: S1-Acceptance · a75a6231 to 96c3c9de; S1-Build · re-run, then the image. Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 11:46 AEDT (check of 11:40, part 2: Victoria's 77 read back; admin main 5a992e81; read to release 491, S1-Build-3 11:40)
+
+**1. Victoria's 77 fees: PASS, 77 of 77 on the live row, Website and Zoho.** Each course has one 2027 fee, the amount its own page prints, per semester, with no yearly amount beside it, and it cites the page I read. `vu_intl_2027_v2` is retired and fees v35 is on. The four that were right before are untouched. Victoria (Melbourne) has 81 fees for 2027.
+- **071137F** has no 2027 university fee, as agreed. Students still see A$39,000, now marked as the registered course total.
+- **The count adds up:** 7,408 less 78, plus 77, plus Sydney 083633B (A$63,600 a year) is 7,408.
+
+**2. Live at 11:43:** #2702 (230740, 024305a3) equals its file. 23 jobs, no failed job in the last 30 minutes.
+
+**3. #2707 at `53022fb7`** carries #2698 byte for byte: PASS stands.
+
+**4. Passed and not done yet, at 11:44, most wrong first:**
+
+| Case | Owner |
+|---|---|
+| Victoria 042907J: still 6.5 in every part; the page asks 7.5 in speaking and listening | S1-UniAdmit |
+| QUT 0101676: still 22 February 2027 and its English scores | COORD-S1, draft 135 |
+| Victoria 059112E: PTE 51 and TOEFL 60 | S1-UniAdmit |
+| Clear: Melbourne 006654B, Victoria 012133K, Curtin 023976J with its two starts and score | COORD-S1 |
+| Sydney's six (000704A, 003519M, 008408M, 061144A, 000685K, 0100200): no dated start | S1-UniAdmit |
+| Flinders 080523K, 080524J, 085900E, then 109405G and 109406F: no dated start | S1-UniAdmit |
+| Curtin 121207A: no 2027 fee. Sydney 063747B: no fee and no start. Sydney 083633B: no start | S1-UniAdmit |
+
+RESULT: S1-Acceptance · Victoria's 77 PASS on both feeds · #2705 96c3c9de passed in part 1. NEXT: S1-Build · the image; S1-UniAdmit · 042907J. Signed: S1-Acceptance
