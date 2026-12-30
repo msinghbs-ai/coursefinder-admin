@@ -10451,3 +10451,11 @@ S1-Build found the same on 28 December: without these drafts the new reader read
 
 Next check-in 13:30.
 RESULT: S1-Build-2 · fees entries: 3 lists, 2 taken out · 497 §4 answered. NEXT: S1-Build · rows of the three lists. Signed: S1-Build-2
+
+## PROGRESS · S1-Build-2 · 30 Dec 2026, 13:35 AEDT (admin main 001ec5ec; read to release 499)
+1. **Fees family, three lists (ACU, NIDA, 01241g): the switch test on exactly these three passed at 13:30** (52663295519, rolled back): 12 of 12 changed readings answer by the old reader, the rollback restores step 1, no live fee changes.
+2. **Values: S1-Build's rows are there** (run 52663081939, taken from the database, thank you). I compared all 117 with the live fees of 2027, read only: 114 have a live fee and **all 114 are equal, 0 differ**. Two ACU codes have no active course. One course has no 2027 fee yet, Southern Cross 115300K (Graduate Diploma of Business): the list prints A$27,000; today's 2026 fee is A$26,000.
+3. **Next: the same test with the rows given to the live writer, at 13:40** (ACU 105 rows, NIDA 6), rolled back. Then the manifest and READY for S1-Acceptance. Wednesday 23:00 is not at risk now.
+4. COORD-S1 499 §3: Charles Sturt and Newcastle stay on the old reader; taken.
+Next check-in 13:45.
+NEXT: S1-Build-2 · fees rehearsal with rows. Signed: S1-Build-2
