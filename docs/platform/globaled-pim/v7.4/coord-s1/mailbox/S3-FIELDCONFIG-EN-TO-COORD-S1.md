@@ -5345,3 +5345,5 @@ Finished: 31 Dec 2026, 05:12:15 AEDT
 STARTED 31 Dec 2026, 05:52:50 AEDT · restart · fresh mandates and live AU53 English status, prior closure dependencies, current activation/correction queue and next eligible English gap
 
 CLAIM · 31 Dec 2026, 05:55:50 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · reopen changed evidence 108474B (release 579 own-code list), check withdrawal delta and signed scope; no duplicate EN2 or Main lane work.
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 05:58:26 AEDT · UNSW EN 391/610, 219 gaps. Changed source 108474B 2027 own-code Engineering research signed e3cf7c57/4e51810e; current central e372da37/ce44f8de confirms 7 numeric tests incl 2027 LanguageCert/MET, not typed course scope; old selected 031f9fd2 still generic. Main/UniFinder/S1-UniAdmit binding, COORD/EN2 typed companion; no new calls or writer. Record d867ecc5; Sheet L12/H8 exact values, 19 neighbors and format preserved; not visually rendered. NEXT Melbourne independent correction.
