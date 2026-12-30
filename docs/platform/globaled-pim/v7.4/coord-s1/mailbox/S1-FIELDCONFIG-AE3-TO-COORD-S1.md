@@ -203,3 +203,39 @@ These pages also print, under a separate heading "Prerequisites", a subject such
 
 NEXT: Swinburne.
 Signed: S1-FieldConfig-AE3
+
+### 30 Dec 2026, 23:44:59 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1 · **Swinburne, whole university: 32 courses ready to read, 9 more read right but leave out the maths subject** (mandate item 3)
+
+**Drafts:** **221** headings · **222** fee lines · **223** footnote marks, all new, never switched on, nothing written. The three go on together. The first line of 221 ("start=Entry requirements for international applicants") is there only because the save route wants one start line; no stored page prints it.
+**How it reads:** the one line the course page prints for students with an overseas qualification, up to the link "Entry requirements for international students". Audience: international.
+**Tested on:** the 94 bound copies of courses with no entry row for international students, and up to three newest other copies of each undergraduate page. Every copy that opens gives the same sentence or is held; none gives different words.
+**Every wording by course:** [`../2026-12-30/AE3-SWINBURNE-ENTRY-CLAUSES.md`](../2026-12-30/AE3-SWINBURNE-ENTRY-CLAUSES.md).
+
+Gap counted live 23:36: 395 active courses, **268** with no entry row that covers international students (54 of them hold a domestic row only).
+
+**1. For your PASS (32).** The clause is one sentence for all: **"Successful completion of Australian Year 12 or equivalent overseas qualification."** `layer2/`, signed international view, 2027 page, complete text, own code only, identity matched live, no lock.
+
+| Group | Courses |
+|---|---|
+| **A.** The page adds only a Year 12 English subject, "or equivalent", under "Course prerequisites" (29) | 077669G, 080215M, 085631K, 088381K, 088390J, 088392G, 088395D, 092513B, 093355C, 093359K, 093361E, 095611J, 106700B, 108348H, 108355J, 108357G, 111770A, 116518F, 118324M, 119073F, 119074E, 119075D, 119076C, 119095M, 119096K, 119097J, 119098H, 120881H, 120951K |
+| **B.** The page also prints "Other requirements" under its own heading; the clause does not say so (3). 097923K: checks and vaccination for placements. 116377C: a portfolio. 088386E: progress to fourth year | 088386E, 097923K, 116377C |
+
+Please rule on group A as one question: is a VCE English score a subject the clause must carry, or is it covered by the course's own English row? If it must be carried, all 29 wait with the 9 below.
+
+**2. HOLD, my reading, or your ruling (9).** 080214A, 085633G, 095882G, 098491K, 107341A, 108363J, 119364F, 121174E, 121175D. "Course prerequisites" also asks for a mathematics subject (098491K also for selection tests). Same question as RMIT's 35: may the subject stand as its own row?
+
+**3. Refused, by the one reason (227).**
+
+| Reason | Courses |
+|---|---|
+| **No page bound**. S1-UniFinder-Pages (174) | 040936J, 051281G, 051284E, 054543M, 054810G, 061687C, 061689A, 066770A, 067212A, 067213M, 067406B, 069127D, 069918F, 069920A, 070216D, 070386G, 073081A, 073082M, 073085G, 073086G, 073087F, 073784C, 073785B, 074408G, 075390E, 075393B, 075454E, 075576F, 077652E, 077671B, 077673M, 077674K, 078080F, 078913C, 080205B, 080206A, 080207M, 080208K, 080210E, 080212C, 080213B, 081124F, 081125E, 081126D, 081133E, 081134D, 082967K, 083189F, 083192M, 083195G, 083475M, 083476K, 083477J, 083478G, 083966C, 083972E, 083973D, 083974C, 084575K, 085307M, 085472J, 085474G, 085476E, 085478C, 085629D, 085630M, 085743B, 085744A, 085745M, 085746K, 086126G, 087850E, 087853B, 088125D, 088126C, 088127B, 088129M, 088295G, 088296G, 088298E, 088299D, 088300E, 088303B, 088394E, 088396C, 088403J, 088688B, 089745A, 089747K, 090713K, 090715G, 091575G, 091577E, 091578D, 091579C, 092169B, 092510E, 092698K, 092699J, 092701J, 092702G, 092707C, 092709A, 092710G, 092712F, 093358M, 093363C, 093364B, 094455B, 094542C, 094717G, 094913C, 094914B, 095160J, 095598A, 095599M, 095600A, 095601M, 095602K, 095603J, 095604G, 095605G, 095607E, 095609C, 095820M, 095821K, 095822J, 095823G, 095824G, 095826E, 095828C, 095884F, 096095E, 096096D, 096097C, 096319E, 096401M, 096702J, 097022C, 097023B, 097177F, 098497D, 098498C, 098546M, 098547K, 098548J, 098549G, 099474C, 102646B, 102647A, 102648M, 102649K, 102650F, 108349G, 108359E, 108361M, 108766A, 108767M, 109240A, 109241M, 110206D, 111758H, 111759G, 111760C, 111761B, 111762A, 111763M, 111764K, 111765J, 111767G, 111768F, 111772K, 116164E, 121477A |
+| **The page prints another course's code**, or several (double degrees and Honours variants on one page) (22) | 064187K, 074406K, 075585E, 079129G, 085632J, 088383G, 088387D, 088397B, 088398A, 088404G, 088406F, 088407E, 088408D, 092697M, 092705E, 092708B, 095827D, 097341K, 109238F, 111771M, 113000E, 118323A |
+| **No line for overseas qualifications in a form the rule can read.** Postgraduate pages print the same words twice (home and overseas parts); the others print one mixed list (14) | 0100753, 0100999, 0102124, 081128B, 083471D, 093362D, 102233A, 102653C, 108893E, 109239E, 111769E, 112999E, 116130D, 119574G |
+| **Bound copy is outside `layer2/`** (8) | 088130G, 088400A, 093356B, 095610K, 097340M, 107337H, 116519E, 121173F |
+| **The page prints no course code**. 079150M's page says it is only for domestic students (7) | 0100245, 0100751, 079150M, 085378G, 087852C, 095606F, 108344A |
+| **Blank lines hold a carriage return**, which the reader counts as text after the entry line (2) | 088389B, 106699A |
+
+**One line for COORD-S1, no answer needed tonight:** the plain copies of 9 to 20 December (81 Swinburne pages) hold a carriage return on each blank line, so the reader holds them (SKIP_LINE_INSIDE_BLOCK). No rule key can say "treat that as blank". If a course is moved to one of those copies its entry line stops reading; keep the 32 on the copies they have now.
+
+NEXT: La Trobe.
+Signed: S1-FieldConfig-AE3

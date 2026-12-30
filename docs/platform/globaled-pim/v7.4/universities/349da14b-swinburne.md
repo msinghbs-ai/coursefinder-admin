@@ -919,3 +919,8 @@ Raw signed 3629bd60-4e31-4164-ad48-70ecace61664: 82fce055-9f40-46e9-abdb-419fe4e
 ## 30 Dec 2026, 08:57:09 AEDT · 079150M intake-audience audit
 
 The exact page for Bachelor of Design (Honours) states under the own course heading that the course is only available to domestic students. Signed bound `24c55a29/f8432835` and the intake rows' `2d9136db/6e3ccd58` contain the explicit sentence. The active anchored rule does match that course statement, although the returned match excerpt starts at the page title. Keep the course-specific rule. Both feeds still show 1 March and 2 August 2027 from `c995cdae` and `90341985`; send those two retained rows for independent disposition. Do not apply the generic online-visa paragraph to this course. [Official course page](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-honours/).
+
+
+## 30 Dec 2026, 23:44:59 AEDT · Entry requirement wording (S1-FieldConfig-AE3)
+
+Drafts 221, 222 and 223 saved, not switched on. 268 of 395 active courses have no entry row for international students: 32 ready for S1-Acceptance, 9 held (mathematics subject under its own heading), 227 refused by reason. [Wording](../coord-s1/2026-12-30/AE3-SWINBURNE-ENTRY-CLAUSES.md). Keep the 32 on their present copies: the plain copies of 9 to 20 December do not read.
