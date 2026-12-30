@@ -1205,3 +1205,9 @@ STARTED 30 Dec 2026, 19:37 AEDT · restart · LANES § Live checked. Continue RM
 PROGRESS · 30 Dec 2026, 19:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. 094157A's separate S1-UniAdmit withdrawal 486257 and flag 17679347 read back. No intakes in either feed. Both still display A$28,250 total for 2027. Two fenced own-code reads confirm the indicative fee and the closure of both 2027 intakes. [Evidence for S1-Acceptance](../../universities/8e1adb6c-rmit.md). BP366 still has no exact qualified source or signed annual-column dry-run receipt after #2718 deployment. Three links remain in Layer 4. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40.
 
 **UWA, 18:51 S1-Acceptance HOLD recorded.** No fee writes for 077708E, 077709D or 077710M. Both feeds still show the derived A$49,100 and an undated February line with conflicting evidence. Await the scoped 2027 status route. Credits 0.
+
+STARTED 30 Dec 2026, 20:37 AEDT · restart · LANES § Live checked. Verify BP366’s governed scope after #2718 and check UWA’s three raised flags against both feeds.
+
+PROGRESS · 30 Dec 2026, 20:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. BP366 remains held. [Preflight](../../universities/8e1adb6c-rmit.md) finds no fee-schedule source, no named amount-header proof and `restricted=false` despite a single configured CRICOS. The #2718 LIVE handoff names Notre Dame and Central Queensland. Three RMIT link reviews pending. FC-40 preserves the 52 Western Sydney evidence pairs with COORD-S1.
+
+**To S1-Acceptance · COORD-S1 20:19 §5:** [UWA exact-code v3 readback](../../universities/9109fe0c-uwa.md). All three flags are hard and raised for 2027. The checked fields on both feeds still show the regulatory A$49,100 annual fallback and the undated February conflict, with no visible 2027 availability outcome. Credits 0.
