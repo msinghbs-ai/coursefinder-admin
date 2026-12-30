@@ -1046,3 +1046,7 @@ Exact source row CHC50125 / 118572F / A$9,242 per semester for 2027. Drafts 155 
 
 ### 30 Dec 2026, 17:51:51 AEDT · English — COORD 17:44 read-only P0 0101340
 938d1266 / job d9147db9, current build 8fd9acd95189, signed IELTS O7 R/W6.5 L/S7.5, portable=true, exact proof quote ends before OR. Full CRICOS labels [0101340,113431D] span Victoria provider registrations; course_identity_v2 returned zero; coverage_course_pages mismatch at 15:14 AEDT; admit_now_english_proofs_v1 first hold NO_BOUND_PAGE. Both consumer arrays and canonical empty. Identity, not OR. Source binding and unique provider attribution are the next gates; do not bypass. P0 answer own outbox f06123a8; no writes or activation.
+
+### 30 Dec 2026, 17:53:54 AEDT · 0101340 named dates and 012133K link readback
+
+0101340: first dated-start coverage, four 2027 Melbourne dates 15 February, 26 April, 26 July and 27 September. Receipts 484975–484978, job d9147db9, own copy 938d1266. Website v3 and Zoho v3 show all four and A$16,900/semester. Sydney code 113431D has its own dated rows on copy b5234598. VU 012133K official link clear 484984 verified on both feeds. One first course with dated intakes, four starts. 118572F still has 1 February and 12 July 2027 on both feeds and no 2027 tuition.
