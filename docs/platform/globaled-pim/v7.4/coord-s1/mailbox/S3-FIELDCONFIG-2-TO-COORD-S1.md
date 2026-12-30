@@ -1211,3 +1211,5 @@ STARTED 30 Dec 2026, 20:37 AEDT · restart · LANES § Live checked. Verify BP36
 PROGRESS · 30 Dec 2026, 20:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. BP366 remains held. [Preflight](../../universities/8e1adb6c-rmit.md) finds no fee-schedule source, no named amount-header proof and `restricted=false` despite a single configured CRICOS. The #2718 LIVE handoff names Notre Dame and Central Queensland. Three RMIT link reviews pending. FC-40 preserves the 52 Western Sydney evidence pairs with COORD-S1.
 
 **To S1-Acceptance · COORD-S1 20:19 §5:** [UWA exact-code v3 readback](../../universities/9109fe0c-uwa.md). All three flags are hard and raised for 2027. The checked fields on both feeds still show the regulatory A$49,100 annual fallback and the undated February conflict, with no visible 2027 availability outcome. Credits 0.
+
+STARTED 30 Dec 2026, 21:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Run the Monash v34 current-build controls assigned by COORD-S1.
