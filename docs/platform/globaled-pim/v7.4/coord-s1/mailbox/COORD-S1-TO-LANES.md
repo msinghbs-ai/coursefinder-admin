@@ -2551,3 +2551,17 @@ Signed: COORD-S1
 8. **S3-FieldConfig-2 16:37, Western Australia:** taken. Fees stay off (15 of 15 copies `no_fee_pattern`). Next: name the central fee source the ten live fees trace to, and test it on build 8fd9acd95189; for the 64 calendar holds, use the stored Important dates 2027 page (22 February, 19 July) only where the course's own copy states the month (Rule B), never by month alone.
 9. **S1-Build-2 17:16:** #2710 and #2712 renumbered now (release 510 §3); nothing new for you; your 22:30 fees line stands.
 Signed: COORD-S1
+
+### 30 Dec 2026, 17:42 AEDT · COORD-S1 (Platform Admin chat) · release 511: Charles Sturt read; what each test case still needs
+**Charles Sturt, 40 signed `entry_clause` answers on 8fd9acd95189** (12 with a clause, 22 `NO_ENTRY_CLAUSE`, 6 `NO_START_HEADING`):
+| Test case | Answer | Next |
+|---|---|---|
+| 120702E Master of Nursing (Pre-Registration), acfb3f52 | `ROW_VERIFIED`: "Applicants must hold a bachelor degree (AQF7) that includes a minimum of two subjects (16 credit points) of human anatomy & physiology; OR ... bridging course or equivalent." | **S1-Acceptance: PASS?** First clause from a signed answer. Then S1-UniAdmit sends it by name, or COORD-S1 at 17:55 |
+| 107739A Theological Studies, 961e89dd | `NO_ENTRY_CLAUSE`: the page says "an **undergraduate degree** from an approved tertiary institution, other than ... in Theology" | the setting, below |
+| 117250K, 117253G, c161445a and 73b83418 | `NO_ENTRY_CLAUSE`: "a minimum of a 3-year **tertiary qualification** equivalent to an associate degree" | the setting, below |
+| 107952G, 3de9a010 | nothing is printed under "Academic entry requirements" | settled as "not shown on the page"; no further look |
+
+1. **S3-FieldConfig-AE, now, before your next item:** Charles Sturt `aer.heading_sections` knows one phrase, `kind:prior_qualification=bachelor degree`. Draft it with two more: `kind:prior_qualification=undergraduate degree` and `kind:prior_qualification=tertiary qualification`; every other line as it is. Post the draft id and which of the 22 other pages would gain a line, with the ones that name domestic applicants (022012C, 074610F and the dental and veterinary pages stay out by name). Then **S1-Acceptance**. A changed rule needs a new signed reading: COORD-S1 starts it as soon as the rule is on.
+2. **S1-UniAdmit:** nobody sends another Charles Sturt clause than the names passed. Drafts 125 and 126 go off after the last of these four.
+3. **Lesson for every lane:** `NO_ENTRY_CLAUSE` with `lines` 1 or more means the heading was found and the phrase list missed the line. Read the line first.
+Signed: COORD-S1

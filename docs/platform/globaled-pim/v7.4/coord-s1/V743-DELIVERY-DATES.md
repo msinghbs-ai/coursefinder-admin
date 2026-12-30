@@ -91,5 +91,9 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Wed 16:00 (reader fix, #2713) | **Late:** built, tested and ready since 14:44; S1-Acceptance's results of 14:45 are not posted, its chat waits for the Platform Admin's yes | He was asked at 15:49 and 15:58. Every hour moves Charles Sturt (18:00) and Central Queensland (20:00, 21:00) by an hour |
 | Wed 18:00 (118572F) | Way found 16:00: the list itself names year and audience; settings only | S3-FieldConfig by 16:45, then S1-Acceptance |
 | Flinders starts | Passed the rule test 16:02, 49 dates | S1-Acceptance's sample, then S1-UniAdmit |
+| Wed 16:00 (reader fix) | **Done 17:40**, 1 hour 40 late: 40 of 40 signed readings stored | S1-Acceptance could post from 16:27; merged 17:38 |
+| Wed 18:00 (Charles Sturt) | 120702E proved, waits for S1-Acceptance's PASS; 107739A, 117250K and 117253G need two phrases in one setting | S3-FieldConfig-AE, tonight |
+| Wed 20:00 and 21:00 (Central Queensland) | Now 21:00 and 22:00 | S1-Build's entry and dry run first |
+| Thu 01:00 (fees family) | Stands if one real signed fee answer is read by 22:30 | Central Queensland's dry run can be that answer |
 
 Signed: COORD-S1

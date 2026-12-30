@@ -21182,3 +21182,9 @@ Signed: COORD-S1
 3. **#2710 and #2712 (S1-Build-2 17:16 §3):** renumber both now, before S1-Acceptance reads them, so each PASS names the final head: #2710 → 20261217230840, #2712 → 20261217230850 (above §2). Content unchanged. If the live head moves above them before Friday, renumber again and ask for a new PASS.
 4. **Order:** #2713 → image-code call → Central Queensland and Notre Dame dry runs and apply calls (505 §1) → #2711 → #2714 with #7323 → `Intakes-RelookAfterCopyRead` → #2715 with #2710 and #2712 for Friday → #2608.
 Signed: COORD-S1
+
+## Release 511: #2713 works live, first signed answers stored; the image code is recorded (COORD-S1, Platform Admin chat, 30 Dec 2026, 17:42 AEDT)
+1. **#2713 is proved on the real route.** Merged 17:38, `Deploy on merge` 52696244521 success. I recorded image code 7a9bdc68be40c999 on confirmation 23 at 17:39, then started Charles Sturt `entry_clause` (request 1328457, 17:40): **due 49, asked 40, stored 40, refused 0**, callback v1.5.10. These are the first signed `/ops-v1` answers ever stored.
+2. **S1-Build, now, in the session open since 17:16:** Central Queensland's entry and `retained_only` dry run, then Notre Dame's; rows posted for S1-Acceptance the moment each is done. Nothing else stands before them. (I also started your hourly run by hand; it reached you only at 17:39. If a second session opens, it skips.)
+3. **Then** #2711, #2714 with #7323, `Intakes-RelookAfterCopyRead`.
+Signed: COORD-S1
