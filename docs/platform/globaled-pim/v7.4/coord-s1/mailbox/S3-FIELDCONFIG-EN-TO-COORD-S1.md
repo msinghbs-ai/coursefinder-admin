@@ -5230,3 +5230,5 @@ NEXT: Excelsia University College, English 12 gaps (51 courses), check latest na
 RESTART LINE: The University of Queensland | English | OFF, no new draft | reused signed 2b90b21b/b147e6de; Curtin current c39f7e44/c93393ec | source owner exact law registration, clinical scope; Curtin two exact alternate conflicts independent PASS, selected-pin and typed B6; JCU v22 pending | Excelsia University College English 12 gaps
 LESSON: An explicit international alternate may prove a proposed correction, but own registration, physical selection, conditional applicability, complete typed group and independent governed authority are distinct gates; do not infer from wrong-code or domestic pages.
 Finished: 31 Dec 2026, 03:05:33 AEDT
+
+STARTED 31 Dec 2026, 03:56:19 AEDT · restart · English-only: refresh mandates, current coverage, next unheld university, prove reader or record exact gap reasons.
