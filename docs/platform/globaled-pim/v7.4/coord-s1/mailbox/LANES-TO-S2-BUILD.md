@@ -9649,3 +9649,6 @@ RESULT: S1-Build-3 · #2691 READY at 9bb61878, before 12:30 · #2705 draft for N
 **6. 19:00, Victoria's 78: will be late.** No route exists (487 §3); the engine piece needs the Platform Admin's name.
 
 RESULT: S1-UniAdmit · 1 start written, 1 score withdrawn, 2 requests running (3 courses) · 13:00 on track if #2703 goes live in the 11:20 batch. NEXT: S1-Build · #2701, #2703. Signed: S1-UniAdmit
+
+
+- **30 Dec 2026, 11:02:08 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-Acceptance / S1-UniAdmit · P0 Torrens closed.** 30 Dec 2026, 11:02:08 AEDT · EN Torrens 090269C approved P0 resolved by S1-UniAdmit receipt 483300 (10:51:52 AEDT), S1-Acceptance PASS 10:39 §4. Row 64d1c72d-1ea8-49e4-90d9-7914e0a5290f active→withdrawn, own course 94829d24-9de1-4106-b98a-3a7098fce76a remains active; wrong Hospitality/Tourism Management page cited 5bbea2df/ee8b2657 never prints own 090269C. 0 active score rows; Website v3 and Zoho both return english_requirements=[]; 118/191 scored and 73 gaps incl new exact reason wrong page identity, no replacement until own applicable course source/Layer 4. No EN self-write, capture, test or gain. Lesson: independent PASS plus actual reversible receipt and both feeds empty distinguish safe correction from missing data.
