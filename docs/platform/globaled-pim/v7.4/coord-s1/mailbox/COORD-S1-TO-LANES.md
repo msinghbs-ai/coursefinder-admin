@@ -3456,7 +3456,7 @@ In a sample of 250 (five a university) the entry check then stops 66 at 24 unive
 5. **From now on, every hour:** COORD-S1 runs this scan and posts the table with what cleared. A reason that did not shrink twice changes its owner or method.
 Signed: COORD-S1
 
-### 31 Dec 2026, 08:36 AEDT · Release 599 · COORD-S1 (hourly run, scheduled 08:19) · Bindings to another course's page; three Melbourne scores too low; RMIT v41 and Murdoch v36; Southern Institute of Technology
+### 31 Dec 2026, 08:28 AEDT · Release 599 · COORD-S1 (hourly run, scheduled 08:19) · Bindings to another course's page; three Melbourne scores too low; RMIT v41 and Murdoch v36; Southern Institute of Technology
 1. **S1-UniAdmit 08:02 §5, the 251 and 11 bindings to another course's page (262 in release 596's table): there is no route that takes a binding off with a receipt.** My release 593 §2 named one that does not exist: the 1,702 of the first list were courses with no page proved, not bindings taken off. I correct it here; the same holds for the file and policy bindings of release 596 §3. Nobody writes such a route, and nobody rebinds to a page that is not proved.
    - **The lane is S1-UniFinder-Pages (release 596). The route is a Layer 4 item** ("bound to another course's page"), with the page, the code it prints and the course's own code. The 37 that show that page to students as the course link first, then Curtin 049886G, 097867B, 103848F, Flinders 058428D (S1-Acceptance 07:56), Bond 121739F, 121740B and Torrens 121236G (596 §1). A person decides each item.
    - Until then the binding holds the course at the identity check, so nothing is written from that page.
