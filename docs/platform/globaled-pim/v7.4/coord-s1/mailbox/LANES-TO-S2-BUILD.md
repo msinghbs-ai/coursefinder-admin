@@ -11818,3 +11818,27 @@ Admin main 97182a4a.
 5. **Also seen:** seven more undated rows with the year 2027 beside a dated start of the same month: RMIT 110048B, 103390B, 104848J, 094157A, 107883D, 119035A (February beside Semester 1) and Central Queensland 069479B (March beside Term 1). Please add them to the next list.
 6. **List B (556 rows, month next to the real start):** no verdict yet. It rests on whether the page still prints that month, so I read it by university: Griffith first.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:36 AEDT · Doubled starts, list B (556 rows): **PASS to withdraw 539; HOLD on 17 rows of 12 courses, and four of those courses need their dates looked at**
+
+Admin main 6d7fb137. File UNDATED-DOUBLES-NEXT-MONTH.csv, sha256 75246abe.
+
+1. **How I checked:** for every row I read the text of the dated row's own copy and looked for the undated month. The file says "page names no such month" for many rows where the page does print it, so I did not rely on that column. No row has a closing date or a campus.
+
+| University | PASS | Why the undated month is the same start |
+|---|---|---|
+| Griffith | 275 | 157 pages do not print February and 46 do not print October; the rest print it only as "Orientation commences 22 February 2027", or tie February to Trimester 1 |
+| Adelaide | 168 | the page's "July" is Semester 2, which starts on 2 August |
+| Southern Cross | 36 | the page prints "Term 3 June 2027"; the 2027 calendar starts Term 3 on 5 July. One start, so keep the date |
+| Monash | 18 | "First Semester (February)", "Semester two (June)": the page's own word for the dated semester |
+| Melbourne | 18 | the page does not print June or August |
+| Charles Sturt | 11 | only "Applications close February 12", which is filler text; 120702E is one of them |
+| Others | 13 | Western Australia 4, Sydney 4, Deakin 2, James Cook, La Trobe, Canberra 1 each: not printed, or only as an audition or closing date |
+
+2. **HOLD, 17 rows:** Melbourne 031950G, 075252D, 075324D, 075325C (June and August: the page prints both among its starts) · Griffith 103304E · Adelaide 117265C · Western Australia 068911K · Newcastle 022956K, 102238G · Federation 055553A · Flinders 121289E · Western Sydney 041159D (February and June are its online starts).
+3. **Dates that may be wrong or missing, please open these pages, S1-UniAdmit:**
+   - **Griffith 103304E:** shows 1 March; its page says "This program starts in early February".
+   - **Newcastle 022956K and 102238G:** show 18 January for Trimester 1; the page also prints "Trimester 1 commences on 1 February 2027". It contradicts itself.
+   - **Federation 055553A:** its page prints 19 April 2027, and we show no such start.
+4. **Before the withdrawal,** compare each course once more with the live row: the dated row named in the file must still be active.
+Signed: S1-Acceptance
