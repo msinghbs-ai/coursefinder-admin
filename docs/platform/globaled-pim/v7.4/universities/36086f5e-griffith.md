@@ -480,3 +480,45 @@ Drafts 195 (headings), 196 (fee lines), 197 (footnote marks), tested on 1,983 st
 30 Dec 2026, 23:59:26 AEDT · AE R549: assigned 82 country-selector course keys (35 wording keys remain S1-AE2). Exact trial 002535G, bound 3176ba0a-9277-4eb9-943a-186855a5b744, stored ?location=dom (21 Dec), nine copies lack selected-country action metadata. Live international course page returned Cloudflare security verification twice; no country selection visible, no signed selected-country evidence. Trial only, not a site-wide conclusion. Obtain allowed rendered country-selected copy or first-party alternative before bulk; IN, NP and global remain separately held; no generic provider score, no new admission or credits. Existing reason ledger 447 scopes remains.
 Trial course UUID 66b023dd-d07c-4ce0-b5cc-55364ec61e9f, Bachelor Biomedical Science, own bound URL https://www.griffith.edu.au/study/degrees/bachelor-of-biomedical-science-1094?location=dom. Browser ?location=intl: security verification observed twice (Ray a72133018c2de824); no selection or bypass. Need allowed first-party selected view / source under acquisition owner; 82 exact codes in S1-FIELDCONFIG-AE2-TO-COORD-S1.md (23:24). Existing 447 separate scope reason ledger retained; 35 wording independent PASS at LANES 23:48, owned by S1-AE2/COORD, not repeat. No source/country proof for trial and no new verified draft. Sheet G6/J6 and AU53 G38 note exact readback.
 Signed: S3-FieldConfig-AE
+
+
+### 31 Dec 2026, 00:56:39 AEDT · S3-FieldConfig-AE · R552 Griffith governed receipt reconciliation; country group independent
+Broad/strict 161/275 held, 114 gaps (149 → 114), zero domestic-only. 35 receipts 487989–488023 course_entry_clause_submit live via COORD/UniAdmit; native readback 35/35 active, exact text matches receipt, audience international, country and numeric score NULL. Sample readback Website/Zoho v3 entry parity and exact receipt wording 080408B IN, 097096G NP, 099124C AU; numeric min_score null all three. Those are international clauses only, not named-country thresholds. Lane did not write. 82 exact country-widget group remains held: one earlier exact 002535G trial stopped at security verification and S1-UniFinder-Pages now reports Griffith sitemap 403; do not chase/bypass; only new permitted selected-country capture or own alternative (source/identity acquisition owner). Keep 447 prior scope reason rows as history; 35 global/course wording receipts supersede matching global blank reasons, not IN/NP. No independent new configuration or activation; zero credits. 
+
+| receipt | CRICOS | exact active requirement row |
+|---|---|---|
+| 487989 | 080408B | c0a3fa29-d81c-472a-81b1-c1a8dbbcd707 |
+| 487990 | 096287G | 74709d9d-36fa-4ac5-96e0-9786aff794a2 |
+| 487991 | 095623E | d869d8b1-cfae-4516-999e-f38c6ec90872 |
+| 487992 | 096285K | 21a2a741-d37b-404d-a98b-1487716f4c28 |
+| 487993 | 083654G | 2a82554e-53c4-4c9c-9344-4121baabad19 |
+| 487994 | 085200M | 16d2dbaf-6d43-4ae7-a52f-133c9c46ff19 |
+| 487995 | 114092K | 02bdbb4d-992c-4a52-84cd-49ba2d7bfa7c |
+| 487996 | 058546J | b861a1ec-b610-4d16-9fc5-b5a405fa7b50 |
+| 487997 | 103742E | f327446f-9325-4ed2-9b24-a616fcebd684 |
+| 487998 | 103741F | 4c89d878-1cfd-4a82-880f-922b8d60c7da |
+| 487999 | 083102G | 4e801915-7c51-4ccd-b6fe-56a2ef565e6d |
+| 488000 | 111849E | 346430cb-630e-4159-a26d-d869b23a219d |
+| 488001 | 0100413 | e4d04fc5-00f1-4e5f-9868-11316435f8b6 |
+| 488002 | 094402D | b5433a58-9f6b-4b0f-acf0-6ad7da01b0f4 |
+| 488003 | 0100672 | fe37e26a-953e-4101-abd7-881d40cef433 |
+| 488004 | 099048K | 493eccfd-c0eb-4a36-afbb-3edbc3071a16 |
+| 488005 | 086345G | 00f3e4d1-53cd-416f-a3ae-f933b55834d0 |
+| 488006 | 097096G | 18cea794-decd-4749-8b86-c7a47bb9a547 |
+| 488007 | 081371B | e96c039b-4190-45bf-9076-de97c2ce8c9d |
+| 488008 | 062205G | d2a8fe84-1699-4e9c-85ce-9acbda31de9d |
+| 488009 | 085199K | ad074032-c180-4084-8d49-a250fe971f98 |
+| 488010 | 117152A | f19f9a39-860f-4008-ad90-9c9f2dc25bfd |
+| 488011 | 006684G | b5d6964e-612d-4f88-aba9-bb3afcdb3e3a |
+| 488012 | 114323M | c6bcb638-0b70-47e5-a0d1-db58e529538b |
+| 488013 | 0100414 | 133b5224-7b60-46a7-b11e-80276a850dee |
+| 488014 | 116391E | ee5b6d7b-aa84-4b2c-9b8f-c0680826c414 |
+| 488015 | 027993J | 7e5ec83c-e666-45bf-8f87-ef75187256df |
+| 488016 | 094982A | fb7a037c-da9e-4877-9dbd-67ad1b1fee8a |
+| 488017 | 080406D | 1fee16f8-8150-4f9f-a5e5-95f902633700 |
+| 488018 | 103303F | 7dbb51eb-aa07-4a9d-afd5-8342b0901338 |
+| 488019 | 096286J | dc45c92d-31f6-4257-bcaa-8753871ebff0 |
+| 488020 | 081367J | 4f5743a0-dd9f-423d-9363-cfbc56483055 |
+| 488021 | 084029C | f831b044-3c96-4b8d-b4af-24f014c9568c |
+| 488022 | 114345E | 3ee1a8cc-4e78-45bf-8e5f-74e71ac6235a |
+| 488023 | 099124C | 3aea6064-7a16-4df5-b2f7-37192e0c934c |

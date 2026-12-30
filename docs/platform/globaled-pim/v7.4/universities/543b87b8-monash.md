@@ -1285,3 +1285,61 @@ Website v3 and Zoho v3 both show only the 19 January start, with the A$55,140 tu
 
 ### 31 Dec 2026, 00:36 AEDT · S1-FieldConfig-AE2 · entry wording
 Drafts 230 (headings), 231 (fee lines), 232 (footnote marks), tested on 2,350 stored course pages. 242 gaps: 7 ready for S1-Acceptance, 1 held, 47 score tables by qualification, 11 research degrees that point to the central page, 46 pages with another registration, 69 current pages with none, 28 old pages only, 28 no page, 4 not for student visas, 1 note only. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.
+
+
+### 31 Dec 2026, 00:52 AEDT · English, correction (S1-FieldConfig-EN2)
+Two page forms. "IELTS (Academic) : 7.0 Overall score, with ..." is read and proved by draft v36, every band. "7.0" on the line above "overall score for IELTS (Academic)" is not. The four Master of Teaching courses use the first form.
+
+
+### 31 Dec 2026, 00:56:25 AEDT · S3-FieldConfig-AE · 47 qualification-table hand-off (AE2 country group only)
+Fresh broad 330/530 held, 200 gaps; strict active all/international 288/530 held, 242 gaps incl 16 domestic-only; remaining 26 non-active under broad. All 47 specified courses have a bound read Layer2 copy. All 47 SHA-matched complete stored page_text_v1 output contains the 2027 score table, named India All India Senior School Certificate Examination and Indian School Certificate Examination labels, IB and GCE A Level and prerequisite mention. None mentions Nepal; absence in these 47 stored pages only, not proof university-wide nonacceptance. No country selection metadata. Diagnostic only; no candidate or writer. The global list view displays India rows as well as IB/A Level; preserve distinction by qualification/applicable country, not dropdown heading. Example 030491E marks 81% / 76%, IB31, A Level11; no scalar threshold. Full per-course evidence and selected job below. Need signed typed qualification/country/year/unit + prerequisite proof and independent test across all stored provider copies before switch. COORD handoff 5cf5ccc5; no self-qualification, no new draft/activation, admission or credit. AE2 owns 230–232 wording. Prior source-only PDF 459db829 still distinct. 
+
+| CRICOS | Bound evidence | Stored complete signed-text job |
+|---|---|---|
+| 030491E | 44aad907-d060-44b3-8d0b-46439d52a10a | f3bd90f4-4ccb-4cd1-bb3b-59d977636729 |
+| 037828F | 7f30f307-47aa-4f97-9641-d25a60f8cf3e | dc0ca3e3-c462-4012-8f2e-3d7a1ce2f182 |
+| 056079C | 46ed7ed7-1691-4a36-a590-812cf4208c47 | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 059372G | a6a22d7e-8190-4990-b86c-599166ae608c | f3bd90f4-4ccb-4cd1-bb3b-59d977636729 |
+| 064804A | c54ff738-9f3c-403c-b778-279d1e00d0c1 | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 075112E | 366633f2-1057-49a7-aaf1-a81b6d90782a | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 075405C | f28ce4c1-f21b-4952-9c60-845dd7f9d0fd | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 080584G | 9bae65db-765c-4405-b252-a73eb4e8aeb0 | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 084684E | 683b0b2b-f1e5-4876-b291-a4f50279aeec | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 084685D | 6e871487-dccd-4589-a443-030aa07dfcde | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 085440F | 81fc64c2-ba29-4a04-98b4-3796d8c7cd00 | dc0ca3e3-c462-4012-8f2e-3d7a1ce2f182 |
+| 085537G | b14d857c-0099-4f20-84c6-4cf4be3abf11 | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 088889D | 5b9d7e22-92e7-4bd6-95cd-db57916df13d | ca75db4e-b4b2-4823-832e-e7e4cadae5f5 |
+| 097260M | 88c524f9-cda5-4ba0-8daa-ea7b9480f54f | 93375be9-5240-40be-8784-de459637112d |
+| 106843J | e78a17c3-934b-4ec8-b18d-f59eae77bc3f | f3bd90f4-4ccb-4cd1-bb3b-59d977636729 |
+| 108900M | 15294938-cf1c-49ad-87e4-e6efb8ee7984 | dc0ca3e3-c462-4012-8f2e-3d7a1ce2f182 |
+| 115271K | fa8d64ad-4a5e-4994-8d0a-337ee557397b | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 115387J | b85d3bcd-56c4-49b7-9061-995676d1161e | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 115389G | 82250692-0e86-427b-a9ec-d8a2f50e8596 | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 115587A | d0e2fef9-b748-453a-85d6-596f366b2ae6 | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 117724C | 7add1425-0e4f-46da-b9b6-22b02e1021d8 | f3bd90f4-4ccb-4cd1-bb3b-59d977636729 |
+| 118023B | 51b7725c-4417-4b0f-87d2-2da53c1cf928 | f3bd90f4-4ccb-4cd1-bb3b-59d977636729 |
+| 120434J | bf892cf9-0684-4680-a932-e13fe13ba923 | c2d5aef0-4fd9-4e7b-a1ab-06711f9adea2 |
+| 120812K | ef4964ff-57c8-45d7-83a6-4954855f60a3 | d44bed23-2bb0-4f9f-b339-1a4fa69b06ca |
+| 120968A | 006592b4-ad3e-4582-a1b9-ae53e7fa6761 | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 120977M | 04804783-934b-4985-861a-4ba08e077655 | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 121112H | da1b29be-7a9b-40ea-8fff-c81a3930fe65 | 93375be9-5240-40be-8784-de459637112d |
+| 121114F | 5c82f8c7-35d5-47b9-9755-eb48f6238b6c | 93375be9-5240-40be-8784-de459637112d |
+| 121115E | 29f8c83a-8332-4724-8264-69b4a8866705 | 93375be9-5240-40be-8784-de459637112d |
+| 121116D | 8666583c-904e-4b95-a326-31c22552891b | 70c479e2-de2f-40f4-b7c8-80a504e32589 |
+| 121117C | 5314fd31-c1ef-4340-bcea-14c833565696 | 70c479e2-de2f-40f4-b7c8-80a504e32589 |
+| 121118B | 7300d661-db59-47bd-8d05-a3c5994c9c03 | 70c479e2-de2f-40f4-b7c8-80a504e32589 |
+| 121120H | 3b312a96-8291-4f4f-9478-952db16b5125 | 70c479e2-de2f-40f4-b7c8-80a504e32589 |
+| 121122F | b41a0444-fe9f-4cb8-8c95-d2b9ea0a779e | ca75db4e-b4b2-4823-832e-e7e4cadae5f5 |
+| 121124D | ae2c96ba-1001-45bb-910d-60bfce7d8f3a | 70c479e2-de2f-40f4-b7c8-80a504e32589 |
+| 121125C | dec1641f-6e2e-4656-8008-530e323a5a77 | 2376eb8e-4e63-4220-b2e0-3f86574c8a81 |
+| 121126B | ceb80bba-5833-4800-93a9-2c252817b235 | 70c479e2-de2f-40f4-b7c8-80a504e32589 |
+| 121129K | 8a158438-679f-471f-8880-fa274477647d | 58bc744b-e9ff-4669-acd2-ffa77d874d93 |
+| 121130F | 77931cbe-3e97-4c70-9bcf-c43b7972a63a | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 121132D | 6c1b6dd2-264b-4606-82b1-64a2a49b45a8 | f79cd9a6-f0ff-49f2-9c57-7a33e9efc8fd |
+| 121144M | ca11daf9-4508-4c4b-bc08-a9f21b6bead3 | dde5c019-a88a-458d-91c5-9a81a9b37ab3 |
+| 121145K | 6d1b7184-d416-47c0-b415-399909a0a298 | 93375be9-5240-40be-8784-de459637112d |
+| 121158E | 51ea59d2-f1f0-4c85-880f-4fd77f11ad28 | dc0ca3e3-c462-4012-8f2e-3d7a1ce2f182 |
+| 121159D | 79c2f967-ef4a-46c4-b2a7-db9a1619d65c | dde5c019-a88a-458d-91c5-9a81a9b37ab3 |
+| 121160M | 2e76b492-9b26-4831-af1f-3e4baaa6a060 | 93375be9-5240-40be-8784-de459637112d |
+| 121161K | b6e8300f-155d-4725-b2b0-2022ff5d94b4 | d44bed23-2bb0-4f9f-b339-1a4fa69b06ca |
+| 121272C | c371db79-97cb-4541-ae27-35c9f349255e | 8b7d2069-6b93-4c11-ad71-5f96b2935224 |

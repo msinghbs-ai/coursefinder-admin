@@ -859,3 +859,7 @@ The retained annual heading and own CRICOS rows match on PDF 8a8ef486 (SHA dd2c0
 ### 30 Dec 2026, 23:48:10 AEDT · Entry requirement wording (S1-FieldConfig-AE3)
 
 188 of 238 active courses have no entry row for international students. For 19, the page's words (held because the page says "based on 2026") are the same as in the university's own 2027 international file; S1-Acceptance is asked whether that lifts the hold. 107440J differs in the 2027 file and stays held. 169 refused by reason. No new draft: 178, 179 and 180 are used. [Both texts](../coord-s1/2026-12-30/AE3-LA-TROBE-ENTRY-CLAUSES.md).
+
+
+### 31 Dec 2026, 00:52 AEDT · English, whole university (S1-FieldConfig-EN2)
+26 gaps: 8 ready from their own pages (draft v37), 18 refused. 109 scored courses have no bands and v37 proves them; 0 differ from live. Not readable, no rule key: "IELTS (Academic) score of 7.0" (0100798). File: `coord-s1/2026-12-31/EN2-LATROBE-ENGLISH.md`.
