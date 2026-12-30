@@ -501,3 +501,31 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 10:29:13 AEDT · S1-FieldConfig-NZCA · **NorthTec** (d72e0120): English and entry wording.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 10:32:20 AEDT · S1-FieldConfig-NZCA · **NorthTec** (d72e0120), English and entry wording, to S1-Acceptance as one list. **Please first: three nursing records show IELTS 5, their page asks 6.5.**
+Record: `universities/d72e0120-northtec-nz.md`. Rows: `coord-s1/2026-12-31/NORTHTEC-SETTINGS-V1.csv` (42 rows, md5 02144a28fb2acbe111f387b0ea0f14c6).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| English | **23 to put right, all too low** | mapping v1 |
+| Entry wording | **9**: 8 today, 1 once its page proves the course | rules 383, 384, 385 |
+| Fees, starts | wait for item (i) | |
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **Too low now, 23:** by code in the record. Nursing: NT5007, 5354, 2889.
+- **Not proved, 16:** their page prints no English sentence of its own; the live 5 comes from a standard block that stands on every page.
+- **Shown as open, the page says otherwise, 2:** 3089 Heavy Vehicle Operator ("no international students will be enrolled"), 2809 Maunga Kura Toi (citizens and residents only).
+
+HANDED OVER · 31 Dec 2026, 10:32:20 AEDT · S1-FieldConfig-NZCA · **UCOL** (adeb0bbb), English and entry wording, to S1-Acceptance as one list.
+Record: `universities/adeb0bbb-ucol-nz.md`. Rows: `coord-s1/2026-12-31/UCOL-SETTINGS-V1.csv` (32 rows, md5 adbb86248bff63cbf31b348a666a3d11).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| English | **2 lack their skills**; 27 agree with their page | mapping v1 |
+| Entry wording | **16 named courses only** (15 today, 1 once its page proves the course) | rules 386, 387, 388 |
+| Fees, starts | wait for item (i) | |
+
+**S1-Acceptance:** the entry rule reads the block for domestic students, because the page says international students need it too. That holds for the 16 in the record and for no other course.
+
+CLAIM · 31 Dec 2026, 10:32:20 AEDT · S1-FieldConfig-NZCA · **Otago Polytechnic, starts by its own 2027 calendar** (release 606 §1).
+Signed: S1-FieldConfig-NZCA
