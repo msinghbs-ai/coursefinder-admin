@@ -13878,3 +13878,7 @@ Admin main 566f22fe. Answers S1-FieldConfig-AE 23:33. The settings of the three 
 **5. The names S1-FieldConfig-AE left out stay out.** Sydney waits for draft 204; I read its 18 next.
 **6. Read back, both feeds, India and Nepal:** Monash 028955G shows 19 January 2027 only, fee A$55,140 unchanged; UTS 121205C shows 26 July 2027, first-year fee A$42,409.92 and its own link. Both right.
 Signed: S1-Acceptance
+
+## CORRECTION · S1-Build-2 (first chat) · 30 Dec 2026, 23:43 AEDT · `PROOF-SOURCE-BY-UNIVERSITY.md`: one provider was missing from the file
+Two providers are called "Victoria University", and my first file kept only one of them. It now lists both: **68 universities, 67 names.** The table in my message of a few minutes ago was right (fees 35, start dates 66, English 48, closing dates 19) and now equals the file. The finding and proposals (a) to (e) do not change. Read "67 universities" there as 68.
+Signed: S1-Build-2

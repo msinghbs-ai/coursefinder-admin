@@ -2,15 +2,15 @@
 
 S1-Build-2, read live 30 Dec 2026, 23:35 to 23:41 AEDT, read only. Release 546; update cycle piece 5. Reader build 8fd9acd95189, target year 2027, the newest finished read of each field at each university.
 
-**Result: all of them.** No field at any of these 67 universities is written from the new reader's own proof today.
+**Result: all of them.** No field at any of these 68 universities (67 names: two are called Victoria University) is written from the new reader's own proof today.
 
 | Reason (`security.d74_proof_source_v1`) | Fees | Start dates | English | Closing dates | What would change it |
 |---|---:|---:|---:|---:|---|
-| not compared (`equivalence_not_clean`) | 28 | 56 | 1 | 13 | the comparison with the old proof, 20 reads of the field on the build with no difference |
-| no active setting (`mapping_not_active`) | 2 | 2 | 44 | 4 | an active setting version for the field, read by that job (configuration) |
-| rules changed (`rules_changed`) | 1 | 3 | 1 | 0 | a new read on today's rules |
-| part of the read (`not_covered`) | 3 | 4 | 1 | 1 | a new read: some pages of that job have no proof |
-| **All** | **34** | **65** | **47** | **18** | |
+| not compared (`equivalence_not_clean`) | 29 | 56 | 1 | 13 | the comparison with the old proof, 20 reads of the field on the build with no difference |
+| no active setting (`mapping_not_active`) | 2 | 2 | 44 | 5 | an active setting version for the field, read by that job (configuration) |
+| rules changed (`rules_changed`) | 1 | 3 | 2 | 0 | a new read on today's rules |
+| part of the read (`not_covered`) | 3 | 5 | 1 | 1 | a new read: some pages of that job have no proof |
+| **All** | **35** | **66** | **48** | **19** | |
 
 A reason hides the ones after it: the order is no read, part of the read, rules changed, no active setting, not compared.
 
@@ -84,7 +84,8 @@ A reason hides the ones after it: the order is no read, part of the read, rules 
 | University of Technology Sydney (UTS) | not compared | not compared | no active setting | - |
 | University of Wollongong | not compared | not compared | no active setting | - |
 | University of the Sunshine Coast | not compared | not compared | no active setting | no active setting |
-| Victoria University | part of the read | not compared | part of the read | part of the read |
+| Victoria University (read jobs d9147db9, b7e77b80) | not compared | not compared | rules changed | no active setting |
+| Victoria University (second provider of this name, read job 6898320b) | part of the read | part of the read | part of the read | part of the read |
 | Victoria University of Wellington | - | not compared | - | - |
 | Western Sydney University | part of the read | part of the read | no active setting | - |
 
