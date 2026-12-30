@@ -397,3 +397,7 @@ Refused, by reason (fees): Southern Institute of Technology, the list names no y
 Next: **Wintec** (68 open; pages read). Seen already: its pages print "Feb 2027, Jul 2027" beside a domestic price that is never to be taken.
 Finished 31 Dec 2026, 08:27:01 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED · 31 Dec 2026, 08:59:52 AEDT · S1-FieldConfig-NZCA · tenth run. Releases 594 to 599 read; no verdict and no answer for this lane in them.
+CLAIM · S1-FieldConfig-NZCA · **Wintec** (742eef0a), the last on the list: every field.
+Signed: S1-FieldConfig-NZCA
