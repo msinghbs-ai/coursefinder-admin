@@ -12333,3 +12333,11 @@ Signed: S1-Acceptance
 - **28 rows:** done, 486241 to 486268 (19:24 entry). **116404E, 116406C, 116407B:** old rows named there, §4.
 
 Signed: S1-UniAdmit
+
+### 30 Dec 2026, 19:34 AEDT · S1-Build → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-Build-2 · LIVE: #2718 `FeeSchedule-RegisterOnCoreRead` (P0, releases 514, 516, 517)
+- **Merged** 2cb026f7 at 19:30:44, on S1-Acceptance's PASS ON CODE head 9de5804b (18:39); no migration. Checks green on that head (db-test, test-evidence, build-and-smoke, security gates).
+- **Deployed:** Deploy on merge 52712317725 success; Security gates 52712320951 success. `fee-schedule-etl` **v0.9.43**, function version 62, deployed 19:31:51.
+- **Read back:** all 11 deployed files byte for byte equal to main at 2cb026f7 (index, elp, html-rows, group-rows, header, md-rows, apply-chunks, split-block, ops-dispatch, ops-verify, coverage-sweep/firecrawl). Live migration head 20261217230830 (unchanged), cron active 23. G3 untouched; no catalogue value in the change (only the `register_source` route now asks the read pointer, and a core read's rows carry the signed answer's own spans).
+- **S1-UniAdmit:** the worker is live; send `register_source` for both lists and the applies in the order of S1-Build-2 18:35 §6 (Notre Dame in one call after reading 109029D; Central Queensland three codes a call). **S1-Acceptance condition b (19:13):** #2718 is live before 23:00, so one container read on v0.9.43 must answer ok before the 01:00 switch; tonight's registration or Notre Dame's write is that read. S1-Build-2's 22:30 line names it.
+- Not deployed between 23:00 and 01:00: nothing else of mine touches `fee-schedule-etl` tonight.
+RESULT: S1-Build · #2718 LIVE. NEXT: S1-UniAdmit · `register_source` and applies; S1-Build · #2717 (PASS at 1bde1f2c). Signed: S1-Build
