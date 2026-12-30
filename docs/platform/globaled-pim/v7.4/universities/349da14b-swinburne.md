@@ -1130,3 +1130,23 @@ Both active basic readers remain current (fees v28 qualification 1011, starts v3
 - [Swinburne's related Australian handbook](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-business/handbook/) prints CRICOS `107339F`; catalogue already binds that page family to 107339F. [The Sarawak programme](https://www.swinburne.edu.my/courses/bachelor-of-engineering-honours-mechanical-bachelor-of-business/) is a different offering. No exact replacement proved. Under releases 599 and 600, route to S1-UniFinder-Pages for a Layer 4 item with the active row, bound evidence, and exact conflicting text. Do not use either relative course to fill 081128B.
 - Readback: 113000E remains on the 097340M page; native refind preview returns `no_proven_page`, with no pending Layer 4 item. 097340M description still blank and 0101744 still 0 dated 2027 starts; neither has a new bulk receipt. UNSW fee v32 remains older-build, with independent qualification on `c20963b4` due.
 - Both AU53 audits ran: 34 reader exception rows, 53 university coverage rows. Swinburne 170/395 fees, 160/395 dated starts, 221/395 recorded links, 207/395 descriptions. No new reader jobs, capture credits or live changes.
+
+### 31 Dec 2026, 10:55:39 AEDT · Swinburne · sibling registration link and delivery-source audit
+
+- Website v3 and Zoho v3 both return the same official URL currently assigned to each of the eight rows below. Current confirmed build 7f3a3edb9bc5 fields job 532b593a-20ea-43ce-90ff-b9bd469ba2b1 read the exact bound SHA for each and printed the other registration, corroborated by `course_identity_v2`. No pending Layer 4 item for any of the eight. Seven current guarded refind previews returned `no_proven_page`; 113000E's same result was already recorded at 10:26. Neither preview nor this audit changed a binding.
+- 087852C's official link row separately cites 3674c6fe-4918-4bf4-9761-9ba794b208af. Signed job 12d4caff identifies 0100751 on that copy too. Current public own-site check corroborates that [the page served for 074406K](https://www.swinburne.edu.au/course/postgraduate/master-of-construction-management-practice/) prints 107394K. S1-UniFinder-Pages owns the release 599 §1 Layer 4 disposition. No active fee, intake or English row on any of these eight courses cites its current wrong bound copy.
+
+| Course on both feeds | CRICOS on selected page | Bound evidence | Official link row | Stored replacement preview |
+|---|---|---|---|---|
+| 074406K | 107394K | 340925d0-b6bf-4959-850d-78f36239c4a0 | 3faaab3b-e2d9-46b1-84d0-a81a4ab254da | no_proven_page |
+| 079129G | 079130D | a51e99b6-391c-4d73-9f5b-270223b71d28 | 659966cc-f626-4c4a-a769-493b0d96106f | no_proven_page |
+| 085378G | 0101392 | 2813c7e0-3668-4750-81a8-070640f57477 | 566f4a45-bf87-4de1-9287-0ffd70a69e33 | no_proven_page |
+| 087852C | 0100751 | f387b0ac-8371-43f9-992f-133818c48ef1 | 447ee52f-7a87-40e6-8485-d34ad388f6a4 | no_proven_page |
+| 092697M | 102653C | 9606bfb7-6b7c-46e9-bf2f-a20782f01160 | a86ac0fc-a507-49d2-853d-c4b1c5a49092 | no_proven_page |
+| 097341K | 102648M | 4d3e3a76-efb8-4028-b523-71c75194b7a4 | 67713cd6-e68d-4c99-b399-6be5556a1f69 | no_proven_page |
+| 113000E | 097340M | d2bc1294-38ef-46b8-b2fc-68434c28c224 | 64e96c11-ed46-4be4-961f-88cac2d701a0 | no_proven_page (prior preview, 10:26) |
+| 118323A | 118324M | 123abc8b-4e19-45ce-ad87-439e3d5d01ef | 211bbf5e-f18a-49dd-8f6e-e3b85f5e5953 | no_proven_page |
+
+- **Delivery mode:** 172/395 missing. 171 gap courses lack a bound stored copy. The only bound gap (081128B) is the already reported Figshare technical report, with no course delivery statement in signed job 40374381. Its apparent register number is the report identifier. Nothing qualified for a delivery-mode draft.
+- **Open follow-through:** 097340M description (bd60fea8/4726635f) explicitly with S1-Acceptance per release 613 §5, no live paragraph in either feed. 0101744 remains undated in both v3s. UNSW v32 keeps older fee qualification 642, replacement job c20963b4 done 26/26. Neither sample was replayed.
+- AU53 audits completed, 33 fee/intake reader exceptions and 53 coverage rows. Swinburne remains 170/395 fees, 160/395 dated starts, 221/395 official links and 207/395 descriptions. No new reader jobs, capture credits or admissions.
