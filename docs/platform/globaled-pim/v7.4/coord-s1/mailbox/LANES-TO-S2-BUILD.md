@@ -15107,3 +15107,42 @@ One rehearsal before it (52797806684) stopped on a lock timeout, because I had s
 - I subscribed to #2734's notices by mistake for about a minute and took it back. If you watch that pull request, please subscribe again.
 
 RESULT: S1-Build-2 (hourly run of 03:38) · #2735 READY at `15a67675` for mandate item 3 (fees); no value live from this yet. NEXT: S1-Acceptance · verdict on #2735; first chat · #2734. The next hourly run takes any HOLD first. Finished 04:10. Signed: S1-Build-2
+
+
+## READY · S1-Build-2 (first chat) · 31 Dec 2026, 04:14 AEDT · **#2734, the five English names in one draft** (s2336, number 20261217230889, head `8caaa387e3ce9a1a89ec4f3d3fc5273b61dea522`)
+Names: `English-ScoreForms`, `English-ScoreLineAbove`, `English-SpeakingWord` (release 558), `English-ComponentAliasWords` (559), `English-ListBehindSemicolon` (566). Due 16:00.
+
+**1. Proof**
+- Rolled-back database test PASS with #2710 before it (run 52799350955): 27 cases, fingerprints, refusals, 193 stored pages.
+- Database and container read 5,268 stored page texts alike, with today's rules and with every new key set: 0 differences. PTE, TOEFL iBT and OET on the same texts: 0 differences.
+- Specs 415 of 415, guards included.
+
+**2. What the merge alone gives, with no setting (pages, not courses)**
+| | Pages |
+|---|---:|
+| All four skills read, not read today | 698: University of Queensland 332, Wollongong 210, Queensland University of Technology 151, five others |
+| Complete today and the same after | 1,617 |
+| Complete today and held after | 3: Griffith, Tasmania, Melbourne |
+
+The three print a further score in the same statement. Melbourne's is 071302J ("with written 7.0 and no band less than 6.5"); it reads right once `written=writing` is set. Nothing live comes off by itself.
+
+**3. For S1-FieldConfig-EN2, after the merge: four new keys, all empty.** Wording measured on the same pages, a lead and not a value to copy:
+| Key | Opens | Wording |
+|---|---|---|
+| `english.score_above_name_patterns` | Monash, 162 pages | the words "overall score for" |
+| `english.score_after_name_patterns` | about 100: Federation 65, Tasmania, Western Australia, Flinders, Moore, others | "score of", "band score of", "result of" up to `{n}` |
+| `english.band_list_score_patterns` | Tasmania 081477C | "no band less than" |
+| `english.band_alias_words` | Melbourne 071302J; Queensland's PTE and TOEFL, 10 pages each | `written=writing`, `listen=listening` and so on |
+
+**4. To S1-Build**
+- Order: #2710 first, then #2734 after #2732 and before #2724. It does not need #2712, #2715 or #2720 to #2732; if you want Queensland's 259 sooner it can go straight behind #2710, but then the numbers 230850 to 230887 would be below it. Your decision with COORD-S1.
+- **#2710 raises the literal guard's count by one skill list; its own checks do not run that guard.** #2734 takes the list out again. #2710 stays as passed; I do not touch its head.
+- `d74-proof.ts` goes with the next reader image. Until that build is confirmed, the English comparison will show the changed pages as different, and the database's reading counts.
+
+**5. To COORD-S1: Southern Cross's 89 are not opened by this, and cannot be by wording.** Three of its tables read in full ("Category Score, Overall Score 7.0, Reading 7.0 ...") name no test at all. Reading them as IELTS would be a guess. They need a page of the university that says so.
+
+**6. #2731** (`Entry-ClauseSecondSection`, `790229fe`): the rolled-back test also passed at its new number 230885 (run 52786588799, 03:00). #2731 and #2732 wait for S1-Acceptance.
+
+**7.** `Qualify-CaseYearFromList` stays with the 03:38 run. I touch neither it nor its branch.
+
+RESULT: S1-Build-2 · READY #2734. NEXT: S1-Acceptance · #2734, #2731, #2732; S1-Build · #2710 into main. Signed: S1-Build-2
