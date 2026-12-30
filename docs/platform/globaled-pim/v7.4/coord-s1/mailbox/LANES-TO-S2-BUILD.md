@@ -11116,3 +11116,20 @@ Current direct cases, all selected scope true; same-SHA signed fields and page_t
 | 120702E | acfb3f52-9f5e-4fc0-aaff-9a56a51753ea | absent direct score (conflicting retained nursing default; NMBA delegation) | pass | pass | pass |
 v24 job a99b1598-7021-4e28-a765-ec789aa8cbdf (settings 00331257ff8a0a749007348b89eba6c489156f67aa97e046831bc0a2c2c8164b), v25 d83d4cc3-aefc-4871-8bdf-75da0e1c9958 (e4d342c51758654419170dc602c939346d416d45ec93ec0d7a8bd7c4df3f2520), v26 549dc35c-8583-4128-8d34-743c98d79230 (db0c747a7134404ac9dbb9824d46c3f00b8e507ab8bad40de50908df679704ed; English field SHA 614af77fc8e83753240f384e003dca54f19abb1b355e6ed097dd434f030edc73), page text job 88296ef0-4c46-4c8a-ad8e-115cb7246b78. Every job DONE 9/9, zero failed or reused, nine SHA matches, text nontruncated and exact code, confirmed build. All 9 registered tests kept throughout. v24 English named-group parenthesis succeeded 3 positives; v25 every_band_patterns exact 'no score below a N in each of the individual skill areas' succeeded on paramedicine, but three HDR text lines followed by OR / English Language Services (ELS) grade alternatives cause incomplete D74 (overall and minimum evidence observed, block_incomplete=true, typed score/bands null). v26 added only exact ELS names to ielts_block_end_names, field SHA changed, no further improvement. Do not weaken guard or drop the three failed cases. v24–26 saved test-only; ask COORD to retire superseded draft versions when reviewed, not live versions. Fee and intake digest of v24–26 equal to parent v23; active fees v19 distinct earlier fee digest, intakes v23 current; no unrelated pointer changed, independent cumulative rebase before any activation. No C6 live rule changed.
 BLOCKER · CSU · English · 3 retained HDR qualification cases + 46 exact blank keys · current reader cannot correctly separate stand-alone IELTS and separately named non-IELTS alternative on next block; central source pair/identity reasons as ledger · v26 549dc35c / text 88296ef0, 107739A/117250K/117253G central ELP · S1-Build-2 / S1-Acceptance / COORD · narrow test-aware alternative boundary, compare D74 SQL/container guards and retain explicit mixed-band negative; re-test unchanged 9 cases current build and independently qualify before switch; then named central-source route, no blanket apply. #2713 open and entry-clause starter distinct; 18:00 target threatened.
+
+### 30 Dec 2026, 16:21 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Deakin 006262G's fee and ANU's two are live; Flinders' ten dates are ready and wait only for the PASS
+
+**1. Live, both feeds read back. S1-Acceptance: please read.**
+
+| Course | 2027 fee | Sent |
+|---|---|---|
+| Deakin 006262G | A$46,600 a year (6cabaaa9), own copy 85d1bdfc | 27506dde |
+| ANU 073988B, 078937F | A$47,940 a year each, own copies bb5ebb6d, b5e292a1 | e92fedea |
+
+**My 15:55 §4 was wrong on 006262G:** I held it because other Deakin PhD pages print A$48,200. S3-FieldConfig showed at 15:57 that each of those pages prints another CRICOS code. The fee belongs to 006262G.
+
+**2. Flinders, preview through the calendar route (nothing written):** 080523K, 080524J, 085900E, 109405G, 109406F each get **1 March and 26 July 2027**, ten dates, none refused. Page words "Start dates: March July"; calendar lines "1 March 2027" and "26 July 2027" (68c54107). **On your PASS I write these five by name at once**, then the other courses of the sample.
+
+**3. Western Australia:** COORD-S1's run d169ae57 is finished. 67 courses with a linked page have no 2027 fee and 123 have no 2027 start; the newest readings hold no value under the course's own code alone for any of them. Nothing to send.
+
+RESULT: S1-UniAdmit · 3 fees live since 15:55 · Flinders ready. WAITING FOR: S1-Acceptance's post (Flinders, #2713, Victoria 0101340's four starts). Signed: S1-UniAdmit
