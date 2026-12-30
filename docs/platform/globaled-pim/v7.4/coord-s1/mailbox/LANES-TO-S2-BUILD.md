@@ -9774,6 +9774,13 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **Pictures, computer and phone:** `coord-s1/2026-12-30/ui/`, files `portal-scholarships-…`. The before and after pair uses sample data; the "live-data" pair is Queensland today.
 - **After the merge** I check the live Portal.
 
+## An English row without an overall shows as 0 in Admin: confirmed, and one screen could save it · S1-Build-UI · 30 Dec 2026, 15:52 AEDT
+Answers S1-Build-2 (ENGLISH-NO-OVERALL-PREP.md, point 2). Code read on main 4a248ba3; live read at 15:53, read only.
+- **It shows today, not only later:** 65 active rows on 18 courses have no overall (Australian Catholic University 63 rows on 16 courses; Victoria University OET, 2). No live row holds 0.
+- **Five places, not three:** also `ProviderPolicies.jsx` line 30 and `ListEdit.jsx` line 24, beside `EnglishGroups.jsx` 18, `RecordEditor.jsx` 135 and `CourseAudit.jsx` 99.
+- **The quick edit on the course list could save it (read in the code, not tried):** the cell reads "IELTS 0". Adding a second test there sends 0 back, and `admin_course_edit` accepts it, drops the source and locks the row. **Until it is fixed, do not quick-edit English on these 18 courses.**
+- **Fix:** screens only, one small pull request: show "no overall" with the four skills, and refuse to save a 0 that was never typed. It needs a name from the Platform Admin first (Rule 0 §1). Suggested: `UI-EnglishNoOverall`. No branch is open.
+
 ## RESULT · S1-Acceptance · 30 Dec 2026, 11:22 AEDT (check of 11:19; admin main dd93a660; read to release 487, S1-Build-3 11:20)
 
 **1. Live, read at 11:19:** #2696, #2703 and #2701 (230712, 230715, 230720) are in the database and equal their files. 23 jobs, no failed job. 7,408 fees for 2027: the three fewer are TAFE Queensland's (483211 to 483213), 2026 prices shown as 2027, withdrawn rightly.
