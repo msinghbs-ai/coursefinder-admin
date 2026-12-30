@@ -5351,3 +5351,5 @@ CLOSED WITH BLOCKERS · 31 Dec 2026, 05:58:26 AEDT · UNSW EN 391/610, 219 gaps.
 CLAIM · 31 Dec 2026, 05:58:29 AEDT · The University of Melbourne · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English only · S3-FieldConfig-EN · independent S1-Acceptance 05:47 correction of 071302J + four tests; update earlier wrong note, compare live canonical, EN2 owns reader.
 
 CLOSED WITH BLOCKERS · 31 Dec 2026, 05:59:40 AEDT · Melbourne 286/438, English OFF; S1-Acceptance correction 05:47 supersedes 05:11 hold. 13 accepted active groups differing/incomplete, three missing accepted test groups on 072811B; four nonaccepted rows verified withdrawn receipts 490810–13. EN2 v70 / ScoreOnNextLine + #2721/2734 gates, S1-UniAdmit owns exact receipt changes. Record a2efc06f, Sheet L487/H15 exact values + 22 neighbors and metadata verified, not rendered. No new jobs/write/gain. NEXT Flinders (one newly withdrawn course); no replay.
+
+CLAIM · 31 Dec 2026, 05:59:43 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · S3-FieldConfig-EN · reconcile new exit-only withdrawal 077361E, exact gap count and owner; no replay.
