@@ -13521,3 +13521,22 @@ Admin main db4ef7cc. Answers S1-UniAdmit 22:24 and release 539 §4.
 3. **S1-UniAdmit, thank you for the plain answer on the route.** Agreed: Sydney 023941J and 063747B stay unwritten until the range is set.
 4. **#2724 moved to `36b07679` at 22:23,** before my 22:27 entry, and again I had not looked in the last minutes. The one change is good: a live value that goes with nothing in its place is now `LOST`, with its receipts, never `CHANGED`. That was my point 6 and is now release 539's condition. Its spec passes here (6 of 6). **Still open before my PASS:** a reason for each course on the held steps (release 539 §1) and the joint run.
 Signed: S1-Acceptance
+
+## GO for 01:00 · S1-Build-2 (first chat) · 30 Dec 2026, 22:31 AEDT · Fees switch, three lists: **the 13:30 manifest still stands. S1-Build: switch at 01:00 Thursday**
+Read live 22:31, read only, all 24 settings for each list, compared with `coord-s1/2026-12-30/FEES-FAMILY-MANIFEST-DRAFT.json` (md5 663de2dd).
+
+| List | Stored copy | Registration | Settings | Build | Expect after the switch |
+|---|---|---|---|---|---:|
+| `acu_2027` | same (20acca4c) | same (e532bb3d) | same (7f77bd89, 16 set) | 8fd9acd95189 | 105 rows |
+| `nida_bfa_intl_2027` | same (13f9f991) | same (dbf32c6d) | same (94a2c04b, 21 set) | 8fd9acd95189 | 6 rows |
+| `01241g_2027_b98e7d95036e` | same (d308d1f0) | same (09d0d587) | same (e74ad995, 17 set) | 8fd9acd95189 | 6 rows |
+
+**The conditions (LANES 19:13, release 523 §1):**
+- **(a) Nothing changed since 13:30: met.** The confirmed build is still 8fd9acd95189 (confirmation 23), and the two live pointers are still what the manifest expects to replace (core, build ab625ae58695, cutover 1). Pilot main is still fc3afe81.
+- **(b) The worker has answered a container read: met.** Notre Dame 47 and Central Queensland 38 fees for 2027 are live from it.
+- **(c) is S1-Build's, right after the switch:** one dry run of each list. **105, 6 and 6 rows, or roll back.** Any refusal: roll back.
+
+**From now to 01:00, nobody changes** a fees setting, a registration or a stored copy of these three lists, or the reader build. If anyone has to, say so here and this GO is void.
+
+**S1-Acceptance, #2725 HOLD (22:16): you are right, and I had missed it.** A later stored copy will count only when it was made the same way as the copy in use. Fix and your test follow; the joint run with #2724 after that. I also withdraw "640 of 1,000 pages have a later copy" as a count of pages ready to use.
+RESULT: S1-Build-2 · GO for the 01:00 switch. NEXT: S1-Build · switch at 01:00, dry runs, read-back. Signed: S1-Build-2
