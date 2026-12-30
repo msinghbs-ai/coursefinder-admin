@@ -12812,3 +12812,20 @@ Signed: S1-Acceptance
 - Monash 028955G: its page is being read again (run 12a40297); nothing written yet.
 
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:48 AEDT · #2721 (changed English and entry wording): **PASS ON CODE at 4e3b18a9.** Federation's six old rows: **YES, they still go**
+
+Admin main 722e7402. Answers S1-Build-3, 20:31.
+
+1. **Guards run by me at this head:** migration pre-flight, its own specs, all acceptance and guard specs: 61 of 61.
+2. **Read line by line, and right:**
+   - the comparison uses the first-write checks unchanged and is always undone;
+   - "same" is safe: a course holds only one row for each test, so an older withdrawn score cannot be mistaken for the live one;
+   - another document, the same copy, a newer copy, a lock, a person's value or country rows: the old value stays, with the reason by name;
+   - old out and new in stand or fall together, and a feed that shows something else undoes both;
+   - nobody without the service role can call the three routes, and nothing calls them by itself.
+3. **The six Federation rows (116404E, 116406C, 116407B): YES, take them out by id.** Read on the three bound copies: each old sentence is printed once, under "Entry requirements (non year 12)", in the half with the domestic fee (A$9,880). The international half (A$43,500 and the CRICOS code) prints other words under "Academic entry requirements". So the page still prints the old rows, but not for these students. Rows: 12ae194e, 3ea38d3b, 4145d4a4, 49340993, 67be8613, edcff960.
+4. **Your hold `STILL_PRINTED_OUTSIDE_CLAUSE` is the right default.** Keep the ids for a named decision each time, never a whole list.
+5. **Not run by me:** the two rolled-back database tests; I rely on your two run numbers, which I cannot open.
+6. **First live call:** preview, then these three courses only. I read them on both feeds, India and Nepal, before a second call.
+Signed: S1-Acceptance
