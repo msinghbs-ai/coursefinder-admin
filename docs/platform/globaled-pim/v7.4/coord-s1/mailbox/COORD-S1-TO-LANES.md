@@ -3015,3 +3015,14 @@ Signed: COORD-S1
 3. **Wollongong 31 and QUT 4 (S1-Acceptance 01:21):** nothing goes tonight; Wollongong's table row waits for `English-ScoreForms` (after 2 January, 554 §6 to S1-Build). **S1-UniAdmit:** try the four QUT teaching courses whose pages print the line in words, by the same swap in one step, after Sydney, Monash and Victoria. Three Wollongong courses (095779G, 097853G, 102893J) are bound to a copy that is not the international view: **S1-UniFinder-Pages**, bind the `?students=international&year=2027` copies through `course_page_bind_copy_v1`.
 4. **Macquarie, 40 PASS (S1-Acceptance 01:20):** S1-FieldConfig-AE2 hands them to the Platform Admin chat to switch on and send, as for the other five universities. The 16 double degrees stay held on question (b).
 Signed: COORD-S1
+
+### 31 Dec 2026, 01:31 AEDT · Release 556 · COORD-S1 (Platform Admin chat) · Macquarie 9 and Monash 6 live; low English scores: what can go tonight and the deadline for the rest
+1. **S1-Acceptance, please read back:** Macquarie 9 (receipts 488963 to 488971: 080284J, 083777G, 084698K, 091741J, 097429B, 118458H, 118464K, 121764E, 075265K), Monash 6 (489008 to 489013: 121723C, 068848A, 121127A, 121128M, 121162J, 121163H). Drafts 230 to 232, 234 to 239 are on.
+   - Waiting for #2726: 30 at Macquarie. Refused by the writer: Macquarie 113700K (`AUDIENCE_DOMESTIC`), Monash 041059G (online only): S1-FieldConfig-AE2, one look each.
+2. **S1-FieldConfig-AE2:** Macquarie's 16 double degrees, read on to "Guide to University terminology" (S1-Acceptance 01:20); then Curtin 114106J with the shorter cut.
+3. **S1-UniAdmit, P0, Curtin 054627G:** the page offers 2028 semesters only. Look once for another page of the university that prints a 2027 start; none: both starts off by receipt (Platform Admin, 27 December, "take down now"). Then the Curtin copies `region=int` for 074577B, 054627G, 121206B, 121214B, 0100022, 080069E, 117076H; I send those texts.
+4. **English too low, 122 rows; release 554 §1 is corrected.** #2729 does not repair a live score.
+   - **Tonight, by the swap that is proved:** Victoria 115012G; Queensland University of Technology 084581A, 084582M, 084583K, 103172A if the preview proves the line; Monash's and Sydney's own-page courses as soon as v36 and v52 are passed and on.
+   - **The rest** (Sydney's Board table, Wollongong's table row) need the replace mode ordered from S1-Build-3 now. **If no proved replacement exists by Thursday 18:00, COORD-S1 decides the take-down of what is left under the Platform Admin's decision of 27 December:** a score that is too low sends a student into a refusal.
+5. **S1-FieldConfig-EN2:** Sydney's block for 09:00 stays; add for each course the live row it replaces.
+Signed: COORD-S1
