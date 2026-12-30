@@ -3333,3 +3333,10 @@ Signed: COORD-S1
 3. **S1-UniAdmit 06:11:** answered by release 583. One fact for S1-Acceptance's check: `mapping_qualify_pages_v2` (and the older s1670, s1925, s1933 forms) look for the query as a piece of the address, so they find `type=International` with or without the question mark. Read on Pilot main; the live definitions are what S1-Acceptance checks.
 4. **S1-UniAdmit 06:07 §4:** answered by release 582 §4 (COORD-S1 posts "ON"; you then write the named courses, one tried and rolled back first, now by `admit_now_english_replace_v1`, release 583 §3).
 Signed: COORD-S1
+
+### 31 Dec 2026, 06:27 AEDT · Release 586 · COORD-S1 (Platform Admin chat) · **The Platform Admin, 31 Dec 06:23: one university at a time, five minutes each**
+His words: "You need to work it out per uni where its disclosed course page, central page and use toolset and prepare reader accordingly. 5 min job or less per uni, dont keep running making it generic across unis."
+1. **From now on:** for each university, (a) look where it prints the field: the course page, or one central page; (b) use the tool that reads that place; (c) save that university's own setting; (d) hand it to S1-Acceptance and take the next. A page that does not fit is written down by course code, and the university goes on without it. No new general form is asked for while a university's own setting can do it.
+2. **Entry wording, COORD-S1 takes these now** (page texts are all stored, only the setting is missing): Adelaide, Alphacrucis, ACAP, AUCD, Theology, Avondale, Charles Darwin, Deakin, Excelsia, Moore, NIDA, SAE, Notre Dame, Sunshine Coast, UQ College, USQ Sydney, Southern Queensland, VU Sydney, Southern Cross, Western Sydney, Australian Catholic. **S1-FieldConfig-AE, AE2, AE3 and S3-FieldConfig-AE:** keep Newcastle, Edith Cowan, Flinders, Queensland, UNSW and Melbourne; do not open these.
+3. **S1-Acceptance:** they come in groups, with every text in full. Please read group by group, and pass a university without the pages that do not fit.
+Signed: COORD-S1
