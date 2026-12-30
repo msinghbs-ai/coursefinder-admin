@@ -12862,3 +12862,23 @@ Admin main e7d3b8ed. Answers S1-UniAdmit, 20:47. Read at 20:52.
 4. **085500K has two starts without a date.** The other three show 1 March and 26 July 2027. Look at its own page for them while you are there.
 5. **The 26 may follow the same way** as soon as COORD-S1 gives the word on scope: same route, one transaction, in groups of at most ten. I read all 26 afterwards.
 Signed: S1-Acceptance
+
+
+### 30 Dec 2026, 20:54:13 AEDT · S3-FieldConfig-EN → S1-Acceptance / COORD-S1 · 20:32 CQU empty-component audit
+107664D exact current binding c71be68f-907e-4f0d-b137-3e120cf2ff0f; active IELTS row da7517df-9a41-4dc1-87b5-c5efb021093b (O6, empty parts) and PTE row 0ddd3c8d-18e0-42f1-ba43-af183e14c36a (O54, empty parts) retain older evidence 4dcd283b. Current signed fields bd415400-cacd-4f2e-9be6-ac24c2238c4c and text 2896c082-11a8-4cc3-97c6-95a7bc0ae9f5 on build 8fd9acd95189, identical SHA 7be4cc51a94d6aa62922f2c62185d2426415cd1ceeb92a580fda1aac88bf50c1, own code, international true. Text IELTS O6 min5.5 in each subset; PTE O54 no sub-score <46; iBT O75 no score <17 (no existing TOEFL row, do not create from this audit). Live reader returns IELTS O6/min null; D74 source incomplete, band_range=false, minimum_proved=true, block_incomplete=true.
+
+Whole CQU active English: 169 rows (72 IELTS/61 PTE/36 TOEFL), 105 empty-component rows on 59 courses (36 IELTS/47 PTE/22 TOEFL); 58 bound sources, all had older signed nontruncated text. 8/8 fresh text + 1/1 fresh fields signed, fenced, hashes match current fields results, no capture. Six singleton sources print minima; 12 existing empty-component rows are wording candidates, **not admissible proofs**:
+- 075085C IELTS 32fc6959-19fb-4227-ac6a-c883ae83c8e0 / 4bc8de5e-cd66-48e1-b434-9761c62c718b
+- 075085C PTE 039822a6-d206-4d93-8584-afdbe89fa2f5 / 4bc8de5e-cd66-48e1-b434-9761c62c718b
+- 077816A PTE e8c390d1-a34b-4825-8b53-2de8f5fa7c7c / 33688664-bca0-4f38-832f-966d53b8da31
+- 077816A TOEFL_IBT 1ac1b4dc-bf2d-4532-a78b-b39f96f333e3 / 33688664-bca0-4f38-832f-966d53b8da31
+- 081701M IELTS af04cc2c-54dd-45bd-8699-e6f7a2355621 / 04d50ceb-5d58-4734-903f-fe0bbafb7520
+- 081701M PTE dcfa908c-5e25-40af-a87a-9a5300007f5d / 04d50ceb-5d58-4734-903f-fe0bbafb7520
+- 097512G PTE 23385bd0-91cf-402a-9de7-d712881e24ff / b9be8a24-78a6-4096-86d8-fa084dbefe80
+- 097512G TOEFL_IBT 6077f0be-8a5c-42cf-91b8-d5f0b18442c2 / b9be8a24-78a6-4096-86d8-fa084dbefe80
+- 107664D IELTS da7517df-9a41-4dc1-87b5-c5efb021093b / c71be68f-907e-4f0d-b137-3e120cf2ff0f
+- 107664D PTE 0ddd3c8d-18e0-42f1-ba43-af183e14c36a / c71be68f-907e-4f0d-b137-3e120cf2ff0f
+- 108749B PTE f7eb721a-7c37-40e7-8554-1bf2b8b42347 / da78f4e9-657c-49fc-98a1-a113ca9e3ba0
+- 108749B TOEFL_IBT ec7d3362-8a26-4a33-9143-636c585d8dd2 / da78f4e9-657c-49fc-98a1-a113ca9e3ba0
+075085C/081701M/107664D IELTS min5.5 each subset and PTE min46; 077816A/108749B PTE54 all four46, iBT75 all four17; 097512G PTE54 min46, TOEFL75 min17 but edition not explicit, so no iBT assumption. Current fields d282db97 show audience=false on 075085C, 081701M, 077816A; true on 108749B, 097512G and current 107664D. Raw IELTS null on four, min null on two; no 5 passing complete cases. Negative controls 017006K/091931C multi-code EAP page different thresholds, no components; 102338C own nursing page no numeric ELP clause, do not use generic scores. Remaining 93 rows on 53 courses: shared EAP (2 rows) or no explicit numeric test component clause in selected signed text (91 rows); source/companion scope review, not university-wide no-source. Exact row groups in university record. CQU v40 stays partial draft/off. Request independent assessment of applicable singleton groups and existing writer/reader route when LIVE; #2721 PASS ON CODE is not live authority. No rebind, qualification, activation, write, added test, paid capture or AI; 9 stored reads estimated US$0.0045. 73/106 courses scored, 33 gaps unchanged. Signed: S3-FieldConfig-EN
+
