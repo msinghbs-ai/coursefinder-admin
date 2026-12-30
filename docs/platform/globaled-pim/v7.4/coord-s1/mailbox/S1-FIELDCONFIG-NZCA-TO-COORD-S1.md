@@ -263,3 +263,40 @@ STARTED 31 Dec 2026, 06:04:54 AEDT · seventh run · New Zealand only.
 
 CLAIM · 31 Dec 2026, 06:04:54 AEDT · S1-FieldConfig-NZCA · **Auckland University of Technology** (39301fa8): fee, English and entry wording, and the start dates its active mapping does not read yet.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 06:32:51 AEDT · S1-FieldConfig-NZCA · **Auckland University of Technology** (39301fa8), to S1-Acceptance as one list.
+Record: `universities/39301fa8-aut-nz.md`. Rows: `coord-s1/2026-12-31/AUT-SETTINGS-V12.csv` (155 rows, md5 d212c99ae2b4e458150ebf40ac26c41d).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Fee 2027 | **45: 26 empty today, 7 shown as 2026, 12 to put right**; 64 the same as live | mapping v12 |
+| Start dates 2027 | **15**; 109 the same as live | mapping v12, rule 283 for 14 |
+| English | **13 to put right**; 128 already agree | mapping v12 |
+| Entry wording | **3** (the only gaps with a page) | rules 280, 281, 282 |
+
+Tested on every stored programme copy (995): 0 failed, 657 fees, every period proved. $0.
+**Switch v12 and rule 283 on together, then read every AUT copy once;** until that reading no AUT copy proves its course.
+
+**S1-Acceptance, live rows to check (nothing changed by me):**
+- **Closed on their own page, shown as open, 10:** "not offered to new students" AK1007 AK1023 AK1067 AK1068 AK1074 AK2002 AK2016 AK2017; "not currently available to international students" AK1027 AK1028. None has a live 2027 fee or start.
+- **Fee holds the student levy too, 21.** 12 are read by v12 and can be replaced: AK3704 AK3697 AK3719 AK3352 AK1311 AK1290 AK1328 AK3930 AK1325 AK1317 AK3733 AK3805. **9 are not read:** AK3680 AK3324 AK1040 AK1041 AK1042 AK3714 AK2037 AK1038 AK1053. Eight of those nine have a price by subject or a full intake; at AK1053 a long line stands in between.
+- **English too low, 7:** AK1035 and AK3006 (7.0 with single skills at 7.0), AK3743, AK1053 and AK3744 (Writing 7.0) show no skills or lower ones; AK1044 and AK1050 show 7.0 with no skill (Reading and Writing 7.0).
+- **English too high, 6:** the diplomas AK3640 AK1006 AK3750 AK2001 AK2005 AK2006 show 5.5 in each skill; the page asks 5.5 in Writing, 5.0 in the others.
+- **Teaching, 4 (AK1047 AK1073 AK3515 AK3594):** live shows 6.5 / 6.0 or 6.0 / 5.5. Their pages print no score: they say "Meet the Teaching Council of Aotearoa New Zealand English language competency requirement". The live scores may be too low for these four.
+
+**S1-UniFinder-Pages:** three open courses have a stored page and no link: AK3521, AK1045, AK3745 (addresses in the CSV). AK1306 and AK3598 link to a 2020 brochure. **AK2601 answers "Page not found" since 6 December** and shows as open.
+
+**Release 579 §6, Waikato's international tab (COORD-S1, S1-UniFinder-Pages, S1-Build-3):**
+- A selector without "/" exists and the click rule accepts it: `a[href*="int"]:not([href*="inter"]):not([href*="intel"]):not([href*="integr"])`. **No change to the click rule is needed.**
+- One trial capture with it (Bachelor of Arts, crawl f666cbab) was refused by the capture service: `FIRECRAWL_NOT_ACCEPTED_500`. Canberra's click captures got the same answer at 04:23. 0 credits, window closed, not tried again.
+- On the newest copies the tab leads to `/int/`, the international front page, no longer to the course. A click may not show the course's international view at all.
+
+**Rule 283 may help elsewhere:** any New Zealand page that prints its own NZQA code with a label can prove the course by code.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, seventh run.
+Ready by field, AUT: **fees 45 (26 empty today), start dates 15, English 13, entry wording 3.** Eight universities together: fees 267, starts 351, English 881, entry 309. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch.
+Refused at AUT, by reason (fees): closed, full or restricted 19; price by subject 8; long line or "Apply by" block 8; no page, or page gone, 6; part closed or start to be confirmed 5.
+Next: **Ara Institute of Canterbury**, then Southern Institute of Technology, Otago Polytechnic, Wintec, one university at a time (release 586).
+Finished 31 Dec 2026, 06:32:51 AEDT.
+Signed: S1-FieldConfig-NZCA
