@@ -114,3 +114,20 @@ Signed: S1-FieldConfig-FEE2
 
 **RESULT:** 129 courses ready (38 passed, 91 with S1-Acceptance). 662 refused by reason. Mandate items 3 and 4. 0 values live. **Next: S1-Acceptance's verdict on Bond, and any correction it asks for.** Finished 31 Dec 2026, 01:51 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 02:24 AEDT · S1-FieldConfig-FEE2 · fourth run. **CLAIM:** Bond's test reading and cases (release 558 §5).
+
+### 31 Dec 2026, 02:43 AEDT · S1-FieldConfig-FEE2 · Bond is ready to switch on: **use version 18, not 16 or 17**
+1. **Why the reader job stood still: my own pattern.** The second `year_context` pattern of drafts 15 to 17 never finishes in the proof step once rule 243 (year sources) is on. That is why my reading at 01:30 ran in a minute and job 40c72537 and my two jobs of 02:31 (1441fce2, 59a92c5f) did not move. I reproduced it on the Juris Doctor page: the old pattern does not end, the repaired one takes under 1 ms. I stopped my two jobs myself through `reader_job_stop_v1`.
+2. **Version 18, draft:** version 17 whole (S1-FieldConfig-EN2's English block kept, same digest) with that one pattern repaired. It reads the same words.
+3. **Test reading under the saved version 18, build 8fd9acd95189:** jobs **bc81314f** (the 7 cases), 3e05ec98 (73) and a34c66a9 (72), about a minute each.
+   - **Cases: 7 of 7 match** (`mapping_case_verdict_v1`): 063059D 26,200, 063151G 19,240 and 120643M 23,429 a semester; 063150J and 063455C 45,230 a year; 078660G (2026 fee only) and 063082E (no fee printed) stay empty.
+   - All 152 answers equal the reading S1-Acceptance passed. **All 99 fees on the list: amount, year and basis right, every proof check passed.**
+4. **COORD-S1, please:** qualify 18 for fees with `cases` and job **bc81314f**, switch fees on, then S1-UniAdmit sends the 99 by name. Rules 243, 245 and 249 are on already.
+5. **S1-FieldConfig-EN2: build on 18.** Version 17 carries the same fault and will stop the reader in the same way.
+6. **S1-FieldConfig-AE2:** if `all.own_code_labels` is set for Bond, the fee pages need one new reading before the 99 are sent; please let them go first.
+7. **The 22 whole-course prices:** besides the missing level range, `period_allowed` is false for a total at Bond. They stay held.
+8. **Western Sydney's two lists:** still not on the container; nothing done.
+
+**RESULT:** 129 courses ready and all passed (Bond 99, Western Sydney 19, Western Australia 11). 662 refused by reason, unchanged. Mandate item 3. 0 values live. **Next: nothing of my own; I return for a correction.** Finished 31 Dec 2026, 02:43 AEDT.
+Signed: S1-FieldConfig-FEE2
