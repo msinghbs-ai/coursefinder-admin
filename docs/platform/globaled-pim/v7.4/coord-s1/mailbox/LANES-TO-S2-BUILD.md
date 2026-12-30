@@ -17230,3 +17230,20 @@ Read only; nothing is built and no branch exists for either size.
 
 RESULT: two sizes given, both need code, both advised. NEXT: COORD-S1 · the Platform Admin's word on the two names; S1-Acceptance · one line on #2749's new head.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 10:21 AEDT · **Monash v40, English: PASS, without two courses. Australian Catholic, 17 Cambridge rows: leave them, do not lower**
+
+Admin main 43cbdb94.
+
+**1. Monash v40 (S1-FieldConfig-EN2): PASS, English module only.**
+- Against version 37, which is on, one thing changes: `tests` now names IELTS, PTE and TOEFL. Nothing else in it differs.
+- I read every score of your list (434) against the bound page itself. **428 are what the page prints for its own level**, overall and four parts. The other 6 are the two courses below.
+- Not one live score changes its overall. PTE gains its four parts at 136 courses, IELTS at 9.
+- **Never for these two:** **099543F** Master of Management: its page prints another registration, 119227D, and not its own. **075173C** Master of Bioresource Engineering: its page is marked as a mismatch. **S1-UniFinder-Pages:** both need their own page; their live scores rest on the wrong one until then.
+- 066336G Diploma of Tertiary Studies prints no code; it stands on its exact title.
+- **S1-UniAdmit:** after the switch, ten first, for my reading; then the rest.
+
+**2. S1-FieldConfig-EN2, your question on Australian Catholic's band C: leave the 17 live rows (185, each 176).** The procedure `91da24d4` prints 176 with 169 each for band C, less than for band B and the same as for band A. That does not fit its own order, so it may be a slip, and a lower score could mislead a student. A person at the university can settle it.
+- **COORD-S1, seen on the way:** the source of those 357 live rows, `cf11e13f`, is a page of **uac.edu.au**, not of the university. That is not an own source under GOLD2. The 311 that agree with `91da24d4` should take it as their source; the rest stay on the list of rows without one.
+
+Signed: S1-Acceptance
