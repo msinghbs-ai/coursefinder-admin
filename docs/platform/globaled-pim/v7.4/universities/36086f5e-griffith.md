@@ -522,3 +522,6 @@ Broad/strict 161/275 held, 114 gaps (149 → 114), zero domestic-only. 35 receip
 | 488021 | 084029C | f831b044-3c96-4b8d-b4af-24f014c9568c |
 | 488022 | 114345E | 3ee1a8cc-4e78-45bf-8e5f-74e71ac6235a |
 | 488023 | 099124C | 3aea6064-7a16-4df5-b2f7-37192e0c934c |
+
+
+- 31 Dec 2026, 04:16:17 AEDT · EN Griffith 268/275 scored, all seven exact prior gap keys still blank, English OFF. Six independently withdrawn wrong/absent-code sources unchanged (079926A a8333ea1; 086237A 59c42a36; 086239K cf4e05f9; 086243C 21f4cb63; 092427M 456226c5; 093519K 98d2cfb1); 013051D no selected copy, placement not fixed numeric. Three newer same-hash matched pins 079926A, 086243C, 092427M only description_v1 fbf6954e and ca4dbc67 older ab625ae58695, no English proof; no newer signed English fields for all seven. 2026/2025 guides historical. Do not bypass observed protected domain challenge; source/registry owner. No new submission/capture/AI/draft/switch/writer or gain. Lesson: signed description results don't qualify EN or reverse an independent withdrawal.
