@@ -109,3 +109,8 @@ Refused at Otago, by reason (fees): a range printed 16; "To be confirmed" 13; pr
 Next: **University of Auckland** (289 open: fee 40, starts 0, English 201, entry 10; the stored pages' text is being read now), then Waikato.
 Finished 31 Dec 2026, 01:32:45 AEDT.
 Signed: S1-FieldConfig-NZCA
+
+STARTED 31 Dec 2026, 02:05:01 AEDT · third run · New Zealand only. Releases 554 to 557 read. No verdict yet on Canterbury, Massey or Otago.
+
+CLAIM · 31 Dec 2026, 02:05:01 AEDT · S1-FieldConfig-NZCA · **University of Auckland**, every field: fee, start dates, English, entry wording, India and Nepal. Starting point: draft v1 and v3 and both reviews of 27 December.
+Signed: S1-FieldConfig-NZCA
