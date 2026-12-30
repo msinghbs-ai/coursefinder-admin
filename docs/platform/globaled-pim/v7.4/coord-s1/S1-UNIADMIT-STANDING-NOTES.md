@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 19:56 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 20:11 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -261,3 +261,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **19:30, 30 Dec.** DONE, never repeat: Federation 085622M bound to 2986fb64 (release 521 §2); RMIT 094157A `not_offered` item for 2027 raised. Waiting: 085622M's signed entry reading (S3-FieldConfig-AE), then S1-Acceptance, then the send COORD-S1 names.
 
 **19:56, 30 Dec.** DONE by COORD-S1, never repeat: both fee lists registered and written (Central Queensland 38, receipts between 486285 and 486384; Notre Dame 46, 486330 to 486375). Written is not shown: `tuition` on both feeds changes only when the validator run (minute 7) opens the two sources' search gates. Read both feeds after it. Never open a gate by hand, never touch the validator.
+
+**20:11, 30 Dec.** Central Queensland LIVE 38 of 38 on both feeds (gate opened 20:07). Notre Dame held by 109029D (`held_row_unverified`, fee 23b3b419). On S1-Acceptance's PASS only: `course_page_rebind_v2` of 109029D to copy 7741ee5b, then Notre Dame's apply with codes 109029D alone, before 21:07 and never between 23:00 and the 01:00 switch; then read all 47 on both feeds after the validator run. Release 524 §3 is this lane's next work: Wollongong's never-admitted starts (28), then Monash's fees (22) and starts (23), list `2026-12-30/READ-BUT-NOT-IN-DATABASE.sql`, S1-Acceptance compares each named course before the write, result by 22:00.
