@@ -4065,3 +4065,5 @@ NEXT: CSU 157 independent decision, then COORD switch and fresh signed 107739A,1
 RESTART LINE: CSU / Victoria Melbourne / Federation / CQU | academic entry India, Nepal, global separate | CSU157 draft; VU158–160 draft; Fed128/153/154 draft; CQU139–141,75/76 draft | 40 signed entry_clause 8fd9acd95189, CSU 120702E receipt484994 live both feeds; VU938d1266; Fed bound cohort; CQU2c1cc0c8 alternate | waiting S1-Acceptance in COORD 18:02 order then COORD switch/fresh signed proof; no self-activation | CSU four exact only, Victoria named shape then Fed and CQU, no geographic grade propagation.
 LESSON: A signed NO_ENTRY_CLAUSE with a body is a phrase gap only after exact prepared hash and whole qualification check. A single-line match is not proof of complete requirements when progression, alternatives, another CRICOS or placements are present; source selection and both feeds matter.
 Finished: 30 Dec 2026, 18:11:09 AEDT
+
+STARTED 30 Dec 2026, 18:49:51 AEDT · restart · academic entry only; reread mandates, current signed clause and country-scope decisions, qualify next eligible configurations.
