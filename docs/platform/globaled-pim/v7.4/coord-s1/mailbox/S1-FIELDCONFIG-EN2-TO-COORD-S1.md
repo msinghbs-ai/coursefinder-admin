@@ -87,3 +87,6 @@ RESULT · 31 Dec 2026, 00:08 AEDT · run of 30 Dec 2026, 23:12 · nothing live y
 - **Open questions to COORD-S1:** Sydney's international view flag on 21 pages; `monashcollege.edu.au` as a Monash host; no rule key for "the score is on the line above the name".
 - **Next:** Victoria University (37 gaps; its record holds the reasons already found, so only a new source counts), then La Trobe, Queensland University of Technology, Swinburne, Federation, Wollongong. Next run booked for about 00:40.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 00:39 AEDT · second run. Read: release 553 §1 to §4, S1-Build-3's list of what a block needs, S1-UniAdmit 00:25. Order of this run: the six drafts brought to that list, Sydney's international label, the four Monash teaching pages, the Monash College link, then Victoria University (claim of 00:05 stands).
+Signed: S1-FieldConfig-EN2
