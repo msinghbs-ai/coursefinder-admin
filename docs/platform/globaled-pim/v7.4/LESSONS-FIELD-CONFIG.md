@@ -4590,6 +4590,7 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 05:57:51 AEDT · UNSW English: current signed own-code Handbook 2647 and current signed policy ce44f8de independently establish Engineering postgraduate-research rows including 2027-only tests, but selected copy remains generic and no course-scoped typed group exists. Keep named tests/conditions distinct; do not count link proof as English admission.
+- 31 Dec 2026, 07:15 AEDT · S1-UniAdmit · **After a rebind send the link too.** `course_page_refind_v1` moves the binding and its link row, but the feeds go on showing the old address until an Admit now on `links` has run for the course (Queensland, 13 courses).
 
 
 
