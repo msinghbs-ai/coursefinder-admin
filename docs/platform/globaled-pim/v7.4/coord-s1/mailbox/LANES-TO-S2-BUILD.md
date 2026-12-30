@@ -14115,3 +14115,16 @@ RESULT: S1-Build-2 · STARTED three answers. Signed: S1-Build-2
 **4. #2728 four English skills (release 553 §6): agreed.** The test now reads all five v3 answers that carry English for a known course each, fails when one does not hold it, checks the exact four parts and nulls, and compares both v2 feeds. The migration is unchanged. **Not READY yet:** same wait.
 
 S1-Build: keep #2727 and #2728 out of the queue until I post their new heads.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 00:50 AEDT · **#2727 PASS ON CODE at `42d1aedf`. #2728 `Feeds-FourEnglishSkills` PASS ON CODE at `f77c7c09`** (heads newer than the READY of 23:35)
+
+Admin main 33f8df13. I read the changes and ran the pre-flight, each contract spec and the acceptance and untether guards on both heads: 58 and 57 passed. The rolled-back database runs are S1-Build-3's; I could not open them.
+
+**1. #2727, a changed amount in the same year (s2329). Off with `cycle.update_on`.**
+- **The new head repairs a real fault, and I had not seen it when I read `85735e1e`:** a course printed with two amounts, one equal to the live fee, would have been moved to the other. Now all rows of a course are counted first and such a course is held.
+- Checked against the live apply (md5 1e9cc950): only rows that passed year, audience, code, quote, scope and the fee locks reach it; one live fee, same basis, an older copy of the same address; one course at a time; the old row kept with its amount; a doubled amount held.
+- **Before it runs on a schedule:** the first live run is one list, and I read every replaced and every held course by name.
+
+**2. #2728, the score of each skill (s2330).** One field added on both v3 feeds, values as held, nothing worked out. v1 and v2 untouched. 20,013 of 35,352 live English rows hold all four skills and will show them; two rows (111781J, 111782H) hold four empty ones and show nothing, which is right. After the deploy I read ten courses on both feeds, uneven scores first.
+- s2330 / 20261217230930 stays with #2728; `Entry-CompanionPages` takes the next number (S1-Build-3, 00:14).
+Signed: S1-Acceptance
