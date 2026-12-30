@@ -36,3 +36,21 @@ Draft configuration specification for COORD-S1, 29 December 2026. Release 416. P
 - `084048M` — registered for 156 weeks; 2027 page not proved. Stored own-page lead `c43c1d5d-b290-487b-b95d-9f0f73729e19`.
 - `114619F` — registered for 156 weeks. Stored own-page lead `6198241c-1285-4b06-8d4e-05d6c04f761b`.
 - At qualification, compare the two awards of Arts, Design & Architecture (e.g. `001042D` for the doctorate and `000913C` for the master's). Require the exact amounts and total fee basis, three 156-week refusals, rejection of a faculty mismatch and a non-allowlisted code, and unchanged Notre Dame and Western Sydney fee lists. The signed table values and duration checks above are complete. Container qualification awaits the group-row route.
+
+### 31 Dec 2026, 03:58:36 AEDT · Current admission scope supersedes the allowance above
+
+For independent review only. The 117 stored 2027 programme headers were read against their own four-digit Handbook programme and the published credit loads. Registered weeks match the earlier manifest, but are insufficient alone to bind the fee amount. Keep the previous five holds. Do not use the 117-row drafts for qualification without a reviewed narrower scope and a named-table dry run.
+
+| Handbook programme load | Fee table column | Count | Disposition |
+|---|---:|---:|---|
+| 96 units | 96 | 39 | Scope for independent retained-only dry run, after table isolation |
+| 72 units | 96 | 12 | Hold for first-party fee applicability |
+| 144 units | 192 | 66 | Hold for first-party fee applicability |
+
+**Exact 96 UOC subset (39):** 000913C, 000948C, 000964C, 000982A, 000984K, 000985J, 000986G, 000988F, 000989E, 000992K, 000994G, 000995G, 000999C, 001000C, 001009E, 001890G, 006395E, 008953G, 008972E, 008973D, 009483C, 009493A, 037084G, 041972G, 042310E, 071467K, 078548G, 085754K, 085772G, 085777C, 085781G, 085791E, 085792D, 085797K, 085798J, 111880F, 114617H, 114618G, 117401M.
+
+**72 UOC refusals (12):** 0101259, 052630F, 056686B, 059027B, 060621G, 085761M, 085763J, 092961M, 104939F, 107253A, 118077K, 119835B.
+
+**144 UOC refusals (66):** 001012K, 001013J, 001014G, 001016F, 001019C, 001020K, 001021J, 001023G, 001040F, 001042D, 001045A, 001047K, 001050D, 001051C, 001052B, 001053A, 001058G, 001060B, 001076E, 001889A, 006396D, 008927K, 008929G, 008931C, 008962G, 008963F, 008976A, 008978K, 009536F, 012441J, 015804G, 028061A, 028106D, 031354F, 031379G, 041942C, 041947J, 043482K, 047176K, 053201G, 066586A, 070978F, 079006G, 079008F, 079009E, 079506K, 082747M, 085748G, 085775E, 085782F, 085783E, 085788M, 085790F, 085793C, 085794B, 085795A, 085799G, 085800J, 093084K, 096627D, 102634F, 111879K, 117402K, 117711H, 118075A, 119836A.
+
+36 of the 39 would complete the basic fields if qualified and admitted. The two tables with duplicate headers still need isolation. The matching copy for 000913C (2353, 96 UOC, ce44f8de) and the conflicting copies for 0101259 (2364, 72 UOC, c8598e16) and 001042D (1970, 144 UOC, 994a0d56) are exact controls. Central copy f35ccc7d / 1415956a labels the 96- and 192-UOC totals as indicative. Never derive a 72- or 144-UOC amount. No data or rule activation.
