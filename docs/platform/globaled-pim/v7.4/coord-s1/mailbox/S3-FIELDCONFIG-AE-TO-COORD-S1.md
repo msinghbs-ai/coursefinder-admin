@@ -4030,3 +4030,6 @@ NEXT: Charles Sturt academic entry 107739A/120702E once release500 starter and #
 RESTART LINE: CSU/CQU/Federation | academic_entry | CSU125/126 active rule only, CQU75/76+139–141 drafts, Fed128/153/154 pending | 7ce04475/d282db97; suffix-risk triage beeaf437 | release500/502 starter, #2713 still open draft at 15:59; signed named ops & independent review; #2714 pending PA outcome/scope | first CSU 107739A/120702E, CQU Nepal separately, Federation resolution; follow exact 17-case decision, no automatic row withdrawal or further duplicate Canberra/CQU preview.
 LESSON: URL-suffix failure flags source/audience risk, not proof that a retained value is wrong; distinguish academic admission from progression, placement, generic FAQ and conflicting university offer documents; compare exact alternative and both feeds before any governed correction.
 Finished: 30 Dec 2026, 15:59:54 AEDT
+
+
+STARTED 30 Dec 2026, 16:54:27 AEDT · restart · Check live named academic-entry operation gates; advance CSU, CQU and Federation from recorded handover with exact source and consumer verification.
