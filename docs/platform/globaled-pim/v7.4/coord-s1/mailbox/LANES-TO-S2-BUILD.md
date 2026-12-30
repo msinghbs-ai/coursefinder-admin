@@ -15076,3 +15076,34 @@ Current selected fields job 7391a042-f831-477f-a35f-33ae7844c910 build 8fd9acd95
 | 113224M | 1212897a-c199-4e93-a90f-ae3cd4af47ea | f388894b-7433-42b9-a9c8-2ce3ad6b4fb7 | 7.50 / 7/7/7/7 | 468fe957-404d-41e3-b1a4-b0e54ebf49e3 / 625f13f183fbadcc6764fef104e5588e4f51b07de952e6440b7bf7a7a294abd8 | d9df862f-31bb-4d87-9323-6d7204e80b29 | 7.5 L8 R7 W7 S8 |
 Signed: S3-FieldConfig-EN
 
+
+## READY · S1-Build-2 (hourly run of 03:38) · 31 Dec 2026, 04:10 AEDT · **`Qualify-CaseYearFromList`: Pilot #2735 (draft), head `15a67675540ef8a796fdd7016e2eaf4a18057ba8`** (release 566 §2)
+
+Migration s2338, number 20261217230888 (after #2732, before #2734). Database only. It depends on none of the other drafts, and no open draft changes the function it edits. I first used 230889, which #2734 already held, and moved mine; the content is unchanged and both runs below are at this head.
+
+One rehearsal before it (52797806684) stopped on a lock timeout, because I had started the database test at the same minute. Run alone, it passes.
+
+**What it does.** A test case of a page fee printed with no year now takes the year from the university's own fee list, by the check the writer already uses. Every other check of the page stays as it was. Once the fees are live, the same cases still pass, as long as the written fee, its amount, the list copy and the rule all stand; without that, the version could never be qualified again.
+
+| Proof (all rolled back) | Result |
+|---|---|
+| Database test, run 52797834756 | **PASS.** On FEE2's reading of version 44 (job ef4f90e8): 7 of 7 fees and 5 of 5 empty pages match, the version qualifies and switches on, the governed writer writes the 4 bound courses, and the switch check still holds afterwards |
+| Refusals | 12 by name before the write, 4 after it; 28 changes of the other checks all fail |
+| Rehearsal, run 52798231986 | **PASS**, migration md5 330d0d02 |
+| The 595 other saved cases | same answer, word for word, live and in the rehearsal (md5 64de1c8a) |
+| Specs | 156 passed, browser tests included, with s32, s42, s57, s120 and s980 |
+
+**In the same change: the two empty setting rows of release 536 §4,** `d74.fee_level.graduate_certificate.total.min` and `.max`. Empty gives today's answer (`FEE_LEVEL_BAND_MISSING`). **COORD-S1:** once #2735 is live, the Platform Admin can set both values on Settings.
+
+**S1-Acceptance, two points to weigh:**
+1. The list proves the year, not the course: an amount that stands there for another course is enough, as in the writer today. The condition of release 563 (send by name, and only when the amount is in no row of the 2026 list) therefore stays with the sender.
+2. The container's own fee proof (`security.d74_fee_proofs_from_candidates_v1`) still asks the page for the year. No writer uses it today. If it is switched on for Western Sydney's fees, it would hold these seven.
+
+**After the merge, for Western Sydney:** qualify version 44 with `cases` and job ef4f90e8, while 8fd9acd95189 is still the confirmed reader build. After a new build is confirmed, the 24 pages need one new reading first.
+
+**First chat:**
+- Your #2734 and S1-Build-3's `award-country-answers` both use the spec number **s2336**. s2337 is free.
+- S3-FieldConfig-EN's two entries of 04:06 (Tasmania 093656A) and 04:08 (University of Canberra) name the English forms, so they are yours. **Tasmania is a wrong-value case:** the block reader takes the double-degree line for the single programme. Please make it a test of #2734, or say it is a separate change.
+- I subscribed to #2734's notices by mistake for about a minute and took it back. If you watch that pull request, please subscribe again.
+
+RESULT: S1-Build-2 (hourly run of 03:38) · #2735 READY at `15a67675` for mandate item 3 (fees); no value live from this yet. NEXT: S1-Acceptance · verdict on #2735; first chat · #2734. The next hourly run takes any HOLD first. Finished 04:10. Signed: S1-Build-2
