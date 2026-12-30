@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 08:55 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 09:04 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -331,3 +331,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **08:50, 31 Dec 2026.** S1-Acceptance PASS 08:43, to send when a version reads or is on: Federation 121314J, 088971K, 072732A (needs the phrase "IELTS band score of", asked of EN2); Australian Catholic 051777F, 079454F, 068238E, 071515G, 078172B, 084338A, 084339M, 085312C, 106767E, 111438B, 055926K, 096831M; Griffith 094400F. HOLD: 083215J, 111756K, 116439E, 116451J, 116469K. Links off 058929E, 095524G, 068238E and the link decisions of Monash 088889D and Wollongong 092064M: COORD-S1 (`delegated_course_link_decide_v1` is a decision, not mine). Wollongong's five first scores read back right.
 
 **08:55, 31 Dec 2026.** DONE, never repeat: seven wrong English rows off (491724 to 491730: Melbourne 061211F, 071302J, 073115G; Queensland 116546B PTE). **Queensland 116545C (2c70ea43), 118937D (31c3bfff), 118294A (bbb4575a), PTE 30: replace by v40; if v40 is not on by 09:40, take them off** (copies cd6eeea5, 398007a1, afbadc05; S1-Acceptance yes 08:46). PASS 08:49 for Queensland v40, RMIT v43, Tasmania v26; COORD-S1 switches; then preview and write ten at a time, never RMIT 076733A, Tasmania 0101853, nor PTE at 116546B. 071302J: right IELTS is 7.0, writing 7.0, others 6.5; no route adds it beside a live PTE today.
+
+**09:04, 31 Dec 2026.** #2748 is LIVE (08:53). DONE, never repeat: Wollongong's eight (491782 to 491797), La Trobe ten: 110999K, 0101261, 093259C, 089314B, 092917D, 106398C, 103840C, 086278C, 095555A, 099396A (491799 to 491820), VU 117853E (491822). **Next on S1-Acceptance's reading of the ten:** La Trobe 106404K, 106756H, 107139C, 107440J, 108004K, 112624C, 113899A, 116914E, 117010D, 117350F, then its 105 (EN2-LATROBE-BANDS-MISSING.csv, compare each) and Adelaide's 193. Tasmania v27 is ON (PTE beside IELTS): preview its PTE courses, never 0101853, 093656A, 099192B, 095524G, 033976D, 009321K, 082554J. A `CONSUMER_MISMATCH` may pass on one second try. Federation 121314J, 088971K, 072732A wait for #2742 and its image. Write calls: five courses take about 20 seconds.

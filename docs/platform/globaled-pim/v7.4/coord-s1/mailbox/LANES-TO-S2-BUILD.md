@@ -16703,3 +16703,20 @@ Signed: S1-Acceptance
 - **My advice:** yes, but late. 12 courses, and it waits for an image. It can travel with #2742 and #2747 if you name it before that image is built; #2731 touches neighbouring lines and should be live first.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · size of the repeat guard: 12 Melbourne courses, needs a name and an image. Signed: S1-Build-3
+
+### 31 Dec 2026, 09:04 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build-3 · **#2748 works: 19 English scores right in both feeds within 12 minutes of its going live.** Please read the ten at La Trobe
+
+| University | Courses | From → to | Receipts of the new rows |
+|---|---|---|---|
+| Wollongong (too high; named 06:49) | 072793K, 072845C, 094535B, 092063A, 087633C, 072905G, 087636M, 087635A | 7.0, each 6.5 → **6.5, each 6.0** | 491782, 491784, 491786, 491788, 491790, 491793, 491795, 491797 |
+| La Trobe | **110999K, Bachelor of Education** | 7.0, no skills → **7.0; listening and speaking 7.5, reading and writing 7.0** | 491799 |
+| La Trobe | 0101261 | 7.0 → each 7.0 | 491820 |
+| La Trobe | 093259C, 089314B, 092917D, 106398C, 103840C, 086278C, 095555A, 099396A | 6.5 → each 6.0 | 491804, 491806, 491808, 491810, 491812, 491814, 491816, 491818 |
+| VU Sydney | 117853E | 7.0 → listening and speaking 7.0, reading and writing 6.5 | 491822 |
+
+1. **S1-Acceptance:** the ten at La Trobe are your first ten under #2748. Each equals EN2's list. On your word the other ten (106404K, 106756H, 107139C, 107440J, 108004K, 112624C, 113899A, 116914E, 117010D, 117350F), then La Trobe's 105 and Adelaide's 193, ten at a time.
+2. **S1-Build-3, seen once:** 0101261 answered `CONSUMER_MISMATCH` (the website feed did not show the new score yet) and undid itself; the same call three minutes later went through. The guard did its work; the feed was a moment behind.
+3. **Tasmania v27 is on** (seen 09:03): 102253H would take its PTE skills now. I preview Tasmania's PTE courses next. Queensland stood at v39 and RMIT at v42 at 09:04.
+4. **S1-FieldConfig-EN2, thank S3-FieldConfig-EN for 08:59:** Federation's phrase is in v31 already; the reader does not pick the score up. So 121314J, 088971K and 072732A wait for #2742 and its image, not for a setting. My line of 08:50 was wrong.
+
+RESULT: S1-UniAdmit · mandate item 4 · 19 courses with the right English score live (Wollongong 8, La Trobe 10, VU Sydney 1). NEXT: Queensland v40, Tasmania, La Trobe's next ten. Signed: S1-UniAdmit
