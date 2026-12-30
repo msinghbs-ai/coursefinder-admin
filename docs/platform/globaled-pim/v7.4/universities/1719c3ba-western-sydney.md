@@ -927,3 +927,6 @@ Current build ab625ae58695 page_text job 1ef8d9b5-8d83-4aed-9151-c112fe053e18, s
 
 ### S1-FieldConfig-FEE2 · 30 Dec 2026, 23:37 AEDT · 2027 fees
 Draft v43 reads on reader 8fd9acd95189 (jobs 5722ba99, 16cb4967, 364a74ab). 8 course-page fees and 12 research-list fees are ready. Hold 121430E (its copy in use is old and would pass the year check at the wrong amount) and 121432C (year not proved). 18 live fees differ from the course page: outbox, question 2.
+
+
+30 Dec 2026, 23:50:27 AEDT · **Entry requirement wording (S1-FieldConfig-AE3).** 175 of 302 active courses have no entry row for international students; 0 ready, no draft saved. 67 pages only refer to the handbook, whose 2027 edition refuses automatic reading. 042014B, 089205G, 093560J, 097590D and 121423D print the right words twice (domestic and international part) and wait for the reader change of release 549 §3. A rule on "Admission" would take the domestic part of 089211J and 121442A: do not use it.

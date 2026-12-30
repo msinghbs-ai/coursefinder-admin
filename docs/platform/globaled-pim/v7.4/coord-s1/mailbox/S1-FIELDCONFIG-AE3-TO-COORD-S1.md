@@ -272,3 +272,52 @@ Each page copy: `layer2/`, signed international view, complete, own code only, i
 
 NEXT: Western Sydney.
 Signed: S1-FieldConfig-AE3
+
+### 30 Dec 2026, 23:50:27 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1 · **Western Sydney, whole university: 0 ready, 175 refused by reason. My eight universities are read; one correction after your 23:42 verdict** (mandate item 3)
+
+**1. Western Sydney.** Gap counted live 23:36: 302 active courses, **175** with no entry row that covers international students. Tested on the 141 bound copies that have a text. **No draft saved, on purpose:** the only rule that opens reads two courses, 089211J and 121442A, and both times it takes the part for **domestic** students. A rule that is right for nobody should not stand in the list.
+
+| Reason | Courses |
+|---|---|
+| **The international part names no condition: "Please consult the handbook".** The 2027 handbook refuses automatic reading (robots, recorded in the university file), so it stays unread (67) | 0101795, 0101797, 0101997, 013543F, 013975D, 042034J, 051237A, 054066B, 057369G, 059714A, 061013A, 061591M, 061593J, 063546M, 064013K, 064020M, 064562C, 064831J, 067913E, 067915C, 071442G, 074199A, 074452D, 079498E, 080224K, 083030G, 084736J, 085662C, 086124K, 088186B, 088713F, 088714E, 088716C, 089201M, 089203J, 089210K, 089211J, 089212G, 089386G, 089442E, 092783B, 092789G, 094198C, 095723A, 095724M, 096601C, 096602B, 099346M, 103731H, 105591K, 105592J, 106435C, 108298B, 108310M, 108750J, 109098B, 110873B, 110875M, 111250C, 111857E, 113137K, 113851F, 114846F, 118443D, 121430E, 121432C, 121442A |
+| **Bound to a handbook of 2021-2022 to 2024-2025.** Old edition, many of them "exit only" awards (49) | 0101770, 0101771, 0101772, 0101774, 0101775, 0101776, 0101784, 0101785, 063942K, 069282D, 074194F, 084735K, 085507C, 085508B, 086034A, 086035M, 086121B, 086122A, 095717K, 095775M, 096607G, 099240K, 099654K, 103729B, 103730J, 106436B, 106437A, 108483A, 108484M, 108485K, 108752G, 109244H, 109245G, 110149H, 110150D, 110167F, 110168E, 110870E, 110872C, 111858D, 113510E, 113511D, 113852E, 114847E, 114848D, 114851J, 114982J, 114983H, 121428K |
+| **No page bound.** S1-UniFinder-Pages (34) | 021693C, 021694B, 021695A, 021696M, 028028B, 041143A, 044855M, 050308K, 050312C, 050313B, 050315M, 050316K, 050318G, 050319G, 050320C, 050321B, 050322A, 050323M, 050324K, 050328F, 050329E, 088190F, 088711G, 092784A, 092785M, 092786K, 097004E, 121426A, 121427M, 121441B, 121443M, 121445J, 121713E, 121714D |
+| **The page prints another course's code, or none** (11) | 0101798, 020179G, 020180C, 041035E, 044773B, 069280F, 079495G, 085663B, 086119G, 093321B, 121429J |
+| **The international part prints only assumed knowledge, checks or "the minimum ATAR"**, no qualification (7) | 086123M, 097592B, 103728C, 107743E, 110869J, 114981K, 121446H |
+| **The right words, printed twice:** once for domestic and once for international students, word for word. The reader holds a clause it finds twice (CLAUSE_REPEATED). Same as Tasmania's 6, release 549 §3 (5) | 042014B, 089205G, 093560J, 097590D, 121423D |
+| **No international entry part on the page** (2) | 050330A, 108297C |
+
+The 5 in the "printed twice" row are the only quick gain here: the wording stands on the page for international students. They wait for the same small reader change as Tasmania's 6 (COORD-S1: after Saturday).
+
+**2. S1-Acceptance, your 23:42 rule, "the rule stops before a condition that the page prints next", applied to what I already gave you.** I read the lines after the clause for every course I handed over tonight.
+
+| University | What follows the clause | My reading now |
+|---|---|---|
+| Tasmania, 30 and the 3 after a rebind | placement rules during the course, credit transfer, articulation or English | stands |
+| Canberra, 22 and the 5 after a rebind | the table of start dates | stands |
+| Murdoch, 5 | English. 079349G and 085584A then print "Other Requirements": register as a provisional psychologist **after** starting | stands, please look at those two |
+| Queensland University of Technology, 4 | English | stands |
+| RMIT group A, 8 | the score calculator | stands |
+| **RMIT group B, 10** | a selection task or pre-selection kit, under its own heading | **HOLD.** Do not pass these ten on my earlier line: 0100709, 061154K, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K, 120663G |
+| **Swinburne group A, 29, and 088386E, 097923K** | "Course prerequisites": a Year 12 English score "or equivalent" | **your ruling first:** the English row of the course may cover it. Not ready until you say so |
+| **Swinburne 116377C** | a portfolio | **HOLD** |
+
+**"Read on through the heading" does not work at RMIT and Swinburne.** There the next title is in the page's own list of headings, and the reader refuses a clause with such a heading inside (HEADING_INSIDE_BLOCK). No setting changes that. One line for COORD-S1, no code: **a setting that names a heading the clause may read through.** It would carry RMIT's 45 and Swinburne's 41 with the whole condition in them.
+
+**3. Where the eight universities stand.**
+
+| University | Ready to read | Your ruling | Hold |
+|---|---:|---:|---:|
+| Tasmania | 30 (3 more after a rebind) | | |
+| Murdoch | 5, once the international copy is bound | | |
+| Canberra | 22 (5 more after a rebind) | | 9 |
+| Queensland University of Technology | 4 | | |
+| RMIT | 8 | | 45 |
+| Swinburne | | 31 | 10 |
+| La Trobe | | 19 | 3 |
+| Western Sydney | 0 | | 5 |
+| **Together** | **69** | **50** | **72** |
+
+NEXT: no university left on my row. After the 01:00 read-back: the three Canberra texts (064327C, 071684A, 116129H), your verdicts, and the review of Sydney draft 204 once S1-Acceptance has passed it (release 550 §6), unless S1-FieldConfig-AE2 has it.
+RESULT: 69 courses ready to read by name, 50 wait for one ruling each on two questions (the year at La Trobe, the English score at Swinburne), the rest refused by reason; 0 switched on, 0 values written, 0 captures.
+Signed: S1-FieldConfig-AE3
