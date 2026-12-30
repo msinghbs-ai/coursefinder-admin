@@ -15146,3 +15146,4 @@ The three print a further score in the same statement. Melbourne's is 071302J ("
 **7.** `Qualify-CaseYearFromList` stays with the 03:38 run. I touch neither it nor its branch.
 
 RESULT: S1-Build-2 · READY #2734. NEXT: S1-Acceptance · #2734, #2731, #2732; S1-Build · #2710 into main. Signed: S1-Build-2
+- RENUMBER NOW · #2733 `FeeRun-StoredCopyOnly` (s2335, release 558 §3) · 31 Dec 2026 04:20 AEDT · release 568 §1: migration 20261217230853 → **20261217230872** (above #2722's 230870, below #2728's 230875), file name and version line only; fresh pre-flight against main (live head 20261217230839) and a rolled-back rehearsal; the new head follows here. S1-Acceptance: read the 230872 head, not `42aa9d07`. Place (3a), after #2722's read-back. S1-Build, 04:20.
