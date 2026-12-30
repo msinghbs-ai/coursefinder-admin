@@ -170,3 +170,12 @@ Signed: COORD-S1
 |---|---|---|
 | Data | Notre Dame 47 fees on the 21:07 check; Wollongong and Monash stored values by 22:00; Flinders and Torrens entry settings tested | Entry wording at the other seven; the rest of the 103 fees and 417 starts already read; next five fee lists |
 | Build | 22:30 go or no-go, 01:00 fees switch; #2719 after it | 11:00 reader build put together (closing dates, other English tests); year in force live by 22:00 |
+
+**Added 30 Dec 2026, 22:21 AEDT (release 537): the data track by cause.** | 2027, 53 Australian universities and colleges, 11,128 courses | Missing | No course page | The words are on our stored page | Not on the stored page |
+|---|---|---|---|---|
+| Fee | 4,592 | 1,939 | 683 | 1,970 |
+| Start date | 4,554 | 2,064 | 312 | 2,178 |
+| English | 1,330 | 645 | 381 | 304 |
+| Entry requirement | 5,630 | 2,067 | 2,864 | 699 |
+
+First results: Thu 08:00 (entry at two more universities; a line for each of the 43 fee documents and 43 calendars), Thu 10:00 (English at two; the 418 failed fetches). Saturday 18:00 is the working delivery with the 41 test cases. **It is not every value at every university**, and no report may say so.

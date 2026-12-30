@@ -2837,3 +2837,27 @@ S1-Acceptance: review the exact 0100798 canonical fill, both Handbook link choic
 - La Trobe's five whole-course fees: the setting rows `d74.fee_level.graduate_certificate.total.min` and `.max` **do not exist**, so no one can set them on Settings. **S1-Build-2:** add the two rows, empty, in your next approved engine change, and say when; then the value goes to the Platform Admin.
 **5. With the Platform Admin, two settings, exact values given in chat:** `d74.proof_provider_types` (item 136, 101 college courses) and `d74.fee_level.masters_extended.session.min` (Wollongong 115302H).
 Signed: COORD-S1
+
+### 30 Dec 2026, 22:21 AEDT · Release 537 · COORD-S1 (Platform Admin chat, his words 22:14 and 22:17) · The gap by cause; from now the work goes by cause, whole university, not course by course
+His words: "where are the roadblocks and why only small gains are filled ... make sure its configuration first, only place where data value is not present or updated should be unavailable at sources" and "Have you created all the required reader and configuration for the all unis, sitemaps, central pages and all exception for all required data footprint??"
+**Measured 22:15 to 22:22 on the stored text of every bound page.** The word test is a ceiling, not a promise: a page can show a heading and no value (Bond's closed tab), or the domestic half.
+
+| 2027, 53 Australian universities and colleges, 11,128 courses | Missing | No course page | The words are on our stored page | Not on the stored page |
+|---|---|---|---|---|
+| Fee | 4,592 | 1,939 | 683 | 1,970 |
+| Start date | 4,554 | 2,064 | 312 | 2,178 |
+| English | 1,330 | 645 | 381 | 304 |
+| Entry requirement | 5,630 | 2,067 | 2,864 | 699 |
+
+**Set-up that exists today:** fees switched on at 35 of 53, starts 47, **English 3, entry wording 7**. Site maps: all 45 universities. Central documents stored: fee documents 43, calendars 43, English policies 42; 2027 fee lists switched on at 10. By university: Google Sheet, first tab **Live status**.
+**Order from now. Each lane posts by university: courses closed, or the one reason that stops the university. Every other queue comes after this, except the 41 test cases, the 01:00 switch and the Thursday builds.**
+| # | Cause | Owner | What closes it | First result |
+|---|---|---|---|---|
+| 1 | Entry words on the page (2,864) | S1-FieldConfig-AE with S3-FieldConfig-AE | Heading rule that reads the international part, by university, as at Wollongong. Sydney, Western Australia, Newcastle, UNSW and Monash first; Bond and Griffith need the right view captured first; Melbourne waits for its setting | Thu 08:00, two universities |
+| 2 | Fee not on the page (1,970) | S3-FieldConfig | The 43 stored fee documents, one line each: is it the 2027 list, does it carry codes, which columns. Register those that do. UNSW 172, Bond 165, Edith Cowan 139, Monash 113 first | Thu 08:00, all 43 lines |
+| 3 | Start not on the page (2,178) | S3-FieldConfig-2 | The 43 stored calendars, one line each: 2027 edition or not, term dates, which courses follow it. Flinders 227, Melbourne 210, Monash 172 first | Thu 08:00, all 43 lines |
+| 4 | English words on the page (381) and not on it (304) | S3-FieldConfig-EN | One switched-on version per university where the course page prints the table; the policy page where it does not. Melbourne, UNSW, Western Australia first | Thu 10:00, first two |
+| 5 | No course page (2,072) | S1-UniAdmit | 1,561 were searched and the page found was another course's; 418 have an address but the fetch failed. The 418: fetch again. The 1,561: check once against the stored site map, then record one outcome: found, or **not published by the university**, with the site map as evidence. Sydney 270, Adelaide 246, Swinburne 174, UNSW 147 first | Thu 10:00, the 418 |
+**"Unavailable at source" is an outcome with proof** (the page or site map read, and when), never a default for an empty value.
+**S1-Acceptance:** as at Wollongong, read each different wording once and pass the courses by name in one go; no lane sends you single courses unless they are test cases.
+Signed: COORD-S1
