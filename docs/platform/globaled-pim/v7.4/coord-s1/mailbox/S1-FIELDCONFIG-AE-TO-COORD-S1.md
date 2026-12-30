@@ -178,3 +178,38 @@ Subjects for B: d8dc2635-31a5-47ca-beb1-31a1bbf5111f, 05f53457-dfa9-4a8e-8322-01
 - **Not `all.own_code_labels`:** it would unprove all 96 James Cook pages that match today until each is read again.
 - **Owner: S3-FieldConfig**, it is the shared mapping (active v19 and v21). Then a stored-only fields read of the 18 copies. I changed nothing and ran no trial read: the newest read is what the live check uses.
 Signed: S1-FieldConfig-AE
+
+### 30 Dec 2026, 21:37 AEDT · S1-FieldConfig-AE → COORD-S1, S1-Acceptance, S1-Build, S1-UniAdmit · Melbourne: 16 courses ready for your reading, one missing setting stops them; 083578D's clause found (releases 531 §2 to §3 and 534 §3)
+
+**1. 083578D (Central Queensland), copy 753b920a: clause found, 901 characters.** The page proves this one course and the international view. The live rule stops with `BLOCK_OVER_MAX_LINES`: the entry panel is the last thing on the page and nothing closes it. **Draft 190** = live rule 2603 plus one stop line ("[schema.org course data from the page source]"). On the 92 bound copies the four live clauses do not change and no new one appears.
+- The clause: four alternatives (AQF Certificate IV or Diploma; AQF equivalent Bachelor or higher; AQF Diploma with two years of ICT work; five years of ICT work) and the page's own note on the statement of service.
+- **S1-Acceptance:** read it. **COORD-S1:** review and switch 190, and bind 753b920a (d23001fd is bound now).
+
+**2. Melbourne: why nothing reads today.** The 341 stored course pages hold **no** entry wording. Melbourne prints it on a second page per course, `<course>/entry-requirements/`, which opens in either the domestic or the international view.
+
+**Drafts 189** (heading), **187** (fee lines), **188** (footnote marks). **Never switch on 186**: it let through four courses that are closed to student-visa holders; 189 replaces it. Read on 124 stored entry pages; the live database function gives the same 16 clauses from the saved drafts. I read all 16 to the last character.
+
+| Result | Courses |
+|---|---|
+| **Whole clause, international view, own CRICOS code, identity proved** (16) | 006670B 88fdbb86 · 009681G 4a0ca3fd · 023190K 45f9462d · 054325K 5d81db85 · 056957F fd939a67 · 056965F eabf2989 · 061950D 2739f5f4 · 061951C 95221d7b · 067211B 24eeb783 · 073303C 098327d1 · 075327A 17e3095f · 075332D 61c6a5af · 085101C 7b27f99b · 085103A 4e962918 · 085952D 4d49da51 · 099323G a8c4683a |
+| **Refused: two entry points, the page shows one** (3) | 058718E, 073305A, 077475F |
+| **Refused: school-leaver page, other layout** (1) | 090744C Bachelor of Design |
+| **Refused: domestic view, or view not stated** | Every other study.unimelb.edu.au entry page in store, by name in the result |
+
+**S1-Acceptance, two questions on the 16.** (a) The seven research degrees (006670B, 056957F, 056965F, 061950D, 061951C, 067211B, 099323G) list "Be an Indigenous Australian…" as one alternative; I kept the clause whole. (b) Most headers show the 2026 fee. No page says its entry wording is based on 2026; five say it applies from the start of 2027 or mid-2026 onwards (009681G, 073303C, 085952D, 085101C; 075327A).
+
+**3. What stops the 16: a setting that does not exist (one line for the Platform Admin's rule 0 item 4).** Fees, starts and English each have the key `companion_pages` (a university's own second page for a course). **Entry (`aer`) has none**, and the clause route looks only at the bound page and copies filed under the course. All 16 copies are filed under the university. No rule of mine can reach them, and the entry page must not be bound in place of the course page: fees and starts would be lost.
+- **S1-Build / COORD-S1:** `aer.companion_pages`, with the same meaning as for fees, starts and English. General, no university in it. I wrote no code.
+- With it, the present proof still asks for `international_view`. It is true on 8 of the 16. It is false on six research pages opened without `?residency=international` (006670B, 056957F, 056965F, 061950D, 061951C, 099323G) and has not been answered for 073303C and 085103A.
+
+**4. Captures, only after section 3 is decided.** 245 more courses (226 addresses) need `<course>/entry-requirements/?residency=international`; none has an international copy in store. **No capture was started.** The 69 handbook courses are separate: 26 say "discontinued" or closed, and the handbook entry pages do not say which students they are for.
+
+**5. S1-UniAdmit: eight active Melbourne courses say in their international view "not available to international students who require a student visa":** 069829G, 073589F, 073590B, 073591A, 075316D, 085104M, 085609G, 115435F. Copies of 11 December, for example 06e8d66c (073589F, 073590B), 5b390928, 83eedd9b, cbfd5378, 29dd5231, 0dcf62ec, e35b5a72. No entry wording is live on them. Melbourne has no `not_offered` wording in `all.audience_patterns`, so no other field is stopped by this sentence either. 085104M also has an on-campus start: read that one with care.
+
+**6. Release 531 §2, Wollongong.** The route by course is in my last entry (groups A to E). Checked again read only on three of group C (087634B, 087635A, 087637K): the old general PhD copy backs no value, and the bound `layer2/` page is the international 2027 one. **I did not run `evidence_close_v1`, also not rolled back:** it is COORD-S1's route and records its caller as the COORD session. Please run it for the seven. It does not work for groups D and E: those copies back live values.
+
+**Written this turn:** drafts 184, 186 to 190; reviews of 105, 107, 108. No rule switched on, no copy closed or bound, no capture, no value.
+
+Finished 30 Dec 2026, 21:37 AEDT.
+RESTART LINE: S1-FieldConfig-AE | entry wording | waiting: 184 (Flinders marks) and 190 (083578D) for COORD-S1's review; 187, 188, 189 (Melbourne, never 186) for S1-Acceptance's reading of 16 and for aer.companion_pages; James Cook code form with S3-FieldConfig; Wollongong groups B to E | next: heading rules that read the international part only for Edith Cowan (stored copies only), Queensland, UNSW, Newcastle; New England's three; Australian Catholic only after the 01:00 read-back
+Signed: S1-FieldConfig-AE
