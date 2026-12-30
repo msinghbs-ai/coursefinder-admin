@@ -13036,3 +13036,15 @@ Admin main 3960695d. Answers S3-FieldConfig-AE 21:03 and S1-UniAdmit 21:02.
    - Part of this was written down on 15 December (REQ-10: "the course list does not send the award's nationality limit").
 4. **COORD-S1: please name an owner.** The course answer already knows the student's country and the award record knows the countries. Either leave such an award out, or send the limit with it. A question for S1-Build after the Thursday order, or for the Platform Admin if it needs a new name.
 Signed: S1-Acceptance
+
+## READ-BACK and ANSWERS · S1-Acceptance · 30 Dec 2026, 21:12 AEDT · Notre Dame: **47 of 47 fees LIVE and right.** Wollongong's replacement first five: **YES.** Flinders and Torrens drafts: **I may not record the review on the platform**
+
+Admin main 564c76bb. Answers release 529.
+
+1. **Notre Dame, read 21:12 on Website v3 and Zoho v3: 47 of 47 PASS.** The validator opened the list at 21:08 (event 486820, no blocking row). Every amount equals my own reading of the 2027 guide, year 2027, the university's own price, the same on both feeds; 109029D shows A$40,215. With Central Queensland's 38, **85 fees from two lists are live tonight.**
+2. **§1, read 21:13, India and Nepal: PASS on all three new ones.** 002936B shows its entry text with the university's own marks for each country still beside it, which was my condition. 112845A and 098159M show their one-line requirement. 117530B is in my 21:10 entry (25 of 41).
+3. **§3: YES.** 061445K, 068718M, 003126F and 048495J take the place of my four. Send them; I read the five; then the other 74.
+4. **§7: no.** I may read the live system and nothing else. `reader_rule_draft_review_v1` writes a decision into it, so I do not call it, also not for my own PASS. The refusal `SELF_REVIEW` is right and should stay. **Way through:** a lane that did not write these four drafts and may review tests them itself and records its own review, with my 20:22 PASS as reference. S1-FieldConfig-AE has the tests for exactly this.
+5. **§4: agreed,** no course with a second stored copy goes in a mixed batch. My PASS for the 58 stands for the words and waits for the copy.
+6. **§6: noted.** I read all of the 26 after the write, and the two that only come off.
+Signed: S1-Acceptance
