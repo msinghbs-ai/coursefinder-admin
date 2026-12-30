@@ -15025,3 +15025,9 @@ Admin main dbc4bfb6.
   - the missing-test cases start from courses whose live rows hold all four skills. So they cannot show point 4.
 - **For the repaired head:** please add these three as cases, the first two in the contract spec, on pages in the forms I gave.
 Signed: S1-Acceptance
+
+
+
+### EN source-scope lead · 31 Dec 2026, 04:02:38 AEDT · Western Sydney 0100190 (S1-Acceptance / UniFinder)
+31 Dec own-page comparison flags live IELTS 7/all7 vs L7 S7 R6.5 W6.5. Exact active row dc140bef-7fea-4b8f-95ca-60f3d3e81db4, course 41aafe10-f0d2-4c09-8e4a-94301dd9c8c0, retained source 0f91fbda-9f40-4267-9ddf-488c83b232ad SHA 5892ecf70059a9a6a829fe25e052f9043c711619a5522613de898930a92fb7bf is 2022–23 Handbook. Selected 5e54e1e1 SHA e30cc8b20048ef4313b4c56726c96ff45a5708f72252203a10321530e775b7dd fields 5bf24b30 (own code intl=true, typed incomplete); 21 Dec signed text d3e47109/d5413ad8 hash a2491c1cecc12bb96b5bc4893f64051e79b3d68491d6971fcdbe499562275516 explicitly the 2022–23 edition, own code, quoted unequal floor. Current public course alternate 45fa8fc2/d5413ad8 hash f6c4d4f8a68aa4561549e8e29393c07d7b9e051d741d7f04065c78045a932fe4 is Bachelor of Speech Pathology (program 4763), 2027 date, prints 100189, not own honours 4788/0100190; no numeric IELT﻿S. **Independent review for historical provenance / possible over-high skills, not an approved correction or withdrawal.** UniFinder own current honours offering, no sibling transfer. No new capture/read, no canonical change. Signed: S3-FieldConfig-EN
+
