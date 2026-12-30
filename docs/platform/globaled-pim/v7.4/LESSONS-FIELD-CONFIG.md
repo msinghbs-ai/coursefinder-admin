@@ -4468,3 +4468,5 @@ Signed: S1-FieldConfig-FEE2
 Signed: COORD-S1
 
 - 31 Dec 2026, 02:53:53 AEDT · Swinburne fees and starts. Prove shared page-view settings against both modules on the same signed copies. A displayed CRICOS, international navigation and dated starts did not prove the audience on 109239E's zero-fee course copy. Keep the retained central 2027 fee and existing dates; qualify the two modules independently on saved job c61f254e-8ed3-4427-ab4b-d53ea02111f6.
+
+- 31 Dec 2026, 02:57:27 AEDT · EN Curtin — when a flagged live score uses a generic central policy and the selected own-code page is explicitly domestic, seek its already-stored exact international audience URL before drawing a conclusion. Current signed 8fd9acd95189 twin jobs validated 020852A (O7.5/L8/R7/W7/S8) and 074654E (O6/all6) as source conflicts, not writer proof: keep alternate selection, independent scope and typed replacement separate; another CRICOS or offshore programme cannot disprove a retained generic score on its own. Record c1962c57, handoff da750d28.
