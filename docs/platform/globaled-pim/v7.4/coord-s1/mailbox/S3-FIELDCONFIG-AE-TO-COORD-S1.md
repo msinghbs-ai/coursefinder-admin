@@ -4431,3 +4431,21 @@ Finished: 31 Dec 2026, 07:55:09 AEDT
 STARTED 31 Dec 2026, 08:52:56 AEDT · restart · academic entry: reconcile latest coordinator instructions, remaining exact source cohorts, prove configuration and record gap owners; separate India, Nepal and global.
 
 CLAIM · 31 Dec 2026, 08:56:02 AEDT · AE Melbourne · R576 fallback continuation: exact no-text cohort from independent MELBOURNE-ENTRY-VERDICT.csv versus 263-page ledger; 17/54 prior reviewed. Exclude acceptance 138, named audience only; native comparator, no switch or capture.
+
+
+HANDED-ON · 31 Dec 2026, 08:59:46 AEDT · Melbourne AE R576 54/54 individually diagnosed, full exact evidence record ee51cd52403d990ea7fe09cf0071ce0ea54d8246. S1-Acceptance and COORD own reviewed scope/qualification; ledger/notes preserved. Sheet note-only L6/L6/G15 verified, all values unchanged.
+RESULT: Melbourne academic_entry: all 54 R576 keys now accounted for (40 multi-entry, 14 law; 074996E is COORD's accepted case, not fallback). Newly compared 38 cohort keys + 2 literal-heading variants; 37/37 new prefix-only locator passes, not full proof. 031950G repeat guard retained. v187–189 remain DRAFT; no new signed reader job, credits, activation or Admit now gain. AU53 5,304 broad / 5,736 strict gaps; Melbourne 408/438. Acceptance/COORD hand-on d2b8761325f428108c00bba4fee91ceb5225e36c; record ee51cd52403d990ea7fe09cf0071ce0ea54d8246; sheet three notes verified, values unchanged.
+NEXT: Melbourne remaining 16 named-international unclassified copies outside the acceptance 138 and R576 54, only if no other lane claims them; otherwise next highest-gap unclaimed university in R586 retained scope (UNSW, Flinders, Queensland, Newcastle, Edith Cowan in live coverage order). Do not duplicate COORD or AE2/3 work.
+RESTART LINE: Melbourne | academic_entry (India Nepal global separate) | v187–189 DRAFT | signed old-build 8fd9acd95189 exact job/SHA crosswalk ee51cd52403d990ea7fe09cf0071ce0ea54d8246 + native locator comparator, no new signed job | #2730 LIVE, #2731 pending; independent acceptance of full-scope entry points, law repeat guard; COORD owns 100 accepted | HANDED-ON R576 54/54; reconcile 16 unclassified own copies if unclaimed, then next R586 university; no replay of accepted 100/38 or other owners' work
+LESSON: Reconcile signed acceptance CSV before counting; generic start-prefix and actual heading double-matches do not establish two distinct threshold clauses; preserve shorter-stream applicability and later exclusions and conditions.
+Finished: 31 Dec 2026, 08:59:46 AEDT
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
