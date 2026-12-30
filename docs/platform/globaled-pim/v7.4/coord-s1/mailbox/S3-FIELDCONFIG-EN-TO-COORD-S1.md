@@ -5246,3 +5246,7 @@ PROGRESS · 31 Dec 2026, 04:01:12 AEDT · independent 03:52 PASS and disposition
 
 CLAIM · 31 Dec 2026, 04:01:12 AEDT · S3-FieldConfig-EN · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · English only, 11 gaps; fee v44 belongs FEE2. Revalidate current eligible stored copy and exact reason keys.
 
+
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 04:03:01 AEDT · Western Sydney · English OFF, 291/302, all 11 gap keys exact; new 0100190 archive vs sibling current source discrepancy to Acceptance/UniFinder ccc7d09e; no score change. University record 219d7aca, sheet Western Sydney 2027 L12 / AU53 H27 [{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8},{"title":"Western Sydney 2027","ok":true,"metadata":true,"neighbors":11}], no visual render. 0 reads/capture/AI/draft/switch/writer/gain. NEXT Newcastle.
+
