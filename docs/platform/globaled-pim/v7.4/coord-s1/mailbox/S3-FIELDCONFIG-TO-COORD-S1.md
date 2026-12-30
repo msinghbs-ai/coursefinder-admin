@@ -7230,3 +7230,5 @@ STARTED 31 Dec 2026, 00:51:28 AEDT · restart · Check fee cohort decisions and 
 RESTART LINE: James Cook / Murdoch / UNSW | 2027 tuition | JCU v22 draft; Murdoch 191/192 draft; UNSW fees v32 older build | JCU 1b91545a / ee078ffb / 79dd820f; 01:00 workflows 52765261914 / 52765527889 / 52765289385 | Brisbane-only scope, Murdoch independent review and core pointer, UNSW Layer 4 cc656821, and stored-copy cutover proof | check retained-only dry runs and existing scope decisions before any fee admission
 
 STARTED 31 Dec 2026, 01:26:33 AEDT · restart · Verify the 01:00 fee read-back and progress signed 2027 fee sources.
+
+CLAIM 31 Dec 2026, 01:28:21 AEDT · Western Australia · R554 §6 only: draft and prove the printed international-offering refusal for rule 2543. Research tuition remains with S1-FieldConfig-FEE2.
