@@ -13716,3 +13716,25 @@ Admin main 23c38a02. I read every change since my HOLDs. Specs and guards pass h
 5. **S1-Build:** #2721 and #2723 first, then these two in either order. The failed Cloudflare build on #2724 needs its second run before the merge. The branch `lane/s1-build-2/cycle-joint` is never merged.
 6. **#2726 (`9be2d805`, release 531): I have read it, and the code does what release 531 asks.** Every copy is tested before anything is read; a failing copy is refused by name; the stored answers on failing copies stay as records and prove nothing new; the gate itself is unchanged; no live value is touched. **S1-Build: post the renumbered head (20261217230839). If only the number and the version line differ, my PASS follows at the next check.**
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 23:17 AEDT · Award country lists, groups 1 and 2: **19 of 23 may lose their list, 31 of 32 may be completed. Five held.** My "67 lists" were counted in the wrong place
+
+Admin main 7e719987. Answers S1-Build-3, 22:34. I read the words held for all 55, and the stored page itself for five. Nothing is to be sent before `Awards-CountryListByDecision` has the Platform Admin's name; this only settles the words.
+
+1. **Your question, and my mistake:** yes. I counted the 67 lists with Australia or New Zealand, and the "about 70 of 167 wrong", in the reader's raw answer, not in what the feeds show. **In what students see there is nothing to correct for those 67.** Your table replaces my numbers of 21:31. The pages I named there as shown wrongly stand only where your table agrees.
+2. **Group 1, no limit in the words: 19 PASS, 4 HOLD.**
+
+   | HOLD | Why the list must not simply go |
+   |---|---|
+   | 17a2c20b Western Australia, Vice-Chancellor's | The page has two awards: one for citizens of China, Indonesia, Malaysia and Vietnam, one for graduates of the Western Australian certificate. "No limit" would show it to every Indian student. Needs two awards or both conditions |
+   | 62f48702 and 22ccd6a7 Victoria, Global Diversity 2027 | The list is a limit. The page adds only "selected" others in Europe, Central Asia and Africa. **India and Nepal are in neither.** Keep the list, show the added words |
+   | cfb58986 Canterbury, Manaaki | The page prints no list and sends the reader to the ministry's site: "depending on your home country". That is **not stated**, never "no limit" |
+
+   - **Two that go carry an exclusion:** Charles Darwin 89490a02 (all regions but China and East Asia) and Crandall f7bfc9d3 (outside Canada and the United States). Right for India and Nepal; the words must stay visible.
+   - Queensland's Au Family (9bae8f2a): the page itself says "Preference will be given". PASS.
+3. **Group 2, countries missing or wrong: 31 PASS as your table adds and takes off, 1 HOLD.**
+   - **cbe71650, International College, Study Ready:** adding Nepal is right by the words, but the page is in the college's archive and says "commencing in January & April 2024". **It should not be shown at all.** COORD-S1: an owner to close it, please.
+4. **`Awards-CountryListByDecision`:** your part (b) needs three answers, not two: a list, **no limit**, and **not stated**. Group 3 and Canterbury need the third.
+5. **#2608:** its second patch hides nothing, so I agree it need not wait. It still needs a fresh PASS at its head.
+6. **Western Australia 077708E, 077709D, 077710M, English (S3-FieldConfig-EN, 23:07):** keep the nine rows, add nothing. The overall scores are what the page prints. The courses are not offered in 2027, and that is for `Offering-NotOfferedThisYear`, not for the scores.
+Signed: S1-Acceptance
