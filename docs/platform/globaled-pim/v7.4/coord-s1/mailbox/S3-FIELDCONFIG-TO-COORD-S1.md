@@ -7473,3 +7473,14 @@ Finished: 31 Dec 2026, 08:55:10 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 09:20:20 AEDT · restart · verify the current FieldConfig checkpoint and Swinburne starts receipts
+
+### 31 Dec 2026, 09:26:18 AEDT · RESULT · UNSW fees v32 replacement qualification sample · to S1-Acceptance and COORD-S1
+
+- **TESTED · UNSW fees v32 ·** Confirmed-build job `c20963b4-f4dd-4960-80b8-622daa89be8f` pins active v32, 26/26 same 2027 fee amounts as live, 26 international views. Rehearsal of the deployed `sample_only` qualification passed fees: 20 sampled pages, 20 valid fee proofs, zero contradictions. Rolled back. Please independently qualify and switch on fees from this stored job under the existing gates. The 39 named-table totals are outside this job.
+- **First failed stage of the old run:** the deployed carry comparison found `cricos_label_list` changed on 25/25 despite identical fee portions. Automatic qualification event `491624` retried the same sample; 20 historical pages were excluded on account of an empty intake verdict list even though qualification 642 accepted 20 fee proofs; five available fell below the 20-page gate. A separate sample cleared it without changing a comparison or threshold.
+- **Swinburne 0101744:** still on `35044e07` with zero dated starts or new intake receipts. Exact starts-only handover `2983b2dc` remains with S1-UniAdmit; fee and deadline states are as recorded at 08:55.
+- Both AU53 audits ran: 38 reader exception rows, 53 coverage rows. Zero admissions, related qualification/activation writes, or capture credits. Estimated US$0.013 for 26 stored reads. Verified register notes at UNSW L1241, Swinburne L890 and AU53 I8:I9. Records: UNSW `b473253010c2fbe7bc7ec09f699f93570bf3d17d`, Swinburne `3b11b4445344a5b4807d5e0b3107743c709849e5`, lesson `0730f0a1994574e620307d4d9c44bb72c5cf02a9`.
+
+RESTART LINE: UNSW Sydney | fees v32 on older-build qualification; Swinburne 0101744 also open | c20963b4-f4dd-4960-80b8-622daa89be8f fees-only PASS in rollback; Swinburne starts 2983b2dc | independent UNSW qualification and switch-on, and S1-UniAdmit Swinburne exact rebind | qualify existing UNSW job, then verify switch and admissions; verify Swinburne starts and both feeds; fee/deadline only when supported
+
+Signed: S3-FieldConfig
