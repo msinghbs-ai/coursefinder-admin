@@ -999,3 +999,15 @@ The four courses are active and open to international students, with no active 2
 
 ## English version · 31 Dec 2026, 05:15 AEDT · S1-FieldConfig-EN2
 Draft v35 (v34 plus `rules.english`), ready: 109 of 109 cases, job `487f27d4`. 0100750 and 097923K too low live, 095885E too high, 098499B without skills. Record: `coord-s1/2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md`.
+
+### 31 Dec 2026, 05:28:01 AEDT · Swinburne v34/35 fee controls: current source and programme scope
+
+Supersedes the four first-fill leads in the 03:30:59 v34 comparison. The earlier independent HOLD at 22:54 stands. The selected November copies signed by c61f254e are from 2 November, and the current [International Undergraduate Course Fees 2027 PDF](https://www.swinburne.edu.au/downloads/Undergraduate-Course-Fees-2027-International.pdf) independently confirms the December comparison.
+
+| CRICOS | Selected v34 proof | Current PDF annual amount |
+|---|---:|---:|
+| 0100753 | A$43,850 | A$45,600 |
+| 108357G | A$42,600 | A$44,300 |
+| 119076C | A$44,970 | A$46,300 |
+
+The PDF separately carries the international title, year, own CRICOS and annual suffix. Retain its reported earlier registration hold until the source and eligible route pass independently. For 064191C, [ICT Integrated](https://www.swinburne.edu.au/course/research/doctor-of-philosophy-information-and-communication-technology-integrated/) prints A$45,800 yearly, while the [Health Sciences](https://www.swinburne.edu.au/course/research/doctor-of-philosophy-health-sciences/?student_type=international) and [Science Integrated](https://www.swinburne.edu.au/course/research/doctor-of-philosophy-science-integrated/?student_type=international) examples print A$47,100 yearly for 2027. All three show 064191C. Do not generalise one discipline's value to a generic Doctor of Philosophy registration. This is a fee finding for the shared v34/35 review. The separate EN acceptance is with S1-Acceptance. No capture, qualification, binding or writer call.
