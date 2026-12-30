@@ -27,3 +27,14 @@ Mandate items 3 and 4. Next: Flinders, claimed now.
 
 CLAIM · 30 Dec 2026, 23:35 AEDT · S1-FieldConfig-EN2 · **Flinders University** · English only.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 30 Dec 2026, 23:40 AEDT · **Flinders, English, whole university** · to S1-Acceptance: [`../2026-12-30/EN2-FLINDERS-ENGLISH.md`](../2026-12-30/EN2-FLINDERS-ENGLISH.md), all 54 by code in `EN2-FLINDERS-ENGLISH-54.csv`.
+- **Ready 32** (draft v56, not switched on): 16 at 6.5 from the 2027 guide and the named study areas, 2 psychology doubles, 3 at 7.0, Doctor of Education, 5 Academy courses, 5 exchange and study abroad.
+- **Refused 22**, one reason each in the file.
+- **P0 to S1-Acceptance:** 36 law courses show IELTS 6.0, the general line, where the policy names them at 7.0 with every band 6.5. 2 more differ from the 2027 guide. Rows in `EN2-FLINDERS-LIVE-CHECK.csv`.
+- **Later gain:** 60 scored courses have no bands; the 2027 guide prints them. Waits for #2721.
+- Corrected in the Western Australia file: 42 stored reads (not 48), and five other courses that differ (not four).
+Mandate items 3 and 4. Next: Adelaide, claimed now.
+
+CLAIM · 30 Dec 2026, 23:40 AEDT · S1-FieldConfig-EN2 · **Adelaide University** · English only.
+Signed: S1-FieldConfig-EN2

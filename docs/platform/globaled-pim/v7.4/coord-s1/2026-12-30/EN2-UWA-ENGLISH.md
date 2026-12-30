@@ -42,10 +42,10 @@ PTE and TOEFL iBT are in `EN2-UWA-ENGLISH-69.csv`. The College pages print IELTS
 | 121777M Master of Laws (Dual Specialisation) | 6.5, all 6, level default (`bb8e290e`) | the policy names Master of Laws under the higher standard; this exact award is not named |
 | 114371C, 114370D Modern Languages; 003029G Master of Education | 7.5 (`79c423d1`, `d09d9a5d`, `acd3ff73`) | handbook 2027: higher standard, 7.0, all 6.5. The older course page may differ: check both |
 
-The other four that differ: 015857E follows the Education research line, 033772E states no band rule in that sentence, and 077549D, 083847K and 119222J print their own criteria after the general line (overall 7 live, no bands).
+The other five that differ: 015857E follows the Education research line, 033772E states no band rule in that sentence, and 077549D, 083847K and 119222J print their own criteria after the general line (overall 7 live, no bands).
 
 **One line under RULE 0 §4, for COORD-S1.** The page reader finds no score in "an IELTS score of at least 6, (with no band less than 5.5)", and no rule key reaches that stage (S1-Build, 27 Dec). It affects the ten College pages and the handbook pages that print "at least". The named-course draft does not need it.
 
-**Cost:** 11 captures, 11 credits. 48 stored reads.
+**Cost:** 11 captures, 11 credits. 42 stored reads.
 
 Signed: S1-FieldConfig-EN2
