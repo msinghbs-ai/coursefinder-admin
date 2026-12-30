@@ -924,3 +924,51 @@ The exact page for Bachelor of Design (Honours) states under the own course head
 ## 30 Dec 2026, 23:44:59 AEDT · Entry requirement wording (S1-FieldConfig-AE3)
 
 Drafts 221, 222 and 223 saved, not switched on. 268 of 395 active courses have no entry row for international students: 32 ready for S1-Acceptance, 9 held (mathematics subject under its own heading), 227 refused by reason. [Wording](../coord-s1/2026-12-30/AE3-SWINBURNE-ENTRY-CLAUSES.md). Keep the 32 on their present copies: the plain copies of 9 to 20 December do not read.
+
+## 31 Dec 2026, 02:11:13 AEDT · English current-build closure preflight (S3-FieldConfig-EN)
+
+395 active, 374 numeric IELTS-overall coverage, 21 missing; same gap count and no gain versus 29 Dec. Read Swinburne 2027, entry 2027 and AU53 row 9. Fees v28/intakes v33 active; English OFF, previous draft v29 schema HOLD (raw 8/8 not saved-version qualification). Whole cumulative preflight: v28 and v33 share all keys except `patterns.fee` and `page_view`; v28 click `.course-fees.international` HTML scope, v33 click marker requiring real annual fee and no total, 16000-char window; v33 fee regex requires “Fees are estimates only”. They cannot both be copied byte-for-byte into one English draft. Recipe Step 3.7 and lanes §4: shared key must be one and proved for every affected module; EN cannot alter other module. Main FieldConfig/COORD-S1 to reconcile and prove fees and starts; retain both active pointers. Do not use v33 fee-presence marker as unconditional English audience evidence (negative controls below). No draft created or qualification submitted. 
+
+Shared current reader jobs e94edb52, 6c414026, 8a1e79f1 (8fd9acd95189): 40 field observations inspected; 20 exact current selected ID + own CRICOS + SHA match; 14 complete proof observations representing **13 distinct selected courses**, all match existing retained scores/bands. These are test specimens only, not independent qualification or admission. Negative audience 095825F/085471K/085477D; incomplete minimum/overall 121173F/085631K/088399M. 118261K repeated twice, not two courses. Current handbook text 588b0983 (d01d14f9/ac40c369) is not English gap-linked, no fields IELTS. No new affected gap pin or proof; earlier 088397B/095885E exact source-conflict dispositions remain separate and no replay.
+
+| Code | current selected evidence UUID | source SHA-256 | signed job | reader overall / R W S L | retained |
+|---|---|---|---|---|---|
+| 118261K | 4bea6c2d-3310-4d64-9a25-a39c9ead459d | 26b985fb1d837783bc3241c32881d81412f00afcaf757ee90a5475f724dec4fa | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6 / 6 6 6 6 | match |
+| 095882G | fdca8d3d-379a-49df-bbfd-503f0d8e39ac | a0057959e0cca4a63fadd175933a04614255d42ebd33b82d0f5893fb3fa1e1f9 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6.5 / 6 6 6 6 | match |
+| 080214A | efc019a5-6bcc-49bc-89de-7405d6616e5b | 5f4cf7ca227a00bce1eff5c5637ccd8a443b462970da621056556f9e70768815 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6 / 6 6 6 6 | match |
+| 119097J | e9b3ff01-97be-4c35-9094-195b5d425123 | 7e21c964cbb8a080aafb8338a4c5a934dce6defce79c47763ee4a7a2e7698ab4 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6.5 / 6 6 6 6 | match |
+| 001742J | e1d595ef-4bb5-49de-ae6b-25b490dc92d0 | 190cb303ece8626a646a4c0145c3572b24fb02cfeb57d7f8001ad9910d0c0993 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6.5 / 6 6 6 6 | match |
+| 093356B | db1cd47b-f71a-4453-9043-ebf5331cdabe | 7ea0c20f2473d87c91950ef8b6d5e1e52866bcc1d14431e6f6b4aa6a31cd6a76 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6 / 6 6 6 6 | match |
+| 097338E | ba2ef855-f1c0-4de2-9380-45332685f8f8 | d646d4b2834ca86c790652d7678dcc47c3d1fdf466d07dc68328467dcfe5a8e1 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6.5 / 6 6 6 6 | match |
+| 095886D | ada71c75-29cc-495e-bdad-952872c2aafc | 5eb9baeae1b7e6c83be62136ee98ed20ffc5cd9a3dc40e478cd0b120d20c79d6 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6.5 / 6 6 6 6 | match |
+| 111769E | 821f2b41-36d9-444a-a46d-b50712425720 | 5171d9890c79129db8f3fe23e976e473f8990684bda3f0c56f4f4206645f31c9 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6 / 6 6 6 6 | match |
+| 108351B | 1dd36bcc-a9ef-41ad-8183-96b25631cb16 | 0de918eff1678291eecf980e6bc39e05fd04512f3836e26c69e6e196493ca791 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6 / 6 6 6 6 | match |
+| 112999E | 137696f1-bbd3-43c8-abef-7124f6423d13 | 7976854c3d36663a1201181281f937c6c2b70d9369b950e22f3e261bd6a17921 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6 / 5.5 5.5 5.5 5.5 | match |
+| 109239E | 0c5713b6-5968-4244-8135-5950bea0e411 | 9029a4240efb03bba21ec2f58772929205e82b8be8f66c9791a822a935e69a2b | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 6 / 6 6 6 6 | match |
+| 089748J | 08a3ab6f-ac63-4179-83b2-7ef30366fe10 | e94deb7a47ed8ee052e01a459625100ef22af93209de76a1f48e9b87efddd239 | 8a1e79f1-8daa-42cd-a46e-f3bb31ea197d | 7 / 7 7 7 7 | match |
+
+| Exact gap registration | selected source | reason | owner / next action |
+|---|---|---|---|
+| 0102124 | 0fe11957-bef7-4028-8411-13c51dd78963 | MAPPING_VERSION_NOT_QUALIFIED | ELICOS placement levels are not course-wide minimum; prior governed withdrawal 476477, consumer readback empty; retain no-number outcome (COORD/Acceptance). |
+| 064187K | 8e7aeb69-ce03-4836-ac46-9ad54449d7d6 | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 073081A | none | NO_BOUND_PAGE | No selected artifact; earlier exact own website search/capture found only different ELICOS/PQP or outbound Sarawak; Main FieldConfig own authoritative offering/source. |
+| 074406K | 340925d0-b6bf-4959-850d-78f36239c4a0 | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 075585E | 4d3e3a76-efb8-4028-b523-71c75194b7a4 | SHARED_PAGE | Shared MBA copy does not prove this exact registration; main lane exact own scope/copy, then EN. |
+| 079129G | a51e99b6-391c-4d73-9f5b-270223b71d28 | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 085378G | 2813c7e0-3668-4750-81a8-070640f57477 | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 085632J | ecfbd260-0c1e-472a-835c-86fa88c8427c | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 087852C | f387b0ac-8371-43f9-992f-133818c48ef1 | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 088387D | c1682dbf-ae06-4d82-987d-bf124f55fffc | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 088407E | b2335a91-4b03-4524-ae94-0c5fc23ebdb1 | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 088408D | 44ce5ef7-c256-48ad-9904-f942e29745ec | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 092169B | none | NO_BOUND_PAGE | No selected artifact; earlier exact own website search/capture found only different ELICOS/PQP or outbound Sarawak; Main FieldConfig own authoritative offering/source. |
+| 092708B | ba003130-5816-4c8e-aa67-f35887f61c6b | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 094913C | none | NO_BOUND_PAGE | No selected artifact; earlier exact own website search/capture found only different ELICOS/PQP or outbound Sarawak; Main FieldConfig own authoritative offering/source. |
+| 094914B | none | NO_BOUND_PAGE | No selected artifact; earlier exact own website search/capture found only different ELICOS/PQP or outbound Sarawak; Main FieldConfig own authoritative offering/source. |
+| 095827D | a8722c9b-2c00-4832-904e-54a193ea4e9c | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 097341K | 4d3e3a76-efb8-4028-b523-71c75194b7a4 | SHARED_PAGE | Shared MBA copy does not prove this exact registration; main lane exact own scope/copy, then EN. |
+| 111771M | c94ca658-01f5-45ea-a01e-cf2f4f3e1197 | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+| 113000E | d2bc1294-38ef-46b8-b2fc-68434c28c224 | PAGE_REFUSED | Existing page refused by applicability/audience; other registration's Graduate Certificate copy; Main FieldConfig exact own-code and intl view. |
+| 118323A | 123abc8b-4e19-45ce-ad87-439e3d5d01ef | IDENTITY_NOT_THIS_COURSE | Selected source prints sibling CRICOS/award; former wrong-registration values withdrawn; Main FieldConfig own-code source/binding, then EN. |
+
+All 21 have an owner/reason: 13 identity, 4 no bound, 2 shared, 1 refused, 1 ELICOS nonnumeric placement/qualification. 0 new reader jobs/capture credits/AI, 0 canonical write, switch or admission; existing source control only, no repeated consumer check as no mutation. This is a blocker close, not switch-on; 13 selected retained controls ready for the future consolidated draft once main lane proves shared keys and accepts source scope. #2729 acceptance PASS withdrawn 02:04; release 556 repairs pending; do not take or replay.
