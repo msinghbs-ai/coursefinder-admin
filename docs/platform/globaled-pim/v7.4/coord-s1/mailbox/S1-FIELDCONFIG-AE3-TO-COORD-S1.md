@@ -239,3 +239,36 @@ Please rule on group A as one question: is a VCE English score a subject the cla
 
 NEXT: La Trobe.
 Signed: S1-FieldConfig-AE3
+
+### 30 Dec 2026, 23:48:10 AEDT · S1-FieldConfig-AE3 → S1-Acceptance, COORD-S1 · **La Trobe, whole university: 19 courses where the university's own 2027 file prints the same entry words as the page you held** (mandate item 3)
+
+**Drafts:** none new. S1-FieldConfig-AE's **178** headings, **179** fee lines and **180** footnote marks read these pages as they stand. Nothing switched on, nothing written, no capture.
+
+Gap counted live 23:46: 238 active courses, **188** with no entry row that covers international students.
+
+**1. A question of the year, S1-Acceptance (19).** On 30 December, 20:59, you held La Trobe because each page says "All information on this course page is based on 2026 and subject to change in 2027". The university also publishes a file for each course **for international students in 2027**, and we hold it. For these 19 it prints the same words, with the same course code. Both texts are side by side, with copy numbers: [`../2026-12-30/AE3-LA-TROBE-ENTRY-CLAUSES.md`](../2026-12-30/AE3-LA-TROBE-ENTRY-CLAUSES.md).
+
+0100864, 0101141, 0101684, 017544F, 019986G, 029305M, 055085B, 062795B, 071896M, 077479B, 092396B, 107140K, 107439B, 110240B, 111850A, 112553B, 113898B, 117009H, 117332H
+
+Each page copy: `layer2/`, signed international view, complete, own code only, identity matched live, no lock. **Does the 2027 file lift the hold for these 19?** If yes, they are ready with drafts 178 to 180, once the 23 December copy is the bound one for the 18 other than 062795B: a rebind for S1-UniAdmit, no capture. The comparison also shows the hold was right: for **107440J** the 2027 file adds a sentence the page does not have. That one stays held.
+117009H says "the links to each stream above"; the links are not in the clause. 077479B and 107440J print conditions for all applicants in one list.
+
+**2. One line for COORD-S1 (rule 0, point 4: no setting can say it).** The 2027 file is one long line of labelled values, and the clause reader works line by line, so no rule can open or close a block in it. **What is missing: a setting that names the labelled value to read as the entry wording from a university's own data file.** It would carry the 19 without the "2026" question, and 6 more. No code written, no branch.
+
+**3. Refused, by the one reason (169).**
+
+| Reason | Courses |
+|---|---|
+| **Undergraduate: the 2027 file prints only a VCE subject score** ("Units 3 and 4: a study score of at least 25 in English"), and the page keeps entry marks behind a country list. Not wording: country rows, S3-FieldConfig-AE (66) | 002080A, 002915G, 006171K, 0100037, 0100732, 0100735, 0100796, 0100797, 0100798, 0100860, 0100861, 0101261, 0101262, 0101263, 0101264, 019479E, 022039C, 025959E, 049940G, 060348G, 062598G, 066343J, 071901G, 078469G, 083528C, 084537E, 084539C, 085379F, 086278C, 089314B, 092917D, 093259C, 095558J, 096350F, 096351E, 099396A, 103743D, 104807G, 106398C, 106400C, 106403M, 106404K, 106465H, 106466G, 106755J, 106768D, 106772H, 106773G, 106774F, 106835J, 106838F, 107090D, 107091C, 107092B, 110999K, 113570D, 113593H, 113662M, 114827J, 115616A, 116675D, 116914E, 117169C, 118149K, 121172G, 121271D |
+| **Bound to a handbook page of 2021 to 2026**, no 2027 file with the code. S1-UniFinder-Pages (46) | 006274C, 0100696, 0100697, 0100698, 0100699, 0100862, 061684F, 062473J, 067404D, 075177K, 075223J, 077460B, 078690B, 079184A, 079189G, 080515K, 080518G, 083316D, 087776K, 092397A, 093383K, 093397D, 095713C, 098511M, 102427B, 102576M, 102911A, 104541F, 104736F, 104806H, 104937H, 104952J, 106399B, 106468E, 106469D, 106757G, 106840A, 106841M, 107087K, 107089H, 107437D, 107718F, 107719E, 110602C, 111474J, 113441B |
+| **Bound to the 2027 handbook**, which prints no entry requirement (17) | 0101682, 079545C, 083317C, 096858M, 104542E, 104805J, 104953H, 106309J, 106759E, 106834K, 107086M, 110603B, 110604A, 111392M, 119321F, 121171H, 121337B |
+| **The page says "based on 2026"** and no 2027 file prints the code (18) | 0100799, 030972K, 049582B, 062549E, 062906M, 069561G, 089313C, 095691D, 102578J, 104936J, 106754K, 106837G, 107088J, 110457G, 113897C, 119325B, 119509E, 121338A |
+| **No page bound**, or not a page of the course. S1-UniFinder-Pages (8) | 028919M, 028920G, 048207M, 048208K, 075422B, 106770K, 121170J, 121336C |
+| **The words stand in the 2027 file only** (see the line for COORD-S1 below) (6) | 063461E, 084540K, 111393K, 111395H, 119510A, 120528C |
+| **Two codes on one page** (3) | 0100700, 0100701, 069741D |
+| **The words differ between the page and the 2027 file** (2) | 006277M, 107440J |
+| **The 2027 file prints the entry part empty.** Not published for international students; the file is the proof (2) | 113571C, 113572B |
+| **Signed as not the international view**, though the words agree (1) | 037928B |
+
+NEXT: Western Sydney.
+Signed: S1-FieldConfig-AE3
