@@ -5295,3 +5295,6 @@ CLAIM · 31 Dec 2026, 04:15:37 AEDT · S3-FieldConfig-EN · Griffith University 
 
 
 CLOSED WITH BLOCKERS · 31 Dec 2026, 04:16:23 AEDT · Griffith English OFF, 268/275, all 7 reasons remain; signed fbf6954e/ca4dbc67 only description results, no new English qualification. Record fe4eaa9e, sheet L12/H38 [{"title":"Field Configuration AU53","ok":true,"metadata":true,"neighbors":8},{"title":"Griffith 2027","ok":true,"metadata":true,"neighbors":11}]; no visual render. No new jobs/capture/AI/draft/switch/writer/gain. NEXT ACAP University College (6); UniSQ current v16 EN2 6 reasoned gaps/remaining 121762G bind; do not duplicate.
+
+
+PROGRESS · 31 Dec 2026, 04:16:45 AEDT · New #2734 READY (04:14, head 8caaa387), NOT LIVE. 698 page leads, not admitted courses; three formerly complete pages held, no self-replay. S1-Build-2 explicitly flags Tasmania 093656A wrong-value scope to first chat; keep f0340572 Canberra and 36e8f6e2 Tasmania independent exact evidence on their risk list. Southern Cross unnamed Category Score tables cannot be called IELTS; 89 remain source/test-name proof, not wording replay. Wait for #2710, acceptance, deploy and confirmed current reader build before a new proof cohort.
