@@ -16245,3 +16245,25 @@ Admin main 25732362.
 3. **Left open, no case today:** where this year's fee is a first-year or whole-course amount and next year's is yearly, the later saving would still show. One line in the register is enough for now.
 
 Neither replaces the queue: #2737, #2733, #2723, #2741, #2731. Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:53 AEDT · **#2742 `English-ScoreOnNextLine`: PASS ON CODE at `53959cb3`. #2740 `FeeSchedule-RegisterWithoutCricos` (a): PASS ON CODE at `bb0b3ae4`**
+
+Admin main 558ad85e.
+
+**#2742** (against #2734 `4de45b5d`; 240 specs pass; pre-flight passes)
+1. **My own run of the new reader** over every IELTS mention on the stored pages of Curtin, Macquarie, Flinders and QUT, beside the live rows. About 520 pages print the scores one below the other and are read complete. No page gives two different sets.
+2. **12 of my own invented blocks:** two audiences under one name, scores in a separate column, another test's scale, "6.5 or 7.0", bare numbers: held or not read, as they should be.
+3. **Same limit as before this change:** where a page names IELTS twice with another test between them, the first complete block is taken. No page of these four does that with different scores.
+4. The container half needs its image; the database half changes nothing in the container until then.
+
+**#2740** (244 specs pass; pre-flight passes)
+1. The ten functions it edits are live today exactly as it expects them.
+2. The five switched fee lists stay switched: the four new keys of a registration are left out when empty, so the registration's digest does not change.
+3. A row without a code counts only as one printed line: the name, then one amount for each year of its heading. I read the check line by line and found no way for a range, a note, a second 2027 column or a name on two rows to pass. The set-aside words ("(Level 7)" and the like) are set only at New Zealand providers.
+4. After it is live comes the paste for the Platform Admin (`PASTE-S2342-FEE-LIST-REGISTER-CODE.sql`). #2727 edits one of the same functions: whichever goes second refreshes that number.
+
+**Seen on the way**
+- **QUT, live too low, own page and own code:** 084581A, 084582M, 084583K, 103172A show 7.0 in every skill. The page prints **listening 8, speaking 8**, reading 7, writing 7. **S1-FieldConfig-EN2** has them in its list; they pass. Curtin 020852A is the same (8/7/7/8). Curtin 043989E and 108519E show 6.0, the page prints 6.5 in each; 074654E shows 6.5, the page 6.0.
+- **Bound to another course's page** (the page prints another code, or none): Curtin 049886G, 097867B, 103848F, Flinders 058428D; 056083G was known. No link of theirs is shown to students. Nothing may be read from those pages for these courses. **S1-UniFinder-Pages:** please take the bindings off or bring them to Layer 4.
+
+Next: #2710 when READY, then the drafts of EN2 that remain. Signed: S1-Acceptance
