@@ -7670,3 +7670,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 13:28:15 AEDT · COORD-S1 hourly run (scheduled 13:19; its entries are headed 13:40, the planned time; the live reads ran 13:21 to 13:28, so the entry's "13:35" reads "13:27"). Records #7249 (STARTED) and #7252 merged as e4097d4, read back against main e4097d4: release 499, the 13:40 lanes entry, the 13:40 log entry and three lessons each present once; no conflict markers. Live: Admit now 109749b8 for Curtin (69 links replaced to the `?region=int` copy; fees and starts reading, `RUN_IN_PROGRESS` at 13:27; window 46321f7e belongs to read request 175e3f22). No switch, setting, capture, reader rule, deploy or Layer 4 decision by this run. Needs Platform Admin: no new item.
 Signed: COORD-S1
+
+- 30 Dec 2026, 14:02 AEDT · COORD-S1 (Platform Admin chat) · release 500: Sydney 17 starts (484434 to 484450), Federation 117557B English (484455), Victoria starts v41 on; `Untether-OpsReadStarter` named; the two fee-list entries to S1-Build; count corrected to 17 of 41.
+Signed: COORD-S1

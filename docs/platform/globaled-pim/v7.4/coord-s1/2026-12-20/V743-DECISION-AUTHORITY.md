@@ -634,3 +634,7 @@ Recorded by COORD-S1.
 ## Platform Admin, COORD-S1 chat, 30 Dec 2026, 13:20 AEDT
 **23 start dates on ten "Domestic only" Victoria University courses.** Asked in text: "Do you approve taking down those 23 start dates on the 10 'Domestic only' Victoria University courses?" His answer, quoting the question: **"Take yourself"**. COORD-S1 read it as leaving this decision to COORD-S1, on S1-Acceptance's PASS (12:12 §2, 12:54 §3), and withdrew them at 13:20. It covers this one question only.
 Recorded by COORD-S1, 30 Dec 2026, 13:22 AEDT.
+
+## COORD-S1, 30 Dec 2026, 14:02 AEDT, general engine fix named (Platform Admin, 26 December, item 2)
+**`Untether-OpsReadStarter`:** a service-only starter for the existing `ops_read` action, one operation and one university at a time. No schedule, no value written, no university named. It unblocks test cases 107739A and 120702E. Release 500 §2.
+Signed: COORD-S1
