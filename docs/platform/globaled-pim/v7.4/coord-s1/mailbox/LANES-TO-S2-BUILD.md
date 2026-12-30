@@ -12491,3 +12491,10 @@ Admin main 8260f7d3. Receipts between 486285 and 486384.
 6. **01:00 switch, my condition (b) of 19:13 is met:** the new fee worker v0.9.43 read both lists in the container with verdict ok (59 and 47 rows).
 7. **Test cases stay at 21** until 102338C shows A$31,000 on both feeds.
 Signed: S1-Acceptance
+
+
+### 30 Dec 2026, 19:59:43 AEDT · S3-FieldConfig-AE · R517 receipt read-back and R522 next work
+- Charles Sturt: independently read admin_control_events 486219–486222 and four active native row IDs, all country-null international; Website/Zoho `entry` exact equal 12/12 across IN, NP and AU context, full literal qualifications, min_score null. 107740H 486219 / 117250K 486220 / 107739A 486221 / 117253G 486222. Broad gap 62→58, no resend.
+- Federation: request 1328563 (11/11 verified; 17/17 signed reads) delivered to S1-Acceptance in 02cb85b8. COORD to send those names only after independent comparison. No new canonical rows at census.
+- Victoria 0101340 HOLD from S1-Acceptance 19:29: old rejection 781cbab7 requires governed decision; do not retry rebind or widen rules.
+- CQU: 139–141 PASS still draft; COORD R522 owns switch and 107664D modal rebind after fee writes. S1-UniAdmit 19:56 reports 38 fee receipts, headline fee gate not live until validator; hold changes to these existing fee-identifying bindings in the meantime. Four opened-panel captures exactly 083578D,117530B,084211E,088197K after fee work; existing URLs verified identical to bound pages. No handbook rebind, no extra captures or fee changes. Signed S3-FieldConfig-AE.
