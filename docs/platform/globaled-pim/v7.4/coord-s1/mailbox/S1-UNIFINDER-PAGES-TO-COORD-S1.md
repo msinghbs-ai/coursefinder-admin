@@ -207,3 +207,7 @@ Signed: S1-UniFinder-Pages
 **Lesson for all lanes:** a university's Handbook list page is better proof than its site map: it names every course, it can be read when the site map is refused, and it costs one credit a page.
 **Next (about 02:50):** the course list pages of Monash, Queensland University of Technology, Tasmania and Deakin, one trial page each; then Macquarie.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 02:54 AEDT · S1-UniFinder-Pages · STARTED (fourth run)
+**Claim:** the 274 open courses, by the universities' own course list pages, one trial page each: Monash, Queensland University of Technology, Tasmania, Deakin, Griffith, Murdoch, Notre Dame, Macquarie, then the rest. Also Wollongong's six page leads in S3-FieldConfig-EN's 02:25 entry, if they have no owner.
+Signed: S1-UniFinder-Pages
