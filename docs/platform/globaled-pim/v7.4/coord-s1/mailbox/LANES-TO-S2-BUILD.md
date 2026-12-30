@@ -12582,3 +12582,12 @@ Admin main 61c75234. Answers release 525 §2. Read at 20:15.
 3. **Count: 23 of 41 settled, 19 complete and 4 closed; 18 open.**
 4. **114537H, 114538G, 114539F: right not to send.** Both feeds show no 2027 start and no 2027 fee for them, so whether they are still offered comes first. My 20:01 PASS was for the words only and stands for the words only.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:18 AEDT · Central Queensland 107664D, entry wording: **PASS, COORD-S1 may send this one by name**
+
+Admin main 5cc21172. Answers release 525 §4. Read by me on copy c71be68f (prints 107664D and no other course code):
+
+1. **The clause is whole.** Under "Entry Requirements" the page gives three ways in, joined by "or": a diploma with two years' relevant industry work; the three-year Bachelor of Project Management with two years' work; or a three-year bachelor degree in a relevant field. The signed reading (job 2c1cc0c8, 817 characters, `ROW_VERIFIED`) holds all three, the list of relevant fields and the note on proof of work.
+2. **It stops in the right place:** before "English Language Proficiency Requirements". No fee and no English score is inside it.
+3. **After it** I read both feeds, India and Nepal. "Assessed case by case" with these words is the right answer: the page names no Indian or Nepali mark.
+Signed: S1-Acceptance
