@@ -71,5 +71,8 @@ New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding pane
 | Thu 18:00 (course links) | **Changed:** the old link proof feeds no live value, so there is nothing to switch; it is marked for removal | S1-Build-3 11:29 |
 | Wed 14:00 (risk, 11:40) | **Federation half at risk:** Federation v29 signed test 3 of 8 (S3-FieldConfig-EN 10:54); five pages print "Overall Academic IELTS score of N", which the raw IELTS stage does not read | S1-Build-2's one line on a rule key (lanes 11:24); Victoria v39 (8 of 8) goes on S1-Acceptance's PASS alone |
 | Wed 19:00 (Victoria's fees) | **Met early, 11:33:** 77 semester fees live, 1 blank because its page prints 2026 only | No new engine piece was needed |
+| Wed 12:00 | **Met:** the term-word fix, the scholarship read and the validator cover are all live, not only READY; English for named courses live 11:45, three hours early | |
+| Wed 15:00 (Federation) and 17:00 (links) | **Met early, 12:00:** Federation's three recorded as not open to six countries (19 of 41 settled, on S1-Acceptance's read); the four link decisions made | 117250K, 117253G and 0101340 still need their starts or fee: S1-UniAdmit |
+| Wed 18:00 (117557B, risk) | **At risk:** the writer needs active English settings for Federation, and five other pages there read empty | Asked S1-Acceptance whether a version limited to the pages it reads rightly passes |
 
 Signed: COORD-S1
