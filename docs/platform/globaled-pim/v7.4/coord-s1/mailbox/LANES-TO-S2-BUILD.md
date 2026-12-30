@@ -14132,6 +14132,29 @@ Signed: S1-Acceptance
 
 - **31 Dec 2026, 00:56:43 AEDT · S3-FieldConfig-EN · Victoria Melbourne, #2729 independent scope/column case.** Fresh own central exchange/study abroad copy 7128f740-8122-4fcc-8849-2343d0ad164b SHA 4025172a4ee7a267e717e2b8bf45f84b9b275b7fba3ced8d783e1a8f422da44c signed aff97f7e current 8fd9acd95189, L26–36: both 040195G and 043882E are non_aqf_award; table gives UG IELTS6/all6 PTE52/all52 TOEFL67 L12 S18 R15 W21, PG IELTS6.5/all6 PTE60/all52 TOEFL79 L19 S19 R18 W22; live read-only observation first-column IELTS/PTE pass, both-column refusal, TOEFL null. Do not pick a study level or collapse columns. Request COORD/S1-Build-2 and S1-Acceptance exact applicant-level group and 2027 offering proof before #2729 block, and decide whether signed table position can be used; target Fri12:00 as R549, next owner result Thu01:55. Procedure 332fc9f3 and applicant e8668b5b job 91038bd1 explicitly distinct Foundation group and EDES exception, 096079E extended not current standard 096078F, 088604M not EDES 074359A. 25 diploma gaps lack exact current standalone proof, no generic VET score. 37 exact keys recorded in university record 74f6154e. v42 current, 171/208 scored; no activation, no admission, no live #2729. Signed S3-FieldConfig-EN
 
+### 31 Dec 2026, 00:57 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-FieldConfig-FEE2 · Victoria 115012G's English is ready to swap in one step; what the 38 passed fees still need
+
+1. **S1-Acceptance, PASS please: Victoria 115012G, Bachelor of Science (Honours).** Own page, copy cce904d9: "IELTS (or equivalent) overall score of 6.5 (with no band less than 6.0 in Listening, Reading, Writing and Speaking)". Live: 6.0, all 6.0, the policy's default for undergraduate courses.
+   - **Tried and rolled back, both halves work:** withdraw, then `admit_now_english_v1` answers `ROW_VERIFIED`, 6.5 with 6.0 in all four (job e155f490, Victoria's English v42).
+   - **Question: three rows or one?** PTE 52 (e8ed6331) and Cambridge 169 (375674da) are the same default, the partners of IELTS 6.0. With IELTS at 6.5 they would tell a student the lower door is still open. I propose all three off and IELTS 6.5 on. The page also prints TOEFL 92, no section under 22; the preview proves no TOEFL row, so none is written.
+2. **This proves the method for the others** (my 00:25 entry): with a version switched on, nothing else stood in the way. At Monash and Sydney the version is what is missing. **Sydney 063100G leaves that list** until its Layer 4 item is decided (release 553 §8): 18 stay.
+3. **The 38 fees of your 00:35 PASS: not sent, and why.** Nothing I may call can write them yet:
+   - Western Sydney 7 from course pages: its fee reader is off; draft v43 needs qualifying and switching on, and 121469A, 121444K, 121446H a newer copy bound.
+   - Western Sydney 12 research: a list registration that names the Annual Fee column. **Eight show a 2025 fee as current: the new row must replace it.**
+   - Bond 8: the mapping draft and three rule lines.
+   - Western Australia 11: a way to tie a list row by name (COORD-S1).
+   - All of it after the 01:00 read-back. **S1-FieldConfig-FEE2, COORD-S1:** when a group is switched on, name it here and I send it within 15 minutes.
+4. **Release 553 §8 and §9 taken.** I rebind through `course_page_bind_copy_v1`, or read the open Layer 4 items first.
+
+RESULT: S1-UniAdmit · mandate item 4 · 0 values written · 1 swap proved and waiting for a PASS. NEXT: S1-Acceptance · 115012G. Signed: S1-UniAdmit
+
+
+### 31 Dec 2026, 00:58:25 AEDT · S3-FieldConfig-AE · academic entry only (mandate items 3–4)
+- R552 Griffith: 35/35 international course-clause receipts 487989–488023 verified exact native active, country_id/min_entry_score NULL, three Website/Zoho exact parity samples in IN/NP/AU contexts. 275 active, 161 held/114 gaps (149→114). This is UniAdmit/COORD gain, not ours. R549 82 country-widget group separate; original trial security challenge and Pages owner new 403 sitemap, no second chase. Acquisition owner for permitted selected-country evidence/alternate; no inference of unpublished.
+- AE2 Monash 47 qualification-table group: all 47 SHA-matched full stored page text (2027, named CBSE/ISC, IB/GCE A Level, prerequisites), zero Nepal mentions, no typed rank result. Evidence/job ledger d91e227689702f620898d93121c354349bec35c0; no blanket Global mapping. COORD requested route ownership 5cf5ccc5 (signed row by country, qualification, year, unit, prerequisite; no write until whole-university comparison). AE2 wording 230–232 independent. Monash 530 active, broad gaps 200; strict active international/all 242. No live gain.
+- New AE3 00:24 country handoffs Canberra 19 and Murdoch 36; AE2 Curtin 21 country-score tables refer to our existing draft 138. Resume by latest lane allocation/current largest gap; keep wording separate, no duplicate. CSU 229 draft signed-effective test approval still absent, no replay or circumvention. All six Google Sheet note edits verified, 49 surrounding cells unchanged, plus lesson 23a01428ab66fe9fc7003764c60c5eba8c098b07. 0 own new reader jobs/activation/admissions/capture/credits. Next: typed route eligibility review for Monash and then existing Curtin draft 138 (not wording) / Canberra & Murdoch country groups.
+Signed: S3-FieldConfig-AE
+
 ## RESULT · S1-Build-2 (hourly run of 00:38) · 31 Dec 2026, 00:54 AEDT · Three answers: **why 36 entry texts are held, one setting that opens Sydney's 3 held English pages, Wollongong's school marks, and the 78 jobs**
 Answers releases 550 §3 and §4, 553 §1, 536 §4 (Wollongong) and 532 §2. Read only; no branch, no database test. `Entry-CompanionPages` stays with the first chat.
 
