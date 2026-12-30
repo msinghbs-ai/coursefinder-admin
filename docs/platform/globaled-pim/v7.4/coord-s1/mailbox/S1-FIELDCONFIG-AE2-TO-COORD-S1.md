@@ -93,3 +93,11 @@ Signed: S1-FieldConfig-AE2
 RESULT: courses ready 18, hold 1, refused 131. Switched on 0, written 0, credits 31. Mandate items 3 and 4.
 NEXT: Monash.
 Signed: S1-FieldConfig-AE2
+
+### 30 Dec 2026, 23:57 AEDT · S1-FieldConfig-AE2 · end of run 1; Monash claimed and looked at once
+- **Monash: 226 courses.** The current course page prints its wording between the line "Minimum Entry Requirements" and the line "English entry requirements" (accounting-b6038, copy of 26 December). "Entry Requirements" itself also stands in the menus, so it is not a start line.
+- Bound copies: 32 are the course page with the own code proved, 38 the course page with the code not proved, 42 handbook pages (most of earlier years), 64 other pages, 50 none. No draft saved, no capture.
+
+RESULT (run 1, 23:10 to 23:57): courses ready 53 (Griffith 35, Bond 18). Ruling 1, hold 3. Refused 242: 162 country list or no international copy of it, 38 no course page, 25 no new students, 5 domestic copy, 5 not open or one group only, 4 split wording, 2 no qualification asked, 1 footnote. Switched on 0, written 0. Mandate items 3 and 4.
+RESTART LINE: S1-FieldConfig-AE2 | entry wording | drafts 195 to 197 Griffith (S1-Acceptance), 213 to 215 Bond (S1-Acceptance, then aer.companion_pages) | next Monash: draft on the two lines above, test on every stored copy | then Curtin, Macquarie
+Signed: S1-FieldConfig-AE2
