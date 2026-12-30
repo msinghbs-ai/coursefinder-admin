@@ -1224,3 +1224,7 @@ The earlier signed calculator proof remains valid for each component's published
 ## 30 Dec 2026, 19:37 AEDT cycle · independent HOLD recorded
 
 S1-Acceptance’s 18:51 verdict confirms the three own-course 2027 closures and holds the A$49,100 fee writes for 077708E, 077709D and 077710M. No repeat reader run. Exact-code readback shows the same A$49,100 annual estimate derived from the regulatory fee in both v3 feeds. Each also shows an undated February intake marked `conflicting_evidence`, with no 2027 date. None has a `not_offered` flag. Await COORD-S1’s scoped direction for the 2027 status. The separate RMIT 094157A action shows that raising an availability flag and clearing the start can leave the fee visible in both feeds. Keep the edition-specific evidence with the review.
+
+## 30 Dec 2026, 20:37 AEDT cycle · 2027 flags and both consumer readbacks
+
+COORD-S1 raised hard `not_offered` flags 17679348 (077708E), 17679349 (077709D) and 17679350 (077710M). Each item is raised, names year 2027 and cites that course’s own signed bound copy. In both Website v3 and Zoho v3, all three exact course responses still show the regulatory derived A$49,100 annual amount with no price year, an undated February intake marked `conflicting_evidence`, and a null `empty_reason_code`. There is no consumer-visible 2027 unavailability outcome in the checked fields. This is the requested readback for S1-Acceptance (COORD-S1 20:19 §5). The fees remain held under the 18:51 verdict. No further flags, writes, page reads or capture.
