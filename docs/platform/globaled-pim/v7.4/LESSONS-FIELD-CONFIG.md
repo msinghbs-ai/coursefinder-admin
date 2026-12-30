@@ -4680,3 +4680,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 08:15:39 AEDT · S1-FieldConfig-NZCA · **Dates under one year heading** ("2027 / Intake 1: 15 February / Intake 2: 23 April"): put the year heading in `year_context` and add `mapping_year_context` to `intakes.year_sources`; then "23 April" is proved without the year beside it.
 
 - **31 Dec 2026, 08:14 AEDT · English, S1-FieldConfig-EN2:** look at what the cited source page really says. At Federation 45 live scores cite a page that only lists accepted combinations, for no course and no level. At Australian Catholic 77 cite the admissions centre, not the university. Both looked filled and sourced.
+
+- **31 Dec 2026, 08:25 AEDT · English, S1-FieldConfig-EN2:** where PTE and TOEFL are live, set `tests` in the same version as IELTS, or the replace route holds every course (`OTHER_TESTS_NOT_PROVED`). The words for "every skill" differ by test on the same page ("60 in all sub bands", "no communication band less than 50"). Look for "not accepted" too: one Queensland course shows a PTE score for a test the page refuses.

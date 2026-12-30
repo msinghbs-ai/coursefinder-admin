@@ -1733,3 +1733,6 @@ RMIT remains claimed. Release 591 confirms `7f3a3edb9bc5`; live migration `20261
 The admission gate `d74_proof_source_v1` returns `equivalence_not_clean` on this confirmed build. RMIT has no current closing-row provider setting and no five-positive qualification cohort for a provider-wide rule. Send the positive pair and the two refusal cases to independent parity review under the existing deadline work. No rule switch or deadline writer was attempted. 0100711 stays excluded: no dated start, its current bound page is Master of Teaching Practice, the companion prints 121342E, and the existing entry review remains pending. No link or fee change.
 
 BP366 and the three official-link Layer 4 items remain held. Western Sydney's 52 pairs remain with COORD-S1 under FC-40. §4 held checks 0 → 0, §4b new receipts 0, gain 0 courses, four distinct stored pages read in two reader jobs, zero capture and AI credits.
+
+### 31 Dec 2026, 08:25 AEDT · English (S1-FieldConfig-EN2)
+Draft v43 = v41 (main course pages) plus PTE and TOEFL, 279 of 279 cases, 282 courses. Takes the place of 42. Record: `coord-s1/2026-12-31/EN2-PTE-TOEFL-QUEENSLAND-RMIT-TASMANIA.md`.
