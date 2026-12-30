@@ -31,13 +31,13 @@ Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned wit
 ## Thursday 31 December
 | By | Live | Lane | Settled |
 |---|---|---|---|
-| 01:00 | Fees family switched | S1-Build | 38 |
-| 04:00 | English family switched | S1-Build | 38 |
-| 07:00 | Entry score family switched | S1-Build | 38 |
+| 01:00 | Fees family switched: the lists read and equal on the second image (5 now, plus reviews that match; release 488 §5) | S1-Build | 38 |
+| 04:00 | ~~English family switched~~ (nothing live to switch, 437 §2). Now: PTE, TOEFL iBT and OET read in the container; needs the name `Reader-EnglishOtherTestsInContainer`; date follows the image after the second (488 §6) | S1-Build-2, S1-Build | 38 |
+| 07:00 | Entry scores: the second table-reader copy in `coverage-sweep` proved uncalled and marked retiring (488 §6) | S1-Build-2, S1-Acceptance | 38 |
 | 09:00 | Federation 085622M; Charles Sturt 010599C start | S1-UniAdmit | 40 |
 | 12:00 | Charles Sturt 107952G; every one of the 41 read back | S1-Acceptance | 41 |
 | 15:00 | Start dates family switched; blind set-up test done | S1-Build, S1-Acceptance | 41 |
-| 18:00 | Course links family switched | S1-Build | 41 |
+| 18:00 | Course links family switched (rehearsal S1-Build-3, 488 §8) | S1-Build-3, S1-Build | 41 |
 | 21:00 | Both coverage screens READY; Notre Dame's fee list answered | S1-Build-UI, S1-Build-3 | 41 |
 | 24:00 | Closing dates family rehearsed | S1-Build-2 | 41 |
 
@@ -46,16 +46,16 @@ Platform Admin, 30 Dec 2026, 09:29: "Agreed and proceed. To keep you aligned wit
 |---|---|---|
 | Fri 09:00 | Closing dates switched | S1-Build |
 | Fri 12:00 | The website waits for the final check | S1-Build |
-| Fri 18:00 | Folding entry tables: the 1,290 rows sorted and read | S1-Build-3, S1-Acceptance |
+| Fri 18:00 | ~~Folding entry tables: the 1,290 rows sorted and read~~ Done: sorted 29 Dec 20:20; nothing live to replace (438 §1, 488 §7) | S1-Build-3, S1-Acceptance |
 | Fri 22:00 | Admin shows only the nine modules; both coverage screens live | S1-Build, S1-Build-UI |
-| Sat 12:00 | Folding entry tables switched | S1-Build |
+| Sat 12:00 | ~~Folding entry tables switched~~ Nothing to switch (438 §1, 488 §7) | S1-Build |
 | **Sat 18:00** | **Every module run end to end, one course per state. Working delivery** | All |
 | Sun 18:00 | Two unattended cycles finished | S1-Build |
 | Mon 12:00 | Sign-off tests 1, 2, 3 and 5 decided | S1-Acceptance |
-| Sat 16 January | Old parts removed, 14 days after the last switch; test 4 | COORD-S1 prepares; the removal needs the Platform Admin's yes |
+| Sat 16 January | Old parts removed, 14 days after the last switch; test 4. The old fee reader stays while any fee list is still read by it (488 §5) | COORD-S1 prepares; the removal needs the Platform Admin's yes |
 
 ## What is not promised
-New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its heading, a reading by position is needed); a value no university prints.
+New Zealand's and Canada's data; Edith Cowan's 88 entry scores from folding panels (a new reading, 488 §7); Notre Dame's 46 fees (the list repeats its heading, a reading by position is needed); a value no university prints.
 
 ## Kept against the plan
 | Hour | Result | Cause and what follows |
@@ -64,5 +64,8 @@ New Zealand's and Canada's data; Notre Dame's 46 fees (the list repeats its head
 | Wed 11:00 | Met early: batch of four live 09:43; second reader build READY 09:42 | |
 | Wed 10:00 (corrected 10:35) | **Half met:** the pull requests were sorted at 09:50 (S1-Build SORT line: 16 closed, the rest in three lists); the reader build confirm is still late | Canary group 2 is running in S1-Build's 10:17 run. The confirm is still first; due by 11:00 |
 | Wed 13:00 (risk, 10:35) | **At risk, up to one hour:** #2691's own-code tie (s2288) reads page text in the database and is held (release 484 §2) | S1-Build-3 moves it into the container by 12:30, or it is taken out so the other three parts merge on time. If 13:00 slips, Central Queensland's 20:00 and 21:00 lines slip with it |
+| Wed 12:00 and 13:00 (11:30) | **Two parts met early:** batch D LIVE 11:14 (Deployed UAT passed 11:17): Western Australia's term-word fix (#2703, so 13:00's "term-word fix live" too) and the validator over the entry writers (#2696), with #2701. #2691 READY 10:53 at 230770 | Scholarship read (#2608) not yet live; #2702 missed batch D and goes before the 13:00 image (488 §3) |
+| Wed 10:00 follow-on (11:30) | **Gap after the confirm:** fees and starts ran on the new reader at 1 of 66 universities until the re-reads (11:12) and carry-forward (from 11:17); 8 and 13 at 11:24 | D74-ConfirmSubmitsRequalifyReads not live; after the second confirm COORD-S1 runs both steps; 14:00 is met only when the module plan is back (488 §2) |
+| Wed 14:00 (risk, 11:30) | **Federation half at risk:** Federation v29 3/8 (raw IELTS form, 488 §9) | Victoria v39 8/8 goes on S1-Acceptance's PASS alone |
 
 Signed: COORD-S1
