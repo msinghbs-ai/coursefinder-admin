@@ -11,11 +11,11 @@
   {"code": "BS", "names": ["Bahamas"]},
   {"code": "BY", "names": ["Belarus"]},
   {"code": "CF", "names": ["Central African Republic"]},
-  {"code": "CG", "names": ["(?<!Democratic )Republic of the Congo"]},
+  {"code": "CG", "names": ["(?<!Democratic )Republic of the Congo", "(?<!Democratic )Republic of Congo"]},
   {"code": "CH", "names": ["Switzerland"]},
   {"code": "CR", "names": ["Costa Rica"]},
   {"code": "CU", "names": ["Cuba"]},
-  {"code": "CV", "names": ["Cabo Verde"]},
+  {"code": "CV", "names": ["Cabo Verde", "Cape Verde"]},
   {"code": "DJ", "names": ["Djibouti"]},
   {"code": "DO", "names": ["Dominican Republic"]},
   {"code": "ER", "names": ["Eritrea"]},
@@ -71,5 +71,6 @@
   {"code": "VA", "names": ["Vatican City"]},
   {"code": "XK", "names": ["Kosovo"], "outside_register": "The country register holds no code for it; XK is the code in common use"},
   {"code": "WS", "names": ["(?<!American )Samoa"], "demonyms": ["Samoan"]},
-  {"code": "KR", "names": ["South Korea", "(?<!North )(?<!People's Republic of )(?<!People’s Republic of )Korea"], "demonyms": ["Korean"]}
+  {"code": "KR", "names": ["South Korea", "(?<!North )(?<!People's Republic of )(?<!People’s Republic of )Korea"], "demonyms": ["Korean"]},
+  {"code": "CD", "names": ["Democratic Republic of the Congo", "Democratic Republic of Congo", "DR Congo", "DRC"], "demonyms": ["Congolese"]}
 ]
