@@ -6940,3 +6940,5 @@ STARTED 30 Dec 2026, 14:28:10 AEDT · restart · Check CQU and Notre Dame retain
 NEXT: Victoria 115012G named official link and 26 July start; Federation matched handbook headings still held at the shared-address guard; CQU and Notre Dame dry runs after their switch entries.
 
 RESTART LINE: Victoria / Federation / Deakin / CQU / Notre Dame | links, Victoria 2027 starts and retained 2027 fee lists | Victoria v41 active and 115012G exact international binding | 484533, e0297541, 2cd9026e/6f0a6b5f, 2e285a2e | Victoria official-link and July named admission, Federation handbook heading guard, Deakin invitation-only source, #2713 fee cutovers | verify exact consumer receipts and compare retained dry runs after Build switch
+
+STARTED 30 Dec 2026, 14:47:37 AEDT · restart · Verify fee cutover and Victoria intake decisions, then work the next permitted case.
