@@ -7035,3 +7035,5 @@ STARTED 30 Dec 2026, 18:27:10 AEDT · restart · Verify the named ACU and Melbou
 NEXT: ACU v48 writer guard with S1-Acceptance; verify Curtin 120917A rebind and the remaining Melbourne corrections. Recheck the approved fee registration route before any named apply.
 
 RESTART LINE: Australian Catholic / Curtin / Melbourne | 2027 intake duplicates, official links and description corrections | ACU v48 draft held, v44 active | e5061c37 / 918df451 / ddba47e4 (rolled back); Curtin 39840815; Melbourne 484997 | Intakes-WriterSupersede review, Curtin exact rebind PASS, Melbourne 065142D and description routes, CQU/Notre Dame register_source | rerun the same four ACU controls after the exact writer fix, then verify each new receipt on both feeds
+
+STARTED 30 Dec 2026, 18:46:19 AEDT · restart · Verify named link and intake decisions, then continue the stored identity and fee evidence work.
