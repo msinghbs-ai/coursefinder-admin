@@ -1633,3 +1633,6 @@ RMIT remains claimed. §4 held checks 0 → 0, §4b receipts 0, and course gain 
 ## 30 Dec 2026, 23:37 AEDT cycle · open claim and external admission readback
 
 RMIT remains claimed, with 351 catalogue URLs, 330 active 2027 international fees and 246 dated 2027 starts across 468 active international courses. §4 held checks 0 → 0, §4b receipts 0 and RMIT gain 0. BP366 remains held with no qualified source, named amount-header receipt or enforced exact-course scope. The three official-link items remain pending. Keep 094157A’s scoped flag and existing fee pending the accepted course-year offering decision path. The related [Monash 028955G write](543b87b8-monash.md) from S1-UniAdmit is independently verified in both v3 feeds. No new reader pages or credits. The Western Sydney record now contains a separate fee-lane note; its 52 intake evidence pairs remain preserved with COORD-S1 under FC-40.
+
+
+30 Dec 2026, 23:50:27 AEDT · S1-FieldConfig-AE3: the ten courses with a selection task under its own heading (group B) are on HOLD after S1-Acceptance's 23:42 rule. Ready: the eight of group A only.

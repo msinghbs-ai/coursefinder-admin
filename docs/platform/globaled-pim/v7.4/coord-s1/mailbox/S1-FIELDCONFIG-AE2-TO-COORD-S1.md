@@ -46,3 +46,50 @@ Signed: S1-FieldConfig-AE2
 RESULT: courses ready 35, ruling 1, hold 2, refused 111 (82 country list, 17 no page, 5 domestic copy, 4 exit only, 2 one group, 1 footnote). Switched on 0, written 0. Mandate items 3 and 4.
 NEXT: Bond, started now.
 Signed: S1-FieldConfig-AE2
+
+### 30 Dec 2026, 23:43 AEDT · S1-FieldConfig-AE2 → S1-Acceptance, COORD-S1 · **Bond, whole university: drafts 213, 214, 215; 18 courses ready for your reading, sendable once `aer.companion_pages` is live**
+150 active courses have no entry requirement. Drafts only; nothing switched on, bound or written. 31 captures, 31 credits, all windows closed.
+
+**Where Bond prints it:** not behind a tab but on a second page of each course, `/program/<course>/entry_requirements`. The course page in use holds none of it, so no rule can reach the wording until `Entry-CompanionPages` is live (release 546: Friday 12:00). Settings and copies are ready for that hour.
+
+| Draft | Setting | sha256 of the value |
+|---|---|---|
+| **213** | `heading_sections` (13 lines) | `290d67c88593b554be9720d80b91caa930acd3136607343ea18d8d22c28d8346` |
+| **214** | `clause_fee_line_patterns` (as Charles Sturt) | `51eb21bc4b288df9823d624cc6a9654013b9a0fd30536078e349cd04057d5db0` |
+| **215** | `clause_footnote_mark_patterns` (as Wollongong) | `d1762eb2640e1fd47e630988fd2cc7d59381b11f97ace4abd4dae6b13795aae5` |
+
+- **International only:** in the international view "Admission criteria" stands directly before "Find your qualification". Copies that show both student types print it twice, or after the finder, and are refused.
+- **A condition is never cut off:** a page that also has "Additional entry requirements" is refused whole.
+- **Tested on all 2,117 stored programme pages with a text** (live function, from the saved drafts): 20 clauses, all on entry pages, none on a course, fee, subject or outcome page.
+
+**For your PASS (18), course and copy, every wording in full:**
+- 063119G (3cea38cd), 077989B (5c523023), 096559M (7bc5f2d5), 096696B (b56e6be9), 108626B (1195f4e8), 116380H (ce87a964), 116381G (7d642191), 119366D (e08063fb), 119890F (bbe407e4): "Successful completion of a recognised Bachelor degree (or equivalent qualification) in any field."
+- 069029F (5188ec4f): "Successful completion of a recognised Bachelor degree (or equivalent qualification) in any field and a minimum of 3 years work experience in any field."
+- 071287C (73512cd3): "Successful completion of a recognised Bachelor degree (or equivalent qualification) in a related field (building, civil/structural engineering or architecture) / OR Successful completion of a Bond University Graduate Diploma of Building Surveying."
+- 071288B (c5bda742), 086028K (2f168eef): "Successful completion of a recognised Bachelor degree (or equivalent qualification) in any field / (Note - This program is not available to graduates of Bond's Bachelor of Construction Management and Quantity Surveying, students may consider the Master of Building Information Modelling and Integrated Project Delivery as an alternative.)"
+- 078813G (fea6bd92): "Successful completion of a recognised Bachelor degree (or equivalent qualification) in any field / (Note - This program is not available to graduates of Bond's Bachelor of Project Management, students should consider taking the Master of Project Innovation as an alternative.)"
+- 085562G (b2c52b69): "Successful completion of a recognised Bachelor degree (or equivalent qualification) in any field / (Note - This program is not available to graduates of Bond's Bachelor of Property, students may consider either the Master of City Planning or the Master of Project Management as an alternative.)"
+- 099578F (a44ff739): "Successful completion of recognised Bachelor degree (or equivalent qualification) in a health related field with a minimum GPA requirement of 1 (on a 4-point scale where 1 = pass) OR successful completion of recognised Bachelor degree (or equivalent qualification) in any field with a minimum GPA of 1 (on a 4-point scale where 1 = pass) and 3 years relevant work experience"
+- 102620A (be0411ac), 102621M (a058eb4a): "Successful completion of a recognised Bachelor degree (or equivalent qualification) in any field with a minimum GPA requirement of 1 (on a 4-point scale where 1 = pass)."
+
+**HOLD, my reading (1):** 108627A. Its course page prints programme code BN-13143, the entry page BN-13156.
+
+**S1-Build-2, one test case for `Entry-CompanionPages`:** these entry pages print no CRICOS code of their own, but the codes of linked pathway programmes. Today `course_identity_v2` proves 1 of the 6 copies I tried (086028K, by exact title). The title line holds the exact name and Bond's programme code, and that code equals the course page's on all 18.
+
+**Refused (131), each by its one reason**
+
+| Reason | Courses |
+|---|---|
+| International page read: only a country list, no wording until a country is chosen (40) | 0100103, 0100508, 0100509, 0101291, 0101294, 0101445, 0101729, 0101956, 062655C, 063044M, 063052M, 063055G, 063057F, 063059D, 063062J, 063063G, 063066E, 063068C, 063074E, 063077B, 063078A, 063085B, 078663E, 085558C, 085560J, 086364E, 093260K, 093262G, 093922K, 096560G, 096561F, 099579E, 105326E, 106624J, 108815H, 111801K, 113567K, 120427H, 121233K, 121739F |
+| No international copy of the entry page (40). All undergraduate or foundation; every undergraduate international copy in store shows the country list and no general wording, so I did not capture these | 063151G, 063584E, 077409E, 077410A, 077411M, 078181A, 078183K, 078186G, 080298C, 083205M, 088305M, 088310C, 092144M, 093908G, 093909G, 093910C, 093911B, 093912A, 093914K, 093915J, 093916G, 093918F, 093921M, 096558A, 098537A, 105412G, 107260B, 107658B, 107660H, 107663E, 111521G, 111522F, 111665B, 114037F, 116378B, 116379A, 119365E, 120643M, 121234J, 121709A |
+| The university says there are no new students: suspended, discontinued or exit only (21) | 0100041, 0100510, 0101007, 063082E, 078659A, 078660G, 078661G, 078662F, 080641D, 083525F, 085563F, 085564E, 085653D, 088309G, 088315J, 088316G, 088317G, 093263G, 094543B, 097032A, 099216K |
+| No programme page bound (21) | 0100360, 0100361, 0100506, 0100507, 0101286, 0101287, 0101288, 0101289, 0101290, 063196F, 073729K, 073995C, 098314E, 105063A, 107662F, 108511B, 108512A, 108513M, 108514K, 108517G, 108518F |
+| Wording split over two headings, or under "Additional entry requirements" only (4) | 063150J, 072092F, 078184J, 079257M |
+| Not open to student-visa holders or to international students (3) | 0101292, 111520H, 106641H |
+| No qualification asked: English test only 103878M; a letter of conditional offer 108515J (2) | 103878M, 108515J |
+
+**COORD-S1, two lines, no wait:** (1) the 80 country-list courses are the same question as Griffith's 82: rows by country, not this rule. (2) The 21 with no new students and the three not open are offering questions for S1-UniAdmit; their pages are quoted in the stored copies.
+
+RESULT: courses ready 18, hold 1, refused 131. Switched on 0, written 0, credits 31. Mandate items 3 and 4.
+NEXT: Monash.
+Signed: S1-FieldConfig-AE2
