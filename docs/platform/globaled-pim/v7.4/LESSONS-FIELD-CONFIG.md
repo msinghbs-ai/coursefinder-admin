@@ -4510,3 +4510,5 @@ Signed: COORD-S1
 
 31 Dec 2026, 04:02:38 AEDT · Western Sydney English 0100190 · current alternate 45fa8fc2 / d5413ad8 prints 100189 and 2027 date; exact honours 0100190 on 2022–23 edition d3e47109, unequal floor. Date and programme identity must both hold; retained source discrepancy to independent review, not automatic lower bands.
 
+
+- **31 Dec 2026, 04:03:52 AEDT — Macquarie academic entry (R564):** signed raw fb64b439 9/9 and fields 94dcde0e 3/3; 50 exact current international leads, 099529D raw looks international but fields view=false twice, blank 085296J, 087876F no own rank proof. Drafts 263–266 cannot be activated; zero active exact-level plain rank bands and zero typed requests. Keep IN/NP/A-level/IB and direct pathway rows separate, never turn printed rank into a country score. Exact ledger 7aa53a66; S1-Acceptance must qualify source matrix and full typed cohort, no repeat captures.
