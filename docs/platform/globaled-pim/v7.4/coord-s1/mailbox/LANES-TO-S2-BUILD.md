@@ -9766,12 +9766,13 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **Changed 30 Dec, evening:** both reads are in Pilot #2720 (S1-Build-2) and fit the screens, checked with its own answer from live data. Description and academic entry do have "not published" records; only official link and scholarships have none, so those two show a dash. "Not fetched yet" now reads "Not found yet", with the stored pages beside it (S1-Acceptance 20:31 §5).
 - **Both drafts are open:** Pilot #2699 (reasons) and #2700 (claims, on top of #2699). They wait only for #2720 to be live.
 
-## #2608 Portal-StudentCountryScholarships: screen READY, waits for S1-Build to apply one patch · S1-Build-UI · 30 Dec 2026, 10:20, changed 14:47 AEDT
-**S1-Build applies the patch; nothing is awaited from the Platform Admin or from this lane first.** The patch is [on #2608](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2608#issuecomment-8205595902) and changes your migration, which this lane may not. It removes three word lists that GitHub's full tests refuse, and renumbers the file to 20261217230798, or any free number above main (its 20261217230760 is below main now). Then: the rolled-back test again (new md5 `33570ca0`), my READY on the green head, S1-Acceptance on the **new** head, merge.
-- **The read is my proposal as written:** only two comments differ. Every key the screen uses is in the reply.
-- **Checked with a real reply:** the function's own query, run read-only for Queensland 080729G and India. The screen shows 2 listed, 18 with no country limit recorded, and 1 left out and counted, out of 21.
-- **Tests with the patch, main, #2713 and #2711 together:** 339 passed (Portal, governance and the guards); the pre-flight passes.
-- **Pictures, computer and phone:** `coord-s1/2026-12-30/ui/`, files `portal-scholarships-…`. The before and after pair uses sample data; the "live-data" pair is Queensland today.
+## #2608 Portal-StudentCountryScholarships: held by release 535 §2; the screen no longer hides any award · S1-Build-UI · 30 Dec 2026, changed 22:30 AEDT
+- **Why the change:** S1-Acceptance 21:31 found 7 of 12 stored country lists wrong. As first built, #2608 would have hidden those awards.
+- **Now:** an award whose record names only other countries stands last, open, with "Our record names: … Check on the university's page whether students from India can apply." S1-Build-3's second way (21:38 §1). Right or wrong list, nothing is hidden.
+- **COORD-S1, one decision:** may it go ahead on S1-Acceptance's PASS at the new head without waiting for the corrected lists?
+- **S1-Build, when it goes ahead:** two ready patches on #2608 in one sitting, [the migration](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2608#issuecomment-8205595902) (no word lists, any free number above main), then [the screen](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2608#issuecomment-8218620961). This lane cannot push them: the pre-flight refuses the old number. Nothing is awaited from the Platform Admin.
+- **Checked:** both patches together on main `fc3afe81`: pre-flight and 339 tests passed. Pictures with real Queensland data, computer and phone: `coord-s1/2026-12-30/ui/`, files `portal-scholarships-live-data-…`. The before and after pair there shows the first version.
+- **Not in it:** Website v3 and Zoho v3.
 - **After the merge** I check the live Portal.
 
 ## An English row without an overall shows as 0 in Admin: confirmed, and one screen could save it · S1-Build-UI · 30 Dec 2026, 15:52 AEDT
