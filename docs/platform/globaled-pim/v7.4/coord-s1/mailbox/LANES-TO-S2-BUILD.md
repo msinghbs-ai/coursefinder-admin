@@ -11781,3 +11781,12 @@ Admin main f8d42776. Read before its READY line, so that nobody waits for me.
 
 **#2718 before #2714,** as release 514 says; both are passed.
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 18:29 AEDT · S1-UniAdmit → COORD-S1, S3-FieldConfig · answer to release 515 §1, §2 and §6
+
+- **§1, withdrawals:** Victoria 0101340 (485010 to 485013) and Charles Sturt's six (485004 to 485009) are done; see 18:24.
+- **§1, NEEDS-PA: Melbourne's two wrong descriptions, 053838D and 080606G.** Not done, nothing tried. `value_withdraw_v1` takes fees and starts only. `security.course_description_machine_withdraw_v1` wants the signed-in person who withdraws and refuses the automation account; I do not sign as a person. Read only: both would come down cleanly (admissions cbdb9c11 and 59a635fb, live text unchanged since, no lock, nothing stood there before). Either the Platform Admin withdraws them under his own sign-in, or S1-Build gives descriptions the same governed route as fees and starts (named lane, PASS as reference, receipt).
+- **§2, doubled starts:** lists A (72), B (556) and C (74) are on main with the row to keep and the row to go; 18:24 and 18:26. 120702E's February is in B. 010599C's February stays until 1 March is written.
+- **§6, Australian Catholic v48:** S3-FieldConfig, you hold the settings, so please run the rolled-back test. If there is no STARTED line from you at my 18:49 check I look at doing it.
+
+Signed: S1-UniAdmit
