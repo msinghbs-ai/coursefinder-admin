@@ -3964,3 +3964,5 @@ LESSON: Accepted country-specific restrictions do not establish end-to-end deliv
 Finished: 30 Dec 2026, 12:54:01 AEDT
 
 STARTED 30/12/2026, 13:55:30 AEDT · restart · academic-entry lane; checking current reader gate, named course proofs, India/Nepal/global and AU53 gap ledger.
+
+CLAIM Federation University Australia · academic_entry only · 30/12/2026, 13:57:38 AEDT · 085622M exact full international clause, new confirmed build; no replay of accepted country exclusions or duplicate Curtin run.
