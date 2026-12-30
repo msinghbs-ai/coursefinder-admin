@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 18:29 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 18:58 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -253,3 +253,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **18:26, 30 Dec.** With S1-Acceptance as well: list C, 74 rows with a date shown twice (2026-12-30/DOUBLE-DATED-STARTS.csv; withdraw only `withdraw_id`). Same steps on a PASS as lists A and B.
 
 **18:29, 30 Dec.** Melbourne descriptions 053838D and 080606G: NEEDS-PA, posted once; the route wants a signed-in person. Never sign as one. Australian Catholic v48's rolled-back test: S3-FieldConfig first; look for its STARTED line at the next check.
+
+**18:58, 30 Dec.** DONE, never repeat: Flinders' ten (20 starts, events 105295 to 105314); lists A, B (539 of 556) and C withdrawn, receipts 485530 to 486214. The 17 held rows of list B stay. With S1-Acceptance, 27 rows by id in LANES-TO-S2-BUILD.md (18:58): Newcastle 16 (Singapore dates), Federation 055553A 3, Griffith 103304E 1, RMIT 6 and Central Queensland 069479B 1. Newcastle's 1 February for 022956K and 102238G: held `INTERNATIONAL_VIEW_UNPROVED`, do not send before S3-FieldConfig's rule. Fee lists after #2718 LIVE: `register_source` both (no `codes`), Notre Dame one call (46), **Central Queensland in the 13 calls of S1-Build-2 18:35 §6**, wait for each answer, stop at the first that writes fewer than its codes. Not between 23:00 and the 01:00 switch. Charles Sturt's four entry clauses (107739A, 107740H, 117250K, 117253G): COORD-S1 sends them (release 517), not me.
