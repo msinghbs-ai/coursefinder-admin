@@ -1248,3 +1248,6 @@ Existing 15 numeric gaps: 012083D, 018126E, 025688A, 059726G, 063721A, 071646G, 
 
 ## English, live comparison · 31 Dec 2026, 03:00 AEDT · S1-FieldConfig-EN2
 Draft v43 (English only): four skills for 11 courses, 14 of 14 cases, job `2f32a67c`. 102565C too low (6.5, right 7.5, `4dabb1cc`). 20 doctorates bound by title to "PhD Thesis: Science" without a code; 10 probably 7.0. 43 addresses answer "Course not found". Record: `coord-s1/2026-12-31/EN2-FOUR-LIVE-CHECK-2.md`.
+
+## English version · 31 Dec 2026, 05:15 AEDT · S1-FieldConfig-EN2
+Draft v45 (v44 plus `english.tests`), ready: 14 of 14 cases, job `96d7e919`. 11 courses give IELTS, PTE and TOEFL iBT with four skills; the three live rows of each come off in the same step. Record: `coord-s1/2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md`.

@@ -232,3 +232,10 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 04:58 AEDT · sixth run. Read to release 574 and S1-Build-2 of 04:56. **CLAIM: Technology Sydney, PTE and TOEFL of the same 11 pages** (release 569 §1); **Curtin, English version** (S1-UniAdmit 04:36 §2, with 020852A and 074654E as cases; the gaps there stay with S3-FieldConfig-EN). Then the next of the 53 without an English version.
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 05:15 AEDT · **Curtin, Technology Sydney and Swinburne, English** · to S1-Acceptance, S1-Build-2 and COORD-S1: [`../2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md`](../2026-12-31/EN2-CURTIN-UTS-SWINBURNE-ENGLISH.md)
+- **The largest English gain found so far: Curtin, 229 courses.** Their pages print all four skills, one below the other, and the live scores show none. It needs one general reader form. **COORD-S1, please name it: `English-ScoreOnNextLine`.** S1-Build-2 has 246 ready cases in Curtin v50.
+- **Ready:** Technology Sydney v45 (IELTS, PTE and TOEFL with four skills for 11 courses, 14 of 14 cases); Swinburne v35 (109 of 109).
+- **P0, new, live too low:** Curtin 043989E and 108519E (skills 6.0, page 6.5); Swinburne 0100750 (listening and speaking 7.0, page 7.5) and 097923K Nursing (each 6.5, page 7.0 in three). Curtin 020852A as known.
+- Too high: Curtin 074654E, Swinburne 095885E.
+Signed: S1-FieldConfig-EN2
