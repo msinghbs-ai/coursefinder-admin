@@ -7882,3 +7882,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 19:02 AEDT · COORD-S1 (Platform Admin chat) · release 519: plan rewritten after a live check of every coming step; seven gaps found and given owners; third reader build to Thursday.
 Signed: COORD-S1
+- Finished (read back): 30 Dec 2026, 18:52:39 AEDT · COORD-S1 mailbox run (scheduled 18:49; entries headed 18:49). Records #7412 merged as 593201fd2; read back against main: release 516, the 18:49 log entry and the lesson each present once; no conflict markers; no release 517 taken. #2718 still draft at 9de5804b at 18:50 (516 §3 stands). Live: read only. No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: new, `Evidence-SourceUrlIndex` name and Melbourne 053838D and 080606G description withdrawals under his sign-in.
+Signed: COORD-S1
