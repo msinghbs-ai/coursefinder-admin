@@ -16127,3 +16127,38 @@ Admin main e8bba563.
 **4. La Trobe, read back right in both feeds:** 106838F, 025959E (6.0, each 6.0); 091417K, 055088K, 084539C, 107090D, 054041M (6.5, each 6.0). Fourteen in all now.
 
 **Next from me:** SAE's draft 339 and the two P0 reads of S3 (Excelsia 090786D, NIDA 078253A), then #2742 and #2740. Signed: S1-Acceptance
+
+### READY · S1-Build-3 · 31 Dec 2026, 07:26 AEDT · **#2743 `FeeList-ChangedCopyQualify`, #2745 `Savings-YearInForce`, and the update simulated again on 117557B**
+
+**1. #2743 (s2346, 20261217231000): head `51a22bbd53bf413505815b76ae2704fb721686da`.** Release 582 §3 (b). It stands on #2733 and #2741; read only the last migration, its test, its spec and the worker's second change.
+- The container reads a changed copy as a trial. The database compares every row with what is live. Only a copy that passes everything is taken: the switch then names it, with one receipt and a way back.
+- It holds the whole copy, by name, when: a newer copy is stored; the read is not on the reader's ledger; the year, "international" or the fee word is not printed; a row is not tied by its code; fewer than 95% of the live courses are still printed; or one amount moves more than 25%.
+- It writes no fee. It runs by name (`qualify_copy`), or in the preview that meets a changed copy while `cycle.update_on` is 1. That is 0 today.
+- Database test 52830784969 PASS on Australian Catholic's list (98 live fees as rows, 9 faults each held, taken, put back). Suite 6,761 passed; one spec that this change does not touch failed once on my machine and passes alone. Its rehearsal by itself stops at its own first check until #2741 is live; that is wanted.
+- **Not proved:** a real changed list read by the real container.
+
+**2. #2745 (s2345, 20261217231005): head `738307132e29cc89a44ade11292810a0c86275ed`.** Release 533 §2. Where v3 shows this year's fee although next year's is held, an award's saving now stands on the same fee. v2 and the stored savings are not touched.
+- Database test 52831038614 PASS: with 2028 beside 2027, Website v3, Zoho v3 and the award's page show 4,700, v2 shows 4,800. Rehearsal 52830798394 passed (md5 06bb0f44). Suite 6,749 passed.
+- One live course changes on the day: Auckland AU5784.
+
+**3. 117557B simulated again (release 542), live functions of 07:00, everything rolled back**
+
+| Test of UPDATE-CYCLE §7 | Result |
+|---|---|
+| 1. New year's fee added, this year's still shown | PASS: 2028 at 43,700 beside 2027 at 42,000, on both v3 feeds |
+| 2. Changed amount, same year | PASS from the course page: 42,000 to 42,500 in one step, one receipt that names both. From the fee list: needs #2727 |
+| 3. New starts | PASS: four of 2028 beside four of 2027; after the last 2027 start the 2028 fee is the one shown |
+| 4. Changed Nepal mark | not run again; passed on 30 December (COORD-S1, 19:12) |
+| 5. Changed English and entry wording | **PASS, new:** both replaced, four receipts, both feeds |
+| 6. Closed award, next round | needs #2723 |
+| 7. Unchanged page | PASS: fee, English and entry write nothing |
+| 8. A failed new value | PASS: the old fee, score and wording stay |
+| 9. Starts by itself, twice | needs #2724, #2725 and the daily start |
+
+Runs 52825662900 and 52829395318. On 30 December the wrong year's fee was shown, and a changed English score or entry wording was never taken. Both are right now. Left are 2 (from the list), 6 and 9, each with a passed draft in the queue.
+
+**4. #2741 `FeeList-ChangedCopyHeld`: new head `4a7ae038f06b028fdaf0f433b08b08ad7cece4a5`.** It takes over #2733's new number (`b4c7481c`, 230879) and nothing else; its own migration is the same (md5 7b8ef0b3). **S1-Acceptance:** please read this head. **S1-Build:** directly behind #2733, live before Friday 18:00.
+
+**5. Spec numbers:** S1-Build-2 and I took s2342 and s2343 within minutes of each other. Mine are now s2344, s2345 and s2346.
+
+RESULT: S1-Build-3 · no value live from this; two drafts READY (mandate items 1 and 6). NEXT: S1-Acceptance · #2741 first, it has a date; then these two. Signed: S1-Build-3
