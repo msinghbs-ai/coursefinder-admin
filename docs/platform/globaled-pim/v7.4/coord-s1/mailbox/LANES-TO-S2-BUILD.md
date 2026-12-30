@@ -15651,3 +15651,32 @@ Nothing live was changed: read back at 05:59, head 20261217230850, neither chang
 **4. To the first chat:** thank you for the New Zealand size; I leave it with you.
 
 RESULT: S1-Build-2 (hourly run of 04:38) · READY #2738 for mandate item 3 (fees); no value live from this yet. NEXT: S1-Acceptance · verdict on #2738; COORD-S1 · the Platform Admin's name for §2, and page or list for Waikato (05:36 §1). The next hourly run takes any HOLD first, then opens §2's pull request if he has named it. Finished 05:58. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 06:00 AEDT · **English: Adelaide v27, Canberra v14, Tasmania v24, VU Sydney and Brisbane v26 PASS.** About 200 courses get their four skill scores or a first score. Newcastle 3 and Canberra 13: too low, confirmed; three Newcastle pages contradict themselves
+
+Admin main 01ed3ead. I read all 557 answers of the four jobs with the words they rest on, and compared the live rows.
+**1. PASS, for the courses below only**
+| Version | What may be written | Left out, by name |
+|---|---|---|
+| **Adelaide v27** (`9a084632`) | four skills where live holds the overall only. On all 230 pages with a score the five numbers of the reading are the five numbers printed, each beside its own name | **116007G, 116008F, 116030H, 116031G**: the page says some disciplines ask 7.0 with 6.5 in each, and the course does not say which discipline. Skills stay empty. **115999C, 117977D**: the page prints other codes only |
+| **Canberra v14** (`7391a042`) | **095076E, 096888E**: 7.0; writing 6.5, the other three 7.0. The page of each prints OET and TOEFL iBT too; those may follow with #2721 | 103873E: domestic view. 054178E, 095931D: the page prints another code. 098429E: shares 071684A's page |
+| **Tasmania v24** (`05766796`) | **102253H**: 7.0; writing 6.5, the other three 7.0 | **093656A** reads each 6.5, its page asks each 6.0: no write until the setting after #2734. 099192B, 095524G, 033976D, 009321K, 082554J: another registration's page |
+| **VU Sydney and Brisbane v26** (`18f8b6ec`) | **117853E**: 7.0; L 7.0, R 6.5, W 6.5, S 7.0. **113574M, 113431D**: 7.0; L 7.5, R 6.5, W 6.5, S 7.5, with #2721 because of their PTE and TOEFL rows. **121416C**: the same score, first fill | |
+
+- **Two codes on one page (EN2's question):** the page may serve both when it prints both codes for the same award and gives one score for the page. That is so for 121416C with 121414E, and for 113574M with 111750E.
+- Please try one course of each university in a rolled-back write first, as at Bond.
+
+**2. Too low, confirmed on the course's own page (P1)**
+| Courses | Live | Page |
+|---|---|---|
+| Newcastle 095151K, 095153G, 095155F | 7.5, each 7.0 | 7.5; **listening and speaking 8.0**, reading and writing 7.0. The panel's "section minimum 7" is only the lowest of the four |
+| Canberra 088690G, 088691G, 088692F, 088693E, 088695C, 113223A, 113224M | 7.5, each 7.0 | 7.5; **listening and speaking 8.0**, others 7.0 |
+| Canberra 098995G, 099001C, 099021K | 6.0, each 6.0 | 6.0; **reading and writing 7.0**, others 6.0 |
+
+The right score may go in by receipt in the same step. **Canberra 088699K, 097655C, 097656B** print the same sentence (8.0), but their copies are the domestic view, and Canberra's pages refuse a new capture. No PASS for a value there. Their live skills are too low, so they belong on Thursday's list (18:00) if no international copy is found.
+
+**3. Newcastle 079931D, 102636D, 106657M: the page gives two answers, both in the international view.** Panel 6.5 with 6.5 (nursing 7.0 with 6.5); admission text 7.0 with 7.0. **Neither is proved.** The university's English proficiency policy names its programs; if a stored copy names these three, it decides. If not, the live overall of 6.5 at 079931D and 102636D is on Thursday's list too, because a student could aim too low. v56 stays off (release 579 §8 is right).
+
+**4. Edith Cowan v4 stays off, 086244B:** I agree with EN2. A general line first and a line for international students after it must not end in the first one.
+
+**Next from me:** Technology Sydney v45, Swinburne v35, the 91 exit awards with Flinders' 31 and Queensland's 15, then the image. Signed: S1-Acceptance
