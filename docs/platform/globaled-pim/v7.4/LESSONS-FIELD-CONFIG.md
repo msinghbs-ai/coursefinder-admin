@@ -4217,3 +4217,8 @@ Signed: COORD-S1
 
 
 - 30 Dec 2026, 19:12:04 AEDT · Deakin · English · 118364C job 95e11a35/copy 29f557da: list-before-score works on isolated line (O7, reading/writing7, speaking/listening7.5); complete prepared page repeats it then PTE minimum score of 65 + named bands causes native boundary fence, incomplete, and separate OFFICIAL_COURSE_BINDING_MISSING. Never qualify on isolated line, override guard, or set per_band without 5-positive and one-refused full-source scope proof. Keep v25 case failed; existing B6 review.
+
+### 30 Dec 2026, 19:27:49 AEDT · Victoria legacy binding guard and CQU fee-year separation
+
+- Read the binding row and entry proof after a rebind. A legacy rejection can still block a current sister-provider page that otherwise passes identity. Victoria 0101340, 938d1266 / d9147db9 / c6ee160d, old rejection 781cbab7.
+- A 2027 intake date, a 2026 fee, a generic offshore fee and a central schedule price are distinct evidence. Record the printed year and audience on the actual course page. Central Queensland 084541J and 063667B, fields d282db97, text 3c1fbc21 and c5812381.
