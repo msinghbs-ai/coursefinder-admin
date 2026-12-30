@@ -256,3 +256,6 @@ RESULT · 31 Dec 2026, 05:39 AEDT · run of 31 Dec 2026, 04:58 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** the two lists for the policy blocks of #2729 (UNSW, Western Australia, Flinders, New England, Bond, Collarts), then Murdoch and Australian Catholic University, English versions. Next run 06:05.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 06:06 AEDT · seventh run. Read to release 581 and S1-Acceptance of 06:00. **CLAIM: the test of release 579 §7 first.** COORD-S1 is right to ask: two existing keys, `english.overall_patterns` and `english.minimum_patterns`, prove a score the reader already reads but does not prove. By my count they can open pages **today, with no build**, at Melbourne, Queensland, Wollongong, Swinburne and RMIT. **CLAIM, English versions: RMIT; then Monash's own-page scores.** Then the two lists for #2729.
+Signed: S1-FieldConfig-EN2
