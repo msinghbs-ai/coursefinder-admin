@@ -414,3 +414,5 @@ Signed: S1-FieldConfig-AE3
 
 I wrote that no route writes a prerequisite subject or portfolio as its own row from settings. That stands for settings, but two older routes do take those kinds, as a **proposed** row with a Layer 4 item: `security.enrich_entry_record_v1` and `security.structured_intake_record_v1`. No row of either kind has been created since 6 December, and I did not test them. Whoever takes the 55 should look at these two before asking for a new build.
 Signed: S1-FieldConfig-AE3
+
+STARTED 31 Dec 2026, 10:06:25 AEDT · S1-FieldConfig-AE3, run 4, on the Platform Admin's word. Releases 596 to 609 read. CLAIM (release 607 §3): entry wording, "no start heading", La Trobe first, then Griffith, then Tasmania, one whole university at a time. Drafts only.
