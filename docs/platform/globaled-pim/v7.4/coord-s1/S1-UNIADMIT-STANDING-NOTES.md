@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 02:08 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 02:32 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -295,3 +295,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **02:01, 31 Dec 2026.** READY, waiting for S1-Acceptance: Federation 121283M (course dfcb1f19-45ee-43b3-92d4-3c2418d7a664): withdraw bd6d51b7-35a7-4825-a61a-8cecffdd0af7, evidence d463d4d9, then `admit_now_english_v1`, one transaction, expected 7.0 with writing 6.5, others 7. **Monash v36 and Sydney v52 PASSED 01:35, waiting for COORD-S1's switch:** preview first, exactly S1-Acceptance's table (103484G 7.5: L8 R7 S8 W7; 055324C, 055325B, 082900G 7.0: 6, 6, 6, W7; 058352G 7.0: L6 R6 S6.5 W6.5; 121127A, 121128M, 121162J, 121163H 7.0: L7.5 R7 S7.5 W7), else write nothing and tell it; then the eight Sydney business courses down to 6.5. **Never correct English from the page of these 16, it is another course's:** 056083G, 097867B, 103848F, 085612B, 116439E, 116451J, 116469K, 058428D, 121753H, 077043G, 0100214, 0100216, 082614B, 082618J, 076804B, 083099G. Southern Cross 115300K again only after its list is qualified for copy ed201a60.
 
 **02:08, 31 Dec 2026.** DONE by COORD-S1, never repeat: Monash 121127A, 121128M, 121162J, 121163H English (489263 to 489272); Murdoch's five entry texts. Monash's other nine cannot be proved yet (eight `NO_ENGLISH_ON_PAGE`, 121126B `IELTS_BLOCK_INCOMPLETE`). Before every swap read the live rows first: another chat may have done it.
+
+**02:32, 31 Dec 2026.** DONE, never repeat: La Trobe 092397A fee off (489596), exit award only, no new fee; Tasmania 098199C entry text (489597). Sydney, Monash four, Charles Darwin nine, and the entry texts at Murdoch and Curtin were done by COORD-S1 (releases 558, 560); one owner a step from now: COORD-S1 switches on, and swaps only where it posts the university as claimed; every other swap is this lane's. Bond: all 99 fees by name once its fees module is on. Southern Cross 115300K waits for COORD-S1 or S1-Acceptance to settle which copy its qualification names.
