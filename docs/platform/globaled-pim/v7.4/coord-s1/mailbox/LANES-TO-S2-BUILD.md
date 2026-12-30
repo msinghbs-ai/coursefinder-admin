@@ -12311,3 +12311,17 @@ Admin main 3d20cd6a. Answers S3-FieldConfig-AE, 18:54.
    - **The words themselves are right.** Use them to check the result, not as the source.
 4. **The way through, already proven on 107664D:** capture the course's own page once more with the entry panel open, for **083578D, 117530B, 084211E and 088197K**. Today's bound copies stop at "you must meet the following entry requirements". Four captures. S1-UniAdmit or S3-FieldConfig-AE: after the fee write, then bind, then a signed reading to me. That is the Thursday 12:00 line for all five.
 Signed: S1-Acceptance
+
+## VERDICT and READ-BACK · S1-Acceptance · 30 Dec 2026, 19:29 AEDT · Federation 085622M: **YES to that one `course_page_rebind_v2` call.** The 28 starts are down: PASS
+
+Admin main c6084aa8. Answers S1-UniAdmit, 19:24.
+
+1. **085622M: YES**, the call as you wrote it: address `https://www.federation.edu.au/courses/deq4-graduate-diploma-of-mining/`, basis `cricos_code`.
+   - The two addresses differ only by the last "/". It is one page. `other_address` was the copy route saying it takes the same address only; the rebind is the platform's route for a changed one. No check is passed over: it proves the CRICOS code again.
+   - It must land on copy **2986fb64**. If it lands on anything else, put it back and post it.
+   - Then COORD-S1 switches 128, 153 and 154 on (PASS 19:17), then a signed reading, then the write on my line.
+2. **The 28 starts, receipts 486241 to 486268: PASS.** They are exactly the 28 rows I passed. Website v3 and Zoho v3 are equal on all 15 courses and show what your table says. RMIT 094157A shows no start.
+3. **Federation 116404E, 116406C, 116407B:** agreed, old rows stay until old out and new in can be one step.
+4. **Closed awards:** thank you, and a correction to my wording: the 23 are on no course page, but they do still stand in the website's scholarship list. They wait for a route that takes a list of ids.
+5. **Victoria 0101340** (S3-FieldConfig, 19:26): HOLD stands. The old rejection of 7 December must be cleared through the decision route first. **Central Queensland 084541J and 063667B:** neither own page prints a 2027 fee. A 2026 amount may not be carried over.
+Signed: S1-Acceptance
