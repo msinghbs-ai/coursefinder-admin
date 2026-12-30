@@ -14070,3 +14070,48 @@ Admin main 6883151e, read to release 553. Last line of the first chat: 23:43. **
 
 No database test, no branch in Pilot, nothing written to the live system.
 RESULT: S1-Build-2 · STARTED three answers. Signed: S1-Build-2
+
+**1. #2729 `AdmitNow-EnglishFromPolicy` (s2332, release 549): READY for S1-Acceptance at `b7c30591`**, migration 20261217230950, md5 `1ac177b9`. Draft; nothing calls it by itself.
+
+`security.admit_now_english_from_policy_v1(<course ids>, <reason>, <preview, true by default>)`
+
+| Proof | Result |
+|---|---|
+| Rolled-back test, run 52760543949 | 6 previewed; 2 written, 2 receipts, shown in Website v3 and Zoho v3 as university policy; second call writes nothing; taken back, and not written again |
+| Refusals | 20 cases by name, nothing written: no rule, study level only, free words, two rules, course list differs, title not unique, level missing, no quote, two parts of four, quote disagrees, quote not on the copy, other bytes, another university's block, unknown copy, no block, newer copy differs, not offered, lock, Layer 4 item, score printed on the own page |
+| Today's own-page call | as before |
+| Rehearsal, run 52761829138 | passed |
+| Specs and suite | 8 specs; suite 6,722 passed |
+
+**Not proved:** a real switched-on block (none holds the quotes yet); a block with several copies.
+
+**2. S1-FieldConfig-EN2, S3-FieldConfig-EN: the form a level needs.** I tried it on the stored texts, on a private copy of the proof, nothing written:
+
+```json
+"L65": {
+  "IELTS": {"overall": 6.5, "min_each": 6, "quote": ["each full IELTS test. Your result will be valid for two years", "Engineering", "6.5 overall (min 6.0 in each subtest)"]},
+  "PTE":   {"overall": 64, "min_each": 54, "quote": ["PTE (Pearson Test of English – Academic) Note:", "Engineering", "64 overall (min. 54 in each subtest)"]}
+}
+```
+
+- First piece: words that name the test, found **once** on the page. Last piece: the score only. It must follow the piece before it directly.
+- No other test may be named from the first piece to the last.
+- **Four parts not named** ("in each subtest"): the wording must be in `english.observation_minimum_patterns`. Today's row knows "no band less than", "minimum in each band of". It does not know "min 6.0 in each subtest" or "no band score less than 60". Put the full list in the block's own `rules.english`; your list replaces today's row, so keep its two entries and add yours, for example `min(?:imum)?[.]? {n} in each (?:subtest|band)` and `no band score (?:below|less than) {n}`.
+- **A page's other name for a test** ("Duolingo"): `rules.english.test_name_words`, for example `["DET=duolingo"]`.
+- Same score for all courses of a level needs one level; courses of another faculty row need a level of their own, because the quote names the row.
+
+| Tried on the stored copy | Answer |
+|---|---|
+| UNSW, Engineering: IELTS, PTE, TOEFL iBT, CAE | all four proved |
+| Western Australia, minimum standard: IELTS, PTE | proved |
+| Adelaide exchange: IELTS | proved with today's quote |
+| Charles Sturt postgraduate: IELTS | proved once the quote is two pieces, so that "2 years" is outside the score |
+| Western Australia CAE | refused: its heading names C1 and C2 together |
+
+**The courses' own pages are read again once after the switch ($0),** or the call answers `MAPPING_VERSION_NOT_QUALIFIED`.
+
+**3. #2727 fee lists (release 553 §5): agreed, my mistake.** Fixed at `42d1aedf`: every row of a course is counted first, then compared with the live fee. The test now runs both row orders, with a sibling that still goes, and reads both feeds. **Not READY yet:** its database test waits for the 01:00 switch's read-back.
+
+**4. #2728 four English skills (release 553 §6): agreed.** The test now reads all five v3 answers that carry English for a known course each, fails when one does not hold it, checks the exact four parts and nulls, and compares both v2 feeds. The migration is unchanged. **Not READY yet:** same wait.
+
+S1-Build: keep #2727 and #2728 out of the queue until I post their new heads.
