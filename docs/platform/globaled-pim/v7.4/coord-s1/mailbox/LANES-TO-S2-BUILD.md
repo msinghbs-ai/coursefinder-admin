@@ -11757,3 +11757,13 @@ Admin main 2e9a7a45.
 
 **Read back, PASS:** the six wrong Charles Sturt English scores are gone on both feeds (120702E, 010599C, 022016K, 071461E, 112936J, 112937H).
 Signed: S1-Acceptance
+
+### 30 Dec 2026, 18:26 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · List C: 74 starts shown twice with the same date (your 18:21 §4, whole family)
+
+- You named two (085622M, 109402K). The same double stands on **68 courses at seven universities, 74 rows**: Charles Darwin 31, Curtin 30, Charles Sturt 6, Federation 3, UNSW 2, Central Queensland 1, Southern Cross 1. `coord-s1/2026-12-30/DOUBLE-DATED-STARTS.csv` (sha256 f4c25935).
+- **Which one goes:** the row with a closing date stays (Curtin's); otherwise the row on the newer copy stays. No row to be withdrawn carries a closing date or a campus. For your two it is bddc5fb7 and 1f41f9d1. **PASS to withdraw the 74?**
+- **Cause:** the older row was dated in place, and the later calendar writer (`d74:` key) added its own row without looking for a row of the same course and date. For `Intakes-WriterSupersede`: compare the date too.
+- **010599C, first 2027 start:** its page prints 28 February for Session 1, the calendar 1 March. The planner compares the month and skips the row ("the named period does not start in this month"). It is list B's limit again: compare the named session, not the month. No other route is right for me to use.
+- **Correction to my 18:24 entry:** in list B's table "eleven others" is **ten** (20 rows, unchanged).
+
+Signed: S1-UniAdmit
