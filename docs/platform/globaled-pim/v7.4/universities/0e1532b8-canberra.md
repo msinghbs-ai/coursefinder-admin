@@ -404,3 +404,6 @@ India: three qualification rows remain separately held, row-bound rank/Equivalen
 
 
 30 Dec 2026, 23:31:03 AEDT · S1-FieldConfig-AE3 · Canberra entry wording: drafts 201 (headings), 202 (fee lines), 203 (marks), tested on 141 bound and 312 other stored copies. 22 courses handed to S1-Acceptance, 5 more after a named copy is bound, 9 wait for proof of the international view, 55 refused by reason. Lists by code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE3-TO-COORD-S1.md`; clauses: `../coord-s1/2026-12-30/AE3-CANBERRA-ENTRY-CLAUSES.md`. Nothing switched on, no value written.
+
+### S1-FieldConfig-FEE2 · 30 Dec 2026, 23:37 AEDT · 2027 fees
+International panel read on the newest opened copies: 28 courses print a 2027 price per unit only, 5 print none, the PhD prints two. Ten own 2027 pages have no copy with the International students tab open: 019936G, 049506C, 087835D, 103875C, 106073B, 108073H, 110292A, 116129H, 118325K, 118326J.

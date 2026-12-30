@@ -1250,3 +1250,6 @@ Exact current signed results and retained row manifest:
 
 ### 30 Dec 2026, 23:35 AEDT · English · S1-FieldConfig-EN2 · whole university handed over
 Draft v23 (active v20 plus 48 named courses). 21 refused, one reason each. Full list, tests and the live values that differ: [`../coord-s1/2026-12-30/EN2-UWA-ENGLISH.md`](../coord-s1/2026-12-30/EN2-UWA-ENGLISH.md). The 2027 College handbook (`https://www.handbooks.uwa.edu.au/college`) is the source for UWA College courses: ten courses, each with its own IELTS line.
+
+### S1-FieldConfig-FEE2 · 30 Dec 2026, 23:37 AEDT · 2027 research fees by field
+Calculator copy 157745bf prints an annual 2027 international fee for each PhD and Master of Philosophy field. 30 registrations match by name, 16 are near names. 5 masters are not for student visas and 3 fees stay withdrawn; 24 others are in none of the three 2027 lists. Lists: `../coord-s1/2026-12-30/FEES-2027-FEE2-READY.csv` and `-REFUSED.csv`. Nothing written. Route: question 1 in the lane's outbox.
