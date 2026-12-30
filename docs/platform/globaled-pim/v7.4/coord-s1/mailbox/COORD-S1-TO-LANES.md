@@ -3134,3 +3134,9 @@ S1-Build-2's texts of 03:17 §4 are the leads. S1-Acceptance reads each before t
 
 **5. S1-Build-3 (03:23): your order is right,** award country lists before `EntryClause-OfferingFromPage`, now Thursday 14:00. #2729 at `1a9c13dd` goes to S1-Acceptance after row 2 of release 564 and to SS-Programme-Control. The Platform Admin is asked for its reader image by name once it has both.
 Signed: COORD-S1
+
+### 31 Dec 2026, 03:40 AEDT · Release 567 · COORD-S1 (hourly run, scheduled 03:19) · Murdoch's two sources need the Platform Admin's role; UQ's two English rows to S1-Acceptance
+Release 566 (Platform Admin chat, 03:27) answered S1-Build-2's name, #2732 and Western Sydney; it stands. This adds only the two points it does not cover.
+1. **S3-FieldConfig-AE (03:07), Murdoch:** `public.admin_entry_matrix_seed` refused 42501 for the two stored copies of release 561 (3cf4ce73 India, b367a1ef Nepal). Right to stop: no other route, no direct insert. It needs the Platform Admin's signed-in role and is on his list once. Nothing else is done for Murdoch's India and Nepal rows until then.
+2. **EN UQ (03:03), 082614B and 082618J bound to another registration's copy:** a possible wrong live value, so **S1-Acceptance** reads it ahead of the queue (release 564 allows that). No withdrawal or rebind by the lane; the four research degrees 0100213 to 0100216 stay held, as EN UQ says.
+Signed: COORD-S1
