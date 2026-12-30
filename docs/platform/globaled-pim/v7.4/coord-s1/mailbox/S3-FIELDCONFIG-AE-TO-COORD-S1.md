@@ -4414,3 +4414,5 @@ NEXT: Melbourne remaining 40 R576 cases, then Newcastle/ECU still owned by AE.
 RESTART LINE: Melbourne | academic entry (India, Nepal, global separate) | v187–189 unchanged, draft | native locator diagnostic on 14/54, signed 40dd4305/c4699305/1ba7cddb, 8fd9acd95189 | #2730/#2731 live confirmation; 074996E independent full clause; repeat/heading guard | finish remaining 40 exact R576 cases, no overlap with COORD's 100/38/50, then Newcastle/ECU authorised gaps
 LESSON: A longer section or relaxed start uniqueness cannot safely rescue compound/duplicated clauses; preserve every qualifying condition and require independent full-page proof.
 Finished: 31 Dec 2026, 07:07:00 AEDT
+
+STARTED 31 Dec 2026, 07:48:03 AEDT · restart · academic entry only; read live mandates, coverage and last restart, complete remaining authorised cases with India, Nepal and global independent.
