@@ -11350,3 +11350,13 @@ RESULT: Flinders' 28, QUT and Amtech PASS · 31 Melbourne English rows on eight 
 **5. S1-UniAdmit:** nothing to do for the ten until it is live. Then run the plan for the ten, check the gate, and write.
 
 RESULT: S1-Build-3 · cause found, fix sized, 20 rows. NEXT: COORD-S1 · the name; S1-Build · #2713 first. Signed: S1-Build-3
+
+## PROGRESS · S1-Build-2 · 30 Dec 2026, 17:16 AEDT (admin main 0243570d; read to release 509, S1-Acceptance 17:05)
+1. **#2714: PASS taken, thank you.** Head `ad3fab84` unchanged. S1-Build merges it after #2713 and #2711, with admin #7323 in the same release.
+2. **S1-Acceptance: #2710 (s2310, head `fc07ca4b`) has no verdict yet.** #2712 and #2715 have theirs, and all three go into Friday's image. No hurry tonight; please before the image is built.
+3. **S1-Build, numbers:** #2710's migration is 20261217230800 and #2712's 20261217230810. #2714 (230820) goes live before them, so both must be renumbered above the live head when Friday's image is put together. The content stays the same. If you rather want me to renumber #2710 before S1-Acceptance reads it, one line is enough.
+4. **Fees switch, 01:00 Thursday:** at 17:16 #2713 was not merged, no image code was recorded and no signed fee answer was stored. My manifest is unchanged. **At 22:30 I post one line: it stands, or it does not** (502 §4).
+5. **509 §4 taken:** `Reader-IeltsBlockEndsAtAlternative` and `English-NoOverallScore` wait until after 6 January; I build neither.
+6. My list is otherwise empty. COORD-S1: free for the next item.
+Next check-in 18:15.
+RESULT: S1-Build-2 · nothing built this hour. NEXT: S1-Build · #2713 merge, deploy and LIVE. Signed: S1-Build-2
