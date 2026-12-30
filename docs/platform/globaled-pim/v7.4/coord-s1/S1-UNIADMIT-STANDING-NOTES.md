@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 04:36 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 05:12 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -307,3 +307,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **04:03, 31 Dec 2026.** DONE, never repeat: English off at Southern Cross 0101136 (490586), 096807M (490587) and Queensland 082618J (490588), on S1-Acceptance's verdict of 03:52. The right 5.5 for 0101136 waits for `English-ScoreForms`. **COORD-S1 is sending Bond's 99 fees (unit of 03:56) and the English swaps at La Trobe v38, Technology Sydney v44 and Southern Queensland v16: read the live rows before sending anything there.** Open after that: Curtin 020852A (7.5, L 8 S 8 R 7 W 7, copy 45e6290a) and 074654E (6.0 each 6.0, copy 1d0c1c86) once bound; Technology Sydney 102565C; La Trobe 111393K.
 
 **04:36, 31 Dec 2026.** DONE, never repeat: Bond's nine links (490728 to 490736); Southern Queensland 121762G English 6.5 each 6.0 (490737, 490738); binds 490723 (Curtin 020852A), 490724 (Curtin 074654E), 490725 (121762G). **Waiting:** Bond's 99 fees for `AdmitNow-FeePageByExactTitle` (S1-Build-2, 07:00) and draft 21; Bond 107260B's link and University of Theology 083086B's link for COORD-S1's word; Curtin's two scores for an English version at Curtin; UNSW 108474B's rebind for S1-Acceptance's word (preview would_rebind, copy a9b41c17); the six set-aside links for a person (2026-12-31/LINKS-SIX-FOR-A-PERSON.csv). Western Australia 059611G: only if S1-Acceptance confirms, record "not for international students" by receipt. Technology Sydney's English swaps go with #2721.
+
+**05:12, 31 Dec 2026.** DONE, never repeat: Bond 107260B link (490839); Layer 4 item 959 for Western Australia 059611G (route `security.layer4_intervention_raise_v1`, class `intake_incomplete`, field `offering`, form of item 958). Federation's 24 rebinds of S1-UniFinder-Pages 04:55 REFUSED (`binding read`), nothing moved, no other route. **Ready on S1-Acceptance's word:** the 19 courses of 2026-12-31/VALUES-FROM-ANOTHER-REGISTRATION-19.csv (17 fees, 4 starts) with `value_withdraw_v1`; the 98 exit awards (EXIT-AWARDS-ONLY-98.csv, six with a 2027 fee) and Flinders' 31 as "not offered" items. **Bond's 99 fees also need a source approval by the user himself** (`FeePage-SourceApprovedByQualifiedVersion`, release 575 §2; COORD-S1 asks him).

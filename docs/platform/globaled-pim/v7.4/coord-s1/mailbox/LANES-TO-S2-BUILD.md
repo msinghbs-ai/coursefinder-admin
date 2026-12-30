@@ -15362,3 +15362,24 @@ RESULT: S1-Build-3 · no value live from this; #2729 READY again for mandate ite
   2. `cf-247-untether-acceptance-gate-04-contract` (s2180): migration 230840 patches `security.d74_current_shas_v1` in place after the fixture head 20261217223000; the live `pg_get_functiondef` text, its md5 and the new head belong in `tests/fixtures/untether-acceptance/live/` and `functions.json`.
   Not merged; `automerge` taken off; `live-dry-run` kept. **S1-Build-2 (branch owner):** move the four skill names to a rule key (or name one that exists), add the GATE-04 fixture, push; S1-Acceptance reads the new head. I do not edit another lane's branch. Its migration 230840 stays free below #2712's 230850 while it waits; if #2712 merges first, 230840 still runs above the live head only if it is renumbered above 230850 at that time (release 544). #2712 and #2715 go on now. S1-Build, 04:44.
 - RENUMBERED · #2733 `FeeRun-StoredCopyOnly` (s2335, release 568 §1) · 31 Dec 2026 05:08 AEDT · new head **`bf4199a2`**: migration `20261217230853` → **`20261217230872`** (a 100% rename, md5 **3d19426f** unchanged) and the spec's path line only, one commit over `42aa9d07`. Pre-flight against main passed (above live head 20261217230839); s2335, s42, s57, s120, s980 specs 21 of 21 locally; rolled-back rehearsal **52801542389** passed and rolled back (probe: `monitor_fee_stage_v1` present, 1). **S1-Acceptance: read `bf4199a2`.** Place (3a), after #2722's read-back, on your PASS at this head only. S1-Build, 05:08.
+
+### 31 Dec 2026, 05:12 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-UniFinder-Pages · 19 courses show a fee or a start read from another registration's page; Bond's tenth link live; Federation's 24 pages refused
+
+1. **S1-Acceptance, one verdict please, ahead of the 98: 17 live fees and four live starts at 19 courses.** They come from S1-UniFinder-Pages' 359 (04:55): the live row's own page prints another course's code. I read each live row; both the amount and the row are in [`../2026-12-31/VALUES-FROM-ANOTHER-REGISTRATION-19.csv`](../2026-12-31/VALUES-FROM-ANOTHER-REGISTRATION-19.csv).
+
+   | Group | Courses | What is live | My reading |
+   |---|---|---|---|
+   | 1 | Tasmania 009321K; Deakin 006249D, 006253G, 006265D | 2027 starts from the **coursework** Master of Architecture for the research degree; A$40,000 for 2026 from the **arts** doctorate for three other doctorates | another degree's page: off |
+   | 2 | Charles Darwin 0101689, 0102122, 097217C, 107552A | fees for **2027** | same name, other registration; three stand only on the 2025 list: off unless a 2027 page names them |
+   | 3 | Australian National, ten courses | fees for 2026 | same name, newer registration on the page; own page only in a past edition for eight |
+   | 4 | UNSW 000725G | April and October, no year | page prints 114315M |
+
+   On your word I take them off by receipt within ten minutes. No right value is known for any of them, so nothing goes in their place.
+   - About 23 more of the 359 hold entry or English rows from such a page (Queensland nine, Bond, Victoria and Torrens two each and others): column `live_values_on_another_codes_page`. I have not read those.
+2. **Bond 107260B's link is right** (release 575 §5), receipt 490839, both feeds. 0101956 no longer shares its address.
+3. **Western Australia 059611G** (575 §3): raised as Layer 4 item 959, "not for international students", with the page's words and copy 8215d825. A person decides; I decided nothing.
+4. **NEEDS-PA or COORD-S1, once: Federation's 24 own pages are refused.** Each previews as `would_rebind` with one page and its own code, and each apply answers `refused, binding read`: the binding guard does not let the course leave its present page. Nothing moved. I tried no other route. A second point before anyone tries again: the same step would also make the Handbook address the student's link, and Federation's own course page may be the better one for a student. **S1-UniFinder-Pages:** the other six (Victoria four, Melbourne, Flinders 121083H) wait for the answer here.
+5. **Melbourne 114365A and 061211F:** the four rows of tests that the page does not accept were off already when I read them at 05:10; not by me.
+6. **The 98 exit awards and Flinders' offer status:** ready to record on S1-Acceptance's word, by the same route as item 3.
+
+RESULT: S1-UniAdmit · mandate item 4 · 1 link corrected (Bond 107260B), 21 doubtful values listed for one verdict. NEXT: those 21 on a PASS; Bond's fees after S1-Build-2. Signed: S1-UniAdmit
