@@ -56,11 +56,12 @@ course,item.entry.prerequisites[].quote,string,yes,The provider's words.
 course,item.entry.prerequisites[].text,string,yes,The prerequisite.
 course,item.entry.requirements_note,string,yes,Other published entry conditions.
 course,item.entry.resolution,object,yes,The requirement that applies to a student from edu_country; null without edu_country.
+course,item.entry.resolution.as_at,date,yes,"Date of the provider's document, when outcome is not_available."
 course,item.entry.resolution.band,string,yes,The course band used to enter the provider's band table (step 3 only).
 course,item.entry.resolution.contact,string,yes,"The provider's website for the ""contact the provider"" link, when step is 5."
 course,item.entry.resolution.country,string,yes,"The edu_country sent, in capitals."
-course,item.entry.resolution.note,string,yes,"Why no table row applied, when step is 5."
-course,item.entry.resolution.outcome,string,yes,What to show.
+course,item.entry.resolution.note,string,yes,"Why no table row applied, when step is 5. When outcome is not_available: the whole row of the provider's document, in its own words."
+course,item.entry.resolution.outcome,string,yes,"What to show: minimum_published, case_by_case, contact_provider or not_available."
 course,item.entry.resolution.rows,array<object>,no,The published requirement rows that apply.
 course,item.entry.resolution.rows[].as_at,date,yes,Date the row was read.
 course,item.entry.resolution.rows[].band,string,yes,"Provider band, where printed."
@@ -92,6 +93,8 @@ course,item.entry.resolution.rows[].study_level,string,yes,The provider's own st
 course,item.entry.resolution.rows[].text,string,yes,A course-page rule in the provider's words (step 1 only).
 course,item.entry.resolution.rule,string,yes,Name of the rule that applied.
 course,item.entry.resolution.step,integer,yes,"The rule that applied, 1 to 5."
+course,item.entry.resolution.source_url,string,yes,"The provider's document, when outcome is not_available."
+course,item.entry.resolution.words,string,yes,"The provider's statement alone, when outcome is not_available."
 course,item.entry.selection_tasks,array<object>,no,"Selection tasks as published (interview, portfolio, test)."
 course,item.entry.selection_tasks[].quote,string,yes,The provider's words.
 course,item.entry.selection_tasks[].text,string,yes,The selection task.

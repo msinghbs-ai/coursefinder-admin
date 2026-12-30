@@ -303,14 +303,15 @@ Unchanged from v2. Rankings: QS World University Rankings 2021–2027 and Times 
 
 ## 7.9 Academic entry requirements
 
-Unchanged from v2 (issue 7), with two additions: `entry_matrix[]` rows carry the provider's own words (`quote`) and the page (`source_url`), and `search` takes `has_academic_entry`. `course` and `provider` take an optional `edu_country` (two-letter ISO code of the student's country of prior education); anything else is refused with `400 INVALID_INPUT`.
+Unchanged from v2 (issue 7), with three additions: the outcome `not_available` (below), `entry_matrix[]` rows carry the provider's own words (`quote`) and the page (`source_url`), and `search` takes `has_academic_entry`. `course` and `provider` take an optional `edu_country` (two-letter ISO code of the student's country of prior education); anything else is refused with `400 INVALID_INPUT`.
 
-The `entry.resolution` steps, outcomes (`minimum_published`, `case_by_case`, `contact_provider`), `scale_stated` and `min_scores[]` rules, and the wording to show, are exactly those of the v2 guide section 7.9. In short:
+The `entry.resolution` steps, outcomes (`minimum_published`, `case_by_case`, `contact_provider`; v3 adds `not_available`), `scale_stated` and `min_scores[]` rules, and the wording to show, are exactly those of the v2 guide section 7.9. In short:
 
 - **`minimum_published`:** show each qualification with its minimum, and `as_at`.
 - **`case_by_case`**, or a row with no minimum on a scale: "This qualification is considered case by case".
 - **`scale_stated` false:** "Published requirement: [min_grade]. The provider does not state a grading scale on this page; check the source or contact the provider."
 - **`contact_provider`:** "Requirements for your qualification aren't published — contact the provider", with `contact`.
+- **`not_available`** (v3 only, `rule` `country_not_available`): the provider says this course is not available to applicants with education from `edu_country`. Show "Not available for applicants with this qualification background", then `note` in the provider's words, with a link to `source_url`. `note` is the whole row of the provider's document, so it can also state another way in, for example the bachelor entry minimum. `words` is the statement alone; `rows` is empty; `as_at` is the date of the document. Do not show "considered case by case" beside it.
 - **`course_general`** (PROPOSED, D9; not released): the course's own requirement for all international applicants (`scope` `all_countries`), shown in the provider's words with "Applies to all international applicants"; never a statement of equivalence or eligibility. It comes after the country-specific steps and before `contact_provider`.
 
 The API looks requirements up. It never decides whether a student is eligible. Coverage is still low (section 8): keep "contact the provider" as the normal path.
