@@ -7275,3 +7275,5 @@ STARTED 31 Dec 2026, 02:20:48 AEDT · restart · Check independent decisions and
 RESTART LINE: UNSW / Southern Cross / NIDA | 2027 tuition | UNSW HDR drafts 258–261; active UNSW fees v32 | f35ccc7d / 1415956a / c8598e16; Southern Cross 1329405; NIDA 1329394 | UNSW named-table group read and scoped doctorate range; UNSW 110672M Layer 4 cc656821; exact source qualification for Southern Cross and NIDA | secure a retained-only UNSW dry run selecting just Tuition Fees 2027, verify scope and holds, and meanwhile progress the next eligible signed cohort
 
 STARTED 31 Dec 2026, 02:46:03 AEDT · restart · Advance the next eligible stored UNSW fee cohort and check exact fee-source decisions.
+
+CLAIM 31 Dec 2026, 02:48:34 AEDT · Swinburne · release 561 §3: cumulative fee and starts mapping. Signed stored-only preview `a8f35d2b-1245-431c-96d6-42c01933dc11` on 14 cases. Both module switches remain as before.
