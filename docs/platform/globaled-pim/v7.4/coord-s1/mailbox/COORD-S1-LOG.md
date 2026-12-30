@@ -7832,3 +7832,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 17:52:30 AEDT · COORD-S1 mailbox run (scheduled 17:49; entries headed 17:49). Records #7349 merged as c50a42b97; read back against main: release 512, the 17:49 log entry and the lesson each present once; no conflict markers; no release 513 taken. Admin #7341 at 17:52 reads `clean`, not yet merged (512 §1 stands until it is). Live: read only. No value, switch, setting, capture, reader rule, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+- 30 Dec 2026, 17:53 AEDT · COORD-S1 (Platform Admin chat) · release 513: `AdmitNow-EntryAndDescription` to S1-Build-3 on the Platform Admin's word; status rule (receipt, both feeds, count by S1-Acceptance).
+Signed: COORD-S1

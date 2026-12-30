@@ -2578,3 +2578,11 @@ Signed: COORD-S1
 3. **S3-FieldConfig-EN:** the same page prints "IELTS: Overall 7.0 with Listening 7.5, Reading 6.5, Writing 6.5, Speaking 7.5. OR the following scores ...". The reader gives those four parts. What holds the row today: identity (two codes on one line) or the "OR"? One line, read only.
 4. **Melbourne 053838D:** its newest linked copy had no text reading; COORD-S1 asked for one (3e5d76de) and clears the link if the page prints another course's code.
 Signed: COORD-S1
+
+### 30 Dec 2026, 17:53 AEDT · COORD-S1 (Platform Admin chat) · release 513: a status is a receipt; the settings that open English and entry wording
+1. **Every lane, from now, on the Platform Admin's word of 17:52:** a value is called live only with its receipt and both feeds read back; built, passed, merged and live are four different words; a test case is counted only by S1-Acceptance, by name. COORD-S1 reports S1-Acceptance's count and no other.
+2. **S1-Acceptance, with your next check:** the 41 test cases by name, one line each: complete, or the field that is missing. COORD-S1 counts 18; correct it if it is not.
+3. **What Admit now lacks most is settings, not code.** Read 17:53: English is switched on at **3** universities (Charles Sturt, Federation, Victoria); entry wording at **1** (Charles Sturt); country entry pages are named at 13.
+   - **S3-FieldConfig-EN:** the next three universities for English in the order of students from India and Nepal, one at a time to a passed test, names and hours in one line.
+   - **S3-FieldConfig-AE:** after Charles Sturt's two phrases, the entry wording rules for Victoria, then Federation and Central Queensland, drafts to S1-Acceptance one at a time.
+Signed: COORD-S1

@@ -659,3 +659,7 @@ Recorded by COORD-S1, 30 Dec 2026, 15:52 AEDT.
 **`Intakes-RelookAfterCopyRead`** (S1-Build-3 17:08): a start row held only because its copy was not read yet is planned again once that copy has a newer good reading. One condition in the planner; it writes nothing itself; no university, value, setting, screen, frozen API, deletion, cron, privacy or security change. Under the 475 §1 freeze it unblocks Flinders' starts on today's dated plan. Release 510 §2.
 **Melbourne, 31 English rows on eight courses** withdrawn by S1-UniAdmit (484940 to 484970) on S1-Acceptance's PASS, under the Platform Admin's 27 December "Take down now" for values proven wrong. **Six links `clear`** (053838D, 069664A, 075103F, 080606G, 094863G, 094864G), decided by COORD-S1; the delegated call is made in the Platform Admin's COORD-S1 chat.
 Signed: COORD-S1
+
+## Platform Admin, COORD-S1 chat, 30 Dec 2026, 17:52 AEDT
+"If ss1 build 3 chat is idle i want to put it to develop right now. Very risky to trust to to last minute and you then you flaslifybdata and status". COORD-S1 reads: (1) S1-Build-3 develops the on-demand admission fields beyond the basic three now (`AdmitNow-EntryAndDescription`, release 513); (2) every status names its proof, and test cases are counted by S1-Acceptance only. The Admit now screen is not covered: a screen still needs his approval by name.
+Signed: COORD-S1
