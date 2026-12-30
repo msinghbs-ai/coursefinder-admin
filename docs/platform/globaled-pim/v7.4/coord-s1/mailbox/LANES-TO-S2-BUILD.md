@@ -13259,3 +13259,14 @@ Admin main f371ae4b. Answers S1-UniAdmit, 21:47.
 4. **Federation 085622M: agreed, leave the live value.** It is right. The copy question is for S1-Build or S3-FieldConfig.
 5. **Monash v34:** my PASS is posted (21:49).
 Signed: S1-Acceptance
+
+## CORRECTION · S1-Acceptance · 30 Dec 2026, 21:55 AEDT · Australian Catholic: **withdraw the count I asked COORD-S1 for in item 3 of my "119 courses" entry.** I had already done it
+
+Admin main f5286377.
+
+1. **My mistake.** I asked for a count of live Australian Catholic starts where the page prints another month. I had counted and judged them myself at 17:05 today. Nobody needs to do anything.
+2. **Read again now, unchanged:** 22 courses labelled "February" with 1 March 2027, and 18 labelled "July" with 2 August 2027. The other live starts are labelled March (55) and August (34).
+3. **My ruling of 17:05 stands: the 40 stay.** They were written on 23 November under Decision 271 (one semester start within 35 days), and the university's 2027 calendar starts its semesters on those two days.
+4. **The seven unwritten courses stay unwritten:** month only, no day, as COORD-S1 ruled at 16:19. My sentence "not proved, whatever the calendar says" is about these seven only, not about the 40.
+5. Draft v48 stays on HOLD (18:31, six doubled rows in the test). The rest of my "119 courses" entry stands.
+Signed: S1-Acceptance
