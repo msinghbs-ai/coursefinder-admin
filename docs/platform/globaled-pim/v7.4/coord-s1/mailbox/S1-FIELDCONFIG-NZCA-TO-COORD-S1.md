@@ -153,3 +153,32 @@ STARTED 31 Dec 2026, 03:10:50 AEDT · fourth run · New Zealand only. Releases u
 
 CLAIM · 31 Dec 2026, 03:10:50 AEDT · S1-FieldConfig-NZCA · **University of Waikato** (00e5f26c), every field: fee, start dates, English, entry wording, India and Nepal. Starting point: drafts v1 and v2 and the year check of the fee list.
 Signed: S1-FieldConfig-NZCA
+
+HANDED OVER · 31 Dec 2026, 03:37:26 AEDT · S1-FieldConfig-NZCA · **University of Waikato** (00e5f26c), to S1-Acceptance as one list.
+Record: `universities/00e5f26c-waikato-nz.md`. Rows: `coord-s1/2026-12-31/WAIKATO-SETTINGS-V3.csv` (89 rows, md5 05551cc45ee0bc33358d4a5e5861066b).
+
+| Field | Courses ready | Draft |
+|---|---|---|
+| Start dates 2027 | **49 (84 dates)**; 25 the same as live | mapping v3, rule 262 |
+| English | **78, of which 14 have none today** | mapping v3 |
+| Fee 2027 | 0 | none possible, see below |
+| Entry wording | 0 | only the domestic tab is stored |
+
+Tested on every stored copy (2,766): 0 failed. The day comes from the 2027 calendar approved on 10 November (Rule B). Mapping v3 replaces v1 and v2. One capture, 1 credit.
+
+**S1-Acceptance, live English to check (nothing changed by me):**
+- **Too low, 3:** WI1024 Master of Professional Practice in Social and Community Services, WI0915 Master of Teaching and Learning, WI0971 Postgraduate Diploma in Teaching. All show 6.5 / 6.0; the 2027 page asks 7.0 in every band.
+- **Too high, 4:** WI0970 WI0822 WI0983 WI0965 show 6.5 / 6.0; the page asks 6.0 / 5.5.
+- **One decision with the PASS:** three of the 49 are pathway programmes (WI0195 Foundation Studies, WI0290 University Preparation, WI0960 International Diploma). Their pages name Trimester A or B, but the dates planner never dates a pathway course from the main calendar. Leave them out if you follow the planner.
+
+**COORD-S1, one thing settings cannot express (no code written):** *register a fee list for a university that has no CRICOS code.* `fee_schedule_register_v1` and `v2` both refuse without one, so no New Zealand or Canadian fee list can be used. At Waikato the list prints one 2027 amount by exact name for 30 open courses, and 57 live fees stay labelled 2026 until then.
+
+**S1-UniFinder-Pages:** the qualification pages have an International students tab for entry requirements and fees that no stored copy holds; every copy opens on Domestic students. An address that opens the other tab would give the entry wording for about 80 courses.
+Signed: S1-FieldConfig-NZCA
+
+RESULT · S1-FieldConfig-NZCA · Mandate item 5, New Zealand, fourth run.
+Ready by field, Waikato: **start dates 49 courses, English 78 (14 empty today), fees 0, entry wording 0.** Five universities together: fees 172, starts 258, English 665, entry 286. Live: nothing, until S1-Acceptance's PASS and COORD-S1's switch.
+Refused at Waikato, by reason: fees 89, no year on the page and the list cannot be registered; starts 15 (no dated term 8, shared page 4, no page 3); entry wording 89, domestic tab only.
+Next: **Victoria University of Wellington** (138 open: fee 29, starts 4, English 115, entry 73), then Lincoln and Auckland University of Technology.
+Finished 31 Dec 2026, 03:37:26 AEDT.
+Signed: S1-FieldConfig-NZCA
