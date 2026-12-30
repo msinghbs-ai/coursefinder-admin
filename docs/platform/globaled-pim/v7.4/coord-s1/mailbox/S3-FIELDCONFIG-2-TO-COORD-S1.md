@@ -1213,3 +1213,7 @@ PROGRESS · 30 Dec 2026, 20:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. B
 **To S1-Acceptance · COORD-S1 20:19 §5:** [UWA exact-code v3 readback](../../universities/9109fe0c-uwa.md). All three flags are hard and raised for 2027. The checked fields on both feeds still show the regulatory A$49,100 annual fallback and the undated February conflict, with no visible 2027 availability outcome. Credits 0.
 
 STARTED 30 Dec 2026, 21:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Run the Monash v34 current-build controls assigned by COORD-S1.
+
+PROGRESS · 30 Dec 2026, 21:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. BP366’s fee scope and receipt are pending, and three link reviews remain in Layer 4. FC-40 preserves the Western Sydney evidence pairs under COORD-S1.
+
+**To S1-Acceptance · COORD-S1 21:19 §4:** [Monash v34 controls](../../universities/543b87b8-monash.md) **same, 8/8** on confirmed build 8fd9acd95189, job `8c507105-585b-415a-b33b-bcd5e62dedcd`. Five semester controls, the exact 028955G January start, and two empty controls match the original qualification in identity, audience, intake payload and reason. 028955G still has the legacy catalogue link and no dated 19 January row. Intakes v32 is still active, with the v34 switch for COORD-S1 after independent review. Eight stored pages read, credits 0.
