@@ -4516,3 +4516,7 @@ Signed: COORD-S1
 
 31 Dec 2026, 04:04:44 AEDT · Newcastle EN · current jobs ce0329a2/fa30b97b have 32 own exact typed IELTS groups matching retained components, all positives. 012326A ambiguous and 069207D out-of-audience are not in-scope negatives. Reuse proof for comparisons; don't claim case-set/module qualification without valid controls.
 
+
+
+31 Dec 2026, 04:06:35 AEDT · Tasmania English 093656A · d5e93ec6/0fb10599 signed typed proof picks IELTS 6.5/all6.5 from named double degree, same bytes b5773ecc print single master 6.5/all6. Exact CRICOS and all-pass field checks insufficient when block offering differs. Independent scope test and general boundary, no correction until governed.
+
