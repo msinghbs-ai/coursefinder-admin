@@ -736,3 +736,15 @@ Current bound evidence 49cde457 is another registration (106308K), and the three
 ### 30 Dec 2026, 14:54:15 AEDT · The three handbook keys have independent commencing fee evidence
 
 Federation 116439E and 116451J A$39,600 annual, 116469K A$41,400 annual, verified on the current commencing schedule (0b09b6cb, p2). All three still have zero active 2027 fees. The exact nine-code fee schedule is held (462603); latest named stored dry run 462604 parked nine and parsed zero. The held shared-address link test is a separate decision. Retain the exact cohort for S1-Build/COORD when a new approved reading is available. [Federation's current schedule](https://www.federation.edu.au/siteassets/files/students/fees/2027_higher_ed_commencing_international_student_tuition_fee_schedule.pdf)
+
+### 30 Dec 2026, 14:59:47 AEDT · English — four additional exact withdrawal readbacks
+30 Dec 2026, 14:59:11 AEDT · EN Federation v31 remains current; four independently accepted withdrawals 484512–484515 (0100320,106091M,103251B,089465J) independently rechecked canonical withdrawn and both Website/Zoho v3 empty; 117557B O7/min6.5 retained both, canonical R/L/S7 W6.5. Now 148/169 covered, 21 gaps (17 prior +4); four named courses print only skill scores without overall, writer FOUR_PARTS_NOT_PROVED, English-NoOverallScore pending named approval. No invented overall or replay. FC update 14:35:48: 116439E/116451J/116469K handbook own-code copies 56468fb2/b66f2294/ea8cf920 held shared-address identity (H1 prefix); 085612B continuing-only guide / wrong bound code, commencement not proved. All four stay held; no reading wrong bindings. Lesson: count valid withdrawals as negative coverage, not failed remediation; no overall does not equal no published English.
+
+| CRICOS | Withdrawn row | Governed receipt | Reason |
+|---|---|---|---|
+|0100320|a5ee81ba-9148-4e20-b4b8-32767b1756c2|484512|S/L7.5 R/W6.5; no overall|
+|106091M|be510201-7df0-4bb3-83dc-7d3de050cf2b|484513|S/L7 R/W6; no overall|
+|103251B|ba974ecd-1a1e-4225-bace-3f49d59805eb|484514|S/L8 R/W7; no overall|
+|089465J|b4ed088d-e945-41e3-a100-e788a64b0169|484515|S/L7.5 R/W6.5; no overall|
+
+Canonical and Website/Zoho v3 stable-key exact read back; all four rows withdrawn, no replacement, 117557B retained. S1-UniAdmit 14:20 §3 and 14:32 §6. All 21 active overall-score gaps: 0100320, 023235B, 037206C, 037207B, 037208A, 041559K, 072732A, 088144A, 088971K, 089465J, 097878K, 097978F, 103251B, 106091M, 106092K, 107828M, 109400A, 110818J, 113565A, 114809M, 121314J; prior 17 documented plus four reasons here. 0 new admissions this cycle. Native sheet L12/H19 verified with unchanged metadata/neighbours.
