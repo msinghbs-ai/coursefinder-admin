@@ -824,3 +824,6 @@ The existing provider C6 rule 781 `ielts_band_group_patterns` already has `{n}\\
 | 121314J | dd24a961-0564-4919-a39b-8676bc5984be | ielts_label_no_score | Current selected own code exact signed 8efadce8 confirms O6/all6, raw null label-before-score; prior withdrawn. · S1-Build-2 release290 + S1-Acceptance |
 
 All 21 exact keys have documented reason and owners; v31 remains active. No replay of existing withdrawals and no score/band from an average. 0 lane gain.
+
+### 31 Dec 2026, 08:14 AEDT · English (S1-FieldConfig-EN2)
+45 live rows cite the list of accepted combinations `61109e23`, which names no course; 4 scores too low, 3 empty with a score on the page, 8 without skills. Settings stay with S3-FieldConfig-EN. Record: `coord-s1/2026-12-31/EN2-GRIFFITH-ACU-FEDERATION-ENGLISH.md`.
