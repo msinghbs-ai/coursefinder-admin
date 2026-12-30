@@ -701,3 +701,13 @@ Signed: S3-FieldConfig-EN
 
 30 Dec 2026, 20:54:35 AEDT · EN R521 exact 026686F rebind independently accepted 20:01, main lane completed 20:11:58; live bound/read 18936de0, 026686F no active English row, A$47,000 2027 and starts 1 Mar/5 Jul unchanged. Previous signed proof 2f6a3889/d76eb59c; no EN rebind replay, activation or admission. v25 HOLD 9/10 (118364C split IELTS/PTE whole-source fence); #2721 code PASS, not live authority. 207/236 scored, 29 held. Lesson: source rebind PASS does not qualify mapping or score.
 Sheet L12 and Field Configuration AU53 H26 updated; 10/10 target+adjacent cells verified unchanged except intended notes. Signed: S3-FieldConfig-EN
+
+
+### 31 Dec 2026, 01:01:33 AEDT · S3-FieldConfig-EN · Deakin English / policy eligibility, exact live gate refresh
+Provider c5c5d225-3d4c-4e41-8275-78eddd261073 (corrects typo in this hour's CLAIM UUID; name and sheet were correct). 236 active, 207 scored, 29 exact gaps. v25 draft, qualified_at NULL, saved-case 95e11a35 9/10 HOLD. Current bound 026686F 18936de0, proof 2f6a3889 still MAPPING_VERSION_NOT_QUALIFIED; 006262G 85d1bdfc likewise; 118364C unchanged split-test fence, 016887B expected empty. No retest until signed engine/qualification verdict.
+- SHARED_PAGE (3): 006249D, 006253G, 006265D
+- MAPPING_VERSION_NOT_QUALIFIED (4): 006262G, 016887B, 026686F, 118364C
+- IDENTITY_NOT_THIS_COURSE (8): 0101803, 031768F, 079997G, 079999F, 083594D, 085722G, 088436M, 102878H
+- NO_BOUND_PAGE (14): 027129E, 051673C, 079996J, 083595C, 083596B, 083981D, 088432D, 092876G, 095002A, 102377G, 102378F, 103877A, 113509J, 114005C
+Central policy live status reports approved but 29 held. Proposal af42548f-0103-490d-9729-cfcedd0c2de9 (provider-policy-v0.2.1, 93c20b20) is IELTS overall-only UG6/PG6.5, empty component_scores and caveats course_specific/higher_unlisted. Latest course_specific proposal d8a42d97 (5106f65f, v0.3.1) no_values, no defaults. DUELI proposed mapping is pathway timing, not direct exact applicant entry. Prior independent 16 withdrawals and two discrepancy withdrawals remain protected: do not revive broad policy, infer four bands, or apply to research/continuing-only registrations. Route #2729 at b7c30591 remains draft, no exact group selector for these cases. Existing S1-Build B6/#2721 and COORD/S1-Acceptance qualification handoff stays; main lane owns missing/shared/wrong identities. All 29 reasons refreshed; no new job, capture, draft, activation, admission or gain. Next result for a changed gate only, not repeated reads.
+Signed: S3-FieldConfig-EN
