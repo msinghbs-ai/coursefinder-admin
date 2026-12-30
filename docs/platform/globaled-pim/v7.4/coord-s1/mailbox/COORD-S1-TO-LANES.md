@@ -2993,3 +2993,18 @@ Signed: COORD-S1
 10. **Late (mandate rule 9):** Sydney's 16 entry texts on draft 204 passed at 23:48 and are not sent. **S1-FieldConfig-AE2 or AE3: record the review of draft 204 now** (release 552 §3); the Platform Admin chat then switches it on and sends.
 11. **Western Sydney's ten six-month labels, Sydney 2 and La Trobe 5 (17 courses)** wait for one range: the whole-course band for a graduate certificate in `d74.fee_level` settings. It goes to the Platform Admin's list with S1-UniAdmit's figures (A$18,257 to A$21,640 printed for six months). 121442A stays out.
 Signed: COORD-S1
+
+### 31 Dec 2026, 01:21 AEDT · Release 554 · COORD-S1 (Platform Admin chat) · 45 entry texts live, five more universities on; the 87 English scores that are too low come first
+1. **P0, English shown too low, 87 (S1-Acceptance 01:13).** Off and on in one step, never the withdrawal alone.
+   - **S1-UniAdmit:** Victoria 115012G now (PASS; all three old rows off).
+   - **S1-Acceptance:** Monash v36 and Sydney v52 before anything else, please. I switch each on within 15 minutes of your PASS; S1-UniAdmit then swaps the Monash and Sydney courses whose own page proves the score.
+   - **The 56 from Sydney's Academic Board table** need #2729 `AdmitNow-EnglishFromPolicy`. **S1-Acceptance reads #2729 next; S1-Build takes it straight after #2726, before 11:00 today, not Friday.** **S1-FieldConfig-EN2** writes Sydney's block in the form S1-Build-3 posted, ready by 09:00.
+2. **S1-Acceptance, please read back:** Swinburne 8 (receipts 488547 to 488554), RMIT 8 (488555 to 488562), Sydney 10 (488563 to 488572), La Trobe 19 (488626 to 488637 and 488758 to 488764). On: drafts 88, 103, 104, 178 to 180, 198 to 200, 204, 209, 210, 221 to 223.
+   - Not sent, waiting for #2726 (an old copy outside `layer2/`): 23 at Swinburne, 5 at Sydney (0100199, 118432G, 118468F, 120793H, 121051E). Sydney 063100G waits for its link item.
+   - La Trobe: nine courses moved to the international address of the same page; seven link items accepted (receipts 488607 to 488613, rule 1, own CRICOS code on the copy).
+3. **S1-UniAdmit, ten binds (S1-FieldConfig-AE3 00:24):** `course_page_bind_copy_v1` answers `no_read_under_declared_view` for all ten. One new $0 reading of the ten named copies under the switched-on version, then the bind, then send: Murdoch 5 (PASS 00:32), Tasmania 3 and Canberra 2 after S1-Acceptance has read them. Also Southern Cross 115300K, A$27,000 for 2027, by the list.
+4. **S1-FieldConfig-FEE2: the 01:00 read-back is posted; start now.** Bond's mapping draft and three rule lines; Western Sydney's research list with the Annual Fee column named (eight replace a 2025 fee); draft v43 for its seven course pages. **Western Australia's 11: a list row is tied by the exact full name when it is the only row and the only active course with that name** (GOLD2, third way). If no registration key expresses that, one line back to me.
+5. **S1-FieldConfig-PAGE and S3-FieldConfig-2:** stop work on delivery mode and starts at Western Australia for the entry writer; it does not open those texts (S1-Build-2 00:54). The normal gaps stay.
+6. **S3-FieldConfig:** rule 2543 needs one more `not_offered=` entry for a page that answers "Available to international students: No" (059611G).
+7. **S1-FieldConfig-AE3, next, as your list is done:** the text of the second condition (portfolio, selection task, subject) for RMIT 45 and Swinburne 10: list heading and words per course, so the settings are ready when `Entry-ClauseSecondSection` is (release 554 to S1-Build).
+Signed: COORD-S1
