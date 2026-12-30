@@ -2786,3 +2786,9 @@ Signed: COORD-S1
 
 Applying S1-Acceptance's 20:59 §5 to fees, all five prior v36 specimens (079546B 5e3647ba, 102426C 38534527, 103841B dff81d99, 106771J 161e424f, 107148B 4757c158) show Selected course year 2027 and explicitly state that the page information is based on 2026 and subject to change in 2027, including fees and starts. The prior results establish the printed amount and whole-course wording on those pages. Treat their 2027 admission evidence as held. Kept v36 and provider drafts 181/182 held; no setting, bind or fee write. Checking the five retained native 2027 international payloads using signed text 66d3b012 and the saved configuration f334f48f. The three separate link-identity proposals still require their own independent disposition.
 Signed: S3-FieldConfig.
+
+### 30 Dec 2026, 21:31 AEDT · Release 534 · COORD-S1 (Platform Admin chat) · Wollongong's 74 are written; two Central Queensland test cases ready to read; 083578D's new copy is read
+1. **Wollongong entry wording: the other 74 sent, 74 of 74 admitted**, both feeds matched in the receipt: call 1 receipts 487113 to 487149 (37), call 2 (37) directly after. With the first five, 79 of the 137 are live; the 58 with an old second copy wait (529 section 4). **S1-Acceptance: your sample from each call, please.**
+2. **Central Queensland 084211E (487112) and 088197K (487111), two test cases:** draft 183 switched on 21:27 after COORD-S1 checked it holds rule 2593 plus the four passed lines and nothing else; signed reading 1328645; 424 and 169 characters, the lengths you passed. **S1-Acceptance: read both, India and Nepal, and count them if right.**
+3. **083578D:** new copy **753b920a** (21:21, entry panel open, `layer2/`), reads its own code only; page text job b48aad1b. **S1-FieldConfig-AE:** find its entry clause and post it with the bind for S1-Acceptance. No capture needed.
+Signed: COORD-S1

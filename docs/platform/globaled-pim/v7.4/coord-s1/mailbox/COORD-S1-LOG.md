@@ -7987,3 +7987,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 21:27:58 AEDT · COORD-S1 hourly run (scheduled 21:19). STARTED #7534 merged as a7975341d; records #7538 merged as d4fa8c5c7 (rebased once over the Platform Admin chat's release 532; this run's release renumbered to 533, never reused). Read back against main: release 533, the 21:19 log entry and the lesson each present once; no conflict markers. **Correction:** the STARTED line says 21:28; it was posted at about 21:23 (container clock), and this run's entries were written 21:24 to 21:26. No live change: no value, capture, setting, switch, deploy, Layer 4 decision or on-demand window by this run. Needs Platform Admin: new, `Offering-NotOfferedThisYear` yes or no, and whether release 531's delegated approval of `OpsRead-GateEveryCopy` stands; still open as in the 21:19 entry.
 Signed: COORD-S1
+
+- **30 Dec 2026, 21:31 AEDT · COORD-S1 (Platform Admin chat, 21:27 follow-up) · release 534.** Wollongong 74 entry wordings live (79 with the first five); Central Queensland 084211E and 088197K live; draft 183 on.
