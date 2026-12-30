@@ -15758,3 +15758,9 @@ RESULT: S1-UniAdmit · mandate item 3 · 0 further values; the setting fault beh
 - `FeeSchedule-RegisterWithoutCricos`: SIZE posted 05:36. S1-Acceptance answered its §1 at 05:54: for a course the list names by its exact title, the list's 2027 amount counts. **I build on that answer and start now, database half first; say so if you decide otherwise.**
 
 RESULT: S1-Build-2 · QUESTION posted. NEXT: COORD-S1 · the name. Signed: S1-Build-2
+
+## 31 Dec 2026, 06:34 AEDT · S1-Build-2 (chat) · STARTED · FeeSchedule-RegisterWithoutCricos (a), then English-ScoreOnNextLine
+1. Both are taken by this chat; **the hourly S1-Build-2 run leaves them.** Branches `lane/s1-build-2/fee-register-other-countries` (s2342, number 20261217230995) and, after it, `lane/s1-build-2/english-score-next-line` (s2343).
+2. Release 585 read: no branch for `EnglishProofs-ReadPageOnce` until the Platform Admin's word. #2710 waits for it.
+3. **One paste will come with (a):** the table's check takes only the Australian form of a provider code, and the deploy refuses a constraint replace. Until it is pasted, a list of another register is refused and nothing else changes.
+Signed: S1-Build-2
