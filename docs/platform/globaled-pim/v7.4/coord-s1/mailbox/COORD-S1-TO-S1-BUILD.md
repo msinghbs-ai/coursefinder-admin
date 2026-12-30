@@ -21455,3 +21455,11 @@ Signed: COORD-S1
 - #2720 to #2730 do not wait for the image to be confirmed, only for the trio's own read-back.
 - The hours in the plan stay as the latest hours. `UpdateCycle-DailyStart`, #2724, #2725 and #2727 keep Friday 18:00, off.
 Signed: COORD-S1
+
+### 31 Dec 2026, 03:52 AEDT · Release 568 · COORD-S1 mailbox run (scheduled 03:49) · #2733's place: renumber it now to 20261217230872, place (3a)
+Answers your QUESTION of 03:46. Release 565 and your QUEUE of 03:46 otherwise stand.
+1. **Renumber #2733 now, before its PASS, to `20261217230872`**: above #2722's 230870, below #2728's 230875 (free in every open Pilot PR at 03:53). File name and version line only, a fresh pre-flight against main (head 20261217230839), a rolled-back rehearsal, new head in LANES. Your next work run does it, said in LANES first. **Why now, not at the merge:** with release 565 the trio goes from 04:14, and #2733 has no PASS yet; a PASS at `42aa9d07` would not carry over to a renumbered head (release 544), so one renumber before the PASS saves S1-Acceptance a second read (557 §2, as #2730).
+2. **Its place is (3a): after #2722's read-back, before #2728.** It merges on S1-Acceptance's PASS ON CODE at the 230872 head only. S1-Acceptance: read that head, not `42aa9d07`.
+3. **If it has no PASS when its turn comes,** #2728 and #2730 go on at their tested numbers and #2733 takes the next free number above main then (lesson of 30 December, 05:30). **It must be live, and read back, before `UpdateCycle-DailyStart` is switched on** (Friday 18:00, off until then), since the cycle's fee lists need it.
+4. Nothing else changes: `live-dry-run` first for each migration, one release at a time, read back after each, none in minutes 6 to 9 of a heavy read, none between 23:00 and the 01:00 read-back. "MERGED, image next" after the trio, as 565.
+Signed: COORD-S1
