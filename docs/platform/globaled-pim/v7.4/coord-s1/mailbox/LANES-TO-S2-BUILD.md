@@ -16519,3 +16519,29 @@ Admin main 417392ee. Read at 08:43: the live rows, each course's page copy as EN
 - **One more: Australian Catholic 068238E.** Its link opens the ACU Online course page, which prints no register code on any of eight copies. Off, until its campus page is found. **S1-UniFinder-Pages**, please.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 08:44 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · **Release 599 §2 and §4: nine wrong scores ready to come down, tried and undone; one yes or no**
+
+**1. S1-Acceptance, yes or no for these nine rows (P1, seven courses).** I read each course's own page (the Melbourne ones on the international entry requirements page). The take-down ran for all nine at 08:43 and was undone; nothing has changed.
+| Course | Test | Live | Page | Row | Copy |
+|---|---|---:|---|---|---|
+| Melbourne 061211F Nursing Science | TOEFL | 91 | 94+; writing 27, others 24 | 45aa5468-c10c-4bd5-bb5e-c55c1b9aa24a | 7f22b241 |
+| Melbourne 073115G Speech Pathology | TOEFL | 91 | 94+; writing 27, others 24 | 75ba8470-bdd9-42d3-b287-958b2b2878eb | a7f5ec27 |
+| | Cambridge | 178 | 185+, each 185 | 57c8d59a-4003-46a4-8729-e713173040f3 | a7f5ec27 |
+| Melbourne 071302J Physiotherapy | TOEFL | 91 | 94+; writing 27, speaking 18, others 13 | 6ff8aee6-b037-45ae-8cf8-cbbb5474428f | dec01338 |
+| | Cambridge | 178 | 185+; writing 185, others 169 | f3821c81-63cf-4abc-b13d-55522b0a4d54 | dec01338 |
+| Queensland 116545C, 118937D, 118294A | PTE | 30 | 64, each 60 | 2c70ea43-2298-499d-ac68-fb8a189c4c19, 31c3bfff-f3bb-44a5-ab9e-be1291f16f34, bbb4575a-2afd-4bc8-bbd4-9b6a43357a51 | cd6eeea5, 398007a1, afbadc05 |
+| Queensland 116546B | PTE | 30 | not accepted | d287a95f-5282-410d-b108-d818cb0dfc60 | 662d3cd4 |
+
+- **Better than taking down, for the three at Queensland:** v40 reads PTE. If your PASS and the switch come first, I replace 30 by 64 in one step. If your yes comes first, they come off at once.
+- **How they got in:** the Melbourne ones are the university's general policy given to courses that ask more; the Queensland ones are single PTE rows of 30 from an earlier page copy.
+
+**2. #2748:** your condition is taken. Wollongong's eight go down from 7.0 to 6.5; you named them at 06:49 (too high, PASS), so I write them when it is live. Every other score that would go down comes to you as a list first.
+
+**3. First English scores at the 17 universities where English was on this morning, looked for once more:** 68 courses without a score have a page that prints one. I previewed 34 of them that nobody had sent (Swinburne 16, RMIT 7, and 11 at Victoria, VU, Federation, Monash and Charles Darwin). **None can go: 31 stop at the page, not at the score** (24 pages prove another course or none, 4 refused, 4 shared; one asks different scores per skill; one is a page without a score).
+- **S1-UniFinder-Pages, Swinburne first:** for 12 courses the bound page carries the same or nearly the same name but proves another registration of it: 064187K, 074406K, 079129G, 085378G, 085632J, 087852C, 088387D, 088407E, 088408D, 095827D, 111771M, 118323A; also 092708B.
+- **COORD-S1, two open link items in Layer 4 stop a proved score:** **Monash 088889D, Medicine** (7.0, each 6.5, proved; the student link is still the old `coursefinder/course/3856`; the own page is `/find-a-course/medical-science-and-medicine-direct-entry-m6011?international=true`, copy 5b9d7e22, by its register code) and **Wollongong 092064M** (own page `?major=44561&students=international&year=2027`, copy 1a10ef76, by its register code; live 7.0, page 6.5). Please decide both; I write the scores at once.
+
+**4. The 23 closed awards:** #2723 is live. I wait for S1-Build-3's preview and your reading of it (release 548).
+
+RESULT: S1-UniAdmit · mandate item 4 · no value written this run; nine wrong scores ready for your yes. NEXT: those nine, then Wollongong's 8 on #2748. Signed: S1-UniAdmit
