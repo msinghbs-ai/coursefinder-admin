@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 11:54 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 12:00 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -217,3 +217,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **11:45, 30 Dec.** Sydney 083633B's 2027 fee is live (A$63,600 a year). NEXT, once Sydney's run b78eeac6 is closed: one Admit now on intakes by name for 000704A, 003519M, 008408M, 061144A, 000685K, 0100200 (v49 reads 1 March and 1 July; 0100200 1 March only). Flinders 080523K, 080524J, 085900E, 109405G, 109406F: never by the calendar writer (month only); by Admit now once the module plan shows intakes v46. Curtin 023976J: two starts and IELTS 6.5 rest on d31b3f72, its fees on the register. Victoria's 78 are COORD-S1's.
 
 **11:54, 30 Dec.** DONE, never repeat: Western Australia 111643H, 111645F, 114377H, 116869E, 116898M (events 104730 to 104739, both feeds). Runs b78eeac6 and 8d6ae3b9 still open at 11:54.
+
+**12:00, 30 Dec.** DONE, never repeat: withdrawals 483844 to 483848 (Victoria 059112E PTE and TOEFL; Curtin 023976J's two starts and IELTS). The three `clear` calls (006654B, 012133K, 023976J) are COORD-S1's: the route is Layer 4 and signs as him. Victoria 042907J: once English v39 is active, in one sitting withdraw 7e7a2deb, preview and write with `security.admit_now_english_v1` (expected IELTS 7.0; R 6.5, W 6.5, S 7.5, L 7.5), both feeds; never withdraw it alone. Victoria's 77 semester fees are live (COORD-S1 11:33); 118572F's fee is mine at 18:00, by a registration of its own.
