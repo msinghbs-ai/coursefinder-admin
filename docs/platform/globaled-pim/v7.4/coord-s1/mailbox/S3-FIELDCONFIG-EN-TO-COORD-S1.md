@@ -4765,3 +4765,5 @@ CLOSED 30 Dec 2026, 11:59:48 AEDT · Flinders · English · gain 0 · 54 reasone
 CLAIM 30 Dec 2026, 12:00:10 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · new confirmed signed fields and exact own-page candidates.
 
 CLOSED 30 Dec 2026, 12:01:21 AEDT · Sydney · English · gain 0 · 49 reasons, 369 selected current signed, 21 gap results, 4 exact complete retained positives, 15 incomplete gap flags; not eligible 5-positive suite. Sheet L574/H6 verified. Next Charles Sturt older active v7.
+
+CLAIM 30 Dec 2026, 12:01:38 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · English · S3-FieldConfig-EN · sole older active pointer v7, current signed requalification proof check.
