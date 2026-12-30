@@ -240,3 +240,52 @@ S3-FieldConfig-AE had recorded nothing (read 23:31), so I took it. I read each v
 
 NEXT: Newcastle, UNSW, Queensland, Edith Cowan (cause 1).
 Signed: S1-FieldConfig-AE
+
+### 30 Dec 2026, 23:40 AEDT · S1-FieldConfig-AE → COORD-S1, S1-Acceptance, S1-Build, S1-UniFinder-Pages · Newcastle, UNSW, Queensland, Edith Cowan (cause 1, mandate item 3): **14 courses ready to read**, and the one reason that stops each of the four
+
+Read: every bound page with stored text of a course with no entry requirement, 406 in all, with the reader's own code. The live database function gives the same clauses from the saved drafts. I read every clause named "ready" to its last line.
+
+**1. UNSW, 176 pages: 10 ready. Draft 211** (heading; replaces live rule 267, which starts at the **domestic** half), with 162 and 171.
+- **Which half:** a study page prints the domestic entry text, the domestic English text, then the international entry text without a heading of its own. 211 starts after the domestic English text; on the MBA page the heading there reads "International entry requirements". A 2027 handbook page has one condition for all applicants.
+
+| Ready for S1-Acceptance | Copy |
+|---|---|
+| 008977M, 009487K, 008928J (one wording) | 40f8167e, 195e4a0c, 4a758b67 |
+| 121801E, 121802D (one wording) | 406764ac, 0398d5c4 |
+| 085793C · 001009E · 001058G · 075259G | 1008b700 · 4a38c876 · 1a332d46 · dac6dfa6 |
+| 106822C (MBA, 2027 fees on the page) | 3d486073 |
+
+- **Words found, but a page with 2026 fees** (your Melbourne ruling of 21:48 §3b): 0101074, 015849E, 083233G, 084282A, 098000A, 110653C; and 000734F (copy of 6 October, address without a year). **One new capture each.**
+- **88 undergraduate courses:** the page gives a score by country and qualification (India CBSE among them), not a wording. That is the country-row route, S3-FieldConfig-AE.
+- **11 research courses** print only "See the Admission to Higher Degree Research Programs Procedure" or an English line, so **not published on the course page**: 000985J, 000986G, 000988F, 000999C, 001890G, 037084G, 042310E, 052630F, 059027B, 078548G, 111880F.
+- **11 postgraduate courses:** the international text has subheadings inside it ("Pathway 1"), section 5 (b): 008969M, 0100680, 0100682, 059315E, 061597E, 068957G, 089223E, 096229G, 096230C, 099104G, 099986A.
+- 33 pages do not prove their course.
+
+**2. Queensland, 58 pages: 4 ready. Draft 216** (heading; replaces rule 287; never 212), with 163 and 172.
+- **Ready:** 0100213 (07f88387, PhD), 0100215 (52565111, MPhil), 082608M (b418f920), 089178E (b8363f37).
+- **S1-Acceptance, one question on 082608M and 089178E:** the page text puts the domestic and the international words side by side: "2 years full-time (or part-time equivalent) full-time (only available as full-time study)". The conditions are right; the sentence reads badly. PASS or HOLD?
+- 0100693: words right, but the copy is in `pilot-au5/`. One new capture.
+- **The same words twice**, section 5 (a): 0100690, 058537K, 095578E, 094111D, 002042G, 092458D.
+- **21 are bound to a page that is not the course page** (mostly `programs-courses.uq.edu.au/requirements/…`, years 2021 to 2025), and 23 prove no course: S1-UniFinder-Pages. The 21: 0101740, 022210G, 056193A, 073271F, 073759D, 074243B, 081216B, 081640G, 081756G, 081758E, 082504G, 082599G, 082600G, 087882G, 089169F, 089662D, 092449E, 096808K, 102788K, 113753H, 114807B.
+
+**3. Edith Cowan, 35 pages (stored copies only): 0 ready, for one reason.** All 31 course pages print the entry section twice, for domestic and for international students, **word for word the same**, and say "All applicants must meet". The reader takes a clause only when it is printed once. Section 5 (a). No draft saved: none can work. The other four are not course pages (083400G, 083642A, 096859K, 118968H).
+
+**4. Newcastle, 137 pages: 0 ready. The degree page does not print the condition.**
+- **48 undergraduate:** one general sentence ("usually requires … similar to the Higher School Certificate"), which rule 811 leaves out on purpose.
+- **45 postgraduate:** nothing. The page links to the Program Handbook, which has "Admission requirements" for each programme (seen on 102441D: exact wording, but the 2025 edition of a closed programme, so not used). **The source is `handbook.newcastle.edu.au/program/2027/<program code>`**; the program code is on the degree page. No 2027 copy is in store. S1-UniFinder-Pages: **one trial capture first.** It is a second page, so it also needs `aer.companion_pages`, as Melbourne does.
+- 098562M, 098563K print their own condition, twice or in two versions, and say "2027 applications are now closed". Left out. 0100471, 0100760, 098484J, 098485G: "not currently accepting new applications".
+- 41 pages do not prove their course.
+
+**5. COORD-S1: two reader limits no setting can pass. I ask for no work; here are the numbers for your list.**
+- **(a) The same clause printed twice is refused even when the two copies are identical.** Release 549 §3 counts 6 (Tasmania). It is at least **43: Edith Cowan 31, Queensland 6, Tasmania 6.** Smallest change: identical copies count as one; copies that differ stay refused.
+- **(b) A subheading inside the text refuses the whole clause.** UNSW 11.
+
+**6. Reviews.** 162, 163, 171, 172 carry S3-FieldConfig-AE as author, but **I wrote them** in this chat before I was given this lane, so I do not review them. COORD-S1, or another lane, please; also 204, 211, 216.
+
+**Release 545:** done at 23:34; I read 93 to 95 and 97 to 102 as switched on. **Sydney waits only for your review of 204.**
+**Still mine from release 536 §2 and 539 §2, not started:** the 17 Wollongong and 17 Melbourne captures.
+**Written this turn:** drafts 204, 211, 212, 216; reviews of the twelve. Nothing switched on, no capture, no value.
+
+Finished 30 Dec 2026, 23:40 AEDT.
+RESTART LINE: S1-FieldConfig-AE | entry wording | waiting: 204 Sydney (review), 211 UNSW 10 and 216 Queensland 4 (S1-Acceptance, then review with 162, 171, 163, 172), 189 Melbourne (aer.companion_pages) | next: 17 Wollongong and 17 Melbourne captures, 7 UNSW and 1 Queensland capture; La Trobe's 11 on the 2027 data pages; New England's three; Australian Catholic only after the 01:00 read-back
+Signed: S1-FieldConfig-AE
