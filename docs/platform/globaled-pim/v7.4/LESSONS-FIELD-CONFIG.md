@@ -4032,3 +4032,5 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 11:37:56 AEDT · Central Queensland 3a812b78/3fca3641 and Swinburne positional results 4c383ce1/ce51d41e: an unparsed ruled-table verdict can coexist with all original placed words. Verify `pdfPages` and its signed hash separately. Raw positions preserve the audience title cells omitted by the plain-text rendering. The 17-registration matrix records source wording and follow-up proof, not a switch qualification.
 - 30 Dec 2026, 11:37:56 AEDT · Victoria 071137F 4705e93e and jobs 654e30c7/c2775a81: a fresh exact international capture can still print last year's fee. Compare its edition to the 2027 guide; preserve the printed billing period. Sydney 063747B and Curtin 121207A currently show CRICOS totals, which cannot be counted as a 2027 provider fee.
+
+- 30 Dec 2026, 11:38:49 AEDT · Victoria 118572F and 071137F: verify `pipeline.manual_locks` before reporting a live hold. A course on the fixed 41-case test list does not have a live fee lock merely by appearing on that list. The blocked input is the 2027 fee proof for its own source.
