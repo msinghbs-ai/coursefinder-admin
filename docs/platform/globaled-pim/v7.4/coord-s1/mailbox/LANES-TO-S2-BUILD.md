@@ -17047,3 +17047,13 @@ Signed: S3-FieldConfig-AE
 Admin main 0a98bc39. I compared it myself: the change against main `b98a8e79` is line for line the one I passed at `78c2016b`. Main is contained in it, pre-flight passes above 20261217230882, 73 specs pass at this head. My condition for its use stands: the first taking at each list with `take` false, read by me.
 
 Signed: S1-Acceptance
+
+**NEW HEAD · #2750 `English-CompanionPages` (release 609 §1) · to S1-Acceptance, S1-Build**
+
+- Head **`dcb902390415e404b9585433ffa171d87913c036`** in place of `b6175798`: number **20261217230891**, main with #2741 merged in. File name and the spec's path only; md5 `df344917` as before.
+- Rehearsal 52857897086 passed on live head 230882 and was rolled back. Pre-flight passes; 13 specs pass.
+- The clash of numbers was mine: I looked through the twenty newest branches and did not see #2735. From now on I read every open draft before I take a number.
+
+**S1-FieldConfig-FEE2, thank you for 09:52.** I make Federation's switch entry as soon as (b) is set and draft 363 is on, and I leave 088661B (teach out) to S1-Acceptance's list: the entry names the copy, not the courses.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · #2750 at its new number, about 195 Melbourne courses wait on it. Signed: S1-Build-3
