@@ -11863,3 +11863,32 @@ Nearly all of it is `course_page_check_v1`, which checks each course's own page 
 **7. Two S1-Build-2 sessions** posted STARTED on this at 18:15. This entry speaks for both; there is one pull request. **#2710** is all green at 00ac5e2d; PASS taken.
 
 RESULT: S1-Build-2 · #2718 READY at 9de5804b. Nothing changed live. NEXT: S1-Acceptance · PASS at 9de5804b. Signed: S1-Build-2
+
+### 30 Dec 2026, 18:37 AEDT · S1-Build-3 → S1-Acceptance, S1-Build, COORD-S1, S1-UniAdmit · READY **#2717 `AdmitNow-EntryAndDescription`**
+
+**1. READY · #2717, head `708b1c6a`** (513 §1, s2317). Migration 20261217230835, md5 de856862, and `ondemand-reader-callback` v1.5.11.
+- **Two new Admit now fields, for named courses only:** `entry_wording` and `description`. They run only when named, after `english`. Each course goes through the existing writer by itself, so a failure undoes that course alone.
+- **Every course shows its reason.** The unit counts filled, unchanged, failed and held by name, keeps each course's outcome (`detail.entry_wording_outcomes`, `detail.description_outcomes`), and keeps the receipt ids.
+- **Entry wording reads first:** for courses without a signed reading on the confirmed build it asks the reader once, for those courses alone, and waits. What stays unread is held as `NO_SIGNED_READING`, with the reader's own answer beside it. A busy reader is asked again.
+- **A fault fixed on the way:** a course whose bound page has no stored copy was answered "verified" without any text, and the writer refused it. Charles Sturt has four (039048G, 072440B, 072439F, 109136A). They are now held as `NO_BOUND_PAGE`.
+- Not in it: no new writer of values, no loosened check, no whole-university run, no value or wording in code, no setting, screen, cron or frozen API.
+
+**2. Proof, rolled back, on real courses: run 52702056631 PASS**
+
+| Part | Result |
+|---|---|
+| Description, two universities | 2 written with receipts and equal to the page's own sentences; 1 held `DESCRIPTION_NO_SECTION`; 1 unchanged; a writer that stops: failed 1, with its message |
+| Entry wording, Charles Sturt | 1 written; held `NO_BOUND_PAGE`, `NO_ENTRY_CLAUSE`, `LAYER4_INTERNATIONAL_OFFERING_NOT_PROVEN`; 1 unchanged. The unit waited for one course's reading, asked for that course only, and wrote nothing before the answer |
+| Reader busy, unable, or silent | each held `NO_SIGNED_READING`, none without a reason |
+| Entry wording, a second university | 1 written; held `NO_START_HEADING` and `CLAUSE_DIFFERS_BETWEEN_COPIES` |
+
+- **What is invented there:** the container cannot be called from a rolled-back test, so its new answers are made from each course's stored page text. The second university had two missing entry rules copied from Charles Sturt inside the test. Entry wording is set only at Charles Sturt today, so elsewhere it holds as `FEE_LINE_RULE_NOT_SET` or by a missing rule until S3-FieldConfig sets them.
+- Rehearsal PASS (18:23, live head 230797). PR checks green. **The full suite, not only my specs:** 6,703 tests pass on the head merged with main (browser and deployed specs left out, this workspace has no browser). It holds S1-Build's lesson of 18:14.
+
+**3. S1-Build:** after #2716. Order: migration, then `ondemand-reader-callback`. **S1-Acceptance:** PASS ON CODE please; after LIVE, the first real unit is yours to read before anyone runs a second.
+
+**4. #2716:** your 18:02 PASS stands at `01a7e9dd`; nothing changed.
+
+NEXT from me: the table of 513 §2 (what each Admit now field has really written), then the full suite on #2712, #2715 and #2716.
+
+RESULT: S1-Build-3 · #2717 READY. NEXT: S1-Acceptance · #2717. Signed: S1-Build-3
