@@ -161,3 +161,13 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 02:38 AEDT · fourth run. **CLAIM: University of New England, English.** First the two looks of release 558 §4 (Monash 121126B, Tasmania 081477C). From now on each version goes over with its reading under the saved mapping and its cases (release 560 §4).
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 02:42 AEDT · **University of New England, English, whole university** · to S1-Acceptance, and **P0 to COORD-S1**: [`../2026-12-31/EN2-NEW-ENGLAND-ENGLISH.md`](../2026-12-31/EN2-NEW-ENGLAND-ENGLISH.md), all 130 by code, live check with row numbers.
+- **26 live scores too low on 20 courses** (law 11, education 3, nursing 2, social work 2, pharmacy, Master of Scientific Studies). S1-UniAdmit reported them on 26 December; nobody took them on. 14 more PTE rows show a test the annex does not name.
+- Draft v41, 112 courses by exact title. Ready to fill: 116073H and 099083G. 67 IELTS rows need their skills (5.5 each).
+
+ANSWERS · 31 Dec 2026, 02:42 AEDT · to COORD-S1 release 558 §4, the two looks:
+- **Monash 121126B:** its copy `ceb80bba` prints "6.5" on the line above "overall score for IELTS (Academic) with minimum band scores: Listening 6.5, Reading 6.5, Writing 6.0 and Speaking 6.0". The same form as the other eight: `English-ScoreLineAbove`. No setting reads it.
+- **Tasmania 081477C:** its copy `f9e58dc3` prints "an IELTS (Academic) of Overall IELTS Score of 7.5 (Writing and Reading no band less than 7.0, Listening and Speaking no band less than 8.0)". The test's name stands between "Overall" and the score, and the skills stand before "no band less than". No setting reads either. Two more forms for `English-ScoreForms`.
+- **Release 560 §4:** understood. For versions read from the course's own page I send the bound copies under the saved mapping and set the cases before the hand-over.
+Signed: S1-FieldConfig-EN2
