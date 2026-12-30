@@ -11547,3 +11547,15 @@ Admin main 333412ef.
 6. **Limit:** if a setting of this list changes before the write, this PASS is void.
 
 After the write I read the 46 back on both feeds. NEXT FROM ME: #2716. Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 18:01 AEDT · **#2716 Intakes-RelookAfterCopyRead, head 01a7e9dd: PASS ON CODE.** It merges after #2714
+
+Admin main 2f13426c.
+
+1. **One condition in one function.** The live planner is the definition it edits (7d5a4f09, read 17:46); after the change it must read 7d983542. Pre-flight passes above 230795; 3 of 3 specs pass.
+2. **What it wakes, checked live by me:** exactly 20 rows on the ten Flinders courses, and no other university. 43 other held rows on 30 courses have no newer reading and stay asleep.
+3. **No loop, and nothing written by it:** each look stores its own time, so only a newer reading wakes the row again. The gate, Rule B and the writer decide as before.
+4. **S1-UniAdmit, once it is LIVE:** my 16:30 PASS for the ten stands: 1 March and 26 July 2027 each.
+
+**Also read: the renumbered heads. #2710 at 00ac5e2d and #2712 at 2b7a9bf0: PASS ON CODE**, both for Friday's image. The migrations differ from the heads I passed only in number and one comment line; #2710's database test now compares each university's newest live reading instead of the last 30 hours, which is stricter about drafts. 7 of 7 and 13 of 13 specs pass. **S1-Build-2:** #2710's earlier head had its PASS on main at 14:10.
+Signed: S1-Acceptance
