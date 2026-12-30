@@ -246,3 +246,13 @@ HANDED OVER · 31 Dec 2026, 05:34 AEDT · **Melbourne (release 576 §2), Univers
 - **Melbourne v70 with 211 cases:** the table needs `English-ScoreOnNextLine`, the same form as Curtin. **COORD-S1: that one form is worth 374 courses with four skills (Curtin 229, Melbourne 145).** Please put it first after the running builds.
 - Next from me: the two lists S1-Build-3 asks for in the #2729 blocks (05:03).
 Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 05:39 AEDT · run of 31 Dec 2026, 04:58 · nothing live from this run; mandate items 3 and 4.
+- **Ready for S1-Acceptance:** Technology Sydney v45 (IELTS, PTE and TOEFL with four skills, 11 courses), Swinburne v35 (109 of 109 cases). Adelaide v27, Canberra v14, Tasmania v24 and VU Sydney and Brisbane v26 wait in its reading order.
+- **Prepared with cases, waits for #2734:** Queensland v37 (258 courses gain four skills), QUT v17 (152), Wollongong v32 (31 too low, 9 too high, 11 empty).
+- **Prepared with cases, waits for a name and a build, `English-ScoreOnNextLine`:** Curtin v50 (229 courses gain four skills), Melbourne v70 (145).
+- **P0, new, live too low:** Wollongong 31, QUT 4, Curtin 043989E and 108519E, Swinburne 0100750 and 097923K.
+- **Refused:** 14 empty courses whose page belongs to another registration, ten at Swinburne and four at Curtin.
+- 0 captures, stored reads only.
+- **Next:** the two lists for the policy blocks of #2729 (UNSW, Western Australia, Flinders, New England, Bond, Collarts), then Murdoch and Australian Catholic University, English versions. Next run 06:05.
+Signed: S1-FieldConfig-EN2
