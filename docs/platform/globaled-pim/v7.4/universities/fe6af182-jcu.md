@@ -1074,3 +1074,46 @@ Fresh signed fields job acfbf8d7-580e-4eb1-b33a-032ea8d75c72, no new English job
 | 085453A | e6680659-d46c-4f48-89e2-213e3746b17d | f6edf78a-bc52-4467-a499-337bb4c5c832 | true | Band 1 | 3f38a06f-622f-45c4-9047-aa56e4b6b26d 6 {"reading":6,"writing":6,"speaking":6,"listening":6}; 0314b9c7-9657-41a1-aa9a-9d585a8a5bf5 74 {"reading":18,"writing":18,"speaking":18,"listening":18}; 2ed9c015-b89d-4340-b4df-7c5b564d207d 52 {"reading":52,"writing":52,"speaking":52,"listening":52}; 27afdb45-642a-4d3f-a55a-85fe58959099 169 {"reading":169,"writing":169,"speaking":169,"listening":169} |
 
 - 30 Dec 2026, 06:56:51 AEDT · Clarification to the text-build count above: 13/15 signed text results are ab625ae58695; 121760J and 010441C are 8a2ea87ea80b, all same-hash fenced and nontruncated. This changes no disposition.
+
+### 30 Dec 2026, 22:11:26 AEDT · JCU ancillary CRICOS metadata · release 536 §4 · draft v22
+
+- [MBA (24 credit points)](https://www.jcu.edu.au/courses/master-of-business-administration-24-credit-points?international) prints `course_cricos=121760J` and `course_cricos_future_year=121760J`. [Diploma of Tourism, Hospitality and Events (Pathway)](https://www.jcu.edu.au/courses/diploma-of-tourism,-hospitality-and-events-pathway) prints the corresponding two tags with `113866K`. Both rendered DOM heads contain the literal `<meta name="course_ff-ancillary_cricos-message" content="1086779">`. The code is not printed to students on either page. Existing signed same-hash reads 878ab428 and 8b69004b reproduce the extra number on bound evidence 152b6bab and f9e96fe9.
+- v22 is stored and structurally valid. It adds only `identity.cricos_code_forms = ["^[0-9]{6}[A-Za-z]$","^0[0-9]{6}$"]` to cumulative v21. Active pointers are still fees v19 and intakes v21. Every active JCU registration matches a proposed form, including the seven-digit positive 0102134.
+- Read-only fixture over existing signed/fenced stored results: 29 affected course bindings, 22 distinct evidence copies. In 18 bindings the only candidate remaining is the registered code. Ten still name a different registered course, and 081368G retains a live other-course/shared evidence conflict on 59ff1185. Retain all eleven holds for the independent check. The no-code negative 069811F still emits no code (its existing exact-title identity is independent). Controls 121154J and 086003G retain their only code; the latter is a domestic control and remains ineligible for international data. Neither matching codes nor a draft proves field admission.
+- A trial write of `fields_v1` results would become eligible for the live identity function's latest-result lookup before independent qualification. No override read was persisted. COORD-S1/S1-Acceptance to confirm the 18 on the governed read and recheck the 11 holds before any admission. No capture, activation, new value, or receipt.
+- 129 courses. Coverage gaps remain links 10, fees 59, dated intakes 82, deadlines 129, scored English 13, broad academic entry 35, descriptions 26, and course-level delivery 75.
+
+| CRICOS | Stored evidence | Signed fields job | Proposed codes | Existing identity disposition |
+|---|---|---|---|---|
+| 0100968 | 7a97b281 | 2473a39c | 081368G | contradiction_other_active_code |
+| 0102134 | 7801a1e5 | f74b8347 | 0102134 | contradiction_unmatched_code |
+| 069811F | 4183ff8e | 16369609 | None | matched |
+| 081132F | 0937811c | 2473a39c | 081132F | contradiction_unmatched_code |
+| 081339B | 59ff1185 | 2473a39c | 081368G | contradiction_other_active_code |
+| 081358K | 7a97b281 | 2473a39c | 081368G | contradiction_other_active_code |
+| 081362C | 7a97b281 | 2473a39c | 081368G | contradiction_other_active_code |
+| 081368G | 59ff1185 | 2473a39c | 081368G | contradiction_other_active_code |
+| 081377G | e0455a66 | 2473a39c | 081386F | contradiction_other_active_code |
+| 081379E | 4ffc35c9 | 2473a39c | 081386F | contradiction_other_active_code |
+| 081385G | e0455a66 | 2473a39c | 081386F | contradiction_other_active_code |
+| 081931G | 7a97b281 | 2473a39c | 081368G | contradiction_other_active_code |
+| 086003G | b095dbc4 | acfbf8d7 | 086003G | matched |
+| 086005F | 5ff20c44 | 2473a39c | 086005F | contradiction_unmatched_code |
+| 086285D | 28a5b80f | acfbf8d7 | 086285D | contradiction_unmatched_code |
+| 096264D | 20eaddd0 | 8b69004b | 096264D | contradiction_unmatched_code |
+| 098478G | c5d9f598 | 2473a39c | 098478G | contradiction_unmatched_code |
+| 102256E | 8d1008fa | 263d9025 | 102256E | contradiction_unmatched_code |
+| 106731F | 7a97b281 | 2473a39c | 081368G | contradiction_other_active_code |
+| 106733D | e0455a66 | 2473a39c | 081386F | contradiction_other_active_code |
+| 107243C | 9fc9a7f8 | 2473a39c | 107243C | contradiction_unmatched_code |
+| 107244B | 7abc3759 | 2473a39c | 107244B | contradiction_unmatched_code |
+| 107829K | 1a0397c5 | 8b69004b | 107829K | contradiction_unmatched_code |
+| 108976B | 8c25f67f | f74b8347 | 108976B | contradiction_unmatched_code |
+| 109381K | 08172eef | 8b69004b | 109381K | contradiction_unmatched_code |
+| 113866K | f9e96fe9 | 8b69004b | 113866K | contradiction_unmatched_code |
+| 118036H | f56fd5a3 | 8b69004b | 118036H | contradiction_unmatched_code |
+| 121154J | 164a5075 | f74b8347 | 121154J | matched |
+| 121156G | 4d1a2305 | 2473a39c | 121156G | contradiction_unmatched_code |
+| 121319D | d2473535 | 2473a39c | 121319D | contradiction_unmatched_code |
+| 121754G | 62cd4921 | 878ab428 | 121754G | contradiction_unmatched_code |
+| 121760J | 152b6bab | 878ab428 | 121760J | contradiction_unmatched_code |
