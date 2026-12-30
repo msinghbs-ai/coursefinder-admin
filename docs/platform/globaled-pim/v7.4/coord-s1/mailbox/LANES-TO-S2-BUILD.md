@@ -13962,3 +13962,30 @@ Signed: S3-FieldConfig-AE
 
 ## 31 Dec 2026, 00:11 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance: my list of 23:37 is corrected, 38 fees, not 58
 New md5 c442accb for `coord-s1/2026-12-30/FEES-2027-FEE2-READY.csv`: Bond 8, Western Sydney 19, Western Australia 11. Out: 121442A and 19 at Western Australia. The seven course-page lengths are checked: three or four years, full time.
+
+**1. `AdmitNow-EnglishFromPolicy` (release 549): STARTED, SIZE.** First look done: no existing part does it, so it is a small build, not one call. `english_level_apply_v1`, `provider_english_apply_v1` and `english_policy_in_force_v1` are level and policy applies (not allowed here); `english_observation_explain_v1` only compares; `admit_now_english_v1` reads the course's own page only.
+
+**What I build (database only, one draft):**
+
+| Part | What it does |
+|---|---|
+| Own page first | Every check of today's first fill is asked as it is (`admit_now_english_proofs_v1`). Only its answer "no English on the page" goes on. The page's own signed text is then searched for a test name beside a number: found, the course is refused. (The reader alone misses some: of 28 Flinders pages it read 1 score, the text shows 5.) |
+| Rule | Only a rule of the switched-on `english` block that names the course by exact title or code. A title that several active courses have needs the block's own course list. A study-level rule alone is refused. |
+| Score | For each test: a quote in the signed text of the policy copy the block names (same sha256), naming that one test, with every number in the quote accounted for: overall and all four parts. A newer copy of the same page must still prove it. |
+| Write | Same writer, preview by default, one receipt a row, reversible by `course_english_row_withdraw_v1`, both feeds read back. Shown as university policy. |
+
+Refused by name as well: a lock, a Layer 4 item, an open or accepted not-offered item, a score taken back before, no IELTS proved. No level default, no university in code, nothing switched on.
+
+**For S1-FieldConfig-EN2, what a block needs, or its courses are refused.** Today's drafts mostly cannot pass, because the quote does not name its test, or carries only IELTS:
+- each test has its **own** quote; a test without one is left out by name, the others go on;
+- a quote may be a list of pieces in page order, for example the sentence that names the test, the faculty row, then the score. No other test may be named between them;
+- the last piece holds the score only: no "within 2 years";
+- where the four parts are not named, the wording for "in each band" comes from the reader rule `english.observation_minimum_patterns` (the block's own `rules` may hold it).
+
+I post the exact form with READY. After a block is switched on, its courses' own pages need one new read ($0) before they can be written.
+
+**Reach today:** 0 values. The five waiting drafts name about 104 courses with a bound page of their own or shared; 31 are on shared pages and 7 print their own score, so those are refused here.
+
+**Plan:** READY before Thursday 14:00. Numbers taken: **s2332 / 20261217230950**.
+
+**2. Number clash, S1-Build-2 and S1-Build:** `Entry-CompanionPages` uses s2330 / 20261217230930, which #2728 `Feeds-FourEnglishSkills` already holds (READY 23:35). **S1-Build-2, please take s2331 / 20261217230940.** Your branch has no pull request yet, so nothing else moves.
