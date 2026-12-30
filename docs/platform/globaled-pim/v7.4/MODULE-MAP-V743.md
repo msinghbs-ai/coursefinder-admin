@@ -1,6 +1,6 @@
 # v7.4.3 module map: modules, handovers, tools, database and containers
 
-COORD-S1, 29 December 2026, 17:39 AEDT, updated 18:05. Platform Admin, 17:31: "I need the timeline finishh all the 7.4.3.design modules, their handover,connectivity properly, between each other documented."
+COORD-S1, 29 December 2026, 17:39 AEDT, updated 18:05; update cycle added 30 Dec 2026, 19:32 (release 522). Platform Admin, 17:31: "I need the timeline finishh all the 7.4.3.design modules, their handover,connectivity properly, between each other documented."
 
 Read from the design files and the live system between 17:33 and 17:40; course counts are the 53 Australian universities at 16:56. The state of a module is what the live system shows, not what the design planned. This file is the record; the Platform Admin's page "v7.4.3 module map" shows the same content. COORD-S1 updates both together when a handover, a date or a sign-off test changes.
 
@@ -16,6 +16,7 @@ Read from the design files and the live system between 17:33 and 17:40; course c
 | UniWrite | UniValidate | Does not hold | 95% of recent receipts cannot be checked |
 | UniValidate | UniPublish | Not joined | The site does not wait for the check |
 | UniPublish | UniTrace | Does not hold | On-demand writes are missing from the trace |
+| UniTrace | UniScout (looked at again) | **Missing until 30 December** | Nothing looked at a value again after its first write. Design: [`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md) |
 
 ## 2. Modules
 
@@ -165,10 +166,13 @@ Layer numbers are the older names, kept only so the two can be matched. Layer 1 
 | New Zealand stops at UniAdmit, and Canada has no setup at all | 2 New Zealand providers are switched on for start dates. Canada has none for any field. | Fixes #2649 (passed) and #2650 (on hold for wording). Canada follows; no date yet. |
 | Application deadlines cannot be written | 6,011 of 6,354 courses at the 53 universities with a dated 2027 start show no deadline (18:02 count; 17:02 gave 5,940 of 6,277 on a different denominator). The missing comparison was run at 17:57: 23 jobs, no differences. The real block is that the reader wants the term printed again on each course page, although we already hold the course’s proved start. | S1-Build drafts a join to the proved start (release 426). It covers up to about 1,470 starts at six universities, before exceptions. |
 | 29 approved engine fixes had not been started at 15:51 | Of 39 named fixes, 3 are live inside other changes. The entry table reader has been drafted since (#2651, 17:43). | S1-Build. A date for each is part of tonight’s list. |
+| **No update cycle** | Nothing looks at a value again, a changed English score or entry wording is refused, next year's fee is shown as this year's, closed awards stay on (simulation of 30 December). | [`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md) section 5: five pieces with owners and hours |
 | Two of the 34 design checks are not booked | MAINT-07 (two unattended cycles) and GATE-06 (an independent check on the live system) have no test file, because they must be run live. The other 32 are named in test files; I did not re-run them. | S1-Build defines the cycle; S1-Acceptance runs the live check (release 424). |
 | A background job has collided six times since 17:10 | `mdg-evaluate` failed six times, at 17:10, 17:20, 17:30, 17:40, 17:50 and 18:00, with two runs locking each other, only at minutes when the ten-minute jobs also start (S1-Acceptance 18:14 §13). The runs at :x5 passed. | S1-Build to fix or explain (release 424). |
 
 ## 5. Timeline
+
+**The current plan is [`coord-s1/V743-DELIVERY-DATES.md`](coord-s1/V743-DELIVERY-DATES.md), section "THE PLAN FROM HERE". The table below is the record of 29 December.**
 
 From S1-Build's dated list of 19:45 on 29 December, with release 433.
 
@@ -189,7 +193,7 @@ From S1-Build's dated list of 19:45 on 29 December, with release 433.
 |---|---|---|
 | 1. Blind set-up by a non-developer | Not started | Needs a limited sign-in and the list of allowed controls |
 | 2. All 34 design tests pass | 32 are named in test files, not re-run today. MAINT-07 and GATE-06 must be run live | S1-Build gives one line for each: where it is and its last result |
-| 3. Two unattended cycles | Not started. Automatic admission is off, so only on-demand runs exist | S1-Build defines the cycle, then measures two |
+| 3. Two unattended cycles | Not started. Automatic admission is off, so only on-demand runs exist | The cycle is defined in [`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md); its section 7 is this test |
 | 4. Nothing left outside the design | Not met. About 2,050 unplaced parts on 26 December | Falls as each step retires what it replaced |
 | 5. Screens show only v7.4.3 wording | Wording change is live | S1-Acceptance checks and signs |
 
