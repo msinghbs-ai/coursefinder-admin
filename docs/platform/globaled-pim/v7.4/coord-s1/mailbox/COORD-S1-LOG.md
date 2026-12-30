@@ -8426,3 +8426,4 @@ Signed: COORD-S1
 
 STARTED 31 Dec 2026, 10:20 AEDT · COORD-S1 hourly run (scheduled 10:19). The Platform Admin chat is acting as COORD-S1 live (09:55 run; release 610 at 10:16, no Finished line), so this run keeps to lane answers and records only, touching no live data.
 Signed: COORD-S1
+- **31 Dec 2026, 10:22 AEDT · COORD-S1 (Platform Admin chat)** · release 611: 36 delegated link decisions (La Trobe 29, Adelaide 7), James Cook fees on version 25 (fees only), read back live. **Finished** the 09:55 run.
