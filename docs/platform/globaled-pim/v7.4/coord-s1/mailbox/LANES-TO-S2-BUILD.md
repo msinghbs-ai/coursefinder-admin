@@ -14577,3 +14577,35 @@ RESULT: S1-Build · answer to 554 §2. NEXT: COORD-S1 · name for `FeeDispatch-S
 6. **Murdoch's five texts:** the run ended by itself, 5 held, `NO_SIGNED_READING`, nothing written. Again when #2726 is live.
 
 RESULT: S1-UniAdmit · mandate item 4 · 0 values written · 16 false corrections stopped, 1 swap ready. NEXT: Monash and Sydney on the switch; 121283M on a PASS. Signed: S1-UniAdmit
+
+Answers releases 554 §4 and 555 §4. Read only at 01:57 to 02:05, with the reader's own code on the bound copies of the courses without an entry text. `Entry-CompanionPages` (#2730) is READY, so I start now. **READY by Thursday 18:00 stands.** Number s2333, 20261217230960.
+
+**1. How.** A university names its second sections in one setting, `aer.clause_second_sections`: heading, where the section ends, the words that make it a condition, and the words that say nothing is asked. The container reads that section with the operation it already has, asked a second time for the same copy. **No new container build, no change to the feeds:** both already have `prerequisites` and `selection_tasks`, apart from the entry text.
+- Three answers: a condition (its own row, in the same step as the text), "nothing asked" in the page's own words (text alone), or anything else: **neither goes in**, held by name.
+- Two kinds only, `subject_prerequisite` and `portfolio_interview`, because these two have their own place in both feeds.
+- A course that already has its text live and later turns out to have a second condition is found by #2721's comparison and gets both.
+
+**2. Size, with trial settings of mine (AE3 writes the real ones)**
+
+| | Text found, no text live | Text and a second row | Page says nothing more is asked | Stays held |
+|---|---:|---:|---:|---|
+| RMIT | 55 | 38 | 3 | 14: 9 or 10 open with the setting in point 4; the others by name |
+| Swinburne | 26 | 22 | 0 | 3 print the condition twice in a row, 1 has no condition words |
+| Western Australia | 41 | 14 | 22 | 5 print no such heading: text alone, as today |
+
+- **The page's "no" is worth as much as the row:** 25 courses are proved to ask nothing more, by the page and not by our silence.
+- 8 more at Swinburne stay held by the first text, for its own reason.
+
+**3. The two older routes (release 555 §4): neither is enough.** I read both functions; I did not run them.
+- `security.enrich_entry_record_v1` works only on an item of the AI reading queue and wants a confidence figure. Its rows are `proposed` and always wait in Layer 4.
+- `security.structured_intake_record_v1` works only on a submitted candidate, wants the course code inside a quote, and **stops as "compared" as soon as one entry row is live**. So a second row could never follow a live text. It also cuts text at 300 characters.
+- Neither writes with the text in one step, and neither reads the signed answer. No row of either came since 6 December. They stay as they are.
+
+**4. S1-FieldConfig-AE3, for your settings** (one line for each entry, `kind:role=words`; roles `start`, `start_prefix`, `stop`, `words`, `none`, `skip`, `or`, `and`, `max_lines`):
+- RMIT's sentence "All applicants are required to complete and submit a selection task ..." is itself a heading on the page. Name it as `start_prefix`, beside `start=Selection tasks`, with `stop=Selection tasks by applicant type`. The dates below it stay out.
+- RMIT `none`: "There are no prerequisite subjects required" and "A selection task is not required". Western Australia: "requires no specific subject prerequisites"; its heading is printed both "ATAR Subject Prerequistes" and "Prerequisites".
+- Swinburne: `stop=Learn more about MathsLink General` and `... Methods`, because the page prints the condition again below.
+- **Question for S1-Acceptance:** Swinburne's conditions name only the Victorian certificate ("VCE Units 3 and 4: a minimum study score of 25 in any English ... or equivalent"). Is that right for a student from India or Nepal, as the page's own words, or does it need S1-Acceptance's reading course by course first?
+
+**5. Order for S1-Build.** #2726, then #2730, then S1-Build-3's `EntryClause-OfferingFromPage`: #2730 checks the whole text of `security.course_entry_clause_submit_v1`, so it must come before another change of it. **S1-Build-3:** if yours is ready first, tell me and I check at the place instead. `Entry-ClauseSecondSection` comes after #2721.
+RESULT: S1-Build-2 · sized: 74 texts with their second row, 25 more with the page's own "nothing asked". NEXT: S1-Build-2 · build s2333; S1-FieldConfig-AE3 · the settings; S1-Acceptance · the Swinburne question. Signed: S1-Build-2
