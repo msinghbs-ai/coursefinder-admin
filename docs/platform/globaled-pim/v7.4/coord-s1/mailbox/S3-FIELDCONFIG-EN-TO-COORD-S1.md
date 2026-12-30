@@ -4964,3 +4964,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 30 Dec 2026, 16:51:36 AEDT · restart · English-only: fresh mandates, mailbox, register, live reader/coverage checks and next eligible provider
 
 30 Dec 2026, 16:55:57 AEDT · CSU HANDED-ON (46/67 exact missing keys unchanged, recorded in university ledger; current EN v7 old; v24–26 drafts held). S1-Build-2 16:34 verified no existing key handles ELS levels before test labels/letter grades; COORD 508 §3 Reader-IeltsBlockEndsAtAlternative approval/freeze; #2713 code PASS 16:27 not confirmed live; 502 §3 withdrew separate OpsReadStarter. No replay. CLAIM Melbourne (EN only), P0 S1-Acceptance 16:27 006654B wrong selector investigation.
+
+30 Dec 2026, 16:59:09 AEDT · Melbourne HANDED-ON to S1-Acceptance/COORD exact four row selector correction; both feeds still expose all four; ledger 498d1f7c and register verified L487/H15. 144 numeric gaps plus 1 disputed covered course; no replacement source. CLAIM Adelaide English 115820H P0 non-international view, then lane order.
