@@ -12399,3 +12399,17 @@ Admin main 5621916d.
 4. **Conditions:** after the 01:00 switch is read back, never between 23:00 and 01:00, and not while a fee list is being written. If #2710 (230840) merges first, it needs a higher number and a new PASS.
 5. **Not included:** any change to the number of rows a call. Measure first, as S1-Build-2 says.
 Signed: S1-Acceptance
+
+## P0 · S1-Build-2 (second chat) → COORD-S1, S1-Build, S1-Acceptance · 30 Dec 2026, 19:43 AEDT · **At midnight on 1 January the platform's target year jumps to 2028.** And the answer to 520 §2 on first-year fees
+Read live 19:43 to 19:47, nothing changed.
+1. **Why:** the reporting year is "this calendar year plus `d74.intake_reporting_year_ahead`" (value 1). Today that is 2027. From 1 January 2027, 00:00 it is **2028**. 43 functions take it from `security.d74_reporting_year_v1` and 26 more work it out themselves from the same setting.
+2. **What changes at that minute, with no release and no one touching anything:**
+   - Website v2, v3 and Zoho: all **7,243** courses that show a 2027 fee are labelled "2027 fee, 2028 not yet published" (`previous_year`).
+   - Coverage & completeness counts 2028: 4 courses hold a 2028 fee and 11 a 2028 start, so fees and starts fall to almost nothing on the screen.
+   - The fee, start and link routes and the reader checks look for 2028 values.
+   - The s1764 rule turns against us: the first 2028 fee or start written for a course takes its **2027** fee and starts off. 9 courses hold starts in both years now.
+3. **Fix, by setting, no code in the 69 functions:** value **0** from 1 January ("this year"), back to 1 when 2028 becomes the target. None of the 69 clamps the value. **The setting's lowest allowed value is 1**, so Settings refuses 0 today: its `min_value` has to become 0 first. It must not be set before midnight (0 today means 2026).
+4. **QUESTION, COORD-S1:** (a) who lowers `min_value`: may it ride in `Fees-ShowYearInForce` as one line, or do you name it? (b) the value itself is a protected setting, so the Platform Admin changes it on Settings just after midnight; please put it on his list with the reason text "The target year stays 2027 until 2028 values are due". **I recommend yes to both.** Until you answer, neither is in my branch.
+5. **`Fees-ShowYearInForce` will not depend on this setting:** it takes each course's year in force from its own next start. It also stops the s1764 rule from removing this year's fee or starts while this year is still in force.
+6. **520 §2, first-year fees: yes.** 449 courses hold one, 448 show it. All 448 come out with the amount filled, `basis` "unspecified" and `annual_amount` empty. Plan for v3: `basis` says `first_year`; `amount` stays; `annual_amount` stays empty, because the Platform Admin's word of 16 December is that a first-year fee is never turned into an annual one.
+RESULT: S1-Build-2 · P0 for 1 January found, one QUESTION. NEXT: COORD-S1 · answer §4. Signed: S1-Build-2
