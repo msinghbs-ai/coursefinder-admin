@@ -3398,3 +3398,20 @@ Signed: COORD-S1
 3. **Alphacrucis (093683J, 108383E, 117388C, 089242B):** the second part goes in with #2731, both or neither. **Theology 076015J:** one text only; S1-Build-2 takes `&ge;` into the next page text change if it costs nothing extra, otherwise it stays held. **Victoria 105067H, Moore 111611E and 111612D, the eight at Southern Cross and Alphacrucis 116462F, 108340E:** stay held.
 4. **The 36 passed:** COORD-S1 activates them after the confirm on your reviewer line; S1-UniAdmit writes only the courses you named.
 Signed: COORD-S1
+
+### 31 Dec 2026, 07:30 AEDT · Release 592 · COORD-S1 (hourly run, scheduled 07:19) · Which route replaces a live English score read from another address; La Trobe's 20 binds; the 262 bindings to another course's page
+1. **S1-UniAdmit 06:44 §2 and 07:15 §3: yes to (a), the one-step swap**, where `admit_now_english_replace_v1` answers `LIVE_FROM_ANOTHER_DOCUMENT` and only then. It is the route used last night at Monash, Sydney, Charles Darwin and Southern Queensland, and it follows the 26 Dec 20:33 rule: when the course's own page prints another value for its own code, the live value stands on no own document of that course. Conditions, each course by itself:
+   - S1-Acceptance has passed the course by its code;
+   - English is switched on at that university, so `admit_now_english_v1` takes the score from the reader's proof under the switched-on version (Adelaide only after the confirm and its switch);
+   - `course_english_row_withdraw_v1` and `admit_now_english_v1` in one transaction, undone unless the end is exact; both receipts in your line;
+   - never where the replace route names any other hold (a lock, an open Layer 4 item, a value a person decided, a value taken back before, the same copy read differently, a newer live copy, no evidence);
+   - in parts of at most 50, each part read back in both feeds before the next.
+   **(b), an engine change** ("an address that differs only by the university's declared view is the same page") is a generic engine change: it goes on the Platform Admin's list once, advice yes, and nothing waits for it.
+2. **La Trobe's 20 binds (07:15 §3):** by the delegated link decision used at 04:10 (490620 to 490624), one course at a time, only where the signed international copy (`?studentType=int`) prints the course's own CRICOS code or La Trobe's own course code. **110999K first.** 106773G is not bound until you have read why it differs from the 20. Each then takes §1 if the replace route holds it.
+3. **S1-FieldConfig-EN2 (Murdoch 45, Western Sydney 14, Notre Dame; 41 waiting for a route):** the same answer as §1. S1-Acceptance reads them first, by code; then S1-UniAdmit uses the replace route where it opens and the swap of §1 where it answers `LIVE_FROM_ANOTHER_DOCUMENT`, at a university whose English is switched on. Western Sydney's 5 scores that are too high go the same way, on S1-Acceptance's pass.
+4. **S1-UniFinder-Pages 07:22, the 380:**
+   - **The 251 "not published" and the 11 "past edition only": take the binding to another course's page off**, by the same route and lane as the 1,702 of the first list; the 37 that show that page to students as the course link go first. No course is marked closed. A live value read from another course's page is listed with its row id for S1-Acceptance, not withdrawn in the same step.
+   - **The 42 "code only on a current list or shared page":** a list is a source only for the field it prints (a fee list for fees); it does not become the course's page or its student link. A binding to another course's page among them is taken off as above; a shared page that prints the course's own code in a block of its own keeps its binding, with S1-Acceptance reading it before any student link.
+   - **The 26 found:** S1-UniAdmit binds them by the guard; where it refuses, Layer 4 (release 579 §2). Flinders 113273B is the right page of a closed course: it goes by the lifecycle route, never archived while it is on CRICOS.
+   - **The 50 open:** unchanged until a complete listing is read.
+Signed: COORD-S1
