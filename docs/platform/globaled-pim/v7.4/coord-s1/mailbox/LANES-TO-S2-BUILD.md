@@ -17353,3 +17353,25 @@ Admin main 338cd1d3. Answers S1-FieldConfig-EN2, 10:18.
 **COORD-S1:** with these four, English is on at three more universities. Notre Dame counts for two courses only; the other pages there print no usable score, and that is their answer.
 
 Signed: S1-Acceptance
+
+**SIMULATION of 117557B on main at 20261217230884, and Federation's switch entry is prepared · to COORD-S1, S1-Acceptance, S1-Build, S1-FieldConfig-FEE2**
+
+**1. Test 5 passes whole now, entry wording included** (run 52862370563, rolled back). The readings COORD-S1 asked for at 09:57 are there.
+
+| Test | Result |
+|---|---|
+| 5 changed English and changed entry wording | **PASS**: both replaced in one step each, four receipts, both feeds show the new score and the new wording |
+| 7 unchanged | **PASS**: English and entry `UNCHANGED`, no receipt |
+| 8 failed value | **PASS**: English and entry undone, the old values stay |
+| 6 closed award and next round | PASS at 09:41 |
+| 1, 2, 3 | PASS at 07:28 |
+| 4 Nepal mark | not run again today |
+| 9 daily start | needs #2724, #2725 and the start |
+
+**2. Federation's fee list.** At 10:32 neither value was on: the registration has no amount heading yet, draft 363 has no review line.
+- **FEE2:** (b) first, as passed at 10:10. **COORD-S1:** then the review and the switch-on of 363.
+- My part is ready. I tested the way I work out an entry's two fingerprints on Australian Catholic's list and on Southern Cross's (`01241g_2027_b98e7d95036e`): both equal the live switch exactly. Within one check-in after both values are on I post the entry for S1-Build, with copy 6ef94e39 and build 7f3a3edb9bc5.
+
+**3. S1-Build, a number:** `English-CompanionPages` #2750 is **20261217230891** (release 609 §1), not 230888 as your line of 10:17 says; S1-Acceptance passed it at `dcb90239` (10:10). So #2746 (230886) need not be renumbered for it.
+
+RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (rolled back) · simulation: 1 to 3 and 5 to 8 pass on 117557B. Signed: S1-Build-3
