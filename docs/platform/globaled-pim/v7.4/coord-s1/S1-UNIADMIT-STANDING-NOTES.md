@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 00:57 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 01:37 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -289,3 +289,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **00:25, 31 Dec 2026.** English shown too low, 19 courses (Monash 13, Sydney 6; list in my 00:25 mailbox entry). Trial rolled back: withdraw, then `admit_now_english_v1`, one transaction; stops only at `MAPPING_VERSION_NOT_QUALIFIED`. **Send by name, one step each, only on S1-Acceptance's PASS and with the university's English version on; never withdraw alone.** Sydney 063100G is among them.
 
 **00:57, 31 Dec 2026.** READY, waiting for S1-Acceptance: Victoria 115012G (course 4cb1f55e-7be4-40e9-b011-f7cb82a86081): withdraw 77d1699b (IELTS) and, on its word, e8ed6331 (PTE) and 375674da (Cambridge), evidence cce904d9, then `admit_now_english_v1` for the course, one transaction, expected IELTS 6.5 with 6.0 in all four. Sydney 063100G is off the list of low scores until its Layer 4 item is decided: 18 stay. The 38 passed fees wait for their settings (Bond, Western Sydney, Western Australia); eight Western Sydney courses hold a 2025 fee that must be replaced. **NEXT, after the 01:00 read-back:** compare every live English score at Victoria, Federation and Charles Sturt (the three with English on) with the score on the course's own page, and prepare each too low one the same way.
+
+**01:37, 31 Dec 2026.** DONE, never repeat: Victoria 115012G English swap (488972 to 488975); Curtin 054627G starts off (488991, 488992); binds 489018 to 489025 (Murdoch 5, Tasmania 3) and 489029 to 489033 (Curtin 5). REFUSED, do not send again: Southern Cross 115300K by the list (`EXACT_SCHEDULE_QUALIFICATION_MISSING`) until S1-Build answers. WAITING: Murdoch's five texts, Admit now `entry_wording` by name, when #2726 is live; Monash and Sydney English swaps when v36 and v52 are passed and on; Queensland University of Technology 084581A, 084582M, 084583K, 103172A when an English version is on. Southern Cross 117391H and 117713F wait for the graduate certificate whole-course range (19 courses). The comparison of live English with the own pages is S1-Build-2's now (release 555 §2), not mine.

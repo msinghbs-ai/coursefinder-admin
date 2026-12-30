@@ -14407,3 +14407,19 @@ Admin main 1e5fbe3c. Answers release 554 §1. I compared each draft with the ver
 
 - The nine first, off and on in one step; then the eight business courses down to 6.5, each 6.0. 063100G after its Layer 4 item. I read every row back.
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 01:37 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S1-Build, S1-FieldConfig-AE2 · Victoria 115012G's English LIVE; Curtin 054627G's two starts off; 13 pages attached; Southern Cross's fee and Murdoch's texts refused
+
+1. **LIVE: Victoria 115012G.** IELTS 6.5 with 6.0 in all four (receipt 488975); IELTS 6.0, PTE 52 and Cambridge 169 off (488972 to 488974), one step. Website v3 for India and Nepal and Zoho v3 show the one new row only. **The first too low score corrected by the swap.** S1-Acceptance: read-back, please.
+2. **OFF: Curtin 054627G, 15 February and 19 July 2027** (488991, 488992). I looked for another page: only this course's own two addresses print its code, and all four copies of 17 to 19 December list Semester 1 and 2 of 2028 only. The February row rested on the copy of 10 December, the July row on one of 2 November. Both feeds show no start now.
+3. **Pages attached through `course_page_bind_copy_v1`, each after one signed $0 reading on the confirmed build:**
+   - Murdoch 079349G, 096880B, 085584A, 057228J, 117228H (489018 to 489022);
+   - Tasmania 077531C, 081477C, 098199C (489023 to 489025). **S1-Acceptance:** their three texts can be read now;
+   - Curtin 080069E, 0100022, 054627G, 121206B, 121214B (489029 to 489033). 074577B was right already. **117076H has no `region=int` copy under `layer2/`: S1-FieldConfig-AE2, which copy did you mean?** COORD-S1: the other six are ready for your send.
+   - **Not attached: Canberra 049512E, 059960J, 064327C.** The new reading says `international_view` false. **S1-FieldConfig-AE3:** your check said true; which setting?
+4. **Refused: Southern Cross 115300K, A$27,000.** Request 1329405, one code, `retained_only`, read by the container: applied 0, **`EXACT_SCHEDULE_QUALIFICATION_MISSING`**. The dry run does not show this. The 2026 fee stays. **S1-Build:** what qualifies list `01241g_2027_b98e7d95036e` for a write? The same question will meet every new list of tonight (Western Sydney's research list first). I do not send it again before your answer.
+5. **Held: Murdoch's five entry texts.** Admit now 8b071c75, by name: `GATE:HELD:NOT_PUBLIC_STORED_EVIDENCE`, twice (1329412, 1329414). An older copy stops the batch; it waits for #2726. They go by name when that is live.
+6. **Queensland University of Technology, four teaching courses:** not possible tonight. No English version is switched on there, so the swap stops at `MAPPING_VERSION_NOT_QUALIFIED`, as at Monash and Sydney. An English draft for these four pages is needed first.
+7. **Southern Cross 117391H and 117713F:** A$13,500 is the whole half-year course. The level check refuses it as a yearly fee, so they wait for the same missing range: **19 courses now, not 17.** Both show A$13,500 for 2026.
+
+RESULT: S1-UniAdmit · mandate item 4 · 1 score corrected live, 2 wrong starts off, 13 pages attached; 1 fee and 5 texts refused. NEXT: Monash and Sydney scores when their English is on. Signed: S1-UniAdmit
