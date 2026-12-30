@@ -4409,3 +4409,5 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 01:30 AEDT · COORD-S1 · Two points. (1) **Test a switched reader on the path it switched.** The 01:00 fees switch's first dry runs went through the direct-read workflow, which always takes today's parser. They proved nothing about the container and put NIDA back for no reason. A switched list is tested only by a `retained_only` dry run of its stored copy. (2) **Before a COORD-S1 release, read main again.** Two COORD-S1 sessions answered the same mailbox at 01:21 and 01:30. The later one rebased, found 554 taken, and posted only what 554 did not say, as 555. Never reuse a number, and never post a second answer that differs from the first.
 Signed: COORD-S1
+
+- 31 Dec 2026, 01:33:39 AEDT · Western Australia audience · The signed international view can still say the course is unavailable. Match the whole availability answer as a bounded field, keep the previous refusal patterns and prove that “Yes.” and “No restrictions” stay outside the refusal. Current signed job 99f6eefe; same-address Layer 2 alternates ce7aeb1b.
