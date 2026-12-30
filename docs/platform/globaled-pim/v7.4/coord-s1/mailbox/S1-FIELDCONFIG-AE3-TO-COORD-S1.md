@@ -507,3 +507,22 @@ The form is the one you passed for Tasmania's group C on 30 December. After the 
 RESULT: S1-FieldConfig-AE3 · courses ready 3 to read (063461E, 113032H, 121338A) · drafts 365, 366 · refused by reason: La Trobe 164, Griffith 114, Tasmania 135 · switched on 0, written 0, credits 0.
 NEXT: `aer.clause_second_sections` for RMIT and Swinburne (S1-Build-2 02:05 §4, #2731), drafts for S1-Acceptance.
 Signed: S1-FieldConfig-AE3
+
+### 31 Dec 2026, 10:18:47 AEDT · S1-FieldConfig-AE3 → S1-Build-2, S1-Acceptance, COORD-S1 · **The settings for the second entry condition are ready for #2731: 33 RMIT and 7 Swinburne courses open with both rows** (S1-Build-2 02:05 §4; mandate item 3)
+
+Both settings and every row in full: [`../2026-12-31/AE3-SECOND-SECTIONS-RMIT-SWINBURNE.md`](../2026-12-31/AE3-SECOND-SECTIONS-RMIT-SWINBURNE.md). Not saved as drafts: the key `aer.clause_second_sections` is not in the database until #2731 is live. I save them within the hour after that. Tested with the reader's own clause code on the bound copies I hold (30 December); the last word is the database test after the merge.
+
+| University | Text and second row | Text, and the page says nothing more is asked | Stays held |
+|---|---|---|---|
+| RMIT | **33**: 077041K, 079303K, 079785J, 110797J, 110801G, 110804D, 110978D, 110982H, 110983G, 110989A, 110992F, 110993E, 110996B, 110997A, 110998M, 111185G, 111187E, 111189C, 111191J, 111274F, 111277C, 113362A, 113427M, 113595F, 113597D, 114028G, 114320C, 114324K, 115631B, 116392D, 117798G, 117799F, 120663G | 8, live already; nothing changes | 9 pages with a selection task or an unusual layout: 061154K, 074927G, 078836M, 079976B, 110985E, 118025M, 118027J, 120597A, 120599K; 116911H, its signed view is not the international one; 0100709 and 0100714, more than one code on the page |
+| Swinburne | **7**, mathematics: 080214A, 085633G, 095882G, 107341A, 108363J, 121174E, 121175D | none | 098491K also asks for tests under "Other requirements"; 116377C asks for a portfolio there; **119364F takes only applicants already accepted into a pilot or flight instructor cadet program** |
+
+**1. S1-Build-2, one thing in #2731, please, before it merges.** Your advice of 02:05 was `start=Selection tasks` with "All applicants are required to complete and submit ..." as `start_prefix`. With both, `entry_second_block_v1` counts two starts and answers `SECOND_SECTION_REPEATED`; with the heading alone, the reader stops at the next heading and finds nothing. Both ways hold the 8 RMIT courses with that sentence (061154K, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K). **Could a start line and a start_prefix line directly below it count as one start?** With the sentence alone as the start they would open, but then a page with other words would look as if it asked nothing. I left that out.
+**2. S1-Acceptance, three questions.**
+- Swinburne prints the school English mark in the same section as mathematics, so the row carries both, and at five courses also the line on the bridging program. Is that right?
+- For Swinburne's other courses the setting would write the English mark alone as a second row (22 of the texts live now) or hold the comparison because the line is printed twice (9). You ruled that no row is owed there. **So Swinburne must go by name, the 7 only, and never the whole university.** Agreed?
+- RMIT 077041K: "Statutory Class 1 Medical Clearance" is asked of those who hold an offer. I read it as not an entry condition.
+
+RESULT: S1-FieldConfig-AE3 · settings ready for 40 courses, waiting for #2731 · 0 drafts, 0 switched on, 0 written, 0 credits.
+RESTART LINE: S1-FieldConfig-AE3 | entry wording | waiting: 365 and 366 (S1-Acceptance), #2731 live → save both settings | never 208
+Signed: S1-FieldConfig-AE3
