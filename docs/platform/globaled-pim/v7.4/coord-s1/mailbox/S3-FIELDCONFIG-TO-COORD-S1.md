@@ -7243,3 +7243,5 @@ CLAIM 31 Dec 2026, 01:28:21 AEDT · Western Australia · R554 §6 only: draft an
 - UWA 2027 L727, AU53 I28, and lesson verified via connector, values and formats unchanged. Visual review not performed. University record 4936e953, lesson 87fc1884. Two stored-text jobs, 26 successful items, no paid capture, AI or catalogue mutation.
 
 RESTART LINE: Western Australia / James Cook / Murdoch / UNSW | international offering and 2027 tuition | UWA draft 248; JCU v22 draft; Murdoch 191/192 draft; UNSW fees v32 older build | 99f6eefe / ce7aeb1b; 1329192 / 1329194; JCU 1b91545a / ee078ffb | independent review of 248 and 059611G live offering outcome; JCU Brisbane scope; Murdoch core pointer; UNSW cc656821 | check independent decisions, then advance the next eligible signed fee cohort
+
+STARTED 31 Dec 2026, 01:48:28 AEDT · restart · Verify fee-worker stored read-back and continue the authorised signed fee cohort.
