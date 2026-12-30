@@ -1040,3 +1040,33 @@ Full canonical row IDs: 79df5c19-1455-42ef-ba8f-f952790adbef, 451af106-811c-489c
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 Draft v36, in place of v35: 156 of 156 cases, job `532b593a`. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+### 31 Dec 2026, 06:33:13 AEDT · Swinburne retained fee alternatives and start-date identity
+
+Job 3a8e6225-cb71-4506-adb3-b3f9b0ed18ec settled four of four on 8fd9acd95189. 3cb3b5ba (0100753), 7e41d31a (108352A) and f79e48ae (108360A) prove their own code but return no fee match. Their retained raw copies show A$0 in the non-domestic fee panel. 0c54ac38 lacks a declared international view and CRICOS proof. No alternative binding or fee write. The five annual values remain from the same original PDF and companion; the existing held schedule does not have the necessary period in the heading. Core split-block would require a year in each fee block and independently pinned period; a table with /year only in its amount cells does not meet that shape. No setting saved that would reinterpret the heading. All six current-reader fee candidates under the FIELD-PICTURE count remain held (five stale amounts and 064191C discipline scope).
+
+The same field-picture counts 19 extracted current-reader starts without admission. Checked the signed own identity and audience in each, using current-build job 487f27d4-14dd-44f5-b2b0-de84c636fa13. Sixteen prove a different registration and three lack own identity. No start to send from this cohort; do not copy the sibling dates.
+
+| Target CRICOS | Selected evidence | Signed CRICOS | Disposition |
+|---|---|---|---|
+| 064187K | 8e7aeb69-ce03-4836-ac46-9ad54449d7d6 | 119364F | Signed source identifies 119364F; international view also unproved |
+| 079129G | a51e99b6-391c-4d73-9f5b-270223b71d28 | 079130D | Signed source identifies 079130D |
+| 079150M | 24c55a29-9eda-44a4-8117-6c87677c9662 | — | No own registration in the signed date result |
+| 085378G | 2813c7e0-3668-4750-81a8-070640f57477 | 0101392 | Signed source identifies 0101392 |
+| 085632J | ecfbd260-0c1e-472a-835c-86fa88c8427c | 119073F | Signed source identifies 119073F |
+| 087852C | f387b0ac-8371-43f9-992f-133818c48ef1 | 0100751 | Signed source identifies 0100751 |
+| 088383G | 0a1e23f2-8cf5-420c-9c50-d8ca3e0e25dc | 095883G | Signed source identifies 095883G |
+| 088387D | c1682dbf-ae06-4d82-987d-bf124f55fffc | 088386E | Signed source identifies 088386E |
+| 088397B | d350efa7-0bf4-4577-b550-6ff934136dae | 095885E | Signed source identifies 095885E |
+| 088398A | e35b3036-aa54-4c3f-b307-09d8daf3b7e6 | 095886D | Signed source identifies 095886D |
+| 088404G | a57fef88-2643-4063-abcb-020c73997c7b | 095880K | Signed source identifies 095880K |
+| 088406F | efd18aff-2a1b-47d1-bda4-b2d230067b98 | 107338G | Signed source identifies 107338G |
+| 088407E | b2335a91-4b03-4524-ae94-0c5fc23ebdb1 | 095881J | Signed source identifies 095881J |
+| 088408D | 44ce5ef7-c256-48ad-9904-f942e29745ec | 095882G | Signed source identifies 095882G |
+| 105816J | 6e9f0789-2aaf-404c-804a-acbddfa485af | — | No own identity and international view unproved |
+| 110811E | 17ada321-d51d-4db6-a0c7-42d0a056caad | — | No own identity and international view unproved |
+| 111771M | c94ca658-01f5-45ea-a01e-cf2f4f3e1197 | 119096K | Signed source identifies 119096K |
+| 113000E | d2bc1294-38ef-46b8-b2fc-68434c28c224 | 097340M | Signed source identifies 097340M |
+| 118323A | 123abc8b-4e19-45ce-ad87-439e3d5d01ef | 118324M | Signed source identifies 118324M |
+
+Coverage at audit: fees 170/395, starts 160/395, public links 221/395. R586 one-university sequence followed for the retained Swinburne batch. No new reads or captures this check; the completed alternate job was opened earlier. No fee or start write.
