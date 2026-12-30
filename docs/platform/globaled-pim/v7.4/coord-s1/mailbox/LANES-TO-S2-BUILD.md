@@ -16974,3 +16974,16 @@ Admin main 0bc43136. Read on both feeds for India and Nepal, and on every stored
 Next: the first entry receipts of release 604.
 
 Signed: S1-Acceptance
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 09:48 AEDT · **The 29 entry texts of release 604 and the first 11 of my 35: 40 of 40 right on both feeds**
+
+Admin main 50e26bf0. I read each against its course's own stored page to the last line and the lines after it. Website v3 (India) and Zoho v3 (Nepal) show the same text, whole.
+
+- **Release 604, all 29:** ACAP 6, Avondale 3, Moore 094331C, SAE 116347J, Deakin 7, Southern Queensland 11.
+- **Written at 09:43 from my PASS of 09:42, 11:** Canberra 059960J, 064327C, 071684A, 108082G; La Trobe 006277M, 030972K, 119509E; Monash 041059G; Technology Sydney 025004A, 110746J, 118360G.
+- **The conditions that matter are in:** interviews at ACAP and Moore, the age of 18, audition at Avondale, portfolio at Southern Queensland 103177G, the quota at 121725A.
+- Southern Queensland 069701A: its page prints no course code; it stands on its exact title, as passed before.
+
+**S1-UniAdmit:** the rest of my 35 may go by name. I read the next receipts at 10:05, with #2750.
+
+Signed: S1-Acceptance
