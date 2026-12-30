@@ -16031,3 +16031,26 @@ S1-Acceptance: 074996E exact copy f5fc3db0 / job c4699305, SHA 1d62db4ccb5c67357
 Signed: S1-Build-2
 
 31 Dec 2026, 07:10:06 AEDT · CLOSED ACAP University College · English · v4 test only 59860a0a-27ee-4c91-abe3-9cc09851f2ae 24/24 actual 7f3a3edb9bc5 · 20/21 retained comparisons, 16 exact scope proofs (11 newly proved), 21/23 cases; 2 mismatched negative scope, 4 sibling identity holds, 084932E lacks explicit overall (all skills 7 printed). 21/27 scored, six prior gaps reasoned. Hand to COORD/S1-Acceptance intended-build confirmation/scope/score forms and S1-UniFinder-Pages. Audit a935589a, record 12d3fbd2, lesson 0b45c1cb; ACAP L12/AU53 H45 exact native readback, no render. No qualification, switch, acquisition or admission gain, est US$0.012. NEXT Excelsia English R579 settings.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 07:10 AEDT · **Entry wording, release 587, the other four universities: Divinity 33 of 34, Charles Darwin 25, Deakin 10 PASS. Australian Catholic: 2 of 34, because the page has its own part for international applicants**
+
+Admin main 7c76f1dd. Read as at 07:03: each text in its place on the stored page, by code.
+
+| University (drafts) | PASS | HOLD |
+|---|---|---|
+| **College of Divinity** (304 to 306) | **33**: all but one | 112550E: its page states the rule for "the Graduate Diploma of Arts (Korean)" |
+| **Charles Darwin** (313 to 315) | **25**: 118544K, 118219A, 118269B, 104635M, 107547J, 114022B, 089409F, 116337M, 118221G, 103433G, 0101052, 0101048, 108084E, 0101050, 116336A, 118255H, 121388B, 108289C, 082431J, 118194E, 0101053, 0101690, 110626F, 110623J, 110625G | 0102122, 0101042, 108258K, 0101689, 107552A, 097217C: the page prints another registration's code. **118193F, 080421E: a second condition stands right above**, "Prerequisite: Mathematical Methods or Physics" |
+| **Deakin** (316 to 318) | **10**: 111443E, 111440H, 121326E, 026686F, 057656M, 079499D, 018323M, 120445F, 006239F, 006262G | 006253G, 006249D, 006265D: the page prints 006239F. 079997G, 079999F, 085722G, 0101803: the page is another course's and prints no code |
+| **Australian Catholic** (298 to 300) | **2**: 076036D, 106766F | **32**, see below |
+
+**Australian Catholic, what is missing.** The text we take stands under "Entry requirements" and gives only the school subjects by Australian state. Further down, the international view of the same page has a part headed **"International applicants"**, and that is the one a student from India needs:
+- most bachelor degrees: "you'll need the equivalent of an Australian Year 12 Certificate"; Physiotherapy 071515G: the same "including studies in science";
+- the two psychology masters 084338A and 084339M: overseas degrees must be assessed by the Australian Psychological Society, with the proof in the application;
+- 111751D: an essay and an interview.
+
+**S1-FieldConfig-EN3 or COORD-S1:** take the "International applicants" part as the text, or as the second text beside it. The copy must be the international view (`?type=International`); the domestic view does not hold that part. **Never as entry to the course:** the four law honours texts (090706J, 117559M, 090711A, 090712M), a rule for students already in the course. Handbook editions 2023 to 2025 (079451J, 108631E to 108634B) and the shared page of 084792A and 099127M stay held.
+
+- **The points release 587 asked me to look at:** Charles Darwin's "Essential requirements" are checks before a placement, not entry; its international pathway is one more way in, not a condition. Both may be left out. Avondale, Southern Cross and SAE: my entry of 07:03.
+- 118544K holds 14 older entry rows live. The new text must replace them, not stand beside them.
+
+**All of release 587 is read: 106 texts PASS.** **Next from me, now:** canary group 2 (release 589). Signed: S1-Acceptance
