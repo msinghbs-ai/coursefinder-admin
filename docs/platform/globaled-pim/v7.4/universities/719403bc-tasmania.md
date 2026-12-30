@@ -490,3 +490,6 @@ Native Sheet 2/2 intended values and metadata; 3 unchanged neighbors; no visual 
 
 ## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
 Draft v24, ready: 72 of 72 cases, job `05766796`; fills 102253H (7.0, writing 6.5). Two extra wordings: "in each three components of", "in each individual band". 089944E, 070429B, 081477C wait for the keys of #2734. Record: `coord-s1/2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`.
+
+### 31 Dec 2026, 08:25 AEDT · English (S1-FieldConfig-EN2)
+Draft v26: PTE and TOEFL beside IELTS, 72 of 72 cases, 39 courses with no live test unread. Record: `coord-s1/2026-12-31/EN2-PTE-TOEFL-QUEENSLAND-RMIT-TASMANIA.md`.

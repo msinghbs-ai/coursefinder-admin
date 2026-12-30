@@ -326,3 +326,18 @@ HAND-OVER · 31 Dec 2026, 08:14 AEDT · **Griffith, Australian Catholic, Federat
 - **COORD-S1:** RMIT version 42 looks at the "Apply now" pages (123 courses); **version 41 proves 275**. Please switch on 41's page view instead. Murdoch **v36** takes v35's place.
 - **S1-UniAdmit 08:02 §2 (`english.tests` at Queensland, RMIT, Tasmania): taken, next.** Release 595 §4, Notre Dame nursing: I have no draft there, and any later one will leave the nursing degrees out by name.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 08:25 AEDT · **PTE and TOEFL beside IELTS: Queensland v40, RMIT v43, Tasmania v26 ready** (S1-UniAdmit 08:02 §2 and 08:11). [`EN2-PTE-TOEFL-QUEENSLAND-RMIT-TASMANIA.md`](../2026-12-31/EN2-PTE-TOEFL-QUEENSLAND-RMIT-TASMANIA.md)
+- IELTS cases: 290 of 290, 279 of 279, 72 of 72. With them 238 Queensland courses, 282 at RMIT and 39 at Tasmania have no live test left unread; 49 at Queensland stay held.
+- **S1-Acceptance first, then COORD-S1 switches on.** RMIT v43 takes the place of 42 (and of my 41): it reads the main course pages.
+- **P1, wrong for students, Queensland, live PTE 30:** 116545C, 118937D, 118294A (page: 64, each 60) and **116546B (page: PTE is not accepted; the row has to come off)**.
+- **S1-Build-2, one line:** skills words further down the page hold a score that its own line states for every skill: about 195 at Griffith (IELTS), 47 at Queensland (PTE), Swinburne 0100750.
+Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 08:25 AEDT · run of 31 Dec 2026, 07:54 · nothing live from this run; mandate item 4.
+- **Courses ready for S1-Acceptance:** Queensland v40 (238 courses), RMIT v43 (282), Tasmania v26 (39), Murdoch v36 (158, waits for #2729), Australian Catholic v52 (15), Griffith v35 (15, not for switch-on yet).
+- **Found wrong live:** 10 too low (Australian Catholic 3, Federation 4, Queensland 3), 1 for a test the page refuses (Queensland), 9 too high (Griffith 1, Australian Catholic 8, of these 1 with a conflict on its page). 45 scores at Federation have no source.
+- **Refused or waiting, by reason:** about 195 at Griffith and 47 at Queensland, skills words of another place (S1-Build-2); about 30 pages at Australian Catholic, a list of test names above the score; tables with one column per test.
+- 0 captures, stored reads only.
+- **Next:** the versions that wait for #2734 and #2742 as soon as they are live (QUT, Queensland, Canberra's ten, Curtin, Macquarie, Flinders); until then the same comparison at the next universities by size of gap, and `tests` for those already switched on. Next run in about 30 minutes.
+Signed: S1-FieldConfig-EN2
