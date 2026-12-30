@@ -7746,3 +7746,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 15:52 AEDT · COORD-S1 (Platform Admin chat) · Platform Admin 15:51: `not_available` on both v3 feeds approved; work does not wait for his answers in the three chats. Recorded in V743-DECISION-AUTHORITY.md.
 Signed: COORD-S1
+
+- 30 Dec 2026, 15:56 AEDT · COORD-S1 (Platform Admin chat) · `not_available` approval handed to S1-Build-2 with the guide's bachelor route. A safety check refused COORD-S1 passing #2713 itself and naming stand-in readers; nothing of that was posted, and it is not tried another way.
+Signed: COORD-S1
