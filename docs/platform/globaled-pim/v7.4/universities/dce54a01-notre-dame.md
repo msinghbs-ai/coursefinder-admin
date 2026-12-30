@@ -696,3 +696,9 @@ Notre Dame Nursing 083619M/109029D: S1-UniAdmit receipts 471708/471697. Both Feb
 ### 30 Dec 2026, 13:31:17 AEDT · Notre Dame retained fee registration, release 497
 
 30 Dec 2026, 13:30:44 AEDT · Notre Dame 2027 fees 21/126. Settings 484289–484291 read back: exact 2027 indicative international amount header plus registry row identity on the scoped 47-code list. Requires Build cutover and independent retained-PDF dry run on fe503652. The one new schedule rule is `schedule_not_fee_year_patterns`, which excludes years printed in data rows. Amount-by-header enabled on the existing 47-code schedule only. Exact retained PDF fe503652-cdd9-45a8-82f5-832f0a4a7f65, SHA 33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598. No new page read, capture or fee admission.
+
+### 30 Dec 2026, 19:56:17 AEDT · Release 522 · Notre Dame 2027 international fee receipts
+
+- COORD-S1 applied 46 exact codes using worker v0.9.43 and retained PDF `fe503652-cdd9-45a8-82f5-832f0a4a7f65`; dry run 484988, source registration 486283, receipts 486330–486375. 46/46 active international 2027 canonical amounts and indicative annual basis matched. Coverage 21/126 → 67/126; 59 gaps. Receipt 486330 / 085835J A$39,137.
+- Both v3 payloads match 46/46 in `tuition_history`, and 0/46 choose those values in `tuition`. All 46 search documents have `has_provider_current_tuition=false`; 25 document timestamps are at or after their receipt. 085835J headline is regulatory A$188,885 whole course. COORD-S1 owns publication disposition. No fee replay.
+- 109029D was outside the approved apply and has no 2027 international fee. No course-link, entry, configuration or capture changes by this lane.
