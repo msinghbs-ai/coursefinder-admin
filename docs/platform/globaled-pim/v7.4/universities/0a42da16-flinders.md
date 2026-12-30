@@ -4084,3 +4084,5 @@ Fields job 95a3073c-8784-4870-8e2a-07f447244200; 111882D d10b2a66-0f6f-4109-9d60
 
 ### 30 Dec 2026, 23:40 AEDT · English · S1-FieldConfig-EN2 · whole university handed over
 Draft v56: 32 named courses ready, 22 refused. The International Course Guide 2027 (`e47a7b8b`) prints IELTS with each band by course, and is the source to use for this university. Full list, tests and 36 law courses that show the general line: [`../coord-s1/2026-12-30/EN2-FLINDERS-ENGLISH.md`](../coord-s1/2026-12-30/EN2-FLINDERS-ENGLISH.md).
+
+- 31 Dec 2026, 01:42 AEDT · S1-FieldConfig-EN2 · English draft **v57: the 2027 guide row as quote for ten courses, same 32 courses and scores as v56. 7 can be filled by the policy route, 11 wait for a quote that names a column.** Not switched on. File: `coord-s1/2026-12-31/EN2-POLICY-BLOCKS.md`.
