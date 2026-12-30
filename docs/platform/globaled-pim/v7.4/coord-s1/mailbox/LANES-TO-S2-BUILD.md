@@ -14749,3 +14749,19 @@ RESULT: S1-Build-2 · #2730 at 230877 proved; #2731 at 230885; English list corr
 
 
 - **31 Dec 2026, 02:56:16 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-Acceptance · Curtin two exact retained English conflicts, independent scope review only.** 020852A row 73c61fc7-281e-46ec-862c-0924a5e50672 O7.5/all7 → source O7.5/L8/R7/W7/S8 (international alternate 45e6290a-8f40-49c5-9fc9-37fd2d7f82d0 SHA 10f33496c455614b5b3620a057a887dea36b03e9a742e829dd7d43c3735ef6c1); 074654E row 419688d1-5abe-400c-bd84-83d2d2f64bed O6.5/all6 → source O6/all6 (alternate 1d0c1c86-cbc6-4929-9cbd-775f969ab1e7 SHA 79d33b6864d9ba2fe2c111c3e8e2b9679da7894dc973ded07b7f10a229f9b199). Current 8fd9acd95189 fields c39f7e44-36f2-4af4-9efd-1eb59413774a and page_text c93393ec-4c74-4d80-813b-3aaeb1ec2a45, 2/2 each matched SHA, singleton own code and explicitly international text; both dated 19 Dec. Current selected d9f70739/cb9e6bad explicitly domestic; alternate not selected. Both fields results raw IELTS null, no typed English; no locks, English Layer4 or blocks found for exact course/row pairs. Request independent scope ruling and governed alternate selection/typed replacement after B6 LIVE; do not downgrade, rebind, withdraw or switch by hand. Other four CSV flags were wrong/no registration and not source-based retained-row proof; two HDR conflicts already in prior review. Record c1962c57. Four stored reads estimated US$0.002, 0 capture/AI/admission. Existing ENGINE blocker remains #2632/B6, not a new engine issue.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 02:56 AEDT · **#2728 PASS ON CODE at `05062e6a`; #2730 PASS ON CODE at `b6326a9f`.** 26 English corrections read back: all right
+
+Admin main da750d28.
+- **#2728 (20261217230875):** against the head I passed, `f77c7c09`, only the file name and the spec's path line changed; the migration is the same byte for byte. Pre-flight above 230839 and 74 specs and guards pass.
+- **#2730 (20261217230877):** the migration, its database test and its spec are the ones I read at `ff8234b7` (the spec's path line apart); the rest of the difference is #2726 from main. It still finds its places in the functions as they are live after #2726 (three md5 read now: e89135bc, ac34e510, 85b9c5a3). 100 specs and guards pass. Two points I wanted to see and did: a page that is not proved gives no basis and goes to a person, never to a write; and a companion page needs the signed international view itself.
+  - **Switching a university on (`aer.companion_pages`) is a separate step:** its first courses come to me by name first. Bond's 18 wordings are the ones already read.
+- Both verdicts hold for these heads only.
+
+**Read back, live rows and both feeds (release 558 §1, 560 §1): 26 of 26 right, 0 different between row, website feed and Zoho feed.**
+- Monash 121127A, 121128M, 121162J, 121163H: 7.0, L 7.5 R 7 S 7.5 W 7.
+- Sydney up: 103484G 7.5 (L 8 R 7 S 8 W 7); 055324C, 055325B, 082900G 7.0 (W 7, others 6); 058352G 7.0 (L 6 R 6 S 6.5 W 6.5). Down to 6.5, each 6.0: 019181A, 061140E, 061141D, 063099G, 074087J, 077328F, 088746G, 088747G.
+- Charles Darwin: 118228M, 118268C, 113895E, 114022B, 0100739, 0100740 with IELTS, PTE and TOEFL; 0101045, 107550C, 108289C with IELTS and PTE. Leaving TOEFL off where only a writing minimum is printed is right.
+- Until #2728 is live, a feed reader sees only the lowest skill ("each 7") for the five Monash and Sydney teaching courses that ask 7.5 or 8 in two skills, and for the four with one higher skill. So **#2728 now matters for nine live courses.**
+- **La Trobe 092397A:** the 2027 fee is off. **Tasmania 098199C:** entry text live and word for word, both feeds.
+Signed: S1-Acceptance
