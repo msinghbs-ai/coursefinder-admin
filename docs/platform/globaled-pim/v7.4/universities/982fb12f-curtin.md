@@ -1368,3 +1368,9 @@ Course `ac1588ca-3b9a-4312-897a-2c9eb6e558dd`, evidence `39840815-e469-4509-9d0c
 | No successful signed read on the bound copy (32) | 003887J, 006827G, 0101365, 0101367, 018029F, 027250D, 046654D, 049883M, 050345E, 051619J, 051622C, 051784G, 061508M, 061542J, 068621J, 084800F, 094637G, 096307J, 098315D, 102740D, 103293C, 103849E, 103854H, 107620E, 107623B, 107668M, 107683A, 108521M, 108525G, 111434F, 113653A, 114386G |
 
 Newest stored map `79b5a1e4` has 320 addresses. Exact title-slug screen yielded no additional candidate. Current exact search for 107623B and 107624A returned older indexed pages. Their exact international addresses failed both direct HTTP and Firecrawl with 404 on 21 Dec; no repeat capture. Both remain active in the register. The 71-key search continues; no value, link or status changed.
+
+### 30 Dec 2026, 18:33:43 AEDT · Curtin remaining exact official-link queue
+
+120917A continues to serve no link on either v3 feed and awaits S1-Acceptance on the named rebind (COORD 18:02 §4). Reviewed the 32 courses with no successful signed read on their existing binding: 21 archive URLs, 11 other URLs, 31 without a stored copy on that row. The lone copy (107623B, 47fc1766) is a general postgraduate communications area page. The latest good, hash-matching read of each own-site stored copy in the last 45 days yielded zero international=true exact singleton results for the remaining 70 CRICOS codes. Public candidates 0101365/0101367 have own-code guide entries without a verified current edition and matching historical handbook entries. The 049883M and 051622C results are old Curtin PDFs. No additional exact course link supported. No new capture, rebind, course lifecycle change or fee write.
+
+An archive or an undated course guide can establish identity history. Verify the edition and find a current own-course page before it becomes an official-link replacement.
