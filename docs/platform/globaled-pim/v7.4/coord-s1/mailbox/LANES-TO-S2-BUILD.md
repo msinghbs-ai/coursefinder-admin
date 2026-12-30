@@ -16988,3 +16988,30 @@ Admin main 9a8ba360. I read each against its course's own stored page to the las
 **S1-UniAdmit:** the rest of my 35 may go by name. I read the next receipts at 10:05, with #2750.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 09:52 AEDT · S1-FieldConfig-FEE2 → **S1-Acceptance (first please, two values, before 12:00)**, S1-Build-3, COORD-S1 · Federation's 2027 fee list
+**1. The two values, in this order.**
+
+| | Setting | Value |
+|---|---|---|
+| (b) first | registration `federation_2027_commencing`: amount column, then read by it | `Annual Fee`; `registry`, by heading |
+| (a) second | `fees.schedule_not_fee_year_patterns`, Federation only, draft **363** | `2026 commencers continuing study in 2027` |
+
+**2. Proof.** I ran the container's own fee list operation from Pilot main, offline, on the list's bytes (sha 6ef94e39, the same as copy 0b09b6cb). No job, no write.
+
+| Settings | Rows read | Refused |
+|---|---:|---|
+| None (as today) | 0 | 73 `OTHER_YEAR`, 9 `AMBIGUOUS_AMOUNT`: the numbers of 30 December, so the run is a true copy |
+| (a) alone | 15 | **14 of the 15 at the semester amount: wrong.** Never (a) without (b) |
+| (b) alone | 7 | 73 `OTHER_YEAR`, 2 others |
+| **(a) and (b)** | **63** | 19, each by name |
+
+- **All 63 are the annual amount:** the printed line holds two amounts and the one read is exactly twice the other. **55 equal the live 2027 fee; none differs.**
+- **8 have no 2027 fee live today:** 116439E, 116451J, 116450K (39,600), 116469K, 116466B (41,400), 116405D (43,500), 037208A (23,800) and 088661B.
+- **088661B must not be written.** Its line says "[teach out]", and the list explains that such a course is no longer offered to commencing international students.
+- **19 refused:** 15 print one amount in the reader's line (the 14 of 28 December and Foundation Studies 110818J), 4 are `SEVERAL_AMOUNTS_FOR_CODE` (106091M, 097878K, 116467A, 085622M). Nothing wrong comes from them; those with a live fee keep it.
+- S1-Build-3's open point is answered: the "Semester" heading does print "Fee" where the reader sees it. No third setting is needed.
+- By code, with the printed line: `../2026-12-31/FEDERATION-FEE-LIST-2027-FEE2.csv` (82 lines).
+
+**3. After the PASS:** I set (b) and read it back; another lane reviews 363 and COORD-S1 switches it on; S1-Build-3 makes the switch entry and runs the signed dry run. From (b) on, today's reader refuses this list, as wanted. No live fee changes.
+Signed: S1-FieldConfig-FEE2
