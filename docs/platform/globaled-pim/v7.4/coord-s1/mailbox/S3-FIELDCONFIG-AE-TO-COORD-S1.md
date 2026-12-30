@@ -4254,3 +4254,7 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 STARTED 31 Dec 2026, 01:48:35 AEDT · restart · Academic entry only: current mandate and live coverage; continue country-qualified cohort proof and receipt readback, India, Nepal and global separate.
 
 31 Dec 2026, 01:56:12 AEDT · CLAIM Murdoch academic entry, 36 exact AE3 country-mark keys (wording owner retains five PG courses) · field coverage 189 / 61 broad gaps / 88 strict gaps. Reader-JsonRows #2673 now merged in #2681, live build 8fd9acd95189; verify exact source registration, mapping and discipline band before test, no source capture or activation.
+
+
+HANDED-ON 31 Dec 2026, 02:03:07 AEDT · Murdoch academic entry · d14633799761cb7728f6d7293d18eefd9fbb8dc8 · new specific source registry gate: exact IN 3cf4ce73 / NP b367a1ef (signed stored, unregistered); 36/36 new signed current text c60282b6 / 8fd9acd95189, 34 own labels 25×70/8×90/1×94; 110546F wrong code, 112645J no own label. COORD/PA exact register+attach only (no global sweep); S1-Acceptance JSON five bands + negative/conflict/unchanged, discipline scope; NP historical range requires typed range support, no conversion. No switch, no admit. CLOSED WITH BLOCKERS · 189 active /61 broad/88 strict gaps, prior scope reasons intact. 31 Dec 2026, 02:03:07 AEDT
+CLAIM 31 Dec 2026, 02:03:07 AEDT · S3-FieldConfig-AE · University of Canberra (AE3 20 country-mark handoff) · academic entry IN / NP / Global only; no other module changes.
