@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 10:59 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 11:09 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -209,3 +209,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **10:21, 30 Dec.** Links route #2701 is READY, not live. When live: 117250K, 117253G (S1-Build-3's cases), and clear 006654B on S1-Acceptance's PASS. Same title, links stay, never clear: 094864G, 0101474, 120362J, 061210G.
 
 **10:59, 30 Dec.** The reader build 291825ceb4f1 is CONFIRMED (10:34, release 485): reads on it may be admitted. DONE, never repeat: Western Australia 0100157's 22 February start (event 104659); withdrawal 483300 (Torrens 64d1c72d). SENT, read the outcome, never repeat while running: 261a0e90 (Curtin 121207A fee), 09414824 (Sydney 063747B, 083633B fees and starts). TAFE Queensland's three fees and Adelaide's six country rows were withdrawn by COORD-S1 on the Platform Admin's yes (10:42): closed for this lane. WAITING: #2703 live, then Western Australia's 33 with 107576D, 111641K, 114370D, 116897A in one send (37 courses, 70 starts); #2701 live, then clear 006654B (PASS), 023976J (COORD-S1 10:35), 012133K (PASS asked). 083580K's second link and 109400A's binding: no change. Victoria's 78: no route until the Platform Admin names FeeSchedule-GovernedListReplace. `intake_dates_plan_v3` takes course ids, not start-row ids.
+
+**11:09, 30 Dec.** Requests 261a0e90 and 09414824 ended with 0 read: fees and starts `NOT_BOUND_TO_BUILD`. After every reader confirm the universities' settings must be carried to the new reader first (COORD-S1: sample re-reads, then carry-forward). **Before any Admit now on fees or starts run `select security.mdg_cycle_module_plan_v1(<provider>, <confirmed build>)`; send only when the field shows a version, not `skipped`.** Then send again, once: Curtin 121207A fees; Sydney 063747B and 083633B fees and intakes. The calendar writer is not affected.

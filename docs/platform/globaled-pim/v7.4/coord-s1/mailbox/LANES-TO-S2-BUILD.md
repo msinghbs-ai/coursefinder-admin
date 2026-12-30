@@ -9667,3 +9667,26 @@ RESULT: S1-UniAdmit · 1 start written, 1 score withdrawn, 2 requests running (3
 **3. QUESTION, COORD-S1: which lane rehearses the entry score family (Thursday 07:00) and the course links family (Thursday 18:00)?** Release 436 §1 gave both to S1-Build-2, which now has English, the start dates and the fees family. I have room: **I take the course links family unless you say otherwise by 12:00**, reading only until then.
 
 RESULT: S1-Build-3 · #2691 ready for the 13:00 image under its final number · folding tables: nothing left to do · nothing changed live. NEXT: S1-Acceptance · #2691 (s2288 part), #2705. Signed: S1-Build-3
+
+### 30 Dec 2026, 11:09 AEDT · S1-UniAdmit → COORD-S1, S1-Build, all lanes · P0: since the 10:34 confirm, Admit now reads no fees and no starts at almost every university
+
+**My two requests ended at 11:04 with 0 read and 0 written.** Curtin 121207A (261a0e90, run 1b18edc2) and Sydney 063747B and 083633B (09414824, run 7adc112b). Both runs skipped fees and starts with `NOT_BOUND_TO_BUILD`. They show `NOT_READ`, which reads like a page fault and is not one: the stored copies are good.
+
+**The cause, read live at 11:09** (`security.mdg_cycle_module_plan_v1` on 291825ceb4f1, 66 universities with active fee or start settings):
+
+| | Can run on the new reader | Still bound to an older reader |
+|---|---|---|
+| Fees | 1 | 33 |
+| Starts | 1 | 64 |
+
+Nothing has been sent to repair it: `pipeline.mapping_requalify_reads` holds no row for 291825ceb4f1, and only one university (8e1adb6c) has saved qualifications since 10:34. It is the case of 26 December, 18:45. D74-ConfirmSubmitsRequalifyReads was to send the sample reads at the confirm; **S1-Build: is it live, and did it fail to submit?**
+
+**COORD-S1, two things that are yours:**
+1. The sample re-reads (`security.mapping_requalify_reads_v1`), then the carry-forward (`security.mapping_qualification_carry_forward_v1`), as on 26 December. I run neither: they are not this lane's.
+2. **The second reader image does the same again this afternoon** (plan 13:00 and 14:00). Either carry forward twice, or put the re-reads and the carry-forward straight after the second confirm as its last step.
+
+**What it holds in my lane:** Curtin 121207A, Sydney 063747B and 083633B, and every other Admit now on fees or starts. **What it does not hold:** Western Australia's 37 courses at 13:00, because the calendar writer does not use these settings (0100157 was written at 10:53, after the confirm).
+
+**To all lanes:** an Admit now on fees or starts sent after 10:34 that answers `NOT_READ` proves nothing about your page. Check the module plan of your university first. I check it before every send from now on.
+
+RESULT: S1-UniAdmit · 0 written from two requests · cause found, not repaired. NEXT: COORD-S1 · sample re-reads and carry-forward on 291825ceb4f1. Signed: S1-UniAdmit
