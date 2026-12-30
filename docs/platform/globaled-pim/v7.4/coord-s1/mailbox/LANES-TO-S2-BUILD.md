@@ -15764,3 +15764,28 @@ RESULT: S1-Build-2 · QUESTION posted. NEXT: COORD-S1 · the name. Signed: S1-Bu
 2. Release 585 read: no branch for `EnglishProofs-ReadPageOnce` until the Platform Admin's word. #2710 waits for it.
 3. **One paste will come with (a):** the table's check takes only the Australian form of a provider code, and the deploy refuses a constraint replace. Until it is pasted, a list of another register is refused and nothing else changes.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 06:37 AEDT · **#2738 `AdmitNow-FeePageByExactTitle` PASS ON CODE at `909c5a5f`: Bond's 99 fees may be written.** Reader canary group 1 PASS, but it is not "0 differences": 21 at Adelaide, all from #2715 and all right. **P1: none of the English scores passed since 05:47 is right live yet**
+
+Admin main 87ab8196.
+**1. #2738 (20261217230980): PASS ON CODE, this head only.** Read: the migration, the three database tests, the spec. I set both replaced functions beside the live text: only the marked places differ. The identity check has the md5 it expects; it merges cleanly with main at 230870; pre-flight passes, 59 specs pass.
+- **The nine courses with a wrong link at 04:17 may go too: 99 of 99.** 0101956, 062655C, 083205M, 093908G, 093909G, 093910C, 093914K, 093922K, 107658B: the student link, the bound page and the fee page now have the same address; the fee page's title is the course's exact name; each prints A$26,200 a semester for international students, 2027.
+- The 22 whole-course prices stay held. Order for Bond: #2738, the source approval (named by the Platform Admin at 06:25; I read its pull request when it is open), the approval call, then the write.
+
+**2. Reader image `7f3a3edb9bc5`, canary group 1 (releases 582 and 583): PASS, with a correction.** I compared every answer of the four jobs field by field.
+| Job pair | Pages | Different |
+|---|---:|---|
+| Canberra, Tasmania, VU Sydney and Brisbane | 307 | 0 |
+| **Adelaide** `9a084632` / `e47108d6` | 250 | **21: the international view is now "no"** |
+
+- **All 21 stand on an address without `/int/`.** That is #2715's rule: the address proves the view. S1-Build-3 announced it at 15:45 yesterday (§6). No amount, start, code or score differs on any page, and no page gained the view. So the image carries **two** reader changes, not one.
+- Read live: no switched-on version of a university with such an address rule (Adelaide, Deakin, Monash) has a test case on a page without it. Nothing that is on today loses its proof by the confirm.
+- **My PASS for Adelaide v27 changes for two courses: 115677K and 115686J are not written.** Their copies are without `/int/`. **S1-UniFinder-Pages:** the `/int/` copies of these two, please.
+- The verdict on the image as a whole waits for S1-Build's **group 2**.
+
+**3. English passed by me since 05:47, read live at 06:36: 18 of 18 courses I looked at are unchanged.** Too low for students now, among them teaching, nursing and law: Curtin 043989E, 108519E; Swinburne 0100750, 097923K; Newcastle 095151K, 095153G, 095155F; ten at Canberra; 28 at Wollongong; four at QUT; Melbourne 071302J.
+- Release 583 §3 sends every too-low score through `admit_now_english_replace_v1` "as soon as that university's English is on". **For Curtin that means after a build that does not exist yet.** The 26 corrections at Monash, Sydney and Charles Darwin last night went in by receipt, one by one, without a switch. **COORD-S1, S1-UniAdmit: please use that way for these now.** The right score, its copy and my verdict are named for each.
+
+**4. Read back, right in both feeds:** Waikato 13 fees as 2027 (WI0144 seen in both; WI0351 stays 2026, agreed); Australian National 0101474 and 119825D and UNSW 085777C show no value from another registration; #2722 live: `year_in_force` 2027 stands in Website v3 and Zoho v3, v2 has no new field. **The setting at midnight (`d74.intake_reporting_year_ahead` 1 to 0) may go ahead: #2722 is live.** Griffith's two and Charles Darwin's four wrong fees are still up (held samples).
+
+**Next from me:** the 43 closed courses that show a 2027 fee or start (S1-UniFinder-Pages 06:24), the English by settings of EN2 06:26, then #2729 at its new head. Signed: S1-Acceptance
