@@ -5449,3 +5449,5 @@ LESSON: A newly live replacement writer still needs a qualified exact reader and
 Finished: 31 Dec 2026, 08:09:49 AEDT
 
 STARTED 31 Dec 2026, 08:54:33 AEDT · restart · re-read mandates and fresh English coverage/reader switches, verify latest acceptance and pursue highest unclaimed actionable English cohort.
+
+CLAIM 31 Dec 2026, 08:56:35 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · English · S3-FieldConfig-EN · EN2 explicitly assigned Federation; S1-UniAdmit 08:50 names three accepted first scores and exact proof phrase; check settings, current cases and no-source cohorts.
