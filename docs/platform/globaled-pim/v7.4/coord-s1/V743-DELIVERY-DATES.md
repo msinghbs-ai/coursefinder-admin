@@ -164,3 +164,9 @@ Signed: COORD-S1
 | Sun 18:00 | Second unattended run (sign-off test 3) | S1-Build |
 
 **Added 30 Dec 2026, 19:32 AEDT (release 522):** the update cycle is part of the design: `v7.4/UPDATE-CYCLE-V743.md`. Its section 5 holds the owners and hours and replaces the small table above it. #2718 merged 19:30.
+
+**Added 30 Dec 2026, 20:13 AEDT (release 525), two tracks from here, no new design:**
+| Track | Tonight | Thursday |
+|---|---|---|
+| Data | Notre Dame 47 fees on the 21:07 check; Wollongong and Monash stored values by 22:00; Flinders and Torrens entry settings tested | Entry wording at the other seven; the rest of the 103 fees and 417 starts already read; next five fee lists |
+| Build | 22:30 go or no-go, 01:00 fees switch; #2719 after it | 11:00 reader build put together (closing dates, other English tests); year in force live by 22:00 |
