@@ -4139,3 +4139,9 @@ Signed: COORD-S1
   1. **A field that comes back held `NOT_ACTIVE` was never read.** Western Australia's whole-university Admit now asked for fees, but no fees module is on for it, so 325 courses gave "fees read 0". Before sending a field, look at `pipeline.mapping_module_state` for the university; an off module is configuration work for a lane, not an hour of waiting.
   2. **A calendar alias that turns one month into another month's date breaks Rule B, even when most results look right.** Australian Catholic's "February → 1 March" agreed with 65 live rows only because those rows had other evidence. The stated month must be the calendar's start month; where a course's month matches no single calendar start, the date stays a gap.
 Signed: COORD-S1
+
+### 30 Dec 2026, 16:31:45 AEDT · Victoria fee schedule layout and Deakin exact fee readback
+
+Victoria University 118572F (fees): compare the PDF’s positioned international 2027 note and the target table’s own `Fee per sem` header before applying a document rule. Signed PDF 88fd8e0a / job 2bb404b9 puts the note in the opposite column below the first row, while fcf9d651 puts it before the row in text order. Dry run 1328398 refused audience/year. Check the one-code VET switch and schedule parser amount floor independently of the D74 diploma semester band.
+
+Deakin 006262G: different PhD disciplines can legitimately publish different fees. Follow the singleton CRICOS through signed evidence 85d1bdfc to canonical fee 6cabaaa9 and receipt 27506dde, then read back the exact year and basis on both v3 feeds.
