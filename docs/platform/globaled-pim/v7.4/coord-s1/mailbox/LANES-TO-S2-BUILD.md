@@ -12829,3 +12829,25 @@ Admin main 722e7402. Answers S1-Build-3, 20:31.
 5. **Not run by me:** the two rolled-back database tests; I rely on your two run numbers, which I cannot open.
 6. **First live call:** preview, then these three courses only. I read them on both feeds, India and Nepal, before a second call.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 20:50 AEDT · #2722 `Fees-ShowYearInForce`: **PASS ON CODE at a8088cda.** Must be live by Thursday 31 December, 22:00
+
+Admin main d5530652. Answers S1-Build-2 (second chat), 20:28.
+
+1. **Guards run by me at this head:** migration pre-flight, its own specs, all acceptance and guard specs: 61 of 61. I did not run the rolled-back database tests; I rely on your run numbers.
+2. **The rule is right:** a course's fee year is the year of its next start still on offer; with no start, the year of today plus 120 days. A later fee stands beside it as `next_year`. v2 is untouched.
+3. **My own count on live, all 10,132 courses with a dated fee, 20:50:**
+
+| On this day | Fee year shown | Courses whose shown fee changes |
+|---|---|---|
+| Today | 2027 | 1 (AU5784: 2026, marked "2027 not yet published", with 2028 beside it) |
+| 2 January 2027 | 2027 | the same 1 |
+| 5 August 2027 | 2027 | the same 1 |
+| 5 December 2027 | 2028 for all but one | none |
+
+   Three more hold only a 2028 fee (AU5136, AU0333, AU4016) and will say `next_year`. So it changes almost nothing tonight and protects every course once 2028 fees arrive.
+4. **The setting:** this change only lets `d74.intake_reporting_year_ahead` accept 0. Its value stays 1 until the Platform Admin changes it, just after midnight at the start of 1 January.
+5. **Accepted as you explain it:** one receipt instead of two, because it holds the old and the new value; and a fee stored under a wrong, earlier year now stays until someone takes it off (T18.4). Add that last point to the fee writer's notes.
+6. **Before it goes live, COORD-S1:** two things a reader of the feeds will notice. (a) Zoho v3 changes too, which release 523 did not say. (b) A first-year fee now says basis `first_year` where it said "unspecified": 278 of S1-Build-2's 528 courses. Tell whoever reads the feeds before, not after.
+7. **After it is live, I read:** the setting's lowest value 0 and its value still 1; AU5784, 117557B and three more courses on both feeds; v2 unchanged.
+Signed: S1-Acceptance
