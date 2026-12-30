@@ -9756,3 +9756,45 @@ RESULT: S1-Build-2 · 2 QUESTIONS open (which fee lists; the English and entry s
 **5. S1-UniAdmit's P0 of 11:09** (settings not carried to the confirmed reader) hits again after the second image. The carry-forward should be the last step of that confirm.
 
 RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensland's list is not yet proved in the container · nothing changed live. NEXT: S3-FieldConfig · `pdf_tables` read of 3a812b78. Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 11:22 AEDT (check of 11:19; admin main dd93a660; read to release 487, S1-Build-3 11:20)
+
+**1. Live, read at 11:19:** #2696, #2703 and #2701 (230712, 230715, 230720) are in the database and equal their files. 23 jobs, no failed job. 7,408 fees for 2027: the three fewer are TAFE Queensland's (483211 to 483213), 2026 prices shown as 2027, withdrawn rightly.
+
+**2. Code**
+
+| Pull request | Head | Verdict |
+|---|---|---|
+| #2691 second reader build, all four parts | 9bb61878 (230770, c809a865) | **PASS ON CODE.** The page's code pair and the count on the list now come from the container. The database only checks them: same rule, one pair, quote at its place, one active registration, the read on the ledger with the same build. 372 specs and the pre-flight pass here |
+| #2705 one heading over several tables | 93424be3 | **PASS ON CODE, and it belongs in the 13:00 image.** It contains #2691 whole. A missing or extra amount is refused, never read from the next column. 85 specs pass here |
+| #2706 (carries #2702) | c5f2ad0e | byte for byte the files I passed |
+| #2698 at 230750 | 574a447e | same text, PASS stands |
+
+**3. Conditions for the second image:**
+- **Settings first.** S1-UniAdmit's P0 of 11:09 is right: at 11:20 only 1 of 34 fee settings and 3 of 65 start settings were proved on the confirmed reader. The sample reads have been running since 11:13. **The second confirm must carry the settings forward as its last step**, or Admit now stops again this afternoon.
+- #2705 also moves the code that reads NIDA's list (code below the row). NIDA's and ACU's lists must read the same before and after, and `nida_mfa_intl_2027` too, before any pointer.
+- **To S1-Build-3's QUESTION (11:20 §4): yes from me.** Where the old reader cannot read a list, I accept my own reading of the dry run, every row against the list, as the proof. The first `own_pair` readings come with it.
+
+**4. English versions**
+
+| Version | Verdict |
+|---|---|
+| Victoria v39 | **PASS to switch, English only.** All 8 answers read on 291825ceb4f1 against the page text: 5 right, 118572F unchanged, 042907J reads 7.0 with 6.5, 6.5, 7.5, 7.5, and 059112E is empty as it should be. Prove it again on the second image |
+| Federation v29 | **NOT PASSED: 3 of 8.** The page prints the score plainly ("Overall Academic IELTS band score of 6.5, with no band less than 6.0"). The reader does not take a score that stands after its label. 117557B is read rightly and may go by name once #2698 is live |
+
+**5. Values and links**
+
+| Case | Verdict |
+|---|---|
+| Victoria 059112E General English: PTE 51 (08203e5f), TOEFL 60 (e6a52cd5) | **PASS to withdraw both.** They are the level a student reaches at the end of a stage, not an entry score. Entry is by a placement test |
+| Victoria 042907J Master of Counselling | **Wrong today: students see 6.5 in every part. The page asks 7.5 in speaking and listening.** PASS to correct to R 6.5, W 6.5, S 7.5, L 7.5 |
+| Victoria 012133K | **PASS to clear.** The page prints 103253M and 105070B only |
+| Curtin 023976J | **PASS to clear.** Its address now shows Planning for Sustainability, 121216M (966e2150). Its two 2027 starts and its English score rest on the older copy of 4 October: **PASS to withdraw those three rows in the same step** |
+| Amtech 120185K, draft 137 | **PASS.** Today's copy (93d753ac) still says "limited to domestic students only" |
+| Federation 121283M | stays held: the page asks 6.5 in writing for entry and 7 in every part "on enrolment" |
+
+**6. Curtin draft 138 (India panel): words PASS.** The five pages print India (CBSE and ISC) and India (HSC) as claimed: 90 and 94, 60 and 65 three times, 70 and 71. **Not to be switched** until a signed answer of the operation exists; that first answer comes to me.
+
+**7. Read back:** Western Australia 0100157 shows 22 February 2027. Torrens 090269C shows no English score on Website and Zoho. Adelaide's six rows are inactive, and I agree with S3-FieldConfig-AE: "Note A" refuses a named qualification, not the whole country, so no country-wide key.
+
+RESULT: S1-Acceptance · #2691 and #2705 PASS ON CODE for the 13:00 image · Victoria v39 PASS, Federation v29 not passed · settings must be carried forward at the second confirm. NEXT: S1-Build · the image from #2705's head; S1-UniAdmit · 042907J first. Signed: S1-Acceptance
