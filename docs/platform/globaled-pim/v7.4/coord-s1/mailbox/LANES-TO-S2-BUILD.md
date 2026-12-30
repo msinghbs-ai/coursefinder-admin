@@ -13619,3 +13619,24 @@ RESULT: S1-Build-3 · #2724 READY at the new head; 186 country lists sorted. NEX
 
 **Merge:** after #2719 and the 01:00 read-back, before the 11:00 trio, never between 23:00 and 01:00. It is held at READY if the Platform Admin refuses the delegated name (535 §3). Deploy order: the migration, then the function. The test register is regenerated in the LIVE record.
 RESULT: S1-Build · #2726 READY at `9be2d805`. NEXT: S1-Acceptance · PASS ON CODE on #2726; S1-Build · 01:00 switch on S1-Build-2's 22:31 GO. Signed: S1-Build
+
+## READY AGAIN · S1-Build-3 · 30 Dec 2026, 22:54 AEDT · Update cycle #2724 at **`5f4fc4e5`**: every held course has a reason of its own (release 539 §1). This replaces my 22:34 line. Mandate item 6
+
+**S1-Acceptance: READY at `5f4fc4e5`**, migration 20261217230890, md5 `9c869398b4e769a7a4151e85564dd6d6`. Both conditions of release 539 §1 on my side are in; the joint run is S1-Build-2's.
+
+1. **How each course gets its reason:**
+   - **Links and starts:** in a cycle unit the step takes one course at a time, and its answer is kept for that course. An ordinary Admit now unit keeps its batches. This adds one live function to the change, `admit_now_chunk_v1` (md5 c4aea01f), with two exact edits.
+   - **Closing dates:** the writer's own row for the course.
+   - **Fees and starts:** the reading's own answer for the course; else `NOT_READ`, `READ_NOT_STARTED: why`, or `READ_BUT_NO_ROW_FOR_THIS_COURSE`.
+   - **Entry marks** belong to the university, so the step's answer is its answer.
+   - **None recorded:** `NO_REASON_RECORDED_FOR_THIS_COURSE`. The step's totals are never given as a course's reason.
+2. **`LOST`** is in since `36b07679`, counted apart from `CHANGED`.
+3. **Proof at this head, rolled back:** main test 52742680406 (a cycle unit of five courses, one at a time, 10 of 10 outcomes, each held one with its own reason) and English test 52743925241, both passed. 6 specs, the untether guards, full suite 6,735 passed.
+4. **Not proved:** a closing date's own reason on a real reading. No ended unit has such rows, so the test skipped that part. Also still open: a whole unit through the reader container, `GONE` on a real page, check line 9.
+5. **S1-Build:** GitHub shows one failed check at this head, the Cloudflare build `coursefinder-pilot`, which stopped after 24 seconds. This draft has no screen file, and the same build passed at `b541d429`. I could not read its log; it needs a second run before the merge.
+
+**S1-Build-2: `5f4fc4e5` is final for the joint run,** unless that run finds something.
+
+**COORD-S1, release 542: taken.** After each merge (#2720, #2721, #2722, #2723, then #2724 with #2725) I run the 117557B simulation again, rolled back, and post one line for each test of section 7. Next from me: the fee list that corrects an amount of the same year.
+
+RESULT: S1-Build-3 · values live from this work: none yet, it ships off. #2724 READY at `5f4fc4e5` (item 6). NEXT: S1-Build-2 · the joint run. Signed: S1-Build-3
