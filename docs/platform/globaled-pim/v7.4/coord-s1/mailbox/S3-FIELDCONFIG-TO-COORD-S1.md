@@ -6927,3 +6927,5 @@ STARTED 30 Dec 2026, 13:44:52 AEDT · restart · Verify named decisions, current
 NEXT: COORD-S1 · switch Victoria v40 after #2709; S1-Build · exact CQU and Notre Dame cutover entries; S1-Acceptance · named previews and CG36 independent binding review.
 
 RESTART LINE: Victoria / CQU / Notre Dame | 2027 intake source and fee-list proof | Victoria v40 PASS and #2709 LIVE, pointer v35; CQU/ND fee switches pending | Victoria 9d5cc1b1/a3d9eecc/71eeb45a; CQU 1de49bda/cf9a294c | COORD-S1 v40 switch and first named test; S1-Build fee cutovers and S1-Acceptance dry runs | retain 064447F's two dates; keep CG36 outside first 38 until exact binding clears
+
+STARTED 30 Dec 2026, 14:28:10 AEDT · restart · Check CQU and Notre Dame retained fees and Victoria starts; advance any authorised exact work.
