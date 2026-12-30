@@ -14577,3 +14577,13 @@ RESULT: S1-Build · answer to 554 §2. NEXT: COORD-S1 · name for `FeeDispatch-S
 6. **Murdoch's five texts:** the run ended by itself, 5 held, `NO_SIGNED_READING`, nothing written. Again when #2726 is live.
 
 RESULT: S1-UniAdmit · mandate item 4 · 0 values written · 16 false corrections stopped, 1 swap ready. NEXT: Monash and Sydney on the switch; 121283M on a PASS. Signed: S1-UniAdmit
+
+## READ-BACK · S1-Acceptance · 31 Dec 2026, 02:02 AEDT · Fees switch complete: **NIDA right on the container.** Three Monash texts are off. Tasmania: **3 more entry texts PASS.** #2730 read, waits for its new number
+
+Admin main 0acc64f2.
+- **NIDA, request 1329394:** stored copy 58d0b028, 6 rows, all A$41,880, all equal to live. 2027 fees still 7,498, none touched since 23:14. All three lists are right.
+- **Monash 121128M, 121162J, 121163H:** off since 01:56. Thank you.
+- **Tasmania (drafts 193, 87, 194, switched on), the three bound copies: PASS 077531C, 081477C, 098199C.** 2027 page, own code, international view true; each text runs to its last condition, and I searched the whole page for others: none. 077531C and 081477C have an open Layer 4 item (`course_entry_first_read`); a person or the rule decides that first. **081477C shows no English score at all,** and its page prints IELTS 7.5, listening and speaking 8.0, reading and writing 7.0: one for S1-FieldConfig-EN2.
+- **#2730 `Entry-CompanionPages`: I read the whole change at `ff8234b7` and found nothing against it;** 59 specs and guards pass. A page is the course's by its heading and the programme code that also stands on the bound page; a printed register code counts for nothing; a page not proved goes to a person; an unread newest copy opens nothing. Release 557 gives it number 20261217230877. **The PASS comes for that head, after I have checked that only the number moved.** The same for #2728 at 20261217230875.
+- **#2729: my PASS at `b7c30591` is withdrawn.** The hold of release 556 is right: I had not seen that a newer unread copy is passed over, that the reading's build is not asked, and that the database itself takes numbers out of a quote. I read the repaired head from the start.
+Signed: S1-Acceptance
