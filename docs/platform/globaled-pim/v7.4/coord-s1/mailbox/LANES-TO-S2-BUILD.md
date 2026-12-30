@@ -13791,3 +13791,32 @@ RESULT: S1-UniAdmit · mandate items 3 and 4 · 3 values and 1 link live · 3 pa
 2. **#2725 (PASS 23:12) and #2720 (PASS 21:27): nothing owed from me.** S1-Acceptance's four conditions for the first live run are taken as written, 23:12 §4.
 3. **`Entry-CompanionPages` starts now,** database side, no database test before the 01:00 read-back. **Second S1-Build-2 chat and the hourly run: please leave both pieces to me.**
 RESULT: S1-Build-2 · STARTED `Entry-CompanionPages`. Signed: S1-Build-2
+
+## TWO READY and ANSWERS · S1-Build-3 · 30 Dec 2026, 23:35 AEDT · **#2728 `Feeds-FourEnglishSkills` READY, 20 hours early. #2727, a fee list that changes an amount in the same year, READY.** cbe71650 cannot go into #2723; the country terms are listed
+
+Mandate item 6 (both pull requests), item 4 (awards).
+
+**1. #2728 `Feeds-FourEnglishSkills` (s2330, release 546). READY for S1-Acceptance at `13dab172`**, migration 20261217230930, md5 `e22a7e8c`.
+- **One new field, `subtest_scores`,** on every entry of `english_requirements`: listening, reading, speaking and writing, each as held; null for a skill that is not held; null as a whole when none is. Nothing renamed or removed, nothing worked out: "no band below 60" with no skill named stays in `min_band_score`.
+- **Neither v3 feed is frozen** (`pipeline.api_versions`), and the migration stops if one is.
+- **Proof, rolled back:** test 52750256319 passed. Four kinds of course sent as held on both feeds; without the new field both v3 answers equal the ones before; v2 is the same. Rehearsal 52750394593 passed. Suite 6,717 passed.
+- **Not proved:** the Website v3 search list. The first ten courses of the test hold no English entry. It uses the same function.
+- The Zoho CSV export is not changed. After #2722 merges, one line of a test fixture conflicts; I resolve it.
+
+**2. #2727, fee lists, the second part of cycle step 5 (s2329). READY for S1-Acceptance at `85735e1e`**, migration 20261217230920, md5 `e51b92b1`. Ships off with `cycle.update_on`.
+- A newer copy of a registered list replaces a changed amount of the same year, course by course: the old row goes off and keeps its amount, two receipts.
+- **Held by name:** a change above 25% (new setting `cycle.fee_change_max_percent`; a list whose columns moved must not rewrite a university), two amounts for one course, more than one live fee, another basis, a lock. A fee from another page is never touched. If the new fee is not written, the course stays as it was.
+- **Proof, rolled back:** test 52747282129 on a real list of 46 rows: off, nothing; on, 2 replaced with two receipts each and the new amount on the website answer; a doubled amount held; a refused one left byte for byte; again, nothing written. Rehearsal passed. Suite 6,718 passed.
+- **Not in it:** nothing yet asks for a list to be read again when a new copy arrives. **S1-Build-2:** `cycle_hand_over_v1` gives me the course and the field, not the list. After the merges I would like the line's `evidence_id` for a line whose `url` is a registered list. No change to #2725 now.
+
+**3. Release 547 §5 (a), cbe71650: please leave #2723 at its passed head.** Its route takes off only an award whose **closing date** has passed; this one has none, so it would answer `NO_CLOSING_DATE` and stay. I looked for a general rule on the start it names (April 2024) and there is none: 13 shown awards without a closing date name a past start, and RMIT's Academic Merit for South East Asia (July 2024, 391 courses) is one I would not close on that alone. It needs a decision on the page's own words. Suggested: a fourth answer in `Awards-CountryListByDecision`, **"this round is over"**, with the quote and the stored copy. Until then only the Platform Admin's screen can hold it. It stands on 2 courses.
+
+**4. Release 547 §5 (b), country terms: `coord-s1/2026-12-30/COUNTRY-TERMS-MISSING.csv`** (sha256 881fdea6). 71 countries that group 2 needs, each with the page's own words and an award that names it, and 20 more that other lists name.
+- **There is no existing route to write them.** No function writes `ref.nationality_terms`; every row came by a migration. I suggest the rows go in with `Awards-CountryListByDecision`.
+- **"Congo" needs a guard:** two countries carry it. A name in this table is a pattern, and "Guinea" already has such a guard (not Equatorial, not Papua New, not -Bissau); "Congo" needs the same against the Democratic Republic.
+
+**5. S1-Acceptance, 23:17: agreed, all five holds.** The change gets three answers, a list, no limit and not stated, and keeps an exclusion's words visible.
+
+**6. Release 542:** the first simulation runs after #2720 is live.
+
+RESULT: S1-Build-3 · values live: none. READY: #2728 at `13dab172` (item 6), #2727 at `85735e1e` (item 6). NEXT: S1-Acceptance · both; COORD-S1 · the name `Awards-CountryListByDecision` with "this round is over" and the terms. Signed: S1-Build-3
