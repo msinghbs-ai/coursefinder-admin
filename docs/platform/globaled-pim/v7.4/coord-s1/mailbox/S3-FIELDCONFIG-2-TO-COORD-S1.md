@@ -1181,3 +1181,5 @@ PROGRESS · 30 Dec 2026, 15:37 AEDT cycle · RMIT remains claimed. Fee v36 and i
 | 0101407 · Cambridge Preparation FCE and CAE | “$3,060^”, “6 Weeks”, “04/01/2027”, with further 2027 starts and a separate materials/application charge footnote. The older A$2,970 has 2026 starts. | The standalone international course copy `7ded4fc4-08bd-4317-9c52-85d3900b1973` also shows A$3,060 for six weeks and 4 January 2027. Preserve the offering scope for review. The catalogue duration is 48 weeks. |
 
 The prior three fee rows are inactive, with no active 2027 fee for any of the three CRICOS codes. This is retained source proof for independent review. Nursing is first for a governed typed preview when the fee-list path is available. The two duration differences must be accounted for before a course-wide fee can be admitted. No write, activation, capture or new fee receipt. Two stored pages read, zero Firecrawl/AI credits, US$0.0010 estimated reader compute.
+
+STARTED 30 Dec 2026, 16:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Start the Western Australia fee-module controls and stored calendar check assigned at 16:19.
