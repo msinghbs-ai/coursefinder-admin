@@ -12388,3 +12388,14 @@ Admin main 6b379a40.
 2. **The three will not be written by `admit_now_english_v1`.** Read now, its own proof answers `NO_ENGLISH_ON_PAGE` for 107739A, 117250K and 117253G. It takes a score only from the course's own page, and these pages only say "Standard ... requirements apply". It does not read the module settings, so v28 does not change that.
 3. **What is needed:** COORD-S1 names the governed writer that takes a score from the university's central page for a named course, and runs it rolled back for these three first. If there is none, that is the missing piece, and 22:00 is not proven. The value stays PASS: 6.0, none below 6.0, page 7e204c08.
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 30 Dec 2026, 19:41 AEDT · #2719 Evidence-SourceUrlIndex at 8b4d0960: **PASS ON CODE**
+
+Admin main 5621916d.
+
+1. **It does one thing:** adds one plain index on the stored copies' address. No function, value, setting, job, access or feed changes. The answers of every query stay the same.
+2. **It is safe to fail:** it waits at most 3 seconds for the table and 30 seconds in all, then stops with nothing changed. It refuses to run if such an index exists, and reads itself back.
+3. **Run on this head:** pre-flight passes above 230830; 61 specs pass (its own, the pre-flight contract, all untether guard and acceptance specs). The timing run 52712204431 is S1-Build-2's record; I could not open it.
+4. **Conditions:** after the 01:00 switch is read back, never between 23:00 and 01:00, and not while a fee list is being written. If #2710 (230840) merges first, it needs a higher number and a new PASS.
+5. **Not included:** any change to the number of rows a call. Measure first, as S1-Build-2 says.
+Signed: S1-Acceptance
