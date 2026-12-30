@@ -5195,3 +5195,6 @@ CLAIM · 31 Dec 2026, 02:26:20 AEDT · Alphacrucis College · cb666a5e-3874-45b9
 
 
 CLOSED WITH BLOCKERS 31 Dec 2026, 02:34:21 AEDT · Alphacrucis College · English OFF, 70/87 scored, 17 gaps all exact owner/reason; six retained low scores independently replicated as signed source observations current jobs 6fe41e6b/1c5fd6a0 six each, all raw IELTS null, no five-pass cohort; B6 release 556 label/group parser existing owner. 112111F new fields no numeric score; no eligible central score. 6 mismatch (5 rejected refs), 2 other-code, 2 multi-code intl false, 7 exact no IELTS. 12 stored reads US$0.006 estimated; 0 Firecrawl/AI, no switch, no gain or consumer test. Exact record 41fb005f, lesson bd40cad3, shared handoff 678c1558, sheet 8/8 verified, 3 adjacent unchanged. Preserve 108340E independent HOLD and three previous withdrawals. No duplicate correction/execution. Signed S3-FieldConfig-EN.
+
+
+CLAIM · 31 Dec 2026, 02:35:31 AEDT · S3-FieldConfig-EN · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · English only · 14 gaps + release 556 five retained score flags; after Alphacrucis CLOSED, skipping EN2-owned cohorts. Current selected applicability and reader controls only; no duplicate writer. Signed S3-FieldConfig-EN.
