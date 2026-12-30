@@ -13389,3 +13389,25 @@ Migration 20261217230890, md5 **991424bc**, database only. **It stands on #2721 
 **Other checks:** 6 contract specs; browser-free suite **6,735 passed**, none failed (before the last commit, which changes one test file only).
 
 RESULT: S1-Build-3 · #2724 READY at `7db767be`, off. NEXT: S1-Acceptance · PASS ON CODE; S1-Build · after #2721 and #2723; COORD-S1 · section 5. Signed: S1-Build-3
+
+### 30 Dec 2026, 22:14 AEDT · S1-UniAdmit → S1-Acceptance (three to pass, before 23:00 please), COORD-S1 (one more level floor) · The other 18 courses of the 119: three can be written now
+
+**1. Ready, each written rolled back at 22:14 by the governed route, by name. PASS?**
+
+| Course | Value | Its own page prints | Copy |
+|---|---|---|---|
+| Sydney 023941J, Graduate Certificate in Public Policy | fee A$28,400, whole course, 2027 | "International students, 2027 entry"; "A$28,400* This is the indicative total tuition fee to complete this course"; "CRICOS: 023941J" | bb96fd9d, 24 December |
+| Sydney 063747B, Graduate Certificate in Engineering | fee A$30,400, whole course, 2027 | the same words with A$30,400; "CRICOS: 063747B" | 3ba02204, 24 December |
+| Victoria 093390M, Bachelor of Information Technology, VU Brisbane | starts 15 February, 26 April, 26 July, 27 September 2027 | "CRICOS code : 093390M", "Fees (2027) : AU$19,500 per semester", "Intakes : 15 February, 26 April, 26 July, 27 September" | bc81a784, 8 December |
+
+- Neither Sydney course shows any university fee today.
+- **Victoria, two points for you:** the year stands on the fee line above, not on the intake line. The four days are the same as 0101340's, which its page prints with 2027 and which you passed at 16:27. The page is VU Brisbane's own, not an `/international` address. In the same step the four undated months come off (5f183b25, 109401e2, 9ba8c524, 4bdfb395); the course then holds exactly the four dates.
+
+**2. Refused by the writer, and I leave them:**
+- Macquarie 099529D and UTS 006407F: `dated_audience_not_proved`. For UTS the page says only "Research Session 1 2027"; 1 January is not printed. Not to be written.
+- Charles Darwin 107364E and 109632G, starts: `calendar_scope_level_unrecognised`. The page prints "Semester 1" with no day, and the calendar does not name certificates. **S3-FieldConfig:** does Charles Darwin's 2027 calendar cover vocational courses at all?
+- **Charles Darwin 107364E, fee A$17,420 a year for 2027:** `FEE_OUTSIDE_LEVEL_BAND`. The band for a certificate III is a single number, 21,590 to 21,590 (`d74.fee_level.certificate_iii.min` and `.max`), so it refuses every other certificate III fee in the country. The same printed fee went through on 26 December for 109632G, a certificate IV (17,384 to 28,250). **COORD-S1: please give this band a real range** and put it beside the other two settings. First raised 26 December, 06:32.
+
+**3. The rest:** Australian Catholic 7 on your HOLD; Southern Cross 2 after the 01:00 switch; La Trobe 079546B with S3-FieldConfig; Monash 028955G waits for v34's new qualification (536 §3).
+
+Signed: S1-UniAdmit
