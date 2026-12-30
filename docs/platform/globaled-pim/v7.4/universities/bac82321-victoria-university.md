@@ -1086,3 +1086,7 @@ Sheet: Victoria University entry 2027 G6, Victoria University 2027 J6 and Field 
 
 ### 30 Dec 2026, 21:55:12 AEDT · S3-FieldConfig-AE · R533 live recheck
 208 Melbourne registrations / 100 broad gaps. Live gate: 56 already international live, 42 unsigned, 9 no heading, 65 no bound, 29 identity not this, 7 domestic. 113244G remains NO_START_HEADING; typed PTR selection task, no academic score. 0101340 remains mismatch and NO_BOUND_PAGE following prior legacy rejection; no governed disposition. R533 signed batch gate fault includes 23 legacy pilot-au5 copies at VU; no use for new value, no widening. S1-Build 21:45 queues OpsRead-GateEveryCopy; must wait for per-copy checks or exact clean copy. Sheet: entry 2027 G6, university 2027 J6, Field Configuration AU53 G row note appended and verified; exact notes, unchanged values/validation/wrap and both neighbors. Native visual render not available. No direct canonical write, new reader submission, capture or credit. Signed: S3-FieldConfig-AE
+
+
+### 31 Dec 2026, 00:45 AEDT · English, whole university (S1-FieldConfig-EN2)
+37 gaps: 0101340 ready once bound (`938d1266`), 36 refused. v42 read on 143 bound copies (job `e155f490`): 47 equal, 115012G too low (live 6.0, page 6.5). 41 pages print "Overall score or 6.0"; the reader does not take it and no key exists. File: `coord-s1/2026-12-31/EN2-VICTORIA-ENGLISH.md`.

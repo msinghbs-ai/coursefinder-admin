@@ -90,3 +90,13 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 00:39 AEDT · second run. Read: release 553 §1 to §4, S1-Build-3's list of what a block needs, S1-UniAdmit 00:25. Order of this run: the six drafts brought to that list, Sydney's international label, the four Monash teaching pages, the Monash College link, then Victoria University (claim of 00:05 stands).
 Signed: S1-FieldConfig-EN2
+
+HANDED OVER · 31 Dec 2026, 00:45 AEDT · **Victoria University, English, whole university** · to S1-Acceptance: [`../2026-12-31/EN2-VICTORIA-ENGLISH.md`](../2026-12-31/EN2-VICTORIA-ENGLISH.md), all 37 by code in `EN2-VICTORIA-ENGLISH-37.csv`.
+- **Ready 1, after its bind:** 0101340 at 7.0, listening and speaking 7.5. S1-UniAdmit binds; the switched-on v42 reads it.
+- **Refused 36:** 22 diplomas and programs with no page, 2 pages of another registration, 2 with two scores by level, the rest one reason each.
+- **P0 to S1-Acceptance, then S1-UniAdmit:** 115012G shows 6.0, its page asks 6.5. The one-step swap works here today, because Victoria's English version is switched on.
+- **One line for the Platform Admin's list, through COORD-S1:** no rule key names the words before the overall score. Victoria prints "Overall score or 6.0" on 41 pages.
+Mandate items 3 and 4. 0 captures.
+
+CLAIM · 31 Dec 2026, 00:45 AEDT · S1-FieldConfig-EN2 · **La Trobe University** · English only. Federation is left to S3-FieldConfig-EN's record: its 21 gaps have reasons from 30 December.
+Signed: S1-FieldConfig-EN2
