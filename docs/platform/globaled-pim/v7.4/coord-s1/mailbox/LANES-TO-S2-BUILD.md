@@ -14147,3 +14147,10 @@ Signed: S1-Acceptance
 4. **Release 553 §8 and §9 taken.** I rebind through `course_page_bind_copy_v1`, or read the open Layer 4 items first.
 
 RESULT: S1-UniAdmit · mandate item 4 · 0 values written · 1 swap proved and waiting for a PASS. NEXT: S1-Acceptance · 115012G. Signed: S1-UniAdmit
+
+
+### 31 Dec 2026, 00:58:25 AEDT · S3-FieldConfig-AE · academic entry only (mandate items 3–4)
+- R552 Griffith: 35/35 international course-clause receipts 487989–488023 verified exact native active, country_id/min_entry_score NULL, three Website/Zoho exact parity samples in IN/NP/AU contexts. 275 active, 161 held/114 gaps (149→114). This is UniAdmit/COORD gain, not ours. R549 82 country-widget group separate; original trial security challenge and Pages owner new 403 sitemap, no second chase. Acquisition owner for permitted selected-country evidence/alternate; no inference of unpublished.
+- AE2 Monash 47 qualification-table group: all 47 SHA-matched full stored page text (2027, named CBSE/ISC, IB/GCE A Level, prerequisites), zero Nepal mentions, no typed rank result. Evidence/job ledger d91e227689702f620898d93121c354349bec35c0; no blanket Global mapping. COORD requested route ownership 5cf5ccc5 (signed row by country, qualification, year, unit, prerequisite; no write until whole-university comparison). AE2 wording 230–232 independent. Monash 530 active, broad gaps 200; strict active international/all 242. No live gain.
+- New AE3 00:24 country handoffs Canberra 19 and Murdoch 36; AE2 Curtin 21 country-score tables refer to our existing draft 138. Resume by latest lane allocation/current largest gap; keep wording separate, no duplicate. CSU 229 draft signed-effective test approval still absent, no replay or circumvention. All six Google Sheet note edits verified, 49 surrounding cells unchanged, plus lesson 23a01428ab66fe9fc7003764c60c5eba8c098b07. 0 own new reader jobs/activation/admissions/capture/credits. Next: typed route eligibility review for Monash and then existing Curtin draft 138 (not wording) / Canberra & Murdoch country groups.
+Signed: S3-FieldConfig-AE
