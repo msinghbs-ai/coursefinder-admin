@@ -5149,3 +5149,6 @@ CLAIM 31 Dec 2026, 00:57:37 AEDT · Deakin University · c5c5d225-3d29-49ed-a779
 
 
 CLOSED with blockers · 31 Dec 2026, 01:02:05 AEDT · Deakin English · correct provider c5c5d225-3d4c-4e41-8275-78eddd261073 (CLAIM typo corrected). 207/236 scored; 29 exact reasons (14 no bound, 8 wrong identity, 3 shared, 4 unqualified mapping). v25 draft 9/10 HOLD; bound 026686F/18936de0 still unqualified, 006262G and 118364C as before. Legacy approved policy af42548f only overall UG6/PG6.5 with no bands, course-specific caveats; newer no_values; no valid group or policy writer to revive 18 withdrawn rows. Handed-on COORD/S1-Build/Acceptance, main lane owns bindings. Record c3fb04c6eb478a2262137aa39a98e5a3bb11f862; lesson c5ba587156e50c2938d2119bdaea571bc7163225; AU53 H26 and Deakin L12 2/2 values and metadata, 13 neighbouring cells unchanged. 0 new reads/credits/AI/switches/receipts. Next La Trobe (26 gaps), subject to named CQU decision. Signed S3-FieldConfig-EN
+
+
+CLAIM 31 Dec 2026, 01:02:20 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · English only · S3-FieldConfig-EN · 26 current gaps; exact policy/own page first, no repeating prior held work.
