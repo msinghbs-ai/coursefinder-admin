@@ -5490,3 +5490,5 @@ RESTART LINE: CSU | English | v7 older/v28 HOLD; ACAP v4 HOLD | 12327287, 89ab8f
 LESSON: An active own-code rule may be consumed by entry but not fields_v1 precedence; test actual saved English configuration on selected bytes and compare singleton identity, not scores alone. New same-URL copy changes source absence but not active bind/writer eligibility.
 Finished: 31 Dec 2026, 09:59:40 AEDT
 Signed: S3-FieldConfig-EN
+
+STARTED 31 Dec 2026, 10:50:12 AEDT · restart · English only: recheck live switches, changed source bindings, current reader proof and next unclaimed whole-university cohort. Signed: S3-FieldConfig-EN
