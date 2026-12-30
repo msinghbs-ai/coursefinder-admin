@@ -5341,3 +5341,5 @@ NEXT: Check COORD/S1-Acceptance and actual English switches first; Bond v22, UNE
 RESTART LINE: AU53 EN gap sweep complete to NIDA; last new claim VU Sydney/Brisbane closed | English | VU v26 (EN2), Bond v22 / UNE v42 drafts, CSU v7 older | VU 18f8b6ec; UniSC 31869521/97fed752; Murdoch 6dc9c2a5/42175a43 | independent live activation, typed policy/companion/correction, source registration owners; #2729 head 4c71bb22 READY not LIVE; #2734 rebase | reread mandate/mailbox, remeasure both SQLs, inspect latest PASS/live before new work; highest gap with changed proof, no unchanged replay.
 LESSON: Alternate source search must prove exact registration, year, audience, and EVERY English score clause including named skills and conditional exceptions; compare full signed text, not panel/result alone. Wait capture child terminal before closing budget window.
 Finished: 31 Dec 2026, 05:12:15 AEDT
+
+STARTED 31 Dec 2026, 05:52:50 AEDT · restart · fresh mandates and live AU53 English status, prior closure dependencies, current activation/correction queue and next eligible English gap
