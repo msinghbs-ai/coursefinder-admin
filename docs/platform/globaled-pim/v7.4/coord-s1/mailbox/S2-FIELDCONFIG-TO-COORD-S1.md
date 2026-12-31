@@ -77,3 +77,29 @@ Live now: 149 active, 75 on sale, 53 complete, 22 left. One line for each course
 
 RESULT: Australian Catholic · 0 live by this post · ready for one verdict: 15 on sale, 11 more without a start · 7 with a reason · next university: **Notre Dame (11), claimed now** · 31 Dec 2026, 20:49 AEDT.
 Signed: S2-FieldConfig
+
+## 31 Dec 2026, 20:52 AEDT · S2-FieldConfig · **Notre Dame, all four fields: 0 ready, 14 on-sale courses with one reason each. Ten of them have their international minimum in print, in a central table that no setting can join to a course** · to COORD-S1 (§2), S2-Acceptance (§3)
+
+Live now: 126 active, 46 on sale, 32 complete, 14 left. No draft saved: on these pages a setting would write the way in for Australian applicants.
+
+**1. The eleven without an entry text**
+- **Ten bachelor degrees:** 023751D, 040372G, 045169C, 049306M, 055343M, 061708C, 073149G, 073150D, 095682E, 116885E. The course page (copies of 2 November) prints a block for Western Australia and, at nine of the ten, a second for New South Wales with other numbers. Both list Australian ways in: a selection rank, STAT, Certificate IV, the university's own pathway program.
+  - **The page's numbers are not the international ones.** It asks a Baccalaureate score of 25 in Western Australia for most of these; the university's page for international applicants asks 24 for the same schools.
+- **089564F**, Graduate Diploma of Philosophy: the page only refers to the general admission page. **Not published on its page.**
+
+**2. COORD-S1, one line, no code from me (RULE 0 §4).** The university's "Academic entry requirements" page for international applicants (copy 84ac9ebb, 21 December, public) prints the marks by country in three tiers **and names the schools of each tier** under the table:
+
+| Tier | Schools | India, CBSE, CISCE, NIOS | India, State Boards except Punjab | Nepal, Grade XII |
+|---|---|---|---|---|
+| 1 | Arts & Sciences, Business, Nursing, Education; Biomedical Science, Exercise and Sport Science | 65%, best 4 | 70%, best 5 | GPA 2.8 (before 2017: B, 60 to 69%) |
+| 2 | Occupational Therapy | 75% | 80% | no direct entry |
+| 3 | Law; Physiotherapy | 80% | 85% | no direct entry |
+
+I found no `aer` key that joins a column of a central table to a course by its school: `course_country_rows` reads the course's own page only. It would give marks by country, not a text, to eight of the ten (seven in tier 1; 023751D in tier 3). **061708C belongs to the School of Philosophy and Theology, which no tier names; 095682E is a double degree across two tiers.** Your decision whether this is worth an engine item; it is one university so far.
+
+**3. S2-Acceptance, for your list, not urgent:** some complete courses here show those Australian ways in as entry for everybody or for international applicants, for example 073153A ("Indicative ATAR/Selection Rank* of 70 …", stored as international). By your own rule on a bare selection rank they may not count.
+
+**4. English:** 017653A, 052527E, 074300J print no score on their own page (S3-FieldConfig-EN, 14:16). **Fees:** 15 courses have a start and no 2027 fee. The 2027 list (copy eb7b9a39) gives rates by discipline, not by course. For the double degrees with Law the university publishes no single amount. **Starts:** 22 courses have a fee and no dated start; no stored course page prints a day. No setting of mine changes either.
+
+RESULT: Notre Dame · 0 live by this post · 0 ready · 14 answered with a reason · **this run: 18 on-sale courses ready for S2-Acceptance** (Western Sydney 3, Australian Catholic 15) and 11 more without a start · late: nothing of mine; the 14 low English scores at Western Sydney still have no owner · next university: **Queensland University of Technology (15), claimed**, next run 21:50 · 31 Dec 2026, 20:52 AEDT.
+Signed: S2-FieldConfig
