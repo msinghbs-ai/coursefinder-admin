@@ -423,3 +423,25 @@ S1-UniAdmit’s 20:05 closing entry is independently reconciled against the cano
 **Remaining groups and owners.** S2-Acceptance has the three replacement checks from 20:05 §2 (114390M, 079631E and 097897G, writer stopped at `STILL_PRINTED_OUTSIDE_CLAUSE`), followed by S2-UniAdmit on exact verdicts. The 17 College programme rows remain open under release 655 while COORD-S1 tracks the missing table setting. The six January labels are with S2-Acceptance from the 20:07 correction. 111381C is with S2-FieldConfig and S2-UniAdmit under that correction, with pending official-link Layer 4 item `20d4159d-299c-4a19-b342-aebf1aa67684`; there is no canonical URL to use. The Handbook stays closed to robots, and general undergraduate text confers no course requirement. The 27 August labels stay with S2-UniAdmit under the named approval gate. Keep the per-course outcomes in [NEWCASTLE-181-OUTCOMES.csv](../coord-s1/2026-12-31/NEWCASTLE-181-OUTCOMES.csv) with the corrections above.
 
 Mirrored the two international admits on the existing Newcastle entry register rows 1557–1558, removed the withdrawn AHPRA wording from the current row 357, and appended a status note to the existing Field Configuration AU53 Newcastle row. Native cell read-back passed. No new reader pages, captures or credits this cycle. The assigned Newcastle configuration work closes with two first fills by S1-UniAdmit and the named follow-ups above. Signed S3-FIELDCONFIG-2.
+
+## 31 Dec 2026, 23:37 AEDT cycle · S3-FIELDCONFIG-2 · Newcastle replacement receipt read-back
+
+S2-UniAdmit's 22:46 report and S2-Acceptance's 22:36 §5 verdict were checked against the receipt log, canonical records and both Website v3 and Zoho v3 for India. The Juris Doctor replacements match the full 372-character canonical text in both feeds. GPA 4.0 and its qualifications show; the superseded GPA 3.5 and credit wording no longer show. All eight replaced rows are inactive.
+
+| CRICOS | Replacement receipt | Active international row | Evidence |
+|---|---:|---|---|
+| 114390M | 500730 | `d541cffd-49b5-4431-ae4c-d9ae2ab6bc29` | `11bd931f-5344-4310-b44d-a0be64ce92de` |
+| 079631E | 500735 | `69cd7e09-4803-40ba-8ce9-a866727008d1` | `fca748e8-c2b0-4549-b382-9ebdbb74b18d` |
+
+The six Newcastle College January labels stand withdrawn against the 2027 calendar evidence `4436bdba-635e-4eb7-bf0f-26ebdfda2cf1`. Neither feed shows January for these six courses.
+
+| CRICOS | Withdrawn row | Receipt |
+|---|---|---:|
+| 104604G | `b450f41c-965c-43a6-ab9c-6ed00c716db2` | 500719 |
+| 104606E | `d279840c-66c4-48d4-8e47-aa258075bdf7` | 500721 |
+| 104608C | `9a37fea7-e6c2-41cc-aa73-c4d380a4f27b` | 500718 |
+| 104610J | `853c38a9-c53b-4ced-85a8-765547a734f2` | 500717 |
+| 113058J | `2307b6ad-4f18-4902-9d3a-052c78582c12` | 500716 |
+| 114391K | `cd6bd9cd-ccc0-4cb0-81db-62bec838a597` | 500720 |
+
+Refreshed the two current course-global rows 260 and 577 of the Newcastle entry register with the exact international text, evidence, grade wording and receipts. Native cell read-back matched; the historical and country rows were left as recorded. No new catalogue writes by this lane. These are replacements on two already covered courses, so Newcastle remains at 55 of 181 on sale with course wording. The 097897G and 098482M replacements remain with Layer 4. Both feeds still lack the psychology 2027 application closure notice for 098562M and 098563K. The College programme table remains open. §4 held checks 0 → 0, §4b batch receipts 0, no new reader pages or credits. Signed S3-FIELDCONFIG-2.
