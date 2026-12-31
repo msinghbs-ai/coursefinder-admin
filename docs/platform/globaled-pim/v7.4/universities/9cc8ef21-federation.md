@@ -879,3 +879,34 @@ All specific source dispositions/owners from 02:19 and 09:03 record stand. 10 NO
 
 ### 31 Dec 2026, 18:39 AEDT · all four fields (S1-FieldConfig-EN2)
 53 on sale, 31 complete; 38 of 49 after the steps. **Every page holds the domestic and the international view one after the other; only what stands behind "International Fee Paying Place" counts.** 13 live starts at nine courses are from the domestic part. Ten courses are linked to a November copy without a code; the December copy has the same address with a closing slash. Engineering asks for subject scores under "Extra requirements", behind the English scores: draft 471. Record: `coord-s1/2026-12-31/EN2-FEDERATION-ALL-FOUR-FIELDS.md`, every course in `EN2-FEDERATION-169.csv`.
+
+## 31 Dec 2026 · R652 Federation English current signed alternate-copy review
+31 Dec 2026, 18:59:30 AEDT · S3-FieldConfig-EN · R652 Federation: 169 active, 148 numeric IELTS, 21 missing. Current image 7f3a3edb9bc5, signed page_text 92c56906 and fields ae640ea7, 15/15 each, all source SHA matched; no new read or credit in this restart. v31 still older build 8fd9acd95189; C6 423/424 remain draft unreviewed. Exact international section after "International Fee Paying Place": 0100320 alternate 5cd81007 S/L7.5 R/W6.5 only, 106091M alternate c4f416f8 S/L7 R/W6 only, 106092K 3626fada and 107828M 2373493c S/L7 R/W6 only; do not invent overall. 121314J 666150df O6/all6 printed yet raw null, 097878K c924c73d O7 S/L7.5 R/W7 printed (duplicate 7.5) yet raw listening only. 111756K a06f5472 both O6.5/all6 and explicit international academic entry O6/all6 in same page; preserve existing pending independent scope review. 088971K earlier own-signed O6.5/all6 raw null; 097978F earlier explicitly no overall. Hand S2-Build #2742/2747/#2734 named reader proof, S1-Acceptance independent draft review, S3 main exact-copy link reconciliation; no link edits/approval/activation/admit. Prior 21 key dispositions stand; 037207B mismatch nonusable. Next Flinders then Melbourne.
+
+Fresh native exact-key proof census (all 21 returned, all in prior ledger; 10 NO_ENGLISH_ON_PAGE, 7 IDENTITY_NOT_THIS_COURSE, 3 NO_BOUND_PAGE, 1 IELTS_BLOCK_INCOMPLETE). Native reason is first failed transition, **not** a statement of publication absence.
+
+| CRICOS | native selected evidence | first failed transition |
+|---|---|---|
+| 0100320 | ff1cd1f3-78a1-4eaf-b36a-c1979a920812 | NO_ENGLISH_ON_PAGE |
+| 023235B | da9a659e-df04-4a4f-a9ae-6d2d5c9a1ea2 | IDENTITY_NOT_THIS_COURSE |
+| 037206C | af6ad97b-0aae-45fe-bc68-2c6803cc6e61 | IDENTITY_NOT_THIS_COURSE |
+| 037207B | none | NO_BOUND_PAGE |
+| 037208A | ccc3b32c-7949-4501-9848-01b630b59217 | IDENTITY_NOT_THIS_COURSE |
+| 041559K | ec1e540e-a05a-408e-a4e7-987a11189157 | IDENTITY_NOT_THIS_COURSE |
+| 072732A | b154a041-7cf1-4d61-a483-52f300ddcd44 | NO_ENGLISH_ON_PAGE |
+| 088144A | c2a5ddc9-260d-4e62-a39f-084c4239a8e7 | IDENTITY_NOT_THIS_COURSE |
+| 088971K | d96da9be-287b-4648-b4b6-ce1bdb0a5c8e | NO_ENGLISH_ON_PAGE |
+| 089465J | 9c365fb9-06fc-458a-bf95-f743062db3a3 | NO_ENGLISH_ON_PAGE |
+| 097878K | c1c17838-1ce1-4c6f-b957-3c92c19ee2cf | IELTS_BLOCK_INCOMPLETE |
+| 097978F | 977b51b3-47c0-4853-a1e1-286a9aa77151 | NO_ENGLISH_ON_PAGE |
+| 103251B | 49a9b65a-4b0d-4269-adc6-66b45f1ded01 | NO_ENGLISH_ON_PAGE |
+| 106091M | 13f735fe-2b1e-4f04-9968-704cb132e303 | NO_ENGLISH_ON_PAGE |
+| 106092K | 83278a7f-909f-48cd-a9b6-72554551060b | NO_ENGLISH_ON_PAGE |
+| 107828M | 22e33028-0771-449c-990d-a18808533978 | NO_ENGLISH_ON_PAGE |
+| 109400A | 393b0fb5-30a3-4b58-aa59-5c88e8483d03 | IDENTITY_NOT_THIS_COURSE |
+| 110818J | none | NO_BOUND_PAGE |
+| 113565A | none | NO_BOUND_PAGE |
+| 114809M | d7ffaf15-6f7f-453a-82f0-1dc9511cdeb2 | IDENTITY_NOT_THIS_COURSE |
+| 121314J | dd24a961-0564-4919-a39b-8676bc5984be | NO_ENGLISH_ON_PAGE |
+
+Existing detailed 02:19 and 14:42 dispositions still apply. Current signed text and fields confirm own alternate singleton, full untruncated text, exact SHA; no admission or rebind. Sheet notes Federation 2027 L12 and Field Configuration AU53 H19 updated via note-only field mask; exact note readback 2/2, broad metadata readback did not return complete response; no visual render. Lesson and engineering handoff 4aa7bb42dbbf666483cabbcbac02f9104c707712, b63508681b231c538c68278d1839355d724cb4d9. No blanket switch/replay. HAND-ON pending independent current-image qualification: C6 423/424, #2742/#2747, exact-source contradiction and binding owners.
