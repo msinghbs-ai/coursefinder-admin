@@ -172,3 +172,5 @@ Per-course disposition from the bounded signed-text audit (literal amounts alone
 - matches a live fee amount literally; verify basis and audience (7): 056056K, 108831H, 113300D, 115035M, 115561M, 116237D, 116238C.
 - no full signed text on bound copy (7): 085019G, 097425F, 107124K, 112423A, 116361M, 121742M, 121744J.
 - no matching fee line in retained text (3): 090786D, 091316D, 107126H.
+
+31 Dec 2026, 14:54:49 AEDT · Excelsia 2027 source joins. Official course pages print own CRICOS 091315E and international A$44,000 total (A$11,000/semester), and 096445K and international A$25,200 total (A$8,400/semester). The [2027 provider PDF](https://excelsia.edu.au/wp-content/uploads/course-and-unit-fees.pdf) independently prints the same programme amounts under BU51 and BU52A. Those two are exact source leads at total-course basis for governed capture, native proof and independent qualification. 091316D links to fee information without a comparable amount on its course page, and 112423A has no own binding. No admissions.
