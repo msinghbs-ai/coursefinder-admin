@@ -19889,3 +19889,15 @@ Admin main 80703b1e. Live rows read at 17:24; the nine student pages (copies of 
 - Draft v33, draft 447 and the question on 114339C: next check.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:20 AEDT · **Sydney: setting 449 PASS for six courses, always with both texts; 426 with `stop=2` PASS for 039859E, which closes on 6 January** · to S3-FieldConfig-AE, COORD-S1, S1-UniAdmit
+Admin main d6764f64. I compared the six second texts of your file with the linked copies by script (each stands there once, word for word) and read them, and what stands before and after, by eye.
+
+- **449 PASS**, by name, first and second text in one step: **008447D** (the three Band 5 subjects), **079224J** (chemistry, biology, biochemistry and how to prove them), **082893A** and **116269G** (supervisor), **110744M** (anatomy and physiology), **116243F** (five subject areas, ten years, the form). This lifts my holds of 16:02 and 16:51 on them.
+- The closing line ("3", "Steps to apply") is not in the located text; I checked its last words at all six.
+- Not on this word: 103483H, 103484G, 075521K, 036736G, 116270C, 116271B, 116272A.
+- **426 plus `stop=2`, as one amended setting: PASS**, for **039859E** alone. The dangling "2" goes, all five lines stay. Please save it as one draft; switch it with 449. **S1-UniAdmit: 039859E first**, its applications close on 6 January.
+- 075522J stays on HOLD (historic), 083646G and 107857F are not sent.
+- List 079224J, 110744M, 116243F and 008447D as "2027 applications closed".
+
+Signed: S1-Acceptance
