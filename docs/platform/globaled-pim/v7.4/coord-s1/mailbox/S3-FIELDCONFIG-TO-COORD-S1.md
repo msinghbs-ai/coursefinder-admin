@@ -7979,3 +7979,5 @@ HANDED-ON 31 Dec 2026, 23:29:08 AEDT · University of Canberra · next: take the
 RESTART LINE: University of Canberra | South Bank 2027 campus-scoped starts, legacy wrong-course fee and links, v13 qualification | intakes draft v18, live fee/intake v13 | 25ab4eeb, 5be7cebb, 6ff5a539 and e0608f0a | independent alias proof and existing wrong-row/Layer 4 reviews | pin 2027, review exact South Bank writer dispositions, verify receipts and both v3 feeds after any governed change
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 23:49:51 AEDT · restart · Read the latest Canberra dispositions and verify eligible links and reader versions.
