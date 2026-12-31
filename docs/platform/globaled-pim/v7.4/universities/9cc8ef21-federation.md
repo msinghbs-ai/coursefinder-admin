@@ -847,3 +847,32 @@ The phrase "IELTS band score of" needs the key `score_after_name_patterns` of #2
 
 ### 31 Dec 2026, 10:38 AEDT · Fees (S1-FieldConfig-FEE2)
 `federation_2027_commencing` now reads the amount under `Annual Fee` by heading. Rule draft 363 goes on second, never alone. Expected: 63 rows. Never 088661B (teach out).
+
+## 31 Dec 2026, 14:42:36 AEDT · EN R627 · Federation provider C6 draft pair, exact gap census
+169 active courses, 148 with numeric overall, 21 gaps. On sale 53, all four complete 31→31, English missing 8 (0100320,088971K,097878K,097978F,106091M,106092K,107828M,121314J). v31 remains active. New registry key #2734 live database, no active or existing draft value for provider or inherited global/country keys; C6 provider drafts 423 and 424 saved with base null, author lane:S3-FieldConfig-EN. No live edit. EN2 09:13 exact stored 113-page reader-head comparison 24→99 complete, 89 same, six added skills, four prospective first-score cases; no production qualification. Independent review of paired drafts on confirmed image, require exact signed own-page and applicability; 088971K O6.5/all6 and 121314J O6/all6 own signed evidence, 072732A offshore HOLD, 088144A own identity HOLD, 085612B separate P0 correction proof (live bands 5.5 vs source 6.0, no unauthorised replacement), 121283M retain W7 per acceptance, 097978F component-only control and 117557B exact positive. #2742 image held; no self-switch or first fill. Exact native proof census unchanged:
+
+| CRICOS | selected evidence | first reason |
+|---|---|---|
+| 0100320 | ff1cd1f3-78a1-4eaf-b36a-c1979a920812 | NO_ENGLISH_ON_PAGE |
+| 023235B | da9a659e-df04-4a4f-a9ae-6d2d5c9a1ea2 | IDENTITY_NOT_THIS_COURSE |
+| 037206C | af6ad97b-0aae-45fe-bc68-2c6803cc6e61 | IDENTITY_NOT_THIS_COURSE |
+| 037207B | none | NO_BOUND_PAGE |
+| 037208A | ccc3b32c-7949-4501-9848-01b630b59217 | IDENTITY_NOT_THIS_COURSE |
+| 041559K | ec1e540e-a05a-408e-a4e7-987a11189157 | IDENTITY_NOT_THIS_COURSE |
+| 072732A | b154a041-7cf1-4d61-a483-52f300ddcd44 | NO_ENGLISH_ON_PAGE |
+| 088144A | c2a5ddc9-260d-4e62-a39f-084c4239a8e7 | IDENTITY_NOT_THIS_COURSE |
+| 088971K | d96da9be-287b-4648-b4b6-ce1bdb0a5c8e | NO_ENGLISH_ON_PAGE |
+| 089465J | 9c365fb9-06fc-458a-bf95-f743062db3a3 | NO_ENGLISH_ON_PAGE |
+| 097878K | c1c17838-1ce1-4c6f-b957-3c92c19ee2cf | IELTS_BLOCK_INCOMPLETE |
+| 097978F | 977b51b3-47c0-4853-a1e1-286a9aa77151 | NO_ENGLISH_ON_PAGE |
+| 103251B | 49a9b65a-4b0d-4269-adc6-66b45f1ded01 | NO_ENGLISH_ON_PAGE |
+| 106091M | 13f735fe-2b1e-4f04-9968-704cb132e303 | NO_ENGLISH_ON_PAGE |
+| 106092K | 83278a7f-909f-48cd-a9b6-72554551060b | NO_ENGLISH_ON_PAGE |
+| 107828M | 22e33028-0771-449c-990d-a18808533978 | NO_ENGLISH_ON_PAGE |
+| 109400A | 393b0fb5-30a3-4b58-aa59-5c88e8483d03 | IDENTITY_NOT_THIS_COURSE |
+| 110818J | none | NO_BOUND_PAGE |
+| 113565A | none | NO_BOUND_PAGE |
+| 114809M | d7ffaf15-6f7f-453a-82f0-1dc9511cdeb2 | IDENTITY_NOT_THIS_COURSE |
+| 121314J | dd24a961-0564-4919-a39b-8676bc5984be | NO_ENGLISH_ON_PAGE |
+
+All specific source dispositions/owners from 02:19 and 09:03 record stand. 10 NO_ENGLISH_ON_PAGE, 7 IDENTITY_NOT_THIS_COURSE, 3 NO_BOUND_PAGE, 1 IELTS_BLOCK_INCOMPLETE. Handed COORD/Acceptance/UniAdmit outbox 9db6b583 and LANES 09ecb000. Sheet Federation 2027 E12:J12,L12 and Field Configuration AU53 H19 updated, native readback 8/8 exact values+8/8 metadata, 28 neighbors unchanged, visual render unavailable. No captures, no fresh paid reader or admission; progress is configuration only.
