@@ -136,3 +136,9 @@ Per-course disposition from the bounded signed-text audit (literal amounts alone
 - matches a live fee amount literally; verify basis and audience (9): 0101661, 071878B, 081563E, 082661F, 084932E, 103524D, 103525C, 118229K, 121341F.
 - no full signed text on bound copy (3): 113891J, 121339M, 121340G.
 - no matching fee line in retained text (3): 099076F, 113892H, 113893G.
+
+### 31 Dec 2026, 15:36:15 AEDT · R634 · ACAP flipbook capture and attachment discovery
+
+31 Dec 2026, 15:36:15 AEDT · R634 · ACAP 2027 fees: a71603f4 stored first-party flipbook wrapper 915cf445; signed reader 1ac3972b on 7f3a3edb9bc5 returned 35 characters, edition title only. Browser Download → Attached Files names ACAP-263108-1307-2027FeeSchedule-12-26-AWWeb.pdf. Governed storage of the attachment bytes is still due; no schedule row can be proved from the wrapper. One capture credit and 38,097 left at close. No fee write.
+
+Owner: S1-UniFinder-Pages to retain the official PDF through the approved route; S3-FieldConfig then reads the signed table and tests CRICOS-only international course totals. Existing 2026 rows remain unchanged.
