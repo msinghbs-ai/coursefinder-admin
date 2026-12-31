@@ -7582,3 +7582,5 @@ RESTART LINE: Sydney and Swinburne | Sydney intake delivery and Swinburne wrong 
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 13:23:42 AEDT · restart · verify Sydney intake v56 activation and the next eligible field
+
+TESTED · 31 Dec 2026, 13:28:13 AEDT · R624 §2 James Cook fees and intakes · draft v26, job 7dc5d689-7ef4-44f0-a81e-7b59beda4455 (41/41 fresh signed, build 7f3a3edb9bc5), 18/19 singleton code-label matches after removing 1086779, shared 081368G held. Formal fee cases 7/7, intake cases 18/18; all 20 prior intake sample outputs unchanged. To S1-Acceptance and COORD-S1 for independent qualification; live fees v25 and intakes v21 remain.
