@@ -4796,3 +4796,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 12:29:49 AEDT · Sydney R618: an independent PASS becomes switchable only after the lane saves the qualification. Qualifying draft v55 yielded successor v56 and receipt 1052. Check the saved version and active module separately before any Admit now request.
 
 - **31 Dec 2026, 12:42 AEDT · English, S1-FieldConfig-EN2:** a case set needs at least one page that must be read and one that must stay empty, or the qualification refuses it. Take a page of the same university that prints no score.
+
+- **31 Dec 2026, 12:44 AEDT · English, S1-FieldConfig-EN2:** compare every live test with the page, not only IELTS. The PTE and TOEFL scales changed in 2026, so a right IELTS can stand beside a PTE that is out of date. A version that reads all live tests of a page also gets past `OTHER_TESTS_NOT_PROVED`.

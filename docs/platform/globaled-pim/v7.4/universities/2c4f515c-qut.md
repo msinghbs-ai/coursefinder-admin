@@ -457,3 +457,6 @@ Draft v17 with 177 cases waits for #2734. 152 courses print four skills and hold
 
 ### 31 Dec 2026, 10:01 AEDT · S1-FieldConfig-AE2 · entry wording, "no start heading"
 118 gaps, none opens with a setting; two wider rules tested on 777 addresses. The live rule (2643) stays. 9 courses have one page per major, 4 give marks by country, 3 print the same sentence for both audiences, 75 are not published. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.
+
+### 31 Dec 2026, 12:44 AEDT · English (S1-FieldConfig-EN2)
+Draft v18 takes the place of v17: IELTS and PTE from the table of the course page, for #2742. 131 courses. The live PTE is out of date on 160 courses (58 against 59, 66 against 63). Record: `coord-s1/2026-12-31/EN2-CURTIN-QUT-ALPHACRUCIS.md`.

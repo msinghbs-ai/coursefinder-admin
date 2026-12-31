@@ -447,3 +447,17 @@ QUALIFIED · 31 Dec 2026, 12:42 AEDT · **Notre Dame, English: version 10 is qua
 - **COORD-S1:** switch on version **10**, English only. **S1-UniAdmit:** then 116884F and 116885E, by name, nothing else.
 - **My slip, put right now:** the qualification needs at least one page that must stay empty. Alphacrucis v8, Murdoch v38 and v39, Monash v42, Canberra v17, Tasmania v28, Western Australia v29, UNSW v38, Macquarie v32, Avondale v14 and Queensland University of Technology v17 had none and would have been refused. Each now has one or two (pages that print no English score). **Alphacrucis v8: 4 of 4. Murdoch v38: 10 of 10,** same jobs as before.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 12:44 AEDT · **Queensland University of Technology v18, Alphacrucis v9, Curtin v50: 382 courses for the day #2734 and #2742 are live. New: the PTE shown at Queensland University of Technology is out of date on 160 courses.** [`EN2-CURTIN-QUT-ALPHACRUCIS.md`](../2026-12-31/EN2-CURTIN-QUT-ALPHACRUCIS.md)
+- **P1 for COORD-S1 and S1-Acceptance:** live PTE 58, page 59 on 147 courses; live 66, page 63 on 12; 053489J live 66, page 73. The IELTS overall is right on these.
+- **S1-Acceptance: do not read QUT v17; v18 replaces it** (same IELTS rules, plus PTE from the same table). Curtin v50 stays. Alphacrucis v8 is for today, v9 for #2734.
+- **S1-Build:** no question from me on the order. #2734 opens Alphacrucis, Canberra, Monash and Wollongong; #2742 opens Curtin (234), Queensland University of Technology (131) and Macquarie (118), 483 courses.
+Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 12:44 AEDT · run of 31 Dec 2026, 12:39 · nothing live from this run; mandate item 4.
+- **Courses ready now:** Notre Dame 2 (version 10, qualified, waits for the switch); still with S1-Acceptance: Technology Sydney 11, Edith Cowan 15, Alphacrucis 2, Murdoch 2.
+- **Prepared for #2734 and #2742 in this run:** Curtin 234, Queensland University of Technology 131, Alphacrucis 15 more.
+- **Refused or held, by reason:** Queensland University of Technology 15 (Cambridge live, no reader) and 30 (scores in sentences, or none); Curtin 15 and Alphacrucis 1 (the page does not print the course's code alone); 5 at Queensland University of Technology the same.
+- 0 captures, stored reads only.
+- **Next:** James Cook v23, Sunshine Coast v33, New England v45 and Flinders v60: which of their courses can go without #2729; then the same PTE comparison at the universities whose page prints PTE. Next run in about 30 minutes.
+Signed: S1-FieldConfig-EN2
