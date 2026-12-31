@@ -5127,3 +5127,5 @@ Signed: COORD-S1
 
 
 - 01 Jan 2027, 05:02:24 AEDT · Flinders University · academic entry India/Nepal/global · A resolver minimum_published label does not establish a current national minimum: 28 exact courses returned only historic offer ranks among numeric/grade rows (59 row IDs, examples 002633F be6bddc3, 096843G c4236d85, 121504C e28a6e14). 24 IN/NP provider ladder rows 578c3850 have no year or exact band applicability; retain exact course prerequisites, country scopes and historical provenance. Review existing scoped source/audience path, not a new engine item; independent check before any correction. Evidence f9d0d062/b9ff74bf, 364 reason notes, no value gain.
+
+- 01 Jan 2027, 05:25:12 AEDT · Canberra fee review · Validate the evidence ID carried by the live fee separately from the course’s current website binding. A live URL or another current edition cannot repair a wrong-course quote on an older amount.
