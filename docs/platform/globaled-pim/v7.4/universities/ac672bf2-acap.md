@@ -122,3 +122,17 @@ Sheet ACAP entry 2027 A122:L124, G45 native readback passed after initial readba
 
 Test-only mapping digest 94faabb5f6ea7b4617336c6cf4078125845e24bb124fb33b321f219471268729. Old and new all 22 exact same evidence SHA. Native qualification scope true for 21 v4 cases and own skill-only b527113c; scope false for former 113892H (ad3936bc) / 113893G (73dfe53b) only; hold these two in gap ledger, not qualification cases. Old saved-case verdict matched 21/23 (two absent/scope false) but ignored wrong primary on four positives. Independently check new exact primary and portable checks, not score verdict alone. Main/shared configuration owner must decide scope-safe saved version; current live intakes v3 and v4 draft unchanged. Direct handoff e955eca7, native Sheet L12/H45 readback [{"title":"Field Configuration AU53","eq":true,"stable":true,"neighbours":8},{"title":"ACAP 2027","eq":true,"stable":true,"neighbours":11}]. No visual render.
 Signed: S3-FieldConfig-EN
+
+### 31 Dec 2026, 14:53:17 AEDT · R627 fee-year audit · ACAP
+
+- 27 active courses, 21 with a dated 2027 start, 0 on sale and 0 complete before and after. No new admissions, captures, draft or active changes.
+- 21 of 24 full retained texts have yearless fee-like lines. 17 current 2026 provider fees, nine literal amount matches and eight differences. Verified the 2027 provider flipbook has international prices and CRICOS codes. Need signed copy, then match basis and course.
+- The first-party [fee landing page](https://www.acap.edu.au/pages/fees-payments/) labels the edition 2027. Its [schedule page](https://www.acap.edu.au/view-fee-schedule/) embeds [the 38-page 2027 document](https://view.acap.edu.au/books/qrth/). I visually confirmed that page 4 prints indicative course fees by domestic/international audience, CRICOS codes, and separate unit prices for counselling. This is a dated fee source lead. The retained HTML snapshot 3f681630 does not supply its current document rows. Example 0101646 prints A$30,632 per 1.0 EFTSL in the stored course page, while its active 2026 annual fee is A$29,176. Independently read the actual schedule row before treating the change as a 2027 value.
+
+Per-course disposition from the bounded signed-text audit (literal amounts alone are not acceptance):
+
+- fee-like line; no active provider tuition row (4): 0101845, 099624E, 114473H, 118231E.
+- live fee amount not printed literally in the matched lines (8): 0101646, 0101844, 071879A, 081562F, 097107J, 102922J, 114474G, 118230F.
+- matches a live fee amount literally; verify basis and audience (9): 0101661, 071878B, 081563E, 082661F, 084932E, 103524D, 103525C, 118229K, 121341F.
+- no full signed text on bound copy (3): 113891J, 121339M, 121340G.
+- no matching fee line in retained text (3): 099076F, 113892H, 113893G.
