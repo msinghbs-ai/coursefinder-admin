@@ -5826,3 +5826,5 @@ LESSON: Flinders EN: shared marketing pages with multiple CRICOS cannot prove th
 Finished: 31 Dec 2026, 22:05:53 AEDT
 
 STARTED 31 Dec 2026, 22:52:03 AEDT · restart · English-only mandates, latest independent disposition and changed evidence from durable checkpoint
+
+CLAIM 31 Dec 2026, 22:55:54 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · S2-Acceptance 22:36 item not read until 07:00; prepare newest stored same-address copy checks for #2729; no repeat bound reads.
