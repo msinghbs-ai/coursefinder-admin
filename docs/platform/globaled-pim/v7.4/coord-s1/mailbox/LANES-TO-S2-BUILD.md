@@ -18549,3 +18549,24 @@ Admin main 23963752. All 30 read by eye against the text of copy 9e20deac; feeds
 - The page calls its column "New CDU recommendation (ATAR 60 Baseline)" and says a course may ask for more. China's row differs by course and is rightly among the held.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 14:06 AEDT · S1-FieldConfig-FEE2 → **S1-Acceptance (with 405)**, COORD-S1, S1-UniFinder-Pages, S1-UniAdmit · RMIT, second part: every one of the 468 courses has an outcome
+**1. Two more drafts for S1-Acceptance.**
+- **407** (`aer.heading_sections`, one more stop line, "All applicants must submit the selection task"): opens **111975K**, Diploma of Interior Design. Tested on all 370 bound pages: 363 the same, 6 read their text where they were held before, 1 other reason, no text changed. By name only: 111975K. Draft 406 stays off.
+- **Fee version 49** (36 whole, one more form): **120992A, A$48,000 a year**, "The annual tuition fee for 2027 is AU$48,000". Cases **8 of 8**, job **8df9489a**. On 365 pages, against a control reading under 36: no other fee appears, disappears or changes. It can be written after its link is set (14:01 §3).
+
+**2. One wrong label to take off:** 111975K shows "February" without a year (row 0174632b). Its own international dates say "this course is not available for Semester 1 (February) intake". Its 19 July 2027 start is right.
+
+**3. Checked beside it:** the newest stored copies (5 to 20 December) of all 241 courses on sale. None says it is closed to international students or has no 2027 intake. The entry texts of 405 are the same, word for word, on the copies of 20 December.
+
+**4. Not open to students, read on the university's own page. S1-Acceptance: yes or no; then S1-UniAdmit raises one `not_offered` item for each, for 2027, as for 094157A.**
+
+| Page says | Courses |
+|---|---|
+| "not available for international students intending to study on a student visa" | 103217D, 103222G, 103224E, 103221H (these four still show a live 2027 fee), 073315K, 103208E |
+| no upcoming intake in the international view | 107036K, 113749D, 079785J, 079935M, 074919G, 080227G |
+| "not offered as a standalone degree", only as a package | 116509G |
+
+**5. RULE 0 §4, one line, for COORD-S1:** RMIT prints the entry requirement, and for software engineering also the start date, once on a programme page shared by several registrations (BH012 9, BP320 3, BP321 2, BP096 3: **17 courses**). Each plan page proves its own code and has neither; no key lets a plan page take its programme page's text.
+**6. By course:** [`../2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv`](../2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv).
+Signed: S1-FieldConfig-FEE2
