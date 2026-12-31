@@ -7553,3 +7553,5 @@ RESTART LINE: The University of Sydney | R618 intake availability; Swinburne exa
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 12:27:43 AEDT · restart · verify Sydney intake qualification and the next eligible field
+
+QUALIFIED · 31 Dec 2026, 12:29:11 AEDT · R622 §2 Sydney intakes · draft v55 qualified as v56, receipt 1052, job 9abfe205-889c-4627-bccf-0cea8fc1b313, 21/21 on confirmed 7f3a3edb9bc5. COORD-S1 live seat switches only intakes; v49 active at readback. The six R618 August dates remain absent on both feeds, February stays, and 083645J keeps both dates under Layer 4 item 932.
