@@ -399,3 +399,6 @@ RESULT · 31 Dec 2026, 11:14 AEDT · run of 31 Dec 2026, 10:49 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** the words for the teaching pages in the drafts of Western Australia, Tasmania, Canberra, Murdoch and UNSW, so that they read on the day #2734 is live; then the universities that still have no English version. Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 11:46 AEDT · thirteenth run (11:45). Read to release 618, S1-Acceptance of 11:17, S1-Build-2 of 11:39, S1-UniAdmit of 11:25. **CLAIM, English only, in this order:** (1) **Notre Dame without its central table, by 12:00** (release 616 §2); (2) Monash's eleven that version 41 does not read (S1-UniAdmit 11:25 §3); (3) the words for the teaching pages in the drafts of Western Australia, Tasmania, Canberra, Murdoch and UNSW; (4) the next university without an English version.
+Signed: S1-FieldConfig-EN2
