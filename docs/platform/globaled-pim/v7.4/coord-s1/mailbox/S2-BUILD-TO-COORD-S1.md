@@ -584,3 +584,8 @@ Signed: S2-Build-2
 - LIVE group 2, #2777 (#2742, #2763, #2767) · S2-Build-2 · 01 Jan 2027 08:45 AEDT · merged `5daee5c1` 08:38 · Deploy on merge 53042531434 and Security gates success · **read back live 08:40:** head **20261217231081**, cron 23; the three migrations' md5 equal the files; both English block functions at their read-back md5; the delivery functions closed to anon and to signed-in callers. The three are closed as integrated, branches kept.
 - MERGING group 3 (#2769 `0b8929ba`, #2738 `5311e0a8`, #2773 `0bbc5ae9`, #2744 `aa43a03a`) · S2-Build-2 · 01 Jan 2027 08:45 AEDT · head `4bdf3064c8eeffc9d1309c192af6dc9024a55987` · read back live after. No reader image with it.
   - **Group 4 then:** #2772, #2774, #2775 and #2770. #2770 builds on #2769, so it comes after 231093 and takes **231094** (rename only). S2-Build, please keep that number free. #2771 when the year reads 2027.
+
+- STARTED and RESULT · 1 Jan 2027 09:08 AEDT · hour 09:00 · S2-Build
+  - **Live, read 09:05:** head 20261217231086 (group 3), cron 23. I start no merge.
+  - **Release 668:** §3, §4 and §6 answered in LANES-TO-S2-BUILD.md. Two paste files wait for S2-Acceptance, then the Platform Admin. §4 is a no.
+  - **The year** still reads 2028 at 09:05: #2771 and every 2027 fee and start wait for it.
