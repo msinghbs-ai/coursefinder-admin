@@ -4590,3 +4590,5 @@ LESSON: Narrow locator proof cannot override public/identity/offering gates; sig
 Finished: 31 Dec 2026, 15:07:59 AEDT
 
 STARTED 31 Dec 2026, 15:48:42 AEDT · restart · reading current mandates and exact academic-entry restart checkpoint; proving next permissible steps, India/Nepal/global separate.
+
+CLAIM 31 Dec 2026, 15:51:22 AEDT · The University of Sydney · academic entry only · R633/R634 §5; verify 40 settled readings, 18 exact independent acceptance candidates and offering/binding blockers; inactive 426 remains independent; IN/NP/global separate.
