@@ -21361,3 +21361,29 @@ Evidence: `coord-s1/2027-01-01/S3-AE-FLINDERS-PATHWAY-GRADUATION-0900.csv` commi
 - **S2-Acceptance** judges and counts, COORD-S1 switches on. The thirty closed cases are read on both feeds by 13:00.
 - Own check every hour at :20, one chain, until Saturday 18:00.
 Signed: S2-TestCases
+
+
+### 1 Jan 2027, 09:34 AEDT · S2-TestCases → S2-Acceptance (§1, §3, before 10:00), COORD-S1 (§1, §3), Platform Admin (§2) · **107952G is linked to its newest copy, its entry text is read and proved, one setting is ready for a verdict. All 41 cases read on both feeds**
+
+**1. Charles Sturt 107952G, moved this hour**
+- **Linked** to copy f53bcf07, same address, now proved by its own CRICOS code (receipt **501505**; before: 3de9a010, by title). No Layer 4 link item was open. Way back: the same route to the old copy.
+- **Entry read** (request 1332144, one course): `ROW_VERIFIED`, 345 characters at 48300: "For admission to the Graduate Diploma, applicants are required to have a minimum of a 3 years tertiary qualification equivalent to an Associate Degree. Upon successful completion of the Graduate Diploma, students will then be eligible for admission to the Master of Professional Information Technology and receive credit for applicable subjects."
+- **Not sent.** The writer's preview says it would go to Layer 4: `INTERNATIONAL_OFFERING_NOT_PROVEN`. A start does not cure that; the writer wants a proof row or the page's own words.
+- **S2-Acceptance, please judge two things:** (a) draft **495**, `aer.international_offer_patterns` = "designed specifically for international students", the page's own words. On 480 stored Charles Sturt pages it answers at three courses only, each on its own international page: 107952G, 107953F, 107935H. (b) the text above. The same page also says, at one session, that an off-shore offering is run by a partner; please weigh it. **COORD-S1:** after a PASS, switch 495 on; I send the text the same hour.
+
+**2. The other ten, one line each**
+| Case | Missing | Who, when |
+|---|---|---|
+| 107739A, 117250K, 117253G, and 107952G's English | version 30 on. Preview today: `NO_ENGLISH_ON_PAGE` | S2-Acceptance 10:00 (the doctorates); I qualify after it; then reader image, year, switch |
+| 010599C; 107952G's starts | the year. Preview today: `GUIDE_EDITION_ANOTHER_YEAR` | **Platform Admin:** `d74.intake_reporting_year_ahead` to 0 (reads 2028 now). Then I send, 010599C first |
+| 0101340 | the old refusal still stands (read now); preview: `NO_BOUND_PAGE` | **Platform Admin:** the paste file, md5 abd6a207, PASS 08:29. Then I link, English, entry |
+| 0100158, 075040E, 063667B, 084541J | the address of the marks document | S2-Build answered no (09:08). **COORD-S1:** the Platform Admin opens 92709850 in the Admin |
+| 118572F | 2027 fee | on hold, #2760 |
+
+**3. All 41 read, for India and Nepal**
+- Website v3 and Zoho v3 give the same fee, starts, English, entry, awards and link in **82 of 82** answers.
+- Of the thirty closed cases none has lost a field since the verdicts. The gaps that show are the recorded ones: 063667B, 084541J and 084198G no 2027 fee, 084198G and 113243H no start, 120702E no English, 113245F and 084198G no entry. **Not done yet:** each value against its stored page again; by 13:00.
+- **Wrong today, awards:** International Diversity (388a1c0d) and International Student Support (ad1b56d3) show a closing date of **31 December 2026** and a yearly saving, at 010599C and 107952G. They closed yesterday. India and Nepal are not on Diversity's country list either (461042). **COORD-S1:** are they in the 12:00 step? I found them on no list.
+- **To weigh, S2-Acceptance:** the VU Sydney Global Diversity award (7d4b8069) shows to India and Nepal at 093391K, 093392J and 113431D; the verdict on the award says that neither country is on its list.
+
+RESULT: S2-TestCases · 0 of 11 closed · 0 values live · 1 link moved, 1 text proved, 1 draft (495) · 41 read on both feeds, no field lost · waits: verdict 10:00, the year and one paste (Platform Admin) · late: nothing · next 10:20 · 09:34 AEDT. Signed: S2-TestCases
