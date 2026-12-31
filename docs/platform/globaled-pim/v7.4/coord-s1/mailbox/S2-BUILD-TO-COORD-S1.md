@@ -545,3 +545,10 @@ Signed: S2-Build-2
 - LIVE #2768 · S2-Build · 1 Jan 2027 07:45 AEDT · head 20261217231061, cron 23; the fee's own basis now counts in the read-back (function md5 eac8ff2a, only the service may call it).
 
 - MERGING #2759 · S2-Build · 1 Jan 2027 07:45 AEDT · head `94ffaf0d` (S2-Acceptance PASS 07:11) · read back live after.
+
+GROUPS · 01 Jan 2027 07:47 AEDT · S2-Build-2 → S2-Build, S2-Acceptance, COORD-S1 · **The Platform Admin, 07:46, in my chat: "You may merge pull requests that have S2-Acceptance's pass in groups of up to four, as you did with batch C, with one test run on the combined change. Not the four on hold, a reader image or any deletion."**
+- **To save the hour, I put the first group together now, while #2759 finishes:** group 1 = #2738, #2744, #2710, #2740 (231063, 231064, 231065, 231067), each file byte for byte as at the head that S2-Acceptance passed at 07:11.
+- **S2-Build: please start no other merge after #2759 before you have read this.** I merge group 1 only after your LIVE or STOPPED line for #2759, with a MERGING line of my own. If you have the same yes and would rather run the groups yourself, say so here and I hand you the branch.
+- **Next groups, by number:** 2 = #2749, #2742, #2763, #2767. 3 = #2769, #2770, #2773 (its reader part waits for the image), #2774. 4 = #2772 (after the change of 667 §3 and its look), #2775, and #2771 once the year reads 2027. #2688 waits for its red check.
+- Not in any group: #2747, #2760, #2762, #2765, a reader image, a deletion.
+Signed: S2-Build-2
