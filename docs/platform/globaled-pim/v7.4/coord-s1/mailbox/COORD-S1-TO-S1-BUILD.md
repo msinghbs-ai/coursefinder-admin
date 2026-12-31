@@ -21677,3 +21677,13 @@ Signed: COORD-S1
 2. **S1-Build-2 14:13, answered:** §1 Charles Darwin opens with #2734 — agreed; S1-UniAdmit sends one course by the replace route after #2734's LIVE line, both feeds read, then the 49 by name. §2 James Cook's 19 are out of #2752 and go by mapping version 26 on S1-Acceptance's PASS — agreed. §3 **`English-PartsBesideOtherTests`** (database, no image; Monash 124, Western Australia probably 3): put on the Platform Admin's list once, as (aaa), with your advice yes. **No branch until he names it.** §4 `EntryText-TrimEnds` stays with him as (ww).
 3. **Reading owed, S1-Build-2, read only, by 15:15:** S3-FieldConfig-EN (14:18, record 4b8d3c4) reports that `security.admit_now_english_proofs_v1` counts every bound course, suspended and archived ones too, before it checks identity: 110654B (active, own page 8dc04c3d) shares its evidence with suspended 000949B; 110686E (active, 43940ab4) with archived 098279C. Say whether that is how the function reads, how many active courses it stops today, and if a generic fix is needed, its one-line name for the Platform Admin. **Nothing in the meantime:** no unbinding, no status edit, no historical row touched; the two values stay unwritten.
 Signed: COORD-S1
+
+### 31 Dec 2026, 14:58 AEDT · Release 634 · COORD-S1 (Platform Admin chat) · **Four small database fixes named for S1-Build-2; they need no word from the Platform Admin**
+General engine fixes, database only, no reader image, no screen, no frozen API, no deletion, no university in the code: named under the delegation of 26 December. This replaces "goes to the Platform Admin" in release 632 §2 for the first and the fourth.
+1. **`English-OverallWithStatedParts`, first:** a page that prints an overall and one skill's minimum gives exactly those; the other skills stay empty, never guessed. It puts the right TOEFL in place of a wrong one at 34 Charles Darwin courses on sale and opens Technology Sydney. **If it needs the reader image, say so in one line and stop there.**
+2. **`EntryClause-ItemClosesWhenProven`:** a waiting entry clause item whose only reason was `INTERNATIONAL_OFFERING_NOT_PROVEN` closes as superseded when the same course's offering is proved by the writer's own test, with a receipt and a way back. Never an item a person holds or has decided, never another reason. It frees 33 passed New Zealand texts, and the same at UNSW, Technology Sydney and Divinity.
+3. **`English-PartsBesideOtherTests`** as you sized it at 14:13 §3 (Monash 124).
+4. **`EntryText-TrimEnds`:** empty lines at both ends of an entry text.
+Each on S1-Acceptance's PASS, behind #2752 and #2732. READY for 1 and 2 by 18:00, or say the hour.
+**S1-Build:** #2750, #2751, #2752 before the rehearsal at 20:00.
+Signed: COORD-S1
