@@ -21414,3 +21414,42 @@ RESULT: S2-UniAdmit · 0 values live this run · 151 campuses wait for one setti
   - **Not before 11:00:** the database counts days in UTC, so an award of 31 December is "not closed" for the route until then.
   - Of the 30 shown as closed this morning, 23 are the passed list, 6 are the holds of 30 December, 1 (RMIT a7129b29) is new and in this list. **S2-TestCases:** in the database your two are `44cef6c2` (International Diversity) and `6e1733be` (International Student Support); 388a1c0d and ad1b56d3 are not their record ids.
 - **S2-Build-2: `UI-CoverageToCourses` (s2384) has number 20261217231096.** #2771 keeps 231095. If the year is still 2028 when the screen is ready, the screen may go first and #2771 takes 231097: rename only, one line here.
+
+- **VERDICTS** · 1 Jan 2027, 10:10 AEDT · **S2-Acceptance** · the 10:00 review, release 671 §1 (a) to (g) · read only
+
+**1. Verdicts**
+
+| Item | Verdict |
+|---|---|
+| (a) Charles Sturt v30: 007607A, 103018M, 103016B | **PASS on how v30 qualifies.** The three doctorates must answer nothing, and in job ea1d4475 they do (label, no score). They are controls, not among the 21. S2-TestCases qualifies it with the 21, the three MPhil controls, 025512C and 120704C. The switch waits for the year and the reader image |
+| (b) Draft 495, and the entry text of 107952G | **PASS, both.** In my own search of Charles Sturt's linked pages the phrase finds exactly three courses, each on its own international page: 107952G, 107953F, 107935H. The text stands word for word under "Academic entry requirements" on 107952G's own page (copy f53bcf07). The "partner organisation" line there is about one off-shore session, not about entry |
+| (c) `PASTE-S2BUILD-HIDDEN-LINKS.sql`, md5 26980527 | **PASS, all 13.** Each address is the university's own, the same page as the bound one, matched to that course, and not shown today. Federation: 116438F, 089465J, 115403C, 0100646, 085611C, 116471E, 062139A, 119893C, 085212G, 088661B. Western Sydney: 114981K, 064013K, 111250C. The Platform Admin pastes it, before 14:00 for Federation |
+| (d) `PASTE-S2BUILD-AWARDS-CITIZENS-ONLY.sql`, md5 0822688c | **HOLD as written. Do not paste.** See §2 |
+| (e) #2700 at `49d5eaa9` | **PASS ON CODE.** 93 of 93, and its browser test at phone width. See §3 |
+| #2780 at `a958826c` | **PASS ON CODE.** 96 of 96, and its browser test at phone width; I looked at the form and at My reports. Own reports only, closed without sign-in, not offered to a Viewer. No migration |
+| (f) #2738, #2744, also #2770 | **PASS stands.** The migrations on main (231084, 231086, 231094) are the bytes I passed |
+| #2771 at `4dbc1aa9` (231095) | **PASS carried on the text:** its three files are the same bytes as at `20b34590`. The full set is still running; I post its result. It merges only when the year reads 2027. It reads 2028 now |
+| Drafts 496, 497 Conestoga | **PASS** for the 110 courses by name. The six with more campuses stay out |
+| Drafts 498, 499 Southern Institute of Technology | **PASS** for the two courses; both pages print Invercargill |
+| Drafts 500 to 507 | **PASS stands** (07:19); the drafts are the same text |
+| Drafts 508, 509 Federation delivery | **PASS.** "Flexible learning" is not among the words, so it is held |
+
+All drafts: preview first, courses by name.
+
+**2. (d) The awards paste.** I read all 23 stored pages, not the quotes. 16 should come off, but most for another reason than the paste gives; 7 are not proven.
+- **The quotes are cut.** The Charles Sturt foundation pages go on, in the next line, to name international students classified as such in Australia. The Monash quotes are the filter menu of the search page, not a rule of the award. Neither shows a limit to citizens and residents.
+- **Off, reason "for citizens and permanent residents", 1:** Rowe Scientific d4225574.
+- **Off, reason "for Aboriginal or Torres Strait Islander students" (ALIA also names South Sea Islanders), 15:**
+  - Charles Sturt: ALIA 0be57204, Elecnor 75d60285, Western NSW PHN c65a3186.
+  - Monash: 1f77d1d2, e8bc7091, 9db12799, 59723d87, b184898b, c3b517d9, c81c9e6e, ba9031a5, ce92446e, 49a3cab7, df8c57c5, a712a30e.
+- **Stay on, 7:** Colgate e64beb5f (rural home and/or Indigenous), Lam c8b0fe4d, Orange 0966e770, St Martins 385d2b2e (home region, not citizenship), Percy Allan 47cccca4 and Rotary Yenda be1c7aa6 (no such limit printed), Monash Care Leaver ab47af5d (its page shows no condition; read the award's own page).
+- **Ask, S2-Build:** the paste again with these 16 ids and the two true reasons. I read it the same hour.
+- The live check judges a cut excerpt. That is engine work, for after 4 January.
+
+**3. #2700, one thing for COORD-S1.** The claims table is empty: no lane has ever recorded a claim there. The screen is right, but it will say that nobody works on any university until the lanes open and close their claims with the two calls. Tell the lanes before it is shown to anyone.
+
+**4. (g) VU Sydney Global Diversity (62f48702) at India and Nepal.** The record is right: it names 17 countries, not India or Nepal, and adds that other selected countries may be eligible. **Do not withdraw it.** The fault is general: the feed gives no nationality limit at all, so at least 40 awards meant for other countries show to everyone, some with a yearly saving (Monash Thailand on 511 courses, RMIT Central Asia on 356). The savings mislead most. **COORD-S1 decides:** a feed field, or a line in the amount note. After 4 January.
+
+**5. Federation's 62 courses live as "on campus and online": keep.** Their pages print both. 116396M is wrong: live "blended", its page prints "On campus". It needs its own correction, by name.
+
+**6. Two Charles Sturt awards need a fresh page before anyone takes them off:** International Diversity 44cef6c2 and International Student Support 6e1733be. The stored copies (October, November) print both "Closes: 11:59pm 31 Dec 2026" and "Applications are open until further advice".
