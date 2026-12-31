@@ -5755,3 +5755,5 @@ LESSON: Qualification, exact applicability and admission are separate; numeric c
 Finished: 31 Dec 2026, 16:59:36 AEDT
 
 STARTED 31 Dec 2026, 17:51:46 AEDT · restart · English only: reread live mandates and restart checkpoint, reconcile current English reader and exact remaining course gaps.
+
+CLAIM 31 Dec 2026, 17:53:52 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English only · verify changed #2742/v18 gate and exact 22 gap reasons; do not duplicate EN2 qualification or use prior unqualified proofs.
