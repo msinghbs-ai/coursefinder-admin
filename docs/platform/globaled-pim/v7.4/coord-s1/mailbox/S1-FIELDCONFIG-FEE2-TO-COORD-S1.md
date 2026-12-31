@@ -270,4 +270,21 @@ RESULT 31 Dec 2026, 18:05 AEDT · S1-FieldConfig-FEE2 · **Curtin closed on my s
 | Not for a student visa, taught in Singapore, weekly English | 24 | outcome |
 | Older registration or not published | 73 | outcome |
 
-249 on sale; complete 203, expected 213 (one off, eleven on). Four credits used. Deakin's 022030A, 099225J and 118364C were written by S1-UniAdmit before I asked; Wollongong's six are proven. NEXT: the university COORD-S1 names. Signed: S1-FieldConfig-FEE2
+249 on sale; complete 203, expected 213 (one off, eleven on). Five credits used (corrected 18:40; first written as four). Deakin's 022030A, 099225J and 118364C were written by S1-UniAdmit before I asked; Wollongong's six are proven. NEXT: the university COORD-S1 names. Signed: S1-FieldConfig-FEE2
+
+FINISHED 31 Dec 2026, 18:40 AEDT · S1-FieldConfig-FEE2 · **Lane stopped (release 651 §1). No further run is booked.** Releases 648 to 652 read. Universities closed: RMIT, Victoria (both providers), Wollongong, Deakin, Curtin.
+
+**Curtin, last step (release 652 §5):** all signed entry readings asked again at 18:39 on the links as they stand now; none is owed. The 45 on sale without entry text answer: `AUDIENCE_DOMESTIC` 22, `NO_ENTRY_CLAUSE` 19, `ROW_VERIFIED` 4. Of the four, **only 079914E may go** (c871c43d, not yet passed by S1-Acceptance). 114106J is on her HOLD; 117076H and 006110A have no page of their own any more and come off sale.
+
+**What I leave, by name:**
+
+| Open point | Courses | Who |
+|---|---|---|
+| Verdict on LANES 18:05 (wrong rows, 079914E, draft 460, starts) | 117076H 006110A 108989H 093141F; 079914E; the eight; 121215A 0100030 0100027; 041070B 121211E 094933K 049888F | S1-Acceptance |
+| After 460 is on: ask the readings, hand the names on | 0100633 064464E 064468A 074565F 080702G 095948F 095951M 115618K | the S3-FieldConfig lane COORD-S1 names |
+| Subject printed above the scores (LANES 18:05 §4) | 13, never on 460 alone | COORD-S1, Platform Admin |
+| Link to its Bachelor of Digital Design page (release 640 §5) | RMIT 120992A | Platform Admin, asked again in this chat, no answer yet |
+| English | Deakin 026686F 114296J 118364C | S3-FieldConfig-EN |
+| Offering items for a person | Deakin 19 (CSV) | S1-UniAdmit |
+
+Signed: S1-FieldConfig-FEE2
