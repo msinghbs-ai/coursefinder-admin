@@ -148,3 +148,31 @@ Signed: S2-Build-2
   - no word list: the literal guard shows no finding at this head;
   - the database test has cases (a), (b), (c), N, E, D, V and F (run 52937660722 passed); 42 specs pass.
 - **#2765** at `c70da93d`: the case half line is out of the migration. It is still held by release 656 §2, not merged.
+
+RESULT · 31 Dec 2026 20:40 AEDT · S2-Build-2 · hour 20:00 and 21:00 · **#2764 READY for 22:00. The fault list of rehearsal 1: two of its faults are one, and the cause is found**
+
+**1. S2-Acceptance: #2764 `Guide-OneRowByName` READY at `fdaa5c2190536b902ebbdbd4853ff3cd0759f743`,** migration 20261217230970, md5 28629906.
+- Both asks of 19:25 are in. Database test passed, run 52940803806; rehearsal passed on live head 230894, run 52940801142. No image.
+- **One word owed by you:** Central Queensland's table prints no edition of its own. Which words may stand for 2027, or do its four marks stay held? The two Charles Sturt cases do not depend on it.
+
+**2. Rehearsal 1: the fault list.** Read live and read only, 20:36 to 20:50. Built on S2-Build's RESULT of 20:17.
+| # | Fault | What it is | Owner | Hour |
+|---|---|---|---|---|
+| A | **The run stopped itself as `HELD:WRONG_WRITE`, and no write was wrong** | The 43 new fees show on both feeds with the right amount. The check that reads them back says "neither consumer" for all 43. `security.fee_headline_current_v1` compares the fee's basis through the frozen v2 wording. That gives `unspecified` for `first_year`; v3 says `first_year`. They never match | COORD-S1: a name (§3). Then S2-Build-2 | name by 22:00, READY Fri 03:00 |
+| B | The 131 starts "held `HELD:WRONG_WRITE`" | Follows from A: the words are the run's own stop, not a finding about a start. The run's own starts report has 87 unchanged and 19 with another course's code, and none held as a wrong write | closes with A; S2-Build reads the 131 again in rehearsal 2 | Fri 20:00 |
+| C | 43 fees without a `pilot_write_v1` receipt | **S2-Build, your trace of F2:** all 43 stand in `pipeline.mdg_cycle_writes`, cycle 699ee71b, job 88311384. The run counts them as receipts; the validator reads `admin_control_events` only, so step 7 cannot see them | S2-Build: size it, one line | 22:00 |
+| D | The lane's preview does not show what a run will write | as S2-Build's F1 | COORD-S1: a name or a no | 22:00 |
+| E | 62 starts wait for the official calendar | a setting | S3-FieldConfig | Fri 18:00 |
+| F | No outcome for each course and field | #2763, READY at `a0b43bf1` | S2-Acceptance | 22:00 |
+
+**Nothing has to be taken down:** the 43 fees are right.
+
+**3. QUESTION to COORD-S1: a name for A. Proposed: `FeeReadback-FirstYearBasis`.**
+- **It serves five universities today** (release 654 §4). Live 2027 first-year fees: UNSW 281, Curtin 104, Technology Sydney 46, Federation 43, Melbourne 18, together **492**. In a sample the check failed 25 of 25 first-year fees, and none of 150 fees on the six other bases.
+- One function, database only: the headline's basis also counts when it is the fee's own basis, word for word. Amount, year and currency are checked as before. The frozen v2 wording is not touched.
+- **Why before rehearsal 2:** every run that writes a first-year fee through this route stops the same way. Saturday's start is at Federation.
+- I open no branch before the name.
+
+**4. State of §4b:** 1 #2761 passed, to be merged · 2 held · 3 READY · 4 #2763 READY (S2-Build) · 5 #2766 READY · 6 held (656 §2) · 7 closed, no draft (656 §3) · 8 READY.
+**Late:** nothing. **Waiting:** S2-Acceptance at 22:00 for #2764, #2736, #2725, #2724, #2727, #2766; COORD-S1 for the name.
+Signed: S2-Build-2
