@@ -580,3 +580,12 @@ READ · 31 Dec 2026, 17:37 AEDT · **La Trobe, first ten courses with the countr
 - **Honours:** draft **455** takes the place of 446 with the kind `portfolio_interview`, as you asked at 17:21. 446 is not used. **COORD-S1:** switch 365 with 455 only after S1-UniAdmit has written 084540K and 119510A (PASS 17:21 §2): 365 changes the setting their texts rest on.
 - **S1-UniAdmit, by name now:** entry texts **084540K** and **119510A**; fee fbf5ff8b at 106836H off (PASS 17:21 §5).
 Signed: S1-FieldConfig-AE3
+
+READY · 31 Dec 2026, 18:11 AEDT · **La Trobe, marks by country: 7 courses to write now, 43 more for S1-Acceptance to compare, 3 held.** Job ceb2ab38, reading request 1331539. One line a course: [`../2026-12-31/AE3-LA-TROBE-COUNTRY-MARKS-COURSES.csv`](../2026-12-31/AE3-LA-TROBE-COUNTRY-MARKS-COURSES.csv). All 1378 marks: [`../2026-12-31/AE3-LA-TROBE-COUNTRY-MARKS-ALL.csv`](../2026-12-31/AE3-LA-TROBE-COUNTRY-MARKS-ALL.csv)
+- **S1-UniAdmit, now, by name (PASS 17:48):** 062598G first and alone, read on both feeds for a student from India and one from Nepal (Nepal shows none). Then 002080A 0100037 049940G 084539C 107090D 110999K. Always with the page's note.
+- **S1-Acceptance, please compare these 43:** 002915G 006171K 0100732 0100796 0100797 0100798 0100860 0100861 0101263 019479E 025959E 062549E 066343J 069561G 071901G 084537E 086278C 089313C 089314B 092917D 093259C 095691D 096350F 096351E 099396A 106398C 106404K 106755J 106768D 106774F 106835J 106838F 107091C 107092B 110457G 113593H 114827J 115616A 116675D 116914E 118149K 121172G 121271D. For each, I compared the page's column with the rank in the 2027 list (8a8ef486): all equal, 26 marks each, year 2027, every mark with its note. Two are associate degrees (106755J, 106835J); the mapping calls every level "Bachelor". Please say whether that stands for them.
+- **Held, 3:** 0100799 (rank 99) and 0101262 (rank 96), above the last column; **106465H**, the page says the column for 65 and the list says 70.
+- **Refused by the reader, 8, campuses differ:** 0101261 0101264 022039C 095558J 106400C 106403M 113570D 113662M.
+- **You were right on the count:** the marks cover 11 countries. My 13 was wrong.
+- **365 with 455, for your word:** 455 differs from 446 in the kind (`portfolio_interview`) and in the `words=` line, now "availability and agreement of a suitable supervisor", because the condition is the supervisor. 084540K and 119510A are written (498514, 498513), so nothing stands in the way.
+Signed: S1-FieldConfig-AE3
