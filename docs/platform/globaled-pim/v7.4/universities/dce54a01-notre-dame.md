@@ -756,3 +756,29 @@ Draft v9 = v8 without the central table of scores by level. 4 of 4 cases, job `f
 
 ### 31 Dec 2026, 12:42 AEDT · English (S1-FieldConfig-EN2)
 Version 10 qualified from draft 9, 4 of 4 cases, job `fadbdfd5`. English only; not switched on.
+
+## 31 Dec 2026, 14:16:01 AEDT · EN R627 closure, current v10 verified
+
+126 active, 109 with active English, 17 exact missing (14 previous + 3 nursing now withdrawn), 46 on sale/32 complete, 11 strict entry gaps separate, 3 English gap. Live English v10, qualified 4/4 current build 7f3a3edb9bc5 from EN2 v9, job fadbdfd5-3115-4467-b71a-38fa8c632dd2. Two previously handed-off named corrections 116884F 76133f3f and 116885E 2e3468f1 both now live IELTS 7.5 L8 R7 W7 S8, last_verified 12:53:54 AEDT; not our admissions. No new job, capture, draft, switch, writer or gain.
+ 
+| CRICOS | evidence | proof reason | signed page-text job (stored diagnostic) |
+|---|---|---|---|
+| 017653A (sale) | 46e14546-5094-4a19-9db7-523436f5be28 | NO_ENGLISH_ON_PAGE | 8798df15-30dc-4aa8-91c3-b2798313eadb |
+| 052527E (sale) | 2c414737-e08b-48ae-9cfa-4836d72612e0 | NO_ENGLISH_ON_PAGE | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea |
+| 074300J (sale) | 8ea24fdd-bd48-4b74-8ff3-93d318518ed8 | NO_ENGLISH_ON_PAGE | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea |
+| 011385J | none | NO_BOUND_PAGE | none |
+| 011386G | none | NO_BOUND_PAGE | none |
+| 023759G | none | NO_BOUND_PAGE | none |
+| 032049G | none | NO_BOUND_PAGE | none |
+| 035286C | cb25857c-1fd8-4f55-87fd-284f59c0f951 | NO_ENGLISH_ON_PAGE | 8798df15-30dc-4aa8-91c3-b2798313eadb |
+| 057673K | fbcd3aaa-4e0c-41f7-a18c-811a345c4ff1 | NO_ENGLISH_ON_PAGE | e656df96-30cc-4685-8cbe-f0ab540e38d2 |
+| 065272E | c0d26fd8-42e9-4dff-8baf-7741d246d658 | NO_ENGLISH_ON_PAGE | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea |
+| 073038D | 6306af7c-f80c-4bf9-bc65-ca03c336fdef | NO_ENGLISH_ON_PAGE | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea |
+| 074293C | 55d7dc7d-e747-4d70-bb07-fa98ada29c55 | NO_ENGLISH_ON_PAGE | 7d564e11-9b5f-4d3f-b93c-5c0f2d80ba51 |
+| 083619M | c491120a-5afa-46f4-885e-380286c36c0a | IDENTITY_NOT_THIS_COURSE | f6544ecc-c891-4ee3-9b1b-f4af656c6947 |
+| 083626A | 909b9b14-88b8-41b9-b384-85f53741beb6 | NO_ENGLISH_ON_PAGE | db992d52-9dac-4dfe-ad03-313f3e9fedeb |
+| 083629J | 10386144-f728-4449-9a54-c47d521287c5 | NO_ENGLISH_ON_PAGE | efb3ea76-be93-4c68-abfa-66cf772e320b |
+| 109029D | 7741ee5b-56ac-4359-88b3-14fe3138360d | NO_ENGLISH_ON_PAGE | e00fe4d4-5ee2-4f09-9c5a-707d0247c624 |
+| 116674E | 90b44401-0011-417a-a983-f4b817a11249 | NO_ENGLISH_ON_PAGE | 834342fa-f122-4861-9e87-a73af8f4866b |
+
+12 NO_ENGLISH_ON_PAGE; 4 NO_BOUND_PAGE; 1 IDENTITY_NOT_THIS_COURSE. All 13 bound/diagnostic selected copies have same-hash signed untruncated text, older builds; 12 correct code, 083619M no code; v10 current proof no ROW_VERIFIED. On sale 017653A own exact page refers university minimum and individual factors, no score; 052527E and 074300J are explicitly professional research doctorates, no score, not standard research default. EN2 central international section 38d184b9 duplicates headings, #2729 quote boundary hold; do not declare these permanent no-score or copy universal UG/research scores. 116674E (non-sale) own page 90b44401 program links general policy, central exact programme 3584 has IELTS O7.5, L/S8 R/W7 in EN2 07:19; central quote proof blocked, no score written. 083629J prior explicit pathway exception; no invented zero. 074293C 2024 exact conditional PDF still not verified current offering. Three nursing pages must remain empty under independent v10 setting unless direct entrance requirement and exact identity proved, not registration standard; prior EN2 P1 and governed withdrawals preserved (no self-write). No new consumer check. Reopen for #2729/live independent scope qualification or changed exact source.
