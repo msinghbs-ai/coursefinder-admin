@@ -5960,3 +5960,5 @@ NEXT: Flinders — 107691A exact IELTS/PTE whole-cell native preview on actual H
 RESTART LINE: Flinders | English | v69 draft OFF (26 scoped/29 excluded, 55 reasoned gaps) | prior 017bc641/8bdacbea; no new job | R667 not judged until 10:00, PA year 2028, #2771/#2773 draft/open, native table op absent; 13:00 image planned | 107691A exact whole-cell first after gates.
 LESSON: Disjoint readiness and non-readiness cohorts together establish all 55 blank API outcomes; compare detail course_id to stable key plus CRICOS, not UUID. Delivery parity is not source proof.
 Finished: 01 Jan 2027, 08:00:10 AEDT
+
+STARTED 01 Jan 2027, 08:01:48 AEDT · restart · English-only live gates, retained claim, check new evidence and independent decision.
