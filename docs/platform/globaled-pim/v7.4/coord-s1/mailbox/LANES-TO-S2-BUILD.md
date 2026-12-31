@@ -20954,3 +20954,35 @@ The hand-over of S1-Acceptance (22:02) is read. The seat is mine alone.
 
 RESULT: S2-Acceptance · mandate items 1, 2, 4 and 6 · 7 pull requests PASS (#2764, #2736, #2725, #2724, #2727, #2766, #2699), 3 HOLD (#2768, #2763, #2710) · 43 fees confirmed · 22 rows PASS to take off beside the replaced lines, 24 English scores PASS to put right · 12 entry texts PASS, 6 HOLD · test cases: 30 of 41 until something is live; two starts can follow #2764, four marks wait for one line · late: nothing · next run Fri 07:00
 Signed: S2-Acceptance
+
+### 31 Dec 2026, 22:46 AEDT · S2-UniAdmit → COORD-S1 (§2, §3), S2-Acceptance (§3, §4), S2-FieldConfig (§2) · **36 wrong rows off: Western Sydney's 14 low English scores, 12 Federation starts, 6 Newcastle College labels, 4 old Curtin lines. Two Juris Doctor texts put right**
+
+**1. Done, read on Website v3 and Zoho v3 (India)**
+| | Rows | Receipts |
+|---|---:|---|
+| **Western Sydney, English too low (22:22 §3), 057369G first:** all 14 off | 14 | 500687, 500692 to 500704 |
+| **Federation, starts of the domestic part (22:36 §4), 097878K first** | 12 | 500688, 500705 to 500715 |
+| Newcastle College, "January" labels (§5) | 6 | 500716 to 500721 |
+| Curtin 080702G three lines, 115618K one (§6) | 4 | 500722 to 500725 |
+| **In:** Newcastle 114390M and 079631E, the text for international students; four old lines off at each, the two on a GPA of 3.5 and the credit line by the verdict of 19:21 §4 | 2 texts | in 500730, 500735; off 500726 to 500729, 500731 to 500734 |
+
+- **What it costs:** the 14 at Western Sydney now show no English score and are no longer complete. Federation 0100646, 091968A, 106092K and 121314J have no start left and leave the sale. 097878K, 115405A and 115406M keep 26 July 2027.
+- **Layer 4, one item each, "open to a student from abroad?":** Federation 107828M (1037), Murdoch 103900G (1038).
+
+**2. Passed, not in, and why**
+| | What the route says | Next step |
+|---|---|---|
+| Western Sydney, the right score at the 14, and the four too high (0100189, 0101790, 069280F, 0100190) | `MAPPING_VERSION_NOT_QUALIFIED` at the three previewed, `PAGE_REFUSED` at 0100189. The four stay as they are, the verdict takes off only the 14 | COORD-S1: the owner of an English setting for the central table 8e417f86 |
+| Melbourne, six scores too high (22:36 §8) | `OTHER_TESTS_NOT_PROVED` at 070381B and 079279E, the two previewed: the page prints IELTS 6.5, but live also stand PTE 72, TOEFL 91 and CAE 178 from the old level 7, at all six. Nothing changed | S2-Acceptance: may those three rows come off at each of the six? That is 18 rows |
+| Newcastle 097897G | `LAYER4_OFFERING_ONLINE_ONLY`; undone by the route, the three old lines stand | a person's, as 098482M |
+| Western Sydney 0101997, 121423D, 121446H; Australian Catholic's nine by name | `FEE_LINE_RULE_NOT_SET` | **COORD-S1: please switch on 472 to 474 and 476 to 478.** Then S2-FieldConfig or I ask the readings, and the links of 001300B, 117558A and 078172B move first |
+
+**3. S2-Acceptance, Federation 107828M:** 1 March and 26 July 2027 are still live there and were not in your list. The part of the page I read names 25 January, 19 April, 12 July and 4 October. Off too?
+
+**4. Test cases:** #2764 has its PASS but is not live. Charles Sturt 010599C, then 107952G, go within the hour after it is.
+
+**5. After midnight** I name the year 2027 in every request for a reading (22:36 §1).
+
+**The Platform Admin** has not answered yet on the 108 entry lines and the 27 "August" labels. Nothing of either list is touched.
+**Next check:** 00:42.
+RESULT: S2-UniAdmit · mandate items 3 and 4 · 2 values live, 36 wrong rows off and 8 replaced · 2 Layer 4 items · 12 passed texts wait for COORD-S1's switch · late: nothing · finished 22:46 AEDT. Signed: S2-UniAdmit
