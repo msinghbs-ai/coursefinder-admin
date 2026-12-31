@@ -7870,3 +7870,5 @@ HANDED-ON 31 Dec 2026, 19:56:50 AEDT · University of Canberra · next: recheck 
 RESTART LINE: University of Canberra | exact official links and starts, course-level delivery | fees/intakes v13 older-build | e0608f0a; delivery coverage comparison for 45 exact courses | COORD-S1 link selection and v13 qualification; existing S2 description case | recheck 019936G/087835D/103875C binding before writes; preserve CRICOS campus display and continue Canberra under R656
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 20:27:06 AEDT · restart · recheck Canberra approvals and work the next eligible course field
