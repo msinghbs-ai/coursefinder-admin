@@ -7629,3 +7629,5 @@ STARTED 31 Dec 2026, 14:24:26 AEDT · restart · verify James Cook reader review
 RESTART LINE: James Cook and Edith Cowan | R627 named entry delivery and fee year | JCU v26 draft, fees v25/intakes v21 live; ECU readers off | JCU 121760J receipt 495993; 0102134 signed 1331107/1331109; ECU signed fee-year comparison | JCU 0102134 selected-country applicability and v26 independent review; ECU first-party course-specific 2027 fee source | reconcile JCU and ECU source decisions, then Alphacrucis, Excelsia, ACAP and Torrens fee-year checks
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 14:46:53 AEDT · restart · Read current duty and verify the next exact admission and retained evidence.
