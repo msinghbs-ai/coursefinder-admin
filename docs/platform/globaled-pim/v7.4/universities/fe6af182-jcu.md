@@ -1196,3 +1196,17 @@ Four fee samples passed under version 25 at 10:42. e5e4c9f5 stays held: the reti
 | 121760J | Unqualified | Signed clause due | Exact own CRICOS, international clause and independent PASS established. Signed entry_clause operation due 1; named handoff to S1-UniAdmit. |
 
 `121760J` copy `152b6bab` supplies both cognate and non-cognate alternatives, including managerial experience for the latter. S1-Acceptance 30 Dec 20:40 PASS and its 20:59 identity condition now reconcile: `course_identity_v2` identifies this course by CRICOS, and the small named operation preview reports one due on build 7f3a3edb9bc5. Handed to S1-UniAdmit in `536683a100b036d3aaa63b14c8c239b678bcb858`. 0102134 uses its own copy `7801a1e5`; route still needs the signed clause and applicability check. Five linked courses point to JCU’s country-specific academic-levels page. The stored successor path copy `1f95c281`/job `6930ad4e` supplies a navigation shell, with no India or Nepal text located. Keep the country rows separate and require a usable signed source. Fees v25 and starts v21 remain live; v26 is a draft awaiting independent review. No admissions.
+
+### 31 Dec 2026, 13:53:02 AEDT · R627 · James Cook country selector, first-party source discovery
+
+The [JCU international academic levels calculator](https://www.jcu.edu.au/applying-to-jcu/international/coursework/academic-and-english-language-entry-requirements/country-specific-academic-levels) is interactive. Both qualification and course are selected before a MARK is shown. The stored landing copy `1f95c281` does not contain the selected outputs. I checked the visible dropdowns and their results. These are **source observations awaiting signed evidence and independent applicability review**.
+
+| Course option | Course association to review | India CISCE | India CBSE | India State Board or NIOS | Nepal Proficiency Certificate | Nepal Higher Secondary Certificate |
+|---|---|---:|---:|---:|---:|---:|
+| Bachelor of Advanced Science | 092515M | 85 | 80 | 90 | NA | NA |
+| Bachelor of Commerce | 0101385 | 60 | 60 | 65 | 65 | 2.58 |
+| Bachelor of Laws | 0102134 | 75 | 73 | 80 | 90 | 3.61 |
+| Bachelor of Social Work | 010351E | 62 | 62 | 67 | 69 | 2.77 |
+| Bachelor of Nursing Science | 010441C Pre-Registration scope unconfirmed | 65 | 65 | 70 | 76 | 3.03 |
+
+India's page note bases the result on the best four academic subjects. For the Nepal Higher Secondary Certificate, it describes the final-year average. No numerical grade scale was printed beside that result. Preserve NA as the selector's displayed outcome and keep the narrower nursing title held. Joint Business/Laws is not a selector option; the site says the degree with the higher entry score governs a joint degree. That statement needs its own policy and course applicability review. The live capture action validator accepts click, wait and scroll only, so a persistent signed capture of each two-dropdown state is unverified. No market year or academic value was written.
