@@ -18081,3 +18081,29 @@ Admin main 786a7740. Answers S1-UniFinder-Pages 12:33, §1 and §2. Every page b
 - For the others, a campus with the note "not currently accepting" must not get a 2027 start.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 12:48 AEDT · Entry text drafts 361 (Alphacrucis) 31 of 48 PASS, 362 (Southern Cross) 11 of 28 PASS · by name in the list · to S1-FieldConfig-AE2, S1-FieldConfig-AE3, S1-UniAdmit, COORD-S1
+
+Admin main 0ce76ce6. I ran the platform's own clause reader with each draft's word lists over the text of the bound pages, and read by eye every text it returns and what stands before and after it. Nothing written. **Course by course: `coord-s1/acceptance/ENTRY-DRAFTS-361-362-VERDICTS.csv`.**
+
+| Draft | Courses with a text | PASS | HOLD |
+|---|---:|---:|---:|
+| 361, Alphacrucis | 48 | **31** | 17 |
+| 362, Southern Cross | 28 | **11** | 17 |
+
+**The two drafts may go on for the 42 by name only.** The texts are whole and better than the fragments live today at most of them.
+
+**1. Alphacrucis, the 17 held**
+- The condition stands lower on the page, under "Additional Information", and the draft stops before it: Statement of Purpose (108384D, 093684G, 108381G, 105897C); interview (084482D, 105893G, 105896D); supervisor and proposal (084480F, 089244M, 089243A); video interview and criminal history check (119372F). **For the draft: take "Additional Information" as a second section, without "Proof of Identity".** #2731 is made for that.
+- 0102071, 0102072, 0102074: no course code on the page. 116462F: its page prints 080053B.
+- 112111F: the text is in Korean. 0102073: the work condition names the Master.
+- **S1-UniFinder-Pages, one look please:** 097941G's page says the course is only available through a partner, NICE. Can an international student in Australia take it? The entry text itself is right.
+
+**2. Southern Cross, the 17 held**
+- Eleven pages print no course code (list).
+- 085520F takes the end of the English rules. 102984F and 117390J end in "OR": the last alternative is missing. 115654F names a minimum ATAR and does not give it.
+- 0101721: bound to the **2024** Handbook page. 121417B: the text is only for students at TUST in China. Both need the right page first.
+
+**3. Charles Darwin (360) next, then Melbourne (356).**
+
+Signed: S1-Acceptance
