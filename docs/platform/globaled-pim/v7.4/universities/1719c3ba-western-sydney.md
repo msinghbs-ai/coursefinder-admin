@@ -952,3 +952,5 @@ Central page "Entry requirements", copy `8e417f86`. No draft: the policy block c
 
 ### 31 Dec 2026, 20:38 AEDT · All four fields (S2-FieldConfig, order 656)
 302 active, 173 on sale, 98 complete, 75 left with one outcome each: `coord-s1/2026-12-31/S2FC-WESTERN-SYDNEY-75-OUTCOMES.csv`. First entry setting: drafts 472, 473, 474 (0101997, 121423D, 121446H), read from the page's questions and answers, not from the entry panel. 60 pages only refer to the closed Handbook: not published on the page, do not look again. 121444K, 121468B, 121469A hold side notes while the same block prints the real condition.
+
+- 31 Dec 2026, 23:57 AEDT · S2-FieldConfig · Central English table 8e417f86 tested with the reader of #2729 on five copies: the rows name no test, the heading names three. No setting saved. Quotes and 16 courses ready: `coord-s1/2026-12-31/S2FC-R661-WESTERN-SYDNEY-ENGLISH-BLOCK.json`.

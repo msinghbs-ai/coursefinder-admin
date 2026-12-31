@@ -1193,3 +1193,5 @@ Both active basic readers remain current (fees v28 qualification 1011, starts v3
 | 118323A | IDENTITY_NOT_THIS_COURSE | 123abc8b-4e19-45ce-ad87-439e3d5d01ef | — |
 
 Preview evidence: 0100750 1cecab9c (O7 L/S7.5 R/W7); 097923K 9e6e9e71 (O7 W6.5 others7); 098499B 6bb02d47 (same O7 W6.5 others7); 095885E 82fce055 old O6/all6 versus newer c3bae405 O6.5. No canonical mutation.
+
+- 31 Dec 2026, 23:57 AEDT · S2-FieldConfig · 20 on-sale gaps, all entry text: `coord-s1/2026-12-31/S2FC-SWINBURNE-20-OUTCOMES.csv`. Draft 485 (one more start line) reads 112999E; the other 220 linked copies are unchanged. **116377C: portfolio required and missing from the text that the live settings read; do not write.**

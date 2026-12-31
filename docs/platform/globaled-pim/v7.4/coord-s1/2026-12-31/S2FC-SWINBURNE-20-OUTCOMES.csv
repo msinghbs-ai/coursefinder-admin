@@ -1,0 +1,21 @@
+course_code,title,on_sale,entry_outcome,linked_copy
+0100245,Bachelor of Education Studies,yes,read by the live settings; needs a signed reading; Mathematics is named only in the page summary: S2-Acceptance decides,e112f1b3
+0100751,Bachelor of Education (Primary),yes,text read; prerequisites printed twice (SECOND_SECTION_REPEATED),ada44486
+0100999,Master of Dietetics,yes,"requirement printed more than once, no heading or sentence a setting can start from without breaking other pages",e363be61
+083471D,Graduate Certificate in Information Technology,yes,"requirement printed more than once, no heading or sentence a setting can start from without breaking other pages",3a76f344
+088130G,Graduate Certificate of Design,yes,"requirement printed more than once, no heading or sentence a setting can start from without breaking other pages",78f45f65
+093356B,Bachelor of Aviation Management/Bachelor of Business,yes,text read; prerequisites printed twice (SECOND_CLAUSE_REPEATED),e7a81140
+093362D,Master of Media and Communication,yes,"requirement printed more than once, no heading or sentence a setting can start from without breaking other pages",2e75cbec
+095610K,Bachelor of Design (Architecture),yes,text printed twice (CLAUSE_REPEATED once the skipped line is a stop),02a46158
+097340M,Graduate Certificate of Business Administration,yes,"requirement printed more than once, no heading or sentence a setting can start from without breaking other pages",e6fb6bca
+098491K,Bachelor of Education (Early Childhood and Primary),yes,text read; prerequisites printed twice (SECOND_SECTION_REPEATED),5fa2f271
+102233A,Master of Finance,yes,"requirement printed more than once, no heading or sentence a setting can start from without breaking other pages",ef4d594b
+102648M,Master of Business Administration,yes,no linked page,
+108893E,Associate Degree of Engineering,yes,linked copy and newest copy print different ways in; link first,5586d1a2
+109239E,Bachelor of Business Analytics and Analysis/Bachelor of Applied Innovation,yes,"requirement printed more than once, no heading or sentence a setting can start from without breaking other pages",0c5713b6
+112999E,UniLink Bridging Program,yes,READY with draft 485,137696f1
+116130D,Bachelor of Engineering Technology,yes,"one list for everybody under ""One of the following:""; that start breaks 111 other pages",bcf2b0b1
+116377C,Bachelor of Design (Fashion),yes,"read by the live settings, but the text leaves out the required portfolio: do not write",e32ca9e3
+116519E,Bachelor of Biomedical Science,yes,text printed twice (CLAUSE_REPEATED once the skipped line is a stop),7ac390f3
+119574G,Certificate III in Early Childhood Education and Care,yes,"no prior qualification printed: age 17, checks and capabilities only",b8515cae
+121173F,Bachelor of Laws/Bachelor of Criminology and Criminal Justice,yes,text printed twice (CLAUSE_REPEATED once the skipped line is a stop),7fa2fd2c
