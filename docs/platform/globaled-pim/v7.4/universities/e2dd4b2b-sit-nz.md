@@ -46,3 +46,5 @@ Without rule 349 no new page proves its course; with it 28 pages name one course
 
 ## Tried and closed, do not repeat
 - Eight campus pages came back with their introduction only, twice, by the plain and the paid capture. The page loads its lower part late. **With a declared wait of 4 seconds they came complete.**
+
+- 31 Dec 2026, 22:57 AEDT · S2-FieldConfig · Delivery drafts 480, 481 from the page's "Study Modes" line; 2 courses can be filled (16d2ad03, 77f151ba). Eight courses live as "online" print "Onsite or Flexible Distance". Campus stands on the line before "Qualification:"; 2 ready, "Gore" is not on the campus list.

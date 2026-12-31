@@ -1,0 +1,22 @@
+{
+  "note": "For all.campus_patterns and all.campus_ignore_words. Both keys exist only once #2769 is live; not saved as drafts yet.",
+  "7b35d38d-08da-4aec-9110-c60e29dc0b45 Conestoga College": {
+    "all.campus_patterns": [
+      "\\nCampus:[ \\t]*([^\\n\\r]+)"
+    ],
+    "all.campus_ignore_words": [
+      "Online"
+    ],
+    "intakes.campus_aliases": "draft 484"
+  },
+  "e2dd4b2b-1379-46c5-abe1-e8f24e685913 Southern Institute of Technology": {
+    "all.campus_patterns": [
+      "\\n([^\\n]+)\\n[[:space:]]*Qualification:[[:space:]]*\\n"
+    ],
+    "all.campus_ignore_words": [
+      "Hyflex",
+      "SIT Online",
+      "Online Blended"
+    ]
+  }
+}

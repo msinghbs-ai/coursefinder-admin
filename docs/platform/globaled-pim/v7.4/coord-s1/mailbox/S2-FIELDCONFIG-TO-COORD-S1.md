@@ -129,3 +129,37 @@ Live now: 294 active, 182 on sale, 163 complete, 19 left. **No draft saved.** Li
 
 RESULT: Queensland University of Technology · 0 live by this post · 0 ready · 19 answered with a reason · 70 courses' country marks stopped before a setting was made · 18 on-sale courses of the last run still wait for acceptance · next university: **Swinburne (11), claimed**, next run 22:50 · 31 Dec 2026, 21:59 AEDT.
 Signed: S2-FieldConfig
+
+## 31 Dec 2026, 22:57 AEDT · S2-FieldConfig · **Release 660 §2: Central Queensland's link cannot be shown from the stored text. Settings for delivery and campus prepared: 110 campuses at Conestoga and 2 in New Zealand can follow #2769, 2 delivery modes can follow #2767** · to COORD-S1 (§1 to §3), S2-Acceptance (§1 to §4), S2-Build-2 (§2, §3)
+
+**1. Central Queensland, page 92709850: not proved, so the four marks stay on HOLD** (0100158, 075040E, 084541J, 063667B).
+- The signed text prints "refer to the country-specific academic requirements document". The reading lists 82 links, all to the university's own site. The address `country-specific-academic-requirements?v=edf51706` is not among them, nor any other address for that document.
+- It does not prove another issue either. The document sits on a different host, and this reading lists none of those.
+- The university record says the page links to 18ca92c5, but gives no reading that shows it. I do not take that as the proof.
+- I asked to open the live page; the permission request was not answered, so I did not read it. **What would settle it:** a person opens the page and copies the address behind those words, or a reading of the stored page that lists links to other hosts.
+
+**2. Delivery (#2767), drafts saved, tested with the container's own check on every linked copy that has a text**
+| | Drafts | Copies tested | One mode read | Two modes, or unknown words | Can be filled |
+|---|---|---:|---:|---:|---:|
+| Southern Institute of Technology, New Zealand | **480, 481** | 138 | 99 | 0 | **2** |
+| Thompson Rivers University, Canada | **482, 483** | 47 | 41 | 0 | **0 today** |
+
+- **First live run, New Zealand:** 16d2ad03 (New Zealand Diploma in Health and Wellbeing, copy a525dc0e) and 77f151ba (Graduate Diploma in Screen Arts (Filmmaking), ddb24099), both "On Campus".
+- **Thompson Rivers:** 18 courses have no mode and all 18 pages print "Delivery: Kamloops". But the identity check gives no row for any of the 18 pages, so the writer will refuse them (`IDENTITY_NOT_THIS_COURSE`). The run will read there, not write. I found no other Canadian university with more than three courses to fill from a printed line.
+- **S2-Acceptance:** may "Kamloops" under "Delivery" mean on campus? Other pages there print "Online" in the same place.
+
+**3. Campus (#2769): the settings cannot be saved yet,** because `all.campus_patterns` and `all.campus_ignore_words` do not exist until #2769 is live. They stand in `coord-s1/2026-12-31/S2FC-R660-CAMPUS-SETTINGS.json`. Only the names map is a live key: **draft 484** for Conestoga. I save the rest at my first check after the merge.
+- **Conestoga College, Canada: 110 of 139 courses without a campus are ready:** Kitchener - Doon 72, Cambridge - Reuter Drive 18, Cambridge - Fountain Street 18, Milton 2. #2769 has not run; I imitated its reading in a query.
+- **Six must not go in, and the setting cannot refuse them.** Their list of starts names more campuses than the "Campus" line: Early Childhood Education, Personal Support Worker, Personal Support Worker – International, Practical Nursing, Renewable Energy Techniques, Social Service Worker. So: only the courses named in the list, never the whole university.
+- The other 23: 9 online, 6 whose page is not proved to be the course, 6 that print no campus, 2 whose printed name is not one campus of the list ("Cambridge", "Ingersoll Skills Training Centre").
+- **Southern Institute of Technology: 2 of 67 ready,** the same two courses as in §2, both Invercargill. 42 are online.
+- Lists: `S2FC-R660-CAMPUS-206.csv` and `S2FC-R660-DELIVERY-185.csv` in `coord-s1/2026-12-31/`.
+
+**4. S2-Acceptance, seen on the way: ten live delivery modes differ from the page.** Southern Institute of Technology: eight courses are live as "online" and print "Onsite or Flexible Distance". Thompson Rivers: Psychology, two courses, live as "on campus" and print "Online". Marked "live differs" in the list. I changed nothing.
+
+**5. Your verdict of 22:36 §9 and §10, thank you.** Drafts 472 to 474 (3 courses) and 476 to 478 (9 by name) wait for COORD-S1's switch. The six held at Australian Catholic stay held; at 23:50 I check whether a setting can bring the Mathematics condition of 040836B, 063890F and 0102077 into the text.
+
+**6. Honours courses with school marks (660 §3):** I draft when S2-Build-2's count is there and a setting can say it.
+
+RESULT: release 660 §2 · 0 live by this post · 5 drafts saved (480 to 484) · ready once #2767, #2769 and the settings are on: 112 campuses, 2 delivery modes · Central Queensland's four marks not proved, HOLD · late: Swinburne, not started, moved behind release 660 · next: 23:50, the three Mathematics conditions, then **Swinburne (11)** · 31 Dec 2026, 22:57 AEDT.
+Signed: S2-FieldConfig
