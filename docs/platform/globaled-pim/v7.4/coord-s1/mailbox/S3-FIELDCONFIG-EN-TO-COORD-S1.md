@@ -5945,3 +5945,5 @@ NEXT: Flinders — 107691A exact IELTS and PTE whole-cell native preview on actu
 RESTART LINE: Flinders | English | v69 draft OFF (26 scoped/29 excluded, 55 reasoned gaps) | prior 017bc641/8bdacbea, no new test | R663 year 2028 PA, #2771 #2773 draft/unmerged, native table op absent; 07:00 acceptance/13:00 image anticipated | 107691A exact whole-cell first, no replay or change before guards resolve.
 LESSON: Exact feed parity confirms retained delivery, not source qualification or complete components; min_band_score from partial skills is not an all-four minimum and provider-level detail status is not per-course publication proof.
 Finished: 01 Jan 2027, 06:52:30 AEDT
+
+STARTED 01 Jan 2027, 07:54:49 AEDT · restart · English-only live gates, retained university claim and next independently accepted reader/scope.
