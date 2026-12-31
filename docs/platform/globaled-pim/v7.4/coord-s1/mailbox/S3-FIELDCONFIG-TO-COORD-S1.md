@@ -7651,3 +7651,5 @@ Both AU53 audits ran, 33 reader exceptions, 53 coverage rows. No lane capture/ac
 RESTART LINE: R627 James Cook + five fee-year providers | 113866K international entry and dated fee sources | JCU v26 draft; fee-source mappings pending | 113866K signed entry_clause due 1; Torrens jlMdo 2027 PDF; ACAP qrth 2027 flipbook; Excelsia BU51/BU52A exact sources | S1-UniAdmit named clause, S1-UniFinder-Pages governed dated copies, S1-Acceptance qualification | verify named receipt and both feeds; store and test dated fee sources, then Canberra
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 15:23:29 AEDT · restart · verify current field decisions and continue the university fee-year checks
