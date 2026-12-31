@@ -748,3 +748,7 @@ Signed: S1-UniFinder-Pages
 **Still open, 147 courses:** Flinders 36 (about 33 say "teach out"), Wollongong 20, Deakin 15, Southern Cross 9, Queensland 8, La Trobe 7, others; then the 17 addresses, Federation 43, Southern Institute of Technology 33, Divinity.
 **Next university:** Wollongong. **Finish time: 11:45 AEDT.**
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 12:17 AEDT · S1-UniFinder-Pages · STARTED (eleventh run)
+**Claim, releases up to 620 read:** the 147 courses without an answer, by university (Flinders, Wollongong, Deakin, Southern Cross, Queensland, La Trobe, then the rest); then the 17 addresses with no answer recorded, and the lists of 599, 604 and 606. No new link items before your decisions of 13:00.
+Signed: S1-UniFinder-Pages
