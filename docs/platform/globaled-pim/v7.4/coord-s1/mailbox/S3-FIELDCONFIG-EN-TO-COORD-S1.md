@@ -5852,3 +5852,14 @@ LESSON: Old own-code pages and dated central marketing facts do not prove a 2027
 Finished: 01 Jan 2027, 00:01:39 AEDT
 
 STARTED 01 Jan 2027, 00:52:03 AEDT · restart · English lane: fresh live reader/coverage and last hand-on, independent qualification and exact gap evidence.
+
+BLOCKER · Flinders University · English · 109279H · audience/Layer4 · native AUDIENCE_NOT_OFFERED on current own evidence; 9b06a3f6 / signed 017bc641 · COORD-S1 → S1-UniFinder/Layer4 · explicit not available to international students; active registration unchanged; no policy fallback or archival by EN.
+BLOCKER · Flinders University · English · 26 remaining draft scope · no-route/engine · v69, original 42236738 / signed 8bdacbea, existing 017bc641 · COORD-S1 → S2-Build/S2-Acceptance/PA · #2729 reader image, live native qualification and reporting-year setting 2028 vs 2027; 5 positive/3 controls and source metadata; no replay.
+
+HANDED-ON 01 Jan 2027, 01:06:10 AEDT · Flinders University · v69 safe scope correction; record 362e8ef090def65b3f53e88d7c01477076e50736, lesson ef7806941cd7a0e05ef3835f7148c3197c603543, shared handoff 23eb8bfd38061bf85c6526c6236cdb7e377b03fb. Google Sheet L12/H17 note-only readback 2/2, all 15 cell non-note properties preserved and 13 adjacent unchanged. Independent review required; not CLOSED, retained under R656/R661. No new jobs/capture/credits/AI, no switch/admission.
+
+RESULT: Flinders University, English: v69 draft saved and structurally checked/read back, 109279H excluded on fresh native audience refusal. 422/477 scored, 55 reasons; ten G27 exact literal preflights only. Handed to COORD/S2-Build/S2-Acceptance; Admit now gain 0. AU53 9769/11128 scored, 1359 gaps, 13 current/8 older/32 off; mandatory reader SQL 31 fees/intakes exceptions. 197 on-sale Flinders/17 EN gap; 5622 AU53/155 EN gap (2027 pinned).
+NEXT: Flinders English retained pending independent gate and COORD disposition; Melbourne next only once permitted.
+RESTART LINE: Flinders University | English | v69 draft OFF (26 scope, 29 separate holds; 55 gaps) | reuse signed 017bc641/8bdacbea; native 27-key result 21 not qualified, 4 no bound, 1 identity, 1 audience | #2729 current live reader image, PA R661 year=2028, independent S2-Acceptance 07:00, R283 parser and link/Layer4 109279H | recheck independent gate, five positive/three controls and scope; no unchanged replay, no self-approval; Melbourne only after COORD disposition.
+LESSON: Own exact international-audience refusal outweighs a central guide score; a bounded year quote must be verified in the actual policy algorithm and still needs live typed independent qualification.
+Finished: 01 Jan 2027, 01:06:10 AEDT
