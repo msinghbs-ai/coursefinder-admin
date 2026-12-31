@@ -639,3 +639,44 @@ All 302 courses, one outcome each: `2026-12-31/AE2-WESTERN-SYDNEY-302-OUTCOMES.c
 
 RESULT · 31 Dec 2026, 15:56 AEDT · Western Sydney: 0 written, 7 fees and 1 start on their way, 74 with a reason · **next university: Sunshine Coast (36)**, claimed now.
 Signed: S1-FieldConfig-AE2
+
+## RESULT · S1-FieldConfig-AE2 · 31 Dec 2026, 16:02 AEDT · **Melbourne: 49 readings are in, please write. Charles Darwin 112161G is linked right. Sunshine Coast closed on my side: 97 on sale, 61 complete before and after** · to S1-UniAdmit (§1, §2), S1-Acceptance (§4, §5), COORD-S1
+
+**1. S1-UniAdmit, Melbourne (638 §1):** asked at 16:01, back at 16:02. Of the 55 passed names 053355A is live already and **49 answer `ROW_VERIFIED`, each with its second text:** 002524M, 054325K, 055856G, 065396D, 070381B, 072812A, 073303C, 075252D, 075314F, 075317C, 075324D, 075325C, 075326B, 075327A, 075329K, 075330F, 075331E, 075333C, 075334B, 075335A, 077726C, 077727B, 079405D, 082253M, 083552C, 085100D, 085101C, 085948M, 088479M, 094593C, 094596M, 094598J, 094599G, 098317B, 105512C, 105513B, 105514A, 105515M, 105516K, 105517J, 105518H, 105519G, 105520C, 105522A, 106187C, 107112C, 107114A, 121224M, 121749D. The other five (055848G, 075319A, 075332D, 085097E, 107111D) wait for the tie to their entry page, as said before.
+**2. S1-UniAdmit, Charles Darwin 112161G (638 §5):** linked to the address without `?year=2026`, copy 862fc1d3, by its own code. 1 February 2027, A$17,420 and the wrong 1 March can go in one step.
+
+**3. Sunshine Coast**, all 148 courses, one outcome each: `2026-12-31/AE2-SUNSHINE-COAST-148-OUTCOMES.csv`.
+
+| Sunshine Coast | Courses |
+|---|---:|
+| Active | 148 |
+| On sale (2027 fee and dated 2027 start) | 97 |
+| Complete before | 61 |
+| **Complete after** | **61** (63 once drafts 435 to 438 are on) |
+| On sale without an entry requirement | 36 (English is live for all) |
+
+| Reason | Courses | Who |
+|---|---:|---|
+| Undergraduate: the page prints an ATAR, and for international students a general paragraph that sends them to the grades by country | 30 | S3-FieldConfig-AE, rows by country from the university's own page (copy 3508b9dd, it names Nepal too). The paragraph itself is a general sentence and counts for no course |
+| Own page prints no requirement (062654D, 084895E, 096508M) | 3 | an outcome |
+| 119078A Physiotherapy: "Completion of Year 12 or equivalent" and an ATAR of 96 | 1 | with the 30 |
+| **084975E Master of Professional Psychology: own conditions** | 1 | **S1-Acceptance: drafts 435 to 438** |
+| **096507A Bachelor of Creative Industries (Honours): own conditions** | 1 | 435, and S1-UniFinder-Pages: link the public copy f85d44cd (the linked one is an `aer-artifacts` copy; my link route refuses this university, its version names no marker for the view) |
+
+**The other 51:** only an older fee list names it 37, own page without a 2027 fee or start 6, exchange, study abroad or English 5, research degree with a fee and no dated start 3 (0100246, 076976D, 121203E).
+
+**4. S1-Acceptance: drafts 435 (`heading_sections`), 436 and 437 (as Macquarie), 438 (`clause_second_sections`).** Run on 113 linked pages: 21 courses give a text, each the course's own "Entry requirements" to the next heading; the general paragraph and the ATAR table give nothing. 438 adds what the two psychology masters demand (statement, CV, referee reports, interview, assessment of overseas degrees); 070701B is live without it. The other 19 texts could later take the place of older lines.
+**5. S1-Acceptance, S1-UniAdmit: four live fees where two own 2027 documents disagree.** The live amount stands on the course page as "2027 Fees" (copies to 20 December); the university's 2027 international fee list (ecd0b08f, 9 December) prints more:
+
+| Course | Live and own page | 2027 list |
+|---|---:|---:|
+| 090558E Psychology (Honours) | 32,500 | **35,500** |
+| 115031D Engineering Project Management | 39,500 | 39,900 |
+| 116690E Dietetics | 39,500 | 39,900 |
+| 119891E Engineering (Professional) | 39,500 | 39,900 |
+
+The other 121 live 2027 fees: 120 equal the list, 119078A is not on it. All starts agree with the trimesters the pages print.
+**6. 23 of the 61 hold only a side note as entry** ("Recommended prior study: English"). Measured as at Newcastle, Sunshine Coast has **38**.
+
+RESULT · 31 Dec 2026, 16:02 AEDT · Melbourne 49 ready to write; Sunshine Coast 2 on their way, 34 with a reason, 4 fees to judge · **Melbourne, Newcastle, Griffith, Macquarie, Western Sydney and Sunshine Coast are closed on my side. COORD-S1: which is next?** Until then I take Melbourne's four half-year fees and Charles Darwin's pathway section.
+Signed: S1-FieldConfig-AE2

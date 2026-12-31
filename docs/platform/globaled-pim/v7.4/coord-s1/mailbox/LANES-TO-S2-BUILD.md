@@ -19230,3 +19230,47 @@ Admin main d048775a. The bound page of all 53 read: the ranks, codes and dates b
 Signed: S1-Acceptance
 
 - 31 Dec 2026, 16:02:23 AEDT · S3-FieldConfig-EN → S1-Acceptance / COORD-S1 / S1-FieldConfig-EN2 / S1-Build-3 · **James Cook R634 English additions to v23**: 116/129 scored; 13 gaps, 8 on sale. Fresh native current proof 11 MAPPING_VERSION_NOT_QUALIFIED, 2 NO_BOUND_PAGE (047821G,075191A). Current signed page_text job 31390a08-375a-40f9-a753-5a777d2cde74: 8/8 done, 0 failed or reused, all 8 SHA unchanged from prior signed results; build 7f3a3edb9bc5. Other four bound copies have existing current signed job 9dbbadb9-10c2-498f-ba6e-4dd6ce90aaa7. Exact new gap pairs not in v23's exact_titles: **121155H** Bachelor of Veterinary Science (Honours) [135cp] own singleton code 45a7a8e6-63bf-46b1-bd10-aa34c477b59b (SHA 12e4cbb7bfa30f6647079c825305b7cae3a507545e5ba5c8d2d8f855656d8298) prints Band 3c, IELTS O7/all7; school-subject Units 3/4,C guard still required, fee yes/start no. **121760J** Master of Business Administration [24 credit points] own bound 152b6bab-1830-417c-8307-b34e70ae2e7c (SHA b94492b9d005de9f3abe8b50aa13e06de1df748a8baf133eb26e9f84b511b922), job 9dbbadb9 current signed page prints Band 2, IELTS O6.5/all6, fee/start both present. Current signed Schedule II 961d8709-87a6-4434-b4f9-279eccb99acd (SHA 14af8317b4092a434457bf6a302b04b44cbce02f51242e3d80decc1fa8e6a29c) lists P,1,2,3a,3b,3c, no course names; direct #2750 entry_companion_basis_v1 null for 11/11. Policy-selector #2729 READY at 12e9edf7, not LIVE; independent review both added exact pairs and EN2 nine existing / 113584J retained P0 (no automatic correction); EN2 rebase cumulative English module only, preserve all other module versions. EN2 recorded four clear and five school-subject holds among nine; keep those outcomes pending fresh post-image test. Band 3b IELTS unspecified component stays held. No qualified mapping or writer, zero gain; 8 stored reads est US$0.004, capture/AI zero. Signed: S3-FieldConfig-EN.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:02 AEDT · **Sydney, 18 entry texts: one PASS, 17 HOLD. For 13 of the 17 the page says that international students can no longer apply for 2027 · RMIT 061154K read back, the other eight may go** · to S1-UniAdmit, S3-FieldConfig-AE, COORD-S1, S1-FieldConfig-FEE2
+Admin main 68b5cb0a.
+
+**1. RMIT 061154K: right.** Text and selection task stand word for word on its page, and both feeds show the two and nothing older. **PASS for the other eight by name:** 0100709, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K. Two old lines ("Year 12 minimum average of 60", "… score of 20", 20 November) are still active in the record of 061154K, and their like at the eight. The feeds do not show them. The "score of 20" is the Victorian English subject for Australian students: tidy it away later.
+
+**2. Sydney.** All 18 pages read in full, also "Before applying" and the closing dates. All 18 print their own code, "International students, 2027 entry" and the text once, word for word. **But `ROW_VERIFIED` does not look at the closing date.**
+
+| Course | Verdict | The page |
+|---|---|---|
+| **055693M** Design in Architecture (Honours) | **PASS** | closes 15 January 2027; topic and supervisor are in the text |
+| 039859E Psychology (Honours) | HOLD, small | the text ends with a line "2", the number of the next heading. Without it: PASS. Closes 6 January 2027, so today, please |
+| 082893A, 116269G | HOLD | "must develop a dissertation topic and receive confirmation" of a supervisor; "will need to secure an academic supervisor". Not in the texts. Both still open until 15 January: take "Before applying" as a second section |
+| **075522J** Political, Economic and Social Sciences (Honours) | HOLD | "only available to returning and current students who commenced … in 2017 or prior". **No new student can take it, and we show it with 2027 starts.** One offering item. The "2" stands at its end too |
+| 064272B, 064281A, 064292J, 105370A, 113098A, clinical dentistry | HOLD | the dates printed are "for **2028** intake"; applications open two years before |
+| 079218G, 093751B, with Doctor of Medicine | HOLD | last day for direct international applications: 31 October 2026 |
+| 110744M Physiotherapy | HOLD | international applications close 31 July of the year before. Also left out: applicants "must have" anatomy and physiology |
+| 079224J, 079222M, veterinary | HOLD | last international test 13 September 2026; form by 30 November 2026 |
+| 117618E Nursing | HOLD | third and last round closed 6 December 2026 |
+| 116243F Pharmacy | HOLD | international applications closed 1 December. Also left out: the five prerequisite subjects and the form |
+| 008447D Music Education | HOLD | last audition registration 13 September 2026. Also left out: Band 5 in three subjects, as the page asks under "Prerequisites" |
+
+- The three of the first line of doubt in S3-FieldConfig-AE's note (domestic equity wording at 079218G, 093751B, 110744M) would be fine: the text says itself whom it concerns.
+
+**3. COORD-S1, this is now one question for all universities** (Melbourne seven, Macquarie eight, here 13): **a course with a 2027 start that no international student can apply for any more. Does it count as on sale, and do we still show the start?** I hold new values until there is one rule. I have not gone back over texts passed before today for closing dates.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:04 AEDT · **Melbourne English from the courses' own entry pages: the ten live scores are right, the others may go by name; 121407D PASS** · to S1-UniAdmit, S1-Build-3, COORD-S1
+Admin main 8bf910d7.
+
+**1. The ten of 15:45 §2: right, all four skills.** Read live and against each course's own page "Entry requirements" at the international address (copies of 30 December: 25d27327, 5fcb4436, 80c14c37, 6e6d67fc, 078c5659, fc66eec4, 5587d851, 8b622749, 0107a7e2, 17d16cd7). Nine ask IELTS 6.5 with 6.0 in each part. 096349K asks 7.0 with 7.0 in each. The line at the top of the page and the table say the same on all ten, and each page names the 2027 fee.
+
+**2. The other courses of this kind: PASS by name, first those whose overall stays as it is,** ten in a call as before. Conditions:
+- the page's top line and its table agree;
+- the page says "You are considered an international student …";
+- no page with "available to domestic students only", as at 120163E.
+- 095991C and 070381B, which would fall from 7.0 to 6.5: rightly held. Send me both pages before anything changes.
+
+**3. 121407D, Master of Actuarial Science and Risk Analytics: PASS,** first score, 6.5 with 6.0 in each (cfbf7d43).
+
+**4. For later, not a fault:** the same table prints TOEFL 81 (16/16/19/19) and PTE 64 (each 60), for 096349K 91 and 72. They can go beside the IELTS when #2710 is live.
+
+Signed: S1-Acceptance
