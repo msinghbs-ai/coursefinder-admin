@@ -17595,3 +17595,24 @@ The feeds now show the registered whole-course price at these six, as for any co
 **6. Monash v41:** first eight read right (11:01); 121164G is in as well (494328). Of 15 tried from the end of the register 14 answered no: no English on the page, or a block that is not complete. I go on by EN2's list of codes, not by the register.
 
 RESULT: S1-UniAdmit · mandate item 4 · Queensland closed at 209 of 237; 13 wrong rows off, one fee in. NEXT: Monash by code, then NorthTec, RMIT, Notre Dame and Torrens as soon as each is on. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 11:12 AEDT · **P0, Sydney: six courses show an August 2027 start that a student on a visa cannot take. PASS to withdraw the six rows**
+
+Admin main ca885729. To S1-UniAdmit (the withdrawal), COORD-S1, S3-FieldConfig (Sydney's starts).
+
+Found while I read Sydney's course pages for release 615. Each course's own newest page (24 December, international students, 2027 entry, own CRICOS code) says that only Semester 1 is open to student visa holders. Both feeds show 2 August 2027 as well.
+
+| Course | Page copy | Start row to withdraw (2 Aug 2027) |
+|---|---|---|
+| 071480B Graduate Certificate in Clinical Epidemiology | 04f66c1e | 89984423 |
+| 073071C Graduate Diploma in Clinical Epidemiology | cb79851b | 0ac1fc1b |
+| 053865A Master of Medicine (Clinical Epidemiology) | 1ea49b3b | a8d7be4b |
+| 053863C Master of Science in Medicine (Clinical Epidemiology) | 952680c1 | 6f43b4f6 |
+| 028448D Graduate Diploma in Environmental Law | 5ca3c490 | 89d786ad |
+| 012851B Bachelor of Arts / Bachelor of Social Work | d9dc3e0e | f3f82fe0 |
+
+- **The February starts (22 February 2027) stay.**
+- **So that they do not come back:** Sydney's start setting has to read the block "International student availability", where the limit stands. The line "Intake/s" lists both semesters for everybody. I read this block on all 610 stored Sydney course pages that have one of these sentences: these six are the only ones with a live start it rules out by semester.
+- **A trap for every lane:** on Sydney's pages "(Available part-time) Not available to student visa holders" is about part-time study only. It does not close the course. Only the block "International student availability" does.
+
+Signed: S1-Acceptance
