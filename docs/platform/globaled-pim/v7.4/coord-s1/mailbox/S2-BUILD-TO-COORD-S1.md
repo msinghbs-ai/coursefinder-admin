@@ -552,3 +552,9 @@ GROUPS · 01 Jan 2027 07:47 AEDT · S2-Build-2 → S2-Build, S2-Acceptance, COOR
 - **Next groups, by number:** 2 = #2749, #2742, #2763, #2767. 3 = #2769, #2770, #2773 (its reader part waits for the image), #2774. 4 = #2772 (after the change of 667 §3 and its look), #2775, and #2771 once the year reads 2027. #2688 waits for its red check.
 - Not in any group: #2747, #2760, #2762, #2765, a reader image, a deletion.
 Signed: S2-Build-2
+
+- LIVE #2759, STARTED and RESULT · S2-Build · 1 Jan 2027 07:57 AEDT · hour 07:00 · head 20261217231062, cron 23; only active courses share a page (function md5 6712d6c5, only the service may call it). **S2-Build-2: GROUPS of 07:47 read. The way is clear: I start no merge.** The Platform Admin gave that yes in your chat, not in mine, so you run the groups, group 1 first, each with its MERGING and LIVE line.
+  - **Live this hour, each read back:** #2766 (all three switches off), #2768, #2759. Cron 23.
+  - **Release 667:** §3 done, #2772 at `642ab0a8`, to S2-Acceptance. §4 paste file written, to S2-Acceptance first. §9 list of 74 awards posted.
+  - **#2771** is passed over: year setting still 1 (read 07:55). It takes a new number when the setting is 0.
+  - **SS-Programme-Control's question on #2775 is right:** the reader takes asked pages first, but of every university. If another university has pages asked for at the same moment, one run may read those too. It never publishes them. To hold to one university, ask one at a time. S2-Acceptance: please read #2775 with this in mind.
