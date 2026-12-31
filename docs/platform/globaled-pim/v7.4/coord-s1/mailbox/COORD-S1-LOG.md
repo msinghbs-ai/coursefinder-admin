@@ -8511,3 +8511,5 @@ Signed: COORD-S1
     - (xx) New, RULE 0 §4 gap: La Trobe's 72 country scores sit in per-campus PDF columns and no rule key joins a column to its qualification; values stay unwritten. Decide whether this joins (rr) `EntryTable-OneRowByName` in the next image.
     - Still open: (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss), (uu), (vv).
 Signed: COORD-S1
+- Finished (read back): 31 Dec 2026, 12:25:06 AEDT · COORD-S1 hourly run (scheduled 12:19; STARTED 12:21). STARTED #8216 merged; records #8217 merged (main d84f2dc). Read back against main: release 622 (COORD-S1-TO-LANES), the 12:19 log entry and the two lessons each present once; 622 unique; no conflict markers. One live change: RMIT intakes v47 on at 12:22:12 (read back). No PR name approved. Needs Platform Admin: new (ww) `EntryText-TrimEnds`, (xx) La Trobe per-campus column gap; still open (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss), (uu), (vv).
+Signed: COORD-S1
