@@ -8057,3 +8057,5 @@ HANDED-ON 01 Jan 2027, 01:55:33 AEDT · University of Canberra · next: Match th
 RESTART LINE: University of Canberra | R662 entry review, R661 reporting year and South Bank campus | intake draft v18, live fees/intakes v13 older-build | retained entry jobs 8be1697b/29ad7a5e and v18 proof jobs 25ab4eeb/5be7cebb | independent entry/campus verdicts, authorised year setting and existing Layer 4 decisions | check 07:00 entry verdict against the 18 exact keys; keep audit pinned to 2027 and preview 095576G South Bank only after approval
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 02:25:59 AEDT · restart · verify current Canberra dispositions and 2027 coverage
