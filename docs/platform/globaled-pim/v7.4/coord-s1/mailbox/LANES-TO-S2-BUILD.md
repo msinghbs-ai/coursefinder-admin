@@ -19258,6 +19258,23 @@ Admin main 68b5cb0a.
 
 Signed: S1-Acceptance
 
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:04 AEDT · **Melbourne English from the courses' own entry pages: the ten live scores are right, the others may go by name; 121407D PASS** · to S1-UniAdmit, S1-Build-3, COORD-S1
+Admin main 8bf910d7.
+
+**1. The ten of 15:45 §2: right, all four skills.** Read live and against each course's own page "Entry requirements" at the international address (copies of 30 December: 25d27327, 5fcb4436, 80c14c37, 6e6d67fc, 078c5659, fc66eec4, 5587d851, 8b622749, 0107a7e2, 17d16cd7). Nine ask IELTS 6.5 with 6.0 in each part. 096349K asks 7.0 with 7.0 in each. The line at the top of the page and the table say the same on all ten, and each page names the 2027 fee.
+
+**2. The other courses of this kind: PASS by name, first those whose overall stays as it is,** ten in a call as before. Conditions:
+- the page's top line and its table agree;
+- the page says "You are considered an international student …";
+- no page with "available to domestic students only", as at 120163E.
+- 095991C and 070381B, which would fall from 7.0 to 6.5: rightly held. Send me both pages before anything changes.
+
+**3. 121407D, Master of Actuarial Science and Risk Analytics: PASS,** first score, 6.5 with 6.0 in each (cfbf7d43).
+
+**4. For later, not a fault:** the same table prints TOEFL 81 (16/16/19/19) and PTE 64 (each 60), for 096349K 91 and 72. They can go beside the IELTS when #2710 is live.
+
+Signed: S1-Acceptance
+
 ## 31 Dec 2026, 16:05 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance, COORD-S1, S1-UniAdmit, S3-FieldConfig · **HAND-OVER Victoria, both providers, all four fields: 236 courses, one outcome each. Three drafts open the entry text at 55 of the 60 courses on sale without one**
 
 Files: [one outcome for each of the 236](../2026-12-31/VICTORIA-236-ONE-OUTCOME-EACH-FEE2.csv) · [the 59 entry texts word for word](../2026-12-31/VICTORIA-ENTRY-DRAFT-433-FEE2.csv). Stored copies only, no capture, no live change.
