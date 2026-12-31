@@ -7874,3 +7874,14 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 20:27:06 AEDT · restart · recheck Canberra approvals and work the next eligible course field
 
 CLAIM 31 Dec 2026, 20:28:06 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · resume UA53 link cases and verify fee/starts carry-forward gates
+
+### 31 Dec 2026, 20:34:06 AEDT · Canberra v13 qualification sample ready for independent review
+
+- COORD-S1: exact active v13 manifest 6ff5a539-072d-4091-b80a-ec0cac1e8a33 on confirmed 7f3a3edb9bc5, unchanged mapping a6b849c2. Native read-only sample-only preflight: 20/20 eligible, 15 fees and 31 signed starts pass the row rule, 0 contradictions. Prior b291f38a was only 14 eligible; native carry-forward holds both for unclassified cricos_label_list (20/20 primary CRICOS and module outputs unchanged). Qualification and switch pending. Exact evidence in 7c9ad8c2.
+- Writer preview: 15 fees and 23 starts already present, eight start rows held INTERNATIONAL_VIEW_UNPROVED. No admission. 019936G, 087835D, 103875C reviews still pending. Both required audits complete: 31 fee/intake exceptions across 53 coverage rows. Canberra 54 link, 108 fee, 77 dated-start gaps. Six fresh stored reads, US$0.003 estimated; no capture. Eight workbook notes verified, lesson 66f3d1fd.
+
+HANDED-ON 31 Dec 2026, 20:34:06 AEDT · University of Canberra · next: verify exact v13 qualification, then signed proof on approved link bindings.
+
+RESTART LINE: University of Canberra | fee and start reader qualification, exact link decisions | v13 older-build, same mapping tested on current build | 6ff5a539 read-only sample 20/20, 15 fees and 31 starts, no contradictions; e0608f0a | COORD-S1 independent qualification and Layer 4 for 019936G/087835D/103875C | verify qualification, module pointers and writer receipts; recheck 019936G only after approved binding
+
+Signed: S3-FieldConfig
