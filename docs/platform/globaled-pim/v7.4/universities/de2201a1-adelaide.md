@@ -825,3 +825,44 @@ COORD 17:19 §3 and S1-Acceptance 17:05 §3 PASS KEEP 115820H. eff32708's own ti
 
 ## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
 Draft v27 (= v26), ready: 226 of 226 cases, job `9a084632`; four skills for 191 courses. Four research degrees left out: some disciplines need 7.0. 115999C refused. Record: `coord-s1/2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`.
+
+### 31 Dec 2026, 16:56:42 AEDT · S3-FieldConfig-EN · Adelaide current v29 / exact gaps · CLOSED with recorded blockers
+
+31 Dec 2026, 16:56:42 AEDT · EN Adelaide: active v29 current (7f3a3edb9bc5, qualification job 300c01a7 223/223, 221 positives/2 empty), 469/499 numeric scores, 30 gaps. S1-UniAdmit's 189/193 accepted IELTS skill corrections verified canonically: 189 exact overall + 4 skills and original approved copy, 4 held research degrees 116007G/116008F/116030H/116031G with discipline-dependent rule. 12 retained IELTS overalls still have no components: 115633M, 115677K, 115686J, 116006H, 116007G, 116008F, 116009E, 116010A, 116011M, 116029A, 116030H, 116031G; no inference. All 30 exact keys: NO_BOUND_PAGE (22) 115767H, 115768G, 115770B, 115771A, 115772M, 115773K, 115774J, 115775H, 115776G, 115777F, 115778E, 115779D, 115782J, 115783H, 115784G, 115890E, 115891D, 115970E, 115971D, 115996F, 119189E, 121311A; NO_ENGLISH_ON_PAGE (2, known domestic/internal transfer views) 115769F, 117889D; SHARED_PAGE (4, MPhil other-code) 115975M, 115977J, 115995G, 116001B; IDENTITY_NOT_THIS_COURSE (2) 115999C, 117881A. Four exchange/study abroad codes 115890E/115891D/115970E/115971D are included in the 22, have v29 exact-title rule and central 45b67147, but native explicit-page proof = COMPANION_NOT_PROVED for all four: duplicate active titles and common programme page cannot pass own-course companion gate. COORD/S1-Build-2: existing companion/title-scope rule requires safe programme-level applicability decision; UniFinder owns missing own links. 17 unpublished from EN2 survey, 121311A not named by exchange policy. No new captures, reads, admission, activation or field gain by EN lane; no repeat of independent acceptance. Historical sheet counts unchanged.
+
+Independent list `coord-s1/acceptance/LA-TROBE-ADELAIDE-SKILLS-PASS.csv`: 189/193 exact five numbers and evidence prefix match; S1-UniAdmit 10:47/13:04 and release 620. No new consumer reads this lane (acceptance and UniAdmit previously reported paired feeds). v29 includes explicit exchange selector; companion basis routine requires the exact sole course name and course-code corroboration, or a unique title. Current 4/4 gate refusals on the central source; older signed text a8c66989 and companion table 5c2e8b8a, no current proof bypass. Four higher-discipline research held; 115633M GEAP, 115677K/115686J excluded by international view, other retained research components held on exact applicability. 15/15 bounded cell metadata checks match after note-only write F17/H5; no visible style/value layout changes or render.
+
+| CRICOS | Course UUID | Current native reason | Selected evidence |
+|---|---|---|---|
+| 115767H | 225df9bd-52c4-484a-ad6a-9da119e47c94 | NO_BOUND_PAGE | none |
+| 115768G | 43b8d3ff-46b2-4532-8c7c-714550972292 | NO_BOUND_PAGE | none |
+| 115769F | 852ddab0-8936-442a-abbc-4ce5c367ad16 | NO_ENGLISH_ON_PAGE | 3cee0171-1672-492c-82b7-b7567ed33b48 |
+| 115770B | a46a27e9-3b03-41f9-b17b-d34c42bdd79f | NO_BOUND_PAGE | none |
+| 115771A | 5a4d84ae-20b6-45ca-ac4b-f7b2ae62c074 | NO_BOUND_PAGE | none |
+| 115772M | e2f44363-babd-4a15-ab58-74fbc6b5bd49 | NO_BOUND_PAGE | none |
+| 115773K | 5fa93923-d8bd-413f-b852-0e7bca2bf80d | NO_BOUND_PAGE | none |
+| 115774J | 7313d301-840f-4613-bbf6-c234f0c915c6 | NO_BOUND_PAGE | none |
+| 115775H | cbd1fcaf-d2df-40ce-9a06-719424ce188e | NO_BOUND_PAGE | none |
+| 115776G | 1be1adef-349b-40c4-856c-92a1b29b683b | NO_BOUND_PAGE | none |
+| 115777F | af804f02-44b5-4341-a4b7-83ace43ce19c | NO_BOUND_PAGE | none |
+| 115778E | f84ff3dd-8d7d-4f31-b3cb-591b48bf59cb | NO_BOUND_PAGE | none |
+| 115779D | a21e06a8-69ed-4476-833c-c0ef44a23a17 | NO_BOUND_PAGE | none |
+| 115782J | 2aaf007f-5a95-4ae7-b701-48791e873796 | NO_BOUND_PAGE | none |
+| 115783H | 6aa6aa98-ac14-4ecf-a3c0-1643c6ae92a1 | NO_BOUND_PAGE | none |
+| 115784G | 11730a0c-c5cf-491b-b7c0-7ad2cc16eb57 | NO_BOUND_PAGE | none |
+| 115890E | bf16689d-74d1-49de-8f10-46db52aacb9d | NO_BOUND_PAGE | none |
+| 115891D | e98b53d5-33e3-492e-bf72-37d527953505 | NO_BOUND_PAGE | none |
+| 115970E | a10f7405-739c-4ac5-a3b1-e029311df916 | NO_BOUND_PAGE | none |
+| 115971D | f9ea617a-3a94-4c84-957d-412513ae1d74 | NO_BOUND_PAGE | none |
+| 115975M | 76abd5a4-f2e6-48e0-a4e4-ada593cf0565 | SHARED_PAGE | b5a65d45-23ad-48fa-9248-5a454e06ca69 |
+| 115977J | 178408cd-cf9a-4db7-983f-8640ec15faeb | SHARED_PAGE | b5a65d45-23ad-48fa-9248-5a454e06ca69 |
+| 115995G | 7628389b-d36e-4367-81fe-37878faf2aff | SHARED_PAGE | b5a65d45-23ad-48fa-9248-5a454e06ca69 |
+| 115996F | 49278685-3ba5-4ad1-a1eb-69fde3495e12 | NO_BOUND_PAGE | none |
+| 115999C | 2d623884-ba22-4f60-8504-185c245f57e0 | IDENTITY_NOT_THIS_COURSE | 3a1ba016-f8c9-491a-af60-9ab8cec77eab |
+| 116001B | 47add005-2bd3-47cd-a126-b4b3d5c7f629 | SHARED_PAGE | b5a65d45-23ad-48fa-9248-5a454e06ca69 |
+| 117881A | 5150682d-08ac-40d4-8753-541f25dfc445 | IDENTITY_NOT_THIS_COURSE | 1ac51b8c-9f7c-41ac-92b3-40ac0eea215f |
+| 117889D | 22c2b0c1-742e-493f-8b47-dbb9ab0b8c19 | NO_ENGLISH_ON_PAGE | 90cc5eb2-15f2-4fc7-9091-081d5986b76f |
+| 119189E | e1522f16-9775-4377-b7aa-d9c10adb1b52 | NO_BOUND_PAGE | none |
+| 121311A | 602291ae-b103-45ea-bbc5-7fae8c2512db | NO_BOUND_PAGE | none |
+
+LESSON: 31 Dec 2026, 16:56:42 AEDT · Adelaide English — qualification ACTIVE v29/300c01a7 is distinct from admission: 189/193 named accepted skill corrections verified canonically and 4 research conditions held. A common exchange eligibility page with exact-title mapping still hits COMPANION_NOT_PROVED (45b67147; own heading not unique, four duplicate-title registrations). Do not force binding or fan out on title similarity. Preserve 30 numeric gaps and 12 component-only omissions, route four scoped programme cases to independent companion applicability decision.
