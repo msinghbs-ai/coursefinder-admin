@@ -5992,3 +5992,5 @@ LESSON: Registered database rule and new DB function are not signed image proof;
 Finished: 01 Jan 2027, 09:03:36 AEDT
 
 STARTED 01 Jan 2027, 09:47:55 AEDT · restart · English-only live mandates, retained university checkpoint, current proof/coverage and next eligible English configuration.
+
+CLAIM 01 Jan 2027, 09:50:02 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · retained S3-FieldConfig-EN; R671 groups 3/4 DB live; exact native whole-cell operation preflight, no year-bound execution.
