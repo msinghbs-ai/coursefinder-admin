@@ -7721,3 +7721,9 @@ UPDATE · 31 Dec 2026, 16:30:52 AEDT · La Trobe claim superseded by the Platfor
 - Victoria item (ii): 071137F separate held registration 00124k_2027_14dcdd30724a saved against signed source 9c3003d7, A$19,500 per semester in 2027. 118572F remains separate. Drafts 155/156, native schedule test and independent review before any activation or write.
 - La Trobe item (iv): 445 qualified, switch still depends on 037928B, currently LAYER4_PENDING. AE3 holds the first ten real-page reads (16:22 Platform Admin direction and 16:26 READY); if its scope is split after switch, use the reviewed sample before the remaining 35. No duplicate save or early read.
 - Canberra R638 §8 and exact source outcomes recorded in university record d5c4a422 and Canberra 2027 L135:L316. Keep 18 general entry clauses held.
+
+### 31 Dec 2026, 16:41:30 AEDT · TESTED HOLD · Flinders R640 §6(i)
+
+31 Dec 2026, 16:41:30 AEDT · R640 §6(i) · Flinders saved v55 test 1a8ff046-3e95-4a3d-ac59-4410e22e1610 on confirmed 7f3a3edb9bc5: 16/16 fresh, zero failed. The exact 121362A own bound copy 85a7505e returns A$23,800, 2027, printed year period and international. Native cases pass 9/15 (8 positives and one required-empty). Five diagnostic negatives are cross-scope; 121227H on 828eea1f emits A$46,400 where v51's negative expects empty, and identical extraction already occurs under v54 qualification job 68be18db. Keep v55 held for scope/negative disposition; fee v54 and starts v62 still active. No admission or capture.
+
+COORD-S1 / S1-Acceptance: review the exact native failure and decide the governing 121227H disposition before any activation. Keep 121753H out: its alternate 5c34c2e2 emits the same figure but the protected identity is only 121362A. No fee cases cancelled and no threshold changed.
