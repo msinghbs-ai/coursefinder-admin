@@ -1157,3 +1157,62 @@ Draft v52: `page_view.window_chars` 10000. The marker stands 5,608 to 8,584 char
 Lesson: 31 Dec 2026, 14:09:46 AEDT · Sydney academic entry: 41 older pilot-au5 evidence bindings returned NOT_PUBLIC_STORED_EVIDENCE despite 41 newer exact same-address official layer2 copies. Current signed read 5d36e31a-b585-4a21-b640-a249ecaa954a proved identity/audience for 41/41 and guarded bind events 495992, 495994–496033 all succeeded. After bind, entry-clause proof still requires its own signed operation (39/41 NO_SIGNED_READING; two IDENTITY_NOT_THIS_COURSE). Next time find retained public copies before recapture; bind only with current applicable marker, then request the exact signed entry-clause operation and independent acceptance, not another generic page-text read or canonical write.
 
 - 31 Dec 2026, 14:11:49 AEDT · additional 29/29 NO_ENTRY_CLAUSE signed page-text inspection: 28 exact undergrad pages show the generic recognised-qualification/required-score dropdown, default ATAR, and country equivalencies. All 28 already have active India matrix rows by exact course ID; all have 0 Nepal rows; do not turn their printed default ATAR into international country scores. 083646G is different: printed named Master award + average mark + professional registration/experience, six lines; C6 active kind markers bachelor/secondary education qualification/degree do not match that exact wording. Narrow kind marker lead requiring comparative test (no draft/switch yet). 036741K skip line suppresses intended honours subject-area conditions; 074120B and 079216J contain heading inside block, mixed domestic and international admissions guide/test details; do not simply truncate on the heading. Evidence/code/qualification section/India and Nepal matrix counts recorded in coord-s1/2026-12-31/S3-AE-SYDNEY-NO-CLAUSE-29.csv. No canonical write; 81 on-sale gaps unchanged.
+
+## 31 Dec 2026, 14:46:49 AEDT · S3-FieldConfig-EN · R627 post-binding native exact proof sweep
+31 Dec 2026, 14:46:49 AEDT · EN Sydney R627 v54 active: 590/639 numeric, 49 gaps exact; 298 on sale, 212 all four complete before/after, 16 EN missing. Native ROW_VERIFIED 8 (036741K,055691B,083633B,090781J,103482J,103483H,103485F,108335B), pending named independent acceptance/admission; 090781J AE new public binding job 5d36e31a (formerly wrong audience); other seven signed 57c688ca. 4 official binding missing, 28 no bound, 4 audience, 3 no score on current page, 2 identity. 0 gain, no new capture/switch. COORD/S1-Acceptance/S1-UniAdmit 8; UniFinder exact source/binding or old registration scope; no central general score.
+
+Handoff exact SHA/components outbox 0ebda80b / LANES 7e5dfc04; prior withdrawal/approval and exact-value gate must stand; do not repeat valid admission. Four bind cases 020155D,083646G,093857C,108334C have known exact stored values but official binding missing; UniFinder owns. 28 no bound and 4 audience not offered already classed under EN2 policy v53/own registration (no setting activation); 3 NO_ENGLISH_ON_PAGE not statement of universal absence; exact alternate/previous source rules. 105222B and 105223A new public bindings still fail identity; direct handover to AE/UniFinder, no transfer. All 49 native exact first gate table:
+
+| Code | sale | evidence | job | reason |
+|---|---|---|---|---|
+| 006430G | yes | a33e8280-243e-4a29-8599-9885742b8b6b | 57c688ca-f2ee-407f-b0e3-5136c363e30a | NO_ENGLISH_ON_PAGE |
+| 007446B | yes | 72b20866-0a9d-4150-8fa1-4dbc348e3af2 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | NO_ENGLISH_ON_PAGE |
+| 020155D | yes | efe36b56-e5d6-402c-92fd-ecc04b63924f | 57c688ca-f2ee-407f-b0e3-5136c363e30a | OFFICIAL_COURSE_BINDING_MISSING |
+| 036741K | yes | 87b68a8c-d060-43e6-a87d-2851bb6f1d45 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | ROW_VERIFIED |
+| 055691B | yes | 6c6adf39-213d-476e-a328-9495b9719f5b | 57c688ca-f2ee-407f-b0e3-5136c363e30a | ROW_VERIFIED |
+| 083633B | yes | 861bfd0c-2c79-493c-a66c-ee2fc4231295 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | ROW_VERIFIED |
+| 083646G | yes | 6288fa54-3a0d-473c-abeb-c6f1f722a3be | 57c688ca-f2ee-407f-b0e3-5136c363e30a | OFFICIAL_COURSE_BINDING_MISSING |
+| 090781J | yes | 9ed2e3ba-27de-4856-901d-8b531ecff45b | 5d36e31a-b585-4a21-b640-a249ecaa954a | ROW_VERIFIED |
+| 093857C | yes | 84ec20ea-b04b-4797-b563-f11f5cd697ce | 57c688ca-f2ee-407f-b0e3-5136c363e30a | OFFICIAL_COURSE_BINDING_MISSING |
+| 103482J | yes | 06cd71c8-7349-4267-a64a-8328d08aa7a1 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | ROW_VERIFIED |
+| 103483H | yes | 96401587-e0da-4684-99ce-8732514bc184 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | ROW_VERIFIED |
+| 103485F | yes | 45ceec6f-be3d-4ced-b865-cbe231840a91 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | ROW_VERIFIED |
+| 105222B | yes | cd917752-4fd7-4b86-872b-85d8ccdc8130 | none | IDENTITY_NOT_THIS_COURSE |
+| 105223A | yes | f66d6b01-19ff-4968-a451-4b1ddb84f0e7 | none | IDENTITY_NOT_THIS_COURSE |
+| 108334C | yes | 13036b3b-0aa4-429a-a3e1-0154e8a29be6 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | OFFICIAL_COURSE_BINDING_MISSING |
+| 108335B | yes | 542c1e86-9e12-446b-94c4-71cca03bd0ff | 57c688ca-f2ee-407f-b0e3-5136c363e30a | ROW_VERIFIED |
+| 000708G | no | none | none | NO_BOUND_PAGE |
+| 002460M | no | none | none | NO_BOUND_PAGE |
+| 008426J | no | bc71389e-96e6-45b2-9676-b7ced5abcd91 | none | AUDIENCE_NOT_OFFERED |
+| 019182M | no | 4bd7c5e7-ed37-40cf-8ff0-36ad05d3227b | none | AUDIENCE_NOT_OFFERED |
+| 022310D | no | none | none | NO_BOUND_PAGE |
+| 023939C | no | 7b4c0e21-a41f-4972-b76e-ede682b74bc1 | none | AUDIENCE_NOT_OFFERED |
+| 034606M | no | none | none | NO_BOUND_PAGE |
+| 034607K | no | none | none | NO_BOUND_PAGE |
+| 034616J | no | none | none | NO_BOUND_PAGE |
+| 036126M | no | none | none | NO_BOUND_PAGE |
+| 052752G | no | none | none | NO_BOUND_PAGE |
+| 052753F | no | none | none | NO_BOUND_PAGE |
+| 052754E | no | none | none | NO_BOUND_PAGE |
+| 052873J | no | none | none | NO_BOUND_PAGE |
+| 052874G | no | none | none | NO_BOUND_PAGE |
+| 052875G | no | none | none | NO_BOUND_PAGE |
+| 053402K | no | none | none | NO_BOUND_PAGE |
+| 053403J | no | none | none | NO_BOUND_PAGE |
+| 053404G | no | none | none | NO_BOUND_PAGE |
+| 053405G | no | none | none | NO_BOUND_PAGE |
+| 053656K | no | none | none | NO_BOUND_PAGE |
+| 053657J | no | none | none | NO_BOUND_PAGE |
+| 053661B | no | none | none | NO_BOUND_PAGE |
+| 053662A | no | none | none | NO_BOUND_PAGE |
+| 074185G | no | e2a04d6f-c6c6-4104-a11e-2f351200bb72 | none | AUDIENCE_NOT_OFFERED |
+| 079217G | no | none | none | NO_BOUND_PAGE |
+| 082918G | no | none | none | NO_BOUND_PAGE |
+| 085342G | no | none | none | NO_BOUND_PAGE |
+| 086045J | no | 9cd5ce90-260b-4dea-8c72-954dc5601c79 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | NO_ENGLISH_ON_PAGE |
+| 088554E | no | none | none | NO_BOUND_PAGE |
+| 088555D | no | none | none | NO_BOUND_PAGE |
+| 089556F | no | none | none | NO_BOUND_PAGE |
+| 097036G | no | none | none | NO_BOUND_PAGE |
+
+No capture, AI, new paid reader, canonical write or qualification.
