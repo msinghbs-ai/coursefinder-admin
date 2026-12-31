@@ -548,3 +548,95 @@ Two of three held fee samples read right on new copies under version 15 (7a5673b
 
 ### 31 Dec 2026, 10:44 AEDT · Fees (S1-FieldConfig-FEE2)
 Two fee samples passed on their new copies at 10:42; 1b89becc is retired; no fee hold is left.
+
+
+### 31 Dec 2026, 12:03:35 AEDT · S3-FieldConfig-AE · AE3's 79 country-score keys (69 widget only, 10 partial conditions)
+Fresh restart: 275 active, 160 broad covered, 115 broad gaps. 79 own-code country keys (AE3 10:16:57, 69+10), all active/open/bound, 79/79 same selected evidence and SHA as prior 82-key crosswalk, no active entry rows and no named-country rows. Other three wrong-code rows are outside this cohort, retain their separate holds. No country-selected/raw alternate candidates; three November text/plain derivatives 113694C f9049175, 113695B 62309780, 113698K f2e6d07c are not new raw 2027 offers. No reason to replay same selected hash. Active wording rules 2637–2639 are not country scores; academic_entry module pointer absent.
+
+**New permitted alternative source check:** university's stored official study guides landing https://www.griffith.edu.au/study/guides, evidence 145da72e-18a3-44e3-91b7-9ac7ceab354a, SHA bbe4a37e6ba66f2b7228f3fbb19e69fd294d120c9af318a77ad6764393636738 (captured by another lane 31 Dec 08:20 AEDT); existing signed page_text_v1 job 7691b4c6-99db-4a08-8c42-22b2a7e62e2c / build 7f3a3edb9bc5, ok, exact SHA, 13,125 chars. Text: request study guide delivered to inbox, country of residence selector (India and Nepal are only residence options), years 2026–2030 are form options, International Student Guide item but no guide content, threshold, exact course or edition proof. No request form submission, no personal data; no retry of course security challenge. This is new observed source-specific reason, not university-wide absence. Historical 2026 guide and scholarship conversion remain out of scope.
+
+India 79: no selected specific qualification and grade; Nepal 79: no selected specific qualification/grade, do not borrow India; Global 79: no selected qualification/system score, preserve own-course conditions and ten partial portfolio/test/pathway cases; not entire eligibility. All 237 reasoned scope rows linked below (IN/NP/global in order), old signed C6 fields/text held; no candidate from landing form. Acquisition owner COORD/S1-UniFinder-Pages to obtain allowed rendered country-selected copy or actual current official guide, exact CRICOS/year/audience, then typed proof and independent Gate C. Do not bypass site challenge or send personal details. #2731 remains separate wording/second-condition owner.
+
+| CRICOS | entry register IN/NP/global rows | unchanged evidence | existing separate lead | later historic text |
+|---|---|---|---|---|
+| 002535G | 727/728/729 | 3176ba0a | — | — |
+| 003423G | 730/731/732 | 038af81c | — | — |
+| 0100239 | 739/740/741 | 40cd21c3 | — | — |
+| 0100241 | 745/746/747 | f5e1e5c6 | — | — |
+| 017585G | 784/785/786 | a9648467 | — | — |
+| 017687B | 787/788/789 | 3310fbc1 | — | — |
+| 019503K | 790/791/792 | ad2a4fd4 | — | — |
+| 033967E | 799/800/801 | 25d1e40e | — | — |
+| 038910D | 1231/1232/1233 | 4e6cb533 | — | — |
+| 058545K | 1234/1235/1236 | 4cf4798f | — | — |
+| 060396M | 1240/1241/1242 | ac784cb6 | — | — |
+| 061466E | 820/821/822 | 0de7e6f6 | — | — |
+| 061467D | 1180/1181/1182 | eed9a111 | — | — |
+| 062204G | 826/827/828 | c48587cf | — | — |
+| 075028A | 838/839/840 | 0994d2d2 | — | — |
+| 080403G | 847/848/849 | 8f32f289 | — | — |
+| 081353D | 1249/1250/1251 | 0576a62c | — | — |
+| 081356A | 859/860/861 | d8fc945f | — | — |
+| 083431A | 880/881/882 | c12627bd | — | — |
+| 084288F | 889/890/891 | 1614d101 | — | — |
+| 086147C | 901/902/903 | f77368bb | — | — |
+| 086236B | 904/905/906 | f6369d3d | — | — |
+| 090583D | 922/923/924 | 28bb0a97 | — | — |
+| 090884B | 928/929/930 | 5fd6ed87 | — | — |
+| 091200E | 1186/1187/1188 | d62342d6 | — | — |
+| 091201D | 934/935/936 | 160119d3 | — | — |
+| 091203B | 940/941/942 | 7e8485d6 | — | — |
+| 091248M | 1261/1262/1263 | 8f07c192 | — | — |
+| 091249K | 946/947/948 | 4128dbbb | — | — |
+| 094397G | 967/968/969 | 0d27d2e5 | — | — |
+| 094398F | 970/971/972 | a762e1c6 | — | — |
+| 094399E | 1264/1265/1266 | b7eb64b2 | — | — |
+| 094400F | 976/977/978 | 782334f6 | — | — |
+| 094981B | 982/983/984 | 65de405c | — | — |
+| 097100E | 1006/1007/1008 | 4a07ba2c | — | — |
+| 097101D | 1009/1010/1011 | e1654ab6 | — | — |
+| 098031E | 1270/1271/1272 | 53222ba0 | — | — |
+| 099120G | 1276/1277/1278 | d94e9b4d | — | — |
+| 104732K | 1036/1037/1038 | 3ec6c022 | — | — |
+| 104733J | 1039/1040/1041 | f7fd042a | — | — |
+| 106761M | 1045/1046/1047 | 62c3080d | — | — |
+| 107880G | 1195/1196/1197 | b699a14d | — | — |
+| 107882E | 1279/1280/1281 | 01a9bf24 | — | — |
+| 111956B | 1060/1061/1062 | ffd5cc5e | — | — |
+| 111958M | 1063/1064/1065 | a0ee225f | — | — |
+| 111961E | 1066/1067/1068 | daa5abbe | — | — |
+| 113694C | 1069/1070/1071 | cf4e05f9 | — | f9049175 |
+| 113695B | 1072/1073/1074 | 59c42a36 | — | 62309780 |
+| 113696A | 1075/1076/1077 | 31798027 | — | — |
+| 113697M | 1282/1283/1284 | 8bc1ee03 | — | — |
+| 113698K | 1081/1082/1083 | 21f4cb63 | — | f2e6d07c |
+| 113699J | 1285/1286/1287 | 5b1a0d73 | — | — |
+| 115625M | 1102/1103/1104 | bbf549dc | — | — |
+| 115626K | 1204/1205/1206 | 13d5e218 | — | — |
+| 115629G | 1108/1109/1110 | 2106fed4 | — | — |
+| 115630C | 1111/1112/1113 | f67826a9 | — | — |
+| 116320J | 1114/1115/1116 | 38941b62 | — | — |
+| 116321H | 1117/1118/1119 | 7d9bf84e | — | — |
+| 116322G | 1207/1208/1209 | 93e92c40 | — | — |
+| 116388M | 1291/1292/1293 | e6088c51 | — | — |
+| 116390F | 1294/1295/1296 | 2250f1e9 | — | — |
+| 116676C | 1300/1301/1302 | d3f8d684 | — | — |
+| 116977A | 1210/1211/1212 | e9087204 | — | — |
+| 116978M | 1213/1214/1215 | b0287877 | — | — |
+| 117015K | 1144/1145/1146 | 58e21363 | — | — |
+| 117115F | 1303/1304/1305 | 89c7e128 | — | — |
+| 118887J | 1156/1157/1158 | d954a30d | — | — |
+| 121196K | 1306/1307/1308 | ee2a6472 | — | — |
+| 121350E | 1174/1175/1176 | bd5f0a9f | — | — |
+| 0100240 | 742/743/744 | 5089f54f | — | — |
+| 011449J | 778/779/780 | c8561ac6 | — | — |
+| 085494C | 898/899/900 | b59b1552 | — | — |
+| 092428K | 952/953/954 | 54dcdf2b | — | — |
+| 094385M | 958/959/960 | 30448c34 | — | — |
+| 094388G | 961/962/963 | 95b67f01 | — | — |
+| 116976B | 1135/1136/1137 | fd5a7912 | — | — |
+| 120232H | 1159/1160/1161 | 4cc052d7 | — | — |
+| 120233G | 1216/1217/1218 | db17abee | — | — |
+| 120234F | 1165/1166/1167 | 5ecb9b2d | — | — |
+
+Google Sheet Griffith entry 2027 G6 and 237 exact J notes verified 238/238, 5,169 existing values compared, 0 changes; note-only. No new reader jobs (reused existing signed result), new capture/AI credits, draft, activation or Admit now gain. Keep 79×3 holds with owner; reopen if new permitted source/reader route is available.
