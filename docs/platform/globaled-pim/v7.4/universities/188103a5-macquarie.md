@@ -1189,3 +1189,6 @@ Current signed job is a prior lane's stored-page run, not a new test. Exact read
 
 ### 31 Dec 2026, 11:14 AEDT · English (S1-FieldConfig-EN2)
 Draft v32 (v31 plus `rules.english`): 117 courses get four skills and 075265K can be filled once #2742 is live. 122 cases saved; do not qualify before. Record: `coord-s1/2026-12-31/EN2-TEACHING-8-EDITH-COWAN-MACQUARIE.md`.
+
+### 31 Dec 2026, 15:50 AEDT · All four fields (S1-FieldConfig-AE2, release 634)
+305 active, 141 on sale, 60 complete (7 of them only by a side note). Draft 430 (international selection rank, 51 courses) and 432 (second conditions) wait for S1-Acceptance; 16 double degrees wait for a reader change; 8 courses have only a closed 2027 start. List: `coord-s1/2026-12-31/AE2-MACQUARIE-305-OUTCOMES.csv`.
