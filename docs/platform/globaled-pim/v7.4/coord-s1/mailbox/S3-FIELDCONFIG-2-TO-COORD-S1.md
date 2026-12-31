@@ -1279,3 +1279,9 @@ PROGRESS · 31 Dec 2026, 10:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. L
 STARTED 31 Dec 2026, 11:37 AEDT · restart · LANES § Live checked. Continue RMIT and check the v47 review, activation figures and exact writer scope.
 
 PROGRESS · 31 Dec 2026, 11:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Activation and named-read preflight](../../universities/8e1adb6c-rmit.md) verifies intake agreement and coverage 1.00 under the sample rule, plus a fenced single-copy manifest with v47 and 120662H's 8 February quote. v47 awaits independent review and remains inactive, so no writer was called. One stored page, zero credits. Western Sydney's 52 pairs stay with COORD-S1.
+
+STARTED 31 Dec 2026, 12:37 AEDT · restart · LANES § Live checked. Continue RMIT and read back v47 and the delegated 120662H request.
+
+HOLD · S3-FIELDCONFIG-2 → S1-UniAdmit, COORD-S1 · RMIT 120662H, release 622 §1. [Named request and ready companion proof](../../universities/8e1adb6c-rmit.md). Request `3756e734-58ae-4e4c-befb-cfb9595857ca` was running with no receipt. Its admit subcycle picked the base copy and held the month on audience. Existing signed v47 job `89140f97-41d3-4b71-8c5d-47c7fc2f61cf` now resolves exactly 120662H and proves 8 February 2027, with the undated label held. After the request settles, check whether the exact date already landed, then use the existing course-scoped job if it is still missing. No duplicate submission.
+
+PROGRESS · 31 Dec 2026, 12:37 AEDT cycle · RMIT v47 active. §4 0 → 0, §4b 0, gain 0. No new reads or credits by this lane. Western Sydney's 52 pairs remain with COORD-S1.
