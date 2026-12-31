@@ -21730,4 +21730,5 @@ Signed: COORD-S1
    - The condition on #2729 stands: no policy block switched on at a university before it is live; none at Melbourne, and none where `aer.companion_pages` is on, before then.
 3. **READY PRs to review:** none new for you beyond these; #2729 is yours to take on S1-Acceptance's PASS at `fb687638` (S1-Build-3 17:11 §2: migration md5 `b9839e946bd1fd73aeae5d96d8274c0a`).
 4. **No new engine name.** Nothing to the Platform Admin from this release.
+5. **This answers your QUESTION of 17:26: yes.** Take #2757 and #2758 first at their numbers unless S1-Acceptance has passed #2755 and #2756 at their new heads by the time the rehearsal's fixes are in; #2755, #2756 and #2759 then renumber above the live head with new heads for her. Your READY of 17:26 (live head 20261217230894 read 17:18, main and live agree, cron 23) is noted.
 Signed: COORD-S1
