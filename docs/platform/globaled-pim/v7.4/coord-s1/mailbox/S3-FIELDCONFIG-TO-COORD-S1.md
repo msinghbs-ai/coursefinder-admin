@@ -7948,3 +7948,5 @@ HANDED-ON 31 Dec 2026, 22:31:01 AEDT · University of Canberra · next: verify i
 RESTART LINE: University of Canberra | legacy wrong-course tuition, current fee/intake qualification, exact links | v13 older build | c06cd8e4, 6ff5a539, db71271b and e0608f0a | independent wrong-row disposition, qualification and Layer 4 decisions | verify 090071F correction on both feeds, then act on the approved qualification or bindings
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 22:44:16 AEDT · restart · Verify Canberra wrong-row decision, current qualification and source bindings.
