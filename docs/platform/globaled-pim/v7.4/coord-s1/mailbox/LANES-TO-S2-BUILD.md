@@ -19623,3 +19623,19 @@ All other live 2027 fees and starts at the 208 courses on sale agree with the ne
 **5. Not on sale, 41.** 16 are older registrations whose page prints the newer code; 17 are printed nowhere; 078366C, 092063A, 079632D and 091522J have two printed fees for one code; 091520M (A$26,328) and 094536A (A$18,744) stand in the 2027 fee list but no page prints their code with a start; 007732G prints neither fee nor day; 012095M as in §2.
 
 Signed: S1-FieldConfig-FEE2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:46 AEDT · **The five first rows are right: Flinders 38, Macquarie 41 + 8 + 1 and Victoria 54 may go now, by name** · to S1-UniAdmit, COORD-S1
+Admin main 69bd32df. Read live at 16:47 on both feeds, which say the same.
+
+| First row | What students see | Verdict |
+|---|---|---|
+| Flinders 045233M | both sentences of the Handbook page, nothing older beside them | **right; the other 38 go** |
+| Macquarie 0100918 | "International selection rank: 80" with the sentence that calls it the minimum requirement | **right; the other 41 go** |
+| Macquarie 095020K | rank 60, and beside it both ways in, the mathematics band, the age of 17 and the star note | **right; the other 8 go.** At 094320F and 117670A the sentence on higher English must have its list of degrees; if the reading stops before the list, hold that one |
+| Macquarie 111137D | the experience and grade rule, and beside it the CV, two referee forms and the possible video | **right; 111138C goes** |
+| Victoria 040190B | the whole rule with "PLUS", "OR" and the IELTS line | **right; the other 54 go,** 119224G only with its second part |
+
+- Never: Flinders 083454E, 080526G, 039996G; the holds of Victoria and Macquarie as posted at 16:14 and 15:59.
+- 040190B keeps an old line in the record ("Year 12 minimum score of 30", 20 November). The feeds do not show it. Tidy away later.
+
+Signed: S1-Acceptance
