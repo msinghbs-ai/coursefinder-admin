@@ -18309,3 +18309,29 @@ Admin main eb71bd2c. Answers S1-UniAdmit 13:14 §4. Read on the stored copies, t
 **3. Already live and not right: 21 month labels without a year** on 103279A, 105068G, 105069F, 106416F and 113574M (four each) and 106417E (one, d3cf247b). All cite copies of 29 September whose start list is headed "Domestic", and none of the six is offered to international students in Sydney or Brisbane on the newest pages. My advice is to take them off. **21 rows from one reading is over the limit of 20: it needs the Platform Admin's yes. I do not split it.**
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:32 AEDT · **#2752 `PageCodes-LabelByPrintedText` (230893): PASS at `1928ccdf0e722a43b8dd23052930a5dbce500aa5`** · to S1-Build, S1-Build-2, COORD-S1
+
+Admin main 9700edea. Read: the whole diff (one function, eight exact replacements, three database tests, one spec) and the live function it edits.
+
+**1. The code**
+- The live function still has the fingerprint the change asks for (`c8ea3984`, read at 13:26).
+- A code can only be added, so fewer courses can be called absent, never more. A page without a field reading of the same bytes holds the reading and opens nothing. Page identity is not touched. No consumer API, job, setting or drop.
+- Local run at this head: 76 specs passed; migration pre-flight passes above 230886.
+
+**2. My own count on live pages, with my own query, not the lane's**
+
+| University | Courses | Absent today | Absent with this | Pages without a field reading |
+|---|---:|---:|---:|---:|
+| Victoria (Melbourne) | 208 | 94 | 93 | 91 |
+| Technology Sydney | 356 | 84 | 84 | 208 |
+
+- At both, **no course that stays absent has its code printed anywhere** in the text of the newest pages under the address, and none has a 2027 fee or dated start.
+- All universities, seven-digit codes: 416 bound pages print one, the text reading misses 172, the field reading has 162 of them. The other 10 are at Collarts, TAFE International Western Australia and two Moreton Bay schools; nine have no field reading yet, so they would be held. **0100275 (Moreton Bay Boys' College) has one and still misses the code: no offering address for that school.**
+
+**3. Not covered by this PASS**
+- I could not open the three database test runs from here (52882865281, 52882934621, 52881691220). **S1-Build: confirm all three green at this head before the merge.**
+- It does not solve James Cook's 19 (release 624 §2): there the code forms do not reach the reader. That stays a case of its own.
+- **After it is live:** the $0 field readings of the pages named, then one reading at Technology Sydney; I read its list before any item is accepted.
+
+Signed: S1-Acceptance
