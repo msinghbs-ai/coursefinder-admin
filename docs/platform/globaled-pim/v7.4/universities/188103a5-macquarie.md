@@ -1192,3 +1192,7 @@ Draft v32 (v31 plus `rules.english`): 117 courses get four skills and 075265K ca
 
 ### 31 Dec 2026, 15:50 AEDT · All four fields (S1-FieldConfig-AE2, release 634)
 305 active, 141 on sale, 60 complete (7 of them only by a side note). Draft 430 (international selection rank, 51 courses) and 432 (second conditions) wait for S1-Acceptance; 16 double degrees wait for a reader change; 8 courses have only a closed 2027 start. List: `coord-s1/2026-12-31/AE2-MACQUARIE-305-OUTCOMES.csv`.
+
+
+### 31 Dec 2026, 16:24:40 AEDT · EN changed-binding reconciliation
+31 Dec 2026, 16:24:40 AEDT · Macquarie English · 220/305 scored, 85 exact gap codes match prior reason ledger. 23 bound+pin, 62 without qualifying bound pin (one flagged bound without evidence); no former unbound course gained a pin, no newly bound evidence since 08:01 and NONE of AE2's 71 proposed Handbook rebind codes overlaps these 85 gaps. Those proposals address already scored courses, not EN first fills. 075265K remains on 4e28d01a with no active score; withdrawal 473543 preserved. #2742 open/unmerged at c41f6b69; v32 unqualified draft only, EN OFF, 122 cases pending, 117 skills-only and 1 first fill per EN2. No new signed read, capture, credit, activation, admission or gain. Next changed proof after #2742 LIVE; do not replay c716968f or duplicate AE2 rebinds. Lesson: intersect rebind codes with actual field-specific gaps before assigning them as a first-fill route; a "bound" flag without evidence ID is not a usable pin.
