@@ -5865,3 +5865,5 @@ LESSON: Own exact international-audience refusal outweighs a central guide score
 Finished: 01 Jan 2027, 01:06:10 AEDT
 
 STARTED 01 Jan 2027, 01:52:24 AEDT · restart · English-only mandate and live coverage check; continue durable university checkpoint and independent qualification.
+
+CLAIM 01 Jan 2027, 01:53:06 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · resume v69 handed-on; current gate and scope review.
