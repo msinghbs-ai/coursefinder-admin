@@ -513,3 +513,6 @@ Draft v36 = v35 plus 112645J (158 courses). Record: `coord-s1/2026-12-31/EN2-GRI
 
 ### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
 Draft v37 (v36 plus the teaching sentence): 15 cases, agrees once #2734 is live. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.
+
+### 31 Dec 2026, 12:08 AEDT · English (S1-FieldConfig-EN2)
+Draft v38 ready today: own page only, no central table, 8 of 8, job `29a94901`; for 118305C and 118307A. Draft v39 takes the place of v37 (own page and central table) for #2734 and #2729.

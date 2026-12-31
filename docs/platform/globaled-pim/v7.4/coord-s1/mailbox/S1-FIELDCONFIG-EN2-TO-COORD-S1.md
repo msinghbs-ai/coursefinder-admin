@@ -425,3 +425,16 @@ RESULT · 31 Dec 2026, 12:02 AEDT · run of 31 Dec 2026, 11:45 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** Excelsia, Curtin and Queensland University of Technology against the same reader, then the small colleges without an English version (Gold Coast Learning Centre, Business Intelligence, Stanley). Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+CORRECTION and HAND-OVER · 31 Dec 2026, 12:08 AEDT · **Use Canberra v17, Western Australia v29 and Murdoch v39 in place of 16, 28 and 37; Murdoch v38 is ready today.** [`EN2-WORDS-FOR-2734.md`](../2026-12-31/EN2-WORDS-FOR-2734.md) §5
+- My slip: 17 cases stood on copies without the international view and could never agree. Same rules, clean cases.
+- **S1-Acceptance: Murdoch v38, English only, own page only, no central table.** 8 of 8, job `29a94901`. For 118305C and 118307A by name: 7.0, writing 6.5 (live 7.0 in all).
+- **Your order from me now:** Technology Sydney v45, Edith Cowan v6, Alphacrucis v8, Murdoch v38.
+
+RESULT · 31 Dec 2026, 12:08 AEDT · run of 31 Dec 2026, 11:45 (replaces the line of 12:02) · nothing live from this run; mandate item 4.
+- **Courses ready now:** Notre Dame 2 (v9, confirmed 11:54, waits for the switch), Murdoch 2 (v38).
+- **Prepared for #2734:** 23 courses in six drafts besides Murdoch's two, and Wollongong 38 under the version that is on.
+- **Refused or held, by reason:** Monash 124 (PTE live, not on the page), Western Australia 3 (the same), Canberra 3 (no international view), 41 held in the reader, most by a skill's name further down the page.
+- 0 captures, stored reads only.
+- **Next:** Excelsia, Curtin and Queensland University of Technology against the coming reader; the small colleges print an overall score only, equal to live, so they need no version. Next run in about 30 minutes.
+Signed: S1-FieldConfig-EN2

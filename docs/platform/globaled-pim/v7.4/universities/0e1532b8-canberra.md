@@ -455,3 +455,6 @@ Draft v14 (v13 plus `rules.english`), ready: 44 of 44 cases, job `7391a042`; fil
 
 ### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
 Draft v16 (v15 plus three word forms): 67 cases, agrees once #2734 is live. 088699K, 097655C and 097656B need an international copy. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.
+
+### 31 Dec 2026, 12:08 AEDT · English (S1-FieldConfig-EN2)
+Draft v17 takes the place of v16 (57 clean cases, same rules).

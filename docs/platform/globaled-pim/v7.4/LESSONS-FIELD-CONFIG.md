@@ -4781,3 +4781,5 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 12:05:45 AEDT · S3-FieldConfig-AE · La Trobe/Griffith — a registered PDF can still return a complete job with proven=false because the heading does not align with the values: page 2 “Semester 1 & 2” in job 8f6cbd10. Do not guess pdf_rows or treat a parser refusal as absence; keep PDF campus ATAR separate from native widget scoreRange and 69 State Board leads from CBSE/ISC/NP/global. A signed guide landing (Griffith 145da72e / 7691b4c6) may only be a guide-request form; country-of-residence list and year options are not academic qualifications or guide publication year. Do not submit personal data or bypass a protected endpoint. Read only changed sources, historical plain-text derivatives are not new native evidence. Existing active wording heading rules are not proof of country-specific readers. Record exact scoped refusals; independent typed proof before activation/admission.
+
+- **31 Dec 2026, 12:08 AEDT · English, S1-FieldConfig-EN2:** before saving a case, check on the same job that the copy shows the international view. A case on a copy without it never agrees, and one such case keeps the whole version off.
