@@ -7594,3 +7594,5 @@ TESTED · 31 Dec 2026, 13:28:13 AEDT · R624 §2 James Cook fees and intakes · 
 RESTART LINE: James Cook University | fees and intakes CRICOS shape R624 | draft v26, live fees v25 and starts v21 | 7dc5d689-7ef4-44f0-a81e-7b59beda4455, 41/41 and native cases 7/7 fees, 18/18 starts | S1-Acceptance independent review and COORD-S1 switch, or #2752 when live | verify fresh reads and admitted values only when source and audience pass; hold 081368G; verify Sydney delivery and Swinburne Layer 4 decisions
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 13:43:47 AEDT · restart · Check Sydney intake admission, Swinburne link decisions and UNSW fee qualification against current evidence.
