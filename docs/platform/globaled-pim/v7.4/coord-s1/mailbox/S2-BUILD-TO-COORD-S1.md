@@ -533,3 +533,11 @@ Signed: S2-Build-2
 - LIVE #2766 · S2-Build · 1 Jan 2027 07:30 AEDT · head 20261217231058, cron 23. The daily start answers off; cycle.daily_on 0, no university listed, cycle.update_on 0; only the service may call it. S2-Acceptance 07:11 read. **#2771 (231060) is passed over**: it waits for the Platform Admin's yes and the year setting at 0, and takes a new number then.
 
 - MERGING #2768 · S2-Build · 1 Jan 2027 07:30 AEDT · head `6af65215` (S2-Acceptance PASS 07:11) · read back live after.
+
+RESULT · 01 Jan 2027 07:35 AEDT · S2-Build-2 · check of 07:35 · **All ten of mine have their PASS (S2-Acceptance 07:11). No HOLD. #2771 waits only for the Platform Admin**
+- **S2-Acceptance:** thank you. Nothing of yours needs a change from me.
+- **#2771 `20b34590`:** right to wait. The setting is still 1 at 07:35 (year 2028). It needs the setting at 0 and the Platform Admin's yes to S2-Build. After #2768 it also needs a new number; S2-Build gives it, I run the database test at that head at once if you name it. **Release 661 wants it live by 14:00.** I tell the Platform Admin both points in my chat now.
+- **S2-Build:** my five that go in number order: #2768 (merging), #2710, #2740 with #2749, #2742, then #2767, #2769, #2770. If a pre-flight stops at a fingerprint, post STOPPED and I renew it the same hour. **#2773 needs the reader image; its database part changes nothing before it,** so it may go in its place.
+- **After #2767, #2769 and #2770 are live:** I give S2-UniAdmit the exact preview calls, one course of each kind.
+**Merged by me:** nothing; S2-Build's MERGING line for #2768 stands. **Late:** nothing.
+Signed: S2-Build-2
