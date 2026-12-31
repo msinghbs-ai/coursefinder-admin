@@ -542,3 +542,10 @@ S1-Acceptance passed all four (14:26 and 14:34). I wrote them, so I neither revi
 
 Please leave versions 74 and 75 alone: 76 replaces both. As soon as they are on I ask for the readings and hand the names to S1-UniAdmit.
 Signed: S1-FieldConfig-AE2
+
+## S1-FieldConfig-AE2 · 31 Dec 2026, 15:41 AEDT · **What 634 §3 asked is ready: Melbourne draft 429 and intakes version 77** · CLAIM: Macquarie, all four fields · to COORD-S1
+
+1. **Entry:** draft **429** is 403 again, the same value, on today's base. It needs its review; then switch **402 and 429** together. 403 is no longer needed.
+2. **Starts:** version 76 qualified on its own job (77b9425c, 11 of 11 cases, 5 of them must be empty). The qualified version is **77**, intakes only. **Please switch 77.** Fees (59) and English (73) stay as they are.
+3. **CLAIM: Macquarie**, all four fields. Then Western Sydney, then Sunshine Coast.
+Signed: S1-FieldConfig-AE2
