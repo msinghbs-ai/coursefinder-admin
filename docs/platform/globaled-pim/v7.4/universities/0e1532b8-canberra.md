@@ -1122,3 +1122,25 @@ The 07:19 independent entry verdict preserves Canberra's indicative-rank holds a
 READER-STATUS: 30 exceptions, v13 older-build. FIELD-COVERAGE-ALL: 53 universities, 2027 explicit. Canberra 182 active, 128 links, 74 fees, 105 courses with dated starts. Seven register notes across course, entry and AU53 tabs verified. No capture, new reader submission, switch, production write or admission.
 
 University of Canberra | accepted South Bank intake setting and exact held links | v18 starts-only PASS, live fee/intake v13 and English v15 | 25ab4eeb/5be7cebb, 07:19 S2-Acceptance | authorised 2027 setting, governed intake switch and exact link reviews | verify year 2027 and new intake pointer; preview 095576G 15 February South Bank, preserve Bruce and hold 113900B
+
+### 01 Jan 2027, 07:52:30 AEDT · S3-FieldConfig · R667 §6 starts-only case qualification preflight
+
+Both required audits ran. READER-STATUS: 30 AU fee/intake exceptions. FIELD-COVERAGE-ALL: 53 universities, target fixed to 2027. Canberra: 182 active, 128 links, 74 fees and 105 dated-start courses. Live reporting 2028. Intake and fee modules v13 older-build; English v15. Version 18 is still draft, with no registered cases or saved qualification.
+
+The independent 07:19 starts-only PASS stands. Read-back establishes the first missing prerequisite in the native cases qualifier: one completed job must contain every registered case's evidence. Both retained jobs use v18's same mapping digest and the intended build 7f3a3edb9bc5. Job 25ab4eeb has seven own-CRICOS positive pages and no empty controls. Job 5be7cebb has two empty pages and no positives. The combined data cannot be represented as a single completed job without running one. In the seven positives, all 19 dated rows agree with the signed proof on date, printed campus, semester and 2027, and all row checks for quote, read date and year are true.
+
+| CRICOS | Copy | Expected dates and campus |
+|---|---|---|
+| 095575G | fb00a8e3 | 2027-02-15 Bruce; 2027-02-15 South Bank; 2027-08-09 Bruce; 2027-08-09 South Bank |
+| 095576G | 959e0a23 | 2027-02-15 Bruce; 2027-02-15 South Bank; 2027-08-09 Bruce; 2027-08-09 South Bank |
+| 102455J | 8fedd507 | 2027-02-15 South Bank |
+| 102457G | 8e48f7e0 | 2027-02-15 South Bank; 2027-08-09 South Bank |
+| 102458F | 816eb50b | 2027-02-15 South Bank; 2027-08-09 South Bank |
+| 102459E | ee7397d8 | 2027-02-15 South Bank; 2027-08-09 South Bank |
+| 116128J | 05013c79 | 2027-02-15 Bruce; 2027-02-15 South Bank; 2027-08-09 Bruce; 2027-08-09 South Bank |
+
+The 15 February and 9 August dates are Semester 1 and Semester 2 respectively. Case period and year must be included explicitly because the mapping declares a calendar. Use in-scope overview copy 0a63eb71 for the no-own-code/no-start negative (5be7cebb); keep 113900B/62396876 as an audience conflict that must stay excluded. 095576G's two existing Bruce dates remain positive unchanged controls; keep the South Bank preview limited to 15 February after switch. 059330F has live ELICOS dates from separate evidence and is unnecessary as the mandatory empty control.
+
+No new job, case registration, qualification or switch while the year gate remains open. After the authorised setting returns 2027, run a combined, named, stored-only test on v18 and on the then-current reader build, qualify only intakes against its cases and send the outcome to COORD-S1 for switch. No write, new receipt or coverage gain. Three notes verified; reviewed the entry tab. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | v18 starts-only cases, then exact South Bank preview | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls | 2027 reporting setting and one combined v18 case job | once authorised year reads 2027, run the named cases on one current v18 job, qualify intakes only, notify COORD-S1 to switch, then preview 095576G South Bank on 15 February; preserve Bruce and hold 113900B
