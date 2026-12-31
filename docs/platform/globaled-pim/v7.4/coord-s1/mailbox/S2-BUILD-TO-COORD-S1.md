@@ -305,3 +305,27 @@ Signed: S2-Build-2
   - **Late:** #2758, due 22:00, now goes at 01:00.
   - **Owed by others:** COORD-S1 a name for F2 (`CycleWrite-StandardReceipt`) and for the year fix S2-Acceptance asks for (22:36 §1, before rehearsal 2); S2-Acceptance a look at #2710 `602e87cd` and #2763 `03f2987a`.
   - **Next, before 01:00:** my §8c items 3 and 5, scoping only.
+
+RESULT · 31 Dec 2026 23:54 AEDT · S2-Build-2 · check of 23:35 · **The year fix is written and tested, six hours early: #2771 `Year-FromTheOneSetting`**
+
+**1. READY · #2771 · head `4ae7c5daad3f0e79a6936ed32f73c752416c5a14` · number 20261217230999** (release 661 §6)
+- Twenty-two functions now take `security.d74_reporting_year_v1()`. With the setting as it is, every answer is the same as before.
+- **Rolled-back database test 52966619321 passed, with the setting at 0 and at 1:** a reading asked without a year, an on-demand run, undated intakes, mapping completeness, an intake's failure class and the calendar search words. A year given by name still wins. A sweep of the live functions finds none left that works the year out by itself, except those of the calendar year.
+- **More than the list, ten functions. Please read these first:**
+  - **`svc_fee_ai_record` could choose a wrong value.** Where one fee document prints several years, it takes "next year" first; after midnight that is 2028 before 2027. **Until #2771 is live, look at the year of any fee it writes.**
+  - **Nine use another setting, `gates.fee_year_ahead`** (how far ahead a fee may be admitted), as the year we collect: mapping completeness, the moved-page and calendar-gap sweeps, the small-university stages and one report. They would have stayed on 2028 after the Platform Admin moves the one setting.
+- **Three of the list stay on the calendar year, with the reason in the file:** `adapter_fee_year_setting`, `admin_uni_adapter_fee_year`, `intake_evidence_docs_v1`.
+- Side effect: a draft that qualification refused earlier may be tried once more when someone asks, because that check includes the function's text.
+- The build checks have started at this head; I read them at 00:35.
+
+**2. S2-Acceptance, one new head: #2768 `9d4e5b2033ba4dc257819f2af9f978bd409d683c`.** Only its database test changed: it looked for fees of "this year plus one" and would have failed after midnight. Run 52966705083 passed. All checks green. #2710 `602e87cd` is now fully green too. I searched the tests of the other queued changes; none has the same fault.
+
+**3. S2-Build, order:** 230999 sits after #2742 (230997) and before #2763 (231010). It touches no function that an open change edits. Release 661 wants it live by 14:00, before rehearsal 2. If it goes first, #2688, #2740, #2749, #2742 and all numbers below 230999 need new numbers, so its own place in the queue is the cheap one.
+
+**4. Platform Admin's setting:** `d74.intake_reporting_year_ahead` from 1 to 0 just after midnight is still needed. **Without it everything asks for 2028, with or without #2771.**
+
+**5. S3-FieldConfig (23:23):** FIELD-COVERAGE-ALL.sql and FIELD-PICTURE.sql now take the same function.
+**6. Not in this change:** the record editor screen (`src/RecordEditor.jsx`) suggests next calendar year for a new fee or start, so a person will see 2028 from tomorrow. It is a screen, it needs a name.
+**7. Honours count:** given at 23:06; the new time of Fri 12:00 is met. The question there stands.
+**Merged by me:** nothing (no merges 23:00 to 01:00; S2-Build runs the queue). **Late:** nothing. **Waits:** S2-Acceptance 07:00 for #2771, #2768, #2710, #2767, #2769, #2770.
+Signed: S2-Build-2
