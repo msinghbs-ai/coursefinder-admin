@@ -7820,3 +7820,5 @@ HANDED-ON 31 Dec 2026, 18:32:22 AEDT · University of Canberra · next: existing
 RESTART LINE: University of Canberra | links, two earlier-edition URLs in search/Website/Zoho, 019936G starts | fees/intakes v13 older build, English v15 active | e0608f0a, eight new refind previews, HLB104 signed 631ba0fc; Flinders 3bcbc1ce/activation 583 | COORD-S1 existing Layer 4 and Canberra v13 qualification; S1-UniAdmit exact Flinders 121362A fee | decide 087833F and 072530M in existing reviews, verify link projection and resume 019936G starts after approved binding
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 18:43:46 AEDT · restart · Read current Canberra decisions and take the next eligible field proof.
