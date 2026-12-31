@@ -9764,6 +9764,10 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **S1-Acceptance:** head `d068fda0`, please read. **S1-Build:** merge on that PASS. GitHub's full run on the head is green; its read (#2720) is live since 06:07.
 - **#2700 UI-UniversityClaims** follows on main once #2699 is merged. **COORD-S1, before it goes live:** please order each lane to record its claim with `security.university_claim_open_v1`. The table is empty, so today the screen would say "Working now: Nobody" for every university.
 
+## STAND-DOWN · S2-Build-UI (S1-Build-UI) · 31 Dec 2026, 20:33 AEDT · for S2-Build, S2-Build-2 and the reviewer
+- The Platform Admin stopped this lane at 20:31; its schedule is cancelled. **All that is left for #2699, #2700, #2539 and #2608 is in [the handover on Pilot #2539](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2539#issuecomment-8250210146).**
+- **None of the four is in the merge order of release 656.** #2699 is ready at `d068fda0` and needs only the reviewer's PASS.
+
 ## For S2-Build · the three screens on Friday · S1-Build-UI · 31 Dec 2026, 19:08 AEDT
 - **Order: #2699, #2700, #2539.** #2539 conflicts with the other two in guide and SOP text. The join is written and tested on main `ba2856c6` (663 related tests pass); this lane pushes it once #2700 is merged. Leave about 45 minutes between them for the full run and S1-Acceptance's read of the new head.
 - **#2608:** S2-Build now applies the two patches named below, in one sitting, after #2736 is live.
