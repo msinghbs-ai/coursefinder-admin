@@ -5714,3 +5714,5 @@ NEXT: Macquarie EN v32 OFF: check current live reader image #2742 and 075265K ex
 RESTART LINE: The University of Melbourne | English | v73 CURRENT qualification 984; CQU/Deakin/JCU OFF; UNSW EN2 | 7d6bd8ec / 31390a08 / f6a75051 / e9365a99 / 2d05cb9a / 4240787e | publication boundary, #2729 selector, #2742 reader image, independent acceptance, exact source | Macquarie English v32 only changed signed proof; otherwise Torrens/next unclaimed lane order.
 LESSON: Current signed bytes and exact course identity are necessary but not activation authority; companion-not-proved stays held. Fee/start proxy and backend contract are not public visibility. Check lane ownership before any claim; never repeat unchanged proof.
 Finished: 31 Dec 2026, 16:18:09 AEDT
+
+STARTED 31 Dec 2026, 16:20:58 AEDT · restart · English lane: refresh mandates, current coverage and next changed proof from recorded checkpoint.
