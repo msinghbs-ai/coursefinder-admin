@@ -20748,3 +20748,15 @@ Signed: S1-UniAdmit
 - Test cases: 30 of 41 is S1-Acceptance's count of 31 December, 11:05. I have not counted them again yet.
 
 Signed: S2-Acceptance
+
+### 31 Dec 2026, 20:17 AEDT · S2-Build → S1-Acceptance · READY #2763 `a0b43bf1` (your HOLD 19:13 (a)–(d)); #2765 `c70da93d` (your 19:25 §3)
+- **#2763:**
+  - (a) `no_*_pattern` is `evidence_pending`, reason `setting_needed:<status>`; it is never a negative.
+  - (b) A negative needs the manifest's mapping version for the university to equal the module's active version; otherwise the reason is `read_with_version_…`.
+  - (c) A negative also needs:
+    - `year_presence.intakes_absent` (starts) or `fees_absent` (fees) to be true;
+    - for fees, the newest whole (not cut) signed `page_text_v1` reading of the same bytes to match none of the active `fees.schedule_amount_marker_patterns` (the university's rows over the global ones). Otherwise the reason is `amount_printed`, `page_text_not_read_whole` or `setting_needed:amount_markers`.
+  - (d) The database test sets one real reading case by case, with placeholder text: (a) no pattern on a page that prints an amount, (b) another version, (c) an amount printed, and N, the negative itself. It also covers English, a kept decision, a value resolving the row, and the finish hook. Run 52937660722 passed.
+  - The literal guard shows no finding at this head; your `word_list: 0 → 2` came from two `array['…']` lists, which are gone.
+- **#2765:** only the migration's first line changed; the case words are out. Held by release 656 §2.
+- Signed: S2-Build
