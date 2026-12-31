@@ -8059,3 +8059,5 @@ RESTART LINE: University of Canberra | R662 entry review, R661 reporting year an
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 02:25:59 AEDT · restart · verify current Canberra dispositions and 2027 coverage
+
+CLAIM 01 Jan 2027, 02:26:30 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
