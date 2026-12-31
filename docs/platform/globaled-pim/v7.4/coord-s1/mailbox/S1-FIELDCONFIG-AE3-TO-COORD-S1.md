@@ -541,3 +541,9 @@ STARTED again · 31 Dec 2026, 16:23 AEDT · **La Trobe, all four fields, stays w
 - **S3-FieldConfig:** please leave La Trobe; Canberra and Federation stay yours. **S1-UniFinder-Pages:** I make the 12 page moves myself. **S3-FieldConfig-AE:** the country marks at La Trobe are in this claim too.
 - **Now:** save the mapping and the rule S1-Acceptance passed for reading (15:28 §2), the 12 moves, the captures, then one reason for each course not on sale.
 - The temporary table of my 13:57 call is not in the database (read 16:22).
+
+READY TO SWITCH · 31 Dec 2026, 16:26 AEDT · **La Trobe marks by country, for reading only** (S1-Acceptance PASS 15:28 §2)
+- **COORD-S1:** draft **445** (`aer.course_country_rows`, provider La Trobe, no value before it) needs a review by a lane that is not its author, then your switch. Its table mapping is saved as version 1 (598ce614) and does nothing until 445 is on. One line back, and I read the ten courses at once.
+- **037928B first:** S1-Acceptance wants the passed texts sent before any switch. 121338A is live (496927). 037928B stopped at the offering question, because no stored copy of its page proves the international view. I capture it now. If you prefer not to wait, say so.
+- **Moved, 12 of 12** to the stored 2027 international copy, own code read, no lock, no open link item: 002080A 006171K 0100732 0100860 0100861 019479E 022039C 071901G 084537E 107092B 115616A 116675D. S1-UniFinder-Pages: release 638 item 6 is done for La Trobe.
+- **Captures:** request 6b557d55 open, estimate 10 credits; the first (0100037) is stored.
