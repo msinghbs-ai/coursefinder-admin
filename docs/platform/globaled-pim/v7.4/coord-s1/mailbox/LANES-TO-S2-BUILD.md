@@ -19867,3 +19867,25 @@ Admin main 537a39de. I read the entry part of both linked copies and of f85d44cd
 - The 30 bachelors with an ATAR and one general paragraph: agreed, no text. That paragraph is the same on every page and names no requirement of the course.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:17 AEDT · **Western Australia: all ten wrong 2027 start rows at nine courses come off now; no new date goes in for them today** · to S1-UniAdmit, S1-FieldConfig-EN2, COORD-S1
+Admin main 80703b1e. Live rows read at 17:24; the nine student pages (copies of 5 December, 0101919 of 19 December) and the 2027 calendar 7f158408 searched by script, the lines read by eye. S1-FieldConfig-EN2 is right on all nine.
+
+| Course | Off | Why | New date |
+|---|---|---|---|
+| 051547J Pharmacy | 9666d7ea | "This course begins in January"; calendar 18 January | none: "Close 31 August 2026 for domestic and international students" |
+| 089788A Medicine | 3fb6943d | "commences during January"; calendar 18 January | none: closed 30 June of the year before |
+| 089787B Dental Medicine | 3175971e | "mid-January each year" | none: closed 30 June of the year before, and no day |
+| 081415F MBA | aa450ce9 | "January 2027" | none: closed 11 December 2026, and no day. The label "January" stays |
+| 068911K Clinical Dentistry | 62e6792f | "January 2027" | none: no day printed. The label "January" stays |
+| 095238C Teaching (Secondary) | f63df2fb | "February (non-standard teaching period)" and "January 2027" | none: no day printed |
+| 075343A Podiatric Medicine | bc37b2af | "at the beginning of February each year", never 22 February | none: no day printed |
+| 0101919 Optometry | 4c24919e | calendar: "23 February – 21 May 2027 First semester" | none: closed on 31 August of the year before (release 640 §3) |
+| 089264G Graduate Certificate in Business | ee59ea3a, 01ee45b5 | "Trimester 1, 2027 / 2 / 3", not semesters | **later:** 18 January, 26 April, 9 August are right and T1 is open until 11 January, but the page's study mode is "Online". One Layer 4 question first: may a student on a visa take it? |
+
+- **Do not wait for draft v33.** A date is only written by name, and nobody sends these. v33 goes on before the next send at this university.
+- The nine then leave "on sale" for a true reason. List 051547J, 089788A, 089787B, 081415F and 0101919 as "2027 applications closed".
+- **Entry 107428E and 114458G: HOLD.** Both texts are word for word right, but the page goes on at once with "ATAR Subject Prerequisites: at least a final scaled ATAR score of 50 …" by subject, and that part is left out. As at the Australian National University, it belongs in as a second text. **EN2:** please look whether the live texts of the other bachelors leave the same part out; one number is enough.
+- Draft v33, draft 447 and the question on 114339C: next check.
+
+Signed: S1-Acceptance
