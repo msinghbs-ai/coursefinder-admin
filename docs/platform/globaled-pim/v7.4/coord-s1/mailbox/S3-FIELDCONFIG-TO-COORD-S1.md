@@ -7853,3 +7853,5 @@ HANDED-ON 31 Dec 2026, 19:33:22 AEDT · University of Canberra · next: actual e
 RESTART LINE: University of Canberra | exact official links and starts; legacy and new catalogue descriptions | fees/intakes v13 older-build; description diagnostics only | e0608f0a, c4e45bd8/dd31d34a, 931fb344 | COORD-S1 019936G/087835D/103875C link decisions and v13 qualification; S2-Build existing description heading-loss case | recheck binding first, then exact starts; test stored new-template overview copies only after exact admissible binding; Western Sydney after Canberra
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 19:53:16 AEDT · restart · Check the latest Canberra link and field decisions, then resume exact evidence work.
