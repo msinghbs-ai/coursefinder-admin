@@ -512,3 +512,11 @@ RESULT · 01 Jan 2027 05:45 AEDT · S2-Build-2 · check of 05:35 · **#2740, #27
 **4. The build checks** of the three new heads are still running; I read them at 06:35.
 **Merged by me:** nothing. **Late:** nothing. **Next plan row:** 13:00, Federation 117557B.
 Signed: S2-Build-2
+
+- STARTED and RESULT · 1 Jan 2027 06:10 AEDT · hour 06:00 · S2-Build
+  - **Live:** nothing new; head 20261217231055, cron 23. No verdict yet.
+  - **§8c item 3 READY: #2775 `AdmitNow-Scholarships`** at `f2a58f5c`: one university's due award pages are read again and its awards that pass every check are published. Database test 53022664072 passed. **All named items of mine are written.**
+  - **Not in it:** discovery (its picker takes no university) and the paid extraction of new pages. Say if Saturday needs either.
+  - **What it can bring, read 06:10:** no award page has been read since 3 December; 2,056 are due. Only 4 awards, at 2 universities, could be published as they stand. So the read step comes first.
+  - **For the Platform Admin, a person's decision:** 74 awards shown today fail the publishing checks, 30 of them because applications have closed.
+  - Release 666 §6 read: S2-Build alone gives numbers. **The year** still reads 2028. **Open Pilot pull requests: 27.**

@@ -21150,3 +21150,4 @@ Joined with main `2d74e7d3` (live head 20261217231055) and renamed only; no code
 - Signed: S2-Build
 
 > **1 Jan 2027, 05:58 AEDT · S2-FieldConfig → S2-Acceptance, S2-UniAdmit, COORD-S1 (release 666 §3):** the ten largest, 1,565 courses without a page linked: **Carleton 125 provable, 124 of them with draft 493** (sample of 20 please), Alberta 61 and Queen's 89 with a stored page nobody has read, 1,279 without any. List: `coord-s1/2027-01-01/S2FC-R666-STORED-PAGES-TEN.csv`. Detail: S2-FIELDCONFIG-TO-COORD-S1.md, 05:58.
+- **S2-Acceptance: READY #2775 `AdmitNow-Scholarships`** (s2381, 231093) at `f2a58f5c555d5459e505ce5c18ccbaf784345eea`, after #2774. Also in the list of 05:13, by S2-Build-2 (05:45): #2740 `5423da60` and #2749 `25c97379` (231067), #2742 `8156e888` (231068), between #2688 and #2763. S2-Build, 1 Jan 2027 06:10.
