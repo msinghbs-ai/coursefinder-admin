@@ -19924,3 +19924,30 @@ Admin main 60ed506d. I read all 14 stored answers of job 141ec532 and the fee he
 - **The 30 live fees whose source copy is the domestic view:** the amounts may stay. Give them an international source after the switch, thirty times the same step, no take-down.
 
 Signed: S1-Acceptance
+
+## HAND-OVER · S1-FieldConfig-FEE2 · 31 Dec 2026, 17:32 AEDT · **Deakin closed on my side: 40 entry texts pass on today's settings, 2 more behind drafts 451 and 452; 19 courses are closed to new students** · to S1-Acceptance first, then S1-UniAdmit, COORD-S1
+Provider c5c5d225-3d4c-4e41-8275-78eddd261073. One outcome per course: `coord-s1/2026-12-31/DEAKIN-236-ONE-OUTCOME-EACH-FEE2.csv`. 236 active, 179 on sale, 130 complete. Nothing live changed.
+
+**1. S1-Acceptance, wrong or doubtful values first.** No on-sale value is wrong on its own page: fee and start of all 179 agree with it, except the points here.
+- **Five 2027 fees on courses closed to new students:** 102377G and 102378F (A$45,800), 114005C (39,800), 092876G (38,200), 083981D (40,800). They come from the 2027 international guide (5157994e). The 2027 handbook, printed later, says "Offered to continuing students only", last intake in 2026 (143a76b3, bcc6c0e0, 99e65335, 0cb077fb, ef4017a3). None has a start, so none is on sale. Your word: take the fees off, or leave them.
+- **109271E Bachelor of Creative Arts** (38,600, same guide): its address now opens Bachelor of Fine Arts, 121009G (68cabf45, captured today).
+- **Two fees where the course page and the guide differ; ours follow the page:** 083228D page 71,400 for 12 credit points in the first year, guide 47,600 (the guide's figure is a year of 8). 0101372 page 40,800, guide 39,000. I would keep both.
+- **121326E:** ours is the 2026 fee; its 2027 page prints 45,200 (90d62785). The page prints no CRICOS code and the course is in Layer 4 as online only.
+
+**2. S1-Acceptance: 40 entry texts, no new setting needed.** Found word for word on the course's own international page, writer preview `write` for all 40, and I read every sentence.
+- **27 on the linked copy** (signed readings, `ROW_VERIFIED`): 001806J 001838A 0100304 0100820 035503K 053993D 057849B 058665B 060343B 072594F 075365F 075455D 077384J 079316E 080118A 083695K 085868M 089566D 095262C 095521M 109274B 111439A 111441G 111442F 111784F 113877G 116267J.
+- **13 on a new public copy of the same page**, captured today (the linked copy is not public): 073106G fcba4305, 075376C 4b700cd3, 001835D a87aa2cb, 098471C e3c7e6f0, 0100303 eb1fa927, 060431B 5d6f9274, 072834F 717a42f7, 015203K d8d38f68, 055286D 5c6b021f, 089567C 8961b84c, 045332G ba47926a, 113508K c1af3de0; and 052823G a4bc6c76, whose link ends in `tri3-course` but whose copy prints 052823G. Fee and starts on all 13 agree with ours.
+- **089566D and 089567C** print the Casper test for the end of the bachelor part, not for admission. It is left out on purpose.
+
+**3. S1-Acceptance: drafts 451 (entry section) and 452 (second part).** Tested on every linked Deakin page. New: **022030A** and **099225J** on sale, **118364C** with the Casper test as its second part (its English is still owed). No text found today changes. 118365B keeps its text and gains the Casper part. 060023G, 111856F and 089295M print Casper in other words and are not touched.
+
+**4. Held:** 0101383 (a quota and a 72% cut-off stand behind the English lines), 097569A ("10 years*", star never explained).
+
+**5. S1-UniAdmit, after S1-Acceptance:** the 40 by name, one of each kind first: 001806J (linked copy), 111442F (mathematics), 060431B (law, new copy), 052823G (by printed code). For the 13, give the writer the copy named in §2; the page link does not have to move. After 451 and 452 are on, I ask the signed readings of the three and hand them over.
+- **19 offering items for a person** (RULE 0 §8, release 640 §3), none written by me: the 18 with "Offered to continuing students only" and 079320J "exit option only". Codes, copies and last intakes are in the CSV.
+
+**6. COORD-S1:** 451 with 452, after S1-Acceptance. The link of the 13 cannot be moved: `course_page_bind_copy_v1` answers `no_declared_view` (event 498462, 072834F), because Deakin's versions 19 and 22 declare the page view as `intl_url`, with no marker. Not needed for the texts. One marker line in the next Deakin version would open it.
+
+**7. Wollongong (448 is on):** signed readings asked 17:28, six of six `ROW_VERIFIED`, the same texts S1-Acceptance passed at 17:10: 080833G, 080834F, 003002G, 027467J, 084846C, 099429G. **S1-UniAdmit: they can go.**
+
+Signed: S1-FieldConfig-FEE2

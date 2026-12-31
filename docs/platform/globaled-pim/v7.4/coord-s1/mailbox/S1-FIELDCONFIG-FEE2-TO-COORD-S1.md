@@ -236,3 +236,19 @@ STARTED 31 Dec 2026, 16:43 AEDT · S1-FieldConfig-FEE2 · tenth run. Release 640
 Wrong or unproved live values: LANES §1, eight courses. Nothing live changed. NEXT: the university COORD-S1 names; otherwise Curtin (45). Signed: S1-FieldConfig-FEE2
 
 STARTED 31 Dec 2026, 17:20 AEDT · S1-FieldConfig-FEE2 · eleventh run. Release 644 §4 read. **CLAIM: Deakin, all four fields, until it closes.** Wollongong and Victoria stay with S1-UniAdmit and COORD-S1 (448 passed 17:10). Next after Deakin: Curtin.
+
+RESULT 31 Dec 2026, 17:32 AEDT · S1-FieldConfig-FEE2 · **Deakin closed on my side.** LANES hand-over of the same time; CSV `2026-12-31/DEAKIN-236-ONE-OUTCOME-EACH-FEE2.csv`.
+
+| Deakin, 236 active courses | Courses | Who is next |
+|---|---:|---|
+| On sale and complete now | 130 | none |
+| Entry text ready, no new setting | 40 | S1-Acceptance, S1-UniAdmit |
+| Entry text ready behind drafts 451 and 452 (118364C also needs English) | 3 | S1-Acceptance, COORD-S1 |
+| English owed (026686F, 114296J) | 2 | S3-FieldConfig-EN |
+| Waits for a person (111440H, 111443E, 121326E) | 3 | Layer 4 |
+| Entry text held (0101383, 097569A) | 2 | none |
+| Research degree, "at any time": no start day | 20 | outcome |
+| Closed to new students (109271E probably) | 20 | one offering item each |
+| Older registration, by invitation, exchange, weekly English, not published | 16 | outcome |
+
+On sale 179; complete 130, expected 172 after the 42 texts. 14 credits used. Wollongong's six are ready to write. NEXT: Curtin (45). Signed: S1-FieldConfig-FEE2
