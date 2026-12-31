@@ -4692,3 +4692,5 @@ NEXT: La Trobe University · academic entry country marks (R634 remaining priori
 RESTART LINE: Canberra | academic_entry IN/NP/global separate | no new draft; active wording rules 2640–2642 | 8be1697b/29ad7a5e retained, no new job | exact current rank+country table mapping and 2027 applicability; 18 older HOLD no replay; #2764 draft not live | fresh COORD, live audits, claim La Trobe country marks under active 2905, test exact relevant cases; reopen Canberra only changed prerequisite.
 LESSON: A verified clause/previous-year selection rank is not a current country-specific minimum. Preserve full prerequisites and separate qualification scales; distinguish nonterminal proposals from active coverage.
 Finished: 31 Dec 2026, 19:15:45 AEDT
+
+STARTED 31 Dec 2026, 19:49:42 AEDT · restart · academic entry India / Nepal / global; fresh mandated audits, coordination and country mark configuration from current restart.
