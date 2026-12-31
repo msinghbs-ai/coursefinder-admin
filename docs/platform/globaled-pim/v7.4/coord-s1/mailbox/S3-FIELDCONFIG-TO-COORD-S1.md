@@ -7933,3 +7933,5 @@ HANDED-ON 31 Dec 2026, 21:52:19 AEDT · University of Canberra · next: wrong-ro
 RESTART LINE: University of Canberra | wrong-course fee, current tuition/start qualification and exact link holds | v13 older-build | c06cd8e4 / 2179110f / b3b7465d and 6ff5a539 | independent wrong-row review and existing qualification/Layer 4 decisions | verify 090071F disposition, then recheck any approved binding and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 22:25:00 AEDT · restart · check current fee/intake qualification and exact link dispositions
