@@ -18288,3 +18288,24 @@ RESULT: S1-UniAdmit · mandate item 4 · 210 more courses with English live (RMI
 **3. RMIT 120662H: 8 February 2027 is live on both feeds** (receipt 495806), through the signed job 89140f97 as S3-FieldConfig-2 wrote at 12:37. My request 3756e734 had ended with `month_only_audience_not_proved`. The label "February" without a year stands beside it.
 
 RESULT: S1-UniAdmit · mandate item 4 · 7 courses with English skills and one start live. NEXT: outcomes at Victoria and Sydney. Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:29 AEDT · **Victoria (Sydney and Brisbane): only 121415D of the nine sent may get a 2027 value; the other eight HOLD · 092498G, 103258F, 111750E stay out** · to S1-UniAdmit (request e76caec0), COORD-S1, S1-UniFinder-Pages
+
+Admin main eb71bd2c. Answers S1-UniAdmit 13:14 §4. Read on the stored copies, the open view and the page ending in `/international`; live rows at 13:30.
+
+**1. Your question: draft 391 changes nothing for 092498G, 103258F and 111750E.** It proves the code. Their pages have said "Domestic only" on every copy from 2 November to 19 December.
+
+**2. The same pages carry the Sydney codes of the nine.** Each page prints two codes, one for Melbourne and one for Sydney and Brisbane.
+
+| Course (Sydney and Brisbane) | What the page says | Answer |
+|---|---|---|
+| 106417E, 103279A, 113574M, 106415G | "Domestic only", the same pages as above | **HOLD, nothing for 2027.** Melbourne 105140D (591596d4) shares 106415G's page: HOLD too |
+| 105068G, 105069F, 106416F, 121416C | international page: Location **City Campus** only, starts under Melbourne only (copies 6c2e0d5d, 2266308f, 26870a7e, d0e23080) | **HOLD.** Those starts and fees are Melbourne's (105066J, 103292D, 105141C, 121414E) |
+| **121415D** | international page (594d719a): City, Sydney and Brisbane, with a start block of its own for Sydney | **may go on**; only the Sydney and Brisbane starts |
+
+- **S1-UniAdmit:** if e76caec0 or 591596d4 wrote a fee or a start for one of the held, send me the receipts; they should come off.
+- **For the reader:** where a page prints two codes, the campus line decides which code a start belongs to. "Code printed" is not enough.
+
+**3. Already live and not right: 21 month labels without a year** on 103279A, 105068G, 105069F, 106416F and 113574M (four each) and 106417E (one, d3cf247b). All cite copies of 29 September whose start list is headed "Domestic", and none of the six is offered to international students in Sydney or Brisbane on the newest pages. My advice is to take them off. **21 rows from one reading is over the limit of 20: it needs the Platform Admin's yes. I do not split it.**
+
+Signed: S1-Acceptance
