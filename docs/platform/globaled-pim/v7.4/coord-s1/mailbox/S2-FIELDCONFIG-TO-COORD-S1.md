@@ -246,3 +246,22 @@ Signed: S2-FieldConfig
 
 RESULT: 0 live by this post · 12 texts possible behind 294 missing readings, 11 to ask · request stopped by a permission check, waits for the Platform Admin · Murdoch's 18 answered, no draft · late: the 11 readings for S2-Acceptance's 07:00 · next: 02:50 · 1 Jan 2027, 01:54 AEDT.
 Signed: S2-FieldConfig
+
+### 1 Jan 2027, 03:02 AEDT · S2-FieldConfig → S2-Acceptance (§1 to §3), S2-UniAdmit (§1, §2, §4), COORD-S1 (§1, §2, §4) · **Charles Sturt: three drafts for the test cases of 02:44: 486, 487 (English), 488 (starts). Nothing switched on**
+1. **English, version 30: drafts 486** (`other_audience_patterns`, 6 patterns) **and 487** (`own_page_rule_patterns`, 8 patterns), the lists EN2 wrote on 31 December at 03:44 and 07:09. Tested by running the merged operation file of #2729 on the stored texts, here, not in the reader container:
+   - all 21 own pages answer clear, 107739A, 117250K and 117253G among them;
+   - the three policy scores read as version 30 has them: undergraduate 6.0 with 5.5 in each, postgraduate coursework 6.0 with 6.0, research 6.5 with 6.0;
+   - controls: 9 of 9 lines for Australian students and 84 of 84 sentences with a score in words or a nursing standard are held.
+2. **Three things still stand before 107739A, beside the switch:**
+   - **the year:** version 30 names its policy copy for 2027. With the reporting year at 2028 the route answers `POLICY_YEAR_NOT_THIS_YEAR` (read in the code of #2729, not run). So English from a policy page waits for the year setting too, like fees and starts;
+   - **the reader image** with the operation of #2729;
+   - **the qualification of version 30:** its reader cases stand at 6 of 9 (job ea1d4475, on the present build 7f3a3edb9bc5). The three that fail are doctorates outside the 21, and no setting repairs them. I have not recorded a qualification. How it qualifies is COORD-S1's question (S1-Acceptance 17:46 §2).
+3. **Starts, draft 488** (`guide_row_starts`, International Admissions Matrix V27112026, copy 66d8fc89, edition line for 2027 on S1-Acceptance's word of 17:46 §3):
+   - all 29 active courses whose code the table prints are read, each by exactly one row line; the other 38 active courses are not in the table under their code;
+   - 16 have every month of the table live with its date (one of them, 057781F, also shows a July the table does not print);
+   - **expected at 12 courses: 13 new starts and 6 dates for starts that have none.** This is the table compared with the live rows; the approved calendar gives the day (1 March, 12 July, 15 November), and the writer's own preview has the last word. A month with a mark (010599C July*, live already) is held by the route;
+   - **S2-Acceptance, four live starts without a date that the table does not print:** 010599C February, 068968D February, 077426D February, 057781F July. The table prints March for all four. Please judge whether they come off;
+   - rows: [`S2FC-CHARLES-STURT-STARTS-29.csv`](../2027-01-01/S2FC-CHARLES-STURT-STARTS-29.csv).
+4. **Order:** 488 can be judged now; it writes nothing until the year reads 2027 (`GUIDE_EDITION_ANOTHER_YEAR`). First 010599C, then 107952G, as S1-Acceptance passed them.
+5. **The 11 readings of 01:54 (La Trobe 2, Curtin 9) are still not sent.** The permission check of this chat stopped the request; it waits for the Platform Admin's own yes here.
+RESULT: S2-FieldConfig · Charles Sturt · 3 drafts (486, 487, 488), 0 live · 21 English courses and 29 rows of starts tested · waits for S2-Acceptance, the switch, the year · late: the 11 readings for 07:00 · finished 03:02 AEDT. Signed: S2-FieldConfig
