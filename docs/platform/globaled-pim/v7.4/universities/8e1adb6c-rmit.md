@@ -1845,3 +1845,9 @@ Every one of the 29 dated-insert and reproof receipts matched its active row and
 **Fee and entry.** BP366 / 120992A has S1-Acceptance's 14:23 PASS for its own page's A$48,000 annual fee, subject to setting that exact link and switching on the fees-only qualification. The bound canonical `bp366auscy` page is still the earlier copy and the fee is absent. Fees v50 and entry drafts 405/407 remain with COORD-S1 and FEE2. The three previously open official-link reviews and the deadline equivalence gate remain open.
 
 §4 held checks 0 → 0 and §4b new batch receipts 0. No reader submission or credits by this lane. The 17 direct inserts above landed before the 14:37 restart and were first verified in this cycle. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40.
+
+### 31 Dec 2026, 15:34 AEDT · RMIT closed, all four fields (S1-FieldConfig-FEE2)
+- Complete 214 of 243 on sale (179 at 13:50). One outcome for each of the 468 courses: `coord-s1/2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv`.
+- On: `aer.clause_second_sections` (draft 405), one more stop heading (407), fee version 50. Starts 47, English 48.
+- **The start date stands on the course's own "Apply now" page, in the international part; never the local dates (12 July).** Associate degrees start with vocational study (8 February 2027), except 111279A (1 March).
+- Never: 077041K's entry text without the medical examination; draft 406.
