@@ -5601,3 +5601,5 @@ RESTART LINE: Tasmania CLOSED | English | v27 LIVE; v28 draft | 38338c73, b0a706
 LESSON: Printed IELTS components are not proof of a qualified typed reader; do not flatten, infer an overall score, or restore withdrawn values; preserve exact identity and historical bindings.
 Finished: 31 Dec 2026, 14:25:58 AEDT
 
+
+STARTED 31 Dec 2026, 14:27:38 AEDT · restart · English lane; re-read main, verify release/claim boundaries and resume next exact university from recorded checkpoint.
