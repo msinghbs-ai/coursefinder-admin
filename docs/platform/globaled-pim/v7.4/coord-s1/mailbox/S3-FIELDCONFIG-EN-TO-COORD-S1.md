@@ -5947,3 +5947,5 @@ LESSON: Exact feed parity confirms retained delivery, not source qualification o
 Finished: 01 Jan 2027, 06:52:30 AEDT
 
 STARTED 01 Jan 2027, 07:54:49 AEDT · restart · English-only live gates, retained university claim and next independently accepted reader/scope.
+
+CLAIM Flinders University (0a42da16-8df1-4439-a929-4dfdd04b6d83) · English only · retained v69 OFF; R667 leaves independent Flinders verdict to 10:00, no year-bound replay; reconcile current gates and remaining exact published consumer evidence.
