@@ -882,3 +882,26 @@ All eight sampled course responses report 2028 and the paired Website v3 and Zoh
 | 113900B | 2 | 2/2 |
 
 The current discrepancy is year selection rather than a change in the count of canonical 2027 rows. Confirm reporting year, default and pinned coverage equality and the same v3 intake labels after the authorised change. No reader manifest created across the project between midnight and the check, and no fee or intake was written by this lane. Draft v18 is unqualified and 095576G has no 15 February 2027 South Bank row. Live fees/intakes v13 still use qualification 51171df1, the three named Layer 4 items remain pending, and 090071F row c06cd8e4 stays visible at A$29,250 in both feeds. No data or settings mutation. Ten register notes verified.
+
+### 01 Jan 2027, 01:30:39 AEDT · South Bank v18 consumer publication baseline
+
+READER-STATUS returned 30 AU53 exceptions. FIELD-COVERAGE-ALL explicitly used 2027 and returned 53 rows. Canberra: 182 active courses, 128 links, 74 provider tuition fees, 105 courses with dated starts. Live target still 2028 with offset 1, and both Website and Zoho v3 IN label the sampled 2027 starts previous_year. Existing R661 owner notice still applies.
+
+Both consumer feeds match for all eight v18 course campus lists and all 15 dated 2027 occurrences per feed. South Brisbane (postcode 4101) is visible on all eight at course level and agrees with the registered South Bank relation. Course-level campus controls are independently confirmable in v3. The current intake objects expose dates without a campus field. At the four multi-campus courses these payloads therefore cannot establish which location each date serves. For 113900B and 116128J the course list includes Mount Gravatt, while the current v18 South Bank candidate set supplies no Mount Gravatt-specific start. The campus listing is not evidence of a dated offering.
+
+| CRICOS | Both v3 course-level campuses | Dated 2027 occurrences per feed |
+|---|---|---:|
+| 095575G | Bruce, South Brisbane | 2 |
+| 095576G | Bruce, South Brisbane | 2 |
+| 102455J | South Brisbane | 1 |
+| 102457G | South Brisbane | 2 |
+| 102458F | South Brisbane | 2 |
+| 102459E | South Brisbane | 2 |
+| 113900B | Bruce, Mount Gravatt, South Brisbane | 2 |
+| 116128J | Bruce, Mount Gravatt, South Brisbane | 2 |
+
+After independent v18 approval, validate the exact 095576G South Bank date receipt against canonical campus ID 6418ed5e. Then compare dates and the course-level campus list on both feeds and report the limit of intake-level verification. No need to change or duplicate the registered course-campus relation. The 12 campus-null rows and two 113900B audience holds remain governed by the existing acceptance work. Draft 18 remains unqualified. Fee and intake v13 remain older-build. Three named Layer 4 reviews and the rejected-provenance 090071F fee correction remain open. No configuration switch, production write or capture.
+
+Ten register notes verified, including both summaries. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | South Bank campus publication, R661 year and independent decisions | draft v18, fee/intake v13 live | 25ab4eeb/5be7cebb and paired v3 campus controls; 6ff5a539 | independent v18/row/Layer 4 reviews and authorised year setting | keep 2027 explicit; verify exact South Bank receipt after approval and confirm course-level campus/date parity on both feeds
