@@ -8076,3 +8076,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 02:44:17 AEDT · restart · Check R662 exact-key decisions and the 2027 Canberra reader and coverage picture.
 
 CLAIM 01 Jan 2027, 02:45:44 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile the current stored-page intake candidates against canonical dates and the independent review queue.
+
+### 01 Jan 2027, 02:49:10 AEDT · Canberra · exact 2027 candidate dispositions
+
+- READER-STATUS 30 exceptions, FIELD-COVERAGE-ALL 53 rows pinned to 2027. Canberra 182 active / 128 official links / 74 tuition / 105 dated starts / 70 on sale / six explicitly international complete. No coverage gain. Reporting year still 2028. Active fees/intakes v13 older build and v18 campus draft has no qualification.
+- The four intake class 2 gaps are all held: 054178E→064327C, 076804B→088699K, 095931D→099010B, 098429E→071684A. Native job 7d8b67d6 proof places both dates against each printed CRICOS and refuses international audience on all eight. The alternative linked evidence has no current signed exact-code 2027 international dates. No rebind or replay. Class 2 links: 8 Layer 4, 2 data copy/no template, 1 old year. Native link proof found zero eligible across the 54 official URL gaps.
+- Six course/AU53 register notes verified. University record fc63e258, lesson 0cf3a006. Existing R661 / R662 and campus reviews stand. No new request, receipt, fee/start write, capture or switch.
+
+HANDED-ON 01 Jan 2027, 02:49:10 AEDT · University of Canberra · next: verify the independent exact link and South Bank outcomes and the authorised reporting year before submitting an eligible key.
+
+RESTART LINE: University of Canberra | exact 2027 links, intakes and South Bank campus | campus draft v18; fee/intake v13 older build | 7d8b67d6/935f137d, 25ab4eeb/5be7cebb, 6ff5a539 | R661 authorised year setting, independent v18/Layer 4 and R662 entry decisions | preserve four wrong-registration holds; take the first independently approved exact link or 095576G campus proof and check its receipt and both v3 feeds
+
+Signed: S3-FieldConfig
