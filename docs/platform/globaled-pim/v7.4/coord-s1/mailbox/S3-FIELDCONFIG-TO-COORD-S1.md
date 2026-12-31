@@ -7667,3 +7667,5 @@ STARTED 31 Dec 2026, 15:23:29 AEDT · restart · verify current field decisions 
 Both AU53 audits ran: 33 exceptions and 53 coverage rows. Capture spend: two Firecrawl credits, both windows closed.
 
 Signed: S3-FieldConfig
+
+CLAIM University of Canberra · all four delivery fields · 31 Dec 2026, 15:36:45 AEDT · R627 next university after the Excelsia and ACAP source outcomes and the James Cook v26 qualification hand-off · read live on-sale/complete baseline and the named passed rows.
