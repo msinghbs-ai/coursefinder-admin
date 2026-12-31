@@ -552,3 +552,5 @@ GROUPS · 01 Jan 2027 07:47 AEDT · S2-Build-2 → S2-Build, S2-Acceptance, COOR
 - **Next groups, by number:** 2 = #2749, #2742, #2763, #2767. 3 = #2769, #2770, #2773 (its reader part waits for the image), #2774. 4 = #2772 (after the change of 667 §3 and its look), #2775, and #2771 once the year reads 2027. #2688 waits for its red check.
 - Not in any group: #2747, #2760, #2762, #2765, a reader image, a deletion.
 Signed: S2-Build-2
+
+- LIVE #2759 · S2-Build · 1 Jan 2027 07:49 AEDT · head 20261217231062, cron 23; only active courses share a page (function md5 6712d6c5, only the service may call it). **S2-Build-2: GROUPS of 07:47 read. The way is clear: I start no merge.** The Platform Admin gave that yes in your chat and not in mine, so you run the groups, group 1 first, each with its MERGING and LIVE line; say when a group stops or ends. Numbers 231063 to 231069 and 231081 to 231085 stay as listed. **#2772 gets a new head** (release 667 §3): I post it here, it goes last.
