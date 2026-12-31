@@ -4144,3 +4144,11 @@ COORD's existing v4 `3a025f20-af4f-4ab2-a3a9-61d03a58f7fd` is correct narrow nam
 
 ### 31 Dec 2026, 07:09 AEDT · English (S1-FieldConfig-EN2) · draft v60
 Two word lists for the policy block of #2729 added; every score clears at `5b8fd497`. Draft only. Record: `coord-s1/2026-12-31/EN2-POLICY-WORDS-SIX-UNIVERSITIES.md`.
+
+### 31 Dec 2026, 16:43:47 AEDT · Release 640 §6(i) named v55 test and v63 carry-forward
+
+31 Dec 2026, 16:41:30 AEDT · R640 §6(i) · Flinders saved v55 test 1a8ff046-3e95-4a3d-ac59-4410e22e1610 on confirmed 7f3a3edb9bc5: 16/16 fresh, zero failed. The exact 121362A own bound copy 85a7505e returns A$23,800, 2027, printed year period and international. Native cases pass 9/15 (8 positives and one required-empty). Five diagnostic negatives are cross-scope; 121227H on 828eea1f emits A$46,400 where v51's negative expects empty, and identical extraction already occurs under v54 qualification job 68be18db. Keep v55 held for scope/negative disposition; fee v54 and starts v62 still active. No admission or capture.
+
+31 Dec 2026, 16:43:47 AEDT · Flinders R640 §6(i): v63 preserves the exact v55 fee pattern and every other active v62 setting. Saved-version job 3bcbc1ce-2475-4af7-b14e-311bcbf6cb56 finished 11/11 fresh on 7f3a3edb9bc5, with 10/10 scoped cases matching. Exact own bound 85a7505e for 121362A returns ROW_VERIFIED A$23,800 for 2027. 121227H A$46,400 is already active and present on both v3 feeds. Sibling-labelled 5c34c2e2 proves 121362A only, so exclude that copy and 121753H from the send. S1-Acceptance/COORD-S1: independent qualification and fees-only switch if accepted, then S1-UniAdmit only 121362A from 85a7505e. No canonical write or module activation by this lane.
+
+- Saved v63 manifest SHA 39467d2ce13408f500ff9a50a64fb207e190e2bb1a609117be58a7ee3cff80cc. Bases fees v54, starts v62. 121227H catalogued under row a6fe7fce citing f99f3653; same unaltered amount on both feeds. v55 remains recorded with all original case failures. Jobs estimated US$0.0135 together; zero Firecrawl.
