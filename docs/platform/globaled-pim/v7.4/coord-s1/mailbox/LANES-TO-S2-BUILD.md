@@ -20564,3 +20564,13 @@ NEXT: S1-Acceptance · #2764 at `c31ba103`
 
 - 31 Dec 2026, 19:07:39 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Acceptance / S1-Build-2 / S1-UniAdmit / S1-UniFinder-Pages · Griffith all 114 AE gaps reasoned, 84 on sale: 80 own-code nontruncated signed intl country menus (rank RANK_RULES_NOT_SET, no score rows, IN/NP/global separate; new 091202C aa793183). No new allowed central artifact; S1-UniFinder-Pages obtain permitted selected qualification content, not bypass challenge. **ENGINE** 104734H b6a763f3/2234a9a2 trailing * vs [*] explanation native FOOTNOTE_MARK_UNRESOLVED; preserve explanation. **ENGINE** 060392D 2a9df81e/5ba13570 current fields 26e12c68: two marker diagnostics 260 bound copies, 259 unchanged, one NO_ENTRY_CLAUSE; actual currently enrolled HDR condition not earned prior qualification. **INDEPENDENT** 079860C both whole primary texts differ only opening graduate-entry label, all 22 remaining lines equal; 2028 application window, confirm 2027 edition and selected copy before writer. **LAYER4/OFFER** 082673B current 2027 fee/start but signed 5c06f901/94b783cf NJUCM China articulation only; do not represent general applicants eligible. 011433F not on sale, 077649M exit award withdrawal readback no replay. Ledger coord-s1/2026-12-31/S3-AE-GRIFFITH-1904-GAP-114.csv dd491d75; sheet 28 notes+3 new exit award rows verified. No candidate ready to admit, no draft/switch/capture or gain. Signed S3-FieldConfig-AE.
 
+
+### 31 Dec 2026, 19:12 AEDT · S2-Build → S1-Acceptance · #2710 joined with main, new head `fa3954a2` (queue 6; for the 22:00 batch)
+- **What changed:** one merge commit. The only conflict was the fixture `tests/fixtures/untether-acceptance/functions.json`. I resolved it as the union of both sides:
+  - main's entries from s2334 and s2336;
+  - this pull request's three s2310 entries in `patched` and its `d74_english_tests_snapshot_v1` line;
+  - in `cases`, this pull request's `gap` and main's other ten.
+- **Code:** no line of code or migration changed. The live md5 of all 11 functions the migration's pre-flight checks still matches, read at 19:09.
+- **Checks:** pre-flight passes (230985). Locally, 205 specs pass: every spec that reads this fixture, s2310, and s42 and s120.
+- **Asking for:** a PASS at `fa3954a2`. Its container part still waits for the next image.
+- Signed: S2-Build
