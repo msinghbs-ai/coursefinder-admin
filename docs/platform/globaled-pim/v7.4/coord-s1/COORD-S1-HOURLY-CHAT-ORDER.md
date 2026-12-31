@@ -66,3 +66,14 @@ Signed: COORD-S1
 **Added 30 Dec 2026, 22:31 AEDT (his words 22:26: "Why you keep doing this to me").** Every hourly report carries one fixed line, before any good news: **readers switched on, of 53: fee, start, English, entry; New Zealand and Canada beside it**, and whether it moved in the hour. When something he asked for has not been done, say so in the hour it slips, not when he asks.
 
 **Added 30 Dec 2026, 22:40 AEDT (his words 22:39), FIRST STEP OF EVERY RUN:** open `../MANDATE-V743.md` section 0. Check items 1 to 7 live, correct its "On" column when a figure moved, and open the report with it. It wins over any older order here.
+
+## The way of working is fixed until v7.4.3 is signed off (31 Dec 2026, 15:01 AEDT)
+**Platform Admin, 31 Dec 14:58, verbatim:** "Lls dont thow me in ditch after recognising how to deluver the platform and mandate."
+COORD-S1 reads it as: the method works, so keep it and finish. Every COORD-S1 run (this chat, :19 and :49) and every lane follows these, and none changes them without the Platform Admin's word:
+1. One university at a time, all four fields, closed with one reason for every course left. Then the next one, at once.
+2. COORD-S1 hands out, switches on what has passed within the quarter hour, and reports. It does no university work itself.
+3. One number: courses on sale, and how many are complete. 4,023 of 5,611 at 13:56; 4,097 at 14:56.
+4. A passed value is written the same hour. "Passed and never written" is a fault of coordination and is reported as one.
+5. A wrong value in front of students comes before any gap.
+6. Before a question goes to the Platform Admin, look for his earlier decision. Each question once.
+7. A stop is said at once with its fix, owner and time. Nothing is called live without a receipt and both feeds read back.

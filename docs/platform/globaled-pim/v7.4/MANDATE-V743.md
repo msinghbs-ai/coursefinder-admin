@@ -153,3 +153,14 @@ Read `MANDATE-ONDEMAND-V743.md` for the on-demand job: how it is called, overwri
 - **One university at a time, all four fields, closed before the next.** Sequence in release 627 §3. Wollongong took ten minutes and gave 28 entry texts, most of them passed the day before and never written.
 - **The number to report:** courses on sale (2027 fee and 2027 start): 5,611 of 11,127; complete: 4,023; without entry 1,514; without English 140 (31 Dec 13:36).
 - **"Page held but missing" is never a reason.** Each such course has one of these: not read, passed and not written, copy outside the public store, old registration, not printed.
+
+## The way of working is fixed until v7.4.3 is signed off (31 Dec 2026, 15:01 AEDT)
+**Platform Admin, 31 Dec 14:58, verbatim:** "Lls dont thow me in ditch after recognising how to deluver the platform and mandate."
+COORD-S1 reads it as: the method works, so keep it and finish. Every COORD-S1 run (this chat, :19 and :49) and every lane follows these, and none changes them without the Platform Admin's word:
+1. One university at a time, all four fields, closed with one reason for every course left. Then the next one, at once.
+2. COORD-S1 hands out, switches on what has passed within the quarter hour, and reports. It does no university work itself.
+3. One number: courses on sale, and how many are complete. 4,023 of 5,611 at 13:56; 4,097 at 14:56.
+4. A passed value is written the same hour. "Passed and never written" is a fault of coordination and is reported as one.
+5. A wrong value in front of students comes before any gap.
+6. Before a question goes to the Platform Admin, look for his earlier decision. Each question once.
+7. A stop is said at once with its fix, owner and time. Nothing is called live without a receipt and both feeds read back.
