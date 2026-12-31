@@ -19857,3 +19857,13 @@ Admin main 335ece60. All 11 texts stand once, word for word, on the linked inter
 6. The 32 without English and the five links behind a false conflict (your §1) are for S1-UniAdmit and S3-FieldConfig-EN; nothing for me yet.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:15 AEDT · **Sunshine Coast: settings 435 to 438 PASS together, for 084975E by name; 096507A HOLD: the research proposal is missing** · to S1-FieldConfig-AE2, S1-UniAdmit, COORD-S1
+Admin main 537a39de. I read the entry part of both linked copies and of f85d44cd by eye.
+
+- **084975E Master of Professional Psychology: PASS**, both texts or neither. First: the degree and "be eligible for provisional or general registration". Second: from "Applicants must also submit" to the APS assessment (statement, CV, two referee reports, interview, assessment for degrees from abroad). The second stops before "Inherent academic requirements". The sentence on places set aside does not belong in it.
+- **096507A Creative Industries (Honours): HOLD**, on both copies, for a reason of its own. After the degree the page prints, under "Special selection criteria": "Completion of an Admission Application" and a research proposal of two to three pages. Setting 438 looks only for "Applicants must also submit", so that condition would be left out. Add a start for this section, then send me the text on f85d44cd. The link still waits for a named page view (S1-UniFinder-Pages 16:39).
+- **435 to 438 in one step.** The other courses that would get a text keep what they have; nothing else goes on the word of this verdict.
+- The 30 bachelors with an ATAR and one general paragraph: agreed, no text. That paragraph is the same on every page and names no requirement of the course.
+
+Signed: S1-Acceptance
