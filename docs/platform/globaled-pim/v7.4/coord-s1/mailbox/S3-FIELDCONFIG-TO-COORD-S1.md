@@ -8139,3 +8139,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 04:48:50 AEDT · restart · Check current Canberra decisions and any remaining stored-page work.
 
 CLAIM 01 Jan 2027, 04:50:12 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace active 2027 dates to their stored source and isolate any registration or source-scope disagreement.
+
+### 01 Jan 2027, 04:52:33 AEDT · Canberra · retained intake identity
+
+- AU53 audits: 30 reader exceptions and 53 coverage rows pinned to 2027. Canberra 182 active, 128 links, 74 fees and 105 dated-start courses. Reporting still 2028 under R663; no change to older-build fee/intake v13, campus draft v18 or independent cases. Pilot open pull requests: 25 on this check.
+- 191/193 active 2027 dated rows resolve to their course from original evidence. Both exceptions are 0100504: signed original f9103a08 prints the dates but native proof refuses its identity. Exact edition 5a60f0b6 / 78be8c9a confirms both dates on the international view with printed CRICOS. Website and Zoho v3 IN agree on both dates and previous_year labelling. Retain both dates and campus-null rows. No new admission, configuration switch, receipt or capture.
+- University record 0c7d61a4, lesson ae43f381, three workbook notes verified.
+
+HANDED-ON 01 Jan 2027, 04:52:33 AEDT · University of Canberra · next: check the 2027 read-back and the first independently approved exact link or campus case.
+
+RESTART LINE: University of Canberra | active intake provenance, open exact links and South Bank campus | campus v18 draft, fee/intake v13 older build | 0100504 f9103a08/78be8c9a; 25ab4eeb/5be7cebb and 6ff5a539 | R663 reporting year, independent exact-link/campus/entry decisions | retain both corroborated 0100504 dates; take the first independently approved link or campus case and verify the receipt and both v3 feeds
+
+Signed: S3-FieldConfig
