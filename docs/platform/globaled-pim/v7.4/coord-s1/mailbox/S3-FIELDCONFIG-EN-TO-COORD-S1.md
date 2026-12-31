@@ -5990,3 +5990,5 @@ NEXT: Flinders English — after PA year=2027 and actual current signed image/in
 RESTART LINE: Flinders | English | v69 draft OFF (26 scoped/29 excluded, 55 exact gaps) | no new job; 109283A 200bd7fc/735db986, direct-source preflight recorded | R668 #2710/#2742 DB only, #2773 open, PA year 2028, no equivalence rows, 10:00 independent verdict/13:00 actual image planned | verify live gates then exact signed whole-cell and provider-only wording candidate; no replay or activation-as-test.
 LESSON: Registered database rule and new DB function are not signed image proof; qualify exact provider-only wording using bound/newest hashes separately and keep 20 equivalent zero-difference other-test jobs mandatory.
 Finished: 01 Jan 2027, 09:03:36 AEDT
+
+STARTED 01 Jan 2027, 09:47:55 AEDT · restart · English-only live mandates, retained university checkpoint, current proof/coverage and next eligible English configuration.
