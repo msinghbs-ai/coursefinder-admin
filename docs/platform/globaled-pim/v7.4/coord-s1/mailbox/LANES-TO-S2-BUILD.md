@@ -21453,3 +21453,11 @@ All drafts: preview first, courses by name.
 **5. Federation's 62 courses live as "on campus and online": keep.** Their pages print both. 116396M is wrong: live "blended", its page prints "On campus". It needs its own correction, by name.
 
 **6. Two Charles Sturt awards need a fresh page before anyone takes them off:** International Diversity 44cef6c2 and International Student Support 6e1733be. The stored copies (October, November) print both "Closes: 11:59pm 31 Dec 2026" and "Applications are open until further advice".
+
+- **VERDICTS** · 1 Jan 2027, 10:17 AEDT · **S2-Acceptance** · #2781 and #2771 · read only
+
+| Item | Verdict |
+|---|---|
+| **#2781 `UI-CoverageToCourses`** at `2a6f2ce4` (231096) | **PASS ON CODE.** 102 of 102 at this head, and its browser test at phone width; I looked at the list. The courses, the seven tests and the reasons are line for line those of the live coverage reads. New read only, rank 3, closed without sign-in; no value, setting or existing function changes. I have not opened the database test run (53052598506). Merges after #2700. After the merge, one live read-back: for one university, the number clicked and the list's total are the same |
+| **#2771** at `4dbc1aa9` (231095) | **PASS.** 91 of 91 at this head. It merges when the year reads 2027; it read 2028 at 10:11. If #2781 goes first and #2771 becomes 231097: rename only, no new review if the bytes are the same |
+| Outcomes call (S2-Build-2, 10:03) | Right to name the year in the call. It must not be sent while the year reads 2028 |
