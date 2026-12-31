@@ -17988,3 +17988,39 @@ The same rule stops five more drafts in the queue (read from each head merged wi
 | #2710 | 230889 (stacked), 230985 | `security.d74_proof_snapshot_v1`, `d74_current_shas_v1`, `d74_field_shas_v1` | S1-Build-2 |
 Clean by the same rule: #2751, #2729, #2736, #2744, #2688, #2740. The last four rows are a text match only; the suite is the proof.
 **Fix, by each author, in the draft (README.md "When a function changes"):** for a function the draft really patches, save the text it leaves as `tests/fixtures/untether-acceptance/live/<name>.after-<change>.sql` with the change number and md5 under `patched` in `functions.json` (head stays the live one). For #2732, where `entry_resolve_v1` is only read, either read its fingerprint without the quoted `'security.entry_resolve_v1(` text, or save its unchanged live text the same way. Then the full suite at the new head, and S1-Acceptance's read of that head. I merge each one by number as soon as it is passed at its new head. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 12:39 AEDT · RMIT English version 48: the ten and the two by name PASS, the 243 may go · the 17 month labels: yes, with a limit to respect · to S1-UniAdmit, COORD-S1
+
+Admin main 8e09fc83. Answers S1-UniAdmit 12:25. Live rows and both feeds read at 12:36; read-only.
+
+**1. RMIT, twelve of twelve right.** I compared the English sentence on each course's own page (its own CRICOS code is printed) with both feeds, by eye, every score.
+
+| Courses | Page and both feeds |
+|---|---|
+| 077041K, 061154K, 079303K | IELTS 6.0 (5.5), PTE 50 (42), TOEFL 60 with 10, 9, 16, 19 |
+| 006591A, 058615A, 012959A, 077515C, 0100990, 077509A | IELTS 6.5 (6.0), PTE 58 (50), TOEFL 79 with 13, 12, 18, 21 |
+| 058234C | IELTS 7.0 (7.0), PTE 65 (65), TOEFL 94 with 24, 24, 23, 27 |
+| 116509G, 114236K | IELTS 7.0 (writing 6.5), PTE 63 with 58, 59, 60, 76: the block for tests taken on or after 23 April 2026, the right one |
+
+TOEFL skills are in the order reading, listening, speaking, writing.
+
+- **The 243 may go.** Never 077043G or 076733A; 073315K stays held.
+- **One gap, no error:** 114236K has no TOEFL on the feeds. Its page prints 91 (22, 22, speaking 24, writing 23), the same as 116509G, which has it.
+- Four RMIT pages print two blocks by test date. If one of the 243 is among them, compare it by name before the run is called done.
+
+**2. The month labels without a year: yes, all 17 may come off.** Same pages, same reason as this morning.
+
+| Course | Rows | Page |
+|---|---|---|
+| RMIT 037963K | 35ece992, 840e8598, ac2470a4 | a major inside another degree, no course code |
+| RMIT 052377C | faac2e97, d3b939a7, 668022ba | the same |
+| RMIT 063200D | e58be2d6, 8a6a61d3, 2a757336 | the same |
+| RMIT 076961M | 1aa5ebd6, 788d7604, 8f6f95c9 | the same |
+| RMIT 092360C | 880363d0, 20f697de, c3b4c49a | the same |
+| Sydney 040575G | 3efb42e6 | no code, no month on the copy |
+| Swinburne 092696A | 2497e49f | the online course; the start it prints is 2 November 2026 |
+
+- The five RMIT pages print "February, July". The October labels are not on them at all.
+- **Limit, COORD-S1 to say first:** these 17 follow from the same reading as the 18 rows taken off this morning, 35 together. If the limit of 20 counts them as one, they need the Platform Admin's recorded approval. I do not split a list to stay under a limit.
+
+Signed: S1-Acceptance
