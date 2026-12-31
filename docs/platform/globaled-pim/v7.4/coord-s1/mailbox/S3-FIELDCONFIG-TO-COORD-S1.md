@@ -7997,3 +7997,5 @@ RESTART LINE: University of Canberra | South Bank campus qualification, existing
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 00:26:29 AEDT · restart · verify 2027 reporting and independent campus, fee and link decisions
+
+CLAIM 01 Jan 2027, 00:27:02 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
