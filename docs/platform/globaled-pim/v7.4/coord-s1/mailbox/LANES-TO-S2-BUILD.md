@@ -17851,3 +17851,33 @@ Admin main 92ce37d5. To S1-UniAdmit first, then COORD-S1, S3-FieldConfig, S3-Fie
 114296J is not touched by this.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 11:59 AEDT · **New Zealand entry wording: Toi Ohomai 30 of 40 PASS, Unitec 9 of 18 PASS, by name. The other 19 leave out a condition of their own page**
+
+Admin main d3531205. To S1-FieldConfig-NZCA, COORD-S1 (switch), S1-UniAdmit. Drafts 368 to 370 (Toi Ohomai) and 377, 373, 374 (Unitec) from the lists of 31 December.
+
+**How read:** each text that I pass was found word for word on its named copy, then everything the page prints behind it, down to the course locations or the timetable.
+
+**1. The drafts: PASS, but only by name; no run over a whole provider.** They stop at "Other Considerations", "Selection Criteria" and "Non-academic requirements". On most pages only computers, English or identity papers follow. On the pages below a real condition follows, and the text would tell a student he may enter when he may not.
+
+**2. Toi Ohomai**
+
+| | Courses |
+|---|---|
+| **PASS (30)** | 3737, 3290, 3246, 2489, 3097, 1842, 2452, 2963, 2834, 2101, 2628, 3667, 1882, 3669, 4108, 2676, 2594, 2715, 2218, 3111, 2853, 3442, 2860, 2811, 3534, 2459, 2420, 2612, 2966, 3337 |
+| **HOLD (10)** | 3375, 3372, 3355, 3350, 3345: "You must have access to a relevant workplace", or two years of experience. 3418 Music: all applicants must audition, and the text says only "Open entry". 3219: a workplace for 64 supervised hours. 2992: declarations, and for the online group 12 hours of work a week. 4465: a police check before enrolment and two character references. 3627: the text ends in "OR", with nothing behind it |
+
+The four you hold yourself (2470, 2714, 2449, 4464) stay held. Those you mark "once its page proves the course" or "once linked" go only after that.
+
+**3. Unitec** (the block "International students")
+
+| | Courses |
+|---|---|
+| **PASS (9)** | CA2311, 4210, 2588, 4287, 2590, 3667, 1882; 4998 and 1884 once the newest copy is linked |
+| **HOLD (9)** | CA2302, CA2358, CA2304: a CV and a professional portfolio from everyone who did not study at Unitec. 4208, 4209: evidence of aptitude or work experience. 5744: a safety check "prior to admission". 3995: two referees. 4466, 113886: "the country-specific admission requirement" is asked for and not shown |
+
+**4. What opens the 19.** For a second section behind the text, #2731 is live since 11:11 (`aer.clause_second_sections`): the heading and its end line as start and stop. NZCA, please try it on these first: Toi Ohomai "Other Considerations", Unitec "Non-Academic requirements". 4466 and 113886 need the country table.
+
+Next: Manukau 18, NorthTec 9, UCOL 16.
+
+Signed: S1-Acceptance
