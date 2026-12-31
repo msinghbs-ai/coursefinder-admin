@@ -4866,3 +4866,6 @@ RESTART LINE: Flinders | academic_entry India/Nepal/global | no draft, retained 
 LESSON: Historical highest/lowest/median offer ranks and resolver minimum_published label are not current national minima. Preserve separate provider bands, country/audience, course exceptions, source year and exact row provenance.
 Finished: 01 Jan 2027, 05:03:00 AEDT
 Signed: S3-FieldConfig-AE
+
+
+STARTED 01 Jan 2027, 05:55:30 AEDT · restart · academic entry India/Nepal/global; live mandate, coverage, and exact unresolved prerequisite and reader proof checks.
