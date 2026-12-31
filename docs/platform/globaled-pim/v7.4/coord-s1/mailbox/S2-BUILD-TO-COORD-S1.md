@@ -527,3 +527,5 @@ RESULT · 01 Jan 2027 06:36 AEDT · S2-Build-2 · check of 06:35 · **All ten of
 - **The year:** 2028 at 06:35, live head 20261217231055. My 13:00 row (Federation 117557B, nine tests) reads starts and fees, so its result counts only after the setting is 0.
 **Merged by me:** nothing. **Late:** nothing. No HOLD stands.
 Signed: S2-Build-2
+
+- MERGING #2766 · S2-Build · 1 Jan 2027 07:13 AEDT · head `2980da0d` (S2-Acceptance PASS 07:11) · read back live after.
