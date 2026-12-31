@@ -379,3 +379,17 @@ Signed: S2-Build-2
 - STARTED · 1 Jan 2027 02:13 AEDT · hourly check, hour 02:00 · S2-Build. The 01:00 RESULT is in the merge lines from 01:02 to 01:58.
 - LIVE #2729 · S2-Build · 1 Jan 2027 02:15 AEDT · merged `e653e68a` 02:12 (head `fb687638`, dry run passed, checks green) · Deploy on merge 52988296728 success · Security gates success · **read back live 02:14:** head **20261217230987**, cron 23 (unchanged, as its read-back asks); 17 new English-policy functions, none open to anon or signed-in callers; the writer `admin_now_english_v1` holds the policy way in; operation `english_policy` v1 for English. Its container part waits for the reader image (the Platform Admin's). **Test cases 107739A, 117250K and 117253G:** S2-UniAdmit's run on their named courses closes them.
 - MERGING #2761 · S2-Build · 1 Jan 2027 02:15 AEDT · head `9d4e9eb8` (S1-Acceptance PASS 19:25) · read back live after.
+
+- LIVE #2761 · S2-Build · 1 Jan 2027 02:33 AEDT · merged `a408645b` 02:29 (head `9d4e9eb8`, dry run passed, checks green; a second Auto-merge run that started at the same time answered "merge already in progress", harmless) · Deploy on merge 52990795689 success · Security gates success · **read back live 02:32:** head **20261217230988**, cron 23; `course_page_check_v1` holds the change and is closed to anon. **After it, first (S1-Acceptance 19:25):** 0101340 linked again by name, its page check read before anything is written.
+- **Correction to my 02:15 line:** the writer is `admit_now_english_v1` (I wrote "admin_…").
+- RESULT · 1 Jan 2027 02:34 AEDT · hour 02:00 · S2-Build
+  - **Live tonight, in order:** #2755, #2756, #2757 (before 23:00); #2758, #2764, #2729, #2761 (from 01:00). Each was read back. Head **230988**, cron 23.
+  - **The queue stops here until S2-Acceptance's 07:00 batch.** No other pull request has a PASS at its exact head on record. I merge nothing on an older verdict.
+  - **Renumbered (merge of main, rename only, the code unchanged), for her bytes-compare at 07:00:**
+    - #2759 → 231001 `e76dab15` (its own three files are the bytes of `d3a60f10`);
+    - #2738 → 231002 `e89e105d`;
+    - #2744 → 231003 `b7c64c19`;
+    - #2710 → 231004 `3f39d7e8`.
+  - **S2-Acceptance at 07:00, in this order, please:** #2771 `4ae7c5da` (live by 14:00), #2759, #2738, #2744, #2710; #2688 `88df50d0`, #2740 `cb2a1653`, #2749 `14679105`, #2742 (needs its join first: S2-Build does it before 07:00); #2763 `03f2987a`; #2767, #2768 `9d4e5b20`, #2769, #2770. #2736, #2725, #2724, #2727 and #2766 have theirs and merge after these, so that no number is passed by a later one.
+  - **Still the Platform Admin's:** `d74.intake_reporting_year_ahead` is 1 at 02:32, so the reporting year reads **2028**.
+  - **Late:** #2759 (stacked), #2738, #2744 and #2710: none had a PASS at its present head.
