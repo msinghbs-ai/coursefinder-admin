@@ -506,3 +506,6 @@ CLOSED on my side · UNSW Sydney, all four fields · 31 Dec 2026, 14:37 AEDT · 
 - 47 courses bound to a newer stored copy, no live value changed. 0 captures.
 Next: **Flinders**, all four fields.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 15:08 AEDT · sixteenth run. **CLAIM: Flinders, all four fields, closed before the next** (release 627; then Charles Sturt). UNSW is closed on my side and waits for S1-Acceptance.
+Signed: S1-FieldConfig-EN2
