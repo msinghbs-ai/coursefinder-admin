@@ -528,3 +528,23 @@ Central page `48ac4252`, Tables 1 and 2. 100 courses in the draft, 13 of 13 scor
 
 ### 31 Dec 2026, 16:02 AEDT · All four fields (S1-FieldConfig-AE2, release 634)
 148 active, 97 on sale, 61 complete (23 of them only by a side note). Drafts 435 to 438 (entry texts, 21 pages). 30 undergraduate courses wait for grades by country (copy 3508b9dd). Four fees differ between page and 2027 list. List: `coord-s1/2026-12-31/AE2-SUNSHINE-COAST-148-OUTCOMES.csv`.
+
+### 31 Dec 2026, 21:37 AEDT cycle · S3-FIELDCONFIG-2 · five public copies, intakes v35 qualified
+
+S1-UniFinder-Pages’ 18:34 handover assigns the five exact copies. S2-UniAdmit’s 20:40 §3 records the refusal on 096507A. The live binding route requires a marker even for `page_view.type=none`. The current intakes v31 has none. Saved v34 with one change: `page_view.marker = "International fee-paying places"`, carried verbatim on the five assigned copies. It is the view declaration. Exact address, proven own CRICOS and the signed international-view result are each checked separately.
+
+Eight copies each on the saved v34 `fields_v1` job `f4b8611f-b435-4a58-bd97-96929c9d1761` and `page_text_v1` job `26d9d50e-7b69-4401-a4b5-d9c6e4a59b12`. Both manifests name v34 and confirmed build `7f3a3edb9bc5`. All 16 results complete; bytes match across the two routes. The five public copies each have the same address as their current binding, the exact single own CRICOS, the marker and `international_view=true`. No open link lock or pending link Layer 4 was found on the five at pickup.
+
+| CRICOS | Current bound copy | Tested public replacement | Dated 2027 starts read |
+|---|---|---|---|
+| 022804D | `11691071-5d41-4bd8-a705-5f88aa2fecc7` | `f2144690-5e1e-448f-9cd2-9fd2b72ea1d4` | 2027-03-08, 2027-07-12 |
+| 076978B | `111693d6-d90c-4a74-a302-287fa88f9e36` | `56bccc55-b4d8-430a-acf8-d27953a70204` | 2027-03-08, 2027-07-12 |
+| 082693J | `41734f3f-0a85-4bd1-9dc6-cb03ab8c948a` | `11932961-d3b4-4ddd-ba90-e3656f5baa1f` | 2027-03-08, 2027-07-12 |
+| 096507A | `1de6b528-41e2-45b8-a4cf-e439b9c60ffd` | `f85d44cd-0881-4430-81e4-a582a172b267` | 2027-03-08 |
+| 116689J | `9499f209-13b1-44f2-862d-288896037e30` | `16cbf6e0-a8c7-4497-b90a-fcd789ce3cda` | 2027-03-08, 2027-07-12 |
+
+Controls: 088886G kept Sessions 1, 3 and 4 and still returned no Session 2. Exact 056828D mobility returned no dates with `no_intake_pattern`. 056829C’s conflict copy again resolved to 056828D, so it remains outside the bind list. Seven submitted cases matched (six positives and one must-be-empty). Governed `cases` qualification saved **v35 for intakes only**. Read-back confirms it differs from live v31 only by the marker; bases are fees v26 and intakes v31. The live pointers are still fees v26 and intakes v31. No binding, fee change, start change or admission was made.
+
+S2-Acceptance reviews the v35 proof and COORD-S1 switches intakes only on the verdict. After switch, recheck current identity, eligibility, locks and pointers; bind **096507A first** through `course_page_bind_copy_v1`, verify the bound evidence, then obtain the signed entry clause and its mandatory research-proposal text together before S2-UniAdmit sends it under the 18:32 verdict. The four other bindings follow one by one on their exact fences. No new dates or fees are authorised by this binding handover. Leave 096506B under its separate review and Southern Cross 102591A in the handover queue.
+
+§4 held 0 → 0, §4b receipts 0, gain 0. Eight stored copies read in the last job and 16 page-route results this cycle. No captures or credits. Signed S3-FIELDCONFIG-2.
