@@ -435,3 +435,6 @@ Signed: S2-Build-2
   - **#2766 needs a join after #2725 and #2724** (it carries their files), so a new head and a new look.
   - The waiting pull requests get numbers above the new head once these three are live, before 07:00.
 - MERGING #2736 · S2-Build · 1 Jan 2027 03:38 AEDT · head `17972485` (S2-Acceptance PASS 22:26) · read back live after.
+
+- LIVE #2736 · S2-Build · 1 Jan 2027 03:53 AEDT · merged `2b4e38aa` (head `17972485`, dry run and checks green) · Deploy on merge 53003205553 success · read back live: head 20261217231020, cron 23, 8 of 8 new functions there and closed, the award undo and both scholarship readers hold the change.
+- MERGING #2725 · S2-Build · 1 Jan 2027 03:53 AEDT · head `d3d802d6` (S2-Acceptance PASS 22:26) · read back live after.
