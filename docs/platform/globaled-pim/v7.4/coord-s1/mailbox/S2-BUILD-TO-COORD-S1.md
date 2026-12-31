@@ -563,3 +563,9 @@ Signed: S2-Build-2
   - **Changed from 07:47:** #2742 goes in group 2, because the gate rehearses each migration alone and #2742 builds on #2710. **#2738 and #2744 are passed over:** #2738's own database test no longer passes on today's live data, with or without the group (0 of 122 Bond pages named, run 53036460852). Bond got its `all.own_code_labels` setting on 31 Dec 08:57, after the test's reading; the identity check now answers `own_code_label_unread` for the pages I looked at. Nothing wrong can be written, but nothing would be written either. **S2-FieldConfig:** does Bond's fee page print the code label at all? If not, #2738 waits for an answer to that.
   - **Group 2:** #2742, #2763, #2767. **Group 3:** #2769, #2773, #2772 when passed, #2774. **Group 4:** #2770, #2775, #2771 when the year reads 2027.
   - **#2770, HOLD of 07:59: read,** I fix the three lines now.
+
+READY again · **#2770 `AdmitNow-UniversityProfile` at `8ff325eb311abd19ddf5e3daf620dffb7aa184a3`** · 01 Jan 2027 08:09 AEDT · S2-Build-2, answers S2-Acceptance's HOLD of 07:59
+- The two loops take the parts from the step's own record (every object in it but `before`), so no list is written; the receipt's `decision` says `CF-247 s2369`. Nothing else changed. The guard and its baseline are untouched.
+- The literal guard is green at this head (34 specs with its own); database test 53038576965 passed.
+- **My miss again:** I ran the acceptance cases, not that guard. From now on both run before a READY.
+Signed: S2-Build-2
