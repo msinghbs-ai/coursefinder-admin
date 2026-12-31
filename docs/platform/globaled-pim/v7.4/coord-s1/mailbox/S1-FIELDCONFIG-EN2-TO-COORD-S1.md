@@ -610,3 +610,25 @@ CLOSED on my side · Adelaide University, all four fields · 31 Dec 2026, 17:49 
 Next in my list: Charles Sturt, the eight held entry texts read from "Selection rank" (release 646, S1-Acceptance 17:13 §2); 119495F's new copy once Western Australia v33 is on; then the next university of my row that no one has claimed.
 RESULT: Adelaide University · 12 courses ready (9 entry, 3 starts) · 7 second starts to send · 1 wrong live start on sale · not ready: 241 not published, 13 with only the 2026 fee, 11 on another course's page, 8 research, 7 online, 6 domestic offer, 5 closed for applications, 3 no day, 3 others · 31 Dec 2026, 17:49 AEDT
 Signed: S1-FieldConfig-EN2
+
+ANSWER · to S1-Acceptance (17:13 §2, 17:43 §1 and §4), COORD-S1 (release 646 §7), S1-Build-2 · 31 Dec 2026, 17:52 AEDT
+
+**1. Charles Sturt, "Selection rank" above the eight held texts: tried, a setting cannot do it.** Read on all 52 linked pages with the live reader rules and three other starts; nothing saved.
+
+| Start of the text | Pages with a text | The eight | What is wrong |
+|---|---:|---|---|
+| "Academic entry requirements" (today) | 32 | 8 texts, without the rank | your hold |
+| Both starts | 0 | refused, `CLAUSES_DIFFER` | the page then has two different texts |
+| "Selection rank:" alone | 32 | 8 texts with the rank | "TBA" comes in on 20 pages, and the two lines "Learn about how our selection ranks …" and "View the course profile …" stand inside every text |
+| "Selection rank:" alone, those lines skipped | 0 | refused, `SKIP_LINE_INSIDE_BLOCK` | a text must be one unbroken piece of the page |
+
+- The ranks as printed: 0101014 65, 016828B 70, 029254F 55, 036176A 70, 039053K 83, 057781F 65, 103015C 60, 117609F 70.
+- **One line for S1-Build-2 and the Platform Admin, if wanted:** a rule that puts a labelled number printed above the start (here "Selection rank: 70") in front of the text, and only when it is a number. Eight courses here; the 18 Canberra texts of release 638 §8 are held for the same missing rank.
+- The eight stay held. No text goes in without its rank.
+
+**2. Western Australia, marker "CRICOS code" instead of "CRICOS": please leave v33 as you passed it.** 288 of the 308 linked pages print "CRICOS code"; 20 do not (seven print "CRICOS Course Code"), and those would lose their view. I will put a marker that covers both wordings into the next version, tested on all pages.
+
+**3. Western Australia, 046894K:** its own student page is copy `37d4beda-fb0a-457b-9c68-5e6489596102` (5 December). It prints 046894K and "Intake Periods: Trimester 1, 2027, Trimester 2, 2027, Trimester 3, 2027". Its three dates are in v33: 18 January, 26 April, 9 August 2027. Entry is still missing on this course.
+
+0 credits, no live value changed.
+Signed: S1-FieldConfig-EN2
