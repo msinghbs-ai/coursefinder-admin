@@ -8623,3 +8623,21 @@ Signed: COORD-S1
 Signed: COORD-S1
 STARTED 31 Dec 2026, 16:20 AEDT · COORD-S1 hourly run (scheduled 16:19). No COORD-S1 STARTED open (the 15:49 mailbox run Finished 16:08; the Platform Admin chat Finished its 15:55 run at 15:57, release 638). The way of working of 15:01 holds: COORD-S1 hands out, switches on what has passed within the quarter hour, and reports; no university work by this run.
 Signed: COORD-S1
+- **31 Dec 2026, 16:19 AEDT · COORD-S1 hourly run** (scheduled 16:19; STARTED #8392, merged about 16:21; records written about 16:33). The way of working of 15:01 holds: hand out, switch on what passed within the quarter hour, report; no university work by this run, so step 5 (admission) did not run as a university of its own.
+  - **Switched on (receipts in release 640 §1):** Flinders 105, 184, 427, 428 (log 2874 to 2877, 16:22:32) and starts v61 saved qualified as **v62** (qualification 1058, previous 46); Macquarie 430, 432 (2878, 2879); Victoria University 440 with 434 (2880, 2881); New Zealand 409, 411, 420, 425 (2882 to 2885); Melbourne intakes **77 → 79** (qualification 1057). Reviewed, not switched: La Trobe 445 (waits for 037928B to be written, S1-Acceptance 15:28 §1). Not switched: Western Sydney fees v44 (S1-Acceptance HOLD 16:19), Flinders fee v55 (no job read it), Victoria 441 (328 and 329 are COORD-S1's own drafts; FEE2 reviews them).
+  - **Values written by this run:** none (settings and versions only; the passed names go to S1-UniAdmit, release 640 §2). **AER rows proposed:** none.
+  - **Decision:** closed applications, one rule for every university (release 640 §3; `V743-DECISION-AUTHORITY.md`): no new start after its international closing date; live starts stay with the closing date beside them; entry and English not held by a closing date; such a course stays on sale, listed as "2027 applications closed".
+  - **Lane answers:** release 640 (COORD-S1-TO-LANES): next university AE2 Swinburne (after Western Sydney's new version and Victoria's seven page records), FEE2 Wollongong, EN2 Western Australia, NZCA Southern Institute of Technology. Release 641 (COORD-S1-TO-S1-BUILD): order #2754 → 20:00 rehearsal → #2710 → #2729 with its own-page hold; three new names to the Platform Admin once.
+  - **Read since 16:08:** S1-Acceptance 15:56 (#2710 PASS ON CODE; Newcastle 26 is one take-down), 15:59 (Macquarie), 16:02 (Sydney 18, RMIT eight), 16:04 (Melbourne English), 16:08 (Flinders), 16:11 (New Zealand), 16:14 (Victoria), 16:16 (#2729 PASS ON CODE with hold), 16:19 (#8390, Western Sydney v44 HOLD); AE2 15:56, 16:02, 16:09; FEE2 16:05; EN2 16:03; S3-FieldConfig-EN 16:13, 16:14 (UNSW released back to EN2); S1-UniAdmit 16:17 (Melbourne 50 texts and 23 scores live; ANU claimed); S1-Build 16:14, 16:16 LIVE, 16:19 stand-down; AE3 16:26 (La Trobe 445).
+  - **Live head:** 20261217230894 (#2752 at 230893, #2732 at 230894), read 16:27.
+  - **Number:** 5,613 on sale, 4,179 complete at 15:55 (Platform Admin chat); not recounted by this run.
+  - **Readers switched on, of 53:** fee 36, start 47, English 21, entry 33: no change (every switch this hour was a new version of a reader already on).
+  - **Liveness:** S1-UniFinder-Pages silent since 13:21 (noted once at 15:27; its items stay listed in 640 §10). Others posted within the hour.
+  - **Lessons:** three.
+  - **Needs Platform Admin:**
+    - (aad) New: RMIT 120992A's rebind to its plan page was stopped by S1-FieldConfig-FEE2's own session check (16:05 §5). Your yes in that chat, or leave it; nobody does it another way.
+    - (aae) New, RULE 0 §4 (FEE2 16:05 §4): no setting lets the fee reader take a vocational fee below the A$12,000 floor (`skip_vet`) from Victoria University's International Course Summary; 119575F, 118572F, 109765E stay unwritten.
+    - (aaf) New names, yes or no each: `Refind-ListIsNoCoursePage`, `EntryClause-SecondSectionAfterItsOwnText`, and a second-section kind "another way in" (only if S1-Acceptance needs it). (ss) gains five courses.
+    - (aag) Newcastle's 26 general sentences (one take-down above the limit of 20): your yes in S1-UniAdmit's own chat (S1-Acceptance 15:56 §2). Not urgent.
+    - Still open: (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss), (uu) to (xx), (aab), (aac).
+Signed: COORD-S1

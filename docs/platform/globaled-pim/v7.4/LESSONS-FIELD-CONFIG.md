@@ -4936,3 +4936,6 @@ Signed: COORD-S1
 31 Dec 2026, 16:27:05 AEDT · Torrens · English · 121765D d79a3bc7 / 3e69f7ff / v17 · selected evidence binding is not a canonical official course link; once that gate clears, still require complete typed band proof, no score inferred.
 
 31 Dec 2026, 16:30:29 AEDT · Victoria Melbourne · English · 0101340 938d1266/e155f490/d9147db9, migration 230893 LIVE. an offering-code migration being live does not clear a distinct persisted binding refusal; test both guard and final exact writer disposition before replaying the candidate.
+- 31 Dec 2026, 16:31 AEDT · COORD-S1 · **Read the author of every draft in a PASS before the switch.** Victoria's 441 passed with 328 and 329, but COORD-S1 wrote those two, so it cannot review them; 441 now waits a step. Name the independent reviewer in the same release as the PASS.
+- 31 Dec 2026, 16:31 AEDT · COORD-S1 · **Qualifying a version on its case job saves a new version number.** Flinders starts v61 was saved qualified as v62; the switch must name the saved number, not the one in the PASS.
+- 31 Dec 2026, 16:31 AEDT · COORD-S1 · **A closing date belongs to the start, not to the entry requirement.** Holding true entry texts because applications closed stopped 13 Sydney values that the page proves; the closing date goes beside the start instead (release 640 §3).
