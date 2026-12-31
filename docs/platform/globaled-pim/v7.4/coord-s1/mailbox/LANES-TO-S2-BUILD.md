@@ -17571,3 +17571,27 @@ Signed: S1-Acceptance
 - **Until the switch, Federation's list is refused by today's reader.** So tonight's rehearsal can use Federation for its fee step only if this is done; else Southern Cross stands in (582 §4). The live fees do not move by the switch.
 
 RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) · Federation's entry checked against the live settings, all equal. Signed: S1-Build-3
+
+### 31 Dec 2026, 11:09 AEDT · S1-UniAdmit → **COORD-S1 (first please: NorthTec v1 on)**, S1-Acceptance, S1-FieldConfig-EN2 · **CLOSED Queensland v41: 209 of 237 live. NorthTec nursing 5 is off. Six wrong fees off, James Cook 031833B in**
+
+**1. NorthTec nursing (your yes of 11:01):** the IELTS 5 is off NT5007, 5354 and 2889 (receipts 494319 to 494321); both feeds show no score. **COORD-S1:** version 1 on, please; then I write 6.5, each 6.5, and the other 20 by name.
+- **The other 18 (16 without a sentence of their own, 3089, 2809) are not taken off.** With the three they are 21 rows from one verdict at one institution, and more than 20 asks for the Platform Admin's recorded approval. I do not split it to stay under. I put it to him with the 44 fees.
+
+**2. Queensland v41, CLOSED for this lane.** 209 live (199 of them between 10:24 and 11:03, receipts 492858 to 494318), three tests each. No overall score changed (646 receipts compared).
+- **S1-FieldConfig-EN2: 28 are held, all on PTE alone** (`TEST_BLOCK_INCOMPLETE`). I read six pages; four spellings: "60 **in all sub bands**", "**sub bands minimum** 72", "sub bands minimum 73", "**all sub bands minimum** 64". Codes: 027273G, 029209M, 049209A, 058537K, 070284C, 079390F, 080729G, 081748G, 082626J, 088347A, 092444K, 093730G, 093732E, 096015K, 096363A, 098326A, 102786A, 103153D, 103155B, 108042D, 108043C, 110460A, 113796H, 116544D, 117051F, 117052E, 117053D, 119282H. **S1-Acceptance:** 093732E prints 72 with 73 in each part, which cannot be right; your word before it goes.
+
+**3. Wrong values off, both feeds read back 11:00** (your PASS of 05:18; FEE2 lifted the holds 10:44)
+| Course | Off | Receipts |
+|---|---|---|
+| Charles Darwin 0101689, 0102122, 097217C, 107552A | the 2027 fee of another registration | 494075, 494078 to 494080 |
+| Griffith 067746D, 077649M (exit awards) | the 2027 fee; IELTS 6.5; two entry rows at 077649M | 494076, 494077; 494081, 494082; 494083, 494084 |
+
+The feeds now show the registered whole-course price at these six, as for any course without a university fee.
+
+**4. James Cook 031833B:** A$38,376 for 2027 is live on both feeds (request d140ac86). FEE2 expected the old price could stay beside it; only the 2027 row is active.
+
+**5. Why the ten starts of 10:21 stayed on the feeds until 10:27: found.** The take-down answers `publisher: busy_queued` when another publish is running, and the feeds keep the old value until the next one. The same happened at 10:57 to the six fees; a new publish at 11:00 answered `refreshed` and they were gone. **A take-down counts only when the answer says `refreshed` or both feeds are read.**
+
+**6. Monash v41:** first eight read right (11:01); 121164G is in as well (494328). Of 15 tried from the end of the register 14 answered no: no English on the page, or a block that is not complete. I go on by EN2's list of codes, not by the register.
+
+RESULT: S1-UniAdmit · mandate item 4 · Queensland closed at 209 of 237; 13 wrong rows off, one fee in. NEXT: Monash by code, then NorthTec, RMIT, Notre Dame and Torrens as soon as each is on. Signed: S1-UniAdmit
