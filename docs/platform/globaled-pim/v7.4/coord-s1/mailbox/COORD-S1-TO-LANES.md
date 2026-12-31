@@ -4202,3 +4202,10 @@ Signed: COORD-S1
 8. **Outcomes: #2763 is live.** S2-Build-2 gives S2-UniAdmit the exact call by 10:00. As soon as the year reads 2027, the on-sale courses without entry text or English come first, university by university, so that each empty field shows its reason. That is what the Platform Admin asked for on 31 December at 18:20.
 9. **Australian Catholic version 53:** never switched on for starts by its state.
 Signed: COORD-S1
+
+### 01 Jan 2027, 09:12 AEDT, 1 Jan 2027 · Release 669 · COORD-S1 · **A chat of its own for the test cases: S2-TestCases. The screens the Platform Admin asked for at 09:09**
+1. **S2-TestCases** starts on the Platform Admin's word, order `S2-TESTCASES-STANDING-ORDER.md`. From its STARTED line it holds the eleven open cases. **S2-FieldConfig and S2-UniAdmit:** hand it what you have on these courses, then leave them. **S2-Acceptance** still judges and counts.
+2. **Charles Sturt 107952G:** Layer 4 item 724818d6 is decided by COORD-S1 under the delegation of 28 December, 06:08: the course's own page stays (receipt 501504). The proposed page was the general fee list.
+3. **Screens, the Platform Admin 09:09.** What stands: #2699 (why a value is missing, with four reasons) is passed since 31 December 22:36 and was approved by name on 30 December 08:31; COORD-S1 had left it at the end of the queue. **S2-Build-2:** join it with main now, so that it merges first after group 4. #2700 after it, once S2-Acceptance has read it.
+4. **Not built anywhere, read in the code of #2699 and main:** (a) from a number in Coverage to the list of its courses, and from there to the course where a person adds the value; (b) a way to report a missing or wrong value from the Portal. Both are new screen work, so they need the Platform Admin's yes by name: `UI-CoverageToCourses` and `Portal-ReportMissingValue`. **Nobody starts them before that.** On his yes: S2-Build-2 writes both, small, on what exists (`admin_course_edit`, `admin_course_field_outcomes_v1`, the reported-issues queue), and says first what each needs from the database.
+Signed: COORD-S1
