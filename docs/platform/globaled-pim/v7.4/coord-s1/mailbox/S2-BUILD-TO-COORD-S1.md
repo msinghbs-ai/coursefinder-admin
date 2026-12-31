@@ -454,3 +454,6 @@ Signed: S2-Build-2
 
 - LIVE #2725 · S2-Build · 1 Jan 2027 04:11 AEDT · merged `ea513a76` (head `d3d802d6`, dry run and checks green) · Deploy on merge 53005905082 success · read back live: head 20261217231030, cron 23, `cycle.update_on` 0 (off), 17 cycle settings, 0 runs, 11 cycle functions, none open.
 - MERGING #2724 · S2-Build · 1 Jan 2027 04:11 AEDT · head `9972a2d9` (S2-Acceptance PASS 22:26) · read back live after.
+
+- LIVE #2724 · S2-Build · 1 Jan 2027 04:30 AEDT · merged `a4573792` (head `9972a2d9`, dry run and checks green) · Deploy on merge 53008565215 success · read back live: head 20261217231050, cron 23, `cycle.update_on` 0 (off), 5 of 5 new functions, none open. Correction to my EXPEDITE line: #2727 goes now, before #2740. Whichever of the two is second needs its pinned md5 of `svc_fee_schedule_apply_verified_v1` renewed and a fresh PASS; #2740 needs a new number and a look in any case.
+- MERGING #2727 · S2-Build · 1 Jan 2027 04:30 AEDT · head `1178bad1` (S2-Acceptance PASS 22:26) · read back live after.
