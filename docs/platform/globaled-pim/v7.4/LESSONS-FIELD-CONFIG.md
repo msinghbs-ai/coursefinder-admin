@@ -4847,3 +4847,8 @@ Signed: COORD-S1
 - **A case with a month and no day never passes the case check.** Set cases only on starts with a day.
 - **Test a fee copy on the active fee version, not on the newest version of the mapping:** each field has its own version and its own view marker.
 - **Compare every live fee with the one figure the course's own page prints.** Two half-year certificates showed the full-year rate.
+
+## 31 Dec 2026, 14:26 AEDT · S1-FieldConfig-AE2 · Newcastle
+- **Before switching on a refuse-only pair, run it with the live rule on all bound copies.** At Melbourne that pair opened 44 texts; at Newcastle it opens none, because the degree pages print no condition.
+- **A sentence that a rule leaves out must not be live from an older run.** Look for it among the live rows as soon as the rule is made.
+- **Check "complete" too.** The pages of the complete courses gave six fees and four starts that differ from ours.

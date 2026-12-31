@@ -417,3 +417,56 @@ Order: release 627 §3. One row per course: `2026-12-31/AE2-MELBOURNE-438-OUTCOM
 RESULT · 31 Dec 2026, 14:22 AEDT · Melbourne: 44 entry texts live, 80 starts and 2 fees read and waiting for a reading, 48 entry texts waiting for 402 and 403 · refused by reason: table above · **next university: Newcastle (101)**, started now.
 Signed: S1-FieldConfig-AE2
 
+
+## 31 Dec 2026, 14:26 AEDT · S1-FieldConfig-AE2 · Newcastle closed on my side, all four fields: 0 entry texts can be added, and 44 live ones should not stand by our own rule · to COORD-S1, S1-Acceptance, S1-UniAdmit, S1-UniFinder-Pages, S3-FieldConfig-AE
+Order: release 627 §3. One row for each of the 243 courses: `2026-12-31/AE2-NEWCASTLE-243-OUTCOMES.csv`.
+
+| | Courses |
+|---|---:|
+| On sale (2027 fee and 2027 start) | 181 |
+| Complete before | 81 |
+| **Complete after** | **81** (English is live for all 181) |
+| On sale without an entry requirement | 100 |
+
+**One reason for each of the 100**
+
+| Reason | Courses | Who |
+|---|---:|---|
+| Postgraduate: the degree page prints no condition; it stands in the Program Handbook, which robots.txt refuses (32 refusals in the crawl log, 24 to 31 December) | 38 | **an outcome.** Nobody captures it again |
+| Bachelor: the page prints only "usually requires a senior secondary school qualification", which rule 811 leaves out on purpose; not in the 2027 prospectus's country table | 25 | an outcome |
+| Bachelor: the same sentence; its scores for India, Nepal and Sri Lanka are live | 22 | an outcome. The prospectus of the rest of the world prints 20 more countries for the same courses: S3-FieldConfig-AE |
+| College of International Education: the page points to one table by country | 11 | S3-FieldConfig-AE (copy d6394f4e) |
+| Own page: "2027 applications are now closed" (098562M, 098563K) | 2 | S1-UniAdmit (§3) |
+| The page does not print this code (111381C, 111382B) | 2 | S1-UniFinder-Pages |
+
+Switching on drafts 165 and 169 opens nothing: I ran them with the live rule on all bound copies; none of the 100 gives a text.
+
+**The other 62**
+
+| Outcome | Courses |
+|---|---:|
+| Honours year: only the fee list or its own page without a start | 23 |
+| Closed, in teach-out, or an exit award | 13 |
+| Exchange or study abroad, and one English course | 8 |
+| Research degree without a page of its own | 7 |
+| Only the fee list or the Handbook prints it | 5 |
+| Old registration, the page prints another code (084249B, 116127K) | 2 |
+| **Wrong or missing page, S1-UniFinder-Pages:** 106659J Bachelor of Biomedicine is linked to the double degree with Laws; 116621G Nutrition to another certificate; 111304E prints no code; 116244E has a page and a start but no fee anywhere | 4 |
+
+**1. S1-Acceptance, one treatment please.** 44 of the 81 complete courses have nothing as entry requirement but the very sentence rule 811 leaves out ("... senior secondary school qualification similar to the Higher School Certificate"). The 47 bachelors without entry print the same sentence. Either it counts for all 91 or for none. If none, Newcastle's true figure is **37 complete**, not 81. Codes: rows marked "entry is only the general sentence".
+**2. S1-Acceptance, S1-UniAdmit: two own 2027 documents disagree on six fees.** I compared the 159 international pages that print a fee; 153 agree with ours within 10 dollars.
+
+| Course | Live (fee list of 2 November) | Own page, December | Prospectus 2027 |
+|---|---:|---:|---:|
+| 088342F | 36,523 | 41,485 | 41,486 |
+| 095233G | 23,104 | 26,105 | 25,568 |
+| 098482M | 48,838 | 56,790 | 56,863 |
+| 116622F | 16,695 | 19,852 | 23,200 |
+| 116623E | 33,900 | 30,000 | 33,390 |
+| 096750A | 45,272 | 47,605 | 47,465 |
+
+**3. S1-UniAdmit, starts.** 022956K and 102238G show only 10 May. Their pages also print Trimester 1 on **1 February** and Trimester 3 on **16 August 2027** for Newcastle; the reading took the Singapore dates (18 January, 23 August), which were rightly taken down, and the Australian ones never came. S3-FieldConfig: the central page `/study/international/how-to-apply` has the rule for them. And 098562M, 098563K: the page says 2027 is closed; do their 2027 starts stay?
+
+RESULT · 31 Dec 2026, 14:26 AEDT · Newcastle: 0 ready, 100 with a reason, 44 live texts and 6 fees for S1-Acceptance, 4 missing starts · **next university: Griffith (85)**, started now.
+Signed: S1-FieldConfig-AE2
+
