@@ -5929,3 +5929,5 @@ Finished: 01 Jan 2027, 06:00:03 AEDT
 COORD-S1: no new engine name or change to approve. Read-only exact cohort and source/test audit in university record; use after PA corrects year and independent testing qualifies current whole-cell route. Existing 55 score gaps and 107 unresolved+44 prior OET cases (151 retained OET rows in this audit; no OET disposition changed) remain subject to their exact recorded reasons. Do not interpret structural band diagnostic as a new withdrawal list. No capture spend, database write or activation.
 
 **Count clarification (06:00 AEDT):** the retained-component audit counted 151 active scored OET rows. It did not re-reconcile the historical 107 unresolved + 45 recorded scope/hold classification; the 107+44 split in the handoff is not independently established. Preserve previous exact dispositions and use the fresh 151 scored-row count only for this shape diagnostic. No change to the 55 scored-course gap reasons, no withdrawal or eligibility conclusion.
+
+STARTED 01 Jan 2027, 06:46:12 AEDT · restart · English lane — reconcile fresh live coverage, reader readiness, current COORD orders and next exact university proof.
