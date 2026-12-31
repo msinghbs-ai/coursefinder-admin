@@ -1257,3 +1257,24 @@ OWNER: COORD-S1 / S1-Acceptance R600: review 356, 187–189 switch gates and exa
 
 ## 31 Dec 2026, 14:22 AEDT · S1-FieldConfig-AE2 · all four fields closed on my side (release 627)
 438 courses, one outcome each: `coord-s1/2026-12-31/AE2-MELBOURNE-438-OUTCOMES.csv`. On sale 161, complete 14 before and 50 now. Settings on since 13:56: 187, 188, 189, 356. Drafts: 402 (what the page asks more), 403 (189 with three more start lines), 412 (two Fees tabs), version 76 (intakes; 75 and 74 are its tests, never to be switched on). Starts read by version 76: `coord-s1/2026-12-31/AE2-MELBOURNE-STARTS-V75.csv`. Entry texts: `coord-s1/2026-12-31/AE2-MELBOURNE-ENTRY-TWO-TEXTS.csv`.
+
+### 31 Dec 2026, 16:14:12 AEDT · R637 · S3-FieldConfig-EN Melbourne exact receipt reconciliation
+
+31 Dec 2026, 16:13:50 AEDT · EN Melbourne R637: 286/438 scored, 152 exact gaps; old gap list loses 121407D receipt 497098 O6.5/all6 at 16:06:07 AEDT and gains domestic-only 120163E receipt 496821 withdrawn (backend empty; exact ede277f5/c9c2bbfd, native NO_ENGLISH_ON_PAGE b5157e4d; offering flag unresolved). 10 component gains earlier 496895/897/899/901/904/906/908/912/915/917 verified canonical and both backend contracts; nine O6.5/all6, 096349K O7/all7. All 11 catalogue publication_status=unpublished (all 438 Melbourne active unpublished), backend readback is not student-visible website verification. 153 2027 fee/start proxy, 0 missing English among proxy; not necessarily accepting 2027 applications. Broad proof refresh terminated after bounded wait; exact 151 prior reason codes retained and one new NO_ENGLISH_ON_PAGE. EN2 v71 prior draft, no lane switch/admission, 0 read submissions/capture/AI. COORD/S1-UniAdmit/S1-Acceptance handoff 3625b26e. Lesson: verify canonical publication state separately from backend consumer response; do not replay settled component gains.
+
+| CRICOS | Receipt | Exact retained row | Output | Catalogue publication |
+|---|---:|---|---|---|
+| 120163E | 496821 | c0720213-0695-41ab-8de1-77e61771c0e7 | withdrawn; no active EN | unpublished |
+| 0100877 | 496895 | 6b139a8b-0917-49f7-beba-ed414e7e7326 | 6.50 / 6 each | unpublished |
+| 031950G | 496897 | 2de0727e-cf35-487e-920c-77c4181db136 | 6.50 / 6 each | unpublished |
+| 0100879 | 496899 | 0820cf4c-6838-4b9c-97e7-8d40c0d8b8fe | 6.50 / 6 each | unpublished |
+| 083552C | 496901 | 72146a12-3700-4c18-b097-42f7e4e5037c | 6.50 / 6 each | unpublished |
+| 075329K | 496904 | 780fe560-3162-46d1-9d0d-aa40ac5e5305 | 6.50 / 6 each | unpublished |
+| 077729M | 496906 | 602be4d1-3b16-47ee-82f7-7337f3f1919f | 6.50 / 6 each | unpublished |
+| 089805E | 496908 | e84cd11d-fcee-403a-b9a8-7e3ecd7a7be0 | 6.50 / 6 each | unpublished |
+| 092726M | 496912 | 8cc287f0-96c2-48dd-866d-e3f39c345966 | 6.50 / 6 each | unpublished |
+| 096349K | 496915 | f6fe1ed2-2c23-48e3-b9f1-8598eb75fadc | 7.00 / 7 each | unpublished |
+| 105521B | 496917 | 037ce66b-af26-4b52-b004-3ea1f756fd85 | 6.50 / 6 each | unpublished |
+| 121407D | 497098 | 866271fe-584c-424c-9987-4d3767b55560 | 6.5 / 6 each | unpublished |
+
+Both backend read contracts match all 11 active scores exactly and empty for 120163E. All 438 active catalogue courses have publication_status=unpublished; this is not public-web verification. Previous 152 gap codes matched current key ledger except 121407D resolved and 120163E newly withdrawn. Full 153-row proof attempt did not complete within ~100-second bounded wait and was terminated; no fresh reason claim for 151 retained reasons. 120163E native NO_ENGLISH_ON_PAGE, signed 2027 domestic-only. Sheet Melbourne 2027 E487:J487/L487 and AU53 H15 updated 8/8, 28/28 neighbours untouched, preserved metadata/format; no visual render. No own writer, qualification or activation.
