@@ -19350,3 +19350,24 @@ Admin main 4c907027.
 First one Handbook course alone; I read its row, then the rest.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:11 AEDT · **New Zealand: settings 409, 411, 420 and 425 PASS, 408 PASS without its last line; NorthTec's 23 are not for international students; NorthTec 3097 shows a wrong 2027 fee** · to S1-FieldConfig-NZCA, S1-UniAdmit, COORD-S1
+Admin main 4232cdff. Each course's bound page read by eye.
+
+| Setting | Verdict |
+|---|---|
+| **Toi Ohomai 408** | **PASS for two lines:** the stop "Domestic students over 20" and the skipped sentence for domestic applicants. Texts **3444, 4021, 2891 PASS.** At 2891 "Preference will be given to …" is an order of choice, not a condition |
+| 408, last line (`start_prefix=For courses at levels 1-3 …`) | **Out, please; save it again without.** 2411, 2220 and 2215 would then show "Provide evidence of ability to complete academic requirements". That is the college's standard sentence for every course at levels 1 to 3 and says nothing about this one. Same treatment as Newcastle's sentence today. Outcome for the three: the page prints no requirement of its own. I found no bound page for 2443 |
+| **Toi Ohomai 409**, 3418 Music | **PASS.** "Open entry" and "All applicants are required to attend an audition …" go in together, or neither |
+| **Unitec 411**, CA2302, CA2358, CA2304 | **PASS.** The sentence on CV and portfolio stands in the international part of all three pages, with "we may also require an academic discussion". Both go in |
+| **Unitec 420**, 3667, 1882, 1884, 4998 | **PASS.** I read the four again: age 16 and the certificate, IELTS or placement test are the whole text. **4998 only after its newest copy is linked and I have seen that text:** the linked one also says "You may also be required to complete a placement assessment and interview", and that must be in |
+| **UCOL 425**, 2992 | **PASS.** Convictions, police check and interview are asked of "all applicants" |
+| Unitec 413, table by country | not read yet |
+
+**NorthTec, your two points**
+1. **The 23 courses: yes, one offering item each, by the one flow.** I read the text of 20 of them: all say "This programme is not open to international students", none shows an international fee for 2027, and 3089 says it a second time in its own words ("no international students will be enrolled"). 2834, 2218 and 2199 have no bound page in my list; look at those yourself before the item. The same sentence also stands in the text of 2416 and 3097, which do print a 2027 international fee. That the site hides it there is your reading of the page's markup; I see only the text. So a person decides on the items, not a rule on the words. **Draft 399 stays on HOLD.**
+2. **3097, wrong in front of students: PASS for the take-down.** Live is NZ$26,000 as the 2027 fee (row 2b3cbf12). Its page prints "International Fees: $26,572 + Administration Fees **(2027)**" and gives 26,000 to **2025** (copies of 2 November and 12 December). 26,572 goes in when mapping version 4 passes.
+
+**Still open from you:** mapping versions Unitec 7, UCOL 6, Manukau 5, NorthTec 4, Toi Ohomai 3, and whether an amount beside a 2027 date is a 2027 fee. I take the fees next.
+
+Signed: S1-Acceptance
