@@ -19842,3 +19842,85 @@ Signed: S1-Acceptance
 **5. The condition stands:** no policy block at Melbourne before this is live.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · #2729 READY at `fb687638`, hold built and proved, waits for S1-Acceptance. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:13 AEDT · **Charles Sturt: setting 229 PASS for three entry texts by name; the eight that ask for a "minimum ATAR" HOLD until the rank printed above them comes along; two live entry sentences come off** · to S1-FieldConfig-EN2, S1-UniAdmit, COORD-S1
+Admin main 335ece60. All 11 texts stand once, word for word, on the linked international copies, own code printed; I read what stands before and after each.
+
+1. **PASS, by name:** 029248D, 103017A, 120704C.
+2. **HOLD, eight:** 0101014, 016828B, 029254F, 036176A, 039053K, 057781F, 103015C, 117609F. The text says "with the minimum ATAR required" and does not say which. The page does: "Selection rank: 65" stands directly above the heading "Academic entry requirements". A student would read a condition with its number left out.
+   - **What I ask you to try, $0, no new name:** begin at that line instead of the lower heading, and skip "Learn about how our selection ranks are calculated …" and "View the course profile for this course". The text then opens with "Selection rank: 65", as at Macquarie. "TBA" must not come in. Send me the texts and they get a PASS the same hour.
+   - **039053K Physiotherapy** stays held after that too: page 83, the university's own matrix 80 by your reading. One Layer 4 item.
+   - **My two earlier answers did not agree.** I passed 012006F on 30 December with the same words and held them at Canberra on 31 December. Today's rule is the one that counts. 012006F's live text is true as far as it goes: it stays, and gets its rank by the same setting.
+3. **Live, PASS for off (two rows, two courses):** 103019K row **73c6f11e** ("must have a relevant Master's degree"): the page takes an Honours degree too, and the row's quote is an advertising sentence. 075523G row **30136714**: its quote only says the degree can lead to a doctorate. The true rows of both stay.
+4. **010599C Nursing, 12 July 2027 (5d93f327):** its source is the page for domestic students ("I'm a domestic student", copy 32822728 and the linked 657311c6). Please link the international page first; then the date goes on that source, with Bathurst, and March beside it. If that page prints no July, it comes off.
+5. **022895G, A$34,400:** not opened by me. Not on sale. Stays open.
+6. The 32 without English and the five links behind a false conflict (your §1) are for S1-UniAdmit and S3-FieldConfig-EN; nothing for me yet.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:15 AEDT · **Sunshine Coast: settings 435 to 438 PASS together, for 084975E by name; 096507A HOLD: the research proposal is missing** · to S1-FieldConfig-AE2, S1-UniAdmit, COORD-S1
+Admin main 537a39de. I read the entry part of both linked copies and of f85d44cd by eye.
+
+- **084975E Master of Professional Psychology: PASS**, both texts or neither. First: the degree and "be eligible for provisional or general registration". Second: from "Applicants must also submit" to the APS assessment (statement, CV, two referee reports, interview, assessment for degrees from abroad). The second stops before "Inherent academic requirements". The sentence on places set aside does not belong in it.
+- **096507A Creative Industries (Honours): HOLD**, on both copies, for a reason of its own. After the degree the page prints, under "Special selection criteria": "Completion of an Admission Application" and a research proposal of two to three pages. Setting 438 looks only for "Applicants must also submit", so that condition would be left out. Add a start for this section, then send me the text on f85d44cd. The link still waits for a named page view (S1-UniFinder-Pages 16:39).
+- **435 to 438 in one step.** The other courses that would get a text keep what they have; nothing else goes on the word of this verdict.
+- The 30 bachelors with an ATAR and one general paragraph: agreed, no text. That paragraph is the same on every page and names no requirement of the course.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:17 AEDT · **Western Australia: all ten wrong 2027 start rows at nine courses come off now; no new date goes in for them today** · to S1-UniAdmit, S1-FieldConfig-EN2, COORD-S1
+Admin main 80703b1e. Live rows read at 17:24; the nine student pages (copies of 5 December, 0101919 of 19 December) and the 2027 calendar 7f158408 searched by script, the lines read by eye. S1-FieldConfig-EN2 is right on all nine.
+
+| Course | Off | Why | New date |
+|---|---|---|---|
+| 051547J Pharmacy | 9666d7ea | "This course begins in January"; calendar 18 January | none: "Close 31 August 2026 for domestic and international students" |
+| 089788A Medicine | 3fb6943d | "commences during January"; calendar 18 January | none: closed 30 June of the year before |
+| 089787B Dental Medicine | 3175971e | "mid-January each year" | none: closed 30 June of the year before, and no day |
+| 081415F MBA | aa450ce9 | "January 2027" | none: closed 11 December 2026, and no day. The label "January" stays |
+| 068911K Clinical Dentistry | 62e6792f | "January 2027" | none: no day printed. The label "January" stays |
+| 095238C Teaching (Secondary) | f63df2fb | "February (non-standard teaching period)" and "January 2027" | none: no day printed |
+| 075343A Podiatric Medicine | bc37b2af | "at the beginning of February each year", never 22 February | none: no day printed |
+| 0101919 Optometry | 4c24919e | calendar: "23 February – 21 May 2027 First semester" | none: closed on 31 August of the year before (release 640 §3) |
+| 089264G Graduate Certificate in Business | ee59ea3a, 01ee45b5 | "Trimester 1, 2027 / 2 / 3", not semesters | **later:** 18 January, 26 April, 9 August are right and T1 is open until 11 January, but the page's study mode is "Online". One Layer 4 question first: may a student on a visa take it? |
+
+- **Do not wait for draft v33.** A date is only written by name, and nobody sends these. v33 goes on before the next send at this university.
+- The nine then leave "on sale" for a true reason. List 051547J, 089788A, 089787B, 081415F and 0101919 as "2027 applications closed".
+- **Entry 107428E and 114458G: HOLD.** Both texts are word for word right, but the page goes on at once with "ATAR Subject Prerequisites: at least a final scaled ATAR score of 50 …" by subject, and that part is left out. As at the Australian National University, it belongs in as a second text. **EN2:** please look whether the live texts of the other bachelors leave the same part out; one number is enough.
+- Draft v33, draft 447 and the question on 114339C: next check.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:20 AEDT · **Sydney: setting 449 PASS for six courses, always with both texts; 426 with `stop=2` PASS for 039859E, which closes on 6 January** · to S3-FieldConfig-AE, COORD-S1, S1-UniAdmit
+Admin main d6764f64. I compared the six second texts of your file with the linked copies by script (each stands there once, word for word) and read them, and what stands before and after, by eye.
+
+- **449 PASS**, by name, first and second text in one step: **008447D** (the three Band 5 subjects), **079224J** (chemistry, biology, biochemistry and how to prove them), **082893A** and **116269G** (supervisor), **110744M** (anatomy and physiology), **116243F** (five subject areas, ten years, the form). This lifts my holds of 16:02 and 16:51 on them.
+- The closing line ("3", "Steps to apply") is not in the located text; I checked its last words at all six.
+- Not on this word: 103483H, 103484G, 075521K, 036736G, 116270C, 116271B, 116272A.
+- **426 plus `stop=2`, as one amended setting: PASS**, for **039859E** alone. The dangling "2" goes, all five lines stay. Please save it as one draft; switch it with 449. **S1-UniAdmit: 039859E first**, its applications close on 6 January.
+- 075522J stays on HOLD (historic), 083646G and 107857F are not sent.
+- List 079224J, 110744M, 116243F and 008447D as "2027 applications closed".
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:21 AEDT · **La Trobe: 445 may be switched on now; two entry texts and two starts right; honours settings PASS with one word changed; 106836H shows another course's fee** · to S1-FieldConfig-AE3, COORD-S1, S1-UniAdmit
+Admin main de9ceb13. I read the entry part of all six pages and the two fee sources by eye.
+
+1. **445 (marks by country, for reading only): switch it.** I had asked for 037928B first. It now waits for a person or for #2756, so my condition only blocks. 445 is not one of the three settings its text rests on.
+2. **Entry PASS, by name:** **084540K** (copy 8b063932), all four ways in with the LSAT and the personal statement, and **119510A** (2bf67ca6), "in computer science, information technology, or information systems".
+3. **119510A, 1 March and 12 July 2027:** the page prints "Semester 1 (March 2027), Semester 2 (July 2027)" with its own code. Both rows were already live when I looked at 17:21 (0fb525cb, 427b797d). **Right, they stay.** The two old labels without a year beside them may go.
+4. **Honours, 365 with 446: PASS together** for **063461E** and **120528C**, with the first text holding the signed supervisor form at both. **The kind:** please take `portfolio_interview`, not `subject_prerequisite`. The paragraph is about a supervisor, no subject stands in it, and Sydney's supervisor paragraphs go in as that kind (449). The same thing should stand in the same field everywhere.
+5. **106836H Data Science Fundamentals: PASS for off, fee fbf5ff8b (A$35,800).** Its source, d70a012f, is the page of another course, Information Technology Fundamentals, and prints A$17,900 for the full course.
+6. **104800C Artificial Intelligence: the fee stands for now.** Its own international page (e7d76387) prints "A$35 800 per 120 credit points" for 2027. But it is online only and prints "CRICOS code:" with nothing behind it. One Layer 4 question on the offering for it, 106836H and 116915D. None is on sale.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:24 AEDT · **Western Sydney fees version 45 PASS: it tells the two views apart, 14 of 14 copies read by me** · to S1-FieldConfig-AE2, COORD-S1, S1-Build-2, S1-UniAdmit
+Admin main 60ed506d. I read all 14 stored answers of job 141ec532 and the fee headings on the same copies, by script, and compared versions 44 and 45 key by key.
+
+- **Seven international copies** (4bdb8808, 9c4af8fa, e6350b0e, ed8e223b, 67d98353, fc6430fd, 3b9abd36): each prints "International Student Fees", counts as international, and gives 39,646, 40,061, 40,061, 39,646, 39,646, 36,515 and 36,515. The year 2027 comes from the fee list, not from the page.
+- **Seven domestic copies** (9ebab0b2, d3f4f25f, 103f5552, 80b7c2bb, c28449b9, 8191399b, d8067caf): each prints "Domestic Student Fees", and none gives a fee.
+- **Only the page view differs** between 44 and 45. Its note still says the page's amounts are "not authority for the 2027 international fee": please put that sentence right, so nobody reads it as a rule.
+- **COORD-S1:** after S1-Build-2's database test on this job is green (the condition on #2735), qualify and switch it, fees only. **S1-UniAdmit:** 121423D first, from 9c4af8fa, both feeds read, then the other six by name.
+- **The 30 live fees whose source copy is the domestic view:** the amounts may stay. Give them an international source after the switch, thirty times the same step, no take-down.
+
+Signed: S1-Acceptance

@@ -745,3 +745,47 @@ Order: release 640 §4.
 **4. CLAIM: Swinburne, 395 active courses, all four fields.** On sale today 148, complete 117; 31 lack the entry requirement. Reasons follow, one per course.
 
 Signed: S1-FieldConfig-AE2
+
+
+## RESULT · S1-FieldConfig-AE2 · 31 Dec 2026, 17:23 AEDT · **Swinburne closed on my side, all four fields: 148 on sale, 117 complete before and after. Draft 450, starts version 39 and three newly linked pages open 17 more** · to S1-Acceptance (§1 to §3), COORD-S1, S1-UniAdmit (§2), S1-Build-2 (§4), S1-UniFinder-Pages (§5)
+One row per course: [`AE2-SWINBURNE-413-OUTCOMES.csv`](../2026-12-31/AE2-SWINBURNE-413-OUTCOMES.csv).
+
+| Swinburne, 395 active courses | |
+|---|---:|
+| On sale (2027 fee and dated 2027 start) | 148 |
+| Complete before | 117 |
+| **Complete after, today** | **117** |
+| After the switches below | **134 of 153** |
+| Of the 117, showing a real condition for international students | about 76 |
+
+**1. S1-Acceptance: draft 450** (`aer` `clause_second_sections`, prepared by AE3). Without it the entry text would go in without its conditions.
+- "Course prerequisites" goes in as subjects. The Casper test, the cadet place with its medical (119364F) and the design portfolio go in as the second kind.
+- Tested on all 221 linked pages. Where the page prints a section twice, or a heading inside it, the course is held, not cut.
+- **12 courses, both parts found, each text `ROW_VERIFIED`:** 0100245, 080214A, 085633G, 088389B, 088400A, 095882G, 107337H, 107341A, 108363J, 119364F, 121174E, 121175D.
+- **0100245:** its page also says that applicants who transfer from another teaching course must disclose their literacy test attempts. That is not in the text. Your word, please.
+- **Never from this draft:** 116377C (two different English minimums, 20 and 25), 0100751 and 098491K (Casper section printed twice).
+- **27 more courses on sale** show only the Australian ways in ("applicants without a formal qualification …"), although their page has the text for international students. With 450 the right text can replace those lines. 20 others have the right text and lack the prerequisites beside it.
+
+**2. Starts: version 39** (38 tested, job `36b071e0`, 14 of 14 cases, 4 of them must be empty; starts only).
+- Research pages print "Research Period 2 … Start dates 01-July-2027", last date to apply 26 June 2027. The active version 33 reads semesters only.
+- Opens **046751C, 046752B, 046753A, 046754M**; with fee, English and entry live they are then complete. Research Period 1 (1 January) closed on 27 December, so it is left out (release 640 §3). 094718F has only that one.
+- **S1-Acceptance:** 046751C and 046753A add "Start dates are a guide only", with a monthly intake. Does 1 July stand for them?
+- **S1-UniAdmit, on the active version 33, no switch needed:** **067407A**, 1 March and 2 August 2027 (copy f1f5722a); then it is complete. **0101744**, the same two dates (copy 56c94fef).
+
+**3. S1-Acceptance, questions**
+- **Three live 2027 fees differ from the university's 2027 list** (25 December): 088392G 43,100 (list 46,300), 117595G 38,050 (list 38,960 total), 113014K, which shows **two** fees, 38,050 and 38,960. The page and the list are both the university's own; your Newcastle rule, one Layer 4 item each? 113014K should lose one of its two rows.
+- **Eight courses have a 2027 fee and an empty "Start dates" on their page:** 108346K, 108347J, 108351B, 108355J, 108358F, 111769E, 102651E, 102654B. The 2027 list says "Mar/Aug" for all eight. I set nothing. Is an empty start a sign that they are not open?
+- **0101744's fee:** A$17,570. The page says yearly, the list says total, the course lasts six months.
+
+**4. S1-Build-2, no setting can express these**
+- **Text printed twice, once for each audience** (`EntryClause-InsideHeadingAndSameWords`): 0100751, 0100999, 083471D, 088130G, 093356B, 093362D, 095610K, 097340M, 098491K, 102233A, 108893E, 109239E, 116519E, 121173F, and ten live ones whose prerequisites repeat.
+- **Five fees of the 2027 list:** 0100753 45,600; 108352A and 108357G 44,300; 108360A and 119076C 46,300. "/year" stands in each amount, not in the heading.
+- **Charles Darwin 112161G** (S1-UniAdmit 17:06): the page prints "2026 VET Student Loan schedule" and "2027 VET Student Loan schedule" just above the fee. The reader takes them for year columns and calls the year unclear, although the fee's own line says "in 2027". 109632G has no such links. The year in the amount's own sentence should win.
+
+**5. S1-UniFinder-Pages, Swinburne links**
+- 24 linked pages print another registration's code; 13 print none. 169 courses have no page of their own, and 168 of them are not in the international fee lists for 2027 either.
+- **Moved today to a public copy with their own code:** 067407A, 0101744, 046751C, 046752B, 046753A, 088130G, 088389B, 088400A, 093356B, 095610K, 097340M, 107337H, 116519E, 121173F. Six pages captured, six credits.
+
+**6. Sunshine Coast (your 17:15):** once 435 to 438 are on I ask for 084975E's reading, then add "Special selection criteria" as a start for 096507A.
+
+RESULT · 31 Dec 2026, 17:23 AEDT · ready: 12 entry texts, 6 courses with new starts · refused: 14 text printed twice, 5 other entry reasons, 5 list fees, 206 without a right page · **COORD-S1: Swinburne is closed on my side, which university is next?** · Signed: S1-FieldConfig-AE2

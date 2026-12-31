@@ -1,0 +1,414 @@
+course_code,title,status,on_sale,complete,field,reason,who
+001742J,Master of Information Technology,active,yes,yes,Complete,entry line is a real condition for international students,
+008343A,Master of Science (Research),active,no,no,Start,own page prints the 2027 fee and no start date,none until the page prints one
+0100245,Bachelor of Education Studies,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+0100318,Bachelor of Laws/Bachelor of Criminal Justice and Criminology,suspended,,,Not active,not counted,
+0100750,Master of Teaching (Secondary),active,yes,yes,Complete,entry line is a real condition for international students,
+0100751,Bachelor of Education (Primary),active,yes,no,Entry,"every applicant must sit the Casper test, and the page prints that section twice",S1-Build (same words)
+0100752,Bachelor of Health Science/ Bachelor of Arts,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+0100753,Bachelor of Psychological Sciences/Bachelor of Criminal Justice and Criminology,active,no,no,Fee,"page prints no international amount; the 2027 list prints A$45,600 a year in the row, not in the heading",S1-Build
+0100754,Bachelor of Psychological Sciences (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+0100999,Master of Dietetics,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+0101392,Bachelor of Education (Early Childhood Teaching),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+0101744,Postgraduate Qualifying Program,active,no,no,Fee,"starts 1 March and 2 August 2027 readable now (56c94fef); fee 17,570: page says yearly, list says total",S1-UniAdmit starts; S1-Acceptance fee
+0102124,English Language Intensive Course for Overseas Students (ELICOS),active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+030775D,International Study Abroad Program,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+030776C,International Study Abroad Program,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+031146C,International Exchange Program,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+031147B,International Exchange Program,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+040936J,Master of Entrepreneurship & Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+046751C,Master of Arts (by Research),active,no,no,Start,page prints 1 July 2027 (apply by 26 June); version 39 reads it. 1 January closed on 27 December,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+046752B,Master of Business (by Research),active,no,no,Start,page prints 1 July 2027 (apply by 26 June); version 39 reads it. 1 January closed on 27 December,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+046753A,Master of Design (by Research),active,no,no,Start,page prints 1 July 2027 (apply by 26 June); version 39 reads it. 1 January closed on 27 December,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+046754M,Master of Engineering (by Research),active,no,no,Start,page prints 1 July 2027 (apply by 26 June); version 39 reads it. 1 January closed on 27 December,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+051281G,Graduate Certificate of Engineering (Advanced Manufacturing Technology),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+051284E,Master of Engineering (Advanced Manufacturing Technology),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+054543M,Master of Science (Network Systems),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+054810G,Bachelor of Business Information Systems,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+055215G,Graduate Diploma of Science in Biotechnology,active,no,no,Start,own page prints the 2027 fee and no start date,none until the page prints one
+055216G,Master of Science in Biotechnology,active,yes,yes,Complete,entry line is a real condition for international students,
+060728G,Bachelor of Science,suspended,,,Not active,not counted,
+061687C,Graduate Certificate of Engineering (Civil),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+061689A,Master of Engineering (Civil),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+061755G,Master of Information Technology (Professional Computing),active,yes,yes,Complete,entry line is a real condition for international students,
+063365E,Bachelor of Aviation,active,yes,yes,Complete,entry line is a real condition for international students,
+063366D,Bachelor of Business,suspended,,,Not active,not counted,
+063370G,Bachelor of Aviation (Management),suspended,,,Not active,not counted,
+064187K,Associate Degree of Aviation,active,no,no,Link,"linked page prints 119364F, not this course",S1-UniFinder-Pages
+064191C,Doctor of Philosophy,active,no,no,Fee,fee differs by field of research; no single amount,S1-Acceptance
+066770A,Bachelor of Engineering (Civil Engineering)/Bachelor of Commerce,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+067096M,Bachelor of Information and Communication Technology,suspended,,,Not active,not counted,
+067212A,Master of Practising Accounting,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+067213M,Graduate Diploma of Professional Accounting,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+067406B,Master of Professional Accounting (Graduate Entry),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+067407A,Graduate Certificate of Professional Accounting,active,no,no,Start,today's copy f1f5722a prints 1 March and 2 August 2027; the active version reads them,S1-UniAdmit
+069127D,Bachelor of Engineering (Civil Engineering),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+069918F,Master of Business Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+069920A,Master of Commerce (By Research),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+070216D,Graduate Certificate of Business Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+070386G,Graduate Diploma of Business Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+073081A,English for Academic Purposes (ELICOS),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+073082M,Master of Engineering Science (Network Systems and Telecommunications),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+073085G,Master of Engineering Science (Civil),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+073086G,Master of Engineering Science (Advanced Manufacturing Technology),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+073087F,Bachelor of Aviation (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+073629C,Bachelor of Science (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+073784C,Bachelor of Business Administration,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+073785B,Bachelor of Information and Communication Technology (Network Design and Security),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+074405M,Graduate Certificate of Construction Management,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+074406K,Master of Construction Management,active,no,no,Link,"linked page prints 107394K, not this course",S1-UniFinder-Pages
+074408G,Graduate Diploma of Construction Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+075389J,Graduate Certificate of Marketing,active,yes,yes,Complete,entry line is a real condition for international students,
+075390E,Graduate Diploma of Marketing,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+075393B,Master of Marketing (Global Leadership Program),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+075454E,Master of Business Administration / Master of Strategic Foresight,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+075576F,Master of Social Investment and Philanthropy,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+075583G,Graduate Certificate of Business Administration,suspended,,,Not active,not counted,
+075585E,Master of Business Administration,active,no,no,Link,"linked page prints 102648M, not this course",S1-UniFinder-Pages
+077652E,Master of Business Administration/Master of Entrepreneurship and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+077669G,Bachelor of Health Science,active,yes,yes,Complete,entry line is a real condition for international students,
+077671B,Graduate Certificate in Engineering (Electrical and Electronic),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+077673M,Master of Engineering (Electrical and Electronics),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+077674K,Master of Engineering Science  (Electrical and Electronics),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+078080F,Bachelor of Circus Arts,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+078913C,Bachelor of Business Information Systems/Bachelor of Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+078917K,Bachelor of Computer Science,suspended,,,Not active,not counted,
+079129G,Bachelor of Design (Communication Design),active,no,no,Link,"linked page prints 079130D, not this course",S1-UniFinder-Pages
+079130D,Bachelor of Design (Communication Design) (Honours),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+079135K,Bachelor of Aviation/Bachelor of Business,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+079150M,Bachelor of Design (Honours),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+080205B,Bachelor of Engineering (Civil)(Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+080206A,Bachelor of Engineering (Electronics and Computer Systems) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+080207M,Bachelor of Engineering (Electrical and Electronic) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+080208K,Bachelor of Engineering (Mechanical) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+080210E,Bachelor of Engineering (Robotics and Mechatronics) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+080212C,Bachelor of Engineering (Telecommunications and Network Engineering) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+080213B,Bachelor of Engineering (Software Engineering) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+080214A,Bachelor of Arts / Bachelor of Science,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+080215M,Bachelor of Arts / Bachelor of Business,active,yes,yes,Complete,entry line is a real condition for international students,
+081124F,Bachelor of Engineering (Electronics and Computer Systems) (Honours)/ Bachelor of Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+081125E,Bachelor of Engineering (Electronics and Computer Systems) (Honours)/ Bachelor of Computer Science,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+081126D,Bachelor of Engineering (Electrical and Electronic) (Honours)/ Bachelor of Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+081128B,Bachelor of Engineering (Mechanical) (Honours)/ Bachelor of Business,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+081133E,Bachelor of Engineering (Telecommunications and Network Engineering) (Honours)/ Bachelor of Computer Science,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+081134D,Bachelor of Engineering (Telecommunications and Network Engineering) (Honours)/ Bachelor of Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+081746J,Graduate Certificate of Entrepreneurship,active,yes,yes,Complete,entry line is a real condition for international students,
+082696F,Master of Information and Communication Technologies (Research),active,no,no,Start,own page prints the 2027 fee and no start date,none until the page prints one
+082697E,Master of Health Sciences (Research),active,no,no,Start,own page prints the 2027 fee and no start date,none until the page prints one
+082967K,Bachelor of Engineering (Construction) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083182B,Doctor of Psychology (Clinical and Forensic Psychology),active,yes,yes,Complete,entry line is a real condition for international students,
+083189F,Master of Engineering (Advanced Manufacturing Technology)/ Master of Entrepreneurship and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083192M,Master of Engineering (Civil)/ Master of Entrepreneurship and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083195G,Master of Engineering (Electrical and Electronic)/ Master of Entrepreneurship and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083471D,Graduate Certificate in Information Technology,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+083472C,Graduate Diploma of Information Technology,active,yes,yes,Complete,entry line is a real condition for international students,
+083473B,Bachelor of Computer Science (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+083475M,Graduate Diploma of Engineering (Civil),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083476K,Graduate Diploma of Engineering (Electrical and Electronic),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083477J,Master of Engineering (Civil)/ Master of Construction Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083478G,Graduate Diploma of Engineering (Advanced Manufacturing Technology),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083966C,Graduate Certificate of Information Systems Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083972E,Master of Information Systems Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083973D,Master of Information Systems Management/ Master of Business Administration,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+083974C,Master of Information Technology Project Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+084575K,Bachelor of Engineering (Civil & Infrastructure) (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085305B,Bachelor of Design (Industrial Design) (Honours),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+085306A,Bachelor of Design (Interior Architecture) (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+085307M,Master of Arts (Media and Communications),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085378G,Bachelor of Education (Early Childhood),active,no,no,Link,"linked page prints 0101392, not this course",S1-UniFinder-Pages
+085471K,Diploma of Design (UniLink) Standard,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+085472J,Diploma of Design (UniLink) Extended,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085473G,Diploma of Business (UniLink) Standard,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+085474G,Diploma of Business (UniLink) Extended,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085475F,Diploma of Information Technology (UniLink) Standard,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+085476E,Diploma of Information Technology (UniLink) Extended,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085477D,Diploma of Engineering (UniLink) Standard,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+085478C,Diploma of Engineering (UniLink) Extended,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085629D,Bachelor of Laws  Standard Entry,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085630M,Bachelor of Laws  Graduate Entry,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085631K,Bachelor of Laws/ Bachelor of Business,active,yes,yes,Complete,entry line is a real condition for international students,
+085632J,Bachelor of Laws/ Bachelor of Arts,active,no,no,Link,"linked page prints 119073F, not this course",S1-UniFinder-Pages
+085633G,Bachelor of Laws/ Bachelor of Science,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+085743B,Master of Engineering Science (Civil Structures),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085744A,Master of Engineering (Civil Structures),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085745M,Graduate Diploma of Engineering (Civil Structures),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085746K,Graduate Certificate of Engineering (Civil Structures),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+085866B,Master of Professional Engineering,active,yes,yes,Complete,entry line is a real condition for international students,
+086126G,Master of Marketing - Advanced,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+087850E,Bachelor of Laws/ Bachelor of Business Information Systems,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+087852C,Bachelor of Education,active,no,no,Link,"linked page prints 0100751, not this course",S1-UniFinder-Pages
+087853B,Master of Finance and Banking (Global Leadership Program),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088125D,Master of Design Strategy and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088126C,Graduate Diploma of Design Strategy and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088127B,Graduate Certificate of Design Strategy and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088128A,Master of Design,active,yes,yes,Complete,entry line is a real condition for international students,
+088129M,Graduate Diploma of Design,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088130G,Graduate Certificate of Design,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+088131F,Master of Construction and Infrastructure Management,active,yes,yes,Complete,entry line is a real condition for international students,
+088295G,Master of Business Administration (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088296G,Master of Entrepreneurship and Innovation (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088298E,Master of Finance and Banking (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088299D,Master of Social Investment and Philanthropy (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088300E,Master of Marketing (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088303B,Master of Entrepreneurship and Innovation (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088381K,Bachelor of Accounting,active,yes,yes,Complete,entry line is a real condition for international students,
+088382J,Bachelor of Business,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+088383G,Bachelor of Business (Professional),active,no,no,Link,"linked page prints 095883G, not this course",S1-UniFinder-Pages
+088386E,Bachelor of Psychology (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+088387D,Bachelor of Psychology (Honours),active,no,no,Link,"linked page prints 088386E, not this course",S1-UniFinder-Pages
+088388C,Bachelor of Arts,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+088389B,Bachelor of Psychological Sciences,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+088390J,Bachelor of Media and Communication,active,yes,yes,Complete,entry line is a real condition for international students,
+088391G,Bachelor of Design/Bachelor of Business,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+088392G,Bachelor of Media and Communication/Bachelor of Business,active,yes,yes,Complete,entry line is a real condition for international students,
+088393F,Bachelor of Games and Interactivity/Bachelor of Computer Science,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+088394E,Bachelor of Arts (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088395D,Bachelor of Design,active,yes,yes,Complete,entry line is a real condition for international students,
+088396C,Bachelor of Games and Interactivity (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088397B,Bachelor of Health Science (Professional),active,no,no,Link,"linked page prints 095885E, not this course",S1-UniFinder-Pages
+088398A,Bachelor of Media and Communication (Professional),active,no,no,Link,"linked page prints 095886D, not this course",S1-UniFinder-Pages
+088399M,Bachelor of Games and Interactivity,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+088400A,Bachelor of Computer Science,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+088401M,Bachelor of Information and Communication Technology,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+088402K,Bachelor of Science,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+088403J,Bachelor of Engineering (Electrical And Electronic) (Honours)/Bachelor of Computer Science,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088404G,Bachelor of Computer Science (Professional),active,no,no,Link,"linked page prints 095880K, not this course",S1-UniFinder-Pages
+088405G,Bachelor of Engineering (Honours),suspended,,,Not active,not counted,
+088406F,Bachelor of Engineering (Honours) (Professional),active,no,no,Link,"linked page prints 107338G, not this course",S1-UniFinder-Pages
+088407E,Bachelor of Information and Communication Technology (Professional),active,no,no,Link,"linked page prints 095881J, not this course",S1-UniFinder-Pages
+088408D,Bachelor of Science (Professional),active,no,no,Link,"linked page prints 095882G, not this course",S1-UniFinder-Pages
+088687C,Bachelor of Health Science (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+088688B,Bachelor of Innovation and Design,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+088689A,Diploma of Health Sciences (Unilink),active,yes,yes,Complete,entry line is a real condition for international students,
+089744B,Diploma of Arts and Communication (UniLink) (Standard),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+089745A,Diploma of Arts and Communication (UniLink) (Extended),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+089746M,Diploma of Science (UniLink) (Standard),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+089747K,Diploma of Health Science (UniLink) (Extended),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+089748J,Master of Occupational Therapy,active,yes,yes,Complete,entry line is a real condition for international students,
+090713K,Graduate Certificate of International Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+090715G,Master of International Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+091575G,Diploma of Science (Unilink) (Extended),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+091577E,Graduate Certificate of Business Administration (International),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+091578D,Graduate Diploma of Business Administration (International),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+091579C,Master of Business Administration (International),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+092167D,Bachelor of Engineering (Honours)/Bachelor of Business,suspended,,,Not active,not counted,
+092168C,Bachelor of Engineering (Honours)/Bachelor of Computer Science,suspended,,,Not active,not counted,
+092169B,Masters Qualifying Program,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092508K,Bachelor of Engineering (Honours) / Bachelor of Science,suspended,,,Not active,not counted,
+092510E,Bachelor of Engineering (Honours) / Bachelor of Innovation and Design,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092511D,Bachelor of Animation,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+092512C,Bachelor of Screen Production,suspended,,,Not active,not counted,
+092513B,Bachelor of Film and Television (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+092695B,Graduate Certificate of Project Management,active,yes,yes,Complete,entry line is a real condition for international students,
+092696A,Graduate Diploma of Project Management,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+092697M,Master of Project Management,active,no,no,Link,"linked page prints 102653C, not this course",S1-UniFinder-Pages
+092698K,Master of Project Management (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092699J,Master of Project Management (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092700K,Master of Business Information Systems,active,yes,yes,Complete,entry line is a real condition for international students,
+092701J,Graduate Diploma of Business Information Systems,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092702G,Graduate Certificate in Business Information Systems,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092703G,Bachelor of Laws/Bachelor of Computer Science,active,yes,yes,Complete,entry line is a real condition for international students,
+092704F,Bachelor of Laws/Bachelor of Engineering (Honours),suspended,,,Not active,not counted,
+092705E,Bachelor of Laws/Bachelor of Media and Communication,active,no,no,Link,"linked page prints 119095M, not this course",S1-UniFinder-Pages
+092706D,Graduate Certificate of Human Resource Management,active,yes,yes,Complete,entry line is a real condition for international students,
+092707C,Graduate Diploma of Human Resource Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092708B,Master of Human Resource Management,active,no,no,Link,"linked page prints 102651E, not this course",S1-UniFinder-Pages
+092709A,Master of Human Resource Management (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092710G,Master of Human Resource Management (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+092712F,Master of Entrepreneurship and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+093354D,Bachelor of Aviation and Piloting,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+093355C,Bachelor of Aviation Management,active,yes,yes,Complete,entry line is a real condition for international students,
+093356B,Bachelor of Aviation Management/Bachelor of Business,active,yes,no,Entry,prerequisite line printed twice; three of the four copies also have broken line ends,S1-Build (same words)
+093358M,Master of Business Administration (International) (Global Leadership Program),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+093359K,Bachelor of Health Science/ Bachelor of Media and Communication,active,yes,yes,Complete,entry line is a real condition for international students,
+093360F,Bachelor of Health Science/ Bachelor of Science,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+093361E,Bachelor of Health Science/ Bachelor of Business,active,yes,yes,Complete,entry line is a real condition for international students,
+093362D,Master of Media and Communication,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+093363C,Graduate Diploma of Media and Communication,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+093364B,Graduate Certificate of Media and Communication,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+094455B,Bachelor of Business (Professional) (Accounting and Finance),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+094483J,Graduate Certificate of Research and Innovation Management,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+094542C,Bachelor of Engineering Practice (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+094717G,Bachelor of Research (Honours),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+094718F,Master of Research,active,no,no,Start,"only 1 January 2027 printed, closed on 27 December 2026",none
+094913C,Intercampus Studies Program - Sarawak (6 Months),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+094914B,Intercampus Studies Program - Sarawak (12 Months),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095160J,Graduate Certificate of Social Impact,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095598A,Graduate Certificate of Digital Business Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095599M,Graduate Diploma of Digital Business Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095600A,Master of Digital Business Management,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095601M,Master of Digital Business Management (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095602K,Master of Digital Business Management (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095603J,Master of Digital Business Management / Master of Business Administration (Executive),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095604G,Graduate Certificate of Business Administration (Executive),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095605G,Graduate Diploma of Business Administration (Executive),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095606F,Master of Business Administration (Executive),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+095607E,Master of Business Administration (Executive) (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095609C,Master of Social Impact,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+095610K,Bachelor of Design (Architecture),active,yes,no,Entry,prerequisite line printed twice; three of the four copies also have broken line ends,S1-Build (same words)
+095611J,Bachelor of Games and Interactivity / Bachelor of Animation,active,yes,yes,Complete,entry line is a real condition for international students,
+095612G,Bachelor of Design / Bachelor of Media and Communication,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+095820M,Graduate Certificate of Corporate Governance,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095821K,Graduate Diploma of Corporate Governance,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095822J,Master of Corporate Governance,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095823G,Master of Corporate Governance (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095824G,Graduate Certificate of Financial Technologies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095825F,Graduate Certificate of Supply Chain Innovation,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+095826E,Graduate Diploma of Supply Chain Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095827D,Master of Supply Chain Innovation,active,no,no,Link,"linked page prints 102654B, not this course",S1-UniFinder-Pages
+095828C,Master of Supply Chain Innovation (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095879C,Bachelor of Engineering (Honours) (Professional),suspended,,,Not active,not counted,
+095880K,Bachelor of Computer Science (Professional),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+095881J,Bachelor of Information and Communication Technology (Professional),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+095882G,Bachelor of Science (Professional),active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+095883G,Bachelor of Business (Professional),active,yes,yes,Complete,entry line is a real condition for international students,
+095884F,Bachelor of Arts (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+095885E,Bachelor of Health Science (Professional),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+095886D,Bachelor of Media and Communication (Professional),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+096095E,Graduate Certificate of Applied Statistics,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+096096D,Graduate Diploma of Applied Statistics,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+096097C,Master of Applied Statistics,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+096282B,Doctor of Philosophy and Graduate Certificate of Research and Innovation Management,active,no,no,Start,own page prints the 2027 fee and no start date,none until the page prints one
+096319E,Master of Business Administration (Executive)/Master of Entrepreneurship and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+096401M,Bachelor of Sport and Exercise Science,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+096402K,Master of Law (Research),active,no,no,Start,own page prints the 2027 fee and no start date,none until the page prints one
+096702J,Bachelor of Aviation and Piloting/Bachelor of Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+097022C,Master of Financial Technologies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+097023B,Master of Financial Technologies (Advanced),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+097177F,Bachelor of Business (Professional) - Accounting and Financial Planning,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+097335G,Master of Engineering Science,active,yes,yes,Complete,entry line is a real condition for international students,
+097336G,Master of Engineering,inactive,,,Not active,not counted,
+097337F,Graduate Diploma of Engineering,inactive,,,Not active,not counted,
+097338E,Graduate Certificate of Engineering,active,yes,yes,Complete,entry line is a real condition for international students,
+097340M,Graduate Certificate of Business Administration,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+097341K,Master of Business Administration,active,no,no,Link,"linked page prints 102648M, not this course",S1-UniFinder-Pages
+097922M,Bachelor of Exercise and Sport Science,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+097923K,Bachelor of Nursing,active,yes,yes,Complete,entry line is a real condition for international students,
+098002K,Bachelor of Criminal Justice and Criminology,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+098491K,Bachelor of Education (Early Childhood and Primary),active,yes,no,Entry,"every applicant must sit the Casper test, and the page prints that section twice",S1-Build (same words)
+098492J,Master of Cybersecurity,active,yes,yes,Complete,entry line is a real condition for international students,
+098493G,Graduate Certificate of Cybersecurity,active,yes,yes,Complete,entry line is a real condition for international students,
+098495F,Master of Architecture,active,yes,yes,Complete,entry line is a real condition for international students,
+098496E,Master of Architecture and Urban Design,active,yes,yes,Complete,entry line is a real condition for international students,
+098497D,Master of Urban Design,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+098498C,Graduate Certificate of Urban Design,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+098499B,Master of Physiotherapy,active,yes,yes,Complete,entry line is a real condition for international students,
+098545A,Master of Teaching (Primary),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+098546M,Graduate Certificate of Financial Planning,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+098547K,Graduate Diploma of Financial Planning,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+098548J,Master of Financial Planning,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+098549G,Master of Professional Accounting/Master of Financial Planning,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+099117B,Master of Data Science,active,yes,yes,Complete,entry line is a real condition for international students,
+099118A,Graduate Certificate of Data Science,active,yes,yes,Complete,entry line is a real condition for international students,
+099474C,Master of Professional Accounting (Extended),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+102233A,Master of Finance,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+102645C,Graduate Certificate of Business Information Systems,active,yes,yes,Complete,entry line is a real condition for international students,
+102646B,Graduate Certificate of Digital Business Transformation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+102647A,Graduate Diploma of Business Information Systems,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+102648M,Master of Business Administration,active,yes,no,Entry,no page linked; Layer 4 item open,"a person, Layer 4"
+102649K,Master of Entrepreneurship and Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+102650F,Master of Financial Technologies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+102651E,Master of Human Resource Management,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+102652D,Master of Marketing,active,yes,yes,Complete,entry line is a real condition for international students,
+102653C,Master of Project Management,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+102654B,Master of Supply Chain Innovation,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+103428D,Master of Engineering Practice,active,yes,yes,Complete,entry line is a real condition for international students,
+105727K,Bachelor of Screen Production,active,no,no,Start,own page prints the 2027 fee and no start date,none until the page prints one
+105816J,Diploma of Graphic Design,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+106699A,Bachelor of Digital Construction Management,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+106700B,Bachelor of Arts/Bachelor of Psychological Sciences,active,yes,yes,Complete,entry line is a real condition for international students,
+107337H,Bachelor of Engineering (Honours),active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+107338G,Bachelor of Engineering (Honours) (Professional),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+107339F,Bachelor of Engineering (Honours)/Bachelor of Business,active,yes,yes,Complete,entry line is a real condition for international students,
+107340B,Bachelor of Engineering (Honours)/Bachelor of Computer Science,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+107341A,Bachelor of Engineering (Honours)/Bachelor of Science,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+107342M,Bachelor of Laws/Bachelor of Engineering (Honours),active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+107394K,Master of Construction Management Practice,active,yes,yes,Complete,entry line is a real condition for international students,
+107395J,Master of Engineering Practice/ Master of Construction Management Practice,active,yes,yes,Complete,entry line is a real condition for international students,
+108344A,Bachelor of Applied Innovation,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+108345M,Bachelor of Accounting/Bachelor of Applied Innovation,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+108346K,Bachelor of Animation/Bachelor of Applied Innovation,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+108347J,Bachelor of Arts/Bachelor of Applied Innovation,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+108348H,Bachelor of Aviation Management/Bachelor of Applied Innovation,active,yes,yes,Complete,entry line is a real condition for international students,
+108349G,Bachelor of Business Information Systems/Bachelor of Applied Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+108350C,Bachelor of Business/Bachelor of Applied Innovation,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+108351B,Bachelor of Criminal Justice and Criminology/Bachelor of Applied Innovation,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+108352A,Bachelor of Computer Science/Bachelor of Applied Innovation,active,no,no,Fee,"page prints no international amount; the 2027 list prints A$44,300 a year in the row, not in the heading",S1-Build
+108353M,Bachelor of Design/Bachelor of Applied Innovation,active,yes,yes,Complete,entry line is a real condition for international students,
+108354K,Bachelor of Exercise and Sport Science/Bachelor of Applied Innovation,inactive,,,Not active,not counted,
+108355J,Bachelor of Games and Interactivity/Bachelor of Applied Innovation,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+108356H,Bachelor of Health Science/Bachelor of Applied Innovation,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+108357G,Bachelor of Information and Communication Technology/Bachelor of Applied Innovation,active,no,no,Fee,"page prints no international amount; the 2027 list prints A$44,300 a year in the row, not in the heading",S1-Build
+108358F,Bachelor of Media and Communication/Bachelor of Applied Innovation,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+108359E,Bachelor of Psychological Sciences/Bachelor of Applied Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+108360A,Bachelor of Science/Bachelor of Applied Innovation,active,no,no,Fee,"page prints no international amount; the 2027 list prints A$46,300 a year in the row, not in the heading",S1-Build
+108361M,Bachelor of Screen Production/Bachelor of Applied Innovation,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+108362K,Bachelor of Engineering (Honours) /Bachelor of Applied Innovation,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+108363J,Bachelor of Engineering (Honours) /Bachelor of Arts,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+108766A,Bachelor of Accounting and Business Information Technology (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+108767M,Bachelor of Business Information Technology (Professional),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+108893E,Associate Degree of Engineering,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+109148H,Bachelor of Cyber Security,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+109149G,Bachelor of Data Science,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+109238F,Bachelor of Business Analytics and Analysis,active,no,no,Link,"linked page prints 109239E, not this course",S1-UniFinder-Pages
+109239E,Bachelor of Business Analytics and Analysis/Bachelor of Applied Innovation,active,yes,no,Entry,"the page prints the text twice, once for each audience",S1-Build (same words)
+109240A,Bachelor of Business Analytics and Analysis/Bachelor of Business,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+109241M,Bachelor of Laws/Bachelor of Business Analytics and Analysis,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+110206D,Certificate III in Early Childhood Education and Care,active,no,no,Link,no page of its own: old or not advertised,S1-UniFinder-Pages
+110207C,Diploma of Early Childhood Education and Care,inactive,,,Not active,not counted,
+110811E,Certificate IV in Accounting and Bookkeeping,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+111758H,Diploma of Health Studies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111759G,Associate Degree of Health Studies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111760C,Diploma of Design Studies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111761B,Associate Degree of Design Studies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111762A,Diploma of Computing Technologies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111763M,Associate Degree of Computing Technologies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111764K,Diploma of Information Technologies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111765J,Associate Degree of Information Technologies,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111767G,Diploma of Science Foundations,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111768F,Bachelor of Business Analytics and Analysis/Bachelor of Cyber Security,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+111769E,Bachelor of Criminal Justice and Criminology/Bachelor of Cyber Security,active,no,no,Start,"own page prints the 2027 fee and an empty ""Start dates""; the 2027 list says Mar/Aug",S1-Acceptance (question)
+111770A,Bachelor of Laws/Bachelor of Cyber Security,active,yes,yes,Complete,entry line is a real condition for international students,
+111771M,Bachelor of Laws/Bachelor of Psychological Sciences,active,no,no,Link,"linked page prints 119096K, not this course",S1-UniFinder-Pages
+111772K,Associate Degree of Science,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+112487G,Diploma of Accounting,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+112999E,UniLink Bridging Program,active,yes,no,Entry,"""qualification equivalent to Australian Year 12""; as a start line it would block four other courses",S1-Build
+113000E,Graduate Certificate of Business,active,no,no,Link,"linked page prints 097340M, not this course",S1-UniFinder-Pages
+113014K,Graduate Diploma of Early Childhood Teaching,active,yes,yes,Complete,entry line is a real condition for international students,
+113264C,Swinburne Foundation Program,active,yes,yes,Complete,entry line is a real condition for international students,
+115162D,Advanced Diploma of Engineering Technology - Electrical,active,yes,yes,Complete,entry line is a real condition for international students,
+116130D,Bachelor of Engineering Technology,active,yes,no,Entry,one text without an audience; no line for international students,S1-Acceptance
+116164E,Graduate Diploma of Entrepreneurship,active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages
+116377C,Bachelor of Design (Fashion),active,yes,no,Entry,the page prints two different English minimums under the prerequisites (20 and 25),S1-Acceptance
+116518F,Bachelor of Nutrition,active,yes,yes,Complete,entry line is a real condition for international students,
+116519E,Bachelor of Biomedical Science,active,yes,no,Entry,prerequisite line printed twice; three of the four copies also have broken line ends,S1-Build (same words)
+116706B,Master of Professional Accounting,active,yes,yes,Complete,entry line is a real condition for international students,
+117595G,Master of Educational Leadership,active,yes,yes,Complete,entry line is a real condition for international students,
+118260M,Bachelor of Artificial Intelligence in Business,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+118261K,Bachelor of Business Analytics/Bachelor of Applied Innovation,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+118262J,Bachelor of Business Analytics/Bachelor of Business,active,yes,yes,Complete,entry line is a real condition for international students,
+118263H,Bachelor of Business Analytics/Bachelor of Cyber Security,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+118264G,Bachelor of Business Analytics,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+118323A,Bachelor of Construction Management,active,no,no,Link,"linked page prints 118324M, not this course",S1-UniFinder-Pages
+118324M,Bachelor of Construction Management (Honours),active,yes,yes,Complete,entry line is a real condition for international students,
+118571G,Diploma of Early Childhood Education and Care,active,no,no,Fee,own page prints no fee for international students,none; Layer 4 if not offered
+119073F,Bachelor of Laws/Bachelor of Arts,active,yes,yes,Complete,entry line is a real condition for international students,
+119074E,Bachelor of Laws,active,yes,yes,Complete,entry line is a real condition for international students,
+119075D,Bachelor of Laws/Bachelor of Business Analytics,active,yes,yes,Complete,entry line is a real condition for international students,
+119076C,Bachelor of Laws/ Bachelor of Criminal Justice and Criminology,active,no,no,Fee,"page prints no international amount; the 2027 list prints A$46,300 a year in the row, not in the heading",S1-Build
+119095M,Bachelor of Laws / Bachelor of Media and Communication,active,yes,yes,Complete,entry line is a real condition for international students,
+119096K,Bachelor of Laws/Bachelor of Psychological Sciences,active,yes,yes,Complete,entry line is a real condition for international students,
+119097J,Bachelor of Forensic Psychological Science,active,yes,yes,Complete,entry line is a real condition for international students,
+119098H,Bachelor of Psychology and Cognitive Neuroscience,active,yes,yes,Complete,entry line is a real condition for international students,
+119239M,Associate Degree of Applied Artificial Intelligence,active,yes,yes,Complete,entry line is a real condition for international students,
+119364F,Associate Degree of Aviation,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+119574G,Certificate III in Early Childhood Education and Care,active,yes,no,Entry,"vocational certificate; age, check and capability list, no qualification asked",S1-Acceptance
+120881H,Bachelor of Aviation Management (Professional),active,yes,yes,Complete,entry line is a real condition for international students,
+120951K,Bachelor of Construction Management (Honours) (Professional),active,yes,yes,Complete,entry line is a real condition for international students,
+121173F,Bachelor of Laws/Bachelor of Criminology and Criminal Justice,active,yes,no,Entry,prerequisite line printed twice; three of the four copies also have broken line ends,S1-Build (same words)
+121174E,Bachelor of Artificial Intelligence,active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+121175D,Bachelor of Artificial Intelligence (Professional),active,yes,no,Entry,text proved; goes in with its prerequisites once draft 450 is on,"S1-Acceptance, COORD-S1, S1-UniAdmit"
+121176C,Global Master of Business Administration,active,yes,yes,Complete,entry line is a real condition for international students,
+121201G,Bachelor of Criminology and Criminal Justice,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+121396B,Bachelor of Psychological Sciences/Bachelor of Criminology and Criminal Justice,active,yes,yes,Complete,the only entry lines are the Australian or special-entry ones; the page has a text for international students or prints its text twice,"draft 450, then S1-UniAdmit; or S1-Build same words"
+121477A,Master of Teaching (Early Childhood and Educational Leadership),active,no,no,Link,"no page of its own, and not in the 2027 international fee lists of 25 December: old or not advertised",S1-UniFinder-Pages

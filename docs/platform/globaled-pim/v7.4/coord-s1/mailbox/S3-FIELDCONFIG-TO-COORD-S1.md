@@ -7766,3 +7766,12 @@ HANDED-ON 31 Dec 2026, 16:53:38 AEDT · University of Canberra · next: check si
 RESTART LINE: University of Canberra | official links and exact 2027 starts | fees/intakes v13 carry-forward, English v15 active | Canberra b291f38a, Victoria dry run 1331349, Flinders v63 3bcbc1ce, James Cook v26 4a8ba47c | COORD-S1 independent qualification and Victoria fee proof route, S3-FieldConfig-AE course ranks, S1-UniFinder-Pages valid 098212M copy | check qualification and receipts, then continue Canberra's exact sources before Federation
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 17:21:22 AEDT · restart · verify the current field checkpoint and pending releases
+
+CLAIM 31 Dec 2026, 17:24:46 AEDT · University of Canberra · official links, fees, dated intakes and academic entry · HANDED-ON 16:53:38, starting with existing Layer 4 and signed receipts
+
+31 Dec 2026, 17:26:57 AEDT · Canberra official links · Eight pending Layer 4 item UUIDs now mapped to exact 2027 evidence in university record a7cfc8b2. No native acceptance-check result for any. 019936G is the first comparison: the same current-year URL has older-build signed international 49c8a7cd and domestic cb40e916. Authorised reviewer to decide from exact copies; the five domestic and two unread 2027 alternates are listed in the record.
+
+- Canberra 059330F confirmed on both feeds: single IELTS 5.0, no pathway note. Signed fields jobs 7d8b67d6/935f137d on ed561486 expose IELTS 3.0 standalone and 5.0 packaged, but typed D74 records incomplete overall=null. Existing S1-Acceptance/English scope hand-off now has the native proof refusal. Both feeds agree on nine existing 2027 starts.
+- Both AU53 audits complete (33 fee/intake reader exceptions, 53 university coverage rows). Google Sheet updates verified in 12 cells across Canberra 2027, Canberra entry 2027 and Field Configuration AU53. Lesson a403f944. Zero admission gain.

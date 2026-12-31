@@ -1155,3 +1155,11 @@ Both active basic readers remain current (fees v28 qualification 1011, starts v3
 
 - In the `official_course_url` interventions queue, six of nine published wrong links have exact interventions, all `awaiting_input`: **074406K → 1027, 079129G → 1000, 085378G → 998, 087852C → 1028, 113000E → 993, 118323A → 1008**. Searching by exact course UUID and CRICOS subject found no intervention for **081128B, 092697M, 097341K**. S1-UniFinder-Pages owns the three outstanding referrals under R599. Existing sources are respectively Figshare work `fe1d50c3`, sibling 102653C `9606bfb7`, sibling 102648M `4d3e3a76`.
 - All nine course URLs remain visible in Website and Zoho. Both feeds still show no description for 097340M and no dated start for 0101744. Both continue to omit the withdrawn 1 March date for 092696A. Coverage remains at 221/395 recorded official URLs, 170/395 fees, 159/395 dated starts and 207/395 descriptions. No new admissions.
+
+### 31 Dec 2026, 17:23 AEDT · S1-FieldConfig-AE2 · all four fields
+
+395 active, 148 on sale, 117 complete (about 76 with a real condition for international students). Every course has one outcome in `coord-s1/2026-12-31/AE2-SWINBURNE-413-OUTCOMES.csv`.
+- Entry: draft 450 (second sections), 12 courses ready. Starts: version 39 (38 tested, job 36b071e0), four research courses on 1 July 2027. 067407A and 0101744 have 2027 starts on the active version 33 and their new copies.
+- Links moved to public copies: 067407A, 0101744, 046751C, 046752B, 046753A, 088130G, 088389B, 088400A, 093356B, 095610K, 097340M, 107337H, 116519E, 121173F.
+- Fees: 088392G, 113014K and 117595G differ from the 2027 list; five list fees wait for S1-Build.
+- Pages print the entry text twice, for Australian and for international students. Bachelor pages mark the international one by "Successful completion of Australian Year 12"; master pages do not mark it.
