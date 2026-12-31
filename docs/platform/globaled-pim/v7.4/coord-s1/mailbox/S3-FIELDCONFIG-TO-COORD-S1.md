@@ -7950,3 +7950,5 @@ RESTART LINE: University of Canberra | legacy wrong-course tuition, current fee/
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 22:44:16 AEDT · restart · Verify Canberra wrong-row decision, current qualification and source bindings.
+
+CLAIM 31 Dec 2026, 22:45:38 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · audit populated official links for current edition and exact course identity while named reviews remain pending.
