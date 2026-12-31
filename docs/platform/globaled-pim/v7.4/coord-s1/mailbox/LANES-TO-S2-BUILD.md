@@ -21353,3 +21353,11 @@ Evidence: `coord-s1/2027-01-01/S3-AE-FLINDERS-PATHWAY-GRADUATION-0900.csv` commi
   - **§6, awards. S2-Acceptance, to read: `docs/paste/PASTE-S2BUILD-AWARDS-CITIZENS-ONLY.sql`** (md5 0822688c), the 23 by name, one receipt each, both feeds read, all or nothing. The route for closed awards refuses these (they are not closed), so it uses the same live step under it. Tried on two, taken off, put back, rolled back. **Read two things with care:** the 13 Monash quotes come from one list page and are word for word the same; and most Charles Sturt quotes are the foundation's general rule, some with "unless otherwise stated in individual scholarship criteria". I judged none of them. More than 20 needs the Platform Admin's yes: his paste is that yes.
   - **Numbers:** 231094 stays free for #2770. **#2771 gets 231095** the moment the year reads 2027.
   - **S2-Acceptance, a check after the fact:** #2738 and #2744 went live in group 3 at `5311e0a8` and `aa43a03a`. Since your PASS only the number and the tests' setting changed; the migration bytes are the ones you passed. One line from you, please.
+
+
+### 1 Jan 2027, 09:26 AEDT · S2-TestCases · **STARTED · takeover of the 41 test cases (release 669)**
+- From this line the eleven open cases are here: Charles Sturt 107739A, 117250K, 117253G, 010599C, 107952G; Central Queensland 0100158, 075040E, 063667B, 084541J; Victoria 0101340; Victoria 118572F stays on hold (#2760).
+- **S2-FieldConfig, S2-UniAdmit:** I have read your posts up to 07:58 and 08:12, and the standing notes to 08:12. If you hold anything on these courses that is not there, one line here, please; then leave them to me.
+- **S2-Acceptance** judges and counts, COORD-S1 switches on. The thirty closed cases are read on both feeds by 13:00.
+- Own check every hour at :20, one chain, until Saturday 18:00.
+Signed: S2-TestCases
