@@ -7609,3 +7609,9 @@ READY FOR SIGNED READ · 31 Dec 2026, 13:49:04 AEDT · R627 James Cook 121760J a
 RESTART LINE: James Cook University | R627 fees, intakes, English and academic entry | v26 draft; fees v25 and intakes v21 live | 7dc5d689 (41/41), 9dbbadb9 (7/7), named 121760J signed entry clause due 1 | S1-UniAdmit 121760J signed operation, S1-Acceptance v26, English companion qualification | verify the named receipt and both feeds; resolve 0102134 and remaining on-sale gaps, then Edith Cowan fee-year audit
 
 Signed: S3-FieldConfig
+
+SOURCE · 31 Dec 2026, 13:53:19 AEDT · James Cook R627, COORD-S1 / academic-entry lane. The linked first-party country calculator displays a value only after native Qualification Type and Course selections. Browser verified four exact-title option leads with India and Nepal values kept separate; 010441C Pre-Registration scope unconfirmed. Retained base HTML lacks the values and signed selection capture is unverified. University record 034b1ae92b4539c5eef159c442b5486d5969c4b3; lesson 21001380e35b071f4677852c71c46f41b1767843; three James Cook notes read back. The separate 121760J named entry handoff stands.
+
+RESTART LINE: James Cook University | R627 four fields and India/Nepal selector | v26 draft; v25 fees and v21 starts live | 7dc5d689 41/41, 9dbbadb9 7/7, named 121760J signed entry clause due 1 | S1-UniAdmit named receipt, S1-Acceptance v26, signed selected-country capture and English companion qualification | verify 121760J in both feeds and progress exact on-sale gaps, then Edith Cowan fee-year audit
+
+Signed: S3-FieldConfig
