@@ -976,3 +976,23 @@ Native course_identity_outcome_v2 on all 126 published courses with a bound copy
 The other two published URLs, 098427G and 098428F, have no bound copy and still show 297JA/4 on Website and Zoho v3 IN. Signed 251e0f08 natively resolves only the Master of Professional Accounting 083324D. Today the generic page check continues to pass the Diploma exit 098427G on award evidence, while it **refuses** Certificate exit 098428F with printed_other_code 083324D. This is a fresh reason for the existing independent wrong-link disposition, not authority to withdraw the link or alter course lifecycle. Preserve the master's page. No fresh capture, field job, admission, switch or fees/intake/settings write. Six register notes verified.
 
 University of Canberra | official-link identity, R661 year and South Bank campus | v18 draft, fees/intakes v13 older build | native identity on 251e0f08 and 30a425c4, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting and independent link/campus/entry decisions | keep 2027 explicit; confirm 098428F disposition and check 095576G South Bank if independently cleared
+
+### 01 Jan 2027, 03:52:54 AEDT · S3-FieldConfig · Canberra description source versus extraction proof
+
+Both audits ran on Main SQL. Reader status: 30 AU fee/intake exceptions. Coverage: 53 universities, pinned to 2027 under R661/R663. Canberra: 182 active, 128 official links, 74 with fees, 105 with dated starts and 58 description gaps. Live reporting year 2028 (offset 1). Fee/intake v13 are on the older build; campus v18 remains draft without qualification. Gain 0.
+
+Native description proof after #2761 still returned 41 NO_BOUND_PAGE, 11 DESCRIPTION_NO_SECTION and six IDENTITY_NOT_THIS_COURSE. On five exact courses, signed page-text job 8be1697b (build 8fd9acd95189) has one About this course line, an overview and the next Admission requirements line. Diagnostic description job dd31d34a (build 7f3a3edb9bc5) recognised the heading but returned no_section on each identical evidence hash. The signed text is non-truncated and prints the target CRICOS each time. This isolates the first observed difference to description extraction. It does not establish which exact preprocessing or rule branch caused it.
+
+| Target CRICOS | Stored copy | Characters between headings | Diagnostic |
+|---|---|---|---|
+| 050002F | 6d1c5958 | 3781 | no_section |
+| 059330F | ed561486 | 215 | no_section |
+| 089733E | 98bec2a3 | 1848 | no_section |
+| 099000D | ea1c83b9 | 3097 | no_section |
+| 099024G | 9b1b6489 | 2644 | no_section |
+
+Controls: 076804B/debf8559 has an overview but prints 088699K and is rejected for identity. 090071F/1ef84083 is a multi-course fee page, with no overview heading. 121016H/80345b6d still has an existing description. 035365D/2877e5e8/0d3a1718 has text for UC Online's taught Master of Education; the target title is Master of Education (Research). Keep the native identity refusal. Do not use the text extraction to bypass the description proof.
+
+Eight notes verified in Canberra 2027 and Field Configuration AU53. Read the entry tab and retained the separate review. No new draft, container read, capture, write or consumer receipt. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | descriptions, official links and South Bank campus | description diagnostics only, campus draft v18, fee/intake v13 older build | description dd31d34a/8be1697b; 25ab4eeb/5be7cebb and 6ff5a539 | configured description route, independent exact-link/campus/entry decisions and R663 reporting year | carry the five same-copy description controls; act on the first eligible independent exact link or campus decision, and remeasure year-bound work after 2027 is read back
