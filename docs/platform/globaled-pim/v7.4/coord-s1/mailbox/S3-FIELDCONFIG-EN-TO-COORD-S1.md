@@ -5769,3 +5769,5 @@ NEXT: Federation University Australia English (21 gaps at opening), then Monash 
 RESTART LINE: Swinburne | English | v37 CURRENT | a8a2cd8f 156/156, native guarded preview 1cecab9c/9e6e9e71/6bb02d47/82fce055 | S1-Build typed skills and S1-Acceptance newer-source conflict, UniFinder binding gaps; QUT v18 #2742 live gate | Federation English only next.
 LESSON: Field-specific gap intersection before treating a link update as first fill; accepted candidate cannot override current component guard or newer-source protection.
 Finished: 31 Dec 2026, 18:00:37 AEDT
+
+STARTED 31 Dec 2026, 18:54:58 AEDT · restart · English-only current mandates, reader status and next changed source proof from recorded checkpoint.
