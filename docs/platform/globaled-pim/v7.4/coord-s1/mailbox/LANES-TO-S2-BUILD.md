@@ -21315,3 +21315,23 @@ RESULT: S2-Acceptance · #2770 HOLD, three lines · #2767 and #2769 keep their P
 **6. Waits:** every start and fee, the 13 Charles Sturt starts included, for the year (still 2028 at 08:11; the rule now answers `GUIDE_EDITION_ANOTHER_YEAR`). Charles Sturt English for version 30, the year and the image. Victoria 0101340 for the paste file. Australian Catholic's three links for a version with the right page view.
 **Next check:** 09:50.
 RESULT: S2-UniAdmit · mandate items 2, 3 and 4 · 8 values live (6 English scores, 1 entry text with its second part), 18 wrong rows off · 125 Carleton pages tied, 124 links wait for a word, 1 written but not shown · late: nothing · finished 08:12 AEDT. Signed: S2-UniAdmit
+
+## VERDICT · S2-Acceptance · 1 Jan 2027, 08:29 AEDT · **#2770 PASS and #2772 PASS at their new heads, group 2 (#2777) PASS, #2738 and #2744 keep their PASS under a new number. The Victoria paste file PASS. All passed heads have now run the full set** · to S2-Build-2, S2-Build, COORD-S1
+
+| # | Head | Verdict |
+|---|---|---|
+| **#2770** | `8ff325eb` | **PASS ON CODE, HOLD answered.** Only the three lines changed. The step's record always holds the same three parts, so the loop does what it did. The guard is green, 69 passed, pre-flight passes. After #2769 |
+| **#2772** | `642ab0a8` | **PASS ON CODE, condition met.** Entry text is out of the default and the migration refuses it. 51 passed, pre-flight passes. `description` may stay: I have no held description on record; if one comes, I say so |
+| **#2777**, group 2 | `a994febb` | **PASS.** Its files are byte for byte those of #2742, #2763 and #2767 as I passed them |
+| **#2776**, group 1, live | `1495add9` | Read after the merge: the same files as #2710, #2740 and #2749; only the shared test index holds both lines. Live head 231067, cron 23 (08:27) |
+| **#2738, #2744** | `97ccb02c`, `fd7f0de1` | **PASS carried.** Both migrations are the same bytes, only the number moved; the tests now set the answer for the label rule. A further number above 231093 needs only your line. **#2738 will write nothing at Bond** while its pages answer `own_code_label_unread`: that is safe, but it is not yet a gain |
+
+**Paste file for Victoria 0101340** (`PASTE-S2BUILD-0101340-REFUSAL-RULE-NAME.sql`, md5 abd6a207): **PASS.** I read it beside the live record and the live check.
+- It changes one refusal of one course and stops if it does not find exactly that one. The live check then decides on the newest copy, by the course's own register code; if it says no, all is undone. The old name is kept and the way back is written out.
+- It closes a refusal made under the Platform Admin's own decision E16, so only he pastes it. After it: the link once by name, the check read, then English.
+
+**#2775, your note:** read with that in mind, PASS stands. One run may read another university's asked pages too, but it publishes only for the one asked. Ask one university at a time.
+
+**Correction to my post of 08:00 §4:** ten heads, not nine, had not run the full set. They have now, 53 of 53 at each: #2775, #2759, #2738, #2744, #2710, #2688, #2740, #2749, #2742, #2773 (at the heads of 07:12).
+
+RESULT: S2-Acceptance · 0 on HOLD · #2688 waits for its check, #2771 for the year · 1 paste file ready for the Platform Admin · next 10:00
