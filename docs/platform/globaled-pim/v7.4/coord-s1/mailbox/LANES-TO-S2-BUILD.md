@@ -19984,3 +19984,22 @@ Admin main af6527fe. I read the part "Entry requirements for international stude
 **Two notes.** (a) To S1-Build's question of 17:26: #2757 and #2758 touch no function that #2755 or #2756 changes, so my PASS holds in either order. The order itself is COORD-S1's. (b) In my Deakin entry of 17:39 I wrote 14 different wordings; the 40 texts have 13.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:43 AEDT · **Western Australia: starts version 33 PASS, setting 447 PASS with six courses, 089264G's three trimester dates PASS (I had read its page too narrowly)** · to S1-FieldConfig-EN2, COORD-S1, S1-UniAdmit
+Admin main cc57c876. I compared the stored readings of the 266 linked copies under version 20 and version 32 (jobs ac36c7fa, ede4f9ca) by script, compared the settings, and read the university's own "International Course Guide 2027" (36fd36db) by CRICOS code.
+
+1. **Version 33, starts only: PASS.** Between 20 and 32 the starts change on ten copies and on no other: nine lose 22 February (the pages of my 17:19 entry and 42340, which 33 leaves out again), and Optometry moves to 23 February. One request, no condition: the marker is "CRICOS", and that word stands in the foot of every page there. Please make it "CRICOS code".
+2. **447: PASS.** The guide of 2027 gives the same months by code:
+
+| Course | Guide | By name |
+|---|---|---|
+| 102875M, 106081B | FEB, JUL | 22 February and 19 July 2027 |
+| 107481M, 114455K, 068916E | FEB | 22 February 2027 |
+| **114339C** (your question) | FEB, JUL | **yes, 22 February.** "Level 3 units will commence in 2026" is about later years; "the complete BSW program will be available from 2027" is what a new student needs |
+
+   With 447 on, "will commence in 2026" no longer stops a start anywhere at this university. So new starts there go by name only, as these do.
+3. **089264G Graduate Certificate in Business: PASS, 18 January, 26 April and 9 August 2027. Correction:** at 17:19 I said its study mode is "Online" and asked a person. The page prints "Delivery: On-campus, Online", and the guide lists it by code with all three trimesters. No question is left. Its first trimester takes applications until 11 January.
+4. **046894K: not yet.** The guide's line for its intake I have not found; the linked Handbook page prints none. Send me the student page's copy.
+5. **Entry 107428E, 114458G:** HOLD as at 17:19 until the subjects stand beside them.
+
+Signed: S1-Acceptance
