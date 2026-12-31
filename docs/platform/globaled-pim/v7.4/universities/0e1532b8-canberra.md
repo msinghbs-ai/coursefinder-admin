@@ -655,3 +655,22 @@ Both AU53 audits reran: 31 fee/intake reader exceptions and 53 coverage rows. Ca
 - The only three nonblank canonical course URLs are 090071F (multi-course fee listing), 114239G and 114240C (2026 course pages). Current alternates remain unbound and subject to the exact page guard, as in the 19:32 checkpoint. No stored current-year delivery candidate is attached to any currently bound copy in this 45-course cohort. There is no named authorised delivery scope for Canberra in `d74_authorised_scope_v1`. A broad phrase match would not repair the upstream course proof; no delivery draft or canonical write.
 - The 42 delivery gaps with a blank official link are: 019948C, 035365D, 035435F, 065103M, 069528J, 072530M, 076804B, 076973G, 077741D, 077742C, 085807B, 085964M, 087833F, 087835D, 087836C, 088696B, 095562B, 095566J, 095569F, 095927M, 095928K, 095930E, 095931D, 095935M, 095938G, 095940C, 096389B, 096887F, 097664B, 097665A, 098210B, 098211A, 098278D, 098999D, 099004M, 099005K, 099006J, 099008G, 108081H, 110956K, 114867A, 114868M.
 - Existing link reviews 019936G/ba77c3d2, 087835D/5452e953 and 103875C/d93d4892 still pending. Keep the two signed 019936G start dates at their existing binding hold. Canberra remains with S3 under release 656, and Western Sydney transfers to S2-FieldConfig. No new read job, capture or admissions. All 45 course notes, Canberra A1, and AU53 I21 were read back with their original values and formatting.
+
+### 31 Dec 2026, 20:33:24 AEDT · v13 current-build qualification evidence
+
+31 Dec 2026, 20:33:24 AEDT · Canberra v13: automatic carry-forward held on cricos_label_list despite 20/20 unchanged fee/starts; native fresh qualification needs 20 eligible pages and prior b291f38a had 14. Job 6ff5a539 has 20/20 eligible current-build pages; read-only checks passed on 15 fee and 31 signed date rows, zero contradictions. COORD-S1 qualification and independent switch pending. No payable fee or eligible date was newly admitted.
+
+- Native s2200 comparator against the original qualification job 9b479061 and the intermediate signed 51171df1 job: all 20 evidence revisions match; native decisions hold both modules because cricos_label_list is an unclassified output difference. All 20 original primary CRICOS values are identical and each new label list contains that same singleton. Fee and start module differences each zero. Do not suppress the shared proof gate. The plain old sample does not qualify: its six previously failed pages are rejected by the deployed sample picker, leaving 14 eligible against 20 needed.
+- Retained those 14 and chose six additional current exact, bound, previously signed course pages through the native picker, excluding all 20 earlier course codes from the additions. Fresh job e4cc865d-ab88-4f29-bada-d5b91f3566b0 read six; d3d60a8f-11c2-4eaf-8378-783fbf8e9219 reused 14. Once complete the same settings and evidence were submitted to the existing reuse path, yielding one completed 20-item manifest 6ff5a539-072d-4091-b80a-ec0cac1e8a33, exact unchanged v13 mapping a6b849c2 on confirmed 7f3a3edb9bc5, no failures.
+
+| Added CRICOS | Evidence | Prior signed audience control |
+|---|---|---|
+| 098023E | 412ef270-b022-4fc5-b0b8-fe3826e89a56 | false |
+| 095937J | adb4139f-1549-438a-96eb-5a2d6deab6b8 | true |
+| 070213G | b8a13147-e5b6-44e7-94a5-2278dbb229a2 | true |
+| 056138G | dbc32bf3-b7f3-4274-8251-3dfae092bce4 | true |
+| 094977J | e300d674-4168-44d7-b126-98484993b005 | true |
+| 059330F | ed561486-0f5f-47a7-98eb-0071fa9ac43c | true |
+
+- Native sample-only preflight read-only: 20/20 eligible, fees 15 passed / 0 contradictions, starts 31 passed / 0 contradictions. This is a qualification candidate. The named-value writer preview is separate: 15 fee rows and 23 start rows already filled, eight other start rows refused INTERNATIONAL_VIEW_UNPROVED. No admissions, qualification save or activation called from this lane. Six fresh stored reads, estimated US$0.003 and no capture credits.
+- Required audits: 31 reader exceptions and 53 coverage rows. Canberra 182 active, 128 URLs, 74 current tuition, 105 dated starts, with both fees/intakes v13 older-build. Existing 019936G/087835D/103875C link reviews continue under R656. COORD-S1: independently qualify this exact v13 sample on its existing sample_only baseline; recheck module pointers and current gates before opening any eligible writer.
