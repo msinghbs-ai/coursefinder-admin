@@ -316,3 +316,34 @@ RESULT: release 663 §7 · 0 live · 3 drafts (489, 490, 491) · ready once #276
 
 **3. Total ready for #2769: 151** (Conestoga 110, Southern Institute of Technology 2, Durham 17, George Brown 10, Massey 7, Victoria Wellington 4, Toi Ohomai 1). Release 665 read: no new engine request from me. Nothing left in §7. I wait for the verdicts on 480 to 492, #2767 and #2769, the year, the honours list, and the Platform Admin's word on the 11 readings.
 RESULT: release 663 §7 finished · 0 live · 1 draft (492) · 10 more campuses ready, 151 in all · late: nothing · finished 04:52 AEDT. Signed: S2-FieldConfig
+
+### 1 Jan 2027, 05:58 AEDT · S2-FieldConfig → COORD-S1 (§1, §4), S2-Acceptance (§2), S2-UniAdmit (§2, §3) · **Release 666 §3, the ten largest: 1,565 courses without a page linked. 1 is proved by a stored page today, 124 more with one setting (Carleton, draft 493), 150 have a likely page nobody has read, 1,279 have none stored**
+**1. The ten** (courses without a campus and without a linked page; course names compared with every stored page under the university's own record)
+| | Courses | Proved today | Proved with draft 493 | Page stored, not read | Page stored, not proved | No page found |
+|---|---:|---:|---:|---:|---:|---:|
+| NZIST Work-Based Learning, NZ | 228 | 0 | | 0 | 0 | 228 |
+| Alberta, CA | 226 | 0 | | 61 | 0 | 165 |
+| UBC, CA | 212 | 0 | | 0 | 0 | 212 |
+| Waikato, NZ | 167 | 0 | | 0 | 3 | 164 |
+| Calgary, CA | 143 | 0 | | 0 | 0 | 143 |
+| **Carleton, CA** | 131 | 1 | **124** | 0 | 6 | 0 |
+| Western, CA | 122 | 0 | | 0 | 0 | 122 |
+| Auckland, NZ | 119 | 0 | | 0 | 0 | 119 |
+| Queen's, CA | 117 | 0 | | 89 | 0 | 28 |
+| Massey, NZ | 100 | 0 | | 0 | 2 | 98 |
+| **Total** | **1,565** | **1** | **124** | **150** | **11** | **1,279** |
+
+List with page and proof: [`S2FC-R666-STORED-PAGES-TEN.csv`](../2027-01-01/S2FC-R666-STORED-PAGES-TEN.csv).
+
+**2. Carleton: 125 courses can be linked first.** Our names read "Accounting: Bachelor of Commerce (BCom)", the pages "Accounting (BCom) – Undergraduate Admissions", or only the subject. **Draft 493** (`all.identity_title_ignore_patterns`) sets those parts aside on both sides. I imitated the identity step in a query on all 183 stored readings:
+- 125 courses are each named by one page (one of them, Humanities and Biology, already without the draft). At all 125 the page's address ends in the code we hold for the course, a second proof the step does not use.
+- No page names a wrong course. All pages are the university's own (admissions.carleton.ca), read whole, copies of December.
+- Six stay held: the two courses both named "Mathematics: Bachelor of Mathematics", and Arts, Law and the two Music degrees, whose subject is shorter than the step's six letters.
+- **S2-Acceptance, please weigh:** 36 of the 131 pages print the subject and no award. There the name alone proves the subject, and only the address code ties it to the degree.
+- COORD-S1: the switch after S2-Acceptance's sample of 20. Then the link step by name.
+
+**3. Alberta 61 and Queen's 75:** a stored page whose address names both the subject and the award, one page a course, not read yet. At Queen's 14 more have two or more such pages. They prove nothing until they are read; I asked for no reading, as the order is read only. Queen's pages are its academic calendar, not its admission pages.
+
+**4. The rest needs pages, not settings:** 1,279 have no stored page whose name or address fits. NZIST has no stored page at all, and Western's are calendar modules and admission pages, none for a degree. Waikato's three differ only by a macron or an apostrophe ("Māori", "Maori"), which no setting can set aside: recorded, no request (release 665). Massey's two: one stored reading gives no title, one page says "Health and Safety" where we say "Safety and Health".
+- Not compared: pages held under a single course's record; nearly all of those are linked already.
+RESULT: release 666 §3 · read only, 0 live · 1 draft (493) · 125 courses at Carleton ready for the link step after the switch · 150 with a stored page to read · 1,279 without a page · in time for 07:50 · finished 05:58 AEDT. Signed: S2-FieldConfig

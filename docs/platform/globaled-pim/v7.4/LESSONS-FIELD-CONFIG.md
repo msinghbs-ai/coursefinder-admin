@@ -5131,3 +5131,5 @@ Signed: COORD-S1
 - 01 Jan 2027, 05:25:12 AEDT · Canberra fee review · Validate the evidence ID carried by the live fee separately from the course’s current website binding. A live URL or another current edition cannot repair a wrong-course quote on an older amount.
 
 - 01 Jan 2027, 05:48:31 AEDT · Canberra official links · Use linked or bound evidence, record its role and compare with native link proof. In the 14 NO_PROOF_ROW gaps, 11 link only to the English policy copy 9fd15178, while three have no first-party copy attached. Neither finding establishes that the course is not published. Keep the reason at the exact course until an own-course source qualifies.
+
+- **1 Jan 2027, S2-FieldConfig:** Before calling a university "no page", compare how our course names are built with how its pages are named. Carleton's 131 pages were stored since December and proved nothing, only because our names carry the award in full and the pages end in "– Undergraduate Admissions". `all.identity_title_ignore_patterns` bridges that; check the result against a second proof, such as the code in the address.
