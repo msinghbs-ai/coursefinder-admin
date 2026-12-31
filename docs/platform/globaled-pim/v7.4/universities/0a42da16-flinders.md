@@ -4158,3 +4158,28 @@ Two word lists for the policy block of #2729 added; every score clears at `5b8fd
 ### 31 Dec 2026, 18:48:28 AEDT · Release 652 §3 first fee fill verified on both consumers
 
 S1-UniAdmit's named Flinders send produced the first active 2027 provider tuition for Graduate Certificate in Australian Health Care, CRICOS 121362A: [fee row 29023eb1-fc22-4721-833b-336cd295b011](https://supabase.com/dashboard/project/fxcwkweaxjtknorudmwp/editor), AUD 23,800 annual, international, created at 18:37:27 AEDT. Governing fee mapping v64, activation 583. The new row cites job d337f1fd-fcbf-495b-9823-20d5af259de5 (native reader receipt done, 1 of 1) and exact retained copy 85a7505e-0e2f-460b-8a83-328640df2e37. Signed build 7f3a3edb9bc5 reads the printed 2027 international amount and preserves the A$4,940 CSP control. The prior regulatory course-total option remains. Search projection, Website v3 and Zoho v3 IN show AUD 23,800, annual, 2027, provider_current. Sibling 121753H has no new provider fee and both consumers still show its original A$20,500 regulatory total. One attributable course gained provider-fee coverage; this lane verified the admission. A separate writer event ID was not located in the checked receipt tables. Flinders 2027 A1/L709 and AU53 I17 verified.
+
+### 31 Dec 2026 · R652 S3-FieldConfig-EN · Flinders claim and native gap recheck
+31 Dec 2026, 19:02:17 AEDT · EN R652 Flinders · 422/477 populated, 55 exact gap keys: inherited EN2 32 proposed/22 refused + 077361E exit-only (490932–936/L4 961). v60 draft, no English pointer or English module qualification; fees64 and starts62 remain active; draft v60 bases fees54/starts46 now stale. EN2 #2729 head 5b8fd497 9/9 quote checks, not deployed route qualification. Seven named eligible candidates 0100912,064258M,089466G,107689F,107690B,120164D,121143A need independent current route and cumulative rebase; no direct writer, capture, switch or gain. Preserve untreated 36 law P0s and 121362A ANMAC example; no inference of missing skills. Next: rebase EN-only v60 onto v64/v62, full named qualification, then Melbourne.
+
+Current 55 exact CRICOS census matches inherited EN2 groups 55/55 (32 prospective, 22 refused, 1 withdrawn exit-only). No unmapped or extra keys. Prior v56/v57/v59/v60 signed guide e47a7b8b and job 6cc69328, 2027 course guide; 9/9 host quote checks v60 at 5b8fd497 are not a production module test. Native mapping_module_state has only fees64/intakes62; English qualifications 0. #2729 policy-specific admission function not found in security function inventory; existing policy status/in-force functions are not a replacement. Preserve exact scope and S1-Acceptance review; do not clone old fees or starts into activation.
+
+- named guide; policy qualification/rebase (10): 064258M 089466G 121143A 107690B 107689F 121504C 119404C 119403D 120164D 020926K.
+- area selector; named scope/route (8): 107693K 119406A 107692M 119405B 121085F 107691A 119717H 119716J.
+- counselling/psychology named policy, review (3): 111882D 111883C 0100912.
+- research line, uneven bands (1): 024773A.
+- Academy named score and scope (5): 107695H 114104M 114105K 109283A 109279H.
+- exchange only W/S printed; no inference (5): 039989F 039992M 002614J 037598D 054360G.
+- teach-out (4): 107188E 107189D 107190M 114940H.
+- older edition only (4): 083455D 086179F 096847C 111208E.
+- paused 2027 (1): 119310J.
+- exit-only, Layer4 (2): 119309B 077361E.
+- no own bound page (5): 031343J 057078G 111913B 111915M 121091H.
+- internal transfer only (2): 113654M 121094E.
+- 2030 / wrong bound (1): 121083H.
+- two named areas conflict (1): 114941G.
+- own vs guide conflict (1): 121503D.
+- nursing board alternatives (1): 121502E.
+- level-specific (1): 109330K.
+
+Sheet read three tabs; E12 updated 55/477, 422 populated; note-only L12 and AU53 H17; exact values, formats, validations and notes read back 3/3. No visual render. Remain CLAIMED Flinders: rebase draft with English-only module after checking current route/mandates, no independent qualification commenced in this restart.
