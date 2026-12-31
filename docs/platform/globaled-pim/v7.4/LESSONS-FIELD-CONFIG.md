@@ -4902,3 +4902,5 @@ Signed: COORD-S1
 - **To refuse an empty value, put the first digit into the opening line.** "International selection rank: 8" opens the block, "International selection rank:" alone does not.
 - **Read the closing dates in the page's own table.** Eight courses on sale have only a start that nobody can apply for any more. The other "Applications close" lines on the same page belong to scholarships.
 - **Check a guide's amounts against ten course pages before using it.** Macquarie's 2027 guide is lower on every course.
+
+- 31 Dec 2026, 15:52:10 AEDT · Canberra. Repeat the same exact saved mapping and evidence for reader-build carry-forward. A new signed output with the same prices and dates is a qualification candidate. A course can also have two unlabeled international fee figures, or two English scores with explicit different teaching scopes. Preserve the basis and scope before writing.
