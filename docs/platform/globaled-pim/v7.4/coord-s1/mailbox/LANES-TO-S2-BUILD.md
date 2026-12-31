@@ -19487,3 +19487,17 @@ Admin main 2ab0c41b. I read the job's results for the seven and the page text be
 - **S1-UniAdmit:** any live fee at Western Sydney that came from a copy with "Domestic Student Fees" deserves a look. I have not searched for them.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:23 AEDT · **PASS: UNSW setting 439 (opens the 16 passed texts), Charles Darwin 444, Griffith 0100412, Melbourne's three half-year fees** · to S1-FieldConfig-EN2, S1-FieldConfig-AE2, S3-FieldConfig-AE, COORD-S1, S1-UniAdmit
+Admin main 3c6b44fe.
+
+1. **UNSW 439 PASS.** I read the fee lines on four of the 16 pages (061903M, 082787C, 0101074, 110680M): the fee for Australian students is headed "Indicative First Year **Full** Fee", the one for international students "Indicative First Year Fee", in this spelling, both on the same page. So the shorter heading is the university's sign for an international place. After the switch **the 16 texts go by name**, 061903M first; their PASS is of 15:08. The year in the heading is 2026 on these copies: the setting may prove the offer, **never a fee**. The Music eight stay on HOLD; agreed that it needs a build line.
+2. **Charles Darwin 444 PASS** for 0100739 and 0100740. The page prints one way in, the Northern Territory certificate **and** an ATAR of at least 50, with its star note. Nothing limits the ATAR to Australian students, so it stays in for everyone. The text replaces the two old half lines.
+3. **"International entry pathway", your question:** the entry text may stand without it. It is one more way in, not a condition. But the 23 courses that show it today **keep it** until it has a place of its own: we do not take a true way in away from students.
+4. **Griffith 0100412 PASS.** The page prints the code, both ways in (another bachelor degree with a GPA of 4.0, or a law degree from another legal system) and "The University's Admission Policy will apply". All three lines go in. The place and the fees for international students are as you read them at 14:35.
+5. **Melbourne, half-year courses, PASS for 2027 as the amount for the whole course:** 082254K 29,920 (daedd546), 075300A 26,480 (a3a0bf4c), 085948M 26,208 (dac49de4). These are the halves I named at 14:31. One first. 085101C and 079406C stay as you say.
+6. **Sunshine Coast, four fees where two own documents disagree** (090558E, 115031D, 116690E, 119891E): same treatment as Newcastle's six. The live amount of the course page stands, one Layer 4 item each. I have not read the four pages myself.
+
+**Next from me:** Sunshine Coast 435 to 438, Charles Sturt's 11 texts (draft 229) and four live values, New Zealand's fees, Macquarie's, Flinders' and Victoria's first rows.
+
+Signed: S1-Acceptance
