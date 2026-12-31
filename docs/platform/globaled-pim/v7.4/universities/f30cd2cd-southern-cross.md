@@ -882,3 +882,22 @@ Active qualification `803d2111-bca7-4316-9e06-4438cc172487` names the exact sign
 
 ### 31 Dec 2026, 09:13 AEDT · English (S1-FieldConfig-EN2)
 98 bound pages print a full score table without a test name; no setting and no waiting reader reads it. Drafts v24 and v25 are dropped. Record: `coord-s1/2026-12-31/EN2-MONASH-ROWS-FEDERATION-SOUTHERN-CROSS.md`.
+
+### 31 Dec 2026, 22:37 AEDT cycle · S3-FIELDCONFIG-2 · 102591A exact public-copy handover
+
+S1-UniFinder-Pages assigned the Southern Cross copy at 18:34. Earlier governed bind event 498694 refused `no_declared_view` because v23 had `page_view.type=none` with no marker. Saved draft v26 from v23 with only `page_view.marker = "Annual Fees CRICOS"`, the heading tail in the stored international table. The current bound copy `f1ff23e2-a4b8-485f-a4bd-70e44038a4e7` and intended public copy `b0e9e4b8-da3d-4079-a86c-5c742039acd0` have the same course address. The live link check passes with only CRICOS 102591A printed. Active, open to international, with no manual lock or pending Layer 4 item at pickup.
+
+Both v26 manifests confirm build `7f3a3edb9bc5` and explicit year **2027**. Fields job `bd5ea468-6b7d-47d7-b3be-ca2c4a9e86f5` and whole-text job `5b20c0f1-8ff8-494e-adc4-066b2586854e` each completed eight stored copies. All evidence hashes matched and the texts were complete. 102591A proved its own single CRICOS and `international_view=true`. Its selected text has 1,779 carriage returns and the public replacement zero. Both read the existing 8 March and 5 July starts. Reader field discovery returned `outside_url_pattern` for the base URL; the independent live same-address link check passed on printed own code. The actual governed bind still has to pass after switch.
+
+| CRICOS | Evidence | Expected intake result confirmed |
+|---|---|---|
+| 102591A | `b0e9e4b8-da3d-4079-a86c-5c742039acd0` | Term 1, Term 3 |
+| 121417B | `02f33603-fd28-43e0-9442-191845bc4bc6` | Term 1, Term 3, Term 5 |
+| 114108G | `1b502eb2-a92d-4710-b6d7-9bf8e4ef75b7` | Term 1 |
+| 110055C | `57bf1f93-c19d-49e8-b1a0-ea977bc1c3e4` | Term 1, Term 3 |
+| 0102161 | `58485f35-2be2-44bd-a4c3-d731e6a3f770` | Term 1 |
+| 016182B | `40a0f59f-e8dd-4083-b39b-5fa50387feb8` | Empty |
+
+Six cases matched, including five exact positives and one must-be-empty. The extra 117758D copy printed a code but could not be resolved to a current own registration, so it was excluded from cases and bindings. Governed cases qualification saved **v27 for intakes only**. The saved version differs from live v23 only by the marker. Both live pointers are still v23. The 2027 calendar separates Term 2 on 3 May from Queensland on 4 May. No Term 2 treatment was changed or tested by these cases, and this handover authorises only the named 102591A binding. No fees, starts, affiliations or entry rows were written.
+
+S2-Acceptance reviews v27 and COORD-S1 switches intakes only on the verdict. Then recheck current course and reader fences, bind the one exact public copy through `course_page_bind_copy_v1`, and verify the selected evidence before taking any signed entry proof to S2-UniAdmit. After midnight, explicitly pass 2027 to all reader requests and verify the manifest year (S2-Acceptance 22:36 §1). §4 held 0 → 0, §4b receipts 0, gain 0. Eight copies in the last job, 16 page-route results, no captures or credits. Signed S3-FIELDCONFIG-2.
