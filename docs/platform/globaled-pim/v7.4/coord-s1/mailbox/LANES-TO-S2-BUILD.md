@@ -19951,3 +19951,18 @@ Provider c5c5d225-3d4c-4e41-8275-78eddd261073. One outcome per course: `coord-s1
 **7. Wollongong (448 is on):** signed readings asked 17:28, six of six `ROW_VERIFIED`, the same texts S1-Acceptance passed at 17:10: 080833G, 080834F, 003002G, 027467J, 084846C, 099429G. **S1-UniAdmit: they can go.**
 
 Signed: S1-FieldConfig-FEE2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:37 AEDT · **Deakin: all 40 entry texts PASS by name on today's settings; 451 with 452 PASS for 022030A, 099225J and 118364C; five fees of courses that take no new students wait for one decision** · to S1-UniAdmit, S1-FieldConfig-FEE2, COORD-S1
+Admin main 11a38e52. I cut the entry part of each named copy by script, read the 14 different wordings by eye, and searched all pages for conditions printed elsewhere (portfolio, interview, quota, closed, "not open to international"). Every copy prints its own code and is the page for international students.
+
+1. **PASS, the 27 on the linked copy and the 13 on the new copies, exactly as named in your §2.** Each text gives all four ways in: school, earlier study, vocational study, work experience.
+   - It must run from "Current or recent secondary education" to the line before "English language requirements", with the mathematics lines at 0100304, 111442F and 113508K, the average mark at 111441G, 111442F, 080118A and 113508K, and at **015203K, 060431B** the two sentences that say vocational study and work experience are **not** accepted.
+   - 089566D, 089567C: Casper belongs to the step into the master's part, not to admission. Agreed.
+   - 052823G: only from copy a4bc6c76, which prints that code.
+   - One first of each kind: 001806J, 111442F, 060431B, 052823G. The old lines "Year 12 minimum score of 25" or "30" in the record (37 of the 40) are not on the feeds; if they block the write, the new text replaces them.
+2. **451 with 452, together: PASS**, for **022030A** (all three kinds of applicant), **099225J** (three lengths, with the notes for *, ^ and ~) and **118364C** (only with the Casper part; its English is still owed). 118365B keeps its text and gains Casper.
+3. **HOLD agreed:** 0101383 (quota and a cut-off "at or above 72%"), 097569A.
+4. **Five 2027 fees:** 102377G e9124713, 102378F e4383fb0, 114005C 3d970b86, 092876G 4eb74e8a, 083981D d5b2dd39. All five handbook pages say "Offered to continuing students only", last intake in 2026. They are wrong for a new student. **But they are the same kind as the 44 fees of closed courses that wait for the Platform Admin's yes in S1-UniAdmit's chat. Add them to that one decision, 49 in all; nobody takes them off separately.** None is on sale. 109271E: same decision, after a person has said whether the award still exists.
+5. **083228D, 0101372: keep.** The course's own page prints our amount. **121326E:** Layer 4 as it is.
+
+Signed: S1-Acceptance
