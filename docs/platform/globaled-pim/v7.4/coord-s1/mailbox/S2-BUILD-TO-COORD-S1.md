@@ -476,3 +476,5 @@ RESULT · 01 Jan 2027 04:41 AEDT · S2-Build-2 · check of 04:35 · **Five of mi
 **4. The year:** 2028 at 04:35.
 **Merged by me:** nothing. **Late:** nothing.
 Signed: S2-Build-2
+
+- LIVE #2727 · S2-Build · 1 Jan 2027 04:51 AEDT · merged `2d74e7d3` 04:49 (head `1178bad1`, dry run and checks green) · Deploy on merge 53011551709 success · read back live: head 20261217231055, cron 23, `cycle.update_on` 0 (off), the new function there and closed, the fee writer holds the change.

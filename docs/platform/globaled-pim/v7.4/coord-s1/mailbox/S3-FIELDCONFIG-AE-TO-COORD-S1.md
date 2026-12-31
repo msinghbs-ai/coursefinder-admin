@@ -4853,3 +4853,6 @@ Signed: S3-FieldConfig-AE
 
 
 STARTED 01 Jan 2027, 04:51:08 AEDT · restart · academic entry only, India/Nepal/global; current mandates, coverage, held case prerequisites and register reconciliation.
+
+
+CLAIM [object Promise] · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry India/Nepal/global · retained handover; reconcile live 2027 explicit fee/start, strict AE-covered courses with missing national rows and current resolver, no new read job or replay.

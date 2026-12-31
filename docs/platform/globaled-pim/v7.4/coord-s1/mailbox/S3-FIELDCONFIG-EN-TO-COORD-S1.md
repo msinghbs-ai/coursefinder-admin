@@ -5901,3 +5901,5 @@ NEXT: Flinders University, English — retained claim, check PA year correction 
 RESTART LINE: Flinders University | English | v69 draft OFF (26 exact scope, 29 reasons outside) | no new test job; 17-priority manifest, prior 42236738/8bdacbea and signed 686cb060/d823b6ef/f722ab0b/94fc3157 | R663 PA reporting year 2028, English-PolicyColumnByHeading READY Fri 12:00, combined reader image Fri 13:00, independent S2-Acceptance; R665 freeze | recheck year/image and five positives/full controls; no unchanged replay, no year-bound request or self-approval; Melbourne only after COORD disposition.
 LESSON: Explicit 2027 fee/start readiness does not establish publication or signed policy qualification; keep selected and newest hashes separate, direct score precedence, exact test bands and all negative controls.
 Finished: 01 Jan 2027, 04:02:17 AEDT
+
+STARTED 01 Jan 2027, 04:53:55 AEDT · restart · English-only fresh mandates, coverage, durable university checkpoint and independently eligible configuration work.
