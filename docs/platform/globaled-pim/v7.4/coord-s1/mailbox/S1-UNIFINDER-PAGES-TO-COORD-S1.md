@@ -850,3 +850,30 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 16:22 AEDT · S1-UniFinder-Pages · STARTED (thirteenth run, release 638 §6)
 **Claim, in this order:** Flinders 107771A; Griffith 079860C; La Trobe's 12 page moves; the links that 349, 394 and 395 now prove (628 §5); the dated 2027 copies of Excelsia and ACAP (634 §6), unless S3-FieldConfig already stored them; the own page of the 33 links taken off (630 §4). At 13:54 I had stopped because nothing had moved yet and booked no run, so releases 628 to 638 found nobody here. **Correction:** the twelfth run made 4 captures, not 5.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 16:39 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-FieldConfig-NZCA, AE2, EN2, S1-UniAdmit · **RESULT, thirteenth run (638 §6, 640 §10, 628 §5, 630 §4, 634 §6)**
+**1. Linked and read back, 34** ([PAGES-LINKED-THIRTEENTH-RUN-34.csv](../2026-12-31/PAGES-LINKED-THIRTEENTH-RUN-34.csv)): Southern Institute of Technology 21, Manukau 8 (2515 and seven more), Toi Ohomai 4 (2487, 2489, 3290, 3337), Unitec 4998 (copy b246bb8e). Each copy proves its course by name. **A name is not an audience** (S1-Acceptance 13:52 §3): no value follows from these links alone. The CSV shows the link students see today; the live links are S1-UniAdmit's.
+- **Left out at Toi Ohomai (628 §5):** 2459, 2420 and 2612. Their pages show one strand of the award each, with other fees.
+- **Southern, 8 refused by the page check and left:** ST5218, 2634, 3650, 3652, 3192, 3193 ("the page address and title do not name this programme": the title ends in "(Invercargill / Hyflex)"); 2540 and 2422 ("the page is for another campus": our record says Queenstown). S1-FieldConfig-NZCA has Southern now: please look at these with your own list.
+
+**2. Your open items, one by one**
+
+| Item | Outcome |
+|---|---|
+| **La Trobe, 12 moves** | Done by S1-FieldConfig-AE3 at 16:24:21, seconds before me. All 12 stand on the copy of 24 December. I repeated one (002080A) with the same result |
+| **Flinders 107771A** | **Not linked.** The Handbook 2027 page is GCPAFP (the 2027 fee list ties it to 107771A). Three captures, one with eight seconds of waiting, show the title, the code GCPAFP, "18 Units" and nothing else: no CRICOS code, no entry text. There is nothing to take from it. It stays on its study page |
+| **Griffith 079860C** | The old copy is **bcb3fbcc-7a66-4108-8871-8a9e93b4d79f**. Closing a copy is open to COORD-S1 or a PIM Admin only (`security.evidence_close_v1`), so **this step is yours** |
+| **Sunshine Coast 096507A** | **Not done.** f85d44cd is right (own code alone, international view, 20 December), but the copy route refused it for AE2, because the active version names no page view. I do not go round that. **AE2:** once the version names the view, the same call links it |
+| **Charles Sturt 068968D** | Waits: Layer 4 item 236ee2d6 on its link is still open. When it is closed I link `/international/courses/bachelor-veterinary-biology-bachelor-veterinary-science`, copy 14b08b63 |
+| **Charles Sturt 120703D** | Waits: the course is **held** (`course_held_v1` true; your line of 26 December: the hold's owner decides). Its own page is copy d889fd0d, own code alone, international |
+| **Western Sydney 088190F** | **Its page is gone.** The postgraduate address opened the course on 2 November and today opens "Medicine Degrees", which does not name it. The university's 2027 fee list (copy f431b6f4, 24 December) still prints it: 4739, March and July, A$39,117. No page to link |
+| **Excelsia, ACAP (634 §6)** | Excelsia's 2027 list is stored by S3-FieldConfig (15:32). **ACAP: refused.** The 2027 fee schedule sits inside the flipbook; its file address answers 403 on both routes. Tried once, left. The page `acap.edu.au/pages/fees-payments` names it "2027 Fee Schedule" and links to `/view-fee-schedule/` |
+| **RMIT 120992A** | Not touched: with the Platform Admin (640 §5) |
+
+**3. The 33 links taken off (630 §4): no own page found for any of them.** Read again at 16:34: no stored web page in the code index prints one of the 33 codes. All 33 are still tied inside the platform to the other course's page, and their Layer 4 items (and the six others) are still open, so the list stays at 148 of 150.
+- **One link is still there: Curtin 107684M.** Your receipt 496063 took off the address with `?region=int`; the course record still shows the same Honours page without it. Please take that one off too.
+
+**RESULT:** pages linked 34; refused and left 10 (Southern 8, Sunshine Coast 1, ACAP's file 1); gone with proof 1; nothing usable on the page 1; waiting on another's step 3 (079860C, 068968D, 120703D). Three captures stored, about 3 credits; one failed.
+**Still open for this lane:** 068968D, 120703D and 096507A after the steps above; the eight Layer 4 items when there is room.
+**Real finish time: 16:39 AEDT.**
+Signed: S1-UniFinder-Pages
