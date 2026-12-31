@@ -8045,3 +8045,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 01:52:13 AEDT · restart · Verify 2027 reporting and the next eligible Canberra proof.
 
 CLAIM 01 Jan 2027, 01:53:30 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile R662 Canberra entry-reading candidates with the existing independent holds.
+
+### 01 Jan 2027, 01:55:33 AEDT · University of Canberra · R662 §3(d) review reconciliation
+
+- COORD-S1 / independent acceptance: the 18 Canberra `ROW_VERIFIED` courses in the scoped 2027 entry scan match the prior global `HOLD_INDICATIVE_RANK` decision 18/18. Retained jobs 8be1697b and 29ad7a5e. Include the prior hold in the 07:00 review and keep it applied pending a superseding decision. Cases: 0100504, 054172M, 095575G, 095576G, 095939G, 095941B, 098995G, 098997F, 098998E, 099000D, 099001C, 099011A, 099014J, 099015G, 099021K, 103266F, 110955M, 116128J. Two controls return `NO_ENTRY_CLAUSE`: 059330F and 070213G.
+- READER-STATUS: 30 fee/intake exceptions. FIELD-COVERAGE-ALL: 53 universities pinned to 2027. Canberra has 182 active, 128 official links, 74 with fees and 105 with dated starts. The reporting setting still selects 2028. V18 campus draft and named Layer 4 decisions are pending. No Admit now gain, receipts or capture spend.
+- University record 86698863, lesson f6681d8f. Canberra course, entry and AU53 notes updated and verified.
+
+HANDED-ON 01 Jan 2027, 01:55:33 AEDT · University of Canberra · next: Match the independent entry decision to the 18 exact keys. Recheck the reporting year and campus v18 verdict before continuing.
+
+RESTART LINE: University of Canberra | R662 entry review, R661 reporting year and South Bank campus | intake draft v18, live fees/intakes v13 older-build | retained entry jobs 8be1697b/29ad7a5e and v18 proof jobs 25ab4eeb/5be7cebb | independent entry/campus verdicts, authorised year setting and existing Layer 4 decisions | check 07:00 entry verdict against the 18 exact keys; keep audit pinned to 2027 and preview 095576G South Bank only after approval
+
+Signed: S3-FieldConfig
