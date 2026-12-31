@@ -650,3 +650,5 @@ select public.svc_ondemand_submit_v1(
     - **After the deploy, in this order:** canary, S2-Acceptance reads it, the Platform Admin confirms the build, and the confirmation sends every switched-on setting's sample pages to be read again. That takes hours, so **for tonight's rehearsal it should be out by about 14:00, or wait until after 20:00.** Rollback build: 7f3a3edb9bc5.
   - **Awards:** list of 29 posted; the 23 passed ones are unchanged.
   - **Next, 11:05:** #2688's check, the QA fault count for 12:00.
+
+- MERGING #2771 `Year-FromTheOneSetting` · S2-Build-2 · 01 Jan 2027 10:36 AEDT · head `4dbc1aa949bc195de03e44333af8cb8d57a09008`, number 20261217231095 · S2-Acceptance PASS 10:17 and 10:26 · the setting reads 0 (read live 10:36) · its database test ran again **with the year at 2027** and passed (53056345550) · read back live after. Then one group: #2700, #2780, #2781.
