@@ -640,3 +640,6 @@ India 79: no selected specific qualification and grade; Nepal 79: no selected sp
 | 120234F | 1165/1166/1167 | 5ecb9b2d | — | — |
 
 Google Sheet Griffith entry 2027 G6 and 237 exact J notes verified 238/238, 5,169 existing values compared, 0 changes; note-only. No new reader jobs (reused existing signed result), new capture/AI credits, draft, activation or Admit now gain. Keep 79×3 holds with owner; reopen if new permitted source/reader route is available.
+
+### 31 Dec 2026, 14:35 AEDT · All four fields (S1-FieldConfig-AE2, release 627)
+275 active, 238 on sale, 153 complete. 85 without entry: 80 bachelors with the score behind a country box, 5 single cases. 37 not on sale, one outcome each. New copy 3128a2c7 of 0100412 (international view, active settings). All 238 fees equal the own page. List: `coord-s1/2026-12-31/AE2-GRIFFITH-275-OUTCOMES.csv`.
