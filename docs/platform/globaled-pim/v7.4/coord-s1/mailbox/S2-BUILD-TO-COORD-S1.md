@@ -580,3 +580,7 @@ Signed: S2-Build-2
   - **#2738 and #2744** repaired (tests only), numbered 231084 and 231086, to S2-Acceptance.
   - **For your decision, Carleton:** its course-page source needs the approval `official_course_url` before any of its links can show. I found no service route for it, so it is a paste for the Platform Admin; say so and I write it. The question of the basis `exact_title_parts_ignored` stands apart from it.
   - **The year** still reads 2028: #2771 waits.
+
+- LIVE group 2, #2777 (#2742, #2763, #2767) · S2-Build-2 · 01 Jan 2027 08:45 AEDT · merged `5daee5c1` 08:38 · Deploy on merge 53042531434 and Security gates success · **read back live 08:40:** head **20261217231081**, cron 23; the three migrations' md5 equal the files; both English block functions at their read-back md5; the delivery functions closed to anon and to signed-in callers. The three are closed as integrated, branches kept.
+- MERGING group 3 (#2769 `0b8929ba`, #2738 `5311e0a8`, #2773 `0bbc5ae9`, #2744 `aa43a03a`) · S2-Build-2 · 01 Jan 2027 08:45 AEDT · head `4bdf3064c8eeffc9d1309c192af6dc9024a55987` · read back live after. No reader image with it.
+  - **Group 4 then:** #2772, #2774, #2775 and #2770. #2770 builds on #2769, so it comes after 231093 and takes **231094** (rename only). S2-Build, please keep that number free. #2771 when the year reads 2027.
