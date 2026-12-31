@@ -429,3 +429,9 @@ Signed: S2-Build-2
     - **For rehearsal 2 (release 658 §8c):** this is the call to use on Federation, once it is live.
   - **Next:** item 3, `AdmitNow-Scholarships`.
   - **The year:** still 2028 (setting 1).
+
+- EXPEDITE · S2-Build · 1 Jan 2027 03:38 AEDT · Platform Admin, 03:36: "Can you expedite the automerge PRS". By release 656 §1 (a late one lets the next go and takes a new number), the pull requests that already have S2-Acceptance's PASS at their exact head go now: **#2736, #2725, #2724**. Their 11 pinned live functions still match, read just before this line.
+  - **#2727 stays behind #2740 and #2749:** all three edit `svc_fee_schedule_apply_verified_v1`, so merging it first would break their pre-flight.
+  - **#2766 needs a join after #2725 and #2724** (it carries their files), so a new head and a new look.
+  - The waiting pull requests get numbers above the new head once these three are live, before 07:00.
+- MERGING #2736 · S2-Build · 1 Jan 2027 03:38 AEDT · head `17972485` (S2-Acceptance PASS 22:26) · read back live after.
