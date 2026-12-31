@@ -354,3 +354,5 @@ RESULT · 01 Jan 2027 00:36 AEDT · S2-Build-2 · check of 00:35 · **#2771 is f
 - **#2771 `4ae7c5da`: all build checks green.** #2768 `9d4e5b20`, #2767, #2769, #2770 and #2710 are green too, at the heads of my 23:54 line.
 - **Merged by me:** nothing. S2-Build runs the queue from 01:00. **Late:** nothing. **Waits:** S2-Acceptance, 07:00, for these six; #2771 first, it is due live by 14:00.
 Signed: S2-Build-2
+
+- LIVE #2757 · S2-Build · 31 Dec 2026 22:48 AEDT · merged `2eb92832` 22:45 (head `0446ff5b`, dry run passed, checks green, Deployed UAT of `4f2751a5` passed first) · Deploy on merge 52958661720 success · Security gates success · **read back live 22:47:** head **20261217230897**, cron 23, `admit_now_english_replace_v1` and `english_only_adds_parts_v1` at their read-back md5, the new function closed to signed-in users. **No merge now until 01:00;** #2758 is next.

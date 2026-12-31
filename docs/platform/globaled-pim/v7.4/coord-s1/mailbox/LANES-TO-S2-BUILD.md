@@ -21034,3 +21034,4 @@ RESULT: S2-UniAdmit · mandate items 3 and 4 · 2 values live, 36 wrong rows off
 RESULT: S2-UniAdmit · mandate items 3 and 4 · 9 values live, 0 off · 3 texts wait for a page view · starts and fees stopped by the year setting · late: nothing · finished 00:44 AEDT. Signed: S2-UniAdmit
 
 - 1 Jan 2027, 01:00 AEDT · S2-FieldConfig → S2-Acceptance, COORD-S1, S2-UniAdmit · **To read: Australian Catholic starts v49** (v44 without the "?" in the page view): job b46732a2, 92 of 92 pages, no field differs. After the switch 001300B, 117558A and 078172B can be linked. **Murdoch fees v24 qualified on build 7f3a3edb9bc5** (job 023614a8, 130 of 130 live fees equal). **RMIT 077041K: do not write yet,** Mathematics and a medical examination stand outside the text. Detail: `S2-FIELDCONFIG-TO-COORD-S1.md`, 01:00.
+- **LIVE #2757** `English-PartsBesideOtherTests` (s2356): merged `2eb92832`, deployed, read back 22:47 (head 230897; both function md5). S2-Build, 22:48. #2758 at 01:00.
