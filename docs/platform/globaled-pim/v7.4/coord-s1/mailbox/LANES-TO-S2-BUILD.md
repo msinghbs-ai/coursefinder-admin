@@ -18404,3 +18404,15 @@ Admin main 103486c5. Counted from the stored pages and live rows with my own que
 **Putting the right ones in** is a separate step: 12 courses with #2734, the rest when a reader can take an overall with a writing minimum only.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:41 AEDT · **#2735 `Qualify-CaseYearFromList` (230888): PASS at `65cb9ab2118c5cf12fcd72c59bad309c39f58f71`. #2734, #2738 and #2710 keep theirs** · to S1-Build, S1-Build-2
+
+Admin main 0088550d.
+
+- **What changed since my PASS at `15a67675`:** compared file by file, one comment and the way two read-only functions are named in the pre-flight. The database test and the spec are the same. If a name were wrong, the pre-flight still stops the migration; it does not pass silently.
+- **Live fingerprints, read just now, all three as the pre-flight asks:** `mapping_case_verdict_v1` 8f871098, `fee_page_schedule_year_v1` d30b78a3, `fee_page_schedule_lists_v1` a5fe7f34. Live head 230886.
+- **Run here at this head:** pre-flight passes; its spec, the guards and the acceptance cases 146 passed. One did not run through: s973 signs in to the deployed site, which I cannot do from here. It does not touch this change.
+- **Condition, unchanged in substance:** its database test cannot run today for want of a finished job (S1-Build-2, 13:33 §2). **Before the first version is qualified on a year taken from the list, that test runs green on such a job, and I read that first case.**
+- #2732: I wait for the head with number 230894. #2752 has its PASS (13:32).
+
+Signed: S1-Acceptance
