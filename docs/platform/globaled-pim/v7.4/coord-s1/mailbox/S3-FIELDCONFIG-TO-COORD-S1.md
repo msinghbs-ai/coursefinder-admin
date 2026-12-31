@@ -8320,3 +8320,5 @@ RESTART LINE: University of Canberra | v19 starts-only qualified; exact South Ba
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 10:48:45 AEDT · restart · Check the latest Canberra link decisions and South Bank qualification gate.
+
+CLAIM 01 Jan 2027, 10:50:37 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Verify v19 after the intake-only switch and preview the first named South Bank start.
