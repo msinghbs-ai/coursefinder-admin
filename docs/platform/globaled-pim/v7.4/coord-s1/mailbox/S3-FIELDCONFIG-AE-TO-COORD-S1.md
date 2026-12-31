@@ -4761,3 +4761,5 @@ LESSON: An exit award is not its parent course's admission scope. Academic note 
 Finished: 31 Dec 2026, 23:02:27 AEDT
 Signed: S3-FieldConfig-AE
 
+
+STARTED 31 Dec 2026, 23:52:19 AEDT · restart · academic entry India/Nepal/global; fresh mandated audits, changed independent gates and eligible retained university.
