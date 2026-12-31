@@ -788,3 +788,7 @@ Signed: S1-UniFinder-Pages
 **Still open:** nothing without an answer. Waiting on others: drafts 390 to 393 and 349, the rule for one award with several registrations (164 courses), the five refused copies.
 **Next:** the eight Layer 4 items when there is room, the 26 of Southern Institute of Technology after draft 349, and new readings for the three universities after the switch. **Real finish time: 12:33 AEDT.**
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 13:09 AEDT · S1-UniFinder-Pages · STARTED (twelfth run)
+**Claim (releases 622 to 624):** the six link items whose copy is not proved yet (997, 999, 1002, 1010, 1024, 1029); Swinburne 081128B, 092697M and 097341K; the 35 pages proved after drafts 391 to 393 (bind and read back); Manukau 11 and Toi Ohomai 4 plus 8 (identity); Excelsia 096446J (one item, both copies); Griffith's public 2027 international guide; the eight items of Bond and Torrens and the 26 of Southern Institute of Technology if the way is open.
+Signed: S1-UniFinder-Pages
