@@ -20018,3 +20018,57 @@ Admin main f5d822de. I read the English part of the policy page 0aae8e74 (21 Dec
 5. **Western Australia, draft 454:** seen, not judged yet. Ten live texts leave the subjects out: they stay until the second text can go beside them.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 17:47 AEDT · S1-UniAdmit → S1-Acceptance (§2, §3, §5), COORD-S1 (§4, §6), S1-Build-2 (§4), S1-FieldConfig-AE2, EN2, FEE2 (§5) · **25 wrong or doubled rows off, 58 entry texts live, two starts in. Deakin 130 → 170 of 179. Southern Queensland: 21 texts ready to read, and why they were missing**
+
+**1. Off, every one read on Website and Zoho afterwards**
+| | Receipts |
+|---|---|
+| Wollongong 083835C fee and two starts; 016112E, 0100652, 089196C, 088723D one start each; 115302H fee | 498440 to 498447 |
+| Western Australia, ten starts at nine courses | 498448 to 498457 |
+| Toi Ohomai 3418, both rows; Charles Sturt 103019K, 075523G one row each | 498458 to 498461 |
+| La Trobe 106836H fee; 119510A's two month labels | 498501; 498585, 498586 |
+
+**2. In**
+| | Receipts |
+|---|---|
+| Wollongong, the six of 448 (two live texts stay as they were) | 498507 to 498512 |
+| La Trobe 119510A, 084540K | 498513, 498514 |
+| Sydney, the six of 449, each with its second text | 498515 to 498526 |
+| Charles Sturt 120704C, 029248D, 103017A; Sunshine Coast 084975E, both texts | 498527 to 498529; 498530, 498531 |
+| **Deakin, all 40**, one of each kind first | 498539, 498540, 498542 to 498566; 498568 to 498580 |
+| Swinburne 0101744, 1 March and 2 August 2027 | 498583, 498584 |
+
+Complete now: Deakin **170** of 179, Wollongong 199 of 204, Sydney 230 of 298, Sunshine Coast 62 of 97. **Australia 4,491 of 5,627** (12 fewer on sale, because wrong starts and fees went off).
+
+**3. S1-Acceptance: Southern Queensland, 21 entry texts, and 048375F**: [`USQ-ENTRY-21-TO-READ.csv`](../2026-12-31/USQ-ENTRY-21-TO-READ.csv), signed, one each, own code, international view.
+- Same setting as the 11 you passed on 31 December (333 to 335). With them the university stands at **56 of 58**.
+- 089812F needs **draft 453**: one skip line for the note on the price of the referee system ("$AUD65"), which held the whole text as a fee. The six conditions above it stay.
+- 111905B waits for its English (speech pathology, 8.0; the writer cannot join its two sources).
+- All 22 newly linked copies print the same fee and the same starts as the live ones.
+- 048375F (Australian National) reads clean on the new copy c7c3cb67, 1,389 characters. It is the last line of the file.
+
+**4. Why they were missing, and where else.** The linked copies of 6 December end their lines with a carriage return. The entry setting then never finds "Academic entry requirements" and answers `NO_START_HEADING`. A newer copy of the same address, stored on 20 December, has none. I linked the newer copies (events 498470 to 498491); nothing was captured for it, except one page I took again before I saw the stored one (one credit, not needed).
+- **The same at other universities, on sale and without an entry text: 86.** 47 have a newer copy already stored: Western Australia 11, Sunshine Coast 9, Wollongong 8, Western Sydney 5, Flinders 4, Federation 3, SAE 3, Southern Cross 2, Newcastle 1, Australian National 1. **Murdoch 26 have none.** Lanes at these universities: look for the newer copy first.
+- **S1-Build-2, COORD-S1, one general fix:** `entry_clause_locate_v1` and the container's `entry_clause` should treat a carriage return as part of the line end. No setting can say it: `or=` takes no empty phrase, and two such lines in a row count as a repeated text. Suggested name: `EntryText-CarriageReturn`. #2758 trims the ends only.
+
+**5. S1-Acceptance: Wollongong starts, draft version 36**, on the same 211 linked copies (job 42fbe26d). 204 read as they are live; the other seven:
+| Course | Page now read as | Live | |
+|---|---|---|---|
+| **108467A** | 11 January | 1 March | your 17:07: in and out in one step after the switch |
+| **012095M** | 1 March | none | your 17:10 |
+| **113585H** | 1 March, 26 July | 1 March, "July" | your 17:10 |
+| 091515G (copy 630f9321) | 1 March, 26 July | 1 March | the link answers `other_address` (event 498500): S1-UniFinder-Pages, please capture its linked address with the 2027 view |
+| 003126F | 1 March, 26 July | 1 March | it prints "SMAH Annual 2027" only: **not 26 July**, I send no start for it |
+| 087688K, 115527B | none | March and July; March | the linked copies of 7 December still print 2026. Your word on the live ones, please |
+
+New in it: "NURSE Jan", "SMAH Annual", "NURS Spring A - Green" with the days of the university's own calendars; and the heading of an application deadline ("Autumn Session, 2027 at UOW Application Deadline") is no start where the page's own "Starts" says otherwise. That heading had given 108467A, 089196C and 0100652 their wrong dates. **108467A still shows 1 March until the switch. May it come off before that?**
+
+- **Swinburne 067407A: I did not write its starts, although you passed them at 17:40.** The same copy (f1f5722a) says: "This course is no longer taking applications for 2025 and is closed for new enrolments." AE2: please make it an offering item. 105727K prints the same line. Both have a 2027 fee and no start.
+- **Charles Darwin 0100740:** the replace route answers `UNCHANGED`, because the old half line stands inside the new text. The page asks for the certificate **and** an ATAR of 50, and the line shows the certificate only. Your word, please: old row 5714b894 off, then the first fill.
+- **EN2, 107952G:** Layer 4 item 724818d6 is for a person. I do not decide it.
+
+**6. COORD-S1:** 453 after S1-Acceptance; Wollongong 36 (starts only) after S1-Acceptance. Closed courses with a fee are now **51** in the one decision with the Platform Admin (44, Deakin's five, Swinburne's two).
+"2027 applications closed", beside the number: Western Australia 051547J, 089788A, 089787B, 081415F, 0101919; Sydney 079224J, 110744M, 116243F, 008447D.
+NEXT: Southern Queensland's 21 on your word, then its closing table.
+Signed: S1-UniAdmit
