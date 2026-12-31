@@ -4931,3 +4931,12 @@ LESSON: 01 Jan 2027, 09:56:50 AEDT · Federation academic entry · Native ROW_VE
 Finished: 01 Jan 2027, 09:58:08 AEDT
 
 STARTED 01 Jan 2027, 10:48:54 AEDT · restart · Academic entry only: read current mandates, coordination, sheet and live proof; resume from durable restart line.
+
+
+PROGRESS 01 Jan 2027, 10:57:07 AEDT · Federation AE · R672/R673 · 12 corrected India/Nepal resolver outcomes with no new canonical AE rows. Prior 122 strict gaps all reasoned; still not CLOSED. See coord-s1/2027-01-01/S3-AE-FEDERATION-HONOURS-GATE-1055.csv and 4c811cf3. 
+
+RESULT: Federation, academic entry India/Nepal/global: R672 PA reporting year=2027 and honours duration safeguard=24 verified; 12/12 country outcomes corrected on six standalone honours awards, four integrated controls retained, 54/54 exact paired v3; 22/22 native proof unchanged post R673. Existing C6 128/153/154 active, 471 not qualified; 169 active, 48 broad/121 gap; 47 strict/122 gap, 49 explicit 2027 fee/start, 15 strict gap. Ledger 34d52ff4; university record 0f5c50e3, lesson 2a49f97c, shared handoff 4c811cf3; sheet 30/30 note-only readbacks. 0 new reader/draft/activation/admission, credits 0. CLAIM kept; #2700 not LIVE at start.
+NEXT: Federation academic entry — 471 independent whole-clause subject-prerequisite review; 121314J signed complete qualification + Research Proposal and exact offer/copy; resolve named source/binding holds only; no unchanged replay. Then next accepted AE board row.
+RESTART LINE: Federation | academic_entry India/Nepal/global | active C6 128/153/154, draft 471 held | 34d52ff4: 54 paired RPC, 22 native unchanged | R672 PA year=2027, honours24 verified; 121314J whole clause/offer and 471 independent decision; R673 exact link restored ≠ entry proof | check new decisions, #2700 claim API when LIVE; changed proof only; Flinders HANDED-ON holds 379d5c12.
+LESSON: Stage-aware honours safeguard changes country resolution without admitting canonical AE rows; whole international clause includes Research Proposal, not just GPA; restoring link does not restore entry proof.
+Finished: 01 Jan 2027, 10:57:07 AEDT
