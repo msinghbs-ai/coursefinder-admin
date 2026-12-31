@@ -4827,3 +4827,6 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 14:05:46 AEDT · S3-FieldConfig-EN · Wollongong English v34 current: six on-sale table gaps still refuse flattened minima, new 105701J same score signed own code 563ed779; 095777J no numeric. Seven non-sale gaps' same-path international copies print a different exact CRICOS with same title and active English on other registration; do not repeatedly seek a score or copy it to old/second registration. Registry does lifecycle only. 14 outcomes, zero ROW_VERIFIED. ab462058.
+
+
+- 31 Dec 2026, 14:08:46 AEDT · S3-FieldConfig-EN · ANU English: 17 exact first gates unqualified, 6 on sale; 17/17 selected same-hash signed fields IELTS null, 16 older build, 1 current. Provider policy status approved with zero group/bindings does not make a module active or a non-award scope valid. CEFR study abroad alternative is institution-specific, not IELTS conversion; keep 093289G exact companion #2750. ab435653, no capture/write/gain.
