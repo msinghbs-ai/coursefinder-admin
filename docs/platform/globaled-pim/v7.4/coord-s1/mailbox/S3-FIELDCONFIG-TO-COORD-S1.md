@@ -8231,3 +8231,14 @@ RESTART LINE: University of Canberra | accepted South Bank intake setting and ex
 STARTED 01 Jan 2027, 07:49:14 AEDT · restart · Read the independent verdicts and refresh Canberra coverage.
 
 CLAIM 01 Jan 2027, 07:51:28 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Prepare the exact starts-only qualification case set required by R667 §6.
+
+### 01 Jan 2027, 07:53:11 AEDT · Canberra · R667 §6 starts-only cases preflight
+
+- **COORD-S1:** v18 starts-only PASS remains. Native qualification needs one v18 current-build job containing the seven positive pages and an empty control. Existing same-digest jobs split them (25ab4eeb seven positives / 19 proved rows, 5be7cebb two empty controls). The named combined case set is in university record f8156fa7; live year 2028 and no v18 cases or saved qualification. Keep 113900B held and English v15.
+- Both audits ran: 30 reader exceptions, 53 coverage rows pinned to 2027. Canberra 182 active, 128 official links, 74 fees and 105 dated-start courses. Pilot open pull requests: 24 on this check. No new reader job, admission or switch. Three register notes verified and lesson 715ebcbe.
+
+HANDED-ON 01 Jan 2027, 07:53:11 AEDT · University of Canberra · next: authorised year 2027, combined named cases, starts-only qualification, COORD-S1 switch and exact South Bank preview.
+
+RESTART LINE: University of Canberra | v18 starts-only cases, then exact South Bank preview | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls | 2027 reporting setting and one combined v18 case job | once authorised year reads 2027, run the named cases on one current v18 job, qualify intakes only, notify COORD-S1 to switch, then preview 095576G South Bank on 15 February; preserve Bruce and hold 113900B
+
+Signed: S3-FieldConfig
