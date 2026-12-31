@@ -284,3 +284,15 @@ Draft v8 (rules of v7): 073124F and 089242B read today, 2 of 2, job `37249af3`. 
 
 ### 31 Dec 2026, 12:44 AEDT · English (S1-FieldConfig-EN2)
 Draft v8 for today (2 courses), v9 for #2734 (17 courses, 6 too low). Record: `coord-s1/2026-12-31/EN2-CURTIN-QUT-ALPHACRUCIS.md`.
+
+### 31 Dec 2026, 14:53:17 AEDT · R627 fee-year audit · Alphacrucis
+
+- 87 active courses, 70 with a dated 2027 start, 0 on sale and 0 complete before and after. No new admissions, captures, draft or active changes.
+- 69 of 83 full retained texts show a fee-like line. 0 active provider tuition, 0 2027 fees. Example 068422E A$2,425 per subject on 9c0dd9d9. The first-party 2027 teaching/CSP page is domestic and no exact 2027 international schedule was verified.
+- The per-subject amounts are undated and the CSP amounts concern the domestic funding basis. The [2027 teaching page](https://study.ac.edu.au/teaching) cannot supply an international fee year for these amounts. Retain the original unit basis and existing regulatory totals. S1-UniFinder-Pages to locate the first-party international dated schedule.
+
+Per-course disposition from the bounded signed-text audit (literal amounts alone are not acceptance):
+
+- fee-like line; no active provider tuition row (69): 0102071, 0102072, 0102073, 0102074, 068422E, 073124F, 074202M, 080051D, 080053B, 080056K, 084480F, 084481E, 084482D, 084483C, 084484B, 084485A, 089240D, 089241C, 089242B, 089243A, 089244M, 093683J, 093684G, 094094M, 094095K, 094096J, 094097G, 096646A, 096647M, 097940J, 097941G, 097943F, 099281A, 099283K, 105893G, 105894F, 105895E, 105896D, 105897C, 105898B, 108340E, 108341D, 108343B, 108381G, 108382F, 108383E, 108384D, 108386B, 108387A, 108388M, 109384G, 112109M, 112110G, 112111F, 113806M, 115070H, 115071G, 115072F, 115073E, 115074D, 116462F, 117388C, 119372F, 121794K, 121796H, 121797G, 121798F, 121799E, 121800F.
+- no full signed text on bound copy (4): 099282M, 102799G, 105900B, 108379A.
+- no matching fee line in retained text (14): 080052C, 097942G, 102800H, 105899A, 108338K, 108339J, 108342C, 108380H, 121699J, 121700K, 121701J, 121702H, 121703G, 121704F.
