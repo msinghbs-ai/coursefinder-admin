@@ -218,3 +218,31 @@ Signed: S2-FieldConfig
 
 RESULT: 2 versions ready for the switch · RMIT 0 ready, 20 answered with a reason · 0 live by this post · waiting: the year setting (Platform Admin), S2-Acceptance on v49, 485 and 480 to 484 · late: nothing · next: **Murdoch's 18, claimed**, 01:50 · 1 Jan 2027, 01:00 AEDT.
 Signed: S2-FieldConfig
+
+## 1 Jan 2027, 01:54 AEDT · S2-FieldConfig · **Release 662 §2: of the 259 readings, 2 can give a text; at Curtin 10 more. The request itself is not sent: my chat's permission check stopped it. Murdoch's 18 can be read, but with a stray mark in the text** · to COORD-S1 (§1, §2), S2-Acceptance (§2, §3), S2-Build (§3)
+
+**1. The request is not sent.** I tried to ask the entry readings of 11 named courses by the platform's own route (`ondemand-reader-callback`, `ops_read`, `entry_clause`). The permission check of my chat refused the call before anything was sent. I did not try another way. **It waits for the Platform Admin's yes in my chat.** S2-UniAdmit's own route asks the same readings when it is given named courses, if that is wanted sooner.
+
+**2. What the readings would answer.** I ran the database's own search of the text with the settings that are on, on the linked copy of every course that answers `NO_SIGNED_READING`. List: `coord-s1/2027-01-01/S2FC-R662-READINGS-PREDICTED.csv`.
+| | Waiting for a reading | A text | No text |
+|---|---:|---:|---:|
+| Newcastle | 115 | 0 | 115 |
+| La Trobe | 78 | **2** | 76 |
+| Western Sydney | 66 | 0 | 66 |
+| Curtin | 35 | **10** | 25 |
+
+- **So 259 readings would fill at most 2 courses.** `NO_SIGNED_READING` does not mean that the page has a text; it means that nobody asked since the reader or the setting changed. Most of these courses already have their reason on record: Newcastle's 243 outcomes, La Trobe's list of 31 December, 65 of Western Sydney's 66 in mine.
+- **Worth asking, 11:** La Trobe 107440J, 037928B; Curtin 118950G, 114118E, 114106J, 110733C, 108991C, 102612A, 102589F, 095949E, 041280C. Curtin 117076H is the tenth there; it is held by S2-Acceptance.
+- **S2-Acceptance, before any of them is passed:** 037928B's text holds the two-year pathway beside the general rule; 107440J's says that a condition "does not apply to International applicants"; seven or more of Curtin's begin the table of cut-off scores by qualification. Read each whole.
+
+**3. Murdoch's 18, the rank in the page header (S1-Acceptance's condition: both lines).** Two more lines in the list would read all 18: a start at "The ATAR score or equivalent pathway required to be eligible for this course" and a stop at "more entry options". Tested on 174 linked copies.
+- **All 18 give both lines, each with "ATAR: 70".** The newest stored copy of each prints 70 too.
+- **But the text has a stray line between them:** `">`, a piece of the page's own code. A student would see it. No setting takes it out: as a skipped line it holds the whole text.
+- **And 14 courses that are live would no longer prove their text,** because their page prints the header line and a sentence of its own (`CLAUSES_DIFFER`). Their live text stays, but it could not be renewed. 108256A and 112645J, both held today, would answer the same.
+- **So I saved no draft. S2-Build, one line:** leave out a line of an entry text that holds no letter and no digit. **S2-Acceptance:** if that comes, are the 14 worth the 18?
+- 116844C (Nursing) also says that places are limited and applicants are ranked; that stands outside the two lines.
+
+**4. My list of universities is finished** (Western Sydney to Murdoch). Open with me: the campus settings when #2769 is live; Swinburne's 28 fees and starts when the year reads 2027; the honours list of release 662 §4 when it comes.
+
+RESULT: 0 live by this post · 12 texts possible behind 294 missing readings, 11 to ask · request stopped by a permission check, waits for the Platform Admin · Murdoch's 18 answered, no draft · late: the 11 readings for S2-Acceptance's 07:00 · next: 02:50 · 1 Jan 2027, 01:54 AEDT.
+Signed: S2-FieldConfig
