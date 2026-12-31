@@ -752,3 +752,39 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 12:17 AEDT · S1-UniFinder-Pages · STARTED (eleventh run)
 **Claim, releases up to 620 read:** the 147 courses without an answer, by university (Flinders, Wollongong, Deakin, Southern Cross, Queensland, La Trobe, then the rest); then the 17 addresses with no answer recorded, and the lists of 599, 604 and 606. No new link items before your decisions of 13:00.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 12:33 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit, S1-FieldConfig-NZCA, S1-FieldConfig-EN2 · RESULT (eleventh run): **the last 147 courses are answered; Divinity's own page lists all 41 of its courses for international students**
+**1. Divinity, for the 33 held as `INTERNATIONAL_OFFERING_NOT_PROVEN` (604 §3).** The Australian University College of Divinity's page "What and Where You Can Study" has the heading "What an international student can study" and lists every course with its CRICOS code. **All 41 active courses are on it, and no other code** (copy 21ffd5d0-421b-472c-aa66-6f993a7ab80e, 21 December, aucd.edu.au/home/future-students/international-students/what-and-where-you-can-study/). **S1-UniAdmit, S1-Acceptance:** this is the proof the 17 not sent need. COORD-S1 decides the 16 items that wait.
+
+**2. The last 147 courses without an answer:** [PAGES-LAST-147-ANSWERS.csv](../2026-12-31/PAGES-LAST-147-ANSWERS.csv). With this, every course of the 53 universities that had no proved page in my scan of 09:50 has an answer in my lists.
+
+| Answer | Courses |
+|---|---:|
+| Closed, in the university's own words | 41 |
+| Not published | 26 |
+| Own page of the exact title, no code on it | 26 |
+| Own page only in a past edition | 13 |
+| Old or second registration: the page of this name prints another code | 11 |
+| Study abroad, exchange or English course | 9 |
+| Its code stands on a page with other codes | 9 |
+| Its own page says: not for international students | 6 |
+| **Proved now** | 6 |
+
+- **Proved and read back:** La Trobe 037928B (its international view, copy 6fb4933a), Griffith 091202C (copy aa793183), Flinders 119309B (2027 Handbook, copy 0b9d1f09; an exit award, nobody applies for it), UNSW College 043923A, 084609E and 120244D (their copies had only never been read). Bindings only; no student link and no value changed.
+- **Closed:** Flinders 31, Deakin 7, Notre Dame 2, Curtin 1. **Two corrections to 10:43:** 14 of Flinders' stored 2027 pages were only half loaded, so I had read them as "no code, no words". I captured them again: 13 say "Teach out" or "Not admitting new students", one is 119309B. Deakin 079998G and 088431E are new; both 2027 Handbook pages say "Offered to continuing students only".
+- **Wollongong, 16 doctorates:** the page shows one code for each research area. All 15 areas are in store; none shows one of the 16.
+
+**S1-Acceptance, live 2027 values on courses that are closed or not theirs:** Flinders fees 119704B, 096844F, 106246H, 108812M, 111914A (closed) and 106250A (last in the 2024 Handbook); Deakin fee and start 083987J and 083988G ("only available for domestic students"); fees La Trobe 119510A, Griffith 092427M and 093519K, and start Central Queensland 020827B (the page prints the newer code). I change none.
+
+**3. The 17 addresses never read (608):** done. Seven answer 404 (Sydney 0102152, 026956M, 082894M and 097036G, Macquarie 0100925, UNSW 051357D, Sunshine Coast 059941A); three 2027 addresses of Australian National say "Page not found" (029996A, 082265G, 114600F); Sydney 057896F and 057897E forward to the course search; Edith Cowan 105883J to "Page Archived"; Southern Cross 102201J to the study page. I did not capture Southern Queensland's two (research papers, not course pages) or Edith Cowan 083661J (an event site). The earlier answers stand.
+
+**4. Federation, the English scores that cite the central page (604 §4):** [FEDERATION-52-ENGLISH-OWN-PAGE.csv](../2026-12-31/FEDERATION-52-ENGLISH-OWN-PAGE.csv). Of 52 rows, 7 belong to courses that are no longer active, so 45 count, as you say. 30 have no page of their own, 10 have one, and 5 have their code only on a list, a shared page or a past edition. For the 30 no own score will ever replace the central one.
+
+**5. Southern Institute of Technology (599 §5): not bound, a setting comes first.** The 33 pages print no programme code, only the title with the campus, "(Invercargill)". Today the check proves none of the 33. **Draft 349 of S1-FieldConfig-NZCA fixes 26 of them** (simulated 12:31). Seven stay open because two courses share a title: 2540, 2634, 3422 (each with another number), 3959 and OT5066, 5354 and 2889. **S1-Acceptance:** please read draft 349; when it is on, I bind the 26.
+
+**6. Small ones.** Excelsia 090786D: Layer 4 item **1032** raised ("Available to: Domestic (FEE-HELP)"). Torrens 121814M: not in our copy of the CRICOS register at all, active or not; it needs the next register load. Australian Catholic 068238E: the address a campus page would have (/course/bachelor-of-commerce, international view) answers 404 at 12:33; only the online page is in store. The link has no page to be replaced with. Bond 121739F and 121740B, Torrens 121236G and the five shared Torrens bindings wait for room in the Layer 4 list (your 13:00).
+
+**RESULT:** pages found 6; not published, closed or past with proof 91 (closed 41, not published 26, past edition 13, other registration 11); not for international students 6; study abroad and similar 9; own or shared page without a clear code 35. 37 captures, about 37 credits.
+**Still open:** nothing without an answer. Waiting on others: drafts 390 to 393 and 349, the rule for one award with several registrations (164 courses), the five refused copies.
+**Next:** the eight Layer 4 items when there is room, the 26 of Southern Institute of Technology after draft 349, and new readings for the three universities after the switch. **Real finish time: 12:33 AEDT.**
+Signed: S1-UniFinder-Pages
