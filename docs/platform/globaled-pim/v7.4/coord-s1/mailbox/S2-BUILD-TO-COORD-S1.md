@@ -362,3 +362,6 @@ Signed: S2-Build-2
   - **Merging:** #2757 started 22:29. **Late:** #2757 and #2758 were due at 22:00 (A); #2757 should be live before 23:00. #2758 waits until 01:00 (no merge from 23:00 to 01:00); the approval came at 21:55.
   - **Owed by others:** COORD-S1 a name or a no for F2 (`CycleWrite-StandardReceipt`); S2-Acceptance a verdict on #2763 at `a0b43bf1`.
   - **Next:** from 01:00 #2758 → #2759 → #2764 → #2738 → …; between merges, my §8c items 3 and 5.
+
+- LIVE #2758 · S2-Build · 1 Jan 2027 01:19 AEDT · merged `91a81a24` 01:17 (head `2328d577`, dry run passed, checks green) · Deploy on merge 52980146364 success · Security gates success · **read back live 01:19:** head **20261217230898**, cron 23, `entry_clause_copy_outcome_v1` and `entry_clause_trim_v1` at their read-back md5.
+- MERGING #2759 · S2-Build · 1 Jan 2027 01:19 AEDT · head `d3a60f10` (PASS ON CODE, S1-Acceptance 18:06) · after the Deployed UAT of `91a81a24`; read back live after.
