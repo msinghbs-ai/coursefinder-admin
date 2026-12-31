@@ -7775,3 +7775,15 @@ CLAIM 31 Dec 2026, 17:24:46 AEDT · University of Canberra · official links, fe
 
 - Canberra 059330F confirmed on both feeds: single IELTS 5.0, no pathway note. Signed fields jobs 7d8b67d6/935f137d on ed561486 expose IELTS 3.0 standalone and 5.0 packaged, but typed D74 records incomplete overall=null. Existing S1-Acceptance/English scope hand-off now has the native proof refusal. Both feeds agree on nine existing 2027 starts.
 - Both AU53 audits complete (33 fee/intake reader exceptions, 53 university coverage rows). Google Sheet updates verified in 12 cells across Canberra 2027, Canberra entry 2027 and Field Configuration AU53. Lesson a403f944. Zero admission gain.
+
+31 Dec 2026, 17:31:33 AEDT · Current signed e0608f0a (7f3a3edb9bc5): all four 2027 copies proved their exact CRICOS and returned international_view=false. 019936G copy 49c8a7cd changed from true under older build/settings to false on identical evidence SHA. Its two exact commencement rows explicitly open for international admissions. Canberra v13 proof of page view requires a per-year fee marker. Keep Link Layer 4 pending and test a separate official-link/intake audience condition with fee and domestic controls before any change.
+
+- 019936G has no 2027 canonical intake. Exact current signed copy 49c8a7cd prints 15 February and 9 August and the retained 2027 international guide ea045573 / f694b676 corroborates both semesters, with 2026 fees excluded. Same-URL text copies 6372263d/b0e5162c both contain the tab labels and international start row. Run the existing scoped proof only after an approved Layer 4 disposition; the tab labels alone cannot select an international copy. See d0542276.
+- The scope check on UC deadlines distinguishes application from offer acceptance and isolates the named HDR cohort. Source leads and retained empty calendar result are in university record ed679b2a for S1-FieldConfig-PAGE.
+- Native register notes verified across the Canberra tabs and AU53. Lesson 4b646045. Four fresh reader pages, US$0.002 estimated, 0 Firecrawl credits, 0 admission gain. Canberra v13, Flinders v63 and James Cook v26 await the independent decisions already recorded.
+
+HANDED-ON 31 Dec 2026, 17:33:17 AEDT · University of Canberra · next: current exact 019936G link and two start dates after existing Layer 4 decision, finish Canberra before Federation.
+
+RESTART LINE: University of Canberra | official link and two 2027 starts for 019936G, eight Layer 4 items | fees/intakes v13 carry-forward, English v15 active | e0608f0a, b291f38a, Flinders v63 3bcbc1ce, James Cook v26 4a8ba47c | COORD-S1 Layer 4 and qualification, S1-Acceptance 059330F pathway scope, S1-UniFinder-Pages 098212M valid copy | prove the 019936G link/intake audience with 49c8a7cd and domestic control cb40e916, then verify any approved link/start on both feeds before Federation
+
+Signed: S3-FieldConfig
