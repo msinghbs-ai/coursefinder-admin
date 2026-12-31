@@ -829,3 +829,426 @@ select kind,count(*) n,jsonb_object_agg(state,cnt) states,(select jsonb_agg(to_j
 ```
 ## Remaining holds
 075522J historical only; 039859E trailing numbered boundary needs short native comparison; 074884B and 426 independently pending. For 110744M confirm linked cover-sheet and wording; no invented prerequisite or country rank. Request exact independent verdict from S1-Acceptance followed by COORD switch (only if PASS); S1-UniAdmit signed reread and atomic whole-condition receipt check only then.
+
+## 17:02 AEDT follow-up: heading boundary (test only)
+Cumulative 426 plus `stop=2` native comparator on same 370/366 scope: 366 identical, four changed. 039859E loses only trailing standalone number 2 (786→784, full five lines); 075522J similarly 898→896 but remains historical HOLD, no admission. Original 426 gains unchanged 083646G offering/link HOLD and 107857F retained nonpublic. No replacement draft and no switch, pending independent review of cumulative amendment.
+```sql
+with k as materialized (select security.untether_entry_clause_keys_v1('68022bdf-43e8-44b3-ac14-e9eed9f71e83') keys), conf as materialized (select security.aer_heading_section_mapping_v1(keys->'aer.heading_sections') old, security.aer_heading_section_mapping_v1((keys->'aer.heading_sections')||'["kind:prior_qualification=completion of the requirements for the Master of Science in Medicine","stop=2"]'::jsonb) new, (select jsonb_agg('AUD='||x) from jsonb_array_elements_text(keys->'aer.clause_fee_line_patterns') x) fees,keys->'aer.clause_footnote_mark_patterns' footnote from k),
+b as materialized (select c.course_code,c.id, cp.evidence_id,e.content_hash,e.source_url,r.job_id,r.reader_build,r.output from catalogue.courses c join pipeline.coverage_course_pages cp on cp.course_id=c.id and cp.status='bound' join pipeline.evidence_artifacts e on e.id=cp.evidence_id join lateral (select r.* from pipeline.reader_job_results r where r.evidence_id=e.id and r.route='page_text_v1' and r.status='ok' and r.evidence_sha256=e.content_hash and security.page_text_complete_v1(e.id,e.content_hash) order by r.recorded_at desc limit 1) r on true where c.provider_id='68022bdf-43e8-44b3-ac14-e9eed9f71e83' and c.lifecycle_status='active'),
+o as materialized (select b.course_code,b.id,b.evidence_id,b.content_hash,b.job_id,b.reader_build,security.entry_clause_locate_v1(b.output->>'text',b.output->'headings',b.output->'links',conf.old,conf.fees,conf.footnote) old,security.entry_clause_locate_v1(b.output->>'text',b.output->'headings',b.output->'links',conf.new,conf.fees,conf.footnote) new from b cross join conf)
+select count(*) n,count(distinct evidence_id) copies,count(*) filter(where old=new) unchanged,count(*) filter(where old is distinct from new) changed, (select jsonb_object_agg(reason,n) from (select old->>'reason' reason,count(*) n from o group by 1) t) reasons, jsonb_agg(to_jsonb(o) order by course_code) filter(where old is distinct from new or course_code in ('083646G','036741K','074120B','079216J','105222B','105223A','039859E','075522J','079222M','116243F')) tests from o
+```
+```json
+[
+  {
+    "id": "81f569e0-bad2-44c7-8bf9-36cd69de0f2e",
+    "new": {
+      "lines": 5,
+      "start": 6865,
+      "clause": "To qualify for admission to the Bachelor of Psychology (Honours), you must:\n(a) have a Bachelor of Psychology degree, or completing the psychology program within a degree that is accredited by the Australian Psychology Accreditation Council (for example, the Bachelor of Science or Bachelor of Arts degrees) at the University of Sydney, or equivalent studies at another institution.\n(b) have a WAM of at least 65.0 in units of study; or a credit average in 48 credit points in 2000-level and above units of study relevant from the Psychology Program.\n(c) meet the English language requirements, where these are not demonstrated by sufficient qualifications taught in English.\nEligible applicants are ranked by merit and offers for available places are issued according to the ranking.",
+      "length": 784,
+      "reason": "CLAUSE_FOUND",
+      "starts": 1,
+      "closed_by": "stop",
+      "start_line": 98
+    },
+    "old": {
+      "lines": 6,
+      "start": 6865,
+      "clause": "To qualify for admission to the Bachelor of Psychology (Honours), you must:\n(a) have a Bachelor of Psychology degree, or completing the psychology program within a degree that is accredited by the Australian Psychology Accreditation Council (for example, the Bachelor of Science or Bachelor of Arts degrees) at the University of Sydney, or equivalent studies at another institution.\n(b) have a WAM of at least 65.0 in units of study; or a credit average in 48 credit points in 2000-level and above units of study relevant from the Psychology Program.\n(c) meet the English language requirements, where these are not demonstrated by sufficient qualifications taught in English.\nEligible applicants are ranked by merit and offers for available places are issued according to the ranking.\n2",
+      "length": 786,
+      "reason": "CLAUSE_FOUND",
+      "starts": 1,
+      "closed_by": "stop",
+      "start_line": 98
+    },
+    "job_id": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+    "course_code": "039859E",
+    "evidence_id": "83897868-5fe2-4db8-a50b-1ccda5a55530",
+    "content_hash": "2f6c743fa6ed0d7bf25d24b5d41d551dff191327f4367982525969c5e283c019",
+    "reader_build": "c769bd8e2940"
+  },
+  {
+    "id": "c84505ff-7880-4fe7-acaf-78899a07db9e",
+    "new": {
+      "lines": 6,
+      "start": 5372,
+      "clause": "To qualify for admission to candidature for honours a student must:\nhave qualified for the award of the pass degree at The University of Sydney or an equivalent recognised tertiary Institution or be eligible for the award of the pass degree; and\nmust complete the honours requirements within no more than 10 years from commencement of candidature in the pass degree; and\nhave completed a minimum of 48 senior credit points with a Credit average or above in the intended subject area/s; and\nhave the permission of the chair of the department or program coordinator most concerned.\nStudent need to have results of an average of 70% or above in eight senior units of study (48 credit points) in the subject in they wish to take honours. Some departments and programs have additional prerequisites, including advanced senior units designed to prepare students for the challenges of fourth-year study.",
+      "length": 896,
+      "reason": "CLAUSE_FOUND",
+      "starts": 1,
+      "closed_by": "stop",
+      "start_line": 95
+    },
+    "old": {
+      "lines": 7,
+      "start": 5372,
+      "clause": "To qualify for admission to candidature for honours a student must:\nhave qualified for the award of the pass degree at The University of Sydney or an equivalent recognised tertiary Institution or be eligible for the award of the pass degree; and\nmust complete the honours requirements within no more than 10 years from commencement of candidature in the pass degree; and\nhave completed a minimum of 48 senior credit points with a Credit average or above in the intended subject area/s; and\nhave the permission of the chair of the department or program coordinator most concerned.\nStudent need to have results of an average of 70% or above in eight senior units of study (48 credit points) in the subject in they wish to take honours. Some departments and programs have additional prerequisites, including advanced senior units designed to prepare students for the challenges of fourth-year study.\n2",
+      "length": 898,
+      "reason": "CLAUSE_FOUND",
+      "starts": 1,
+      "closed_by": "stop",
+      "start_line": 95
+    },
+    "job_id": "83676820-d8ad-4c87-aa62-57d4ef430e20",
+    "course_code": "075522J",
+    "evidence_id": "93215f19-3ce4-48f2-a33e-b1e06e1dfc03",
+    "content_hash": "32dca1dd4a3e259a7670b4f0dffbe5af0be09bd9f6c55e8b662c46b1510cf871",
+    "reader_build": "d844fd813447"
+  },
+  {
+    "id": "b058b082-0cf5-42f0-899e-2fd1a741a98d",
+    "new": {
+      "lines": 6,
+      "start": 6644,
+      "clause": "Admission to the Master of Science in Medicine (Advanced) (Metabolic Health) requires:\ncompletion of the requirements for the Master of Science in Medicine (Metabolic Health)\nan average mark of at least 75% in 24 credit points of compulsory and/or stream units of study\nany other requirements as stated by the faculty at the time of application.\nCurrent registration as a nurse (Registered Nurse (Division 1)) or allied health professional in an Australian or New Zealand jurisdiction with a minimum of 12 months relevant work experience.\nThe academic requirements that are displayed are applicable to currently available courses only, and are updated annually and may be changed without notice.",
+      "length": 695,
+      "reason": "CLAUSE_FOUND",
+      "starts": 1,
+      "closed_by": "stop",
+      "start_line": 103
+    },
+    "old": {
+      "lines": 6,
+      "reason": "NO_ENTRY_CLAUSE",
+      "starts": 1,
+      "closed_by": "stop"
+    },
+    "job_id": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+    "course_code": "083646G",
+    "evidence_id": "6288fa54-3a0d-473c-abeb-c6f1f722a3be",
+    "content_hash": "6b89f86f4d1cc76a32f89a5fdc89fc09db453b9bbb72e28834908ff83030a33b",
+    "reader_build": "c769bd8e2940"
+  },
+  {
+    "id": "07ee4319-288d-46b3-8d1e-6a166f4f1043",
+    "new": {
+      "lines": 4,
+      "start": 6817,
+      "clause": "Admission to the Master of Science in Medicine (Advanced) (Sexual and Reproductive Health) requires:\ncompletion of the requirements for the Master of Science in Medicine (Sexual and Reproductive Health); and\nan average mark of at least 75% in 24 credit points of compulsory and/or stream units of study; and\nany other requirements as stated by the Faculty at the time of application.",
+      "length": 383,
+      "reason": "CLAUSE_FOUND",
+      "starts": 1,
+      "closed_by": "stop",
+      "start_line": 114
+    },
+    "old": {
+      "lines": 4,
+      "reason": "NO_ENTRY_CLAUSE",
+      "starts": 1,
+      "closed_by": "stop"
+    },
+    "job_id": "863a1072-5e51-44ed-bec0-973f21ba9859",
+    "course_code": "107857F",
+    "evidence_id": "b95690f6-c12a-4756-89a0-5816feb28da3",
+    "content_hash": "7d4edf629919b3e43022709ba2a8e4b594c3c92e53e7e2a905435ef2343e09ac",
+    "reader_build": "938882a64e28"
+  }
+]
+```
+## Canonical readback
+Nine new S1-UniAdmit admissions following independent 16:51 PASS, 055693M earlier 16:06: ten active canonical rows, both feeds quote matches for IN, NP, AD (global fallback; NOT country-specific thresholds); all 10 publication_status=unpublished so do not claim public display. Nine applications closed. No new credits. Sydney 639 active, broad gaps 394→385 this run; 298 on sale, 224 complete, 71 entry missing and 8 English missing. Native coverage at end 53/4923 broad AE gaps, status 33 fees/intakes rows.
+```json
+[
+  {
+    "course_code": "055693M",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:055693m",
+    "row_id": "47beea52-5b61-4a7c-848b-11338b4bb114",
+    "evidence_id": "bd267b74-f99f-4834-b450-0c98196905dd",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 5038,
+      "length": 685,
+      "reason": "S1-UniAdmit: Sydney 055693M, S1-Acceptance PASS by name 31 Dec 16:02",
+      "reading": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "contract": "s2226",
+      "bound_evidence_id": "bd267b74-f99f-4834-b450-0c98196905dd"
+    },
+    "quote_length": 300,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "064272B",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:064272b",
+    "row_id": "5298dad9-2733-4323-9738-39ddf3a7eb67",
+    "evidence_id": "528684f8-bf6c-4c96-a3e2-1fcd067dfab2",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 6868,
+      "length": 1410,
+      "reason": "S1-UniAdmit: Sydney 064272B first, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "contract": "s2226",
+      "bound_evidence_id": "528684f8-bf6c-4c96-a3e2-1fcd067dfab2"
+    },
+    "quote_length": 300,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "064281A",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:064281a",
+    "row_id": "9a1089d5-420e-41ed-84e6-e324363c08b6",
+    "evidence_id": "c98c923a-1f80-4744-b20d-df6d225d36ec",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 6059,
+      "length": 1399,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "a53d4ebd-1e87-4ad8-81c3-9470c1cf9462",
+      "contract": "s2226",
+      "bound_evidence_id": "c98c923a-1f80-4744-b20d-df6d225d36ec"
+    },
+    "quote_length": 300,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "064292J",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:064292j",
+    "row_id": "0173584e-b047-4aab-b85e-1fc139633b4d",
+    "evidence_id": "2b873fac-0c39-418c-a558-8b322899cca8",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 6545,
+      "length": 1399,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "contract": "s2226",
+      "bound_evidence_id": "2b873fac-0c39-418c-a558-8b322899cca8"
+    },
+    "quote_length": 300,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "079218G",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:079218g",
+    "row_id": "0735f9c0-9532-4d07-acb6-cc801220120a",
+    "evidence_id": "9f884866-698b-4ec1-b87b-9df057ff7b2f",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 7901,
+      "length": 1846,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "b30f4165-8888-49b3-ac67-4961a69aea7f",
+      "contract": "s2226",
+      "bound_evidence_id": "9f884866-698b-4ec1-b87b-9df057ff7b2f"
+    },
+    "quote_length": 299,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "079222M",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:079222m",
+    "row_id": "2184901f-6bb7-48ed-b2c5-3a8ef148456b",
+    "evidence_id": "f007e087-f914-4090-aeb4-9c888bcb8761",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 9430,
+      "length": 677,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "contract": "s2226",
+      "bound_evidence_id": "f007e087-f914-4090-aeb4-9c888bcb8761"
+    },
+    "quote_length": 299,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "093751B",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:093751b",
+    "row_id": "8418e182-d858-45cc-b586-d5decb88cbf3",
+    "evidence_id": "16b6d342-bb05-4754-ae8a-c297136e7a53",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 7674,
+      "length": 1846,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "contract": "s2226",
+      "bound_evidence_id": "16b6d342-bb05-4754-ae8a-c297136e7a53"
+    },
+    "quote_length": 299,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "105370A",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:105370a",
+    "row_id": "4e79d4f4-7f45-48b9-9e83-cb27be06cda6",
+    "evidence_id": "b9f78377-8ae3-44ad-8c1b-30ff909871e4",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 6140,
+      "length": 1399,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "contract": "s2226",
+      "bound_evidence_id": "b9f78377-8ae3-44ad-8c1b-30ff909871e4"
+    },
+    "quote_length": 300,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "113098A",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:113098a",
+    "row_id": "62b74b54-83fb-49c6-b65a-393a44ddfe52",
+    "evidence_id": "55028664-d5c0-45ff-ae66-204133a9c707",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 6150,
+      "length": 1273,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "a53d4ebd-1e87-4ad8-81c3-9470c1cf9462",
+      "contract": "s2226",
+      "bound_evidence_id": "55028664-d5c0-45ff-ae66-204133a9c707"
+    },
+    "quote_length": 293,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  },
+  {
+    "course_code": "117618E",
+    "publication_status": "unpublished",
+    "stable_key": "course:cricos:00026a:117618e",
+    "row_id": "d8f954ea-583a-47f0-bbcc-175081ef2946",
+    "evidence_id": "1a69f2b4-cc49-4c14-b48e-74deb102c2e5",
+    "provenance": {
+      "code": null,
+      "basis": "bound_copy",
+      "field": "entry_requirements",
+      "route": "security.course_entry_clause_submit_v1",
+      "start": 7840,
+      "length": 315,
+      "reason": "S1-UniAdmit: Sydney, S1-Acceptance PASS by name 31 Dec 16:51",
+      "reading": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "contract": "s2226",
+      "bound_evidence_id": "1a69f2b4-cc49-4c14-b48e-74deb102c2e5"
+    },
+    "quote_length": 297,
+    "website": [
+      "AD",
+      "IN",
+      "NP"
+    ],
+    "zoho": [
+      "AD",
+      "IN",
+      "NP"
+    ]
+  }
+]
+```
