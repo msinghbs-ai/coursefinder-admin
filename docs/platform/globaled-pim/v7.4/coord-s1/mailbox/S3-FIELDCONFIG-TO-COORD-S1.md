@@ -8242,3 +8242,5 @@ HANDED-ON 01 Jan 2027, 07:53:11 AEDT · University of Canberra · next: authoris
 RESTART LINE: University of Canberra | v18 starts-only cases, then exact South Bank preview | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls | 2027 reporting setting and one combined v18 case job | once authorised year reads 2027, run the named cases on one current v18 job, qualify intakes only, notify COORD-S1 to switch, then preview 095576G South Bank on 15 February; preserve Bruce and hold 113900B
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 08:29:02 AEDT · restart · Verify the current university checkpoint, reader status and field coverage
