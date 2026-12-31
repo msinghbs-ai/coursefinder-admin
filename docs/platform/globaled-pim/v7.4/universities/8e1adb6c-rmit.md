@@ -1851,3 +1851,52 @@ Every one of the 29 dated-insert and reproof receipts matched its active row and
 - On: `aer.clause_second_sections` (draft 405), one more stop heading (407), fee version 50. Starts 47, English 48.
 - **The start date stands on the course's own "Apply now" page, in the international part; never the local dates (12 July).** Associate degrees start with vocational study (8 February 2027), except 111279A (1 March).
 - Never: 077041K's entry text without the medical examination; draft 406.
+
+## 31 Dec 2026, 15:37 AEDT cycle · RMIT close readback
+
+Release 627 closing table from S1-FieldConfig-FEE2 at 15:34 records **179 → 214 complete of 243 courses on sale**, two more on sale since 13:50 and one recorded outcome for each of 468 active courses. S1-UniAdmit's 15:45 follow-up reports **229 complete of 243** after its entry work. These are the operators' timed closing figures. §4c counts any active academic entry row and is broader. RMIT is closed for configuration with the outstanding actions owned below. Adelaide already closed with blockers on 22 December. Continue the existing Monash claim next.
+
+**Intakes.** All 32 approved starts from the 14:36 verdict are active in the catalogue and on both Website v3 and Zoho v3. Eleven March dates were replaced by 8 February, 20 courses gained 1 March alongside their retained 19 July, and 108492M's 1 February replaced its unsupported 19 July. All 32 had another dated row before the changes, so this cohort adds zero first dated courses. The 17 February inserts already reconciled in the previous entry are outside this tally.
+
+| CRICOS | Before | Website and Zoho now | Insert receipt | Withdrawal receipt | New row | Evidence |
+|---|---|---|---:|---:|---|---|
+| 113597D | 2027-03-01 | 2027-02-08 | 496565 | 496636 | `dc0ce78d-d2bb-408b-9031-e6137b868427` | `0cf2f4eb-efbc-450c-a632-989793a01f5c` |
+| 061154K | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496566 | 496633 | `3eb72fde-662d-4ec5-bcee-2850c1fe2d77` | `41123982-ddfa-4439-ac2d-b2a91933d765` |
+| 079303K | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496568 | 496631 | `32b72980-ec51-440d-9432-debb109887d6` | `448971d0-2b65-4407-b81b-44872bf6888e` |
+| 078839G | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496570 | 496629 | `fb77d78e-3a0c-4657-8350-153e9819365c` | `59772b76-8d42-4ea3-a0de-75002f131538` |
+| 116398J | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496572 | 496630 | `ef81f785-e79b-45cd-a183-81559f99b7e3` | `7292cad2-b6cb-460f-bb20-4ab12d3e1e1c` |
+| 078871G | 2027-03-01 | 2027-02-08 | 496574 | 496635 | `0d46df4c-bcc5-461a-be88-63ede57d6ee3` | `768ce60e-d7f3-4445-967f-00d2e0c1b7e5` |
+| 078836M | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496575 | 496627 | `812e7b3c-c5a6-44b7-af78-49ca483a847a` | `86b976d2-f51b-4f52-ba06-18e14412fe06` |
+| 114235M | 2027-03-01 | 2027-02-08 | 496577 | 496634 | `1875e07f-a19a-4773-b895-3398907f670e` | `8fb103cc-e81f-45f1-98a1-2d2fb39105f1` |
+| 074927G | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496578 | 496626 | `21803fd9-1b9f-48e0-915a-0974e805e622` | `a8bf463a-f427-45c0-9dfa-94c472af2d4b` |
+| 077041K | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496580 | 496628 | `00f08098-e0eb-4b68-adbd-3406d6f0cf65` | `ca865f7a-727f-4ed2-8f47-056fb165594e` |
+| 113595F | 2027-03-01, 2027-07-19 | 2027-02-08, 2027-07-19 | 496582 | 496632 | `35e32928-f867-448a-929b-c224e62c89af` | `f070b0f5-5504-489b-923e-2741e1dfffad` |
+| 077514D | 2027-07-19 | 2027-03-01, 2027-07-19 | 496584 | — | `ccefa506-bc62-4540-924a-2137b571f287` | `1a547b97-fb6b-4d8a-8a3e-eaaf57ddf3e1` |
+| 111276D | 2027-07-19 | 2027-03-01, 2027-07-19 | 496586 | — | `ede72710-c811-4226-9c09-60907419a1e9` | `2651963c-bc4d-47d4-9e6f-1b3512d04717` |
+| 111185G | 2027-07-19 | 2027-03-01, 2027-07-19 | 496588 | — | `3379857b-b27f-4a4b-b179-cb5ff6b1d654` | `2677a903-ab6f-4b71-ac01-f206a317177f` |
+| 111274F | 2027-07-19 | 2027-03-01, 2027-07-19 | 496590 | — | `6229ab0c-ba49-4e3e-83d9-115647f62828` | `29fc09bd-c7a0-4306-a8bb-30f4a6bf2b57` |
+| 110717C | 2027-07-19 | 2027-03-01, 2027-07-19 | 496592 | — | `6f39c5cd-4dd7-4c97-ba09-f3ef6f7e3d84` | `2b63c3a3-db57-43ed-a4c5-5907581224e2` |
+| 111278B | 2027-07-19 | 2027-03-01, 2027-07-19 | 496594 | — | `65133757-a295-42af-81c2-1d82a7658574` | `2f535493-ff75-4104-acfa-45e2c65792c2` |
+| 117799F | 2027-07-19 | 2027-03-01, 2027-07-19 | 496596 | — | `f4078ca6-8744-45ba-8a02-f2d859af482a` | `4021552e-e3ae-4618-8d0e-aa00363419ba` |
+| 078875D | 2027-07-19 | 2027-03-01, 2027-07-19 | 496598 | — | `5f00a6b4-dc86-46b1-8cd7-949244ec5b69` | `60f7c1ed-167a-4958-8d77-fc1afb899974` |
+| 108492M | 2027-07-19 | 2027-02-01 | 496600 | 496668 | `0be690ec-a4a7-44bc-951a-becee8235cb9` | `634838bd-4c20-4b6c-bea4-191a47c0573d` |
+| 117798G | 2027-07-19 | 2027-03-01, 2027-07-19 | 496601 | — | `a240ace3-13fd-4025-9cff-7d055439c799` | `86386355-ec87-4dcd-83c1-d457f625c587` |
+| 106623K | 2027-07-19 | 2027-03-01, 2027-07-19 | 496603 | — | `a302c070-4845-41f2-a24c-4cc68075eda5` | `8af179f3-3bf3-44b2-9428-2c24fb97ad38` |
+| 116912G | 2027-07-19 | 2027-03-01, 2027-07-19 | 496605 | — | `8bf01f6e-e7fc-4653-9f3e-bc6a29de145c` | `96b7dc31-1407-4d6c-bc74-c170e2355a1d` |
+| 116506K | 2027-07-19 | 2027-03-01, 2027-07-19 | 496607 | — | `b3fa3923-e760-49ca-b208-0b2287573198` | `b6ff0555-60d8-4446-b499-340ecdd9c455` |
+| 111189C | 2027-07-19 | 2027-03-01, 2027-07-19 | 496609 | — | `793bed5e-5dbe-47cb-be02-d04ae10adeef` | `b8c9375b-099a-40bc-83ba-365b30c0fb5b` |
+| 121295G | 2027-07-19 | 2027-03-01, 2027-07-19 | 496611 | — | `644599f1-e51e-46c6-bd85-d16dd2c3b306` | `cc130265-eb50-47ec-ade8-de0ffff55012` |
+| 111277C | 2027-07-19 | 2027-03-01, 2027-07-19 | 496613 | — | `88afe205-c524-4144-96df-9765d9a3f71d` | `d442b2eb-ea66-45e8-a2b4-994d6d046023` |
+| 111187E | 2027-07-19 | 2027-03-01, 2027-07-19 | 496615 | — | `916e2741-cb44-438f-9661-e49523e8337b` | `d9297c00-a89f-45de-9c56-29b4d74bc890` |
+| 110797J | 2027-07-19 | 2027-03-01, 2027-07-19 | 496617 | — | `4b5cb122-9004-4e80-88ce-ac934fed1e13` | `e96a56e4-0506-4b36-9593-e7c1b3d98fcc` |
+| 115520J | 2027-07-19 | 2027-03-01, 2027-07-19 | 496619 | — | `a14271e1-0f94-404f-a9fc-881e74ed6a56` | `ee55c528-1d9f-4772-a9fa-d6bef6251479` |
+| 115519B | 2027-07-19 | 2027-03-01, 2027-07-19 | 496621 | — | `afc604d9-5077-49ec-bf2e-35b7f92f1910` | `f5bcdb64-800c-4f13-9026-28059ea5c31b` |
+| 111275E | 2027-07-19 | 2027-03-01, 2027-07-19 | 496623 | — | `c08ed3d7-27cd-4cc8-8dda-c33465573fc9` | `fd78e025-22a4-455b-b398-0b329419592c` |
+
+The 32 inserts and 28 unchanged-date reproofs from job `f5e9a6d0-3210-443a-ae3b-e1b3af7e3890` match the current active row, receipt hash and signed result on confirmed build `7f3a3edb9bc5`. Every result prints the course's own CRICOS and declares the international view. Exact quote controls: 113597D “Semester 1 classes begin 8 February 2027”, 077514D “Semester 1 classes begin 1 March 2027”, 108492M “Semester 1 classes begin 1 February 2027”. 119171D still shows 8 February only on both feeds. Its independently passed 19 July on the own international page remains a named S1-UniAdmit correction with withdrawn-calendar protection, as recorded above.
+
+**Entry.** 35 active international clauses have governed receipts and matching storage hashes. These are first active international clauses on 35 distinct courses. Each course already had an entry row under the broader §4c scope. Confirmed the exact clause and relevant prerequisite or selection task on both feeds at 110797J, 111975K and the first group B course 061154K. Receipts by CRICOS: 110797J 496684, 0100714 496706, 110993E 496708, 110978D 496710, 110804D 496712, 110997A 496714, 110992F 496716, 079303K 496718, 111185G 496720, 111187E 496722, 110998M 496724, 110989A 496726, 110982H 496728, 111189C 496730, 110801G 496732, 110983G 496734, 110996B 496736, 116911H 496738, 116392D 496740, 120663G 496742, 111277C 496744, 114028G 496746, 113597D 496748, 117799F 496750, 114324K 496752, 114320C 496754, 113427M 496756, 111191J 496758, 111975K 496760, 113362A 496762, 111274F 496764, 115631B 496766, 117798G 496768, 113595F 496770, 061154K 496892. The remaining eight group B courses named at 15:34 (0100709, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K) stay with S1-UniAdmit after the group B first-case acceptance. Rule 0 §4 owns the 14 on-sale shared programme texts, three July conditions and three exact wording exceptions in FEE2's closing table. Preserve the 077041K medical-examination hold.
+
+**Fee and link.** Fees v50 is active, intakes v47 and English v48. 120992A still has the earlier `bp366auscy` link and no canonical 2027 provider fee. Both feeds derive A$49,920 annual from the regulatory course total, so the approved A$48,000 annual fee is still pending. Release 637 §7 assigns the exact link to S1-UniFinder-Pages, then S1-UniAdmit writes the fee. S1-UniAdmit raised all 13 `not_offered` items (17679817–17679829, 15:45 §2). The four fees named in 15:45 §3 remain with S1-UniAdmit pending the disposition of those items. The 468-course [outcome register](../coord-s1/2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv) retains the other reasons.
+
+§4 held checks 0 → 0 and §4b batch receipts 0. All direct writes above were by S1-UniAdmit. No new reader pages or credits by this lane. Western Sydney's 52 pairs remain with COORD-S1 under FC-40.

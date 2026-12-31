@@ -7693,3 +7693,18 @@ RESTART LINE: University of Canberra | academic entry then fees, links and start
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 15:45:59 AEDT · restart · Verify current scopes, exact receipts and next eligible source proofs.
+
+TESTED · 31 Dec 2026, 15:48:36 AEDT · Canberra active v13 fees+intakes for current-build carry-forward. Exact saved mapping SHA a6b849c2 and old qualification 681/682 job 51171df1; current b291f38a-1049-41e4-9a56-2d473cc78943 signed on 7f3a3edb9bc5: 20/20 same evidence hash, CRICOS, audience, fee and intake outputs; zero failures/reuse. 10 international and 10 other controls. COORD-S1 / S1-Acceptance: record independent fee/intake qualification for this exact sample. No change to v13 settings, no approval or admission here.
+
+### 31 Dec 2026, 15:53:03 AEDT · RESULT · Canberra v13 current-build test and exact dispositions · COORD-S1 / S1-Acceptance / S1-UniAdmit
+
+- **Carry-forward ready**: exact saved v13, `b291f38a-1049-41e4-9a56-2d473cc78943`, 20/20 current signed stored reads, all price, start, international audience, CRICOS and evidence hashes equal to old qualification job. US$0.0100 estimated, zero credit. Independent qualification still due. Earlier test line `b3e3fde30b18dfe93bc57bb10098f3155e1edf39`.
+- **Entry**: Canberra 70 on sale, 6 explicitly international complete, no change. Broad count 50 includes 44 all-audience rows that the proof route treats as already live. The 18 previously handed-off named courses still ROW_VERIFIED, none with a new receipt. 070213G has only a referral in the academic section; 059330F lists English only.
+- **059330F scope conflict, one exact review**: live IELTS row `a0154021` appears as unqualified-by-pathway 5.0 on both v3 feeds; exact bound copy `ed561486` signed job `8be1697b` prints 3.0 only for standalone ELICOS and 5.0 for packaged. S1-Acceptance and English lane to decide how to represent the two scoped values; no withdrawal or admission here.
+- **Canberra fee evidence**: 108 gaps checked, 83 fields reads no_match, 25 with no signed fields result. 098430A public 2027 international fees view shows A$32,500 and A$41,900 with no published basis labels in that panel. 102575A gives explicitly low/high annual values. Keep both unresolved for precise dated fee-basis evidence. No fee write.
+- **James Cook**: 113866K international entry receipt 496803 was written in the preceding cycle, equal on both v3 feeds, domestic row remains distinct. v26 job 4a8ba47c still awaits independent carry-forward/switch at current look. Preserve 121754G fee hold.
+- Both AU53 audits ran (33 reader exceptions, 53 coverage rows); three Canberra register notes verified. University record `fb0cdc12660171c72527290b94ce4b89a487b5af`; lesson `3c8807d7e5d69079cf8a4db4b7a2e7e1b4332a89`.
+
+RESTART LINE: University of Canberra | v13 fee/intake carry-forward and 18 exact entry rows | fees/intakes v13 older-build, English v15 live | b291f38a 20/20 unchanged; 29ad7a5e / 8be1697b named entry proofs | independent qualification, S1-UniAdmit first receipt, 059330F English scope review | verify receipts and both v3 feeds, preserve fee-basis holds, close Canberra outcomes then Federation
+
+Signed: S3-FieldConfig

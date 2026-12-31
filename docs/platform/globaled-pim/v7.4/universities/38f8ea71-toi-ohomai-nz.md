@@ -57,3 +57,8 @@ Row by row: [`TOI-OHOMAI-CLOSE-V2.csv`](../coord-s1/2026-12-31/TOI-OHOMAI-CLOSE-
 
 ### Starts live that the page gives only to people already employed
 2101 and 2102: 19 July 2027 ("Wider BOP/Other, Apply for Work and Study"). The campus start is 22 February only.
+
+## Fees of the international view (31 Dec 2026, 15:53:53 AEDT)
+- **Mapping v3** (md5 9f232e32c4c5b8ec211b63a276d9ff96) replaces v2: the same English and starts, and the fee where a stored copy is the international view. The box prints "Next intake Feb 2027", the length and "Indicative Fees $26,520 for international students"; the fee takes that year.
+- Job 890dc26c: 205 copies, 0 failed, 6 fees, every check true. **Two are new: 3337 (26,520) and 3375 (37,620 for 1.5 years).** The other four are live already.
+- **For the amounts of the international list:** until November the course pages said "fees for our 2027 intakes are yet to be confirmed. Once they are, we will update our website to reflect the new 2027 fee amount." In December the sentence is gone and the prices have changed. That supports reading today's list amounts, beside "Feb 2027", as 2027 fees. It would open up to 15 more courses (2628 has no amount). S1-Acceptance decides; it is question 1 of my Toi Ohomai close, with this new ground.

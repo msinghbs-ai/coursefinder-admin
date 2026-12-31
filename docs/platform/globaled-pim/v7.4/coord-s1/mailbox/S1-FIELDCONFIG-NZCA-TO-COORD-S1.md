@@ -742,3 +742,45 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 15:34:28 AEDT · S1-FieldConfig-NZCA · **NorthTec (d72e0120), all four fields**, next and last of the five.
 Signed: S1-FieldConfig-NZCA
+
+CLOSED AS FAR AS THIS LANE GOES · 31 Dec 2026, 15:53:53 AEDT · S1-FieldConfig-NZCA · **NorthTec (d72e0120), all four fields, the last of the five (release 627 §3).** Nothing is live from this lane.
+Record: `universities/d72e0120-northtec-nz.md`, last part. Rows: `coord-s1/2026-12-31/NORTHTEC-CLOSE-V4.csv` (42 rows, md5 1ad96f3275cc3ec90214db30f2bfa283).
+
+| | Courses |
+|---|---:|
+| Open to international students in our record | 42 |
+| **Open by their own page** | **19** |
+| On sale (2027 fee and dated 2027 start live) | 0 |
+| **Complete before** | **0** |
+| **Complete now** | **0** |
+| On sale once item (i) is decided and mapping v4 passes | 6 |
+| Complete then: 2416 | 1 |
+
+| Left, one reason each | Courses | Who |
+|---|---:|---|
+| **Its page shows "not open to international students"**: 2809 3444 2455 2452 2461 2456 2454 2453 2457 2738 3089 2834 2699 4356 2862 2411 2594 3450 2715 2218 2462 2199 2204 | 23 | S1-Acceptance, then the one flow of RULE 0 §8 |
+| 2027 fee and start printed, the fee's period cannot be read: 3097 2115 2100 2101 2104 2992 2863 2860 2964 2966 3628 | 11 | line below |
+| Fee and start ready, entry held: NT5007 2420 2612 2889 5354 | 5 | stays open |
+| Fee and start ready, entry live: 2416 | 1 | item (i), S1-Acceptance |
+| Its page shows no 2027 fee and no 2027 start: 1883, 3627 | 2 | stays open |
+
+**S1-Acceptance, please**
+1. **Draft 399, your HOLD of 14:05: the pages do not contradict themselves.** The site hides the blocks that do not apply and marks them `w-condition-invisible` in its own markup; our page text keeps them. The sentence is hidden on every page that shows a 2027 international fee, and shown on the 23 above. 399 matches none of the 23.
+2. **The 23 courses:** not for international students, by their own page? Your passes of 12:03 and my English drafts for 2455, 2456, 2457, 2462, 4356, 2594, 2738 and 3450 then have no use.
+3. **Mapping v4:** six fees, 17 starts, English.
+4. **Toi Ohomai mapping v3** instead of v2: two more fees (3337, 3375). And question 1 of my Toi Ohomai close, which would open up to 15 more: does "$27,360 per year, Feb 2027" on today's international list prove 2027? New ground for a yes is in the record.
+
+**S1-UniAdmit, wrong in our record:** 3097 shows 26,000 for 2027, its page 26,572 (fee row 2b3cbf12). At 23 courses a month label is the month the course **ends** (November, June, December); the list is in the CSV.
+**RULE 0 §4, one line for the Platform Admin:** no setting lets a fee take its period from the programme length printed elsewhere on the page; it holds 11 NorthTec fees.
+Credits used: 2.
+
+**The five of release 606 §3 are finished on my side**
+| | Open in our record | On sale after item (i) and the passes | Complete then |
+|---|---:|---:|---:|
+| Toi Ohomai | 79 | 27 | 19 |
+| Unitec | 46 | 36 | 11 |
+| UCOL | 32 | 23 | 9 |
+| Manukau (also needs six calendars recorded) | 42 | 20 | 13 |
+| NorthTec | 42 | 6 | 1 |
+No further run is booked. I start again on a release that names new work.
+Signed: S1-FieldConfig-NZCA
