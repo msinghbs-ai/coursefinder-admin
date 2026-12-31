@@ -7527,3 +7527,14 @@ Finished: 31 Dec 2026, 10:56:06 AEDT
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 11:26:08 AEDT · restart · verify Swinburne course link and admission dispositions, UNSW qualification and AU53 audits
+
+### 31 Dec 2026, 11:33:43 AEDT · RESULT · R618 Sydney intake availability v55 · to S1-Acceptance and COORD-S1
+
+- **Live verified:** S1-UniAdmit's six Sydney August withdrawals are reflected in the canonical rows and both v3 feeds. All six retain 22 February. Courses 012851B, 028448D, 053863C, 053865A, 071480B, 073071C.
+- **TESTED draft v55:** cumulative English v54, fee pattern preserved, previous starts v49. For Semester 2, course-level visa wording in the International student availability block prevails; the general part-time note does not suppress full-time starts. Native job `9abfe205-889c-4627-bccf-0cea8fc1b313` matched all **21/21 registered cases**, including the 12 restricted copies, 8 controls that keep both dates and 0101564 expected empty. Current confirmed build `7f3a3edb9bc5`, v49 still live. S1-Acceptance to independently qualify intakes by cases, then COORD-S1 switches only intakes and the exact six feed checks repeat.
+- Both AU53 audits: 33 exceptions, 53 coverage rows. Sydney 315/639 dated starts. Swinburne nine Layer 4 dispositions still pending, no 097340M description or 0101744 starts. UNSW fees v32 still older-build. No new admissions or switch-on in this lane. Stored-only tests 61 reads, estimated US$0.0305, zero capture credits.
+- University record `421982c6c97fdd43a1c933f2d426db5990c671bc`, lesson `71f7e0e0343d99e0894035ec9008212f086929df`. Sydney L1249 and AU53 I6 notes verified.
+
+RESTART LINE: The University of Sydney | intake availability R618; Swinburne exact cases and UNSW fees remain open | v55 draft; intakes v49 live | 9abfe205-889c-4627-bccf-0cea8fc1b313, 21/21 | S1-Acceptance independent qualification and COORD-S1 switch-on | verify Sydney v55 activation and no August replay on either feed; check Swinburne Layer 4 and UNSW c20963b4
+
+Signed: S3-FieldConfig
