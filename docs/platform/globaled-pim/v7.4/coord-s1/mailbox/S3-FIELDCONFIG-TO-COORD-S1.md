@@ -8014,3 +8014,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 00:49:21 AEDT · restart · Verify the 2027 reporting year and take the next eligible Canberra case.
 
 CLAIM 01 Jan 2027, 00:51:08 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Quantify the New Year intake-reporting effect without any fee or intake writes.
+
+### 01 Jan 2027, 00:52:24 AEDT · Canberra R661 measured coverage and paired feed controls
+
+- Both audits ran: 31 reader exceptions, 53 university coverage rows. Reporting remains 2028. Canberra's 105 courses with active dated 2027 starts contain 193 rows. Only seven of those courses have a 2028 date; 98 have 2027 dates only. Pinned 2027 also shows 74 fee courses versus zero by default. No loss of the compared 2027 rows.
+- Website and Zoho v3 IN agree on eight exact course controls. All 15 sampled 2027 starts remain in the payloads and all 15 are labelled previous_year. No reader manifest appeared in the live register after midnight through the check. No fee or intake requests submitted. Existing R661 owner notice stands. Recheck exact coverage and labels after the governed change.
+- Canberra v18 unqualified, 095576G exact February South Bank row absent, 090071F legacy A$29,250 still visible, v13 and the three named link decisions pending. Ten workbook notes verified. University record 40ce6c56, lesson d8952029.
+
+HANDED-ON 01 Jan 2027, 00:52:24 AEDT · University of Canberra · next: verify owner reporting-year change, exact v18 and named independent dispositions.
+
+RESTART LINE: University of Canberra | R661 reporting year, South Bank campus and independent holds | intake draft v18, live fee/intake v13 older-build | 25ab4eeb/5be7cebb, 6ff5a539, paired v3 year controls | Platform Admin reporting-year setting and independent reviews | keep 2027 explicit, recheck both feed labels after the setting change, then preview 095576G South Bank only after approval
+
+Signed: S3-FieldConfig
