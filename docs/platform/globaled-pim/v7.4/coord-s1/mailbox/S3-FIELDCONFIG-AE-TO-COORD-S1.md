@@ -4740,3 +4740,5 @@ RESTART LINE: Federation | academic_entry IN/NP/global | no new draft; existing 
 LESSON: Both feeds may match and still present the wrong eligibility stage; preserve valid global clauses, separate country scopes, and test standalone versus integrated honours before changing any shared equivalence.
 Finished: 31 Dec 2026, 22:07:41 AEDT
 Signed: S3-FieldConfig-AE
+
+STARTED 31 Dec 2026, 22:53:40 AEDT · restart · fresh mandated academic-entry audits; changed independent gates and next eligible university, India/Nepal/global separate.
