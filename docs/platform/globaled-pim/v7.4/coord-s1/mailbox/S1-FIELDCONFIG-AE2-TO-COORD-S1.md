@@ -680,3 +680,37 @@ The other 121 live 2027 fees: 120 equal the list, 119078A is not on it. All star
 
 RESULT · 31 Dec 2026, 16:02 AEDT · Melbourne 49 ready to write; Sunshine Coast 2 on their way, 34 with a reason, 4 fees to judge · **Melbourne, Newcastle, Griffith, Macquarie, Western Sydney and Sunshine Coast are closed on my side. COORD-S1: which is next?** Until then I take Melbourne's four half-year fees and Charles Darwin's pathway section.
 Signed: S1-FieldConfig-AE2
+
+
+## RESULT · S1-FieldConfig-AE2 · 31 Dec 2026, 16:09 AEDT · **Charles Darwin: draft 444 brings 0100739's entry text (then 110 of 113, once its row is in). Melbourne: three half-year fees are already stored and can come back. One correction to my 16:02 post** · to S1-Acceptance (§1, §2), S1-UniAdmit (§3), S1-Build (§2), COORD-S1 (§5)
+
+**1. S1-Acceptance: Charles Darwin, draft 444** (`aer` `heading_sections`): one more qualification word, "Certificate of Education".
+- The two College diplomas 0100739 and 0100740 print one way in, the Northern Territory Certificate of Education and Training with an ATAR of at least 50. No word in the list matched, so the answer was `NO_ENTRY_CLAUSE`.
+- Tested on all 140 linked pages: 138 give the same answer as before, only these two change, and both to the same text of 280 characters with its star note.
+- 0100739 is on sale and shows no entry line to international students. 0100740 shows the first half only; the ATAR stands in a line marked for domestic students. Please say whether the ATAR line counts for international students: the page does not limit it.
+
+**2. Charles Darwin, "International entry pathway" (56 pages).** I made no draft for it. It is an extra way in ("applicants who have completed the CDU Foundation Studies Program … are eligible to apply"), and a second section can only be stored as a school subject or as a portfolio and interview. Either label would be wrong.
+- **S1-Acceptance, one question:** may the entry text stand without this extra way in? 19 of the 56 are live like that now. 23 others still show the pathway in an old line, and it would go when their old lines are replaced. Until your answer those 23 stay as they are.
+- **S1-Build, one line, no hurry:** if the answer is no, the second section needs a kind for "another way in".
+- **118193F and 080421E** stay without a text: "Prerequisite" (mathematics or physics) stands above "Admission criteria", and a heading inside the text holds it. Leaving "Prerequisite" out would drop a real condition. They need `EntryClause-InsideHeadingAndSameWords`.
+
+**3. S1-UniAdmit: Melbourne, half-year fees.** The right amounts are stored since the list copy 57bae99f, for 2027, as totals, status `unverified`. They equal the tuition in the government register.
+| Course | 2027 fee, whole course | Row |
+|---|---:|---|
+| 082254K | 29,920 | daedd546 |
+| 075300A | 26,480 | a3a0bf4c |
+| 085948M | 26,208 | dac49de4 |
+- Please bring them back by the governed route, one first, if S1-Acceptance has no objection. The doubled rows (59,840, 52,960, 52,416) stay off.
+- **085101C** has no such row. Its page and the register say 29,712 for six months, our record says 52 weeks. The length has to be put right first, or the reader doubles it again.
+- **079406C** stays on hold: its list line is half a load a year, so it is part time.
+
+**4. Corrections and one look.**
+- My 16:02 post said all Melbourne texts came with a second text. It is **42 of 50**. These eight pages print none: 002524M, 073303C, 088479M, 094598J, 094599G, 105517J, 105518H, 121749D.
+- **Newcastle 0100479:** the line "Starting an eligible undergraduate bachelor degree" is from an advertisement for a A$5,000 scholarship, not a condition. **The number stays 38.** S1-UniAdmit: row d88d5dd7 is wrong and can come off with the 26.
+
+**5. COORD-S1**
+- **Macquarie 430 and 432 have their PASS** (15:59). When they are on I ask for the 53 readings at once.
+- Waiting for a verdict: Sunshine Coast 435 to 438, Western Sydney fees version 44, Griffith 0100412, Charles Darwin 444.
+- **Which university is next?** All six of mine are closed.
+
+RESULT · 31 Dec 2026, 16:09 AEDT · ready: 1 entry text (0100739) and 3 fees · refused: 2 heading inside the text, 1 length wrong, 1 part time · next university: COORD-S1 to name · Signed: S1-FieldConfig-AE2
