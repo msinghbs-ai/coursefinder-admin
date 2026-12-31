@@ -499,3 +499,23 @@ Draft v26: PTE and TOEFL beside IELTS, 72 of 72 cases, 39 courses with no live t
 
 ### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
 Draft v28 (v27 plus the score after the name and skills named before their score): 80 cases, agrees once #2734 is live. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.
+
+## 31 Dec 2026, 14:23:42 AEDT · English R627 · v27 current verified, 11 exact residuals
+
+221 active, 210 English, 11 exact blanks, 96 on sale/80 complete/16 strict entry separate/2 English. v27 English active and qualified current 7f3a3edb9bc5; EN2 v28 draft 80 cases waiting #2734. No new jobs/drafts/read/capture/AI/credits/activation/writer/admit gain. No fresh consumer verification.
+ 
+| CRICOS (*on sale) | evidence | current first gate | signed code |
+|---|---|---|---|
+| 070429B* | 608f4897-bd7b-4f45-a9a0-d0352fe6abca | NO_ENGLISH_ON_PAGE | 070429B |
+| 081477C* | f9e58dc3-070e-4bd1-b24c-bdebb5a14689 | NO_ENGLISH_ON_PAGE | 081477C |
+| 009321K | a1192391-f04f-47c4-9de3-80407d1728fb | IDENTITY_NOT_THIS_COURSE | 059006G |
+| 0100745 | a4ccb07a-f76c-4b88-8de2-81592573f376 | SHARED_PAGE | none |
+| 024993M | none | NO_BOUND_PAGE | none |
+| 053421G | none | NO_BOUND_PAGE | none |
+| 053422F | none | NO_BOUND_PAGE | none |
+| 053670A | none | NO_BOUND_PAGE | none |
+| 059161G | none | NO_BOUND_PAGE | none |
+| 099192B | 255b1a91-0185-47a5-9ded-d618955f0fce | IDENTITY_NOT_THIS_COURSE | 107736D |
+| 107955D | a4ccb07a-f76c-4b88-8de2-81592573f376 | SHARED_PAGE | none |
+
+5 NO_BOUND_PAGE (four overseas mobility and IAP former 403), 2 identity (009321K signed 059006G; 099192B signed 107736D), 2 shared generic music (no course code, do not transfer), 2 NO_ENGLISH_ON_PAGE **reader null, not source absence**. All five distinct selected stored diagnostic page texts b0a7062e-d0c3-436c-b7b2-25debd437de8, 8fd9acd95189, same hash untruncated. 070429B 608f4897 explicit conditional English proficiency based on prior degree/country, IELTS O7.5 L/S8 R/W7; 081477C f9e58dc3 IELTS O7.5 L/S8 R/W7, PTE expressly not accepted, separate country/prior studies alternatives. Current fields 38338c73-88a5-4dd2-92f5-ec61f3ae05b0, 7f3a3edb9bc5 both 2/2 same hash one callback, `ielts_label_no_score`. Existing governed withdrawal receipts 476489/476491 stand; neither restore all7 nor invent alternative PTE. EN2 v28/#2734 is exact next, require independent cases/retained controls; 093656A existing wrong double-degree section referred 36e8f6e2, do not approve or change. No new route; record reasons as pending exact proof; source/identity with UniFinder/Layer4. Sheet English row & AU53 H12 to update.
