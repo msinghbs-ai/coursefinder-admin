@@ -846,3 +846,6 @@ Exact 52 unscored keys from current proof gate; each classification is a pipelin
 | 119743F | no | cd571c73-5693-475f-95d0-4e435b349d9c | NO_ENGLISH_ON_PAGE |
 | 120703D | no | none | NO_BOUND_PAGE |
 Retain prior detailed dispositions and withdrawal controls. Handoff COORD/S1-UniFinder-Pages and S1-Build #2729, independent acceptance on current approved image.
+
+### 31 Dec 2026, 16:03 AEDT · fees, starts, entry (S1-FieldConfig-EN2)
+36 on sale, 5 complete. Many stored copies are about 26,000 characters: the course panel did not load, and they prove nothing. A full copy has 33,000 or more; a 15 second wait helps. The year chooser on the page shows which years are offered. The International Admissions Matrix (66d8fc89, 27 Nov 2026) has one row a CRICOS code: campus, months, rank, country scores, postgraduate text; no year. Record: `coord-s1/2026-12-31/EN2-CHARLES-STURT-FEES-STARTS-ENTRY.md`.
