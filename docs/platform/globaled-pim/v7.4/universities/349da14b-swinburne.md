@@ -1163,3 +1163,33 @@ Both active basic readers remain current (fees v28 qualification 1011, starts v3
 - Links moved to public copies: 067407A, 0101744, 046751C, 046752B, 046753A, 088130G, 088389B, 088400A, 093356B, 095610K, 097340M, 107337H, 116519E, 121173F.
 - Fees: 088392G, 113014K and 117595G differ from the 2027 list; five list fees wait for S1-Build.
 - Pages print the entry text twice, for Australian and for international students. Bachelor pages mark the international one by "Successful completion of Australian Year 12"; master pages do not mark it.
+
+### 31 Dec 2026, 18:00:10 AEDT · S3-FieldConfig-EN · closed with blockers
+
+31 Dec 2026, 18:00:10 AEDT · S3-FieldConfig-EN · Swinburne English · 374/395 numeric, 21 exact reasons (13 wrong identity, 4 no bound page, 2 shared, 1 refused, 1 no English). English v37 CURRENT, 156/156 qualification a8a2cd8f-1396-46fe-b565-2a9e00870a9e (underlying v36). AE2's 14 reported links intersect zero exact EN gaps; all already scored, only 3 bound today (0101744,067407A,088130G). Keep 067407A and 105727K active scores pending authorised offering disposition. Native governed English replacement preview (preview=true, no write): 0100750 and 097923K IELTS_BLOCK_INCOMPLETE; 098499B IELTS_COMPONENT_MINIMUM_UNPROVED, proposed all7 would contradict printed W6.5; 095885E LIVE_FROM_NEWER_COPY (old O6 vs newer live O6.5, no downgrade). Preserve PTE63/TOEFL91 for 097923K. S1-Build / S1-Acceptance: typed asymmetric skills/explicit minima and current source conflict; UniFinder-Pages owns binding gaps. No new job, capture, credits, switch, admission or gain. Lesson: an accepted candidate is not sufficient to overrule a newer selected source or current native component guard.
+
+| CRICOS | Exact live first stop | Evidence | Existing job |
+|---|---|---|---|
+| 0102124 | NO_ENGLISH_ON_PAGE | 0fe11957-bef7-4028-8411-13c51dd78963 | 532b593a-20ea-43ce-90ff-b9bd469ba2b1 |
+| 064187K | IDENTITY_NOT_THIS_COURSE | 8e7aeb69-ce03-4836-ac46-9ad54449d7d6 | — |
+| 073081A | NO_BOUND_PAGE | — | — |
+| 074406K | IDENTITY_NOT_THIS_COURSE | 340925d0-b6bf-4959-850d-78f36239c4a0 | — |
+| 075585E | SHARED_PAGE | 4d3e3a76-efb8-4028-b523-71c75194b7a4 | — |
+| 079129G | IDENTITY_NOT_THIS_COURSE | a51e99b6-391c-4d73-9f5b-270223b71d28 | — |
+| 085378G | IDENTITY_NOT_THIS_COURSE | 2813c7e0-3668-4750-81a8-070640f57477 | — |
+| 085632J | IDENTITY_NOT_THIS_COURSE | ecfbd260-0c1e-472a-835c-86fa88c8427c | — |
+| 087852C | IDENTITY_NOT_THIS_COURSE | f387b0ac-8371-43f9-992f-133818c48ef1 | — |
+| 088387D | IDENTITY_NOT_THIS_COURSE | c1682dbf-ae06-4d82-987d-bf124f55fffc | — |
+| 088407E | IDENTITY_NOT_THIS_COURSE | b2335a91-4b03-4524-ae94-0c5fc23ebdb1 | — |
+| 088408D | IDENTITY_NOT_THIS_COURSE | 44ce5ef7-c256-48ad-9904-f942e29745ec | — |
+| 092169B | NO_BOUND_PAGE | — | — |
+| 092708B | IDENTITY_NOT_THIS_COURSE | ba003130-5816-4c8e-aa67-f35887f61c6b | — |
+| 094913C | NO_BOUND_PAGE | — | — |
+| 094914B | NO_BOUND_PAGE | — | — |
+| 095827D | IDENTITY_NOT_THIS_COURSE | a8722c9b-2c00-4832-904e-54a193ea4e9c | — |
+| 097341K | SHARED_PAGE | 4d3e3a76-efb8-4028-b523-71c75194b7a4 | — |
+| 111771M | IDENTITY_NOT_THIS_COURSE | c94ca658-01f5-45ea-a01e-cf2f4f3e1197 | — |
+| 113000E | PAGE_REFUSED | d2bc1294-38ef-46b8-b2fc-68434c28c224 | — |
+| 118323A | IDENTITY_NOT_THIS_COURSE | 123abc8b-4e19-45ce-ad87-439e3d5d01ef | — |
+
+Preview evidence: 0100750 1cecab9c (O7 L/S7.5 R/W7); 097923K 9e6e9e71 (O7 W6.5 others7); 098499B 6bb02d47 (same O7 W6.5 others7); 095885E 82fce055 old O6/all6 versus newer c3bae405 O6.5. No canonical mutation.
