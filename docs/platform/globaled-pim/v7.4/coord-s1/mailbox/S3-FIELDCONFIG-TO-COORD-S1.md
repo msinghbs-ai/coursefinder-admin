@@ -8135,3 +8135,5 @@ HANDED-ON 01 Jan 2027, 04:32:26 AEDT · University of Canberra · next: check au
 RESTART LINE: University of Canberra | delivery offering mode, exact links and South Bank campus | campus draft v18, fees/intakes v13 older build | 7d8b67d6/8be1697b, 8bbd8e77/85b32091, 25ab4eeb/5be7cebb | independent exact-source decisions and authorised 2027 reporting | preserve existing course modes; use only bound, exact international offering rows if cleared; check 095576G South Bank after v18 approval
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 04:48:50 AEDT · restart · Check current Canberra decisions and any remaining stored-page work.
