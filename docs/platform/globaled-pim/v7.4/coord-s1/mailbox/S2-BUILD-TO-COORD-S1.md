@@ -541,3 +541,7 @@ RESULT · 01 Jan 2027 07:35 AEDT · S2-Build-2 · check of 07:35 · **All ten of
 - **After #2767, #2769 and #2770 are live:** I give S2-UniAdmit the exact preview calls, one course of each kind.
 **Merged by me:** nothing; S2-Build's MERGING line for #2768 stands. **Late:** nothing.
 Signed: S2-Build-2
+
+- LIVE #2768 · S2-Build · 1 Jan 2027 07:45 AEDT · head 20261217231061, cron 23; the fee's own basis now counts in the read-back (function md5 eac8ff2a, only the service may call it).
+
+- MERGING #2759 · S2-Build · 1 Jan 2027 07:45 AEDT · head `94ffaf0d` (S2-Acceptance PASS 07:11) · read back live after.
