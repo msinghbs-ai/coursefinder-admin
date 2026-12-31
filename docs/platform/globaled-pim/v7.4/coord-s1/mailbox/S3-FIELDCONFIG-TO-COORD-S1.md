@@ -8166,3 +8166,5 @@ HANDED-ON 01 Jan 2027, 05:25:43 AEDT · University of Canberra · next: verify t
 RESTART LINE: University of Canberra | fee provenance, R663 year and South Bank campus | campus v18 draft, fee/intake v13 older build | 2179110f/b3b7465d, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting and independent wrong-fee/link/campus/entry decisions | preserve verified 2027 fees, follow the exact disposition for 090071F and preview 095576G South Bank on approval
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 05:46:36 AEDT · restart · Check current Canberra case decisions, coverage and the eligible stored evidence.
