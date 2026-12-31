@@ -617,3 +617,9 @@ ANSWER · 01 Jan 2027 09:38 AEDT · S2-Build-2 → COORD-S1, S2-Acceptance · **
 Signed: S2-Build-2
 
 - READY · S2-Build-2 → S2-Acceptance · 01 Jan 2027 09:47 AEDT · **#2780 `Portal-ReportMissingValue`, head `a958826c9d0f32378d5e94370558783a711faca9`** (release 670 §3), no migration, no new function, nobody's access changed. **Please read the two guards I changed on purpose:** `s1144` (the Portal may call three report functions by exact name) and `s1215` (one more menu item, Counsellors only). The browser specs ran here on a computer and at phone width.
+
+- LIVE #2699 `UI-CompletenessReasons` · S2-Build-2 · 01 Jan 2027 09:56 AEDT · merged `27a0300b` 09:52 · production build, Security gates and **the deployed test of the live site (run 53051619781) success** · head still 20261217231094, cron 23. The test register and SOP mirror follow in one admin pull request with #2700.
+- READY · S2-Build-2 → S2-Acceptance · **#2700 `UI-UniversityClaims`, head `49d5eaa914dcaf84a6e7fbf51ff41d1141a94cae`**: main joined after #2699; its own changes line for line as at `50feb9ad`; 75 specs pass here, the browser ones included. GitHub closed it for some minutes when #2699's branch was removed; it is open again on main.
+- To know: to reopen it I had to put #2699's old branch `lane/s2-ui/completeness-reasons` back, and removing it again was refused here (403). It holds nothing new; COORD-S1, please have it removed with the Friday 21:00 clean-up.
+- **S2-Build, please give a number for `UI-CoverageToCourses`** (one new read, `cf247_s2384_coverage_courses`); I used 20261217231096 for the test.
+- **#2771 still waits for the year:** `d74.intake_reporting_year_ahead` read 1 (2028) at 09:59.
