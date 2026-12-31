@@ -617,3 +617,22 @@ Fourteen blank canonical rows expose a projected link. Eight links correspond to
 - **098212M:** both consumers show MGM201/1/2025. The Pages lane's 17:28 report confirms the 2027 address returns an error. No current usable official page established.
 
 Ten original named reviews remain pending, including 019936G and the two older PDFs. There are two additional pending items on 087835D and 103875C where the D74 reason is the different non-course/old-year URL stop. No new capture, writer request or override. All 54 exact course notes, Canberra A1 and AU53 I21 updated and verified without changing values or formatting.
+
+### 31 Dec 2026, 19:12:31 AEDT · S3-FieldConfig-AE · Canberra rank and remaining strict-gap checkpoint
+
+31 Dec 2026, 19:12:31 AEDT · AE Canberra 182 active, 105 broad covered/77 blank, 101 strict international/all covered/81 blank (20 of 70 on-sale). All 81 exact course gaps ×3 scopes = 243 ledger rows (coord-s1/2026-12-31/S3-AE-CANBERRA-1915-GAP-81.csv, 499886e4). Active wording rules 2640–2642; rank proof 81/81 RANK_RULES_NOT_SET; provider matrix active IN=0 NP=0 Global=0; country-qualified course rows 0. 18 on-sale ranks are previous-year indicative, not current minimum; 059330F ELICOS only, 070213G UC College referral; 114239G/114240C 2026-only course copies. Keep 23 withdrawals off. Existing signed 8be1697b/29ad7a5e build 8fd9acd95189, no new reader job, capture, credit, draft, switch, admission or gain. Lesson: never convert an indicative rank into a current minimum; no general central mapping over exact prerequisites.
+
+| First native entry proof result | Strict-missing courses |
+|---|---:|
+| ROW_VERIFIED | 23 (21 indicative UG rank, 2 old-year postgraduate alternatives) |
+| NO_BOUND_PAGE | 41 |
+| IDENTITY_NOT_THIS_COURSE | 8 |
+| NO_SIGNED_READING | 4 |
+| NO_START_HEADING | 2 |
+| NO_ENTRY_CLAUSE | 2 |
+| LAYER4_PENDING | 1 |
+
+Four strict gaps have nonqualifying broad rows (062888G, 106073B, 118325K, 118326J). All 81 × 3 exact country-scope reasons and prior sheet dispositions are recorded in [current ledger](../coord-s1/2026-12-31/S3-AE-CANBERRA-1915-GAP-81.csv) (499886e4). 20 on-sale gaps: 18 prior independent rank holds, 059330F and 070213G. Selected 0100504 text has no native printed CRICOS; alternate from earlier crosswalk is not a rebind. Signed selected 095572M says no new admissions; 102460A source shows 2026. 114239G/114240C evidence d5e00145/03d039d0 current stored text includes two exact prior-degree + professional experience paths, but only 2026 edition; provider/course exact artifact search yielded no 2027 copies. 059330F e2d5ca19 English-only ELICOS; 070213G 3039d8b0 College general referral and indicative 50. No transfer from Bachelor matrix. All 25 signed texts hash match, untruncated, actual build 8fd9acd95189. For 21 UG ranks, the exact selection-rank disclaimer says previous-year, indicative, demand-dependent. Prior 2026 PDF and HTML mark table still cannot establish current threshold; #2764 Guide-OneRowByName draft database-only, not live, not an authorization to infer or switch. No repeat of previous independent HOLD clauses (release 649). COORD / S2-Build-2: retain separate rank semantic and central row/category score mapping; reopen only on new applicability evidence or live governed route. S1-UniFinder-Pages: existing 2027 exact source/disposition hold for old-year 114239G/114240C, College-specific source. No new capture or admission.
+
+- 31 Dec 2026, 19:12:31 AEDT · S3-FieldConfig-AE · Canberra academic entry: read 25 exact retained hash-matched nontruncated texts (8be1697b/29ad7a5e, 8fd9acd95189), no new job. 21 rank pathways have a previous-year indicative header, not a current threshold; 18 of these are on sale. 059330F ELICOS only; 070213G College referral; 114239G/114240C old 2026 prior-degree + professional-experience alternatives, not current-year proof. Current rank proof 81/81 RANK_RULES_NOT_SET, active matrix 0 IN/NP/global. Keep separate scope and full conditions; no replay of prior independent HOLD, no reactivation of withdrawn marks. A ROW_VERIFIED text is not sufficient evidence of a current numeric minimum. Ledger 499886e4, 246/246 Sheet notes verified, existing values/format/validation unchanged.
+
