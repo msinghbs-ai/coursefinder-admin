@@ -8168,3 +8168,5 @@ RESTART LINE: University of Canberra | fee provenance, R663 year and South Bank 
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 05:46:36 AEDT · restart · Check current Canberra case decisions, coverage and the eligible stored evidence.
+
+CLAIM 01 Jan 2027, 05:47:23 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Read-only stored-source recovery on official-link gaps in the year-independent lane.
