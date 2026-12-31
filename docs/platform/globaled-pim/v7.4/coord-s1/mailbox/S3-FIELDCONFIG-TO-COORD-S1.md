@@ -8227,3 +8227,5 @@ READER-STATUS: 30 exceptions. FIELD-COVERAGE-ALL: 53 AU universities (2027 audit
 HANDED-ON 01 Jan 2027, 07:33:11 AEDT · University of Canberra · next: verify authorised target year 2027 and governed intake activation; then preview 095576G South Bank on 15 February 2027. Preserve Bruce and keep 113900B held.
 
 RESTART LINE: University of Canberra | accepted South Bank intake setting and exact held links | v18 starts-only PASS, live fee/intake v13 and English v15 | 25ab4eeb/5be7cebb, 07:19 S2-Acceptance | authorised 2027 setting, governed intake switch and exact link reviews | verify year 2027 and new intake pointer; preview 095576G 15 February South Bank, preserve Bruce and hold 113900B
+
+STARTED 01 Jan 2027, 07:49:14 AEDT · restart · Read the independent verdicts and refresh Canberra coverage.
