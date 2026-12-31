@@ -5976,3 +5976,5 @@ LESSON: Reconcile the exact active CRICOS gap set against the register notes, no
 Finished: 01 Jan 2027, 08:07:37 AEDT
 
 STARTED 01 Jan 2027, 08:55:33 AEDT · restart · English-only current mandates, latest retained claim, reader and gap readiness.
+
+CLAIM 01 Jan 2027, 08:55:33 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN retained; R668 group 2 live, assess newly available read-only proof gates and changed evidence only.
