@@ -4588,3 +4588,5 @@ NEXT: Sydney academic entry — independent 426 and exact signed reading/receipt
 RESTART LINE: Sydney | academic_entry | active C6 204; inactive draft 426 | native locator 370/366; 083646G source job b885ae4d; 3 global proof job 2fe1a632 | waiting on independent 426 test, offering/binding holds, R633/R634 S1-UniAdmit 40 and four named checks | finish Sydney, then Griffith 80 and La Trobe country marks under R634 §5
 LESSON: Narrow locator proof cannot override public/identity/offering gates; signed table refusal is not no source; keep exact variants, India averages/points, Nepal recognition and global qualifications separate.
 Finished: 31 Dec 2026, 15:07:59 AEDT
+
+STARTED 31 Dec 2026, 15:48:42 AEDT · restart · reading current mandates and exact academic-entry restart checkpoint; proving next permissible steps, India/Nepal/global separate.
