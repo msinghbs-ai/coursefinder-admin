@@ -947,3 +947,22 @@ Newest stored copy on the published address, 2434b626, reread on build 7f3a3edb9
 READER-STATUS returned 30 exceptions. FIELD-COVERAGE-ALL pinned to 2027 returned 53 rows. Canberra 182 active, 128 links, 74 2027 fees and 105 courses with dated starts. R661 target remains 2028, v18 remains draft, live fees/intakes v13 older-build, and all three named Layer 4 reviews remain pending. R662 18 indicative-rank holds remain applied for the independent review. Three register notes were verified. No admission, activation, data or setting write.
 
 University of Canberra | 2027 link proof, R661 year and South Bank v18 | v18 draft, fee and intake v13 live | 1d2be807, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting, independent campus/wrong-row/link reviews and R662 entry verdict | retain 110293M holds; check 2027 setting and independent verdicts; preview exact 095576G South Bank if approved
+
+### 01 Jan 2027, 02:48:26 AEDT · S3-FieldConfig · 2027 candidate-to-proof reconciliation
+
+READER-STATUS returned 30 AU exceptions, and FIELD-COVERAGE-ALL pinned to 2027 returned 53 universities. Canberra had 182 active, 128 official URLs, 74 target-year tuition, 105 dated starts, 70 on sale and six with explicit international entry and English. The live reporting year remains 2028, offset 1. Fee and intake v13 are older-build (latest saved qualification 51171df1); no saved v18 qualification. Gain 0.
+
+All four intake class 2 records came from signed current-build jobs 7d8b67d6 and 935f137d. Native read-only proof on the newer job attributes both 15 February and 9 August 2027 to each printed CRICOS below, and returns INTERNATIONAL_VIEW_UNPROVED on all eight dates. All four target courses have blank canonical URLs. The separately linked evidence contains no current signed exact-code international 2027 date for any of the four. Keep the existing identity holds and original course keys.
+
+| Target CRICOS | Bound copy | Printed CRICOS | Target link proof | Canberra 2027 note |
+|---|---|---|---|---|
+| 054178E | 338ddcc1 | 064327C | LINK_DATA_COPY_NO_TEMPLATE | L150 |
+| 076804B | debf8559 | 088699K | IDENTITY_UNPROVED | L170 |
+| 095931D | 3784f8ca | 099010B | IDENTITY_UNPROVED | L217 |
+| 098429E | 25bb6a06 | 071684A | LINK_DATA_COPY_NO_TEMPLATE | L246 |
+
+Among 11 class 2 official-link gaps, eight have LAYER4_PENDING, two LINK_DATA_COPY_NO_TEMPLATE and one LINK_OLD_YEAR. Across all 54 blank official URLs, native proof found zero eligible: 14 IDENTITY_UNPROVED, 14 no proof row, 12 old edition, ten Layer 4, two data-only copies and two non-course pages. No reader rerun, capture, correction, switch or admission. Existing independent entry and campus reviews continue. No new receipt to verify in the consumer feeds.
+
+Verified six notes in Field Configuration AU53 and Canberra 2027. Reviewed Canberra entry 2027 without making a change to entry. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | exact 2027 links, intakes and South Bank campus | campus draft v18; fee/intake v13 older build | 7d8b67d6/935f137d, 25ab4eeb/5be7cebb, 6ff5a539 | R661 authorised year setting, independent v18/Layer 4 and R662 entry decisions | preserve four wrong-registration holds; take the first independently approved exact link or 095576G campus proof and check its receipt and both v3 feeds
