@@ -5593,3 +5593,11 @@ CLAIM 31 Dec 2026, 14:09:28 AEDT · Queensland University of Technology · 2c4f5
 
 CLOSED · 31 Dec 2026, 14:25:41 AEDT · Tasmania English R627. Current v27 qualified; 221 active/210 numeric; 11 exact gaps (5 no bound, 2 identity, 2 shared, 2 printed field null); 96 on sale/80 complete/16 entry/2 English. Stored job 38338c73 2/2 null, older b0a7062e 5/5, 070429B and 081477C source-only v28 independent #2734; preserve withdrawals and conditional/PTE constraints. No new job/capture/AI/activation/admit gain. Record c861e2dcd313a2a9516387ee6083356c1290d374 and lesson 6998cb2e54a5ad344e6cf03806a2c36c89583c1e; native Tasmania 2027 E12:J12/L12 and AU53 H12 8/8 values, 12/12 metadata, 4/4 neighbours verified. Claim released.
 
+
+
+RESULT: English — CQU hold retained; ACU, Wollongong, ANU, QUT, Notre Dame, UNSW and Tasmania exact gaps recorded; ACU test 581840cb-e07e-4ee7-b981-57a411b20d7e 2/2, no new activation or Admit now gain attributable to EN. Seven native university sheet updates verified, CQU previous sheet reviewed. UNSW read-only handback EN2 recorded; its claim appeared late. READER-STATUS/FIELD-COVERAGE-ALL completed; later supplemental aggregate cancelled after timeout, not relied on. Latest official snapshots 13 current/8 older/32 off, 11,128 active/9,785 numeric/1,343 numeric gaps, 5,612 on sale/4,068 complete/140 missing active English. No new capture/Firecrawl/AI; two stored reads. Not full lane completion.
+NEXT: NIDA English, unless COORD independently releases #2750 CQU first; check mailbox and current claim boundaries.
+RESTART LINE: Tasmania CLOSED | English | v27 LIVE; v28 draft | 38338c73, b0a7062e | #2734 independent; CQU #2750 hold; UNSW handed EN2 | NIDA exact changed keys first unless CQU release changes priority
+LESSON: Printed IELTS components are not proof of a qualified typed reader; do not flatten, infer an overall score, or restore withdrawn values; preserve exact identity and historical bindings.
+Finished: 31 Dec 2026, 14:25:58 AEDT
+
