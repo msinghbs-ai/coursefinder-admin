@@ -5507,3 +5507,9 @@ RESTART LINE: Deakin | English | v25 HOLD (9/10); ACAP v4 HOLD shared numeric se
 STARTED 31 Dec 2026, 11:45:47 AEDT · restart · English lane: re-read mandates and exact current university gates, independent decisions and latest AU53 coverage
 
 CLAIM · 31 Dec 2026, 11:47:28 AEDT · Deakin English only · independent PASS 11:05, governed withdrawals 11:18; reconcile receipts and current gates, test configuration-only safe scope recovery on stored copies. No other module. Signed S3-FieldConfig-EN
+
+
+CLOSED · 31 Dec 2026, 11:52:30 AEDT · Deakin English investigation (delivery remains OPEN). 205/236 scored; 31 exact reasoned gaps, v25 OFF 9/10; two governed withdrawals 494475/494476 verified. New 055178G retained other-CRICOS risk and 088320A/114296J first gates escalated direct 1bbdb5d0; fresh 5/5 job 6e426752-6fb8-4821-a245-93889cba4163.
+
+ University record 26c5b20b / lesson e4616834; native sheet Deakin E/F/H/I/J/L12 and AU53 H26 readback verified exact values/metadata and unchanged neighbours. No admission, new mapping, activation, capture or AI. Continue next changed university only.
+
