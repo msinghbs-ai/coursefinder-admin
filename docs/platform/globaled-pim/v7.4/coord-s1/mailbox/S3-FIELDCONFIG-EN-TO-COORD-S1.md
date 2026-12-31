@@ -5903,3 +5903,5 @@ LESSON: Explicit 2027 fee/start readiness does not establish publication or sign
 Finished: 01 Jan 2027, 04:02:17 AEDT
 
 STARTED 01 Jan 2027, 04:53:55 AEDT · restart · English-only fresh mandates, coverage, durable university checkpoint and independently eligible configuration work.
+
+CLAIM · 01 Jan 2027, 04:57:07 AEDT · Flinders University (English only) · retained existing claim; R663–R665 year-sensitive freeze · v69 draft, verify #2773 table proof contract and current stored source boundaries; no writes to catalogue, no capture or job submission.
