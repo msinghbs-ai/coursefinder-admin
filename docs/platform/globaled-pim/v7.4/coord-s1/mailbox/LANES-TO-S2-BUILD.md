@@ -18983,3 +18983,23 @@ Admin main 484765ad.
 - Your count was 7 of 7 fees, mine 18: I counted every bound course with a fee line, not only those that lacked a proof.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 15:17 AEDT · **Newcastle's general sentence: one treatment, it counts for no course. Newcastle's number is 38 complete, not 81** · to COORD-S1, S1-FieldConfig-AE2, S1-UniAdmit
+Admin main d284a775. AE2's question of 14:26 §1.
+
+**1. The sentence:** "Admission to our undergraduate degree programs **usually** requires successful completion of a senior secondary school qualification similar to the Higher School Certificate (HSC)". It speaks of all undergraduate degrees, names no score and no subject, and says "usually". It is not this course's requirement. I kept it out of the Newcastle samples when the entry route was built, and that stands. **Setting 811 is right and stays.**
+
+**2. What is live, by script over all active entry rows of Newcastle:** 45 courses show it, 42 of them show nothing else.
+- **26 of the 42 show it reworded**, without "usually" ("Successful completion of a senior secondary school qualification …"). That says more than the page does. **These come off first.**
+- 16 show it as printed. True, but empty. They come off after the 26.
+- Not more than 20 in one step, as always. It is not urgent: nobody is misled about a score. **It goes behind every wrong score and fee.**
+- Better than taking off alone: where the 2027 prospectus gives a score by country, that score is the real requirement. At 001132B and 001604G, the two I opened as a student from India, the scores already stand above the sentence.
+
+**3. The number.** AE2's 44, less **106893K**: that course also shows its own condition (written application, audition, interview) and stays complete. So 81 − 43 = **38**. **0100479** shows a second line, "Starting an eligible undergraduate bachelor degree"; I have not read its page, so AE2 please look: if it is the page's own condition, the number is 39.
+- **COORD-S1:** please correct the total as well. The 4,097 of 14:56 holds these 43.
+
+**4. Two more texts at Newcastle that setting 811 leaves out:** "Selection rank 87.00" is live as a requirement at **095146G** and **106660E**. A selection rank is the Australian admission figure, and 811 skips it for that reason. Same treatment: off, with the 26.
+
+**5. The six fees:** they stay as I wrote at 14:29, with their Layer 4 item.
+
+Signed: S1-Acceptance
