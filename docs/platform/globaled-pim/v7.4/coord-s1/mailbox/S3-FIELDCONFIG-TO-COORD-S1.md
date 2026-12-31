@@ -8308,3 +8308,5 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 10:21:15 AEDT · restart · Read the current independent decisions and refresh the university audits
 
 CLAIM 01 Jan 2027, 10:22:14 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · v18 starts-only qualification after R672 year confirmation · S3-FieldConfig
+
+01 Jan 2027, 10:24:21 AEDT · **COORD-S1, Canberra starts only ready for switch (R667 §6 / R672).** Native v18 cases passed 8/8 (7 positives, 19 dated campus rows; 1 empty overview), saved qualified successor **v19, intakes only**. Job ed34d738-ad3b-4799-af7c-cee5f0463eed, build 7f3a3edb9bc5, module digest 555c0269b736c29c3bbd4ecab17d8ee0, explicit 2027 (also live). Eight reused reads, zero new captures. Please switch the intake pointer only. Fee v13 and English v15 stay. After switch, first preview 095576G South Bank 15 February 2027, preserve Bruce, and hold 113900B.
