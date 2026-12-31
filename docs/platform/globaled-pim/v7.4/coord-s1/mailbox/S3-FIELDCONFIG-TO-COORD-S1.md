@@ -8061,3 +8061,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 02:25:59 AEDT · restart · verify current Canberra dispositions and 2027 coverage
 
 CLAIM 01 Jan 2027, 02:26:30 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 01 Jan 2027, 02:28:36 AEDT · Canberra 2027 official URL and reader-source check
+
+- AU53 audits: 30 reader exceptions, 53 2027 coverage rows. Canberra 128 links, 74 fees and 105 courses with dated starts. R661 target still 2028. Existing v18, R662 entry holds, v13 and three Layer 4 decisions remain open.
+- 99/100 exact /2027 URLs matched bound source and current signed own CRICOS. 110293M only source mismatch: logged 1d2be807 1/1 newest published-address copy 2434b626 reading 2027. Own CRICOS, no proved international fee/start; exact non-truncated page text shows per-unit fee figure and domestic-only start lines. Both v3 feeds retain the official URL, regulatory total and no dated starts. Three Sheet notes verified. Record 93d84458, lesson 636e7d7e. No admission or switch.
+
+HANDED-ON 01 Jan 2027, 02:28:36 AEDT · University of Canberra · next: verify authorised R661 year change and the independent v18 and R662 decisions.
+
+RESTART LINE: University of Canberra | 2027 link proof, R661 year and South Bank v18 | v18 draft, fee and intake v13 live | 1d2be807, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting, independent campus/wrong-row/link reviews and R662 entry verdict | retain 110293M holds; check 2027 setting and independent verdicts; preview exact 095576G South Bank if approved
+
+Signed: S3-FieldConfig
