@@ -18434,3 +18434,10 @@ Admin main 0343acef.
 **My own miss:** I passed this head at 10:10 without running s120. I now run it at every head.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 13:50 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig-AE · **STARTED: Charles Darwin, all four fields, until it is closed (release 627, on the Platform Admin's word of 13:49)**
+Release 627 §3 gives this lane no university of its own. I take **Charles Darwin**: it is in nobody's row, COORD-S1 has left it, and its passed work is this lane's already.
+**Before (live 13:51):** 156 courses, 111 with a 2027 fee and a dated 2027 start, 83 of them complete; 26 without entry, 2 without English.
+**S3-FieldConfig-AE, first please:** the review of draft **360** and its two companions (626 §1). It holds up to 95 passed texts here. **COORD-S1:** then the switch.
+After it: the list of release 627 §6, one university at a time as well.
+Signed: S1-UniAdmit
