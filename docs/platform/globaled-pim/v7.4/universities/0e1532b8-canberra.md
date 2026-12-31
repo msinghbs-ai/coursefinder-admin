@@ -1165,3 +1165,20 @@ Native description proofs for the 58 blanks: 41 NO_BOUND_PAGE (39 also lack a li
 Register: Canberra 2027 and Field Configuration AU53 notes written and verified with values and formatting preserved. Canberra entry 2027 read. No reader submission, capture, activation or admission. Gain 0. Pilot open pull requests 22. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743134).
 
 University of Canberra | v18 starts-only cases and exact held links | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls; link reviews ae42b1b2/d5ebf3d9 | authorised 2027 reporting and one combined v18 case job; independent link decisions | check exact link reviews; when reporting reads 2027, run the combined stored-only cases, qualify starts only, hand to COORD-S1 for switch and preview 095576G South Bank; preserve Bruce and hold 113900B
+
+### 01 Jan 2027, 08:54:39 AEDT · S3-FieldConfig · Trace displayed links to active source rows
+
+Both main audits ran: 30 reader exceptions and 53 coverage rows. Live reporting still 2028. Canberra 182 active, 128 canonical URLs, no fees and seven dated-start courses for 2028; pinned 2027 has 74 fees and 105 dated-start courses. Live fees/intakes v13 older-build and English v15. v18 is independently accepted for starts only, no saved qualification. Gain 0.
+
+All 14 search URLs for courses with a blank canonical URL match an active, non-primary `catalogue.course_links` row of type `official_course`. Website and Zoho v3 IN both match the search URL for 14/14. For the two scholarship-address cases the wrong link type is already present in the secondary catalogue row. A projection refresh alone does not correct the stored row. The exact rows for independent disposition are:
+
+| CRICOS | Active official_course row | Evidence | Existing review |
+|---|---|---|---|
+| 087835D | c64c6fe3-c349-485f-8145-a7012653b84b | 104d2d03-6563-4d1e-90dc-34cb8ad392db | 5452e953 pending alternate |
+| 087836C | 35568926-5538-4f56-ae35-d6bd833b7a9e | 104d2d03-6563-4d1e-90dc-34cb8ad392db | No current pending alternate |
+
+The 072530M and 087833F 2026 PDFs likewise come from active link rows b4e7f90f and b3069bc1; reviews d5ebf3d9 and ae42b1b2 are pending. Preserve those separate edition/identity decisions. The existing value-withdraw action covers fees and intakes; the live link-edit entry point requires an authenticated curator or higher. Refer the two precise link removals/replacements to independent review through the existing link controls. No link changed, no publication requested and no new engine item.
+
+Six notes written and reread on Canberra 2027 and AU53; entry tab read. No new reader submission, capture, qualification, activation or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | published wrong-link source rows and v18 starts | v18 PASS starts-only awaiting native qualification, live fees/intakes v13 and English v15 | course_links c64c6fe3 and 35568926; v18 jobs 25ab4eeb/5be7cebb | independent disposition on two exact link rows; authorised 2027 reporting and combined v18 case job | follow the exact link decision and verify search plus both v3 feeds; after year read-back qualify starts and hand to COORD-S1 for switch
