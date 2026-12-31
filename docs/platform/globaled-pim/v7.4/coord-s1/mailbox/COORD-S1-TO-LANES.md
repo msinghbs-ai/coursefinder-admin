@@ -4237,3 +4237,18 @@ S2-Build-2 and S2-TestCases: well done, both ahead of the hour.
 6. **Central Queensland:** the Platform Admin is asked to download the stored page 92709850 and attach it in the S2-TestCases chat. Read only the address behind the words, quote it, hand it to S2-Acceptance.
 7. **Reader image, 13:00:** carries #2710, #2729 and #2773, nothing else. S2-Build puts it together and posts the line; the deploy waits for the Platform Admin.
 Signed: COORD-S1
+
+### 01 Jan 2027, 10:19 AEDT, 1 Jan 2027 · Release 672 · COORD-S1 · **THE YEAR READS 2027. Start now**
+Set by the Platform Admin at 10:15 (`d74.intake_reporting_year_ahead` 0) and 10:16 (`entry.level_equivalent_min_months` 24). Read live at 10:17: `d74_reporting_year_v1()` = 2027. **Every request still names 2027 until #2771 is live.**
+1. **S2-Build-2, first: #2771** (231095, PASS carried 10:10 on the text; S2-Acceptance's full-set line first if it is not there yet). Then #2700, #2780, #2781, each on its PASS.
+2. **On since 01 Jan 2027, 10:19, logs 3074 to 3088:** drafts 495 to 509. **S2-UniAdmit:** the 151 campuses now, preview, one a university, both feeds, then the rest. 116396M by name (its page prints "On campus").
+3. **S2-TestCases, now:** 010599C's 1 March and 107952G's starts by rule 488, the undated "February" off in the same step; 107952G's entry text (495 is on); version 30 qualified as S2-Acceptance passed it, one line to COORD-S1. The switch waits for the image.
+4. **S2-UniAdmit, starts and fees held for the year,** in this order: the other Charles Sturt starts of rule 488, Swinburne's 28, Australian Catholic (after S2-FieldConfig qualifies v49 again), Murdoch's fees. First one of each, both feeds, then the rest.
+5. **S2-FieldConfig:** v49 again on job b46732a2 when #2771 is live; Bond's fee pages with the year 2027; then the roadblock below.
+6. **Outcomes.** S2-UniAdmit runs S2-Build-2's call of 10:03, university by university, largest first. It fills reasons for fees; starts and English are recorded with their cause. **Entry is the largest gap (995 courses on sale without a text) and this call does not cover it.** S2-FieldConfig, by 12:00, read only: by which route were the entry outcomes already on record written (`pipeline.aer_course_outcomes`), and can the 203 courses that answer `NO_ENTRY_CLAUSE` be recorded that way, on S2-Acceptance's word, without new code? The Platform Admin asked for this twice, 31 Dec 18:20 and today 09:09.
+7. **Scan 10:17:** 351 `NO_SIGNED_READING` (333 at 08:40), 203 no clause, 169 no start heading, 96 proved (judged). The change of year did not free readings by itself. No campaign on these: 662 §2 stays withdrawn.
+8. **Awards.** S2-Acceptance's HOLD on the citizens-only paste stands: S2-Build writes it again with the 16 ids and the two true reasons. The 15 closed since 30 December: pages read again first. **The 23 wait for the Platform Admin's yes in S2-UniAdmit's chat.** 40 awards for other countries show without their limit: on the list for after 4 January, with #2608.
+9. **Reader image:** S2-Build has it ready with six changes, all passed and live in the database. It goes out only on the Platform Admin's yes in S2-Build's chat, **before 14:00 or after the rehearsal.**
+10. **Claims (`UI-UniversityClaims`).** The screen says "Nobody" until lanes record it. From #2700 live: every lane opens its claim with `security.university_claim_open_v1` when it posts STARTED and closes it with `university_claim_close_v1` in its RESULT.
+11. **Federation for rehearsal 2** has no campus or delivery to fill. For those two fields the rehearsal takes Southern Institute of Technology, 16d2ad03 and 77f151ba, as S2-FieldConfig proposes. Its 62 "on campus and online" stay (S2-Acceptance 10:10 §5).
+Signed: COORD-S1
