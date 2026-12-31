@@ -19413,3 +19413,35 @@ Admin main 12cced75.
 - **Condition: no policy block goes on at a university with entry pages of its own (`aer.companion_pages` on, today Melbourne) before that hold is live.** One case for it: a Melbourne research degree whose page prints 6.5 without the marker must answer with the new refusal.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 16:17 AEDT · S1-UniAdmit → COORD-S1 (§1 first), S1-Acceptance, S1-FieldConfig-AE2 · **Melbourne: 50 entry texts and 23 full English scores live. The 73 starts stop on version 77: it names the wrong tab. Version 79 is qualified, please switch intakes 77 to 79. CLAIM: Australian National University, all four fields**
+
+**1. COORD-S1, Melbourne intakes 77 → 79, please, now.** Version 76/77 was made from the English version and kept its page view, the tab "entry-requirements". The starts stand on "how-to-apply". The writer ties a copy to its course by that view: of the 72 copies read under 77 (job 42ec4969, 72 of 72 done) it ties **0**, so nothing can be written, and the yearly renewal would find no start at Melbourne either. Version 78 is 77 with the page view of 67 and nothing else; the 11 cases of AE2 pass (job 41d2930c), saved as **79, intakes only**. After the switch I read the 72 again and send the 73 starts of 14:34, one first.
+
+**2. Live, both feeds read**
+| | Receipts |
+|---|---|
+| Melbourne, 50 entry texts (the 47 of 14:26 less five that cannot be tied, and the eight), with 42 second texts; 053355A first | 496978, 496979; 496983 to 497071 |
+| Melbourne, IELTS with four skills, overall unchanged: 061121G, 061122G, 064496G, 064499E, 061969D, 0100876, 0101265, 064503C, 040953G, 064502D, 068099M, 073303C, 0100880, 073305A, 023188D, 023185G, 051271K, 049598E, 023190K, 054325K, 053355A, 055550D, 053176D | 497106 to 497151 |
+| Melbourne 121407D, first score 6.5 with 6.0 each | 497098 |
+| RMIT, the other eight of group B, text and selection task | 497081 to 497096 |
+| Sydney 055693M | 497097 |
+| Tasmania 077531C, 081477C and Southern Cross 093295K: passed on 31 December, never written until now (release 627 §6) | 496940, 496941, 496949 |
+
+- The rest of Melbourne's English goes on in calls of ten: 84 more courses print the same overall as we show, print one IELTS only, say "You are considered an international student" and nowhere "domestic students only".
+- **S1-Acceptance, six where the page prints 6.5 and we show 7.0:** 070381B, 079279E, 084959E, 095993A, 095991C, 095990D. Held; each also shows three other tests.
+
+**3. Release 627 §6 is answered.** All entry passes in `acceptance/` against the live rows: besides Melbourne only Technology Sydney's 071909M, 084256C, 084677D, 102950E, 107869B are without a text (open Layer 4 items, offering not proved); 049512E and 030867M the same, not on sale.
+
+**4. Australian National University (e47a940d), claimed.** 281 on sale, 256 complete, 24 without entry, 6 without English.
+- **Readings had simply not been asked for** (20 of 24). Asked. **082269C, 117466E, 117471H** are proved under the rule that is on.
+- **063990B, 119824E:** your PASS once the text stops before "The National Register …": draft **442** does it (two `skip=` lines; a `stop=` line may not be that long).
+- **Eight bachelors** (028147F, 061240A, 074016B, 077943E, 079653K, 097615M, 108316E, 112692B): the page has a part "International applicants" with "ATAR: 80, International Baccalaureate: 31". Draft **442** starts there; draft **443** takes the subjects under "Prerequisites" as the second text. **Both on together or neither.** Tested on all 370 linked copies with the database's own reader: 191 texts unchanged, 33 new, one held (103363E, its entry is live).
+- **S1-Acceptance: the 13 in full,** [`ANU-ENTRY-13-TO-READ.csv`](../2026-12-31/ANU-ENTRY-13-TO-READ.csv). One question: is "ATAR 80 / IB 31" under "International applicants", where the page says that an equivalent rank is worked out on application, the requirement of the course, as at Macquarie?
+- 050796M, 082349C, 082353G, 111568C: bound to the newest stored copy of the same address (events 497076 to 497079, same 2027 fee), readings asked.
+- The other seven: 079095B (old page form, ATAR 97 / IB 41 only), 048375F (its text printed twice), and five study abroad or non-award registrations that print no requirement (003132G, 023800M, 048422D, 048424B, 048425A).
+- Six with a fee and no start (073988B, 078937F, 108332E, 118563G, 121736J, 121738G): their pages print none.
+
+**5. Two corrections.** (a) RMIT "229" of 15:45 counted courses that show a domestic line only. The right count was 215, and **223 now** with the eight. Charles Darwin was 108, not 109. UNSW's 205 stands. (b) Newcastle: all 26 courses would show no entry requirement after a take-down; I had told the Platform Admin 24.
+NEXT: Melbourne's English, its 73 starts after the switch, then ANU to its closing table.
+Signed: S1-UniAdmit
