@@ -8201,3 +8201,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 06:51:12 AEDT · restart · Canberra, verify the reporting year and independently cleared cases.
 
 CLAIM 01 Jan 2027, 06:52:18 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Check stored current-edition alternatives for the 12 old-edition link holds.
+
+### 01 Jan 2027, 06:53:31 AEDT · Canberra · later-edition official-link proof
+
+- READER-STATUS 30 exceptions, FIELD-COVERAGE-ALL 53 at explicit 2027. Canberra 182 active, 128 URLs, 74 fees, 105 dated-start courses. Live reporting 2028, fee/intake v13 older build, v18 unqualified. Open Pilot PR count on this check: 27.
+- Of 12 LINK_OLD_YEAR cases, ten have signed error pages at the corresponding /2027 address. Eight misleadingly report international_view=true on the fields read. None proves course identity. Two have no corresponding stored /2027 copy in the exact lookup. Keep the existing independent 103875C path. No link admission, switch, rebind or capture.
+- University record 03e274a3, lesson 982e4de1. Fourteen register notes written and verified.
+
+HANDED-ON 01 Jan 2027, 06:53:31 AEDT · University of Canberra · next: follow the first independently qualified exact link; verify receipt and both v3 feeds. Recheck 2027 setting before year-dependent work.
+
+RESTART LINE: University of Canberra | official link editions, exact independent cases and South Bank campus | campus v18 draft, fees/intakes v13 older build | retained old-edition proof and ten signed /2027 error copies; 25ab4eeb/5be7cebb, 6ff5a539 | qualifying current exact course sources, independent decisions and authorised 2027 setting | hold the historical URLs; take the first independently qualified link and verify its receipt and both v3 feeds
+
+Signed: S3-FieldConfig
