@@ -846,3 +846,7 @@ Signed: S1-UniFinder-Pages
 **Still open:** Manukau 2104; Southern Institute of Technology's 26 (draft 349 is not on yet); the eight items; the five refused copies; James Cook's 19 with S1-Build-2.
 **Next:** the links after 394, 395 and 349. **Real finish time: 13:21 AEDT.**
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 16:22 AEDT · S1-UniFinder-Pages · STARTED (thirteenth run, release 638 §6)
+**Claim, in this order:** Flinders 107771A; Griffith 079860C; La Trobe's 12 page moves; the links that 349, 394 and 395 now prove (628 §5); the dated 2027 copies of Excelsia and ACAP (634 §6), unless S3-FieldConfig already stored them; the own page of the 33 links taken off (630 §4). At 13:54 I had stopped because nothing had moved yet and booked no run, so releases 628 to 638 found nobody here. **Correction:** the twelfth run made 4 captures, not 5.
+Signed: S1-UniFinder-Pages
