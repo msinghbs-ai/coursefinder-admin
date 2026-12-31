@@ -1,0 +1,45 @@
+{
+ "note": "Drafts for all.campus_patterns and all.campus_ignore_words; the keys exist only when #2769 is live",
+ "settings": [
+  {
+   "university": "Durham College",
+   "provider_id": "c79c40ee-0939-4e2e-b9b3-b4e2d772e667",
+   "campus_patterns": [
+    "\\n[[:space:]]*Campus[[:space:]]*\\n[[:space:]]*([^\\n]+)\\n[[:space:]]*OCAS Code"
+   ],
+   "campus_ignore_words": [],
+   "aliases_draft": 489
+  },
+  {
+   "university": "Massey University",
+   "provider_id": "229dc07d-c573-44a3-b5dc-cc423cc2c300",
+   "campus_patterns": [
+    "\\n[[:space:]]*[^–[:space:]][^\\n]*\\n[[:space:]]*Specialisation[[:space:]]*\\n[[:space:]]*Location[[:space:]]*\\n[[:space:]]*([^\\n]+)"
+   ],
+   "campus_ignore_words": [
+    "distance and online",
+    "distance",
+    "online"
+   ]
+  },
+  {
+   "university": "Victoria University of Wellington",
+   "provider_id": "34616965-b2b7-42a7-8da7-50ffbf120958",
+   "campus_patterns": [
+    "\\n[[:space:]]*Location[[:space:]]*\\n[[:space:]]*([^\\n]+)\\n[[:space:]]*(?:Level of study|Schedule|Key dates)"
+   ],
+   "campus_ignore_words": [
+    "wellington · flexible",
+    "with some courses offered online"
+   ]
+  },
+  {
+   "university": "Toi Ohomai Institute of Technology",
+   "provider_id": "38f8ea71-2269-407c-aab6-68a5f09fc01a",
+   "campus_patterns": [
+    "\\n[[:space:]]*([^\\n]+?Campus)[[:space:]]+[0-9]{1,2} [A-Z][a-z]{2} 20[0-9]{2}[[:space:]]+Apply"
+   ],
+   "campus_ignore_words": []
+  }
+ ]
+}

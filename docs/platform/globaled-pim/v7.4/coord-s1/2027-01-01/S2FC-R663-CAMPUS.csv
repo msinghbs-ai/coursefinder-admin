@@ -1,0 +1,48 @@
+university,course_id,title,campus_read,printed,linked_copy,newest_copy,outcome
+Durham College,5ce733cb-5383-54e7-98ac-d3ed0a2beda8,Accounting – Business,,Oshawa,27538ba5,7d0419ce,HELD: the page is not proved to be this course
+Durham College,e867ae60-3183-50f0-9431-eea02e0edcea,Accounting – Business Administration (Co-op option available),Durham College Oshawa Campus,Oshawa,32bc0f53,6deb816c,READY
+Durham College,cfa5ebcc-a7e4-5d8c-9ad8-26c9b5d96ef3,Bachelor of Business Administration – Human Resources Management (Transfer Pathway),Durham College Oshawa Campus,Oshawa,8d7f5e35,f9d23715,READY
+Durham College,59b79c0f-210d-5073-8165-01a1ec231e75,Biotechnology (Co-op option available),Durham College Oshawa Campus,Oshawa,052d818b,ae6857de,READY
+Durham College,3171cc8a-22f8-50eb-be39-2a7eccc21da3,Clinical Bioinformatics (graduate certificate),Durham College Oshawa Campus,Oshawa,b45cc1db,dee59cc2,READY
+Durham College,717082d1-5c33-5519-8a6b-ec6454e52619,Community Mental Health – Honours Bachelor,Durham College Oshawa Campus,Oshawa,f2f008b8,dd20d784,READY
+Durham College,fb8a081a-c00a-5d8e-846e-c24f127cf3fc,Fitness and Health Promotion,Durham College Oshawa Campus,Oshawa,a3cf20e9,1c0f1b2a,READY
+Durham College,beea9e39-124d-5f5c-8036-f17d9e5a4d39,General Arts and Science – Liberal Arts Ontario Tech University Transfer – Forensic Psychology,Durham College Oshawa Campus,Oshawa,1c44be56,3d8e90c8,READY
+Durham College,80d35fbc-35f1-5789-9bce-5287b7ce1297,General Arts and Science – Science and Engineering Preparation – Ontario Tech University,Durham College Oshawa Campus,Oshawa,8ee8bcb7,b11461a6,READY
+Durham College,7bcad21c-3979-516a-8b1e-a2bd07e431ee,General Arts and Science – Trent University Transfer,Durham College Oshawa Campus,Oshawa,c8761bd6,672a62d5,READY
+Durham College,ba9d2a37-7ed6-5fdf-bf03-cd6b79673dc2,Law Clerk (Co-op option available),Durham College Oshawa Campus,Oshawa,81d6d494,60285b08,READY
+Durham College,ef048340-5c46-5504-99b4-494e74f0578f,Marketing – Business,Durham College Oshawa Campus,Oshawa,da22c579,38149b15,READY
+Durham College,a56a6313-9dae-5e36-a8cf-ece91c0072db,Mechanical Techniques – Plumbing,Durham College Whitby Campus,Whitby,813adcb4,894c67a2,READY
+Durham College,f1e48a22-8354-5288-9773-bdc18680ea6e,Paralegal – Honours Bachelor (Paralegal diploma to degree),Durham College Oshawa Campus,Oshawa,4a40dbb0,24a87223,READY
+Durham College,df1c3d20-acf3-5298-b3d0-787f878347cb,Paramedic – Advanced Care (graduate certificate),Durham College Oshawa Campus,Oshawa,7020c23e,da0de3e7,READY
+Durham College,410c2643-8ef8-5e6c-b943-80c79b266f14,Practical Nursing (PSW-PN bridge),Durham College Oshawa Campus,Oshawa,808512ee,69697212,READY
+Durham College,8ce13fa1-ef7b-58af-a213-1bb9f5f4d3ca,Radio and Audio Production,Durham College Oshawa Campus,Oshawa,b86451ef,46a8a612,READY
+Durham College,f506574c-7e5b-5d50-98df-13f41e5ac6fc,Recreation Therapy,Durham College Oshawa Campus,Oshawa,61976d9a,0e2d1c87,READY
+Massey University,a28e19ce-a70e-450b-8644-ab5242d0bff8,Bachelor of Commercial Music (Level 7),Wellington campus,Wellington campus,a9537ec7,04689e30,READY
+Massey University,0dd54dba-f3bb-49a5-9be2-7d4d72a16da1,Bachelor of Construction (Honours) (Level 8),,Auckland campus,65a0f8c4,60d21e8e,HELD: the page is not proved to be this course
+Massey University,5addd559-8b40-4895-806b-b89b7a180a5f,Bachelor of Fine Arts with Honours (Level 8),Wellington campus,Wellington campus,59204adc,c6b5f418,READY
+Massey University,b7b09b0d-0cf4-49b0-a25a-b35f8e995d64,Bachelor of Science (Level 7),Auckland campus + Manawatū campus (Palmerston North),Auckland campus + Manawatū campus (Palmerston North),d3ca7b39,971fde2b,READY
+Massey University,aec81135-f480-427e-a943-ac175abe4b24,Bachelor of Science with Honours (Level 8),,,70712178,70712178,HELD: the page is not proved to be this course
+Massey University,6f82720c-25e5-4edc-b0bd-e39924039fff,Bachelor of Screen Arts with Honours (Level 8),Wellington campus,Wellington campus,990690ec,82476ba9,READY
+Massey University,ded8de7d-9190-49ea-bb06-927e37cee790,Diploma in Agriculture (Level 5),,see note,f97c673a,659d4a7a,NO CAMPUS OF ITS OWN PRINTED
+Massey University,e44c6665-ce89-437f-a719-e3831da3039a,Diploma in Facilities Management (Level 5),,see note,51ae09ab,3e18de01,NO CAMPUS OF ITS OWN PRINTED
+Massey University,94129cb4-63de-403f-b646-eb359406f992,Doctor of Clinical Psychology (Level 10),,see note,bc4fac8c,1770c6fa,NO CAMPUS OF ITS OWN PRINTED
+Massey University,48cd2d1f-2357-480d-94b9-00442fc7a4c6,Graduate Diploma in Business Studies (Level 7),Auckland campus + Manawatū campus (Palmerston North),Auckland campus + Manawatū campus (Palmerston North),c775f229,2960230b,READY
+Massey University,24255d36-9a03-4139-a152-37d6a59477fb,Master of Business Studies (Level 9),Auckland campus + Manawatū campus (Palmerston North),Auckland campus + Manawatū campus (Palmerston North),512655c6,eddec3f7,READY
+Massey University,3ff07a8a-d59f-43cb-acf2-1474af1b8044,Master of Health Science (Level 9),,see note,0104f5f1,01bb884c,NO CAMPUS OF ITS OWN PRINTED
+Massey University,032e0003-1d3b-41c0-8a88-fc3554c91b3a,Master of Management (Level 9),Auckland campus,Auckland campus,f8d8229a,5a120d7d,READY
+Massey University,3405dde5-9362-4475-a57b-51299adced97,Master of Specialist Teaching (Level 9),,see note,ca13fbde,9d034995,NO CAMPUS OF ITS OWN PRINTED
+Massey University,bb149759-4d98-4af4-88e9-40d29d08b14f,Postgraduate Diploma in Health Science (Level 8),,see note,32356c60,9e1bcaef,NO CAMPUS OF ITS OWN PRINTED
+Massey University,d201ac96-d408-4e1d-96f9-d29bf2c28681,Postgraduate Diploma in Specialist Teaching (Level 8),,see note,3d32d20d,9258e44c,NO CAMPUS OF ITS OWN PRINTED
+Toi Ohomai Institute of Technology,0d3fde33-7a2a-4eba-87cc-60aee9f7e681,Bachelor of Applied Management (Level 7),Rotorua Mokoia Campus + Tauranga Windermere Campus,Rotorua Mokoia Campus; Tauranga Windermere Campus,ec721de1,ec721de1,READY
+University of Auckland,3d431226-ef3f-4844-96ae-8238be920d8a,Conjoint: Bachelor of Advanced Science (Honours)/Bachelor of Laws (Level 8),,City; Grafton,bfa9e7d1,0b4982d4,HELD: the page is not proved to be this course
+University of Auckland,3b5a1f8b-ede0-48c8-8568-cf3c32e4fa0c,Master of Science (Level 9),,City; Grafton; Leigh Marine; Newmarket,2ad2fe60,653c0964,HELD: a printed name is not a campus of the list
+University of Auckland,5153f5a3-ed75-42f5-adc5-c18ca84f2c56,Postgraduate Diploma in Obstetrics and Medical Gynaecology (Level 8),,Off-campus,5e20821b,fad52f09,HELD: a printed name is not a campus of the list
+Victoria University of Wellington,3a52e104-845b-4583-a75d-80f100f3cbb3,Bachelor of Laws (Level 7),,Wellington campuses,ac8670d4,d3249427,HELD: the page is not proved to be this course
+Victoria University of Wellington,8a423f62-9938-4a83-85bd-14d646f89fc2,Graduate Certificate in Arts (Level 7),Kelburn Campus,Kelburn campus; Wellington · Flexible,79995e19,05a8099c,READY
+Victoria University of Wellington,ab28ccca-9d80-4465-8cf0-9caf2e3d2c86,Graduate Diploma in Design Innovation (Level 7),Wellington campuses,Wellington campuses,2dd299eb,59c7ae64,READY
+Victoria University of Wellington,83b8bd87-1492-4471-bddb-a2c11e511270,Graduate Diploma in Health (Level 7),Wellington campuses,Wellington campuses,ba1c2f18,caaeaa74,READY
+Victoria University of Wellington,934ed580-5bc1-4e49-a182-705d17e9840b,Master of Business (Professional) (Level 9),,Pipitea Campus,0b4f504a,78540de8,HELD: the page is not proved to be this course
+Victoria University of Wellington,f73cdcad-5fac-43d3-a37e-485cc3a92b08,Master of Health Research (Level 9),,Study from anywhere in New Zealand; with Wellington-based supervision,db7b08ae,3ab0923b,HELD: a printed name is not a campus of the list
+Victoria University of Wellington,95dbcbb0-282a-440e-952e-5bc148c7a195,Master of Secondary School Leadership (Level 9),,Auckland campus; online,20af2a50,9ffc3607,HELD: a printed name is not a campus of the list
+Victoria University of Wellington,ed739cfc-a73a-4e55-a4b5-d28f46db9383,Postgraduate Certificate in Professional Studies (Level 8),Wellington campuses,Wellington campuses; with some courses offered online,d659c070,58d91bfd,READY
+Victoria University of Wellington,84c80101-7d36-47b3-9a25-62ee3297bbcb,Postgraduate Diploma in Health (Level 8),,Flexible,eb7e3756,7ab7f7b3,HELD: a printed name is not a campus of the list

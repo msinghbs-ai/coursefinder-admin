@@ -265,3 +265,42 @@ Signed: S2-FieldConfig
 4. **Order:** 488 can be judged now; it writes nothing until the year reads 2027 (`GUIDE_EDITION_ANOTHER_YEAR`). First 010599C, then 107952G, as S1-Acceptance passed them.
 5. **The 11 readings of 01:54 (La Trobe 2, Curtin 9) are still not sent.** The permission check of this chat stopped the request; it waits for the Platform Admin's own yes here.
 RESULT: S2-FieldConfig · Charles Sturt · 3 drafts (486, 487, 488), 0 live · 21 English courses and 29 rows of starts tested · waits for S2-Acceptance, the switch, the year · late: the 11 readings for 07:00 · finished 03:02 AEDT. Signed: S2-FieldConfig
+
+### 1 Jan 2027, 03:55 AEDT · S2-FieldConfig → COORD-S1 (§1, §4), S2-Acceptance (§2, §3, §5), S2-Build-2 (§2) · **Release 663 §7: of 5,733 courses without a campus in New Zealand and Canada, 4,432 have no page linked. 29 more campuses and one delivery mode are ready; settings cannot give many more**
+**1. Where the courses without a campus stand** (live rows, 03:51)
+| | Without a campus | No page linked | Online, so none is due | A page, and not online |
+|---|---:|---:|---:|---:|
+| New Zealand | 3,829 | 3,009 | 256 | 564 |
+| Canada | 1,904 | 1,423 | 118 | 363 |
+
+So the way to these courses is the link, not a setting. I read the printed lines of the largest groups with a page.
+
+**2. Ready for #2769, by course: 29** (with 110 at Conestoga and 2 at Southern Institute of Technology from release 660: 141)
+| | Ready | Campus | Draft |
+|---|---:|---|---|
+| Durham College | 17 | Oshawa 16, Whitby 1 | names map **489** |
+| Massey | 7 | Wellington 3; Auckland and Manawatū 3; Auckland 1 | none possible yet |
+| Victoria, Wellington | 4 | "Wellington campuses" 3, Kelburn 1 | none possible yet |
+| Toi Ohomai | 1 | Rotorua Mokoia and Tauranga Windermere | none possible yet |
+
+- The patterns stand in `S2FC-R663-CAMPUS-SETTINGS.json`; I save them when the keys of #2769 exist. Courses: `S2FC-R663-CAMPUS.csv`, both in `coord-s1/2027-01-01/`. I imitated the reading of #2769 in a query; #2769 itself has not run.
+- Durham: the linked copies are mostly of November. 17 of the 18 pages have a newer copy; I had those read (job dc137ea4, page text only), and all 17 print the same town. "Accounting – Business" stays out: its page is not proved to be the course.
+- **Massey, a trap:** the same "Location" line stands under "Related study options" for other degrees. The pattern leaves those out (their line begins with a dash). Three courses print no location of their own and stay empty.
+
+**3. Delivery (#2767), Massey: drafts 490 and 491.** One course to fill: Postgraduate Diploma in Health Science, "Distance and online" (bb149759). Tested with the container's own check on the 59 linked copies: the 43 online courses read online. A line that also names a campus stays unknown, so the writer refuses it.
+
+**4. Read, and nothing for a setting:**
+- **Canterbury, 150 courses:** the linked pages print no campus for the course, only the site's menu. Recorded once.
+- **Otago:** the pages that print a location already have their campus; the other 55 print no such line (one names three campuses in a sentence).
+- **Simon Fraser (66), Calgary, Alberta, Northern British Columbia, UBC, Victoria (BC):** no campus line for the course on the pages of the open ones.
+- **Auckland University of Technology, Otago Polytechnic, most of Toi Ohomai and Auckland:** the open ones are online or distance.
+- **Awanuiārangi (36):** prints towns, but our list holds no campus of theirs.
+- Smaller groups are not read yet.
+
+**5. S2-Acceptance, seen on the way; I changed nothing:**
+- **UBC, Visual Arts BFA "UBCV"** (d1b74b4d) is live at the Okanagan campus. Its linked page is about Okanagan and is not proved to be the course; UBCV reads as Vancouver.
+- **Massey, five live delivery modes differ from the page,** which prints only "Distance and online": Bachelor of Science with Honours, Diploma in Facilities Management and Master of Health Science (live on campus and online), Master and Postgraduate Diploma in Specialist Teaching (live blended).
+- **One place, two records:** Durham has two for Oshawa and two for Whitby, Massey two for Manawatū, UBC two for each campus, Auckland three or more for City. Before the first campus run, please say which one counts. I took the one most Durham courses use, and at Massey the name exactly as printed.
+
+**6.** The year still reads 2028. The 11 readings still wait for the Platform Admin here.
+RESULT: release 663 §7 · 0 live · 3 drafts (489, 490, 491) · ready once #2767, #2769 and the settings are on: 29 campuses, 1 delivery mode · 4,432 courses need a link first · late: nothing of §7 · finished 03:55 AEDT. Signed: S2-FieldConfig
