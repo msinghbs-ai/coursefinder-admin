@@ -1361,3 +1361,9 @@ The six named Sunshine Coast and Southern Cross courses are active and open to i
 STARTED 1 Jan 2027, 02:37 AEDT · restart · LANES § Live checked first. #2761 is live. Monash remains claimed; Western Sydney and RMIT remain with the later S2 owner.
 
 VERIFIED · [Monash live link checks after #2761](../../universities/543b87b8-monash.md). Three wrong-code copies still refuse and re-find found no proved page; three own-code controls still pass identity and wait for open link reviews. §4 0 → 0; §4b 0; gain 0; new reader pages 0; credits 0. Release 662's 2028 default still holds fees and starts. Monash 475 and 102716D, Sunshine Coast v35 and Southern Cross v27 still await their named decisions. No change to the 52 retained Western Sydney pairs.
+
+STARTED 1 Jan 2027, 03:37 AEDT · restart · LANES § Live checked first. Monash remains claimed. Release 656 keeps Western Sydney and RMIT with S2-FieldConfig. Western Sydney's 52 evidence pairs remain on record.
+
+CHECKPOINT · The governed identity route matched Monash 120970G, 121144M and 121159D to their exact CRICOS codes on build `7f3a3edb9bc5`. All three official links remain blank with unassigned Layer 4 reviews for competing stored pages (`fbb49a77`, `7c0ca18a`, `dcaa2df2`). The earlier wrong-code set remains held under the findings recorded at 02:37.
+
+§4 held checks 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0. Release 662 still reports 2028 (offset 1). Monash draft 475 is inactive and the exact 102716D fee stays active. Sunshine Coast v35 and Southern Cross v27 are awaiting independent acceptance and the COORD switch. Active intake versions are v31 and v23. Recheck those gates and resume the named scopes when cleared. Verify the five 2027 dates in both feeds after the reporting-year correction.
