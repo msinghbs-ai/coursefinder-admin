@@ -7653,3 +7653,17 @@ RESTART LINE: R627 James Cook + five fee-year providers | 113866K international 
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 15:23:29 AEDT · restart · verify current field decisions and continue the university fee-year checks
+
+### 31 Dec 2026, 15:36:15 AEDT · RESULT · R637 James Cook v26 and R634 source update
+
+31 Dec 2026, 15:36:15 AEDT · R637 · James Cook v26: resubmitted the 41 case copies using the saved mapping directly. Manifest 4a8ba47c records mapping version 26 and SHA f48a9d5290a04a44817abe92110037478e590295f86c33357f006a12295c76e9. Reused 41 same-input current-build outputs on 7f3a3edb9bc5, 0 failures. 7/7 fee and 18/18 intake native verdicts passed. COORD-S1/S1-Acceptance to qualify that exact job and switch if accepted. 121754G remains gated for start; its fee remains held.
+
+31 Dec 2026, 15:28:26 AEDT · R627 · James Cook 113866K: S1-UniAdmit receipt 496803 wrote international prior-qualification row e14760ef from signed reading 45eb953b / bound f9e96fe9 at 15:24 AEDT. Exact entry text matches on Website v3 and Zoho v3 for IN. Domestic row 8b000909 remains separate. The course has a 2027 fee and no dated 2027 start, so this write has zero effect on the on-sale or complete totals. No replay.
+
+31 Dec 2026, 15:32:36 AEDT · R634 · Excelsia fees: own-host original PDF ce168cb2 (SHA 17c63a7f648500c99a027632f9c573aa58fdadcecbe6781210a029debbf5a61f) captured in 5de10def; signed page-text job e9221d9d on 7f3a3edb9bc5 confirms 2027 and the international column. BU51 / 091315E A$44,000 whole course is registered held (02664k_2027_56f383e61255; own-code row, International Tuition Fee header). BU52A A$25,200 excluded from the held registration: the signed master list says BU52 for 096445K. Both own pages corroborate their amounts; the manual catalogue preview resolves both CRICOS to insert, but proves neither document join. Both courses remain unpublished. Zero fee admissions. One capture credit, 38,098 left at close.
+
+31 Dec 2026, 15:36:15 AEDT · R634 · ACAP 2027 fees: a71603f4 stored first-party flipbook wrapper 915cf445; signed reader 1ac3972b on 7f3a3edb9bc5 returned 35 characters, edition title only. Browser Download → Attached Files names ACAP-263108-1307-2027FeeSchedule-12-26-AWWeb.pdf. Governed storage of the attachment bytes is still due; no schedule row can be proved from the wrapper. One capture credit and 38,097 left at close. No fee write.
+
+Both AU53 audits ran: 33 exceptions and 53 coverage rows. Capture spend: two Firecrawl credits, both windows closed.
+
+Signed: S3-FieldConfig
