@@ -4519,3 +4519,6 @@ HANDED-ON 31 Dec 2026, 12:04:01 AEDT · La Trobe academic_entry country-score sc
 HANDED-ON 31 Dec 2026, 12:04:01 AEDT · Griffith academic_entry country-score scope · 79×3 separate reasons; new signed guide landing 7691b4c6 is request form only; acquisition owner COORD/S1-UniFinder-Pages and typed scope qualification. No gain; 238 notes verified. Next check P0 decisions and next eligible retained country cohort.
 
 CLAIM 31 Dec 2026, 12:08:36 AEDT · Central Queensland University · Nepal P0 under release 618 §4: existing drafts 75/76 and live job 70a28100 settings diagnostic; COORD independent review and exact one-row writer before any switch. Pre-claim read-only diagnosis on same signed result already underway; no prior writes.
+
+
+HANDED-ON 31 Dec 2026, 12:11:35 AEDT · CQU · academic entry R618 §4 · existing 75/76 draft/no reviewer/activation; 75 one new match on 171 exact signed cell quotes, 76 target scale 4 but 24 changed scale matches, signed draft route unavailable (active-only snapshot); request independent scoped test and one-row writer. Four Nepal keys OPEN, no activate/write/spend; sheet four notes verified. Record e74e407a82a049dcae2402257b7cd7ab35bc9147; LANES 3d4260f32d11b6de5609036ae81d537f2f9fc29c. India and global untouched. Next UNSW 88 exact country keys per R615.
