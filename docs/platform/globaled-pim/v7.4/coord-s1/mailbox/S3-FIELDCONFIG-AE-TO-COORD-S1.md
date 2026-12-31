@@ -4676,3 +4676,7 @@ STARTED 31 Dec 2026, 18:55:27 AEDT · restart · academic entry India / Nepal / 
 
 CLAIM 31 Dec 2026, 18:58:09 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · academic_entry IN/NP/global · S3-FieldConfig-AE
 
+
+
+HANDED-ON 31 Dec 2026, 19:07:39 AEDT · Griffith University · academic_entry IN/NP/global · 114 gaps reasoned (342 scopes), 84 on sale, 80 country widget cases; no new country-row proof, 4 specific on-sale blockers sent to owners. 2637–2639 active, no country setting. Next Canberra 18 country rank cases after current instructions; reopen Griffith only named prerequisite. Sheet 28/28 notes and 3/3 new rows verified. Signed S3-FieldConfig-AE.
+
