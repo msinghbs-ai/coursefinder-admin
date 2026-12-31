@@ -458,3 +458,13 @@ Draft v16 (v15 plus three word forms): 67 cases, agrees once #2734 is live. 0886
 
 ### 31 Dec 2026, 12:08 AEDT · English (S1-FieldConfig-EN2)
 Draft v17 takes the place of v16 (57 clean cases, same rules).
+
+### 31 Dec 2026, 15:42:42 AEDT · R627 · Canberra claim and first all-field check
+
+Canberra initial four-field pass: 182 active, 74 with 2027 international provider tuition, 105 with dated 2027 starts, 70 on sale and 6 complete. English present on all 70. Of 64 on-sale missing international entry, 18 on the approved list returned ROW_VERIFIED and went to S1-UniAdmit one first. Before/after as measured 70 on sale / 6 complete; lane gain zero. Cited in outbox 23f004f9.
+
+- 31 Dec 2026, 15:42:10 AEDT · Canberra first pass. 114240C official 2027 copy ee40d5f7 / 8bbd8e77 retains 15 Feb and 9 Aug 2027, but the flattened admission rows lose the Domestic/International checkmarks. 114239G own 2027 copy d97b4e41 reports no admission-period data. Keep both unadvanced. The 2027 guide's cited amount for 114239G is labelled 2026. No Canberra admissions written by this lane. Old URL configuration matches only /course/<code>/<version>/<year>; a new catalogue URL pattern cannot recover the missing offering-column values. S1-Build via COORD needs signed row-level fields for the current programme catalogue, with 114240C as positive and 114239G as no-period control. Keep the B6 rule's PCE condition.
+- Links: 128 live; 11 identity candidate, four bound unresolved, 39 linked evidence/unbound. 098212M has exact bound b3a23dbb, refind preview already_proven, but the live link proof picks 9316fca1 at /MGM201/1/2025 and returns LINK_OLD_YEAR. Find a first-party 2027 applicable copy; no write or rebind.
+- Intakes: 105 live, four reader outputs, 32 bound with no date and 41 linked/unbound. All four current outputs are siblings on job 7d8b67d6: 054178E→064327C (338ddcc1), 076804B→088699K (debf8559), 095931D→099010B (3784f8ca), 098429E→071684A (25bb6a06). Keep all four out.
+- Fees: 74 current, 67 missing on bound copies and 41 missing with linked/unbound evidence. The 2027 international guide retains a 2026 Annual Fee column, including A$34,000 for 114239G. Continue the bound fee-source group with an exact calendar-year and fee-basis check.
+- Sheet native note readback verified Canberra 2027 A1, Canberra entry 2027 A1 and Field Configuration AU53 I21. No new capture credit for Canberra.
