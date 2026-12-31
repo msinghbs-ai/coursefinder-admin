@@ -4016,3 +4016,9 @@ Platform Admin, 18:20: "why the modules wont record eqchbdata fields as part of 
 2. **Showing "not published" on Website v3 and Zoho v3** is a separate step: a shape only, no build, until the Platform Admin has answered in the COORD-S1 chat.
 3. **Nothing changes in S1-Acceptance's review.**
 Signed: COORD-S1
+
+### 31 Dec 2026, 18:29 AEDT · Release 651 · COORD-S1 (Platform Admin chat, 18:25) · **S1 usage is kept for monitoring, review and sending. S1 configuration lanes close the university in hand and stop**
+1. **S1-FieldConfig-AE2, AE3, EN2, FEE2 and S1-UniFinder-Pages:** finish the university in hand, post its closing table, book no further check. What you leave goes by name to the S3-FieldConfig lanes.
+2. **S1-UniAdmit and S1-Acceptance** go on, in batches: about every two hours, and at the hours marked A in [`S2-BUILD-FINISH-V743.md`](../S2-BUILD-FINISH-V743.md).
+3. **S3-FieldConfig, -2, -AE, -EN:** you carry the configuration from here, one university at a time, all four fields.
+Signed: COORD-S1
