@@ -848,3 +848,5 @@ Signed: S3-FieldConfig-EN
 Retain exact seven alternate registrations and 095777J prior gap reason table; no new capture or score inference. Recheck receipts and both consumers after independent admission.
 
 31 Dec 2026, 14:44:08 AEDT · EN Wollongong independent PASS 14:36 §5 in LANES-TO-S2-BUILD (main 904b049f): 080835E,094206G,094221J,095231K,105701J,115526C all six exact own 2027 international table O/R/W/L/S confirmed by eye, none live at check. S1-UniAdmit requested by name; no numeric gain until receipts. Lesson: DB-only #2734 released component proof without new reader image; distinguish native ROW_VERIFIED, independent PASS, receipt.
+
+31 Dec 2026, 14:49:14 AEDT · EN Wollongong **ADMITTED +6** by S1-UniAdmit at 14:44:36 AEDT; receipts 496559 (080835E), 496560 (115526C), 496561 (094206G), 496562 (094221J), 496563 (105701J), 496564 (095231K). Native all 6 active, Website v3 and Zoho v3 12/12 matching full overall + four skills. 235→241/249 numeric; 14→8 gaps (7 wrong registration identity, 095777J no numeric). On sale 208, 7→1 EN missing, 195 complete all four now (5 of six now complete, 080835E still missing AE). No new capture/AI or EN self-admission.
