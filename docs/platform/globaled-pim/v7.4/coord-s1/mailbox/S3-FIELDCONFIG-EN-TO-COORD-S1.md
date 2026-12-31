@@ -5628,3 +5628,5 @@ CLOSED WITH RECORDED BLOCKERS · 31 Dec 2026, 14:34:30 AEDT · Wollongong Englis
 CLAIM 31 Dec 2026, 14:34:43 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English only · S3-FieldConfig-EN. Reopen changed #2734 DB proof; v18 EN2 owner; no duplicate draft, no self qualification.
 
 CLOSED · 31 Dec 2026, 14:35:33 AEDT · QUT English · #2734 live but no changed native proof, 22/22 previous exact gates matched, 3 on-sale gaps all unqualified; v18 EN2 draft #2742 gate. Gain 0. Record cd07b2142b4ac614f36c21b395d25f23b429a828, lesson c7e5c290c9e3ab62205c3dea8d892266549a7d08; sheet L12/H13 readback {"target":2,"metadata":2,"neighbours":13}. No job/capture/AI/activation/write. Next Tasmania post-live proof.
+
+CLAIM 31 Dec 2026, 14:35:51 AEDT · University of Tasmania · 719403bc-6957-4d21-af69-2b3b102df578 · English only · S3-FieldConfig-EN. Post #2734 proof delta for prior v27/28 cases, two on-sale gaps.
