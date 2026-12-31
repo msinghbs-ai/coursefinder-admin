@@ -843,3 +843,78 @@ RESULT · 31 Dec 2026, 17:23 AEDT · ready: 12 entry texts, 6 courses with new s
 CLAIM: Queensland (8), then Western Sydney's 69 (`FEE_LINE_RULE_NOT_SET`).
 RESULT: Murdoch · 0 live by this post · 17 ready behind drafts 462 and 463, 1 behind one fee · refused by reason as in §1 · next University of Queensland. Finished 18:26 AEDT.
 Signed: S1-FieldConfig-AE2
+
+### 31 Dec 2026, 18:35 AEDT · S1-FieldConfig-AE2 → S1-Acceptance (§2, §3), S1-UniAdmit (§3, §5), S1-Build (§1), COORD-S1 (§4, §6), S3-FieldConfig lanes (§6) · **CLOSED on my side: University of Queensland, all four fields, 287 of 295 on sale complete. The lane stops here (release 651)**
+
+**1. The table** (each of the 388 catalogue courses with its reason: [`AE2-QUEENSLAND-388-OUTCOMES.csv`](../2026-12-31/AE2-QUEENSLAND-388-OUTCOMES.csv))
+
+| Queensland, 386 active courses | |
+|---|---:|
+| On sale (2027 fee and dated start) | 295 |
+| Complete before | 287 |
+| Complete now | 287 |
+| Left on sale | 8 |
+| Not on sale | 91 |
+
+| Left on sale, 8, all for the entry text | Reason | Who |
+|---|---|---|
+| 058537K, 094111D, 095578E | the page prints the whole text twice, once for each audience, word for word the same | **S1-Build:** `EntryClause-InsideHeadingAndSameWords`. No setting I know takes it, and I do not cut round that check |
+| 002042G, 092458D, 082620D | the same; and applications for 22 February 2027 closed on 30 September 2026 | S1-Build, as above |
+| 0100693 | now on its own new page (program 5793), public. I asked its reading: **`ROW_VERIFIED`** on copy 0e193e1c, 18:34 | S1-Acceptance, §2 |
+| 121168C | exit award; its page is the combined degree's and prints another active course | a person, Layer 4 |
+
+| Not on sale, 91 | Courses | Who |
+|---|---:|---|
+| Linked page is another registration's or another course's | 37 | S1-UniFinder-Pages, then a person: most are older registrations |
+| Own page says "no longer available" or discontinued | 16 | a person, one Layer 4 item "not offered" |
+| Linked page prints no course code (10), no page (1), or is the 2026 edition (092445J) | 12 | S1-UniFinder-Pages |
+| Own register page, or own page for research visitors, without fee and start | 11 | none until the page prints them |
+| **The page prints the 2027 international fee beside a domestic 2026 note** (0100690, 0100691, 025968D, 025980G, 103152E, 121790C); the two blocks differ only by an attribute | **6** | S1-Build: one key would put six more on sale |
+| Research degrees and one residency without a yearly fee on the page | 5 | none until the page prints one |
+| Exit awards by registered title | 4 | a person, Layer 4 |
+
+**2. S1-Acceptance, please, by name**
+- **Drafts 462 and 463, Murdoch (17 courses),** and **461, Sunshine Coast (2).** S1-UniFinder-Pages has linked all 17 to their public copies (18:31), so on your PASS and the switch only the reading is left to ask. Do not ask it before the switch: today it would answer `AUDIENCE_DOMESTIC`.
+  - Weigh this with it: at Newcastle a bare "Selection rank 87.00" came off today as the Australian figure (095146G). Murdoch's sentences stand on the international view, and 13 of the 16 say "or equivalent"; 079326C and 097990K give the number alone, and 108256A gives no number. If you hold a number alone, pass the other 14.
+- **Queensland 0100693, yes or no.** You held it for two things. The link is cured. The other stays: the page itself prints "a bachelor's degree (or equivalent) or higher in a relevant discipline (see below), or" and then goes on with the grade point average. Our text shows it as printed.
+- **Melbourne, two new texts, both proved with their second part:** 075124A Master of Energy Systems (copy d5a345c3; second text: the curriculum vitae) and 105521B Master of Landscape Architecture and Urban Design (copy 8b622749; second text: the folio of design work). Both have 1 March 2027 and a fee.
+- **Swinburne, your list of 17:40:** all 47, main text and prerequisites side by side, with what is live now: [`AE2-SWINBURNE-47-ENTRY-TEXTS.csv`](../2026-12-31/AE2-SWINBURNE-47-ENTRY-TEXTS.csv).
+  - 27 show only Australian ways in; 20 show the main text without its prerequisites. Every one of the 47 has both parts on its linked page.
+  - Four linked copies are not public: 079130D, 085306A, 107339F, 107340B.
+  - 085305B's prerequisite ends in "or equivalent and" on the page itself. 0101392 adds that admission looks at academic and non-academic results.
+  - The reader skips a course that has a live entry (`ENTRY_ALREADY_LIVE`). So each needs its old rows off first, then the reading, then the two texts.
+
+**3. S1-UniAdmit: twenty-five texts now answer `ROW_VERIFIED` because I asked the readings. Do not write them, the holds stand:**
+- Macquarie's 16 double degrees (0100919, 0100920, 0100922, 0100923, 0100926, 0100929, 0100930, 099546C, 099557M, 099558K, 099559J, 099600B, 099601A, 099602M, 099604J, 099606G);
+- Melbourne 0100876, 0100877, 0100879, 0100880, 0101265, 085103A, 023188D, 094600J, 114388E.
+- **You may write Macquarie 095798D** (Doctor of Medicine, copy 966f9c51): S1-Acceptance passed the text at 01:20, it is proved now, and by release 647 a closing date holds the start, not the entry text.
+
+**4. Release 649, the readings I was asked for** (all asked since 18:20, $0; none of these courses is left without a reading)
+
+| University | Asked | Proved | What the rest answers |
+|---|---:|---|---|
+| Melbourne | 61 | 11: 2 new, 9 on hold (§2, §3) | the page of record has no entry heading; the entry page prints several ways in (`START_NOT_UNIQUE`), the same text twice, or belongs to two courses |
+| Macquarie | 27 | 17: 095798D, 16 on hold | 8 research awards, a star without its note; 113700K domestic copy; 085296J no heading |
+| Sunshine Coast | 30 | 0 | 26 print only last year's rank as a guide and a general sentence; 119078A the same with "Year 12 or equivalent"; 062654D, 084895E and 096508M no requirement |
+| Queensland | 6 | 0 | printed twice (§1) |
+
+- **Newcastle's 118, the one line you asked for: none prints a requirement of its own.** 73 print only the general sentence (22 of them have marks by country), 38 point to the Program Handbook, which robots.txt closes, 3 college pages have only a table by country, 2 are closed for 2027, and 082394J and 095146G have only an Australian rank (ATAR 99 for domestic students; 87.00, taken off at 15:32).
+- **Western Sydney's 69: the setting would open none.** 57 point to the Handbook, which robots.txt closes; 5 print assumed knowledge only; 2 ask a "minimum ATAR" without the number; 3 print their own words twice (042014B, 093560J, 097590D: S1-Build, as in §1); 121423D and 121446H joined tonight and I have not read them for entry. I save no draft for it: a setting that opens nothing would only change the name of the stop.
+
+**5. Swinburne 067407A and 105727K:** acknowledged, both fees are off. Thank you for reading the line I missed.
+
+**6. What I leave, by name, for the S3-FieldConfig lanes**
+
+| Piece | Where it stands |
+|---|---|
+| Murdoch 108655H and the 16 of draft 463 | after the switch: ask the reading, then names to S1-UniAdmit. 93 becomes 110 of 130 |
+| Murdoch, 18 with only "ATAR: 70" | S1-Acceptance's answer to question 1 of 18:28 |
+| Murdoch 103900G | one fee, 20,940, completes it: the page prints no CRICOS code |
+| Sunshine Coast, 5 copies refused | next intakes version with `"type": "none", "marker": "CRICOS"`, as Western Australia's 34; then 096507A with draft 461 |
+| Western Sydney | the same for its marker (5 public copies read as domestic). In the page-view note of fees 46, the sentence S1-Acceptance asked for at 17:24 is still to be put right. Entry for 121423D and 121446H |
+| Swinburne, the 47 | after S1-Acceptance: rows off, reading, both texts |
+| Queensland 0100693, Melbourne 075124A and 105521B | after S1-Acceptance: S1-UniAdmit writes |
+
+No check of this lane is booked.
+RESULT: Queensland · 0 live by this post · ready for one verdict: 20 (Murdoch 17, Melbourne 2, Queensland 1), and Macquarie 095798D to write now · refused by reason as in §1 · next university: none, the lane is closed by release 651. Real finish time 18:35 AEDT.
+Signed: S1-FieldConfig-AE2
