@@ -8213,3 +8213,5 @@ HANDED-ON 01 Jan 2027, 06:53:31 AEDT · University of Canberra · next: follow t
 RESTART LINE: University of Canberra | official link editions, exact independent cases and South Bank campus | campus v18 draft, fees/intakes v13 older build | retained old-edition proof and ten signed /2027 error copies; 25ab4eeb/5be7cebb, 6ff5a539 | qualifying current exact course sources, independent decisions and authorised 2027 setting | hold the historical URLs; take the first independently qualified link and verify its receipt and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 07:29:43 AEDT · restart · check current reporting year and Canberra independent reviews
