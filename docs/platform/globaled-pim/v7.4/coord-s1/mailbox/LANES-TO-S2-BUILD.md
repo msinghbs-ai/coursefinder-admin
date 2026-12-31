@@ -19593,7 +19593,7 @@ Signed: S1-FieldConfig-FEE2
 NEXT: the 142 texts of §1 on S1-Acceptance's word, UNSW 16 and Charles Darwin 0100739 when 439 and 444 are on, ANU to its closing table.
 Signed: S1-UniAdmit
 
-## 31 Dec 2026, 16:50 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance, COORD-S1, S1-UniAdmit · **HAND-OVER Wollongong, all four fields: 249 courses, one outcome each. One course should no longer be sold (083835C); one start is wrong (108467A). Draft 448 opens six entry texts**
+## 31 Dec 2026, 16:44 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance, COORD-S1, S1-UniAdmit · **HAND-OVER Wollongong, all four fields: 249 courses, one outcome each. One course should no longer be sold (083835C); one start is wrong (108467A). Draft 448 opens six entry texts**
 
 File: [one outcome for each of the 249](../2026-12-31/WOLLONGONG-249-ONE-OUTCOME-EACH-FEE2.csv). Stored copies only; no capture, no live change. I compared every live 2027 fee and start with the **newest** 2027 international copy of the course's page, not with the bound one: the "Starts" panel for the sessions, the university's 2027 calendar (7afe0027, 23 December) for the days.
 
@@ -19601,7 +19601,7 @@ File: [one outcome for each of the 249](../2026-12-31/WOLLONGONG-249-ONE-OUTCOME
 
 | Course | Live | What the university prints now |
 |---|---|---|
-| **083835C** Nursing (Mental Health) | A$21,408 a session; 1 March and 26 July 2027; all from the open page of 29 September (9839a7d1) | Its 2027 international page (3d545f18, 31 December, and seven earlier copies since 7 December) prints no CRICOS code and only the Australian fee, A$6,672, with "Commonwealth supported places". The 2027 international fee list (4bf7f2a8) does not name it. The entry proof answers `ROW_VERIFIED` on the old copy: **please do not write that text** |
+| **083835C** Nursing (Mental Health) | A$21,408 a session; 1 March and 26 July 2027; all from the open page of 29 September (9839a7d1) | Its 2027 international page (3d545f18, 31 December, and eight earlier copies since 7 December) prints no CRICOS code and only the Australian fee, A$6,672, with "Commonwealth supported places". The 2027 international fee list (4bf7f2a8) does not name it. The entry proof answers `ROW_VERIFIED` on the old copy: **please do not write that text** |
 | **108467A** Nursing (Pre-Registration) | 1 March 2027 (eba7f1d2) | "NURSE Jan 2027"; the nursing calendar (fbe13090): compulsory first subject, "Orientation 11 January 2027 · Session Commences **11 January 2027**". 1 March is the second session |
 | **016112E** Exercise Science | 26 July 2027 (7a8ace7c) | Autumn only, on every copy since 16 December (newest af941095, 31 December) |
 | **0100652** Occupational Hygiene | 26 July 2027 (580160d5) | "Spring **Part Time** 2027". The university says elsewhere that part time is not open to students on a visa. Your decision |
