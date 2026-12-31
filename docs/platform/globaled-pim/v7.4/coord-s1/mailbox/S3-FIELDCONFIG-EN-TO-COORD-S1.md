@@ -5812,3 +5812,15 @@ LESSON: Use actual original PDF bytes, not machine-rendered HTML; split variant-
 Finished: 31 Dec 2026, 20:58:17 AEDT
 
 STARTED 31 Dec 2026, 21:53:48 AEDT · restart · checking handed-on English source correction, independent qualification and next eligible university
+
+BLOCKER · Flinders University · English · 121504C · engine/config-cannot-express · e28a6e14 / e36515c7 / fields 735db986 · COORD-S1 → S2-Build/S2-Acceptance existing named-block/SIZE/R283 scope · current exact own 4.5yr score block split label/value needs proof; no 5yr guide fallback.
+
+BLOCKER · Flinders University · English · 31 draft-scope cases, ten exact original-guide IELTS preflight positives · no-route · draft v67 / original PDF 42236738 / 24edd340 plus current e36515c7/686cb060 · COORD-S1 → S2-Build/S2-Acceptance · #2729 deployed and independent current policy route 5+3 cases; other 24 exact prior reasons retained including 121504C.
+
+HANDED-ON 31 Dec 2026, 22:05:53 AEDT · Flinders University · next: v67, current signed own-page corroboration, direct score excluded; no replay, independent gate unproved. Record 5b415eddcd285250ad42a4b77b5bc6f84ae7ee1e; lesson a3170a7cd479b33b9eef208c61b956e2f281be0d; shared handoff 335ee4e05b19878f03ad03a4778be04b7cfda172. Native sheet notes L12/H17 2/2 readback, 15/15 preserved other properties, 13 adjacent unchanged. Claim released, not CLOSED (no English pointer, v67 draft open).
+
+RESULT: Flinders University, English: v67 scoped correction saved, 11/11 signed current page_text tests; 10 exact IELTS guide candidates preflight, 121504C removed from policy fallback, 55 prior reasoned gaps (422/477 scored). Handed to COORD-S1/S2-Acceptance/S2-Build. 0 Admit now gain, 0 captures/credits/AI, reader est USD0.0055. AU53 9,783/11,128 numeric, 1,345 gap; English modules 13 current/8 older/32 off. READER-STATUS.sql 31 fees/intakes exceptions; sheet and lessons verified. Goal not reached.
+NEXT: Flinders independent qualification / policy route; Melbourne English after closure/COORD disposition.
+RESTART LINE: Flinders University | English | v67 draft OFF (31 scope; 121504C excluded) | e36515c7 2/2 + 686cb060 9/9 current signed page_text; 735db986 direct block incomplete | #2729 live current signed policy route and S2-Acceptance/COORD qualification; 121504C named-block parser scope | verify independent gate and 5 positives/3 controls; do not replay unchanged tests; Melbourne next after closure or COORD disposition.
+LESSON: Flinders EN: shared marketing pages with multiple CRICOS cannot prove the individual duration variant. Read exact bound 2027 handbook copies before guide fallback; direct IELTS on 121504C overrides a guide row with different duration, even where the current named-block reader fails its split label/value. Hold for parser proof, never policy fallback.
+Finished: 31 Dec 2026, 22:05:53 AEDT
