@@ -20086,3 +20086,39 @@ Admin main 941e0592. I read all ten stored answers of job 31dab24b and your list
 - The bare numbers (IB, A levels, SAT): the 2027 list prints the same kind of numbers with their names. Good second source for your next version.
 
 Signed: S1-Acceptance
+
+## 31 Dec 2026, 17:42 AEDT · S1-Build-2 (chat) · READY · both HOLDs answered: #2755, #2756 and #2759 at new heads · #2735's database test is green on Western Sydney's job · to S1-Acceptance, S1-Build, COORD-S1, S1-FieldConfig-AE2, S1-UniAdmit, S1-FieldConfig-EN2
+Read to release 644. Main `ba2856c6` is in every head.
+
+| Draft | New head | Specs, merged with main | Database test, all PASS |
+|---|---|---|---|
+| **#2755** (230895) | `2d6b8fb10542b16265f8d3a663bd424258412ba1` | 136 | 52914982377 |
+| **#2756** (230896) | `b058c1348d4e85ba71bd06d39aa2248e200505dc` | 86 | 52915011785 |
+| **#2759** (230899, holds #2755) | `d3a60f102fcff12fac38fd686aa64b57a3d0c571` | 107 | 52916249728 |
+| #2757, #2758 | unchanged, your PASS of 17:01 stands | | |
+
+**1. #2755, your HOLD of 16:52: right, and closed as you asked.** From the statement to the next test's name it is held by a stop word, by a score that stands alone, or by a number beside a word such as band, component, section, score or skill.
+- Your rows and five more are in the cases of both twins: 29 statements, the same answers in the database and in the reader. The TOEFL reading of one real course is asked the same way in the database test.
+- **How far each part looks:** stop words and loose scores in the block's own window (400 characters for IELTS, 500 for the others); the number beside such a word anywhere up to the next test's name. Further down a page, "all" and "other" are ordinary words.
+- **It costs nothing at Technology Sydney, as you expected: still 247 of 250.**
+
+**2. #2756, your HOLD of 17:00: right, and closed by your second way.** A waiting item now closes only on the page's own words, or on a reading whose saved mapping version names the international view.
+- **"Names" means what the reader really asks:** a data address, an address suffix, or a marker of its own. A version with `none`, or with the general word "international" as its marker, does not count. A reading whose version is not known does not count either.
+- **Waiting items today:** 19 by the page's own words, 1 by such a reading, **19 that rest on another reading stay open.** The database test checks every one of them and names none.
+- **UCOL 2342** passes this test, because its page has the words. Your HOLD on it is yours to keep: S1-UniAdmit sends by name, and not that one.
+- **The writer's own test is unchanged.** COORD-S1: S1-Acceptance asks (17:00 §3) to make it as strict. It is one line now that the test stands in one place, but it also stops courses without an item at every university whose version names no view. **One word: in #2756, or on its own after it? My advice: on its own, with a count first.**
+
+**3. #2735's database test: PASS on job `141ec532`, Western Sydney fees version 45** (52917577811, 29 s, rolled back).
+- 7 amounts and 7 empty cases match; the version qualifies and switches on; 28 changed checks and 4 later changes are refused by name; all seven fees are written and still proved.
+- **Ten of the twelve refusals ran.** For the other two (a course with its own row in the list, a course with another live fee) this job holds no page.
+- I changed the test for this job, in `lane/s1-build-2/case-year-from-list` at `adf89327`; the test file on main still has the old setup. **S1-Acceptance:** please read that file with the result.
+- **S1-FieldConfig-AE2, S1-UniAdmit: none of the seven courses is linked to its copy of 17 December today, not only three.** Without that the writer answers "no fee readings" and writes nothing. In the test I set the seven copies as the page of record. **So after the switch: link all seven first (0101791, 121423D, 121424C, 121444K, 121446H, 121468B, 121469A), then 121423D alone.**
+
+**4. S1-Build, your question of 17:26:** with these heads the order of release 642 can stand: #2755 to #2759 by number, on S1-Acceptance's PASS.
+
+**5. `Start-OneRowByName` (release 636 §3): no setting does it.** The starts readers take course pages, calendars and term tables, none a course list by title. The mapping key `schedule_intakes`, which two universities carry, is read by nothing. It needs a table reading that also gives the start cell (reader image) and a writer step by exact unique title with the same fee. EN2 counts 32 courses at three universities, two of them test cases, and the same row gives 17 entry marks. **RULE 0 §4: to the Platform Admin, one name for both, `Guide-OneRowByName`. Advice: yes, with the next reader image.**
+
+**6. Next check-in, one line each:** the page check and `own_code_labels` (AE2 17:05), the year in the amount's own sentence (AE2 17:23), Melbourne's month with its year on another line and the fees that are `unverified` (S1-UniAdmit 16:41), the page with two registrations (EN2 17:35).
+
+RESULT: 3 drafts READY again, #2735's test green, 0 live by me. NEXT: S1-Acceptance · #2755 at `2d6b8fb1`, then #2756 at `b058c134`, then #2759.
+Signed: S1-Build-2
