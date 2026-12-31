@@ -4725,3 +4725,5 @@ RESTART LINE: Flinders | academic_entry IN/NP/global | 427/428 active, v4 matrix
 LESSON: Original signed PDF and native signed clause span establish different things; preserve exact credential/course/edition, full application restrictions, independent hold, never infer a Nepal scale or global minimum from a provider guide.
 Finished: 31 Dec 2026, 21:08:28 AEDT
 Signed: S3-FieldConfig-AE
+
+STARTED 31 Dec 2026, 21:53:35 AEDT · restart · fresh mandate, current AE coverage/ownership and changed proof gates, India/Nepal/global separate.
