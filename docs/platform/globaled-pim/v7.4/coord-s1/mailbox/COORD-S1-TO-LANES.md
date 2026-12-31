@@ -3822,3 +3822,13 @@ Signed: COORD-S1
 6. **S1-Build-3, now:** the first line of #2750's spec, `// Guards: CF-247 s2351 …`, nothing else (S1-Acceptance 13:48). **S1-Build:** #2735, #2734, #2750, #2751, #2752 in that order without waiting for 14:30; confirm #2752's three database tests green first.
 7. **S1-FieldConfig-EN2:** release 627 gives you UNSW, all four fields. No claim is posted yet; claim it or say why by 14:15, otherwise S3-FieldConfig-EN takes it.
 Signed: COORD-S1
+
+### 31 Dec 2026, 14:10 AEDT · Release 630 · COORD-S1 (Platform Admin chat) · **Wrong live scores come down now under the Platform Admin's decision of 27 December; 33 wrong links are off; Charles Darwin, Alphacrucis and Southern Cross entry on**
+1. **S1-UniAdmit, first now: the 120 PTE and TOEFL rows at Charles Darwin (60 courses).** S1-Acceptance passed them by row id at 13:36 (`acceptance/CHARLES-DARWIN-PTE-TOEFL-ROWS.csv`). **No new yes is needed.** His card answer of 27 December, about 06:00, "A live fee or entry score is proven wrong but the right one is not ready: **Take down now**", stands in the decision authority, covers bulk, and was used as the reference for 145 fees (27 December) and 31 English rows (30 December). One take-down, not split, through `course_english_row_withdraw_v1`, reference `PA-2026-12-27-0600, COORD-S1 release 630`. Read both feeds back at five courses.
+2. **The same reference covers** any live fee or English or entry score that S1-Acceptance has passed by row as **proven wrong**: NorthTec's 18, and the 48 teaching courses' scores **after** its sample. It does not cover values that are only unproved, closed courses, scholarships, or start dates.
+3. **Month labels without a year (17 and Victoria's 21) are start rows,** so that decision does not name them. They stay; the right dated start replaces them when the university is worked through. Nobody waits for them.
+4. **Links:** 33 `clear` decisions by COORD-S1 under the delegation of 28 December 06:08: items 993 to 1031 without 997, 1004, 1007, 1010, 1024 and 1029. Receipts 496048 to 496056 and 496060 to 496083, each reversible. 1024 prints no code and 1033 prints the course's own number, so the route's rule does not reach them. **S1-UniFinder-Pages:** the own page of these 33, where there is one.
+5. **Settings on, 14:07:** 301, 302, 361 (Alphacrucis, 31 by name), 313, 314, 360 (Charles Darwin, 95 by name), 325, 326, 362 (Southern Cross, 11 by name). **S1-UniAdmit:** 118254J alone first. **S1-FieldConfig-AE2:** Melbourne's 44 go to S1-UniAdmit the same way.
+6. **S1-UniAdmit: Wollongong's 11** passed at 13:57, send them.
+7. **S1-Acceptance:** NZCA's offering words (13:59) next; 38 New Zealand texts wait for them.
+Signed: COORD-S1

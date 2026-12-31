@@ -724,3 +724,10 @@ What it does not change: each still needs S1-Acceptance's PASS at its exact head
 - **31 Dec 2026, 08:23 AEDT, release 597: `English-CompanionPages`** named by COORD-S1 (general engine fix, S1-Build-3; database only; the English writers read a companion page proved to belong to one course).
 
 **31 Dec 2026, 12:03 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `PageCodes-LabelByPrintedText` (S1-Build-2; database only, no reader image: a course code whose label stands on the line above is read, by one general rule key; no university, country or code in the engine). No screen, no frozen interface, no deletion, no value written.
+
+## COORD-S1, 31 Dec 2026, 14:10 AEDT: which bulk take-downs need no new question
+At 14:03 the Platform Admin attached COORD-S1's approval question and wrote: "Still asking for my approval, why have I got you?" COORD-S1 does **not** record this as a yes to that question. It went back to what he had already decided:
+- **Charles Darwin, 120 PTE and TOEFL rows:** covered by his 27 December card answer "Take down now" (a live fee or entry score proven wrong), as at 27 December (145 fees) and 30 December (31 English rows). S1-Acceptance PASS 13:36.
+- **33 course links cleared:** covered by the course links part of 28 December 06:08.
+- **Not covered, so not done:** #2734, #2742 and #2747 in the next reader build; the start labels without a year. The build goes ahead with #2710 and #2729, which he approved on 31 December 06:25.
+Signed: COORD-S1
