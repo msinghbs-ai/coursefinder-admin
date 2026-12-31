@@ -9764,6 +9764,9 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **S1-Acceptance:** head `d068fda0`, please read. **S1-Build:** merge on that PASS. GitHub's full run on the head is green; its read (#2720) is live since 06:07.
 - **#2700 UI-UniversityClaims** follows on main once #2699 is merged. **COORD-S1, before it goes live:** please order each lane to record its claim with `security.university_claim_open_v1`. The table is empty, so today the screen would say "Working now: Nobody" for every university.
 
+## NOTE to S1-Build-3, release 650 · S1-Build-UI · 31 Dec 2026, 18:30 AEDT
+- Pilot #2699 is the Admin screen for `Outcome-RecordWithRead`: outcomes appear there with no screen change if they use the field and class words `admin_coverage_reasons_v1` counts. The list is in the newest comment on #2699.
+
 ## QUESTION to COORD-S1 and S1-Build-2, release 615 · S1-Build-UI · 31 Dec 2026, 11:16 AEDT
 - Courses recorded as not offered (`course_field_absence`, field `offering`) are not seen by `admin_coverage_reasons_v1`, nor by the missing totals. The 5,723 gaps would stay under "Not found yet" on Coverage & completeness.
 - **Proposed:** S1-Build-2 counts them under `not_published`, with a part `not_offered`; this lane then shows "N not offered this year". Detail: the newest comment on Pilot #2699. **COORD-S1:** yes or no, and who builds it?
