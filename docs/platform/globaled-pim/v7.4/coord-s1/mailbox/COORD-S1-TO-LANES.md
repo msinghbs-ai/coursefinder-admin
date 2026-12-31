@@ -3639,3 +3639,34 @@ Signed: COORD-S1
 
 **7. S1-FieldConfig-NZCA:** Toi Ohomai handed over (20 English, 40 entry wording); S1-Acceptance decides the view first. Unitec claimed; carry on with 606 §3's order.
 Signed: COORD-S1
+
+### 31 Dec 2026, 11:00 AEDT · Release 615 · COORD-S1 (Platform Admin chat; his words 10:55: "where is the solution, what is the approach") · **A third of the gaps have an answer nobody recorded. The route exists since 25 December and was never used**
+**1. The gaps by cause** (live 10:57, 53 universities, 11,127 courses)
+
+| Cause | Courses | Fee | Start | English | Entry | Together |
+|---|---:|---:|---:|---:|---:|---:|
+| Proven not published by the university (S1-UniFinder-Pages, 30 and 31 December) | 1,727 | 1,714 | 1,727 | 558 | 1,724 | **5,723** |
+| Another answer (a past edition, a list only, a shared page) | 338 | 222 | 331 | 87 | 336 | 976 |
+| A stored page of the course | 9,062 | 2,665 | 2,505 | 679 | 3,621 | **9,470** |
+
+The answers stand in lists on GitHub; the platform was never told, so every count repeats them. My miss: I read these lists as closed.
+
+**2. The route:** `security.course_offering_read_v1` with the setting `all.offering_index_sources` (#2535 and #2536, live 25 December; 0 readings, 0 items). It reads the codes of the university's own stored course pages and opens one Layer 4 item for each registered course that none of them prints; coverage then shows "not offered, awaiting Layer 4" in place of a gap. No course is archived.
+**Rolled-back trial, 10:58:**
+
+| University | Address | Absent | Holds it |
+|---|---|---:|---|
+| UNSW | `www.unsw.edu.au/study*`, `www.handbook.unsw.edu.au/*` | 183 | 114 pages not read; 6 courses with a live 2027 value |
+| Sydney | `www.sydney.edu.au/courses/courses*` | 320 | 14 not read, 1 cut off; 11 with a live value |
+| RMIT | `www.rmit.edu.au/study-with-us*` | 148 | 14 not read; 14 with a live value |
+
+The $0 readings are asked for (jobs a9830210, 73e971c3, fc481bc4).
+
+**3. Orders**
+- **S1-UniFinder-Pages, first now:** the 31 courses with a live 2027 value that no page prints: UNSW 0100683, 0100684, 0101259, 0100678, 096226K, 118076M; Sydney 009982F, 064271C, 086047G, 075521K, 083314F, 084696A, 058374B, 040576F, 058961E, 029878G, 040575G; RMIT 0100714, 063200D, 0100718, 052377C, 074352G, 074351J, 037963K, 092360C, 0100717, 0101485, 0100990, 0100706, 074919G, 076961M. Own page, or the address that prints the code. Then the index address of the next universities by size: Adelaide, Swinburne, Queensland University of Technology, Macquarie, Technology Sydney, Victoria. By 12:30.
+- **S1-Acceptance:** read the three addresses above as settings before they go on, and 20 of the absent courses at each. Compare with PAGES-UNSW-147, PAGES-SYDNEY-269 and PAGES-RMIT-98.
+- **S1-Build-2, one SIZE, nothing built:** the decision on such an item asks for a signed-in reviewer, one item at a time. What would a delegated decision for a whole university take, with a receipt and a reverse for each course, as #2289 has for links?
+- **Everyone:** from the next count, "missing" is given in two numbers: with a stored page, and without.
+
+**4. The 9,470 with a page, by what opens them:** fees and starts through the university's one fee list or calendar (ten universities hold 1,251 of the 2,665 fees: UNSW, Bond, Edith Cowan, Monash, Torrens, Flinders, Western Sydney, La Trobe, Australian National, Alphacrucis or Melbourne); entry through the wording rule, then the country list for India and Nepal (La Trobe 72, Griffith 79, UNSW 88 undergraduate courses print nothing else). **S3-FieldConfig-AE:** the country list at these three is your next item after Melbourne.
+Signed: COORD-S1
