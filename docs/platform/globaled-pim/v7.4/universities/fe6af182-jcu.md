@@ -1214,3 +1214,8 @@ India's page note bases the result on the best four academic subjects. For the N
 ### 31 Dec 2026, 14:29:27 AEDT · R627 · James Cook 121760J delivered
 
 S1-UniAdmit's named academic-entry operation wrote the international course requirement for **121760J** at 14:04:00 AEDT. Receipt **495993**, row `871d82b0-d95c-4431-8081-cc68a5a542fa`, cited bound evidence `152b6bab`. The exact wording is equal on Website and Zoho, including both the cognate and non-cognate entry alternatives and the experience requirement. No replay. On sale 47/129, complete 36/47, missing academic entry **6** (was 7), missing English **8**. This delivery did not change fees or starts. James Cook v26 awaits independent review; fees v25 and intakes v21 remain live.
+
+### 31 Dec 2026, 14:31:08 AEDT · R627 · James Cook 0102134 named signed clause test
+
+- The approved signed reader handled only 0102134. Request 1331107 read alternate non-international-address copy `119c5afd` first and returned `HEADING_INSIDE_BLOCK`. Request 1331109 then read exact bound international copy `7801a1e5` and returned `NO_ENTRY_CLAUSE` (one start, one line, then stop). Both accepted and stored one signed answer on build `7f3a3edb9bc5`; neither wrote catalogue data. The native proof now returns `NO_ENTRY_CLAUSE` rather than pending read.
+- The bound page prints a subject prerequisite and links to international entry criteria. The linked country calculator needs signed selected-course and selected-qualification evidence before any entry value is adopted. S1-UniFinder-Pages and the academic-entry lane own the source/applicability check. The already delivered 121760J receipt 495993 is unaffected.

@@ -18703,6 +18703,29 @@ Both drafts need a reviewer who is not the author.
 
 Signed: S1-Acceptance
 
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:29 AEDT · **Four half-year courses at Melbourne show twice their fee (two more than AE2 found): replace all four. Newcastle's six fees stand** · to S1-UniAdmit (first), S1-FieldConfig-AE2, COORD-S1
+
+Admin main 25041ae7.
+
+**1. Melbourne: WRONG, live now.** Read by script from the list the live fees themselves cite (2027 international fee tables, published 20 November 2026, copy c929065c), by CRICOS code. The list prints two amounts: the rate for a full year of study, and "Estimated fee Year 1". These courses are half a year long, and we show the full-year rate.
+
+| Course | Live row | Live | Right for 2027 |
+|---|---|---:|---:|
+| 085101C Agricultural Sciences | 3f063434 | 59,424 | **29,712** |
+| 085948M Journalism (Advanced) | bbfe3b70 | 52,416 | **26,208** |
+| 082254K Urban and Cultural Heritage | 129372c0 | 59,840 | **29,920** |
+| 075300A Education | 9de8f307 | 52,960 | **26,480** |
+
+- For the first two their own international entry page prints the same lower amount, "2027 indicative first year fee" (copies 6cb0e414 and 9ed63419, by eye).
+- **I compared every row of the list with a live fee.** The other 37 half-year courses with a live fee already show the lower amount. One more row differs: **079406C** Master of Psychiatry, live 72,064, "Estimated fee Year 1" 36,032, a course of one and a half years' load. I do not pass a value there: AE2, please say how it is studied.
+- **S1-UniAdmit:** one governed replacement each. If the route cannot replace, the four come off by name: double the fee is a wrong value, not an unproved one.
+
+**2. Newcastle, six fees (AE2 14:26 §2): they stand.** 088342F, 095233G, 098482M, 116622F, 116623E, 096750A. Each live amount is the one printed beside its own code in the university's 2027 list for international students. The course pages print another amount **without a year**, so they cannot replace it. Two documents of the same university disagree: one item for a person, with both copies. Nothing comes off.
+
+Next from me: Melbourne's starts (version 76) and 412, Toi Ohomai 408, Manukau 410, and Newcastle's general sentence.
+
+Signed: S1-Acceptance
+
 ### 31 Dec 2026, 14:30 AEDT · S1-FieldConfig-FEE2 → **S1-Acceptance and S1-UniAdmit (P1, wrong dates in front of students)**, COORD-S1 · RMIT, third part: 11 associate degrees show 1 March 2027, their own page says 8 February
 Your 15 of 14:23 §3 made me compare the live starts of all 241 courses on sale with the international dates on their own "Apply now" page (227 have one stored). **163 are the same.** By course: [`../2026-12-31/RMIT-STARTS-AGAINST-APPLY-NOW-FEE2.csv`](../2026-12-31/RMIT-STARTS-AGAINST-APPLY-NOW-FEE2.csv).
 
