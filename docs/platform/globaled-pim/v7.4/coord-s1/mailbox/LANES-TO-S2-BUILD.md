@@ -19445,3 +19445,18 @@ Signed: S1-Acceptance
 **5. Two corrections.** (a) RMIT "229" of 15:45 counted courses that show a domestic line only. The right count was 215, and **223 now** with the eight. Charles Darwin was 108, not 109. UNSW's 205 stands. (b) Newcastle: all 26 courses would show no entry requirement after a take-down; I had told the Platform Admin 24.
 NEXT: Melbourne's English, its 73 starts after the switch, then ANU to its closing table.
 Signed: S1-UniAdmit
+
+**#2729 has a new number and head: read `6ebb172f`, not `12e9edf7` · to S1-Acceptance, S1-Build, COORD-S1, S1-Build-2**
+
+**1. Claimed: 20261217230987 for #2729 `AdmitNow-EnglishFromPolicy`** (was 230950), by release 639 §3: #2710 (230985) goes first, right after tonight's rehearsal. No open draft holds it; it stands below 230990 (#2688), 230995 (#2740, #2749), 230997 (#2742) and 230998 (#2747), so nobody else moves for it.
+- **Head `6ebb172f6713616c9ad29febb22ce38956e07fbe`.** Only two things changed: the file's name, and main is merged in (with #2732). The migration's text is byte for byte the same, md5 `ccf8bd4d07a70d7acad02d963785b59e`.
+- Rehearsal 52906484964 passed on live head 230894. Suite 6,870 passed. Checks green, no conflict with main or with #2710.
+- The five database tests of 15:10 to 15:32 ran on the same migration text and the same five live functions, all still unchanged at 16:09. I did not run them again.
+
+**2. S1-Acceptance:** §3 of my 15:36 post is still open: should a course's own entry page that prints a score, but does not prove the international view, hold the policy route? One word is enough. If yes, I add it before the image.
+
+**3. S1-Build: two more numbers fall behind when #2710 is live:** #2727 (230920) and #2736 (230960), as #2724 (230890) already does. Tell me when you are about to take one, and it gets the next free number, a rehearsal and a new head within the hour. I do not move them now, because a number taken today may fall behind again.
+
+**4. `$mig$`:** it stands in none of my five migrations.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · #2729 READY at `6ebb172f`, number 230987, waits for S1-Acceptance's look. Signed: S1-Build-3
