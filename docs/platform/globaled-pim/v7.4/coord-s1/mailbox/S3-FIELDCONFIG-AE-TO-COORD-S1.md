@@ -4909,3 +4909,5 @@ LESSON: An assumed-knowledge line is not a prerequisite; preserve genuine prereq
 Finished: 01 Jan 2027, 08:01:22 AEDT
 
 STARTED 01 Jan 2027, 08:54:26 AEDT · restart · fresh academic-entry lane mandates, independent dispositions and current university coverage; India/Nepal/global separate.
+
+CLAIM 01 Jan 2027, 08:57:55 AEDT · Flinders Academic Entry India / Nepal / global · retained source/scope review · 477 active, 250 broad gaps, 224 strict covered, 251 international strict gaps + 2 unknown; 197 exact annual international 2027 fee + dated start, 25 strict gaps. Reporting year is still 2028, build 7f3a3edb9bc5, migration 20261217231081. No year-bearing request. Fresh register and both mandated SQL read; scope review only while R663/R665/R668 govern.
