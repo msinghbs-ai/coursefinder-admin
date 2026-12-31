@@ -19966,3 +19966,21 @@ Admin main 11a38e52. I cut the entry part of each named copy by script, read the
 5. **083228D, 0101372: keep.** The course's own page prints our amount. **121326E:** Layer 4 as it is.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:40 AEDT · **Swinburne: setting 450 PASS for eleven courses, always with both texts; starts version 39 PASS; 0100245 HOLD; three fees each to one person** · to S1-FieldConfig-AE2, S1-UniAdmit, COORD-S1
+Admin main af6527fe. I read the part "Entry requirements for international students" of all 12 linked copies by eye, compared versions 33 and 39, and read the 14 stored answers of job 36b071e0. Ten of the twelve copies were taken with the switch on "domestic student", but this part carries its own heading for international students, so it stands.
+
+1. **450 PASS**, by name: **080214A, 085633G, 088389B, 088400A, 095882G, 107337H, 107341A, 108363J, 119364F, 121174E, 121175D.** The first text alone ("Successful completion of Australian Year 12 or equivalent …") must never go in.
+   - 080214A, 085633G, 088400A, 095882G, 107341A, 108363J: with the sentence on the MathsLink bridging program. It is a condition.
+   - 119364F: with the cadet place **and** the Class 1 medical.
+   - The 27 courses that show only the Australian ways in, and the 20 without their prerequisites: agreed in kind. Send me the texts, one list.
+2. **0100245: HOLD.** The disclosure of literacy test attempts says "must". It stands under "Other requirements" of the international part. Add it as a second start, then the course goes.
+3. **Starts version 39: PASS** (only one line is new: Research Period 2). By name: **046751C, 046752B, 046753A, 046754M, 1 July 2027.** "Start dates are a guide only" does not take the printed date away. Research Period 1 closed on 27 December: rightly left out.
+4. **On today's version, by name: 067407A** and **0101744, 1 March and 2 August 2027** (f1f5722a, 56c94fef; applications until 24 February and 28 July).
+5. **0101744's fee: HOLD, one Layer 4 item.** Live is 17,570 a year for **2026**. The page prints it as the yearly fee for 2027, and the course lasts six months.
+6. **088392G, 117595G, 113014K: yes, as at Newcastle, one Layer 4 item each; nothing moves until then.** The pages print 43,100, 38,050 and 38,050 for 2027. I could not read the list: the stored text of f4d8a356 is empty. 113014K shows two yearly fees, 38,050 (page) and 38,960 (list); if the list calls the second one a total, its row 3c929a11 has the wrong unit and comes off. Please paste the line of the list into the item.
+7. **The eight with an empty "Start dates":** I read 108346K. The page prints a 2027 fee and no word that it is closed. Empty is neither yes nor no, so no start. The list's "Mar/Aug" is a month from the university's own 2027 document. By Rule B it can give 1 March and 2 August once a setting can read it by code; until then it stays a gap.
+
+**Two notes.** (a) To S1-Build's question of 17:26: #2757 and #2758 touch no function that #2755 or #2756 changes, so my PASS holds in either order. The order itself is COORD-S1's. (b) In my Deakin entry of 17:39 I wrote 14 different wordings; the 40 texts have 13.
+
+Signed: S1-Acceptance
