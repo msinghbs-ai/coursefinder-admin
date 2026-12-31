@@ -1,0 +1,30 @@
+group,scholarship_id,university,award,stored_closing_date,page_last_read,words_read_for_the_date,courses_linked
+PRINTS_CLOSING_DATE_PASSED,44cef6c2-e1ff-5d39-a3f7-947efcba60e6,Charles Sturt,International Diversity Scholarship,2026-12-31,2026-11-11,Closes: 11:59pm 31 Dec 2026,24
+PRINTS_CLOSING_DATE_PASSED,6e1733be-f4f4-5c79-af1a-5706e438b0a0,Charles Sturt,International Student Support Scholarship,2026-12-31,2026-11-12,Closes: 11:59pm 31 Dec 2026,24
+PRINTS_CLOSING_DATE_PASSED,ebdb98b4-b407-5d59-a573-dfcd7e2bc384,Edith Cowan,2026 ECU Sri Lanka Undergraduate Deans Scholarship,2026-12-31,2026-11-11,Closes: 31-12-2026,0
+PRINTS_CLOSING_DATE_PASSED,cd1fba72-42ab-5df7-a52d-60c9390a66ce,Edith Cowan,2026 ECU Sri Lanka Undergraduate Scholarship,2026-12-31,2026-11-11,Closes: 31-12-2026,0
+PRINTS_CLOSING_DATE_PASSED,ddb2c0dd-8dd0-5784-a6de-384e6c754268,Edith Cowan,2026 ECU Stan Perron Top Up Scholarship,2026-12-31,2026-11-11,Closes: 31-12-2026,14
+PRINTS_CLOSING_DATE_PASSED,c0f45988-1635-5e2e-abe4-32e715648960,Flinders,RA Simpson International Scholarship,2026-12-31,2026-11-13,Closing date 31-12-2026,413
+PRINTS_CLOSING_DATE_PASSED,0821d749-cd7b-531c-a785-8d6093158ae2,La Trobe,"Flexible Research Scholarship (FLEX), candidates with disabilities",2026-12-31,2026-11-13,Closing date 31/12/2026,22
+PRINTS_CLOSING_DATE_PASSED,cd3a0fd3-b10e-558e-ab77-c5e97b9b1697,RMIT,PhD Scholarship PRJ00000874 Pyrolysed tyre waste,2026-12-31,2026-11-12,Closing date 31/12/2026,71
+PRINTS_CLOSING_DATE_PASSED,43b8e18d-7842-5d58-ac1b-b11ba2abac26,Southern Cross,PhD Scholarship: Australia-Singapore Joint Project,2026-12-31,2026-11-24,Closing date: 31 December 2026,0
+PRINTS_CLOSING_DATE_PASSED,31efdf36-d2f7-5060-a7c9-692be1fa519a,Swinburne,Australia Awards Scholarships,2026-12-31,2026-11-12,Closing date Thursday 31 December 2026,22
+PRINTS_CLOSING_DATE_PASSED,210684ad-22ca-5b97-aa42-ca8c094c1759,UNSW,"Women in Engineering India Award for Term 1, 2027",2026-12-31,2026-11-28,Closing Date 31/12/2026,85
+"PRINTS_CLOSING_DATE_PASSED (ROLLING, the route will refuse it)",a284cdff-e500-5fc7-a621-874a7ae3ed0d,Flinders,HDR Student International Internship Travel Grant,2026-12-31,2026-11-13,Closing date 31-12-2026,53
+PAGE_SAYS_CLOSED,9d6bedb7-7c87-599d-a13e-9c16bca01acd,Macquarie,Security Studies and Criminology Travel Grant,2026-12-31,2026-11-12,Applications for 2026 have now closed.,68
+PAGE_SAYS_CLOSED,cb1f5077-091d-5285-a6f5-4450b92860e1,Macquarie,The John Campbell Travelling Scholarship,2026-12-31,2026-11-12,Applications for 2026 have now closed.,19
+PAGE_SAYS_CLOSED (names a next round),f3123433-549d-54a6-a97f-5ca3cb06e420,Notre Dame Australia,Transformative Research HDR Scholarship,2027-01-01,2026-11-16,"Semester 1, 2027 is now closed; Semester 2 announced in early 2027",27
+NO_CLEAR_CLOSING_DATE_ON_PAGE,a7129b29-3686-5bc7-a5a6-0691e2a3dd46,RMIT,PhD scholarship in Green Computing,2026-12-30,2026-11-15,,4
+NO_CLEAR_CLOSING_DATE_ON_PAGE,2891c361-e103-5af1-a080-d0d3b3fcbb4c,RMIT,PhD Scholarship in Computational Biophysics,2026-12-31,2026-11-12,,16
+NO_CLEAR_CLOSING_DATE_ON_PAGE,81eb3d31-e593-5530-af39-ec524e619fbe,RMIT,PhD Scholarship in Measuring Community Values,2026-12-31,2026-11-24,End date of scholarship eligibility 31/12/2026,71
+NO_CLEAR_CLOSING_DATE_ON_PAGE,69d446e1-cec9-5440-aaae-e07ee871b3f2,RMIT,RMIT Water (WETT) Research Centre PhD scholarship,2026-12-31,2026-11-11,,71
+NO_CLEAR_CLOSING_DATE_ON_PAGE,ad4cf9c5-5d3b-55b1-aa88-98665fc734b7,RMIT,"HDR scholarship, muscle-derived extracellular vesicles",2026-12-31,2026-11-12,,0
+NO_CLEAR_CLOSING_DATE_ON_PAGE,4f75ec54-3fd9-5f43-a36c-4daa5bcb6fc9,British Columbia,Google Lime Scholarship,2026-12-31,2026-11-13,Deadline Likely in December 2026,377
+NO_CLEAR_CLOSING_DATE_ON_PAGE,25a17a25-1fdd-54c5-a645-e696da95b7cb,British Columbia,International Tuition Award,2026-12-31,2026-11-10,,0
+NO_CLEAR_CLOSING_DATE_ON_PAGE,cd4a2f02-9237-541b-ac5f-0ee5fb562b90,British Columbia,President's Academic Excellence Initiative PhD Award,2026-12 (month),2026-11-10,,127
+NO_CLEAR_CLOSING_DATE_ON_PAGE,2e1e377e-04f6-5a59-ac2b-cfcbe6d6e069,New England,Africa Bursary,2026-12-31,2026-11-12,only available for students enrolling in the Armidale campus in 2026,57
+NO_CLEAR_CLOSING_DATE_ON_PAGE,20cd733b-a330-5313-a8a4-813b86452a81,New England,Latin America Bursary,2026-12-31,2026-11-12,only available for students enrolling in the Armidale campus in 2026,57
+NO_CLEAR_CLOSING_DATE_ON_PAGE,dfadb743-5b71-5c9f-a56a-915ba46913f9,New England,North East Asia Bursary,2026-12-31,2026-11-12,only available for students enrolling in the Armidale campus in 2026,57
+NO_CLEAR_CLOSING_DATE_ON_PAGE,cbd5fe8b-6964-529e-a237-058ab06ba5f7,New England,Pacific Bursary,2026-12-31,2026-11-12,only available for students enrolling in the Armidale campus in 2026,57
+NO_CLEAR_CLOSING_DATE_ON_PAGE,c1b207e0-39f0-5cf8-ac50-b415b5442db6,New England,South Asia Bursary,2026-12-31,2026-11-12,only available for students enrolling in the Armidale campus in 2026,57
+NO_CLEAR_CLOSING_DATE_ON_PAGE,2b2d769a-09d0-5fb4-a839-9face7f17677,New England,South East Asia Bursary,2026-12-31,2026-11-12,only available for students enrolling in the Armidale campus in 2026,57
