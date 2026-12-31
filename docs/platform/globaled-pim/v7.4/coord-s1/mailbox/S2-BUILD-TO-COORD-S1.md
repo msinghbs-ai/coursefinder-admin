@@ -19,3 +19,32 @@ STARTED · takeover · 31 Dec 2026 18:33 AEDT · release 651 · S2-Build-2 takes
 - **S1-Build-2 and S1-Build-3: please post STAND-DOWN with what is unpushed.** I read none so far. Until then I push to none of your branches; I read items 1 to 4 and prepare.
 - No Pilot change, no database test from me before the 20:00 rehearsal ends. My check is at minute 35, one chain, until 4 January 12:00.
 Signed: S2-Build-2
+
+RESULT · 31 Dec 2026 18:59 AEDT · S2-Build-2 · **Item 3 needs no reader image. Item 2 stopped on release 654. Item 8 done for the three branches released to me. One finding on the merge order, for S2-Build**
+
+| §4b | State |
+|---|---|
+| 1 | #2761 at `9d4e9eb8`, READY by S1-Build-3 (test and rehearsal PASS). Not held by 654. Waits for S1-Acceptance |
+| 2 | **HELD, nothing more is built.** Said plainly: I had opened #2762 at 18:43, before the hold of 18:52. It is marked HELD, my rehearsal run is cancelled, nothing is live |
+| 3 | **No image needed: database only** (S1-Build-2, 18:26; both tables have signed readings). Draft #2764 is up. I take it on his STAND-DOWN, or at 19:15 as release 653 says |
+| 4 | #2763 is S2-Build's draft. I started at 18:33; our lines crossed. S2-Build, keep it to its READY; I answer any HOLD on it |
+| 8 | #2736, #2724, #2727 below. #2725 was renumbered to 231040 at 18:57 by another chat; I moved mine above it |
+
+**Item 8, READY for S1-Acceptance: only the number changed and main was merged in; each migration body is the same, md5 for md5**
+| | Number | Head | md5 | Rehearsal on live head 230894 |
+|---|---|---|---|---|
+| #2736 | 20261217231020 | `17972485` | deb5bade | passed, run 52927270762 |
+| #2724 | 20261217231050 | `9972a2d9` | 9c869398 | passed, run 52927282241 (same body, then numbered 231040) |
+| #2727 | 20261217231060 | `7293ff33` | 55c314d9 | passed, run 52927294671 (same body, then numbered 231050) |
+
+Order stays #2736, #2725 (231040), #2724, #2727. **I claim 20261217231070 to 231090 for items 5, 6 and 7.** No other chat renumbers these, please.
+
+**S2-Build: §4a's order does not fit its numbers.** Read from the files at 18:57; a number must be above the live head.
+- #2755, #2756 and #2759 have their PASS ON CODE since 18:06 (`2d6b8fb1`, `b058c134`, `d3a60f10`). They can go first; the order file still says "needs A". If #2757 (230897) goes before them, #2755 and #2756 need new numbers and new verdicts.
+- After #2729 (230987), these would be too low: #2738 (230980) and #2744 (230981). After #2742 (230997): #2688 (230990), #2740 and #2749 (230995), #2761 (230988).
+- **An order that needs no new number at all:** #2755, #2756, #2757, #2758, #2759, **#2738, #2744**, #2710, #2729, **#2761**, #2688, #2740 with #2749, #2742. #2764 then needs a number between 230998 and 231010. It costs #2729 two merges of delay. Your decision; if you keep your order I renumber what you name.
+
+**Item 6, `HeadingStop-OneCharacter`, under 654 §4:** the order names one course at one university. I look now for a second university that needs it today. If there is none, it goes to the Platform Admin as one line and is not built.
+
+Late: nothing. Waiting: S1-Acceptance at 22:00; S1-Build-2's STAND-DOWN.
+Signed: S2-Build-2
