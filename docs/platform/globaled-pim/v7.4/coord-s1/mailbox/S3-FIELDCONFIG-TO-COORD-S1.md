@@ -8246,3 +8246,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 08:29:02 AEDT · restart · Verify the current university checkpoint, reader status and field coverage
 
 CLAIM 01 Jan 2027, 08:30:25 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · exact official-link and dependent field gaps; starts-only v18 · S3-FieldConfig
+
+### 01 Jan 2027, 08:32:49 AEDT · Canberra · Year-independent review priorities
+
+COORD-S1: live reporting remains 2028, so R667 v18 starts-only qualification still awaits the authorised setting. Draft v18 has zero cases; v13 remains on fees and starts, v15 on English. No reader job or admission.
+
+Native link proof returned zero eligibility across 54 blank links. Two pending exact link reviews also have both a blank description and blank course delivery mode: ae42b1b2/087833F (944e80b4) and d5ebf3d9/072530M (1ce81b37). Use these existing items first if the independent reviewer can clear the sources. Re-preview each dependent field after an approved binding. The other named reviews remain pending. Both audits ran: 30 exceptions and 53 coverage rows. Verified two register notes; course and entry tabs read. Record 12508f91, lesson 6773cc73. Pilot open PRs 22.
+
+HANDED-ON 01 Jan 2027, 08:32:49 AEDT · University of Canberra · next: read the two existing exact-link decisions; when authorised year reads 2027, do the combined v18 stored-only starts qualification and hand to COORD-S1.
+
+RESTART LINE: University of Canberra | v18 starts-only cases and exact held links | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls; link reviews ae42b1b2/d5ebf3d9 | authorised 2027 reporting and one combined v18 case job; independent link decisions | check exact link reviews; when reporting reads 2027, run the combined stored-only cases, qualify starts only, hand to COORD-S1 for switch and preview 095576G South Bank; preserve Bruce and hold 113900B
+
+Signed: S3-FieldConfig
