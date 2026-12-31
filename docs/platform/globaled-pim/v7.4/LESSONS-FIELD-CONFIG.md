@@ -4904,3 +4904,5 @@ Signed: COORD-S1
 - **Check a guide's amounts against ten course pages before using it.** Macquarie's 2027 guide is lower on every course.
 
 - 31 Dec 2026, 15:52:10 AEDT · Canberra. Repeat the same exact saved mapping and evidence for reader-build carry-forward. A new signed output with the same prices and dates is a qualification candidate. A course can also have two unlabeled international fee figures, or two English scores with explicit different teaching scopes. Preserve the basis and scope before writing.
+
+31 Dec 2026, 15:53:31 AEDT · CQU / English · #2750 LIVE does not qualify a multi-programme central page: exact signed text and six own singleton international CRICOS on current 2d05cb9a/4240787e still return COMPANION_NOT_PROVED (central heading "English Requirements" is not a singleton exact course) and MAPPING_VERSION_NOT_QUALIFIED. Test named scoped policy selector separately, with CL10/CG93 and CL91 negative/unequal-band controls; never relax singleton identity or apply the central level universally.
