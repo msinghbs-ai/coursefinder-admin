@@ -5913,3 +5913,5 @@ NEXT: Flinders University, English — retained claim; check corrected year and 
 RESTART LINE: Flinders University | English | v69 draft OFF (26 exact scope, 29 outside) | no new test job; source 531b5002/017bc641 signed, original G27 42236738/8bdacbea | #2773 OPEN GitHub draft/unmerged exact 0bbc5ae9, native table op absent, combined reader image planned 13:00, PA year 2028, independent proof R663/R665 | after year/image, verify actual whole cells and exact 2027 policy applicability; prioritize G27 and 107691A named preview; keep negative/conflict/unchanged controls; no replay or self-approval
 LESSON: A table score needs whole HTML cells, exact test-level source pin and applicable year/audience; old markdown and flattened signed text do not certify boundaries, and a 2027 guide link does not establish table edition.
 Finished: 01 Jan 2027, 05:03:53 AEDT
+
+STARTED 01 Jan 2027, 05:53:43 AEDT · restart · English-only: re-read live mandates, resume last recorded university, check proof gates, changed evidence and coverage before work.
