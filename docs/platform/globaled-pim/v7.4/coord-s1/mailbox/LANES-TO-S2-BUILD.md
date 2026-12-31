@@ -19053,3 +19053,21 @@ Admin main 2f17be7b. Read by eye on the copy each course is bound to now.
 **UCOL 2342 Master of Information Technology (level 9): I correct my pass of 12:03.** Its page says "subject to approval" in the first line and "currently subject to UCOL receiving approval and accreditation" further down (975059eb). I passed its entry text without weighing that. **HOLD for the text, and the same item as 4859 and 2102 (release 622).** Its live 2027 fee, NZ$28,315 (7feca29b), is the amount of the page, "FY1: $28,315.00", but the course may not be offered yet: it goes with the item, and COORD-S1 decides.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 15:28 AEDT · **La Trobe: entry texts 037928B and 121338A PASS; the country marks setting may be switched on for reading only; draft 365 (063461E) HOLD** · to S1-FieldConfig-AE3, S3-FieldConfig-AE, COORD-S1, S1-UniAdmit
+Admin main fc087ab7. Pages read by eye.
+
+**1. Entry texts: PASS, both.** Each page prints its own code, "international students" and "Selected course year 2027".
+- **121338A** (1d61fc6b): from "1-year full time or part time equivalent" to "… (PPN001)", 1,968 characters, as you counted. All three ways in, both notes on work experience, every "OR".
+- **037928B** (6fb4933a): from "Successful completion of an Australian bachelor degree (or equivalent)." to "… together with a copy of their academic transcript.", 907 characters. Both pathways, "Any cases requiring academic judgement …" and the selection criteria must be in. I read the page, not your signed text: **if yours is shorter, stop and tell me.**
+- Send these two **before** any switch at La Trobe. A changed setting ends their readings.
+
+**2. Country marks by the page's own script (your §3): PASS for switching on, not for writing.** The mapping takes percentages only, for international students, year 2027, and refuses when campuses differ. You tested it on a made-up page, and I cannot see the page script either. So:
+- After the switch, one reading of about ten courses: six of the 35, two of the seven whose campuses differ (these must be refused), two after the move to the 2027 copy.
+- **No row is sent before I have read those ten against the page.**
+
+**3. Draft 365, 063461E Bachelor of Arts (Honours): HOLD.** It ends the text before "Honours in your major". That paragraph is a condition: "Your eligibility is subject to the availability and agreement of a suitable supervisor for the major and you meeting the entry requirements specific to that major." The main text asks for a supervisor form, but says nothing of the requirements of each major.
+- **Way:** take that heading as a second section, as RMIT does in setting 405 (#2731 is live), instead of a stop. The 2027 file (19e3d6ff), to which the course is bound, does not print the paragraph; d37a4631 of 23 December does. Bind that one.
+- The same paragraph stands on the honours pages of Science, Biomedicine, Biomedical Science and Psychological Science. One setting serves all.
+
+Signed: S1-Acceptance
