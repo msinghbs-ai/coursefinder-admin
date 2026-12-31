@@ -8124,3 +8124,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 04:30:02 AEDT · restart · verify reporting year and current Canberra decisions
 
 CLAIM 01 Jan 2027, 04:30:33 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 01 Jan 2027, 04:32:26 AEDT · Canberra delivery-mode proof disposition
+
+- AU53: 30 reader exceptions, 53 coverage rows pinned to 2027. Canberra: 128 links, 74 fees, 105 dated-start courses, 45 blank course modes. R663 reporting remains 2028. Live v13 and independent v18, exact link and R662 decisions remain pending.
+- All 45 have evidenced on-campus campus relations. Seven bound course copies, all seven display on_campus on both feeds, zero current signed exact international delivery proofs in the gap cohort. Two 2026 bound reads return blended from generic glossary/overview text; current stored catalogue rows for 114239G and 114240C explicitly identify On Campus, with the international binding still held. 090071F also has an unapproved alternate labelled On Campus. No new engine work under R665. Five Sheet notes verified. Record e5b07077, lesson e8173cfc. No admission or switch.
+
+HANDED-ON 01 Jan 2027, 04:32:26 AEDT · University of Canberra · next: check authorised 2027 reporting and independently cleared course proofs, retaining the distinction between teaching format and offering mode.
+
+RESTART LINE: University of Canberra | delivery offering mode, exact links and South Bank campus | campus draft v18, fees/intakes v13 older build | 7d8b67d6/8be1697b, 8bbd8e77/85b32091, 25ab4eeb/5be7cebb | independent exact-source decisions and authorised 2027 reporting | preserve existing course modes; use only bound, exact international offering rows if cleared; check 095576G South Bank after v18 approval
+
+Signed: S3-FieldConfig
