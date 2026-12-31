@@ -1354,3 +1354,6 @@ v38 tried and dropped: the words the reader takes on 116 pages come from a hidde
 
 ### 31 Dec 2026, 09:13 AEDT · English (S1-FieldConfig-EN2)
 Draft v40 (v37 plus PTE and TOEFL): 27 of 27 cases, 143 bound pages read, all right. 136 courses gain PTE skills, 9 IELTS skills. v38 and v39 are not used. Record: `coord-s1/2026-12-31/EN2-MONASH-ROWS-FEDERATION-SOUTHERN-CROSS.md`.
+
+### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
+Draft v42 (v41 plus the score on the line above "overall score for IELTS"): 185 cases, agrees once #2734 is live. 082509C is live 6.5 and its page asks 7.0, each 6.5. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.

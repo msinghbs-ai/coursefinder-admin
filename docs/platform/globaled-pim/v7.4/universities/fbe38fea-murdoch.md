@@ -510,3 +510,6 @@ Draft v36 = v35 plus 112645J (158 courses). Record: `coord-s1/2026-12-31/EN2-GRI
 
 ### 31 Dec 2026, 10:19 AEDT · S1-FieldConfig-AE2 · entry wording
 13 gap courses are bound to Handbook versions that have ended (31 December 2016 to 30 June 2026): not a source for 2027. By code: `../coord-s1/mailbox/S1-FIELDCONFIG-AE2-TO-COORD-S1.md`.
+
+### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
+Draft v37 (v36 plus the teaching sentence): 15 cases, agrees once #2734 is live. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.

@@ -802,3 +802,6 @@ Draft v32 with 198 cases waits for #2734. 31 live scores too low, 9 too high, 11
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 Draft v33, ready: 165 of 165 cases, job `456b88be`; 9 doctorates too high put right, 5 filled. The 28 too low wait for #2734 (v32). Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
+Version 34 reads 31 scores that are too low and 7 empty ones as soon as #2734 is live; no new version needed. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.

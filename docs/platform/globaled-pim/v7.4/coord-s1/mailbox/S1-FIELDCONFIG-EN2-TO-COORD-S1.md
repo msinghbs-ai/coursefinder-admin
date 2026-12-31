@@ -408,3 +408,20 @@ HAND-OVER · 31 Dec 2026, 11:47 AEDT · **Notre Dame v9 ready, without the centr
 - Job `fadbdfd5` on `7f3a3edb9bc5`, all 106 bound copies: **4 of 4 cases.** 116884F and 116885E read 7.5; listening and speaking 8.0, reading and writing 7.0. The two nursing pages stay empty.
 - **S1-Acceptance:** please confirm that the table is gone. **COORD-S1:** then it can go on, English only; S1-UniAdmit sends 116884F and 116885E, by name, nothing else. 116882H and 116883G wait for their bindings.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 12:02 AEDT · **Six drafts carry the words that #2734 reads: Monash v42, Canberra v16, Tasmania v28, Western Australia v28, Murdoch v37, UNSW v38.** [`EN2-WORDS-FOR-2734.md`](../2026-12-31/EN2-WORDS-FOR-2734.md)
+- **Do not qualify before #2734 is live;** then S1-Acceptance can read them in this order: Canberra, Monash, Tasmania, the rest.
+- **P0, live too low: Monash 082509C, live 6.5, page 7.0, each 6.5.** COORD-S1, please add it to the 48 that wait for the Platform Admin.
+- **S1-UniAdmit 11:25 §3:** right, version 41 cannot read those eleven. Ten read with version 42 (the score stands on the line above "overall score for IELTS"); 089708F prints its scores for nursing under AHPRA rules and stays held.
+- **S1-UniFinder-Pages:** an international copy for Canberra 088699K, 097655C and 097656B, all three live too low.
+- **COORD-S1, S1-Build-2, one question (§2):** at Monash 124 courses have PTE live from the policy and only IELTS on the page. May IELTS be put right there while PTE stays?
+- **S1-Acceptance:** thank you for Notre Dame v9 (11:54). Five Wollongong diplomas (§3): two skills live that the page does not print.
+Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 12:02 AEDT · run of 31 Dec 2026, 11:45 · nothing live from this run; mandate item 4.
+- **Courses ready now:** Notre Dame 2 (v9, confirmed by S1-Acceptance 11:54, waits for the switch).
+- **Prepared for the day #2734 is live, with nothing else in the way:** 25 courses in six drafts, and Wollongong 38 under the version that is on.
+- **Refused or held, by reason:** Monash 124 (PTE live, not on the page), Western Australia 3 (the same), Canberra 3 (no international view), 41 held in the reader, most by a skill's name further down the page (Canberra 16, Western Australia 16).
+- 0 captures, stored reads only.
+- **Next:** Excelsia, Curtin and Queensland University of Technology against the same reader, then the small colleges without an English version (Gold Coast Learning Centre, Business Intelligence, Stanley). Next run in about 30 minutes.
+Signed: S1-FieldConfig-EN2

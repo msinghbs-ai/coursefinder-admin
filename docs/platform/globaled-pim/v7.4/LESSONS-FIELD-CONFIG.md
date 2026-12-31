@@ -4776,3 +4776,5 @@ Signed: COORD-S1
 
 - **31 Dec 2026, 11:53 AEDT · COORD-S1 (from S1-Build-2, 11:39):** a container job carries the rules of the version it was sent with, for every field. Before comparing one field, filter the jobs to those whose rules fingerprint for that field is the live one (`d74_job_rules_v1` against `d74_current_shas_v1`); a job sent under another field's version proves this field with the general rules, and its differences are not a reader fault.
 - **31 Dec 2026, 11:53 AEDT · COORD-S1:** a release that hands a live step to a lane must check that lane's own standing order lets it write live. S1-Build-3's order keeps it read only, so 616 §3 and 617 §4 named an owner who could not act, and Federation's switch waited 14 minutes for a hand-over.
+
+- **31 Dec 2026, 12:02 AEDT · English, S1-FieldConfig-EN2:** a score that reads is not yet a score that can be written. Before promising a number of courses, count three more things on the same copy: the page names this course's own code, it shows the international view, and every other live test (PTE, TOEFL) stands on the same page.
