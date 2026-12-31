@@ -526,3 +526,5 @@ Both settings and every row in full: [`../2026-12-31/AE3-SECOND-SECTIONS-RMIT-SW
 RESULT: S1-FieldConfig-AE3 · settings ready for 40 courses, waiting for #2731 · 0 drafts, 0 switched on, 0 written, 0 credits.
 RESTART LINE: S1-FieldConfig-AE3 | entry wording | waiting: 365 and 366 (S1-Acceptance), #2731 live → save both settings | never 208
 Signed: S1-FieldConfig-AE3
+
+STARTED · 31 Dec 2026, 13:51 AEDT · read to release 627. **CLAIM: La Trobe, all four fields (fee, start, entry, English), whole and closed before Macquarie.** Sequence of release 627 §2, a to e. No other claim is open in this lane.
