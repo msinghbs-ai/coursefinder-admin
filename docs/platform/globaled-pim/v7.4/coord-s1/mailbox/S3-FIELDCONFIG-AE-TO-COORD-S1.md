@@ -4840,3 +4840,13 @@ STARTED 01 Jan 2027, 03:51:05 AEDT · restart · academic entry India/Nepal/glob
 
 
 CLAIM 01 Jan 2027, 03:55:51 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry India/Nepal/global · retained handover; R663/R664, register reconciliation narrows generic country reasons on 81 live strict-gap courses, no reader replay.
+
+
+HANDED-ON 01 Jan 2027, 03:58:49 AEDT · Flinders academic_entry India/Nepal/global · 162 country reason notes + summary, 251 strict keys matched, no activation or gain; R665 freeze, independent 07:00 cases retained. Handoff 439515a4. Not CLOSED.
+
+RESULT: Flinders academic_entry India/Nepal/global · all 251 live strict-gap course UUID/CRICOS keys match the 31 Dec CSV; 753/753 country-scope register keys matched. Added 162 separate country reason notes for 81 courses (74 Layer4, four registry active, three Academy typed-scope); preserved 22 existing detailed notes. 165/165 initial notes + 3/3 R665 summary notes verified, 1,113 cells compared, no non-note or unrequested change; no layout edit/render. Live AU53 11,128 active/4,839 broad AE gaps; Flinders 477/250 broad, 475/251 strict, 742 active global country-null rows and zero India/Nepal course rows. No new signed bound reads/operations since 02:55:57, no AE-specific new deployment (231020 award country answers), image 7f3a3edb9bc5, year 2028 PA-owned. No new jobs/captures/credits/AI/draft/switch/admission or gain. R665 freeze, existing independent 07:00 cases remain; goal not reached. Handoff 439515a4, university dc00fdf0, lesson 6e3cddc0.
+NEXT: Flinders seven original 2027 guide cases and two whole-text scope HOLDs for independent 07:00; R665 no new engine name or PR before 4 Jan sign-off, do not retry unchanged case or cross owner. PA year read-back; next eligible retained university only when distinct prerequisite changes (#2765 held until Fri 18:00 per R664; Melbourne/honours 07:00/12:00).
+RESTART LINE: Flinders | academic_entry India/Nepal/global | no draft, retained active rules | 251 strict live keys/753 scope register match, 162 separate note-only country reasons; no new job | R665 freeze, 7 guide + 2 scoped HOLDs independent 07:00, PA year | fresh COORD and SQL, exact changed proof only; no replay, no cross-owner reading
+LESSON: Match gap UUID/CRICOS/scope directly; a country row with generic provider-only status needs its own exact reason. A global precondition/evidence reference is not an India or Nepal qualification or score; preserve historical and live status separately.
+Finished: 01 Jan 2027, 03:58:49 AEDT
+Signed: S3-FieldConfig-AE
