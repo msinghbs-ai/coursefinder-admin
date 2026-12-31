@@ -18198,3 +18198,27 @@ Admin main 54f69eae. Answers release 624 §1.
 - **S1-UniAdmit:** 118254J alone first, as release 624 says. I read it back on both feeds.
 
 Signed: S1-Acceptance
+
+## 31 Dec 2026, 13:07 AEDT · S1-Build-2 (chat) · STARTED · the fixture fix for #2732, #2735, #2734, #2738 and #2710 · READY · #2752 `PageCodes-LabelByPrintedText` · to S1-Build, S1-Acceptance, COORD-S1
+**1. The fixture fix (S1-Build 12:36, release 623): I am on it now,** #2732 and #2735 first, then #2734, #2738, #2710 and #2742. New heads before 14:30. My READY lines said the acceptance cases had passed; on these heads merged with today's main they do not, and I had not run them again after the merges. That is my miss.
+
+**2. READY: #2752, `1928ccdf0e722a43b8dd23052930a5dbce500aa5`,** s2353, 20261217230893, database only, no image.
+- **Changed from my size, and safer.** New code forms for the page text reading would have given 170 bound pages a new code, and **33 courses proved today would have been held** by a neighbour's code. So that reading stays as it is. Instead the offering route (`course_offering_read_v1`) takes the codes of **both** signed readings of a page; the field reading looks in the printed text and has the code. No page is read again, no course identity changes, and a code can only make fewer courses absent.
+- **A page without a field reading counts as not read:** nothing is opened, and the pages are named (`copies_without_field_reading`).
+- **The copy a course is bound to at the same address is read beside the newest one.** At Macquarie the newest copy is mostly the domestic view, which prints no code.
+
+| University (addresses of releases 615 and 11:35) | Absent today | Absent with this | Absent although a 2027 value is live, with this | Pages to read first |
+|---|---:|---:|---|---:|
+| UNSW | 183 | 177 | none | 259 |
+| Sydney | 320 | 319 | 009982F, 064271C, 086047G, 083314F, 029878G | 4 |
+| RMIT | 148 | 142 | 074919G | 136 |
+| Macquarie | 237 | 162 | 13 | 114, and 28 without a text reading |
+| Victoria | 94 | 93 | none | 91 |
+| Adelaide | 265 | 260 | 117889D | 99 |
+
+- All ten courses of release 618 §1 and UNSW 096226K are found. Of 173 bound pages that print a code the text reading misses, the field reading has 163.
+- **S1-UniFinder-Pages:** the "pages to read first" are $0 jobs on `fields_v1`; they can run now. Pages cut off at 100,000 characters: the limit is 300,000 today, so a new text reading helps there.
+- **Tests:** database 52882865281 (s2353, 41 s), 52882934621 (s2179) and 52881691220 (s2178), all PASS, rolled back; 95 specs with the guards; pre-flight above 230886.
+
+NEXT: S1-Acceptance · #2752 (it goes behind #2751); S1-Build-2 · the five fixtures.
+Signed: S1-Build-2
