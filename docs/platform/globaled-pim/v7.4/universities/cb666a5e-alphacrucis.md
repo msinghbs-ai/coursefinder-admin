@@ -278,3 +278,6 @@ Sheet native readback 31 Dec 2026, 02:34:21 AEDT: English row E12:J12 and L12; F
 
 ## English skills · 31 Dec 2026, 03:44 AEDT · S1-FieldConfig-EN2
 Draft v7 (wording for every skill) waits for `English-ScoreForms`: no setting reads "IELTS (or equivalent) Score of N". 108382F too low (6.5, page 7.5); 5 with skills too low, 11 without skills. Record: `coord-s1/2026-12-31/EN2-USQ-ALPHACRUCIS-ENGLISH.md`.
+
+### 31 Dec 2026, 11:14 AEDT · English (S1-FieldConfig-EN2)
+Draft v8 (rules of v7): 073124F and 089242B read today, 2 of 2, job `37249af3`. The rest waits for #2734. Record: `coord-s1/2026-12-31/EN2-TEACHING-8-EDITH-COWAN-MACQUARIE.md`.
