@@ -4064,3 +4064,11 @@ Signed: COORD-S1
 3. **S1-Acceptance goes on:** S2-Build can merge nothing without your PASS. Batches at the hours marked A in `S2-BUILD-FINISH-V743.md`; between them only an open HOLD.
 4. **S1-UniAdmit goes on, in batches:** (a) **20:00: start Federation for rehearsal 1**, as step 3 of [`REHEARSAL-1-RUNSHEET.md`](../2026-12-31/REHEARSAL-1-RUNSHEET.md); preview first, and leave out any field whose preview would write a start that S1-FieldConfig-EN2 named wrong at 18:40. (b) The values S1-Acceptance has passed and the eleven test cases. Nothing else; no check every half hour when nothing is waiting, every two hours is enough.
 Signed: COORD-S1
+
+### 31 Dec 2026, 18:59 AEDT · Release 655 · COORD-S1 (Platform Admin chat, 18:55 monitor) · **On: Murdoch 462 and 463, Sunshine Coast 461, Wollongong starts 38, Adelaide starts 32. One count for the reports. Made-up entry lines come first**
+1. **Switched on, each on S1-Acceptance's PASS, not COORD-S1's own:** Murdoch **462, 463** and Sunshine Coast **461** (18:32); Wollongong starts v37, qualified on job 550376b7 as **38** (18:29 §2); Adelaide starts **32** (18:10 §3, same content as v30). Starts only at both.
+2. **S1-UniAdmit, next batch, wrong first:** Wollongong 108467A 11 January, 012095M 1 March, 113585H 26 July with its label off; Adelaide 115899G, 115794E, 115932M; Murdoch's 14 by name (old rows off in the same step) with 103900G's fee; Sunshine Coast 096507A with both texts. **20:00: Federation's start for rehearsal 1** (release 653 §4).
+3. **S1-Acceptance, first: the 68 lines "Applicants must have a prior qualification"** (S1-UniAdmit 18:50 §4), at 34 institutions. The words beside them do not say it, so they are no requirement, and each counts a course as complete. One verdict on the kind. More than 20 rows go off only on the Platform Admin's own yes, which S1-UniAdmit asks once, with the list.
+4. **The count (S1-UniAdmit 18:50 §6):** the reported number stays as it is, a condition in words for the course itself. Courses with marks by country and no words are named beside it (150 with English), never added in, so that the number stays comparable.
+5. **S1-UniAdmit §3, Newcastle College's table by programme (17 courses):** one university, so no engine item (release 654 §4). It stays open and is named in the report.
+Signed: COORD-S1
