@@ -4929,3 +4929,5 @@ NEXT: Federation academic entry — R671 rehearsal; 471 independent scope, named
 RESTART LINE: Federation | academic_entry India/Nepal/global | active C6 128/153/154, draft 471 not qualified | 122 native proof rows / 183 exact paired RPC / 77c7bedd | R671 471, existing honours gate PA, exact link/offer/whole-clause review; PA reporting year=2027 | no unchanged replay; changed proof only; Flinders HANDED-ON holds 379d5c12.
 LESSON: 01 Jan 2027, 09:56:50 AEDT · Federation academic entry · Native ROW_VERIFIED is not proof that a second subject condition or current onshore offering is safe; a 52-week honours award requiring prior bachelor study must not lead with Year12 national minima. Diploma not_available is a valid country outcome, not a missing score. Check exact selected international pane, independent verdict and year before any write.
 Finished: 01 Jan 2027, 09:58:08 AEDT
+
+STARTED 01 Jan 2027, 10:48:54 AEDT · restart · Academic entry only: read current mandates, coordination, sheet and live proof; resume from durable restart line.
