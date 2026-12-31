@@ -7710,3 +7710,5 @@ RESTART LINE: University of Canberra | v13 fee/intake carry-forward and 18 exact
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 16:28:19 AEDT · restart · verify the Canberra checkpoint and latest field decisions
+
+CLAIM La Trobe University · all four fields · 31 Dec 2026, 16:30:16 AEDT · Release 638 §2 handover from S1-FieldConfig-AE3; country marks read-only after the two named entry dispositions. Canberra's 18 move to the academic-entry lane under §8.
