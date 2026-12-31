@@ -6008,3 +6008,5 @@ LESSON: Live DB operation registration does not establish a draft-preview path o
 Finished: 01 Jan 2027, 09:54:50 AEDT
 
 STARTED 01 Jan 2027, 10:52:28 AEDT · restart · English-only mandate and live gate review; continue claimed university, prove next eligible reader or record exact hold.
+
+CLAIM · retained Flinders University · English only · 01 Jan 2027, 10:54 AEDT · R672 year 2027 live; check exact native proof and deployed-reader boundary, preserve v69 OFF and 55 reasoned gaps until independent evidence.
