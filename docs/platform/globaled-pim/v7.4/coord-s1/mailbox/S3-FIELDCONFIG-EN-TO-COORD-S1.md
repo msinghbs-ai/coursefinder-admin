@@ -5879,3 +5879,5 @@ LESSON: Where test names are only in column headings, preserve actual cell/headi
 Finished: 01 Jan 2027, 02:00:52 AEDT
 
 STARTED 01 Jan 2027, 02:50:41 AEDT · restart · English-only live coverage, mandate and durable university checkpoint; advance provable cases.
+
+CLAIM 01 Jan 2027, 02:52:06 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · resume v69 handed-on; #2729 DB live, test native read-only route and current gate.
