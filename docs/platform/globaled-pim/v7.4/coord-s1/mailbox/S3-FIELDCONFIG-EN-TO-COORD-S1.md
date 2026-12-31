@@ -5840,3 +5840,5 @@ LESSON: Flinders English: compare newest same-address stored hash and signed own
 Finished: 31 Dec 2026, 23:04:39 AEDT
 
 STARTED 31 Dec 2026, 23:52:33 AEDT · restart · English-only mandate and independent gate check; continue claimed university from durable checkpoint.
+
+CLAIM 31 Dec 2026, 23:54:18 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · review remaining gap cohort against newest own and companion copies; no replay or activation before independent route.
