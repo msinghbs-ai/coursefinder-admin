@@ -4522,3 +4522,6 @@ CLAIM 31 Dec 2026, 12:08:36 AEDT · Central Queensland University · Nepal P0 un
 
 
 HANDED-ON 31 Dec 2026, 12:11:35 AEDT · CQU · academic entry R618 §4 · existing 75/76 draft/no reviewer/activation; 75 one new match on 171 exact signed cell quotes, 76 target scale 4 but 24 changed scale matches, signed draft route unavailable (active-only snapshot); request independent scoped test and one-row writer. Four Nepal keys OPEN, no activate/write/spend; sheet four notes verified. Record e74e407a82a049dcae2402257b7cd7ab35bc9147; LANES 3d4260f32d11b6de5609036ae81d537f2f9fc29c. India and global untouched. Next UNSW 88 exact country keys per R615.
+
+
+CLAIM 31 Dec 2026, 12:14:01 AEDT · UNSW Sydney · academic entry only · India/Nepal/global separate · R615 §4 · current read-only preflight (before claim) re-identifies 79 own-code selector pages of current stored strict-missing cohort, one wrong-code; original 88 not explicitly enumerated in S1-AE 23:40. Will record diagnostic and reconcile outstanding exact keys, no new capture, no switch.
