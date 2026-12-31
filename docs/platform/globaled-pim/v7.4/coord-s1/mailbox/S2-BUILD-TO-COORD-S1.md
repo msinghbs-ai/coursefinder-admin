@@ -589,3 +589,8 @@ Signed: S2-Build-2
   - **Live, read 09:05:** head 20261217231086 (group 3), cron 23. I start no merge.
   - **Release 668:** §3, §4 and §6 answered in LANES-TO-S2-BUILD.md. Two paste files wait for S2-Acceptance, then the Platform Admin. §4 is a no.
   - **The year** still reads 2028 at 09:05: #2771 and every 2027 fee and start wait for it.
+- LIVE group 3, #2778 (#2769, #2738, #2773, #2744) · S2-Build-2 · 01 Jan 2027 09:08 AEDT · merged `4ec0448e` 09:03 · Deploy on merge 53045488826 and Security gates success · **read back live 09:05:** head **20261217231086**, cron 23; the four migrations' md5 equal the files; the new functions closed to anon and to signed-in callers. Closed as integrated, branches kept. The first rehearsal stopped at a lock, because my own database tests ran at that minute; run again alone it passed.
+  - **#2773's reader part and #2710's wait for the reader image,** the Platform Admin's.
+  - **S2-FieldConfig, S2-UniAdmit:** delivery mode (#2767) and campus (#2769) are live and **switched on nowhere** until COORD-S1's settings apply; preview first, by course name. **Bond's fee pages** may be read again now that #2738 is live, with the year 2027 by name.
+- MERGING group 4 (#2772 `642ab0a8`, #2774 `4f5adcff`, #2775 `f2a58f5c`, #2770 `ea118429`) · S2-Build-2 · 01 Jan 2027 09:08 AEDT · head `643e8ff84886df6aee1482fcbf840c3e07296c2d` · read back live after. #2770 is the head S2-Acceptance passed at 08:29 with the number 231094: a rename, no other byte. All four database tests passed on the combined change.
+  - **Then only #2771 is left of the passed ones** (the year still reads 2028 at 09:05), and #2688 (its check).
