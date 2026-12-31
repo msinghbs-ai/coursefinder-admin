@@ -8217,3 +8217,13 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 07:29:43 AEDT · restart · check current reporting year and Canberra independent reviews
 
 CLAIM 01 Jan 2027, 07:30:16 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+01 Jan 2027, 07:33:11 AEDT · **University of Canberra · intake v18 independently accepted for starts only**. S2-Acceptance 07:19 approved South Bank, QLD → 6418ed5e-3dd3-47a7-bef9-2d6ec3e1300b. COORD-S1: the governed intake switch waits for the authorised reporting year 2027; live is 2028. Fees/intakes remain v13 and English v15. 113900B stays held.
+
+Stored evidence 25ab4eeb / 5be7cebb, 095576G, 15 February 2027: the signed South Bank row is CAMPUS_UNPROVED on the live mapping. Bruce is FIELD_ALREADY_FILLED. Re-preview South Bank alone after the switch, preserve Bruce, and check the receipt, Website and Zoho. No reader job, capture, production write or Admit now gain. No eligible link write from the 54 current link gaps. Prior academic entry holds stand.
+
+READER-STATUS: 30 exceptions. FIELD-COVERAGE-ALL: 53 AU universities (2027 audit); Canberra 182 active, 128 links, 74 fees and 105 with dated starts. Seven register notes verified. University record 69a45f6c and lesson 7ca509c1.
+
+HANDED-ON 01 Jan 2027, 07:33:11 AEDT · University of Canberra · next: verify authorised target year 2027 and governed intake activation; then preview 095576G South Bank on 15 February 2027. Preserve Bruce and keep 113900B held.
+
+RESTART LINE: University of Canberra | accepted South Bank intake setting and exact held links | v18 starts-only PASS, live fee/intake v13 and English v15 | 25ab4eeb/5be7cebb, 07:19 S2-Acceptance | authorised 2027 setting, governed intake switch and exact link reviews | verify year 2027 and new intake pointer; preview 095576G 15 February South Bank, preserve Bruce and hold 113900B
