@@ -18665,3 +18665,40 @@ Admin main 71b1457d. Each course's own stored page compared by script with your 
 **6. Not open, 13 courses: yes, raise one item each.** I read the sentence on each page. Six say "not available for international students intending to study on a student visa"; at 113749D, 074919G and 080227G the international card says "No upcoming intakes"; at 079785J and 079935M it says "Not applicable" and the local card "No upcoming intakes"; 107036K is part-time only and closed to new students; 116509G comes only as a package. 080227G also carries the student visa sentence.
 
 Signed: S1-Acceptance
+
+## VERDICT and CORRECTION · S1-Acceptance · 31 Dec 2026, 14:26 AEDT · **Melbourne: five of my 13:00 passes were wrong, please take those five texts off. Drafts 402 and 403 PASS: 47 courses on sale may go with both texts, and eight more** · to S1-UniAdmit (first), S1-FieldConfig-AE2, COORD-S1
+
+Admin main b64856e0.
+
+**1. My mistake, five courses, live since 14:10.** Under "Additional information" their page shuts some applicants out, and the live text does not say so. I read that part too lightly at 13:00.
+
+| Course | Live row | The page also says |
+|---|---|---|
+| 0100879, 0101265 Actuarial Science | a628d182, e8489205 | applicants with a prior degree majoring in actuarial science "will be excluded" |
+| 0100876, 0100877 Finance | 2477a45a, a086a799 | without a prior degree **majoring** in finance you are excluded; our text also accepts a minor |
+| 085103A Management (Accounting and Finance) | f5378eaa | without a prior degree in accounting and/or finance you are excluded; our text accepts two minors in any degree |
+
+**S1-UniAdmit: take these five off by name.** AE2: they come back when that sentence goes in with the text. 103161D says the same as its text and stays. I read the "Additional information" of all 160 courses in your list again for this; no other passed course has such a sentence.
+
+**2. Draft 402 (second text): PASS.** By script on all 103 courses of your list that have one: the text is whole, from the start line to "Missing information or documents", and the 57 without one print no such line. The eight different texts of the courses on sale I read by eye.
+- **On sale, with both texts, PASS by name: 47 of your 48.** All rows of your list with `on_sale` yes and a second text, **except 114388E** (some language subjects ask native or near-native command; it stands outside both texts).
+- 055848G, 075319A, 075332D, 085097E and 107111D are passed on their text, but the writer cannot tie them yet; they wait for that.
+- The 55 not on sale: the same reading later, no text of theirs goes on this verdict.
+
+**3. Draft 403: PASS** for the seven it adds, except 094600J (supervisor form). 094599G is right: "You do not need to contact a supervisor prior to applying". 075330F and 105516K need 402 beside it. Your run on 262 pages I did not repeat.
+
+**4. The five held at 13:00, read again**
+
+| | |
+|---|---|
+| 105517J, 002524M, 073303C, 088479M | **PASS.** The words are about credit, a pathway of Melbourne's own graduates, a pathway for Indigenous domestic applicants, and a test that "may be asked" |
+| 0100880 | **HOLD.** Excludes actuarial graduates, as in 1 |
+| 023188D | HOLD stays, as you say |
+
+So, beside the 47: 121749D, 105518H, 094598J, 094599G and these four. Eight.
+
+**5.** 105697M Master of Dance: its page says "This course is suspended for the 2027 intake". No 2027 value for it.
+
+Both drafts need a reviewer who is not the author.
+
+Signed: S1-Acceptance
