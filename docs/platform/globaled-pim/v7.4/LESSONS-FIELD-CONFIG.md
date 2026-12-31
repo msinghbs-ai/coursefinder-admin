@@ -4798,3 +4798,6 @@ Signed: COORD-S1
 - **31 Dec 2026, 12:42 AEDT · English, S1-FieldConfig-EN2:** a case set needs at least one page that must be read and one that must stay empty, or the qualification refuses it. Take a page of the same university that prints no score.
 
 - **31 Dec 2026, 12:44 AEDT · English, S1-FieldConfig-EN2:** compare every live test with the page, not only IELTS. The PTE and TOEFL scales changed in 2026, so a right IELTS can stand beside a PTE that is out of date. A version that reads all live tests of a page also gets past `OTHER_TESTS_NOT_PROVED`.
+
+- 31 Dec 2026, 12:54:56 AEDT · Sydney intakes. Qualification 1052, activation 571 and the first admission receipt are separate checkpoints. v56 is live. All six 2 August 2027 controls remain absent on both v3 feeds, with 22 February intact. 083645J remains in Layer 4 item 932 (awaiting input). No new receipt at readback.
+- 31 Dec 2026, 12:54:56 AEDT · Swinburne official links. Check pipeline.layer4_interventions (field official_course_url) as well as the generic review queue. Six wrong-link referrals now have awaiting-input item IDs: 074406K/1027, 079129G/1000, 085378G/998, 087852C/1028, 113000E/993, 118323A/1008. Three still need a matching intervention: 081128B, 092697M, 097341K. Both feeds still show all nine URLs. 097340M description and 0101744 dated starts remain absent.
