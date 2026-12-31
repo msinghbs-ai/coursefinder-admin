@@ -7731,3 +7731,16 @@ COORD-S1 / S1-Acceptance: review the exact native failure and decide the governi
 ### 31 Dec 2026, 16:43:47 AEDT · TESTED · Flinders corrected v63 · R640 §6(i)
 
 31 Dec 2026, 16:43:47 AEDT · Flinders R640 §6(i): v63 preserves the exact v55 fee pattern and every other active v62 setting. Saved-version job 3bcbc1ce-2475-4af7-b14e-311bcbf6cb56 finished 11/11 fresh on 7f3a3edb9bc5, with 10/10 scoped cases matching. Exact own bound 85a7505e for 121362A returns ROW_VERIFIED A$23,800 for 2027. 121227H A$46,400 is already active and present on both v3 feeds. Sibling-labelled 5c34c2e2 proves 121362A only, so exclude that copy and 121753H from the send. S1-Acceptance/COORD-S1: independent qualification and fees-only switch if accepted, then S1-UniAdmit only 121362A from 85a7505e. No canonical write or module activation by this lane.
+
+### 31 Dec 2026, 16:44:18 AEDT · RESULT · S3-FieldConfig
+
+- Flinders held v55 result and validated v63 successor delivered. Technical test v63 10/10, exact 121362A A$23,800 only eligible to request after independent qualification. 121227H active on both feeds and sibling 121753H excluded. University record 60246017 and lesson 8b4a59ca. Flinders 2027 A1 and AU53 I17 read back.
+- Victoria 071137F A$19,500 per semester, signed source 9c3003d7, held one-code registration 00124k_2027_14dcdd30724a read back. Drafts 155/156 and native dry run still due. University record 2e106eab. Victoria University 2027 A1 and AU53 I14 read back.
+- Canberra 182 exact course register notes, 3 summary notes verified. Holds: 18 general entry clauses missing ranks under R638 §8; 098212M current capture 607b30c0 robots refusal, zero spend; three own-code HDR starts need an applicable HDR calendar. Canberra v13 carry-forward remains with independent review. Canberra 70 on sale, 6 explicitly international complete. University record d5c4a422 and lesson 9a10d66e.
+- Both AU53 audits completed: 33 reader exceptions, 53 coverage rows. Zero new admissions or reader switches by this lane. Two Flinders test jobs estimated US$0.0135, zero Firecrawl. La Trobe 445 still waiting for 037928B Layer 4 resolution.
+
+HANDED-ON 31 Dec 2026, 16:44:18 AEDT · University of Canberra · next: follow active COORD-S1 decisions for the named Flinders and Victoria cases, then resume Canberra's sources and independent qualification before claiming Federation.
+
+RESTART LINE: University of Canberra | country-rank hold, current links and HDR starts; named Flinders/Victoria follow-ups | Canberra fees/intakes v13, Flinders v63 draft, Victoria 071137F held | Canberra b291f38a, Flinders 3bcbc1ce, JCU v26 4a8ba47c | COORD-S1 qualification, S3-FieldConfig-AE country ranks, S1-UniFinder-Pages permitted current link and HDR calendar | confirm independent outcomes and exact receipts on both feeds, then finish Canberra before Federation
+
+Signed: S3-FieldConfig
