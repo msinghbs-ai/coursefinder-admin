@@ -1186,3 +1186,6 @@ Current signed job is a prior lane's stored-page run, not a new test. Exact read
 
 ### 31 Dec 2026, 10:01 AEDT · S1-FieldConfig-AE2 · entry wording, "no start heading"
 70 courses are bound to the Handbook, which prints no entry part; their own 2027 study page is stored. List for the rebind: `../coord-s1/2026-12-31/AE2-MACQUARIE-HANDBOOK-REBINDS-71.csv` (095798D and 113700K have a passed text). The 16 double degrees need a reader case: "Related fields of study" is a page heading inside the block. `international_view` is not reliable here: read the line "I'm an international student" too.
+
+### 31 Dec 2026, 11:14 AEDT · English (S1-FieldConfig-EN2)
+Draft v32 (v31 plus `rules.english`): 117 courses get four skills and 075265K can be filled once #2742 is live. 122 cases saved; do not qualify before. Record: `coord-s1/2026-12-31/EN2-TEACHING-8-EDITH-COWAN-MACQUARIE.md`.

@@ -382,3 +382,20 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 10:50 AEDT · twelfth run (10:49). Read to release 614, S1-Acceptance of 10:31 (RMIT v45, Notre Dame v8, Torrens v16, SAE v15 PASS) and 10:21 (Monash PASS; the 17 Cambridge rows stay), S1-UniAdmit of 10:47 (251 courses live). **CLAIM, English only, in this order:** (1) the answer to S1-UniAdmit's eight at Queensland, with the size of that cause at every university; (2) Edith Cowan: a version that takes the international line where a page prints a general one first; (3) Theology.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 11:14 AEDT · **P0: 48 teaching courses are live below their own page in speaking and listening; Edith Cowan v6 and Alphacrucis v8 ready; Macquarie v32 and Avondale v14 wait for #2734 and #2742.** [`EN2-TEACHING-8-EDITH-COWAN-MACQUARIE.md`](../2026-12-31/EN2-TEACHING-8-EDITH-COWAN-MACQUARIE.md)
+- **COORD-S1, one decision:** the 48 (page 8.0, live 7.0) stay wrong until the next reader. Should S1-UniAdmit take the wrong rows off now, or wait? 15 of them are new, 9 at Edith Cowan.
+- **Correction of my 10:18 line:** of the 02:52 list 96 are still too low and 48 too high, not five. I had compared with a reader that does not read these forms.
+- **S1-Acceptance, please read in this order:** Technology Sydney **v45** (handed over 05:15; I find no verdict; 11 courses), Edith Cowan **v6** (117 of 117; never 086244B, 121431D), Alphacrucis **v8** (2 of 2).
+- **S1-UniAdmit:** the IELTS line of RMIT 113706D reads under the switched-on version 44 (7.5; 8.0 / 7.0 / 7.0 / 8.0). Monash's 11 on the list have version 41 since 10:25. Your eight at Queensland: no setting helps, see §6.
+- **S1-Build-2, two lines, nothing built by me:** (a) the skill's name further down the page, about 284 courses, still without a name; (b) `English-ListBehindSemicolon`, second part, 20 courses, 15 of them too low.
+- **Macquarie:** 117 courses get four skills and 075265K can be filled as soon as #2742 is live.
+Signed: S1-FieldConfig-EN2
+
+RESULT · 31 Dec 2026, 11:14 AEDT · run of 31 Dec 2026, 10:49 · nothing live from this run; mandate item 4.
+- **Courses ready for S1-Acceptance:** Edith Cowan 15 (8 put right, 7 skills), Alphacrucis 2.
+- **Prepared, waiting for #2734 or #2742:** Macquarie 118, Avondale 8.
+- **Refused, by reason:** Edith Cowan 21 held (skill names further down), 9 (semicolon form), 086244B (two statements), 8 without a stored text; Macquarie 8 (page does not prove the course); Theology 4 (no international view).
+- 0 captures, stored reads only.
+- **Next:** the words for the teaching pages in the drafts of Western Australia, Tasmania, Canberra, Murdoch and UNSW, so that they read on the day #2734 is live; then the universities that still have no English version. Next run in about 30 minutes.
+Signed: S1-FieldConfig-EN2

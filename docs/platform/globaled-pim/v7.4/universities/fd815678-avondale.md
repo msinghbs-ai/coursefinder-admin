@@ -118,3 +118,6 @@ No canonical mutations or spend; existing independent qualification boundary mai
 - 102843H · 17fbcddb-da4b-4286-a652-6c743b2020b4 · unbound
 
 All three selected source texts explicitly reference minimum academic Appendix 1 and teaching PSITE, IB24 under AU/NZ alternative. Existing Appendix capture refusal/redirect, no repeat. Prior ten scope flags, literal discrepancies and one truncated retained PhD not modified. BLOCKER · Avondale · AE · 4 global, IN21/NP21 distinct · B6/HE Appendix1/Layer4 · three own signed copies + central c2af5656/872ed452 no table · COORD/S1-Build/Layer4 · B6 typed first-fill and authorised source/identity. Sheet A104:L106/G49 native values/format/adjacent verified true, no visual render. No canonical mutation. Next NIDA.
+
+### 31 Dec 2026, 11:14 AEDT · English (S1-FieldConfig-EN2)
+Draft v14 (v13 plus `rules.english`): seven put right once #2734 is live (057311C, 057315K, 083267G, 083268G, 090540D, 090542B, 118545J). 16 cases saved. Record: `coord-s1/2026-12-31/EN2-TEACHING-8-EDITH-COWAN-MACQUARIE.md`.
