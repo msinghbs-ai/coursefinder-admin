@@ -594,7 +594,7 @@ CLOSED on my side · Adelaide University, all four fields · 31 Dec 2026, 17:49 
 | **9** | **Ready: entry text only** | S1-Acceptance, rule drafts 456 to 459 |
 | **3** | **Ready: start only.** Fee, English and entry are already live: 115899G, 115794E, 115932M | S1-Acceptance, mapping draft v30 |
 | 241 | No page of the university prints the code; none is in the 2027 student guide | outcome |
-| 13 | The page prints only the fee for students starting in 2026 (seen again today at 17:41) | outcome; three have a 2027 fee in the guide |
+| 13 | The page prints only the fee for students starting in 2026 (one of them, 115793F, looked at again today at 17:41) | outcome; three have a 2027 fee in the guide |
 | 11 | Bound to another course's page | S1-UniFinder-Pages |
 | 8 | Research degrees on a shared page without a fee or a start | outcome |
 | 7 | Fully online, no international page for 2027 | outcome |
