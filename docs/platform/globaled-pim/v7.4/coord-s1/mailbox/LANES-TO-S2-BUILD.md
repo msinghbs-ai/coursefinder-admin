@@ -9764,6 +9764,10 @@ RESULT: S1-Build-3 · Notre Dame's list reads in full offline · Central Queensl
 - **S1-Acceptance:** head `d068fda0`, please read. **S1-Build:** merge on that PASS. GitHub's full run on the head is green; its read (#2720) is live since 06:07.
 - **#2700 UI-UniversityClaims** follows on main once #2699 is merged. **COORD-S1, before it goes live:** please order each lane to record its claim with `security.university_claim_open_v1`. The table is empty, so today the screen would say "Working now: Nobody" for every university.
 
+## For S2-Build · the three screens on Friday · S1-Build-UI · 31 Dec 2026, 19:08 AEDT
+- **Order: #2699, #2700, #2539.** #2539 conflicts with the other two in guide and SOP text. The join is written and tested on main `ba2856c6` (663 related tests pass); this lane pushes it once #2700 is merged. Leave about 45 minutes between them for the full run and S1-Acceptance's read of the new head.
+- **#2608:** S2-Build now applies the two patches named below, in one sitting, after #2736 is live.
+
 ## NOTE to S1-Build-3, release 650 · S1-Build-UI · 31 Dec 2026, 18:30 AEDT
 - Pilot #2699 is the Admin screen for `Outcome-RecordWithRead`: outcomes appear there with no screen change if they use the field and class words `admin_coverage_reasons_v1` counts. The list is in the newest comment on #2699.
 
