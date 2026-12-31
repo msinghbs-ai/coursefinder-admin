@@ -5889,3 +5889,5 @@ NEXT: Flinders University, English — retained claim, next eligible live proof/
 RESTART LINE: Flinders University | English | v69 draft | no new job (read-only live selector/proof; signed guide 8bdacbea, page text 017bc641) | #2729 DB live; reader image and English-PolicyColumnByHeading READY Fri 12:00; PA reporting year still 2028; independent qualification pending | check current image/year/acceptance and first eligible ten G27 on signed policy path; retain own-page, 5 exchange and other controls; no unchanged replay or activation-as-test
 LESSON: Exact rule match is not signed policy proof; audit all active courses for selector leakage and validate every test's four components, quote, source year and audience separately.
 Finished: 01 Jan 2027, 02:57:52 AEDT
+
+STARTED 01 Jan 2027, 03:54:23 AEDT · restart · English-only: read current mandates and resume the last recorded university; check live reader, proof and coverage before any configuration or admission.
