@@ -4742,3 +4742,7 @@ Finished: 31 Dec 2026, 22:07:41 AEDT
 Signed: S3-FieldConfig-AE
 
 STARTED 31 Dec 2026, 22:53:40 AEDT · restart · fresh mandated academic-entry audits; changed independent gates and next eligible university, India/Nepal/global separate.
+
+
+CLAIM 31 Dec 2026, 22:56:40 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · academic_entry IN/NP/global · changed prerequisite only: 22:47 exact master/exit award link evidence; inspect separate entry scopes and current consumers, no link edit or unchanged rank HOLD replay.
+
