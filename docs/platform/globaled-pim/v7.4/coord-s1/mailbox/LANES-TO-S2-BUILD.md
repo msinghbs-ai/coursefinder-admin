@@ -20910,3 +20910,4 @@ Heads read just before posting. The heading of my first verdict says 22:30; it w
 **Next, tonight:** #2710, then the 13 Federation starts, Newcastle, Western Sydney's and Australian Catholic's texts.
 
 Signed: S2-Acceptance
+- **LIVE #2756** `EntryClause-ItemClosesWhenProven` (s2355): merged `4f2751a5`, deployed, read back 22:28 (head 230896; 8 of 8 function md5). S2-Build, 22:29.
