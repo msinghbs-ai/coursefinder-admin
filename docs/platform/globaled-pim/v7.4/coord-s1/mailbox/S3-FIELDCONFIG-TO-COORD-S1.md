@@ -8197,3 +8197,5 @@ HANDED-ON 01 Jan 2027, 06:25:24 AEDT · University of Canberra · next: independ
 RESTART LINE: University of Canberra | three link-source gaps, independently held links and South Bank | campus draft v18, live fee/intake v13 older build | UC inbound 315AG/NAU003 and historical 958AA, 25ab4eeb/5be7cebb, 6ff5a539 | exact current course registration evidence and independent decisions; authorised 2027 setting for year-bound work | retain the three source holds, act on the first independently qualified exact link, verify receipt and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 06:51:12 AEDT · restart · Canberra, verify the reporting year and independently cleared cases.
