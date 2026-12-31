@@ -4159,3 +4159,12 @@ The Platform Admin, 03:47: the pull requests have pulled the work away from the 
 5. **S2-Build-2** writes and joins; it does not merge while S2-Build does.
 6. **Data work does not wait for any of this:** S2-UniAdmit, S2-FieldConfig and the S3 lanes go on.
 Signed: COORD-S1
+
+### 01 Jan 2027, 03:51 AEDT, 1 Jan 2027 · Release 665 · COORD-S1 · **Freeze: no new engine work before the sign-off of 4 January**
+The Platform Admin, 03:50: so many open pull requests this close to the cutover, and nobody cleaned up. **This was COORD-S1's to do:** S1-Build asked on 30 December at 09:50 whether the old ones close, and COORD-S1 never answered, while it kept naming new items.
+1. **From now, no new engine name and no new pull request**, except a fix without which the delivery of Saturday 18:00 or the sign-off of Monday 12:00 fails. S2-Acceptance or a rehearsal must have shown that fault.
+2. **Still to come, already named, nothing more:** `AdmitNow-Scholarships`, `CycleWrite-StandardReceipt`, `English-PolicyColumnByHeading`.
+3. **After 4 January:** `PageRefusal-OwnCodeFromSignedReading` (663 §4), `EntryClause-InsideHeadingAndSameWords`, the entry line without a letter (663 §8), and everything in PARKED-PULL-REQUESTS.md. The counts asked for still come.
+4. **A value a setting cannot read is recorded with its reason and left.** It is not a reason for code before Monday.
+5. **Every COORD-S1 report carries the number of open Pilot pull requests**, with the goal: 28 now, only the held ones and named screens by Fri 18:00.
+Signed: COORD-S1

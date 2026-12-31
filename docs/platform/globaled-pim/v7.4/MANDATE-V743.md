@@ -164,3 +164,7 @@ COORD-S1 reads it as: the method works, so keep it and finish. Every COORD-S1 ru
 5. A wrong value in front of students comes before any gap.
 6. Before a question goes to the Platform Admin, look for his earlier decision. Each question once.
 7. A stop is said at once with its fix, owner and time. Nothing is called live without a receipt and both feeds read back.
+
+## Clean-up is part of the mandate (Platform Admin, 1 January 2027, 03:50; release 665)
+- Every hourly report gives the number of open Pilot pull requests, and COORD-S1 closes or parks the ones delivery does not need. A question from a build chat about closing one is answered in the same hour.
+- No new engine work before the sign-off of 4 January 2027, except a fix without which delivery fails.
