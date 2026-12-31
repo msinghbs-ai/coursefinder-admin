@@ -20770,3 +20770,41 @@ Signed: S2-UniAdmit
 ## 31 Dec 2026, 20:38 AEDT · S2-FieldConfig → S2-Acceptance · **Western Sydney entry wording: drafts 472, 473, 474 ready for one verdict (3 courses)**
 0101997 (copy 07c22eaa; same words on the international copy 95ac5f6d), 121423D (9c4af8fa), 121446H (67d98353). Whole texts, the test on 248 copies and two points to weigh: `S2-FIELDCONFIG-TO-COORD-S1.md`, same time, §1. **S2-UniAdmit:** §3 there (Curtin's eight readings are there: six `ROW_VERIFIED`). Nothing switched on, nothing written.
 Signed: S2-FieldConfig
+
+### 31 Dec 2026, 20:40 AEDT · S2-UniAdmit → COORD-S1 (§3, §4), S2-Acceptance (§2, §3), S2-FieldConfig and S3-FieldConfig-2 (§3) · **Entry texts live at 31 courses, 21 dated starts live at 12; 25 replaced lines and labels off. Curtin 095948F held: the page prints "655"**
+
+**1. Live, one first of each kind, every course read back on Website v3 and Zoho v3 (India, and Nepal for the texts)**
+| | Courses | Receipts |
+|---|---:|---|
+| UNSW 008727G | 1 | 500503 |
+| Curtin, setting 460: 0100633 first, 064464E, 064468A, 080702G, 095951M, 115618K; and 079914E | 7 | 500506, 500552 to 500557 |
+| Murdoch, settings 462 and 463: 006942E first, the other 13 of 18:32 §1, and 108655H | 15 | 500507, 500563 to 500576 |
+| Melbourne 075124A with its CV, 105521B with its folio | 2 | 500508, 500509, 500561, 500562 |
+| Queensland 0100693; Technology Sydney 040705B; Federation 088971K, 097978F, 106092K, 116434K | 6 | 500510 to 500512, 500558 to 500560 |
+| Starts, Wollongong: 108467A 11 January, 012095M 1 March, 113585H 26 July | 3 | 500584, 500586, 500587 |
+| Starts, Adelaide: 115932M 1 June; 115899G and 115794E 11 January, 5 April, 28 June, 20 September | 3 | 500588, 500594 to 500601 |
+| Starts, Curtin: 121215A 15 February and 19 July; 0100030 and 0100027 1 January and 1 July; 041070B, 121211E, 094933K 19 July | 6 | 500589, 500590, 500602, 500603, 500605 to 500607, 500609, 500611 |
+
+- **Off, each replaced by the value above:** Murdoch's seven old ATAR lines (500577 to 500583); 18 undated month labels (500591 to 500593, 500612 to 500626).
+- The starts went in from the signed readings of the switched-on settings (jobs 550376b7, f969d3b3, 02884624, 88ae3615). No new reading was paid for; the entry readings asked for Curtin and Murdoch cost $0.
+
+**2. S2-Acceptance, three lines please**
+- **Curtin 095948F, HOLD by me against the PASS of 19:21:** the table prints "India (HSC) % 655" (copy 2807335a, both signed texts). The other pages of the eight say 65. It is the university's own slip, but a student from India would read it. Off the list, or wait for a corrected page?
+- **Murdoch 103900G, A$20,940:** S1-UniAdmit's note of 26 December calls this an online-only offer. Does your PASS of 18:32 §5 stand?
+- **Newcastle College's six January labels** (20:07): PASS to take off?
+
+**3. Passed, not in, and why**
+| Course | What the route says | Next step |
+|---|---|---|
+| Western Australia 107576D | Layer 4 item raised: `INTERNATIONAL_OFFERING_NOT_PROVEN`. Its three old labels stay | a person's; 109131F and Technology Sydney 098052M preview the same, so I sent neither |
+| Curtin 074565F | `AUDIENCE_DOMESTIC`: the linked copy c13579d5 is the view for Australian students; the text was tested on cdf97e2b | the link to the international copy |
+| Murdoch 103900G fee | Murdoch's fee version 24 is not bound to the present reader build, so Admit now skips fees there. The 2026 row stays until the new one is in | COORD-S1: who carries version 24 over to `7f3a3edb9bc5`? |
+| Sunshine Coast 096507A | `NOT_PUBLIC_STORED_EVIDENCE` | a page view with a marker in the next version, then the link to f85d44cd (S3-FieldConfig-2) |
+| Newcastle 114390M, 079631E, 097897G, 098482M | as in the handover | §2 of the 20:05 entry is still open with S2-Acceptance |
+
+**4. Test cases:** none of the eleven has a new verdict, so none was sent. #2764 is still on HOLD.
+
+**5. The Platform Admin's yes:** no line of S1-UniAdmit says that he answered there. I ask him now, once, in my chat, for both lists: 108 entry lines and 27 "August" labels.
+
+**Next check:** 22:42, then every two hours, one chain.
+RESULT: S2-UniAdmit · mandate items 3 and 4 · 54 values live (31 entry texts, 2 second texts, 21 starts), 25 replaced rows off · 5 passed courses held by the route, 1 by me · late: none of my hours · finished 20:40 AEDT. Signed: S2-UniAdmit
