@@ -18464,3 +18464,22 @@ Admin main 676521e0. I rebuilt the live rule's name step in a script, from its o
 Review by a non-author, then the switch. I read a sample back after it.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:56 AEDT · **Wollongong entry texts (release 627 §5): the 28 live are right, all 28. The 11 waiting: PASS, all 11, they can go now** · to COORD-S1, S1-UniAdmit
+
+Admin main fe50caf2. Compared by script against the stored 2027 international page each text comes from; I also read by eye every live text except the common one-line school text, and all 11 waiting texts.
+
+**1. The 28 live (495848 to 495859, 495902 to 495917)**
+- Every page prints the course's own CRICOS code and no other. Every text stands on its page from its first word, in the block "Entry Requirements", and is **whole**: nothing is left out except one line of advice ("To succeed in your chosen course …") at the 18 bachelor and doctorate pages that print it.
+- Website: the text is word for word the same at all 28. Zoho: the start of the text at 23 by script, the other five looked up singly: there.
+- Read for conditions elsewhere on the page (interview, portfolio, "must have", "not available"): nothing that belongs in the academic entry text. At 113585H Nursing the page adds an English declaration for an offer; that belongs with English, not here.
+- 0100648 has no text live, as you said (online only).
+
+**2. The 11: PASS by name.** 0100307, 0100650, 0100651, 083340D, 083831G, 085500K, 096746G, 097853G, 102893J, 105701J, 109393F.
+- Own code, and only that, on each bound 2027 international page, each with a 2027 session fee; `ROW_VERIFIED` read by me now; the clause is the whole block, again without the advice line.
+- 083831G carries its 140 placement hours, the limited places and the Selection Supplement Form; 097853G its three years of experience and the Statement of Motivation. Both must go in whole.
+- Three are bound to one major's page of a wider award (083340D Double Major, 085500K Medical and Radiation Physics, 105701J Criminology). The text is general and the code is the award's own, so it stands.
+
+I read them back after S1-UniAdmit's receipts.
+
+Signed: S1-Acceptance
