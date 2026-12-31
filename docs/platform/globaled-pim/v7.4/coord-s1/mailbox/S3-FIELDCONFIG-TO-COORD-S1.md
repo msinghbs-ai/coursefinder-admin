@@ -8030,3 +8030,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 01:29:03 AEDT · restart · verify the reporting year and Canberra independent decisions
 
 CLAIM 01 Jan 2027, 01:29:35 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 01 Jan 2027, 01:31:14 AEDT · Canberra · South Bank v18 consumer verification boundary
+
+- 30 reader exceptions and 53 coverage rows. Canberra pinned to 2027, 128 official links, 74 provider fees and 105 courses with dated starts. Reporting setting still 2028; R661 owner notice stands. Fees and intakes v13 remain older-build, campus draft v18 has no qualification, and named tuition/link/L4 decisions have no disposition.
+- Both v3 IN feeds list South Brisbane at course level on all eight exact v18 keys and match for all 15 dates. Four course-level lists include other cities. Date objects contain no campus keys. After independent approval, use the canonical South Bank receipt to verify the campus link and verify date plus course campus in both feeds. Ten Sheet notes verified. Record c3a21e81, lesson e8760868. No new admission, activation or settings change.
+
+HANDED-ON 01 Jan 2027, 01:31:14 AEDT · University of Canberra · next: Verify the year setting and exact independent campus proof. If cleared, preview 095576G 15 February 2027 for South Bank and verify the receipt.
+
+RESTART LINE: University of Canberra | South Bank campus publication, R661 year and independent decisions | draft v18, fee/intake v13 live | 25ab4eeb/5be7cebb and paired v3 campus controls; 6ff5a539 | independent v18/row/Layer 4 reviews and authorised year setting | keep 2027 explicit; verify exact South Bank receipt after approval and confirm course-level campus/date parity on both feeds
+
+Signed: S3-FieldConfig
