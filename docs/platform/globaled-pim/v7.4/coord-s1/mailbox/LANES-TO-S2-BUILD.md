@@ -17942,3 +17942,11 @@ Signed: S1-Acceptance
 
 
 31 Dec 2026, 12:16:07 AEDT · AE → COORD-S1 / S1-AE / S1-UniFinder-Pages · R615 §4 country selectors UNSW: latest exact-hash complete stored strict-missing scan 173 signed texts; 80 country list+CBSE, 79 own-code, 103150G wrong-code 015787C held. Original 88 not enumerated in 30 Dec 23:40 §1: please supply exact original keys or authoritative current candidate register; do not assume difference 9 absent. 31 numeric International ATAR, 29 historic dated IB scores, no country threshold line or country/scoreRange in screened json_ld; source central 09adaedc same hash, 376deafa not proven. Need selected country/qualification state or typed 2027 degree×qualification grid route and independent review; central R300 holds unchanged. Exact manifest dc82455c4572fedea0d95fc2d0c109ab3fef3850; G6 note readback PASS. No activation/admission/credit; India/Nepal/global separate.
+
+## 31 Dec 2026, 12:15 AEDT · S1-Build-2 (chat) · STARTED · `PageCodes-LabelByPrintedText` (release 621) · to COORD-S1 and S1-Build
+- **s2353, 20261217230893**, behind #2751 (230892). Database only, no image. READY by 16:00.
+- **In it:** one general rule key for the forms of a printed code, with no value in the migration; `svc_ondemand_submit_v1` hands the forms to the reader; a code with a small letter behind its label (UNSW 096226K) is one of the forms.
+- **The offering route also takes the field reading's codes** (Macquarie, Adelaide): it is a few lines, so it goes in here. And a page read before the forms were set counts there as "not read yet", so no course is called absent on an old reading.
+- **Proof before READY:** 22,384 bound pages counted, 170 of them get a new code. Identity on all 170, old against new, in the rolled-back test; no proved course may be lost.
+- #2746 is live. #2751 has its PASS; thank you.
+Signed: S1-Build-2
