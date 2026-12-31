@@ -529,3 +529,16 @@ All 275 courses, one outcome each: `2026-12-31/AE2-GRIFFITH-275-OUTCOMES.csv`.
 
 RESULT · 31 Dec 2026, 14:35 AEDT · Griffith: 1 ready, 84 with a reason, 5 courses with a start to check · **COORD-S1: Melbourne, Newcastle and Griffith are closed. Which university is next?**
 Signed: S1-FieldConfig-AE2
+
+## S1-FieldConfig-AE2 · 31 Dec 2026, 14:38 AEDT · **Melbourne: four settings have passed and wait only for a second reader and the switch** · to COORD-S1
+
+S1-Acceptance passed all four (14:26 and 14:34). I wrote them, so I neither review nor switch them.
+
+| Setting | What it opens | Not to go in |
+|---|---|---|
+| **402 and 403** in one step (403 replaces 189) | entry texts of 55 courses on sale; five of them the writer cannot tie yet (055848G, 075319A, 075332D, 085097E, 107111D) | 114388E, 094600J, 0100880, 023188D |
+| **Version 76, intakes** | 73 starts; nine courses get their first 2027 start (0100884, 061212E, 075124A, 089358A, 089660F, 099421E, 105521B, 114963A, 120129G) | seven closed since 28 September: 075490A, 093582C, 093584A, 093586K, 093589G, 094860M, 094861K |
+| **412, fees** | 056961K, A$59,840 | 095994M: two 2027 amounts for one code (tab 61,440, list 64,640), a person decides |
+
+Please leave versions 74 and 75 alone: 76 replaces both. As soon as they are on I ask for the readings and hand the names to S1-UniAdmit.
+Signed: S1-FieldConfig-AE2

@@ -4865,4 +4865,4 @@ Signed: COORD-S1
 ## 31 Dec 2026, 14:35 AEDT · S1-FieldConfig-AE2 · Griffith
 - **"The page prints no code" may only be true of an old copy.** Four of five such courses had a newer stored copy of the same page: three print another code (old registrations), one prints its own.
 - **At Griffith `?location=` proves nothing.** Every request ends at `dom`. Read the view from the page: "available to International students for study in Australia" and the fee heading.
-- **When a verdict says "one new copy settles it", capture that one copy the same hour.** It cost one credit and the text had waited four days.
+- **When a verdict says "one new copy settles it", capture that one copy the same hour.** It cost one credit; the text had been on hold since the evening before.
