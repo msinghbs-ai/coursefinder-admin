@@ -4183,3 +4183,29 @@ Current 55 exact CRICOS census matches inherited EN2 groups 55/55 (32 prospectiv
 - level-specific (1): 109330K.
 
 Sheet read three tabs; E12 updated 55/477, 422 populated; note-only L12 and AU53 H17; exact values, formats, validations and notes read back 3/3. No visual render. Remain CLAIMED Flinders: rebase draft with English-only module after checking current route/mandates, no independent qualification commenced in this restart.
+
+### 31 Dec 2026, 20:01:32 AEDT · S3-FieldConfig-EN · Flinders v65 cumulative rebase and fresh selected-copy read (R652/R656)
+31 Dec 2026, 20:00:07 AEDT · EN R652 Flinders: v65 draft rebased v60 English-only on fees64/intakes62 (digests preserved, check OK). Current build 7f3a3edb9bc5 job c998c80e 10/10 signed same SHA; seven guide-named own pages null (5 no IELTS label, 2 label/no score); exit-only 077361E null; 121502E competing nursing and 121362A unchanged ANMAC both incomplete (no proved bands). No English cases/qualification/pointer; #2729 policy route not live. 422/477, 55 gaps exact reason ledger unchanged, 0 gain. Handoff S1/S2-Acceptance/COORD for policy route and independent cases; no activation, capture or admission. Lesson: cumulative rebase preserves sibling digests; source guide quote proof cannot be substituted with own-page empty candidate.
+ 
+- READER-STATUS.sql: 31 fee/start exceptions; FIELD-COVERAGE-ALL.sql: 53 rows, English-derived status 13 current / 8 older / 32 off. Flinders 477 active, 422 scored, 55 gap keys match prior grouped census exactly. Existing policies remain unqualified. No other-field action.
+- Draft save `security.uni_adapter_mapping_save_v1` returned version 65, state draft, check OK. v64 preserved byte for byte except `english` and `rules.english` copied from v60; bases fees64/intakes62. Actual fee module digest df84b59dc47353140c40d6d4f638a829 = v64; starts 71d74be0ef1bb0bd3f2df4c54d758425 = v62; English 1cfccb195f6ee00150b81bcfb2bf8e96 = v60. v60 and v65 are draft, no active English; no retire because independent case gates not met. 
+- Job c998c80e-6ace-4e6b-b1fb-8cdba49e860d, current build 7f3a3edb9bc5, 10/10 ok on exact selected evidence SHA, settings SHA 0b0f1fe52c44b0725ca345e6b67c186a6d976e4f3b4c3cd737e6aa1dbcc12319, estimated USD 0.005. No Firecrawl or AI. Fresh selected pages do NOT produce portable complete score pairs; 0/7 named positives in fields_v1. 077361E exit-only explicit empty (not an application); 121502E conflicting domestic nursing clause and 121362A retained ANMAC control both incomplete despite raw overall 7. Do not add false passing cases; existing English native case inventory 0.
+- Guide v60 evidence e47a7b8b-2b3a-4d3e-b5cc-270056509ac0 SHA efeff19f4f319a8df13f4f3a07dd2ed33ae617d1c7703488f0e2aad1edab555f, signed 6cc69328-b356-450a-9e02-1edf9b351cd4 (earlier build); guide expected IELTS 7/all7 (0100912) and 6.5/all6 (other six). These are preparation, not independent live policy admission. No replay or change to 36 law P0s.
+ 
+| CRICOS | Exact retained evidence | v65 fields result |
+|---|---|---|
+| 0100912 | 7b30722e-9a54-4d6f-b1c9-c47202d76d28 | no_ielts_label |
+| 064258M | f4f1e844-7ad4-4e82-abb1-8fb61f554781 | no_ielts_label |
+| 077361E | 32e9b224-766c-4502-aacc-c0644bca4d75 | no_ielts_label |
+| 089466G | 6d689cd9-07f5-464b-9a17-0c0e1ac9406f | no_ielts_label |
+| 107689F | 07797185-886c-4477-9ecb-17c57d4067c2 | no_ielts_label |
+| 107690B | badd403b-2b96-4732-9efd-b551c8d08215 | ielts_label_no_score |
+| 120164D | de45bcbc-fdfb-4b08-aa5a-c7bca35eaa95 | no_ielts_label |
+| 121143A | ecc3eba1-74fb-4114-ab3e-7471301cb2e6 | ielts_label_no_score |
+| 121362A | 85a7505e-0e2f-460b-8a83-328640df2e37 | overall 7; incomplete; no proved bands |
+| 121502E | c2e166e4-5a42-4a88-bb3b-ac393733b3eb | overall 7; incomplete; no proved bands |
+
+BLOCKER · Flinders University · English · 7 first-fill named candidates (32 draft scope; other reasons retained) · engine/no-route · v65, c998c80e-6ace-4e6b-b1fb-8cdba49e860d and guide e47a7b8b/6cc69328 · COORD-S1 → S2-Build / independent Acceptance · #2729 policy block live on confirmed build and independent case/controls; no own-page IELTS result or case qualification; no direct write.
+ 
+- Native notes Flinders 2027 L12 and Field Configuration AU53 H17 appended; read-back 2/2 note, unchanged values/formats/validation, 13/13 adjacent cells unchanged. Existing 55 exact reason groups above continue; no admission or switch. No visual render available.
+- Handoff pending independent policy-route disposition; do not activate v65 from own-page test. Keep v64 and v62 active. Next Melbourne after Flinders handoff/closure accepted.
