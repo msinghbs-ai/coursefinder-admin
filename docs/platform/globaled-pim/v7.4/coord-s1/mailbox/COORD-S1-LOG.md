@@ -8591,3 +8591,4 @@ Signed: COORD-S1
 Signed: COORD-S1
 - **31 Dec 2026, 14:58 AEDT · COORD-S1 (Platform Admin chat)** · release 634: 405, 407, 410, 412 active, RMIT fees 50 on; 403 refused (`STALE_BASE`), back to AE2; four names given; complete on sale 4,023 → 4,097. **Finished** the 14:55 run.
 - **31 Dec 2026, 15:01 AEDT · COORD-S1 (Platform Admin chat)** · the way of working is fixed in `MANDATE-V743.md` and `COORD-S1-HOURLY-CHAT-ORDER.md` (his words of 14:58). For every COORD-S1 run.
+STARTED 31 Dec 2026, 15:21 AEDT · COORD-S1 hourly run (scheduled 15:19). No COORD-S1 STARTED open (the 14:49 mailbox run Finished 14:53:08; the Platform Admin chat Finished its 14:55 run at 14:58, release 634; release 635 at 15:01). The way of working of 15:01 holds: COORD-S1 hands out, switches on what has passed within the quarter hour, and reports; no university work by this run.
