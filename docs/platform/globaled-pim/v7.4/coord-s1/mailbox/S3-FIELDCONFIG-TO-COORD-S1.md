@@ -7841,3 +7841,15 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 19:25:20 AEDT · restart · check named link decisions and current fee receipts
 
 CLAIM 31 Dec 2026, 19:25:51 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · resume 18:50 link and intake dispositions
+
+### 31 Dec 2026, 19:33:22 AEDT · Canberra descriptions: 20 stored reads, three unbound overview passages
+
+- Exact gate scan of 58 blank descriptions: 41 NO_BOUND_PAGE, 11 DESCRIPTION_NO_SECTION, six IDENTITY_NOT_THIS_COURSE. Signed c4e45bd8/dd31d34a failed all five exact 2027 legacy positives even with an explicit heading and main scope. 931fb344 read three existing catalogue passages, 090071F/114239G/114240C, but their current bound pages remain refused or empty. The exact 090071F alternate is refused shared_page, and the bound consumer URL still shows the fee list. See 0cfdbe23.
+- S2-Build: Canberra provides another exact control for the existing heading-inventory versus section-reader problem on UTS d52819e0. No new PR name or proposed relaxation of binding/identity. 059330F ed561486 signed page text 8be1697b contains the paragraph within the two headings. The precise legacy markup-loss mechanism is unconfirmed.
+- Both audits ran: 31 fee/intake reader exceptions, coverage across 53 providers. Canberra 182 active, 54 official-link gaps, 108 fee gaps, 77 dated-start gaps, 58 descriptions absent. 019936G, 087835D and 103875C still await Layer 4. Native register notes verified for 12 cells; lesson 08c67948. Zero admission gain and zero capture credits; stored-reader estimate US$0.010.
+
+HANDED-ON 31 Dec 2026, 19:33:22 AEDT · University of Canberra · next: actual existing Layer 4 decisions, then exact stored-copy validation and any eligible dates or descriptions.
+
+RESTART LINE: University of Canberra | exact official links and starts; legacy and new catalogue descriptions | fees/intakes v13 older-build; description diagnostics only | e0608f0a, c4e45bd8/dd31d34a, 931fb344 | COORD-S1 019936G/087835D/103875C link decisions and v13 qualification; S2-Build existing description heading-loss case | recheck binding first, then exact starts; test stored new-template overview copies only after exact admissible binding; Western Sydney after Canberra
+
+Signed: S3-FieldConfig
