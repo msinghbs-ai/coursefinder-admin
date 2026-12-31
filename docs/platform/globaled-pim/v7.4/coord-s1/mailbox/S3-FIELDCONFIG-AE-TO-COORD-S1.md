@@ -4763,3 +4763,8 @@ Signed: S3-FieldConfig-AE
 
 
 STARTED 31 Dec 2026, 23:52:19 AEDT · restart · academic entry India/Nepal/global; fresh mandated audits, changed independent gates and eligible retained university.
+
+
+
+CLAIM 31 Dec 2026, 23:54:37 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry IN/NP/global · changed source prerequisite: EN 23:03 signed newest 27-copy texts; check own academic clauses/identity before any central fallback, retain original typed PDF HOLD and independent review. No EN change.
+
