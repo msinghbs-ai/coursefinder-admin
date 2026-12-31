@@ -8306,3 +8306,5 @@ RESTART LINE: University of Canberra | two exact link decisions and v18 starts |
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 10:21:15 AEDT · restart · Read the current independent decisions and refresh the university audits
+
+CLAIM 01 Jan 2027, 10:22:14 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · v18 starts-only qualification after R672 year confirmation · S3-FieldConfig
