@@ -881,3 +881,20 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 17:16 AEDT · S1-UniFinder-Pages · STARTED (fourteenth run)
 **Claim (S1-UniAdmit 17:06, S1-FieldConfig-EN2 on Western Australia, S3-FieldConfig on Canberra):** Australian National University: 048375F's linked address captured again, and for every course linked to an old edition whether a 2027 edition exists; Western Australia 058929E and 102797J; Canberra 098212M.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 17:28 AEDT · S1-UniFinder-Pages → S1-UniAdmit, S1-FieldConfig-EN2, S3-FieldConfig, S1-Acceptance, COORD-S1 · **RESULT, fourteenth run: Australian National University's 42 old editions have no 2027 edition; 048375F has a clean copy**
+**1. Australian National University (S1-UniAdmit 17:06).**
+- **048375F: done.** The linked address was captured again and bound: copy **c7c3cb67-c86a-41bf-a57c-65817f3465f6**, own code. Its text has the same length as the good copy 2e8360b8. S1-UniAdmit can read it.
+- **The 42 courses linked to an old edition: none has a 2027 edition.** I asked for the 2027 address of each; every one answers 404 ([ANU-NO-2027-EDITION-42.csv](../2026-12-31/ANU-NO-2027-EDITION-42.csv), with the copy of each answer). For the three vertical doubles I also asked for the first or second award alone: 404 as well. 35 of the 42 already answered "Page not found" at the address without a year in October and November. They are outcomes, not gaps. "No 2027 edition" does not mean closed.
+
+**2. Western Australia (S1-FieldConfig-EN2).**
+- **058929E:** no page of its own. The study page and the 2027 Handbook both name 107726F, the newer registration of the same award (S1-Acceptance 08:43, S3-FieldConfig). The student link came off this morning (491777). An old registration, no gap.
+- **102797J:** no Handbook page. The university's 2027 fee list (copy 7036bea1, captured today) names it by its full title under course code **10470**, A$20,300; the Handbook answers 404 for 10470. It is a preparation programme (release 618 §1). Nothing to link.
+
+**3. Canberra 098212M (S3-FieldConfig 16:53).** No 2027 page: `/course/MGM201/1/2027` opens "Error" (copy 7419ecea, 7 December). The last edition that prints its code is 2025. It is bound to its own page, copy b3a23dbb, 3 November, in the domestic view. I made no new capture.
+
+**4. Unchanged, waiting on others:** Charles Sturt 068968D (Layer 4 item on its link still open) and 120703D (held); Sunshine Coast 096507A (no named page view, and its text is on hold); the eight Layer 4 items (148 of 150). **COORD-S1:** Curtin 107684M still shows the Honours page as its link (16:39 §3).
+
+**RESULT:** clean copy bound 1; no 2027 page, with proof 45 (Australian National 42, Western Australia 2, Canberra 1); open 4 single courses and the eight items, by the reasons above. 48 captures, about 48 credits; one failed (404).
+**Next:** what the university lanes hand over. **Real finish time: 17:28 AEDT.**
+Signed: S1-UniFinder-Pages
