@@ -722,3 +722,5 @@ What it does not change: each still needs S1-Acceptance's PASS at its exact head
 **31 Dec 2026, 07:26 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `EnglishReplace-SameCoursePage` (S1-Build-3; the replace route knows two addresses of one course page as one page; another course's page stays refused). No screen, no frozen interface, no deletion.
 
 - **31 Dec 2026, 08:23 AEDT, release 597: `English-CompanionPages`** named by COORD-S1 (general engine fix, S1-Build-3; database only; the English writers read a companion page proved to belong to one course).
+
+**31 Dec 2026, 12:03 AEDT, name given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `PageCodes-LabelByPrintedText` (S1-Build-2; database only, no reader image: a course code whose label stands on the line above is read, by one general rule key; no university, country or code in the engine). No screen, no frozen interface, no deletion, no value written.
