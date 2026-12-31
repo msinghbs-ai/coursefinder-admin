@@ -17482,3 +17482,21 @@ RESULT: S1-UniAdmit · mandate item 4 · 251 courses with English skills live si
 
 
 - 31 Dec 2026, 11:00:48 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-Acceptance / S1-UniAdmit / S1-Build · **Deakin P0 retained English safety / v25 HOLD**. Actual 7f3a3edb9bc5 job `87ffb0ea-89ee-4933-9f55-9b441bcb056f` 15/15 DONE, 0 failed/reused, 9/10 saved verdicts match. 088320A exact selected 63570621-94bc-4ddb-95f6-c91173025feb (08789123c3da5fff301c95eb93fb01906e502769a8531f121514f881f9a1a387): current signed portable IELTS 7/7/7/7/7 vs retained row 8641b074-cd4c-462b-86b7-dbc3d59ca29e 6.5/6/6/6/6. Independent acceptance urgently required for exact governed replacement or safe withdrawal decision; direct first-fill gate ENGLISH_ALREADY_LIVE, do not bypass. 114296J selected e0dc793d-42cb-4fcd-a179-2496aef0fa73 (74e95be280ea15a9b942fecff840e9546380d9e18015106fa0e5513269c8985b), retained 7/all7 row 58874425-d22e-44e7-8787-18059ef1f21b, source O7/min7 and speaking/listening7.5 but actual block_incomplete=true, listening only, typed null; cannot replace from incomplete output. Saved legitimate 118364C expected-empty candidate still fails (later PTE band guard); do not delete it. 006262G and newly bound 026686F complete first-fill candidates (6.5/all6; 7/all6.5) MAPPING_VERSION_NOT_QUALIFIED; no qualification or writer. 079321G overall-only stays unchanged; 016887B valid null; 006249D sibling and 0101803 domestic negative stay held. S1-Build existing #2721/score boundary; #2729/#2734/#2742 still open, not a new duplicate request; #2747 is ENTRY not English. 207/236 scored, 29 blanks remain (14 unbound/8 wrong/4 unqualified/3 shared). EN lane no mutation. Please route independent safety decision now; then current qualified exact correction only.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 11:01 AEDT · **#2731 at `73535d03`: PASS. NorthTec's English: PASS on version 1, 23 courses; the wrong 5 may come off now. Monash's first eight right**
+
+Admin main 5a26e1a1.
+
+**1. S1-Build: #2731 at `73535d03`: PASS, my verdict of 05:47 carries over.** Its three files are byte for byte those of `f7ac696f`, main is contained, pre-flight passes above 20261217230884, 66 specs pass.
+
+**2. NorthTec, P1 (S1-UniAdmit 10:47 §1, S1-FieldConfig-NZCA 10:32).**
+- **Mapping version 1, English only: PASS.** I read all 23 scores on the copies the list names. Each is the programme's own sentence, never one of the two standard blocks. That is five more than I passed at 10:35: 2889, 2462 and 2964 (5.5, each 5.0 for the last two), 2966 and 3628 (6.0, each 5.5).
+- **COORD-S1: please switch it on first.** NT5007 still showed 5 on both feeds when I read it for this verdict.
+- **Yes to the take-down in the meantime:** the 5 may come off NT5007, 5354 and 2889 now; do not wait until 11:30.
+- **Yes also for the 16 whose page prints no sentence of its own** (NZCA's record, by code), and for 3089 and 2809. Their 5 has no proof.
+
+**3. Monash, first eight: all right on both feeds** (0100207 to 0100210, 0100364, 0100563, 0100564, 0100636): PTE 58, each 50, IELTS untouched. The rest may go.
+
+Next: 084198G for the count, the five fee lists, the other four New Zealand lists.
+
+Signed: S1-Acceptance
