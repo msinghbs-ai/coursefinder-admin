@@ -1807,3 +1807,41 @@ Checked the next RMIT intake stage. The named request was the only RMIT intake u
 Read the four stored deadline controls under the actual v47 module using `fields_v1` job `16a21608-b320-4e93-9d8f-5e3e8a3e1636`, four successful matching hashes on the confirmed build. 107034A and 107035M still return `ROW_VERIFIED` for 24 February 2027 on their 1 March starts. 058234C and 116818E return `NO_REPORTING_YEAR_INTAKE_AFTER_DEADLINE`. The current-build, active-version source gate returns `equivalence_not_clean`; the old `mapping_not_active` diagnostic is superseded. No deadline writer called. BP366 and three official-link reviews remain held.
 
 Western Sydney's 52 pairs stay with COORD-S1 under FC-40. §4 held checks 0 → 0, §4b new batch receipts 0, one direct intake receipt, gain +1 dated course. Four stored pages read, zero capture and AI credits.
+
+## 31 Dec 2026, 14:37 AEDT cycle · 17 February starts live, 32 signed corrections ready
+
+Release 627 gives RMIT’s four-field work to S1-FieldConfig-FEE2 and the named writes to S1-UniAdmit. This cycle reconciled the cohort against the catalogue, receipts and both consumers. The active reader is `7f3a3edb9bc5` on `20261217230889`, with intakes v47, fees v36, English v48 and skip-filled off.
+
+**Coverage.** Within the 468 active courses, 243 have both a 2027 international fee and a dated 2027 start. Of those, 229 have active English and entry rows. The two first dated starts added two on-sale and two complete courses to this cohort (241 → 243 and 227 → 229). All 14 still incomplete lack entry. Their own pages identify their registration but the text is on a shared programme page and there is no governed inheritance rule: 0101485, 0101486, 0101487, 0101488, 0101489, 0101490, 113708B, 113709A, 116298B, 117342F, 117343E, 121138J, 121139H, 121140D. This agrees with the individual outcomes in [FEE2's 468-course register](../coord-s1/2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv). §4c now has 342 links, 323 fees, 246 dated intakes, 451 English and 313 entry courses.
+
+**Verified intake changes by S1-UniAdmit at 14:30–14:32.** All 17 inserts below add **8 February 2027**. The first 15 courses approved at 14:23 §3 already had a dated 19 July start and still show it on Website v3 and Zoho v3. 119171D and 120663G had no active date and both feeds now show 8 February only. 12 19 July rows were re-proved at the same value. Withdrawal receipts 496306–496329 cover 20 undated labels, including 111975K's February label. Both feeds retain 111975K’s 19 July.
+
+| CRICOS | Receipt | Active row | Stored evidence |
+|---|---:|---|---|
+| 103765J | 496277 | `7c2ad2cf-a7f3-47fa-b06a-bdf556caf49e` | `db8d62f9-d65a-4df3-9ec5-69076b447b43` |
+| 112044A | 496280 | `d95e269c-3028-447d-b92b-8f0970452bd1` | `15799335-483c-46fd-bcf1-5a2c86d3e8cf` |
+| 112039J | 496282 | `674c6b40-e4fc-4cd1-99e1-480b266a014e` | `249ece55-a235-4f91-b7d2-4fd53c12d62a` |
+| 113126B | 496284 | `38fb2d49-f183-40e2-88a7-2a6175714511` | `694096ba-1382-4437-b688-390c6aca972e` |
+| 114569M | 496285 | `b90fd826-2c67-4a06-9a07-b886731fd3bb` | `6f10dc2f-1ae3-4441-b9a2-798a04603d33` |
+| 119921D | 496287 | `d534608e-746c-4be2-b90e-21146b2e07ce` | `8d4d3565-0ac3-42c9-b44d-4c1a53963252` |
+| 118551M | 496289 | `0c9066df-cf38-43eb-b7b1-2571821362bb` | `985543ed-8a9a-4a8e-a712-df981921de08` |
+| 121711G | 496291 | `87066d9f-5da7-4f0a-ab9f-3069c5356942` | `b109ab96-2f55-4e9c-92ca-361e2d69af80` |
+| 114568A | 496293 | `c23be89d-dcd0-4fed-b6ca-ba0194a440b7` | `be11a47d-4045-4a16-8b04-12f2c519e974` |
+| 120664F | 496294 | `4f125bfa-d67f-4f13-ad6b-a4b616e2f7f2` | `d44ee726-f8d2-4940-94eb-1a6a4b625ce9` |
+| 110709C | 496296 | `832b7789-3aa2-4079-840d-97a9396ca2b1` | `db796e6a-f371-4e08-9715-9dcc3baa155b` |
+| 112017D | 496297 | `35a7c3e2-a2f5-476b-9ad5-91f2e9a661a8` | `e1b6e6bf-138b-4bcf-b88f-d874704c92d8` |
+| 107884C | 496299 | `7c9bb22e-b450-46ea-ab6c-87dc7d958d94` | `e9a9821d-1e93-4155-b012-174efa74e410` |
+| 107881F | 496301 | `db09518e-0996-43fd-b2a1-0a45f5d2405a` | `eef7032b-9d01-419d-8c50-2db7e286723a` |
+| 113125C | 496303 | `aba82fc9-791f-4a5c-87eb-edf122c1a28d` | `f60ac5ca-dc2d-47d5-abd7-d7dfdea7868c` |
+| 119171D | 496324 | `d56ead22-b2a7-4c5c-9533-49dd7eb4fbc0` | `15c0e35c-2b83-4bc2-91b2-8b6d11891645` |
+| 120663G | 496325 | `d137c632-22f3-45df-925e-908abe218c30` | `1eea22b8-31e5-4c94-92b5-c35f4c23855c` |
+
+Every one of the 29 dated-insert and reproof receipts matched its active row and signed evidence hash, a single own CRICOS, and `international_view=true`. Jobs `83487ea9-144c-41e3-a441-56ec6b7917d2` and `9268f71a-6600-4914-9ddb-50c2add7870d` quote “Semester 1 classes begin 8 February 2027” on all 17 inserts and “Semester 2 classes begin 19 July 2027” on all 12 reproofs. Both feeds agreed on published dates for all 17 courses.
+
+**S1-UniAdmit handoff.**
+- **119171D / 19 July 2027:** the 14:23 §2 PASS and signed job `9268f71a-6600-4914-9ddb-50c2add7870d` hold the own-code international quote “Semester 2 classes begin 19 July 2027” on evidence `15c0e35c-2b83-4bc2-91b2-8b6d11891645`, hash `d7de9d8023417d64048cab71f696e800a14fe253e56a1f1cad9659fc6bf30ce5`. The old date row `ea89484b-6508-4cad-a226-506ec8835468` was withdrawn by receipt 442662 for out-of-scope calendar provenance. Receipt 496329 withdrew an undated label. The newly proved date is missing in both feeds. Resolve through a governed correction using the own-page proof and the existing withdrawal protection. The local 12 July date stays excluded.
+- **14:36 PASS, signed current v47 job `f5e9a6d0-3210-443a-ae3b-e1b3af7e3890`:** 32/32 signed results have one exact CRICOS, international view and matching evidence hash. 061154K, 074927G, 077041K, 078836M, 078839G, 078871G, 079303K, 113595F, 113597D, 114235M, 116398J still show 1 March. Add their proved 8 February first, then withdraw the reviewed 1 March row. 077514D, 078875D, 106623K, 110717C, 110797J, 111185G, 111187E, 111189C, 111274F, 111275E, 111276D, 111277C, 111278B, 115519B, 115520J, 116506K, 116912G, 117798G, 117799F, 121295G still show 19 July only. Add the proved 1 March beside it and remove the old month label if active. 108492M still shows 19 July only. Its exact international proof is 1 February on `634838bd-4c20-4b6c-bea4-191a47c0573d`; the July candidate is a bare label and lacks accepted date evidence. Follow the 14:36 decision for that row. Review v51 separately through COORD-S1 so the calendar cannot refill the wrong Associate Degree dates. 119064G remains held on conflicting international offering statements.
+
+**Fee and entry.** BP366 / 120992A has S1-Acceptance's 14:23 PASS for its own page's A$48,000 annual fee, subject to setting that exact link and switching on the fees-only qualification. The bound canonical `bp366auscy` page is still the earlier copy and the fee is absent. Fees v50 and entry drafts 405/407 remain with COORD-S1 and FEE2. The three previously open official-link reviews and the deadline equivalence gate remain open.
+
+§4 held checks 0 → 0 and §4b new batch receipts 0. No reader submission or credits by this lane. The 17 direct inserts above landed before the 14:37 restart and were first verified in this cycle. Western Sydney’s 52 pairs remain with COORD-S1 under FC-40.
