@@ -856,3 +856,29 @@ Draft v18 has only its successful draft schema check, no qualified_at and no act
 Verified four register notes covering two course rows and two summaries. [Live Google Sheet](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | reporting-year read-back and South Bank exact campus intake | intake draft v18, fee/intake v13 live | 25ab4eeb, 5be7cebb, 6ff5a539 | R661 reporting-year setting and independent campus, wrong-row and Layer 4 verdicts | keep 2027 explicit; verify setting and both feeds; if v18 clears, preview 095576G 15 February South Bank before any write
+
+### 01 Jan 2027, 00:51:38 AEDT · R661 follow-up: course overlap and paired feed labels
+
+Both coverage calls ran across 53 universities. READER-STATUS returned 31 exceptions. Configured `d74_reporting_year_v1()` remains 2028. Explicit 2027 keeps 74 Canberra fee courses and 105 courses with a dated start. The default coverage query returns zero fee courses and seven with a dated start. Canberra's canonical intake cohort shows the exact split:
+
+| Dated intake years | Active courses | 2027 rows | 2028 rows |
+|---|---:|---:|---:|
+| 2027 only | 98 | 179 | 0 |
+| Both years | 7 | 14 | 7 |
+| 2028 only | 0 | 0 | 0 |
+| Neither | 77 | 0 | 0 |
+
+All eight sampled course responses report 2028 and the paired Website v3 and Zoho v3 IN intake arrays are equal. Each retained 2027 date in this sample is tagged previous_year on both feeds.
+
+| CRICOS | Retained dated 2027 starts | Previous-year labels Website / Zoho |
+|---|---:|---:|
+| 0100504 | 2 | 2/2 |
+| 040739C | 2 | 2/2 |
+| 049490F | 2 | 2/2 |
+| 050002F | 1 | 1/1 |
+| 064327C | 2 | 2/2 |
+| 095576G | 2 | 2/2 |
+| 098995G | 2 | 2/2 |
+| 113900B | 2 | 2/2 |
+
+The current discrepancy is year selection rather than a change in the count of canonical 2027 rows. Confirm reporting year, default and pinned coverage equality and the same v3 intake labels after the authorised change. No reader manifest created across the project between midnight and the check, and no fee or intake was written by this lane. Draft v18 is unqualified and 095576G has no 15 February 2027 South Bank row. Live fees/intakes v13 still use qualification 51171df1, the three named Layer 4 items remain pending, and 090071F row c06cd8e4 stays visible at A$29,250 in both feeds. No data or settings mutation. Ten register notes verified.
