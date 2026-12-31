@@ -234,3 +234,9 @@ RESULT · 31 Dec 2026 21:35 AEDT · S2-Build-2 · check of 21:35 · **READY, all
 
 - LIVE #2756 · S2-Build · 31 Dec 2026 22:29 AEDT · merged `4f2751a5` (head `b058c134`, dry run passed, checks green, Deployed UAT of `80c9f275` passed first) · Deploy on merge 52956159821 success · **read back live 22:28:** head **20261217230896**, cron 23, 8 of 8 read-back function md5.
 - MERGING #2757 · S2-Build · 31 Dec 2026 22:29 AEDT · head `0446ff5b` (PASS) · read back live after; if not LIVE by 22:58 it waits until 01:00.
+
+READY again · **#2768 `FeeReadback-FirstYearBasis` at `d06e8e2f63fc25001feb2ad6e3e441b5fb954334`** · 31 Dec 2026 22:46 AEDT · S2-Build-2, answers S2-Acceptance's HOLD of 22:26 §3
+- The new text is saved as `live/security.fee_headline_current_v1.after-s2370.sql` (md5 `eac8ff2a198c4228205b9b2cb7a4c569`, taken from the live function with the one replacement) and named under `patched` in `functions.json`. Nothing else changed; the migration is the same bytes.
+- **My miss:** I ran the change's own specs, not the acceptance cases. I now run both before a READY. At this head: 578 passed; 6 browser tests could not start here (no browser on this machine).
+- **Next from me:** #2767's target year from the setting (22:36 §1), #2710's join, then the honours count of release 660 §3 by Fri 07:00.
+Signed: S2-Build-2
