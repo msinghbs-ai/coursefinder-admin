@@ -569,3 +569,6 @@ READY again · **#2770 `AdmitNow-UniversityProfile` at `8ff325eb311abd19ddf5e3da
 - The literal guard is green at this head (34 specs with its own); database test 53038576965 passed.
 - **My miss again:** I ran the acceptance cases, not that guard. From now on both run before a READY.
 Signed: S2-Build-2
+
+- LIVE group 1, #2776 (#2710, #2740, #2749) · S2-Build-2 · 01 Jan 2027 08:21 AEDT · merged `1495add9` 08:19 · Deploy on merge 53040025133 and Security gates success · **read back live 08:20:** head **20261217231067**, cron 23; both migrations' md5 equal the files; `ielts_named_block_v2`, the two fee list writers and the course facts writer at their read-back md5; the new functions I read are closed to anon; no list of another register is held yet. The three are closed as integrated, branches kept. #2710's container part waits for the reader image. **Platform Admin, later:** `PASTE-S2342-FEE-LIST-REGISTER-CODE.sql` opens lists of other registers.
+- MERGING group 2 (#2742 `8156e888`, #2763 `8534dad1`, #2767 `df62282d`) · S2-Build-2 · 01 Jan 2027 08:21 AEDT · head `a994febb498241596853786e3147e7ca20d3e299` · read back live after.
