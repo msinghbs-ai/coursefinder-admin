@@ -929,3 +929,88 @@ ENGINE/CONFIG-CANNOT-EXPRESS handover (not a new settled gap status): COORD/S1-B
 
 
 31 Dec 2026, 10:16:57 AEDT · Entry requirement wording, "no start heading" (S1-FieldConfig-AE3, release 607 §3). 166 courses without entry wording read one by one. Draft 365 opens 063461E; 121338A only needs copy 1d61fc6b bound. 72 wait for marks by country, 63 for a page of 2027 with an entry part.
+
+
+### 31 Dec 2026, 12:00:32 AEDT · S3-FieldConfig-AE · AE3's 72 country-score keys, typed guide test
+Fresh restart coverage: La Trobe 238 active, 72 broad covered and 166 broad missing. For the exact 72 AE3 handed over (not AE3's wording work), live readback confirms all active/open/bound; no active India, Nepal or strict international entry rows. 216 exact country/system decisions retained. Existing C6 wording rule is not country-score proof. No duplicate admission, no binding change.
+
+New **source-only typed test**: registered PDF source ec301a5f-2ebc-41a8-9860-989984650332; evidence 8a8ef486-5f27-49f3-8cfe-69e4b2cdd378, SHA dd2c0046b274fabc88ff378330dc8dc6e7c50c4840e6fc3e61de9eebfbe0e30a; governed security.aer_container_submit_v1 / entry_tables_v1 job **8f6cbd10-00a6-4fd9-b4f8-24b3b1f3d039**, signed current build 7f3a3edb9bc5, 1/1 done, 2 pages read, proven=false: `no pdf_rows mapping; grid unparsed: page 2: "Semester 1 & 2" is not over the values of its column`, rows zero, outline empty. Distinct from prior PDF table failure page 1 Sydney outside columns. This proves a typed reader refusal—not absent entry data, not a usable numeric result. No speculative pdf_rows mapping. $0.0005 estimated container, 0 new capture/AI credits.
+
+India: 69 numeric guide State Board leads, 2 * nonnumeric, 1 N/A; keep CBSE/ISC separate. Nepal: all 72 lack a named row in this reviewed guide, not universal absence. Global: keep IB/GCE/European Bac, campus ATAR and exact prerequisites separate; no global/India proxy. Existing crosswalk already stores the entire course+campus detail; table below identifies the 216 exact rows, values are **source leads only**. 12 later-than-selected text/plain historical provider_course_page_text derivatives (Nov/Dec) not new raw 2027 sources; zero alternate native JSON artifacts among cohort. No binding or replay of those. 
+
+| CRICOS | entry sheet IN/NP/global rows | India guide lead | Global guide lead | additional catalogue campuses not printed | alternate old text evidence |
+|---|---|---|---|---|---|
+| 002080A | 1528/1529/1530 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | Catalogue campuses not printed in this guide row: Shepparton Campus. No extrapolation. | — |
+| 002915G | 1531/1532/1533 | ALBURY-WODONGA: 65%; BENDIGO: 65%; MELBOURNE: 65% | ALBURY-WODONGA: IB 24, GCE A levels 6, European Bac 63; BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 006171K | 1534/1535/1536 | MELBOURNE: 65% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 0100037 | 1537/1538/1539 | MELBOURNE: 72.5% | MELBOURNE: IB 25, GCE A levels 7, European Bac 65 | — | — |
+| 0100732 | 1540/1541/1542 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | — |
+| 0100735 | 1543/1544/1545 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | 499220ed |
+| 0100796 | 1546/1547/1548 | MELBOURNE: 77.5% | MELBOURNE: IB 27, GCE A levels 8, European Bac 67 | — | — |
+| 0100797 | 1549/1550/1551 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | — |
+| 0100798 | 1552/1553/1554 | MELBOURNE: 77.5% | MELBOURNE: IB 27, GCE A levels 8, European Bac 67 | — | — |
+| 0100799 | 1555/1556/1557 | BENDIGO: * (no numeric value shown) | BENDIGO: IB * (no numeric value shown), GCE A levels 15, European Bac * (no numeric value shown) | — | — |
+| 0100860 | 1558/1559/1560 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 0100861 | 1561/1562/1563 | MELBOURNE: 72.5% | MELBOURNE: IB 25, GCE A levels 7, European Bac 65 | — | — |
+| 0101261 | 1564/1565/1566 | BENDIGO: 77.5%; MELBOURNE: 85% | BENDIGO: IB 27, GCE A levels 8, European Bac 67; MELBOURNE: IB 30, GCE A levels 10, European Bac 71 | — | — |
+| 0101262 | 1567/1568/1569 | BENDIGO: * (no numeric value shown); MELBOURNE: * (no numeric value shown) | BENDIGO: IB * (no numeric value shown), GCE A levels 14, European Bac * (no numeric value shown); MELBOURNE: IB * (no numeric value shown), GCE A levels 14, European Bac * (no numeric value shown) | — | — |
+| 0101263 | 1570/1571/1572 | ALBURY-WODONGA: 65%; BENDIGO: 65%; MELBOURNE: 65%; MILDURA: 65%; SHEPPARTON: 65% | ALBURY-WODONGA: IB 24, GCE A levels 6, European Bac 63; BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63; MILDURA: IB 24, GCE A levels 6, European Bac 63; SHEPPARTON: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 0101264 | 1573/1574/1575 | BENDIGO: 80%; MELBOURNE: 85% | BENDIGO: IB 28, GCE A levels 9, European Bac 69; MELBOURNE: IB 30, GCE A levels 10, European Bac 71 | — | — |
+| 019479E | 1576/1577/1578 | BENDIGO: 65%; MELBOURNE: 65% | BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | Catalogue campuses not printed in this guide row: Albury-Wodonga Campus, Mildura Campus, Shepparton Campus. No extrapolation. | — |
+| 022039C | 1579/1580/1581 | MELBOURNE: 72.5%; BENDIGO: 65% | MELBOURNE: IB 25, GCE A levels 7, European Bac 65; BENDIGO: IB 24, GCE A levels 6, European Bac 63 | Catalogue campuses not printed in this guide row: Albury-Wodonga Campus. No extrapolation. | — |
+| 025959E | 1582/1583/1584 | MELBOURNE: 72.5% | MELBOURNE: IB 25, GCE A levels 7, European Bac 65 | — | — |
+| 049940G | 1585/1586/1587 | BENDIGO: 65%; MELBOURNE: 65%; SYDNEY: 65% | BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63; SYDNEY: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 060348G | 1588/1589/1590 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 062549E | 1591/1592/1593 | ALBURY-WODONGA: 70%; BENDIGO: 70% | ALBURY-WODONGA: IB 24, GCE A levels 6, European Bac 63; BENDIGO: IB 24, GCE A levels 6, European Bac 63 | Catalogue campuses not printed in this guide row: Melbourne (Bundoora) Campus. No extrapolation. | — |
+| 062598G | 1594/1595/1596 | MELBOURNE: 65% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | Catalogue campuses not printed in this guide row: Bendigo Campus. No extrapolation. | — |
+| 066343J | 1597/1598/1599 | BENDIGO: 70%; MELBOURNE: 70% | BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | Catalogue campuses not printed in this guide row: Albury-Wodonga Campus, La Trobe University Sydney Campus, Mildura Campus, Shepparton Campus. No extrapolation. | — |
+| 069561G | 1600/1601/1602 | BENDIGO: 77.5% | BENDIGO: IB 27, GCE A levels 8, European Bac 67 | — | — |
+| 071901G | 1603/1604/1605 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | — |
+| 078469G | 1606/1607/1608 | BENDIGO: 72.5%; MELBOURNE: 72.5% | BENDIGO: IB 25, GCE A levels 7, European Bac 65; MELBOURNE: IB 25, GCE A levels 7, European Bac 65 | — | dcf50abf |
+| 083528C | 1609/1610/1611 | SYDNEY: 65% | SYDNEY: IB 24, GCE A levels 6, European Bac 63 | — | 3f0415f9 |
+| 084537E | 1612/1613/1614 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 084539C | 1615/1616/1617 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 085379F | 1618/1619/1620 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | 47e3f0f0 |
+| 086278C | 1621/1622/1623 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 089313C | 1624/1625/1626 | BENDIGO: 85% | BENDIGO: IB 30, GCE A levels 10, European Bac 71 | — | — |
+| 089314B | 1627/1628/1629 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 092917D | 1630/1631/1632 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 093259C | 1633/1634/1635 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 095558J | 1636/1637/1638 | BENDIGO: 70%; MELBOURNE: 72.5% | BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 25, GCE A levels 7, European Bac 65 | — | — |
+| 095691D | 1639/1640/1641 | BENDIGO: 72.5% | BENDIGO: IB 25, GCE A levels 7, European Bac 65 | Catalogue campuses not printed in this guide row: Mildura Campus, Shepparton Campus. No extrapolation. | — |
+| 096350F | 1642/1643/1644 | BENDIGO: 70%; MELBOURNE: 70% | BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 096351E | 1645/1646/1647 | MELBOURNE: 70%; SYDNEY: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63; SYDNEY: IB 24, GCE A levels 6, European Bac 63 | — | 4affceb4 |
+| 099396A | 1648/1649/1650 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 103743D | 1651/1652/1653 | MELBOURNE: 77.5% | MELBOURNE: IB 27, GCE A levels 8, European Bac 67 | — | — |
+| 104807G | 1654/1655/1656 | BENDIGO: N/A (no ATAR); MELBOURNE: N/A (no ATAR) | BENDIGO: IB N/A (no ATAR), GCE A levels N/A (no ATAR), European Bac N/A (no ATAR); MELBOURNE: IB N/A (no ATAR), GCE A levels N/A (no ATAR), European Bac N/A (no ATAR) | — | — |
+| 106398C | 1657/1658/1659 | MELBOURNE: 72.5% | MELBOURNE: IB 25, GCE A levels 7, European Bac 65 | — | — |
+| 106400C | 1660/1661/1662 | BENDIGO: 80%; MELBOURNE: 90% | BENDIGO: IB 28, GCE A levels 9, European Bac 69; MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | — |
+| 106403M | 1663/1664/1665 | BENDIGO: 80%; MELBOURNE: 90% | BENDIGO: IB 28, GCE A levels 9, European Bac 69; MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | — |
+| 106404K | 1666/1667/1668 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | Catalogue campuses not printed in this guide row: Bendigo Campus. No extrapolation. | — |
+| 106465H | 1669/1670/1671 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | — |
+| 106466G | 1672/1673/1674 | BENDIGO: 65% | BENDIGO: IB 24, GCE A levels 6, European Bac 63 | — | 5259b3dd |
+| 106755J | 1675/1676/1677 | ALBURY-WODONGA: 65%; BENDIGO: 65%; MELBOURNE: 65%; MILDURA: 65%; SHEPPARTON: 65% | ALBURY-WODONGA: IB 24, GCE A levels 6, European Bac 63; BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63; MILDURA: IB 24, GCE A levels 6, European Bac 63; SHEPPARTON: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 106768D | 1678/1679/1680 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 106772H | 1681/1682/1683 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | 22e79df6 |
+| 106773G | 1684/1685/1686 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | 049c3e85 |
+| 106774F | 1687/1688/1689 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | 09c9d60c |
+| 106835J | 1690/1691/1692 | BENDIGO: 65%; MELBOURNE: 65% | BENDIGO: IB 24, GCE A levels 6, European Bac 63; MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | d35d906f |
+| 106838F | 1693/1694/1695 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | — |
+| 107090D | 1696/1697/1698 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | — |
+| 107091C | 1699/1700/1701 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | — |
+| 107092B | 1702/1703/1704 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | — |
+| 110457G | 1705/1706/1707 | BENDIGO: 65% | BENDIGO: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 110999K | 1708/1709/1710 | ALBURY-WODONGA: 75%; BENDIGO: 75%; MELBOURNE: 75%; MILDURA: 75%; SHEPPARTON: 75% | ALBURY-WODONGA: IB 25, GCE A levels 8, European Bac 67; BENDIGO: IB 25, GCE A levels 8, European Bac 67; MELBOURNE: IB 25, GCE A levels 8, European Bac 67; MILDURA: IB 25, GCE A levels 8, European Bac 67; SHEPPARTON: IB 25, GCE A levels 8, European Bac 67 | — | — |
+| 113570D | 1711/1712/1713 | MELBOURNE: 75%; ALBURY-WODONGA: 65%; MILDURA: 65%; BENDIGO: 65%; SHEPPARTON: 65% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67; ALBURY-WODONGA: IB 24, GCE A levels 6, European Bac 63; MILDURA: IB 24, GCE A levels 6, European Bac 63; BENDIGO: IB 24, GCE A levels 6, European Bac 63; SHEPPARTON: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 113593H | 1717/1718/1719 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 113662M | 1720/1721/1722 | MELBOURNE: 75%; BENDIGO: 72.5%; ALBURY-WODONGA: 72.5% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67; BENDIGO: IB 25, GCE A levels 7, European Bac 65; ALBURY-WODONGA: IB 25, GCE A levels 7, European Bac 65 | — | — |
+| 114827J | 1723/1724/1725 | MELBOURNE: 72.5% | MELBOURNE: IB 25, GCE A levels 7, European Bac 65 | — | — |
+| 115616A | 1726/1727/1728 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | d9acdaf2 |
+| 116675D | 1729/1730/1731 | MELBOURNE: 80% | MELBOURNE: IB 28, GCE A levels 9, European Bac 69 | — | — |
+| 116914E | 1732/1733/1734 | MELBOURNE: 90% | MELBOURNE: IB 33, GCE A levels 11, European Bac 73 | — | — |
+| 117169C | 1735/1736/1737 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | 5638bd7d |
+| 118149K | 1738/1739/1740 | MELBOURNE: 70% | MELBOURNE: IB 24, GCE A levels 6, European Bac 63 | — | — |
+| 121172G | 1741/1742/1743 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | — |
+| 121271D | 1744/1745/1746 | MELBOURNE: 75% | MELBOURNE: IB 25, GCE A levels 8, European Bac 67 | — | — |
+
+Owner COORD-S1 / S1-Build-3: #2673 mapping can parse one property but not an exact per-campus scoreRange join; current source-level signed output cannot establish course identity/campus score and pdf-grid refuses headers. Need exact signed raw `internationalQualifications[qualification][range_n]` + `atarEquToolCampusScores[campusCode,scoreRange]` joined by scope, or independently proved PDF row+column/header configuration; retain exceptions, no mapping activation before C6 Gate C tests (positive, negative, alternate, conflict, replay). 72 NP decisions require separate named first-party evidence. 63 remaining 2027 course wording keys remain AE3's scope, not duplicated. Google Sheet La Trobe entry 2027 G6 and 216 J notes read back (217/217, 1,315 values compared, 0 changes); revision notes only. No new reader switch, no Admit now gain. Reopen when signed exact scope route or PDF grid support changes. Next Griffith 79 named scores, AE3 handover.
