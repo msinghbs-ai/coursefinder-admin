@@ -5778,3 +5778,9 @@ HAND-ON 31 Dec 2026, 19:00:15 AEDT · Federation University Australia · English
 
 CLOSED 31 Dec 2026, 19:00:37 AEDT · Federation University Australia · English · 21 exact gap reasons and named owners; existing v31 active older build, paired C6 draft review pending. Record a56ddbe88bbf98655cfd6bc6413cddffee15cd05 · no gain.
 CLAIM 31 Dec 2026, 19:00:37 AEDT · Flinders University · English · R652 next after Federation; current field picture and inherited EN2/S3 evidence.
+
+RESULT: Federation English 148/169, 21 exact holds, hand-on/closed; Flinders claimed, 422/477, 55/55 exact reasons reconciled; no English switch/Admit now gain. Flinders record 3053358850197dc32b658e27ee4745f7b2c35e71, Sheet E12/L12/H17 3/3 verified. AU53 9783/11128, 1345 missing at startup; 13 current, 8 older, 32 OFF; READER-STATUS.sql 33 fee/starts exceptions. No new capture/reader spend.
+NEXT: Flinders English current-image English-only draft rebase and independent gate; Melbourne next.
+RESTART LINE: Flinders University | English | inherited v60 (draft, stale fees54/starts46 bases) | EN2 guide 6cc69328, #2729 9/9 head quote checks; no current qualification | S2-Build #2729 live route/S1-Acceptance | rebase English-only v60 against fees64/intakes62, prove seven named candidates and controls; then Melbourne.
+LESSON: old base versions and host quote PASS are not live qualification; preserve non-English pointers.
+Finished: 31 Dec 2026, 19:03:11 AEDT
