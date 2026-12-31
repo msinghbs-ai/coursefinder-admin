@@ -551,6 +551,9 @@ Next: **none on the order, so no further run is booked.** Without a mapping stil
 Finished 31 Dec 2026, 10:33:51 AEDT.
 Signed: S1-FieldConfig-NZCA
 
+STARTED, twelfth run · 31 Dec 2026, 13:50:32 AEDT · S1-FieldConfig-NZCA (Platform Admin chat). Read: releases 615 to 627, S1-Acceptance 11:59 and 12:03.
+CLAIM · 31 Dec 2026, 13:50:32 AEDT · **Toi Ohomai (38f8ea71), all four fields, closed before the next** (release 627 §3). Its first step is release 623 §3: the offering words, which I draft for the five colleges together because the 68 passed texts wait for them.
+
 READY · 31 Dec 2026, 13:57:46 AEDT · S1-FieldConfig-NZCA · **The offering words of release 623 §3, for S1-Acceptance.** One draft of `aer.international_offer_patterns` for each college: the course page's own international fee **with its amount**. A label without an amount never counts, and no menu or footer line does. Tested on the linked page of every open course, with the same matcher the writer uses.
 
 | College | Draft | Words that count (example) | Open courses with a linked page | Proved | Of the texts waiting in Layer 4 |
