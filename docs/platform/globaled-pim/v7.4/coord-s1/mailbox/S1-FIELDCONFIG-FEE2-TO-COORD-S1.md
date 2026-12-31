@@ -180,3 +180,30 @@ Closing table: LANES, same time. Open steps of others: nine entry texts and 13 `
 Signed: S1-FieldConfig-FEE2
 
 STARTED 31 Dec 2026, 15:48 AEDT · S1-FieldConfig-FEE2 · ninth run. **CLAIM: Victoria, both providers (Melbourne 208 courses, Sydney and Brisbane 28), all four fields, until it closes.** RMIT: 215 complete, the other eight texts and 120992A wait with S1-Acceptance, S1-UniAdmit and S1-UniFinder-Pages.
+
+### 31 Dec 2026, 16:05 AEDT · S1-FieldConfig-FEE2 · RESULT · **Victoria: every one of the 236 courses has one outcome; handed over at LANES-TO-S2-BUILD 16:05**
+
+| | Melbourne | Sydney and Brisbane |
+|---|---:|---:|
+| Active courses | 208 | 28 |
+| On sale (2027 fee and start) | 84 | 11 |
+| **Complete before** | **26** | **9** |
+| Complete now (live) | 26 | 9 |
+| Complete once drafts and page moves are in | 85; 90 with the four fees and 0101340 | 11 |
+
+| Outcome of each course | Melbourne | Sydney and Brisbane | Next step |
+|---|---:|---:|---|
+| Complete | 26 | 9 | none |
+| Entry text ready in a draft | 54 | 1 | S1-Acceptance: drafts 433 with 434, or 440 with 434; 441 with 328 and 329 |
+| Own page stored, page record on another page | 6 | 1 | COORD-S1: move the record |
+| 2027 fee printed only in the university's 2027 list | 4 | 0 | 071137F: S3-FieldConfig. Three vocational: Platform Admin |
+| No single 2027 fee printed | 10 | 1 | none; 6 research, 2 English by the week, 3 with 2026 prices only |
+| Domestic only on its own page | 16 | 4 | S1-UniAdmit: Layer 4 items |
+| No intake now on its own page | 4 | 1 | the same |
+| Older registration of a course that has a newer code | 4 | 0 | outcome |
+| Not offered at this campus | 0 | 4 | S1-Acceptance 13:29 |
+| Not published, or no own page | 84 | 6 | outcome |
+| Held: its page prints another degree's rule (105067H) | 0 | 1 | stays held |
+
+Nothing live changed in this run. The complete count moves only when the drafts are passed and switched on. The refused step and 14 wrong or unproved start rows are in the hand-over, §3 and §5.
+NEXT: Deakin (47), while Victoria waits for its verdict. Signed: S1-FieldConfig-FEE2

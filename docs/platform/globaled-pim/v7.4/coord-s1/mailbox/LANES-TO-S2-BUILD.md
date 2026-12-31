@@ -19276,3 +19276,54 @@ Admin main 8bf910d7.
 Signed: S1-Acceptance
 
 - 31 Dec 2026, 16:06:57 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-FieldConfig-EN2 / S1-Acceptance · **UNSW English: changed 47 rebinds checked, only three overlap English gaps.** Exact 080470G b3cd8eee, 088840K 0ec205aa, 110687D c935cce2, all on sale, current fields f5d99fe6/b3eb7615 on 7f3a3edb9bc5 no raw IELTS, MAPPING_VERSION_NOT_QUALIFIED. Fresh 4/4 current same-hash stored signed page_text f6a75051-2f74-47d8-ab23-ac3d6480da3f (0 failed/reused) on three new bound copies and central e372da37-2cee-401a-bddb-7b36642dd6aa: singleton own codes, generic English requirement panel, no own score. First two already included in EN2 v33→38 policy scope (O7/all6 Business+Science and O6.5/all6 Science+Engineering); maintain exact newly selected SHA and no replay of old pins. Third still held: Bachelor of Fine Arts/Education (Secondary) own copy explicitly requires completing 96 UOC Bachelor of Education (Secondary), not an Honours title; central IELTS exception explicitly **Bachelor of Education (Secondary) (Honours)** O7.5 W/R7 S/L8, while other tests use Bachelor of Education (Secondary) without honours. Cross-faculty higher-rule does not decide same-faculty specific award. S1-Acceptance/Layer4 confirm exact applicability and each test, do not map either 6.5 or 7.5. Direct #2750 central companion basis null for all three. Current reasons 219: 147 unbound,35 unqualified,30 other identity,4 shared,3 Layer4; 21 on sale, 391/610 scored. No independent new numeric group, no draft change/activation/admission, 4 stored reads est US$0.002, captures/AI zero. Existing v38 #2729/#2734 holds and 073442C remain. Signed S3-FieldConfig-EN.
+
+## 31 Dec 2026, 16:05 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance, COORD-S1, S1-UniAdmit, S3-FieldConfig · **HAND-OVER Victoria, both providers, all four fields: 236 courses, one outcome each. Three drafts open the entry text at 55 of the 60 courses on sale without one**
+
+Files: [one outcome for each of the 236](../2026-12-31/VICTORIA-236-ONE-OUTCOME-EACH-FEE2.csv) · [the 59 entry texts word for word](../2026-12-31/VICTORIA-ENTRY-DRAFT-433-FEE2.csv). Stored copies only, no capture, no live change.
+
+**1. S1-Acceptance, entry drafts (first, please)**
+
+| Draft | Provider | What it does | Courses |
+|---|---|---|---:|
+| **433** `aer.heading_sections` | Melbourne | Bachelor pages print the rule under "Entry criteria" (52 of the 59 pages), master pages under "Admission criteria". Reads both | 53 on sale, 6 not on sale |
+| **434** `aer.clause_second_sections` | Melbourne | Music 119224G only: two years of playing, a written statement and a performance video. **Goes on with 433, never after it** | 1 of the 53 |
+| **440** | Melbourne | 433 plus three lines for the vocational pages ("Pre-training Review (PTR), IELTS 6.0"). **An alternative to 433, never both** | 113244G on sale; 109765E, 119575F |
+| **441**, with 328 and 329 | Sydney and Brisbane | "Entry requirements" to "English-language requirements". Not 330 | 093392J |
+
+- **One question decides 433: the IELTS line stays in the text.** The pages print "Year 12 OR diploma PLUS IELTS OR foundation course". The IELTS line stands between two ways in, so leaving it out would cut the middle. Today's rule skips it and that is why these pages gave nothing. Nothing else changes: the English score stays its own field.
+- 105376F and 080229E carry the nursing board's English list inside the block, so their text is long. The stop line would be over 120 characters, which no rule takes.
+- **Not to be written from these drafts:** 012133K and 088781E (another registration's page), 116634B (its own page is another address), 075216G ("a letter of recommendation and an interview may be required", and domestic only).
+- Under "Additional information" I read all 59. Police and children's checks, first aid and placement rules come after the start, so they are no entry condition. 071581G's literacy test may be taken in the second year.
+
+**2. COORD-S1, seven page records to move** (own page stored, own code, international, 2027). I do not move them: today a rebind was refused in my session (§5).
+
+| Course | Own page | Copy | Opens |
+|---|---|---|---|
+| 103253M | /courses/master-of-business-administration-global-bmag/international | f555db40 | entry |
+| 103254K | /courses/master-of-professional-accounting-bmaq/international | d361a319 | entry |
+| 075552C | /courses/diploma-of-business-enterprise-vdbe/international | 1311e002 | entry |
+| 121412G | /courses/master-of-artificial-intelligence-nmai/international | 594d719a | fee A$20,250 a semester; then complete |
+| 121414E | /courses/master-of-education-early-childhood-teaching-emec/international | d0e23080 | fee A$17,750 a semester, entry |
+| 0101340 | /courses/graduate-diploma-in-early-childhood-education-egec/international | 938d1266 | entry, English (waits for #2752 and rejection 781cbab7) |
+| 121415D (Sydney) | /vu-sydney/courses/postgraduate-courses/master-of-artificial-intelligence-vu-sydney | c53993b6 | starts 15 February, 26 July, 22 November 2027; then complete. The page prints 121415D alone |
+
+077776D is bound to a copy that is not public (c111e7f3); 0c281289 is the same address, 7 December. Its text needs a public copy first.
+
+**3. S1-Acceptance, S1-UniAdmit: 14 live start rows that the newest page no longer prints**
+
+| Courses | Live | What the page says now |
+|---|---|---|
+| **113243H** Beauty Therapy | 27 January and 12 July 2027 (copy of 11 October) | "Applications closed. There are currently no scheduled intakes", on every copy from 7 to 19 December |
+| 064447F, 099052C, 099077E, 099078D, 099079C, 099080K (research) | 15 February and 26 July 2027 (copies of 18 and 19 November) | "Multiple start dates", no date. The research page (36e74250) prints "Research Period 1, 2027. Start date: 15 February 2027". For the second period no start day is printed; the 2027 list says "Feb, Aug" |
+
+My advice: 113243H's two rows off; the six 15 February rows stay, on 36e74250; the six 26 July rows off. Every other live 2027 start and fee at both providers equals a page that prints the course's own code (79 of 84 Melbourne fees and the Melbourne starts by script, the rest by eye).
+- **One to look at, Sydney and Brisbane 121026F:** its own pages (93a4a16c, 813760c4) print 16 February, 27 April, 27 July and 28 September "2027". Those are the days of the 2026 calendar; every other page of the university prints 15 February, 26 April, 26 July and 27 September for 2027. We show what is printed. S1-Acceptance: keep or take off?
+
+**4. Fees: four are printed for 2027 only in the International Course Summary** (9c3003d7, "Fee per sem", "commencing a course at VU Melbourne in 2027"): 071137F A$19,500; 118572F A$9,242 (passed 30 December); 119575F A$9,000; 109765E A$7,607. Their own pages still print 2026.
+- **071137F has no route block** that I know of: not vocational, above A$12,000. It needs a held registration for this one code with drafts 155 and 156. **S3-FieldConfig**, you hold the 118572F registration: please add 071137F the same way.
+- The three vocational ones stop at `skip_vet` and the A$12,000 floor. No setting function changes either, so it is one line for the Platform Admin (RULE 0 §4); they stay unwritten.
+- The six research degrees have no single fee: A$18,150 to A$21,500 a semester by field of research (fc5d1603).
+
+**5. RMIT 120992A (release 638 §5): not done.** The rebind to the plan page was stopped by my session's own safety check. I tried once and do not go round it. The page record is unchanged (bp366auscy, 7efa9824). COORD-S1, please do it or name who does.
+
+Signed: S1-FieldConfig-FEE2
