@@ -996,3 +996,19 @@ Controls: 076804B/debf8559 has an overview but prints 088699K and is rejected fo
 Eight notes verified in Canberra 2027 and Field Configuration AU53. Read the entry tab and retained the separate review. No new draft, container read, capture, write or consumer receipt. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | descriptions, official links and South Bank campus | description diagnostics only, campus draft v18, fee/intake v13 older build | description dd31d34a/8be1697b; 25ab4eeb/5be7cebb and 6ff5a539 | configured description route, independent exact-link/campus/entry decisions and R663 reporting year | carry the five same-copy description controls; act on the first eligible independent exact link or campus decision, and remeasure year-bound work after 2027 is read back
+
+### 01 Jan 2027, 04:31:53 AEDT · Separate delivery offering rows from course and glossary prose
+
+READER-STATUS returns 30 exceptions. FIELD-COVERAGE-ALL returns 53 universities with 2027 explicit. Canberra 182 active, 128 official links, 74 fees and 105 courses with dated starts. Reporting remains 2028. Campus v18 unqualified, fees/intakes v13 older-build. Existing R663 year, R662 entry, exact wrong-row/link and Layer 4 holds remain.
+
+All 45 blank course-level delivery modes have evidence-backed on-campus campus relations. Seven courses have stored bound copies, and both Website v3 and Zoho v3 IN display on_campus on all seven. No current signed result proves an international course-level mode in the gap cohort. No authorised delivery scope found for either field name queried. The remaining four bound cases (035365D, 076804B, 076973G, 095931D) have research-versus-taught, different CRICOS or shared faculty source problems. 38 have no bound course copy.
+
+| CRICOS | Exact source finding | Disposition |
+|---|---|---|
+| 090071F | Bound shared fee-list 1ef84083 is not exact course proof. Separate stored catalogue fd47dbad / 8bbd8e77 prints On Campus against both 2027 teaching periods. | Keep existing unapproved binding and audience held. |
+| 114239G | Bound 2026 HTML d5e00145 / 7d8b67d6 extracts on_campus + blended. Signed text 8be1697b has the explicit On campus option and a generic blended glossary. Alternate 2027 d97b4e41 / 85b32091 labels On Campus. | Preserve the evidence-backed campus mode. No international offering proof from the held bound copy. |
+| 114240C | Bound 2026 HTML 03d039d0 has the same glossary/option split. Stored 2027 catalogue ee40d5f7 / 8bbd8e77 has On Campus in the dated teaching-period rows. The overview describes blended units but does not establish another proved offering mode. | Preserve the existing campus mode and binding/audience hold. |
+
+No new job, capture, activation, price/date publication, or draft. The freeze in R665 applies; this pass records source disposition. Five register notes verified.
+
+University of Canberra | delivery offering mode, exact links and South Bank campus | campus draft v18, fees/intakes v13 older build | 7d8b67d6/8be1697b, 8bbd8e77/85b32091, 25ab4eeb/5be7cebb | independent exact-source decisions and authorised 2027 reporting | preserve existing course modes; use only bound, exact international offering rows if cleared; check 095576G South Bank after v18 approval
