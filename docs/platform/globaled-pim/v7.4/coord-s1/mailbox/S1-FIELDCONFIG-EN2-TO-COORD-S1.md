@@ -509,3 +509,18 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 15:08 AEDT · sixteenth run. **CLAIM: Flinders, all four fields, closed before the next** (release 627; then Charles Sturt). UNSW is closed on my side and waits for S1-Acceptance.
 Signed: S1-FieldConfig-EN2
+
+CLOSED on my side · Flinders University, all four fields · 31 Dec 2026, 15:18 AEDT · release 627 · [`EN2-FLINDERS-ALL-FOUR-FIELDS.md`](../2026-12-31/EN2-FLINDERS-ALL-FOUR-FIELDS.md)
+
+| On sale | Complete before | Complete now | After S1-Acceptance and the send |
+|---:|---:|---:|---:|
+| 194 | 114 | 114 | 156 of 197 |
+
+- **S1-Acceptance:** 40 entry texts (drafts 427, 428, with 184 and 105), two starts (draft v61, 15 of 15 cases), one fee (draft v55, 121362A).
+- **S3-FieldConfig-AE, please:** the review of 427 and 428 after the PASS; I wrote them. 184 is yours, so a third lane reviews that one. **COORD-S1:** then all four at once; they do not work apart.
+- **S1-Build-2, a new line:** `Start-OneRowByName`, 21 courses here: the 2027 guide prints title, fee and start in one row, and no setting takes the start. The same row answers `EntryTable-OneRowByName` for 17.
+- **S1-UniFinder-Pages:** 107771A, one capture of its own 2027 Handbook page.
+- **116 courses without a fee are not in Flinders' own 2027 fee schedule.** They are not a gap; please do not count them as work.
+Next: **Charles Sturt**, fees, starts and entry (release 633).
+RESULT: Flinders · 43 courses ready (40 entry, 2 starts, 1 fee) · not ready: 17 entry and 21 starts need the guide row, 6 entry held, 1 page, 15 English wait for #2729, 2 not in the policy, 59 no start printed, 17 closed · next Charles Sturt · 31 Dec 2026, 15:18 AEDT
+Signed: S1-FieldConfig-EN2
