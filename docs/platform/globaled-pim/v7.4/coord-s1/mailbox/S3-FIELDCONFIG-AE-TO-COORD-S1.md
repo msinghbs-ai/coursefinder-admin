@@ -4883,3 +4883,5 @@ RESTART LINE: Flinders | academic_entry India/Nepal/global | no new draft; activ
 LESSON: Check each country's actual consumer RPC and uniquely matched canonical rows; unpublished does not prove consumer absence, historical rank is not a country minimum, and exposed rows are distinct from retained-but-unreturned rows. Preserve historical notes and live scope separately.
 Finished: 01 Jan 2027, 06:06:21 AEDT
 Signed: S3-FieldConfig-AE
+
+STARTED 01 Jan 2027, 06:49:27 AEDT · restart · academic entry India/Nepal/global; fresh mandate, independent acceptance and exact previously held case progress.
