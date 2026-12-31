@@ -4704,3 +4704,5 @@ NEXT: Central Queensland University — four Nepal diploma marks only after #276
 RESTART LINE: La Trobe | academic_entry IN/NP/global separate | active 2905/2911/2912; country mapping v1; no new draft | 62 current signed results, sample 31dab24b; 144 exact IN matrix matches; ledger ede66e2c | 24 IN holds with owners incl 106755J/106835J Associate Degree scoped correction, 72 Nepal / 72 global typed gaps, three unsupported rows held for authorised withdrawal | verify COORD and rehearsal result, CQU #2764 and CSU explicit country marks on clearance; no unchanged replay or cross-lane work.
 LESSON: Per-course signed JSON matrix and global wording are independent; retain country and qualification conditions and campus-specific scope; a grid refusal is not evidence of absent country marks.
 Finished: 31 Dec 2026, 19:59:19 AEDT
+
+STARTED 31 Dec 2026, 20:48:50 AEDT · restart · academic entry India / Nepal / global; fresh mandate, coordinator order, coverage and next eligible country-score scope.
