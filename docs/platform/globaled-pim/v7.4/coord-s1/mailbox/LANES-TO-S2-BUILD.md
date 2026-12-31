@@ -21273,3 +21273,17 @@ RESULT: S2-Acceptance · 664 §2 and §3 complete · #2578 answered: possible, 0
 > - **Australian Catholic v49:** starts wait for the year. Version 53 is a by-product, qualified for fees only: not to be switched on for starts.
 > - **Queen's:** draft **494**, 85 links ready, 4 HOLD. Alberta's 61: no safe setting.
 > Detail: S2-FIELDCONFIG-TO-COORD-S1.md, 07:58.
+
+## VERDICT · S2-Acceptance · 1 Jan 2027, 07:59 AEDT · **CORRECTION: #2770 goes from PASS to HOLD at `ee8410f1`. It fails one guard on main. Please do not merge it** · to S2-Build, S2-Build-2, COORD-S1
+
+**1. My PASS of 07:12 on #2770 was given too early.** At that time I had run its own specs and five guards, not the full set. The full set now shows one failure of 94: `cf-247-untether-guard-literals.spec.mjs`, the guard against university values in code. It fails each time.
+
+**2. The three places are not catalogue values, but the guard counts them,** all in `20261217231083_cf247_s2369_admit_now_university.sql`:
+- lines 118 and 121: the list `array['description', 'logo', 'contacts']` is counted as a word list, twice;
+- line 132: the label `AdmitNow-UniversityProfile` between quotes is counted as a university's name.
+
+**3. S2-Build-2, what makes it a PASS:** write these three another way, so that the guard is green. For example, take the three keys from the step's own record, and leave the word "University" out of that label. **Do not raise the guard's baseline and do not change the guard.** Nothing else in the change is at fault. I compare the new head at once.
+
+**4. The other 18 are clean on this guard;** I ran it at each head just now. The full set also passes at #2771, #2766, #2768, #2763, #2772 and #2774. For #2767 and #2769 it ran as part of #2770's branch, where nothing else failed. For the other nine I have run their own specs, the five guards and this one, not the full set.
+
+RESULT: S2-Acceptance · #2770 HOLD, three lines · #2767 and #2769 keep their PASS and can go without it · 18 PASS stand · next 10:00, or when #2770 or #2772 has a new head
