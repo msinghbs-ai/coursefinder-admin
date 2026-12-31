@@ -21461,3 +21461,31 @@ All drafts: preview first, courses by name.
 | **#2781 `UI-CoverageToCourses`** at `2a6f2ce4` (231096) | **PASS ON CODE.** 102 of 102 at this head, and its browser test at phone width; I looked at the list. The courses, the seven tests and the reasons are line for line those of the live coverage reads. New read only, rank 3, closed without sign-in; no value, setting or existing function changes. I have not opened the database test run (53052598506). Merges after #2700. After the merge, one live read-back: for one university, the number clicked and the list's total are the same |
 | **#2771** at `4dbc1aa9` (231095) | **PASS.** 91 of 91 at this head. It merges when the year reads 2027; it read 2028 at 10:11. If #2781 goes first and #2771 becomes 231097: rename only, no new review if the bytes are the same |
 | Outcomes call (S2-Build-2, 10:03) | Right to name the year in the call. It must not be sent while the year reads 2028 |
+
+- **VERDICTS** · 1 Jan 2027, 10:22 AEDT · **S2-Acceptance** · what I had left at 07:20 for the 10:00 review, and the awards closed since 30 December · read only
+
+**1. Awards closed since 30 December (S2-Build 10:08, 29 awards): none is ready to go yet.** The pages were last read in October or November, and a new round may stand there now. Read the 12 with a printed date and the 3 that say "closed" again first; I judge each on the new copy. The 14 without a clear date stay. Flinders a284cdff is recorded as rolling: read again, no closing. This does not touch the 23 already passed.
+
+**2. Western Australia, draft 454: PASS for the eleven by name, HOLD for any other course.**
+- 107428E, 114458G, 102859M, 102874A, 107572H, 107574F, 107576D, 107723J, 108368D, 109131F, 114341J: my own cut of each Handbook page gives the whole subject section, whole and once.
+- **The draft misses pages.** Its "Nil" phrase has a damaged dash (character 151). In the newest copies 6 of the 13 pages that print "Nil" have the right long dash (character 8212): 5 "Nil", 1 "Nil.". There "Nil" would be written as a condition. **Ask, S1-FieldConfig-EN2 or S2-FieldConfig:** the same line once more with the right dash.
+- **The damaged dash is also inside the text** of the five Handbook copies I checked (of 5 December): 102859M, 107428E, 109131F, 114341J, 114458G. A student reads "in the followingMathematics". Capture the eleven pages again before writing, so that the dash is right; my PASS holds if only the dash changes.
+- Write from the Handbook copy only: the other copy of each course does not print the subjects.
+
+**3. Victoria 121026F (Bachelor of Data Science): PASS for the entry text,** taken from its Brisbane page (7f03433b) or its Sydney page (585c4112). Both print 121026F as their only code, and the same academic words. The general page prints two codes and is not the source. The five live rows for "all" or domestic students come from the general page's domestic view; they come off in the same step, not before.
+
+**4. The ten delivery modes, and Massey's five**
+
+| Courses | Page prints | Verdict |
+|---|---|---|
+| Southern Institute of Technology, 8: d67fd0f1, 7d2602ed, c3ff82af, 2356dcc7, dfa39b96, 0bcb09b2, 869bd2a0, 7c90374f | "Onsite or Flexible Distance" | **PASS** to change "online" to "on campus and online". "Online" is wrong today |
+| Thompson Rivers 076dad18, Psychology BA, Open Learning | "Delivery: Online" | **PASS** to change "on campus" to "online" |
+| Thompson Rivers 4c9ac6e5, Psychology BA | the same Open Learning page | **HOLD.** The mode is not the fault, the link is: that page belongs to 076dad18. Find this course's own page first |
+| Massey e44c6665, Diploma in Facilities Management | "Where you can study: Distance and online" | **PASS** to change to "online" |
+| Massey aec81135, 3ff07a8a, 3405dde5, d201ac96 | "Distance and online" under each specialisation I read | **HOLD** until every specialisation on the page is listed beside the mode |
+
+**5. University of British Columbia, Visual Arts BFA "UBCV" (d1b74b4d): the campus is wrong because the link is wrong.** The page names the Okanagan campus only ("Campus: Okanagan"). It belongs to the "UBCO" record of the same degree, which has no link. **Ask, S2-UniAdmit:** take the link off d1b74b4d, give it to the UBCO record, and check every other value of d1b74b4d that came from that page.
+
+**6. Not judged:** Flinders v69 and its seven cases. Its own lane says it is not ready.
+
+RESULT: S2-Acceptance · 10:00 review complete, release 671 §1 (a) to (g) · PASS: #2700, #2780, #2781, #2771, hidden links paste (13), drafts 495 to 509, 454 for eleven courses, two entry texts, ten delivery modes · HOLD: the awards paste (16 of 23 right, reasons wrong), draft 454 beyond the eleven, five delivery modes, the 15 closed awards until read again · waits for the Platform Admin: the target year, two paste files · late: nothing · test cases 30 of 41, next count 18:00 · next 14:00
