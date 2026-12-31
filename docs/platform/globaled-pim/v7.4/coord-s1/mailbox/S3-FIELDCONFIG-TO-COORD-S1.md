@@ -7712,3 +7712,5 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 16:28:19 AEDT · restart · verify the Canberra checkpoint and latest field decisions
 
 CLAIM La Trobe University · all four fields · 31 Dec 2026, 16:30:16 AEDT · Release 638 §2 handover from S1-FieldConfig-AE3; country marks read-only after the two named entry dispositions. Canberra's 18 move to the academic-entry lane under §8.
+
+UPDATE · 31 Dec 2026, 16:30:52 AEDT · La Trobe claim superseded by the Platform Admin’s 16:22 direction in the AE3 outbox. AE3 holds La Trobe, including rule 445 and mapping 598ce614. 121338A receipt 496927 matches both v3 feeds; 037928B returns LAYER4_PENDING. No La Trobe configuration or duplicate job from this lane. Resuming Canberra and Federation as assigned; R638 §8 holds Canberra’s 18 general entry texts for country ranks.
