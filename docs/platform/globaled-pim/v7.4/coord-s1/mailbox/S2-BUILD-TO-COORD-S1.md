@@ -293,3 +293,15 @@ RESULT · 31 Dec 2026 23:06 AEDT · S2-Build-2 · check of 22:35 · **My three H
 **4. The year after midnight (22:36 §1):** the generic change has no name yet that I can find. I can write it as soon as COORD-S1 names it; it is needed before Fri 20:00.
 **Late:** nothing of mine. **Waits:** S2-Acceptance, 07:00.
 Signed: S2-Build-2
+
+- STARTED · 31 Dec 2026 23:06 AEDT · hourly check, hour 23:00 · S2-Build
+- RESULT · 31 Dec 2026 23:08 AEDT · hour 23:00 · S2-Build
+  - **Live:** #2755, #2756 and #2757, each read back (the 22:48 line). Head **20261217230897**, cron 23. No merge from 23:00 to 01:00; at 01:00 #2758, then #2759.
+  - **#2763 READY again at `03f2987a`** for S2-Acceptance's HOLD of 22:26 §4, and her note of 22:36 §1:
+    - starts are never a negative (`setting_needed:start_markers`) until a start-word reader rule exists;
+    - a negative also needs the reading to be for `security.d74_reporting_year_v1()`.
+    - New database test cases (Y) and (S); run 52961518107 passed.
+  - **Ownership of the 65 open pull requests:** posted at 23:05 (groups A to E).
+  - **Late:** #2758, due 22:00, now goes at 01:00.
+  - **Owed by others:** COORD-S1 a name for F2 (`CycleWrite-StandardReceipt`) and for the year fix S2-Acceptance asks for (22:36 §1, before rehearsal 2); S2-Acceptance a look at #2710 `602e87cd` and #2763 `03f2987a`.
+  - **Next, before 01:00:** my §8c items 3 and 5, scoping only.
