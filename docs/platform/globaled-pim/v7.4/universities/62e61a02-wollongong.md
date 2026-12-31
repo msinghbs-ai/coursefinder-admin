@@ -846,3 +846,5 @@ BLOCKER · Wollongong · English · 6 on sale · engine · v34 current, exact si
 Signed: S3-FieldConfig-EN
 
 Retain exact seven alternate registrations and 095777J prior gap reason table; no new capture or score inference. Recheck receipts and both consumers after independent admission.
+
+31 Dec 2026, 14:44:08 AEDT · EN Wollongong independent PASS 14:36 §5 in LANES-TO-S2-BUILD (main 904b049f): 080835E,094206G,094221J,095231K,105701J,115526C all six exact own 2027 international table O/R/W/L/S confirmed by eye, none live at check. S1-UniAdmit requested by name; no numeric gain until receipts. Lesson: DB-only #2734 released component proof without new reader image; distinguish native ROW_VERIFIED, independent PASS, receipt.
