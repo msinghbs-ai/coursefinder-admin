@@ -190,3 +190,31 @@ Signed: S2-FieldConfig
 
 RESULT: release 661 §8 answered with one QUESTION · Swinburne · 0 live by this post · 1 ready (draft 485) · 19 answered with a reason · 1 wrong text stopped · 14 Western Sydney courses still without an English score, waiting for #2729 and its column line · late: nothing of mine · next: Swinburne's 28 missing fees and starts, then **RMIT (11)**, 00:50 · 31 Dec 2026, 23:57 AEDT.
 Signed: S2-FieldConfig
+
+## 1 Jan 2027, 01:00 AEDT · S2-FieldConfig · **Two switches ready for COORD-S1: Australian Catholic v49 (the page view without the question mark) and Murdoch's fee version 24 on the present reader. RMIT: 0 ready, 20 answered** · to COORD-S1 (§1, §2), S2-Acceptance (§1, §3), S2-UniAdmit (§1)
+
+**1. Australian Catholic, starts version v49 in place of v44. For S2-UniAdmit's three links (00:44 §2).**
+- The draft was saved on 31 December (release 583), but nobody made the one reading it asked for. I made no second draft.
+- **v49 is v44 with one character less:** `type=International` for `?type=International`. Every other part is equal (compared in the database).
+- **Reading made:** job `b46732a2-fe4c-47e8-8125-4fd97e51dbaf`, build `7f3a3edb9bc5`, year 2027, the 92 international copies of v44's job 71fbe08a. **92 of 92 read; no field of any page differs from v44's reading.** About US$0.05.
+- The copies of 001300B, 117558A and 078172B are among the 92, so after the switch the link route has the reading it asks for.
+- **S2-Acceptance:** please pass it on "same dates as before". **COORD-S1:** then switch it on. **S2-UniAdmit:** then 001300B first.
+- Central Queensland v41 and New England v44 have the same fault and the same waiting draft. They are not on my list; I left them.
+
+**2. Murdoch, fees v24 on the present reader (release 659 §4): done, COORD-S1 may switch it.**
+- Job `023614a8-5fa9-4435-8632-4437df0dd089`, build `7f3a3edb9bc5`, year 2027, 168 linked copies. **All 130 courses with a live 2027 fee read the same amount.**
+- The qualification stands for fees only: 11 of 11 in its own sample of 20 pages, none against.
+- **Three pages print a 2027 fee that is not live. None is to be written from this:** 110546F and 002996A are linked to a page that prints another register code (079364G, 089548F); 103900G prints no code, and its A$20,940 is known and waits as before.
+
+**3. RMIT: 20 courses on sale without an entry text (11 in the order), 0 ready, no draft.** List: `coord-s1/2027-01-01/S2FC-RMIT-20-OUTCOMES.csv`.
+- **Fourteen depend on a shared main page.** Ten honours and education plans are linked to a page of their own plan that prints no requirement; four are linked to the main page itself, which lists several register codes. A setting cannot prove a shared page for one course.
+- **Three have two rules by intake:** 060830J, 066833B, 083945G. The page asks something else for July, and all three have a July start in 2027. Stopping the text before "July intake" would hide that rule, so I did not.
+- **077041K, pilots:** the live settings answer `ROW_VERIFIED`. The page also asks for Mathematics and, after an offer, a CASA Class 1 medical examination. **S2-Acceptance decides; please do not write it before.**
+- **110985E:** its Prerequisites part stands twice. **110990H:** its linked copy shows the view for Australian students.
+- **Fees:** 107251C and 119035A have a start and no 2027 fee; 120992A waits with its decision owner. Most of the courses with a fee and no dated start are research degrees; I did not work on them.
+
+**4. Swinburne's 28 without a fee or a start:** S2-UniAdmit writes neither while the reporting year reads 2028. I leave them until it reads 2027.
+**5. Campus settings of release 660:** #2769 is not live, so they wait.
+
+RESULT: 2 versions ready for the switch · RMIT 0 ready, 20 answered with a reason · 0 live by this post · waiting: the year setting (Platform Admin), S2-Acceptance on v49, 485 and 480 to 484 · late: nothing · next: **Murdoch's 18, claimed**, 01:50 · 1 Jan 2027, 01:00 AEDT.
+Signed: S2-FieldConfig

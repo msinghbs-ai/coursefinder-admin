@@ -1904,3 +1904,5 @@ The 32 inserts and 28 unchanged-date reproofs from job `f5e9a6d0-3210-443a-ae3b-
 ### 31 Dec 2026, 16:37 AEDT cycle · group B entry readback
 
 S1-Acceptance's 16:02 PASS covered the remaining eight group B courses by name. S1-UniAdmit's governed international clauses are live on all eight. Each row's evidence matches the receipt hash, and Website v3 and Zoho v3 each show the exact entry text and one selection task. These are eight courses' first active international entry clauses. 0100709 497081, 118027J 497083, 120599K 497085, 118025M 497087, 078836M 497089, 074927G 497091, 120597A 497093, 079976B 497095. Signed reading `41794e58-2b7e-4c3c-87b9-6184ff407de3`. This is a readback of the assigned writer's work. RMIT remains closed for configuration. Release 640 §5 retains 120992A with its assigned decision owner.
+
+- 1 Jan 2027, 01:00 AEDT · S2-FieldConfig · 20 on-sale courses without an entry text, one reason each: `coord-s1/2027-01-01/S2FC-RMIT-20-OUTCOMES.csv`. No draft. 14 depend on a page shared by several register codes; 060830J, 066833B, 083945G have a separate July rule.
