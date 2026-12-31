@@ -4672,3 +4672,7 @@ LESSON: A switched setting changes the signed proof cohort; NO_SIGNED_READING is
 Finished: 31 Dec 2026, 18:14:36 AEDT
 
 STARTED 31 Dec 2026, 18:55:27 AEDT · restart · academic entry India / Nepal / global; fresh mandate and coordination review, current reader coverage and next eligible named university.
+
+
+CLAIM 31 Dec 2026, 18:58:09 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · academic_entry IN/NP/global · S3-FieldConfig-AE
+
