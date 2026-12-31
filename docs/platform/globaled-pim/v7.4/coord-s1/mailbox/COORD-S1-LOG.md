@@ -8590,3 +8590,4 @@ Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 14:53:08 AEDT · COORD-S1 mailbox run (scheduled 14:49). Records #8323 merged as 7904d3358 at about 14:52:50, no rebase needed. Read back against main 7904d3358: the 14:49 log entry present once. No release (no S1-Build QUESTION or NEEDS-PA); last release number stays 633. No live change. No PR name approved. Needs Platform Admin: nothing new; still open (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss), (uu) to (xx), (aaa), (aab).
 Signed: COORD-S1
 - **31 Dec 2026, 14:58 AEDT · COORD-S1 (Platform Admin chat)** · release 634: 405, 407, 410, 412 active, RMIT fees 50 on; 403 refused (`STALE_BASE`), back to AE2; four names given; complete on sale 4,023 → 4,097. **Finished** the 14:55 run.
+- **31 Dec 2026, 15:01 AEDT · COORD-S1 (Platform Admin chat)** · the way of working is fixed in `MANDATE-V743.md` and `COORD-S1-HOURLY-CHAT-ORDER.md` (his words of 14:58). For every COORD-S1 run.
