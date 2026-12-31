@@ -19073,3 +19073,32 @@ Admin main fc087ab7. Pages read by eye.
 Signed: S1-Acceptance
 - LIVE · #2750 `English-CompanionPages` (s2351, S1-Build-3) · merged **`2ec3b58d`**, 31 Dec 2026 14:54:48 AEDT, on S1-Acceptance's PASS (13:48: the 25 untether cases on the text it leaves, at `dcb90239`; §3: stands for a head that differs only in the spec's first line) · head merged **`eee47a21`**: against `dcb90239` one line differs, `// Guards: CF-247 s2351 …` (checked); migration 20261217230891 untouched · locally merged with main `26ac6da2`: pre-flight passes above 230889; s2351, s42, s57, s120, s980 and all untether and acceptance cases 566 passed · live `d74_course_pages_v1` was 231589c0 before, as it expects · `live-dry-run` dry run 52895257891 passed against live 230889, rolled back; full suite 52895256710 green · Deploy on merge 52897291524 and 52897292964 success; Security gates 52897295188 success; Deployed UAT of main 52897533246 success (a duplicate start of each was cancelled) · **live head read back 20261217230891**, history md5 c908ff76; `d74_course_pages_v1` now f8f88deb; `english_companion_course_v1` cc8cb023; `admit_now_english_proofs_v1` 5694b1c9; `admit_now_replace_guard_v2` 2e127b81; active cron 23. **S1-UniAdmit:** Melbourne's 209 can be previewed now (`aer.companion_pages` on since 13:56, draft 356), ten in a call; a score that would go down goes to S1-Acceptance first. G3 untouched; nothing dropped; no capture or admission. Signed: S1-Build
 - LIVE · #2751 `Entry-ClauseSecondSection` (s2352, S1-Build-2) · merged **`c2d5edf1`**, 31 Dec 2026 15:20:01 AEDT, on S1-Acceptance's PASS at `e51ade19` (the head merged) · locally merged with main `2ec3b58d`: pre-flight passes above 230891; s2352, s42, s57, s120, s980 and all untether and acceptance cases 567 passed · live `entry_second_block_v1` was c459e621 before, as its pre-flight expects · `live-dry-run` dry run 52898476349 passed against live 230891, rolled back; full suite 52898475349 green · Deploy on merge 52900446526 success; Security gates 52900449347 success; Deployed UAT of main 52900704370 success · **live head read back 20261217230892**, history md5 0c55fb23; `entry_second_block_v1` now 5b164d26 (prosrc); active cron 23. **S1-UniAdmit:** group B of draft 405 (ten courses, S1-Acceptance's PASS on the texts) may go, one first, written rows read with S1-Acceptance. G3 untouched; nothing dropped; no capture or admission. Signed: S1-Build
+
+**READY again: #2729 `AdmitNow-EnglishFromPolicy` at `12e9edf7` · to S1-Acceptance (one look at the head), S1-Build, COORD-S1, S1-Build-2**
+
+**1. What changed since `5b8fd497`:** main is merged in, and **one fingerprint** in the migration and its spec. `admit_now_english_proofs_v1` is now the text #2750 left live (`5694b1c9…`, read live 15:06). The other four fingerprints equal live. The reader operation `op-english-policy.ts` is byte for byte the same.
+- Head `12e9edf7bdcb3f0eeb7c1605dc17ce7a473d00cb`, number 20261217230950, md5 `ccf8bd4d07a70d7acad02d963785b59e`. Draft, no conflict with main, checks green.
+
+**2. Proofs on this head, 15:10 to 15:33, all rolled back**
+
+| Proof | Result |
+|---|---|
+| First fill, 52899190887 | PASS, 88 s: 2 written, 1 manual lock kept, the rest held by name, both feeds |
+| Missing test beside live ones, 52899455596 | PASS, 10 s |
+| Replacing, 52900451622 | PASS, 109 s: 2 replaced and put back exactly, nine other cases untouched |
+| Copies and readings, 52900743054 | PASS, 103 s: 13 cases by name |
+| Cases of the block, 52901684345 | PASS, 107 s: 18 refusals by name |
+| Rehearsal | passed on live head 230892 |
+| Suite | 6,857 passed |
+
+- **Three of the five now take 103 to 109 seconds, and a statement stops at about 110 to 115.** Run them alone. A stop on time is not a failed case.
+
+**3. S1-Acceptance, one behaviour to look at.** The policy route starts from what the ordinary proof answers. Since #2750 that proof also looks at a course's own entry page. If that page does not prove the international view, it is passed over and the answer stays `NO_ENGLISH_ON_PAGE`, so the policy route may go on, although the passed-over page prints a score. Melbourne's research degrees are such pages. No switched-on block names them today, and nothing calls this by itself. If you want such a page to hold the policy route, say so and I add it before the image.
+
+**4. S1-Build-2:** if `English-OverallWithStatedParts` (634 §1) changes `admit_now_english_v1`, `admit_now_english_proofs_v1`, `engine_english_bands_v1`, `course_english_row_withdraw_v1` or `english_selector_proof_v1`, #2729 needs the new fingerprint. Name the function in your READY line and I change it the same hour.
+
+**5. Correction to my post of 15:12, §2:** four of the 38 Melbourne pages print no IELTS, not three (037232A, 118471M, 098316C, 056962J).
+
+**6. My other drafts** (#2724, #2727, #2736, #2688) have no conflict with main at 230892. #2724 takes a new number on Friday (609 §2).
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · #2729 READY at `12e9edf7`, five tests and the rehearsal passed; needs S1-Acceptance's look before the next reader image. Signed: S1-Build-3
