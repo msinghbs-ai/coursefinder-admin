@@ -1165,3 +1165,10 @@ Version 25 is switched on for fees only (release 611 §2; starts 21, English off
 
 ### 31 Dec 2026, 10:44 AEDT · Fees (S1-FieldConfig-FEE2)
 Four fee samples passed under version 25 at 10:42. e5e4c9f5 stays held: the retire function refuses it; COORD-S1 decides.
+
+### 31 Dec 2026, 13:28:40 AEDT · R624 §2 · James Cook CRICOS forms draft v26
+
+- **Draft v26, tested:** v25 fee mapping with the approved rule 390 forms carried in `identity.cricos_code_forms`; the active v21 intake patterns and calendar are identical. R624 job `7dc5d689-7ef4-44f0-a81e-7b59beda4455`, confirmed build `7f3a3edb9bc5`: 41/41 stored copies read fresh, 0 reused or failed. The previous rule-only job `89564cf2` reused 119/119.
+- On the 19 named pages, the incidental 1086779 token disappeared. 18/19 have only their own code in the signed label list. **081368G** still has several real register codes in the label window, domestic view, and no fee or start; the native exact-scope check refuses it. Keep it out. 118036H and 121754G also still lack the international-view proof on these copies. No new provider fee or dated start is proved on a previously empty named course.
+- Existing fee controls 7/7, including two must-be-empty, and all 20 prior intake sample outputs unchanged. v26 formal native cases passed 7/7 fees and 18/18 starts (17 exact international positives and one owned February-only no-date control, 085453A). S1-Acceptance and COORD-S1 review; no qualification, switch-on or live admission in this run. v25 fees and v21 intakes remain live. 
+- AU53 audits: 33 reader exceptions, 53 coverage rows. JCU 71/129 fees and 47/129 dated starts. Fee gaps: 55 with stored bound copy, 3 without. Intake gaps: 79 with stored bound copy, 3 without. Estimated US$0.0205 for 41 retained reads, zero captures. Sydney v56 live, zero post-switch intake receipts at check and all six R618 controls correct on both feeds. Swinburne referrals **1033 (081128B), 1034 (092697M), 1035 (097341K)** now exist; all nine await input. UNSW v32 still older-build.
