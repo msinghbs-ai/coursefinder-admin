@@ -524,3 +524,5 @@ Draft v40 takes the place of v37, v38 and v39. The score on the pages of 118305C
 189 active, 130 on sale, 93 complete. Outcomes: `coord-s1/2026-12-31/AE2-MURDOCH-267-OUTCOMES.csv`. Public copies in the international view: `…/AE2-MURDOCH-34-INTERNATIONAL-COPIES.csv`. Entry drafts 462 (star as a bullet, 108655H) and 463 (own sentence after the country box, 16 courses). Bachelors with only "ATAR: 70" in the header: 18, question with S1-Acceptance. 103900G needs one fee (20,940). Country marks stand in Murdoch's own table by country and rank (3cf4ce73 India, b367a1ef Nepal).
 
 - 1 Jan 2027, 01:00 AEDT · S2-FieldConfig · Fees v24 qualified on build 7f3a3edb9bc5, job 023614a8, year 2027: 130 of 130 live fees equal. 110546F and 002996A are linked to pages that print other codes (079364G, 089548F); no fee from them.
+
+- 1 Jan 2027, 01:54 AEDT · S2-FieldConfig · The 18 bachelors with only "ATAR: 70" in the header: two more lines in `heading_sections` read all 18, but a stray `">` stands in the text and 14 live courses would answer `CLAUSES_DIFFER`. No draft saved.
