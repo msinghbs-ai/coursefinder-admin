@@ -8041,3 +8041,5 @@ HANDED-ON 01 Jan 2027, 01:31:14 AEDT · University of Canberra · next: Verify t
 RESTART LINE: University of Canberra | South Bank campus publication, R661 year and independent decisions | draft v18, fee/intake v13 live | 25ab4eeb/5be7cebb and paired v3 campus controls; 6ff5a539 | independent v18/row/Layer 4 reviews and authorised year setting | keep 2027 explicit; verify exact South Bank receipt after approval and confirm course-level campus/date parity on both feeds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 01:52:13 AEDT · restart · Verify 2027 reporting and the next eligible Canberra proof.
