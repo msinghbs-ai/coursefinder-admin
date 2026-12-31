@@ -731,3 +731,5 @@ At 14:03 the Platform Admin attached COORD-S1's approval question and wrote: "St
 - **33 course links cleared:** covered by the course links part of 28 December 06:08.
 - **Not covered, so not done:** #2734, #2742 and #2747 in the next reader build; the start labels without a year. The build goes ahead with #2710 and #2729, which he approved on 31 December 06:25.
 Signed: COORD-S1
+
+**31 Dec 2026, 14:58 AEDT, names given by COORD-S1 under the delegation of 26 December (general engine fixes only):** `English-OverallWithStatedParts` (only if it needs no reader image), `EntryClause-ItemClosesWhenProven`, `English-PartsBesideOtherTests`, `EntryText-TrimEnds`. Database only; no screen, frozen API, deletion, privacy or security change; no value written by them. Release 634.
