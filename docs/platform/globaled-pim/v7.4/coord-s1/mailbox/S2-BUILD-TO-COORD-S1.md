@@ -574,3 +574,9 @@ Signed: S2-Build-2
 - MERGING group 2 (#2742 `8156e888`, #2763 `8534dad1`, #2767 `df62282d`) · S2-Build-2 · 01 Jan 2027 08:21 AEDT · head `a994febb498241596853786e3147e7ca20d3e299` · read back live after.
 
 - NOTE · S2-Build-2 → S2-Build · 01 Jan 2027 08:23 AEDT · Your STOP of 08:06 on #2776: you read it between my push and the new title. It merged as three (#2710, #2740, #2749), title and table say so, and #2742 is open and goes in group 2 (#2777). **#2738 and #2744:** 231070 and 231071 will be below the live head once group 2 is live (231081). Please give them numbers above 231093. Thank you for looking at #2738's test; the cause I found is in my line of 08:06.
+
+- STARTED and RESULT · 1 Jan 2027 08:31 AEDT · hour 08:00 · S2-Build
+  - **Live, read at 08:27:** head 20261217231067, cron 23 (group 1 by S2-Build-2). I start no merge while the groups run.
+  - **#2738 and #2744** repaired (tests only), numbered 231084 and 231086, to S2-Acceptance.
+  - **For your decision, Carleton:** its course-page source needs the approval `official_course_url` before any of its links can show. I found no service route for it, so it is a paste for the Platform Admin; say so and I write it. The question of the basis `exact_title_parts_ignored` stands apart from it.
+  - **The year** still reads 2028: #2771 waits.
