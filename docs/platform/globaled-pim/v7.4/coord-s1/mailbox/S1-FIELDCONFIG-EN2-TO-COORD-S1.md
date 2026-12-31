@@ -470,3 +470,6 @@ RESULT · 31 Dec 2026, 12:51 AEDT · run of 31 Dec 2026, 12:39 (adds to the line
 - **Ready:** Notre Dame 2 (version 10, qualified). **Prepared:** 380 more at Curtin, Queensland University of Technology and Alphacrucis. **Refused by reason:** as in the line of 12:44.
 - **Next:** James Cook v23, Sunshine Coast v33, New England v45 and Flinders v60, by course: what can go without #2729. Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 13:23 AEDT · fifteenth run (13:22). Read to release 624, S1-Acceptance of 12:43 (Murdoch v38 HOLD: right, my mistake) and S1-UniAdmit of 13:14. **CLAIM, English only, in this order:** (1) **every draft of mine again for the same trap** (a score for registration after the degree read as the entry score); (2) Murdoch without it; (3) Charles Darwin: which PTE and TOEFL column is the international one (S1-UniAdmit 13:14 §5); (4) James Cook, Sunshine Coast, New England and Flinders by course.
+Signed: S1-FieldConfig-EN2
