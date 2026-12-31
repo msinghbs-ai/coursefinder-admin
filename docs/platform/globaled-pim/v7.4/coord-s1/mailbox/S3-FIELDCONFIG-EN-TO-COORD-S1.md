@@ -5609,3 +5609,16 @@ CLAIM 31 Dec 2026, 14:30:27 AEDT · National Institute of Dramatic Art · ec5e44
 CLOSED · 31 Dec 2026, 14:32:33 AEDT · National Institute of Dramatic Art · English · gain 0 · 2 exact blockers; 8/10 numeric, 0 on sale, v9 draft OFF. Native gates 083696J MAPPING_VERSION_NOT_QUALIFIED, 078253A IDENTITY_NOT_THIS_COURSE. #2734 DB migration 230889 live, #2750 companion open. No new source after prior test in scoped inventory; no replay. University record fc5e214b, lesson 4e59d85e; Sheet E12:J12/L12 & AU53 H54 verification {"target":8,"metadata":8,"neighbours":28,"errors":[]}. Next Wollongong changed proof after 230889, no duplicate EN2 work.
 
 CLAIM 31 Dec 2026, 14:32:57 AEDT · University of Wollongong · 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6 · English only · S3-FieldConfig-EN. Reopen only for #2734 DB migration 20261217230889 verified live, current v34 and 7 on-sale blanks. No duplicate EN2 proof; native before/after first gates, independent handoff only if newly verified.
+
+- **HAND-OVER · 31 Dec 2026, 14:33:37 AEDT · Wollongong English, #2734 LIVE (DB migration 20261217230889) · TO S1-Acceptance, S1-UniAdmit, COORD-S1 · P0 6 on-sale first fills now natively ROW_VERIFIED under current qualified v34 / 7f3a3edb9bc5.** Previous 14:05 all six IELTS_COMPONENT_MINIMUM_UNPROVED; current **6/6 exact named components agree with signed own-page table, same evidence SHA, no new reading needed**. 095777J NO_ENGLISH_ON_PAGE; seven other registrations IDENTITY_NOT_THIS_COURSE unchanged. Independent PASS requested now, then S1-UniAdmit exact first fills within 15 min. Existing EN2 12:02 list 31 too low + 7 empty has related scope; do not duplicate any already admitted, preview current state. No EN self-admit or source capture.
+
+| Code | Course UUID | Source / signed fields | IELTS O/R/W/L/S | SHA |
+|---|---|---|---|---|
+| 080835E | 05d21cd6-7041-414c-8145-7df2c30d000f | 52fcd631-0458-4412-aa6e-a722307b85a6 / 9e612e4f-1332-45df-83a6-19410d45ebb4 | 7.5/7/7/8/8 | 94c0d66faa2a6bb3d6627ce965d51831e91575200bb6f8350f19957fc90a710b |
+| 094206G | 95fc1a5d-8f13-4387-89c1-04cb0f897fb0 | 5407993f-d101-49d6-b42f-84cd60b14321 / 456b88be-6aff-44b0-b1dc-c170a320f71c | 7.0/6.5/7/6/6 | 8dc0d58683505c286fae16bd273d62c76ddd6747e18a83339acec532a5b4fe5e |
+| 094221J | b1e25284-ba67-42c2-adfb-7a21419c4128 | 2389c336-0446-4996-b25c-f760ffc209ae / 9e612e4f-1332-45df-83a6-19410d45ebb4 | 7.0/6.5/7/6/6 | c93486704f0ce10723bc0aaef1939c8d7cc3fa7f50be407c3e8cc618f3202f91 |
+| 095231K | ef2e50ce-53d0-43b8-8ef4-93994fea9e53 | 21e2f71b-8efe-4074-ab66-d501efa04ece / 9e612e4f-1332-45df-83a6-19410d45ebb4 | 6.0/6/6/5/5 | 4f609813afbfa0495705a0722df9270fa0dcf22e30775e2472126828a2c66afa |
+| 105701J | ed0e3f47-3121-4da5-82dd-7b299203ecc1 | 6dc51a17-ec90-4df3-96fb-0c2978d6100b / be9e53e7-4ec9-4c8b-8f3b-bbd5167b9ee8 | 7.0/6.5/7/6/6 | 042e19a1f9bc1f8c1135bb6ea1541015a8089df6240aa9e1591bba822a2c989b |
+| 115526C | 7ed38d96-8da0-41e4-ad69-b07573942852 | 7c50676a-40cf-44fa-a22c-fa43d2c06c0b / 9e612e4f-1332-45df-83a6-19410d45ebb4 | 6.5/6.5/6.5/6/6 | 22d5cc97fc4c8bdfa76e17de7da1148be27581f7bfa5b1790c61978b68417650 |
+
+Signed: S3-FieldConfig-EN
