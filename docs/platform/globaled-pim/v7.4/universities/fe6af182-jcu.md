@@ -1172,3 +1172,27 @@ Four fee samples passed under version 25 at 10:42. e5e4c9f5 stays held: the reti
 - On the 19 named pages, the incidental 1086779 token disappeared. 18/19 have only their own code in the signed label list. **081368G** still has several real register codes in the label window, domestic view, and no fee or start; the native exact-scope check refuses it. Keep it out. 118036H and 121754G also still lack the international-view proof on these copies. No new provider fee or dated start is proved on a previously empty named course.
 - Existing fee controls 7/7, including two must-be-empty, and all 20 prior intake sample outputs unchanged. v26 formal native cases passed 7/7 fees and 18/18 starts (17 exact international positives and one owned February-only no-date control, 085453A). S1-Acceptance and COORD-S1 review; no qualification, switch-on or live admission in this run. v25 fees and v21 intakes remain live. 
 - AU53 audits: 33 reader exceptions, 53 coverage rows. JCU 71/129 fees and 47/129 dated starts. Fee gaps: 55 with stored bound copy, 3 without. Intake gaps: 79 with stored bound copy, 3 without. Estimated US$0.0205 for 41 retained reads, zero captures. Sydney v56 live, zero post-switch intake receipts at check and all six R618 controls correct on both feeds. Swinburne referrals **1033 (081128B), 1034 (092697M), 1035 (097341K)** now exist; all nine await input. UNSW v32 still older-build.
+
+### 31 Dec 2026, 13:50:44 AEDT · R627 · James Cook all-four-field delivery cohort
+
+| Active | International 2027 fee | Dated 2027 start | On sale | Complete before | Complete after | Missing English on sale | Missing academic entry on sale |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 129 | 71 | 47 | 47 | 36 | 36 | 8 | 7 |
+
+82 outside the on-sale cohort: 24 have a fee without a dated start, 58 lack both; zero start-only. The individual fee and intake gap ledgers above remain open. The seven on-sale academic-entry copies were reread in job `9dbbadb9-10c2-498f-ba6e-4dd6ce90aaa7`: 7/7 completed, none failed or reused, `7f3a3edb9bc5`, US$0.0035 estimated, zero capture credits. All 13 English gaps checked: 11 MAPPING_VERSION_NOT_QUALIFIED (including all eight on sale), two NO_BOUND_PAGE. All 35 academic gaps checked: 11 IDENTITY_NOT_THIS_COURSE, nine NO_ENTRY_CLAUSE, seven HEADING_INSIDE_BLOCK, three NO_BOUND_PAGE, three NO_START_HEADING, two NO_SIGNED_READING. No ROW_VERIFIED returned.
+
+| On-sale CRICOS | English | Academic entry | Current reason and next check |
+|---|---|---|---|
+| 0101385 | Unqualified | No eligible clause | Published course card marks the listed subjects recommended. The linked provider-level qualifications page is a lead for academic entry. |
+| 0102134 | Unqualified | Signed clause due | Course card has an English subject prerequisite and links to international academic criteria. The separate signed entry operation and international scope review are pending. |
+| 010351E | Live | No eligible clause | Course card lists a subject prerequisite and sends applicants to the provider’s country-specific academic criteria. Applicable course/qualification proof is pending. |
+| 010441C | Live | No eligible clause | Course card shows recommended knowledge and an international entry link. Own-code signed handbook or confirmed provider scope is needed. |
+| 031833B | Live | No eligible clause | Own international page shows a subject prerequisite only. Stored 2027 Handbook programme 60610 is an 824-character shell with no entry clause. |
+| 074894M | Unqualified | Live | No canonical official URL. English writer reports MAPPING_VERSION_NOT_QUALIFIED on the retained copy. |
+| 076291M | Unqualified | Live | No canonical official URL. English writer reports MAPPING_VERSION_NOT_QUALIFIED on the retained copy. |
+| 081132F | Unqualified | Live | English writer reports MAPPING_VERSION_NOT_QUALIFIED. Current exact code-label proof exists, with English policy qualification still required. |
+| 085458G | Unqualified | Live | English writer reports MAPPING_VERSION_NOT_QUALIFIED for the bound international copy. |
+| 092515M | Unqualified | No eligible clause | Page distinguishes Mathematical Methods prerequisite from recommended English and Chemistry. The signed clause gate returns NO_ENTRY_CLAUSE; the linked country criteria still need applicability proof. |
+| 121760J | Unqualified | Signed clause due | Exact own CRICOS, international clause and independent PASS established. Signed entry_clause operation due 1; named handoff to S1-UniAdmit. |
+
+`121760J` copy `152b6bab` supplies both cognate and non-cognate alternatives, including managerial experience for the latter. S1-Acceptance 30 Dec 20:40 PASS and its 20:59 identity condition now reconcile: `course_identity_v2` identifies this course by CRICOS, and the small named operation preview reports one due on build 7f3a3edb9bc5. Handed to S1-UniAdmit in `536683a100b036d3aaa63b14c8c239b678bcb858`. 0102134 uses its own copy `7801a1e5`; route still needs the signed clause and applicability check. Five linked courses point to JCU’s country-specific academic-levels page. The stored successor path copy `1f95c281`/job `6930ad4e` supplies a navigation shell, with no India or Nepal text located. Keep the country rows separate and require a usable signed source. Fees v25 and starts v21 remain live; v26 is a draft awaiting independent review. No admissions.
