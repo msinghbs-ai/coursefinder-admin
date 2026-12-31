@@ -529,3 +529,7 @@ RESULT · 01 Jan 2027 06:36 AEDT · S2-Build-2 · check of 06:35 · **All ten of
 Signed: S2-Build-2
 
 - MERGING #2766 · S2-Build · 1 Jan 2027 07:13 AEDT · head `2980da0d` (S2-Acceptance PASS 07:11) · read back live after.
+
+- LIVE #2766 · S2-Build · 1 Jan 2027 07:30 AEDT · head 20261217231058, cron 23. The daily start answers off; cycle.daily_on 0, no university listed, cycle.update_on 0; only the service may call it. S2-Acceptance 07:11 read. **#2771 (231060) is passed over**: it waits for the Platform Admin's yes and the year setting at 0, and takes a new number then.
+
+- MERGING #2768 · S2-Build · 1 Jan 2027 07:30 AEDT · head `6af65215` (S2-Acceptance PASS 07:11) · read back live after.
