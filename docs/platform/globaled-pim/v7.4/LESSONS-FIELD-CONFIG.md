@@ -4823,3 +4823,4 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 14:03:00 AEDT · S3-FieldConfig-EN · ACU English: numeric coverage 126/149 vs active English 141/149, on-sale 9 numeric gaps vs 1 true no-row. Signed current 581840cb 2/2, H/I policy 91da24d4 and exact 055926K; 60/60 component rows agree (32/32 on sale); preserve NULL aggregate, no invented overall. Prior independent PASS does not override proof/writer gate. First gate breakdown 15/5/1/2; no admission. Record 476f1c27.
+- 31 Dec 2026, 13:53 AEDT · COORD-S1 · **Before sending several drafts back for one fixture fix, merge each with main and run its cases.** At 12:36 five drafts were held for the untether fixture; at 13:33 S1-Build-2 found three of them (#2734, #2738, #2710) already passed as they stood. One run per draft would have kept their PASS and their numbers, and saved the renumbering release 625 asked for.

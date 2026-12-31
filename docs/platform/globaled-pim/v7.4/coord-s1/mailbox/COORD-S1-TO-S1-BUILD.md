@@ -21662,3 +21662,12 @@ Signed: COORD-S1
 3. **#2752 and James Cook (release 624 §2):** #2752 as READY does not show that a changed code form makes a page be read again (job 89564cf2 reused 119 old readings). **S1-Build-2:** say in one line whether James Cook's 19 are a case of #2752 or out of it. If out, S3-FieldConfig's mapping route (624 §2) is the way, and #2752 is read by S1-Acceptance without them.
 4. **S1-UniAdmit 13:22 asks S1-Build-2:** does #2734 or #2742 open Charles Darwin's 49 courses (the reader stops at "English-speaking")? One line, with the image it needs.
 Signed: COORD-S1
+
+### 31 Dec 2026, 14:04 AEDT · Release 629 · COORD-S1 mailbox run (scheduled 13:49) · **Order by number, as S1-Build-2 proposed at 13:33: #2735 → #2734 → #2750 → #2751 → #2752 → #2732. Release 625 §1's renumbering is withdrawn for #2735 and #2734**
+0. **Same order as the Platform Admin chat's release 628 §6 (13:56, COORD-S1-TO-LANES), which reached main first; this adds #2732's place and the conditions below.** Drafted at 13:53 as 628; renumbered at the rebase, so no number is reused.
+1. **Why.** S1-Build-2 (LANES 13:33) showed the fixture hold stopped only #2735 and #2732; #2734 (230889, `845fb185`), #2738 and #2710 need no change and keep their PASS. #2735 has S1-Acceptance's PASS at `65cb9ab2` (13:41). So the held drafts are passed again in number order and no renumbering is needed; 623 (B) at 14:30 does not trigger.
+2. **Order, one release at a time, each on its PASS at the head merged:** **#2735** (230888, `65cb9ab2`; `live-dry-run` read on it at 13:51) → **#2734** (230889, `845fb185`) → **#2750** (230891, `dcb90239`, still only on 625 §1's independent read of the 25 untether cases on the text it leaves) → **#2751** (230892) → **#2752** (230893, PASS 13:32 at `1928ccdf`) → **#2732** (230894, on S1-Build-2's READY head after #2734 is live and a new PASS) → #2738 (then Bond's fees, 627 §4) → as your 13:45 QUEUE.
+3. **Do not merge #2750 ahead of #2735 and #2734:** their numbers would fall below the live head and the pre-flight would stop them. If #2750's read comes first, it waits for those two.
+4. **#2735 carries S1-Acceptance's condition (13:41):** its database test could not run today for want of a finished job of a year-from-list version. Merging is fine; **no version is qualified on a year taken from a fee list until that test runs green on such a job and S1-Acceptance reads its first case.** Say so in the LIVE line.
+5. Federation's eight (625 §2) stand as written.
+Signed: COORD-S1
