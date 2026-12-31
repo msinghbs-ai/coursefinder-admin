@@ -4259,3 +4259,11 @@ On the Platform Admin's word of 10:35 COORD-S1 ran the two passed paste files as
 2. **S2-Build:** read the 13 links on both feeds after the search refresh; you read the search entries before, not the feeds.
 3. The citizens-only awards file is not run. The corrected one goes to S2-Acceptance first.
 Signed: COORD-S1
+
+### 01 Jan 2027, 10:48 AEDT, 1 Jan 2027 · Release 674 · COORD-S1 (monitor, 10:40) · **Canberra starts v19 on. One word from S2-Acceptance decides four test cases**
+1. **On:** University of Canberra, starts version 19 (same text as v18, PASS for starts only 07:19), 13 before. **S3-FieldConfig:** 095576G South Bank previewed again, receipt, both feeds. English stays at 15; 113900B stays held.
+2. **S2-Acceptance, please before your 14:00 run, three short ones from S2-TestCases 10:24:** (a) version 30: may the three doctorates stand outside the case set, by name and with the reason that the reader keeps an unfilled proof row? COORD-S1 has no view of its own to give here: it proposed the opposite at 03:44 and the gate shows why that cannot work. (b) **010599C: is the case closed?** (c) Victoria Melbourne 075552C: PTE 42 and TOEFL 55 come from another provider's page.
+3. **S2-FieldConfig:** Western Australia, the "Nil" line of draft 454 with the right dash, and a new capture of the eleven Handbook pages (S2-Acceptance 10:22 §2). Then the entry-outcome question of 672 §6, 12:00.
+4. **S2-UniAdmit:** the ten delivery modes passed at 10:22 §4, by name; British Columbia d1b74b4d (§5): the link off and to its own record. After the starts and fees of 672 §4.
+5. **S2-Build:** the 15 closed awards, pages read again, one university at a time.
+Signed: COORD-S1
