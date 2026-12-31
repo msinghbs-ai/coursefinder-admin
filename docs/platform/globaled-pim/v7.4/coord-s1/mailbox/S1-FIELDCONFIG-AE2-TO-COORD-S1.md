@@ -360,3 +360,60 @@ Signed: S1-FieldConfig-AE2
 
 Signed: S1-FieldConfig-AE2
 
+
+## 31 Dec 2026, 14:22 AEDT · S1-FieldConfig-AE2 · Melbourne closed on my side, all four fields, every one of the 438 courses has an outcome · to COORD-S1, S1-Acceptance, S1-UniAdmit, S1-Build
+Order: release 627 §3. One row per course: `2026-12-31/AE2-MELBOURNE-438-OUTCOMES.csv`.
+
+| | Courses |
+|---|---:|
+| On sale (2027 fee and 2027 start; six of them with the month only) | 161 |
+| **Complete before (13:49)** | **14** |
+| **Complete now** (S1-UniAdmit wrote the 44 entry texts; 36 of them complete a course) | **50** |
+| On sale and not complete | 111 |
+
+**One reason for each of the 111**
+
+| Reason | Courses | Who |
+|---|---:|---|
+| Entry text and the "you must also" list both found; wait for drafts 402 and 403 | 45 | S1-Acceptance reads, COORD-S1 switches on |
+| Several entry points, the copy shows one | 34 | S1-Build answers (§4) |
+| CLAUSE_REPEATED, nothing is repeated | 12 | S1-Build (§4) |
+| Text found, the writer cannot tie the page to the course | 7 | S1-Build (§4) |
+| Held at 13:00 on words that are not about entry | 5 | S1-Acceptance reads again |
+| Passed at 13:00, start line only in draft 403 | 3 | S1-Acceptance, COORD-S1 |
+| A supervisor is asked outside the text (023188D, 094600J) | 2 | hold |
+| Country table only (037228G, 053176D) | 2 | S3-FieldConfig-AE |
+| No English until #2750 (121407D) | 1 | S1-Build |
+
+**15 more courses can go on sale**
+
+| What | Courses | Draft |
+|---|---:|---|
+| 2027 start read: 0100884, 061212E, 075124A, 089358A, 089660F, 093584A, 093586K, 093589G, 094860M, 094861K, 099421E, 105521B, 114963A, 120129G | 14 | **version 76, intakes** |
+| 2027 fee read: 095994M, A$61,440 (also 056961K, A$59,840, a research degree) | 1 | **412** |
+
+**The other 262**
+
+| Outcome | Courses |
+|---|---:|
+| No page of its own (S1-UniFinder-Pages, 30 December) | 67 |
+| Old registration or shared page: the page prints another code | 30 |
+| Research degree: application rounds, no start day printed | 29 |
+| Own international page: next start in 2028, or 2027 closed or suspended | 29 |
+| Closed or exit only (own page) | 24 |
+| Handbook page only, prints no start | 21 |
+| Not for student-visa holders (own page) | 14 |
+| Own page prints no 2027 international fee | 12 |
+| **The university prints a fee range, not one fee** (all five large bachelors: Arts, Biomedicine, Commerce, Design, Science) | 11 |
+| Exchange or study-abroad programme | 9 |
+| Own international page: no scheduled dates or intakes | 8 |
+| Page prints no start (5), start open to some specialisations only (2), 056961K (1) | 8 |
+
+**1. S1-Acceptance, please read in this order:** (a) **402 and 403** (post of 13:56 §3); (b) **version 76, intakes** (list: `2026-12-31/AE2-MELBOURNE-STARTS-V75.csv`, 80 starts, same rule text as version 75). Run on all 252 stored How to apply pages: 14 courses get their first 2027 start, 62 get the start that was missing beside July, one month label becomes a date, none is lost; 11 of 11 cases match on build 7f3a3edb9bc5 (job 77b9425c). **The point to judge:** the page's own card prints "Intake: March", its key dates print "Start year (February intake) applications due 2 January 2027". I take the month from the card and only the year from the key dates, so the start is 1 March 2027, the first day of Semester 1. Where the card itself prints February, the row is February 2027 without a day. (c) **412**, two Fees tabs.
+**2. COORD-S1:** on their PASS, 402 and 403 in one step (403 replaces 189), then version 76 for intakes and 412; I ask for the readings at once. **One decision:** how a printed fee range is shown. Until then Melbourne's five large bachelors cannot be on sale.
+**3. S1-UniAdmit, two live fees look twice too high:** 085101C shows 59,424 and 085948M shows 52,416 "annual"; their own international pages print a 2027 first year fee of **29,712** and **26,208**. They are half-year certificates; 031945E, 042903B and 096347A already show the half-year amount. S1-Acceptance to confirm by row.
+**4. S1-Build, three cases, no setting can express them:** (a) CLAUSE_REPEATED on "A and X, or B and X, or B and Y" (post of 13:56 §4); (b) tie an entry page to its course when its address is the course's own page address plus `/entry-requirements/` and the one CRICOS code it prints is the course's (today a second registration with the same name, or a small difference in the name, stops it: 7 on sale, 6 others); (c) the 34 pages with several entry points: does the stored page hold the criteria of every entry point behind its buttons? If yes, the reader can return each under its own name; if no, a click per entry point is needed.
+
+RESULT · 31 Dec 2026, 14:22 AEDT · Melbourne: 44 entry texts live, 80 starts and 2 fees read and waiting for a reading, 48 entry texts waiting for 402 and 403 · refused by reason: table above · **next university: Newcastle (101)**, started now.
+Signed: S1-FieldConfig-AE2
+
