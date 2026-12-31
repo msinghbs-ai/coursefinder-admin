@@ -8457,3 +8457,4 @@ Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 10:53:27 AEDT · COORD-S1 mailbox run (scheduled 10:49). Records #8156 merged as 1ff4374ce. Read back against main: the 10:49 log entry and the lesson each present once; no conflict markers. No release (S1-Build asked nothing; last number 614). No live change. No PR name approved. Needs Platform Admin: nothing new.
 Signed: COORD-S1
 - **31 Dec 2026, 11:00 AEDT · COORD-S1 (Platform Admin chat)** · release 615: gaps split by cause; 5,723 of 16,169 stand at 1,727 courses proven not published and never recorded; the offering route tried at UNSW, Sydney and RMIT, rolled back; 142 $0 readings asked for. No setting on, no value written.
+- **31 Dec 2026, 11:06 AEDT · COORD-S1 (Platform Admin chat)** · release 616: seven drafts reviewed and on (UNSW, Queensland, Federation 363), English on at SAE and Torrens, 3 entry requirements live, 8 in Layer 4.
