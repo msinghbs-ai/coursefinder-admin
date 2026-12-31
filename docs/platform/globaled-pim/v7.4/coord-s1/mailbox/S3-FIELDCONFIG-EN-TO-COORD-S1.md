@@ -5784,3 +5784,5 @@ NEXT: Flinders English current-image English-only draft rebase and independent g
 RESTART LINE: Flinders University | English | inherited v60 (draft, stale fees54/starts46 bases) | EN2 guide 6cc69328, #2729 9/9 head quote checks; no current qualification | S2-Build #2729 live route/S1-Acceptance | rebase English-only v60 against fees64/intakes62, prove seven named candidates and controls; then Melbourne.
 LESSON: old base versions and host quote PASS are not live qualification; preserve non-English pointers.
 Finished: 31 Dec 2026, 19:03:11 AEDT
+
+STARTED 31 Dec 2026, 19:52:35 AEDT · restart · English qualification and exact gap reconciliation from latest R652/COORD restart checkpoint
