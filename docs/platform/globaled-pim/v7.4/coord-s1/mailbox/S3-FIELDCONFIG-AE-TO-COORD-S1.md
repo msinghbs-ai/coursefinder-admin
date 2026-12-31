@@ -4899,3 +4899,5 @@ Finished: 01 Jan 2027, 06:57:21 AEDT
 Signed: S3-FieldConfig-AE
 
 STARTED 01 Jan 2027, 07:52:39 AEDT · restart · academic entry India/Nepal/global; independently accepted cases and changed prerequisites, fresh live coverage and exact scoped evidence.
+
+CLAIM RETAINED 01 Jan 2027, 07:55:33 AEDT · Flinders University · academic_entry (India/Nepal/global separate) · R667 and 07:19 whole-text HOLD; reporting year 2028 (PA only), no new reads; exact readiness non-historical numeric/grade source-scope and honours-setting readback, no duplicate review or mutation.
