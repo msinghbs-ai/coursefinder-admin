@@ -5739,3 +5739,5 @@ LESSON: Field-specific rebind intersection before assigning first fills; selecte
 Finished: 31 Dec 2026, 16:31:44 AEDT
 
 STARTED 31 Dec 2026, 16:50:48 AEDT · restart · English-only next changed proof and coverage reconciliation from last checkpoint
+
+CLAIM 31 Dec 2026, 16:53:19 AEDT · Adelaide University (de2201a1) · English only · reconcile live v29 and independently accepted skill repairs; check exact remaining 30 gap keys against current signed evidence before closure. No change to other modules.
