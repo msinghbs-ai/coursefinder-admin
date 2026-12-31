@@ -7968,3 +7968,14 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 23:20:51 AEDT · restart · check the independent Canberra fee, reader qualification and link decisions
 
 CLAIM 31 Dec 2026, 23:21:21 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 31 Dec 2026, 23:29:08 AEDT · Canberra · South Bank 2027 campus alias and year preflight
+
+- Canberra draft v18 adds only rules.intakes.campus_aliases for the exact printed South Bank, QLD string → registered campus 6418ed5e. Eight courses / 15 printed 2027 dates lack a South Bank-specific intake. Saved-draft jobs 25ab4eeb and 5be7cebb signed 11/11 exact copies on 7f3a3edb9bc5 with unchanged extraction, two empty controls and one domestic conflict. Thirteen rows at 095575G, 095576G, 102455J, 102457G, 102458F, 102459E and 116128J pass the stored reader audience check; 113900B's two stay held for the bound-copy view. Native baseline 7d8b67d6 has CAMPUS_UNPROVED for 095576G South Bank and existing Bruce coverage. Independent v18 campus-proof review before activation. Reconcile 12 campus-null date rows and three Bruce rows before any write. Record d47523e2. No admission or switch.
+- Both AU53 audits ran: 31 reader exceptions and 53 coverage rows. Canberra 128 links, 74 2027 fees, 105 dated starts and 70 on sale. Seven reported 2028 dates already corroborated. R661 audit rollover effect posted to Build (08131966). Explicit year 2027 in the next audit and reader requests. 16 register notes verified. Lesson 92bb35e9. Wrong-row, three Layer 4 and v13 review decisions unchanged.
+
+HANDED-ON 31 Dec 2026, 23:29:08 AEDT · University of Canberra · next: take the independent campus proof and pending named decisions, then verify any authorised changes on the exact campus and both feeds.
+
+RESTART LINE: University of Canberra | South Bank 2027 campus-scoped starts, legacy wrong-course fee and links, v13 qualification | intakes draft v18, live fee/intake v13 | 25ab4eeb, 5be7cebb, 6ff5a539 and e0608f0a | independent alias proof and existing wrong-row/Layer 4 reviews | pin 2027, review exact South Bank writer dispositions, verify receipts and both v3 feeds after any governed change
+
+Signed: S3-FieldConfig
