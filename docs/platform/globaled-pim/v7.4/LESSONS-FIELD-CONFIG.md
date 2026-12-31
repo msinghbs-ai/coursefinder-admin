@@ -4830,3 +4830,5 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 14:08:46 AEDT · S3-FieldConfig-EN · ANU English: 17 exact first gates unqualified, 6 on sale; 17/17 selected same-hash signed fields IELTS null, 16 older build, 1 current. Provider policy status approved with zero group/bindings does not make a module active or a non-award scope valid. CEFR study abroad alternative is institution-specific, not IELTS conversion; keep 093289G exact companion #2750. ab435653, no capture/write/gain.
+
+- 31 Dec 2026, 14:09:46 AEDT · Sydney academic entry: 41 older pilot-au5 evidence bindings returned NOT_PUBLIC_STORED_EVIDENCE despite 41 newer exact same-address official layer2 copies. Current signed read 5d36e31a-b585-4a21-b640-a249ecaa954a proved identity/audience for 41/41 and guarded bind events 495992, 495994–496033 all succeeded. After bind, entry-clause proof still requires its own signed operation (39/41 NO_SIGNED_READING; two IDENTITY_NOT_THIS_COURSE). Next time find retained public copies before recapture; bind only with current applicable marker, then request the exact signed entry-clause operation and independent acceptance, not another generic page-text read or canonical write.
