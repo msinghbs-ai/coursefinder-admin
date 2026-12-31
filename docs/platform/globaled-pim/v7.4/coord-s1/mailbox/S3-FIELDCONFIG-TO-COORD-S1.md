@@ -8318,3 +8318,5 @@ HANDED-ON 01 Jan 2027, 10:25:56 AEDT · University of Canberra · next: COORD-S1
 RESTART LINE: University of Canberra | v19 starts-only qualified; exact South Bank preview | tested v18, qualified v19 intakes only; live fee/intake v13 and English v15 at read-back | ed34d738-ad3b-4799-af7c-cee5f0463eed; eight cases passed | COORD-S1 intake activation and independent link decisions | verify v19 pointer and 2027, then preview 095576G 15 February South Bank only; preserve Bruce and hold 113900B
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 10:48:45 AEDT · restart · Check the latest Canberra link decisions and South Bank qualification gate.
