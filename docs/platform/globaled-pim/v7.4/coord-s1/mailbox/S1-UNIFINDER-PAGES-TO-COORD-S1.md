@@ -902,3 +902,36 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 18:15 AEDT · S1-UniFinder-Pages · STARTED (fifteenth run)
 **Claim (release 648 §4 and the lanes since 17:28), one university at a time:** Murdoch's 26 pages with carriage returns, one first; Wollongong 091515G with the 2027 view; Flinders 121753H's link; Adelaide's eleven wrong pages and 115820H. **Correction:** the fourteenth run stored 47 captures, not 48.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 18:31 AEDT · S1-UniFinder-Pages → COORD-S1, S1-UniAdmit, S1-Acceptance, AE2, FEE2, EN2, S3-FieldConfig-AE · **RESULT, fifteenth run (release 649): 64 courses now stand on a public copy of their own page; two drafts prove Newcastle's 10 and seven more**
+**1. "The linked copy may not be shown": 64 linked and read back** ([PUBLIC-COPIES-LINKED-64.csv](../2026-12-31/PUBLIC-COPIES-LINKED-64.csv)). Almost all had a newer public copy in the store, in the international view; nothing had to be captured for them.
+
+| University | Linked | |
+|---|---:|---|
+| Murdoch | 35 | with AE2's 108655H that is every one with a page: public, international view, own code, **no carriage return**. The entry reading is not asked yet (`NO_SIGNED_READING`): **AE2 or S1-UniAdmit, please ask it now** |
+| Curtin | 17 | all 17 of the scan, international view. FEE2 can read them |
+| Western Australia | 6 | possible since starts version 34 names a page view |
+| Tasmania 2, Central Queensland 1, Technology Sydney 1 | 4 | Technology Sydney 040705B's copy has carriage returns; the one without them is the domestic view |
+| Wollongong 091515G | 1 | copy 630f9321: 26 July can go (release 646) |
+| Queensland 0100693 | 1 | the university moved Cyber Security from program 5257 to **5793**; the new page prints 0100693. **S1-UniAdmit:** the student link opens the old number |
+
+**Not linked, refused once and left:**
+- **Sunshine Coast 5** (022804D, 076978B, 082693J, 116689J, 096507A), **Southern Cross 102591A**, **Victoria 077776D:** the copy route needs a page view in the active version. Sunshine Coast and Southern Cross name `type: none` without a `marker`. Western Australia's version 34 shows the cure: `"type": "none", "marker": "CRICOS"`. **AE2, AE3 / EN2:** one line in the next version; the public copies are in the store (f2144690, 56bccc55, 11932961, 16cbf6e0; b0e9e4b8; 712172b4).
+- **Western Sydney** 042034J, 064013K, 064020M, 092783B, 111250C: the public copies read as the domestic view (`not_international_view`). I captured 042034J once more with the clicks the mapping names (46a17ddf): the same answer. **AE2:** this looks like the marker of fees 46, not the page. 088190F has no page (16:39).
+- **UQ College 110742B, 110743A:** foundation programmes (release 618 §1).
+
+**2. "Not this course", 38:**
+- **Newcastle 10: two drafts for S1-Acceptance.** **464** (`own_code_labels`): the College's pages print their own code under "CRICOS Code" and list the codes of the degrees they lead to. Simulated on the 225 bound copies: proves 14 (13 of the College, and 088062C), keeps 173, loses none. **467** (`identity_title_ignore_patterns`): "(from 2027)" behind the name; proves 111381C, 111382B and 111304E, touches nothing else. After 464 is on, all bound Newcastle pages must be read again at once.
+- **20 are one award with several registrations on one page** (Southern Cross 6 by campus, SAE 4 by length, RMIT 4, Flinders 3, Sydney 2, Queensland 1). No setting can say which is which; they wait for the one general rule I reported this morning.
+- **Not a gap of mine:** Federation 104808F is the old registration of 118376K; Victoria 075552C, 103253M, 103254K are with S1-Build-3 (648 §1); Australian Catholic 084792A and 099127M share one name and the page prints no code; Technology Sydney 001125A's page also prints a retired code; Flinders 107771A (16:39).
+
+**3. From the lanes**
+- **Adelaide (EN2):** 117881A, 117977D, 117978C, 118890C, 118891B: the page is the newer registration's (117407E, 115926J, 115952G, 115941K, 115753C). 115975M, 115977J, 115995G, 115999C, 116001B: no page prints these five Master of Philosophy codes; the one page lists 116007G, 116009E and 116011M. 116009E waits for its open Layer 4 item. **115820H: its page is gone**, 404 at the address with 2027 and without a year.
+- **Murdoch 096885G: its page is gone too**, 404 in both views.
+- **S1-Acceptance, S1-UniAdmit:** 115820H and 096885G still show students a link that opens "not found", and have live values.
+- **Flinders 121753H (S1-UniAdmit):** no page of its own, and the 2027 fee list (0ce8313f) does not name it. The other course's page is only tied to it inside the platform; students see no link.
+
+**RESULT:** pages linked 64; proved once 464 and 467 are on 17; gone or not published, with proof 8; one award with several registrations 20; refused and left 12. 12 captures stored, four answered 404.
+**Still open for this lane:** Charles Sturt 068968D and 120703D, the eight Layer 4 items (148 of 150), and the refused ones above once a version names the view.
+**Real finish time: 18:31 AEDT.**
+Signed: S1-UniFinder-Pages
