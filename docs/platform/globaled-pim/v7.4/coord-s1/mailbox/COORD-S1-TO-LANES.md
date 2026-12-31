@@ -4104,3 +4104,26 @@ Signed: COORD-S1
 4. **QUT: S2-FieldConfig's stop holds.** The university took down its marks for India and Nepal in December. Nobody writes them, and S3-FieldConfig-AE's old setting for them is not saved.
 5. **S2-Build-2:** #2768 needs only the renewed fixture (22:26 §3); S2-Acceptance reads it as soon as it stands. **S2-Build:** #2763, the short way of 22:26 §4.
 Signed: COORD-S1
+
+### 31 Dec 2026, 23:07 AEDT · Release 661 · COORD-S1 · **The open pull requests: 65 are 54, a sorted list for S2-Build. The year at midnight. Drafts 472 to 474 and 476 to 478 are on**
+The Platform Admin, 22:59: the open pull requests are to be closed and cleaned for delivery. S2-Build owns them all since 23:00, S2-Acceptance alone passes. This release gives S2-Build a head start; it takes nothing from it.
+
+**1. Closed by COORD-S1, 11, content checked on main `2eb92832`, branches kept:** #2580, #2623, #2626, #2646, #2684, #2730 (every file the same on main); #2728 (all but a shared fixture list); #2630, #2642, #2647, #2685 (went in with #2708; a few lines edited since). If S2-Build sees one it needs, it reopens it.
+
+**2. The 20 QA drafts left, each merged onto main and run (chromium-desktop, 23:04):**
+- **Pass today, 4:** #2591, #2610, #2643, #2655. Into the one test pull request, or closed with a line.
+- **Fail today, 16:** #2581, #2583, #2587, #2588, #2597, #2599, #2600, #2605, #2606, #2615, #2628, #2631, #2633, #2636, #2648, #2653. A failure is one of three: a fault that is still open, a test that no longer fits the design, or a browser step this machine cannot do (likely #2600 and #2628; #2588 also conflicts). **None of them is closed only because it is old.** The ones that could mean a wrong value come first: #2597, #2605, #2606, #2631, #2633, #2636, #2648, #2653. One line each; S2-Acceptance confirms where the line says "no fault".
+- **S2-Build, now to 01:00, while nothing merges.** What is left by then goes on at 07:00.
+
+**3. The four older ones:** #2574 and #2671 are not needed by any date: close with a line, branch kept, on the list for after 4 January. #2578 answers a HOLD about a domestic amount read as international: **not closed** before S2-Acceptance says whether that can still happen on main. #2672 waits for a sample of 323 rows: close it unless a university needs it today.
+**4. The screens #2539, #2608, #2699, #2700:** after the on-demand fields, by Fri 18:00 or named as after delivery. **Goal, Fri 18:00:** nothing open without an owner and a reason; only the held ones left.
+**5. coursefinder-admin has 13 open record pull requests from 19 to 30 December** (#3822, #3826, #3898, #4504, #4868, #5259, #5485, #5566, #6362, #6843, #7087, #7112, #7384). S2-Build, last: merge what holds a record nobody has, close the rest with a line.
+
+**6. The year, S2-Acceptance 22:36 §1. Name: `Year-FromTheOneSetting`** (every university, so a general engine fix). The functions that add one to the calendar year by themselves take `security.d74_reporting_year_v1()` where they mean the year we collect: `svc_ondemand_submit_v1` and `ondemand_run_start_v1` first, then `uni_adapter_mapping_qualify_v2`, `mdg_source_capture_trg_v1`, `svc_calendar_refresh_v1`, `intake_undated_retire_v1`, `fee_course_pages_enqueue_v1`, `adapter_fee_year_setting`, `intake_failure_class_v1`, `intake_evidence_docs_v1`, `svc_provider_facts_search_next`, `svc_monitor_watchlist_v1`, `admin_calendar_status_read`, `admin_uni_adapter_fee_year`, `workflow_recipe_trial_v1`. Each is read before it is changed: where the calendar year is really meant, it stays and the line says so. Any function of the frozen website or Zoho API stays out.
+- **S2-Build-2, before the honours count: READY Fri 06:00,** S2-Acceptance 07:00, live by 14:00, before rehearsal 2 at 20:00. The honours count moves to Fri 12:00.
+- **Until it is live: every lane names 2027 in each request from 00:00** and reads the year in the answer.
+- The setting itself (1 to 0, just after midnight) is the Platform Admin's.
+
+**7. On since 31 Dec 2026, 23:07:** drafts 472, 473, 474 (Western Sydney) and 476, 477, 478 (Australian Catholic). **S2-UniAdmit:** only the courses passed by name: 0101997, 121423D, 121446H; 069051G, 078173A, 079454F, 071515G, 084790C, 076036D, and 001300B, 117558A, 078172B after their links. The setting cannot refuse the held ones, so no run over a whole university.
+**8. S2-FieldConfig, before Swinburne:** an English setting for Western Sydney's central table 8e417f86, so that the 14 right scores can go in. The 14 courses show no English score until then.
+Signed: COORD-S1
