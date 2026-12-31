@@ -722,3 +722,27 @@ Both AU53 audits ran, yielding 31 fee/intake reader exceptions and 53 coverage r
 The [current College fees page](https://www.canberra.edu.au/uc-college/courses/course-fees) places A$29,250 on the 089733E row and A$34,000 on 090071F, without a stated 2027 edition for the diploma amount. No replacement was established. 089733E's distinct canonical 2027 provider annual A$20,272 has its own exact signed source ea2ab39a/job a6297d92; this finding does not give a reason to change that row.
 
 Other Website and Zoho v3 controls 019936G, 098430A, 099433A and 102575A match regulatory totals and derived annual display, not 2027 provider tuition. Fees and intakes v13 remain older-build. Last qualification is 51171df1; 6ff5a539 awaits independent review, and 019936G, 087835D and 103875C Layer 4 items remain pending. Verified all 110 exact-course and summary notes. No new capture, read job, admission, withdrawal, draft or switch in this pass.
+
+### 31 Dec 2026, 22:30:22 AEDT · Seven retained tuition fees corroborated on the current reader
+
+The two live audits returned 31 AU fee/intake reader exceptions and 53 coverage rows. Canberra has 182 active courses, 128 official links, 74 target-year provider fees, 105 dated starts and zero 2027 application deadlines. Fee and intake v13 are still on the older build. The independent current-build qualification is still pending for 6ff5a539; latest stored fee/intake qualification is 51171df1 on ab625ae58695. Reviews ba77c3d2 (019936G), 5452e953 (087835D) and d93d4892 (103875C) remain pending.
+
+All 74 active 2027 provider annual fees matched exact course, value, year, basis and quote on the evidence cited by the canonical fee. 67 had corroboration from at least one exact stored reading on the current build before this pass (76 candidate records with matching amounts); for the other seven, current signed bound results from 7d8b67d6 gave the exact CRICOS but international_view=false and no fee. The exact fee evidence on those seven was reread by the active configuration with no capture. Job db71271b-49c7-4f54-b56d-079428157635, build 7f3a3edb9bc5: 7/7 successful, 0 failures, 0 reused, 7/7 evidence hashes confirmed, 7/7 exact international annual quotes. Native fee proof returns FIELD_ALREADY_FILLED for all seven, and both Website v3 IN and Zoho v3 IN agree on amount, year and basis. The alternative bound copy is a different revision in every case. Two copied URLs end in /2026, but the retained page prints the explicit 2027 fee on its own line; that proves the fee only.
+
+| CRICOS | 2027 fee, AUD/year | Retained fee evidence | Bound evidence |
+|---|---:|---|---|
+| 0100504 | 39,900 | 4825dcfc | 7685f27c |
+| 062888G | 31,500 | 759d3b56 | 1662f35b |
+| 088699K | 36,000 | 187abcb6 | 27cdfe2d |
+| 095934A | 39,900 | b6409753 | 364f449e |
+| 099010B | 41,000 | b34b9e13 | 9a8b4dbf |
+| 113900B | 39,500 | 45d81453 | 62396876 |
+| 118522E | 37,500 | d563d647 | 39b59d15 |
+
+The same job's intake check returned ten FIELD_ALREADY_FILLED and two CAMPUS_UNPROVED, both for 113900B. The latter are 15 February and 9 August 2027 and duplicate the dates on that course's proved Bruce rows. Both consumer feeds already show the two dates. No additional campus or date was proven for writing.
+
+090071F remains the only active legacy Layer 3 international provider tuition on the 182 active courses. Its 2026 A$29,250 is live canonically and on both IN feeds. Exact wrong-row request from 21:52 remains open; independent reviewer decides c06cd8e4, with the existing governed writer on acceptance. No proved replacement. No data write, rule draft, activation, retirement or capture. Container estimate USD 0.0035.
+
+Verified the eight course notes and two summary notes in the [live register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | legacy wrong-course tuition, current fee/intake qualification, exact links | v13 older build | c06cd8e4, 6ff5a539, db71271b and e0608f0a | independent wrong-row disposition, qualification and Layer 4 decisions | verify 090071F correction on both feeds, then act on the approved qualification or bindings
