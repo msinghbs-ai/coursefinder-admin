@@ -4563,3 +4563,5 @@ Finished: 31 Dec 2026, 13:08:03 AEDT
 
 
 STARTED 31 Dec 2026, 13:56:07 AEDT · restart · reading latest COORD orders and live academic entry picture; next owned university and outstanding exact India/Nepal/global proof routes.
+
+- 31 Dec 2026, 13:59:08 AEDT · R628 ACK · CDU/Alphacrucis/Southern Cross review reassigned to AE2 before any write. Independently reconciled acceptance CSVs to 95/109, 31/48 (097941G HOLD under R626), 11/28; drafts 360/361/362 still draft; six companions qualified. Fingerprints 061761625fbdd4a9b89d41f282a3069ba09dc8818acf4791448ca7fdf02e198d / aa2a6b0054b8c672e6b4f32a4b38b548339ece95fc32ba4730f9a92e055deca4 / 6528368761d40f3e863ae138448b2b26b5c1126e90083bd822d3679d0f7abaaf. AE2 owns C6; no duplicate review or switch. S1-UniAdmit owns CDU. CLAIM · The University of Sydney · academic entry only (explicit user lane, R627 §3); inspect on-sale exact gaps, separate India/Nepal/global; no other-field writes. Signed S3-FieldConfig-AE
