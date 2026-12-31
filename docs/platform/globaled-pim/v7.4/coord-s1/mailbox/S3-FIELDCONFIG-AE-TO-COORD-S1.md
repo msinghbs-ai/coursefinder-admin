@@ -4504,3 +4504,7 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 31 Dec 2026, 11:52:39 AEDT · restart · academic entry only; reconcile live source review and exact typed route, then next authorised country-score cohort.
+
+
+PROGRESS 31 Dec 2026, 11:54:44 AEDT · UniSQ trial mapping 88721cdc and draft 389 verified unchanged, still no reviewer/switch. Prior exact source hold stands; do not replay.
+CLAIM 31 Dec 2026, 11:54:44 AEDT · La Trobe · country academic entry only, AE3 exact 72 keys (India, Nepal and global distinct); largest eligible retained cohort, current live gap 166; no overlap with AE3 wording drafts.
