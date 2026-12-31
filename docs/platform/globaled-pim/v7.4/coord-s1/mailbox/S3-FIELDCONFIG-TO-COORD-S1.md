@@ -7889,3 +7889,16 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 20:49:03 AEDT · restart · Check live Canberra link decisions and current reader proof.
 
 CLAIM 31 Dec 2026, 20:50:17 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile eight signed starts held on audience against their exact live rows and current stored copies.
+
+### 31 Dec 2026, 20:52:41 AEDT · Canberra — dated-start gap reconciliation
+
+- Both AU53 audits ran (31 reader exceptions, 53 coverage rows). Canberra: 182 active, 128 links, 74 fees, 105 dated starts. No gain. v13 remains older-build and 6ff5a539 awaits independent qualification.
+- All eight audience-held dates from 6ff5a539 are already active across five courses and visible in both v3 feeds. Seven have campus-null canonical matches; one already matches Bruce. No first-fill or replay. The exact date/row reconciliation is in a60ecfd7.
+- 77 dated gaps: 41 without a stored bound copy, 32 with a current signed bound read and no 2027 date, four signed on another CRICOS. A bounded search returned zero additional exact own-course dated starts on linked evidence for the 41. 019936G retains two exact separately signed dates and pending binding ba77c3d2. 087835D / 103875C existing link holds are still pending. No new run, capture or write.
+- Verified 84 workbook notes. Lesson 2dc4add3. No further review request for the eight dates because they already exist.
+
+HANDED-ON 31 Dec 2026, 20:52:41 AEDT · University of Canberra · next: apply the already submitted independent v13 review or Layer 4 binding decision once recorded, then verify any newly eligible exact start.
+
+RESTART LINE: University of Canberra | current fee/intake qualification and exact link decisions | v13 older-build | 6ff5a539 qualification candidate, e0608f0a for 019936G | independent qualification and existing Layer 4 binding decisions | act on approved binding, recheck exact date and campus, verify receipts and both v3 feeds
+
+Signed: S3-FieldConfig
