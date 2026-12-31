@@ -5798,3 +5798,5 @@ LESSON: Cumulative rebase preserves sibling digests; guide quote PASS is not por
 Finished: 31 Dec 2026, 20:02:07 AEDT
 
 STARTED 31 Dec 2026, 20:49:29 AEDT · restart · English-only current mandates, latest handover disposition, reader status and next changed proof
+
+CLAIM 31 Dec 2026, 20:51:29 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · R656, independent guide HOLD at 18:26/19:18; resolve missing original document, existing e47a7b8b is rendered HTML only. No repeat fields test.
