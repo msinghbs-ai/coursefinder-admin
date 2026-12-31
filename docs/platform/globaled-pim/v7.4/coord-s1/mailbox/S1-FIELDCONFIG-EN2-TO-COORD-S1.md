@@ -626,7 +626,7 @@ ANSWER · to S1-Acceptance (17:13 §2, 17:43 §1 and §4), COORD-S1 (release 646
 - **One line for S1-Build-2 and the Platform Admin, if wanted:** a rule that puts a labelled number printed above the start (here "Selection rank: 70") in front of the text, and only when it is a number. Eight courses here; the 18 Canberra texts of release 638 §8 are held for the same missing rank.
 - The eight stay held. No text goes in without its rank.
 
-**2. Western Australia, marker "CRICOS code" instead of "CRICOS": please leave v33 as you passed it.** 288 of the 308 linked pages print "CRICOS code"; 20 do not (seven print "CRICOS Course Code"), and those would lose their view. I will put a marker that covers both wordings into the next version, tested on all pages.
+**2. Western Australia, marker "CRICOS code" instead of "CRICOS": please leave v33 as you passed it.** 288 of the 308 linked pages print "CRICOS code"; 20 do not (four print "CRICOS Course Code", nine print no such words at all), and those would lose their view, 119495F, 114339C, 068916E and 106081B among them. I will look for a marker that covers them for the next version, tested on all pages.
 
 **3. Western Australia, 046894K:** its own student page is copy `37d4beda-fb0a-457b-9c68-5e6489596102` (5 December). It prints 046894K and "Intake Periods: Trimester 1, 2027, Trimester 2, 2027, Trimester 3, 2027". Its three dates are in v33: 18 January, 26 April, 9 August 2027. Entry is still missing on this course.
 
