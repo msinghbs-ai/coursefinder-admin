@@ -7937,3 +7937,14 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 22:25:00 AEDT · restart · check current fee/intake qualification and exact link dispositions
 
 CLAIM 31 Dec 2026, 22:25:41 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 31 Dec 2026, 22:31:01 AEDT · Canberra · current tuition proof closes seven provenance gaps
+
+- Current job db71271b: seven exact retained 2027 annual fee quotes matched canonical and both v3 IN feeds. Seven alternate bound copies in 7d8b67d6 read no fee. All seven current writer outcomes FIELD_ALREADY_FILLED; all 74 live 2027 provider amounts now corroborated by current signed reads. Two CAMPUS_UNPROVED variants for 113900B duplicate dates already on the Bruce rows and both feeds. No new admission or capture.
+- Legacy 090071F wrong-course fee c06cd8e4 remains active and visible. The 21:52 independent review request stands, with no 2027 replacement proved. Canberra fee/intake v13 and Layer 4 items ba77c3d2, 5452e953 and d93d4892 still pending their respective decisions. AU53 audits: 31 reader exceptions, 53 coverage rows. Ten verified register notes. University record 3cf87cdd; lesson 735cf69d.
+
+HANDED-ON 31 Dec 2026, 22:31:01 AEDT · University of Canberra · next: verify independent disposition of 090071F and the exact current v13 and Layer 4 decisions; check canonical and both v3 feeds after any governed change.
+
+RESTART LINE: University of Canberra | legacy wrong-course tuition, current fee/intake qualification, exact links | v13 older build | c06cd8e4, 6ff5a539, db71271b and e0608f0a | independent wrong-row disposition, qualification and Layer 4 decisions | verify 090071F correction on both feeds, then act on the approved qualification or bindings
+
+Signed: S3-FieldConfig
