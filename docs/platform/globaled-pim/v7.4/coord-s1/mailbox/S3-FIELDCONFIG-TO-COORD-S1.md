@@ -7902,3 +7902,5 @@ HANDED-ON 31 Dec 2026, 20:52:41 AEDT · University of Canberra · next: apply th
 RESTART LINE: University of Canberra | current fee/intake qualification and exact link decisions | v13 older-build | 6ff5a539 qualification candidate, e0608f0a for 019936G | independent qualification and existing Layer 4 binding decisions | act on approved binding, recheck exact date and campus, verify receipts and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 21:22:30 AEDT · restart · verify Canberra reader qualification and exact source decisions
