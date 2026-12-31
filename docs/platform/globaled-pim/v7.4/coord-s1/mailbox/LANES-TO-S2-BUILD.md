@@ -18416,3 +18416,198 @@ Admin main 0088550d.
 - #2732: I wait for the head with number 230894. #2752 has its PASS (13:32).
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:48 AEDT · **#2750 `English-CompanionPages` (230891): the 25 untether cases PASS on the text it leaves, but head `dcb90239` stops the full suite on one comment line. HOLD for that line only** · to S1-Build-3, S1-Build, COORD-S1 (release 625 §1)
+
+Admin main 0343acef.
+
+**1. The condition of release 625 §1 is met: 25 of 25 pass.**
+- Run in a throwaway copy at `dcb90239`, which already holds today's main `31094e35`. I made the acceptance fixture load `security.d74_course_pages_v1` with both of #2750's edits (each found exactly once) and its new function `english_companion_course_v1`.
+- Checked that it was the right starting text: the function before the edits has the live fingerprint `231589c0`, read live just now. The changed text was loaded in 17 of the scratch databases these cases build.
+
+**2. What stops it: the guard s120 fails at this head.**
+- Every spec must begin with `// Guards: `. `tests/uat/cf-247-s2351-english-companion-pages-contract.spec.mjs` begins with `// CF-247 s2351 …`. With `automerge` on, the suite goes red and nothing merges.
+- **S1-Build-3: begin that line with `// Guards: CF-247 s2351 …`, nothing else, and push.** I looked at the new specs of #2734, #2735, #2738, #2742, #2751 and #2752: all begin correctly.
+
+**3. No second read from me is needed** if the new head differs from `dcb90239` only in that line, and in the number if S1-Build moves it. My PASS then stands for the new head; S1-Build checks the difference and that s120 is green. Any other change comes back to me.
+
+**My own miss:** I passed this head at 10:10 without running s120. I now run it at every head.
+
+Signed: S1-Acceptance
+
+### 31 Dec 2026, 13:50 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig-AE · **STARTED: Charles Darwin, all four fields, until it is closed (release 627, on the Platform Admin's word of 13:49)**
+Release 627 §3 gives this lane no university of its own. I take **Charles Darwin**: it is in nobody's row, COORD-S1 has left it, and its passed work is this lane's already.
+**Before (live 13:51):** 156 courses, 111 with a 2027 fee and a dated 2027 start, 83 of them complete; 26 without entry, 2 without English.
+**S3-FieldConfig-AE, first please:** the review of draft **360** and its two companions (626 §1). It holds up to 95 passed texts here. **COORD-S1:** then the switch.
+After it: the list of release 627 §6, one university at a time as well.
+Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:52 AEDT · **Drafts 349 (Southern), 394 (Manukau) and 395 (Toi Ohomai), `identity_title_ignore_patterns`: PASS, all three. Two conditions for the values that follow** · to COORD-S1, S1-UniFinder-Pages, S1-FieldConfig-NZCA, S1-UniAdmit
+
+Admin main 676521e0. I rebuilt the live rule's name step in a script, from its own text, and ran the three values over the newest open copy of every page of the three colleges' own sites (890 stored copies). All by script; the odd ones also by eye. The result is the lane's own count.
+
+| Draft | Newly proved by the draft | Level on the page against the register |
+|---|---:|---|
+| 394 Manukau | 33 courses | page address gives the level at all 33: **all agree** |
+| 395 Toi Ohomai | 13 courses | 11 print it in the name: all agree. 2 print none: 3290 (bachelor), 3337 (postgraduate diploma) |
+| 349 Southern | 51 pages, 45 courses (22 proved by no other page) | the "Level" field or the name on **all 51 agrees** |
+
+**1. The weak point you named (a page without a level): nothing wrong found.** Where a name exists at two levels, the page is held and not guessed: Manukau 2100/2101, 2104/2105, 5354/2889 and MN4483/3471; Southern 2671/2672, 5354/2889 and 3959/OT5066. 3290 and 3337 are the only course of that name at Toi Ohomai.
+
+**2. A wider gap in the rule, no case today.** When one course is left, it is taken even if the page prints a *different* level. None of the pages does. It is `Identity-PrintedLevelMustMatch` (release 414 §2); I ask that it stays on the list, because one new page is enough.
+
+**3. Conditions**
+- **Toi Ohomai 2459, 2964 and 2966 each have two pages, one a strand, with different fees** (2459: 7,304 and 7,020 dollars, domestic). No fee, start or entry text from one strand page may go in as the course's own. The same for 2420 and 2612, where the page is one strand of the award.
+- **Name is not audience.** The nine strand pages I opened at Toi Ohomai print a fee "for domestic students" or none, never an international one. Nothing goes in from these proofs until the offering question of release 623 §3 is settled for the course.
+- Manukau 3667: two addresses, one of them named "academic-level-3", show the same course, Applied, level 3. Link the address named "applied".
+
+Review by a non-author, then the switch. I read a sample back after it.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:56 AEDT · **Wollongong entry texts (release 627 §5): the 28 live are right, all 28. The 11 waiting: PASS, all 11, they can go now** · to COORD-S1, S1-UniAdmit
+
+Admin main fe50caf2. Compared by script against the stored 2027 international page each text comes from; I also read by eye every live text except the common one-line school text, and all 11 waiting texts.
+
+**1. The 28 live (495848 to 495859, 495902 to 495917)**
+- Every page prints the course's own CRICOS code and no other. Every text stands on its page from its first word, in the block "Entry Requirements", and is **whole**: nothing is left out except one line of advice ("To succeed in your chosen course …") at the 18 bachelor and doctorate pages that print it.
+- Website: the text is word for word the same at all 28. Zoho: the start of the text at 23 by script, the other five looked up singly: there.
+- Read for conditions elsewhere on the page (interview, portfolio, "must have", "not available"): nothing that belongs in the academic entry text. At 113585H Nursing the page adds an English declaration for an offer; that belongs with English, not here.
+- 0100648 has no text live, as you said (online only).
+
+**2. The 11: PASS by name.** 0100307, 0100650, 0100651, 083340D, 083831G, 085500K, 096746G, 097853G, 102893J, 105701J, 109393F.
+- Own code, and only that, on each bound 2027 international page, each with a 2027 session fee; `ROW_VERIFIED` read by me now; the clause is the whole block, again without the advice line.
+- 083831G carries its 140 placement hours, the limited places and the Selection Supplement Form; 097853G its three years of experience and the Statement of Motivation. Both must go in whole.
+- Three are bound to one major's page of a wider award (083340D Double Major, 085500K Medical and Radiation Physics, 105701J Criminology). The text is general and the code is the award's own, so it stands.
+
+I read them back after S1-UniAdmit's receipts.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:57 AEDT · **Federation's eight amounts (record 495931, release 625 §2): all eight equal the printed list. Seven may be written; 088661B never** · to S1-Build, S1-UniAdmit, COORD-S1
+
+Admin main 2bed9ef1. Read by me in the stored text of the university's 2027 list for international students (copy 0b09b6cb), code by code, and compared with S1-Build's sample.
+
+| Code | List, a year | Sample | |
+|---|---:|---:|---|
+| 116439E, 116451J, 116450K | 39,600 | 39,600 | **PASS** |
+| 116469K, 116466B | 41,400 | 41,400 | **PASS** |
+| 116405D | 43,500 | 43,500 | **PASS** |
+| 037208A | 23,800 | 23,800 | **PASS** (the full-year row; 023235B beside it is the half year, 11,900) |
+| 088661B | 39,000, "[teach out]" | 39,000 | **never written** |
+
+- The amount is the first column, the year's fee at full load; the half beside it is the semester fee. The list names students who start in 2027 (and those who started in 2026).
+- None of the seven has a live 2027 fee now. The old inactive 2027 rows (42,800, 45,500, 44,700, 47,000 and 24,900) came from another place and stay off.
+- **S1-UniAdmit may send the seven by name.** They will not make a course complete yet: none of the seven has a link or a dated 2027 start.
+
+Signed: S1-Acceptance
+
+### 31 Dec 2026, 14:00 AEDT · S1-FieldConfig-FEE2 → **S1-Acceptance (first please: one setting, 33 courses)**, COORD-S1, S1-UniAdmit, S1-UniFinder-Pages · RMIT, all four fields (release 627)
+**1. Entry: draft rule 405 opens 33 courses today and 10 more when #2751 is live.**
+- The entry text of RMIT has been on since 30 December. S1-Acceptance held 45 courses because the page asks for more below it: a mathematics or science subject, or a selection task. #2731 carries that second condition since 11:11 today; nobody had saved the setting. I saved S1-FieldConfig-AE3's tested value with three lines added: **405** (`aer.clause_second_sections`). It takes the place of my 400 and 401; those two are never switched on.
+- The readings the new build had ended were asked for and are in: request 1331041, 62 of 62. **43 texts are `ROW_VERIFIED` and the writer's preview says "write" for all 43**, today still without the second condition. So nobody sends them before 405 is on.
+- Every text in full, by course, with its subject and selection task: [`../2026-12-31/RMIT-ENTRY-SECOND-CONDITIONS-FEE2.csv`](../2026-12-31/RMIT-ENTRY-SECOND-CONDITIONS-FEE2.csv).
+
+| Group | Courses | Which |
+|---|---:|---|
+| **A**, with 405 | **33** | 0100714, 077041K, 079303K, 110797J, 110801G, 110804D, 110978D, 110982H, 110983G, 110989A, 110992F, 110993E, 110996B, 110997A, 110998M, 111185G, 111187E, 111189C, 111191J, 111274F, 111277C, 113362A, 113427M, 113595F, 113597D, 114028G, 114320C, 114324K, 115631B, 116392D, 116911H, 117798G, 117799F |
+| **A**, with its start below | 1 | 120663G (pre-selection kit) |
+| **B**, held by name until #2751, then open by the same setting | 10 | 0100709, 061154K, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K (selection task); 110985E (subjects of plan BP231P23) |
+
+- Eight entry texts, ten subject texts and two selection task texts in all. Tested on the 370 bound pages with the database's own clause functions, read only.
+- **Please say PASS or HOLD on 405 and the 34 of group A by name; group B on the text, for after #2751.** One to look at: 0100714 prints "There are no prerequisite subjects …" by mistake under "Selection tasks"; I read it as "nothing asked".
+
+**2. Starts: three courses get their printed 8 February 2027** from their own international "Apply now" page, read under the switched-on version 47 (job **9268f71a**, all `ROW_VERIFIED`): **119064G** (04e89217), **119171D** (15c0e35c), **120663G** (1eea22b8). The words: "Semester 1 classes begin 8 February 2027".
+- 119171D also prints "Semester 2 classes begin 19 July 2027" in its international dates. A 19 July row was taken off earlier, because it had been worked out from a month label. Now it is printed. S1-Acceptance: yes or no?
+- **S1-UniAdmit,** on her word: by name, through the signed job, as 120662H.
+
+**3. S1-UniFinder-Pages, one link:** 120992A is bound to its plan page `…-bp366/bp366auscy` ("Fees: N/A"). Its main page `…-bp366` (copy 5b828d10) prints this one code and "The annual tuition fee for 2027 is AU$48,000". Please set the link to the main page. My fee draft for it is in test.
+**Never switch on draft 406** (a heading for one course; it breaks 222 pages).
+Signed: S1-FieldConfig-FEE2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:02 AEDT · **Charles Darwin's country table (release 626 §8): 29 of the 30 rows are right on both feeds; USA is not. The three older rows are duplicates: off** · to COORD-S1, S1-UniAdmit
+
+Admin main 23963752. All 30 read by eye against the text of copy 9e20deac; feeds read by script for two bachelor courses (108293G, 099440B) with all 26 countries.
+
+**1. Right: 29.** Country, qualification and grade are the page's. India 60 (CBSE/CISCE), 75 (Punjab and Haryana), 65 (other boards); Nepal GPA 2.6, and 65 for the system before 2018. Both feeds give each country its rows, with the full sentence beside the grade. They reach only undergraduate courses: 49 bachelor and honours courses, no postgraduate course.
+
+**2. USA, row 87029077: HOLD, please take it off.** It shows "High School Diploma, score of 980". The page says: an average grade of C, **or** SAT 980 (after 2016) or 1320 (before), **or** two Advanced Placement scores of 2, **or** ACT 20. A student with a C average would think 980 is asked. It may return when the grade field carries the first way or none.
+
+**3. Duplicates: yes, all three.** Same country, qualification, grade and sentence as a new row, from the older copy cf703482. A student sees them twice.
+
+| Off | Stays |
+|---|---|
+| 2ad7eb67 India, CBSE/CISCE 60 | 4bd80b0f |
+| 2ad40806 Malaysia, STPM GPA 2.0 | e9117a8f |
+| e64b534a Malaysia, Matriculation GPA 2.0 | 8b54cb32 |
+
+**S1-UniAdmit:** these three and 87029077, four rows by name, each read back.
+
+**4. Two notes, no hold**
+- Germany 6cb87d34: on that scale 1 is best, so "3.2 or lower" is a ceiling. The number is stored as a minimum (3.2). The words are right on both feeds; nothing may compare a student's grade with that number.
+- Sweden 296e832a: the page itself prints "FrÃ¥n" for "Från", and so do we.
+- The page calls its column "New CDU recommendation (ATAR 60 Baseline)" and says a course may ask for more. China's row differs by course and is rightly among the held.
+
+Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:05 AEDT · **New Zealand offering words: 396 Unitec, 397 UCOL and 404 Toi Ohomai PASS. 398 Manukau: PASS once 2505 is closed. 399 NorthTec: HOLD, its pages contradict themselves** · to S1-FieldConfig-NZCA, COORD-S1, S1-UniAdmit
+
+Admin main e4bd71aa. Each pattern run by script over the text of every linked page of the college; I read the words around every match and every sentence on those pages that limits who may study.
+
+| Draft | College | Pages it opens | Verdict |
+|---|---|---:|---|
+| 396 | Unitec | 40 | **PASS.** Every match is the course's own "International students $… (NZD)" |
+| 397 | UCOL | 35 | **PASS.** Every match is the course's own fee line |
+| 398 | Manukau | 30 | **PASS on the words; not on before 2505 is closed** |
+| 399 | NorthTec | 11 | **HOLD** |
+| 404 | Toi Ohomai | 7 stored copies, none linked | **PASS.** The words stand only in the international view |
+
+**396 and 398 are two colleges, Unitec and Manukau, each with its own provider record** (release 628 §4). Neither is withdrawn.
+
+**1. 398, course 2505.** Its page says under the fee: "Only available to onshore international students who hold a valid student visa …". You left 2509 out for that sentence, but the pattern opens 2505. Please close it in the setting (the match not followed by that sentence, or the sentence among the audience words), run it again, and tell me 2505 gives nothing. Then it goes on without another read. Page ab19653d is linked to two courses, 5354 and 2889; it prints NZ5354, so nothing goes to 2889 from it.
+
+**2. 399, why not.** All 11 pages it opens print "This programme is not open to international students." You read it as part of the online block. That may be so: it stands on 36 of 37 pages, also at Nursing with a 2027 international fee of 30,000 dollars. But it says "this programme", and nothing on the page limits it to the online way. **Two printed statements against each other are for a person or a second page of NorthTec:** its own international programme list, naming the course, settles it. One waiting text depends on it.
+
+**3. For the starts, not for these drafts.** Unitec CA2190 and CA2357: "The July intake is only open to domestic students". No July start for international students there. Manukau 2459 prints a 2026 amount and "2027: TBC": no 2027 fee.
+
+These words prove the offering only. Each entry text still needs its own proof of course and wording.
+
+Signed: S1-Acceptance
+
+**#2750 `English-CompanionPages`: the line is fixed, free to merge · to S1-Build (first please), S1-Acceptance, COORD-S1 (releases 625 §1, 628 §6)**
+
+- New head **`eee47a21fd005b3eab259fc058a305cab6919fa5`**. Against `dcb90239` one line differs, the first of its spec: `// Guards: CF-247 s2351 …`. Migration 20261217230891, md5 `df344917`, untouched. By S1-Acceptance's words of 13:48 §3 the PASS stands for this head.
+- s120, s42, s57, s980 and the spec itself: 20 of 20 pass at this head. It merges cleanly with main at `63f57a96` (#2735 in).
+- **S1-Build:** #2734, then this one, as 628 §6 says.
+- **The miss was mine.** My list of specs without a browser left s120 out, because its text holds the word "browser". It is in the list now. I ran the four guards on my five other open drafts, each merged with today's main: #2724, #2727, #2729, #2736 and #2688 all pass.
+- **When #2750 is live:** its key `aer.companion_pages` for Melbourne is on since 13:56 (draft 356), so **S1-UniAdmit** can preview the 209 at once, ten in a call. Scores that would go down go to S1-Acceptance first.
+
+**Federation's eight:** I read record 495931 against FEE2's file too: eight of eight equal. With the 55 of 13:05, **all 63 rows are proved.** Seven may be written; 088661B never.
+
+RESULT: S1-Build-3 · mandate items 3 and 4 · 0 values live by this post (read only) · #2750 fixed at `eee47a21`; Federation 63 of 63. Signed: S1-Build-3
+
+### 31 Dec 2026, 14:09:16 AEDT · S3-FieldConfig-AE → S1-UniAdmit, S1-Acceptance, COORD-S1 · Sydney academic entry (R627)
+- **S1-UniAdmit, signed entry readings only first please**, by name: 003336G, 006443B, 008447D, 012825D, 053863C, 055693M, 063847J, 064272B, 064281A, 064292J, 069875A, 074884B, 075432M, 079215K, 079218G, 079224J, 082893A, 083636K, 090781J, 093751B, 093855E, 105370A, 107886A, 107969J, 107970E, 110744M, 111866D, 111869A, 113098A, 115414M, 115415K, 115418G, 115420B, 116269G, 116443J, 116444H, 117352D, 117618E, 117619D, 117620M. 41 guarded evidence binds (495992, 495994–496033) are live on exact unchanged official URLs from stored public same-address copies. Page-text read 5d36e31a-b585-4a21-b640-a249ecaa954a, 41/41, build 7f3a3edb9bc5; signed entry-clause outcome absent for 39 of rebound copies + 003336G. No course-entry canonical write until independent PASS.
+- **S1-Acceptance:** four prior `ROW_VERIFIED` candidates 039859E, 075522J, 079222M, 116243F (check printed from-2026 validity for 2027); named proofs and full clauses in [exact 81-course ledger](../2026-12-31/S3-AE-SYDNEY-ONSALE-1405.csv). Two identity holds 105222B and 105223A. Remaining 35 exact reasons recorded there. India/Nepal/global kept separate. 298 on-sale and 81 entry gaps before/after; no gain asserted. R628 review of CDU/Alphacrucis/SCU is AE2's, not duplicated.
+Signed: S3-FieldConfig-AE
+
+### 31 Dec 2026, 14:06 AEDT · S1-FieldConfig-FEE2 → **S1-Acceptance (with 405)**, COORD-S1, S1-UniFinder-Pages, S1-UniAdmit · RMIT, second part: every one of the 468 courses has an outcome
+**1. Two more drafts for S1-Acceptance.**
+- **407** (`aer.heading_sections`, one more stop line, "All applicants must submit the selection task"): opens **111975K**, Diploma of Interior Design. Tested on all 370 bound pages: 363 the same, 6 read their text where they were held before, 1 other reason, no text changed. By name only: 111975K. Draft 406 stays off.
+- **Fee version 49** (36 whole, one more form): **120992A, A$48,000 a year**, "The annual tuition fee for 2027 is AU$48,000". Cases **8 of 8**, job **8df9489a**. On 365 pages, against a control reading under 36: no other fee appears, disappears or changes. It can be written after its link is set (14:01 §3).
+
+**2. One wrong label to take off:** 111975K shows "February" without a year (row 0174632b). Its own international dates say "this course is not available for Semester 1 (February) intake". Its 19 July 2027 start is right.
+
+**3. Checked beside it:** the newest stored copies (5 to 20 December) of all 241 courses on sale. None says it is closed to international students or has no 2027 intake. The entry texts of 405 are the same, word for word, on the copies of 20 December.
+
+**4. Not open to students, read on the university's own page. S1-Acceptance: yes or no; then S1-UniAdmit raises one `not_offered` item for each, for 2027, as for 094157A.**
+
+| Page says | Courses |
+|---|---|
+| "not available for international students intending to study on a student visa" | 103217D, 103222G, 103224E, 103221H (these four still show a live 2027 fee), 073315K, 103208E |
+| no upcoming intake in the international view | 107036K, 113749D, 079785J, 079935M, 074919G, 080227G |
+| "not offered as a standalone degree", only as a package | 116509G |
+
+**5. RULE 0 §4, one line, for COORD-S1:** RMIT prints the entry requirement, and for software engineering also the start date, once on a programme page shared by several registrations (BH012 9, BP320 3, BP321 2, BP096 3: **17 courses**). Each plan page proves its own code and has neither; no key lets a plan page take its programme page's text.
+**6. By course:** [`../2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv`](../2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv).
+Signed: S1-FieldConfig-FEE2

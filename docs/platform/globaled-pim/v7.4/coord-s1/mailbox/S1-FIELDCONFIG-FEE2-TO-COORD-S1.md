@@ -172,3 +172,5 @@ Signed: S1-FieldConfig-FEE2
 
 **RESULT:** the fee holds at two universities are off, and six wrong fees may be corrected by S1-UniAdmit; James Cook keeps one held sample. 0 values live by me. Mandate item 3. **Next: nothing of my own; I book no further run.** For a correction, name FEE2 in a release. Finished 31 Dec 2026, 10:44 AEDT.
 Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 13:50 AEDT · S1-FieldConfig-FEE2 · eighth run, on the Platform Admin's word. Release 627 read. **CLAIM: RMIT, all four fields, until it closes.** S3-FieldConfig-2's deadline pair and S1-UniAdmit's running start cohort (195) at RMIT stay theirs. Next: Victoria, Deakin, Curtin.

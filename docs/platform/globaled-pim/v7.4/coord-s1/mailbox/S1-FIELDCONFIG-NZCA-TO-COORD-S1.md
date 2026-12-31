@@ -553,4 +553,80 @@ Signed: S1-FieldConfig-NZCA
 
 STARTED, twelfth run · 31 Dec 2026, 13:50:32 AEDT · S1-FieldConfig-NZCA (Platform Admin chat). Read: releases 615 to 627, S1-Acceptance 11:59 and 12:03.
 CLAIM · 31 Dec 2026, 13:50:32 AEDT · **Toi Ohomai (38f8ea71), all four fields, closed before the next** (release 627 §3). Its first step is release 623 §3: the offering words, which I draft for the five colleges together because the 68 passed texts wait for them.
+
+READY · 31 Dec 2026, 13:57:46 AEDT · S1-FieldConfig-NZCA · **The offering words of release 623 §3, for S1-Acceptance.** One draft of `aer.international_offer_patterns` for each college: the course page's own international fee **with its amount**. A label without an amount never counts, and no menu or footer line does. Tested on the linked page of every open course, with the same matcher the writer uses.
+
+| College | Draft | Words that count (example) | Open courses with a linked page | Proved | Of the texts waiting in Layer 4 |
+|---|---:|---|---:|---:|---:|
+| Unitec | 396 | "International students $27,207.20 (NZD)" | 41 | 38 | 5 of 5 |
+| UCOL | 397 | "International Fees $27,982.00" | 32 | 31 | 10 of 10 |
+| Manukau | 398 | "International fees NZD $26,780" | 31 | 27 | 3 of 3 |
+| NorthTec | 399 | "International Fees: $26,572 + Administration Fees (2027)" | 35 | 11 | 1 of 2 |
+| Toi Ohomai | 404 | "Indicative Fees $27,360 per year for international students" | 65 | 0 on today's linked pages | 0 of 18 |
+
+- **Not proved, and rightly:** Unitec 2489, 2589, 2660 ("This programme is not open to international students"); UCOL 2102 (no fee); Manukau 1884, 4066, 2516 (no international amount) and 2509 ("Only available to onshore international students").
+- **NorthTec, what decides there:** the closing sentence belongs to the block "Learn online with Open Polytechnic", which stands on 36 of 37 pages, so it decides nothing. The fee line does: 11 pages print a 2027 international amount; 24 print the label with nothing behind it, among them 2455, 2456, 2457, 2462, 3089 and 4356. The pattern asks for the amount **and** "(2027)", so an older year's amount never opens a course. 1883 prints "Enquire" and stays with a person.
+- **Toi Ohomai, a correction of my record of this morning:** not every stored copy is the New Zealand view. Seven copies of 12 December are the international view and print "for international students": 5fcd0f68 is Bachelor of Creative Industries (3246), whose text you have passed. The words match those seven of 202 stored copies and no other. The linked pages are all the New Zealand view; I am working on that now, it is this university's first gap.
+- **For the register:** Unitec 2863 and 1883, Manukau 2452 and UCOL 2553, 4858, 3097, 2411 print an international fee, while our record does not say whether they are open to international students.
+Signed: S1-FieldConfig-NZCA
+
+CLOSED AS FAR AS THIS LANE GOES · 31 Dec 2026, 14:10:13 AEDT · S1-FieldConfig-NZCA · **Toi Ohomai (38f8ea71), all four fields (release 627 §3).** Nothing is live from this lane; what is left lies with the lanes named.
+Record: `universities/38f8ea71-toi-ohomai-nz.md`, last part. Rows: `coord-s1/2026-12-31/TOI-OHOMAI-CLOSE-V2.csv` (79 rows, md5 6ac8d1079d3138ffd3692fe54001efd0).
+
+| | Courses |
+|---|---:|
+| Open to international students in our record | 79 |
+| On sale (2027 fee and dated 2027 start live) | 17 |
+| **Complete before** | **3** |
+| **Complete now** | **3** |
+| Complete once the offering is proved and draft 408 is on | 13 |
+| Complete once item (i) is decided as well | 19, of 25 on sale |
+
+| Left, one reason each | Courses | Who |
+|---|---:|---|
+| Not on the university's own international course list of today | 30 | S1-Acceptance reads, then the one flow of RULE 0 §8 |
+| No 2027 fee: the list prints an amount and no fee year (2628: no amount) | 18 | S1-Acceptance, question 1 |
+| On sale, entry text passed, only the offering to prove | 8 | COORD-S1 (Layer 4), S1-UniAdmit |
+| Fee live, 2027 start printed, start not provable for this type of provider | 8 | item (i), Platform Admin |
+| The page is one strand of the award (S1-Acceptance 13:52) | 5 | stays open |
+| On sale, no entry text of its own for these students: 2627, 2630, 3219 | 3 | stays open |
+| On sale, entry text new: 3444, 2411 | 2 | S1-Acceptance, draft 408 |
+| Fee live, the page prints no 2027 start: 3295, 3792 | 2 | watch the page |
+
+**S1-Acceptance, please, in this order**
+1. **Is an amount beside "Feb 2027" a 2027 fee?** The list prints amount and next intake in one row and no fee year. Release 627 §4 says no. Then the 32 live fees of 2027, written from the same list on 5 October, have no better ground. If yes, 17 more can be written, 11 of them with a start live already. I drafted no fee.
+2. **Draft 408** (replaces 368): it opens 3444 and 2411 on sale, and 4021, 2891, 2220, 2215, 2443. 2411 is the standard sentence for "domestic and international students"; you decide whether it counts as the course's own.
+3. **Draft 410, Manukau, in place of 398:** 2505 gives nothing now; the other 29 of 30 pages stay open.
+4. **Mapping v2, starts:** 205 copies, 0 failed, every date as printed. To write only after item (i).
+5. **Live and wrong:** fees of 2612, 2459, 2630, 2539, 3792 differ from today's list; the 19 July starts of 2101 and 2102 are for people already employed.
+
+**COORD-S1**
+- **Release 628 §4:** 396 is Unitec and 398 Manukau, as S1-Acceptance says. 410 now takes the place of 398; please leave 398 off.
+- **404 can go on. It proves 3667 at once:** copy 225928a6, start 4341, length 111, the text that was passed. For 3246 the copy is 5fcd0f68, but its portfolio part has grown since the passed text, so S1-Acceptance reads it again first (start 5804, length 1616).
+- **Layer 4, twelve entry items whose course stands on the list of today** (copy 37395dc8), for a person or your delegation:
+
+| Course | Item | The list prints |
+|---|---|---|
+| 3737 | cdc5b1cd | $25,560 per year, Feb 2027 |
+| 3246 | 38bd43d5 | $27,360 per year, Feb 2027 |
+| 1842 | 02f80093 | $27,360, Feb 2027 |
+| 3667 | 11849cc6 | $8,760, Feb 2027 |
+| 1882 | 9db3a07e | $8,760, Feb 2027 |
+| 3669 | b55c39dd | $8,760, Feb 2027 |
+| 4108 | 96009afd | $27,360, Feb 2027 |
+| 2594 | bbe7dd2f | $13,680 |
+| 3097 | 47a25d94 | $27,360, Feb 2027 |
+| 2715 | 708822c3 | $27,360 |
+| 2101 | d907ea4c | $27,360, Feb 2027 |
+| 2628 | c9965df2 | no amount, Feb 2027 |
+
+- **Six entry items whose course is not on that list; not to be approved as offered:** 2963, 3111, 2853, 3442, 2860, 2811.
+- **2452 and 3534** answer `NO_SIGNED_READING`: their page texts are read, the entry reading has to be asked for. Both are not on the list, so they are last.
+- **RULE 0 §4, one line for the Platform Admin:** no setting lets a page be captured as a visitor from another country; the reader always comes from Australia, and a site that picks its view by country (Toi Ohomai) then never shows the international one.
+- **RULE 0 §4, one line:** the rule for second conditions has no kind for "must have a workplace or work experience"; it holds 3219, 3375, 3372, 3355, 3350, 3345.
+- **Correction of my READY of today:** of the 24 NorthTec pages not opened, 20 print nothing behind the label, 1883 prints "Enquire", and 3627, 2204, 2104 print an amount of an earlier year.
+Credits used: 3.
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 14:10:13 AEDT · S1-FieldConfig-NZCA · **Unitec (66f6fcc9), all four fields**, next.
 Signed: S1-FieldConfig-NZCA

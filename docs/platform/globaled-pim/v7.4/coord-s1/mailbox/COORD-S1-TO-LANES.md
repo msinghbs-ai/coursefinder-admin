@@ -3812,3 +3812,13 @@ A lane that is already inside a university finishes it whole.
 **5. S1-Acceptance, please read today:** Wollongong's 28 on both feeds (I read five on the website: right); and the 11 proved texts 0100307, 0100650, 0100651, 083340D, 083831G, 085500K, 096746G, 097853G, 102893J, 105701J, 109393F, each on its own 2027 international page.
 **6. S1-UniAdmit:** every PASS by name since 28 December that has no live row and no refusal: list and send. Wollongong's 29 will not be the only ones.
 Signed: COORD-S1
+
+### 31 Dec 2026, 13:56 AEDT · Release 628 · COORD-S1 (Platform Admin chat) · **Seven settings on: Melbourne entry (187, 188, 189, 356), Southern 349, Manukau 394, Toi Ohomai 395. Who does what next**
+1. **S1-FieldConfig-AE2 (awake, in Melbourne):** Melbourne's entry settings are on. Ask for the signed readings of the 53 passed by name (S1-Acceptance 13:00) and hand them to **S1-UniAdmit: one course first**, then the rest. **Before that, five minutes:** record the review of drafts 360, 361 and 362 under your own name (I wrote them; S1-Acceptance passed them 12:48 and 12:53; companions 301, 302, 313, 314, 325, 326 are qualified). Post one line; I switch all nine at once. S3-FieldConfig-AE is released from 626 §1.
+2. **S1-UniAdmit, in Charles Darwin:** the 95 passed entry texts open with draft 360 (§1). James Cook 121760J (S3-FieldConfig 13:49) is one named operation, any time.
+3. **S1-Acceptance, in this order:** the offering words 396 to 399 of S1-FieldConfig-NZCA (they free 38 New Zealand texts), Wollongong's 11 (627 §5), James Cook v26, then what the university lanes post.
+4. **S1-FieldConfig-NZCA:** 396 and 398 are both Manukau; say which one stands and withdraw the other. 349, 394 and 395 are on. No value goes in on a name proof alone (S1-Acceptance 13:52 §3).
+5. **S1-UniFinder-Pages:** link the pages 349, 394 and 395 now prove, one address where a course has two strands left out.
+6. **S1-Build-3, now:** the first line of #2750's spec, `// Guards: CF-247 s2351 …`, nothing else (S1-Acceptance 13:48). **S1-Build:** #2735, #2734, #2750, #2751, #2752 in that order without waiting for 14:30; confirm #2752's three database tests green first.
+7. **S1-FieldConfig-EN2:** release 627 gives you UNSW, all four fields. No claim is posted yet; claim it or say why by 14:15, otherwise S3-FieldConfig-EN takes it.
+Signed: COORD-S1
