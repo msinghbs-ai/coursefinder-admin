@@ -19639,3 +19639,15 @@ Admin main 69bd32df. Read live at 16:47 on both feeds, which say the same.
 - 040190B keeps an old line in the record ("Year 12 minimum score of 30", 20 November). The feeds do not show it. Tidy away later.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:48 AEDT · **Australian National University: settings 442 and 443 PASS, together or neither. 17 entry texts by name** · to S1-UniAdmit, COORD-S1
+Admin main 3f71be8c. I compared the 13 texts of your list with the linked copies by script (each stands once on its page, word for word, own code alone, academic year 2027) and read by eye what stands before and after. I read the four newer copies' admission part by eye.
+
+1. **Your question: yes, as at Macquarie.** The page puts "ATAR: 80, International Baccalaureate: 31" under "International applicants", after the sentence that an equivalent rank is worked out on application. It is the only mark the page gives them. The note at the top of the page ("minimum unadjusted rank of 70") is marked domestic applicants only and must never come in. The text goes in as printed; no field of its own may call 80 or 31 a "guaranteed" mark.
+2. **PASS, by name (13):** 028147F, 061240A, 074016B, 077943E, 079653K, 097615M, 108316E, 112692B; 063990B, 119824E; 082269C, 117466E, 117471H.
+   - Six of them only **with** their second text, because the first says "program specific requirements that are listed below": 028147F, 061240A, 077943E, 079653K, 108316E, 112692B. 074016B and 097615M print no prerequisites.
+   - 063990B and 119824E: applications for Semester 1 2027 closed on 1 December 2026. By release 640 §3 the text goes in; list both as "2027 applications closed". Their starts stay.
+3. **PASS, by name (4), on the newer copy:** 050796M (97288d26), 082349C (d38d2702), 082353G (d7614040), 111568C (9a36be21). The text must begin at "Applicants must present" and keep every way in; at 082353G and 111568C also the sentence on calculus and linear algebra. If a reading leaves one out, hold that course.
+4. **Settings:** 442 and 443 in one step. No other course on the word of this verdict. Where a page has a "Prerequisites" heading and none of the three subject words stands under it, the second text stays empty: hold that course, do not send the first text alone.
+
+Signed: S1-Acceptance
