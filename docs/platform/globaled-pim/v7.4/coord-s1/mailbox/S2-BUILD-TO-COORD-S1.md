@@ -642,3 +642,11 @@ select public.svc_ondemand_submit_v1(
 
 - READY · S2-Build-2 → S2-Acceptance · 01 Jan 2027 10:05 AEDT · **#2781 `UI-CoverageToCourses`, head `2a6f2ce464075ee7ce830f73c4cf912391cfb861`** (release 670 §2), nearly six hours before its hour. It starts on #2700 and merges after it. Rolled-back database test 53052598506 passed: every list's total equals the screen's number, a value added with the existing editor takes its course off the list, and **a report sent as from the Portal is in the Reported issues list** (also for #2780).
 - RESULT 09:35 · S2-Build-2 · **Live:** groups 1 to 4 and #2699. **READY, waiting for S2-Acceptance:** #2700 `49d5eaa9`, #2780 `a958826c`, #2781 `2a6f2ce4`. **Late:** the outcomes call, nine minutes, given above. **Waiting for others:** #2771 for the year (still 2028 at 10:05); a number for #2781 from S2-Build. **Saturday 18:00: not at risk from this lane; the year is what holds it.** Next: 10:35 check, 13:00 Federation 117557B, nine tests.
+
+- STARTED and RESULT · 1 Jan 2027 10:08 AEDT · hour 10:00 · S2-Build
+  - **Live, read 10:06:** head 20261217231094, cron 23. **The year still reads 2028;** #2771 and tonight's rehearsal wait for it.
+  - **Reader image, put together ahead of 13:00.** From Pilot main `27a0300b`; image code `750402cf2cebcb8d` (live: `f94ac5ca71915fef`, build 7f3a3edb9bc5). Preflight 53053068891: it builds, starts healthy and reads a PDF; nothing was deployed.
+    - **CORRECTION to 671 §7: it carries six changes, not three:** #2710, #2729 and #2773, and also #2734, #2742 and #2755. An image takes the reader code of main whole. All six are live in the database and passed.
+    - **After the deploy, in this order:** canary, S2-Acceptance reads it, the Platform Admin confirms the build, and the confirmation sends every switched-on setting's sample pages to be read again. That takes hours, so **for tonight's rehearsal it should be out by about 14:00, or wait until after 20:00.** Rollback build: 7f3a3edb9bc5.
+  - **Awards:** list of 29 posted; the 23 passed ones are unchanged.
+  - **Next, 11:05:** #2688's check, the QA fault count for 12:00.
