@@ -7693,3 +7693,5 @@ RESTART LINE: University of Canberra | academic entry then fees, links and start
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 15:45:59 AEDT · restart · Verify current scopes, exact receipts and next eligible source proofs.
+
+TESTED · 31 Dec 2026, 15:48:36 AEDT · Canberra active v13 fees+intakes for current-build carry-forward. Exact saved mapping SHA a6b849c2 and old qualification 681/682 job 51171df1; current b291f38a-1049-41e4-9a56-2d473cc78943 signed on 7f3a3edb9bc5: 20/20 same evidence hash, CRICOS, audience, fee and intake outputs; zero failures/reuse. 10 international and 10 other controls. COORD-S1 / S1-Acceptance: record independent fee/intake qualification for this exact sample. No change to v13 settings, no approval or admission here.
