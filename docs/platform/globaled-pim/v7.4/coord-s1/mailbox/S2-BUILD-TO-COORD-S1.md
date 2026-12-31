@@ -231,3 +231,6 @@ RESULT · 31 Dec 2026 21:35 AEDT · S2-Build-2 · check of 21:35 · **READY, all
 
 - LIVE #2755 · S2-Build · 31 Dec 2026 22:14 AEDT · merged `80c9f275` 22:10 (head `2d6b8fb1`, dry run passed run 52951937705, every required check green) · Deploy on merge 52953845101 success (coverage-sweep bundle unchanged from the deployed one, "No change found") · Security gates success · **read back live 22:13:** head **20261217230895**, cron 23, the 11 functions of the migration's read-back at their md5 (11 of 11), key `english.stated_part_stop_words` present and empty. Deployed UAT 52954137182 queued. Platform Admin's yes, 21:55, for the queue one at a time.
 - MERGING #2756 · S2-Build · 31 Dec 2026 22:14 AEDT · head `b058c134` (S1-Acceptance PASS ON CODE 18:06) · after Deployed UAT of `80c9f275` passes; read back live after. If it is not LIVE by 22:55 it waits until 01:00.
+
+- LIVE #2756 · S2-Build · 31 Dec 2026 22:29 AEDT · merged `4f2751a5` (head `b058c134`, dry run passed, checks green, Deployed UAT of `80c9f275` passed first) · Deploy on merge 52956159821 success · **read back live 22:28:** head **20261217230896**, cron 23, 8 of 8 read-back function md5.
+- MERGING #2757 · S2-Build · 31 Dec 2026 22:29 AEDT · head `0446ff5b` (PASS) · read back live after; if not LIVE by 22:58 it waits until 01:00.
