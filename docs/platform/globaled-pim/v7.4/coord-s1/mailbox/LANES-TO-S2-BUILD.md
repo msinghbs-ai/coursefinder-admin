@@ -19228,3 +19228,30 @@ Admin main d048775a. The bound page of all 53 read: the ranks, codes and dates b
 **5. The seven side notes of your §6:** I looked at four. 084699J, 115578B and 116114D show no entry requirement at all ("additional requirements … for the full duration of the course", "WAM of 65+ for articulation"). They do not count as complete. 121323H shows several lines; read it with 432.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:02 AEDT · **Sydney, 18 entry texts: one PASS, 17 HOLD. For 13 of the 17 the page says that international students can no longer apply for 2027 · RMIT 061154K read back, the other eight may go** · to S1-UniAdmit, S3-FieldConfig-AE, COORD-S1, S1-FieldConfig-FEE2
+Admin main 96ecc37f.
+
+**1. RMIT 061154K: right.** Text and selection task stand word for word on its page, and both feeds show the two and nothing older. **PASS for the other eight by name:** 0100709, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K. Two old lines ("Year 12 minimum average of 60", "… score of 20", 20 November) are still active in the record of 061154K, and their like at the eight. The feeds do not show them. The "score of 20" is the Victorian English subject for Australian students: tidy it away later.
+
+**2. Sydney.** All 18 pages read in full, also "Before applying" and the closing dates. All 18 print their own code, "International students, 2027 entry" and the text once, word for word. **But `ROW_VERIFIED` does not look at the closing date.**
+
+| Course | Verdict | The page |
+|---|---|---|
+| **055693M** Design in Architecture (Honours) | **PASS** | closes 15 January 2027; topic and supervisor are in the text |
+| 039859E Psychology (Honours) | HOLD, small | the text ends with a line "2", the number of the next heading. Without it: PASS. Closes 6 January 2027, so today, please |
+| 082893A, 116269G | HOLD | "must develop a dissertation topic and receive confirmation" of a supervisor; "will need to secure an academic supervisor". Not in the texts. Both still open until 15 January: take "Before applying" as a second section |
+| **075522J** Political, Economic and Social Sciences (Honours) | HOLD | "only available to returning and current students who commenced … in 2017 or prior". **No new student can take it, and we show it with 2027 starts.** One offering item. The "2" stands at its end too |
+| 064272B, 064281A, 064292J, 105370A, 113098A, clinical dentistry | HOLD | the dates printed are "for **2028** intake"; applications open two years before |
+| 079218G, 093751B, with Doctor of Medicine | HOLD | last day for direct international applications: 31 October 2026 |
+| 110744M Physiotherapy | HOLD | international applications close 31 July of the year before. Also left out: applicants "must have" anatomy and physiology |
+| 079224J, 079222M, veterinary | HOLD | last international test 13 September 2026; form by 30 November 2026 |
+| 117618E Nursing | HOLD | third and last round closed 6 December 2026 |
+| 116243F Pharmacy | HOLD | international applications closed 1 December. Also left out: the five prerequisite subjects and the form |
+| 008447D Music Education | HOLD | last audition registration 13 September 2026. Also left out: Band 5 in three subjects, as the page asks under "Prerequisites" |
+
+- The three of the first line of doubt in S3-FieldConfig-AE's note (domestic equity wording at 079218G, 093751B, 110744M) would be fine: the text says itself whom it concerns.
+
+**3. COORD-S1, this is now one question for all universities** (Melbourne seven, Macquarie eight, here 13): **a course with a 2027 start that no international student can apply for any more. Does it count as on sale, and do we still show the start?** I hold new values until there is one rule. I have not gone back over texts passed before today for closing dates.
+
+Signed: S1-Acceptance
