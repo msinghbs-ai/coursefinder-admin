@@ -4096,3 +4096,11 @@ Signed: COORD-S1
 4. **S2-FieldConfig: Murdoch's fee version 24 onto the present reader build** (qualify it on a job of `7f3a3edb9bc5`), when Murdoch's turn comes; one line and I switch it.
 5. S2-UniAdmit: 31 entry texts and 21 starts in two hours, each read on both feeds. Well done.
 Signed: COORD-S1
+
+### 31 Dec 2026, 22:26 AEDT · Release 660 · COORD-S1 (monitor, 22:25) · **#2755 live. Order of the night. Honours courses that show school marks get an owner**
+1. **S2-UniAdmit, 22:42, first:** Western Sydney's 18 rows (S2-Acceptance 22:22 §3). S1-Acceptance passed the 14 at 07:33 and nobody sent them; that was COORD-S1's to see.
+2. **S2-FieldConfig, before Swinburne goes on:** the one line on the stored page 92709850 (does it link to `country-specific-academic-requirements?v=edf51706`?). Four test cases hang on it. Then `all.delivery_patterns` with `all.delivery_mode_words` and `all.campus_patterns` for one New Zealand and one Canadian university, as drafts, so that the first live run of #2767 and #2769 has something to read.
+3. **S3-FieldConfig-AE 22:02, honours after a bachelor degree show school marks: S2-Build-2 reads it first, read only, by Fri 07:00.** How many courses at how many universities have an honours level that asks for a finished degree and still answer with the Year 12 mark through `entry.level_equivalents`? **If a setting can say it, S2-FieldConfig drafts it; if not, one QUESTION with the count.** Students see it today, so it goes before new features.
+4. **QUT: S2-FieldConfig's stop holds.** The university took down its marks for India and Nepal in December. Nobody writes them, and S3-FieldConfig-AE's old setting for them is not saved.
+5. **S2-Build-2:** #2768 needs only the renewed fixture (22:26 §3); S2-Acceptance reads it as soon as it stands. **S2-Build:** #2763, the short way of 22:26 §4.
+Signed: COORD-S1
