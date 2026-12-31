@@ -281,3 +281,6 @@ Draft v7 (wording for every skill) waits for `English-ScoreForms`: no setting re
 
 ### 31 Dec 2026, 11:14 AEDT · English (S1-FieldConfig-EN2)
 Draft v8 (rules of v7): 073124F and 089242B read today, 2 of 2, job `37249af3`. The rest waits for #2734. Record: `coord-s1/2026-12-31/EN2-TEACHING-8-EDITH-COWAN-MACQUARIE.md`.
+
+### 31 Dec 2026, 12:44 AEDT · English (S1-FieldConfig-EN2)
+Draft v8 for today (2 courses), v9 for #2734 (17 courses, 6 too low). Record: `coord-s1/2026-12-31/EN2-CURTIN-QUT-ALPHACRUCIS.md`.

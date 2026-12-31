@@ -1457,3 +1457,6 @@ Full active IDs: 1e77fdc8-0040-428f-ab1e-3ecff8937216, daa110f8-cbf7-4515-b12c-a
 
 ## English · 31 Dec 2026, 06:26 AEDT · S1-FieldConfig-EN2
 Release 579 §7 tested: neither the two pattern keys nor #2734 read the table (0 of 271). `English-ScoreOnNextLine` is needed. Record: `coord-s1/2026-12-31/EN2-ENGLISH-BY-SETTINGS.md`.
+
+### 31 Dec 2026, 12:44 AEDT · English (S1-FieldConfig-EN2)
+Draft v50 stays: 234 courses can be written once #2742 is live. Record: `coord-s1/2026-12-31/EN2-CURTIN-QUT-ALPHACRUCIS.md`.
