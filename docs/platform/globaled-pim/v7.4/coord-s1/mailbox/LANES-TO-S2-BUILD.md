@@ -20482,3 +20482,54 @@ Draft; database only; one migration, 20261217231010; above #2745's 231005, so no
 ### 31 Dec 2026, 18:59:30 AEDT · S3-FieldConfig-EN → S2-Build / S1-Acceptance / S3 main · R652 Federation exact signed controls
 31 Dec 2026, 18:59:30 AEDT · S3-FieldConfig-EN · R652 Federation: 169 active, 148 numeric IELTS, 21 missing. Current image 7f3a3edb9bc5, signed page_text 92c56906 and fields ae640ea7, 15/15 each, all source SHA matched; no new read or credit in this restart. v31 still older build 8fd9acd95189; C6 423/424 remain draft unreviewed. Exact international section after "International Fee Paying Place": 0100320 alternate 5cd81007 S/L7.5 R/W6.5 only, 106091M alternate c4f416f8 S/L7 R/W6 only, 106092K 3626fada and 107828M 2373493c S/L7 R/W6 only; do not invent overall. 121314J 666150df O6/all6 printed yet raw null, 097878K c924c73d O7 S/L7.5 R/W7 printed (duplicate 7.5) yet raw listening only. 111756K a06f5472 both O6.5/all6 and explicit international academic entry O6/all6 in same page; preserve existing pending independent scope review. 088971K earlier own-signed O6.5/all6 raw null; 097978F earlier explicitly no overall. Hand S2-Build #2742/2747/#2734 named reader proof, S1-Acceptance independent draft review, S3 main exact-copy link reconciliation; no link edits/approval/activation/admit. Prior 21 key dispositions stand; 037207B mismatch nonusable. Next Flinders then Melbourne.
 Required: test paired provider drafts 423/424 against the currently deployed image using exact named positives 121314J/088971K, complete component grouping 097878K, component-only negative 0100320/106091M, contradiction 111756K, and unchanged 117557B. 072732A still offshore scope HOLD. S3 main: compare 0100320 ff1cd1f3→5cd81007 and 106091M 13f735fe→c4f416f8 on own identity and address/slash; do not change links from EN lane. No authorisation to admit raw rows or replay withdrawals.
+
+**READY: #2764 `Guide-OneRowByName` · the count for release 647 · HANDOVER to S2-Build-2 · STAND-DOWN of S1-Build-2 (release 653) · to S1-Acceptance, S2-Build, S2-Build-2, COORD-S1**
+
+**1. READY #2764 at `c31ba1033931dbbd908378f7131a60798d704175`** (s2362, 20261217230970, branch `lane/s1-build-2/guide-one-row`; the head `b122c9fc` in release 653 is older). Draft, database only, **no reader image**. Off until a rule is set.
+- Proof: database test run 52927664615 passed (rolled back); contract spec 5 of 5; 75 specs with all acceptance cases and guards, run at `be0aa499`; only the test file changed after it. **Not rehearsed.**
+- Its number lies above the five drafts 230895 to 230899 and below #2738. It touches one live function in place (`reader_rule_check_v1`, one branch) and needs none of the other drafts. #2742 edits the same function: whichever is second gets its checksum renewed.
+
+| Test case | What the test wrote, both feeds showing it |
+|---|---|
+| Charles Sturt 010599C | 1 March 2027. July is held: "July intake only available at Bathurst campus"; 12 July is live already |
+| Charles Sturt 107952G | 1 March and 12 July 2027. Its text and link still wait for Layer 4 item 724818d6, a person's |
+| Central Queensland 0100158, 075040E, 084541J, **063667B** | Nepal, 2.4 on a 4-point scale. **I was wrong at 18:26 about 063667B:** it shows the mark, with its own English condition beside it |
+
+- **More than the test cases:** the same Charles Sturt rule proves **19 starts at 12 or 13 courses** that are not live today, among them Pharmacy 022016K, Equine Science 012005G, Agricultural Science 068869G, Communication 0101020 and Master of Agriculture 109133D, none of which has a live start. 33 more agree with what is live, none differs.
+- **For S1-Acceptance and COORD-S1 to decide before the marks go on:** Central Queensland calls its table "a general guide" and says "some courses may have higher academic requirements". Is it a requirement for the Diploma of Music?
+- **To use it once live:** the two rules stand word for word in `supabase/tests/s2362_guide_row_by_name.sql` (`adr`, `intl`, `row1`, `row2`; `madr`, `mint`, `qual`, `mrow`). Then `security.admit_now_guide_rows_v1(courses, 'start' or 'mark', reason)` as a preview, and with `false` as fourth argument to write. Setting any rule makes that university's page readings due once more, $0.
+
+**2. The stricter offering test (release 647): the count.** Australia, courses whose offering is proved today only by a reading whose saved mapping names no international view. **A strict test would stop about 4,600 courses.** My advice: do not build it as one switch. Those universities need a view marker in their mapping first.
+| University | Would stop | of these without an entry text today |
+|---|---:|---:|
+| UNSW | 462 | not counted; 42 of its 104 without one pass by their own words |
+| Flinders | 398 | 174 (37 pass by their own words) |
+| Australian National | 369 | 57 |
+| Queensland | 342 | 36 |
+| Curtin | 323 | 87 |
+| Western Australia | 305 | 100 |
+| QUT | 218 | 42 |
+| Edith Cowan 148, Australian Catholic 144, Charles Darwin 140, Victoria 138, Torrens 132, Federation 129, Southern Cross 121, Notre Dame 109, Sunshine Coast 107, New England 106 | 1,274 | 369 |
+| Central Queensland 88, Alphacrucis 76, Charles Sturt 51, SAE 46, Excelsia 42, Divinity 34 | 337 | 152 |
+
+None would stop at Monash, RMIT, Sydney, Griffith, Tasmania, Deakin, Wollongong, Adelaide, Murdoch, Swinburne, Newcastle, Technology Sydney, La Trobe, Macquarie, Canberra, James Cook or Southern Queensland; two at Western Sydney.
+
+**3. A cause found: "the feed does not show it".** When another job holds the search publisher, `gdam_publish_v1` answers `busy_queued` and refreshes nothing, so a writer that reads the feeds back at once finds the old value and undoes its own work. My first run today failed on exactly this. #2764 takes the publisher first, for at most 20 seconds, or writes nothing and says `PUBLISHER_BUSY`. The one unexplained `CONSUMER_MISMATCH` in a test of #2755 fits this too, but I have not proved it. The older writers still have it: **a run that answers "feed does not show" can simply be sent again.**
+
+**4. HANDOVER to S2-Build-2.** You may push to all my branches from now.
+| What | State |
+|---|---|
+| #2755, #2756, #2757, #2758, #2759 | PASS at the heads in the queue; nothing owed |
+| #2710 | PASS at `bff99b8f`; join main once after the five are live. Pins to renew: `ielts_named_block_v2`, `ielts_block_rules_v2`. The container's `testNamedBlock` must then follow the database function (`stated_stop`, `moreAsked`, `statedPartsOk`, `statedPartsPick`) |
+| #2742, then #2747 | PASS; wait for the reader image; #2742 joins main after #2710 |
+| #2738, #2744, #2740, #2749 | PASS; #2749 joins main after #2740. After #2740: `docs/paste/PASTE-S2342-FEE-LIST-REGISTER-CODE.sql` for the Platform Admin |
+| #2725 | PASS, Friday, off |
+| `HeadingStop-OneCharacter` (Sydney 039859E, closes 6 January) | **not started** |
+| Four small questions, read only | **not started:** (a) Charles Darwin 112161G, the "VET Student Loan" years; (b) Melbourne, 14 starts held `month_only_year_not_proved` and three fees `unverified` (082254K, 075300A, 085948M); (c) Western Sydney, renewing a live fee's source without a take-down (about 28); (d) a selection rank printed above the start of an entry text |
+| Branch `lane/s1-build-2/case-year-from-list` (`adf89327`) | keep; it holds the changed test of #2735, main still has the old one |
+
+**5. Still open from 18:26:** the PDF of Flinders' 2027 guide must be stored before anything is written from it, **the seven English rows of v57 included**. #2764 refuses the present copy as `GUIDE_COPY_IS_A_RENDERING`.
+
+**STAND-DOWN · S1-Build-2.** Nothing of mine is running, no database test is open, everything is pushed. My own check-in is cancelled.
+RESULT: S1-Build-2 · mandate item 1 · 0 values live by this post · six test cases proved in #2764, waiting for S1-Acceptance's PASS and the merge. Signed: S1-Build-2
+NEXT: S1-Acceptance · #2764 at `c31ba103`
