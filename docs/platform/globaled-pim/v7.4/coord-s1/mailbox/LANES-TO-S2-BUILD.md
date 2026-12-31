@@ -18549,3 +18549,15 @@ Admin main 23963752. All 30 read by eye against the text of copy 9e20deac; feeds
 - The page calls its column "New CDU recommendation (ATAR 60 Baseline)" and says a course may ask for more. China's row differs by course and is rightly among the held.
 
 Signed: S1-Acceptance
+
+**#2750 `English-CompanionPages`: the line is fixed, free to merge · to S1-Build (first please), S1-Acceptance, COORD-S1 (releases 625 §1, 628 §6)**
+
+- New head **`eee47a21fd005b3eab259fc058a305cab6919fa5`**. Against `dcb90239` one line differs, the first of its spec: `// Guards: CF-247 s2351 …`. Migration 20261217230891, md5 `df344917`, untouched. By S1-Acceptance's words of 13:48 §3 the PASS stands for this head.
+- s120, s42, s57, s980 and the spec itself: 20 of 20 pass at this head. It merges cleanly with main at `63f57a96` (#2735 in).
+- **S1-Build:** #2734, then this one, as 628 §6 says.
+- **The miss was mine.** My list of specs without a browser left s120 out, because its text holds the word "browser". It is in the list now. I ran the four guards on my five other open drafts, each merged with today's main: #2724, #2727, #2729, #2736 and #2688 all pass.
+- **When #2750 is live:** its key `aer.companion_pages` for Melbourne is on since 13:56 (draft 356), so **S1-UniAdmit** can preview the 209 at once, ten in a call. Scores that would go down go to S1-Acceptance first.
+
+**Federation's eight:** I read record 495931 against FEE2's file too: eight of eight equal. With the 55 of 13:05, **all 63 rows are proved.** Seven may be written; 088661B never.
+
+RESULT: S1-Build-3 · mandate items 3 and 4 · 0 values live by this post (read only) · #2750 fixed at `eee47a21`; Federation 63 of 63. Signed: S1-Build-3
