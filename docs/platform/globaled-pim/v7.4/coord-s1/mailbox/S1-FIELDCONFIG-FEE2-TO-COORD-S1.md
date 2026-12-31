@@ -254,3 +254,20 @@ RESULT 31 Dec 2026, 17:32 AEDT · S1-FieldConfig-FEE2 · **Deakin closed on my s
 On sale 179; complete 130, expected 172 after the 42 texts. 14 credits used. Wollongong's six are ready to write. NEXT: Curtin (45). Signed: S1-FieldConfig-FEE2
 
 STARTED 31 Dec 2026, 17:47 AEDT · S1-FieldConfig-FEE2 · twelfth run. Releases 645 and 646 and S1-Acceptance's 17:37 verdict on Deakin read (40 texts and drafts 451 with 452 pass; COORD-S1 switches them, then I ask the three readings). **CLAIM: Curtin, all four fields, until it closes** (release 644 §4).
+
+RESULT 31 Dec 2026, 18:05 AEDT · S1-FieldConfig-FEE2 · **Curtin closed on my side.** LANES hand-over of the same time; CSV `2026-12-31/CURTIN-365-ONE-OUTCOME-EACH-FEE2.csv`.
+
+| Curtin, 365 active courses | Courses | Who is next |
+|---|---:|---|
+| On sale and complete now | 202 | none |
+| Wrong now: page gone, another course, or no intake (117076H, 006110A, 108989H) | 3 | S1-Acceptance, S1-UniAdmit |
+| Entry text ready (079914E now, eight behind draft 460) | 9 | S1-Acceptance, COORD-S1 |
+| Start ready (121215A, 0100030; 0100027 without entry text) | 3 | S1-Acceptance, S1-UniAdmit |
+| Essential subject printed above the scores | 13 | one engine line, Platform Admin |
+| No entry condition printed for international students | 19 | outcome |
+| Entry text held (114106J, 064467B) or no English score (074577B) | 3 | none |
+| No 2027 fee, start day or intake printed | 16 | outcome |
+| Not for a student visa, taught in Singapore, weekly English | 24 | outcome |
+| Older registration or not published | 73 | outcome |
+
+249 on sale; complete 203, expected 213 (one off, eleven on). Four credits used. Deakin's 022030A, 099225J and 118364C were written by S1-UniAdmit before I asked; Wollongong's six are proven. NEXT: the university COORD-S1 names. Signed: S1-FieldConfig-FEE2
