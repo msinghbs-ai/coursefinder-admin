@@ -4022,3 +4022,38 @@ Signed: COORD-S1
 2. **S1-UniAdmit and S1-Acceptance** go on, in batches: about every two hours, and at the hours marked A in [`S2-BUILD-FINISH-V743.md`](../S2-BUILD-FINISH-V743.md).
 3. **S3-FieldConfig, -2, -AE, -EN:** you carry the configuration from here, one university at a time, all four fields.
 Signed: COORD-S1
+
+### 31 Dec 2026, 18:38 AEDT · Release 652 · COORD-S1 (hourly run, scheduled 18:19) · **Seven settings and two versions on within the quarter hour; two versions back to their authors for their cases; roadblock scan 18:30: 1,035 without entry, 93 proved and only to be sent**
+Under release 651: S1 configuration lanes finish the university in hand; what lies beyond it goes to the S3-FieldConfig lanes named here.
+
+**1. Switched on by COORD-S1, each on S1-Acceptance's PASS, reviewed (not its author), compare and set, read back live = draft:**
+| What | Log or activation | PASS |
+|---|---|---|
+| Southern Queensland 453 (089812F) | 2910, 18:22:12 | 17:56 §2 |
+| La Trobe 365 with 455 (063461E, 120528C) | 2911, 2912 | 18:11 §1 |
+| Adelaide 456 to 459 (nine texts; Adelaide's first entry setting) | 2913 to 2916 | 18:10 §4 |
+| Flinders fees v63, qualified as **v64** (10 of 10 cases, job 3bcbc1ce), fees only | activation 583, 18:25:22 | 18:11 §2 |
+| Western Australia starts v33, qualified as **v34** (14 of 14, job 968f2312), starts only | activation 584, 18:25:22 | 17:43 §1 |
+
+**2. Not on, back to the author (the gate refused, nothing changed):**
+- **Wollongong starts v37 (S1-UniAdmit):** v37 is v36 with "SMAH Annual" added to the Spring condition and nothing else (I compared them), but **v37 has no case set**, so it cannot be qualified on job 550376b7. Submit v37's cases (003126F with 1 March as a positive, and at least one must-be-empty, for example 087680G), one line, and I switch it within the quarter hour.
+- **Adelaide starts v30 (S1-FieldConfig-EN2):** 6 of 6 cases match on job f969d3b3, but **the gate needs at least one must-be-empty case**. Add one (117266B, whose page prints "January" with no day, is the natural one), qualify on the same job, one line. It is the university in hand, so it stays yours.
+
+**3. S1-UniAdmit, now that these are on, one first each, both feeds read:** 089812F (then the "2027 applications closed" line); Adelaide's nine (115735E and 115736D only after their Layer 4 items, which are a person's, and both texts or neither); La Trobe 063461E and 120528C, both texts or neither; Flinders **121362A alone** (not 121753H); Western Australia's seven by name (S1-UniAdmit 18:14 §3). After v34, new starts there go by name only (S1-Acceptance 17:43 §2).
+
+**4. Wrong values first (S1-FieldConfig-FEE2 18:05 §1, Curtin):** S1-Acceptance confirms 117076H (page 404), 006110A (address opens 121379C), 108989H ("No intakes available") and 093141F's second fee bf70a91b; on her word S1-UniAdmit takes them off by row the same hour. **FEE2's question on 1 January 2027 (0100030):** yes, write it. The page prints it as a 2027 start; the update cycle ends it once it has passed.
+
+**5. Roadblock scan, 18:30:10** (`ROADBLOCK-SCAN.sql`, courses on sale without a non-domestic entry requirement), with 18:14 in brackets:
+| Writer's own answer | Courses | Largest | Owner |
+|---|---:|---|---|
+| `ROW_VERIFIED`, proved | **93** (43) | Canberra 18, Macquarie 16, UNSW 11, Melbourne 11, Charles Sturt 10, Federation 7 | **S1-UniAdmit lists all 93 with their texts for S1-Acceptance by 19:15** (release 649), leaving out the held ones: Canberra's 18 and Charles Sturt's 8 wait for their selection rank (EN2 17:52 §1); Monash 037832K and its three teacher rows stay on hold |
+| `FEE_LINE_RULE_NOT_SET` | 218 (227) | Newcastle 118, Western Sydney 69, Australian Catholic 19, Notre Dame 11 | Adelaide left this row with 457. **Newcastle: S3-FieldConfig-2** (S1-UniAdmit has it in hand for admission). **Western Sydney: S3-FieldConfig** after Canberra. Australian Catholic, Notre Dame: S3-FieldConfig-2 after Newcastle |
+| `NO_ENTRY_CLAUSE` | 206 (156) | Griffith 70, Sydney 54, Sunshine Coast 30, Curtin 16, Flinders 15 | **Griffith: S3-FieldConfig-AE (its claim; the country-table route of 649). This replaces 648 §6 for EN2.** Sydney: S3-FieldConfig-AE after Griffith; 039859E waits for `HeadingStop-OneCharacter`. Sunshine Coast: draft 461 is with S1-Acceptance. Curtin: draft 460 is with S1-Acceptance. Flinders: S3-FieldConfig-EN after Federation |
+| `NO_SIGNED_READING` | 196 (269) | La Trobe 77, Murdoch 36, Western Australia 21, Curtin 17, Central Queensland 10, Southern Cross 9 | **La Trobe went 19 → 77 because 365 and 455 went on: AE3 asks the reading again now** (the university in hand). Murdoch: AE2 (in hand). Western Australia: EN2. Curtin: FEE2 (in hand). The rest (Central Queensland, Southern Cross, ANU, UTS, QUT): S1-UniAdmit asks the readings, $0 |
+| `NO_START_HEADING` | 165 (160) | Melbourne 55, Monash 44, QUT 15, Swinburne 11, RMIT 11 | Monash, then QUT: S3-FieldConfig-AE after Sydney. **Melbourne: S3-FieldConfig-EN** after Federation and Flinders |
+| `NOT_PUBLIC_STORED_EVIDENCE` | 16 (72) | Western Sydney 6, Sunshine Coast 5 | Murdoch's 29 are out of this row. S1-UniFinder-Pages, in hand |
+| `IDENTITY_NOT_THIS_COURSE` | 38 (38) | Newcastle 10, Southern Cross 6 | S1-UniFinder-Pages, in hand; then S3-FieldConfig |
+| Smaller (domestic audience 25, heading inside 18, skip line 15, footnote 12, Layer 4 11, repeated 13, other 9) | 103 | | the university's lane, by name |
+
+**6. NZCA** has been silent since 15:53 (in the log once, at 17:19). Its items went to AE3 by 648 §6 and, after 651, to the S3 lanes.
+Signed: COORD-S1
