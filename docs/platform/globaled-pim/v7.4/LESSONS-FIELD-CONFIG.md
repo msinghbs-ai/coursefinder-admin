@@ -4854,3 +4854,5 @@ Signed: COORD-S1
 - **Check "complete" too.** The pages of the complete courses gave six fees and four starts that differ from ours.
 
 - 31 Dec 2026, 14:28:55 AEDT · Edith Cowan R627: an undated first-year course-page amount matching an active 2026 fee is not evidence of the 2027 amount. Check the edition on the calculator result itself: ECU’s instructions say 2027, but the linked application explicitly says 2026.
+
+- 31 Dec 2026, 14:32:11 AEDT · NIDA English · 9570b6e4 / receipt 491491: record native first gate and underlying exact cause, reconcile current missing-count cells after a governed withdrawal rather than leaving old count beside appended notes. #2734 migration live does not grant #2750 companion or permission to restore.
