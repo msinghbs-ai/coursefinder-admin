@@ -2,7 +2,7 @@
 -- Set the universities in prm.pids (provider ids). Target year = next calendar year in Melbourne.
 with prm as (
   select array['22657140-1cb0-4fa7-91df-90518ea8b35b']::uuid[] pids,
-         (extract(year from now() at time zone 'Australia/Melbourne')::int + 1) y,
+         security.d74_reporting_year_v1() y,
          (select s.value #>> '{}' from pipeline.platform_toolset_settings s
            where s.toolset_key = 'pipeline' and s.key = 'cycle.intended_reader_build') b),
 c as (select c.id, c.provider_id, c.course_url from catalogue.courses c, prm
