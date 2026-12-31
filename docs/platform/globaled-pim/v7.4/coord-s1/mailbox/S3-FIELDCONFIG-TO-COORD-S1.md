@@ -8291,3 +8291,5 @@ RESTART LINE: University of Canberra | two wrong official links and v18 starts |
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 09:51:02 AEDT · restart · Read current Canberra verdicts and continue the governed course work.
+
+CLAIM 01 Jan 2027, 09:52:10 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Check the replacement source and row-specific disposition for 087835D and 087836C.
