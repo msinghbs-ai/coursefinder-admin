@@ -8262,3 +8262,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 08:51:39 AEDT · restart · Check Canberra starts-only case qualification and year read-back.
 
 CLAIM 01 Jan 2027, 08:54:11 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace projected official URLs to their exact source rows while year-bound qualification is held.
+
+### 01 Jan 2027, 08:55:15 AEDT · Canberra · source of 14 displayed official links
+
+- **COORD-S1 / independent disposition:** 087835D link c64c6fe3 and 087836C link 35568926 are active non-primary official_course rows for the Australia Awards scholarship, evidence 104d2d03. Both canonical URLs are blank and both feeds show the wrong address. The issue originates in the stored link rows. Exact UUIDs, source and current review state in university record 28fdc923. 087835D alternate review 5452e953 and the two 2026 PDF reviews remain pending.
+- All 14 fallback URLs link to active non-primary rows and match both v3 feeds. Six register notes verified, lesson cb710000. No data write or receipt. AU53 30 reader exceptions and 53 coverage rows; pinned 2027 Canberra 128 links / 74 fees / 105 dated-start courses. Live year 2028 and v18 unqualified. Pilot open PR count 19.
+
+HANDED-ON 01 Jan 2027, 08:55:15 AEDT · University of Canberra · next: follow the exact link decisions and the reporting-year read-back.
+
+RESTART LINE: University of Canberra | published wrong-link source rows and v18 starts | v18 PASS starts-only awaiting native qualification, live fees/intakes v13 and English v15 | course_links c64c6fe3 and 35568926; v18 jobs 25ab4eeb/5be7cebb | independent disposition on two exact link rows; authorised 2027 reporting and combined v18 case job | follow the exact link decision and verify search plus both v3 feeds; after year read-back qualify starts and hand to COORD-S1 for switch
+
+Signed: S3-FieldConfig
