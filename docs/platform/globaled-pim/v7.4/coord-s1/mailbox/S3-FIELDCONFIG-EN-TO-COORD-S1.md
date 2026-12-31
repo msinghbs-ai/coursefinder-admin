@@ -5550,3 +5550,5 @@ NEXT: CQU English (HANDED-ON), exact #2750/C6 proof and guarded qualification; V
 RESTART LINE: Central Queensland University | English | no new draft; v34 base, v40/v41 EN off; C6 77/78 draft | 405e480e-bcdc-418e-92a5-33ccc5572472 | #2750 live companion route + C6 signed independent scope/qualification; Victoria v39 cases/v42 active carry-forward independent review | Verify new live companion proof and test six CQU exact programme cases; qualify/switch only after independent PASS, then guarded admit/replace; if no live route, continue next eligible unclaimed university in board order
 LESSON: No qualifying cohort from raw IELTS incomplete or zero portable groups; exact own course and component proof must precede qualification, and do not conflate a live replacement route with an admissible course.
 Finished: 31 Dec 2026, 13:14:36 AEDT
+
+STARTED 31 Dec 2026, 13:55:02 AEDT · restart · Re-read live mandate, English handoffs and gap register; resume first eligible English reader proof, no cross-lane edits.
