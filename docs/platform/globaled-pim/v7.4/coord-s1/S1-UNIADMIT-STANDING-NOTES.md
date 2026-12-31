@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 13:35 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 14:53 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -351,3 +351,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **13:22, 31 Dec 2026.** DONE, never repeat: RMIT 120662H, 8 February 2027 (495806); Charles Darwin skills at 0100444, 107364E, 109438J, 109632G, 112342B, 112343A, 118197B (495787 to 495804). **P0 open: 49 Charles Darwin courses (98 rows) show PTE 50, TOEFL 60, too low** (list in my 13:22 entry); right values wait for a reader that passes "English-speaking"; the take-down waits for the user's yes, with the 44 fees, 18 NorthTec scores and 17 month labels. A companion page that Admit now does not pick: `security.reader_job_admit_intakes_governed_v2(job, 'S1-UniAdmit', array[course])` with a signed job of the switched-on version.
 
 **13:35, 31 Dec 2026.** DONE: UNSW College 113048M link. Victoria e76caec0 and 591596d4 wrote nothing (`held:no_match`: the field reading takes the first code on the page); do not send again before a mapping that takes the second code. First English at RMIT, Queensland, Monash: tried, none. Running: Sydney 9f68df58 (unit b52bd099).
+
+**14:53, 31 Dec 2026.** CLOSED: Charles Darwin, 107 of 111 (list of the 49 left in 2026-12-31/). DONE, never repeat: entry 496150 to 496253; PTE and TOEFL replaced at 77 courses (496334 to 496558); Melbourne 44 texts (496059, 496097 to 496139) and four doubled fees off; Wollongong 11 texts and six English; Federation seven fees (source row registered); RMIT jobs 83487ea9, 9268f71a, f5e9a6d0; James Cook 121760J; Toi Ohomai 2834, 2966, 2218, 2676 (one of them went to Layer 4), 2452, 3534. **REFUSED by the permission check, 14:20: taking down the 120 (now 68) Charles Darwin rows. Only the user's own yes in this chat; no other way, no parts, no other session.** WAITS: mapping draft 18 (109632G, 111117H, 112161G, 107364E) for S1-Acceptance and the switch; New Zealand 33 texts for Layer 4; RMIT 20 "February" labels; 119171D 19 July. Entry replace: name an old row by id only when its text is no condition (English section, marketing, ranks).

@@ -1,0 +1,50 @@
+cricos,outcome,why,next
+118193F,"on sale, entry text missing",the page prints it whole; the reader stops at HEADING_INSIDE_BLOCK (setting),S1-FieldConfig-AE2 or S3-FieldConfig-AE
+080421E,"on sale, entry text missing",the page prints it whole; the reader stops at HEADING_INSIDE_BLOCK (setting),S1-FieldConfig-AE2 or S3-FieldConfig-AE
+017776A,"on sale, no English score printed",study abroad program; its page prints no score for it,outcome
+017777M,"on sale, no English score printed",study abroad program; its page prints no score for it,outcome
+109632G,start waits for a setting,"own page: Start Date February 2, 2027 (93f9c144); mapping draft 18","S1-Acceptance, then COORD-S1"
+111117H,start waits for a setting,own page: 11th January 2027 (96c0fa18); mapping draft 18,"S1-Acceptance, then COORD-S1"
+112161G,"start is WRONG live (1 March), fee missing","own 2027 page: Start Date February 1, 2027 and AUD 17,420 (862fc1d3); the course is bound to its 2026 edition; mapping draft 18 and a rebind","S1-Acceptance, S1-UniFinder-Pages, COORD-S1"
+107364E,start and fee wait,"own page: Start Date February 15, 2027 and AUD 17,420 (e888e73a); mapping draft 18; fee held by FEE_OUTSIDE_LEVEL_BAND (certificate III, least and most are both 21,590)",S1-Acceptance; Platform Admin for the band
+112342B,fee waits,"2027 list: 5,500 ""per teaching period""; the live 2026 row calls 5,500 a year",S1-FieldConfig-FEE2
+112343A,fee waits,"2027 list: 5,500 ""per teaching period""; the live 2026 row calls 5,500 a year",S1-FieldConfig-FEE2
+0101046,start waits for the link,"2027 page prints Semester 1, and the code short: 010146",COORD-S1 (link decision)
+108291J,not for international students,"own page, own key details: ""Not available to international students."" Items 17679786 and 17679787",COORD-S1 (Layer 4)
+112399G,not for international students,"own page, own key details: ""Not available to international students."" Items 17679786 and 17679787",COORD-S1 (Layer 4)
+108262C,exit award,"2027 fee list, ""Alternative Exit Courses"": Associate Degree of Accounting Studies (108262C), Diploma of Social Care, Diploma of Health Studies, Diploma of Introductory Accounting. 108262C still shows a 2027 fee","S1-Acceptance to read, then one item each"
+0101030,exit award,"2027 fee list, ""Alternative Exit Courses"": Associate Degree of Accounting Studies (108262C), Diploma of Social Care, Diploma of Health Studies, Diploma of Introductory Accounting. 108262C still shows a 2027 fee","S1-Acceptance to read, then one item each"
+0101031,exit award,"2027 fee list, ""Alternative Exit Courses"": Associate Degree of Accounting Studies (108262C), Diploma of Social Care, Diploma of Health Studies, Diploma of Introductory Accounting. 108262C still shows a 2027 fee","S1-Acceptance to read, then one item each"
+108258K,exit award,"2027 fee list, ""Alternative Exit Courses"": Associate Degree of Accounting Studies (108262C), Diploma of Social Care, Diploma of Health Studies, Diploma of Introductory Accounting. 108262C still shows a 2027 fee","S1-Acceptance to read, then one item each"
+0101047,2026 only,own page exists in the 2026 edition only and the 2027 fee list leaves the course out,S1-Acceptance to read
+107546K,2026 only,own page exists in the 2026 edition only and the 2027 fee list leaves the course out,S1-Acceptance to read
+108288D,2026 only,own page exists in the 2026 edition only and the 2027 fee list leaves the course out,S1-Acceptance to read
+093307M,"fee live, no 2027 page",in the 2027 fee list; own page stored in the 2026 edition only,"S1-UniFinder-Pages (2027 page, or none)"
+107549G,"fee live, no 2027 page",in the 2027 fee list; own page stored in the 2026 edition only,"S1-UniFinder-Pages (2027 page, or none)"
+108085D,"fee live, no 2027 page",in the 2027 fee list; own page stored in the 2026 edition only,"S1-UniFinder-Pages (2027 page, or none)"
+113896D,"fee live, no page",in the 2027 fee list; no page prints its code,S1-UniFinder-Pages
+053291A,"fee live, no start","research degree by the Institute of Advanced Studies; in the 2027 fee list; no own page prints the code (the page prints 116879C, 116880K)",S1-Acceptance (older registration?)
+053295G,"fee live, no start","research degree by the Institute of Advanced Studies; in the 2027 fee list; no own page prints the code (the page prints 116879C, 116880K)",S1-Acceptance (older registration?)
+117203F,no fee to show,"exchange program; the fee list prints none for it, the home university charges",outcome
+117204E,no fee to show,"exchange program; the fee list prints none for it, the home university charges",outcome
+0101027,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+0101042,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+0101375,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+0101689,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+0101692,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+0102122,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+085153B,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+096878G,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+097217C,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+103121A,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+103434F,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+106621A,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+107255K,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+107256J,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+107257H,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+107552A,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+108089M,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+108292H,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+111588K,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+112398H,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
+112400H,older registration,"the code stands on no course page and not in the 2026 or 2027 fee list, in 2,153 stored texts of the university; still open on CRICOS, so nothing is archived","S1-Acceptance to read, then one item each"
