@@ -1510,3 +1510,12 @@ Read the three existing Layer 4 proposals and matched their candidate evidence I
 | 121159D | `dcaa2df2` | `404b0e72`, `e3470c7f` | `79c2f967`, `c460eb0e` | 3 |
 
 The proposals keep same-address copies together. The competing address remains in each case after grouping those copies. All three courses are active and open to international students. Their stored-page bindings still point to `cf2fe6b7`, `ca11daf9` and `79c2f967` respectively. Their canonical links remain blank pending the Layer 4 decisions. No capture, bind, admission or review decision was made. §4 held 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0. Signed S3-FIELDCONFIG-2.
+
+## 1 Jan 2027, 06:37 AEDT cycle · S3-FIELDCONFIG-2 · official-link reconciliation
+
+Reconciled the 14, 36 and 63 course IDs in the three 29 December listing files against active Monash courses with a blank catalogue URL and no active official link. **112 of 113** are still in the cohort. No new IDs entered it.
+
+- **105415D / M8001:** The re-find audit cites S1-UniFinder-Pages under release 593. The course was rebound to `7dc14f35-d356-432a-89af-4ac848c2e4c3` on 31 December at 07:50 AEDT. The `admit_now_official_link_fill` audit follows at 07:52 AEDT. The active catalogue link and the course's `official_url` in Website v3 and Zoho v3 (India) now show the exact 2027 M8001 handbook address. The existing signed fields result on `7f3a3edb9bc5`, job `14397099-8631-4815-a4db-09db81cdec4d`, still says `international_view=false`, `not_international_view` for fee, and `no_match` for intakes. The live link does not resolve the fee or dated-start evidence gaps.
+- **110785B / L7001:** The bound copy remains `af82ff25-c3d6-4d5d-ae69-cf58d78f3aee`. The same job and build report `international_view=false`. The catalogue, Website v3 and Zoho v3 still have a blank official link.
+
+§4 held 0 → 0, §4b receipts 0, gain this run 0, new reader pages 0, credits 0. Signed S3-FIELDCONFIG-2.
