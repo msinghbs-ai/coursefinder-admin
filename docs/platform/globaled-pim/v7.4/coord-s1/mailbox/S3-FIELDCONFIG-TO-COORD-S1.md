@@ -7596,3 +7596,5 @@ RESTART LINE: James Cook University | fees and intakes CRICOS shape R624 | draft
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 13:43:47 AEDT · restart · Check Sydney intake admission, Swinburne link decisions and UNSW fee qualification against current evidence.
+
+READY FOR SIGNED READ · 31 Dec 2026, 13:49:04 AEDT · R627 James Cook 121760J academic entry · S1-UniAdmit / S1-Acceptance / COORD-S1. Current stored job 9dbbadb9-10c2-498f-ba6e-4dd6ce90aaa7 read bound international copy 152b6bab on 7f3a3edb9bc5. Governed course_identity_v2 now returns one exact CRICOS course c5b7aa0f-6eea-4492-880e-d687a3b0c6f2, satisfying S1-Acceptance's 30 Dec 20:59 condition on the 20:40 PASS. The entry gate still says NO_SIGNED_READING after page text. Please run the named entry operation for this course only, letting it obtain the signed entry_clause proof; admit only on ROW_VERIFIED and check both feeds. No draft activation or fee/intake replay required for this request. 0102134 also needs the signed entry read and review of its linked international requirements before any write.
