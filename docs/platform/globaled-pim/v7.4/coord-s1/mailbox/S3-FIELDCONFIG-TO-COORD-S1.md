@@ -8028,3 +8028,5 @@ RESTART LINE: University of Canberra | R661 reporting year, South Bank campus an
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 01:29:03 AEDT · restart · verify the reporting year and Canberra independent decisions
+
+CLAIM 01 Jan 2027, 01:29:35 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
