@@ -937,3 +937,13 @@ University of Canberra | South Bank campus publication, R661 year and independen
 | 116128J | 05013c79 | 8be1697b | ROW_VERIFIED |
 
 University of Canberra | R662 entry review, R661 reporting year and South Bank campus | intake draft v18, live fees/intakes v13 older-build | retained entry jobs 8be1697b/29ad7a5e and v18 proof jobs 25ab4eeb/5be7cebb | independent entry/campus verdicts, authorised year setting and existing Layer 4 decisions | check 07:00 entry verdict against the 18 exact keys; keep audit pinned to 2027 and preview 095576G South Bank only after approval
+
+### 01 Jan 2027, 02:28:02 AEDT · Published 2027 URL versus bound reader source
+
+Of 100 active official links ending /2027, 99 match the bound evidence source URL exactly and their newest current-build signed bound reads print the own CRICOS. This checks identity and URL agreement, not whether every course is on sale. One 110293M exact discrepancy: Website and Zoho v3 IN and canonical agree on /course/ARG501/3/2027, while coverage binds /course/ARG501/3 (be0d6e22, 7d8b67d6, exact CRICOS but international_view=false).
+
+Newest stored copy on the published address, 2434b626, reread on build 7f3a3edb9bc5 with explicit 2027: 1d2be807 1/1, hash match, exact 110293M, international_view=false, no fee, date or deadline candidate. Same-hash non-truncated retained page text d11e842d corroborates that the 2027 fee figure is per unit and the two Bruce commencement rows are domestic-only. No international rebind, fee or date justified. Both v3 fees carry the A$40,500 regulatory course total, with no dated intakes, and those values were not amended. Reader estimated USD 0.0005; no capture.
+
+READER-STATUS returned 30 exceptions. FIELD-COVERAGE-ALL pinned to 2027 returned 53 rows. Canberra 182 active, 128 links, 74 2027 fees and 105 courses with dated starts. R661 target remains 2028, v18 remains draft, live fees/intakes v13 older-build, and all three named Layer 4 reviews remain pending. R662 18 indicative-rank holds remain applied for the independent review. Three register notes were verified. No admission, activation, data or setting write.
+
+University of Canberra | 2027 link proof, R661 year and South Bank v18 | v18 draft, fee and intake v13 live | 1d2be807, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting, independent campus/wrong-row/link reviews and R662 entry verdict | retain 110293M holds; check 2027 setting and independent verdicts; preview exact 095576G South Bank if approved
