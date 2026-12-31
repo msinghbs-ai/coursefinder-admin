@@ -8026,3 +8026,5 @@ HANDED-ON 01 Jan 2027, 00:52:24 AEDT · University of Canberra · next: verify o
 RESTART LINE: University of Canberra | R661 reporting year, South Bank campus and independent holds | intake draft v18, live fee/intake v13 older-build | 25ab4eeb/5be7cebb, 6ff5a539, paired v3 year controls | Platform Admin reporting-year setting and independent reviews | keep 2027 explicit, recheck both feed labels after the setting change, then preview 095576G South Bank only after approval
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 01:29:03 AEDT · restart · verify the reporting year and Canberra independent decisions
