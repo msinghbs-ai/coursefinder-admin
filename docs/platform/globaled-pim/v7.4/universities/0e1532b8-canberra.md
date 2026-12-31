@@ -1039,3 +1039,37 @@ On all 74 active 2027 international provider tuition rows, native course_identit
 Three Google Sheet notes verified. No additional consumer claims beyond the exact sampled controls.
 
 University of Canberra | fee provenance, R663 year and South Bank campus | campus v18 draft, fee/intake v13 older build | 2179110f/b3b7465d, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting and independent wrong-fee/link/campus/entry decisions | preserve verified 2027 fees, follow the exact disposition for 090071F and preview 095576G South Bank on approval
+
+### 01 Jan 2027, 05:48:31 AEDT · S3-FieldConfig · Native link proof and source inventory
+
+READER-STATUS returns 30 fee/intake exceptions and FIELD-COVERAGE-ALL returns 53 rows pinned to 2027. Canberra: 182 active, 128 official links, 74 2027 provider fees and 105 courses with dated 2027 starts. Reporting still reads 2028 under R663. Fee/intake v13 are on the older build and campus v18 is unqualified. R666 §4 confirms qualified links can proceed independently of the reporting setting.
+
+The native link proof on the 54 blank URLs yielded zero eligible: 10 Layer 4 pending, 14 identity unproved, 14 no proof row, 12 old edition, two data copies without URL template and two non-course pages. Joined the native registration resolver to attached and bound first-party copies. Fourteen courses have at least one copy that resolves to the right registration (20 copies): ten are already in Layer 4 and four retain old-edition holds. A matching registration on a study-area overview, prospectus or old edition does not supply an eligible official page.
+
+| Native disposition for exact identity copies | CRICOS and copy IDs |
+|---|---|
+| Layer 4 | 019936G 0a63eb71/9c42be9a, 072530M 1ce81b37, 087833F 944e80b4, 105330J af0751b7/b747f881, 106073B d6e99264/fccda5fb, 108073H 0638827c, 116129H 1b252986/da3ab4be, 118184G 4e756178/b3ddbebf, 118325K 580add39/f98c40e3, 118326J 7fcf1115/9da7940f |
+| Old edition | 095562B 9cdd0935, 096389B 1f7c6087, 098212M b3a23dbb, 103875C 43a4015a |
+
+For the 14 with no proof row, the attached and bound source inventory explains the first stop by course:
+
+| CRICOS | First-party copy | Reason | Register note |
+|---|---|---|---|
+| 035435F | — | No attached first-party copy in the inventory; generic leads do not prove this scope | L139 |
+| 065103M | — | No attached first-party copy in the inventory; generic leads do not prove this scope | L159 |
+| 077741D | 9fd15178 | Only shared English policy; no exact course identity | L173 |
+| 077742C | 9fd15178 | Only shared English policy; no exact course identity | L174 |
+| 085807B | 9fd15178 | Only shared English policy; no exact course identity | L180 |
+| 085964M | 9fd15178 | Only shared English policy; no exact course identity | L181 |
+| 095927M | 9fd15178 | Only shared English policy; no exact course identity | L214 |
+| 095930E | 9fd15178 | Only shared English policy; no exact course identity | L216 |
+| 095935M | 9fd15178 | Only shared English policy; no exact course identity | L220 |
+| 095940C | 9fd15178 | Only shared English policy; no exact course identity | L225 |
+| 097665A | 9fd15178 | Only shared English policy; no exact course identity | L235 |
+| 099006J | 9fd15178 | Only shared English policy; no exact course identity | L256 |
+| 110956K | 9fd15178 | Only shared English policy; no exact course identity | L296 |
+| 114868M | — | No attached first-party copy in the inventory; generic leads do not prove this scope | L307 |
+
+Sixteen note updates verified in Canberra 2027 and Field Configuration AU53. Canberra entry tab reviewed. This was stored, read-only proof. No admission, receipt, activation, capture, settings change or replacement. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | official-link source recovery, R663 year and South Bank campus | campus draft v18; fees/intakes v13 older build | native link proof and policy copy 9fd15178; 25ab4eeb/5be7cebb and 6ff5a539 | independent exact link/campus/entry decisions and authorised 2027 reporting | retain exact source holds, take the first qualified link without waiting for the year, and verify the receipt and both v3 feeds
