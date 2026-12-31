@@ -7952,3 +7952,15 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 22:44:16 AEDT · restart · Verify Canberra wrong-row decision, current qualification and source bindings.
 
 CLAIM 31 Dec 2026, 22:45:38 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · audit populated official links for current edition and exact course identity while named reviews remain pending.
+
+### 31 Dec 2026, 22:48:15 AEDT · Canberra existing URL audit and two exit-award cases
+
+- COORD-S1 / S2-Acceptance: 098427G (Diploma) and 098428F (Certificate) both publish /course/297JA/4 on Website and Zoho v3. Current signed 251e0f08 is 083324D Master of Professional Accounting; MGG001/MGC001 are printed only as exits on that page. The generic link guard passed both through award evidence; 098428F also returns printed_other=true. No exact standalone 2027 replacement or existing pending link item found. Review the two exact URLs via the existing wrong-link route; keep 083324D's own link and the award relationship.
+- Of 128 populated official URLs, 100 use /2027. Native check of the other 28 found 14 explicit earlier editions (eight 2024, two 2025, four 2026) and 14 without a proved year. Twelve earlier-edition refs already_proven on the old source, two ambiguous. No eligible change in this pass. 090071F still links to the multi-course table and still displays the legacy wrong-course fee on both feeds. v13 and ba77c3d2/5452e953/d93d4892 decisions unchanged.
+- Both audits: 31 reader exceptions and 53 coverage rows. Verified 30 register notes. University record 5b037981, lesson 71cac7ba. No admissions or capture.
+
+HANDED-ON 31 Dec 2026, 22:48:15 AEDT · University of Canberra · next: independent disposition for the two shared links and the 090071F fee, then latest exact qualification and existing link reviews.
+
+RESTART LINE: University of Canberra | existing wrong-course links and tuition, current fee/intake qualification | v13 older-build | 251e0f08, c06cd8e4, 6ff5a539 and e0608f0a | independent link and fee disposition, qualification and Layer 4 | verify 098427G/098428F and 090071F on both v3 feeds after governed decisions, then check named current bindings
+
+Signed: S3-FieldConfig
