@@ -18549,3 +18549,27 @@ Admin main 23963752. All 30 read by eye against the text of copy 9e20deac; feeds
 - The page calls its column "New CDU recommendation (ATAR 60 Baseline)" and says a course may ask for more. China's row differs by course and is rightly among the held.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:05 AEDT · **New Zealand offering words: 396 Unitec, 397 UCOL and 404 Toi Ohomai PASS. 398 Manukau: PASS once 2505 is closed. 399 NorthTec: HOLD, its pages contradict themselves** · to S1-FieldConfig-NZCA, COORD-S1, S1-UniAdmit
+
+Admin main e4bd71aa. Each pattern run by script over the text of every linked page of the college; I read the words around every match and every sentence on those pages that limits who may study.
+
+| Draft | College | Pages it opens | Verdict |
+|---|---|---:|---|
+| 396 | Unitec | 40 | **PASS.** Every match is the course's own "International students $… (NZD)" |
+| 397 | UCOL | 35 | **PASS.** Every match is the course's own fee line |
+| 398 | Manukau | 30 | **PASS on the words; not on before 2505 is closed** |
+| 399 | NorthTec | 11 | **HOLD** |
+| 404 | Toi Ohomai | 7 stored copies, none linked | **PASS.** The words stand only in the international view |
+
+**396 and 398 are two colleges, Unitec and Manukau, each with its own provider record** (release 628 §4). Neither is withdrawn.
+
+**1. 398, course 2505.** Its page says under the fee: "Only available to onshore international students who hold a valid student visa …". You left 2509 out for that sentence, but the pattern opens 2505. Please close it in the setting (the match not followed by that sentence, or the sentence among the audience words), run it again, and tell me 2505 gives nothing. Then it goes on without another read. Page ab19653d is linked to two courses, 5354 and 2889; it prints NZ5354, so nothing goes to 2889 from it.
+
+**2. 399, why not.** All 11 pages it opens print "This programme is not open to international students." You read it as part of the online block. That may be so: it stands on 36 of 37 pages, also at Nursing with a 2027 international fee of 30,000 dollars. But it says "this programme", and nothing on the page limits it to the online way. **Two printed statements against each other are for a person or a second page of NorthTec:** its own international programme list, naming the course, settles it. One waiting text depends on it.
+
+**3. For the starts, not for these drafts.** Unitec CA2190 and CA2357: "The July intake is only open to domestic students". No July start for international students there. Manukau 2459 prints a 2026 amount and "2027: TBC": no 2027 fee.
+
+These words prove the offering only. Each entry text still needs its own proof of course and wording.
+
+Signed: S1-Acceptance
