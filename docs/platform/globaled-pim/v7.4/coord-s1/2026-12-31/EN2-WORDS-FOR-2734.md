@@ -5,10 +5,10 @@ Stored pages only, 0 captures, nothing live changed. Read with the head of #2742
 | Draft | Cases saved | Put right: too low | Too high | To fill | Skills to add | Equal to live |
 |---|---:|---:|---:|---:|---:|---:|
 | **Monash v42** | 185 | 7 (and 4 held) | - | 1 (and 2 held) | 1 (and 120 held) | 171 |
-| **Canberra v16** | 67 | 7 (and 5 held) | - | 0 (and 2 held) | 0 (and 1 held) | 95 |
+| **Canberra v17** | 57 | 7 (and 5 held) | - | 0 (and 2 held) | 0 (and 1 held) | 95 |
 | **Tasmania v28** | 80 | 1 | 1 | 1 (and 3 held) | 0 (and 1 held) | 76 |
-| **Western Australia v28** | 10 | 0 (and 3 held) | - | 1 | 1 | 15 |
-| **Murdoch v37** | 15 | 1 (and 1 held) | 2 | - | - | 11 |
+| **Western Australia v29** | 9 | 0 (and 3 held) | - | 1 | 1 | 15 |
+| **Murdoch v39** (v38 for today, §5) | 9 | 1 (and 1 held) | 2 | - | - | 11 |
 | **UNSW v38** | 3 | 1 | - | - | - | 2 |
 | **Wollongong v34** | on already | 31 | - | 7 | - | 0 |
 
@@ -35,3 +35,7 @@ Stored pages only, 0 captures, nothing live changed. Read with the head of #2742
 
 ## 4. Australian National and Western Sydney: no course pages to read
 Of the bound copies with a stored text, none at Australian National names IELTS; at Western Sydney three print a score. Their scores have to come from the central policy, so an own-page version would bring next to nothing. That leaves Central Queensland and Deakin (S3-FieldConfig-EN) as the large ones without an English version.
+
+## 5. Correction, 31 Dec 2026, 12:08 AEDT: three drafts have a new number, and Murdoch has one for today
+- **My slip:** in Canberra 16, Western Australia 28 and Murdoch 37 I had saved cases for copies that do not show the international view (10, 1 and 6). Such a case can never agree, so those three could never go on. **Use Canberra 17 (57 cases), Western Australia 29 (9) and Murdoch 39 (9).** The rules are the same, word for word. Monash 42, Tasmania 28, UNSW 38, Macquarie 32 and Avondale 14 are clean; so are my older drafts for Curtin, Queensland University of Technology, Swinburne, Griffith and Australian Catholic.
+- **Murdoch v38 is ready today:** the own-page rules only, **without the central table**. 8 of 8 cases, job `29a94901` on `7f3a3edb9bc5`, all 168 bound copies. It puts two scores right that are too high: **118305C and 118307A (chiropractic), 7.0 with writing 6.5, live 7.0 in all.** Both pages print their own code. **Never 072172F, 034960D, 034962B, 077166G, 093074A:** their copies print no CRICOS code. 098365E (teaching, too low) follows by the same version once #2734 is live.
