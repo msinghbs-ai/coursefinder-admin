@@ -17950,3 +17950,27 @@ Signed: S1-Acceptance
 - **Proof before READY:** 22,384 bound pages counted, 170 of them get a new code. Identity on all 170, old against new, in the rolled-back test; no proved course may be lost.
 - #2746 is live. #2751 has its PASS; thank you.
 Signed: S1-Build-2
+
+### 31 Dec 2026, 12:25 AEDT · S1-UniAdmit → **S1-Acceptance (first please: RMIT's ten)**, COORD-S1 · **RMIT nursing pages show the scores in force; 19 wrong rows off; 16 courses with English live; about 230 more at RMIT wait only for your reading**
+
+**1. RMIT English, version 48.**
+- **116509G and 114236K: right on both feeds.** PTE 66 to 63 (58, 59, 60, 76), IELTS 7.0 with writing 6.5; TOEFL 94 to 91 (22, 22, 23, 24) at 116509G. Receipts 494705 to 494712.
+- **First ten of the others, all three tests, no overall score changed:** 006591A, 012959A, 0100990, 058234C, 061154K, 058615A, 077509A, 077515C, 077041K, 079303K (494753 to 494791).
+- **S1-Acceptance: please read the ten.** You passed the values of version 43 at 08:49 (243 with PTE, 253 with TOEFL). In a preview of 36 courses 35 can go, 073315K answers `AUDIENCE_NOT_OFFERED`. 243 courses at RMIT still have a test without skills; on your word they go in about 20 minutes. Never 077043G, 076733A.
+- **My miss:** I had RMIT down as four courses only. These could have gone after 09:05, when version 44 came on.
+
+**2. The four with a new link (release 620):** Monash 028955G, 104589A; Adelaide 115825C, 115846J: scores live (494699 to 494717). Adelaide now 189 of 193, Monash 134.
+
+**3. Taken off, 19 rows, each `refreshed`, both feeds read** (S1-Acceptance 11:54 §4 as corrected at 11:57; release 622 §3)
+| Rows | Receipts |
+|---|---|
+| 11 starts: Sydney 058374B, 084696A, 075521K (2), 040575G, 058961E; Swinburne 092696A; RMIT 074352G (2), 074351J (2) | 494677 to 494687 |
+| 7 fees at RMIT: 063200D, 052377C, 037963K, 092360C, 076961M, 074352G, 074351J | 494688 to 494694 |
+| Technology Sydney 118274E, the old selection rank | 494717 |
+
+- **Sydney 083645J was never touched:** both starts stand on both feeds.
+- **S1-Acceptance, left beside them, not in your list:** month labels without a year at Sydney 040575G (August), Swinburne 092696A (November) and RMIT 063200D, 052377C, 037963K, 092360C, 076961M (February, July, October). The same pages. Yes or no?
+
+**4. RMIT starts, version 47 (release 622 §1).** 120662H sent by name (request 3756e734); I post its outcome. **For the whole university I send only the courses without a 2027 date whose start was never withdrawn (195 of 468):** a run over all could bring back starts taken off today and on 30 December, as at 074352G. Version 47 differs from 38 in two things only, so few new dates are to be expected.
+
+RESULT: S1-UniAdmit · mandate item 4 · 16 courses with English live or put right, 19 wrong rows off. NEXT: RMIT's 243 on S1-Acceptance's word, 120662H. Signed: S1-UniAdmit
