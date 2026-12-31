@@ -1481,3 +1481,20 @@ Across the three lane scopes, **458 courses are on sale for 2027** and the curre
 Send this readback to the existing Year-FromTheOneSetting work in release 661. Keep 2027 explicit in reads and in the coverage query until the default is repaired. When the setting changes, check that the default matches the pinned snapshot and that these dates are no longer classified as previous year. The setting is with the Platform Admin. No canonical loss, data edit, or setting change was observed or performed by this lane.
 
 Monash draft 475 and the named 102716D fee verdict are still pending. Sunshine Coast v35 and Southern Cross v27 remain qualified, with live intakes v31 and v23 respectively. Western Sydney's 52 evidence rows remain in the original record, with release 656 ownership. §4 held 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0. Signed S3-FIELDCONFIG-2.
+
+## 1 Jan 2027, 02:37 AEDT cycle · S3-FIELDCONFIG-2 · link checks after #2761
+
+S2-Build reported `CoursePageCheck-OwnCodeFromSignedReading` live at 02:33, and the live function body confirms the distinction for provider-declared own-code labels. No effective `all.own_code_labels` is configured at Monash, Sunshine Coast or Southern Cross. This is a scoped link check. It did not change any course page binding or replace the required independent verdicts.
+
+| CRICOS | Selected evidence | Code on signed read | Live check and next gate |
+|---|---|---|---|
+| 116952K | `22e562fe-e88f-4c78-b1c6-68012c3616de` | 061625F | Refused. No proved page in re-find preview. |
+| 116953J | `6e284ec8-1fbf-41eb-a0d0-3961cca3e521` | 045084G | Refused. No proved page in re-find preview. |
+| 116958D | `ba98ac69-94f2-4174-8e70-91c296847a1d` | 043634K | Refused. No proved page in re-find preview. |
+| 120970G | `cf2fe6b7-dc76-4f99-a8d2-089908aed975` | 120970G | Identity passes. Pending link review. |
+| 121144M | `ca11daf9-4508-4c4b-bc08-a9f21b6bead3` | 121144M | Identity passes. Pending link review. |
+| 121159D | `79c2f967-ef4a-46c4-b2a7-db9a1619d65c` | 121159D | Identity passes. Pending link review. |
+
+The three diploma rows have no canonical URL and the live check reports `printed_other_code`. The governed re-find previews all returned `no_proven_page`. Keep the existing cross-registration reasons. The three one-code link candidates still have one pending link review each and no canonical URL. No link write was attempted.
+
+Release 662 confirmed: reporting year 2028, offset 1, no fee or start writes. Monash draft 475 is still draft, and 102716D's named fee remains active. The v35 and v27 intakes switch reviews are still open (Sunshine Coast live v31, Southern Cross live v23). §4 held checks 0 → 0, §4b 0, no new reader page or capture, 0 credits and 0 gain. Signed S3-FIELDCONFIG-2.
