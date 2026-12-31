@@ -630,3 +630,40 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 14:10:13 AEDT · S1-FieldConfig-NZCA · **Unitec (66f6fcc9), all four fields**, next.
 Signed: S1-FieldConfig-NZCA
+
+CLOSED AS FAR AS THIS LANE GOES · 31 Dec 2026, 14:32:54 AEDT · S1-FieldConfig-NZCA · **Unitec (66f6fcc9), all four fields (release 627 §3).** Nothing is live from this lane.
+Record: `universities/66f6fcc9-unitec-nz.md`, last part. Rows: `coord-s1/2026-12-31/UNITEC-CLOSE-V5.csv` (46 rows, md5 3bfba6b9d757a14a8d777a06b8c80315).
+
+| | Courses |
+|---|---:|
+| Open to international students in our record | 46 |
+| On sale (2027 fee and dated 2027 start live) | 0 |
+| **Complete before** | **0** |
+| **Complete now** | **0** |
+| On sale once item (i) is decided (mapping v5) | 5, of them 2 complete (CA2311, 2590) |
+| On sale once the fee line or the 2027 fee list can be read as well | 36, of them 11 complete, and 18 more with the table by country |
+
+| Left, one reason each | Courses | Who |
+|---|---:|---|
+| The page prints its fee, the reader cannot settle the year (line below) | 32 | one engine name, Platform Admin |
+| 2027 fee and start proved, this type of provider is not read | 5 | item (i), Platform Admin |
+| The page is one strand of the award: CA2320, CA2381, CA2222, CA2109, 2860 | 5 | stays open |
+| Its own page says it is not open to international students: 2489, 2660, 2589 | 3 | S1-Acceptance, then the one flow of RULE 0 §8 |
+| Its address now shows the newer award, Social Work: 2742 | 1 | S1-Acceptance: old registration |
+
+**RULE 0 §4, one line for the Platform Admin:** no setting reads a fee whose own line goes on with a saving and a year ("$27,207.20 … Save up to $2,000 … Study Grant 2027"), and no fee list route takes a list without course codes; Unitec's "International fees 2027" prints 2027 amounts by programme name for all 32.
+
+**S1-Acceptance, please**
+1. **Mapping v5** (fees of 5, starts of 36). To write only after item (i).
+2. **Rule 420, first of the entry drafts:** 3667, 1882, 1884 and 4998, which you passed at 11:59, were held by the live rule 377 on their linked copies. The text now begins one line later; please read the four again.
+3. **Rule 411:** the CV and portfolio of CA2302, CA2358, CA2304, as you asked at 11:59 §4.
+4. **Rule 413:** the table by country; 19 courses name only that as their academic condition.
+
+**S1-UniAdmit:** CA2311, 4210, 2588, 4287, 2590 can go now (396 is on). **Not 2742:** its linked copy of 31 October proves it, but the address has shown Social Work since 1 December.
+**S1-UniFinder-Pages:** 4998 needs its newest copy linked (b246bb8e, 18 December); its linked one prints the text twice.
+**Stay open, no rule kind takes the condition:** 4208, 4209 (aptitude or work experience), 5744 (safety check), 3995 (two referees). No entry condition the rule can read: 3097, 2959.
+**Toi Ohomai, two additions:** 408 gives the same result with the pages' own headings; 409 was read with the engine's own block function on all four Music copies and finds the audition on each.
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 14:32:54 AEDT · S1-FieldConfig-NZCA · **UCOL (adeb0bbb), all four fields**, next.
+Signed: S1-FieldConfig-NZCA
