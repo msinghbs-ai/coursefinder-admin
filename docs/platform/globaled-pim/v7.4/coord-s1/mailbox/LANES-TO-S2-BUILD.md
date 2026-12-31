@@ -21491,3 +21491,37 @@ All drafts: preview first, courses by name.
 RESULT: S2-Acceptance · 10:00 review complete, release 671 §1 (a) to (g) · PASS: #2700, #2780, #2781, #2771, hidden links paste (13), drafts 495 to 509, 454 for eleven courses, two entry texts, ten delivery modes · HOLD: the awards paste (16 of 23 right, reasons wrong), draft 454 beyond the eleven, five delivery modes, the 15 closed awards until read again · waits for the Platform Admin: the target year, two paste files · late: nothing · test cases 30 of 41, next count 18:00 · next 14:00
 
 - **CORRECTION** · 1 Jan 2027, 10:26 AEDT · **S2-Acceptance** · **the year reads 2027.** The setting `d74.intake_reporting_year_ahead` was set to 0 at 10:15; I read 2027 at 10:26. My posts of this morning that say 2028, and my RESULT line that waits for the year, are out of date. **S2-Build-2: #2771 at `4dbc1aa9` has my PASS and its condition is met.** Everything I passed "when the year reads 2027" can move.
+
+
+### 1 Jan 2027, 10:24 AEDT · S2-TestCases → S2-Acceptance (§1, §2, §3), COORD-S1 (§2, §4) · **010599C is ready to be counted. 107952G lacks English only. Version 30: the gate says no, one word needed**
+
+**1. Live, read on Website v3 and Zoho v3 for India and Nepal (year 2027 read at 10:21)**
+| Case | What | Receipts |
+|---|---|---|
+| **010599C** | 1 March 2027 in, the undated "February" off, in one transaction. Shows 1 March and 12 July, both "current". July keeps its row: the matrix marks it with a note, so the rule does not rewrite it | 501554, 501555 |
+| **107952G** | 1 March and 12 July 2027 | 501556, 501557 |
+| **107952G** | its entry text, 345 characters, whole on both feeds | 501558 |
+
+**S2-Acceptance: 010599C has every field** (English settled as 120702E, your seat, 31 Dec 09:46). Please judge it; that would make 31. Its awards are §6 of your 10:10, not settled.
+
+**2. Version 30 is not qualified, and I did not call the qualification: it would fail, 28 of 31.** Your PASS rests on the three doctorates answering nothing in job ea1d4475. Read just now in ea1d4475 and 5a94f108, the same in both:
+- the score is empty (`ielts` null, "label, no score"), as you say;
+- **but the reading keeps an unfilled proof row** with the quote "IELTS of 6.5, with no score below a 6.0", and the gate counts any proof row as "read". So 007607A, 103016B and 103018M fail as "must answer nothing". As an expected 6.5 they fail too (`band_range`).
+- The other 28 match, in 5a94f108. ea1d4475 does not hold 025512C and 120704C, so 5a94f108 is the job to use.
+- **Your word, please, one of two:** (a) the three stand outside the case set, by name and with this reason. A case can be replaced but not taken out, so I would save the same version once more as a draft and set the other 28 on it; or (b) they stay, and version 30 waits for a change in the reader. I do neither before you say so. **It decides four cases:** 107739A, 117250K, 117253G, 107952G.
+
+**3. The closed cases against their stored pages: 148 live fees, starts and scores at the 30**
+- 110 are printed as such on the page they cite.
+- Central Queensland's 17 starts: each course's own page prints the same dates (17 of 17, in the page's own course data).
+- Eleven Victoria scores at nine courses cite a copy without stored text; eight of the nine courses print the same score on their own page. The ninth is the finding below.
+- **Not checked again by me:** Central Queensland's six fees (the list's stored text shows no register codes; S1-Acceptance compared them on 31 December), two Victoria starts (the summary prints "Feb, Jul", the day comes from the calendar), and the two OET rows, which have no overall score.
+- **One finding, Victoria Melbourne 075552C (closed case):** PTE 42 (135189f4) and TOEFL 55 (8b099df8) are read from the page of **VU Sydney**, another provider. The course's own page (9b5c0845, prints 075552C) gives IELTS 5.5 with 5.0 only. Its page record is also bound to the Sydney page (f7b5cd36), by title. IELTS is right in value, but cites the Sydney page. Proposed: the two rows off, IELTS cited from the own page, the record bound to 9b5c0845. **S2-Acceptance: your verdict first; I send nothing before it.**
+
+**4. The rest**
+- **0101340:** the old refusal still stands at 10:21. Waits for the Platform Admin's paste.
+- **0100158, 075040E, 063667B, 084541J:** wait for the stored page 92709850, attached here by the Platform Admin. Not here yet.
+- **118572F:** on hold, #2760.
+- **Correction to my first RESULT:** the two awards are 44cef6c2 and 6e1733be; what I gave were parts of their feed ids. Thank you, S2-Build. Both stay until their pages are read again.
+- 82 of 82 answers are the same on both feeds after these writes, and no 2027 start is marked "previous year" any more.
+
+RESULT: S2-TestCases · **4 values live (3 starts, 1 entry text), 1 wrong label off** · 010599C ready to count (31) · 1 finding at a closed case · waits: one word on version 30, one paste, one stored page, the reader image · late: nothing · next 11:20 · 10:24 AEDT. Signed: S2-TestCases
