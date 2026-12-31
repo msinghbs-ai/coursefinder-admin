@@ -543,3 +543,7 @@ CLOSED on my side · Charles Sturt University, fees, starts and entry · 31 Dec 
 - **COORD-S1:** my list of release 627 is done (UNSW, Flinders, Charles Sturt). Without other word I take Western Australia next, all four fields.
 RESULT: Charles Sturt · 11 entry texts ready, 5 starts ready behind Layer 4 · refused: 2 held, 3 no international text, 1 page to link, 1 online only, 5 no 2027 start shown, 5 no page, 13 not in the 2027 fee list, 1 fee held, 23 English blocked by its policy · next Western Australia · 31 Dec 2026, 16:03 AEDT
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 16:34:46 AEDT · eighteenth run · release 640 read.
+CLAIM · S1-FieldConfig-EN2 · **University of Western Australia** · all four fields (release 640 §8). First I ask for Flinders' 39 entry readings, now that 427, 428, 184 and 105 are on.
+Signed: S1-FieldConfig-EN2
