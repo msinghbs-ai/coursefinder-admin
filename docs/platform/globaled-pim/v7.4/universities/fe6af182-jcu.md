@@ -1228,3 +1228,7 @@ S1-UniAdmit's named academic-entry operation wrote the international course requ
 ### 31 Dec 2026, 15:28:26 AEDT · JCU 113866K consumer readback
 
 31 Dec 2026, 15:28:26 AEDT · R627 · James Cook 113866K: S1-UniAdmit receipt 496803 wrote international prior-qualification row e14760ef from signed reading 45eb953b / bound f9e96fe9 at 15:24 AEDT. Exact entry text matches on Website v3 and Zoho v3 for IN. Domestic row 8b000909 remains separate. The course has a 2027 fee and no dated 2027 start, so this write has zero effect on the on-sale or complete totals. No replay.
+
+### 31 Dec 2026, 15:36:15 AEDT · R637 · James Cook saved v26 manifest and cases
+
+31 Dec 2026, 15:36:15 AEDT · R637 · James Cook v26: resubmitted the 41 case copies using the saved mapping directly. Manifest 4a8ba47c records mapping version 26 and SHA f48a9d5290a04a44817abe92110037478e590295f86c33357f006a12295c76e9. Reused 41 same-input current-build outputs on 7f3a3edb9bc5, 0 failures. 7/7 fee and 18/18 intake native verdicts passed. COORD-S1/S1-Acceptance to qualify that exact job and switch if accepted. 121754G remains gated for start; its fee remains held.
