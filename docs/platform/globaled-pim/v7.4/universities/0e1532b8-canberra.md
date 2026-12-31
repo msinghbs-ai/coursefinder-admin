@@ -1223,3 +1223,15 @@ uni_adapter_mapping_qualify_v2 baseline cases passed and saved v19, module intak
 087835D and 087836C scholarship rows still active. Alternate 5452e953 and source reviews ae42b1b2/d5ebf3d9 pending. Two notes in Canberra 2027 and AU53 verified; entry tab reviewed.
 
 University of Canberra | v19 starts-only qualified; exact South Bank preview | tested v18, qualified v19 intakes only; live fee/intake v13 and English v15 at read-back | ed34d738-ad3b-4799-af7c-cee5f0463eed; eight cases passed | COORD-S1 intake activation and independent link decisions | verify v19 pointer and 2027, then preview 095576G 15 February South Bank only; preserve Bruce and hold 113900B
+
+### 01 Jan 2027, 10:50:56 AEDT · S3-FieldConfig · Intake v19 live and first exact South Bank preview
+
+Live reporting is 2027. The intake module points to v19 and READER-STATUS calls it current. Fee v13 remains older-build and English v15 remains active. Both audits ran on Main: 30 fee/intake reader exceptions, 53 university coverage rows. Canberra remains 182 active, 128 official URLs, 74 fees, and 105 courses with dated starts. Admit now gain 0.
+
+On retained job ed34d738-ad3b-4799-af7c-cee5f0463eed, native `d74_intake_proofs_v1` for 095576G / 15 February 2027 / row 2 resolves South Bank (6418ed5e-3dd3-47a7-bef9-2d6ec3e1300b) on live v19. The first refused step is now `FIELD_ALREADY_FILLED` from `d74_intake_on_filled_v1`. The canonical February row f9fd849a is Bruce (7829d825); the August row 2267d435 is campus-null. Neither date has a South Bank row. Active v19 resolves all 13 South Bank rows for the seven positive courses, and holds every one on the same gate. The six Bruce controls are held as existing course dates. 113900B remains outside this case set and held.
+
+The two existing `on_filled` modes are `hold` and `supersede_if_differs`. The latter is limited to changing a different date at the same campus. It does not insert a missing campus on a course with dated starts. Keep the campus alias active, preserve existing rows and refer the exact inexpressible configuration case to COORD-S1. No new engine request or alternate writer.
+
+Website and Zoho v3 IN agree on 095576G: 15 February 2027 is current and the course-level campus list shows Bruce and South Brisbane. The intake objects contain no per-date campus. No South Bank receipt exists from this preview. The 087835D and 087836C scholarship rows are still active. Four register notes verified, including the entry tab's updated year statement. Pilot open PRs 11. No new job, capture, qualification or admission in this pass.
+
+University of Canberra | v19 active; exact South Bank start held | intakes v19 current, fees v13 older build, English v15 | ed34d738 row 2, 095576G, 15 February 2027, campus 6418ed5e | COORD-S1 disposition on existing-field gate and independent scholarship-link review | retain Bruce; verify any approved exact South Bank receipt and both feeds; continue eligible link work
