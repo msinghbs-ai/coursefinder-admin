@@ -8304,3 +8304,5 @@ HANDED-ON 01 Jan 2027, 09:53:43 AEDT · University of Canberra · next: follow t
 RESTART LINE: University of Canberra | two exact link decisions and v18 starts | fee/intake v13, English v15; v18 starts-only PASS awaiting qualification | 087835D PDF 5c20dc67/e005c835 and HTML 4f733f91/9d2ec1e3; clear proof 8c3721f7/31b69a48 | independent 5452e953 and exact scholarship-link disposition; authorised 2027 setting | verify link receipts and both feeds after approval; when 2027 reads back, combine named v18 cases and qualify starts only
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 10:21:15 AEDT · restart · Read the current independent decisions and refresh the university audits
