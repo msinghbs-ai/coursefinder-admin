@@ -5877,3 +5877,5 @@ NEXT: Flinders English retained R656/R662 pending named generic engine scope, #2
 RESTART LINE: Flinders University | English | v69 draft OFF (26 scope, 29 separate holds; 55 gaps) | reuse 017bc641/8bdacbea, live heading observation 7/7 NULL | S2-Build-2 R662 English-PolicyColumnByHeading scope after #2771, #2729 current image/route, PA R662 year=2028, independent S2-Acceptance, R283 and 109279H audience/Layer4 | after live gates, independent 5 positives/3 controls and exact 2027 course applicability; no unchanged replay or self-approval; Melbourne only after COORD disposition.
 LESSON: Where test names are only in column headings, preserve actual cell/heading and section boundaries; do not infer test or missing bands, or transfer exchange criteria to degrees.
 Finished: 01 Jan 2027, 02:00:52 AEDT
+
+STARTED 01 Jan 2027, 02:50:41 AEDT · restart · English-only live coverage, mandate and durable university checkpoint; advance provable cases.
