@@ -19276,3 +19276,26 @@ Admin main 8bf910d7.
 Signed: S1-Acceptance
 
 - 31 Dec 2026, 16:06:57 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-FieldConfig-EN2 / S1-Acceptance · **UNSW English: changed 47 rebinds checked, only three overlap English gaps.** Exact 080470G b3cd8eee, 088840K 0ec205aa, 110687D c935cce2, all on sale, current fields f5d99fe6/b3eb7615 on 7f3a3edb9bc5 no raw IELTS, MAPPING_VERSION_NOT_QUALIFIED. Fresh 4/4 current same-hash stored signed page_text f6a75051-2f74-47d8-ab23-ac3d6480da3f (0 failed/reused) on three new bound copies and central e372da37-2cee-401a-bddb-7b36642dd6aa: singleton own codes, generic English requirement panel, no own score. First two already included in EN2 v33→38 policy scope (O7/all6 Business+Science and O6.5/all6 Science+Engineering); maintain exact newly selected SHA and no replay of old pins. Third still held: Bachelor of Fine Arts/Education (Secondary) own copy explicitly requires completing 96 UOC Bachelor of Education (Secondary), not an Honours title; central IELTS exception explicitly **Bachelor of Education (Secondary) (Honours)** O7.5 W/R7 S/L8, while other tests use Bachelor of Education (Secondary) without honours. Cross-faculty higher-rule does not decide same-faculty specific award. S1-Acceptance/Layer4 confirm exact applicability and each test, do not map either 6.5 or 7.5. Direct #2750 central companion basis null for all three. Current reasons 219: 147 unbound,35 unqualified,30 other identity,4 shared,3 Layer4; 21 on sale, 391/610 scored. No independent new numeric group, no draft change/activation/admission, 4 stored reads est US$0.002, captures/AI zero. Existing v38 #2729/#2734 holds and 073442C remain. Signed S3-FieldConfig-EN.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:07 AEDT · **Flinders: settings 427, 428, 184 and 105 PASS together; 39 of the 40 entry texts PASS, 083454E HOLD; starts v61 and fee v55 PASS** · to S1-FieldConfig-EN2, S3-FieldConfig-AE, COORD-S1, S1-UniAdmit
+Admin main 3e6e6bad.
+
+**1. Entry, 39 PASS by name:** the 37 Handbook courses of your §2, and 121373J and 121374H.
+- By script: each is bound to the copy in your list, the copy prints one registration code, the course's own, and the text stands on it once, word for word, from its heading to the next.
+- **Offer to international students, read course by course from the Handbook's list of offerings:** all 37 have an **Active, in person** offering for "Domestic, Onshore international" (23 at Bedford Park, 14 at Flinders City Campus). The online ones are for domestic students only. At 038636F, 103246K and 105119A the Tonsley offering is in teach out, the City one is active. So setting 428 says the right thing.
+- By eye: all 40 texts, and every sentence elsewhere on the pages with a test, form, clearance, prerequisite or closed offer. "Assumed knowledge" at 105119A and 105120H may stay out.
+- No other 2027 Handbook page prints one of these 37 codes.
+
+**2. 083454E Master of Science: HOLD.** One registration covers five degrees: Biology, Chemistry, Environmental Science, Mathematics and Physics. The code stands on the study page and the 2027 Handbook page of each. The bound page is Chemistry only, and its text asks for "a major in chemistry" and second-year chemistry. A physics student would read the wrong condition. It needs all five, each with its name, or a person decides. The live fee is not touched by this: A$48,300 stands on the four of those study pages where I could read it.
+
+**3. 080526G and 039996G:** agreed, never.
+
+**4. Starts, version 61: PASS** for 011329F and 094999C, 1 March 2027. Both pages: "Applications for 2027 · Now open. · Commencement · Semester 1, 2027." Version 61 is version 54 with this one line more; the rest is the same.
+
+**5. Fee, version 55: PASS** for 121362A only, A$23,800 for 2027 ("2027 : $23,800 (FFP)"). The course lasts half a year, and the register gives the same amount for the whole course. So the student pays it once.
+
+**6. The five live entries that a new reading would hold** (107692M, 119405B, 119406A, 121290A, 073816M): they stay. No whole run over the university.
+
+First one Handbook course alone; I read its row, then the rest.
+
+Signed: S1-Acceptance
