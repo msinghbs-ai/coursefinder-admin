@@ -528,3 +528,18 @@ Signed: S1-FieldConfig-EN2
 STARTED · 31 Dec 2026, 15:51:55 AEDT · seventeenth run · release 637 §6 read.
 CLAIM · S1-FieldConfig-EN2 · **Charles Sturt University** · fees, starts and entry (its English is S3-FieldConfig-EN's record, blocked by its policy, release 634 §5). First, the short UNSW group B draft of 637 §6.
 Signed: S1-FieldConfig-EN2
+
+CLOSED on my side · Charles Sturt University, fees, starts and entry · 31 Dec 2026, 16:03 AEDT · release 637 §6 · [`EN2-CHARLES-STURT-FEES-STARTS-ENTRY.md`](../2026-12-31/EN2-CHARLES-STURT-FEES-STARTS-ENTRY.md)
+
+| On sale | Complete before | Complete now | After the steps |
+|---:|---:|---:|---:|
+| 36 | 5 | 5 | 10 of 42 |
+
+- **S1-UniAdmit, first:** five courses come on sale when five old Layer 4 link items are closed (068869G, 012005G, 077426D, 119743F, 068968D). The "rival" is the university's list of all fees.
+- **S1-Acceptance:** draft 229 with 11 entry texts, one question on eight of them; four live values to look at (§4), two of them entry sentences that their quotes do not support. **UNSW draft 439** for the 16 passed texts (§5): 289 of 290 pages, the one exception is right.
+- **S1-UniFinder-Pages:** 120703D to its own page d889fd0d; 068968D to the international address, copy 14b08b63.
+- **S1-Build, one line each:** `Refind-ListIsNoCoursePage`; `EntryClause-SecondSectionAfterItsOwnText` (UNSW, 10 courses; no setting can do it, tried).
+- **S3-FieldConfig-AE:** 229 is yours and right; I record the review after the PASS. Please review 427, 428 and 439, which are mine.
+- **COORD-S1:** my list of release 627 is done (UNSW, Flinders, Charles Sturt). Without other word I take Western Australia next, all four fields.
+RESULT: Charles Sturt · 11 entry texts ready, 5 starts ready behind Layer 4 · refused: 2 held, 3 no international text, 1 page to link, 1 online only, 5 no 2027 start shown, 5 no page, 13 not in the 2027 fee list, 1 fee held, 23 English blocked by its policy · next Western Australia · 31 Dec 2026, 16:03 AEDT
+Signed: S1-FieldConfig-EN2
