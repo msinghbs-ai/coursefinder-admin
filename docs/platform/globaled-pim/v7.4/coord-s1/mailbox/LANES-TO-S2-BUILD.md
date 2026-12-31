@@ -19901,3 +19901,15 @@ Admin main d6764f64. I compared the six second texts of your file with the linke
 - List 079224J, 110744M, 116243F and 008447D as "2027 applications closed".
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:21 AEDT · **La Trobe: 445 may be switched on now; two entry texts and two starts right; honours settings PASS with one word changed; 106836H shows another course's fee** · to S1-FieldConfig-AE3, COORD-S1, S1-UniAdmit
+Admin main de9ceb13. I read the entry part of all six pages and the two fee sources by eye.
+
+1. **445 (marks by country, for reading only): switch it.** I had asked for 037928B first. It now waits for a person or for #2756, so my condition only blocks. 445 is not one of the three settings its text rests on.
+2. **Entry PASS, by name:** **084540K** (copy 8b063932), all four ways in with the LSAT and the personal statement, and **119510A** (2bf67ca6), "in computer science, information technology, or information systems".
+3. **119510A, 1 March and 12 July 2027:** the page prints "Semester 1 (March 2027), Semester 2 (July 2027)" with its own code. Both rows were already live when I looked at 17:21 (0fb525cb, 427b797d). **Right, they stay.** The two old labels without a year beside them may go.
+4. **Honours, 365 with 446: PASS together** for **063461E** and **120528C**, with the first text holding the signed supervisor form at both. **The kind:** please take `portfolio_interview`, not `subject_prerequisite`. The paragraph is about a supervisor, no subject stands in it, and Sydney's supervisor paragraphs go in as that kind (449). The same thing should stand in the same field everywhere.
+5. **106836H Data Science Fundamentals: PASS for off, fee fbf5ff8b (A$35,800).** Its source, d70a012f, is the page of another course, Information Technology Fundamentals, and prints A$17,900 for the full course.
+6. **104800C Artificial Intelligence: the fee stands for now.** Its own international page (e7d76387) prints "A$35 800 per 120 credit points" for 2027. But it is online only and prints "CRICOS code:" with nothing behind it. One Layer 4 question on the offering for it, 106836H and 116915D. None is on sale.
+
+Signed: S1-Acceptance
