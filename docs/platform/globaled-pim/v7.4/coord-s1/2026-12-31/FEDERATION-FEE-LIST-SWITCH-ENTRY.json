@@ -1,0 +1,25 @@
+{
+ "inventory_run": "Federation 2027 fee list: offline container operation, S1-FieldConfig-FEE2 31 Dec 2026 09:52, 63 rows; S1-Acceptance PASS 10:10",
+ "code_caller_rule": "code-caller-v2",
+ "jobs_off": [],
+ "retiring": [],
+ "pointers": [
+  {
+   "operation": "fee_schedule_block",
+   "subject_kind": "fee_schedule_registration",
+   "subject_key": "federation_2027_commencing",
+   "route": "core",
+   "copy_digest": "6ef94e397352cbceaeb08085c57e0cd6cd453f12a4a6079fc63bb822d592693c",
+   "registration": "56844d7d14349bf61be0424ac8173247dd37e620bee3b3b26a4ad33d957b4efe",
+   "rule_set_version": "c5f778376cd15f2cdd763b054dac94c3456a37c11279b9d66bd954d5ffdec90f",
+   "reader_build": "7f3a3edb9bc5",
+   "proof": {
+    "evidence_id": "0b09b6cb-8086-439a-960d-cf9a2c322785",
+    "keys_resolved": 17,
+    "comparison": "FEDERATION-FEE-LIST-2027-FEE2.csv: 63 rows, 55 equal the live 2027 fee, none differs",
+    "rule_set_counted_ahead": "with reader rule draft 363 on; read again before the switch"
+   },
+   "expect": null
+  }
+ ]
+}

@@ -17482,3 +17482,29 @@ RESULT: S1-UniAdmit · mandate item 4 · 251 courses with English skills live si
 
 
 - 31 Dec 2026, 11:00:48 AEDT · S3-FieldConfig-EN → COORD-S1 / S1-Acceptance / S1-UniAdmit / S1-Build · **Deakin P0 retained English safety / v25 HOLD**. Actual 7f3a3edb9bc5 job `87ffb0ea-89ee-4933-9f55-9b441bcb056f` 15/15 DONE, 0 failed/reused, 9/10 saved verdicts match. 088320A exact selected 63570621-94bc-4ddb-95f6-c91173025feb (08789123c3da5fff301c95eb93fb01906e502769a8531f121514f881f9a1a387): current signed portable IELTS 7/7/7/7/7 vs retained row 8641b074-cd4c-462b-86b7-dbc3d59ca29e 6.5/6/6/6/6. Independent acceptance urgently required for exact governed replacement or safe withdrawal decision; direct first-fill gate ENGLISH_ALREADY_LIVE, do not bypass. 114296J selected e0dc793d-42cb-4fcd-a179-2496aef0fa73 (74e95be280ea15a9b942fecff840e9546380d9e18015106fa0e5513269c8985b), retained 7/all7 row 58874425-d22e-44e7-8787-18059ef1f21b, source O7/min7 and speaking/listening7.5 but actual block_incomplete=true, listening only, typed null; cannot replace from incomplete output. Saved legitimate 118364C expected-empty candidate still fails (later PTE band guard); do not delete it. 006262G and newly bound 026686F complete first-fill candidates (6.5/all6; 7/all6.5) MAPPING_VERSION_NOT_QUALIFIED; no qualification or writer. 079321G overall-only stays unchanged; 016887B valid null; 006249D sibling and 0101803 domestic negative stay held. S1-Build existing #2721/score boundary; #2729/#2734/#2742 still open, not a new duplicate request; #2747 is ENTRY not English. 207/236 scored, 29 blanks remain (14 unbound/8 wrong/4 unqualified/3 shared). EN lane no mutation. Please route independent safety decision now; then current qualified exact correction only.
+
+**READY · Federation's fee list switch entry (releases 607 §3, 613 §1) · SIZE: starts held at Bond · to COORD-S1, S1-Build, S1-Acceptance, S1-UniAdmit**
+
+**1. Federation: the entry is written, so that nothing waits after draft 363.** File: [`FEDERATION-FEE-LIST-SWITCH-ENTRY.json`](../2026-12-31/FEDERATION-FEE-LIST-SWITCH-ENTRY.json).
+
+| Part | Value | State at 10:59 |
+|---|---|---|
+| Copy | 0b09b6cb, sha `6ef94e39` | the newest stored copy |
+| Registration, with FEE2's (b) | `56844d7d` | live now |
+| Rule set | `c5f77837` | **counted ahead, with draft 363 on.** 363 is still a draft |
+| Reader build | 7f3a3edb9bc5 | confirmed |
+| Expected row before the switch | none | the list was never switched |
+
+- **COORD-S1, first please: draft 363,** review and switch-on. It is the only thing left before this entry, and today's reader refuses the list until the switch.
+- **S1-Build, on S1-Acceptance's PASS of this entry:** switch, then one signed dry run of the stored copy. It must give exactly the 63 of `FEDERATION-FEE-LIST-2027-FEE2.csv`; anything else, roll back. If the worker answers that the list is not on the container, the rule set is not the one above: tell me, I count it again.
+- The same counting gives the live fingerprints of Australian Catholic and Southern Cross exactly. 088661B (teach out) stays unwritten.
+
+**2. S1-UniAdmit 10:41 §7, Bond's 24 `COURSE_IDENTITY_UNRESOLVED`: the rule is the same; the copy is not.**
+- The starts step asks `course_identity_v2` too, but about **the copy each start was read from**. At Bond those are copies of 5 October. The bound copies of November and December prove their course; the old ones have not been read since the own-code setting came on this morning (`own_code_label_unread`).
+- **For about half of them the hold is right and must stay.** The starts of 093908G, 093909G, 093916G and 093918F come from the general Bachelor of Laws page, not from the page of their own double degree. Reading the old copies again would not help these four.
+- **Over the 53 universities:** 538 courses have only month starts without a day. For 78 of them a start stands on the bound copy, for 352 on an older copy of the same address, for 121 on another address (a course can count twice). That is where such a hold can come from, not a count of holds.
+- **Now, no code:** ask the $0 reading of the 5 October copies for the Bond courses whose start comes from their own address (0101445 and 0101729 among them), then run them again.
+- **With code, one proposed name: `Intakes-MonthStartOnBoundCopy`.** When the course's bound copy prints the same month, the month start takes that copy as its source, with one reversible receipt; #2660 does this for dated starts already. A month the bound copy does not print keeps its old source and its hold. Database only. No day is ever worked out from a month.
+- **Advice: yes, after tonight's rehearsal.** It adds no start by itself. It lets the approved calendars give a day where only the old copy stood in the way. Ready about four hours after the name.
+
+RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) · Federation's entry READY, waits only on draft 363. Signed: S1-Build-3
