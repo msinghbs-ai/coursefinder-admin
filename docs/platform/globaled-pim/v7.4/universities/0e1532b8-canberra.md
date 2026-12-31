@@ -781,3 +781,41 @@ Retained signed page 251e0f08-d67a-4184-83c3-8de356003164, job 9d59e406-080d-4e6
 
 Sheet: 29 scoped decision notes in Canberra entry 2027 and 3 summary/lesson notes (entry G6, Canberra 2027 J6, Field Configuration AU53 G21), 32/32 native readback, values/formats/validation unchanged; no visual layout edit. No new reader job, capture, credit, draft, switch, admission or gain. No course is newly certified. Next: named independent route on changed evidence; no replay of the rank HOLDs or other-owner cases.
 
+### 31 Dec 2026, 23:28:10 AEDT · South Bank campus starts and reporting-year preflight
+
+Both audits ran on main: READER-STATUS returned 31 exceptions and FIELD-COVERAGE-ALL returned 53 rows. Canberra has 182 active courses, 128 official links, 74 current provider fees, 105 courses with dated 2027 starts and 70 on sale. No canonical write, capture, activation or retirement. Fee/intake v13 last qualified on 51171df1; current 6ff5a539 has independent review pending. 090071F prior fee, 098427G/098428F shared links, and the three existing Layer 4 reviews remain open.
+
+**2027 campus-scoped starts**. The current build reads 15 distinct date rows at the printed South Bank, QLD location across eight active courses. All eight have the registered campus relationship 6418ed5e. No matching South Bank-scoped dated intake exists: 12 exact dates have campus-null rows and three have Bruce rows. These are campus coverage cases, so no additional course is counted as having a dated start. For 095576G, the native D74 proof on 7d8b67d6 has two Bruce FIELD_ALREADY_FILLED and two South Bank CAMPUS_UNPROVED (15 February and 9 August). The native exact lookup resolves the canonical South Bank name but returns null for South Bank, QLD.
+
+Cumulative draft v18 adds only rules.intakes.campus_aliases {"south bank, qld":"6418ed5e-3dd3-47a7-bef9-2d6ec3e1300b"}. Draft check OK; v15 is v13 plus English rules, and v18 preserves all of v15 outside that alias, verified from live saved config. Live module pointers remain English 15, fees 13 and intakes 13. On the saved draft, current build 7f3a3edb9bc5, 25ab4eeb signed 9/9 rows and 5be7cebb signed 2/2, zero failures. One mistyped evidence id was omitted by the first job and corrected with 5be7cebb. Verified exact content hashes. Starts, course IDs and audience output were unchanged from corresponding retained checks for all 11 copies; all nine checked fee outputs were unchanged. The empty and unaffected controls had no new dates; domestic 019936G remained international_view=false. The read-only resolver comparison maps the one exact South Bank string to the registered campus, leaves Bruce unchanged and leaves generic or wrong-state names empty. The native admission check still takes the active config; the read result alone is not qualification. Estimated container cost USD 0.0055.
+
+| CRICOS | 2027 South Bank dates printed | Exact bound evidence | Current draft audience |
+|---|---|---|---|
+| 095575G | 2027-02-15, 2027-08-09 | fb00a8e3 | True |
+| 095576G | 2027-02-15, 2027-08-09 | 959e0a23 | True |
+| 102455J | 2027-02-15 | 8fedd507 | True |
+| 102457G | 2027-02-15, 2027-08-09 | 8e48f7e0 | True |
+| 102458F | 2027-02-15, 2027-08-09 | 816eb50b | True |
+| 102459E | 2027-02-15, 2027-08-09 | ee7397d8 | True |
+| 113900B | 2027-02-15, 2027-08-09 | 62396876 | Held: international_view=false |
+| 116128J | 2027-02-15, 2027-08-09 | 05013c79 | True |
+
+Independent review: inspect the 13 rows at seven international-view courses, before any activation. Keep 113900B's two rows out on its present binding. Domestic-only winter and aliases for other places stay out. After approval, use the exact campus proof check and reconcile matching campus-null rows and existing Bruce rows before using the writer; no duplicates.
+
+**R661 year preflight**. The provider target returned 2027 at 23:21. The supplied FIELD-COVERAGE-ALL and FIELD-PICTURE SQL independently derive Melbourne calendar year + 1. Substituting 2028 in the exact AU53 coverage query on the same data changes fee gaps 4,654 → 11,128 and start gaps 4,565 → 11,121. Canberra changes from 74 to 0 covered fees and from 105 to 7 courses with dated starts solely by changing the audit cohort. READER-STATUS has no date expression. Include the year in each reader request and audit until R661 is live; no platform setting was changed. Supplemental report posted to Build (08131966).
+
+All seven active 2028 rows are 14 February, visible on both v3 IN feeds. Exact own CRICOS and hash-matched non-truncated signed page text job 147c5790 (older build ab625ae58695) corroborates this February date as open to international admissions in Bruce. Pages also print a separate 7 August 2028 start; no 2028 admission in this 2027 lane. 095576G has two printed locations. Its existing generic 2028 campus-null row does not assign either one.
+
+| CRICOS | Current February 2028 row | Evidence |
+|---|---|---|
+| 064327C | e3556884 | 801de4f7 |
+| 095576G | 86b2ac4b | d201f069 |
+| 097655C | 04e697db | ad4ecdfb |
+| 098995G | 159442e8 | a0e949a8 |
+| 098997F | 7fa1cdaa | 82b8e036 |
+| 098998E | 7d30e0c7 | fa773fb9 |
+| 099021K | a80da701 | c1a65c6d |
+
+Verified 16 register notes (14 course rows and two summaries). [Live Google Sheet](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | South Bank 2027 campus-scoped starts, legacy wrong-course fee and links, v13 qualification | intakes draft v18, live fee/intake v13 | 25ab4eeb, 5be7cebb, 6ff5a539 and e0608f0a | independent alias proof and existing wrong-row/Layer 4 reviews | pin 2027, review exact South Bank writer dispositions, verify receipts and both v3 feeds after any governed change
