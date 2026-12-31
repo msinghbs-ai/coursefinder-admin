@@ -569,3 +569,16 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 17:25 AEDT · nineteenth run · release 644 §3 comes first: the eleven test-case courses (Charles Sturt 107739A, 117250K, 117253G, 107952G, 010599C; Central Queensland 0100158, 075040E, 063667B, 084541J; Victoria 118572F, 0101340), one line each by 18:30. **Adelaide's claim of 16:57 waits until they are answered**; its English is closed by S3-FieldConfig-EN and stays out. Also this run: S1-Acceptance's question of 17:17 on Western Australia's two entry texts.
 Signed: S1-FieldConfig-EN2
+
+ANSWER · release 644 §3, the eleven test-case courses · 31 Dec 2026, 17:35 AEDT · [`EN2-ELEVEN-TEST-CASES.md`](../2026-12-31/EN2-ELEVEN-TEST-CASES.md)
+
+- **107739A, 117250K, 117253G:** only English is missing. Ready: Charles Sturt draft v30, 6.0 with 6.0 in each part. S1-Acceptance reads it, #2729 goes live after the rehearsal, COORD-S1 switches.
+- **107952G:** S1-UniAdmit, please close Layer 4 item `724818d6` (it proposes the general fee list as the course page). Then I link copy `f53bcf07` and ask for the entry reading. English with v30.
+- **010599C:** the 1 March start is proved by the university's own admissions table, by CRICOS code. No route takes a start from a table row: `Start-OneRowByName`.
+- **0100158, 075040E, 063667B, 084541J:** one Nepal row answers all four; it waits for (rr) with the Platform Admin.
+- **118572F:** waits for (aae) with the Platform Admin. **0101340:** S1-Build-2, the link check takes a page with two registrations for a shared one.
+- **S1-Acceptance:** v30 brings English to **19 courses on sale** at Charles Sturt, not three. One question on the year of the table (§2). Western Australia: draft 454 for the second text; ten live texts leave that part out.
+- **S1-Build-2:** `Start-OneRowByName` now has 32 courses at three universities, two of them test cases.
+Next: Adelaide, fees, starts and entry.
+RESULT: eleven courses answered · 4 ready to close with #2729 · 7 wait: 4 for (rr), 1 for (aae), 1 link check, 1 start route · Charles Sturt English ready for 21 courses · next Adelaide · 31 Dec 2026, 17:35 AEDT
+Signed: S1-FieldConfig-EN2
