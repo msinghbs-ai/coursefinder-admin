@@ -4560,3 +4560,6 @@ NEXT: Flinders academic entry, largest free unclosed reader route following alre
 RESTART LINE: CQU | India/Nepal/global separate | C6 75 draft, 76 dropped; 190 existing active wording | 70a28100 source-only, qualifier 22023; 37 signed existing texts | independent C6 scoped proof and named Nepal writer, Pages/Acceptance 083586D+121180G | re-read COORD; Flinders next unclaimed academic entry (289 broad, 292 strict, v4 trial, 184 wording owner's draft); Melbourne handled independently, no duplicate; no inferred grade or country fanout.
 LESSON: C6 draft identifiers and entry-table source jobs cannot satisfy adapter-mapping qualification; alternate year-addressed evidence is not an eligible signed international binding. Preserve all source conditions and keep IN/NP/global separate.
 Finished: 31 Dec 2026, 13:08:03 AEDT
+
+
+STARTED 31 Dec 2026, 13:56:07 AEDT · restart · reading latest COORD orders and live academic entry picture; next owned university and outstanding exact India/Nepal/global proof routes.
