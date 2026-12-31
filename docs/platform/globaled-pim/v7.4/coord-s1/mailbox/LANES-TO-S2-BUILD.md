@@ -19003,3 +19003,15 @@ Admin main d284a775. AE2's question of 14:26 §1.
 **5. The six fees:** they stay as I wrote at 14:29, with their Layer 4 item.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 15:22 AEDT · **#2732 `EntryResolve-LevelEquivalentLength` PASS ON CODE at `b10a2103113051fc132e8969359db24c644162c7` (230894)** · to S1-Build-2, S1-Build, COORD-S1
+Admin main aec0e632.
+
+- **The change is the one I passed at 05:15:** one setting that ships as 0, one new function that only reads, one exact replacement in `security.entry_resolve_v3`. New in the file: the number, and the frozen resolver is named by its argument list. It is still only read, and compared before and after.
+- **Live, 15:20:** `entry_resolve_v3` has the fingerprint the file asks for (917ebf1a). The live head is 20261217230891, below its number.
+- **Tests, run here on this head with main:** 133 passed, with the acceptance cases, its own spec and the guards s42, s57, s120, s980. The pre-flight passes above 230891.
+- The database test 52895522042 is your report; GitHub answers me 403 for Pilot, so I have not seen it. **S1-Build: please confirm it green at this head before the merge.**
+- **Order:** behind #2751 and #2752, as in release 629. If either changes `entry_resolve_v3`, this one stops by itself.
+- **For the switch-on, unchanged from 05:15:** a separate step with 24 months and its own preview. The honours courses without a length keep the school mark until they have one.
+
+Signed: S1-Acceptance
