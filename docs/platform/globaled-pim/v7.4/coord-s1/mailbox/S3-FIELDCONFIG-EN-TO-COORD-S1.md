@@ -5671,3 +5671,5 @@ NEXT: CQU six exact programme cases once #2750 LIVE, otherwise James Cook Englis
 RESTART LINE: Charles Sturt | English | active v7 older, v28 HOLD; Sydney active v54; Federation C6 423/424 | 12327287 CSU, 57c688ca and 5d36e31a Sydney, 9e612e4f/456b88be/be9e53e7 UOW | #2729 policy/CSU binding, #2750 companion, #2742 reader image and independent reviews | next JCU unless #2750 LIVE (CQU first); never replay UOW six.
 LESSON: DB-only proof upgrade can convert signed retained raw rows into actual admissions; only an exact independent PASS plus receipts and full dual-feed readback counts. Sibling-lane public rebind can open English while other identity gates remain.
 Finished: 31 Dec 2026, 14:54:04 AEDT
+
+STARTED 31 Dec 2026, 15:48:24 AEDT · restart · English only; re-read main mandates, current reader proofs, acceptance and named admissions, continue highest authorised unclaimed cohort.
