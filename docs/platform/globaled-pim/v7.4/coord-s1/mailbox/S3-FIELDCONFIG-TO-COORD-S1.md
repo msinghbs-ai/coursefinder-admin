@@ -7555,3 +7555,13 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 12:27:43 AEDT · restart · verify Sydney intake qualification and the next eligible field
 
 QUALIFIED · 31 Dec 2026, 12:29:11 AEDT · R622 §2 Sydney intakes · draft v55 qualified as v56, receipt 1052, job 9abfe205-889c-4627-bccf-0cea8fc1b313, 21/21 on confirmed 7f3a3edb9bc5. COORD-S1 live seat switches only intakes; v49 active at readback. The six R618 August dates remain absent on both feeds, February stays, and 083645J keeps both dates under Layer 4 item 932.
+
+### 31 Dec 2026, 12:30:22 AEDT · RESULT · R622 Sydney intake v56 qualified
+
+- Qualification **1052** saved v56 for intakes only, 21/21 on confirmed `7f3a3edb9bc5` using `9abfe205`. The immediate QUALIFIED line is above. COORD-S1 owns the switch; v49 was still active at readback. R618 six August dates absent and all six February dates visible in both feeds. 083645J still shows both under item 932.
+- Additional approved withdrawals by S1-UniAdmit are verified in both feeds: six Sydney rows across five courses and one Swinburne row 159c5d54 for 092696A. Coverage now 310/639 Sydney and 159/395 Swinburne dated. Both AU53 audits ran, 33 reader exceptions and 53 university coverage rows. No new admission or capture.
+- Records `4bc605fabeabb024ec45faa3e4768dc998e07a10` and lesson `6906b50c0d14dd487744c8711896ecf84a9c524b`. Four register notes verified (Sydney L1249, Swinburne L890, AU53 I6/I9).
+
+RESTART LINE: The University of Sydney | intakes R618, with Swinburne Layer 4 and UNSW fees still open | v56 qualified receipt 1052; v49 active | 9abfe205-889c-4627-bccf-0cea8fc1b313 21/21 | COORD-S1 intake-only switch and human decision 083645J | verify v56 on and February/August on both feeds; continue Swinburne dispositions and UNSW c20963b4
+
+Signed: S3-FieldConfig
