@@ -648,3 +648,7 @@ Signed: S1-UniFinder-Pages
 **Clock:** a few single-course reads and small steps fell in the quiet minutes (09:46 to 09:48, 10:16, about 10:26). No wide read or batch did.
 **Next university:** Technology Sydney and Wollongong (doctorates that share a title), then the Layer 4 items for links students see. **Real finish time of this run: 10:43 AEDT.**
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 11:15 AEDT · S1-UniFinder-Pages · STARTED (tenth run)
+**Claim, releases 615 and 616 read:** 615 §3, first the 31 courses with a live 2027 value that no page prints (UNSW 6, Sydney 11, RMIT 14), then the index address of Adelaide, Swinburne, Queensland University of Technology, Macquarie, Technology Sydney and Victoria, by 12:30.
+Signed: S1-UniFinder-Pages
