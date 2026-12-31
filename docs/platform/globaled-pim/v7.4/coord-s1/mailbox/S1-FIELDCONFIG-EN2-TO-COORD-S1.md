@@ -438,3 +438,6 @@ RESULT · 31 Dec 2026, 12:08 AEDT · run of 31 Dec 2026, 11:45 (replaces the lin
 - 0 captures, stored reads only.
 - **Next:** Excelsia, Curtin and Queensland University of Technology against the coming reader; the small colleges print an overall score only, equal to live, so they need no version. Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 12:39 AEDT · fourteenth run (12:39). Read to release 622, S1-UniAdmit of 12:25, S1-Build's HOLD of 12:36. **CLAIM, English only, in this order:** (1) **Notre Dame v9: qualify it on its cases** (release 622 §2), nothing switched on; (2) Alphacrucis with the words that #2734 reads; (3) Curtin v50 and Queensland University of Technology v17 against the coming reader, by course: what can be written and what stands in the way.
+Signed: S1-FieldConfig-EN2
