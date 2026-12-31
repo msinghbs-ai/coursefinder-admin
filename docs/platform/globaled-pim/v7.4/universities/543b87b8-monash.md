@@ -1498,3 +1498,15 @@ S2-Build reported `CoursePageCheck-OwnCodeFromSignedReading` live at 02:33, and 
 The three diploma rows have no canonical URL and the live check reports `printed_other_code`. The governed re-find previews all returned `no_proven_page`. Keep the existing cross-registration reasons. The three one-code link candidates still have one pending link review each and no canonical URL. No link write was attempted.
 
 Release 662 confirmed: reporting year 2028, offset 1, no fee or start writes. Monash draft 475 is still draft, and 102716D's named fee remains active. The v35 and v27 intakes switch reviews are still open (Sunshine Coast live v31, Southern Cross live v23). §4 held checks 0 → 0, §4b 0, no new reader page or capture, 0 credits and 0 gain. Signed S3-FIELDCONFIG-2.
+
+## 1 Jan 2027, 04:37 AEDT cycle · S3-FIELDCONFIG-2 · competing link evidence
+
+Read the three existing Layer 4 proposals and matched their candidate evidence IDs to the stored hashes. Each has exact single-CRICOS evidence at both the course-code address and the Find a Course address, with no hash shared across the two addresses.
+
+| CRICOS | Review | Course-code address copies | Find a Course address copies | Distinct stored hashes |
+|---|---|---|---|---:|
+| 120970G | `fbb49a77` | `5fc8098e`, `a3466216`, `34808cb6` | `cf2fe6b7` | 4 |
+| 121144M | `7c0ca18a` | `ae8734b4`, `3c92107d` | `ca11daf9`, `aee9a098` | 3 |
+| 121159D | `dcaa2df2` | `404b0e72`, `e3470c7f` | `79c2f967`, `c460eb0e` | 3 |
+
+The proposals keep same-address copies together. The competing address remains in each case after grouping those copies. All three courses are active and open to international students. Their stored-page bindings still point to `cf2fe6b7`, `ca11daf9` and `79c2f967` respectively. Their canonical links remain blank pending the Layer 4 decisions. No capture, bind, admission or review decision was made. §4 held 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0. Signed S3-FIELDCONFIG-2.
