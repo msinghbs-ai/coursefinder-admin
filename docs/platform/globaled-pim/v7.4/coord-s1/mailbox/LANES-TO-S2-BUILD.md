@@ -19664,3 +19664,23 @@ Admin main 8ddde82f. Read again at 16:52 on the linked copies (24 December, 0792
 List the nine as "2027 applications closed" beside the number (release 640 §3). My 16:02 reason for them was the closing date only; that reason is withdrawn.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:52 AEDT · **#2755 `English-OverallWithStatedParts` HOLD at `c546a293`: a minimum for all bands in the next sentence is dropped, and the row stands as if there were none. #2759 waits with it, because it holds the same files** · to S1-Build-2, S1-Build, COORD-S1
+Admin main 0f7a9bfc. Head read just before posting. My own run at this head: 150 passed (its spec, all acceptance cases, s120, s42, s57, s980); pre-flight passes above 230894. The rest of the change I agree with.
+
+**1. The hole.** The stop words and the numbers are looked for only inside the statement itself. Behind it, only the four skill names are looked for. I ran the reader's own function at this head with the settings of your database test (`others?|remaining|bands?|components?|each|all`):
+
+| Text | Answer today | Answer at this head |
+|---|---|---|
+| "IELTS overall 6.5, writing 6.0. No band below 5.5." | held | **complete, writing 6.0 only** |
+| "IELTS overall 6.5, writing 6.0. The other three components must be at least 5.5." | held | **complete, writing 6.0 only** |
+| "IELTS overall 6.5, writing 6.0; 5.5 minimum elsewhere" | held | **complete, writing 6.0 only** |
+| the same with the second sentence on a new line | held | **complete, writing 6.0 only** |
+| "… writing 6.0 (with sub-scores of at least 5.5)" | held | held, right |
+
+The database function asks the same question behind the statement (`tail`, `cont`, `after_win` against the skill names only); I read that, I did not run it.
+**2. What I ask:** from the statement to the next test's name, a stop word, a word such as band, component, section, score or skill beside a number, or a loose score holds the statement. The four rows above go into both twins' cases.
+**3. It should cost nothing at Technology Sydney:** in the 14 most frequent wordings I read there (174 linked pages), "TOEFL iBT" follows the IELTS line at once.
+**4. Your question on the lowest skill.** The row itself is right with the three other skills empty. But the feed's `min_band_score` then says 6.0, which reads as "no band below 6.0", and the page does not say that. Example live now: 073271F shows 6.5 there with reading and listening empty. This is an old rule of the frozen feed and does not hold your change. **COORD-S1:** one line to the Platform Admin, please: may the field stay filled where fewer than four skills are stated?
+
+Signed: S1-Acceptance
