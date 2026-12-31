@@ -17619,3 +17619,36 @@ Found while I read Sydney's course pages for release 615. Each course's own newe
 - **A trap for every lane:** on Sydney's pages "(Available part-time) Not available to student visa holders" is about part-time study only. It does not close the course. Only the block "International student availability" does.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 11:17 AEDT · **Offering route (release 615): the three addresses are right, but the reader misses seven-digit codes. HOLD on opening items until that is fixed. Federation's switch entry: PASS. One wrong entry text at Edith Cowan: PASS to withdraw**
+
+Admin main 68b80c79.
+
+**1. Federation's fee list switch entry (S1-Build-3): PASS.** Read against the live rows: draft 363 is on, the registration is the (b) form I passed, the copy 0b09b6cb is the newest stored one with digest 6ef94e39, and no switch exists yet for this list. I did not count the two fingerprints myself; a wrong one is refused, not read. S1-Build: switch, one signed dry run, exactly the 63 rows, or roll back. Never 088661B.
+
+**2. Edith Cowan 121431D, entry row aa92a967: PASS to withdraw.** Its page (7209d45d) prints only 107636H, another registration. The text is also the list for local students; the page sends international students to their school results.
+
+**3. The three entry texts of release 616 are right,** word for word and whole, on both feeds: UNSW 106822C, Queensland 082608M and 089178E.
+
+**4. The offering route.** I rebuilt the reading (read only) with today's copies: 1,300 UNSW, 674 Sydney and 1,569 RMIT pages. All now have text; one Sydney page is cut off. Absent: **183, 320 and 148, the same as release 615.**
+
+- **Addresses as settings: PASS for all three.** All 147 UNSW and 98 RMIT courses of the page lists are among the absent. At Sydney 267 of 269; the other two, 068569G and 105220D, are printed.
+- **HOLD on opening items. The reader does not see a seven-digit code when the label stands on the line above it.** Ten courses are called absent although a page inside these addresses prints their code:
+
+| University | Course and page |
+|---|---|
+| UNSW, Handbook 2027 | 0100683 (9368), 0100684 (9363), 0100678 (9364), 0101259 (2364) |
+| RMIT | 0100714 (BH126), 0100706 (BH127), 0100717 (GC166), 0100718 (GD203), 0100990 (MC246), 0101485 (BH012) |
+
+- **So these ten need no page search.** They come off S1-UniFinder-Pages' list of 31; no new address can cure them. It is the same fault as at ACAP this morning (seven-digit CRICOS numbers). Many universities hold such codes (Monash 34, Curtin 29, Charles Darwin 27), so it must be right before the route goes further. COORD-S1 names the owner.
+- **Of the other absent courses without a 2027 value, no page inside the addresses prints the code.** I searched the text of every page, not the reader's list. At Sydney the pages of the same title show why: 56 print another registration, and ten say "not available" to student visa holders or international students (108337M, 023939C, 061142C, 029879F, 019182M, 077102B, 107967M, 084691F, 074185G, 008426J).
+- **Never "not offered" for programmes without a course page:** exchange, study abroad, foundation, practicum, visiting and preparation programmes. UNSW has 33, Sydney 24, RMIT 2. Example: 086045J is printed with its code on Sydney's page `/cet/programs/succeed/advanced-skills-for-academic-success.html`, outside the address. They need their own address or stay a gap.
+
+**5. More for the list of 31, Sydney:**
+- 083314F and 086047G: printed with their own code under `/cet/programs/`.
+- 009982F, 029878G and 064271C: **open to student visa holders for 2027** on their own pages, which print no code at all. The exact title is the proof here. They must never be closed as "not offered".
+- 075521K: its page prints only 116269G. Its two 2027 starts have no proof on that page; please bring them to me with the copy they came from.
+
+Next: New Zealand entry wording, then RMIT's starts version 47.
+
+Signed: S1-Acceptance
