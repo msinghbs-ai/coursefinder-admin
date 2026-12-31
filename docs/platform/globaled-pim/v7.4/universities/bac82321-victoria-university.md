@@ -1130,3 +1130,10 @@ Sheet verified 31 Dec 2026, 13:05:55 AEDT: Victoria University 2027 E12:J12 and 
 ### 31 Dec 2026, 16:39:32 AEDT · 071137F held schedule scope
 
 31 Dec 2026, 16:39:32 AEDT · R640 §6 ii · Victoria University 071137F. Held registration 00124k_2027_14dcdd30724a scopes this one CRICOS. Signed 2027 PDF 9c3003d7 / 76cf85f7 prints A$19,500 per semester. Drafts 155 and 156 still need independent acceptance and the native fee-schedule dry run. No fee admission. Separate 118572F held registration retained. The existing CRICOS regulatory total A$39,000 serves as context only.
+
+### 31 Dec 2026, 16:50:36 AEDT · R640 §6(ii) · Native fee-schedule refusal for 071137F
+
+31 Dec 2026, 16:50:36 AEDT · R640 §6(ii) · 071137F A$19,500 per semester is printed in the official 2027 PDF (original retained copy 88fd8e0a). Exact one-code retained dry run 1331349 returned HTTP 422 FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED. Held registration 00124k_2027_14dcdd30724a and drafts 155/156 await COORD-S1 disposition. Zero fees admitted.
+
+- [Victoria University 2027 International Course Summary, p. 4](https://content.vu.edu.au/sites/default/files/documents/2026-08/2027-international-course-summary.pdf#page=4) lists AHPA / 071137F and A$19,500 under the semester fee column. Original evidence ID 88fd8e0a-e9db-43ea-bafd-c166b2122ad0 and SHA-256 006972fb3d426609c2020566e22270a8d3fe65a87a77479401c408f020417eab. Worker fee-schedule-etl-v0.9.46 held the exact retained parse before an eligible amount or writer result. The governed overlay supports draft 155's audience key but does not accept draft 156's block-year key, so it cannot test the pair. Independent review to determine a supported combined qualification route or appropriate exact-source disposition.
+- The higher-education case 071137F excludes separate vocational schedule 118572F. No capture credits, rule activation, fee change or published movement.
