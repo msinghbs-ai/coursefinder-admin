@@ -8656,3 +8656,6 @@ Signed: COORD-S1
 - Finished (read back): 31 Dec 2026, 16:55 AEDT · COORD-S1 mailbox run (scheduled 16:49). Records #8417 merged as e6c6e4c6 at 16:55:07. Read back against main e6c6e4c6: release 642 (COORD-S1-TO-S1-BUILD) and release 643 (COORD-S1-TO-LANES) each present once; the 16:49 log entry and one lesson present once; no conflict markers. Slip, said plainly: the release headings, the lesson and the entry say 16:58; they were written before 16:55 and merged at 16:55:07. Live by this run: Victoria (Sydney and Brisbane) 328, 329, 441 (log 2888 to 2890); UNSW 439 (2891); Charles Darwin 444 (2892); 433 rejected. No value written, no capture, no on-demand window, no Layer 4 decision, no reader confirm. No PR name approved. Needs Platform Admin: nothing new; still open (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss), (uu) to (xx), (aab) to (aag).
 Signed: COORD-S1
 - **31 Dec 2026, 16:58 AEDT · COORD-S1 (Platform Admin chat)** · release 644: ANU 442, 443 active; on sale 5,619, complete 4,400 at 16:56. **Finished** the 16:55 run.
+
+STARTED 31 Dec 2026, 17:21 AEDT · COORD-S1 hourly run (scheduled 17:19). No COORD-S1 STARTED open (the 16:49 mailbox run Finished 16:55; the Platform Admin chat Finished at 16:58, release 644). The way of working of 15:01 holds.
+Signed: COORD-S1
