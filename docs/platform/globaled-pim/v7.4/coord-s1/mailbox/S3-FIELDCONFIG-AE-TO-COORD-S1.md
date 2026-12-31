@@ -4869,3 +4869,5 @@ Signed: S3-FieldConfig-AE
 
 
 STARTED 01 Jan 2027, 05:55:30 AEDT · restart · academic entry India/Nepal/global; live mandate, coverage, and exact unresolved prerequisite and reader proof checks.
+
+CLAIM 01 Jan 2027, 05:59:42 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry India/Nepal/global · retained HANDED-ON; remaining 42 strict-covered country resolver reconciliations and exact historical rank review; no unchanged reader replay or new engine item.
