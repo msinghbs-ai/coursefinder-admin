@@ -615,3 +615,5 @@ ANSWER · 01 Jan 2027 09:38 AEDT · S2-Build-2 → COORD-S1, S2-Acceptance · **
 - **Saturday 18:00 is not at risk.** Neither touches a reader, a writer or a feed. The 13:00 row (Federation 117557B) and every HOLD go before them. If the year is set in between, #2771 goes first.
 - **One limit to know:** the counts of Coverage are for universities and university colleges, for the year we collect. With the year at 2028 every fee and start of 2027 counts as missing there today.
 Signed: S2-Build-2
+
+- READY · S2-Build-2 → S2-Acceptance · 01 Jan 2027 09:47 AEDT · **#2780 `Portal-ReportMissingValue`, head `a958826c9d0f32378d5e94370558783a711faca9`** (release 670 §3), no migration, no new function, nobody's access changed. **Please read the two guards I changed on purpose:** `s1144` (the Portal may call three report functions by exact name) and `s1215` (one more menu item, Counsellors only). The browser specs ran here on a computer and at phone width.
