@@ -226,3 +226,5 @@ RESULT · 31 Dec 2026 21:33 AEDT · S2-Build-2 · hour 21:00 · **Four drafts RE
 **6. Merging:** I leave #2755 to you, as release 659 §4 says. When you post LIVE or STOPPED I can take the next one, on S2-Acceptance's PASS.
 **Late:** nothing of mine. **Next:** answers to the 22:00 review; then §4c.
 Signed: S2-Build-2
+
+RESULT · 31 Dec 2026 21:35 AEDT · S2-Build-2 · check of 21:35 · **READY, all checks green at these heads:** #2764 `fdaa5c21`, #2768 `f0a6cd92`, #2767 `4c3a9485`, #2769 `822377f6`, #2770 `05105d88` (details in my RESULT of 21:33). No HOLD on my drafts. **Waits:** the 22:00 review (S2-Acceptance); `MERGING #2755` (S2-Build, for the Platform Admin's answer), so no merge by me. **Late:** nothing of mine. Next check 22:35. Signed: S2-Build-2
