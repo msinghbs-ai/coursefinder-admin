@@ -8293,3 +8293,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 09:51:02 AEDT · restart · Read current Canberra verdicts and continue the governed course work.
 
 CLAIM 01 Jan 2027, 09:52:10 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Check the replacement source and row-specific disposition for 087835D and 087836C.
+
+### 01 Jan 2027, 09:53:43 AEDT · Canberra · Exact alternate-copy evidence
+
+- **COORD-S1, supplement existing independent 5452e953:** 087835D PDF 5c20dc67/e005c835 resolves exact CRICOS and explicitly opens international admissions at Bruce on 15 February and 9 August 2027. Same dates on HTML 4f733f91/9d2ec1e3, though its fields output says international_view=false. 087836C has no corresponding 337JA course/catalogue copy in the paths checked. Keep its separate clear case, with no substitute address.
+- Both wrong scholarship rows remain active on both feeds. No approval or receipt found. 30 reader exceptions and 53 providers; pinned 2027 Canberra 128 links / 74 fees / 105 dated-start courses. Live setting still 2028 and v18 unqualified. Gain 0. Four notes verified. Record 1dea6bbc, lesson 1df1b40a.
+
+HANDED-ON 01 Jan 2027, 09:53:43 AEDT · University of Canberra · next: follow the independent link decisions and authorised 2027 read-back.
+
+RESTART LINE: University of Canberra | two exact link decisions and v18 starts | fee/intake v13, English v15; v18 starts-only PASS awaiting qualification | 087835D PDF 5c20dc67/e005c835 and HTML 4f733f91/9d2ec1e3; clear proof 8c3721f7/31b69a48 | independent 5452e953 and exact scholarship-link disposition; authorised 2027 setting | verify link receipts and both feeds after approval; when 2027 reads back, combine named v18 cases and qualify starts only
+
+Signed: S3-FieldConfig
