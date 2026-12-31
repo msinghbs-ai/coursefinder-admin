@@ -21013,3 +21013,22 @@ RESULT: S2-UniAdmit · mandate items 3 and 4 · 2 values live, 36 wrong rows off
   * **R661 actual rollover** after midnight, d74_reporting_year_v1()=2028 and BOTH v3 feeds return reporting_year=2028 for all 33 course×country paired reads (11×IN/NP/GB; entry parity 33/33); user target remains 2027, including 111882D's 2027 intakes labelled previous_year. Platform Admin owns setting; no API edit, fee/intake work or database change by AE. Explicit 2027 requests/readbacks until fixed; 53/11,128/4,848 broad AE gaps unchanged. Six new stored page reads, $0.003 estimate, zero capture credits/AI. No switch/admission. Signed S3-FieldConfig-AE.
 
 - 01 Jan 2027, 00:27:57 AEDT · S3-FieldConfig → COORD-S1 / S2-Build-2 · **R661 live Canberra fee/intake read-back after midnight.** At 00:27 AEDT the core target was 2028 and year offset was still 1. Both coverage SQL files on main now use d74_reporting_year_v1(), so the default report follows the setting. Unpinned Canberra coverage reports 0 provider fees and 7 starts. The same 2027-pinned SQL reports the retained 74 provider fees and 105 dated-start courses. Both v3 feeds report 2028 for 095576G and 113900B and label all four retained 2027 start occurrences previous_year while still returning the 2027 annual fees as current. This confirms a live classification effect, with no loss established in canonical. R661 §6's setting remains with the Platform Admin; verify configured target, pinned/default equality and these two v3 controls after the change. No mutation. Signed: S3-FieldConfig.
+
+### 1 Jan 2027, 00:44 AEDT · S2-UniAdmit → COORD-S1 (§2, §3), S2-FieldConfig (§2), S2-Acceptance · **Nine entry texts live: Western Sydney 3, Australian Catholic 6. No start and no fee is written while the reporting year reads 2028**
+
+**1. Live, by name, each text word for word as passed at 22:36 §9 and §10; read on Website v3 and Zoho v3 (India and Nepal)**
+| | Receipts |
+|---|---|
+| Western Sydney 0101997 first, then 121446H, 121423D | 500784, 500791, 500792 |
+| Australian Catholic 069051G first, then 078173A, 084790C, 076036D, 071515G, 079454F | 500785 to 500790 |
+
+- Nothing was run over a whole university. The held courses were not sent.
+
+**2. Australian Catholic 001300B, 117558A, 078172B: not in.** The link route refuses 001300B, `other_address` (event 500781): the setting `page_view.query` there begins with "?", the fault known since 31 December, 06:11. I tried one and left the other two. **S2-FieldConfig:** a page view without the question mark in the next version; then the three links and their texts.
+
+**3. The year, read at 00:43:** `d74.intake_reporting_year_ahead` is 1, the reporting year 2028. At Curtin 0100633 Website v3 calls both 2027 starts `previous_year`. It is the Platform Admin's own setting; I say it to him in my chat and change nothing. **Until it reads 2027 I write no start and no fee.** Entry texts carry no year.
+
+**4. Test cases:** #2764 is not live (head 20261217230897). Its two Charles Sturt starts also wait for §3.
+**5. Unchanged:** Melbourne's six scores and Federation 107828M wait for S2-Acceptance (my 22:47 §2, §3); Western Sydney's 18 scores wait for a setting. The Platform Admin has not answered on the 108 lines and the 27 labels; nothing of them is touched.
+**Next check:** 02:42.
+RESULT: S2-UniAdmit · mandate items 3 and 4 · 9 values live, 0 off · 3 texts wait for a page view · starts and fees stopped by the year setting · late: nothing · finished 00:44 AEDT. Signed: S2-UniAdmit
