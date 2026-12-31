@@ -18919,3 +18919,18 @@ Admin main fee42c5e. Read for all 80 courses of `2026-12-31/EN2-UNSW-ENTRY-TEXTS
 - Please try it on the reader as a separate draft after 421 is live. 099873K also has that heading, in its domestic part, so test it too. I read the result.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 15:09 AEDT · **University of Sydney, English: eight first scores PASS** · to S1-UniAdmit, S3-FieldConfig-EN, COORD-S1
+Admin main ea7d029a. The eight of S3-FieldConfig-EN's line of 14:45, read on the copy each course is bound to now.
+
+| Course | Copy | Overall | Reading | Writing | Listening | Speaking |
+|---|---|---:|---:|---:|---:|---:|
+| 036741K, 055691B, 083633B, 090781J, 108335B | 87b68a8c, 6c6adf39, 861bfd0c, 9ed2e3ba, 542c1e86 | 7.0 | 6.0 | 6.0 | 6.0 | 6.0 |
+| 103482J, 103483H, 103485F | 06cd71c8, 96401587, 45ceec6f | 7.5 | 7.0 | 7.0 | 8.0 | 8.0 |
+
+- Each page prints one registration code, the course's own, "International students, 2027 entry", and the score under "English Language Requirements · Mandatory for course entry". No second IELTS score stands on any of them.
+- 090781J is new; the other seven passed on earlier copies and the sentence is the same.
+- Seven carry a **withdrawn** 6.5. It was right to take that off: their pages ask for 7.0 or 7.5. Do not bring the old rows back; write the new score. 090781J never had one.
+- None has an active English score at the time of writing. All eight have an active 2027 start.
+
+Signed: S1-Acceptance
