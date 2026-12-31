@@ -4794,3 +4794,5 @@ RESTART LINE: Flinders | academic_entry IN/NP/global | no new draft; aer rules r
 LESSON: A current-build exact code and 2027 fee/start are not academic-entry proof. Keep unpublished readiness diagnostic distinct from live sale; preserve course-level condition groups, offering year, sibling identity and India/Nepal/global isolation.
 Finished: 01 Jan 2027, 01:06:33 AEDT
 Signed: S3-FieldConfig-AE
+
+STARTED 01 Jan 2027, 01:53:14 AEDT · restart · fresh academic entry audits, independent gates and next eligible retained university (India/Nepal/global).
