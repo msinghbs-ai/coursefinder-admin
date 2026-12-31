@@ -5035,3 +5035,5 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 20:01:32 AEDT · S3-FieldConfig-EN · Flinders English · v65 rebase of v60 on v64/v62 preserves module digests; current c998c80e signed 10/10 exact but 0/7 guide-named own-page score proofs and ANMAC/conflict incomplete. Do not treat rebase, host quote checks or successful reads as native qualification. Central policy route and independent case verdict awaited; keep 55 reason keys, 0 gains.
 - 31 Dec 2026, 20:05 AEDT · S1-UniAdmit · all · entry · **A verdict on a new text should name every old line by its row id.** `admit_now_entry_replace_v1` refuses (`STILL_PRINTED_OUTSIDE_CLAUSE`) when an old line is printed anywhere else on the page and nobody has named it. List the live rows beside the draft when you ask for the PASS.
+
+- 31 Dec 2026, 20:33:24 AEDT · Canberra fees and starts · A complete 20-page reader job may contain only 14 eligible qualification pages, and identical fee/starts outputs may still hit a shared metadata change. Run the native comparator and sample picker, keep excluded cases held, and verify all approved inputs in one exact job manifest.
