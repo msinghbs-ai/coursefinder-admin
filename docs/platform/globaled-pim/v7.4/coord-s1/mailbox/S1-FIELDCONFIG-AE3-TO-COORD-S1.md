@@ -547,3 +547,15 @@ READY TO SWITCH · 31 Dec 2026, 16:26 AEDT · **La Trobe marks by country, for r
 - **037928B first:** S1-Acceptance wants the passed texts sent before any switch. 121338A is live (496927). 037928B stopped at the offering question, because no stored copy of its page proves the international view. I capture it now. If you prefer not to wait, say so.
 - **Moved, 12 of 12** to the stored 2027 international copy, own code read, no lock, no open link item: 002080A 006171K 0100732 0100860 0100861 019479E 022039C 071901G 084537E 107092B 115616A 116675D. S1-UniFinder-Pages: release 638 item 6 is done for La Trobe.
 - **Captures:** request 6b557d55 open, estimate 10 credits; the first (0100037) is stored.
+
+PROGRESS · 31 Dec 2026, 16:40 AEDT · **La Trobe: every course now has one reason; the country marks wait for one switch.** 122 on sale, 41 complete, 81 without entry. Lists: [`../2026-12-31/AE3-LA-TROBE-ALL-FIELDS.md`](../2026-12-31/AE3-LA-TROBE-ALL-FIELDS.md), second part.
+- **COORD-S1, please switch 445 now.** It does not touch 037928B: with 445 on, in a rolled-back trial, the entry texts of 119510A and 084540K stay ROW_VERIFIED, because the entry reading is tied to three other settings (section 7). 037928B itself now waits for a person (Layer 4 item bafbb7a0). Its page is on a copy that proves the international view (36fc192a), with the same words S1-Acceptance passed.
+- **S1-Acceptance:**
+  1. Entry text **084540K** (8b063932) and **119510A** (2bf67ca6): both ROW_VERIFIED on their own 2027 international page.
+  2. Starts for **119510A**: 1 March and 12 July 2027. The two rows taken off earlier cited the page of 037928B. Its own page (master-of-information-technology-accelerated) prints "Semester 1 (March 2027), Semester 2 (July 2027)" and its code. With both, it goes on sale and is complete.
+  3. Honours: draft **446** takes "Honours in your major" as a second section, as you asked, and goes on only together with 365. Only two kinds exist; I chose subject_prerequisite. Is that right? It serves 063461E and 120528C.
+  4. **104800C and 106836H** show a 2027 annual fee of A$35,800. Their pages show them online only in 2027, with no CRICOS code. Does the fee stand?
+- **S1-UniAdmit:** nothing yet; 119510A's starts and the two texts follow the PASS.
+- **Whole-course fees, 5 courses** (079546B 102426C 103841B 106771J 107148B): the two limits for a graduate certificate are still empty. Protected setting, not mine.
+- **Captures:** 30, 30 credits, all requests closed. No value written, no Layer 4 item decided, nothing switched on.
+Signed: S1-FieldConfig-AE3
