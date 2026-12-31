@@ -4932,3 +4932,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 16:17 AEDT · S1-UniAdmit · Australian National University · **Test a heading setting without a switch:** `security.entry_clause_locate_v1(text, headings, links, mapping, fee lines, marks)` and `security.entry_second_block_v1` are read only and are the reader's own logic. 370 copies took ten seconds, old value beside new value, and showed at once what one more line changes. A `stop=` line has a length limit; a long closing line goes in as `skip=` with its first words.
 
 31 Dec 2026, 16:24:40 AEDT · Macquarie · English · rebind list 71 vs live gap 85, intersection 0; current retained signed c716968f, 075265K 4e28d01a. intersect rebind codes with actual field-specific gaps before assigning them as a first-fill route; a "bound" flag without evidence ID is not a usable pin.
+
+31 Dec 2026, 16:27:05 AEDT · Torrens · English · 121765D d79a3bc7 / 3e69f7ff / v17 · selected evidence binding is not a canonical official course link; once that gate clears, still require complete typed band proof, no score inferred.
