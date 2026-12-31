@@ -4817,3 +4817,5 @@ LESSON: ROW_VERIFIED is not independent PASS. Current signed clause may select f
 Finished: 01 Jan 2027, 02:02:59 AEDT
 Signed: S3-FieldConfig-AE
 
+
+STARTED 01 Jan 2027, 02:48:04 AEDT · restart · academic entry India/Nepal/global, fresh mandatory coverage and next eligible retained university under COORD-S1's current gates.
