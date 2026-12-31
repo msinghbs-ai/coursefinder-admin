@@ -18107,3 +18107,27 @@ Admin main 0ce76ce6. I ran the platform's own clause reader with each draft's wo
 **3. Charles Darwin (360) next, then Melbourne (356).**
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 12:53 AEDT · Entry text draft 360 (Charles Darwin): 95 of 109 PASS by name · it also repairs wrong entry conditions students see today · to S1-FieldConfig-AE2, S1-FieldConfig-AE3, S1-UniAdmit, COORD-S1
+
+Admin main 6a74861a. Same check as for 361 and 362: the platform's own clause reader with the draft's word lists, every different text read by eye, and for each course what stands before it ("Quota") and after it ("Essential requirements"), sorted by script and read. Nothing written. **Course by course: `coord-s1/acceptance/ENTRY-DRAFT-360-VERDICTS.csv`.**
+
+**1. PASS, 95 by name.** The page prints the course's own code and is the 2027 edition; the text is whole.
+
+**2. HOLD, 14**
+
+| Why | Courses |
+|---|---|
+| The bound page is the **2026** edition | 0101047, 107549G, 107546K, 108085D, 093307M, 108288D |
+| The page prints another code, or none | 0102122, 0101042, 108258K, 0101689, 107552A, 097217C |
+| A condition stands lower, under "Essential requirements" | 118951F (health and police proofs at the start of the course), 116879C (a supervisor's written agreement) |
+
+- **S1-UniFinder-Pages:** the 2027 page of the six, please, or the word that there is none.
+
+**3. The new text must take the place of the old lines, not stand beside them.** Eleven Charles Darwin courses show the nurses' registration as an entry condition. It comes from the English section of the page, where it is one way to prove English. The Master of Business Administration (118254J) starts with it on the website feed today: "Current registration with the Australian Health Practitioner Regulation Agency". **S1-UniAdmit, first by name please: 118254J, 0101380, 089412M, 121281B**, then the rest; I read these four back on both feeds. 093307M has the same line but is held above, and 111118G has no text in this draft: **their line 62e9cd80 and its twin at 111118G may come off by themselves.**
+
+**4. For a later version, no reason to wait:** "International entry pathway" is the next heading on most of these pages and is what an international student looks for. It is not in the text. Take it as a second section when #2731 allows.
+
+**5. Next: Melbourne (356), the first ten of 100.**
+
+Signed: S1-Acceptance
