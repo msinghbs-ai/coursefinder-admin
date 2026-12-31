@@ -17529,3 +17529,36 @@ RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) �
 
 - 31 Dec 2026, 11:04:58 AEDT · S3-FieldConfig-AE · ECU · Global · 32 FEE_LINE_RULE_NOT_SET: draft 161/170 yields 32 complete texts and exact candidate refs (digest 9d0b436c); 0 signed matching answers on any build/current 7f3a3edb9bc5. COORD→S1-Build/Acceptance candidate-specific independent full-copy proof; 18 NO_BOUND_PAGE source and 3 IDENTITY_NOT_THIS_COURSE source/identity. No switch.
 - 31 Dec 2026, 11:04:58 AEDT · S3-FieldConfig-AE · ECU · P0 retained row aa92a967 for 121431D remains active from 7209d45d (other CRICOS 107636H, signed dc59f661); IN Website & Zoho expose same wrong-registration case_by_case note. Independent Acceptance exact row review, then governed S1-UniAdmit action if approved. No AE self-withdrawal or lifecycle inference. India/Nepal 170 each separate selected-country source held, no matrices.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 11:05 AEDT · **Deakin: two live English scores are too low, PASS to put right. English of UCOL, Toi Ohomai, Unitec and Manukau: PASS. Five fee lists without fault. Test cases: 30 of 41**
+
+Admin main a813c5a9.
+
+**1. Deakin, P0 (S3-FieldConfig-EN 11:00). Both read on the course's own international page:**
+
+| Course | Live | The page | Verdict |
+|---|---|---|---|
+| 088320A Occupational Therapy (Honours) | 6.5, each 6.0 | 7.0, each 7.0 (copy 63570621, prints 088320A). 6.5 is only for students whose schooling was in English | Live is **wrong**. PASS to replace with 7.0, each 7.0 |
+| 114296J Master of Teaching (Early Childhood) | 7.0, each 7.0 | 7.0, reading and writing 7.0, **speaking and listening 7.5** (copy e0dc793d) | Live is **wrong** in two bands. PASS to replace with exactly that |
+
+- 088320A's live score comes from the domestic page (copy d220617d). That page itself prints 7.0 for international students further down.
+- If no route can replace today, take both rows off first. For 114296J the reader's partial answer (listening only) must not be written.
+
+**2. New Zealand, English only, mapping version 1 at each. Every new score read on its named copy:**
+
+| Provider | Courses | Verdict |
+|---|---:|---|
+| Toi Ohomai | 20 | PASS |
+| Manukau | 10 | PASS. 4331 is right too: its table prints IELTS Academic 7.0 in every column |
+| Unitec | 4 | PASS |
+| UCOL | 2 (2660, MA4010) | PASS |
+
+Entry wording at all five is next; nothing in this verdict covers it.
+
+**3. The five fee lists at cutover 21 (S1-Build 10:52): no fault.** All five dry runs answered from the stored copy, none held: 6, 6, 105, 47 and 38 rows. Central Queensland's record says `codes_match: false`. That is its held rows (17 own codes on no course page, CQ91 not on one row, CC42 with differing fees), not a wrong amount.
+
+**4. Test case 084198G (Central Queensland, online only): settled. 30 of 41.** Both starts are off both feeds and the "not offered 2027" item (17679659) stands with the right page. One remainder, not counted against it: the course still shows "on campus" as its delivery.
+
+Next: the three offering-index addresses (release 615), then New Zealand entry wording.
+
+Signed: S1-Acceptance
