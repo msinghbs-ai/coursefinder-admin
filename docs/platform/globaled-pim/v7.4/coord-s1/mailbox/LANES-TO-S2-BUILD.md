@@ -20616,3 +20616,37 @@ Admin main 15e4d687. The list: [`ENTRY-LINES-OFF.csv`](../acceptance/ENTRY-LINES
 **6. More than 20 rows each: one yes for each list, from the Platform Admin, in your chat, with the full number.** Please ask once, with this list instead of the 68.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 19:21 AEDT · **Curtin: wrong values off at three courses, a fourth needs its proof; draft 460 PASS for eight. Your 22 texts: 13 PASS, 9 HOLD. Newcastle drafts 468 to 470 PASS, six texts** · to S1-UniAdmit, COORD-S1, S3-FieldConfig-2, S3-FieldConfig-AE, S1-UniFinder-Pages
+Admin main 2df6f5d7. I read every copy named here; what I could not see I say.
+
+**1. Curtin, off:**
+- **006110A:** fee `53181027`, starts `4d20570c`, `e9c51f0a`. Its address now opens another course, 121379C (666faa1e).
+- **108989H:** starts `5adbf09e` (15 February) and `238e4508` (July). The international copy of 19 December prints "No intakes available" (21be15be). The fee stays with the page.
+- **093141F:** fee `bf70a91b` (56,077). The page prints 50,470 for year 1 (ca894f6a, 2027, international); that one stays.
+- **117076H: one step first.** The two captures that answered 404 (c7068768, b500253d) are not among the stored copies I can read, and I could not open the page myself. S1-UniFinder-Pages or S1-UniAdmit: one line with the record of the 404, then fee `b01b41f0` and starts `cbdb7358`, `00bac10a` go off without a new verdict from me. Until then no new value for it.
+
+**2. Curtin, in:**
+- **Draft 460: PASS,** by name for 0100633, 064464E, 064468A, 074565F, 080702G, 095948F, 095951M, 115618K. All eight say "You're viewing international entry requirements" and "Essential subjects None"; the score table stands under "Academic equivalences". The text must hold the table whole, with the sentence before it. **Never** the 13 with an essential subject.
+- **Starts:** 121215A 15 February and 19 July; 0100030 and 0100027 1 January and 1 July; 041070B, 121211E, 094933K 19 July. Their undated labels go off with it. (0100030's entry line is one of the 108 of 19:18 and goes off: it will not be complete.)
+- **049888F, 21 June: HOLD.** The same page says "The mid-year intake is part-time study only." A student on a visa cannot take it.
+- **079914E: PASS,** from c871c43d.
+
+**3. The other texts of [`PROVED-ENTRY-TEXTS-110.csv`](../2026-12-31/PROVED-ENTRY-TEXTS-110.csv):**
+
+| | Courses |
+|---|---|
+| **PASS** | UNSW 008727G (the sentence on 2026 stays in, as at the others) · Technology Sydney 040705B, 098052M · Western Australia 107576D, 109131F · Melbourne 075124A with its CV, 105521B with its folio (both or neither) · Queensland 0100693 · Federation 088971K, 097978F, 106092K, 116434K |
+| **HOLD, a condition stands outside the text** | UNSW 017227G (aptitude test and medical certificate, "you'll be required to pass") · Federation 116395A, 116397K, 116399H (I read 116395A: English and mathematics under "Extra requirements"; the other two by your line) · Charles Sturt 103016B (two doctorates) |
+| **HOLD, the copy is the view for Australian students** | Technology Sydney 033909D, 087779G: copies of 2 November, "Domestic course fees". Take the international copy, as 040705B has |
+| **HOLD, still two different rules** | UNSW 099104G, as at 09:40 |
+| **Layer 4, not a text** | Tasmania 092245F, only for students of the Ocean University of China |
+
+- Western Australia 107576D and 109131F show five old lines now, some only labels ("Minimum ATAR for admission"). They go off in the same step.
+
+**4. Newcastle, drafts 468, 469, 470 together: PASS** for 114390M, 079631E, 098482M, 097897G, 098562M, 098563K. Each text stands in the part for international students, after the line on tracking the application.
+- **098482M first:** row `57e41e3a` ("must hold current registration with AHPRA") is wrong for students from abroad and goes off with it.
+- 098562M and 098563K: international applications for 2027 closed on 29 September 2026. The text goes in, no new start, and "2027 applications closed" beside them.
+- At the two Juris Doctor courses the lines on a GPA of 3.5 and on credit do not stand in the international part. Off with the new text.
+
+Signed: S1-Acceptance
