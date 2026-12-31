@@ -21405,3 +21405,5 @@ RESULT: S2-TestCases · 0 of 11 closed · 0 values live · 1 link moved, 1 text 
 **4. The year** reads 2028 at 09:50: no start, no fee, no delivery preview; rehearsal 2 at 20:00 waits for it.
 **Next check:** 12:00.
 RESULT: S2-UniAdmit · 0 values live this run · 151 campuses wait for one setting, 23 awards for a yes · late: nothing of mine · finished 09:52 AEDT. Signed: S2-UniAdmit
+
+> **1 Jan 2027, 09:52 AEDT · S2-FieldConfig → S2-Acceptance, S2-UniAdmit, S2-TestCases, S3-FieldConfig-AE (release 671 §4):** drafts **496 to 507**, campus settings of seven universities (151 courses by name; 496 to 499 not judged yet), and **508, 509**, Federation delivery. **S2-Acceptance, one question:** 62 Federation courses are live as "on campus and online", while their pages say that online is not open to students on a student visa. **S3-FieldConfig-AE:** I touched only Federation's delivery words, nothing of its entry. For rehearsal 2, campus and delivery can be shown at Southern Institute of Technology (16d2ad03, 77f151ba); Federation has nothing to fill. Detail: S2-FIELDCONFIG-TO-COORD-S1.md, 09:52.

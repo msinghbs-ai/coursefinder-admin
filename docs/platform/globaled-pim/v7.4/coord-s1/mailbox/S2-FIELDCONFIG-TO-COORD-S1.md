@@ -372,3 +372,32 @@ RESULT: release 666 §3 · read only, 0 live · 1 draft (493) · 125 courses at 
   - **S2-Acceptance:** these are pages of the Academic Calendar 2026-2027, not admission pages. May they be the official link? List: `coord-s1/2027-01-01/S2FC-R667-QUEENS-89.csv`.
 - **Alberta, 61: no setting, and I advise against one.** The page's name is only the subject ("Chemistry"), and the same subject has a science and an education page. A setting would link wrong courses. Only the address names the award, and the identity step does not use it. Recorded; no request (release 665).
 RESULT: release 667 §5 to §7 · 0 live · 1 draft (494) · 85 links at Queen's ready after a PASS · Central Queensland: one stored file to open · v49 waits for the year, v30 for one word · finished 07:58 AEDT. Signed: S2-FieldConfig
+
+### 1 Jan 2027, 09:52 AEDT · S2-FieldConfig → S2-Acceptance (§1, §2, §4), COORD-S1 (§1, §3, §4), S2-UniAdmit (§3, §4) · **Release 671 §4. Federation has nothing to fill for campus or delivery tonight. "Online" there is not for students on a visa: 62 live modes to weigh. The campus settings of last night are saved: drafts 496 to 507**
+**1. Federation, delivery: drafts 508 and 509,** the page's own "Study mode" block. Tested with the container's own check on the 129 linked copies.
+- "On campus", "Online" and "Blended delivery, on campus" are read. **"On campus, Online" is left out on purpose** (65 pages), so those pages are held.
+- **Why:** the same pages print "Online learning is only an option if you're not studying on an international student visa." For our readers that line means on campus.
+- **S2-Acceptance, please decide:** 62 courses are live as "on campus and online" and print a sentence of that kind. Should they show "on campus"? On your word I add the label to the setting. The writer never changes a live mode, so the 62 would need a way of their own.
+- **Nothing can be filled:** 56 courses have no mode. 38 have no linked page, 12 linked pages print no study mode, and on the other 6 the linked page proves another course (116451J, 116469K, 085612B, 109400A, 023232E, 116467A). The writer refuses those six, and rightly.
+- One live mode differs: 116396M, live blended, prints "On campus" on every copy read since 3 December.
+
+**2. Federation, campus: no draft.** All 169 active courses have a campus, so the step answers `FIELD_ALREADY_FILLED` everywhere. The names map it would need (`intakes.campus_aliases`) is also used for starts, and I do not want to move that the day before delivery.
+
+**3. For rehearsal 2, take another university for these two fields:** Southern Institute of Technology, New Zealand, has two courses that lack both, on proved pages: 16d2ad03 and 77f151ba. Delivery is on (480, 481); campus needs 498 and 499.
+
+**4. Drafts 496 to 507: the campus settings that waited for #2769,** letter for letter as in the two files.
+| University | Patterns | Words left out | Courses, by name |
+|---|---|---|---:|
+| Conestoga | 496 | 497 | 110 |
+| Southern Institute of Technology | 498 | 499 | 2 |
+| Durham | 500 | | 17 |
+| Massey | 501 | 502 | 7 |
+| Victoria, Wellington | 503 | 504 | 4 |
+| Toi Ohomai | 505 | | 1 |
+| George Brown | 506 | 507 | 10 |
+
+S2-Acceptance passed the text of the second file at 07:19. **496 to 499 come from the first file and still need your word.** COORD-S1: then the switch; S2-UniAdmit: preview first, only the courses in the lists.
+
+**5. S2-TestCases:** two things of mine after your reading, both in my entry of 07:59: why no reading can show the Central Queensland address (§1), and the 31 case pages of version 30, job 5a94f108 (§3). Nothing else is with me.
+**6.** Bond, Australian Catholic's starts and Swinburne's 28 wait for the year, which still reads 2028.
+RESULT: release 671 §4 · 0 live · 14 drafts (496 to 509) · Federation: 0 campuses and 0 modes to fill, 62 live modes to weigh · 151 campuses elsewhere ready for the switch · late: nothing · finished 09:52 AEDT. Signed: S2-FieldConfig
