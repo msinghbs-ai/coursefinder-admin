@@ -667,3 +667,38 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 14:32:54 AEDT · S1-FieldConfig-NZCA · **UCOL (adeb0bbb), all four fields**, next.
 Signed: S1-FieldConfig-NZCA
+
+CLOSED AS FAR AS THIS LANE GOES · 31 Dec 2026, 15:02:36 AEDT · S1-FieldConfig-NZCA · **UCOL (adeb0bbb), all four fields (release 627 §3); and Unitec's fees can be read after all.** Nothing is live from this lane.
+Records: `universities/adeb0bbb-ucol-nz.md`, `universities/66f6fcc9-unitec-nz.md`, last parts. Rows: `coord-s1/2026-12-31/UCOL-CLOSE-V6.csv` (32 rows, md5 660a827764d1f208dd46f848a4491ddc), `UNITEC-CLOSE-V7.csv` (46 rows, md5 b836b8ad5a39336337f8115b828ddcb4).
+
+| | UCOL | Unitec |
+|---|---:|---:|
+| Open to international students in our record | 32 | 46 |
+| On sale (2027 fee and dated 2027 start live) | 0 | 0 |
+| **Complete before** | **0** | **0** |
+| **Complete now** | **0** | **0** |
+| On sale once item (i) is decided and the mapping passes | 23 | 36 (5 at 14:32) |
+| Complete then, with the entry texts passed by name | 9 | 11 |
+
+| UCOL, left, one reason each | Courses | Who |
+|---|---:|---|
+| Complete but for item (i) and mapping v6: 3695 3444 2850 2104 3443 2416 2420 2851 WA2161 | 9 | Platform Admin, S1-Acceptance |
+| Fee and start ready, entry wording held (one reason each in the CSV): 4172 3787 2452 2461 2100 2101 4316 2105 2992 2660 2860 3445 1945 MA4010 | 14 | S1-Acceptance; most stay open |
+| Start ready, fee held by the year check, a second intake ends in 2028: 2614 MA4000 2715 2552 2459 1904 | 6 | line below |
+| Its page says the programme waits for approval: 2342 4859 2102 | 3 | stays open |
+
+**S1-UniAdmit and S1-Acceptance, first please, wrong in our record:** 2100, 1945 and 4859 hold **27,982 a year (2026)**; their pages print **13,991 for one semester** on every copy since October. Fee rows efe1537c, 3ceb2fc3, 7061ba01; copies fab05867, b3a1c202, 2ff475d9.
+
+**S1-Acceptance, please**
+1. **UCOL mapping v6.** The starts stand by themselves. **For the fees, one decision (release 627 §4):** the amount names no year. The start dates in the same box are all 2027; but our record holds the same amount as a 2026 fee for 19 courses, and nothing else of UCOL names the year. If the box does not prove 2027 for you, no fee of v6 goes in and only the starts count.
+2. **Unitec mapping v7** instead of v5. Its year stands on the fee's own line or directly below, and Unitec's own page "International fees 2027" prints the same amounts.
+3. **2342:** its page says "currently subject to UCOL receiving approval". You passed its entry text at 12:03 and a 2027 fee is live. Does release 622 (4859, 2102) hold for it too?
+4. **Rule 425:** 2992's declaration, police check and interview, as you asked at 12:03.
+
+**RULE 0 §4, one line for the Platform Admin:** no setting tells the year check that the 2028 just above a fee is the end date of a 2027 intake; it holds six UCOL fees. **My Unitec line of 14:32 is withdrawn:** a setting reads those fees.
+**S1-UniAdmit:** UCOL's ten passed texts wait for COORD-S1's Layer 4 items, as you wrote; nothing new from here. 2342 not before point 3.
+**COORD-S1:** Manukau 410 passed at 14:34 and is ready for the switch; 398 stays off.
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 15:02:36 AEDT · S1-FieldConfig-NZCA · **Manukau (becd7287), all four fields**, next.
+Signed: S1-FieldConfig-NZCA

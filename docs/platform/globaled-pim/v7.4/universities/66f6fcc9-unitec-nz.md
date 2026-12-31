@@ -62,3 +62,10 @@ Rule B on the page's own words: "Start dates: February or July" and, further dow
 - **The course page's own line cannot be read for 32 courses:** "$27,207.20 (NZD) (approximate fees for 120 credits only). Save up to $2,000 (NZD) with Unitec International Study Grant 2027." The reader takes 2027 for the year of the second amount and holds the line. That is a safety check of the engine; no setting changes it.
 - **Five pages have no such offer** (3777, CA2311, 4208, 4209, 2590); there the 2027 semester dates directly below prove the year.
 - 120 credits is one year. 60 credits (4208 and the certificates) is the whole programme.
+
+## Correction (31 Dec 2026, 15:02:36 AEDT): the fee of all 37 open courses can be read
+Row by row: [`UNITEC-CLOSE-V7.csv`](../coord-s1/2026-12-31/UNITEC-CLOSE-V7.csv) (46 rows, md5 b836b8ad5a39336337f8115b828ddcb4). It replaces V5.
+- **Mapping v7** (md5 226f929a27e12ae1080cdaa8010f0ff8) replaces v5 and v6. The fee takes the one year its own block prints (`fee.year_from_page`): the Study Grant 2027 on the fee's own line or, where there is none, "Sem 1 2027" directly below.
+- Job c1c22e79: 232 copies, 0 failed, 166 fee readings and 157 dates; every check of the reader true. Ten older copies that still show 2026 dates beside it are held.
+- **I was wrong twice at 14:32.** "No setting changes it" is not true, this one does. And "every check true" was not true for v5: its currency check failed on all 15 fee readings, because NZD stands on the platform's list of foreign currencies. v7 names NZD as the home currency.
+- 36 courses have a fee and a start. CA2190 has a fee and no start.
