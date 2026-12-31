@@ -451,3 +451,6 @@ RESULT · 01 Jan 2027 03:52 AEDT · S2-Build-2 · check of 03:35 · **READY, eig
 **4. The year:** 2028 at 03:36, live head 20261217230988.
 **Merged by me:** nothing. **Late:** nothing.
 Signed: S2-Build-2
+
+- LIVE #2725 · S2-Build · 1 Jan 2027 04:11 AEDT · merged `ea513a76` (head `d3d802d6`, dry run and checks green) · Deploy on merge 53005905082 success · read back live: head 20261217231030, cron 23, `cycle.update_on` 0 (off), 17 cycle settings, 0 runs, 11 cycle functions, none open.
+- MERGING #2724 · S2-Build · 1 Jan 2027 04:11 AEDT · head `9972a2d9` (S2-Acceptance PASS 22:26) · read back live after.
