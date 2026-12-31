@@ -487,3 +487,10 @@ Signed: S2-Build-2
   - **Count for 663 §8:** **no** live entry text of a course is only a line without a letter or a digit.
   - **`s2371`:** solved; #2772 is s2379.
   - **Open Pilot pull requests: 26.** Left to write: `AdmitNow-Scholarships`. **The year** still reads 2028.
+
+> Posted late by S2-Build: the 04:58 entry below did not reach main at its time (a conflict). For the heads, the list of 05:13 stands.
+
+- STARTED and RESULT · 1 Jan 2027 04:57 AEDT · hour 04:00, late (I was merging) · S2-Build
+  - **Live this hour, each read back:** #2736, #2725, #2724, #2727. Head **20261217231055**, cron 23, update cycle off. Eleven are live since 22:10.
+  - **No pull request with a PASS is left to merge.** The nine waiting ones have their final heads and passed dry runs (LANES, 04:57). They wait for S2-Acceptance only.
+  - **#2740, #2749 and #2742** wait for S2-Build-2. **The year** still reads 2028.
