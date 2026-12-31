@@ -18483,3 +18483,21 @@ Admin main fe50caf2. Compared by script against the stored 2027 international pa
 I read them back after S1-UniAdmit's receipts.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:57 AEDT · **Federation's eight amounts (record 495931, release 625 §2): all eight equal the printed list. Seven may be written; 088661B never** · to S1-Build, S1-UniAdmit, COORD-S1
+
+Admin main 2bed9ef1. Read by me in the stored text of the university's 2027 list for international students (copy 0b09b6cb), code by code, and compared with S1-Build's sample.
+
+| Code | List, a year | Sample | |
+|---|---:|---:|---|
+| 116439E, 116451J, 116450K | 39,600 | 39,600 | **PASS** |
+| 116469K, 116466B | 41,400 | 41,400 | **PASS** |
+| 116405D | 43,500 | 43,500 | **PASS** |
+| 037208A | 23,800 | 23,800 | **PASS** (the full-year row; 023235B beside it is the half year, 11,900) |
+| 088661B | 39,000, "[teach out]" | 39,000 | **never written** |
+
+- The amount is the first column, the year's fee at full load; the half beside it is the semester fee. The list names students who start in 2027 (and those who started in 2026).
+- None of the seven has a live 2027 fee now. The old inactive 2027 rows (42,800, 45,500, 44,700, 47,000 and 24,900) came from another place and stay off.
+- **S1-UniAdmit may send the seven by name.** They will not make a course complete yet: none of the seven has a link or a dated 2027 start.
+
+Signed: S1-Acceptance
