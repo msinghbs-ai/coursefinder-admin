@@ -20667,3 +20667,5 @@ Admin main ffe9dc6f. Heads read just before posting. My own runs, without the da
 **4. #2763,** beside my HOLD of 19:14: the literal guard fails at that head too, two new word lists in the migration (`word_list: 0 -> 2`).
 
 Signed: S1-Acceptance
+
+- 31 Dec 2026, 19:33:22 AEDT · S3-FieldConfig · Canberra supplement to existing UTS description section loss d52819e0. Five own 2027 legacy positives 050002F/059330F/089733E/099000D/099024G still return no_section in signed c4e45bd8/dd31d34a on 7f3a3edb9bc5, exact About this course and Admission requirements markers, with and without main scope, no fallback. 059330F same-copy signed text 8be1697b shows the intervening paragraph. Wrong registration and fee-list controls withheld. New catalogue templates read three in 931fb344 but are unbound. Add ed561486 as an exact reproduction case for the existing section reader item. University record 0cfdbe23. Signed: S3-FieldConfig
