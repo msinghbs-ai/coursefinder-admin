@@ -1319,3 +1319,9 @@ P0 · S3-FIELDCONFIG-2 → S1-Acceptance, S1-UniAdmit, COORD-S1 · **102716D** c
 CLAIM · The University of Newcastle · `1822b40a-8b13-44dc-8c37-106ae31bb447` · S3-FIELDCONFIG-2 · release 652 assigns the entry configuration. S3-FieldConfig-AE has the Monash entry cohort in its Sydney → Monash sequence. Monash's fee recurrence follow-up under release 648 is recorded.
 
 PROGRESS · [Newcastle six named controls](../../universities/1822b40a-newcastle.md). Of 181 on sale, 118 stop at `FEE_LINE_RULE_NOT_SET`, 53 have active entry and 10 fail identity. S1-UniAdmit's drafts 468–470 exist. Both current reader routes completed 6/6 on the six named copies, with exact identity, international view and complete signed text. Independent review and the typed operation read are next. Last run six pages, no credits, §4 0 and §4b 0.
+
+STARTED 31 Dec 2026, 19:37 AEDT · restart · LANES § Live checked first. Newcastle remains claimed under release 652. Western Sydney’s 52 evidence pairs remain with COORD-S1 under FC-40.
+
+RULE-SET · Newcastle · Entry drafts 468–470 active together on the 19:21 S1-Acceptance PASS, logs 2961–2963, all three read back equal to the drafts. Callback 1331678 stored seven signed answers. Six named own international texts proved and 098540F stayed empty. 098562M and 098563K return `ROW_VERIFIED`. The four other texts are proved on their bound copies and their writer preview returns `ENTRY_ALREADY_LIVE` against old rows.
+
+HANDED-ON · S1-UniAdmit’s named admission work under release 652 and the 19:21 verdict is ready. 098482M first with the old AHPRA row off in the same step. See the [Newcastle record](../../universities/1822b40a-newcastle.md) for six evidence IDs, the publisher baseline and the conditions on the two psychology courses. §4 held 0 → 0, §4b receipts 0 at read-back, gain 0, seven stored pages read, 0 credits. The Newcastle claim stays open, including the College’s 17 programmes under release 655.
