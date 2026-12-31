@@ -5863,3 +5863,5 @@ NEXT: Flinders English retained pending independent gate and COORD disposition; 
 RESTART LINE: Flinders University | English | v69 draft OFF (26 scope, 29 separate holds; 55 gaps) | reuse signed 017bc641/8bdacbea; native 27-key result 21 not qualified, 4 no bound, 1 identity, 1 audience | #2729 current live reader image, PA R661 year=2028, independent S2-Acceptance 07:00, R283 parser and link/Layer4 109279H | recheck independent gate, five positive/three controls and scope; no unchanged replay, no self-approval; Melbourne only after COORD disposition.
 LESSON: Own exact international-audience refusal outweighs a central guide score; a bounded year quote must be verified in the actual policy algorithm and still needs live typed independent qualification.
 Finished: 01 Jan 2027, 01:06:10 AEDT
+
+STARTED 01 Jan 2027, 01:52:24 AEDT · restart · English-only mandate and live coverage check; continue durable university checkpoint and independent qualification.
