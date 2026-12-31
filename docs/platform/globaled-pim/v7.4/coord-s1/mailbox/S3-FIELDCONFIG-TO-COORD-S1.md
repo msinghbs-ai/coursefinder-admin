@@ -7981,3 +7981,5 @@ RESTART LINE: University of Canberra | South Bank 2027 campus-scoped starts, leg
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 23:49:51 AEDT · restart · Read the latest Canberra dispositions and verify eligible links and reader versions.
+
+CLAIM 31 Dec 2026, 23:51:08 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile v18 South Bank dates against existing rows and both v3 feeds before any independent decision.
