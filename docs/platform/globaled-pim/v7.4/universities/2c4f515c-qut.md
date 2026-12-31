@@ -495,3 +495,9 @@ Draft v18 takes the place of v17: IELTS and PTE from the table of the course pag
 - All five science-major mismatches signed 644f25c2 now confirm 077696D only, not their individual CRICOS, consistent with prior governed withdrawal. On the example 077697C copy, table IELTS O6.5/all6, PTE O59 L50 R50 W51 S54, but not applicable to 077697C; do not restore withdrawn rows. [{"course_code":"077696D","canonical_title":"Bachelor of Science","lifecycle_status":"active","active_en":4}]. Keep 056390G previous other registration and all no-bound rows unresolved by exact identity, not manual absence.
 - 0101676 current copy 77595e1f explicitly international entry unavailable, previous independent governed withdrawal preserved. 114462M scholarship is not a course; PDF/sign-in and alternate registrations remain rejected. The international applying policy 5ed2a39e directs course-specific scores, not a uniform minimum; existing 101 retained research-scope reviews and 160 PTE stale cohort are separate independent work, not blank fills. 
 - Reopen QUT on independent v18 acceptance/live route or changed exact source; sheet QUT 2027 E12:J12/L12 and AU53 H13 to be updated after this record.
+
+### 31 Dec 2026, 14:35:27 AEDT · English after #2734 LIVE
+
+31 Dec 2026, 14:35:27 AEDT · QUT English #2734 DB migration 230889 live: exact 22 native gaps rechecked, unchanged 10 IDENTITY_NOT_THIS_COURSE /7 NO_BOUND_PAGE /5 MAPPING_VERSION_NOT_QUALIFIED, all 3 on-sale gaps are unqualified (096698M,096699K,103173M). EN v18 draft, no qualification or pointer; #2742 reader image/independent review still required, v16 active other module unchanged. Prior signed 9b86acdf own/chooser no numeric/identity not solved by this migration. 272/294 numeric, no new read, capture, AI, activation or admission. Do not duplicate EN2 draft or treat database release as qualification.
+
+All 22 exact keys retain their prior reasons above; no changed proof.
