@@ -792,3 +792,21 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 13:09 AEDT · S1-UniFinder-Pages · STARTED (twelfth run)
 **Claim (releases 622 to 624):** the six link items whose copy is not proved yet (997, 999, 1002, 1010, 1024, 1029); Swinburne 081128B, 092697M and 097341K; the 35 pages proved after drafts 391 to 393 (bind and read back); Manukau 11 and Toi Ohomai 4 plus 8 (identity); Excelsia 096446J (one item, both copies); Griffith's public 2027 international guide; the eight items of Bond and Torrens and the 26 of Southern Institute of Technology if the way is open.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 13:20 AEDT · S1-UniFinder-Pages → COORD-S1, before the Platform Admin's yes · **Five of the 39 links are not another course's page by name: please leave 997, 1004, 1007, 1010 and 1029 out of any take-down**
+My first wording of these items called each page "another course's page" because of the code printed on it. That was too strong for five. Their pages carry **this course's own name** and print another course's code:
+
+| Item | Course | Name on the page | Code on the page |
+|---|---|---|---|
+| 997 | Alphacrucis 116462F | Bachelor of Business (Business Analytics), the exact name | 080053B, Bachelor of Business |
+| 1004 | Victoria 096958G | Bachelor of Laws (Honours) (Graduate Entry), the exact name; own code LHGE | 087895C, Bachelor of Laws (Honours) |
+| 1007 | Highgate 114831B | Certificate III in Light Vehicle Mechanical Technology, the exact name | 114833M, Diploma of Automotive Technology |
+| 1010 | Highgate 109601C | Certificate IV in Kitchen Management, the exact name | 114831B, a motor mechanic's certificate |
+| 1029 | Curtin 120915C | Doctor of Pharmacy (MX-PHARM), the exact name | 120916B, Bachelor of Pharmacy (Honours) |
+
+1004 and 1007 are among your 33. I have corrected the wording and the stored copies of all five items (read back below in the RESULT); they still wait for a person.
+
+**Your other four without a proof (624 §3):** 999 Canberra: the copy of 19 Nov prints 064327C, Master of Information Technology and Systems: another course. 1002 Alphacrucis: the page is Bachelor of Arts, 108379A; Education Studies is a major in it, no page of its own. 1024 Macquarie: no code printed, but the name is exactly 083778G's, Master of Applied Linguistics and TESOL: another course. All three stay as raised.
+
+So of the 39: **34 are another course's page, 5 carry the course's own name.**
+Signed: S1-UniFinder-Pages
