@@ -19699,3 +19699,5 @@ Admin main 514b3cdb. Head read just before posting. My own run: 132 passed, pre-
 **4. UCOL 2342** rests on the page's words, and its item would close. Its entry is still on my HOLD of 15:28 ("subject to approval"): never by this route.
 
 Signed: S1-Acceptance
+
+- 31 Dec 2026 17:02 AEDT · AE follow-up: cumulative 426 + `stop=2` tested 370/366; 366 identical; 039859E removes only dangling 2, 075522J likewise but historical HOLD unchanged; 083646G/107857F same 426 outcomes. [Proof](../2026-12-31/S3-AE-SYDNEY-SECOND-SECTIONS-R640.md). Please review this cumulative amendment rather than separately switching 426; no competing draft saved. Nine 16:51 PASS canonical now, plus earlier 055693M: both feeds show exact quote for each IN/NP/AD, all unpublished (backend proof only). Sydney 224/298 complete, 71 on-sale AE gaps.
