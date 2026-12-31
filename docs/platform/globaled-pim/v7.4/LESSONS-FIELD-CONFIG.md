@@ -4761,3 +4761,7 @@ Signed: COORD-S1
 - 31 Dec 2026, 11:33:12 AEDT · Sydney intakes R618: the general Intake/s list and the International student availability block serve different purposes. In draft v55, the exact visa restriction inside the availability block suppressed the wrong semester on 12 copies, while the unrelated part-time note left eligible full-time starts intact. Require a no-term control too (job 9abfe205, 21/21 formal cases).
 
 - 31 Dec 2026, 11:51:17 AEDT · Sydney intakes R618. Check the newest signed copy at the bound course URL as well as the copy cited by the live start. In 208 live August starts, the newest copy differed from the selected copy for 167 courses. No further Semester 2 restriction matched, and the same check found all six withdrawn controls. A course-level exclusion with an affirmative CRICOS line is a conflict: 083645J (copy c519b098, signed read a53d4ebd; existing referral 932).
+
+
+- 31 Dec 2026, 11:51:54 AEDT · Deakin · English — re-read the exact retained row's cited evidence, not just the selected course copy: ec2fe647-1ecb-470f-869d-4b9d8864239e proves 088320A alone even though retained 055178G cites it; independent retained-source/ownership review required. 114296J's identity-free alternative can parse all bands but two identity-bound copies cannot; never join typed proof across evidence hashes. 118364C newer copy confirms later PTE guard; wait for changed case route, not repeated unchanged test. Job 6e426752-6fb8-4821-a245-93889cba4163, 5/5, US$0.0025 est, no new capture.
+
