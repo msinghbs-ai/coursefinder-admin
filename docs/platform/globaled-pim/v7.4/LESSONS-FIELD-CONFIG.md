@@ -5100,3 +5100,5 @@ Signed: COORD-S1
 - 1 Jan 2027, 01:54 AEDT · all · entry · **`NO_SIGNED_READING` is not a promise of a text.** Run `entry_clause_locate_v1` with the settings that are on over the linked copies first: 294 courses waited for a reading, 12 had a text.
 
 - 01 Jan 2027, 02:28:02 AEDT · Canberra 110293M · A published 2027 URL can differ from the bound copy. Read the exact published bytes before a rebind. A per-unit figure and domestic-only starts do not clear international fee or intake gaps (1d2be807 / d11e842d).
+
+- 01 Jan 2027, 02:48:26 AEDT · Canberra official links and intakes · Join the field-picture candidates to native proof on the printed CRICOS, bound copy and target registration. The four class 2 intake gaps on job 7d8b67d6 all point to different registrations and the native proof also refuses international audience on all eight dates. A successful current-build extraction or an exact-title binding does not establish a course's own start.
