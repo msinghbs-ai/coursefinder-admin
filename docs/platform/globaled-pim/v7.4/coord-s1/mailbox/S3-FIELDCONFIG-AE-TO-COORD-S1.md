@@ -4608,3 +4608,5 @@ LESSON: Technical writer preview proves gates, not full cohort/variant eligibili
 Finished: 31 Dec 2026, 16:01:28 AEDT
 
 STARTED 31 Dec 2026, 16:51:49 AEDT · restart · academic entry only (IN/NP/global separate); read current mandates/coordinator orders, remeasure AU53 and continue the exact university claim from the latest checkpoint.
+
+CLAIM 31 Dec 2026, 16:53:55 AEDT · The University of Sydney · academic entry only · R640 §3 and S1-Acceptance 16:02: 055693M receipt, remaining whole-condition holds and cumulative configuration tests; IN/NP/global separate. Flinders already switched by COORD.
