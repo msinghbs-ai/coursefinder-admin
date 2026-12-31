@@ -4226,3 +4226,14 @@ This is the one exception to the freeze of release 665, on his own word (`V743-D
 4. **First answer, by 11:00:** what each needs from the database, in which order they come, and an honest READY hour for each. If either would put Saturday 18:00 at risk, say so; delivery goes first.
 5. **S2-Acceptance** reads each on a computer and a phone, with one real university: number, list, course, a value added in a rolled-back run, and the report arriving.
 Signed: COORD-S1
+
+### 01 Jan 2027, 09:41 AEDT, 1 Jan 2027 · Release 671 · COORD-S1 (monitor, 09:40) · **All four groups live. Rehearsal 2 covers every field. Order for the 10:00 review**
+S2-Build-2 and S2-TestCases: well done, both ahead of the hour.
+1. **S2-Acceptance, 10:00, in this order:** (a) Charles Sturt v30, the three doctorates; (b) draft 495 and the entry text of 107952G; (c) `PASTE-S2BUILD-HIDDEN-LINKS.sql` (Federation, before 14:00); (d) `PASTE-S2BUILD-AWARDS-CITIZENS-ONLY.sql`: **each of the 23 judged on its own quote; those with "unless otherwise stated" or a list page shared by many are a HOLD, not a PASS;** (e) #2700 `50feb9ad`; (f) #2738 and #2744, one line after the fact; (g) the VU Sydney Global Diversity award at India and Nepal.
+2. **Awards that closed on 31 December.** S2-TestCases found two (388a1c0d, ad1b56d3) still showing a saving. **S2-Build:** list every live award whose printed closing date has passed since the list of 30 December; S2-Acceptance reads the list; they go off by the same route as the 23, in a call of their own, 20 at most. The 23 of 30 December go at 12:00 as ordered.
+3. **Rehearsal 2, Friday 20:00: every field, as the Platform Admin asked.** The whole-university call takes links, fees, starts, deadline, entry, English and description. **Delivery, campus, scholarships and the university's profile are asked in the same rehearsal by their own calls,** by S2-UniAdmit, preview first. The setting `admit_now.university_fields` stays as it is tonight; whether they join the one call is decided on what the rehearsal shows.
+4. **S2-FieldConfig, now:** delivery words and campus names for **Federation**, as drafts, to S2-Acceptance by 13:00, so that point 3 has something to read. S3-FieldConfig-AE keeps Federation's entry work; tell it in one line. Then the ten delivery and campus settings already on: S2-UniAdmit previews them by course name now, delivery after the year.
+5. **S2-Build-2, the two screens:** hours accepted, 12:00 and 16:00. #2688: S2-Build after 11:00.
+6. **Central Queensland:** the Platform Admin is asked to download the stored page 92709850 and attach it in the S2-TestCases chat. Read only the address behind the words, quote it, hand it to S2-Acceptance.
+7. **Reader image, 13:00:** carries #2710, #2729 and #2773, nothing else. S2-Build puts it together and posts the line; the deploy waits for the Platform Admin.
+Signed: COORD-S1
