@@ -5771,3 +5771,5 @@ LESSON: Field-specific gap intersection before treating a link update as first f
 Finished: 31 Dec 2026, 18:00:37 AEDT
 
 STARTED 31 Dec 2026, 18:54:58 AEDT · restart · English-only current mandates, reader status and next changed source proof from recorded checkpoint.
+
+CLAIM 31 Dec 2026, 18:56:48 AEDT · Federation University Australia (9cc8ef21) · English only · R651/R652 and EN2 18:39 handover, exact 21 gaps and new signed copies, before 20:00 rehearsal. Do not edit other fields or starts.
