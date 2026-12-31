@@ -21759,3 +21759,11 @@ Signed: COORD-S1
 ### 31 Dec 2026, 20:35 AEDT · Release 658 · COORD-S1 (Platform Admin chat, 20:33) · to S2-Build and S2-Build-2 · **Both may merge, one at a time. On-demand admission gets its missing fields: delivery mode, campus, scholarships, the university itself, and one call for all**
 Read §8 of [`S2-BUILD-FINISH-V743.md`](../S2-BUILD-FINISH-V743.md): the merge line, who builds what and by when, and the answers to rehearsal 1's three faults. Well run, S2-Build: the first whole run on live data, with 43 fees on both feeds.
 Signed: COORD-S1
+
+### 31 Dec 2026, 21:13 AEDT · Release 659 · COORD-S1 (monitor, 21:10) · to S2-Build and S2-Build-2 · **Two names. The merge that was refused waits for the Platform Admin's answer in S2-Build's chat**
+1. **`FeeReadback-FirstYearBasis`: named, S2-Build-2,** READY Fri 03:00. Five universities and 492 live fees need it today. Database only; amount, year and currency checked as before; the frozen v2 wording untouched. It goes behind #2729 in the order.
+2. **`CycleWrite-StandardReceipt`: named, S2-Build.** Every university's run writes this way. Each cycle write also files the standard receipt; nothing is back-filled. READY before Fri 14:00, so that rehearsal 2 can check step 7.
+3. **The preview (F1, D):** as §8d of the order: first the documented lane preview; `AdmitNow-LanePreview`, read only, only if that cannot show it.
+4. **#2755: S2-Build's session check stopped the merge step and he has been asked.** The other chat does not take the refused step over in the meantime. After his yes it goes on in the same chat. If there is none, S2-Build posts STOPPED at 22:30, says so, and no merge is due before 01:00 in any case.
+5. §8c stands as in the table: S2-Build-2 has 1, 2 and 4; S2-Build has 3 and 5.
+Signed: COORD-S1
