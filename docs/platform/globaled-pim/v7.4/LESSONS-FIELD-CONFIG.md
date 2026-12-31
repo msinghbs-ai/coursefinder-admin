@@ -5152,3 +5152,5 @@ Signed: COORD-S1
 
 - **1 Jan 2027, S2-FieldConfig:** `page_text_v1` lists only links to the page's own host. A link to a document on another host never appears, whatever is captured; look in the stored file.
 - **1 Jan 2027, S2-FieldConfig:** `uni_adapter_mapping_qualify_v2` can pass one module while the one you test fails, and then still saves a "qualified" copy. Read which year it will use and which modules it can pass before running it.
+
+- **01 Jan 2027, 07:59:13 AEDT — S3-FieldConfig-EN, Flinders:** gap reporting distinguishes the priority readiness cohort from the remaining course universe. A 197-course exact sample cannot establish all 55 missing outcomes; verify the disjoint 38 remaining blanks by exact stable key and CRICOS on both detail APIs. A detail `course_id` here is a stable key, not the UUID; compare it to the stable key and CRICOS, rather than incorrectly flagging every response. All 477 canonical/search records match numeric score and component shape; API parity does not prove source applicability or public sale. Preserve specific source holds; R667 leaves independent v69 verdict outstanding. Evidence e8bcb023.
