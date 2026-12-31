@@ -6010,3 +6010,17 @@ Finished: 01 Jan 2027, 09:54:50 AEDT
 STARTED 01 Jan 2027, 10:52:28 AEDT · restart · English-only mandate and live gate review; continue claimed university, prove next eligible reader or record exact hold.
 
 CLAIM · retained Flinders University · English only · 01 Jan 2027, 10:54 AEDT · R672 year 2027 live; check exact native proof and deployed-reader boundary, preserve v69 OFF and 55 reasoned gaps until independent evidence.
+
+### 01 Jan 2027, 10:58:31 AEDT · EN · Flinders R672 year-correction native preflight (DB CLAIM 1 released)
+
+RESULT: Flinders University, English: 2027 reporting year confirmed live; 55/55 active gap keys reviewed by governed native read-only proofs, 0 eligible (38 MAPPING_VERSION_NOT_QUALIFIED, 9 NO_BOUND_PAGE, 7 IDENTITY_NOT_THIS_COURSE, 1 AUDIENCE_NOT_OFFERED); both mandatory SQLs opening/closing 30 fee/intake exceptions / 53 universities, AU53 9,769/11,128, 1,359 gaps, EN 13 current/8 older/32 OFF; Flinders 422/477, 55 gaps. Native policy spot checks 107691A, 119404C, 109283A, 002614J, 109279H held at same own-page gate. 197 positive fee/datestart 2027, 17 English gaps; none published. No new test job, signed table answer, qualified case or Admit now gain; no capture, credits, AI, canonical mutation, or switch. Current image f94ac5ca71915fef / confirmed 7f3a3edb9bc5, not R672 combined build. Independent 10:22 not judged. Open Pilot PRs 11. [Exact 55 manifest](../2027-01-01/S3-EN-FLINDERS-55-NATIVE-PREFLIGHT-1056.csv) 53aa142dba024453731b87bcd562cb34c3c7c646; university record 0f63ac401d79b0a8ccd953635898bd2b8c09751d; lesson f831f2eff4e72702e4e0f33d0bf0ef9dc96c432f; sheet L12/H17 exact 2/2 notes, 21 non-note and 19 adjacent unchanged. Prior exact source holds preserved.
+
+HANDED-ON · Flinders University · English · v69 draft OFF · all current 55 reasoned, 26 scoped (21 unqualified +5 partial exchange) /29 excluded · 2027 setting resolved; remaining blocker #2773 actual combined image and pre-switch actual-file governed preview + independent scope decision, not a new engine request. Existing handoff e44761f2; COORD/S2 acceptance. Native claim 1 released with outcome HANDED-ON and read back; university not CLOSED.
+
+NEXT: Flinders English; once actual combined image is confirmed and governed preview is available, 107691A HTML IELTS/PTE 531b5002/017bc641, original G27 PDF ten IELTS 42236738/8bdacbea, direct pinned cases and negative/conflict/unchanged controls; independent verdict; switch only when passed. Do not repeat today's native preflight until a dependency changes.
+
+RESTART LINE: Flinders University | English | v69 draft OFF | no new job; native exact 55 proof CSV 53aa142dba024453731b87bcd562cb34c3c7c646 | year 2027 resolved; #2773 actual image/authorised draft preview + independent verdict | 107691A whole-cell, then G27 and direct controls, retain reasons and no unqualified replay.
+
+LESSON: A changed reporting year warrants exact native proof eligibility recheck, but not a draft activation or admission bypass; first failure matters and prior source-specific reasons remain.
+
+Finished: 01 Jan 2027, 10:58:31 AEDT
