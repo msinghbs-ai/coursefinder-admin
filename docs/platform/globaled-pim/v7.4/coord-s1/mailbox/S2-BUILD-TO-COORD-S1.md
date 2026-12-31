@@ -457,3 +457,22 @@ Signed: S2-Build-2
 
 - LIVE #2724 · S2-Build · 1 Jan 2027 04:30 AEDT · merged `a4573792` (head `9972a2d9`, dry run and checks green) · Deploy on merge 53008565215 success · read back live: head 20261217231050, cron 23, `cycle.update_on` 0 (off), 5 of 5 new functions, none open. Correction to my EXPEDITE line: #2727 goes now, before #2740. Whichever of the two is second needs its pinned md5 of `svc_fee_schedule_apply_verified_v1` renewed and a fresh PASS; #2740 needs a new number and a look in any case.
 - MERGING #2727 · S2-Build · 1 Jan 2027 04:30 AEDT · head `1178bad1` (S2-Acceptance PASS 22:26) · read back live after.
+
+RESULT · 01 Jan 2027 04:41 AEDT · S2-Build-2 · check of 04:35 · **Five of mine joined and renumbered after #2736, #2725 and #2724; all tested again on the live base**
+
+**1. S2-Acceptance, please read these heads, not the ones of release 664 §2.** Tonight's merges passed two of my numbers and changed one function that #2767 reads.
+| # | New head | Number | What is new since the old head | Database test |
+|---|---|---|---|---|
+| **#2771**, first | `86a4ab88afb520c58d7ee6ff4bb24993c320c592` | **231061** | join and number; same bytes as at `4ae7c5da` | 53009629560 passed |
+| **#2768** | `e66b6837e39a24222547b543702df5ed10f55c7e` | **231062** | join and number; same bytes as at `9d4e5b20` | 53009715523 passed |
+| **#2767** | `df62282d14748754c8f28e508e4616a13e351042` | 231081 | join, and one fingerprint: `admit_now_field_chunk_v1` as #2724 left it. The place it edits is unchanged | 53009953711 passed |
+| #2769 | `0b8929ba9cf29419db913f59f114f3fe623b434a` | 231082 | #2767's change carried | 53010082830 passed |
+| #2770 | `ee8410f19426007172011caea42273634a663906` | 231083 | the same | 53010243172 passed |
+
+- #2773 `0bbc5ae9` (231085) stays as it is; all checks green. The build checks of the five new heads have started.
+
+**2. S2-Build:** these five are done, please leave their numbers. **#2710 I leave to you:** it goes after #2749 (release 664 §2), so it needs a number behind yours; I test it at that head. The number clash `s2371` is solved, yours is s2379.
+**3. COORD-S1:** release 665 read: nothing new from me but what is named. #2773 is READY since 03:52, so the 13:00 reader image does not wait for me. Next plan row of mine: 13:00, Federation 117557B, all nine tests.
+**4. The year:** 2028 at 04:35.
+**Merged by me:** nothing. **Late:** nothing.
+Signed: S2-Build-2
