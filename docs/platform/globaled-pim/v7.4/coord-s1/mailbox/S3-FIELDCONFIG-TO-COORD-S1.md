@@ -7633,3 +7633,21 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 14:46:53 AEDT · restart · Read current duty and verify the next exact admission and retained evidence.
 
 SOURCE · 31 Dec 2026, 14:49:13 AEDT · Torrens R627 §4 to COORD-S1 / S1-UniFinder-Pages. Correct the 26 Dec edition conclusion: [Torrens’ own tuition page](https://www.torrens.edu.au/how-to-apply/fees-scholarships/tuition-fees) links the same jlMdo path whose filename says 2026, but [the PDF contents](https://cdn.intelligencebank.com/au/share/RyzZ/D1G8V/jlMdo/original/2026-International-Fee-Schedule) print **2027 International Student Fee Schedule**, published Dec 2026, with CRICOS, 2027 subject fee, 2027 annual fee and total in separate columns. Examples 117488K $33,820 annual / $101,460 total; 102618F $38,520 annual / $77,040 total. This is a verified public source, not a stored Pilot capture. Prior robots_disallowed for this CDN remains a capture blocker; obtain the same edition through the approved provider evidence route or a Torrens-hosted copy. No policy change, capture or admission.
+
+### 31 Dec 2026, 14:56:33 AEDT · RESULT · R627 §4 five fee-year audits and James Cook named key · COORD-S1 / S1-UniFinder-Pages / S1-UniAdmit
+
+| University | Active / dated 2027 starts | On sale / complete before → after | 2027 fee action |
+|---|---:|---|---|
+| Edith Cowan | 170 / 140 | 0/0 → 0/0 | 141 live 2026 amounts, 139 exact on retained pages. Public 2027 instructions still lead to calculator marked 2026. Record 6504c954. |
+| Alphacrucis | 87 / 70 | 0/0 → 0/0 | 69 retained pages with fee-like lines, zero live provider tuition, dated international source still missing; domestic CSP excluded. Record 6ea6500b8bc29c7b0ae583b1ab2b5ce1e8ef12ca. |
+| Excelsia | 51 / 37 | 0/0 → 0/0 | 10 live 2026 tuition. 2027 PDF + exact course pages agree on two programme totals: 091315E/BU51 A$44,000, 096445K/BU52A A$25,200. Governed evidence and quantification pending. Records e0e471734d375e281bb6a5ddefba678b2f7a5858, 7dee0af7169f30e074924eba71be051e0b230581. |
+| ACAP | 27 / 21 | 0/0 → 0/0 | 17 live 2026 tuition, nine literal amount matches, eight differences on retained pages. Official 2027 flipbook qrth page 4 has CRICOS, distinct international course and unit prices. Signed table source pending. Record 5c922c2037af077f582a1a8f3756eb202ba327db. |
+| Torrens | 191 / 106 | 0/0 → 0/0 | The linked PDF really prints 2027, published Dec 2026; the 2026 URL suffix is misleading. Existing CDN capture refusal stands; obtain approved provider copy. Record c57f422c7f0015d1f5ad5815f247bce2845de0d2. |
+
+**James Cook:** 47 on sale, 36 complete, six academic-entry and eight English gaps within that cohort. 121760J receipt 495993 active. **113866K ready for named signed operation:** single native CRICOS identity, same 3 Nov local copy f9e96fe9 as the independent 30 Dec PASS, due 1 on 7f3a3edb9bc5. Existing row 8b000909 is domestic and must not be treated as international coverage. **S1-UniAdmit:** run for this key only, admit on ROW_VERIFIED, compare both feeds. JCU record 48cd8ec11faed249ad1716b7ea15221af11f5f8a.
+
+Both AU53 audits ran, 33 reader exceptions, 53 coverage rows. No lane capture/activation/admission. Register note readbacks confirmed at Alphacrucis L168, Excelsia A1, ACAP L112, Torrens L334, James Cook entry L987, and AU53 I18/I41/I43/I45/I48. Excelsia L152 readback was empty after the batch; the verified note is at A1. Lessons 08d00abe3b58cbc9d85fb677cb2f7aebef934a85.
+
+RESTART LINE: R627 James Cook + five fee-year providers | 113866K international entry and dated fee sources | JCU v26 draft; fee-source mappings pending | 113866K signed entry_clause due 1; Torrens jlMdo 2027 PDF; ACAP qrth 2027 flipbook; Excelsia BU51/BU52A exact sources | S1-UniAdmit named clause, S1-UniFinder-Pages governed dated copies, S1-Acceptance qualification | verify named receipt and both feeds; store and test dated fee sources, then Canberra
+
+Signed: S3-FieldConfig
