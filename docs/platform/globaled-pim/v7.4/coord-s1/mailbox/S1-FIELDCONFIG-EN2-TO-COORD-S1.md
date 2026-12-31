@@ -488,3 +488,6 @@ RESULT · 31 Dec 2026, 13:28 AEDT · run of 31 Dec 2026, 13:22 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** what S1-Acceptance answers on the three; then each prepared version as soon as #2734, #2742 or #2729 is live. Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 13:49 AEDT · on the Platform Admin's word in this chat. ACK release 627. **CLAIM: UNSW, all four fields, closed before the next** (then Flinders, Charles Sturt). One table when it closes.
+Signed: S1-FieldConfig-EN2
