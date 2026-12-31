@@ -5529,3 +5529,5 @@ RESTART LINE: Excelsia | English | v6 33/37 HOLD, Deakin v25 9/10 HOLD, ACAP v4 
 LESSON: A signed singleton extracted code can be the later invitation-only stream; inspect full same-hash page_text and primary course block before a retained-row decision. A downstream proof pattern cannot repair raw label-no-score.
 Finished: 31 Dec 2026, 11:58:00 AEDT
 Signed: S3-FieldConfig-EN
+
+STARTED 31 Dec 2026, 12:54:58 AEDT · restart · English only: read mandates and current coordinator decisions; verify live AU53 status, accepted identity rule rollout and next changed actionable cohort. Signed: S3-FieldConfig-EN
