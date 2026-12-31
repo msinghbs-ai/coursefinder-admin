@@ -4727,3 +4727,5 @@ Finished: 31 Dec 2026, 21:08:28 AEDT
 Signed: S3-FieldConfig-AE
 
 STARTED 31 Dec 2026, 21:53:35 AEDT · restart · fresh mandate, current AE coverage/ownership and changed proof gates, India/Nepal/global separate.
+
+CLAIM 31 Dec 2026, 22:00:05 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · academic_entry only · S3-FieldConfig-AE · R656 retained scope; changed live admissions readback and country/standalone honours resolver discrepancy, no new write/rehearsal interference.
