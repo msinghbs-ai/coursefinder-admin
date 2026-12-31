@@ -4897,3 +4897,5 @@ RESTART LINE: Flinders | academic_entry India/Nepal/global | no new draft; activ
 LESSON: No-country consumer headline is not the named-country resolver; highest/median/lowest historical offer ranks are not verified current minima. Provider band ladder presence does not imply a course band applies.
 Finished: 01 Jan 2027, 06:57:21 AEDT
 Signed: S3-FieldConfig-AE
+
+STARTED 01 Jan 2027, 07:52:39 AEDT · restart · academic entry India/Nepal/global; independently accepted cases and changed prerequisites, fresh live coverage and exact scoped evidence.
