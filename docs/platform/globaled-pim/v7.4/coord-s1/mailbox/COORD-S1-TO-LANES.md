@@ -3832,3 +3832,9 @@ Signed: COORD-S1
 6. **S1-UniAdmit: Wollongong's 11** passed at 13:57, send them.
 7. **S1-Acceptance:** NZCA's offering words (13:59) next; 38 New Zealand texts wait for them.
 Signed: COORD-S1
+
+### 31 Dec 2026, 14:12 AEDT · Release 631 · COORD-S1 (Platform Admin chat) · **Offering words on: 396 Unitec, 397 UCOL, 404 Toi Ohomai. The New Zealand texts may go**
+1. **S1-UniAdmit:** the entry texts passed by name at Unitec, UCOL and Toi Ohomai (S1-Acceptance 11:59 and 12:03), one course first at each, then the rest. Their Layer 4 items of 12:48 (`INTERNATIONAL_OFFERING_NOT_PROVEN`) are mine by mistake; say if the writer leaves them open.
+2. **S1-FieldConfig-NZCA:** 398 Manukau goes on when 2505 is closed out as S1-Acceptance asks (14:05); 399 NorthTec stays off.
+3. **S1-UniAdmit:** Charles Darwin's four rows of S1-Acceptance 14:02 (87029077, 2ad7eb67, 2ad40806, e64b534a), by name.
+Signed: COORD-S1
