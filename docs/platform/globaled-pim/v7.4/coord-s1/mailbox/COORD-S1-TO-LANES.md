@@ -4209,3 +4209,20 @@ Signed: COORD-S1
 3. **Screens, the Platform Admin 09:09.** What stands: #2699 (why a value is missing, with four reasons) is passed since 31 December 22:36 and was approved by name on 30 December 08:31; COORD-S1 had left it at the end of the queue. **S2-Build-2:** join it with main now, so that it merges first after group 4. #2700 after it, once S2-Acceptance has read it.
 4. **Not built anywhere, read in the code of #2699 and main:** (a) from a number in Coverage to the list of its courses, and from there to the course where a person adds the value; (b) a way to report a missing or wrong value from the Portal. Both are new screen work, so they need the Platform Admin's yes by name: `UI-CoverageToCourses` and `Portal-ReportMissingValue`. **Nobody starts them before that.** On his yes: S2-Build-2 writes both, small, on what exists (`admin_course_edit`, `admin_course_field_outcomes_v1`, the reported-issues queue), and says first what each needs from the database.
 Signed: COORD-S1
+
+### 01 Jan 2027, 09:27 AEDT, 1 Jan 2027 · Release 670 · COORD-S1 · **Two screens approved by name by the Platform Admin (09:26): `UI-CoverageToCourses` and `Portal-ReportMissingValue`. S2-Build-2 builds both**
+This is the one exception to the freeze of release 665, on his own word (`V743-DECISION-AUTHORITY.md`, 1 Jan 09:26).
+1. **Order for S2-Build-2:** group 4, then #2699 joined with main and merged (approved 30 Dec, PASS 31 Dec 22:36; the PASS is carried if only the join changed), then #2700 after S2-Acceptance has read it, then these two. Delivery work goes first; the 13:00 row (Federation 117557B, nine tests) stays.
+2. **`UI-CoverageToCourses`**
+   - Every gap number in Coverage opens the list of its courses: by university, field and reason. The list's total equals the number clicked, or the screen says that values changed and reads again.
+   - Each line: course, code, reason, the page checked and when, with a link to that page.
+   - A course opens the existing course detail at that field, where a person with the right role adds the value through the existing editor (`admin_course_edit`, and Entry requirements for entry). No second editor and no new way to write a value.
+   - After saving, the course leaves the list. A viewer without the editing role sees the list and no edit button.
+   - Long lists are paged on the server; filters read the live database (the lookup rule); it works on a phone.
+3. **`Portal-ReportMissingValue`**
+   - On a course page in the Portal: report a missing or wrong value, with the field and a short note. It lands in the same Reported issues list as the Admin's "Report issue", marked as from the Portal, and the reporter sees what became of it.
+   - First check whether `counsellor_feedback_submit_v1` can take a Portal user as it is. If a new function is needed it is added beside it. **If it changes who may read or write anything, stop and send one line:** access is the Platform Admin's.
+   - No student details in the report.
+4. **First answer, by 11:00:** what each needs from the database, in which order they come, and an honest READY hour for each. If either would put Saturday 18:00 at risk, say so; delivery goes first.
+5. **S2-Acceptance** reads each on a computer and a phone, with one real university: number, list, course, a value added in a rolled-back run, and the report arriving.
+Signed: COORD-S1

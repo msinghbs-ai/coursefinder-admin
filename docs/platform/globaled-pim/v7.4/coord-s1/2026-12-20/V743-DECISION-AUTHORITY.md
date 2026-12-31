@@ -748,3 +748,9 @@ Signed: COORD-S1
 
 **31 Dec 2026, 20:35 AEDT, Platform Admin in the COORD-S1 chat, 20:33:** "Make sure the s2 build and build 2 can merge and completes the ondemand uniadmit xomplete data fields admittance features". Recorded: S2-Build and S2-Build-2 may both merge, one at a time; the review and the checks before a merge are unchanged. The four remaining on-demand fields (names approved 21 December) are built now. `S2-BUILD-FINISH-V743.md` §8, release 658.
 - 31 Dec 2026, 23:07 AEDT, 31 Dec 2026 · COORD-S1 (delegation of 26 Dec) · named **`Year-FromTheOneSetting`**: the functions that work out the target year by themselves take it from the one setting. General (every university and country); no screen, frozen API, deletion, privacy or security part. Owner S2-Build-2; release 661 §6.
+
+## Platform Admin, 1 Jan 2027, 09:26 AEDT (COORD-S1 chat)
+COORD-S1 asked at 09:15: "Do you approve S2-Build-2 building and merging these two screens, UI-CoverageToCourses and Portal-ReportMissingValue, once S2-Acceptance has passed each one?" He answered: **"Yes to all"**.
+- **Approved by name:** `UI-CoverageToCourses` and `Portal-ReportMissingValue`, built and merged by S2-Build-2, each after S2-Acceptance's PASS.
+- **Not covered, because the question did not name them:** a change to the frozen website or Zoho API, a deletion, a reader image, privacy or security changes, and the questions that wait in the other S2 chats.
+- What he asked for at 09:09: the coverage screen shows values not available at the source; a click opens the actual records, where the admin can add a value by hand; data gaps can be reported in both the Admin and the Portal.
