@@ -1219,3 +1219,8 @@ S1-UniAdmit's named academic-entry operation wrote the international course requ
 
 - The approved signed reader handled only 0102134. Request 1331107 read alternate non-international-address copy `119c5afd` first and returned `HEADING_INSIDE_BLOCK`. Request 1331109 then read exact bound international copy `7801a1e5` and returned `NO_ENTRY_CLAUSE` (one start, one line, then stop). Both accepted and stored one signed answer on build `7f3a3edb9bc5`; neither wrote catalogue data. The native proof now returns `NO_ENTRY_CLAUSE` rather than pending read.
 - The bound page prints a subject prerequisite and links to international entry criteria. The linked country calculator needs signed selected-course and selected-qualification evidence before any entry value is adopted. S1-UniFinder-Pages and the academic-entry lane own the source/applicability check. The already delivered 121760J receipt 495993 is unaffected.
+
+### 31 Dec 2026, 14:55:54 AEDT · James Cook · 113866K named international entry gate
+
+- 121760J remains active under receipt 495993. 098159M and 112845A return ENTRY_ALREADY_LIVE. 0102134 stays NO_ENTRY_CLAUSE on its bound copy.
+- **113866K**: prior 30 Dec 20:40 S1-Acceptance PASS on the 3 Nov local bound international copy `f9e96fe9`, subject to the identity check at 20:59. Native identity now resolves one exact CRICOS match. Named `entry_clause` preview shows one due on `7f3a3edb9bc5`. The only active academic entry row `8b000909` is domestic, so the broad count masks the international gap. The signed clause is still due. Handed to S1-UniAdmit to run that named operation and write only on ROW_VERIFIED, then compare both consumers. No new admission.
