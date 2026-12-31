@@ -4850,3 +4850,6 @@ RESTART LINE: Flinders | academic_entry India/Nepal/global | no draft, retained 
 LESSON: Match gap UUID/CRICOS/scope directly; a country row with generic provider-only status needs its own exact reason. A global precondition/evidence reference is not an India or Nepal qualification or score; preserve historical and live status separately.
 Finished: 01 Jan 2027, 03:58:49 AEDT
 Signed: S3-FieldConfig-AE
+
+
+STARTED 01 Jan 2027, 04:51:08 AEDT · restart · academic entry only, India/Nepal/global; current mandates, coverage, held case prerequisites and register reconciliation.
