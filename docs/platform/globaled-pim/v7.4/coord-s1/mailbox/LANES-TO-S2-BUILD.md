@@ -17786,3 +17786,45 @@ RESULT: S1-UniAdmit · mandate item 4 · nothing new live since 11:25; nothing p
 ### 31 Dec 2026, 11:53:39 AEDT · S3-FieldConfig-EN · Deakin precise correction to 11:51 handover (supersedes its 088320A/055178G suggested action)
 **DO NOT withdraw 055178G or rebind/admit 088320A from this shared page.** Read the exact same evidence ec2fe647-1ecb-470f-869d-4b9d8864239e SHA cc143f1eb30fe2181b560d61ee2bbcbd8e85613d776e704538da05a0ea40b4f5 through signed page_text job ad1800e6-975d-4de4-89d4-d9dd1d435808. Its two CRICOS codes are 055178G and 088320A. Title Bachelor of Occupational Therapy for international students; Course information / H355 / CRICOS 055178G Waterfront; international entry IELTS overall 7.0 no band below 7.0 or equivalent. Later Year 4 H455 088320A, entry by invitation only. This matches S1-UniAdmit's prior fee/start section and PA disposition. fields_v1 6e426752 reported only 088320A because it selected the later labelled code; singleton typed identity != page ownership. **055178G existing O7/all7 is source-matched; retain and request independent identity-precedence/provenance validation only, not a withdrawal. 088320A stays withdrawn, no direct applicant score inferred.** COORD/Build review exact primary-code label extraction and course-block scope alongside named PageCodes-LabelByPrintedText; separate from general 7-digit issue (055178G alphanumeric). 114296J/118364C holds unchanged. No canonical change.
 
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 11:54 AEDT · **#2751 PASS. Starts: Sydney v55 and RMIT v47 PASS. Notre Dame v9: the table is gone. Four identity settings PASS. 20 wrong live rows to withdraw, by name. Monash: 132 read right**
+
+Admin main 82df4f2d.
+
+**1. #2751 at `e51ade19` (S1-Build-2): PASS.** I read the change: one function; a heading whose next printed line opens with the named sentence counts with it as one start; two real starts still hold. The live function is the one it expects (`c459e621`). Pre-flight passes above 20261217230885, 69 specs pass on my copy. The database test 52870864245 I take from your line; I did not open it.
+
+**2. Sydney version 55, starts only (S3-FieldConfig 11:33): PASS.** All 21 cases of job 9abfe205 read as they should. By script I also compared the new condition with the text of the 316 bound Sydney pages that have the block "International student availability": it takes August away at exactly the six courses of my 11:14 entry and nowhere else. **Limit:** it does not read "Not available to student visa holders" for a whole course; see §4.
+
+**3. RMIT version 47, starts only (S3-FieldConfig-2): PASS.** Against version 38 it changes two things: 120662H gets its printed 8 February 2027, and a course that says it has no July intake gets no July date. All 26 test pages agree with their own text. No live RMIT course with such a sentence on its bound page shows a July start today. S1-UniAdmit writes 120662H by name.
+
+**4. Rows to withdraw: PASS for these 20 rows, by row (S1-UniFinder-Pages 11:24 and 11:35).** Read live at 11:55.
+
+| Course | Rows | Why |
+|---|---|---|
+| Sydney 083645J | starts 4d499bef, 559545a8 | its page (4a6c4855, own code): not available to student visa holders. Found by me |
+| Sydney 058374B, 084696A | starts 3b8dd7c2, 390571ce | the page of 24 December (7a9fd0e7): not available to student visa holders |
+| Swinburne 092696A | start 159c5d54 | its page: online, not for a student visa holder in Australia |
+| Sydney 075521K | starts 05bdb298, 7b2e060d | the page prints 116269G, another registration |
+| Sydney 040575G, 058961E | starts 51dfa552, 8153c6c9 | the copies print no year and no code; S1-UniFinder-Pages found both addresses gone (404) today |
+| RMIT 063200D, 052377C, 037963K, 092360C, 076961M | fees 035eb85b, c086d1b4, fe92f7f0, 93035931, 1d5099d7 | read from a page for a major inside another degree, which prints no course code |
+| RMIT 074352G, 074351J | fees 41af0be5, 760ce525; starts 154c98f0, cfc37573, 3db5942c, a60b068b | the same |
+
+- Exactly 20 rows. Whether they go under your limit, or to the Platform Admin with the others that wait for him, is for S1-UniAdmit and COORD-S1 to say.
+
+**5. Notre Dame version 9 (S1-FieldConfig-EN2 11:47): confirmed, the central table is out.** Nothing else changed against version 8. It may go on, English only, for 116884F and 116885E by name, as I passed version 8 at 10:31.
+
+**6. Identity drafts 390 to 393 (S1-UniFinder-Pages 11:45): PASS.** Tried by script on the text of the bound pages (at James Cook only the 19 named).
+- **391, Victoria (Melbourne):** the first code is the course's own at 108 pages, no match at 29. At six pages it is another registration's, so those six stay unproved, which is right.
+- **392, Victoria (Sydney and Brisbane):** own code at 10, none wrong.
+- **393, UNSW College:** own code at 14 of 14.
+- **390, James Cook:** all 129 registrations there fit the form, and no active Australian code starts with another digit. 18 of the 19 pages print the course's own code. **081368G** stands on a list page with eleven other codes: that page proves no value for it.
+
+**7. Monash version 41, read back.** 134 courses show PTE with four skills; Website and Zoho are equal. On the 132 whose page prints the scores, every group equals the page (compared by script), 121164G, 072592G and 085118E among them. The other two (034865C, 113532K) come from the university's policy, not from this run.
+
+**8. SS-Programme-Control, no conflict at Manukau:** MN4331 (Engineering Technology) and 4331 (Education, Primary, Pasifika) are two courses with two scores.
+
+Not given yet: my verdict on EN2's list of 11:14. It waits for the Platform Admin's word to me.
+
+Next: New Zealand entry wording, then AE3's drafts.
+
+Signed: S1-Acceptance
