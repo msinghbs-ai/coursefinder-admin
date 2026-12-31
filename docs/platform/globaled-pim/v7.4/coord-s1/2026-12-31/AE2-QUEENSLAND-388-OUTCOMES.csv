@@ -1,0 +1,389 @@
+course_code,title,status,on_sale,complete,field,reason,who
+001942A,Bachelor of Arts,active,yes,yes,Complete,,
+001944K,Bachelor of Commerce,active,yes,yes,Complete,,
+001948F,Bachelor of Economics,active,yes,yes,Complete,,
+001952K,Bachelor of Information Technology,active,yes,yes,Complete,,
+001960K,Bachelor of Urban Planning,suspended,,,Not active,not counted,
+001961J,Bachelor of Science,active,yes,yes,Complete,,
+001964F,Bachelor of Social Work,active,yes,yes,Complete,,
+002020B,Master of Commerce,active,no,no,Link,"linked page prints 082596K, not this course: older registration","S1-UniFinder-Pages, then a person"
+002041G,Master of Occupational Therapy Studies,active,yes,yes,Complete,,
+002042G,Master of Organisational Psychology,active,yes,no,Entry,"own text complete on the page, printed twice (one block for each audience, same words); applications for 22 February 2027 closed on 30 September 2026","S1-Build, EntryClause-InsideHeadingAndSameWords"
+002057M,Master of Speech Pathology Studies,active,no,no,Link,"linked page prints 111199A, not this course: older registration","S1-UniFinder-Pages, then a person"
+003854G,Graduate Diploma in Geographic Information Science,active,yes,yes,Complete,,
+003856E,Graduate Diploma in Information Technology,active,yes,yes,Complete,,
+003931K,Master of Public Health,active,no,no,Link,"linked page prints 110071C, not this course: older registration","S1-UniFinder-Pages, then a person"
+008458A,Graduate Diploma in Environmental Management,active,yes,yes,Complete,,
+008572K,Graduate Certificate in Economics,active,yes,yes,Complete,,
+008579C,Graduate Diploma in Economics,active,yes,yes,Complete,,
+008585E,Graduate Diploma in Science,active,yes,yes,Complete,,
+0100213,"Doctor of Philosophy (Architecture, creative arts, education, health, information technology, management and commerce, mathematical sciences, social and cultural studies)",active,no,no,Fee,research degree; own page prints starts and no yearly fee,none until the page prints one
+0100214,"Doctor of Philosophy (Agriculture and environmental studies, dentistry, engineering, human movement, medical studies, natural and physical sciences, pharmacy, psychology, veterinary science)",active,no,no,"Fee, Start",research page shared by two registrations; no yearly fee on it,none until the page prints one
+0100215,"Master of Philosophy (Architecture, creative arts, education, health, information technology, management and commerce, mathematical sciences, social and cultural studies)",active,no,no,Fee,research degree; own page prints starts and no yearly fee,none until the page prints one
+0100216,"Master of Philosophy (Agriculture and environmental studies, dentistry, engineering, human movement, medical studies, natural and physical sciences, pharmacy, psychology, veterinary science)",active,no,no,"Fee, Start",research page shared by two registrations; no yearly fee on it,none until the page prints one
+0100492,Bachelor of Agricultural Science,active,yes,yes,Complete,,
+0100493,Bachelor of Agribusiness/Bachelor of Agricultural Science,active,yes,yes,Complete,,
+0100690,Graduate Certificate in Cyber Security,active,no,no,Fee,"the page prints the 2027 international fee beside a domestic 2026 note; the two blocks differ only by an attribute (FEE2, 01:51)",S1-Build
+0100691,Graduate Diploma in Cyber Security,active,no,no,Fee,"the page prints the 2027 international fee beside a domestic 2026 note; the two blocks differ only by an attribute (FEE2, 01:51)",S1-Build
+0100693,Master of Cyber Security,active,yes,no,Entry,"text proved on its new public copy 0e193e1c at 18:34; one way in breaks off on the page itself after ""(see below), or""","S1-Acceptance, yes or no"
+0100883,Bachelor of Humanities/Bachelor of Laws (Honours),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+0101740,Doctor of Medicine (Ochsner),active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+0101741,Graduate Certificate in Pharmaceutical Industry Practice,active,yes,yes,Complete,,
+0101742,Bachelor of Agricultural Science (Honours),active,yes,yes,Complete,,
+0102136,Master of Urban Development and Design,active,yes,yes,Complete,,
+011168G,Graduate Certificate in Geographic Information Science,active,yes,yes,Complete,,
+011526A,"Doctor of Philosophy (Engineering, Architecture, Design, Computer Science, Physics)",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+013827E,Bachelor of Science/Bachelor of Arts,active,yes,yes,Complete,,
+013832G,Graduate Certificate in Environmental Management,active,yes,yes,Complete,,
+019886A,Bachelor of Business Management,active,yes,yes,Complete,,
+020137F,Bachelor of Arts/Bachelor of Education (Secondary),active,yes,yes,Complete,,
+020139D,Graduate Certificate in Business Administration,active,yes,yes,Complete,,
+022210G,Graduate Diploma in Business Administration,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+024647G,Graduate Diploma in Public Health,active,yes,yes,Complete,,
+025968D,Graduate Certificate in Urban Planning,active,no,no,Fee,"the page prints the 2027 international fee beside a domestic 2026 note; the two blocks differ only by an attribute (FEE2, 01:51)",S1-Build
+025980G,Graduate Diploma in Urban Planning,active,no,no,Fee,"the page prints the 2027 international fee beside a domestic 2026 note; the two blocks differ only by an attribute (FEE2, 01:51)",S1-Build
+025992D,Bachelor of Journalism,active,yes,yes,Complete,,
+025998J,Bachelor of Social Science,active,yes,yes,Complete,,
+026000G,Master of Clinical Psychology,active,yes,yes,Complete,,
+027273G,Bachelor of Information Technology/Bachelor of Arts,active,yes,yes,Complete,,
+027288A,Study Abroad,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+029209M,Bachelor of Arts/Bachelor of Social Science,active,yes,yes,Complete,,
+029214C,Bachelor of Journalism/Bachelor of Arts,active,yes,yes,Complete,,
+030134D,Graduate Certificate in Agribusiness,active,yes,yes,Complete,,
+031212J,Master of Mental Health,active,yes,yes,Complete,,
+034026J,Graduate Certificate in Biotechnology,active,yes,yes,Complete,,
+034030B,Graduate Certificate in Molecular Biology,active,yes,yes,Complete,,
+034046E,Graduate Diploma in Magnetic Resonance Technology,active,yes,yes,Complete,,
+034047D,Master of Magnetic Resonance Technology,active,yes,yes,Complete,,
+034052G,Graduate Diploma in Biotechnology,active,yes,yes,Complete,,
+034055D,Graduate Diploma in Molecular Biology,active,yes,yes,Complete,,
+037367G,Bachelor of Agribusiness,active,yes,yes,Complete,,
+037400A,Graduate Certificate in Public Health,active,yes,yes,Complete,,
+037519G,Master of Business,active,no,no,Link,"linked page prints 082595M, not this course: older registration","S1-UniFinder-Pages, then a person"
+037701K,Bachelor of International Hotel and Tourism Management,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+038553J,Graduate Certificate in Business,active,yes,yes,Complete,,
+038556F,Master of Governance and Public Policy,active,no,no,Link,"linked page prints 084724B, not this course: older registration","S1-UniFinder-Pages, then a person"
+039545A,Master of Physiotherapy Studies,active,yes,yes,Complete,,
+042119D,Bachelor of Information Technology/Bachelor of Science,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+043735E,Bachelor of Science/Bachelor of Journalism,active,yes,yes,Complete,,
+043736D,Bachelor of Communication,active,yes,yes,Complete,,
+045400A,Bachelor of Business Management/Bachelor of Information Technology,active,yes,yes,Complete,,
+045401M,Bachelor of Commerce/Bachelor of Information Technology,active,yes,yes,Complete,,
+046495C,Graduate Certificate in Information Technology,active,yes,yes,Complete,,
+048758B,Graduate Certificate in Commerce,active,yes,yes,Complete,,
+048816G,Master of Counselling,active,yes,yes,Complete,,
+049209A,Graduate Certificate in Communication,active,yes,yes,Complete,,
+050456J,Bachelor of Nursing,active,yes,yes,Complete,,
+053336D,Graduate Certificate in Interaction Design,active,yes,yes,Complete,,
+053337C,Graduate Diploma in Interaction Design,active,yes,yes,Complete,,
+055897K,Bachelor of Health Sciences,active,yes,yes,Complete,,
+056193A,Master of Museum Studies,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+058270K,Master of Economics,active,yes,yes,Complete,,
+058537K,Doctor of Clinical Dentistry,active,yes,no,Entry,"own text complete on the page, printed twice (one block for each audience, same words)","S1-Build, EntryClause-InsideHeadingAndSameWords"
+058541C,Bachelor of Midwifery,active,yes,yes,Complete,,
+058542B,Bachelor of Health Sciences (Honours),active,yes,yes,Complete,,
+059199D,Bachelor of Communication/Bachelor of Arts,active,yes,yes,Complete,,
+059200E,Bachelor of Communication/Bachelor of Journalism,active,yes,yes,Complete,,
+060311K,Master of Architecture,active,yes,yes,Complete,,
+060533G,Master of Business Administration,active,no,no,Link,"linked page prints 116551E, not this course: older registration","S1-UniFinder-Pages, then a person"
+061063B,Bachelor of Science/Bachelor of Education (Secondary),active,yes,yes,Complete,,
+061819G,Graduate Certificate in Educational Studies,active,yes,yes,Complete,,
+061825J,Bachelor of Architectural Design,active,yes,yes,Complete,,
+062633J,Graduate Certificate in Mediation and Conflict Resolution,active,yes,yes,Complete,,
+062637E,Bachelor of Nursing/Bachelor of Midwifery,active,yes,yes,Complete,,
+063937G,Bachelor of Education (Primary),active,yes,yes,Complete,,
+063939E,Master of Social Work (Qualifying),active,yes,yes,Complete,,
+064991D,Graduate Certificate in Applied Linguistics,active,yes,yes,Complete,,
+065317G,Graduate Diploma in Governance and Public Policy,active,yes,yes,Complete,,
+065330M,Graduate Certificate in Governance and Public Policy,active,yes,yes,Complete,,
+065372A,Graduate Diploma in Business Research Methods,active,yes,yes,Complete,,
+065374K,Master of Dietetics Studies,active,no,no,Link,"linked page prints 116550F, not this course: older registration","S1-UniFinder-Pages, then a person"
+066286B,Graduate Diploma in Epidemiology,active,yes,yes,Complete,,
+069418D,Master of Nursing (Graduate Entry),active,yes,yes,Complete,,
+070265F,Master of Audiology Studies,active,yes,yes,Complete,,
+070284C,Bachelor of International Studies,active,yes,yes,Complete,,
+072156F,UG Non-award Law 1603,active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+073267B,Graduate Certificate in Computer Science,active,yes,yes,Complete,,
+073268A,Graduate Diploma in Computer Science,active,yes,yes,Complete,,
+073269M,Master of Computer Science (Management),active,yes,yes,Complete,,
+073271F,Master of Global Management,active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+073272E,Master of Computer Science,active,yes,yes,Complete,,
+073759D,Bachelor of Exercise and Nutrition Sciences,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+073762J,Master of Music,active,yes,yes,Complete,,
+074243B,Bachelor of International Studies (Honours),active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+075740K,Master of Engineering Science (Management),active,yes,yes,Complete,,
+075745E,Graduate Certificate In Engineering Science,active,yes,yes,Complete,,
+076003B,Master of Engineering Science,active,yes,yes,Complete,,
+076217K,Master of Bioinformatics,active,no,no,Link,"linked page prints 108891G, not this course: older registration","S1-UniFinder-Pages, then a person"
+077438M,"Graduate Certificate in Tourism, Hotel and Event Management",active,yes,yes,Complete,,
+077443C,Master of Conservation Biology,active,yes,yes,Complete,,
+077533A,Graduate Certificate in Bioinformatics,active,yes,yes,Complete,,
+077534M,Master of Occupational Health and Safety Science,active,yes,yes,Complete,,
+077535K,Master of Urban Planning,active,yes,yes,Complete,,
+078819A,Master of Teaching (Primary),active,yes,yes,Complete,,
+078842B,Bachelor of Occupational Health and Safety Science (Honours),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+079376D,Graduate Certificate in Agricultural Science,active,yes,yes,Complete,,
+079377C,Graduate Certificate in Animal Science,active,yes,yes,Complete,,
+079378B,Graduate Certificate in Food Science and Technology,active,yes,yes,Complete,,
+079381G,Master of Agricultural Science,active,yes,yes,Complete,,
+079383E,Master of Animal Science,active,yes,yes,Complete,,
+079385C,Master of Food Science and Technology,active,yes,yes,Complete,,
+079389K,Master of Financial Mathematics,active,yes,yes,Complete,,
+079390F,Bachelor of Advanced Science (Honours),active,yes,yes,Complete,,
+079391E,Master of Agribusiness,active,yes,yes,Complete,,
+080723B,Master of Information Technology,active,yes,yes,Complete,,
+080724A,Bachelor of Engineering (Honours) and Master of Engineering,active,yes,yes,Complete,,
+080725M,Bachelor of Engineering (Honours)/Bachelor of Economics,active,yes,yes,Complete,,
+080726K,Master of Interaction Design,active,yes,yes,Complete,,
+080728G,Bachelor of Engineering (Honours)/Bachelor of Business Management,active,yes,yes,Complete,,
+080729G,Bachelor of Engineering (Honours)/Bachelor of Arts,active,yes,yes,Complete,,
+080730C,Bachelor of Engineering (Honours)/Bachelor of Science,active,yes,yes,Complete,,
+080731B,Bachelor of Engineering (Honours)/Bachelor of Information Technology,active,yes,yes,Complete,,
+080732A,Bachelor of Engineering (Honours)/Bachelor of Commerce,active,yes,yes,Complete,,
+080733M,Bachelor of Engineering (Honours)/Bachelor of Biotechnology (Honours),active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+080734K,Bachelor of Engineering (Honours),active,yes,yes,Complete,,
+080920G,Doctor of Medicine (Ochsner),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+080921G,Doctor of Medicine,active,yes,yes,Complete,,
+081216B,Bachelor of Environmental Science (Honours),active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+081640G,Bachelor of Music (Honours)/Bachelor of Education (Secondary),active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+081642F,Bachelor of Music (Honours),active,no,no,Link,"linked page prints 118472K, not this course: older registration","S1-UniFinder-Pages, then a person"
+081748G,Bachelor of Arts (Honours),active,yes,yes,Complete,,
+081749F,Bachelor of Business Management (Honours),active,yes,yes,Complete,,
+081754J,Bachelor of Commerce (Honours),active,yes,yes,Complete,,
+081755G,Bachelor of Economics (Honours),active,yes,yes,Complete,,
+081756G,Bachelor of Journalism (Honours),active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+081757F,Bachelor of Social Science (Honours),active,yes,yes,Complete,,
+081758E,Bachelor of Communication (Honours),active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+082504G,"Research Study Abroad (Agriculture and environmental studies, dentistry, engineering, human movement, medical studies, natural and physical sciences, pharmacy, psychology, veterinary science)",active,no,no,"Fee, Start",own page for research visitors; no fee and no dated start,none until the page prints them
+082595M,Master of Business,active,yes,yes,Complete,,
+082596K,Master of Commerce,active,yes,yes,Complete,,
+082599G,Master of Economics and Public Policy,active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+082600G,Master of Health Economics,active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+082601G,Master of International Economics and Finance,active,yes,yes,Complete,,
+082602F,"Master of Tourism, Hotel and Event Management",active,yes,yes,Complete,,
+082603E,Master of Laws,active,yes,yes,Complete,,
+082604D,Master of Applied Linguistics,active,yes,yes,Complete,,
+082608M,Master of Educational Studies,active,yes,yes,Complete,,
+082609K,Master of Conservation Science,active,yes,yes,Complete,,
+082610F,Master of Bioinformatics Research Extensive,active,yes,yes,Complete,,
+082611E,Master of Biotechnology,active,yes,yes,Complete,,
+082612D,Master of Molecular Biology,active,yes,yes,Complete,,
+082613C,Bachelor of Laws (Honours),active,yes,yes,Complete,,
+082614B,Bachelor of Arts/Bachelor of Laws (Honours),active,no,no,Link,"linked page prints 081748G, not this course: older registration","S1-UniFinder-Pages, then a person"
+082615A,Bachelor of Business Management/Bachelor of Laws (Honours),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+082616M,Bachelor of Commerce/Bachelor of Laws (Honours),active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+082618J,Bachelor of Journalism/Bachelor of Law (Honours),active,no,no,Link,"linked page prints 103508D, not this course: older registration","S1-UniFinder-Pages, then a person"
+082620D,Bachelor of Dental Science (Honours),active,yes,no,Entry,"own text complete on the page, printed twice (one block for each audience, same words); applications for 22 February 2027 closed on 30 September 2026","S1-Build, EntryClause-InsideHeadingAndSameWords"
+082621C,Bachelor of Occupational Therapy (Honours),active,yes,yes,Complete,,
+082622B,Bachelor of Physiotherapy (Honours),active,yes,yes,Complete,,
+082623A,Bachelor of Speech Pathology (Honours),active,yes,yes,Complete,,
+082624M,Bachelor of Exercise and Sport Science (Honours),active,yes,yes,Complete,,
+082625K,"Bachelor of Health, Sport and Physical Education (Honours)",active,yes,yes,Complete,,
+082626J,Bachelor of Pharmacy (Honours),active,yes,yes,Complete,,
+082628G,Bachelor of Biotechnology (Honours),active,no,no,Link,"linked page prints 102787M, not this course: older registration","S1-UniFinder-Pages, then a person"
+082629F,Bachelor of Environmental Management (Honours),active,yes,yes,Complete,,
+082631A,Bachelor of Veterinary Science (Honours),active,yes,yes,Complete,,
+082958M,Bachelor of Science (Honours),active,yes,yes,Complete,,
+082960F,Bachelor of Nursing (Honours),active,yes,yes,Complete,,
+082962D,Bachelor of Information Technology (Honours),active,yes,yes,Complete,,
+082963C,Bachelor of Midwifery (Honours),active,yes,yes,Complete,,
+084714D,Bachelor of Education (Primary) (Honours),active,yes,yes,Complete,,
+084715C,Bachelor of Psychological Science (Honours),active,yes,yes,Complete,,
+084716B,Bachelor of Urban Planning (Honours),active,yes,yes,Complete,,
+084718M,Graduate Certificate in Economics Studies,active,yes,yes,Complete,,
+084722D,Master of Environmental Management,active,yes,yes,Complete,,
+084723C,Master of Geographic Information Science,active,yes,yes,Complete,,
+084724B,Master of Governance and Public Policy,active,yes,yes,Complete,,
+085242A,"Master of Philosophy (Agriculture, Land and Food Sciences, Veterinary Sciences)",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+085243M,"Master of Philosophy (Science, Engineering, Information Technology and Architecture)",active,no,no,Link,"linked page prints 0100215, 0100216, not this course: older registration","S1-UniFinder-Pages, then a person"
+085246G,"Doctor of Philosophy (Arts, Humanities and Social Sciences, Business, Economics and Law)",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+085247G,"Doctor of Philosophy (Agriculture, Land and Food Sciences, Veterinary Sciences)",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+085248F,"Doctor of Philosophy (Science, Engineering, Information Technology and Architecture)",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+085249E,"Doctor of Philosophy (Health and Behavioural Sciences, Medicine and Biomedical Sciences",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+085539F,Bachelor of Social Work (Honours),active,yes,yes,Complete,,
+085548E,Master of Molecular Biology Research Extensive,active,yes,yes,Complete,,
+085552J,Master of Biotechnology Research Extensive,active,yes,yes,Complete,,
+087882G,Bachelor of Equine Science,active,no,no,Not offered,"own page: discontinued from Semester 1, 2024","a person, Layer 4 (not offered)"
+087884F,Bachelor of Sustainable Agriculture,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+087886D,Bachelor of Veterinary Technology,active,yes,yes,Complete,,
+087888B,Bachelor of Wildlife Science,active,yes,yes,Complete,,
+087889A,Bachelor of Agribusiness/Bachelor of Wildlife Science,active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+088347A,Bachelor of Mathematics,active,yes,yes,Complete,,
+088348M,Bachelor of Mathematics/Bachelor of Arts,active,yes,yes,Complete,,
+088349K,Bachelor of Mathematics/Bachelor of Commerce,active,yes,yes,Complete,,
+088350F,Bachelor of Mathematics/Bachelor of Economics,active,yes,yes,Complete,,
+088351E,Bachelor of Mathematics/Bachelor of Education (Secondary),active,yes,yes,Complete,,
+088352D,Bachelor of Mathematics/Bachelor of Science,active,yes,yes,Complete,,
+088353C,Bachelor of Engineering (Honours)/Bachelor of Mathematics,active,yes,yes,Complete,,
+088354B,Bachelor of Advanced Finance and Economics (Honours),active,yes,yes,Complete,,
+089169F,Master of Applied Econometrics,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+089174J,Master of International Relations,active,yes,yes,Complete,,
+089175G,Graduate Certificate in International Relations,active,yes,yes,Complete,,
+089178E,Master of Peace and Conflict Studies,active,yes,yes,Complete,,
+089179D,Graduate Certificate in Peace and Conflict Studies,active,yes,yes,Complete,,
+089657A,Bachelor of Business Management/Bachelor of Communication,active,yes,yes,Complete,,
+089658M,Bachelor of Music (Honours)/Bachelor of Arts,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+089659K,Bachelor of Music (Honours)/Bachelor of Science,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+089661E,Master of Communication,active,yes,yes,Complete,,
+089662D,Research Exchange,active,no,no,"Fee, Start",own page for research visitors; no fee and no dated start,none until the page prints them
+090307B,Master of Educational Studies,active,no,no,Link,"linked page prints 082608M, not this course: older registration","S1-UniFinder-Pages, then a person"
+091252D,Bachelor of Criminology and Criminal Justice (Honours),active,no,no,Link,"linked page prints 110459E, not this course: older registration","S1-UniFinder-Pages, then a person"
+091253C,Bachelor of Mathematics/Bachelor of Business Management,active,yes,yes,Complete,,
+092440C,Bachelor of Biomedical Science,active,yes,yes,Complete,,
+092441B,Bachelor of Biomedical Science/Bachelor of Science,active,yes,yes,Complete,,
+092442A,"Bachelor of Politics, Philosophy and Economics (Honours)",active,yes,yes,Complete,,
+092443M,Bachelor of Clinical Exercise Physiology (Honours),active,yes,yes,Complete,,
+092444K,Bachelor of Advanced Humanities (Honours),active,yes,yes,Complete,,
+092445J,Bachelor of Equine Science (Honours),active,no,no,"Fee, Start",linked address is the 2026 edition; prints 2026 only,S1-UniFinder-Pages
+092447G,Bachelor of Wildlife Science (Honours),active,yes,yes,Complete,,
+092449E,Master of Advanced Economics,active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+092452K,Master of International Relations/Master of International Law,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+092454G,Master of Data Science,active,yes,yes,Complete,,
+092458D,Master of Psychology,active,yes,no,Entry,"own text complete on the page, printed twice (one block for each audience, same words); applications for 22 February 2027 closed on 30 September 2026","S1-Build, EntryClause-InsideHeadingAndSameWords"
+093154A,Master of Engineering,active,no,no,Link,"linked page prints 076003B, not this course: older registration","S1-UniFinder-Pages, then a person"
+093730G,"Graduate Certificate in Writing, Editing and Publishing",active,yes,yes,Complete,,
+093732E,"Master of Writing, Editing and Publishing",active,yes,yes,Complete,,
+094108K,Bachelor of Mathematics (Honours),active,yes,yes,Complete,,
+094109J,Bachelor of Veterinary Technology (Honours),active,yes,yes,Complete,,
+094110E,Graduate Certificate in Sustainable Energy,active,yes,yes,Complete,,
+094111D,Graduate Diploma in Sustainable Energy,active,yes,no,Entry,"own text complete on the page, printed twice (one block for each audience, same words)","S1-Build, EntryClause-InsideHeadingAndSameWords"
+094112C,Master of Sustainable Energy,active,yes,yes,Complete,,
+094715J,Master of Teaching (Secondary),active,yes,yes,Complete,,
+094716G,Doctor of Veterinary Clinical Science,active,no,no,Fee,own page prints starts and no yearly fee (residency),none until the page prints one
+095077D,Bachelor of Biomedical Science (Honours),active,yes,yes,Complete,,
+095578E,Master of International Relations/Master of Peace and Conflict Studies,active,yes,no,Entry,"own text complete on the page, printed twice (one block for each audience, same words)","S1-Build, EntryClause-InsideHeadingAndSameWords"
+096015K,Bachelor of Advanced Business (Honours),active,yes,yes,Complete,,
+096016J,Graduate Certificate in Entrepreneurship and Innovation,active,yes,yes,Complete,,
+096017G,Master of Entrepreneurship and Innovation,active,yes,yes,Complete,,
+096359G,Bachelor of Computer Science,active,yes,yes,Complete,,
+096361C,Bachelor of Computer Science/Bachelor of Science,active,yes,yes,Complete,,
+096362B,Bachelor of Engineering (Honours)/Bachelor of Computer Science,active,yes,yes,Complete,,
+096363A,Bachelor of Mathematics/Bachelor of Computer Science,active,yes,yes,Complete,,
+096592K,Master of International Economics and Finance/Master of Commerce,active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+096808K,Master of International Commercial Law,active,no,no,"Fee, Start",own programme register page; no fee and no start on it,none until the page prints them
+098320G,Master of Pharmaceutical Industry Practice,active,yes,yes,Complete,,
+098321F,Master of Environmental Health Sciences,active,yes,yes,Complete,,
+098322E,Graduate Diploma in Environmental Health Sciences,active,yes,yes,Complete,,
+098326A,Bachelor of Business Management/Bachelor of Arts,active,yes,yes,Complete,,
+098327M,Bachelor of Business Management/Bachelor of Commerce,active,yes,yes,Complete,,
+098328K,Bachelor of Business Management/Bachelor of Economics,active,yes,yes,Complete,,
+098330E,Bachelor of Business Management/Bachelor of Education (Secondary),active,yes,yes,Complete,,
+098332C,Bachelor of Business Management/Bachelor of Journalism,active,yes,yes,Complete,,
+098333B,Bachelor of Business Management/Bachelor of Science,active,yes,yes,Complete,,
+098334A,Bachelor of Commerce/Bachelor of Arts,active,yes,yes,Complete,,
+098335M,Bachelor of Commerce/Bachelor of Economics,active,yes,yes,Complete,,
+098336K,Bachelor of Commerce/Bachelor of Science,active,yes,yes,Complete,,
+099125B,Master of Sustainable Energy (Management),active,yes,yes,Complete,,
+099432B,Master of Science,active,yes,yes,Complete,,
+099450M,Master of Quantum Technology,active,yes,yes,Complete,,
+102479A,Bachelor of Pharmacy (Honours),active,no,no,Link,"linked page prints 082626J, not this course: older registration","S1-UniFinder-Pages, then a person"
+102784C,Bachelor of Computer Science (Honours),active,yes,yes,Complete,,
+102785B,Bachelor of Design,active,yes,yes,Complete,,
+102786A,Bachelor of Biotechnology,active,yes,yes,Complete,,
+102787M,Bachelor of Biotechnology (Honours),active,yes,yes,Complete,,
+102788K,Bachelor of Environmental Science,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+102790E,Bachelor of Computer Science/Bachelor of Business Management,active,yes,yes,Complete,,
+102791D,Bachelor of Computer Science/Bachelor of Commerce,active,yes,yes,Complete,,
+102796K,Master of Physiotherapy,active,no,no,Link,"linked page prints 039545A, not this course: older registration","S1-UniFinder-Pages, then a person"
+103152E,Bachelor of Computer Science / Master of Cyber Security,active,no,no,Fee,"the page prints the 2027 international fee beside a domestic 2026 note; the two blocks differ only by an attribute (FEE2, 01:51)",S1-Build
+103153D,"Bachelor of Arts / Bachelor of Tourism, Hospitality and Event Management",active,yes,yes,Complete,,
+103154C,Bachelor of Arts / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+103155B,Bachelor of Computer Science / Bachelor of Arts,active,yes,yes,Complete,,
+103156A,Bachelor of Economics / Bachelor of Arts,active,yes,yes,Complete,,
+103157M,Bachelor of Engineering (Honours) / Bachelor of Biotechnology,active,yes,yes,Complete,,
+103158K,Bachelor of Computer Science / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+103162C,Bachelor of Business Management / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+103163B,"Bachelor of Business Management/ Bachelor of Tourism, Hospitality and Event Management",active,yes,yes,Complete,,
+103164A,Bachelor of Commerce / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+103165M,Bachelor of Economics / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+103166K,Bachelor of Economics / Bachelor of Science,active,yes,yes,Complete,,
+103167J,Bachelor of Science / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+103168H,"Bachelor of Tourism, Hospitality and Event Management",active,yes,yes,Complete,,
+103169G,Bachelor of Computer Science / Master of Data Science,active,yes,yes,Complete,,
+103507E,Bachelor of Humanities / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+103508D,Bachelor of Journalism / Bachelor of Laws (Honours),active,yes,yes,Complete,,
+104903G,Bachelor of Business Management / Bachelor of Design,active,yes,yes,Complete,,
+105112H,Master of Business Psychology,active,no,no,Link,"linked page prints 117991F, not this course: older registration","S1-UniFinder-Pages, then a person"
+105698K,Graduate Certificate in Conservation Biology,active,yes,yes,Complete,,
+105700K,Graduate Diploma in Financial Mathematics,active,yes,yes,Complete,,
+106960D,Master of Occupational Hygiene,active,yes,yes,Complete,,
+106961C,Master of Occupational Hygiene/Master of Occupational Health and Safety Science,active,yes,yes,Complete,,
+108042D,Graduate Diploma in Arts in Translation and Interpreting,active,yes,yes,Complete,,
+108043C,Master of Arts in Translation and Interpreting,active,yes,yes,Complete,,
+108878D,Master of Chemical Engineering (Professional),active,yes,yes,Complete,,
+108880K,Master of Civil Engineering (Professional),active,yes,yes,Complete,,
+108881J,Master of Electrical Engineering (Professional),active,yes,yes,Complete,,
+108882H,Master of Materials and Manufacturing Engineering (Professional),active,yes,yes,Complete,,
+108883G,Master of Mechanical Engineering (Professional),active,yes,yes,Complete,,
+108884F,Master of Software Engineering (Professional),active,yes,yes,Complete,,
+108885E,Master of Urban Water Engineering (Professional),active,yes,yes,Complete,,
+108886D,Graduate Diploma in Agribusiness,active,yes,yes,Complete,,
+108888B,Graduate Diploma in Agricultural Science,active,yes,yes,Complete,,
+108889A,Master of Food Science and Technology Research Extensive,active,yes,yes,Complete,,
+108890H,Graduate Diploma in Bioinformatics,active,yes,yes,Complete,,
+108891G,Master of Bioinformatics,active,yes,yes,Complete,,
+110070D,Master of Epidemiology,active,yes,yes,Complete,,
+110071C,Master of Public Health,active,yes,yes,Complete,,
+110458F,Bachelor of Criminology and Criminal Justice,active,yes,yes,Complete,,
+110459E,Bachelor of Criminology and Criminal Justice (Honours),active,yes,yes,Complete,,
+110460A,Bachelor of Criminology and Criminal Justice/Bachelor of Arts,active,yes,yes,Complete,,
+111199A,Master of Speech Pathology Studies,active,yes,yes,Complete,,
+111200B,Bachelor of Computer Science / Bachelor of Economics,active,yes,yes,Complete,,
+112562A,Master of Bioengineering (Professional),active,yes,yes,Complete,,
+113389A,Graduate Certificate in Urban Development and Design,active,yes,yes,Complete,,
+113725A,Master of Clinical Neuropsychology and Clinical Psychology,active,yes,yes,Complete,,
+113750M,Bachelor of Behavioural Science (exit award only),active,no,no,Not offered,exit award in its registered title; no entry of its own,"a person, Layer 4 (not offered)"
+113751K,Bachelor of Pharmaceutics and Therapeutic Science (exit award only),active,no,no,Not offered,exit award in its registered title; no entry of its own,"a person, Layer 4 (not offered)"
+113752J,Bachelor of Rehabilitation Studies (exit award only),active,no,no,Not offered,exit award in its registered title; no entry of its own,"a person, Layer 4 (not offered)"
+113753H,Bachelor of Criminal Justice (exit award only),active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+113791B,Bachelor of Human Movement and Nutrition Sciences,active,yes,yes,Complete,,
+113792A,Bachelor of Human Movement and Nutrition Sciences (Honours),active,yes,yes,Complete,,
+113793M,Bachelor of Human Movement and Nutrition Sciences / Bachelor of Business Management,active,yes,yes,Complete,,
+113794K,"Bachelor of Human Movement and Nutrition Sciences / Bachelor of Tourism, Hospitality and Event Management",active,yes,yes,Complete,,
+113795J,Bachelor of Human Movement and Nutrition Sciences / Bachelor of Journalism,active,yes,yes,Complete,,
+113796H,Bachelor of Human Movement and Nutrition Sciences / Bachelor of Arts,active,yes,yes,Complete,,
+114237J,Graduate Certificate in Finance and Investment Management,active,yes,yes,Complete,,
+114238H,Master of Finance and Investment Management,active,yes,yes,Complete,,
+114806C,Bachelor of Information Technology / Bachelor of Design,active,yes,yes,Complete,,
+114807B,Graduate Certificate in Museum Studies,active,no,no,Not offered,"own programme page: ""no longer available""","a person, Layer 4 (not offered)"
+114808A,Graduate Certificate in Magnetic Resonance Technology,active,yes,yes,Complete,,
+116543E,Bachelor of Music/Bachelor of Science,active,yes,yes,Complete,,
+116544D,Bachelor of Human Movement and Nutrition Sciences / Bachelor of Science,active,yes,yes,Complete,,
+116545C,Bachelor of Music,active,yes,yes,Complete,,
+116546B,Bachelor of Music/ Bachelor of Education (Secondary),active,yes,yes,Complete,,
+116547A,Bachelor of Music/Bachelor of Arts,active,yes,yes,Complete,,
+116548M,Bachelor of Nutrition Sciences,active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+116549K,Bachelor of Nutrition Sciences / Master of Dietetics Studies,active,yes,yes,Complete,,
+116550F,Master of Dietetics Studies,active,yes,yes,Complete,,
+116551E,Master of Business Administration,active,yes,yes,Complete,,
+116761F,"Study Abroad - Master of Philosophy (Agriculture and environmental studies, dentistry, engineering, human movement, medical studies, natural and physical sciences, pharmacy, psychology, veterinary science)",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+116769J,"Study Abroad - Doctor of Philosophy (Agriculture and environmental studies, dentistry, engineering, human movement, medical studies, natural and physical sciences, pharmacy, psychology, veterinary science)",active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+116770E,"Research Exchange and Study Abroad (Agriculture and environmental studies, dentistry, engineering, human movement, medical studies, natural and physical sciences, pharmacy, psychology, veterinary science)",active,no,no,Link,linked page prints no course code,S1-UniFinder-Pages
+117050G,Bachelor of Human Movement and Nutrition Sciences / Bachelor of Information Technology,active,yes,yes,Complete,,
+117051F,Bachelor of Commerce / Diploma in Languages,active,yes,yes,Complete,,
+117052E,Bachelor of Business Management / Diploma in Languages,active,yes,yes,Complete,,
+117053D,Bachelor of Engineering (Honours) / Diploma in Languages,active,yes,yes,Complete,,
+117054C,Master of Philosophy (Natural and Physical Sciences),active,no,no,Link,"linked page prints 0100215, 0100216, not this course: older registration","S1-UniFinder-Pages, then a person"
+117060E,Doctor of Philosophy (Natural and Physical Sciences),active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+117061D,Doctor of Philosophy (Information Technology),active,no,no,Link,"linked page prints 0100213, 0100214, not this course: older registration","S1-UniFinder-Pages, then a person"
+117062C,Master of Philosophy (Engineering and Related Technologies),active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+117063B,Doctor of Philosophy (Engineering and Related Technologies),active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+117064A,Master of Philosophy (Information Technology),active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+117990G,Graduate Diploma in Business Psychology (exit award),active,no,no,Not offered,exit award in its registered title; no entry of its own,"a person, Layer 4 (not offered)"
+117991F,Master of Business Psychology,active,yes,yes,Complete,,
+118294A,Bachelor of Music / Diploma in Languages,active,yes,yes,Complete,,
+118472K,Bachelor of Music (Honours),active,yes,yes,Complete,,
+118937D,Bachelor of Music / Bachelor of Business Management,active,yes,yes,Complete,,
+118938C,Bachelor of Music/ Bachelor of Mathematics,active,yes,yes,Complete,,
+118939B,Bachelor of Mathematics/ Master of Data Science,active,yes,yes,Complete,,
+119282H,Bachelor of Human Movement and Nutrition Sciences / Diploma in Languages,active,yes,yes,Complete,,
+120530J,Graduate Certificate in Learning Studies (Primary),active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+120531H,Graduate Certificate in Learning Studies (Secondary),active,no,no,Link,linked page is not this course's,S1-UniFinder-Pages
+121167D,Bachelor of Medical Science / Doctor of Medicine,inactive,,,Not active,not counted,
+121168C,Bachelor of Medical Science (Exit award),active,yes,no,Entry,exit award on the page of the combined degree; that page prints another active course,"a person, Layer 4"
+121169B,Bachelor of Pharmaceutics and Therapeutic Science / Doctor of Pharmacy,active,yes,yes,Complete,,
+121788H,Bachelor of Urban Planning,active,yes,yes,Complete,,
+121789G,Bachelor of Built Environment and Design (Honours),active,yes,yes,Complete,,
+121790C,Bachelor of International Studies / Diploma in Languages,active,no,no,Fee,"the page prints the 2027 international fee beside a domestic 2026 note; the two blocks differ only by an attribute (FEE2, 01:51)",S1-Build
+121791B,Master of Human Resource Management,active,yes,yes,Complete,,
+121792A,Graduate Diploma in Human Resource Management,active,no,no,Link,no page linked,S1-UniFinder-Pages
