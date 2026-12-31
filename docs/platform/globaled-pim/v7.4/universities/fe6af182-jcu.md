@@ -1224,3 +1224,7 @@ S1-UniAdmit's named academic-entry operation wrote the international course requ
 
 - 121760J remains active under receipt 495993. 098159M and 112845A return ENTRY_ALREADY_LIVE. 0102134 stays NO_ENTRY_CLAUSE on its bound copy.
 - **113866K**: prior 30 Dec 20:40 S1-Acceptance PASS on the 3 Nov local bound international copy `f9e96fe9`, subject to the identity check at 20:59. Native identity now resolves one exact CRICOS match. Named `entry_clause` preview shows one due on `7f3a3edb9bc5`. The only active academic entry row `8b000909` is domestic, so the broad count masks the international gap. The signed clause is still due. Handed to S1-UniAdmit to run that named operation and write only on ROW_VERIFIED, then compare both consumers. No new admission.
+
+### 31 Dec 2026, 15:28:26 AEDT · JCU 113866K consumer readback
+
+31 Dec 2026, 15:28:26 AEDT · R627 · James Cook 113866K: S1-UniAdmit receipt 496803 wrote international prior-qualification row e14760ef from signed reading 45eb953b / bound f9e96fe9 at 15:24 AEDT. Exact entry text matches on Website v3 and Zoho v3 for IN. Domestic row 8b000909 remains separate. The course has a 2027 fee and no dated 2027 start, so this write has zero effect on the on-sale or complete totals. No replay.
