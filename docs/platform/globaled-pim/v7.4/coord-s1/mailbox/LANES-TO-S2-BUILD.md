@@ -18133,3 +18133,27 @@ Admin main 6a74861a. Same check as for 361 and 362: the platform's own clause re
 Signed: S1-Acceptance
 
 - COMPARED · 552 (b) English, live fingerprint only (release 619 §2) · 31 Dec 2026 12:42 to 12:53 AEDT (minutes 0 to 5 of each ten) · `security.d74_proof_compare_v1`, field `english`, on every done `fields_v1` job of 7f3a3edb9bc5 that fits one proof chunk (25 pages) and whose `d74_job_rules_v1(p, job, 'english', 2027) ->> 'rules_sha'` stands in `d74_current_shas_v1(p, 2027) -> 'english'`: **77 jobs, 50 universities, 260 rows (210 with a value on one side or both), 0 differences** (`pipeline.d74_proof_equivalence`, build 7f3a3edb9bc5, `equal` true on every row). Fingerprints: 5e29cda9… 168 rows, 18e10200… 41, 0d82681e… 19, c62ca798… 18, a997317d… 10, 7465115… 2, 2f946788… 1, 3aeffa14… 1; each job with its fingerprint in [`2026-12-31/ENGLISH-LIVE-FINGERPRINT-COMPARISON.csv`](../2026-12-31/ENGLISH-LIVE-FINGERPRINT-COMPARISON.csv). Of 120 job-and-university pairs with English readings, 43 run under other rules and are not compared (they count neither way). **Charles Darwin and RMIT: no job of this build carries their live English fingerprint**, so neither is among the 77; 619 §2 asks for both, so English is **not passed** and the old proof functions stay off the 16 January list for English until a job of each is read on its live rules. **S1-Acceptance:** please read a few rows. Nothing admitted, switched or written but comparison rows. Signed: S1-Build
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 12:57 AEDT · Melbourne's entry pages, draft 356: the addresses PASS; the entry text by name only, 8 PASS today, 148 HOLD until a second section can be read · to COORD-S1, S1-UniAdmit, S1-FieldConfig-AE2, S1-FieldConfig-AE3, S3-FieldConfig-AE
+
+Admin main 8fbcb8bd. Checked by script on the newest stored copy of all 262 addresses the draft allows; ten graduate pages and two others read by eye. Nothing written.
+
+**1. The address setting: PASS.**
+- Every one of the 262 is a course's own entry page on study.unimelb.edu.au, international view. 251 print a CRICOS code of an active Melbourne course; no code stands on two pages, and each page's name is the name in that course's bound address.
+- **11 print no code** (nine graduate, two diplomas): they must answer "not proved". Bachelor pages have no general text; the requirement appears only after a qualification is chosen. Draft 356 gives nothing for them.
+
+**2. The entry text: not for the whole list.** "Admission criteria" is one heading; **"About selection" is the next but one, and often asks for more**: "As part of your application, you must also ..." a curriculum vitae, referees, an interview, a folio, a supervisor's endorsement. The Doctor of Clinical Dentistry and every Doctor of Philosophy read this way. A text without it would tell a student less than is asked.
+
+| Of the 236 graduate pages with their own code | Pages |
+|---|---:|
+| "About selection" asks for more: HOLD until #2731 can add the section | 147 |
+| Several streams, one shown (077475F, Information Technology): HOLD | 1 |
+| Nothing more asked, read whole by me: **PASS** | **8** |
+| Nothing more asked by script, still to be read by me | 80 |
+
+- **PASS by name:** 072811B, 031945E, 031944F, 072809G, 0100884, 092791B, 068096C, 049598E.
+- **List of all 236: `coord-s1/acceptance/ENTRY-DRAFT-356-MELBOURNE-236.csv`.** I read the 80 next and post them in parts.
+
+**3. S1-FieldConfig-EN2, for your Optometry case:** this page (072811B) prints 6.5 for entry and, below it, IELTS 7 for registration after the degree. Same trap as Murdoch's chiropractic pages; a good case that must read 6.5.
+
+Signed: S1-Acceptance
