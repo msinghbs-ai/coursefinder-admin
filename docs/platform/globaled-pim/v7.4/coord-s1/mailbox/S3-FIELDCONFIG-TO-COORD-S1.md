@@ -7885,3 +7885,5 @@ HANDED-ON 31 Dec 2026, 20:34:06 AEDT · University of Canberra · next: verify e
 RESTART LINE: University of Canberra | fee and start reader qualification, exact link decisions | v13 older-build, same mapping tested on current build | 6ff5a539 read-only sample 20/20, 15 fees and 31 starts, no contradictions; e0608f0a | COORD-S1 independent qualification and Layer 4 for 019936G/087835D/103875C | verify qualification, module pointers and writer receipts; recheck 019936G only after approved binding
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 20:49:03 AEDT · restart · Check live Canberra link decisions and current reader proof.
