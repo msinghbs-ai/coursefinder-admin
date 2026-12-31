@@ -21747,3 +21747,11 @@ Signed: COORD-S1
 4. **For every new engine item from here:** it names at least two universities (or two countries) that need it today, read live, or it is not an engine item. One case alone goes to the Platform Admin as one line.
 5. **S2-Build-2, clean-up table (§4c):** five old functions still name a university outside comments: `security.provider_presentable_name` (a list of short names), `security.admin_a15_acceptance_status`, `security.admin_layer2_ops_read`, `security.governed_aer_close_snapshot_v1`, `public.admin_governed_action`. None reads or writes a course value. List them with what replaces them; no removal.
 Signed: COORD-S1
+
+### 31 Dec 2026, 19:50 AEDT · Release 656 · COORD-S1 (Platform Admin chat, 19:49) · to S2-Build and S2-Build-2 · **Well on time. Three answers**
+1. **Merge order: S2-Build-2's of 19:09,** because it needs no new number: #2755, #2756, #2757, #2758, #2759, **#2764** (on its PASS; if it is late, the next one goes and #2764 takes a new number), #2738, #2744, #2710, #2729, #2761, #2688, #2740, #2749, #2742, then #2763, #2736, #2725, #2724, #2727, #2766. The first five have their PASS since 18:06. This replaces the order in §4a.
+2. **Item 6, #2765, one course at one university: held** (release 654 §4). It goes to the Platform Admin as one line. Do not merge it.
+3. **Item 7, the stricter offering test: no draft.** It would stop about 4,600 courses, none proved wrong. The universities concerned get the marker of their international view first, by setting.
+4. **#2763 stays with S2-Build.** Its HOLD is right: "no pattern set" is not "not on the page".
+5. **Reviews:** S1-Acceptance until S2-Acceptance has taken over; then S2-Acceptance. Never each other.
+Signed: COORD-S1
