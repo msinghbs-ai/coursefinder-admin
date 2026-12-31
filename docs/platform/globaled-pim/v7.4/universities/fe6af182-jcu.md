@@ -1232,3 +1232,17 @@ S1-UniAdmit's named academic-entry operation wrote the international course requ
 ### 31 Dec 2026, 15:36:15 AEDT · R637 · James Cook saved v26 manifest and cases
 
 31 Dec 2026, 15:36:15 AEDT · R637 · James Cook v26: resubmitted the 41 case copies using the saved mapping directly. Manifest 4a8ba47c records mapping version 26 and SHA f48a9d5290a04a44817abe92110037478e590295f86c33357f006a12295c76e9. Reused 41 same-input current-build outputs on 7f3a3edb9bc5, 0 failures. 7/7 fee and 18/18 intake native verdicts passed. COORD-S1/S1-Acceptance to qualify that exact job and switch if accepted. 121754G remains gated for start; its fee remains held.
+
+### 31 Dec 2026, 16:03:34 AEDT · S3-FieldConfig-EN R634 · JCU English policy gap follow-through
+
+31 Dec 2026, 16:03:07 AEDT · EN JCU: 116/129 scored, 13 gaps (8 on-sale): 11 unqualified and two unbound 047821G/075191A. Current 8/8 signed stored pages (31390a08, build 7f3a3edb9bc5, 0 failed/reused; all same hash) plus four current 9dbbadb9. New exact pairs outside EN2 v23: 121155H 45a7a8e6 Band 3c O7/all7; 121760J 152b6bab Band 2 O6.5/all6 (on-sale). Schedule II 961d8709 exact columns; #2750 direct companion basis null 11/11, #2729 READY not LIVE. v23 9 existing candidate names retained; 121155H school-subject guard; 113584J conflict independent review, 3b unnamed band hold. 0101385/0102134 literal numeric CRICOS in source despite empty extracted codes; identity must pass. No draft/switch/write/gain, 0 capture/AI. COORD/S1-Acceptance/EN2 handoff 72e1e57c. Lesson: verify exact title coverage of policy draft, and re-read only older signed hashes; provider-wide policy not a single-course companion.
+
+| Exact gap codes | Current reason / owner |
+|---|---|
+| 0101385,0102134,074894M,085458G,092515M | v23 EN2 title selected source Band 1/2, school English test confusion; #2729 current-reader and school-subject guard, separate independent acceptance |
+| 076291M,081132F,121157F,121754G | Existing v23 clear pre-image case; native unqualified, independent review/current image first |
+| 121155H | New candidate not in v23, single own CRICOS Band 3c; school-subject guard + independent proof |
+| 121760J | New candidate not in v23, single own CRICOS Band 2; on-sale; independent proof |
+| 047821G,075191A | NO_BOUND_PAGE; UniFinder exact official course source, no assumption of offering or archive |
+
+Exact handoff shared commit 72e1e57c9f2cdd851f490a496753f086b0a61b0368. Read counts 8 new stored, 4 existing same build; 0 Firecrawl, 0 AI, estimated container US$0.004. 11/11 native companion basis null. The Google Drive James Cook 2027 E12:J12/L12 and AU53 H48 updated, 8/8 targets and formatting/metadata plus 28/28 untouched neighbour cells read back. No visual rendering. No switch or admission. Keep HANDED-ON until independent policy-selector qualification/activation, preserve other modules.
