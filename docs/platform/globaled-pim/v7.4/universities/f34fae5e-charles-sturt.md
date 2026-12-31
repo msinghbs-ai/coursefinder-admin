@@ -788,3 +788,61 @@ Exact 52 unscored keys from current proof gate; each classification is a pipelin
 
 ## English 107952G independent changed-copy decision · 31 Dec 2026, 09:58:04 AEDT
 31 Dec 2026, 09:58:04 AEDT · EN CSU priority case 107952G: S1-Acceptance 09:46 independently confirms new stored 29 Dec source f53bcf07-d404-424c-9fcd-6c9455c60573 / signed 6579589e-c2f4-4f0e-bfd2-46509290c076 SHA 531730f58c3ed9d7b9c082e57eacf86994f8b706f11a55d9e789708c2a5aebec prints exact course code and Standard ELP, prior negative superseded; central 7e204c08 Academic IELTS 6.0 overall / all skills 6.0. Current bound copy still 3de9a010-b048-4d16-a956-34ff8fbeac86 exact_title, current read-only admit_now_english_proofs_v1 returns NO_ENGLISH_ON_PAGE, job 12327287-5cef-4be0-b0b6-70b6cb6e1c9c. S1-UniFinder-Pages to govern newer copy binding as directed 09:46; S1-UniAdmit only after #2729 LIVE and independent qualification. PR #2729 checked OPEN/not merged this run. Other three standard ELP 107739A/961e89dd,117250K/c161445a,117253G/73b83418 are correctly bound CRICOS and all same NO_ENGLISH_ON_PAGE on 12327287, not eligible from direct page reader. 120702E and 010599C settled as no numerical university score per S1-Acceptance 09:46, no guessed nursing score. CSU 15/67 scored, 52 gap reasons in prior withdrawal/source ledger; v7 older, v28 HOLD. No new read, capture, rule, draft, switch, admission or replay. Lesson: changed copy overturns prior absence; keep source-backed policy pair, exact selected bind and live policy route separate.
+
+## 31 Dec 2026, 14:53:03 AEDT · English R633 mandated claim, exact current census
+31 Dec 2026, 14:53:03 AEDT · CSU English R633 takeover: 67 active, 15 scored/52 gaps; 36 on sale, 5 all-four complete before/after, all 23 on-sale blanks NO_ENGLISH_ON_PAGE (standard ELP scope or prior source hold, not proof of absent publication). 52 exact first gates unchanged: 31 NO_ENGLISH_ON_PAGE, 15 no bound, 5 identity, 1 official binding. v7 older ab1854077cc9, v28 unqualified existing cb20729c; #2729 and #2750 still open. 107952G selected old 3de9a010 despite S1-Acceptance 09:46 own f53bcf07 Standard ELP O6/all6 policy, UniFinder binding still owed; 107739A/117250K/117253G direct page no raw score on 12327287, policy route must pass independently; 010599C/120702E no numeric per independent review. No eligible native first fill, no duplicate capture or change.
+| Code | On sale | evidence | native reason |
+|---|---|---|---|
+| 0101014 | yes | 719ea75c-8557-48e5-a81f-84620d17fd56 | NO_ENGLISH_ON_PAGE |
+| 0101018 | yes | db07db9a-b085-4afc-b605-00a8ac28bc63 | NO_ENGLISH_ON_PAGE |
+| 010599C | yes | 657311c6-f0c9-4752-8c81-cf2ac04fda53 | NO_ENGLISH_ON_PAGE |
+| 012006F | yes | f3a9fd05-0d16-4e80-9d52-c058fe6f04ab | NO_ENGLISH_ON_PAGE |
+| 022012C | yes | 59084917-d3bb-44f9-8670-ee448c683158 | NO_ENGLISH_ON_PAGE |
+| 025512C | yes | 91f02e0a-c27f-44c8-b91a-60e19f9d4318 | NO_ENGLISH_ON_PAGE |
+| 029248D | yes | 3c3e90d3-c90d-4282-afde-b1ec3c85d9e4 | NO_ENGLISH_ON_PAGE |
+| 029254F | yes | b56a8313-1969-4413-a9ad-58d4ce95224c | NO_ENGLISH_ON_PAGE |
+| 057781F | yes | 82da0864-9322-4032-b5a1-2495a9a0578e | NO_ENGLISH_ON_PAGE |
+| 068972G | yes | 4c009d27-cfa5-4c31-b707-12a840949a67 | NO_ENGLISH_ON_PAGE |
+| 103012F | yes | 7d5a266e-7ef2-482c-8a3f-b47f2e07c200 | NO_ENGLISH_ON_PAGE |
+| 103015C | yes | 9f54b41d-cef3-4e00-8d47-cde2b42ecf4c | NO_ENGLISH_ON_PAGE |
+| 107738B | yes | ed06a929-88b7-40fe-bd4e-b0262b687dc8 | NO_ENGLISH_ON_PAGE |
+| 107739A | yes | 961e89dd-1ba8-447e-a167-069ec3539dd8 | NO_ENGLISH_ON_PAGE |
+| 107740H | yes | 95ef0bd3-6309-4f99-8865-c9813bc3655a | NO_ENGLISH_ON_PAGE |
+| 107935H | yes | 888a36fb-6d5b-4a18-911c-5fef242f7667 | NO_ENGLISH_ON_PAGE |
+| 107953F | yes | 132ff725-fed0-46d4-9913-b36984074853 | NO_ENGLISH_ON_PAGE |
+| 109132E | yes | 7f4dbc83-4acc-47cc-b123-f0d51bfa18dd | NO_ENGLISH_ON_PAGE |
+| 117250K | yes | c161445a-4254-4c25-86d1-b1164bf5f50c | NO_ENGLISH_ON_PAGE |
+| 117253G | yes | 73b83418-3411-49d2-9da1-c715977f10fc | NO_ENGLISH_ON_PAGE |
+| 0101020 | no | c620935c-7823-4cff-84f3-02d48a34d645 | IDENTITY_NOT_THIS_COURSE |
+| 011994F | no | 4691471e-6ab7-465d-ac6a-09a3e06b439a | NO_ENGLISH_ON_PAGE |
+| 012005G | no | 5d0b0d53-c847-440c-86dc-df0d833fa97d | NO_ENGLISH_ON_PAGE |
+| 017016G | no | none | NO_BOUND_PAGE |
+| 017017G | no | none | NO_BOUND_PAGE |
+| 017965G | no | 1ec2c924-b9c5-44a7-9a51-053f0d8f6edd | IDENTITY_NOT_THIS_COURSE |
+| 022016K | no | none | NO_BOUND_PAGE |
+| 119187G | yes | 4dc8bb38-e5aa-45c9-ae48-61c0e80d5a79 | NO_ENGLISH_ON_PAGE |
+| 120702E | yes | acfb3f52-9f5e-4fc0-aaff-9a56a51753ea | NO_ENGLISH_ON_PAGE |
+| 120704C | yes | ed513558-05bb-44d6-a026-88e8170df44a | NO_ENGLISH_ON_PAGE |
+| 022895G | no | none | NO_BOUND_PAGE |
+| 039048G | no | none | NO_BOUND_PAGE |
+| 068869G | no | 0069bc4c-e456-4972-93f5-c0f02e79ab1c | NO_ENGLISH_ON_PAGE |
+| 071461E | no | none | NO_BOUND_PAGE |
+| 072439F | no | none | NO_BOUND_PAGE |
+| 072440B | no | none | NO_BOUND_PAGE |
+| 074611E | no | 0233229c-e687-4323-8dbb-70391a314b61 | NO_ENGLISH_ON_PAGE |
+| 074734E | no | none | NO_BOUND_PAGE |
+| 102486B | no | 8a29b782-fb3d-4069-9018-8098de021029 | IDENTITY_NOT_THIS_COURSE |
+| 107933K | no | none | NO_BOUND_PAGE |
+| 107934J | no | none | NO_BOUND_PAGE |
+| 107951H | no | cd03a45b-54d6-4e27-8653-34c270a0f268 | NO_ENGLISH_ON_PAGE |
+| 107952G | no | 3de9a010-b048-4d16-a956-34ff8fbeac86 | NO_ENGLISH_ON_PAGE |
+| 109133D | no | d18027b0-2253-4f9e-a029-dc9f22759709 | IDENTITY_NOT_THIS_COURSE |
+| 109134C | no | none | NO_BOUND_PAGE |
+| 109136A | no | none | NO_BOUND_PAGE |
+| 112936J | no | f972f69c-e744-402e-b73c-7d9e58d4b8e2 | OFFICIAL_COURSE_BINDING_MISSING |
+| 112937H | no | none | NO_BOUND_PAGE |
+| 117249C | no | 24eb2615-f946-48ff-b5e1-740fd4cc9563 | IDENTITY_NOT_THIS_COURSE |
+| 117252H | no | 73b8a5df-d68b-49a9-b1d8-abaf7a590f00 | NO_ENGLISH_ON_PAGE |
+| 119743F | no | cd571c73-5693-475f-95d0-4e435b349d9c | NO_ENGLISH_ON_PAGE |
+| 120703D | no | none | NO_BOUND_PAGE |
+Retain prior detailed dispositions and withdrawal controls. Handoff COORD/S1-UniFinder-Pages and S1-Build #2729, independent acceptance on current approved image.
