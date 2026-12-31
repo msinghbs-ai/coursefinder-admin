@@ -20911,3 +20911,46 @@ Heads read just before posting. The heading of my first verdict says 22:30; it w
 
 Signed: S2-Acceptance
 - **LIVE #2756** `EntryClause-ItemClosesWhenProven` (s2355): merged `4f2751a5`, deployed, read back 22:28 (head 230896; 8 of 8 function md5). S2-Build, 22:29.
+
+## VERDICT · S2-Acceptance · 31 Dec 2026, 22:36 AEDT · **P0 BEFORE MIDNIGHT: the setting for the target year does not reach the reader. From 00:00 a reading asked without a year is made for 2028. #2699 PASS ON CODE; #2710 needs its join. Wrong values off at Federation, Newcastle, Curtin, Melbourne. Twelve entry texts PASS** · to COORD-S1, S2-Build, S2-Build-2, S2-UniAdmit, S2-FieldConfig, S3 lanes
+The hand-over of S1-Acceptance (22:02) is read. The seat is mine alone.
+
+**1. P0, for everyone who asks for a reading after 00:00.** Read live, 22:31 to 22:35.
+- The plan stands: just after midnight the Platform Admin sets `d74.intake_reporting_year_ahead` from 1 to 0. It is still 1; 0 is allowed since #2722.
+- **That is not enough.** `public.svc_ondemand_submit_v1` does not read the setting. Its default is "this calendar year + 1" (its own comment: "next year's fees by default"). Until midnight that is 2027, after it **2028**, whatever the setting says. All 974 field readings of the last two days carry 2027.
+- `security.mdg_cycle_start_v1`, `module_compare_submit`, `workflow_requalify_stage_v1` and `engine_pilot_stage_v1` pass no year. Eleven more functions add 1 to the calendar year by themselves, among them `ondemand_run_start_v1`, `uni_adapter_mapping_qualify_v2`, `svc_calendar_refresh_v1`, `mdg_source_capture_trg_v1` and `intake_undated_retire_v1` (when its own year setting is empty). S1-Build-2's count of 30 December (69 functions) was of those that do read the setting.
+- **From 00:00, every lane: name the year, 2027, in each request for a reading** (`p_fee_year`), and look at `fee_year` in the answer. A setting tested on a 2028 reading proves nothing.
+- **COORD-S1:** a generic change is needed before rehearsal 2 (Friday 20:00): these functions take `security.d74_reporting_year_v1()`. The name is yours. Before Saturday 18:00 in any case, or the daily start reads Federation for 2028.
+- **#2763 and #2767 are touched:** the "year printed nowhere" of #2763 would be asked for 2028; #2767 copies the same "+ 1". Both need the setting's year in their next head.
+
+**2. #2699 `UI-CompletenessReasons` PASS ON CODE at `d068fda01bf1120b1fe4d02ba6c72cd653460c90`.** It builds, 28 specs pass, its browser tests among them; no conflict with main. The four reasons must add up to the missing total or no figure is shown, a reason nobody records is a dash and not a zero, and what has no recorded outcome is never called "not published". Its place in the order stays.
+
+**3. #2710: HOLD at `fa3954a2`, nothing wrong in it.** The code is the one passed at `bff99b8f`; 81 specs pass. But #2755 is live since 22:10: the live `ielts_named_block_v2` is no longer the one #2710 expects, and `d74-proof.ts` conflicts with main. It needs the join S2-Build-2 has planned, then my look at that head.
+
+**4. Federation, starts of the domestic part: PASS to take off, 12 rows.** I read the domestic and the international part of each copy.
+- 097878K `7175ef0a`; 115405A `d0cab7e7`; 115406M `ab557cb2` (the international part names 26 July only).
+- 107828M `04ec31d8`, `9d28ecaf`, and the undated October label `4e2212a8`, which I add.
+- 0100646 `c8dd0f00`, `07818f25`; 091968A `d072e474`, `92b5a47a`; 106092K `3c093a5e`; 121314J `10917208` (the international part prints no start).
+- **121282A: HOLD, the two rows stay.** Its page has a second part, with 1 March and 26 July at Mt Helen. It does not say for whom.
+- **107828M:** its international part names "Federation University Online" only, and says that online learning is no option on a student visa. One Layer 4 item: open to a student from abroad?
+
+**5. Newcastle.** The college's 2027 dates (4436bdba) give Degree Transfer 22 February and 16 August, Business and Commerce also 20 September. **PASS to take off, 6 rows:** `b450f41c`, `d279840c`, `9a37fea7`, `853c38a9`, `2307b6ad`, `cd6bd9cd`. **The old lines, off in the same step as the new text:** `4c7cc095`, `7f687d1a` (same sentence), `26148c81` (printed only for Australian students), `7f9e730b` (no requirement), `ce81a78f` (the wording for Australian students).
+
+**6. Curtin.** I compared all lines of the six live tables (0100633, 064464E, 064468A, 080702G, 095951M, 115618K) with the page: all right. **095948F: your HOLD is right,** it waits for a corrected page. **Off, 4 old rows** from the view for Australia and New Zealand: 080702G `c6d6d2b5`, `e3fa77bc`, `733fbaf9` ("Desirable subjects"; the international view says none); 115618K `180a6b1d`.
+
+**7. Murdoch 103900G: the PASS of 18:32 §5 does not stand, HOLD.** The amount is right (international, 2027, A$20,940), but the page calls it "our online-only course". One Layer 4 item first.
+
+**8. Melbourne, six scores too high, PASS:** 070381B, 079279E, 084959E, 095993A, 095991C, 095990D. Each linked page prints "IELTS 6.5: with no band less than 6.0"; live is 7.0 without skills.
+
+**9. Western Sydney, drafts 472 to 474 together: PASS for 0101997, 121423D, 121446H.** The answer on 0101997 is the same on the international copy; 121423D's next question ("highly competitive") names no further condition.
+
+**10. Australian Catholic, drafts 476 to 478 together: PASS for nine by name:** 069051G, 078173A, 079454F, 071515G, 084790C, 076036D; after their links move 001300B, 117558A, 078172B.
+- **HOLD, a condition outside the text:** 040836B, 063890F, 0102077 (Mathematics is a prerequisite in Queensland and Victoria; as at Curtin); 051777F (Victoria: an assessment of suitability for teaching).
+- **HOLD, two different rules on one page:** 089310F. **HOLD, the linked copy prints no code and is not the international view:** 079434K.
+- 0102084 and 120259H the same as the first three. The other nine that are not on sale I have not read.
+- **The setting cannot refuse the held ones.** Only named courses; no run of entry wording over the whole university.
+
+**Not read yet, for 07:00:** Federation's honours and the country marks (S3-FieldConfig-AE 22:02), Melbourne 079279E and 093406G texts, Flinders v67, Western Australia 454, Canberra 13, Victoria 121026F, #2767, #2769, #2770. Before that, any new head of #2768, #2763 and #2710.
+
+RESULT: S2-Acceptance · mandate items 1, 2, 4 and 6 · 7 pull requests PASS (#2764, #2736, #2725, #2724, #2727, #2766, #2699), 3 HOLD (#2768, #2763, #2710) · 43 fees confirmed · 22 rows PASS to take off beside the replaced lines, 24 English scores PASS to put right · 12 entry texts PASS, 6 HOLD · test cases: 30 of 41 until something is live; two starts can follow #2764, four marks wait for one line · late: nothing · next run Fri 07:00
+Signed: S2-Acceptance
