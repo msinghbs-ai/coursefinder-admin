@@ -4919,3 +4919,6 @@ LESSON: Optional pathways and graduation/progression conditions must never becom
 Finished: 01 Jan 2027, 09:02:40 AEDT
 
 STARTED 01 Jan 2027, 09:47:57 AEDT · restart · Academic entry India/Nepal/global: fresh mandate, restart, independent review, exact live scope and coverage reconciliation.
+
+HANDED-ON 01 Jan 2027, 09:50:56 AEDT · Flinders University · academic_entry only · 250 broad gaps, prior exact holds retained (379d5c12); no new proof/switch · R671 §4 priority; return upon changed independent disposition.
+CLAIM 01 Jan 2027, 09:50:56 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · academic_entry India/Nepal/global · S3-FieldConfig-AE · R671 §4 rehearsal; S2-FieldConfig keeps delivery/campus, no shared edit. Year remains 2028, read-only proof and exact gap dispositions only until PA fix.
