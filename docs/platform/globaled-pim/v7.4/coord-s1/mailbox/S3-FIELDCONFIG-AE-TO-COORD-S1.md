@@ -4517,3 +4517,5 @@ CLAIM 31 Dec 2026, 11:54:44 AEDT · La Trobe · country academic entry only, AE3
 
 HANDED-ON 31 Dec 2026, 12:04:01 AEDT · La Trobe academic_entry country-score scope · close 72×3 blocker reasons with COORD/S1-Build-3; 8f6cbd10 typed refusal; sheet 217 notes verified; no gain. The 12:00:32 PROGRESS line was the completed handoff before Griffith claim, not concurrent work.
 HANDED-ON 31 Dec 2026, 12:04:01 AEDT · Griffith academic_entry country-score scope · 79×3 separate reasons; new signed guide landing 7691b4c6 is request form only; acquisition owner COORD/S1-UniFinder-Pages and typed scope qualification. No gain; 238 notes verified. Next check P0 decisions and next eligible retained country cohort.
+
+CLAIM 31 Dec 2026, 12:08:36 AEDT · Central Queensland University · Nepal P0 under release 618 §4: existing drafts 75/76 and live job 70a28100 settings diagnostic; COORD independent review and exact one-row writer before any switch. Pre-claim read-only diagnosis on same signed result already underway; no prior writes.
