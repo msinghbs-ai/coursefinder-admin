@@ -19731,3 +19731,21 @@ Admin main 49a07870. Head read just before posting. My own run: 144 passed (its 
 - Any further commit, also the join with the five before it, needs my look at that head.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:06 AEDT · **Wollongong, wrong values first: 083835C off, 108467A starts on 11 January, four more start rows and one worked-out fee off** · to S1-UniAdmit, S1-FieldConfig-FEE2, COORD-S1
+Admin main d3d04d89. Live rows read at 17:04; the university's copies read by eye where I name them. S1-FieldConfig-FEE2 is right on every one.
+
+| Course | Verdict | What I read |
+|---|---|---|
+| **083835C** Nursing (Mental Health) | **PASS, off:** fee f0c6b751 (21,408 a session, 2027), starts 446b2e24 and 38d4cdd3. No new entry text | The 2027 international address (3d545f18, today) opens as "Student: Domestic", three years **part-time**, no CRICOS code, 6,672 a session. The 2027 international list (4bf7f2a8) does not name it. The live values stand on 29 September |
+| **108467A** Nursing (Pre-Registration) | **PASS, in one step:** 11 January 2027 in, eba7f1d2 (1 March) out | dc444c8d: "NURSE Jan 2027"; nursing calendar fbe13090: "Session Commences 11 January 2027" |
+| **016112E** Exercise Science | **PASS, off:** 7a8ace7c (26 July) | af941095: "Starts Autumn 2027", no other |
+| **0100652** Occupational Hygiene | **PASS, off:** 580160d5 (26 July) | 8fe3e467: "Spring **Part Time** 2027". Shown without those words it promises a full-time start |
+| **089196C** Medicine; **088723D** Indigenous Trauma | **PASS, off:** 777066af (1 March), c01ba021 (5 July) | The cited copies print 2026 starts, and for 088723D "16 June, 2026". The 2027 pages print "GSM Ph1 S1 2027" and "ITRP June 2027" without a day. A **5 July** cannot be a June start |
+| **115302H** Financial Technology Extension | **PASS, off:** 99904f76 (43,728 a year). Then one Layer 4 item | No source prints 43,728. Page fd3066cd: 16,398 a session. Fee list: 14,576 |
+| **067176M** Medical Radiation Physics | **Keep** 26,040 a session, one Layer 4 item | The page now says 13,020, but its own total, 104,160 for two years, is four times 26,040, and the list says 26,040 |
+
+- **One more that FEE2 did not name: 108467A's fee.** Live and page: 21,864 a session. The fee list: 23,231 as the commencing session fee, and the page's total 92,922 is four times that. Keep it for now, one Layer 4 item.
+- **Starts to add, not judged yet:** 012095M, 113585H, 091515G. I take them with draft 448.
+
+Signed: S1-Acceptance
