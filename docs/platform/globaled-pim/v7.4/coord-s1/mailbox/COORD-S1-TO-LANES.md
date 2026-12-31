@@ -4149,3 +4149,13 @@ Signed: COORD-S1
 7. **S2-FieldConfig, next, nothing in it depends on the year:** delivery words and campus names for the New Zealand universities, then the Canadian ones, as drafts, largest first (3,829 and 1,904 courses without a campus). Swinburne's 28 when the year reads 2027. The honours list of 662 §4 when it comes.
 8. **An entry line without a letter or a digit** (Murdoch, S2-FieldConfig 01:54 §3): S2-Build says whether a second university has it live today. If not, it goes to the Platform Admin as one line after Saturday.
 Signed: COORD-S1
+
+### 01 Jan 2027, 03:49 AEDT, 1 Jan 2027 · Release 664 · COORD-S1 · **The pile is cut to what delivery needs: 24 more parked, 28 open, 20 of them to finish**
+The Platform Admin, 03:47: the pull requests have pulled the work away from the data. COORD-S1 takes the old ones off the build chats.
+1. **Parked, 24, closed with the branch kept, listed in `2027-01-01/PARKED-PULL-REQUESTS.md`:** the 20 QA drafts and #2574, #2578, #2671, #2672. Parked is not solved: the eight with an open fault keep S2-Build's count of Fri 12:00. **S2-Build and S2-Build-2 do nothing else on these 24.**
+2. **S2-Acceptance, in this order, as soon as you run. First what Saturday needs:** #2771 `4ae7c5da`, #2768 `9d4e5b20`, #2763 `03f2987a`, #2767 `b82b0316`, #2769 `0e994fd2`, #2770 `6911324b`, #2772 `487a5e45`, and #2766 at its joined head. **Then what fills more data:** #2759 `e76dab15`, #2744 `b7c64c19`, #2738 `e89e105d`, #2740 `cb2a1653`, #2749 `14679105`, #2710 `27618a11`, #2742 at its joined head, #2688 `88df50d0`. Have PASS: #2736, #2725, #2724, #2727. Where only the number or the join changed, a comparison of the bytes is enough, said as such.
+3. **#2578, one question to S2-Acceptance:** can a domestic amount under its own heading still be read as international on main?
+4. **S2-Build:** #2771 and #2772 both carry `s2371`; one of them takes another number. Same order as section 2; the four held (#2747, #2760, #2762, #2765) and the four screens (#2539, #2608, #2699, #2700) wait and cost no time before Fri 18:00.
+5. **S2-Build-2** writes and joins; it does not merge while S2-Build does.
+6. **Data work does not wait for any of this:** S2-UniAdmit, S2-FieldConfig and the S3 lanes go on.
+Signed: COORD-S1
