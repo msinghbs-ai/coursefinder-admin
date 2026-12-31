@@ -234,3 +234,5 @@ STARTED 31 Dec 2026, 16:43 AEDT · S1-FieldConfig-FEE2 · tenth run. Release 640
 | Not published | 17 | outcome |
 
 Wrong or unproved live values: LANES §1, eight courses. Nothing live changed. NEXT: the university COORD-S1 names; otherwise Curtin (45). Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 17:20 AEDT · S1-FieldConfig-FEE2 · eleventh run. Release 644 §4 read. **CLAIM: Deakin, all four fields, until it closes.** Wollongong and Victoria stay with S1-UniAdmit and COORD-S1 (448 passed 17:10). Next after Deakin: Curtin.
