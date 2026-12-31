@@ -377,3 +377,11 @@ All three still lifecycle active/open_to_international=true, Website and Zoho pu
 
 ## 31 Dec 2026, 14:26 AEDT · S1-FieldConfig-AE2 · all four fields closed on my side (release 627)
 243 courses, one outcome each: `coord-s1/2026-12-31/AE2-NEWCASTLE-243-OUTCOMES.csv`. On sale 181, complete 81, of which 44 only by the general sentence that rule 811 leaves out. No entry text can be added from the stored pages: the postgraduate conditions stand in the Program Handbook, which robots.txt refuses. Never capture `handbook.newcastle.edu.au` again.
+
+## 31 Dec 2026, 18:37 AEDT cycle · S3-FIELDCONFIG-2 takes the release 652 entry assignment
+
+Newcastle provider `1822b40a-8b13-44dc-8c37-106ae31bb447`. S1-UniAdmit retains the named admission work. The on-sale check has 181 courses: 53 `ENTRY_ALREADY_LIVE`, 118 `FEE_LINE_RULE_NOT_SET`, 10 `IDENTITY_NOT_THIS_COURSE`. The 118 are an initial proof stop. The prior excluded general sentence and three exit-only controls remain excluded.
+
+S1-UniAdmit already saved draft 468 (headings), 469 (fee-line patterns) and 470 (footnote patterns). Its stored-page simulation named 114390M, 079631E, 098482M, 097897G, 098562M and 098563K. Reused those draft IDs and read their existing bound public copies on confirmed build `7f3a3edb9bc5`: fields job `25cc7bf0-0b0b-4347-b9b2-fbd321a51829` and page-text job `728ffc74-cd01-4349-a020-f032dd356915` each completed 6/6. All hashes match, each fields result prints only the own CRICOS and reports the international view, and all six texts are complete. Both legal courses print an Australian Bachelor of Laws exclusion. The nursing and midwifery cases have distinct registration and experience language. The psychology cases name the admission portfolio, and 098563K also names two referee reports. Retain the full course-specific conditions in the independent review of 468–470 and the typed operation read after approved activation. The six controls prove the sources. The drafts still need approval and a signed entry result under the active rules before any admission.
+
+No draft changes or settings changes. Reader: 12 page-route reads across six stored pages, no captures or AI credits. §4 held checks 0, §4b batch receipts 0 and no course gain. S1-UniAdmit and S1-Acceptance retain their assigned writer and review steps.
