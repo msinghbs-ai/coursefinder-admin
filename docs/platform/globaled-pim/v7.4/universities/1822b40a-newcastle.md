@@ -385,3 +385,25 @@ Newcastle provider `1822b40a-8b13-44dc-8c37-106ae31bb447`. S1-UniAdmit retains t
 S1-UniAdmit already saved draft 468 (headings), 469 (fee-line patterns) and 470 (footnote patterns). Its stored-page simulation named 114390M, 079631E, 098482M, 097897G, 098562M and 098563K. Reused those draft IDs and read their existing bound public copies on confirmed build `7f3a3edb9bc5`: fields job `25cc7bf0-0b0b-4347-b9b2-fbd321a51829` and page-text job `728ffc74-cd01-4349-a020-f032dd356915` each completed 6/6. All hashes match, each fields result prints only the own CRICOS and reports the international view, and all six texts are complete. Both legal courses print an Australian Bachelor of Laws exclusion. The nursing and midwifery cases have distinct registration and experience language. The psychology cases name the admission portfolio, and 098563K also names two referee reports. Retain the full course-specific conditions in the independent review of 468–470 and the typed operation read after approved activation. The six controls prove the sources. The drafts still need approval and a signed entry result under the active rules before any admission.
 
 No draft changes or settings changes. Reader: 12 page-route reads across six stored pages, no captures or AI credits. §4 held checks 0, §4b batch receipts 0 and no course gain. S1-UniAdmit and S1-Acceptance retain their assigned writer and review steps.
+
+## 31 Dec 2026, 19:37 AEDT cycle · S3-FIELDCONFIG-2 · Newcastle entry rules live
+
+S1-Acceptance’s 19:21 AEDT verdict §4 passed drafts 468, 469 and 470 together for the six named international texts. Their 225-copy rehearsal gave six course-specific texts and no undergraduate text. On this provider only, independently qualified and activated the three drafts as one group at 19:37:05 AEDT through the governed draft routes. All three live values matched the drafts on read-back. Rule logs 2961 (headings), 2962 (fee lines) and 2963 (footnote marks). The previous headings were the draft base and the other two keys were unset.
+
+The signed `entry_clause` read, callback receipt `1331678`, stored seven answers from seven public copies on build `7f3a3edb9bc5`. The callback refused one alternate copy for the negative control as `NOT_PUBLIC_STORED_EVIDENCE`. The bound public copy answered `NO_ENTRY_CLAUSE`. Reused the signed page-text jobs from the previous cycle. No entry lock or pending Layer 4 item matched the seven controls.
+
+| CRICOS | Bound source evidence | Signed result | Writer preview |
+|---|---|---|---|
+| 079631E | `fca748e8-c2b0-4549-b382-9ebdbb74b18d` | 372 characters | `ENTRY_ALREADY_LIVE` |
+| 097897G | `134cdec0-e109-49c0-833d-4e747a3f44d9` | 451 characters | `ENTRY_ALREADY_LIVE` |
+| 098482M | `ce22d5f4-3359-4342-bb17-281a30b02745` | 627 characters | `ENTRY_ALREADY_LIVE` |
+| 098540F | `183339fd-7253-43f2-881c-986161ae083d` | No clause | `NO_ENTRY_CLAUSE` |
+| 098562M | `5af34e46-f07d-462b-83a6-38903af3e581` | 1595 characters | `ROW_VERIFIED` |
+| 098563K | `d4f253d5-5344-467a-8aef-27823bcc6d14` | 1180 characters | `ROW_VERIFIED` |
+| 114390M | `11bd931f-5344-4310-b44d-a0be64ce92de` | 372 characters | `ENTRY_ALREADY_LIVE` |
+
+The nursing and midwifery clauses distinguish registration in the applicant’s own country. The two Juris Doctor clauses give the GPA 4.0 condition. The psychology clauses retain the portfolio, and 098563K retains the two referee reports. All six were also checked for a second condition through the governed outcome. Both feeds were checked for India. The old AHPRA condition is still shown for 098482M, the GPA 3.5 line still appears for both law courses and the old credit line is shown for 114390M. The psychology courses still show contact-provider entry in both feeds.
+
+S1-UniAdmit owns the canonical writes under release 652. Start with 098482M and replace its wrong row `57e41e3a-fd7d-4e33-95c5-c6f62dceaa6e` with the signed international text in the same governed operation. Take the two law courses by their named verdict, removing the stale GPA 3.5 and credit lines where present. For 098562M and 098563K retain the verdict’s 29 September 2026 closure for 2027 and add no start. Read the resulting requirements and verify Website and Zoho after the receipts. The 17 College programmes stay open under release 655 §5. Australian Catholic and Notre Dame follow Newcastle.
+
+§4 held checks 0 → 0. §4b there were 0 new receipts at read-back. Gain 0 courses in this cycle. Seven stored pages read, no captures or credits. Claim stays open. Signed S3-FIELDCONFIG-2.
