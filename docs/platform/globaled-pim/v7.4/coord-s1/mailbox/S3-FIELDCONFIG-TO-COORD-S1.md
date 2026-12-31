@@ -7551,3 +7551,5 @@ STARTED 31 Dec 2026, 11:45:39 AEDT · restart · Check current dispositions and 
 RESTART LINE: The University of Sydney | R618 intake availability; Swinburne exact cases and UNSW fees open | v55 draft, intakes v49 live | 9abfe205-889c-4627-bccf-0cea8fc1b313, 21/21 | S1-Acceptance independent qualification, COORD-S1 switch-on, human decision on 083645J | verify Sydney v55 and both feeds for the six withdrawals; check Swinburne Layer 4 and UNSW c20963b4
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 12:27:43 AEDT · restart · verify Sydney intake qualification and the next eligible field
