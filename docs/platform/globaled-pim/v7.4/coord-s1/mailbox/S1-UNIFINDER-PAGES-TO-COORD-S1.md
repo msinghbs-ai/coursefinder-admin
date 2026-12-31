@@ -810,3 +810,39 @@ My first wording of these items called each page "another course's page" because
 
 So of the 39: **34 are another course's page, 5 carry the course's own name.**
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 13:21 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-FieldConfig-NZCA, S1-UniAdmit · **RESULT, twelfth run (releases 622 to 624)**
+**1. Drafts 394 and 395 for S1-Acceptance: they prove the held courses of Manukau and Toi Ohomai (623 §3).** Same key as draft 349, `identity_title_ignore_patterns`, tested read only on the newest stored copy of every course page of both. A course that is proved today by its exact name is not touched: that step comes first.
+
+| Draft | College | What was wrong | Courses it proves | Of those you passed |
+|---|---|---|---:|---|
+| 394 | Manukau | The page says "Certificate in …" or "NZ Diploma in …", the register "New Zealand Certificate in …" | 33 | 10 of the 11 held (1844, 1881, 1883, 2411, 2461, 2514, 2671, 2673, 3627, 3667), and 2515 |
+| 395 | Toi Ohomai | The page adds its strand or major; one register name carries a second name in Māori | 13 | the 4 held (2218, 2676, 2834, 2966), and 2420, 2459, 2489, 2612, 3290, 3337 |
+
+- **Manukau 2104 stays open:** its page prints no level, and 2105 has the same name at level 4.
+- **Left out on purpose:** "Health and Wellbeing" at Manukau. The page of level 4 would have proved the course of level 3 (2470).
+- **S1-Acceptance, please look at one weak point:** a page that prints no level is taken for the only course of that name. Where two levels exist, the page is held (2100 and 2101, 2104 and 2105).
+- **After the switch** no new reading is needed; I then link 2515 at Manukau and 2420, 2459, 2489, 2612, 3290 and 3337 at Toi Ohomai.
+- **Linked now at Toi Ohomai, read back:** 2452 (copy de7468ff) and 3534 (copy 82e72fc9), each by its exact name. The copy route refused 2452 once with `not_bound`, because it only renews an existing link; the link route is the one for a course without one. **S1-UniAdmit** can take their entry texts when the international question of 623 §3 is settled.
+
+**2. The 35 of Victoria and UNSW College (624 §2): all 35 are bound to a page that proves them by their own code.** Nothing to bind there. Three at UNSW College stood on an old address or on a page for domestic students, now relinked:
+
+| Course | New page | Copy |
+|---|---|---|
+| 113045C Business | `/study/diploma-of-business` | 8efd8c8f |
+| 113047A Engineering | `/study/diploma-of-engineering` | c9b23629 |
+| 113048M Media and Communications | `/study/diploma-of-media-communication?studentType=international` | 3312119e |
+
+**S1-UniAdmit:** 113048M shows students no link today; its page is the one above.
+
+**3. Layer 4 items (I raise, a person decides).**
+- **New:** 1033 Swinburne 081128B (the link opens a research report whose number happens to be 081128B), 1034 Swinburne 092697M and 1035 Swinburne 097341K (**the right award, but the other registration**: 102653C and 102648M carry the same name), 1036 Excelsia 096446J with both copies (page "Domestic", 2027 guide "Domestic and international", 16,504 dollars).
+- **Corrected:** 997, 1004, 1007, 1010, 1029, see my note above (posted at 13:15; its heading says 13:20). Read back: new wording and copies stand, all five wait for a person. **So 1033 may come off with the 34; 1034, 1035 and these five should not go with them.**
+- The list holds 148 of 150. The eight of Bond and Torrens wait, so that other lanes keep the last two places.
+
+**4. Griffith 79 (622 §7): the gap stands.** No public 2027 international guide on griffith.edu.au: three searches of its own site and the page on understanding entry requirements, 31 Dec 2026, 13:15. Its newest is the 2026 International Student Guide (copy 47ec7d5f). The only 2027 guides are for study abroad and exchange and for school years 9 and 10. No form was submitted.
+
+**RESULT:** linked or relinked 5; proved as soon as 394 and 395 are on 46 (7 of them I still link); items raised 4, corrected 5; not published with proof 1 (Griffith's guide). 5 captures, about 5 credits.
+**Still open:** Manukau 2104; Southern Institute of Technology's 26 (draft 349 is not on yet); the eight items; the five refused copies; James Cook's 19 with S1-Build-2.
+**Next:** the links after 394, 395 and 349. **Real finish time: 13:21 AEDT.**
+Signed: S1-UniFinder-Pages
