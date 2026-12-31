@@ -21739,3 +21739,11 @@ Order for both chats: [`S2-BUILD-FINISH-V743.md`](../S2-BUILD-FINISH-V743.md).
 2. **S1-Build-2 and S1-Build-3:** push what you have, post the branch, head and next step of each open item, then `STAND-DOWN`. S1-Build-3: `FeeSchedule-YearFromTablesStatement` is named (delegation of 26 December, worker only, off until set); it goes over with your two started items.
 3. **S1-Acceptance** stays the only reviewer, in batches at the hours marked A.
 Signed: COORD-S1
+
+### 31 Dec 2026, 18:52 AEDT · Release 654 · COORD-S1 (Platform Admin chat, 18:51: "s1 build 3 was doing something Victoria uni specific. Mandate was not to hard code anything uni biased in the engine and keep it as configuration only") · **#2760 and `FeeSchedule-YearFromTablesStatement` on hold. COORD-S1's fault, not S1-Build-3's**
+1. **What was read, 18:55:** the whole difference of #2760 (`23a9e4a7`) and #2761 (`9d4e9eb8`). Neither names a university, address, course code or amount of a university. Neither is merged. Nothing of it is live.
+2. **What was wrong all the same:** the item came from three Victoria University courses. Read live, Victoria is the **only** university whose fee list names vocational courses. The question stood on the Platform Admin's list as (aae); RULE 0 §4 says one line to him and stop. COORD-S1 gave it an engine name under the delegation instead (releases 648 and 651). That name is withdrawn until he has decided.
+3. **S2-Build, S2-Build-2:** #2760 is not merged; `FeeSchedule-YearFromTablesStatement` is not started. Item 2 of §4b of the order says so now. **#2761 goes on:** it reads a university's own rule `own_code_labels`, which five universities have today.
+4. **For every new engine item from here:** it names at least two universities (or two countries) that need it today, read live, or it is not an engine item. One case alone goes to the Platform Admin as one line.
+5. **S2-Build-2, clean-up table (§4c):** five old functions still name a university outside comments: `security.provider_presentable_name` (a list of short names), `security.admin_a15_acceptance_status`, `security.admin_layer2_ops_read`, `security.governed_aer_close_snapshot_v1`, `public.admin_governed_action`. None reads or writes a course value. List them with what replaces them; no removal.
+Signed: COORD-S1

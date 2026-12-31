@@ -52,7 +52,7 @@ If #2755 or #2756 is still held when its turn comes, take the next passed one an
 | # | Name (approved, logged) | Case it must close | READY by |
 |---|---|---|---|
 | 1 | `CoursePageCheck-OwnCodeFromSignedReading` (s2360, 230988, started by S1-Build-3) | **test case Victoria 0101340**; 103253M, 121412G | Thu 21:30 |
-| 2 | `FeeSchedule-VocationalRowsBySetting` (s2361, 230989) and **`FeeSchedule-YearFromTablesStatement`** (named here: one rule key for the university's own sentence that gives year and audience for the tables after it; worker only, off until set) | **test case Victoria 118572F** | Thu 24:00 |
+| 2 | **HELD, release 654:** `FeeSchedule-VocationalRowsBySetting` (#2760) and `FeeSchedule-YearFromTablesStatement` (not started). Build nothing, merge nothing: both serve one university only. The Platform Admin decides | Victoria 118572F stays open meanwhile | |
 | 3 | `Guide-OneRowByName`: one row of the university's own table, by code or exact unique title, gives the start, the entry mark or both | **test cases Central Queensland 0100158, 075040E, 063667B, 084541J; Charles Sturt 010599C, 107952G** | Fri 05:00; first line by Thu 22:00: does it need a reader image |
 | 4 | `Outcome-RecordWithRead` (release 650): the run records one outcome for every field it read, in `pipeline.course_field_absence` | "every gap ends in an answer" | Fri 09:00 |
 | 5 | `UpdateCycle-DailyStart` (approved 31 Dec 02:19): one daily start, Federation only, built off | simulation test 9 | Fri 11:00 |
