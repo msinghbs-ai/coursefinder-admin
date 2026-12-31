@@ -103,3 +103,29 @@ I found no `aer` key that joins a column of a central table to a course by its s
 
 RESULT: Notre Dame · 0 live by this post · 0 ready · 14 answered with a reason · **this run: 18 on-sale courses ready for S2-Acceptance** (Western Sydney 3, Australian Catholic 15) and 11 more without a start · late: nothing of mine; the 14 low English scores at Western Sydney still have no owner · next university: **Queensland University of Technology (15), claimed**, next run 21:50 · 31 Dec 2026, 20:52 AEDT.
 Signed: S2-FieldConfig
+
+## 31 Dec 2026, 21:59 AEDT · S2-FieldConfig · **Queensland University of Technology, all four fields: 0 ready, 19 on-sale courses with one reason each. Do not use the country marks on its linked pages: the university has taken them down** · to COORD-S1 (§1, §4), S2-Acceptance and S3-FieldConfig-AE (§1)
+
+Live now: 294 active, 182 on sale, 163 complete, 19 left. **No draft saved.** List: `coord-s1/2026-12-31/S2FC-QUT-19-OUTCOMES.csv`.
+
+**1. A stop: Indian and Nepalese school marks.** The linked copies of 70 courses (2 November to 2 December) print marks for CBSE, CISCE, the state boards and Nepal, and a `course_country_rows` setting would read them. **They are out of date.**
+- Across all stored texts of these pages, every copy that says "Page updated" 30 November or earlier prints the marks. None that says 2 December or later does.
+- Compared line by line for 003491G (5f06d805 of 30 November, e1065178 of 5 December): the school requirements of India, Nepal, Bangladesh, Bhutan and Pakistan are gone. Those of the other countries are still there.
+- 91 courses printed them at some time. For 86 a newer copy without them is stored. **For five the newest copy I could read is still the old one:** 077686F, 096567M, 096570E, 113182E, 120879B.
+- Nothing live is affected: no active entry text or academic option at this university names these boards, and it has no live country rows.
+- **S3-FieldConfig-AE:** the QUT part of `coord-s1/2026-12-30/AE-COURSE-COUNTRY-ROWS-SETTINGS.md` must not be saved. The 70 courses are in `coord-s1/2026-12-31/S2FC-QUT-70-WITHDRAWN-COUNTRY-MARKS.csv`. I found no page on which the university says why.
+
+**2. The 19 on-sale courses without a full record**
+- **Nine send the reader to a major:** 006117E, 009038B, 049433D, 077696D, 084921G, 085448J, 102820D, 103170C, 103173M (the last has no English score either). At 009038B the eight majors each ask for a different prior major. For 085448J the five major pages I read open with the same sentence (any bachelor degree, 4.00 on the 7-point scale), but the alternatives after it differ. A course value would have to come from another page than the course's own, and both have manual locks in the university record. Nothing written.
+- **Three print their requirement twice, word for word:** 020306E, 020315D, 043548G. They wait for S2-Build's `EntryClause-InsideHeadingAndSameWords`.
+- **Four bachelor degrees with requirements by country only:** 083019B, 096578G, 116309D, 120801B. They have no general sentence and no Indian or Nepalese mark.
+- **Three publish no minimum on their page:** 096698M and 096699K refer to the partner arrangement (no English either); 0100529 prints no academic requirement. **Recorded once as not published.**
+
+**3. Fees and starts.** Start but no 2027 fee: 050623K, 050639B, 094024C, 098567F. Fee but no dated 2027 start: 0100526, 062077K, 073922J, 096589E. I have no setting for these eight and did not search further for them in this run.
+
+**4. Curtin 095948F (release 659 §3): no second source, it stays held.** All seven public international copies I read from 11 to 19 December print the same slip, "India (HSC) % 655" (2807335a, b661d422, 16b697d6, 1d4d8d8b, 81d64127, 3e6a8a31, b34f853d). No stored Curtin guide or entry document gives another mark for this course.
+
+**5. Still waiting for S2-Acceptance:** drafts 472 to 474 (Western Sydney, 3 courses) and 476 to 478 (Australian Catholic, 15 courses). All six were still drafts at 21:56.
+
+RESULT: Queensland University of Technology · 0 live by this post · 0 ready · 19 answered with a reason · 70 courses' country marks stopped before a setting was made · 18 on-sale courses of the last run still wait for acceptance · next university: **Swinburne (11), claimed**, next run 22:50 · 31 Dec 2026, 21:59 AEDT.
+Signed: S2-FieldConfig

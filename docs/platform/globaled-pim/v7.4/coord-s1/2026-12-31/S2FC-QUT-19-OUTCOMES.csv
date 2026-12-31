@@ -1,0 +1,20 @@
+course_code,title,on_sale,entry_outcome,linked_copy
+006117E,Bachelor of Justice,yes,chooses a major first; the requirement stands only on the majors' own pages,b1d74769
+009038B,Bachelor of Business (Honours),yes,chooses a major first; the requirement stands only on the majors' own pages,11c6d873
+0100529,English for Academic Purposes (EAP) 2 Extended,yes,no academic requirement printed,68983ddc
+020306E,Graduate Diploma in Public Health,yes,requirement printed twice word for word (CLAUSE_REPEATED); waits for EntryClause-InsideHeadingAndSameWords,ad32a619
+020315D,Graduate Diploma in Applied Science,yes,requirement printed twice word for word (CLAUSE_REPEATED); waits for EntryClause-InsideHeadingAndSameWords,120bd52b
+043548G,Master of Applied Science,yes,requirement printed twice word for word (CLAUSE_REPEATED); waits for EntryClause-InsideHeadingAndSameWords,be7f2ac3
+049433D,Bachelor of Mathematics,yes,chooses a major first; the requirement stands only on the majors' own pages,ff1b7b41
+077696D,Bachelor of Science,yes,chooses a major first; the requirement stands only on the majors' own pages,72078d46
+083019B,Bachelor of Business - International,yes,selector by country only; no Indian or Nepalese school mark printed,3c367882
+084921G,Bachelor of Engineering (Honours),yes,chooses a major first; the requirement stands only on the majors' own pages,1a561b27
+085448J,Master of Business,yes,chooses a major first; the requirement stands only on the majors' own pages,62450392
+096578G,Bachelor of Communication / Bachelor of Laws (Honours),yes,selector by country only; no Indian or Nepalese school mark printed,f0e17b75
+096698M,International Transfer Semester,yes,refers only to the partner arrangement or a pathway; no academic or English minimum printed,6e432d98
+096699K,International Transfer Year,yes,refers only to the partner arrangement or a pathway; no academic or English minimum printed,518c94f7
+102820D,Bachelor of Science Advanced (Honours),yes,chooses a major first; the requirement stands only on the majors' own pages,0047e93d
+103170C,Bachelor of Data Science,yes,chooses a major first; the requirement stands only on the majors' own pages,2da69972
+103173M,Bachelor of Science/ Master of Teaching (Secondary),yes,chooses a major first; the requirement stands only on the majors' own pages; no English score either,6245d0a0
+116309D,Bachelor of Behavioural Science (Psychology) / Bachelor of Design,yes,selector by country only; no Indian or Nepalese school mark printed,da2f884b
+120801B,Bachelor of Nutrition Science / Master of Nutrition and Dietetics,yes,selector by country only; no Indian or Nepalese school mark printed,37d2881b
