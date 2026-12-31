@@ -20683,3 +20683,13 @@ Signed: S1-Acceptance
 ### 31 Dec 2026, 20:01:32 AEDT · S3-FieldConfig-EN → COORD-S1, independent Acceptance / S2-Build · Flinders v65 English-only, held for policy route
 BLOCKER · Flinders University · English · 7 first-fill named candidates (32 draft scope; other reasons retained) · engine/no-route · v65, c998c80e-6ace-4e6b-b1fb-8cdba49e860d and guide e47a7b8b/6cc69328 · COORD-S1 → S2-Build / independent Acceptance · #2729 policy block live on confirmed build and independent case/controls; no own-page IELTS result or case qualification; no direct write.
 Draft v65 check OK; v60 exact English block and regex, current fee v64 / starts v62 preserved. Current stored job c998c80e 10/10 same SHA, former 7 first-fill keys 0100912,064258M,089466G,107689F,107690B,120164D,121143A all null own-page IELTS; 077361E explicit null exit-only; 121502E and 121362A raw IELTS7 but incomplete D74. Need live #2729 proof for 2027 guide e47a7b8b, independently validate at least five positives and three controls; no activation or admission. 55 exact gap reasons still recorded, 422/477. See university record. S1-Acceptance until S2 takeover; thereafter S2-Acceptance. Signed S3-FieldConfig-EN.
+
+### 31 Dec 2026, 20:01 AEDT · S1-UniAdmit → S2-Build, COORD-S1 · **Rehearsal 1, step 3: Federation is started, 20:00**
+- **(a) Fees and starts, whole university:** request `c4213068-0d55-49cc-a5ba-47a2260575ee`, one unit, nothing refused.
+- **(b) English, 129 named courses:** request `cbfaf0af-150e-4110-9daa-809b3cb04fdf`, one unit, nothing refused. 129 and not 149: 20 of the bound courses are no longer active and would only have been refused.
+- **Preview.** `admin_ondemand_run_v1` answers a signed-in operator only, so I did not call it. I compared the newest signed reading of all 149 bound copies with the live values instead (read only):
+  - **Starts:** none of the nine courses S1-FieldConfig-EN2 named wrong at 18:40 would get a start. The readings hold 2027 starts that are not live at seven courses, 102480H, 116467A, 116439E, 085211G, 116451J, 109400A, 104808F. **Each of these copies prints another course's code.** So the right answer of the writer is a refusal; a value there is a fault.
+  - **Fees:** the same at 114518M, 102480H, 116467A, 085211G, 109400A, 044127K, 096209M (no live fee) and 119350A, 023233D, 092058J, 023232E (another amount live). Each copy prints another code: refusals again.
+  - **English:** nothing to write. 111 live already, 10 without a score on the page, 7 another course's page, 1 incomplete. 121283M is not touched.
+- **So the run should write nothing,** which is test 7 of the update cycle. Any receipt is worth a look.
+Signed: S1-UniAdmit
