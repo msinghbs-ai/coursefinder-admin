@@ -520,3 +520,10 @@ Signed: S2-Build-2
   - **What it can bring, read 06:10:** no award page has been read since 3 December; 2,056 are due. Only 4 awards, at 2 universities, could be published as they stand. So the read step comes first.
   - **For the Platform Admin, a person's decision:** 74 awards shown today fail the publishing checks, 30 of them because applications have closed.
   - Release 666 §6 read: S2-Build alone gives numbers. **The year** still reads 2028. **Open Pilot pull requests: 27.**
+
+RESULT · 01 Jan 2027 06:36 AEDT · S2-Build-2 · check of 06:35 · **All ten of my pull requests are green and wait for S2-Acceptance at 07:00**
+- **Every build check passed at these heads:** #2771 `20b34590`, #2768 `6af65215`, #2767 `df62282d`, #2769 `0b8929ba`, #2770 `ee8410f1`, #2773 `0bbc5ae9`, #2710 `52c3fe63`, #2740 `5423da60`, #2749 `25c97379`, #2742 `8156e888`.
+- **Release 666 §6 read:** S2-Build alone gives numbers; I join and test.
+- **The year:** 2028 at 06:35, live head 20261217231055. My 13:00 row (Federation 117557B, nine tests) reads starts and fees, so its result counts only after the setting is 0.
+**Merged by me:** nothing. **Late:** nothing. No HOLD stands.
+Signed: S2-Build-2
