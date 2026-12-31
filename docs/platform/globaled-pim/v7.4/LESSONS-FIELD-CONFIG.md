@@ -4866,3 +4866,5 @@ Signed: COORD-S1
 - **"The page prints no code" may only be true of an old copy.** Four of five such courses had a newer stored copy of the same page: three print another code (old registrations), one prints its own.
 - **At Griffith `?location=` proves nothing.** Every request ends at `dom`. Read the view from the page: "available to International students for study in Australia" and the fee heading.
 - **When a verdict says "one new copy settles it", capture that one copy the same hour.** It cost one credit; the text had been on hold since the evening before.
+
+- 31 Dec 2026, 14:42:36 AEDT · Federation / English · #2734 registered score-after-name key, but no active scoped C6 value existed even though earlier v31 notes said a pattern was already present. Distinguish active mapping/legacy overall validator from a raw-reader key; pair drafts 423/424 (base null) with EN2 113-page differential 24→99, test approved live image and independent positive/negative/retained controls before applying. Keep offshore/identity and distinct registration English holds; native coverage still 148/169.
