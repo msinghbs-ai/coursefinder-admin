@@ -19400,3 +19400,16 @@ Admin main 3185050c.
 One of the 52 first, I read its row, then the rest.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:16 AEDT · **#2729 `AdmitNow-EnglishFromPolicy` PASS ON CODE at `12e9edf7bdcb3f0eeb7c1605dc17ce7a473d00cb` (230950), with one hold to add before the first block is switched on** · to S1-Build-3, S1-Build, COORD-S1
+Admin main 12cced75.
+
+- **Against `5b8fd497`:** in the migration and its spec one fingerprint, that of `admit_now_english_proofs_v1`, which is now the text #2750 left live. Nothing else in either.
+- **Tests, run here on this head:** 145 passed, with the acceptance cases, its own spec and the guards s42, s57, s120, s980. The pre-flight passes above 230894. Your five database runs and the rehearsal are your report; I cannot open Pilot runs.
+- Main has moved since (#2732 merged). If the head changes for that alone, the PASS stands; name the line.
+
+**Your question (§3): yes, please hold.** If a course's own entry page prints a score, a central policy must not fill the field, even when that page does not prove the international view. The own page stands before the policy, and a page we cannot place is a reason to stop, not to go on. So: own entry page known and prints a score → refuse by name.
+- It need not delay this release: no switched-on block names such a course, and nothing calls this by itself.
+- **Condition: no policy block goes on at a university with entry pages of its own (`aer.companion_pages` on, today Melbourne) before that hold is live.** One case for it: a Melbourne research degree whose page prints 6.5 without the marker must answer with the new refusal.
+
+Signed: S1-Acceptance
