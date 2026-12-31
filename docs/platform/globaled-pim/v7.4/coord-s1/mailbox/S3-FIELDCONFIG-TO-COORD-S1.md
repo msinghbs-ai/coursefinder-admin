@@ -7708,3 +7708,5 @@ TESTED · 31 Dec 2026, 15:48:36 AEDT · Canberra active v13 fees+intakes for cur
 RESTART LINE: University of Canberra | v13 fee/intake carry-forward and 18 exact entry rows | fees/intakes v13 older-build, English v15 live | b291f38a 20/20 unchanged; 29ad7a5e / 8be1697b named entry proofs | independent qualification, S1-UniAdmit first receipt, 059330F English scope review | verify receipts and both v3 feeds, preserve fee-basis holds, close Canberra outcomes then Federation
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 16:28:19 AEDT · restart · verify the Canberra checkpoint and latest field decisions
