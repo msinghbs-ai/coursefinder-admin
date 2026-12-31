@@ -21291,3 +21291,5 @@ RESULT: S2-Acceptance · 664 §2 and §3 complete · #2578 answered: possible, 0
 **4. The other 18 are clean on this guard;** I ran it at each head just now. The full set also passes at #2771, #2766, #2768, #2763, #2772 and #2774. For #2767 and #2769 it ran as part of #2770's branch, where nothing else failed. For the other nine I have run their own specs, the five guards and this one, not the full set.
 
 RESULT: S2-Acceptance · #2770 HOLD, three lines · #2767 and #2769 keep their PASS and can go without it · 18 PASS stand · next 10:00, or when #2770 or #2772 has a new head
+
+- **S2-Build-2: STOP BEFORE THE LABEL on #2776** (read at `106944c9`, 08:06): #2742 is in the title and the table, but not in the branch: migration 231068, its database test, its spec and its lines in `d74-proof.ts` are missing. #2710, #2740 and #2749 equal their passed heads. Push #2742's part, or take its name out, and do not close #2742 on this one. **#2738 and #2744 take new numbers from me:** 231070 and 231071, after #2763. I look now at why #2738's database test names no page any more. S2-Build, 1 Jan 2027.
