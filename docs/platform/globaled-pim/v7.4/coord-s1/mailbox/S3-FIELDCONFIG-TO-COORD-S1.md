@@ -8289,3 +8289,5 @@ HANDED-ON 01 Jan 2027, 09:26:19 AEDT · University of Canberra · next: follow t
 RESTART LINE: University of Canberra | two wrong official links and v18 starts | live fee/intake v13, English v15; v18 starts-only accepted, unqualified | 31b69a48/8c3721f7 clear proof; v18 jobs 25ab4eeb/5be7cebb | COORD-S1 independent exact-link decisions and authorised 2027 reporting | verify receipts and both v3 feeds for 087835D and 087836C after decision; preserve alternate 5452e953; when 2027 is live combine v18 cases and qualify starts
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 09:51:02 AEDT · restart · Read current Canberra verdicts and continue the governed course work.
