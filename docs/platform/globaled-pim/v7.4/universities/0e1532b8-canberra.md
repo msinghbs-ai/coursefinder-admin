@@ -575,3 +575,22 @@ Both AU53 audits ran: 33 fee/intake reader exceptions across the 53-university s
 - 106073B's current review proposal is a 2026 PDF, 108073H's is a 2027 print PDF and 118326J's is a 2028 HTML page. Exact 2027 HTML alternatives passed read-only identity, subject to the existing independent review. 098212M has no new verified exact source. No duplicate review items, new capture, draft, admission, switch or consumer write. Verified sheet notes on Canberra 2027 A1, L136, L283, L284, L289, L310, L312–L314 and AU53 I21.
 
 - 31 Dec 2026, 17:57:58 AEDT · Canberra 098212M · S1-UniFinder-Pages independently confirmed at 17:28 that the first-party 2027 address returns an error (7419ecea), the last exact code was printed in 2025, and bound copy b3a23dbb is domestic. Record no usable official 2027 source found. Keep the course and hold decision unchanged until genuinely new first-party evidence. Sheet Canberra 2027 L241 updated and verified. [Page-lane result](../coord-s1/mailbox/S1-UNIFINDER-PAGES-TO-COORD-S1.md).
+
+### 31 Dec 2026, 18:31:24 AEDT · Eight additional official-link cases and consumer URL check
+
+31 Dec 2026, 18:31:24 AEDT · Eight additional Canberra official-link previews: six no_proven_page, two exact historical copies with existing Layer 4 and 2026 PDF fallback on both feeds (072530M and 087833F). 087833F has a signed, separately registered 2027 replacement. Canonical coverage 182 active and 54 link / 108 fee / 77 dated-start gaps. Original eight Layer 4 items still pending; native e0608f0a first stop for 019936G is official binding. No new admission or capture.
+
+| CRICOS | Native refind preview | Website v3 / Zoho v3 (IN) |
+|---|---|---|
+| 065103M | no_proven_page | blank on both |
+| 072530M | ambiguous | [2026 PDF](https://www.canberra.edu.au/course/174JA/2/2026.pdf) |
+| 085807B | no_proven_page | blank on both |
+| 087833F | ambiguous | [2026 PDF](https://www.canberra.edu.au/course/319JA/4/2026.pdf) |
+| 095935M | no_proven_page | blank on both |
+| 095940C | no_proven_page | blank on both |
+| 099006J | no_proven_page | blank on both |
+| 110956K | no_proven_page | blank on both |
+
+- 31 Dec 2026, 18:31:24 AEDT · 087833F: exact stored 319JA sources are 2026 PDF 944e80b4 and HTML cf475fcf. Website and Zoho IN both return the 2026 PDF while canonical course_url is blank. Current HLB104 page d5d77059 signed text 631ba0fc says it replaces 319JA from Semester 1 2027. It prints distinct CRICOS 121016H, verified by fields job ab7efc17. Native identity refuses old 087833F on the replacement URL and passes 121016H. COORD-S1: existing Layer 4 ae42b1b2 and separate lifecycle disposition; retain identities. The [university replacement page](https://www.canberra.edu.au/course/HLB104/1/2027) is already the canonical link for 121016H and both feeds agree. The retained international guide ea045573 / f694b676 still lists 087833F. Treat the disagreement as an exact lifecycle/link review rather than approving the old proposal or moving the replacement URL.
+- 31 Dec 2026, 18:31:24 AEDT · 072530M: exact 174JA sources 1ce81b37 and 5ac064b2 are both 2026. Website and Zoho IN both return the 2026 PDF while canonical course_url is blank. Current 2027 owned course source unverified; existing Layer 4 d5ebf3d9. Do not publish a 2027 official link from these copies. Signed international guide check on f694b676 found no 072530M row. That alone leaves discovery open.
+- The existing eight current-year link cases and Canberra v13 carry-forward b291f38a still await COORD-S1. Release 649 expressly excludes older independent HOLD entry clauses from re-send, and release 650 leaves the outcome recorder with S1-Build-3. No database outcome, link or status was set by hand.
