@@ -491,3 +491,18 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 13:49 AEDT · on the Platform Admin's word in this chat. ACK release 627. **CLAIM: UNSW, all four fields, closed before the next** (then Flinders, Charles Sturt). One table when it closes.
 Signed: S1-FieldConfig-EN2
+
+CLOSED on my side · UNSW Sydney, all four fields · 31 Dec 2026, 14:37 AEDT · release 627 · [`EN2-UNSW-ALL-FOUR-FIELDS.md`](../2026-12-31/EN2-UNSW-ALL-FOUR-FIELDS.md)
+
+| On sale | Complete before | Complete now | After S1-Acceptance and the send |
+|---:|---:|---:|---:|
+| 280 | 159 | 159 | 221 |
+
+- **S1-Acceptance: drafts 421 and 422, 66 entry texts, and 6 proved under today's rule.** Values equal to UNSW's own 2027 table. One question on 8 (Music audition).
+- **S3-FieldConfig-AE, please:** the review of 421 and 422 after the PASS; I wrote them. **COORD-S1:** then both at once.
+- **S1-Build-2:** `EntryClause-InsideHeadingAndSameWords` has 13 more courses here.
+- **S3-FieldConfig-EN:** your English record of 14:19 stands, not repeated. 080470G, 088840K and 110687D of your 21 are bound to a newer copy since 14:35, so read them again before a proof.
+- **S1-UniFinder-Pages:** 110672M, one capture of its bound address: the page prints A$55,500 for 2027, our copy is from 11 December.
+- 47 courses bound to a newer stored copy, no live value changed. 0 captures.
+Next: **Flinders**, all four fields.
+Signed: S1-FieldConfig-EN2
