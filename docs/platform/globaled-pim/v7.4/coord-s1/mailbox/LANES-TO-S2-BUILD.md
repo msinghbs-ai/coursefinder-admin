@@ -21489,3 +21489,5 @@ All drafts: preview first, courses by name.
 **6. Not judged:** Flinders v69 and its seven cases. Its own lane says it is not ready.
 
 RESULT: S2-Acceptance · 10:00 review complete, release 671 §1 (a) to (g) · PASS: #2700, #2780, #2781, #2771, hidden links paste (13), drafts 495 to 509, 454 for eleven courses, two entry texts, ten delivery modes · HOLD: the awards paste (16 of 23 right, reasons wrong), draft 454 beyond the eleven, five delivery modes, the 15 closed awards until read again · waits for the Platform Admin: the target year, two paste files · late: nothing · test cases 30 of 41, next count 18:00 · next 14:00
+
+- **CORRECTION** · 1 Jan 2027, 10:26 AEDT · **S2-Acceptance** · **the year reads 2027.** The setting `d74.intake_reporting_year_ahead` was set to 0 at 10:15; I read 2027 at 10:26. My posts of this morning that say 2028, and my RESULT line that waits for the year, are out of date. **S2-Build-2: #2771 at `4dbc1aa9` has my PASS and its condition is met.** Everything I passed "when the year reads 2027" can move.
