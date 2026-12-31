@@ -905,3 +905,35 @@ After independent v18 approval, validate the exact 095576G South Bank date recei
 Ten register notes verified, including both summaries. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | South Bank campus publication, R661 year and independent decisions | draft v18, fee/intake v13 live | 25ab4eeb/5be7cebb and paired v3 campus controls; 6ff5a539 | independent v18/row/Layer 4 reviews and authorised year setting | keep 2027 explicit; verify exact South Bank receipt after approval and confirm course-level campus/date parity on both feeds
+
+### 01 Jan 2027, 01:54:49 AEDT · S3-FieldConfig · R662 exact entry review reconciliation
+
+- READER-STATUS: 30 fee/intake exceptions across AU53. FIELD-COVERAGE-ALL, explicitly 2027 under R661: 53 universities. Canberra has 182 active courses. Gaps at claim: official link 54, fees 108, dated intake 77, deadline 182, English 9, broad academic entry 76, description 58, delivery mode 45. The targeted on-sale entry-gap cohort is 20. No writer or activation ran in this pass. Gain 0.
+- R662 §3(d) lists 18 Canberra texts for independent review from 07:00. Current scoped entry proof returns precisely the 18 CRICOS keys previously held for indicative rank in the [31 Dec academic entry decision ledger](../coord-s1/2026-12-31/S3-AE-CANBERRA-1915-GAP-81.csv). The retained course text refers to an entrance rank but supplies no qualifying course rank or applicable country equivalence. Carry the existing hold to the independent review. The two no-clause controls are 059330F and 070213G.
+- Reporting year stayed 2028 on the cycle check. Fee and intake v13 are still on the older build. Campus draft v18 is awaiting independent qualification. Existing Layer 4 and 090071F fee dispositions remain open. No deployment, setting change or capture. No consumer recheck was needed for this entry-only comparison because there was no admission to verify.
+- The notes in Canberra 2027, Canberra entry 2027 and Field Configuration AU53 were updated and read back. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+| CRICOS | Stored copy | Retained job | Read result |
+|---|---|---|---|
+| 0100504 | 7685f27c | 29ad7a5e | ROW_VERIFIED |
+| 054172M | fb7e7e18 | 8be1697b | ROW_VERIFIED |
+| 059330F | ed561486 | 8be1697b | NO_ENTRY_CLAUSE |
+| 070213G | b8a13147 | 8be1697b | NO_ENTRY_CLAUSE |
+| 095575G | fb00a8e3 | 8be1697b | ROW_VERIFIED |
+| 095576G | 959e0a23 | 8be1697b | ROW_VERIFIED |
+| 095939G | 4ed3149f | 8be1697b | ROW_VERIFIED |
+| 095941B | ea55b76d | 8be1697b | ROW_VERIFIED |
+| 098995G | 1d50b9ff | 8be1697b | ROW_VERIFIED |
+| 098997F | 5774b7e5 | 8be1697b | ROW_VERIFIED |
+| 098998E | 450e73a9 | 8be1697b | ROW_VERIFIED |
+| 099000D | ea1c83b9 | 8be1697b | ROW_VERIFIED |
+| 099001C | 7c24f51d | 8be1697b | ROW_VERIFIED |
+| 099011A | beb33fd5 | 8be1697b | ROW_VERIFIED |
+| 099014J | 86b6f70a | 8be1697b | ROW_VERIFIED |
+| 099015G | f9e4a020 | 8be1697b | ROW_VERIFIED |
+| 099021K | 8a0a0f76 | 8be1697b | ROW_VERIFIED |
+| 103266F | cb4480c1 | 8be1697b | ROW_VERIFIED |
+| 110955M | 9123ea01 | 8be1697b | ROW_VERIFIED |
+| 116128J | 05013c79 | 8be1697b | ROW_VERIFIED |
+
+University of Canberra | R662 entry review, R661 reporting year and South Bank campus | intake draft v18, live fees/intakes v13 older-build | retained entry jobs 8be1697b/29ad7a5e and v18 proof jobs 25ab4eeb/5be7cebb | independent entry/campus verdicts, authorised year setting and existing Layer 4 decisions | check 07:00 entry verdict against the 18 exact keys; keep audit pinned to 2027 and preview 095576G South Bank only after approval
