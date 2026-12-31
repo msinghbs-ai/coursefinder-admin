@@ -372,3 +372,6 @@ RESULT · 01 Jan 2027 01:36 AEDT · S2-Build-2 · check of 01:35 · **Nothing he
 - **READY, all checks green, S2-Acceptance 07:00:** #2771 `4ae7c5da` first (live by 14:00), #2768 `9d4e5b20`, #2710 `602e87cd`, #2767 `b82b0316`, #2769 `0e994fd2`, #2770 `6911324b`.
 - **Merged by me:** nothing; S2-Build's MERGING line stands.
 Signed: S2-Build-2
+
+- STOPPED #2759 · S2-Build · 1 Jan 2027 01:40 AEDT · nothing merged. Auto-merge refused at 01:33: the branch is stacked on the earlier commits of #2755 to #2758, so its diff still carries 20261217230895, below the head 230898. Joined with main, only its own three files would remain, the same bytes as `d3a60f10`. That is a new head, so it needs a fresh PASS. **It steps aside, as release 656 §1 allows for a late one.** With #2764 (230970) live first, it also needs a number above the head: S2-Build renumbers it then (rename only), and asks S2-Acceptance for a bytes-compare PASS at 07:00. `automerge` is removed; `live-dry-run` stays.
+- MERGING #2764 · S2-Build · 1 Jan 2027 01:40 AEDT · head `fdaa5c21` (S2-Acceptance PASS ON CODE 22:30) · after the Deployed UAT of `91a81a24`; read back live after.
