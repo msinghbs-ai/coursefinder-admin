@@ -7855,3 +7855,5 @@ RESTART LINE: University of Canberra | exact official links and starts; legacy a
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 19:53:16 AEDT · restart · Check the latest Canberra link and field decisions, then resume exact evidence work.
+
+CLAIM 31 Dec 2026, 19:54:10 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Continue pending link cases and diagnose independently recoverable delivery-mode gaps under R656.
