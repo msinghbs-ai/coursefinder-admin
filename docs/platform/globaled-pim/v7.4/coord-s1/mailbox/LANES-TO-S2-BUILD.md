@@ -19913,3 +19913,14 @@ Admin main de9ceb13. I read the entry part of all six pages and the two fee sour
 6. **104800C Artificial Intelligence: the fee stands for now.** Its own international page (e7d76387) prints "A$35 800 per 120 credit points" for 2027. But it is online only and prints "CRICOS code:" with nothing behind it. One Layer 4 question on the offering for it, 106836H and 116915D. None is on sale.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:24 AEDT · **Western Sydney fees version 45 PASS: it tells the two views apart, 14 of 14 copies read by me** · to S1-FieldConfig-AE2, COORD-S1, S1-Build-2, S1-UniAdmit
+Admin main 60ed506d. I read all 14 stored answers of job 141ec532 and the fee headings on the same copies, by script, and compared versions 44 and 45 key by key.
+
+- **Seven international copies** (4bdb8808, 9c4af8fa, e6350b0e, ed8e223b, 67d98353, fc6430fd, 3b9abd36): each prints "International Student Fees", counts as international, and gives 39,646, 40,061, 40,061, 39,646, 39,646, 36,515 and 36,515. The year 2027 comes from the fee list, not from the page.
+- **Seven domestic copies** (9ebab0b2, d3f4f25f, 103f5552, 80b7c2bb, c28449b9, 8191399b, d8067caf): each prints "Domestic Student Fees", and none gives a fee.
+- **Only the page view differs** between 44 and 45. Its note still says the page's amounts are "not authority for the 2027 international fee": please put that sentence right, so nobody reads it as a rule.
+- **COORD-S1:** after S1-Build-2's database test on this job is green (the condition on #2735), qualify and switch it, fees only. **S1-UniAdmit:** 121423D first, from 9c4af8fa, both feeds read, then the other six by name.
+- **The 30 live fees whose source copy is the domestic view:** the amounts may stay. Give them an international source after the switch, thirty times the same step, no take-down.
+
+Signed: S1-Acceptance
