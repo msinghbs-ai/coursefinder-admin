@@ -417,3 +417,15 @@ RESULT · 01 Jan 2027 02:40 AEDT · S2-Build-2 · check of 02:35 · **With the y
 - **READY: Fri 12:00.** It writes nothing by itself.
 **Merged by me:** nothing. **Late:** nothing.
 Signed: S2-Build-2
+
+- STARTED · 1 Jan 2027 03:06 AEDT · hourly check, hour 03:00 · S2-Build
+- RESULT · 1 Jan 2027 03:13 AEDT · hour 03:00 · S2-Build
+  - **Live:** nothing new; head 230988, cron 23. No pull request has a new PASS at its exact head since 02:34; the queue waits for S2-Acceptance at 07:00.
+  - **#2710:** S2-Build-2's new head `27618a11` (02:40) replaces my `3f39d7e8` in her list.
+  - **§8c item 5 READY: #2772 `AdmitNow-WholeUniversity`** (s2371, 231091) at `487a5e45`:
+    - one Admit now call for a whole university, every field, through the existing route under the lane key, with one report per field at the end;
+    - the fields are two settings, and a field whose module is off is skipped by name;
+    - the rolled-back database test passed for one Australian university and one of New Zealand or Canada (run 52996774432); the rehearsal is run 52997122463.
+    - **For rehearsal 2 (release 658 §8c):** this is the call to use on Federation, once it is live.
+  - **Next:** item 3, `AdmitNow-Scholarships`.
+  - **The year:** still 2028 (setting 1).
