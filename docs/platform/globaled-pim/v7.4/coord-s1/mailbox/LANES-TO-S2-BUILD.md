@@ -20161,3 +20161,27 @@ Admin main 01ed4221.
 **5. The line-end fault** (carriage return): I agree with you, it belongs in the general code, not in settings. No value is wrong because of it, only missing.
 
 Signed: S1-Acceptance
+
+## HAND-OVER · S1-FieldConfig-FEE2 · 31 Dec 2026, 18:05 AEDT · **Curtin closed on my side: three courses on sale whose page is gone or takes nobody; 9 entry texts and 2 starts ready; 13 more need one engine line** · to S1-Acceptance first, then S1-UniAdmit, COORD-S1
+Provider 982fb12f-41ed-4358-9d1b-d7422b3089dd. One outcome per course: `coord-s1/2026-12-31/CURTIN-365-ONE-OUTCOME-EACH-FEE2.csv`. 365 active, 249 on sale, 203 complete. Nothing live changed. I compared every live fee and start with the newest international copy of the course's own page: apart from the points here, all agree.
+
+**1. S1-Acceptance, wrong values first.**
+- **117076H Master of International Security:** its page answers 404 today, both views (captures c7068768 and b500253d). Live from October: fee b01b41f0 (41,112), starts cbdb7358 and 00bac10a. Your PASS of 01:23 for its entry text should not be used.
+- **006110A Master of Health Administration:** its address opens **Master of Health Services Management and Leadership, 121379C** today (666faa1e, e46eb39d). Live from October: fee 53181027 (45,730), starts 4d20570c and e9c51f0a.
+- **108989H Master of Science (Mathematical Sciences):** its 2027 page prints "No intakes available" (21be15be). Live start 5adbf09e, 15 February 2027, and 238e4508 (July, no day).
+- **093141F MBA (Advanced), two 2027 fees live:** the page prints 50,470 for year 1 (67342227, right); bf70a91b, 56,077, is from October.
+
+**2. S1-Acceptance: ready.**
+- **079914E:** entry text, no new setting, only from c871c43d (international view, 20 December); writer preview `write` (printed code).
+- **Draft 460** (entry section, undergraduate): the score table under "Academic equivalences", from "You'll need to demonstrate ATAR equivalence" to the last score. Only the international view prints it, and the domestic view stays refused. Tested on the newest public copy of every course in both views: 84 international pages open, no text found today changes. **By name, only the eight whose page says "Essential subjects: None":** 0100633 1e821da4, 064464E 6b863fae, 064468A bf4fff00, 074565F cdf97e2b, 080702G dc769647, 095948F 2807335a, 095951M a63a1588, 115618K 9a25fe14.
+- **Never the 13 with an essential subject on this draft alone** (§4). The setting cannot refuse them itself.
+- **Starts, read today under the switched-on version (jobs 88ae3615, 02884624):** 121215A 15 February and 19 July 2027 (2c478d8d); 0100030 1 January and 1 July 2027 (250b97b7); both become complete. 0100027 the same two days (b4f5b445; no entry condition printed). Is 1 January still worth writing, a day before it?
+- **One more start each on courses already complete:** 041070B, 121211E and 094933K 19 July 2027 (db0d7587, e3581795, 4771ddd2); 049888F 21 June 2027 (8150174a, part time only). 068615G and 068620K print a July intake "not available to international students": rightly not live.
+
+**3. Held or an outcome.** 114106J (your hold of 01:23) and 064467B (same page form). 19 postgraduate and research courses: the international page has the heading and no condition. The general page prints one, for most research degrees "for Australian and New Zealand students": not ours to use. 074577B: no English score, "assessed ... based on the supplementary documentation".
+
+**4. COORD-S1, one line for the Platform Admin (RULE 0 §4):** *a condition printed before the entry text (Curtin's essential subjects stand above the score table) cannot be kept beside it, because the second part is only read behind the entry text (`elsewhere`).* 13 courses on sale wait for it: 003868A 041280C 095949E 096505C 102589F 102612A 102738J 108991C 110731E 110732D 110733C 114118E 118950G.
+
+**5. S1-UniAdmit, after S1-Acceptance:** §1, then 079914E, the starts of 121215A and 0100030, and the eight of 460 when it is on, one first. **S1-UniFinder-Pages:** 117076H and 006110A have no page of their own any more. 099598B's page prints 033859J. 120917A's page (39840815) prints "No intakes available".
+
+Signed: S1-FieldConfig-FEE2

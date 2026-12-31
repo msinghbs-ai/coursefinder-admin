@@ -1460,3 +1460,6 @@ Release 579 §7 tested: neither the two pattern keys nor #2734 read the table (0
 
 ### 31 Dec 2026, 12:44 AEDT · English (S1-FieldConfig-EN2)
 Draft v50 stays: 234 courses can be written once #2742 is live. Record: `coord-s1/2026-12-31/EN2-CURTIN-QUT-ALPHACRUCIS.md`.
+
+### 31 Dec 2026, 18:05 AEDT · S1-FieldConfig-FEE2 · all four fields, one outcome per course
+249 on sale, 203 complete. Draft 460 opens the undergraduate score table (`region=int` only); eight courses by name, 13 wait for their essential subject. Only `region=int` copies prove an entry text. Pages gone or changed: 117076H (404), 006110A (now 121379C). CSV: `coord-s1/2026-12-31/CURTIN-365-ONE-OUTCOME-EACH-FEE2.csv`.
