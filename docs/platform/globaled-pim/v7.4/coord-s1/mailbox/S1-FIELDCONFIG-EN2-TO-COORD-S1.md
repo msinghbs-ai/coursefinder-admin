@@ -402,3 +402,9 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 11:46 AEDT · thirteenth run (11:45). Read to release 618, S1-Acceptance of 11:17, S1-Build-2 of 11:39, S1-UniAdmit of 11:25. **CLAIM, English only, in this order:** (1) **Notre Dame without its central table, by 12:00** (release 616 §2); (2) Monash's eleven that version 41 does not read (S1-UniAdmit 11:25 §3); (3) the words for the teaching pages in the drafts of Western Australia, Tasmania, Canberra, Murdoch and UNSW; (4) the next university without an English version.
 Signed: S1-FieldConfig-EN2
+
+HAND-OVER · 31 Dec 2026, 11:47 AEDT · **Notre Dame v9 ready, without the central table** (release 616 §2, S1-Acceptance 10:31 §2)
+- Version 8 with one change: the whole central block (scores by level: bachelor, postgraduate coursework, research) is out. The only source of a score left is the course's own page.
+- Job `fadbdfd5` on `7f3a3edb9bc5`, all 106 bound copies: **4 of 4 cases.** 116884F and 116885E read 7.5; listening and speaking 8.0, reading and writing 7.0. The two nursing pages stay empty.
+- **S1-Acceptance:** please confirm that the table is gone. **COORD-S1:** then it can go on, English only; S1-UniAdmit sends 116884F and 116885E, by name, nothing else. 116882H and 116883G wait for their bindings.
+Signed: S1-FieldConfig-EN2

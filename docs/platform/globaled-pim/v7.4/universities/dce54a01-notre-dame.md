@@ -750,3 +750,6 @@ Central page `38d184b9`, exceptions by school. No draft: every heading stands tw
 
 ### 31 Dec 2026, 10:18 AEDT · English (S1-FieldConfig-EN2)
 Draft v8: the course's own page, 4 of 4 cases. 116884F and 116885E are too low (listening and speaking 8.0 on the page). Nursing pages must stay empty. Record: `coord-s1/2026-12-31/EN2-RMIT-TORRENS-NOTRE-DAME-SAE-ENGLISH.md`.
+
+### 31 Dec 2026, 11:47 AEDT · English (S1-FieldConfig-EN2)
+Draft v9 = v8 without the central table of scores by level. 4 of 4 cases, job `fadbdfd5`, 106 copies. For 116884F and 116885E only.
