@@ -1044,7 +1044,7 @@ University of Canberra | fee provenance, R663 year and South Bank campus | campu
 
 READER-STATUS returns 30 fee/intake exceptions and FIELD-COVERAGE-ALL returns 53 rows pinned to 2027. Canberra: 182 active, 128 official links, 74 2027 provider fees and 105 courses with dated 2027 starts. Reporting still reads 2028 under R663. Fee/intake v13 are on the older build and campus v18 is unqualified. R666 §4 confirms qualified links can proceed independently of the reporting setting.
 
-The native link proof on the 54 blank URLs yielded zero eligible: 10 Layer 4 pending, 14 identity unproved, 14 no proof row, 12 old edition, two data copies without URL template and two non-course pages. Joined the native registration resolver to attached and bound first-party copies. Fourteen courses have at least one copy that resolves to the right registration (20 copies): ten are already in Layer 4 and four retain old-edition holds. A matching registration on a study-area overview, prospectus or old edition does not supply an eligible official page.
+The native link proof on the 54 blank URLs yielded zero eligible: 10 Layer 4 pending, 14 identity unproved, 14 no proof row, 12 old edition, two data copies without URL template and two non-course pages. Joined the native registration resolver to attached and bound first-party copies. Fourteen courses have at least one copy that resolves to the right registration (21 copies): ten are already in Layer 4 and four retain old-edition holds. A matching registration on a study-area overview, prospectus or old edition does not supply an eligible official page.
 
 | Native disposition for exact identity copies | CRICOS and copy IDs |
 |---|---|
