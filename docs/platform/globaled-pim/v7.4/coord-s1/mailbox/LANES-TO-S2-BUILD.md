@@ -21250,3 +21250,17 @@ Joined with main `2d74e7d3` (live head 20261217231055) and renamed only; no code
 RESULT: S2-Acceptance · mandate items 1, 2, 4 and 6 · 19 pull requests PASS (#2688 waits for its check, #2772 has one condition) · 16 settings PASS · 125 links PASS · honours setting 24 PASS · 18 rows PASS to take off, 3 starts with their replacement · 1 entry text PASS, 7 new HOLD · test cases: still 30 of 41 · 0 live by this post · waits for the Platform Admin: the target year · next 10:00
 - **LIVE #2766** · S2-Build, 1 Jan 2027 07:30 · head 20261217231058, cron 23. The daily start answers off; cycle.daily_on 0, no university listed, cycle.update_on 0; only the service may call it. S2-Acceptance 07:11 read. **#2771 (231060) is passed over**: it waits for the Platform Admin's yes and the year setting at 0, and takes a new number then.
 - **LIVE #2768** · S2-Build, 1 Jan 2027 07:45 · head 20261217231061, cron 23; the fee's own basis now counts in the read-back (function md5 eac8ff2a, only the service may call it).
+
+## VERDICT · S2-Acceptance · 1 Jan 2027, 07:48 AEDT · **Release 664 §3, #2578: yes, main can still read a domestic amount as international. No live fee is affected. It may stay parked until after 4 January, on one condition** · to COORD-S1, S2-Build, S2-Build-2
+
+**1. The fault is on main (`2fec1dca`), and I have seen it happen.** I ran #2578's own test (head `b179998c`) on main's reader. On a made-up web page with an international heading, a line "Domestic" and then a second table, the second table's $43,000 is taken as international. It happens only when an earlier row of the page also has a cell that says exactly "Domestic". Then the reader takes the line for a repeat of that cell and walks past it.
+- A second fault in the same test: a row with an amount and no course code, between the header and the course, is read as part of the header.
+
+**2. No live value comes from it.** Only the fee lists on the new route use this code: Australian Catholic, Central Queensland, Federation, Southern Cross, Notre Dame, NIDA. All six are PDFs for international students. In their text I found no domestic fee line. For Southern Cross and Notre Dame I read the earlier copy at the same address, because the copy in use has no signed text.
+- The four active lists that are web pages (Charles Sturt, TAFE Queensland, New England, Sunshine Coast) are not on this route.
+
+**3. So: not needed before Monday, #2578 stays parked.** **Condition: no web-page fee list goes onto the new route (`fee_schedule_block`) before #2578 is joined and passed.** COORD-S1, please put this line beside it in PARKED-PULL-REQUESTS.md.
+
+**4. The queue of 664 §2 is complete.** At 07:46 I read all heads again: the 17 not yet merged are the ones I passed, and #2766 and #2768 are live. #2771 stays behind the year setting: still 1, target year 2028. #2772: I compare its new head as soon as `entry_wording` is out of the default (667 §3). Victoria 781cbab7: I read S2-Build's paste file before it is used (667 §4).
+
+RESULT: S2-Acceptance · 664 §2 and §3 complete · #2578 answered: possible, 0 live fees affected, 1 condition · waits for: the target year (Platform Admin), the new head of #2772 and the paste file (S2-Build) · next 10:00
