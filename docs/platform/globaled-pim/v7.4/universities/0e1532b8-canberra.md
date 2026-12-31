@@ -596,3 +596,24 @@ Both AU53 audits ran: 33 fee/intake reader exceptions across the 53-university s
 - The existing eight current-year link cases and Canberra v13 carry-forward b291f38a still await COORD-S1. Release 649 expressly excludes older independent HOLD entry clauses from re-send, and release 650 leaves the outcome recorder with S1-Build-3. No database outcome, link or status was set by hand.
 
 31 Dec 2026, 18:32:22 AEDT · Search projection read-back for 072530M and 087833F. The same 2026 PDFs are already present in search.course_documents.official_course_url, upstream of Website and Zoho v3, while catalogue.courses.course_url is null. 121016H is the current HTML control across canonical, search and both feeds. Existing Layer 4 items d5ebf3d9 and ae42b1b2 remain pending. Review the exact projected URLs with these items; no consumer or catalogue write.
+
+### 31 Dec 2026, 18:48:28 AEDT · All 54 official-link gaps classified and six bad projected targets isolated
+
+Reader status: 33 fee/intake exceptions AU53, Canberra v13 older-build on both modules. Coverage: all 53 universities; Canberra 182 active, 128 canonical links, 74 2027 fees and 105 dated starts, unchanged. Current D74 link proof joined to each active blank canonical link. All 14 courses without a D74 proof row were checked in explicit read-only refind previews (six at 18:31 and eight fresh), all `no_proven_page`. No course had a current eligible link writer outcome in this pass.
+
+| Native reason | Courses | CRICOS |
+|---|---:|---|
+| `LAYER4_PENDING` | 10 | 019936G, 072530M, 087833F, 105330J, 106073B, 108073H, 116129H, 118184G, 118325K, 118326J |
+| `IDENTITY_UNPROVED` | 14 | 019948C, 035365D, 069528J, 076804B, 076973G, 095931D, 097664B, 098278D, 098999D, 099004M, 099005K, 099008G, 108081H, 114867A |
+| `NO_PROVEN_PAGE` | 14 | 035435F, 065103M, 077741D, 077742C, 085807B, 085964M, 095927M, 095930E, 095935M, 095940C, 097665A, 099006J, 110956K, 114868M |
+| `LINK_DATA_COPY_NO_TEMPLATE` | 2 | 054178E, 098429E |
+| `LINK_NOT_COURSE_PAGE` | 2 | 087835D, 087836C |
+| `LINK_OLD_YEAR` | 12 | 088696B, 095562B, 095566J, 095569F, 095928K, 095938G, 096389B, 096887F, 098210B, 098211A, 098212M, 103875C |
+
+Fourteen blank canonical rows expose a projected link. Eight links correspond to pending current-course review, four to 2025/2026 course pages, and two to a scholarship. Search and Website/Zoho v3 IN agree on the four new exact cross-checks below. The 2026 PDF pair 072530M/087833F was verified in the preceding checkpoint.
+- **087835D:** both consumers show [Australia Awards](https://www.canberra.edu.au/scholarship/australia-awards). The generic course identity check can pass that address, but D74 correctly returns `LINK_NOT_COURSE_PAGE`. The [2027 certificate page](https://www.canberra.edu.au/course/336JA/2/2027), copy 4f733f91, passed native exact identity. Existing review 5452e953-6a84-48ff-afe6-ce6d760bc4d0 currently proposes the 2027 print PDF 5c20dc67. Review HTML and PDF under this same item.
+- **087836C:** both consumers show the same scholarship address, D74 returns `LINK_NOT_COURSE_PAGE`, exact refind returns `no_proven_page`, and there is no open official-link review. [The provider's 2023 guide](https://go.canberra.edu.au/rs/228-BKB-088/images/UCIN0328_Chinese-Course-Guide-2023_230125_WEB%20FINAL.pdf#page=21) identifies 337JA; it does not establish a 2027 course page. Governed link projection triage for the unsupported scholarship target. No substitute URL or course closure is implied.
+- **103875C:** both consumers show ARG201/2/2026. [ARG201/3/2027](https://www.canberra.edu.au/course/ARG201/3/2027), copy 3dbe1aad, passes current exact link identity. Existing review d93d4892-4c5e-412c-9fa8-2eebb347e384 still proposes 2026. Retain the existing international offering hold for the other fields.
+- **098212M:** both consumers show MGM201/1/2025. The Pages lane's 17:28 report confirms the 2027 address returns an error. No current usable official page established.
+
+Ten original named reviews remain pending, including 019936G and the two older PDFs. There are two additional pending items on 087835D and 103875C where the D74 reason is the different non-course/old-year URL stop. No new capture, writer request or override. All 54 exact course notes, Canberra A1 and AU53 I21 updated and verified without changing values or formatting.
