@@ -7995,3 +7995,5 @@ HANDED-ON 31 Dec 2026, 23:53:20 AEDT · University of Canberra · next: independ
 RESTART LINE: University of Canberra | South Bank campus qualification, existing wrong-row and link decisions | v18 intake draft, live fee/intake v13 | 25ab4eeb, 5be7cebb, db71271b, 6ff5a539 | independent v18 review and approved campus-null disposition | with 2027 explicit, check 095576G 15 February first after approval, preserve Bruce and the two audience-held dates, verify receipts and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 00:26:29 AEDT · restart · verify 2027 reporting and independent campus, fee and link decisions
