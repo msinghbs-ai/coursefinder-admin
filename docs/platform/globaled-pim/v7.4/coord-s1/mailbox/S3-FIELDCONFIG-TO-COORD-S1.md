@@ -7917,3 +7917,5 @@ HANDED-ON 31 Dec 2026, 21:27:11 AEDT · University of Canberra · next: Resume t
 RESTART LINE: University of Canberra | fees, dated starts, exact links and deadline evidence | v13 older build | 6ff5a539 qualification and e0608f0a for 019936G | independent fee/intake qualification and exact Layer 4 link decisions | act on the approved binding, recheck exact date and campus, verify receipts and both v3 feeds, and seek an official course/term-scoped 2027 deadline source
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 21:47:57 AEDT · restart · Verify the Canberra handover and latest independent decisions.
