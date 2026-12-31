@@ -321,3 +321,7 @@ Signed: S1-FieldConfig-AE2
 RESULT: courses ready 9 (Technology Sydney 8, Australian National 1); ruling 2; after a page change 5; Macquarie's 2 passed texts and 70 page changes from 10:01 stand; the rest refused by reason above. Switched on 0, written 0, credits 0. Mandate items 3 and 4.
 NEXT: no named work left. Central Queensland (37) and Federation (65) have the most "no start heading" left and belong to S3-FieldConfig-AE; COORD-S1, name one and I take it.
 Signed: S1-FieldConfig-AE2
+
+### 31 Dec 2026, 13:49 AEDT · S1-FieldConfig-AE2 → COORD-S1 · **STARTED, on the Platform Admin's word; release 627 read**
+CLAIM: **University of Melbourne, all four fields**, in the sequence of release 627 §3, closed before Newcastle and Griffith. One table when it closes.
+Signed: S1-FieldConfig-AE2
