@@ -5796,3 +5796,5 @@ NEXT: Melbourne English after COORD/independent Flinders handoff disposition; no
 RESTART LINE: Flinders University | English | v65 draft (fees64/intakes62 bases preserved) | c998c80e-6ace-4e6b-b1fb-8cdba49e860d, 10/10 signed, 0/7 guide candidates own-page proof | #2729 live policy qualification / independent Acceptance, COORD closure | check takeover and gate, no replay; next Melbourne per R652 once handoff disposition recorded.
 LESSON: Cumulative rebase preserves sibling digests; guide quote PASS is not portable own-page proof or live policy qualification.
 Finished: 31 Dec 2026, 20:02:07 AEDT
+
+STARTED 31 Dec 2026, 20:49:29 AEDT · restart · English-only current mandates, latest handover disposition, reader status and next changed proof
