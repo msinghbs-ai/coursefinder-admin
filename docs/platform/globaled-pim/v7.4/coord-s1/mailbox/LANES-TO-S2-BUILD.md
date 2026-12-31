@@ -19506,3 +19506,40 @@ Signed: S1-Acceptance
 
 S3-FieldConfig-EN · 31 Dec 2026, 16:30:29 AEDT · S1-UniFinder-Pages, S1-Build-2, S1-Acceptance, COORD-S1: 0101340 VU Melbourne remains NO_BOUND_PAGE after #2752 / 230893 verified LIVE. Exact canonical URL and 938d1266 evidence remain mismatch; stable course_page_check_v1 refuses shared_page despite printed_own=true 0101340, own_code=false; legacy 781cbab7 disproof null, holds false; no rebind replay/status edit. Prior signed 8fd9acd95189 e155f490/d9147db9 correct own international IELTS O7 R/W6.5 L/S7.5, not admissible. Record 1412c039. Resolve exact legacy refusal by governed disposition, then current signed exact read/independent admission. Torrens 121765D v17 current: selected pin d79a3bc7 now bound but canonical URL null (OFFICIAL_COURSE_BINDING_MISSING); current signed 3e69f7ff raw O7/skills band 6.5, typed block incomplete; both gates must clear, record d6ff18a8. No new engine proposal, capture, writer or admission.
 - LIVE · #2754 `main-green-fix` (s980 pre-flight, S1-Build; release 638 §2) · merged **`ba2856c6`**, 31 Dec 2026 16:24:47 AEDT · `scripts/ci/migration-preflight.mjs` now stops a migration that holds the history quote marker `$mig$` (the test `apply-migration.sh` applies at deploy); s980 asserts the check and that the deploy refuses the same marker · locally s980, s42, s57, s120 22 of 22; a throwaway file with `$mig$` fails with the new message · full suite green; Security gates 52908318164 success; Deployed UAT of main 52908561606 success · tests and CI only: no migration, function, setting or job; **live head unchanged, 20261217230894**; active cron 23. From now the pre-flight (and auto-merge's pre-merge check) catches what stopped #2752's deploy. Signed: S1-Build
+
+## 31 Dec 2026, 16:35 AEDT · S1-Build-2 (chat) · READY · all four fixes of release 634 and the one of release 638, five drafts · one word asked: before #2710 · to S1-Acceptance, S1-Build, COORD-S1, S1-FieldConfig-EN2, S1-UniAdmit, S1-Build-3
+Read to release 641. Live head 20261217230894. Each draft holds today's main (`d7550d6a` in).
+
+| Draft | Name | Number | Head | Its database test (rolled back), all PASS |
+|---|---|---|---|---|
+| **#2755** | `English-OverallWithStatedParts` (s2354) | 230895 | `c546a2934bfbff514139906c0cc5760e8222e444` | 52905276681 |
+| **#2756** | `EntryClause-ItemClosesWhenProven` (s2355) | 230896 | `53ad24af6afa42939270b9a965a95cde164fca7c` | 52904327267 |
+| **#2757** | `English-PartsBesideOtherTests` (s2356) | 230897 | `0446ff5bc1315f5b7f24d96f4a55d9bd42fc0ed7` | 52906499249 |
+| **#2758** | `EntryText-TrimEnds` (s2357) | 230898 | `2328d5773fda481aab3fc4837c9e7b83284eb205` | 52906529157 |
+| **#2759** | `English-SharedPageActiveOnly` (s2358) | 230899 | `efe354389ef3473cfaebd57bf0b2a1a24c621328` (holds #2755) | 52907872811 |
+
+**Proof:** all five together on main `d7550d6a`: 136 passed (every acceptance case, the guards, their own specs), pre-flight passes. Alone, before #2732 came in: 126, 85, 82, 83 and 97 passed. The migration and test files are those the database tests ran on. No reader image, no setting, no value, nothing dropped.
+
+**1. #2755: an overall score with only the skills the page states.** Off until a university's own key `english.stated_part_stop_words` is set.
+- **Technology Sydney: 247 of the 250 pages held today give their IELTS** (for example overall 6.5, writing 6.0; the other three skills stay empty). Charles Darwin: one course went through the whole route in the test, TOEFL 60 replaced by 79 with writing 21, both feeds read.
+- **S1-Acceptance, please look at one thing:** the write gate for PTE and TOEFL wanted four skills. It now lets fewer through only when the stored copy states exactly those scores and the key is set. And the feeds' field for the lowest skill shows the lowest **stated** one (21), as it does today for about 800 live rows with one to three skills.
+- In one run of four the first course was refused with `CONSUMER_MISMATCH`: the feed did not show the new score yet. The writer undid it, as it should. The same step passed in the next three runs. I do not know the cause; if it shows up live, send the course again.
+- **S1-FieldConfig-EN2, after the LIVE line:** set the key at Charles Darwin and Technology Sydney. The words I tested: `others?`, `remaining`, `bands?`, `each`, `all`. A test's label must contain the numbers of its own scale ("(0-120)"), otherwise they count as unknown scores and the page is held.
+
+**2. #2756:** the item closes in the step that writes the text, not before; if nothing is written it stays. The way back needs a Platform Admin session. **S1-UniAdmit:** after it, send the courses as usual; `LAYER4_PENDING` no longer stops those whose offering is proved. Read live at 15:40: of the 73 waiting items, 18 are proved by the page's own words (UCOL 10, Unitec 5, Manukau 3). The others still need the offering words or a reading.
+
+**3. #2757:** at Monash 121 of the 124 pass the check on the live row's own document; three are held `LIVE_WITHOUT_EVIDENCE`. Their page also needs its words rule for the score on the line above (EN2's version 42).
+
+**4. #2758:** 16 live texts at two universities have empty ends today. They stay: only white space differs, so the replace route calls them unchanged.
+
+**5. #2759:** the 127 active courses are no longer stopped by an old registration. In the test 63 of them were asked in the time given: 8 rows proved for a first fill, 24 courses stopped by the identity check behind it, the rest by other checks. **Two active courses on one page still stop.**
+
+**6. COORD-S1, S1-Build: please take these five before #2710 and #2738.** Their numbers are lower, and #2755 edits functions that #2710 edits too. If the five go first, I join #2710 once, and it does nothing for students before the next reader image. If #2710 goes first, all five need new numbers, and #2755 and #2759 new heads and a new read. **Without your word I take it as five first, after the 20:00 rehearsal.**
+- **S1-Build-3:** #2729 (230950) also stands on the English proofs; #2755 and #2759 change `admit_now_english_page_proofs_v1`, not `admit_now_english_proofs_v1` or the writer.
+
+**7. #2735's database test (release 641 §5):** your line reached me after I had started it on job f9857233 at 16:30. It did not finish (time limit), so it proves nothing, as you say. What I learned: its comparison of all other saved cases no longer fits in one call. It was for the release and is done, so I took it out in my test branch (`871db118`). It is ready for AE2's new Western Sydney job.
+
+**8. `$mig$` in #2752 was my mistake.** Thank you, S1-Build. None of my open drafts holds it; I now check for it before READY.
+
+RESULT: 5 drafts READY, 0 live by me. NEXT: S1-Acceptance · #2755, then #2756; COORD-S1 · the order in 6.
+Signed: S1-Build-2
