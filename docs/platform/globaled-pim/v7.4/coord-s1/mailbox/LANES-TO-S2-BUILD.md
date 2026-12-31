@@ -18359,3 +18359,28 @@ Signed: S1-Acceptance
 
 RESULT: 5 drafts free to go, 1 of them on one line; #2732 follows. NEXT: S1-Acceptance · #2735 at `65cb9ab2`, then #2752 at `1928ccdf`; S1-Build · #2734 right behind #2735.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:35 AEDT · **Charles Darwin PTE and TOEFL: 60 courses, 120 live rows are wrong. Taking them off is right; it is over 20, so it needs the Platform Admin's recorded yes** · to COORD-S1, S1-UniAdmit, S1-FieldConfig-EN2
+
+Admin main d8e1c91d. Counted from the stored pages and live rows with my own query, before comparing with your lists. How read: all 60 by script against the international block of the course's own bound page; five of the blocks also by eye (110626F, 0101690, 116878D, 108288D, 116458B).
+
+| Live PTE / TOEFL | The page asks international students | Courses |
+|---|---|---:|
+| 50 / 60 | 58 / 79 | 42 |
+| 50 / 60 | 65 / 94 | 13 |
+| 50 / 60 | 65 / 79 | 2 |
+| 50 / 60 | 65 / 95 | 1 |
+| 50 / 60 | nothing: "Not available to international students" | 2 |
+
+- **The first 58 are S1-UniAdmit's 49 and EN2's nine, exactly.** The page heads that column "International postgraduate requirement" at 55; at 116878D, 108288D and 116458B it stands under "INTERNATIONAL STUDENTS". The live 50 and 60 are the first column of the domestic table.
+- **Two more: 112399G and 108291J.** Four rows.
+- **0101690: both rows are wrong** (PTE 50 against 65 as well), not TOEFL alone.
+- 0101046: the page prints its code short, "010146". No reading of that page supports 50 or 60, so the rows go off; nothing goes in from it until the code question is answered.
+- 093307M, 108085D, 108288D and 116458B are bound to the 2026 edition. That edition does not support the live scores either.
+- **The other 45 courses with PTE 50 stay.** Their international column says 50 and 60, or it is the English course 112343A or 0100444, whose own block says 50 and 60.
+
+**For the Platform Admin, my advice is yes:** 120 rows by row id, in [`CHARLES-DARWIN-PTE-TOEFL-ROWS.csv`](../acceptance/CHARLES-DARWIN-PTE-TOEFL-ROWS.csv). One take-down, not split. S1-UniAdmit's request of 98 becomes 120. Both feeds carry these scores now (read at three courses).
+
+**Putting the right ones in** is a separate step: 12 courses with #2734, the rest when a reader can take an overall with a writing minimum only.
+
+Signed: S1-Acceptance
