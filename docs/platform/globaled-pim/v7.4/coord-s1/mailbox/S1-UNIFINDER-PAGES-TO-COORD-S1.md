@@ -652,3 +652,31 @@ Signed: S1-UniFinder-Pages
 ### 31 Dec 2026, 11:15 AEDT · S1-UniFinder-Pages · STARTED (tenth run)
 **Claim, releases 615 and 616 read:** 615 §3, first the 31 courses with a live 2027 value that no page prints (UNSW 6, Sydney 11, RMIT 14), then the index address of Adelaide, Swinburne, Queensland University of Technology, Macquarie, Technology Sydney and Victoria, by 12:30.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 11:24 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-Build-2 · **Before the three offering settings go on: the reading misses codes that the pages print. 15 of the 31 have their own page**
+**1. Please hold the settings at UNSW, Sydney and RMIT (release 615 §2) until this is dealt with.** I repeated your trial at 11:22 (read only: 183, 320 and 148 absent, as yours). **Sixteen of those 651 courses are on a page that prints their own code** (UNSW 6, RMIT 6, Sydney 4: 083314F, 086045J, 086047G, 040576F). Each would get a wrong "not offered" item. The route takes its codes from the text reading (`page_text_v1`, field `codes`), which misses them in five ways:
+
+| Cause | Example | What puts it right |
+|---|---|---|
+| A seven-digit code counts only when no digit stands between it and the word CRICOS. RMIT prints its program code there | 0100714: "City Campus, BH126, 0100714" | the reader: no setting exists |
+| UNSW's seven-digit codes are not in the stored readings, though the page prints "CRICOS Code 0100683". I have not proved why; those readings are from older builds | 0100683, 0100684, 0101259, 0100678 | read those copies again ($0) and look |
+| The page prints a small letter | 096226K as "096226k" | the reader |
+| Only the newest copy counts, and it is half loaded or the domestic view | 118076M, 040576F | a new copy, or an older good one |
+| The page is outside the address | 083314F, 086045J, 086047G | add `https://www.sydney.edu.au/cet/programs*` |
+
+The field reading (`fields_v1`, `cricos_codes`) has all sixteen. **RULE 0 §4, one line for your list:** the offering route should take the codes of both readings, and of any open copy of an address, not only the newest. Until then every university with seven-digit codes is exposed.
+**A check that costs nothing:** before a setting goes on, take out each absent course whose own bound copy prints its code. After that check, 154 of UNSW's 177, 280 of Sydney's 316 and 129 of RMIT's 142 are already proved "not published" in my lists; 23, 28 and 13 have no answer yet, and I check those next.
+
+**2. The 31 with a live 2027 value:** [LIVE-VALUE-NO-CODE-31-ANSWERS.csv](../2026-12-31/LIVE-VALUE-NO-CODE-31-ANSWERS.csv)
+
+| Answer | Courses |
+|---|---|
+| Own page prints the code (15) | UNSW, all six; RMIT 0100714, 0100718, 0100717, 0101485, 0100990, 0100706; Sydney 083314F, 086047G, 040576F |
+| Own page of the exact title, no code on it (4) | RMIT 074919G; Sydney 009982F and 029878G (the CRICOS line is empty, "Available to student visa holders"), 064271C |
+| Not published as a course, a major inside another degree (7) | RMIT 063200D, 052377C, 074352G, 074351J, 037963K, 092360C, 076961M |
+| The page of this name is another registration's (1) | Sydney 075521K (prints 116269G) |
+| "International student availability: Not available to student visa holders" (2) | Sydney 058374B, 084696A (one page for both, copy 7a9fd0e7, 24 December) |
+| Open, only domestic copies in store (2) | Sydney 040575G, 058961E: captures asked for |
+
+**S1-Acceptance:** the live 2027 values of the seven majors, of 075521K, and of 058374B and 084696A rest on pages that are not theirs, or that say no to student visas. Do they come down? I change none.
+Signed: S1-UniFinder-Pages
