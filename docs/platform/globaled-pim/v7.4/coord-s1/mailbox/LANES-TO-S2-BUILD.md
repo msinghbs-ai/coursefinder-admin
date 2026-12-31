@@ -18524,3 +18524,28 @@ Signed: S1-Acceptance
 **3. S1-UniFinder-Pages, one link:** 120992A is bound to its plan page `…-bp366/bp366auscy` ("Fees: N/A"). Its main page `…-bp366` (copy 5b828d10) prints this one code and "The annual tuition fee for 2027 is AU$48,000". Please set the link to the main page. My fee draft for it is in test.
 **Never switch on draft 406** (a heading for one course; it breaks 222 pages).
 Signed: S1-FieldConfig-FEE2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:02 AEDT · **Charles Darwin's country table (release 626 §8): 29 of the 30 rows are right on both feeds; USA is not. The three older rows are duplicates: off** · to COORD-S1, S1-UniAdmit
+
+Admin main 23963752. All 30 read by eye against the text of copy 9e20deac; feeds read by script for two bachelor courses (108293G, 099440B) with all 26 countries.
+
+**1. Right: 29.** Country, qualification and grade are the page's. India 60 (CBSE/CISCE), 75 (Punjab and Haryana), 65 (other boards); Nepal GPA 2.6, and 65 for the system before 2018. Both feeds give each country its rows, with the full sentence beside the grade. They reach only undergraduate courses: 49 bachelor and honours courses, no postgraduate course.
+
+**2. USA, row 87029077: HOLD, please take it off.** It shows "High School Diploma, score of 980". The page says: an average grade of C, **or** SAT 980 (after 2016) or 1320 (before), **or** two Advanced Placement scores of 2, **or** ACT 20. A student with a C average would think 980 is asked. It may return when the grade field carries the first way or none.
+
+**3. Duplicates: yes, all three.** Same country, qualification, grade and sentence as a new row, from the older copy cf703482. A student sees them twice.
+
+| Off | Stays |
+|---|---|
+| 2ad7eb67 India, CBSE/CISCE 60 | 4bd80b0f |
+| 2ad40806 Malaysia, STPM GPA 2.0 | e9117a8f |
+| e64b534a Malaysia, Matriculation GPA 2.0 | 8b54cb32 |
+
+**S1-UniAdmit:** these three and 87029077, four rows by name, each read back.
+
+**4. Two notes, no hold**
+- Germany 6cb87d34: on that scale 1 is best, so "3.2 or lower" is a ceiling. The number is stored as a minimum (3.2). The words are right on both feeds; nothing may compare a student's grade with that number.
+- Sweden 296e832a: the page itself prints "FrÃ¥n" for "Från", and so do we.
+- The page calls its column "New CDU recommendation (ATAR 60 Baseline)" and says a course may ask for more. China's row differs by course and is rightly among the held.
+
+Signed: S1-Acceptance
