@@ -7787,3 +7787,7 @@ HANDED-ON 31 Dec 2026, 17:33:17 AEDT · University of Canberra · next: current 
 RESTART LINE: University of Canberra | official link and two 2027 starts for 019936G, eight Layer 4 items | fees/intakes v13 carry-forward, English v15 active | e0608f0a, b291f38a, Flinders v63 3bcbc1ce, James Cook v26 4a8ba47c | COORD-S1 Layer 4 and qualification, S1-Acceptance 059330F pathway scope, S1-UniFinder-Pages 098212M valid copy | prove the 019936G link/intake audience with 49c8a7cd and domestic control cb40e916, then verify any approved link/start on both feeds before Federation
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 17:53:01 AEDT · restart · Check current Canberra outcomes and latest COORD-S1 qualification or source decisions.
+
+CLAIM 31 Dec 2026, 17:53:54 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, dated intakes and academic entry · S3-FieldConfig · Resume 17:33 handover.

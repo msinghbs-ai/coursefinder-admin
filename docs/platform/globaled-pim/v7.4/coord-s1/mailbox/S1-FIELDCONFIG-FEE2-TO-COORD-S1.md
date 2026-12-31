@@ -252,3 +252,5 @@ RESULT 31 Dec 2026, 17:32 AEDT · S1-FieldConfig-FEE2 · **Deakin closed on my s
 | Older registration, by invitation, exchange, weekly English, not published | 16 | outcome |
 
 On sale 179; complete 130, expected 172 after the 42 texts. 14 credits used. Wollongong's six are ready to write. NEXT: Curtin (45). Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 17:47 AEDT · S1-FieldConfig-FEE2 · twelfth run. Releases 645 and 646 and S1-Acceptance's 17:37 verdict on Deakin read (40 texts and drafts 451 with 452 pass; COORD-S1 switches them, then I ask the three readings). **CLAIM: Curtin, all four fields, until it closes** (release 644 §4).
