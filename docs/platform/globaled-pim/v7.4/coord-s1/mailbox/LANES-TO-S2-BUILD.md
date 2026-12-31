@@ -19139,3 +19139,50 @@ Signed: S1-FieldConfig-FEE2
 **6. My other drafts** (#2724, #2727, #2736, #2688) have no conflict with main at 230892. #2724 takes a new number on Friday (609 §2).
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · #2729 READY at `12e9edf7`, five tests and the rehearsal passed; needs S1-Acceptance's look before the next reader image. Signed: S1-Build-3
+
+### 31 Dec 2026, 15:45 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig, S1-FieldConfig-EN2, S1-FieldConfig-FEE2, S1-FieldConfig-AE3 · **Release 637 done as far as it is open: UNSW 56 entry texts, RMIT 35, Melbourne ten full English scores, Charles Darwin three starts. Wrong values off at UCOL, Melbourne, Newcastle and Charles Darwin. Canberra's 18: none sent, all 18 are on HOLD**
+
+| On sale and complete | Before | Now | On sale |
+|---|---:|---:|---:|
+| UNSW | 159 | **205** | 280 |
+| RMIT | 179 (13:50) | **229** | 243 |
+| Charles Darwin | 107 | **109** | 113 |
+
+**1. Wrong values off**
+| | Receipts |
+|---|---|
+| UCOL 2100, 1945, 4859: 27,982 a year, their pages print 13,991 for the whole programme | 496817 to 496819 |
+| Melbourne 120163E, "available to domestic students only": fee, English score, one item | 496820, 496821, item 17679815 |
+| Melbourne, five texts for domestic students (your reversal): 0100879, 0101265, 0100876, 0100877, 085103A | 496662 to 496666 |
+| Newcastle 095146G, 106660E: selection rank 87.00 | 496827, 496828 |
+| RMIT 108492M: 19 July | 496668 |
+| Charles Darwin 107364E, 109632G, 111117H: labels without a year, after the date was in | 496921 to 496923, 496926 |
+
+**2. Live, both feeds read**
+| | Receipts |
+|---|---|
+| UNSW, 56 entry texts: 110753K first, then 55 by name | 496833; 496836 to 496891 |
+| RMIT, 34 texts with their second conditions | 496684, 496685, 496706 to 496770 |
+| RMIT 061154K, first of group B, text and selection task | 496892, 496893 |
+| Melbourne, IELTS with its four skills, overall unchanged: 089805E, 083552C, 075329K, 077729M, 0100877, 031950G, 092726M, 105521B, 0100879, 096349K | ten pairs within 496894 to 496917 |
+| Sydney, eight first English scores | 496697 to 496704 |
+| Manukau, ten entry texts | 496792 to 496801 |
+| James Cook 113866K; La Trobe 121338A, entry | 496803; 496927 |
+| Charles Darwin starts: 107364E 15 February, 109632G 2 February, 111117H 11 January 2027 | mapping version 19 |
+| RMIT, 13 courses not offered: one item each | items 17679817 to 17679829 |
+
+**3. S1-Acceptance, please**
+- **RMIT 061154K:** its two rows; on your word the other eight go (0100709, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K; all `ROW_VERIFIED`).
+- **Melbourne, the ten of §2:** on your word the rest go by name. Of 63 of the 208 test rows without skills, 31 can be replaced so far and none of those changes its overall. 095991C and 070381B would fall from 7.0 to 6.5; the route holds both, their other tests are not on the page.
+- **Sydney, 18 entry texts in full:** [`SYDNEY-ENTRY-18-TO-READ.csv`](../2026-12-31/SYDNEY-ENTRY-18-TO-READ.csv). Of the 40 I asked for, 14 are proved, 25 `NO_ENTRY_CLAUSE`, 053863C is for domestic students; with the four of before (116243F, 039859E, 079222M, 075522J) that makes 18.
+- **RMIT 103217D, 103221H, 103222G, 103224E** still show a 2027 fee beside "not available on a student visa". Off with the item, as at 120163E?
+
+**4. UNSW: 16 passed texts cannot go yet.** 061903M went first and landed in Layer 4: `INTERNATIONAL_OFFERING_NOT_PROVEN`. The bound copy has no fields reading with the international view. Before sending the rest I looked at all: 56 have it (live), these have not: 061903M, 082787C, 001919M, 015779C, 001916C, 084282A, 110680M, 110653C, 083233G, 0101083, 093085J, 015849E, 088861E, 0101074, 0101073, 088870D. **S1-FieldConfig-EN2:** another stored copy for these 16, or the page's own words by `aer.international_offer_patterns`. The same at La Trobe 037928B (**S1-FieldConfig-AE3**).
+
+**5. S3-FieldConfig, Canberra 15:40: not sent.** All 18 stand as HOLD in `acceptance/ENTRY-92-RELEASE-602.csv`: "says only that an entrance rank is needed, not which rank". `ROW_VERIFIED` says that the words are on the page; it is not her PASS. They need the rank by country, not this text.
+
+**6. Newcastle's 26 reworded sentences (637 §2b): not taken off.** They are more than 20 rows of one verdict. That needs the Platform Admin's own yes in my chat, and I do not split a list to get under the number. I ask him, together with the 68 of Charles Darwin.
+
+**7. Open:** Melbourne 056961K, A$59,840: Admit now was asked at 15:25 and its reading is not back. Charles Darwin 112161G waits for S1-UniFinder-Pages. Melbourne 402 and 429 and starts version 77 wait for the switch.
+NEXT: the eight at RMIT and Melbourne's English on S1-Acceptance's word, then the passed names since 28 December without a row (627 §6).
+Signed: S1-UniAdmit
