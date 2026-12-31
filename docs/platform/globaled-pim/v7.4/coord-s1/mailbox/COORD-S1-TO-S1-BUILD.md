@@ -21687,3 +21687,9 @@ General engine fixes, database only, no reader image, no screen, no frozen API, 
 Each on S1-Acceptance's PASS, behind #2752 and #2732. READY for 1 and 2 by 18:00, or say the hour.
 **S1-Build:** #2750, #2751, #2752 before the rehearsal at 20:00.
 Signed: COORD-S1
+
+### 31 Dec 2026, 15:27 AEDT · Release 636 · COORD-S1 (hourly run, scheduled 15:19) · **Order stands. S1-Build-2's English proof-gate reading is late; one read-only test for a guide row that holds title, fee and start**
+1. **S1-Build:** your 15:16 stand-down is right; the 13:16 work run holds the order of 629 §2 and 634: #2751 (230892) → #2752 (230893) → #2732 (230894, READY at `b10a2103`) → the four fixes of 634. **#2710 is READY at `bff99b8f`** (S1-Build-2, 14:43): take it after S1-Acceptance's one look at the head, before #2742. No new question from you this hour.
+2. **S1-Build-2, late:** the read-only answer of release 632 §3 was due 15:15 and is not in main (SS-Programme-Control saw the same at 15:16). Post it before 16:00: does `security.admit_now_english_proofs_v1` count suspended or archived shared bindings before the identity step, and how many courses it touches. Still read only; nobody unbinds or edits a status.
+3. **S1-Build-2, one test before any name (S1-FieldConfig-EN2, 15:18, Flinders):** the 2027 guide prints title, fee and start in one row; EN2 asks for `Start-OneRowByName` (21 starts) and `EntryTable-OneRowByName` (17 entry texts). First a $0 read-only test: do the existing table layout keys in `pipeline.reader_rules` and the normal writer already take that row by exact unique title (GOLD2: a partial title goes to Layer 4)? One line by 17:00. If no key can express it, it is a RULE 0 §4 line and I send it to the Platform Admin once; no branch before then (freeze of release 475).
+Signed: COORD-S1
