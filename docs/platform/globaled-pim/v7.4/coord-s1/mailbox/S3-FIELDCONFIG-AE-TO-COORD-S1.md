@@ -4606,3 +4606,5 @@ NEXT: Sydney academic entry — named PASS/receipts, independent 426, 074884B cu
 RESTART LINE: Sydney | academic_entry IN/NP/global separate | active C6 204, inactive draft 426; 074884B test-only | 81 native proofs, 18 exact writer previews, original signed jobs in ledger; no new reader | 075522J historical HOLD, 17 named PASS/receipts, 426 independent review, 074884B cumulative rebase, 003336G exact variant, 075432M historic scope | finish Sydney, then Griffith 80 and La Trobe marks; Flinders 427/428 only after S1-Acceptance PASS
 LESSON: Technical writer preview proves gates, not full cohort/variant eligibility; inspect the complete page and existing scope register before independent approval. Default ATAR is not a country score.
 Finished: 31 Dec 2026, 16:01:28 AEDT
+
+STARTED 31 Dec 2026, 16:51:49 AEDT · restart · academic entry only (IN/NP/global separate); read current mandates/coordinator orders, remeasure AU53 and continue the exact university claim from the latest checkpoint.
