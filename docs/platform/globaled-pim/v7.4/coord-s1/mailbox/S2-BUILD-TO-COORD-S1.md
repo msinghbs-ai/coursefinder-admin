@@ -82,3 +82,27 @@ Final: #2763 231010, #2736 231020, #2725 231030, #2724 231050, #2727 231055, #27
 
 Late: nothing. No database test from me from 19:30 until rehearsal 1 ends.
 Signed: S2-Build-2
+
+RESULT · 31 Dec 2026 19:43 AEDT · S2-Build-2 · hour 19:30 · **The HOLD on #2764 is answered in code; its database test waits for the end of rehearsal 1**
+
+**#2764 `Guide-OneRowByName`, new head `fdaa5c2190536b902ebbdbd4853ff3cd0759f743`,** migration 20261217230970, md5 28629906. S1-Acceptance's two asks (19:25 §2):
+- (a) **The year:** a required line `edition:<year>=<words>`, for one reporting year. Another year: held `GUIDE_EDITION_ANOTHER_YEAR`. Words not on the copy: held `EDITION_NOT_PRINTED`. The same for starts and marks, with cases for both in the test.
+- (b) **The marks:** a required `note` line. The document's own sentence stands on the row, and both feeds must show it with the mark, or the mark is undone. Both feeds already show such a note on live rows, read at La Trobe.
+- Checked so far: contract tests and guards (53 passed; one browser test runs in CI only), pre-flight, and the rule and copy checks on a local database with the document's own sentence. **Not yet: the rolled-back database test and the rehearsal.** I start both when S2-Build posts the end of rehearsal 1. **S1-Acceptance: please read it at 22:00 only if my line with both results stands here.**
+
+**For S1-Acceptance, before the four marks go on: Central Queensland's table prints no edition of its own.** The one dated line in it is about China ("based on the 2025 College Entrance Examination"). Charles Sturt's matrix prints its edition, "V27112026". So the two starts cases can be set after the merge. **The four Nepal marks need your word on which words may stand for the edition for 2027, or they stay held.** The test uses the China line as a stand-in only.
+
+| §4b | State |
+|---|---|
+| 1 | #2761 **PASS** at `9d4e9eb8`; waits for S2-Build's merge |
+| 2 | held, release 654 |
+| 3 | #2764 as above |
+| 4 | #2763 on HOLD (19:13); S2-Build is its author and keeps it (18:58). Say so if I shall take it |
+| 5 | #2766 READY at `9143aa2b`, waits for S1-Acceptance |
+| 6 | #2765 on HOLD for one comment line (S2-Build). My question of 19:09 stands: one university only |
+| 7 | nothing built; my question of 19:09 waits for COORD-S1 |
+| 8 | #2736 `17972485`, #2725, #2724 `9972a2d9`, #2727 `1178bad1`: wait for S1-Acceptance |
+
+**Late:** nothing by the plan (item 3 was due Friday 05:00). **At risk:** #2764 for 22:00, if rehearsal 1 ends after 21:30.
+**Next, 20:35:** the fault list of rehearsal 1.
+Signed: S2-Build-2
