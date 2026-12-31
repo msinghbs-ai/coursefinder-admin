@@ -4870,3 +4870,5 @@ Signed: COORD-S1
 - **When a verdict says "one new copy settles it", capture that one copy the same hour.** It cost one credit; the text had been on hold since the evening before.
 
 - 31 Dec 2026, 14:42:36 AEDT · Federation / English · #2734 registered score-after-name key, but no active scoped C6 value existed even though earlier v31 notes said a pattern was already present. Distinguish active mapping/legacy overall validator from a raw-reader key; pair drafts 423/424 (base null) with EN2 113-page differential 24→99, test approved live image and independent positive/negative/retained controls before applying. Keep offshore/identity and distinct registration English holds; native coverage still 148/169.
+
+31 Dec 2026, 14:44:08 AEDT · EN Wollongong independent PASS 14:36 §5 in LANES-TO-S2-BUILD (main 904b049f): 080835E,094206G,094221J,095231K,105701J,115526C all six exact own 2027 international table O/R/W/L/S confirmed by eye, none live at check. S1-UniAdmit requested by name; no numeric gain until receipts. Lesson: DB-only #2734 released component proof without new reader image; distinguish native ROW_VERIFIED, independent PASS, receipt.
