@@ -4858,3 +4858,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 14:32:11 AEDT · NIDA English · 9570b6e4 / receipt 491491: record native first gate and underlying exact cause, reconcile current missing-count cells after a governed withdrawal rather than leaving old count beside appended notes. #2734 migration live does not grant #2750 companion or permission to restore.
 
 - 31 Dec 2026, 14:34:09 AEDT · Wollongong English · #2734 migration 20261217230889, fields jobs 9e612e4f/456b88be/be9e53e7: old six flattened IELTS proof refusals now ROW_VERIFIED with exact individual components; keep same pinned source and v34, native gate tested after DB-only release; independent acceptance then admission. No repeat stored-read or inferred skill.
+
+- 31 Dec 2026, 14:35:27 AEDT · QUT English · #2734 230889 / 9b86acdf · native exact gates unchanged on all 22, including three on sale; a DB parser migration cannot switch on an unqualified module (#2742/v18). Retain 10 identity and 7 unbound reasons; no duplicate draft or replay.
