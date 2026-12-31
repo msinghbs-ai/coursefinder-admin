@@ -7691,3 +7691,5 @@ Canberra initial four-field pass: 182 active, 74 with 2027 international provide
 RESTART LINE: University of Canberra | academic entry then fees, links and starts | active fees/intakes v13, English v15 | 18 ROW_VERIFIED in 29ad7a5e / 8be1697b; Canberra field picture 15:40; JCU v26 4a8ba47c | S1-UniAdmit named entry; COORD-S1 JCU qualification; S1-UniFinder-Pages ACAP attachment and Canberra current links | Verify first Canberra receipt on both feeds, finish fees/links/starts by exact evidence, then Federation
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 15:45:59 AEDT · restart · Verify current scopes, exact receipts and next eligible source proofs.
