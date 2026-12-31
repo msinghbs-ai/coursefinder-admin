@@ -1,0 +1,78 @@
+job_id,provider_id,university,english_rules_sha,rows,rows_with_value,differences
+7a137ca6-434e-4e0f-9640-e854c63a05b2,cb666a5e-3874-45b9-9e77-588cd9f750ab,"Alphacrucis College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+b82503ef-0780-448a-bff7-a2f396896c62,39301fa8-bff2-4389-bbcd-32d8415fae04,"Auckland University of Technology",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,7,7,0
+a50e7a70-1bca-49cf-861a-96de13e4c394,78a3c4c1-ab77-4b27-9b56-654673744516,"Aura Education",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+c09c8632-9487-41a5-8e83-28a0f3ee206c,ac672bf2-086b-4d9f-8aa6-6f3057f58a51,"Australian College of Applied Professions, ACAP University College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,20,20,0
+c5fb7905-0bcb-4d21-a374-f4789f73eb2c,ac672bf2-086b-4d9f-8aa6-6f3057f58a51,"Australian College of Applied Professions, ACAP University College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,20,20,0
+a580c9c5-3585-41e2-bda7-91f8b3f16310,03ce3beb-f0a5-4237-852a-40a33ef44dcf,"Australian College of Business Intelligence",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+1f9dc045-4ca7-4852-bc50-c4ea2e961b0b,cd9bcf6b-6da5-4527-937b-737e7a974c34,"Australian Institue of Engineering",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+68f1754a-737a-4d09-a9d2-540b16a71f11,98136a88-83e5-4afa-9f5a-ba01dcdc540b,"Australian International Institute of Technology",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+34ff0eb7-eeb6-4e32-a977-0dccc950db65,e47a940d-186f-4a17-bb22-2b794b73248c,"Australian National University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+c9ca8740-976a-4ba6-a852-154d52409a0e,e47a940d-186f-4a17-bb22-2b794b73248c,"Australian National University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+f9e81441-cfcc-427c-9a07-6e595c02bb36,e47a940d-186f-4a17-bb22-2b794b73248c,"Australian National University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+b2115d16-c5bf-4826-8860-a1c86b92352d,250ee771-fce2-47e0-86aa-235d4a4235c4,"Australian Technical College Western Australia",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+6a33619f-e55c-4337-baea-06baa510403c,fd815678-46ec-49f1-bcc4-ac9b5880d76c,"Avondale University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+6153e82f-d799-41a4-b40a-6c0954b5c347,739948f6-6338-4ee9-8d0c-a8c8e953c29d,"Bond University Limited",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+b5c92a31-7bba-433e-84b0-03153f46de4b,739948f6-6338-4ee9-8d0c-a8c8e953c29d,"Bond University Limited",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+59fe23d5-960b-405b-9df2-07478c028e1e,4b273bf9-a274-4b82-8514-ac1d054f896f,"Brooklyn International College Pty Ltd",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+d4b9a499-d427-44c1-a43d-a3f9d6261f3c,391ed8c7-bd08-4184-a8ec-7ee7d2f1ac2a,"Canberra College of Management and Technology",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+2d4e9fb1-e902-4492-bcb1-093aebeb56bf,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,"Central Queensland University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+d9f1749f-8040-44e4-92e3-674e9168dd5d,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,"Central Queensland University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+cff92ef0-5f13-4737-8688-c692ede7a75e,982fb12f-41ed-4358-9d1b-d7422b3089dd,"Curtin University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+0e263f18-267e-44cd-8db8-870b8b953a38,c5c5d225-3d4c-4e41-8275-78eddd261073,"Deakin University (Deakin)",18e10200872895affd7ad70236bd3a078f050e426200f8b167e5577c0b9e8d04,20,20,0
+6e426752-6fb8-4821-a245-93889cba4163,c5c5d225-3d4c-4e41-8275-78eddd261073,"Deakin University (Deakin)",18e10200872895affd7ad70236bd3a078f050e426200f8b167e5577c0b9e8d04,5,5,0
+87ffb0ea-89ee-4933-9f55-9b441bcb056f,c5c5d225-3d4c-4e41-8275-78eddd261073,"Deakin University (Deakin)",18e10200872895affd7ad70236bd3a078f050e426200f8b167e5577c0b9e8d04,14,14,0
+a61d3f8d-67e5-4479-9a4a-7d55a9264dee,c5c5d225-3d4c-4e41-8275-78eddd261073,"Deakin University (Deakin)",18e10200872895affd7ad70236bd3a078f050e426200f8b167e5577c0b9e8d04,1,0,0
+f7c489b0-9acb-4bd7-b72f-4601867a2309,c5c5d225-3d4c-4e41-8275-78eddd261073,"Deakin University (Deakin)",18e10200872895affd7ad70236bd3a078f050e426200f8b167e5577c0b9e8d04,1,0,0
+23cd7e0d-0c26-4f6a-a214-0845aaba3b9e,fac03540-a412-4c76-a5ab-cd338d7760db,"Edith Cowan University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+1cdc600a-ee1e-4cc2-8f80-8524e796e7a4,2b61a262-c219-4396-bdbf-e35aee47639d,"Engineering Institute of Technology Pty Ltd",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+d0cbc79b-9801-4d3d-a5e8-7255e116cfef,c537423d-028a-4b06-b135-003f2c6c393d,"Excelsia University College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,18,18,0
+d371f096-1e87-4b79-951a-f0ddf5c1a908,c537423d-028a-4b06-b135-003f2c6c393d,"Excelsia University College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,15,15,0
+eb243d56-2c1b-440c-89cf-8dbbeb1c7bbe,0a42da16-8df1-4439-a929-4dfdd04b6d83,"Flinders University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+fcdb8648-0e8d-4501-ab5f-43964644be14,0a42da16-8df1-4439-a929-4dfdd04b6d83,"Flinders University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,3,3,0
+ff9fe89f-c57d-47f7-9f41-515e454d09f9,0a42da16-8df1-4439-a929-4dfdd04b6d83,"Flinders University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,2,2,0
+8caf4bb2-6727-4e86-b63d-002e59eaeac5,f2ec4927-522c-42a7-8de4-33ada6684595,"Gold Coast Learning Centre",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+262381c1-9876-4b26-8b55-321ea5347cbc,36086f5e-9fe0-4878-aa40-1897a7d8cb24,"Griffith University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,1,0
+4ed44b2c-653e-4154-939b-d5561aa95b81,36086f5e-9fe0-4878-aa40-1897a7d8cb24,"Griffith University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,9,9,0
+6b8f429b-2318-47f0-b485-3b9167ede168,36086f5e-9fe0-4878-aa40-1897a7d8cb24,"Griffith University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,1,0
+8da33c7b-b2f3-450b-905c-5e49dc2eb672,36086f5e-9fe0-4878-aa40-1897a7d8cb24,"Griffith University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,3,3,0
+bdd220bf-8883-4c1a-830b-07ed09b8cd6c,36086f5e-9fe0-4878-aa40-1897a7d8cb24,"Griffith University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,4,4,0
+f412c6d7-a6c5-4824-971a-4e04bc2e1855,36086f5e-9fe0-4878-aa40-1897a7d8cb24,"Griffith University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,1,0
+c8ed944b-9e10-435a-a0c4-96c8caaba242,00521129-dad9-41f8-b6ed-d99dee70c91a,"Health Institute Australasia",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+254e2dfe-65a3-4d4e-b855-8526f3f9bd35,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,"James Cook University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+6ac79acc-8614-4837-9425-7c4100db0d32,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,"James Cook University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+70b68e12-aef1-4b65-8db1-a7677a3e20e1,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,"James Cook University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+7511feab-6913-4698-bbfe-ab405d8744f8,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,"James Cook University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+b0ad42ef-2c33-4e0c-a44c-81b6629da73f,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,"James Cook University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+db87cc49-08ae-4cba-aeaf-00f439d66dcf,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,"James Cook University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+faf5c8aa-b4f3-4198-a8eb-768e2ef32513,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,"James Cook University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+3bf17a3a-ca07-4458-99e3-35eb31e3192b,248374d1-0629-41cd-a6f4-0804c422a4ff,"Lincoln University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+cbd0784f-45cc-471b-9b46-9a67cf546148,188103a5-1aba-4f99-bd3e-0416659086d3,"Macquarie University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,3,3,0
+fc3484f9-a386-4527-bb75-5bfe20a65017,a2a42020-d3ed-495d-8bb6-7418253260af,"Moore College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+4952766f-9417-4d30-9849-f884555ea646,fbe38fea-5f2c-4946-9097-1de27ea0940f,"Murdoch University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+38955f3c-476b-425e-a529-2962a1d802e3,ec5e44d4-33c9-4d0f-89b1-02fce066d591,"National Institute of Dramatic Art",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+9fd7e30e-375e-4df2-b4f8-2b0be3265edd,d72e0120-a3a2-4909-8ddf-bcad1ec60150,"NorthTec",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+346be793-8f79-4665-8895-13041153aef4,e9b7399d-124e-4712-ad64-db70b5170926,"NVR EDUCATION AUSTRALIA",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+b1b63adc-1f5f-4f88-8564-83371665e530,cd27693c-6c80-42f4-8b76-1ed2d94e0b45,"Otago Polytechnic",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+c38b166b-922c-42f3-af0e-f39d23bc3cdc,c4160a2b-7787-4be9-a772-b6f095c334c8,"Skills Australia Institute, Western Australia College lnternational",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+93ab6d3d-af7c-4e43-836e-2bf656a13b3e,db4c5deb-5235-4cd9-b3cd-fdec98543d50,"SOUTH SYDNEY COLLEGE (SSC)",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+7343428f-4cff-4bec-a0b9-0279957e176d,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,"Southern Cross University",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+a671fa41-edfa-496d-a6fe-12f487eff6d1,2c4d14af-22a8-42a2-a3d2-526816dbfc0e,"Stanley College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+18d8f359-6b65-45f3-b634-472f575ee79e,349da14b-66b1-4c57-9dfd-6f9c36412432,"Swinburne University of Technology",7465115605f1142fd5616d9658caa89cf3d3390df692c2fb4aafc017698cb56d,1,1,0
+2a1f2531-bef7-4d7f-8faf-0df99e1e6cda,349da14b-66b1-4c57-9dfd-6f9c36412432,"Swinburne University of Technology",7465115605f1142fd5616d9658caa89cf3d3390df692c2fb4aafc017698cb56d,1,1,0
+7bc0d646-2a46-4f9b-9679-84ad0daa9dcf,14638c17-8783-4f6d-9f6d-7b65e576db85,"The Australian Institute of Music",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+8c7438b2-f960-47b2-85b2-a98015e26516,de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,"The University of Melbourne (UniMelb)",2f946788847ff4bda3d780a951c849b2cfcd1f92ee7b9a841de1cbcaa27d3740,1,0,0
+9436ec24-6ff7-46cd-a3bb-97cae493f24e,1822b40a-8b13-44dc-8c37-106ae31bb447,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",0d82681eb34ed21954b37aad4abc2909dab37b387a0a978c4fc579d4469c9e2d,19,19,0
+820a85a4-4cce-4721-840b-f64d163cd354,68022bdf-43e8-44b3-ac14-e9eed9f71e83,"The University of Sydney",c62ca7987cbed56764d396bc71356e8e6f12d9598e7ff46b3e67c1809cfebca4,8,8,0
+9abfe205-889c-4627-bccf-0cea8fc1b313,68022bdf-43e8-44b3-ac14-e9eed9f71e83,"The University of Sydney",c62ca7987cbed56764d396bc71356e8e6f12d9598e7ff46b3e67c1809cfebca4,9,9,0
+ec7ff3d7-38bc-4aac-9cca-22726e845f82,68022bdf-43e8-44b3-ac14-e9eed9f71e83,"The University of Sydney",c62ca7987cbed56764d396bc71356e8e6f12d9598e7ff46b3e67c1809cfebca4,1,0,0
+92178b96-c0fd-4f37-a6ec-18dd0bbdf5db,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,"University of New England",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+e953ff67-d7c3-400a-a0cd-5579f4b21f52,42ea5eb7-d243-4e4d-a780-22858a090377,"University of the Sunshine Coast",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,1,0
+0fe54580-b468-4749-8438-9d94bf6afac5,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,"University of Wollongong",3aeffa1444033326c796ba39dc98ff16eb432cff3d650bcb3f3aa00dc9fc8835,1,0,0
+16f9314e-85ab-4680-b86b-e8095ae5c278,93c852cf-6df7-4161-82bd-ca95941cc227,"UNSW College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+dfa32e29-39a3-481a-bad3-3ea812f2ed20,93c852cf-6df7-4161-82bd-ca95941cc227,"UNSW College",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
+f758a807-b797-46e7-8e47-6cc088619be8,22657140-1cb0-4fa7-91df-90518ea8b35b,"UNSW Sydney",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,1,0
+1b1ca21a-8192-4432-a352-795202a5a319,4d6daad6-d58d-43b3-ad22-9a5571aa4048,"UQ College Limited",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,8,8,0
+91635813-8958-4002-a7a7-4b19bef07dbe,58238b5c-07df-4140-b90f-0280f925f0c7,"USQ - Sydney Education Centre",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,6,6,0
+ee71abcb-5feb-4374-b8fe-f69b1691f77f,0f5373c8-d724-4303-9267-739530a5ce53,"Victoria University (Sydney and Brisbane)",a997317d65ffb71974e8e9432f1372dc04e1c701ac0a3e0fbb05f8e9be13e47c,10,10,0
+dfe026cb-7b24-4042-b26b-f65be593eb5f,34616965-b2b7-42a7-8da7-50ffbf120958,"Victoria University of Wellington",5e29cda967a2ed73d315ab1a3f4ecf5ed9d08e81be497fff0da100aee28d3a33,1,0,0
