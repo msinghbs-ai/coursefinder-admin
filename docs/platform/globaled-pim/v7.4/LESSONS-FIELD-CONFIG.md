@@ -4840,3 +4840,10 @@ Signed: COORD-S1
 - 31 Dec 2026, 14:19:17 AEDT · EN UNSW R628: shared proof gate can arise from historical **suspended/archived** binding, not from two active registrations. 110654B 8dc04c3d with suspended 000949B; 110686E 43940ab4 with archived 098279C. All active own-page singleton signed; gate counts all bound IDs before exact identity. Preserve history; send safe governed route review; distinguish genuinely shared active 085760A/099645M. Do not re-run 72 known policy-only copies or promote v38 until independently proved. cfe0d9ac4400b58644de4855a3e4fc1ad69298b8.
 
 - 31 Dec 2026, 14:23:42 AEDT · EN Tasmania v27 current: NO_ENGLISH_ON_PAGE is a false absence when signed 608f4897/ f9e58dc3 print conditional or explicitly named IELTS O7.5 L/S8 R/W7; current 38338c73 label-no-score. 081477C PTE not accepted. Keep prior governed withdrawal, independently qualify v28/#2734 and preserve conditions; no general score or fallback. c861e2dcd313a2a9516387ee6083356c1290d374.
+## 31 Dec 2026, 14:22 AEDT · S1-FieldConfig-AE2 · Melbourne, all four fields in one sitting
+- **Look first whether the settings are on.** 142 courses showed FEE_LINE_RULE_NOT_SET for a day: three drafts were qualified and the fourth had no reviewer. Fifteen minutes after the review 44 texts were live.
+- **When a missing build goes live, try its setting the same hour.** #2731 was live from 11:11; 48 on-sale courses at Melbourne were still marked "waits for #2731" at 13:50.
+- **A start can be half there.** 62 courses had their July start and not their March start, because the page names the month in one place and the year in another. Compare the months on the page's card with the starts that are live, not only the courses without any.
+- **A case with a month and no day never passes the case check.** Set cases only on starts with a day.
+- **Test a fee copy on the active fee version, not on the newest version of the mapping:** each field has its own version and its own view marker.
+- **Compare every live fee with the one figure the course's own page prints.** Two half-year certificates showed the full-year rate.
