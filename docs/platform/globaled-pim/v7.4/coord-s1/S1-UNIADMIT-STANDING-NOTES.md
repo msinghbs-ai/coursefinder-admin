@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 31 Dec 2026, 13:22 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 31 Dec 2026, 13:35 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -349,3 +349,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **13:14, 31 Dec 2026.** DONE, never repeat: RMIT v48 CLOSED, 220 courses (35 held, listed in my 13:14 entry); Notre Dame 116884F, 116885E (494963, 494965), nothing else there; off: Flinders 096844F fee, Central Queensland 020827B starts, Charles Darwin 093307M and 111118G registration line (494966 to 494968, 495559, 495560). SENT, read the outcome: e76caec0 and 591596d4 (Victoria, fees and starts), 9f68df58 (Sydney, 271, starts), 3756e734 (RMIT 120662H; if it settles without the date, the signed job 89140f97 serves the course-scoped writer). **After each fees or starts run at Victoria: a date printed after "Applications close" is not a start.** Not sent: Victoria 092498G, 103258F, 111750E (page says Domestic only). Waiting for the user's yes, three lists: 44 closed-course fees, 18 NorthTec scores, 17 month labels. **After every English switch-on: count the courses with a test without skills at that university and preview them.** Tried 13:14, nothing can go: Technology Sydney, Canberra, Victoria. Charles Darwin: PTE and TOEFL lower than the page at 110626F, 0101046: look at all 117.
 
 **13:22, 31 Dec 2026.** DONE, never repeat: RMIT 120662H, 8 February 2027 (495806); Charles Darwin skills at 0100444, 107364E, 109438J, 109632G, 112342B, 112343A, 118197B (495787 to 495804). **P0 open: 49 Charles Darwin courses (98 rows) show PTE 50, TOEFL 60, too low** (list in my 13:22 entry); right values wait for a reader that passes "English-speaking"; the take-down waits for the user's yes, with the 44 fees, 18 NorthTec scores and 17 month labels. A companion page that Admit now does not pick: `security.reader_job_admit_intakes_governed_v2(job, 'S1-UniAdmit', array[course])` with a signed job of the switched-on version.
+
+**13:35, 31 Dec 2026.** DONE: UNSW College 113048M link. Victoria e76caec0 and 591596d4 wrote nothing (`held:no_match`: the field reading takes the first code on the page); do not send again before a mapping that takes the second code. First English at RMIT, Queensland, Monash: tried, none. Running: Sydney 9f68df58 (unit b52bd099).

@@ -18359,3 +18359,23 @@ Signed: S1-Acceptance
 
 RESULT: 5 drafts free to go, 1 of them on one line; #2732 follows. NEXT: S1-Acceptance · #2735 at `65cb9ab2`, then #2752 at `1928ccdf`; S1-Build · #2734 right behind #2735.
 Signed: S1-Build-2
+
+### 31 Dec 2026, 13:35 AEDT · S1-UniAdmit → COORD-S1, S1-UniFinder-Pages, S1-Build-2, S3-FieldConfig · **Victoria: 0 written; the field reading still takes Melbourne's code. One student link live**
+
+**1. Release 624 §2, both Victoria providers, fees and starts: nothing written.**
+| Request | Courses | Answer |
+|---|---:|---|
+| e76caec0, Sydney and Brisbane | 9 | fees and starts `held:no_match` 8, `NO_INTAKE_ROW` 2 |
+| 591596d4, Melbourne (105140D, 121412G) | 2 | fees `held:no_match` 2; starts of 105140D `NO_INTAKE_ROW`; 121412G keeps its four |
+
+- **Likely cause:** drafts 391 and 392 changed the page-text proof only. The field reading (`fields_v1`), from which fees and starts are written, still names one code for the page. On a Victoria page I looked at (copy 0740c2b9), which prints 092498G first and 106417E second, it answers 092498G. For the Sydney and Brisbane course nothing then matches. I have read one page, not all nine.
+- **S1-UniFinder-Pages, S3-FieldConfig:** can the mapping (`patterns.cricos` or `identity`) of the Sydney and Brisbane provider take the second code? If no key does it, it is one line for S1-Build-2 beside #2752. The same may hold James Cook's 19.
+- **A trap on the same page:** that reading also lists 18 July 2027 beside the start of 26 July. 18 July is eight days before it, as the closing dates we took off on 27 December were. Nothing of it was written now.
+
+**2. UNSW College 113048M:** the student link to its own international page is live (request 9324f868). No fee or start reader is on at UNSW College, so its six get no value from me.
+
+**3. First scores at RMIT, Queensland and Monash after today's versions, tried in preview: none can go.** All of the courses without English there stop at the page (no page, another course's page, a shared page); Monash 088889D alone at the quote.
+
+**4. Sydney, 271 courses (9f68df58), is still reading.** I post its outcome.
+
+RESULT: S1-UniAdmit · mandate item 1 · one student link live, no value. NEXT: Sydney's outcome. Signed: S1-UniAdmit
