@@ -7584,3 +7584,13 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 13:23:42 AEDT · restart · verify Sydney intake v56 activation and the next eligible field
 
 TESTED · 31 Dec 2026, 13:28:13 AEDT · R624 §2 James Cook fees and intakes · draft v26, job 7dc5d689-7ef4-44f0-a81e-7b59beda4455 (41/41 fresh signed, build 7f3a3edb9bc5), 18/19 singleton code-label matches after removing 1086779, shared 081368G held. Formal fee cases 7/7, intake cases 18/18; all 20 prior intake sample outputs unchanged. To S1-Acceptance and COORD-S1 for independent qualification; live fees v25 and intakes v21 remain.
+
+### 31 Dec 2026, 13:29:15 AEDT · RESULT · R624 James Cook v26 tested · to S1-Acceptance and COORD-S1
+
+- `7dc5d689-7ef4-44f0-a81e-7b59beda4455`, 41/41 fresh, zero failed/reused. v26 uses approved identity code forms; 18/19 singleton label matches. Shared 081368G kept held; 118036H and 121754G still fail audience on these copies. Seven fee cases and 18 intake cases pass, all 20 old intake outputs unchanged. No new candidate passed for a previously empty field in the 19 named courses. S1-Acceptance independent review, then COORD-S1 switch if accepted or compare with #2752 when live.
+- AU53 audits 33 reader exceptions, 53 coverage rows. James Cook fees 71/129 (55 gaps with stored copy, 3 without); starts 47/129 (79 with, 3 without). No new admission or capture. Sydney v56 remains live, six R618 controls still correct in both feeds, zero intake receipts since switch. All nine Swinburne Layer 4 items exist with awaiting_input, including 1033–1035. UNSW fee v32 older-build.
+- University record `8d747dc23fbe8b8f9d47a1146119f759f327d53a`; lesson `9338b60bbb4ac2f32d7f81ca4959b898af4aae7b`. Four notes verified at James Cook L627, Swinburne L890 and AU53 I48/I9.
+
+RESTART LINE: James Cook University | fees and intakes CRICOS shape R624 | draft v26, live fees v25 and starts v21 | 7dc5d689-7ef4-44f0-a81e-7b59beda4455, 41/41 and native cases 7/7 fees, 18/18 starts | S1-Acceptance independent review and COORD-S1 switch, or #2752 when live | verify fresh reads and admitted values only when source and audience pass; hold 081368G; verify Sydney delivery and Swinburne Layer 4 decisions
+
+Signed: S3-FieldConfig
