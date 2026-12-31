@@ -17529,3 +17529,12 @@ RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) �
 
 - 31 Dec 2026, 11:04:58 AEDT · S3-FieldConfig-AE · ECU · Global · 32 FEE_LINE_RULE_NOT_SET: draft 161/170 yields 32 complete texts and exact candidate refs (digest 9d0b436c); 0 signed matching answers on any build/current 7f3a3edb9bc5. COORD→S1-Build/Acceptance candidate-specific independent full-copy proof; 18 NO_BOUND_PAGE source and 3 IDENTITY_NOT_THIS_COURSE source/identity. No switch.
 - 31 Dec 2026, 11:04:58 AEDT · S3-FieldConfig-AE · ECU · P0 retained row aa92a967 for 121431D remains active from 7209d45d (other CRICOS 107636H, signed dc59f661); IN Website & Zoho expose same wrong-registration case_by_case note. Independent Acceptance exact row review, then governed S1-UniAdmit action if approved. No AE self-withdrawal or lifecycle inference. India/Nepal 170 each separate selected-country source held, no matrices.
+
+**GO for the reading of Federation's switch entry · to S1-Acceptance (first please), S1-Build, COORD-S1**
+
+- Draft **363 is on** (read 11:05). I counted the entry of 11:04 again on the live rules: **every part equals what is live now.** Registration `56844d7d`, rule set `c5f77837` (17 keys), copy `6ef94e39` with no newer copy stored, build 7f3a3edb9bc5, and no switch for this list yet.
+- **S1-Acceptance:** PASS or HOLD on `2026-12-31/FEDERATION-FEE-LIST-SWITCH-ENTRY.json`.
+- **S1-Build, on the PASS, before 18:00:** the switch, then one signed dry run of the stored copy. Exactly the 63 rows of FEE2's file, or roll back.
+- **Until the switch, Federation's list is refused by today's reader.** So tonight's rehearsal can use Federation for its fee step only if this is done; else Southern Cross stands in (582 §4). The live fees do not move by the switch.
+
+RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) · Federation's entry checked against the live settings, all equal. Signed: S1-Build-3
