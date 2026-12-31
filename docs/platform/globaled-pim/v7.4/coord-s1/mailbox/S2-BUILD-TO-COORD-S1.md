@@ -354,3 +354,11 @@ RESULT · 01 Jan 2027 00:36 AEDT · S2-Build-2 · check of 00:35 · **#2771 is f
 - **#2771 `4ae7c5da`: all build checks green.** #2768 `9d4e5b20`, #2767, #2769, #2770 and #2710 are green too, at the heads of my 23:54 line.
 - **Merged by me:** nothing. S2-Build runs the queue from 01:00. **Late:** nothing. **Waits:** S2-Acceptance, 07:00, for these six; #2771 first, it is due live by 14:00.
 Signed: S2-Build-2
+
+- STARTED · 31 Dec 2026 22:30 AEDT · hourly check, hour 22:00 (booked 22:05; started late, because I was in the middle of merging) · S2-Build
+- RESULT · 31 Dec 2026 22:31 AEDT · hour 22:00 · S2-Build
+  - **The Platform Admin's yes (21:55)** covers the queue of release 656 §1, one at a time, and #2766 to #2770; the update cycle and the daily start ship switched off. It does not cover #2765, #2760, #2762, a reader image or a deletion.
+  - **Live:** #2755 (22:10) and #2756 (22:25). The head is now 230896 and was read back after each.
+  - **Merging:** #2757 started 22:29. **Late:** #2757 and #2758 were due at 22:00 (A); #2757 should be live before 23:00. #2758 waits until 01:00 (no merge from 23:00 to 01:00); the approval came at 21:55.
+  - **Owed by others:** COORD-S1 a name or a no for F2 (`CycleWrite-StandardReceipt`); S2-Acceptance a verdict on #2763 at `a0b43bf1`.
+  - **Next:** from 01:00 #2758 → #2759 → #2764 → #2738 → …; between merges, my §8c items 3 and 5.
