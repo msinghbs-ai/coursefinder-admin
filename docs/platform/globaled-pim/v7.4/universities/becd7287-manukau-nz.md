@@ -42,3 +42,34 @@ The title of MN4331 is also that of OT5066, a record without a page and without 
 ## Entry, held
 - **Speaks of domestic students, 5:** 1842 2101 2505 2513 2459. **Programmes held twice, 4:** MN4483 and 3471, MN4183 and 3832.
 - **Other, 8:** 2889 (its page prints the code of 5354), 1882 (2026 and 2027 criteria on one page), 2594 (English inside the list), 4066 (long declarations), 2516 (no academic condition), 2672 (words printed twice), 4331 (a footnote mark), 1884 (Unitec's page).
+
+## All four fields, release 627 (31 Dec 2026, 15:34:28 AEDT)
+Row by row: [`MANUKAU-CLOSE-V5.csv`](../coord-s1/2026-12-31/MANUKAU-CLOSE-V5.csv) (42 rows, md5 da62657b999f009fd0bbb95657c3118f). It replaces `MANUKAU-SETTINGS-V1.csv`.
+
+| Draft | What | Test |
+|---|---|---|
+| **Mapping v5** (md5 95d5b50074c137ed6009cee7c8b45566; v2 to v4 are earlier tries, do not review) | v1's English and four more scores, the 2027 fee, the 2027 starts by six school calendars | job fdc7e398, at version 5: 198 copies, 0 failed; 108 fee readings, all as printed, every check true; 118 start rows |
+
+### Fees: the page names the year itself
+- Every programme page says, further down: **"the approximate fees quoted in this publication are based on the indicative 2027 fee structure"**. The fee takes that year (`fee.year_from_page`). 23 copies that say 2026 there, or print 2026 beside the fee, are held.
+- The university's own **International Programme Guide 2027** (copy 0e2bac9c, captured today) prints the same amounts by programme name. One difference: 3563 Exercise, page 13,500 (12 December), guide 13,390.
+- Per 120 credits is one year. Per 60 credits is the whole programme, read only where the page prints "Credits 60".
+- Not read: 2673 (per 60 credits, the programme has 90), 2516 (one amount for each strand), 2505 and 2509 (onshore students only).
+
+### Starts: the page prints the month, the school's calendar the day
+- Fresh copies of the 2027 school calendars were taken today. Digital technologies, baking and hospitality, floristry, hairdressing, sport and English language share one set of dates: **15 February and 19 July**, English language also 4 October.
+- Under the heading "2027 intakes" five of them still say "have the same intakes for 2026". The weekdays settle it: 15 February is a Monday in 2027, not in 2026.
+- **"Tuesday 3 May" is not read:** 3 May 2027 is a Monday.
+- The start rows carry "date not in quote", as every calendar start does. The database proves them only once these calendars are recorded and approved; Manukau has none for 2027 today.
+- Left out, because their calendars give several starts in one month: education (2851, 4331: 15 February and 19 July), business (2461: 15 February, 19 July, 4 October), engineering (MN4331: 22 February, 19 July), maritime (2514 and 2515: 28 June; 2513: 8 March). 2459 is on no line of the business calendar.
+
+### Closed for 2027
+MN4457, MN4512, 4066 and 5354 (and 2889 on the same page): "Due to high demand, we are unable to take any more applications for 2027." v5 reads neither fee nor start there.
+
+### Our record
+- **20 fees stand as 2026 and are the 2027 fee:** 3471 MN4483 3233 3610 4331 MN4331 MN4457 MN4512 1842 2101 2411 1844 2851 2889 5354 2596 2515 3627 3628 4066. The copies they were read from (October) already say "2027 fee structure". The 2026 rate, where a page printed both years, was 26,000 for 120 credits.
+- Right as 2026: 2513 and 2514 (26,000), 2459 (26,415).
+- **3471 and MN4483:** the page prints MN3471. **3832 and MN4183:** the page prints MN3832. MN4483 and MN4183 are the second records.
+
+### English from the guide
+1842, 2595, 2596: 5.5. 3610: 6.0. The guide prints the overall score only; the pages print none.

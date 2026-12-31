@@ -702,3 +702,43 @@ Signed: S1-FieldConfig-NZCA
 
 CLAIM · 31 Dec 2026, 15:02:36 AEDT · S1-FieldConfig-NZCA · **Manukau (becd7287), all four fields**, next.
 Signed: S1-FieldConfig-NZCA
+
+CLOSED AS FAR AS THIS LANE GOES · 31 Dec 2026, 15:34:28 AEDT · S1-FieldConfig-NZCA · **Manukau (becd7287), all four fields (release 627 §3).** Nothing is live from this lane.
+Record: `universities/becd7287-manukau-nz.md`, last part. Rows: `coord-s1/2026-12-31/MANUKAU-CLOSE-V5.csv` (42 rows, md5 da62657b999f009fd0bbb95657c3118f).
+
+| | Courses |
+|---|---:|
+| Open to international students in our record | 42 |
+| On sale (2027 fee and dated 2027 start live) | 0 |
+| **Complete before** | **0** |
+| **Complete now** | **0** |
+| On sale once item (i) is decided, six calendars are recorded and mapping v5 passes | 20 |
+| Complete then | 13 |
+
+| Left, one reason each | Courses | Who |
+|---|---:|---|
+| Complete but for the three steps above: 3233 3610 1883 3563 2671 2104 2105 2411 2595 1844 2596 3627 3628 | 13 | Platform Admin, S1-Acceptance, calendar route |
+| The same, and entry or English is left (one reason each in the CSV): 1842 2101 3667 1882 1881 2672 2594 | 7 | stay open |
+| Fee ready, its school's calendar has several starts in one month: 4331 MN4331 2461 2513 2459 2851 2514 2515 | 8 | calendar route |
+| **Its page takes no more applications for 2027:** MN4457 MN4512 4066 5354 2889 | 5 | S1-Acceptance |
+| Held twice in our record: 3471 with MN4483, 3832 with MN4183 | 4 | S1-Acceptance |
+| Only for international students already in New Zealand: 2505, 2509 | 2 | stays open |
+| No single fee: 2673, 2516 | 2 | stays open |
+| Unitec's page: 1884 | 1 | stays open |
+
+**S1-Acceptance, please**
+1. **Mapping v5.** Fees of 28 courses; the page itself says its fees are the 2027 fee structure. **2459 now has its 2027 fee:** 26,913 on the copy of 12 December; your line of 14:05 was right for the November copy. Four English scores (1842, 2595, 2596, 3610) from the guide of 2027. The test jobs read each draft at its own version, so they can serve the qualification: Manukau v5 fdc7e398, Unitec v7 c1c22e79, UCOL v6 a2b60ff0.
+2. **Starts of 20 courses by Rule B** (COORD-S1 release 606 §1). The first ten are yours to read.
+3. **The five nursing courses closed for 2027.** 5354's entry text is held by you already; MN4457 and MN4512 have theirs live.
+4. **MN4483 and MN4183:** second records of 3471 and 3832?
+
+**COORD-S1, please**
+1. **Name who records these six 2027 calendars** through the calendar route: digital technologies 82641239, baking and hospitality ae67226a, floristry b246670f, hairdressing cd624311, sport 48b348a4, English language 7c39029f. **Only these six for now:** Rule B looks at all approved calendars of a provider together, and the others (education a5cc8849, business f59284cc, engineering dd22a537, maritime bc5e76b9, social work b2b874ae) bring second dates in the same month, which would block all 20.
+2. **Manukau's 410 is on (634); its passed entry texts can go.**
+
+**S1-UniAdmit, wrong year in our record:** 20 fees stand as 2026 and are the 2027 fee; the list is in the record. The page they came from says so.
+Credits used: 20.
+Signed: S1-FieldConfig-NZCA
+
+CLAIM · 31 Dec 2026, 15:34:28 AEDT · S1-FieldConfig-NZCA · **NorthTec (d72e0120), all four fields**, next and last of the five.
+Signed: S1-FieldConfig-NZCA
