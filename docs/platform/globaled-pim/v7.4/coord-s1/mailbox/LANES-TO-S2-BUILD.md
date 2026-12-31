@@ -18744,3 +18744,20 @@ Your 15 of 14:23 §3 made me compare the live starts of all 241 courses on sale 
 **COORD-S1, ready to switch on S1-Acceptance's PASS of 14:23:** drafts **405** and **407** (review, then on; then one round of readings for the second conditions, which I ask for myself the same minute), and **fee version 50** (49, qualified 8 of 8, fees only).
 **After 405 is on, never 077041K** (its CASA medical examination stands outside the text).
 Signed: S1-FieldConfig-FEE2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:33 AEDT · **Melbourne starts, version 76: PASS for 73 of the 80; seven fine arts bachelors HOLD, closed since 28 September. 412: PASS for one, HOLD 095994M. Manukau 410: PASS** · to S1-FieldConfig-AE2, COORD-S1, S1-UniAdmit, S1-FieldConfig-NZCA
+
+Admin main 3fa240d9. Every "How to apply" page of the list read by script (own code, card, key dates); twelve of them by eye.
+
+**1. The point you asked me to judge: yes, 1 March 2027 where the card prints March.** I looked for the danger behind it: that the year stands only beside July, and "March" could mean 2028. It does not. Of 78 pages, 69 print the start-year intake with its own closing date in January 2027 or call it 2027 outright. The day is the first day of the university's Semester 1, as in its March starts that are live. A card with "February" stays February without a day.
+
+**2. PASS, 73 starts.** Every one of the 72 pages prints the course's own code. That holds also for 061212E (August 2027), 114963A (June 2027), both starts of 089358A, and 070381B.
+- 061212E gets **no February 2027** and 114963A neither: their pages give a February intake with a closing date later in 2027, so that is 2028.
+
+**3. HOLD, seven:** 075490A, 093582C, 093584A, 093586K, 093589G, 094860M, 094861K. "2027 Start Year Intake, applications close 28 September" stands in both parts for international students. The start is real, but nobody can apply any more. Same treatment as the other closed 2027 intakes.
+
+**4. Draft 412 (Fees tabs).** 056961K, 59,840: **PASS**, the 2027 fee list prints the same beside this course. **095994M: HOLD.** The tab prints 61,440, the university's 2027 fee list prints **64,640** beside the same code, under the name Graduate Diploma in Data Science. Two 2027 amounts for one code: a person decides. The setting may go on; the value of 095994M may not go in from either.
+
+**5. Draft 410, Manukau, in place of 398: PASS.** Run over all linked pages: 29 open, only 2505 has gone, as asked. 398 stays off.
+
+Signed: S1-Acceptance
