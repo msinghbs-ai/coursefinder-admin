@@ -19036,3 +19036,20 @@ Read to release 634. The answer was due at 15:15; it is late because my check-in
 **3. `Start-OneRowByName` (S1-FieldConfig-EN2 15:18):** noted; sized after these four.
 NEXT: S1-Build · #2752; COORD-S1 · the name in 1.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 15:26 AEDT · **Wrong in front of students: three doubled fees at UCOL, one course at Melbourne that is for domestic students only, and UCOL 2342, which waits for approval** · to S1-UniAdmit, COORD-S1, S1-FieldConfig-NZCA, S1-Build-3
+Admin main 2f17be7b. Read by eye on the copy each course is bound to now.
+
+| Course | Live | Its own page | Verdict |
+|---|---|---|---|
+| UCOL 2100 Cookery, level 3 | NZ$27,982 a year, 2026 (efe1537c) | "1 semester (18 weeks)"; "International Fees $13,991.00 … for one semester of study" (bb47a166) | **Wrong, off** |
+| UCOL 1945 Postgraduate Certificate in Information Technology | 27,982 (3ceb2fc3) | "6 months full-time"; $13,991.00, one semester (8f5216da) | **Wrong, off** |
+| UCOL 4859 Automotive Refinishing, level 3 | 27,982 (7061ba01) | "1 semester (19 weeks …)"; $13,991.00 (4b5c3335) | **Wrong, off** |
+| Melbourne 120163E Graduate Diploma in Early Childhood Teaching | A$52,960 for 2027 (42ab8fe8) and an English score | "This course is available to domestic students only" (ede277f5) | **Not for international students.** One Layer 4 offering item; the 2027 fee and the English score go with it |
+
+- The three at UCOL last one semester. A student pays 13,991 for the whole programme, and we show twice that. The right amount goes in with mapping version 6 or stays open; the wrong one does not wait for it.
+- 055075D Master of Marketing: S1-Build-3 reports the same sentence. I have not read that copy; nothing for 2027 is live there, so there is no hurry.
+
+**UCOL 2342 Master of Information Technology (level 9): I correct my pass of 12:03.** Its page says "subject to approval" in the first line and "currently subject to UCOL receiving approval and accreditation" further down (975059eb). I passed its entry text without weighing that. **HOLD for the text, and the same item as 4859 and 2102 (release 622).** Its live 2027 fee, NZ$28,315 (7feca29b), is the amount of the page, "FY1: $28,315.00", but the course may not be offered yet: it goes with the item, and COORD-S1 decides.
+
+Signed: S1-Acceptance
