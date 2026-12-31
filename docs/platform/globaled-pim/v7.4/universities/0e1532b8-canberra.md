@@ -1182,3 +1182,22 @@ The 072530M and 087833F 2026 PDFs likewise come from active link rows b4e7f90f a
 Six notes written and reread on Canberra 2027 and AU53; entry tab read. No new reader submission, capture, qualification, activation or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | published wrong-link source rows and v18 starts | v18 PASS starts-only awaiting native qualification, live fees/intakes v13 and English v15 | course_links c64c6fe3 and 35568926; v18 jobs 25ab4eeb/5be7cebb | independent disposition on two exact link rows; authorised 2027 reporting and combined v18 case job | follow the exact link decision and verify search plus both v3 feeds; after year read-back qualify starts and hand to COORD-S1 for switch
+
+### 01 Jan 2027, 09:25:41 AEDT · S3-FieldConfig · Canberra exact delegated clear proof
+
+Both main audits returned 30 fee/intake reader exceptions and 53 coverage rows. Canberra 182 active, 128 canonical official URLs; default 2028 reports 0 fees and 7 dated-start courses. Pinned 2027 reports 74 fees and 105 dated-start courses. Live fees and starts v13 older-build, English v15, v18 starts-only still draft with zero cases. Pilot open PRs 15.
+
+All 14 active fallback URLs on blank canonical links have exact native proof rows. Ten LAYER4_PENDING, including the two 2026 PDFs; two LINK_OLD_YEAR (098212M a3cdeb7d and 103875C 664240c1); two LINK_NOT_COURSE_PAGE. The six named Layer 4 checks remain pending. The two scholarship URLs each constitute the course's only active official-course row. Neither course has an official_url, course_url or all manual lock.
+
+Read-only copy preflight security.delegated_course_link_copy_problem_v1 for clear returned null for both rows. Exact newest stored copy 8c3721f7-db8d-4b21-9962-eb729c00c3b1; page_text_v1 job 31b69a48-92cf-4e8a-8cf6-24553e08e854; hash matches stored bytes, not truncated. The exact quote is Master of International Development (193JA) (074938D). Own-code control 074938D returns COPY_PRINTS_THE_OWN_CODE. Neither target's code appears on that page.
+
+| CRICOS | Course ID | Wrong active row |
+|---|---|---|
+| 087835D | 07e333f1-93f7-48b7-bae7-4473cd3f077d | c64c6fe3-c349-485f-8145-a7012653b84b |
+| 087836C | 6e71d72a-d779-4925-a928-98f4f10da2af | 35568926-5538-4f56-ae35-d6bd833b7a9e |
+
+COORD-S1 owns the independent decision. If approved under the existing delegation, use scoped clear by course ID on this exact source address; do not pass alternate item 5452e953, which proposes the separate 2027 PDF on 087835D. Recheck exact source address, row count and locks before any decision. The normal curator remove path for the final official row sets removed locks and marks coverage mismatch, so it would require a separate restoration decision. After a scoped clearance receipt confirm the two exact rows inactive, canonical URL still blank, no new link locks, and no scholarship address in search, Website or Zoho. Keep 074938D and the alternative pending items unchanged.
+
+Two register notes verified with values and formatting preserved, entry tab reviewed. No decision, data write, new reader job, capture, switch or admission by this lane. Gain 0.
+
+University of Canberra | two wrong official links and v18 starts | live fee/intake v13, English v15; v18 starts-only accepted, unqualified | 31b69a48/8c3721f7 clear proof; v18 jobs 25ab4eeb/5be7cebb | COORD-S1 independent exact-link decisions and authorised 2027 reporting | verify receipts and both v3 feeds for 087835D and 087836C after decision; preserve alternate 5452e953; when 2027 is live combine v18 cases and qualify starts
