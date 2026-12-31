@@ -5064,3 +5064,7 @@ Signed: COORD-S1
 - 31 Dec 2026, 22:47:25 AEDT · Canberra official links. Generic identity can pass when a master’s page names a certificate or diploma as an exit award. For 098427G/098428F, signed 251e0f08 and the official page print master’s CRICOS 083324D. Keep the award relationship and official course identity separate.
 
 - 31 Dec 2026, 22:57 AEDT · Conestoga · campus · **A "Campus" line can name one campus while the list of starts on the same page names more** (ad24fe7c, d54dafca). Compare both before a course is called ready. · Central Queensland · links · The page reading listed only links on the university's own site (92709850), so it cannot prove a link to a document on another host.
+
+
+- 31 Dec 2026, 23:01:04 AEDT · Canberra academic entry: master 083324D source 251e0f08/job 9d59e406 proves own admission and 24/12-credit exit relationship only, not standalone 098427G/098428F requirements. Both exit awards have no country/global AE row and both v3 IN/NP/GB control contact_provider. 11 current override + prerequisite courses return English-only structured summary on 22/22 IN/NP paired feeds despite retained academic notes; handoff 7fac49dc. Check canonical clauses, structured resolution AND summary separately; retain exact alternatives/overrides and global wording, do not infer country marks or an independent award's entry from its parent. Hold exact source/independent scope, not broad rewrite.
+
