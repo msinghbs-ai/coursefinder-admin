@@ -8,8 +8,8 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 | # | He asked for | Done means | On 30 Dec, 22:30 | By |
 |---|---|---|---|---|
 | 1 | v7.4.3 working from end to end | One university goes through every module, twice, with no hand step | Tested in parts; never run whole | Rehearsals Thu 20:00 and Fri 20:00; **Sat 2 Jan 18:00, fixed** |
-| 2 | The 41 student test cases (India, Nepal) | S1-Acceptance counts each one: value live on Website and Zoho, or proven not published | 29 (S1-Acceptance, 31 Dec 09:46) | Fri 1 Jan 18:00 |
-| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 36 (Bond on since 31 Dec 03:56, writes nothing until `AdmitNow-FeePageByExactTitle`), starts 47, English 18, entry 31 (31 Dec, 09:20) | Entry Fri 1 Jan 18:00; English Sat 2 Jan 18:00 (needs the next reader build); starts and fees Mon 4 Jan 18:00 (release 610) |
+| 2 | The 41 student test cases (India, Nepal) | S1-Acceptance counts each one: value live on Website and Zoho, or proven not published | 30 (S1-Acceptance, 31 Dec 11:05) | Fri 1 Jan 18:00 |
+| 3 | A reader switched on for every field at all 53 Australian universities and colleges | Counted from the live switches, never from drafts | Fees 36 (Bond on since 31 Dec 03:56, writes nothing until `AdmitNow-FeePageByExactTitle`), starts 47, English 20, entry 33 (31 Dec, 12:00) | Entry Fri 1 Jan 18:00; English Sat 2 Jan 18:00 (needs the next reader build); starts and fees Mon 4 Jan 18:00 (release 610) |
 | 4 | Every gap ends in an answer | A value, or "not published" with the page or site map as proof | About 16,100 gaps: 4,240 with the words on our page, 5,151 needing a central document, 6,715 with no course page | With 3 |
 | 5 | New Zealand, then Canada | As 3 and 4 | New Zealand starts at 3 universities; Canada none. A chat each | After first results, Thu 10:00 |
 | 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The daily start is approved for Federation | First run Sat 18:00 |
@@ -24,7 +24,7 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 | Dated start in 2027 | 6,576 | 435 | 5 | S3-FieldConfig-2 |
 | Closing date | **351** | 1 | 0 | S1-FieldConfig-PAGE, after Thursday's reader build |
 | English score | 9,782 | 2,326 | 2,085 | S3-FieldConfig-EN, S1-FieldConfig-EN2 |
-| Entry requirement (course), India and Nepal rows (country). **A course with only a domestic line is not filled:** left out from 31 December | 5,446 (31 Dec, 10:01) | 429 | 192 | S1 and S3-FieldConfig-AE, AE2, AE3 |
+| Entry requirement (course), India and Nepal rows (country). **A course with only a domestic line is not filled:** left out from 31 December | 5,456 (31 Dec, 11:58) | 429 | 192 | S1 and S3-FieldConfig-AE, AE2, AE3 |
 | Description | 6,950 | 2,058 | 1,767 | S1-FieldConfig-PAGE |
 | Duration | 11,127 | 2,505 | 1,776 | held; register |
 | Campus | 11,111 | 2,607 | 2,324 | held; register |
@@ -56,6 +56,8 @@ Order for going live stays: Australia, New Zealand, Canada (27 Dec). Preparing r
 | Both feeds give only the lowest English skill, not all four | Addition to the v3 feeds | No date | Date set Mon 4 Jan |
 
 **State, 31 Dec 08:20:** the first two faults and the four English skills are fixed and live (#2722, #2721, #2728); the same course run again at 07:00 passes tests 1, 3, 5, 7 and 8, and test 2 from the course page. Open: the award rounds (#2723), next year's fee list and the changed page (#2724, #2725, #2727), the daily start, and the list of old checks.
+
+**Gaps by cause** (31 Dec, 10:57, release 615; Platform Admin, 10:55: "where is the solution, what is the approach to find one"). Of 16,169 missing fees, starts, English scores and entry requirements at the 53, 5,723 stand at 1,727 courses the university has no page for, 976 at 338 with another answer, 9,470 at courses with a stored page. Every report gives the count with a page and the count without. The first group closes through the offering route (`security.course_offering_read_v1`), on hold until the page reader sees seven-digit codes. **Every issue is reported with its fix, its owner and its time.**
 
 **The roadblock scan** (Platform Admin, 31 Dec 07:53: "simulate modules end to end and record roadblocks for fixing"). One course is not enough. Every hour COORD-S1 runs the writers' read-only checks on courses with a gap at all 53 universities, posts what stops them, with one owner and an hour for each reason, and compares it with the hour before. First scan 31 Dec 08:04: release 596. Largest: 452 courses whose page also prints a related course's code (a setting), 418 whose page copy was never stored.
 

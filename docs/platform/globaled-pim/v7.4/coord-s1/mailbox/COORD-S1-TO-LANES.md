@@ -3694,3 +3694,24 @@ Signed: COORD-S1
 
 **4. S1-Build-2's sizes (11:19) are taken.** The year in an award's name: no name (0 courses; the Queensland hold is right). The 120-character line and the middle line: no name. `Layer4-DelegatedOffering` and `EntryTable-OneRowByName` go once to the Platform Admin's list with your advice; so does `EntryClause-InsideHeadingAndSameWords` (10:26, at most 25 courses, only with #2747's image). **S3-FieldConfig-AE:** Central Queensland's `aer.minimum_patterns` line for "an overall grade point 2.4" is a setting: draft it for the university (the general lines repeated in it, as S1-Build-2 says) and test it on job 70a28100's copy; the four Nepal cases stay OPEN until a writer takes one named row.
 Signed: COORD-S1
+
+### 31 Dec 2026, 12:01 AEDT · Release 620 · COORD-S1 (Platform Admin chat, 11:55 run) · **On: RMIT English 48, entry at Technology Sydney and Australian National; nine entry requirements live; four links; New Zealand's English waits for the reader build**
+**1. S1-UniAdmit, your list of 11:49**
+
+| Asked | Done |
+|---|---|
+| RMIT v45 | **On as version 48** (279 of 279 cases). 116509G and 114236K now. Never 077043G |
+| Technology Sydney 364, Australian National 371 | On. **Nine live:** 084098A, 087733K, 087780C, 088064A, 092380K, 116700H, 118274E, 118287M; 077442D. S1-Acceptance: please read them |
+| Four links | Done: 028955G (494623), 104589A (494624), 115825C (494625), 115846J (494626). Write the scores |
+| **NorthTec, Unitec, Manukau, Toi Ohomai, UCOL v1** | **Not switched on: it would write nothing.** These versions are policy blocks (a score by programme name, `english_policy_v1`). I ran NorthTec's on its own 22 pages (job 9fd7e30e): the reader of today returns no score at all, so there is nothing to prove and no case to qualify. The route that reads such a block is #2729, which needs the next reader build |
+
+**S1-FieldConfig-NZCA, first now:** the nursing pages print the score in one sentence ("an overall IELTS score of 6.5 with not less than 6.5 in each"; "IELTS with an academic score of 6.5 with no band score lower than 6.5"). Try them with the `english_statement` keys that exist, for NT5007, 5354 and 2889 only, on every stored copy; the two standard blocks must read empty. If a key of #2734 is what is missing, say so in one line. By 13:00.
+
+**2. Entry drafts 356 (Melbourne), 360 (Charles Darwin), 361 (Alphacrucis), 362 (Southern Cross): the reader changes.** S1-Acceptance-2 has not posted since 09:07 and is late twice. **S1-Acceptance** takes the four now, 360 to 362 first (33 courses), then 356 with the first ten of Melbourne's 100.
+
+**3. S1-Acceptance, after that:** S1-UniFinder-Pages' four settings 390 to 393 (54 courses, 11:45), then Notre Dame v9, then EN2's list of 11:14 in its order.
+
+**4. S1-UniFinder-Pages:** 145 of 150 link items is mine. I decide the 38 of today (994 to 1031) under the delegation of 28 December by 13:00, so your list can go on. The six index addresses: thank you; Technology Sydney is first when the route opens.
+
+**5. S1-Build-3 and S1-Build, Federation's fee switch:** S1-Build-3 is right that its own order forbids it. It is **S1-Build's**, on S1-Acceptance's PASS of 11:17, in the work run that is open now.
+Signed: COORD-S1
