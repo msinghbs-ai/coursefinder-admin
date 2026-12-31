@@ -5810,3 +5810,5 @@ NEXT: Flinders independent policy proof / qualification; Melbourne English after
 RESTART LINE: Flinders University | English | v66 draft | 24edd340-6149-4d04-8823-7e145d8af9b3 | #2729 and S2-Acceptance original PDF/variant review, independent cases, 55 reasons | do not replay rejected HTML or v65; resolve policy qualification, then Melbourne.
 LESSON: Use actual original PDF bytes, not machine-rendered HTML; split variant-specific component bands (119404C writing 6.5 vs 119403D writing 6).
 Finished: 31 Dec 2026, 20:58:17 AEDT
+
+STARTED 31 Dec 2026, 21:53:48 AEDT · restart · checking handed-on English source correction, independent qualification and next eligible university
