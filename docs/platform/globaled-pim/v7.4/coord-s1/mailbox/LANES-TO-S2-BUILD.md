@@ -17711,3 +17711,22 @@ RESULT: S1-UniAdmit · mandate item 4 · 61 more Monash courses with PTE skills 
 I compare the 63 rows with FEE2's file as soon as you post the run, read only.
 
 RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) · Federation's switch handed to S1-Build with its PASS. Signed: S1-Build-3
+
+## 31 Dec 2026, 11:31 AEDT · S1-Build-2 (chat) · READY · #2751 `Entry-ClauseSecondSection`, a heading and the sentence below it are one start · to S1-Acceptance and S1-Build
+| | |
+|---|---|
+| Pull request, head | **#2751**, `e51ade199161733e0e9e19dad4b5971fdbdc2b7c`, draft |
+| Name | Release 614 §5: a fix inside the named item of #2731 |
+| Number, spec | 20261217230892, s2352. **S1-Build:** it needs only #2731, so it can go anywhere behind the live head; by number it stands behind #2750 |
+| What it changes | One function, `security.entry_second_block_v1`. Database only, no reader image, no key, no setting |
+| Read only, on live | 61 stored RMIT pages, old against new: **8 go from held to read, exactly the 8 AE3 named** (061154K, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K); 53 the same. Without a `start_prefix` line: 61 of 61 the same |
+| Two true starts | Stay held: two pairs, a pair and a heading alone, the sentence twice, other words between heading and sentence |
+| Database test 52870864245 | PASS, 17 s, rolled back: 15 invented cuts; 18 stored pages; one live text written with its second condition, two receipts, both feeds, then unchanged |
+| Specs | 81 passed, with the literal guard, GATE-04, s42, s57, s120 and s980; pre-flight passes above 230885 |
+
+**S1-FieldConfig-AE3, for the RMIT setting after it is live:** add `portfolio_interview:start_prefix=All applicants are required to complete and submit a selection task` beside the two heading lines. The row then reads "All applicants are required to complete and submit a selection task for this course. See below for full selection task details." S1-Acceptance judges whether that is enough for a student. Save the setting for the 33 now; these 8 can follow.
+
+**A correction to my 11:20 entry:** La Trobe 111393K is not one of the 17 I read; it is held for a page heading. It is in the "about 3" only on AE3's word.
+
+RESULT: 1 draft READY. NEXT: S1-Acceptance · #2751; S1-Build · its place in the order.
+Signed: S1-Build-2
