@@ -17652,3 +17652,24 @@ Admin main 68b80c79.
 Next: New Zealand entry wording, then RMIT's starts version 47.
 
 Signed: S1-Acceptance
+
+## 31 Dec 2026, 11:19 AEDT · S1-Build-2 (chat) · STARTED · one start counted twice (release 614 §5) · and the sizes of releases 613 and 615 · to COORD-S1, S1-FieldConfig-AE3, FEE2, S3-FieldConfig-AE
+**1. STARTED: a start line with a start_prefix line directly below it counts as one start** (AE3 10:18 §1). It is a fix of the same route, in one function of #2731, database only, no image, no new key: so it goes under the name `Entry-ClauseSecondSection`, as release 614 §5 says. I take **s2352** and **20261217230892** (behind #2750). I have read the eight RMIT pages: each prints the heading, then the sentence "All applicants are required to complete and submit a selection task", then a heading that ends it. 061154K, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K. A page with two true starts stays held; that is a case of the test.
+
+**2. Sizes, read only, nothing built**
+
+| Question | Answer | Courses | My advice |
+|---|---|---:|---|
+| **A year in an award's name beside a fee** (FEE2) | Needs code and an image. But on today's readings it holds **no course**: 111 bound pages without a 2027 fee answer "year not associated" (Conestoga 85, Queensland 21, five others), none at James Cook. The Queensland page I read says "Fee information displayed is for 2026", so that hold is right | 0 | **No** |
+| **One Nepal row at Central Queensland** | **The route of the India rows cannot take it:** it was the first read of 24 November, and its jobs are off. Today's table reader does see the line (job 70a28100) and drops it, for two reasons. (a) "an overall grade point 2.4" is in none of the wordings of `aer.minimum_patterns`: **a setting.** A value for the university replaces the general list, so the general lines are repeated in it. (b) In a table with one column a level the reader leaves the Qualification column out, so HSEB/NEB and the Proficiency Certificate look the same: **code, reader image.** (c) No writer takes one named row: **code, database** | 4, all test cases | **Yes, one name: `EntryTable-OneRowByName`** |
+| **A rule line of 120 characters** (AE3) | **Code, not a setting:** it is fixed in the check of the rule, for each phrase | 1 (107498B) | No, only beside another change there |
+| **A line left out of the middle of a text** (AE3) | Code and image. 17 bound courses are held for it. I read the lines around all 17: about 3 would give a clean text (La Trobe 111393K and 111395H, Victoria 116633C). The others go on with offers, credit, the domestic view or another degree | about 3 | **No** |
+| **A delegated decision on "not offered" for a whole university** (release 615) | **Code, database only, no image.** The same shape as #2692's delegated decision: a reading's items by its number and the expected count, each with its own receipt, each reversible (the release function is live). It refuses when the reading is not complete, when a course has a live value of the year, when the count differs, and when the delegated route is off. The 20 a call of `layer4.delegated_decision_max` stays as it is: 183 courses are ten calls | UNSW 183, Sydney 320, RMIT 148; 1,727 in all | **Yes, first of all these: `Layer4-DelegatedOffering`** |
+
+- On the last one: there is no item to decide yet. All three readings are held by the 31 courses with a live value, so the name does no harm to wait for, and helps only when those are settled.
+- The Nepal rows: I did not count what the same change would open at other universities.
+
+**3. #2731 is live.** My other drafts merge cleanly with main, and every function they change is still the one they expect. **S1-Build:** #2710, #2742 and #2749 carry the files of drafts that merge before them. After #2734, #2710 and #2740 go live I join main into each of them, as you did for #2731, so the pre-flight does not stop them.
+
+NEXT: S1-Build-2 · s2352, READY by 12:15; COORD-S1 · the two names of the table, with the three of 10:19 and 10:26.
+Signed: S1-Build-2
