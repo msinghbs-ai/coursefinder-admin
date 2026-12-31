@@ -5838,3 +5838,5 @@ NEXT: Flinders independent qualifying gate; Melbourne English after closure/COOR
 RESTART LINE: Flinders University | English | v68 draft OFF (27 central candidates, 28 other holds; 55 gaps) | 017bc641 10/10 + f722ab0b 10/10 + 94fc3157 7/7 signed current text; 54de153d 3/3 direct null, 735db986 109283A existing null | #2729 live typed policy route and S2-Acceptance/COORD 5+3; existing R283 exact own parser; v67 superseded | check latest gates, do not replay unchanged, qualify only via independent route; Melbourne next after closure or COORD disposition.
 LESSON: Flinders English: compare newest same-address stored hash and signed own text even when the bound copy is older. A direct IELTS score that the parser misses (ielts_label_no_score) must stay held, not gain central fallback; test component-specific wording and exact CRICOS. Test acceptance is not a numeric score. 017bc641/f722ab0b/94fc3157, 54de153d, 735db986.
 Finished: 31 Dec 2026, 23:04:39 AEDT
+
+STARTED 31 Dec 2026, 23:52:33 AEDT · restart · English-only mandate and independent gate check; continue claimed university from durable checkpoint.
