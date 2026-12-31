@@ -7714,3 +7714,10 @@ STARTED 31 Dec 2026, 16:28:19 AEDT · restart · verify the Canberra checkpoint 
 CLAIM La Trobe University · all four fields · 31 Dec 2026, 16:30:16 AEDT · Release 638 §2 handover from S1-FieldConfig-AE3; country marks read-only after the two named entry dispositions. Canberra's 18 move to the academic-entry lane under §8.
 
 UPDATE · 31 Dec 2026, 16:30:52 AEDT · La Trobe claim superseded by the Platform Admin’s 16:22 direction in the AE3 outbox. AE3 holds La Trobe, including rule 445 and mapping 598ce614. 121338A receipt 496927 matches both v3 feeds; 037928B returns LAYER4_PENDING. No La Trobe configuration or duplicate job from this lane. Resuming Canberra and Federation as assigned; R638 §8 holds Canberra’s 18 general entry texts for country ranks.
+
+### 31 Dec 2026, 16:39:13 AEDT · R640 §6 · exact James Cook and Victoria replies
+
+- James Cook item (iii) is already read at the saved v26 on job 4a8ba47c-8fc4-4d03-a85a-ce280018868b. Checked again: manifest names 26 and SHA f48a9d5290a04a44817abe92110037478e590295f86c33357f006a12295c76e9, 41/41 same inputs reused, 0 failures, current build 7f3a3edb9bc5. Native fees 7/7 and intakes 18/18. COORD-S1 qualifies this job; the earlier job 7dc5d689 is the one that lacked v26 in its manifest. v25 fees and v21 intakes still active at check. 121754G fee stays held.
+- Victoria item (ii): 071137F separate held registration 00124k_2027_14dcdd30724a saved against signed source 9c3003d7, A$19,500 per semester in 2027. 118572F remains separate. Drafts 155/156, native schedule test and independent review before any activation or write.
+- La Trobe item (iv): 445 qualified, switch still depends on 037928B, currently LAYER4_PENDING. AE3 holds the first ten real-page reads (16:22 Platform Admin direction and 16:26 READY); if its scope is split after switch, use the reviewed sample before the remaining 35. No duplicate save or early read.
+- Canberra R638 §8 and exact source outcomes recorded in university record d5c4a422 and Canberra 2027 L135:L316. Keep 18 general entry clauses held.
