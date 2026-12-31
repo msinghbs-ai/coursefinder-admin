@@ -4621,3 +4621,5 @@ LESSON: Closed applications alone are not an AE hold; preserve whole second cond
 Finished: 31 Dec 2026, 17:04:13 AEDT
 
 - STARTED 31 Dec 2026, 17:46:56 AEDT · restart · read current mandate and restart checkpoint, reconcile live academic-entry proofs, review and execute next eligible provider configuration in order.
+
+- Release 646 §4 — Sydney: 449 active (log 2904). Attempted exact S1-Acceptance-approved 426 + `stop=2` via governed draft save; REJECTED SQLSTATE 22023 `aer.heading_sections: section.stop is a list of 1 to 20 headings`. No draft or live value changed. Inspecting validator/mapping read-only; do not activate unamended 426 or send 039859E. ENGINE if no equivalent expressible setting; six 449 names still eligible independently.

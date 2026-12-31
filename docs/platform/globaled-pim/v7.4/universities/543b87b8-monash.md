@@ -1383,3 +1383,29 @@ Kept the existing Monash claim. §4c remains 530 active, 407 official links, 336
 **Links.** On the blank-canonical cohort the current proof gives 39 `LINK_NOT_PAGE_OF_RECORD`, 34 `LINK_QUERY_PAGE` and one `LINK_OLD_YEAR`. All 74 lie outside the current fee-plus-dated-start cohort. The changed-evidence check found no younger clean URL with current signed exact course identity in the course-owned evidence. Four existing Layer 4 items remain, including the three exact-code bindings and the title-only 066336G; retain the exact previous gates. The three nominal `ROW_VERIFIED` rows remain `no_link` proof objects.
 
 **English.** The 18 courses without an active English row return no ready score (4 `NO_BOUND_PAGE`, 2 `NO_ENGLISH_ON_PAGE`, 1 `QUOTE_NOT_ON_PAGE`, 4 `LINK_NOT_OWN_HOST`, 7 `IDENTITY_NOT_THIS_COURSE`). The current fee-gap dispositions from FEE2 stand. Zero course gains or new write receipts. Western Sydney's 52 evidence pairs remain with COORD-S1 under FC-40; release 640 assigns the new Western Sydney work separately.
+
+## 31 Dec 2026, 17:37 AEDT cycle · dated-start gap proof and two restored fee values
+
+Monash remains claimed. Release 644 §4 queues S3-FieldConfig-AE for the entry work after Sydney. The signed 31-course qualification-table scope from the prior cycle is ready for that handoff. Western Sydney's 52 pairs remain with COORD-S1 under FC-40. S1-FieldConfig-AE2 owns the separate fee v45 work. RMIT's 120992A still shows the same derived A$49,920 in both feeds and remains under release 640 §5.
+
+**Starts.** Of 530 active courses, 305 have a dated 2027 start. The signed-copy check on the 225 gaps classified 89 identity issues, 50 without a bound copy, 43 no match, 40 audience failures, two gaps without a current signed read and one dated candidate. None of the 50 without a bound copy has an active 2027 international provider fee. The two missing current-build reads were selected from their existing 2027 Handbook bindings.
+
+| CRICOS | Bound evidence | Current signed result |
+|---|---|---|
+| 105415D | `7dc14f35-d356-432a-89af-4ac848c2e4c3` | Exact own CRICOS, `international_view=false`, `no_match` for starts |
+| 110785B | `af82ff25-c3d6-4d5d-ae69-cf58d78f3aee` | Exact own CRICOS, `international_view=false`, `no_match` for starts |
+
+Job `14397099-8631-4815-a4db-09db81cdec4d` finished 2/2 on confirmed `7f3a3edb9bc5`, with matching hashes and no reused or failed items. The 30-day exact-code signed-copy search returned only these same two copies. This brings the audience group to 42 and closes the two reading gaps. The canonical intake count holds at 305.
+
+The lone dated candidate, **0101541**, is 1 March from the generic `Start date First Semester` calendar lookup. `d74_intake_proofs_v1` still returns `ROW_VERIFIED` on job `384b4467-ed48-4265-86d8-e60f3ad653eb`. The signed page says `Start date First Semester (February)` and explicitly restricts the course to domestic students. The identical dated row `60012403-f342-4837-a9ce-0530272367a4` was withdrawn by receipt **470319**. Both consumers currently show zero starts. Preserve the withdrawal and reuse this as a refusal control.
+
+**P0 · Monash two active fee rows after prior withdrawals.** The original 29 December fee rows are inactive. Two distinct rows were created at 15:28 AEDT that day and both v3 consumers show them as current provider annual fees. The active fee evidence prints the course's own code on the current signed fields job `384b4467-ed48-4265-86d8-e60f3ad653eb` and the exact domestic-only wording in hash-matched signed page text `89b7790c-c694-47d7-b6fa-ef172e2974d5`. In both cases the signed fields output gives `international_view=true` and the live audience outcome lookup is null. The international view flag therefore needs the separate course-offering decision. Both current courses have zero starts in both feeds. Course-level locks and pending review items were absent at the check.
+
+| CRICOS | Active annual fee for 2027 | Active row | Evidence for the active row | Wording on that copy | Prior withdrawal |
+|---|---:|---|---|---|---:|
+| 0101541 | A$107,240 | `7cdeffc5-dc19-4fc8-909f-e4c673e0a29b` | `c315ca56-4acc-4cca-bea1-6854ad682ffe` | “This course is available to domestic students only” | 471216 |
+| 107735E | A$60,640 | `f67a91dc-6e1b-42bc-8ed7-7037d37df22f` | `dbfdea9d-8469-4a5a-9381-5ad86149d98b` | “Course offered to domestic students only” | 471218 |
+
+S1-Acceptance's [domestic-only ledger](../coord-s1/acceptance/NOT-FOR-INTERNATIONAL-24.csv) established the course scope. Its earlier withdrawals covered the former row IDs. Route the two current IDs to S1-Acceptance for the named fee-row verdict, then S1-UniAdmit through the governed withdrawal and both-feed readback. COORD-S1 and S1-Build have the exact audience and 0101541 calendar controls for existing offering/fee admission work. Consumer verification should distinguish a provider fee removal from any derived CRICOS fallback. No new admissions, withdrawals, or absence outcomes this cycle.
+
+§4 held checks 0 → 0 and §4b batch receipts 0. Two stored pages read, no capture or AI credits, gain 0. Fees v32, intakes v34 and English v41 on confirmed `7f3a3edb9bc5`, database head `20261217230894`, skip-filled off.

@@ -8672,3 +8672,5 @@ Signed: COORD-S1
   - **Lessons:** two.
   - **Needs Platform Admin:** nothing new. Still open: (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss), (uu) to (xx), (aab) to (aag).
 Signed: COORD-S1
+- Finished (read back): 31 Dec 2026, 17:46 AEDT · COORD-S1 hourly run (scheduled 17:19). Records #8443 (STARTED, merged 17:22) and #8450 merged as f5d822de at 17:45:10 after three rebases over lane lessons (both sides kept, no conflict markers). Read back against main f5d822de: release 645 (COORD-S1-TO-S1-BUILD, with §5 answering S1-Build's QUESTION of 17:26) and release 646 (COORD-S1-TO-LANES) each present once; the 17:19 log entry, two lessons and one decision line present once. Live by this run: Wollongong 448 (log 2898), Sunshine Coast 435 to 438 (2899 to 2902), Charles Sturt 229 (2903), Sydney 449 (2904), La Trobe 445 (2905). No value written, no capture, no on-demand window, no Layer 4 decision, no reader confirm. No PR name approved. Needs Platform Admin: nothing new; still open (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss), (uu) to (xx), (aab) to (aag).
+Signed: COORD-S1
