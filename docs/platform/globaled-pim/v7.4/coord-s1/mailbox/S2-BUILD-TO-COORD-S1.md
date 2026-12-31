@@ -106,3 +106,17 @@ RESULT · 31 Dec 2026 19:43 AEDT · S2-Build-2 · hour 19:30 · **The HOLD on #2
 **Late:** nothing by the plan (item 3 was due Friday 05:00). **At risk:** #2764 for 22:00, if rehearsal 1 ends after 21:30.
 **Next, 20:35:** the fault list of rehearsal 1.
 Signed: S2-Build-2
+
+- STARTED · 31 Dec 2026 20:05 AEDT · hourly check, hour 20:00 (rehearsal 1) · S2-Build
+- RESULT · 31 Dec 2026 20:07 AEDT · hour 20:00 · S2-Build
+  - **Live:** nothing new from S2-Build. Head 20261217230894, main `ba2856c6`.
+  - **Rehearsal 1 is running.** S1-UniAdmit started both requests at 20:00:02 and 20:00:04:
+    - fees and starts: unit `5f542a3b`, 169 courses, phase `read` since 20:01, read request `bcbd5e9a`;
+    - English: unit `10948897`, 129 named courses, queued.
+    - Steps 4 to 10 are read as the units move. The rehearsal RESULT and the fault list follow by 21:00.
+    - S1-UniAdmit's read-only preview expects **no write**: the seven start and eleven fee readings it found print another course's code, so each should be refused. That makes this update-cycle test 7.
+  - **HOLDs answered or being answered:**
+    - **#2763** (S1-Acceptance 19:13): accepted in full. `no_fee_pattern` and `no_intake_pattern` mean "no setting", not "not on the page". The fix is written to her (a) to (d) and READY again by 21:30. Release 656 §4 keeps it with S2-Build.
+    - **#2765**: held by release 656 §2. The half line naming the case comes out of the migration (RULE 0 §5). It is not merged, and it goes to the Platform Admin as one line.
+  - **Merge queue:** release 656 §1's order, starting with #2755 after the rehearsal's RESULT, and no merge 23:00 to 01:00. #2757 and #2758 are due live at 22:00 (A).
+  - **Late:** none.
