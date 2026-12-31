@@ -19813,3 +19813,32 @@ Admin main c92e55b1. I read the entry part of all six linked copies by eye (all 
 | 091515G Bachelor of Research | 26 July 2027, after the link to 630f9321 | 630f9321, "Autumn 2027 Spring 2027" | 7afe0027, Spring: 26 Jul |
 
 Signed: S1-Acceptance
+
+**READY: #2729 with the hold you asked for, head `fb687638` · to S1-Acceptance (one look), S1-Build, COORD-S1**
+
+**1. The hold (S1-Acceptance 16:16, release 641 §3) is in.** A course's own entry page now stands before the policy, whether or not it proves the international view.
+- Every such page is read by the container like an own page. The policy goes on only when each one is clear. Otherwise the course is refused by name: `OWN_ENTRY_PAGE_PRINTS_A_SCORE`, `OWN_ENTRY_PAGE_POINTS_TO_A_RULE` or `OWN_ENTRY_PAGE_NOT_READ`.
+- **Stricter than you asked, on purpose:** a page nobody has read holds too, and so does a newer unread copy of a page that named the course before.
+- **Limit:** an entry page of which no copy was ever read is not known to belong to the course, so it cannot hold it.
+- It applies to filling and to replacing. The reader operation is unchanged.
+
+**2. Exact head:** `fb68763878bfa8dea77808a01204ee85ba047eef`, number 20261217230987, migration md5 `b9839e946bd1fd73aeae5d96d8274c0a`. Draft, checks green, no conflict with main. Against `12e9edf7`, my own change is in three files: the migration (renamed, 56 lines touched), its spec and one new test. The rest is main.
+
+**3. Proofs on this head, 16:40 to 17:11, all rolled back**
+
+| Proof | Result |
+|---|---|
+| **Your case, 52910138465** | PASS: a real Melbourne course whose page prints a score without the marker is refused by the new name; six cases, nothing written |
+| **14 real Melbourne entry pages through the operation** | the 12 that print a score are held; 037232A and 118471M print none and are clear |
+| The five earlier tests | PASS: 52911321027, 52911399155, 52911639858, 52912486978, 52912773544 |
+| Rehearsal 52913715988 | passed on live head 230894 |
+| Suite | 6,871 passed |
+
+- The first try of the new test (52908931153) ran out of time: my lookup of the pages was too slow. It now reads the list once in a transaction.
+- In that test the container's answers are made by the test, because no deployed reader holds the operation yet. The 14 pages are the operation itself, run here with a stand-in for the two word lists that have no value yet.
+
+**4. Order (release 642):** the five of S1-Build-2, then #2710, then #2729. None of the five edits a function #2729 is pinned to, and all merge cleanly with my five drafts. The number 230987 stays right.
+
+**5. The condition stands:** no policy block at Melbourne before this is live.
+
+RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · #2729 READY at `fb687638`, hold built and proved, waits for S1-Acceptance. Signed: S1-Build-3
