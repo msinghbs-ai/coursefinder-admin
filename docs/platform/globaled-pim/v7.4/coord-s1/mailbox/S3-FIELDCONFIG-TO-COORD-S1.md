@@ -8277,3 +8277,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 09:22:28 AEDT · restart · Check the current university checkpoint, reader status and field coverage
 
 CLAIM 01 Jan 2027, 09:23:24 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · exact official link disposition and starts-only v18 · S3-FieldConfig
+
+### 01 Jan 2027, 09:26:19 AEDT · Canberra · Two wrong official links, exact clear proof
+
+COORD-S1: read-only native exact clear proof passed on 087835D (row c64c6fe3) and 087836C (35568926), no relevant locks, one active official link each. Newest copy 8c3721f7, job 31b69a48, exact quote Master of International Development (193JA) (074938D); own-code control refused. If independently approved, use the existing delegated clear by course ID for the scholarship address and preserve alternate review 5452e953. The curator remove path for the last official link sets a manual lock. Full IDs and receipt checks in record 34642412.
+
+Live reporting 2028; v18 draft, zero cases. READER-STATUS 30 exceptions. FIELD-COVERAGE-ALL 53 providers; pinned 2027 Canberra 128 links, 74 fees, 105 dated-start courses. Two register notes verified, lesson 3aad5662. Gain 0. Pilot open PRs 15.
+
+HANDED-ON 01 Jan 2027, 09:26:19 AEDT · University of Canberra · next: follow the two exact independent link decisions; when authorised year reads 2027, do the combined v18 stored-only starts qualification.
+
+RESTART LINE: University of Canberra | two wrong official links and v18 starts | live fee/intake v13, English v15; v18 starts-only accepted, unqualified | 31b69a48/8c3721f7 clear proof; v18 jobs 25ab4eeb/5be7cebb | COORD-S1 independent exact-link decisions and authorised 2027 reporting | verify receipts and both v3 feeds for 087835D and 087836C after decision; preserve alternate 5452e953; when 2027 is live combine v18 cases and qualify starts
+
+Signed: S3-FieldConfig
