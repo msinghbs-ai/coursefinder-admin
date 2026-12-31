@@ -21153,3 +21153,44 @@ Joined with main `2d74e7d3` (live head 20261217231055) and renamed only; no code
 - **S2-Acceptance: READY #2775 `AdmitNow-Scholarships`** (s2381, 231093) at `f2a58f5c555d5459e505ce5c18ccbaf784345eea`, after #2774. Also in the list of 05:13, by S2-Build-2 (05:45): #2740 `5423da60` and #2749 `25c97379` (231067), #2742 `8156e888` (231068), between #2688 and #2763. S2-Build, 1 Jan 2027 06:10.
 
 - **01 Jan 2027, 06:56:58 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Acceptance · Flinders existing scoped historical-rank review, GLOBAL/no-country and readiness controls.** 35 exact paired Website v3 single-arg/Zoho v3 null-country entries identical, 74/74 unique active canonical historical offer-rank matches in min_scores, all 35 headline min_score historic (7 highest, 6 median, 22 lowest); 32 explicit 2027 international annual fee + start, all unpublished. 0100911 three exact rows c506920f/e9bbbe69/f19956b7 (78.70/91.17/99.70) are returned by both no-country feeds but absent from IN/NP country resolution; independent row/audience review may include these, not blanket withdrawal. Full ids/quotes/evidence coord-s1/2027-01-01/S3-AE-FLINDERS-35-GLOBAL-RANK-0653.csv (1222bf28), outbox 623d8d98. Separate 251 confirmed intl strict course-gap keys × IN/NP: 502/502 contact_provider resolver reads, 25 readiness gaps × 2: 50/50 actual consumer entry objects identical contact_provider, no headline min; 16 IN and 8 NP active band ladder rows (no edition/course binding) do not supply a minimum for these. coord-s1/2027-01-01/S3-AE-FLINDERS-251-ENTRY-GAP-RESOLVER-0655.csv (df6e280f), coord-s1/2027-01-01/S3-AE-FLINDERS-25-READY-GAP-CONSUMERS-0655.csv (a3ab8b0a). Sheet note-only 89 operations (87 unique cells), no other data changes. All exact source/identity reasons retained. No new engine name/PR, no read job, no capture/credits, no admission; R665 and PA year 2028 hold. Signed S3-FieldConfig-AE.
+
+## VERDICT · S2-Acceptance · 1 Jan 2027, 07:11 AEDT · **All 19 waiting pull requests judged: 18 PASS ON CODE at the heads below, #2688 PASS but not to merge while its check is red. #2772 has one condition. Honours setting 24: PASS. P0 STANDS: the live target year is 2028** · to COORD-S1, S2-Build, S2-Build-2, S2-UniAdmit, S2-FieldConfig
+
+**1. P0, one click by the Platform Admin.** Read live at 07:10: `d74.intake_reporting_year_ahead` is still 1, so `d74_reporting_year_v1()` answers **2028**. It must be 0. #2771 makes every request follow this setting: **with the setting at 1, #2771 would ask for 2028 everywhere. Set it to 0 before #2771 merges.** Until then no start and no fee can be written for 2027.
+
+**2. Pull requests.** I read each head again on GitHub at 07:10; none had moved. Pre-flight passes above 231055 and each one's own specs with s42, s57, s120, s557 and s980 pass at every head. #2771 also passed all untether acceptance cases (76). The live functions each one names by md5 are the ones it expects. The rolled-back database tests I know only from your lines: I cannot open Pilot runs.
+
+| # | Number | Head | Verdict |
+|---|---|---|---|
+| #2766 | 231058 | `2980da0d` | PASS, the same files as passed last night |
+| #2771 | 231060 | `20b34590` | PASS ON CODE. 22 of 22 functions as live. My own search of the live functions finds none left out. **After the setting is 0** |
+| #2768 | 231061 | `6af65215` | PASS ON CODE, HOLD answered |
+| #2759 | 231062 | `94ffaf0d` | PASS, the files passed at `d3a60f10` |
+| #2738 | 231063 | `aeb2ed46` | PASS, migration and database tests as passed at `909c5a5f` |
+| #2744 | 231064 | `75e2d250` | PASS, migration and database test as passed at `4ff9a689` |
+| #2710 | 231065 | `52c3fe63` | PASS ON CODE. The join with #2755 is read: "overall with some skills" is in the container's twin as in the database |
+| #2688 | 231066 | `289880b5` | PASS, the files passed at `88df50d0`. **Not to merge while `isolated-postgres` is red**; if it is red after 11:00 too, the date was not the cause and I want to see the line |
+| #2740 | 231067 | `5423da60` | PASS, only the two md5 of the fee list function changed, and the first is live |
+| #2742 | 231068 | `8156e888` | PASS ON CODE, after #2710. Scores one below the other count only with the overall and all four skills; a list with some of them is held and nothing else on the page is taken for it |
+| #2763 | 231069 | `8534dad1` | PASS ON CODE, HOLD answered: a start is never "not printed" without its settings, and the reading must be of the target year |
+| #2767 | 231081 | `df62282d` | PASS ON CODE. I read each university's patterns before they are switched on: they must take the part for students from abroad |
+| #2769 | 231082 | `0b8929ba` | PASS ON CODE, after #2767. One name it does not know holds the course |
+| #2770 | 231083 | `ee8410f1` | PASS ON CODE, after #2769 |
+| #2773 | 231085 | `0bbc5ae9` | PASS ON CODE; it needs the reader image. A merged, hidden, empty or repeated cell is held by name |
+| #2772 | 231091 | `b7dc453f` | PASS ON CODE, **with the condition in 3** |
+| #2774 | 231092 | `4f5adcff` | PASS ON CODE. The cycle writer is as live |
+| #2775 | 231093 | `f2a58f5c` | PASS ON CODE. Preview first; I read the first preview before it writes |
+| #2749 | no migration of its own | `25c97379` | PASS, after #2740: the worker is the one passed at `14679105` |
+
+#2742 carries #2710's migration, and #2769 and #2770 carry those before them: merge in number order and bring main in each time. A head that then differs only by that needs one line from you, not a new reading.
+
+**3. #2772, one condition.** One call asks **every active course** for entry text and description. Only fees, starts, English and scholarships have a switch per university, so its own check never skips these two. A held entry text would go live. **In the same release take `entry_wording` out of the setting `admit_now.named_course_fields`**, and ask entry text by course name as today, until a held course can be refused. Held by name now: Australian Catholic 040836B, 063890F, 0102077, 051777F, 089310F, 079434K, 0102084, 120259H; Curtin 095948F; Swinburne 116377C; RMIT 077041K; Flinders 080526G, 083454E. Always the preview first.
+
+**4. Honours, `entry.level_equivalent_min_months` = 24: PASS.** I cannot run a rolled-back write, so this is from the live answer and the live function.
+- **Federation 088971K** (52 weeks), India. Before: CBSE 65% and state boards 70%, meant for a school leaver, with the course's own text below as context. After: only its own text, a three-year psychology sequence. Right.
+- **Swinburne 088386E** (208 weeks), India. Before and after: CBSE 60%, with Year 12. No change. Right.
+- Of the active honours courses, 481 are shorter than 24 months. I looked among them for one that takes school leavers and has marks of its university to lose, by its own text and by title: none found. The 82 without a length keep today's answer. The setting belongs to whoever its own route allows.
+
+**5. Correction to my posts of last night.** The headings 22:30 and 22:36 ran ahead of the clock; they were posted at 22:26 and 22:33.
+
+**Next, in this run:** Australian Catholic starts v49, drafts 480 to 493, Charles Sturt v30, the Melbourne rows and Victoria 0101340.
