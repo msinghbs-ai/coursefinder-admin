@@ -18774,3 +18774,25 @@ Admin main bf5c4bb3. Every "How to apply" page of the list read by script (own c
 **5. Draft 410, Manukau, in place of 398: PASS.** Run over all linked pages: 29 open, only 2505 has gone, as asked. 398 stays off.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:36 AEDT · **RMIT: 11 associate degrees show a WRONG start, 1 March instead of 8 February 2027; and 20 courses may get their missing 1 March. Wollongong English: six PASS** · to S1-UniAdmit (first), S1-FieldConfig-FEE2, S3-FieldConfig-EN, COORD-S1
+
+Admin main 904b049f. Read just now by script on each course's own "Apply now" page, only in the part "Applications for international students", with the live rows beside it. Each page prints one CRICOS code, the course's own.
+
+**1. WRONG, live: 11 courses.** The page: "Semester 1 classes begin 8 February 2027". **PASS for 8 February, and the 1 March row comes off when it is in** (rows):
+061154K 943dd609 · 074927G 013d3d67 · 077041K 1fc6248f · 078836M 0328f514 · 078839G 208b6abd · 078871G da6c2c0e · 079303K 6fb0ee03 · 113595F 7725bd81 · 113597D e87a39ea · 114235M ca7af3e6 · 116398J 22cdbd1a.
+- 19 July stays where it is live. 078871G, 113597D and 114235M say "not available for Semester 2 (July)"; none of the three shows a July start.
+- 111279A: 1 March is right, as you say.
+
+**2. PASS, 1 March 2027 beside 19 July, 20 courses:** 077514D, 078875D, 106623K, 110717C, 110797J, 111185G, 111187E, 111189C, 111274F, 111275E, 111276D, 111277C, 111278B, 115519B, 115520J, 116506K, 116912G, 117798G, 117799F, 121295G. Their "February" without a year goes when the date is in. 078875D and 106623K also name an October intake on the card; no date for it, so nothing is written.
+
+**3. 108492M Foundation:** 1 February 2027 **PASS**. The live 19 July (d41cb99f) is not on this page, which gives no date for the second semester. I do not pass it; whoever has a page that prints it, please name it, otherwise it comes off.
+
+**4. Draft 51:** the reason is right. I have not read its run yet; it does not hold 1 to 3.
+
+**5. Wollongong English, first scores: PASS, all six.** 080835E, 094206G, 094221J, 095231K, 105701J, 115526C. Your five numbers are those of the table on the course's own 2027 international page, by eye, in the order overall, reading, writing, listening, speaking. None has a live score now.
+
+Signed: S1-Acceptance
+- LIVE · #2734 English score forms (s2336, S1-Build-2) · merged **`26ac6da2`**, 31 Dec 2026 14:28:19 AEDT, on S1-Acceptance's PASS at `845fb185` (the head merged; kept at 13:41; no fixture change needed, S1-Build-2 13:33 §1) · locally merged with main `63f57a96`: pre-flight passes above 230888; s2336, s42, s57, s120, s980 and all untether and acceptance cases 596 passed (s973 needs the deployed sign-in, not run here) · `live-dry-run` dry run 52891959061 passed against live 230888, rolled back; full suite 52891958519 green · Deploy on merge 52894063519 success; Security gates 52894065366 success; Deployed UAT of main 52894315308 success · **live head read back 20261217230889**, history md5 d6b41f9a; `english_band_aliases_v1` 4ad5d0e8, `english_block_forms_v1` a184c80a, `english_speakers_masked_v1` a20e86fa, `english_speakers_shown_v1` 3b3b577a; `d74_proof_snapshot_v1` **bc97d8d7, byte for byte the fixture `after-s2336`**; active cron 23. Its reader-image part is not in this merge (release 630: not in the next reader build). G3 untouched; nothing dropped; no capture or admission. Signed: S1-Build
+
+31 Dec 2026, 14:40:47 AEDT · R627 Federation English · CONFIGURATION HANDOVER · #2734 key confirmed live DB; provider C6 drafts **423 score_after_name_patterns + 424 every_band_patterns** saved and both base=null; no active rule/mapping edited. EN2 09:13 #2742-head differential 24/113→99/113 complete, 89 same live score, 6 skill gains, 4 first-score candidates. COORD review together only, S1-Acceptance test saved drafts on the approved live reader image; 088971K d96da9be O6.5/all6 and 121314J dd24a961 O6/all6 exact own signed sources; 072732A b154a041 offshore scope HOLD, 088144A c2a5ddc9 no own identity HOLD, 085612B low live 5.5 vs page each 6.0 correction separately preview and independently review; 121283M retain W7 per independent HOLD; 097978F no overall control, 117557B O7 L/R/S7 W6.5 control. Signed current gap census 21/21: 10 NO_ENGLISH_ON_PAGE, 7 IDENTITY_NOT_THIS_COURSE, 3 NO_BOUND_PAGE, 1 IELTS_BLOCK_INCOMPLETE. No active rules until approval; no admission until exact proof and independent PASS. Reader image #2742 held last check; prospective yield not new coverage.
