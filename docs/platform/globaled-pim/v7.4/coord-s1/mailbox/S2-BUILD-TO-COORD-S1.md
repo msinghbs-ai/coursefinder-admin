@@ -240,3 +240,24 @@ READY again · **#2768 `FeeReadback-FirstYearBasis` at `d06e8e2f63fc25001feb2ad6
 - **My miss:** I ran the change's own specs, not the acceptance cases. I now run both before a READY. At this head: 578 passed; 6 browser tests could not start here (no browser on this machine).
 - **Next from me:** #2767's target year from the setting (22:36 §1), #2710's join, then the honours count of release 660 §3 by Fri 07:00.
 Signed: S2-Build-2
+
+- OWNERSHIP · S2-Build · 31 Dec 2026 23:05 AEDT · **Platform Admin, 22:57: "review and take ownership of all existing PR and automerge as required"; his answer at 23:00: S2-Build owns all 65 open Pilot pull requests, and S2-Acceptance stays the only one who passes.** Nothing merges on S2-Build's word alone. Merging stays under his 21:55 yes: one at a time in the order of release 656, from 01:00. Authors still push their own fixes; S2-Build joins, renumbers, chases verdicts, merges and closes. Closing deletes nothing.
+  - **A, the queue, in order once a PASS stands at the exact head:**
+    - #2758 `2328d577` and #2759 `d3a60f10` (PASS) at 01:00;
+    - #2764 `fdaa5c21` (PASS 22:30);
+    - #2738, #2744 (their last verdict is read at their heads before the MERGING line);
+    - #2710 (HOLD for its join; S2-Build-2 joined it at `602e87cd`, 22:57, so it needs a new look);
+    - #2729 `fb687638` (PASS);
+    - #2761 `9d4e9eb8` (PASS);
+    - #2688, #2740, #2749, #2742 (#2742 is `dirty` and carries 230886 and 230889, below the head, so it needs a join and new numbers);
+    - #2763 (HOLD of 22:26 answered at `15f7da24`: starts are never a negative until a start-word rule exists; a negative needs the reporting year's reading);
+    - #2736, #2725, #2724, #2727 (PASS at their new numbers);
+    - #2766 `9143aa2b` (PASS, ships switched off);
+    - #2767, #2768 (HOLD, fixture), #2769, #2770: S2-Acceptance reads them at 07:00.
+  - **B, passed but not in his approved list:** #2699 `UI-CompletenessReasons` (PASS ON CODE 22:36). It is a screen. I ask him once, after the queue.
+  - **C, not covered:** #2765 and #2762 (held, one university); #2760 (held, release 654); #2747 (needs the reader image). They stay open, untouched.
+  - **D, older pull requests with numbers below the live head:** #2574, #2608, #2630, #2642, #2647, #2685 and #2728. Several are `dirty`. Read at 07:00:
+    - carried by a later live change: a closing line with the change that carries it;
+    - still needed: a join, a new number and a fresh PASS.
+    - Also #2539, #2578, #2671, #2672, #2684, #2700 and #2730.
+  - **E, the 24 `QA-Untether-Tests` drafts (§4c):** they go into one pull request that keeps every test still guarding a rule. The rest are closed with one line why, after the queue (Friday).
