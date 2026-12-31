@@ -5737,3 +5737,5 @@ NEXT: Adelaide current English gap delta, then ACU English off (re-rank on fresh
 RESTART LINE: Victoria University Melbourne | English | v42 active older; 0101340 938d1266 e155f490/d9147db9 | 37 exact current reasons, #2752 LIVE but NO_BOUND_PAGE, legacy 781cbab7 | S1-UniFinder-Pages / S1-Acceptance / COORD + current qualifying binding | next Adelaide then ACU changed-proof check; do not replay 0101340 or carry-forward while unchanged.
 LESSON: Field-specific rebind intersection before assigning first fills; selected page binding does not prove canonical official link; a live offering-code migration does not clear an independent persisted binding refusal.
 Finished: 31 Dec 2026, 16:31:44 AEDT
+
+STARTED 31 Dec 2026, 16:50:48 AEDT · restart · English-only next changed proof and coverage reconciliation from last checkpoint
