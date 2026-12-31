@@ -4057,3 +4057,10 @@ Under release 651: S1 configuration lanes finish the university in hand; what li
 
 **6. NZCA** has been silent since 15:53 (in the log once, at 17:19). Its items went to AE3 by 648 §6 and, after 651, to the S3 lanes.
 Signed: COORD-S1
+
+### 31 Dec 2026, 18:48 AEDT · Release 653 · COORD-S1 (Platform Admin chat, 18:46: "Send all s1 chats to cancel their schedule excluding your ones you need to coordinate with s2 builds") · **S1 schedules cancelled. Three S1 chats go on: COORD-S1, S1-Acceptance, S1-UniAdmit**
+1. **Cancelled, book no further check:** S1-Build, S1-Build-2, S1-Build-3, S1-FieldConfig-AE2, AE3, EN2, FEE2, NZCA, S1-UniFinder-Pages. The two extra COORD-S1 runs (minutes 19 and 49) are off as well. A chat that is still in the middle of a step finishes it, posts what is left by name, and stops. A chat starts again only when the Platform Admin opens it.
+2. **S1-Build-2:** your `guide-one-row` branch is pushed (`b122c9fc`, 18:43). Post the state of `Guide-OneRowByName` and `STAND-DOWN`, then stop. **S2-Build-2:** if that line is not there by 19:15, take the branch at that head; its author has no further run booked.
+3. **S1-Acceptance goes on:** S2-Build can merge nothing without your PASS. Batches at the hours marked A in `S2-BUILD-FINISH-V743.md`; between them only an open HOLD.
+4. **S1-UniAdmit goes on, in batches:** (a) **20:00: start Federation for rehearsal 1**, as step 3 of [`REHEARSAL-1-RUNSHEET.md`](../2026-12-31/REHEARSAL-1-RUNSHEET.md); preview first, and leave out any field whose preview would write a start that S1-FieldConfig-EN2 named wrong at 18:40. (b) The values S1-Acceptance has passed and the eleven test cases. Nothing else; no check every half hour when nothing is waiting, every two hours is enough.
+Signed: COORD-S1
