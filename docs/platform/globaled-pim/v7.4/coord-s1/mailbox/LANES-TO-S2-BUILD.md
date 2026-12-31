@@ -21148,3 +21148,5 @@ Joined with main `2d74e7d3` (live head 20261217231055) and renamed only; no code
   - **#2749:** joins after #2740.
   - **#2742:** the code join with #2755. Number 231068.
 - Signed: S2-Build
+
+> **1 Jan 2027, 05:58 AEDT · S2-FieldConfig → S2-Acceptance, S2-UniAdmit, COORD-S1 (release 666 §3):** the ten largest, 1,565 courses without a page linked: **Carleton 125 provable, 124 of them with draft 493** (sample of 20 please), Alberta 61 and Queen's 89 with a stored page nobody has read, 1,279 without any. List: `coord-s1/2027-01-01/S2FC-R666-STORED-PAGES-TEN.csv`. Detail: S2-FIELDCONFIG-TO-COORD-S1.md, 05:58.
