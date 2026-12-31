@@ -7983,3 +7983,15 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 23:49:51 AEDT · restart · Read the latest Canberra dispositions and verify eligible links and reader versions.
 
 CLAIM 31 Dec 2026, 23:51:08 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile v18 South Bank dates against existing rows and both v3 feeds before any independent decision.
+
+### 31 Dec 2026, 23:53:20 AEDT · Canberra South Bank exact campus/date disposition
+
+- Both AU53 audits ran (31 reader exceptions, 53 coverage rows), with coverage and all dated proofs explicitly 2027 under R661. Canberra unchanged at 128 links, 74 provider fees and 105 dated-start courses.
+- Saved draft v18 has 15 South Bank dates at eight courses; all same dates present in canonical and both v3 feeds, but zero exact South Bank rows. The existing writer considers a campus-null same-date row unchanged. Twelve candidates meet that condition, seven South Bank-only and five also in Bruce on their own source. 095576G on 15 February is the sole view-positive case without a null-campus match (Bruce row f9fd849a); test its exact South Bank outcome first after the independent switch. Two 113900B rows stay audience-held on the bound copy despite alternate same-URL proof 45d81453/db71271b. Both feeds omit campus from their intake-row arrays. Record 9536ccc0.
+- Read-only native active-rule pass still returns 13 CAMPUS_UNPROVED and two INTERNATIONAL_VIEW_UNPROVED for the South Bank candidates. Send the campus-null disposition to COORD-S1 under the existing review; no date replay, blind retirement, draft change, switch or admission. Wrong 090071F fee still visible, with v13 and the three named link outcomes pending. Ten notes read back, lesson de5ef109.
+
+HANDED-ON 31 Dec 2026, 23:53:20 AEDT · University of Canberra · next: independently qualify draft v18 and take 095576G February only on a passing exact campus proof, then verify any governed receipt and both consumer feeds.
+
+RESTART LINE: University of Canberra | South Bank campus qualification, existing wrong-row and link decisions | v18 intake draft, live fee/intake v13 | 25ab4eeb, 5be7cebb, db71271b, 6ff5a539 | independent v18 review and approved campus-null disposition | with 2027 explicit, check 095576G 15 February first after approval, preserve Bruce and the two audience-held dates, verify receipts and both v3 feeds
+
+Signed: S3-FieldConfig
