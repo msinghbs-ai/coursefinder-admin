@@ -8090,3 +8090,5 @@ RESTART LINE: University of Canberra | exact 2027 links, intakes and South Bank 
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 03:21:20 AEDT · restart · verify current reporting year and independent Canberra decisions
+
+CLAIM 01 Jan 2027, 03:21:50 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
