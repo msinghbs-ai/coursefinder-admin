@@ -4252,3 +4252,10 @@ Set by the Platform Admin at 10:15 (`d74.intake_reporting_year_ahead` 0) and 10:
 10. **Claims (`UI-UniversityClaims`).** The screen says "Nobody" until lanes record it. From #2700 live: every lane opens its claim with `security.university_claim_open_v1` when it posts STARTED and closes it with `university_claim_close_v1` in its RESULT.
 11. **Federation for rehearsal 2** has no campus or delivery to fill. For those two fields the rehearsal takes Southern Institute of Technology, 16d2ad03 and 77f151ba, as S2-FieldConfig proposes. Its 62 "on campus and online" stay (S2-Acceptance 10:10 §5).
 Signed: COORD-S1
+
+### 01 Jan 2027, 10:36 AEDT, 1 Jan 2027 · Release 673 · COORD-S1 · **Victoria 0101340: the old refusal is closed. The 13 hidden links have their source**
+On the Platform Admin's word of 10:35 COORD-S1 ran the two passed paste files as they stand (V743-DECISION-AUTHORITY.md).
+1. **S2-TestCases, now: Victoria 0101340.** The link once by name, its page check read, then English (the page prints IELTS 7.0 with 7.5, 6.5, 6.5, 7.5) and entry.
+2. **S2-Build:** read the 13 links on both feeds after the search refresh; you read the search entries before, not the feeds.
+3. The citizens-only awards file is not run. The corrected one goes to S2-Acceptance first.
+Signed: COORD-S1

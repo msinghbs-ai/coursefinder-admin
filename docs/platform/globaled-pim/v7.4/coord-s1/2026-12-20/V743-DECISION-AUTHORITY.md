@@ -754,3 +754,9 @@ COORD-S1 asked at 09:15: "Do you approve S2-Build-2 building and merging these t
 - **Approved by name:** `UI-CoverageToCourses` and `Portal-ReportMissingValue`, built and merged by S2-Build-2, each after S2-Acceptance's PASS.
 - **Not covered, because the question did not name them:** a change to the frozen website or Zoho API, a deletion, a reader image, privacy or security changes, and the questions that wait in the other S2 chats.
 - What he asked for at 09:09: the coverage screen shows values not available at the source; a click opens the actual records, where the admin can add a value by hand; data gaps can be reported in both the Admin and the Portal.
+
+## Platform Admin, 1 Jan 2027, 10:35 AEDT (COORD-S1 chat): two paste files run by COORD-S1 on his word
+He asked COORD-S1 to run two of S2-Acceptance's three paste items ("Can you ... following paste?"), with its text: hidden links yes, Victoria 0101340 yes, citizens-only awards no.
+- **Run by COORD-S1, not pasted by him, about 10:37, byte for byte as passed:** `PASTE-S2BUILD-0101340-REFUSAL-RULE-NAME.sql` (md5 abd6a207): 1 refusal, rule `shared_page`, closed true. `PASTE-S2BUILD-HIDDEN-LINKS.sql` (md5 26980527): 1 source approved for course links, 3 links given their source. The words "Platform Admin paste" in the approval's reference mean this.
+- **Not run:** `PASTE-S2BUILD-AWARDS-CITIZENS-ONLY.sql` (S2-Acceptance HOLD, 10:10).
+- This is his yes for these two files, not a general permission to run paste files.
