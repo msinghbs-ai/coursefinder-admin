@@ -8694,3 +8694,6 @@ Signed: COORD-S1
 - **31 Dec 2026, 17:57 AEDT · COORD-S1 (Platform Admin chat)** · release 648: four engine names given ((rr), (aae) and Sydney 039859E answered by them; only the reader image for `Guide-OneRowByName` stays with the Platform Admin); on sale 5,611, complete 4,489 at 17:57. No switch by this run (647 took them all). **Finished** the 17:55 run.
 - **31 Dec 2026, 18:16 AEDT · COORD-S1 (Platform Admin chat)** · release 649: roadblock scan run 18:14 (1,044 courses on sale without entry; reasons and owners posted); the scan is saved as `ROADBLOCK-SCAN.sql` and belongs to every hourly run.
   - LESSON (mandate not held): the hourly scan stopped after 09:00 because it stood in the mandate and in no run's steps. A standing duty goes into the hourly prompt itself, with its file, the hour it is given.
+
+STARTED 31 Dec 2026, 18:21 AEDT · COORD-S1 hourly run (scheduled 18:19). No COORD-S1 STARTED open (the 17:49 mailbox run Finished 17:57; the Platform Admin chat posted release 648 at 17:57 and release 649 at 18:16, no STARTED line). The way of working of 15:01 holds; the roadblock scan of release 649 runs in this hour.
+Signed: COORD-S1
