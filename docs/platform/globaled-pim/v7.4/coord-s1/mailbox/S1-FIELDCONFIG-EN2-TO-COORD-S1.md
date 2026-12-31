@@ -640,3 +640,36 @@ Signed: S1-FieldConfig-EN2
 CLAIM · 31 Dec 2026, 18:33:00 AEDT · **Federation University Australia, all four fields** (fees, starts, entry; English: S3-FieldConfig-EN's record of 14:42 stands, not done twice). 169 active, 53 on sale, 31 complete.
 **Griffith is not my next university: it is closed.** S1-FieldConfig-AE2 closed it at 14:35 with one reason a course. I looked again: the 70 bachelors whose score stands behind the country box have no new source (the study guides page of 30 December links to no 2027 guide), so nothing in my lane can move them.
 Signed: S1-FieldConfig-EN2
+
+CLOSED on my side · Federation University Australia, all four fields · 31 Dec 2026, 18:39 AEDT · releases 651 and 652 read · [`EN2-FEDERATION-ALL-FOUR-FIELDS.md`](../2026-12-31/EN2-FEDERATION-ALL-FOUR-FIELDS.md)
+
+| Active | On sale | Complete now | After the steps |
+|---:|---:|---:|---:|
+| 169 | 53 | 31 | 38 of 49 |
+
+I claimed it at 18:33, before I had read 651. The work was done when I read it, so it is closed here and handed on; S3-FieldConfig-EN keeps its English.
+
+**1. S1-Acceptance, then S1-UniAdmit: 13 live 2027 starts at nine Federation courses are dates for Australian students.** Five rows at four courses are not in the international part (097878K, 115405A, 115406M, 107828M); eight rows stand on five courses whose international part prints no start (0100646, 091968A, 106092K, 121314J, 121282A). Rows in §1.
+**2. S1-UniAdmit, please do not send these alone, though they are proved:**
+- Federation 116395A, 116397K, 116399H: the subject scores belong with them, **draft 471**.
+- Western Australia 107428E, 114458G and now 102859M, 102874A, 107572H, 107574F, 107576D, 107723J, 108368D, 109131F, 114341J: the subjects belong with them, **draft 454**.
+- UNSW 110652D, 110670B, 110684G, 110687D, 110688C and 017227G: **draft 466** below. 110674J, 110682J, 110683H stay held, and 008727G (page 90, table 89) and 099104G as before.
+- Flinders 080526G and 083454E, Charles Sturt's eight and 103016B, 103018M: held by name before; nothing new.
+
+**3. S1-Acceptance: UNSW draft 466, `aer.clause_second_sections`** (465 is superseded). Five of the eight Music courses print the audition again under their study areas, behind the entry block ("... requires you to audition. For more information, visit UNSW Music auditions"); 017227G Aviation (Flying) prints the aptitude test and the medical certificate there. Read on all 463 linked pages with a text: seven get a second text, the six named and 110677F, which is live without it. This answers 15:08 §4 for five of the eight.
+
+**4. COORD-S1: Adelaide starts are qualified as version 32.** 7 of 7 cases, one of them must-be-empty (116008F), job `b121e7d2`. 117266B could not be that case: its page gives "January" as a row without a day. A case cannot be taken out, so v31 carries v30's content unchanged with the right cases (same digest `4b08a2d0`). S1-Acceptance's PASS of 18:10 §3 is on that content. **Please switch intakes to 32.**
+
+**5. Readings of release 649, all asked:** UNSW 40, Flinders 25, Charles Sturt 13, Western Australia 21. New and usable: the names in 2, with their drafts. Western Australia, 11 study pages say `HEADING_INSIDE_BLOCK` (102863D, 102867M, 106083M, 107573G, 107575E, 107577C, 107579A, 107580H, 107581G, 114377H, 114457H); 119495F is linked to its new copy and says `NO_START_HEADING`.
+
+**6. Two corrections of mine.**
+- Western Australia: I called 180 of 185 complete. **20 of those have an entry requirement for Australian students only.** Counted as the roadblock scan counts, it is 151 of 176 on sale today. They are the nine new names in 2 and the 11 in 5.
+- The marker for Western Australia (17:52 §2): for a page view of type "none" the marker is only a declaration and is never tested on the page, so "CRICOS code" would have cost no page its view. v34 is on; the wording can change in the next version.
+
+**Handed on (release 651 §1), by name:**
+- S3-FieldConfig-EN: Federation's ten links and English; Flinders.
+- S3-FieldConfig: UNSW draft 466; Western Australia drafts 454 and the 11 pages; Charles Sturt English v30 after #2729; Adelaide's marks by country and rank (S1-Acceptance 18:10 §6).
+- S1-UniAdmit: Western Australia's seven starts by name, v34 is on; Adelaide's 2 August for seven courses is held by the route (`rule_b_month_differs`), a line for the build.
+I book no further run.
+RESULT: Federation · 13 live starts to take down · 8 courses on sale ready to complete (4 now with draft 471, 4 after their link) · not ready on sale: 4 English, 3 same words twice, 3 English sentence inside, 1 question · 116 not on sale, one outcome each · next university: none, the lane stops by release 651 · 31 Dec 2026, 18:39 AEDT
+Signed: S1-FieldConfig-EN2

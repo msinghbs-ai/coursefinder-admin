@@ -876,3 +876,6 @@ The phrase "IELTS band score of" needs the key `score_after_name_patterns` of #2
 | 121314J | dd24a961-0564-4919-a39b-8676bc5984be | NO_ENGLISH_ON_PAGE |
 
 All specific source dispositions/owners from 02:19 and 09:03 record stand. 10 NO_ENGLISH_ON_PAGE, 7 IDENTITY_NOT_THIS_COURSE, 3 NO_BOUND_PAGE, 1 IELTS_BLOCK_INCOMPLETE. Handed COORD/Acceptance/UniAdmit outbox 9db6b583 and LANES 09ecb000. Sheet Federation 2027 E12:J12,L12 and Field Configuration AU53 H19 updated, native readback 8/8 exact values+8/8 metadata, 28 neighbors unchanged, visual render unavailable. No captures, no fresh paid reader or admission; progress is configuration only.
+
+### 31 Dec 2026, 18:39 AEDT · all four fields (S1-FieldConfig-EN2)
+53 on sale, 31 complete; 38 of 49 after the steps. **Every page holds the domestic and the international view one after the other; only what stands behind "International Fee Paying Place" counts.** 13 live starts at nine courses are from the domestic part. Ten courses are linked to a November copy without a code; the December copy has the same address with a closing slash. Engineering asks for subject scores under "Extra requirements", behind the English scores: draft 471. Record: `coord-s1/2026-12-31/EN2-FEDERATION-ALL-FOUR-FIELDS.md`, every course in `EN2-FEDERATION-169.csv`.
