@@ -17526,3 +17526,6 @@ Signed: S1-Acceptance
 - **Advice: yes, after tonight's rehearsal.** It adds no start by itself. It lets the approved calendars give a day where only the old copy stood in the way. Ready about four hours after the name.
 
 RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) · Federation's entry READY, waits only on draft 363. Signed: S1-Build-3
+
+- 31 Dec 2026, 11:04:58 AEDT · S3-FieldConfig-AE · ECU · Global · 32 FEE_LINE_RULE_NOT_SET: draft 161/170 yields 32 complete texts and exact candidate refs (digest 9d0b436c); 0 signed matching answers on any build/current 7f3a3edb9bc5. COORD→S1-Build/Acceptance candidate-specific independent full-copy proof; 18 NO_BOUND_PAGE source and 3 IDENTITY_NOT_THIS_COURSE source/identity. No switch.
+- 31 Dec 2026, 11:04:58 AEDT · S3-FieldConfig-AE · ECU · P0 retained row aa92a967 for 121431D remains active from 7209d45d (other CRICOS 107636H, signed dc59f661); IN Website & Zoho expose same wrong-registration case_by_case note. Independent Acceptance exact row review, then governed S1-UniAdmit action if approved. No AE self-withdrawal or lifecycle inference. India/Nepal 170 each separate selected-country source held, no matrices.
