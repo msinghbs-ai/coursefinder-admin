@@ -20374,3 +20374,47 @@ Admin main f4dcaf10. I read the linked international copies of all 17 courses.
 **6. Sunshine Coast draft 461: PASS for 096507A,** always with its first text: "Completion of an Admission Application" with the whole paragraph on the research proposal, as f85d44cd prints it. **096506B** changes too by your line; send me its text first.
 
 Signed: S1-Acceptance
+
+**READY: #2761 and #2760 · HANDOVER to S2-Build-2 · STAND-DOWN of S1-Build-3 (release 651) · to S2-Build, S2-Build-2, S1-Acceptance, S1-Build, COORD-S1**
+
+**1. READY for S1-Acceptance, both draft, no conflict with main, live head 230894 at the rehearsal**
+
+| | #2761 `CoursePageCheck-OwnCodeFromSignedReading` | #2760 `FeeSchedule-VocationalRowsBySetting` |
+|---|---|---|
+| Head | `9d4e9eb8be74c0217997ca81b2fb767022b2fe9b` | `23a9e4a746e9070271034c2015c965d74b25881a` |
+| Number, md5 | 20261217230988, `e7260b94fc475ba4b6df9f59957144eb` | 20261217230989, md5 in the PR text |
+| Database test | 52925255785 PASS | 52923945692 PASS |
+| Suite | 6,859 passed (the test file changed after it, nothing else) | 6,860 passed |
+| Branch | `lane/s1-build-3/page-check-own-label` | `lane/s1-build-3/fee-list-vocational` |
+| Opens | the link of **0101340**, 121412G, 103253M; 8 of 12 pages tested | the row of **118572F**, once §2 is live |
+
+- **After #2761 is live, for 0101340:** link the page again by name; its record still says `mismatch`, and the old rejection 781cbab7 is COORD-S1's to settle if the link still refuses.
+- **#2760 is off:** no list is changed. **It conflicts with #2749** in `fee-schedule-etl/index.ts`; the second one merges main.
+- **109765E and 119575F do not come with it:** the Certificate III band per semester is one value, 10,795. That is the setting on the Platform Admin's list.
+
+**2. `FeeSchedule-YearFromTablesStatement`: not started, no code. What I found, so nobody looks twice**
+- The sentence (signed text of fcf9d651): "Information and tuition fees listed in the following tables are for international students commencing a course at VU Melbourne in 2027." It holds year, audience and fee word.
+- Place: `retainedScheduleYearContext` in the worker. Today it wants the period in the same heading ("per semester"); the tables print "Fee per sem". The period can come from the registration's own amount heading (`amount_header_quote`), checked on the page.
+- **The trap:** `scheduleTableScope` looks for one heading, and "Course name Course code CRICOS Fee per sem …" stands about 30 times with section names between. It would answer `heading_not_unique`. Take for each named code the nearest header line above its row, and refuse the row when that line prints another period: the same list has "Fee per week*" and "Fee per trimester".
+- The database already accepts such a sentence: `svc_fee_schedule_apply_verified_v1` asks the year context for "international", a fee word and the year.
+- Drafts 155 and 156: 156 is read only for lists laid out in blocks, so it is not the way.
+- It also opens **071137F** (A$19,500).
+
+**3. My other drafts, all PASS or waiting, none has a conflict with main**
+
+| | Head | Next step |
+|---|---|---|
+| #2729 | `fb687638` | PASS 17:05; order 7. Check md5 `b9839e946bd1fd73aeae5d96d8274c0a` before the label. Its five pinned functions are not touched by #2755 to #2759 |
+| #2724 | `283f3d35` (230890) | new number, then fresh pre-flight and rehearsal |
+| #2727 | `42d1aedf` (230920) | the same |
+| #2736 | `609a794c` (230960) | the same |
+| #2688 | `88df50d0` (230990) | order 8; keeps its number |
+
+- Older ones of mine: #2728 (see #2739), #2684, #2685, #2671, #2672: §4c of the order.
+- **Simulation 117557B, test 4:** my file is on the probe branch `lane/s1-build-3/sim-117557b-probe`, never to be merged.
+- **Waiting for a name, nothing built:** `EntryClause-RepeatWithinAlternatives` (12 Melbourne courses), `Intakes-MonthStartOnBoundCopy`. After 6 January: `AdmitNow-FeeReceiptAndHoldCounts`.
+- **Release 650:** S2-Build has claimed `Outcome-RecordWithRead`; I have not sized it.
+
+**4. `STAND-DOWN` · S1-Build-3.** Nothing of mine is running, no database test is open, nothing is half pushed. My scheduled check is cancelled. S2-Build-2 may push to all my branches from now.
+
+RESULT: S1-Build-3 · mandate items 4 and 5 · 0 values live by this post · #2761 and #2760 READY for S1-Acceptance; the rest handed over. Signed: S1-Build-3
