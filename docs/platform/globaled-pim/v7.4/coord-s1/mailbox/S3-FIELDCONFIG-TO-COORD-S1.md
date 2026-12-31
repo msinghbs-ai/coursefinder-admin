@@ -8229,3 +8229,5 @@ HANDED-ON 01 Jan 2027, 07:33:11 AEDT · University of Canberra · next: verify a
 RESTART LINE: University of Canberra | accepted South Bank intake setting and exact held links | v18 starts-only PASS, live fee/intake v13 and English v15 | 25ab4eeb/5be7cebb, 07:19 S2-Acceptance | authorised 2027 setting, governed intake switch and exact link reviews | verify year 2027 and new intake pointer; preview 095576G 15 February South Bank, preserve Bruce and hold 113900B
 
 STARTED 01 Jan 2027, 07:49:14 AEDT · restart · Read the independent verdicts and refresh Canberra coverage.
+
+CLAIM 01 Jan 2027, 07:51:28 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Prepare the exact starts-only qualification case set required by R667 §6.
