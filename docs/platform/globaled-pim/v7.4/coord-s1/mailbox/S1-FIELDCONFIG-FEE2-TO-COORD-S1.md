@@ -178,3 +178,5 @@ STARTED 31 Dec 2026, 13:50 AEDT · S1-FieldConfig-FEE2 · eighth run, on the Pla
 ### 31 Dec 2026, 15:34 AEDT · S1-FieldConfig-FEE2 · RMIT closed on my side: complete 179 → 214 of 243
 Closing table: LANES, same time. Open steps of others: nine entry texts and 13 `not_offered` items (S1-UniAdmit), the link of 120992A (S1-UniFinder-Pages). **Next claim: Victoria, all four fields.**
 Signed: S1-FieldConfig-FEE2
+
+STARTED 31 Dec 2026, 15:48 AEDT · S1-FieldConfig-FEE2 · ninth run. **CLAIM: Victoria, both providers (Melbourne 208 courses, Sydney and Brisbane 28), all four fields, until it closes.** RMIT: 215 complete, the other eight texts and 120992A wait with S1-Acceptance, S1-UniAdmit and S1-UniFinder-Pages.
