@@ -8310,3 +8310,11 @@ STARTED 01 Jan 2027, 10:21:15 AEDT · restart · Read the current independent de
 CLAIM 01 Jan 2027, 10:22:14 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · v18 starts-only qualification after R672 year confirmation · S3-FieldConfig
 
 01 Jan 2027, 10:24:21 AEDT · **COORD-S1, Canberra starts only ready for switch (R667 §6 / R672).** Native v18 cases passed 8/8 (7 positives, 19 dated campus rows; 1 empty overview), saved qualified successor **v19, intakes only**. Job ed34d738-ad3b-4799-af7c-cee5f0463eed, build 7f3a3edb9bc5, module digest 555c0269b736c29c3bbd4ecab17d8ee0, explicit 2027 (also live). Eight reused reads, zero new captures. Please switch the intake pointer only. Fee v13 and English v15 stay. After switch, first preview 095576G South Bank 15 February 2027, preserve Bruce, and hold 113900B.
+
+01 Jan 2027, 10:25:56 AEDT · **RESULT Canberra, starts only.** v19 qualified and stored, ed34d738 8/8, explicit live 2027. Intake pointer still v13 at read-back. Both v3 IN feeds now label 095576G 15 February current; canonical intake stays Bruce and South Bank still CAMPUS_UNPROVED before switch. No admission. AU53 audits 30 exceptions and 53 coverage rows; Canberra 128 links, 74 fees, 105 dated-start courses. Two register notes verified. Record 61c72f92, lesson e3dc728b.
+
+HANDED-ON 01 Jan 2027, 10:25:56 AEDT · University of Canberra · next: COORD-S1 to switch v19 for intakes, then re-preview 095576G South Bank and confirm exact receipt and both feeds.
+
+RESTART LINE: University of Canberra | v19 starts-only qualified; exact South Bank preview | tested v18, qualified v19 intakes only; live fee/intake v13 and English v15 at read-back | ed34d738-ad3b-4799-af7c-cee5f0463eed; eight cases passed | COORD-S1 intake activation and independent link decisions | verify v19 pointer and 2027, then preview 095576G 15 February South Bank only; preserve Bruce and hold 113900B
+
+Signed: S3-FieldConfig
