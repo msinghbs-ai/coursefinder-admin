@@ -836,3 +836,23 @@ The 15 South Bank candidate dates already have active canonical matches by cours
 The governed writer's same-date comparison accepts a campus-null existing row as unchanged even when the candidate has a named campus. Therefore a resolved alias on its own cannot repair the 12 null campus rows. Seven of those are sourced as South Bank only, while five explicitly print both Bruce and South Bank for the same start. Preserve the generic row and any valid Bruce row until an independently approved campus-scoped disposition. Of the view-positive candidates, only 095576G 15 February has Bruce only and no campus-null blocker; check its native outcome first after independent v18 approval. This would be new campus coverage and zero new course/date coverage.
 
 113900B's already retained same-URL alternate 45d81453 in db71271b has `international_view=true` and both South Bank dates. The currently bound copy 62396876 is false, so these two remain held. The alternate's reader proof does not authorise a binding change. No new jobs, captures, rule save, admissions or withdrawal. Verified 10 register notes and preserved existing values and formatting.
+
+### 01 Jan 2027, 00:28:56 AEDT · R661 actual rollover and independent review checkpoint
+
+READER-STATUS.sql returned 31 exceptions across AU53. Canberra fees and intakes remain v13 on the older build, with four non-retired older versions reported. Both FIELD-COVERAGE-ALL.sql and FIELD-PICTURE.sql now call security.d74_reporting_year_v1() on main. The Platform Admin-owned setting still had offset 1 at 00:28 AEDT, giving reporting year 2028. Both the exact unmodified coverage query and its explicit 2027 version ran across 53 universities. The pinned field picture confirms canonical 2027 coverage.
+
+| Scope | Measure | 2027 pinned | 2028 configured |
+|---|---|---:|---:|
+| AU53 | Active courses | 11,128 | 11,128 |
+| AU53 | Fee gaps | 4,654 | 11,128 |
+| AU53 | Dated-start gaps | 4,565 | 11,121 |
+| Canberra | Courses with provider fees | 74 | 0 |
+| Canberra | Courses with dated starts | 105 | 7 |
+
+The change in the report is a year-selection effect. The 182 Canberra courses and 128 official URLs remain in the 2027 audit. On both Website v3 IN and Zoho v3 IN, 095576G and 113900B report year 2028 and mark 15 February and 9 August 2027 previous_year, while consistently returning the live 2027 annual A$41,500 and A$39,500 amounts as current with year_in_force 2027. 095576G's 14 February 2028 intake is marked current. No inference about visual presentation. Passed exact two-course comparison on both feeds; changed classification reported to COORD-S1 and S2-Build-2 in bd8490c3. Verify the central target and both feed labels after the authorised setting change; continue explicitly as 2027 through the reader until R661's reader changes are live.
+
+Draft v18 has only its successful draft schema check, no qualified_at and no active alias. 095576G still has zero active South Bank rows for 15 February 2027. No verdict yet for 6ff5a539, Layer 4 items ba77c3d2 / 5452e953 / d93d4892, or the two exit links. Wrong 090071F A$29,250 row c06cd8e4 remains active and visible. No new reader job, activation, setting change, withdrawal, capture or admission.
+
+Verified four register notes covering two course rows and two summaries. [Live Google Sheet](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | reporting-year read-back and South Bank exact campus intake | intake draft v18, fee/intake v13 live | 25ab4eeb, 5be7cebb, 6ff5a539 | R661 reporting-year setting and independent campus, wrong-row and Layer 4 verdicts | keep 2027 explicit; verify setting and both feeds; if v18 clears, preview 095576G 15 February South Bank before any write
