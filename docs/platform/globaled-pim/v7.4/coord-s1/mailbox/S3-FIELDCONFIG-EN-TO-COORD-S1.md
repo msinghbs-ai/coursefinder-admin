@@ -5773,3 +5773,5 @@ Finished: 31 Dec 2026, 18:00:37 AEDT
 STARTED 31 Dec 2026, 18:54:58 AEDT · restart · English-only current mandates, reader status and next changed source proof from recorded checkpoint.
 
 CLAIM 31 Dec 2026, 18:56:48 AEDT · Federation University Australia (9cc8ef21) · English only · R651/R652 and EN2 18:39 handover, exact 21 gaps and new signed copies, before 20:00 rehearsal. Do not edit other fields or starts.
+
+HAND-ON 31 Dec 2026, 19:00:15 AEDT · Federation University Australia · English · 148/169, 21/21 gap reasons rechecked (native exact 10/7/3/1), v31 older build, C6 423/424 pending independent current-image tests; 92c56906/ae640ea7 (15/15 each) signed current stored copies, no new spend/activation or admission. Record a56ddbe88bbf98655cfd6bc6413cddffee15cd05; handover b63508681b231c538c68278d1839355d724cb4d9; notes verified 2/2. Federation 20:00 S1-UniAdmit owns rehearsal. Next Flinders English then Melbourne (R652).
