@@ -5891,3 +5891,5 @@ LESSON: Exact rule match is not signed policy proof; audit all active courses fo
 Finished: 01 Jan 2027, 02:57:52 AEDT
 
 STARTED 01 Jan 2027, 03:54:23 AEDT · restart · English-only: read current mandates and resume the last recorded university; check live reader, proof and coverage before any configuration or admission.
+
+CLAIM 01 Jan 2027, 03:55:37 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · retain current v69; R663/R665: year-dependent proof held, next reader image at Fri 13:00; prioritise exact unresolved 2027-ready cohorts without replay.
