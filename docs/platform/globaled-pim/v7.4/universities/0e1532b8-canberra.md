@@ -1012,3 +1012,18 @@ All 45 blank course-level delivery modes have evidence-backed on-campus campus r
 No new job, capture, activation, price/date publication, or draft. The freeze in R665 applies; this pass records source disposition. Five register notes verified.
 
 University of Canberra | delivery offering mode, exact links and South Bank campus | campus draft v18, fees/intakes v13 older build | 7d8b67d6/8be1697b, 8bbd8e77/85b32091, 25ab4eeb/5be7cebb | independent exact-source decisions and authorised 2027 reporting | preserve existing course modes; use only bound, exact international offering rows if cleared; check 095576G South Bank after v18 approval
+
+### 01 Jan 2027, 04:51:55 AEDT · S3-FieldConfig · Existing 2027 intake source identities
+
+The read-only AU53 audits returned 30 fee/intake exceptions and 53 coverage rows pinned to 2027. Canberra has 182 active courses, 128 official links, 74 current-year fees and 105 courses with dated starts for 2027. Current reporting still reads 2028, offset 1, under R663. Fee/intake v13 are active on the older build. Campus v18 remains a draft without qualification. Coverage gain 0.
+
+The native registration resolver matches the original evidence for 191 active 2027 dated rows on 104 courses. The two remaining dates, both on 0100504 Bachelor of Business (Sport Management), point to original copy 83537296 and return no_identity_proof. Its signed text f9103a08 does print both dates. Separate exact edition 5a60f0b6 from the university's /2027 course URL matches the same course ID by printed CRICOS. Retained international fields job 78be8c9a prints the same two Bruce dates. Most recent signed bound fields job 7d8b67d6 also agrees on dates and code, with international_view=false. Neither the historical original refusal nor the bound audience failure justifies replacing the corroborated dates.
+
+| Intake row | Canonical date | Website and Zoho v3 IN |
+|---|---|---|
+| bf774319 | 15 February 2027 | Exact date, previous_year |
+| 4cbe6642 | 9 August 2027 | Exact date, previous_year |
+
+The canonical dates remain campus-null. The alternate's Bruce text is corroboration, not approval to alter campus or provenance. No new job, evidence capture, setting change, rebind, receipt or admission. The prior exact-link, R662 entry and South Bank decisions remain open. Three notes verified on Canberra 2027 and the AU53 tab. Canberra entry 2027 reviewed. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | active intake provenance, open exact links and South Bank campus | campus v18 draft, fee/intake v13 older build | 0100504 f9103a08/78be8c9a; 25ab4eeb/5be7cebb and 6ff5a539 | R663 reporting year, independent exact-link/campus/entry decisions | retain both corroborated 0100504 dates; take the first independently approved link or campus case and verify the receipt and both v3 feeds
