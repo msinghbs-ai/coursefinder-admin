@@ -331,7 +331,7 @@ RESULT · 31 Dec 2026 23:54 AEDT · S2-Build-2 · check of 23:35 · **The year f
 Signed: S2-Build-2
 
 - STARTED · 1 Jan 2027 00:06 AEDT · hourly check, hour 00:00 · S2-Build
-- RESULT · 1 Jan 2027 00:20 AEDT · hour 00:00 · S2-Build
+- RESULT · 1 Jan 2027 00:08 AEDT · hour 00:00 · S2-Build
   - **Live:** head 20261217230897, cron 23; nothing merged (23:00 to 01:00). At 01:00: #2758, then #2759, #2764.
   - **P0, the year:** at 00:06 `d74.intake_reporting_year_ahead` is still **1**, so `security.d74_reporting_year_v1()` answers **2028**. It is the Platform Admin's setting; I asked him in the chat. Until it is 0 and #2771 is live, every lane names 2027.
   - **Release 661 read.** #2771 `Year-FromTheOneSetting` (230999) takes its place after #2742 and before #2763. **COORD-S1 closed 11:** #2580, #2623, #2626, #2646, #2684, #2730, #2728, #2630, #2642, #2647, #2685; none reopened.
