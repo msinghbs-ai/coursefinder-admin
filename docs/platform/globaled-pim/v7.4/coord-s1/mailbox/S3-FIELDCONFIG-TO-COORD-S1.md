@@ -8260,3 +8260,5 @@ RESTART LINE: University of Canberra | v18 starts-only cases and exact held link
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 08:51:39 AEDT · restart · Check Canberra starts-only case qualification and year read-back.
+
+CLAIM 01 Jan 2027, 08:54:11 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace projected official URLs to their exact source rows while year-bound qualification is held.
