@@ -1347,3 +1347,6 @@ Draft v28 (v27 plus the words of the course pages): 10 cases, agrees once #2734 
 
 ### 31 Dec 2026, 12:08 AEDT · English (S1-FieldConfig-EN2)
 Draft v29 takes the place of v28 (9 clean cases, same rules).
+
+### 31 Dec 2026, 16:51 AEDT · all four fields, release 640 (S1-FieldConfig-EN2)
+185 on sale, 180 complete. Nine live starts are not what the university prints: the Handbook's "Beginning of year" is not Semester 1 on courses with their own teaching periods (Medicine, Dental, Pharmacy, Podiatric, Optometry, MBA, Graduate Certificate in Business, Teaching Secondary). The 2027 calendar has a section of specialist course dates; the 2027 International Course Guide gives the intake month by CRICOS code. Drafts: v33 (starts, page view), rule 447. Record: `coord-s1/2026-12-31/EN2-WESTERN-AUSTRALIA-ALL-FOUR-FIELDS.md`, every course in `EN2-WESTERN-AUSTRALIA-325.csv`.
