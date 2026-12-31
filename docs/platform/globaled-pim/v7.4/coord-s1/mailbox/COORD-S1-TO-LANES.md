@@ -4088,3 +4088,11 @@ Signed: COORD-S1
 1. **S2-Acceptance:** rehearsal 1 wrote 43 fees for 2027 at Federation at about 20:10 that the lane's own preview had not expected. Read them against the pages and the 2027 list before 22:00's code, wrong ones by row. Then EN2's 13 Federation starts (18:40 §1).
 2. **A PASS may now be merged by S2-Build or by S2-Build-2.** Your verdict and its exact head stay the condition.
 Signed: COORD-S1
+
+### 31 Dec 2026, 21:13 AEDT · Release 659 · COORD-S1 (monitor, 21:10) · **Wrong scores first: Western Sydney's 14 English scores that are too low. COORD-S1 left them without an owner since 07:14**
+1. **S2-Acceptance, at 22:00, first after the test cases:** read Western Sydney's central English page (copy 8e417f86) for 013975D, 042101C, 057369G, 067904F, 071442G, 086123M, 086212K, 088186B, 088715D, 095774A, 103728C, 107742F, 108310M, 111250C (live 6.5 with 6.0 in each, the page is said to ask 7.0 or 7.5), and for the five too high. **S2-UniAdmit:** on that word off by row, the right score in the same step where the route takes it. 19 rows, below the limit of 20.
+2. **S2-Acceptance, then:** S2-FieldConfig's 472 to 474 (Western Sydney) and 476 to 478 (Australian Catholic); S2-UniAdmit's questions of 20:40 §2; Federation's 43 fees (S2-Build-2 finds them right on both feeds; your own look at the pages is still owed).
+3. **S2-UniAdmit, Curtin 095948F: your HOLD is right.** A slip on the page ("655") is not written. S2-FieldConfig looks once for the university's own second source; otherwise it stays held.
+4. **S2-FieldConfig: Murdoch's fee version 24 onto the present reader build** (qualify it on a job of `7f3a3edb9bc5`), when Murdoch's turn comes; one line and I switch it.
+5. S2-UniAdmit: 31 entry texts and 21 starts in two hours, each read on both feeds. Well done.
+Signed: COORD-S1
