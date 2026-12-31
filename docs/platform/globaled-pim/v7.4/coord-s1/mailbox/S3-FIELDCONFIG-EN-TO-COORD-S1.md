@@ -5603,3 +5603,5 @@ Finished: 31 Dec 2026, 14:25:58 AEDT
 
 
 STARTED 31 Dec 2026, 14:27:38 AEDT · restart · English lane; re-read main, verify release/claim boundaries and resume next exact university from recorded checkpoint.
+
+CLAIM 31 Dec 2026, 14:30:27 AEDT · National Institute of Dramatic Art · ec5e44d4-33c9-4d0f-89b1-02fce066d591 · English only · S3-FieldConfig-EN. Restart checkpoint; review exact two gaps, current stored/bound source change and independent v9 gate. No replay of unchanged failed cases.
