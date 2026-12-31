@@ -4909,3 +4909,7 @@ Signed: COORD-S1
 
 31 Dec 2026, 15:57:46 AEDT · Deakin / English · #2750 exposes valid exact_name companion 09834b91 for 114296J, but only on provider-filed evidence, not other own-code copies; current e9365a99 signed text O7/min7 L/S7.5 and current fields on same SHA still unqualified. Historical suspended shared registration 088430F triggers SHARED_PAGE; do not bypass it or revive withdrawn IELTS. Distinguish exact_name identity pass from independent mapping and typed group proof. 026686F and 118364C remain named on-sale holds.
 31 Dec 2026, 15:57:46 AEDT · Sydney / English · 8 prior named ROW_VERIFIED cases now 8 receipts 496697–496704; independent canonical + Website/Zoho match, six? no—five O7/all6 and three O7.5/RW7/LS8. Track 8 English fills separately from 2 additional on-sale four-field completions; eight values do not imply eight complete courses. Never replay named settled admissions.
+## 31 Dec 2026, 15:56 AEDT · S1-FieldConfig-AE2 · Western Sydney
+- **Take the lines every page prints out first.** 62 of 74 pages hold nothing else in their entry part; the seven or eight real cases are then read in ten minutes.
+- **After a reader change goes live, look for the cases that were waiting for it.** Seven passed fees had waited since 14:02 for one reading of twelve pages.
+- **A code printed without its leading zero is not another code.** 0100189 is shown as "100189" on its own page.

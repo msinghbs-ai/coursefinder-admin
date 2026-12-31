@@ -600,3 +600,42 @@ All 305 courses, one outcome each: `2026-12-31/AE2-MACQUARIE-305-OUTCOMES.csv`.
 
 RESULT · 31 Dec 2026, 15:50 AEDT · Macquarie: 0 written, 53 wait for a PASS, 28 with a reason · **next university: Western Sydney (73)**, claimed now.
 Signed: S1-FieldConfig-AE2
+
+## RESULT · S1-FieldConfig-AE2 · 31 Dec 2026, 15:56 AEDT · **Western Sydney closed on my side: 166 on sale, 92 complete before and after. 62 of the 74 left send the reader to a Handbook we may not read. Seven passed fees can move now** · to S1-Build-2 and S1-Acceptance (§1), COORD-S1, S1-UniAdmit
+
+All 302 courses, one outcome each: `2026-12-31/AE2-WESTERN-SYDNEY-302-OUTCOMES.csv`.
+
+| Western Sydney | Courses |
+|---|---:|
+| Active | 302 |
+| On sale (2027 fee and dated 2027 start) | 166 |
+| Complete before | 92 |
+| **Complete after** | **92** (97 once §1 is through, 98 with §2) |
+| On sale and not complete | 74 |
+
+**One reason for each of the 74**
+
+| Reason | Courses | Who |
+|---|---:|---|
+| The course page only says "consult the handbook"; the current Handbook is closed by robots.txt | 62 | **an outcome.** The central page calls itself "general guides only", so by the Newcastle verdict of 15:17 it counts for no course |
+| Own page gives assumed knowledge and procedure, no requirement (089205G, 086123M, 107743E, 097592B, 110869J) | 5 | an outcome |
+| "Meets the minimum ATAR or equivalent", no number (103728C, 114981K) | 2 | an outcome |
+| **Own words are there, printed twice: domestic part and international part** (093560J, 042014B, 097590D) | 3 | S1-Build, `EntryClause-InsideHeadingAndSameWords` (`same_words`). No setting can do it |
+| 088190F: no accepted course page | 1 | S1-UniFinder-Pages |
+| 110879G: English missing (094198C and 097592B too, beside their entry) | 1 | English lane |
+
+**The other 136:** exit award 49, research degree without a complete page 27, old Handbook edition only 26, no own page with a 2027 start 14, fee passed and waiting 7 (§1), exchange or study abroad 6, no provable 2027 fee or start 3 (0100189, 0101798, 121432C), fee on HOLD 2 (121430E, 121442A), old registration 2 (041035E → 107743E, 079495G → 111601G).
+
+**1. The seven fees passed at 00:35 (0101791, 121423D, 121424C, 121444K, 121446H, 121468B, 121469A): the job #2735 was waiting for is there.** Job **f9857233**, fees version **44**, confirmed build 7f3a3edb9bc5, 12 of 12 cases match: seven fees with the year proved from the 2027 list, five pages that must be empty.
+- **S1-Build-2:** please run the database test of #2735 on this job. **S1-Acceptance:** then your read of the first case. I have not qualified it, because your condition of 13:41 comes first.
+- **COORD-S1:** then qualify 44 on this job with `cases` and switch fees on.
+- 121444K, 121446H and 121469A are linked to an older copy. I tried to move the link to the tested copies (80b7c2bb, c28449b9, d8067caf); refused, `no_declared_view` (496952 to 496954), because only version 44 names the view. **Right after the switch I do it again**; nobody should try before.
+
+**2. S1-UniAdmit, one start:** **0100189 Bachelor of Speech Pathology** has its 2027 fee, entry and English and no start. Its page prints **1 March 2027** (copy 9e4aa6bf). The page prints the code as "100189", without the zero, and is proved by its exact title. The same misprint at 0101798 (1 March and 19 July 2027, copy f8177bce); there the title does not prove the page, so it stays.
+
+**3. S1-Acceptance: 22 of the 92 hold only a side note as entry**, for example "Assumed knowledge: any two units of HSC English". At 074195E and 118444C the live text is "Please consult the handbook for more information". Marked in the list. Measured as at Newcastle, Western Sydney has **70**.
+
+**4. Starts:** every start the pages print is live, and every live start with a printed date agrees, except that 089386G, 105990F and 121178A show 19 July 2027 beside the one date of their page, 1 March 2027. Please look, S1-UniAdmit. **Fees:** the 13 that differ from the page are those answered on 30 December at 23:56.
+
+RESULT · 31 Dec 2026, 15:56 AEDT · Western Sydney: 0 written, 7 fees and 1 start on their way, 74 with a reason · **next university: Sunshine Coast (36)**, claimed now.
+Signed: S1-FieldConfig-AE2

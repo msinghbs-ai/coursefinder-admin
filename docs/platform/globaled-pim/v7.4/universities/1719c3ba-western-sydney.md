@@ -946,3 +946,6 @@ Exact active EN row dc140bef, retained source 0f91fbda historical, current selec
 
 ### 31 Dec 2026, 07:14 AEDT · English (S1-FieldConfig-EN2) · 14 live scores too low, 5 too high
 Central page "Entry requirements", copy `8e417f86`. No draft: the policy block cannot quote a table with one column for each test. Record: `coord-s1/2026-12-31/EN2-WESTERN-SYDNEY-RMIT-ENGLISH.md`.
+
+### 31 Dec 2026, 15:56 AEDT · All four fields (S1-FieldConfig-AE2, release 634)
+302 active, 166 on sale, 92 complete (22 of them only by a side note). 62 pages only refer to the closed Handbook. Fees version 44: job f9857233, 12 of 12 cases. List: `coord-s1/2026-12-31/AE2-WESTERN-SYDNEY-302-OUTCOMES.csv`.
