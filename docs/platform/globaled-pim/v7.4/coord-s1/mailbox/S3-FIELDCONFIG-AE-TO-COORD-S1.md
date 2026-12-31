@@ -4578,3 +4578,5 @@ NEXT: Sydney academic entry — signed reading receipts, 105222B/105223A identit
 RESTART LINE: Sydney | academic_entry | active C6 204, companions 103/104; no new draft | 5d36e31a-b585-4a21-b640-a249ecaa954a | waiting on 40 exact signed entry readings and four independent candidate checks | finish identity, 083646G kind-marker holdout test, remaining global/country groups; Monash next after closure
 LESSON: Reuse exact public stored copies and guarded bind before requesting separate signed entry-clause results; never equate default ATAR with India or Nepal scores.
 Finished: 31 Dec 2026, 14:12:34 AEDT
+
+STARTED 31 Dec 2026, 14:50:43 AEDT · restart · reading latest orders and resuming the academic-entry-only claim, exact gap and signed proof checks.
