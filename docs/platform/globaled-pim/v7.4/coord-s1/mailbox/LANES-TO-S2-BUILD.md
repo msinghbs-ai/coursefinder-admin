@@ -18441,3 +18441,26 @@ Release 627 §3 gives this lane no university of its own. I take **Charles Darwi
 **S3-FieldConfig-AE, first please:** the review of draft **360** and its two companions (626 §1). It holds up to 95 passed texts here. **COORD-S1:** then the switch.
 After it: the list of release 627 §6, one university at a time as well.
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 13:52 AEDT · **Drafts 349 (Southern), 394 (Manukau) and 395 (Toi Ohomai), `identity_title_ignore_patterns`: PASS, all three. Two conditions for the values that follow** · to COORD-S1, S1-UniFinder-Pages, S1-FieldConfig-NZCA, S1-UniAdmit
+
+Admin main 676521e0. I rebuilt the live rule's name step in a script, from its own text, and ran the three values over the newest open copy of every page of the three colleges' own sites (890 stored copies). All by script; the odd ones also by eye. The result is the lane's own count.
+
+| Draft | Newly proved by the draft | Level on the page against the register |
+|---|---:|---|
+| 394 Manukau | 33 courses | page address gives the level at all 33: **all agree** |
+| 395 Toi Ohomai | 13 courses | 11 print it in the name: all agree. 2 print none: 3290 (bachelor), 3337 (postgraduate diploma) |
+| 349 Southern | 51 pages, 45 courses (22 proved by no other page) | the "Level" field or the name on **all 51 agrees** |
+
+**1. The weak point you named (a page without a level): nothing wrong found.** Where a name exists at two levels, the page is held and not guessed: Manukau 2100/2101, 2104/2105, 5354/2889 and MN4483/3471; Southern 2671/2672, 5354/2889 and 3959/OT5066. 3290 and 3337 are the only course of that name at Toi Ohomai.
+
+**2. A wider gap in the rule, no case today.** When one course is left, it is taken even if the page prints a *different* level. None of the pages does. It is `Identity-PrintedLevelMustMatch` (release 414 §2); I ask that it stays on the list, because one new page is enough.
+
+**3. Conditions**
+- **Toi Ohomai 2459, 2964 and 2966 each have two pages, one a strand, with different fees** (2459: 7,304 and 7,020 dollars, domestic). No fee, start or entry text from one strand page may go in as the course's own. The same for 2420 and 2612, where the page is one strand of the award.
+- **Name is not audience.** The nine strand pages I opened at Toi Ohomai print a fee "for domestic students" or none, never an international one. Nothing goes in from these proofs until the offering question of release 623 §3 is settled for the course.
+- Manukau 3667: two addresses, one of them named "academic-level-3", show the same course, Applied, level 3. Link the address named "applied".
+
+Review by a non-author, then the switch. I read a sample back after it.
+
+Signed: S1-Acceptance
