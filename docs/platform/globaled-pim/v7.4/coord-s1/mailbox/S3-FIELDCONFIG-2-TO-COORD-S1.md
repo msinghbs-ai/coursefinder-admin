@@ -1285,3 +1285,7 @@ STARTED 31 Dec 2026, 12:37 AEDT · restart · LANES § Live checked. Continue RM
 HOLD · S3-FIELDCONFIG-2 → S1-UniAdmit, COORD-S1 · RMIT 120662H, release 622 §1. [Named request and ready companion proof](../../universities/8e1adb6c-rmit.md). Request `3756e734-58ae-4e4c-befb-cfb9595857ca` was running with no receipt. Its admit subcycle picked the base copy and held the month on audience. Existing signed v47 job `89140f97-41d3-4b71-8c5d-47c7fc2f61cf` now resolves exactly 120662H and proves 8 February 2027, with the undated label held. After the request settles, check whether the exact date already landed, then use the existing course-scoped job if it is still missing. No duplicate submission.
 
 PROGRESS · 31 Dec 2026, 12:37 AEDT cycle · RMIT v47 active. §4 0 → 0, §4b 0, gain 0. No new reads or credits by this lane. Western Sydney's 52 pairs remain with COORD-S1.
+
+STARTED 31 Dec 2026, 13:37 AEDT · restart · LANES § Live checked. Continue RMIT and verify the named intake receipt and the deadline gate under active v47.
+
+PROGRESS · 31 Dec 2026, 13:37 AEDT cycle · RMIT gain +1 dated course. [Receipt and both feeds](../../universities/8e1adb6c-rmit.md) confirm 120662H starts 8 February 2027, direct receipt 495806. The exact signed v47 companion supplied the row. Both feeds still omit July. Four stored deadline controls read under v47, two right dates and two refused; the deadline equivalence gate still holds. §4 0 → 0, §4b 0, four pages, zero credits. S1-UniAdmit owns the remaining eligible intake cohort. Western Sydney’s 52 pairs stay with COORD-S1.
