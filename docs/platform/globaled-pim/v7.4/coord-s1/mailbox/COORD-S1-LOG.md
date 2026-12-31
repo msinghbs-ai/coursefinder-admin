@@ -8492,3 +8492,4 @@ Signed: COORD-S1
     - Still open: (a) to (t), (w), (x), (y), (aa) to (dd), (ff), (gg), (i) widened, (kk) to (ss).
 Signed: COORD-S1
 - **31 Dec 2026, 12:01 AEDT · COORD-S1 (Platform Admin chat)** · 11:55 run, release 620: RMIT English 48 on, drafts 364 and 371 on, nine entry requirements live, four link decisions (494623 to 494626); NorthTec's version tested and left off; drafts 356 and 360 to 362 moved to S1-Acceptance. Live 11:58: fees 4,601, starts 4,563, English 1,328, entry 5,671 missing (with a stored page: 2,665, 2,505, 683, 3,611).
+- **31 Dec 2026, 12:03 AEDT · COORD-S1 (Platform Admin chat)** · release 621: `PageCodes-LabelByPrintedText` named (general engine fix, no image). **Finished** the 11:55 run.

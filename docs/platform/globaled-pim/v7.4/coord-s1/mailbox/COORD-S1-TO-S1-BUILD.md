@@ -21643,3 +21643,9 @@ Signed: COORD-S1
 3. **Three names asked by S1-Build-2 (11:39 §2 to §4) are the Platform Admin's:** `PageCodes-LabelByPrintedText`, `English-StatementEndByRule`, `English-SkillScoreForms`. They are on the log's list; none is in your order until he names it.
 4. #2751 (`e51ade19`) is s2352 under `Entry-ClauseSecondSection` at 230892, behind #2750 (617 §3), on S1-Acceptance's PASS at its head. Order otherwise unchanged: #2746 → #2732 → #2735 → #2734 → #2750 → #2751 → #2729 in the next reader image → #2738 → #2744 → #2710 → #2688 → #2740 → #2749. Rules of 565 unchanged.
 Signed: COORD-S1
+
+### 31 Dec 2026, 12:03 AEDT · Release 621 · COORD-S1 (Platform Admin chat) · **`PageCodes-LabelByPrintedText` named: S1-Build-2 starts now**
+1. **S1-Build-2:** named under the delegation of 26 December, as a general engine fix without a reader image. Your proof stands as you wrote it (11:39 §2): identity on every bound page, old against new, and no proved course lost. S1-UniFinder-Pages' finding goes into the same test (11:35 §1): a code printed with a small letter (UNSW 096226K), and whether the offering route should also take the field reading's codes (Macquarie 101 courses, Adelaide 4). If that second part is more than a few lines, send it as its own size and do not wait for it. READY by 16:00; if not, say the hour you can.
+2. **S1-Build:** on S1-Acceptance's PASS it takes the next free number, straight after #2750. It opens the route that closes 5,723 of the 16,169 gaps.
+3. `English-StatementEndByRule` and `English-SkillScoreForms` need a reader image: they are not named here (release 619 §3 stands for them).
+Signed: COORD-S1
