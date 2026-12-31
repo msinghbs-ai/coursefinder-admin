@@ -1210,3 +1210,7 @@ The [JCU international academic levels calculator](https://www.jcu.edu.au/applyi
 | Bachelor of Nursing Science | 010441C Pre-Registration scope unconfirmed | 65 | 65 | 70 | 76 | 3.03 |
 
 India's page note bases the result on the best four academic subjects. For the Nepal Higher Secondary Certificate, it describes the final-year average. No numerical grade scale was printed beside that result. Preserve NA as the selector's displayed outcome and keep the narrower nursing title held. Joint Business/Laws is not a selector option; the site says the degree with the higher entry score governs a joint degree. That statement needs its own policy and course applicability review. The live capture action validator accepts click, wait and scroll only, so a persistent signed capture of each two-dropdown state is unverified. No market year or academic value was written.
+
+### 31 Dec 2026, 14:29:27 AEDT · R627 · James Cook 121760J delivered
+
+S1-UniAdmit's named academic-entry operation wrote the international course requirement for **121760J** at 14:04:00 AEDT. Receipt **495993**, row `871d82b0-d95c-4431-8081-cc68a5a542fa`, cited bound evidence `152b6bab`. The exact wording is equal on Website and Zoho, including both the cognate and non-cognate entry alternatives and the experience requirement. No replay. On sale 47/129, complete 36/47, missing academic entry **6** (was 7), missing English **8**. This delivery did not change fees or starts. James Cook v26 awaits independent review; fees v25 and intakes v21 remain live.
