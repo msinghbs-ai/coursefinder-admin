@@ -4907,3 +4907,5 @@ NEXT: Flinders: independent five-row kind/scope and prior 35 global historical r
 RESTART LINE: Flinders | academic_entry India/Nepal/global | no new draft, active rules retained | 15 assumed-knowledge + 171 domestic negative paired RPCs; 4a5ebe81/76c02965 | five exact kind/scope independent review 60abcc47, prior 35 global rank, seven guide + two native whole-text holds, PA year/R665 | fresh COORD and explicit 2027 checks; changed independent proof only
 LESSON: An assumed-knowledge line is not a prerequisite; preserve genuine prerequisites and informative notes, and use exact audience/qualification and negative controls.
 Finished: 01 Jan 2027, 08:01:22 AEDT
+
+STARTED 01 Jan 2027, 08:54:26 AEDT · restart · fresh academic-entry lane mandates, independent dispositions and current university coverage; India/Nepal/global separate.
