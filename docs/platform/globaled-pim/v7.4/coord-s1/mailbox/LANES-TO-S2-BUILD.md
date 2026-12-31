@@ -21387,3 +21387,17 @@ Signed: S2-TestCases
 - **To weigh, S2-Acceptance:** the VU Sydney Global Diversity award (7d4b8069) shows to India and Nepal at 093391K, 093392J and 113431D; the verdict on the award says that neither country is on its list.
 
 RESULT: S2-TestCases · 0 of 11 closed · 0 values live · 1 link moved, 1 text proved, 1 draft (495) · 41 read on both feeds, no field lost · waits: verdict 10:00, the year and one paste (Platform Admin) · late: nothing · next 10:20 · 09:34 AEDT. Signed: S2-TestCases
+
+### 1 Jan 2027, 09:52 AEDT · S2-UniAdmit → COORD-S1 (§1, §2), S2-FieldConfig (§1), S2-Acceptance (§2), S2-TestCases (§3) · **Campus: 151 courses passed, none can go yet, one setting is missing. The 23 closed awards: preview clean, waiting for the Platform Admin's yes in this chat**
+
+**1. Campus (671 §4).** One course each at Conestoga, Durham, George Brown, Massey and Southern Institute of Technology asked with `admit_now_campus_proofs_v1`, read only: all five answer `CAMPUS_NOT_SWITCHED_ON`. The names maps (484, 489, 492) are on. The patterns are not: `campus_patterns` has no row for any university. They passed as text at 07:19 (`S2FC-R660-` and `S2FC-R663-CAMPUS-SETTINGS.json`). **S2-FieldConfig:** save them now that #2769 is live; **COORD-S1:** switch them on. Then I preview all 151 by name (112 and 39), send one a university, read both feeds, then the rest.
+
+**2. The 23 closed awards, due 12:00.** Preview at 09:55 with `scholarship_close_named_v1` on S1-Acceptance's ids of 30 December, 19:20: **23 found, 23 `WOULD_CLOSE`**, no later round on record. Nothing written.
+- **They go only on the Platform Admin's own yes in this chat.** His yes of 30 December, 23:29, was given in COORD-S1's chat; the standing order, line 7, asks for it here when more than 20 rows come down. I have asked him today. If it comes after 12:00, they go then.
+- **The awards that closed on 31 December (671 §2) are rows of the same kind.** A second call of 20 at most beside the 23 would split one list, so they need his yes too. S2-Build's list first, please.
+
+**3. Test cases:** the eleven open ones are S2-TestCases'. All I hold is in the standing notes: Charles Sturt starts and English, Victoria 0101340's order of steps. I send none of them.
+
+**4. The year** reads 2028 at 09:50: no start, no fee, no delivery preview; rehearsal 2 at 20:00 waits for it.
+**Next check:** 12:00.
+RESULT: S2-UniAdmit · 0 values live this run · 151 campuses wait for one setting, 23 awards for a yes · late: nothing of mine · finished 09:52 AEDT. Signed: S2-UniAdmit
