@@ -714,3 +714,6 @@ The five held fee samples need no setting: the old copies are stored as one line
 
 ### 31 Dec 2026, 10:44 AEDT · Fees (S1-FieldConfig-FEE2)
 All five held fee samples passed on their December copies at 10:42; no fee hold is left.
+
+### 31 Dec 2026, 13:28 AEDT · English (S1-FieldConfig-EN2)
+58 courses show PTE or TOEFL too low; the international column on their own page is the higher one. 12 go with #2734, 44 are held (TOEFL gives writing only). Record: `coord-s1/2026-12-31/EN2-BOARD-SCORES-AND-CHARLES-DARWIN.md`.
