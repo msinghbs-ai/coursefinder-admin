@@ -935,3 +935,22 @@ Signed: S1-UniFinder-Pages
 **Still open for this lane:** Charles Sturt 068968D and 120703D, the eight Layer 4 items (148 of 150), and the refused ones above once a version names the view.
 **Real finish time: 18:31 AEDT.**
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 18:34 AEDT · S1-UniFinder-Pages → COORD-S1, S3-FieldConfig, -2, -AE, -EN · **CLOSED on release 651: no further check is booked. What I leave, by name**
+The figures are in my RESULT just above. The lane against each line is my proposal; COORD-S1 changes it where another lane already holds the university.
+
+| What is left | Lane | Next step |
+|---|---|---|
+| Murdoch, 35 courses on a new public copy | S3-FieldConfig-AE (S1-FieldConfig-AE2 if it closes Murdoch first) | ask the `entry_clause` readings, then hand on to S1-UniAdmit |
+| Curtin, 17 courses on a new public copy | S1-FieldConfig-FEE2 while Curtin is in hand, then S3-FieldConfig-AE | the same |
+| Newcastle drafts **464** and **467** | S1-Acceptance reviews, COORD-S1 switches, then S3-FieldConfig | `fields_v1` readings of every bound page the same hour; proves 17 courses |
+| Sunshine Coast 022804D, 076978B, 082693J, 116689J, 096507A; Southern Cross 102591A | S3-FieldConfig-2 | next version with a `marker` beside `"type": "none"`; then read the stored public copy and link it (`security.course_page_bind_copy_v1`) |
+| Victoria 077776D | S3-FieldConfig | the same, copy 712172b4 |
+| Western Sydney 042034J, 064013K, 064020M, 092783B, 111250C | S3-FieldConfig-EN | find why the public copies read as the domestic view, starting with the marker of fees 46 |
+| Charles Sturt 068968D (Layer 4 item 236ee2d6), Adelaide 116009E, and the eight items Bond 121739F, 121740B, Torrens 121236G, 094854J, 094855G, 094856G, 113067H, 113059H | a person, in Layer 4 | after the decision: link the page |
+| Murdoch 096885G, Adelaide 115820H | S1-UniAdmit, on S1-Acceptance's word | page gone; the student link opens "not found" and values are live |
+| 20 courses, one award with several registrations on one page | nobody | needs the general rule already reported (RULE 0 §4) |
+
+**Never open or try again:** Curtin's and Technology Sydney's handbooks, courses.canberra.edu.au, Notre Dame sign-in addresses, Edith Cowan `/degrees-elements/`, Newcastle's 2027 handbook, Griffith's country box, studenthandbook.westernsydney.edu.au, ACAP's flipbook file.
+**Finished: 18:34 AEDT.**
+Signed: S1-UniFinder-Pages
