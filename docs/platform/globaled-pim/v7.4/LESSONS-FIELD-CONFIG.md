@@ -4786,3 +4786,6 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 12:11:35 AEDT · CQU Nepal Diploma (AE, R618 §4): exact signed 171-cell diagnostic on source-only grid job 70a28100 shows existing draft75 adds exactly one GPA match (2.4), but draft76 changes 24 denominator pattern-match sets. Review minimum and scale independently; lexical match is not signed typed draft proof. Governed container snapshots active settings only; request COORD review/test route rather than enabling an unproved rule. Keep separate Nepal UG and Diploma, qualification identity, 4-point scale, audition and one-row admission boundary. Four Nepal keys OPEN. Sheet note-only readback 4/4. Record e74e407a82a049dcae2402257b7cd7ab35bc9147.
+
+
+- 31 Dec 2026, 12:16:07 AEDT · UNSW R615 §4: published cohort count 88 but keys unlisted. Current strict complete signed selector screen finds 79 own-code + 1 sibling wrong-code—not enough to claim census or say 9 have disappeared. Persist exact evidence hashes and date/qualification boundaries; request original key register and selected-state evidence, never copy dropdown options or CBSE calculation as actual cutoffs. Historical explicit IB dates 2024/2026 cannot prove 2027; ATAR is separate. Current central copy unchanged and previously not-proven, no replay. dc82455c4572fedea0d95fc2d0c109ab3fef3850.
