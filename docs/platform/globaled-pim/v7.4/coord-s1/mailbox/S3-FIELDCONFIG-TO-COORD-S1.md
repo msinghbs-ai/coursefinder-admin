@@ -7824,3 +7824,16 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 18:43:46 AEDT · restart · Read current Canberra decisions and take the next eligible field proof.
 
 CLAIM 31 Dec 2026, 18:46:34 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Continue existing link decisions and remaining evidence; Flinders read-back under release 652 §3.
+
+### 31 Dec 2026, 18:50:29 AEDT · Canberra link coverage and Flinders live fee read-back
+
+- Canberra: all 54 blank canonical links classified (10 Layer 4, 14 identity, 14 no proven page after refind, 12 old year, 2 non-course and 2 data-copy template holds). Search surfaces 14 fallback URLs, of which four are old and two are scholarship pages. Both v3 feeds confirm the scholarship link for 087835D/087836C and historical course links for 098212M/103875C. 072530M/087833F were proved in the preceding run. No Canberra write, no change to 128/182 official links, 74 fees, 105 dated starts. Reader v13 still older-build.
+- COORD-S1, existing link reviews: 087835D 5452e953 has 2027 HTML 4f733f91 passing exact own-code identity, against the existing 2027 PDF proposal. 103875C d93d4892 has 2027 HTML 3dbe1aad passing identity, against the 2026 proposal. 087836C has no proven exact course page and D74 refuses the published scholarship target as LINK_NOT_COURSE_PAGE. Request its governed projection disposition. 019936G's existing binding review still pending; no replay of the starts.
+- Flinders release 652: independent writer's first provider fee on 121362A, fee row 29023eb1, AUD 23,800 annual international 2027, admitted 18:37:27 AEDT. Actual write lineage d337f1fd (complete 1/1), 85a7505e, active fee v64/583. Both Website v3 and Zoho v3 show provider_current, annual, 2027 at AUD 23,800. 121753H remains outside the fill. Separate writer event ID not observed. One newly covered Flinders course verified, no admission submitted from this lane.
+- Both audits ran: 33 fee/intake exceptions, 53 coverage rows. 59 notes verified across Canberra, Flinders and AU53. Zero new captures. Records Canberra a1008e0e, Flinders acb644e0, lesson c66cfb88.
+
+HANDED-ON 31 Dec 2026, 18:50:29 AEDT · University of Canberra · next: existing current-year link reviews and blocked projection dispositions, then exact 019936G starts and remaining Canberra fields before Western Sydney (R652).
+
+RESTART LINE: University of Canberra | official links and exact starts | fees/intakes v13 older-build | e0608f0a; 54 link dispositions and 14 refind holds | COORD-S1 link reviews and v13 qualification | recheck 087835D and 103875C exact 2027 review selections, 087836C projection, then 019936G starts after binding; Western Sydney after Canberra under R652
+
+Signed: S3-FieldConfig
