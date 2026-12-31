@@ -452,3 +452,6 @@ See exact 14-row hand-off f034057252afd654c224b9d53a094bc2d5935e9b in LANES-TO-S
 
 ## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
 Draft v14 (v13 plus `rules.english`), ready: 44 of 44 cases, job `7391a042`; fills 095076E and 096888E (7.0, writing 6.5). 40 pages say "score (or equivalent) of N" and wait for the key of #2734, among them the 13 that are too low live. 103873E needs an international copy. Record: `coord-s1/2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`.
+
+### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
+Draft v16 (v15 plus three word forms): 67 cases, agrees once #2734 is live. 088699K, 097655C and 097656B need an international copy. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.

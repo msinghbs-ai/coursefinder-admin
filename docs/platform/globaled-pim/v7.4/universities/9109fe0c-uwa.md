@@ -1341,3 +1341,6 @@ Policy block v26: the two evidence lists for #2729. Record: `coord-s1/2026-12-31
 
 ### 31 Dec 2026, 07:09 AEDT · English (S1-FieldConfig-EN2) · draft v27
 Two word lists for the policy block of #2729 added; every score clears at `5b8fd497`. Draft only. Record: `coord-s1/2026-12-31/EN2-POLICY-WORDS-SIX-UNIVERSITIES.md`.
+
+### 31 Dec 2026, 12:02 AEDT · English (S1-FieldConfig-EN2)
+Draft v28 (v27 plus the words of the course pages): 10 cases, agrees once #2734 is live. The three teaching degrees also have PTE live. Record: `coord-s1/2026-12-31/EN2-WORDS-FOR-2734.md`.
