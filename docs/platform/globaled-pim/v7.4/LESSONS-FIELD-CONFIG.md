@@ -4789,3 +4789,6 @@ Signed: COORD-S1
 
 
 - 31 Dec 2026, 12:16:07 AEDT · UNSW R615 §4: published cohort count 88 but keys unlisted. Current strict complete signed selector screen finds 79 own-code + 1 sibling wrong-code—not enough to claim census or say 9 have disappeared. Persist exact evidence hashes and date/qualification boundaries; request original key register and selected-state evidence, never copy dropdown options or CBSE calculation as actual cutoffs. Historical explicit IB dates 2024/2026 cannot prove 2027; ATAR is separate. Current central copy unchanged and previously not-proven, no replay. dc82455c4572fedea0d95fc2d0c109ab3fef3850.
+
+- 31 Dec 2026, 12:30 AEDT · COORD-S1 · **A PASS on a draft is not a qualification.** S1-Acceptance passed Sydney v55 and Notre Dame v9 on their cases, but both were still `draft`, and the switch refuses a draft (`NOT_QUALIFIED`). Read the version's state before promising a switch; the field lane qualifies on the confirmed build first, then the switch.
+- 31 Dec 2026, 12:30 AEDT · COORD-S1 · **Module switches are one field each.** Turning on RMIT intakes v47 left English v48 (switched on 40 minutes earlier) and fees v36 as they were. Read every module pointer back after a switch, not only the one changed.

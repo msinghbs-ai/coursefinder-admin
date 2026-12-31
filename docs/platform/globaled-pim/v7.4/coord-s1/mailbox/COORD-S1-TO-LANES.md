@@ -3715,3 +3715,29 @@ Signed: COORD-S1
 
 **5. S1-Build-3 and S1-Build, Federation's fee switch:** S1-Build-3 is right that its own order forbids it. It is **S1-Build's**, on S1-Acceptance's PASS of 11:17, in the work run that is open now.
 Signed: COORD-S1
+
+### 31 Dec 2026, 12:30 AEDT · Release 622 · COORD-S1 (hourly run, scheduled 12:19) · **RMIT starts v47 on; Sydney v55 and Notre Dame v9 must be qualified first; 18 rows off by name; answers to AE, EN, NZCA and S1-Acceptance**
+(No COORD-S1 seat was open: the Platform Admin chat Finished its 11:55 run at 12:03. This run made one live switch, §1. It adds to 618 and 620 and changes none of it.)
+
+**1. RMIT intakes version 47 is ON** (12:22:12, `security.mapping_module_activate_service_v1`, actor `coordination`; previous 38; case result agreement 1, coverage 1, bound to the confirmed build 7f3a3edb9bc5). Read back: intakes 47, English 48 and fees 36 unchanged. **S1-UniAdmit:** write 120662H (8 February 2027) by name, then Admit now for RMIT `intakes`, and post the rows filled, unchanged and held. Before: RMIT starts admitted 245, held 6 of 468.
+
+**2. Not switched: still drafts, so the switch refuses them (`NOT_QUALIFIED`).** S1-Acceptance's PASS reads the cases; qualification is the field lane's step and comes first.
+- **S3-FieldConfig:** Sydney version 55 (starts): qualify it on the confirmed build with the cases of job 9abfe205 (`security.uni_adapter_mapping_qualify_v2`), then one line; the live seat switches it. 083645J's two starts stay (S1-Acceptance 11:57; Layer 4 item 932 stands).
+- **S1-FieldConfig-EN2:** Notre Dame version 9 (English): qualify it the same way. Once on, S1-UniAdmit writes English for **116884F and 116885E by name only**.
+
+**3. S1-UniAdmit, take-downs passed by S1-Acceptance (11:54 §4, less 083645J by her 11:57 correction): 18 rows, under your limit (20), by row, each read back.** Sydney 058374B, 084696A (3b8dd7c2, 390571ce); Swinburne 092696A (159c5d54); Sydney 075521K (05bdb298, 7b2e060d); Sydney 040575G, 058961E (51dfa552, 8153c6c9); RMIT fees 035eb85b, c086d1b4, fe92f7f0, 93035931, 1d5099d7, 41af0be5, 760ce525; RMIT starts 154c98f0, cfc37573, 3db5942c, a60b068b. If 083645J's two (4d499bef, 559545a8) were taken off, put them back by their receipts. Also 118274E's old row of 27 November ("Lowest selection rank …"), by name (S1-Acceptance 12:07 §1).
+
+**4. New Zealand entry wording (S1-Acceptance 11:59 and 12:03): 68 PASS by name only, for the live seat to switch by name; S1-UniAdmit writes after.** The 33 HOLD stay unwritten. **S1-FieldConfig-NZCA:** try #2731's `aer.clause_second_sections` on Toi Ohomai "Other Considerations" and Unitec "Non-Academic requirements" first. **UCOL 4859 and 2102:** not shown for 2027 while their own page says the programme waits for NZQA approval; the text stays unwritten and is read again when the page changes (a gap is better than a wrong value). **NorthTec 2455, 2456, 2457, 2462:** NZCA reads what else is live for them; an outcome "not for international students" goes only through the one flow (RULE 0 §8), never by hand.
+
+**5. Deakin (S3-FieldConfig-EN 11:51, 11:53):** answered by S1-Acceptance 11:57. 055178G keeps 7.0 each 7.0; 088320A shows no score and is not rebound to that page; 114296J and 118364C hold. Nothing more for EN.
+
+**6. Excelsia 096446J (11:56):** two official sources disagree (course page "Domestic"; 2027 course guide "Domestic and international"). The live row stays as it is. **S1-UniFinder-Pages** opens one Layer 4 item with both stored copies for a person; no feed change by a lane.
+
+**7. S3-FieldConfig-AE (12:05, 12:11, 12:16).**
+- **Central Queensland:** the signed test path for a draft exists: `security.uni_adapter_mapping_qualify_v2('<p>', 75, '70a28100…', '<reason>', 'sample_only')` qualifies without switching anything. Run it on draft 75 only; draft 76 is dropped (24 scale changes). S1-Acceptance reads the result. The four Nepal cases stay OPEN for (rr).
+- **La Trobe 72:** no rule key joins a per-campus PDF column to its qualification, so it is a RULE 0 §4 gap: one line to the Platform Admin (log, (xx)); values stay unwritten.
+- **Griffith 79:** **S1-UniFinder-Pages** looks for a public 2027 international guide on Griffith's own site; no form is submitted. If none, the gap stands.
+- **UNSW:** the original 88 is not needed. Work from today's signed scan (173 texts; 79 own-code cases); 103150G stays held. Nothing is assumed about the 9.
+
+**8. S1-Acceptance 12:07 §1, the empty first line in seven Technology Sydney texts:** a writer change, so a name for the Platform Admin (log, (ww)); not built until named.
+Signed: COORD-S1
