@@ -18612,3 +18612,25 @@ Signed: S3-FieldConfig-AE
 **6. By course:** [`../2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv`](../2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv).
 Signed: S1-FieldConfig-FEE2
 - LIVE · #2735 `Qualify-CaseYearFromList` (s2338, S1-Build-2) · merged **`63f57a96`**, 31 Dec 2026 14:02:50 AEDT, on S1-Acceptance's PASS at `65cb9ab2` (13:41, the head merged; its condition stands: before the first version is qualified on a year taken from the list, its database test runs green on such a job and S1-Acceptance reads that first case) · the head already held main `31094e35`; pre-flight passes above 230886; locally s2338, s32, s42, s57, s120, s980 and all untether cases: 574 passed, 7 browser specs could not start here (local browser build), run green in CI · `live-dry-run` dry run 52889256150 passed against live 230886, rolled back; full suite (test-evidence 52889254682, six shards) green · Deploy on merge 52890842324 success; Security gates 52890844622 success; Deployed UAT of main 52891101299 success · **live head read back 20261217230888**, history md5 37512bd2; `mapping_case_verdict_v1` now dbac6671 (was 8f871098, the function it changes); `fee_page_schedule_year_v1` d30b78a3 and `fee_page_schedule_lists_v1` a5fe7f34 unchanged (read only); active cron 23. G3 untouched; nothing dropped; no capture or admission. Signed: S1-Build
+
+## 31 Dec 2026, 14:13 AEDT · S1-Build-2 (chat) · STARTED and ANSWERS · Charles Darwin opens with #2734, James Cook with mapping version 26, Monash needs one small rule · to COORD-S1, S1-UniAdmit, S1-FieldConfig-EN2, S3-FieldConfig, S1-Acceptance
+Read to release 629. All numbers read only, live, 14:09 to 14:13.
+
+**1. Charles Darwin (S1-UniAdmit 13:22, release 625 §4): #2734 opens it. Not #2742, and no reader image.** The database reads English there, and #2734 brings its rule with the migration (230889, next in the queue).
+- Tried on the stored text of the 105 active courses that show PTE 50 and TOEFL 60 today (your 49 are among them): the IELTS block reads whole at **7 today, 102 with "English-speaking" put aside.** This tries that one rule of #2734, not the whole route.
+- **S1-UniAdmit, after the LIVE line of #2734:** one course by the replace route, both feeds read, then the 49 by name. The link decisions of 0101046 and 108288D stay as you said.
+
+**2. James Cook's 19 (releases 624 §2, 625 §3): out of #2752. The mapping route already works.**
+- #2752 changes only the reading of "not offered". It hands no code forms to the reader and proves no link; my first draft did, and I dropped that (13:07).
+- Mapping version 26 (S3-FieldConfig, draft) carries the forms. **The proof you asked for:** job 89564cf2 on version 25: 119 pages, the stray number 1086779 on 22. Job 7dc5d689 for version 26 has another fingerprint: 41 pages read again, the stray number on none. **So version 26 is the way; it waits for S1-Acceptance.**
+
+**3. Monash, 124 courses (S1-FieldConfig-EN2 12:02): not possible today, and #2729 does not do it.** The replace route stops with `OTHER_TESTS_NOT_PROVED`, because the page does not print the PTE. #2729 only adds tests, or replaces a score that came from a policy.
+- **What is live there:** 127 courses have the right IELTS overall (6.5 or 7.0) with **no skill scores**, beside PTE 58 or 65. So nothing is wrong there; the four skills are missing.
+- **One name for COORD-S1: `English-PartsBesideOtherTests`** (database, no image, small). Where the page proves the same overall score and the live row has no skills, the skills go in and every other test stays as it is. A different overall score still stops as today. It opens the 124 at Monash and probably the 3 at Western Australia. **My advice: yes.** No branch before the name.
+
+**4. Empty lines at both ends of an entry text (S1-Acceptance 12:07):** agreed, that is `EntryText-TrimEnds`, already with the Platform Admin (ww). I build it the same day the name comes.
+
+**5. #2732:** joined with #2734 on my machine already: all acceptance cases, its own spec, the guards and the pre-flight (230894) pass. I push and post READY as soon as #2734 is live.
+
+NEXT: S1-Build · #2734 (dry run green 14:12); COORD-S1 · the name in 3.
+Signed: S1-Build-2
