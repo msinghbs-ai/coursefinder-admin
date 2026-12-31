@@ -5111,3 +5111,5 @@ Signed: COORD-S1
 - 01 Jan 2027, 03:23:15 AEDT · Canberra official links · Verify the native identity outcome for the exact stored copy separately from the generic page check, including previously published exit links. Preserve the genuine master record and route the exact exit hold through independent review.
 
 - 01 Jan 2027, 03:52:54 AEDT · Canberra description · Compare hashes and exact heading boundaries across reader routes before recording a value as absent. For five own-course pages, signed page-text job 8be1697b contains the overview between About this course and Admission requirements, while description job dd31d34a returns no_section on the same bytes. Keep the field held for the configured description route.
+
+- **1 Jan 2027, S2-FieldConfig:** A course page can print the same label for other courses. Massey's pages repeat "Location" under "Related study options"; the first pattern read three courses' campuses from other degrees. Read the lines before the label on several pages, and test on courses that should answer nothing.
