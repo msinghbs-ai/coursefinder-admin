@@ -1027,3 +1027,15 @@ The native registration resolver matches the original evidence for 191 active 20
 The canonical dates remain campus-null. The alternate's Bruce text is corroboration, not approval to alter campus or provenance. No new job, evidence capture, setting change, rebind, receipt or admission. The prior exact-link, R662 entry and South Bank decisions remain open. Three notes verified on Canberra 2027 and the AU53 tab. Canberra entry 2027 reviewed. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | active intake provenance, open exact links and South Bank campus | campus v18 draft, fee/intake v13 older build | 0100504 f9103a08/78be8c9a; 25ab4eeb/5be7cebb and 6ff5a539 | R663 reporting year, independent exact-link/campus/entry decisions | retain both corroborated 0100504 dates; take the first independently approved link or campus case and verify the receipt and both v3 feeds
+
+### 01 Jan 2027, 05:25:12 AEDT · Exact fee evidence and independent wrong-row checkpoint
+
+Both required audits ran. 30 AU53 reader exceptions, 53 coverage rows pinned to 2027. Canberra 182 active, 128 links, 74 fees and 105 courses with dated starts. R663 reporting still selects 2028. Canberra v13 fee/intake older-build and campus draft v18 unqualified. Four named Layer 4 items including 783a5208 remain pending.
+
+On all 74 active 2027 international provider tuition rows, native course_identity_outcome_v2 resolves the canonical fee's stored evidence to the exact course. All 74 also have a signed candidate on that same retained evidence matching the admitted amount, 2027 target, international view, quote and annual period. No discrepancies. Website and Zoho v3 IN agree on sampled 0100504 (A$39,900), 059330F (A$26,550) and 089733E (A$20,272), all annual 2027.
+
+090071F fee row c06cd8e4 is still active. The native identity resolver on the legacy fee's own evidence 2179110f returns contradiction_other_active_code. Both v3 IN feeds still expose A$29,250 annual for 2026 as previous-year for the diploma. This corroborates the separate 21:52 independent review on the wrong-registration quote b3b7465d, without changing the distinct supported 2027 089733E fee. No new price can be inferred for 090071F. Preserve the sole exact withdrawal target in the existing review. No fee or date write, switch, capture or new reader job.
+
+Three Google Sheet notes verified. No additional consumer claims beyond the exact sampled controls.
+
+University of Canberra | fee provenance, R663 year and South Bank campus | campus v18 draft, fee/intake v13 older build | 2179110f/b3b7465d, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting and independent wrong-fee/link/campus/entry decisions | preserve verified 2027 fees, follow the exact disposition for 090071F and preview 095576G South Bank on approval
