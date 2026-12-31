@@ -8155,3 +8155,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 05:23:59 AEDT · restart · verify the 2027 audit and independent Canberra dispositions
 
 CLAIM 01 Jan 2027, 05:24:29 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 01 Jan 2027, 05:25:43 AEDT · Canberra exact fee provenance
+
+- Both audits ran: 30 reader exceptions, 53 coverage rows pinned to 2027. Canberra 128 links, 74 fees and 105 dated-start courses. Reporting remains 2028, fee/intake v13 older build, campus v18 and exact independent reviews pending.
+- Existing 090071F review supplemental: native resolver on actual fee evidence 2179110f holds contradiction_other_active_code. 2026 A$29,250 row c06cd8e4 still visible on both v3 IN feeds. All 74 live 2027 fees independently match course and amount/year/annual proof on their own original copy. Keep 089733E's distinct evidenced 2027 amount. Record 73615e10, lesson 4b1f71b5, three verified notes. No admission, switch or capture.
+
+HANDED-ON 01 Jan 2027, 05:25:43 AEDT · University of Canberra · next: verify the authorised reporting year and the pending exact independent decisions before any governed change.
+
+RESTART LINE: University of Canberra | fee provenance, R663 year and South Bank campus | campus v18 draft, fee/intake v13 older build | 2179110f/b3b7465d, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting and independent wrong-fee/link/campus/entry decisions | preserve verified 2027 fees, follow the exact disposition for 090071F and preview 095576G South Bank on approval
+
+Signed: S3-FieldConfig
