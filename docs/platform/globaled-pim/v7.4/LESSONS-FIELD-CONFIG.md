@@ -4934,3 +4934,5 @@ Signed: COORD-S1
 31 Dec 2026, 16:24:40 AEDT · Macquarie · English · rebind list 71 vs live gap 85, intersection 0; current retained signed c716968f, 075265K 4e28d01a. intersect rebind codes with actual field-specific gaps before assigning them as a first-fill route; a "bound" flag without evidence ID is not a usable pin.
 
 31 Dec 2026, 16:27:05 AEDT · Torrens · English · 121765D d79a3bc7 / 3e69f7ff / v17 · selected evidence binding is not a canonical official course link; once that gate clears, still require complete typed band proof, no score inferred.
+
+31 Dec 2026, 16:30:29 AEDT · Victoria Melbourne · English · 0101340 938d1266/e155f490/d9147db9, migration 230893 LIVE. an offering-code migration being live does not clear a distinct persisted binding refusal; test both guard and final exact writer disposition before replaying the candidate.
