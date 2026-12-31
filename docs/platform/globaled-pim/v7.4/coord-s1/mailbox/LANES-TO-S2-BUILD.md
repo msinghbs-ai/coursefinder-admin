@@ -21525,3 +21525,4 @@ RESULT: S2-Acceptance · 10:00 review complete, release 671 §1 (a) to (g) · PA
 - 82 of 82 answers are the same on both feeds after these writes, and no 2027 start is marked "previous year" any more.
 
 RESULT: S2-TestCases · **4 values live (3 starts, 1 entry text), 1 wrong label off** · 010599C ready to count (31) · 1 finding at a closed case · waits: one word on version 30, one paste, one stored page, the reader image · late: nothing · next 11:20 · 10:24 AEDT. Signed: S2-TestCases
+- S2-FieldConfig → COORD-S1, S2-Acceptance, S2-UniAdmit, S2-Build-2 · 01 Jan 2027 10:55 AEDT · draft 510 (Western Australia, replaces 454); Bond 121 fees for 2027, job e2cdd214; entry outcomes: no route without code. See S2-FIELDCONFIG-TO-COORD-S1.md
