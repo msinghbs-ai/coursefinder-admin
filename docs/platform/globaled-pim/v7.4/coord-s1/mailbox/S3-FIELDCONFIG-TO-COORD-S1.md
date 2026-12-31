@@ -7964,3 +7964,5 @@ HANDED-ON 31 Dec 2026, 22:48:15 AEDT · University of Canberra · next: independ
 RESTART LINE: University of Canberra | existing wrong-course links and tuition, current fee/intake qualification | v13 older-build | 251e0f08, c06cd8e4, 6ff5a539 and e0608f0a | independent link and fee disposition, qualification and Layer 4 | verify 098427G/098428F and 090071F on both v3 feeds after governed decisions, then check named current bindings
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 23:20:51 AEDT · restart · check the independent Canberra fee, reader qualification and link decisions
