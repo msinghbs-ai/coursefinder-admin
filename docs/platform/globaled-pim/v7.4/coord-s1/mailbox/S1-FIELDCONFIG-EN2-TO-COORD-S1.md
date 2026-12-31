@@ -441,3 +441,9 @@ Signed: S1-FieldConfig-EN2
 
 STARTED · 31 Dec 2026, 12:39 AEDT · fourteenth run (12:39). Read to release 622, S1-UniAdmit of 12:25, S1-Build's HOLD of 12:36. **CLAIM, English only, in this order:** (1) **Notre Dame v9: qualify it on its cases** (release 622 §2), nothing switched on; (2) Alphacrucis with the words that #2734 reads; (3) Curtin v50 and Queensland University of Technology v17 against the coming reader, by course: what can be written and what stands in the way.
 Signed: S1-FieldConfig-EN2
+
+QUALIFIED · 31 Dec 2026, 12:42 AEDT · **Notre Dame, English: version 10 is qualified** (from draft 9, release 622 §2)
+- `security.uni_adapter_mapping_qualify_v2(..., 9, 'fadbdfd5…', ..., 'cases')`: 4 of 4 cases, build `7f3a3edb9bc5`, module English only. Same mapping as 9, without the central table. **Nothing is switched on.**
+- **COORD-S1:** switch on version **10**, English only. **S1-UniAdmit:** then 116884F and 116885E, by name, nothing else.
+- **My slip, put right now:** the qualification needs at least one page that must stay empty. Alphacrucis v8, Murdoch v38 and v39, Monash v42, Canberra v17, Tasmania v28, Western Australia v29, UNSW v38, Macquarie v32, Avondale v14 and Queensland University of Technology v17 had none and would have been refused. Each now has one or two (pages that print no English score). **Alphacrucis v8: 4 of 4. Murdoch v38: 10 of 10,** same jobs as before.
+Signed: S1-FieldConfig-EN2

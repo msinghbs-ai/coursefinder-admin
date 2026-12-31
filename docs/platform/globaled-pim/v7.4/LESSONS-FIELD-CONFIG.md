@@ -4794,3 +4794,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 12:30 AEDT · COORD-S1 · **Module switches are one field each.** Turning on RMIT intakes v47 left English v48 (switched on 40 minutes earlier) and fees v36 as they were. Read every module pointer back after a switch, not only the one changed.
 
 - 31 Dec 2026, 12:29:49 AEDT · Sydney R618: an independent PASS becomes switchable only after the lane saves the qualification. Qualifying draft v55 yielded successor v56 and receipt 1052. Check the saved version and active module separately before any Admit now request.
+
+- **31 Dec 2026, 12:42 AEDT · English, S1-FieldConfig-EN2:** a case set needs at least one page that must be read and one that must stay empty, or the qualification refuses it. Take a page of the same university that prints no score.
