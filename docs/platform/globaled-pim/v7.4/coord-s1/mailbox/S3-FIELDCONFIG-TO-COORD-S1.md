@@ -7804,3 +7804,7 @@ HANDED-ON 31 Dec 2026, 17:58:17 AEDT · University of Canberra · next: 019936G'
 RESTART LINE: University of Canberra | official links and dated starts | fees/intakes v13 older-build, English v15 active | e0608f0a + native binding refusal; b291f38a carry-forward | eight independent Layer 4 link decisions, v13 qualification | take 019936G first after Layer 4, recheck exact bound copy and both v3 feeds, then continue Canberra before Federation
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 18:24:23 AEDT · restart · verify latest qualification and resume the named field cases
+
+CLAIM 31 Dec 2026, 18:26:15 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · resume 17:58 links and starts; check remaining official-link gaps while Layer 4 decides the named eight

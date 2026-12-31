@@ -519,3 +519,6 @@ Draft v38 ready today: own page only, no central table, 8 of 8, job `29a94901`; 
 
 ### 31 Dec 2026, 13:28 AEDT · English (S1-FieldConfig-EN2)
 Draft v40 takes the place of v37, v38 and v39. The score on the pages of 118305C and 118307A is the chiropractic board's, for after graduation: never the entry score. Record: `coord-s1/2026-12-31/EN2-BOARD-SCORES-AND-CHARLES-DARWIN.md`.
+
+### 31 Dec 2026, 18:27 AEDT · all four fields (S1-FieldConfig-AE2)
+189 active, 130 on sale, 93 complete. Outcomes: `coord-s1/2026-12-31/AE2-MURDOCH-267-OUTCOMES.csv`. Public copies in the international view: `…/AE2-MURDOCH-34-INTERNATIONAL-COPIES.csv`. Entry drafts 462 (star as a bullet, 108655H) and 463 (own sentence after the country box, 16 courses). Bachelors with only "ATAR: 70" in the header: 18, question with S1-Acceptance. 103900G needs one fee (20,940). Country marks stand in Murdoch's own table by country and rank (3cf4ce73 India, b367a1ef Nepal).
