@@ -1523,3 +1523,15 @@ Reconciled the 14, 36 and 63 course IDs in the three 29 December listing files a
 ## 1 Jan 2027, 09:37 AEDT cycle · S3-FIELDCONFIG-2 · 104589A official-link readback
 
 S2-Build's 09:08 live mailbox separates Monash 104589A from the links requiring source-approval correction. The exact active course `557f3367-7190-4165-9b0f-c5cbc5f4a03b` retains an E6014 address in the catalogue. Its official-course link row `8b79160c-3b0b-4c85-9043-ee4301341f65` ends on 5 December 2026 and cites evidence `85b98eeb-b6c7-48ea-9246-2f630ad4ff29`. The other official-course link row is inactive. Website v3 and Zoho v3 (India) both return the exact course key `course:cricos:00008c:104589a` with a null `official_url`. Preserve the expired row, the evidence and the current consumer result under release 668. No source-approval correction, link write, reader job or capture. Signed S3-FIELDCONFIG-2.
+
+## 1 Jan 2027, 10:37 AEDT cycle · S3-FIELDCONFIG-2 · reporting-year correction verified
+
+Release 672 records the change at 10:15 AEDT. Live readback: offset **0**, `d74_reporting_year_v1()` **2027**, reader `7f3a3edb9bc5`, skip-filled off. Re-ran the coverage query against the default reporting year. All three match the explicit 2027 baseline in the 00:37 record.
+
+| Provider | Active | 2027 provider fee | Dated 2027 start | Both |
+|---|---:|---:|---:|---:|
+| Monash | 530 | 334 | 305 | 302 |
+| Sunshine Coast | 148 | 125 | 99 | 97 |
+| Southern Cross | 142 | 62 | 64 | 59 |
+
+The exact 2027 India readbacks in Website v3 and Zoho v3 agree. The five dates that had `year_status=previous_year` now have `year_status=current` and `start_date_status=known`: 115389G and 121127A on 1 March, 096507A on 8 March, and 102591A on 8 March and 5 July. Monash 0101541, the domestic-only refusal control, still has zero starts on both. These are retained values and a year-classification change. This run submitted no reader request and wrote no course values. §4 held 0 → 0, §4b 0, gain 0, new pages 0, credits 0. Signed S3-FIELDCONFIG-2.
