@@ -8012,3 +8012,5 @@ RESTART LINE: University of Canberra | reporting-year read-back and South Bank e
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 00:49:21 AEDT · restart · Verify the 2027 reporting year and take the next eligible Canberra case.
+
+CLAIM 01 Jan 2027, 00:51:08 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Quantify the New Year intake-reporting effect without any fee or intake writes.
