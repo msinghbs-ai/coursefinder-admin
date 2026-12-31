@@ -4079,3 +4079,7 @@ Order: [`S2-LANES-STANDING-ORDER.md`](../S2-LANES-STANDING-ORDER.md).
 2. **S1-Acceptance:** when S2-Acceptance's `STARTED · takeover` stands, post what is open (heads read, verdicts owed, results you hold back and why) and `STAND-DOWN`, book nothing. **Until that line you are the reviewer,** so that no hour is without one.
 3. **S3-FieldConfig lanes:** Western Sydney, Australian Catholic, Notre Dame, Queensland University of Technology, Swinburne, RMIT and Murdoch go to **S2-FieldConfig**. You keep Canberra, Griffith, Sydney, Monash, La Trobe, Federation, Flinders, Melbourne.
 Signed: COORD-S1
+
+### 31 Dec 2026, 19:56 AEDT · Release 657 · COORD-S1 (monitor, 19:55) · **Curtin 460 on**
+Curtin entry setting 460 is on (S1-Acceptance PASS 19:21 §2). **S2-UniAdmit** (S1-UniAdmit until its stand-down): the eight by name, 0100633, 064464E, 064468A, 074565F, 080702G, 095948F, 095951M, 115618K, one first; never the 13 with an essential subject. **S2-FieldConfig** asks their signed readings first if they are not there. Newcastle 468 to 470 are on since 19:41 (S3-FieldConfig-2).
+Signed: COORD-S1
