@@ -5624,3 +5624,5 @@ CLAIM 31 Dec 2026, 14:32:57 AEDT · University of Wollongong · 62e61a02-9fcb-4c
 Signed: S3-FieldConfig-EN
 
 CLOSED WITH RECORDED BLOCKERS · 31 Dec 2026, 14:34:30 AEDT · Wollongong English · current v34, six newly ROW_VERIFIED first-fill candidates sent to S1-Acceptance/UniAdmit, 8 held (7 identity,1 no numeric); 14 actual gaps pending receipts, gain 0 by EN. Record 2471cedb, lesson fc685036, sheet E12:J12/L12 and AU53 H51 verification {"target":8,"metadata":8,"neighbours":28,"errors":[]}. Reopen on receipt only; release claim. Next QUT #2734 native score proof delta, no duplicate EN2 draft.
+
+CLAIM 31 Dec 2026, 14:34:43 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English only · S3-FieldConfig-EN. Reopen changed #2734 DB proof; v18 EN2 owner; no duplicate draft, no self qualification.
