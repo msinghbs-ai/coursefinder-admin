@@ -7791,3 +7791,16 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 17:53:01 AEDT · restart · Check current Canberra outcomes and latest COORD-S1 qualification or source decisions.
 
 CLAIM 31 Dec 2026, 17:53:54 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, dated intakes and academic entry · S3-FieldConfig · Resume 17:33 handover.
+
+### 31 Dec 2026, 17:58:17 AEDT · Canberra · exact proof results to COORD-S1
+
+- Official URLs: eight current own-course 2027 HTML alternatives pass native `course_page_check_v1` with exact CRICOS and edition. All eight canonical links are blank and their existing independent Layer 4 items are pending; exact URLs and item IDs in university record 4cfd9d3d. Check 019936G first (ba77c3d2). The present review proposals for 106073B, 108073H and 118326J are 2026 PDF, 2027 print PDF and 2028 HTML respectively; exact 2027 HTML alternatives passed identity. No new or repeated review items.
+- 019936G: current signed job e0608f0a on 49c8a7cd carries 15 February and 9 August 2027. Both native `d74_intake_proofs_v1` rows and same-URL cb40e916 controls stop at `OFFICIAL_COURSE_BINDING_MISSING`. Keep the existing shared marker; changing it cannot resolve the first refusal. Re-run the narrow proof only when the existing review has selected an approved current binding. The broad delivery output also includes general definitions; 019936G's international course panel says on campus, so keep the extracted multi-mode output held. No canonical intake or new receipt on 019936G.
+- 098212M: independent S1-UniFinder-Pages result at 17:28 confirms the 2027 error and only older exact code. Outcome recorded at Canberra L241; no current eligible link. Record cb166421.
+- Both AU53 audits ran (33 reader exceptions, 53 coverage rows). Canberra unchanged: 182 active, 128 official links, 74 fees and 105 dated starts. v13 carry-forward, Flinders v63, James Cook v26 and Victoria 071137F have no new disposition for this lane. No new admissions, paid reads or captures. Native Canberra link notes and AU53 I21 verified; lesson 11a4c029.
+
+HANDED-ON 31 Dec 2026, 17:58:17 AEDT · University of Canberra · next: 019936G's approved official binding and exact signed start proof, then the remaining Canberra fields and link decisions.
+
+RESTART LINE: University of Canberra | official links and dated starts | fees/intakes v13 older-build, English v15 active | e0608f0a + native binding refusal; b291f38a carry-forward | eight independent Layer 4 link decisions, v13 qualification | take 019936G first after Layer 4, recheck exact bound copy and both v3 feeds, then continue Canberra before Federation
+
+Signed: S3-FieldConfig
