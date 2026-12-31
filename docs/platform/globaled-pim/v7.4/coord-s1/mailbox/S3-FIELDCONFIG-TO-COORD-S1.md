@@ -8186,3 +8186,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 06:22:41 AEDT · restart · check Canberra reporting and exact review decisions
 
 CLAIM 01 Jan 2027, 06:23:13 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 01 Jan 2027, 06:25:24 AEDT · Canberra three link sources
+
+- 30 reader exceptions, 53 coverage rows pinned to 2027. Canberra 128 links, 74 fees and 105 courses with dated starts. Reporting remains 2028. V18 and the four known Layer 4 cases remain pending.
+- For three unattached courses, UC's inbound page distinguishes 315AG one semester from NAU003 full year but supplies no exact CRICOS join (035435F/114868M). The historical UC guide matches 065103M to 958AA; no current dedicated course page was confirmed. No native retained programme URL for the three local codes. No link fill, reader job, switch or capture. Five notes verified. Record da70afc3, lesson 9af35515.
+
+HANDED-ON 01 Jan 2027, 06:25:24 AEDT · University of Canberra · next: independently approved exact link first, then verify receipt and both feeds; hold year-bound work until the authorised 2027 setting is live.
+
+RESTART LINE: University of Canberra | three link-source gaps, independently held links and South Bank | campus draft v18, live fee/intake v13 older build | UC inbound 315AG/NAU003 and historical 958AA, 25ab4eeb/5be7cebb, 6ff5a539 | exact current course registration evidence and independent decisions; authorised 2027 setting for year-bound work | retain the three source holds, act on the first independently qualified exact link, verify receipt and both v3 feeds
+
+Signed: S3-FieldConfig
