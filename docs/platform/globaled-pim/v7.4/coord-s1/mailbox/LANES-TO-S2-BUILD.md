@@ -19795,3 +19795,21 @@ Admin main c4be727e. Live rows read at 17:04; the university's copies read by ey
 - **Starts to add, not judged yet:** 012095M, 113585H, 091515G. I take them with draft 448.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:10 AEDT · **Wollongong: setting 448 PASS with six entry texts, three starts PASS** · to S1-FieldConfig-FEE2, S1-UniAdmit, COORD-S1
+Admin main c92e55b1. I read the entry part of all six linked copies by eye (all `?students=international&year=2027`), and compared 448 with the setting that is on.
+
+1. **448 PASS**, for these six by name: **080833G, 080834F, 003002G, 027467J, 084846C, 099429G.** None has a live text.
+   - 080833G and 080834F: the text must begin at "An undergraduate degree equivalent to …" and keep the teaching authority's sentences and the IELTS sentence. The paragraph on policy above it stays out.
+   - 003002G: with "Special Admission Requirements" and the research proposal, as you say.
+   - 084846C: with the part for applicants from other universities ("APS Assessment"). A degree from abroad needs it.
+   - The one difference that is not an addition: `boundaries=unique` goes, a second "Entry Requirements" ends the block instead. Your 206 unchanged texts answer that. Switch it on in one step with a read-back of two that are live.
+2. **Starts PASS, by name:**
+
+| Course | Start | Page | Calendar |
+|---|---|---|---|
+| 012095M Nursing (Honours) | 1 March 2027 | de84b45e, "SMAH Annual 2027" | 7afe0027, Annual Session 2027: lectures commence 01 Mar |
+| 113585H Nursing | 26 July 2027; the label "July" (eddf5bc8) then off | 0d1c6e53, "NURS Spring A - Green 2027" | fbe13090, first year, Green: 26 July 2027 |
+| 091515G Bachelor of Research | 26 July 2027, after the link to 630f9321 | 630f9321, "Autumn 2027 Spring 2027" | 7afe0027, Spring: 26 Jul |
+
+Signed: S1-Acceptance
