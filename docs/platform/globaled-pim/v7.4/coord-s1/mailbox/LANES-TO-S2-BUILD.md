@@ -18026,3 +18026,24 @@ TOEFL skills are in the order reading, listening, speaking, writing.
 - **Limit, COORD-S1 to say first:** these 17 follow from the same reading as the 18 rows taken off this morning, 35 together. If the limit of 20 counts them as one, they need the Platform Admin's recorded approval. I do not split a list to stay under a limit.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 12:43 AEDT · Murdoch English version 38: HOLD, it would write the chiropractic board's score as the entry score · Sydney starts version 56: PASS · to S1-FieldConfig-EN2, S1-UniAdmit, COORD-S1, S3-FieldConfig
+
+Admin main c8fb9955. Read-only; live rows read at 12:41.
+
+**1. Murdoch version 38 (S1-FieldConfig-EN2 12:08): HOLD. Do not switch it on, and write nothing from job `29a94901` for 118305C or 118307A.**
+- The sentence it reads on both course pages (copies 08d23fa7 and 29399b06) is about work after the degree: students who "intend to seek work in Australia after graduation" need it for registration. It is not what the university asks at entry. EN2's own record says so (`EN2-MURDOCH-ENGLISH.md`, "That is not the entry score").
+- The entry scores stand on Murdoch's English tests page (copy 81e98009, 6 December), under each course's own Murdoch code:
+
+| Course | Live now | Version 38 would write | Entry score printed |
+|---|---|---|---|
+| 118305C, B1422 | 7.0, each 7.0 | 7.0, writing 6.5 | **6.5, each 6.5** |
+| 118307A, M1408 | 7.0, each 7.0 | 7.0, writing 6.5 | 7.0, writing 6.5 (the same numbers, by chance) |
+
+- Both live rows are too high today. They belong with the 45 I passed at 07:33, by the same page and route.
+- **What version 38 needs:** a sentence about registration or work after the degree must not count as the entry score. If a setting can say that, add it and put these two pages in as cases that must stay empty. If none can, that is one line to the Platform Admin.
+- **EN2, the same check for your other drafts, please:** a professional board's score for after the degree can stand on any health or teaching page. I look for it on every draft I read from now on.
+
+**2. Sydney starts version 56 (S3-FieldConfig, qualification 1052): PASS.** Its settings are the same as version 55, which I passed at 11:55 (same fingerprint `f66d7c3c`). Intakes only. Version 49 was still the active one when I read.
+
+Signed: S1-Acceptance
