@@ -5149,3 +5149,6 @@ Signed: COORD-S1
 - 01 Jan 2027, 07:31:30 AEDT · Canberra acceptance · Record a settings PASS separately from activation and admission. The reporting year, exact campus receipt and named hold-outs must clear independently.
 
 - 01 Jan 2027, 07:52:30 AEDT · Canberra intake qualification · Check that positives and must-be-empty controls are in one finished, draft-bound job before registering a cases qualification. The v18 retained jobs divide seven positive pages (19 dated campus rows) and two empty controls. Both jobs match the draft digest and intended build. They cannot form one qualification as they stand.
+
+- **1 Jan 2027, S2-FieldConfig:** `page_text_v1` lists only links to the page's own host. A link to a document on another host never appears, whatever is captured; look in the stored file.
+- **1 Jan 2027, S2-FieldConfig:** `uni_adapter_mapping_qualify_v2` can pass one module while the one you test fails, and then still saves a "qualified" copy. Read which year it will use and which modules it can pass before running it.
