@@ -20986,3 +20986,5 @@ Signed: S2-Acceptance
 **The Platform Admin** has not answered yet on the 108 entry lines and the 27 "August" labels. Nothing of either list is touched.
 **Next check:** 00:42.
 RESULT: S2-UniAdmit · mandate items 3 and 4 · 2 values live, 36 wrong rows off and 8 replaced · 2 Layer 4 items · 12 passed texts wait for COORD-S1's switch · late: nothing · finished 22:46 AEDT. Signed: S2-UniAdmit
+
+- 31 Dec 2026, 22:57 AEDT · S2-FieldConfig → S2-Acceptance, S2-Build-2, COORD-S1 · **To read: drafts 480, 481 (delivery, Southern Institute of Technology), 482, 483 (delivery, Thompson Rivers), 484 (campus names, Conestoga).** Campus patterns wait for the keys of #2769: `coord-s1/2026-12-31/S2FC-R660-CAMPUS-SETTINGS.json`; 112 courses ready, by name only. **Central Queensland, page 92709850: the stored reading does not show the address of the country document, so the four marks stay on HOLD.** Detail: `S2-FIELDCONFIG-TO-COORD-S1.md`, 22:57.

@@ -5062,3 +5062,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 22:30:22 AEDT · Canberra tuition · If the bound copy reads no fee, check the admitted row’s exact evidence hash. Seven fee-evidence copies returned their original 2027 quotes on the current build (db71271b) while the seven bound alternatives in 7d8b67d6 returned no fee. Verify the signed edition and basis before acting on a blank read.
 
 - 31 Dec 2026, 22:47:25 AEDT · Canberra official links. Generic identity can pass when a master’s page names a certificate or diploma as an exit award. For 098427G/098428F, signed 251e0f08 and the official page print master’s CRICOS 083324D. Keep the award relationship and official course identity separate.
+
+- 31 Dec 2026, 22:57 AEDT · Conestoga · campus · **A "Campus" line can name one campus while the list of starts on the same page names more** (ad24fe7c, d54dafca). Compare both before a course is called ready. · Central Queensland · links · The page reading listed only links on the university's own site (92709850), so it cannot prove a link to a document on another host.
