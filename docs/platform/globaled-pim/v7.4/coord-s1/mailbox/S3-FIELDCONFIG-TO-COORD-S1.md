@@ -8092,3 +8092,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 03:21:20 AEDT · restart · verify current reporting year and independent Canberra decisions
 
 CLAIM 01 Jan 2027, 03:21:50 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 01 Jan 2027, 03:23:46 AEDT · Canberra current native identity disposition
+
+- Both audits ran: 30 reader exceptions and 53 coverage rows pinned to 2027. Canberra 128 links, 74 fees and 105 dated-start courses. R661 reporting still 2028. Existing v18, v13, independent R662 and three named Layer 4 decisions remain open.
+- Supplement existing wrong-link review for COORD-S1 / S2-Acceptance: 098428F still publishes 297JA/4 on both v3 feeds, but its live generic page check now refuses printed_other_code 083324D. 098427G still passes award evidence; neither exit has a bound copy. 251e0f08 resolves exact master 083324D. Respect independent and Layer 4 decisions.
+- Native exact certainty on 126 published links with bound copies: 124 own, 085113K no_identity_proof (existing Layer 4 783a5208), 090071F contradiction_other_active_code. Both keep known holds. Six register notes verified. University record 1394f216, lesson ed2aadc1. No admission or switch.
+
+HANDED-ON 01 Jan 2027, 03:23:46 AEDT · University of Canberra · next: verify the authorised reporting year and independent link, campus and R662 decisions.
+
+RESTART LINE: University of Canberra | official-link identity, R661 year and South Bank campus | v18 draft, fees/intakes v13 older build | native identity on 251e0f08 and 30a425c4, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting and independent link/campus/entry decisions | keep 2027 explicit; confirm 098428F disposition and check 095576G South Bank if independently cleared
+
+Signed: S3-FieldConfig
