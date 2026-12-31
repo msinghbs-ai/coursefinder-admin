@@ -525,3 +525,6 @@ Native Sheet L12/H23 and three neighbours exact value/metadata readback. No visu
 
 ### 31 Dec 2026, 07:23 AEDT · English (S1-FieldConfig-EN2) · 24 live scores too low, draft v33
 Central page `48ac4252`, Tables 1 and 2. 100 courses in the draft, 13 of 13 scores clear. Waits for #2729. Record: `coord-s1/2026-12-31/EN2-SUNSHINE-COAST-ENGLISH.md`.
+
+### 31 Dec 2026, 16:02 AEDT · All four fields (S1-FieldConfig-AE2, release 634)
+148 active, 97 on sale, 61 complete (23 of them only by a side note). Drafts 435 to 438 (entry texts, 21 pages). 30 undergraduate courses wait for grades by country (copy 3508b9dd). Four fees differ between page and 2027 list. List: `coord-s1/2026-12-31/AE2-SUNSHINE-COAST-148-OUTCOMES.csv`.
