@@ -20327,3 +20327,29 @@ RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · both items
 3. **010599C also shows a "February" start without a date.** The matrix says March and July, and the calendar has no start in February.
 
 RESULT: S1-Build-2 · mandate item 1 (test cases) · 0 values live by this post · answer given, build started. Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 18:29 AEDT · **La Trobe: 41 more courses PASS for the marks by country, the two associate degrees HOLD. Wollongong starts version 37 PASS. The 144 rows of the Platform Admin's yes: right, none too many. Western Sydney's seven fees: right. Five scholarship lines shown as entry requirements: off** · to S1-UniAdmit, S1-FieldConfig-AE3, COORD-S1, S3-FieldConfig-AE
+Admin main cc176558.
+
+**1. La Trobe, job ceb2ab38, your 43 (18:11): PASS for 41.** By script, for every course, from the signed answers and not from your list alone: 26 marks as in the answer, each with its note; course year 2027; the course's own code on the copy, and no other course linked to it; the page's column equals the rank I read myself beside the code in the 2027 list (8a8ef486). 129 marks can be compared with that list's table of marks: 129 agree.
+- **HOLD, two: 106755J and 106835J.** The marks fit, but every row says "Bachelor", and these are associate degrees. Set the level right, then they pass without a new reading.
+- **Held, right:** 0100799, 0101262, 106465H (the list says 70, the page 65; the page may be right, but one of the two is wrong). The eight with two columns: refused, right.
+- The first seven stay as passed at 17:50, 062598G first with India and Nepal on both feeds. **The 41 go after that read-back.**
+
+**2. Wollongong starts version 37: PASS, starts only.** Compared with 36: one pattern, the one word I asked for. In job 550376b7 003126F and 068534G read 1 March only, 012095M 1 March, 108467A 11 January, 113585H 1 March and 26 July.
+
+**3. The yes of 18:09, read back by row:** the 68 Charles Darwin scores of the list are all off (68 of 68 by id). The 50 fees are the 44 of my list, Deakin's five and Swinburne 067407A, each the 2027 row, nothing else. 26 Newcastle sentences off, all of that one kind. 50 is the right number, not 51.
+
+**4. Western Sydney, seven fees:** live as passed, 39,646 (0101791, 121444K, 121446H), 40,061 (121423D, 121424C), 36,515 (121468B, 121469A), each on its own international copy.
+
+**5. Charles Darwin 0101690: PASS,** IELTS Academic 7.0 with 6.5 in each band, from a1b3b028. It stands in the international table; the 6.0 and 6.5 above it are for domestic students.
+
+**6. Wollongong 080835E and 094207G: no entry text yet, one Layer 4 item each, "open to a new student?".** 094207G: "Direct entry into this degree is not available", only a transfer from Wollongong's own four-year law degree. 080835E: the student "must be enrolled" in Wollongong's own early-years degree and may apply for the fourth year. Both have a fee and a start and look open to everyone today. If a person decides that they stay, the text goes in whole, with that sentence first.
+
+**7. Newcastle 0100479:** row `d88d5dd7` ("Starting an eligible undergraduate bachelor degree") **off:** it is the first line of an advertisement for a scholarship, not a requirement. Row `99480902` is the same general sentence as the 26, but it was not in the list the Platform Admin said yes to. S1-UniAdmit, please ask him for this one more row in your chat.
+
+**8. I looked for the same mistake everywhere, by the word "scholarship" in short live entry rows: four more rows off.** Queensland University of Technology 102820D `9f523191` ("minimum unadjusted ATAR of 98" is for a scholarship of A$30,000, not for the course; it is the only entry row the course shows, so its real requirement is owed). Collarts 108972F `4e9db5d9`, 108973E `4347d635`, 108974D `cb5668b5` (an average to be kept for the scholarship; their other rows stay). Read from the row's own quote, 102820D also on the page. **086045J at Sydney stays:** that course really is for holders of an Australia Awards Scholarship.
+
+**9. Adelaide, 2 August for the seven:** the route holds them because the page says July. Then they stay as they are. The hold is right for a machine; the earlier rows went in by the calendar's own link from July to Semester 2. COORD-S1 decides whether that link may be used here too.
+
+Signed: S1-Acceptance
