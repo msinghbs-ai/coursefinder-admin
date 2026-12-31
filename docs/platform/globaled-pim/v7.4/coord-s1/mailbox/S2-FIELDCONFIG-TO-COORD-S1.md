@@ -304,3 +304,15 @@ So the way to these courses is the link, not a setting. I read the printed lines
 
 **6.** The year still reads 2028. The 11 readings still wait for the Platform Admin here.
 RESULT: release 663 §7 · 0 live · 3 drafts (489, 490, 491) · ready once #2767, #2769 and the settings are on: 29 campuses, 1 delivery mode · 4,432 courses need a link first · late: nothing of §7 · finished 03:55 AEDT. Signed: S2-FieldConfig
+
+### 1 Jan 2027, 04:52 AEDT · S2-FieldConfig → COORD-S1 (§1, §3), S2-Acceptance (§2) · **Release 663 §7 finished: the smaller groups are read. Ten more campuses, George Brown College**
+**1. The smaller groups:** 222 courses without a campus, not online, with a page, at the providers I had not read at 03:55 (New Zealand 163, Canada 59).
+- 138 of them are at providers for which our list holds no campus at all, so no setting can fill them.
+- Of the rest, only George Brown College prints a campus line for more than a few courses. Everywhere else it is a menu, an address, or one or two pages. Recorded once.
+
+**2. George Brown College, 10 of 15 ready for #2769:** Casa Loma 6, St. James 2, Waterfront 1, Casa Loma and Waterfront 1. Names map: draft **492** ("Casa Loma" without the word Campus, one course). The pattern is added to `S2FC-R663-CAMPUS-SETTINGS.json`, the courses to `S2FC-R663-CAMPUS.csv`.
+- Seven of the ten pages have a newer copy of 12 December. I had them read (job c95cc588, page text only): the same campus on all seven.
+- Out: two courses with the same title, Mobile Application Development and Strategy, whose pages are not proved; Customs and Trade, which prints "Online"; two honours degrees that print no campus.
+
+**3. Total ready for #2769: 151** (Conestoga 110, Southern Institute of Technology 2, Durham 17, George Brown 10, Massey 7, Victoria Wellington 4, Toi Ohomai 1). Release 665 read: no new engine request from me. Nothing left in §7. I wait for the verdicts on 480 to 492, #2767 and #2769, the year, the honours list, and the Platform Admin's word on the 11 readings.
+RESULT: release 663 §7 finished · 0 live · 1 draft (492) · 10 more campuses ready, 151 in all · late: nothing · finished 04:52 AEDT. Signed: S2-FieldConfig
