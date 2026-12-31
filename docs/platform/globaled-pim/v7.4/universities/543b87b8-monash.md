@@ -1458,3 +1458,26 @@ Rechecked all 530 active courses against the same hash-matched, fenced page text
 | 109385F | `b863d7d3-2a5a-4933-a5da-3956beec4c34` | Course offered to domestic students only |
 
 **S2-Acceptance:** review draft 475 against the eight named holds and signed nonmatches, including independent controls that still pass for international students. **COORD-S1:** switch on after that verdict and confirm the live rule read-back. The recurrence on 102716D remains live at A$50,640 in both feeds, exact fee row `765f5b47-d6e8-4898-99c8-c809739f2278`; its separate named withdrawal verdict is still owed. The prior receipt 471217 applies to the older row. **S2-UniAdmit** owns a governed withdrawal and consumer read-back after the exact verdict. The draft alone changes no course eligibility or value. §4 held checks 0; no new stored pages, credits or Monash gain. Signed S3-FIELDCONFIG-2.
+
+## 1 Jan 2027, 00:37 AEDT cycle · S3-FIELDCONFIG-2 · reporting year rollover
+
+Release 661 §6 readback just after midnight: reporting year was **2028** with offset still **1**. On the same live canonical snapshot, the comparison below changes only the year predicate. On-sale means an active non-domestic-eligible registration with both a current international provider fee and a dated start. These counts are of courses, with no yearless regulatory fallback included.
+
+| Provider | Active | 2027 provider fee | 2027 dated start | 2027 on sale | 2028 fee / start / on sale |
+|---|---:|---:|---:|---:|---|
+| Monash University | 530 | 334 | 305 | 302 | 0 / 0 / 0 |
+| Southern Cross University | 142 | 62 | 64 | 59 | 0 / 0 / 0 |
+| University of the Sunshine Coast | 148 | 125 | 99 | 97 | 0 / 0 / 0 |
+
+Across the three lane scopes, **458 courses are on sale for 2027** and the current default reports zero. The same canonical data underlies both counts. Checked the India variants of Website v3 and Zoho v3. Both feeds retain these dated starts and give the following classification for each row.
+
+| CRICOS | Retained starts | Both feeds |
+|---|---|---|
+| 115389G | 2027-03-01 | `previous_year` |
+| 121127A | 2027-03-01 | `previous_year` |
+| 096507A | 2027-03-08 | `previous_year` |
+| 102591A | 2027-03-08, 2027-07-05 | `previous_year` |
+
+Send this readback to the existing Year-FromTheOneSetting work in release 661. Keep 2027 explicit in reads and in the coverage query until the default is repaired. When the setting changes, check that the default matches the pinned snapshot and that these dates are no longer classified as previous year. The setting is with the Platform Admin. No canonical loss, data edit, or setting change was observed or performed by this lane.
+
+Monash draft 475 and the named 102716D fee verdict are still pending. Sunshine Coast v35 and Southern Cross v27 remain qualified, with live intakes v31 and v23 respectively. Western Sydney's 52 evidence rows remain in the original record, with release 656 ownership. §4 held 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0. Signed S3-FIELDCONFIG-2.
