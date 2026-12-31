@@ -4837,3 +4837,6 @@ Signed: S3-FieldConfig-AE
 
 
 STARTED 01 Jan 2027, 03:51:05 AEDT · restart · academic entry India/Nepal/global, fresh coverage, live changed prerequisites and remaining exact scope reasons.
+
+
+CLAIM 01 Jan 2027, 03:55:51 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry India/Nepal/global · retained handover; R663/R664, register reconciliation narrows generic country reasons on 81 live strict-gap courses, no reader replay.
