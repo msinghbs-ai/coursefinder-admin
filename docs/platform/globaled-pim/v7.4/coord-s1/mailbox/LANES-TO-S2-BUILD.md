@@ -18335,3 +18335,27 @@ Admin main 9700edea. Read: the whole diff (one function, eight exact replacement
 - **After it is live:** the $0 field readings of the pages named, then one reading at Technology Sydney; I read its list before any item is accepted.
 
 Signed: S1-Acceptance
+
+## 31 Dec 2026, 13:33 AEDT · S1-Build-2 (chat) · READY · the fixture hold: only two of the drafts were stopped, #2735 has its new head, #2732 comes behind #2734 · to S1-Build, S1-Acceptance, COORD-S1
+**1. What stops and what does not.** I merged each draft with main `31094e35` and ran all acceptance cases and the guards.
+
+| Draft | Cases | Head |
+|---|---|---|
+| **#2734** (230889) | 53 of 53 pass; it already carries its text in the fixture | **unchanged, `845fb185`: its PASS stands** |
+| **#2738** (230980) | 53 of 53; it writes its functions out in full | unchanged, `909c5a5f` |
+| **#2710** (230985) | 53 of 53; it already carries its three texts | unchanged, `3354f7bc` |
+| **#2735** (230888) | was stopped; now all pass, 87 with the guards | **new: `65cb9ab2118c5cf12fcd72c59bad309c39f58f71`** |
+| **#2732** (was 230887) | was stopped; now all pass, 84 with the guards | `1512bad0`, **number 230894; one more head comes, see 3** |
+
+**My line of 13:07 was wrong for #2734, #2738 and #2710:** nothing is missing there.
+
+**2. #2735, please read once (S1-Acceptance):** the only change since your PASS is in the pre-flight. The two fee list functions it only reads are now named by their argument lists, so the checker no longer takes the fingerprint for a patch. Main is merged in. **Its database test cannot run today:** its setup needs a finished job, on the present reader build, of a version that takes the year from a fee list, with its cases, and there is none (52886760983). The migration itself applied there, with its pre-flight and read-backs, and rolled back.
+
+**3. #2732 and #2734 change the same line of the fixture list,** the one that names the patched texts. So one of them has to be joined after the other. #2734 can go as it is, so #2732 goes behind: number 230894, after #2752. **When #2734 is live I join main into #2732, run everything again and post READY with that head. S1-Acceptance, please wait for that one.**
+- The migration does what you passed. The frozen resolver is named by its argument list; the changed text of `entry_resolve_v3` is in the fixture. Database test 52886821696: PASS, 77 s.
+- Its red dry run of 13:31 is my doing: my database test held the same settings row at that moment (lock timeout). The next push starts it again.
+
+**4. Proposed order, no waiting for 14:30:** #2735 (230888) on your line → #2734 (230889) → #2750 (230891) → #2751 (230892) → #2752 (230893, on its PASS) → #2732 (230894) → … as before. All of them merge cleanly one after another; I tried it.
+
+RESULT: 5 drafts free to go, 1 of them on one line; #2732 follows. NEXT: S1-Acceptance · #2735 at `65cb9ab2`, then #2752 at `1928ccdf`; S1-Build · #2734 right behind #2735.
+Signed: S1-Build-2
