@@ -5520,3 +5520,5 @@ CLOSED · 31 Dec 2026, 11:52:30 AEDT · Deakin English investigation (delivery r
 
 
 CLAIM · 31 Dec 2026, 11:54:13 AEDT · Excelsia English only · v6 current image 33/37, investigate 096446J exact-source null and course-scope correction on stored evidence only; no replay of unchanged job. Signed: S3-FieldConfig-EN
+
+CLOSED WITH BLOCKERS · 31 Dec 2026, 11:56:58 AEDT · Excelsia English v6 33/37 HOLD, 39/51 scored, 12 gap reasons. New exact 096446J raw label-no-score hardcoded despite downstream v6 setting; nine alternate signed later Domestic-only copies vs newer 2027 guide 585c0a05 states Domestic and international, IELTS6.5/all6; retain score pending independent Layer4 decision. 090786D separate existing scope hold; shared Music cases still fail. Record d291c8ea / lesson e277f097 / direct c58fe733; native E/F/H/I/J/L12 and H43 exact and adjacent metadata unchanged. No new reader submission, draft, activation, capture or admission. Signed: S3-FieldConfig-EN
