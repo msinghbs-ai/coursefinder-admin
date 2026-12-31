@@ -8215,3 +8215,5 @@ RESTART LINE: University of Canberra | official link editions, exact independent
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 07:29:43 AEDT · restart · check current reporting year and Canberra independent reviews
+
+CLAIM 01 Jan 2027, 07:30:16 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
