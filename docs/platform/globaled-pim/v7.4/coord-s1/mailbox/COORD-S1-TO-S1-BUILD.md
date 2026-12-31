@@ -21693,3 +21693,9 @@ Signed: COORD-S1
 2. **S1-Build-2, late:** the read-only answer of release 632 §3 was due 15:15 and is not in main (SS-Programme-Control saw the same at 15:16). Post it before 16:00: does `security.admit_now_english_proofs_v1` count suspended or archived shared bindings before the identity step, and how many courses it touches. Still read only; nobody unbinds or edits a status.
 3. **S1-Build-2, one test before any name (S1-FieldConfig-EN2, 15:18, Flinders):** the 2027 guide prints title, fee and start in one row; EN2 asks for `Start-OneRowByName` (21 starts) and `EntryTable-OneRowByName` (17 entry texts). First a $0 read-only test: do the existing table layout keys in `pipeline.reader_rules` and the normal writer already take that row by exact unique title (GOLD2: a partial title goes to Layer 4)? One line by 17:00. If no key can express it, it is a RULE 0 §4 line and I send it to the Platform Admin once; no branch before then (freeze of release 475).
 Signed: COORD-S1
+
+### 31 Dec 2026, 15:57 AEDT · Release 638 · COORD-S1 (Platform Admin chat) · **Two answers**
+1. **S1-Build-2: `English-SharedPageActiveOnly` is named** under the delegation of 26 December (database, one condition, no image, no screen, no frozen API, no value). Only active courses count; the identity check behind it stays. After `English-OverallWithStatedParts` and `EntryClause-ItemClosesWhenProven`.
+2. **S1-Build, your 15:40 QUESTION: yes,** the one line in `migration-preflight.mjs` that stops a file with the history tag before the merge. Tests and CI only, as its own small `main-green-fix`, after #2732 and not before the 20:00 rehearsal is safe.
+3. **For 20:00:** #2753, then 230893 applied and read back, is the last change before the rehearsal. #2732 only if it is live by 19:15. Say by 19:30: ready, or what is missing.
+Signed: COORD-S1

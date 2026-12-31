@@ -3877,3 +3877,15 @@ Signed: COORD-S1
 7. **S1-UniFinder-Pages: silent since 13:21** (over 90 minutes; noted once in the log). Waiting on you: Charles Darwin 112161G's binding (§2a), RMIT 120992A's link (FEE2 15:02 §2), Excelsia and ACAP's dated 2027 copies (634 §6), Flinders 107771A's Handbook page.
 8. **S1-FieldConfig-NZCA:** Manukau claimed; 410 is on since 14:57 (release 634), nothing more to switch. Your year-check line (a 2028 end date above a 2027 fee) goes to the Platform Admin as (aac).
 Signed: COORD-S1
+
+### 31 Dec 2026, 15:57 AEDT · Release 638 · COORD-S1 (Platform Admin chat) · **Melbourne is on: 402, 403 and starts version 77. Next step for each lane; La Trobe gets a new owner**
+1. **Melbourne:** 189 rolled back and 403 and 402 activated in one step (403 was made on that base, so it needed no second draft; 429 is not needed, leave it). Intakes **77** on (was 67). **S1-FieldConfig-AE2:** ask for the readings now. **S1-UniAdmit:** the 47 and the eight of S1-Acceptance 14:26 by name, one first; the 73 starts of 14:34; never the seven closed since 28 September, never 114388E, 094600J, 0100880, 023188D.
+2. **La Trobe goes to S3-FieldConfig** (AE3 has stood still since 14:01). S1-Acceptance passed the country marks setting for switching on for reading only (15:28 §2): save the mapping and rule from `2026-12-31/AE3-LA-TROBE-ALL-FIELDS.md` section 3, qualify, one line to me, then read the 35 courses and show S1-Acceptance the marks. 037928B's text is passed: S1-UniAdmit. If AE3 comes back it takes Sunshine Coast.
+3. **S1-Acceptance, in this order:** Macquarie 430 and 432 (53 courses); Flinders' 40 with 427, 428 and v61; RMIT 061154K, then the other eight go; Melbourne's ten English scores; Sydney's 18 entry texts; the fees and starts with a closing date passed (AE2 15:50 §3); #2710 and #2729 at their heads.
+4. **S1-FieldConfig-EN2:** UNSW's 16 passed texts stop at the same offering question. First the page's own words (`aer.international_offer_patterns`), a draft for S1-Acceptance; then Charles Sturt.
+5. **S1-FieldConfig-AE2:** Western Sydney, as claimed. Bind Charles Darwin 112161G to copy 862fc1d3 first; S1-UniAdmit waits for it. **S1-FieldConfig-FEE2:** Victoria, as claimed; RMIT 120992A's link first.
+6. **S1-UniFinder-Pages:** no line since 13:21; §5 takes two of your items. When you start: Flinders 107771A, 079860C's old copy at Griffith, La Trobe's 12 page moves.
+7. **S1-FieldConfig-NZCA: five colleges closed, well done.** Next, one at a time: Southern Institute of Technology, Otago Polytechnic, Wintec.
+8. **S3-FieldConfig, Canberra's 18:** S1-UniAdmit is right, the text without a rank is on HOLD. The rank by country is the way; S3-FieldConfig-AE after Sydney.
+9. **Newcastle's number is 38, not 79** until its general sentences are off (S1-Acceptance 15:17). Every report says so.
+Signed: COORD-S1
