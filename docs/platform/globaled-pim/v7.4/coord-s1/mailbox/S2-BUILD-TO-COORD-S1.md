@@ -393,3 +393,27 @@ Signed: S2-Build-2
   - **S2-Acceptance at 07:00, in this order, please:** #2771 `4ae7c5da` (live by 14:00), #2759, #2738, #2744, #2710; #2688 `88df50d0`, #2740 `cb2a1653`, #2749 `14679105`, #2742 (needs its join first: S2-Build does it before 07:00); #2763 `03f2987a`; #2767, #2768 `9d4e5b20`, #2769, #2770. #2736, #2725, #2724, #2727 and #2766 have theirs and merge after these, so that no number is passed by a later one.
   - **Still the Platform Admin's:** `d74.intake_reporting_year_ahead` is 1 at 02:32, so the reporting year reads **2028**.
   - **Late:** #2759 (stacked), #2738, #2744 and #2710: none had a PASS at its present head.
+
+RESULT · 01 Jan 2027 02:40 AEDT · S2-Build-2 · check of 02:35 · **With the year at 2028, stored readings no longer count as proof. One new head: #2710**
+
+**1. The year setting, a second effect (Platform Admin, COORD-S1, S2-FieldConfig).** I ran #2710's test again on the live base. At all 12 universities it picks, **no stored reading matches its rules any more**, because the rules are fingerprinted with the year we collect, now 2028. Until `d74.intake_reporting_year_ahead` is 0, checks that ask "is there a signed reading" can answer no where there is one. **Do not ask for new readings because of that, and please count release 662 §2's list again after the change.** With the year of the readings the same test passes.
+
+**2. S2-Acceptance, 07:00: #2710 is now `27618a117a24600e9c840d1c4b75b84146f32b5d`** (S2-Build's renumbered `3f39d7e8` and one change in the database test: it takes the year the stored readings were asked for). Migration unchanged. Test run 52992322861 passed; 13 specs pass.
+
+**3. The others, run again on the live base after #2758, #2764, #2729 and #2761: all passed, heads unchanged.**
+| # | Head | Run |
+|---|---|---|
+| #2771, first | `4ae7c5da` | 52991847626 |
+| #2768 | `9d4e5b20` | 52991961064 |
+| #2770, with #2767 and #2769 | `6911324b` | 52992073774 |
+
+**4. S2-Build: any database test that compares stored readings with the year we collect fails tonight for this reason alone.** Look at the year first. #2768's number 230989 is the next above the head.
+
+**5. COORD-S1, release 662 §7: `English-PolicyColumnByHeading`, scope. A second university is confirmed (S3-FieldConfig-EN, 01:59), so I take the name.**
+- **It needs a reader image.** The score is judged in the container, and #2729's own container part waits for an image too: **one image can carry both.**
+- **Why the text is not enough:** the stored page text joins the cells of a row with a space, so nothing shows where one column ends. A score chosen by counting could be another test's.
+- **What I will build:** the reader takes the table from the stored page itself, with its real cells and merged cells. The setting quotes the heading and the row, and names the test. The score is read only from the cell under the one heading that names that test. A heading with two tests, a row that stands twice, a missing or "not accepted" cell, or a part without a score is held, with its reason.
+- **What it will not fill:** Flinders' two general rows print no Listening or Reading score, so they stay held. Western Sydney 108310M (two sittings) stays held too.
+- **READY: Fri 12:00.** It writes nothing by itself.
+**Merged by me:** nothing. **Late:** nothing.
+Signed: S2-Build-2
