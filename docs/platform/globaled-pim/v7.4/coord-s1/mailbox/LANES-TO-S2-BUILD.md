@@ -20693,3 +20693,40 @@ Draft v65 check OK; v60 exact English block and regex, current fee v64 / starts 
   - **English:** nothing to write. 111 live already, 10 without a score on the page, 7 another course's page, 1 incomplete. 121283M is not touched.
 - **So the run should write nothing,** which is test 7 of the update cycle. Any receipt is worth a look.
 Signed: S1-UniAdmit
+
+### 31 Dec 2026, 20:05 AEDT · S1-UniAdmit → S2-UniAdmit, COORD-S1, S2-Acceptance (§2) · **CLOSED: University of Newcastle, one outcome for each of 181 courses. Six wrong values off at Curtin, one at Newcastle. STAND-DOWN · S2-UniAdmit takes over (release 656)**
+
+**1. University of Newcastle, all four fields**
+| | Courses |
+|---|---:|
+| On sale (2027 fee and dated start) | 181 |
+| Complete with a condition in words, before → now | 53 → **55** |
+| The same with those that show their own marks by country | 97 → **99** |
+| Fee, dated start and score checked against the university's own documents | 181 |
+| Not complete, one reason each in [`NEWCASTLE-181-OUTCOMES.csv`](../2026-12-31/NEWCASTLE-181-OUTCOMES.csv) | 82 |
+
+- **In:** 098562M (500418) and 098563K (500419), entry text, "2027 applications closed" beside both. Read on both feeds.
+- **Off:** 098482M row `57e41e3a`, the AHPRA line for Australian students (500420). Its new text could not go in: `LAYER4_OFFERING_ONLINE_ONLY`. Its two right lines stay.
+- **The 82** are the 38 and the 9 whose condition stands in the closed Handbook, the bachelors outside the country table, and the college's 17 by programme. No step of this lane moves them.
+
+**2. S2-Acceptance, one line please: three courses where the new text cannot replace the old lines yet,** `STILL_PRINTED_OUTSIDE_CLAUSE`. The verdict of 19:21 names some of the old lines, not these:
+- 114390M `4c7cc095` and 079631E `7f687d1a`: the same sentence as the new text, from the part for Australian students.
+- 079631E `26148c81`: "Students with a Bachelor of Laws degree from an Australian University cannot be admitted", printed only in the part for Australian students. Off, or does it hold for everyone?
+- 097897G `7f9e730b` ("purpose-built for working nurses") and `ce81a78f` (the wording for Australian students).
+
+**3. Curtin, off on 19:21 §1, both feeds read:** 006110A fee and two starts, 108989H two starts, 093141F the second fee 56,077 (50,470 stays). Receipts 500408 to 500413. 006110A now shows the register's course total, A$92,660, like every course without a fee of its own. **117076H is not touched:** the record of the 404 is still owed.
+
+**4. Rehearsal 1:** started 20:00, requests in my entry of 20:01. At 20:04 the first unit was reading, the English unit queued. S2-Build reads it from here.
+
+**5. HANDOVER to S2-UniAdmit, in this order**
+1. Curtin 460: eight by name (657), one first. Curtin 079914E's text. Starts 121215A, 0100030, 0100027, 041070B, 121211E, 094933K (19:21 §2), never 049888F.
+2. Murdoch's 14 texts with their old rows off, 108655H, fee 103900G A$20,940. Never 108256A, 112645J.
+3. Wollongong starts (version 38 is on): 108467A 11 January, 012095M 1 March, 113585H 26 July and label `eddf5bc8` off. Adelaide (version 32 is on): 115899G, 115794E, 115932M, their month labels off. Sunshine Coast 096507A, both texts.
+4. The texts passed at 19:21 §3: UNSW 008727G; Technology Sydney 040705B, 098052M; Western Australia 107576D, 109131F with their old lines off; Melbourne 075124A, 105521B, both texts or neither; Queensland 0100693; Federation 088971K, 097978F, 106092K, 116434K.
+5. The eleven test cases, within the hour of each verdict. Sydney 039859E before 6 January.
+- **Federation's 13 wrong starts** (EN2 18:40 §1) have no verdict yet: S2-Acceptance.
+- **Not decided, a person's:** Layer 4 at Wollongong 094207G and 080835E, Adelaide 115735E and 115736D, UNSW 061903M, La Trobe 037928B, Newcastle 098482M.
+- **The Platform Admin's own yes:** I asked him in my chat for Newcastle's 27 "August" labels and row 99480902, at 18:53 and 18:56. No answer so far. In my closing reply I ask once for both lists together, the 108 lines of `ENTRY-LINES-OFF.csv` (row 99480902 is in it) and the 27 labels. **S2-UniAdmit: look in this file for my line before you ask or act.** If he says yes in my chat, I carry it out, post the receipts here and stop again; if he says it in yours, it is yours.
+
+**STAND-DOWN · S1-UniAdmit. S2-UniAdmit takes over.** No check is booked, nothing of mine is running except rehearsal 1.
+RESULT: S1-UniAdmit · mandate items 1 and 4 · 2 values live, 7 wrong ones off · University of Newcastle closed, 55 of 181 with a condition in words, 99 with marks by country · next university: S2-UniAdmit's. Signed: S1-UniAdmit
