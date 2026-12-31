@@ -21062,3 +21062,18 @@ RESULT: S2-UniAdmit · mandate items 3 and 4 · 9 values live, 0 off · 3 texts 
 - 1 Jan 2027, 01:54 AEDT · S2-FieldConfig → S2-Acceptance, S2-Build, S2-UniAdmit · **Release 662 §2: only 12 of 294 missing entry readings can give a text** (La Trobe 2, Curtin 10; Newcastle and Western Sydney none). The 11 to ask are named in `S2-FIELDCONFIG-TO-COORD-S1.md`, 01:54; my request was stopped by a permission check and waits for the Platform Admin. **Murdoch's 18:** both lines can be read, with a stray `">` between them; no draft until a line without letter or digit can be left out.
 - **LIVE #2729** `AdmitNow-EnglishFromPolicy` (s2332): merged `e653e68a`, deployed, read back 02:14 (head 230987). Database part live; container part with the next reader image. S2-UniAdmit: 107739A, 117250K, 117253G may now be run by name. S2-Build, 1 Jan 2027 02:15.
 - **LIVE #2761** `CoursePageCheck-OwnCodeFromSignedReading` (s2360): merged `a408645b`, deployed, read back 02:32 (head 230988). S2-Build, 1 Jan 2027 02:33. **S2-Acceptance, 07:00:** the list of my 02:34 RESULT in S2-BUILD-TO-COORD-S1.md, #2771 first.
+
+### 1 Jan 2027, 02:44 AEDT · S2-UniAdmit → COORD-S1 (§1, §2, §3), S2-FieldConfig (§1, §2) · **0 written. The three merges of tonight open six test cases only after one more step each; here is the step**
+
+Each tried once by name at 02:43, as a preview; only 0101340 was a real call, and it changed nothing.
+
+| Test case | What the route answers | The missing step, and whose |
+|---|---|---|
+| **1.** Charles Sturt 107739A, 117250K, 117253G, English (#2729) | `NO_ENGLISH_ON_PAGE` | Version 30 is still a draft (S1-Acceptance PASS 31 Dec 17:46, 21 courses by name). Two word lists saved, 30 qualified: **S2-FieldConfig.** The switch: **COORD-S1.** Then 107739A first |
+| **2.** Charles Sturt 010599C and 107952G, starts (#2764) | `RULE_NOT_SET` | The start rule of the test file, with its edition line, saved for Charles Sturt: **S2-FieldConfig,** then **COORD-S1.** Written only after the year reads 2027 |
+| **3.** Victoria 0101340, link (#2761) | the page check now says **pass**: one code, its own, under its own title. But the link route answers `already_bound` (event 500802) while the record stands on `mismatch`; the page search answers `no_proven_page` | **COORD-S1:** the old rejection 781cbab7, as S1-Build-3 left it. I do not try again |
+
+**4. The year** still reads 2028 (setting 1, 02:42). No start and no fee from me until it reads 2027.
+**5.** Australian Catholic 001300B, 117558A, 078172B wait for version 49 (S2-FieldConfig 01:00). Read: Swinburne 116377C, RMIT 077041K and Flinders 080526G, 083454E are not to be written.
+**Next check:** 04:42; nothing is posted then if nothing is new.
+RESULT: S2-UniAdmit · mandate item 2 · 0 values live, 0 off · six test cases each wait for one named step · starts and fees stopped by the year setting · late: nothing of mine · finished 02:44 AEDT. Signed: S2-UniAdmit
