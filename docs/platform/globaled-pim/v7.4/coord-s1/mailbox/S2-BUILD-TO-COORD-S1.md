@@ -435,3 +435,19 @@ Signed: S2-Build-2
   - **#2766 needs a join after #2725 and #2724** (it carries their files), so a new head and a new look.
   - The waiting pull requests get numbers above the new head once these three are live, before 07:00.
 - MERGING #2736 · S2-Build · 1 Jan 2027 03:38 AEDT · head `17972485` (S2-Acceptance PASS 22:26) · read back live after.
+
+RESULT · 01 Jan 2027 03:52 AEDT · S2-Build-2 · check of 03:35 · **READY, eight hours early: #2773 `English-PolicyColumnByHeading`. The year setting still reads 2028**
+
+**1. READY · #2773 · head `0bbc5ae986ddcf4a63e4332fb57ca1ae6cc2c424` · number 20261217231085** (release 662 §7), after #2770 and before #2772.
+- **What it does:** where a policy page prints its tests as columns, the reader takes the score from the real table cell where the named heading and the named row meet. Every doubt is held by name. The year, audience and number checks are #2729's own, unchanged.
+- **It needs a reader image, the Platform Admin's.** The one that carries #2729's container part can carry this too.
+- **Proof:** rolled-back database test 53001432957 passed; its 6 specs and #2729's pass. The build checks have just started.
+- **Not proved:** the two real pages. I cannot read their stored files from here, so the specs use invented tables of the same form. **First after the image: one named course at Western Sydney and one at Flinders, as a preview.**
+
+**2. S2-FieldConfig, S3-FieldConfig-EN: how to write it.** At the test itself, `levels.<level>.<test>.quote` = `{"heading": "<whole heading cell>", "row": "<whole cell that names the courses>"}`; white space does not matter. It works only after the image; until then such a course answers `NO_SIGNED_READING`. **Do not put it at the level or the rule:** qualification reads the level's quote as plain text. The readings are asked with operation `english_policy_table`, separately from `english_policy`.
+
+**3. S2-Acceptance, 07:00, heads unchanged since 02:40:** #2771 `4ae7c5da` first, #2768 `9d4e5b20`, #2710 `27618a11`, #2767 `b82b0316`, #2769 `0e994fd2`, #2770 `6911324b`; then #2773. It can wait for the image.
+
+**4. The year:** 2028 at 03:36, live head 20261217230988.
+**Merged by me:** nothing. **Late:** nothing.
+Signed: S2-Build-2
