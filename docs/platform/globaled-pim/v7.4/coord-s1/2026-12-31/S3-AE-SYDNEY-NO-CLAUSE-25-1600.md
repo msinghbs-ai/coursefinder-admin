@@ -514,3 +514,78 @@ Willingness of a member of academic staff to act as your supervisor does not gua
   }
 ]
 ```
+
+## 003336G distinct variant proof, no binding change
+
+Catalogue title Bachelor of Economics, canonical URL dual degree Sciences Po France; current bound page plain Bachelor of Economics and public own code. Only one copy returned by governed entry_clause_copies. Three same official dual-degree address copies exist; newest current public aa40aa6b prints dual-degree title and same CRICOS; current fields international=true proof absent. Two different application pathways share the code. Verify owning registration before exact binding and no cross-copy threshold/requirements.
+
+```json
+{
+  "nativeCopies": [
+    {
+      "evidence_id": "637afe8b-daa7-4db8-9fa6-ac5cc84ccc5b",
+      "source_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics.html",
+      "is_bound": true,
+      "job_id": "b885ae4d-ca58-4c8b-886a-f0947b76c13b",
+      "header": "Bachelor of Economics - The University of Sydney\nSkip to main content Library\nCurrent students\nStaff intranet\nFind an event\nGive\nContact us\nStudy\nResearch\nEngage with us\nAbout us\nNews & opinion\nHome / Courses / Bachelor of Economics\nBachelor of Economics\nShowing information for:\n",
+      "public": true,
+      "identity": [
+        "f6daf43f-fc67-407b-a38b-d2b80c1ea67b"
+      ],
+      "reason": "NO_ENTRY_CLAUSE",
+      "stands": "silent"
+    }
+  ],
+  "dualCopies": [
+    {
+      "id": "aa40aa6b-4217-4c36-bdc6-33871c63e488",
+      "source_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-dual-degree-sciences-po-france0.html",
+      "content_hash": "d56e84459abd4d7a28b3b92fc9b86192b35e6bd3a20b1f618bceb89c98d872cc",
+      "public": true,
+      "adverse": null,
+      "identity": [
+        "f6daf43f-fc67-407b-a38b-d2b80c1ea67b"
+      ],
+      "header": "Bachelor of Economics (Dual Degree: Sciences Po, France) - The University of Sydney\nSkip to main content Library\nCurrent students\nStaff intranet\nFind an event\nGive\nContact us\nStudy\nResearch\nEngage with us\nAbout us\nNews & opinion\nHome / Courses / Bachelor of Economics (Dual Degree: Sciences Po, Franc",
+      "job_id": "b885ae4d-ca58-4c8b-886a-f0947b76c13b"
+    },
+    {
+      "id": "9d099c65-b9bc-4ebb-b7bf-4697b657b50f",
+      "source_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-dual-degree-sciences-po-france0.html",
+      "content_hash": "d13b9f862ba5f251404b8c656e0d7be0ca72b5fd4f7afae75061b01a4101c202",
+      "public": true,
+      "adverse": null,
+      "identity": [
+        "f6daf43f-fc67-407b-a38b-d2b80c1ea67b"
+      ],
+      "header": "Bachelor of Economics (Dual Degree: Sciences Po, France) - The University of Sydney\nSkip to main content Library\nCurrent students\nStaff intranet\nFind an event\nGive\nContact us\nStudy\nResearch\nEngage with us\nAbout us\nNews & opinion\nHome / Courses / Bachelor of Economics (Dual Degree: Sciences Po, Franc",
+      "job_id": "a7d2ff9b-448b-49d4-aaca-efe681235a5b"
+    },
+    {
+      "id": "6f599a48-2940-4029-9710-56a3076b561d",
+      "source_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-economics-dual-degree-sciences-po-france0.html",
+      "content_hash": "d13b9f862ba5f251404b8c656e0d7be0ca72b5fd4f7afae75061b01a4101c202",
+      "public": true,
+      "adverse": null,
+      "identity": [
+        "f6daf43f-fc67-407b-a38b-d2b80c1ea67b"
+      ],
+      "header": "Bachelor of Economics (Dual Degree: Sciences Po, France) - The University of Sydney\nSkip to main content Library\nCurrent students\nStaff intranet\nFind an event\nGive\nContact us\nStudy\nResearch\nEngage with us\nAbout us\nNews & opinion\nHome / Courses / Bachelor of Economics (Dual Degree: Sciences Po, Franc",
+      "job_id": "eb0dd7b0-5ade-4d8a-8ce6-0e54eac2ef2d"
+    }
+  ],
+  "dualQualification": [
+    {
+      "id": "aa40aa6b-4217-4c36-bdc6-33871c63e488",
+      "content_hash": "d56e84459abd4d7a28b3b92fc9b86192b35e6bd3a20b1f618bceb89c98d872cc",
+      "qualification": "vailable to student visa holders\nOther international students with study rights may also be eligible.\nLearn more\nCRICOS: 003336G\n1\nQualifications\nMandatory for course entry\nSecondary qualification\nA secondary education qualification such as the NSW Higher School Certificate, including national and international equivalents.\nSee recognised qualifications\nAdditional requirements\nThis program is highly competitive. Admission to the program is determined jointly by the University of Sydney and Sciences Po, based on the following criteria:\nbe a recent high school leaver (no transfer students permitted). Please note French Classes Préparatoires are already studies of higher education. Only students who are in their last year of high school or who are doing a real gap year (internships, working full time etc) are eligible to our procedure. Applicants must have not been enrolled in another institution of higher education since graduating from secondary school (high school). This includes institutions offering preparatory classes for Sciences Po admission procedure.\nsubmission of a statement of motivation, CV and academic transcripts (see below)\nattend a panel interview via teleconference (watch How to prepare for your interview - Dual Degree: Sciences Po )\nmeet the higher of the English language requirements of University of Sydney (see below) and Sciences Po ( see requirements ). Please also see accepted English language tests .\nApplication enquiries should be emailed to fass.international@sydney.edu.au .\nInternational qualifications\nFor qualifications awarded outside Australia, equivalencies and entry requirements are determined based on the country, institution, and qualification.\nFind your qualification\nentry score\n85.0\nAustralian year 12 - ATAR\nAustralian Year 12 – ATAR\nInternational students\nAustralian Tertiary Admissions Rank (ATAR) is a number between zero and 99.95 that tells you where you rank in your year group. It’s based on the overall results of an Australian Year 12 qualification, and it can change from year to year.\nIndicative entry score All scores listed are a guide for admission and subject to change.\nRecognition of prior learning\n2\nPrerequisites\nLearn more\nThere are no prerequisites for this course.\n3\nAssumed knowledge\nLearn more\nYou are expected to have studied the following subject in high school to succeed in this course:\nMathematics Advanced\n4\nEnglish Language Requirements\nMandatory for course entry\nYou may need to provide evidence of your English proficiency to study with us. Find out which requirements are applicable to you below:\nOption 1\nEnglish language requirements\nOption 2\nEnglish is NOT my first language\nIf English is not your first language, you will need to provide proof of your English proficiency before you can commence yo",
+      "intl": false,
+      "scope": [
+        "CRICOS :",
+        "CRICOS: 003336G",
+        "CRICOS Number: 00026A"
+      ]
+    }
+  ]
+}
+```
