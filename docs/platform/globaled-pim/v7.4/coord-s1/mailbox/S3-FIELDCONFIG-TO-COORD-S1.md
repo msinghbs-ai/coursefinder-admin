@@ -8273,3 +8273,5 @@ HANDED-ON 01 Jan 2027, 08:55:15 AEDT · University of Canberra · next: follow t
 RESTART LINE: University of Canberra | published wrong-link source rows and v18 starts | v18 PASS starts-only awaiting native qualification, live fees/intakes v13 and English v15 | course_links c64c6fe3 and 35568926; v18 jobs 25ab4eeb/5be7cebb | independent disposition on two exact link rows; authorised 2027 reporting and combined v18 case job | follow the exact link decision and verify search plus both v3 feeds; after year read-back qualify starts and hand to COORD-S1 for switch
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 09:22:28 AEDT · restart · Check the current university checkpoint, reader status and field coverage
