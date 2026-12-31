@@ -524,3 +524,7 @@ CLOSED on my side · Flinders University, all four fields · 31 Dec 2026, 15:18 
 Next: **Charles Sturt**, fees, starts and entry (release 633).
 RESULT: Flinders · 43 courses ready (40 entry, 2 starts, 1 fee) · not ready: 17 entry and 21 starts need the guide row, 6 entry held, 1 page, 15 English wait for #2729, 2 not in the policy, 59 no start printed, 17 closed · next Charles Sturt · 31 Dec 2026, 15:18 AEDT
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 15:51:55 AEDT · seventeenth run · release 637 §6 read.
+CLAIM · S1-FieldConfig-EN2 · **Charles Sturt University** · fees, starts and entry (its English is S3-FieldConfig-EN's record, blocked by its policy, release 634 §5). First, the short UNSW group B draft of 637 §6.
+Signed: S1-FieldConfig-EN2
