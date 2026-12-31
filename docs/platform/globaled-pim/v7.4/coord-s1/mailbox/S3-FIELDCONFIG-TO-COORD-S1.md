@@ -8170,3 +8170,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 05:46:36 AEDT · restart · Check current Canberra case decisions, coverage and the eligible stored evidence.
 
 CLAIM 01 Jan 2027, 05:47:23 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Read-only stored-source recovery on official-link gaps in the year-independent lane.
+
+### 01 Jan 2027, 05:49:18 AEDT · Canberra · R666 link source inventory
+
+- READER-STATUS 30 exceptions, FIELD-COVERAGE-ALL 53 at explicit 2027. Canberra 182 active, 128 URLs, 74 fees, 105 dated-start courses. Reporting still 2028, fee/intake v13 older build, campus v18 unqualified. Pilot open PR count on this check: 26.
+- Zero eligible native link fills across 54 blank URLs. Fourteen courses have a same-registration first-party copy, still held (10 Layer 4, four old editions). The 14 no-proof cases have either only shared policy evidence (11) or no attached first-party copy in the inventory (3). Exact IDs, reasons and note addresses are recorded. No reader run or admission.
+- University record 2d4955de, lesson 386d80ca, 16 register notes verified. R666 permits independently qualified links while the year is held.
+
+HANDED-ON 01 Jan 2027, 05:49:18 AEDT · University of Canberra · next: take the first independently qualified exact link, then check its receipt and both v3 feeds. Year-bound work resumes after the authorised 2027 read-back.
+
+RESTART LINE: University of Canberra | official-link source recovery, R663 year and South Bank campus | campus draft v18; fees/intakes v13 older build | native link proof and policy copy 9fd15178; 25ab4eeb/5be7cebb and 6ff5a539 | independent exact link/campus/entry decisions and authorised 2027 reporting | retain exact source holds, take the first qualified link without waiting for the year, and verify the receipt and both v3 feeds
+
+Signed: S3-FieldConfig
