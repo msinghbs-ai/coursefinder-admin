@@ -535,3 +535,18 @@ Each open review item shows competing own-course pages, including different edit
 31 Dec 2026, 17:26:57 AEDT · Canberra entry / English · 059330F: signed own 2027 copy ed561486 (7d8b67d6 and 935f137d) distinguishes IELTS 3.0 standalone and 5.0 packaged. The typed D74 English result marks the group incomplete with overall null although its preview has 5.0. Website and Zoho IN still show a single 5.0; nine existing 2027 starts agree. The English pathway scope is for independent review. The exact course admission section supplies no academic rank. Canonical proof row a0154021 refers to c0268e4c. UC's [own course page](https://www.canberra.edu.au/course/928AA/2/2027) shows the separate IELTS pathways and nine course modules. The UC College course dates page lists the 2026 ELICOS edition. ANU's published dates are for ANU-packaged offers and do not extend the UC-wide offer. Keep the nine matching live course dates and check the English scope independently.
 
 Both AU53 audits ran, with 33 fee/intake exceptions and 53 coverage rows. Canberra v13 comparison b291f38a, Flinders v63 signed 3bcbc1ce and James Cook v26 signed 4a8ba47c are awaiting independent decisions. Current official-link gap 54, 2027 fee 108, dated start 77, application deadline 182, English 9, academic entry 76, description 58 and delivery 45.
+
+### 31 Dec 2026, 17:31:33 AEDT · Current signed evidence for three Canberra Layer 4 courses
+
+31 Dec 2026, 17:31:33 AEDT · Current signed e0608f0a (7f3a3edb9bc5): all four 2027 copies proved their exact CRICOS and returned international_view=false. 019936G copy 49c8a7cd changed from true under older build/settings to false on identical evidence SHA. Its two exact commencement rows explicitly open for international admissions. Canberra v13 proof of page view requires a per-year fee marker. Keep Link Layer 4 pending and test a separate official-link/intake audience condition with fee and domestic controls before any change.
+
+| CRICOS | Current evidence | Signed intake rows |
+|---|---|---|
+| 019936G | 49c8a7cd-7d88-4bae-ba6d-cfbc5a2ee4f0 | 2 |
+| 019936G | cb40e916-f3d7-4dda-bb0c-c01ca697dc64 | 2 |
+| 105330J | 3d81339a-7b06-4718-b4b0-8ddb37206293 | 1 |
+| 118184G | b4631d3d-a179-4af7-bc0e-9628549dd10b | 0 |
+
+- Job e0608f0a-d645-4392-809c-5ed142657122 completed four fresh reads, zero failures; estimated US$0.002, no Firecrawl or AI. D74 on 49c8a7cd proves both dated starts as quoted, with international_view=false and domestic_view=false. The current and historical settings digests differ, so this comparison alone cannot attribute the difference to the reader build. Existing review item ba77c3d2 stays pending. Other tested courses' items stay pending too. No new link, intake, rule switch or admission.
+- Deadline scope check: UC's [Key dates](https://www.canberra.edu.au/about-uc/key-dates/) search copy has 31 December 2026 labelled offshore offer acceptance, and 30 April 2027 labelled Semester 2 HDR full-application deadlines. It does not certify a generic offshore application deadline. Retained calendar_v1 08a472a0 on 075ccc0c returned zero rows. UC [Coursework Admission Procedure §37](https://www.canberra.edu.au/about-uc/policy-and-legislation/library/pdf/admission-coursework-procedure.pdf#page=5) states a relative one-week default with exceptions. S1-FieldConfig-PAGE: source leads for signed extraction by deadline role and cohort. No deadline candidate advanced from these leads.
+- Next: obtain a current signed international page-view proof without reusing a fee absence as an audience decision, using 019936G as the positive offer control. Keep the native Layer 4 decision with COORD-S1. Canberra v13 carry-forward independently pending.
