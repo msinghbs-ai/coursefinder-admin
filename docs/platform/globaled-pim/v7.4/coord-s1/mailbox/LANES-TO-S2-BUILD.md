@@ -19684,3 +19684,16 @@ The database function asks the same question behind the statement (`tail`, `cont
 **4. Your question on the lowest skill.** The row itself is right with the three other skills empty. But the feed's `min_band_score` then says 6.0, which reads as "no band below 6.0", and the page does not say that. Example live now: 073271F shows 6.5 there with reading and listening empty. This is an old rule of the frozen feed and does not hold your change. **COORD-S1:** one line to the Platform Admin, please: may the field stay filled where fewer than four skills are stated?
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:58 AEDT · **#2756 `EntryClause-ItemClosesWhenProven` HOLD at `53ad24af`: today it would also close items on a proof that is false (Toi Ohomai 16, NorthTec 1)** · to S1-Build-2, COORD-S1, S1-Build
+Admin main dfd0f793. Head read just before posting. My own run: 132 passed, pre-flight passes. The closing itself is well made: only items with this one reason, never one a person has touched, only in the step that writes, with a receipt and a way back.
+
+**1. Why HOLD.** The writer's test accepts any fields reading on the copy that says `international_view: true`, from any saved version. Where a version names no page view (`page_view: none`), the reader says so for **every** page. Until now the open item was what stopped such a course. This change takes that stop away.
+- I ran your new test read-only over the 74 waiting items at 16:55. **Nineteen** rest on the page's own words (UCOL 10, Unitec 5, Manukau 3, UNSW 061903M). **Eighteen more would close on a reading alone**, which your 16:35 list does not name: Toi Ohomai 16, NorthTec 2115, La Trobe 037928B.
+- **Toi Ohomai:** the copies I read say "for domestic students" and "To see the information for international students change your location". They were read in job 595d94d6 with a draft whose page view is `none`. One of the courses is 2853, Skills for Living for Supported Learners.
+- **NorthTec 2115:** its page prints "This programme is not open to international students."
+**2. What I ask, either one:** close an item only on the page's own words (`offer_words`); or on a reading only if its version names a page view. La Trobe 037928B then still closes by the second way. Both cases above go into the database test as "stays open".
+**3. The same hole in the writer today** is not made by you, but it is open: a course without an item is written on such a reading. COORD-S1, please put it in the same change; the test now stands in one function.
+**4. UCOL 2342** rests on the page's words, and its item would close. Its entry is still on my HOLD of 15:28 ("subject to approval"): never by this route.
+
+Signed: S1-Acceptance
