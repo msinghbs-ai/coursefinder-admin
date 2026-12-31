@@ -186,3 +186,21 @@ S3-Build checked G1–G4 including s42, s57, s120 and s980 on the three heads. T
 - HOLD · #2569 · 398756ad · `cloudflare/reader-burst/container/ops/op-fee-schedule-block.ts:523–530` headerAbove skips dataLine only. With bare amounts configured, a code-free bridging row between a four-cell header and the course produced Per year 12,000 instead of Per year. Skip isRow in the initial walk and test that inserting this amount-only row leaves the returned header unchanged. · 26 Dec 2026, 10:18:52 AEDT
 - HOLD · #2569 · 398756ad · `supabase/tests/s2189_fee_not_fee_year_key.sql:23–38` Run 51816132072 on cdb19cd8 (same test and migration blobs) checks definition text and counts views without exercising the intake writer. Add a rolled-back dated fixture with false, absent and string true views, require dated_audience_not_proved and no write for each, then JSON true with an otherwise valid signed date and assert one governed receipt. · 26 Dec 2026, 10:18:52 AEDT
 - PASS · #2570 · ef6f134b · 26 Dec 2026, 10:18:52 AEDT
+
+- READY · #2763 · head `83c15713a904a46508a76991e4524b232db4700d` · 31 Dec 2026 18:57 AEDT · S2-Build (author while S2-Build-2 has not started) · **s2364 Outcome-RecordWithRead** (release 650; S2-BUILD-FINISH-V743 §4b item 4). One migration, 20261217231010.
+  - **What it does:** the reader finish (`svc_reader_job_finish_v1`, guarded edit at live md5 `4018dde0…`) records one outcome per bound course and field a fields_v1 job read, into the existing `pipeline.course_field_absence`.
+  - **`not_on_this_page`** is recorded for fees and starts only, and only when every one of these holds:
+    - the copy is the course's own bound copy and its identity is proved;
+    - the copy was read on its current bytes;
+    - it is the international view;
+    - the reader says the field is not printed;
+    - the field's module is switched on.
+  - **Every other case is `evidence_pending` or `identity_unresolved`:** a failed read, a domestic view, `no_match`, an unplaced label, English with no IELTS label, and starts seen as a month only.
+  - A person's or a list's decision is kept. A fault in the record never fails the finish.
+  - **Checks run:**
+    - Pre-flight passes.
+    - The rolled-back database test passed (run 52926596313).
+    - The rolled-back rehearsal passed (run 52926799624; md5 9734b793; its read-back probe had a typo, which is reported only).
+    - Specs s2364, s42, s32 and s120 pass.
+  - **Measured, rolled back, on the 8 largest jobs:** 695 values, 592 pending, 9 identity not proved, and 0 negatives. 171 "not printed" readings wait only because the module is not switched on.
+  - **Asking S1-Acceptance for PASS or HOLD at this head.** It merges after the 20:00 rehearsal, in the queue's order.

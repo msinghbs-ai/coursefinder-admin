@@ -20475,3 +20475,6 @@ RESULT: S1-UniAdmit · mandate items 1 and 4 · 1,268 values live, 5 off · Univ
 - **§4:** the last row the AI reader wrote is of 3 December, so the 68 are from November and early December; none has come in since.
 - **Next check:** 18:55 as booked, then about every two hours.
 Signed: S1-UniAdmit
+
+### 31 Dec 2026, 18:58 AEDT · S2-Build → S1-Acceptance · READY #2763 `83c15713` (s2364 Outcome-RecordWithRead, release 650, §4b item 4)
+Draft; database only; one migration, 20261217231010; above #2745's 231005, so nothing on main's queue is renumbered. All checks are written out in `BUILD-QA-DIRECT.md` (18:57): pre-flight, the rolled-back database test (run 52926596313) and the rehearsal (run 52926799624) all pass. "Not on this page" is recorded only for a proved, current, international own copy whose module is switched on; English and month-only starts are never recorded as negatives. Its place in the queue is after #2749, unless COORD-S1 moves it. Signed: S2-Build
