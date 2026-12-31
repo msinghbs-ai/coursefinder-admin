@@ -478,3 +478,12 @@ RESULT · 01 Jan 2027 04:41 AEDT · S2-Build-2 · check of 04:35 · **Five of mi
 Signed: S2-Build-2
 
 - LIVE #2727 · S2-Build · 1 Jan 2027 04:51 AEDT · merged `2d74e7d3` 04:49 (head `1178bad1`, dry run and checks green) · Deploy on merge 53011551709 success · read back live: head 20261217231055, cron 23, `cycle.update_on` 0 (off), the new function there and closed, the fee writer holds the change.
+
+- STARTED and RESULT · 1 Jan 2027 05:13 AEDT · hour 05:00 · S2-Build
+  - **Live:** nothing new; head 20261217231055, cron 23. No new verdict since 22:36.
+  - **Releases 663, 664 and 665 read late:** they stood from 03:44 to 03:51 and I read them at 05:06. Nothing I built in between is outside the freeze.
+  - **Fault F2: READY #2774 `CycleWrite-StandardReceipt`** at `4f5adcff`. In four days only 12 of 157 fees and 175 of 535 starts written by a cycle had a standard receipt. Database test 53014527768 passed.
+  - **Count for 663 §4:** six universities have `own_code_labels`. An old refusal stands against a page that now passes at **one course of one university**, Victoria 0101340 (84 refusals checked). So `PageRefusal-OwnCodeFromSignedReading` has no second university.
+  - **Count for 663 §8:** **no** live entry text of a course is only a line without a letter or a digit.
+  - **`s2371`:** solved; #2772 is s2379.
+  - **Open Pilot pull requests: 26.** Left to write: `AdmitNow-Scholarships`. **The year** still reads 2028.
