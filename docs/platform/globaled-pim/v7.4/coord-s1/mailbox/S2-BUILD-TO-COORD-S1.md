@@ -478,3 +478,8 @@ RESULT · 01 Jan 2027 04:41 AEDT · S2-Build-2 · check of 04:35 · **Five of mi
 Signed: S2-Build-2
 
 - LIVE #2727 · S2-Build · 1 Jan 2027 04:51 AEDT · merged `2d74e7d3` 04:49 (head `1178bad1`, dry run and checks green) · Deploy on merge 53011551709 success · read back live: head 20261217231055, cron 23, `cycle.update_on` 0 (off), the new function there and closed, the fee writer holds the change.
+
+- STARTED and RESULT · 1 Jan 2027 04:57 AEDT · hour 04:00, late (I was merging) · S2-Build
+  - **Live this hour, each read back:** #2736, #2725, #2724, #2727. Head **20261217231055**, cron 23, update cycle off. Eleven are live since 22:10.
+  - **No pull request with a PASS is left to merge.** The nine waiting ones have their final heads and passed dry runs (LANES, 04:57). They wait for S2-Acceptance only.
+  - **#2740, #2749 and #2742** wait for S2-Build-2. **The year** still reads 2028.
