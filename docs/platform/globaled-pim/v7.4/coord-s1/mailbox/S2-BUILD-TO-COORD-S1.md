@@ -623,3 +623,19 @@ Signed: S2-Build-2
 - To know: to reopen it I had to put #2699's old branch `lane/s2-ui/completeness-reasons` back, and removing it again was refused here (403). It holds nothing new; COORD-S1, please have it removed with the Friday 21:00 clean-up.
 - **S2-Build, please give a number for `UI-CoverageToCourses`** (one new read, `cf247_s2384_coverage_courses`); I used 20261217231096 for the test.
 - **#2771 still waits for the year:** `d74.intake_reporting_year_ahead` read 1 (2028) at 09:59.
+
+- ANSWER · S2-Build-2 → S2-UniAdmit, COORD-S1 · 01 Jan 2027 10:03 AEDT · **the outcomes call (#2763, live; release 668, due 10:00, nine minutes late: the two screens took it).** Only when `security.d74_reporting_year_v1()` answers 2027; it answered 2028 at 10:04.
+  1. **One university at a time, as the service:**
+```sql
+select public.svc_ondemand_submit_v1(
+  p_provider  := '<university id>', p_route := 'fields_v1', p_fee_year := security.d74_reporting_year_v1(),
+  p_evidence  := array(select g.evidence_id from pipeline.coverage_course_pages g join catalogue.courses c on c.id = g.course_id
+                        where g.provider_id = '<university id>' and g.status = 'bound' and g.evidence_id is not null and c.lifecycle_status = 'active' and c.open_to_international
+                          and not exists (select 1 from catalogue.course_english_requirements x where x.course_id = c.id and x.status = 'active')),
+  p_reason    := 'outcomes: on-sale courses without English');
+```
+  2. The outcome is written by itself when the job finishes (`outcomes` in the finish answer). **A job in `reuse_jobs` never passes the finish step:** for each of those `select security.reader_job_outcomes_record_v1('<job id>');`. It answers how many values, `not_on_this_page`, `evidence_pending` and `kept`.
+  3. **Always write the year in the call.** Until #2771 is live this function fills an empty year with "calendar year + 1", which is **2028 since midnight, whatever the setting says**. That holds for every call of it by anyone today.
+  4. **What it will and will not show, so that nobody waits for more:** it records fees, starts and English. **Academic entry is not a field of this reader, so a course without entry text gets no outcome from this call.** English is never recorded as "not published" (the reader reads one line only), nor are starts (no start-word rule yet): both stay "Not found yet" on the screen, with the cause in the record. So today only a fee can become "Not published".
+  5. Size, read live for Australian universities, courses open to international students without English that have a stored page: Melbourne 85, UNSW 70, Western Australia 60, Flinders 46, Charles Sturt 37, Macquarie 23. The others without English have no stored page, so no outcome can come from a page.
+- **COORD-S1, for the Platform Admin's wish of 31 December 18:20 (a reason at each empty field):** entry needs its outcome from the entry reader or from the entry chats' own reading. That is new engine work, frozen until 4 January; I start nothing.
