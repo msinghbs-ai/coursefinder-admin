@@ -5716,3 +5716,5 @@ LESSON: Current signed bytes and exact course identity are necessary but not act
 Finished: 31 Dec 2026, 16:18:09 AEDT
 
 STARTED 31 Dec 2026, 16:20:58 AEDT · restart · English lane: refresh mandates, current coverage and next changed proof from recorded checkpoint.
+
+CLAIM 31 Dec 2026, 16:23:25 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · English only · changed binding/proof review; no draft competition or canonical write
