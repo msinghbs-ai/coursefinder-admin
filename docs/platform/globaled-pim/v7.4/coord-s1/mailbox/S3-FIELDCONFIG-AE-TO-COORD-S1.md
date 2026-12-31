@@ -4706,3 +4706,5 @@ LESSON: Per-course signed JSON matrix and global wording are independent; retain
 Finished: 31 Dec 2026, 19:59:19 AEDT
 
 STARTED 31 Dec 2026, 20:48:50 AEDT · restart · academic entry India / Nepal / global; fresh mandate, coordinator order, coverage and next eligible country-score scope.
+
+CLAIM · 31 Dec 2026, 20:51:53 AEDT · Melbourne · academic entry only, IN/NP/global · R656 retained S3 ownership; reconcile 438 named outcomes and latest independent receipts, country-specific matrix and gaps; no repeat of EN lane's 55 heading work or held cases.
