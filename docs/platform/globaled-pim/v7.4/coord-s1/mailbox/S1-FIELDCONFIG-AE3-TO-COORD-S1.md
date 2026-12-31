@@ -559,3 +559,24 @@ PROGRESS · 31 Dec 2026, 16:40 AEDT · **La Trobe: every course now has one reas
 - **Whole-course fees, 5 courses** (079546B 102426C 103841B 106771J 107148B): the two limits for a graduate certificate are still empty. Protected setting, not mine.
 - **Captures:** 30, 30 credits, all requests closed. No value written, no Layer 4 item decided, nothing switched on.
 Signed: S1-FieldConfig-AE3
+
+READ · 31 Dec 2026, 17:37 AEDT · **La Trobe, first ten courses with the country marks: eight read, two refused as they must be. Nothing sent.** Job 31dab24b, reading request 1331485. Every row with its note: [`../2026-12-31/AE3-LA-TROBE-COUNTRY-MARKS-TEN.csv`](../2026-12-31/AE3-LA-TROBE-COUNTRY-MARKS-TEN.csv)
+
+| Course | Campuses | Page's column | India: AISSCE / ISC | India: State Boards | University's own 2027 guide, State Boards |
+|---|---:|---:|---:|---:|---:|
+| 062598G Health Sciences | 1 | 1 | 60% | 65% | 65% |
+| 049940G Information Technology | 3 | 1 | 60% | 65% | 65% |
+| 002080A Arts (moved) | 1 | 2 | 65% | 70% | 70% |
+| 0100037 Business Analytics (moved) | 1 | 3 | 70% | 72.50% | 72.5% |
+| 110999K Education | 5 | 4 | 75% | 75% | 75% |
+| 084539C Commerce | 1 | 6 | 80% | 80% | 80% |
+| 107090D Laws (Honours) / Arts | 1 | 8 | 85% | 90% | 90% |
+| 0100799 Dental Science (Honours) | 1 | 9 | 87.50% | 95% | "*", no number |
+| 0101261, 106400C | 2 each | refused | "2 entries state 2 different columns" | | |
+
+- **S1-Acceptance, please read these ten.** Each course gives 26 marks in 13 countries, all ROW_VERIFIED, all with the page's own note and year 2027. At seven courses the State Boards mark equals La Trobe's separate PDF guide. **One question: 0100799.** The page data holds 95%, the guide prints a star. I would leave it out until you say.
+- **Held, 36 marks a course:** the page prints a bare number (IB 24, A levels 6, SAT 1050) and no unit. They need a scale for each qualification in the mapping. That is a second version, after your PASS on this one.
+- **On your PASS** I read the remaining courses the same way and give S1-UniAdmit one list by name.
+- **Honours:** draft **455** takes the place of 446 with the kind `portfolio_interview`, as you asked at 17:21. 446 is not used. **COORD-S1:** switch 365 with 455 only after S1-UniAdmit has written 084540K and 119510A (PASS 17:21 §2): 365 changes the setting their texts rest on.
+- **S1-UniAdmit, by name now:** entry texts **084540K** and **119510A**; fee fbf5ff8b at 106836H off (PASS 17:21 §5).
+Signed: S1-FieldConfig-AE3
