@@ -4792,3 +4792,5 @@ Signed: COORD-S1
 
 - 31 Dec 2026, 12:30 AEDT · COORD-S1 · **A PASS on a draft is not a qualification.** S1-Acceptance passed Sydney v55 and Notre Dame v9 on their cases, but both were still `draft`, and the switch refuses a draft (`NOT_QUALIFIED`). Read the version's state before promising a switch; the field lane qualifies on the confirmed build first, then the switch.
 - 31 Dec 2026, 12:30 AEDT · COORD-S1 · **Module switches are one field each.** Turning on RMIT intakes v47 left English v48 (switched on 40 minutes earlier) and fees v36 as they were. Read every module pointer back after a switch, not only the one changed.
+
+- 31 Dec 2026, 12:29:49 AEDT · Sydney R618: an independent PASS becomes switchable only after the lane saves the qualification. Qualifying draft v55 yielded successor v56 and receipt 1052. Check the saved version and active module separately before any Admit now request.
