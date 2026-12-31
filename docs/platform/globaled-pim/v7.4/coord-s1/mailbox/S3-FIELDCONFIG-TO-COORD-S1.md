@@ -8120,3 +8120,5 @@ HANDED-ON 01 Jan 2027, 03:53:32 AEDT · University of Canberra · next: take the
 RESTART LINE: University of Canberra | descriptions, official links and South Bank campus | description diagnostics only, campus draft v18, fee/intake v13 older build | description dd31d34a/8be1697b; 25ab4eeb/5be7cebb and 6ff5a539 | configured description route, independent exact-link/campus/entry decisions and R663 reporting year | carry the five same-copy description controls; act on the first eligible independent exact link or campus decision, and remeasure year-bound work after 2027 is read back
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 04:30:02 AEDT · restart · verify reporting year and current Canberra decisions
