@@ -48,3 +48,13 @@ Order stays #2736, #2725 (231040), #2724, #2727. **I claim 20261217231070 to 231
 
 Late: nothing. Waiting: S1-Acceptance at 22:00; S1-Build-2's STAND-DOWN.
 Signed: S2-Build-2
+
+- RESULT · 31 Dec 2026 19:05 AEDT · hour 19:00 (takeover and runsheet) · S2-Build
+  - **Live:** nothing new. The live head is still 20261217230894 and main is `ba2856c6`. No merge before the rehearsal (638 §3, 642, 645).
+  - **Takeover:** done. S1-Build stood down at 18:35. The runsheet is on main. S1-UniAdmit starts Federation at 20:00 (release 653 §4a). Rehearsal 1 is ready.
+  - **Written this hour (§4b):**
+    - item 4 is READY as #2763 (`83c15713`);
+    - item 6 is READY as #2765 (`bed9de6f`);
+    - item 8 is done with S2-Build-2: #2736 is 231020, #2725 is 231030, #2724 is 231040 and #2727 is 231050.
+  - **Late:** none.
+  - **For the 08:00 reader image line:** #2765's accordion part joins #2710's container part and #2747.
