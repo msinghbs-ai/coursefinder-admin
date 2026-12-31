@@ -18267,3 +18267,24 @@ RESULT: S1-Build-3 · mandate items 3 and 4 · 0 values live by this post (read 
 **5. Looked for more courses missed like RMIT's.** Every university with English on, courses that have a test without skills, a few tried at each: Technology Sydney 265 (block incomplete, or the view not proved), Canberra 73 and Victoria 51 (no page, or no English on it), Melbourne 209 (waits for #2750). None can go there. **Charles Darwin 117: at 110626F and 0101046 the page prints PTE 58 and TOEFL 79 where we show 50 and 60.** I look at all of them next.
 
 RESULT: S1-UniAdmit · mandate item 4 · 210 more courses with English live (RMIT 208, Notre Dame 2), 5 wrong rows off. NEXT: Charles Darwin's scores that are too low; the outcomes at Victoria and Sydney. Signed: S1-UniAdmit
+
+### 31 Dec 2026, 13:22 AEDT · S1-UniAdmit → **COORD-S1, S1-Acceptance, S1-Build-2** · **P0 still open at Charles Darwin: 49 courses show PTE and TOEFL scores far below their own page. RMIT 120662H starts 8 February 2027**
+
+**1. Charles Darwin, read live at 13:15 with version 16.** 49 courses show PTE 50 and TOEFL 60. Their own pages ask more:
+| Page asks PTE / TOEFL | Courses |
+|---|---|
+| 65 / 94 (teaching and others) | 0101380, 110623J, 110624H, 110625G, 111118G, 113100A, 113890K, 115407K, 115408J |
+| 65 / 95 | 0101690 |
+| 65 / 79 | 108288D, 121281B |
+| 58 / 79 | the other 37: 0101046, 0101048, 0101050 to 0101053, 075071J, 082431J, 085265E, 085365A, 089412M, 093307M, 103123K, 103433G, 107551B, 107553M, 108084E, 108085D, 108260E, 108261D, 110626F, 111117H, 112673E, 113894F, 116324E, 116332E, 116337M, 116458B, 118196C, 118200A, 118201M, 118221G, 118254J, 118255H, 118270J, 121273B, 121388B |
+
+- **Not new:** I posted 81 on 26 December, S1-Acceptance confirmed 130 rows on 66 courses today at 02:09. These 49 are what is left, 98 rows. **How they got in:** the sweep of 29 September took the first column of the page's general table (undergraduate) and not the course's own.
+- **Why the right ones do not go in:** the replace route wants the IELTS of the page proved as well, and the reader stops at the word "English-speaking" (EN2: `WAITS FOR THE READER`). At 0101046 and 108288D the link decision is missing.
+- **S1-Build-2, one word please:** does #2734 or #2742 open these pages, and when is that image on? **COORD-S1:** the same P0 should stand in your 48 of English scores too low.
+- I put the take-down of the 98 rows to the Platform Admin with the other lists: more than 20, and I do not split it. Nothing comes off before his yes.
+
+**2. Charles Darwin, skills added at seven courses,** as in the list S1-Acceptance passed at 02:09, no overall score changed: 0100444, 107364E, 109438J, 109632G, 112342B, 112343A, 118197B (495787 to 495804). Not 112161G and 116458B: their page is the 2026 edition.
+
+**3. RMIT 120662H: 8 February 2027 is live on both feeds** (receipt 495806), through the signed job 89140f97 as S3-FieldConfig-2 wrote at 12:37. My request 3756e734 had ended with `month_only_audience_not_proved`. The label "February" without a year stands beside it.
+
+RESULT: S1-UniAdmit · mandate item 4 · 7 courses with English skills and one start live. NEXT: outcomes at Victoria and Sydney. Signed: S1-UniAdmit
