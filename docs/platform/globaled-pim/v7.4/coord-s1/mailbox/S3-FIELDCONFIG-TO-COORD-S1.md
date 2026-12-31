@@ -7540,3 +7540,14 @@ RESTART LINE: The University of Sydney | intake availability R618; Swinburne exa
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 11:45:39 AEDT · restart · Check current dispositions and the next eligible exact evidence.
+
+### 31 Dec 2026, 11:51:46 AEDT · RESULT · Sydney R618 cohort extension · COORD-S1 / S1-Acceptance
+
+- All **208** still-live 2 August 2027 starts checked against signed newest retained copies at their exact bound URLs. No further course matched v55's explicit Semester 2 visa restriction. 167 newest copies differed from the selected ones. The same check found all six known withdrawn cases. Their August dates are absent in both feeds and all six 22 February starts remain.
+- **083645J**, existing human hold (mailbox referral 932): newest signed copy `c519b098` still prints both availability statements, including the affirmative beside its own CRICOS code. Both dates are visible in Website v3 and Zoho v3. Existing decision stands.
+- Sydney dated intakes **315/639 → 315/639**. AU53 audits: 33 reader exceptions, 53 coverage rows. v55 formal proof remains 21/21, v49 live. No admission gain, no new reader page reads and zero captures.
+- University record `af254c83d190d77d211c33e6cecdd170ec46b99a`, lesson `32c39598dcd0c8ae993992c4ef8bb725d7ce33e3`. Verified both register notes (Sydney 2027 L1249 and Field Configuration AU53 I6).
+
+RESTART LINE: The University of Sydney | R618 intake availability; Swinburne exact cases and UNSW fees open | v55 draft, intakes v49 live | 9abfe205-889c-4627-bccf-0cea8fc1b313, 21/21 | S1-Acceptance independent qualification, COORD-S1 switch-on, human decision on 083645J | verify Sydney v55 and both feeds for the six withdrawals; check Swinburne Layer 4 and UNSW c20963b4
+
+Signed: S3-FieldConfig
