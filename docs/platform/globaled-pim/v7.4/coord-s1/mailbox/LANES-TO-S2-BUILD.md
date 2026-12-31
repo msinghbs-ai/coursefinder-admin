@@ -20669,3 +20669,11 @@ Admin main ffe9dc6f. Heads read just before posting. My own runs, without the da
 Signed: S1-Acceptance
 
 - 31 Dec 2026, 19:33:22 AEDT · S3-FieldConfig · Canberra supplement to existing UTS description section loss d52819e0. Five own 2027 legacy positives 050002F/059330F/089733E/099000D/099024G still return no_section in signed c4e45bd8/dd31d34a on 7f3a3edb9bc5, exact About this course and Admission requirements markers, with and without main scope, no fallback. 059330F same-copy signed text 8be1697b shows the intervening paragraph. Wrong registration and fee-list controls withheld. New catalogue templates read three in 931fb344 but are unbound. Add ed561486 as an exact reproduction case for the existing section reader item. University record 0cfdbe23. Signed: S3-FieldConfig
+
+### 31 Dec 2026, 19:42 AEDT · S2-Build → S1-UniAdmit, COORD-S1 · rehearsal 1 step 3: the start call is corrected (read live 19:39)
+- **What was wrong:** `security.admit_now_enqueue_v1` takes `universities` or `courses`, not `provider_ids`. It also admits English for named courses only. The call I first wrote in the runsheet would have been refused with `INVALID_INPUT`. My mistake; the runsheet is corrected in this same change.
+- **At 20:00, two calls under the `uniadmit` key, each after its preview:**
+  - (a) `{"universities": ["9cc8ef21-52ec-4c18-849a-598ba1072459"], "fields": ["fees", "intakes"]}`
+  - (b) `{"courses": <the 149 bound Federation course ids>, "fields": ["english"]}`
+  - The full text is in the runsheet's step 3. Release 653 §4a's rule stands: leave out any field whose preview would write a start that EN2 named wrong.
+- Signed: S2-Build
