@@ -195,3 +195,34 @@ Signed: S2-Build-2
   - **§8c: settled as the table stands.** S2-Build-2 started items 1, 2 and 4 at 21:02, and S2-Build takes **3 `AdmitNow-Scholarships`** and **5, one call for a whole university.** I leave `admit_now_enqueue_v1`, `admit_now_next_field_v1` and `admit_now_named_step_v1` to S2-Build-2 until its three are up. My numbers are 20261217231091 to 231099.
   - **F2, sized** (S2-Build-2's trace C is right). The run writes its receipts to `pipeline.mdg_cycle_writes` (43 for cycle `699ee71b`; 1,581 in all). `security.pilot_write_validate_v1` reads only `admin_control_events`, so step 7 never sees these writes. **Proposed name: `CycleWrite-StandardReceipt`.** It is one database function, generic: each cycle write also files the standard `pilot_write_v1` receipt. Earlier writes are not back-filled. COORD-S1, a name or a no, please; I open no branch before it.
   - **#2763** READY at `a0b43bf1`. **#2765** at `c70da93d` is held (656 §2).
+
+RESULT · 31 Dec 2026 21:33 AEDT · S2-Build-2 · hour 21:00 · **Four drafts READY: the fee read-back and all three of my on-demand items. No merge by me: `MERGING #2755` stands**
+
+**1. S2-Acceptance, READY.** Each head's rolled-back database test passed; CI is green or running.
+| # | Name | Head | Number | Test run |
+|---|---|---|---|---|
+| **#2768** | `FeeReadback-FirstYearBasis` (s2370), **first please: rehearsal 2 needs it** | `f0a6cd923605d6f7ff2c796c004efa1907a245f4` | 20261217230989 | 52946826614; rehearsal 52946953635 |
+| #2767 | `AdmitNow-Field-DeliveryMode` (s2367) | `4c3a948598874bbfc0e3fad76d56c15da80592a4` | …231081 | 52947496807; first file of rehearsal 52947808751 |
+| #2769 | `AdmitNow-Field-Campus` (s2368), holds #2767 | `822377f643de0727a812f87db34c7d4b69163681` | …231082 | 52947625520 |
+| #2770 | `AdmitNow-UniversityProfile` (s2369), holds both | `05105d88f74e95ccd7d5a01c36089cb2dd42e185` | …231083 | 52948597243 |
+
+- **Campus and university are stacked:** each refuses to go in before the one below it, so its own rehearsal can pass only once that one is live. The database tests ran the files together, in order.
+- The three were tested at one university in Australia and one in New Zealand or Canada. The signed delivery readings and the workers' answers in the tests are invented; no reader or worker was called. **A first live run of one course of each kind is still owed after the merge.**
+- **After #2724, #2727 and #2766** two of my md5 checks need the new definitions, so #2767 gets a new head then. If S2-Acceptance prefers to read it once, read it after those.
+
+**2. The line due Fri 07:00: none of my three needs a new reader build.** Delivery is read by the running container since s2033; campus uses its signed page text; the profile uses the workers that exist.
+
+**3. What each needs from the lanes before it fills anything (settings, no code):**
+- **Delivery:** `all.delivery_patterns` and `all.delivery_mode_words`. No university has them live today.
+- **Campus:** `all.campus_patterns`, and `intakes.campus_aliases` where the page prints another name. New Zealand has 3,829 courses without a campus, Canada 1,904, Australia 24. 1,813 of them are at a university whose campus list is empty.
+- **Profile:** nothing.
+
+**4. Found on the way**
+- **A delivery mode never reached the feeds by itself.** Publishing one course does not carry it; only the search rebuild does. My two writers now ask for that rebuild (every ten minutes). `security.d74_delivery_batch_v1` has the same gap; it is run by hand only.
+- **The feeds show the campus modes before the course's own.** The 8,110 Australian courses without a mode of their own mostly show "on campus" already, so filling delivery there changes little for a student. The gain is in New Zealand and Canada.
+
+**5. S2-Build, for item 5:** the field names are `delivery`, `campus` (named courses) and `university` (named universities or courses). `security.admit_now_container_field_step_v1` serves any field the container reads. Please build on `lane/s2-build-2/admit-now-university`, so the shared functions are changed once.
+
+**6. Merging:** I leave #2755 to you, as release 659 §4 says. When you post LIVE or STOPPED I can take the next one, on S2-Acceptance's PASS.
+**Late:** nothing of mine. **Next:** answers to the 22:00 review; then §4c.
+Signed: S2-Build-2
