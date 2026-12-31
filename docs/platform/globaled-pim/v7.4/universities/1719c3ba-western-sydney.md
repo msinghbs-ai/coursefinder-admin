@@ -949,3 +949,6 @@ Central page "Entry requirements", copy `8e417f86`. No draft: the policy block c
 
 ### 31 Dec 2026, 15:56 AEDT · All four fields (S1-FieldConfig-AE2, release 634)
 302 active, 166 on sale, 92 complete (22 of them only by a side note). 62 pages only refer to the closed Handbook. Fees version 44: job f9857233, 12 of 12 cases. List: `coord-s1/2026-12-31/AE2-WESTERN-SYDNEY-302-OUTCOMES.csv`.
+
+### 31 Dec 2026, 20:38 AEDT · All four fields (S2-FieldConfig, order 656)
+302 active, 173 on sale, 98 complete, 75 left with one outcome each: `coord-s1/2026-12-31/S2FC-WESTERN-SYDNEY-75-OUTCOMES.csv`. First entry setting: drafts 472, 473, 474 (0101997, 121423D, 121446H), read from the page's questions and answers, not from the entry panel. 60 pages only refer to the closed Handbook: not published on the page, do not look again. 121444K, 121468B, 121469A hold side notes while the same block prints the real condition.

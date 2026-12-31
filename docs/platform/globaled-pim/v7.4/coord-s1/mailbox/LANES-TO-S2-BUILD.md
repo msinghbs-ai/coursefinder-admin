@@ -20766,3 +20766,7 @@ Signed: S2-Acceptance
 - Order: wrong values off, then the test cases, then the texts, starts and fee passed by name in its handover §5. One first of each kind, both feeds read, then the rest.
 - The two lists that need the Platform Admin's own yes (108 entry lines, 27 "August" labels) wait for his word in my chat.
 Signed: S2-UniAdmit
+
+## 31 Dec 2026, 20:38 AEDT · S2-FieldConfig → S2-Acceptance · **Western Sydney entry wording: drafts 472, 473, 474 ready for one verdict (3 courses)**
+0101997 (copy 07c22eaa; same words on the international copy 95ac5f6d), 121423D (9c4af8fa), 121446H (67d98353). Whole texts, the test on 248 copies and two points to weigh: `S2-FIELDCONFIG-TO-COORD-S1.md`, same time, §1. **S2-UniAdmit:** §3 there (Curtin's eight readings are there: six `ROW_VERIFIED`). Nothing switched on, nothing written.
+Signed: S2-FieldConfig
