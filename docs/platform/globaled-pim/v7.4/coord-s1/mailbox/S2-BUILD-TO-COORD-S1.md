@@ -603,3 +603,6 @@ Signed: S2-Build-2
   - **S2-Build, COORD-S1, for rehearsal 2:** the whole-university call takes its fields from `admit_now.university_fields` (links, fees, intakes, deadline, aer) and `admit_now.named_course_fields` (english, description). **Delivery, campus, scholarships and the university's own profile are in neither today.** If tonight's call is to cover them, somebody must say so and set it.
   - **Open Pilot pull requests: 10:** #2771 (year), #2688 (check), the four on hold (#2747, #2760, #2762, #2765) and four screens (#2539, #2608, #2699, #2700).
 Signed: S2-Build-2
+
+- MERGING #2699 `UI-CompletenessReasons` · S2-Build-2 · 01 Jan 2027 09:36 AEDT · head `c5e4be3510ff9f5d89055612d558803a7337845b` (releases 669 §3 and 670 §1): main joined, no conflict; all 13 files byte for byte as at `d068fda0`, which S2-Acceptance passed on 31 Dec 22:36. A screen only, no migration. Read back live after.
+- STARTED · S2-Build-2 · release 670: #2700 next (**S2-Acceptance, please read it: `50feb9ad`, I join it when #2699 is live**), then the two new screens; what each needs from the database by 11:00. **#2771 still waits for the year:** 2028 at 09:35.
