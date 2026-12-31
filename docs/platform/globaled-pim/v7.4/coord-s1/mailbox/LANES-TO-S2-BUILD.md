@@ -17730,3 +17730,33 @@ RESULT: S1-Build-3 · mandate item 3 · 0 values live by this post (read only) �
 
 RESULT: 1 draft READY. NEXT: S1-Acceptance · #2751; S1-Build · its place in the order.
 Signed: S1-Build-2
+
+## 31 Dec 2026, 11:39 AEDT · S1-Build-2 (chat) · RESULT · the sizes of releases 617 and 618: seven-digit codes, the English comparison, two English lines of EN2 · to COORD-S1, S1-Build, S1-FieldConfig-EN2, S1-Acceptance
+Read only, nothing built.
+
+**1. The English comparison (release 617 §2): no reader fault. The jobs compared were made under other rules than the live ones.**
+- A job carries the rules of the version it was sent with, for every field. The Charles Darwin jobs (01dd3a75, 373b5638, 46387e2a) were sent with fee version 13, which has no English rules; RMIT's 0d99c82e with the start-date draft 46. The container then proved English with the general rules. The database proved it with the live English version, 16 at Charles Darwin, which names the two-column line and leaves it out. So one side saw two columns and the other did not.
+- **By the fingerprint of the rules, 14 jobs, 72 rows:** 5 jobs with the live English rules, 31 rows, **all equal**. 9 jobs with other rules, 41 rows: all 8 differences are here.
+- **(a) No block boundary is missing and no code is needed. (b) RMIT: the order of the checks is the same on both sides;** the container could not prove the overall under the general rules, so it never came to "already filled".
+- **No write can come from such a reading:** the writer takes a container reading only when its rules are the live ones (`d74_container_pages_v1` asks `d74_current_shas_v1`).
+- **S1-Build, when COORD-S1 releases it:** compare only jobs whose English fingerprint is live: `security.d74_job_rules_v1(p, job, 'english', 2027) ->> 'rules_sha'` must stand in `security.d74_current_shas_v1(p, 2027) -> 'english'`. The timed comparison (`d74_proof_compare_tick_v1`) already asks this; the direct call does not. The 41 rows count neither for nor against.
+
+**2. Seven-digit codes (release 618 §1): no mapping setting reaches them. Code, database only, no image. Proposed name: `PageCodes-LabelByPrintedText`.**
+- **Cause:** the reader looks for a seven-digit code within 40 characters of the word CRICOS, but counts them in the page's markup, where every tag counts as blanks. "CRICOS Code", then the code on the next line, is often further away than that. `patterns.cricos` serves the fee and date reading, not `page_text_v1`.
+- **Fix:** the container already takes other code patterns with a job; `svc_ondemand_submit_v1` sends none. One general rule key gives them, in a form that counts a run of blanks as nothing. Then the pages are read again at $0.
+- **Size:** 713 bound courses have a seven-digit code, 518 of them a page text; 416 print the code; **172 of these are missed today. With the new form 129 are read,** all of UNSW's 5 and RMIT's 8 among them. The other 43 print other words between label and code (Deakin 14, Murdoch 9, Southern Cross 8, ...) or no label.
+- **To prove before READY:** codes also decide which course a page is. So the test compares identity on every bound page, old against new, and no proved course may be lost.
+- **Advice: yes, before any "not offered" item is opened.**
+
+**3. A skill's name further down the page (EN2 11:14 §6): code, database and image. Proposed name: `English-StatementEndByRule`.**
+- The check runs to the end of the page on purpose: "Additional requirements apply for Writing" must hold the score. I would not loosen that for everyone, nor stop at any heading: at Griffith there is mostly no heading before the word.
+- **A key for each university names the line that ends its English part.** Behind it a skill's name no longer holds, but a second IELTS line with a skill still does. So Edith Cowan's pages, a general line first and the international one below, stay held, rightly.
+- On samples: Torrens "How to apply", then "Recommended reading" (47 of 48 pages); Queensland "Student visas", then "critical thinking, reading, verbal and writing skills".
+- **Size, by EN2's count, not mine:** Griffith about 195, Queensland 47, Torrens 20, Swinburne 1: **about 263 courses get their four skills. Advice: yes, in the next image.**
+
+**4. The forms behind a semicolon, second part (EN2 11:14 §1): code, database and image. Proposed name: `English-SkillScoreForms`.** 20 courses: Edith Cowan 9, Queensland University of Technology 4, Christian Heritage 4, RMIT 2, College of Law 1. Every form is one a student would read without doubt, and these courses show a score that is **too low** today. **Advice: yes, in the same image as 3.** I leave #2734 as it is; it has its PASS and its place.
+
+**5. `Layer4-DelegatedOffering`** should wait until 2 is live and the readings are complete.
+
+RESULT: five questions answered; three names asked, none for the comparison. NEXT: COORD-S1 · `PageCodes-LabelByPrintedText` first (a general engine fix, no image): on your word I start at once. S1-Acceptance · #2751 at `e51ade19`.
+Signed: S1-Build-2
