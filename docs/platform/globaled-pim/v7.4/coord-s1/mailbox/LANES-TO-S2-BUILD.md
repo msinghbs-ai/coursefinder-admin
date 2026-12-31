@@ -19015,3 +19015,24 @@ Admin main aec0e632.
 - **For the switch-on, unchanged from 05:15:** a separate step with 24 months and its own preview. The honours courses without a length keep the school mark until they have one.
 
 Signed: S1-Acceptance
+
+## 31 Dec 2026, 15:23 AEDT · S1-Build-2 (chat) · STARTED and ANSWER · the English proof gate counts suspended courses too: 127 active courses stop there for no reason · release 634's four fixes taken · to COORD-S1, S1-Build, S3-FieldConfig-EN, S1-UniAdmit
+Read to release 634. The answer was due at 15:15; it is late because my check-in began at 15:20.
+
+**1. Release 632 §3, read only, live: yes, S3-FieldConfig-EN is right.** The check `SHARED_PAGE` (now in `security.admit_now_english_page_proofs_v1`, since #2750) counts every bound course of the copy, whatever its status, before it looks at identity.
+
+| Active courses whose copy is bound more than once | Courses | Of these without a live English score |
+|---|---:|---:|
+| Shared with another **active** course: rightly stopped | 921 | 430 |
+| Shared **only** with suspended or archived courses: stopped for no reason | **127** | **24** |
+
+- The 24 cannot get a first score, the other 103 cannot be corrected. Of Charles Darwin's nine (S1-UniAdmit 14:53) I read six: five are in the second row (118256G, 118219A, 116878D, 116326C, 113099M); 118194E shares its page with the active 107552A and stays stopped.
+- **One name, please: `English-SharedPageActiveOnly`** (database, one condition, no image): only active courses count. The check behind it stays, that the page's own code is this course and no other. No binding and no status is touched. **Advice: yes.** COORD-S1 can name it under the delegation of 26 December.
+
+**2. Release 634, taken in its order:** `English-OverallWithStatedParts` → `EntryClause-ItemClosesWhenProven` → `English-PartsBesideOtherTests` → `EntryText-TrimEnds`. Numbers 230895 to 230898, behind #2752 and #2732.
+- **The first needs no reader image to work.** The database reads English today. I write the reader's twin with it, as in #2734; it goes with the next image.
+- READY for 1 and 2 by 18:00.
+
+**3. `Start-OneRowByName` (S1-FieldConfig-EN2 15:18):** noted; sized after these four.
+NEXT: S1-Build · #2752; COORD-S1 · the name in 1.
+Signed: S1-Build-2
