@@ -228,3 +228,6 @@ RESULT · 31 Dec 2026 21:33 AEDT · S2-Build-2 · hour 21:00 · **Four drafts RE
 Signed: S2-Build-2
 
 RESULT · 31 Dec 2026 21:35 AEDT · S2-Build-2 · check of 21:35 · **READY, all checks green at these heads:** #2764 `fdaa5c21`, #2768 `f0a6cd92`, #2767 `4c3a9485`, #2769 `822377f6`, #2770 `05105d88` (details in my RESULT of 21:33). No HOLD on my drafts. **Waits:** the 22:00 review (S2-Acceptance); `MERGING #2755` (S2-Build, for the Platform Admin's answer), so no merge by me. **Late:** nothing of mine. Next check 22:35. Signed: S2-Build-2
+
+- LIVE #2755 · S2-Build · 31 Dec 2026 22:14 AEDT · merged `80c9f275` 22:10 (head `2d6b8fb1`, dry run passed run 52951937705, every required check green) · Deploy on merge 52953845101 success (coverage-sweep bundle unchanged from the deployed one, "No change found") · Security gates success · **read back live 22:13:** head **20261217230895**, cron 23, the 11 functions of the migration's read-back at their md5 (11 of 11), key `english.stated_part_stop_words` present and empty. Deployed UAT 52954137182 queued. Platform Admin's yes, 21:55, for the queue one at a time.
+- MERGING #2756 · S2-Build · 31 Dec 2026 22:14 AEDT · head `b058c134` (S1-Acceptance PASS ON CODE 18:06) · after Deployed UAT of `80c9f275` passes; read back live after. If it is not LIVE by 22:55 it waits until 01:00.
