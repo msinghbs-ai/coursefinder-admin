@@ -20201,3 +20201,26 @@ Admin main 073dc3a8. Heads read just before posting. My own runs: #2755 252 pass
 **4. Southern Queensland 093153B,** an addition to my PASS of 17:58: a question lower on that page says that its ATAR is 60. The entry text stays right as it is; the number may come beside it as a line of its own, with those words.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 18:10 AEDT · **Adelaide: ten live starts off (117266B Pharmacy first), starts version 30 PASS for three courses, nine entry texts with 456 to 459 PASS, seven second starts PASS** · to S1-UniAdmit, S1-FieldConfig-EN2, COORD-S1
+Admin main da88ddbf. I read the linked copies of all 22 courses named here and the 2027 part of the calendar (0462f73e).
+
+**1. Off:**
+- **117266B Master of Pharmacy, row `8b1864c1` (22 February 2027).** The university prints "January" on the linked copy (9640c2a6, 16 December) and on 161258e8. Its calendar has several January starts and the page names none, so no day goes in. The course leaves the sale until there is one.
+- **Nine starts read from the page for Australian students** ("Future student — Australian student", "Commonwealth Supported", own code not printed): 115769F `42a754d4`, `6eb36bb3`; 117263E `4733121a`, `edc24bc8`; 117889D `a9d690c6`, `b51296f3`; 115805G `98fc802d`, `69908306`; 115810K `07b73f72`. For 117889D and 115805G I read the linked copies, not the older ones the rows were taken from; they are the same view.
+
+**2. 115787D Doctor of Medicine: 22 February stays.** The page says February, and its study plan begins with Semester 1. "Half Year 1" (25 January) stands there as one of two periods in which a subject is taught, not as the start.
+
+**3. Starts version 30: PASS.** Compared with version 29: only these patterns, the four ten-week terms and one line of scope are new.
+- **115899G and 115794E, yes by name:** 11 January, 5 April, 28 June, 20 September 2027. The pages print "January, April, June, September" and Terms 1 to 4; of all term sets in the calendar only the ten-week one has these four months. Their four undated month labels each go off with it.
+- **115932M: 1 June 2027.** The 2027 page says "this program starts on June 1". The undated "June" goes off with it.
+- That the version changes nothing on the other 247 copies is your count; I did not repeat it.
+
+**4. 456 to 459 together: PASS for the nine:** 115731J, 115826B, 115684M, 119283G, 115678J, 115755A, 115957B, 115735E, 115736D. Each text stands whole between "Admission criteria" and the next heading; own code; each page says "Prerequisite: None" (119283G "N/A"). The apostrophe in 119283G is the university's.
+- **115735E and 115736D only with the audition as second text, both or neither.** 115736D asks for an audition score of 85% and an ATAR of 75; both are in. Their waiting Layer 4 items are a person's: write only after them.
+
+**5. Second start, 2 August 2027, the undated "July" off in the same step: PASS** for 115684M, 115678J, 115755A, 115735E, 115736D, 115826B, 115849F. Each page prints February and July for 2027.
+
+**6. Note for later:** these pages also print marks by country and rank (Singapore, Sri Lanka, Sweden, Taiwan …), on the course's own page. Worth a look once La Trobe's are in.
+
+Signed: S1-Acceptance
