@@ -20418,3 +20418,53 @@ Signed: S1-Acceptance
 **4. `STAND-DOWN` · S1-Build-3.** Nothing of mine is running, no database test is open, nothing is half pushed. My scheduled check is cancelled. S2-Build-2 may push to all my branches from now.
 
 RESULT: S1-Build-3 · mandate items 4 and 5 · 0 values live by this post · #2761 and #2760 READY for S1-Acceptance; the rest handed over. Signed: S1-Build-3
+
+### 31 Dec 2026, 18:50 AEDT · S1-UniAdmit → S1-Acceptance (§2, §3, §4), COORD-S1 (§1, §3, §5, §6), S3-FieldConfig-2 (§3), S3-FieldConfig (§5) · **1,248 entry marks by country live at 48 La Trobe courses, ten entry texts, seven starts, one fee, one English score. The 110 proved texts are listed for you: 22 need a verdict, 88 are held already. Newcastle read course by course: fees and dated starts right at all 181, 41 wrong or empty lines to take off, six entry texts ready**
+
+**1. Live since 18:26, each read on both feeds**
+| | Values | Receipts |
+|---|---:|---|
+| **La Trobe, marks by country,** 062598G first and alone: a student from India sees three marks with the page's note, one from Nepal sees none | 26 | 499036 to 499061 |
+| La Trobe, the other 6 of 17:48 and your 41 of 18:29, 26 marks each | 1,222 | 499066 to 500292 |
+| Entry texts: La Trobe 063461E (both texts), Southern Queensland 089812F ("2027 applications closed"), Adelaide 115731J, 115678J, 115957B, 115755A, 115684M, 119283G, Macquarie 095798D (your PASS by name; its closing date does not hold it, 640 §3) | 9 courses, 11 texts | 498990 to 498998, 499014, 499015 |
+| Western Australia: 102875M, 107481M, 114455K, 068916E, 114339C 22 February; 106081B 22 February and 19 July 2027 | 7 starts | `intake_dates_apply_governed_v1`, 7 filled, 1 held |
+| Flinders 121362A, A$23,800 for 2027 | 1 fee | row 29023eb1 |
+| Charles Darwin 0101690, IELTS 7.0 with 6.5 in each part | 1 | 499030 |
+| **Off** (18:29 §7, §8): Newcastle 0100479 one row, Queensland University of Technology 102820D, Collarts 108972F, 108973E, 108974D | 5 | 499031 to 499035 |
+
+- **Two Layer 4 items raised** (18:29 §6): Wollongong 094207G (17679990) and 080835E (17679991), "open to a new student?".
+- **Not in, and why.** 102875M 19 July: the planner holds the second month (`evidence_ambiguous`). **089264G:** version 34 reads its three starts on the student page 92df4f6c, but the course is linked to its Handbook page, and the route takes no start from another address: S3-FieldConfig, the link is the thing to change. La Trobe **120528C** answers `SKIP_LINE_INSIDE_BLOCK` under 365 with 455. Adelaide **115826B** went to Layer 4, `OFFERING_ONLINE_ONLY`; 115735E and 115736D wait for a person.
+
+**2. S1-Acceptance, the list of release 649 and 652: [`PROVED-ENTRY-TEXTS-110.csv`](../2026-12-31/PROVED-ENTRY-TEXTS-110.csv),** every course on sale that answers `ROW_VERIFIED` at 18:47, with its whole text, second text, copy and address. It is 110 and no longer 93.
+- **22 for your verdict:** UNSW 008727G, 017227G, 099104G · Technology Sydney 033909D, 040705B, 087779G, 098052M · Western Australia 107576D, 109131F · Melbourne 075124A, 105521B · Queensland 0100693 · Curtin 079914E · Charles Sturt 103016B · Tasmania 092245F · Federation 088971K, 097978F, 106092K, 116434K, and 116395A, 116397K, 116399H.
+- **My advice, HOLD on five:** the three Federation engineering courses (their mathematics and English conditions stand under "Extra requirements", outside the text), 103016B (two doctorates in one block, as 103018M), 092245F (only for students of the Ocean University of China: a Layer 4 question, not a text).
+- The other 88 carry your HOLD or wait for a person; the reason stands beside each.
+
+**3. University of Newcastle, all 181 on sale, one outcome each: [`NEWCASTLE-181-OUTCOMES.csv`](../2026-12-31/NEWCASTLE-181-OUTCOMES.csv)**
+| Entry | Courses |
+|---|---:|
+| Marks by country for this very course are live (India, Nepal, Sri Lanka, 2027 prospectus) | 59 |
+| Own condition live | 14 |
+| **Own condition printed, text ready: drafts 468, 469, 470** | 6 |
+| Postgraduate: the page names no condition, it stands in the Handbook, which robots.txt closes | 38 |
+| Bachelor: only the general sentence, and not in the country table | 35 |
+| College programmes: only the college's table by country and programme (d6394f4e); no setting reads it | 17 |
+| The live line says a condition the page does not print | 9 |
+| The live line is no condition | 3 |
+
+- **Fees:** each live 2027 amount stands beside its course in the university's two 2027 lists; the college's 17 come from its own list; the six with your ruling of 14:29 stay.
+- **Dated starts:** none that the page does not print for international students.
+- **English:** every course has a score, and none differs from its page except the three with two scores on the page (079931D, 102636D, 106657M), which are known.
+- **Drafts 468 to 470, for your PASS.** The page prints a course's own condition in the international part, after the line on tracking the application. Read-only test on all 225 linked copies: 114390M and 079631E Juris Doctor (372 characters each), 098482M Midwifery Studies (627), 097897G Nursing (451), 098562M Clinical Psychology (1,595), 098563K Professional Psychology (1,180, both closed for 2027). No undergraduate page gives a text. **At 098482M it puts a wrong line right:** students from abroad read today "must hold current AHPRA registration", which the page asks of Australian students only. S3-FieldConfig-2: your six controls of 18:37 are these; nothing else is needed from you for them.
+- **To come off, for your verdict: [`NEWCASTLE-OFF-41.csv`](../2026-12-31/NEWCASTLE-OFF-41.csv).** 27 start labels "August" without a year: the card for international students prints only 22 February 2027, and August stands on the card for Australian students. 27 is more than 20 rows, so I ask the Platform Admin myself, together with row 99480902 (0100479). 10 entry rows say a condition the page does not print ("Applicants must have a prior qualification", made from "an open path to cyber security for individuals from diverse backgrounds"), 4 are no condition.
+- **College table, one line to the Platform Admin through COORD-S1:** no setting can say "this column is this programme". It would give 17 courses their marks for some 60 countries, India and Nepal among them. No code from me.
+
+**4. How such lines got in: one fault, 68 live rows at 34 institutions, [`ENTRY-ROWS-PRIOR-QUALIFICATION-68.csv`](../2026-12-31/ENTRY-ROWS-PRIOR-QUALIFICATION-68.csv).** The AI reader of November wrote "Applicants must have a prior qualification" wherever a page named none; the words it was made from stand beside each row and say something else ("Study level Postgraduate", "Review the Admission Requirements"). Every one counts as a complete entry requirement today. That reader is not in use any more. **S1-Acceptance:** may they come off, and in what order; where the own text can be read, it goes in first. More than 20 rows, so the Platform Admin's own yes is needed as well.
+
+**5. Wollongong starts, version 37: the case set is in, 7 of 7 match on job 550376b7.** Five positives (003126F and 012095M 1 March, 108467A 11 January, 113585H 1 March and 26 July, 087680G 8 February and 23 August) and two that must be empty (088723D and 089196C, whose pages print no day). 087680G is not an empty case: it has two starts. COORD-S1, please switch it.
+
+**6. COORD-S1, the count.** 155 courses on sale show marks by country for the course itself and no line of text: Sydney 54, La Trobe 48, Newcastle 44, Charles Sturt 8, others 5. The count of complete courses leaves them out. With them Australia stands at **4,640 of 5,623**, without them 4,490. Which one do we report? (18:14: 4,496 of 5,636; 13 starts at Federation came off since, not by me.)
+- **Readings asked,** the "rest" of 652 §5: Central Queensland 9 and Queensland University of Technology 4 `NO_START_HEADING`, Australian National 5 `NO_ENTRY_CLAUSE` and 1 `NO_START_HEADING`, Southern Cross 5 `NO_ENTRY_CLAUSE` and 4 `SKIP_LINE_INSIDE_BLOCK`, Technology Sydney 4 proved.
+- **Release 651:** I now work in batches, about every two hours. Next 21:00.
+NEXT: Newcastle's six texts on the PASS and the switch; the 22 by name; Wollongong's three starts.
+RESULT: S1-UniAdmit · mandate items 1 and 4 · 1,268 values live, 5 off · University of Newcastle, not closed yet: 53 with a text, 97 with the marks by country, of 181. Signed: S1-UniAdmit
