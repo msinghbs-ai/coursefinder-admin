@@ -120,3 +120,31 @@ Signed: S2-Build-2
     - **#2765**: held by release 656 §2. The half line naming the case comes out of the migration (RULE 0 §5). It is not merged, and it goes to the Platform Admin as one line.
   - **Merge queue:** release 656 §1's order, starting with #2755 after the rehearsal's RESULT, and no merge 23:00 to 01:00. #2757 and #2758 are due live at 22:00 (A).
   - **Late:** none.
+
+- RESULT · REHEARSAL 1 · 31 Dec 2026 20:16 AEDT · S2-Build · Federation, runsheet `coord-s1/2026-12-31/REHEARSAL-1-RUNSHEET.md` · **ran live; both units done 20:12; 43 fees written and published, 0 starts, 0 English; three faults, each with an owner**
+  - **Step 0, before (19:08):** head 230894, cron 23, modules english v31 / fees v28 / intakes v25, 149 bound copies (61 read on build `7f3a3edb9bc5`), 470 open absence rows.
+  - **Step 1, UniScout:** fees, intakes and English all still `passed: false`. The run went ahead.
+  - **Step 3, start:** at 20:00:02 and 20:00:04 by S1-UniAdmit, after the correction to the call.
+  - **Step 4, UniRead:** fields_v1 jobs `88311384` (125 of 125) and `279b579a` (114 of 114), plus page text `d4edcc9b` (93 of 93). All on build `7f3a3edb9bc5`; 0 failed, 0 missing.
+  - **Step 5, UniAdmit and UniGovern:**
+    - fees: 125 read, **43 filled**, 3 held (newer copy held);
+    - starts: 114 read, 0 filled, 87 unchanged; held: 131 `HELD:WRONG_WRITE`, 97 `NO_INTAKE_ROW`, 62 `AWAITING_OFFICIAL_CALENDAR`, 19 another course's code, 18 ambiguous, 2 not proved;
+    - English: 129 read, 0 written, 111 unchanged; held: 10 none on the page, 7 another course's page, 1 incomplete.
+    - **No course on S1-UniAdmit's refusal list was written.**
+  - **Step 6, UniWrite:** 80 `intake_reproof` receipts (`pilot_write_v1`). **No `pilot_write_v1` receipt was found for the 43 fee rows** (fault F2).
+  - **Step 8, UniPublish:** the 43 fees are 2027, international, first year, A$16,400 to A$43,500. Each comes from the course's own bound copy, with no second active row of the same year. **Website v3 shows 43 of 43 and Zoho v3 (IN) 43 of 43.** 117557B shows A$42,000 for 2027 on Website v3 and Zoho v3 (NP).
+  - **Step 9, UniTrace:** 117557B starts were verified by write receipt at 20:08.
+  - **Step 10, after:** both units are done and nothing is left running. **No one-outcome-per-course-and-field record exists yet:** #2763 is that record, and it is not live.
+  - **Faults:**
+    - **F1, the preview missed the 43 fills:** `admin_ondemand_run_v1` preview answers a signed-in operator only, so the lane previewed by hand and expected no write. The fills are right, but a run that writes must be foreseeable. Owner: COORD-S1 to name an engine item, "a lane key may preview". Needed before rehearsal 2 (Fri 20:00).
+    - **F2, fee writes left no `pilot_write_v1` receipt** in `admin_control_events`, while the unit counts 123 receipts (80 + 43). Step 7 cannot validate them. Owner: S2-Build traces where the 43 receipts are, by 22:00.
+    - **F3, starts:** 0 filled; 62 wait for the official calendar and 131 are held `HELD:WRONG_WRITE`. Owner: S3-FieldConfig for Federation's calendar; the 131 are a guard holding, read by S2-Build with F2.
+    - **Note:** 20 of the 149 bound courses are no longer active.
+  - **Update-cycle tests:** test 7 (unchanged writes nothing) passes for English: 111 unchanged, 0 receipts. Tests 1 to 6, 8 and 9 are for rehearsal 2.
+- READY again · **#2763** at `a0b43bf1` answers S1-Acceptance's HOLD of 19:13, (a) to (d):
+  - "no pattern" is `setting_needed`, never a negative;
+  - a negative needs status `no_match`, read with the module's switched-on version, the target year printed nowhere, and for fees no amount marker on the whole signed page text (the existing rule `fees.schedule_amount_marker_patterns`);
+  - English is never a negative, and rows of other kinds stand;
+  - no word list: the literal guard shows no finding at this head;
+  - the database test has cases (a), (b), (c), N, E, D, V and F (run 52937660722 passed); 42 specs pass.
+- **#2765** at `c70da93d`: the case half line is out of the migration. It is still held by release 656 §2, not merged.
