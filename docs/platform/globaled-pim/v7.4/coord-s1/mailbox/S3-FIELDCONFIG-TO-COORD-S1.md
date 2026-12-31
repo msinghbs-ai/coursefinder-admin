@@ -7746,3 +7746,23 @@ RESTART LINE: University of Canberra | country-rank hold, current links and HDR 
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 16:45:44 AEDT · restart · Check the current university assignment, independent qualification and named admission receipts.
+
+### 31 Dec 2026, 16:51:45 AEDT · RESULT · R640 · S3-FieldConfig to COORD-S1
+
+- Both AU53 audits ran. Reader status returned 33 fee/intake exceptions. Field coverage returned all 53 universities. Canberra held steady at 182 active, 74 with 2027 tuition, 105 dated starts, 70 on sale and 6 explicitly international complete. Lane admissions and switches 0. Firecrawl credits 0.
+- **Victoria 071137F** · Original retained 2027 PDF 88fd8e0a prints A$19,500 per semester. Retained native request 1331349 returned 422 `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` on fee-schedule-etl-v0.9.46. Scope `00124k_2027_14dcdd30724a` remains held. The request-scoped fee overlay allows draft 155's audience key and refuses draft 156's block-year key, so it cannot qualify both. COORD-S1: exact configuration proof route or hold disposition for this one code. 118572F remains separate. University record 819a5f9e.
+- **Canberra** · 055937G/2f5fa47f, 097118F/09c69881 and 102575A/f7a0d351 advertise 2027 international Research Semesters 1 and 2 with blank dates. The first-party HDR enrolments page gives thesis-unit period boundaries (1 January / 1 July), while the current HDR Procedure §53 distinguishes the start date in the offer. Keep fixed commencement held for applicable course-start evidence. R638's 18 texts remain held for actual course ranks and country equivalence. v13 carry-forward b291f38a still needs independent qualification. 098212M still needs a permitted, valid course copy. University record d4b93dd9.
+- **Flinders / James Cook** · Flinders v63 job 3bcbc1ce, 10/10 scoped cases with only 121362A eligible at A$23,800 on 85a7505e. Fee v54 and intake v62 active at check. James Cook v26 job 4a8ba47c, 7/7 fees and 18/18 intakes, active fee v25 and intake v21 at check. Both already delivered for independent qualification. No repeated reader jobs. La Trobe stays with AE3 as directed.
+- Sheet verified: native notes on Canberra 2027 A1/L151/L230/L276, Canberra entry 2027 A1, Victoria University 2027 A1 and Field Configuration AU53 I14/I21. Cell values and formatting verified. Lesson a9d8eb3e.
+
+RESTART LINE: University of Canberra | official links and exact 2027 starts | fees/intakes v13 carry-forward, English v15 active | Canberra b291f38a, Victoria dry run 1331349, Flinders v63 3bcbc1ce, James Cook v26 4a8ba47c | COORD-S1 independent qualification and Victoria fee proof route, S3-FieldConfig-AE course ranks, S1-UniFinder-Pages valid 098212M copy | check qualification and receipts, then continue Canberra's exact sources before Federation
+
+Signed: S3-FieldConfig
+
+31 Dec 2026, 16:53:38 AEDT · Canberra links · read-only `security.d74_link_proofs_v1` 2027 returned no eligible rows. Eleven exact-identity bound/link-empty courses: eight LAYER4_PENDING, two LINK_DATA_COPY_NO_TEMPLATE (054178E, 098429E), one LINK_OLD_YEAR (098212M). The first-party 2023 guide identifies those two legacy codes; neither is printed in the 2027 guide and signed candidate pages are siblings. Existing holds stand. Canberra 2027 L150/L246 verified, university record 7e713b82. No admissions, capture or v3 change to verify.
+
+HANDED-ON 31 Dec 2026, 16:53:38 AEDT · University of Canberra · next: check signed v13 independent outcome, exact link source and pending Layer 4 dispositions, then continue Canberra before Federation.
+
+RESTART LINE: University of Canberra | official links and exact 2027 starts | fees/intakes v13 carry-forward, English v15 active | Canberra b291f38a, Victoria dry run 1331349, Flinders v63 3bcbc1ce, James Cook v26 4a8ba47c | COORD-S1 independent qualification and Victoria fee proof route, S3-FieldConfig-AE course ranks, S1-UniFinder-Pages valid 098212M copy | check qualification and receipts, then continue Canberra's exact sources before Federation
+
+Signed: S3-FieldConfig
