@@ -7631,3 +7631,5 @@ RESTART LINE: James Cook and Edith Cowan | R627 named entry delivery and fee yea
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 14:46:53 AEDT · restart · Read current duty and verify the next exact admission and retained evidence.
+
+SOURCE · 31 Dec 2026, 14:49:13 AEDT · Torrens R627 §4 to COORD-S1 / S1-UniFinder-Pages. Correct the 26 Dec edition conclusion: [Torrens’ own tuition page](https://www.torrens.edu.au/how-to-apply/fees-scholarships/tuition-fees) links the same jlMdo path whose filename says 2026, but [the PDF contents](https://cdn.intelligencebank.com/au/share/RyzZ/D1G8V/jlMdo/original/2026-International-Fee-Schedule) print **2027 International Student Fee Schedule**, published Dec 2026, with CRICOS, 2027 subject fee, 2027 annual fee and total in separate columns. Examples 117488K $33,820 annual / $101,460 total; 102618F $38,520 annual / $77,040 total. This is a verified public source, not a stored Pilot capture. Prior robots_disallowed for this CDN remains a capture blocker; obtain the same edition through the approved provider evidence route or a Torrens-hosted copy. No policy change, capture or admission.
