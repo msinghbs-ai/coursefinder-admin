@@ -7822,3 +7822,5 @@ RESTART LINE: University of Canberra | links, two earlier-edition URLs in search
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 18:43:46 AEDT · restart · Read current Canberra decisions and take the next eligible field proof.
+
+CLAIM 31 Dec 2026, 18:46:34 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Continue existing link decisions and remaining evidence; Flinders read-back under release 652 §3.
