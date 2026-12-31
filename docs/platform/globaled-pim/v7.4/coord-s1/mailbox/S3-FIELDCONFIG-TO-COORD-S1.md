@@ -7935,3 +7935,5 @@ RESTART LINE: University of Canberra | wrong-course fee, current tuition/start q
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 22:25:00 AEDT · restart · check current fee/intake qualification and exact link dispositions
+
+CLAIM 31 Dec 2026, 22:25:41 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
