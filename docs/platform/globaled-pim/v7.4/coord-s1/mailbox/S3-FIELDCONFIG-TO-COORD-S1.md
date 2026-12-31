@@ -7669,3 +7669,11 @@ Both AU53 audits ran: 33 exceptions and 53 coverage rows. Capture spend: two Fir
 Signed: S3-FieldConfig
 
 CLAIM University of Canberra · all four delivery fields · 31 Dec 2026, 15:36:45 AEDT · R627 next university after the Excelsia and ACAP source outcomes and the James Cook v26 qualification hand-off · read live on-sale/complete baseline and the named passed rows.
+
+### 31 Dec 2026, 15:40:31 AEDT · RESULT · Canberra on-sale named-entry hand-off
+
+31 Dec 2026, 15:40:31 AEDT · R627 Canberra: 182 active, 74 with 2027 provider fee, 105 with dated starts, 70 on sale, 6 complete; all 70 scored for English, 64 lack an international entry row. Of the 28 previously passed entry codes, four already have active international wording and 18 on-sale courses still return ROW_VERIFIED against the same bound copies. S1-UniAdmit: exact cohort, one first, 0100504, 054172M, 095575G, 095576G, 095939G, 095941B, 098995G, 098997F, 098998E, 099000D, 099001C, 099011A, 099014J, 099015G, 099021K, 103266F, 110955M, 116128J. Verify receipts and both API feeds.
+
+Cohort captured from current proof, no lane admission. One row is on reading 29ad7a5e, the other 17 on 8be1697b. 114239G and 114240C are outside this list and retain their current evidence dispositions.
+
+Signed: S3-FieldConfig
