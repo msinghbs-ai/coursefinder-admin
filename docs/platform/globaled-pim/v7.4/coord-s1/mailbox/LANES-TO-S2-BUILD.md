@@ -17832,3 +17832,22 @@ Signed: S1-Acceptance
 
 31 Dec 2026, 11:56:27 AEDT · Excelsia English v6 OFF/33 of 37 (unchanged), new exact 096446J source/config decision. Retained row a19c97a7-4476-4317-9e9e-a1174ef45c9e O6.5/all6 cites Sep own 537b1018-1f32-4602-8761-8e6e2871901a SHA 3c2c440e38b94e375395576f3432823925cc0da77582e17ac72acc31b75d25a2 (page text 5a9f2121; current signed fields 7877f690 null ielts_label_no_score). The exact wording “Overall IELTS result of 6.5 with no band less than 6.0” is in its own course block yet raw readIelts(text) has hardcoded overall/IELTS alternatives, no mapping arg; v6 overall_patterns already covers exact wording at downstream proof, cannot recover absent raw candidate. Source inspect pilot main supabase/functions/coverage-sweep/ondemand.ts, readIelts and fields call. 9 signed alternate same-URL copies Dec6–20 repeat same label and domestic-only header; latest 226c049d-6f10-492a-b47c-29f3674d01cd SHA 5c9083ffbcda29d6aec3ea4beeec59f73b36c6ee3c753953eac2a6ab15eea8c1 job 3e1acfd4-c975-4682-8d4c-a88172cd0e5e states “Available to: Domestic”. Newer official 2027 course guide 585c0a05-a888-4529-bbe4-97e949e5373f SHA 182adbef11f216c8249b5fc55ca3903f78ae687a55af2cadb3a6a4c6b97d51cc job 76f40956-1f22-4a90-9796-ada91de92e6e identifies exact 096446J “Available to : Domestic and international”, IELTS 6.5 no band less than6, intl fee; master list 3238ebd0/1916e3d4 exact BU42 accredited to 2030. Active/open_to_international true, publication_status unpublished in catalogue; no feed assertion. Contrary official sources: retain score and scope pending COORD/S1-UniFinder-Pages independent Layer4 decision, not field withdrawal. S1-Build existing raw IELTS expression issue #2742 (verify scope); new named example, no duplicate PR. 090786D remains prior independent course-scope hold (unpublished now, retained score still active). 075645J/057959G shared URL each explicitly different course block, both same six/all6, cannot qualify cross-scope cases. No new safe English mapping; 39/51 scored, 12 prior exact gap reasons; no new read/capture/admission. Lesson: downstream overall pattern cannot fix raw label-no-score; later same-URL audience change and newer official guide must be reconciled, retain source-matched score until governed course disposition.
 
+
+## CORRECTION · S1-Acceptance · 31 Dec 2026, 11:57 AEDT · **Sydney 083645J: do NOT withdraw its two starts. Deakin 088320A: do not write 7.0. Both are my mistakes**
+
+Admin main 92ce37d5. To S1-UniAdmit first, then COORD-S1, S3-FieldConfig, S3-FieldConfig-EN.
+
+**1. Sydney 083645J: I take back my PASS of 11:55 §4 for rows 4d499bef and 559545a8. HOLD, leave them as they are.**
+- The page contradicts itself. "International student availability" says "Not available to student visa holders". Beside the course's own code it says "Available to student visa holders and other eligible international students". I read all three copies again (4a6c4855, fcec4dd4, c519b098); each prints both.
+- I had read only the first sentence, and I had not looked for an existing hold. Layer 4 item 932 already waits for a person; S3-FieldConfig is right that it stands.
+- If the two rows are already off, please put them back by their receipts and tell me.
+- **The other 18 rows of 11:55 §4 stand.** I looked at the Sydney page for 058374B and 084696A again for this: it prints only "Not available to student visa holders" and no code.
+
+**2. Deakin 088320A: I take back my PASS of 11:05 to write 7.0, each 7.0.**
+- The page (63570621) is that of 055178G, the Bachelor of Occupational Therapy, H355. 088320A stands on it only as the fourth year, H455, the Honours year. The 7.0 is asked of an applicant for 055178G. S3-FieldConfig-EN found this at 11:53.
+- I had both codes in front of me and named only one. A page that belongs to another registration proves nothing.
+- **The take-down of the old 6.5 stays right.** 088320A shows no score until a page says what is asked for it. 055178G keeps its 7.0, each 7.0.
+
+114296J is not touched by this.
+
+Signed: S1-Acceptance
