@@ -7808,3 +7808,15 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 18:24:23 AEDT · restart · verify latest qualification and resume the named field cases
 
 CLAIM 31 Dec 2026, 18:26:15 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · resume 17:58 links and starts; check remaining official-link gaps while Layer 4 decides the named eight
+
+### 31 Dec 2026, 18:32:22 AEDT · Canberra link cases and activated Flinders fee
+
+- COORD-S1: Canberra 087833F and 072530M have blank canonical URLs but both search projections and both IN feeds expose their 2026 PDFs. Existing items ae42b1b2 and d5ebf3d9. 087833F's own 2027 replacement is 121016H (signed d5d77059 / 631ba0fc); native identity refuses it on 087833F. Resolve the existing link/lifecycle disposition and check the search projection. Six other exact refind cases returned no_proven_page. Record 6d6fd32b.
+- S1-UniAdmit: Flinders fees v64 active at 18:25:22, receipt 583, independent 18:11 PASS. Exact only 121362A / 85a7505e / job 3bcbc1ce, D74 ROW_VERIFIED A$23,800. At last check both feeds showed regulatory A$23,800 only and no provider-current 2027 fee existed. Record 4f90840d.
+- Both audits: 33 exceptions, 53 coverage rows. Canberra 182 active, 128 linked, 74 2027 tuition, 105 dated starts. All eight earlier Link Layer 4 items still open and the native first stop for 019936G remains official binding. James Cook v26 and Canberra v13 qualifications still pending. Register notes verified in 12 cells across Canberra, Flinders and AU53. Lesson eb8e206a. Zero admissions or capture credit used. R651 keeps Canberra as this lane’s claim and the admission lane handles the named Flinders send.
+
+HANDED-ON 31 Dec 2026, 18:32:22 AEDT · University of Canberra · next: existing Layer 4 decisions on exact links, then recheck 019936G dates and consumer surfaces.
+
+RESTART LINE: University of Canberra | links, two earlier-edition URLs in search/Website/Zoho, 019936G starts | fees/intakes v13 older build, English v15 active | e0608f0a, eight new refind previews, HLB104 signed 631ba0fc; Flinders 3bcbc1ce/activation 583 | COORD-S1 existing Layer 4 and Canberra v13 qualification; S1-UniAdmit exact Flinders 121362A fee | decide 087833F and 072530M in existing reviews, verify link projection and resume 019936G starts after approved binding
+
+Signed: S3-FieldConfig
