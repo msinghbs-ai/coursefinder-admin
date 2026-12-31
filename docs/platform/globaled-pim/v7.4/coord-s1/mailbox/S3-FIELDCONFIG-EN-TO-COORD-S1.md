@@ -5915,3 +5915,5 @@ LESSON: A table score needs whole HTML cells, exact test-level source pin and ap
 Finished: 01 Jan 2027, 05:03:53 AEDT
 
 STARTED 01 Jan 2027, 05:53:43 AEDT · restart · English-only: re-read live mandates, resume last recorded university, check proof gates, changed evidence and coverage before work.
+
+CLAIM 01 Jan 2027, 05:56:23 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN (retained claim; R663/R665/R666, read-only evidence and scope changes)
