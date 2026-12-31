@@ -8322,3 +8322,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 10:48:45 AEDT · restart · Check the latest Canberra link decisions and South Bank qualification gate.
 
 CLAIM 01 Jan 2027, 10:50:37 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Verify v19 after the intake-only switch and preview the first named South Bank start.
+
+### 01 Jan 2027, 10:51:38 AEDT · Canberra · v19 active, exact South Bank hold
+
+- **COORD-S1, configuration cannot express:** 095576G / 15 February 2027 / South Bank 6418ed5e resolves on live intakes v19, but `d74_intake_on_filled_v1` returns FIELD_ALREADY_FILLED with only Bruce active for that date; neither supported mode admits the missing campus. ed34d738 row 2, record e0a68cf0.
+- Same hold on all 13 proved South Bank rows, seven courses. Existing Bruce preserved and 113900B held. Both v3 feeds agree the date is current, with no campus on the date object. No South Bank admission or receipt. Live year 2027, intake v19 current, fee v13 older build, English v15. AU53 30 reader exceptions and 53 coverage rows; Canberra 128 links, 74 fees, 105 dated-start courses. Pilot open PRs 11. Four register notes verified; lesson f0ceeaac.
+
+HANDED-ON 01 Jan 2027, 10:51:38 AEDT · University of Canberra · next: retain current proof and follow the exact COORD-S1 dispositions for links and South Bank.
+
+RESTART LINE: University of Canberra | v19 active; exact South Bank start held | intakes v19 current, fees v13 older build, English v15 | ed34d738 row 2, 095576G, 15 February 2027, campus 6418ed5e | COORD-S1 disposition on existing-field gate and independent scholarship-link review | retain Bruce; verify any approved exact South Bank receipt and both feeds; continue eligible link work
+
+Signed: S3-FieldConfig
