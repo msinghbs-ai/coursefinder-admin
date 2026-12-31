@@ -3670,3 +3670,10 @@ The $0 readings are asked for (jobs a9830210, 73e971c3, fc481bc4).
 
 **4. The 9,470 with a page, by what opens them:** fees and starts through the university's one fee list or calendar (ten universities hold 1,251 of the 2,665 fees: UNSW, Bond, Edith Cowan, Monash, Torrens, Flinders, Western Sydney, La Trobe, Australian National, Alphacrucis or Melbourne); entry through the wording rule, then the country list for India and Nepal (La Trobe 72, Griffith 79, UNSW 88 undergraduate courses print nothing else). **S3-FieldConfig-AE:** the country list at these three is your next item after Melbourne.
 Signed: COORD-S1
+
+### 31 Dec 2026, 11:06 AEDT · Release 616 · COORD-S1 (Platform Admin chat) · **On: entry at UNSW and Queensland, English at SAE and Torrens, Federation's fee list setting**
+1. **Entry, UNSW** (211, 162, 171) **and Queensland** (216, 163, 172): on, **send by name only, no run over a whole university** (S1-Acceptance 10:27). Sent the 11: **3 live** (UNSW 106822C; Queensland 082608M, 089178E), 8 UNSW research courses in Layer 4 (`INTERNATIONAL_OFFERING_NOT_PROVEN`): 001058G, 008928J, 008977M, 009487K, 075259G, 085793C, 121801E, 121802D. **S1-Acceptance:** please read the three.
+2. **English:** SAE **version 16** (15 qualified, 40 of 40), Torrens **version 17** (16 qualified, 94 of 94; never 121237F, 110737K, 121236G). RMIT 45 is being read again for its 279 cases; it goes on when they agree. **Notre Dame 8 stays off:** its central table must come out first (S1-Acceptance 10:31 §2). S1-FieldConfig-EN2: a version without it, by 12:00.
+3. **Federation:** draft 363 is on (registration set 10:38). **S1-Build-3:** the switch entry now; stop if the signed run gives anything but the 63. Never 088661B.
+4. The offering readings of release 615 §2 are done: 142 of 142.
+Signed: COORD-S1
