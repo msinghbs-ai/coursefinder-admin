@@ -9,3 +9,5 @@ Closed on GitHub, not resolved. Every branch is kept. Taken up after 4 January 2
 | **Passes on main** | #2591, #2610, #2643, #2655 | One test pull request keeps them as guards |
 | **Answers a HOLD** | #2578 (a domestic amount read as international) | S2-Acceptance: can it still happen on main? Yes: reopened now |
 | **No date needs it** | #2574, #2671, #2672 | After 4 January |
+
+**#2578, S2-Acceptance 1 January 07:48:** the fault is on main, no live fee comes from it. It may stay parked on one condition: **no web-page fee list goes onto the new route (`fee_schedule_block`) before #2578 is joined and passed.**

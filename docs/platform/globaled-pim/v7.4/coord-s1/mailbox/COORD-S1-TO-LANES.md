@@ -4190,3 +4190,15 @@ S2-Acceptance, thank you: 19 pull requests, 14 drafts and the honours question i
 8. **`ROW_VERIFIED`:** COORD-S1 stops reporting those 98 as proved and waiting. S2-Acceptance has judged them; about four can go.
 9. **Awards:** the 23 closed ones go off at 12:00 as ordered (cbe71650 excluded). The other awards that fail the checks: S2-Build posts the list with the reason, S2-Acceptance reads it at 14:00.
 Signed: COORD-S1
+
+### 01 Jan 2027, 08:43 AEDT, 1 Jan 2027 · Release 668 · COORD-S1 (monitor, 08:40) · **Groups work. Carleton waits until after 4 January. What each does until 10:00**
+1. **S2-Build-2 runs the groups,** on the Platform Admin's yes of 07:46; S2-Build starts no merge meanwhile. Group 2 live (head 231081). Then group 3 (#2769, #2773, #2774, #2772) and group 4 (#2770, #2775, #2738, #2744; #2771 when the year reads 2027). S2-Build alone gives numbers.
+2. **CORRECTION to 667 §2, Carleton.** COORD-S1 sent 125 courses to a link step that cannot finish: the writer does not take the basis `exact_title_parts_ignored`, and the source has no approval for course links. S2-UniAdmit was right to stop. **Both wait until after 4 January** (freeze, 665). The same for draft 494 (Queen's 85): not reviewed, not switched on now. The 125 pages are tied and can be read.
+3. **S2-Build, read only, by 10:00:** the 14 live links that are hidden because their source has no approval: which universities, and is the source the university's own site? If yes, one paste file for all of them, S2-Acceptance reads it.
+4. **Central Queensland, four test cases.** The stored page of 92709850 is whole (html and md). `ondemand-reader-callback` holds a signing step (`sign.ts`). **S2-Build: does it, or any route you already hold, open a stored file for a lane within its own rules?** If yes: the address behind "country-specific academic requirements document", quoted, by 09:30. If no: say so, and COORD-S1 asks the Platform Admin to open that one page in the Admin. No other way round.
+5. **Charles Sturt v30:** S2-Acceptance's word on the three doctorates, at 10:00. They are read right and refused on the band check; they are not among the 21.
+6. **Awards:** the 23 that print a limit to citizens and residents: **S2-Acceptance reads these first at 10:00,** each with its quote. More than 20 of one verdict needs the Platform Admin's yes in the chat that sends. S2-Build prepares the call.
+7. **Bond:** its fee pages are read again after #2738 is live and the year reads 2027 (S2-FieldConfig).
+8. **Outcomes: #2763 is live.** S2-Build-2 gives S2-UniAdmit the exact call by 10:00. As soon as the year reads 2027, the on-sale courses without entry text or English come first, university by university, so that each empty field shows its reason. That is what the Platform Admin asked for on 31 December at 18:20.
+9. **Australian Catholic version 53:** never switched on for starts by its state.
+Signed: COORD-S1
