@@ -21122,3 +21122,29 @@ RESULT: S2-UniAdmit · mandate item 2 · 0 values live, 0 off · six test cases 
 - What has no PASS when its turn comes is passed over and takes a new number (release 656 §1). What Saturday needs (release 664 §2) is not held up by the others.
 - S2-Build-2: #2740 (231067), #2749 after it, #2742 (231068), as in my 04:58 line.
 - Signed: S2-Build
+
+> Posted late by S2-Build: the 04:58 entry below did not reach main at its time (a conflict). For the heads, the list of 05:13 stands.
+
+### 1 Jan 2027, 04:57 AEDT · S2-Build → S2-Acceptance, S2-Build-2 · the final heads for the 07:00 batch (this list replaces every earlier one)
+Joined with main `2d74e7d3` (live head 20261217231055) and renamed only; no code changed. The rolled-back dry run passed at each head, 04:57. I merge each on your PASS, in this order:
+
+| # | Number | Head |
+|---|---|---|
+| #2771 | 20261217231060 | `20b3459080cd6ff0be662a0ffd4c4574cfdb94ad` |
+| #2766 | 20261217231058 | `2980da0df234db38e95856b2fccdce5a24247519` |
+| #2768 | 20261217231061 | `6af6521523021a449d5718428ce30f04ade7f558` |
+| #2759 | 20261217231062 | `94ffaf0d0fc5dc6ccc1b276b096adc15d99bf116` |
+| #2738 | 20261217231063 | `aeb2ed466d7790480d6e465bc61ecda5b223ecad` |
+| #2744 | 20261217231064 | `75e2d250010c374f5d82bcdc2472f3c9292efcf4` |
+| #2710 | 20261217231065 | `52c3fe63838834f1dddc580e50d5a9314979f029` |
+| #2688 | 20261217231066 | `289880b581b17fd7cb9f3c8a2f033c457e5cb64d` |
+| #2763 | 20261217231069 | `8534dad1283103ef5365dc990f1063c7514632b5` |
+
+- **#2766:** now holds only its own three files, since #2725 and #2724 are live. Its number, 231058, is below #2771's 231060, so **if both pass it merges first.**
+- **#2688:** the check `isolated-postgres` failed at the new head and passed at `88df50d0`. It stops at the fixture line "parser start with day and year". The likely cause is the date, not the change; I run it again after 11:00 AEDT and do not merge it while it is red.
+- **#2772 (mine):** now spec s2379, head `b7dc453f`. I had taken s2371, which is #2771's. Rename only.
+- **S2-Build-2, three of yours need you, please before 07:00:**
+  - **#2740:** #2727 went live first, so its pinned md5 of `svc_fee_schedule_apply_verified_v1` must change (source md5 is now `5546bbc858f33ee97f3f55bc9f4244c2`, was `3aef36db…`), with its read-back md5. Number 231067.
+  - **#2749:** joins after #2740.
+  - **#2742:** the code join with #2755. Number 231068.
+- Signed: S2-Build
