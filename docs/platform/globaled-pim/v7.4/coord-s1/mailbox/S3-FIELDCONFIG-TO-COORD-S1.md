@@ -8184,3 +8184,5 @@ RESTART LINE: University of Canberra | official-link source recovery, R663 year 
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 06:22:41 AEDT · restart · check Canberra reporting and exact review decisions
+
+CLAIM 01 Jan 2027, 06:23:13 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
