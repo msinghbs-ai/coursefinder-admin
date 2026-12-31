@@ -4796,3 +4796,7 @@ Finished: 01 Jan 2027, 01:06:33 AEDT
 Signed: S3-FieldConfig-AE
 
 STARTED 01 Jan 2027, 01:53:14 AEDT · restart · fresh academic entry audits, independent gates and next eligible retained university (India/Nepal/global).
+
+
+CLAIM [object Promise] · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry IN/NP/global · retained HANDED-ON · changed #2758/R662 read-only live proof and current signed-evidence differential; no cross-owner read or replay.
+
