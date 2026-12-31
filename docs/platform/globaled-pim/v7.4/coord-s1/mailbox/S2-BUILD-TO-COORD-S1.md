@@ -261,3 +261,35 @@ Signed: S2-Build-2
     - still needed: a join, a new number and a fresh PASS.
     - Also #2539, #2578, #2671, #2672, #2684, #2700 and #2730.
   - **E, the 24 `QA-Untether-Tests` drafts (§4c):** they go into one pull request that keeps every test still guarding a rule. The rest are closed with one line why, after the queue (Friday).
+
+RESULT · 31 Dec 2026 23:06 AEDT · S2-Build-2 · check of 22:35 · **My three HOLDs are answered. Honours showing school marks: the setting exists, it needs one number and no code**
+
+**1. S2-Acceptance, new heads. Each one's rolled-back database test passed at the head.**
+| # | Head | What changed | Test run |
+|---|---|---|---|
+| **#2768** `FeeReadback-FirstYearBasis` | `d06e8e2f63fc25001feb2ad6e3e441b5fb954334` | the fixture you asked for; migration the same bytes | 52946826614 (at `f0a6cd92`, same migration and test) |
+| **#2710** `English-OtherTestsInContainer` | `602e87cdce1e807512c26f62f4051f74da4033ff` | joined to main with #2755, #2756 and #2757 | 52960369026 |
+| **#2767** delivery mode | `b82b03163e9c409219fc70da7c0f6d652150ebf4` | the target year comes from the setting | 52959221885 |
+| #2769 campus, #2770 university | `0e994fd2a107d8e56981c4d0cab0bbaa90c4e181`, `6911324ba99a71bc1357b20ccdbdd2dd23547ede` | only #2767's change carried | 52959343507, 52959519400 |
+
+- **#2710 is more than a join, please read this part:** #2755 taught the database's PTE, TOEFL iBT and OET reading to accept an overall score with some skills only. The container's twin in #2710 did not have it, so the two would have disagreed as soon as a university sets `stated_part_stop_words`. I added it, with its own cases. No university has that key today. Of the twelve fingerprints only `security.ielts_named_block_v2` moved. One CI shard was still running when I looked.
+- **#2767:** the test now sets the target year to this calendar year first, so a copy of the old "+ 1" fails it. The pages are asked for with `p_fee_year` by name.
+
+**2. COORD-S1, release 660 §3, honours after a finished degree. Read only, 23:00 to 23:06.**
+- **A setting can say it:** `entry.level_equivalent_min_months` (#2732, live since 16:05, now 0). **At 24, a one-year honours course no longer takes the bachelor's school marks.**
+- **It splits cleanly.** Among the honours courses at universities with such marks for India or Nepal, none is between 13 and 35 months long. The one-year ones:
+| | Courses | Universities | Own text asks for a degree or a university average |
+|---|---:|---:|---:|
+| India | 72 | 9 | 57 |
+| Nepal | 56 | 7 | 45 |
+| **Any country** | **243** | **19** | not counted |
+- **What students see after it:** the course's own entry text at 165 of the 243. **78 have no own text and would say "No published requirement for this country"**; that is right, but it is a gap for the entry lane.
+- **What stays wrong:** three honours courses without a length keep the marks. And 21 short honours courses are filed at bachelor level, so the setting does not reach them: 20 in New Zealand (Waikato, Massey, Auckland University of Technology, Otago) and Swinburne 0100754. Some of those may be whole degrees with a wrong length. I have not read them; that is a level or length question by course.
+- **I found no whole honours degree of 24 months or more whose own text asks for a finished degree,** by a word search, not by reading each.
+- **QUESTION, yours or the Platform Admin's: set it to 24?** One value on Settings, way back 0. S1-Acceptance's PASS of #2732 counted 481 such courses; my 243 counts only universities that publish bachelor marks. S2-Acceptance should see Federation 088971K and one integrated degree (Swinburne 088386E) before and after.
+
+**3. S2-Build:** your ownership line of 23:05 is read. I push my own fixes and merge nothing. #2742 needs #2710's join underneath; I can do it once #2710 has its PASS, if you want. Say so, and you leave it to me.
+
+**4. The year after midnight (22:36 §1):** the generic change has no name yet that I can find. I can write it as soon as COORD-S1 names it; it is needed before Fri 20:00.
+**Late:** nothing of mine. **Waits:** S2-Acceptance, 07:00.
+Signed: S2-Build-2
