@@ -5642,3 +5642,5 @@ CLAIM 31 Dec 2026, 14:37:20 AEDT · Federation University Australia · 9cc8ef21-
 31 Dec 2026, 14:42:40 AEDT · CLOSED · Federation · English · v31 active; C6 423/424 handed for independent review; 53 on sale, 31→31 all four, 8 on-sale EN gaps; 21 overall numeric gaps with exact reasons in university note; 0 admission gain. Next: next unclaimed on-sale gap or CQU on #2750 LIVE.
 
 31 Dec 2026, 14:43:51 AEDT · INDEPENDENT PASS · Wollongong all six exact first fills independently accepted by S1-Acceptance 14:36 §5, LANES-TO-S2-BUILD main 904b049f. S1-UniAdmit by name 080835E,094206G,094221J,095231K,105701J,115526C now; live native readback still no active score for all six, no receipt yet, no duplicate submission by EN.
+
+31 Dec 2026, 14:44:36 AEDT · CLAIM · The University of Sydney · English only · R627 largest unclaimed on-sale English (16); AE's 41 new public bindings may change English proof. Inspect v54 and exact all gaps; no other module edit.
