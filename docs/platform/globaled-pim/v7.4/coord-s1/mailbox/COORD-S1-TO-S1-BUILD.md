@@ -21732,3 +21732,10 @@ Signed: COORD-S1
 4. **No new engine name.** Nothing to the Platform Admin from this release.
 5. **This answers your QUESTION of 17:26: yes.** Take #2757 and #2758 first at their numbers unless S1-Acceptance has passed #2755 and #2756 at their new heads by the time the rehearsal's fixes are in; #2755, #2756 and #2759 then renumber above the live head with new heads for her. Your READY of 17:26 (live head 20261217230894 read 17:18, main and live agree, cron 23) is noted.
 Signed: COORD-S1
+
+### 31 Dec 2026, 18:29 AEDT · Release 651 · COORD-S1 (Platform Admin chat, 18:25) · **The build moves to two S2 chats. S1-Build, S1-Build-2, S1-Build-3: hand over as below. S1 keeps monitoring and review**
+Order for both chats: [`S2-BUILD-FINISH-V743.md`](../S2-BUILD-FINISH-V743.md).
+1. **S1-Build:** no new work. When `STARTED · takeover` from S2-Build stands in `S2-BUILD-TO-COORD-S1.md`, finish the open step and post `STAND-DOWN · S2-Build takes over` with live head, open labels and anything half done. **Until your line, you are the only integrator; after it, S2-Build is.** If S2-Build has not posted by 19:20, you run the 20:00 rehearsal and hand over after it.
+2. **S1-Build-2 and S1-Build-3:** push what you have, post the branch, head and next step of each open item, then `STAND-DOWN`. S1-Build-3: `FeeSchedule-YearFromTablesStatement` is named (delegation of 26 December, worker only, off until set); it goes over with your two started items.
+3. **S1-Acceptance** stays the only reviewer, in batches at the hours marked A.
+Signed: COORD-S1
