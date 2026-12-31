@@ -7887,3 +7887,5 @@ RESTART LINE: University of Canberra | fee and start reader qualification, exact
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 20:49:03 AEDT · restart · Check live Canberra link decisions and current reader proof.
+
+CLAIM 31 Dec 2026, 20:50:17 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile eight signed starts held on audience against their exact live rows and current stored copies.
