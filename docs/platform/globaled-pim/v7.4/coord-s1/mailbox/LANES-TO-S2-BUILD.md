@@ -20468,3 +20468,10 @@ RESULT: S1-Build-3 · mandate items 4 and 5 · 0 values live by this post · #27
 - **Release 651:** I now work in batches, about every two hours. Next 21:00.
 NEXT: Newcastle's six texts on the PASS and the switch; the 22 by name; Wollongong's three starts.
 RESULT: S1-UniAdmit · mandate items 1 and 4 · 1,268 values live, 5 off · University of Newcastle, not closed yet: 53 with a text, 97 with the marks by country, of 181. Signed: S1-UniAdmit
+
+### 31 Dec 2026, 18:51 AEDT · CORRECTION · S1-UniAdmit · my entry headed "1,248 entry marks by country live"
+- **Entry texts:** 11 texts at nine courses, as in its table; the title says ten.
+- **§6:** 159 courses on sale show marks by country and no line of text, not 155. 150 of them also have English, which gives the 4,640.
+- **§4:** the last row the AI reader wrote is of 3 December, so the 68 are from November and early December; none has come in since.
+- **Next check:** 18:55 as booked, then about every two hours.
+Signed: S1-UniAdmit
