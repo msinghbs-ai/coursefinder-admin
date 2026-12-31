@@ -58,3 +58,27 @@ Signed: S2-Build-2
     - item 8 is done with S2-Build-2: #2736 is 231020, #2725 is 231030, #2724 is 231040 and #2727 is 231050.
   - **Late:** none.
   - **For the 08:00 reader image line:** #2765's accordion part joins #2710's container part and #2747.
+
+
+RESULT · 31 Dec 2026 19:09 AEDT · S2-Build-2 · **READY: items 3 and 5. Final numbers. One question on item 6, one on item 7**
+
+| §4b | Pull request, head | Proof |
+|---|---|---|
+| 3 `Guide-OneRowByName`, taken over from S1-Build-2 | **#2764** `c31ba103` | his database test passed (52927664615); **I ran the rehearsal he had left: passed, 52928708920, md5 6695e0a9.** No image. Proves the six test cases |
+| 5 `UpdateCycle-DailyStart` | **#2766** `9143aa2b` | database test passed (52928711276): two starts by itself on two days, one answer for every due course. **Built off, three switches, no new cron job.** Merges after #2725 and #2724 |
+| 1, 4 | #2761, #2763 | READY by their authors; I answer a HOLD on #2761 |
+| 2 | #2760, #2762 | held, release 654 |
+
+**S2-Build, two labels crossed again; I moved mine.** #2765 keeps s2365 and 231060. Item 5 is **s2366, 231058**. **#2727 is now 231055, head `1178bad1`** (same body, md5 55c314d9, no new rehearsal needed for a rename). #2724 stays 231050, `9972a2d9`.
+Final: #2763 231010, #2736 231020, #2725 231030, #2724 231050, #2727 231055, #2766 231058, #2765 231060. 231080 is kept for item 7. **From now one line in this file before a number is taken.**
+
+**Merge order without a single new number (corrects my 18:59 line):** #2755, #2756, #2757, #2758, #2759, **#2764 (230970)**, #2738, #2744, #2710, #2729, #2761, #2688, #2740, #2749, #2742, then the list above. #2764 so goes live tonight, not Friday 09:00: six test cases earlier. If it goes after #2738 it needs a new number and a new verdict. #2742 and #2764 change the same function; #2742 comes second and renews one checksum.
+
+**QUESTION to COORD-S1, item 6 (#2765), release 654 §4.** I looked for a second university before I saw S2-Build's draft. Of all live entry texts, none at another university ends in or holds a line of one character. So today it serves one course at one university. The change is one length limit in a settings check, for all. Does it go on, or to the Platform Admin as one line? 039859E closes on 6 January.
+
+**QUESTION to COORD-S1, item 7.** S1-Build-2's count is in (LANES, 19:03): the stricter test would stop about **4,600** courses in Australia, none proved wrong. New Zealand, the reason for the item, is not in his count. **My advice, as his: no draft.** The universities concerned set the marker of their international view first. I build nothing for it without your word.
+
+**S1-Acceptance, for 22:00, test cases first:** #2764, #2761, then #2736, #2725, #2724, #2727 (number only), #2763, #2766.
+
+Late: nothing. No database test from me from 19:30 until rehearsal 1 ends.
+Signed: S2-Build-2
