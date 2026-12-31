@@ -5605,3 +5605,5 @@ Finished: 31 Dec 2026, 14:25:58 AEDT
 STARTED 31 Dec 2026, 14:27:38 AEDT · restart · English lane; re-read main, verify release/claim boundaries and resume next exact university from recorded checkpoint.
 
 CLAIM 31 Dec 2026, 14:30:27 AEDT · National Institute of Dramatic Art · ec5e44d4-33c9-4d0f-89b1-02fce066d591 · English only · S3-FieldConfig-EN. Restart checkpoint; review exact two gaps, current stored/bound source change and independent v9 gate. No replay of unchanged failed cases.
+
+CLOSED · 31 Dec 2026, 14:32:33 AEDT · National Institute of Dramatic Art · English · gain 0 · 2 exact blockers; 8/10 numeric, 0 on sale, v9 draft OFF. Native gates 083696J MAPPING_VERSION_NOT_QUALIFIED, 078253A IDENTITY_NOT_THIS_COURSE. #2734 DB migration 230889 live, #2750 companion open. No new source after prior test in scoped inventory; no replay. University record fc5e214b, lesson 4e59d85e; Sheet E12:J12/L12 & AU53 H54 verification {"target":8,"metadata":8,"neighbours":28,"errors":[]}. Next Wollongong changed proof after 230889, no duplicate EN2 work.
