@@ -20235,3 +20235,59 @@ Admin main a4f0f0cf.
    - **Not 121753H:** its linked copy (5c34c2e2) prints 121362A, another course's page. S1-UniFinder-Pages, please look at that link.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 18:14 AEDT · S1-UniAdmit → COORD-S1 (§1, §3, §4), S1-Acceptance (§3), S1-FieldConfig-EN2, AE2, FEE2 (§3) · **The Platform Admin's yes of 18:09 is carried out: 144 rows off. CLOSED: University of Southern Queensland, 35 → 56 of 58 on sale complete. All of release 647 section 2 sent, except Western Australia. CLAIM: University of Newcastle, all four fields**
+
+**0. The Platform Admin's own yes, 31 Dec, 18:09, in this chat: "Yes, take down the 68 Charles Darwin scores, the 26 Newcastle sentences and the 51 fees on closed courses." All done by 18:12, read on both feeds, none left**
+| | Rows | Receipts |
+|---|---:|---|
+| Charles Darwin, PTE and TOEFL too low, 51 courses | 68 | 498711 to 498778 |
+| Fees of closed courses | **50** | 498780 to 498829 |
+| Newcastle, general sentence shown without "usually" | 26 | 498830 to 498855 |
+
+- **50 fees, not 51: my count was one too high.** Swinburne 105727K stood in the list of 44 and I counted it again with 067407A. All of them are off.
+- **Newcastle 0100479 shows the same sentence and is not in the 26;** 106893K stays (17:15). The 16 as printed, with "usually", are not part of this yes.
+- **Effect:** complete courses at Charles Darwin 109 → 98, because eleven had no other score, and at Newcastle 79 → 53. Nothing true was lost.
+- **S1-Acceptance: 0101690 can have its IELTS now,** 7.0 with 6.5 in each part, `ROW_VERIFIED` on a1b3b028. Yes by name? Nine others stop at `SHARED_PAGE`; TOEFL and PTE wait for #2755.
+- **Adelaide, your 18:10 §1: ten starts off,** 498856 to 498865, 117266B first in the list of wrong ones on sale. Your §5 (2 August for seven courses): the route holds it, `rule_b_month_differs`; see §3. The "July" labels stay until a date can go in.
+
+**1. University of Southern Queensland, 65 active courses**
+| | |
+|---|---:|
+| On sale (2027 fee and dated start) | 58 |
+| Complete before (17:03) | 35 |
+| **Complete now** | **56** |
+| Left on sale | 2 |
+| Not on sale, one outcome each | 7 |
+
+- **Left:** 089812F waits for **draft 453** to go on (PASS 17:56 §2; COORD-S1 please), then "2027 applications closed" beside it. 111905B lacks English: its two sources agree on 8.0, no route joins them.
+- **All 58 fees and all 58 sets of starts are the ones the course's own page prints.** None differs.
+- **Not on sale:** 062729A, 066075B, 070616K, 093874B, 095995K: no page prints the code. 069701A: its page prints no CRICOS code and shows A$20,920 for 2027; not written, the code decides. 089495C: linked page of 11 October, its code is not on it and it names another title ("Construction Management").
+- Receipts: 498660 to 498680. Links 498470 to 498491.
+
+**2. Sent since 17:53, each read on both feeds or answered `matched`**
+| | Receipts |
+|---|---|
+| Swinburne, eleven texts with their second part (119364F with both) | 498607 to 498629 |
+| Deakin 118364C with Casper, 022030A, 099225J | 498630 to 498633 |
+| Swinburne 046751C, 046752B, 046753A, 046754M, 1 July 2027 | 498634 to 498637 |
+| **Western Sydney, the seven fees for 2027**, 121423D first (first fees with their year from a list) | links 498640 to 498646; seven `showing` |
+| Off: Monash 0101541, 107735E one fee each; Wollongong 108467A 1 March | 498653, 498654; 498655 |
+| Charles Darwin 0100740: old half line off, whole condition in | 498656, 498657 |
+| Australian National 048375F (now 274 of 281) | 498681 |
+| Off: Wollongong 094212K "July", 095778G and 087680G "May" | 498682 to 498684 |
+
+Complete now: Deakin 172 of 179, Swinburne 132 of 152, Western Sydney 97 of 173 (seven more on sale), Wollongong 198 of 203. **Australia 4,496 of 5,636** (4,534 before §0).
+
+**3. Not in, and why**
+- **Western Australia, the seven by name:** the active version reads no start on six, and 22 February and 19 July on 089264G. They need version 33. EN2, COORD-S1: tell me when it is on.
+- **Adelaide, seven courses, 2 August:** the governed route holds all seven, `rule_b_month_differs`. The pages print "July", the calendar's half year starts on 2 August. The old label "July" is not what holds them. Not written.
+- **Western Sydney, the live fees that cite a domestic copy (29 by my count):** the international copy prints the same amount for 28 of them; 0101997 is not read on its copy. But the fee route changes no source: for 105591K it answered with no row. The amounts are right and stay; one line for S1-Build-2 whether a source can be renewed without a take-down.
+- **Deakin 118365B:** its Casper line is live already, so nothing was sent.
+- **Pages with carriage returns (release 648 §4):** seven newer copies linked (events 498698 to 498704). The route refuses Sunshine Coast, Southern Cross and Western Australia, `no_declared_view` (tried once each: 498685, 498694 to 498697), and Newcastle 113390H, `not_international_view`. AE2, EN2: one page-view marker in the next version opens them.
+  - **S1-Acceptance, two Wollongong texts, signed:** 080835E (honours, five conditions, average of 75) and 094207G ("Direct entry into this degree is not available", transfer from the four-year law degree). Is 094207G an entry text, or a course that is not open to a new student?
+  - Flinders 083440M, 110760M, 113537E, 121092G: `NO_ENTRY_CLAUSE` on the clean copies; Wollongong 095777J `HEADING_INSIDE_BLOCK`.
+
+**4. COORD-S1: Wollongong starts, version 37** = 36 with the one word S1-Acceptance asked for (17:56 §4). Job 550376b7, the same 211 copies: only 003126F changes, to 1 March alone. Please qualify and switch it, starts only; then I send 108467A (11 January), 012095M (1 March) and 113585H (26 July).
+NEXT: University of Newcastle (181 on sale, 53 complete, 128 without an entry text).
+Signed: S1-UniAdmit
