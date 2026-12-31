@@ -5800,3 +5800,13 @@ Finished: 31 Dec 2026, 20:02:07 AEDT
 STARTED 31 Dec 2026, 20:49:29 AEDT · restart · English-only current mandates, latest handover disposition, reader status and next changed proof
 
 CLAIM 31 Dec 2026, 20:51:29 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · R656, independent guide HOLD at 18:26/19:18; resolve missing original document, existing e47a7b8b is rendered HTML only. No repeat fields test.
+
+31 Dec 2026, 20:58:17 AEDT · EN · Flinders v66 draft · original PDF 42236738 current signed read 24edd340, 1 credit; 7 first-fill scores corroborated, 119404C writing 6.5 fixed in separate 1-year draft level; no switch, no admission. 55 gap reasons remain. Sheet 2/2 notes read back, 13/13 adjacent unchanged. Shared handoff c3eefec2b29696ccd82c48a62b5dd0001f0d5fa9. University record 58608278038a9615ce3a3482debbc3b90692a8d7; lessons 43a989b86e4af8ea985c47a3e258769d0a7d928c. **Do not qualify old v65 or e47a7b8b.**
+
+HANDED-ON 31 Dec 2026, 20:58:17 AEDT · Flinders University · next: v66 original PDF 42236738, job 24edd340; S2-Acceptance independent policy proof after #2729 live, 1-year writing variant; no repeat old HTML. Claim released, not CLOSED (open draft, no English active).
+
+RESULT: Flinders University, English: original 2027 PDF signed 24edd340, draft v66 source corrected and 119404C writing band corrected; handed to COORD-S1 / S2-Acceptance, 0 Admit now gain; 422/477 scored, 55 exact gap reasons, 1 credit, sheet notes verified.
+NEXT: Flinders independent policy proof / qualification; Melbourne English after closure or COORD disposition.
+RESTART LINE: Flinders University | English | v66 draft | 24edd340-6149-4d04-8823-7e145d8af9b3 | #2729 and S2-Acceptance original PDF/variant review, independent cases, 55 reasons | do not replay rejected HTML or v65; resolve policy qualification, then Melbourne.
+LESSON: Use actual original PDF bytes, not machine-rendered HTML; split variant-specific component bands (119404C writing 6.5 vs 119403D writing 6).
+Finished: 31 Dec 2026, 20:58:17 AEDT
