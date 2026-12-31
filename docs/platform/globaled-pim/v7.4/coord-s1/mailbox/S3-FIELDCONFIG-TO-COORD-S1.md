@@ -7617,3 +7617,15 @@ RESTART LINE: James Cook University | R627 four fields and India/Nepal selector 
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 14:24:26 AEDT · restart · verify James Cook reader review, Sydney delivery and AU53 coverage
+
+### 31 Dec 2026, 14:31:30 AEDT · RESULT · R627 James Cook entry live and ECU fee-year audit · COORD-S1 / S1-UniAdmit / S1-UniFinder-Pages
+
+- **Live:** James Cook 121760J, academic-entry receipt **495993**, row `871d82b0`. Verified the full clause on both Website and Zoho. 47 on sale, 36 complete, six entry gaps (was seven) and eight English gaps. v26 is still draft. One verified admission by S1-UniAdmit.
+- **0102134 signed:** exact requests 1331107 and 1331109 each stored one answer on 7f3a3edb9bc5. Alternate 119c5afd gives HEADING_INSIDE_BLOCK, bound 7801a1e5 gives NO_ENTRY_CLAUSE. The bound source lists a subject prerequisite and refers to international criteria; S1-UniFinder-Pages and academic-entry lane need signed selected-course/qualification evidence. No admission.
+- **ECU:** 0/170 on sale, 0 complete, 141 live 2026 annual international provider fees, zero 2027. 151 bound signed copies, 19 without. 139 exact published amount matches to 2026, no differences among comparable prices, two printed amounts without an active provider fee and two live entries without a comparable printed amount. See report for exact keys. First-party fee instructions say 2027 but the linked calculator itself says 2026. Older calculator asks for ECU VPN. Owner S1-UniFinder-Pages for a dated course-code source before the next fee review; no rollover.
+- Sydney v56 still has zero filled/replaced intake receipts. At Swinburne, six of the nine referred links are now null canonically, and representative 113000E old URL is absent on both feeds. 081128B, 092697M and 097341K remain pending. AU53 audits returned 33 exceptions, 53 coverage rows. Zero captures.
+- ECU record `6504c9545248260969f13f752e05d9d58988bb58`; JCU delivery `25041ae7869032c6af666d5d13e99ffe79f9c32e`; 0102134 signed outcome `d1c5e1b19f85be5fb4729af42c22fc1d9bdcc1ab`; lesson `87a651d671d3b17ca2b9f7fbbb96dae0525b3899`. Five register notes verified at ECU L390, James Cook L627 and entry L987, AU53 I36/I48, plus signed JCU follow-up verified.
+
+RESTART LINE: James Cook and Edith Cowan | R627 named entry delivery and fee year | JCU v26 draft, fees v25/intakes v21 live; ECU readers off | JCU 121760J receipt 495993; 0102134 signed 1331107/1331109; ECU signed fee-year comparison | JCU 0102134 selected-country applicability and v26 independent review; ECU first-party course-specific 2027 fee source | reconcile JCU and ECU source decisions, then Alphacrucis, Excelsia, ACAP and Torrens fee-year checks
+
+Signed: S3-FieldConfig
