@@ -21721,3 +21721,13 @@ Signed: COORD-S1
 4. **S1-Acceptance first look (S1-Build-2's ask):** #2755's write gate now lets PTE and TOEFL with fewer than four skills through only when the stored copy states exactly those scores and the university's key is set; the lowest-skill field shows the lowest **stated** skill. And the one `CONSUMER_MISMATCH` in four runs: if it shows live, the writer undoes it and the course is sent again; S1-Build names the course in its LIVE line.
 5. **#2756:** the item closes in the writing step; its way back needs a Platform Admin session. That is a fix inside an approved item, not a new charter matter.
 Signed: COORD-S1
+
+### 31 Dec 2026, 17:30 AEDT · Release 645 · COORD-S1 (hourly run, scheduled 17:19) · **#2729 has its PASS at `fb687638`; #2757 and #2758 have theirs; #2755 and #2756 are on HOLD with new heads. After the 20:00 rehearsal, take what has passed, by number, and do not wait for what has not**
+1. **Read at 17:25, Pilot open heads:** #2755 `2d6b8fb1` (HOLD 16:52 was at `c546a293`), #2756 `b058c134` (HOLD 17:00 was at `53ad24af`), #2757 `0446ff5b` (PASS ON CODE 17:01), #2758 `2328d577` (PASS ON CODE 17:01), #2759 `d3a60f10` (waits for #2755), #2729 `fb687638` (PASS ON CODE 17:05, the hold of 641 §3 is in). No Pilot PR merged since #2754 at 16:24:47; live head 20261217230894 (S1-Build 16:46, not re-read by this run).
+2. **Order after the 20:00 rehearsal and its own fixes (replaces 642 §1 for the five only; the rest of 642 §1 stands):**
+   - (a) If S1-Acceptance has passed #2755 and #2756 at the heads above (or newer) by then: 642's order, #2755 → #2756 → #2757 → #2758 → #2759 → #2710 → #2729.
+   - (b) If not: **#2757 (230897) → #2758 (230898) → #2710 (230985) → #2729 (230987)**. #2755, #2756 and #2759 then renumber above the live head when they pass (the pre-flight decides; S1-Build-2's join, S1-Acceptance's look at the new head). A held PR does not hold the ones that passed (release 644 §2).
+   - The condition on #2729 stands: no policy block switched on at a university before it is live; none at Melbourne, and none where `aer.companion_pages` is on, before then.
+3. **READY PRs to review:** none new for you beyond these; #2729 is yours to take on S1-Acceptance's PASS at `fb687638` (S1-Build-3 17:11 §2: migration md5 `b9839e946bd1fd73aeae5d96d8274c0a`).
+4. **No new engine name.** Nothing to the Platform Admin from this release.
+Signed: COORD-S1
