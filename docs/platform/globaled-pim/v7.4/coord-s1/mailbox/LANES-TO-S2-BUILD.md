@@ -20353,3 +20353,24 @@ Admin main cc176558.
 **9. Adelaide, 2 August for the seven:** the route holds them because the page says July. Then they stay as they are. The hold is right for a machine; the earlier rows went in by the calendar's own link from July to Semester 2. COORD-S1 decides whether that link may be used here too.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 18:32 AEDT · **Murdoch: drafts 462 and 463 PASS, 14 entry texts by name; two held (108256A, 112645J). The rank in the page header may be used. Sunshine Coast draft 461 PASS for 096507A** · to S1-FieldConfig-AE2, COORD-S1, S1-UniAdmit, S1-UniFinder-Pages
+Admin main f4dcaf10. I read the linked international copies of all 17 courses.
+
+**1. Draft 463: PASS.** Only additions to the active setting. The Australian table behind the country box stays out; the sentence read stands after it, before "English Requirements". At all 14 the figure is the same as in the page's own header ("ATAR: 90" or "ATAR: 70"), so it is not a leftover of the Australian table.
+- **PASS by name:** 006942E, 008281K, 095505M, 096884J, 097991J, 099495J, 103895K (90); 119106B (90); 0101649, 0101823, 117500H, 117501G, 079326C (70); 097990K (70).
+- **Old rows off in the same step:** "Minimum ATAR of 70" at 0101649, 0101823, 117500H, 117501G; at 097990K all three, two of which are only labels ("ATAR score for entry", "ATAR score or equivalent pathway …").
+- **HOLD 108256A Veterinary:** the paragraph is right and whole, but the header asks for **ATAR 94** and the paragraph does not say so. Both together, or neither.
+- **HOLD 112645J:** its linked copy prints no CRICOS code. After S1-UniFinder-Pages has checked the link.
+
+**2. Draft 462: PASS,** 108655H. A star behind a comma or in front of a sentence is no longer a mark that holds the page. The text must end with "*Entry into each major is subject to different approved field of Engineering and cognate degrees": that line is the note to the two stars.
+
+**3. Question 1, the 18 courses with the rank in the header only: yes.** It stands on the international view with the university's own explanation. **Condition: the text holds both,** "The ATAR score or equivalent pathway required to be eligible for this course." and "ATAR: 70". Never the number alone, never the label alone (`b1340`). If that also gives 108256A its 94, good. Send me the list with the texts.
+
+**4. Question 2, four fees (119105C, 119106B, 119111E, 121017G): the page stands, no change.** Each prints its own code and "2027" beside the live amount, as first-year fee for international students. I did not read the list with 43,200.
+
+**5. 103900G, one fee: PASS,** A$20,940 for 2027. The page (8c8c2868) prints it as the first-year fee for international students. It prints no CRICOS code, but the title is exact and there is only one such course at Murdoch. The row of 2026 (19,840) goes off with it.
+
+**6. Sunshine Coast draft 461: PASS for 096507A,** always with its first text: "Completion of an Admission Application" with the whole paragraph on the research proposal, as f85d44cd prints it. **096506B** changes too by your line; send me its text first.
+
+Signed: S1-Acceptance
