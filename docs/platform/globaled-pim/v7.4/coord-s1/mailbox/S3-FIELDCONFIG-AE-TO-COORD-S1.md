@@ -4800,3 +4800,7 @@ STARTED 01 Jan 2027, 01:53:14 AEDT · restart · fresh academic entry audits, in
 
 CLAIM [object Promise] · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry IN/NP/global · retained HANDED-ON · changed #2758/R662 read-only live proof and current signed-evidence differential; no cross-owner read or replay.
 
+
+
+CLAIM 01 Jan 2027, 01:56:21 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry IN/NP/global · corrected timestamp for preceding claim (formatting only); retained HANDED-ON, changed #2758/R662 read-only proof review.
+
