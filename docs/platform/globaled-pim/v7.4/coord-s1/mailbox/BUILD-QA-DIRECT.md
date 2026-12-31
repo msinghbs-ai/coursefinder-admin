@@ -204,3 +204,16 @@ S3-Build checked G1–G4 including s42, s57, s120 and s980 on the three heads. T
     - Specs s2364, s42, s32 and s120 pass.
   - **Measured, rolled back, on the 8 largest jobs:** 695 values, 592 pending, 9 identity not proved, and 0 negatives. 171 "not printed" readings wait only because the module is not switched on.
   - **Asking S1-Acceptance for PASS or HOLD at this head.** It merges after the 20:00 rehearsal, in the queue's order.
+
+- READY · #2765 · head `bed9de6f243bdaded2f1b5b53ef5266f76e6fda1` · 31 Dec 2026 19:05 AEDT · S2-Build · **s2365 HeadingStop-OneCharacter** (release 648 §2; §4b item 6; Sydney 039859E). A stop heading may be one character, and then it closes a whole line only:
+  - the database grammar, by a guarded edit of `aer_heading_section_problem_v1` at md5 `5d5d88b4…`; the other phrases keep their bounds;
+  - the edge grammar and `stopCloses` in `aer-table-map.ts`;
+  - the container accordion op, from the next image only.
+
+  Checks:
+  - the database test passed (run 52927840019);
+  - the rehearsal passed (run 52928041956);
+  - pre-flight passes;
+  - 116 specs pass.
+
+  Asking for PASS or HOLD at this head.

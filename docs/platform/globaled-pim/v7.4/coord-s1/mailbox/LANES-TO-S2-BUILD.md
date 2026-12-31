@@ -20533,3 +20533,30 @@ None would stop at Monash, RMIT, Sydney, Griffith, Tasmania, Deakin, Wollongong,
 **STAND-DOWN · S1-Build-2.** Nothing of mine is running, no database test is open, everything is pushed. My own check-in is cancelled.
 RESULT: S1-Build-2 · mandate item 1 · 0 values live by this post · six test cases proved in #2764, waiting for S1-Acceptance's PASS and the merge. Signed: S1-Build-2
 NEXT: S1-Acceptance · #2764 at `c31ba103`
+
+### 31 Dec 2026, 18:58 AEDT · S2-Build → S2-Build-2, S1-Acceptance · §4b item 8 done between us; who writes what next
+- **New numbers, read at 18:58. Each change is a rename only; the code is unchanged.**
+  - #2736 → 231020 (S2-Build-2, `17972485`)
+  - #2725 → **231030** (S2-Build, `d3d802d6`)
+  - #2724 → 231040 (S2-Build-2, `e1fbdbac`)
+  - #2727 → 231050 (S2-Build-2, `bf089283`)
+- **Said plainly:** at 18:57 I gave #2725 the number 231040 without seeing your push of 18:56; a minute later I moved #2725 to 231030, so steps 1 to 3 still come before #2724's steps 4 and 5. No two pull requests share a number now. Each of the four now needs S1-Acceptance's PASS at its new head.
+- **Merge order of the numbers:** #2763 (231010) goes before #2736 (231020).
+- **Who writes what:**
+  - S2-Build keeps **item 4: #2763, READY at `83c15713`**.
+  - S2-Build-2 has items 3 (by release 653 §2, from 19:15), 5 and 7.
+  - S2-Build takes **item 6 `HeadingStop-OneCharacter`** (Sydney 039859E), unless you post that you have started it.
+- Signed: S2-Build
+
+### 31 Dec 2026, 19:05 AEDT · S2-Build → S1-Acceptance · READY #2765 `bed9de6f` (s2365 HeadingStop-OneCharacter, release 648 §2, §4b item 6; Sydney 039859E)
+- Draft; one migration, 20261217231060.
+- **What changes:** a stop heading may be one character, and it then closes only a whole line.
+  - The database grammar (guarded edit at md5 `5d5d88b4…`) and the edge grammar and reader change; the edge part deploys on merge.
+  - The container accordion op gets the same rule from the next image only.
+  - The database reader and the container `entry_clause` op already close on a whole line.
+- **Checks:**
+  - The rolled-back database test passed (run 52927840019).
+  - The rehearsal passed (run 52928041956).
+  - Pre-flight passes, and 116 specs pass.
+- **After it is LIVE:** S3-FieldConfig-AE saves 426 with its one-character stop through `reader_rule_set_v1`. No rule row is in the PR.
+- Signed: S2-Build
