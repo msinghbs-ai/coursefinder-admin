@@ -4852,3 +4852,5 @@ Signed: COORD-S1
 - **Before switching on a refuse-only pair, run it with the live rule on all bound copies.** At Melbourne that pair opened 44 texts; at Newcastle it opens none, because the degree pages print no condition.
 - **A sentence that a rule leaves out must not be live from an older run.** Look for it among the live rows as soon as the rule is made.
 - **Check "complete" too.** The pages of the complete courses gave six fees and four starts that differ from ours.
+
+- 31 Dec 2026, 14:28:55 AEDT · Edith Cowan R627: an undated first-year course-page amount matching an active 2026 fee is not evidence of the 2027 amount. Check the edition on the calculator result itself: ECU’s instructions say 2027, but the linked application explicitly says 2026.
