@@ -7919,3 +7919,5 @@ RESTART LINE: University of Canberra | fees, dated starts, exact links and deadl
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 21:47:57 AEDT · restart · Verify the Canberra handover and latest independent decisions.
+
+CLAIM 31 Dec 2026, 21:49:11 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Verify held qualification and distinguish 2027 fee gaps from projected regulatory totals.
