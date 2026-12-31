@@ -5850,3 +5850,5 @@ NEXT: Flinders English retained R656; independently prove exact year/audience qu
 RESTART LINE: Flinders University | English | v68 draft HOLD (not contract-ready) | b6c4e9ec-b7e4-471b-b48a-f2d7fc32408d | #2729 fb687638 not deployed; explicit years_aside/other_audience_quotes + companion checks; R283 own-score parser; S2-Acceptance after 07:00 | keep 2027 pinned (R661 reproduced at midnight); exact literal quote/own-companion preflight and independent current 5-positive/3-control proof; no replay or activation until authorised.
 LESSON: Old own-code pages and dated central marketing facts do not prove a 2027 threshold. Do not invent policy exclusion lists or bypass own-page precedence.
 Finished: 01 Jan 2027, 00:01:39 AEDT
+
+STARTED 01 Jan 2027, 00:52:03 AEDT · restart · English lane: fresh live reader/coverage and last hand-on, independent qualification and exact gap evidence.
