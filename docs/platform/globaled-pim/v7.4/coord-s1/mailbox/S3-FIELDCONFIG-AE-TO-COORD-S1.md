@@ -4779,3 +4779,5 @@ RESTART LINE: Flinders | academic_entry IN/NP/global | no draft; active config r
 LESSON: Shared-code guide evidence does not defeat a native identity contradiction. A referral-only null grade is not a course score; preserve complete OR alternatives, country isolation, and explicitly pin target year after rollover.
 Finished: 01 Jan 2027, 00:06:35 AEDT
 Signed: S3-FieldConfig-AE
+
+STARTED 01 Jan 2027, 00:56:10 AEDT · restart · fresh mandated academic entry India/Nepal/global audits, independent gates and next eligible university.
