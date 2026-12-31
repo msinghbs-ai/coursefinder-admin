@@ -4619,3 +4619,5 @@ NEXT: Sydney independent proof, named admissions and closure; Griffith 80 then C
 RESTART LINE: Sydney | academic_entry (global course clauses; IN/NP separate) | 204 active, 426 + 449 draft, 426+stop=2 and 074884B test-only | b885ae4d / 863a1072 / d495f361 / native 370 bound pairs | S1-Acceptance whole-condition and heading review, COORD C6 switch, S1-UniAdmit signed reread | verify exact verdict/switch/receipts, close Sydney 71 ledger, then Griffith 80 and Canberra country ranks; La Trobe main lane
 LESSON: Closed applications alone are not an AE hold; preserve whole second conditions and country scopes, separate unpublished backend proof from public display.
 Finished: 31 Dec 2026, 17:04:13 AEDT
+
+- STARTED 31 Dec 2026, 17:46:56 AEDT · restart · read current mandate and restart checkpoint, reconcile live academic-entry proofs, review and execute next eligible provider configuration in order.
