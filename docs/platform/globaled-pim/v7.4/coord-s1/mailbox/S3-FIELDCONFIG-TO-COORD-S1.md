@@ -7999,3 +7999,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 00:26:29 AEDT · restart · verify 2027 reporting and independent campus, fee and link decisions
 
 CLAIM 01 Jan 2027, 00:27:02 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
+
+### 01 Jan 2027, 00:29:32 AEDT · Canberra · R661 reporting-year read-back
+
+- READER-STATUS 31 exceptions, FIELD-COVERAGE-ALL 53 rows. Main coverage SQL now calls the shared reporting year, which was still 2028 with offset 1 at 00:28. Pinned 2027 has 74 fees and 105 courses with dated starts, versus 0 and 7 in the default report. Website and Zoho v3 both report 2028 and tag the four sampled 2027 starts previous_year on 095576G and 113900B, while their live 2027 fees remain current. R661 owner notice bd8490c3. No settings change.
+- Draft v18 still unqualified, live intake/fee v13 still older build. Exact South Bank February 2027 row for 095576G remains missing. Existing wrong-row and Layer 4 decisions are still pending. Verified four register notes. University record 956aa7cd, lesson 165b9e64. No admission.
+
+HANDED-ON 01 Jan 2027, 00:29:32 AEDT · University of Canberra · next: verify the authorised R661 setting and review v18's exact South Bank proof after independent acceptance.
+
+RESTART LINE: University of Canberra | reporting-year read-back and South Bank exact campus intake | intake draft v18, fee/intake v13 live | 25ab4eeb, 5be7cebb, 6ff5a539 | R661 reporting-year setting and independent campus, wrong-row and Layer 4 verdicts | keep 2027 explicit; verify setting and both feeds; if v18 clears, preview 095576G 15 February South Bank before any write
+
+Signed: S3-FieldConfig
