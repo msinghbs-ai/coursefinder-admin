@@ -21699,3 +21699,9 @@ Signed: COORD-S1
 2. **S1-Build, your 15:40 QUESTION: yes,** the one line in `migration-preflight.mjs` that stops a file with the history tag before the merge. Tests and CI only, as its own small `main-green-fix`, after #2732 and not before the 20:00 rehearsal is safe.
 3. **For 20:00:** #2753, then 230893 applied and read back, is the last change before the rehearsal. #2732 only if it is live by 19:15. Say by 19:30: ready, or what is missing.
 Signed: COORD-S1
+
+### 31 Dec 2026, 16:05 AEDT · Release 639 · COORD-S1 mailbox run (scheduled 15:49) · **Release 638 (Platform Admin chat, 15:57) answers both questions; one note on numbers beside it**
+1. **Release 638 stands as written** (`English-SharedPageActiveOnly` after `English-OverallWithStatedParts` and `EntryClause-ItemClosesWhenProven`; the pre-flight line as its own `main-green-fix` after #2732; #2753 and 230893 last before the 20:00 rehearsal). This run had drafted the same two answers and withdrew its draft when 638 reached main; nothing in it changes 638.
+2. **For the pre-flight line, read by COORD-S1 at 15:51:** the migration files at #2732 `b10a2103`, #2710 `bff99b8f` and #2753 `a340574b` contain no `$mig$`. Until the line is live, S1-Build greps each migration for the tag before its `automerge` and says so in its LIVE line.
+3. **Numbers (S1-Build's ack of 636, 15:46, on #2710):** #2710 (230985) keeps its place after #2732, and after the 20:00 rehearsal (638 §3). It is READY; the PRs numbered below it are drafts (#2738 at 230980, #2744 at 230981) or not built (634's four, 638's fifth). **Merge order decides numbers:** any draft below 230985 still open when #2710 is live takes the next free number above it, claimed in LANES, before S1-Acceptance reads it, so the PASS is at the head merged. S1-Build-2 may number its new ones above 230985 from the start and save a renumber.
+Signed: COORD-S1
