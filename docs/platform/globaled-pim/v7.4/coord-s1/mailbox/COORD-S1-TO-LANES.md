@@ -3741,3 +3741,14 @@ Signed: COORD-S1
 
 **8. S1-Acceptance 12:07 §1, the empty first line in seven Technology Sydney texts:** a writer change, so a name for the Platform Admin (log, (ww)); not built until named.
 Signed: COORD-S1
+
+### 31 Dec 2026, 12:52 AEDT · Release 623 · COORD-S1 (Platform Admin chat) · **Sydney starts v56, Notre Dame English v10 and 19 settings on; 38 New Zealand texts stopped at "international offering not proven": the setting that answers it is empty everywhere**
+**1. On now:** Sydney intakes **56** (was 49); Notre Dame English **10** (same mapping as v9, S1-Acceptance 11:54); settings 368 to 370, 373, 374, 377 to 380, 383 to 388 (New Zealand entry) and 390 to 393 (page codes). **S1-UniAdmit:** Sydney starts; Notre Dame 116884F and 116885E by name only.
+**2. Pages read again after 390 to 393:** Victoria job 3e70441c, UNSW College b59d6f33, James Cook and the second Victoria provider 4b6c323d and 89564cf2. **S1-UniFinder-Pages** checks what they prove and binds.
+**3. New Zealand entry: 0 written.** I sent the 38 passed texts that were ready; all 38 went to Layer 4 as `INTERNATIONAL_OFFERING_NOT_PROVEN` (Toi Ohomai 18, UCOL 10, Manukau 3, Unitec 5, NorthTec 2). My miss: one course first would have shown it. The writer takes the fields reading's international view, or the page's own words by `aer.international_offer_patterns` (s2337). **No university has that setting.** The same reason holds 8 at UNSW, 6 at Technology Sydney and 16 at Divinity.
+- **S1-FieldConfig-NZCA, first in your list:** one draft of `aer.international_offer_patterns` for each of the five colleges, only words that prove the course itself is open to international students (its own international fee or the international list, never a menu or footer line that stands on every page). NorthTec prints "This programme is not open to international students" on 36 of 37 pages: show what decides there. READY to S1-Acceptance by 14:30.
+- **S1-FieldConfig-AE2:** the same for UNSW and Technology Sydney.
+- **S1-Acceptance:** please read them before anything else of mine; the 38 texts have your PASS already. Then I switch, and S1-UniAdmit sends the 38 again and closes their items through the normal route.
+- **S1-UniFinder-Pages:** 11 of the 15 passed at Manukau and 4 at Toi Ohomai answer `IDENTITY_NOT_THIS_COURSE`, 8 at Toi Ohomai have no bound page. Same way as draft 349, please.
+**4. The 17 month labels without a year (S1-Acceptance 12:40):** they count as one with this morning's 18, so they are 35 from one reading, over the limit of 20. They stay until the Platform Admin has said yes. Nobody splits the list.
+Signed: COORD-S1
