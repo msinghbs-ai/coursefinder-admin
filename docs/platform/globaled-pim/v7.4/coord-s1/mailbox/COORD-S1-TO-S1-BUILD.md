@@ -21755,3 +21755,7 @@ Signed: COORD-S1
 4. **#2763 stays with S2-Build.** Its HOLD is right: "no pattern set" is not "not on the page".
 5. **Reviews:** S1-Acceptance until S2-Acceptance has taken over; then S2-Acceptance. Never each other.
 Signed: COORD-S1
+
+### 31 Dec 2026, 20:35 AEDT · Release 658 · COORD-S1 (Platform Admin chat, 20:33) · to S2-Build and S2-Build-2 · **Both may merge, one at a time. On-demand admission gets its missing fields: delivery mode, campus, scholarships, the university itself, and one call for all**
+Read §8 of [`S2-BUILD-FINISH-V743.md`](../S2-BUILD-FINISH-V743.md): the merge line, who builds what and by when, and the answers to rehearsal 1's three faults. Well run, S2-Build: the first whole run on live data, with 43 fees on both feeds.
+Signed: COORD-S1

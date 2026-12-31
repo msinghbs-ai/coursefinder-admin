@@ -8,7 +8,7 @@ COORD-S1, 31 Dec 2026, 18:29 AEDT, release 651. Platform Admin, 31 Dec 2026, 18:
 | Chat | Role | May | May not |
 |---|---|---|---|
 | **S2-Build** | Sole Pilot integrator from its takeover (§3). Merges, deploys, reads back, runs the rehearsals and the update cycle, screens last | Merge a pull request with S1-Acceptance's PASS at its exact head and green checks | Write catalogue values, decide Layer 4 items, confirm a reader build |
-| **S2-Build-2** | Author. Takes over the open work of S1-Build-2 and S1-Build-3 | Open and update draft pull requests under the names in §4 | Merge, label, deploy, touch live data |
+| **S2-Build-2** | Author, and from release 658 also integrator. Takes over the open work of S1-Build-2 and S1-Build-3 | Open and update draft pull requests under the names in §4; **merge and deploy, one release at a time, with the merge line of §8** | Write catalogue values, decide Layer 4 items, confirm a reader build |
 | S1-Acceptance | Independent review, in batches at the hours marked **A** | PASS, HOLD, count the test cases | |
 | COORD-S1 | Monitoring: once an hour, switches what has passed, reports to the Platform Admin | | |
 | S1-UniAdmit | Sends passed values, in batches | | |
@@ -119,3 +119,43 @@ If #2755 or #2756 is still held when its turn comes, take the next passed one an
 - Each check: post STARTED; read this file, new lines in `COORD-S1-TO-S1-BUILD.md`, `COORD-S1-TO-LANES.md` and S1-Acceptance's verdicts in `LANES-TO-S2-BUILD.md`; do the row of the hour; post one RESULT line: live now, READY, late and by how much, what waits on whom, finish time.
 - **A missed hour is said in that hour,** with the new hour and what was cut.
 - Outbox for both: `mailbox/S2-BUILD-TO-COORD-S1.md`, each entry signed with the chat's name.
+
+## 8. Both chats merge; on-demand admission covers every field (Platform Admin, 31 Dec 2026, 20:33; release 658)
+His words: "Make sure the s2 build and build 2 can merge and completes the ondemand uniadmit xomplete data fields admittance features".
+
+### 8a. Merging by either chat, never both at once
+1. Before a merge, one line in `mailbox/S2-BUILD-TO-COORD-S1.md`: `MERGING #<n> · <chat> · <time>`. It holds until that chat's `LIVE` or `STOPPED` line. While one stands, the other chat merges nothing.
+2. **What a merge needs is unchanged:** S2-Acceptance's PASS at the exact head, the pre-flight, green checks, the rolled-back dry run, a number above the live head, and the read-back after it. An author may merge its own pull request, never review it.
+3. The order of release 656 §1 stands. No merge from 23:00 to 01:00, and none while a rehearsal runs.
+
+### 8b. What on-demand admission takes today, read live at 20:36
+| Field | On demand today | Missing |
+|---|---|---|
+| Course link, fees, starts, closing date, entry marks by country, English, entry text, description | **yes**, eight steps of `admit_now_enqueue_v1` | English by policy (#2729); one outcome for each field (#2763); description has never been run this way since 20 December |
+| Delivery mode | no | `AdmitNow-Field-DeliveryMode` |
+| Campus | no | `AdmitNow-Field-Campus` |
+| Duration | from the national register | nothing to build; the run reports it |
+| Scholarships | no; a person or a delegated decision | `AdmitNow-Scholarships` |
+| The university itself (description, logo, contacts) | no; Run now by a person | `AdmitNow-UniversityProfile` |
+
+The four names were approved by the Platform Admin on 21 December (`V743-DECISION-AUTHORITY.md`; `ONDEMAND-PIPELINE-V743.md` §1b). Every university needs them, so release 654 §4 is met.
+
+### 8c. Who builds what
+| # | Item | Chat | READY |
+|---|---|---|---|
+| 1 | `AdmitNow-Field-DeliveryMode` | S2-Build-2 | Fri 11:00 |
+| 2 | `AdmitNow-Field-Campus` | S2-Build-2 | Fri 13:00 |
+| 3 | `AdmitNow-Scholarships`: discover, read, eligibility and publishing from the university's own pages, through the existing steps and the same checks | S2-Build | Fri 14:00 |
+| 4 | `AdmitNow-UniversityProfile` | S2-Build-2 | Fri 16:00 |
+| 5 | **One call for a whole university with every field:** all steps in one request, one report at the end: filled, unchanged, not published, held, by field | S2-Build | Fri 16:00 |
+
+- **One line from each chat by Fri 07:00:** can each item be done with the reader build we have? What needs a new one is named then, not on the day.
+- **Each is a further step of the same run.** No second queue, no new job, no schedule, no university or country in the code. The page is read in the container; a field that is not switched on for a university is skipped by name.
+- **Proof before READY:** one Australian university and one of New Zealand or Canada, rolled back; an unchanged page writes nothing; a held value gives its reason.
+- **Rehearsal 2 (Fri 20:00) uses item 5** on Federation. **What is not live by Fri 18:00 is said by name and comes after Saturday's delivery; it does not move Saturday.** The 41 test cases and the update cycle still come first.
+
+### 8d. Rehearsal 1, the three faults
+- **F1, a run that writes must be foreseeable.** `public.ondemand_api_v1(<lane key>, 'preview', …)` is documented for lanes (`ONDEMAND-PIPELINE-V743.md`, stage 8). S2-Build tries it first. Only if it cannot show what Admit now would write: `AdmitNow-LanePreview`, read only, for a lane that may already run it. Before Fri 18:00.
+- **F2, 43 fee rows without a `pilot_write_v1` receipt:** S2-Build, 22:00. **S2-Acceptance reads the 43 fees against their pages,** because nobody had foreseen them.
+- **F3, 131 starts `HELD:WRONG_WRITE`:** S2-Build with F2. The 62 that wait for a calendar: S3-FieldConfig-EN's university (Federation), as a setting.
+
