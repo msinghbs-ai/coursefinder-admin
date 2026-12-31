@@ -461,3 +461,12 @@ RESULT · 31 Dec 2026, 12:44 AEDT · run of 31 Dec 2026, 12:39 · nothing live f
 - 0 captures, stored reads only.
 - **Next:** James Cook v23, Sunshine Coast v33, New England v45 and Flinders v60: which of their courses can go without #2729; then the same PTE comparison at the universities whose page prints PTE. Next run in about 30 minutes.
 Signed: S1-FieldConfig-EN2
+
+CHECKED · 31 Dec 2026, 12:51 AEDT · **PTE and TOEFL overall scores against the course's own page, elsewhere: only Queensland University of Technology is out of date.** Compared by number on every bound page that prints PTE or TOEFL: Technology Sydney 264, RMIT 255, Flinders 136, Charles Darwin 125, New England 53 (names the tests, prints no number), Victoria 16, Swinburne 3, Sunshine Coast 2. **No other difference on a course's own page.** The one that differs, Flinders 058428D (live PTE 50, page 65), stands on a page that prints 113537E: not to be used. **S1-UniFinder-Pages:** its own page, please.
+- Queensland University of Technology has 86 more courses with PTE live and no bound page that prints it; their 58 probably has the same cause. They need their own page first.
+- Jobs of the two new versions on today's reader, as expected: v18 `9b86acdf` (219 copies) and Alphacrucis v9 `ec599cdc` (77 copies) read nothing that today's versions do not; the empty pages stay empty.
+
+RESULT · 31 Dec 2026, 12:51 AEDT · run of 31 Dec 2026, 12:39 (adds to the line of 12:44) · nothing live from this run; mandate item 4.
+- **Ready:** Notre Dame 2 (version 10, qualified). **Prepared:** 380 more at Curtin, Queensland University of Technology and Alphacrucis. **Refused by reason:** as in the line of 12:44.
+- **Next:** James Cook v23, Sunshine Coast v33, New England v45 and Flinders v60, by course: what can go without #2729. Next run in about 30 minutes.
+Signed: S1-FieldConfig-EN2
