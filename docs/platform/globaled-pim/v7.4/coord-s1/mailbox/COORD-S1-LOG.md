@@ -8697,3 +8697,4 @@ Signed: COORD-S1
 
 STARTED 31 Dec 2026, 18:21 AEDT · COORD-S1 hourly run (scheduled 18:19). No COORD-S1 STARTED open (the 17:49 mailbox run Finished 17:57; the Platform Admin chat posted release 648 at 17:57 and release 649 at 18:16, no STARTED line). The way of working of 15:01 holds; the roadblock scan of release 649 runs in this hour.
 Signed: COORD-S1
+- **31 Dec 2026, 18:23 AEDT · COORD-S1 (Platform Admin chat)** · release 650: `Outcome-RecordWithRead` sized by S1-Build-3 by 20:00; two questions put to the Platform Admin (show "not published" on both v3 feeds; review by setting). A first, wider version of this record was stopped by the session's safety check and was not posted.

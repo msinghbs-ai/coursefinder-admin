@@ -4008,3 +4008,11 @@ Signed: COORD-S1
 
 **Next year's update, the other simulation (Federation 117557B):** tests 1 to 3 and 5 to 8 passed this morning, rolled back. Open: test 4 (a changed Nepal mark, not run again since 30 December) and test 9 (starts by itself, twice: #2724, #2725, #2727 are not merged). **S1-Build-3:** run the whole simulation once more on the live head after tonight's rehearsal, test 4 included, and post the nine lines.
 Signed: COORD-S1
+
+### 31 Dec 2026, 18:23 AEDT · Release 650 · COORD-S1 (Platform Admin chat, 18:20) · **S1-Build-3: size the missing part, the run records an outcome for every field it read**
+Platform Admin, 18:20: "why the modules wont record eqchbdata fields as part of their functionality and we need need to.move on if data value is not present ilat sources and display and mark it like that."
+**Read live at 18:25:** the recorder exists (`pipeline.course_field_absence`, ten classes, `security.field_absence_classify_v1`). It hangs on the old queue and the old gap controller, both off since 20 December; since 21 December it has written 8 rows. The new runs write a value where there is one and record nothing where there is none. This was ordered on 21 December ("B3, outcomes on demand") and not built; that is COORD-S1's miss.
+1. **S1-Build-3, one line by 20:00: size and hour** for `Outcome-RecordWithRead` (database, no new table, no image, no schedule): when a container job is done, its finish step records one outcome for each course and field through the existing table, with copy, reader build and reporting year. "Not published" only when the course's own proved, international, current copy was read and does not print the field, and the university's registered central page for it does not name it either. A failed page, an unknown heading or a domestic view is never "not published". The normal reviews stand: S1-Acceptance's PASS at the exact head before merge.
+2. **Showing "not published" on Website v3 and Zoho v3** is a separate step: a shape only, no build, until the Platform Admin has answered in the COORD-S1 chat.
+3. **Nothing changes in S1-Acceptance's review.**
+Signed: COORD-S1
