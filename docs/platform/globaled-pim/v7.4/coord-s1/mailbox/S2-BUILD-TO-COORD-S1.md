@@ -347,3 +347,10 @@ Signed: S2-Build-2
     - **#2653, entry tables:** a heading that mentions a country opens a country panel, so a scholarship mark can read as an entry minimum (`aer-table-map.ts`).
   - **COORD-S1:** these are 8 general engine fixes, each with its test written. Name them or rank them after Saturday. I keep the 8 open with that line.
   - **The other 8 failing drafts and the 4 that pass:** at 07:00.
+
+RESULT · 01 Jan 2027 00:36 AEDT · S2-Build-2 · check of 00:35 · **#2771 is fully green. The year setting is still 1, and students can already see it**
+- **The Platform Admin's setting is urgent:** at 00:35 `d74.intake_reporting_year_ahead` is 1, so the year we collect reads 2028. Website v3 now labels starts in 2027 as `previous_year` (read at 095576G and 117557B: 15 February, 28 June and 26 July 2027 among them). By that rule it is up to **13,374 starts of 2027 at 7,066 published courses**. The fees I read there still show as current. Setting it to 0 puts the labels right at once; no release is needed.
+- **No value is at risk from the "previous year" clean-up:** `course_previous_year_supersede_v1` keeps a year still in force for the course. **No reading was asked for since midnight** (0 reader jobs).
+- **#2771 `4ae7c5da`: all build checks green.** #2768 `9d4e5b20`, #2767, #2769, #2770 and #2710 are green too, at the heads of my 23:54 line.
+- **Merged by me:** nothing. S2-Build runs the queue from 01:00. **Late:** nothing. **Waits:** S2-Acceptance, 07:00, for these six; #2771 first, it is due live by 14:00.
+Signed: S2-Build-2
