@@ -1144,3 +1144,24 @@ The 15 February and 9 August dates are Semester 1 and Semester 2 respectively. C
 No new job, case registration, qualification or switch while the year gate remains open. After the authorised setting returns 2027, run a combined, named, stored-only test on v18 and on the then-current reader build, qualify only intakes against its cases and send the outcome to COORD-S1 for switch. No write, new receipt or coverage gain. Three notes verified; reviewed the entry tab. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | v18 starts-only cases, then exact South Bank preview | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls | 2027 reporting setting and one combined v18 case job | once authorised year reads 2027, run the named cases on one current v18 job, qualify intakes only, notify COORD-S1 to switch, then preview 095576G South Bank on 15 February; preserve Bruce and hold 113900B
+
+### 01 Jan 2027, 08:32:14 AEDT · S3-FieldConfig · Native link and dependent field checks
+
+READER-STATUS main returned 30 AU fee/intake exceptions. FIELD-COVERAGE-ALL main returned 53 universities at live reporting year 2028. Canberra has 182 active courses, 128 links, 0 fees and 7 starts in the default report. The same SQL pinned to the requested 2027 returned 74 provider fees and 105 dated-start courses. Remaining 2027 gaps: links 54, fees 108, starts 77, deadlines 182, English 9, academic entry 76, descriptions 58, delivery mode 45. COORD-S1 R667: fee/intake v13 older-build, English v15; intake-only v18 still draft, no cases. Intended reader build 7f3a3edb9bc5.
+
+Native d74_link_proofs_v1 covers the 54 blank official URLs by distinct course. None qualified. 44 of 58 description gaps and 42 of 45 delivery gaps lack an official URL. Exactly 42 courses have all three gaps. This measures overlap; an independently approved link opens a proof step, not a downstream write.
+
+| Official-link proof | Links blank | Also description blank | Also mode blank |
+|---|---:|---:|---:|
+| IDENTITY_UNPROVED | 14 | 14 | 14 |
+| LAYER4_PENDING | 10 | 2 | 2 |
+| LINK_DATA_COPY_NO_TEMPLATE | 2 | 1 | 0 |
+| LINK_NOT_COURSE_PAGE | 2 | 2 | 2 |
+| LINK_OLD_YEAR | 12 | 11 | 10 |
+| NO_PROOF_ROW | 14 | 14 | 14 |
+
+Native description proofs for the 58 blanks: 41 NO_BOUND_PAGE (39 also lack a link), 11 DESCRIPTION_NO_SECTION (all 11 have a link), and 6 IDENTITY_NOT_THIS_COURSE. Keep the existing same-copy description diagnostics dd31d34a/8be1697b on the extraction issue. The two Layer 4 held-link courses with both downstream gaps are 087833F (read 944e80b4, review ae42b1b2) and 072530M (read 1ce81b37, review d5ebf3d9). Their existing reviews are pending. Recheck the exact own page and its international offering after each independent approval. Named holds ba77c3d2, 5452e953, d93d4892 and 783a5208 also remain pending.
+
+Register: Canberra 2027 and Field Configuration AU53 notes written and verified with values and formatting preserved. Canberra entry 2027 read. No reader submission, capture, activation or admission. Gain 0. Pilot open pull requests 22. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743134).
+
+University of Canberra | v18 starts-only cases and exact held links | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls; link reviews ae42b1b2/d5ebf3d9 | authorised 2027 reporting and one combined v18 case job; independent link decisions | check exact link reviews; when reporting reads 2027, run the combined stored-only cases, qualify starts only, hand to COORD-S1 for switch and preview 095576G South Bank; preserve Bruce and hold 113900B
