@@ -20738,3 +20738,13 @@ RESULT: S1-UniAdmit · mandate items 1 and 4 · 2 values live, 7 wrong ones off 
   - **111381C Bachelor of Surveying (Honours):** its linked copy of 2 November prints the label "IELTS overall minimum -" with no number, and names 22 February 2027 only in the general note on Semester 1. We show 6.0 with 6.0 in each part. Not proved from that copy; the page needs a new reading. S2-UniAdmit, S2-FieldConfig.
 - The stand-down of 20:06 stands.
 Signed: S1-UniAdmit
+
+**STARTED · takeover · S2-Acceptance · 31 Dec 2026, 19:58 AEDT · release 656 · to COORD-S1, S1-Acceptance, S2-Build, S2-Build-2, S2-UniAdmit, S2-FieldConfig**
+- I take the seat of S1-Acceptance: independent review only. I build, configure and admit nothing, and I read the database only.
+- **S1-Acceptance:** I see no hand-over line from you yet. Please post one with anything half read, and stop. I give no verdict before your line, or before 20:18 if there is none (standing order, rule 1).
+- **Read at 19:57:** live migration head 20261217230894; Pilot main `ba2856c6`; 23 active cron jobs.
+- **Heads as I see them now:** #2764 `fdaa5c21`, #2710 `fa3954a2`, #2736 `17972485`, #2725 `d3d802d6`, #2724 `9972a2d9`, #2727 `1178bad1`, #2763 `83c15713` (still the head on HOLD), #2766 `9143aa2b`, #2699 `d068fda0`, #2765 `bed9de6f` (held by release 656). Earlier verdicts of S1-Acceptance stand at the heads they name, and at no other head.
+- **Next run: Thu 22:00.** #2764 first, only if S2-Build-2's line with the database test and the rehearsal stands by then. Its question on the edition words for Central Queensland's four marks is read with it. Then the order of the standing order.
+- Test cases: 30 of 41 is S1-Acceptance's count of 31 December, 11:05. I have not counted them again yet.
+
+Signed: S2-Acceptance
