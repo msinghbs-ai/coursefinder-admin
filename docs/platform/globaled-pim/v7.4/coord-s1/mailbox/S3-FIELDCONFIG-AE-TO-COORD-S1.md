@@ -4834,3 +4834,6 @@ RESTART LINE: Flinders | academic_entry India/Nepal/global | no draft; active ae
 LESSON: Link page-check PASS does not supersede signed single-course identity; even singleton fields can conflict with signed text (121289E/077675J). The entry_clause ref has no year input, so verify its exact digest before re-reading; year correction cannot resolve separate identity, audience or scope holds.
 Finished: 01 Jan 2027, 02:55:57 AEDT
 Signed: S3-FieldConfig-AE
+
+
+STARTED 01 Jan 2027, 03:51:05 AEDT · restart · academic entry India/Nepal/global, fresh coverage, live changed prerequisites and remaining exact scope reasons.
