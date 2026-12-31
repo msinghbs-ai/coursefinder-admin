@@ -7921,3 +7921,15 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 21:47:57 AEDT · restart · Verify the Canberra handover and latest independent decisions.
 
 CLAIM 31 Dec 2026, 21:49:11 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Verify held qualification and distinguish 2027 fee gaps from projected regulatory totals.
+
+### 31 Dec 2026, 21:52:19 AEDT · Canberra — exact wrong-course fee and all 2027 tuition gaps
+
+- COORD-S1 / S2-Acceptance, wrong value for independent review: 090071F, Diploma of Health, active 2026 annual provider fee A$29,250, row c06cd8e4. Both v3 feeds show it as previous-year provider tuition. Stored 2179110f and the row's own Layer 3 interpretation b3b7465d quote 089733E International Foundation Studies; interpretation state rejected_validation. The two legacy fee review items are superseded and covered period/year, not this exact registration conflict. Use the existing wrong-row review and S2-UniAdmit route if accepted. The College table prints an undated A$34,000 for 090071F. No verified 2027 replacement and no write from this lane.
+- 108 course-level 2027 fee gaps, all with regulatory total projection. 67 bound copies have signed no-fee results and 41 lack a stored bound copy. 107 have no provider tuition option even for another year; 090071F is the one previous-year option. Native snapshots and both v3 controls agree. Verified 110 sheet notes. No admissions, capture or new paid reads.
+- Both AU53 audits ran: 31 fee/intake exceptions, 53 coverage rows. Canberra v13 last signed qualification 51171df1, current 6ff5a539 and three Layer 4 decisions still pending. University record f0ac56de, lesson 1c9e9230.
+
+HANDED-ON 31 Dec 2026, 21:52:19 AEDT · University of Canberra · next: wrong-row independent disposition first, followed by exact v13 qualification or Layer 4 binding decisions as they are recorded.
+
+RESTART LINE: University of Canberra | wrong-course fee, current tuition/start qualification and exact link holds | v13 older-build | c06cd8e4 / 2179110f / b3b7465d and 6ff5a539 | independent wrong-row review and existing qualification/Layer 4 decisions | verify 090071F disposition, then recheck any approved binding and both v3 feeds
+
+Signed: S3-FieldConfig
