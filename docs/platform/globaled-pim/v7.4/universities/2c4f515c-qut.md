@@ -460,3 +460,38 @@ Draft v17 with 177 cases waits for #2734. 152 courses print four skills and hold
 
 ### 31 Dec 2026, 12:44 AEDT · English (S1-FieldConfig-EN2)
 Draft v18 takes the place of v17: IELTS and PTE from the table of the course page, for #2742. 131 courses. The live PTE is out of date on 160 courses (58 against 59, 66 against 63). Record: `coord-s1/2026-12-31/EN2-CURTIN-QUT-ALPHACRUCIS.md`.
+
+## 31 Dec 2026, 14:12:41 AEDT · S3-FieldConfig-EN · R627 QUT closure with exact gaps
+
+294 active, 272 active English/numeric overall, 22 missing; 182 on sale (2027 fee + dated 2027 start), 163 complete, 19 missing strict academic entry (other lane), 3 missing English, no gain. English pointer remains off; EN2 draft v18 (131 course table cohort, #2742; supersedes v17, prior 160 stale PTE rows), independent acceptance required. No new draft, binding, capture, job, qualification, switch or admission; zero credits/AI; no new consumer receipt. Existing 9b86acdf-e157-4217-b584-90700658fef4 build 7f3a3edb9bc5 5/5 selected fields rows same evidence hash, one callback, null IELTS; existing 644f25c2-5ef8-46b4-a47a-c50a38e19a8f build 8fd9acd95189 15/15 signed same-hash untruncated page-text records. Reuse as diagnostic not live current qualification. Proof reasons: 5 MAPPING_VERSION_NOT_QUALIFIED, 10 IDENTITY_NOT_THIS_COURSE, 7 NO_BOUND_PAGE.
+ 
+| CRICOS | selected/diagnostic copy | proof gate | signed CRICOS |
+|---|---|---|---|
+| 096698M (sale) | 6e432d98-6695-4ea3-ab0b-ec3adcca174a | MAPPING_VERSION_NOT_QUALIFIED | 096698M |
+| 096699K (sale) | 518c94f7-9c11-4df5-86d3-34b06b3b10bf | MAPPING_VERSION_NOT_QUALIFIED | 096699K |
+| 103173M (sale) | 6245d0a0-782c-427b-8478-d8a7cad8e20f | MAPPING_VERSION_NOT_QUALIFIED | none |
+| 0100530 | 64b75561-4b4d-44be-8b45-d42c023ff357 | IDENTITY_NOT_THIS_COURSE | none |
+| 0100531 | 257edb32-589d-4ba5-bd51-e2eb5b452971 | IDENTITY_NOT_THIS_COURSE | none |
+| 0101676 | 77595e1f-e4e6-4bf9-8e13-ff21a838ae71 | MAPPING_VERSION_NOT_QUALIFIED | none |
+| 022138M | none | NO_BOUND_PAGE | none |
+| 056390G | none | NO_BOUND_PAGE | none |
+| 062077K | 8d121a44-30fa-41ad-90d1-66238e652f20 | MAPPING_VERSION_NOT_QUALIFIED | 062077K |
+| 077697C | 4150f2d1-c396-44d6-9dd6-3045bc649b9e | IDENTITY_NOT_THIS_COURSE | 077696D |
+| 077698B | 85bac696-ed7e-41f6-b891-faee19fa6520 | IDENTITY_NOT_THIS_COURSE | 077696D |
+| 077699A | 77a9ed1c-d449-4d21-9cdb-7c8e335c1e0a | IDENTITY_NOT_THIS_COURSE | 077696D |
+| 077700B | 59790998-f818-4300-b188-fc1f96f0b44f | IDENTITY_NOT_THIS_COURSE | 077696D |
+| 077701A | 47a16ada-b1ef-4865-8edd-cc0a1861b1ef | IDENTITY_NOT_THIS_COURSE | 077696D |
+| 094986G | none | NO_BOUND_PAGE | none |
+| 103171B | 6fa42495-5f97-4072-afbc-5e71bddc805e | IDENTITY_NOT_THIS_COURSE | none |
+| 103174K | 8ffbb99e-976a-442e-8b24-fb43f16c32ff | IDENTITY_NOT_THIS_COURSE | none |
+| 114461A | none | NO_BOUND_PAGE | none |
+| 114462M | c722f394-c710-4dc8-a353-cab84fcffe27 | IDENTITY_NOT_THIS_COURSE | none |
+| 114466G | none | NO_BOUND_PAGE | none |
+| 114469D | none | NO_BOUND_PAGE | none |
+| 114470M | none | NO_BOUND_PAGE | none |
+
+- 096698M and 096699K exact international transfers specify partner arrangement English or preparatory pathway, no published fixed numerical entrance minimum; heading immediately followed by fees. 062077K explicit no specific entry requirement; placement test; IELTS below 5 describes intended learner not entry score. Owner COORD source scope, no invented numbers.
+- 103173M selected same-hash degree chooser 6245d0a0 identifies six majors but no course CRICOS/score; prior signed variants bf8d0957 showed IELTS O7.5 L/S8 R/W7, prior 66121509 partial proof; hold shared degree applicability and #2742/#2734 until independently qualified; do not choose a major or universal negative.
+- All five science-major mismatches signed 644f25c2 now confirm 077696D only, not their individual CRICOS, consistent with prior governed withdrawal. On the example 077697C copy, table IELTS O6.5/all6, PTE O59 L50 R50 W51 S54, but not applicable to 077697C; do not restore withdrawn rows. [{"course_code":"077696D","canonical_title":"Bachelor of Science","lifecycle_status":"active","active_en":4}]. Keep 056390G previous other registration and all no-bound rows unresolved by exact identity, not manual absence.
+- 0101676 current copy 77595e1f explicitly international entry unavailable, previous independent governed withdrawal preserved. 114462M scholarship is not a course; PDF/sign-in and alternate registrations remain rejected. The international applying policy 5ed2a39e directs course-specific scores, not a uniform minimum; existing 101 retained research-scope reviews and 160 PTE stale cohort are separate independent work, not blank fills. 
+- Reopen QUT on independent v18 acceptance/live route or changed exact source; sheet QUT 2027 E12:J12/L12 and AU53 H13 to be updated after this record.
