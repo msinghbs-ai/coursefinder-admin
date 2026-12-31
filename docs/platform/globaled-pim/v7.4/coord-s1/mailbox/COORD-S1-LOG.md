@@ -8728,3 +8728,4 @@ Signed: COORD-S1
 - **01 Jan 2027, 03:44 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 663: on sale 5,625, complete 4,528, unchanged since 01:41; #2764, #2729 and #2761 live (head 230988); correction to 662 §2; year setting still 1. **Finished** the 03:40 run.
 - **01 Jan 2027, 03:49 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 664: 24 more pull requests parked (closed, branches kept), 28 open: 20 for delivery, 4 held, 4 screens.
 - **01 Jan 2027, 03:51 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 665: engine freeze until the sign-off of 4 January; open pull requests are in every report.
+- **01 Jan 2027, 05:42 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 666: 26 pull requests open, eleven merged since 22:10 (head 231055); on sale 5,625, complete 4,528, unchanged; year setting still 1. **Finished** the 05:40 run.

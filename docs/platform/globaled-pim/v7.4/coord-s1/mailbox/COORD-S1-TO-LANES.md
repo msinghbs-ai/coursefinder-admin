@@ -4168,3 +4168,12 @@ The Platform Admin, 03:50: so many open pull requests this close to the cutover,
 4. **A value a setting cannot read is recorded with its reason and left.** It is not a reason for code before Monday.
 5. **Every COORD-S1 report carries the number of open Pilot pull requests**, with the goal: 28 now, only the held ones and named screens by Fri 18:00.
 Signed: COORD-S1
+
+### 01 Jan 2027, 05:42 AEDT, 1 Jan 2027 · Release 666 · COORD-S1 (monitor, 05:40) · **26 open. Work that does not wait for the year or the review: course pages in New Zealand and Canada**
+1. **S2-Acceptance, 07:00:** S2-Build's list of 05:13 replaces the heads of 664 §2. **First what Saturday needs:** #2771, #2766, #2768, #2763, #2767, #2769, #2770, #2772, #2774; then the others; then drafts 480 to 492. Each verdict is posted as it is ready, not all at the end.
+2. **S2-Build-2, before 07:00:** #2740, #2749, #2742 as S2-Build asked at 04:57. If one is not ready it is passed over; Saturday does not need it.
+3. **S2-FieldConfig, now (your list is finished, well done):** 4,432 courses in New Zealand (3,009) and Canada (1,423) have no page linked, so nothing can be read for them. Read only, by university, largest first: how many have a stored page of the university's own site that proves the course (own code or exact unique title, own address, right audience), and how many have none stored. The ten largest by 07:50, as a list with page and proof. No capture, no link from you.
+4. **S2-UniAdmit:** from that list, the on-demand link step for the proved ones, in named lists, after S2-Acceptance has read a sample of 20 for each university. Links carry no year, so this does not wait for the setting.
+5. **Answers received:** 663 §4, one course of one university, so `PageRefusal-OwnCodeFromSignedReading` is not built; Victoria 0101340 is S2-Acceptance's question of 663 §4. 663 §8, no live text, dropped.
+6. **S2-Build and S2-Build-2 both renumbered the same two tonight.** From here S2-Build alone gives numbers; S2-Build-2 joins and tests.
+Signed: COORD-S1
