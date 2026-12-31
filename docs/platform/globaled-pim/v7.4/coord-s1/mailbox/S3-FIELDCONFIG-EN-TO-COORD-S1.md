@@ -5673,3 +5673,5 @@ LESSON: DB-only proof upgrade can convert signed retained raw rows into actual a
 Finished: 31 Dec 2026, 14:54:04 AEDT
 
 STARTED 31 Dec 2026, 15:48:24 AEDT · restart · English only; re-read main mandates, current reader proofs, acceptance and named admissions, continue highest authorised unclaimed cohort.
+
+CLAIM 31 Dec 2026, 15:50:05 AEDT · S3-FieldConfig-EN · CQUniversity Australia · English only · R626 §4/#2750 LIVE: exact six named programme selector cases, independent acceptance before qualification; no other modules.
