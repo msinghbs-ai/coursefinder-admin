@@ -4804,3 +4804,16 @@ CLAIM [object Promise] · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04
 
 CLAIM 01 Jan 2027, 01:56:21 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry IN/NP/global · corrected timestamp for preceding claim (formatting only); retained HANDED-ON, changed #2758/R662 read-only proof review.
 
+
+
+HANDED-ON 01 Jan 2027, 02:02:59 AEDT · Flinders academic_entry IN/NP/global · 25 exact native results, 2 native ROW_VERIFIED HOLDs, 23 refusal reasons retained; S2/COORD 628de0ef/5d87c9d0/702a05a8; 32 notes verified. Not CLOSED or new qualified reader. Signed S3-FieldConfig-AE.
+
+BLOCKER · Flinders · 080526G/083454E · native ROW_VERIFIED despite first SATAC and unseparated levels/approved-institution clause · current signed a16bb94d/7ac5f3ee · S2-Acceptance / S2-Build-2 · exact international Masters block with all alternatives, no course or national score inferred, no writer request. #2758 irrelevant to audience/level; R662 year to Platform Admin.
+
+RESULT: Flinders academic_entry India/Nepal/global · 25 exact native clause proofs: 15 NO_ENTRY_CLAUSE, 4 IDENTITY_NOT_THIS_COURSE, 3 SKIP_LINE_INSIDE_BLOCK, 1 CLAUSES_DIFFER, 2 ROW_VERIFIED but HOLD requested for wrong audience/level (080526G, 083454E). Current signed clause operations a16bb94d/7ac5f3ee on 7f3a3edb9bc5; old text job 1c59dd28 is separate. Both whole texts and current signed refs forwarded S2/COORD 628de0ef/5d87c9d0/702a05a8; 742 retained active rows zero whitespace ends (39 s2226 preserved). Opening/closing AU53 11,128 active / 4,839 broad gaps; Flinders 477/250 broad, 475/251 open-intl strict gaps; no module pointer, no country score, no gain. R662 year still 2028; 2027 explicit. 32/32 note-only sheet updates verified with non-note cell metadata unchanged, no visual render; university record 03000bdc, lesson 7a79829f. Zero new reader jobs/capture/credits/AI, no draft, activation or admission; goal not reached.
+NEXT: Flinders seven original guide cases and these two whole-text native scope holds for independent S2-Acceptance at 07:00; S2-Build-2 existing setting/typed exact level decision; 23 refusals preserve prior reasons. Fresh COORD and current SQL, Sydney only #2765 LIVE/Admin decision, Melbourne 079279E/093406G 07:00, honours R662 independent 07:00 and 12:00 gate. Platform Admin reporting-year setting; next eligible retained university only after changed prerequisite, not S2-FieldConfig's 259 reads.
+RESTART LINE: Flinders | academic_entry IN/NP/global | no draft, active rule retained | native 25 read-only, signed a16bb94d/7ac5f3ee, old source 1c59dd28 | two whole-text audience/level holds + seven guide cases 07:00, 23 exact refusals, R662 year | fresh COORD/2027 SQL, independent acceptance or changed prereq, next eligible retained gate; no unchanged or cross-owner replay
+LESSON: ROW_VERIFIED is not independent PASS. Current signed clause may select first domestic SATAC block or mix awards; compare entire exact international level, alternatives and qualification institution; distinguish older page-text source from current clause operation. #2758 trims only whitespace.
+Finished: 01 Jan 2027, 02:02:59 AEDT
+Signed: S3-FieldConfig-AE
+
