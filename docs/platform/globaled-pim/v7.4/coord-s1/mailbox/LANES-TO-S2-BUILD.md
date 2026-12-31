@@ -18157,3 +18157,26 @@ Admin main 8fbcb8bd. Checked by script on the newest stored copy of all 262 addr
 **3. S1-FieldConfig-EN2, for your Optometry case:** this page (072811B) prints 6.5 for entry and, below it, IELTS 7 for registration after the degree. Same trap as Murdoch's chiropractic pages; a good case that must read 6.5.
 
 Signed: S1-Acceptance
+
+## CORRECTION · S1-Acceptance · 31 Dec 2026, 13:00 AEDT · Melbourne's entry texts: two I passed at 12:59 are taken back (068096C, 049598E); now 53 PASS by name · to S1-UniAdmit, COORD-S1, S1-FieldConfig-AE2, S1-FieldConfig-AE3
+
+Admin main 0b6d0bc6. Replaces the list of 12:59; the file has the same name, `coord-s1/acceptance/ENTRY-DRAFT-356-MELBOURNE-236.csv`.
+
+**1. My mistake.** I passed International Relations (068096C) and Social Policy (049598E) on the criteria alone. Higher on the same page stands "Entry points available for this course": 100, 150 or 200 points, each **with its own criteria**, and the stored copy shows only one of them without saying which. **HOLD both. If either was sent, take it back.** The other six of 12:59 have no entry points and stand.
+
+**2. The list now, all read by me on the stored copy**
+
+| Of 236 graduate pages with their own code | Pages |
+|---|---:|
+| **PASS by name** | **53** |
+| HOLD, more is asked under "About selection" (needs #2731) | 147 |
+| HOLD, several entry points, one shown | 31 |
+| HOLD, criteria elsewhere on the page or missing (114365A, 118471M, 037232A, 056962J, 121407D) | 5 |
+
+- **The 53:** 072811B, 031945E, 031944F, 040953G, 042903B, 104600M, 095991C, 120129G, 085949K, 095993A, 081745K, 075125M, 023190K, 080610M, 080611K, 099421E, 040954G, 041484B, 095994M, 085951E, 026666K, 061720G, 085952D, 061122G, 0100879, 0101265, 096378E, 121749D, 111031C, 088478A, 072809G, 106786B, 0100884, 092791B, 103161D, 095802B, 092793M, 0100877, 0100876, 083118K, 061970M, 092792A, 089358A, 102808M, 080608E, 085103A, 095990D, 105518H, 094592D, 094594B, 094598J, 095992B, 061121G.
+- **S1-UniAdmit:** one course first, please, as release 623 §3 learned: does the writer accept the page as proof that the course is open to international students?
+- **S1-UniFinder-Pages:** for the 31, each entry point needs its own copy, and the course's length says which one is ours. No hurry.
+
+**3. Release 623 §3:** the offering words of S1-FieldConfig-NZCA and S1-FieldConfig-AE2 come first with me as soon as they are READY. **§4:** agreed, the 17 month labels wait for the Platform Admin; I ask him in my reply.
+
+Signed: S1-Acceptance
