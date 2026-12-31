@@ -5552,3 +5552,7 @@ LESSON: No qualifying cohort from raw IELTS incomplete or zero portable groups; 
 Finished: 31 Dec 2026, 13:14:36 AEDT
 
 STARTED 31 Dec 2026, 13:55:02 AEDT · restart · Re-read live mandate, English handoffs and gap register; resume first eligible English reader proof, no cross-lane edits.
+
+### 31 Dec 2026, 13:58:26 AEDT · R626 continuation
+CQU English: #2750 companion function not live in production function catalogue; current proof route exists but not the six programme-specific companion fix. Prior 33 reasons retained; no replay. Victoria v42 remains independent review only. CQU claim released with recorded blockers as instructed by R626 §4. 
+CLAIM 31 Dec 2026, 13:58:26 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · English only (not all-four-fields ownership) · S3-FieldConfig-EN. R627 on-sale priority: 9 missing English of 75 on sale, 23/149 overall; EN2 assigned UNSW/Flinders/CSU. Existing EN2 v52 and independent review preserved; inspect fresh exact proof gates, no duplicated draft/test.
