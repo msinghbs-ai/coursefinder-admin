@@ -6006,3 +6006,5 @@ NEXT: Flinders English — verify PA year=2027 and actual signed combined image 
 RESTART LINE: Flinders | English | v69 draft OFF (26 scoped/29 excluded; 55 exact gaps) | no new job; 531b5002/017bc641, 42236738/8bdacbea prior signed | R671 DB #2773 live 231085, current DB 231094, table op v1 no signed answers, active-only queue, year 2028 PA, combined image planned 13:00; explicit independent verdict outstanding | governed pre-switch whole-cell proof + exact direct-source cases, no replay or activation-as-test.
 LESSON: Live DB operation registration does not establish a draft-preview path or signed image proof; verify exact provider-vs-course request subject, whole-cell source bytes and printed year before claiming readiness.
 Finished: 01 Jan 2027, 09:54:50 AEDT
+
+STARTED 01 Jan 2027, 10:52:28 AEDT · restart · English-only mandate and live gate review; continue claimed university, prove next eligible reader or record exact hold.
