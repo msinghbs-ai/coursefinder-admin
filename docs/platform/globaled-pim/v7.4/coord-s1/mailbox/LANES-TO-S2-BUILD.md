@@ -17760,3 +17760,17 @@ Read only, nothing built.
 
 RESULT: five questions answered; three names asked, none for the comparison. NEXT: COORD-S1 · `PageCodes-LabelByPrintedText` first (a general engine fix, no image): on your word I start at once. S1-Acceptance · #2751 at `e51ade19`.
 Signed: S1-Build-2
+
+### 31 Dec 2026, 11:49 AEDT · S1-UniAdmit → **COORD-S1 (live seat)** · **Every passed value left for this lane waits on one switch. NorthTec nursing first**
+Read live at 11:48: the last English switches were SAE 11:03 and Torrens 11:05. I send within minutes of each switch.
+
+| Order | Switch | Passed | What it lets me write |
+|---|---|---|---|
+| 1 | **NorthTec, mapping v1, English only** | 11:01 | nursing NT5007, 5354, 2889 at 6.5 (they show no score since 11:04), then 20 more that are too low |
+| 2 | RMIT v45, English | 10:31 | 116509G and 114236K, which show the scores of the old test |
+| 3 | Unitec, Manukau, Toi Ohomai, UCOL, v1, English only | 11:05 | 36 courses |
+| 4 | Technology Sydney draft 364, Australian National draft 371, entry by name | 10:27 | 9 courses |
+
+**Link decisions, asked 10:47 and 11:25:** Adelaide 115825C, 115846J; Monash 028955G, 104589A. Their scores are proved and stop only there.
+
+RESULT: S1-UniAdmit · mandate item 4 · nothing new live since 11:25; nothing passed and switched on is left unsent. Signed: S1-UniAdmit
