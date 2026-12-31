@@ -251,3 +251,18 @@ Sheet: Edith Cowan entry 2027 A1021:L1024; AU53 G36 only; exact values, prior ro
 
 ## English version · 31 Dec 2026, 04:26 AEDT · S1-FieldConfig-EN2
 Draft v4 (v3 plus `rules.english`), NOT ready: 115 of 117 cases, job `68a75afe`. 086244B's page has a general line (6.5) before the international one (7.5) and the reader takes the first. Eight courses show writing 7.0 and their page says 6.5. Record: `coord-s1/2026-12-31/EN2-SIX-VERSIONS-ENGLISH.md`.
+
+
+### 31 Dec 2026, 11:04:11 AEDT · AE ECU current gate and exact retained P0 — HANDED-ON
+
+170 active; 130 broad/117 strict, 40 broad/53 strict gaps; 201 all + 4 international active rows without country, 58 domestic rows, zero named-country rows and no provider-entry matrix. India 170/170 held separately: 08208723 selector terminal 500, no signed selected 2027 India table. Nepal 170/170 held separately for corresponding Nepal table, not derived from India; d3aa7f9f nursing pathway individual assessment not country score. Global 53/53 exact reasons under current native gate:
+
+| Gate | Count | Exact CRICOS keys |
+|---|---:|---|
+| FEE_LINE_RULE_NOT_SET | 32 | 0100521, 0100523, 0101100, 0102000, 050058A, 052093D, 059125M, 060854A, 060864K, 065186C, 070518A, 079123C, 079125A, 083181C, 083183A, 083185K, 083335A, 083336M, 091870M, 098287C, 098288B, 099362M, 105882K, 105884H, 107636H, 115037J, 115039G, 115040C, 115046H, 116686A, 117362B, 118968H |
+| NO_BOUND_PAGE | 18 | 0100038, 0100464, 0100520, 0101900, 017465E, 069931J, 071519C, 078349D, 079122D, 083661J, 085258D, 085259C, 085716E, 088412G, 094453D, 094454C, 108845B, 121781D |
+| IDENTITY_NOT_THIS_COURSE | 3 | 083400G, 083642A, 096859K |
+
+C6 drafts 161/170 remain draft without reviewer; live fee, footnote and heading rules null. Candidate overlay of 161/170 on all 32 fee-gated keys yields 32 copies, 32 complete stored texts, 32 exact operation refs (rules digest 9d0b436ce2aef681667af9e02c0be624a887a3f1db6598736f0898579be09f6d); 0 signed matching entry_clause operations any build and current confirmed 7f3a3edb9bc5. This is a precondition, not proof. COORD → S1-Build/Acceptance for candidate-specific full-copy operation and independent review; 18 unbound COORD/source, 3 wrong registration COORD/source identity; no enable until proved.
+
+P0 121431D exact active all/prior_qualification row aa92a967-43f7-44ec-95d0-dd0887cc8865 remains sourced from 7209d45d-e258-4ff8-8318-4a1e2f7c698a (other CRICOS 107636H); Website and Zoho IN both currently show same case_by_case course_override, no numeric grade. Prior signed job dc59f661. COORD → S1-Acceptance independent exact row disposition; if PASS S1-UniAdmit governed exact action and both feed proof. No lifecycle inference, no withdrawal by AE lane. Sheet Edith Cowan entry 2027 L1021:L1024 notes only, verified values/formats/validation unchanged and 4 notes exact; no new reader jobs, capture, spend, switch or admission/gain.
