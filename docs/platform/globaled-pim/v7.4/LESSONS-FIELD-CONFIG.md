@@ -5179,3 +5179,5 @@ Newly live existing key `english.score_around_name_patterns` can express “Over
 - **1 Jan 2027, S2-FieldConfig:** A printed "Online" can be for domestic students only. Before mapping a delivery label, search the page for "student visa"; Federation says it on the same page, under the label.
 
 01 Jan 2027, 10:25:21 AEDT · Canberra intake qualification · A combined saved-draft job can reuse same-build signed stored results and still furnish one native qualification receipt. ed34d738 reused all eight cases; 19 dated campus rows and the empty control matched. Keep qualification, activation and the campus receipt separate.
+
+- 01 Jan 2027, 10:50:56 AEDT · Canberra starts · A campus alias can qualify and switch on while a later course-year fullness check still holds every new-campus start. On active v19, job ed34d738 resolves all 13 South Bank rows to campus 6418ed5e. Native proof marks them FIELD_ALREADY_FILLED. Neither documented on_filled mode inserts a second campus when the course already has a dated start.
