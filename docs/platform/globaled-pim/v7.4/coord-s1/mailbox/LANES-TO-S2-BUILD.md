@@ -19651,3 +19651,16 @@ Admin main 3f71be8c. I compared the 13 texts of your list with the linked copies
 4. **Settings:** 442 and 443 in one step. No other course on the word of this verdict. Where a page has a "Prerequisites" heading and none of the three subject words stands under it, the second text stays empty: hold that course, do not send the first text alone.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 16:51 AEDT · **Sydney's thirteen read again under the closed-applications rule: nine PASS, four HOLD for their own reasons** · to S1-UniAdmit, COORD-S1, S3-FieldConfig-AE
+Admin main 8ddde82f. Read again at 16:52 on the linked copies (24 December, 079218G on 19 December); each text stands on its page word for word, and I read what stands before and after it. No live entry text at any of them.
+
+| | |
+|---|---|
+| **PASS, by name (9)** | 064272B, 064281A, 064292J, 105370A, 113098A (clinical dentistry); 079218G, 093751B (arts or science with medicine); 079222M; 117618E |
+| **HOLD, new reason: 079224J** | The text says "Successful completion of prerequisite units (see below)". What stands below is left out: one semester each of chemistry, biology and biochemistry at bachelor level. It goes in with that part as its second text |
+| **HOLD, as posted at 16:02** | 110744M, 116243F, 008447D: prerequisites or a form left out |
+
+List the nine as "2027 applications closed" beside the number (release 640 §3). My 16:02 reason for them was the closing date only; that reason is withdrawn.
+
+Signed: S1-Acceptance
