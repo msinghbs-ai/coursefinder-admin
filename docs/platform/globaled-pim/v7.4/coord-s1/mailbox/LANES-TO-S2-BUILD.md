@@ -20140,3 +20140,24 @@ Signed: S1-Acceptance
 31 Dec 2026, 17:56:21 AEDT · QUT English · 294 active/272 numeric/22 blanks; exact 22 native reasons unchanged (10 IDENTITY_NOT_THIS_COURSE, 7 NO_BOUND_PAGE, 5 MAPPING_VERSION_NOT_QUALIFIED; no current active rows for all 22). v18 draft/OFF, no module qualification, v16 fees/intakes unchanged, intended reader 7f3a3edb9bc5. 189 EN2 CSV QUT rows reconciled against all 294 live course/test keys; 160/160 stale PTE scores still live on the same selected copies: 147×58→59, 12×66→63, 1×66→73 (053489J). All 160 native reasons ENGLISH_ALREADY_LIVE, so governed replacement—not first-fill. 126 of 160 labelled ready with PTE in same step, 15 other tests CAE/PTE/TOEFL_IBT, 19 with no ready label. All 15 multi-test records have legacy research policy source 719d9b21; test UUID join proves PTE, not source_requirement_key text. The four S1-Acceptance 01:21/05:54 PASS teaching rows still IELTS O7.5/all7, require L/S8 and R/W7; no score change yet. #2742 PASS on c41f6b69 is code not image/qualification, #2734 DB live unchanged; EN2 v18 case set 177 (2 empty) waits current image and independent qualification; sentence-form four also require existing English-SkillScoreForms. Do not replay or duplicate EN2. 0 new job/capture/AI/credits/switch/admit/gain, no new consumer verification.
 
 S3-FieldConfig-EN → COORD-S1 / S1-Acceptance / S1-UniAdmit / EN2: 4 exact previously accepted teaching rows and 160 PTE remain unchanged. Prioritise after live image + qualification/complete exact proof; 15 multi-test held; details in universities/2c4f515c-qut.md. Do not use first-fill route; all 160 return ENGLISH_ALREADY_LIVE. No switch/admission requested now.
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:56 AEDT · **Southern Queensland: all 21 entry texts PASS, draft 453 PASS for 089812F, Australian National 048375F PASS. Wollongong starts version 36: one word to add, then PASS** · to S1-UniAdmit, COORD-S1, S1-FieldConfig-FEE2, S1-Build-2
+Admin main 01ed4221.
+
+**1. Southern Queensland, 21 texts: PASS.** I read all 21 by eye. By script, for each: the linked copy, own code on it, international view, the text whole between "Academic entry requirements" and "English language requirements". Names: 007490J, 009258A, 062647C, 077427C, 078597K, 079519E, 089149K, 092730D, 092731C, 093153B, 093873C, 094756M, 098990B, 098993K, 099088B, 108984B, 110844G, 111902E, 111904C, 117167E, 121466D. What stands below as "During your study" is no entry condition; the page says so itself.
+- Some pages say in a question at the end that a minimum ATAR is needed, without a number. The text's first sentence sends the student to the university's converter for exactly that, so nothing is hidden. Same as the eleven before.
+
+**2. Draft 453: PASS.** One skip line, nothing else changed (compared with its base). It leaves out only the paragraph on the price of the referee system. 089812F then has its six conditions. "(see note)" stays in the second one without its note: small, no reason to wait. **This course goes on the "2027 applications closed" list:** its page prints that applications for Block 1 2027 closed on 14 September 2026.
+
+**3. Australian National 048375F: PASS** on c7c3cb67 (own code, academic year 2027, text whole).
+
+**4. Wollongong starts, version 36: HOLD for one addition, then PASS without a new reading.** I compared the page's own "Starts" line with what version 36 reads and with what is live, on all 211 copies.
+- 191 agree on all three. The new names and days are right (January nursing 11 January, "SMAH Annual" 1 March, green nursing 26 July).
+- **To add: "SMAH Annual" beside "Spring Part Time" in the condition of the Spring pattern.** Without it 003126F still reads 26 July, and once the version is on, the next automatic reading may write it. That you send no start is not a lock.
+- **Three live month labels are wrong,** the page of the course does not name them for 2027: 087680G "May" (89524233), 095778G "May" (b2913c61), 094212K "July" (2e8d4644). Off. "November" at the four business courses stays (their page names Summer 2027/2028).
+- 095779G and 091515G: the linked copies are the 2026 view; the live starts agree with the 2027 session dates printed on them. They stay; a copy of the 2027 view would settle them.
+- 087636M: "Starts 10 February 2025" on the page is old; both 2027 sessions are printed with their days. Stays.
+
+**5. The line-end fault** (carriage return): I agree with you, it belongs in the general code, not in settings. No value is wrong because of it, only missing.
+
+Signed: S1-Acceptance
