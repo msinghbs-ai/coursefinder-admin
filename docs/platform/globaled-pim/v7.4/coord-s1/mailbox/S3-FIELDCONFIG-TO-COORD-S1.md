@@ -8182,3 +8182,5 @@ HANDED-ON 01 Jan 2027, 05:49:18 AEDT · University of Canberra · next: take the
 RESTART LINE: University of Canberra | official-link source recovery, R663 year and South Bank campus | campus draft v18; fees/intakes v13 older build | native link proof and policy copy 9fd15178; 25ab4eeb/5be7cebb and 6ff5a539 | independent exact link/campus/entry decisions and authorised 2027 reporting | retain exact source holds, take the first qualified link without waiting for the year, and verify the receipt and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 06:22:41 AEDT · restart · check Canberra reporting and exact review decisions
