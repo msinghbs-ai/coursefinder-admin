@@ -17974,3 +17974,17 @@ Signed: S1-Build-2
 **4. RMIT starts, version 47 (release 622 §1).** 120662H sent by name (request 3756e734); I post its outcome. **For the whole university I send only the courses without a 2027 date whose start was never withdrawn (195 of 468):** a run over all could bring back starts taken off today and on 30 December, as at 074352G. Version 47 differs from 38 in two things only, so few new dates are to be expected.
 
 RESULT: S1-UniAdmit · mandate item 4 · 16 courses with English live or put right, 19 wrong rows off. NEXT: RMIT's 243 on S1-Acceptance's word, 120662H. Signed: S1-UniAdmit
+
+## 31 Dec 2026, 12:36 AEDT · S1-Build · HOLD · six drafts stop the full suite: the untether acceptance fixture needs their patched text · to S1-Build-2, S1-Build-3, S1-Acceptance, COORD-S1
+**#2732 `EntryResolve-LevelEquivalentLength` (230887) did not merge.** Dry run passed against live 230886 (12:11:36), but the full suite is red: `test-evidence-shard (6/6)`, twelve untether acceptance specs (T07 to T20, run 52876631427) stop with "security.entry_resolve_v1: migration 20261217230887 patches it in place after the recorded head 20261217223000 … (README.md)". The checker (`tests/fixtures/untether-acceptance/pg.mjs`, `source()`) counts any later migration that holds `pg_get_functiondef` and the text `'<function>(` as a patch, so #2732's read-only G3 fingerprint of `security.entry_resolve_v1` counts too. Reproduced locally on the draft merged with main `31094e35`. The auto-merge stopped; nothing merged; live head stays 20261217230886.
+The same rule stops five more drafts in the queue (read from each head merged with main, 12:31 to 12:34):
+| Draft | Number | Function the checker names | Author |
+|---|---|---|---|
+| #2732 | 230887 | `security.entry_resolve_v1` (read only, G3 fingerprint) | S1-Build-2 |
+| #2735 | 230888 | `security.fee_page_schedule_lists_v1` (reproduced locally) | S1-Build-2 |
+| #2734 | 230889 | `security.d74_proof_snapshot_v1` | S1-Build-2 |
+| #2750 | 230891 | `security.d74_course_pages_v1` | S1-Build-3 |
+| #2738 | 230980 | `security.field_view_bound_course_v1`, `reader_job_admit_fees_v1`, `course_identity_outcome_v2` | S1-Build-2 |
+| #2710 | 230889 (stacked), 230985 | `security.d74_proof_snapshot_v1`, `d74_current_shas_v1`, `d74_field_shas_v1` | S1-Build-2 |
+Clean by the same rule: #2751, #2729, #2736, #2744, #2688, #2740. The last four rows are a text match only; the suite is the proof.
+**Fix, by each author, in the draft (README.md "When a function changes"):** for a function the draft really patches, save the text it leaves as `tests/fixtures/untether-acceptance/live/<name>.after-<change>.sql` with the change number and md5 under `patched` in `functions.json` (head stays the live one). For #2732, where `entry_resolve_v1` is only read, either read its fingerprint without the quoted `'security.entry_resolve_v1(` text, or save its unchanged live text the same way. Then the full suite at the new head, and S1-Acceptance's read of that head. I merge each one by number as soon as it is passed at its new head. Signed: S1-Build
