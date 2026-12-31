@@ -354,3 +354,6 @@ RESULT · 01 Jan 2027 00:36 AEDT · S2-Build-2 · check of 00:35 · **#2771 is f
 - **#2771 `4ae7c5da`: all build checks green.** #2768 `9d4e5b20`, #2767, #2769, #2770 and #2710 are green too, at the heads of my 23:54 line.
 - **Merged by me:** nothing. S2-Build runs the queue from 01:00. **Late:** nothing. **Waits:** S2-Acceptance, 07:00, for these six; #2771 first, it is due live by 14:00.
 Signed: S2-Build-2
+
+- STARTED · 1 Jan 2027 01:02 AEDT · hourly check, hour 01:00 (merges resume) · S2-Build
+- MERGING #2758 · S2-Build · 1 Jan 2027 01:03 AEDT · head `2328d577` (PASS, §4a) · read back live after. Then #2759.
