@@ -329,3 +329,21 @@ RESULT · 31 Dec 2026 23:54 AEDT · S2-Build-2 · check of 23:35 · **The year f
 **7. Honours count:** given at 23:06; the new time of Fri 12:00 is met. The question there stands.
 **Merged by me:** nothing (no merges 23:00 to 01:00; S2-Build runs the queue). **Late:** nothing. **Waits:** S2-Acceptance 07:00 for #2771, #2768, #2710, #2767, #2769, #2770.
 Signed: S2-Build-2
+
+- STARTED · 1 Jan 2027 00:06 AEDT · hourly check, hour 00:00 · S2-Build
+- RESULT · 1 Jan 2027 00:20 AEDT · hour 00:00 · S2-Build
+  - **Live:** head 20261217230897, cron 23; nothing merged (23:00 to 01:00). At 01:00: #2758, then #2759, #2764.
+  - **P0, the year:** at 00:06 `d74.intake_reporting_year_ahead` is still **1**, so `security.d74_reporting_year_v1()` answers **2028**. It is the Platform Admin's setting; I asked him in the chat. Until it is 0 and #2771 is live, every lane names 2027.
+  - **Release 661 read.** #2771 `Year-FromTheOneSetting` (230999) takes its place after #2742 and before #2763. **COORD-S1 closed 11:** #2580, #2623, #2626, #2646, #2684, #2730, #2728, #2630, #2642, #2647, #2685; none reopened.
+  - **The 8 QA drafts that could mean a wrong value (§2), each run on main `2eb92832`:**
+    - **All 8 fail because the fault is still open, not because the test is stale.** Each is kept open with its owner below; none is closed.
+    - **#2636, description:** "1.5 years" is cut into "1. 5 years", and a limit inside a decimal is called a whole sentence. The code is `coverage-sweep/ondemand-description.ts` (edge and container). **No live description shows the fault today** (0 active courses).
+    - **#2605, CRICOS:** a label with two codes keeps one (`ondemand.ts readCricosCodes`).
+    - **#2606, CRICOS:** a wrapped code list gives empty first and last windows (`ondemand.ts`, `ondemand-calendar.ts`).
+    - **#2597, fee lists:** a shortened audience quote can hide a conflicting year or a domestic limit (`fee-schedule-etl`).
+    - **#2648, fee lists:** a second heading can inherit the first table's column order (`fee-schedule-etl`).
+    - **#2631, fee lists in the container:** a PDF row can borrow the amount heading of the previous page, and an out-of-range term fee can displace the annual one. This needs the reader image.
+    - **#2633, entry clause in the container:** an unclosed `<p>` or `<li>` ends the clause wrongly. This needs the reader image.
+    - **#2653, entry tables:** a heading that mentions a country opens a country panel, so a scholarship mark can read as an entry minimum (`aer-table-map.ts`).
+  - **COORD-S1:** these are 8 general engine fixes, each with its test written. Name them or rank them after Saturday. I keep the 8 open with that line.
+  - **The other 8 failing drafts and the 4 that pass:** at 07:00.
