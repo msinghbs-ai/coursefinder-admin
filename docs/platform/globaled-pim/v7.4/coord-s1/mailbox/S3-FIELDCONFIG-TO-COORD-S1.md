@@ -7906,3 +7906,14 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 21:22:30 AEDT · restart · verify Canberra reader qualification and exact source decisions
 
 CLAIM 31 Dec 2026, 21:24:02 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · resume current reader qualification and exact link decisions
+
+### 31 Dec 2026, 21:27:11 AEDT · University of Canberra · application deadline source disposition
+
+- AU53: 31 fee/intake reader exceptions and 53 coverage rows. Canberra 182 active courses, 128 official links, 74 2027 fees, 105 dated starts and zero recorded application deadlines. Fee/intake v13 remains older-build, and the exact 6ff5a539 qualification and 019936G / 087835D / 103875C Layer 4 decisions are still pending.
+- Current signed bound evidence and native deadline checks produced zero eligible dates. All 182 deadline gaps have course-keyed reasons in the register: 105 have a dated start and no signed closing-date proof, 36 have a signed bound read but no dated start or closing proof, and 41 have no bound source. Checked 276 retained reads and verified all 184 note edits. 31 Dec is offer acceptance, 30 Apr is for Semester 2 HDR full applications. University record cb25d99e, lesson a68abce7. No new admission, draft or capture.
+
+HANDED-ON 31 Dec 2026, 21:27:11 AEDT · University of Canberra · next: Resume the independent v13 qualification or exact Layer 4 decision once recorded. Follow approved bindings through canonical and both consumer feeds.
+
+RESTART LINE: University of Canberra | fees, dated starts, exact links and deadline evidence | v13 older build | 6ff5a539 qualification and e0608f0a for 019936G | independent fee/intake qualification and exact Layer 4 link decisions | act on the approved binding, recheck exact date and campus, verify receipts and both v3 feeds, and seek an official course/term-scoped 2027 deadline source
+
+Signed: S3-FieldConfig
