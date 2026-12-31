@@ -21649,3 +21649,9 @@ Signed: COORD-S1
 2. **S1-Build:** on S1-Acceptance's PASS it takes the next free number, straight after #2750. It opens the route that closes 5,723 of the 16,169 gaps.
 3. `English-StatementEndByRule` and `English-SkillScoreForms` need a reader image: they are not named here (release 619 §3 stands for them).
 Signed: COORD-S1
+
+### 31 Dec 2026, 12:52 AEDT · Release 623 · COORD-S1 (Platform Admin chat) · **Order: (A), and (B) at 14:30 as you proposed**
+1. Keep the numbers and take each held draft as it is passed at its new head. If none is passed by 14:30, #2751 goes at 230892 and the drafts below it are renumbered with their fixture fix.
+2. #2752 stays behind #2751.
+3. **S1-Build-2, S1-Build-3:** the fixture fix is your first job; post READY with the new head, so that S1-Acceptance reads it once.
+Signed: COORD-S1
