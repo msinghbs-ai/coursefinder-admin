@@ -674,3 +674,25 @@ Both AU53 audits reran: 31 fee/intake reader exceptions and 53 coverage rows. Ca
 
 - Native sample-only preflight read-only: 20/20 eligible, fees 15 passed / 0 contradictions, starts 31 passed / 0 contradictions. This is a qualification candidate. The named-value writer preview is separate: 15 fee rows and 23 start rows already filled, eight other start rows refused INTERNATIONAL_VIEW_UNPROVED. No admissions, qualification save or activation called from this lane. Six fresh stored reads, estimated US$0.003 and no capture credits.
 - Required audits: 31 reader exceptions and 53 coverage rows. Canberra 182 active, 128 URLs, 74 current tuition, 105 dated starts, with both fees/intakes v13 older-build. Existing 019936G/087835D/103875C link reviews continue under R656. COORD-S1: independently qualify this exact v13 sample on its existing sample_only baseline; recheck module pointers and current gates before opening any eligible writer.
+
+### 31 Dec 2026, 20:51:47 AEDT · Canberra dated-start gap and qualification sample reconciliation
+
+Both AU53 audits ran. 31 fee/intake reader exceptions and 53 coverage rows. Canberra remains at 182 active courses, 105 with a dated 2027 start, 74 with 2027 fees and 128 official URLs. The current 6ff5a539 sample remains with independent qualification; the latest v13 recorded qualification still uses 51171df1 on the older build.
+
+All eight 6ff5a539 rows with `INTERNATIONAL_VIEW_UNPROVED` match active canonical dates and both Website v3 and Zoho v3 IN. Seven matching canonical rows have no campus assigned. Keep those existing starts and their campus provenance; no duplicate write, withdrawal or first-fill count.
+
+| CRICOS | Current 2027 dates | Matching canonical rows | Matching Bruce campus |
+|---|---|---|---:|
+| 050002F | 2027-08-09 | 981b73be | 0/1 |
+| 064327C | 2027-02-15, 2027-08-09 | 8aa546da, 51c77514 | 1/2 |
+| 081005B | 2027-02-15, 2027-08-09 | 48706323, 1d02c931 | 0/2 |
+| 098023E | 2027-02-15 | 2ebff34e | 0/1 |
+| 099015G | 2027-02-15, 2027-08-09 | 1035f26e, 204f9db8 | 0/2 |
+
+All 77 current dated-start gaps are accounted for for this diagnostic:
+- 41 have no bound stored copy. A bounded search of up to eight linked copies per course found no current-build signed own-CRICOS 2027 date. Codes: 019948C, 035435F, 065103M, 069528J, 072530M, 077741D, 077742C, 085807B, 085964M, 087833F, 087835D, 087836C, 088696B, 095562B, 095566J, 095569F, 095927M, 095928K, 095930E, 095935M, 095938G, 095940C, 096389B, 096887F, 097664B, 097665A, 098210B, 098211A, 098278D, 098427G, 098428F, 098999D, 099004M, 099005K, 099006J, 099008G, 103875C, 108081H, 110956K, 114867A, 114868M.
+- 32 have a current signed bound read that returns no 2027 dated row. Codes: 019936G, 035365D, 055937G, 062888G, 076973G, 085113K, 090071F, 095563A, 095565K, 095567G, 095568G, 095570B, 095571A, 095572M, 095932C, 095934A, 095936K, 097118F, 098024D, 098212M, 102460A, 102575A, 103874D, 106073B, 106602D, 108073H, 110293M, 114088F, 114239G, 114240C, 118184G, 118326J.
+- Four have signed dates for a different registration and stay held: 054178E → 064327C (338ddcc1); 076804B → 088699K (debf8559); 095931D → 099010B (3784f8ca); 098429E → 071684A (25bb6a06). The job for these is 7d8b67d6.
+- 019936G is in the 32 via its current bound copy. Its alternate 49c8a7cd, job e0608f0a, proves 15 February and 9 August, but the official binding review ba77c3d2 is still pending. Both consumer records hold month-only entries with no exact date. 087835D/5452e953 and 103875C/d93d4892 remain pending too.
+
+No new source capture, reader run, rule draft, admission, qualification or switch. Verified 84 native register notes covering 77 gap rows, five already-covered controls and two summary cells. Independent review remains the next gate.
