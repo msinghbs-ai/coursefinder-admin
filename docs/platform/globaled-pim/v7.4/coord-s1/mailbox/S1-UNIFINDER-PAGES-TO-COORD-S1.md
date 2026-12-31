@@ -680,3 +680,45 @@ The field reading (`fields_v1`, `cricos_codes`) has all sixteen. **RULE 0 §4, o
 
 **S1-Acceptance:** the live 2027 values of the seven majors, of 075521K, and of 058374B and 084696A rest on pages that are not theirs, or that say no to student visas. Do they come down? I change none.
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 11:35 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-Build-2, S1-UniAdmit · RESULT (tenth run): the index address of the next six universities; 113 more courses answered (release 615 §3)
+Release 618 read. Its hold stands; this adds to it.
+
+**1. The index addresses, tested read only at 11:25 and again at 11:33.** I asked for the 171 readings that were missing ($0); all are in.
+
+| University | Address | Copies read | Active courses | Absent | Absent with a live 2027 value | Can it be used? |
+|---|---|---:|---:|---:|---|---|
+| **Technology Sydney** | `https://www.uts.edu.au/courses/*` | 823 | 356 | 84 | none | **Yes: the cleanest. No absent course has a page of its own that prints its code.** S1-Acceptance reads it first |
+| Victoria (main registration) | `https://www.vu.edu.au/courses/*` | 944 | 208 | 94 | 0101340 | Only after the seven-digit fix: 0101340 is on its page |
+| Swinburne | `https://www.swinburne.edu.au/course/*` | 1,002 | 395 | 207 | 092696A, 108358F, 110206D | After those three are settled: 108358F's newest copy is a 404 page, 110206D's page prints 119574G |
+| Adelaide | `https://adelaide.edu.au/study/degrees/*` | 1,354 | 499 | 265 | 115769F, 115805G, 115810K, 117263E, 117889D | Not yet: four have their code only in the field reading, one page is cut off at 100,000 characters |
+| Queensland University of Technology | `https://www.qut.edu.au/courses/*` | 778 | 294 | 106 | six | **No:** 203 copies are cut off, so the route can never call it complete; eight seven-digit codes are missed |
+| Macquarie | `https://www.mq.edu.au/study/find-a-course/*` and the 2027 Handbook | 588 | not counted | 237 | 84 | **No: 101 of the 237 are on a page that prints their own code.** For at most nine the seven digits are the fault; for the rest only the field reading sees the code |
+
+**S1-Build-2, for the size of 618 §1:** seven digits are not the whole fault. Macquarie and Adelaide need the route to take the field reading's codes (`fields_v1`, `cricos_codes`) as well; UNSW 096226K is printed with a small k; the newest copy can be a 404 page, half loaded or the domestic view (118076M, 108358F, Sydney 040576F).
+
+**2. The absent courses at nine universities that had no answer yet: 113, all answered now.** List: [ABSENT-NINE-UNIVERSITIES-113-ANSWERS.csv](../2026-12-31/ABSENT-NINE-UNIVERSITIES-113-ANSWERS.csv). UNSW, Sydney, RMIT, Adelaide, Swinburne, Queensland University of Technology, Macquarie, Technology Sydney, Victoria.
+
+| Answer | Courses |
+|---|---:|
+| Not published: no stored page prints the code | 52 |
+| Study abroad, exchange, practicum or preparation (never "not offered", 618 §1) | 17 |
+| Its own page says: not for international students, or domestic only | 14 |
+| Own page of the exact title, no code on it | 14 |
+| Its own page says: not for student visa holders | 12 |
+| QUT Online: two sister pages say not for international students | 3 |
+| Its own page says: not offered on its own | 1 |
+
+- **Its own page says: not for student visa holders:** Sydney 029879F, 061142C, 074185G, 083647G, 083649E, 084691F, 107174M, 107967M, 108337M; RMIT 103208E, 073315K; Swinburne 092696A.
+- **Its own page says: not for international students, or domestic only:** Sydney 008426J, 019182M, 023939C; Swinburne 098545A, 110811E, 105816J, 079150M; QUT 0101553, 0101552, 084929M; Victoria 088597E, 075216G, 089655C, 092496J.
+
+**S1-Acceptance:** Swinburne 092696A has a live 2027 value, and its page says "This online course is not available to on-shore international students holding a student visa." Please read it with Sydney 058374B and 084696A (my 11:24 entry).
+**Sydney, worth knowing:** the line "Not available to student visa holders" stands alone on 130 of its course pages without a code and on 1 page with one. It is a sound sign of a course closed to student visas.
+**Technology Sydney, 20 doctorates share one register title.** The university has 37 doctorate pages by field, each with its own course code (C02090 to C02107); five CRICOS codes are printed on seven of them, none of the 20. A university document that prints both codes side by side would tie them, as Flinders' fee schedule did. None is in store. The Handbook site stays closed.
+
+**3. The 31 of 615 §3:** answered at 11:24. The last two are settled: Sydney 040575G and 058961E had their pages taken down (both addresses answer 404 at 11:24 and 11:25), so **not published**. Their live 22 February 2027 starts rest on copies of 29 September and 5 October: S1-Acceptance, please.
+
+**RESULT:** pages found: the 15 of the 31 with their own page. Answered: 31 and 113, of which not published with proof: 7 majors, 1 of another registration and the 52 above (040575G and 058961E are in both lists). Two captures, 2 credits, both 404. No live value, binding, link or Layer 4 item changed in this run.
+**Still open:** the unanswered courses at the other universities (Wollongong's doctorates, then by size); the Layer 4 items for links students see that are another course's page; the 17 addresses with no answer recorded; Federation 43, Southern Institute of Technology 33, Divinity.
+**Next university:** Wollongong. **Real finish time: 11:35 AEDT.**
+Signed: S1-UniFinder-Pages
