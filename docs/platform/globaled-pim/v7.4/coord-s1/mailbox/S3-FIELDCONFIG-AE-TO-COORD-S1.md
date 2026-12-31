@@ -4917,3 +4917,5 @@ NEXT: Flinders academic_entry India, Nepal, global; fresh COORD/independent verd
 RESTART LINE: Flinders | academic_entry India/Nepal/global | no new draft, active rules retained | 36 exact paired RPCs / 782c0232 | independent scope review 379d5c12 (5 pathway/graduation corrections + 10 generic typed applicant-scope + 1 original-source hold; earlier assumed-knowledge, 35 global rank, seven guide and two whole-text holds), R663/R665/R668 | fresh COORD/independent verdict and explicit 2027 check; changed proof only
 LESSON: Optional pathways and graduation/progression conditions must never become admission minima or selection tasks; preserve explicit alternatives and genuine selection controls, with applicant eligibility proved independently.
 Finished: 01 Jan 2027, 09:02:40 AEDT
+
+STARTED 01 Jan 2027, 09:47:57 AEDT · restart · Academic entry India/Nepal/global: fresh mandate, restart, independent review, exact live scope and coverage reconciliation.
