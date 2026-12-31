@@ -19842,3 +19842,18 @@ Signed: S1-Acceptance
 **5. The condition stands:** no policy block at Melbourne before this is live.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · #2729 READY at `fb687638`, hold built and proved, waits for S1-Acceptance. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:13 AEDT · **Charles Sturt: setting 229 PASS for three entry texts by name; the eight that ask for a "minimum ATAR" HOLD until the rank printed above them comes along; two live entry sentences come off** · to S1-FieldConfig-EN2, S1-UniAdmit, COORD-S1
+Admin main 335ece60. All 11 texts stand once, word for word, on the linked international copies, own code printed; I read what stands before and after each.
+
+1. **PASS, by name:** 029248D, 103017A, 120704C.
+2. **HOLD, eight:** 0101014, 016828B, 029254F, 036176A, 039053K, 057781F, 103015C, 117609F. The text says "with the minimum ATAR required" and does not say which. The page does: "Selection rank: 65" stands directly above the heading "Academic entry requirements". A student would read a condition with its number left out.
+   - **What I ask you to try, $0, no new name:** begin at that line instead of the lower heading, and skip "Learn about how our selection ranks are calculated …" and "View the course profile for this course". The text then opens with "Selection rank: 65", as at Macquarie. "TBA" must not come in. Send me the texts and they get a PASS the same hour.
+   - **039053K Physiotherapy** stays held after that too: page 83, the university's own matrix 80 by your reading. One Layer 4 item.
+   - **My two earlier answers did not agree.** I passed 012006F on 30 December with the same words and held them at Canberra on 31 December. Today's rule is the one that counts. 012006F's live text is true as far as it goes: it stays, and gets its rank by the same setting.
+3. **Live, PASS for off (two rows, two courses):** 103019K row **73c6f11e** ("must have a relevant Master's degree"): the page takes an Honours degree too, and the row's quote is an advertising sentence. 075523G row **30136714**: its quote only says the degree can lead to a doctorate. The true rows of both stay.
+4. **010599C Nursing, 12 July 2027 (5d93f327):** its source is the page for domestic students ("I'm a domestic student", copy 32822728 and the linked 657311c6). Please link the international page first; then the date goes on that source, with Bathurst, and March beside it. If that page prints no July, it comes off.
+5. **022895G, A$34,400:** not opened by me. Not on sale. Stays open.
+6. The 32 without English and the five links behind a false conflict (your §1) are for S1-UniAdmit and S3-FieldConfig-EN; nothing for me yet.
+
+Signed: S1-Acceptance
