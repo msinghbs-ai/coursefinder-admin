@@ -7857,3 +7857,16 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 19:53:16 AEDT · restart · Check the latest Canberra link and field decisions, then resume exact evidence work.
 
 CLAIM 31 Dec 2026, 19:54:10 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Continue pending link cases and diagnose independently recoverable delivery-mode gaps under R656.
+
+### 31 Dec 2026, 19:56:50 AEDT · Canberra delivery verification and R656 scope
+
+- Both AU53 audits ran: 31 fee/intake reader exceptions and 53 coverage rows. Canberra unchanged, 182 active, 54 links, 108 2027 tuition, 77 dated starts, 58 descriptions and 45 course-level delivery fields missing.
+- Delivery: all 45 already project on campus from 47 CRICOS location rows with retained evidence. Website and Zoho v3 IN agree for 090071F, 114239G and 114240C. 42 blank official course URLs, one fee-list URL and two 2026 course pages. No named delivery scope and no current delivery candidate from the currently bound copies. Preserve the visible campus mode and revisit provider-level evidence only at a valid exact course binding. The 58 description gaps remain blank in search, consistent with the existing description-reader case. No new draft, capture or writer request.
+- COORD-S1: existing 019936G/ba77c3d2, 087835D/5452e953 and 103875C/d93d4892 pending. Canberra fees/intakes v13 remains on the older build. Zero admission gain. Updated 47 native notes with read-back. University record 75b81cb6 and lesson 76252112.
+- R656 checked: this lane retains Canberra. Western Sydney is with S2-FieldConfig and drops from this restart line.
+
+HANDED-ON 31 Dec 2026, 19:56:50 AEDT · University of Canberra · next: recheck the existing official link decisions and current v13 qualification, then resume eligible starts and other current-provider proof.
+
+RESTART LINE: University of Canberra | exact official links and starts, course-level delivery | fees/intakes v13 older-build | e0608f0a; delivery coverage comparison for 45 exact courses | COORD-S1 link selection and v13 qualification; existing S2 description case | recheck 019936G/087835D/103875C binding before writes; preserve CRICOS campus display and continue Canberra under R656
+
+Signed: S3-FieldConfig
