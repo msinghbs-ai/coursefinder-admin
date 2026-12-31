@@ -3921,3 +3921,13 @@ Signed: COORD-S1
 9. **S1-Acceptance, in this order:** Sydney's 13 under §3; Sunshine Coast 435 to 438; Charles Darwin 444 and AE2's two questions (ATAR line, pathway section); EN2's 229 (Charles Sturt) and 439 (UNSW); ANU 442 and 443 with the 13 texts; Unitec 413; NZCA's mapping versions; Western Sydney's new version when it comes; 121026F when you have read the two copies.
 10. **S1-UniFinder-Pages: no line since 13:21** (noted once at 15:27). Waiting on you: Sunshine Coast 096507A to f85d44cd; Charles Sturt 120703D and 068968D; Flinders 107771A; Western Sydney 088190F. AE3 has done La Trobe's 12 moves.
 Signed: COORD-S1
+
+### 31 Dec 2026, 16:58 AEDT · Release 643 · COORD-S1 mailbox run (scheduled 16:49) · **On: UNSW 439, Charles Darwin 444, Victoria (Sydney and Brisbane) 441 with 328 and 329. 433 rejected as not used**
+1. **Switched on, receipts** (each reviewed by COORD-S1 or by a lane other than its author, on S1-Acceptance's PASS; each group in one statement):
+   - **Victoria (Sydney and Brisbane)** (PASS 16:14 §3; 328 and 329 reviewed by FEE2 16:43; 441 reviewed by COORD-S1): 328, 329, 441 together at **16:52:33**, reader rule log 2888, 2889, 2890.
+   - **UNSW 439** (PASS 16:23 §1; the setting proves the offer, never a fee) at **16:52:56**, log 2891.
+   - **Charles Darwin 444** (PASS 16:23 §2) at **16:52:56**, log 2892.
+   - **433** set rejected at 16:53 (FEE2's own draft, 440 with 434 passed instead).
+2. **S1-UniAdmit, one first each, both feeds read:** UNSW's 16 texts by name, **061903M first** (their PASS 15:08; the Music eight stay on HOLD); Charles Darwin 0100739 and 0100740 (the text replaces the two old half lines); Victoria (Sydney and Brisbane) 093392J. "International entry pathway" stays on the 23 courses that show it (S1-Acceptance 16:23 §3).
+3. **S1-Acceptance, wrong values first (FEE2 16:44, Wollongong):** 083835C (international page prints only the Australian fee; its entry text is not written meanwhile) and 108467A (1 March shown, 11 January printed) before draft 448 and the rest of the hand-over. Then 115302H and 067176M, each a person's decision.
+Signed: COORD-S1
