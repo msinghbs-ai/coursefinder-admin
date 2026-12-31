@@ -1,0 +1,81 @@
+cricos,title,course_id,copy,page_column,rank_of_column,rank_in_2027_list,marks,result
+002080A,Bachelor of Arts,0f1e6a59-ad11-4aa8-b371-10d21eaab723,a9112121,2,60,60,26,PASS 17:48
+002915G,Bachelor of Psychological Science,b07ff7f6-a45a-4fff-a805-19fc52ce7980,84363a4c,1,55,55,26,READY
+006171K,Bachelor of Biological Sciences,0a4cdde9-560c-4045-8bb9-6b68434d325a,bc67071e,1,55,55,26,READY
+0100037,Bachelor of Business Analytics,7891f3d1-2fea-4859-b866-6443057c18b2,c1337456,3,65,65,26,PASS 17:48
+0100732,Bachelor of Archaeology,ebf586fa-78b9-4053-9185-7d618606914a,86484711,4,70,70,26,READY
+0100735,Bachelor of Languages and Linguistics,173c8911-2023-48a9-a520-4b292f76578b,29be8529,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+0100796,Bachelor of Orthoptics (Honours),4a17eeeb-e34b-45f2-a6b6-d3c4951a834f,aa2612f4,5,75,75,26,READY
+0100797,Bachelor of Podiatry (Honours),45e2987a-45db-4d69-8025-7e6bbdb3a9bd,98bd328e,4,70,70,26,READY
+0100798,Bachelor of Prosthetics and Orthotics (Honours),fb00ba29-cdaf-4ded-adff-0e15d9422e1c,b085d9cc,5,75,75,26,READY
+0100799,Bachelor of Dental Science (Honours),3cc8e550-1e38-4e2c-8f19-12f909d787c6,96a43864,9,95,99,26,HOLD: rank 99 is above the last column (S1-Acceptance 17:48)
+0100860,Bachelor of Cybersecurity/Bachelor of Commerce,05799278-6f4c-4b3d-8487-2df2c058dd58,332736a5,6,80,80,26,READY
+0100861,Bachelor of Cybersecurity/Bachelor of Criminology,0ee63c64-7b80-455e-a1a8-aac9226c525c,20fb6cbc,3,65,65,26,READY
+0101261,Bachelor of Occupational Therapy (Honours),1f1d7e0f-e33e-4083-a827-e6db144587ed,d3d796c8,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 2 entries state 2 different columns
+0101262,Bachelor of Physiotherapy (Honours),cd0e0477-07fe-40cc-a938-585110d8444c,6affd4f1,9,95,96,26,HOLD: rank 96 is above the last column
+0101263,Bachelor of Social Work (Honours),e291be4a-c6e3-4f20-9d61-ba2d4df7d295,3f88459a,1,55,55,26,READY
+0101264,Bachelor of Speech Pathology (Honours),f591ac8a-bdd7-4384-8758-41a7b120d59b,547e541a,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 2 entries state 2 different columns
+019479E,Bachelor of Business,0a77ebc3-b4dd-47bb-a9d0-84eb6c271da2,95f43099,1,55,55,26,READY
+022039C,Bachelor of Science,9fac777a-3efc-4bab-998b-291abf598727,4869e724,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 2 entries state 2 different columns
+025959E,Bachelor of Arts / Bachelor of Health Sciences,7721a5fe-a7cd-4345-81cd-1a2a129c3e57,461c3aa6,3,65,65,26,READY
+037928B,Master of Information Technology,1be41312-5580-4a59-8c18-8294cf6a4fe3,36fc192a,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: internationalQualifications is given 0 times
+049940G,Bachelor of Information Technology,ff6a8eb9-dbed-4dc7-8a7e-9ce1b9882ad8,9dc8695c,1,55,55,26,PASS 17:48
+060348G,Bachelor of Animal and Veterinary Biosciences,160b3ffe-6e03-4825-85b2-3e8f9954ab27,b1ff7374,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+062549E,Bachelor of Biomedical Science,2a4646ed-165a-4c98-8b11-d553bf43f3c8,feed8270,2,60,60,26,READY
+062598G,Bachelor of Health Sciences,842d2638-7734-42ce-932c-3b428dc9495f,7c4fccdb,1,55,55,26,PASS 17:48
+063461E,Bachelor of Arts (Honours),1e19b713-9acc-4c4a-ab1d-846cd444075f,d37a4631,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: internationalQualifications is given 0 times
+066343J,Bachelor of Accounting,bf28b61a-4694-4b52-9083-0b77d307f6ef,b22c9087,2,60,60,26,READY
+069561G,Bachelor of Pharmacy (Honours),b6033910-8ccc-4e84-afec-b6f25df090fa,4837e55f,5,75,75,26,READY
+071901G,"Bachelor of Politics, Philosophy and Economics",b7f499ab-761e-4d77-8739-cbbeb64a0c3e,0b452a7c,4,70,70,26,READY
+078469G,Bachelor of Civil Engineering (Honours),79184898-9cb4-4990-9b2a-901c53989880,dcab2e09,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+083528C,Bachelor of Business (156 Weeks),1d6edd10-46c2-410c-a34b-5109fa6fc4ef,caf33827,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+084537E,Bachelor of Commerce/Bachelor of Arts,0406c0c9-8848-425d-bebf-52eef8bedfe9,0e039bab,6,80,80,26,READY
+084539C,Bachelor of Commerce,7b6fd114-67ad-4f54-9c05-06937a1d03bb,e2313ab9,6,80,80,26,PASS 17:48
+085379F,Bachelor of Commerce/Bachelor of Science,96c7501d-ea94-4cc5-9dab-86a1b4a6ab3d,3d3135f9,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+086278C,Bachelor of Media and Communication,ab0ff50f-59bc-4ce7-8ad6-af213988d4ab,56413144,2,60,60,26,READY
+089313C,Bachelor of Oral Health Science,53c0078e-4fe8-4d8b-9b3f-3032b1be916f,f986725d,7,85,85,26,READY
+089314B,Bachelor of Criminology,4e4a14e7-0e86-4a68-8858-211ff1d02045,a379a3b3,2,60,60,26,READY
+092917D,Bachelor of Commerce/Bachelor of Computer Science,a3f3ce2d-ebdd-4df5-b5eb-79041e1b4d30,245d594a,6,80,80,26,READY
+093259C,Bachelor of Commerce/Bachelor of Health Sciences,4bda6794-93ed-42aa-9900-48e3ae69059c,ac886f8c,6,80,80,26,READY
+095558J,Bachelor of Sport and Exercise Science,d528cd2a-3871-4ee5-a3c0-c33e597299c7,1062493f,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 2 entries state 2 different columns
+095691D,Bachelor of Paramedic Practice with Honours,e85f27c4-0421-4c52-a722-ce2e5f055315,3796186e,3,65,65,26,READY
+096350F,Bachelor of Criminology/Bachelor of Psychological Science,9c2121c8-0329-4812-8ad5-8699c23efd37,24eed4d1,2,60,60,26,READY
+096351E,Bachelor of Cybersecurity,3dfda510-8bd1-41a3-af55-b4649541dd18,1078c671,2,60,60,26,READY
+099396A,Bachelor of Commerce/Bachelor of Psychological Science,f6f5e5ae-b383-4924-8dd5-295aa8c53efd,07d63331,6,80,80,26,READY
+103743D,Bachelor of Wildlife and Conservation Biology,325da0a0-5391-4856-943f-f0cd0d7704ad,15c3b09b,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+104807G,Diploma of Science,bf8dd977-b939-4138-a6cc-744cd5e3dedf,af63d7e8,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: atarEquToolCampusScores: an entry states no column
+106398C,Bachelor of Health Information Management,1b1559e4-920f-4d10-9e69-9da9dd386b89,45f5d110,3,65,65,26,READY
+106400C,Bachelor of Laws (Honours),804c2be6-9650-4c59-a7e8-5cf12ed68d74,740464fc,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 2 entries state 2 different columns
+106403M,Bachelor of Laws (Honours) /Bachelor of Psychological Science,9787c2cb-2dfd-4516-aaa1-00c1e8061a20,bb2a1499,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 2 entries state 2 different columns
+106404K,Bachelor of Laws (Honours) /Bachelor of Criminology,65e35f46-8bf4-4863-bc3b-de9e00895e70,60a48cc5,8,90,90,26,READY
+106465H,Bachelor of Global Studies,1534b41b-e083-4beb-b515-dcf74c0bbb8a,60fcdb89,3,65,70,26,"HOLD: page says the column for 65, list says 70"
+106466G,Bachelor of Outdoor and Sustainability Education,777c6b4c-b979-48e3-8ed0-8afac8f92817,90e821f8,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+106755J,Associate Degree of Teacher Education,c2365f77-d0a2-4895-a541-63ca2010b37b,dd7de23d,1,55,55,26,READY
+106768D,Bachelor of Commerce/Bachelor of Global Studies,3acbaad2-36f1-4663-b486-d5ae5b7725e8,7d38a1aa,6,80,80,26,READY
+106772H,Bachelor of Laws (Honours) /Bachelor of Global Studies,8fdc1517-f197-4a8e-8a98-60407974f0a3,8c680761,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+106773G,Bachelor of Laws (Honours) /Bachelor of Commerce,d9ca8152-6a22-404a-aab7-49837ea705d6,691f4424,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+106774F,Bachelor of Laws (Honours) /Bachelor of Media and Communication,25c2a344-859b-42bf-b73f-1ce9c9dd54f2,5b370450,8,90,90,26,READY
+106835J,Associate Degree in Engineering Technology,e63788a3-69a5-43a6-892a-0c4ca7431b52,1cef3e65,1,55,55,26,READY
+106838F,Bachelor of Arts/Bachelor of Science,75024806-4c9f-4954-85d6-4bbcc72651ca,c572e8f9,4,70,70,26,READY
+107090D,Bachelor of Laws (Honours)/Bachelor of Arts,b4596802-b192-454c-ba25-ceeab9da892f,edbf440e,8,90,90,26,PASS 17:48
+107091C,"Bachelor of Laws (Honours)/Bachelor of Politics, Philosophy and Economics",ea1f49dd-b17d-4b6e-8911-9a9251c5a85f,a4f7a614,8,90,90,26,READY
+107092B,Bachelor of Laws(Honours)/Bachelor of Science,5626f9cd-6985-42c2-8333-309c9f77e6a2,243865a9,8,90,90,26,READY
+107440J,Master of Nursing,2e80a010-f9aa-4f12-afe2-8cbd1b8ea7a7,b8128705,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: internationalQualifications is given 0 times
+110457G,Bachelor of Visual Arts,d3ee373e-12f7-464f-a426-b11a0ff949a3,8ccb9ee7,1,55,55,26,READY
+110999K,Bachelor of Education,d3a3b6f0-6f1f-4702-9c9e-1aa83890e237,7dc71b50,4,70,70,26,PASS 17:48
+111393K,Master of Teaching (Primary),6faad3cd-2abf-4ff3-bdd9-af04e55c8e39,8e39bf4f,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+111395H,Master of Teaching (Secondary),c677a436-0699-4140-be9e-069d07784f95,cc2f0516,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: internationalQualifications is given 0 times
+113570D,Bachelor of Nursing,a0a554cb-e421-490c-8f09-61c6be20a09c,05cc5506,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 5 entries state 2 different columns
+113571C,Bachelor of Nursing (Pathway),ab254bfa-a3fc-414e-b70b-b2dd98c58204,4524fce6,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: atarEquToolCampusScores: an entry states no column
+113572B,Bachelor of Nursing (Enrolled Nurse),177afbc1-a342-435a-99c5-ea198383974f,81925afd,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: atarEquToolCampusScores: an entry states no column
+113593H,Bachelor of Food and Nutrition,dd9f1686-ceab-428e-b901-044e86a8de8e,2cd4ba18,2,60,60,26,READY
+113662M,Bachelor of Nursing/Bachelor of Psychological Science,c1628b74-3b23-4c09-a9df-15edf3cc2ab8,5123e912,,,,0,PAGE_DATA_NOT_PROVEN AMBIGUOUS: atarEquToolCampusScores: 3 entries state 2 different columns
+114827J,Bachelor of Biomedicine,208b6083-34c5-44ad-9cfa-3aa5da63c457,04993e7a,3,65,65,26,READY
+115616A,Bachelor of Agriculture,56e2c292-cd14-4581-b8fc-a22e337302ae,60b567e8,2,60,60,26,READY
+116675D,Bachelor of Commerce/Bachelor of Biomedicine,21032d43-31a4-4d50-89f9-024630ec0e07,bdd5e0e5,6,80,80,26,READY
+116914E,Bachelor of Laws (Honours)/Bachelor of Biomedicine,4b53428c-99d1-4a5c-accf-4b34131cdd1e,cd2033be,8,90,90,26,READY
+117169C,Bachelor of Sport and Recreation Management,368e0681-3560-40d2-b74c-6ad335ce23d2,34aedd85,,,,0,INTERNATIONAL_VIEW_NOT_PROVED
+118149K,Bachelor of Computer Science,32ed2ab7-a4ae-4877-9515-06f9654ead65,393f6f5f,2,60,60,26,READY
+120528C,Bachelor of Health Sciences (Honours),e53b9d16-e14e-4a4f-a468-592dd7a1f90c,a234405d,,,,0,PAGE_DATA_NOT_PROVEN NO_MATCH: internationalQualifications is given 0 times
+121172G,Bachelor of Sport and Exercise Science/Bachelor of Food and Nutrition,594dbce3-34d4-42a8-9384-1a273f914561,ca8dc245,4,70,70,26,READY
+121271D,Bachelor of Artificial Intelligence Engineering (Honours),7e65513b-7ece-40b4-8628-e978b9541bae,34dd7da9,4,70,70,26,READY
