@@ -8072,3 +8072,5 @@ HANDED-ON 01 Jan 2027, 02:28:36 AEDT · University of Canberra · next: verify a
 RESTART LINE: University of Canberra | 2027 link proof, R661 year and South Bank v18 | v18 draft, fee and intake v13 live | 1d2be807, 25ab4eeb/5be7cebb, 6ff5a539 | authorised year setting, independent campus/wrong-row/link reviews and R662 entry verdict | retain 110293M holds; check 2027 setting and independent verdicts; preview exact 095576G South Bank if approved
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 02:44:17 AEDT · restart · Check R662 exact-key decisions and the 2027 Canberra reader and coverage picture.
