@@ -4670,3 +4670,5 @@ NEXT: Griffith University academic entry (80 previously named cases; fresh board
 RESTART LINE: Charles Sturt | academic_entry IN/NP/global separate | 229 active, Sydney 426 held/449 active, Monash 230/231/232 active | CSU 1e515f49/78ebd9dd/cc361d83; receipts 498527–498529; native 67 census | 24 current signed reads require named scope, 107952G 724818d6 selected bind, IN16/NP3 typed matrix; Sydney HeadingStop-OneCharacter, Monash condition-safe route | verify COORD and board, claim Griffith 80, Canberra ranks after; no replay of unchanged holds.
 LESSON: A switched setting changes the signed proof cohort; NO_SIGNED_READING is not absent evidence. Preserve qualification-specific conditions, country separation and exact independent scope.
 Finished: 31 Dec 2026, 18:14:36 AEDT
+
+STARTED 31 Dec 2026, 18:55:27 AEDT · restart · academic entry India / Nepal / global; fresh mandate and coordination review, current reader coverage and next eligible named university.
