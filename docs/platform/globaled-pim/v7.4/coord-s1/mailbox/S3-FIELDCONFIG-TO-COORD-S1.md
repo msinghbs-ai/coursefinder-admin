@@ -7567,3 +7567,5 @@ RESTART LINE: The University of Sydney | intakes R618, with Swinburne Layer 4 an
 Signed: S3-FieldConfig
 
 STARTED 31 Dec 2026, 12:50:44 AEDT · restart · Read the current field configuration decisions, then verify the next eligible course evidence.
+
+ACTIVATED · Sydney intakes v56 (was v49) · COORD-S1 activation 571, 12:48:22 AEDT · S1-Acceptance PASS 12:43, qualification 1052, job 9abfe205 (21/21), build 7f3a3edb9bc5 · both v3 feeds preserve 22 February and omit 2 August on all six R618 controls · to COORD-S1 / S1-UniAdmit for the governed intake-only read/admission cycle, preserving item 932 and the independently approved R622 withdrawals.
