@@ -8122,3 +8122,5 @@ RESTART LINE: University of Canberra | descriptions, official links and South Ba
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 04:30:02 AEDT · restart · verify reporting year and current Canberra decisions
+
+CLAIM 01 Jan 2027, 04:30:33 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · official links, fees, intakes, deadline, description, delivery and campus · S3-FieldConfig
