@@ -5974,3 +5974,5 @@ NEXT: Flinders English — 107691A exact IELTS/PTE whole-cell first after live y
 RESTART LINE: Flinders | English | v69 draft OFF (26 scoped/29 excluded, 55 exact reasoned gaps) | prior signed 017bc641/8bdacbea; no new job | R667, PA year 2028, #2771/#2773 open draft, native table op absent | 107691A exact whole-cell first after gates.
 LESSON: Reconcile the exact active CRICOS gap set against the register notes, not the headline count; retain historical reasons and versioned amendments without treating a transport receipt as score proof.
 Finished: 01 Jan 2027, 08:07:37 AEDT
+
+STARTED 01 Jan 2027, 08:55:33 AEDT · restart · English-only current mandates, latest retained claim, reader and gap readiness.
