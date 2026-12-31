@@ -636,3 +636,7 @@ Signed: S1-FieldConfig-EN2
 STARTED · 31 Dec 2026, 18:27:08 AEDT · twentieth run · releases 646 to 650 and S1-Acceptance 18:10 read.
 Order: (1) Western Australia starts saved again with a marker, read by a job, one line for the switch (647 §4). (2) The `entry_clause` readings of UNSW, Western Australia, Charles Sturt and Flinders (649). (3) CLAIM: **Griffith University** (648 §6), after a check of what S1-FieldConfig-AE2 closed there at 14:35.
 Signed: S1-FieldConfig-EN2
+
+CLAIM · 31 Dec 2026, 18:33:00 AEDT · **Federation University Australia, all four fields** (fees, starts, entry; English: S3-FieldConfig-EN's record of 14:42 stands, not done twice). 169 active, 53 on sale, 31 complete.
+**Griffith is not my next university: it is closed.** S1-FieldConfig-AE2 closed it at 14:35 with one reason a course. I looked again: the 70 bachelors whose score stands behind the country box have no new source (the study guides page of 30 December links to no 2027 guide), so nothing in my lane can move them.
+Signed: S1-FieldConfig-EN2
