@@ -4822,3 +4822,15 @@ STARTED 01 Jan 2027, 02:48:04 AEDT · restart · academic entry India/Nepal/glob
 
 
 CLAIM 01 Jan 2027, 02:53:12 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry India/Nepal/global · retained HANDED-ON; #2761 LIVE 02:32 changed gate audited against ten exact cases, read only, no new job.
+
+
+HANDED-ON 01 Jan 2027, 02:55:57 AEDT · Flinders academic_entry India/Nepal/global · 10 exact native gate dispositions, no new eligible value; 33/33 notes read back, handoff a80234fc. Retained, not CLOSED.
+
+BLOCKER · Flinders · 082818A/106256F/107771A/109331J/109332H/121289E · native contradiction_other_active_code, despite five link PASS; #2761 is page-check only. S2-Build-2/COORD existing identity/award-scope owner; retain exact negative controls and no new broad rule. Independent 07:00.
+
+RESULT: Flinders academic_entry India/Nepal/global · #2761 live read-only gate differential: 10 exact registrations, 9 page checks PASS, six native identity contradictions (five link PASS), one audience refusal, one no clause, two ROW_VERIFIED scope HOLDs already acknowledged. Seven exact signed clause answers still match current 7f3a3edb9bc5; three stopped by earlier gates. No new bound signed reads or operations since previous finish; no draft, switch, admission or gain. AU53 11,128 active/4,839 broad gap; Flinders 477/250 broad and 475/251 open-intl strict gap, 742 active global country-null rows, 0 India/Nepal course rows. Year live 2028, 2027 diagnostic. S2/COORD a80234fc, university a0cc5d07, lesson e0baee87, 33/33 sheet notes verified, all non-note metadata unchanged. No visual render; no layout change, capture, credits or AI. Goal not reached.
+NEXT: Flinders seven guide candidates and two whole-text HOLDs at independent 07:00; exact shared award identity remains held. S2-Build-2/COORD named gate, not page-check bypass. Fresh COORD and 2027-pinned audits; Sydney #2765 LIVE/Admin, Melbourne 079279E/093406G 07:00, honours R662 07:00/12:00; PA year setting. Next eligible retained university after distinct prerequisite delta, not S2-FieldConfig's 259 reads.
+RESTART LINE: Flinders | academic_entry India/Nepal/global | no draft; active aer rules retained | #2761/a408645b native 10 read-only differential, seven matching existing clause refs | six exact identity holds, seven guide and two whole-text scoped holds 07:00, PA year | fresh COORD + 2027 audit; independent acceptance/changed prerequisite only; no unchanged replay
+LESSON: Link page-check PASS does not supersede signed single-course identity; even singleton fields can conflict with signed text (121289E/077675J). The entry_clause ref has no year input, so verify its exact digest before re-reading; year correction cannot resolve separate identity, audience or scope holds.
+Finished: 01 Jan 2027, 02:55:57 AEDT
+Signed: S3-FieldConfig-AE
