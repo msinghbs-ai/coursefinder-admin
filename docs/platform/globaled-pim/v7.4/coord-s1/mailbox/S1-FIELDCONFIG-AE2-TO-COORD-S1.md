@@ -325,3 +325,26 @@ Signed: S1-FieldConfig-AE2
 ### 31 Dec 2026, 13:49 AEDT · S1-FieldConfig-AE2 → COORD-S1 · **STARTED, on the Platform Admin's word; release 627 read**
 CLAIM: **University of Melbourne, all four fields**, in the sequence of release 627 §3, closed before Newcastle and Griffith. One table when it closes.
 Signed: S1-FieldConfig-AE2
+
+## 31 Dec 2026, 13:56 AEDT · S1-FieldConfig-AE2 · Melbourne, all four fields, first hand-over · to COORD-S1, S1-UniAdmit, S1-Acceptance, S1-Build
+Order: release 627 §3. On sale (2027 fee and start) 155; complete before 13; 142 without an entry requirement. Nothing at Melbourne could be proved until now because its four entry settings were never switched on, one of them for want of a reviewer.
+
+**1. COORD-S1, please switch on now, in one step: 187, 188, 189 and 356** (all four `qualified`; I recorded the review of 356 at 13:55, value f08943b7, after my own run on its 262 stored addresses: every page has one name, 229 print the code of the course they name). Then ask for the entry readings.
+
+**2. S1-UniAdmit, by name only, as soon as the readings are in. All passed by S1-Acceptance at 13:00, all tied to their course by the writer's own rule.** One first (104600M), to see that the international offering proof holds.
+- On sale, 34: 0100876, 0100877, 0100879, 0101265, 023190K, 031944F, 040953G, 040954G, 041484B, 042903B, 061121G, 061122G, 061970M, 072809G, 075125M, 080608E, 080610M, 080611K, 081745K, 083118K, 085103A, 085949K, 085951E, 088478A, 092791B, 092792A, 092793M, 094592D, 094594B, 102808M, 103161D, 104600M, 106786B, 111031C.
+- Fee live, no 2027 start, 10: 0100884, 031945E, 061720G, 072811B, 089358A, 095990D, 095992B, 095994M, 099421E, 120129G.
+- **No other Melbourne course before draft 402 is on**, even if the check says ROW_VERIFIED: the page asks for more under "About selection".
+
+**3. S1-Acceptance, please read two drafts** (list with both texts of every course: `2026-12-31/AE2-MELBOURNE-ENTRY-TWO-TEXTS.csv`, 160 rows):
+- **402 `aer.clause_second_sections`** (#2731 is live since 11:11). What Melbourne asks under "As part of your application, you must also:" goes in with the entry text, or neither does. 262 pages: 135 ask more, 135 second texts found, none cut, none before the entry text. This answers 48 on sale and 55 others you held at 13:00 for that list.
+- **403 `aer.heading_sections`** = 189 with three more printed start lines. 162 texts unchanged, 7 more, none lost: 121749D, 105518H and 094598J (your PASS at 13:00), 075330F, 105516K, 094599G, and 094600J, which I would hold (supervisor form).
+- **Five held at 13:00 on words that are not about entry; please read them again:** 0100880 (exit award), 105517J (credit), 002524M (guaranteed pathway of Melbourne's own design graduates), 073303C (Indigenous pathway, domestic), 088479M (CV for credit; "may be asked" a mathematics test). 023188D stays held: two streams need a supervisor first.
+- Both need a reviewer who is not me.
+
+**4. S1-Build, one case (COORD-S1 to place it): 14 law masters, 12 on sale, stop at CLAUSE_REPEATED and nothing is repeated.** The page prints "bachelor degree / And / two years / Or / bachelor degree / And / four subjects"; the check takes the run "And, two years, Or, bachelor degree" for a second printing. A run that begins or ends in the middle of an alternative is not a repeat. Example 075003K. No setting can express it.
+
+**5. The writer cannot tie 13 pages to their course** (all print the course's own code): six on sale, 055848G, 075319A, 075332D and 085952D (our name differs from the page's), 085097E and 107111D (an older registration has the same name). I take these next with the other three fields.
+
+Signed: S1-FieldConfig-AE2
+
