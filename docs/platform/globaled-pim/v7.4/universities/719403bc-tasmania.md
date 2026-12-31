@@ -519,3 +519,9 @@ Draft v28 (v27 plus the score after the name and skills named before their score
 | 107955D | a4ccb07a-f76c-4b88-8de2-81592573f376 | SHARED_PAGE | none |
 
 5 NO_BOUND_PAGE (four overseas mobility and IAP former 403), 2 identity (009321K signed 059006G; 099192B signed 107736D), 2 shared generic music (no course code, do not transfer), 2 NO_ENGLISH_ON_PAGE **reader null, not source absence**. All five distinct selected stored diagnostic page texts b0a7062e-d0c3-436c-b7b2-25debd437de8, 8fd9acd95189, same hash untruncated. 070429B 608f4897 explicit conditional English proficiency based on prior degree/country, IELTS O7.5 L/S8 R/W7; 081477C f9e58dc3 IELTS O7.5 L/S8 R/W7, PTE expressly not accepted, separate country/prior studies alternatives. Current fields 38338c73-88a5-4dd2-92f5-ec61f3ae05b0, 7f3a3edb9bc5 both 2/2 same hash one callback, `ielts_label_no_score`. Existing governed withdrawal receipts 476489/476491 stand; neither restore all7 nor invent alternative PTE. EN2 v28/#2734 is exact next, require independent cases/retained controls; 093656A existing wrong double-degree section referred 36e8f6e2, do not approve or change. No new route; record reasons as pending exact proof; source/identity with UniFinder/Layer4. Sheet English row & AU53 H12 to update.
+
+### 31 Dec 2026, 14:36:41 AEDT · English #2734 DB LIVE delta
+
+31 Dec 2026, 14:36:41 AEDT · Tasmania English post #2734 230889 DB LIVE: native v27 11 exact gates unchanged (5 no bound/2 identity/2 shared/2 NO_ENGLISH_ON_PAGE). 070429B and 081477C still source-only O7.5 L/S8 R/W7 on signed b0a7062e, current fields 38338c73 null; v28 EN2 80 cases with new words needs independent Gate C now #2734 live, do not restore erroneous all7 rows or PTE for 081477C. 210/221 numeric, 2 on-sale gaps. S1-Acceptance/COORD review v28 (author EN2); no new reader job/capture/AI/activation/admission.
+
+All 11 exact keys retain reasons in preceding table. Independent v28 handover existing EN2 owner.
