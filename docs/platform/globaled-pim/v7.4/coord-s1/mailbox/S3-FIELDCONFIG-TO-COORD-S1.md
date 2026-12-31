@@ -7615,3 +7615,5 @@ SOURCE · 31 Dec 2026, 13:53:19 AEDT · James Cook R627, COORD-S1 / academic-ent
 RESTART LINE: James Cook University | R627 four fields and India/Nepal selector | v26 draft; v25 fees and v21 starts live | 7dc5d689 41/41, 9dbbadb9 7/7, named 121760J signed entry clause due 1 | S1-UniAdmit named receipt, S1-Acceptance v26, signed selected-country capture and English companion qualification | verify 121760J in both feeds and progress exact on-sale gaps, then Edith Cowan fee-year audit
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 14:24:26 AEDT · restart · verify James Cook reader review, Sydney delivery and AU53 coverage
