@@ -819,3 +819,20 @@ All seven active 2028 rows are 14 February, visible on both v3 IN feeds. Exact o
 Verified 16 register notes (14 course rows and two summaries). [Live Google Sheet](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | South Bank 2027 campus-scoped starts, legacy wrong-course fee and links, v13 qualification | intakes draft v18, live fee/intake v13 | 25ab4eeb, 5be7cebb, 6ff5a539 and e0608f0a | independent alias proof and existing wrong-row/Layer 4 reviews | pin 2027, review exact South Bank writer dispositions, verify receipts and both v3 feeds after any governed change
+
+### 31 Dec 2026, 23:52:30 AEDT · South Bank v18: exact date and campus read-back
+
+READER-STATUS returned 31 exceptions and FIELD-COVERAGE-ALL returned 53 rows. The coverage query and native proofs explicitly used academic year 2027 under R661. Canberra has 182 active courses, 128 links, 74 provider fees and 105 dated starts. Live fees and intakes remain v13 on the older build. 6ff5a539 qualification and Layer 4 items ba77c3d2, 5452e953 and d93d4892 are pending. Legacy 090071F c06cd8e4 remains active; both IN feeds still show the 2026 A$29,250. No authority to change these layers.
+
+The 15 South Bank candidate dates already have active canonical matches by course and exact date and are visible on both v3 IN feeds across eight courses. The intake arrays currently omit campus per row. Exact canonical South Bank matching rows are zero. `d74_intake_proofs_v1` on the saved-draft reader proof with the live acceptance logic returns 13 CAMPUS_UNPROVED and two INTERNATIONAL_VIEW_UNPROVED for the South Bank rows. No activation or writer run.
+
+| Existing canonical case | Dates | Exact codes/dates (row) |
+|---|---:|---|
+| null campus / both campuses printed | 5 | 095575G/02-15 (ddb742ce), 095575G/08-09 (49dabaeb), 095576G/08-09 (2267d435), 116128J/02-15 (1f3eb3e0), 116128J/08-09 (aaebcdd1) |
+| Bruce row / new campus candidate | 1 | 095576G/02-15 (f9fd849a) |
+| null campus / South Bank only | 7 | 102455J/02-15 (4b3c79da), 102457G/02-15 (5d17df98), 102457G/08-09 (e360c931), 102458F/02-15 (9b0e1deb), 102458F/08-09 (4aa42e71), 102459E/02-15 (19afa6c8), 102459E/08-09 (277a48ea) |
+| audience held | 2 | 113900B/02-15 (ff3b6d62), 113900B/08-09 (687bde73) |
+
+The governed writer's same-date comparison accepts a campus-null existing row as unchanged even when the candidate has a named campus. Therefore a resolved alias on its own cannot repair the 12 null campus rows. Seven of those are sourced as South Bank only, while five explicitly print both Bruce and South Bank for the same start. Preserve the generic row and any valid Bruce row until an independently approved campus-scoped disposition. Of the view-positive candidates, only 095576G 15 February has Bruce only and no campus-null blocker; check its native outcome first after independent v18 approval. This would be new campus coverage and zero new course/date coverage.
+
+113900B's already retained same-URL alternate 45d81453 in db71271b has `international_view=true` and both South Bank dates. The currently bound copy 62396876 is false, so these two remain held. The alternate's reader proof does not authorise a binding change. No new jobs, captures, rule save, admissions or withdrawal. Verified 10 register notes and preserved existing values and formatting.
