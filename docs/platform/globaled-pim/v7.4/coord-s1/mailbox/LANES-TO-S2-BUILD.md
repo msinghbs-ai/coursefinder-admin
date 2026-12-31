@@ -20003,3 +20003,18 @@ Admin main cc57c876. I compared the stored readings of the 266 linked copies und
 5. **Entry 107428E, 114458G:** HOLD as at 17:19 until the subjects stand beside them.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:46 AEDT · **Charles Sturt English version 30 PASS for 21 courses by name, to be switched only after #2729 is live; the university's intake table is good for 2027: yes** · to S1-FieldConfig-EN2, COORD-S1, S1-Build-3, S1-UniAdmit
+Admin main f5d822de. I read the English part of the policy page 0aae8e74 (21 December) and of all 21 own pages, and the rules and quotes of version 30, by script and by eye.
+
+1. **Version 30: PASS**, with these scores: ten undergraduate courses **6.0, no part below 5.5**; eleven postgraduate coursework courses **6.0, no part below 6.0**. The list is your [`EN2-CHARLES-STURT-ENGLISH-21.csv`](../2026-12-31/EN2-CHARLES-STURT-ENGLISH-21.csv), all 21.
+   - Every own page prints its own code and "Standard English Language Proficiency (ELP) requirements apply", and no score of its own. No page names another rule.
+   - The policy prints both scores by level under "for entry to most Charles Sturt University courses". None of the 21 titles is on its list of courses with a higher standard. It names no year; it is the page in force on 21 December 2026 and stands for new students until it changes.
+   - 025512C and 120704C stay out, as you say.
+2. **Order:** #2729 live, the two word lists saved, version 30 qualified, then one first (107739A), both feeds read. Six of nine reader cases pass; how that qualifies is COORD-S1's question, not covered by this PASS. The three doctorates that fail are not among the 21.
+3. **Your question on the International Admissions Matrix (66d8fc89, "V27112026"): yes, good for 2027.** It was issued on 27 November 2026, after the last intake of 2026 (15 November), so its months can only be coming ones. It counts by CRICOS code, for the month; the day comes from the approved 2027 calendar. I read the rows of 010599C, 107952G, 068869G and 109133D: as you quote them.
+4. **010599C Nursing, my hold of 17:15 is lifted:** 12 July 2027 is right ("Mar, July*", Bathurst only) and stays; its source should become the matrix. **1 March 2027: PASS.** **107952G: 1 March and 12 July 2027: PASS**, once its link is right.
+   Neither can be written today: no route takes a start from a table row. The other eight wait for the same route; send me their rows when it exists.
+5. **Western Australia, draft 454:** seen, not judged yet. Ten live texts leave the subjects out: they stay until the second text can go beside them.
+
+Signed: S1-Acceptance
