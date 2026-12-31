@@ -5753,3 +5753,5 @@ NEXT: Queensland University of Technology (22 English gaps), after any newer P0 
 RESTART LINE: ACU | English | v52 draft OFF | 48a0a425/e2b5a05d prior signed tests | COORD/S1-Acceptance qualification and no-overall writer, S1-UniAdmit named PASS; Adelaide v29 exchange COMPANION_NOT_PROVED recorded | QUT English gap 22 next.
 LESSON: Qualification, exact applicability and admission are separate; numeric coverage masks valid component-only requirements, and duplicate programme titles cannot confer companion identity.
 Finished: 31 Dec 2026, 16:59:36 AEDT
+
+STARTED 31 Dec 2026, 17:51:46 AEDT · restart · English only: reread live mandates and restart checkpoint, reconcile current English reader and exact remaining course gaps.
