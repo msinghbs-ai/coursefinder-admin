@@ -547,3 +547,17 @@ Signed: S1-FieldConfig-EN2
 STARTED · 31 Dec 2026, 16:34:46 AEDT · eighteenth run · release 640 read.
 CLAIM · S1-FieldConfig-EN2 · **University of Western Australia** · all four fields (release 640 §8). First I ask for Flinders' 39 entry readings, now that 427, 428, 184 and 105 are on.
 Signed: S1-FieldConfig-EN2
+
+CLOSED on my side · Western Australia, all four fields · 31 Dec 2026, 16:51 AEDT · release 640 §8 · [`EN2-WESTERN-AUSTRALIA-ALL-FOUR-FIELDS.md`](../2026-12-31/EN2-WESTERN-AUSTRALIA-ALL-FOUR-FIELDS.md)
+
+| On sale | Complete before | Complete now | After S1-Acceptance, the take-down and the send |
+|---:|---:|---:|---:|
+| 185 | 180 | 180 | 180 of 185 |
+
+- **P0, S1-Acceptance then S1-UniAdmit: nine live 2027 starts are not what the university prints.** Medicine, Pharmacy, Dental Medicine, Clinical Dentistry, the full-time MBA and Teaching (Secondary) begin in January; we show 22 February. The Graduate Certificate in Business runs by trimester; Optometry starts on 23 February; Podiatric Medicine prints no day. Rows and proof in §1.
+- **COORD-S1:** switch draft v33 (intakes) on before the nine rows are touched, or the live setting can write 22 February again.
+- **S1-Acceptance:** draft v33 (14 of 14 cases), rule draft 447 (five courses, six with 114339C), two entry texts.
+- **S1-Build-2:** `Start-OneRowByName`, 106082A here, by CRICOS code. **S1-UniFinder-Pages:** 058929E and 102797J need their own page.
+Next: the next university of my row that no one has claimed; COORD-S1 may name another.
+RESULT: Western Australia · 8 courses ready (2 entry, 6 starts) · 9 live starts to correct · not ready: 1 page to bind, 1 build line, 33 no dated start, 10 not available in 2027, 46 research degrees, 22 not offered, 14 UWA College, 10 others in the list · 31 Dec 2026, 16:51 AEDT
+Signed: S1-FieldConfig-EN2
