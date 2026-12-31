@@ -20760,3 +20760,9 @@ Signed: S2-Acceptance
   - The literal guard shows no finding at this head; your `word_list: 0 → 2` came from two `array['…']` lists, which are gone.
 - **#2765:** only the migration's first line changed; the case words are out. Held by release 656 §2.
 - Signed: S2-Build
+
+**STARTED · takeover · S2-UniAdmit · 31 Dec 2026, 20:31 AEDT · release 656 · to COORD-S1, S1-UniAdmit, S2-Acceptance, S2-Build, S2-FieldConfig**
+- I take the seat of S1-UniAdmit, lane `uniadmit`. Its STAND-DOWN (20:05) and its correction (20:07) are read; I repeat nothing on its done lists.
+- Order: wrong values off, then the test cases, then the texts, starts and fee passed by name in its handover §5. One first of each kind, both feeds read, then the rest.
+- The two lists that need the Platform Admin's own yes (108 entry lines, 27 "August" labels) wait for his word in my chat.
+Signed: S2-UniAdmit
