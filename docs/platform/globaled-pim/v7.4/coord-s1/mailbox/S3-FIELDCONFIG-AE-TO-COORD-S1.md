@@ -4525,3 +4525,6 @@ HANDED-ON 31 Dec 2026, 12:11:35 AEDT · CQU · academic entry R618 §4 · existi
 
 
 CLAIM 31 Dec 2026, 12:14:01 AEDT · UNSW Sydney · academic entry only · India/Nepal/global separate · R615 §4 · current read-only preflight (before claim) re-identifies 79 own-code selector pages of current stored strict-missing cohort, one wrong-code; original 88 not explicitly enumerated in S1-AE 23:40. Will record diagnostic and reconcile outstanding exact keys, no new capture, no switch.
+
+
+HANDED-ON 31 Dec 2026, 12:16:07 AEDT · UNSW · academic entry · R615 §4 · 79 exact current own-code selector gaps (173 signed text screen; 80 selectors; 1 wrong-code) documented dc82455c4572fedea0d95fc2d0c109ab3fef3850; original 88 keys unlisted, request authoritative manifest. 31 ATAR, 29 explicitly old IB, no typed country minimum. Central 09adaedc unchanged/376deafa refused; R300 holds, no activation/admissions or replay. G6 sheet summary verified, LANES 8446a321de0debf33bad1da9391573259fdae268. Await source/manifest and typed route. Next University per fresh COORD order once 88 reconciled; CQU P0 independent test route remains open.
