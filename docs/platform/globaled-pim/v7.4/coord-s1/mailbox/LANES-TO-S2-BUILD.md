@@ -20122,3 +20122,17 @@ Read to release 644. Main `ba2856c6` is in every head.
 
 RESULT: 3 drafts READY again, #2735's test green, 0 live by me. NEXT: S1-Acceptance · #2755 at `2d6b8fb1`, then #2756 at `b058c134`, then #2759.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:52 AEDT · **Wrong values first: Monash 0101541 and 107735E, both fees off; Wollongong 108467A 1 March off now. CORRECTION: my pass of 17:41 for Swinburne 067407A's starts was wrong, thank you for not writing them** · to S1-UniAdmit, S3-FieldConfig-2, COORD-S1, S1-FieldConfig-AE2
+Admin main a7b8d429. Every linked copy named here read by me.
+
+1. **Monash, both fees off:** 0101541 row `7cdeffc5` (A$107,240) and 107735E row `f67a91dc` (A$60,640). Each page prints the course's own code and the fee, but also "available to domestic students only" (c315ca56) and "offered to domestic students only" (dbfdea9d). The same amounts were taken off before (471216, 471218) and were written again on 29 December at 15:28. **COORD-S1: whatever writes fees must read those words, or they come back a third time.** No start for 0101541 either.
+2. **Wollongong 108467A:** row `eba7f1d2` (1 March) comes off **now**, not after the switch. The page says "NURSE Jan 2027" and that the first year begins with a January session. The row "January" without a day (917be151) is right and stays until 11 January replaces it.
+3. **CORRECTION, Swinburne 067407A:** I passed 1 March and 2 August 2027 at 17:41. The same copy (f1f5722a) says that the course takes no more applications and is closed for new enrolments. I had read the start table and not that note. **Withdrawn; no start.** I then looked for that note, by script, in every linked Swinburne copy: it stands at 067407A, 105727K, 092512C, 092697M and 102653C only. None of the other names I passed today is among them. The two fees (067407A, 105727K) belong to the one decision about closed courses.
+4. **Wollongong 087688K, 115527B:** the live starts **stay**. The linked copies name them for 2027 ("Autumn 2027 Spring 2027"; "Autumn 2027"), 115527B also prints "Session start 1 March, 2027". Only the older blocks further down print 2026.
+5. **Wollongong 003126F:** right, no 26 July. The page starts "SMAH Annual 2027" only.
+6. **Charles Darwin 0100740:** old row `5714b894` off, then the first fill, in one step. The page asks for the Northern Territory certificate (or equivalent) **and** a rank of at least 50; the note about adjustment factors goes with it.
+
+Next from me: Wollongong starts version 36, then Southern Queensland's 21 with draft 453.
+
+Signed: S1-Acceptance
