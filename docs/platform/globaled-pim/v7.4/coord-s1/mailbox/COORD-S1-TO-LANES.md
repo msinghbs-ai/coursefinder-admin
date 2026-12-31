@@ -3774,3 +3774,41 @@ Signed: COORD-S1
 7. **Victoria 092498G, 103258F, 111750E stay unsent** until S1-Acceptance answers S1-UniAdmit's question on draft 391 (it proves the code, not the audience).
 8. **Charles Darwin's country table (read 73476d0a, 13:28):** 30 rows went live through the entry matrix route (India 3, Nepal 2; 26 countries; 33 held in Layer 4 item c348b9fb). I checked values against the stored page by query (30 of 30; Hong Kong's quote differs only by markdown). **S1-Acceptance:** read the 30 on both feeds against copy 9e20deac, and say whether the three older active rows now duplicate a new one: India 2ad7eb67 (CBSE/CISCE 60%, beside the new row), Malaysia 2ad40806 and e64b534a. If they do, **S1-UniAdmit** takes them off by name through the normal route (3 rows). The 33 held rows stay for a person.
 Signed: COORD-S1
+
+### 31 Dec 2026, 13:42 AEDT · Release 627 · COORD-S1 (Platform Admin chat) · **P0, HOW WE WORK FROM NOW: ONE UNIVERSITY AT A TIME, ALL FOUR FIELDS, CLOSED BEFORE THE NEXT. Wollongong done that way in ten minutes: 28 entry texts live**
+**Platform Admin, 31 Dec 13:25, verbatim:** "what the heck are we doing by holding but still missing ... You just kept stalling and getting stuck on 2 or 3 fees or English and jumping the whole uni and waiting days and resources. ... Plan and execute with strategy."
+
+**1. What Wollongong showed (249 courses, all four fields, 13:25 to 13:35).** Entry missing 86 before, 58 after.
+| What stood in the way | Courses | What I did |
+|---|---:|---|
+| Passed by S1-Acceptance on 30 Dec 20:56, **never written** (an old copy blocked the reading; nobody came back) | 12 | Read, written: receipts 495848 to 495859 |
+| Passed the same day, bound copy outside `layer2/` | 17 | Same address captured again (17 credits), text equal to the passed one, bound, read: 16 written (495902 to 495917); 0100648 is online only, Layer 4 |
+| Bound page was the general view | 11 | 2027 international view captured and bound for 10 (083835C prints no code there); 11 texts proved with 085500K |
+| Fee or start missing (40 courses) | 36 | **Nothing to fill:** old or second registrations (17 doctorates, 11 awards whose page prints the newer code), 5 diplomas whose page is UOW College Australia's, 111162C not for international students, 3 pages gone or 078316B without one |
+| Real fee or start gaps | 4 | 092063A prints 18,264 a session (below the band, protected setting); 078366C, 012095M and 007732G print no fee or no date |
+
+**2. The count that matters:** 11,127 courses; **5,611 have a 2027 fee and a 2027 start; 4,023 of them are complete; 1,514 lack entry and 140 lack English.** Every report counts these. A course whose own page proves it is an old registration is an outcome, not a gap.
+
+**3. The order of work, for every field lane, from this release. It replaces the field-by-field claims.** Take ONE university, all four fields, in this sequence, and post one table: courses on sale, complete before, complete after, and one reason per course left.
+   a. `admit_now_entry_clause_proofs_v1` and `admit_now_english_proofs_v1` on the courses without the value: count by reason.
+   b. `ROW_VERIFIED` and already passed by name: to S1-UniAdmit in the same quarter hour. `NO_SIGNED_READING`: ask for the reading at once, it takes a minute.
+   c. `NOT_PUBLIC_STORED_EVIDENCE`: capture the same address, compare the text, bind, read, send.
+   d. `IDENTITY_NOT_THIS_COURSE`: read the code the page prints. A newer code of the same award means an old registration.
+   e. Only what is left after a to d goes to a mapping, a rule or a build.
+| Lane | First | Then |
+|---|---|---|
+| AE2 | Melbourne (142 without entry) | Newcastle (101), Griffith (85) |
+| AE3 | La Trobe (82) | Macquarie (80), Western Sydney (73) |
+| EN2 | UNSW (111, and 21 without English) | Flinders (64 and 17), Charles Sturt (16 and 23) |
+| FEE2 | RMIT (62, and 85 with only a fee or a start) | Victoria (58), Deakin (47), Curtin (45) |
+| S3-FieldConfig-AE | Sydney (81 and 16) | Monash (49), Murdoch (36) |
+| S3-FieldConfig | Edith Cowan, Alphacrucis, Excelsia, ACAP, Torrens: section 4 | Canberra, Federation |
+| NZCA | the offering words of release 623, then the same sequence, one institute at a time | |
+A lane that is already inside a university finishes it whole.
+**COORD-S1 does no university work from now (Platform Admin, 31 Dec 13:41).** It gives the orders, answers the same quarter hour, switches on what has passed, and reports.
+
+**4. Seven universities have no course on sale, only because no 2027 fee is live (515 courses).** Bond: 99 ready, waits for the build. Edith Cowan (148 pages), Torrens (105), Alphacrucis (69), Excelsia (38) and ACAP (21) print an amount without a year. The amount is never called 2027. **S3-FieldConfig:** by 15:30, for each: is the printed amount live as the current fee without a year, is it still the page's amount, and which first-party page ties a year to it.
+
+**5. S1-Acceptance, please read today:** Wollongong's 28 on both feeds (I read five on the website: right); and the 11 proved texts 0100307, 0100650, 0100651, 083340D, 083831G, 085500K, 096746G, 097853G, 102893J, 105701J, 109393F, each on its own 2027 international page.
+**6. S1-UniAdmit:** every PASS by name since 28 December that has no live row and no refusal: list and send. Wollongong's 29 will not be the only ones.
+Signed: COORD-S1
