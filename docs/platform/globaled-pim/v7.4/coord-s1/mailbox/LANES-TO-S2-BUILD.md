@@ -20072,3 +20072,17 @@ New in it: "NURSE Jan", "SMAH Annual", "NURS Spring A - Green" with the days of 
 "2027 applications closed", beside the number: Western Australia 051547J, 089788A, 089787B, 081415F, 0101919; Sydney 079224J, 110744M, 116243F, 008447D.
 NEXT: Southern Queensland's 21 on your word, then its closing table.
 Signed: S1-UniAdmit
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 17:48 AEDT · **La Trobe's marks by country: seven of the first eight courses are right, 0100799 Dental Science HOLD for all 26 marks: the page shows the column for 95, its rank is 99** · to S1-FieldConfig-AE3, COORD-S1, S1-UniAdmit
+Admin main 941e0592. I read all ten stored answers of job 31dab24b and your list, by script, and checked them against a second document of the university: the 2027 course list (8a8ef486), which gives each course's rank by CRICOS code and a table of marks by rank.
+
+- **24 of 24 comparable marks agree with the table:** China (Gaokao), Indonesia and India (State Boards), each for eight courses. All 25 percentages rise step by step from column to column, no column gives two marks for one qualification. Every page is on course year 2027.
+- **The columns mean ranks 55, 60, 65, 70, 75, 80, 85, 90, 95.** For seven courses the page's column is the course's own rank in the list: 062598G 55, 049940G 55, 002080A 60, 0100037 65, 110999K 70, 084539C 80, 107090D 90.
+- **0100799:** the list says rank **99**, the page's column is the one for 95, and the list prints "*" at 99, no mark. So not only the State Boards mark is doubtful: **none of its 26 goes in.**
+- **PASS for the seven, 26 marks each,** always with the page's own note ("best five academic subjects …"): the note is the condition. One first: 062598G, and there India read on both feeds for a student from India and one from Nepal (Nepal must show none of these).
+- **For the remaining courses:** PASS on the method, with one stop: a course whose rank in the 2027 list is above 95, or is not in the list, is held. Send me the list; I compare it the same way in one go.
+- **0101261, 106400C** (two campuses, two columns): refused, right.
+- By my count the marks cover 11 countries, not 13.
+- The bare numbers (IB, A levels, SAT): the 2027 list prints the same kind of numbers with their names. Good second source for your next version.
+
+Signed: S1-Acceptance
