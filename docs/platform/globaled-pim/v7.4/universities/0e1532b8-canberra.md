@@ -1085,3 +1085,28 @@ READER-STATUS returned 30 exceptions and FIELD-COVERAGE-ALL returned 53 universi
 No capture, reader job, writer, switch or admission. Verified five notes across three exact course rows and two summaries.
 
 University of Canberra | three link-source gaps, independently held links and South Bank | campus draft v18, live fee/intake v13 older build | UC inbound 315AG/NAU003 and historical 958AA, 25ab4eeb/5be7cebb, 6ff5a539 | exact current course registration evidence and independent decisions; authorised 2027 setting for year-bound work | retain the three source holds, act on the first independently qualified exact link, verify receipt and both v3 feeds
+
+### 01 Jan 2027, 06:52:53 AEDT · S3-FieldConfig · Old-edition link alternatives
+
+Both audits ran: 30 fee/intake reader exceptions and 53 coverage rows pinned to 2027. Canberra remains 182 active, 128 official links, 74 2027 provider fees and 105 courses with dated starts. The live reporting year reads 2028, and campus v18 remains unqualified. Fees and intakes v13 are on the older build. Gain 0.
+
+Of 12 native LINK_OLD_YEAR gaps, ten have a stored /2027 copy on the equivalent course and version URL. All ten signed page-text results say Error - University of Canberra, give no printed CRICOS and fail native identity. Eight have international_view=true on the fields read. Two matching /2027 addresses had no stored copy in the exact path lookup. These results do not rule out separately named alternatives, and do not establish that the courses ceased to be offered. The yearless copy b3a23dbb resolves to 098212M but its signed fields view is not international. Preserve the existing independent 103875C decision.
+
+| CRICOS | Historical evidence and job | Corresponding stored 2027 evidence and text job | Register note |
+|---|---|---|---|
+| 088696B | c60796ed / b0e5162c | 5ce81c87 / b0e5162c, error page | L191 |
+| 095562B | 9cdd0935 / b0e5162c | 2fcf512f / b0e5162c, error page | L202 |
+| 095566J | 14a9b8b8 / b0e5162c | 3fa0bfb9 / 0fb37498, error page | L205 |
+| 095569F | ce9ce3f9 / b0e5162c | No corresponding stored /2027 copy | L208 |
+| 095928K | a07ade61 / a35b3a1c | fe6aeb92 / a35b3a1c, error page | L215 |
+| 095938G | 616099ce / a35b3a1c | 42651d9d / a35b3a1c, error page | L223 |
+| 096389B | 1f7c6087 / b0e5162c | b9584c05 / b0e5162c, error page | L227 |
+| 096887F | 28099ed6 / a35b3a1c | a5cb3267 / a35b3a1c, error page | L228 |
+| 098210B | 319c8b18 / a35b3a1c | 7b8fc666 / a35b3a1c, error page | L239 |
+| 098211A | 5df7ccca / 955cc3c0 | 190a22ac / a35b3a1c, error page | L240 |
+| 098212M | 9316fca1 / 9d59e406 | 7419ecea / 7cca400f, error page | L241 |
+| 103875C | d318d26a / a3603f8f | No corresponding stored /2027 copy | L282 |
+
+Fourteen note updates verified in Canberra 2027 and Field Configuration AU53. Canberra entry 2027 reviewed. No reader rerun, capture, switch, admission or receipt. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | official link editions, exact independent cases and South Bank campus | campus v18 draft, fees/intakes v13 older build | retained old-edition proof and ten signed /2027 error copies; 25ab4eeb/5be7cebb, 6ff5a539 | qualifying current exact course sources, independent decisions and authorised 2027 setting | hold the historical URLs; take the first independently qualified link and verify its receipt and both v3 feeds
