@@ -4856,3 +4856,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 14:28:55 AEDT · Edith Cowan R627: an undated first-year course-page amount matching an active 2026 fee is not evidence of the 2027 amount. Check the edition on the calculator result itself: ECU’s instructions say 2027, but the linked application explicitly says 2026.
 
 - 31 Dec 2026, 14:32:11 AEDT · NIDA English · 9570b6e4 / receipt 491491: record native first gate and underlying exact cause, reconcile current missing-count cells after a governed withdrawal rather than leaving old count beside appended notes. #2734 migration live does not grant #2750 companion or permission to restore.
+
+- 31 Dec 2026, 14:34:09 AEDT · Wollongong English · #2734 migration 20261217230889, fields jobs 9e612e4f/456b88be/be9e53e7: old six flattened IELTS proof refusals now ROW_VERIFIED with exact individual components; keep same pinned source and v34, native gate tested after DB-only release; independent acceptance then admission. No repeat stored-read or inferred skill.
