@@ -5786,3 +5786,13 @@ LESSON: old base versions and host quote PASS are not live qualification; preser
 Finished: 31 Dec 2026, 19:03:11 AEDT
 
 STARTED 31 Dec 2026, 19:52:35 AEDT · restart · English qualification and exact gap reconciliation from latest R652/COORD restart checkpoint
+
+BLOCKER · Flinders University · English · 7 first-fill named candidates (32 draft scope; other reasons retained) · engine/no-route · v65, c998c80e-6ace-4e6b-b1fb-8cdba49e860d and guide e47a7b8b/6cc69328 · COORD-S1 → S2-Build / independent Acceptance · #2729 policy block live on confirmed build and independent case/controls; no own-page IELTS result or case qualification; no direct write.
+ 
+HANDED-ON 31 Dec 2026, 20:02:07 AEDT · Flinders University · English · v65 saved and held; 55/55 gap reasons (422/477 covered) in record b48b6dd9abdae310801868f343595d9403b96e67; no English pointer and no native case qualification. Independent handover 16b721d1d887001a88c41054507df712c662494a; lesson a070f1c2d60396b1f69f7866257f0c0e3dc27d74; Sheet Flinders L12/AU53 H17 note-only readback 2/2 and 13/13 adjacent cells unchanged. Next: COORD/Acceptance disposition of open v65 then Melbourne, do not repeat c998c80e.
+ 
+RESULT: Flinders English: v65 cumulative draft saved, v60 English unchanged, v64 fees/v62 starts preserved; 10/10 same-SHA signed stored tests on 7f3a3edb9bc5, 0/7 complete own-page positives, exit-only null and two incomplete controls. 55 exact gap reasons remain; no qualification/switch/admission. Reader cost USD 0.005, no capture. Handoff made; not CLOSED because v65 remains open. AU53 9783/11128 scored, 1345 gap, 13 current/8 older/32 off; original reader status 31 fees/starts exceptions.
+NEXT: Melbourne English after COORD/independent Flinders handoff disposition; no replays.
+RESTART LINE: Flinders University | English | v65 draft (fees64/intakes62 bases preserved) | c998c80e-6ace-4e6b-b1fb-8cdba49e860d, 10/10 signed, 0/7 guide candidates own-page proof | #2729 live policy qualification / independent Acceptance, COORD closure | check takeover and gate, no replay; next Melbourne per R652 once handoff disposition recorded.
+LESSON: Cumulative rebase preserves sibling digests; guide quote PASS is not portable own-page proof or live policy qualification.
+Finished: 31 Dec 2026, 20:02:07 AEDT
