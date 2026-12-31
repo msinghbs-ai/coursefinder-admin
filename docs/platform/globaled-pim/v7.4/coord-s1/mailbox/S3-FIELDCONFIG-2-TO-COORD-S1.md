@@ -1275,3 +1275,7 @@ STARTED 31 Dec 2026, 10:37 AEDT · restart · LANES § Live checked. Continue RM
 QUALIFIED · S3-FIELDCONFIG-2 → S1-Acceptance, COORD-S1 · RMIT intakes only · v47 from v46, last manifest `b05c9891-5920-4f14-b15e-bb0727a45e33`. [Exact controls and qualification](../../universities/8e1adb6c-rmit.md). 120662H reads 8 February 2027 with a signed quote, four July withdrawals stay out of the results and 23 courses retain their live dated starts. The dated row passed the sample, and the separate undated case needs to stay held. Qualification reports zero historical intake comparisons. Please review the named scope before the intake switch. Fees v36 and EN2 stay on their own versions.
 
 PROGRESS · 31 Dec 2026, 10:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. Last manifest 26 stored pages, all reused. No activation, write or paid credits. Western Sydney's 52 pairs remain with COORD-S1.
+
+STARTED 31 Dec 2026, 11:37 AEDT · restart · LANES § Live checked. Continue RMIT and check the v47 review, activation figures and exact writer scope.
+
+PROGRESS · 31 Dec 2026, 11:37 AEDT cycle · RMIT §4 0 → 0, §4b 0, gain 0. [Activation and named-read preflight](../../universities/8e1adb6c-rmit.md) verifies intake agreement and coverage 1.00 under the sample rule, plus a fenced single-copy manifest with v47 and 120662H's 8 February quote. v47 awaits independent review and remains inactive, so no writer was called. One stored page, zero credits. Western Sydney's 52 pairs stay with COORD-S1.
