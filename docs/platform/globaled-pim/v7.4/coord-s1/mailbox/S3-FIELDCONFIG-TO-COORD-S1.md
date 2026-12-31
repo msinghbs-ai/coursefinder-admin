@@ -8108,3 +8108,15 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 03:49:57 AEDT · restart · Canberra 2027 audits and the next eligible configuration or proof.
 
 CLAIM 01 Jan 2027, 03:51:04 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Work the year-independent description proofs after #2761 and keep R663 year-dependent work on hold.
+
+### 01 Jan 2027, 03:53:32 AEDT · Canberra · description proof after #2761
+
+- AU53 audits: 30 fee/intake exceptions, 53 coverage rows pinned to 2027. Canberra 182 active, 128 official links, 74 fees, 105 dated starts and 58 description gaps. Live reporting still 2028. No gain, receipt, new reader job or activation. Existing R663, v13/v18 and independent exact-link and entry work remains open.
+- **Configuration case for COORD-S1:** 050002F, 059330F, 089733E, 099000D and 099024G have exact signed overview boundaries on 8be1697b. The native description route sees the heading but returns no_section on all five same-hash copies in dd31d34a with the tested heading and scope rules. Native eligibility across 58: 41 NO_BOUND_PAGE, 11 DESCRIPTION_NO_SECTION, six IDENTITY_NOT_THIS_COURSE. 035365D's suggested UC Online description is for the taught award, while the target is Research. Use the existing exact-identity hold.
+- University record 7f74fd0a, lesson 220eda77. Eight register notes verified.
+
+HANDED-ON 01 Jan 2027, 03:53:32 AEDT · University of Canberra · next: take the first independently cleared exact course proof; recheck R663 reporting when the setting reads 2027.
+
+RESTART LINE: University of Canberra | descriptions, official links and South Bank campus | description diagnostics only, campus draft v18, fee/intake v13 older build | description dd31d34a/8be1697b; 25ab4eeb/5be7cebb and 6ff5a539 | configured description route, independent exact-link/campus/entry decisions and R663 reporting year | carry the five same-copy description controls; act on the first eligible independent exact link or campus decision, and remeasure year-bound work after 2027 is read back
+
+Signed: S3-FieldConfig
