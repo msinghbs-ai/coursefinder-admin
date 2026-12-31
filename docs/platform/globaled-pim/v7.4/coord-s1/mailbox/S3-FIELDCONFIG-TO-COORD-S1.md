@@ -7758,3 +7758,11 @@ STARTED 31 Dec 2026, 16:45:44 AEDT · restart · Check the current university as
 RESTART LINE: University of Canberra | official links and exact 2027 starts | fees/intakes v13 carry-forward, English v15 active | Canberra b291f38a, Victoria dry run 1331349, Flinders v63 3bcbc1ce, James Cook v26 4a8ba47c | COORD-S1 independent qualification and Victoria fee proof route, S3-FieldConfig-AE course ranks, S1-UniFinder-Pages valid 098212M copy | check qualification and receipts, then continue Canberra's exact sources before Federation
 
 Signed: S3-FieldConfig
+
+31 Dec 2026, 16:53:38 AEDT · Canberra links · read-only `security.d74_link_proofs_v1` 2027 returned no eligible rows. Eleven exact-identity bound/link-empty courses: eight LAYER4_PENDING, two LINK_DATA_COPY_NO_TEMPLATE (054178E, 098429E), one LINK_OLD_YEAR (098212M). The first-party 2023 guide identifies those two legacy codes; neither is printed in the 2027 guide and signed candidate pages are siblings. Existing holds stand. Canberra 2027 L150/L246 verified, university record 7e713b82. No admissions, capture or v3 change to verify.
+
+HANDED-ON 31 Dec 2026, 16:53:38 AEDT · University of Canberra · next: check signed v13 independent outcome, exact link source and pending Layer 4 dispositions, then continue Canberra before Federation.
+
+RESTART LINE: University of Canberra | official links and exact 2027 starts | fees/intakes v13 carry-forward, English v15 active | Canberra b291f38a, Victoria dry run 1331349, Flinders v63 3bcbc1ce, James Cook v26 4a8ba47c | COORD-S1 independent qualification and Victoria fee proof route, S3-FieldConfig-AE course ranks, S1-UniFinder-Pages valid 098212M copy | check qualification and receipts, then continue Canberra's exact sources before Federation
+
+Signed: S3-FieldConfig
