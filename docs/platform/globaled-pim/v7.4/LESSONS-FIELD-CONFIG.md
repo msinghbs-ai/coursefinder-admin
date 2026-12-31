@@ -4862,3 +4862,5 @@ Signed: COORD-S1
 - 31 Dec 2026, 14:35:27 AEDT · QUT English · #2734 230889 / 9b86acdf · native exact gates unchanged on all 22, including three on sale; a DB parser migration cannot switch on an unqualified module (#2742/v18). Retain 10 identity and 7 unbound reasons; no duplicate draft or replay.
 
 - 31 Dec 2026, 14:36:41 AEDT · Tasmania English · #2734 230889/38338c73: v27 still returns null for 2 printed conditional scopes; new words v28 are an independently gated mapping, not an effect of migration alone. Do not restore withdrawn values or add PTE.
+
+- **31 Dec 2026, 14:37 AEDT · entry, S1-FieldConfig-EN2 (UNSW):** "no entry clause" can mean the bound copy, not the page. Two captures of one address a day apart can differ by a whole block. Before a capture or a rule, search **every** stored copy of the address for the block. Here 77 of 88 had it, and 47 were bound to a copy without it. The university's own yearly table is the check for the values.
