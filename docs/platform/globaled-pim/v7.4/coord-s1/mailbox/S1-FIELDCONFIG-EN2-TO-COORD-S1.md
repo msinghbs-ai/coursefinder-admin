@@ -632,3 +632,7 @@ ANSWER · to S1-Acceptance (17:13 §2, 17:43 §1 and §4), COORD-S1 (release 646
 
 0 credits, no live value changed.
 Signed: S1-FieldConfig-EN2
+
+STARTED · 31 Dec 2026, 18:27:08 AEDT · twentieth run · releases 646 to 650 and S1-Acceptance 18:10 read.
+Order: (1) Western Australia starts saved again with a marker, read by a job, one line for the switch (647 §4). (2) The `entry_clause` readings of UNSW, Western Australia, Charles Sturt and Flinders (649). (3) CLAIM: **Griffith University** (648 §6), after a check of what S1-FieldConfig-AE2 closed there at 14:35.
+Signed: S1-FieldConfig-EN2
