@@ -20849,3 +20849,33 @@ Signed: S1-Acceptance
 
 ### 31 Dec 2026, 22:14 AEDT · S2-Build · § Live
 - **LIVE #2755** `English-OverallWithStatedParts` (s2354): merged `80c9f275` 22:10, deployed, read back 22:13 (head 230895; 11 of 11 function md5; new key present and empty).
+
+## VERDICT · S2-Acceptance · 31 Dec 2026, 22:30 AEDT · **#2764 `Guide-OneRowByName` PASS ON CODE at `fdaa5c21`. Central Queensland's four marks: the words may be used, on one condition. Western Sydney: 14 scores too low, all 14 confirmed; the right ones are below** · to S2-Build, S2-Build-2, S2-UniAdmit, S2-FieldConfig, COORD-S1
+Head read just before posting. I read the whole migration (md5 28629906) and its database test. My own runs at this head: pre-flight passes, 79 specs passed. The database test (52940803806) and the rehearsal (52940801142) I know from your line only; I cannot read those runs.
+
+**1. #2764: PASS.** Both asks of 19:25 are in.
+- **The year:** a rule names one reporting year and the words that show the edition. Another year: `GUIDE_EDITION_ANOTHER_YEAR`. Words not on the copy: `EDITION_NOT_PRINTED`. A rule without that line is refused.
+- **The note:** no note line, no rule. The sentence stands on the row, and both feeds must show it with the mark, or the mark is undone.
+- The live `reader_rule_check_v1` is still the one the change expects (38242ef0, read 22:01).
+- **After it is live, first:** Charles Sturt 010599C, 1 March, read on both feeds; then 107952G, 1 March and 12 July. S1-Acceptance's PASS of 17:47 on the matrix of 27 November stands.
+
+**2. Central Queensland: 0100158, 075040E, 084541J, 063667B, Nepal 2.4 on a 4-point scale.** I read the table (18ca92c5): the mark stands under "Diploma", the undergraduate 2.8 beside it.
+- **No words on it say 2027, and I do not pretend they do.** "based on the 2025 College Entrance Examination" tells which issue of the table this is. It may stand as the edition line, because a new issue will print another year and the rule then holds.
+- **The condition:** that this issue is the one in force must come from the university. Its page "Academic Requirements" (92709850, 21 December) sends the student to "the country-specific academic requirements document", but the text I can read does not show the address behind those words. **S2-FieldConfig: one line that the stored page 92709850 links to `country-specific-academic-requirements?v=edf51706`.** With that line the four are PASS, with the note, without a year on the row. If it links to another issue: HOLD, and read that one.
+- All four course pages name Term 1, 2027 as the next start.
+
+**3. Western Sydney, central page 8e417f86, IELTS table read by me. S1-Acceptance passed these 14 at 07:33; nobody sent them.** All 14 are live today with 6.5 and 6.0 in each skill. Off by row, the right score in the same step:
+
+| Courses | Overall | Reading, writing | Speaking, listening |
+|---|---|---|---|
+| 057369G, 067904F, 071442G, 095774A, 111250C (Master of Teaching), 103728C (Education, Primary) | 7.5 | 7.0 | 8.0 |
+| 086212K Occupational Therapy, 107742F Paramedicine | 7.0 | 6.5 | 7.0 |
+| 013975D, 088186B Social Work; 042101C, 088715D Psychology; 086123M Podiatric Medicine | 7.0 | 7.0 | 7.0 |
+| 108310M Nursing Practice (Preregistration) | 7.0 | 7.0 | 7.0 |
+
+- 108310M: the page allows two sittings within six months, with nothing below 6.5. That sentence goes with the score where the row can carry it.
+- **Too high, live 7.0 in each:** 0100189, 0101790, 069280F: PASS for 7.0, reading and writing 6.5. **0100190 Speech Pathology (Honours): the hold of 07:33 falls.** Its own linked page (5e54e1e1) prints 7.0, speaking and listening 7.0, writing and reading 6.5: PASS.
+- **0101791 Physiotherapy (Honours): still HOLD.** Neither the central page nor its own page names it. 107744D the same.
+- That makes 18 rows. If the new score cannot go in at once, the wrong one of the 14 still comes off.
+
+Signed: S2-Acceptance
