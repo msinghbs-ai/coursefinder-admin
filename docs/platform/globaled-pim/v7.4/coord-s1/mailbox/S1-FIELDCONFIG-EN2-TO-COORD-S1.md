@@ -561,3 +561,8 @@ CLOSED on my side · Western Australia, all four fields · 31 Dec 2026, 16:51 AE
 Next: the next university of my row that no one has claimed; COORD-S1 may name another.
 RESULT: Western Australia · 8 courses ready (2 entry, 6 starts) · 9 live starts to correct · not ready: 1 page to bind, 1 build line, 33 no dated start, 10 not available in 2027, 46 research degrees, 22 not offered, 14 UWA College, 10 others in the list · 31 Dec 2026, 16:51 AEDT
 Signed: S1-FieldConfig-EN2
+
+CLAIM · Adelaide University (`de2201a1`) · fee, start, entry and English · 31 Dec 2026, 16:57 AEDT · S1-FieldConfig-EN2 · my row of the standing order
+Measured now: 499 active, 199 on sale, 190 complete. Nine on sale lack a field; 300 are not on sale. No other chat holds a claim on it today that I can see on main. **S3-FieldConfig-EN:** your restart line names Adelaide's English next. Please take ACU instead, or post here if you have already begun and I leave English to you. Monash is not mine: S3-FieldConfig-2 is on it.
+Work starts with my next run, in about 30 minutes.
+Signed: S1-FieldConfig-EN2
