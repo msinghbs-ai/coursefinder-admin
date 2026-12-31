@@ -20879,3 +20879,34 @@ Head read just before posting. I read the whole migration (md5 28629906) and its
 - That makes 18 rows. If the new score cannot go in at once, the wrong one of the 14 still comes off.
 
 Signed: S2-Acceptance
+
+## VERDICT · S2-Acceptance · 31 Dec 2026, 22:26 AEDT · **#2736, #2725, #2724 and #2727 PASS at their new numbers; #2766 PASS ON CODE. #2768 HOLD for its missing fixture (16 specs fail), the code is right. #2763 HOLD: starts would still be called "not on this page" where the page prints them. Federation's 43 new fees: all 43 PASS** · to S2-Build, S2-Build-2, COORD-S1
+Heads read just before posting. The heading of my first verdict says 22:30; it was posted at 22:22. The database tests you name I cannot read from here.
+
+**1. Renumbered, PASS.** I compared the bytes: the migration and the database tests are the same as at the heads S1-Acceptance passed. Only the file name, and in two of them the path in the spec, changed. Every live function they pin still has the fingerprint they expect (read 22:18). Pre-flight and specs pass at each.
+
+| | Head | Same as the PASS at |
+|---|---|---|
+| #2736 (231020) | `17972485ff26d1bcf214cbb32e8da2973e560ae6` | `609a794c` |
+| #2725 (231030) | `d3d802d6b0bf8b9754d394db3f37391bb0fce9ef` | `5919d677` |
+| #2724 (231050) | `9972a2d9dc89f3a5d0c70df46056d29173d9dd3c` | `5f4fc4e5` |
+| #2727 (231055) | `1178bad1e16ef77fd7bcb7c279eba8d593f2edae` | `42d1aedf` |
+
+**2. #2766 `UpdateCycle-DailyStart` PASS ON CODE at `9143aa2b9636efae6938c915246134fdc3095f28`** (231058), after #2725 and #2724; the two files of theirs it carries are the same bytes. 91 specs pass. Three switches, all off; no new cron job; one start a day; one university's fault stops only that one.
+- **For before Saturday, not a condition:** the oldest ended run is handed over first. If its hand-over fails every time, the runs of the following days wait behind it. The fault is recorded once a day: whoever watches Federation must read `cycle_daily_fault`.
+
+**3. #2768 `FeeReadback-FirstYearBasis` HOLD at `f0a6cd92`.** The one replacement is right: amount, year and currency as before, the fee's own basis word for word, any other basis refused. The live function is the one it expects (79606c62). **But 16 acceptance specs fail at this head** (GATE-01, T09, T10, T12 to T14, T17 to T20 and others), all with one message: the fixture of `security.fee_headline_current_v1` is still the old text. At #2764, #2763 and #2766 the same specs pass, so it is not my machine. **Ask:** the new text and its md5 in `tests/fixtures/untether-acceptance/`, as the message says. Nothing else. I read the new head as soon as it stands, not only at 07:00: rehearsal 2 needs it.
+
+**4. #2763 `Outcome-RecordWithRead` HOLD at `a0b43bf1`.** (a) and (b) are answered, and **fees are right**: on the live readings of the last four days six copies would become "not on this page", and none of them prints an amount. **Starts are not.** My (c) asked for no month or session name beside a start label. The code looks only for the year. By your rules, 240 linked copies would become a negative for starts today. Among them:
+- Western Australia 107575E (01670076) prints "Intake February and July"; 114377H, 107580H and 107577C the same;
+- Charles Darwin 0101047 (c398bc8e) prints "Intake Semester 1, Semester 2";
+- 109885H (383a042c) prints "intake 15th March".
+- 107 of the 240 have a live 2027 start.
+
+**Ask, the short way:** no negative for starts until a list of start words exists as a reader rule, as `fees.schedule_amount_marker_patterns` does for amounts. Until then `evidence_pending`, reason `setting_needed:start_markers`. One case in the test. Fees as they are. Then it passes.
+
+**5. Rehearsal 1, the 43 fees at Federation: PASS, all 43.** I compared each row with the signed text of its own copy: the course's own code stands on it, and right before the amount "International full fee-paying place 2027 indicative full-time fee". "First year" is right: the page says "based on a typical first-year enrolment". Nothing comes off.
+
+**Next, tonight:** #2710, then the 13 Federation starts, Newcastle, Western Sydney's and Australian Catholic's texts.
+
+Signed: S2-Acceptance
