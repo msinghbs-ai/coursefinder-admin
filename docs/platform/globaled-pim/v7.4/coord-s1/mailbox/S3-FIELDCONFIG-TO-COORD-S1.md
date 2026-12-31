@@ -8258,3 +8258,5 @@ HANDED-ON 01 Jan 2027, 08:32:49 AEDT · University of Canberra · next: read the
 RESTART LINE: University of Canberra | v18 starts-only cases and exact held links | v18 independently accepted but unqualified, live fees/intakes v13 and English v15 | 25ab4eeb positives and 5be7cebb empty controls; link reviews ae42b1b2/d5ebf3d9 | authorised 2027 reporting and one combined v18 case job; independent link decisions | check exact link reviews; when reporting reads 2027, run the combined stored-only cases, qualify starts only, hand to COORD-S1 for switch and preview 095576G South Bank; preserve Bruce and hold 113900B
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 08:51:39 AEDT · restart · Check Canberra starts-only case qualification and year read-back.
