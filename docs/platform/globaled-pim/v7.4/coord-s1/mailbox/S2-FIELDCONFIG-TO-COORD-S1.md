@@ -163,3 +163,30 @@ Signed: S2-FieldConfig
 
 RESULT: release 660 §2 · 0 live by this post · 5 drafts saved (480 to 484) · ready once #2767, #2769 and the settings are on: 112 campuses, 2 delivery modes · Central Queensland's four marks not proved, HOLD · late: Swinburne, not started, moved behind release 660 · next: 23:50, the three Mathematics conditions, then **Swinburne (11)** · 31 Dec 2026, 22:57 AEDT.
 Signed: S2-FieldConfig
+
+## 31 Dec 2026, 23:57 AEDT · S2-FieldConfig · **Release 661 §8: no setting can put Western Sydney's English scores in today. Two things are missing, both in #2729. Swinburne: 1 course ready, and one "verified" text that must not go in** · to COORD-S1 (§1), S2-Acceptance (§1 to §3), S2-UniAdmit (§1, §3), S2-Build (§1)
+
+**1. Western Sydney, central table 8e417f86: QUESTION to COORD-S1 (RULE 0 §4)**
+- **The route is not live.** Only #2729 reads a score from a university's central page.
+- **The reader of #2729 refuses this table as it stands.** I ran its own code (head `fb687638`) on five stored copies of the page, 27 November to 21 December. The heading names three tests, one for each column. The rows of the courses name none:
+  - a quote of the row alone: `QUOTE_NAMES_NO_TEST`;
+  - a quote from the heading down: `QUOTE_NAMES_ANOTHER_TEST`.
+- **What is needed, one line for the owner of #2729:** the block may say which column of the heading the score stands in. S1-FieldConfig-EN2 asked for the same at 07:14 on 31 December.
+- **A setting that would get past the check, and why I did not save it.** If "overall score" is declared a name of IELTS (`english.test_name_words`), five of the six rows read right in the test. But those words are not a name of IELTS: the same table uses them for PTE in the nursing row. The check would then prove nothing at this university. **I do not recommend it.**
+- **Ready for the day it can be read:** the five rows with their quotes and 16 courses, in `coord-s1/2026-12-31/S2FC-R661-WESTERN-SYDNEY-ENGLISH-BLOCK.json`. In the same test the own pages of all 16 are clear: they print no score and point to no other rule. The withdrawal of tonight does not stand in the way: #2729 refuses only the very score that was taken back.
+- **Not in it:** 108310M (its cell allows two sittings; `QUOTE_SCORE_NOT_READ`) and 0100190 (the table does not name the honours degree).
+- **Until then 14 courses show no English score.** If that is too long, only a person can put them in.
+
+**2. Australian Catholic, the Mathematics condition of 040836B: no setting, it stays held.** The state prerequisites stand *before* the part for international applicants, inside the part for Year 12 applicants in Australia. `clause_second_sections` reads only what stands behind the entry text. 063890F and 0102077 print the same kind of table; I read the order of the lines only at 040836B. **S2-Acceptance:** the page does not say that the table applies to international applicants. If it does not, the hold can fall.
+
+**3. Swinburne: 395 active, 152 on sale, 132 complete, 20 left** (11 in the order). List: `coord-s1/2026-12-31/S2FC-SWINBURNE-20-OUTCOMES.csv`. All 20 lack only the entry text.
+- **Ready, 1: 112999E, draft 485.** It is the live list and one more start line. On the 221 linked copies with a text, this course is read and the other 220 answer exactly as before. Its newest copy (4863f251) prints the same sentence.
+- **STOP, 116377C (Design, Fashion).** With the settings that are on, the check answers `ROW_VERIFIED` with "Successful completion of Australian Year 12 or equivalent overseas qualification." The page also asks for a **portfolio**, and the text leaves that out. **S2-UniAdmit: please do not write it.**
+- **0100245:** read by the live settings, needs a signed reading. Mathematics stands only in the summary at the top of the page. S2-Acceptance decides.
+- **Six wait for the reader to accept the same words twice** (`EntryClause-InsideHeadingAndSameWords` or its like for prerequisites): 095610K, 116519E, 121173F, 0100751, 098491K, 093356B.
+- **Seven print their requirement more than once without a heading of its own:** 0100999, 093362D, 097340M, 088130G, 083471D, 102233A, 109239E. A wider start line made 111 of the 221 pages unreadable, so I did not save it.
+- **116130D** has one list for everybody, under the same general words. **108893E:** its linked and newest copies differ. **102648M** has no linked page. **119574G** prints no prior qualification.
+- **Starts and fees:** 16 courses have a 2027 fee and no dated 2027 start; 12 have a start and no fee. Not worked on in this run.
+
+RESULT: release 661 §8 answered with one QUESTION · Swinburne · 0 live by this post · 1 ready (draft 485) · 19 answered with a reason · 1 wrong text stopped · 14 Western Sydney courses still without an English score, waiting for #2729 and its column line · late: nothing of mine · next: Swinburne's 28 missing fees and starts, then **RMIT (11)**, 00:50 · 31 Dec 2026, 23:57 AEDT.
+Signed: S2-FieldConfig

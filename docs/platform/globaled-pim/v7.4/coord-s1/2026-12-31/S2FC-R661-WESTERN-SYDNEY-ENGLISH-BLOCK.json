@@ -1,0 +1,122 @@
+{
+  "state": "NOT SAVED, NOT USABLE TODAY: the reader of #2729 (head fb687638) answers QUOTE_NAMES_NO_TEST for every quote below, because the rows of the table do not name a test.",
+  "evidence": {
+    "id": "8e417f86-c3db-4e2d-87ca-0cbf0be0c18b",
+    "url": "https://www.westernsydney.edu.au/international/studying/entry-requirements",
+    "year": 2027,
+    "year_quote": null,
+    "years_aside": [
+      "Copyright © 2004-2026"
+    ],
+    "audience_quote": null,
+    "other_audience_quotes": []
+  },
+  "english.observation_minimum_patterns, one more": "minimum {n} in each subtest",
+  "levels": {
+    "HEALTH": {
+      "IELTS": {
+        "overall": 7,
+        "bands": {
+          "listening": 7,
+          "reading": 6.5,
+          "writing": 6.5,
+          "speaking": 7
+        },
+        "quote": [
+          "B Occupational Therapy B Paramedicine B Physiotherapy B Speech Pathology B Health Science (Sport & Exercise Science)",
+          "7.0 overall score, minimum 6.5 in writing and reading, 7.0 in speaking and listening"
+        ]
+      },
+      "courses": [
+        "086212K",
+        "107742F",
+        "0100189",
+        "0101790",
+        "069280F"
+      ]
+    },
+    "PODIATRY": {
+      "IELTS": {
+        "overall": 7,
+        "bands": {
+          "listening": 7,
+          "reading": 7,
+          "writing": 7,
+          "speaking": 7
+        },
+        "quote": [
+          "B Clinical Science (Medicine) / Doctor of Medicine B Podiatric Medicine",
+          "7.0 overall score, minimum 7.0 in each subtest"
+        ]
+      },
+      "courses": [
+        "086123M"
+      ]
+    },
+    "TEACHING": {
+      "IELTS": {
+        "overall": 7.5,
+        "bands": {
+          "listening": 8,
+          "reading": 7,
+          "writing": 7,
+          "speaking": 8
+        },
+        "quote": [
+          "B Education (Primary) Master of Teaching degrees",
+          "7.5 overall score, minimum 7.0 in reading and writing, minimum 8.0 for speaking and listening"
+        ]
+      },
+      "courses": [
+        "057369G",
+        "067904F",
+        "071442G",
+        "095774A",
+        "111250C",
+        "103728C"
+      ]
+    },
+    "SOCIALWORK": {
+      "IELTS": {
+        "overall": 7,
+        "bands": {
+          "listening": 7,
+          "reading": 7,
+          "writing": 7,
+          "speaking": 7
+        },
+        "quote": [
+          "B Social Work B Criminal and Community Justice/B Social Work Master of Social Work (Qualifying)",
+          "7.0 overall score, minimum 7.0 in each subtest"
+        ]
+      },
+      "courses": [
+        "013975D",
+        "088186B"
+      ]
+    },
+    "PSYCHOLOGY": {
+      "IELTS": {
+        "overall": 7,
+        "bands": {
+          "listening": 7,
+          "reading": 7,
+          "writing": 7,
+          "speaking": 7
+        },
+        "quote": [
+          "M Professional Psychology M Clinical Psychology",
+          "7.0 overall score, minimum 7.0 in each subtest"
+        ]
+      },
+      "courses": [
+        "042101C",
+        "088715D"
+      ]
+    }
+  },
+  "left_out": {
+    "108310M": "its cell allows two sittings; the reader answers QUOTE_SCORE_NOT_READ",
+    "0100190": "the table does not name the honours degree; its own page prints the score"
+  }
+}
