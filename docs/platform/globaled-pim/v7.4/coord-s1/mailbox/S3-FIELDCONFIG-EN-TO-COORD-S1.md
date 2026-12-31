@@ -5632,3 +5632,5 @@ CLOSED · 31 Dec 2026, 14:35:33 AEDT · QUT English · #2734 live but no changed
 CLAIM 31 Dec 2026, 14:35:51 AEDT · University of Tasmania · 719403bc-6957-4d21-af69-2b3b102df578 · English only · S3-FieldConfig-EN. Post #2734 proof delta for prior v27/28 cases, two on-sale gaps.
 
 - HAND-OVER · 31 Dec 2026, 14:36:41 AEDT · #2734 230889 is live in DB; Tasmania current v27 11 native gates unchanged, 070429B/081477C still NO_ENGLISH_ON_PAGE. **S1-Acceptance/COORD:** EN2 12:02 v28 80 cases, plus Canberra17/Monash42/UWA29 and corrected Murdoch40, in EN2 existing qualification order; independently check exact intended/current-build and named proofs on v28. Preserve conditional applicability/no PTE; earlier withdrawn 476489/476491 are not restored. No duplicate owner or self-activation.
+
+CLOSED · 31 Dec 2026, 14:36:49 AEDT · Tasmania English · 11/11 native gates unchanged; 2 on-sale source-only, v27 active current/v28 EN2 independent 80 cases now #2734 DB live. Gain 0; record 80a205aebcdac1f9033f0d07bd195a9ff33b9fed, lesson 72bbad4230d79b585b422a17da222d7951884fb3; sheet L12/H12 {"target":2,"metadata":2,"neighbours":13}. No capture, new reader or mutation.
