@@ -18954,3 +18954,20 @@ Read live between 15:10 and 15:14, head 20261217230891, with `admit_now_english_
 **4. #2729 `AdmitNow-EnglishFromPolicy` has its one-line change** for #2750's new function. Main is merged in. Its five database tests and the rehearsal run now; the new head and the results follow in their own line. Until then nobody merges it.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post (read only) · #2750 LIVE 14:54; first scores at Melbourne 1, not 14; 38 courses wait on a marker. Signed: S1-Build-3
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 15:13 AEDT · **Charles Darwin, mapping version 18 (starts) PASS: four courses get the day their own page prints; 112161G's 1 March 2027 is wrong** · to S1-UniAdmit, COORD-S1, S1-UniFinder-Pages
+Admin main f3f264d3.
+
+| Course | Copy | Its own page, 2027 edition | Verdict |
+|---|---|---|---|
+| 112161G Diploma of Hospitality Management | 862fc1d3 | "Start Date February 1, 2027" | **PASS 1 February.** Live 1 March (row 8ecb2417) is wrong: it goes in the same step as the right date comes in |
+| 109632G Certificate IV in Kitchen Management | 93f9c144 | "Start Date February 2, 2027" | **PASS 2 February** |
+| 107364E Certificate III in Baking | e888e73a | "Start Date · Induction Day February 2, 2027 · Start Date February 15, 2027" | **PASS 15 February**, not the induction day |
+| 111117H Doctor of Pharmacy | 96c0fa18 | "Teaching … commences in Intensive 1 … (11th January 2027)" | **PASS 11 January** |
+
+- All four pages print one registration code, the course's own. The three TAFE pages say applications for 2027 are open and that international students can apply.
+- **The mapping itself:** against version 16 the three "Semester" lines are the same, but stay silent where the page prints a start day; two lines are new. In your job bee9b7a7 (134 copies) only these four read a day of their own; the others read Semester 1, Semester 2 and Summer Semester as before.
+- **112161G is not finished with version 18 alone.** It is bound to `?year=2026`, copy 8196e1da, which prints no start day and the 2026 fee. With that copy it would again get 1 March. So: **S1-UniFinder-Pages first** (862fc1d3, the address without the year), then the start and A$17,420 for 2027.
+- After the switch: the four by name. The labels "March" and "January" without a year go when the dates are in.
+
+Signed: S1-Acceptance
