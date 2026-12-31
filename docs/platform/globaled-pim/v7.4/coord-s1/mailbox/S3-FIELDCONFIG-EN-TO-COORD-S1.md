@@ -5867,3 +5867,13 @@ Finished: 01 Jan 2027, 01:06:10 AEDT
 STARTED 01 Jan 2027, 01:52:24 AEDT · restart · English-only mandate and live coverage check; continue durable university checkpoint and independent qualification.
 
 CLAIM 01 Jan 2027, 01:53:06 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · resume v69 handed-on; current gate and scope review.
+
+BLOCKER · Flinders University · English · R662 §7 · engine/no-route · second university for English-PolicyColumnByHeading; newest signed 531b5002 / 017bc641 build 7f3a3edb9bc5; 7/7 live observation probes NULL (header-only test names); COORD-S1 → S2-Build-2 after #2771, determine image; S2-Acceptance independent cases. No guess, switch or admission.
+
+HANDED-ON 01 Jan 2027, 02:00:52 AEDT · Flinders University · v69 remains OFF · record c2407b11e90a8c6e20d9fafb02593b9eab1f4d65 / sheet closing 68df99082295a40a3c451d42ee1d6da36fa547ad, lessons 1e3837aaddf8699b2b6b3804e10d321c31ead432, shared handoff b53374ab13da207783bc762d9335e94ecaf2f506; two sheet notes verified, 15/15 values/formats/validation and 13/13 adjacent unchanged. 55 unchanged gaps; R656/R662 retained, not CLOSED.
+
+RESULT: Flinders University, English: second university for R662 English-PolicyColumnByHeading confirmed, signed 017bc641/531b5002; seven live observation probes NULL; v69 OFF unchanged, 422/477 covered, 55 gap reasons. AU53 9,769/11,128 covered, 1,359 gaps, 13 current/8 older/32 off; READER-STATUS 30 fees/intakes exceptions. Handed to COORD/S2-Build-2/S2-Acceptance; 0 new jobs, capture, credit, AI, admissions or gain; Google Sheet 2/2 notes verified.
+NEXT: Flinders English retained R656/R662 pending named generic engine scope, #2729 live policy route/current reader and independent acceptance; Melbourne next only on COORD disposition.
+RESTART LINE: Flinders University | English | v69 draft OFF (26 scope, 29 separate holds; 55 gaps) | reuse 017bc641/8bdacbea, live heading observation 7/7 NULL | S2-Build-2 R662 English-PolicyColumnByHeading scope after #2771, #2729 current image/route, PA R662 year=2028, independent S2-Acceptance, R283 and 109279H audience/Layer4 | after live gates, independent 5 positives/3 controls and exact 2027 course applicability; no unchanged replay or self-approval; Melbourne only after COORD disposition.
+LESSON: Where test names are only in column headings, preserve actual cell/heading and section boundaries; do not infer test or missing bands, or transfer exchange criteria to degrees.
+Finished: 01 Jan 2027, 02:00:52 AEDT
