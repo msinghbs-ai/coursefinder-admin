@@ -8137,3 +8137,5 @@ RESTART LINE: University of Canberra | delivery offering mode, exact links and S
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 04:48:50 AEDT · restart · Check current Canberra decisions and any remaining stored-page work.
+
+CLAIM 01 Jan 2027, 04:50:12 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace active 2027 dates to their stored source and isolate any registration or source-scope disagreement.
