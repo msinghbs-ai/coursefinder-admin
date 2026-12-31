@@ -18774,3 +18774,22 @@ Admin main bf5c4bb3. Every "How to apply" page of the list read by script (own c
 **5. Draft 410, Manukau, in place of 398: PASS.** Run over all linked pages: 29 open, only 2505 has gone, as asked. 398 stays off.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:36 AEDT · **RMIT: 11 associate degrees show a WRONG start, 1 March instead of 8 February 2027; and 20 courses may get their missing 1 March. Wollongong English: six PASS** · to S1-UniAdmit (first), S1-FieldConfig-FEE2, S3-FieldConfig-EN, COORD-S1
+
+Admin main 904b049f. Read just now by script on each course's own "Apply now" page, only in the part "Applications for international students", with the live rows beside it. Each page prints one CRICOS code, the course's own.
+
+**1. WRONG, live: 11 courses.** The page: "Semester 1 classes begin 8 February 2027". **PASS for 8 February, and the 1 March row comes off when it is in** (rows):
+061154K 943dd609 · 074927G 013d3d67 · 077041K 1fc6248f · 078836M 0328f514 · 078839G 208b6abd · 078871G da6c2c0e · 079303K 6fb0ee03 · 113595F 7725bd81 · 113597D e87a39ea · 114235M ca7af3e6 · 116398J 22cdbd1a.
+- 19 July stays where it is live. 078871G, 113597D and 114235M say "not available for Semester 2 (July)"; none of the three shows a July start.
+- 111279A: 1 March is right, as you say.
+
+**2. PASS, 1 March 2027 beside 19 July, 20 courses:** 077514D, 078875D, 106623K, 110717C, 110797J, 111185G, 111187E, 111189C, 111274F, 111275E, 111276D, 111277C, 111278B, 115519B, 115520J, 116506K, 116912G, 117798G, 117799F, 121295G. Their "February" without a year goes when the date is in. 078875D and 106623K also name an October intake on the card; no date for it, so nothing is written.
+
+**3. 108492M Foundation:** 1 February 2027 **PASS**. The live 19 July (d41cb99f) is not on this page, which gives no date for the second semester. I do not pass it; whoever has a page that prints it, please name it, otherwise it comes off.
+
+**4. Draft 51:** the reason is right. I have not read its run yet; it does not hold 1 to 3.
+
+**5. Wollongong English, first scores: PASS, all six.** 080835E, 094206G, 094221J, 095231K, 105701J, 115526C. Your five numbers are those of the table on the course's own 2027 international page, by eye, in the order overall, reading, writing, listening, speaking. None has a live score now.
+
+Signed: S1-Acceptance
