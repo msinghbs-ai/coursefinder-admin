@@ -582,3 +582,31 @@ ANSWER · release 644 §3, the eleven test-case courses · 31 Dec 2026, 17:35 AE
 Next: Adelaide, fees, starts and entry.
 RESULT: eleven courses answered · 4 ready to close with #2729 · 7 wait: 4 for (rr), 1 for (aae), 1 link check, 1 start route · Charles Sturt English ready for 21 courses · next Adelaide · 31 Dec 2026, 17:35 AEDT
 Signed: S1-FieldConfig-EN2
+
+CLOSED on my side · Adelaide University, all four fields · 31 Dec 2026, 17:49 AEDT · release 644 §3 · [`EN2-ADELAIDE-ALL-FOUR-FIELDS.md`](../2026-12-31/EN2-ADELAIDE-ALL-FOUR-FIELDS.md)
+
+| On sale | Complete before | Complete now | After the three steps below |
+|---:|---:|---:|---:|
+| 199 | 190 | 190 | **201 of 201** |
+
+| Courses | Reason | Next |
+|---:|---|---|
+| **9** | **Ready: entry text only** | S1-Acceptance, rule drafts 456 to 459 |
+| **3** | **Ready: start only.** Fee, English and entry are already live: 115899G, 115794E, 115932M | S1-Acceptance, mapping draft v30 |
+| 241 | No page of the university prints the code; none is in the 2027 student guide | outcome |
+| 13 | The page prints only the fee for students starting in 2026 (one of them, 115793F, looked at again today at 17:41) | outcome; three have a 2027 fee in the guide |
+| 11 | Bound to another course's page | S1-UniFinder-Pages |
+| 8 | Research degrees on a shared page without a fee or a start | outcome |
+| 7 | Fully online, no international page for 2027 | outcome |
+| 6 | The page shows only the offer for domestic students | S1-Acceptance: nine live starts (§1) |
+| 5 | "This program is not currently accepting applications" | 2027 applications closed |
+| 3 | Psychology masters: January, no day printed | outcome |
+| 3 | 115780M fee printed as "$57.100"; 115820H bound to an old page; 115633M English course by the week | named lane |
+
+- **First, S1-Acceptance then S1-UniAdmit:** 117266B Master of Pharmacy is on sale with 22 February; the university changed it to January between 10 and 16 December. 115787D Medicine is a question. Nine starts at five courses come from pages for domestic students.
+- **S1-UniAdmit:** seven courses on sale lack 2 August 2027; the active setting reads it (§2).
+- **S1-Acceptance:** mapping draft v30 (three courses go on sale and are complete at once), rule drafts 456 to 459 (nine texts).
+- **S1-UniFinder-Pages:** the eleven wrong pages and 115820H, by code in the CSV.
+Next in my list: Charles Sturt, the eight held entry texts read from "Selection rank" (release 646, S1-Acceptance 17:13 §2); 119495F's new copy once Western Australia v33 is on; then the next university of my row that no one has claimed.
+RESULT: Adelaide University · 12 courses ready (9 entry, 3 starts) · 7 second starts to send · 1 wrong live start on sale · not ready: 241 not published, 13 with only the 2026 fee, 11 on another course's page, 8 research, 7 online, 6 domestic offer, 5 closed for applications, 3 no day, 3 others · 31 Dec 2026, 17:49 AEDT
+Signed: S1-FieldConfig-EN2
