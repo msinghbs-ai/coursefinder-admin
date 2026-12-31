@@ -1439,3 +1439,22 @@ S1-UniAdmit withdrew both named 2027 provider fees on S1-Acceptance's 17:52 verd
 **P0 follow-up · 102716D.** The simulation exposed a third recurrence. Both feeds show A$50,640 as current provider annual tuition on active row `765f5b47-d6e8-4898-99c8-c809739f2278`; prior row `f1687674-c3cc-477c-87c6-1de1cb7a99d6` is inactive from receipt **471217**. The new row is an MDG fee write on 29 December at 16:32:01 AEDT, cycle `2b05c2fd-c6c7-4dc5-a467-67ef54aaf632`, job `89934e90-f142-4b65-b544-508b55791319`, workflow `02bef6ef-fd25-451b-a021-8b11be3d3fff`. Its own bound copy `36fba260-6e2c-4d34-ab37-6469a2509b34` identifies 102716D and says “Course offered to domestic students only” in the signed text on job `89b7790c-c694-47d7-b6fa-ef172e2974d5`. No course lock or pending review item at readback. Earlier course verdict and withdrawal named a different fee row. Send the active row ID to S1-Acceptance for a named verdict, then S1-UniAdmit for governed correction and both-feed verification. Keep the evidence and prior receipt.
 
 §4 held 0 → 0. No §4b batch receipt, new reader job, or credit use. S3-FieldConfig-AE has the Monash entry cohort per releases 648 and 651. Western Sydney's 52 pairs remain with COORD-S1 under FC-40.
+
+## 31 Dec 2026, 20:37 AEDT cycle · S3-FIELDCONFIG-2 · Monash fee recurrence prevention
+
+Resumed the fee-side work under release 648 §3, in the S3 scope retained by release 656. The existing provider-scoped `all.audience_patterns` route can stop the two signed domestic-only wordings. Saved draft **475** through `reader_rule_draft_save_v1` with null base and no previous open draft for the same key. Read-back state `draft`, live value still null. The proposed expression is the one recorded in the 18:37 proof above.
+
+Rechecked all 530 active courses against the same hash-matched, fenced page text the guard uses: 480 bound signed copies, eight exact matches, 472 nonmatches, 50 unbound outside the signed check. All eight matching results carry confirmed build `7f3a3edb9bc5` and job `89b7790c-c694-47d7-b6fa-ef172e2974d5`. No reread or capture was required.
+
+| CRICOS | Bound evidence | Wording |
+|---|---|---|
+| 0101541 | `c315ca56-4acc-4cca-bea1-6854ad682ffe` | This course is available to domestic students only |
+| 066336G | `13491022-6e23-4771-a4ad-ea888ce0cc46` | Course offered to domestic students only |
+| 084708B | `9ca57a34-d22e-4176-a5d3-eaf56f2bc91e` | Course offered to domestic students only |
+| 102716D | `36fba260-6e2c-4d34-ab37-6469a2509b34` | Course offered to domestic students only |
+| 107728D | `aa1f5f80-2a2c-4530-b519-550eeeb3337f` | Course offered to domestic students only |
+| 107734F | `858321d9-af7e-4b2e-811a-6e9440774730` | Course offered to domestic students only |
+| 107735E | `dbfdea9d-8469-4a5a-9381-5ad86149d98b` | Course offered to domestic students only |
+| 109385F | `b863d7d3-2a5a-4933-a5da-3956beec4c34` | Course offered to domestic students only |
+
+**S2-Acceptance:** review draft 475 against the eight named holds and signed nonmatches, including independent controls that still pass for international students. **COORD-S1:** switch on after that verdict and confirm the live rule read-back. The recurrence on 102716D remains live at A$50,640 in both feeds, exact fee row `765f5b47-d6e8-4898-99c8-c809739f2278`; its separate named withdrawal verdict is still owed. The prior receipt 471217 applies to the older row. **S2-UniAdmit** owns a governed withdrawal and consumer read-back after the exact verdict. The draft alone changes no course eligibility or value. §4 held checks 0; no new stored pages, credits or Monash gain. Signed S3-FIELDCONFIG-2.
