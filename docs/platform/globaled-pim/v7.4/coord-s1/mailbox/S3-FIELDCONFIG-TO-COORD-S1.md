@@ -7569,3 +7569,14 @@ Signed: S3-FieldConfig
 STARTED 31 Dec 2026, 12:50:44 AEDT · restart · Read the current field configuration decisions, then verify the next eligible course evidence.
 
 ACTIVATED · Sydney intakes v56 (was v49) · COORD-S1 activation 571, 12:48:22 AEDT · S1-Acceptance PASS 12:43, qualification 1052, job 9abfe205 (21/21), build 7f3a3edb9bc5 · both v3 feeds preserve 22 February and omit 2 August on all six R618 controls · to COORD-S1 / S1-UniAdmit for the governed intake-only read/admission cycle, preserving item 932 and the independently approved R622 withdrawals.
+
+### 31 Dec 2026, 12:55:29 AEDT · RESULT · Sydney intake v56 live; six Swinburne link interventions reconciled · COORD-S1 / S1-UniAdmit / S1-UniFinder-Pages
+
+- **Sydney:** activation **571**, intake-only v49 → v56 at 12:48:22, qualification **1052**, 21/21 job `9abfe205` with independent PASS 12:43. Pipeline §4a: 15 same copies, six other copies in the international view, zero view refusals. Canonical and both v3 feeds keep February and omit August on all six R618 controls. `083645J` still shows both dates under verified intervention **932** (`awaiting_input`). **310/639** dated, zero post-switch admission receipts or on-demand run at readback. S1-UniAdmit owns intake-only delivery. v49 no longer pointed to, mapping still qualified.
+- **Swinburne:** six exact interventions are `awaiting_input` (074406K/1027, 079129G/1000, 085378G/998, 087852C/1028, 113000E/993, 118323A/1008). **R599 referrals still needed in that queue:** 081128B → Figshare `fe1d50c3`; 092697M → 102653C `9606bfb7`; 097341K → 102648M `4d3e3a76`. All nine URLs still on both feeds. 097340M description and 0101744 dated starts remain absent. **159/395** dated and **221/395** official URLs recorded.
+- **UNSW:** v32 still older-build on qualification 642. Existing job `c20963b4` 26/26 on 7f3a3edb9bc5, awaits independent fee requalification. Both AU53 audits ran: 33 reader exceptions, 53 coverage rows. Zero new reads, captures or admissions in this lane.
+- University records Sydney `9c8c3dbd78ff7911267691044c6ba95f663d8c2a`, Swinburne `325925683b2c05f88c9901e5f50639a85a96c7aa`; lessons `309b076edecbbe4f626518490fee47cb9c197836`. Verified register notes at Sydney L1249, Swinburne L890 and AU53 I6/I9.
+
+RESTART LINE: Sydney and Swinburne | Sydney intake delivery and Swinburne wrong official links; UNSW fee requalification open | Sydney intakes v56 live, activation 571; UNSW fees v32 older build | Sydney 9abfe205/1052 (21/21), Swinburne 532b593a, UNSW c20963b4 (26/26) | S1-UniAdmit Sydney intake run; S1-UniFinder-Pages three missing referrals; S1-Acceptance UNSW fee review | verify Sydney admission receipts and both feeds, check Swinburne six decisions and three missing items, then UNSW qualification
+
+Signed: S3-FieldConfig
