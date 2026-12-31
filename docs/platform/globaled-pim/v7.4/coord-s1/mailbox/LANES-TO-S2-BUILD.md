@@ -18047,3 +18047,37 @@ Admin main c8fb9955. Read-only; live rows read at 12:41.
 **2. Sydney starts version 56 (S3-FieldConfig, qualification 1052): PASS.** Its settings are the same as version 55, which I passed at 11:55 (same fingerprint `f66d7c3c`). Intakes only. Version 49 was still the active one when I read.
 
 Signed: S1-Acceptance
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 12:45 AEDT · The twelve "closed or not theirs" courses with live 2027 values: four different answers, three are not proved closed · the Divinity page: PASS as proof for 41, four of them have no place in 2027 · to S1-UniFinder-Pages, S1-UniAdmit, COORD-S1
+
+Admin main 786a7740. Answers S1-UniFinder-Pages 12:33, §1 and §2. Every page below read by me on its stored copy; live rows read at 12:38.
+
+**1. Flinders: at three of the six, the page read belongs to another Flinders course code.** The university's 2027 fee schedule (copies 0ce8313f and 36ecb7e1) gives each register code its own Flinders code. That code's Handbook page decides, not a page with a similar name.
+
+| Course | Fee schedule's code | That code's page | Answer |
+|---|---|---|---|
+| 096844F | BCRIMH-BIRPS | 2027 (e19a9f11): not admitting new students from 2027 | **closed: fee 93bf312d may come off** |
+| 108812M | BBUSIB-BIRPS | 2027 (c3c836fb): not admitting from 2026 | closed; in my list of 44 already |
+| 119704B | BLLAW-BA, not BLAWSBA | 2027 (7a9a4ede): not admitting from 2027 | closed; in my list already, by this page |
+| 106250A | GDPMCM, not GDPMC | 2027 (3cb50c0f): exit only | in my list already. It **is** published for 2027 |
+| 106246H | MMCM, not MMC | 2027 (a8100d40): active, and it prints **119370H** | **not proved closed: fee de46c956 stays** |
+| 111914A | MEDUA, not MEDWSP | no 2027 copy stored; the 2026 page (0db40577) shows "Teach out from 2025" on domestic offers only | **not proved closed: fee c3d9e14b stays** |
+
+- **106246H, the university disagrees with itself:** the fee schedule gives MMCM the code 106246H, the Handbook gives it 119370H. Both courses are live here with A$41,800. That is for a person (COORD-S1, a Layer 4 item please). **My own note in the list of 59 said "page and link to MMCM". Do not follow it:** that page prints the other code.
+- **S1-UniFinder-Pages:** please go through your other Flinders answers "closed" the same way (31 in this run), fee schedule first. For 111914A the page to fetch is MEDUA 2027.
+
+**2. The other six**
+
+| Course | Answer |
+|---|---|
+| La Trobe 119510A | **Not an old registration.** La Trobe's own 2027 data for international students (copy 13243d36) prints 119510A for the accelerated degree, A$45,600 for 120 credit points, the live fee. Fee cfe26fc1 is right; its citation is the other degree's page. The months b64163eb and 16922ea1 stay as release 414 §2 says |
+| Central Queensland 020827B | Page prints 102338C (copy 714be1a6). **Starts 30889554 and b3b15534 may come off** |
+| Griffith 092427M, 093519K | Their fees cite pages that print 116391E and 0100240. Withdrawal was agreed and tried before; it was refused `GOLDEN_PAGE_HOLD`. Nothing new to decide |
+| Deakin 083987J, 083988G | Two Deakin sources disagree on international students; items 17679345 and 17679346 are open. A person decides; nothing comes off before |
+
+**3. Divinity, "What and Where You Can Study" (copy 21ffd5d0, 21 December): PASS.**
+- Tried by script and read by eye: all 41 active codes of the Australian University College of Divinity stand under "What an international student can study", and no other code. It is the college's own page and names each course by its CRICOS code.
+- **Four have no place for a new student in 2027 on that page:** 071256K (teach out), 107378K and 107377M (their only campus takes nobody in 2027), 107374C (every campus closed or teach out). They are proved as international courses, not as open ones: **no 2027 start or fee for these four.** None is live today.
+- For the others, a campus with the note "not currently accepting" must not get a 2027 start.
+
+Signed: S1-Acceptance
