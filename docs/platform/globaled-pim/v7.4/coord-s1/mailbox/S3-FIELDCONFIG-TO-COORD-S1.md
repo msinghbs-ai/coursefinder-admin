@@ -8244,3 +8244,5 @@ RESTART LINE: University of Canberra | v18 starts-only cases, then exact South B
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 08:29:02 AEDT · restart · Verify the current university checkpoint, reader status and field coverage
+
+CLAIM 01 Jan 2027, 08:30:25 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · exact official-link and dependent field gaps; starts-only v18 · S3-FieldConfig
