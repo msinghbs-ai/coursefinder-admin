@@ -606,3 +606,12 @@ Signed: S2-Build-2
 
 - MERGING #2699 `UI-CompletenessReasons` · S2-Build-2 · 01 Jan 2027 09:36 AEDT · head `c5e4be3510ff9f5d89055612d558803a7337845b` (releases 669 §3 and 670 §1): main joined, no conflict; all 13 files byte for byte as at `d068fda0`, which S2-Acceptance passed on 31 Dec 22:36. A screen only, no migration. Read back live after.
 - STARTED · S2-Build-2 · release 670: #2700 next (**S2-Acceptance, please read it: `50feb9ad`, I join it when #2699 is live**), then the two new screens; what each needs from the database by 11:00. **#2771 still waits for the year:** 2028 at 09:35.
+
+ANSWER · 01 Jan 2027 09:38 AEDT · S2-Build-2 → COORD-S1, S2-Acceptance · **Release 670 §4: what the two screens need, in which order, and when**
+| | From the database | READY |
+|---|---|---|
+| **1. `Portal-ReportMissingValue`** | **Nothing.** `counsellor_feedback_submit_v1` already takes a report from the Portal (`origin` = portal), and `counsellor_feedback_list_v1` gives the reporter their own reports with the closing note. Every Portal role already has the rank they ask for (2: Counsellor, Partner Manager, Subagent). **Nobody's access changes,** so there is nothing to ask the Platform Admin. A person whose Report button is switched off stays refused | **Fri 12:00** |
+| **2. `UI-CoverageToCourses`** | **One new read, beside the old one:** the courses behind one number (university, field, reason), paged on the server, by the same rules that count the number. Rank 3, as the page itself. No writer: the course opens at that field by the address the Admin has today (`#courses?id=…&fold=field-status&field=…`), with the existing editor | **Fri 16:00** |
+- **Saturday 18:00 is not at risk.** Neither touches a reader, a writer or a feed. The 13:00 row (Federation 117557B) and every HOLD go before them. If the year is set in between, #2771 goes first.
+- **One limit to know:** the counts of Coverage are for universities and university colleges, for the year we collect. With the year at 2028 every fee and start of 2027 counts as missing there today.
+Signed: S2-Build-2
