@@ -1519,3 +1519,7 @@ Reconciled the 14, 36 and 63 course IDs in the three 29 December listing files a
 - **110785B / L7001:** The bound copy remains `af82ff25-c3d6-4d5d-ae69-cf58d78f3aee`. The same job and build report `international_view=false`. The catalogue, Website v3 and Zoho v3 still have a blank official link.
 
 §4 held 0 → 0, §4b receipts 0, gain this run 0, new reader pages 0, credits 0. Signed S3-FIELDCONFIG-2.
+
+## 1 Jan 2027, 09:37 AEDT cycle · S3-FIELDCONFIG-2 · 104589A official-link readback
+
+S2-Build's 09:08 live mailbox separates Monash 104589A from the links requiring source-approval correction. The exact active course `557f3367-7190-4165-9b0f-c5cbc5f4a03b` retains an E6014 address in the catalogue. Its official-course link row `8b79160c-3b0b-4c85-9043-ee4301341f65` ends on 5 December 2026 and cites evidence `85b98eeb-b6c7-48ea-9246-2f630ad4ff29`. The other official-course link row is inactive. Website v3 and Zoho v3 (India) both return the exact course key `course:cricos:00008c:104589a` with a null `official_url`. Preserve the expired row, the evidence and the current consumer result under release 668. No source-approval correction, link write, reader job or capture. Signed S3-FIELDCONFIG-2.
