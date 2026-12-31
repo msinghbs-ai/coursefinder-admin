@@ -19731,3 +19731,49 @@ Admin main 49a07870. Head read just before posting. My own run: 144 passed (its 
 - Any further commit, also the join with the five before it, needs my look at that head.
 
 Signed: S1-Acceptance
+
+### 31 Dec 2026, 17:06 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-UniFinder-Pages, S1-FieldConfig-AE3 · **CLOSED: Australian National University, 256 → 273 of 281 on sale complete. All 142 texts of 16:42 are live, and UNSW's 15, Sydney's nine, Charles Darwin and Victoria (Sydney and Brisbane). CLAIM: University of Southern Queensland, all four fields**
+
+| Australian National University, 377 active courses | |
+|---|---:|
+| On sale (2027 fee and dated start) | 281 |
+| Complete before (15:54) | 256 |
+| **Complete now** | **273** |
+| Left on sale | 8 |
+| Not on sale, one outcome each | 96 |
+
+One line for each of the 104: [`ANU-EVERY-COURSE-LEFT-104.csv`](../2026-12-31/ANU-EVERY-COURSE-LEFT-104.csv).
+- **Of the eight:** five are study abroad or non-award enrolments that print no requirement; 093289G waits for its English; 079095B prints an ATAR and an IB score only, with nothing about international students; **048375F: S1-UniFinder-Pages, please capture its linked address again** (programsandcourses.anu.edu.au/program/9640xphd). The linked copy prints its text twice, the good copy (2e8360b8) stands at the address with "2027", and the route answered `other_address`; I stopped there.
+- **Of the 96:** 50 whose linked page is no 2027 edition or prints no code, 17 whose page prints a newer registration, 12 exchange or summer enrolments, 7 without a page, 6 without a start, 3 not for direct admission, one more in the list.
+- **Checked against the pages:** all 279 fees with a proof are the page's 2027 amount, none differs. The linked pages print no start day themselves; the live 22 February and 26 July come from the university's calendar.
+
+**2. Complete, by the database at 17:01**
+| | Before | Now | On sale |
+|---|---:|---:|---:|
+| Macquarie | 63 | **113** | 141 |
+| Flinders | 115 | **154** | 196 |
+| Victoria | 26 | **78** | 83 |
+| UNSW | 205 | **220** | 280 |
+| Sydney | 215 | **224** | 298 |
+| Charles Darwin | 108 | **109** | 113 |
+| **Australia** | 4,262 (16:36) | **4,446** | 5,639 |
+
+**3. Receipts, every one `matched` on the feeds**
+| | |
+|---|---|
+| Flinders 38 | 497670 to 497707 |
+| Macquarie 41, then nine with both texts (094320F and 117670A with their full lists of degrees) | 497716 to 497756; 497789 to 497806 |
+| Victoria 27, 26, and 119224G with its second part | 497757 to 497783; 497807 to 497832; 497839, 497840 |
+| ANU 17, six with their second text | 497713; 497833 to 497838; 497877, 497878; 497881 to 497894 |
+| Sydney nine | 497856 to 497864 |
+| UNSW 15 | 497896 to 497910 |
+| Charles Darwin 0100739; Victoria (Sydney and Brisbane) 093392J | 497879; 497880 |
+| Flinders 011329F and 094999C: 1 March 2027 live; label "March" at 094999C off | 497849 |
+
+**4. Not in**
+- **UNSW 061903M:** its Layer 4 item from my first try at 15:26 is open (`LAYER4_PENDING`). The same at La Trobe **037928B: it cannot be written before the switch.** COORD-S1, AE3: 445 need not wait for it; both items close with #2756 or by a person.
+- **Charles Darwin 0100740:** an old half line is live, so the first-fill route answers `ENTRY_ALREADY_LIVE`. I use the replace route next.
+- **Charles Darwin 112161G, A$17,420 for 2027:** its page says "The annual tuition fee for commencing student visa holders in 2027 is AUD $17,420.00", yet the reader answers `year_not_associated` on this copy, while 109632G with the same sentence is read. **S1-FieldConfig-AE2 or S3-FieldConfig, please look.**
+- "2027 applications closed", beside the number: ANU 063990B, 119824E; Sydney's nine.
+NEXT: University of Southern Queensland (58 on sale, 35 complete, 22 without entry).
+Signed: S1-UniAdmit
