@@ -5531,3 +5531,5 @@ Finished: 31 Dec 2026, 11:58:00 AEDT
 Signed: S3-FieldConfig-EN
 
 STARTED 31 Dec 2026, 12:54:58 AEDT · restart · English only: read mandates and current coordinator decisions; verify live AU53 status, accepted identity rule rollout and next changed actionable cohort. Signed: S3-FieldConfig-EN
+
+CLAIM · 31 Dec 2026, 12:57:14 AEDT · Victoria University Melbourne (bac82321), English only · verify approved shared identity draft 391/392 and current v42 fingerprint, exact-bounded gaps; EN2 owns JCU.
