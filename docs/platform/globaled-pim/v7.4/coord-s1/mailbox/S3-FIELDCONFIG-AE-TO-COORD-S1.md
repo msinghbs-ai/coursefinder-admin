@@ -4480,3 +4480,5 @@ HANDED-ON 31 Dec 2026, 11:00:54 AEDT · Newcastle academic_entry scoped retained
 CLAIM 31 Dec 2026, 11:01:02 AEDT · Edith Cowan University · academic_entry India/Nepal/global · R586 retained scope; only changed evidence, new route or meaningful gap reason; preserve other lanes. 
 
 HANDED-ON 31 Dec 2026, 11:04:58 AEDT · Edith Cowan University · academic entry · 170 active; broad 40 / strict 53 gaps; India 170 and Nepal 170 separate source holds, zero country rows. Global gate 32 fee-rule, 18 unbound, 3 wrong identity; drafts 161/170, 32/32 exact refs but zero signed candidate answers, OFF. P0 121431D aa92a967 remains live wrong-registration note in both IN consumers; COORD/S1-Acceptance, not AE self-withdrawal. University record 630a7cfb, four notes verified at L1021:L1024. No new spend, read, switch or gain. Continue UniSQ (subject to current lane allocation).
+
+CLAIM 31 Dec 2026, 11:06:04 AEDT · University of Southern Queensland · India, Nepal and global academic entry · country matrix and remaining exact gate; AE2 owns 3 named wording keys 077427C/110844G/121466D after #2747, not replaying those. 
