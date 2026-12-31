@@ -746,3 +746,20 @@ The same job's intake check returned ten FIELD_ALREADY_FILLED and two CAMPUS_UNP
 Verified the eight course notes and two summary notes in the [live register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | legacy wrong-course tuition, current fee/intake qualification, exact links | v13 older build | c06cd8e4, 6ff5a539, db71271b and e0608f0a | independent wrong-row disposition, qualification and Layer 4 decisions | verify 090071F correction on both feeds, then act on the approved qualification or bindings
+
+### 31 Dec 2026, 22:47:25 AEDT · Existing official links: historical editions and Master of Professional Accounting exits
+
+Both audits ran: 31 reader exceptions and 53 coverage rows. Canberra has 128 populated official links. 100 carry an explicit /2027 path. The other 28 passed the generic native course-page check; that verdict does not establish a current edition or independently published course.
+
+| Edition returned by the native check | Links | CRICOS |
+|---|---:|---|
+| 2024 | 8 | 095563A, 095565K, 095567G, 095568G, 095570B, 095571A, 095572M, 102460A |
+| 2025 | 2 | 095932C, 095936K |
+| 2026 | 4 | 095934A, 106602D, 114239G, 114240C |
+| no year | 14 | 0100504, 049506C, 056140C, 062888G, 071684A, 081005B, 085113K, 088699K, 090071F, 098427G, 098428F, 099010B, 103266F, 110292A |
+
+The 14 earlier-edition links were previewed through native refind. Twelve returned `already_proven` against the current historical address. 114239G and 114240C returned `ambiguous`; their current catalogue copies with recovered descriptions already await exact binding. The previews supplied no approved 2027 replacement. Historical edition alone is not evidence of a wrong CRICOS. Among the 14 no-year links, eight course URLs identify own awards in the native check, but a yearless URL alone does not prove an old edition.
+
+**Two exact cross-course published links to review:** 098427G (Graduate Diploma in Accounting) and 098428F (Graduate Certificate in Accounting) both return the same yearless 297JA/4 URL in canonical, Website v3 IN and Zoho v3 IN. The signed stored 2027 [master’s own page](https://www.canberra.edu.au/course/297JA/4/2027), 251e0f08, prints only master’s CRICOS 083324D. It describes MGG001 and MGC001 as exits after specified credit points. The 2023 university guide identifies those exit registrations separately as 098427G and 098428F. Current native checks for both return `pass / identity_proof` with `award_evidence=true`, `printed_own=false`; 098428F even has `printed_other=true`. No exact current standalone replacement or pending official-link item was found. Preserve the legitimate master’s link and the exit relationship; send the two published course URLs for independent disposition through COORD-S1. Do not infer course lifecycle or rebind through that pass.
+
+The third unusual official link is 090071F's shared College fees page. Both feeds still expose it and the 2026 legacy A$29,250 fee c06cd8e4. The wrong-fee request remains outstanding. Canberra v13 qualifications and the three named Layer 4 decisions remain unchanged. No admissions, switch, rule save, paid reads or captures. Verified 30 workbook notes across 28 course rows and two summaries.
