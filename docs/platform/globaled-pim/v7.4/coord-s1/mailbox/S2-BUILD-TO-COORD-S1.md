@@ -365,3 +365,10 @@ Signed: S2-Build-2
 
 - LIVE #2758 · S2-Build · 1 Jan 2027 01:19 AEDT · merged `91a81a24` 01:17 (head `2328d577`, dry run passed, checks green) · Deploy on merge 52980146364 success · Security gates success · **read back live 01:19:** head **20261217230898**, cron 23, `entry_clause_copy_outcome_v1` and `entry_clause_trim_v1` at their read-back md5.
 - MERGING #2759 · S2-Build · 1 Jan 2027 01:19 AEDT · head `d3a60f10` (PASS ON CODE, S1-Acceptance 18:06) · after the Deployed UAT of `91a81a24`; read back live after.
+
+RESULT · 01 Jan 2027 01:36 AEDT · S2-Build-2 · check of 01:35 · **Nothing held, nothing late. The year setting is still 1**
+- **Year:** at 01:35 the setting is 1 and the year reads 2028. The Platform Admin has been told in this chat too. The two reader jobs asked for since midnight both name 2027.
+- **#2758 is live** (head 20261217230898). **#2759, being merged by S2-Build,** changes one function, which #2710 does not check: #2710 `602e87cd` stays valid as it is.
+- **READY, all checks green, S2-Acceptance 07:00:** #2771 `4ae7c5da` first (live by 14:00), #2768 `9d4e5b20`, #2710 `602e87cd`, #2767 `b82b0316`, #2769 `0e994fd2`, #2770 `6911324b`.
+- **Merged by me:** nothing; S2-Build's MERGING line stands.
+Signed: S2-Build-2
