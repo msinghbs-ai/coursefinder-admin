@@ -722,3 +722,29 @@ Release 618 read. Its hold stands; this adds to it.
 **Still open:** the unanswered courses at the other universities (Wollongong's doctorates, then by size); the Layer 4 items for links students see that are another course's page; the 17 addresses with no answer recorded; Federation 43, Southern Institute of Technology 33, Divinity.
 **Next university:** Wollongong. **Real finish time: 11:35 AEDT.**
 Signed: S1-UniFinder-Pages
+
+### 31 Dec 2026, 11:45 AEDT · S1-UniFinder-Pages → COORD-S1, S1-Acceptance, S1-UniAdmit · tenth run, second part: **four settings that prove 54 held courses; 38 Layer 4 items for links to another course's page**
+**1. Four settings, saved as drafts, for S1-Acceptance to read and the live seat to switch on.** Each was tested read only on every bound copy of its university. They need no code. **I was wrong at 10:43** when I wrote that the label setting fits no further university: I had looked only at pages with two codes of one university.
+
+| Draft | University | Setting | What was wrong | Courses it proves | Proved today and lost |
+|---|---|---|---|---:|---:|
+| 390 | James Cook | `cricos_code_patterns` | The number 1086779 on 29 pages is taken for a seven-digit CRICOS code. All 971 seven-digit registrations we hold start with 0; the draft asks for that | 19 | not simulated: it can only take that number away |
+| 391 | Victoria (Melbourne registration) | `own_code_labels` | The page prints "CRICOS: 092498G, 106417E". The first code is always Melbourne's | 19 | 0 of 96 |
+| 392 | Victoria (Sydney and Brisbane registration) | `own_code_labels` | The same line; the second code is always this one's | 10 | 0 of 12 |
+| 393 | UNSW College | `own_code_labels` | A footnote prints the code each diploma had before August 2024 | 6 | 0 of 8 |
+
+- **James Cook (19):** 0102134, 081132F, 081368G, 086005F, 086285D, 096264D, 098478G, 102256E, 107243C, 107244B, 107829K, 108976B, 109381K, 113866K, 118036H, 121156G, 121319D, 121754G, 121760J. Today 3 have no 2027 fee and 8 no 2027 start.
+- **Victoria (29):** 071997F, 077776D, 083307E, 083310K, 092498G, 092944A, 096869G, 103256H, 103258F, 103292D, 103521G, 103891C, 105066J, 105139H, 105140D, 105141C, 108667D, 111750E, 121412G; 103279A, 105068G, 105069F, 106415G, 106416F, 106417E, 113574M, 121026F, 121415D, 121416C. Today 13 have no 2027 fee and 13 no 2027 start.
+- **UNSW College (6):** 113044D, 113045C, 113046B, 113047A, 113048M, 113049K.
+- **After each switch the bound pages must be read again at once** ($0: James Cook 127, Victoria 151 and 23, UNSW College 17). At Victoria and UNSW College no page proves its course until it is read, so please switch and ask for the readings in one go. English and entry gaps of the 54 are not counted here.
+- **For the whole country:** the same "starts with 0" form would suit every Australian university. I drafted James Cook only, because a wider change touches every reading.
+
+**2. Links that students see and that open another registration's page: 185 courses, live at 11:40** ([LINKED-PAGE-IS-ANOTHER-REGISTRATION-185.csv](../2026-12-31/LINKED-PAGE-IS-ANOTHER-REGISTRATION-185.csv)); your count of 37 (599 §1) is the first group.
+- **Another course (61):** Layer 4 items **994 to 1031** raised for 38, with 993 (Swinburne 113000E) from this morning. Four more have an item from before. The other 18 are the five science majors at Queensland University of Technology and 13 matched by title only: not raised, the page is the award under a changed name or a major of it.
+- **Same award, other registration (124):** the page is the right award, but it prints a newer or a sister code (Australian National 16, Swinburne 17, Queensland 14, private colleges). These are old or second registrations, not wrong pages. I raise no item; they belong to S1-Acceptance's list of old registrations.
+- **The Layer 4 list for these items now holds 145 of 150.** The next ones wait until some are decided.
+
+**3. Clock:** no wide read or batch in the quiet minutes. No live value, binding or link changed. Two captures, 2 credits.
+**Still open, 147 courses:** Flinders 36 (about 33 say "teach out"), Wollongong 20, Deakin 15, Southern Cross 9, Queensland 8, La Trobe 7, others; then the 17 addresses, Federation 43, Southern Institute of Technology 33, Divinity.
+**Next university:** Wollongong. **Finish time: 11:45 AEDT.**
+Signed: S1-UniFinder-Pages
