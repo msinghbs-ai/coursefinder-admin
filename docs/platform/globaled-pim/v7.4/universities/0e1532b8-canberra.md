@@ -696,3 +696,19 @@ All 77 current dated-start gaps are accounted for for this diagnostic:
 - 019936G is in the 32 via its current bound copy. Its alternate 49c8a7cd, job e0608f0a, proves 15 February and 9 August, but the official binding review ba77c3d2 is still pending. Both consumer records hold month-only entries with no exact date. 087835D/5452e953 and 103875C/d93d4892 remain pending too.
 
 No new source capture, reader run, rule draft, admission, qualification or switch. Verified 84 native register notes covering 77 gap rows, five already-covered controls and two summary cells. Independent review remains the next gate.
+
+### 31 Dec 2026, 21:26:30 AEDT · Canberra application closing dates: complete gap disposition
+
+READER-STATUS.sql: 31 AU fee/intake reader exceptions. FIELD-COVERAGE-ALL.sql: 53 universities. Canberra: 182 active; 128 official URLs, 74 target-year provider fees, 105 dated starts and zero 2027 application deadlines. Fee and intake v13 still point to the older build. Latest recorded v13 qualification is job 51171df1 on ab625ae58695 (26 Dec). The independent current-build review for 6ff5a539 remains pending. Layer 4 items ba77c3d2 (019936G), 5452e953 (087835D) and d93d4892 (103875C) are pending.
+
+| Active courses | Application deadline gap reason | Next evidence |
+|---:|---|---|
+| 105 | Dated start exists, but current signed bound readings do not supply an exact 2027 closing date | Own-course closing quote or dated central rule joined to the same international intake |
+| 36 | Signed bound course read supplies neither a qualifying application closing date nor a retained dated 2027 start | Prove the dated start and matching closing quote for that course and term |
+| 41 | No bound course page and no retained dated 2027 start | Establish exact course source and binding; then prove the intake and its closing date |
+
+Read-only audit of 276 current-build signed fields_v1 rows on bound course copies covering all 141 courses with a bound copy. An additional view across course-linked evidence found 257 signed rows on 126 distinct linked copies (overlaps the bound view). Both had zero signed closing-date candidates. Native security.d74_deadline_proofs_pick_v1 returned zero rows for current-build jobs 7d8b67d6, 935f137d and e4cc865d and retained calendar job 08a472a0. These are source and proof gaps. The central Key dates entry of 31 Dec 2026 is offshore offer acceptance. The 30 Apr 2027 date is Semester 2 HDR full-application scope. For 055937G, 097118F and 102575A, bind no deadline until a matching dated course intake is established. The Coursework Admission Procedure's relative default has exceptions and does not establish an exact fixed offshore closing date.
+
+All 182 CRICOS-specific gap notes and both summary notes were written to and read back from the [live register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit). No capture spend, new reader job, draft, switch or admission in this pass.
+
+University of Canberra | fees, dated starts, exact links and deadline evidence | v13 older build | 6ff5a539 qualification and e0608f0a for 019936G | independent fee/intake qualification and exact Layer 4 link decisions | act on the approved binding, recheck exact date and campus, verify receipts and both v3 feeds, and seek an official course/term-scoped 2027 deadline source
