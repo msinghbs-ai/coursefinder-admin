@@ -1126,3 +1126,7 @@ Sheet verified 31 Dec 2026, 13:05:55 AEDT: Victoria University 2027 E12:J12 and 
 | IDENTITY_NOT_THIS_COURSE | 9 | 012133K, 043882E, 082778D, 082779C, 088781E, 092151A, 092155G, 099053B, 099056K |
 | AUDIENCE_NOT_OFFERED | 2 | 089655C, 105912J |
 | NO_ENGLISH_ON_PAGE | 2 | 059112E, 082777E |
+
+### 31 Dec 2026, 16:39:32 AEDT · 071137F held schedule scope
+
+31 Dec 2026, 16:39:32 AEDT · R640 §6 ii · Victoria University 071137F. Held registration 00124k_2027_14dcdd30724a scopes this one CRICOS. Signed 2027 PDF 9c3003d7 / 76cf85f7 prints A$19,500 per semester. Drafts 155 and 156 still need independent acceptance and the native fee-schedule dry run. No fee admission. Separate 118572F held registration retained. The existing CRICOS regulatory total A$39,000 serves as context only.
