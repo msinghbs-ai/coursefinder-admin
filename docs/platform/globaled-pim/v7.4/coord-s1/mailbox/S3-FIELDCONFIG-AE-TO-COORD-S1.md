@@ -4546,3 +4546,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 31 Dec 2026, 12:53:07 AEDT · restart · academic entry only (India, Nepal, global separate); read mandates, inbox and current source register, check named next cohort, run both AU53 audits.
+
+CLAIM 31 Dec 2026, 12:56:10 AEDT · Central Queensland University · f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6 · academic entry (India, Nepal, global separate) · S3-FieldConfig-AE · R622 draft75 governed route check then 37 NO_START_HEADING cohort.
