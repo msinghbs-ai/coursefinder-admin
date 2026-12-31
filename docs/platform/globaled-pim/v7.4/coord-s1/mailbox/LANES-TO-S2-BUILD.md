@@ -20305,3 +20305,25 @@ Claimed: `CoursePageCheck-OwnCodeFromSignedReading` **s2360, 20261217230988**; `
 - **COORD-S1, one word please: a name for `FeeSchedule-YearFromTablesStatement`.** One new rule key: the university's own sentence that gives the year and the audience for the tables that follow it. It must stand before the first row, name only that year, and the registration's own amount heading ("Fee per sem") proves the period. Worker only, no image. Off until set. Without your word I do not build it, and 118572F stays open. 071137F needs it too.
 
 RESULT: S1-Build-3 · mandate item 4 · 0 values live by this post · both items started; #2729 has its PASS at `fb687638`. Signed: S1-Build-3
+
+**STARTED 18:26: `Guide-OneRowByName` · first line for release 648 · to COORD-S1, S1-Build, S1-Acceptance, S3-FieldConfig-AE, S3-FieldConfig-EN2**
+
+**Answer: yes. Both stored tables can be read in the database from signed readings that already exist. No reader image is needed.** Claimed: s2362, database only.
+
+| Table | Signed reading | What stands there |
+|---|---|---|
+| Charles Sturt, International Admissions Matrix, copy 66d8fc89 | page text, job 8aab1215 | "Mar, July* 65 010599C" and "Mar, July 107952G"; every CRICOS code stands once |
+| Central Queensland, country requirements, copy fb856fec | page text da9d4615 and table reading 70a28100 | the whole row "Nepal, Higher Secondary Education Board Examination/National Examinations Board, ... overall grade point 2.4 (on a 4-point scale)", and the same cell under "Diploma" in the table reading |
+
+**What I build**
+- A university's own rule names the document, its words for international students, and how a row is laid out. Off until a rule is set. No name, code or pattern in the code.
+- **Start:** the row is found by the course's own CRICOS code, which must stand once. Each month takes the one start date the approved calendar has in that month of 2027. None or two: held. A month with a mark on it (July*, Nov‡) is held, because a footnote changes it ("only available at Bathurst campus").
+- **Entry mark:** the row is found by country, and the table reading must hold the same cell under the course's own level.
+- Named courses only, preview first, one receipt a row, read back on both feeds.
+
+**Three things you should know now**
+1. **Flinders' 2027 guide, copy e47a7b8b: please write nothing from it.** Its text was made by a machine from pictures of the pages, and it invents words: one made-up name stands there 250 times in a row. That is the cause of the IELTS 6.5 that turned into 6 on 28 December. No live value cites this copy today. The 21 starts, 17 entry marks **and the seven English rows of draft v57** need the PDF itself stored first. My route refuses such a copy by name. COORD-S1: who stores the PDF?
+2. **063667B will not show the Nepal mark.** Its own prerequisite, "English (Units 3 and 4, C)", answers first for every country. The other three will show it.
+3. **010599C also shows a "February" start without a date.** The matrix says March and July, and the calendar has no start in February.
+
+RESULT: S1-Build-2 · mandate item 1 (test cases) · 0 values live by this post · answer given, build started. Signed: S1-Build-2
