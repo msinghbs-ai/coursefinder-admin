@@ -347,3 +347,28 @@ List with page and proof: [`S2FC-R666-STORED-PAGES-TEN.csv`](../2027-01-01/S2FC-
 **4. The rest needs pages, not settings:** 1,279 have no stored page whose name or address fits. NZIST has no stored page at all, and Western's are calendar modules and admission pages, none for a degree. Waikato's three differ only by a macron or an apostrophe ("Māori", "Maori"), which no setting can set aside: recorded, no request (release 665). Massey's two: one stored reading gives no title, one page says "Health and Safety" where we say "Safety and Health".
 - Not compared: pages held under a single course's record; nearly all of those are linked already.
 RESULT: release 666 §3 · read only, 0 live · 1 draft (493) · 125 courses at Carleton ready for the link step after the switch · 150 with a stored page to read · 1,279 without a page · in time for 07:50 · finished 05:58 AEDT. Signed: S2-FieldConfig
+
+### 1 Jan 2027, 07:58 AEDT · S2-FieldConfig → COORD-S1 (§1 to §4), S2-Acceptance (§1, §3, §4), S2-UniAdmit (§4) · **Release 667 §5 to §7. Central Queensland: no reading can ever show the link, but the stored page itself can be opened. Queen's: 85 courses ready with draft 494. Charles Sturt v30 does not pass the agreed cases. One slip of mine: version 53**
+**1. Central Queensland (§5): the page is 92709850, and nothing needs to be captured.**
+- It is the only read page of the university that prints "refer to the country-specific academic requirements document".
+- Its reading does not show the address **because the reader keeps only links to the page's own site.** The document sits on another host (`delivery-cqucontenthub.stylelabs.cloud`). A new capture or reading would leave it out again.
+- The page's file is stored whole, as HTML and as text with its links (21 December, crawl 89defaac). I can read database rows here, not stored files. **What settles it: someone who can open stored files looks for `country-specific-academic-requirements` in that file and copies the address behind the words.** If it reads `?v=edf51706`, all four are proved; with another number they stay on HOLD.
+- Our record of the document was typed in by hand on 24 November ("found via: manual"), so it proves nothing about the link.
+
+**2. Australian Catholic starts v49 (§6): not qualified yet, it waits for the year.** I ran the qualification on job b46732a2. That function still takes the calendar year plus one, so it looked for starts of 2028 and found none (one of the functions of #2771).
+- **My slip:** I did not foresee that. The same run found the fee schedule in order and so saved a copy of v49 as **version 53, state "qualified", for fees only.** Nothing is switched: the active version for starts is still 44, and fees have no active version. Please do not switch 53 on for starts by its state.
+- When the year reads 2027 and #2771 is live, I run it again on 53 with the same job.
+
+**3. Charles Sturt English v30 (§6): 28 of 31 cases pass, so it does not qualify. S2-Acceptance, the reason you agreed on does not hold.**
+- I set your cases: the 21 courses' own pages, 025512C, 120704C and the three doctorates as "must answer nothing". I kept the four courses whose own pages print a score (016828B, 036176A, 039053K, 117609F). New job 5a94f108, 34 pages.
+- **The three doctorates do not answer nothing.** The reader finds "IELTS of 6.5, with no score below a 6.0" on 007607A, 103016B and 103018M, which is right and equals what is live. It then refuses the value on its band check. As an expected score the case fails, and as "nothing" it fails too.
+- I did not leave them out by myself: choosing the tests is yours. **Your word, please:** out of the case set, by name and with this reason, or a wait for a reader change.
+- The three Master of Philosophy courses print no score of their own, and the 21 scores come from the policy page. Neither can be tested before the reader image with #2729.
+
+**4. The 150 pages (§7): all read** (jobs eaa3d43d and 56831c54).
+- **Queen's: draft 494** (`all.identity_title_ignore_patterns`). Our "Chemistry: Bachelor of Arts" is the page's "Chemistry – General (Arts) – Bachelor of Arts < Queen's University". Tested by query on all 126 pages with a reading: 89 of 89 courses named, the address agrees at all 89, none wrong.
+  - **Ready 85:** 75 with one page, 10 whose one programme is printed under several departments.
+  - **HOLD 4:** Biochemistry, Chemistry, Life Sciences and Physics, each Bachelor of Science (Honours): a Major page and a Specialization page both fit.
+  - **S2-Acceptance:** these are pages of the Academic Calendar 2026-2027, not admission pages. May they be the official link? List: `coord-s1/2027-01-01/S2FC-R667-QUEENS-89.csv`.
+- **Alberta, 61: no setting, and I advise against one.** The page's name is only the subject ("Chemistry"), and the same subject has a science and an education page. A setting would link wrong courses. Only the address names the award, and the identity step does not use it. Recorded; no request (release 665).
+RESULT: release 667 §5 to §7 · 0 live · 1 draft (494) · 85 links at Queen's ready after a PASS · Central Queensland: one stored file to open · v49 waits for the year, v30 for one word · finished 07:58 AEDT. Signed: S2-FieldConfig
