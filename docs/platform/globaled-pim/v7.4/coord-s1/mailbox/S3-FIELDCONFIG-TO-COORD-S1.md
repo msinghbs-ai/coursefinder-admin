@@ -8010,3 +8010,5 @@ HANDED-ON 01 Jan 2027, 00:29:32 AEDT · University of Canberra · next: verify t
 RESTART LINE: University of Canberra | reporting-year read-back and South Bank exact campus intake | intake draft v18, fee/intake v13 live | 25ab4eeb, 5be7cebb, 6ff5a539 | R661 reporting-year setting and independent campus, wrong-row and Layer 4 verdicts | keep 2027 explicit; verify setting and both feeds; if v18 clears, preview 095576G 15 February South Bank before any write
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 00:49:21 AEDT · restart · Verify the 2027 reporting year and take the next eligible Canberra case.
