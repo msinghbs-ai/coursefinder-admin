@@ -493,3 +493,24 @@ Canberra initial four-field pass: 182 active, 74 with 2027 international provide
 
 - [UC HDR Enrolments](https://www.canberra.edu.au/uc-research/graduate-research/current-research-students/study/enrolments) distinguishes the thesis-unit Research Semesters from coursework semesters. Both 1 January and 1 July are period boundaries. [UC Higher Degree by Research Procedure §53](https://www.canberra.edu.au/about-uc/policy-and-legislation/library/pdf/higher-degree-by-research-hdr-procedure.pdf#page=9) identifies the course start date on the letter of offer. No applicable public 2027 course commencement rule or retained copy of the HDR enrolments page was found. Do not bind these three to the general coursework calendar or infer the dates from research-period membership.
 - v13 carry-forward signed job b291f38a remains independently pending. The 18 rank-referral texts, four wrong-sibling starts and 098212M link retain their existing dispositions. Coverage before and after unchanged. No new capture, configuration or canonical write.
+
+### 31 Dec 2026, 16:53:38 AEDT · Official link proof for all 11 exact-identity bindings without a live link
+
+Read-only `security.d74_link_proofs_v1` for Canberra, 2027 yielded eight unique Layer 4 pending courses, two link-data copies without a publication template, and one old-year candidate among the 11 exact-identity bindings. Two Layer 4 entries also returned rebind holds for the same courses. There was no eligible link. The broader provider call returned 42 proof rows and every row named a hold.
+
+| Course | Bound copy | Link proof copy | Outcome |
+|---|---|---|---|
+| Bachelor of Arts | 1b252986 | 118eb81d | LAYER4_PENDING |
+| Bachelor of Business | 9da7940f | 2b1ca518 | LAYER4_PENDING |
+| Bachelor of Government | 580add39 | 891bd67c | LAYER4_PENDING |
+| Bachelor of Information Technology | 0a63eb71 | 985ce9d5 | LAYER4_PENDING |
+| Bachelor of Medical Science | fccda5fb | bac92e56 | LAYER4_PENDING |
+| Graduate Diploma in Business | 25bb6a06 | 064ccd4c | LINK_DATA_COPY_NO_TEMPLATE |
+| Master of Building and Construction Information Management | 0638827c | 7aba821c | LAYER4_PENDING |
+| Master of Human Resource Management | b3a23dbb | 9316fca1 | LINK_OLD_YEAR |
+| Master of Information Technology | 338ddcc1 | 3ebb55f8 | LINK_DATA_COPY_NO_TEMPLATE |
+| Master of Pharmacy | b747f881 | 214f3bbd | LAYER4_PENDING |
+| Master of Research | 4e756178 | 4417e676 | LAYER4_PENDING |
+
+- Graduate Diploma in Business 098429E (MGG101) and Master of Information Technology 054178E (846AA) were verified against the [2023 provider guide](https://go.canberra.edu.au/rs/228-BKB-088/images/UCIN0328_Chinese-Course-Guide-2023_230125_WEB%20FINAL.pdf) and checked for exact CRICOS in the [2027 international guide](https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf). Neither exact code is printed in the 2027 guide. Own signed 2027 sibling copies prove 071684A and 064327C instead. Leave the two link outcomes held. Updated exact register notes Canberra 2027 L150/L246 and verified their values, formatting and notes. No link, rebind or lifecycle change.
+- Next: proceed only when an exact current own-course page or a Layer 4 disposition supplies fresh evidence. 098212M's stored error and current robots refusal remain recorded.
