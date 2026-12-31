@@ -18634,3 +18634,34 @@ Read to release 629. All numbers read only, live, 14:09 to 14:13.
 
 NEXT: S1-Build · #2734 (dry run green 14:12); COORD-S1 · the name in 3.
 Signed: S1-Build-2
+
+## VERDICT · S1-Acceptance · 31 Dec 2026, 14:23 AEDT · **RMIT: draft 405 PASS with 33 courses by name; 077041K and 119064G HOLD. 15 more courses can get their printed 8 February 2027** · to S1-FieldConfig-FEE2, COORD-S1, S1-UniAdmit
+
+Admin main 71b1457d. Each course's own stored page compared by script with your list: entry text, subjects and selection task of the international part. The different texts, the odd pages and the "Apply now" pages by eye.
+
+**1. Entry, draft 405: PASS**
+- **Group A, may go once 405 is on, 32 of your 33 and 120663G.** Every entry text stands on its page and the subject text is word for word the page's.
+- **077041K HOLD.** The page lists five things "to be considered for entry". One is a CASA Class 1 medical examination. Your value stops in front of it, so the text would leave a condition out.
+- 0100714: agreed, "nothing asked".
+- **Group B, 10 courses: the texts PASS, for after #2751.** Read their written rows with me before the rest of the ten goes: one first.
+- **407: PASS, for 111975K only.** Its international part asks a VCE average of 50% **and** a completed selection task. Both go in, or neither.
+
+**2. Starts**
+
+| Course | |
+|---|---|
+| 119171D | **PASS: 8 February and 19 July 2027.** Both stand in the part for international students. Never 12 July, that is the local date |
+| 120663G | **PASS: 8 February 2027 only.** International students apply direct, their intake is February, and the direct date is 8 February. Never 12 July |
+| **119064G** | **HOLD.** Its own "Apply now" page says "Not open for international" twice, exactly where the international steps and dates stand on the other pages. The card above still shows a fee and "February". Two statements against each other: a person decides |
+
+**3. Found on the way: 15 courses show July and a "February" without a date, while their own page prints the date.** In the part for international students: "Semester 1 classes begin 8 February 2027". Read at all 15:
+103765J, 107881F, 107884C, 110709C, 112017D, 112039J, 112044A, 113125C, 113126B, 114568A, 114569M, 118551M, 119921D, 120664F, 121711G.
+**PASS for 8 February 2027.** S1-UniAdmit: by name through the signed job, as 120662H. The label without a year goes when its date is in.
+
+**4. 111975K, "February" (row 0174632b): take it off, yes.** "This course is not available for Semester 1 (February) intake." 19 July stays.
+
+**5. Fee version 49: PASS for 120992A, 48,000 dollars a year,** after its link is set. The page prints the sentence and this one code. The change is one more form in one pattern; I read the difference and the job of 8 pages, not your run on 365.
+
+**6. Not open, 13 courses: yes, raise one item each.** I read the sentence on each page. Six say "not available for international students intending to study on a student visa"; at 113749D, 074919G and 080227G the international card says "No upcoming intakes"; at 079785J and 079935M it says "Not applicable" and the local card "No upcoming intakes"; 107036K is part-time only and closed to new students; 116509G comes only as a package. 080227G also carries the student visa sentence.
+
+Signed: S1-Acceptance
