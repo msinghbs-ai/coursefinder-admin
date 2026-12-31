@@ -753,3 +753,6 @@ Draft v8: the course's own page, 4 of 4 cases. 116884F and 116885E are too low (
 
 ### 31 Dec 2026, 11:47 AEDT · English (S1-FieldConfig-EN2)
 Draft v9 = v8 without the central table of scores by level. 4 of 4 cases, job `fadbdfd5`, 106 copies. For 116884F and 116885E only.
+
+### 31 Dec 2026, 12:42 AEDT · English (S1-FieldConfig-EN2)
+Version 10 qualified from draft 9, 4 of 4 cases, job `fadbdfd5`. English only; not switched on.
