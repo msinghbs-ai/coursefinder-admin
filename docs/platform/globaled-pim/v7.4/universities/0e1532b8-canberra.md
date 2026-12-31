@@ -514,3 +514,24 @@ Read-only `security.d74_link_proofs_v1` for Canberra, 2027 yielded eight unique 
 
 - Graduate Diploma in Business 098429E (MGG101) and Master of Information Technology 054178E (846AA) were verified against the [2023 provider guide](https://go.canberra.edu.au/rs/228-BKB-088/images/UCIN0328_Chinese-Course-Guide-2023_230125_WEB%20FINAL.pdf) and checked for exact CRICOS in the [2027 international guide](https://www.canberra.edu.au/content/dam/uc/documents/agent-marketing-toolkit/international-course-guide/international-course-guide.pdf). Neither exact code is printed in the 2027 guide. Own signed 2027 sibling copies prove 071684A and 064327C instead. Leave the two link outcomes held. Updated exact register notes Canberra 2027 L150/L246 and verified their values, formatting and notes. No link, rebind or lifecycle change.
 - Next: proceed only when an exact current own-course page or a Layer 4 disposition supplies fresh evidence. 098212M's stored error and current robots refusal remain recorded.
+
+### 31 Dec 2026, 17:26:57 AEDT · Exact Layer 4 link arbitration and English pathway proof
+
+31 Dec 2026, 17:26:57 AEDT · Canberra official links · Eight distinct Layer 4 items remain pending for competing own-course pages. Current-year arbitration: 019936G has a same-URL older-build signed international copy 49c8a7cd and a signed domestic copy cb40e916. Of the other seven, five alternate 2027 HTML copies sign international=false and two have no fields_v1 result. Resolve by evidence copy and audience through the existing Layer 4 item. 182 active, 74 with 2027 fees, 105 with dated starts, 70 on sale, 6 explicitly international complete. No admission gain.
+
+| CRICOS | Existing Layer 4 review item | Exact 2027 HTML candidates |
+|---|---|---|
+| 019936G | ba77c3d2-0db8-4233-abe5-74c0142ed313 | [49c8a7cd](https://www.canberra.edu.au/course/322AA/9/2027) international on older build; [cb40e916](https://www.canberra.edu.au/course/322AA/9/2027) signed international=false |
+| 105330J | cb08648f-9747-461d-9a6f-c56d2f95a790 | [3d81339a](https://www.canberra.edu.au/course/HLM501/1/2027) no fields_v1 |
+| 106073B | a8179479-ed2e-4644-825e-df19605c0ecb | [837f859c](https://www.canberra.edu.au/course/NPB002/1/2027) signed international=false |
+| 108073H | ec87d1be-0c17-4701-aee9-bdbc5eaecdf4 | [f3dcf941](https://www.canberra.edu.au/course/ABM101/2/2027) signed international=false |
+| 116129H | 0c9c3da0-0f76-4944-b6f4-5e45ffdc50a7 | [8a379b9b](https://www.canberra.edu.au/course/ARB009/3/2027) signed international=false |
+| 118184G | 4ab6aecc-e52b-41d4-8c39-31c597a7a2c7 | [b4631d3d](https://www.canberra.edu.au/course/MXM001/1/2027) no fields_v1 |
+| 118325K | a2c7bca2-2f08-431e-ad04-f65d2649bc70 | [d9630d4c](https://www.canberra.edu.au/course/SCB401/1/2027) signed international=false |
+| 118326J | 82c1bee3-df94-4dd8-b20a-740a80a775c3 | [2212d82e](https://www.canberra.edu.au/course/MGB109/1/2027) signed international=false |
+
+Each open review item shows competing own-course pages, including different editions or different copies at the same address. No decision receipt or readiness row was returned for these eight. 106073B's item currently proposes a 2026 PDF and 118326J's proposes 2028 HTML. COORD-S1 has a single exact item per course for the link decision. Explicitly preserve 054178E and 098429E's LINK_DATA_COPY_NO_TEMPLATE and 098212M's LINK_OLD_YEAR outcomes.
+
+31 Dec 2026, 17:26:57 AEDT · Canberra entry / English · 059330F: signed own 2027 copy ed561486 (7d8b67d6 and 935f137d) distinguishes IELTS 3.0 standalone and 5.0 packaged. The typed D74 English result marks the group incomplete with overall null although its preview has 5.0. Website and Zoho IN still show a single 5.0; nine existing 2027 starts agree. The English pathway scope is for independent review. The exact course admission section supplies no academic rank. Canonical proof row a0154021 refers to c0268e4c. UC's [own course page](https://www.canberra.edu.au/course/928AA/2/2027) shows the separate IELTS pathways and nine course modules. The UC College course dates page lists the 2026 ELICOS edition. ANU's published dates are for ANU-packaged offers and do not extend the UC-wide offer. Keep the nine matching live course dates and check the English scope independently.
+
+Both AU53 audits ran, with 33 fee/intake exceptions and 53 coverage rows. Canberra v13 comparison b291f38a, Flinders v63 signed 3bcbc1ce and James Cook v26 signed 4a8ba47c are awaiting independent decisions. Current official-link gap 54, 2027 fee 108, dated start 77, application deadline 182, English 9, academic entry 76, description 58 and delivery 45.
