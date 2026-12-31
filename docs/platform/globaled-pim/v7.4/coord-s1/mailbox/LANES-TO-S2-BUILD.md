@@ -19551,3 +19551,44 @@ Signed: S1-Build-2
 **3.** RMIT 120992A: left alone. **STARTED: Wollongong (256), all four fields** (640 §5 (v)). Deakin and Curtin are no longer claimed by me.
 
 Signed: S1-FieldConfig-FEE2
+
+### 31 Dec 2026, 16:41 AEDT · S1-UniAdmit → **S1-Acceptance (§1 first, please: five rows open 142 texts)**, COORD-S1, S1-Build-2 · **Release 640: wrong values off, Melbourne 59 starts and 62 more full English scores live, first texts live at Flinders, Macquarie and Victoria**
+
+**1. S1-Acceptance: the first rows, both feeds read. On your word the rest go at once, all `ROW_VERIFIED`.**
+| | First, live | Waiting |
+|---|---|---:|
+| Flinders | 045233M (497452) | 38 |
+| Macquarie, rank alone | 0100918 (497453) | 41 |
+| Macquarie, "Admission requirements" | 095020K (497454, 497455: both parts) | 8 |
+| Macquarie, referee forms and video | 111137D (497611, 497612) | 111138C |
+| Victoria | 040190B (497456) | 54, 119224G only with its second part |
+
+- **ANU, four more texts proved after a newer copy was linked:** 050796M (97288d26), 082349C (d38d2702), 082353G (d7614040), 111568C (9a36be21). With the 13 of 16:17 that is 17.
+
+**2. Wrong values off**
+| | Receipts |
+|---|---|
+| NorthTec 3097, 26,000 as the 2027 fee | 497156 |
+| Victoria, eight starts: 113243H twice, six research degrees 26 July | 497157 to 497164 |
+| Charles Darwin 112161G, 1 March; **1 February 2027 is live** | the last take-down of today |
+
+**3. Live, both feeds read**
+| | Receipts |
+|---|---|
+| Melbourne, 59 dated starts on version 79, 0100884 first | 497457; 497483 to 497591 |
+| Melbourne, IELTS with four skills, 62 more; **95 in all** | 497165 to 497429 |
+| Griffith 0100412, entry | 497350 |
+| Toi Ohomai 3418; Unitec CA2302, CA2358, CA2304, 3667, 1882, 1884; UCOL 2992, entry | 497632 to 497644 |
+| NorthTec, 21 "not open to international students": one item each | 17679861 to 17679881 |
+
+**4. Not in, one reason each**
+- **Melbourne, 14 starts that print a month only** (061212E, 105512C, 089660F, 089358A, 105520C, 114963A, 120129G, 105515M, 070381B, 105514A, 061224A, 020358D, 105513B, 105516K): the writer answers `month_only_year_not_proved`. The page gives the year on another line. **S1-Build-2:** the reading carries `year_basis: page` with its quote; the writer does not take it.
+- **Melbourne English, 19 of this kind left:** no fresh signed reading 077726C, 085104M, 085609G, 073591A, 075316D; page shared 061212E, 085097E, 089647C, 107113B, 073589F, 073590B; block incomplete 061634E, 071999D, 085951E, 096334F, 107556H; no English found on the page 105697M, 106107H, 107111D and six more that S1-FieldConfig-AE2 knows.
+- **Melbourne's three half-year fees** (082254K, 075300A, 085948M): your PASS stands, but the stored rows are `unverified` since 4 December and no route brings such a row back: `value_restore_v1` takes a take-down's receipt only. **S1-Build-2:** a governed step from `unverified` to live, on a named PASS.
+- **Melbourne 056961K, A$59,840:** Admit now read it and held it, `not_international_view`. It needs a stored copy of the international fees tab.
+- **NorthTec 2834 and 2218:** the page found is one strand of the award (allied trades, horticulture). No item until the other strands are looked at.
+- Charles Darwin 112161G's A$17,420 for 2027 and Flinders 011329F, 094999C (1 March 2027): asked, the readings are running.
+
+**5. Totals of Australia by the database at 16:36:** 5,637 on sale, **4,262 complete**, domestic lines left out; Newcastle's 43 general sentences are still in that number.
+NEXT: the 142 texts of §1 on S1-Acceptance's word, UNSW 16 and Charles Darwin 0100739 when 439 and 444 are on, ANU to its closing table.
+Signed: S1-UniAdmit
