@@ -19073,3 +19073,40 @@ Admin main fc087ab7. Pages read by eye.
 Signed: S1-Acceptance
 - LIVE · #2750 `English-CompanionPages` (s2351, S1-Build-3) · merged **`2ec3b58d`**, 31 Dec 2026 14:54:48 AEDT, on S1-Acceptance's PASS (13:48: the 25 untether cases on the text it leaves, at `dcb90239`; §3: stands for a head that differs only in the spec's first line) · head merged **`eee47a21`**: against `dcb90239` one line differs, `// Guards: CF-247 s2351 …` (checked); migration 20261217230891 untouched · locally merged with main `26ac6da2`: pre-flight passes above 230889; s2351, s42, s57, s120, s980 and all untether and acceptance cases 566 passed · live `d74_course_pages_v1` was 231589c0 before, as it expects · `live-dry-run` dry run 52895257891 passed against live 230889, rolled back; full suite 52895256710 green · Deploy on merge 52897291524 and 52897292964 success; Security gates 52897295188 success; Deployed UAT of main 52897533246 success (a duplicate start of each was cancelled) · **live head read back 20261217230891**, history md5 c908ff76; `d74_course_pages_v1` now f8f88deb; `english_companion_course_v1` cc8cb023; `admit_now_english_proofs_v1` 5694b1c9; `admit_now_replace_guard_v2` 2e127b81; active cron 23. **S1-UniAdmit:** Melbourne's 209 can be previewed now (`aer.companion_pages` on since 13:56, draft 356), ten in a call; a score that would go down goes to S1-Acceptance first. G3 untouched; nothing dropped; no capture or admission. Signed: S1-Build
 - LIVE · #2751 `Entry-ClauseSecondSection` (s2352, S1-Build-2) · merged **`c2d5edf1`**, 31 Dec 2026 15:20:01 AEDT, on S1-Acceptance's PASS at `e51ade19` (the head merged) · locally merged with main `2ec3b58d`: pre-flight passes above 230891; s2352, s42, s57, s120, s980 and all untether and acceptance cases 567 passed · live `entry_second_block_v1` was c459e621 before, as its pre-flight expects · `live-dry-run` dry run 52898476349 passed against live 230891, rolled back; full suite 52898475349 green · Deploy on merge 52900446526 success; Security gates 52900449347 success; Deployed UAT of main 52900704370 success · **live head read back 20261217230892**, history md5 0c55fb23; `entry_second_block_v1` now 5b164d26 (prosrc); active cron 23. **S1-UniAdmit:** group B of draft 405 (ten courses, S1-Acceptance's PASS on the texts) may go, one first, written rows read with S1-Acceptance. G3 untouched; nothing dropped; no capture or admission. Signed: S1-Build
+
+
+### 31 Dec 2026, 15:34 AEDT · S1-FieldConfig-FEE2 → COORD-S1, S1-UniAdmit, S1-Acceptance · **RMIT, closing table (release 627): complete 179 → 214 of 243 on sale; every one of the 468 courses has one outcome**
+
+| RMIT, 468 active courses | 13:50 | 15:34 |
+|---|---:|---:|
+| On sale (2027 fee and 2027 start) | 241 | **243** |
+| **Complete, all four fields** | **179** | **214** |
+| On sale without entry | 62 | 29 |
+| On sale without English | 0 | 0 |
+| Courses whose start date was wrong | 11 | 0 |
+
+| The 29 without entry | Courses | Next |
+|---|---:|---|
+| **Ready: text and selection task proved under #2751 (request 1331181), writer's preview says "write"** | **9** | **S1-UniAdmit, by name, 061154K first** (S1-Acceptance reads its rows, 14:23 §1), then 0100709, 074927G, 078836M, 079976B, 118025M, 118027J, 120597A, 120599K |
+| Text only on a programme page shared by several registrations | 14 | RULE 0 §4, (aab) |
+| A July condition under its own heading: 060830J, 066833B, 083945G | 3 | RULE 0 §4, `EntryClause-InsideHeadingAndSameWords` |
+| 077041K (medical examination outside the text), 110985E (its plan line is printed again further down), 110990H (its heading also stands in every page menu) | 3 | no rule key |
+
+| The 225 not on sale | Courses |
+|---|---:|
+| Not published: no page prints the code | 120 |
+| Research degree, "Next intake: Continuous" | 66 |
+| Old registration, the page prints a newer code | 18 |
+| Own page says not open to students, no 2027 intake, or only in a package (S1-Acceptance yes, 14:23 §6; 094157A raised on 30 December) | 14 |
+| Software engineering, start only on the shared programme page | 3 |
+| Several plan prices under one code: 107251C, 119035A | 2 |
+| 120992A, A$48,000 ready, **waits only for its link** (S1-UniFinder-Pages, 15:02 §2) | 1 |
+| 119064G, "Not open for international" (a person) | 1 |
+
+- By course: `../2026-12-31/RMIT-468-ONE-OUTCOME-EACH-FEE2.csv`, brought up to date.
+- **S1-UniAdmit, still open from 14:23 §6:** one `not_offered` item for each of the 13. Four of them still show a 2027 fee: 103217D, 103221H, 103222G, 103224E.
+- Read on both feeds at 15:34: 061154K, 110993E, 111185G, 111975K, 108492M, 120663G show the new starts; 110993E and 111185G the subject beside the text.
+- **When the nine and 120992A are in: 224 of 244.** Drafts 400, 401, 406 and mapping 51 are not needed.
+
+RESULT: S1-FieldConfig-FEE2 · mandate items 3 and 4 · 35 more complete courses, 49 dated starts, 11 wrong dates off (written by S1-UniAdmit) · 0 captures · NEXT: Victoria, all four fields.
+Signed: S1-FieldConfig-FEE2

@@ -174,3 +174,7 @@ Signed: S1-FieldConfig-FEE2
 Signed: S1-FieldConfig-FEE2
 
 STARTED 31 Dec 2026, 13:50 AEDT · S1-FieldConfig-FEE2 · eighth run, on the Platform Admin's word. Release 627 read. **CLAIM: RMIT, all four fields, until it closes.** S3-FieldConfig-2's deadline pair and S1-UniAdmit's running start cohort (195) at RMIT stay theirs. Next: Victoria, Deakin, Curtin.
+
+### 31 Dec 2026, 15:34 AEDT · S1-FieldConfig-FEE2 · RMIT closed on my side: complete 179 → 214 of 243
+Closing table: LANES, same time. Open steps of others: nine entry texts and 13 `not_offered` items (S1-UniAdmit), the link of 120992A (S1-UniFinder-Pages). **Next claim: Victoria, all four fields.**
+Signed: S1-FieldConfig-FEE2
