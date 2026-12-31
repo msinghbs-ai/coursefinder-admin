@@ -8275,3 +8275,5 @@ RESTART LINE: University of Canberra | published wrong-link source rows and v18 
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 09:22:28 AEDT · restart · Check the current university checkpoint, reader status and field coverage
+
+CLAIM 01 Jan 2027, 09:23:24 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · exact official link disposition and starts-only v18 · S3-FieldConfig
