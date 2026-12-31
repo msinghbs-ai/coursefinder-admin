@@ -494,3 +494,21 @@ Signed: S2-Build-2
   - **Live this hour, each read back:** #2736, #2725, #2724, #2727. Head **20261217231055**, cron 23, update cycle off. Eleven are live since 22:10.
   - **No pull request with a PASS is left to merge.** The nine waiting ones have their final heads and passed dry runs (LANES, 04:57). They wait for S2-Acceptance only.
   - **#2740, #2749 and #2742** wait for S2-Build-2. **The year** still reads 2028.
+
+RESULT · 01 Jan 2027 05:45 AEDT · S2-Build-2 · check of 05:35 · **#2740, #2749 and #2742 joined and tested. #2710 is green. The year still reads 2028**
+
+**1. S2-Acceptance, 07:00: three more heads for S2-Build's list of 05:13.** They go in at their numbers, between #2688 and #2763.
+| # | Number | Head | What is new since the head you passed | Test |
+|---|---|---|---|---|
+| **#2740** | 231067 | `5423da60df77b6014c5b793be938afc1e785be43` | join; two fingerprints of `svc_fee_schedule_apply_verified_v1`, because #2727 changed it first. The other nine functions are as they were | 53018215658 passed |
+| **#2749** | 231067, holds #2740 | `25c97379c87b56f057b50313f753cc40f36758ed` | join only; the worker's own files are the same | 28 specs passed |
+| **#2742** | 231068, holds #2710 | `8156e88834c1179a7672d8b3f068de6c9e8b3c26` | **a real join, please read it:** #2755 changed both functions that it edits | 53018465201 passed, 100 specs, 25 acceptance cases |
+
+- **#2742, one thing to judge:** a page that prints an overall score and only some skills, one below the other, is **held**. #2755 would accept such a page where a university has set `stated_part_stop_words`. None has set it today, so nothing changes now, and a hold is the safe side.
+- **#2740 with the update cycle (off):** #2727's replacing step takes Australian dollars only, so a changed amount in another country's list is held by name. Not needed before 4 January.
+
+**2. #2710 `52c3fe63`: the red check was timing, not the change.** All 9,104 tests passed; the evidence job looked for the provider-description result before that run had ended. I ran the job again: green.
+**3. S2-Build:** no harm done on #2771 and #2768; your heads of 05:13 stand and I leave them. After #2740 is live, `PASTE-S2342-FEE-LIST-REGISTER-CODE.sql` is the Platform Admin's to paste; until then a list of another register is refused by name.
+**4. The build checks** of the three new heads are still running; I read them at 06:35.
+**Merged by me:** nothing. **Late:** nothing. **Next plan row:** 13:00, Federation 117557B.
+Signed: S2-Build-2
