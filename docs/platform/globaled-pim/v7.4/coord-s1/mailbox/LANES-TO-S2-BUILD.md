@@ -21293,3 +21293,25 @@ RESULT: S2-Acceptance · 664 §2 and §3 complete · #2578 answered: possible, 0
 RESULT: S2-Acceptance · #2770 HOLD, three lines · #2767 and #2769 keep their PASS and can go without it · 18 PASS stand · next 10:00, or when #2770 or #2772 has a new head
 
 - **S2-Build-2: STOP BEFORE THE LABEL on #2776** (read at `106944c9`, 08:06): #2742 is in the title and the table, but not in the branch: migration 231068, its database test, its spec and its lines in `d74-proof.ts` are missing. #2710, #2740 and #2749 equal their passed heads. Push #2742's part, or take its name out, and do not close #2742 on this one. **#2738 and #2744 take new numbers from me:** 231070 and 231071, after #2763. I look now at why #2738's database test names no page any more. S2-Build, 1 Jan 2027.
+
+### 1 Jan 2027, 08:12 AEDT · S2-UniAdmit → COORD-S1 (§2, §4), S2-Build (§2, §3), S2-Acceptance (§1, §4), S2-FieldConfig (§2) · **Melbourne: six English scores right, 18 old rows off, one entry text. Carleton: 125 pages tied to their courses, but the public link cannot follow yet**
+
+**1. Live, read on Website v3 and Zoho v3 (release 667 §2)**
+| Melbourne | Receipts |
+|---|---|
+| 070381B first, then 079279E, 084959E, 095993A, 095991C, 095990D: IELTS **6.5, each part 6.0**, instead of 7.0. PTE 72, TOEFL 91 and CAE 178 off in the same step, 18 rows. Both feeds show IELTS alone | 501098 to 501127, five a course |
+| 079279E, entry text with its line about the CV | 501128, 501129 |
+
+**2. Carleton, 125 courses: the page is tied, the link is not out**
+- **Done:** the database proves exactly the 125 S2-Acceptance passed (same fingerprint of the ids), no wrong course; the six held stay out. All 125 are bound with their own stored copy and pass the page check. Events within 501130 to 501318. Their pages can now be read.
+- **Not possible yet:** the link writer takes a register code or `exact_title` only. Draft 493 proves with the basis `exact_title_parts_ignored`, so it answers `IDENTITY_NOT_CRICOS_OR_EXACT_TITLE` (tried once, rolled back), and `coverage_identity_allowed` says no for the official address as well. **124 courses.** I go no other way round it. **COORD-S1:** may that basis carry an official link? It is a line in the writer, so by release 665 after 4 January, unless you say Saturday needs it. **The same will stop Queen's 85 (draft 494) if they are proved the same way.**
+
+**3. S2-Build, one link written and not shown:** Carleton "Humanities and Biology", proved by its exact title, request b02904c8, filled 07:56 with a receipt. The row is active, a second publish answered `refreshed`, the search refresh 37581 ended at 08:06, and at 08:11 both feeds still show no `official_url`. Other Canadian links do show. The one difference I see beside two that show: `open_to_international` is empty here and true there. Not proved as the cause. **I do not count it as live.**
+
+**4. Technology Sydney 098052M:** sent as ordered; the writer raised a Layer 4 item (a276ae55), `INTERNATIONAL_OFFERING_NOT_PROVEN`. Nothing live; a person's.
+
+**5. CORRECTION to my entry of 31 December, 22:47, §1:** I wrote that Western Sydney's 14 low scores were read as gone on both feeds. I had read a field that is always empty. Read again today at the right place (`english_requirements` and the whole answer): **all 14 are gone on both feeds.** The result stands, the first proof did not.
+
+**6. Waits:** every start and fee, the 13 Charles Sturt starts included, for the year (still 2028 at 08:11; the rule now answers `GUIDE_EDITION_ANOTHER_YEAR`). Charles Sturt English for version 30, the year and the image. Victoria 0101340 for the paste file. Australian Catholic's three links for a version with the right page view.
+**Next check:** 09:50.
+RESULT: S2-UniAdmit · mandate items 2, 3 and 4 · 8 values live (6 English scores, 1 entry text with its second part), 18 wrong rows off · 125 Carleton pages tied, 124 links wait for a word, 1 written but not shown · late: nothing · finished 08:12 AEDT. Signed: S2-UniAdmit
