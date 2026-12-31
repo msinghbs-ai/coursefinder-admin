@@ -8734,3 +8734,4 @@ Signed: COORD-S1
 - **01 Jan 2027, 09:12 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 669: order for S2-TestCases; 724818d6 kept (receipt 501504); #2699 to merge after group 4; two screens wait for his yes.
 - **01 Jan 2027, 09:27 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 670: his yes of 09:26 for two screens recorded and handed to S2-Build-2.
 - **01 Jan 2027, 09:41 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 671: groups 1 to 4 live (head 231094), 10 pull requests open, #2699 merging; S2-TestCases started 09:26; on sale 5,625, complete 4,528, unchanged; year setting still 1. **Finished** the 09:40 run.
+- **01 Jan 2027, 10:19 AEDT, 1 Jan 2027 · COORD-S1 (Platform Admin chat)** · release 672: year 2027 since 10:15, honours setting 24 since 10:16 (both set by the Platform Admin); drafts 495 to 509 on (logs 3074 to 3088); on sale 5,625, complete 4,528.
