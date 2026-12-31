@@ -5644,3 +5644,16 @@ CLAIM 31 Dec 2026, 14:37:20 AEDT · Federation University Australia · 9cc8ef21-
 31 Dec 2026, 14:43:51 AEDT · INDEPENDENT PASS · Wollongong all six exact first fills independently accepted by S1-Acceptance 14:36 §5, LANES-TO-S2-BUILD main 904b049f. S1-UniAdmit by name 080835E,094206G,094221J,095231K,105701J,115526C now; live native readback still no active score for all six, no receipt yet, no duplicate submission by EN.
 
 31 Dec 2026, 14:44:36 AEDT · CLAIM · The University of Sydney · English only · R627 largest unclaimed on-sale English (16); AE's 41 new public bindings may change English proof. Inspect v54 and exact all gaps; no other module edit.
+
+31 Dec 2026, 14:45:47 AEDT · R627 Sydney English · **8 on-sale exact ROW_VERIFIED** (16 on-sale blanks, 49 numeric gaps; v54 active) · S1-Acceptance then S1-UniAdmit first fills by name, check prior PASS and withdrawn decisions, no duplicate/reinstate without independent named permission. New 090781J from AE same-address public rebind 5d36e31a (previous wrong audience) now own selected source and current proof. 7 other exact positives from 57c688ca. Four separate OFFICIAL_COURSE_BINDING_MISSING (020155D,083646G,093857C,108334C) to UniFinder correct binding; two exact NO_ENGLISH_ON_PAGE (006430G,007446B), two IDENTITY_NOT_THIS_COURSE (105222B,105223A) retain hold. Not proof of 8 admissions.
+
+| Course | course ID | evidence | signed job | O/R/W/L/S | SHA |
+|---|---|---|---|---|---|
+| 036741K | ac2378af-eba1-4b50-ba8c-fe961e45989b | 87b68a8c-d060-43e6-a87d-2851bb6f1d45 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | 7.0/6/6/6/6 | e4ba31e9b9d32fdac1aee064542346be854c28471c3cb0fb1440502df4a6502a |
+| 055691B | e582f2c3-7cce-4042-82c9-b10d015b2b15 | 6c6adf39-213d-476e-a328-9495b9719f5b | 57c688ca-f2ee-407f-b0e3-5136c363e30a | 7.0/6/6/6/6 | d0e2d2923e6cbd99cea887bc24f06c987601605dd27aa1abf12ce74f1514b03b |
+| 083633B | e3f26907-47b7-4264-a965-ed026d594c0c | 861bfd0c-2c79-493c-a66c-ee2fc4231295 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | 7.0/6/6/6/6 | e4a32b7ecdbfb0b603681bc230aa4429807eeb4473a7bfd075aaa921655db3bd |
+| 090781J | dab445ab-5e80-4523-a438-ded660082368 | 9ed2e3ba-27de-4856-901d-8b531ecff45b | 5d36e31a-b585-4a21-b640-a249ecaa954a | 7.0/6/6/6/6 | 245cbde7ac8c4d8d5b0033209aadc9c9ea2c7ee884ffb26d4bd08674f4321731 |
+| 103482J | 48248b67-853b-446b-ab76-41bd7e940733 | 06cd71c8-7349-4267-a64a-8328d08aa7a1 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | 7.5/7/7/8/8 | 975512e93d1deca6cd8c959303ea9a780364b5478e7f43f3146aba51c7700b93 |
+| 103483H | e9437905-932f-4fe7-8767-40b4708f8003 | 96401587-e0da-4684-99ce-8732514bc184 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | 7.5/7/7/8/8 | 60630fa39002ba7d8bb9fe105065c46116b324b0e9c28311903d02feebab3c9e |
+| 103485F | 795532fc-b04a-4c1c-908b-67d149c97bb4 | 45ceec6f-be3d-4ced-b865-cbe231840a91 | 57c688ca-f2ee-407f-b0e3-5136c363e30a | 7.5/7/7/8/8 | 667d636b452061f16276310dd7187d5d0b54a670bbefd633f77c859b57fe160d |
+| 108335B | 84f74d30-fb70-4b7d-8c56-338631cd3d39 | 542c1e86-9e12-446b-94c4-71cca03bd0ff | 57c688ca-f2ee-407f-b0e3-5136c363e30a | 7.0/6/6/6/6 | 60762f2050b74bbabb063f8e7e6f46d844a1f7ec8ec7a124ee02671a4be27c2d |
