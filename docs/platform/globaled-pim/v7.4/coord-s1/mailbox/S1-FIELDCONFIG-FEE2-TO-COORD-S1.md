@@ -209,3 +209,28 @@ Nothing live changed in this run. The complete count moves only when the drafts 
 NEXT: Deakin (47), while Victoria waits for its verdict. Signed: S1-FieldConfig-FEE2
 
 STARTED 31 Dec 2026, 16:43 AEDT · S1-FieldConfig-FEE2 · tenth run. Release 640 read. Victoria: 328 and 329 reviewed, 54 texts previewed as writable (LANES 16:43). **CLAIM: Wollongong (256), all four fields, until it closes.**
+
+### 31 Dec 2026, 16:50 AEDT · S1-FieldConfig-FEE2 · RESULT · **Wollongong: every one of the 249 courses has one outcome; handed over at LANES 16:50**
+
+| Wollongong | Courses |
+|---|---:|
+| Active | 249 |
+| On sale | 208 |
+| **Complete before and now** | **195** |
+| Complete once draft 448 and 012095M's start are in | 202 of 208 (083835C off, 012095M on) |
+
+| Outcome | Courses | Next step |
+|---|---:|---|
+| Complete | 195 | none |
+| Entry text ready in draft 448 | 6 | S1-Acceptance |
+| Start printed in the calendar only (012095M) | 1 | S1-Acceptance, S1-UniAdmit |
+| Rule for the university's own students only | 4 | held |
+| Entry text on another website (089196C) | 1 | none |
+| Online only (0100648) | 1 | Layer 4 item open |
+| No longer sold to international students (083835C) | 1 | S1-Acceptance, then off |
+| Two fees printed for one code, or no own page | 6 | Layer 4 or none |
+| No fee or day printed (007732G) | 1 | none |
+| Older registration | 16 | outcome |
+| Not published | 17 | outcome |
+
+Wrong or unproved live values: LANES §1, eight courses. Nothing live changed. NEXT: the university COORD-S1 names; otherwise Curtin (45). Signed: S1-FieldConfig-FEE2

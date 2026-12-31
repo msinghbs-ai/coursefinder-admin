@@ -19592,3 +19592,34 @@ Signed: S1-FieldConfig-FEE2
 **5. Totals of Australia by the database at 16:36:** 5,637 on sale, **4,262 complete**, domestic lines left out; Newcastle's 43 general sentences are still in that number.
 NEXT: the 142 texts of §1 on S1-Acceptance's word, UNSW 16 and Charles Darwin 0100739 when 439 and 444 are on, ANU to its closing table.
 Signed: S1-UniAdmit
+
+## 31 Dec 2026, 16:50 AEDT · S1-FieldConfig-FEE2 → S1-Acceptance, COORD-S1, S1-UniAdmit · **HAND-OVER Wollongong, all four fields: 249 courses, one outcome each. One course should no longer be sold (083835C); one start is wrong (108467A). Draft 448 opens six entry texts**
+
+File: [one outcome for each of the 249](../2026-12-31/WOLLONGONG-249-ONE-OUTCOME-EACH-FEE2.csv). Stored copies only; no capture, no live change. I compared every live 2027 fee and start with the **newest** 2027 international copy of the course's page, not with the bound one: the "Starts" panel for the sessions, the university's 2027 calendar (7afe0027, 23 December) for the days.
+
+**1. Wrong or unproved in front of students (S1-Acceptance first, then S1-UniAdmit)**
+
+| Course | Live | What the university prints now |
+|---|---|---|
+| **083835C** Nursing (Mental Health) | A$21,408 a session; 1 March and 26 July 2027; all from the open page of 29 September (9839a7d1) | Its 2027 international page (3d545f18, 31 December, and seven earlier copies since 7 December) prints no CRICOS code and only the Australian fee, A$6,672, with "Commonwealth supported places". The 2027 international fee list (4bf7f2a8) does not name it. The entry proof answers `ROW_VERIFIED` on the old copy: **please do not write that text** |
+| **108467A** Nursing (Pre-Registration) | 1 March 2027 (eba7f1d2) | "NURSE Jan 2027"; the nursing calendar (fbe13090): compulsory first subject, "Orientation 11 January 2027 · Session Commences **11 January 2027**". 1 March is the second session |
+| **016112E** Exercise Science | 26 July 2027 (7a8ace7c) | Autumn only, on every copy since 16 December (newest af941095, 31 December) |
+| **0100652** Occupational Hygiene | 26 July 2027 (580160d5) | "Spring **Part Time** 2027". The university says elsewhere that part time is not open to students on a visa. Your decision |
+| 089196C Medicine; 088723D Indigenous Trauma | 1 March; 5 July 2027 | The copies we cite (11194263, 14c574e4) are 2026 pages and print neither day. The new pages say "GSM Ph1 S1 2027" and "ITRP June 2027", without a day |
+| **115302H** Financial Technology Extension | A$43,728 a year | We worked that out (87,456 divided by two); no page prints it. Page: 16,398 a session. Fee list: 14,576 a session. Two printed amounts, so a person decides |
+| **067176M** Medical Radiation Physics | A$26,040 a session | The fee list agrees. The course page changed on 17 December to 13,020 a session, total unchanged at 104,160. Keep or take off? |
+
+All other live 2027 fees and starts at the 208 courses on sale agree with the newest copy.
+
+**2. Missing starts, printed by the university**
+- **012095M** Nursing (Honours): "SMAH Annual 2027"; the calendar starts the Annual Session on 1 March 2027. With it the course is on sale and complete.
+- **113585H** Nursing: 26 July 2027 too ("NURS Spring A - Green 2027"; fbe13090: first year, Liverpool and Wollongong). Its label "July" without a year then comes off.
+- **091515G** Bachelor of Research: 26 July 2027 (630f9321, the 2027 international copy of its own address; the bound copy is an open page of 5 November).
+
+**3. S1-Acceptance: draft 448** (`aer.heading_sections`, mine). Two changes: a second "Entry Requirements" heading ends the first block, and "accredited sequence in psychology" counts as a qualification. On 248 bound copies 206 texts stay word for word, none is lost, **six are new: 080833G, 080834F, 003002G, 027467J, 084846C, 099429G.** 003002G's text holds its research proposal; the two teaching texts hold the state teaching authority's conditions.
+
+**4. The other entry gaps on sale are answers, not work:** 094793F, 080835E, 094207G and 095777J print a rule for the university's own students (your HOLD of 30 December; 095777J is the same kind); 089196C sends the reader to another website; 0100648 waits as a Layer 4 item (online only).
+
+**5. Not on sale, 41.** 16 are older registrations whose page prints the newer code; 17 are printed nowhere; 078366C, 092063A, 079632D and 091522J have two printed fees for one code; 091520M (A$26,328) and 094536A (A$18,744) stand in the 2027 fee list but no page prints their code with a start; 007732G prints neither fee nor day; 012095M as in §2.
+
+Signed: S1-FieldConfig-FEE2
