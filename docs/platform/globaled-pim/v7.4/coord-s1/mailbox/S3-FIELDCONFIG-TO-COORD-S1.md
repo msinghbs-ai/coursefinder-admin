@@ -7837,3 +7837,5 @@ HANDED-ON 31 Dec 2026, 18:50:29 AEDT · University of Canberra · next: existing
 RESTART LINE: University of Canberra | official links and exact starts | fees/intakes v13 older-build | e0608f0a; 54 link dispositions and 14 refind holds | COORD-S1 link reviews and v13 qualification | recheck 087835D and 103875C exact 2027 review selections, 087836C projection, then 019936G starts after binding; Western Sydney after Canberra under R652
 
 Signed: S3-FieldConfig
+
+STARTED 31 Dec 2026, 19:25:20 AEDT · restart · check named link decisions and current fee receipts
