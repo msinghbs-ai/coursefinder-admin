@@ -1461,3 +1461,26 @@ Both first two codes match the provider local code and versioned current course 
 Capture d8447fee stored original PDF ed06d281-f3db-4a96-b120-02efc68fcd7e, SHA 24200bb1ed89c83d0ef8228474de9eecdd169578628d4fceeaceddf1773449c7. Crawl ledger charged one credit and plan balance moved 37888 to 37887. Close receipt f682f77f reports zero Firecrawl units in its own window; record the explicit crawl credit. Signed pdf_tables job 2baf8ee5 on confirmed build finished 1/1 via reuse, matching evidence hash. Its text contains 5,142 control characters and no readable annual fee heading. The visual source is legible but this signed result does not support automatic admission. No source registration or fee write. Exact independent referral 0d0d202c. Two register notes verified and entry tab read.
 
 University of Canberra | research fee conflicts, fee v13 and exact description corrections | fees v13 older build, intakes v19 current on 24c8a16be9c8 | PDF ed06d281/2baf8ee5; fee job 5f46bef9; description 8d193646 | independent 2027 fee source and exact disposition, fee qualification and governed correction receipts | check review of 055937G and 097118F, signed reader eligibility and approved correction receipts before any write; verify both v3 feeds
+
+### 01 Jan 2027, 17:56:45 AEDT · S3-FieldConfig · Canberra research fee schedule identity and scope
+
+01 Jan 2027, 17:56:45 AEDT · Canberra · Research schedule ed06d281 checked against all 12 printed code rows: no binding for the supplied full local codes. Five blank-fee active registrations are evidence leads only. Both signed extraction paths (b728677a and b6cf83cd) are unreadable; retain the two live amount conflicts and MXP001.1 band hold. Intake v19 current, fee v13 older build. Coverage unchanged, 0 admissions.
+
+Read both rendered pages of the [2027 international research fee schedule](https://www.canberra.edu.au/content/dam/uc/documents/future-students/ssaf/2027%20Research%20Tuition%20Fees%20for%20International%20Students.pdf). Values below are visual readings of the annual column, held for qualification or correction review. The five gaps are candidate links to active registrations, not a passed course binding. Website v3 and Zoho v3 show a regulatory fee and a blank official URL on all five.
+
+| CRICOS lead | Provider code | Printed annual rate | Exact blocker |
+| --- | --- | ---: | --- |
+| 035365D | 927AA.3 | A$37,500 | Current course URL blank; existing pin is a different online offering. |
+| 065103M | 958AA.3 | A$49,000 | No current course URL or reader pin. Historical identity alone does not bind the current schedule. |
+| 085964M | 303JA.2 | A$37,500 | No current course URL. Existing pointer is a policy document. |
+| 077741D | 254HC.2 | A$46,000 | No current course URL. Existing pointer is a generic research landing page. |
+| 077742C | 254LC.2 | A$35,000 | No current course URL; no evidence ID on existing research-system pointer. |
+| 055937G | 861AA.2 | A$37,500 | Existing annual A$28,500 on both feeds. Own page proves the full local code; independent conflict referral stands. |
+| 097118F | 380JA.2 | A$37,500 | Existing annual A$28,500 on both feeds. Own page proves the full local code; independent conflict referral stands. |
+| 102575A | MXP001.1 | Two cost bands | Low-cost A$37,500 and high-cost A$49,000 are separate annual rates; exact offering band unproved. |
+
+Read-only `fee_schedule_bind_v1` found zero course IDs when given the 12 full printed codes: five `code_differs_from_course_page` and seven uncoupled. The existing URL regex recognises only the base code. As a control, 861AA and 380JA resolved to 055937G and 097118F respectively, while 254HC and 254LC still did not resolve. This diagnostic does not authorise suffix stripping. Those first two current course pages have signed text 8be1697b on 2f5fa47f and 09c69881 with the exact full dotted code and the matching CRICOS. The native own-code pair reader has no configured Canberra pattern or signed fee pairs. The schedule itself has no registration. Keep the two amount conflicts for independent review.
+
+Same-byte read-back on capture ed06d281 (SHA 24200bb1ed89c83d0ef8228474de9eecdd169578628d4fceeaceddf1773449c7) showed that both the page-text result b728677a and the original PDF-table result b6cf83cd, reused by 2baf8ee5, contained control characters. No usable heading, code or fee proof in either signed result. The current existing route cannot advance the visual rows. No new capture, repeat read, rule, fee or other production data change. AU53 51 reader exceptions and 53 coverage rows. Canberra 182 active, 128 links, 74 fees and 105 dated starts. Fee v13 still NOT_BOUND_TO_BUILD; intake v19 current. 054178E remains unwithdrawn and visible in both feeds; wrong pins unchanged. Ten note updates on Canberra 2027 and AU53 verified; entry tab read. Pilot open PRs 8.
+
+University of Canberra | 2027 research fee schedule, v13 and exact description correction | fees v13 older build, starts v19 current on 24c8a16be9c8 | ed06d281 proofs b728677a/b6cf83cd; own-course text 8be1697b; fee job 5f46bef9; description 8d193646 | independent fee source and conflict decisions, fee qualification, COORD-S1 exact correction route | check current proof for the two exact conflicts and five blank-fee leads, then verify receipt and both v3 feeds
