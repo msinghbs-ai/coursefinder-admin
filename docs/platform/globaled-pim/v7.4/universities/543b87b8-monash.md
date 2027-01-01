@@ -1660,3 +1660,14 @@ Governed receipt `503780` at 08:04:35 AEDT confirms S2-UniAdmit withdrew the nam
 Website v3 and Zoho v3 for India and Nepal agree. Provider annual tuition for 2027 is gone, and intakes are empty. A$50,640 remains as the regulatory registered course total, with no fee year. The tuition history identifies that amount as regulatory and the response marks its annual figure as derived. The receipt applies to the provider fee only.
 
 Monash `0101140` still retains the existing row while the signed cognate-footnote clause waits for a governed atomic replacement. Link reviews `fbb49a77`, `7c0ca18a` and `dcaa2df2` remain pending. UniSC `096507A` still has zero live academic entry rows, and both India feeds return the contact-provider outcome. Held checks 0 → 0; §4b receipts 0 (the governed withdrawal is recorded separately); gain 0 courses; 0 new reader pages and 0 capture credits.
+
+### 2 Jan 2027, 09:41 AEDT · Release 703 delivery check
+
+The two active Monash courses with catalogue delivery mode `online` are **001461G** and **094379J**. Website v3 and Zoho v3 for India return only `on_campus` on both courses. The catalogue values alone do not prove delivery. The existing bound copies were checked with `page_text_v1` job `48a35e50-70ca-47e8-8390-d143c4abee92` on confirmed build `24c8a16be9c8`, target year 2027. Both results were fenced, with no failures or reuse.
+
+| CRICOS | Bound evidence | Result |
+| --- | --- | --- |
+| 001461G | `0bc42ac7-bf87-4e88-a96c-cfb645df7911` | 59 characters, “Business Administration (Digital) - B6029 - Study at Monash”. No printed CRICOS or teaching mode. |
+| 094379J | `3506d17b-407d-4566-8a05-061aab5f8c91` | 44 characters, “Project Management - B6025 - Study at Monash”. No printed CRICOS or teaching mode. |
+
+Both copies returned title text only. Keep the two delivery discrepancies unproved pending own-course delivery evidence and the decision on `Delivery-OwnPageFirst` under release 703 §6. No catalogue, binding, absence or admission write. The 102716D annual provider fee remains withdrawn, the legacy 0101140 entry row remains live pending atomic replacement, the three link reviews remain pending, and UniSC 096507A still has zero active entry clauses. Held checks 0 → 0. §4b receipts 0. Gain 0. Two stored reads, estimated US$0.0010, zero capture credits.
