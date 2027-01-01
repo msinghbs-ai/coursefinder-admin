@@ -22,8 +22,14 @@ S2-Build-2, 1 January 2027, 20:45 AEDT. Release 691 §4, `PRODUCTION-RELEASE-V74
 ## The one real risk: the copy's jobs start by themselves
 Supabase's guide says that the jobs of `pg_cron` and the calls of `pg_net` run as soon as the restore ends, and that they cannot be held back. So the first minutes count.
 
-- **What they can reach:** the copied settings still hold **production's** address. Production refuses such a call, because each carries a one-time code that only the copy knows. One job (`firecrawl-credit`) asks Firecrawl for the balance; it spends nothing. Alerts to people are off in the data already.
-- **What I have not proved:** that no job of the group runner (`rollup-scheduler`) reaches outside directly. 14 database functions can send a call; I did not follow each to its job. Before Sunday 09:00 I do.
+- **What they can reach, followed function by function on 1 January, 23:45** (23 jobs and the 38 parts of the group runner, each through everything it calls):
+  | Way out | Which jobs | On the copy |
+  |---|---|---|
+  | One single function to our own Edge functions | reader-dispatch, reader-silent-sweep, openrouter-balance, edge-response-harvest; in the group runner: admit-now, update-cycle-daily, monitor-refresh, portal-search-embed, admin-read-snapshots, website-exception-digest, workflow-dispatch | the address is still **production's.** Each call carries a one-time code that only the copy's database knows, so production refuses it. Refused calls will show in production's function log |
+  | Firecrawl, directly | firecrawl-credit | asks for the balance; spends nothing |
+  | The alert address, directly | platform-alerts | **closed:** both switches read off in the data (`alerts.delivery_enabled`, `alerts.webhook_enabled`) |
+  - The other 10 functions that can send a call are reached by no job that is on. There is no database link and no outgoing database hook.
+  - **Limit:** I followed calls written out in the function texts. A call put together from pieces at run time would not show.
 - **Therefore: be at the screen when the restore ends,** and run this at once, in the SQL editor **of the new project** (its name stands at the top of the page). It refuses on the live database: that server has been up since 2 December, a fresh copy has only just started.
 
 ```sql
