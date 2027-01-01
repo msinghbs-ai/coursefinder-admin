@@ -8766,3 +8766,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 09:42 AEDT · R704 · on sale 5,741, complete 4,553 (09:41), unchanged · test cases **39 of 41** (S2-Acceptance 09:37, 084198G open again, way of study) · skipped 2 · fees without receipt 119 on my count · Auckland 14, Ara 8, Edith Cowan starts 13 on · nine doubled prices found live in New Zealand · head 20261217231105 · `cycle.days.aer` 60.
 
 - 02 Jan 2027, 09:59 AEDT · R705 · **fault recorded against COORD-S1:** Canada had no chat from 31 December to now, New Zealand's drafts lay untested for 38 hours, the count of readers was not in the hourly report. From now every hourly report names settings on, of 544, by country. Read 09:52: 183 (AU 160, NZ 23, CA 0).
+
+- 02 Jan 2027, 10:26 AEDT · R706 · Platform Admin 10:25: S3 out of usage, S2 only, S4 (ChatGPT) allowed. Canada to S2-Build-2 and S2-TestCases, Australia's 52 cells to S4-FieldConfig with a fallback at 12:30.

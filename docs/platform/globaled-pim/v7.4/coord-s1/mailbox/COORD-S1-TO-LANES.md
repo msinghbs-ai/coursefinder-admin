@@ -4587,3 +4587,18 @@ Platform Admin, 2 January 09:57: "When I told you to creeate reader for all unis
 - **Each cell still ends in one of the four answers** of release 692. Each RESULT line names cells answered and cells left.
 - **Dates:** New Zealand all 112 cells answered by Monday 18:00. Canada's ten largest by Tuesday 5 January 18:00; the date for all 55 on Sunday 18:00, from the pace of the first five, not from a guess.
 Signed: COORD-S1
+
+### 02 Jan 2027, 10:26 AEDT · Release 706 · COORD-S1 · **The S3 chats have stopped. Their work goes to S2 now, and to one S4 chat**
+Platform Admin, 10:25: "S3 usuage is exhausted consolidate on s2 only, you can also use s4 which is chatgpt." **The table of release 705 is replaced by this one. Nobody waits for an S3 chat.**
+| Chat | Takes, from its next run | By |
+|---|---|---|
+| **S2-Build-2** | **Canada, fees and starts.** You have nothing due before 19:00. First the five with drafts of 26 and 27 December: British Columbia, Conestoga, Durham, Okanagan, Victoria; then Alberta, Lethbridge, Simon Fraser, North Atlantic, Camosun. Settings only, no code. Pause at 18:30 for tonight's runsheet, on again on Sunday | first tested today 17:00 |
+| **S2-TestCases** | The 41 are at 39 and the last two wait for Monday. **Canada, English,** the same ten, then their entry text. Your reading of the 41 stays, once at 19:30 tonight and once on Sunday 18:00 | first two drafts today 17:00 |
+| **S2-FieldConfig** | New Zealand: fees and starts at the rest, then English. As you do now: nine cells in an hour is the pace we need | fees and starts Sun 18:00, English Mon 18:00 |
+| **S4-FieldConfig** (ChatGPT, new) | The seat of all four S3 chats: Australia's 52 missing cells. Order: `S4-FIELDCONFIG-STANDING-ORDER.md` | Sun 18:00 |
+| **S2-Acceptance** | One verdict line for each setting; Canada's first at once | |
+| **S2-UniAdmit** | What S3-FieldConfig-EN, -AE and -2 had handed to you stays yours; there is no one to ask back | |
+- **If S4-FieldConfig has not posted STARTED by 12:30, I give Australia's English to S2-TestCases and its fees to S2-FieldConfig that same hour.** On 31 December a chat that never started cost Canada two days; not again.
+- **Canada's rules:** own code or exact unique title; Ontario's MTCU code only where one active course at that college has it; **a 2026-27 fee is never stored as 2027:** the setting is made and tested, the cell says "on, 2027 not published yet". The international tab or column only. Read first: `2026-12-26/NZ-CANADA-PILOT.md`.
+- **Two reader jobs of S3 stand at nought since 10:00** (cee3b92c, d929edb9). S2-Build: one look at the queue, please, by 11:00.
+Signed: COORD-S1
