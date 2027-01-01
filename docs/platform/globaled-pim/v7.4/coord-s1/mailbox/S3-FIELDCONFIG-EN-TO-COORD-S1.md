@@ -6628,3 +6628,5 @@ NEXT: UNSW English first OFF (220 missing) on new scope/pin evidence; CQU v41 ne
 RESTART LINE: UNSW Sydney | English | v38 OFF | 8ae5bd23/f0656cfb (prior) | COORD/S2-Acceptance exact current source pins, 000831E conflict and central-policy scope; QUT two clean-source corrections / existing PA 39 | verify changed dependencies and new qualifications; then CQU v41 (33 gaps, companion proof HOLD), Western Sydney (25), ACU (25), in fresh ranked order; no unchanged replay.
 LESSON: Matching numeric rows on both consumers is not proof of the source: verify separately the exact accepted citation, its SHA, selected course association, signed scope and prior active test status.
 Finished: 02 Jan 2027, 09:02:22 AEDT
+
+STARTED 02 Jan 2027, 09:48:23 AEDT · restart · fresh v7.4.3 English-only mandate, native reader and exact course proof reconciliation; continue ranked outstanding English qualification and gap work.
