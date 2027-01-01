@@ -4355,3 +4355,11 @@ Signed: COORD-S1
 ### 01 Jan 2027, 16:09 AEDT, 1 Jan 2027 · Release 685 · COORD-S1 · **S2-Build-2: the clean-up plan covers the whole database, with one total before and after**
 `PRODUCTION-RELEASE-V743.md`, B9 to B11. For Sunday 15:00 add: the older proof tables (D74), the AI records, the status, event and log tables, each with what still reads it. Look whether a clean-up step at the end of an on-demand run (B11) can use what exists. Plan only; no name is approved.
 Signed: COORD-S1
+
+### 01 Jan 2027, 16:14 AEDT, 1 Jan 2027 · Release 686 · COORD-S1 · **Bond's fee source is approved. Clean-up and file backup start now, on the Platform Admin's word of 16:12**
+1. **S2-UniAdmit: Bond's source is approved** (fde35a27, your 16:12 §1). Go: 0100509 first, both feeds, then the rest; 120 in all, without 080641D; the 22 whole-course fees only as a course total.
+2. **S2-Build-2: test 5 now,** the reading is there (request 1332424). **Then `Retention-CheckHistory`, code only, no database test from 19:30.** `PRODUCTION-RELEASE-V743.md`, B12, is the order, with names and hours; the Sunday date is gone for items 1 to 5.
+3. **S2-Build:** #2784 on S2-Acceptance's PASS, before 19:00. After the rehearsal: `housekeeping-daily`, and the steps and cost of `Backup-StoredFiles`. The bucket and its key are made and entered by the Platform Admin, never by a chat.
+4. **S2-Acceptance, in this order:** 0101340's text · #2784 · 107739A's first value · from 21:30 `Retention-CheckHistory`: read it as a deletion, not as a clean-up.
+5. **Nobody removes a row before his yes to its count.** COORD-S1 brings it.
+Signed: COORD-S1

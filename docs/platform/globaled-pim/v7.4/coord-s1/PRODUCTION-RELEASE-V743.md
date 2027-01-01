@@ -63,6 +63,20 @@ The nightly database backup holds the list of files, not the files (Supabase doc
 
 **Backup is not one of the nine modules; it stays a platform service.** Database: Supabase, each night. Settings: `settings-backup-daily`, works (last 1 January 06:50, 61 kept), shown on Settings › Backup & restore. Files: nothing yet (B10). Proposal: new files only, copied each night to storage outside Supabase, with last copy, count and a test restore on the same screen. It needs his choice of place and his keys.
 
+### B12. Order of work (Platform Admin, 1 January 16:12, `PA-2027-01-01-1612`; takes the place of the Sunday and Monday dates in B9 to B11)
+| # | Name | What | Author | READY | Live and run |
+|---|---|---|---|---|---|
+| 1 | `Retention-CheckHistory` | `pilot_write_outcomes` keeps the newest check of each receipt and every check where the result changed. Counted 16:12: **860,827 rows, about 1.1 GB, only repeat the result before them.** The table is append-only by design (s1620): that guard stays for every other caller, and only this route may take off such a repeat, in batches, with one receipt a batch | S2-Build-2 | Fri 21:30 | Sat 02:00 to 07:00 |
+| 2 | `housekeeping-daily` on again | job log older than its setting of 3 days: **454,238 of 493,343 rows**; used codes; the group runner log older than 14 days | S2-Build | Fri 21:30 | Sat 02:00 to 07:00 |
+| 3 | `Retention-Readings` | newest reading of each page and route; page text only behind a live value, a receipt, a qualification or an open item. **First a read-only proof:** every reader of this table listed, and a page without text gets it again from the bucket | S2-Build-2 | proof Sat 06:00 | one university first, then all, after the delivery |
+| 4 | `Retention-OnDemandLastStep` | rules 1 and 3 as the last step of an on-demand run, for that university, after UniValidate | S2-Build-2 | after 3 | after the delivery |
+| 5 | `Backup-StoredFiles` | new files of the four buckets to Cloudflare R2 each night; `provider-assets` and `archive` first; last copy, count and a test restore on Settings › Backup & restore | S2-Build | steps and cost Fri 22:00 | when the Platform Admin has made the bucket and put its key in himself |
+| 6 | The other groups (D74 proofs, AI, status, events) | what reads each, then a count | S2-Build-2 | Sun 15:00 | on his yes |
+
+- **Rehearsal 2 and the delivery go first.** Nothing of this runs from 19:30 until the rehearsal ends, nor from Saturday 10:00 until the delivery has been read at 19:00. What is not passed by Saturday 07:00 waits until after 19:00.
+- Each name: S2-Acceptance's PASS at its exact head, a rolled-back test, and a backup of the night before that is listed.
+- **Each removal shows its count first and needs his yes to that count.** Numbers of days are settings.
+
 ## C. Repositories
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
