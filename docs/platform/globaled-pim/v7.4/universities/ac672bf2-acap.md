@@ -188,3 +188,5 @@ Owner: S1-UniFinder-Pages to retain the official PDF through the approved route;
 |121340G|none|—|—|empty|hold|
 |121341F|9117cee2-aa6a-4c71-9fd2-2b916936230e|d7e1644c57ea3f4583b7118a28a5a94ea5ebb9f6935cf36ca828e6decfc60f00|121341F|6|own/int'l|
 
+
+02 Jan 2027, 04:30 AEDT · EN independent decision / actual receipt readback: 04:21 independent PASS v4 scoped 16 own-primary-code courses, no value changes; four seven-digit code cases held pending shared identity repair, skills-only 084932E not qualified. OFF pending exact COORD switch. Sheet English note and board H exact readback; no EN mutation.
