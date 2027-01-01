@@ -8762,3 +8762,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 07:42 AEDT · R702 · on sale 5,741, complete 4,550 (07:40), unchanged · test cases **40 of 41** (S2-Acceptance 07:31) · skipped 2 · fees without receipt 109 on my count · Avondale English 16, drafts 519 and 520 on · head 20261217231105 · `cycle.days.aer` 60.
 
 - 02 Jan 2027, 08:42 AEDT · R703 · on sale 5,741, complete **4,553** (08:41, +3) · missing: fee 4,554, start 4,542, English 1,346, entry 5,083 · test cases 40 of 41 · skipped 2 · fees without receipt 117 on my count, 100 on S2-Build's · Auckland fees 12, drafts 521 to 523 on · head 20261217231105 · `cycle.days.aer` 60.
+
+- 02 Jan 2027, 09:42 AEDT · R704 · on sale 5,741, complete 4,553 (09:41), unchanged · test cases **39 of 41** (S2-Acceptance 09:37, 084198G open again, way of study) · skipped 2 · fees without receipt 119 on my count · Auckland 14, Ara 8, Edith Cowan starts 13 on · nine doubled prices found live in New Zealand · head 20261217231105 · `cycle.days.aer` 60.

@@ -790,3 +790,5 @@ He asked at 10:51: "Run the last sql paste and ask questions with recommended ch
 - **The 20-row limit** is for rows that go down. A replacement in the same step and a first value are not down (release 701, point 4).
 
 - **02 Jan 2027, 08:42 AEDT, release 703, COORD-S1, general engine fixes only, after the sign-off of 4 January:** `Swap-SameCopyOnPass`, `Swap-AddTestBesideTest`, `FeeYear-TwoYearLines`. Not named: `Delivery-OwnPageFirst` (the frozen v2 feed, to the Platform Admin on 4 January).
+
+- **02 Jan 2027, 09:42 AEDT, release 704, COORD-S1, general engine fix, after the sign-off of 4 January:** `FeeYear-EndDateIsNotAFeeYear`.
