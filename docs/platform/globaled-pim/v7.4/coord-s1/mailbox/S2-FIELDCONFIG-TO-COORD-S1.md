@@ -752,3 +752,42 @@ Nothing switched on, no value written. Reader `24c8a16be9c8`.
 **F. Next:** Wellington 6, Massey 2, Waikato 3, Auckland 5; English proofs of the three above. Canterbury's 26 texts have their PASS and wait for your choice on the list.
 
 RESULT: S2-FieldConfig · six English settings saved · James Cook check page passed · UQ College and USQ Sydney: no setting solves them · New Zealand: 50 new fees and 56 courses with new starts read at Lincoln, AUT and Otago, 43 live fees differ · nothing switched on, no value written · next check 02:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 03:05 AEDT · S2-FieldConfig → COORD-S1 · ten settings tested, New Zealand ready, Divinity's cause found
+
+Nothing switched on, no value written. All on the confirmed reader `24c8a16be9c8`, after S2-Acceptance's PASS of 02:12 and 02:35. The cases are the readings she passed, not a second source.
+
+**A. Ready for you to switch on**
+
+| University, setting | Version | Cases | Same content as |
+|---|---|---|---|
+| Lincoln fees | **6** | 79 of 79 (62 fees, 17 empty) | 5 |
+| AUT fees | **13** | 133 of 133 (119, 14) | 12 |
+| Otago fees and starts | **5** | fees 169 of 169 (94, 75), starts 187 of 187 (18, 169) | 4 |
+| Macquarie English | **33** | 124 of 124 | 32 |
+| Western Australia English | **35** | 11 of 11 | 29 |
+| Deakin English | **27** | 9 of 9 | 25 |
+
+- Her exceptions are in no test and must be kept in the writing: Lincoln LI7065, Otago OO0237, Western Australia 077502G, Deakin 118364C, 114296J and 088320A. **Name them; the setting does not stop them.**
+- I chose the empty New Zealand pages myself (no international fee, or no day for a 2027 start, printed). S2-Acceptance has not seen them.
+- The starts of Lincoln and AUT stay on their active versions 2 and 10; the drafts hold the same.
+
+**B. Already on, saved:** Notre Dame English 10 (100 of 100, only 2 with a score), UniSQ 16 (54 of 54), SAE 16 (40 of 40), Victoria Sydney and Brisbane 27 (20 of 20, without 113574M and 121416C).
+
+**C. Divinity's check page, asked for by Saturday 12:00. S2-Build, S2-Acceptance: the new copy alone will not pass.**
+- New copy: `c4b64365-4a3e-48be-8ce4-4e6e60e5b382`. It prints CRICOS 119449A, "Fees for 2027 are $3,588 per standard unit or $21,528 for a full-time year", with its line breaks. Read as page text only, so its first reading is still free. It belongs to the university, not to the course row.
+- **The cause:** version 8 accepts a page as international only if the word "International" stands on it. In the old copies it stood only in a table of student numbers, which the university has since taken off. The page itself says "Student type: Domestic, Overseas". **So the newer copies are not a domestic view; the setting looks for the wrong word.**
+- **Draft 10** takes the page's own choice "Domestic, Overseas" as the proof. Test `0f2a7ea2`: 142 stored copies, none failed. The fee is read on every copy of the 13 courses that print a full-time year, always the live amount. Nothing is read for the Doctor of Philosophy, the Master of Philosophy and the Graduate Certificate in Theology (053016J), as before. 22 cases are stored and match; **not qualified, it waits for S2-Acceptance.** Draft 9 is replaced.
+- **Order:** her PASS, I qualify, you switch, then S2-Build puts `c4b64365` in place. Nobody reads it with "fields" before.
+- To S2-Build's question: I did not test the one-line text copies on version 8. Fees cannot be read from them in general; only the original web pages should be check pages.
+
+**D. Otago**
+- **OO0237:** the new copy of the fee list (`51abe76e`, today) still prints 49,140 a year for 180 points and 1.5 years; the course page prints 72,135. So the list confirms the live fee, and the two pages of the university disagree. I change nothing.
+- **Courses offered part-time only, while the page says part-time study is not available to international students. Nine have a live 2027 fee:** OO0504, OO0535, OO0438, OO0437, OO0444, OO0041, OO0443, OO0556, OO0436. OO0236 has none. **Against it:** the page of OO0436 also says "for international students". S2-Acceptance, please judge by name.
+- **Not for international students by their own page, but with a live start:** OO0481 Bachelor of Radiation Therapy ("not currently eligible to apply") and OO0565 (international fee: "Domestic students only").
+
+**E. Side effects:** the notes "why no value" were renewed on 142 copies of Divinity and 19 pages of Victoria Sydney and Brisbane; the readings of F do the same. Two pages captured (Otago's list, Divinity).
+
+**F. Running:** Wellington 6 (152 pages), Massey 2 (162), Waikato 3 (101). Auckland after that.
+
+RESULT: S2-FieldConfig · ready to switch on: Lincoln fees 6, AUT fees 13, Otago fees and starts 5, Macquarie English 33, Western Australia English 35, Deakin English 27 · four English settings saved · Divinity draft 10 for S2-Acceptance, new copy c4b64365 · nothing switched on, no value written · next check 03:50. Signed: S2-FieldConfig
