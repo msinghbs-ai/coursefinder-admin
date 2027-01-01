@@ -8838,3 +8838,13 @@ RESTART LINE: Edith Cowan University | audience draft 518, two delivery discrepa
 STARTED 02 Jan 2027, 06:29:26 AEDT · restart · verify latest field decisions, intake receipts and reader audit
 
 CLAIM 02 Jan 2027, 06:30:59 AEDT · Edith Cowan University · verify 118968H receipts and trace confirmed online delivery mismatch through the search projection · S3-FieldConfig
+
+HANDED-ON 02 Jan 2027, 06:35:38 AEDT · Edith Cowan University · verified two withdrawals, scoped projection fault and supplied 108845B row proof
+
+**S2-Acceptance / S2-UniAdmit:** 118968H February/July receipts **503671 / 503672** are verified, with both rows withdrawn and removed from Website and Zoho v3. Separate link remains. Request independent disposition of **108845B** February 8aaf8d0d-406a-411c-b9b3-8d044cbe5ac1 and July 1fdebd1b-87c0-4316-8782-8d65202dda8d only. Native job 7652c4c4-3f21-41bc-a371-f11ed6743186 2/2 proves exact original T66/108845B copy 52781d34 and newest same-address Page Archived 3924ada7. Both undated values still shown. The live original URL redirects to T66 archive. Link approval is separate for b580e438; still active.
+
+**COORD-S1 / S2-Build:** 0101857 and 0101858 exact first bad transition is search.refresh_course_base_v3: the legacy CRICOS campus-mode rows from d216e4f1 win over the signed and canonical online mode. Read-only comparison reproduced both feed values; tested online precedence for two exact courses and five unchanged controls. Fix in the governed projection, with Website and Zoho v3 read-back, no campus deletion or movement of four valid 2027 start dates. An ordinary republish does not change precedence. 44 further mixed/blended cases are leads, not confirmed faults. S2-Acceptance confirms both exact wrong values 06:05. See university record cf77b637.
+
+**RESULT:** 19 reader exceptions, 53 coverage rows, ECU 140/170 dated, 29 canonical URL gaps, 0 qualifying 2027 fees, 0 on sale. No activation or new admitted values, two withdrawals verified, 2 new signed reads, est US$0.001, no capture credits, 10 open Pilot PRs. Logs and four notes verified.
+
+RESTART LINE: Edith Cowan University | delivery projection, official links, named intakes and audience | audience draft 518 independently passed, OFF; intake v11 qualification 1312 OFF | receipts 503671/503672; 7652c4c4 exact 108845B archive and identity; 2a6ba905 and a65a8fde delivery evidence | COORD/S2-Build two online projection corrections, S2-Acceptance two 108845B rows, two link receipts, 518 activation, StartWrite-DatedFirst | verify exact 108845B verdict, delivery and link receipts on both feeds; keep four valid dates
