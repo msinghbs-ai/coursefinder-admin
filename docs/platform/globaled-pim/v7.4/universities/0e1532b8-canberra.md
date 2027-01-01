@@ -1528,3 +1528,36 @@ Both live audits reran. READER-STATUS: 51 exception rows. FIELD-COVERAGE-ALL: 53
 Both v3 feeds still show A$28,500 annually for 055937G and 097118F and the wrong nonblank description for 054178E; pins 338ddcc1 and 25bb6a06 are unchanged. Zero fills, replacements or withdrawals this check. Zero capture credits. Outbox review notice 88a47df3. Verified the same lesson in the Canberra 2027 and Field Configuration AU53 register notes.
 
 University of Canberra | fee v20 and exact description correction | fee v13 older build, fee v20 draft, intakes v19 current | 4aac7c93 inline; 74 same-copy fee text checks; description 8d193646 | rehearsal end, signed saved-version fee proof and independent exact decisions | test 0100504, 059330F and 089733E as unchanged controls, then verify authorised receipts in both v3 feeds
+
+### 01 Jan 2027, 19:51:27 AEDT · S3-FieldConfig · Fee-only v20 control gaps resolved in read-only candidate
+
+01 Jan 2027, 19:51:27 AEDT · Canberra · Fee draft v20 remains held by S2-Acceptance. Diagnosed all three static gaps: 0100504 has a numeric seven-character CRICOS; 059330F and 089733E use University of Canberra College rather than Faculty of. The revised regex matched 72 unchanged annual fees and the two exact A$37,500 corrections across 74 signed texts. Three stored no-fee controls still returned no-match. Read-only candidate; native saved-version test after rehearsal, no fees written.
+
+S2-Acceptance's HOLD stands. Three exact static misses have two causes: 0100504 ends in a digit, which the v20 character class excluded; 059330F and 089733E print University of Canberra College in the CRICOS row where v20 required Faculty of. The proposed revision broadens only those two literals/classes, preserving the visible exact CRICOS row and annual target-year quote. Compared 74 current 2027 canonical annual fees against non-truncated signed text on their exact evidence hashes. v20: 69 unchanged, 2 intended changes, 3 no-match, 0 multiple matches. Candidate: 72 unchanged, 2 intended changes, 0 no-match or multiple matches. Separate same-copy checks retained the two A$37,500 research values and no amount on three negatives (338ddcc1 wrong identity, eef15fb3 per unit, 32805948 no eligible annual line).
+
+```text
+CRICOS code\s+(?:Faculty of|University of Canberra College)[^\n]{0,190}?\bView teaching periods [0-9]{6}[0-9A-Za-z]\s+Fees Academic entry requirements English language requirements AQF level\s+Per Unit(?: Per Annum)? Full Course(?: 20[0-9]{2} : \$[0-9]{1,3}(?:,[0-9]{3})+ per year){0,2}? {year} : \$([0-9]{1,3}(?:,[0-9]{3})+) per year
+```
+
+Prepare the following 14 exact copies for the after-rehearsal saved-version test. The existing `svc_ondemand_submit_v1` manifest sets mapping_version only on exact JSON equality with a saved version. Submit the persisted JSON assigned to the provider after the revised draft is saved, then verify manifest version, state, build, hash and all controls before the independent review. Job 4aac7c93's inline mapping had both version and state null.
+
+| Printed CRICOS | Stored evidence | Expected 2027 annual AUD |
+| --- | --- | ---: |
+| 055937G | b514372f-9301-4435-bcbc-b41c2b0f2a10 | 37500 |
+| 064327C | 338ddcc1-74b5-48c0-bfaa-74819ff6146a | No fee |
+| 064327C | eef15fb3-58c9-4062-b41f-5bad49b91937 | No fee |
+| 081005B | 32805948-22f1-48e9-9143-68026940dd13 | No fee |
+| 088692F | 398b7b25-3100-48e3-b6d0-187131cedb79 | 36000 |
+| 097118F | 27d152f5-7eb7-48e7-bbee-ec7dfb7c6dd6 | 37500 |
+| 099011A | 19539882-3f13-4249-ae43-8c24a7125737 | 39900 |
+| 099024G | 507aee17-60bb-45e0-ae26-9c15983c3958 | 39500 |
+| 106359K | 0e3086bc-b795-4a16-9876-0b990d170e99 | 43000 |
+| 111525C | 8417633a-7b1b-45be-bd19-a8aabbf6e206 | 39900 |
+| 113915F | 40246605-72e6-4c72-bcc2-d9980133282a | 36000 |
+| 0100504 | 4825dcfc-1606-4423-b05d-337e0fa42785 | 39900, unchanged |
+| 059330F | 4edf6aa3-f139-4bb2-811a-f0ed97e4d7fe | 26550, unchanged |
+| 089733E | ea2ab39a-56fc-425c-998a-5c6f3c501cff | 20272, unchanged |
+
+AU53 audits returned 51 reader exceptions and 53 coverage rows. Canberra remains 182 active, 128 official links, 74 fees, 105 dated starts; fee v13 older build, intake v19 current, v20 held. Both v3 feeds still show A$28,500 for 055937G and 097118F. Wrong description and pins unchanged. Tuition shown for the two wrong-pin courses is regulatory registration data and separate from provider annual fees. Two register notes updated and verified, entry tab read. Seven Pilot open PRs. Under releases 689–690, no new draft, native reader job, capture, activation, fee write or correction during the rehearsal window.
+
+University of Canberra | research fee layout controls and exact description correction | saved v20 held, corrected fee pattern prepared, v13 older build and intakes v19 current | 74 signed-text comparisons, 14 stored-copy native test manifest, prior inline 4aac7c93; correction 8d193646 | rehearsal completion and independent fees-only qualification and exact correction decisions | save corrected draft after the rehearsal and submit its exact stored mapping with the 14 copies, verify native proofs, receipts and both v3 feeds
