@@ -45,7 +45,7 @@ AU,university,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,530,416,334
 AU,university,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,530,416,334,305,512,291,entry,ON,,on,R696 2 current bound page text copies both ENTRY_ALREADY_LIVE; field-specific fresh wording proof pending; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,fees,v25,,on,
 AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,starts,v32,,on,
-AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,english,v29,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 217/223 same version and SHA items; 6 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
+AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,english,v29,S3-FieldConfig-EN,on,R696 older active v29: 223/223 confirmed-build match and identical; 217 existing + six new job 105d9631. English-only carry preflight PASS; saved current qualification pending independent COORD/S2 review. a292cc01; numeric gaps 30 unchanged.
 AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,477,409,300,202,422,224,fees,v64,,on,
 AU,university,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,477,409,300,202,422,224,starts,v62,,on,
