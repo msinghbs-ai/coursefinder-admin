@@ -6544,3 +6544,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:14:04 AEDT · CLAIM University of the Sunshine Coast English · current stored evidence and exact gap review · claim 71
 
 - 02 Jan 2027, 04:16:19 AEDT · CLOSED claim 71 · 02 Jan 2027, 04:16:06 AEDT · UniSC EN v33 OFF: 143/148 scored, five gaps none on sale (3 no bound, 1 host, 1 unqualified); 7588d671 29/29 distinct current signed (31 result rows, 2 repeats) all own numeric null; f6362edf 6/6 full current signed, central 48ac4252 confirms separate UG/PG(Honours)/research columns and higher named groups. 24 prior too-low rows all still wrong; policy replace preview 21 unqualified, 2 no policy block, 1 host; 066289K ESSA after degree, current 098401F also ESSA, central exact separately. 35 stored reads, USD0.0175 est, 0 gain/switch/capture/AI. coord-s1/2027-01-02/S3-EN-UNISC-V33-CURRENT-POLICY-HOLD.md. · sheet and CSV verified. Next USQ - Sydney Education Centre.
+
+- 02 Jan 2027, 04:16:30 AEDT · CLAIM USQ - Sydney Education Centre English · current stored evidence and exact gap review · claim 72
