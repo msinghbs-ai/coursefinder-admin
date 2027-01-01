@@ -6062,3 +6062,5 @@ NEXT: Flinders University, English — after S2-Build CONFIRMED and R679 priorit
 RESTART LINE: Flinders University | English | v69 draft OFF | no new reader job; retained census e0418785 and previous hash manifest 79933b3e | R679 S2-Build CONFIRMED, independent actual-file #2773 pre-switch route | exact source-hash direct cases, 107691A whole-cell and G27 PDF; 55 existing reasons retained
 LESSON: Numeric coverage does not prove four-skill completeness; preserve existing supported overall/partial scores and do not infer absent skills or withdraw on structural shape alone.
 Finished: 01 Jan 2027, 13:56:16 AEDT
+
+STARTED 01 Jan 2027, 14:53:13 AEDT · restart · English reader configuration; fresh mandates, latest release gate and next eligible university proof.
