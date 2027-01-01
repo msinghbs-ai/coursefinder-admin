@@ -8436,3 +8436,5 @@ HANDED-ON 01 Jan 2027, 14:29:36 AEDT · University of Canberra · next: verify e
 RESTART LINE: University of Canberra | wrong-course description and reader requalification | fees v13 older build; English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | 054178E review 40695b87/admission 8d193646; 23 description evidence checks | independent correction and R679 build confirmation | verify 054178E correction in canonical and both v3 feeds; prioritise six no-match descriptions for evidence review; check current module receipts after CONFIRMED
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 14:48:48 AEDT · restart · Verify exact Canberra correction and confirmed-reader status.
