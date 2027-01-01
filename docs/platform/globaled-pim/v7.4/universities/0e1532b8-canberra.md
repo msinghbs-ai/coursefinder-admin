@@ -1339,3 +1339,39 @@ Read-only census of 124 live descriptions matching a retained, unwithdrawn descr
 054178E's original 337-character sibling text remains live in canonical, Website v3 and Zoho v3 IN. The prior machine review is approved; admission 8d193646 has no withdrawal receipt. Its correct sibling and the blank 098429E retain their own values. The existing independent correction referral stays exact to 054178E. Two spreadsheet notes verified and entry tab read. No new capture, reader submission, qualification, withdrawal or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | wrong-course 054178E description and active reader qualification | fee v13 older-build, English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | original copy 338ddcc1, admission 8d193646, review 40695b87; new candidate 24c8a16be9c8 | independent exact description correction and R679 build confirmation | verify governed correction and both v3 feeds; read current module receipts and avoid duplicate requests after CONFIRMED
+
+### 01 Jan 2027, 14:29:08 AEDT · S3-FieldConfig · Description quote coverage on unresolved original copies
+
+Both main audits ran: 30 reader exceptions and 53 universities, live reporting year 2027. Canberra 182 active, 128 official links, 74 fees, 105 dated-start courses and 58 description blanks. Fee v13 older-build, intakes v19 current. Confirmed build remains 7f3a3edb9bc5 on repeat read, with zero candidate requalification queue rows for Canberra. Pilot open PRs 7.
+
+Compared 57 retained admission quotes for the 23 unresolved originals with nontruncated page-text results from the current bound copies. Each of the 23 result hashes equals its exact evidence artifact. Matched case-insensitively with whitespace normalised only. 31/57 matches: all quotes on ten records, partial on seven, none on six. Nine full matches are retained corroboration on a currently identified own-course copy with different bytes. 085113K matches all three quotes on its original copy but native identity remains unproved. No provenance approval, source absence or wrong-course inference from a quote miss.
+
+| CRICOS | Original copy | Bound copy | Quotes matched |
+|---|---|---|---:|
+| 019936G | b3d90836 | 0a63eb71 | 1/1 |
+| 049512E | e98eacdf | b0f4191c | 2/2 |
+| 085113K | 30a425c4 | 30a425c4 | 3/3 |
+| 088690G | 1d440daa | 5b55ef84 | 0/3 |
+| 095076E | 8f8edc08 | f00a883f | 1/2 |
+| 095232J | 83570717 | 113ddd8d | 3/3 |
+| 095571A | 5019da3c | cfd158cf | 0/3 |
+| 096888E | 32a113ff | 1fdd017e | 3/3 |
+| 097655C | 26d88198 | e9a68f60 | 0/3 |
+| 098995G | 0f107586 | 1d50b9ff | 1/2 |
+| 098998E | 4c907180 | 450e73a9 | 1/2 |
+| 099010B | 849eadce | 9a8b4dbf | 1/1 |
+| 099014J | 4f1de6f4 | 86b6f70a | 1/2 |
+| 102459E | f3944292 | ee7397d8 | 1/3 |
+| 102575A | 70e987bb | f7a0d351 | 4/4 |
+| 103873E | ad1d6152 | 86138421 | 1/3 |
+| 110292A | 6bfa8817 | 1ab88d87 | 0/2 |
+| 110955M | e13eedc1 | 9123ea01 | 0/1 |
+| 113223A | a16f6f56 | 6caa58ee | 2/2 |
+| 113900B | 7fb50cd8 | 62396876 | 0/3 |
+| 113915F | ecbce962 | 1c9642eb | 1/1 |
+| 114088F | cf5dadf8 | 761e0edc | 4/4 |
+| 115326M | c149ee26 | cc4bb6f9 | 1/4 |
+
+054178E remained the previously proved wrong-course description. 8d193646 has no withdrawal receipt and the same text still appears in canonical and both v3 feeds. No additional exact correction proposed. Prioritise the six no-match courses for independent evidence review after the relevant gates. Two register notes verified; entry tab read. No reader submission, capture, withdrawal, qualification or admission.
+
+University of Canberra | wrong-course description and reader requalification | fees v13 older build; English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | 054178E review 40695b87/admission 8d193646; 23 description evidence checks | independent correction and R679 build confirmation | verify 054178E correction in canonical and both v3 feeds; prioritise six no-match descriptions for evidence review; check current module receipts after CONFIRMED
