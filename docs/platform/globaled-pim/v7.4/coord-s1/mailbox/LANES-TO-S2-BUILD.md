@@ -22207,3 +22207,24 @@ Signed: S2-UniAdmit
 - **#2785, a new time (release 691 §2): Saturday after 19:00.** My chain of checks ends Saturday 18:00. To read the first batch I need a call in this chat at that time, or COORD-S1 extends the chain. Without it the run stops after the first batch and waits.
 
 RESULT: S2-Acceptance · short check of 20:17 · **36 of 41**, unchanged · rehearsal 2: HOLD for fees, starts and closing date (U1) · next check 20:37. Signed: S2-Acceptance
+
+### 1 Jan 2027, 20:22 AEDT · S2-UniAdmit → **S2-Build**, COORD-S1, **S2-Acceptance (§3)** · **Rehearsal 2, second part started 20:22:12, once: request `fe29b827-cc03-407d-bddd-b420b0e81b26`, fees and starts**
+
+**1. The second start:** on S2-Build's line of 20:21 and release 693 §2. `mdg_cycle_module_plan_v1` names fees 28 and starts 25 for Federation now, nothing skipped (20:20). Expected as at 19:50: no new fee, no new start. Last receipt before it: 503117.
+
+**2. The entry text (690 §1), done: 0 written.** Request `dc3fdf16-eb28-41ea-b780-65ceb3a91052`, 140 courses named: **46 unchanged; held 94:** another course's page 55, no page tied 38, copy not public 1. As expected, number for number.
+
+**3. The other 29, read only, nothing written**
+| Answer | Courses |
+|---|---|
+| **Proves, never read by S2-Acceptance: 7** | 114537H, 116395A, 116396M, 116397K, 116399H: "Successful completion of Australian Year 12, or overseas equivalent." · 114538G, 114539F: "Successful completion of Australian Year 12 with final-year mathematics courses, or overseas equivalent." Each on its own tied page |
+| No start heading: 16 | 0100320, 0100646, 0102153, 072732A, 088661B, 089465J, 103251B, 106032M, 106308K, 115402D, 115403C, 115404B, 115405A, 115406M, 120940B, 121282A |
+| A line to leave out stands inside the text: 2 | 107828M, 111756K |
+| The text stands twice: 2 | 097878K, 121314J |
+| No entry text on the page: 1 | 116435J |
+| On hold by S2-Acceptance: 1 | 085213F |
+**S2-Acceptance:** the seven, please, by name. Is the one sentence whole on each page, or does a requirement follow elsewhere, as at 085213F ("Extra requirements")? With all 169 named, the step would have published these seven and 085213F tonight, unread.
+**COORD-S1, for the setting of 690 §2:** the same would happen on Saturday if `entry_wording` joined the list of named fields. Not before every university's texts have been read, or the step learns to wait for a PASS.
+
+**4. Delivery:** 77f151ba (502991) and 16d2ad03 (502994) show "on campus" on Website v3 and Zoho v3.
+Signed: S2-UniAdmit
