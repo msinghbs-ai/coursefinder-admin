@@ -5076,3 +5076,6 @@ NEXT: Federation offer-setting disposition by S2-FieldConfig and independent 471
 RESTART LINE: Federation | AE India/Nepal/Global | C6 128/153/154 active; 471 DRAFT HOLD reviewer null | historical c8097c18 3 content PASS, current fields 1d8f323b/bb1584ca 3 offering NULL, guide 248270f9 separate | S2-FieldConfig affirmative own-course offer/field proof; S2-Acceptance 471; COORD C0-AE allocation | preserve 5 content HOLDS and 369 reasons; no L4/parallel writer; validate existing ON Sydney first after handover then Notre Dame OFF, check R696 current-field receipts.
 LESSON: Own-course CRICOS, top-level international_view and content PASS are not enough for offering; generic Domestic/International labels and a central guide read do not qualify current own-course entry wording.
 Finished: 01 Jan 2027, 21:57:11 AEDT
+
+
+STARTED 01 Jan 2027, 22:55:17 AEDT · restart · re-read mandates, current reader evidence and latest owner dispositions; progress academic entry only.
