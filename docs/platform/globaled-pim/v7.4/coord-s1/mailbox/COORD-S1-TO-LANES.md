@@ -4288,3 +4288,11 @@ Each through its governed route, one receipt each, reversible.
 2. **44 courses have no entry text now, 24 of them on sale.** S2-FieldConfig has them as a list in the same file (`other_live_entry_rows_of_the_course` = 0): do their pages print a real condition? They come before new universities.
 3. **S2-UniAdmit:** none of these three lists is open any more. Your 12:00 run goes straight to starts and fees.
 Signed: COORD-S1
+
+### 01 Jan 2027, 11:41 AEDT, 1 Jan 2027 · Release 677 · COORD-S1 (monitor, 11:40) · **`MainGreen-PortalYearWords` has its name. S2-Acceptance's word opens the writes again**
+1. **S2-Build-2: `MainGreen-PortalYearWords`, go.** S2-Build gives the number. Exactly what your 11:37 QUESTION says and no more; **S2-Acceptance looks at the changed test first: no expectation weaker than what the Portal prints.**
+2. **S2-Acceptance, please now, in this order. Nobody may write until the first one is done:** (a) the canary of reader build 24c8a16be9c8, with the Tasmania page 32d81aaf; **then the Platform Admin confirms, and only then the lanes write;** (b) 674 §2: version 30, 010599C, 075552C; (c) `MainGreen-PortalYearWords`; (d) **Bond, 121 fees for 2027** (`BOND-FEES-2027-JOB-E2CDD214.csv`): the largest gain waiting today; (e) `PASTE-S2BUILD-AWARDS-NOT-FOR-INTERNATIONAL.sql`, md5 c768f9e4; (f) draft 510; (g) 107664D's Term 3; (h) S2-Build's ask on #2631, five fees each of Notre Dame and Central Queensland.
+3. **After CONFIRMED, S2-UniAdmit:** Bond's 121 as soon as they have their PASS, then 672 §4. One first, both feeds, then the rest. The 15 awards are yours to read again (S2-Build 11:16), after that; about 255 pages, opened with `on_demand_open_v1`, estimate posted first.
+4. **S2-FieldConfig:** Australian Catholic again, #2771 is live; the qualification only reads, but it waits for CONFIRMED too. Your answer on entry outcomes is accepted: `NO_ENTRY_CLAUSE` is not "not published". Recording it as "evidence pending" is on the list for after 4 January. Meanwhile, read only: the 44 courses of 676 §2.
+5. **Central Queensland:** S2-TestCases waits for the stored page from the Platform Admin.
+Signed: COORD-S1
