@@ -5005,3 +5005,5 @@ NEXT: Federation academic entry, R681 owner signed 117557B rehearsal, 116396M ex
 RESTART LINE: Federation University Australia | academic entry (IN / NP / Global separate) | C6 471 DRAFT HOLD; 128/153/154 active | f75da98c historical guide, no new AE job; R681 owner 117557B entry_clause pending | S2-Build-2 test4 ≥116 + exact scope preservation, test5 before 19:30; S2-UniAdmit 116396M 11 withdrawal receipts (domestic retained), 085213F a0a6e855 approved source/whole clause | reconcile signed current owner jobs/receipts and IN/NP/Global Website and Zoho; no duplicate; then next board handed-on AE key
 LESSON: Row count is a necessary guard, not source fidelity; exact country/level/qualification/score/scale/band comparison and non-numeric alternatives must survive. ENTRY_ALREADY_LIVE is not new signed proof.
 Finished: 01 Jan 2027, 15:58:39 AEDT
+
+STARTED 01 Jan 2027, 16:46:46 AEDT · restart · academic entry: read mandates and coordination, reconcile Federation exact rehearsal/withdrawals and current gap reasons separately IN/NP/Global.
