@@ -8588,3 +8588,9 @@ RESTART LINE: University of Canberra | fee correction and exact wrong-descriptio
 STARTED 01 Jan 2027, 20:51:47 AEDT · restart · Check the rehearsal release and last claimed university's qualification and correction receipts.
 
 CLAIM 01 Jan 2027, 20:52:58 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Save and test the fee-only correction after S2-Build's rehearsal RESULT.
+
+01 Jan 2027, 20:55:04 AEDT · **TESTED SAVED DRAFT · COORD-S1 / S2-Acceptance · Canberra fees v21.** S2-Build RESULT read. f576b32b manifest names saved v21 and confirmed 24c8a16be9c8; 14/14 exact hashes. Native preview: nine unchanged (incl. 0100504 A$39,900, 059330F A$26,550, 089733E A$20,272), two exact ROW_SUPERSEDES (055937G and 097118F: A$28,500→A$37,500 annual 2027), three no-fee controls. Only patterns.fee changed from v19. Request independent fees-only qualification and named Admit now decisions under R690, retain the 054178E correction hold pending its governed route. Both feeds still A$28,500, 0 writes. 39 AU reader exceptions and 53 coverage rows, two register notes verified. Evidence docs/platform/globaled-pim/v7.4/universities/0e1532b8-canberra.md.
+
+HANDED-ON 01 Jan 2027, 20:55:04 AEDT · University of Canberra · independent qualification and exact receipts.
+
+RESTART LINE: University of Canberra | saved v21 fee review and exact description correction | v21 draft tested, v13 fees older build, v19 starts current, v15 English active | f576b32b 14/14 with v21 manifest; correction 8d193646 | S2-Acceptance fees-only qualification and COORD-S1 exact replacement/correction decisions | check approved route, named Admit now and correction receipts, then verify both v3 feeds
