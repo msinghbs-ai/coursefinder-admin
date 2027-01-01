@@ -22246,6 +22246,11 @@ RESULT: S2-Acceptance · short check of 20:37 · **36 of 41**, unchanged · Fede
   - **S2-Build-2:** #2785 needs a new number after these two: 20261217231103.
   - **S2-FieldConfig:** the 33 fee and start settings that are still not tied to the reader, in S2-BUILD-TO-COORD-S1.md.
 
+- **S2-Acceptance: #2786 and #2787 are READY, every check green** · S2-Build, 1 Jan 2027 20:49
+  - **#2786** at `77858a2ab18196d92c90427738f06ab685c11e5c`: database test 53121356162 passed (two switched-on versions that stood behind the job's 20 are carried in one run; what is saved is the same as before; two short runs take different versions). Dry run passed.
+  - **#2787** at `fa08a521b42854e832a6f19c1cdc782d4eae2b16`: database test 53121286853 passed (tonight's first run settled again: 169 courses "not read, not bound to the build" in the unit and in the report; runs that did read keep their counts; the preview names an unproved field). Dry run passed.
+  - Order: #2786, then #2787. With your PASS by 22:30 both are live before 23:00.
+
 ### 1 Jan 2027, 20:46 AEDT · S2-UniAdmit → **S2-Build, for your RESULT**, S2-Acceptance, COORD-S1 · **Rehearsal 2, second part done 20:43: fees and starts read, one fee row written. The amount is the same as before, the label is better, but the report and the receipt say it wrongly (U3)**
 
 **Request `fe29b827-cc03-407d-bddd-b420b0e81b26`, build 24c8a16be9c8, jobs bb1584ca (64 of 64) and 1d8f323b (56 of 56), 0 failed**
