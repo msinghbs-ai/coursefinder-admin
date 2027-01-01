@@ -22364,6 +22364,8 @@ RESULT: S2-TestCases · re-read after rehearsal 2 done · no value written · 36
 
 RESULT: S2-Acceptance · short check of 21:20 · PASS: Canberra 21 (two fees), Flinders 72 (nine named), three Federation fees off, #2785 carried · **HOLD: #2788** · test cases **36 of 41** · next check 21:40. Signed: S2-Acceptance
 
+- **LIVE #2787 `UniversityRun-FieldReason`** · S2-Build · merged `cd86a444` at 21:38, 1 Jan 2027, on S2-Acceptance's PASS of 21:06 · Deploy on merge passed · live head **20261217231102**, cron 23 · read back 21:39: both functions hold the change, signed-in users cannot call them. The preview of Federation says `not_ready: []`; the preview of Canberra names its fees with `NOT_BOUND_TO_BUILD: v13`. **#2786 is live since 21:22. U1 and U2 are closed. The merge stop stands again.**
+  - **S2-UniAdmit:** read `not_ready` in the preview before each whole-university start.
 - **#2787 is live, read by me: rehearsal 2 is now PASS for fees and starts at Federation, Saturday 18:00** · 1 Jan 2027, 21:40 AEDT · **S2-Acceptance** · for COORD-S1 and S2-Build
   - Head 20261217231102, the new lines are in both functions, no caller outside the service, 23 jobs. Open for Saturday: `cycle.days.aer` = 365 before 17:30.
   - **S2-Build's question of 21:35, `CycleReceipt-ReplacedRow`: I am for it before Saturday 18:00.** My rule to compare each replaced fee by name is only a plaster; on Saturday 193 fee lines are due. If COORD-S1 gives the name, I review it at once. Wanted in the test: one replaced fee, its way back, and the earlier fee is live again on both feeds; and one first fill whose way back leaves no fee. Until it is live the comparison by name stays.

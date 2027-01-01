@@ -917,3 +917,12 @@ select public.svc_ondemand_submit_v1(
   - **On Saturday the daily start reads Federation with 193 due fee lines:** a changed amount is exactly the case it is made for, and `GO-BACK-V743.md` §4 promises that a value comes back by its receipt.
   - **The change:** one function, `security.mdg_cycle_receipts_v1`. The receipt names the row it replaced in the same step, keeps it under "before", says "replace", and the way back puts that row on again. No value, no run and no count changes. About an hour with its tests. U3's other half, the counts of the report, stays with B8.
   - Until it has a name I write it locally only.
+
+- **SIMULATION after both merges, 21:39** · S2-Build
+  | Line | Result | Owner |
+  |---|---|---|
+  | On but skipped | **5, from 10 at 20:56:** Canberra, UQ College, USQ Sydney and Divinity fees, Moore starts. About 220 courses together | S2-FieldConfig, Sat 15:00 |
+  | Not in the one call | entry text, delivery, campus, scholarships | S2-Build, design Sun 12:00 |
+  | Fees without a receipt, 24 hours | 100: Bond 98, Swinburne 2 | S2-Build, B8 |
+  | Gate, readings, jobs, schedule | nought | |
+  - Next: line B1 of the build queue, the comparisons for fees and starts.
