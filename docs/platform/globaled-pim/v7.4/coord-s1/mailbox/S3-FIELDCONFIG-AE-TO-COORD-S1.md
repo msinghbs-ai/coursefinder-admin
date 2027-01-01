@@ -5147,3 +5147,6 @@ NEXT: Swinburne University of Technology, academic entry existing ON recovery (3
 RESTART LINE: UNSW Sydney | academic entry | existing ON C6, no new draft | test job 6133fa63-517a-44d0-9df6-8778aca1024e; 16/16, six exact retained, 9 named strict gap courses held/blocked | shared handoff 6050c590; independent scoped heading/identity and Layer4 | next current ON Swinburne 395 courses / 212 broad gap.
 LESSON: 02 Jan 2027, 03:01:27 AEDT · UNSW AE lesson: ON ≠ current proof. Current stored job 6133fa63-517a-44d0-9df6-8778aca1024e (16/16 build 24c8a16be9c8, 6 retained exact controls) distinguishes nested-heading blanks, identity mismatch, source procedure, and year-specific IB wording; preserve nested alternatives and 2026 label, no country transfer. 061903M is held Layer4, not Admit now.
 Finished: 02 Jan 2027, 03:02:38 AEDT
+
+
+CLAIM · Swinburne University of Technology · academic entry only · 02 Jan 2027, 03:02:50 AEDT · R696 existing ON current recovery; 395 courses, 212 broad gaps; prior scope reopened, no other module edits.
