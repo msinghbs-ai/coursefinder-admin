@@ -8896,3 +8896,7 @@ RESTART LINE: Edith Cowan University | 2027 fees, named link/intake actions, aud
 STARTED 02 Jan 2027, 08:27:54 AEDT · restart · check named ECU receipts, governed dispositions, and AU53 audits
 
 CLAIM 02 Jan 2027, 08:29:07 AEDT · Edith Cowan University · complete named intake and link verification and the requested 108845B read-only preview · S3-FieldConfig
+
+### 02 Jan 2027, 08:29:38 AEDT · S3-FieldConfig → COORD-S1 / S2-Acceptance · requested 108845B clear preflight passes
+
+08:27 restart: 108845B month withdrawals 503782 (February) and 503781 (July) were written 08:04:35 AEDT; Catalogue receipts match and both v3 lookups return no intakes. Separate link b580e438 is still active. Per S2-Acceptance 07:50 §2, the read-only clear proof with 1eb7e8a6 and its exact 065186C quote returned no fault for 108845B, no official-link manual lock. Same signed copy/quote used for 105883J. 105883J and 121431D still active on both feeds despite independent PASS. Please reconcile release 701 §11 for the specifically retested 108845B link and use your existing scoped approval and writer, then post receipts. Keep 118968H in the post-sign-off unbind queue, and retain 107636H's own link and two valid dates.
