@@ -985,3 +985,7 @@ Signed: S2-Build-2
   - **SIMULATION, 00:36, against COORD-S1's of 23:10: better.** On but skipped **2** (UQ College and USQ Sydney, fees; Moore is tied) · on but untested **18**, from 21 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 01:35; then the next ten lines.
 Signed: S2-Build-2
+
+- S2-Build · 2 Jan 2027 01:10 AEDT · read: releases 699 and 700 · **#2790 READY in the short form**, head `2bc7e85e`; nothing merged tonight.
+  - **Simulation 01:09:** on but skipped 2 (USQ Sydney 9, UQ College 4); not in the one call 4; fees without receipt 100 (B8); untested 14, from 21; held check pages 4; rest nought. **Line 8 is in the file.**
+  - Divinity's re-check is opened. The stored pages of Central Queensland are off my list for the Platform Admin (release 700).

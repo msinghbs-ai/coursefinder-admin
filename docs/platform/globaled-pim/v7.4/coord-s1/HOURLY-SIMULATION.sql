@@ -32,4 +32,7 @@ select to_char(now() at time zone 'Australia/Melbourne','DD Mon HH24:MI') at,
  (select jsonb_agg(target_code||' '||last_status) from pipeline.rollup_targets where enabled and last_status is distinct from 'succeeded') s7_jobs_not_ok,
  (select count(*) from cron.job_run_details where status='failed' and start_time>now()-interval '1 hour') s7_cron_failed_1h,
  (select jsonb_build_object('last_saved', to_char(max(saved_at) at time zone 'Australia/Melbourne','HH24:MI'), 'still_wanted', (select count(*) from pipeline.uni_adapter_mapping_versions v, b where v.state='active' and security.mapping_requalify_wanted_v1(v.provider_id,v.version)
-    and not exists (select 1 from pipeline.mapping_module_qualifications x where x.provider_id=v.provider_id and x.version=v.version and x.reader_build=b.build))) from pipeline.mapping_module_qualifications) s7_carry_over;
+    and not exists (select 1 from pipeline.mapping_module_qualifications x where x.provider_id=v.provider_id and x.version=v.version and x.reader_build=b.build))) from pipeline.mapping_module_qualifications) s7_carry_over,
+ -- 8 a check page that did not pass holds back every replacement and switch-off of that field at its university (S2-Build, release 699 item 5)
+ (select jsonb_agg(x order by x) from (select left(p.canonical_name,40)||' '||g.module||' '||coalesce((select k.outcome from pipeline.module_canary_checks k where k.specimen=g.id and k.checked_at is not null order by k.checked_at desc limit 1),'never checked')||' '||coalesce(to_char(g.last_checked_at at time zone 'Australia/Melbourne','DD Mon HH24:MI'),'') x
+   from pipeline.module_golden_pages g join catalogue.providers p on p.id=g.provider_id where g.held and g.retired_at is null) q) s8_held_check_pages;
