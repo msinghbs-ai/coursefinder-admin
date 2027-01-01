@@ -5117,3 +5117,5 @@ NEXT: Flinders University, academic entry — C0-AE existing ON current scope, 2
 RESTART LINE: Adelaide University | academic entry | active C6 drafts 456–459 (rules 2913–2916), no new draft | 8e665ef7-0b27-4f21-af51-c250b98bd355; signed 1333133 | independent six wording controls + 115736D both sections; preserve copy/Layer4/identity and country-level holds | Flinders existing ON current read (R696) before OFF; recheck live order and handoffs
 LESSON: Signed whole primary is not proof of all conditions: preserve mandatory separate audition, refuse conflicting own-code variants, keep identity and country/qualification gates; no bypass for non-public alternate copies.
 Finished: 02 Jan 2027, 01:03:02 AEDT
+
+STARTED 02 Jan 2027, 01:54:41 AEDT · restart · academic entry lane; reconcile current mandate, last checkpoint, active reader proof and separate India/Nepal/global gaps.
