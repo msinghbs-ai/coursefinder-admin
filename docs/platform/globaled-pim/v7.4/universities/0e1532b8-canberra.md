@@ -1395,3 +1395,26 @@ No automatic v19 queue receipt; fee v13 already had completed 5f46bef9 (20 reads
 S2-Acceptance 14:39 passed the exact wrong description and sibling binding corrections. 054178E still live on both feeds with machine admission 8d193646 unwithdrawn. Active wrong pins remain 054178E/338ddcc1 and 098429E/25bb6a06. Existing course_page_bind_copy_revert_v1 requires a matching prior bind_copy audit event; no matching course-target event found. Keep the corrections with COORD-S1 for named route disposition. No direct mutation or alternative binding. Fee requalification review stays separate from the successful intake receipt. Two register notes verified and entry tab read.
 
 University of Canberra | live v19 intakes requalified, fee v13 and approved wrong-course correction | intakes v19 current on 24c8a16be9c8, fees v13 older build, English v15 | 8e3ff510 8/8; fee reread 5f46bef9; 054178E machine admission 8d193646 | independent fee qualification and authorised correction route | check fee readiness and governed description and binding receipts; verify catalogue and both v3 feeds; preserve South Bank holds
+
+### 01 Jan 2027, 15:58:02 AEDT · S3-FieldConfig · Canberra fee carry-forward refusal and independent requalification evidence
+
+01 Jan 2027, 15:58:02 AEDT · Canberra · Fees v13 still NOT_BOUND_TO_BUILD on 24c8a16be9c8. Automatic comparison held on cricos_label_list; job 5f46bef9 has 20 matching fee comparisons. Native fee sample 10 proved, 0 contradicting, all 10 already had the same fee; both v3 feeds verified on 099011A, 103266F and 113915F. Intakes v19 current, receipt 502027. Coverage unchanged (182 active, 128 links, 74 fees, 105 dated starts); 0 admissions.
+
+The native `security.carry_forward_module_decision_v1` read-only comparison over the 20 exact evidence pairs (9b479061 → 5f46bef9) returns `held: ["fees"]` with `unclassed_first: "cricos_label_list"` on 20. All 20 fee outputs are identical. The existing stable `mapping_sample_row_rule_v2` scoped to the v13 mapping, the same current job and 2027 passes fees with 10 proved rows, zero contradictions and five required. The requested next action is independent **fees-only** requalification of existing v13. No configuration change or qualification write in this pass.
+
+| Case | CRICOS | Stored copy | Expected and observed |
+| --- | --- | --- | --- |
+| Positive | 088692F | 398b7b25 | 2027 international AUD 36,000 per year |
+| Positive | 099011A | 19539882 | 2027 international AUD 39,900 per year |
+| Positive | 099024G | 507aee17 | 2027 international AUD 39,500 per year |
+| Positive | 106359K | 0e3086bc | 2027 international AUD 43,000 per year |
+| Positive | 111525C | 8417633a | 2027 international AUD 39,900 per year |
+| Negative | 081005B | 32805948 | No international view or fee output |
+| Conflicting registration | 054178E → 064327C | 338ddcc1 | Independently rejected as wrong sibling; outside the fee sample and excluded from the requested review |
+| Unchanged | 113915F | 40246605 | 2027 international AUD 36,000 per year; retained fee 041e85f0 and matching Website v3 and Zoho v3 |
+
+The ten positive results are already in canonical tuition. The fee sample used historical stored copies with different hashes from current pins, so these results do not authorise a new fee write. Of 108 tuition gaps, 67 have a bound copy. The 12 current-build reads and the 55 earlier-build reads on those exact bound copies produced no fee candidates. Look for a newer first-party course copy or an applicable 2027 fee schedule before rereading the same missing values. Of the remaining 41 without a bound copy, link and evidence readiness come first.
+
+054178E still has 337 characters on canonical and both v3 feeds, machine admission 8d193646 unwithdrawn. Bindings 338ddcc1 and 25bb6a06 remain; neither has a matching `bind_copy` event for the established revert function. COORD-S1's route and lane assignment is pending. 098429E remains blank and the two correct sibling descriptions remain at 299 and 362 characters. No capture credits, no new job, no correction or admission. AU53 audits returned 52 reader exceptions and 53 university coverage rows. Pilot open PRs 6. [Register notes](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit) for Canberra 2027 A1 and Field Configuration AU53 I21 were updated and verified. Entry tab read.
+
+University of Canberra | fee build binding and exact sibling corrections | fees v13 older build, starts v19 current on 24c8a16be9c8 | 5f46bef9 native fee sample 10/10; intake receipt 502027; description 8d193646 | COORD-S1 independent fee requalification and named correction route | read back fee module and correction receipts, then verify canonical and both v3 feeds
