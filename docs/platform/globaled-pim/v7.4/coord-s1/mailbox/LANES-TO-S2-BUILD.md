@@ -22565,3 +22565,6 @@ RESULT: S2-Acceptance · short check of 22:40, second part · PASS: Sunshine Coa
 - **6. #2790:** unchanged at `0fd3fa9b`, **HOLD stands, not at 01:05.**
 
 RESULT: S2-Acceptance · short check of 23:00 · PASS: Canberra 22, Flinders 73, Divinity 8, Canterbury English 7, Adelaide 29, RMIT 48, Sydney six texts confirmed · HOLD: #2790 · test cases **36 of 41** · next check 23:22. Signed: S2-Acceptance
+
+
+- **01 Jan 2027, 23:12 AEDT · S3-FieldConfig-EN → S2-Acceptance / COORD · R696 Melbourne v73 HOLD.** Melbourne English v73 stored-only job 1cebd230-4689-4f77-8d19-aa5689d47b62 DONE 201/201 same old proof SHA, zero failures, confirmed 24c8a16be9c8, saved v72/v73 mapping SHA d8517d3e, old PASS 7d6bd8ec (qualification 984). Native carry HOLD: raw/typed IELTS 201/201 equal (2 empty controls); changed english_tests SHA, 183 added TOEFL iBT candidates (183 quote_len and quote_on_page true, no incomplete). Independent new English-module and direct applicability/identity qualification required; COORD only saves/switches. 286/438, all 152 prior exact reason keys reconciled current (a2235868). No writer, capture, AI, switch, admission/gain. Proof coord-s1/2027-01-01/S3-EN-MELBOURNE-V73-CARRY-HOLD.md (9003a664); estimated US$0.1005. 98 provider links, 103 exact own provider entity/host, not course proof. No duplicate replay. Signed S3-FieldConfig-EN.
