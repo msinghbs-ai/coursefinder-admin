@@ -5079,3 +5079,5 @@ Finished: 01 Jan 2027, 21:57:11 AEDT
 
 
 STARTED 01 Jan 2027, 22:55:17 AEDT · restart · re-read mandates, current reader evidence and latest owner dispositions; progress academic entry only.
+
+- CLAIM · 01 Jan 2027 22:57:33 AEDT · The University of Sydney · academic entry only · reopen R696 §3 C0-AE existing ON rule current stored-page proof; Federation claim16 handed on, R698 independent offering HOLD with S2-FieldConfig, no L4 or admission. R693 free lane takes next queue line; Sydney 639/379 gaps, no other modules. No new OFF draft before existing ON proof.
