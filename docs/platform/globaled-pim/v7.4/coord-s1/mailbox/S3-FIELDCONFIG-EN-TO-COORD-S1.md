@@ -6196,3 +6196,5 @@ Finished: 01 Jan 2027, 22:08:29 AEDT
 
 
 STARTED 1 Jan 2027, 22:51:57 AEDT · restart · Re-read live mandates, coordination and English reader queue; continue exact stored-evidence qualification, record outcomes and hand off independent review.
+
+CLAIM 01/01/2027, 22:56:11 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · english · S3-FieldConfig-EN · v29 exact legacy proof six stored items still missing, same SHA verified; no admission.
