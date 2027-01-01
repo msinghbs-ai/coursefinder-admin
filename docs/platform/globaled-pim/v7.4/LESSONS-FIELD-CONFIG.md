@@ -5417,3 +5417,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027, 03:30:55 AEDT · Curtin English: ScoreOnNextLine now passes all 246 saved cases in 38da531d/48431ed5. Current pin comparison limits selected positives to 229; 14 old pins not currently selected. Historical 023976J exact typed score does not authorise reversal of receipt 483848. Keep explicit international cohort and prior withdrawal checks; 7ad6dedb wrong registration controls confirm identity refusal.
 
 02 Jan 2027, 03:34:50 AEDT · Newcastle English · v56 current 6800b32e reproduces misleading top-panel values despite all proof checks; full signed 2077ca6d confirms named three teaching skill overrides and three conflicting programme rows. Official list explicitly defers to handbook, no arbitration by assuming stricter values. Keep exit-only null and withdrawals.
+
+02 Jan 2027, 03:41:06 AEDT · JCU EN — policy band labels alone are not typed reader proof; v23 all raw/typed null, exact scope plus audience and code gate must pass. Disjunctive unnamed band 3b cannot populate named components; do not downgrade retained all7.
