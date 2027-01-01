@@ -6076,3 +6076,5 @@ LESSON: Typed IELTS can prove named bands while raw IELTS is null; never promote
 Finished: 01 Jan 2027, 15:07:06 AEDT
 
 STARTED 01 Jan 2027, 15:46:01 AEDT · restart · English-only current-reader configuration, fresh mandate and independent-review checkpoint, next eligible exact-case work.
+
+CLAIM 01 Jan 2027, 15:47:54 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
