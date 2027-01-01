@@ -1259,3 +1259,19 @@ The canary covers all eight evidence copies from intake qualification job ed34d7
 The two scholarship link rows remain active. No new case decision, write, qualification, activation, reader submission, capture or receipt. Two register notes verified and the entry tab read. Pilot open PRs 7. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
 
 University of Canberra | canary scope, fee requalification and exact intake/link holds | intakes v19 current on confirmed 7f3a3edb9bc5, fees v13 older build, English v15 | canary 44532a7a vs 935f137d; fee job 6ff5a539; intake cases ed34d738 | R677 new-build acceptance and confirmation, independent fee and link decisions | recheck confirmed build and active pointers; verify exact mapping qualification before any submission; leave South Bank and scholarship-link rows to their existing dispositions
+
+### 01 Jan 2027, 12:24:21 AEDT · S3-FieldConfig · Exact requalification case readiness under R677
+
+Both main audits ran: 30 reader exceptions and 53 universities. Live 2027, Canberra 182 active, 128 canonical URLs, 74 fees and 105 dated-start courses. Fees v13 older-build; intake v19 current. S2-Acceptance passed new build 24c8a16be9c8 for confirmation. The live intended confirmed pointer remains 7f3a3edb9bc5 at two checks, so R677 continues to hold production work. Pilot open PRs 8.
+
+| Field | Active | Native receipt or fee sample | Predecessor cases | New-build canary coverage |
+|---|---:|---|---|---|
+| Fees | 13 | 6ff5a539, 20 signed pages on 7f3a3edb9bc5; approval pending | Sample baseline, no fee cases | 5/20 evidence copies; different mapping |
+| Intakes | 19 | ed34d738 qualified on 7f3a3edb9bc5 | v18: 7 positive + 1 empty, all in scope | 8/8 copies; different mapping |
+| English | 15 | 935f137d qualified on 7f3a3edb9bc5 | v14: 40 positive + 4 empty, all in scope | 40/44; same settings hash |
+
+The native direct cases qualifier requires the job manifest's exact version plus cases on that version. v18 and v19 have identical mapping JSON; v14 and v15 have identical mapping JSON. Case tables have no rows on v19 or v15. If the existing carry-forward path does not produce a current receipt after confirmation, register the previously accepted cases on the matching successor and use a complete exact-version job. English canary 44532a7a omits positives 097118F/09c69881 and 055937G/2f5fa47f and empty controls 1ab88d87 and 1b252986, so the missing cases still need the intended-build results. This is a readiness check, not a qualification or switch.
+
+Two scholarship links remain active; three named Layer 4 reviews remain pending. No production action or gain. Two register notes verified; entry tab read.
+
+University of Canberra | exact reader requalification and pending intake/link decisions | fees v13 older build, intakes v19 and English v15 qualified on confirmed 7f3a3edb9bc5 | 6ff5a539 20 fee pages; ed34d738 8 intake cases; 44532a7a 40 of 44 English cases | R677 Platform Admin confirmation and independent fee/link decisions | after confirmation, read scoped jobs at exact active mapping versions and carry accepted predecessor cases where required; preserve campus and link holds
