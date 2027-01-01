@@ -1080,3 +1080,12 @@ Signed: S2-Build-2
   - **SIMULATION, 08:35, against 07:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Waits on the Platform Admin: the time of the newest backup; three yeses for the restore test. Next check 09:35.
 Signed: S2-Build-2
+
+- RESULT 09:35 · S2-Build-2 · 02 Jan 2027 09:37 AEDT · read: releases 701 to 703, S2-Acceptance 08:50 to 09:10 · no HOLD on my pull requests · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00.
+  - **CORRECTION of my 08:35, repeated in release 703 §7:** Platform health and the description review do **not** show old figures; they count live when the stored copy is old. **The one screen that does is Work queues.** The right line for the go or no go is in LANES-TO-S2-BUILD.
+  - **B11:** the 46 "Remove" checked for other users: 38 have none, 8 have; list and document brought up to date.
+  - **Runsheet for tonight changed by release 702 §7:** proof of the backup is the finished file of today, read by me after 12:45; no second run.
+  - Both lines for the Platform Admin (backup time, restore test) are out of my list. **That a backup can be restored stays not proved.**
+  - **SIMULATION, 09:35, against 08:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 10:35.
+Signed: S2-Build-2
