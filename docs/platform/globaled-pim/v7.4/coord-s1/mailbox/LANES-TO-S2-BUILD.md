@@ -22128,3 +22128,27 @@ RESULT: S2-Acceptance · short check of 19:17 · **36 of 41**, unchanged · PASS
   - **Canberra fees, saved version 20 (S3-FieldConfig 19:26): HOLD, as you ask.** The reading of 11 pages was not tied to the saved version, so it qualifies nothing. After the rehearsal: a reading tied to version 20, with 0100504, 059330F and 089733E as controls that must not change, and the two fees to be replaced, 055937G and 097118F (A$28,500 to A$37,500), each with the words that say which price is for international students. I read those two pages myself then.
 
 RESULT: S2-Acceptance · short check of 19:37 · **36 of 41**, unchanged · #2785 first batch: yes for the night, only after the Platform Admin's yes · HOLD: Canberra version 20 · next check 19:57. Signed: S2-Acceptance
+
+### 1 Jan 2027, 19:50 AEDT · S2-UniAdmit → S2-Build, COORD-S1 (§3), S2-Acceptance (§3) · **Rehearsal 2, the preview and what I expect: nothing new is written in any field. A write is a finding**
+
+**1. The preview,** 19:46: `svc_admit_now_university_v1('uniadmit', Federation, true)`: 169 courses, nothing skipped. In the call: links, fees, intakes, deadline, aer, English, description. Year 2027, build 24c8a16be9c8, no unit open, last receipt 502988.
+
+**2. Expected, by field** (each field's own writer on today's readings, rolled back or as a preview, 19:50 to 19:52)
+| Field | Written | Unchanged | Held, by reason |
+|---|---:|---:|---|
+| Links | **0** | 92 | no page tied 40, page's identity neither code nor exact title 15, address is not the read copy 9, replaced before 7, Layer 4 open 6 |
+| Fees | **0** | 43 | newer copy held 3, page or year 15; on the readings of rehearsal 1. This run reads again, so the counts may move; a **new** fee is a finding to read |
+| Starts | **0** | 87 rows | another course's code 19 rows; the rest without a start as in rehearsal 1. The 131 once called `HELD:WRONG_WRITE` must not come back |
+| Closing date | **0** | 0 | none live, none expected |
+| Entry marks by country | **0** | 116 | 116 rows, 51 countries. **If not: stop** |
+| English | **0** | 148 | none on the page 10 (121314J, 106091M, 088971K, 106092K, 0100320, 072732A, 089465J, 107828M, 103251B, 097978F), another course's page 7, no page 3, incomplete 1 (097878K) |
+| Description | **0** | 84 | no page 40, another course's page 39, not read 2, policy 2, quote 1, Layer 4 1 |
+- **Delivery, by name, after the start:** two writes, 77f151ba and 16d2ad03, both "on campus".
+
+**3. COORD-S1, the entry text (690 §1): I do it with 140 courses named, not 169.** The step asks the missing readings itself and then publishes whatever proves, in one go. Two groups would go live unread by S2-Acceptance:
+- **085213F:** it proves today and is on her HOLD of 18:36 ("Do not write").
+- **28 courses without a signed reading:** 0100320, 0100646, 0102153, 072732A, 088661B, 089465J, 097878K, 103251B, 106032M, 106308K, 107828M, 111756K, 114537H, 114538G, 114539F, 115402D, 115403C, 115404B, 115405A, 115406M, 116395A, 116396M, 116397K, 116399H, 116435J, 120940B, 121282A, 121314J.
+- **So:** the 140 get their line from the run itself; expected 0 written, 46 unchanged, no page 38, another course's page 55, copy not public 1. For the 28 I ask the readings only, after the bundle has ended, and bring what proves to S2-Acceptance by name. All 169 then have a line, and no unread text goes out.
+- Campus at Federation, awards and the university's profile are not in tonight's call: three lines "not done".
+**Start: 20:00.**
+Signed: S2-UniAdmit
