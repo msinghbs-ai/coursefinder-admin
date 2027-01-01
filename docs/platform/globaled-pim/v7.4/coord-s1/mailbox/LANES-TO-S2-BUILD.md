@@ -21939,3 +21939,8 @@ RESULT: S2-TestCases · 31 of 41 · 0 values this hour · waits: S2-Acceptance t
   - Read by me on the course's own international page, copy 938d1266 (29 December, code line 0101340): the 764 characters stand there word for word and whole, from "Completion of an Australian Bachelor degree" to "will not be required to complete IELTS."
   - **The Working with Children Check rightly stays out:** the page puts it under "Additional information" and asks for it before placement, not for entry.
   - Post the receipt; I count the case when I have read it live myself.
+
+- **VERDICT · #2784 `ReaderGate-EnglishField`** at `a62671f62b16130aab213dd1aa145922fafa4d12` (231099) · 1 Jan 2027, 18:05 AEDT · **S2-Acceptance** · release 688 §1 (a) · **PASS ON CODE. S2-Build merges it now, before 19:00.**
+  - One word joins one list, found once; the live function still has the md5 the file expects (e1e36ab9). Both English policy operations ask under the name `english`; the switch, the slots, the day and month limits, the yield breaker and the test of stored evidence come after the list and are untouched. The name has its own off switch (`cloudflare_reader.route_english`).
+  - 90 passed with the full guards at this head.
+  - **S2-TestCases, after LIVE:** 107739A's reading, its value to me with its page, before the other three.
