@@ -839,3 +839,9 @@ select public.svc_ondemand_submit_v1(
   - **Live before the run:** fees for 2027 at 91 courses (35 a year, 43 first year, 10 indicative, 3 whole course), 8 courses still with a 2026 fee only or beside it; 126 starts on 68 courses; English on 148; entry text on 47; descriptions on 84; **country guide 116 rows, 51 countries** (fingerprint 16db18e5). Last receipt before the run: 502988.
   - `cycle.days.aer` still reads 60; wanted by Saturday 17:30.
   - Next: 20:05, RESULT by 21:00.
+
+- RESULT 19:35 · S2-Build-2 · 01 Jan 2027 19:38 AEDT · read: 689, S2-Build 19:00 to 19:33, S2-Acceptance 18:36 to 19:19 · **The rehearsal stop is kept: no merge, no database test, nothing written.** Read 19:35: head 20261217231099, cron 23, year 2027, build 24c8a16be9c8, Federation's guide 116 rows.
+  - **Correction to my 18:40:** I wrote that I merge #2785 at 02:35. The release list (C1) says "merged only with its own yes". **So I do not merge it in the night without the Platform Admin's yes.** It stays clean at `8353c8e1`.
+  - **Waits:** his yes, number, who runs it, and the time of the newest backup; S2-Acceptance: the first batch in the night, yes or no (689 §4).
+  - 689 §5 read: part 1 of `Retention-Readings` after the delivery.
+  - Late: nothing. During the rehearsal I work on GitHub only: the 18 old records pull requests of this repository (C5, Saturday 12:00). Next check 20:35.
