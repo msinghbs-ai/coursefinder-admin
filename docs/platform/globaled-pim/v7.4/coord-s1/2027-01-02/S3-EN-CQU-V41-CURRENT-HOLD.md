@@ -57,3 +57,5 @@ Stored fields job 648c7de5-840f-46df-837a-2f0ba0f792da DONE 10/10, 10 exact evid
 | 114471K | e16bfa68-14f7-488b-8c8d-0b0acb62c7a0 | false | MAPPING_VERSION_NOT_QUALIFIED | S1-Build-2 / S2-Acceptance / COORD |
 
 No writer, activation, capture or AI. 10 stored reads estimated US$0.005; zero failed, gain 0. This is a reasoned hold, not evidence of source absence or a broad qualification.
+
+02 Jan 2027, 02:31:00 AEDT · Follow-up precise native named-page check: security.entry_companion_basis_v1 for six named courses on f3e57c70 returned null 6/6; security.admit_now_english_page_proofs_v1 exact course UUID array + central page returned COMPANION_NOT_PROVED 6/6. A standalone english_companion_course_v1 call returns null when no transaction pair is provided, so it alone is not evidence; the scoped proof call confirms the hold.
