@@ -1275,3 +1275,19 @@ The native direct cases qualifier requires the job manifest's exact version plus
 Two scholarship links remain active; three named Layer 4 reviews remain pending. No production action or gain. Two register notes verified; entry tab read.
 
 University of Canberra | exact reader requalification and pending intake/link decisions | fees v13 older build, intakes v19 and English v15 qualified on confirmed 7f3a3edb9bc5 | 6ff5a539 20 fee pages; ed34d738 8 intake cases; 44532a7a 40 of 44 English cases | R677 Platform Admin confirmation and independent fee/link decisions | after confirmation, read scoped jobs at exact active mapping versions and carry accepted predecessor cases where required; preserve campus and link holds
+
+### 01 Jan 2027, 12:54:47 AEDT · S3-FieldConfig · R678 active qualification job coverage
+
+Both audits ran: 30 AU reader exceptions and 53 university coverage rows. Canberra 182 active, 128 canonical links, 74 fees and 105 dated-start courses for live 2027. R678 still holds fee, start and English writes. The intended build remains 7f3a3edb9bc5, including the check after updating the register. Candidate 24c8a16be9c8 has independent canary acceptance but no Canberra requalification read queue entry on the checked versions.
+
+The live carry-forward route requires each successfully stored item of the saved qualification job to have an equal evidence hash and a result from a manifest for the exact active mapping version, on the new confirmed build. It then checks unchanged module output. Read-only measurement against the candidate (before confirmation):
+
+| Field | Active mapping | Saved qualification job | Successful items | Candidate results on exact active version | Missing |
+|---|---:|---|---:|---:|---:|
+| english | 15 | 935f137d | 140 | 82 | 58 |
+| fees | 13 | 51171df1 | 20 | 0 | 20 |
+| intakes | 19 | ed34d738 | 8 | 0 | 8 |
+
+The English cases cover 44 pages, but the qualification job used by automatic carry-forward has 140 successful items. The eight intake evidence copies read by the canary are not attached to the v19 manifest. Fee sample 6ff5a539 is a separate review and does not replace saved 51171df1. After confirmation check the automatic queue and completed module receipts before requesting more reads. No qualification, reader job, data write or gain. Two register notes verified and entry tab read. Pilot open PRs 8. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | active module requalification and exact held links | fees v13 older build, English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | saved jobs 51171df1, 935f137d and ed34d738; candidate 24c8a16be9c8 | R678 build confirmation and automatic requalification receipts | check mapping_requalify_reads and current exact module receipts before requesting missing signed results; retain existing course holds
