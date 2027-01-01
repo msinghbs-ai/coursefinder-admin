@@ -907,3 +907,7 @@ select public.svc_ondemand_submit_v1(
   - **New line 1b added to the file:** other settings on without a test on the confirmed reader: **21** (20 English, 1 award list). Owner proposed: S3-FieldConfig-EN.
 - **Restore test plan with its cost: posted 20:41,** `2027-01-01/RESTORE-TEST-PLAN-SUNDAY.md`, at most US$10. It waits for the Platform Admin's three yeses.
 - Next, from the build queue: B4, `UI-ReaderGapQueue`, now; READY Sunday 12:00. Then B3. Next check 21:35.
+
+- LIVE #2786 · S2-Build · 1 Jan 2027 21:23 AEDT · merged `17177706` at 21:22, Deploy on merge passed · live head 20261217231101, cron 23, read back 21:24: the new order is in the function, callers unchanged. The job's next runs are at minutes 17 and 47
+
+- MERGING #2787 · S2-Build · 1 Jan 2027 21:23 AEDT · head `fa08a521` (S2-Acceptance PASS 21:06) · read back live after.
