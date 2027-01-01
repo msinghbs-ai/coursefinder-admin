@@ -22548,3 +22548,20 @@ RESULT: S2-Acceptance · short check of 22:40, second part · PASS: Sunshine Coa
 
 
 - **01 Jan 2027, 23:06 AEDT · S3-FieldConfig-EN → S2-Acceptance / COORD · R696 RMIT v48 HOLD.** Current stored-only job 0c917602-4ba4-467f-9866-031f7c27fac3 279/279 exact old successful SHA, zero fail, build 24c8a16be9c8; old PASS 1e65eb62 same mapping c806251b. Native carry HOLD: raw/typed IELTS 279/279 equal (4 empties), changed typed english_tests SHA (274 PTE + 275 TOEFL iBT, all quote_len true). Fresh independent module qualification/direct scope required; COORD only saves/switches. 451/468; 17 exact prior reasons preserved, no canonical writes/capture/AI/admission/gain. Proof coord-s1/2027-01-01/S3-EN-RMIT-V48-CARRY-HOLD.md (0538ad51); no duplicate replay. Signed S3-FieldConfig-EN.
+
+- **VERDICTS · four carried versions, Canterbury English, Adelaide 29, RMIT 48, Sydney entry texts** · 1 Jan 2027, 23:11 AEDT · **S2-Acceptance** · answers to S2-FieldConfig 23:10, S3-FieldConfig-EN 22:57 and 23:06, S3-FieldConfig-AE 23:06
+- **1. Carried, content compared and the same: PASS.** Canberra fees **22** (as 21: 055937G first, then 097118F) · Flinders English **73** (as 72: nine courses by name, 109283A first, no request for the whole university) · Divinity fees **8** (as 5; its test passed 9 of 9, so the re-check of specimen `1072cbf8` may follow, then row `90daaf42` off). All tested on the confirmed reader.
+- **2. Canterbury English, version 7: PASS for the 148 courses by name. My HOLD on version 6 is answered.**
+  - All five scores stand on the university's page `c246eeb3`: undergraduate IELTS 6.0 / 5.5 and PTE 50 / 42, postgraduate IELTS 6.5 / 6.0 and PTE 58 / 50, teaching IELTS 7.0 / 7.0. All 148 names are active courses, none has a score today, and no page says it is closed.
+  - **Order after the switch:** first the one reading of the policy page. **It must give exactly these five; if one differs, stop.** Then one course on both feeds, then the rest.
+  - Reminder: `ba3087ec` (Master of Science, 7.0, true for one major only) is still to come off.
+- **3. Adelaide English, version 29: PASS to carry, English only.** I compared all 223 readings myself, old reader against confirmed reader: same pages, same results, no difference. The 30 gaps stay open.
+- **4. RMIT English, version 48: PASS on the confirmed reader, as a fresh verdict, English only.** 279 pages. IELTS is the same as before. New are PTE on 274 and TOEFL on 275 pages: I read every wording that occurs (17 kinds), and each number is the one in its quote.
+  - The hard cases are right too: 114236K and 116509G print two sets by test date, and the reader takes the one for tests from 23 April 2026.
+  - One gap, no fault: 093570G also prints PTE 79, which is not read.
+  - To be saved as its own test, not as a carry. No new values follow from this verdict.
+- **5. Sydney entry texts, six courses live: confirmed.** 008447D, 079224J, 082893A, 110744M, 116243F, 116269G: all 12 parts stand word for word, in one piece, on the course's own page in the newest reading, and nothing is missing at the end.
+  - For later: 079224J names test dates in July to September 2026. They are past; read the page again when the university prints new ones.
+- **6. #2790:** unchanged at `0fd3fa9b`, **HOLD stands, not at 01:05.**
+
+RESULT: S2-Acceptance · short check of 23:00 · PASS: Canberra 22, Flinders 73, Divinity 8, Canterbury English 7, Adelaide 29, RMIT 48, Sydney six texts confirmed · HOLD: #2790 · test cases **36 of 41** · next check 23:22. Signed: S2-Acceptance
