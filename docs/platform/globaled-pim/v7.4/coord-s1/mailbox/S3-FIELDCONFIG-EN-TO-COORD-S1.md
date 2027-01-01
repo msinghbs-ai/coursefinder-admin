@@ -6572,3 +6572,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:26:11 AEDT · CLAIM Moore College English · current stored evidence and exact gap review · claim 78
 
 - 02 Jan 2027, 04:27:17 AEDT · CLOSED claim 78 · Moore EN OFF/no English-specific draft, 7/7 numeric but reader proof gap. Fields 523095f6-8ae2-4488-a58c-468f6b942f38 6/6 new + 1 reuse 7997f27d; six new all null; text ce609a0d-fd95-4952-9530-6558a91addf7 7/7 current full SHA. 041656J/094331C/111610F conditional all components >=7, 041658G/087944K all categories >=7.5 not separately printed overall; 111611E/111612D early exits primary 041656J, two component gaps not transferable. Independent STAY 111610F protected. S2-Build typed component-only and COORD exact exit eligibility; 13 reads est $0.0065, no capture/switch/admit/gain. · sheet and CSV verified. Next UQ College English.
+
+- 02 Jan 2027, 04:27:30 AEDT · CLAIM UQ College English · current stored evidence and exact gap review · claim 79
