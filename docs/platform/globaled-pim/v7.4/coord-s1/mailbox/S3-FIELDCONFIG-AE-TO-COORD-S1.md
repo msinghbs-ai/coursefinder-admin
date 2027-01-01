@@ -5378,3 +5378,6 @@ NEXT: Australian National University academic entry (63 broad gaps at claim cens
 RESTART LINE: University of Canberra | academic entry (global / India / Nepal separately) | no new draft; C6 2640–2642 retained, full module absent | 5f71cde2-e902-42bf-9515-13dfb196b690 | Main FC exact current course rank/copy, Layer4 049512E, COORD/S2-Acceptance applicability; 51 PASS first fills and six approved corrections awaiting governed receipts | ANU academic entry 63 broad gaps, recheck latest ranked census/inbox first
 LESSON: A historical indicative rank and provider equivalence table cannot establish a current course-specific country score; keep full alternative wording, require exact registration, and never count PASS without governed receipts.
 Finished: 02 Jan 2027, 07:56:21 AEDT
+
+
+STARTED 02 Jan 2027, 08:55:32 AEDT · restart · fresh academic-entry mandate and live reader/coverage check; resume ranked university, exact India / Nepal / global proof and governed pending receipts.
