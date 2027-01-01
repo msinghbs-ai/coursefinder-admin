@@ -6475,3 +6475,5 @@ RESULT 02 Jan 2027, 03:24:14 AEDT · Bond English v25 OFF (v26 fee unaffected), 
 Sheet L12/H33 verified note-only [{"tab":"Field Configuration AU53","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true},{"tab":"Bond 2027","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true}]; CSV {"commit":"5f793674bc6e00a9ee0f28fdda89dd51439e5c15","target":true,"unchanged":true}.
 
 CLOSED 02 Jan 2027, 03:24:50 AEDT · Bond University Limited · english · gain 0 · blockers 15; exact policy and corrections to COORD/S2-Acceptance
+
+CLAIM 02 Jan 2027, 03:25:02 AEDT · Curtin University · english · [{"university_claim_open_v1":{"opened":true,"claim_id":62,"claimed_at":"2027-01-01T16:25:02.294359+00:00"}}] · current exact gap and saved proof
