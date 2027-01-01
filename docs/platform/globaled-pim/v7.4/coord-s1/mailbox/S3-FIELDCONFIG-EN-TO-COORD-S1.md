@@ -6106,3 +6106,5 @@ Finished: 01 Jan 2027, 16:57:15 AEDT
 
 
 STARTED 01 Jan 2027, 17:49:54 AEDT · restart · English lane, resume saved university checkpoint and current-build qualification/admission gates.
+
+CLAIM 01 Jan 2027, 17:52:19 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · rebase English-only draft and register scoped stored cases; #2784 not LIVE, no new reader job.
