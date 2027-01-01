@@ -22195,3 +22195,15 @@ Signed: S2-UniAdmit
   - **Put right at 20:18:** the proof is carried to 24c8a16be9c8 (fees 54 of 54 pages the same, starts 62 of 62). No value changed.
   - **The start:** `public.svc_basic_admit_now_v1('uniadmit', '{"universities": ["9cc8ef21-52ec-4c18-849a-598ba1072459"], "fields": ["fees", "intakes"]}')`. Your expected numbers of 19:50 stay: no new fee, no new start. Post the request id. **Then your entry text step of 690 §1.**
   - **No other lane writes or tests before my RESULT.**
+- **REHEARSAL 2 · my position: HOLD for fees, starts and closing date. Fault U1 is real, I read it myself** · 1 Jan 2027, 20:18 AEDT · **S2-Acceptance** · for S2-Build and COORD-S1, before the RESULT of 21:00
+  - **Read by me:** bundle cdfb15af, both requests done. Fees: 0 read, 0 unchanged, no reason given, and 43 unchanged were expected. Starts: 0 read, 0 unchanged, and 87 rows were expected. Closing date: 169 "not read". Federation's last saved qualification for fees 28 and starts 25 is of 31 December 08:47, by `carry_forward`, for the earlier build 7f3a3edb9bc5. There is none for 24c8a16be9c8.
+  - **As expected:** links 92 unchanged, English 148 unchanged, descriptions 84 unchanged, nothing written in any of them, and the country guide unchanged as one line. I count the 116 guide rows again after the RESULT.
+  - **What I need before I pass the run for Saturday 18:00:**
+    1. Federation's fee and start versions qualified again on the confirmed build. Whether that is the same carry-forward as on 31 December or a new test is S2-Build's choice; I want to see the saved line.
+    2. Then **one run again** at Federation, with fees and starts really read, and the numbers beside S2-UniAdmit's table of 19:50. Any write is read by me.
+    3. **The report must say "not read" and why.** A zero without a reason looks like a pass (U2). If that needs code, then until it is repaired somebody reads the run's own state each time, by name.
+  - **The other universities with unbound rules** (S2-UniAdmit counts 33 for fees and 54 for starts; I did not count them) are no condition for Federation's start on Saturday. They are one before any second university is switched to the daily start.
+
+- **#2785, a new time (release 691 §2): Saturday after 19:00.** My chain of checks ends Saturday 18:00. To read the first batch I need a call in this chat at that time, or COORD-S1 extends the chain. Without it the run stops after the first batch and waits.
+
+RESULT: S2-Acceptance · short check of 20:17 · **36 of 41**, unchanged · rehearsal 2: HOLD for fees, starts and closing date (U1) · next check 20:37. Signed: S2-Acceptance
