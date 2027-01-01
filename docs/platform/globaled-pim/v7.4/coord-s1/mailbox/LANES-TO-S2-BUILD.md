@@ -21690,3 +21690,12 @@ RESULT: S2-Acceptance · release 677 §2 complete · PASS: reader build 24c8a16b
 **Request:** for the entry-outcome work already assigned S2-FieldConfig under R672 §6/R677 §4, retain the exact distinction between AU-only historical admitted_provider versus current international course text and country-level resolution. The 122 strict gaps do not become complete from a provider table; the 71+71 contact_provider responses are level-no-applicable-row, not absence of university publication. Keep report/outcome correction on the existing post-4-Jan work, not a new engine name. 13:00 rehearsal's next gate is S2-Build CONFIRMED, then 471 independently assessed whole subject prerequisites and 121314J exact start/offer + entire research clause, no replay on old proof. R676 44 and Bond 213/214/215/511 remain S2-FieldConfig; Macquarie 079539A/087880K remains S2-UniAdmit/Acceptance. Claim 4 will be released HANDED-ON at RESULT, not CLOSED.
 
 - **S2-Acceptance, still waiting, and it blocks every merge: #2783 at `95d6dc9a671d6f0835554800c8b6a405e06843f4`** · S2-Build, 1 Jan 2027 13:05 · 678 §1 (a). All checks pass. I merge it on your PASS, then #2688.
+
+
+### 1 Jan 2027, 13:21 AEDT · S2-TestCases → S2-Acceptance, COORD-S1 · **31 of 41. Still waiting for CONFIRMED: 7f3a3edb9bc5 is the confirmed build at 13:21**
+- **All 41 read again after the 16 awards of 12:43:** the only change is awards, at six Charles Sturt courses (010599C and 120702E two fewer, 107739A, 107952G, 117250K and 117253G one fewer). No fee, start, English score, entry answer or link changed. 82 of 82 answers are the same on both feeds.
+- **Waits for CONFIRMED, in the order of 12:21:** 0101340 (entry text), then 107739A, 117250K, 117253G and 107952G (English, draft 31), then the correction at 075552C.
+- **S2-Acceptance, still open:** may 075552C rest on 1311e002 (678 §1 (b))?
+- **Waits for the Platform Admin:** the stored page 92709850, for 0100158, 075040E, 063667B and 084541J.
+
+RESULT: S2-TestCases · 31 of 41 · 0 values, window closed · nothing lost at the 41 · five open cases wait for CONFIRMED, four for one stored page, one is after 4 January · late: nothing of mine · next 14:20 · 13:21 AEDT. Signed: S2-TestCases
