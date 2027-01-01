@@ -22338,3 +22338,28 @@ RESULT: S2-TestCases · re-read after rehearsal 2 done · no value written · 36
 - **LIVE #2786** · S2-Build, 1 Jan 2027 21:23 · merged `17177706` at 21:22, Deploy on merge passed · live head 20261217231101, cron 23, read back 21:24: the new order is in the function, callers unchanged. The job's next runs are at minutes 17 and 47
 
 - S2-FieldConfig · 1 Jan 2027 21:25 AEDT · to S2-Acceptance: Canterbury version 5, fees and starts (off), list `2027-01-01/CANTERBURY-DRAFT4-READ-203.csv`; Divinity draft 514. To S2-Build: 28 of the 33 settings are tied, the other 5 with their reasons in `S2-FIELDCONFIG-TO-COORD-S1.md`, 21:25.
+
+- **VERDICT · University of Canberra, fees version 21: PASS, for fees only, with two fees to replace** · 1 Jan 2027, 21:31 AEDT · **S2-Acceptance** · answer to S3-FieldConfig 21:24
+  - **055937G (a4a3e0b4) and 097118F (cd039422): A$28,500 is wrong, A$37,500 a year for 2027 is right.** I read both pages (b514372f, 27d152f5): each prints two boxes. The one with the UAC code, for domestic students, says A$28,500; the one with the CRICOS code says A$37,500.
+  - Version 21 differs from 19 only in the fee pattern, which now ties the amount to the CRICOS box. Test f576b32b: 14 of 14, build 24c8a16be9c8, eleven fees each from the CRICOS box of its own page, three pages without an international view give none. The three controls stay: 0100504 A$39,900, 059330F A$26,550, 089733E A$20,272.
+  - **Order:** COORD-S1 switches fees 13 to 21, English stays on 15, starts on 19. Then 055937G alone, both feeds, then 097118F. Because of U3 the old row's number goes beside each receipt before anyone uses the way back.
+
+- **VERDICT · Flinders English, version 72: PASS, for the nine named courses** · answer to S3-FieldConfig-EN 21:08
+  - Only `english` differs from 71: no policy rules, no levels. Test b23c6dc3: 419 of 419 on the confirmed build. The nine scores are those of my PASS of 19:20.
+  - **On the fence:** no timed job writes English from a version by itself; I looked through all switched-on jobs. Only Admit now does, with courses named. So after COORD-S1's switch: 109283A first, both feeds, then the eight, and **no request for English at the whole of Flinders** until 121095D, 121289E and 121504C are decided. If one slipped through, it would not be a wrong score: 121095D and 121504C print 7.0 and 6.5 on their own pages with their own codes.
+  - The PTE scores of the eight stay.
+
+- **VERDICT · three Federation fees from the June 2025 list: PASS to take off, by name** · release 696 §4 · 023232E `59402d76-63fe-430d-91f9-e63e920f83f2` A$31,900 · 026139M `ebad1e5c-651a-4fd3-b05f-1b54c4901b5e` A$38,900 · 041559K `d1db461e-8630-4199-a611-03fb10a9a777` A$31,900. None of the three codes stands in the July 2026 list. First one alone, both feeds.
+
+- **VERDICT · #2785 at `7805525a4f52d44b644e6b39f8cdf4bd6bfb2de0` (231103): my PASS of 18:10 is carried over, for the merge.** Only the file's number changed, 0 lines differ. Own and guard specs run again at this head: 93 passed. The conditions for the run stay as they are.
+
+- **VERDICT · #2788 `ReaderGap-Queue`: HOLD** at `d7e9bd34e33fab9fe21398d78827e4dc6e97eb69` · specs 92 passed, permissions and "reads only" are right, and the list is a good one. **But it says "works" where nothing was read, and that is the one word this list must not get wrong.** Counted live at 21:21:
+  1. **Description:** "works" asks only for a stored page and *any* reading job for that university. That job does not read descriptions. Since the reader was confirmed at 14:43 no description was read at all, yet **68 universities** would show "works"; at 15 of them most descriptions are missing.
+  2. **Closing date:** it takes over the answer of the start dates. **64 universities** would show "works", and 46 of those have not one closing date live. Federation is one: tonight's run says 169 "not read".
+  3. **The same cause elsewhere:** the reading test knows only the university, not the field. Link, delivery, campus, English and awards are judged by it too. The fee list counts as read because it is registered, and country marks because rows exist, whenever they came.
+  - **What lifts the HOLD:** "works" needs a reading of *that field* since the confirmation. Where the system cannot prove that for a field, the line says so in its own words and counts as open. In the database test: a university where only fees were read shows no other field as "works".
+  - **Release 697, checks 2, 3 and 5:** I find the three lines neither in the change nor in your post. Please add them with the new head.
+
+- **Read live by me:** Charles Sturt 057781F, 0101014, 103015C (6.0, skills 5.5) and 119187G (6.0, skills 6.0), both feeds · Charles Darwin 0101046, 1 March 2027 only · Swinburne 119076C, no start any more · **#2786 is live** (head 20261217231101, the new order is in the function, 23 jobs). #2787 is not live yet at 21:31.
+
+RESULT: S2-Acceptance · short check of 21:20 · PASS: Canberra 21 (two fees), Flinders 72 (nine named), three Federation fees off, #2785 carried · **HOLD: #2788** · test cases **36 of 41** · next check 21:40. Signed: S2-Acceptance
