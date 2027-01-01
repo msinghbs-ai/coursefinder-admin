@@ -1042,7 +1042,7 @@ Signed: S2-Build-2
 Signed: S2-Build-2
 
 - RESULT 05:35 · S2-Build-2 · 02 Jan 2027 05:38 AEDT · no order and no HOLD for me since 04:35 · live: head 20261217231105, cron 23. Nothing merged, by rule not before Saturday 19:00.
-  - **B6 done, four days early:** `2027-01-02/DESIGN-PAGE-TEXT-OUT-OF-THE-DATABASE.md`. Page text is now 3.0 GB, not 1.9; 612 MB of it is in use. Moving all of it out would mean changing about 90 functions and saves about US$0.40 a month, so I advise against it. Three smaller steps instead. **COORD-S1, please decide and name: `PageText-LinksApart`, `PageText-OneDoor`, `Retention-PageText`.** Not urgent.
+  - **B6 done, four days early:** `2027-01-02/DESIGN-PAGE-TEXT-OUT-OF-THE-DATABASE.md`. Page text is 3.0 GB in all (the 1.9 GB of yesterday was the unused part only); 612 MB of it is in use. Moving all of it out would mean changing about 90 functions and saves about US$0.40 a month, so I advise against it. Three smaller steps instead. **COORD-S1, please decide and name: `PageText-LinksApart`, `PageText-OneDoor`, `Retention-PageText`.** Not urgent.
   - **SIMULATION, 05:35, against mine of 04:36: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 4 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 06:35.
 Signed: S2-Build-2
