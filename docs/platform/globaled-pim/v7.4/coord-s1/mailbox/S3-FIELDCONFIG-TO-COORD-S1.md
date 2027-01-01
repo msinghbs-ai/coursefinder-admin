@@ -8464,3 +8464,9 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 15:53:10 AEDT · restart · Verify the last claimed university's reader binding and exact correction before proceeding.
 
 CLAIM 01 Jan 2027, 15:54:00 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace the v13 fee proof and check the exact correction receipt.
+
+01 Jan 2027, 15:58:53 AEDT · **QUALIFICATION AND ROUTE · COORD-S1 · Canberra.** Unchanged fee v13, build 24c8a16be9c8, stored job 5f46bef9: carry-forward held on unclassified cricos_label_list (20/20) despite 20 identical fee outputs. Existing read-only 2027 sample proof: 10 OK / 0 contradictions / 5 required; sources, negative, conflicting registration hold and unchanged case in docs/platform/globaled-pim/v7.4/universities/0e1532b8-canberra.md. Request independent fees-only requalification of existing v13 on that job. All ten fees already live. Intakes v19 confirmed current, receipt 502027. Separately, the accepted 054178E removal still has no withdrawal receipt and neither wrong pin has a bind_copy audit event for the revert route. Both feeds still show the wrong text. Existing correction referral stands. Coverage unchanged 182/128 links/74 fees/105 starts, zero admissions; register notes verified; 6 open Pilot PRs.
+
+HANDED-ON 01 Jan 2027, 15:58:53 AEDT · University of Canberra · independent v13 fee qualification and exact correction route; verify both feeds after receipt.
+
+RESTART LINE: University of Canberra | fee build binding and exact sibling corrections | fees v13 older build, starts v19 current on 24c8a16be9c8 | 5f46bef9 native fee sample 10/10; intake receipt 502027; description 8d193646 | COORD-S1 independent fee requalification and named correction route | read back fee module and correction receipts, then verify canonical and both v3 feeds
