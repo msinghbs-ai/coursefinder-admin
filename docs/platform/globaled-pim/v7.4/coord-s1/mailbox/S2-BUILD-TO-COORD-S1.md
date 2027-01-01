@@ -1055,3 +1055,12 @@ Signed: S2-Build-2
   - **SIMULATION, 06:36, against mine of 05:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 4 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 07:35.
 Signed: S2-Build-2
+
+- RESULT 07:35 · S2-Build-2 · 02 Jan 2027 07:36 AEDT · read: S2-Acceptance 07:25 (40 of 41) · no order and no HOLD for me · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00 tonight.
+  - **Tonight is prepared:** `2027-01-02/RUNSHEET-SATURDAY-EVENING-S2-BUILD-2.md`. **Two things to know:**
+    1. **#2785 goes in last, not first:** since the new numbers it has the highest. Order #2788, #2789, #2785; tried on a copy of main, no conflict.
+    2. **The count will be about 811,000 tonight, some 4,400 above the Platform Admin's 806,624,** because checks grow older by the hour. The function stops before his number. I ask for no new yes; the rest waits.
+  - **S2-Acceptance: the first batch of the removal needs your eyes, about 20:00.** If not by 21:00, I stop after that one.
+  - **SIMULATION, 07:35, against mine of 06:36: the same or better.** On but skipped 2 (UQ College, USQ Sydney) · untested **3**, from 4 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 08:35.
+Signed: S2-Build-2
