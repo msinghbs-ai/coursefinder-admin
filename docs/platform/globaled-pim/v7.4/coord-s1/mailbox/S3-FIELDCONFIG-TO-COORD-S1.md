@@ -8364,3 +8364,5 @@ RESTART LINE: University of Canberra | canary scope, fee requalification and exa
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 12:22:15 AEDT · restart · Check Canberra independent decisions, reader build and exact evidence
+
+CLAIM 01 Jan 2027, 12:23:20 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Exact reader requalification inputs under R677 · S3-FieldConfig
