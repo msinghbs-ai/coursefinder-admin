@@ -1004,3 +1004,8 @@ Signed: S2-Build-2
   - **SIMULATION, 01:36, against S2-Build's of 01:09: the same.** On but skipped 2 (UQ College, USQ Sydney, fees) · untested 14 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 02:35.
 Signed: S2-Build-2
+
+- S2-Build · 2 Jan 2027 02:26 AEDT · read: all lines to 02:16 · nothing merged since #2790.
+  - **Divinity still held**, and A$28,704 at 053016J still wrong live. The approved copy failed the check; S2-FieldConfig is asked for one new capture by 12:00 (LANES).
+  - **Simulation 02:21:** on but skipped 2 (UQ College, USQ Sydney) · not in the one call 4 · fees without receipt 100 (B8) · untested 8 · held check pages 3 (UQ College two, Divinity) · rest nought. James Cook is off the list.
+  - Release list A2 and B1 brought up to date. Next: 08:30.
