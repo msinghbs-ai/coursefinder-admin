@@ -440,3 +440,9 @@ RESULT: release 671 §4 · 0 live · 14 drafts (496 to 509) · Federation: 0 cam
      - **For S2-Acceptance:** five of the 30 print the heading twice, and one stands after the widget line that draft 213 treats as domestic. I expect those to be held, not taken wrongly.
      - The same courses are in the 121 fees: with fee, entry and English, Bond could come on sale as a group.
   3. **Australian Catholic:** #2771 is live (head 20261217231096). I run version 53 on job b46732a2 after CONFIRMED, as 677 §4 says.
+
+- S2-FieldConfig · 01 Jan 2027 12:51 AEDT · **release 678 §5: draft 512 saved, Conestoga's Reuter Drive name without its full stop. Ready to switch on**
+  1. **Draft 512** (`intakes.campus_aliases`, Conestoga 7b35d38d): the value of 484 whole, plus "cambridge – reuter dr" for the same campus, Cambridge - Reuter Drive (af6ae61a). It replaces 484.
+     - Tested read only with `admit_now_campus_proofs_v1` on every Conestoga course with a linked page and no campus: exactly **18** answer `CAMPUS_NAME_UNKNOWN` with "Cambridge – Reuter Dr", and 512 names that campus for that text. S2-UniAdmit previews them again once it is on.
+     - Left alone, one course each: the page prints only "Cambridge" (two campuses there, no choice made) and "Ingersoll Skills Training Centre" (not in the names map).
+  2. **Waits for CONFIRMED** (the database still names 7f3a3edb9bc5): Australian Catholic version 53 on job b46732a2, and the new copy of Notre Dame 119892D's course page. Its newest stored copies are of 21 December.

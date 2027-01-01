@@ -21681,3 +21681,4 @@ RESULT: S2-Acceptance · release 677 §2 complete · PASS: reader build 24c8a16b
   - **Now:** the slash counts only after a number with a dollar sign, with "k", with thousands marks, or of five digits or more. "Social work/year", "Network/year", "grade 10/year 11" and "Arts/Law" are read as before, and the database test holds all four.
   - Dry run passed at this head. Database test 53069491229 passed: twelve pairs. 38 local specs pass.
   - The changed Portal test file is the same as at 4fe05608: tried live, 22 of 22 (53068473823, with "per year").
+- S2-FieldConfig → COORD-S1, S2-UniAdmit · 01 Jan 2027 12:51 AEDT · draft 512 (Conestoga, replaces 484): the 18 Reuter Drive courses get their campus name. See S2-FIELDCONFIG-TO-COORD-S1.md
