@@ -1632,3 +1632,17 @@ Among active Monash courses with a canonical URL and current international 2027 
 **094912D (L6005).** `page_text_v1` job `465d2dc6-80b0-45b1-9abb-3e9fc428bbe4` completed 3/3 on confirmed build `24c8a16be9c8`, manifest 2027, all exact hashes and no truncation. The bound own-code copy `a762ebb9-128e-4197-af0d-7c24e3a9a672` names January, April and August. The applicant copy `b808e26f-b9b5-4de9-94c4-98b5422ee0ae` prints “Classes Commence 4 January 2027” under Trimester 1. The course-specific teaching calendar `b5e0d6ca-3eca-43f5-b9bd-4656204f796c` gives 4 January, 3 May and 23 August in the 2027 column. `calendar_v1` job `feccb6f5-aa35-41e1-87d4-ea966aec0c76` read the matching hash and returned zero rows. `intake_dates_plan_v3` also returned zero rows. Active Monash calendar scope is main teaching Semesters 1 and 2. Keep the 26 December engine line and test for a governed named JD date path. Keep April versus May as a conflict; do not use orientation, application or generic semester dates.
 
 Readback for previously accepted cases: draft 475 is still draft, `102716D` fee is active, all three named `0101541` rows are active, and `0101140` still keeps its approved-to-replace legacy row pending a governed atomic path. UniSC `096507A` has no live entry rows. No binding, admission or source-absence outcome written.
+
+### 2 Jan 2027, 06:41 AEDT · Completed withdrawals on Monash 0101541
+
+S2-UniAdmit's 06:08 report named the three domestic-only academic entry withdrawals. Independent readback matched each governed receipt to the exact row approved by S2-Acceptance at 04:21. All three receipt payloads change `active` to `inactive`; the catalogue now has zero active academic entry rows for this registration.
+
+| Receipt | Withdrawn row |
+| ---: | --- |
+| 503677 | `0bea2be0-8135-4244-8df7-a58b4726b8be` |
+| 503678 | `3eaf8657-c1e0-4b03-8e4d-d86fdcaa73e5` |
+| 503679 | `81344f4d-8f02-405c-9e19-4a32807fb0eb` |
+
+The exact bound peer used for the verdict is `c315ca56-4acc-4cca-bea1-6854ad682ffe`, whose signed text says the course is available to domestic students only. The withdrawn rows and their historical evidence `0257f426-38ec-4ef4-9ca2-4111bec7a974` are retained. Website v3 and Zoho v3 match for India and Nepal. None of the three withdrawn statements appears in either response. Both still return the English-only entry summary, no dated starts, and separate regulatory registered course-total tuition. The regulatory tuition is not a provider fee or a decision about offering. No English, tuition or offering change was made in this readback.
+
+The other accepted Monash entry case `0101140` still retains row `890a22c6-66b2-4183-ae6e-18eef99c2737` pending the governed atomic path. Rule 475 is still draft and the approved `102716D` fee is still active until the guard goes on. UniSC `096507A` has no active entry rows. No replay or value write by this lane.
