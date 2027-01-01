@@ -5398,3 +5398,5 @@ Final coverage rerun 02 Jan 2027, 09:05:46 AEDT: 53 AU providers / 11,128 active
 Finished: 02 Jan 2027, 09:05:46 AEDT
 
 STARTED 02 Jan 2027, 09:51:20 AEDT · restart · academic entry evidence, qualification and receipt reconciliation; resume from fresh restart line.
+
+CLAIM [object Promise] · Central Queensland University · S3-FieldConfig-AE · India, Nepal and global separately; current C6 proof and CQU nursing/diploma changed-prerequisite check; no repeat of accepted Nepal cases · R704
