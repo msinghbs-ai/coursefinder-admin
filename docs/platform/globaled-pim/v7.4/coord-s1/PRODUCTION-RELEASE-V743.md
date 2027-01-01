@@ -48,6 +48,21 @@ The live project is the one the website, Zoho and the Portal already read. The r
 ### B10. Stored files are in no backup
 The nightly database backup holds the list of files, not the files (Supabase documentation; `RECOVERY-RUNBOOK.md` section 3 says the same). `evidence` 34.5 GB, `adapter-captures` 7.4 GB, `provider-assets` and `archive` 0.1 GB each: **no second copy is recorded.** `provider-assets` (uploads by people) and `archive` (the only copy of rows taken out by paste files) cannot be made again and are small: first. S2-Build-2 writes one option with its cost by Sunday 15:00. The Platform Admin decides.
 
+### B11. Which module cleans up, which part backs up (Platform Admin, 1 January 16:07)
+**Correction to B9, cause:** switching the old clean-up jobs on again would not have kept the database small. Read at 16:10: no function, on or off, removes reader results, check history or proof checkpoints. The old jobs clear job logs, used codes, the group runner log and, when a person queues it, screenshots and evidence files. **On-demand UniAdmit has no clean-up step.** `ondemand-crawl-stale-close` only closes a stuck capture; it removes nothing.
+
+**Proposal, for the Platform Admin; to be built after the freeze of 4 January, each name approved first:**
+| What grows | Module that makes it | Rule |
+|---|---|---|
+| Page text and readings | UniRead | keep the newest for a page behind a live value, an open item or a qualification; the rest after a number of days |
+| Check history | UniValidate | keep the newest check of each receipt, and every one that is not valid |
+| Captured pages and files | UniScout | keep what a value or decision names; list first, files only on his yes |
+| Receipts | UniTrace | kept: they are the way back |
+- **When:** a last step of each on-demand run, after UniValidate has passed the written values, for that university only. No new schedule.
+- **Numbers of days are settings** (Platform health › Storage & retention), never code. Each clean-up leaves a receipt with the rows taken off.
+
+**Backup is not one of the nine modules; it stays a platform service.** Database: Supabase, each night. Settings: `settings-backup-daily`, works (last 1 January 06:50, 61 kept), shown on Settings › Backup & restore. Files: nothing yet (B10). Proposal: new files only, copied each night to storage outside Supabase, with last copy, count and a test restore on the same screen. It needs his choice of place and his keys.
+
 ## C. Repositories
 | # | Item | State | Owner | By |
 |---|---|---|---|---|

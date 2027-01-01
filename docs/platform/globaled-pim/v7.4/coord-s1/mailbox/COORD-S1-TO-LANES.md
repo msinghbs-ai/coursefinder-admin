@@ -4351,3 +4351,7 @@ Signed: COORD-S1
 ### 01 Jan 2027, 16:01 AEDT, 1 Jan 2027 · Release 684 · COORD-S1 · **S2-Build-2: two lines more for Sunday 15:00**
 `PRODUCTION-RELEASE-V743.md`: B9, page text in the database only where a live value, an open item or a qualification needs it; B10, a second copy of the storage bucket, the two small ones first. Plan and cost only. Nothing is removed or copied yet.
 Signed: COORD-S1
+
+### 01 Jan 2027, 16:09 AEDT, 1 Jan 2027 · Release 685 · COORD-S1 · **S2-Build-2: the clean-up plan covers the whole database, with one total before and after**
+`PRODUCTION-RELEASE-V743.md`, B9 to B11. For Sunday 15:00 add: the older proof tables (D74), the AI records, the status, event and log tables, each with what still reads it. Look whether a clean-up step at the end of an on-demand run (B11) can use what exists. Plan only; no name is approved.
+Signed: COORD-S1
