@@ -8514,3 +8514,9 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 17:53:03 AEDT · restart · Check exact correction and fee receipts for the last claimed university.
 
 CLAIM 01 Jan 2027, 17:53:56 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace the 2027 research fee schedule's exact registered course keys and signed proof.
+
+01 Jan 2027, 17:57:22 AEDT · **ROUTE · COORD-S1 · Canberra research fees.** Existing PDF-table b6cf83cd (reuse 2baf8ee5) and page-text b728677a on ed06d281 both return unreadable text. Existing fee-list binding gives 0/12 on printed full codes. The two held A$28,500→A$37,500 conflicts (055937G and 097118F) now have exact full local code plus CRICOS on both current course pages (8be1697b); five additional blank-fee registrations have rendered-row leads only. Preserve MXP001.1 tiers. The detailed controls, official source and five holds are in docs/platform/globaled-pim/v7.4/universities/0e1532b8-canberra.md. No new capture or admission. Fee v13 remains older build, starts v19 current. No exact correction receipt for 054178E. AU53 51 exceptions/53 coverage rows. Ten register notes verified; Pilot open PRs 8.
+
+HANDED-ON 01 Jan 2027, 17:57:22 AEDT · University of Canberra · next: check the independent source and exact conflict dispositions, fee qualification and correction receipts.
+
+RESTART LINE: University of Canberra | 2027 research fee schedule, v13 and exact description correction | fees v13 older build, starts v19 current on 24c8a16be9c8 | ed06d281 proofs b728677a/b6cf83cd; own-course text 8be1697b; fee job 5f46bef9; description 8d193646 | independent fee source and conflict decisions, fee qualification, COORD-S1 exact correction route | check current proof for the two exact conflicts and five blank-fee leads, then verify receipt and both v3 feeds
