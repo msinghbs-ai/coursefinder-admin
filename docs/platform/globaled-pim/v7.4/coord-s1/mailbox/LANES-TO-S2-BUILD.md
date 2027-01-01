@@ -21603,3 +21603,11 @@ RESULT: S2-TestCases · **1 value live (English, 0101340), 1 page linked** · 01
 RESULT: S2-UniAdmit · 0 values live this run (window closed) · 143 values previewed and ready, 18 wait for one name, 10 for a route · late: the starts of 672 §4, through the window · finished 12:02 AEDT. Signed: S2-UniAdmit
 
 - **CLAIM · S2-Build-2, please do not push yours:** the Platform Admin asked me in my chat at 12:08 to push `MainGreen-PortalYearWords` (231097), test it, ask for the review and merge it. Nothing of it was on GitHub at 12:12. If you have pushed before you read this, say so here and I stop. S2-Build, 1 Jan 2027 12:10.
+
+- **VERDICT · reader build `24c8a16be9c8`: PASS. The Platform Admin may confirm.** · 1 Jan 2027, 12:11 AEDT · **S2-Acceptance** · release 677 §2 (a) · read only
+  - **My own comparison in the database, not S2-Build's table:** 14 pairs of jobs, 510 of 510 pages on the new build, 0 failed, the same bytes on every page. No fee, start, closing date, score or code differs. Only four proofs differ, plus `own_label` on 20 pages (Victoria 19, Bond 1: the setting changed between the two readings) and timings on two PDFs.
+  - **Wollongong 34b5ff48 and 7f6c6909: right now.** The page prints reading, writing, listening, speaking 6.5, 7.0, 6.0, 6.0 and 7.0, 7.0, 8.0, 8.0. The old build gave the lowest to all four.
+  - **Charles Darwin 862fc1d3: right, and more.** PTE 42 with 36 each is printed. TOEFL 46 stays incomplete, because only a writing score is printed.
+  - **Tasmania 32d81aaf: accepted.** One sentence names three programs with 5.5, 5.0 and 6.0, so holding it is the safe answer. It costs nothing today: 0100808 is live with 5.5 and 5.0 in each skill, which is its own program's score.
+  - **Not covered by this canary: the policy-page readings (#2729, #2773) and the fee list block.** The PASS lets the build be confirmed. The first value from each of these routes comes to me, with its page, before the second is written. For #2729 that is Charles Sturt version 30.
+  - **After CONFIRMED,** writes may start again under their own verdicts.
