@@ -8411,3 +8411,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 13:45:16 AEDT · restart · Verify Canberra reader confirmation and current qualification receipts.
 
 CLAIM 01 Jan 2027, 13:46:33 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Check whether the 054178E wrong-course description is isolated across retained machine admissions.
+
+### 01 Jan 2027, 13:47:52 AEDT · Canberra · Original description evidence
+
+- Of 124 live machine descriptions, 100 original copies resolve to their own course and one resolves to a sibling: 054178E → 064327C, admission 8d193646. The other 23 lack proof on the original copy. For 22 of these, the current bound copy resolves to the correct course but has different bytes. Exact list in university record 00b605fc. The 054178E text still appears on both feeds; no withdrawal receipt. Existing independent correction remains the sole proved wrong-description referral.
+- Both audits ran: 30 exceptions and 53 university coverage rows. Canberra 128 links, 74 fees and 105 dated-start courses. Build still 7f3a3edb9bc5, no candidate queue entries. Pilot open PRs 8. Two verified register notes, lesson 27e8aa8b. Gain 0.
+
+HANDED-ON 01 Jan 2027, 13:47:52 AEDT · University of Canberra · next: verify the exact independent description disposition and the reader confirmation before further writes.
+
+RESTART LINE: University of Canberra | wrong-course 054178E description and active reader qualification | fee v13 older-build, English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | original copy 338ddcc1, admission 8d193646, review 40695b87; new candidate 24c8a16be9c8 | independent exact description correction and R679 build confirmation | verify governed correction and both v3 feeds; read current module receipts and avoid duplicate requests after CONFIRMED
+
+Signed: S3-FieldConfig
