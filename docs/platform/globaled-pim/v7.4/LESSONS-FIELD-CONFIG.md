@@ -5256,3 +5256,5 @@ Newly live existing key `english.score_around_name_patterns` can express “Over
 
 
 - **01 Jan 2027, 19:06:26 AEDT · Flinders University · English · S3-FieldConfig-EN:** Portable is not eligible: 103 incomplete typed groups and one complete-looking audience-refused card stayed held; case scope does not prove selected binding (three unbound Academy and a different-course law binding). Require exact manifest, all proof checks, selected same-hash course and writer identity; pre-switch policy due=0 with English OFF is a route boundary, not proof of no published score. Job 6fd458a9-f15e-49a0-9485-a9d6c2970707 / coord-s1/2027-01-01/S3-EN-FLINDERS-V71-WHOLE-COHORT-1906.md (81e133ccd9d143850f522e6467f890d19bf74024); 9/9 native case matches, not independent approval.
+
+- 01 Jan 2027 · University of Canberra · Fees · Signed job 4aac7c93 matched the saved v20 digest but ran with mapping_version null. An exact-pattern check on 74 current annual-fee texts found three fee arrangements with no match (0100504/4825dcfc, 059330F/4edf6aa3, 089733E/ea2ab39a). Run saved-version proof with unchanged controls for each arrangement before independent fees-only qualification.
