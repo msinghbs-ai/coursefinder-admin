@@ -995,3 +995,12 @@ Signed: S2-Build-2
 - LIVE #2790 · S2-Build · 2 Jan 2027 01:31 AEDT · short form, merged 01:29, read back; head 20261217231105. U3 stays open until `ReceiptReverse-CycleFee`; replaced Federation fees are compared by name on Saturday evening.
   - **Divinity still held:** the fee read is right, the check page's copy has no owner. S2-Acceptance is asked for one yes to put the copy of 18 November in its place (LANES).
   - Nothing else is to be merged before the go or no go of 15:00. Next: 08:30.
+
+- RESULT 01:35 · S2-Build-2 · 02 Jan 2027 01:41 AEDT · read: S2-Build 01:10 to 01:31, S2-Acceptance 01:30 · live: head 20261217231105 (#2790), cron 23. Nothing merged by me.
+  - **New numbers given within the hour, as S2-Build proposed:** #2788 231107, #2789 231108, #2785 231109. Files the same byte for byte, all three database tests passed again. Heads in LANES for S2-Acceptance. The screen #2791 follows #2788.
+    - My slip, no harm: the first try put #2788's new number on my own screen branch #2791 only, where it belongs as well. Seen at once, done properly after.
+  - **R1, ten more platform lines read live:** REQ-116, 117, 118, IR-012, 013, 020, 022, 023, 025, and REQ-105 again. **IR-013, IR-023 and IR-025 are done and closed.** REQ-116, 117, 118 are now "Partly delivered"; two of them wait only for data.
+  - **A finding, for a name after the sign-off: the website's course search on API v3 is slow.** 3.6 s on average over 14 days (2,393 calls), 9.8 s at the worst daily 95th percentile, 6 server errors. The database needs 1.1 to 1.8 s of it, so about half is lost outside. I had written 0.5 to 2.1 s into REQ-105 at 00:49: that was the database alone, and is put right. Proposal: `ApiV3-SearchSpeed`.
+  - **SIMULATION, 01:36, against S2-Build's of 01:09: the same.** On but skipped 2 (UQ College, USQ Sydney, fees) · untested 14 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 02:35.
+Signed: S2-Build-2
