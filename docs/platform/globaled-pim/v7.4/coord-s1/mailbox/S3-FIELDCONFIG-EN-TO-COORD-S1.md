@@ -6514,3 +6514,9 @@ RESULT 02 Jan 2027, 03:48:29 AEDT · Griffith English v35 OFF, 266/275 numeric, 
 Sheet L12/H38 note-only [{"tab":"Field Configuration AU53","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true},{"tab":"Griffith 2027","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true}]; CSV {"commit":"2fcf005217c2fe984311aef35d9a351720fc74b5","target":true,"unchanged":true}.
 
 CLOSED 02 Jan 2027, 03:48:52 AEDT · Griffith University · english · gain 0 · 9 exact gaps, v35 unsafe for whole provider
+
+RESULT: 11 universities, English: 165 exact missing keys reasoned; independent PASS QUT v18, Alphacrucis v9, Curtin v50 scoped 229, UNE v45 levels, Bond v25; COORD/S2-UniAdmit awaiting exact qualification/switch/write. Other six reader holds recorded; Griffith 2c172998/e205c91b/9734b238, v35 222/222 and 19/19 saved, only 15/211 source positives. AU53 9778/11128 scored, 1350 gaps; current 19, older 3, OFF 31; no own activation/writer/gain. 1,079 new stored reads est US$0.5395 incl 179 unnecessary QUT diagnostic unwrapped mapping, excluded from proof. No capture/AI. Sheet notes and CSV verified, all claims closed.
+NEXT: Edith Cowan University | English.
+RESTART LINE: Griffith University | english | v35 draft OFF | 2c172998-be56-4334-af20-f0d3c96ce16c, e205c91b-6d21-43b2-a657-2198676a7f12, 9734b238-c45e-491e-8b72-af76d40b8bf2 | waiting on named test boundary, exact 094400F correction approval, COORD independent PASS activation backlog | Edith Cowan next, gap order by fresh SQL; no replay of accepted withdrawals.
+LESSON: Current saved-case PASS alone is insufficient; Griffith 19/19 but only 15/211 applicable prior source leads read, TOEFL scale must remain separate; preserve exact identity/audience and prior receipts.
+Finished: 02 Jan 2027, 03:49:23 AEDT
