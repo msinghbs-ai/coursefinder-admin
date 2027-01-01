@@ -8452,3 +8452,11 @@ STARTED 01 Jan 2027, 15:23:57 AEDT · restart · Check current Canberra decision
 CLAIM 01 Jan 2027, 15:25:13 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Read the exact v19 intake cases on confirmed build and verify approved-description receipt · S3-FieldConfig
 
 01 Jan 2027, 15:26:40 AEDT · **Canberra v19 current on confirmed build 24c8a16be9c8.** Exact saved v19 job 8e3ff510 matched all eight independently accepted intake cases. Native requalification saved to active v19; READER-STATUS now current for intakes, fee v13 still older-build. All 19 intake proofs still return FIELD_ALREADY_FILLED; no data admission. Both sibling pins and the approved 054178E description removal still await a governed correction receipt.
+
+01 Jan 2027, 15:27:22 AEDT · **RESULT Canberra.** Active intake v19 is current on 24c8a16be9c8 after exact case job 8e3ff510 (8/8). Native gate still held all 19 rows FIELD_ALREADY_FILLED. Fee v13 older build and job 5f46bef9 remains for review. No admission. Two sheets notes verified. Record d771aa44, lesson ee253513. Pilot open PRs 6.
+
+HANDED-ON 01 Jan 2027, 15:27:22 AEDT · University of Canberra · next: complete fee review and verify the approved description and two binding corrections when the governed receipts appear.
+
+RESTART LINE: University of Canberra | live v19 intakes requalified, fee v13 and approved wrong-course correction | intakes v19 current on 24c8a16be9c8, fees v13 older build, English v15 | 8e3ff510 8/8; fee reread 5f46bef9; 054178E machine admission 8d193646 | independent fee qualification and authorised correction route | check fee readiness and governed description and binding receipts; verify catalogue and both v3 feeds; preserve South Bank holds
+
+Signed: S3-FieldConfig
