@@ -6118,3 +6118,6 @@ NEXT: Flinders University, English — #2784 LIVE then CSU priority, exact v71 s
 RESTART LINE: Flinders University | English | v71 draft OFF 1276a9b452991172d3a8394635736dbc, v70 retained OFF | 9 registered cases, no v71 job; 79bd9c53 | #2784 LIVE then CSU 107739A first to S2-Acceptance; #2773/#2729; independent conflict, 121095D and three Academy governed bindings | unique current-build v71 whole eligible cohort job: exact manifest SHA 27381b88, English field SHA d2cfd690, all cases/proof checks, no v70 job reuse; qualify/switch/admit only after gates; 55 prior reasons retained
 LESSON: A module digest can exclude acceptance-rule overlays: v70 and v71 have the same English digest but different full mapping and English field SHA. Require the exact saved-version manifest SHA and English snapshot, never reuse an earlier case job by digest alone; require independent conflict and whole-cohort verification before switch-on.
 Finished: 01 Jan 2027, 17:56:58 AEDT
+
+
+STARTED 01 Jan 2027, 18:51:18 AEDT · restart · English-only lane: fresh mandates, current release and exact saved-version gates, continue Flinders qualification and gap closure.
