@@ -36,6 +36,8 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | B10 | Held pull requests #2747, #2760, #2762, #2765 and screen #2539: merge or close, one line each | S2-Build | Mon 4 Jan 18:00 |
 | B11 | 78 switched-off jobs: decided by name; old parts removed on his yes | S2-Build-2 | Sat 16 Jan |
 | B12 | 24 functions without a fixed search path; three open gateway functions judged | S2-Acceptance, then a name | Sat 12:00 judged |
+| B14 | `Delivery-OwnPageFirst`: both feeds say "on campus" from the register's campus list although the course's own way of study is another (4,913 active courses; 553 online at 125 universities). Changes what the frozen v2 feed says: the Platform Admin's yes. Cases: Edith Cowan 0101857, Griffith 011433F | S2-Build; name COORD-S1 | after the sign-off |
+| B15 | A route for a second reading of a named, decided sheet (Western Sydney, India; release 702 §5), with `CaseTest-PolicySource` | S2-Build | after the sign-off |
 
 ## Config queue
 | # | What | Owner | By |
