@@ -6540,3 +6540,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:11:33 AEDT · CLAIM Murdoch University English · current stored evidence and exact gap review · claim 70
 
 - 02 Jan 2027, 04:13:43 AEDT · CLOSED claim 70 · 02 Jan 2027, 04:13:30 AEDT · Murdoch EN v40 OFF: 184/189 numeric, 5 gaps (2 on sale), both preview 2 no bound /1 identity /2 unqualified. Current b81c040c 15/15 + 0dfcd6a8 2/2, 9/11 saved cases actual (two incomplete registration negatives fail row-absence; five positive copies no code), 5d92ce44 4/4 full signed text. 098365E exact changed pin current typed O7.5 LS8 RW7, independently passed central list; 47 previous central corrections still wrong by-name (45 too low, 2 too high), existing approval/COORD route decision not blanket authorisation. 21 stored reads, USD0.0105 est, 0 capture/AI/switch/gain. coord-s1/2027-01-02/S3-EN-MURDOCH-V40-CURRENT-HOLD.md. · sheet and CSV verified. Next University of the Sunshine Coast.
+
+- 02 Jan 2027, 04:14:04 AEDT · CLAIM University of the Sunshine Coast English · current stored evidence and exact gap review · claim 71
