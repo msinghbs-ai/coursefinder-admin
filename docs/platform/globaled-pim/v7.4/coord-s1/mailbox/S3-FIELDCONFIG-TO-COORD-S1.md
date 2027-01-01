@@ -8778,3 +8778,5 @@ Final read-back: no intake pointer, both July rows undated in canonical and both
 HANDED-ON 02 Jan 2027, 03:52:31 AEDT · Edith Cowan University · next: verify scoped activation and link retirement receipts, then verify the two July dates through both consumers.
 
 RESTART LINE: Edith Cowan University | five named intakes, July row completion and 108845B link | v11 qualified 1312, intake switch off | c99ca87d and cae563fb, five newest copies match; 571fbf12 approved link proof | COORD-S1 scoped activation and link retirement; StartWrite-DatedFirst for both July rows; deadline cohort holds | verify governed receipts and both feeds before recording gains
+
+STARTED 02 Jan 2027, 04:23:10 AEDT · restart · reading latest claim and checking live audits and named changes
