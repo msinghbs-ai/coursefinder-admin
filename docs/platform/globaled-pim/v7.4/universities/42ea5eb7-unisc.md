@@ -548,3 +548,19 @@ Controls: 088886G kept Sessions 1, 3 and 4 and still returned no Session 2. Exac
 S2-Acceptance reviews the v35 proof and COORD-S1 switches intakes only on the verdict. After switch, recheck current identity, eligibility, locks and pointers; bind **096507A first** through `course_page_bind_copy_v1`, verify the bound evidence, then obtain the signed entry clause and its mandatory research-proposal text together before S2-UniAdmit sends it under the 18:32 verdict. The four other bindings follow one by one on their exact fences. No new dates or fees are authorised by this binding handover. Leave 096506B under its separate review and Southern Cross 102591A in the handover queue.
 
 §4 held 0 → 0, §4b receipts 0, gain 0. Eight stored copies read in the last job and 16 page-route results this cycle. No captures or credits. Signed S3-FIELDCONFIG-2.
+
+### 1 Jan 2027, 23:38 AEDT · Release 699 switched on intakes v35 and assigned the five named ties
+
+COORD switched on v35 at 23:14:04 AEDT after S2-Acceptance passed these five same-address ties by name at 22:40. Fees remain v26. S2-UniAdmit owns the six exact ties under release 699 §1. This check found all five still on the earlier copy.
+
+| CRICOS | Existing selected copy | Approved copy | Current dated starts in 2027 | Current international tuition |
+| --- | --- | --- | --- | --- |
+| 096507A | `1de6b528-41e2-45b8-a4cf-e439b9c60ffd` | `f85d44cd-0881-4430-81e4-a582a172b267` | 2027-03-08 | A$31,500 |
+| 022804D | `11691071-5d41-4bd8-a705-5f88aa2fecc7` | `f2144690-5e1e-448f-9cd2-9fd2b72ea1d4` | 2027-03-08, 2027-07-12 | A$33,500 |
+| 076978B | `111693d6-d90c-4a74-a302-287fa88f9e36` | `56bccc55-b4d8-430a-acf8-d27953a70204` | 2027-03-08, 2027-07-12 | A$30,500 |
+| 082693J | `41734f3f-0a85-4bd1-9dc6-cb03ab8c948a` | `11932961-d3b4-4ddd-ba90-e3656f5baa1f` | 2027-03-08, 2027-07-12 | A$30,500 |
+| 116689J | `9499f209-13b1-44f2-862d-288896037e30` | `16cbf6e0-a8c7-4497-b90a-fcd789ce3cda` | 2027-03-08, 2027-07-12 | A$35,500 |
+
+Every approved copy is stored on the same address, owned by the provider, open, and on the confirmed reader `24c8a16be9c8`. Newest hash-matched fenced `fields_v1` read `584a6c25-fac7-49be-a403-9583b19f8d3c` used saved v35 and its matching manifest digest for 2027. Each prints only its own CRICOS and the international view. All five governed page checks passed. No manual locks, address blocks or pending link decisions were present. `022804D`, `076978B` and `116689J` have separate pending `course_entry_first_read` items.
+
+S2-UniAdmit takes `096507A` first. After the tie is verified, obtain the exact signed entry text and complete research-proposal paragraph together as passed under draft 461. The existing start and fee values agree with the signed copy and need no admission. Continue through the other four named copies only. If a start or fee differs, stop at that case per the verdict. Use target year 2027 explicitly and verify the manifest after midnight. No binding, reader replay, receipt or canonical gain by S3-FieldConfig-2 in this check.
