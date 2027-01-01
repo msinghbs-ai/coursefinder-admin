@@ -8524,3 +8524,5 @@ RESTART LINE: University of Canberra | 2027 research fee schedule, v13 and exact
 STARTED 01 Jan 2027, 18:26:47 AEDT · restart · Verify Canberra research fee and exact correction decisions
 
 CLAIM 01 Jan 2027, 18:27:35 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Reconcile conflicting live research fee evidence · S3-FieldConfig
+
+01 Jan 2027, 18:29:19 AEDT · **COORD-S1 / S2-Acceptance · Canberra fee audience proof discrepancy reproduced on confirmed build.** 055937G b514372f/1e306107 and 097118F 27d152f5/21643b8b each print 2027 A$28,500 in the UAC/CSP section and A$37,500 in the exact-CRICOS section, consistent with the official international schedule. Diagnostic b03ab4c4 on confirmed 24c8a16be9c8, saved fee v13: 2/2 read A$28,500 and labelled it portable international. The configured per-year marker occurs in both sections. This is a fee view selection issue on these cases. Preserve both holds and do not switch fee v13 on the unchanged-sample evidence alone before independent disposition.
