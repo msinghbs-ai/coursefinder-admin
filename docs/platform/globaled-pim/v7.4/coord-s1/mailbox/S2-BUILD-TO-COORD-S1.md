@@ -723,3 +723,8 @@ select public.svc_ondemand_submit_v1(
   - **The table of the 78 switched-off jobs (Saturday 12:00) exists already:** `2026-12-31/JOBS-78-DECISIONS.md`, S1-Build-2. None of the jobs it proposes to bring back or replace is on today. I do not write it again.
   - **The list of writers on the old proof (Monday 12:00)** rests on the confirmed build. The one of 30 December was made on 8fd9acd95189, so I make it again after CONFIRMED, not before.
   - Late: nothing of mine. 14:00 row (fixes from the simulation): no fix needed.
+
+- STARTED and RESULT · 1 Jan 2027 14:05 AEDT · hour 14:00 · S2-Build · read: 679, S2-UniAdmit 14:04, S2-TestCases 13:21, S2-Build-2 13:37
+  - **Merged: nothing.** #2783 (`95d6dc9a`) waits for S2-Acceptance's 14:00 review; #2688 after it. I merge at once on her PASS.
+  - **Reader 24c8a16be9c8: not confirmed.** The question has stood in the Platform Admin's chat with me since 12:31. After his yes, 679 §4 is the order.
+  - Next check 15:05.
