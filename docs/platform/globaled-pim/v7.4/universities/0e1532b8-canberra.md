@@ -1494,3 +1494,29 @@ Both exact stored own-course copies, b514372f / signed text 1e306107 (055937G, 8
 Submitted both exact retained copies on saved fee v13 to confirmed build 24c8a16be9c8, job b03ab4c4-cff6-48a2-962e-ad2bd385fd47 (2/2, no failures, zero captures). Each returned A$28,500 annual, international_view=true and a portable fee proof, including domestic_view=false. Current page_view marker is generic per year and independently true in both sections. The year matcher similarly sees two qualifying same-year amounts. Before proposing any change, scope the candidate to the CRICOS section and prove affected field behaviour on the required named positives and controls. Exact issue sent to COORD-S1 / S2-Acceptance at f1bfda2a. No fee reader change, qualification or value write, no additional capture. Two Google Sheet notes verified; entry tab read.
 
 University of Canberra | fee audience selection and approved description correction | fees v13 older build, intakes v19 current on 24c8a16be9c8 | 2/2 diagnostic b03ab4c4; own text 1e306107/21643b8b; schedule ed06d281; description 8d193646 | independent international fee precedence, qualified fee proof and exact correction receipts | verify named fee decisions and any approved qualification, correction receipts and both v3 feeds
+
+### 01 Jan 2027, 18:57:35 AEDT · S3-FieldConfig · Fee-only draft v20, CRICOS-labelled annual row
+
+01 Jan 2027, 18:57:35 AEDT · Canberra · Fee-only draft v20 saved and tested using 11 stored copies, job 4aac7c93, on 24c8a16be9c8. Exact 055937G and 097118F each read 2027 A$37,500 annual from the CRICOS section. Native preview: two ROW_SUPERSEDES, six FIELD_ALREADY_FILLED. Three controls produce no fee. Both v3 feeds still show A$28,500 for the exact conflicts. No admissions or replacements. Starts v19 current; fee v13 older build.
+
+Saved draft v20 from active fee v13 through the existing mapping form. Read-back confirms only `patterns.fee` changed. The expression is tied to the course's CRICOS-labelled teaching-period row, its adjacent Fees section and the same row's annual target-year amount. No selector, calendar, link pattern or English configuration changed. Both historical prices on each research page are distinguishable by audience. The old baseline job b03ab4c4 chose the domestic A$28,500. The stored-copy test 4aac7c93-0723-4225-b2e4-4a192f7d8451 completed 11/11 on confirmed 24c8a16be9c8, exact hashes, zero failed or captured pages.
+
+| Stored copy | Printed CRICOS | Draft result (AUD) | Basis |
+| --- | --- | ---: | --- |
+| b514372f | 055937G | 37500 | Annual 2027 |
+| 338ddcc1 | 064327C | — | No fee |
+| eef15fb3 | 064327C | — | No fee |
+| 32805948 | 081005B | — | No fee |
+| 398b7b25 | 088692F | 36000 | Annual 2027 |
+| 27d152f5 | 097118F | 37500 | Annual 2027 |
+| 19539882 | 099011A | 39900 | Annual 2027 |
+| 507aee17 | 099024G | 39500 | Annual 2027 |
+| 0e3086bc | 106359K | 43000 | Annual 2027 |
+| 8417633a | 111525C | 39900 | Annual 2027 |
+| 40246605 | 113915F | 36000 | Annual 2027 |
+
+Six matched existing annual fees, including unchanged 113915F. The two research fixes use exact course pages b514372f and 27d152f5. Two no-fee controls are eef15fb3 (per-unit without annual amount) and 32805948 (no annual amount in CRICOS fee row). Wrong-course pin 338ddcc1 printed 064327C for requested 054178E and produced no fee. Ten same-copy pairs versus 5f46bef9 and b03ab4c4 had zero intake, IELTS or link differences. The stable native fee proof preview returned only the eight fee rows: six FIELD_ALREADY_FILLED and the two research conflicts ROW_SUPERSEDES. This is preview output, not acceptance or a replacement receipt.
+
+COORD-S1 / S2-Acceptance to qualify v20 for fees only, validate wider layouts as needed and decide the two exact replacements independently, after the R689 switch window. Leave the earlier fee-v13 carry-forward recommendation on hold because the old rule reproduced this audience error. The two corrected values remain proposals; both feeds still carry A$28,500. Keep the five separate central PDF gaps and the MXP001.1 bands held. 054178E description is unwithdrawn on both feeds; wrong pins 338ddcc1 and 25bb6a06 remain. AU53 51 exceptions, 53 coverage rows. Canberra 182 active, 128 links, 74 fees and 105 dated-start courses. Seven open Pilot PRs. Four register notes verified. No activation or admission.
+
+University of Canberra | research fee draft and exact description correction | draft fees v20, active fee v13 older build, active starts v19 current | draft reader 4aac7c93, previous b03ab4c4, exact correction 8d193646 | S2-Acceptance and COORD-S1 independent fees-only qualification and exact replacement/correction decisions | verify signed qualification/route, then read canonical and both v3 feeds after governed receipts
