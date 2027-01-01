@@ -1247,3 +1247,15 @@ Current signed jobs 6ff5a539, 935f137d, 7d8b67d6, 3d450afc, ed34d738 and db71271
 On live intake v19 all 19 proof rows on ed34d738 return FIELD_ALREADY_FILLED, including the existing 13 South Bank holds. Two scholarship fallback rows remain active; reviews 5452e953, ae42b1b2 and d5ebf3d9 remain pending. No new capture, reader job, qualification, admission or configuration switch. Verified two register notes with values and formatting preserved; entry tab read.
 
 University of Canberra | fee reader review and exact intake/link holds | intakes v19 current; fees v13 older build; English v15 | fee job 6ff5a539; fee-scope copy f7a0d351; intake job ed34d738 | independent fee requalification, campus-aware intake disposition and exact link decisions | check intended build, fee approval and approved source bindings; verify any exact link or intake receipt and both v3 feeds
+
+### 01 Jan 2027, 11:54:39 AEDT · S3-FieldConfig · Canberra canary parity and qualification scope
+
+READER-STATUS returned 30 AU fee/intake exceptions and FIELD-COVERAGE-ALL 53 universities. Canberra 182 active, 128 official URLs, 74 fees and 105 courses with dated starts for live 2027. Intake v19 current, fee v13 older-build, English v15. The intended confirmed reader remains 7f3a3edb9bc5. R677 requires independent canary review and the Platform Admin's confirmation before lanes write.
+
+Read-only paired the 82 rows in Canberra new-build canary 44532a7a (24c8a16be9c8) with 935f137d. All 82 have equal evidence hashes and settings hashes. No changes in fee, intake, deadline, IELTS, registration codes, international audience flag or D74 proof. Manifest mapping numbers are v15 and v14, but their mapping digest is identical. It differs from the fee sample's v13 and the qualified intake case mapping v18 (v19 successor).
+
+The canary covers all eight evidence copies from intake qualification job ed34d738, but under the canary mapping. It covers five of 20 fee sample copies in 6ff5a539. Of 58 baseline copies omitted, the bound evidence touches 59 active courses, with 55 fee gaps and 28 dated-start gaps. Treat this as parity on the canary population. It gives neither new-build qualification nor proof of the omitted course gaps.
+
+The two scholarship link rows remain active. No new case decision, write, qualification, activation, reader submission, capture or receipt. Two register notes verified and the entry tab read. Pilot open PRs 7. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | canary scope, fee requalification and exact intake/link holds | intakes v19 current on confirmed 7f3a3edb9bc5, fees v13 older build, English v15 | canary 44532a7a vs 935f137d; fee job 6ff5a539; intake cases ed34d738 | R677 new-build acceptance and confirmation, independent fee and link decisions | recheck confirmed build and active pointers; verify exact mapping qualification before any submission; leave South Bank and scholarship-link rows to their existing dispositions
