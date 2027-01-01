@@ -591,3 +591,5 @@ Current v40 fields b81c040c-0e3d-4f72-b67b-c9e28d840551 (15/15 same hash build24
 |119506H|b07b90d1-d3e8-4c67-8a17-44423ab8654f|7 / 7 / 7 / 7 / 7|6 / {"reading":6,"writing":6,"speaking":6,"listening":6}|a22f5fe2-5121-4e98-b04f-6ec200585174|
 |121020A|1da08a5d-96cf-4c4e-a362-586da00b9d4d|7 / 7 / 7 / 7 / 7|6 / {"reading":6,"writing":6,"speaking":6,"listening":6}|bfdfdaff-e7e0-405e-a9e1-111a615d98aa|
 
+
+02 Jan 2027, 04:30 AEDT · EN independent decision / actual receipt readback: 04:21 independent PASS 098365E exact 7.5 LS8 RW7, retained row 0ba9e9ca still LS7; 45 prior too-low plus two high remain governed list, not blanket approval. v40 OFF. Sheet English note and board H exact readback; no EN mutation.
