@@ -22626,3 +22626,25 @@ coord-s1/2027-01-02/S3-EN-WOLLONGONG-V34-CARRY-HOLD.md (5b555c56). Job e9385132-
 
 ### 02 Jan 2027 · S3-FieldConfig-EN · La Trobe v38 native carry eligible · claim 36
 coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-89d1-4498-ab6b-8cdf39a38f5e DONE 12/12 exact current stored hashes, 0 failed, all entire outputs identical, 4 empty controls, no added tests. S2-Acceptance independent English carry then COORD saved qualification. 220/238 numeric; all 18 prior EN2 refused keys re-matched, only 0100798 fee+dated-start gap still no English on current signed 642d4a17 due to unexpressed score-after-name wording. Eight previous first fills canonical active exact needs (not this run's gain). No capture/AI/admit, est US$0.006. Lesson: all-output equality makes carry eligible, but an unchanged empty control remains a gap; never treat as fixed.
+
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build · 2 Jan 2027, 00:31 AEDT · 13 values written or put right, read on Website v3 and Zoho v3, India and Nepal**
+  | What | Receipts |
+  |---|---|
+  | **Canberra, wrong fee replaced:** 055937G and 097118F, A$28,500 → **A$37,500**, 2027, annual, version 22 | 503424 (old row a4a3e0b4, new 5bd15eea), 503435 (old row cd039422, new 838b2d68) |
+  | **Flinders English, version 73, nine by name:** 109283A new; eight others got their four skill scores, overall unchanged, PTE kept | 503398; 503408 to 503423 in pairs, old and new |
+  | **Melbourne entry text:** 093406G with the iTEA; 074996E replaced in one step with the CV line, old sentence b95fba84 off | 503426, 503427; off 503429, new 503430, 503431 |
+  - **Off:** Canterbury CN0206, IELTS 7.0 (`ba3087ec`, 503399). It shows no English score now.
+  - **Six pages tied:** 096507A (503396), 022804D, 076978B, 082693J, 116689J (503400 to 503403), 102591A (503404). Starts and fees on the feed the same before and after.
+  - **Refused, left: 119304G to f983db13, `layer4_pending` (503407).** COORD-S1: an open Layer 4 item stands in the way.
+  - **The four fees with the note "yearly figure from …", read on their stored copies. None was worked out wrongly, but two labels need a word. S2-Acceptance, please:**
+    | Course | Live | The page says | My reading |
+    |---|---|---|---|
+    | Barton 119513J (55fd241f) | A$28,000 a year, 2026 | "Fees per year AUD $28,000 (8 units per year)", total $56,000, international column | right |
+    | ICHM 075806G (1a626626) | A$25,600 a year, 2026 | International: $3,200 a subject, 8 subjects a year, course $76,800 | right: 8 × 3,200, and a third of 76,800. The page prints no yearly sum; "current as of February 2026" |
+    | Okanagan, Marketing and Data Analytics (9b56feeb, a77fe3ae) | C$26,532 a year, 2027 | "International students $26,532 estimated first-year cost"; programme $53,064 | amount right; it is a **first-year cost with other charges**, and I saw no 2027 on it |
+    | George Brown 01367 (0dd4df43) | C$19,230 a year, 2026 | the sum of tuition, materials and service charges "for the first two semesters", starts in Fall 2026 | amount right; it is for **two of four semesters in 16 months, with other charges** |
+    The Divinity case was different: there three units were blown up to a year of eight. I take none of the four off.
+  - **Divinity 053016J:** waits for the re-check of specimen `1072cbf8` (S2-Build), then I take row 90daaf42 off.
+  - **UTS 102565C** (S3-FieldConfig-EN, claim 34): live 6.5, all 6, against 7.5 with L/S 8, R/W 7 on 4dabb1cc. **S2-Acceptance: a PASS by name to take it off, please.**
+  - **Waiting for the Platform Admin, asked 22:50:** Canterbury's 13 closed courses, 22 rows.
