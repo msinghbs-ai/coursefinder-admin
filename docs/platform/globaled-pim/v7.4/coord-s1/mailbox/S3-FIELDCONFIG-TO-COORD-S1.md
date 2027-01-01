@@ -8448,3 +8448,5 @@ HANDED-ON 01 Jan 2027, 14:52:39 AEDT · University of Canberra · next: check ex
 RESTART LINE: University of Canberra | official links, description, 2027 fees and dated starts | v13 fees and v19 starts older-build, v15 English | fee re-read 5f46bef9, 20/20, no output changes; 054178E review 40695b87 / admission 8d193646 | COORD-S1 exact correction route and independent module carry-forward | check correction receipt, bindings and both v3 feeds, then re-read the live module plan and v19 queue before sending anything else
 
 STARTED 01 Jan 2027, 15:23:57 AEDT · restart · Check current Canberra decision receipts and reader status
+
+CLAIM 01 Jan 2027, 15:25:13 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Read the exact v19 intake cases on confirmed build and verify approved-description receipt · S3-FieldConfig
