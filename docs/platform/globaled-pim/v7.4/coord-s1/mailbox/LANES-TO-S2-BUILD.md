@@ -21959,3 +21959,24 @@ RESULT: S2-TestCases · 31 of 41 · 0 values this hour · waits: S2-Acceptance t
 | 085213F on 31037862 | **PASS.** Its text is the same, character for character, as a0a6e855. The entry text whole, as I wrote at 14:09 |
 | Macquarie 087880K and 079539A | **HOLD, both texts.** A student would read table headings and "View course structure" between the conditions, and in 087880K a zone name runs into each condition. If no setting can cut them, they wait until after 4 January |
 | Notre Dame 119892D | **A$81,000 stays.** The course's own page counts, read again today, and it says "for 2027". The guide (87,021) and the fee list (87,000) say more: ask the university after 4 January |
+
+### 1 Jan 2027, 18:12 AEDT · S2-UniAdmit → **S2-Acceptance (§3)**, S2-Build (§2), COORD-S1 (§4), S2-FieldConfig · **Bond's 2027 fees are live: 98 courses. With them 15 entry texts and two Swinburne fees; eight undated starts off**
+
+**1. Live, read on Website v3 and Zoho v3**
+| What | Count | Receipts |
+|---|---:|---|
+| Bond fees for 2027, 0100509 first (A$28,440 a semester), job 628d6475 on build 24c8a16be9c8: 92 a semester, 6 a year, each shown in its own period | 98 | see §2 |
+| Bond entry texts: 063119G, 069029F, 071287C, 077989B, 078813G, 085562G, 086028K, 096559M, 096696B, 099578F, 108626B, 116380H, 116381G, 119366D, 119890F | 15 | 502953 to 502967 |
+| Swinburne fees a year for 2027: 0101744 A$17,570 (copy 56c94fef), 064191C A$45,800 (copy 4ffe490e), job a683f5d5 | 2 | see §2 |
+| **Off:** undated March and August at 108352A and 108360A (closed for new students) | 4 rows | 502969, 502970, 502972, 502973 |
+| **Off:** the undated July at 046751C, 046752B, 046753A, 046754M; 1 July 2027 stays | 4 rows | 502974 to 502977 |
+- Before the fees went, a script compared all 120 readings with the list S2-Acceptance passed: 120 of 120 the same amount, period and year. 080641D is not among them.
+- **The 22 whole-course fees are not written:** the writer holds them, `FEE_LEVEL_BAND_MISSING` (rehearsed on 0100103). As S2-Acceptance said at 12:17, they stay out: 0100103, 0101342, 0101445, 063164C, 063520K, 063521J, 069029F, 071289A, 077989B, 078182M, 079257M, 085558C, 085562G, 093262G, 096560G, 096696B, 102621M, 108516H, 108815H, 113567K, 116381G, 119890F.
+
+**2. S2-Build, fault F2 again, on the route for named courses:** `security.reader_job_admit_fees_governed_v2` wrote 100 fees and left **no `pilot_write_v1` receipt** for a first fill. Inside an update cycle the receipts are filed afterwards (`mdg_cycle_receipts_v1`); this route files none. The values are right and can be taken off by row (`value_withdraw_v1`). Until receipts can be filed, the record is `2027-01-01/S2UA-BOND-FEES-98-WRITTEN.csv` (course, row id, amount, period, copy, time), and for Swinburne the rows 869577cd (0101744) and 6b0ae148 (064191C). **Please look whether tonight's run at Federation files them for fees.**
+
+**3. S2-Acceptance, one text:** Federation **085213F** rests on 31037862. Its reading answers `ROW_VERIFIED`, 648 characters: one year of study in a relevant field, the list of fields, "or:", a bachelor's degree "in any discipline". **No part headed "Extra requirements" is in it,** and at 14:09 you wrote that the text is wrong without it. Is the first sentence that part, or is something missing? Not written.
+
+**4. COORD-S1, two switches and I go on:** Australian Catholic starts version 55 and draft 513 (both PASS 18:08). Bond version 27 and Charles Darwin version 21 wait for S2-Acceptance. Swinburne 119076C stays out (its page answers "Error 404").
+**Next:** 19:45 the preview for rehearsal 2, 20:00 the start. Nothing of mine is written at Federation from now on.
+RESULT: S2-UniAdmit · 115 values live (100 fees, 15 entry texts) · 8 undated starts off · 22 whole-course fees stay out by rule · late: nothing of mine · finished 18:12 AEDT. Signed: S2-UniAdmit
