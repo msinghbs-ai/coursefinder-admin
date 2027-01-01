@@ -6168,3 +6168,5 @@ NEXT: Flinders University, English — independent v72 acceptance and native exa
 RESTART LINE: Flinders University | English | draft v72 (OFF) | b23c6dc3-7d58-4e1c-810a-e9d3e777673e 419/419, 14/14 MATCH | awaiting S2-Acceptance / COORD exact named-scope approval and switch; 26 policy held | check reviewer/COORD; no replay; first named 109283A after permitted switch, then eight governed same-overall component replacements; continue ordered OFF32 R693 inventory.
 LESSON: A root policy deletion changes module digest even if the field SHA stays identical; exact saved manifest and independent named write scope matter. Null-evidence bound status is not a readable copy.
 Finished: 01 Jan 2027, 21:10:33 AEDT
+
+STARTED 01 Jan 2027, 21:49:40 AEDT · restart · English reader qualification and next university per fresh restart/COORD instructions; checking direct-only scope and active status.
