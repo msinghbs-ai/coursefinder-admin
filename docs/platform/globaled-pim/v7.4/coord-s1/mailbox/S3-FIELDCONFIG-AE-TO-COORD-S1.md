@@ -4965,3 +4965,5 @@ NEXT: Federation academic entry — R671 remains; confirm new reader after PA an
 RESTART LINE: Federation | academic_entry India/Nepal/global | active C6 128/153/154; draft 471 held | 507 scoped paired checks across 0956/1055/1253; eeb7fc05; no new reader job | R677 PA CONFIRMED, independent 471 whole-clause and 121314J offer/binding; AU outcome legacy snapshot R677 §4 | R671 same university, claim 4 HANDED-ON released; re-open claim; changed permitted proof only.
 LESSON: An AU-only historical admitted_provider outcome is not a current international course entry or India/Nepal result. Compare exact separate consumer scopes, strict canonical rows and stored proof; contact_provider/NO_ENTRY_CLAUSE is not “not published”.
 Finished: 01 Jan 2027, 12:55:20 AEDT
+
+STARTED 01 Jan 2027, 13:53:46 AEDT · restart · Academic entry only, refresh mandates and current evidence, resolve Federation held proof and reader readiness.
