@@ -8740,3 +8740,5 @@ HANDED-ON 02 Jan 2027, 02:28:00 AEDT · Edith Cowan University · next: confirm 
 RESTART LINE: Edith Cowan University | five named starts, two July rows and 108845B link | v11 qualified 1312; activation off at audit | cae563fb 9/9; 571fbf12 delegated link proof; 6cc82a8b source controls 2/2 | COORD-S1 switch and exact link retirement, StartWrite-DatedFirst, verified international Study Abroad and joint PhD identities | verify pointer and governed receipts, keep domestic scholarship date and unmatched application codes out
 
 STARTED 02 Jan 2027, 02:44:57 AEDT · restart · read current directions and verify named ECU link and intake delivery.
+
+CLAIM 02 Jan 2027, 02:46:27 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · application deadline source and course exceptions while named intake and link writes are with COORD-S1 · S3-FieldConfig
