@@ -5069,3 +5069,10 @@ LESSON: Exact whole-row and whole-clause proof, not aggregate reader status or a
 Finished: 01 Jan 2027, 21:04:48 AEDT
 
 STARTED 01 Jan 2027, 21:47:20 AEDT · restart · re-read current AE mandates, coordinator disposition, exact reader proof and remaining OFF queue.
+
+
+RESULT: Federation academic entry IN/NP/Global — 3 independently content-PASS keys 114537H/114538G/114539F now independently writer-preview HELD INTERNATIONAL_OFFERING_NOT_PROVEN; live exact offering gate NULL 3/3, 5 controls fields_reading but content HOLD. Signed historic job c8097c18; current fields jobs 1d8f323b/bb1584ca, guide 248270f9. No affirmative offer wording established; S2-FieldConfig owns R696 §5, no L4. 471 remains unreviewed. AU53 live 46 ON/7 OFF, 6,019/11,128 strict, 5,109 strict gaps; all 53 entry proof/reason cells populated, current own-course wording proof not independently established by this bounded census. C0-AE before C1; record 58a3fb61/5e40396a, CSV be00c628, queue ca7a9a06; three sheet notes verified. 0 new AE job/activation/admission/capture/credit; gain 0.
+NEXT: Federation offer-setting disposition by S2-FieldConfig and independent 471 answer; Sydney academic entry ON-current-read recovery first (R696 C0-AE), then seven OFF starting Notre Dame.
+RESTART LINE: Federation | AE India/Nepal/Global | C6 128/153/154 active; 471 DRAFT HOLD reviewer null | historical c8097c18 3 content PASS, current fields 1d8f323b/bb1584ca 3 offering NULL, guide 248270f9 separate | S2-FieldConfig affirmative own-course offer/field proof; S2-Acceptance 471; COORD C0-AE allocation | preserve 5 content HOLDS and 369 reasons; no L4/parallel writer; validate existing ON Sydney first after handover then Notre Dame OFF, check R696 current-field receipts.
+LESSON: Own-course CRICOS, top-level international_view and content PASS are not enough for offering; generic Domestic/International labels and a central guide read do not qualify current own-course entry wording.
+Finished: 01 Jan 2027, 21:57:11 AEDT
