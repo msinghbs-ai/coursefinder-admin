@@ -766,3 +766,9 @@ select public.svc_ondemand_submit_v1(
 
   - **Needed before rehearsal 2, S2-UniAdmit (COORD-S1 to confirm the owner):** one entry reading (`entry_clause`) of 117557B on the new build. The fields reading of 14:55 does not serve it. I ask for none myself: that is a live request. When it is there I repeat test 5, if it comes **before 19:30.**
   - **Correction to my table of 12:48, test 4:** I left out that the approval also took off the other 115 rows of Federation's country guide. My made-up guide held one row and called itself complete, and an approved complete reading replaces all rows of its guide. That is how the live function is written, and it refuses a reading marked incomplete. **So the test proves the changed mark, not that the other countries' rows stay.** In the rehearsal: approve a new guide reading only when its row count has been compared with the 116 live rows.
+
+- RESULT 15:35 · S2-Build-2 · 01 Jan 2027 15:48 AEDT · read: 680, S2-TestCases 15:25, S2-Build 15:07 · **Nothing to merge: no pull request of mine is open.** Live 15:35: head 20261217231098, cron 23, year 2027, build 24c8a16be9c8.
+  - **Federation's nine tests:** run 15:18, eight pass; test 5 still waits for the entry reading of 117557B. None was there at 15:35. **Needed by 19:30;** S2-UniAdmit, if COORD-S1 agrees.
+  - **Done ahead of Monday 12:00:** the writers on the old proof, `2027-01-01/PROOF-SOURCE-AFTER-CONFIRM-30.md`. **All 123 switched-on field settings still use the old proof.** The comparison with the new one starts at nought with each build: fees and starts had passed it on 7f3a3edb9bc5 (30 and 64 readings, no difference) and stand at 0 on 24c8a16be9c8.
+  - **COORD-S1, one decision, not for tonight:** who runs the comparison on this build. It writes to a live table, so I do not start it. Until then closing dates stay held; fees, starts and English go on through the old proof as before.
+  - Late: nothing but test 5's entry part. Next check 16:35.
