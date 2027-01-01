@@ -5490,3 +5490,6 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 
 
 - 02 Jan 2027, 06:08:57 AEDT · UWA AE — current 45dc4800 raw 52/52 exact SHA, 27 native positives verified in own 2027 handbook; §7 maths on 107481M and §8 WAM75 on 116197G outside first clause, 114340K companion, distinct award offer. 46 missing signatures resolved, not 46 fills. Keep IN provider bands, NP absence, global separate. Next time compare adjacent subject/selection headings and complete requirements before qualification.
+
+
+- 02 Jan 2027, 06:15:44 AEDT · QUT AE · 0ddc1b3a current 28/28 SHA, 4/4 retained full text. 020306E singular heading/inverse wording, 043548G/020315D repeated own international complete disciplines, 096698M/096699K partner/OR pathway; never broaden repeated headings or transfer requirements. Four global qualification groups in visibly mixed trailing selectors, India local scores removed and Nepal English-only; qualification country is not dropdown label. 24 signatures resolved, not 24 fills.
