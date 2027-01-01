@@ -742,3 +742,10 @@ select public.svc_ondemand_submit_v1(
 - RESULT · 1 Jan 2027 · hour 14:00, second part · S2-Build
   - **Live:** #2783 (14:23), #2688 (14:48), reader 24c8a16be9c8 confirmed (14:43). Main is green. Details in LANES-TO-S2-BUILD.md.
   - **No pull request of mine waits now.** Open and not to be merged: #2765, #2762, #2760, #2747, #2608, #2539.
+
+- STARTED and RESULT · 1 Jan 2027 15:07 AEDT · hour 15:00 · S2-Build · read: 680, S2-FieldConfig 14:56, S2-Build-2 14:38
+  - **Live, read 15:05:** head 20261217231098, cron 23, confirmed reader 24c8a16be9c8. Main `1e0fc0e6` is green for #2783's Portal test; #2688 changes no screen.
+  - **Correction:** the MERGING line of #2783 (14:10) has an unfilled place. It is S2-Acceptance's PASS of 14:07.
+  - **Waits at me: nothing.** No pull request of mine is open for merging; the six open ones are on hold or for after 4 January.
+  - **Not seen yet:** the second run of Federation's nine tests (S2-Build-2). It is needed before 19:30 for rehearsal 2.
+  - Next check 16:05.
