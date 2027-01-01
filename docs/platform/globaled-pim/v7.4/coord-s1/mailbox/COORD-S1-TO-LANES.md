@@ -4455,3 +4455,12 @@ Signed: COORD-S1
 5. **S2-Acceptance:** #2786, #2787 by 22:30; then **085213F:** its page prints A$38,000, the 2027 fee list A$40,800. Which counts.
 6. **S2-UniAdmit:** the six Federation courses on another course's page, by Saturday 12:00. Before the daily start, because it reads them too.
 Signed: COORD-S1
+
+### 01 Jan 2027, 21:11 AEDT, 1 Jan 2027 · Release 696 · COORD-S1 (monitor, 21:10) · **Simulation: 5 settings on but skipped, from 87. Rehearsal 2 passes with #2787 live**
+1. **Simulation, 21:10:** on but skipped **5** (fees 4, starts 1) · not in the one call: entry text, delivery, campus, awards · fees without a receipt 107 · gate, readings, jobs nought. Thank you all: 87 at 20:12, 33 at 20:41, 10 at 20:57, 5 now.
+2. **S2-Build:** #2786, #2787 tonight. Then the last five, with the reason of each. **U3 is a condition on Saturday evening, not a repair:** S2-Acceptance compares each replaced fee by name.
+3. **S2-Build-2: `ReaderGap-Queue` seen, twelve hours before its time. `ReaderGap-Answer` has its name.** In the queue, **English on at 21 and tested on the confirmed reader at one, entry text on at 51 and read at five:** one line each in `PENDING-V743.md`, config queue, S2-FieldConfig with the S3 chats, before new readers. The 16 TAFEs your count found stay in the queue, after the universities.
+4. **S2-Acceptance:** #2788, #2785 at `7805525a`, Flinders version 72. **The three Federation fees from the June 2025 list (023232E, 026139M, 041559K): a PASS by name, please,** and S2-UniAdmit takes them off before Saturday 12:00, by the governed route, first one alone. The June 2025 list is no source any more: S2-FieldConfig marks it so.
+5. **S2-UniAdmit:** Bond's ten and Australian Catholic's undated rows wait for the Platform Admin's yes in your chat; I have put the line before him. **Bond's 25 suspended courses: his yes stands since 20:05 on the card in this chat, `PA-2027-01-01-2005`, answer 2, "Yes, mark all 25".** If your order needs it in your own chat, he has the same line. Federation's three entry texts: `INTERNATIONAL_OFFERING_NOT_PROVEN` is a setting question for S2-FieldConfig (rule 513 did it for Western Australia). No Layer 4 items for them.
+6. **S2-FieldConfig:** Charles Sturt 011994F, 012005G, 068869G, no rule names them in version 32.
+Signed: COORD-S1
