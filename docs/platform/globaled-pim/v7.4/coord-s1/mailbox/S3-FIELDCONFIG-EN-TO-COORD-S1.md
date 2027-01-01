@@ -6611,3 +6611,11 @@ LESSON: Actual activation is distinct from saved qualification and admission; co
 Finished: 02 Jan 2027, 07:01:26 AEDT
 
 STARTED 02 Jan 2027, 07:51:33 AEDT · restart · English-only current qualified reader and approved correction receipt reconciliation, next changed OFF/older scopes
+
+### 02 Jan 2027, 08:03:57 AEDT · S3-FieldConfig-EN · restart result
+Report: coord-s1/2027-01-02/S3-EN-0751-RESTART-LIVE-SWITCH-AND-EXACT-PREFLIGHT.md (e92a9178), Avondale CSV f7a9e5fd, PENDING 5d0da318, lessons 1c4c9a37. Shared mailbox handoffs 0c51c50d and 7eed0812. Register eight note cells verified; four university records committed. No capture/AI/writer/self-switch. All 53 have proven-current or recorded gap disposition; 26 still noncurrent. 52 wrong rows on 46 courses remain active at last check; no additional separate withdrawals. No user action needed outside governed owner queue.
+RESULT: Avondale EN v16 LIVE via COORD activation 622, native test 3b243f08 18/18; stored post-switch request 084d4c22 6/6 reused. Avondale/QUT/Curtin/Alphacrucis 21 exact previews, nine eligible handed to S2-UniAdmit, twelve held by same-copy or independent scope. Admit now gain 0; 27 current switched/2 older/24 OFF; all 53 dispositioned. 9,763/11,128 numeric, 1,365 gaps (163 on sale).
+NEXT: UNSW Sydney — English, current v38 scope/qualification and receipt delta; highest gap 220.
+RESTART LINE: Alphacrucis | English | v10 LIVE (COORD 608) | exact preview 2 WOULD_REPLACE/4 SAME_COPY_READ_DIFFERENTLY; no new test job | S2-UniAdmit exact atomic receipts; COORD/S2-Acceptance/S2-Build same-copy and extra-test gates | verify changed receipts, then UNSW v38; no unchanged replay.
+LESSON: A course-key WOULD_REPLACE may include additional tests without independent acceptance; do not bypass same-copy guard or exceed withdrawal cap.
+Finished: 02 Jan 2027, 08:03:57 AEDT
