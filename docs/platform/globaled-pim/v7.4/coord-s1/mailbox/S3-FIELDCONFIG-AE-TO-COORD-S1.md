@@ -5057,3 +5057,6 @@ NEXT: Federation academic entry after S2-Build RESULT — reconcile named outcom
 RESTART LINE: Federation | academic entry IN/NP/Global | C6 128/153/154 active, 471 DRAFT HOLD | 117557B d86a140f retained; 085213F HOLD; R689/R690 manifest 2acb23f2; no new AE test job | waiting on S2-Build/S2-UniAdmit rehearsal RESULT, named entry_wording 140 outcomes, 28 named independent readings; R690 setting test after rehearsal by 22:00; PA daily 365 + actual aer due/queued=0 | compare 116 guide rows, 169 canonical course keys, 147 scoped API pairs plus new written keys, protect all 369 reasons, no parallel request.
 LESSON: A complete preview field list is not a complete academic-entry outcome; reconcile exact key partitions against the independent hold and unsigned-reading lists before invoking a write-capable field, then verify actual receipts.
 Finished: 01 Jan 2027, 20:00:38 AEDT
+
+
+STARTED 01 Jan 2027, 20:54:37 AEDT · restart · read current mandates and rehearsal owner results; academic-entry exact outcomes, guide preservation and independent gap disposition.
