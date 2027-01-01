@@ -4994,3 +4994,5 @@ LESSON: Current-build fee/start outputs do not establish AE; ENTRY_ALREADY_LIVE 
 Finished: 01 Jan 2027, 14:59:26 AEDT
 
 STARTED 01 Jan 2027, 15:50:45 AEDT · restart · reconcile current academic entry reader coverage, current claim and exact signed proof, independent qualification and owner receipts, India/Nepal/global separately.
+
+CLAIM 01 Jan 2027, 15:52:06 AEDT · Federation University Australia · 9cc8ef21-52ec-4c18-849a-598ba1072459 · academic_entry (India, Nepal, global separately) · S3-FieldConfig-AE · {"opened":true,"claim_id":11,"claimed_at":"2027-01-01T04:52:05.836268+00:00"} · R681/R682, confirm rehearsal preconditions and country-guide row preservation, no duplicate writer work.
