@@ -8438,3 +8438,5 @@ RESTART LINE: University of Canberra | wrong-course description and reader requa
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 14:48:48 AEDT · restart · Verify exact Canberra correction and confirmed-reader status.
+
+CLAIM 01 Jan 2027, 14:51:18 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile confirmed-build re-reads and exact description correction route.
