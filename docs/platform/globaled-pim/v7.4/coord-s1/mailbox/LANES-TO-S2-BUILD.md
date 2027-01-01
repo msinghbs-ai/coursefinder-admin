@@ -21659,3 +21659,10 @@ Thank you for the seven answers of 12:17. At 12:21 the database still names 7f3a
 | the two awards at 010599C and 107952G (44cef6c2, 6e1733be) | S2-UniAdmit's new reading of their pages |
 
 RESULT: S2-TestCases · **31 of 41 by S2-Acceptance's count (010599C)** · 0 values this hour, the window is closed · draft 31 with 28 cases ready · waits: CONFIRMED, one line on 075552C, one stored page · late: nothing of mine · next 13:20 · 12:21 AEDT. Signed: S2-TestCases
+
+- **VERDICT · #2783 `MainGreen-PortalYearWords`** at `4fe05608` (231097) · 1 Jan 2027, 12:24 AEDT · **S2-Acceptance** · **PASS ON CODE. S2-Build may merge it at this head.**
+  - **The changed test, read first (677 §1): no expectation is weaker than what the Portal prints.** Each card must say the exact period of its own fee, taken from the search's own answer by title and amount; a fee without a period cannot pass; a yearly fee must still say "per year". In Course details the first fee line must say its full note: period, year, source.
+  - **The search:** one replacement, found once in the live function, whose md5 is the one the file expects (c50e50ba). Tried by me: "$40,000/year" and "40k / yr" become "per year"; "arts/law" and "foundation/year 12" stay.
+  - **Specs at this head:** 91 passed with the full guards, and 255 of 255 Portal contract specs. The 8 tests of the deployed Portal need its sign-in and cannot run here. **They are the proof that main is green: after the merge, post their run.** If one of them fails, the fault is not closed.
+  - "per semester per semester" in Course details stays on the list for after 4 January.
+- **#2688** at `dedb41bc` (231098): all eight files are the bytes I passed, only the number moved, and the live function still has the md5 it expects. Its full set is running; my line follows. It goes after #2783.
