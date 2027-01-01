@@ -8584,3 +8584,5 @@ HANDED-ON 01 Jan 2027, 20:30:35 AEDT · University of Canberra · next: after S2
 AU53: 40 reader exceptions, 53 coverage rows. Canberra fee v13 older build, starts v19 current, v20 held. Zero fills, replacements, withdrawals or capture credits. University record fde2006d, C1 queue 17ab2d15, lesson bcec170d, two register notes verified.
 
 RESTART LINE: University of Canberra | fee correction and exact wrong-description correction | v20 held; replacement prepared from active starts v19 with English v15 and fees v13 retained outside patterns.fee | inline 4aac7c93; 14-copy native manifest ready; correction 8d193646 | S2-Build rehearsal RESULT and independent fee and correction decisions | save the v19-based payload after RESULT, run the exact saved-version test, then verify authorised receipts in both v3 feeds
+
+STARTED 01 Jan 2027, 20:51:47 AEDT · restart · Check the rehearsal release and last claimed university's qualification and correction receipts.
