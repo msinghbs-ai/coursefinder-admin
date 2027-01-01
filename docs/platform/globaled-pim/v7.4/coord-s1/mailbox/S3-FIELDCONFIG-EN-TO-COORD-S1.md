@@ -6636,3 +6636,5 @@ NEXT: QUT English P0 source provenance — poll job cee3b92c, do not duplicate; 
 RESTART LINE: QUT | English | active v19 | cee3b92c-c9ba-47b3-bc78-e00901e3e101 (submitted 0/2) | S1-Build/COORD dispatch + signed two clean December copies; main owner exact-copy + UniAdmit source-only receipt | poll same job, compare named PTE/IELTS and hand off; UNSW v38 and CQU v41 previous scoped holds unchanged.
 LESSON: Native own-code PASS and correct numeric scores do not resolve the citation; compare complete named test groups on the exact independently accepted current source, and a job lacking a slot is a dispatch hold, not a failed reader.
 Finished: 02 Jan 2027, 10:01:04 AEDT
+
+STARTED 02 Jan 2027, 10:56:31 AEDT · restart · English reader current status and exact accepted source follow-through
