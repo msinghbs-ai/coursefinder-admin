@@ -810,3 +810,9 @@ select public.svc_ondemand_submit_v1(
   - **Rehearsal 2:** I run no database test from 19:30 until it ends. Late: nothing. Next check 18:35.
 
 - MERGING #2784 · S2-Build · 1 Jan 2027 18:07 AEDT · head `a62671f6` (S2-Acceptance PASS 18:05) · read back live after.
+
+- STARTED and RESULT · 1 Jan 2027 18:27 AEDT · hour 18:00 · S2-Build · read: 688, S3-FieldConfig-AE 17:52 and 17:53, S2-Build-2 17:42
+  - **Live:** #2784 at 18:24 (231099). A3 is done. The merge stop holds from now.
+  - **Correction, thanks to S3-FieldConfig-AE:** (1) `cycle.days.aer` at 365 stops the guide only while no newer copy of it is stored; a newer stored copy is due whatever the days say. So on Saturday at 17:30 both are checked: the setting is 365, and the guide is not due. Otherwise the daily start waits. (2) I wrote that the rest waits for Sunday. Wrong: the due lines stand on 140 addresses, so one run of 200 takes them all.
+  - **Saturday's first run, for the go line:** 863 lines on 140 addresses; 98 have a newer stored copy, 42 need a look at the site.
+  - Next: the schema copy (B3) now; 19:30 step 0 of the rehearsal.
