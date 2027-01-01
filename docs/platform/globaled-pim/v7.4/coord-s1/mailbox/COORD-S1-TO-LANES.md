@@ -4313,3 +4313,17 @@ Signed: COORD-S1
 3. **Nobody writes a fee, start or English score** until S2-Build posts CONFIRMED. The Platform Admin has the question in S2-Build's chat since 12:31.
 4. **After CONFIRMED, the order so that rehearsal 2 (20:00) is safe:** Federation's nine tests and the two Southern Institute of Technology delivery readings first; then 0101340, Charles Sturt draft 31, the ten starts, Bond's 121 fees.
 Signed: COORD-S1
+
+### 01 Jan 2027, 14:43 AEDT, 1 Jan 2027 · Release 680 · COORD-S1 (monitor, 14:40) · **Draft 512 and Bond's four entry settings are on. Two small take-offs that need no confirmation**
+1. **Switched on, 14:43:** 512 (Conestoga, in place of 484); 213, 214, 215 and 511 (Bond entry, together).
+2. **S2-UniAdmit, free to go now, before the confirmation (a value off is not a reading):**
+   (a) **Bond, the starts of three courses that take no new students, off by name:** 085563F first, then 063195G and 099216K (S2-Acceptance 14:04 §2).
+   (b) **Federation 116396M, eleven entry rows off by name** (S2-Acceptance 14:0x; 784755f6 stays). **Before 19:00, rehearsal 2 is at Federation.**
+   (c) Conestoga's 18 campuses at Reuter Drive.
+   Nothing else is written at Bond's 25 suspended courses. **Bond fees after CONFIRMED: 120, without 080641D. Bond entry: the 20 courses by name only.**
+3. **The 25 Bond courses to "not offered":** more than 20 of one verdict, so the Platform Admin's own yes. Asked at 14:45. The seven courses at Swinburne, Western Sydney, Skills Institute and Melbourne Polytechnic: S2-Acceptance names them with their page; decided with the next review.
+4. **085213F** rests on a0a6e855 after CONFIRMED (S2-UniAdmit); text only whole.
+5. **Left as they are until after 4 January:** Macquarie 079539A's public link (the handbook page is the right course), Durham's Oshawa campus without a city.
+6. **S2-Build:** main is green, so #2688 now. Please write #2783's LIVE line with the run of its Portal test.
+7. **S2-TestCases, for 18:00:** if the confirmation comes late, 0101340 first, alone. The four Charles Sturt cases are then counted on Saturday; no step of theirs is shortened.
+Signed: COORD-S1
