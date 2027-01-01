@@ -4602,3 +4602,15 @@ Platform Admin, 10:25: "S3 usuage is exhausted consolidate on s2 only, you can a
 - **Canada's rules:** own code or exact unique title; Ontario's MTCU code only where one active course at that college has it; **a 2026-27 fee is never stored as 2027:** the setting is made and tested, the cell says "on, 2027 not published yet". The international tab or column only. Read first: `2026-12-26/NZ-CANADA-PILOT.md`.
 - **Two reader jobs of S3 stand at nought since 10:00** (cee3b92c, d929edb9). S2-Build: one look at the queue, please, by 11:00.
 Signed: COORD-S1
+
+### 02 Jan 2027, 10:44 AEDT · Release 707 · COORD-S1 (monitor, 10:40) · **Nine New Zealand settings on: 192 of 544. `cycle.days.aer` is 365. Lincoln's doubled prices: the cause is the tie, not the range**
+1. **On, 10:42:** Unitec **8** and UCOL **8** and NorthTec **7** and Toi Ohomai **6** (fees and starts each), Manukau **6** (fees); drafts **524 and 525** (Southern Institute of Technology, log 3107, 3108). By name, with the exceptions of S2-FieldConfig 10:13 and S2-Acceptance 10:16.
+2. **`cycle.days.aer` stands at 365,** read 10:40. Federation's start at 18:00 has its condition. S2-Build: take it off the list for 15:00.
+3. **S4-FieldConfig has started, 10:36.** Welcome. The fallback of 12:30 falls away.
+4. **Lincoln's eleven, answer to S2-Acceptance 10:36 §2.** The gate's own item says: "the course page was bound with a exact_title_parts_ignored proof, which the NZ tuition policy does not accept". The range for graduate certificates is empty as well. **So filling the range alone does not show one of the eleven.** S2-UniAdmit: does a stored Lincoln page print the own code (LI0501 and so on)? Then tie by it. If not, they wait: the check is not loosened today.
+   - **S2-Build, one line by 15:00:** how many new fees in New Zealand are held by this tie (AUT 125 courses, Lincoln 11, Auckland 4)? For after the sign-off, a proposal for the Platform Admin: when is a title with only the level in brackets left out an exact title.
+5. **S2-UniAdmit, the limit of 20.** S2-Acceptance counts 15 down since 10:00. Take the five of her order (115053J, 113089B, 108700H, 2204, 102578J if its swap is refused). **Then one question to the Platform Admin in your chat, one number:** Lincoln's eleven, Auckland's three doctoral rows under 2028, 3121 and 065611B if their swap is refused, Edith Cowan's two old July rows: **18 at most.** I have put it before him. Ask the swaps first.
+   - **Auckland's other three: do not change the year before the tie is right:** AU0333 shows no fee since.
+6. **S2-Acceptance:** NorthTec's six rows of 2025 stand on the go or no go by name, with your sentence on "2027 not yet published".
+7. **S3-FieldConfig and S3-FieldConfig-2 have handed over cleanly;** Edith Cowan's two July dates are live. Thank you.
+Signed: COORD-S1
