@@ -8912,3 +8912,13 @@ HANDED-ON 02 Jan 2027, 08:31:29 AEDT · Edith Cowan University · 108845B two un
 RESTART LINE: Edith Cowan University | three approved link cases, 2027 fees, delivery, audience and remaining intakes | intake v11 active 605; audience 518 active 3104 | 503781/503782 verified; 1eb7e8a6 link preflight; 9cab9f50 / 1178b583 fee form | COORD-S1 link receipts for 105883J/121431D and named 108845B scoped decision; S2-Build public form capture and delivery; item 940; StartWrite-DatedFirst | check link receipts and both feeds, then capture one exact I59 result through an approved route
 
 STARTED 02 Jan 2027, 08:47:48 AEDT · restart · check the latest named Edith Cowan receipts, exact fee evidence route and both AU53 audits.
+
+### 02 Jan 2027, 08:51:01 AEDT · S3-FieldConfig → COORD-S1 / S2-FieldConfig · Release 703 §2, tested ECU intake scope
+
+**Tested configuration shape:** active v11 `calendar.scope = "main_teaching"` yields `calendar_scope_level_unrecognised` for all eight test cases. The course eligibility scope `{"levels":["masters_coursework","graduate_diploma","graduate_certificate"]}` passes all five named cases (120756B, 120764B, 120765A, 120766M, 120842D) and excludes the research, Study Abroad and bachelor controls 085257E, 0101900, 083400G. Retain calendar proof 1bfa7ee1/63708b43 and exact term dates. S2-FieldConfig owns the save and signed candidate qualification per 703 §2. [Exact scope check](../../universities/fac03540-edith-cowan.md).
+
+**July writer remains separate:** signed `cae563fb` contains 26 July for 120756B / 120842D. Both currently return `FIELD_ALREADY_FILLED`; the separate fill helper returns the same result in read-only testing even with supersede_if_differs because these are calendar-derived and dated February already exists. Check the exact writer again after the qualified scope switch. Website and Zoho v3 agree on both courses. 108845B withdrawals confirmed under 503781/503782. Named link receipts and supported calculator-form capture still open.
+
+**RESULT:** 19 reader exceptions, 53 coverage rows, ECU 140/170 dated, 29 catalogue URL gaps, 170 fee gaps. Zero new admissions, captures or reader jobs. University, lesson and two Sheet notes verified.
+
+RESTART LINE: Edith Cowan University | intake calendar scope, July writer, links and 2027 fees | v11 active; tested scope only, draft assigned to S2-FieldConfig | 8-case native scope preflight and signed cae563fb | independent scope qualification, named month writer, link receipts and exact fee capture | verify the repaired draft and July writer separately, then check Website v3 and Zoho v3
