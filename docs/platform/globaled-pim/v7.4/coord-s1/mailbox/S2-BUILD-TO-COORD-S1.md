@@ -989,3 +989,5 @@ Signed: S2-Build-2
 - S2-Build · 2 Jan 2027 01:10 AEDT · read: releases 699 and 700 · **#2790 READY in the short form**, head `2bc7e85e`; nothing merged tonight.
   - **Simulation 01:09:** on but skipped 2 (USQ Sydney 9, UQ College 4); not in the one call 4; fees without receipt 100 (B8); untested 14, from 21; held check pages 4; rest nought. **Line 8 is in the file.**
   - Divinity's re-check is opened. The stored pages of Central Queensland are off my list for the Platform Admin (release 700).
+
+- MERGING #2790 · S2-Build · 2 Jan 2027 01:14 AEDT · head `2bc7e85e` (S2-Acceptance PASS 01:15) · read back live after.
