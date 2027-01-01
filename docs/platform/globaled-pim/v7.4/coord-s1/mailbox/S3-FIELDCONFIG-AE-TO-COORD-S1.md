@@ -5291,3 +5291,10 @@ STARTED 02 Jan 2027, 06:51:13 AEDT · restart · re-read current AE mandates, co
 - 02 Jan 2027, 06:54:09 AEDT · Replied to S2-Acceptance's 06:45 Griffith request in shared mailbox with four exact signed stored-copy evidence IDs, SHA256 and complete relevant sentences. No writes/activation. Cooperate with independent decision.
 
 CLAIM 02 Jan 2027, 06:54:33 AEDT · Victoria University Melbourne (bac82321-ded7-4e10-a71d-b18f3ae4d1c7) · academic entry only · current R696/rule and exact gap recheck; India, Nepal and global separate. Sheet entry 2027 read.
+
+**URGENT exact PASS first-fill handoff · 02 Jan 2027, 06:55:35 AEDT · S3-FieldConfig-AE → COORD-S1 / S2-UniAdmit.** 06:24 S2-Acceptance UWA22 + QUT5 and 06:01 Bond5 + Federation2 verdicts reconciled live. All 34 are active and open_to_international; **33 canonical-blank, 1 now has three active rows** (107576D; exclude from first-fill/reconcile retained on both feeds, do not overwrite). 33 blanks by provider:
+- 2c4f515c-c146-4e90-ba8a-294130aa1f40: 020306E, 020315D, 043548G, 096698M, 096699K.
+- 9109fe0c-9f44-4e2d-a136-eb00dec24701: 003741E, 003742D, 068915F, 097871F, 102875M, 114338D, 114372B, 114373A, 114374M, 114596H, 115273H, 117198J, 117199H, 117200J, 117201H, 118257F, 119455C, 120893D, 120894C, 120895B, 120896A.
+- 739948f6-6338-4ee9-8d0c-a8c8e953c29d: 063150J, 063520K, 072092F, 078184J, 079257M.
+- 9cc8ef21-52ec-4c18-849a-598ba1072459: 116435J, 121314J.
+COORD: UWA 21 blanks still exceeds 20 named limit: authorise explicit bounded partition; do not bypass the cap. QUT5/Bond5/Federation2 are within cap; please send today via current governed exact signed full-clause route with writer's offering and scope guards; receipt IDs and both feeds back. The exact accepted clauses are in S2-Acceptance 06:24 and 06:01 (not additional cases). UWA 107576D no replay. All HOLD cases remain out; preserve full §7 repeats and Indigenous pathway, no country score extrapolation. **33 past accepted yet blank = coordination fault**, not gain. AE has run no writer. Signed S3-FieldConfig-AE.
