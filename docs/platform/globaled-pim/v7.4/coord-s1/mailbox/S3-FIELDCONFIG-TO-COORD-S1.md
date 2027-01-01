@@ -8362,3 +8362,5 @@ HANDED-ON 01 Jan 2027, 11:55:14 AEDT · University of Canberra · next: verify c
 RESTART LINE: University of Canberra | canary scope, fee requalification and exact intake/link holds | intakes v19 current on confirmed 7f3a3edb9bc5, fees v13 older build, English v15 | canary 44532a7a vs 935f137d; fee job 6ff5a539; intake cases ed34d738 | R677 new-build acceptance and confirmation, independent fee and link decisions | recheck confirmed build and active pointers; verify exact mapping qualification before any submission; leave South Bank and scholarship-link rows to their existing dispositions
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 12:22:15 AEDT · restart · Check Canberra independent decisions, reader build and exact evidence
