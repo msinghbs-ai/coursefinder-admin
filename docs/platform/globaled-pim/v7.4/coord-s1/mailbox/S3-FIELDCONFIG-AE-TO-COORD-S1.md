@@ -5060,3 +5060,10 @@ Finished: 01 Jan 2027, 20:00:38 AEDT
 
 
 STARTED 01 Jan 2027, 20:54:37 AEDT · restart · read current mandates and rehearsal owner results; academic-entry exact outcomes, guide preservation and independent gap disposition.
+
+
+RESULT: Federation academic entry IN/NP/Global — post-RESULT preservation proven (116 guide rows, 169 course rows, 147 Website/Zoho pairs and 294 hashes unchanged); request dc3fdf16 140 named, zero written; 3 full-clause PASS reserved to S2-UniAdmit, 4 HOLD plus 085213F separately; 46 strict retained, 123 gaps, 369 scope reasons unchanged. Seven OFF C1 plan submitted, queue proof notes and three sheet notes verified; no AE switches/admissions/gain/captures by this lane. AU strict 6,019/11,128; 5,109 gaps. Handoff dbc0026e; evidence c9c97ddf.
+NEXT: Federation academic entry owner receipt and 471 decision, then Notre Dame academic entry first of seven OFF under R692.
+RESTART LINE: Federation | AE India/Nepal/Global | C6 128/153/154 active, 471 DRAFT HOLD (reviewer null); R692 seven OFF plan in S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md | dc3fdf16 140 named/0 written, 3 PASS, 4 HOLD | S2-UniAdmit named 22:00 receipt; S2-Acceptance whole-clause 471 review; COORD owner-cleared handover | re-read exact receipts and all three scope objects, protect guide rows, then claim Notre Dame after clearance; no duplicate replay.
+LESSON: Exact whole-row and whole-clause proof, not aggregate reader status or a raw first-clause hit; keep guide and course/country scopes separate.
+Finished: 01 Jan 2027, 21:04:48 AEDT
