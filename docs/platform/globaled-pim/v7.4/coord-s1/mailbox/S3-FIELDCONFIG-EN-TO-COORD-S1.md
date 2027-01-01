@@ -6142,3 +6142,5 @@ Native close receipt: claim #17 HANDED-ON released 01 Jan 2027, 19:07:48 AEDT (n
 
 
 STARTED 01 Jan 2027, 19:53:44 AEDT · restart · English-only lane, fresh mandates and live rehearsal/independent-review checkpoint; resume next eligible university work.
+
+CLAIM 01 Jan 2027, 19:59:05 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · R690 §5 offline configuration package and tracking only; no native claim/mutation/job during R689 rehearsal.
