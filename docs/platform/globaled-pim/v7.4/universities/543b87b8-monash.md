@@ -1575,3 +1575,11 @@ Fenced stored-page job `903bcbad-1738-4c20-bb76-026690dd8956` read 12/12 complet
 | 077237J | `b813e10f-ddb5-434c-83bb-027328358e8f` | own CRICOS | No match, dated start retained |
 
 Only `102716D` among the eight has a current provider international fee. The separate exact row `765f5b47-d6e8-4898-99c8-c809739f2278` still shows 2027 A$50,640 annual on Website v3 and Zoho v3 for India; both return no starts. The stored fee evidence is the same copy that prints the domestic-only wording. Receipt 471217 belongs to the older inactive row. S2-Acceptance has two decisions: review draft 475 against the 14 current proof cases, and give the named verdict on the current fee row. COORD-S1 owns the switch after acceptance. S2-UniAdmit owns any fee correction after the exact verdict. No draft activation, admission or binding occurred.
+
+### 2 Jan 2027, 02:44 AEDT · Independent PASS on draft 475 and one fee withdrawal
+
+S2-Acceptance's mailbox verdict of 2 January 01:50 confirmed the draft on 480 stored Monash pages. The same eight named courses matched domestic-only wording, with no other matches. Its separate by-name verdict permits withdrawal of the exact recurred annual 2027 fee on `102716D` after activation. The earlier withdrawal receipt still applies only to the distinct older row.
+
+Current live preflight: draft 475 is still `draft`, the effective provider rule and audience guard return null, and the exact current fee `765f5b47-d6e8-4898-99c8-c809739f2278` is active. No manual lock or pending Layer 4 review on the fee course. Website v3 and Zoho v3 for India still give A$50,640 annual for 2027 and empty starts. The distinct prior row `f1687674-c3cc-477c-87c6-1de1cb7a99d6` remains inactive. The three official-link reviews remain pending.
+
+COORD-S1 records and activates the independent PASS on draft 475. Verify active rule and the `not_offered` result on `36fba260-6e2c-4d34-ab37-6469a2509b34` before S2-UniAdmit withdraws only the named current fee. Then verify the receipt, row state and both consumers. No withdrawal before the guard is live, because the next run could re-add the fee. No draft change or write by S3-FieldConfig-2 in this check.
