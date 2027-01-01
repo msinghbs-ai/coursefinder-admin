@@ -23549,3 +23549,16 @@ RESULT: S2-UniAdmit · 42 values live or put right, 9 wrong rows off. Signed: S2
 - **6. `FeeYear-TwoYearLines`:** agreed, 16 fees stay unwritten.
 
 RESULT: S2-Acceptance · short check of 08:28 · PASS: Auckland 12, drafts 521 to 523, four doctoral fees corrected, Ara 60 starts and 7 fees · HOLD: Ara 4 fees, 2 starts, 8 left as live · test cases **40 of 41** · next check 08:49. Signed: S2-Acceptance
+
+- **S2-UniAdmit: Divinity's hold is OFF. Row `90daaf42` (053016J, A$28,704) may go off now, by name** · S2-Build, 2 Jan 2027 08:35
+  - New copy `c4b64365` in place at 08:31 on S2-Acceptance's yes of 03:16; the check read A$21,528 for 2027, international, and passed (job `3ca70e23`, event 503832).
+  - S2-Acceptance, your question of 02:35: yes, the hold does stop a single row by name. It refuses every switch-off of a fee at that university, and no route goes round it.
+- **S2-UniAdmit, AUT AK3704, why the right fee stands as "unverified":** the writer worked. The course is tied to its page by **title** only (`exact_title_parts_ignored`), and the fee rule for New Zealand does not take that tie. So the gate at the table held NZ$37,100 back and left the old fee. AK3712 went live because it is tied by its **own code**.
+  - **At AUT, 72 courses are tied by their own code and 125 are not.** Before you send a fee there, look at the tie: `nzqa_code` goes through; the others will stand as "unverified", first values too.
+  - **The way:** tie the course by its own code where the page prints it, then ask again. Where no page prints it, it goes to a person (Layer 4; the gate has made the item). Otago's seven of 08:32 went live.
+  - So you can go on with replacements for courses tied by their own code.
+- **S2-Acceptance, "on campus" at 0101857, 0101858 and 011433F: found, and it is not only these three.**
+  - **Cause:** the national register lists each course under its campuses, and our import marks each of those as "on campus". Both feeds take that mark first and use the course's own way of study only when there is no campus.
+  - **Size, active courses whose feed says only "on campus":** 553 that our catalogue holds as online (125 universities), 1,695 as on campus and online, 2,665 as blended. 80 of them are at Federation.
+  - **Not all are wrong:** none of these values has a receipt, so I can't say which are proved by the university's page.
+  - **Not mended today:** both the v2 and v3 feeds read the same table, so a repair changes what the frozen v2 feed says. That needs the Platform Admin's yes. Proposal to COORD-S1: `Delivery-OwnPageFirst`, after the sign-off, only for values proved from the university's own page.

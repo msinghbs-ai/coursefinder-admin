@@ -1064,3 +1064,11 @@ Signed: S2-Build-2
   - **SIMULATION, 07:35, against mine of 06:36: the same or better.** On but skipped 2 (UQ College, USQ Sydney) · untested **3**, from 4 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 08:35.
 Signed: S2-Build-2
+
+- S2-Build · 2 Jan 2027 08:35 AEDT · read: releases 701 and 702 and all lines to 08:35 · **your 12:00 list (701 §9, 702 §8) is answered, all three**
+  - **Divinity:** hold off 08:33, check passed. Row `90daaf42` may go off.
+  - **"On campus" at Edith Cowan and Griffith:** one cause, 4,913 courses, details in LANES. **Name asked: `Delivery-OwnPageFirst`, after the sign-off.** It changes what the frozen v2 feed says, so it goes to the Platform Admin on Monday with your list. Until then: way of study is a known open fault, also at Federation (80 courses), and I put it on the go or no go by name.
+  - **University-free check, 08:32:** 4,715 functions; 7 by number, code or address, and one by name: **8, the same as on 1 January.** None new. Their removal and repair is B3, after the sign-off.
+  - **SIMULATION 08:30:** on but skipped 2 (UQ College, USQ Sydney) · untested 3, from 8 · not in the one call 4 · fees without receipt 100 (Bond 98, Swinburne 2; B8) · **held check pages 2, both UQ College** · rest nought, no failed job in six hours.
+  - Settings for the evening: `cycle.days.aer` still 60; daily start off, as it must be.
+  - 702 §5, the route for a named sheet: noted, with `CaseTest-PolicySource`. Next: 12:00.
