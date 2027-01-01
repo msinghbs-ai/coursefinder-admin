@@ -8337,3 +8337,13 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 11:22:56 AEDT · restart · Verify the current Canberra qualification, intake pointer and independent decisions
 
 CLAIM 01 Jan 2027, 11:23:52 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · v19 intake holds, official links and fee reader coverage · S3-FieldConfig
+
+01 Jan 2027, 11:27:01 AEDT · **RESULT Canberra, fees.** 108 missing 2027 fees: 41 with no bound page, 67 with a current signed no-match. Native fee proof across six signed jobs yielded 225 rows, all for 74 already-filled courses. 102575A's exact international source shows two cost bands with no assignment to the offering. Job 6ff5a539 remains ready for independent fee review on confirmed 7f3a3edb9bc5; a new intended image requires read-back. No admission.
+
+Both audits ran (30 exceptions, 53 providers). Intake v19 current; 13 South Bank cases still held at FIELD_ALREADY_FILLED. Named link decisions pending. Pilot open PRs 11. Two register notes verified. University record 25b5d35b, lesson abf6c40a.
+
+HANDED-ON 01 Jan 2027, 11:27:01 AEDT · University of Canberra · next: independent fee review and exact source/binding work; retain South Bank and link holds until the named decisions.
+
+RESTART LINE: University of Canberra | fee reader review and exact intake/link holds | intakes v19 current; fees v13 older build; English v15 | fee job 6ff5a539; fee-scope copy f7a0d351; intake job ed34d738 | independent fee requalification, campus-aware intake disposition and exact link decisions | check intended build, fee approval and approved source bindings; verify any exact link or intake receipt and both v3 feeds
+
+Signed: S3-FieldConfig
