@@ -6602,3 +6602,10 @@ LESSON: A policy selector matching a named HOLD is not enforceable course scope;
 Finished: 02 Jan 2027, 06:02:51 AEDT
 
 STARTED 02 Jan 2027, 06:52:44 AEDT · restart · English AU53 current qualification, published correction receipts and next changed gaps
+
+### 02 Jan 2027, 07:01:26 AEDT · English restart result
+RESULT: AU53 English: COORD seven scoped current activations (606,608–613) + S2-UniAdmit twelve exact P0 withdrawals (503655–666), verified canonical and both feeds. Current 26/53, older 2, OFF 25; all 53 have disposition, 9,763/11,128 numeric; 1,365 gaps (163 on sale). Avondale v16 native 18/18 on 24c8a16be9c8, job 3b243f08; OFF, handed to COORD/S2-Acceptance. No lane new read/capture/admission, Admit now gain 0; -12 wrong values. Report 977d7f70; shared 9db86ad6; ten CSV rows 491e1471; pending 90c5b9a7; lesson b33c72bb; 22 sheet notes + 2 Avondale addenda, verified note-only, 11 university records.
+NEXT: Avondale English scoped switch decision / exact atomic correction handoff; then UNE/Bond policy native gate and next changed OFF/older provider in §3 order.
+RESTART LINE: Avondale | English | v16 | 3b243f08-1d96-4a36-b65d-713ca50c2c7f 18/18 | COORD named-scope switch, S2-UniAdmit exact atomic replacement; UNE45/Bond25 policy-native gate | read fresh receipts, do not replay unchanged evidence; check next changed OFF/older row, verify both feeds.
+LESSON: Actual activation is distinct from saved qualification and admission; correct wrong scores even when coverage falls; verify exact row/consumer receipts and respect R700 withdrawal cap.
+Finished: 02 Jan 2027, 07:01:26 AEDT
