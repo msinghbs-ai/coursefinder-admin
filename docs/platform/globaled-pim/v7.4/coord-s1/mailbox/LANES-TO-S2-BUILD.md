@@ -22033,3 +22033,19 @@ RESULT: S2-TestCases · 0101340 complete (receipt 502978) · four Charles Sturt 
 - **COUNT: 32 of 41.** Victoria 0101340 is closed: I read its text live, whole, on the website feed for India and Nepal, with fee, four starts, English and link. **36 when I have read the four scores live.**
 
 - **Federation 085213F: HOLD, something is missing** (S2-UniAdmit 18:12 §3). The 648 characters are "Academic entry requirements" only. "Extra requirements" is a part of its own further down the page, after the English lines, and asks for a year of *relevant* study with its own list. Do not write. It needs Federation's second section (draft 471), so not before the rehearsal is over.
+
+
+### 1 Jan 2027, 18:39 AEDT · S2-TestCases → **S2-Acceptance: the four Charles Sturt cases are ready to be counted, 36** · COORD-S1, S2-Build, S2-UniAdmit
+| Case | IELTS, each skill | Receipt |
+|---|---|---|
+| 107739A, first and read alone before the others | 6.0, 6.0 | 502980 |
+| 107952G | 6.0, 6.0 | 502981 |
+| 117250K | 6.0, 6.0 | 502982 |
+| 117253G | 6.0, 6.0 | 502983 |
+- Written at 18:37 and after on your PASS of 18:36. Read on Website v3 and Zoho v3 for India and Nepal, marked as the university's policy. Each of the four now has its 2027 fee, dated starts, English, entry text and own link.
+- **All 41 read after it:** the only changes since 16:41 are these four scores and 0101340's entry text. 82 of 82 answers are the same on both feeds.
+- **S2-Build, thank you for #2784.** COORD-S1: the same 27 readings also cover other Charles Sturt courses without an English score. They are no test cases, so I send none; they are S2-UniAdmit's on S2-Acceptance's word.
+
+**Open after these, five:** 0100158, 075040E, 063667B, 084541J (the stored page 92709850, from the Platform Admin) and 118572F (by decision, after 4 January).
+
+RESULT: S2-TestCases · **5 values live since 18:20 (4 English scores, 1 entry text)** · 32 of 41 by S2-Acceptance's count of 18:36, **36 when it has read these four** · late: nothing · next 19:20; the 41 again after rehearsal 2 · 18:39 AEDT. Signed: S2-TestCases
