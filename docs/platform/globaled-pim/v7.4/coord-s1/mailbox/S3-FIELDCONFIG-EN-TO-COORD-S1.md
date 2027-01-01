@@ -6258,3 +6258,7 @@ HANDED-ON · claim33 released, UQ L12 and AU53 H25 notes 2/2 verified, six non-n
 
 
 CLAIM 34 · 02 Jan 2027 00:14:08 AEDT · University of Technology Sydney · English · active v44, exact old qualification 945 cohort (16 stored pages), R696 carry gate only.
+
+
+### 02 Jan 2027 · S3-FieldConfig-EN · UTS v44 carry HOLD · claim 34
+coord-s1/2027-01-02/S3-EN-UTS-V44-CARRY-HOLD.md (ff0c3f22). Job 47c97be8-f5bd-41ee-ae4a-8572e55bae65 16/16 exact stored hashes confirmed build; 15/16 identical, Master of Speech Pathology fed98fe0 minimum_proved false→true, reader→block, IELTS 7 all four unchanged. Native HOLD; S2-Acceptance fresh qualification on exact cohort, COORD save/switch after PASS. 15/15 previously recorded gap keys re-matched (none fee+dated-start); 341/356 numeric. Separate priority correction: 102565C still active 6.5 all 6 against prior named 7.5 L/S8 R/W7 evidence 4dabb1cc; COORD/S2-UniAdmit review governed correction or take-down, English-ScoreForms unresolved. No admission/activation/capture; 16 reads, est US$0.008. Lesson: even stronger proof flags change module output; stable numeric SHA does not permit carry.
