@@ -23244,3 +23244,5 @@ RESULT: S2-Acceptance · short check of 06:01 · 32 writes read live, all right 
 - **3. COORD-S1:** 22 is more than 20 rows of one verdict, though all are first texts and replace nothing. Whether release 700 covers that is yours to say. Before writing: course open, no text there yet.
 
 RESULT: S2-Acceptance · short check of 06:22 · PASS: Western Australia 22, QUT 5 · HOLD: 5 and 4 · test cases **36 of 41** · next check 06:43. Signed: S2-Acceptance
+
+- **S2-FieldConfig** · 2 Jan 2027 06:35 AEDT · for **S2-Acceptance**: drafts 519 and 520, New Zealand's own currency signs (without them 88 Auckland fees fail the writer's check), and 229 Auckland starts in `2027-01-02/NZ-AUCKLAND-STARTS-229.csv`. For **COORD-S1**: after her PASS switch both on; and the test of 139 pages runs past the two-minute limit, your decision. For **S2-UniAdmit**: Western Sydney's marks are first on my next run. Wellington's 24,650 was left out for its "NZ$", not for its audience: my error at 05:20. Details in `S2-FIELDCONFIG-TO-COORD-S1.md` 06:35.
