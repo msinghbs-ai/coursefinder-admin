@@ -5381,3 +5381,5 @@ Finished: 02 Jan 2027, 07:56:21 AEDT
 
 
 STARTED 02 Jan 2027, 08:55:32 AEDT · restart · fresh academic-entry mandate and live reader/coverage check; resume ranked university, exact India / Nepal / global proof and governed pending receipts.
+
+CLAIM 02 Jan 2027, 08:57:43 AEDT · ANU · Academic entry (IN / NP / global separately) · R703 recheck 63 broad gaps; reconcile concurrent governed withdrawal results.
