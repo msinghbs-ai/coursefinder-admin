@@ -39,3 +39,6 @@ Fresh 16 active unlinked IN, 36 superseded; Nepal 12 active unlinked, 2 supersed
 Three State Boards level cells best-four missing: 67689e81-5d03-4626-9282-f974c10d0556, a653fa53-fe63-425d-8042-a3bbd4fdc6b7, de029bc3-cefd-499c-8d45-666b8c170fd1. Prior 68af3751 trial not full qualification: Nepal distinct pre-2018 HSC, NEB Y12 GPA/best-four, proficiency 10+3 only nursing with registration, no flattening; exact active NP row 612585dd-537d-4064-80d7-b6a11c47d63f retains 75% without nursing-only group, independent review; do not apply to all UG. Global IB/GAC/GCE separate. S2-Acceptance/COORD exact row correction only via approved path, no broad run withdrawal or manual score conversion. Reported already in previous record; fresh active state confirmed. No new data admitted; no gain or reader activation; ON label remains not whole university proof.
 
 Sheet note proof follows.
+
+## Sheet receipt
+02 Jan 2027, 04:18:38 AEDT: Western Sydney entry 2027 G6, Western Sydney 2027 J6, AU53 G27 note-only. 3/3 exact native targets, 27/27 other properties, 24/24 neighbours unchanged. No visual render (note-only). 
