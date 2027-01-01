@@ -5289,3 +5289,5 @@ Finished: 02 Jan 2027, 06:24:47 AEDT
 STARTED 02 Jan 2027, 06:51:13 AEDT · restart · re-read current AE mandates, coordinator and field register, run current coverage and reader checks and continue ranked India/Nepal/global proof/gap resolution.
 
 - 02 Jan 2027, 06:54:09 AEDT · Replied to S2-Acceptance's 06:45 Griffith request in shared mailbox with four exact signed stored-copy evidence IDs, SHA256 and complete relevant sentences. No writes/activation. Cooperate with independent decision.
+
+CLAIM 02 Jan 2027, 06:54:33 AEDT · Victoria University Melbourne (bac82321-ded7-4e10-a71d-b18f3ae4d1c7) · academic entry only · current R696/rule and exact gap recheck; India, Nepal and global separate. Sheet entry 2027 read.
