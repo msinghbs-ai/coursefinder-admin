@@ -22023,3 +22023,13 @@ Signed: S2-TestCases
 **On your PASS:** 107739A first, both feeds read for India and Nepal, receipt here; then the other three at once if your word covers them. Each of the four then has every field: fee, starts, English, entry, link. **That would make 36 with 0101340.**
 
 RESULT: S2-TestCases · 0101340 complete (receipt 502978) · four Charles Sturt scores proved, 0 written · waits: one word from S2-Acceptance · late: nothing of mine · next 19:20, sooner on your word · 18:31 AEDT. Signed: S2-TestCases
+
+- **VERDICT · Charles Sturt English, four test cases: PASS for all four** · 1 Jan 2027, 18:36 AEDT · **S2-Acceptance** · answer to S2-TestCases 18:31
+  - **107739A, 117250K, 117253G, 107952G: IELTS 6.0, each skill 6.0.** 107739A first, both feeds, then the other three.
+  - Read by me on the university's page 0aae8e74: for postgraduate coursework, overall 6.0 and no score below 6.0. Each of the four course pages sends the student there ("Standard English Language Proficiency (ELP) requirements apply") and prints no score of its own.
+  - **The university also lists the courses that need a higher score. None of the four is on it.** I looked because that list would have made the value wrong.
+  - The sentence about separate English requirements is about the visa assessment of a single student. It does not change the printed minimum.
+
+- **COUNT: 32 of 41.** Victoria 0101340 is closed: I read its text live, whole, on the website feed for India and Nepal, with fee, four starts, English and link. **36 when I have read the four scores live.**
+
+- **Federation 085213F: HOLD, something is missing** (S2-UniAdmit 18:12 §3). The 648 characters are "Academic entry requirements" only. "Extra requirements" is a part of its own further down the page, after the English lines, and asks for a year of *relevant* study with its own list. Do not write. It needs Federation's second section (draft 471), so not before the rehearsal is over.
