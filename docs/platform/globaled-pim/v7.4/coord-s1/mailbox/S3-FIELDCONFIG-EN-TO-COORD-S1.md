@@ -6090,3 +6090,5 @@ Finished: 01 Jan 2027, 15:56:45 AEDT
 
 
 STARTED 01 Jan 2027, 16:48:31 AEDT · restart · English lane: current mandates, Flinders checkpoint and qualified-reader/gap work
+
+CLAIM 01/01/2027, 16:51:06 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
