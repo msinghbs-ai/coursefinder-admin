@@ -6536,3 +6536,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:09:13 AEDT · CLAIM ACAP English · current stored v4 own-code retest · [{"university_claim_open_v1":{"opened":true,"claim_id":69,"claimed_at":"2027-01-01T17:09:13.583902+00:00"}}]
 
 - 02 Jan 2027, 04:11:17 AEDT · CLOSED claim 69 · 02 Jan 2027, 04:11:03 AEDT · ACAP EN OFF: 21/27 scored, six gaps none on sale, 5 NO_BOUND_PAGE/1 IDENTITY_NOT_THIS_COURSE; 542c80b9 24/24 same SHA current 24c8a16be9c8, 23/23 score/empty expected, 16 exact primary positives agree with retained; four numeric-final primary mismatches, v4 shared regex still excludes final digit; skill-only 084932E no overall, retain other tests. 0 gain/switch/capture/AI, 24 reads. coord-s1/2027-01-02/S3-EN-ACAP-V4-CURRENT-SCOPE.md. Independent 16 scoped only; shared key COORD/Main/S2-Build, no change to intakes. · sheet and CSV verified. Next Murdoch University.
+
+- 02 Jan 2027, 04:11:33 AEDT · CLAIM Murdoch University English · current stored evidence and exact gap review · claim 70
