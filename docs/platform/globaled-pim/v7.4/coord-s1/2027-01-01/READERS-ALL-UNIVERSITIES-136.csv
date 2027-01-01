@@ -135,7 +135,7 @@ AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,1
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,starts,v14,,on,
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,english,OFF,S3-FieldConfig-EN,,
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,entry,ON,,on,
-AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,fees,v13,,draft,Active v13 not tied to 24c8a16be9c8. v20 held. Corrected payload based on active v19 awaits a signed fee-only test and S2-Acceptance.
+AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,fees,v13,S3-FieldConfig,draft,"v13 not tied; saved v21 tested 14/14 on confirmed 24c8a16be9c8 (f576b32b). Fees-only review with S2-Acceptance; two exact replacements await COORD-S1."
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,starts,v19,,on,
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,english,v15,,on,
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,entry,ON,,on,
