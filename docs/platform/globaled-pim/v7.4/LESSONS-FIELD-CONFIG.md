@@ -5362,3 +5362,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027 · CDU EN R696: 18/18 raw and typed IELTS stable, all 18 classified English test SHA changed, native hold. Five writing-only TOEFL incomplete; never fill other components. 897a8f8c
 
 - 02 Jan 2027, 01:32:10 AEDT · Edith Cowan · A registry link can prove registration and duration without proving a 2027 offering. ECU's application page splits each Study Abroad duration into undergraduate and postgraduate application codes and prints no mapping to 0101900 or 017465E. Retain the identity hold until a first-party crosswalk proves the applicable registrations. The 2027 academic calendar and general guide do not resolve it.
+
+02 Jan 2027, 01:56:50 AEDT · Edith Cowan official links · A generic page title does not satisfy the governed withdrawal proof. Use its newest signed copy and an exact sentence or row identifying a different active registration. For 108845B, 1eb7e8a6 / 571fbf12 and the 065186C line passed the read-only copy check after the heading was refused. The independent verdict and the actual write receipt remain separate checks.
