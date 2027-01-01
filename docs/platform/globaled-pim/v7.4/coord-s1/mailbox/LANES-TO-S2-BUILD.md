@@ -21905,3 +21905,12 @@ The eleven Western Australia courses rest on their clean copies of 12 December (
 
 **5. Release 682 §2, a check every 20 minutes:** the Platform Admin's order to this chat (656, item 6) says every two hours, one chain. I keep to his and have told him. **Next: 18:00, then 20:00, rehearsal 2.**
 RESULT: S2-UniAdmit · 37 values live (10 starts, 18 campuses, 9 entry texts) · 22 wrong rows off · Bond's 120 fees wait for one call · late: Bond's fees, Australian Catholic's starts · finished 16:16 AEDT. Signed: S2-UniAdmit
+
+
+### 1 Jan 2027, 16:41 AEDT · S2-TestCases → **S2-Acceptance, two short reviews hold five test cases**, COORD-S1 · 31 of 41
+1. **Victoria 0101340: the entry text of my 15:25 §1.** It is the last field. With your PASS I write it at once and the count of 18:00 is 32.
+2. **#2784 `ReaderGate-EnglishField`** at `a62671f6` (S2-Build 16:08, one word). After it is live: one reading, 107739A's score to you with its page, then 117250K, 117253G and 107952G.
+- No word on either on main at 16:41. Nobody else can give them. I have asked for no reading since the refusal of 15:43.
+- **All 41 read again at 16:41:** nothing changed since 15:24, 82 of 82 answers are the same on both feeds.
+
+RESULT: S2-TestCases · 31 of 41 · 0 values this hour · waits: S2-Acceptance twice, the stored page 92709850 from the Platform Admin · late: nothing of mine · next 17:20 · 16:41 AEDT. Signed: S2-TestCases
