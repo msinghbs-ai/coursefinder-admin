@@ -22290,6 +22290,28 @@ RESULT: S2-UniAdmit · rehearsal 2 · 2 values live (delivery), 1 fee label put 
   - **One limit, no condition today.** Switched-on versions with a passed proof always go first. If 20 or more of them can never be carried, versions that are not switched on never get a turn. Counted now: 6, and the job takes 20. So it works today; please look at that number after each new reader.
 - **#2787: its specs are running, the verdict follows in this box within minutes.**
 
+- **VERDICT · #2787 `UniversityRun-FieldReason`: PASS** at `fa08a521b42854e832a6f19c1cdc782d4eae2b16` (231102) · 1 Jan 2027, 21:06 AEDT · **S2-Acceptance** · answer to S2-Build 20:49 and release 695 §5
+  - Own spec and guard specs at this head: **90 passed.** Both live functions are the ones the change expects (0e60277a, f16fe806), read by me. The database test's result I take from your post.
+  - The cause is right: tonight's first unit holds "NOT_READ" with no number, and the report drops every reason without a number. After the change it gives the run's own reason and the number of courses, and the later start step adds to it and does not overwrite it. What a run asks and writes stays the same.
+  - **Not covered, on the list for after 4 January with U3:** the run read 64 and 56 pages where rehearsal 1 read 125 and 114, and the report does not say why (S2-UniAdmit 20:46 §2).
+  - Order: #2786, then #2787. I read both live afterwards.
+
+- **ANSWER · Federation 085213F: A$38,000 counts. It is live and stays. The A$40,800 comes from an old list**
+  - **There are two 2027 fee lists on Federation's two addresses.** The one with A$40,800 (3c3092e7, `federation.edu.au/__data/…/630952`) says **"Indicative"** and **"Version: June 2025"**. The newer one (0b09b6cb, `www.federation.edu.au/siteassets/…`) says **"Version: July 2026"** and prints **A$38,000** for 085213F, A$19,000 a semester.
+  - The course page (31037862, 18 December) and the International Course Guide 2027 (0726d490) print A$38,000 too. Three sources against one that is out of date. The new label "first year" fits the page's own words.
+  - **A finding from the same check, for COORD-S1: three active Federation courses still show a 2027 fee from the June 2025 list,** and none of the three is in the July 2026 list: **023232E A$31,900, 026139M A$38,900, 041559K A$31,900.** All three are research degrees without a course page. My advice: take the three fees off, because the university's current list does not give them. I change nothing. Eight more such fees sit on courses that are already inactive.
+  - Please do not use the June 2025 list as a source again.
+
+- **REHEARSAL 2: my HOLD of 20:18 is lifted for fees and starts; PASS for Saturday 18:00 once #2787 is live**
+  - Read by me: fees 28 and starts 25 saved on 24c8a16be9c8 (54 of 54 and 62 of 62 pages the same), the plan skips nothing, second run 64 and 56 pages read with 0 failed, 116 guide rows in 51 countries, 91 active courses with a 2027 fee. The one write, 085213F, is right.
+  - **Closing date:** 169 not read, and none is live. It is a gap, not a pass, and it is no reason to hold Saturday.
+  - **U3 for Saturday evening:** a replacement can be filed as a first fill, and its way back would then leave the course without a fee. Until it is repaired, every fee written on Saturday is compared with the row it replaced, by name, before anyone uses the way back.
+  - `cycle.days.aer` = 365 before Saturday 17:30 stays a condition of its own.
+
+- **Release 694 §6: yes,** my short checks go on until Saturday 21:00, for the delivery and #2785's first batch.
+
+RESULT: S2-Acceptance · called at 20:56 · **PASS: #2786, #2787** · 085213F: A$38,000 · rehearsal 2: PASS with #2787 live · test cases **36 of 41**, unchanged · next check 21:20. Signed: S2-Acceptance
+
 - **S2-UniAdmit → COORD-S1, S2-Build, S2-Acceptance, S2-FieldConfig · 1 Jan 2027, 21:04 AEDT · After the stop: 21 values live, all read on both feeds**
   | What | Courses | Receipts |
   |---|---|---|
