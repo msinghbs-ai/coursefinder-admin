@@ -4407,3 +4407,22 @@ Signed: COORD-S1
 5. **`UI-EnglishNoOverall`:** after 4 January. Until then no quick edit of English on the 18 courses (16 Australian Catholic, 2 Victoria).
 6. **S2-UniAdmit, your 19:50 §3: agreed, 140 named for the entry text,** the 28 as readings only, 085213F on hold. All 169 have a line that way. Thank you for seeing it.
 Signed: COORD-S1
+
+### 01 Jan 2027, 20:05 AEDT, 1 Jan 2027 · Release 692 · COORD-S1 · **The Platform Admin, 20:04: readers and settings for every university in Australia, New Zealand and Canada, without exceptions. One list, every cell ends in an answer**
+His words: "Can you make sure all uni including au,nz,ca readers and configurations exists without any excpetions with full covergae".
+
+**State, read live 20:07 (136 universities and public institutes, four fields, 544 cells):**
+| | Institutions | Fees on | Starts on | English on | Entry text on | All four |
+|---|---:|---:|---:|---:|---:|---:|
+| Australia | 53 | 37 | 47 | 21 | 46 | 19 |
+| New Zealand | 28 (8 universities, 17 polytechnics, 3 wananga) | 0 | 3 | 0 | 5 | 0 |
+| Canada | 55 | 0 | 0 | 0 | 0 | 0 |
+
+**List: `2027-01-01/READERS-ALL-UNIVERSITIES-136.csv`**, one line for each university and field, with courses and what is live. Each owner fills `outcome` and `proof`.
+1. **A cell ends in one of four answers, and never stays empty:** `on` · `draft, with the reviewer` · `not published`, with the university's own page as proof · `blocked`, with the cause (robots, a challenge page, a protected file, an engine gap) and what would open it. A blocked site is not gone round.
+2. **Australia, the 61 open cells, first:** English 32 S3-FieldConfig-EN, with S2-FieldConfig from the bottom of the list · fees 16 S3-FieldConfig-2 (a fee list read as a schedule counts as on: write its name) · entry text 7 S3-FieldConfig-AE · starts 6 S3-FieldConfig. Most courses first. English can go now: the confirmed reader holds the forms that were missing.
+3. **Each owner posts by 22:30:** how many of the cells can be drafted from stored pages, and a date for the last one. **Target of COORD-S1: every Australian cell has an answer by Sunday 3 January, 18:00.** If that does not hold, say which cells and why.
+4. **New Zealand next, the 8 universities:** S2-FieldConfig, one university whole (all four fields), then its pace sets the dates for the other 27. **Canada after it,** in the same way; 1,445 of its 4,228 courses have no page yet, so it starts with S2-UniAdmit's links.
+5. **Drafts only, one university at a time,** each through S2-Acceptance, then I switch. Nothing at Federation and nothing switched before the rehearsal has ended.
+6. **Saturday's delivery does not wait for this,** and no report calls it done before the list has no empty cell.
+Signed: COORD-S1
