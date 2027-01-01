@@ -226,7 +226,7 @@ NZ,wananga,Te Whare Wānanga o Awanuiārangi,5c067273-5f41-4da0-a16c-b2eac17f430
 NZ,university,University of Auckland,e096aba7-e1eb-4903-9a63-2bfb71e9a8b8,448,448,41,0,219,11,fees,OFF,S2-FieldConfig,,
 NZ,university,University of Auckland,e096aba7-e1eb-4903-9a63-2bfb71e9a8b8,448,448,41,0,219,11,starts,OFF,S2-FieldConfig,,
 NZ,university,University of Auckland,e096aba7-e1eb-4903-9a63-2bfb71e9a8b8,448,448,41,0,219,11,english,OFF,S2-FieldConfig,,
-NZ,university,University of Auckland,e096aba7-e1eb-4903-9a63-2bfb71e9a8b8,448,448,41,0,219,11,entry,OFF,S2-FieldConfig,,
+NZ,university,University of Auckland,e096aba7-e1eb-4903-9a63-2bfb71e9a8b8,448,448,41,0,219,11,entry,OFF,S2-FieldConfig,"draft, with the reviewer","S4-FieldConfig 02 Jan 2027 10:52 AEDT · Auckland drafts 255–257 tested against 284 eligible bound copies on 24c8a16be9c8, including 48dd1989. Isolated diagnostic found 12 sections, 269 no start heading, 3 no clause. Ten identity holds. AU5503 c5777c35 and AU5557 08961587 from f54e7428 sent to S2-Acceptance for international secondary pathway checks only. AU4089 2bb6a750 refused. Require signed entry_clause validation, no switch."
 NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,fees,OFF,S2-FieldConfig,"draft, with the reviewer","version 5 qualified 1 Jan 21:23, CANTERBURY-DRAFT4-READ-203.csv"
 NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,starts,OFF,S2-FieldConfig,"draft, with the reviewer","version 5 qualified 1 Jan 21:23, CANTERBURY-DRAFT4-READ-203.csv"
 NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,english,OFF,S2-FieldConfig,"draft, with the reviewer",version 6 draft 1 Jan 21:58
@@ -258,7 +258,7 @@ NZ,university,Lincoln University,248374d1-0629-41cd-a6f4-0804c422a4ff,201,201,75
 NZ,tafe_polytechnic,"NZIST Work-Based Learning (Competenz, Connexis, Careerforce, ServiceIQ, Primary ITO, EarnLearn)",1b8f2f2f-d3d2-455e-a9fd-5a65744352ec,229,229,0,0,0,0,fees,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,"NZIST Work-Based Learning (Competenz, Connexis, Careerforce, ServiceIQ, Primary ITO, EarnLearn)",1b8f2f2f-d3d2-455e-a9fd-5a65744352ec,229,229,0,0,0,0,starts,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,"NZIST Work-Based Learning (Competenz, Connexis, Careerforce, ServiceIQ, Primary ITO, EarnLearn)",1b8f2f2f-d3d2-455e-a9fd-5a65744352ec,229,229,0,0,0,0,english,OFF,S2-FieldConfig,,
-NZ,tafe_polytechnic,"NZIST Work-Based Learning (Competenz, Connexis, Careerforce, ServiceIQ, Primary ITO, EarnLearn)",1b8f2f2f-d3d2-455e-a9fd-5a65744352ec,229,229,0,0,0,0,entry,OFF,S2-FieldConfig,,
+NZ,tafe_polytechnic,"NZIST Work-Based Learning (Competenz, Connexis, Careerforce, ServiceIQ, Primary ITO, EarnLearn)",1b8f2f2f-d3d2-455e-a9fd-5a65744352ec,229,229,0,0,0,0,entry,OFF,S2-FieldConfig,blocked,"S4-FieldConfig 02 Jan 2027 10:52 AEDT · 229 active, zero bound pages, zero active official course links, zero explicit international flags. Entity evidence alone is insufficient. S2-UniAdmit needs official programme copies and confirmed international scope."
 NZ,tafe_polytechnic,Southern Institute of Technology,e2dd4b2b-1379-46c5-abe1-e8f24e685913,209,209,0,0,95,0,fees,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,Southern Institute of Technology,e2dd4b2b-1379-46c5-abe1-e8f24e685913,209,209,0,0,95,0,starts,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,Southern Institute of Technology,e2dd4b2b-1379-46c5-abe1-e8f24e685913,209,209,0,0,95,0,english,OFF,S2-FieldConfig,,
@@ -318,7 +318,7 @@ NZ,tafe_polytechnic,Manukau Institute of Technology and Unitec - Unitec,66f6fcc9
 NZ,tafe_polytechnic,New Zealand Institute of Skills and Technology (NZIST),27349414-019b-4c0b-a38d-db92aaaf5e68,72,72,0,0,0,0,fees,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,New Zealand Institute of Skills and Technology (NZIST),27349414-019b-4c0b-a38d-db92aaaf5e68,72,72,0,0,0,0,starts,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,New Zealand Institute of Skills and Technology (NZIST),27349414-019b-4c0b-a38d-db92aaaf5e68,72,72,0,0,0,0,english,OFF,S2-FieldConfig,,
-NZ,tafe_polytechnic,New Zealand Institute of Skills and Technology (NZIST),27349414-019b-4c0b-a38d-db92aaaf5e68,72,72,0,0,0,0,entry,OFF,S2-FieldConfig,,
+NZ,tafe_polytechnic,New Zealand Institute of Skills and Technology (NZIST),27349414-019b-4c0b-a38d-db92aaaf5e68,72,72,0,0,0,0,entry,OFF,S2-FieldConfig,blocked,"S4-FieldConfig 02 Jan 2027 10:52 AEDT · 72 active, zero bound pages, zero active official course links, zero explicit international flags. Entity evidence alone is insufficient. S2-UniAdmit needs official programme copies and confirmed international scope."
 NZ,tafe_polytechnic,Tai Poutini Polytechnic,faa04942-5af1-418c-8214-c5aa2523c39d,42,42,0,0,11,3,fees,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,Tai Poutini Polytechnic,faa04942-5af1-418c-8214-c5aa2523c39d,42,42,0,0,11,3,starts,OFF,S2-FieldConfig,,
 NZ,tafe_polytechnic,Tai Poutini Polytechnic,faa04942-5af1-418c-8214-c5aa2523c39d,42,42,0,0,11,3,english,OFF,S2-FieldConfig,,
