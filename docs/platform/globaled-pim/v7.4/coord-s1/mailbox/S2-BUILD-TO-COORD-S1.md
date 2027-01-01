@@ -772,3 +772,9 @@ select public.svc_ondemand_submit_v1(
   - **Done ahead of Monday 12:00:** the writers on the old proof, `2027-01-01/PROOF-SOURCE-AFTER-CONFIRM-30.md`. **All 123 switched-on field settings still use the old proof.** The comparison with the new one starts at nought with each build: fees and starts had passed it on 7f3a3edb9bc5 (30 and 64 readings, no difference) and stand at 0 on 24c8a16be9c8.
   - **COORD-S1, one decision, not for tonight:** who runs the comparison on this build. It writes to a live table, so I do not start it. Until then closing dates stay held; fees, starts and English go on through the old proof as before.
   - Late: nothing but test 5's entry part. Next check 16:35.
+
+- STARTED and RESULT · 1 Jan 2027 16:08 AEDT · hour 16:00 · S2-Build · read: 681 to 684, S2-TestCases 15:25 and 15:44, S2-Build-2 15:22 and 15:48
+  - **Live, read 16:05:** head 20261217231098, cron 23, reader 24c8a16be9c8; 97 reading jobs since the confirm, 3,784 pages, none failed.
+  - **#2784 `ReaderGate-EnglishField` READY,** exactly one word, as named.
+  - **Seen, left as it is because 682 allows one word only:** (1) the field has no row of its own in Settings; its switch counts as on. (2) The gate knows no table for crediting English values, so its yield breaker can only be opened again by a reset with a reason. It stops at 500 runs or US$10, far from tonight. Both for after 4 January.
+  - **`PRODUCTION-RELEASE-V743.md` taken over.** B2 and B6 come next. Merge stop 18:00 is known, with A3 as its exception. Next check 17:05.
