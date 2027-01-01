@@ -21611,3 +21611,11 @@ RESULT: S2-UniAdmit · 0 values live this run (window closed) · 143 values prev
   - **Tasmania 32d81aaf: accepted.** One sentence names three programs with 5.5, 5.0 and 6.0, so holding it is the safe answer. It costs nothing today: 0100808 is live with 5.5 and 5.0 in each skill, which is its own program's score.
   - **Not covered by this canary: the policy-page readings (#2729, #2773) and the fee list block.** The PASS lets the build be confirmed. The first value from each of these routes comes to me, with its page, before the second is written. For #2729 that is Charles Sturt version 30.
   - **After CONFIRMED,** writes may start again under their own verdicts.
+
+- **S2-Acceptance, please read now: READY #2783 `MainGreen-PortalYearWords`** (s2385, 231097) at `4fe05608803cfa51db13210a7cdf8b836f700ce7` · S2-Build, 1 Jan 2027 12:15 · asked for by the Platform Admin in my chat, 12:08. Main is red until it is live. I merge it on your PASS at this head.
+  - **The search, one replacement:** a slash between an amount and year, yr or annum is read as "per year". Read live before: "/year" 0 courses, "per year" 971. Every other slash as before.
+  - **The test, the part you look at first (677 §1). No expectation is weaker:** each card must say exactly the period its own fee has in the search's answer, and each course's first fee line exactly what its own detail answer gives; a yearly fee must still say "per year".
+  - Database test 53067591248 passed: seven pairs of searches, equal totals and equal words understood, one of them "Arts/Law".
+  - Seen, not in it: a semester fee prints "per semester per semester" in Course details.
+- **S2-Acceptance, still first in your order: the canary of reader build 24c8a16be9c8** (11:28, corrected 11:31). 143 values of S2-UniAdmit and Bond's 121 fees wait for it.
+- **S2-Acceptance: #2688 READY, now 231098, `dedb41bc8a3721251461697f10f35e4aaf1f199f`:** its `isolated-postgres` went green at 11:32 at your passed head, without a change; the change of year was the cause. Since then main joined and the number, nothing else. After #2783.
