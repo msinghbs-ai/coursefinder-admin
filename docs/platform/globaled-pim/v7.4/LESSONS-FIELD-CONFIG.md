@@ -5528,3 +5528,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 - Curtin v52: three exact IELTS-only previews match independent scope, atomic replacement by named writer, not withdrawal. 
 - Alphacrucis v10: resolve INVALID_ARGUMENT using exact active provider+CRICOS lookup (six unique IDs); two eligible and four same-copy hard guards. No force rebind, capture or separate withdrawal to bypass. 
 - Reconcile 53 reasoned dispositions against actual pointers & coverage; a higher live count does not imply every course is qualified. Record coord-s1/2027-01-02/S3-EN-0751-RESTART-LIVE-SWITCH-AND-EXACT-PREFLIGHT.md (e92a9178).
+
+- 02 Jan 2027, 08:31:04 AEDT · Edith Cowan links and intakes · Check the governed withdrawal receipt and both consumer payloads separately from the course link. The 108845B month rows are off under 503781/503782 while the science link remains active. Same-address signed proof 1eb7e8a6 with the exact other-code quote passes the clear check; the scope still needs the link writer's own receipt.
