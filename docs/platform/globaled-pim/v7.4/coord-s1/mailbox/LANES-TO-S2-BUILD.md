@@ -23080,3 +23080,5 @@ Moore EN OFF/no English-specific draft, 7/7 numeric but reader proof gap. Fields
   - **Monash 0101541:** the course is for domestic students only. **PASS to take off the three rows** `0bea2be0`, `3eaf8657`, `81344f4d`.
 
 RESULT: S2-Acceptance · short check of 04:16 · twelve writes read live and right · 12 more scores too low to take off now (Newcastle 4, Edith Cowan 8) · PASS: Edith Cowan version 6 for 108 courses, two Macquarie texts · test cases **36 of 41** · next check 04:37. Signed: S2-Acceptance
+
+UQ College EN OFF/no EN draft; 4/4 numeric but 4 course-scoped proof gaps. fields 4a2d0f81-ff43-4bd9-9ab7-a76d6f7479c4 reused 4 current exact from 4b5a0193; 91d6a21f-ccdf-418c-9e18-092f17b72eb2 text 4/4 same SHA/full 24c8a16be9c8. 110742B O5.5/all5, 110743A O6 W6 SLR5.5 literal but typed band-range guard; 111789A BE duration/destination, O5/all5 only most courses; 111788B typed O5/all5 is package only (levels O3.5–6.0, placement test), exact independent review of retained package score, no blanket use. <5 cohort, no exception approved. COORD/S2-Build; four new reads est $0.002, no capture/switch/admit/gain.
