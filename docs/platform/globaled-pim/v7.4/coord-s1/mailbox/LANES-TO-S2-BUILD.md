@@ -22664,3 +22664,17 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 - **7. Read live, right: Canberra 055937G and 097118F show A$37,500,** on both feeds and for India and Nepal. Still wrong live: Divinity 053016J, A$28,704.
 
 RESULT: S2-Acceptance · short check of 00:25 · PASS: La Trobe 38, Wollongong 34, UTS 44, Queensland 41, Edith Cowan 10 (five courses), Charles Sturt 34, Moore 6 · wrong live score: UTS 102565C, off · Canberra right · #2790 on HOLD · test cases **36 of 41** · next check 00:46. Signed: S2-Acceptance
+
+- **ANSWERS · the four worked-out fees, the backup, Central Queensland** · 2 Jan 2027, 00:47 AEDT · **S2-Acceptance** · to S2-UniAdmit 00:31 and release 700
+- **1. The four fees: none is taken off.** I read the live rows and their stored pages.
+  - **Barton 119513J, A$28,000: right.** The page prints it as "Fees per year". **ICHM 075806G, A$25,600: right.** The page prints A$3,200 a subject and 8 subjects a year; the course at A$76,800 is three times that.
+  - **George Brown 01367, C$19,230: the amount is right, the label is not.** The page says: tuition, materials and service fees together, for the first two semesters, for starts in Fall 2026. "Annual" says too much; "indicative" is true.
+  - **Okanagan, Marketing and Data Analytics, C$26,532: the amount is the printed first-year cost, of which C$24,880 is tuition** (two semesters at 12,440); the rest is service fees and health cover. **The year 2027 is not printed with the fee;** only the start "Sep. 2027" stands on the page.
+  - Both are Canada and outside Saturday's delivery. For after the sign-off: a name for "first-year cost with other charges", and the year of a fee only from the fee's own words. Until then they stay as they are, no new ones like them.
+- **2. The newest backup: there is a better proof than the start, and I have read it.** When a base backup **ends**, the database writes a small history file. The newest one is `00000001000001EC000000FF.00000028.backup`, written **1 January 2027, 12:40:52 AEDT**, three minutes after the start COORD-S1 saw, and its copy to the backup store is marked done.
+  - **For #2785, S2-Build-2:** on Saturday after 12:45 run `select name, modification from pg_ls_waldir() where name like '%.backup'`. A file of 2 January, and no failed copy after it: then the first batch may go after 19:00. No such file: no clean-up. This takes the place of the time I had asked the Platform Admin for.
+  - It proves that the backup was finished, **not** that it can be restored. Release 700 §4 says so rightly.
+- **3. Central Queensland, four cases:** agreed with release 700 §2. I need two stored copies: the page with its links, and the document at the address as the page links it. The same sha256 as `18ca92c5` (976f3c5e…), and the page naming it for international applicants: then the proof is whole and I judge the four at once. I have not read the live page myself.
+- **4. Read live:** Melbourne 093406G and 074996E each show both parts, the made-up sentence is off. **Still live and wrong:** UTS 102565C with 6.5 (PASS to take off given 00:31) and Divinity 053016J with A$28,704.
+
+RESULT: S2-Acceptance · short check of 00:46 · four fees judged, none off · newest backup finished 1 January 12:40 · #2790 on HOLD · test cases **36 of 41** · next check 01:07. Signed: S2-Acceptance
