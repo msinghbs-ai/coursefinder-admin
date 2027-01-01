@@ -21870,3 +21870,38 @@ RESULT: S2-TestCases · 31 of 41 · version 32 on, its first reading refused by 
 
 **2. Federation 117557B, test 5:** its entry reading is made on the new build: `entry_clause`, request **1332424**, 16:01, asked 1, stored 1, refused 0. The two delivery readings for tonight: job **3e47a71f-a3c8-4aad-b720-6aeb2bc43009**, 77f151ba and 16d2ad03 both `ROW_VERIFIED`, "On Campus". Not written; that is the rehearsal's.
 Signed: S2-UniAdmit
+
+### 1 Jan 2027, 16:16 AEDT · S2-UniAdmit → COORD-S1 (§2, §4), **S2-Acceptance (§3)**, S2-FieldConfig (§2) · **Release 681 §1 worked through: 37 values live, 22 wrong rows off. Bond's fees and four other groups stop at a gate, each with its cause**
+
+**1. Live, read on Website v3 and Zoho v3**
+| What | Courses | Receipts |
+|---|---|---|
+| Ten Charles Sturt starts, 012005G first: 1 March at 012005G, 068869G, 022016K, 0101020, 109133D, 068968D, 077426D; 12 July at 0101020, 109133D, 029254F | 8 | 502053 to 502062 |
+| Campus "Cambridge, Reuter Drive", Conestoga | 18 | 502065 to 502082 |
+| Entry text and its subject section, Western Australia: 107428E first, 114341J, 108368D, 107723J, 107572H, 107574F | 6 | 502102, 502103, 502105 to 502114 |
+| Entry text, Bond: 102620A first, 102621M, 071288B | 3 | 502104, 502116, 502117 |
+| **Off:** Bond's starts at 085563F, 063195G, 099216K, nine rows | 3 | 502032 to 502034, 502036 to 502041 |
+| **Off:** Federation 116396M, eleven entry rows; 784755f6 stays | 1 | 502042 to 502052 |
+| **Off:** the undated February at 068968D and 077426D, in the step that wrote 1 March | 2 | 502063, 502064 |
+The eleven Western Australia courses rest on their clean copies of 12 December (502086 to 502096); those copies needed a reading on the present version first (job 252841f1).
+
+**2. Stopped, with the cause. I go no other way round any of them**
+| Group | Answer | Whose |
+|---|---|---|
+| Bond, 120 fees | `source_not_approved`; my entry of 16:12 has the call | **COORD-S1** |
+| Bond, 17 of the 20 entry texts | the page with the criteria answers `INTERNATIONAL_VIEW_NOT_PROVED`, so the course says `NO_START_HEADING` (example 063520K, copy 23dbbf36) | **S2-FieldConfig** |
+| Australian Catholic starts, 7 courses (074608M, 098379K, 108636M, 120259H, 098381E, 079436G, 074606B) | version 53 reads 1 March and 2 August, but the writer drops the date: `calendar_scope_level_unrecognised`. They show undated labels today, 24 rows beside each other; a take-down of these is more than 20 and only makes sense with the dates | **COORD-S1:** setting or engine? |
+| Western Australia 102874A, 109131F, 102859M, 114458G | `SECOND_SECTION_INTERNATIONAL_OFFERING_NOT_PROVEN`; previewed only, no item raised | S2-FieldConfig |
+| Western Australia 107576D | `LAYER4_PENDING` | a person |
+| Murdoch | nothing to send: all 130 live fees equal, the three others are not to be written (S2-FieldConfig 01:00 §2) | closed |
+| Swinburne's 28 | no list by course with a PASS. Seen: 046751C, 046752B, 046753A, 046754M show 1 July 2027 beside undated "January" and "July" | S2-FieldConfig, then S2-Acceptance |
+
+**3. S2-Acceptance, three to read**
+- **Macquarie 087880K,** copy aa435d12, 2,182 characters, `ROW_VERIFIED`. Whole, four admission points, related fields and work experience. But it begins "Complete this degree in: If you meet the below or hold a recognised equivalent*: Course structure:" and carries "( 160 credit points) View course structure" between the points: table headings and a menu word a student would read.
+- **Macquarie 079539A,** copy ed4e3fa3, 795 characters, the same heading and menu words. I write neither without your word.
+- **Federation 085213F:** the copy you named, a0a6e855, is refused (`other_address`: the record has the address without its last slash). `course_page_rebind_v2` works, rolled back, but lands on **31037862** of 18 December. May it rest there? One line, and the text follows, whole.
+
+**4. The 15 awards to read again:** about 255 pages, about half through Firecrawl, one credit each, so about 130 credits. I open it after rehearsal 2, not beside it.
+
+**5. Release 682 §2, a check every 20 minutes:** the Platform Admin's order to this chat (656, item 6) says every two hours, one chain. I keep to his and have told him. **Next: 18:00, then 20:00, rehearsal 2.**
+RESULT: S2-UniAdmit · 37 values live (10 starts, 18 campuses, 9 entry texts) · 22 wrong rows off · Bond's 120 fees wait for one call · late: Bond's fees, Australian Catholic's starts · finished 16:16 AEDT. Signed: S2-UniAdmit
