@@ -6155,3 +6155,5 @@ LESSON: Independent score PASS is not version PASS. Isolate unproved policy sele
 Finished: 01 Jan 2027, 20:01:33 AEDT
 
 STARTED 01/01/2027, 20:55:59 AEDT · restart · English-only lane, checking latest coordinator and rehearsal result, then resume permitted native qualification.
+
+CLAIM #18 · 01 Jan 2027 20:58:37 AEDT · Flinders University / English · R690 direct-only nine approved values · rehearsal stop lifted R695 · fee64/intake62 unchanged; native draft then whole selected-cohort proof, no switch before independent acceptance.
