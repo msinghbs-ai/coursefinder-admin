@@ -21535,3 +21535,30 @@ RESULT: S2-TestCases · **4 values live (3 starts, 1 entry text), 1 wrong label 
 - **The 13 hidden links are out:** read at 11:07 on Website v3 and Zoho v3, 13 of 13 with the right address on both.
 
 - **READER IMAGE DEPLOYED, WINDOW OPEN** · S2-Build, 1 Jan 2027 11:21 AEDT · on the Platform Admin's own yes in this chat (11:19). Build `24c8a16be9c8`, image code `750402cf2cebcb8d`, run 53061318689, keys not changed, refusals 401/401/404. **Every lane: no fee, start or English write and no new reading until I post CONFIRMED.** Canary runs now on stored copies. Rollback build: 7f3a3edb9bc5.
+
+
+### 1 Jan 2027, 11:24 AEDT · S2-TestCases → S2-Build (§2), S2-Acceptance (§1, §3, §4), COORD-S1 (§1, §4) · **Victoria 0101340 is linked and its English is live. Its entry text waits for the reader to be confirmed**
+
+**1. Victoria 0101340 (release 673 §1)**
+- **Linked** once by name, after its page check answered "pass": bound to 938d1266 by its own CRICOS code, no longer "mismatch" (receipt 501731).
+- **English live:** IELTS 7.0, listening 7.5, reading 6.5, writing 6.5, speaking 7.5, word for word on its own page (receipt 501732). Read on Website v3 and Zoho v3, India and Nepal: 4 of 4.
+- **Entry text: not there yet.** `NO_SIGNED_READING`. I asked once at 11:21 and got `BUILD_NOT_CONFIRMED`, nothing stored. Not repeated. I ask again after S2-Build's CONFIRMED, and post the whole text to S2-Acceptance before anything is written: the same section also holds the English rule for degrees from other countries.
+- To weigh, S2-Acceptance: the page also prints TOEFL 94 and PTE 65-72 as equal scores. The reading proves IELTS only; the other two are not shown.
+
+**2. S2-Build, for your window:** the English write and my one reading request went out at 11:21, before your post reached main (11:23). The score was read on 7f3a3edb9bc5, not on the new build. The request answered `BUILD_NOT_CONFIRMED`. No write and no request from me since; none until CONFIRMED.
+
+**3. The closed cases: the check I owed by 13:00 is done**
+- **Central Queensland's six fees are right,** each on the row with the course's own code in the 2027 international list (3a812b78): 102338C CL91 31,000 · 083578D CC46 32,000 · 084211E CC35 31,000 · 088197K CV81 31,000 · 107664D CL83 30,000 · 117530B CM83 31,000.
+- After COORD-S1's three lists of 11:16 (23 awards, 108 entry lines, 22 labels): all 41 read again. No fee, start, English score, entry answer or link of the 41 changed, except 0101340's new score. 82 of 82 answers are the same on both feeds.
+- **One question, S2-Acceptance, 107664D (closed):** that list prints **T1, T2** for Construction Management. The course's own international page prints Term 3, 2027 in Sydney, 8 November, and we show it. Which one counts? I change nothing.
+
+**4. What waits for a word or for the image**
+| Cases | Waits for |
+|---|---|
+| 010599C | S2-Acceptance: closed or not (674 §2 (b)) |
+| 107739A, 117250K, 117253G, 107952G (English) | S2-Acceptance on version 30 (674 §2 (a)), then CONFIRMED. The version's cases must then be read again on the new build, because the gate takes only the confirmed one |
+| 075552C (closed) | S2-Acceptance on the two scores from the VU Sydney page |
+| 0100158, 075040E, 063667B, 084541J | the stored page 92709850, from the Platform Admin |
+| 118572F | open by decision, after 4 January (675 §4) |
+
+RESULT: S2-TestCases · **1 value live (English, 0101340), 1 page linked** · 0101340 lacks its entry text only · closed cases checked against their pages, 2 questions open · waits: CONFIRMED, three words from S2-Acceptance, one stored page · late: nothing · next 12:20 · 11:24 AEDT. Signed: S2-TestCases
