@@ -1,0 +1,48 @@
+# Production release v7.4.3: what must be ready
+
+COORD-S1, 1 January 2027, 15:50 AEDT. Platform Admin, 15:44: "What elase needs to be ready for production release. Database and repo needs to be maintained for the release as well." Times are Australia/Melbourne. Read live 15:45 to 15:50 unless a line says otherwise. One line per item: done only with its proof beside it. **S2-Build owns this file from now on** and writes each result here.
+
+The live project is the one the website, Zoho and the Portal already read. The release on Saturday 2 January, 18:00 is therefore a go on the running system, not a move to another one.
+
+## A. Platform
+| # | Item | State | Owner | By |
+|---|---|---|---|---|
+| A1 | Federation's nine tests on reader 24c8a16be9c8 | 8 of 9; entry part of test 5 needs one reading | S2-UniAdmit, S2-Build-2 | Fri 19:30 |
+| A2 | Rehearsal 2, every field | not started | S2-Build | Fri 20:00 |
+| A3 | `ReaderGate-EnglishField` | named 15:50 | S2-Build | Fri 19:00, or after the rehearsal |
+| A4 | Test cases | 31 of 41 | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
+| A5 | Go or no go, every open fault by name | not started | S2-Build | Sat 15:00 |
+| A6 | Daily start on, Federation only | off | S2-Build | Sat 18:00 |
+| A7 | Second run without a hand | | S2-Build-2 | Sun 18:00 |
+| A8 | Sign-off | | S2-Acceptance, Platform Admin | Mon 4 Jan 12:00 |
+
+## B. Database
+| # | Item | State | Owner | By |
+|---|---|---|---|---|
+| B1 | Every applied migration has its text in the repository | **done:** 3,273 of 3,273, head 20261217231098 | S2-Build again after the last merge | Sat 12:00 |
+| B2 | Two files in `supabase/migrations/` are not in the live history: 20261212092000, 20261213106500 | open: say why each is there, or take it out with the next approved change | S2-Build | Sat 12:00 |
+| B3 | Fresh copy of the live schema in git (workflow "Database schema dump", schema mode, read only) | last one 14 December | S2-Build | Sat 12:00, after the merge stop |
+| B4 | Backups: a daily backup of the last 24 hours is listed; point-in-time recovery on or off | **not known**, no session can see it | Platform Admin | Sat 12:00 |
+| B5 | One tested restore into a throwaway project | **no record of any.** `RECOVERY-RUNBOOK.md` is a draft of 2 November; the database was 4.3 GB, it is 22 GB now | S2-Build-2 brings the plan and its cost ceiling up to date; the Platform Admin says yes to the spend | plan Sat 12:00; restore before or after sign-off by his word |
+| B6 | Scheduled jobs | 23 on, 214 off. 13,033 runs in 24 hours, 1 failed (`rollup-scheduler`, time limit) | S2-Build: one line on that run | Sat 12:00 |
+| B7 | Security findings of Supabase | none at error level. 3 functions open to callers that are not signed in (the three `..._gateway_claim_v1`, by one-time ticket), 24 functions without a fixed search path | S2-Acceptance: are the three safe as they stand. Any change is the Platform Admin's | Sat 12:00 |
+| B8 | Old parts | 243 marked as retiring. **Nothing is removed before 16 January** | | after |
+
+## C. Repositories
+| # | Item | State | Owner | By |
+|---|---|---|---|---|
+| C1 | Main green, no open pull request that is not held | **done:** 6 open (#2747, #2760, #2762, #2765 held; #2539, #2608 later) | S2-Build | hold to Sat 18:00 |
+| C2 | Edge functions live and in git | **done:** 78 of 78 by name; the drift check passed today, 12:24 | S2-Build again after the last deploy | Sat 12:00 |
+| C3 | Merge stop | Fri 18:00, except a fault the rehearsal finds, and A3 | both build chats | Fri 18:00 |
+| C4 | Release mark: tag `v7.4.3` on the delivered commit in both repositories, with the migration head, the reader build and the rollback build in its note | no tag exists | S2-Build | Sat 18:00, after the go |
+| C5 | Admin repository: 18 old records pull requests open (3822 to 8617) | open: is the text on main, then close; if not, join it | S2-Build-2 | Sat 12:00 |
+| C6 | Old branches: about 2,000 in Pilot | list only: merged, parked, unknown. **Nothing is deleted** without the Platform Admin's own yes; parked ones are kept | S2-Build-2 | after 4 January |
+
+## D. Documents and the way back
+| # | Item | Owner | By |
+|---|---|---|---|
+| D1 | `CURRENT-STATE.md`, module map, SOP mirror, UI map, test register at the delivered commit | S2-Build-2 | Sat 15:00 |
+| D2 | One page: how to go back. Reader 7f3a3edb9bc5; each module's version before; daily start off; who decides | S2-Build | Sat 12:00 |
+| D3 | Website and Zoho: which version each one calls today, from the call log; both sync checks green after the go | S2-Build-2 | Sat 12:00 and 19:00 |
+
+**No go** if one of these is open on Saturday, 15:00: A1, A2, B1, B3, C1, C2, D2, or a wrong value on a feed without a decision. B4 and B5 are named in the go line with the Platform Admin's word on them.

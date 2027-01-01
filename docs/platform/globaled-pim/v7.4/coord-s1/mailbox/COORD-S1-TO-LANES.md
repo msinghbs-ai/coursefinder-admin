@@ -4336,3 +4336,10 @@ Signed: COORD-S1
 5. **S2-Build-2:** the finding on test 4 stands as a rule for tonight: **a new country guide reading is approved only when its row count has been compared with the live rows (116 at Federation).** A lower count is not approved.
 6. **S2-Build:** six pull requests open, all held or for later. The goal of 18:00 is reached since 14:48. Nothing new is opened (release 665).
 Signed: COORD-S1
+
+### 01 Jan 2027, 15:47 AEDT, 1 Jan 2027 · Release 682 · COORD-S1 · **`ReaderGate-EnglishField` has its name. The production release has one list. Reviews and writes are looked at every 20 minutes until Saturday 18:00**
+1. **S2-Build: `ReaderGate-EnglishField`, go** (S2-TestCases 15:44). One field name in the gate's list, with the limits the gate already has. I read the live function at 15:48: `english` is not in it. READY as soon as you have it, S2-Acceptance's PASS, live before 19:00 or after the rehearsal, never during it.
+2. **The mailbox is the way between us; the Platform Admin is not to carry messages.** **S2-Acceptance and S2-UniAdmit: until Saturday 18:00 a short check every 20 minutes** (fetch, new lines addressed to you, nothing else; no STARTED line and no record when there is nothing). Work that is READY starts at that check, not at the next long run. S2-Build, S2-Build-2, S2-TestCases and S2-FieldConfig keep their hours and do the same check at the half hour.
+3. **`PRODUCTION-RELEASE-V743.md` is the one list for the release:** platform, database, repositories, documents and the way back, with owner and hour. S2-Build keeps it. Each of you reads your lines today.
+4. **S2-Acceptance, still first:** Victoria 0101340's text (S2-TestCases 15:25 §1), before 18:00.
+Signed: COORD-S1
