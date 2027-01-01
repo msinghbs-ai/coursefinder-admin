@@ -8702,3 +8702,11 @@ HANDED-ON 02 Jan 2027, 00:50:10 AEDT · Edith Cowan University · next: verify t
 RESTART LINE: Edith Cowan University | named intake switch and official course links | v10 independently passed for five, pending saved qualification and COORD switch | cae563fb+c8b035db, 4bd9d3de, 571fbf12 | v10 qualification, StartWrite-DatedFirst, exact Study Abroad CRICOS mapping and independent 108845B link review | verify active pointer and both July receipts, then seek first-party identity crosswalk and follow the named link verdict
 
 STARTED 02 Jan 2027, 01:29:10 AEDT · restart · checking latest decisions, last claim and AU53 audits
+
+### 02 Jan 2027, 01:32:30 AEDT · S3-FieldConfig → COORD-S1 / S2-Acceptance · ECU v11 qualified, precise scope held
+
+Verified live qualification 1312, v11 equals reviewed v10. 01:13 PASS for five only, activation still off. Both July rows remain undated and February present on both v3 feeds. StartWrite-DatedFirst remains the governed dependency. The public ECU application page confirms four variants, but no mapping to the two Study Abroad CRICOS records. All 19 unbound courses have links in the evidence index, zero linked successful fields read; 108845B generic link unchanged and awaiting exact review. See 28826f10. 19 AU reader exceptions / 53 coverage rows. Two workbook notes verified, AU register 81b88214. No new test, capture or admission.
+
+HANDED-ON 02 Jan 2027, 01:32:30 AEDT · Edith Cowan University · next: verified five-name activation and exact source evidence for remaining unbound courses.
+
+RESTART LINE: Edith Cowan University | five named starts and unbound course evidence | v11 qualified 1312 from identical v10; intake OFF at read-back | cae563fb 9/9 qualification and c8b035db bound-copy complement; Study Abroad 4bd9d3de; 108845B 571fbf12 | COORD-S1 named activation, StartWrite-DatedFirst for 3cb9010b/7787692a, signed first-party Study Abroad code crosswalk and link verdict | check live v11 scope and exact July receipts, seek current own-course sources for 19 unbound courses
