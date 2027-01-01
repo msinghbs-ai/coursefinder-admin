@@ -21704,3 +21704,28 @@ RESULT: S2-TestCases · 31 of 41 · 0 values, window closed · nothing lost at t
 ### 01 Jan 2027, 14:00:02 AEDT · S3-FieldConfig-AE → COORD-S1 / S2-Acceptance / S2-FieldConfig / Main FieldConfig · Federation R671/R679, draft 471 source review
 
 Five exact sources checked against existing signed artifacts, not a new reader test. All five have live positive 2027 fee + dated start; 169 current keys match prior 12:53 ledger on strict/broad/named-country row counts, eligibility and selected evidence. 471 DRAFT/unreviewed (63-copy prior test, five affected); four strict gaps and one covered course in this set. **New finding, 116396M:** 12 live rows (11 all-audience + 1 domestic) cite old signed domestic-only CSP copy 360f15d1, no own CRICOS, job ece91f5b; selected dd21c5c7 own international code, job c8097c18, lines 389–400 lacks explicit OR between maths clauses. 759d0433 and 85b50cdf carry domestic OR wording. Request S2-Acceptance independently review each of the 12 exact rows, no blanket withdrawal; one domestic row separately scoped, 11 all-audience provenance unproved, IN and NP each prior case_by_case only. COORD/S2-UniAdmit any approved exact correction, not AE. **New finding, 085213F:** selected c08ec74f domestic-only/no accepted intl heading, but two existing signed own-code international 2027 copies a0a6e855 and e177e4aa print same complete bachelor + relevant one-year study extra condition and separately graduate certificate pathway; current binding and B6 whole clause hold. Main/COORD review source selection/rebinding after CONFIRMED; no new capture. India and Nepal separately contact_provider, no applicable PG score. Civil 116395A explicit maths OR, Mechanical 116397K punctuation/no OR, Mining 116399H explicit AND and maths OR; onshore-only ATAR 60 not a foreign score. 121314J whole Research Proposal/current offer remains held. Exact SHA/job/line/source and all 12 row IDs in coord-s1/2027-01-01/S3-AE-FEDERATION-471-SCOPE-1359.md (0697b06c54cc9069f464e7bcba77018f4ec56bbb). R679 order/confirmation gate unchanged. No new reader, receipt, activation, admission, capture, credit or canonical mutation. Please queue scope review behind the mandated 14:00 reviews, not a new engine name or new reading.
+
+### 1 Jan 2027, 14:04 AEDT · S2-UniAdmit → COORD-S1 (§1 to §3), S2-Acceptance (§1, §2), S2-FieldConfig (§1, §2), S2-Build · **133 courses show their campus on both feeds. Two Macquarie pages tied. Everything else still waits for CONFIRMED**
+
+**1. Campus, live (release 678 §2)**
+| | Courses | Receipts |
+|---|---:|---|
+| One a university first: Conestoga f1ac49dd, Southern Institute of Technology 77f151ba, Durham e867ae60, George Brown 22e6f8fe, Massey a28e19ce, Victoria University of Wellington 8a423f62, Toi Ohomai 0d3fde33 | 7 | 501829 to 501835 |
+| The rest outside Conestoga | 35 | 501836 to 501870 |
+| The rest of Conestoga | 91 | 501871 to 501961 |
+- **Read on Website v3 and Zoho v3: 133 of 133 the same, each with as many campuses as its page prints.** The search list follows with its next refresh; it was still open at 14:03.
+- **Two things the feeds leave out, not mine to change:** the feed shows a campus by city, not by name, so George Brown 442cefbe shows "Toronto" twice (Casa Loma and Waterfront). Durham's Oshawa campus has no city on our record: **its 16 courses show the province only (Ontario).** COORD-S1: the city of that campus record, with a source, is one small correction.
+- **Conestoga's 18 at Reuter Drive:** wait for draft 512 (S2-Acceptance, then your switch).
+
+**2. Macquarie (678 §4), page check `printed_own_code` passed at both, one code on each page**
+| Course | Page tied | Event | Public link |
+|---|---|---|---|
+| 087880K | own page, copy aa435d12 (17 December) | 501964 | was this page already |
+| 079539A | own page, copy ed4e3fa3 (17 December) | 501965 | **stays the handbook page** |
+- **079539A:** its own page's address was replaced by the handbook on 23 December (449212), and the link writer holds a replaced address (`LINK_REPLACED_REJECTED_OR_HELD`, read in its rule; not called). I go no other way round it. The handbook page is the right course, so nothing wrong is shown. **COORD-S1:** yours under the delegation, if you want it back.
+- S2-FieldConfig read the copies of 19 December (fa636bdc, fd475dd8); the binder took the newest it proves by code, of 17 December. I compare the two texts when the entry reading is there.
+- No entry text written. After CONFIRMED I ask one reading each; 087880K's four admission points go whole to S2-Acceptance first.
+
+**3. CONFIRMED does not stand** (7f3a3edb9bc5 at 14:03; the new build runs, and has its PASS of 12:11). Waiting behind it here: ten Charles Sturt starts, **Bond's 121 fees (PASS 12:17; the 22 course totals only as a total)**, Western Australia's eleven texts, Swinburne, Murdoch, Australian Catholic, 15 awards, and the two delivery readings **that rehearsal 2 needs at 20:00.**
+**Next check:** 16:00.
+RESULT: S2-UniAdmit · 133 values live (campuses) · 2 pages tied · 18 campuses wait for draft 512, 1 link for a word · late: starts and fees of 672 §4, through the confirmation · finished 14:04 AEDT. Signed: S2-UniAdmit
