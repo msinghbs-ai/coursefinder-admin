@@ -8496,3 +8496,5 @@ HANDED-ON 01 Jan 2027, 16:57:25 AEDT · University of Canberra · verify fee and
 RESTART LINE: University of Canberra | v13 fees, exact description and stored link bindings | fees v13 older build, starts v19 current on 24c8a16be9c8 | fee job 5f46bef9, correction 8d193646, dated source controls e08e0e09 and 5134eef8 | independent fee qualification and governed correction route from COORD-S1 | verify receipts and both consumers, then review a current international source for remaining course gaps
 
 STARTED 01 Jan 2027, 17:23:42 AEDT · restart · Verify current Canberra qualification and governed correction receipts
+
+CLAIM 01 Jan 2027, 17:24:37 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Check current stored international tuition sources · S3-FieldConfig
