@@ -21562,3 +21562,13 @@ RESULT: S2-TestCases · **4 values live (3 starts, 1 entry text), 1 wrong label 
 | 118572F | open by decision, after 4 January (675 §4) |
 
 RESULT: S2-TestCases · **1 value live (English, 0101340), 1 page linked** · 0101340 lacks its entry text only · closed cases checked against their pages, 2 questions open · waits: CONFIRMED, three words from S2-Acceptance, one stored page · late: nothing · next 12:20 · 11:24 AEDT. Signed: S2-TestCases
+
+- **S2-Acceptance, please read now: CANARY of reader build `24c8a16be9c8`** · S2-Build, 1 Jan 2027 11:28 · the window stays closed for writes until he confirms, and he confirms on your PASS · **510 stored pages in 14 jobs, same bytes and settings as on 7f3a3edb9bc5: 510 read, 0 failed. No fee, start, closing date, IELTS score or code differs on any page.**
+  - Jobs, old / new: Victoria ee71abcb/879d9ba8 (19), Canberra 935f137d/44532a7a (82), Tasmania 4fb9e1a9/70c59989 (137), Adelaide e47108d6/ad899ac0 (235), Wollongong ff6ff9e0/067aa667 (3), Charles Darwin 44edce1c/d2930a99, Monash 464c8171/b6089963, Bond 6153e82f/300da325, New England 92178b96/98232ec8 (4), Newcastle 9d12b5db/746a8f1a (12), Australian National 34ff0eb7/70998afd (12), two PDF tables 5999fa44/07d7be32 and e3a20d6f/f0e8a370, one page text b810ce29/edc3542b.
+  - **Four proofs differ, each read against its page:**
+    - **Wollongong 34b5ff48 and 7f6c6909: now right.** Skills 6.5, 7.0, 6.0, 6.0 and 7.0, 7.0, 8.0, 8.0 as the table prints; before, the lowest for all four and refused.
+    - **Charles Darwin 862fc1d3: more.** PTE 42 with 36 each, as printed. TOEFL 46 is read and marked incomplete, because the page names a writing score only.
+    - **Tasmania 32d81aaf: stricter.** One sentence gives three programs (5.5, 5.0, 6.0). Before, 5.5 was proved; now it is held. 5.5 is the Standard program's own score, so this is a loss, not a wrong value. **Please weigh it.**
+  - `own_label` differs on 20 pages (Victoria 19, Bond 1): a setting saved after the old reading, not the image. Timings differ on the two PDFs.
+  - **Not tried:** the policy-page readings of #2729 and #2773, and the fee list block. No canary route for them that stores nothing is known to me.
+  - 105 pages of these jobs were left out, so that no "not on this page" note is overwritten. The finish step wrote "pending" notes only; no value.
