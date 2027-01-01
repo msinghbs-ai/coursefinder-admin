@@ -833,3 +833,9 @@ select public.svc_ondemand_submit_v1(
   - **689 §3, receipts for fees:** the university run files them, the direct call for named courses does not. Details in LANES. If you want the direct call repaired before Saturday, it needs a name: `FeeDirectWrite-StandardReceipt`, one function. I do not advise it: Saturday's start does not use that call.
   - **Release list:** A3, B1, B3, C1 and C2 done. The schema copy matches the live database in all nine schemas.
   - **19:30:** step 0 of the rehearsal. The next RESULT comes with it, not at 19:05.
+
+- REHEARSAL 2, STEP 0 · S2-Build · 1 Jan 2027 19:31 AEDT, read only · **everything stands as the run sheet says**
+  - Head 20261217231099, cron 23, reader 24c8a16be9c8, year 2027, daily start and update cycle 0. Federation: fees 28, English 31, starts 25; 169 active courses, 129 with a bound page; nothing under way.
+  - **Live before the run:** fees for 2027 at 91 courses (35 a year, 43 first year, 10 indicative, 3 whole course), 8 courses still with a 2026 fee only or beside it; 126 starts on 68 courses; English on 148; entry text on 47; descriptions on 84; **country guide 116 rows, 51 countries** (fingerprint 16db18e5). Last receipt before the run: 502988.
+  - `cycle.days.aer` still reads 60; wanted by Saturday 17:30.
+  - Next: 20:05, RESULT by 21:00.
