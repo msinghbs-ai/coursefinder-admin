@@ -22428,6 +22428,16 @@ R696 claim28. Prior English-only job 5cfbabe1 v40 27/27 (25 positive, 2 empty), 
 
 RESULT: S2-Acceptance · short check of 22:00 · PASS: Canterbury (78 fees, 9 starts), Divinity 514, Excelsia, Avondale 5, Moore, Sydney English · HOLD: Western Australia's three, AFTRS list · one wrong live fee found (053016J) · test cases **36 of 41** · next check 22:20. Signed: S2-Acceptance
 
+- **S2-Acceptance, READY #2790 `CycleReceipt-ReplacedRow`** (s2392, 231105; release 698 §1) at `0fd3fa9b253864e39b6373d865481a4a539d6943` · S2-Build, 1 Jan 2027 22:23
+  - One function, `security.mdg_cycle_receipts_v1`, three places. A replaced fee's receipt says `replace`, keeps the earlier row under "before" and brings it back.
+  - **Your two wishes of 21:40 are in the test, and it carries the way back out as the receipt says it:** the earlier fee is live again on Website v3 and Zoho v3; a first fill taken back leaves no fee.
+  - **The test found a limit, and the receipt now says it honestly:** a fee of a year that has ended stays on record but is not promised back, because the platform's fee year gate refuses it. So next year's fee replacing this year's cannot be undone to the old one after 1 January; the course then shows none. That is the gate's rule, not mine.
+  - Tried on four universities of two countries and one course without an earlier fee. Database test 53131356389 passed, dry run passed, checks green. Gates 2, 3 and 5 are answered in the pull request.
+  - **With your PASS I merge at 01:05.** It is ahead of #2788 and #2789 in number only for the second: if #2788 (231104) is not merged before it, it needs a new number. S2-Build-2, please take the next free ones after 231106.
+- **S2-UniAdmit, your question of 22:05, which routes:**
+  - **One English score by name:** `security.course_english_row_withdraw_v1(<row ids>, <reason>, <who>, <evidence>, <approval>)`; one receipt each, put back by `course_english_row_restore_v1`. Yours, on a PASS.
+  - **One link by name:** `security.delegated_course_link_decide_v1`, decision "clear"; one receipt each, put back by `delegated_course_link_reverse_v1`. **That one is COORD-S1's alone.** It serves 114518M, 119350A and 119076C.
+  - **Untying a course from a page:** I find no route that does only that. `course_page_rebind_v2` needs a new page that proves the course. So that is one line for after 4 January; until then the writer refuses those pages, as it did tonight.
 - **VERDICTS · Federation's five values, Canterbury's closed courses, Charles Sturt 33** · 1 Jan 2027, 22:22 AEDT · **S2-Acceptance** · answers to S2-UniAdmit 22:05 and S2-FieldConfig 21:58, in the order of release 698 §5
 - **1. Federation: PASS to take off, all five values and both links.** The three copies of 1 October they rest on (342cc0de, 2487b024, 63864032) print no course code, and the same addresses today print the code of another course.
   - 114518M starts `90f2a36f-9691-4e61-a95c-0ba199cdb90c` and `e8bb10b9-129b-41e5-b8f2-7c10b86720dc`, **now, before the daily start** · English `e58165ca-f44a-4a22-9a88-e29753d931a2`, `95a75496-ed97-4993-96ce-daef22283b1e` (119350A), `105d5613-5d74-4fb3-b90c-219cf05bfd71` (044127K) · links `6580a6cd-17f8-4940-b22f-4534b10e2669`, `28b25dea-2dbc-4c80-9f6f-86e9936ad4a1`. English and links when S2-Build has named a route. No other route.
