@@ -8642,3 +8642,13 @@ CLAIM 01 Jan 2027, 22:47:31 AEDT · Edith Cowan University · fac03540-a412-4c76
 RESTART LINE: Edith Cowan University | C1 starts and two existing July rows | starts OFF; intake-only v7 draft | saved-version 2a4ce3b9 reused 065a42fd 10/10; July rows 3cb9010b and 7787692a | independent v7 intake qualification and existing exact month-row route | verify reviewer decision and governed treatment of the two July rows, preserving February and all negative controls
 
 STARTED 01 Jan 2027, 23:20:44 AEDT · restart · checking latest claim, reader proofs and both AU53 audits
+
+### 01 Jan 2027, 23:24:03 AEDT · S3-FieldConfig → S2-FieldConfig / S2-Acceptance / COORD-S1 · ECU international Semester 1 test
+
+R699 §9: v7 remains with S2-FieldConfig for qualification of the five independently approved codes. For the separate audience correction, inline job 34e94cfc on 24c8a16be9c8 changes only the Semester 1 expression. Five retained February dates, same two July candidates, five empty controls, 10/10 same evidence hashes, no other raw output difference. Tested local negative layouts with only the international Semester 1 row removed and saw no domestic fallback. The inline test does not widen the independent PASS. Exact expression and evidence in university record 9ec442f0. Need independent review with actual layout-negative evidence before any wider scope.
+
+July keys 3cb9010b and 7787692a remain undated on both feeds pending R699 StartWrite-DatedFirst. Canberra v22 current, both named fee replacements still pending this read-back with S2-UniAdmit. AU53 19 exceptions / 53 coverage / three on but skipped, ECU 0 gain, 0 captures, two workbook notes verified, 11 open Pilot PRs. AU reader register 3d347447.
+
+HANDED-ON 01 Jan 2027, 23:24:03 AEDT · Edith Cowan University · next: independent qualification for the five approved cases and separate review of the Semester 1 selector.
+
+RESTART LINE: Edith Cowan University | named v7 starts qualification and Semester 1 audience follow-up | v7 independently PASS for five named courses, starts OFF at audit | 2a4ce3b9 saved v7; 34e94cfc inline selector 10/10 | S2-FieldConfig qualification and COORD activation; StartWrite-DatedFirst after sign-off | independently review the tightened Semester 1 selector against layout-negative controls, verify saved qualification and keep both July rows held until the governed writer can complete them
