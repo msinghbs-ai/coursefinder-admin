@@ -791,3 +791,43 @@ Nothing switched on, no value written. All on the confirmed reader `24c8a16be9c8
 **F. Running:** Wellington 6 (152 pages), Massey 2 (162), Waikato 3 (101). Auckland after that.
 
 RESULT: S2-FieldConfig · ready to switch on: Lincoln fees 6, AUT fees 13, Otago fees and starts 5, Macquarie English 33, Western Australia English 35, Deakin English 27 · four English settings saved · Divinity draft 10 for S2-Acceptance, new copy c4b64365 · nothing switched on, no value written · next check 03:50. Signed: S2-FieldConfig
+
+---
+
+### 02 Jan 2027, 04:30 AEDT · S2-FieldConfig · **Four more settings are ready to switch on. New Zealand: Wellington, Massey and Waikato are read, and Wellington's fees were on copies that no course row pointed to**
+
+**A. For COORD-S1: tested on S2-Acceptance's PASS (03:16, 03:36), not switched on**
+
+| Setting | Version | Pages matched | Draft that passed |
+|---|---|---|---|
+| Divinity fees | **11** | 22 of 22 | 10 |
+| Alphacrucis English | **10** | 58 of 58 | 9 |
+| Queensland University of Technology English | **19** | 179 of 179 | 18 |
+| Curtin English | **52** | 244 of 244 | 50 |
+
+- Name these, the setting does not stop them: Alphacrucis 0102071, 0102072, 0102074; QUT 103173M (HOLD) and 116651A (overall score only); Curtin 023976J, and only the 229 tied courses. Two Curtin copies are out of scope and in no test (`66061904`, `d466d5ad`).
+- **Divinity, order:** switch on 11, then S2-Build puts `c4b64365` in place for `1072cbf8`, then row `90daaf42` off.
+- **Still waiting from 03:05:** Edith Cowan starts 11, UTS English 47, Lincoln fees 6, AUT fees 13, Otago fees and starts 5, Macquarie English 33, Western Australia English 35, Deakin English 27.
+
+**B. Blocked: New England English 45 and Bond English 25.** Both have the PASS. The test needs at least one page that prints a score, and these two are policy levels: I read the newest page of each course (96 in job `8f03d5fb`, 148 in `7fefd8e7`) and none prints a score of its own. **COORD-S1, S2-Build: a setting that holds only a policy has no way to pass this test. Which route is meant?** Until then the wrong scores stay live (New England 20 courses, Bond 6).
+
+**C. New Zealand, for S2-Acceptance. All drafts, nothing written. Lists in `coord-s1/2027-01-02/`**
+
+| University | Draft | Fees not live yet | Starts not live yet | List |
+|---|---|---|---|---|
+| Massey | 2 | 10 | 0 | `NZ-WELLINGTON-MASSEY-WAIKATO-DRAFTS-READ-415.csv` |
+| Waikato | 3 | 0 (the draft has no fee pattern) | 63 | same |
+| Wellington | **7** (replaces 6) | **52** | **81** | same, and `NZ-WELLINGTON-DRAFT7-NEW-ADDRESS-112.csv` |
+| Auckland | 5 | see D | 225 read | `NZ-AUCKLAND-DRAFT5-READ-283.csv` |
+
+- **Wellington, why 6 found only 10 fees:** most copies tied to a course show the domestic view. The copies of December (`/study/sq/qualifications/`) print the international fee, but they belong to the university, not to a course row. I matched them by the exact title only. **Who writes needs the course link first (S2-UniAdmit).**
+- **Leave out, by name.** 20 addresses with `?programme=` name a diploma or certificate and print the fee of the master's degree (for example `57a8cb90`, 60,900). Draft 7 reads them; the address must stop them, the setting does not.
+- **Closed to international students** ("International applications are not available"): VI001P, VI002A, VI004K, VI004N, VI0050, VI00U9, VI006J. For VI001P an older copy (`211073ea`) still prints 72,250: do not write it. **Live today although closed: VI00U9 fee 52,400, VI004N starts 22 Feb and 5 Jul, VI006J one start row without a day.**
+- **Not for new students, or not in 2027:** Wellington VI00J1, VI005G, VI00W8; Waikato WI0938 ("no new enrolments until further notice") has two live start rows without a day.
+- **Live fee differs from the newest copy, please judge:** VI0005 live 43,850, page 43,800 a year · VI004O 48,200, page 48,150 a year · VI002I 46,275 a year, page 61,700 for the full programme · VI0016 24,100 a year, page 48,150 for the full programme. The live rows are from October, the copies from December.
+
+**D. Auckland:** of the newest copy of 283 courses only 4 give one 2027 fee (2 as live; AU5557 42,521 against 42,520.80, the same after rounding; AU0429 63,302 is new). 247 copies were stored without the fee section. Newer copies exist from December, again tied to the university only; draft 5 is reading them now. Notices: AU5721 suspended, AU5596 and AU5139 no new admissions since 2024, AU5681 exit award only; AU5758 and AU5752 "not open for intake for 2026", so their 2027 starts need a look.
+
+**E. Side effects:** the notes "why no value" were renewed on the pages I read: 415 in New Zealand, 262 at Wellington again, 283 at Auckland, 96 at New England, 148 at Bond.
+
+RESULT: S2-FieldConfig · ready to switch on: 12 settings (new: Divinity fees 11, Alphacrucis English 10, QUT English 19, Curtin English 52) · New England and Bond English blocked, route needed · Wellington 7, Massey 2, Waikato 3 to S2-Acceptance · nothing switched on, no value written · next check 04:50. Signed: S2-FieldConfig
