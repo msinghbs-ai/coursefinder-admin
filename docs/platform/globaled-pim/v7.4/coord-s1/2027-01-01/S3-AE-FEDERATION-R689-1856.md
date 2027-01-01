@@ -29,3 +29,7 @@ Consequently an AER guide "already decided" or unchanged count does not prove pe
 - Daily settings at live read cycle.days.aer=60, update_on=0, daily_on=0, daily_universities=[]; confirmed build 24c8a16be9c8. PA owns change to 365; agreed S2-Build 17:30 gate actual aer due=0 and queued=0 plus intended list and address cap (new copy bypass); not started or tested. 
 
 Sheet plan: append notes only to Federation entry 2027 G6 and J1023:J1025, Federation 2027 J6, Field Configuration AU53 G19. Preserve the historical cell values and all adjacent data/format/validation. No new qualification or admission. Results sent to S2-Build/COORD; freeze respected. Next after rehearsal: owner result, course-level entry exclusion disposition, compare guide 116 exact digests, all 169 canonical and 147 scoped baseline, 471 named approval review. 19:30–end no Federation DB tests from this lane.
+
+
+## Verification of Sheet update and handover
+01 Jan 2027, 18:58:48 AEDT: native Sheet batch of six narrow note edits succeeded. Re-read all 18 cells in affected ranges: 6 exact intended notes, 12 unchanged neighbours, zero other field differences (value/format/validation preserved). R689 note-only native data and style metadata verified; no browser visual check. University record 6615b29e370933944a9a6d6ab9b95fbf8647bc16; lesson 69f2c46fee4ce8c7e6626736683fdcfd5a82c8e7.
