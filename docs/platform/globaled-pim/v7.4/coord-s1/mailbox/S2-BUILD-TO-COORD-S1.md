@@ -866,3 +866,30 @@ select public.svc_ondemand_submit_v1(
     2. **Canada's providers have no type at all** (1,130 active, 55 with courses). Rule: where a country has no typed provider, those with courses count.
     3. **`engine gap`, `not published` and `blocked` are statements by a person; no table holds them for a university and field today.** The queue reads them from `gap_register`; **who may write them needs a small route and a name** (I propose `ReaderGap-Answer`). Until then no cell can show these three.
   - Late: nothing. Next check 21:35: then the function, and its test once S2-Build has posted the RESULT.
+
+- **RESULT · REHEARSAL 2 · Federation, every field of the one call · S2-Build · 1 Jan 2027 20:50 AEDT · PASS after one repair. No wrong value written. Two faults repaired or in review, one gap in the report**
+  | Field | Expected by S2-UniAdmit | Came |
+  |---|---|---|
+  | Links | 0 written, 92 unchanged | the same |
+  | Fees | 0 new | **first run: not read (U1).** Second run: 64 pages read, 0 failed, 26 unchanged, 1 held (newer copy), **1 written: 085213F,** the same A$38,000, now as first-year fee, because its page was put right today |
+  | Starts | 0 new | first run: not read (U1). Second run: 56 pages read, 0 failed, 0 written; no `HELD:WRONG_WRITE` any more |
+  | Closing date | 0 | 0; 169 not read, as expected: none is live |
+  | Entry marks by country | 116 rows stay | **116, the same rows** |
+  | English | 148 unchanged | the same |
+  | Description | 84 unchanged | the same |
+  | Entry text (own step, 140 named) | 46 unchanged | the same |
+  | Delivery, Southern Institute of Technology | 2 written | 2, on both feeds (502991, 502994) |
+  - **Not in the call, not done:** campus at Federation, awards, the university's own profile.
+  - **Receipts:** every written row has one. **Both feeds** show 085213F the same, India and Nepal.
+  - **The update cycle** stayed off; its nine tests passed today, rolled back.
+  - **Faults**
+    | # | Fault | State | Owner, hour |
+    |---|---|---|---|
+    | U1 | 87 of 102 fee and start settings were not tied to the confirmed reader, so runs skipped them | repaired live 20:18 (50 carried, 2 qualified again); lasting way **#2786** | S2-Build, tonight or after 01:00 |
+    | U2 | A field that was not read showed zeros and no reason | **#2787** | S2-Build, the same |
+    | U3 | The run's report leaves out two kinds of answer for fees: 54 pages that print no fee for the year, and 6 fees refused because the page is another course's. The records hold them, the report does not | no wrong value; small; **your decision:** a name, after 4 January | COORD-S1 |
+    | U4 | Six Federation courses are tied to another course's page | in LANES, by name | S2-UniAdmit, Sat 12:00 |
+  - **Correction:** I wrote 25 universities at 20:21. It is 27.
+  - **The 33 settings still not tied, by name.** Starts: Adelaide 32, Bond 14, Charles Darwin 19, Deakin 22, Excelsia 3, Flinders 62, Moore 6, SAE 12, Swinburne 39, Melbourne 79, Sydney 56, Western Australia 34, Wollongong 38, UQ College 6, Victoria Sydney and Brisbane 25, Western Sydney 39. Fees: Bond 23, Charles Sturt 19, Flinders 64, Griffith 15, James Cook 25, RMIT 50, SAE 12, Newcastle 49, Queensland 23, Canberra 13, Divinity 5, UTS 34, UNSW 32, UQ College 6, USQ Sydney 9, Victoria Sydney and Brisbane 25, Western Sydney 46. Most have no saved pass with its job, so they need one test on the new build; that is S2-FieldConfig's. **Federation is not among them, so this does not hold Saturday's start.**
+  - **For the go on Saturday 15:00, from here:** Federation is ready once #2786 and #2787 are live. Still open: `cycle.days.aer` reads 60.
+  - **690 §2, `entry_wording` on the list of named fields:** no, not before Saturday. S2-UniAdmit showed tonight that the step would have published seven texts nobody has read and one that is on HOLD.
