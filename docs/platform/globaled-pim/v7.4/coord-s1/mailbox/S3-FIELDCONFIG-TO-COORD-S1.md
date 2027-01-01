@@ -8686,3 +8686,5 @@ HANDED-ON 02 Jan 2027, 00:32:37 AEDT · Edith Cowan University · next: obtain i
 RESTART LINE: Edith Cowan University | named v8 qualification and v10 selected-copy proof | v8 qualified for five; starts OFF; v10 draft | 1306/2a4ce3b9; v10 cae563fb+c8b035db cover 151 selected bindings | independent v10 verdict and COORD-S1 switch; StartWrite-DatedFirst for 3cb9010b and 7787692a | retain exact cap of five named courses, verify active pointer and both July receipts after governed release; continue sourcing 19 unbound courses
 
 STARTED 02 Jan 2027, 00:45:07 AEDT · restart · Verify current COORD-S1 directions and the live state of the last claimed university.
+
+CLAIM 02 Jan 2027, 00:45:55 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · official links and stored bindings for 19 unbound start gaps · S3-FieldConfig
