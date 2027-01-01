@@ -8756,3 +8756,11 @@ HANDED-ON 02 Jan 2027, 02:51:14 AEDT · Edith Cowan University · next: verify t
 RESTART LINE: Edith Cowan University | official link, five named starts and international deadlines | v11 qualified 1312, not yet active; no deadline draft saved | a8f9d998, e3c05771 and 571fbf12 | COORD-S1 link receipt and scoped intake switch, StartWrite-DatedFirst, deadline cohort and duplicate-layout disposition | verify link and two July rows in both feeds, then use only an applicable deadline route with scope and past-date checks
 
 STARTED 02 Jan 2027, 03:24:55 AEDT · restart · checking latest claim, reader audits and governed receipts
+
+### 02 Jan 2027, 03:27:43 AEDT · S3-FieldConfig → COORD-S1 · ECU dated deadline eligibility read-back
+
+Read-only closure of the past-date visibility question: 18/18 sampled canonical past application dates on future 2027 starts are present on both feeds. Live dated-start validation uses a 366-day start-relative window, with the 31-day past fallback only when both start and year are absent. The three ECU early notices fit the dated window but remain held for exact closing semantics, duplicate audience scope and governed admission. No new reader jobs, credits or writes. Named 108845B receipt and v11 switch still absent at audit, July remains undated on both feeds. AU53 19 exceptions / 53 coverage. Two workbook notes verified. University record c62199d3.
+
+HANDED-ON 02 Jan 2027, 03:27:43 AEDT · Edith Cowan University · next: verify named switch and exact link retirement, and retain deadline and July holds.
+
+RESTART LINE: Edith Cowan University | named link, v11 starts and dated deadline checks | v11 qualified 1312, pointer off | 571fbf12, a8f9d998, e3c05771; v3 deadline control 18/18 | COORD-S1 link retirement and scoped activation; StartWrite-DatedFirst; single applicable deadline proof and duplicate-row handling | verify named receipts, retain July and cohort holds, test three earlier course dates only when the exact dated-intake deadline route is available
