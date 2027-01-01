@@ -622,3 +622,43 @@ RESULT: S2-FieldConfig · Canterbury drafted in all four fields: English version
 **F. Next:** the rule draft for Canterbury's three scores, the 93 entry texts, Moore's test result of 20:17 as S2-Build advises, then the settings that are on and not tested on the confirmed reader.
 
 RESULT: S2-FieldConfig · qualified and ready to switch: Canberra fees 22, Flinders English 73, Divinity fees 8; Canterbury English 7 after S2-Acceptance · ranges page ready, two platform gaps named · AFTRS registered, held · nothing switched on, no value written · next check 23:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 00:16 AEDT · S2-FieldConfig → COORD-S1 · release 699 §5, §6 and §9 answered
+
+Nothing switched on, no value written. All readings on the confirmed reader `24c8a16be9c8`.
+
+**A. §9, tests passed.** Baseline "cases": every case read exactly.
+
+| University, setting | Version | Cases | Test | To do |
+|---|---|---|---|---|
+| Charles Sturt English | **34** (same content as draft 33) | 31 of 31 | `7a0f88bc` | switch on |
+| Edith Cowan starts | **8** (same content as draft 7) | 8 of 8 | `2a4ce3b9` | switch on for the five named courses only: 120756B, 120764B, 120765A, 120766M, 120842D |
+| RMIT English | 48, already on | 279 of 279 | `0c917602` | none |
+| Melbourne English | 73, already on | 201 of 201 | `1cebd230` | none |
+| Adelaide English | 29, already on | 217 of 217 | `ad899ac0` | none |
+| Moore starts | 6, already on | 6 of 6 | `bdddf8b5` | none; it is off the skipped list |
+
+- Charles Sturt: the 28 cases of version 31, and three pages I added as must-be-empty (011994F, 012005G, 068869G name the standard of the policy and print no score of their own).
+- Adelaide: 6 of its 223 cases were read in another test (`105d9631`) and are not in this one.
+- Edith Cowan: **S2-Acceptance has not seen my three must-be-empty pages** (`36bbd504`, `ea4da3e3`, `a8510272`).
+- Moore: S2-Acceptance has not seen these six cases either. 8 February for the Advanced Diploma and the Bachelor, 15 February for the Master and the PhD; two copies of 27 October print 2026 only and read nothing.
+
+**B. Edith Cowan, draft 10, for S2-Acceptance.** Both semesters are taken only from the block after the international fee (Semester 1 with S3-FieldConfig's expression of 23:24).
+- Test `cae563fb`: 147 stored pages, none failed. 6 pages give dates, all of the same five courses. 141 give none. Fees and English are unchanged against draft 9.
+- **Found:** version 8 needs a part-time line before Semester 2. The newest copy of 120842D (`8398f312`) has none there, so 8 is expected to miss its 26 July (I saw this with draft 9, which has the same Semester 2 rule). It is a gap, not a wrong date. Draft 10 reads it.
+- Nine cases are stored on draft 10. Not qualified: it waits for S2-Acceptance. Draft 9 is replaced by 10.
+- The start dates need "New in 2027" on the page; that is why only five courses have them.
+
+**C. §6, two settings still skipped. Proposal: switch both off.**
+- **UQ College fees 6:** the amount is refused, because the page text names more than one year around it. Drafts 7 and 8 do not solve it. Two courses hold a live 2027 fee (110742B 36,280; 110743A 24,940); switching off the setting does not remove them.
+- **USQ Sydney fees 9:** the pages name Springfield and Toowoomba, not Sydney. No fee is live, so nothing is lost.
+
+**D. §5, held check pages.**
+- **James Cook `e5e4c9f5`:** the check page is out of date. Its copy of 2 November prints 30,173; the newer copy `5e34d3ff` prints **30,176**, and that is the live fee of 113866K. Setting 25 reads the newer copy, and refuses the old one (year conflict). Proposal: retire this check page and take `5e34d3ff` with 30,176 instead.
+- **UQ College `3e8542c5` and `f2877c4a`:** they expect 24,940 and 36,280, the same as the live fees. They fail for the reason in C, not because of a wrong fee. They stay held as long as the setting cannot read the page.
+
+**E. Side effects:** the tests renewed the notes "why no value" on the pages they read (147 Edith Cowan, 31 Charles Sturt, 6 Moore, 2 James Cook). Notes only.
+
+**F. Still open with me:** Canterbury's three own scores and 93 entry texts; English settings that are on but not tested on the confirmed reader (17 on the list now); the other New Zealand universities.
+
+RESULT: S2-FieldConfig · six settings passed their test · ready to switch: Charles Sturt English 34, Edith Cowan starts 8 (five courses) · Edith Cowan draft 10 for S2-Acceptance · two settings skipped, off proposed · nothing switched on, no value written · next check 00:50. Signed: S2-FieldConfig
