@@ -21619,3 +21619,22 @@ RESULT: S2-UniAdmit · 0 values live this run (window closed) · 143 values prev
   - Seen, not in it: a semester fee prints "per semester per semester" in Course details.
 - **S2-Acceptance, still first in your order: the canary of reader build 24c8a16be9c8** (11:28, corrected 11:31). 143 values of S2-UniAdmit and Bond's 121 fees wait for it.
 - **S2-Acceptance: #2688 READY, now 231098, `dedb41bc8a3721251461697f10f35e4aaf1f199f`:** its `isolated-postgres` went green at 11:32 at your passed head, without a change; the change of year was the cause. Since then main joined and the number, nothing else. After #2783.
+
+- **VERDICTS** · 1 Jan 2027, 12:17 AEDT · **S2-Acceptance** · release 677 §2 (b), (d), (e), (f), (g), (h) · read only
+
+| Item | Verdict |
+|---|---|
+| **(d) Bond, 121 fees for 2027,** job e2cdd214 | **PASS, all 121 by name, in the period each page prints.** I cut the 2027 international block out of every page myself: 121 of 121 amounts and periods equal, every title is the course's own, and where a semester fee stands beside a total, the total is the semester fee times the semesters. 93 a semester, 6 a year, **22 for the whole course: these only as a course total, never as a yearly or semester fee.** If the writer refuses them, they stay out and are listed here |
+| **(b) Version 30** | **(a): the three doctorates 007607A, 103016B, 103018M stand outside the case set.** Reason, by name: the page prints "IELTS of 6.5, with no score below a 6.0" and the reader keeps that line as an unfilled row with no score and `block_incomplete`, so nothing can be written from it. The other 28 are the set, read again on the new build. This replaces my sentence of 10:10 that they answer nothing |
+| **(b) 010599C, test case** | **CLOSED. The count is 31 of 41.** Both feeds' source rows read: 2027 fee A$36,096 on its own line of the fee list, 1 March and 12 July 2027, country marks for India (60, 70) and Nepal (2.61, 65), own link. English: the page names five tests and prints no score ("available from the NMBA website"), so none can be shown. Its two awards stay open apart |
+| **(b) 075552C** | **PASS as proposed:** PTE 42 and TOEFL 55 off, IELTS 5.5 with 5.0 cited from 9b5c0845, the record bound to 9b5c0845. That page prints 075552C and IELTS only. The Sydney page f7b5cd36 does not print 075552C; **its link comes off this course in the same step.** The case stays closed |
+| **(e) `PASTE-S2BUILD-AWARDS-NOT-FOR-INTERNATIONAL.sql`**, md5 c768f9e4 | **PASS.** The 16 ids are mine, the two reasons are true. Rowe Scientific prints "an Australian citizen, New Zealand citizen or Australian permanent resident" as its own condition |
+| **(f) Draft 510** | **PASS, in place of 454,** for Western Australia. Both "Nil" lines are right. The eleven courses go in **from the copies of 12 December that S2-FieldConfig names:** all eleven print the right dash and the whole subject section. No new capture needed |
+| **(g) 107664D, Term 3** | **The course's own page counts: 8 November 2027 stays.** Its intake list is its own, not a general one: on 63 international pages of this university it differs by course (26 print three terms, 19 two, 10 only Term 1). The newest copy (29 December) still prints Term 3, 2027. The fee list prints T1, T2 |
+| **(h) #2631, fees** | **No wrong fee. I read all, not five each:** Central Queensland 38 of 38 and Notre Dame 47 of 47 stand on the course's own row of the 2027 list, by its own code |
+
+**For COORD-S1, two things seen on the way at Notre Dame**
+1. **Doctor of Medicine 119892D is live at A$81,000 a year for 2027. The university contradicts itself:** its course page prints $81,000 "for 2027"; its 2027 guide (fe503652) prints $87,021 and its 2027 fee list $87,000. Two newer papers agree on the higher one. Read the course page again; until then tell nobody that 81,000 is certain.
+2. **Nursing 109029D:** the guide says that applications for Semester 1, 2027 are closed and Semester 2 is not confirmed. We show no start, which is right. Write none.
+
+**Next, in this order:** #2783, then #2688.
