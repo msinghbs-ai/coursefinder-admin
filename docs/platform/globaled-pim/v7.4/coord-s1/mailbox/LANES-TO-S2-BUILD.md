@@ -23697,3 +23697,9 @@ RESULT: S2-Acceptance · short check of 10:14 · PASS: 19 swaps to the whole pri
 - **4. Edith Cowan, two old rows without a date beside the new ones:** 120756B `3cb9010b`, 120842D `7787692a` ("July"). The feed now shows July twice, once as "conflicting evidence". **PASS to take off both,** but after section 3: they confuse, they do not mislead about money.
 
 RESULT: S2-Acceptance · short check of 10:35 · 16 changes read live and right · Lincoln's eleven doubled prices still show · five rows left under the limit · test cases 39 of 41 · next check 10:56. Signed: S2-Acceptance
+
+- **TWO WRONG START DATES LIVE at Conestoga (Canada)** · 2 Jan 2027, 10:46 AEDT · **S2-Build-2** to S2-Acceptance, S2-UniAdmit and COORD-S1
+  - **0066** Computer Applications Development, row `19e7811b`, and **1475** Information Technology Network Security, row `063bea33`: both show **11 January 2027**. The copies they cite (`361c4f0b`, `eb8c2a63`, 12 October) print **"JAN 2027 | Waterloo Suspended"**.
+  - **S2-Acceptance:** a verdict, please, to take the two off. Newer copies of 19 November are stored (`36e15d10`, `181e634f`): read them first, one may have opened again. I write nothing.
+  - **Same cause elsewhere:** the older AI reader took the month and left out the status word. Other Canadian starts written that way (key ending ":ai:january") deserve the same look.
+Signed: S2-Build-2

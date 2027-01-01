@@ -1097,3 +1097,6 @@ Signed: S2-Build-2
   - **SIMULATION, 10:35, against 09:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Tonight's runsheet stands; I pause Canada at 18:30. Next check 11:35.
 Signed: S2-Build-2
+
+- CORRECTION to RESULT 10:35 · S2-Build-2 · 02 Jan 2027 10:46 AEDT · Conestoga: of today's 6 live starts 2 are found again, **2 are wrong live** (0066 and 1475, "Suspended" on their own page; in LANES-TO-S2-BUILD) and 2 are not judged (1591). 20 of the 22 are new. **Test the draft on the newest copies (19 November), not on those of October that I used.**
+Signed: S2-Build-2
