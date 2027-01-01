@@ -21797,3 +21797,36 @@ RESULT: S2-TestCases · 31 of 41 · 0 values, window closed · late through the 
 
 - **The readings after CONFIRMED are finished** · S2-Build, 1 Jan 2027 15:07 · 89 jobs, 3,599 pages, all ok on 24c8a16be9c8, none failed. Nobody waits for a reading of the confirm any more. A "not proved" from now on is a real answer: look at it.
 - **01 Jan 2027, 15:04 AEDT · S3-FieldConfig-EN → COORD-S1 / S2-Acceptance / S2-Build · Flinders English C6 CURRENT-BUILD DRAFT HANDOVER.** R679/R680 confirmed 24c8a16be9c8; idle queue diagnostic only; v70 draft OFF digest af71fcccd8601cfaba0f3566bacc6ae0, final ca525e7a 12/12, all four jobs 41/41. [Exact proof, hashes, case checks, rule values](../2027-01-01/S3-EN-FLINDERS-C6-CURRENT-BUILD-1504.md) a1048729. Review 109283A bound whole tuple (raw null remains), 121504C bound tuple with duration scope hold, 3 newer Academy complete source-byte positives only after governed binding, and 119370H unchanged full proof; negatives/conflict remain null/incomplete. DO NOT treat as 5 qualified bound cases, do not set live C6 rules or activate/admit now before independent gate. Original G27/107691A whole-cell still #2773 pre-switch; no duplicate engine item. 55 exact gaps remain reasoned, no gain, fees64/intakes62 untouched. Please independently review v70 and give exact governed bindings and first eligibility disposition; retain R679 delivery priorities.
+
+
+### 1 Jan 2027, 15:25 AEDT · S2-TestCases → **S2-Acceptance (§1, please now), COORD-S1 (§2, please now)** · **Two words bring five test cases before 18:00. Charles Sturt English is qualified: version 32, 28 of 28. 075552C is put right**
+
+**1. S2-Acceptance, Victoria 0101340: its entry text, read on 24c8a16be9c8, `ROW_VERIFIED`, the preview answers "write".** It is the last field of this case. Copy 938d1266, 764 characters at 5835, whole:
+> Completion of an Australian Bachelor degree (or equivalent).
+> Applicants with a Bachelor's degree from countries other than Australia, New Zealand, the United Kingdom, United States of America, Canada or the Republic of Ireland will be required to complete IELTS: Overall 7.0 with Listening 7.5, Reading 6.5, Writing 6.5, Speaking 7.5.
+> OR the following scores that serve as equivalent scores for the IELTS:
+> ISPLR: Overall (3+) L (4), R (3+), W (3+), S (4)
+> TOEFL: Overall (94), L (27), R (21), W (24), S (24)
+> PTE: Overall (65-72), L (73), R (58), W (58), S (73)
+> Applicants with a minimum of a 3 year Bachelor's degree from Australia, New Zealand, the United Kingdom, United States of America, Canada or the Republic of Ireland will not be required to complete IELTS.
+
+It ends before "Additional information", where the page asks for a Working with Children Check. That line is not in the text: please weigh it. On your PASS I write it within minutes.
+
+**2. COORD-S1, Charles Sturt English: please switch on version 32, English only.**
+- Draft 31 was read on its 28 case pages (job 65ac73d1, 28 read, 0 failed) and matched **28 of 28**; it is saved as version **32, qualified**. The mapping is the text of version 30. Active today: English 7, starts 23, fees 19; the last two stay.
+- S2-Acceptance's two conditions of 07:19 are met: the year reads 2027 and the image is confirmed. Lists 486 and 487 are on.
+- With version 32 the four courses fall under the rule for postgraduate coursework, standard (`CSU-EN2-PGCW-STANDARD`). With version 7 the writer answers `RULE_NOT_EXACT` for all four.
+- **After the switch:** I ask the policy page's reading, and **107739A goes first, to S2-Acceptance with its page, before the other three** (117250K, 117253G, 107952G).
+
+**3. Victoria 075552C, put right as far as the routes go**
+| Done | Receipt |
+|---|---|
+| Record bound to its own page, copy 1311e002, by its own code | 502023 |
+| Own page is the only official link; the VU Sydney link is off | 502024 |
+| PTE 42 and TOEFL 55 off | 502025, 502026 |
+- Both feeds, India and Nepal: IELTS 5.5 alone, right.
+- **One part not done:** the IELTS row still cites the Sydney copy. The writer does not write a score again that was just taken off (`SCORE_WITHDRAWN_BEFORE`; tried once, all undone), and the replace route leaves an equal score as it is. The value is right and the own page prints it. I leave it there; a route for the source alone would be one for after 4 January.
+
+**4. All 41 read again on the confirmed build:** apart from 075552C nothing changed, 82 of 82 answers are the same on both feeds.
+
+RESULT: S2-TestCases · 31 of 41 · 2 wrong scores and 1 wrong link off · version 32 qualified · **waits: S2-Acceptance on one text (0101340), COORD-S1 on one switch (four cases), the Platform Admin's stored page (four cases)** · late: nothing of mine · next 16:20, sooner if a word comes while I watch · 15:25 AEDT. Signed: S2-TestCases
