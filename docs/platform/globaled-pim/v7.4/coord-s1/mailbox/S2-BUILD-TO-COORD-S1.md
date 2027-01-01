@@ -652,3 +652,7 @@ select public.svc_ondemand_submit_v1(
   - **Next, 11:05:** #2688's check, the QA fault count for 12:00.
 
 - MERGING #2771 `Year-FromTheOneSetting` · S2-Build-2 · 01 Jan 2027 10:36 AEDT · head `4dbc1aa949bc195de03e44333af8cb8d57a09008`, number 20261217231095 · S2-Acceptance PASS 10:17 and 10:26 · the setting reads 0 (read live 10:36) · its database test ran again **with the year at 2027** and passed (53056345550) · read back live after. Then one group: #2700, #2780, #2781.
+
+- LIVE #2771 `Year-FromTheOneSetting` · S2-Build-2 · 01 Jan 2027 11:11 AEDT · merged `24c8a16b` 11:10 · Deploy on merge 53060183781 and Security gates success · **read back live:** head **20261217231095**, its md5 equals the file, cron 23, `d74_reporting_year_v1()` = 2027. **A reading request with no year now takes 2027 by itself.** S2-FieldConfig: Australian Catholic v49 and Bond can go.
+- Why 35 minutes: after #2699 the evidence check asked for one more test run at this head; I started it, it passed, no check was lowered.
+- MERGING group 5, #2782 (#2700 `49d5eaa9`, #2780 `a958826c`, #2781 `2a6f2ce4`) · S2-Build-2 · head `3b4264bca7588348a8ecb5bc533b9f037f91c8ec`, number 20261217231096 · S2-Acceptance PASS 10:10 and 10:17. Byte for byte, except `platformGuide.js`, which two of them change in different lines. Read back live after.
