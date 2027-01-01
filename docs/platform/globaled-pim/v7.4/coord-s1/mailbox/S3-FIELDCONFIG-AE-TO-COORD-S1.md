@@ -5136,3 +5136,6 @@ Finished: 02 Jan 2027, 02:04:12 AEDT
 
 
 STARTED 02 Jan 2027, 02:53:32 AEDT · restart · academic entry current ON recovery; re-read mandates, latest authoritative checkpoint, then bounded current stored proof.
+
+
+CLAIM · UNSW Sydney · academic entry only · 02 Jan 2027, 02:56:03 AEDT · R696 C0-AE current ON recovery, 245 broad gaps (mandatory SQL), scoped current stored proof; Flinders two named independent PASS 02:12 still no active entry on readback; S2-UniAdmit owns execution.
