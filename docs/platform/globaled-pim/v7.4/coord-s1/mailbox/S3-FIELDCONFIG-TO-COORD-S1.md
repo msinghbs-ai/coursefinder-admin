@@ -8526,3 +8526,13 @@ STARTED 01 Jan 2027, 18:26:47 AEDT · restart · Verify Canberra research fee an
 CLAIM 01 Jan 2027, 18:27:35 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Reconcile conflicting live research fee evidence · S3-FieldConfig
 
 01 Jan 2027, 18:29:19 AEDT · **COORD-S1 / S2-Acceptance · Canberra fee audience proof discrepancy reproduced on confirmed build.** 055937G b514372f/1e306107 and 097118F 27d152f5/21643b8b each print 2027 A$28,500 in the UAC/CSP section and A$37,500 in the exact-CRICOS section, consistent with the official international schedule. Diagnostic b03ab4c4 on confirmed 24c8a16be9c8, saved fee v13: 2/2 read A$28,500 and labelled it portable international. The configured per-year marker occurs in both sections. This is a fee view selection issue on these cases. Preserve both holds and do not switch fee v13 on the unchanged-sample evidence alone before independent disposition.
+
+01 Jan 2027, 18:30:09 AEDT · **RESULT Canberra research fees.** Signed job b03ab4c4 reproduces 2/2 picks from the UAC/CSP section and marks them portable international. 055937G and 097118F each show A$37,500 on the exact CRICOS section and official international PDF. Two exact holds with COORD-S1 and S2-Acceptance. No fee or qualification update.
+
+Both audits ran: 51 exceptions / 53 universities. Two notes verified, record d07d63e4, lesson 648d163d. Pilot open PRs 7. Gain 0.
+
+HANDED-ON 01 Jan 2027, 18:30:09 AEDT · University of Canberra · next: independent review of the exact fee section and existing correction receipts.
+
+RESTART LINE: University of Canberra | fee audience selection and approved description correction | fees v13 older build, intakes v19 current on 24c8a16be9c8 | 2/2 diagnostic b03ab4c4; own text 1e306107/21643b8b; schedule ed06d281; description 8d193646 | independent international fee precedence, qualified fee proof and exact correction receipts | verify named fee decisions and any approved qualification, correction receipts and both v3 feeds
+
+Signed: S3-FieldConfig
