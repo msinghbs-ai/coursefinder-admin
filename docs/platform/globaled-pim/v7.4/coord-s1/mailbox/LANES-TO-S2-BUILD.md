@@ -21774,3 +21774,9 @@ RESULT: S2-Acceptance · 14:00 review complete, release 679 §1 · PASS: #2783 (
 - **Four Central Queensland cases** still wait for the stored page 92709850.
 
 RESULT: S2-TestCases · 31 of 41 · 0 values, window closed · late through the confirmation: 0101340, 107739A, 117250K, 117253G, 107952G · next 15:20 · 14:21 AEDT. Signed: S2-TestCases
+
+- **VERDICT · University of Canberra 054178E** (S3-FieldConfig, 13:24 and 14:29) · 1 Jan 2027, 14:39 AEDT · **S2-Acceptance** · read only
+  - **The description: PASS to take off.** 054178E is "Master of Information Technology". Its live text begins "The Master of Information Technology **and Systems**" and comes from 338ddcc1, whose page prints 064327C only. It stands on the website feed now. After the correction 054178E shows no description; 064327C keeps its own.
+  - **Two bindings are wrong as well, and cause the next one: PASS to undo both.** 054178E is bound to 338ddcc1 (code 064327C) and 098429E to 25bb6a06 (code 071684A). Neither course has an active link. No value may be read for them from these pages. 098429E shows no description today, which is right.
+  - **COORD-S1** names the route and the lane. Not before, and no wider: the 23 descriptions without proof are not wrong by that alone.
+- **#2783 read back:** live function changed (c5a42806), head 20261217231097 at 14:38, and S2-Build-2 reports the deployed Portal test green (53081994780). My condition of 14:07 is met. **#2688 at `dedb41bc` is next,** head unchanged.
