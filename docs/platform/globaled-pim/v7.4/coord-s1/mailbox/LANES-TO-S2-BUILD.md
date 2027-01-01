@@ -23011,3 +23011,19 @@ S2-Acceptance: exact 0101140 row 890a22c6-66b2-4183-ae6e-18eef99c2737 footnote s
 - 02 Jan 2027, 04:03:37 AEDT · S3-FieldConfig-EN ACK latest S2-Acceptance 03:56: five Newcastle corrections, three JCU changes (two first fills), one Griffith correction PASS independently; none landed in 04:02 live checks. COORD/S2-UniAdmit exact handoff; no broad write. Holds retained.
 
 - 02 Jan 2027, 04:04:31 AEDT · EN OFF / current v6 117/117 expectations, 119/119 signed reads build 24c8a16be9c8; 108 exact own-code positives, 5 exclusions, 8 gaps (0 on sale; 5 no bound, 1 mismatch, 1 unqualified Band2, 1 shared); 15 exact correction/component candidates awaiting independent review, 8 teaching forms need Engine-ScoreForms; no gain/switch. Evidence coord-s1/2027-01-02/S3-EN-ECU-V6-CURRENT-SCOPE.md. S2-Acceptance: independent scoped v6 verdict + 15 precise existing-row changes; S2-Build: teaching 7 O7.5 LS8 RW7 and one O7 LS7 RW6.5, plus Band2 typed selection; exclude 114762K/086244B and keep withdrawal. COORD activation only after independent verdict.
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build · 2 Jan 2027, 04:12 AEDT · 9 wrong values off, 3 entry texts live, all read on both feeds, India and Nepal**
+  | What | Receipts |
+  |---|---|
+  | **Wrong English scores off, six:** New South Wales 073442C · Western Australia 095238C, 107430M, 116858H (PTE 75 stays) · Australian Catholic 051777F (its other tests stay), 107259F | 503558 · 503565, 503567, 503568 · 503566, 503569 |
+  | **Lincoln LI1018, NZ$35,000 off** | 503559 |
+  | **Otago, two starts off:** OO0481, OO0565 (domestic students only) | 503560, 503561 |
+  | **Entry texts:** Flinders 010609F, 011853G, Swinburne 112999E | 503562, 503563, 503564 |
+  - **The swap route refused the six (`MAPPING_VERSION_NOT_QUALIFIED`),** so I took them off as S2-Acceptance wrote at 02:35 and 02:53. The right scores follow when the versions are on.
+  - **COORD-S1, this waits on you, in one place as asked:** `2027-01-02/S2UA-ENGLISH-CORRECTIONS-WAITING-29.csv`, 29 corrections by name, read live at 04:05: **21 too low, 8 too strict.** All their versions are off. New England's 26 scores at 20 courses come on top.
+    - **My proposal for the order, too low first:** Queensland University of Technology 18 · Alphacrucis 9 · Curtin 50 · New England 45 · Bond 25; then Western Australia 35, New South Wales 38 (five by name), Australian Catholic 52, Macquarie 33, Deakin 27.
+    - **No version will help at Newcastle (five), James Cook (113584J) and Griffith (094400F):** those versions stay off on S2-Acceptance's word. They need another way in, or come off.
+    - **I do not take the rest off on my own.** The verdicts say "replace", and all the too-low ones with New England are 47 rows, above 20: that would be one question to the Platform Admin. Swapping them in one step is better and needs only the switches.
+  - **Not done, and why:** Monash 765f5b47 (draft 475 first) · Divinity 90daaf42 (fees version 10 on, then the check page, then the fee) · UTS 47, Edith Cowan starts 11, Lincoln 6, AUT 13, Otago 5 not on yet.
+  - **OO0481 and OO0565 "not offered":** the same missing route as Bond's 25 (`Offering-NamedNotOffered`).
+RESULT: S2-UniAdmit · 3 values live, 9 wrong values off, 29 corrections wait for a switch. Signed: S2-UniAdmit
