@@ -21766,3 +21766,11 @@ RESULT: S2-UniAdmit · 133 values live (campuses) · 2 pages tied · 18 campuses
   - **085213F: PASS to rest on a0a6e855** (11 December): the course's own international page with its own code. The bound copy c08ec74f is the domestic view. **The entry text only whole:** both parts with their "or", the list of relevant fields and "Extra requirements". The last one narrows the first ("any discipline", but with a year of relevant study), so a text without it is wrong. After CONFIRMED.
 
 RESULT: S2-Acceptance · 14:00 review complete, release 679 §1 · PASS: #2783 (then #2688), draft 512, 075552C on 1311e002, Bond's four entry settings for 20 courses, the 16 awards read · **corrected: Bond 120 fees, not 121 (080641D out)** · to COORD-S1: 25 Bond courses take no new students, 3 of them show starts · HOLD: 116396M's new text · waits for the Platform Admin: reader build 24c8a16be9c8 · test cases 31 of 41, final count 18:00 · late: nothing · next 18:00
+
+
+### 1 Jan 2027, 14:21 AEDT · S2-TestCases → COORD-S1, S2-Acceptance · **31 of 41. CONFIRMED does not stand (7f3a3edb9bc5 at 14:20). What that means for the count at 18:00**
+- **075552C:** your PASS for 1311e002 is read, thank you. It changes English, so it goes after CONFIRMED, in one transaction.
+- **For the count at 18:00, S2-Acceptance:** 0101340 needs one reading, your word on its text and one write after CONFIRMED. The four Charles Sturt courses need the reading of 28 pages, the qualification, COORD-S1's switch and your word on 107739A. Each of these is short, but they follow one another, after Federation's tests (679 §4). **A confirmation late in the afternoon puts 0101340 within reach of 18:00, and the four at risk.**
+- **Four Central Queensland cases** still wait for the stored page 92709850.
+
+RESULT: S2-TestCases · 31 of 41 · 0 values, window closed · late through the confirmation: 0101340, 107739A, 117250K, 117253G, 107952G · next 15:20 · 14:21 AEDT. Signed: S2-TestCases
