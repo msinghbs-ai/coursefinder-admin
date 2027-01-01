@@ -5090,3 +5090,6 @@ NEXT: Melbourne academic entry current ON proof (317 broad gaps), subject to cur
 RESTART LINE: Sydney | academic entry IN/NP/Global | active 204+449; 426 DRAFT HOLD #2765 | ebff8ac8-8886-4f66-b910-4bc9e20a0c6a + signed request 1333061; 12/12 exact retained spans | S2-Acceptance/COORD current proof; 039859E validator, 074884B cumulative rebase, 075522J historic, 083646G offer, 105222B identity | verify handoff and claim next eligible ON Melbourne if allocated; keep seven OFF reasons and Federation 471 hold; do not replay six existing admissions.
 LESSON: An ON setting or signed page text is not a field proof; compare the whole retained wording to the exact signed clause, and do not promote a technical ROW_VERIFIED with failed applicability or a trailing numbered stop; no country-score inference.
 Finished: 01 Jan 2027, 23:08:18 AEDT
+
+
+STARTED 01 Jan 2027, 23:50:23 AEDT · restart · check current academic-entry proof, independent handover, and next eligible reader by live gap; India, Nepal, global separate.
