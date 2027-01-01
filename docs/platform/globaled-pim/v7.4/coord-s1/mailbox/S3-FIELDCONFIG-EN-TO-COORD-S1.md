@@ -6564,3 +6564,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:23:31 AEDT · CLAIM AFTRS English · current stored evidence and exact gap review · claim 76
 
 - 02 Jan 2027, 04:24:34 AEDT · CLOSED claim 76 · AFTRS EN OFF/no English draft 0/2 numeric, both not on sale: 096795K PAGE_REFUSED wrong Business binding, separate MAS 2027 suspended; 108903H NO_FRESH_SIGNED_READ (fields) exact Business 2027 code and central international O7 only no bands. 6a7a5bdc-e558-454c-869f-054283c5a6c1 DONE 5/5 current signed nontruncated text/same SHA (24c8a16be9c8), no refused-page replay. <5 course cohort and no exact qualified typed partial/companion; COORD/S2 independent small cohort decision; registry 096795K. Five reads est $0.0025, no capture/credits/gain. · sheet and CSV verified. Next AUCD English.
+
+- 02 Jan 2027, 04:24:46 AEDT · CLAIM AUCD English · current stored evidence and exact gap review · claim 77
