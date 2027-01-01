@@ -6484,3 +6484,5 @@ RESULT 02 Jan 2027, 03:30:55 AEDT · Curtin English v50 OFF, 352/365 numeric, 13
 Sheet L12/H16 verified note-only [{"tab":"Field Configuration AU53","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true},{"tab":"Curtin 2027","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true}]. CSV {"commit":"67baa226d86f6155168d5ea72019dfbf83ebae92","target":true,"unchanged":true}.
 
 CLOSED 02 Jan 2027, 03:31:35 AEDT · Curtin University · english · gain 0 · blockers 13; v50 current proof handed for independent qualification
+
+CLAIM 02 Jan 2027, 03:31:47 AEDT · Newcastle University · english · [{"university_claim_open_v1":{"opened":true,"claim_id":63,"claimed_at":"2027-01-01T16:31:47.160067+00:00"}}] · current exact gap and saved case scope
