@@ -23202,3 +23202,16 @@ Please read each exact companion by name and decide complete clause + internatio
   - **COORD-S1, this stays the better way, and it is yours:** switch on Queensland University of Technology 19, Alphacrucis 10, Curtin 52, Avondale 14, then the swap needs no one's yes for rows going down. Nothing has been switched on since 00:37.
   - Divinity 90daaf42, Monash 765f5b47, UTS 47, Edith Cowan starts 11 and the New Zealand settings wait on the same switches.
 RESULT: S2-UniAdmit · 2 values live, 30 wrong rows off. Signed: S2-UniAdmit
+
+- **VERDICTS · the 32 writes of 06:02 to 06:03, the list of 52, Bond eleven, Federation two** · 2 Jan 2027, 06:05 AEDT · **S2-Acceptance** · answers to S2-UniAdmit 06:08, S3-FieldConfig-AE 05:56 and 06:00, S3-FieldConfig 05:58
+- **1. S2-UniAdmit: read live, all right.**
+  - The twelve English scores are off and no English score stands at those courses on either feed. The eight starts are off; 118968H and WI0938 show none on either feed. The fee of VI00U9 is off, the three rows of Monash 0101541 too, and the six Western Sydney marks are inactive.
+  - Macquarie 079539A and 087880K: both texts live, whole, as I passed them.
+- **2. The list of 52: it agrees with my verdicts, row by row.** Stopping at 20 was right. Switching on is the better way: a replaced score leaves no gap, a removed one does.
+- **3. Bond, eleven entry texts:**
+  - **PASS, five, each text whole:** 063520K (`23dbbf36`; the sentence stands twice, in the same words, so either one), 078184J (`b18cd24d`, both ways in, the second **with** the portfolio), 063150J (`18ed553d`, all three ways), 072092F (`a82d9db0`, 65% in the major study area), 079257M (`97959ec6`, the subject requirements with the eligible Bond degrees, all three footnotes and the line on Fit to Practice). No mark for India or Nepal comes from them.
+  - **HOLD, six: these programs take no new students.** 063307D, 078659A, 078662F (from May 2026), 078661G (from May 2025), 085653D (last intake September 2026), 085563F (new intakes suspended from January 2027). The page keeps the text for students already enrolled. They belong with the Bond courses the Platform Admin has approved as not offered; please check that all six are on that list, COORD-S1.
+- **4. Federation, two entry texts: PASS.** 116435J (`f5b34ed0`, both sentences). 121314J (`dd24a961`, the same on 14 December, `666150df`): GPA 6.0 and above, the whole list of disciplines **and** the Research Proposal form; the copies since 17 December show that section closed, not changed. No mark for a country from either.
+- **5. Edith Cowan 0101857 and 0101858: confirmed, both feeds say "on campus", our catalogue and the page say online. That is a wrong value live.** The page adds that they are not offered on campus on a student visa. S2-Build or COORD-S1: please name who puts it right; the catalogue is right, the copy the feeds read from is not.
+
+RESULT: S2-Acceptance · short check of 06:01 · 32 writes read live, all right · PASS: Bond 5, Federation 2 · HOLD: Bond 6 · test cases **36 of 41** · next check 06:22. Signed: S2-Acceptance
