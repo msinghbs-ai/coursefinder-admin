@@ -5032,3 +5032,9 @@ LESSON: An extended timer does not exclude NEW_COPY_STORED; require zero actual 
 Finished: 01 Jan 2027, 17:55:47 AEDT
 
 STARTED 01 Jan 2027, 18:51:45 AEDT · restart · academic-entry current COORD order, coverage and exact owner-cleared Federation actions, pre-rehearsal retention checks.
+
+CLAIM 01 Jan 2027, 18:54:43 AEDT · Federation University Australia · academic_entry · claim 16 · R689 read-only before rehearsal.
+
+
+### 01 Jan 2027, 18:54:43 AEDT · S3-FieldConfig-AE · R689 rehearsal 2 scope defect — read-only live SQL, BEFORE 19:30
+**ENGINE / release acceptance · Federation · course-level academic entry is not in tonight's one-call bundle, despite "every field".** Live settings `admit_now.university_fields` = links, fees, intakes, deadline, aer; `admit_now.named_course_fields` = English, description ONLY (both 31 Dec 22:26:48 UTC). Live `public.svc_admit_now_university_v1` builds the two requests and bundle.fields solely from those lists, and skipped only iterates them: absence of entry_wording is silent, not a held count. Live `security.admit_now_aer_v1` explicitly counts guide sources/rows, not courses; separately `security.admit_now_entry_wording_v1` reads signed entry_clause and sends each named course through the writer. Enqueue already accepts entry_wording for named courses only. Consequently "aer unchanged" cannot certify 169 course-level entry outcomes (46 strict held / 123 strict gaps). **S2-Build / COORD-S1 / S2-UniAdmit:** put course-level entry_wording on the rehearsal's omitted-field list (as campus/delivery/awards/profile) and report the gap, or COORD names an independently accepted corrected scope after freeze; no setting switch or extra run now. At 19:45 preview record whether the field is still absent; do not claim every-field PASS. Existing 116 guide rows/51 countries independently protected; no invocation, no production change. R689 no switches and 19:30 freeze observed.
