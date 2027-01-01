@@ -40,3 +40,6 @@ Native read-only gate all 187, initially 51 NO_SIGNED_READING. Existing callback
 - **Eight research star holds**: 115564H, 115566F, 115563J, 115562K, 115574F, 115570K, 115569C, 115573G. 085296J blank rank; 113700K positive text is domestic, native AUDIENCE_DOMESTIC. No promoted rows.
 
 All 187 exact gaps remain at the snapshot; no new canonical admission or switch, no admission receipt or independent consumer check. University ON label NOT whole-university qualification. Preserve previous approved rank rows, distinct country matrix proposals and earlier withdrawal/holds. Sheet update proof follows.
+
+## Sheet receipt
+02 Jan 2027, 04:11:57 AEDT: Macquarie entry 2027 G6, Macquarie 2027 F6, Field Configuration AU53 G10 note-only. Native 3/3 exact readback, 27/27 non-note properties unchanged, 24/24 neighbours unchanged. Visual render not performed (note-only; values/format unchanged). 
