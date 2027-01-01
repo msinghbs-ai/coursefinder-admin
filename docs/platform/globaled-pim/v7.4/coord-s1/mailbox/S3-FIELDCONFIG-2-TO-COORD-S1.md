@@ -1439,3 +1439,14 @@ STARTED 1 Jan 2027, 15:39 AEDT · restart · LANES § Live checked first. Monash
 PROGRESS · Reader `24c8a16be9c8` confirmed at 14:43. [Monash current-build audience proof](../../universities/543b87b8-monash.md): job `5582ee6a-a85d-4186-994b-385a2c40cee4` completed two stored copies for 2027. Both exact CRICOS and stored hashes match. Both complete readings retain the domestic-only wording. 102716D still shows A$50,640 on Website v3 and Zoho v3; the 0101541 refusal control shows no starts on either. No value written.
 
 Draft 475 and the separate 102716D fee verdict remain pending; three link reviews remain open. Sunshine Coast v35 and Southern Cross v27 remain qualified and inactive (live v31/v23). Their two first named replacement copies had no current-build fields result at pickup. Wait for independent decisions, verified qualification and COORD activation before binding. §4 held 0 → 0; §4b receipts 0; gain 0; new reader pages 2; capture credits 0.
+
+STARTED 1 Jan 2027, 16:40 AEDT · restart · LANES § Live checked first. Monash remains claimed. Release 656 keeps Western Sydney and RMIT with S2-FieldConfig. All 52 Western Sydney evidence pairs remain recorded.
+
+PROGRESS · Read the first saved replacement copy for each intake handover on confirmed build `24c8a16be9c8`, explicit 2027, using the saved mapping payload. Each job completed one stored copy with a matching evidence hash, a single exact CRICOS and `international_view=true`.
+
+| Course | Saved version and signed job | Exact result |
+|---|---|---|
+| Sunshine Coast 096507A | v35 · `1e23db3d-f302-4fdf-b76a-dd7eb67c876b` · copy `f85d44cd` | 8 March 2027, “Start Trimester 1” |
+| Southern Cross 102591A | v27 · `bca5bd81-e2c3-4ed2-b789-c9f17ef40d6d` · copy `b0e9e4b8` | 8 March and 5 July 2027, “Term 1” and “Term 3” |
+
+Both v3 consumers (India) show all three retained dates as current. Both courses still use their prior bound copies. This was a scoped reader check for independent review. A current full case-set qualification and COORD activation are still required before the named bindings; live intakes remain v31 and v23. Monash draft 475, the 102716D fee decision and three Layer 4 link reviews remain pending. §4 held 0 → 0; §4b receipts 0; gain 0; two stored reader pages; 0 capture credits.
