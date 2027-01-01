@@ -8512,3 +8512,5 @@ RESTART LINE: University of Canberra | research fee conflicts, fee v13 and exact
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 17:53:03 AEDT · restart · Check exact correction and fee receipts for the last claimed university.
+
+CLAIM 01 Jan 2027, 17:53:56 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace the 2027 research fee schedule's exact registered course keys and signed proof.
