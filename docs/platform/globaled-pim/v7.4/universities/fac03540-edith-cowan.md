@@ -447,3 +447,21 @@ Read-only benchmark: Website and Zoho v3 retained the canonical past application
 Source refinement using existing signed jobs a8f9d998 and e3c05771: each of the eight course pages contains matching repeated Early closing date notices with the advisory wording recommend you apply. The university's central page has a matching early-date table within its international application section, with course-code matching. The three past course dates precede every standard cohort cut-off; do not infer a hard course deadline from repeated advisory notices alone. The other five remain cohort-dependent. Scope, exact hard close, duplicated layout and governed write proof remain outstanding. The known test only resolves the display/window question. No new reader job, capture, activation, retirement or admission.
 
 Edith Cowan University | named link, v11 starts and dated deadline checks | v11 qualified 1312, pointer off | 571fbf12, a8f9d998, e3c05771; v3 deadline control 18/18 | COORD-S1 link retirement and scoped activation; StartWrite-DatedFirst; single applicable deadline proof and duplicate-row handling | verify named receipts, retain July and cohort holds, test three earlier course dates only when the exact dated-intake deadline route is available
+
+### 02 Jan 2027, 03:52:03 AEDT · S3-FieldConfig · v11 intact across five newest stored course copies
+
+02 Jan 2027, 03:52:03 AEDT · Edith Cowan intake v11 · Current-build job c99ca87d verified four previously unread newer copies. With the existing 120842D result from cae563fb, all five newest stored same-URL copies match the selected copies exactly on intake outputs and own CRICOS. February 22 on all five; July 26 only on 120756B and 120842D. The two July rows remain undated and the named switch is pending.
+
+Job c99ca87d-f46a-4538-9e93-07cd92144d24 complete 4/4 on 24c8a16be9c8, exact saved v11 SHA ba50fa36cadd13a3e61f13ef7936d81b63b56de4608c2b9794be4e7c66ebf0b2, verified in the manifest. Zero failed, zero capture. The fifth is 8398f312 from reviewed v10 job cae563fb, on the identical mapping. Candidate equality includes dates, term, year provenance and printed scope from selected and newest stored copies. No claim about a live recapture.
+
+| CRICOS | Current selected copy | Newest stored at same address | v11 dates |
+|---|---|---|---|
+| 120756B | 0a61ccf1 | 93cae2d0 | 2027-02-22, 2027-07-26 |
+| 120764B | 4048d35f | 1c1ba840 | 2027-02-22 |
+| 120765A | e84d5daa | 2f8c2660 | 2027-02-22 |
+| 120766M | 0e3f24d7 | 438c70cb | 2027-02-22 |
+| 120842D | fc99ffb9 | 8398f312 | 2027-02-22, 2027-07-26 |
+
+This extends evidence for the same five named codes only. The two possible July completions concern already dated courses and would add intake dates, not courses with a date. Website and Zoho v3 both still show undated July on 120756B and 120842D, with the February dates preserved. Link b580e438 for 108845B still active and both v3 feeds show the generic category. No link receipt and no active ECU intake module at read-back. No admitted value, capture, mapping or page binding change. Current AU audits 19 reader exceptions and 53 coverage rows; ECU 140/170 dated. Estimated reader US$0.002.
+
+Edith Cowan University | five named intakes, July row completion and 108845B link | v11 qualified 1312, intake switch off | c99ca87d and cae563fb, five newest copies match; 571fbf12 approved link proof | COORD-S1 scoped activation and link retirement; StartWrite-DatedFirst for both July rows; deadline cohort holds | verify governed receipts and both feeds before recording gains
