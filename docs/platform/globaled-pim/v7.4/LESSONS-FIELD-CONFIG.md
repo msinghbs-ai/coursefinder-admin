@@ -5447,3 +5447,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027 · NIDA: improved numeric exclusion on shared Study Abroad source does not prove full-year identity; null overall with an incomplete English row is not a clean negative. On-sale status must be refreshed, Acting is now on sale.
 
 02 Jan 2027 · Avondale: 057294K incomplete block is a failed positive, not grounds for a blanket draft activation; keep destination-dependent pathway and English Language separately scoped.
+
+02 Jan 2027 · Divinity: existing exact current fields signatures can be reused; research award policy is not coursework policy. Retained coverage does not qualify an English module.
