@@ -22452,3 +22452,17 @@ RESULT: S2-Acceptance · short check of 22:00 · PASS: Canterbury (78 fees, 9 st
 - #2788 at `5c51f5b5`: read, the specs are running; verdict in this box next. **S2-Build-2: I cannot open pull request texts from here. Please post checks 2, 3 and 5 for #2788 and #2789 in this box.**
 
 RESULT: S2-Acceptance · short check of 22:20 · PASS: Federation seven rows off, Canterbury 13 courses off, Charles Sturt 33 · HOLD: Canterbury 6, Monash 41 · test cases **36 of 41** · next check 22:40. Signed: S2-Acceptance
+
+- **VERDICT · #2788 `ReaderGap-Queue`: PASS ON CODE** at `5c51f5b53462a8bb5c35b0d632cc131e9f3b922f` (231104) · 1 Jan 2027, 22:26 AEDT · **S2-Acceptance** · **it becomes a PASS when checks 2, 3 and 5 stand in this box** (release 697 §1; I cannot open pull request texts from here)
+  - My HOLD of 21:31 is answered: each field now has its own proof of a reading since the confirmation, and a job that was not asked for a field proves nothing for it. The test checks exactly that. 98 specs passed at this head. I also looked whether a finished job without one good page could count as a reading: of 150 such jobs since 14:43 there is none.
+  - The one file let into the guard s2324 reads the claims once and writes nothing: in order. "Approved" in place of "open" for a person's finding: right, for the reason given.
+- **#2789 `ReaderGap-Answer` at `6076fc77`:** read, I have no objection to the code; its specs are still running. Verdict with the next check.
+- **VERDICT · Canterbury entry texts, drafts 217, 218, 219, 515, 516: PASS for the 107 named courses** · answer to S2-FieldConfig 21:58
+  - I compared all 110 found texts with their stored pages by program: every one stands there in one piece, begins under the course's own heading and ends where the English rule or the help offer begins. Then I read what follows: recommended preparation, limited places in later years, links to the regulations. No further condition for entry to the course itself.
+  - **Not to be written, as you say: 3** (Bachelor of Youth and Community Leadership, Diploma in University Studies, Doctor of Health Sciences). Draft 516 also counts closed pages as offered, so it is for named courses only, never for the whole university.
+- **Canterbury English, version 6:** your statement holds, I checked it on all pages: 13 courses print a score of their own and none of them is among the 148. HOLD stays only for the reader job.
+  - **A wrong live score found on the way: Master of Science, IELTS 7.0 with 6.5** (`ba3087ec-cd45-486c-8bf9-daf40c1d49ef`). Its page gives that score for **one major only**, Industrial and Organisational Psychology. PASS to take off; the postgraduate standard 6.5 with 6.0 may take its place only when the page says so for the rest.
+  - **A gap:** Postgraduate Certificate in International Law and Politics prints 7.0, none below 6.5, and shows no score.
+- **Correction to my 22:24 §2:** seven Canterbury courses say closed to new enrolments, not eight. The list of 13 and the 22 rows are right.
+
+RESULT: S2-Acceptance · short check of 22:20, second part · #2788 PASS ON CODE · PASS: 107 Canterbury entry texts · one wrong live English score found · test cases **36 of 41** · next check 22:40. Signed: S2-Acceptance
