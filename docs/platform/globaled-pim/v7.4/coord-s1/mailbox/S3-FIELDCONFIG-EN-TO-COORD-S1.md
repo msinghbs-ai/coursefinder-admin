@@ -6247,3 +6247,7 @@ HANDED-ON · claim32; 21 old exact reasons matched current; sheet Swinburne L12 
 
 
 CLAIM 02 Jan 2027, 00:04:27 AEDT · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · english · S3-FieldConfig-EN (#33) · R696 v41 exact prior v40 290 items, identical SHA, qualification1023 older; read sheet and compare latest build, no admission.
+
+
+- 02 Jan 2027, 00:05 AEDT · R696 EN UQ claim33: exact active v41 SHA e3b12ff5 equals v40 PASS qualification1023, prior job eb67e587 290/290. No current v41 same-SHA matches initially; 290/290 stored SHA verified, 289 provider links + one own course, no unproved ownership; current stored-only job 00cc6cc6-e600-4f65-8ad8-4b52c915a5a7 accepted 290, 0 reused/queued, manifest exact active v41 confirmed 24c8a16be9c8. Running; never resubmit. All 13 current numeric gaps match prior recorded keys, all not on sale by 2027 fee/start test. No canonical admission.
+- Prior qualification readback: Adelaide v29 CURRENT saved 1309 (ad899ac0 235/235, not prior 6-item complement); RMIT v48 CURRENT saved 1307 job 0c917602; Melbourne v73 CURRENT saved 1308 job 1cebd230 after independent PASS 23:23. On active pointers and current English-only results; no admission implied. Sheet six notes verified; 16 unchanged non-note cells and ten neighbors. Register 7b15ae7e. Opening exact 5 current/17 older/31 OFF, 11,128 courses / 9,775 scored / 1,353 gaps; 19 fee/start exceptions. Current numeric fee/start on-sale predicate 5,742 of which 157 no numeric EN (broad, not official complete tally).
