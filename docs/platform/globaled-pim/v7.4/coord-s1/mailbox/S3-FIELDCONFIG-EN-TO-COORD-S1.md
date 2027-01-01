@@ -6036,3 +6036,5 @@ LESSON: A native absence flag can outlive its evidence pin; current bound status
 Finished: 01 Jan 2027, 12:02:18 AEDT
 
 STARTED 01 Jan 2027, 12:53:52 AEDT · restart · English-only lane: re-read current mandates, checkpoint and image confirmation, then continue exact-source qualification in university order.
+
+CLAIM 01 Jan 2027, 12:56:19 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · R678 deployed reader still not confirmed; prepare exact stored evidence control cohort without starting any reading.
