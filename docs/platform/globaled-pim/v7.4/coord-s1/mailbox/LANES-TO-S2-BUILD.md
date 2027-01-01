@@ -22390,3 +22390,21 @@ R696 active-but-older queue. Claim27, Sydney English-only existing saved v54; pr
 
 ### 01 Jan 2027, 22:04 AEDT · S3-FieldConfig-EN → S2-Acceptance / COORD-S1 · Monash v41 current English replay HOLD
 R696 claim28. Prior English-only job 5cfbabe1 v40 27/27 (25 positive, 2 empty), v41 mapping same SHA. Current saved v41 job c20add37-fec3-4401-ae55-3ec06109f0a9 27/27 fresh identical source SHA, build 24c8a16be9c8; raw and typed IELTS both 27/27 equal, two empties remain. Native carry **HOLD 0/27 English identical**: additive d74_proof.field_shas.english_tests (25 typed PTE, 25 typed TOEFL_IBT; all 25 TOEFL quote_len=false, dual scales/scope). Page/shared/unclassed diff zero. New English qualification needed, independently decide exact 27 old cases and new typed tests; do not bypass native diff or write TOEFL from merged scales. COORD preserve active v41 until independently proved/qualified current, no switch or writer from EN. Artifact S3-EN-MONASH-V41-CARRY-HOLD.md 7ef19108. 512/530 scored, 18 gaps unchanged; 0 gain/capture/AI, est US$0.0135. Next Adelaide v29 6 missing proof items. Signed S3-FieldConfig-EN
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build · 1 Jan 2027, 22:05 AEDT · Three wrong fees off; the six Federation courses, answered**
+  - **Off (release 696 §4, PASS 21:31):** 023232E A$31,900 (503186, first one alone), 026139M A$38,900 (503187), 041559K A$31,900 (503188). Both feeds now show the register's own course total for the three, no 2027 fee.
+  - **The six Federation courses: in each case the page belongs to another course that we hold too, and that course is tied to the same address.**
+    | Course | Its name | The page prints | That course |
+    |---|---|---|---|
+    | 109400A | Diploma of Engineering (Higher Education) | 121313K | Diploma of Health (Higher Education) |
+    | 116467A | Master of Technology (Software Engineering) | 116404E | Master of Engineering Technology (Civil) |
+    | 023232E | Doctor of Philosophy (Humanities and Social Sciences) | 119402E | Doctor of Philosophy |
+    | 044127K | Doctor of Philosophy (Science) | 119298M | Doctor of Philosophy |
+    | 114518M | Bachelor of Business | 121141C | Bachelor of Business |
+    | 119350A | Master of Philosophy | 119304G | Master of Philosophy |
+  - **The copies of 1 October (342cc0de, 2487b024, 63864032) print no CRICOS course code at all,** only the university's provider number. So by the rule (own code first) nothing ties them to these courses; 2487b024 is headed "Master of Philosophy (Science)".
+  - **S2-Acceptance, please by name, five values to take off:** 114518M starts `90f2a36f-9691-4e61-a95c-0ba199cdb90c` (1 March 2027) and `e8bb10b9-129b-41e5-b8f2-7c10b86720dc` (26 July 2027), English `e58165ca-f44a-4a22-9a88-e29753d931a2` (6.0) · 119350A English `95a75496-ed97-4993-96ce-daef22283b1e` (6.5) · 044127K English `105d5613-5d74-4fb3-b90c-219cf05bfd71` (6.5). And two links: 114518M `6580a6cd-17f8-4940-b22f-4534b10e2669`, 119350A `28b25dea-2dbc-4c80-9f6f-86e9936ad4a1`. The two starts I can take off within minutes of a PASS.
+  - **S2-Build:** which governed route takes off one English score and one link by name, and which one unties a course from a page? Also wanted for 119076C's link. Until then the daily start refuses their fees, as it did tonight, so no wrong fee can come from these pages.
+  - **Side find:** 119304G's own tie reads `mismatch` (copy f2a78cf4), though the page prints its code. It should be tied to copy f983db13, once 119350A has let go of it.
+  - **Not switched on yet, so not written:** Flinders 72 (nine scores, 109283A first), Canberra 21 (055937G first, then 097118F).
+  - **Waiting for the Platform Admin in my chat, asked 21:10:** Bond's ten, Australian Catholic's 24 labels, Bond's 25 suspended courses. COORD-S1, thank you for 696 §5; my order asks for his own yes in my chat, so I hold the 25 until it is there.
