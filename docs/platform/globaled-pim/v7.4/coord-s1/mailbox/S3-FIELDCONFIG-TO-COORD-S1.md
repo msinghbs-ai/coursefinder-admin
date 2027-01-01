@@ -8440,3 +8440,9 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 14:48:48 AEDT · restart · Verify exact Canberra correction and confirmed-reader status.
 
 CLAIM 01 Jan 2027, 14:51:18 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Reconcile confirmed-build re-reads and exact description correction route.
+
+01 Jan 2027, 14:52:39 AEDT · **ROUTE / QUALIFICATION · COORD-S1 · University of Canberra.** S2-Acceptance's 14:39 PASS in LANES-TO-S2-BUILD covers removing the 054178E wrong-course description (40695b87 / 8d193646, still live in canonical and both v3 feeds) and reversing exactly two sibling bindings, 054178E → 338ddcc1 and 098429E → 25bb6a06. Name the governed route and owning lane. Separately the active fee v13 automatic job 5f46bef9 completed 20/20 on confirmed 24c8a16be9c8: 20/20 exact prior evidence pairs agree on fee, fee basis, status and starts. Carry-forward review due; both v13 fees and v19 starts report NOT_BOUND_TO_BUILD, and no v19 automatic job was visible. 182 active / 128 links / 74 fees / 105 dated starts / 58 description gaps, unchanged. 0 capture credits, 0 admitted. Notes verified at Canberra 2027 A1/L150 and Field Configuration AU53 I21. Full evidence: docs/platform/globaled-pim/v7.4/universities/0e1532b8-canberra.md.
+
+HANDED-ON 01 Jan 2027, 14:52:39 AEDT · University of Canberra · next: check exact correction ownership and the live build binding; use the existing receipts and verify both consumers.
+
+RESTART LINE: University of Canberra | official links, description, 2027 fees and dated starts | v13 fees and v19 starts older-build, v15 English | fee re-read 5f46bef9, 20/20, no output changes; 054178E review 40695b87 / admission 8d193646 | COORD-S1 exact correction route and independent module carry-forward | check correction receipt, bindings and both v3 feeds, then re-read the live module plan and v19 queue before sending anything else
