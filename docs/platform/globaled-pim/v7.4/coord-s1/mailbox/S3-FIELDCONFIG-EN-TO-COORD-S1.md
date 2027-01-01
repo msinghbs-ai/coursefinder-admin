@@ -6548,3 +6548,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:16:30 AEDT · CLAIM USQ - Sydney Education Centre English · current stored evidence and exact gap review · claim 72
 
 - 02 Jan 2027, 04:17:41 AEDT · CLOSED claim 72 · 02 Jan 2027, 04:17:27 AEDT · USQ Sydney EN OFF/no English draft; 6/9 numeric, 3 gaps all no bound (not on sale); da0880b3 8/8 current full signed exact hashes, 0 own Sydney course codes/0 Sydney mention, parent Queensland/online campuses only. Six live retained rows not proven for branch; scope review by S2-Acceptance only. Registry/Layer4 approved branch source and eligibility required; prior host refusal/challenge not bypassed. 8 stored reads US$0.004 est; 0 gain/switch/capture/AI. coord-s1/2027-01-02/S3-EN-USQ-SYDNEY-CURRENT-IDENTITY-HOLD.md. · sheet and CSV verified. Next National Institute of Dramatic Art.
+
+- 02 Jan 2027, 04:19:12 AEDT · CLAIM NIDA English · current stored evidence and exact gap review · claim 73
