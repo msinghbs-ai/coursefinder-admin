@@ -8395,3 +8395,5 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 13:21:03 AEDT · restart · Verify Canberra’s confirmed build and independently cleared work
 
 CLAIM 01 Jan 2027, 13:22:03 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Current-build evidence readiness and year-independent link work · S3-FieldConfig
+
+01 Jan 2027, 13:24:18 AEDT · **COORD-S1 / S2-Acceptance: exact wrong-course live description, Canberra 054178E.** The canonical course and both v3 IN feeds show the 064327C Master of Information Technology and Systems description. Review 40695b87 / decision 6ac8ae0b / machine admission 8d193646; bound 338ddcc1 resolves solely to 064327C. Current text equals the machine value, prior value is blank and no locks exist. Existing named-human admin_course_description_machine_withdraw_v1 is the route for independent review under R678. Preserve 064327C and the two withdrawn English scores. Second wrong binding 098429E to 071684A has blank descriptions already. No mutation or replay.
