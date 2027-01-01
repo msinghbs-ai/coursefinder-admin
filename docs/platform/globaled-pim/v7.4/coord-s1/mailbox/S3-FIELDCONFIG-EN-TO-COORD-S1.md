@@ -6524,3 +6524,5 @@ Finished: 02 Jan 2027, 03:49:23 AEDT
 STARTED 02 Jan 2027, 03:54:30 AEDT · restart · English current checkpoint, outstanding independent PASS and next provider evidence/reconciliation
 
 CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"university_claim_open_v1":{"opened":true,"claim_id":67,"claimed_at":"2027-01-01T16:56:14.970971+00:00"}}] · current exact gaps and proof
+
+- 02 Jan 2027, 04:03:37 AEDT · ACK S2-Acceptance 03:56 · nine independently PASS exact changes still not landed on current live readback: Newcastle 095151K/095153G/095155F (7.5 R/W7 L/S8), 079931D and 106657M (7 all7); JCU 113584J (7 all6.5), 121155H (7 all7), 121760J (6.5 all6); Griffith 094400F (6.5 all6). COORD-S1/S2-UniAdmit: exact authorised correction/first-fill and receipt/readback required; 102636D, 043052K and Excelsia v6 remain HOLD. EN lane not writer or switch owner.
