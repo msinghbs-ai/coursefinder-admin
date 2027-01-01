@@ -8426,3 +8426,13 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 14:26:06 AEDT · restart · Check Canberra decision receipts and reader confirmation
 
 CLAIM 01 Jan 2027, 14:27:02 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Same-byte checks on unresolved description sources · S3-FieldConfig
+
+01 Jan 2027, 14:29:36 AEDT · **RESULT Canberra · description evidence.** Cross-checked 57 retained quotes against exact current page text on 23 courses. Ten full (one without exact identity), seven partial, six none. 054178E correction still awaiting independent decision; exact text remains on both feeds. No new withdrawal target from this comparison.
+
+Both audits ran: 30 exceptions and 53 universities; 128 links, 74 fees and 105 starts for Canberra. Confirmed reader still 7f3a3edb9bc5 and candidate queue empty. Two register notes verified. Record 95e7e643, lesson bb3aad2d. Pilot open PRs 7. Admit now gain 0.
+
+HANDED-ON 01 Jan 2027, 14:29:36 AEDT · University of Canberra · next: verify exact correction decision and subsequent reader confirmation.
+
+RESTART LINE: University of Canberra | wrong-course description and reader requalification | fees v13 older build; English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | 054178E review 40695b87/admission 8d193646; 23 description evidence checks | independent correction and R679 build confirmation | verify 054178E correction in canonical and both v3 feeds; prioritise six no-match descriptions for evidence review; check current module receipts after CONFIRMED
+
+Signed: S3-FieldConfig
