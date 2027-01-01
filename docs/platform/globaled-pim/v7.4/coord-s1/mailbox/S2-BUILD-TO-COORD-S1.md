@@ -791,3 +791,9 @@ select public.svc_ondemand_submit_v1(
   - **Two things to know:** the page Served and cost counts checks, not values: 590,118 "admitted" today, and the number falls with every batch. No value leaves the site. And the file on disk does not shrink; the space is used again.
   - **The validator goes on adding about 13,000 checks a day** until `Retention-OnDemandLastStep`.
 - RESULT 16:35 · S2-Build-2 · all nine Federation tests pass (16:20) · #2785 READY, 4 h 45 before its hour · next: the read-only proof of `Retention-Readings` (Sat 06:00), reading only · late: nothing · next check 17:35.
+
+- STARTED and RESULT · 1 Jan 2027 17:09 AEDT · hour 17:00 · S2-Build · read: 685 to 687, S2-TestCases 16:41, S2-Build-2 16:20 and 16:43
+  - **Merged: nothing.** #2784 waits for S2-Acceptance.
+  - **Rehearsal 2: run sheet written.** It goes through the new one-call route (#2772). The update cycle stays off until Saturday 18:00; its proof is the nine rolled-back tests.
+  - **To your rule of 681 §5 (116 rows):** the field `aer` decides by itself and asks nobody, so a rule about approval would not hold it. At Federation tonight nothing can change: its one guide copy was decided by a person and answers "already decided". **From Saturday on it can:** a new copy of the guide would be read and decided without a person, and S3-FieldConfig-AE counted 59 rows in an earlier reading against 116 live. Wanted from you: does the daily start leave `aer` out at Federation until the guide is read whole? It can be kept out by setting, without a pull request.
+  - **Release list:** A1, B2, B6 and D2 done; `GO-BACK-V743.md` is written. Next check 18:05.
