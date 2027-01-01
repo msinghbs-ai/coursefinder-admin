@@ -5,10 +5,10 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 ## Before the delivery, Saturday 18:00
 | # | What | Owner | By |
 |---|---|---|---|
-| 1 | **U1: switched-on settings tied to the confirmed reader again.** Fees 33 of 37 and starts 54 of 65 were not at 20:12 | S2-Build | Fri 22:00 Federation, Sat 09:00 all |
-| 2 | Rehearsal 2 once more at Federation with fees and starts read | S2-UniAdmit, S2-Build | Fri 23:00 |
-| 3 | U2: the run names a field it did not read | S2-Build | Sat 09:00 |
-| 4 | Course entry text in the one call | S2-Build | answer Fri 22:00 |
+| 1 | **U1: switched-on settings tied to the confirmed reader again.** Federation done 20:18. All: **92 of 102 tied at 20:56**; the 10 others below by name. Lasting way #2786, READY | S2-Build; the 10: S2-FieldConfig | Sat 09:00 |
+| 2 | Rehearsal 2 once more at Federation: **done 20:43,** 120 pages read, 1 fee written (085213F), no wrong value | S2-UniAdmit, S2-Build | done |
+| 3 | U2: the run names a field it did not read: #2787, READY, tests passed, waits for S2-Acceptance | S2-Build | tonight |
+| 4 | Course entry text in the one call: **answered, no for Saturday** (release 694 §5) | S2-Build | done |
 | 5 | `cycle.days.aer` to 365 | Platform Admin | Sat 17:30 |
 | 6 | Four Central Queensland cases: the stored page | Platform Admin | Sat 12:00 |
 | 7 | Go or no go | S2-Build | Sat 15:00 |
@@ -16,9 +16,9 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 **First run of the hourly simulation, 1 January, 20:41** (after S2-Build's carry-over of 20:18):
 | Line | Result | Owner | By |
 |---|---|---|---|
-| On but skipped | **33 settings at 25 universities: fees 17, starts 16.** Most courses: Sydney starts, UNSW fees, Adelaide starts, Flinders both, RMIT fees, Melbourne starts, Swinburne starts, Queensland fees, UTS fees | S2-Build names the reason of each tonight; S2-FieldConfig repairs the settings, largest first | Sat 15:00, each tied or with its reason |
+| On but skipped | **Second run, 20:56: 10 settings left (7 fees, 3 starts), from 33.** Cause of each: its last saved proof is of an older reader, or it has none with a stored job, so nothing can be carried over and it needs one test on 24c8a16be9c8. None: UTS fees 34 (356 courses), Bond fees 23 (184). Older reader: Canberra fees 13 (182), Victoria Sydney and Brisbane fees and starts 25 (28), Divinity fees 5 (17), USQ Sydney fees 9 (9), Moore starts 6 (7), UQ College fees and starts 6 (4) | S2-FieldConfig | Sat 15:00, each tied or with its reason |
 | Not in the one call | entry text, delivery, campus, scholarships | S2-Build: how each joins and waits for a PASS | design Sun 12:00 |
-| Fees without a receipt, 24 hours | 107 (98 Bond, 2 Swinburne, 7 to be named) | S2-Build | names tonight; repair B8 |
+| Fees without a receipt, 24 hours | **100: Bond 98, Swinburne 2. The 7 others all have one:** Sydney 0101564, 0101565, 023941J, 036741K, 063747B, 108335B (502945 to 502950) and Federation 085213F (503121). The line looked for the wrong mark; put right in the file | S2-Build | repair B8, after 4 January |
 | Gate, readings, jobs, schedule | nought | | |
 
 ## Build queue
@@ -30,7 +30,7 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | B4 | Reader gap queue, its screen, and UniFinder aimed at it (`READER-GAP-QUEUE-V743.md`) | S2-Build-2, S2-Build | Sat to Mon |
 | B5 | Clean-up: #2785, `housekeeping-daily`, older readings 257 MB, last step of the on-demand run | S2-Build-2, S2-Build | Sat after 19:00, then Sunday |
 | B6 | Page text out of the database (1.9 GB): 120 functions read it, seven ask for it again | S2-Build-2, design | Wed 6 Jan |
-| B7 | Backup of stored files to a second place; restore test | S2-Build, S2-Build-2; cost to the Platform Admin | Sat 12:00 cost, Sunday test |
+| B7 | Backup of stored files to a second place: **steps and cost written, `2027-01-01/BACKUP-STORED-FILES-R2.md`: US$5 once, US$2 a month at most;** waits for the Platform Admin. Restore test | S2-Build, S2-Build-2; the Platform Admin | his yes; Sunday test |
 | B8 | `UI-EnglishNoOverall`; `FeeDirectWrite-StandardReceipt`; a changed delivery mode; a score's source alone | S2-Build-2 | from Mon 4 Jan, one by one |
 | B9 | Feeds: "not published" on v3; the awards' country limit with #2608; first-year fees in the fee-limit search and the Zoho export (492 courses) | S2-Build | from Mon 4 Jan |
 | B10 | Held pull requests #2747, #2760, #2762, #2765 and screen #2539: merge or close, one line each | S2-Build | Mon 4 Jan 18:00 |
