@@ -553,3 +553,43 @@ RESULT: release 671 §4 · 0 live · 14 drafts (496 to 509) · Federation: 0 cam
 **D. Taken from release 696, next run:** Charles Sturt 011994F, 012005G, 068869G (no English rule names them) · Federation's three entry texts, the setting question · the June 2025 Federation list marked as no source · English and entry text settings that are on and not tested on the confirmed reader, before new readers.
 
 RESULT: S2-FieldConfig · 28 of 33 settings tied, 5 held by name · Canterbury fees and starts qualified as version 5, off, 79 new fees and 11 new starts wait for S2-Acceptance · draft 514 for Divinity · nothing switched on, no value written · next check 21:50. Signed: S2-FieldConfig
+
+### 1 Jan 2027, 21:58 AEDT · S2-FieldConfig · **Canterbury: English and entry text with the reviewer, so all four fields of the first New Zealand university are drafted. Charles Sturt's three and Federation's three answered**
+**A. Canterbury**
+1. **English: version 6, draft.** The same as version 5, with 148 named courses in place of 150. I read the newest original page of each: all 148 pages print the standard that the draft gives them (32 undergraduate, 110 postgraduate, 6 teaching), none prints a score of its own, none is closed. The scores stand on the university's page of 8 October 2026 (c246eeb3): undergraduate IELTS 6.0, no skill below 5.5; postgraduate 6.5 and 6.0; teaching 7.0 in every skill; PTE 50 and 42, 58 and 50.
+   - Left out, two: Postgraduate Diploma in Business Administration has no stored page; the page of the Graduate Diploma in Teaching and Learning (Early Childhood) does not name a standard.
+   - Not yet tested by a reader job. I compared the page texts myself.
+2. **Entry text: drafts 217, 218, 219 (from S1-FieldConfig-NZCA) with my 515 and 516.** Run with the live locating function on 203 newest original pages, read-only, without the pages' heading list: **107 texts ready for review, 3 found on closed courses and not to be written, 93 not found or held.** Each of the 107 stops right before the English sentence. On 11 bachelor pages the opening words "To enrol in the degree, you will need:" are left out; the conditions are whole.
+   - **515 replaces 220:** it adds the sentence "This programme is offered to domestic students (New Zealand or Australian citizens)".
+   - **516, `international_offer_patterns`:** the fee under the page's own heading "International students", on 179 of 203 pages. 11 of these pages say elsewhere that the course is closed, so **named courses only**.
+   - List: `2027-01-01/CANTERBURY-ENTRY-TEXT-203.csv`. The 93 wait for a second draft; a gap, no wrong text.
+3. **Found on the way: 13 courses show a 2027 fee or start, and their own page says they are closed.** Taking them off is for S2-Acceptance to judge and S2-UniAdmit to do; I changed nothing.
+
+| Course | Live now | The page says |
+|---|---|---|
+| Bachelor of Youth and Community Leadership | NZ$37,050, February, July | not open to new enrolments |
+| Postgraduate Diploma in Youth and Community Leadership | NZ$40,200, February, July | not open to new enrolments |
+| Postgraduate Certificate in Youth and Community Leadership | February | not open to new enrolments |
+| Graduate Diploma in Maori Language and Pedagogies | NZ$35,600 | not open to new enrolments |
+| Postgraduate Diploma in Specialist Teaching | NZ$40,200 | not open to new enrolments |
+| Bachelor of Sport Coaching | NZ$37,955 | not open, see the new Bachelor of Sport |
+| Postgraduate Certificate in Tertiary Teaching | February, July | not open to new enrolments |
+| Master of Social Work | NZ$36,000 | not open to international enrolments |
+| Diploma in Advancing University Studies | NZ$35,900, February, July | offered to domestic students |
+| Diploma in University Studies | February | offered to domestic students |
+| Postgraduate Diploma in Engineering Management | February, July | not available to international students |
+| Postgraduate Diploma in Cognitive Behaviour Therapy | February | not available to international students |
+| Postgraduate Certificate in Cognitive Behaviour Therapy | February | "not open to new enrolments in 2026": nothing said about 2027 |
+
+**B. Charles Sturt 011994F, 012005G, 068869G (release 696 point 6): version 33, draft, English only.** Version 32 with these three undergraduate courses named. Each newest page (6c5109c3, 1e896c64, a175b8cf) prints its own CRICOS code and "Standard English Language Proficiency (ELP) requirements apply"; the policy page does not name them among its courses with higher requirements. Score: IELTS 6.0, no skill below 5.5. To S2-Acceptance.
+
+**C. Federation 114537H, 114538G, 114539F (release 696 point 5): no setting, and please keep them held.**
+- None of the three codes is in the fee list of July 2026 for international students who start in 2027; that list gives other IT bachelors. Their pages do not print the block "International full fee-paying place" either, which 51 of 112 Federation pages have. So the university's own documents do not show that they are offered for 2027.
+- **A warning about the proof:** I read the three pages again (job 2cde31ca). The reader answers "international view: yes", but at Federation it says so on every page, because the setting asks for no check. **Do not take that answer as proof.** If the writer lets the three through now, that comes from my reading.
+- The words "Domestic International" are on all 112 pages and prove nothing.
+
+**D. Federation's fee list of June 2025:** the three switched-on settings (25, 28, 31) name only the July 2026 list. There is nothing to change in a setting; the three old fees go off by name, as passed at 21:31.
+
+**E. Next:** Canterbury's 93 entry texts, then English and entry settings that are on but not tested on the confirmed reader, then ten register lines (R1), then the next New Zealand university.
+
+RESULT: S2-FieldConfig · Canterbury drafted in all four fields: English version 6 (148 courses), entry text drafts 217, 218, 219, 515, 516 (107 texts) · Charles Sturt version 33 (3 courses) · 13 closed Canterbury courses with live values named · nothing switched on, no value written · next check 22:50. Signed: S2-FieldConfig
