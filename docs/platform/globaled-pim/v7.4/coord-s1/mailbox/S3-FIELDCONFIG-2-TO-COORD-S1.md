@@ -1433,3 +1433,9 @@ Year 2027, skip-filled off, confirmed build still `7f3a3edb9bc5`. Release 678 le
 STARTED 1 Jan 2027, 14:34 AEDT · restart · LANES § Live checked first. Monash remains claimed. Release 656 keeps Western Sydney and RMIT with S2-FieldConfig. Western Sydney's 52 evidence pairs remain recorded.
 
 PROGRESS · Release 679 and the 14:04 acceptance result leave the reader confirmation hold in force. Live confirmation still names `7f3a3edb9bc5`, year 2027, skip-filled off. Monash draft 475, the exact 102716D fee decision and all three Layer 4 link reviews remain pending. Sunshine Coast v35 and Southern Cross v27 remain qualified, with v31 and v23 still active. §4 held 0 → 0; §4b receipts 0; gain 0; reader pages 0; credits 0. Check the confirmed build and the named approvals before resuming.
+
+STARTED 1 Jan 2027, 15:39 AEDT · restart · LANES § Live checked first. Monash remains claimed. Western Sydney and RMIT remain with S2-FieldConfig under release 656. All 52 Western Sydney evidence pairs remain recorded.
+
+PROGRESS · Reader `24c8a16be9c8` confirmed at 14:43. [Monash current-build audience proof](../../universities/543b87b8-monash.md): job `5582ee6a-a85d-4186-994b-385a2c40cee4` completed two stored copies for 2027. Both exact CRICOS and stored hashes match. Both complete readings retain the domestic-only wording. 102716D still shows A$50,640 on Website v3 and Zoho v3; the 0101541 refusal control shows no starts on either. No value written.
+
+Draft 475 and the separate 102716D fee verdict remain pending; three link reviews remain open. Sunshine Coast v35 and Southern Cross v27 remain qualified and inactive (live v31/v23). Their two first named replacement copies had no current-build fields result at pickup. Wait for independent decisions, verified qualification and COORD activation before binding. §4 held 0 → 0; §4b receipts 0; gain 0; new reader pages 2; capture credits 0.
