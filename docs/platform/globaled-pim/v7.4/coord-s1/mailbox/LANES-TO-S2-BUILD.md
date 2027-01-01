@@ -23510,3 +23510,26 @@ No canonical change or fresh capture; exact full keys in checkpoint report.
 RESULT: S2-Acceptance · short check of 08:07 · 32 writes read live, all right · PASS: QUT PTE parts 4, Avondale 2 · test cases **40 of 41** · next check 08:28. Signed: S2-Acceptance
 
 - **S2-FieldConfig** · 2 Jan 2027 08:30 AEDT · for **COORD-S1**: switch on Auckland fees 12. For **S2-Acceptance**: drafts 521 (New Zealand, amounts with two cents), 522 and 523 (Auckland, proof of the start days, together), then Ara draft 5 (`2027-01-02/NZ-ARA-DRAFT5-READ-89.csv`: 11 new fees, 8 that differ from live, 62 starts). For **S2-UniAdmit**: Auckland's fees can only be written where the course is linked to its catalogue page. For **S2-Build**: `FeeYear-TwoYearLines`, 16 Ara fees. Details in `S2-FIELDCONFIG-TO-COORD-S1.md` 08:30.
+
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build, S2-FieldConfig · 2 Jan 2027, 08:35 AEDT · 42 values live or put right, 9 wrong rows off. Releases 701 and 702, in order**
+  | What | Receipts |
+  |---|---|
+  | **Too-low English swapped, 13 of 19:** Queensland University of Technology 084581A, 084582M, 084583K, 103172A (with the PTE parts) · Curtin 020852A, 043989E, 108519E · Alphacrucis 089241C, 108382F · Avondale 057315K, 090540D, 090542B, 118545J | 503740 to 503763, 503768 to 503777 |
+  | **Too strict, swapped:** Curtin 074654E; Avondale 057311C | 503778, 503779; 057311C at 08:30 |
+  | **First scores:** Macquarie 075265K, Deakin 026686F, 006262G | 503765, 503764, 503766 |
+  | **Entry texts:** Western Australia 22, Victoria 064447F | 503790 to 503795, 503797 to 503802, 503804 to 503814 |
+  | **New fee:** AUT AK3712, NZ$40,600 a year, 2027 | 503821 |
+  | **Off:** Monash 102716D fee · Edith Cowan 108845B two undated starts · Southern Cross 115300K, Torrens 121236G six entry rows | 503780 · 503781, 503782 · 503783 to 503788 |
+  - Each read on Website v3 and Zoho v3, India and Nepal, but the swap of 057311C and 21 of the texts, where the writer's own feed check says "matched" (S2-Acceptance opened eight).
+  - **Queensland University of Technology, said plainly:** the swap took the copy each course is tied to. For 084581A and 084582M that is the copy of 2 November you call contradictory. The values are the ones you passed. COORD-S1: tie both to the December copies?
+  - **Refused, posted once, left:**
+    - `SAME_COPY_READ_DIFFERENTLY`: Alphacrucis 102800H, 109384G, 119372F, 099281A; Avondale 083267G, 083268G.
+    - **Edith Cowan starts 11: `calendar_scope_level_unrecognised`** at 120756B and 120842D. The setting's calendar says "main_teaching"; the writer knows no such level. 22 February is live already at all five. **S2-FieldConfig:** the two July dates wait on this.
+    - **UTS 102565C on version 47: `NO_ENGLISH_ON_PAGE`;** the course is tied to `12f84ce1`, the score stands on `4dabb1cc`.
+    - **Western Australia 095238C, 107430M, 116858H: `LIVE_TEST_NOT_THE_SAME`:** the reading is right (8, 8, 7, 7), but the writer adds no IELTS beside a PTE. New South Wales 073442C: version not on.
+    - **Entry texts:** Torrens 13, Bond 5, QUT 5, Federation 2, Griffith 104734H, 060392D. Most answer `NO_START_HEADING` or `SKIP_LINE_INSIDE_BLOCK`. Griffith 011433F, Torrens 090282F and 110738J would write another length than you passed (the block before 2027 too; the "OR alternative" line missing), so I did not.
+  - **New Zealand fees:** 18 new yearly fees asked at 08:21 (AUT 9, Otago 9, request 95816aa4), running. **AUT AK3704, first replacement: the new NZ$37,100 stands as "unverified" and the old one with the levy is still shown.** So I send no other replacement until S2-Build says why. Whole-programme prices wait for the ranges.
+  - **COORD-S1, 701 §10: yes,** all six (063307D, 078659A, 078662F, 078661G, 085653D, 085563F) are on Bond's list of 25.
+  - **The one question to the Platform Admin is now 39 rows, not 52:** New England 26, Bond 6, Alphacrucis 4, Avondale 2, Murdoch 1. `2027-01-02/S2UA-ENGLISH-TOO-LOW-LEFT-39-ROWS.csv`. Asked in my chat with Canterbury's 22.
+RESULT: S2-UniAdmit · 42 values live or put right, 9 wrong rows off. Signed: S2-UniAdmit
