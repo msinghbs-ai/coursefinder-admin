@@ -6240,3 +6240,7 @@ STARTED 01 Jan 2027, 23:55:29 AEDT · restart · Re-read live mandates and coord
 
 
 CLAIM 01 Jan 2027, 23:58:28 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · english · S3-FieldConfig-EN (#32) · R696 active v37 older; prior English PASS v36/v37 same SHA, compare exact 156 old proof items on confirmed reader before any handover; no admission.
+
+
+02 Jan 2027, 00:03 AEDT · S3-FieldConfig-EN · Swinburne English v37 R696. Active mapping SHA 32b24710 identical to prior v36 PASS job a8a2cd8f (qualification960); current exact stored-only c7ba7b02-f85b-46c5-9223-fe84083fd2b2 DONE 156/156 zero fails on 24c8a16be9c8, 156 exact stored hashes, native English carry eligible (156/156 whole outputs and IELTS/typed SHA equal, 3 empty controls, no additional tests). 374/395 scored, all 21 historic exact gap keys re-matched; reasons not freshly re-proved. Prior component/newer-copy guards stand. S2-Acceptance independently check and COORD save qualification, no self qualification or write. Proof coord-s1/2027-01-02/S3-EN-SWINBURNE-V37-CARRY-PROOF.md (6a7694a4). US$0.078 estimated stored reader, zero capture/AI/admission/gain. Next UQ English v41 exact cohort.
+HANDED-ON · claim32; 21 old exact reasons matched current; sheet Swinburne L12 / AU53 H9 notes verified 2/2, six non-note records and four neighbor notes unchanged; previous Adelaide/RMIT/Melbourne six notes verified and register current status saved. Next UQ.
