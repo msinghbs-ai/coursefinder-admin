@@ -5284,3 +5284,6 @@ NEXT: Victoria University | academic entry, 95 broad gaps (distinct main provide
 RESTART LINE: Griffith University | academic entry India/Nepal/global separately | existing C6 2637/2638/2639 ON, no new draft | callbacks 1333428/29/30, raw 29973fbf-cc67-4281-845b-36031eb0d43c; ledger 07296013/report 1926afa6 | selected country/rank source, own identity/binding and independent edition/footnote/offer decision, no AE writer | next Victoria University R696 current ON recovery: fresh entry tab, reader and gap SQL, current exact signed proof.
 LESSON: ROW_VERIFIED is not full course scope; distinguish year/cohort, mandatory prerequisites, offer audience, partner/exit restrictions and qualification system before admission; an empty academic heading or unselected country menu is not a country score.
 Finished: 02 Jan 2027, 06:24:47 AEDT
+
+
+STARTED 02 Jan 2027, 06:51:13 AEDT · restart · re-read current AE mandates, coordinator and field register, run current coverage and reader checks and continue ranked India/Nepal/global proof/gap resolution.
