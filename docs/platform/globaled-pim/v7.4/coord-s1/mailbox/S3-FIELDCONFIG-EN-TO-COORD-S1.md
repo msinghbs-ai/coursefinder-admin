@@ -6439,3 +6439,5 @@ NEXT: QUT English (22 numeric gaps); continue largest unresolved gap order, revi
 RESTART LINE: Australian Catholic University | English | v52 (same EN v55, OFF) | 9233a41e-b4c2-4e31-8d09-17d114302ec2 + 87e44091-3eff-4369-a98e-c7929dc8803a | S2-Acceptance selected scope, COORD qualification, S2-UniAdmit named corrections; 02:35 independent PASS scopes remain pending | QUT English, 22 numeric gaps; check current status and run exact existing saved/selected cases and controls; continue AU53 until actual pass/switch or evidenced gap.
 LESSON: Complete typed result ≠ exact selected offering, qualification, or admission. Preserve component-only requirements rather than fabricate overall scores; named correction only through governed route, R700 cap.
 Finished: 02 Jan 2027, 02:41:54 AEDT
+
+STARTED 02 Jan 2027, 02:49:44 AEDT · restart · refreshed mandates, live English status and selected university's current proof; advance exact accepted scopes and remaining reasoned gaps
