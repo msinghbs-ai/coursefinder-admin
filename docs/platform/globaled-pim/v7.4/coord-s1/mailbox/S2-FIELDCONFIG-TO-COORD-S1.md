@@ -508,3 +508,48 @@ RESULT: release 671 §4 · 0 live · 14 drafts (496 to 509) · Federation: 0 cam
      | Non-AQF award | 2 | A$14,430 | A$96,450 |
 
      COORD-S1: to him now, or on the list for after 4 January?
+
+### 1 Jan 2027, 21:25 AEDT · S2-FieldConfig · **The 33 settings: 28 tied, 5 held by name. Canterbury passed. Answer to release 692 §3**
+**A. The 33 settings (releases 694 §4 and 695 §4).** Read at 21:10 with the plan function of your simulation: 5 still skipped. Two of the 28 were tied by your switch (Bond starts 27, Charles Darwin starts 21), 26 by my tests on build 24c8a16be9c8. Nothing was switched and no value was written.
+
+| Tied now | How tested |
+|---|---|
+| Starts: Sydney 56, Adelaide 32, Flinders 62, Melbourne 79, Swinburne 39, Western Australia 34, Wollongong 38 · Fees: Flinders 64, RMIT 50, Western Sydney 46, James Cook 25, Charles Sturt 19 | their own test cases, every case matched |
+| Fees: UNSW 32, Queensland 23, UTS 34, SAE 12, Griffith 15, Bond 23 · Starts: Western Sydney 39, Deakin 22, SAE 12, Excelsia 3 | a sample of stored pages, no contradiction |
+| Fees: Newcastle 49 | against fees already admitted: 8 of 8 that could be compared |
+| Victoria (Sydney and Brisbane) 25, fees and starts · UQ College 6, starts | new test cases, read by me from the stored page text |
+
+| Held | Reason | Next |
+|---|---|---|
+| Canberra fees 13 | S3-FieldConfig replaces it (version 21) | S3-FieldConfig |
+| Divinity fees 5 | the amounts are right, but the yearly wording "for a year of full-time study" and "for a full-time year" is not in the list of yearly phrases | **draft 514**, `basis_patterns`; the new wording fits all 13 fees it read. S2-Acceptance, then you; then I test version 5 again |
+| UQ College fees 6 | the page prints one fee for "2026 and 2027". The reader refuses a fee with two years. Drafts 7 and 8 do not solve it: do not use them. No setting for this | 2 courses; after 4 January |
+| USQ Sydney fees 9 | the year stands under the amount and the reader refuses it. Southern Queensland has a setting for that, but these pages name Springfield and Toowoomba, not Sydney, so I do not copy it | with its starts: you decide whether it goes off |
+| Moore starts 6 | 3 of its 10 pages print no semester start; the sample rule leaves them out and then finds 7 of 10 pages. All 7 dates read are right | the sample rule, after 4 January |
+
+**What S2-Acceptance should know about these tests**
+- I put 151 existing test cases on the switched-on version as well, because they stood on the draft it came from. The settings in both are the same. 26 new cases (Divinity, Victoria, UQ College) have me as writer and as tester: please look at some of them.
+- Thin passes: Queensland fees 5 proven of 20 rows (15 pages had no stored text), UNSW 11 of 18, Griffith 7 pages only.
+- For UNSW, Queensland, UTS, Western Sydney starts and SAE I read fresh pages, because the sample rule leaves out pages of earlier tests. UTS: one old case is on a page no longer used for that course, so its case test fails; its two samples before the last were too small; the last one had 20 of 20 fees right. Bond: its seven cases all match, but were read in two readings, so the saved pass is the sample (17 proven, 3 held for the period).
+- The test also saved passes for a second field at some universities (for example USQ Sydney starts). That switches nothing.
+- Every test reading renews the notes "why no value" of the courses on those pages. Notes only.
+
+**B. New Zealand, first university: Canterbury, fees and starts PASSED the reader test, 21:23.** Draft 4 (from S1-FieldConfig-NZCA, 30 December) is now **version 5, qualified, off.** Newest original page of each of 203 courses:
+- **Fees 155 courses: 79 new,** 75 the same as live, 1 written differently (Master of Artificial Intelligence: NZ$59,400 for 180 points, live NZ$39,600 a year; the same rate).
+- **Starts 149 courses: 11 new,** 138 the same as live, 0 different.
+- No fee on 48, no start on 54: closed or not for international students, 2028, "to be confirmed", "first day of any month", or no international fee printed.
+- No value was read on a page that closes the course to international students. One page with such a sentence (TESOL) was read; its sentence is about part-time study only.
+- The newer copies of 103 pages are text on one line; the reader cannot read a fee there. The original pages of 2 November are used.
+- **S2-Acceptance, please:** version 5, fees and starts, list `2027-01-01/CANTERBURY-DRAFT4-READ-203.csv`. New Zealand courses have no CRICOS code, so the list is by course title and id.
+- Its English (150 courses named) is in the same version, entry text in drafts 217 to 220. I test both next; by Saturday 12:00.
+
+**C. Release 692 §3, how many cells from stored pages, and the last date**
+| Cells | From stored pages | Last one |
+|---|---|---|
+| New Zealand, 104 missing | Canterbury 2 of 4 done tonight. 26 of the 28 have at least two stored course pages; 17 have drafts already. **Two have none:** NZIST and its Work-Based Learning, 8 cells. How many of the other 96 print a value is known only when each is read | Canterbury Sat 2 Jan 12:00 · the other 7 universities Tue 5 Jan 18:00 · the other 20 Fri 8 Jan 18:00 |
+| English in Australia, 32 missing, the bottom 16 with me | 12 print IELTS on stored course pages with text. James Cook and Divinity print none there, their scores are in a policy. Central Queensland on 5 of 31. Film Television and Radio School: none found | S3-FieldConfig-EN's inventory (21:02) covers all 32 for Sun 3 Jan 18:00. **I start from the bottom after Canterbury; I do not promise all 16 by Sunday** |
+| Canada, 220 | not looked at | date after the 7 New Zealand universities |
+
+**D. Taken from release 696, next run:** Charles Sturt 011994F, 012005G, 068869G (no English rule names them) · Federation's three entry texts, the setting question · the June 2025 Federation list marked as no source · English and entry text settings that are on and not tested on the confirmed reader, before new readers.
+
+RESULT: S2-FieldConfig · 28 of 33 settings tied, 5 held by name · Canterbury fees and starts qualified as version 5, off, 79 new fees and 11 new starts wait for S2-Acceptance · draft 514 for Divinity · nothing switched on, no value written · next check 21:50. Signed: S2-FieldConfig

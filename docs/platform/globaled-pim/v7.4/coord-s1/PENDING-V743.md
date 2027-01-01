@@ -41,7 +41,7 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | # | What | Owner | By |
 |---|---|---|---|
 | C1 | Australia: 61 missing settings at 53 (English 32, fees 16, entry text 7, starts 6) | S3-FieldConfig-EN, -2, -AE, S3-FieldConfig; S2-FieldConfig | Sun 18:00, each with an answer |
-| C2 | New Zealand: 104 of 112 missing at 28 | S2-FieldConfig | first university whole by Sat 12:00; then dates |
+| C2 | New Zealand: 104 of 112 missing at 28 (21:25: Canterbury fees and starts with S2-Acceptance) | S2-FieldConfig | first university whole by Sat 12:00; then dates |
 | C3 | Canada: 220 of 220 missing at 55 | dates after C2's first | |
 | C4 | Courses without a page: Australia 2,362, Canada 1,445 | S2-UniAdmit with the page finder | list by university Sun 18:00 |
 | C5 | Passed and waiting to be written: Charles Sturt English 7, Australian Catholic starts 7, Western Australia 4, Flinders 9, Bond starts 10, Charles Darwin 1, Bond's 25 to "not offered" | S2-UniAdmit | Sat 09:00 |
