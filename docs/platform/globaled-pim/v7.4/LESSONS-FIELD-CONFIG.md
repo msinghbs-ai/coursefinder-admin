@@ -5431,3 +5431,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 - 02 Jan 2027, 04:04:31 AEDT · ECU: 117/117 agreement does not certify scope; restrict to 108 singleton positives, exclude unavailable/sibling codes; nursing writing minima and teaching asymmetric L/S must retain distinct components. Band selector alone cannot produce typed scores; hold shared withdrawn rows. Signed current stored text supports exact independent review, not self-approval.
 
 - 02 Jan 2027, 04:08:27 AEDT · AUT EN: 1cc16a47 and b89cb26a confirm one exact international PhD group but 20 numeric audience misses; even a printed overseas availability statement can fail reader view. Don't force scope or collapse alternative residence, or read English score onto Chinese stream; raw shared code line wins over singleton result.
+
+02 Jan 2027, 04:11:03 AEDT · ACAP EN · 542c80b9: matching expected numeric cases can still fail primary code. Never approve an old shared regex or join a sibling; prior test-only numeric trailing fix b235e0e1 is owned by main/shared configuration, not EN.
