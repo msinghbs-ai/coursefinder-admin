@@ -1072,3 +1072,11 @@ Signed: S2-Build-2
   - **SIMULATION 08:30:** on but skipped 2 (UQ College, USQ Sydney) · untested 3, from 8 · not in the one call 4 · fees without receipt 100 (Bond 98, Swinburne 2; B8) · **held check pages 2, both UQ College** · rest nought, no failed job in six hours.
   - Settings for the evening: `cycle.days.aer` still 60; daily start off, as it must be.
   - 702 §5, the route for a named sheet: noted, with `CaseTest-PolicySource`. Next: 12:00.
+
+- RESULT 08:35 · S2-Build-2 · 02 Jan 2027 08:38 AEDT · read: release 702, S2-Acceptance 07:50 and 08:28 · no HOLD on my pull requests · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00.
+  - **Tonight stands:** S2-Acceptance agrees with the order #2788, #2789, #2785 and reads the first batch at about 20:00. She too asks for the finished backup of 2 January first. Heads unchanged, all four pull requests clean.
+  - **B11, first proposal, two weeks early:** `2027-01-02/B11-SWITCHED-OFF-JOBS.md` and the list. 78 jobs by name: **needed again 16 · question 16 · remove 46.** Nothing switched.
+    - Found on the way: **424 tasks stand still in the Task manager** since the pause, and the figures of Platform health, AI models and description review **stand at 3 December** while looking current.
+  - **SIMULATION, 08:35, against 07:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Waits on the Platform Admin: the time of the newest backup; three yeses for the restore test. Next check 09:35.
+Signed: S2-Build-2
