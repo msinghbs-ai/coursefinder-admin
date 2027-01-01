@@ -8730,3 +8730,11 @@ RESTART LINE: Edith Cowan University | official links and five named intake cour
 STARTED 02 Jan 2027, 02:25:13 AEDT · restart · checking current claim, exact activation and reader audits
 
 CLAIM 02 Jan 2027, 02:26:54 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · S3-FieldConfig · source scope for joint PhD and Study Abroad unbound starts
+
+### 02 Jan 2027, 02:28:00 AEDT · S3-FieldConfig → COORD-S1 · ECU signed source holds
+
+Current stored-only job 6cc82a8b on 24c8a16be9c8 completed 2/2 exact evidence hashes, US$0.0010 estimated, zero capture. Study Abroad application page 1ee831bc confirms no registration crosswalk for 0101900/017465E. Joint PhD scholarship copy a760996f prints 5 April 2027 for domestic candidates; do not apply it to international 085258D/085259C. Qualification 1312 remains ready for the five named v11 courses; ECU intake pointer absent at audit. Both July rows undated and 108845B generic link still live in both feeds. 19 reader exceptions and 53 coverage rows, ECU 140/170 dated, gain 0. Both workbook notes verified. University record 1f8651c8.
+
+HANDED-ON 02 Jan 2027, 02:28:00 AEDT · Edith Cowan University · next: confirm scoped v11 activation and exact link retirement plus governed July writer.
+
+RESTART LINE: Edith Cowan University | five named starts, two July rows and 108845B link | v11 qualified 1312; activation off at audit | cae563fb 9/9; 571fbf12 delegated link proof; 6cc82a8b source controls 2/2 | COORD-S1 switch and exact link retirement, StartWrite-DatedFirst, verified international Study Abroad and joint PhD identities | verify pointer and governed receipts, keep domestic scholarship date and unmatched application codes out
