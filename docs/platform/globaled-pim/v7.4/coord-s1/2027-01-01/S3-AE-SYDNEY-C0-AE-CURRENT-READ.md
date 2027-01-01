@@ -67,3 +67,6 @@ R696 §3 priority, R698 read. Claim 8c2d2e93; STARTED f225aee4. Both mandatory S
 | 116269G | 642711f0-9d44-4aec-af11-8080681756a0 | portfolio_interview | 45e2b81ace399b1b3366278dd309f2a3776aa2f8435cbaf09296fff9a3e86ff4 | true | true |
 
 Next: S2-Acceptance/COORD current proof independent confirmation; preserve named exclusions; next eligible existing ON lane by live gaps (Melbourne after handoff, subject COORD allocation). No new OFF draft before R696 current ON evidence work.
+
+## Published and verified
+Sheet G6 notes updated and verified on Sydney entry 2027, Sydney 2027 and Field Configuration AU53; 27/27 inspected non-note cell records and 24/24 surrounding cells unchanged (no visual render: note-only). Shared handoff be47256a; university record 879d4d2c; lessons d3209c8e; queue 8d7c6c6d; AU census corrected/read back b3f76da6. All 53 AE register rows retain proof/reason (46 ON, 7 OFF settings, independent current proof not blanket certified). Prior strict census 5,109 gaps not repeated; current required broad coverage 4,850 gaps / 11,128 courses. No other lane field touched.
