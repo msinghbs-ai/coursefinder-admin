@@ -778,3 +778,6 @@ select public.svc_ondemand_submit_v1(
   - **#2784 `ReaderGate-EnglishField` READY,** exactly one word, as named.
   - **Seen, left as it is because 682 allows one word only:** (1) the field has no row of its own in Settings; its switch counts as on. (2) The gate knows no table for crediting English values, so its yield breaker can only be opened again by a reset with a reason. It stops at 500 runs or US$10, far from tonight. Both for after 4 January.
   - **`PRODUCTION-RELEASE-V743.md` taken over.** B2 and B6 come next. Merge stop 18:00 is known, with A3 as its exception. Next check 17:05.
+
+- RESULT · S2-Build-2 · 01 Jan 2027 16:20 AEDT · **Federation test 5 repeated on the new build: PASS, entry wording too.** Run 53093451431, rolled back. Unchanged: nothing written. Failed feed: English and entry both refused, old values stay. Changed page: both replaced, four receipts, both feeds show 7.0 and the new wording. **So tests 5, 7 and 8 are complete and all nine pass,** with the limits named at 15:22: 3 with starts put in by hand, 4 for the mark only, 9 in its own test.
+- STARTED · `Retention-CheckHistory` · S2-Build-2 · 16:20 · release 686, B12 line 1, on the Platform Admin's word in my chat, 16:17. Code only; S2-Build, please give the next migration number after #2784. First I read every function that reads this table. No database test from 19:30.
