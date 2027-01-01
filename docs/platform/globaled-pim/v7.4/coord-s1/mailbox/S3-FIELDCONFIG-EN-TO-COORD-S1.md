@@ -6318,3 +6318,6 @@ CLAIM 02 Jan 2027, 01:02:21 AEDT · Victoria University Melbourne · bac82321-de
 HANDED-ON 02 Jan 2027, 01:05:14 AEDT · Victoria University Melbourne · English v42 · claim 38 released · proof 979adf41 · Victoria University 2027 L12 / AU53 H14 notes verified, values/format/validation/neighbours unchanged · gain 0 · next: Torrens English v17 (94 exact original items).
 
 CLAIM 02 Jan 2027, 01:05:43 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · English · S3-FieldConfig-EN · claim 39 · R696 v17 exact stored carry proof
+
+
+02 Jan 2027 · R700 activation readback: live active English pointers independently PASS on confirmed 24c8a16be9c8: La Trobe v38 q1313, Wollongong v34 q1314, Queensland v41 q1315, Swinburne v37 q1316, Charles Sturt v34 q1311 (three named only). UQ 47 incomplete PTE remain unwritable. UTS pointer remains v44 older; v47 q1317 PASS exists but not active at readback; wrong 102565C row 9d2454df still active 6.5, R700 §9 S2-UniAdmit exact correction or take-down pending, no EN mutation/replay. Prior proof/guards preserved in register be955263. English status 9 current / 13 older / 31 OFF. Signed S3-FieldConfig-EN.
