@@ -8652,3 +8652,5 @@ July keys 3cb9010b and 7787692a remain undated on both feeds pending R699 StartW
 HANDED-ON 01 Jan 2027, 23:24:03 AEDT · Edith Cowan University · next: independent qualification for the five approved cases and separate review of the Semester 1 selector.
 
 RESTART LINE: Edith Cowan University | named v7 starts qualification and Semester 1 audience follow-up | v7 independently PASS for five named courses, starts OFF at audit | 2a4ce3b9 saved v7; 34e94cfc inline selector 10/10 | S2-FieldConfig qualification and COORD activation; StartWrite-DatedFirst after sign-off | independently review the tightened Semester 1 selector against layout-negative controls, verify saved qualification and keep both July rows held until the governed writer can complete them
+
+STARTED 01 Jan 2027, 23:52:45 AEDT · restart · Verify current decisions and exact delivery receipts for the last claimed university.
