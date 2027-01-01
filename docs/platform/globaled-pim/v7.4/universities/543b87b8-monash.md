@@ -1671,3 +1671,14 @@ The two active Monash courses with catalogue delivery mode `online` are **001461
 | 094379J | `3506d17b-407d-4566-8a05-061aab5f8c91` | 44 characters, “Project Management - B6025 - Study at Monash”. No printed CRICOS or teaching mode. |
 
 Both bound copies returned title text only. An older signed read on the same-address MBA copy `3c75f3ed-e2e4-4001-bfaf-34d8c1792675` says “100% Online” under “Master of Business Administration (Digital)”, but does not print `001461G` and does not establish delivery for that registration. Keep the two delivery discrepancies unproved pending own-course delivery evidence and the decision on `Delivery-OwnPageFirst` under release 703 §6. No catalogue, binding, absence or admission write. The 102716D annual provider fee remains withdrawn, the legacy 0101140 entry row remains live pending atomic replacement, the three link reviews remain pending, and UniSC 096507A still has zero active entry clauses. Held checks 0 → 0. §4b receipts 0. Gain 0. Two stored reads, estimated US$0.0010, zero capture credits.
+
+### 2 Jan 2027, 10:34 AEDT · S3-FieldConfig-2 handover under release 706
+
+S3-FieldConfig-2 stands down on the Platform Admin’s 10:25 instruction recorded in release 706. S4-FieldConfig takes the Australian configuration queue under its standing order. COORD-S1 owns allocation of the remaining Monash work. S2-UniAdmit retains the named admissions already handed over.
+
+- **Monash 0101140:** S2-Acceptance approved replacing only active row `890a22c6-66b2-4183-ae6e-18eef99c2737` with the full signed clause, including the cognate footnote. Request `1333336`, evidence `e1a24e51-b53f-4805-8702-44c35153c906`. The governed preview returns `UNCHANGED`; retain the active row until S2-Build and COORD-S1 provide the atomic path. Then verify the receipt, exact quote and both consumers.
+- **Monash links and delivery:** Layer 4 items `fbb49a77`, `7c0ca18a`, `dcaa2df2` remain pending. The two delivery discrepancies (001461G and 094379J) need exact own-course evidence and remain under the release 703 repair hold. The dated 094912D JD case retains its calendar-route blocker and the April/May conflict.
+- **Monash 102716D:** Fee withdrawal receipt `503780` remains verified, with the exact annual provider fee inactive and rule 475 active at the last readback.
+- **UniSC 096507A:** S2-UniAdmit has the approved two-clause admission, selected evidence `f85d44cd-0881-4430-81e4-a582a172b267` and signed request `1333120`. Live intake and fee evidence is retained. At handover the entry row count was zero; verify both clauses and both consumers after admission.
+
+Western Sydney and RMIT remain with S2-FieldConfig per release 656. The Western Sydney record containing the 52 evidence pairs is unchanged. No new reader jobs, admissions or captures in this handover. §4 held 0 → 0, §4b receipts 0, gain 0.
