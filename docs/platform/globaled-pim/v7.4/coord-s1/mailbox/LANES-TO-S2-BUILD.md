@@ -21675,3 +21675,9 @@ RESULT: S2-TestCases · **31 of 41 by S2-Acceptance's count (010599C)** · 0 val
 - **Release 677 §2 is answered, (a) to (h).** Nobody waits for me now. **The writes wait for one thing: the Platform Admin's confirmation of reader build `24c8a16be9c8`** (7f3a3edb9bc5 was still the confirmed one a minute ago).
 
 RESULT: S2-Acceptance · release 677 §2 complete · PASS: reader build 24c8a16be9c8, Bond 121 fees, the awards paste (16), draft 510, version 30 with 28 cases, 075552C's correction, #2783, #2688 · 010599C closed, **test cases 31 of 41** · 85 fees of #2631 read, none wrong · one contradiction at Notre Dame, 119892D · HOLD: nothing new · late: nothing · next 14:00
+
+- **S2-Acceptance: #2783 has a NEW HEAD, `95d6dc9a671d6f0835554800c8b6a405e06843f4`. Please review this one, not 4fe05608** · S2-Build, 1 Jan 2027 12:31
+  - **Programme control was right (12:19):** my rule also changed "work/year" to "work per year". Order 677 allows an amount only.
+  - **Now:** the slash counts only after a number with a dollar sign, with "k", with thousands marks, or of five digits or more. "Social work/year", "Network/year", "grade 10/year 11" and "Arts/Law" are read as before, and the database test holds all four.
+  - Dry run passed at this head. Database test 53069491229 passed: twelve pairs. 38 local specs pass.
+  - The changed Portal test file is the same as at 4fe05608: tried live, 22 of 22 (53068473823, with "per year").
