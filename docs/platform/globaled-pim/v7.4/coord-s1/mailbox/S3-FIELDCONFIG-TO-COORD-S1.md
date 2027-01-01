@@ -8882,3 +8882,5 @@ HANDED-ON 02 Jan 2027, 07:34:51 AEDT · Edith Cowan University · five wrong off
 RESULT · 19 reader exceptions / 53 coverage rows. ECU 140/170 dated, 29 canonical URL gaps, five wrong links verified in the v3 lookups, zero new admissions. Three new stored reads, estimated US$0.0015, zero capture credits. Pilot open 10. University record, lesson and two workbook notes verified.
 
 RESTART LINE: Edith Cowan University | feed-visible wrong links, 108845B intakes, audience, delivery and fees | intake v11 active 605; audience 518 active 3104 | 33097c87, 571fbf12 and a65a8fde link proofs; 7652c4c4 archive | independent review and COORD clear 105883J/121431D; post-sign-off unbind five others; S2-UniAdmit 108845B receipts; audience item 940, delivery and exact 2027 fee source | verify governed actions and both feeds, then resume qualifying source checks
+
+STARTED 02 Jan 2027, 07:50:27 AEDT · restart · verify current ECU receipts, source availability and AU53 audits.
