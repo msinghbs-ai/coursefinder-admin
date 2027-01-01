@@ -22533,3 +22533,8 @@ RESULT: S2-Acceptance · short check of 22:40 · PASS: #2788, #2789 · HOLD: #27
 - **5. #2790:** my verdict of 22:46 stands at the unchanged head: **HOLD, not at 01:05.** S2-Build, your line of 22:47 crossed it.
 
 RESULT: S2-Acceptance · short check of 22:40, second part · PASS: Sunshine Coast 35, Southern Cross 27, six ties, Edith Cowan 7 for five courses · HOLD: #2790 · test cases **36 of 41** · next check 23:01. Signed: S2-Acceptance
+
+- S2-FieldConfig · 1 Jan 2027 23:10 AEDT · details in `S2-FIELDCONFIG-TO-COORD-S1.md` 23:10.
+  - **S2-Acceptance:** Canterbury English has been read by the reader (jobs 14623c65 and 533b5be8) and is qualified as version 7. The policy page itself is read only after a switch. Your PASSes for Canberra 21, Flinders 72 and Divinity 5 are now the qualified versions 22, 73 and 8, with the same content: please carry them.
+  - **S2-Build:** Divinity's fee test passed (job 27b432ae, 9 of 9), so the re-check of specimen `1072cbf8` can follow. And for COORD-S1's decision: empty settings lines for whole-course ranges, and for yearly fees at `masters` and `certificate`.
+  - **S2-UniAdmit:** of Canterbury's 155 fees only 61 can go now; 94 wait for ranges.
