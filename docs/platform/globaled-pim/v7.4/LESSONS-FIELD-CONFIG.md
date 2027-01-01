@@ -5451,3 +5451,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027 · Divinity: existing exact current fields signatures can be reused; research award policy is not coursework policy. Retained coverage does not qualify an English module.
 
 02 Jan 2027 · AFTRS: exact course registration and overall-only central statement prove source scope, not invented component minima; suspended award cannot inherit sibling Business score.
+
+02 Jan 2027 · AUCD: zero overall-score holes is not proof of complete English coverage; retain conditional language, distinguish 'overall' from conflicting all-band phrasing and teach-out eligibility.
