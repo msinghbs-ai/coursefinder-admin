@@ -5119,3 +5119,6 @@ LESSON: Signed whole primary is not proof of all conditions: preserve mandatory 
 Finished: 02 Jan 2027, 01:03:02 AEDT
 
 STARTED 02 Jan 2027, 01:54:41 AEDT · restart · academic entry lane; reconcile current mandate, last checkpoint, active reader proof and separate India/Nepal/global gaps.
+
+
+CLAIM · Flinders University · academic entry only · 02 Jan 2027, 01:57:09 AEDT · R696 current ON recovery; bounded signed stored proof, India/Nepal/global separated, no protected changes.
