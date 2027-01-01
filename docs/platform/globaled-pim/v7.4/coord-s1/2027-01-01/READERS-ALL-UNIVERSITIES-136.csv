@@ -19,7 +19,7 @@ AU,university_college,"Australian College of Applied Professions, ACAP Universit
 AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,starts,v3,,on,
 AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,entry,ON,,on,
-AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,fees,OFF,S3-FieldConfig-2,,
+AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule nida_bfa_intl_2027 (BFA only; MFA held); 6 active course fees cite the schedule URL
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,starts,v8,,on,
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,entry,OFF,S3-FieldConfig-AE,,
@@ -151,7 +151,7 @@ AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156
 AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,starts,v19,,on,
 AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,english,v16,,on,
 AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,entry,ON,,on,
-AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,fees,OFF,S3-FieldConfig-2,,
+AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule acu_2027; 101 active course fees cite the schedule URL
 AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,starts,v55,,on,
 AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,english,OFF,S3-FieldConfig-EN,,
 AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,entry,ON,,on,
@@ -163,7 +163,7 @@ AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142
 AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,starts,v23,,on,
 AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,english,OFF,S3-FieldConfig-EN,,
 AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,entry,ON,,on,
-AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,fees,OFF,S3-FieldConfig-2,,
+AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule une_2027; 91 active course fees cite the schedule URL
 AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,starts,v38,,on,
 AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,english,OFF,S3-FieldConfig-EN,,
 AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,entry,ON,,on,
@@ -171,11 +171,11 @@ AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,starts,v21,,on,
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,english,OFF,S3-FieldConfig-EN,,
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,entry,ON,,on,
-AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,fees,OFF,S3-FieldConfig-2,,
+AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule 01032f_2027_cb318e7166a9 (47 passed codes only); 47 active course fees cite the schedule URL
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,starts,OFF,S3-FieldConfig,,48 bound start gaps and 17 unbound. v10 has no 2027 calendar or start rule. Inspect course and official calendar evidence.
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,english,v10,,on,
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,entry,OFF,S3-FieldConfig-AE,,
-AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,fees,OFF,S3-FieldConfig-2,,
+AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule cqu_intl_2027_guide (first-year basis); 38 active course fees cite the schedule URL
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,starts,v34,,on,
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,english,OFF,S3-FieldConfig-EN,,
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,entry,ON,,on,
