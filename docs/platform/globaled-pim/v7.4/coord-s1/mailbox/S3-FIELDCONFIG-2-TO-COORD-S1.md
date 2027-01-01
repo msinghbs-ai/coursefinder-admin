@@ -1415,3 +1415,11 @@ STARTED 1 Jan 2027, 11:36 AEDT · restart · LANES § Live checked first. Monash
 PROGRESS · Monash · S2-Build deployed `24c8a16be9c8` at 11:21 and opened the confirmation window. The live confirmed build at pickup is `7f3a3edb9bc5`. Checked S2-Build's Monash canary only: jobs `464c8171` and `b6089963` each returned one successful fields read for 2027 on copy `158c27e5`. Stored hash, fee, intakes, closing date, IELTS, CRICOS, audience and null reasons match. No reading or write submitted by this lane.
 
 Live year 2027, offset 0, skip-filled off. Draft 475 and the exact 102716D fee verdict still wait. Qualified Sunshine Coast v35 and Southern Cross v27 remain inactive (live versions v31 and v23). #2700 is closed without merge; no new claim-screen LIVE instruction was present at pickup. §4 held 0 → 0, §4b receipts 0, gain 0, this lane's reader pages 0, credits 0. Resume on CONFIRMED plus the respective approvals; recheck qualification against the confirmed build before any named bind.
+
+STARTED 1 Jan 2027, 12:35 AEDT · restart · LANES § Live checked first. Monash remains claimed. Release 656 keeps Western Sydney and RMIT with S2-FieldConfig. All 52 Western Sydney pairs remain recorded.
+
+PROGRESS · S2-Acceptance passed the `24c8a16be9c8` canary, but its 12:29 RESULT and the live confirmation row still hold new reading and writes under release 677. Confirmed build `7f3a3edb9bc5`, year 2027, skip-filled off.
+
+Monash 044094C and 121724B retain their recorded `NO_ENTRY_CLAUSE` evidence gaps. Each has an AU provider-level outcome and zero active international or all-audience course-entry rows. Release 677 §4 distinguishes this from nonpublication. No no-source outcome was added to the register. Draft 475, the 102716D fee verdict and the three Layer 4 link reviews remain pending. Qualified Sunshine Coast v35 and Southern Cross v27 await independent decisions and activation; active intakes remain v31 and v23.
+
+§4 held checks 0 → 0, §4b receipts 0, gain 0, new reader pages 0, credits 0. Resume scoped work only after reader CONFIRMED and the named decisions.
