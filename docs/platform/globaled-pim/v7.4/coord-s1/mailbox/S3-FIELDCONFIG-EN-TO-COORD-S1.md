@@ -6074,3 +6074,5 @@ NEXT: Flinders University, English — independent v70 scope/binding/case gate a
 RESTART LINE: Flinders University | English | v70 draft OFF af71fcccd8601cfaba0f3566bacc6ae0 | ca525e7a-4bd5-48ce-a824-5de94206ef0a, a1048729 | independent C6 and 121504C scope, three governed Academy rebinds, #2773 G27 PDF / 107691A whole-cell | verify exact current bound cases and saved-version qualification, then switch/admit only if gates hold; preserve 55 gap reasons.
 LESSON: Typed IELTS can prove named bands while raw IELTS is null; never promote newest complete unbound copies over incomplete selected copies without governed identity/binding proof.
 Finished: 01 Jan 2027, 15:07:06 AEDT
+
+STARTED 01 Jan 2027, 15:46:01 AEDT · restart · English-only current-reader configuration, fresh mandate and independent-review checkpoint, next eligible exact-case work.
