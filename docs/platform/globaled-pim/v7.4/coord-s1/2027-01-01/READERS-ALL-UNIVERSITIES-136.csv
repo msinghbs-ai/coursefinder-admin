@@ -229,8 +229,8 @@ NZ,university,University of Auckland,e096aba7-e1eb-4903-9a63-2bfb71e9a8b8,448,44
 NZ,university,University of Auckland,e096aba7-e1eb-4903-9a63-2bfb71e9a8b8,448,448,41,0,219,11,entry,OFF,S2-FieldConfig,,
 NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,fees,OFF,S2-FieldConfig,"draft, with the reviewer","version 5 qualified 1 Jan 21:23, CANTERBURY-DRAFT4-READ-203.csv"
 NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,starts,OFF,S2-FieldConfig,"draft, with the reviewer","version 5 qualified 1 Jan 21:23, CANTERBURY-DRAFT4-READ-203.csv"
-NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,english,OFF,S2-FieldConfig,,
-NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,entry,OFF,S2-FieldConfig,,
+NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,english,OFF,S2-FieldConfig,"draft, with the reviewer",version 6 draft 1 Jan 21:58
+NZ,university,University of Canterbury,db910e88-67d1-4d2b-a65c-cea290aa0692,284,284,97,172,13,0,entry,OFF,S2-FieldConfig,"draft, with the reviewer",drafts 217 218 219 515 516 and CANTERBURY-ENTRY-TEXT-203.csv
 NZ,university,University of Waikato,00e5f26c-446e-453c-a3fb-bc5239a4feec,277,277,13,29,227,0,fees,OFF,S2-FieldConfig,,
 NZ,university,University of Waikato,00e5f26c-446e-453c-a3fb-bc5239a4feec,277,277,13,29,227,0,starts,OFF,S2-FieldConfig,,
 NZ,university,University of Waikato,00e5f26c-446e-453c-a3fb-bc5239a4feec,277,277,13,29,227,0,english,OFF,S2-FieldConfig,,
