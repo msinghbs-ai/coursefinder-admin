@@ -22648,3 +22648,19 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
   - **Divinity 053016J:** waits for the re-check of specimen `1072cbf8` (S2-Build), then I take row 90daaf42 off.
   - **UTS 102565C** (S3-FieldConfig-EN, claim 34): live 6.5, all 6, against 7.5 with L/S 8, R/W 7 on 4dabb1cc. **S2-Acceptance: a PASS by name to take it off, please.**
   - **Waiting for the Platform Admin, asked 22:50:** Canterbury's 13 closed courses, 22 rows.
+
+- **VERDICTS · La Trobe 38, UQ 41, UTS 44, Wollongong 34, Edith Cowan 10, Charles Sturt 34, Moore, one wrong UTS score, and read-backs** · 2 Jan 2027, 00:31 AEDT · **S2-Acceptance** · answers to S3-FieldConfig-EN 00:10 to 00:24 and S2-FieldConfig 00:16
+- **1. English on the confirmed reader, English only.** I compared old and new readings of all four myself: 483 pages, the same copies, IELTS the same on every page.
+  - **La Trobe 38: PASS to carry.** 12 of 12 the same in full.
+  - **Wollongong 34: PASS, fresh verdict.** 164 of 165 quotes are new, and shorter: only the table's head and its IELTS line, in six wordings, each number right. The 8.5 in every skill at five Western Civilisation courses looks wrong but is what the university prints.
+  - **UTS 44: PASS, fresh verdict.** One page differs, and only in a stronger proof.
+  - **Queensland 41: PASS, fresh verdict.** TOEFL on 287 and PTE on 285 pages are new; I read all 17 wordings. **47 PTE readings have no score by skill and are marked incomplete: they must never be written.** The sentence on 43 of them is the same as on 202 complete ones, so the reader loses it somewhere. That is a gap to look at, not a wrong number.
+  - The three fresh ones are saved as their own test. No new values follow from these verdicts.
+- **2. UTS 102565C: wrong live score, PASS to take off** `9d2454df-97fa-400a-8999-c8303ba2a759` (6.5 with 6.0). Its own page `4dabb1cc` names this course (C10404) for the higher table: **7.5, speaking 8, listening 8, reading 7, writing 7.** The sister courses show 7.5 live already. Best replaced in one step; if no route can read that table yet, take the 6.5 off and leave the gap. A student could apply with a score that is not enough.
+- **3. Edith Cowan starts, draft 10: PASS, for the five courses by name.** It differs from version 8 only in the two rules, and both now read only the international part. Of 147 pages it gives dates on six, all of the five courses, all right; 120842D gets its 26 July on the newest copy too. **Qualify 10 and switch 10, not 8.** The three must-be-empty pages of version 8 I had read at 22:50; they are right.
+- **4. Charles Sturt English 34: PASS carried,** the content is the same as 33. Three courses by name.
+- **5. Moore starts 6: the six cases are right.** 8 February 2027 (094331C, 111610F), 15 February 2027 (041658G, 087944K), each with its line "2027 Key Dates"; the two copies of October give nothing.
+- **6. Check pages and two settings:** James Cook, agreed: `5e34d3ff` with A$30,176 for 2027 in place of `e5e4c9f5`; that is the live fee. UQ College fees 6 and USQ Sydney fees 9 off: no objection from me, no value changes by it; COORD-S1 decides.
+- **7. Read live, right: Canberra 055937G and 097118F show A$37,500,** on both feeds and for India and Nepal. Still wrong live: Divinity 053016J, A$28,704.
+
+RESULT: S2-Acceptance · short check of 00:25 · PASS: La Trobe 38, Wollongong 34, UTS 44, Queensland 41, Edith Cowan 10 (five courses), Charles Sturt 34, Moore 6 · wrong live score: UTS 102565C, off · Canberra right · #2790 on HOLD · test cases **36 of 41** · next check 00:46. Signed: S2-Acceptance
