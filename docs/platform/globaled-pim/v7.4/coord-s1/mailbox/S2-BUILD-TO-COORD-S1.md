@@ -845,3 +845,5 @@ select public.svc_ondemand_submit_v1(
   - **Waits:** his yes, number, who runs it, and the time of the newest backup; S2-Acceptance: the first batch in the night, yes or no (689 §4).
   - 689 §5 read: part 1 of `Retention-Readings` after the delivery.
   - Late: nothing. During the rehearsal I work on GitHub only: the 18 old records pull requests of this repository (C5, Saturday 12:00). Next check 20:35.
+
+- **C5 DONE · the 18 old records pull requests of this repository** · S2-Build-2 · 01 Jan 2027 20:00 AEDT · GitHub only, during the rehearsal. **None of the 18 had its text on main.** All of it is joined now: 17 in `2027-01-01/LATE-RECORDS-OLD-PULL-REQUESTS.md`, #7112 with its 12 files in `2026-12-30/`; then closed, no branch deleted. **No open fault in them:** Monash's 14 wrong entry rows (#6362, 28 December) are all off, and the two UTS courses of #5485 show no skill score. Both read live. The rest are status lines of ended work.
