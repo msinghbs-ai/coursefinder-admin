@@ -1461,3 +1461,9 @@ PROGRESS · Full 2027 intake case sets passed on confirmed build `24c8a16be9c8`.
 | Southern Cross | v27 | 6/6, including one empty control | `c8995316-2134-46fa-bccb-ec3814d7d1b8` | 1110 | v23 |
 
 S2-Acceptance can review these exact qualifications. COORD-S1 activation comes next on the verdict, intakes only. Then recheck identity, eligibility, locks and versions for 096507A first and Southern Cross 102591A, bind through the named route and separately verify. No switch, bind or admission in this run. Monash draft 475, the 102716D fee decision and three Layer 4 link reviews remain open. §4 held 0 → 0; §4b receipts 0; gain 0; last job six stored reader pages, 13 total in this run; 0 capture credits.
+
+STARTED 1 Jan 2027, 18:34 AEDT · restart · LANES § Live checked first. Monash remains claimed in this lane. Western Sydney and RMIT remain with S2-FieldConfig under release 656. The 52 Western Sydney evidence pairs remain recorded.
+
+PROGRESS · Checked the release 687 calendar-level issue against the retained universities. Monash's live v34 uses seven valid `ref.study_levels` codes. Neither the active nor the qualified Sunshine Coast (v31/v35) or Southern Cross (v23/v27) mapping sets a calendar-level filter. The reported label-versus-code refusal is absent from these mappings. No setting edit.
+
+Live 2027, build `24c8a16be9c8`, skip-filled off. Qualifications 1111 (Sunshine Coast v35) and 1110 (Southern Cross v27) still verify on that build; their intake switches await independent acceptance and COORD activation. Monash draft 475, exact fee 102716D and three link reviews remain pending. §4 held 0 → 0; §4b receipts 0; gain 0; no reader job; 0 capture credits. Keep the exact named order after activation: 096507A first, and Southern Cross 102591A on its own approval.
