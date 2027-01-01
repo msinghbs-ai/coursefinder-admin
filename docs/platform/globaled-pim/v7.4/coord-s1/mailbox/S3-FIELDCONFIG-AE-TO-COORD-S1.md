@@ -5400,3 +5400,5 @@ Finished: 02 Jan 2027, 09:05:46 AEDT
 STARTED 02 Jan 2027, 09:51:20 AEDT · restart · academic entry evidence, qualification and receipt reconciliation; resume from fresh restart line.
 
 CLAIM [object Promise] · Central Queensland University · S3-FieldConfig-AE · India, Nepal and global separately; current C6 proof and CQU nursing/diploma changed-prerequisite check; no repeat of accepted Nepal cases · R704
+
+02 Jan 2027, 09:55:23 AEDT · CLAIM timestamp correction for R704: Central Queensland University AE claim at approximately 09:54 AEDT (commit 89743c49); prior timestamp rendering failed. Same scope and claim, no duplicate.
