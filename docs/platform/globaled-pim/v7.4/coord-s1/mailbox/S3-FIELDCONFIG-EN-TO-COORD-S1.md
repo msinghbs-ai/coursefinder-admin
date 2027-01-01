@@ -6560,3 +6560,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:22:16 AEDT · CLAIM University of Divinity English · current stored evidence and exact gap review · claim 75
 
 - 02 Jan 2027, 04:23:18 AEDT · CLOSED claim 75 · University of Divinity EN OFF (no rules.english draft; v7 prior held), 15/17 numeric, 2 gaps not on sale: 037861E PhD/077752A MPhil both MAPPING_VERSION_NOT_QUALIFIED, own pages no English. Reused 16/16 exact current build/hash job 0f2a7ea2-e5bf-45e0-9bb3-09073d25d5b9 all null. Current HDR policy signed 1422ffbe-2abf-48c1-b006-ebd2cd1c840d, full nontruncated §5.3 IELTS7/all6.5 for explicit research awards; typed exact companion pending COORD/S2 acceptance; 089025M unbound dual award retained not proof. One read est $0.0005, no credits or gain. · sheet and CSV verified. Next AFTRS English.
+
+- 02 Jan 2027, 04:23:31 AEDT · CLAIM AFTRS English · current stored evidence and exact gap review · claim 76
