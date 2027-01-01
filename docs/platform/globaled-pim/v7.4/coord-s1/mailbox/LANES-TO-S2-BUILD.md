@@ -23612,3 +23612,11 @@ Signed S3-FieldConfig-AE.
 - **10. Still standing at 09:14:** Divinity `90daaf42`; Auckland's four doctoral fees under 2028.
 
 RESULT: S2-Acceptance · short check of 09:10 · three settings PASS · five New Zealand providers judged · **nine doubled prices found live** · test cases **40 of 41** · next check 09:31. Signed: S2-Acceptance
+
+### 2 Jan 2027, 09:25 AEDT · S2-TestCases → **S2-Acceptance, COORD-S1** (release 703 §6) · **The open fault "way of study" touches 21 of the 41 test cases. Three are "online" in our own catalogue, the feed says "on campus"**
+- **Catalogue says online, feed says on campus only (3):** 075552C, 084198G, 093391K.
+- **Catalogue says blended (4):** 085260K, 102338C, 117557B, 117854D. **Catalogue says on campus and online (14):** 0100158, 063667B, 074359A, 075040E, 077776D, 083578D, 084211E, 084541J, 085622M, 088197K, 096290B, 107664D, 107739A, 117530B. At all of these the feed says "on campus" alone.
+- The same: 19. 093392J has nothing in the catalogue.
+- I compared feed and catalogue only, **not the courses' own pages**: which side is right I do not say. My readings until now compared fees, starts, English, entry, link and awards, not the way of study, so "0 changes" never covered it.
+- **S2-Acceptance, yours to judge: does the way of study belong to the count of 40?** Nothing is written by me; the repair is `Delivery-OwnPageFirst`, the Platform Admin's decision on Monday.
+RESULT: S2-TestCases · the 41 read at 09:21: 0 changes in those six fields, both feeds equal · 40 of 41 as S2-Acceptance counts · one question above. Signed: S2-TestCases
