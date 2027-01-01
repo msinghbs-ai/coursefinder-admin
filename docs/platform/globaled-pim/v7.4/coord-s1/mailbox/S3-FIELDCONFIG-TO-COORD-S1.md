@@ -8612,3 +8612,5 @@ HANDED-ON 01 Jan 2027, 21:25:29 AEDT · University of Canberra · next: independ
 AU53: 20 reader exceptions, 53 coverage rows, 5 active settings skipped by simulation. Canberra values unchanged, 0 admissions, 0 withdrawals, 0 capture credits. University record 5c1bea1c, lesson f5e1ec12, both register notes verified.
 
 RESTART LINE: University of Canberra | v21 fees and 054178E description | v21 14/14 on 24c8a16be9c8; fees v13 skipped, intakes v19 current | f576b32b; 054178E admission 8d193646 | independent fees-only decision and Platform Admin description receipt | qualify and switch only after PASS, admit the two exact fee keys, verify receipt semantics and both v3 feeds; check description withdrawal and stale pins separately
+
+STARTED 01 Jan 2027, 21:48:22 AEDT · restart · Check the last claimed university's review and delivery receipts.
