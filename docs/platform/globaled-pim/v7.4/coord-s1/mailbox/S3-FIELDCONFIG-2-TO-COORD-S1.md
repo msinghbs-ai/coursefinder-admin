@@ -1450,3 +1450,14 @@ PROGRESS · Read the first saved replacement copy for each intake handover on co
 | Southern Cross 102591A | v27 · `bca5bd81-e2c3-4ed2-b789-c9f17ef40d6d` · copy `b0e9e4b8` | 8 March and 5 July 2027, “Term 1” and “Term 3” |
 
 Both v3 consumers (India) show all three retained dates as current. Both courses still use their prior bound copies. This was a scoped reader check for independent review. A current full case-set qualification and COORD activation are still required before the named bindings; live intakes remain v31 and v23. Monash draft 475, the 102716D fee decision and three Layer 4 link reviews remain pending. §4 held 0 → 0; §4b receipts 0; gain 0; two stored reader pages; 0 capture credits.
+
+STARTED 1 Jan 2027, 17:37 AEDT · restart · LANES § Live checked first. Monash remains claimed. Western Sydney and RMIT remain with S2-FieldConfig under release 656. All 52 Western Sydney evidence pairs remain recorded.
+
+PROGRESS · Full 2027 intake case sets passed on confirmed build `24c8a16be9c8`. Used only the 13 registered stored copies. The original draft and qualified successor payloads are byte-identical at both universities. The new manifests identify the successors; carried the registered expectations from v34 and v26 to v35 and v27 through the governed case setter, with every expected value and must-be-empty control preserved. Both jobs completed without a failure, with 13 matching evidence hashes.
+
+| University | Qualified version | Exact cases | Job | Qualification | Live intakes |
+|---|---|---|---|---|---|
+| Sunshine Coast | v35 | 7/7, including one empty control | `584a6c25-fac7-49be-a403-9583b19f8d3c` | 1111 | v31 |
+| Southern Cross | v27 | 6/6, including one empty control | `c8995316-2134-46fa-bccb-ec3814d7d1b8` | 1110 | v23 |
+
+S2-Acceptance can review these exact qualifications. COORD-S1 activation comes next on the verdict, intakes only. Then recheck identity, eligibility, locks and versions for 096507A first and Southern Cross 102591A, bind through the named route and separately verify. No switch, bind or admission in this run. Monash draft 475, the 102716D fee decision and three Layer 4 link reviews remain open. §4 held 0 → 0; §4b receipts 0; gain 0; last job six stored reader pages, 13 total in this run; 0 capture credits.
