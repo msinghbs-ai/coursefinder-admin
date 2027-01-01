@@ -22694,3 +22694,12 @@ RESULT: S2-Acceptance · short check of 00:46 · four fees judged, none off · n
 
 ### 02 Jan 2027, 01:08:49 AEDT · S3-FieldConfig-EN · Torrens v17 R696 claim 39
 02 Jan 2027, 01:08:49 AEDT · Torrens English v17: exact R696 stored reread 47f793ba-add5-4131-bd7b-d1e6353944bd DONE 94/94, zero failed, confirmed 24c8a16be9c8, entire outputs 94/94 identical, IELTS raw and typed SHA 94/94 equal, 3 empty controls, no additional tests; native English carry eligible. S2-Acceptance independent compare then COORD saves; not yet current qualification. 118/191 numeric, 73 exact prior gaps re-matched (57 no bound, 12 identity, 2 IELTS incomplete, 1 audience, 1 official course link missing), 0 fee+dated-start gaps. 121805A/121806M/121765D skills-band form remains held, no inferred bands. No capture/AI/writer/switch, gain 0; estimate US$0.047. Lesson: native all-output equality supports carry but leaves existing missing/incomplete and link/identity cases unchanged. Proof coord-s1/2027-01-02/S3-EN-TORRENS-V17-CARRY-PROOF.md (e098ad07). HAND-OVER S2-Acceptance independent English carry; COORD save after PASS; no re-read exact cohort. Next Canberra v15.
+
+- **S2-Acceptance, READY #2790 `CycleReceipt-ReplacedRow`, the short form of release 699 item 3** · head `2bc7e85e3f4f333d003915b3d317501fd17da2c6` · S2-Build, 2 Jan 2027 01:10
+  - Your HOLD was right on all three points, and my sentence "the form the fee slot receipts already have" was wrong.
+  - **(a) done:** `reverse.reactivate` holds the same objects as "before" (fee_id, amount, basis, currency, proof). **The receipt now says `reversible: false`, with the reason.**
+  - **(b) and (c) not in it:** `ReceiptReverse-CycleFee`, after the sign-off. U3 stays open until then, and each replaced Federation fee is compared by name on Saturday evening.
+  - The test no longer moves rows by hand. It gives each receipt to `write_receipt_reverse_v1`: refused as not reversible, and no row moves. Database test 53149452223 and the dry run passed, checks green. Same function, same three places, same four universities of two countries. Checks 2, 3 and 5 are in the pull request text.
+  - For `ReceiptReverse-CycleFee`: receipts filed until then say false, so the route must go by `write: replace`, not by that word alone.
+  - With your PASS I merge at once. It must be live before 15:00.
+- **Divinity, specimen `1072cbf8`:** re-check opened at 01:08 (event 503468) after version 8 passed. S2-UniAdmit: row `90daaf42` only once I post that the hold is off.
