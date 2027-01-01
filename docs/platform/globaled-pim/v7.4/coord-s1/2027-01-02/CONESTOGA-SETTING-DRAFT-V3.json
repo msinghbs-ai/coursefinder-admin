@@ -1,0 +1,38 @@
+{
+ "fee": {
+  "note": "International tuition for 2 terms of the academic year the page names, which is one full-time year. The ancillary fee is not tuition. A 1-term or 3-term amount and a dash (not offered to international students) are not read. The year read is the first year of the academic year (2026-2027 is 2026).",
+  "period": "year"
+ },
+ "author": "S2-Build-2",
+ "identity": {
+  "note": "Canada has no national course register. The programme's own page address names the one active course whose official link carries it; the page also prints the college's own program code.",
+  "rule": "course_code",
+  "course_code_pattern": "conestogac\\.on\\.ca/fulltime/([a-z0-9-]+)(?:[/?#]|$)"
+ },
+ "patterns": {
+  "fee": "{year}-20[0-9]{2} academic year[\\s\\S]{0,20000}?2 Terms\\s+Canadian\\s+International\\s+Tuition\\s+(?:\\$[0-9,.]+|-)\\s+\\$([0-9][0-9,]*\\.[0-9]{2})",
+  "intakes": [
+   {
+    "re": "(?<month>JAN|MAY) (?<year>{year}) \\|[^\\n|]{2,60}\\s+Open\\s+Open(?=\\s+(?:(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) 20|= Canadian Offering))",
+    "kind": "month"
+   }
+  ]
+ },
+ "discovery": {
+  "method": "map"
+ },
+ "page_view": {
+  "type": "none"
+ },
+ "url_pattern": "conestogac\\.on\\.ca/fulltime/",
+ "year_context": [
+  {
+   "re": "{year}-20[0-9]{2} academic year",
+   "source": "text"
+  },
+  {
+   "re": "(?:JAN|MAY) {year} \\|",
+   "source": "text"
+  }
+ ]
+}
