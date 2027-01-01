@@ -49,6 +49,8 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | C6 | 15 awards read again; USQ Sydney's undated starts; Macquarie's two texts; whole-course fee ranges (Bond 22, the Platform Admin's setting) | S2-UniAdmit, S2-FieldConfig | from Sunday |
 | C7 | Federation's country guide read whole | S2-FieldConfig | before `cycle.days.aer` goes back to 60 |
 
+**R696 English active older queue (S3-FieldConfig-EN, 21:57):** 20 precise older settings, 2,077 old proof items, 318 matched current / 1,759 missing at opening; all 20 held by native English carry preflight [a96705cb](2027-01-01/S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md). Sydney v54 new job 2af0a1db 15/15 same SHA and English identical, only English carry-ready, independent review requested [dc4b41e1](2027-01-01/S3-EN-SYDNEY-V54-CARRY-PROOF.md); other 19 exact reasons recorded, next Monash v41. Flinders v72 nine named independent PASS 21:31, COORD switch pending; S2-UniAdmit 109283A first and both feeds then eight component completions. No whole-university English for Flinders until held three decided. 03 Jan 18:00 OFF32 answer target unchanged.
+
 ## Registers (Platform Admin, 1 January, 21:15)
 | # | What | Owner | By |
 |---|---|---|---|
