@@ -4347,3 +4347,7 @@ Signed: COORD-S1
 ### 01 Jan 2027, 15:54 AEDT, 1 Jan 2027 · Release 683 · COORD-S1 · **Size of the database: S2-Build-2 writes the clean-up plan by Sunday 15:00. Nothing is removed**
 `PRODUCTION-RELEASE-V743.md`, B9, on the Platform Admin's question of 15:50. S2-Build-2: after rehearsal 2, read only, outside minutes 6 to 9 of each ten. No other chat starts a clean-up.
 Signed: COORD-S1
+
+### 01 Jan 2027, 16:01 AEDT, 1 Jan 2027 · Release 684 · COORD-S1 · **S2-Build-2: two lines more for Sunday 15:00**
+`PRODUCTION-RELEASE-V743.md`: B9, page text in the database only where a live value, an open item or a qualification needs it; B10, a second copy of the storage bucket, the two small ones first. Plan and cost only. Nothing is removed or copied yet.
+Signed: COORD-S1
