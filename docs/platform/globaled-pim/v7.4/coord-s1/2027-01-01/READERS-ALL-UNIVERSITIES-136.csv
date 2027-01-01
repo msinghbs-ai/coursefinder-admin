@@ -2,11 +2,11 @@ country,type,university,provider_id,courses,with_link,fee_2027,start_2027,englis
 AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,fees,OFF,S3-FieldConfig-2,blocked,87 gaps. Signed example 9c0dd9d9 gives an undated per-subject amount. The dated 2027 teaching page is domestic CSP. S1-UniFinder-Pages to obtain a dated international schedule.
 AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,starts,v6,,on,
 AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,english,OFF,S3-FieldConfig-EN,,
-AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,entry,ON,,on,
+AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university_college,SAE University College,141c895b-9fd5-4c10-9427-bf457593de37,57,46,27,30,41,32,fees,v12,,on,
 AU,university_college,SAE University College,141c895b-9fd5-4c10-9427-bf457593de37,57,46,27,30,41,32,starts,v12,,on,
 AU,university_college,SAE University College,141c895b-9fd5-4c10-9427-bf457593de37,57,46,27,30,41,32,english,v16,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/40 same version and SHA items; 40 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university_college,SAE University College,141c895b-9fd5-4c10-9427-bf457593de37,57,46,27,30,41,32,entry,ON,,on,
+AU,university_college,SAE University College,141c895b-9fd5-4c10-9427-bf457593de37,57,46,27,30,41,32,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,fees,OFF,S3-FieldConfig-2,draft,S2-Acceptance: held 02664k_2027_56f383e61255. Current signed job 9f63002c confirms BU51 / 091315E A$44000 total exact. BU52A excluded on identity conflict.
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,starts,v3,,on,
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,english,OFF,S3-FieldConfig-EN,,
@@ -14,11 +14,11 @@ AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,fees,OFF,S3-FieldConfig-2,draft,S2-FieldConfig draft 514 adds two institution-printed annual phrases that match all 13 read fees. With S2-Acceptance before COORD-S1 and then version 5 retest.
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,starts,OFF,S3-FieldConfig,,41 bound start gaps. v2 states dates are set by teaching colleges. Check the relevant college calendars before assigning an outcome.
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,english,OFF,S3-FieldConfig-EN,,
-AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,entry,ON,,on,
+AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,fees,OFF,S3-FieldConfig-2,blocked,27 gaps. First-party 2027 flipbook wrapper 915cf445 has only edition title in signed read 1ac3972b. Need governed storage of the separately named PDF attachment.
 AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,starts,v3,,on,
 AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,english,OFF,S3-FieldConfig-EN,,
-AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,entry,ON,,on,
+AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule nida_bfa_intl_2027 (BFA only; MFA held); 6 active course fees cite the schedule URL
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,starts,v8,,on,
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,english,OFF,S3-FieldConfig-EN,,
@@ -26,7 +26,7 @@ AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,fees,OFF,S3-FieldConfig-2,draft,S2-Acceptance: job c5fd1017 proves 2027 international undergraduate A$29800 across two semesters. Preview only 041656J. Exclude postgraduate and sibling exit awards.
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,starts,v6,,on,
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,english,OFF,S3-FieldConfig-EN,,
-AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,entry,ON,,on,
+AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,fees,OFF,S3-FieldConfig-2,draft,S2-Acceptance: held aftrs_intl_2027; job 168f4e6d reads original and text copy. 108903H A$63072 indicative full course. 096795K teachout. Review 39-week register against printed two semesters and validate grouped row read.
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,starts,OFF,S3-FieldConfig,,Two bound start gaps. v1 has no dated rule. Inspect both own programme copies for 2027 starts and check the official calendar.
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,english,OFF,S3-FieldConfig-EN,,
@@ -34,143 +34,143 @@ AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-
 AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,fees,v43,,on,
 AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,starts,v56,,on,
 AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,english,v54,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/15 same version and SHA items; 15 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,entry,ON,,on,
+AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,UNSW Sydney,22657140-1cb0-4fa7-91df-90518ea8b35b,610,436,281,415,391,360,fees,v32,,on,
 AU,university,UNSW Sydney,22657140-1cb0-4fa7-91df-90518ea8b35b,610,436,281,415,391,360,starts,v28,,on,
 AU,university,UNSW Sydney,22657140-1cb0-4fa7-91df-90518ea8b35b,610,436,281,415,391,360,english,OFF,S3-FieldConfig-EN,,
-AU,university,UNSW Sydney,22657140-1cb0-4fa7-91df-90518ea8b35b,610,436,281,415,391,360,entry,ON,,on,
+AU,university,UNSW Sydney,22657140-1cb0-4fa7-91df-90518ea8b35b,610,436,281,415,391,360,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,530,416,334,305,512,291,fees,v32,,on,
 AU,university,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,530,416,334,305,512,291,starts,v34,,on,
 AU,university,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,530,416,334,305,512,291,english,v41,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/27 same version and SHA items; 27 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,530,416,334,305,512,291,entry,ON,,on,
+AU,university,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,530,416,334,305,512,291,entry,ON,,on,R696 2 current bound page text copies both ENTRY_ALREADY_LIVE; field-specific fresh wording proof pending; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,fees,v25,,on,
 AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,starts,v32,,on,
 AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,english,v29,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 217/223 same version and SHA items; 6 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,entry,ON,,on,
+AU,university,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,499,257,205,212,469,232,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,477,409,300,202,422,224,fees,v64,,on,
 AU,university,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,477,409,300,202,422,224,starts,v62,,on,
 AU,university,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,477,409,300,202,422,224,english,OFF,S3-FieldConfig-EN,"draft, with the reviewer",coord-s1/2027-01-01/S3-EN-FLINDERS-V72-DIRECT-ONLY-PROOF.md b23c6dc3-7d58-4e1c-810a-e9d3e777673e 14/14 MATCH; S2-Acceptance PASS 21:31 nine named only; COORD switch pending 87e1cbc0; no whole university admission
-AU,university,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,477,409,300,202,422,224,entry,ON,,on,
+AU,university,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,477,409,300,202,422,224,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,RMIT University (RMIT),8e1adb6c-e069-43db-9584-bd054255e702,468,355,323,246,451,306,fees,v50,,on,
 AU,university,RMIT University (RMIT),8e1adb6c-e069-43db-9584-bd054255e702,468,355,323,246,451,306,starts,v47,,on,
 AU,university,RMIT University (RMIT),8e1adb6c-e069-43db-9584-bd054255e702,468,355,323,246,451,306,english,v48,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/279 same version and SHA items; 279 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,RMIT University (RMIT),8e1adb6c-e069-43db-9584-bd054255e702,468,355,323,246,451,306,entry,ON,,on,
+AU,university,RMIT University (RMIT),8e1adb6c-e069-43db-9584-bd054255e702,468,355,323,246,451,306,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,The University of Melbourne (UniMelb),de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,438,353,284,166,286,121,fees,v59,,on,
 AU,university,The University of Melbourne (UniMelb),de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,438,353,284,166,286,121,starts,v79,,on,
 AU,university,The University of Melbourne (UniMelb),de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,438,353,284,166,286,121,english,v73,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/201 same version and SHA items; 201 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,The University of Melbourne (UniMelb),de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,438,353,284,166,286,121,entry,ON,,on,
+AU,university,The University of Melbourne (UniMelb),de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,438,353,284,166,286,121,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Swinburne University of Technology,349da14b-66b1-4c57-9dfd-6f9c36412432,394,216,169,163,373,168,fees,v28,,on,
 AU,university,Swinburne University of Technology,349da14b-66b1-4c57-9dfd-6f9c36412432,394,216,169,163,373,168,starts,v39,,on,
 AU,university,Swinburne University of Technology,349da14b-66b1-4c57-9dfd-6f9c36412432,394,216,169,163,373,168,english,v37,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/156 same version and SHA items; 156 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Swinburne University of Technology,349da14b-66b1-4c57-9dfd-6f9c36412432,394,216,169,163,373,168,entry,ON,,on,
+AU,university,Swinburne University of Technology,349da14b-66b1-4c57-9dfd-6f9c36412432,394,216,169,163,373,168,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,386,355,295,304,373,309,fees,v23,,on,
 AU,university,The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,386,355,295,304,373,309,starts,v36,,on,
 AU,university,The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,386,355,295,304,373,309,english,v41,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/290 same version and SHA items; 290 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,386,355,295,304,373,309,entry,ON,,on,
+AU,university,The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,386,355,295,304,373,309,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Australian National University,e47a940d-186f-4a17-bb22-2b794b73248c,377,341,285,293,360,309,fees,v14,,on,
 AU,university,Australian National University,e47a940d-186f-4a17-bb22-2b794b73248c,377,341,285,293,360,309,starts,v21,,on,
 AU,university,Australian National University,e47a940d-186f-4a17-bb22-2b794b73248c,377,341,285,293,360,309,english,OFF,S3-FieldConfig-EN,,
-AU,university,Australian National University,e47a940d-186f-4a17-bb22-2b794b73248c,377,341,285,293,360,309,entry,ON,,on,
+AU,university,Australian National University,e47a940d-186f-4a17-bb22-2b794b73248c,377,341,285,293,360,309,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,365,292,262,256,352,222,fees,v43,,on,
 AU,university,Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,365,292,262,256,352,222,starts,v49,,on,
 AU,university,Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,365,292,262,256,352,222,english,OFF,S3-FieldConfig-EN,,
-AU,university,Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,365,292,262,256,352,222,entry,ON,,on,
+AU,university,Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,365,292,262,256,352,222,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of Technology Sydney (UTS),9d22a19e-c3f7-4012-b738-17bc0b481e7f,356,297,259,243,341,262,fees,v34,,on,
 AU,university,University of Technology Sydney (UTS),9d22a19e-c3f7-4012-b738-17bc0b481e7f,356,297,259,243,341,262,starts,v41,,on,
 AU,university,University of Technology Sydney (UTS),9d22a19e-c3f7-4012-b738-17bc0b481e7f,356,297,259,243,341,262,english,v44,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/16 same version and SHA items; 16 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,University of Technology Sydney (UTS),9d22a19e-c3f7-4012-b738-17bc0b481e7f,356,297,259,243,341,262,entry,ON,,on,
+AU,university,University of Technology Sydney (UTS),9d22a19e-c3f7-4012-b738-17bc0b481e7f,356,297,259,243,341,262,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,The University of Western Australia,9109fe0c-9f44-4e2d-a136-eb00dec24701,325,299,241,182,256,187,fees,OFF,S3-FieldConfig-2,draft,S2-Acceptance review: signed job 00390d52 on 24c8a16be9c8. Three 2027 international tables. Native-code preview bound 218/218: 215 agree and three first fills. University record has exact evidence.
 AU,university,The University of Western Australia,9109fe0c-9f44-4e2d-a136-eb00dec24701,325,299,241,182,256,187,starts,v34,,on,
 AU,university,The University of Western Australia,9109fe0c-9f44-4e2d-a136-eb00dec24701,325,299,241,182,256,187,english,OFF,S3-FieldConfig-EN,,
-AU,university,The University of Western Australia,9109fe0c-9f44-4e2d-a136-eb00dec24701,325,299,241,182,256,187,entry,ON,,on,
+AU,university,The University of Western Australia,9109fe0c-9f44-4e2d-a136-eb00dec24701,325,299,241,182,256,187,entry,ON,,on,R696 one alternate current text but selected copy NO_SIGNED_READING; recover exact selected proof; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Macquarie University,188103a5-1aba-4f99-bd3e-0416659086d3,305,181,145,144,220,118,fees,v31,,on,
 AU,university,Macquarie University,188103a5-1aba-4f99-bd3e-0416659086d3,305,181,145,144,220,118,starts,v31,,on,
 AU,university,Macquarie University,188103a5-1aba-4f99-bd3e-0416659086d3,305,181,145,144,220,118,english,OFF,S3-FieldConfig-EN,,
-AU,university,Macquarie University,188103a5-1aba-4f99-bd3e-0416659086d3,305,181,145,144,220,118,entry,ON,,on,
+AU,university,Macquarie University,188103a5-1aba-4f99-bd3e-0416659086d3,305,181,145,144,220,118,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Western Sydney University,1719c3ba-1ddf-483e-935e-c750124ba99c,302,275,178,181,277,129,fees,v46,,on,
 AU,university,Western Sydney University,1719c3ba-1ddf-483e-935e-c750124ba99c,302,275,178,181,277,129,starts,v39,,on,
 AU,university,Western Sydney University,1719c3ba-1ddf-483e-935e-c750124ba99c,302,275,178,181,277,129,english,OFF,S3-FieldConfig-EN,,
-AU,university,Western Sydney University,1719c3ba-1ddf-483e-935e-c750124ba99c,302,275,178,181,277,129,entry,ON,,on,
+AU,university,Western Sydney University,1719c3ba-1ddf-483e-935e-c750124ba99c,302,275,178,181,277,129,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Queensland University of Technology,2c4f515c-c146-4e90-ba8a-294130aa1f40,294,210,186,186,272,176,fees,v16,,on,
 AU,university,Queensland University of Technology,2c4f515c-c146-4e90-ba8a-294130aa1f40,294,210,186,186,272,176,starts,v16,,on,
 AU,university,Queensland University of Technology,2c4f515c-c146-4e90-ba8a-294130aa1f40,294,210,186,186,272,176,english,OFF,S3-FieldConfig-EN,,
-AU,university,Queensland University of Technology,2c4f515c-c146-4e90-ba8a-294130aa1f40,294,210,186,186,272,176,entry,ON,,on,
+AU,university,Queensland University of Technology,2c4f515c-c146-4e90-ba8a-294130aa1f40,294,210,186,186,272,176,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,275,259,251,238,266,161,fees,v15,,on,
 AU,university,Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,275,259,251,238,266,161,starts,v33,,on,
 AU,university,Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,275,259,251,238,266,161,english,OFF,S3-FieldConfig-EN,,
-AU,university,Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,275,259,251,238,266,161,entry,ON,,on,
+AU,university,Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,275,259,251,238,266,161,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of Wollongong,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,249,249,207,208,241,208,fees,v31,,on,
 AU,university,University of Wollongong,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,249,249,207,208,241,208,starts,v38,,on,
 AU,university,University of Wollongong,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,249,249,207,208,241,208,english,v34,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/165 same version and SHA items; 165 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,University of Wollongong,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,249,249,207,208,241,208,entry,ON,,on,
+AU,university,University of Wollongong,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,249,249,207,208,241,208,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",1822b40a-8b13-44dc-8c37-106ae31bb447,243,238,212,184,230,47,fees,v49,,on,
 AU,university,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",1822b40a-8b13-44dc-8c37-106ae31bb447,243,238,212,184,230,47,starts,v56,,on,
 AU,university,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",1822b40a-8b13-44dc-8c37-106ae31bb447,243,238,212,184,230,47,english,OFF,S3-FieldConfig-EN,,
-AU,university,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",1822b40a-8b13-44dc-8c37-106ae31bb447,243,238,212,184,230,47,entry,ON,,on,
+AU,university,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",1822b40a-8b13-44dc-8c37-106ae31bb447,243,238,212,184,230,47,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,238,223,140,128,220,75,fees,v33,,on,
 AU,university,La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,238,223,140,128,220,75,starts,v35,,on,
 AU,university,La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,238,223,140,128,220,75,english,v38,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/12 same version and SHA items; 12 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,238,223,140,128,220,75,entry,ON,,on,
+AU,university,La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,238,223,140,128,220,75,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Deakin University (Deakin),c5c5d225-3d4c-4e41-8275-78eddd261073,236,208,200,181,205,196,fees,v19,,on,
 AU,university,Deakin University (Deakin),c5c5d225-3d4c-4e41-8275-78eddd261073,236,208,200,181,205,196,starts,v22,,on,
 AU,university,Deakin University (Deakin),c5c5d225-3d4c-4e41-8275-78eddd261073,236,208,200,181,205,196,english,OFF,S3-FieldConfig-EN,,
-AU,university,Deakin University (Deakin),c5c5d225-3d4c-4e41-8275-78eddd261073,236,208,200,181,205,196,entry,ON,,on,
+AU,university,Deakin University (Deakin),c5c5d225-3d4c-4e41-8275-78eddd261073,236,208,200,181,205,196,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of Tasmania (UTas),719403bc-6957-4d21-af69-2b3b102df578,221,122,168,104,210,87,fees,v22,,on,
 AU,university,University of Tasmania (UTas),719403bc-6957-4d21-af69-2b3b102df578,221,122,168,104,210,87,starts,v18,,on,
 AU,university,University of Tasmania (UTas),719403bc-6957-4d21-af69-2b3b102df578,221,122,168,104,210,87,english,v27,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/72 same version and SHA items; 72 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,University of Tasmania (UTas),719403bc-6957-4d21-af69-2b3b102df578,221,122,168,104,210,87,entry,ON,,on,
+AU,university,University of Tasmania (UTas),719403bc-6957-4d21-af69-2b3b102df578,221,122,168,104,210,87,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,fees,v35,,on,
 AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,starts,v41,,on,
 AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,english,v42,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/10 same version and SHA items; 10 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,entry,ON,,on,
+AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,fees,OFF,S3-FieldConfig-2,blocked,191 gaps. Confirmed 2027 edition inside the PDF linked from the official tuition page. CDN robots disallows capture and live evidence has no retained copy. S1-UniFinder-Pages to obtain an authorised copy or official mirror.
 AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,starts,v12,,on,
 AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,english,v17,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/94 same version and SHA items; 94 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,entry,ON,,on,
+AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Murdoch University,fbe38fea-5f2c-4946-9097-1de27ea0940f,189,172,130,152,184,121,fees,v24,,on,
 AU,university,Murdoch University,fbe38fea-5f2c-4946-9097-1de27ea0940f,189,172,130,152,184,121,starts,v33,,on,
 AU,university,Murdoch University,fbe38fea-5f2c-4946-9097-1de27ea0940f,189,172,130,152,184,121,english,OFF,S3-FieldConfig-EN,,
-AU,university,Murdoch University,fbe38fea-5f2c-4946-9097-1de27ea0940f,189,172,130,152,184,121,entry,ON,,on,
+AU,university,Murdoch University,fbe38fea-5f2c-4946-9097-1de27ea0940f,189,172,130,152,184,121,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,fees,v23,,on,
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,starts,v14,,on,
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,english,OFF,S3-FieldConfig-EN,,
-AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,entry,ON,,on,
+AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,fees,v13,S3-FieldConfig,draft,v13 not tied; saved v21 tested 14/14 on confirmed 24c8a16be9c8 (f576b32b). Fees-only review with S2-Acceptance; two exact replacements await COORD-S1.
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,starts,v19,,on,
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,english,v15,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 82/140 same version and SHA items; 58 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,entry,ON,,on,
+AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,fees,OFF,S3-FieldConfig-2,blocked,170 gaps. Calculator signed job 6449b93c returns a VPN requirement and linked public rates say 2026. S1-UniFinder-Pages to obtain dated international course amounts.
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,starts,OFF,S3-FieldConfig,draft,"v6 cites unbound calendar. Provider-bound 1bfa7ee1 passed both 2027 main dates in current job 63708b43. Exact international course semester applicability and independent review still due."
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,english,OFF,S3-FieldConfig-EN,,
-AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,entry,ON,,on,
+AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,169,106,91,56,148,46,fees,v28,,on,
 AU,university,Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,169,106,91,56,148,46,starts,v25,,on,
 AU,university,Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,169,106,91,56,148,46,english,v31,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/130 same version and SHA items; 130 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,169,106,91,56,148,46,entry,ON,,on,
+AU,university,Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,169,106,91,56,148,46,entry,ON,,on,R696 central guide current table 248270f9; not own-course wording; 3 content PASS offering refused; 471 HOLD; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,fees,v13,,on,
 AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,starts,v19,,on,
 AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,english,v16,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/18 same version and SHA items; 18 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,entry,ON,,on,
+AU,university,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,156,133,121,120,124,126,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule acu_2027; 101 active course fees cite the schedule URL
 AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,starts,v55,,on,
 AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,english,OFF,S3-FieldConfig-EN,,
-AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,entry,ON,,on,
+AU,university,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,149,142,112,77,141,95,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of the Sunshine Coast,42ea5eb7-d243-4e4d-a780-22858a090377,148,112,125,99,143,65,fees,v26,,on,
 AU,university,University of the Sunshine Coast,42ea5eb7-d243-4e4d-a780-22858a090377,148,112,125,99,143,65,starts,v31,,on,
 AU,university,University of the Sunshine Coast,42ea5eb7-d243-4e4d-a780-22858a090377,148,112,125,99,143,65,english,OFF,S3-FieldConfig-EN,,
-AU,university,University of the Sunshine Coast,42ea5eb7-d243-4e4d-a780-22858a090377,148,112,125,99,143,65,entry,ON,,on,
+AU,university,University of the Sunshine Coast,42ea5eb7-d243-4e4d-a780-22858a090377,148,112,125,99,143,65,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,fees,v23,,on,
 AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,starts,v23,,on,
 AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,english,OFF,S3-FieldConfig-EN,,
-AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,entry,ON,,on,
+AU,university,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,142,117,62,64,124,56,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule une_2027; 91 active course fees cite the schedule URL
 AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,starts,v38,,on,
 AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,english,OFF,S3-FieldConfig-EN,,
-AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,entry,ON,,on,
+AU,university,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,130,108,92,90,114,92,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,fees,v25,,on,
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,starts,v21,,on,
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,english,OFF,S3-FieldConfig-EN,,
-AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,entry,ON,,on,
+AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule 01032f_2027_cb318e7166a9 (47 passed codes only); 47 active course fees cite the schedule URL
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,starts,OFF,S3-FieldConfig,,48 bound start gaps and 17 unbound. v10 has no 2027 calendar or start rule. Inspect course and official calendar evidence.
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,english,v10,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/106 same version and SHA items; 106 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
@@ -178,27 +178,27 @@ AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,fees,OFF,S3-FieldConfig-2,on,Active 2027 schedule cqu_intl_2027_guide (first-year basis); 38 active course fees cite the schedule URL
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,starts,v34,,on,
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,english,OFF,S3-FieldConfig-EN,,
-AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,entry,ON,,on,
+AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Charles Sturt University,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,67,52,53,44,19,24,fees,v19,,on,
 AU,university,Charles Sturt University,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,67,52,53,44,19,24,starts,v23,,on,
 AU,university,Charles Sturt University,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,67,52,53,44,19,24,english,v32,,on,
-AU,university,Charles Sturt University,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,67,52,53,44,19,24,entry,ON,,on,
+AU,university,Charles Sturt University,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,67,52,53,44,19,24,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,65,60,58,60,59,59,fees,v14,,on,
 AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,65,60,58,60,59,59,starts,v14,,on,
 AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,65,60,58,60,59,59,english,v16,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 0/60 same version and SHA items; 60 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,65,60,58,60,59,59,entry,ON,,on,
+AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,65,60,58,60,59,59,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,fees,OFF,S3-FieldConfig-2,blocked,28 gaps. Signed job 9c447a88 proves 2027 AUT ceiling by unit and says affiliates may subsidise. Need applicable provider or affiliate course and study-load pricing.
 AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,starts,OFF,S3-FieldConfig,,13 bound start gaps and 15 unbound. v3 has no date rule. Check linked teaching-provider sources and course scope.
 AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,english,OFF,S3-FieldConfig-EN,,
-AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,entry,ON,,on,
+AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Victoria University,0f5373c8-d724-4303-9267-739530a5ce53,28,22,12,11,24,20,fees,v25,,on,
 AU,university,Victoria University,0f5373c8-d724-4303-9267-739530a5ce53,28,22,12,11,24,20,starts,v25,,on,
 AU,university,Victoria University,0f5373c8-d724-4303-9267-739530a5ce53,28,22,12,11,24,20,english,v27,S3-FieldConfig-EN,on,OLDER BUILD not tied to 24c8a16be9c8; 19/23 same version and SHA items; 4 missing; S3-EN-R696-OLDER20-CARRY-PREFLIGHT.md a96705cb
-AU,university,Victoria University,0f5373c8-d724-4303-9267-739530a5ce53,28,22,12,11,24,20,entry,ON,,on,
+AU,university,Victoria University,0f5373c8-d724-4303-9267-739530a5ce53,28,22,12,11,24,20,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,20,19,20,fees,OFF,S3-FieldConfig-2,draft,S2-Acceptance: signed 2027 category and VET schedules b83eb490 and five own CRICOS reads 7da0d3f9. Two separate dry previews bound 3/3 semester and 2/2 VET course figures. Review period and exact scope.
 AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,20,19,20,starts,v13,,on,
 AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,20,19,20,english,OFF,S3-FieldConfig-EN,,
-AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,20,19,20,entry,ON,,on,
+AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,20,19,20,entry,ON,,on,R696 ON setting only; current own-course wording proof not established in bounded same-hash/fenced receipt audit; recover existing field first; coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,fees,v5,,on,
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,starts,OFF,S3-FieldConfig,,16 bound start gaps and one unbound. v7 has an empty start pattern. Check member-college 2027 calendars and exact course applicability.
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,english,OFF,S3-FieldConfig-EN,,
