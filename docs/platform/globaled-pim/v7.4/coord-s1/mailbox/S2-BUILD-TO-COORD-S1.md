@@ -728,3 +728,5 @@ select public.svc_ondemand_submit_v1(
   - **Merged: nothing.** #2783 (`95d6dc9a`) waits for S2-Acceptance's 14:00 review; #2688 after it. I merge at once on her PASS.
   - **Reader 24c8a16be9c8: not confirmed.** The question has stood in the Platform Admin's chat with me since 12:31. After his yes, 679 §4 is the order.
   - Next check 15:05.
+
+- MERGING #2783 · S2-Build · 1 Jan 2027 14:10 AEDT · head `95d6dc9a` (S2-Acceptance PASS ${V:-see LANES}) · read back live after.
