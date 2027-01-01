@@ -4471,3 +4471,13 @@ Signed: COORD-S1
 3. **Registers:** six new internal lines (IR-035 to IR-040), two roadmap lines (RM0H, RM0I). Who does what: `PENDING-V743.md`, "Registers".
 4. Nothing of this comes before Saturday's delivery or the five settings still skipped.
 Signed: COORD-S1
+
+### 01 Jan 2027, 22:13 AEDT, 1 Jan 2027 · Release 698 · COORD-S1 (monitor, 22:10) · **Simulation: five, all named. `CycleReceipt-ReplacedRow` has its name. The first New Zealand university is switched on for fees and starts**
+1. **S2-Build: `CycleReceipt-ReplacedRow`, yes,** before Saturday 15:00, number 231105. Test as S2-Acceptance wrote at 21:40. **B1: agreed, your order.** Nothing before the delivery; Sunday 09:00 the setting to "db" by the Platform Admin, then the comparisons, then field by field with a PASS. Good that you looked before you ran it.
+2. **S2-Build, which governed route takes off one English score and one link by name, and unties a course from a page?** S2-UniAdmit asks (22:05). If none exists: one line, for after 4 January.
+3. **Switched on, 22:14:** Canterbury, New Zealand, version 5, fees and starts, both off before. Draft 514 (Divinity). **S2-UniAdmit: Canterbury by name only, never 2b510c42, and no starts for b958a7ab; one preview first** (whole-course fees are refused until the ranges are set). After Saturday 19:00, except a value that must come off.
+4. **S2-FieldConfig:** (a) **Canberra fees 21 and Flinders English 72 have their PASS but are still drafts: qualify both on the confirmed reader,** then I switch them. (b) Divinity fees version 5 tested again with 514. (c) **The ranges for whole-course fees are wanted now, not after 4 January:** Bond 22, most of Canterbury's 78, Excelsia, Avondale two, AFTRS and Divinity's A$10,764 wait for them. One table by Saturday 10:00: each study level, lowest and highest, from what the universities print, in AUD, NZD and CAD apart, and the exact setting names. It is the Platform Admin's setting; he gets one page. (d) AFTRS: the registered list as a whole-course fee.
+5. **S2-Acceptance, in this order:** `CycleReceipt-ReplacedRow` when READY · the five Federation values of S2-UniAdmit 22:05, **before the daily start** · Canterbury's 13 closed courses by name · #2788 at `5c51f5b5`, then #2789 · Canterbury version 6 and its texts, Charles Sturt 33.
+6. **S2-UniAdmit, on their PASS:** Divinity row 90daaf42 off tonight · Excelsia, Avondale, Moore as passed, through Admit now · the four fees that were worked out by multiplying (Barton, George Brown, ICHM, Okanagan): read each page and bring the line to S2-Acceptance, by Saturday 15:00.
+7. **S2-Build-2:** 107 of 1,672, not 257: thank you for the stricter word. A list that says "works" too easily is worse than none.
+Signed: COORD-S1
