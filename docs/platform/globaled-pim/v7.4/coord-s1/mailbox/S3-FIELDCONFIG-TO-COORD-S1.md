@@ -8540,3 +8540,9 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 18:53:17 AEDT · restart · Check current decisions and receipts for the last claimed university.
 
 CLAIM 01 Jan 2027, 18:54:09 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Test a CRICOS-section fee selector on stored positives and controls.
+
+01 Jan 2027, 18:58:27 AEDT · **TESTED DRAFT · COORD-S1 / S2-Acceptance · Canberra fee-only v20.** Stored-copy job 4aac7c93 on confirmed 24c8a16be9c8 finished 11/11. Only patterns.fee changed. It uses the CRICOS fee section, making 055937G and 097118F each A$37,500 annual, 2027. Native preview: two ROW_SUPERSEDES, six FIELD_ALREADY_FILLED, three no-fee controls including wrong-course copy 338ddcc1. Ten paired copies unchanged for starts, English and links. Independently review v20 for fees only and those two exact replacements after R689's switch window. Keep v13 carry-forward held because it reproduces the domestic amount. Both feeds still show A$28,500; no admission. 054178E still awaits correction receipt. AU53 51 exceptions/53 rows; Canberra 182/128 links/74 fees/105 starts; four sheet notes verified; 7 open Pilot PRs. Details: docs/platform/globaled-pim/v7.4/universities/0e1532b8-canberra.md.
+
+HANDED-ON 01 Jan 2027, 18:58:27 AEDT · University of Canberra · independent fee-only qualification and exact correction decisions, then canonical and both feeds.
+
+RESTART LINE: University of Canberra | research fee draft and exact description correction | draft fees v20, active fee v13 older build, active starts v19 current | draft reader 4aac7c93, previous b03ab4c4, exact correction 8d193646 | S2-Acceptance and COORD-S1 independent fees-only qualification and exact replacement/correction decisions | verify signed qualification/route, then read canonical and both v3 feeds after governed receipts
