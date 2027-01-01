@@ -5081,3 +5081,12 @@ Finished: 01 Jan 2027, 21:57:11 AEDT
 STARTED 01 Jan 2027, 22:55:17 AEDT · restart · re-read mandates, current reader evidence and latest owner dispositions; progress academic entry only.
 
 - CLAIM · 01 Jan 2027 22:57:33 AEDT · The University of Sydney · academic entry only · reopen R696 §3 C0-AE existing ON rule current stored-page proof; Federation claim16 handed on, R698 independent offering HOLD with S2-FieldConfig, no L4 or admission. R693 free lane takes next queue line; Sydney 639/379 gaps, no other modules. No new OFF draft before existing ON proof.
+
+
+HANDED-ON 01 Jan 2027, 23:08:18 AEDT · Sydney · academic entry · current signed proof six retained global courses; S2-Acceptance/COORD independent confirmation; residual exact reasons retained. Federation offering and 471 remain with existing owners.
+
+RESULT: Sydney | academic entry: current reader build 24c8a16be9c8; 12/12 full retained signed clause matches on six courses, 18/22 signed operation answers; 4 public-evidence refusals; 6 already live, 6 named controls held; 0 Admit now gain. S2-Acceptance/COORD independent current proof handed on. No activation, captures or AI. Coverage 53 universities / 11,128 active / 4,850 broad AE gaps; 46 ON/7 OFF settings, 53/53 proof/reason recorded. Sheet 3 notes verified. Evidence 50f3a9c9, handoff be47256a, census b3f76da6, queue 8d7c6c6d.
+NEXT: Melbourne academic entry current ON proof (317 broad gaps), subject to current owner allocation; C1 seven OFF after C0; Federation 471/offer with independent acceptance and S2-FieldConfig.
+RESTART LINE: Sydney | academic entry IN/NP/Global | active 204+449; 426 DRAFT HOLD #2765 | ebff8ac8-8886-4f66-b910-4bc9e20a0c6a + signed request 1333061; 12/12 exact retained spans | S2-Acceptance/COORD current proof; 039859E validator, 074884B cumulative rebase, 075522J historic, 083646G offer, 105222B identity | verify handoff and claim next eligible ON Melbourne if allocated; keep seven OFF reasons and Federation 471 hold; do not replay six existing admissions.
+LESSON: An ON setting or signed page text is not a field proof; compare the whole retained wording to the exact signed clause, and do not promote a technical ROW_VERIFIED with failed applicability or a trailing numbered stop; no country-score inference.
+Finished: 01 Jan 2027, 23:08:18 AEDT
