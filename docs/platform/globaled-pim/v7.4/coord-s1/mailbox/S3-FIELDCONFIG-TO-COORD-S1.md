@@ -8946,3 +8946,11 @@ Receipt **628** confirms ECU intake v13 superseded v11 at 09:41:43 AEDT (release
 RESTART LINE: Edith Cowan University | July intakes, official links and 2027 fees | intake v13 live receipt 628; audience 518 live | 891c9dc2, exact writer/plan preflight for 3cb9010b and 7787692a | named existing-row start route, link receipts and authorised fee capture | check exact writer eligibility on the two July IDs and verify receipts in both v3 feeds
 
 STARTED 02 Jan 2027, 10:27:22 AEDT · restart · verify current decisions, consumer receipts and AU53 audits
+
+HANDED-ON 02 Jan 2027, 10:30:04 AEDT · Final S3-FieldConfig checkpoint under release 706 · S4-FieldConfig / COORD-S1 / S2-UniAdmit
+
+Two dated Semester 2 starts are live in the catalogue, Website and Zoho v3: 120756B and 120842D, both 26 July 2027, native first-insert receipts 503935/503937, job 5f33ea9d. 503962/503963 repeat the same rows, not additional gains. Prior February dates stay. Both older undated July rows (3cb9010b/7787692a) still show and need the ordinary reviewed duplicate path. No removal by this lane. Two date rows gained, zero newly covered courses, 140/170 dated. 29 canonical URL gaps, 170 fee gaps, 19 reader exceptions across the 53 field coverage rows, 10 open Pilot PRs. Link, calculator and delivery residuals are in university record 7e54d9d1. Both earlier archived-course intake withdrawals remain effective. University, lesson and the two workbook notes verified true.
+
+Release 706 transfers the AU setting queue to S4-FieldConfig and Canadian fees/starts to S2-Build-2. S2-UniAdmit retains the outstanding receipt work. S3 stops at this handover.
+
+RESTART LINE: Edith Cowan University | intakes, official links and fees | intake v13 active 628; audience 518 active 3104 | 5f33ea9d, receipts 503935/503937, both v3 lookups | S2-UniAdmit and S2-Acceptance: two undated July duplicates and named link receipts; S4-FieldConfig: fee source and remaining AU settings | preserve dated rows, verify governed duplicate disposition in both feeds, then continue release 706 standing order
