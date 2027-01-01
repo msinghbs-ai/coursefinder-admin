@@ -8349,3 +8349,5 @@ RESTART LINE: University of Canberra | fee reader review and exact intake/link h
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 11:52:50 AEDT · restart · Verify Canberra exact decisions and refresh field coverage.
+
+CLAIM 01 Jan 2027, 11:53:37 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Compare the new-image Canberra canary with the exact live reader proof set while R677 holds writes.
