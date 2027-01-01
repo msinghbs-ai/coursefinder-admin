@@ -6272,3 +6272,7 @@ coord-s1/2027-01-02/S3-EN-WOLLONGONG-V34-CARRY-HOLD.md (5b555c56). Job e9385132-
 
 
 CLAIM 36 · 02 Jan 2027 00:22:42 AEDT · La Trobe University · English · R696 active v38 qualified 947 exact 12 old pages.
+
+
+### 02 Jan 2027 · S3-FieldConfig-EN · La Trobe v38 native carry eligible · claim 36
+coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-89d1-4498-ab6b-8cdf39a38f5e DONE 12/12 exact current stored hashes, 0 failed, all entire outputs identical, 4 empty controls, no added tests. S2-Acceptance independent English carry then COORD saved qualification. 220/238 numeric; all 18 prior EN2 refused keys re-matched, only 0100798 fee+dated-start gap still no English on current signed 642d4a17 due to unexpressed score-after-name wording. Eight previous first fills canonical active exact needs (not this run's gain). No capture/AI/admit, est US$0.006. Lesson: all-output equality makes carry eligible, but an unchanged empty control remains a gap; never treat as fixed.
