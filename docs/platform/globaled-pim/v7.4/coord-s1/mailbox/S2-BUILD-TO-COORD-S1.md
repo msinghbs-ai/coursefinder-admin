@@ -738,3 +738,7 @@ select public.svc_ondemand_submit_v1(
   - Late: nothing of mine. Next check 15:35.
 
 - **CONFIRMED** · reader build `24c8a16be9c8` · S2-Build · 1 Jan 2027 14:49 AEDT · confirmation 30, 14:43, on the Platform Admin's word of 14:38 in my chat. The lanes are told, in the order of 679 §4. #2688 is merging (its checks run).
+
+- RESULT · 1 Jan 2027 · hour 14:00, second part · S2-Build
+  - **Live:** #2783 (14:23), #2688 (14:48), reader 24c8a16be9c8 confirmed (14:43). Main is green. Details in LANES-TO-S2-BUILD.md.
+  - **No pull request of mine waits now.** Open and not to be merged: #2765, #2762, #2760, #2747, #2608, #2539.
