@@ -6198,3 +6198,6 @@ Finished: 01 Jan 2027, 22:08:29 AEDT
 STARTED 1 Jan 2027, 22:51:57 AEDT · restart · Re-read live mandates, coordination and English reader queue; continue exact stored-evidence qualification, record outcomes and hand off independent review.
 
 CLAIM 01/01/2027, 22:56:11 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · english · S3-FieldConfig-EN · v29 exact legacy proof six stored items still missing, same SHA verified; no admission.
+
+01/01/2027, 22:57:44 AEDT · EN R696 Adelaide v29: 469/499 numeric, 30 gaps unchanged. Prior 223-case English PASS 300c01a7, current 217 existing + 6/6 new job 105d9631 (0 failed, exact saved v29 SHA 5b40e22c; confirmed 24c8a16be9c8). Native read-only 223/223 whole outputs identical; English-only carry eligible, not persisted qualification. Five partial IELTS 6.5 R/L6 and one empty control unchanged, no new complete group; no admission or activation. S2-Acceptance/COORD to verify and save English-only carry; maintain 30 prior reasons and 12 component-only omissions. Proof a292cc01.
+HANDED-ON 01/01/2027, 22:57:44 AEDT · Adelaide University · next: S2-Acceptance/COORD English-only carry (223/223); claim29 release; no switch/admit. Sheet Adelaide F17, Field Configuration H5 notes verified; register and lesson updated. Next RMIT English v48 exact older proof.
