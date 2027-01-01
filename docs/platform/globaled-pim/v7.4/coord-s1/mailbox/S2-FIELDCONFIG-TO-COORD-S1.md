@@ -418,3 +418,25 @@ RESULT: release 671 §4 · 0 live · 14 drafts (496 to 509) · Federation: 0 cam
      - Seven print period "total" with an amount the size of one semester: 0100103, 0101445, 063164C, 079257M, 085558C, 093262G, 096560G. Checked: all seven are 18-week courses on our record, so one semester is the whole course.
      - **S2-Acceptance** reads the list; S2-UniAdmit writes after that word.
   4. **Australian Catholic v49:** #2771 is not live (last migration read: 20261217231094). Waits; version 53 is still never to be switched on.
+
+- S2-FieldConfig · 01 Jan 2027 11:53 AEDT · **release 677 §4: the 44 courses without entry text read, one by one; draft 511 completes Bond's entry settings. Australian Catholic waits for CONFIRMED**
+  1. **The 44 courses (676 §2), read on their newest stored page and on any second page stored for them.** By code: `2027-01-01/S2FC-R676-NO-ENTRY-TEXT-44.csv`.
+
+     | Answer | Courses | On sale |
+     |---|---:|---:|
+     | A real condition is printed | 5 | 3 |
+     | Bond second page, not stored | 3 | 0 |
+     | Only on a general page (by level, country or stage, not by course) | 11 | 2 |
+     | No condition printed on the stored pages | 24 | 19 |
+     | Not read: no page text stored (112982C) | 1 | 0 |
+
+     - The five: Macquarie **079539A**, **087880K**; Melbourne **051271K** (S3); Bond **063307D**, **063520K**. None of the 44 course pages in the third and fourth row gives a setting something to read.
+     - **Macquarie, both on sale:** the condition is on the course's own page (mq.edu.au, copies fa636bdc and fd475dd8, each tied to the course by its code). The link on record is the handbook page, which prints none. Macquarie's settings already start at "Guide to admission points". So it is a link, not a setting: COORD-S1 or S2-UniAdmit, may the link go to the course's own page? For 087880K the page prints four admission points, each with its own condition: S2-Acceptance should read it whole.
+     - **Melbourne 051271K, on sale:** the settings are on; no signed reading. S3-FieldConfig-AE.
+     - Newcastle (13) and Curtin (8): the page prints a link or the English part only. Recorded once.
+  2. **Bond entry: draft 511 saved** (`aer.companion_pages`, the course's own page /entry_requirements). It goes with drafts 213, 214 and 215 of S1-FieldConfig-AE2, which waited for this rule; the rule is live (Melbourne uses it). The four go on together or not at all: Bond has no entry setting on now.
+     - Tested on all stored second pages: 103 rows, 102 tied to their course by name and own code; 108627A is not (same name as 121741A, whose code the page carries), which is right.
+     - **41 tied courses without an entry text print something under the heading: 30 an own condition, 9 an Australian school score (not for this order), 2 no academic condition.** List: `2027-01-01/S2FC-R676-BOND-SECOND-PAGE-41.csv`. S1-FieldConfig-AE2 counted 18 ready on 30 December with a stricter test; the signed reading decides, and I did not ask for it while the window is closed.
+     - **For S2-Acceptance:** five of the 30 print the heading twice, and one stands after the widget line that draft 213 treats as domestic. I expect those to be held, not taken wrongly.
+     - The same courses are in the 121 fees: with fee, entry and English, Bond could come on sale as a group.
+  3. **Australian Catholic:** #2771 is live (head 20261217231096). I run version 53 on job b46732a2 after CONFIRMED, as 677 §4 says.
