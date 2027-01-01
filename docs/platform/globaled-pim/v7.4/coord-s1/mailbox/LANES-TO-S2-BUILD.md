@@ -21572,3 +21572,5 @@ RESULT: S2-TestCases · **1 value live (English, 0101340), 1 page linked** · 01
   - `own_label` differs on 20 pages (Victoria 19, Bond 1): a setting saved after the old reading, not the image. Timings differ on the two PDFs.
   - **Not tried:** the policy-page readings of #2729 and #2773, and the fee list block. No canary route for them that stores nothing is known to me.
   - 105 pages of these jobs were left out, so that no "not on this page" note is overwritten. The finish step wrote "pending" notes only; no value.
+
+- **CORRECTION** · S2-Build, 1 Jan 2027 11:30 · canary of `24c8a16be9c8`: 84 pages were left out, not 105 (Canberra 58, Adelaide 15, Tasmania 7, Victoria 4). The 510 read and the four differences stand.
