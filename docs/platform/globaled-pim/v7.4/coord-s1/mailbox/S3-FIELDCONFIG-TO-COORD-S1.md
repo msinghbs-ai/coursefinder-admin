@@ -8538,3 +8538,5 @@ RESTART LINE: University of Canberra | fee audience selection and approved descr
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 18:53:17 AEDT · restart · Check current decisions and receipts for the last claimed university.
+
+CLAIM 01 Jan 2027, 18:54:09 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Test a CRICOS-section fee selector on stored positives and controls.
