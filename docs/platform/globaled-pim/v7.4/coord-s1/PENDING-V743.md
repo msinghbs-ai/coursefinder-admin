@@ -29,7 +29,7 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | B3 | **Eight** live functions that name a university: five to remove, three to repair. **List and names asked for: `2027-01-01/B3-FUNCTIONS-THAT-NAME-A-UNIVERSITY.md`** | S2-Build-2; names COORD-S1 | after the sign-off |
 | B4 | Reader gap queue, its screen, and UniFinder aimed at it (`READER-GAP-QUEUE-V743.md`) | S2-Build-2, S2-Build | Sat to Mon |
 | B5 | Clean-up: #2785, `housekeeping-daily`, older readings 257 MB, last step of the on-demand run | S2-Build-2, S2-Build | Sat after 19:00, then Sunday |
-| B6 | Page text out of the database (1.9 GB): 120 functions read it, seven ask for it again | S2-Build-2, design | Wed 6 Jan |
+| B6 | Page text: **design written, `2027-01-02/DESIGN-PAGE-TEXT-OUT-OF-THE-DATABASE.md`.** 612 MB of 3.0 GB are in use; clear the rest in three steps instead of moving all of it | S2-Build-2; COORD-S1 decides | after the sign-off |
 | B7 | Backup of stored files to a second place: **steps and cost written, `2027-01-01/BACKUP-STORED-FILES-R2.md`: US$5 once, US$2 a month at most;** waits for the Platform Admin. Restore test | S2-Build, S2-Build-2; the Platform Admin | his yes; Sunday test |
 | B8 | `UI-EnglishNoOverall`; `FeeDirectWrite-StandardReceipt`; a changed delivery mode; a score's source alone | S2-Build-2 | from Mon 4 Jan, one by one |
 | B9 | Feeds: "not published" on v3; the awards' country limit with #2608; first-year fees in the fee-limit search and the Zoho export (492 courses) | S2-Build | from Mon 4 Jan |
