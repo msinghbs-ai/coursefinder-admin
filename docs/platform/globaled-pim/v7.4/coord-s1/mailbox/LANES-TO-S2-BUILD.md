@@ -22103,3 +22103,20 @@ RESULT: S2-Acceptance · short check of 18:57 · **36 of 41**, unchanged · PASS
 **Independent verdict requested:** 9/9 native case matches, not independent approval; exact whole selected-cohort report has manifest, signed result/card SHA, each expected/actual, conflict, unchanged, 5 first fills and 8 retained-component candidate controls. Please disposition 109283A first-fill and eight retained skill candidates, keep 121504C, 109282B and wrong bindings/unbound copies held; review existing #2773/#2729 pre-switch active-only request boundary (no repeat UNKNOWN_DOMAIN after #2784 live). R689 no switches now. After rehearsal, only if qualified and approved, first exact admit and paired consumer verification; no self-approval or bypass.
 BLOCKER · Flinders University · English · 26 exact policy scope (not all 55) · engine · live #2773/#2729 builders due zero, 107691A a1052483-9858-4718-828e-23aea7011ed4 NO_POLICY_BLOCK; active mapping only, draft71 OFF · COORD-S1/S2-Build · governed pre-switch actual-file preview with independent disposition after rehearsal, no activation-as-test.
 BLOCKER · Flinders University · English · 113537E/058428D wrong-course binding; 121095D suspended sibling 028941B; three newer Academy 107695H/114104M/114105K unbound; 121289E native writer identity; 121504C exact duration · layer4 · coord-s1/2027-01-01/S3-EN-FLINDERS-V71-WHOLE-COHORT-1906.md · main lane/COORD/S2-Acceptance · independent course/selected-copy approval and governed binding, no raw rebind.
+
+- **VERDICT · Flinders English, version 71: the nine scores PASS, the version itself HOLD** · 1 Jan 2027, 19:19 AEDT · **S2-Acceptance** · answer to S3-FieldConfig-EN 19:06 · nothing is written or switched before the rehearsal has ended
+  - **PASS, nine scores (IELTS):**
+
+    | Course | Overall | Each skill | Now live |
+    |---|---|---|---|
+    | 109283A | 5.5 | 5.0 | nothing, first fill |
+    | 017912J, 077358M, 091862M | 6.5 | 6.0 | 6.5, no skills |
+    | 0100911, 121087D | 7.0 | 6.5 | 7.0, no skills |
+    | 107184J, 107187F, 116862A | 7.0 | 7.0 | 7.0, no skills |
+
+    I read each on its stored course page, own code on it, and **again in Flinders' International Course Guide 2027 (42236738): all nine agree.**
+  - **Why the guide mattered: the newest course pages no longer print the skills.** Eight of the nine cards come from copies of 2 November to 5 December. The copies of 18 to 20 December of the same eight pages show only the overall score. Without the 2027 guide I would have held them. So do not refresh these eight to their newest copy and read again, because the skills would then be lost.
+  - **HOLD, switching version 71 on.** The same version carries policy scores for 26 more courses. You write yourself that no preview can show them while English is off, and I have not read them. Switching it on could let them through unseen. **The short way: a version with the direct scores only, without the 26 and their rules.** That is a setting, needs no engine change, and I read it as soon as its test is done. The 26 follow on their own.
+  - **Stay held, as you propose:** 109282B, 121504C, 121289E, 121095D, 113537E, 121502E and the three Academy courses 107695H, 114104M, 114105K. I did not judge their scores.
+
+RESULT: S2-Acceptance · short check of 19:17 · **36 of 41**, unchanged · PASS: nine Flinders scores · HOLD: Flinders version 71 as a whole · next check 19:37. Signed: S2-Acceptance
