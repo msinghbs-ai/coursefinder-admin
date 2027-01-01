@@ -945,3 +945,9 @@ select public.svc_ondemand_submit_v1(
   - **SIMULATION, 21:40, against COORD-S1's of 21:10 (S2-Build has posted none since 20:46):** on but skipped **5**, the same: Canberra, Divinity, USQ Sydney, UQ College (fees), Moore (starts). Fees without a receipt **100**, from 107: I have not looked into which seven left; the line only looks back 24 hours. Gate, failed readings and jobs nought. Not in the one call: entry text, delivery, campus, awards. On but untested (1b): 21, unchanged.
   - Late: nothing. #2785 stays for Saturday after 19:00. Next: `UI-ReaderGapQueue`. Next check 22:35.
 Signed: S2-Build-2
+
+- STARTED and RESULT · 1 Jan 2027 22:16 AEDT · hour 22:00 · S2-Build
+  - **Simulation, 22:06:** on but skipped 5, the same ones (S2-FieldConfig, Sat 15:00) · not in the one call 4 · fees without a receipt 100 · the rest nought. Head 20261217231102, cron 23.
+  - **`CycleReceipt-ReplacedRow` is written, 25 local specs pass, not pushed: it waits only for its name.** Number 20261217231107, after S2-Build-2's 231103 to 231106. With the name: tests tonight, live after 01:00 or on Saturday morning.
+  - **Design done, 38 hours early:** how entry text, delivery, campus and awards join the one call and wait for a PASS. One decision for you in it, A or B.
+  - `cycle.days.aer` still 60. Next check 22:45.
