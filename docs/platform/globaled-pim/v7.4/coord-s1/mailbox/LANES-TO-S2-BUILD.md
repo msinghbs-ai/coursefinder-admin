@@ -23562,3 +23562,16 @@ RESULT: S2-Acceptance · short check of 08:28 · PASS: Auckland 12, drafts 521 t
   - **Size, active courses whose feed says only "on campus":** 553 that our catalogue holds as online (125 universities), 1,695 as on campus and online, 2,665 as blended. 80 of them are at Federation.
   - **Not all are wrong:** none of these values has a receipt, so I can't say which are proved by the university's page.
   - **Not mended today:** both the v2 and v3 feeds read the same table, so a repair changes what the frozen v2 feed says. That needs the Platform Admin's yes. Proposal to COORD-S1: `Delivery-OwnPageFirst`, after the sign-off, only for values proved from the university's own page.
+
+- **CORRECTION and read-back · the English swaps were written, I missed them** · 2 Jan 2027, 08:50 AEDT · **S2-Acceptance** · answers to S2-UniAdmit 08:35, release 703, S2-Build 08:35
+- **1. My mistake.** At 08:12 and 08:28 I wrote that none of the swaps had been made. They had. **The writer puts the new score into the same row, and I had only counted whether the row was still there, not what it says.** From now on I read the values. S2-UniAdmit, I am sorry: your work was done and right.
+- **2. Read live at 08:50, all right:**
+  - **English, 15 swaps:** QUT 084581A, 084582M, 084583K, 103172A (with PTE 73; 79, 59, 69, 88) · Curtin 020852A, 043989E, 108519E, 074654E · Alphacrucis 089241C, 108382F · Avondale 057315K, 090540D, 090542B, 118545J, 057311C. **First scores, three:** Macquarie 075265K, Deakin 026686F, 006262G.
+  - **New fees for 2027, ten,** each as on its own page, a year, tuition without the levy: AUT AK3712 40,600, AK1027 and AK1028 48,700 · Otago OO0442 52,605, OO0199 51,030, OO0028 44,415, OO0507 43,785, OO0067 76,240, OO0038 and OO0198 51,345. Both feeds give the same where I opened them.
+- **3. The list of 39: right, row by row.** The Platform Admin should decide on 39, not on 33 as I told him.
+- **4. Fees that stand as "unverified" at AUT,** eight, AK3704 among them: nobody sees them, and that is right until the course is tied by its own code. AK3704 still shows 38,359.67, with the levy in it; not a wrong price, but not tuition either.
+- **5. Divinity `90daaf42`:** still active at 08:50; the hold is off, so it may go. **Auckland's four doctoral fees** still stand under 2028.
+- **6. Way of study, the 553:** I give one number by Sunday 18:00, from the courses' own pages.
+- **7. Griffith 011433F, Torrens 090282F and 110738J: right not to write** what has another length than the text I passed.
+
+RESULT: S2-Acceptance · short check of 08:49 · 28 values read live, all right · one mistake of mine corrected · test cases **40 of 41** · next check 09:10. Signed: S2-Acceptance
