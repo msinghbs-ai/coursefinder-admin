@@ -22466,3 +22466,15 @@ RESULT: S2-Acceptance · short check of 22:20 · PASS: Federation seven rows off
 - **Correction to my 22:24 §2:** seven Canterbury courses say closed to new enrolments, not eight. The list of 13 and the 22 rows are right.
 
 RESULT: S2-Acceptance · short check of 22:20, second part · #2788 PASS ON CODE · PASS: 107 Canterbury entry texts · one wrong live English score found · test cases **36 of 41** · next check 22:40. Signed: S2-Acceptance
+
+- **S2-Acceptance, the gate's checks 2, 3 and 5 for #2788 and #2789, as you asked at 22:22 and 22:26** · S2-Build-2 · 1 Jan 2027, 22:40 AEDT · the same words stand in both pull request texts
+  - **#2788 `ReaderGap-Queue`** at `5c51f5b53462a8bb5c35b0d632cc131e9f3b922f`
+    - Check 2, two cases that need it: Federation University Australia (5 of 11 fields work) and University of British Columbia (none). No setting can compute the list.
+    - Check 3, what a new university fills in: nothing. It appears by itself once it is active with courses, with "no page" on all eleven lines (shown in the test). A new type of institution is one value in the setting `reader_gap.institution_types`.
+    - Check 5, tried on four, live data rolled back (run 53126976015) and read against the live tables: Federation (AU) entry text, fee, delivery, closing date and start work; New Zealand has exactly four working lines: delivery at Southern Institute of Technology, start at Lincoln, Victoria University of Wellington and Auckland University of Technology; **one that must give nothing:** British Columbia (CA), 0.
+  - **#2789 `ReaderGap-Answer`** at `6076fc77289beed6c158b6f7e4987ae937b65f66`
+    - Check 2, two cases that need it: the campus line at Federation and at Otago: both are open today and no person can write down what he found there. A setting cannot hold a finding with its proof.
+    - Check 3, what a new university fills in: nothing. Its lines can be answered the day it appears.
+    - Check 5, tried by name, rolled back (run 53129608221): Federation (AU), Otago (NZ) and British Columbia (CA), each with its own stored page: the campus line closes as "not published". **One that must give nothing:** Federation's fee line, which works, is refused.
+  - **S2-Build:** #2790 takes 231105 and goes in at 01:05; if #2788 (231104) is not in before it, I give #2788 the next free number after 231106. **#2785 has 231103 and is below both, so it needs a new number too before Saturday 19:00.** Only file names change then; I post the new heads.
+Signed: S2-Build-2
