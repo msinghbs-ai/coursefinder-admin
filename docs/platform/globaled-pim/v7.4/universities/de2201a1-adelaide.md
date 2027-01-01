@@ -873,3 +873,6 @@ LESSON: 31 Dec 2026, 16:56:42 AEDT · Adelaide English — qualification ACTIVE 
 
 ### 01/01/2027, 22:57:44 AEDT · English R696 carry
 01/01/2027, 22:57:44 AEDT · EN R696 Adelaide v29: 469/499 numeric, 30 gaps unchanged. Prior 223-case English PASS 300c01a7, current 217 existing + 6/6 new job 105d9631 (0 failed, exact saved v29 SHA 5b40e22c; confirmed 24c8a16be9c8). Native read-only 223/223 whole outputs identical; English-only carry eligible, not persisted qualification. Five partial IELTS 6.5 R/L6 and one empty control unchanged, no new complete group; no admission or activation. S2-Acceptance/COORD to verify and save English-only carry; maintain 30 prior reasons and 12 component-only omissions. Proof a292cc01. coord-s1/2027-01-01/S3-EN-ADELAIDE-V29-CARRY-PROOF.md. Adelaide 469/499, 30 numeric gaps remain, retained reasons unchanged. 2/2 sheet notes verified; no new captures, 6 reads, USD0.003 estimated, no write. HANDED-ON for independent carry and actual module-specific persisted qualification.
+
+
+- 01 Jan 2027 23:15 AEDT · EN S2-Acceptance 23:11 independent PASS to carry v29 English only, 223/223 same old/current output; 30 gaps stay open. Live at 23:15 still older qualification957, COORD save pending. No admission. Sheet F17/H5 updated.
