@@ -5030,3 +5030,5 @@ NEXT: Federation academic entry — exact independent 085213F decision and rehea
 RESTART LINE: Federation | academic entry IN/NP/Global | C6 128/153/154 active; 471 draft HOLD | 117557B d86a140f retained, old guide f75da98c 59 vs live 116, no new jobs | R688 PA/S2-Build 365 AND actual aer due/queued=0, S2-Acceptance 085213F on 31037862; rehearsal owner 19:45 preview / 20:00 run | verify 116 exact IDs/digests and 49 fee/start baseline after rehearsal, no writes 19:30–end; then next owner-cleared AE university
 LESSON: An extended timer does not exclude NEW_COPY_STORED; require zero actual due/queued guide lines before daily start and exact preserved row digests afterward.
 Finished: 01 Jan 2027, 17:55:47 AEDT
+
+STARTED 01 Jan 2027, 18:51:45 AEDT · restart · academic-entry current COORD order, coverage and exact owner-cleared Federation actions, pre-rehearsal retention checks.
