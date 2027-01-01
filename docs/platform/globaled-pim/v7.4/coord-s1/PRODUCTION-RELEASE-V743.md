@@ -9,7 +9,7 @@ The live project is the one the website, Zoho and the Portal already read. The r
 |---|---|---|---|---|
 | A1 | Federation's nine tests on reader 24c8a16be9c8 | 8 of 9; entry part of test 5 needs one reading | S2-UniAdmit, S2-Build-2 | Fri 19:30 |
 | A2 | Rehearsal 2, every field | not started | S2-Build | Fri 20:00 |
-| A3 | `ReaderGate-EnglishField` | named 15:50 | S2-Build | Fri 19:00, or after the rehearsal |
+| A3 | `ReaderGate-EnglishField` | **READY,** #2784 at `a62671f6`, checks green, database test 53092422129 passed; waits for S2-Acceptance (16:10) | S2-Build | Fri 19:00, or after the rehearsal |
 | A4 | Test cases | 31 of 41 | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
 | A5 | Go or no go, every open fault by name | not started | S2-Build | Sat 15:00 |
 | A6 | Daily start on, Federation only | off | S2-Build | Sat 18:00 |
@@ -20,11 +20,11 @@ The live project is the one the website, Zoho and the Portal already read. The r
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
 | B1 | Every applied migration has its text in the repository | **done:** 3,273 of 3,273, head 20261217231098 | S2-Build again after the last merge | Sat 12:00 |
-| B2 | Two files in `supabase/migrations/` are not in the live history: 20261212092000, 20261213106500 | open: say why each is there, or take it out with the next approved change | S2-Build | Sat 12:00 |
+| B2 | Two files in `supabase/migrations/` are not in the live history: 20261212092000, 20261213106500 | **done, 16:10: both are history, neither is missing live.** 20261213106500 (s1673) was refused by its own check on 6 December; its parts went live as 20261213106700 (s1677), read live. 20261212092000 (s1556, calendar search) was stopped by a deploy fault on 3 December and then held; nothing of it is live, and the four calendar jobs it serves are switched off. A deploy applies only the files of its own merge, so neither can go live by itself. Both stay in the repository: three tests read them | S2-Build | Sat 12:00 |
 | B3 | Fresh copy of the live schema in git (workflow "Database schema dump", schema mode, read only) | last one 14 December | S2-Build | Sat 12:00, after the merge stop |
 | B4 | Backups: a daily backup of the last 24 hours is listed; point-in-time recovery on or off | **not known**, no session can see it | Platform Admin | Sat 12:00 |
 | B5 | One tested restore into a throwaway project | **no record of any.** `RECOVERY-RUNBOOK.md` is a draft of 2 November; the database was 4.3 GB, it is 22 GB now | S2-Build-2 brings the plan and its cost ceiling up to date; the Platform Admin says yes to the spend | plan Sat 12:00; restore before or after sign-off by his word |
-| B6 | Scheduled jobs | 23 on, 214 off. 13,033 runs in 24 hours, 1 failed (`rollup-scheduler`, time limit) | S2-Build: one line on that run | Sat 12:00 |
+| B6 | Scheduled jobs | 23 on, 214 off. 13,033 runs in 24 hours, 1 failed. **Explained, 16:10:** `rollup-scheduler`, 31 December 16:32, stopped at its 2 minute limit while it counted one university's pages; the runs beside it took 78 to 106 seconds, so the database was busy. The next run passed, and so did all since: 1,439 passed, 1 failed. Nothing is lost, each run starts from the live rows. No change before the release | S2-Build, done | Sat 12:00 |
 | B7 | Security findings of Supabase | none at error level. 3 functions open to callers that are not signed in (the three `..._gateway_claim_v1`, by one-time ticket), 24 functions without a fixed search path | S2-Acceptance: are the three safe as they stand. Any change is the Platform Admin's | Sat 12:00 |
 | B8 | Old parts | 243 marked as retiring. **Nothing is removed before 16 January** | | after |
 
