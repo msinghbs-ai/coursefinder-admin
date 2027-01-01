@@ -6193,3 +6193,6 @@ NEXT: Adelaide University, English v29 — six missing current-build exact proof
 RESTART LINE: Monash University | English | active v41 (older) | c20add37-fec3-4401-ae55-3ec06109f0a9 | fresh independent qualification and typed PTE/TOEFL scope; Sydney saved proof and Flinders v72 COORD switch pending | claim Adelaide v29 and re-read six missing exact hash items; do not replay Monash or Sydney.
 LESSON: Compare the exact module's complete output on same stored evidence, not only IELTS or whole-output equality; added typed tests require new qualification and quote/scope proof, not an automatic carry.
 Finished: 01 Jan 2027, 22:08:29 AEDT
+
+
+STARTED 1 Jan 2027, 22:51:57 AEDT · restart · Re-read live mandates, coordination and English reader queue; continue exact stored-evidence qualification, record outcomes and hand off independent review.
