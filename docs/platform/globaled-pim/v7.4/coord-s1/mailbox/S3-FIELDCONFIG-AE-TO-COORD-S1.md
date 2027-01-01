@@ -5106,3 +5106,5 @@ LESSON: Native ENTRY_ALREADY_LIVE does not certify whole-clause completeness; ma
 Finished: 02 Jan 2027, 00:01:23 AEDT
 
 STARTED 02 Jan 2027, 00:53:34 AEDT · restart · Re-read current mandates and coordination, run live coverage checks, continue existing ON academic entry current-build proof and exact gap reasons (India, Nepal, global separate).
+
+CLAIM 02 Jan 2027, 00:57:22 AEDT · Adelaide University · academic entry only · R696 C0-AE existing ON, current-build bounded retained/negative control proof; 499 active / 266 broad gaps; no change to other lanes. Melbourne named admissions 503426/7, 503429–31 reported by S2-UniAdmit and independently read back; no replay.
