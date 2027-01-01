@@ -8632,3 +8632,5 @@ R698: Canberra v21 passed fees-only 21:31. S2-FieldConfig owns qualification and
 HANDED-ON 01 Jan 2027, 22:28:59 AEDT · Edith Cowan University · next: prove exact July term and course applicability with unchanged February controls.
 
 RESTART LINE: Edith Cowan University | 2027 international starts C1; Canberra handed on | ECU starts OFF; v6 lacks an intake pattern; provider-bound calendar proof ready | 5218559f 11/11 exact hashes, calendar 63708b43; July rows 3cb9010b and 7787692a | term-specific config proof and reviewer; Canberra v21 qualification assigned to S2-FieldConfig by R698 | prove Semester 2 only for the two existing July labels on stored pages and the provider-bound calendar, retain February and hold controls, then submit independent review
+
+STARTED 01 Jan 2027, 22:44:53 AEDT · restart · Verify current decisions and the last claimed university’s start-date evidence.
