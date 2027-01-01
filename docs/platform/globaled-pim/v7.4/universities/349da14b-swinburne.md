@@ -1195,3 +1195,8 @@ Both active basic readers remain current (fees v28 qualification 1011, starts v3
 Preview evidence: 0100750 1cecab9c (O7 L/S7.5 R/W7); 097923K 9e6e9e71 (O7 W6.5 others7); 098499B 6bb02d47 (same O7 W6.5 others7); 095885E 82fce055 old O6/all6 versus newer c3bae405 O6.5. No canonical mutation.
 
 - 31 Dec 2026, 23:57 AEDT · S2-FieldConfig · 20 on-sale gaps, all entry text: `coord-s1/2026-12-31/S2FC-SWINBURNE-20-OUTCOMES.csv`. Draft 485 (one more start line) reads 112999E; the other 220 linked copies are unchanged. **116377C: portfolio required and missing from the text that the live settings read; do not write.**
+
+
+### 02 Jan 2027, 00:03 AEDT · English v37 R696 carry proof
+
+02 Jan 2027, 00:03 AEDT · S3-FieldConfig-EN · Swinburne English v37 R696. Active mapping SHA 32b24710 identical to prior v36 PASS job a8a2cd8f (qualification960); current exact stored-only c7ba7b02-f85b-46c5-9223-fe84083fd2b2 DONE 156/156 zero fails on 24c8a16be9c8, 156 exact stored hashes, native English carry eligible (156/156 whole outputs and IELTS/typed SHA equal, 3 empty controls, no additional tests). 374/395 scored, all 21 historic exact gap keys re-matched; reasons not freshly re-proved. Prior component/newer-copy guards stand. S2-Acceptance independently check and COORD save qualification, no self qualification or write. Proof coord-s1/2027-01-02/S3-EN-SWINBURNE-V37-CARRY-PROOF.md (6a7694a4). US$0.078 estimated stored reader, zero capture/AI/admission/gain. Next UQ English v41 exact cohort.
