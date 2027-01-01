@@ -6028,3 +6028,9 @@ Finished: 01 Jan 2027, 10:58:31 AEDT
 STARTED 01 Jan 2027, 11:55:24 AEDT · restart · English-only current reader and exact gap proof; resume the last recorded claim and execute newly live routes.
 
 CLAIM 01 Jan 2027, 11:57:51 AEDT · Flinders University · English only · R676/R677 deployed-but-not-confirmed hold; verify live outcome reason coverage and exact current-reader preconditions, no new reads/writes during image gate.
+
+RESULT: Flinders University, English: 477 active, 422 scored, 55 gaps exact-source reasoned; 15 native absence records, 40 no native current reason, zero new test jobs or admission gain. New 55-row crosswalk a58b7ad7 and 53-provider census 576f8819 read back; 889 AU53 native absence / 469 no current reason, 1,358 blanks, 13 current/8 older/32 OFF. R677 deployed 24c8a16be9c8 unconfirmed, #2773 zero table answers. HANDED-ON to COORD/S2 (e4b638bf), operational claim #3 released 12:02:05; university record 15cbba8a, lesson acfbafd6, sheet L12/H17 2/2 notes verified (21/21 non-note, 19/19 neighbours; visual render signed-out). No capture, spend, new reading, switch, writer, retirement or gain. 
+NEXT: Flinders University | English only; retain claim order, after CONFIRMED and governed pre-switch preview.
+RESTART LINE: Flinders University | English | v69 OFF | prior 017bc641 / 8bdacbea / 735db986 | R677 confirmation, #2773 governed draft preview, independent disposition | evaluate 107691A whole-cell IELTS/PTE, original G27 PDF, direct 109283A and other pinned positives plus negative/conflict/unchanged; revalidate stale native reason keys, no unsupported write.
+LESSON: A native absence flag can outlive its evidence pin; current bound status, hash, exact identity and source-specific ledger must be reconciled before an absence is settled; do not set status by hand.
+Finished: 01 Jan 2027, 12:02:18 AEDT
