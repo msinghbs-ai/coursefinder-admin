@@ -8536,3 +8536,5 @@ HANDED-ON 01 Jan 2027, 18:30:09 AEDT · University of Canberra · next: independ
 RESTART LINE: University of Canberra | fee audience selection and approved description correction | fees v13 older build, intakes v19 current on 24c8a16be9c8 | 2/2 diagnostic b03ab4c4; own text 1e306107/21643b8b; schedule ed06d281; description 8d193646 | independent international fee precedence, qualified fee proof and exact correction receipts | verify named fee decisions and any approved qualification, correction receipts and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 18:53:17 AEDT · restart · Check current decisions and receipts for the last claimed university.
