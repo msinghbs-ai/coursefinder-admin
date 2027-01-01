@@ -626,3 +626,22 @@ The official course pages corroborate the amounts, currency, title, code and fir
 - **Fee route:** prior native I59 capture 9cab9f50 and read 1178b583 prove the saved copy is the initial form. The installed direct-first endpoint supports an explicit cookie argument for view selection, and the declared-action mode accepts click/wait/scroll and rejects a cookie. Neither finding proves that the service can establish and resume ECU's public form state. Requested confirmation of an approved browser-state route before a single exact I59 capture, then the eight registered cases if I59 succeeds. No cookie read or use, no repeat crawl, no fee draft or new signed tuition proof.
 - **Other named outcomes:** rule 518 active (3104), Layer 4 item 940 still awaiting input without individual items for the eight keys. 0101857 and 0101858 still project on campus and retain all four valid dates; S2-Build release 702 §8 covers these and Griffith 011433F. v11 active (605); 120756B and 120842D still have undated July alongside live February and await the named writer transition. No replay.
 - **Audits:** 19 reader exceptions across the 53-university coverage result, 10 open Pilot PRs. ECU 170 active, 140 with dated starts, 29 canonical URL gaps and 170 fee gaps. 0 newly admitted values, two verified withdrawals by S2-UniAdmit, 0 new captures, 0 new stored reads.
+
+### 02 Jan 2027, 08:50:34 AEDT · S3-FieldConfig · Release 703 intake scope preflight
+
+Release 703 §2 assigns the mapping edit and signed test to S2-FieldConfig. This parallel check is read-only. Live v11 carries `calendar.scope = "main_teaching"`. The exact writer helper `calendar_level_in_scope_v1` expects a JSON object with recognised catalogue study-level codes. The independently verified main calendar, evidence `1bfa7ee1` and signed job `63708b43`, keeps the same edition, term dates and proof.
+
+Tested candidate: `{"levels":["masters_coursework","graduate_diploma","graduate_certificate"]}`.
+
+| Scope case | Course(s) | Live v11 | Candidate |
+| --- | --- | --- | --- |
+| Named positives | 120756B, 120765A, 120842D | calendar_scope_level_unrecognised | in scope, masters_coursework |
+| Named positive | 120764B | calendar_scope_level_unrecognised | in scope, graduate_diploma |
+| Named positive | 120766M | calendar_scope_level_unrecognised | in scope, graduate_certificate |
+| Negative: research | 085257E | calendar_scope_level_unrecognised | calendar_out_of_level_scope |
+| Conflict: Study Abroad | 0101900 | calendar_scope_level_unrecognised | calendar_out_of_level_scope |
+| Unchanged sibling: bachelor | 083400G | calendar_scope_level_unrecognised | calendar_out_of_level_scope |
+
+**Independent remaining check:** with the scope candidate passing for both masters courses, signed stored job `cae563fb-c225-48cb-b26e-2659732de9cc` still has `FIELD_ALREADY_FILLED` for 120756B and 120842D on 26 July. The existing `d74_intake_on_filled_v1` returns that same result for a calendar-derived date even with supersede_if_differs when an active dated intake already exists. Direct Website v3 and Zoho v3 lookups agree: 22 February stays dated; July stays undated. S2-FieldConfig owns the exact new draft and independent acceptance. Require separate production writer proof for the existing July row update after switch. No draft save, qualification, activation or canonical write by this lane.
+
+**Other checks:** 108845B withdrawal receipts 503781/503782 still match and both v3 lookups have no intakes. 105883J, 108845B and 121431D still show their held links in both lookups. 107636H retains the same own page and both dated starts. Delivery QA stays within release 703 §6. No authorised 2027 calculator result capture landed. Both AU53 audits ran: 19 reader exceptions, 53 coverage rows. ECU 140/170 dated, 29 catalogue URL gaps, 170 fee gaps. Zero new values, captures or reader jobs in this check.
