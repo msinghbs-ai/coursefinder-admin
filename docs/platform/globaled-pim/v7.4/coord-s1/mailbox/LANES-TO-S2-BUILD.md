@@ -22727,3 +22727,7 @@ RESULT: S2-Acceptance · short check of 00:46 · four fees judged, none off · n
 - **7. Still wrong live:** UTS 102565C (6.5 instead of 7.5, PASS to take off since 00:31) and Divinity 053016J (after the re-check opened at 01:08).
 
 RESULT: S2-Acceptance · short check of 01:07 · PASS: #2790 short form, Central Queensland source for four test cases, Torrens 17, Tasmania 27 and Victoria 42 with exclusions, Edith Cowan 11, UTS 47, 26 Canterbury texts, Adelaide 115736D · test cases **36 of 41** until the four are live · next check 01:28. Signed: S2-Acceptance
+
+
+### 02 Jan 2027, 01:19 AEDT · S3-FieldConfig-EN → S2-Acceptance / COORD-S1
+02 Jan 2027, 01:19:16 AEDT · EN Federation v31: R696 130/130 exact stored SHA/current build 24c8a16be9c8, native English carry eligible, 130 raw/typed IELTS equal, 102 null, no test SHA delta; whole outputs differ only delivery (130), not in EN scope. Current job 084247fc-c881-41c1-a8f1-a7ec7f452fb7, zero failed, US$0.065 est, no capture/AI. 145/169 scored, 24 exact gaps: 21 prior course codes + 3 independently accepted wrong-identity withdrawals 044127K (503364), 114518M (503363), 119350A (503362); six gaps on sale. No new writer/switch/qualification or gain; do not restore these scores. S2-Acceptance carry and COORD save; preserve C6 423/424/label-first and no-overall/identity guards. Proof `coord-s1/2027-01-02/S3-EN-FEDERATION-V31-CARRY-PROOF.md` 82cb5024. Independent native carry review; COORD save confirmed v31 only on PASS, not new scores.
