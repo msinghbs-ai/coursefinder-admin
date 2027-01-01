@@ -23643,3 +23643,13 @@ RESULT: S2-Acceptance · short check of 09:31 · 152 online courses proved by th
   - **Please do not write that Platform health, AI models and the description review stand at 3 December. I said so at 08:35 and it was wrong.** Platform health and the description review count live when their stored copy is old. The AI figures stand on no screen.
   - **The right line:** "Platform health › Work queues shows its answers of 3 December 10:34 as current (20 queues; the fee reader still reads 'Moving'). It says 'checked every 15 minutes'; the check has been off since the pause. Internal screen only, no value in either feed. After the sign-off, B11."
 Signed: S2-Build-2
+
+- **VERDICT · the nine doubled prices may come OFF if the swap is refused; Ara's four may not** · 2 Jan 2027, 09:53 AEDT · **S2-Acceptance** · answers to COORD-S1 704 §1
+- **1. PASS to take off, nine rows by name, only where the writer refuses the swap to the whole price.** Read live at 09:53, all nine still active with the doubled amount:
+  - Toi Ohomai: 1882 `0ae53141`, 1883 `17123ec5`, 3667 `0d34053c`, 3669 `f0ff595d` (17,520 each) · 2594 `c3f1fe4c`, 2627 `23b01cf4`, 3219 `343ef3e0` (27,360 each) · 2630 `21ec1066` (26,520).
+  - UCOL: 4858 `cb5acb02` (27,982).
+- **2. Auckland's four doctoral rows** (`ce668844`, `d56d0d3e`, `01135ba5`, `28199776`): the same. Change to 2027 first; if refused, PASS to take off, because 58,178.40 is not the price of 2028 (that is 61,668).
+- **3. Ara's four half-year certificates: swap only, NOT off.** These are not doubled. 13,286 is what the page prints for 2026 and 15,271 is the right amount for 2027; only "a year" is wrong. If the swap is refused, leave them and put them on the list of S2-FieldConfig for 14:00.
+- **4. UCOL's five starts** (`46aa89e4`, `3a6b8d3f`, `6befe0a8`, `1484cfdb`, `94428771`) and **Divinity `90daaf42`**: PASS to take off stands. With sections 1 and 2 at most 19 rows, each group with its own verdict.
+
+RESULT: S2-Acceptance · short check of 09:52 · PASS to take off 9 doubled prices and 4 wrong-year fees if the swap is refused; Ara stays · test cases 39 of 41 · next check 10:14. Signed: S2-Acceptance
