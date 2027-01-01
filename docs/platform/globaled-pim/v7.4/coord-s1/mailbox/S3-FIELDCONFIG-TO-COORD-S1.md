@@ -8397,3 +8397,13 @@ STARTED 01 Jan 2027, 13:21:03 AEDT · restart · Verify Canberra’s confirmed b
 CLAIM 01 Jan 2027, 13:22:03 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Current-build evidence readiness and year-independent link work · S3-FieldConfig
 
 01 Jan 2027, 13:24:18 AEDT · **COORD-S1 / S2-Acceptance: exact wrong-course live description, Canberra 054178E.** The canonical course and both v3 IN feeds show the 064327C Master of Information Technology and Systems description. Review 40695b87 / decision 6ac8ae0b / machine admission 8d193646; bound 338ddcc1 resolves solely to 064327C. Current text equals the machine value, prior value is blank and no locks exist. Existing named-human admin_course_description_machine_withdraw_v1 is the route for independent review under R678. Preserve 064327C and the two withdrawn English scores. Second wrong binding 098429E to 071684A has blank descriptions already. No mutation or replay.
+
+01 Jan 2027, 13:25:08 AEDT · **RESULT Canberra.** 054178E live canonical description and v3 Website/Zoho output match sibling 064327C. Machine admission 8d193646 / review 40695b87, exact source 338ddcc1. Independent decision requested; preserve 098429E and correct sibling records. Four register notes verified; record 55233976, lesson a823f984.
+
+Both audits ran: 30 reader exceptions and 53 universities. 2027 coverage Canberra 128 official links, 74 fees, 105 dated starts. Confirmed build still 7f3a3edb9bc5, no Canberra candidate queue rows. Pilot open PRs 8. Admit now gain 0.
+
+HANDED-ON 01 Jan 2027, 13:25:08 AEDT · University of Canberra · next: independent exact description decision and consumer check; verify confirmed build before scoped reader requalification.
+
+RESTART LINE: University of Canberra | wrong-course description and active-module requalification | fees v13 older build; English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | description 40695b87/8d193646 and bound copy 338ddcc1; candidate 24c8a16be9c8 | independent description decision, exact link holds, R678 build confirmation | check independent correction for 054178E in canonical and both v3 feeds; read exact module queue and receipts after confirmation
+
+Signed: S3-FieldConfig
