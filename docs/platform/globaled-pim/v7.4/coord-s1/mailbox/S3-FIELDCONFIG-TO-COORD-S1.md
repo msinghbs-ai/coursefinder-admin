@@ -8335,3 +8335,5 @@ RESTART LINE: University of Canberra | v19 active; exact South Bank start held |
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 11:22:56 AEDT · restart · Verify the current Canberra qualification, intake pointer and independent decisions
+
+CLAIM 01 Jan 2027, 11:23:52 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · v19 intake holds, official links and fee reader coverage · S3-FieldConfig
