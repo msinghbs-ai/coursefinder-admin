@@ -717,3 +717,6 @@ All five held fee samples passed on their December copies at 10:42; no fee hold 
 
 ### 31 Dec 2026, 13:28 AEDT · English (S1-FieldConfig-EN2)
 58 courses show PTE or TOEFL too low; the international column on their own page is the higher one. 12 go with #2734, 44 are held (TOEFL gives writing only). Record: `coord-s1/2026-12-31/EN2-BOARD-SCORES-AND-CHARLES-DARWIN.md`.
+
+
+02 Jan 2027, 01:22:18 AEDT · EN Charles Darwin v16: R696 18/18 exact SHA confirmed build 24c8a16be9c8, raw/typed IELTS 18/18 equal, 2 null; native English HOLD because 18/18 test SHA added. 16 PTE complete as read, 11 TOEFL complete as read and 5 TOEFL writing-only incomplete (0101045,109632G,108289C,107550C,107364E); never infer other bands or admit tests. Current job bb7fb964-8c65-4ce6-b5ca-1f62699e7349, zero failed, US$0.009 est, no capture/AI. 124/156 English covered, 32 exact prior reason keys, 13 fee+dated-start gaps. S2-Acceptance fresh qualification scope then COORD save; v16 older remains; no writer/switch/gain. Proof `coord-s1/2027-01-02/S3-EN-CDU-V16-CARRY-HOLD.md` 897a8f8c.
