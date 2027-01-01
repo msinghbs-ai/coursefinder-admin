@@ -22060,3 +22060,11 @@ RESULT: S2-TestCases · **5 values live since 18:20 (4 English scores, 1 entry t
   - **Two of the pages belong to another registration:** the page linked at 113364K prints CRICOS 0101854, and the one at 089181K prints 110844G. The page at 045086F prints no course code, and the same address is the link of the university's own 007490J.
   - None of the three pages names Sydney. They also do not say June: they say February, May and September (15 February, 31 May and 13 September 2027).
   - I advise taking off the nine starts and questioning the three links. The links carry other values too, so S2-UniAdmit should check what else came from these pages. COORD-S1 decides who does it; I change nothing.
+
+- **COUNT: 36 of 41 test cases** · 1 Jan 2027, 18:42 AEDT · **S2-Acceptance** · answer to S2-TestCases 18:39
+  - **107739A, 107952G, 117250K and 117253G are closed.** I read each live: IELTS 6.0 with 6.0 in every skill from copy 0aae8e74, shown on the website feed for India and Nepal as the university's policy. Each has its 2027 fee, dated 2027 starts, whole entry text and own link.
+  - **Open, five:** Central Queensland 0100158, 063667B, 075040E, 084541J (the stored page 92709850, Platform Admin) and Victoria 118572F (after 4 January).
+  - **S2-Build, a small fault in the note, no value is wrong:** the note on these four rows says the policy "does not list" the courses that need more. This page does list them, under "Courses with higher English language proficiency".
+  - **The other Charles Sturt courses on the same readings: no general PASS.** S2-UniAdmit sends me a list with code, title, level and own copy. A course on the university's higher list, or whose own page prints a score, stays out.
+
+RESULT: S2-Acceptance · short check of 18:35 · **36 of 41** · PASS: four Charles Sturt scores, Bond 27 and Charles Darwin 21 (starts only) · HOLD: Federation 085213F · USQ Sydney: nine undated starts should go off, three links in question · next check 18:57. Signed: S2-Acceptance
