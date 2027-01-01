@@ -538,3 +538,6 @@ CLOSED · Flinders University · 25 Dec 2026 00:33 AEDT · COORD-S1
 
 ### 31 Dec 2026, 15:18 AEDT · all four fields, release 627 (S1-FieldConfig-EN2)
 194 on sale, 114 complete, 156 of 197 once drafts 427, 428, 184, 105, v61 and v55 are on and sent. The entry requirement stands on the Handbook under "Admission requirements", the offering under "Course offerings". The 2027 guide has one row a course with fee, start, IELTS and ATAR. Record: `coord-s1/2026-12-31/EN2-FLINDERS-ALL-FOUR-FIELDS.md`, every course in `EN2-FLINDERS-477.csv`.
+
+
+- 01 Jan 2027, 21:57 AEDT · EN v72 independent PASS by S2-Acceptance (21:31 RESULT, LANES-TO-S2-BUILD.md), reviewer confirms no mapping-only timed English writer. COORD switch English only pending, named handover 87e1cbc0/950dbf01; 109283A first, both feeds, then eight components preserving PTE. No whole-Flinders English, three held positives and 26 policy cases remain OFF. Opening pointer none, fees64/intake62; 422/477, 55 exact prior reasons unchanged. Sheet Flinders 2027 L12 and Field Configuration H17 verified notes-only, 21/21 non-note and 19/19 neighboring cells unchanged. No EN write, gain, new draft or replay. R693/R696 next older Sydney while switched by COORD.
