@@ -8333,3 +8333,5 @@ HANDED-ON 01 Jan 2027, 10:51:38 AEDT · University of Canberra · next: retain c
 RESTART LINE: University of Canberra | v19 active; exact South Bank start held | intakes v19 current, fees v13 older build, English v15 | ed34d738 row 2, 095576G, 15 February 2027, campus 6418ed5e | COORD-S1 disposition on existing-field gate and independent scholarship-link review | retain Bruce; verify any approved exact South Bank receipt and both feeds; continue eligible link work
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 11:22:56 AEDT · restart · Verify the current Canberra qualification, intake pointer and independent decisions
