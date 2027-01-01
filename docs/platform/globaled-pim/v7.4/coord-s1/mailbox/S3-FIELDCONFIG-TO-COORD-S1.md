@@ -8924,3 +8924,5 @@ STARTED 02 Jan 2027, 08:47:48 AEDT · restart · check the latest named Edith Co
 RESTART LINE: Edith Cowan University | intake calendar scope, July writer, links and 2027 fees | v11 active; tested scope only, draft assigned to S2-FieldConfig | 8-case native scope preflight and signed cae563fb | independent scope qualification, named month writer, link receipts and exact fee capture | verify the repaired draft and July writer separately, then check Website v3 and Zoho v3
 
 STARTED 02 Jan 2027, 09:28:59 AEDT · restart · verify current decisions, consumer receipts and AU53 audits
+
+CLAIM 02 Jan 2027, 09:30:14 AEDT · Edith Cowan University · verify independently passed intake version 13 and the exact July write readiness · S3-FieldConfig
