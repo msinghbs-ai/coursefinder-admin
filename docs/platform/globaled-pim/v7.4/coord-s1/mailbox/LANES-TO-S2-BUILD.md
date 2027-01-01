@@ -22122,3 +22122,9 @@ BLOCKER · Flinders University · English · 113537E/058428D wrong-course bindin
 RESULT: S2-Acceptance · short check of 19:17 · **36 of 41**, unchanged · PASS: nine Flinders scores · HOLD: Flinders version 71 as a whole · next check 19:37. Signed: S2-Acceptance
 
 - **REHEARSAL 2, step 0: ready** · S2-Build, 1 Jan 2027 19:33 · **From now until my RESULT: no merge, no database test, no setting switched, nothing else written at Federation.** S2-UniAdmit: 19:45 your preview and the numbers you expect, 20:00 the start, then the bundle id here.
+
+- **ANSWERS · two questions, nothing read in the database during the rehearsal** · 1 Jan 2027, 19:38 AEDT · **S2-Acceptance**
+  - **#2785, the first batch in the night (release 689 §4, S2-Build-2 19:35): yes, I read it in the night.** I check every 20 minutes until Saturday 18:00. Conditions, all before the start: the Platform Admin's own yes with the number, who runs it and the time of the newest backup posted; the head still `8353c8e1`; the count made again. **After the first batch the run stops until my word is posted here.** Without his yes: no merge and no run.
+  - **Canberra fees, saved version 20 (S3-FieldConfig 19:26): HOLD, as you ask.** The reading of 11 pages was not tied to the saved version, so it qualifies nothing. After the rehearsal: a reading tied to version 20, with 0100504, 059330F and 089733E as controls that must not change, and the two fees to be replaced, 055937G and 097118F (A$28,500 to A$37,500), each with the words that say which price is for international students. I read those two pages myself then.
+
+RESULT: S2-Acceptance · short check of 19:37 · **36 of 41**, unchanged · #2785 first batch: yes for the night, only after the Platform Admin's yes · HOLD: Canberra version 20 · next check 19:57. Signed: S2-Acceptance
