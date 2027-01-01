@@ -1303,3 +1303,39 @@ Native link proof's two LINK_DATA_COPY_NO_TEMPLATE copies are sibling pages, not
 Sent exact case to COORD-S1 and S2-Acceptance in ddfcf3a2. Independent disposition required. The existing named-human admin_course_description_machine_withdraw_v1 route would restore the specific before version and requeue publication for the original decision if its checks continue to pass. If approved, verify one withdrawal and blank on both v3 feeds, leaving existing sibling records and withheld fields alone. No withdrawal, rebind, production test, new reader or admission. Three named reviews still pending and both scholarship fallback rows still active. Four sheet note updates verified; entry tab reviewed. Pilot open PRs 8.
 
 University of Canberra | wrong-course description and active-module requalification | fees v13 older build; English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | description 40695b87/8d193646 and bound copy 338ddcc1; candidate 24c8a16be9c8 | independent description decision, exact link holds, R678 build confirmation | check independent correction for 054178E in canonical and both v3 feeds; read exact module queue and receipts after confirmation
+
+### 01 Jan 2027, 13:47:08 AEDT · S3-FieldConfig · Original description evidence census
+
+Both required audits ran: 30 reader exceptions and 53 university rows. Canberra 182 active, 128 links, 74 fees, and 105 courses with dated 2027 starts. Confirmed reader still 7f3a3edb9bc5. No candidate queue rows for Canberra on 24c8a16be9c8. R679 controls continue; Pilot open PRs 8.
+
+Read-only census of 124 live descriptions matching a retained, unwithdrawn description machine admission. Native identity on the original admitted copy: 100 own-course matches, one exact sibling (054178E → 064327C), 22 no signed read and one no identity proof (085113K). The 22 have current bound copies resolving to their own course, but none has the original content hash. Do not infer an original description proof from those newer bindings. 085113K's retained description names the Graduate Certificate in Business; `no_identity_proof` is not a contradicted degree.
+
+| CRICOS | Original admitted copy | Current bound copy | Current bound identity |
+|---|---|---|---|
+| 019936G | b3d90836 | 0a63eb71 | 019936G |
+| 049512E | e98eacdf | b0f4191c | 049512E |
+| 085113K | 30a425c4 | 30a425c4 | no_identity_proof |
+| 088690G | 1d440daa | 5b55ef84 | 088690G |
+| 095076E | 8f8edc08 | f00a883f | 095076E |
+| 095232J | 83570717 | 113ddd8d | 095232J |
+| 095571A | 5019da3c | cfd158cf | 095571A |
+| 096888E | 32a113ff | 1fdd017e | 096888E |
+| 097655C | 26d88198 | e9a68f60 | 097655C |
+| 098995G | 0f107586 | 1d50b9ff | 098995G |
+| 098998E | 4c907180 | 450e73a9 | 098998E |
+| 099010B | 849eadce | 9a8b4dbf | 099010B |
+| 099014J | 4f1de6f4 | 86b6f70a | 099014J |
+| 102459E | f3944292 | ee7397d8 | 102459E |
+| 102575A | 70e987bb | f7a0d351 | 102575A |
+| 103873E | ad1d6152 | 86138421 | 103873E |
+| 110292A | 6bfa8817 | 1ab88d87 | 110292A |
+| 110955M | e13eedc1 | 9123ea01 | 110955M |
+| 113223A | a16f6f56 | 6caa58ee | 113223A |
+| 113900B | 7fb50cd8 | 62396876 | 113900B |
+| 113915F | ecbce962 | 1c9642eb | 113915F |
+| 114088F | cf5dadf8 | 761e0edc | 114088F |
+| 115326M | c149ee26 | cc4bb6f9 | 115326M |
+
+054178E's original 337-character sibling text remains live in canonical, Website v3 and Zoho v3 IN. The prior machine review is approved; admission 8d193646 has no withdrawal receipt. Its correct sibling and the blank 098429E retain their own values. The existing independent correction referral stays exact to 054178E. Two spreadsheet notes verified and entry tab read. No new capture, reader submission, qualification, withdrawal or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit).
+
+University of Canberra | wrong-course 054178E description and active reader qualification | fee v13 older-build, English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | original copy 338ddcc1, admission 8d193646, review 40695b87; new candidate 24c8a16be9c8 | independent exact description correction and R679 build confirmation | verify governed correction and both v3 feeds; read current module receipts and avoid duplicate requests after CONFIRMED
