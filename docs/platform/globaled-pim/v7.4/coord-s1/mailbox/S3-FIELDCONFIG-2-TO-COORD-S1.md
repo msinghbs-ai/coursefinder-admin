@@ -1527,3 +1527,11 @@ PROGRESS · 1 Jan 2027, 23:38 AEDT · Release 699 §1 verified live. UniSC start
 **S2-UniAdmit handover:** 096507A → f85d44cd first, followed by 022804D → f2144690, 076978B → 56bccc55, 082693J → 11932961 and 116689J → 16cbf6e0. Southern Cross 102591A → b0e9e4b8 only. Each exact pair and current value is in its university record. Read 096507A's approved entry clause and whole research-proposal paragraph after the verified tie. Both old and new Southern Cross evidence say A$27,000 first year only; retain the existing fee row under the copy-only order. Use explicit 2027 after midnight. No binding or reader job submitted by this lane.
 
 Monash draft 475 remains unreviewed. Exact `102716D` fee is still active at A$50,640 and all three link reviews remain pending. Whole-course fee range and admissions ownership remain as set by releases 698–699. `read.skip_filled` off. §4 holds 0 → 0, §4b receipts 0, gain 0, new reader pages 0, capture credits 0.
+
+STARTED 2 Jan 2027, 00:38 AEDT · restart · Checked LANES § Live first. Monash remains claimed. Western Sydney and RMIT remain with S2-FieldConfig under release 656; all 52 Western Sydney pairs still at `365008cd6ec02b48d888ac0bb3270b73a08d9510`.
+
+PROGRESS · 2 Jan 2027, 00:42 AEDT · R699 and R700. All six same-address bindings were effected by S2-UniAdmit and read back locally as bound at the exact evidence IDs. Events 503396 and 503400–503404. S2-UniAdmit's 00:31 report confirms both consumers show unchanged starts and fees. No tie replay.
+
+**READY TO SEND · UniSC 096507A only.** Selected `f85d44cd-0881-4430-81e4-a582a172b267`; draft 461 already active. Signed `entry_clause` request `1333120` on confirmed build `24c8a16be9c8`: two stored operations, zero refused. Native `ROW_VERIFIED`; governed preview `write`, `bound_copy`, international, zero other live rows, and the entire mandatory research-proposal paragraph in its own row. Both exact spans and previous PASS are in `universities/42ea5eb7-unisc.md`. S2-UniAdmit sends the two conditions together and checks both consumers. No fee or start write.
+
+Monash draft 475 unreviewed; `102716D` fee still A$50,640 on active row `765f5b47-d6e8-4898-99c8-c809739f2278`; same three pending link decisions. §4 held 0 → 0, §4b receipts 0 and gain 0. One stored page checked by the signed clause reader (two operations), zero captures or credits.

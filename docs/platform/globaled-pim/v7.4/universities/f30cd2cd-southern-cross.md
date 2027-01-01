@@ -913,3 +913,7 @@ COORD switched on v27 at 23:14:04 AEDT after S2-Acceptance passed the same-addre
 The approved copy is current, owned by the provider, and on the same bound address. Newest hash-matched fenced `fields_v1` job `c8995316-2134-46fa-bccb-ec3814d7d1b8` used saved v27, matching manifest digest, reader `24c8a16be9c8`, year 2027. It contains only CRICOS `102591A`, international view true. Governed page check passed. No manual lock, address block or pending link review. Both 2027 dates match the canonical set.
 
 Fee parity is the amount and printed period on both the retained fee evidence `6cfb4c0b-c01b-4c11-880a-84d5528bf8cd` and the new copy. Both say A$27,000, first year only. The existing fee row uses `indicative_annual`; this is a pre-existing basis difference and the release assigns a copy tie only. Keep that fee and the starts as they stand. Use target year 2027 explicitly and verify the manifest after midnight. No binding, reader replay, receipt or canonical gain by S3-FieldConfig-2 in this check.
+
+### 2 Jan 2027, 00:42 AEDT · Release 699 exact tie verified
+
+S2-UniAdmit's governed event 503404 moved `102591A` to `b0e9e4b8-da3d-4079-a86c-5c742039acd0`. Verified coverage now selects that copy with `bound`. The receipt identifies the same address, own CRICOS, v27 and signed job `c8995316-2134-46fa-bccb-ec3814d7d1b8`. S2-UniAdmit reports fees and starts unchanged on Website v3 and Zoho v3. No new Southern Cross entry proof or value write was made by this lane.
