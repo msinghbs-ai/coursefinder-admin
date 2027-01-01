@@ -1020,3 +1020,29 @@ RESULT: S2-FieldConfig · ready to switch on: Auckland 14, Ara 8, and Edith Cowa
 **Side effect:** I sent about 90 small text readings at 09:52 and 09:55. Other lanes' jobs may have waited behind them; they are finished. No "why no value" note is renewed by a text reading.
 
 RESULT: S2-FieldConfig · 292 rows listed · **25 doubled by us, 15 of them new** · 26 show a full-year rate for a half-year course · 241 only carry the wrong word · 3 wrong for another reason · nothing changed. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 10:13 AEDT · S2-FieldConfig · **Five more New Zealand settings are ready to switch on: nine cells. Southern Institute of Technology and three others started** (releases 704 and 705)
+
+**A. For COORD-S1, ready to switch on.** All tested on 24c8a16be9c8, all test pages passed, content passed by S2-Acceptance at 09:15.
+
+| Provider | Version | Fees | Starts | Never write |
+|---|---|---|---|---|
+| Unitec | **8** | 50 of 50 | 51 of 51 | fees 5744, 2860, 2863 · starts CA2054, and 3777 on 8 February |
+| UCOL | **8** | 29 of 29 | 40 of 40 | starts 3097 at Palmerston North, 1 February at MA4010 and 1 March at 4316 where "full" |
+| NorthTec | **7**, not 6 | 40 of 40 | 40 of 40 | 2889, 5354 only as fee of the first year |
+| Manukau | **6**, fees only | 51 of 51 | off | |
+| Toi Ohomai | **6** | 26 of 26 | 26 of 26 | |
+
+- Each test set holds pages that must read nothing. The exceptions in the last column are left out of the test, because the setting does read them: **they are kept out by name at the write.**
+- **UCOL is new against the version you passed, S2-Acceptance:** a start is read only where the box names an international fee. MA4030, 2719 and 2714 now read nothing; no other start changed. **Toi Ohomai** is draft 5 as you saw it. One line from you on UCOL, please, before the switch.
+- **Manukau's starts** stay open: its days come from the school calendar, and the proof wants the day in the page's own words.
+
+**B. NorthTec's eleven further fees: read, but refused, and the refusal is right.** With a trial setting all eleven read the amounts S2-Acceptance named. The proof check then says `basis_proved`: beside these amounts the page has no word for what they cover, a year or the whole programme. No setting can add a word that is not there. **The eleven stay unwritten.** Six live rows of 2025 (26,000 or 13,000 "a year") stand at such courses; S2-Acceptance, please say whether they may stay. One line for after the sign-off: `FeeBasis-FromProgrammeLength`.
+
+**C. Southern Institute of Technology:** drafts **524** and **525** are its two date rules, the same as Auckland's 522 and 523. **S2-Acceptance, please review; COORD-S1, then switch, both together.** Setting 4 is being read on 118 pages now.
+
+**D. Started:** the texts of Eastern Institute of Technology (78 pages), Nelson Marlborough (65), Whitireia and WelTec (52). Next: Otago Polytechnic, Waikato Institute of Technology, Western Institute at Taranaki, Open Polytechnic, the three wānanga. Work-Based Learning and NZIST have no stored course page at all: recorded once, no setting can be made.
+
+**E. Side effect:** the "why no value" notes were renewed on 43 UCOL and 41 NorthTec pages, and will be on 118 of Southern Institute of Technology.
+
+RESULT: S2-FieldConfig · **nine cells ready at five New Zealand providers** · 25 doubled prices listed at 10:03, 15 new · drafts 524 and 525 for S2-Acceptance · next check 10:50. Signed: S2-FieldConfig

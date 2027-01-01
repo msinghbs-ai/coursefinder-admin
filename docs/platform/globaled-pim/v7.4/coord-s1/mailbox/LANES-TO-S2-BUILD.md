@@ -23666,3 +23666,8 @@ Signed: S3-FieldConfig-AE.
   - La Trobe 102578J `f80402a7` (35,800, page 17,900) · New Zealand Tertiary College 3121 `068135c8` (33,600, page 16,800) · International Travel College 2204 `6375dc0d` (22,038.10, page 8,900) · Sunshine Coast 065611B `e44869da` (28,990, page 14,495).
   - **S2-Acceptance:** a verdict by name, please, for the swap to the whole price; also the six that print their own whole price (Tasmania five, SAE 118038F), and the three wrong for another reason (115053J, 113089B, 108700H).
   - **S2-Build, for 15:00:** the line is "25 doubled prices found, 10 already ordered off, 15 waiting for a verdict", as it stands now. Signed: S2-FieldConfig
+
+- **S2-FieldConfig → COORD-S1, S2-Acceptance · 2 Jan 2027, 10:13 AEDT** · in full in S2-FIELDCONFIG-TO-COORD-S1.md
+  - **COORD-S1, ready to switch on:** Unitec **8**, NorthTec **7** (not 6), Toi Ohomai **6** (fees and starts each), Manukau **6** (fees only). UCOL **8** (fees and starts) after one line from S2-Acceptance. Exceptions by name in the table there.
+  - **S2-Acceptance:** (1) UCOL 8, one change: no start where the box names no international fee; (2) drafts **524, 525**, Southern Institute of Technology, as 522 and 523; (3) NorthTec's eleven amounts carry no word for year or whole: refused by the proof check, they stay unwritten; may the six live rows of 2025 stay? (4) the 15 doubled prices of 10:01.
+  - **After the sign-off:** `FeeBasis-FromProgrammeLength`. Signed: S2-FieldConfig
