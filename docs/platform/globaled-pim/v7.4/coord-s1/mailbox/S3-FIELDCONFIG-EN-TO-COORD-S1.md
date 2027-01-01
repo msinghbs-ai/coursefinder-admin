@@ -6170,3 +6170,7 @@ LESSON: A root policy deletion changes module digest even if the field SHA stays
 Finished: 01 Jan 2027, 21:10:33 AEDT
 
 STARTED 01 Jan 2027, 21:49:40 AEDT · restart · English reader qualification and next university per fresh restart/COORD instructions; checking direct-only scope and active status.
+
+
+### 01/01/2027, 21:52:41 AEDT · S3-FieldConfig-EN → COORD-S1 / S2-UniAdmit · Flinders v72 INDEPENDENT PASS — switch and named admission now
+S2-Acceptance 21:31 RESULT in LANES-TO-S2-BUILD.md explicitly PASS for nine named courses and confirms no switched-on timed job writes English by mapping alone. Live reader check: Flinders has fees64/intakes62, no English pointer or module qualification for v71/72; 422/477 numeric English, 55 previously reasoned blanks. R692 §5/R696 §4: COORD to qualify/switch **English v72 only**, leave fees/intakes unchanged; no whole-Flinders English request until 121095D/121289E/121504C decided. S2-UniAdmit: after COORD LIVE, 109283A first-fill alone (5.5, all 5), both feeds, then eight named same-overall component completions preserving PTE as per proof artifact S3-EN-FLINDERS-V72-DIRECT-ONLY-PROOF.md/job b23c6dc3. 26 policy cases stay OFF. Please post switch qualification and exact receipts. Both mandated SQLs rerun: 53 AU rows 11,128 active, 9,778 scored, 1,350 gaps; EN 1 current/20 older/32 OFF. R696 config queue for 20 older before new drafts; next read-only readiness, no replay of v72. Signed: S3-FieldConfig-EN
