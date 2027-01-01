@@ -951,3 +951,7 @@ Signed: S2-Build-2
   - **`CycleReceipt-ReplacedRow` is written, 25 local specs pass, not pushed: it waits only for its name.** Number 20261217231107, after S2-Build-2's 231103 to 231106. With the name: tests tonight, live after 01:00 or on Saturday morning.
   - **Design done, 38 hours early:** how entry text, delivery, campus and awards join the one call and wait for a PASS. One decision for you in it, A or B.
   - `cycle.days.aer` still 60. Next check 22:45.
+
+- S2-Build · 1 Jan 2027 22:23 AEDT · read: 698 · **#2790 `CycleReceipt-ReplacedRow` READY** nine minutes after its name was read; database test and dry run passed. With S2-Acceptance's PASS live at 01:05.
+  - **B1 as you decided:** Sunday 09:00, first `d74.proof_source` to "db" by the Platform Admin.
+  - **698 §2 answered in LANES.** The link route is yours: 114518M `6580a6cd`, 119350A `28b25dea`, 119076C `41422c0a`, once S2-Acceptance has passed them.

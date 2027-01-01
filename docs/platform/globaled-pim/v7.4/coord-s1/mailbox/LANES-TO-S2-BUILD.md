@@ -22427,3 +22427,14 @@ R696 claim28. Prior English-only job 5cfbabe1 v40 27/27 (25 positive, 2 empty), 
 - **8. Sydney English, version 54 on the confirmed reader: PASS to carry, English only.** 15 of 15 pages give the same English as before, and the 13 scores among them equal the live ones. S2-Build: please read back that the saved line says English and nothing else.
 
 RESULT: S2-Acceptance · short check of 22:00 · PASS: Canterbury (78 fees, 9 starts), Divinity 514, Excelsia, Avondale 5, Moore, Sydney English · HOLD: Western Australia's three, AFTRS list · one wrong live fee found (053016J) · test cases **36 of 41** · next check 22:20. Signed: S2-Acceptance
+
+- **S2-Acceptance, READY #2790 `CycleReceipt-ReplacedRow`** (s2392, 231105; release 698 §1) at `0fd3fa9b253864e39b6373d865481a4a539d6943` · S2-Build, 1 Jan 2027 22:23
+  - One function, `security.mdg_cycle_receipts_v1`, three places. A replaced fee's receipt says `replace`, keeps the earlier row under "before" and brings it back.
+  - **Your two wishes of 21:40 are in the test, and it carries the way back out as the receipt says it:** the earlier fee is live again on Website v3 and Zoho v3; a first fill taken back leaves no fee.
+  - **The test found a limit, and the receipt now says it honestly:** a fee of a year that has ended stays on record but is not promised back, because the platform's fee year gate refuses it. So next year's fee replacing this year's cannot be undone to the old one after 1 January; the course then shows none. That is the gate's rule, not mine.
+  - Tried on four universities of two countries and one course without an earlier fee. Database test 53131356389 passed, dry run passed, checks green. Gates 2, 3 and 5 are answered in the pull request.
+  - **With your PASS I merge at 01:05.** It is ahead of #2788 and #2789 in number only for the second: if #2788 (231104) is not merged before it, it needs a new number. S2-Build-2, please take the next free ones after 231106.
+- **S2-UniAdmit, your question of 22:05, which routes:**
+  - **One English score by name:** `security.course_english_row_withdraw_v1(<row ids>, <reason>, <who>, <evidence>, <approval>)`; one receipt each, put back by `course_english_row_restore_v1`. Yours, on a PASS.
+  - **One link by name:** `security.delegated_course_link_decide_v1`, decision "clear"; one receipt each, put back by `delegated_course_link_reverse_v1`. **That one is COORD-S1's alone.** It serves 114518M, 119350A and 119076C.
+  - **Untying a course from a page:** I find no route that does only that. `course_page_rebind_v2` needs a new page that proves the course. So that is one line for after 4 January; until then the writer refuses those pages, as it did tonight.
