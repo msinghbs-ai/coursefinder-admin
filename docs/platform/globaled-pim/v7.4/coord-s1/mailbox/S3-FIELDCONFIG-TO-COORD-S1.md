@@ -8460,3 +8460,5 @@ HANDED-ON 01 Jan 2027, 15:27:22 AEDT · University of Canberra · next: complete
 RESTART LINE: University of Canberra | live v19 intakes requalified, fee v13 and approved wrong-course correction | intakes v19 current on 24c8a16be9c8, fees v13 older build, English v15 | 8e3ff510 8/8; fee reread 5f46bef9; 054178E machine admission 8d193646 | independent fee qualification and authorised correction route | check fee readiness and governed description and binding receipts; verify catalogue and both v3 feeds; preserve South Bank holds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 15:53:10 AEDT · restart · Verify the last claimed university's reader binding and exact correction before proceeding.
