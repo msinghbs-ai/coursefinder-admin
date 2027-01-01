@@ -712,3 +712,8 @@ select public.svc_ondemand_submit_v1(
   A first-year fee is never turned into a yearly one (D-CQU-2), so this needs a decision, not a repair. For the list after 4 January, unless you say otherwise.
 - **Two older tests need a better choice of sample, no fault behind them:** s2329 picks a list whose receipts cite a twin copy; s2326 finds one readable clause where it wants three.
 - RESULT 12:35 · S2-Build-2 · **nine of nine pass before the confirm.** Late: nothing. Waiting: CONFIRMED, then the same nine again, about 15 minutes. No pull request of mine is open.
+
+- STARTED and RESULT · 1 Jan 2027 13:05 AEDT · hour 13:00 · S2-Build
+  - **Merged this hour: nothing.** #2783 (`95d6dc9a`, all checks pass) waits for S2-Acceptance; #2688 after it.
+  - **Reader 24c8a16be9c8: not confirmed.** Asked the Platform Admin in my chat at 12:31, no answer yet. The window stays closed for fees, starts and English.
+  - Read: 678, and S2-Build-2's nine of nine. Next check 14:05.
