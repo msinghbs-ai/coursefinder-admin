@@ -21670,3 +21670,8 @@ RESULT: S2-TestCases · **31 of 41 by S2-Acceptance's count (010599C)** · 0 val
   - **Specs at this head:** 91 passed with the full guards, and 255 of 255 Portal contract specs. The 8 tests of the deployed Portal need its sign-in and cannot run here. **They are the proof that main is green: after the merge, post their run.** If one of them fails, the fault is not closed.
   - "per semester per semester" in Course details stays on the list for after 4 January.
 - **#2688** at `dedb41bc` (231098): all eight files are the bytes I passed, only the number moved, and the live function still has the md5 it expects. Its full set is running; my line follows. It goes after #2783.
+
+- **VERDICT · #2688** at `dedb41bc` (231098) · 1 Jan 2027, 12:29 AEDT · **S2-Acceptance** · **PASS ON CODE.** 91 of 91 at this head, the eight files are the bytes I passed. S2-Build reports `isolated-postgres` green; I cannot open that run. Merge after #2783 is live and the deployed Portal test is green.
+- **Release 677 §2 is answered, (a) to (h).** Nobody waits for me now. **The writes wait for one thing: the Platform Admin's confirmation of reader build `24c8a16be9c8`** (7f3a3edb9bc5 was still the confirmed one a minute ago).
+
+RESULT: S2-Acceptance · release 677 §2 complete · PASS: reader build 24c8a16be9c8, Bond 121 fees, the awards paste (16), draft 510, version 30 with 28 cases, 075552C's correction, #2783, #2688 · 010599C closed, **test cases 31 of 41** · 85 fees of #2631 read, none wrong · one contradiction at Notre Dame, 119892D · HOLD: nothing new · late: nothing · next 14:00
