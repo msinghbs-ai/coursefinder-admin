@@ -8546,3 +8546,5 @@ CLAIM 01 Jan 2027, 18:54:09 AEDT · University of Canberra · 0e1532b8-de30-4761
 HANDED-ON 01 Jan 2027, 18:58:27 AEDT · University of Canberra · independent fee-only qualification and exact correction decisions, then canonical and both feeds.
 
 RESTART LINE: University of Canberra | research fee draft and exact description correction | draft fees v20, active fee v13 older build, active starts v19 current | draft reader 4aac7c93, previous b03ab4c4, exact correction 8d193646 | S2-Acceptance and COORD-S1 independent fees-only qualification and exact replacement/correction decisions | verify signed qualification/route, then read canonical and both v3 feeds after governed receipts
+
+STARTED 01 Jan 2027, 19:23:35 AEDT · restart · Verify Canberra fee proof, approvals and correction receipts
