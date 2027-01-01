@@ -5104,3 +5104,5 @@ NEXT: Adelaide University — academic entry, existing ON C0-AE, 266 broad gaps;
 RESTART LINE: Melbourne | academic_entry (IN/NP/global separate) | active 403/402/356/187/188; 479 draft source-only | fc450b13 + 7fc4ad42 / 1333084 + 1333089 | independent six-course confirmation, 093406G secondary scope, 074996E previously accepted replace-not-add owner receipt, India typed year/scale; prior HOLDs | Adelaide current-build ON proof next, then remaining C0 before seven OFF.
 LESSON: Native ENTRY_ALREADY_LIVE does not certify whole-clause completeness; match exact signed primary and secondary spans, assess external restrictions, and preserve previously approved correction owner.
 Finished: 02 Jan 2027, 00:01:23 AEDT
+
+STARTED 02 Jan 2027, 00:53:34 AEDT · restart · Re-read current mandates and coordination, run live coverage checks, continue existing ON academic entry current-build proof and exact gap reasons (India, Nepal, global separate).
