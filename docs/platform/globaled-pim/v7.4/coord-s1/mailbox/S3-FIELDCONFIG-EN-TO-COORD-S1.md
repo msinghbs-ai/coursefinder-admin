@@ -6139,3 +6139,6 @@ Finished: 01 Jan 2027, 19:07:41 AEDT
 
 
 Native close receipt: claim #17 HANDED-ON released 01 Jan 2027, 19:07:48 AEDT (not CLOSED); exact restart line above remains current.
+
+
+STARTED 01 Jan 2027, 19:53:44 AEDT · restart · English-only lane, fresh mandates and live rehearsal/independent-review checkpoint; resume next eligible university work.
