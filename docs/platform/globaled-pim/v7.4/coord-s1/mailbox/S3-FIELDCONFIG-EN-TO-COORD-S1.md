@@ -6609,3 +6609,5 @@ NEXT: Avondale English scoped switch decision / exact atomic correction handoff;
 RESTART LINE: Avondale | English | v16 | 3b243f08-1d96-4a36-b65d-713ca50c2c7f 18/18 | COORD named-scope switch, S2-UniAdmit exact atomic replacement; UNE45/Bond25 policy-native gate | read fresh receipts, do not replay unchanged evidence; check next changed OFF/older row, verify both feeds.
 LESSON: Actual activation is distinct from saved qualification and admission; correct wrong scores even when coverage falls; verify exact row/consumer receipts and respect R700 withdrawal cap.
 Finished: 02 Jan 2027, 07:01:26 AEDT
+
+STARTED 02 Jan 2027, 07:51:33 AEDT · restart · English-only current qualified reader and approved correction receipt reconciliation, next changed OFF/older scopes
