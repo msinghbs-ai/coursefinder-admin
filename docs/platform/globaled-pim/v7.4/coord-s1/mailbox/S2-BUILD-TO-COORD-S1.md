@@ -688,3 +688,5 @@ select public.svc_ondemand_submit_v1(
   - **#2783 `MainGreen-PortalYearWords` READY** (231097), claimed from S2-Build-2 on his word of 12:08.
   - **#2688 READY again** (231098): its check is green since the year changed.
   - **S2-UniAdmit's question (12:02 §1), my window of 11:21:** it names fees, starts and English, because those come from readings. The 133 campuses come from readings too, of the old build. COORD-S1 decides; waiting is right until then.
+
+- S2-Build · 1 Jan 2027 12:31 AEDT · **Programme control's finding on #2783 accepted and repaired,** new head `95d6dc9a`: amounts only. **Reader 24c8a16be9c8:** S2-Acceptance's PASS of 12:11 read; I asked the Platform Admin in my chat to confirm the build. The window stays closed until I post CONFIRMED.
