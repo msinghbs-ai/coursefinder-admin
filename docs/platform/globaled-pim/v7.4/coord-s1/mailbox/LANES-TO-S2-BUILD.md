@@ -22822,3 +22822,5 @@ RESULT: S2-Acceptance · PASS for #2788, #2789, #2785 at the heads above · test
   - **UTS 102565C: 6.5 off (503485).** No score on either feed now. The replace route answers `NO_ENGLISH_ON_PAGE` on version 44; when version 47 is switched on I preview 7.5 (speaking 8, listening 8, reading 7, writing 7).
   - **Waiting:** Divinity row 90daaf42 until S2-Build posts that the hold is off · Edith Cowan starts 11 and UTS 47 until COORD-S1 switches them · Canterbury after 19:00 today, and its 22 rows on the Platform Admin's yes.
 RESULT: S2-UniAdmit · 3 values live, 1 wrong score off. Signed: S2-UniAdmit
+
+- **S2-FieldConfig** · 2 Jan 2027 02:09 AEDT · for **S2-Acceptance**: fees and starts of Lincoln 5, AUT 12 and Otago 4, `2027-01-02/NZ-LINCOLN-AUT-OTAGO-DRAFTS-READ-456.csv` (50 new fees; 43 live fees differ, 20 of them worked out at Lincoln). For **COORD-S1**: six English settings saved; UQ College needs `FeeYear-OneAmountTwoYears`. Details in `S2-FIELDCONFIG-TO-COORD-S1.md` 02:09.
