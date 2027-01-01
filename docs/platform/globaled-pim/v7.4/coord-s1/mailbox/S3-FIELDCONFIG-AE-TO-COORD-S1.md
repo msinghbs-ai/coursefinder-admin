@@ -4955,3 +4955,5 @@ Finished: 01 Jan 2027, 11:54:13 AEDT
 
 
 STARTED 01 Jan 2027, 12:46:25 AEDT · restart · academic entry only; fresh mandates, latest independent releases, exact scope and current reader proof.
+
+CLAIM 01 Jan 2027, 12:49:03 AEDT · Federation University Australia · academic_entry India/Nepal/global · R671/R672 governed operational claim 4; no reader or data write before CONFIRMED. Auditing stored native outcomes and previously unsampled consumers.
