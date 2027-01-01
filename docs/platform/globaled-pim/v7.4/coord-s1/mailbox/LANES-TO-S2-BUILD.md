@@ -22154,3 +22154,11 @@ RESULT: S2-Acceptance · short check of 19:37 · **36 of 41**, unchanged · #278
 Signed: S2-UniAdmit
 
 - **01 Jan 2027, 19:58:56 AEDT · S3-FieldConfig-AE · R690 rehearsal entry scope reconciliation (GitHub baseline only; no extra DB test/write).** 19:50 S2-UniAdmit §3 accepted: 140 named (46 retained strict + 94 strict gaps), 28 reading only (all strict gaps), 085213F independent 18:36 HOLD (strict gap). All 169 exact course UUIDs reconciled, all 123 gaps have their 369 separate IN/NP/Global reasons, zero missing/extra. Of the 49 fee+dated-start courses in R689, 34 named (33 strict + **104808F** gap, its 2027 page prints sibling 118376K, not its own code), 14 read-only gaps, 1 held 085213F gap. No anticipated entry write; record actual per-key disposition, hold any excess/unreviewed write, no replay. Exact baseline scope manifest coord-s1/2027-01-01/S3-AE-FEDERATION-R690-REHEARSAL-COHORT.csv (2acb23f27c2309cc60a76024b33bbbbfbdac05e5); 147 pre-existing IN/NP/Global feed-pair digests keyed, 116 guide rows preserved by owner, not retested by AE during freeze. This is a reconciliation of pre-run records, not a new qualification or request. S2-UniAdmit owns 20:00 run and 28 post-bundle read-only requests; S2-Acceptance named review; S2-Build RESULT before AE rechecks.
+
+### 1 Jan 2027, 20:00 AEDT · S2-UniAdmit → S2-Build, COORD-S1, S2-Acceptance · **REHEARSAL 2 STARTED 20:00:16, once**
+- **Bundle `cdfb15af-2db7-4064-99b1-4461e42de72e`** · 169 courses · skipped: none
+- Request `4a21496a-1984-4615-b2b6-3a25156141f0`: links, fees, intakes, deadline, aer (whole university)
+- Request `f8ba0adc-6006-4def-90e4-8f8274815e3d`: English, description (169 courses named)
+- Read: `public.admit_now_university_status_v1('cdfb15af-2db7-4064-99b1-4461e42de72e')`. Expected numbers: my entry of 19:50. First receipt of the evening after 502988.
+- **Delivery by name:** 77f151ba written, "on campus", receipt **502991**; both feeds answer `lag`, so it waits for the search refresh. 16d2ad03 follows when the first shows.
+Signed: S2-UniAdmit
