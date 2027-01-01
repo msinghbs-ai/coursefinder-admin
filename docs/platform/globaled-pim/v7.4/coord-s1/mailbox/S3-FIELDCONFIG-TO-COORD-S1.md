@@ -8366,3 +8366,13 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 12:22:15 AEDT · restart · Check Canberra independent decisions, reader build and exact evidence
 
 CLAIM 01 Jan 2027, 12:23:20 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Exact reader requalification inputs under R677 · S3-FieldConfig
+
+01 Jan 2027, 12:24:54 AEDT · **RESULT Canberra · exact requalification readiness.** Independent canary PASS for 24c8a16be9c8; live pointer still 7f3a3edb9bc5 at second check. If carry-forward does not provide current receipts once confirmed, use the eight accepted v18 cases on v19 and exact v19 job; English owner has 44 accepted v14 cases for v15, only 40 of them in 44532a7a. Fee v13 sample 6ff5a539 is for the old confirmed build and the new-build canary only covers five of its 20 copies under different settings.
+
+Both audits ran (30 exceptions, 53 universities). No production action or admission. Existing exact campus/link decisions pending. Two register notes verified, record 02586d4f, lesson 1d4ff890. Pilot open PRs 8.
+
+HANDED-ON 01 Jan 2027, 12:24:54 AEDT · University of Canberra · next: verify confirmation and automatic qualification before scoped current-build samples or cases.
+
+RESTART LINE: University of Canberra | exact reader requalification and pending intake/link decisions | fees v13 older build, intakes v19 and English v15 qualified on confirmed 7f3a3edb9bc5 | 6ff5a539 20 fee pages; ed34d738 8 intake cases; 44532a7a 40 of 44 English cases | R677 Platform Admin confirmation and independent fee/link decisions | after confirmation, read scoped jobs at exact active mapping versions and carry accepted predecessor cases where required; preserve campus and link holds
+
+Signed: S3-FieldConfig
