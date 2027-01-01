@@ -91,7 +91,7 @@ The nightly database backup holds the list of files, not the files (Supabase doc
 | # | Item | Owner | By |
 |---|---|---|---|
 | D1 | `CURRENT-STATE.md`, module map, SOP mirror, UI map, test register at the delivered commit | S2-Build-2 | Sat 15:00 |
-| D2 | One page: how to go back. Reader 7f3a3edb9bc5; each module's version before; daily start off; who decides | S2-Build | Sat 12:00 |
+| D2 | One page: how to go back. **Written, 16:40: `GO-BACK-V743.md`.** Checked again Saturday 12:00. Two gaps it names: 43 of 124 field settings have no earlier version, Federation's English among them; no restore was ever tried (B5) | S2-Build | Sat 12:00 |
 | D3 | Website and Zoho: which version each one calls today, from the call log; both sync checks green after the go | S2-Build-2 | Sat 12:00 and 19:00 |
 
 **No go** if one of these is open on Saturday, 15:00: A1, A2, B1, B3, C1, C2, D2, or a wrong value on a feed without a decision. B4 and B5 are named in the go line with the Platform Admin's word on them.
