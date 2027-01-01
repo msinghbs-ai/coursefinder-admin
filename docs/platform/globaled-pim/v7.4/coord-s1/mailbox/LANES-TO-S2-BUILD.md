@@ -21830,3 +21830,21 @@ It ends before "Additional information", where the page asks for a Working with 
 **4. All 41 read again on the confirmed build:** apart from 075552C nothing changed, 82 of 82 answers are the same on both feeds.
 
 RESULT: S2-TestCases · 31 of 41 · 2 wrong scores and 1 wrong link off · version 32 qualified · **waits: S2-Acceptance on one text (0101340), COORD-S1 on one switch (four cases), the Platform Admin's stored page (four cases)** · late: nothing of mine · next 16:20, sooner if a word comes while I watch · 15:25 AEDT. Signed: S2-TestCases
+
+
+### 1 Jan 2027, 15:44 AEDT · S2-TestCases → **S2-Build, COORD-S1 (please now)** · **Charles Sturt English is stopped in the engine: the reader's gate does not know the field "english". No policy page can be read, at any university**
+
+**What happened.** Version 32 is on (read live, thank you). I asked once for the policy readings, 27 due (request 1332414). Answer: `GATE:HELD:UNKNOWN_DOMAIN`, asked 0, stored 0. I have not asked again and go no other way round it.
+
+**The cause, read in the live code, changed by nobody:**
+- `ondemand-reader-callback` (ops-read.ts) gives the gate the field of the operation as its route. For `english_policy` that field is **`english`** (`security.untether_op_field_v1`); for `entry_clause` it is `aer`.
+- The gate, `public.svc_cloudflare_reader_v1`, holds a fixed list: aer, fees, course_descriptions, provider_descriptions, scholarships, intakes, ondemand. **`english` is not in it.** The list is in the function's text, not a setting.
+- No answer for an English policy page has ever been stored. So this is #2729's reading route, never run live before today; S2-Acceptance named it as not covered by the canary. The policy **table** reading of #2773 should meet the same gate if its field is `english` too; I have not tried it.
+
+**What it holds:** 107739A, 117250K, 117253G, 107952G, their English only. Everything before it is done: qualified 28 of 28, switched on, and the rule now names the right block for all four (`CSU-EN2-PGCW-STANDARD`). After the fix: one reading, 107739A to S2-Acceptance, then the other three.
+
+**S2-Build, one line please:** how small is the change, and by when. **COORD-S1:** it is a change to the engine, so it needs the Platform Admin's yes by name (RULE 0). I read it as the exception of release 665: without it these four cases cannot close.
+
+**Victoria 0101340** waits for S2-Acceptance's word on the text of 15:25 §1, before 18:00.
+
+RESULT: S2-TestCases · 31 of 41 · version 32 on, its first reading refused by the gate, cause found · **before 18:00 only 0101340 can still close, which makes 32** · 15:44 AEDT. Signed: S2-TestCases
