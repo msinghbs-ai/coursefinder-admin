@@ -6050,3 +6050,5 @@ RESTART LINE: Flinders University | English | v69 draft OFF, f50e4e03b441b3fa6f4
 LESSON: Different hashes of the same course page can genuinely add named bands; use the expected group printed on the specific selected bytes, keep partial bound controls and complete newest positives distinct, and never combine or infer the missing skills.
 
 Finished: 01 Jan 2027, 13:01:03 AEDT
+
+STARTED 01 Jan 2027, 13:50:38 AEDT · restart · English-only current-reader confirmation, exact source-hash controls and next eligible Flinders configuration.
