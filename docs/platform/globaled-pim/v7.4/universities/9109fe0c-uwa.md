@@ -1353,3 +1353,23 @@ Draft v29 takes the place of v28 (9 clean cases, same rules).
 
 ### 31 Dec 2026, 17:35 AEDT · entry, second text (S1-FieldConfig-EN2)
 Draft 454: the Handbook's "ATAR Subject Prerequistes" (its own spelling) goes in beside the admission requirement. Ten live texts leave it out. Record: `coord-s1/2026-12-31/EN2-ELEVEN-TEST-CASES.md` §3.
+
+### 1 Jan 2027, 21:45 AEDT · 2027 annual international fees · S3-FieldConfig-2
+
+**Draft for S2-Acceptance, release 692.** Provider CRICOS `00126G`. Confirmed reader `24c8a16be9c8`, `page_text_v1` job `00390d52-6e30-4a61-abfd-29cce3867ac1` read 6/6 stored copies. Each signed hash matched its current copy. The three Fee Calculator tables say “Annual Fee for Start Year” and put 2027 over the annual amount column. Their course codes are UWA's Handbook codes. Use AUD annual international tuition for a 2027 start, with the table's annual credit load.
+
+| Table | Current evidence copy | SHA-256 | Active 2027 fees citing the copy |
+| --- | --- | --- | ---: |
+| International Undergraduate (`INTUG`) | `c07fea77-5ba0-46f3-bfdd-b06d823ff3fa` | `e4ec678d94669e8218149ace36fb080020c4617c1373f0fcdb9c2933731fc3bb` | 126 |
+| International Postgraduate Coursework (`INTPG`) | `77dbb557-3bff-43ed-82c6-e42c518b5a12` | `b325d284f943627124909e7cad1b535e232953197555ec92d420da6e9c77026a` | 100 |
+| International Higher Degree Research (`INTHDR`) | `157745bf-9e04-4000-be83-318275340811` | `0993afaee4f6f0085af00c6a2215747a54916229a89c28f5c37117aece5dee3a` | 15 |
+
+| CRICOS | UWA code | Current Handbook identity copy | Fee table | Printed 2027 row |
+| --- | --- | --- | --- | --- |
+| `059611G` | `10940` | `cc20ddb5-772c-43bd-a184-9edfa21dd92b` | `INTHDR` | Doctor of Musical Arts 10940 144 48 $40,400 |
+| `107724H` | `CB012` | `43d17b77-72ac-43f0-a352-a5923ab588d2` | `INTUG` | Bachelor of Philosophy Politics and Economics and Bachelor of Arts CB012 192 48 $44,700 |
+| `119411D` | `CB053` | `b4a366f4-cfed-4e38-baef-470ca75d8c89` | `INTUG` | Bachelor of Criminology and Criminal Justice and Bachelor of Science CB053 192 48 $49,100 |
+
+Each Handbook copy prints its own CRICOS in the signed read. `svc_fee_schedule_preview` using the printed UWA codes bound 218/218 by course code, with 215 amounts agreeing and the three rows above as first fills. Zero duplicate codes or preview conflicts. The separate CRICOS preview returned the same counts. Of 325 active international courses, 241 have a 2027 fee. This scope leaves 81 other fee gaps and 26 retained fees outside the exact-code comparison. The 2027 International Course Guide prints 2026 fees and is excluded.
+
+**Reviewer ask:** validate this annual 2027 scope and the native-code read against the three source copies. Confirm the scoped schedule registration and qualification path before COORD-S1 switches it. The three source URLs have no live schedule registration. Active v34 is starts only. No schedule activation or admission occurred in this run. Credits used 0. Reader estimate US$0.003.
