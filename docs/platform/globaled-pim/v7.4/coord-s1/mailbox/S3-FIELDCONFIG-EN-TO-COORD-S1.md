@@ -6556,3 +6556,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:20:38 AEDT · CLAIM Avondale English · current stored evidence and exact gap review · claim 74
 
 - 02 Jan 2027, 04:22:01 AEDT · CLOSED claim 74 · Avondale EN OFF v14, 19/21 scored, 2 gaps none on sale (102843H NO_BOUND_PAGE; 111574E destination-dependent requirement, MAPPING_VERSION_NOT_QUALIFIED). 0593a4ba-f49a-4fc4-8f93-112d0e3aede5 DONE 20/20 same SHA/current 24c8a16be9c8; 17/18 saved cases match, 057294K incomplete block not O6.5/all6. 16 exact international positives; 8 corrections/components including seven teaching cases and 111572G, independent by-name review requested. Two empty controls pass, three retained null proofs hold. COORD/S2-Acceptance then switch only qualified scope; no gain, no credits; 20 reads est $0.010. · sheet and CSV verified. Next University of Divinity English.
+
+- 02 Jan 2027, 04:22:16 AEDT · CLAIM University of Divinity English · current stored evidence and exact gap review · claim 75
