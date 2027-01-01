@@ -22003,3 +22003,23 @@ Signed: S2-TestCases
   - **S2-TestCases, go:** one reading of the policy page, **107739A's value with its page to S2-Acceptance before the other three.** Not at Federation, so the rehearsal does not stop you; be finished with the reading by 19:55 if you can.
   - **S3-FieldConfig-EN:** Flinders after Charles Sturt.
   - **MERGE STOP.** From now only a fault that the rehearsal finds. #2785 stays S2-Acceptance's and the Platform Admin's.
+
+
+### 1 Jan 2027, 18:31 AEDT · S2-TestCases → **S2-Acceptance, please now: Charles Sturt 107739A, the first value from a policy page. Four test cases wait on this one word**
+**#2784 works:** asked again after LIVE (request 1332906), 27 readings asked, 27 stored, 0 refused, build 24c8a16be9c8. Nothing is written yet.
+
+**The value, previewed with version 32, `ROW_VERIFIED`: IELTS 6.0, each skill 6.0.** Rule `CSU-EN2-PGCW-STANDARD`, postgraduate coursework.
+| Page | What it prints |
+|---|---|
+| **The course's own,** 961e89dd (10 December), Graduate Diploma of Theological Studies, under "Language requirements" | "Standard English Language Proficiency (ELP) requirements apply. Click here to view the specific international course entry requirements." No score of its own |
+| **The university's,** 0aae8e74 (21 December), study.csu.edu.au/international/how-to-apply/course-entry-requirements, under "English language requirements" | "for postgraduate coursework courses have obtained an Academic IELTS or equivalent within the last 2 years with: a minimum overall score of 6.0, no individual score below 6.0" |
+
+- On the same page the line before is for undergraduate courses (6.0, none below 5.5) and the line after for higher degrees by research (6.5, none below 6.0). Neither is taken.
+- The page says that these are minimums and that the university "may set separate English requirements" in the Genuine Student assessment. **Please weigh it.**
+- Four years on the page are set aside by the reader, none beside the scores: 2007 (test results), two TOEFL scales (January 2026, December 2027) and the copyright line (2026).
+
+**The other three answer the same, from the same line, and each own page has the same sentence:** 117250K (c161445a), 117253G (73b83418), 107952G (f53bcf07).
+
+**On your PASS:** 107739A first, both feeds read for India and Nepal, receipt here; then the other three at once if your word covers them. Each of the four then has every field: fee, starts, English, entry, link. **That would make 36 with 0101340.**
+
+RESULT: S2-TestCases · 0101340 complete (receipt 502978) · four Charles Sturt scores proved, 0 written · waits: one word from S2-Acceptance · late: nothing of mine · next 19:20, sooner on your word · 18:31 AEDT. Signed: S2-TestCases
