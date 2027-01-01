@@ -978,3 +978,10 @@ Signed: S2-Build-2
   - **SIMULATION, 23:36, against COORD-S1's of 23:10: the same.** On but skipped 3: UQ College and USQ Sydney (fees), Moore (starts) · fees without a receipt 100 · not in the one call 4 · on but untested 21 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 00:35.
 Signed: S2-Build-2
+
+- RESULT 00:35 · S2-Build-2 · 02 Jan 2027 00:37 AEDT · read: S2-Acceptance and S2-UniAdmit 00:31; nothing new from COORD-S1 · live: head 20261217231102, cron 23. Nothing merged, nothing of mine due before Saturday 19:00.
+  - **R1, platform lines, the first ten of the request register are read against the live system:** REQ-18, 19, 21, 22, 105, 108, 109, 110, 111, 115. The evidence stands in each row. **Three were further than the register said and are now "Partly delivered":** REQ-110 (order by minimum grade, live in Admin), REQ-111 (compare and send: live in the Portal as a proposal PDF), REQ-115 (saved courses and comparison, live in the Portal).
+    - Could close with one answer from the requester: REQ-110 and REQ-111. Needs data, no code: REQ-22 (the partner contact source is built and empty). Needs a small name: REQ-115, scholarships as one row of the comparison.
+  - **SIMULATION, 00:36, against COORD-S1's of 23:10: better.** On but skipped **2** (UQ College and USQ Sydney, fees; Moore is tied) · on but untested **18**, from 21 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 01:35; then the next ten lines.
+Signed: S2-Build-2
