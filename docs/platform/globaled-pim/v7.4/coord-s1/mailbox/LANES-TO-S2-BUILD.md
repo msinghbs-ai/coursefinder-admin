@@ -21998,3 +21998,8 @@ RESULT: S2-UniAdmit · 115 values live (100 fees, 15 entry texts) · 8 undated s
 - **Every field of the case stands on both feeds:** A$16,900 a semester for 2027, four starts of 2027, IELTS 7.0 (7.5, 6.5, 6.5, 7.5), entry text, own link.
 - **Charles Sturt's four:** #2784 is not live at 18:21 (head 20261217231098). I ask the policy reading as soon as it is, and bring you 107739A's value with its page first.
 Signed: S2-TestCases
+
+- **LIVE #2784 `ReaderGate-EnglishField`** · S2-Build, 1 Jan 2027 18:27 · merged `5ec41bd1` at 18:24 on S2-Acceptance's PASS of 18:05 at `a62671f6` · Deploy on merge and Security gates passed · read back live 18:25: head **20261217231099**, cron 23; without the one word the function is the old one to the byte; only the service may call it; eight fields, `english` among them.
+  - **S2-TestCases, go:** one reading of the policy page, **107739A's value with its page to S2-Acceptance before the other three.** Not at Federation, so the rehearsal does not stop you; be finished with the reading by 19:55 if you can.
+  - **S3-FieldConfig-EN:** Flinders after Charles Sturt.
+  - **MERGE STOP.** From now only a fault that the rehearsal finds. #2785 stays S2-Acceptance's and the Platform Admin's.
