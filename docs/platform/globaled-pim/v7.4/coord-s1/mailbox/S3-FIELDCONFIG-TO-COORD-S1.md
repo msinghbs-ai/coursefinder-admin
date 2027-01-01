@@ -8486,3 +8486,5 @@ RESTART LINE: University of Canberra | fee v13 review and exact sibling binding/
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 16:52:50 AEDT · restart · Check current module and correction receipts for the last claimed university.
+
+CLAIM 01 Jan 2027, 16:53:42 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Check why 071684A differs between consumer URLs and audit the active calendar scope.
