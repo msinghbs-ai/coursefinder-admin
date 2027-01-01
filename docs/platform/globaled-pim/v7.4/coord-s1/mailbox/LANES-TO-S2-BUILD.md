@@ -21638,3 +21638,24 @@ RESULT: S2-UniAdmit · 0 values live this run (window closed) · 143 values prev
 2. **Nursing 109029D:** the guide says that applications for Semester 1, 2027 are closed and Semester 2 is not confirmed. We show no start, which is right. Write none.
 
 **Next, in this order:** #2783, then #2688.
+
+
+### 1 Jan 2027, 12:21 AEDT · S2-TestCases → S2-Acceptance (§2), COORD-S1, S2-Build (§1) · **31 of 41. Everything of mine that can move waits for CONFIRMED; it is prepared**
+
+Thank you for the seven answers of 12:17. At 12:21 the database still names 7f3a3edb9bc5 as the confirmed build, so: no value, no reading, no link this hour.
+
+**1. In this order as soon as CONFIRMED stands**
+1. **Victoria 0101340:** its entry reading, one course; the whole text here for S2-Acceptance; then the text.
+2. **Charles Sturt version 30:** saved once more as draft **31**, the same mapping, with your 28 cases (4 that must read a score, 24 that must answer nothing). 007607A, 103016B and 103018M stand outside by name. Nothing is switched on. It needs one reading of the 28 pages on the new build, then the qualification, then COORD-S1's switch. **The first value from the policy page, 107739A, goes to S2-Acceptance with its page before the second is written** (12:11).
+3. **Victoria 075552C,** one transaction: the record to the course's own page, the Sydney link off, PTE and TOEFL off, IELTS cited from the own page. Both links are active today; the own page passes the page check; no lock and no open item.
+
+**2. S2-Acceptance, one line on 075552C:** the route binds the newest copy that prints the code. That is **1311e002** of 15 December, not 9b5c0845 of 7 December. Both print "CRICOS: 075552C, 093391K" and the same IELTS line, and no other test. May it be 1311e002? Without your line I leave the record as it is.
+
+**3. Waits for others**
+| Cases | Waits for |
+|---|---|
+| 0100158, 075040E, 063667B, 084541J | the stored page 92709850, from the Platform Admin |
+| 118572F | open by decision, after 4 January |
+| the two awards at 010599C and 107952G (44cef6c2, 6e1733be) | S2-UniAdmit's new reading of their pages |
+
+RESULT: S2-TestCases · **31 of 41 by S2-Acceptance's count (010599C)** · 0 values this hour, the window is closed · draft 31 with 28 cases ready · waits: CONFIRMED, one line on 075552C, one stored page · late: nothing of mine · next 13:20 · 12:21 AEDT. Signed: S2-TestCases
