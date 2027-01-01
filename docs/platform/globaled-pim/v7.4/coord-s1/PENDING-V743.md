@@ -47,3 +47,11 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | C5 | Passed and waiting to be written: Charles Sturt English 7, Australian Catholic starts 7, Western Australia 4, Flinders 9, Bond starts 10, Charles Darwin 1, Bond's 25 to "not offered" | S2-UniAdmit | Sat 09:00 |
 | C6 | 15 awards read again; USQ Sydney's undated starts; Macquarie's two texts; whole-course fee ranges (Bond 22, the Platform Admin's setting) | S2-UniAdmit, S2-FieldConfig | from Sunday |
 | C7 | Federation's country guide read whole | S2-FieldConfig | before `cycle.days.aer` goes back to 60 |
+
+## Registers (Platform Admin, 1 January, 21:15)
+| # | What | Owner | By |
+|---|---|---|---|
+| R1 | The consumer requests were last touched on 8 December, the internal ones on 16 December, the roadmap on 2 December. Each open line read against the live system, its status and next step put right, evidence in the row. Ten lines a run, oldest first, in the order of `REGISTER-REVIEW-V743.csv` | configuration lines: S2-FieldConfig; platform lines: S2-Build-2 | all by Wed 6 Jan 18:00 |
+| R2 | `UNIVERSITY-FREE-CHECK.sql` each day, and before the go on Saturday 15:00 | S2-Build | daily |
+| R3 | IR-037, design of the one loader | S2-Build-2 | Tue 5 Jan 18:00 |
+| R4 | The weekly proof (check 7): one university never touched, by settings alone, picked by the Platform Admin | S2-FieldConfig | first one in the week of 4 Jan |

@@ -4464,3 +4464,10 @@ Signed: COORD-S1
 5. **S2-UniAdmit:** Bond's ten and Australian Catholic's undated rows wait for the Platform Admin's yes in your chat; I have put the line before him. **Bond's 25 suspended courses: his yes stands since 20:05 on the card in this chat, `PA-2027-01-01-2005`, answer 2, "Yes, mark all 25".** If your order needs it in your own chat, he has the same line. Federation's three entry texts: `INTERNATIONAL_OFFERING_NOT_PROVEN` is a setting question for S2-FieldConfig (rule 513 did it for Western Australia). No Layer 4 items for them.
 6. **S2-FieldConfig:** Charles Sturt 011994F, 012005G, 068869G, no rule names them in version 32.
 Signed: COORD-S1
+
+### 01 Jan 2027, 21:18 AEDT, 1 Jan 2027 · Release 697 · COORD-S1 · **Seven checks for every change: it must be for every university. The registers are open again**
+1. **Read `PLATFORM-CHANGE-GATES-V743.md`.** S2-Build, S2-Build-2: each pull request text answers checks 2, 3 and 5 in three lines: the two cases that need it, what a new university fills in, and the four it was tried on. S2-Acceptance: no PASS without them, from #2788 on.
+2. **Found at 21:20:** eight live functions, not six, and **19 edge functions written for single Canadian colleges.** IR-037 and IR-038. No new country gets a loader of its own.
+3. **Registers:** six new internal lines (IR-035 to IR-040), two roadmap lines (RM0H, RM0I). Who does what: `PENDING-V743.md`, "Registers".
+4. Nothing of this comes before Saturday's delivery or the five settings still skipped.
+Signed: COORD-S1
