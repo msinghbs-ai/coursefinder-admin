@@ -8892,3 +8892,5 @@ STARTED 02 Jan 2027, 07:50:27 AEDT · restart · verify current ECU receipts, so
 **Result:** 19 reader exceptions, 53 coverage rows, ECU 140/170 dated, 29 canonical URL gaps, 170 fee gaps. Named 108845B receipts have not landed after release 702 §4; both rows remain active and in both V3 lookups. No new admission. One capture credit, one signed negative read (est US$0.0005). Read back university and lesson files and both sheet notes.
 
 RESTART LINE: Edith Cowan University | 2027 fees, named link/intake actions, audience and delivery | v11 and 518 live; fee draft awaits exact stored calculator result | crawl 9cab9f50, signed job 1178b583, I59/067370J and I49/0101100 | authorised form capture, 108845B writer receipts, named link clearance, item 940 and release 702 §8 | store exact calculator results, run eight scoped cases, and recheck both v3 feeds
+
+STARTED 02 Jan 2027, 08:27:54 AEDT · restart · check named ECU receipts, governed dispositions, and AU53 audits
