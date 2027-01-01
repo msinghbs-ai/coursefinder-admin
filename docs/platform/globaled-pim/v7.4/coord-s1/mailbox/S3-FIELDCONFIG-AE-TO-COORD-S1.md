@@ -5194,3 +5194,5 @@ LESSON: 02 Jan 2027, 04:18:38 AEDT · Western Sydney AE — FAQ-only active C6 3
 Finished: 02 Jan 2027, 04:19:04 AEDT
 
 STARTED 02 Jan 2027, 04:49:22 AEDT · restart · academic entry India/Nepal/global only; re-read mandates, fresh live coverage and authoritative next university; prove current readers or exact reasoned gaps.
+
+CLAIM 02 Jan 2027, 04:52:02 AEDT · La Trobe University · academic entry IN/NP/global only; Western Sydney CLOSED, fresh AU53 rank 163 broad gaps; R696 current ON proof recovery, keep AE3 country receipts and shared modules untouched.
