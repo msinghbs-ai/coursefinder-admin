@@ -1550,3 +1550,28 @@ The India readbacks of Website v3 and Zoho v3 still show zero starts for 0101541
 
 ## 01 Jan 2027, 22:04 AEDT · S3-FieldConfig-EN · R696 Monash active older v41 replay — HOLD
 Claim28. Old English-only 5cfbabe1 PASS 27/27 (25 positives, 2 empties) v40 exact saved mapping SHA v41. New test c20add37-fec3-4401-ae55-3ec06109f0a9 active saved v41 current build 24c8a16be9c8; 27/27 fresh results and exact evidence SHA, zero failed/reused/skipped. IELTS raw and typed 27/27 identical incl 2 empty; native carry 0/27 because d74_proof.field_shas.english_tests now added, 25 PTE and 25 TOEFL_IBT (25 quote_len=false; dual scale and other conditions). No page or unclassed difference. New English qualification required, not a carry; S2-Acceptance / COORD asked to independently compare exact 27 cases and separately determine multi-test scope. No new mapping, switch, admission, writer, capture credit, AI, or retained change; 512/530 scored, 18 prior gaps. Estimated compute US$0.0135. Exact artifact `coord-s1/2027-01-01/S3-EN-MONASH-V41-CARRY-HOLD.md` (7ef19108); handoff 6a000163. Google Sheet Monash 2027 A16 and AU53 H7 note-only 2/2, 31/31 non-note properties, 29/29 neighbours unchanged; no visual rendering. Next Adelaide v29 6 missing current items. Signed: S3-FieldConfig-EN.
+
+### 2 Jan 2027, 01:41 AEDT · Draft 475 current-build audience checks
+
+Tested the saved draft's exact `not_offered` expression with the live guard's word-boundary matching in a read-only comparison. The current effective guard returned null for all 14. Draft simulation matched all eight domestic-only pages and none of the six controls. The controls have own CRICOS, confirmed international fields with 2027 fees and intake readings, and live dated starts in 2027. The domestic-only eight have no live dated 2027 start.
+
+Fenced stored-page job `903bcbad-1738-4c20-bb76-026690dd8956` read 12/12 complete hash-matched pages on confirmed build `24c8a16be9c8`, target year 2027, zero failed and reused. Two current-build page texts (`0101541`, `102716D`) came from `5582ee6a-a85d-4186-994b-385a2c40cee4`. All 14 are the selected copies on the university's own host. GOLD2 exact title resolved `066336G` and `084708B` to the named courses; they have no printed CRICOS in the text read. The other 12 print their own CRICOS.
+
+| CRICOS | Selected evidence | Identity | Draft result |
+| --- | --- | --- | --- |
+| 0101541 | `c315ca56-4acc-4cca-bea1-6854ad682ffe` | own CRICOS | This course is available to domestic students only |
+| 066336G | `13491022-6e23-4771-a4ad-ea888ce0cc46` | exact title | Course offered to domestic students only |
+| 084708B | `9ca57a34-d22e-4176-a5d3-eaf56f2bc91e` | exact title | Course offered to domestic students only |
+| 102716D | `36fba260-6e2c-4d34-ab37-6469a2509b34` | own CRICOS | Course offered to domestic students only |
+| 107728D | `aa1f5f80-2a2c-4530-b519-550eeeb3337f` | own CRICOS | Course offered to domestic students only |
+| 107734F | `858321d9-af7e-4b2e-811a-6e9440774730` | own CRICOS | Course offered to domestic students only |
+| 107735E | `dbfdea9d-8469-4a5a-9381-5ad86149d98b` | own CRICOS | Course offered to domestic students only |
+| 109385F | `b863d7d3-2a5a-4933-a5da-3956beec4c34` | own CRICOS | Course offered to domestic students only |
+| 028955G | `bda3ecdf-93bf-42a1-a5c1-790ada131f0c` | own CRICOS | No match, dated start retained |
+| 056414D | `700e75e0-9b11-4edd-91aa-d62df87cd1d0` | own CRICOS | No match, dated start retained |
+| 068372K | `60b281d2-bcfe-41ee-8f1c-85d1739d5bb2` | own CRICOS | No match, dated start retained |
+| 068848A | `243e2a16-20b3-43f5-ba62-db60668d6bb8` | own CRICOS | No match, dated start retained |
+| 072592G | `e24258aa-877a-492f-a3ad-14fe421abbbb` | own CRICOS | No match, dated start retained |
+| 077237J | `b813e10f-ddb5-434c-83bb-027328358e8f` | own CRICOS | No match, dated start retained |
+
+Only `102716D` among the eight has a current provider international fee. The separate exact row `765f5b47-d6e8-4898-99c8-c809739f2278` still shows 2027 A$50,640 annual on Website v3 and Zoho v3 for India; both return no starts. The stored fee evidence is the same copy that prints the domestic-only wording. Receipt 471217 belongs to the older inactive row. S2-Acceptance has two decisions: review draft 475 against the 14 current proof cases, and give the named verdict on the current fee row. COORD-S1 owns the switch after acceptance. S2-UniAdmit owns any fee correction after the exact verdict. No draft activation, admission or binding occurred.
