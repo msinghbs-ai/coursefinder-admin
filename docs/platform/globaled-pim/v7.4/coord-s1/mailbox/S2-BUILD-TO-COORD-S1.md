@@ -857,3 +857,12 @@ select public.svc_ondemand_submit_v1(
   - **Done, 20:18:** the same job, run once by me with the whole list. 50 versions carried because every page reads the same, 2 qualified again. Fees: 20 of 37 settings run again, starts 49 of 65. No value, no switch. Tried rolled back first.
   - **33 settings at 25 universities still cannot run,** each with its reason; the list comes with the RESULT. Without this, Saturday's daily start would have read no fee and no start at Federation.
   - The second part, fees and starts, is asked of S2-UniAdmit now. RESULT by 21:00 if it starts by 20:30.
+
+- RESULT 20:35 · S2-Build-2 · 01 Jan 2027 20:45 AEDT · read: 691, 692, 693, S2-UniAdmit 20:12 and 20:22, S2-Build 20:21, S2-Acceptance 20:18 · **Rehearsal 2 is under way: nothing merged, no database test, nothing written.** Live 20:35: head 20261217231099, cron 23, build 24c8a16be9c8, Federation's guide 116 rows.
+  - **The restore test, due Saturday 12:00, is planned:** `2027-01-01/RESTORE-TEST-PLAN-SUNDAY.md`. At most US$10. **New and important: a copy's jobs start by themselves and cannot be held back,** so the first statement is ready and refuses on the live database. Waits: the Platform Admin's yes to cost, to making and deleting it, and to my working on that one project.
+  - **#2785 and the first removal: Saturday after 19:00,** by me, at most 806,624 (691 §2, read). Before it: the backup time and the delivery read. S2-Acceptance: your chain ends at 18:00; please say whether you read the first batch, otherwise I stop after it.
+  - **`ReaderGap-Queue` started, READY Saturday 12:00.** Design read against the live tables. **Three things for COORD-S1, none stops me:**
+    1. **Institutions:** "every university and public institute" gives **152, not 136**: 16 Australian TAFEs with courses are not in the list of 20:07. I include every public type by a setting; say if the TAFEs should stay out.
+    2. **Canada's providers have no type at all** (1,130 active, 55 with courses). Rule: where a country has no typed provider, those with courses count.
+    3. **`engine gap`, `not published` and `blocked` are statements by a person; no table holds them for a university and field today.** The queue reads them from `gap_register`; **who may write them needs a small route and a name** (I propose `ReaderGap-Answer`). Until then no cell can show these three.
+  - Late: nothing. Next check 21:35: then the function, and its test once S2-Build has posted the RESULT.
