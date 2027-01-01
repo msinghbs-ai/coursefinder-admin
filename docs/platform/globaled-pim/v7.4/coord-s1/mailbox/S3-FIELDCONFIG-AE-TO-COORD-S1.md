@@ -4940,3 +4940,5 @@ NEXT: Federation academic entry — 471 independent whole-clause subject-prerequ
 RESTART LINE: Federation | academic_entry India/Nepal/global | active C6 128/153/154, draft 471 held | 34d52ff4: 54 paired RPC, 22 native unchanged | R672 PA year=2027, honours24 verified; 121314J whole clause/offer and 471 independent decision; R673 exact link restored ≠ entry proof | check new decisions, #2700 claim API when LIVE; changed proof only; Flinders HANDED-ON holds 379d5c12.
 LESSON: Stage-aware honours safeguard changes country resolution without admitting canonical AE rows; whole international clause includes Research Proposal, not just GPA; restoring link does not restore entry proof.
 Finished: 01 Jan 2027, 10:57:07 AEDT
+
+STARTED 01 Jan 2027, 11:46:43 AEDT · restart · academic entry lane, reconcile current mandate/claim and independently proven reader and per-scope gaps.
