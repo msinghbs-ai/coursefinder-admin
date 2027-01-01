@@ -5423,3 +5423,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027, 03:44:12 AEDT · Excelsia EN · 121bf9b5 41/41: raw label-no-score persists even with downstream configuration; unequal named skills now empty rather than flatten conditional alternative. Domestic header still defeats generic positive flag; withdrawal 471586 remains.
 
 02 Jan 2027, 03:48:29 AEDT · Griffith EN · 222/222 signed, 19/19 saved but only 15/211 source positives; later TOEFL 1–6 sentence must not masquerade as IELTS skill band. 094400F current own proof separately requested, no downgrade or restoration of exit awards. 9734b238 full signed.
+
+02 Jan 2027, 03:52:03 AEDT · Edith Cowan intakes · Before changing a selected copy after qualification, compare the newest stored copy on the same mapping, exact hash and current build. For v11, four new reads c99ca87d plus 120842D's existing cae563fb result showed exact intake parity across all five named courses. This adds scope evidence with no need to rebind.
