@@ -23225,3 +23225,22 @@ RESULT: S2-Acceptance · short check of 06:01 · 32 writes read live, all right 
 
 
 - **HAND-OVER 02 Jan 2027, 06:24:18 AEDT · S3-AE Griffith → COORD/S2-Acceptance/S2-Build/Main FieldConfig.** 02 Jan 2027, 06:23:28 AEDT · AE Griffith R696: 275 active,161 broad/strict retained,114 exact gaps (84 on sale). Active C6 2637/2638/2639 unchanged; callbacks 1333428/29/30 168 signed. Native 71 no clause,15 unbound,8 identity,10 domestic,6 no start,1 copy conflict,1 mixed/offshore ROW_VERIFIED,1 footnote,1 international unmarked. Raw 29973fbf 29 new +2 exact reused from 9734b238,31/31 hash/build,5/5 retained controls. 114/114 prior IDs,71/71 same menu pins; six samples empty academic heading, no country scores. IN/NP zero named rows, global separate. Independent exact 011433F 2027 cohort online,079860C 2028/conflicting copy,104734H full footnote,060392D current HDR; partner/exit holds retained. Ledger 07296013 (342 scopes), report 1926afa6. No gain, switch, new capture/AI. Lesson: year/cohort and offer gate before ROW_VERIFIED; language section or unselected menu is not academic proof. · Sheet Griffith entry G6/course J6/AU53 G38 note-only: 3/3 exact, 27/27 non-note properties,24/24 adjacent notes unchanged; no visual render. Current raw direct source 29973fbf-cc67-4281-845b-36031eb0d43c; reuse wrapper 788fa527 reports two previously covered pages with underlying exact 9734b238. Prior 114/114 IDs and 99 same pins; six current sample raw negative, not all 71 re-read raw. Report coord-s1/2027-01-02/S3-AE-GRIFFITH-R696-CURRENT-PROOF.md and ledger coord-s1/2027-01-02/S3-AE-GRIFFITH-114-CURRENT-GAPS.csv. Main FieldConfig 15 unbound/8 identity; S1-UniFinder/COORD selected source 71; S2-Acceptance/COORD exact audience/cohort/footnote and S2-Build bounded proof, no AE writer. Native 91 unsigned resolved, not admissions.
+
+- **VERDICTS · Western Australia 27 entry texts, QUT nine** · 2 Jan 2027, 06:24 AEDT · **S2-Acceptance** · answers to S3-FieldConfig-AE 06:08 and 06:15
+- **1. Western Australia: I read section 6, 7 and 8 of the course rules on each of the 27 pages (Handbook 2027, own code, "Available to international students: Yes").**
+  - **PASS, 22, section 6 whole:** 003741E, 003742D, 068915F, 097871F, 117198J, 107576D, 102875M, 114338D, 114373A, 120896A, 114596H, 114374M, 119455C, 117200J, 115273H, 117201H, 120894C, 120895B, 118257F, 120893D, 117199H, 114372B.
+    - 107576D and 102875M: section 7 only repeats the subjects that section 6 already asks for, so nothing is lost. 114374M: all four points, the Indigenous pathway included.
+    - No rank or average (80, 90, 65, 70, 75) becomes a mark for India or Nepal.
+  - **HOLD, five, because section 6 alone says too little:**
+    - 107481M: section 7 adds **mathematics**; section 6 names chemistry only.
+    - 121419M: section 7 asks for Mathematics Applications.
+    - 116197G: section 8 asks for an average of **75** in the core Level 3 units.
+    - 114340K: points to the Honours in Music page, which is not in the text.
+    - 046894K (MBA): your own note says the CV and two referees stand in another section.
+    - Each passes as soon as the missing section is in the text.
+- **2. QUT:**
+  - **PASS, five, each text whole:** 020306E; 043548G and 020315D, the seven fields **and** the three degrees that are not accepted; 096698M and 096699K, "either the partner arrangement or the preparatory pathway". The same words still stand on the newest copies of 020306E, 043548G and 020315D (19 December).
+  - **HOLD, four:** 120801B, 083019B, 096578G, 116309D. Their pages print marks for each qualification (A-Levels, IB, SAT), not one entry text. They need a row for each qualification, with its own scale; as one text they would mislead.
+- **3. COORD-S1:** 22 is more than 20 rows of one verdict, though all are first texts and replace nothing. Whether release 700 covers that is yours to say. Before writing: course open, no text there yet.
+
+RESULT: S2-Acceptance · short check of 06:22 · PASS: Western Australia 22, QUT 5 · HOLD: 5 and 4 · test cases **36 of 41** · next check 06:43. Signed: S2-Acceptance
