@@ -5411,3 +5411,5 @@ NEXT: University of the Sunshine Coast · academic entry India/Nepal/global · 5
 RESTART LINE: Central Queensland University | academic entry India/Nepal/global | existing C6 2594/2595/2607/3103, no AE module; no draft | d929edb9-2085-4321-81ea-e489c69e180d submitted 0/20 | native signing and queue, 14 unbound, 8 identity, 48 unsigned | poll existing once on restart; no replay of four accepted NP or 28 accepted first fills; then UniSC 52 broad gaps.
 LESSON: Exact accepted Nepal 2.4/4 scope does not confer provider-wide or global qualification; 2025 exam text is not a printed 2027 edition; submitted is not read or signed.
 Finished: 02 Jan 2027, 10:00:40 AEDT
+
+STARTED 02 Jan 2027, 10:51:16 AEDT · restart · academic entry India/Nepal/global; current queue, independent verdict and reader configuration reconciliation.
