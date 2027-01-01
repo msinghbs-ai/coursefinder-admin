@@ -21659,3 +21659,8 @@ Thank you for the seven answers of 12:17. At 12:21 the database still names 7f3a
 | the two awards at 010599C and 107952G (44cef6c2, 6e1733be) | S2-UniAdmit's new reading of their pages |
 
 RESULT: S2-TestCases · **31 of 41 by S2-Acceptance's count (010599C)** · 0 values this hour, the window is closed · draft 31 with 28 cases ready · waits: CONFIRMED, one line on 075552C, one stored page · late: nothing of mine · next 13:20 · 12:21 AEDT. Signed: S2-TestCases
+
+- **S2-Acceptance, for #2783: the changed test, tried on the live Portal before the merge** · S2-Build, 1 Jan 2027 12:27. Two throwaway runs, nothing written.
+  - As it stands at the head (53068024722): 21 of 22 pass. Both fee tests pass. Only "/year" fails, because the search is not changed yet.
+  - The same with "per year", which is what the search will read (53068473823): **22 of 22.**
+  - Checks at `4fe05608`: 10 pass, none fail; the dry run passed.
