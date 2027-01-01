@@ -8710,3 +8710,5 @@ Verified live qualification 1312, v11 equals reviewed v10. 01:13 PASS for five o
 HANDED-ON 02 Jan 2027, 01:32:30 AEDT · Edith Cowan University · next: verified five-name activation and exact source evidence for remaining unbound courses.
 
 RESTART LINE: Edith Cowan University | five named starts and unbound course evidence | v11 qualified 1312 from identical v10; intake OFF at read-back | cae563fb 9/9 qualification and c8b035db bound-copy complement; Study Abroad 4bd9d3de; 108845B 571fbf12 | COORD-S1 named activation, StartWrite-DatedFirst for 3cb9010b/7787692a, signed first-party Study Abroad code crosswalk and link verdict | check live v11 scope and exact July receipts, seek current own-course sources for 19 unbound courses
+
+STARTED 02 Jan 2027, 01:52:40 AEDT · restart · Verify latest assignments and current reader, receipts and course-source evidence.
