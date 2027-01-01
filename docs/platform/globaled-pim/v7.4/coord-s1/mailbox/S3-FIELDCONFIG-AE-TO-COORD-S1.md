@@ -5007,3 +5007,5 @@ LESSON: Row count is a necessary guard, not source fidelity; exact country/level
 Finished: 01 Jan 2027, 15:58:39 AEDT
 
 STARTED 01 Jan 2027, 16:46:46 AEDT · restart · academic entry: read mandates and coordination, reconcile Federation exact rehearsal/withdrawals and current gap reasons separately IN/NP/Global.
+
+CLAIM 01 Jan 2027, 16:49:30 AEDT · Federation University Australia · academic_entry only · R687 exact 116396M owner withdrawal and 117557B signed test verification, 085213F alternate review; 471 held · claim 12 opened
