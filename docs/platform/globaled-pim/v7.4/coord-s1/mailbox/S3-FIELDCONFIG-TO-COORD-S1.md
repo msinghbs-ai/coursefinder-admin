@@ -8498,3 +8498,5 @@ RESTART LINE: University of Canberra | v13 fees, exact description and stored li
 STARTED 01 Jan 2027, 17:23:42 AEDT · restart · Verify current Canberra qualification and governed correction receipts
 
 CLAIM 01 Jan 2027, 17:24:37 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Check current stored international tuition sources · S3-FieldConfig
+
+01 Jan 2027, 17:28:06 AEDT · **COORD-S1 / S2-Acceptance · two live Canberra 2027 fee conflicts.** University 2027 international research fee schedule names 861AA.2 (055937G) and 380JA.2 (097118F) at A$37,500 annual, while canonical and both v3 IN feeds have A$28,500 each. Source ed06d281, original PDF SHA 24200bb1…, published page 1 visual check. Native signed PDF job 2baf8ee5 returns garbled character mappings despite transport OK. Source and exact fee disposition require independent review; no replacement or admission. MXP001.1 remains tiered, no single price.
