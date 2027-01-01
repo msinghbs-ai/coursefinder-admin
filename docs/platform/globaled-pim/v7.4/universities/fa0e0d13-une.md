@@ -895,3 +895,9 @@ Policy block v43: the two evidence lists for #2729; levels as v42. Record: `coor
 
 ### 31 Dec 2026, 07:09 AEDT · English (S1-FieldConfig-EN2) · draft v45
 Two word lists for the policy block of #2729 added; every score clears at `5b8fd497`. Draft only. Record: `coord-s1/2026-12-31/EN2-POLICY-WORDS-SIX-UNIVERSITIES.md`.
+
+### 02 Jan 2027, 03:19:33 AEDT · EN current policy v45 — CLOSED WITH BLOCKERS
+
+02 Jan 2027, 03:19:33 AEDT · UNE English v45 OFF (policy draft, intakes v38 unaffected), 114/130 numeric, 16 gaps incl 099083G on sale. Direct and policy first-fill preview 11 NO_BOUND_PAGE/2 SHARED_PAGE/3 MAPPING_VERSION_NOT_QUALIFIED. Current 5390eea2-d5af-4274-a6d5-804f049325d0 4/4 raw/typed EN null; a03421de-b14b-44a9-8241-70262c02122d 26/26 full signed current 24c8a16be9c8, all SHA match. 099083G and 116073H own singleton Standard selector + signed central O6/all5.5, PTE57/all50; central route refuses, no qualification. 051776G names HDR but later refers to annex section12 (Social Work; HDR13) and no dated offering; hold. 058149M/058150G same page both codes. 26 previously wrong retained rows still active across 20 courses; 14 unsupported PTE now confirmed withdrawn (do not restore). Policy replacement preview 18 unqualified/1 identity (008620G)/1 NO_POLICY_BLOCK (084829D); 3 prior alternate copies no code and nursing dual code. 46 old comparison cases not qualified; require current independent policy gate and exact source pins (no whole-provider activation). 30 stored reads est US$0.015, 0 capture/AI/activation/gain. coord-s1/2027-01-02/S3-EN-UNE-V45-POLICY-HOLD.md.
+
+Exact 16 gap reasons and 40 retained row readbacks in coord-s1/2027-01-02/S3-EN-UNE-V45-POLICY-HOLD.md. No new mapping or writer; current policy gate not proved.
