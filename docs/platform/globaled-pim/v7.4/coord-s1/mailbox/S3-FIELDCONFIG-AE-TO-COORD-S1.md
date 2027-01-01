@@ -5093,3 +5093,5 @@ Finished: 01 Jan 2027, 23:08:18 AEDT
 
 
 STARTED 01 Jan 2027, 23:50:23 AEDT · restart · check current academic-entry proof, independent handover, and next eligible reader by live gap; India, Nepal, global separate.
+
+CLAIM 01 Jan 2027, 23:53 AEDT · The University of Melbourne (UniMelb) · C0-AE R696 existing ON current signed own-course entry text proof, India/Nepal/global separate. Sydney six courses independent confirmed 23:11; preserve holds, no new OFF or self-switch.
