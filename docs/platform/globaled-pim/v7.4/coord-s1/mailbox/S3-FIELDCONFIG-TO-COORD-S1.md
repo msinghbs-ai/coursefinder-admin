@@ -8472,3 +8472,5 @@ HANDED-ON 01 Jan 2027, 15:58:53 AEDT · University of Canberra · independent v1
 RESTART LINE: University of Canberra | fee build binding and exact sibling corrections | fees v13 older build, starts v19 current on 24c8a16be9c8 | 5f46bef9 native fee sample 10/10; intake receipt 502027; description 8d193646 | COORD-S1 independent fee requalification and named correction route | read back fee module and correction receipts, then verify canonical and both v3 feeds
 
 STARTED 01 Jan 2027, 16:21:02 AEDT · restart · Check live Canberra fee, intake and approved correction receipts
+
+CLAIM 01 Jan 2027, 16:22:05 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Trace approved sibling binding corrections to prior link receipts · S3-FieldConfig
