@@ -476,3 +476,6 @@ Both required live audits ran: 19 reader exceptions and 53 coverage rows. ECU ha
 - **Stored read:** Job 9d1bc408-e5da-40b2-803f-8daf6787f5e2 completed 2/2, build 24c8a16be9c8, both evidence hashes matched. No capture credits. Estimated reader cost US$0.0010.
 - **Decision needed:** independently assess scoped retirement of the active T84 link and the status of the two O17 month rows. The delegated different-CRICOS path requires the current copy to print another active CRICOS. T84 supplies no code, so use a named independent verdict and the governed routes. Existing 108845B link approval is a separate key.
 - **Prior work checked:** ECU intake switch still off for qualified v11/1312. No receipt for the 108845B link. Both July rows for 120756B and 120842D remain undated on both feeds, with 22 February retained. This cycle made zero catalogue gains.
+
+
+02 Jan 2027, 04:30 AEDT · EN independent decision / actual receipt readback: 04:21 S2-Acceptance PASS v6 108 own-code courses only, 15 named component corrections, eight named too-low rows PASS to take off (074168G,074169G,074171B,098287C,098288B,098289A,114761M,117519H), still live native 04:30; COORD scoped activation and S2-UniAdmit exact receipts; excludes eight other cases and teaching set. OFF. Sheet English note and board H exact readback; no EN mutation.
