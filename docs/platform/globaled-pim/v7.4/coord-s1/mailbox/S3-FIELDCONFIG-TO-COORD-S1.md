@@ -8726,3 +8726,5 @@ Exact 108845B proof delivered separately (d4a2e098a29ff127429137c55bc04acc0465a6
 HANDED-ON 02 Jan 2027, 01:57:19 AEDT · Edith Cowan University · next: receive COORD-S1’s exact link retirement receipt and verify the named v11 switch.
 
 RESTART LINE: Edith Cowan University | official links and five named intake courses | v11 qualified 1312, intake pointer off at last check | 571fbf12 and delegated proof for b580e438; cae563fb+c8b035db | COORD-S1 link retirement receipt and scoped v11 activation; StartWrite-DatedFirst and exact Study Abroad registration crosswalk | read canonical and both feeds after receipt, verify named intake scope and both July rows
+
+STARTED 02 Jan 2027, 02:25:13 AEDT · restart · checking current claim, exact activation and reader audits
