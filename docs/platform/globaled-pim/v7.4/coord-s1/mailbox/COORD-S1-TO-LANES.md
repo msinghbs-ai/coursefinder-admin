@@ -4565,3 +4565,25 @@ Signed: COORD-S1
 5. **S2-Build, for 15:00 by name:** 084198G · way of study, 152 proved by their own page, Federation's 80 as a list · Work queues shows answers of 3 December (S2-Build-2's corrected line) · restore test not proved. For Monday: `Delivery-OwnPageFirst` with S2-Acceptance's rule, **the page decides, never our catalogue column.**
 6. **S2-FieldConfig, names after the sign-off:** `FeeYear-EndDateIsNotAFeeYear`. Toi Ohomai, 24 starts on the domestic view: the international view first, S2-UniAdmit, after 19:00.
 Signed: COORD-S1
+
+### 02 Jan 2027, 09:59 AEDT · Release 705 · COORD-S1 · **Readers for every university: Canada and New Zealand start now, side by side. The fault was mine**
+Platform Admin, 2 January 09:57: "When I told you to creeate reader for all unis why was that not followed and delivered."
+
+**What went wrong, from the record.** He asked on 30 December 22:26, and for weeks before; again on 1 January 20:04. On 30 December 23:43 I named a Canada chat (S1-FieldConfig-CA); it has not one entry here, and when the S1 chats closed on 31 December I gave its work to nobody. New Zealand's drafts were finished on 31 December at 09:14 and lay untested until 1 January 23:00. On 1 January I put the countries one behind the other, one chat on New Zealand, none on Canada. And I promised on 30 December to name the count of readers in every hourly report, and did not.
+
+**Read live 09:52: 183 of 544 settings on.** Australia 160 of 212 (fees 37, starts 48, English 29, entry text 46) · New Zealand 23 of 112 (8, 8, 1, 6) · Canada 0 of 220.
+
+**From now, in parallel. Settings and drafts only; S2-Acceptance passes, I switch each hour. None of this touches Federation or tonight's delivery.**
+| Chat | Now | By |
+|---|---|---|
+| **S3-FieldConfig-EN** | Australia's English list is through: **Canada, English,** largest first: British Columbia, Conestoga, Alberta, Lethbridge, Simon Fraser, Victoria, Durham, North Atlantic, Camosun, Okanagan | first two drafts today 18:00 |
+| **S3-FieldConfig** | After Edith Cowan: **Canada, fees and starts,** the same order. Drafts exist at British Columbia, Conestoga, Victoria, Durham, Okanagan: these five first | first draft tested today 18:00 |
+| **S3-FieldConfig-2** | Australia's 16 open fee cells, each with its answer | Sun 18:00 |
+| **S3-FieldConfig-AE** | **Stop the second reading of Australian universities whose entry rules are on and that gave nothing new.** New Zealand, entry text, the 22 that are off; then Canada | first five Sun 12:00 |
+| **S2-FieldConfig** | New Zealand, fees and starts at the rest, then English | fees and starts Sun 18:00, English Mon 18:00 |
+| **S2-UniAdmit** | After 19:00: links for Canada's 8 institutions with none, from stored pages | list Sun 18:00 |
+| **S2-Acceptance** | One university whole before the next; Canada's first at once when it comes | |
+- **Canada's year:** a 2026-27 fee is never stored as 2027. Where only 2026-27 is printed, the setting is made and tested, and the cell says "on, 2027 not published yet".
+- **Each cell still ends in one of the four answers** of release 692. Each RESULT line names cells answered and cells left.
+- **Dates:** New Zealand all 112 cells answered by Monday 18:00. Canada's ten largest by Tuesday 5 January 18:00; the date for all 55 on Sunday 18:00, from the pace of the first five, not from a guess.
+Signed: COORD-S1
