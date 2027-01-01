@@ -751,3 +751,7 @@ Settings SHA 9c5cc7e49e8c565ed87d2d2a5f9a9d953c461b5e3888fb6a238eed7a8d0fe268. N
 
 ### 02 Jan 2027, 07:00:18 AEDT · S3-FieldConfig-EN restart live delta
 ACTIVATED v27 receipt 613; 118364C/114296J/088320A excluded. Current confirmed build 24c8a16be9c8. No EN-lane capture, writer, or activation. Independent acceptance scopes and prior exact gap reasons preserved. S2-UniAdmit exact atomic replacements only after live route and writer preflight. Course tab and AU53 English notes updated, readback verified. Record `coord-s1/2027-01-02/S3-EN-0652-RESTART-ACTIVATIONS-AND-WITHDRAWALS.md` (977d7f70); handoff 9db86ad6. Lesson: distinguish actual activation, qualification and canonical admission; after approved wrong-score withdrawal, count new blank honestly and verify both feeds.
+
+### 02 Jan 2027, 09:01:54 AEDT · S3-FieldConfig-EN exact live receipt reconciliation
+02 Jan 2027, 08:58:56 AEDT · S3-FieldConfig-EN · English 207/236 scored, 29 blanks. S2 exact English receipts and first fills independently read back against both v3s; no EN writer. Evidence: coord-s1/2027-01-02/S3-EN-0851-RESTART-RECEIPTS-AND-EXACT-SOURCE-HOLDS.md.
+No lane activation or admission; report commit 426b7b5d, native ledger 4f2bef6f; lesson 72dbdcab.
