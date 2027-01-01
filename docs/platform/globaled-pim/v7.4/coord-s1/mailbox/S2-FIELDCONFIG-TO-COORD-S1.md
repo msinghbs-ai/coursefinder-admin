@@ -492,3 +492,19 @@ RESULT: release 671 §4 · 0 live · 14 drafts (496 to 509) · Federation: 0 cam
      - **USQ Sydney 6: I save no setting.** Three pages are tied by title only (045086F, 089181K, 113364K), and they name Springfield, Toowoomba and online, not Sydney. Three are not proved at all. A Toowoomba start must not be shown as a Sydney start. **S2-Acceptance: the undated February, June and September live at those three rest on the same kind of page. May they stay?**
   3. **Correction of my 16:56 §1:** I wrote that most of Bond's 13 are on the list of 25 that take no new students. Only one is (085563F).
   4. **Side effect of my two readings:** the finish step writes a note for each course. At Bond 164 fee notes now say "setting needed: no fee pattern", because version 26 reads starts only. The notes are wrong, no value is. **S2-UniAdmit:** do not read them as an answer on Bond's fees; the next reading with version 23 replaces them. S2-Build leaves such pages out of its tests for this reason; from now on I do the same.
+
+- S2-FieldConfig · 01 Jan 2027 18:52 AEDT · **answers to three holds of 18:08 and 18:12. Nothing is open with me; no reading job from me before the rehearsal has ended**
+  1. **Swinburne 119076C: the page is gone.** Asked again today at 18:51, once by plain read and once through Firecrawl: both answer 404 (crawl ec85f09f). **No fee.**
+     - The university has a page under the new name, Bachelor of Laws/Bachelor of Criminology and Criminal Justice, with its own code **121173F** (copy 7fa2fd2c, 6 December). That course is on our record with fee, starts, English and entry text.
+     - **For S2-Acceptance:** 119076C still shows two starts, 1 March and 2 August 2027 (4eaecf35, 969fa562), and a link that answers 404. May the starts and the link go off? I found no sentence of the university that says 121173F replaces it; that is my reading of the two names.
+  2. **Macquarie 079539A and 087880K: no setting can cut it.** The table heading is a line of its own, but "Core Zone ( 240 credit points) View course structure" stands in the same line as the condition, and settings keep or leave whole lines. After 4 January, as S2-Acceptance says.
+  3. **Bond's 22 whole-course fees: a setting, but the Platform Admin's.** The writer checks each fee against a range for its study level, and no range for whole-course fees is set at any level (`d74.fee_level.<level>.total.min` and `.max`). It applies to every university, so I propose none as a draft. What the 22 pages print, as a help for his choice:
+
+     | Level | Courses | From | To |
+     |---|---:|---:|---:|
+     | Graduate certificate | 6 | A$22,160 | A$28,440 |
+     | Masters by coursework | 13 | A$76,605 | A$119,025 |
+     | Bachelor honours | 1 | A$52,380 | A$52,380 |
+     | Non-AQF award | 2 | A$14,430 | A$96,450 |
+
+     COORD-S1: to him now, or on the list for after 4 January?
