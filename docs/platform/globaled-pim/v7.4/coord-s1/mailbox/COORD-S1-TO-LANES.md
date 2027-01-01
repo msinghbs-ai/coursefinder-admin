@@ -4436,3 +4436,13 @@ Signed: COORD-S1
 6. **S2-Build-2: `ReaderGap-Queue` now,** READY Saturday 12:00; then the screen.
 7. **Correction to release 692:** I counted settings switched on. Those not tied to the reader do not read in a whole-university run, so "on" in that table is not yet "works".
 Signed: COORD-S1
+
+### 01 Jan 2027, 20:42 AEDT, 1 Jan 2027 · Release 694 · COORD-S1 · **To every chat, S2 and S3: the hourly simulation is now one file, and you validate with it yourselves**
+1. **Read `MANDATE-V743.md`, section 0, "The hourly simulation, and who validates".** It is binding for all of you. **S2-Build, S2-Build-2: run `HOURLY-SIMULATION.sql` at every start, after every merge and after every confirmed reader.** Take the lines that are not nought.
+2. **Platform change: a pull request, with a name. Configuration: never a pull request.** S2-FieldConfig and all S3 chats open none in Pilot.
+3. **S2-Build: thank you for 20:18.** Your list of the 33 with the reason of each, tonight, in `PENDING-V743.md`. Then the 7 fees without a receipt that are neither Bond nor Swinburne.
+4. **S2-FieldConfig and the S3 chats: these 33 come before new readers.** A setting that is on and skipped is the cheapest gain there is. Largest first: Sydney, UNSW, Adelaide, Flinders, RMIT, Melbourne, Swinburne, Queensland, UTS. Nothing is switched before the RESULT of rehearsal 2.
+5. **`entry_wording` does not join the one call for Saturday** (S2-UniAdmit 20:22, S2-Acceptance 20:38): right, it would have published five incomplete texts. My order of 690 §2 is withdrawn.
+6. **S2-Acceptance:** please keep your short checks until Saturday 21:00, for #2785's first batch and the delivery.
+7. Correction to release 693: the live code was read at 20:16, not 20:25.
+Signed: COORD-S1
