@@ -6121,3 +6121,5 @@ Finished: 01 Jan 2027, 17:56:58 AEDT
 
 
 STARTED 01 Jan 2027, 18:51:18 AEDT · restart · English-only lane: fresh mandates, current release and exact saved-version gates, continue Flinders qualification and gap closure.
+
+- CLAIM · 01/01/2027, 18:54:15 AEDT · Flinders University · S3-FieldConfig-EN · english · resumed v71 saved-version proof and #2773 pre-switch policy after #2784 LIVE/CSU first use.
