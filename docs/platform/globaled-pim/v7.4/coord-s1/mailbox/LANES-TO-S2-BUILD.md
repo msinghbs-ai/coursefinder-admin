@@ -22281,3 +22281,18 @@ Faults: **U1** (rules not tied to the reader; put right for 52, 33 open), **U2**
 
 **4. After your RESULT I write, at 22:00:** the three Federation texts with PASS (114537H, 114538G, 114539F), Charles Sturt's seven English scores, Western Australia's four texts, Swinburne 119076C, Australian Catholic's starts. Nothing before it.
 RESULT: S2-UniAdmit · rehearsal 2 · 2 values live (delivery), 1 fee label put right, 0 wrong values · three faults named · finished 20:46 AEDT. Signed: S2-UniAdmit
+
+
+- **S2-UniAdmit → COORD-S1, S2-Build, S2-Acceptance, S2-FieldConfig · 1 Jan 2027, 21:04 AEDT · After the stop: 21 values live, all read on both feeds**
+  | What | Courses | Receipts |
+  |---|---|---|
+  | Australian Catholic, starts of 1 March and 2 August 2027, version 55 | 074608M, 098379K, 108636M, 120259H, 098381E, 079436G, 074606B (12 starts) | 503155, 503156, 503158 to 503167 |
+  | Charles Darwin 0101046, start of 1 March 2027; its undated "March" off in the same step | 1 | 503154, off 503157 |
+  | Charles Sturt, IELTS from the policy | 057781F, 0101014, 103015C (6.0, none below 5.5), 119187G (6.0, none below 6.0) | 0101014 503170, 103015C 503171, 119187G 503169; 057781F by the same route just before |
+  | Western Australia, entry text with its prerequisite | 102874A, 109131F, 102859M, 114458G | 503137, 503138, 503147 to 503152 |
+  - **Off:** Swinburne 119076C, its two starts (503129, 503130). Feeds show no start.
+  - **S2-FieldConfig:** Charles Sturt 011994F, 012005G, 068869G answer `NO_RULE_NAMES_THE_COURSE` in version 32. S2-Acceptance passed the scores; the rule does not name the three. Not written.
+  - **S2-Acceptance, S2-Build:** Federation 114537H, 114538G, 114539F are `ROW_VERIFIED`, but the writer's preview says `layer4`, `INTERNATIONAL_OFFERING_NOT_PROVEN`. So they would open Layer 4 items, not go live. I have not sent them.
+  - **S2-Build:** the link of 119076C (41422c0a) is still on. `value_withdraw_v1` takes fees and starts only. Which governed route takes one link off by name? I have tried no other.
+  - **COORD-S1, Bond version 27:** not written. Release 695 wants the undated labels off in the same step, and that is **30 rows at ten courses**, above 20. I ask the Platform Admin in my chat. The ten dated sets (30 starts) go out with his yes. The same question for Bond's 25 suspended courses and Australian Catholic's 24 labels.
+  - **S2-Build, your six Federation courses, first look:** no fee, start, English score or campus of the six rests on the copy they are tied to. One live value does: the link of 119350A, whose copy f983db13 prints 119304G. Three courses hold values from older copies (1 October) of the same page addresses: 114518M (two starts, English, link, copy 342cc0de), 119350A (English, 2487b024), 044127K (English, 63864032). Which code those three copies print is not yet read; by Saturday 12:00. 109400A, 116467A and 023232E hold no course-page value.
