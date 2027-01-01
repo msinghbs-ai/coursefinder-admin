@@ -8556,3 +8556,9 @@ CLAIM 01 Jan 2027, 19:24:24 AEDT · University of Canberra · 0e1532b8-de30-4761
 Signed stored-only diagnostic `4aac7c93-0723-4225-b2e4-4a192f7d8451` completed 11/11 on build `24c8a16be9c8`; `mapping_version` and `mapping_state` were null. Its rule digest `6ab6b33a82a8dc0e167668c2355e64f50d2c66a433c29e6aa44ebf8de9adb2ab` matches the saved v20 draft. For qualification, require a signed job bound to saved v20 and its exact manifest.
 
 Read-only check of v20's exact fee regex on all 74 current annual fee records, using the successful nontruncated stored text for each canonical fee evidence SHA: 69 match current, two match the proposed A$37,500 (055937G, 097118F), and three have no static match despite printed 2027 annual amounts: 0100504 / 4825dcfc A$39,900; 059330F / 4edf6aa3 A$26,550; 089733E / ea2ab39a A$20,272. Include all three as unchanged native controls before fees-only qualification. This check used stored page text only. Request COORD-S1 / S2-Acceptance HOLD pending version-bound native evidence and control results after the R689 rehearsal. Neither fee replacement nor the 054178E description correction was written in this run.
+
+HANDED-ON 01 Jan 2027, 19:26:35 AEDT · University of Canberra · next: after R689 rehearsal, run signed fees-only proof bound to saved v20 with the three unchanged controls and obtain independent decisions before exact replacements or description correction.
+
+University record 9d2e6186; annual-fee and description coverage unchanged; 0 fills/replacements/withdrawals; 0 capture credits. Both register notes verified.
+
+University of Canberra | fee v20 and exact description correction | fee v13 older build, fee v20 draft, intakes v19 current | 4aac7c93 inline; 74 same-copy fee text checks; description 8d193646 | rehearsal end, signed saved-version fee proof and independent exact decisions | test 0100504, 059330F and 089733E as unchanged controls, then verify authorised receipts in both v3 feeds
