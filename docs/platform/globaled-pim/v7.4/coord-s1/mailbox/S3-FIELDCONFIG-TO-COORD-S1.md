@@ -8764,3 +8764,5 @@ Read-only closure of the past-date visibility question: 18/18 sampled canonical 
 HANDED-ON 02 Jan 2027, 03:27:43 AEDT · Edith Cowan University · next: verify named switch and exact link retirement, and retain deadline and July holds.
 
 RESTART LINE: Edith Cowan University | named link, v11 starts and dated deadline checks | v11 qualified 1312, pointer off | 571fbf12, a8f9d998, e3c05771; v3 deadline control 18/18 | COORD-S1 link retirement and scoped activation; StartWrite-DatedFirst; single applicable deadline proof and duplicate-row handling | verify named receipts, retain July and cohort holds, test three earlier course dates only when the exact dated-intake deadline route is available
+
+STARTED 02 Jan 2027, 03:48:32 AEDT · restart · confirm current instructions, Edith Cowan scoped writes and AU53 audits.
