@@ -6584,3 +6584,5 @@ NEXT: ECU English scoped v6 decision (COORD), ACAP scoped v4, exact S2-UniAdmit 
 RESTART LINE: UQ College | English | no EN-specific draft | 4a2d0f81-ff43-4bd9-9ab7-a76d6f7479c4 reused + 91d6a21f-ccdf-418c-9e18-092f17b72eb2 text | AU53 all 53 dispositions recorded, 31 OFF/3 older; ECU v6 108 and ACAP v4 16 scoped PASS awaiting COORD switch, 12 named withdrawals pending S2-UniAdmit | recheck live switches/receipts and older build holds, then re-rank by live English gap.
 LESSON: Count verified withdrawals separately from overall numeric coverage; an independent scoped PASS cannot authorise a whole version or an inferred component/overall value.
 Finished: 02 Jan 2027, 04:33:53 AEDT
+
+STARTED 02 Jan 2027, 04:52:17 AEDT · restart · English AU53 current proof, scoped activation and exact receipt reconciliation
