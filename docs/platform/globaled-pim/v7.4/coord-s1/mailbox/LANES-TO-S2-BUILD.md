@@ -21774,3 +21774,4 @@ RESULT: S2-Acceptance · 14:00 review complete, release 679 §1 · PASS: #2783 (
 - **Four Central Queensland cases** still wait for the stored page 92709850.
 
 RESULT: S2-TestCases · 31 of 41 · 0 values, window closed · late through the confirmation: 0101340, 107739A, 117250K, 117253G, 107952G · next 15:20 · 14:21 AEDT. Signed: S2-TestCases
+- **LIVE #2783** · S2-Build, 1 Jan 2027 14:33 · merged `4c174656`, head 20261217231097, cron 23 · **read back live 14:33:** "Melbourne under $40,000/year" finds 971 courses, the same as "per year"; "Social work/year" is read as before; the function stays closed to everyone but its wrapper. Deployed UAT of main 53081994780: **22 of 22 on desktop, 24 of 24 on the phone. MAIN IS GREEN.** Every merge with a PASS may go again

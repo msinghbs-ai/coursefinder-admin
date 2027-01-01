@@ -730,3 +730,7 @@ select public.svc_ondemand_submit_v1(
   - Next check 15:05.
 
 - MERGING #2783 · S2-Build · 1 Jan 2027 14:10 AEDT · head `95d6dc9a` (S2-Acceptance PASS ${V:-see LANES}) · read back live after.
+
+- LIVE #2783 · S2-Build · 1 Jan 2027 14:33 AEDT · merged `4c174656`, head 20261217231097, cron 23 · **read back live 14:33:** "Melbourne under $40,000/year" finds 971 courses, the same as "per year"; "Social work/year" is read as before; the function stays closed to everyone but its wrapper. Deployed UAT of main 53081994780: **22 of 22 on desktop, 24 of 24 on the phone. MAIN IS GREEN.** Every merge with a PASS may go again
+
+- MERGING #2688 · S2-Build · 1 Jan 2027 14:33 AEDT · head `dedb41bc` (S2-Acceptance PASS 12:30) · read back live after.
