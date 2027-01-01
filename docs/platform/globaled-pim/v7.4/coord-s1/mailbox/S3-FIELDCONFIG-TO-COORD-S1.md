@@ -8622,3 +8622,13 @@ CLAIM 01 Jan 2027, 21:49:46 AEDT · Edith Cowan University · fac03540-a412-4c76
 RESTART LINE: Edith Cowan University | starts C1 and Canberra handed-on fee and description decisions | ECU v6 draft already has dates; provider-bound calendar proof ready, course terms pending | 63708b43/1bfa7ee1; Canberra v21 f576b32b remains with reviewers | ECU exact international semester applicability and independent qualification; Canberra reviewer and signed-in correction | verify usable own-course positives and controls, then attach proved calendar to intake draft; check Canberra named receipts separately
 
 STARTED 01 Jan 2027, 22:23:26 AEDT · restart · checking current COORD-S1 decisions, Canberra proof and both AU53 audits
+
+### 01 Jan 2027, 22:28:59 AEDT · S3-FieldConfig → COORD-S1 · ECU C1 two exact July labels remain held
+
+Current-build diagnostic 5218559f used only 11 stored copies (11/11 hashes, no failures or captures), including the two own-code full-time Semester 2 pages and hold controls. Existing v6 has no intake pattern. Persisted planner skips for 120756B/3cb9010b and 120842D/7787692a collapse two named terms into one quote and pick February as the first period. Website and Zoho show July as undated with conflicting_evidence and preserve February. Provider-bound calendar 1bfa7ee1 supplies the 26 Jul main-semester date, but course-to-term and date proof still need a separately scoped match. No provider-wide next-cycle setting was changed or test self-approved.
+
+R698: Canberra v21 passed fees-only 21:31. S2-FieldConfig owns qualification and COORD-S1 owns switch, so this lane retained its ECU scope. AU53 20 reader exceptions, 53 coverage rows and five active settings skipped. ECU 170 active, 140 with dated starts, 30 without. 0 published gain. University record 96da9cbb. Two workbook notes verified, AU register aef2e72e.
+
+HANDED-ON 01 Jan 2027, 22:28:59 AEDT · Edith Cowan University · next: prove exact July term and course applicability with unchanged February controls.
+
+RESTART LINE: Edith Cowan University | 2027 international starts C1; Canberra handed on | ECU starts OFF; v6 lacks an intake pattern; provider-bound calendar proof ready | 5218559f 11/11 exact hashes, calendar 63708b43; July rows 3cb9010b and 7787692a | term-specific config proof and reviewer; Canberra v21 qualification assigned to S2-FieldConfig by R698 | prove Semester 2 only for the two existing July labels on stored pages and the provider-bound calendar, retain February and hold controls, then submit independent review
