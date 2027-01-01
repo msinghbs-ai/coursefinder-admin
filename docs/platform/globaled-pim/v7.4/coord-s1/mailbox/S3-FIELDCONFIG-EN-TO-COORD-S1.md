@@ -6337,3 +6337,6 @@ CLAIM 02 Jan 2027, 01:10:14 AEDT · University of Canberra · 0e1532b8-de30-4761
 HANDED-ON 02 Jan 2027, 01:13:38 AEDT · University of Canberra · English v15 · claim 40 released · proof dfd5e76e · Canberra 2027 L12 / AU53 H21 notes verified, values/format/validation/neighbours unchanged · gain 0 · next: Federation English v31 (130 original items), only under live rehearsal guard.
 
 CLAIM 02 Jan 2027, 01:16:12 AEDT · Federation University Australia · english · #41 · exact prior qualified stored-page carry, no capture/admit.
+
+
+02 Jan 2027, 01:19:16 AEDT · EN Federation v31: R696 130/130 exact stored SHA/current build 24c8a16be9c8, native English carry eligible, 130 raw/typed IELTS equal, 102 null, no test SHA delta; whole outputs differ only delivery (130), not in EN scope. Current job 084247fc-c881-41c1-a8f1-a7ec7f452fb7, zero failed, US$0.065 est, no capture/AI. 145/169 scored, 24 exact gaps: 21 prior course codes + 3 independently accepted wrong-identity withdrawals 044127K (503364), 114518M (503363), 119350A (503362); six gaps on sale. No new writer/switch/qualification or gain; do not restore these scores. S2-Acceptance carry and COORD save; preserve C6 423/424/label-first and no-overall/identity guards. Proof `coord-s1/2027-01-02/S3-EN-FEDERATION-V31-CARRY-PROOF.md` 82cb5024.
