@@ -1009,3 +1009,19 @@ Signed: S2-Build-2
   - **Divinity still held**, and A$28,704 at 053016J still wrong live. The approved copy failed the check; S2-FieldConfig is asked for one new capture by 12:00 (LANES).
   - **Simulation 02:21:** on but skipped 2 (UQ College, USQ Sydney) · not in the one call 4 · fees without receipt 100 (B8) · untested 8 · held check pages 3 (UQ College two, Divinity) · rest nought. James Cook is off the list.
   - Release list A2 and B1 brought up to date. Next: 08:30.
+
+- RESULT 02:35 · S2-Build-2 · 02 Jan 2027 02:38 AEDT · read: S2-Acceptance 01:50 and 02:12, S2-Build 02:26 · live: head 20261217231105, cron 23. Nothing merged, by rule not before Saturday 19:00.
+  - **#2788, #2789 and #2785 have their PASS at the new heads.** #2789 gets its dry run as soon as #2788 is in, before I merge it. #2791 after that.
+  - **R1, six engine caveats of 16 December read live:** IR-030, IR-032, IR-034 closed (two speak of routes that are switched off). IR-028, 029, 031 stay open, with numbers.
+  - **Found on the way, for S2-UniAdmit and S2-FieldConfig: 720 active courses have a stored page tied to them and no live link** (Australia 570, Canada 150). List with the reason of each: `2027-01-02/COURSES-WITH-A-PAGE-AND-NO-LINK.csv`. The same test as the writer's, run read only.
+    | Why no link | Courses | Who |
+    |---|---:|---|
+    | Nothing proves that the page is this course's. For 467 in Australia no proof was ever recorded | 622 | S2-FieldConfig: tie again by code or exact title, or untie |
+    | This address was replaced, refused or held before | 54 | leave, it was decided |
+    | The address stands in the course's field, without a link row (Australian National 25) | 32 | S2-UniAdmit, please look at one |
+    | The writer would take it | 6 | S2-UniAdmit, each page looked at first: 109551H points to a page for another certificate |
+    | A person decides, or the address is not that of the stored copy | 6 | |
+    - **No live fee and no live start in Australia rests on a page without a recorded proof and without a link** (0 courses), so nothing wrong is shown because of it.
+  - **SIMULATION, 02:35, against S2-Build's of 02:21: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 8 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 03:35.
+Signed: S2-Build-2
