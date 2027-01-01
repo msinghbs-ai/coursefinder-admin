@@ -5396,3 +5396,5 @@ Finished: 02 Jan 2027, 09:05:18 AEDT
 
 Final coverage rerun 02 Jan 2027, 09:05:46 AEDT: 53 AU providers / 11,128 active / 4,826 broad academic entry gaps, unchanged during this cycle. Module activation query for academic_entry/aer returned 0 rows. Historical 53-provider reason roster stands; no technical completion/activation claim. CQU next 106 active /59 broad gaps. RESTART LINE: Australian National University | academic entry IN/NP/global | existing C6 790/2632/2633/2893/2894, no AE module | baee935e-154d-4062-b6b8-cf10295c5926 | exact current native signed read/qualification, selected identity and offerability; 121738G independent complete-block check | Central Queensland University current ranked gaps and nursing/diploma changed prerequisites; do not replay 23 live/6 withdrawn; 28 accepted remain native boundary-held.
 Finished: 02 Jan 2027, 09:05:46 AEDT
+
+STARTED 02 Jan 2027, 09:51:20 AEDT · restart · academic entry evidence, qualification and receipt reconciliation; resume from fresh restart line.
