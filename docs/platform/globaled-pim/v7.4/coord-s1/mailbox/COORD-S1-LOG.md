@@ -8758,3 +8758,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 00:37 AEDT · R700 · Platform Admin 00:15: no testing to him · on sale 5,741, complete 4,550 (00:15) · skipped 2 (00:36) · Charles Sturt English 34 on · 119304G accepted, receipt 503437 · Central Queensland's live page read · backup start seen 12:38 on three days · restore test off Sunday, not proved · `cycle.days.aer` 60.
 
 - 02 Jan 2027, 06:45 AEDT · R701 · on sale 5,741, complete 4,550 (06:40), no change since 23:11 · skipped 2, fees without receipt 109 on my count · 17 settings on, drafts 475, 517, 518 on (log 3102 to 3104) · head 20261217231105 (#2790 live 01:29) · test cases 36 of 41 · `cycle.days.aer` 60. **Lesson: switches are COORD-S1's alone, so a night without a run is a night without corrections. Hourly, nights included.**
+
+- 02 Jan 2027, 07:42 AEDT · R702 · on sale 5,741, complete 4,550 (07:40), unchanged · test cases **40 of 41** (S2-Acceptance 07:31) · skipped 2 · fees without receipt 109 on my count · Avondale English 16, drafts 519 and 520 on · head 20261217231105 · `cycle.days.aer` 60.
