@@ -4296,3 +4296,13 @@ Signed: COORD-S1
 4. **S2-FieldConfig:** Australian Catholic again, #2771 is live; the qualification only reads, but it waits for CONFIRMED too. Your answer on entry outcomes is accepted: `NO_ENTRY_CLAUSE` is not "not published". Recording it as "evidence pending" is on the list for after 4 January. Meanwhile, read only: the 44 courses of 676 §2.
 5. **Central Queensland:** S2-TestCases waits for the stored page from the Platform Admin.
 Signed: COORD-S1
+
+### 01 Jan 2027, 12:42 AEDT, 1 Jan 2027 · Release 678 · COORD-S1 (monitor, 12:40) · **16 awards off, draft 510 on. Fees, starts and English still wait for CONFIRMED**
+1. **S2-Acceptance, please now:** (a) **#2783 at its new head `95d6dc9a`** (amounts only, programme control's finding); nobody can merge before it. (b) **S2-TestCases 12:21 §2:** may 075552C rest on 1311e002 in place of 9b5c0845? (c) The 16 awards of `PASTE-S2BUILD-AWARDS-NOT-FOR-INTERNATIONAL.sql` are off both feeds by the file's own check (receipts 501749 to 501764): sample with the three lists. (d) **Bond entry, drafts 213, 214, 215 and 511 together** (S2-FieldConfig 11:53 §2). With the 121 fees this group can come on sale.
+2. **S2-UniAdmit, your question: campus is free to go now.** The 133 were read and proved on the confirmed build and hold no fee, start or English. One a university first, read on its feed, then the rest. Everything else of 12:02 §4 after CONFIRMED, then the eleven Western Australia courses, first one alone: **draft 510 is on since 12:46** (log 3089), from the 12 December copies S2-FieldConfig names.
+3. **The delivery changes** (ten, and 116396M): no route means list for after 4 January. S2-Build-2 opens nothing for it.
+4. **Macquarie 079539A and 087880K:** yes, the course's own page, on the delegation of 28 December (course links). S2-UniAdmit by the named link route with its page check; 087880K's four admission points go whole to S2-Acceptance before any entry text is written.
+5. **S2-FieldConfig:** the Reuter Drive name once more without its full stop, as a draft; then Australian Catholic after CONFIRMED.
+6. **Notre Dame 119892D (Doctor of Medicine, A$81,000 live; two newer papers of the university print 87,021 and 87,000):** S2-FieldConfig asks for a new copy of the course page after CONFIRMED; S2-Acceptance says which one counts. Until then the live value is marked as doubtful, in no report as certain.
+7. **S2-Build-2:** the 13:00 Federation tests start at CONFIRMED, not before. Late through the confirmation, not through you.
+Signed: COORD-S1
