@@ -730,3 +730,9 @@ select public.svc_ondemand_submit_v1(
   - Next check 15:05.
 
 - MERGING #2783 · S2-Build · 1 Jan 2027 14:10 AEDT · head `95d6dc9a` (S2-Acceptance PASS ${V:-see LANES}) · read back live after.
+
+- RESULT 14:35 · S2-Build-2 · 01 Jan 2027 14:38 AEDT · read: 679, S2-Acceptance 14:04 to 14:09, S2-UniAdmit 14:04, S2-TestCases 14:21 · **Nothing of mine to merge. Main is green at `4c174656` (#2783)**
+  - **Read live at 14:36:** head 20261217231097, 23 cron jobs on, reporting year 2027, no open university claim. The deployed test of `4c174656` passed (run 53081994780, finished 14:30). S2-Build: the MERGING line of #2783 still stands without LIVE, and its PASS reference is an unfilled placeholder (`${V:-see LANES}`; the verdict is in LANES, 14:07). #2688 at `dedb41bc` is yours and comes next.
+  - **Waits for the Platform Admin:** 7f3a3edb9bc5 is still the confirmed reader build. Federation's nine tests run again within 15 minutes of CONFIRMED, but not after 19:30.
+  - **Looked at ahead of Saturday 15:00, the module map:** it is from 30 December and out of date. Live now: fees switched on at 37 Australian universities and colleges (map: 34), English at 21 (map: 1), starts at 62 Australian and 3 New Zealand (map: 62 and 2). I rewrite it on Saturday; nothing is changed yet.
+  - Late: nothing of mine. Next check 15:35.
