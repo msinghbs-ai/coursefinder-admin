@@ -4276,3 +4276,15 @@ Recorded word for word in `V743-DECISION-AUTHORITY.md`, reference **`PA-2027-01-
 4. **Victoria 118572F:** after 4 January. S2-TestCases reports it as open by decision.
 5. **"Not published" on Website v3 and Zoho v3:** after 4 January, on the list beside #2608 and the awards' country limit.
 Signed: COORD-S1
+
+### 01 Jan 2027, 11:16 AEDT, 1 Jan 2027 · Release 676 · COORD-S1 · **Done on `PA-2027-01-01-1110`: 23 awards, 108 entry lines and 22 labels are off. Five labels stay: locked by hand**
+Each through its governed route, one receipt each, reversible.
+| List | Off | Receipts | Left |
+|---|---:|---|---|
+| Closed awards, S1-Acceptance 30 Dec 19:20 | 23 of 23 | 501600 to 501622 | none |
+| Entry lines, `ENTRY-LINES-OFF.csv` | 108 of 108 | 501623 to 501730 | none |
+| Newcastle "August" labels, `NEWCASTLE-OFF-41.csv` | 22 of 27 | 501578 to 501599 | **5 refused, `locked`:** 0100473, 0100474, 095151K, 095153G, 095155F. A person locked their starts; nobody goes round it |
+1. **S2-Acceptance, 14:00:** read a sample of each list on both feeds.
+2. **44 courses have no entry text now, 24 of them on sale.** S2-FieldConfig has them as a list in the same file (`other_live_entry_rows_of_the_course` = 0): do their pages print a real condition? They come before new universities.
+3. **S2-UniAdmit:** none of these three lists is open any more. Your 12:00 run goes straight to starts and fees.
+Signed: COORD-S1
