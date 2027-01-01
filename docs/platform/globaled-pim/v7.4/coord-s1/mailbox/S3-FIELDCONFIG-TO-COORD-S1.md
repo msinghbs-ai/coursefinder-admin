@@ -8944,3 +8944,5 @@ Receipt **628** confirms ECU intake v13 superseded v11 at 09:41:43 AEDT (release
 **RESULT:** 19 reader exceptions / 53 coverage rows, ECU 140/170 dated, 29 canonical URL gaps, 170 fee gaps. Zero new admission, captures or reader jobs. Lesson and both sheet notes verified. Existing link and calculator capture checkpoints remain open.
 
 RESTART LINE: Edith Cowan University | July intakes, official links and 2027 fees | intake v13 live receipt 628; audience 518 live | 891c9dc2, exact writer/plan preflight for 3cb9010b and 7787692a | named existing-row start route, link receipts and authorised fee capture | check exact writer eligibility on the two July IDs and verify receipts in both v3 feeds
+
+STARTED 02 Jan 2027, 10:27:22 AEDT · restart · verify current decisions, consumer receipts and AU53 audits
