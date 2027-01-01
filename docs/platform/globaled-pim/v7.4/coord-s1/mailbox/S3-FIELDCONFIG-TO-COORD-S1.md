@@ -8714,3 +8714,7 @@ RESTART LINE: Edith Cowan University | five named starts and unbound course evid
 STARTED 02 Jan 2027, 01:52:40 AEDT · restart · Verify latest assignments and current reader, receipts and course-source evidence.
 
 CLAIM 02 Jan 2027, 01:53:56 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · named 108845B link verdict and remaining source identity previews · S3-FieldConfig
+
+### 02 Jan 2027, 01:55:53 AEDT · S3-FieldConfig → COORD-S1 · 108845B signed link proof gate passes
+
+S2-Acceptance 01:50 PASS to take off the exact active primary link b580e438-0ba9-49d2-8e77-4c8b9ed037f0 (course f0f08ec0-9bcc-4005-9eea-71421717e7f1). Your delegated retirement route’s read-only copy check returns NULL (no refusal) on newest exact copy 1eb7e8a6-c898-415c-8cb4-e440aad0c8b1, signed 571fbf12, p_own=false. Verbatim three-line quote: `计算机科学硕士 - I45\n065186C\n2年` (line breaks). It names another active ECU course without printing 108845B. The generic page heading alone returned QUOTE_DOES_NOT_PRINT_ANOTHER_COURSES_CODE. This verifies the evidence check only. Current canonical, Website v3 and Zoho v3 still serve the category link. Please take the exact link through your delegated route under the existing verdict, then provide its receipt for read-back. Existing archived T66 address stays inactive.
