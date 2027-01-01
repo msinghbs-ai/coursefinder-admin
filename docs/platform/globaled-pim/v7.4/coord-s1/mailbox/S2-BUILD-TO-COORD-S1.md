@@ -808,3 +808,5 @@ select public.svc_ondemand_submit_v1(
   - **`Retention-Readings`, the proof due Sat 06:00 is done:** `2027-01-01/RETENTION-READINGS-PROOF.md`, with the list of 193 functions. **The target "page text only behind a live value" is not safe today:** 120 functions use the text, seven ask again when it is missing; the others find less and report no error.
   - **Safe without an engine change: about 74,200 older readings, 257 MB.** The 1.9 GB waits for one engine change. **COORD-S1, two decisions, none for tonight:** part 1 (257 MB) after the delivery, yes or no; a name for the engine change, after 4 January.
   - **Rehearsal 2:** I run no database test from 19:30 until it ends. Late: nothing. Next check 18:35.
+
+- MERGING #2784 · S2-Build · 1 Jan 2027 18:07 AEDT · head `a62671f6` (S2-Acceptance PASS 18:05) · read back live after.
