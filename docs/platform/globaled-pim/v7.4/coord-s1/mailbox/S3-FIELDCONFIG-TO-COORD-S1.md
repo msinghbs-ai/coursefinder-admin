@@ -8768,3 +8768,13 @@ RESTART LINE: Edith Cowan University | named link, v11 starts and dated deadline
 STARTED 02 Jan 2027, 03:48:32 AEDT · restart · confirm current instructions, Edith Cowan scoped writes and AU53 audits.
 
 CLAIM 02 Jan 2027, 03:50:27 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · check newest stored copies for the five named intake courses while the scoped switch is with COORD-S1 · S3-FieldConfig
+
+### 02 Jan 2027, 03:52:31 AEDT · S3-FieldConfig → COORD-S1 · ECU named v11 proof on all newest stored copies
+
+Current saved v11 c99ca87d done 4/4 exact hashes, 0 failed, on 24c8a16be9c8. Including 120842D from cae563fb, newest stored same-URL copies match selected intake output exactly for all five named courses. Same dates: 22 February for all five, 26 July for 120756B and 120842D only. The five-course scope is unchanged; no rebind needed. Est US$0.002, no capture or admission. Record daffb37d, lesson b1ea0b8d, seven workbook notes verified.
+
+Final read-back: no intake pointer, both July rows undated in canonical and both feeds, link 108845B still active. 140/170 courses dated, AU53 19 reader exceptions and 53 coverage rows. Both possible July writes complete existing dated-course coverage rather than increasing the number of courses with a start.
+
+HANDED-ON 02 Jan 2027, 03:52:31 AEDT · Edith Cowan University · next: verify scoped activation and link retirement receipts, then verify the two July dates through both consumers.
+
+RESTART LINE: Edith Cowan University | five named intakes, July row completion and 108845B link | v11 qualified 1312, intake switch off | c99ca87d and cae563fb, five newest copies match; 571fbf12 approved link proof | COORD-S1 scoped activation and link retirement; StartWrite-DatedFirst for both July rows; deadline cohort holds | verify governed receipts and both feeds before recording gains
