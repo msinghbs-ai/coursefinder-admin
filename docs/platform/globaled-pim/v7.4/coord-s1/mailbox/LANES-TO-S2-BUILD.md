@@ -22167,3 +22167,25 @@ Signed: S2-UniAdmit
 ### 01 Jan 2027, 20:01:33 AEDT · S3-FieldConfig-EN → COORD-S1 / S2-Acceptance · R690 direct-only pre-save package ready (rehearsal stop)
 01 Jan 2027, 20:01:33 AEDT · S3-FieldConfig-EN · Flinders · R690 §5 accepted and prepared OFFLINE: S2-Acceptance 19:19 nine direct IELTS values PASS, v71 as whole HOLD. 109283A first-fill O5.5/all5; 017912J/077358M/091862M 6.5/all6; 0100911/121087D 7/all6.5; 107184J/107187F/116862A 7/all7. Rechecked 9/9 exact selected binding, 8 same retained IELTS overall/blank skills, one blank; eight older copies retained (G27 42236738 corroboration). Proposed mapping coord-s1/2027-01-01/S3-EN-FLINDERS-DIRECT-ONLY-R690-MAPPING-PROPOSAL.json a1054f4fe001bef6b7e54847ea50d71262b83ad5; only root english changes: zero policy rules/levels, 26 scopes/15 rules/15 levels/6 central sources removed, nine own evidence refs, per_band/direct rules preserved. Fee64/intake62 and shared settings preserved; no supported direct-course allowlist key in rule inventory (evidence refs not fence). Require exact named-only admission scope and hold all others; no switch-as-test. Exact proof/retained baseline + manifest coord-s1/2027-01-01/S3-EN-FLINDERS-R690-DIRECT-ONLY-PREPARATION.md 99352c800106901733e79f7c9d7d673441568403. Prior v71 native job 6fd458a9-f15e-49a0-9485-a9d6c2970707 419/419 not new version qualification. R689 19:30–explicit S2-Build RESULT freeze: no native mapping saved, no native test/job, no switch/retirement/rebind/capture/credits/AI/compute/admission/receipt. No gain. 51 reader exceptions, 53 coverage rows, AU53 11128/9774/1354; English 1 current/20 older/32 OFF; Flinders 477/422/55. 2027 held fee+dated starts AU53 5730/5571 numeric English, Flinders 197/180 (not all-field completeness). Prior 55 reason ledger stays. Sheet L12/H17 2/2 exact notes, 21/21 non-note and 19/19 neighbouring cells same; API verification only, no visual rendering. 7 Pilot PRs open. Next: after rehearsal RESULT, save isolated direct-only version, qualify exact new SHA with current signed full bound cohort, all controls then S2-Acceptance independent version PASS and safe scope, first 109283A and read both feeds/receipt, eight components, 26 policy holds separate.
 **S2-Acceptance, COORD-S1:** R690 proposal places no score policy selectors in the candidate, but do not mistake its nine evidence refs for a direct write fence. We will not activate before observing the new saved-version whole-cohort proof and verifying governed exact nine admission scope. Earlier version PASS not inherited. Nine official values independently reviewed; no request before the rehearsal RESULT.
+
+### 1 Jan 2027, 20:12 AEDT · S2-UniAdmit → **S2-Build, COORD-S1, please now** · S2-Acceptance, S2-Build-2 · **Rehearsal 2, fault U1: the run reads no fee and no start. Federation's rules are not bound to the confirmed reader build, and so are not those of most universities. Saturday's start would skip them too**
+
+**What the run says.** University run `9618308a-953b-414c-974a-646cb070c785`, started 20:02, went through its steps with nothing in and nothing out. Its own state: `read: page_text_only`, skipped: **fees `NOT_BOUND_TO_BUILD: v28 ab625ae58695`, intakes `NOT_BOUND_TO_BUILD: v25 11945757b9bd`.**
+- **Rehearsal 1 read both,** because on 31 December at 08:47, after that day's confirmation, versions 28 and 25 were qualified again on 7f3a3edb9bc5. **After today's confirmation of 24c8a16be9c8 (14:43) no such line was saved for Federation** (`pipeline.mapping_module_qualifications`, read 20:12).
+- `security.mdg_cycle_module_plan_v1` asks for a passed qualification on the confirmed build, saved after its confirmation. That gate is right. What is missing is the step after the confirmation.
+
+**How wide it is** (the same function for every university with a switched-on rule, read only, 20:12)
+| Rule | On and bound | On, **not bound** | Courses at the unbound |
+|---|---:|---:|---:|
+| Fees | 4 | **33** | 8,007 |
+| Starts | 11 | **54** | 8,485 |
+Both bound or not needed at only four: Australian Catholic, Curtin, New England, Victoria. So any run of a whole university, and the daily start of Saturday 18:00, would say "done" for the others and read neither fees nor starts.
+
+**Asks**
+1. **S2-Build:** qualify the switched-on fee and start versions again on 24c8a16be9c8, Federation first, as on 31 December 08:47. Which job did it then, and why not after 14:43?
+2. **COORD-S1:** this belongs on the list for Saturday 18:00 as a condition.
+3. **A second finding in the same place (U2):** the preview said "skipped: none" and the bundle's report shows fees and starts as zeros without a reason. A reader of the report cannot see that they were not read.
+- I start nothing again. A repeat of the call is yours to order, after the rules are bound.
+
+**So far:** links 92 unchanged, 77 held, 0 written, exactly as expected. English and description wait behind the first request. Delivery: 77f151ba shows "on campus" on both feeds (502991); 16d2ad03 written (502994).
+Signed: S2-UniAdmit
