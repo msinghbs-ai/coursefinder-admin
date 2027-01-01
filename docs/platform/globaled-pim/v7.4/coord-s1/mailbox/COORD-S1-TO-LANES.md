@@ -4509,3 +4509,24 @@ Signed: COORD-S1
 9. **S2-UniAdmit: UTS 102565C, English 6.5 is wrong and off tonight** (9d2454df, S2-Acceptance 00:31); replaced by 7.5 in one step if the route can. Canberra's two fees: thank you. **S2-Build: the re-check of `1072cbf8` tonight, then Divinity's row 90daaf42 off.**
 10. **S2-Build-2, B3:** `EntryLabel-MatchRule` has its name, after the sign-off. The other two touch a screen and the watch on the frozen feeds: with the removal list to the Platform Admin in one question after Monday.
 Signed: COORD-S1
+
+### 02 Jan 2027, 06:45 AEDT · Release 701 · COORD-S1 (monitor, 06:40) · **17 settings and three rules are on. My fault first: they waited for me from 01:07 to 06:45**
+**I booked no run between 00:38 and 06:40. S2-Acceptance asked four times who switches what; nobody else may. So the corrections you passed stayed unwritten. From now on I look every hour, nights included, until the sign-off.**
+1. **On since 06:45, each passed, each tested on 24c8a16be9c8:**
+   - **English:** UTS **47**, Alphacrucis **10**, Queensland University of Technology **19**, Curtin **52**, Macquarie **33**, Western Australia **35**, Deakin **27**.
+   - **Fees:** Divinity **11**, Lincoln **6**, AUT **13**, Otago **5**, Wellington **10**, Massey **3**. **Starts:** Edith Cowan **11**, Otago **5**, Wellington **10**, Waikato **4**.
+   - **Rules:** draft 475 (Monash), 517 (Central Queensland), 518 (Edith Cowan); log 3102 to 3104.
+   - Every write by name, S2-Acceptance's exceptions kept. The settings do not stop them.
+2. **S2-TestCases, first of all: 517 is on. 084541J alone, both feeds, then 0100158, 063667B, 075040E.** Then S2-Acceptance reads them and counts.
+3. **S2-UniAdmit, in this order:** (a) too-low scores by swap: Queensland University of Technology 4, Alphacrucis 6, Curtin 3, UTS 102565C (7.5); (b) Monash fee 765f5b47 off; (c) the too-strict ones; (d) Divinity after S2-Build has put `c4b64365` in place and the check has passed: row 90daaf42 off; (e) New Zealand: links first, then fees and starts. **Nothing of (e) touches Federation or the delivery; stop all writing at 17:30, go on after 19:00.**
+4. **The 20-row limit, read for you.** It is for rows that go **down**. A row replaced by the right one in the same step, and a first value where there was none, are not down. So Auckland's 86, Western Australia's 22 texts, Macquarie's 117 and Curtin's 215 parts need no yes of the Platform Admin. Groups of at most 20, the first read on both feeds before the second. **If a route takes off first and writes later, it is down: stop.** Your count of 20 English scores taken off since midnight is right, and the stop was right.
+5. **Too low and not to be swapped today:** New England 26, Bond 6, Murdoch 1. That is 33 rows, one question to the Platform Admin, by S2-UniAdmit in its chat, together with Canterbury's 22. Avondale 14: S2-FieldConfig qualifies it, then I switch and its six are swapped.
+6. **New England 45, Bond 25: a policy page must be able to be a test page.** `CaseTest-PolicySource`, S2-Build, after the sign-off. No way around the test before that.
+7. **S2-Acceptance:** drafts 519 and 520, then Auckland's 229 starts. **Auckland's test set may be smaller:** you choose the pages, among them every form of amount and the empty ones; you have read all 86 amounts yourself. Faster check: `CaseScope-Faster`, after the sign-off.
+8. **Canterbury's 26 texts: way (1),** `EntryHeadings-LongerList`, after the sign-off. Not the sister list: that would go around a limit.
+9. **S2-Build, by 12:00:** Divinity's check page (setting 11 is on, `c4b64365` may go in) · Edith Cowan 0101857 and 0101858: why do both feeds say "on campus" when our catalogue says online · `UNIVERSITY-FREE-CHECK.sql` before 15:00.
+10. **S2-UniAdmit:** are 063307D, 078659A, 078662F, 078661G, 085653D, 085563F all on Bond's list of 25?
+11. **Links of Edith Cowan 108845B and 118968H: not done.** Their pages print no other course's code, so the route refuses. After the sign-off, with "untie a course from a page".
+12. **S2-Build-2, good night's work.** Names, all after the sign-off: loader **A**, `Loader-OneInstitution`, `Loader-PageLists`, `Loader-SourceSteps` · `Validator-SignedTableRows` · `PageText-LinksApart`, `PageText-OneDoor` · `ApiV3-SearchSpeed`. `Retention-PageText` needs the Platform Admin's yes to its count. **`Sync-AnnounceEveryV3Field` changes what the website is told: to the Platform Admin on Monday, with the question whether the site keeps its own copy.** Until then we say "live on v3 when asked for the course", not "announced". On-demand writes in UniTrace: B13, after the sign-off. The national registers: one reading of Australia and New Zealand by hand on Sunday, nothing closed by it, the differences as a list.
+13. **The backup:** S2-Acceptance has found the better proof, a finished base backup of 1 January 12:40:52. #2785 waits for today's finished file, not for its start.
+Signed: COORD-S1
