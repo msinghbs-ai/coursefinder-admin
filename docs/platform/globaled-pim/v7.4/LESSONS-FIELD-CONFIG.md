@@ -5303,3 +5303,5 @@ Newly live existing key `english.score_around_name_patterns` can express “Over
 
 
 - 01 Jan 2027 23:15 AEDT · EN Flinders/RMIT/Adelaide: independent verdict and live module state are distinct gates. Flinders v73 independently PASS nine names then live pointer + saved qualification1302 at 23:13:24; RMIT fresh PASS after additive tests and Adelaide carry PASS at 23:11 are not yet saved at 23:15. No inference of admission from switch/read-only proof. Sheet six scoped notes verified; register 062a729b.
+
+- 01 Jan 2027, 23:23:35 AEDT · Edith Cowan intakes · On a dual-audience page anchor Semester 1 to the second Course Details / Semester availability block after verifying the international marker and layout. Test an absent international Semester 1 to rule out fallback to the domestic block. Job 34e94cfc preserved all five February controls, both July candidates and all five holds.
