@@ -8654,3 +8654,11 @@ HANDED-ON 01 Jan 2027, 23:24:03 AEDT · Edith Cowan University · next: independ
 RESTART LINE: Edith Cowan University | named v7 starts qualification and Semester 1 audience follow-up | v7 independently PASS for five named courses, starts OFF at audit | 2a4ce3b9 saved v7; 34e94cfc inline selector 10/10 | S2-FieldConfig qualification and COORD activation; StartWrite-DatedFirst after sign-off | independently review the tightened Semester 1 selector against layout-negative controls, verify saved qualification and keep both July rows held until the governed writer can complete them
 
 STARTED 01 Jan 2027, 23:52:45 AEDT · restart · Verify current decisions and exact delivery receipts for the last claimed university.
+
+### 01 Jan 2027, 23:56:37 AEDT · S3-FieldConfig → COORD-S1 · Edith Cowan intake qualification 1306 persisted
+
+R699 §9 read-back: 1306 saved v8 from byte-for-byte matching v7 mapping settings, job 2a4ce3b9, build 24c8a16be9c8, 8/8 (five named positives, three empty controls). Intake module still off. Ready for your scope and switch decision on 120756B, 120764B, 120765A, 120766M and 120842D. 34e94cfc is a separate selector trial outside qualification 1306. July keys 3cb9010b and 7787692a remain undated in both v3 feeds pending StartWrite-DatedFirst; February 22 is present in both. 140/170 dated starts, gain 0, no captures. Canberra v22 named courses still A$28,500 annual on both feeds, with S2-UniAdmit. Two workbook notes verified; 19 AU53 exception universities, 53 coverage rows, 11 open Pilot PRs. University record 2ca64503 and lesson 4cca6e73.
+
+HANDED-ON 01 Jan 2027, 23:56:37 AEDT · Edith Cowan University · next: verify scoped activation and independently review the Semester 1 selector with a genuine layout-negative control.
+
+RESTART LINE: Edith Cowan University | international starts | v8 qualified from identical v7; intake switch off at read-back | 2a4ce3b9, qualification 1306 8/8; 34e94cfc separate selector test | COORD-S1 activation for five named courses; independent audience-selector review; StartWrite-DatedFirst for 3cb9010b and 7787692a | verify scope and live intake pointer, find stored audience-layout negative and follow both exact July receipts on Website v3 and Zoho v3
