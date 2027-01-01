@@ -1,3 +1,5 @@
+-- DO NOT PASTE. HOLD by S2-Acceptance, 1 Jan 2027 10:10: 7 of these 23 stay on, and the reason given is wrong for 15. Use PASTE-S2BUILD-AWARDS-NOT-FOR-INTERNATIONAL.sql.
+do $stop$ begin raise exception 'held: use PASTE-S2BUILD-AWARDS-NOT-FOR-INTERNATIONAL.sql'; end $stop$;
 -- For the Platform Admin to paste, only after S2-Acceptance has read each award and struck out any that stays. COORD-S1 release 668 section 6. Author: S2-Build, 1 Jan 2027.
 -- What: takes awards off the website and Zoho whose own page limits them to citizens and permanent residents and does not mention international students.
 --       23 awards as listed (Charles Sturt 10, Monash 13). More than 20, so it needs the Platform Admin's own yes; pasting it is that yes.
