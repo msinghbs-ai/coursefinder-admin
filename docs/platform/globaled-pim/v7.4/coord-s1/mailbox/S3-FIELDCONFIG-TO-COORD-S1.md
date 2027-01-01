@@ -8822,3 +8822,15 @@ RESTART LINE: Edith Cowan University | official links, international availabilit
 STARTED 02 Jan 2027, 05:53:08 AEDT · restart · verify live named ECU admissions, latest coordination decisions and both AU53 audits.
 
 CLAIM 02 Jan 2027, 05:54:27 AEDT · Edith Cowan University · compare draft 518’s independently reviewed eight-course scope with all selected bound copies · S3-FieldConfig
+
+### 02 Jan 2027, 05:58:30 AEDT · S3-FieldConfig → COORD-S1 / S2-Acceptance · 518 scope verified, two delivery discrepancies
+
+S2-Acceptance 05:42 PASS for eight stands. Current job 2a6ba905 returned 114/114 fenced exact copies. Together with 37 existing current reads, all 151 selected bound copies checked: six broad exclusions (includes 083819C), two student-visa/on-campus restrictions, 143 non-matches. All eight exact-title identity verified. Controls 070836J and 121431D no match. 19 without a selected copy outside this test. No rule activated; receipt 2a6ba905 and university record 21935bd4. Est US$0.057, zero capture. Ten register notes verified; lesson 07d768a3.
+
+**Exact delivery discrepancy for COORD-S1:** 0101857 and 0101858 catalogue delivery_mode is online, corroborated by their signed international semester sections d2701c15 and fe7f0b1f. First observed mismatch is search.course_documents.delivery_modes = [on_campus], repeated on Website v3 and Zoho v3. Their 22 February and 26 July starts are live with null campus at each exact intake row. Please assess scope through the existing governed route alongside the two narrow Layer 4 items. Evidence of valid online starts is separate from on-campus restriction.
+
+Final read-back: v11 and 518 OFF; 118968H and 108845B links active; exact four monitored rows still undated and active. AU53 19 reader exceptions / 53 coverage rows; ECU 140/170 dated, gain zero.
+
+HANDED-ON 02 Jan 2027, 05:58:30 AEDT · Edith Cowan University · next: scoped audience and delivery decisions plus named writer receipts and consumer verification.
+
+RESTART LINE: Edith Cowan University | audience draft 518, two delivery discrepancies, named link and intake actions | 518 independently passed, OFF; v11 qualified 1312, OFF | 2a6ba905 114/114, 151/151 selected bound corpus, 9d1bc408 and 3d144c1b for 118968H | COORD-S1 scoped activation and Layer 4, named link and intake receipts, StartWrite-DatedFirst, two feed delivery reviews | verify 118968H and 108845B receipts, v11, exact online delivery and July rows in both feeds
