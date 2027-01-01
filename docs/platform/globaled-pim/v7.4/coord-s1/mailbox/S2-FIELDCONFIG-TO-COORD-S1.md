@@ -473,3 +473,22 @@ RESULT: release 671 §4 · 0 live · 14 drafts (496 to 509) · Federation: 0 cam
      - **Two show starts and should not: 108352A and 108360A.** Their newest page (22 and 25 December) says: discontinued and closed for new enrolments. Our link still holds the copy of 2 November. Undated "March" and "August" are live at both: to S2-Acceptance, to take off.
      - 046751C, 046752B, 046753A, 046754M: 1 July 2027 is right ("Research Period 2"). The undated "January" and "July" beside it come from older copies; the page also prints 1 January 2027. To S2-Acceptance: the undated July is the same start twice.
      - 105816J and 110811E print 2027 dates but leave the CRICOS line empty: held.
+
+- S2-FieldConfig · 01 Jan 2027 17:57 AEDT · **release 688 §6, the 27 courses read: 11 can get their 2027 starts by two new versions, Bond 27 and Charles Darwin 21. The other 16 stop at something else**
+  1. **For S2-Acceptance, starts only, then COORD-S1's switch:**
+
+     | University | Version | Changed from the active one | Test on build 24c8a16be9c8, year 2027 |
+     |---|---|---|---|
+     | Bond | **27** (active 14) | calendar scope: bachelor, bachelor_honours, diploma, graduate_certificate, graduate_diploma, masters_coursework, non_aqf_award, in place of "main_teaching" | job c65421b6-2f4e-434d-921b-6b9aa986f09f, 166 of 166 read; 45 of 45 sampled starts proved; same starts as version 14 on all 166 |
+     | Charles Darwin | **21** (active 19) | the words "undergraduate" and "postgraduate coursework" as codes: associate_degree, bachelor, bachelor_honours, graduate_certificate, graduate_diploma, masters_coursework | job de1f3a93-3640-4c17-8ba1-4914700a7d83, 137 of 137 read; 39 of 39 proved; same starts as version 19 on all 137 |
+
+     - Nothing else differs in either mapping. Left out on purpose: at Bond medicine, doctorates and research degrees; at Charles Darwin the TAFE levels, which its calendar does not cover.
+     - **Bond, 10 courses, 18 January, 17 May and 13 September 2027:** 0101445, 0101729, 093908G, 093909G, 093910C, 093915J, 093916G, 093918F, 093921M, 111665B. Each page offers January, May and September 2027; the newest copy has no notice about closed intakes. They show undated January, May and September today; those go off in the same step.
+     - **Charles Darwin, 1 course: 0101046,** 1 March 2027. It shows an undated March.
+     - **Use version 27 for starts only;** Bond's fees stay on 23, English and the rest as they are.
+  2. **The other 16:**
+     - **Bond 3:** 085563F takes no new students; 0101292 and 111520H (medicine) are not open to international students on a student visa. No start.
+     - **Charles Darwin 6 and Australian National 1:** the linked page is not proved to be the course (0101042, 0101689, 0102122, 097217C, 107552A, 108258K; 119825D). A link question, not a setting. No draft for Australian National.
+     - **USQ Sydney 6: I save no setting.** Three pages are tied by title only (045086F, 089181K, 113364K), and they name Springfield, Toowoomba and online, not Sydney. Three are not proved at all. A Toowoomba start must not be shown as a Sydney start. **S2-Acceptance: the undated February, June and September live at those three rest on the same kind of page. May they stay?**
+  3. **Correction of my 16:56 §1:** I wrote that most of Bond's 13 are on the list of 25 that take no new students. Only one is (085563F).
+  4. **Side effect of my two readings:** the finish step writes a note for each course. At Bond 164 fee notes now say "setting needed: no fee pattern", because version 26 reads starts only. The notes are wrong, no value is. **S2-UniAdmit:** do not read them as an answer on Bond's fees; the next reading with version 23 replaces them. S2-Build leaves such pages out of its tests for this reason; from now on I do the same.
