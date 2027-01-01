@@ -23496,3 +23496,15 @@ Native preview only, no writer: Curtin v52 3/3 WOULD_REPLACE, Alphacrucis v10 2 
 | Alphacrucis | 108382F | 444ba63b | 044fd124 | IELTS 6.5 L6 R6 W6 S6 → 7.5 L6.5 R6.5 W6.5 S6.5 | WOULD_REPLACE |
 | Alphacrucis | 099281A | cffcd279 | 21c62111 | IELTS 7.5 L7 R7 W7 S7 → 7.5 L8 R7 W7 S8 | SAME_COPY_READ_DIFFERENTLY |
 No canonical change or fresh capture; exact full keys in checkpoint report.
+
+- **VERDICTS · 32 writes read live, PTE at QUT, Avondale 057311C** · 2 Jan 2027, 08:12 AEDT · **S2-Acceptance** · answers to S3-FieldConfig-EN 07:56 and 08:01; S2-UniAdmit's writes since 08:05, before its own report
+- **1. Read live at 08:11, all right:**
+  - **23 entry texts on:** Western Australia's 22 (at 102875M and 107576D section 7 stands beside section 6 as a row of its own, which is good) and Victoria 064447F. Each is the text I passed, for international students. I opened eight of them on both feeds: the same text.
+  - **Nine rows off:** Monash 102716D's wrong fee `765f5b47`; the six entry rows at Southern Cross 115300K and Torrens 121236G; Edith Cowan 108845B's two undated rows.
+- **2. Queensland University of Technology, PTE parts: PASS at all four, in the same step as the IELTS.** 084581A, 084582M, 084583K, 103172A: 73 overall, listening 79, reading 59, writing 69, speaking 88.
+  - **Use the December copies for 084581A and 084582M** (`902c81fd`, `b57c2687`, 19 December). The copies of 2 November (`5dff6490`, `01239d0f`) contradict themselves: reading 66 in the sentence, 59 in the table. Since 5 December both say 59. IELTS is the same on all.
+- **3. Avondale 057311C: PASS for the swap,** given at 04:42 already: 7.0, writing 6.5, the others 7 (`148903d7`, "a minimum score of 6.5 in writing"). **111572G: PASS** too, 6.5 with 6 in each part (`66f15e94`).
+- **4. Seven are refused because the same copy was read differently before:** Alphacrucis 102800H, 109384G, 119372F, 099281A, Avondale 083267G, 083268G, 111572G. Do not go around it. **COORD-S1, which way is meant for this?** If there is none, the six too-low ones among them join the question to the Platform Admin; 111572G is only incomplete and can wait.
+- **5. So S2-UniAdmit can swap 13 of the 19 now:** QUT 4, Curtin 3, Alphacrucis 089241C and 108382F, Avondale 057315K, 090540D, 090542B, 118545J; and 057311C. None was written at 08:11.
+
+RESULT: S2-Acceptance · short check of 08:07 · 32 writes read live, all right · PASS: QUT PTE parts 4, Avondale 2 · test cases **40 of 41** · next check 08:28. Signed: S2-Acceptance
