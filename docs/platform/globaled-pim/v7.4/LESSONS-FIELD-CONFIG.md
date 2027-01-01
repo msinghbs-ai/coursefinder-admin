@@ -5493,3 +5493,6 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 
 
 - 02 Jan 2027, 06:15:44 AEDT · QUT AE · 0ddc1b3a current 28/28 SHA, 4/4 retained full text. 020306E singular heading/inverse wording, 043548G/020315D repeated own international complete disciplines, 096698M/096699K partner/OR pathway; never broaden repeated headings or transfer requirements. Four global qualification groups in visibly mixed trailing selectors, India local scores removed and Nepal English-only; qualification country is not dropdown label. 24 signatures resolved, not 24 fills.
+
+
+- 02 Jan 2027, 06:24:18 AEDT · Griffith academic entry · raw 29973fbf / 9734b238, 31/31 exact current hashes, 5/5 retained. 011433F ROW_VERIFIED mixes earlier and 2027 cohort while new MBA online-only; isolate edition and offer before proof. 104734H * / [*] link needs complete footnote; six blank academic headings flow into English, and prior unselected country menu does not establish qualification. 91 unsigned resolved to dispositions, not fills. IN/NP/global separate.
