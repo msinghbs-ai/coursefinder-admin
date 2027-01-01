@@ -8450,3 +8450,5 @@ RESTART LINE: University of Canberra | official links, description, 2027 fees an
 STARTED 01 Jan 2027, 15:23:57 AEDT · restart · Check current Canberra decision receipts and reader status
 
 CLAIM 01 Jan 2027, 15:25:13 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Read the exact v19 intake cases on confirmed build and verify approved-description receipt · S3-FieldConfig
+
+01 Jan 2027, 15:26:40 AEDT · **Canberra v19 current on confirmed build 24c8a16be9c8.** Exact saved v19 job 8e3ff510 matched all eight independently accepted intake cases. Native requalification saved to active v19; READER-STATUS now current for intakes, fee v13 still older-build. All 19 intake proofs still return FIELD_ALREADY_FILLED; no data admission. Both sibling pins and the approved 054178E description removal still await a governed correction receipt.
