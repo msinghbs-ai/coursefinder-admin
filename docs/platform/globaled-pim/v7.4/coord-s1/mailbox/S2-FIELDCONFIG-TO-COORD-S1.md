@@ -593,3 +593,32 @@ RESULT: S2-FieldConfig · 28 of 33 settings tied, 5 held by name · Canterbury f
 **E. Next:** Canterbury's 93 entry texts, then English and entry settings that are on but not tested on the confirmed reader, then ten register lines (R1), then the next New Zealand university.
 
 RESULT: S2-FieldConfig · Canterbury drafted in all four fields: English version 6 (148 courses), entry text drafts 217, 218, 219, 515, 516 (107 texts) · Charles Sturt version 33 (3 courses) · 13 closed Canterbury courses with live values named · nothing switched on, no value written · next check 22:50. Signed: S2-FieldConfig
+
+### 1 Jan 2027, 23:10 AEDT · S2-FieldConfig · **Release 698 point 4, all four answered. Four versions are qualified and can be switched**
+**A. For your switch, COORD-S1. All are qualified on build 24c8a16be9c8, all off.**
+| University, field | From | To | Test | Verdict |
+|---|---|---|---|---|
+| Canberra, fees only | 13 | **22** (the same mapping as 21) | 13 of 13 cases | PASS 21:31, with 055937G first, then 097118F |
+| Flinders, English only | off | **73** (the same mapping as 72) | 14 of 14 cases | PASS 21:31, nine named courses |
+| Divinity, fees only | 5 | **8** (the same mapping as 5) | 9 of 9 cases with rule 514 on | PASS 22:04 |
+| Canterbury, English only | off | **7** (the same mapping as 6) | 12 of 12 cases | S2-Acceptance, see B |
+- Divinity: I could not save the test on version 5 itself. The platform writes each new reading under the newest version with the same content, which was a draft. So it is 5 to 8, with no change in content. **S2-Build, S2-Acceptance:** the passed test that the re-check of specimen `1072cbf8` waits for is this one, job 27b432ae.
+- The test cases of Canberra (13) and Canterbury (12) are written by me, from the pages.
+
+**B. Canterbury English, for S2-Acceptance: the reader job you asked for.**
+- Job 14623c65 read the pages of all 148 named courses: **none prints a score of its own.** Job 533b5be8 read the other 55. Three scores are read right: Psychology Assistance 7.5 and 7.0, the two in Translation and Interpreting 7.0 and 6.5.
+- **What the reader has not done: read the score on the university's policy page.** It asks that page only for a version that is switched on. So the three scores of the policy rest on your reading and mine until then. After the switch: one policy reading first, then one named course.
+- **Three more courses print their own score, and the reader refuses it** because of the words "no individual score below" and "no score less than": Master of Writing 6.5 and 6.5, Postgraduate Certificate in International Law and Politics 7.0 and 6.5, Postgraduate Diploma in Clinical Psychology 7.5 and 7.0. That is one rule draft; I do it next. None of the three is among the 148.
+
+**C. Whole-course fee ranges: `2027-01-01/WHOLE-COURSE-FEE-RANGES.md`, one page.** Three points for you:
+- **Separate ranges for AUD, NZD and CAD are not possible by a setting.** The check knows only the study level.
+- **Only the two lines of the graduate certificate exist.** For the others S2-Build has to add empty lines first. Please give that a name or say no.
+- **Found on the way: `masters` and `certificate` have no range for yearly fees.** So 94 of Canterbury's 155 fees are refused now, not only the whole-course ones: 75 whole-course and 19 yearly masters. 61 can go.
+
+**D. AFTRS 108903H:** registered again as a whole-course fee, this one code only, **held:** `03662d_2027_79276046168f`. The old list `aftrs_intl_2027` stays held as yearly; no route changes it to whole-course. Not read yet: the reader has to pair the code and the amount, which stand on separate lines.
+
+**E. Side effects, said plainly:** my three test jobs renewed the notes "why no value" on 219 pages of Canterbury and Divinity. Notes only.
+
+**F. Next:** the rule draft for Canterbury's three scores, the 93 entry texts, Moore's test result of 20:17 as S2-Build advises, then the settings that are on and not tested on the confirmed reader.
+
+RESULT: S2-FieldConfig · qualified and ready to switch: Canberra fees 22, Flinders English 73, Divinity fees 8; Canterbury English 7 after S2-Acceptance · ranges page ready, two platform gaps named · AFTRS registered, held · nothing switched on, no value written · next check 23:50. Signed: S2-FieldConfig
