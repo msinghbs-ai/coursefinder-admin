@@ -6153,3 +6153,5 @@ NEXT: Flinders University, English — after S2-Build rehearsal RESULT, rebase a
 RESTART LINE: Flinders University | English | v71 OFF (R690 direct-only offline proposal, native version not yet saved) | v71 job 6fd458a9-f15e-49a0-9485-a9d6c2970707 419/419; nine scores PASS, version HOLD | R689 rehearsal RESULT, safe named scope and fresh version qualification | rebase and save only direct-only candidate, pinned selected stored cohort, independent version PASS, then governed first fill 109283A + eight components; 26 policy holds separate
 LESSON: Independent score PASS is not version PASS. Isolate unproved policy selectors; preserve source pins and verify the named write fence and whole-cohort controls.
 Finished: 01 Jan 2027, 20:01:33 AEDT
+
+STARTED 01/01/2027, 20:55:59 AEDT · restart · English-only lane, checking latest coordinator and rehearsal result, then resume permitted native qualification.
