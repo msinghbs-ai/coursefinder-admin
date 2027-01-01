@@ -6364,3 +6364,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 (3) Check your next step against the mandates; follow the files where anything is missing or different.
 (4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for English only, in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven English reader switched on or its gap is recorded with a reason.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+
+STARTED 02 Jan 2027, 01:49:55 AEDT · restart · reconcile confirmed reader status then English-only next university from recorded checkpoint; stored evidence, exact source scope, independent acceptance.
