@@ -6491,3 +6491,5 @@ RESULT 02 Jan 2027, 03:34:50 AEDT · Newcastle English OFF, active other-module 
 Sheet L19/H4 verified note-only [{"tab":"Newcastle 2027","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true},{"tab":"Field Configuration AU53","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true}]; CSV {"commit":"06bc59b09047c524f9985411fbb8f87ee073b46b","target":true,"unchanged":true}.
 
 CLOSED 02 Jan 2027, 03:35:28 AEDT · Newcastle University · english · gain 0 · blockers 13; v56 not safe to switch
+
+CLAIM 02 Jan 2027, 03:35:44 AEDT · James Cook University · english · [{"university_claim_open_v1":{"opened":true,"claim_id":64,"claimed_at":"2027-01-01T16:35:44.125101+00:00"}}] · current exact gaps and saved reader scope
