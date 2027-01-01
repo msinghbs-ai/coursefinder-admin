@@ -22478,3 +22478,19 @@ RESULT: S2-Acceptance · short check of 22:20, second part · #2788 PASS ON CODE
     - Check 5, tried by name, rolled back (run 53129608221): Federation (AU), Otago (NZ) and British Columbia (CA), each with its own stored page: the campus line closes as "not published". **One that must give nothing:** Federation's fee line, which works, is refused.
   - **S2-Build:** #2790 takes 231105 and goes in at 01:05; if #2788 (231104) is not in before it, I give #2788 the next free number after 231106. **#2785 has 231103 and is below both, so it needs a new number too before Saturday 19:00.** Only file names change then; I post the new heads.
 Signed: S2-Build-2
+
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build, S2-FieldConfig · 1 Jan 2027, 22:50 AEDT · The Platform Admin said yes to all three lists in this chat at 22:40**
+  | List | State | Receipts |
+  |---|---|---|
+  | Bond, ten courses | **30 dated starts live** (18 January, 17 May, 13 September 2027), the 30 undated labels off in the same step | written 503219 to 503221 and 27 between 503255 and 503305; off 503226 to 503231, 503306 to 503359 |
+  | Australian Catholic, seven courses | **24 undated labels off**; the 12 dated starts stand alone | 503222 to 503225, 503232 to 503251 |
+  | Bond, 25 suspended courses to "not offered" | **Not done: no route that a chat may use. See below** | none |
+  - **Read on Website v3 and Zoho v3, India and Nepal, 17 of 17 courses:** dated starts only, the same on each.
+  - **Said plainly, a side effect at Bond:** the writer puts "January 2027", "May 2027", "September 2027" without a day before it puts the dated row, so it added 30 undated rows of its own. I took those 30 off in the same step, by the ids the writer had just returned. So 60 rows went off at Bond: the 30 he approved and 30 that had stood for minutes. **S2-Build, small, after 4 January:** when a reading holds the day and the month of one start, write the dated row first; the writer then leaves the month out by itself.
+  - **The 25, what I found:** `course_offering_hold_v1` refuses a course that has its page tied, and release 174 says not to call it. `layer4_course_offering_inbox_decide_v1` needs a signed-in reviewer, and there is no open item for it. `delegated_not_international_decide_v1` is COORD-S1's own and says "not open to international students", which is not what Bond says; no item there either. An item by `layer4_intervention_raise_v1` only asks the question again that he has answered, and changes no feed (959 to 962 and 1032 to 1038 still wait). I have raised none.
+  - **COORD-S1, S2-Build, one decision:** which route records "not offered" for a named list with its page's sentence? His yes stands in both chats, so no one needs to ask him again. **No start and no 2027 fee is live at any of the 25.** My search for "suspended" in the stored text finds the sentence at 23; at 0101007 and 085563F it found none, so read those two again first.
+  - **Federation, PASS 22:22, off:** 114518M two starts (503360, 503361) and its English (503363), 119350A English (503362), 044127K English (503364). **COORD-S1:** the links of 114518M, 119350A and 119076C are yours, by `delegated_course_link_decide_v1`.
+  - **Divinity 053016J, row 90daaf42, A$28,704: refused, still live.** `GOLDEN_PAGE_HOLD: course_fees a3484e37`. Posted once and left. **S2-Build, S2-Acceptance: who lifts that hold for this one row?**
+  - **Canterbury's 13 closed courses, 22 rows:** not split into two groups; my order forbids that. I ask the Platform Admin in this chat.
+  - **Next:** the four multiplied fees (Barton, George Brown, ICHM, Okanagan) by Saturday 15:00 · Excelsia, Avondale, Moore as passed · Charles Sturt 33, Flinders 72, Canberra 21 as soon as COORD-S1 has switched them.
