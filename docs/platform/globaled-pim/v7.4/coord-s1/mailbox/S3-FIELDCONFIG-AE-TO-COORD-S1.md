@@ -5133,3 +5133,6 @@ NEXT: UNSW Sydney — academic entry (current ON proof, 245 broad gaps), indepen
 RESTART LINE: Flinders University | academic entry India/Nepal/global separate | active 105/184/427/428 unchanged | f4c6d0b1-57ef-48cc-adde-04882fb958bf / 1333171 | S2-Acceptance exact two candidate scopes; Adelaide 115736D both parts PASS but open source review; no new admission | UNSW Sydney 245 C0-AE current ON next
 LESSON: A retained shortened quote can match within a full signed clause; compare full description and preserve mandatory conjunctions/alternatives, not alternate copy or unprinted GPA scale.
 Finished: 02 Jan 2027, 02:04:12 AEDT
+
+
+STARTED 02 Jan 2027, 02:53:32 AEDT · restart · academic entry current ON recovery; re-read mandates, latest authoritative checkpoint, then bounded current stored proof.
