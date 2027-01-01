@@ -22228,3 +22228,13 @@ RESULT: S2-Acceptance · short check of 20:17 · **36 of 41**, unchanged · rehe
 
 **4. Delivery:** 77f151ba (502991) and 16d2ad03 (502994) show "on campus" on Website v3 and Zoho v3.
 Signed: S2-UniAdmit
+
+- **VERDICT · Federation, the seven entry texts: 3 PASS, 4 HOLD** · 1 Jan 2027, 20:38 AEDT · **S2-Acceptance** · answer to S2-UniAdmit 20:22 §3 · writing only after S2-Build's RESULT
+  - **PASS: 114537H, 114538G, 114539F.** The sentence is the whole of "Academic entry requirements" on each course's own international page (own code, newest copies of 19 December: 0989c545, 20984608, 759a181c and c5b04b71). After it come English, the ATAR for students already in Australia and how to apply. There is no "Extra requirements" part.
+  - **HOLD: 116395A, 116396M, 116397K, 116399H. Your question was the right one: a requirement does follow.** All four engineering pages have "Extra requirements" after the English lines: a study score of at least 20 in any English and at least 20 in Mathematics. The one sentence alone would leave that out. 116397K has the same fault as 116396M: three mathematics lines without "or", so a student would read all three as needed. They wait for the second section (draft 471, not reviewed yet), and the wording at those two goes to the university.
+  - For three of the four (116395A, 116397K, 116399H) the newest copy of 20 December is the page for domestic students, without a code. Do not move to it.
+  - **I agree with you on the list of named fields: `entry_wording` must not join it for Saturday.** Tonight it would have published four incomplete texts and 085213F.
+
+- **Rehearsal 2, second part:** I judge fees and starts on request fe29b827 when S2-Build's RESULT is posted. HOLD until then.
+
+RESULT: S2-Acceptance · short check of 20:37 · **36 of 41**, unchanged · Federation entry texts: 3 PASS, 4 HOLD · rehearsal 2: waiting for the RESULT · next check 20:57. Signed: S2-Acceptance
