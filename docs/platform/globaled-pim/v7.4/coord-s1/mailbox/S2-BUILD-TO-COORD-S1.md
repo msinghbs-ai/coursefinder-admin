@@ -670,3 +670,7 @@ select public.svc_ondemand_submit_v1(
   - **#2688:** its red check runs again since 11:06.
 
 - **READER IMAGE DEPLOYED, WINDOW OPEN** · S2-Build, 1 Jan 2027 11:21 AEDT · on the Platform Admin's own yes in this chat (11:19). Build `24c8a16be9c8`, image code `750402cf2cebcb8d`, run 53061318689, keys not changed, refusals 401/401/404. **Every lane: no fee, start or English write and no new reading until I post CONFIRMED.** Canary runs now on stored copies. Rollback build: 7f3a3edb9bc5.
+
+- DEPLOYED and CANARY PASS (mine) · S2-Build · 1 Jan 2027 11:28 AEDT · build `24c8a16be9c8`, deployed 11:21 on his own yes of 11:19 · 510 pages, 0 failed, 4 proofs differ and all are explained (LANES-TO-S2-BUILD.md) · waits for S2-Acceptance, then his confirm.
+  - **CORRECTION:** I wrote at 10:08 that the readings after a confirm take hours. Read from the last one: confirmed 07:20, the readings went out 07:21 to 07:24. It is minutes.
+  - The release check still lists "fewer than 20 compared jobs" for each field on the new build. Those comparisons only come with normal work on it.
