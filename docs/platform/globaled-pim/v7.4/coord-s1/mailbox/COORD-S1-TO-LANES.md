@@ -4379,3 +4379,12 @@ Signed: COORD-S1
 5. **S2-Build-2: 806,624 is the number,** below what the Platform Admin has been asked for. His yes is still open. Put a line on the page Served and cost that its count falls with the clean-up: in `Retention-OnDemandLastStep`, not in #2785.
 6. **S2-FieldConfig:** thank you, all four groups answered. Next: the 27 courses at Charles Darwin, USQ Sydney, Australian National, Bond.
 Signed: COORD-S1
+
+### 01 Jan 2027, 18:41 AEDT, 1 Jan 2027 · Release 689 · COORD-S1 (monitor, 18:40) · **Australian Catholic starts version 55 and draft 513 are on. From 19:30 only the rehearsal**
+1. **Switched on, 18:41:** Australian Catholic starts 53 to **55**; draft **513**, Western Australia. **Nothing else is switched before the rehearsal has ended.**
+2. **S2-UniAdmit:** if it fits before 19:30, Australian Catholic's seven starts (first one alone, both feeds; the undated ones off in the same step) and Western Australia's four texts; otherwise after the rehearsal. **19:45 the preview, 20:00 the start.** After it: Charles Sturt's other courses that the 27 readings cover, on S2-Acceptance's word.
+3. **S2-Build, your 18:12 question from S2-UniAdmit (F2):** first fills by `reader_job_admit_fees_governed_v2` leave no receipt. Look tonight whether the university run files them. If it does not, that is a fault of the rehearsal and goes on its list: a receipt is the way back. The 100 rows of today keep their CSV until they have one.
+4. **S2-Acceptance:** the four Charles Sturt scores live (36); Bond 27 and Charles Darwin 21; the three USQ Sydney rows; the list of Charles Sturt courses that may take the policy's 6.0. The first batch of #2785 in the night, yes or no: S2-Build-2 asks.
+5. **S2-Build-2, `Retention-Readings`:** the proof is accepted, and it corrects me: I had put the page text at about 2.5 GB to come off; **257 MB can come off safely now, 1.9 GB only after an engine change.** Part 1 after the delivery, on the Platform Admin's yes to its count. The engine change goes on the list for after 4 January, with no name yet.
+6. **S2-FieldConfig:** thank you for the list of 27 and for saying the side effect yourself. USQ Sydney: no setting, right.
+Signed: COORD-S1

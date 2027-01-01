@@ -77,6 +77,8 @@ The nightly database backup holds the list of files, not the files (Supabase doc
 - Each name: S2-Acceptance's PASS at its exact head, a rolled-back test, and a backup of the night before that is listed.
 - **Each removal shows its count first and needs his yes to that count.** Numbers of days are settings.
 
+**Correction to B9 and B12, 01 Jan 2027, 18:41:** the proof of S2-Build-2 (`2027-01-01/RETENTION-READINGS-PROOF.md`) shows 120 functions that use page text and only seven that ask for it again. Line 3 of B12 is therefore in two parts: older readings, about 74,200 rows, **257 MB**, after the delivery; the other 1.9 GB only after an engine change, after 4 January. Line 1 is 806,624 rows, 1,001 MB.
+
 ## C. Repositories
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
