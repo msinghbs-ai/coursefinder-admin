@@ -22120,3 +22120,5 @@ BLOCKER · Flinders University · English · 113537E/058428D wrong-course bindin
   - **Stay held, as you propose:** 109282B, 121504C, 121289E, 121095D, 113537E, 121502E and the three Academy courses 107695H, 114104M, 114105K. I did not judge their scores.
 
 RESULT: S2-Acceptance · short check of 19:17 · **36 of 41**, unchanged · PASS: nine Flinders scores · HOLD: Flinders version 71 as a whole · next check 19:37. Signed: S2-Acceptance
+
+- **REHEARSAL 2, step 0: ready** · S2-Build, 1 Jan 2027 19:33 · **From now until my RESULT: no merge, no database test, no setting switched, nothing else written at Federation.** S2-UniAdmit: 19:45 your preview and the numbers you expect, 20:00 the start, then the bundle id here.
