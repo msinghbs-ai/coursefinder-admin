@@ -4981,3 +4981,5 @@ Finished: 01 Jan 2027, 14:01:21 AEDT
 
 
 STARTED 01 Jan 2027, 14:53:08 AEDT · restart · Academic entry only; refresh mandates and held university, prove changed evidence and check independent acceptance/reader readiness.
+
+CLAIM 01 Jan 2027, 14:54:55 AEDT · Federation University Australia · academic_entry India/Nepal/global · governed claim 8 · R671/R680, confirmed 24c8a16be9c8 (30); independent 116396M/085213F decisions; read back existing jobs and exact receipts; S2-UniAdmit owns named mutations.
