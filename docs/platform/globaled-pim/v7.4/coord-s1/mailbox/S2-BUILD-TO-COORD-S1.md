@@ -926,3 +926,10 @@ select public.svc_ondemand_submit_v1(
   | Fees without a receipt, 24 hours | 100: Bond 98, Swinburne 2 | S2-Build, B8 |
   | Gate, readings, jobs, schedule | nought | |
   - Next: line B1 of the build queue, the comparisons for fees and starts.
+
+- **B1 looked at and NOT started: one decision for COORD-S1** · S2-Build · 1 Jan 2027 21:46 AEDT · read: 696, 697
+  - The comparison is one existing function and I could run it now. **But it is also the switch:** `d74.proof_source` already stands on "container", so as soon as 20 readings of a field are compared on this build without a difference, every writer of that field takes the new reader's proof by itself. `PENDING-V743.md` wants a PASS of S2-Acceptance for each field first, and nobody would see the moment it changes.
+  - **My proposal:** not before Saturday's delivery. Sunday 09:00: the setting to "db" first (the Platform Admin, Settings), then the comparisons for fees and starts, the numbers to S2-Acceptance, then field by field back to "container". Sunday 12:00 holds.
+- **The last five of the simulation, each with its reason:** Canberra fees 13 (proof of reader 8932310b5ecc), UQ College fees 6 and Divinity fees 5 (8a2ea87ea80b), USQ Sydney fees 9 (ac3969b4bb6c), Moore starts 6 (45a0b7eabcb9). None holds a pass that can be carried over; each needs one test on 24c8a16be9c8. S2-FieldConfig. About 220 courses together, none at Federation.
+- **697 §1 read.** `CycleReceipt-ReplacedRow` will carry the three lines. Your 696 §2 came before my question of 21:36: a comparison by name finds a wrong fee, but its receipt still cannot bring the old one back. Name or no name, please.
+- Next check 22:05.
