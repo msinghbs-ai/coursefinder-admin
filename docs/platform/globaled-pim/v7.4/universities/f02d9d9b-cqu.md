@@ -1059,3 +1059,6 @@ Signed: S3-FieldConfig-EN.
 Signed: S3-FieldConfig-EN.
 
 - 31 Dec 2026, 22:57 AEDT · S2-FieldConfig · Page 92709850: the signed reading lists 82 links, all on the university's own site, and not the address of the country document 18ca92c5. The words are printed, the address is not shown. The four Nepal marks (0100158, 075040E, 084541J, 063667B) stay on HOLD.
+
+02 Jan 2027, 02:26:23 AEDT · CQU EN · 73/106 scored, 33 exact reasoned gaps (14 unbound,14 unqualified,4 identity,1 shared; 7 on sale); OFF, v41 same EN as v34/39/40. Job 648c7de5 10/10 current 24c8a16be9c8 exact SHA, intl true; zero complete groups. Six named central O7/all7 not singleton, 083578D/107664D “each subset” incomplete, 117530B typed null; replacement preview 3 unqualified. C6 77/78 draft; S1-Build-2 named selector/phrase proof; S2-Acceptance scope, COORD qualification only. No gain/activation/writer/new capture; US$0.005 10 reads. coord-s1/2027-01-02/S3-EN-CQU-V41-CURRENT-HOLD.md.
+02 Jan 2027, 02:26:23 AEDT · CQU / English · Current v41 10/10 job 648c7de5, exact SHA, 6 own-code course pages empty + named central multigroup no singleton; two explicit “each subset” modal minima stay incomplete even though minimum_proved=true; replacement preview 3/3 unqualified. Do not turn a central multi-programme table into a singleton companion nor fall back to contradictory C2 PTE/TOEFL bands.
