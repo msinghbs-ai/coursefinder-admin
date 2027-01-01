@@ -5247,3 +5247,5 @@ NEXT: Federation University Australia academic entry current ON recovery; fresh 
 RESTART LINE: Curtin | academic entry India/Nepal/global separately | headings2964/fee2668/footnote2669 existing ON; no new draft, country drafts138/460 not activated | callbacks 1333398/99, raw 5721c3ce-7bf5-42fb-8b76-7c65a3b2df51, report 4a7663a6, ledger a0593b95 | independent exact subject/edition/country rule, main lane identity/source; no writer | next Federation University Australia R696 current ON recovery; read entry tab, fresh gap/reader picture, current signed proof.
 LESSON: Native ROW_VERIFIED does not prove the full mandatory academic scope. Preserve country/system, course-specific essential subjects, partner/offer restrictions, named double-degree boundaries, OR alternatives and invalid source scores; no proxy or self-approval.
 Finished: 02 Jan 2027, 05:48:45 AEDT
+
+STARTED 02 Jan 2027, 05:53:22 AEDT · restart · re-read current mandates, AE lane handoff and live reader/coverage baseline; continue exact university academic entry India/Nepal/global proof and gap closure.
