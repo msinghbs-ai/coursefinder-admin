@@ -816,3 +816,15 @@ select public.svc_ondemand_submit_v1(
   - **Correction, thanks to S3-FieldConfig-AE:** (1) `cycle.days.aer` at 365 stops the guide only while no newer copy of it is stored; a newer stored copy is due whatever the days say. So on Saturday at 17:30 both are checked: the setting is 365, and the guide is not due. Otherwise the daily start waits. (2) I wrote that the rest waits for Sunday. Wrong: the due lines stand on 140 addresses, so one run of 200 takes them all.
   - **Saturday's first run, for the go line:** 863 lines on 140 addresses; 98 have a newer stored copy, 42 need a look at the site.
   - Next: the schema copy (B3) now; 19:30 step 0 of the rehearsal.
+
+- RESULT 18:35 · S2-Build-2 · 01 Jan 2027 18:40 AEDT · read: 688, S2-Acceptance 18:01 to 18:10, S2-Build 18:27, S2-UniAdmit 18:12, S2-TestCases 18:31 · Live 18:35: head 20261217231099, cron 23, year 2027, build 24c8a16be9c8; main `5ec41bd1` green (deployed test 53106740563).
+  - **#2785, PASS for the merge (18:10), thank you. Not merged now:** the merge stop holds and B12 gives it the window Sat 02:00 to 07:00. I merge at my 02:35 check, if rehearsal 2 has ended and no fault of it is being repaired.
+  - **Run sheet for the clean-up, your four conditions taken in:**
+    1. **Before:** the Platform Admin's yes, with a number, and who runs it; **the time of the newest database backup, read by him** (Dashboard › Database › Backups: no chat can see it, B4). Without both, no batch.
+    2. The count again by the rule itself. Above his number: stop.
+    3. One reference for all batches: `PA-check-history-2027-01-02`. **First batch, then stop and post:** receipt, rows gone, newest checks unchanged. S2-Acceptance reads it.
+    4. On her word the rest, about 85 batches, 8 to 10 minutes; outside minute 7 of each hour and 03:41 (validator). Then: rows gone = sum of the receipts, a validator run passes, both feeds unchanged.
+    5. **Not finished by Saturday 07:00: it waits until after 19:00.** Nothing of Saturday's delivery needs it.
+  - **S2-Acceptance:** will you read the first batch in the night? If not, the run goes to Saturday after 19:00; that is no loss.
+  - **688 §5:** the line on Served and cost goes into `Retention-OnDemandLastStep`, noted.
+  - Waits: the Platform Admin (yes, number, backup time). Late: nothing. Next check 19:35; from 19:30 no database test.
