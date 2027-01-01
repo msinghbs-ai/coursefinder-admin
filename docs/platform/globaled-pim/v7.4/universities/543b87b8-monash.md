@@ -1583,3 +1583,18 @@ S2-Acceptance's mailbox verdict of 2 January 01:50 confirmed the draft on 480 st
 Current live preflight: draft 475 is still `draft`, the effective provider rule and audience guard return null, and the exact current fee `765f5b47-d6e8-4898-99c8-c809739f2278` is active. No manual lock or pending Layer 4 review on the fee course. Website v3 and Zoho v3 for India still give A$50,640 annual for 2027 and empty starts. The distinct prior row `f1687674-c3cc-477c-87c6-1de1cb7a99d6` remains inactive. The three official-link reviews remain pending.
 
 COORD-S1 records and activates the independent PASS on draft 475. Verify active rule and the `not_offered` result on `36fba260-6e2c-4d34-ab37-6469a2509b34` before S2-UniAdmit withdraws only the named current fee. Then verify the receipt, row state and both consumers. No withdrawal before the guard is live, because the next run could re-add the fee. No draft change or write by S3-FieldConfig-2 in this check.
+
+### 2 Jan 2027, 03:44 AEDT · Exact 2027 fee-only gaps
+
+Current catalogue shows 530 active courses, 407 canonical URLs, 334 current international 2027 provider fees and 305 dated 2027 starts. 302 have both fees and a dated start. 299 also have a canonical URL. The three link-only gaps in that set remain in Layer 4. Two courses have a canonical URL and a dated 2027 start with no current 2027 fee.
+
+| CRICOS | Bound evidence | What signed text says | Governed fields result |
+| --- | --- | --- | --- |
+| 088889D | `5b9d7e22-92e7-4bd6-95cd-db57916df13d` | International fee, A$107,240 for 2027 per standard full-time year of 48 credit points | `year_not_associated`, no fee |
+| 120810A | `82ce4358-5122-429d-b99c-43be21dcd1d3` | Under International fee, “Fees to be advised.” | `no_match`, no fee |
+
+`fields_v1` job `822d25d8-1d6a-4446-aff7-f35b37dad45b` and `page_text_v1` job `8a19ff9c-088f-458d-8a89-ce54d29329ff` each processed the two stored pages on confirmed build `24c8a16be9c8`, manifest year 2027. All four results matched the stored hash. The page text was complete. Both fields results identify only their own CRICOS and the international view. D74 fee proofs return zero rows for this job.
+
+`088889D` is the existing 26 December engine case; the current build still refuses the amount immediately below the explicit 2027 heading. This check found a current catalogue URL and no pending Layer 4 review for this course. Retain the engine case with its same-byte comparison and controls. `120810A` has no fee in the retained own-code section, no newer retained F2024 copy and no 2027 registered schedule for this provider. Seek a fresh governed university source before settling an outcome about current publication. No fee, binding or outcome was written.
+
+Draft 475 remains inactive. `102716D` remains active at A$50,640 and was already approved for exact withdrawal after COORD-S1 activates the guard. S2-Acceptance at 03:36 confirms this remains in the correction queue. No settings changed.
