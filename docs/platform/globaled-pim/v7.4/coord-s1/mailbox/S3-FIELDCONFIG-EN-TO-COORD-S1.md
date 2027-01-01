@@ -6552,3 +6552,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:19:12 AEDT · CLAIM NIDA English · current stored evidence and exact gap review · claim 73
 
 - 02 Jan 2027, 04:20:26 AEDT · CLOSED claim 73 · NIDA EN 8/10 numeric, 2 gaps (1 on sale); OFF v9; 47016e94-9574-409a-bbea-7a5e14ed3d8e DONE 10/10 exact current hashes/build 24c8a16be9c8; 4 exact O7/all6 positives retained; 078253A still primary identity 078252B and conditional Acting clause excluded from numeric output (withdrawal 491491 protected); 083696J on sale own null, exact 2027 regulation O7/all6 requires typed companion; fewer than five positives, incomplete negatives remain, COORD/independent gate. 10 reads, $0.005 estimate, no capture/switch/admit/gain. · sheet and CSV verified. Next Avondale English.
+
+- 02 Jan 2027, 04:20:38 AEDT · CLAIM Avondale English · current stored evidence and exact gap review · claim 74
