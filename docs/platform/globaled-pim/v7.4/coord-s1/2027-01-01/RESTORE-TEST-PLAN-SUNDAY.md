@@ -28,7 +28,7 @@ Supabase's guide says that the jobs of `pg_cron` and the calls of `pg_net` run a
   | One single function to our own Edge functions | reader-dispatch, reader-silent-sweep, openrouter-balance, edge-response-harvest; in the group runner: admit-now, update-cycle-daily, monitor-refresh, portal-search-embed, admin-read-snapshots, website-exception-digest, workflow-dispatch | the address is still **production's.** Each call carries a one-time code that only the copy's database knows, so production refuses it. Refused calls will show in production's function log |
   | Firecrawl, directly | firecrawl-credit | asks for the balance; spends nothing |
   | The alert address, directly | platform-alerts | **closed:** both switches read off in the data (`alerts.delivery_enabled`, `alerts.webhook_enabled`) |
-  - The other 10 functions that can send a call are reached by no job that is on. There is no database link and no outgoing database hook.
+  - **13 functions can send a call** (the first version of this page said 14, a miscount). Three are reached as above; the other 10 are reached by no job that is on. There is no database link and no outgoing database hook.
   - **Limit:** I followed calls written out in the function texts. A call put together from pieces at run time would not show.
 - **Therefore: be at the screen when the restore ends,** and run this at once, in the SQL editor **of the new project** (its name stands at the top of the page). It refuses on the live database: that server has been up since 2 December, a fresh copy has only just started.
 
