@@ -1,0 +1,273 @@
+{
+  "fee": {
+    "period": "year"
+  },
+  "entry": {
+    "scope": "academic_entry_requirements",
+    "fixture": {
+      "id": "cfcfba4f-bf39-431b-b00a-3ce054774836",
+      "url": "https://www.flinders.edu.au/international/academy/courses/foundation-studies",
+      "sha256": "d98280de4cb565e6e8de2ea21d5d5504c00a7e67e3fae29e74c58ca82df0894d"
+    },
+    "known_hold": "A shared Foundation Studies page prints two CRICOS codes; hold until the course variant and edition match.",
+    "exact_course": {
+      "reader": "page_text_v1",
+      "edition": {
+        "from": "the academic requirements or official international edition for the same course",
+        "required": true
+      },
+      "identity": {
+        "rule": "own_course_or_code_keyed_list",
+        "require_stored_sha256": true,
+        "reject_shared_parent_or_conflicting_code": true
+      },
+      "section_end_re": "(?im)^English Language Entry requirements\\s*$",
+      "section_start_re": "(?im)^Entry Requirements\\s*$",
+      "international_proof": "Use the explicitly international academy or course view. For a multi-registration academy page, require the exact course code on the selected course variant and a uniquely scoped block.",
+      "preferred_structure": "HTML_ACCORDION",
+      "qualification_rules": [
+        {
+          "label": "Course academic requirements",
+          "preserve_or": true,
+          "exclude_english_language": true,
+          "preserve_prerequisite_and_scope": true
+        }
+      ]
+    },
+    "table_mapping": {
+      "shape": "band_ladder",
+      "table": {
+        "header_contains": [
+          "atar",
+          "indian cbse"
+        ]
+      },
+      "reader": "aer-table-map-v1",
+      "country": {
+        "code": "IN",
+        "from": "fixed"
+      },
+      "audience": "international",
+      "band_header": "ATAR",
+      "value_scale": "percentage",
+      "value_header": "Indian CBSE"
+    },
+    "provider_matrix": {
+      "scope": "provider-level country and curriculum only where the official entry table proves scope",
+      "sources": [
+        {
+          "id": "578c3850-f475-4987-909e-73e2a9ec347b",
+          "url": "https://www.flinders.edu.au/international/apply/entry-requirements/undergraduate-entry-requirements",
+          "reader": "HTML_TABLE",
+          "sha256": "203c47bbc95d0a1e02509ac566ae6c8f93b4da996f14dea44df885cb99c58734",
+          "mime_type": "text/html",
+          "entry_source_id": "c73047ab-dcb1-4bac-bc77-8320152645de"
+        }
+      ]
+    }
+  },
+  "rules": {
+    "english": {
+      "band_detail": "per_band",
+      "overall_patterns": [
+        "overall[[:space:]]+(score[[:space:]]+)?(of[[:space:]]+)?{n}(?![.0-9])",
+        "(^|[^.0-9]){n}[[:space:]]+overall\\M",
+        "(^|[^.0-9]){n}[[:space:]]+((overall[[:space:]]+)?((band[[:space:]]+)?score[[:space:]]+)?(or[[:space:]]+(above|higher|better|more)[[:space:]]+)?(in|on)[[:space:]]+(the[[:space:]]+)?)?IELTS\\M",
+        "\\moverall[[:space:]]+band[[:space:]]+score[[:space:]]+of[[:space:]]+{n}(?![.0-9])"
+      ],
+      "own_page_rule_patterns": [
+        "higher (?:level|standard|score|scores) (?:of|in|for) english",
+        "english language skills? (?:registration )?standard",
+        "english (?:language )?(?:proficiency )?requirements? higher than",
+        "(?:ahpra|nmba|nursing and midwifery board|psychology board|medical board|dental board|aitsl|nesa|teacher registration)[^.]{0,200}english",
+        "english[^.]{0,200}(?:ahpra|nmba|nursing and midwifery board|psychology board|medical board|dental board|aitsl|nesa|teacher registration)",
+        "(?:ielts|toefl|pte|band|bands|band score|band scores|overall|minimum score|score) (?:score |band |level )?(?:of |at |is |at least )?(?:at least |no less than |not less than )?(?:four|five|six|seven|eight|nine)(?: (?:point|and a) (?:five|half))?(?![a-z])",
+        "(?<![a-z])(?:four|five|six|seven|eight|nine)(?: (?:point|and a) (?:five|half))? (?:or (?:higher|above|better) )?(?:overall|in (?:the )?ielts|in each (?:band|component|skill|of (?:the )?(?:four )?(?:bands?|components?|skills?))|in (?:all|every) (?:bands?|components?|skills?|four)|in (?:listening|reading|writing|speaking))",
+        "(?:ielts|english)[^.]{0,120}(?<![a-z])(?:four|five|six|seven|eight|nine)(?: (?:point|and a) (?:five|half))? in each(?![a-z])"
+      ],
+      "other_audience_patterns": [
+        "(?<![a-z])domestic (?:students?|applicants?|candidates?)(?! fees?| scholarships?)",
+        "(?<![a-z])(?:students?|applicants?|candidates?) (?:who|that) are australian",
+        "(?<![a-z])australian (?:and|or|&) new zealand (?:citizens?|students?|applicants?)",
+        "(?<![a-z])australian (?:citizens?|permanent residents?|students?)",
+        "(?<![a-z])(?<!including )australian applicants?",
+        "(?<![a-z])(?:permanent residents?|local students?|local applicants?)"
+      ],
+      "ielts_band_group_patterns": [
+        "{n}\\s+in\\s+each\\s+of\\s+the\\s+(?:two|three|four)\\s+components?\\s+of\\s+",
+        "{n}[[:space:]]+for[[:space:]]+"
+      ],
+      "score_around_name_patterns": [
+        "\\mOverall[[:space:]]+IELTS[[:space:]]+score[[:space:]]+of[[:space:]]+{n}"
+      ]
+    }
+  },
+  "author": "SS-Pilot (D9 split)",
+  "english": {
+    "contract": "english_policy_v1",
+    "provider_id": "0a42da16-8df1-4439-a929-4dfdd04b6d83",
+    "rules": [],
+    "levels": {},
+    "evidence": [
+      {
+        "id": "200bd7fc-f743-46f9-b1cd-26c1d16d92b4",
+        "sha256": "860647d6564a9e1886f13d2e559f586a6e0663a8fa20322f43eca05f4848c8b1",
+        "course": "109283A",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "3236e749-325a-4887-acae-e936712f29f2",
+        "sha256": "48951029ee570fbb1c6762fd8964ccfb6d8409c715f550c3110a75426e0a0ec2",
+        "course": "017912J",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "a9cd9eb4-8950-4a27-b10e-30515748951d",
+        "sha256": "19fd83655ea963d456a373a7f96492dd99c9abe2094b83fb6df28a9b4677b24d",
+        "course": "077358M",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "23660dc4-e9ac-482f-831c-02bbd4fcecf6",
+        "sha256": "8f0a3e8dfaa3790a694b3a3b8cb5e58a3aaa19a23ed97eba1cf71682a46afa06",
+        "course": "091862M",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "45a6a55d-0a4e-4a29-882c-6b47e4e7ec7d",
+        "sha256": "7220a480497751a96584e848331fa59bd4fee0c85b1be384e29386d37d8596c4",
+        "course": "0100911",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "194164ef-9115-475c-8f2e-e2d8085eb737",
+        "sha256": "29c9eb7e74859b5bc6effff42ad8421be316d8f16c49f63b87c3b327d0dca425",
+        "course": "121087D",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "0760e4ee-cba8-4242-a71b-7bbedfa3cf2a",
+        "sha256": "80ed23d3ceb1c17af67cad633c5a92c7ed4735312af5438a956b6575d722eea9",
+        "course": "107184J",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "eb6695ec-4fe7-46ea-b6f7-19e7928a568d",
+        "sha256": "cca0a15ee8cedfeebcd67c96b9aebcda88926caa8b1ef7be456a1392e8a71d37",
+        "course": "107187F",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      },
+      {
+        "id": "3b826f02-132f-4e67-9d20-66a53192e96a",
+        "sha256": "a62e2a45b1c9d1910a39b99ccf6f57d0cda2bc9ca0f77f30e82998f7a7cfa920",
+        "course": "116862A",
+        "role": "direct own-course score; independent value PASS 01 Jan 2027 19:19 AEDT; new version not yet qualified"
+      }
+    ]
+  },
+  "windows": {
+    "fees": [
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "calendar": {
+    "year": 2027,
+    "months": {
+      "July": "Semester 2",
+      "March": "Semester 1"
+    },
+    "sha256": "a9c393d44478b69f221db12e45216d86a2ecf2bbd1bcd2b9f360ace5ad5b6056",
+    "source": "Flinders semester dates 2026-2028 (registered 2027 periods, proposal de43c809, C81): https://students.flinders.edu.au/key-dates/semester-dates - \"1 2 March 2026 1 March 2027 28 February 2028\", \"1 27 July 2026 26 July 2027 24 July 2028\"",
+    "periods": {
+      "Semester 1": "2027-03-01",
+      "Semester 2": "2027-07-26"
+    },
+    "evidence_id": "aaa54453-f5a1-4754-87ce-db7e73f548b7"
+  },
+  "identity": {
+    "note": "C28/D5: an official fee-list row keyed by the course's own CRICOS code proves identity for tuition",
+    "rule": "cricos_schedule"
+  },
+  "patterns": {
+    "fee": "(?:CRICOS\\s+121362A\\s+Duration\\s+0[.]5\\s+years\\s+full-time[\\s\\S]{0,360}?Annual Indicative Fees\\s+Annual Indicative Fees\\s+{year}\\s*:\\s*\\$[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(CSP\\)\\s+{year}\\s*:\\s*\\$\\s*(?=[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(FFP\\)\\s+Delivery mode\\s+In person \\(Tonsley\\)\\s+In person \\(Tonsley\\))|Annual Indicative Fees\\s+Annual Indicative Fees\\s+{year}\\s*:\\s*\\$[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(CSP\\)\\s+{year}\\s*:\\s*\\$\\s*(?=[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(FFP\\)\\s+Delivery mode\\s+In person \\(Bedford Park\\)\\s+In person \\(Bedford Park\\)\\s+Practical experience\\s+Available\\s+Study abroad\\s+Not available\\s+English language requirements\\s+\\*Applicants must hold an ESSA-accredited Sport and/or Exercise Science Bachelors degree[\\s\\S]{0,1200}?Why study the Master of Clinical Exercise Physiology\\?)|CRICOS code\\s+109283A\\s+Duration\\s+8 or 12 months\\s+Start Dates\\s+February\\s*-\\s*12 month program\\s+June\\s*&\\s*October\\s*-\\s*8 month program\\s+Delivery Mode\\s+Full-time,\\s*face-to\\s+face at our Bedford Park campus\\s+Annual Fees\\s+{year}\\s*:\\s*AUD\\s*\\$\\s*|(?<!CRICOS code:[\\s\\S]{0,3000})CRICOS code:\\s*[0-9]{6}[A-Za-z0-9]\\s+Annual (?:indicative fees?\\s*(?:\\({year}\\):|{year}:)|fees?\\s*(?:\\({year}\\):|:\\s*{year}:|{year}:))\\s*\\$\\s*|Annual Indicative Fees\\s+Annual Indicative Fees\\s+{year}\\s*:\\s*\\$[0-9]{1,2},[0-9]{3}\\s*\\(FFP\\)\\s+{year}\\s*:\\s*\\$\\s*(?=[0-9]{2},[0-9]{3}\\s*\\(FFP\\)\\s+Delivery mode)|Annual Indicative Fees\\s+Annual Indicative Fees\\s+(?:(?!{year}\\b)20[0-9]{2}\\s*:\\s*\\$[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(CSP\\)\\s+){year}\\s*:\\s*\\$\\s*(?=[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(FFP\\)\\s+Delivery mode)|Annual Indicative Fees\\s+Annual Indicative Fees\\s+{year}\\s*:\\s*\\$[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(CSP\\)\\s+{year}\\s*:\\s*\\$\\s*(?=[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(FFP\\)\\s+Delivery mode\\s+In person \\(Tonsley\\)\\s+Online\\s+In person \\(Tonsley\\)[\\s\\S]{0,1250}?Why study the Master of Advanced Practice \\(Health Leadership and Innovation\\)\\?)|Annual Indicative Fees\\s+Annual Indicative Fees\\s+{year}\\s*:\\s*\\$[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(CSP\\)\\s+{year}\\s*:\\s*\\$[0-9]{1,3}(?:,[0-9]{3})+\\s*\\(FFP\\)\\s+{year}\\s*:\\s*\\$\\s*(?=[0-9]{2,3}(?:,[0-9]{3})+\\s*\\(FFP\\)\\s+Delivery mode))([0-9]{1,3}(?:,[0-9]{3})+)(?![0-9])(?![\\s\\S]{0,3000}CRICOS code:)",
+    "cricos": "CRICOS\n([0-9]{6}[A-Za-z])",
+    "intakes": [
+      {
+        "re": "(?<=Start Dates semester-dates for more information\\.[^\\n]*\\n(?:(?:March|July)\\n){0,3})(?<month>March|July)\\b",
+        "kind": "month"
+      },
+      {
+        "re": "(?<=Start dates:\\n(?:(?:March|July)\\n){0,3})(?<month>March|July)\\b",
+        "kind": "month",
+        "note": "gold1-fix 9 Dec: postgraduate course pages print \"Start dates:\" then the month (86 lacking-intake courses with the 2027 page label); months map to Semester 1/2 through the calendar block, dated by Rule B on the recorded 2027 calendar"
+      },
+      {
+        "re": "(?<=Annual fee\\n{year}: \\$[0-9,]+\\nInformation about these fees\\nStart dates\\n(?:– (?:March|July)\\n){0,3})– (?<month>March|July)\\b",
+        "kind": "month",
+        "note": "COORD-S1 22 Dec 2026: current undergraduate and combined course pages print the international card as \"Annual fee / <year>: $… / Information about these fees / Start dates / – March / – July\" (dash bullets, no colon). Anchored on the international card and its printed fee year, so a card still printing an earlier year reads nothing; months map to Semester 1/2 through the calendar block (Rule B)"
+      },
+      {
+        "re": "(?<=Psychology Application Guide for International Applicants\\n[\\s\\S]{0,1800})(?:Monday|Tuesday|Wednesday|Thursday|Friday) (?<day>[0-9]{1,2}) (?<month>January|February|March|April|May|June|July|August|September|October|November|December) (?<year>{year}): Teaching commences with an Honours meeting",
+        "kind": "dated",
+        "note": "FC-100: require the international application guide lead-in and explicit Honours teaching commencement. Ignore deadline and domestic blocks.",
+        "period": "Honours"
+      },
+      {
+        "re": "(?<=Applications for 2027\\nNow open\\.\\nCommencement\\n)(?<period>Semester [12]), (?<year>{year})(?=\\.\\n)",
+        "kind": "named",
+        "note": "Honours pages: the application dates card prints the commencement semester with its year"
+      }
+    ]
+  },
+  "discovery": {
+    "method": "schedule",
+    "include_paths": [
+      "/study/courses/"
+    ]
+  },
+  "page_view": {
+    "note": "Combined page. Require a single CRICOS block and explicit annual year on the indicative label or the existing annual fees format. Exclude SATAC, CSP and shared blocks. The split indicative label needs separate audience and year proof.",
+    "type": "none",
+    "marker": "International fees"
+  },
+  "url_pattern": "flinders\\.edu\\.au/study/courses/[a-z0-9-]+$",
+  "fee_schedule": {
+    "key": "cricos",
+    "url": "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf",
+    "skips": {
+      "ranges": "a range is never one value (L43)",
+      "teach_out": "\\[in teach ?out\\]|teach-out",
+      "vet_titles": "^(Certificate [IVX]+|Diploma of|Advanced Diploma|Associate Degree of .* \\(VET\\))",
+      "merged_rows": "a row holding two or more CRICOS codes is read by position only through the container pdf_tables route (ruled cells); never by text order",
+      "alternatives": "rows with 'or' or '(total)' are not annual fees; hold",
+      "starred_rows": "rows marked * or † follow their footnote; skip when the footnote changes the fee basis"
+    },
+    "reader": "fee-schedule-etl (Decision 162) or container pdf_tables",
+    "columns": [
+      "title",
+      "course_code",
+      "cricos",
+      "annual_fee"
+    ],
+    "edition": 2027,
+    "skip_vet": true,
+    "year_basis": "2027 international commencing tuition fee schedule",
+    "registration": "flinders_2027_commencing"
+  },
+  "year_context": [
+    {
+      "re": "International Course Guide {year}",
+      "note": "C84: the \"International Course Guide <year>\" label on the same stored course page is the page year for its start months; dates from registered calendar de43c809 (Rule B)",
+      "source": "text"
+    },
+    {
+      "re": "Start Dates semester-dates for more information\\.[^\\n]*\\n(?:(?:March|July|February)\\n){1,3}(?:Start Dates semester-dates for more information\\.[^\\n]*\\n(?:(?:March|July|February)\\n){1,3})?Annual Indicative Fees\\nAnnual Indicative Fees\\n{year} :",
+      "note": "COORD-S1 22 Dec 2026 (FL38): current Flinders course pages (\"VIEWING DOMESTIC INTERNATIONAL\" key-information card) print the start months immediately followed by \"Annual Indicative Fees / <year> :\"; that printed year, directly after the start-date block of the same card, is the page year for the months. Only the first year line counts (a card that prints an earlier year first proves that earlier year and stays held). Months dated by the registered calendar (Rule B)",
+      "source": "text"
+    }
+  ],
+  "intake_block_re": "(?:International Course Guide 20[0-9]{2}[\\s\\S]*?(?:Start Dates semester-dates for more information\\.[^\\n]*|Start dates:|Information about these fees\\nStart dates)|Start Dates semester-dates for more information\\.[^\\n]*(?=\\n(?:(?:March|July|February)\\n){1,3}(?:Start Dates semester-dates for more information\\.[^\\n]*\\n(?:(?:March|July|February)\\n){1,3})?Annual Indicative Fees\\nAnnual Indicative Fees\\n20[0-9]{2} :))\\n(?:– )?(March|July)"
+}
