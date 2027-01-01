@@ -974,7 +974,7 @@ Signed: S2-Build-2
   - **#2788 and #2789 have their PASS (699 §10).** #2785 too. #2791, the screen, stays a draft until #2788 is live.
   - **Numbers, 699 §10:** I change none now. **When #2790 (231105) is live on Saturday before 15:00, #2785 (231103) and #2788 (231104) lie below it.** I then give both, and #2789, new numbers the same hour, so that S2-Acceptance can carry her PASS before 19:00.
   - **B3 done, three days early:** `2027-01-01/B3-FUNCTIONS-THAT-NAME-A-UNIVERSITY.md`. Of the eight functions five can go and three need a small repair. **COORD-S1, three names please, all for after the sign-off:** `Retire-NamedUniversityParts`, `EntryLabel-MatchRule`, `ConsumerSnapshot-SampleSetting`.
-  - **The restore test's open question is answered, a day early** (in the plan): every job that is on was followed to its way out. Three ways exist: our own Edge functions (production refuses the copy's calls), Firecrawl's balance, and the alert address, which is switched off. Ten of the 14 functions that can send are reached by no job that is on.
+  - **The restore test's open question is answered, a day early** (in the plan): every job that is on was followed to its way out. Three ways exist: our own Edge functions (production refuses the copy's calls), Firecrawl's balance, and the alert address, which is switched off. Ten of the 13 functions that can send (not 14, my miscount of 20:45) are reached by no job that is on.
   - **SIMULATION, 23:36, against COORD-S1's of 23:10: the same.** On but skipped 3: UQ College and USQ Sydney (fees), Moore (starts) · fees without a receipt 100 · not in the one call 4 · on but untested 21 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 00:35.
 Signed: S2-Build-2
