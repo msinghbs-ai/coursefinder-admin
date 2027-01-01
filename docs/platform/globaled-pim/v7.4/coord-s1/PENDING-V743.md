@@ -7,7 +7,7 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 |---|---|---|---|
 | 1 | **U1: switched-on settings tied to the confirmed reader again.** Federation done 20:18. All: **92 of 102 tied at 20:56**; the 10 others below by name. Lasting way #2786, READY | S2-Build; the 10: S2-FieldConfig | Sat 09:00 |
 | 2 | Rehearsal 2 once more at Federation: **done 20:43,** 120 pages read, 1 fee written (085213F), no wrong value | S2-UniAdmit, S2-Build | done |
-| 3 | U2: the run names a field it did not read: #2787, READY, tests passed, waits for S2-Acceptance | S2-Build | tonight |
+| 3 | U2: the run names a field it did not read: **live 21:38, #2787.** U1's lasting way live 21:22, #2786 | S2-Build | done |
 | 4 | Course entry text in the one call: **answered, no for Saturday** (release 694 §5) | S2-Build | done |
 | 5 | `cycle.days.aer` to 365 | Platform Admin | Sat 17:30 |
 | 6 | Four Central Queensland cases: the stored page | Platform Admin | Sat 12:00 |
