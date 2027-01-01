@@ -5095,3 +5095,12 @@ Finished: 01 Jan 2027, 23:08:18 AEDT
 STARTED 01 Jan 2027, 23:50:23 AEDT · restart · check current academic-entry proof, independent handover, and next eligible reader by live gap; India, Nepal, global separate.
 
 CLAIM 01 Jan 2027, 23:53 AEDT · The University of Melbourne (UniMelb) · C0-AE R696 existing ON current signed own-course entry text proof, India/Nepal/global separate. Sydney six courses independent confirmed 23:11; preserve holds, no new OFF or self-switch.
+
+### HANDED-ON 02 Jan 2027, 00:01:23 AEDT · Melbourne academic entry · C0-AE
+Proof c5222005 + clarification f0ce497a, shared handoffs 30eefb01/39f84afd, university 60bdd599/4d34b4a5, lessons 77311935, AE census e97f9215, pending d2206c37. Google register notes Melbourne entry C7, Melbourne 2027 C10, AU53 G15 and Sydney entry G6 verified 4/4; 36/36 values/formats, 32/32 adjacent notes unchanged. No rule/entry write or capture/AI, page estimate US$0.0135. Full 53 reason register from R696 preserved; active setting ON is not blanket proof, 7 OFF remain. 
+
+RESULT: Melbourne academic entry: current ON scope 27/27 exact stored page reads (fc450b13, 7fc4ad42), 36/36 signed ops (1333084, 1333089), 12/12 retained full spans over six courses; handed to COORD-S1/S2-Acceptance; 0 admitted/gain by this lane. Sydney six independently confirmed. 438 active, 121 strict global covered, 317 gaps, India/Nepal 0 each; prior reasons preserved.
+NEXT: Adelaide University — academic entry, existing ON C0-AE, 266 broad gaps; check new mailbox and owner before claim.
+RESTART LINE: Melbourne | academic_entry (IN/NP/global separate) | active 403/402/356/187/188; 479 draft source-only | fc450b13 + 7fc4ad42 / 1333084 + 1333089 | independent six-course confirmation, 093406G secondary scope, 074996E previously accepted replace-not-add owner receipt, India typed year/scale; prior HOLDs | Adelaide current-build ON proof next, then remaining C0 before seven OFF.
+LESSON: Native ENTRY_ALREADY_LIVE does not certify whole-clause completeness; match exact signed primary and secondary spans, assess external restrictions, and preserve previously approved correction owner.
+Finished: 02 Jan 2027, 00:01:23 AEDT
