@@ -14,7 +14,10 @@ S2-Build-2, 2 January 2027, 10:43 AEDT, release 706. Read only, from the texts r
 On 27 December this stopped because the text loses the icons for "Canadian" and "International". **The way round needs no icon:** each start prints one word for each group. Where both say "Open", it is open to international students, whichever word is whose. One word alone, or two different words, is not read.
 
 - **Result on the 137 stored pages that print starts: 22 starts at 17 courses,** January and May 2027, each course open to international students in our catalogue.
-- **Against what is live today:** Conestoga has 6 dated starts. **2 of 6 are among the 22, with the same day; 20 are new.**
+- **Against what is live today** (added 10:46): Conestoga has 6 dated starts. **2 are among the 22 with the same day (1519, 1566); 20 of the 22 are new. 4 are not among them:**
+  - **0066 and 1475, January: wrong live.** The very copy each row cites (12 October) prints "JAN 2027 | Waterloo Suspended". Written by the older AI reader, which took the month and not the word beside it.
+  - **1591, January and May:** its page has no start block in this form. Not judged yet.
+- **These are copies of October. Newer ones of 19 November are stored for most of these pages and were not read.** The draft must be tested on the newest copy of each page; January begins in nine days, and a start may have closed since.
 - **The days** come from Conestoga's own approved calendar: 11 January and 10 May 2027.
 - **Left out:** September 2027 (77 pages, both "Open"): the calendar has no September yet. Also the accelerated programmes ("AD").
 - **Control:** the same pattern for 2026 gives nothing.
