@@ -6568,3 +6568,5 @@ CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"univ
 - 02 Jan 2027, 04:24:46 AEDT · CLAIM AUCD English · current stored evidence and exact gap review · claim 77
 
 - 02 Jan 2027, 04:26:00 AEDT · CLOSED claim 77 · AUCD EN OFF/no English draft, 41/41 numeric but unproved module. 3e885322-b7f7-49b0-bfd6-6175e739433a fields 10/10 current exact code/hash, all null; d2d06ea8-94df-42c2-b362-3d44369e13f2 text 10/10 full hash confirms conditional prior-language clauses. 063715K O7/all7, 063716J O7/all6.5, 071256K O6/all5.5 (teach-out) missing retained components; 071257J ambiguous all6 vs 5.5; 120891F retained matches. S2-Build/COORD exact conditional typed English and independent tests; no unconditional score. 20 reads est $0.010, no capture/switch/admit/gain. · sheet and CSV verified. Next Moore College English.
+
+- 02 Jan 2027, 04:26:11 AEDT · CLAIM Moore College English · current stored evidence and exact gap review · claim 78
