@@ -8922,3 +8922,5 @@ STARTED 02 Jan 2027, 08:47:48 AEDT · restart · check the latest named Edith Co
 **RESULT:** 19 reader exceptions, 53 coverage rows, ECU 140/170 dated, 29 catalogue URL gaps, 170 fee gaps. Zero new admissions, captures or reader jobs. University, lesson and two Sheet notes verified.
 
 RESTART LINE: Edith Cowan University | intake calendar scope, July writer, links and 2027 fees | v11 active; tested scope only, draft assigned to S2-FieldConfig | 8-case native scope preflight and signed cae563fb | independent scope qualification, named month writer, link receipts and exact fee capture | verify the repaired draft and July writer separately, then check Website v3 and Zoho v3
+
+STARTED 02 Jan 2027, 09:28:59 AEDT · restart · verify current decisions, consumer receipts and AU53 audits
