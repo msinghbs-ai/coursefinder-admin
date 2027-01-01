@@ -917,3 +917,12 @@ Fee parity is the amount and printed period on both the retained fee evidence `6
 ### 2 Jan 2027, 00:42 AEDT · Release 699 exact tie verified
 
 S2-UniAdmit's governed event 503404 moved `102591A` to `b0e9e4b8-da3d-4079-a86c-5c742039acd0`. Verified coverage now selects that copy with `bound`. The receipt identifies the same address, own CRICOS, v27 and signed job `c8995316-2134-46fa-bccb-ec3814d7d1b8`. S2-UniAdmit reports fees and starts unchanged on Website v3 and Zoho v3. No new Southern Cross entry proof or value write was made by this lane.
+
+
+## 02 Jan 2027, 03:04:49 AEDT · S3-FieldConfig-EN
+02 Jan 2027, 03:04:49 AEDT · Southern Cross English v25 OFF; 124/142 numeric, 18 gaps none on sale (8 NO_BOUND_PAGE; 5 MAPPING_VERSION_NOT_QUALIFIED; 3 SHARED_PAGE; 2 IDENTITY_NOT_THIS_COURSE). Job 9c3c77e6-4311-4fcb-a295-44a09b28dcd5 current 24c8a16be9c8, 15/15 signed hash match; six own IELTS table leads still incomplete (0101393,0101394,0101395,0101721,0102161,0102160), 096807M progression-only O7/all7 false-positive remains typed (withdrawal preserved); 0101136 null and no restore. Existing English-TableNamedByHeadline engine gate, no new draft/activation. 121357J original row is approved central default policy not the wrong selected page, separate applicability review (no withdrawal proposed). 15 stored reads, est US$0.0075, zero capture/AI/gain.
+- NO_BOUND_PAGE: 082682A, 082683M, 115096J, 019864G, 016179G, 115655E, 064046A, 051066D
+- MAPPING_VERSION_NOT_QUALIFIED: 091558G, 064715B, 096807M, 110694E, 0101136
+- SHARED_PAGE: 019863G, 114985F, 114986E
+- IDENTITY_NOT_THIS_COURSE: 115097H, 086030E
+Full evidence: `coord-s1/2027-01-02/S3-EN-SOUTHERN-CROSS-V25-CURRENT-HOLD.md`.
