@@ -564,3 +564,16 @@ COORD switched on v35 at 23:14:04 AEDT after S2-Acceptance passed these five sam
 Every approved copy is stored on the same address, owned by the provider, open, and on the confirmed reader `24c8a16be9c8`. Newest hash-matched fenced `fields_v1` read `584a6c25-fac7-49be-a403-9583b19f8d3c` used saved v35 and its matching manifest digest for 2027. Each prints only its own CRICOS and the international view. All five governed page checks passed. No manual locks, address blocks or pending link decisions were present. `022804D`, `076978B` and `116689J` have separate pending `course_entry_first_read` items.
 
 S2-UniAdmit takes `096507A` first. After the tie is verified, obtain the exact signed entry text and complete research-proposal paragraph together as passed under draft 461. The existing start and fee values agree with the signed copy and need no admission. Continue through the other four named copies only. If a start or fee differs, stop at that case per the verdict. Use target year 2027 explicitly and verify the manifest after midnight. No binding, reader replay, receipt or canonical gain by S3-FieldConfig-2 in this check.
+
+### 2 Jan 2027, 00:42 AEDT · Release 699 ties verified and 096507A entry ready for the named writer
+
+Verified the selected copies after S2-UniAdmit's 00:31 report. `096507A` → `f85d44cd-0881-4430-81e4-a582a172b267` (503396); `022804D`, `076978B`, `082693J`, `116689J` → their previously recorded exact copies (503400–503403 in that order). Each governed event identifies `cricos_code` on the same address, on v35 and signed job `584a6c25-fac7-49be-a403-9583b19f8d3c`. S2-UniAdmit read the same starts and fees on Website v3 and Zoho v3 after the binding.
+
+**096507A only.** Draft 461 is active. The first native check now reaches the bound public copy and returned `NO_SIGNED_READING`. Submitted one named signed `entry_clause` request `1333120`, build `24c8a16be9c8`; both operations were stored with no refusals. Governed `admit_now_entry_clause_proofs_v1` now returns `ROW_VERIFIED`. Its primary span begins at 6948 and is 142 characters. Its required second span begins at 8280 and is 313 characters. Both are on the same bound copy. Page text job: `26d9d50e-7b69-4401-a4b5-d9c6e4a59b12`. Evidence SHA-256: `dcf09c1d12bf941c266b69a229154f803190b389a2262aeb695cc0e4f4b9d8ad`.
+
+> Completion of a three year Bachelor's degree from a recognised higher education institution with a major in Creative Industries or equivalent.
+
+> Completion of an Admission Application.
+> The research proposal accompanying the honours enrolment application is normally two to three pages in length. It includes an outline of the research topic, its rationale, an indication of the research methodology, and should refer to relevant literature in the topic area.
+
+Read-only `course_entry_clause_submit_v1` returned `write`, `bound_copy`, `international=true`, zero other live rows, and the full mandatory second row. S2-UniAdmit has the by-name PASS from 31 December 18:32 for these two spans together, then read both consumers. `096506B` and the other four ties have no entry-write approval from this check. No entry row was written in this check.
