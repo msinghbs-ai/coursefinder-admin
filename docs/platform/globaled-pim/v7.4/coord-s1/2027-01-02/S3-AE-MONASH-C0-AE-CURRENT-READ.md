@@ -35,3 +35,5 @@ STARTED 03:51:52 AEDT (b8c76980), claim cda87481. Mandatory source main and Goog
 
 ## Handoff
 S2-Acceptance: preserve the four native-positive HOLDs; review named 0101140 footnote scope and 0101541 three exact retained rows only; COORD-S1 and S2-Build: condition-safe 47-table generic route, no loss of India boards/global systems/additional requirements. Source/link owners take exact 61 identity /49 not selected eligible bound /15 own host /11 public refusal; no paid capture or binding by AE. Next Macquarie existing ON, fresh rank and tab; no other fields mutated.
+
+**Sheet write and readback 02 Jan 2027, 04:02:44 AEDT:** 3/3 notes appended exactly to Monash entry 2027!G6, Monash 2027!F17, Field Configuration AU53!G7; 27/27 non-note properties, 24/24 neighbour notes unchanged. No visual render. No raw page or private spreadsheet address in repository.
