@@ -4978,3 +4978,6 @@ NEXT: Federation academic entry — R671 same university first; S2-Build CONFIRM
 RESTART LINE: Federation | academic_entry India/Nepal/global | active C6 128/153/154; 471 DRAFT | 0697b06c existing signed-source packet; no new reader test | R679 CONFIRMED, 116396M exact 12-row independent scope, 085213F source + complete clause, 121314J whole clause/current offer | R671 claim 7 HANDED-ON released; re-open governed claim, changed proof only.
 LESSON: Selected/retained domestic copy is not international proof. Compare the exact own international source and its printed conjunction; inspect previously signed alternative copies before capture. Preserve whole relevant-study conditions, separate pathways and country scopes; never infer a score or withdraw without independent decision.
 Finished: 01 Jan 2027, 14:01:21 AEDT
+
+
+STARTED 01 Jan 2027, 14:53:08 AEDT · restart · Academic entry only; refresh mandates and held university, prove changed evidence and check independent acceptance/reader readiness.
