@@ -8351,3 +8351,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 11:52:50 AEDT · restart · Verify Canberra exact decisions and refresh field coverage.
 
 CLAIM 01 Jan 2027, 11:53:37 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Compare the new-image Canberra canary with the exact live reader proof set while R677 holds writes.
+
+### 01 Jan 2027, 11:55:14 AEDT · Canberra · new reader canary scope
+
+- 44532a7a vs 935f137d: 82/82 evidence and settings hashes match; zero differences in the seven compared field/proof outputs. Canary mapping digest v14/v15, not the fee-v13 or qualified-intake digest. Eight of eight intake and five of 20 fee sample copies overlap. Exact evidence and excluded-course counts in record 7dc78b8f.
+- R677 write hold remains, confirmed pointer 7f3a3edb9bc5. Both audits ran: 30 reader exceptions and 53 coverage rows. Canberra 128 links / 74 fees / 105 dated-start courses, live year 2027. Two register notes verified, lesson 4b12e577. Existing exact intake and link holds continue. No receipt or admission. Pilot open PRs 7.
+
+HANDED-ON 01 Jan 2027, 11:55:14 AEDT · University of Canberra · next: verify confirmation and exact mapping qualification before the first eligible write.
+
+RESTART LINE: University of Canberra | canary scope, fee requalification and exact intake/link holds | intakes v19 current on confirmed 7f3a3edb9bc5, fees v13 older build, English v15 | canary 44532a7a vs 935f137d; fee job 6ff5a539; intake cases ed34d738 | R677 new-build acceptance and confirmation, independent fee and link decisions | recheck confirmed build and active pointers; verify exact mapping qualification before any submission; leave South Bank and scholarship-link rows to their existing dispositions
+
+Signed: S3-FieldConfig
