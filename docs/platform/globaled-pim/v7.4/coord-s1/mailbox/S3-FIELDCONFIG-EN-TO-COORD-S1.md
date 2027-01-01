@@ -6443,3 +6443,6 @@ Finished: 02 Jan 2027, 02:41:54 AEDT
 STARTED 02 Jan 2027, 02:49:44 AEDT · restart · refreshed mandates, live English status and selected university's current proof; advance exact accepted scopes and remaining reasoned gaps
 
 CLAIM 02 Jan 2027, 02:53:03 AEDT · Queensland University of Technology · english · claim 56 · v18 saved proof/current build revalidation and exact gaps
+
+RESULT 02 Jan 2027, 03:01:54 AEDT · QUT English v18 OFF, 179 current signed, 177 exact IELTS/2 empty, 176 complete PTE; 160 historical +4 additional complete stale PTE and 1 incomplete, four teaching IELTS rows now independently re-proved; 103173M four diagnostic variants agree but selected chooser lacks identity and score. 22 native gaps with exact reasons, 3 on sale. COORD/S2-Acceptance qualification and S2-UniAdmit repair, UniFinder shared-binding review; sheet QUT L12/AU53 H13 notes verified with adjacent/format unchanged; 373 stored reads (179 unwrapped non-proof), estimated US$0.1865, no capture/AI/gain. Code/read details coord-s1/2027-01-02/S3-EN-QUT-V18-CURRENT-PROOF.md. CSV English row updated only. Independent ACU 02:53 PASS exact scope received; no writes by lane.
+CLOSED 02 Jan 2027, 03:01:54 AEDT · Queensland University of Technology · english · gain 0 · blockers 22 (10 wrong identity/7 unbound/5 unqualified; provisional switch remains COORD)
