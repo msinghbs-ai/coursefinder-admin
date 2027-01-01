@@ -8462,3 +8462,5 @@ RESTART LINE: University of Canberra | live v19 intakes requalified, fee v13 and
 Signed: S3-FieldConfig
 
 STARTED 01 Jan 2027, 15:53:10 AEDT · restart · Verify the last claimed university's reader binding and exact correction before proceeding.
+
+CLAIM 01 Jan 2027, 15:54:00 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Trace the v13 fee proof and check the exact correction receipt.
