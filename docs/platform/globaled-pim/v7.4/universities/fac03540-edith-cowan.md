@@ -555,3 +555,24 @@ Edith Cowan University | audience draft 518, two delivery discrepancies, named l
 - **International audience:** Coordination switched rule **518** on at 06:44:24 AEDT (receipt **3104**). The governed read on the eight independently accepted keys returned complete, exact-title signed evidence: international scope 060895C, 083819C, 086244B, 092815K, 114762K, 117364M. Student-visa scope 0101857 and 0101858. All 151 selected copies were compared in the preceding proof `2a6ba905` and its 37 reused reads. Zero existing Layer 4 items at inspection. COORD-S1 owns opening those eight review items. The two online offerings and their verified dates are separate from the on-campus visa restriction.
 - **Links and delivery:** Receipt 503671/503672 previously withdrew both dated-field month-only rows for 118968H. Both consumers confirm their absence. The current official links for 108845B and 118968H remain visible. Release 701 §11 retains both for the separately authorised unbind route after sign-off. Two undated 108845B starts still await S2-Acceptance review of job `7652c4c4`. Both V3 consumer feeds still display 0101857 and 0101858 on campus despite their signed and catalogue online modes (release 701 §9).
 - **Live coverage:** 19 AU reader exceptions, 53 universities in sheet, ECU fees off and intakes current. ECU 170 active, 140 dated (30 gap), 29 link gaps, 170 fee gaps, 170 deadline gaps, 16 English gaps, 41 academic entry gaps, 26 description gaps and 18 delivery gaps. Before/after dated coverage 140/170. Zero newly admitted values. No new capture credits.
+
+### 02 Jan 2027 · 2027 engineering and aviation fee leads, capture refused
+
+[ECU's own Chinese-language Engineering and Technology page](https://www.china.ecu.edu.au/study-area/engineering-and-technology) has separate detailed `2027学费` sections, with printed amounts in AUD per year by the university's own programme code. Its main table joins the same own codes to CRICOS. Active catalogue keys checked. Discovery only, because the governed evidence service refused the page.
+
+| CRICOS | ECU code | Published 2027 annual AUD lead |
+| --- | --- | ---: |
+| 083180D | Y13 | 44,800 |
+| 092816J | W21 | 44,800 |
+| 083185K | Y51 | 44,800 |
+| 083184M | Y45 | 44,800 |
+| 083338J | Y46 | 44,800 |
+| 083181C | Y28 | 44,800 |
+| 056770F | G68 | 44,800 |
+| 083190B | Y62 | 44,700 |
+| 070518A | K99 | 45,000 |
+| 067370J | I59 | 48,100 |
+
+- **Intended test:** 083180D, 092816J, 083185K, 070518A and 067370J as year-specific positives spanning three amounts and two study levels. 083336M is the negative (only undated summary amount). 120756B is the conflict control (its undated summary amount appeared near 2027 search text from another course). 120842D is the unchanged sibling (its own exact fee remains missing with v11 intakes unchanged).
+- **Evidence transition:** no stored exact URL. Governed one-page request `69772693-5536-4f25-8200-db68cbca2881` / crawl `728717a1-a35c-49ad-845b-58ea633bd081` failed `NOT_ENGLISH`, 0 pages, 1 Firecrawl credit. The initial `page_text` argument from the recipe is unsupported on this deployment and refused before any job. The live documented function mode `direct_first` produced the terminal refusal and spend receipt.
+- **Other source:** ECU's [English Master of Engineering page](https://www.ecu.edu.au/degrees/courses/master-of-engineering) ties A$48,100 to its first-year indicative fee, with 2027 wording attached to domestic Commonwealth support. That wording cannot verify the year of the international amount or make an annual and first-year fee interchangeable. The English public calculator still limits its quotes to 2026. No eligible stored source, test run, registration, draft, activation or gain from this fee source.
