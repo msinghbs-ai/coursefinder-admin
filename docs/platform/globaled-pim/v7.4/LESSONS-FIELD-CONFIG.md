@@ -5449,3 +5449,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027 · Avondale: 057294K incomplete block is a failed positive, not grounds for a blanket draft activation; keep destination-dependent pathway and English Language separately scoped.
 
 02 Jan 2027 · Divinity: existing exact current fields signatures can be reused; research award policy is not coursework policy. Retained coverage does not qualify an English module.
+
+02 Jan 2027 · AFTRS: exact course registration and overall-only central statement prove source scope, not invented component minima; suspended award cannot inherit sibling Business score.
