@@ -6212,3 +6212,25 @@ CLAIM 01 Jan 2027, 23:08:14 AEDT · The University of Melbourne · de6d32b0-f91b
 
 
 - 01 Jan 2027, 23:12 AEDT · R696 EN MELBOURNE · Melbourne English v73 stored-only job 1cebd230-4689-4f77-8d19-aa5689d47b62 DONE 201/201 same old proof SHA, zero failures, confirmed 24c8a16be9c8, saved v72/v73 mapping SHA d8517d3e, old PASS 7d6bd8ec (qualification 984). Native carry HOLD: raw/typed IELTS 201/201 equal (2 empty controls); changed english_tests SHA, 183 added TOEFL iBT candidates (183 quote_len and quote_on_page true, no incomplete). Independent new English-module and direct applicability/identity qualification required; COORD only saves/switches. 286/438, all 152 prior exact reason keys reconciled current (a2235868). No writer, capture, AI, switch, admission/gain. Proof coord-s1/2027-01-01/S3-EN-MELBOURNE-V73-CARRY-HOLD.md (9003a664); estimated US$0.1005. Sheet D135/H15 verified notes 2/2, 15 values/formats and 13 adjacent notes stable. Claim 31 HANDED-ON independent qualification; next Swinburne v37.
+
+
+## 01 Jan 2027, 23:17:51 AEDT · S3-FieldConfig-EN · RESULT / HANDED-ON
+- STARTED 22:51:57; release R696 older queue continued. Claims 29 Adelaide, 30 RMIT and 31 Melbourne all released HANDED-ON after durable proof and notes. 486 new stored-only reads, 0 failed; estimated US$0.243 reader, 0 new capture/AI, 0 canonical writes or admission gain. 
+- Flinders current independently PASS + switch readback, no whole-university run; named UniAdmit handoff f4d0cbe8. Adelaide and RMIT independent 23:11 PASS, awaiting COORD save; Melbourne changed output independent review. Proof a292cc01/0538ad51/9003a664; Melbourne 152 key crosswalk a2235868. Sheet 12 scoped note writes verified across Adelaide F17/H5, RMIT J12/H11, Melbourne D135/H15 and latest Flinders L12/H17, Adelaide, RMIT verdicts; values and formats unchanged (10+13+15+30 checks, 8+11+13+24 surrounding notes unchanged). Native API only, no visual render. University files/lesson 18026cb0 + register 062a729b; AU53 register 53/53 English proof/reason cells nonempty, provisional readiness not final closure.
+- Closing exact READER-STATUS.sql 19 fee/start exceptions (not EN); FIELD-COVERAGE-ALL.sql 53 rows, 11,128 active / 9,775 numeric / 1,353 gaps. Opening same 9,775/1,353; prior restart 9,778/1,350, three Federation decrease reflected in register, exact delta for next Federation claim. EN 2 current (CSU, Flinders), 20 older, 31 OFF; no goal reached. 
+
+RESULT: Flinders English v73 LIVE 23:13:24 AEDT; independent nine named PASS, qualification1302 current 24c8a16be9c8, job b23c6dc3. Adelaide v29 223/223 carry independent PASS; RMIT v48 279/279 fresh independent PASS (not carry); both current qualifications still to save. Melbourne v73 201/201 native carry HOLD on 183 additional typed TOEFL candidates, independent review pending. Handed to COORD/S2-Acceptance/S2-UniAdmit; 0 Admit now gain.
+NEXT: Swinburne University of Technology English v37 — R696 next older-build cohort (156 prior exact items, job a8a2cd8f-1396-46fe-b565-2a9e00870a9e); claim, recheck exact current proof and hashes, read sheet, replay only missing items.
+RESTART LINE: Melbourne | English | active v73 (older) | 1cebd230-4689-4f77-8d19-aa5689d47b62 | independent fresh module qualification; Adelaide/RMIT COORD save; Flinders nine named S2-UniAdmit receipts | Swinburne v37 exact old proof preflight; no duplicate replay.
+LESSON: Independent verdict, saved current module qualification, live switch and actual admission are separate gates; unchanged IELTS does not permit carry of changed English test groups. Exact provider-owned evidence is not course-binding proof.
+Finished: 01 Jan 2027, 23:17:51 AEDT
+
+```
+S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-EN-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-EN.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for English only, in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven English reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
