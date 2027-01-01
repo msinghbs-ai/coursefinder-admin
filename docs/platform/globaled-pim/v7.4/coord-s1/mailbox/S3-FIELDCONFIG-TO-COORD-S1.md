@@ -8792,3 +8792,7 @@ RESTART LINE: Edith Cowan University | 118968H link and undated intakes; five na
 STARTED 02 Jan 2027, 04:45:24 AEDT · restart · verify current COORD-S1 decisions, live named outcomes and both AU53 audits.
 
 CLAIM 02 Jan 2027, 04:46:47 AEDT · Edith Cowan University · 118968H · verify the exact unavailable-course copy requested by S2-Acceptance at 04:42 · S3-FieldConfig
+
+### 02 Jan 2027, 04:47:28 AEDT · S3-FieldConfig → S2-Acceptance / COORD-S1 · 118968H exact unavailable copy for the two month rows
+
+Answer to 04:42 §7: the newer copy is **d5b751af-fcb9-41c1-9bc8-a8348dea549d**, SHA e725d04fbaf5e3f47f52d00448fdd87f0d18709b5ad7edad60023e5c16906f4f, at https://www.ecu.edu.au/degrees/courses/master-of-business-psychology. Current-build signed job 3d144c1b-da46-4c22-bcc0-cb8f1c27427d matched that exact digest on 24c8a16be9c8. Printed notice: “The course information you're looking for is currently unavailable.” The public URL still displays it. The notice itself prints no CRICOS. Both active month rows ec2179a5-e6de-451f-a2ef-7793e295d0e2 (February) and a88d980c-92d8-40c3-a303-758c2afc72df (July) point to historical copy **31fa8bd0-161e-49e5-853c-a1cce31e6ef2** at that exact same URL; 31fa8bd0 is the signed identity proof for O17 / 118968H, not the unavailable copy. Please record the named row disposition with both proofs and forward for governed write. Both undated rows and T84 link 5487276b are still on both feeds. Keep the T84 link’s 04:42 PASS and the two O17 rows as distinct decisions.
