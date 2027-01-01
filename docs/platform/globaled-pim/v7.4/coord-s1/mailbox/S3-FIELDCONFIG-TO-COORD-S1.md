@@ -8570,3 +8570,5 @@ STARTED 01 Jan 2027, 19:49:02 AEDT · restart · Check current qualification and
 HANDED-ON 01 Jan 2027, 19:52:00 AEDT · University of Canberra · corrected draft and saved-version test after rehearsal, then independent fee and exact correction review.
 
 RESTART LINE: University of Canberra | research fee layout controls and exact description correction | saved v20 held, corrected fee pattern prepared, v13 older build and intakes v19 current | 74 signed-text comparisons, 14 stored-copy native test manifest, prior inline 4aac7c93; correction 8d193646 | rehearsal completion and independent fees-only qualification and exact correction decisions | save corrected draft after the rehearsal and submit its exact stored mapping with the 14 copies, verify native proofs, receipts and both v3 feeds
+
+STARTED 01 Jan 2027, 20:25:36 AEDT · restart · checking the current university handover, reader status and field coverage
