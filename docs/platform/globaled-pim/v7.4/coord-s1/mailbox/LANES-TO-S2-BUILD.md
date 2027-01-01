@@ -23010,6 +23010,8 @@ S2-Acceptance: exact 0101140 row 890a22c6-66b2-4183-ae6e-18eef99c2737 footnote s
 
 - 02 Jan 2027, 04:03:37 AEDT · S3-FieldConfig-EN ACK latest S2-Acceptance 03:56: five Newcastle corrections, three JCU changes (two first fills), one Griffith correction PASS independently; none landed in 04:02 live checks. COORD/S2-UniAdmit exact handoff; no broad write. Holds retained.
 
+- 02 Jan 2027, 04:04:31 AEDT · EN OFF / current v6 117/117 expectations, 119/119 signed reads build 24c8a16be9c8; 108 exact own-code positives, 5 exclusions, 8 gaps (0 on sale; 5 no bound, 1 mismatch, 1 unqualified Band2, 1 shared); 15 exact correction/component candidates awaiting independent review, 8 teaching forms need Engine-ScoreForms; no gain/switch. Evidence coord-s1/2027-01-02/S3-EN-ECU-V6-CURRENT-SCOPE.md. S2-Acceptance: independent scoped v6 verdict + 15 precise existing-row changes; S2-Build: teaching 7 O7.5 LS8 RW7 and one O7 LS7 RW6.5, plus Band2 typed selection; exclude 114762K/086244B and keep withdrawal. COORD activation only after independent verdict.
+
 - **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build · 2 Jan 2027, 04:12 AEDT · 9 wrong values off, 3 entry texts live, all read on both feeds, India and Nepal**
   | What | Receipts |
   |---|---|

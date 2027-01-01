@@ -1,0 +1,57 @@
+# ECU — English v6 exact current scope
+
+02 Jan 2027, 04:04:19 AEDT · S3-FieldConfig-EN · claim 67 · OFF pending independent S2-Acceptance and COORD save/switch. No production changes.
+
+- fields_v1 job `8dcbddfd-659c-4963-86fc-1b661cdb4c6b`: 119/119 results, build 24c8a16be9c8, same evidence SHA; 117/117 saved v6 expectations match (113 numeric + 4 expected empty), plus two separate gap controls. This is case agreement, not blanket admission: 108/113 selected positives meet own-code singleton, international and typed quote/group gates. Exclude 0101857, 0101858, 083819C, 092815K, 117364M (no singleton own code and/or unavailable; last three explicitly unavailable). Empty cases 098287C and 074171B are reader misses on teaching form, not absence; 083400G sibling and 096859K China code mismatch. Extra controls: 105572B null; 121431D typed 6/all6 but belongs to 107636H only.
+- Signed current text: `78e1b752-7b63-48df-823a-0e12f37ec62c` (25 new), `e3c05771-f33c-4e85-b943-940872195837` (3 reused), current identical SHA; use source IDs below. 145 new stored-page reads estimated US$0.0725; 0 capture/AI/admission, no switch or gain. No qualification awarded by configurator.
+
+## Exact 8 numeric blanks (0 on-sale)
+|CRICOS|Course ID|Both direct and policy preview stop / reason|
+|---|---|---|
+|0101900|371639c7-9582-4032-bb86-14194de73e4f|NO_BOUND_PAGE; study abroad duration identity unresolved|
+|017465E|a69b4cd7-8383-4760-b312-fc23194e3962|NO_BOUND_PAGE; separate study abroad duration/code|
+|069931J|817dbd7b-9624-411b-8311-0a31ea70a089|NO_BOUND_PAGE; C23 redirects, no own code|
+|085258D|685294ff-3a20-46d8-85ba-77512afe99c2|NO_BOUND_PAGE; joint ECU home own-code unavailable|
+|085259C|41375c7d-653d-4d4f-b219-a029a32824d9|NO_BOUND_PAGE; joint ECU host own-code unavailable|
+|096859K|902b744c-e80d-4b1b-94a3-3f58df37af57|IDENTITY_NOT_THIS_COURSE; China J88 current code 119502A; lifecycle decision needed|
+|105572B|3540c535-7bd8-4a68-ae57-4dfd0c7d10bf|MAPPING_VERSION_NOT_QUALIFIED; own course Band2 selector and central signed numeric policy, missing typed group|
+|121431D|7bea87b8-8c8d-4697-9793-f8b89ad7948e|SHARED_PAGE; page code 107636H, previous withdrawal 466564; do not restore|
+
+105572B: course evidence aacfae0b-30f8-44d4-923b-c949b029c977 selects English Band 2 only; central a65d45f0-b7ef-4976-8776-f8ff5ddc7ee7, signed text job 3625c905-d04f-4284-80a6-468d4feb63c1 1/1, IELTS Academic overall 6/no individual below 6; PTE 52/all50 and OET B/350 each separate. No typed combined proof route; no fill. Exact policy scope independent review required.
+
+## Exact v6 correction/component candidates (15; independent review before writing)
+|CRICOS|Course ID|Existing row|Live IELTS|Typed expected IELTS|New evidence|SHA|Previous evidence|
+|---|---|---|---|---|---|---|---|
+|055462D|560104a1-6a5d-49fe-8186-150cd283090b|761f21c8-4cd6-4d21-a9f0-c4708b03c192|6.00 {}|6 {"reading":6,"writing":6,"speaking":6,"listening":6}|b5e03e4c-bf93-4ff8-8562-ab91a4b6c55b|a03a546117dfbe9c543346a0f72f5bd8d1d99100ad0cc3c2d3409403b231ffea|0ab8f75d-b2ff-4801-830c-26672a95554c|
+|055463C|b9164e11-ec03-435b-a492-80d68a534363|c4490a72-93c9-40e1-9857-fd4b15c32d11|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|d00b871a-96ab-40b2-9612-6bf4a745f601|b0af4062714a4430cd3ee0c559c93f6e60d90401b9a66917651752da849b8985|8cd93f90-1690-43da-aec6-7d46ac811e08|
+|077132G|1d815508-0562-47fa-85bd-9baab5abe7da|394d4d2e-9fc1-4e32-b2e7-8e74cd46b5ca|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|f1d6ae78-b169-4ed9-b3b0-7c6dba71ea5d|54f938813ab021da8baf3eb8e25bf1fd5c0dbcf36d825e3b9f092e84ec876fcc|eb16589c-0c2b-4bef-b4ce-840a473effc2|
+|077135D|53ce0351-fd63-4031-96de-8a2ce6bd1045|077c8150-a74e-416d-aade-14a28426ca98|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|f861e633-ccd6-4598-9893-ff5e9d36e5a5|dbb499f8a803e5630d419c0281dbe4bbe4af3efc4100dd332af1dfdbf6f3e3bf|02894d06-407f-4d0f-868c-816f95e39293|
+|091870M|cad565de-337b-4971-a5cd-ba1f3298fa34|f2477d1e-ce40-40e6-bc72-ee8aff4d172d|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|82f604df-ed8f-4b95-859b-ba236b36322f|0b434d6ce69095e4599808e559679682d319ffc6e0e2c0df5b2c82d86eb20e38|20647e10-2700-4c42-ab0e-59e505430153|
+|092816J|3c56f818-984e-42ca-87d2-1d1f4850a26d|4681346e-fed4-40e0-b93a-d3d7f1ad04c7|6.00 {}|6 {"reading":6,"writing":6,"speaking":6,"listening":6}|cb797728-899a-4ff4-a439-3e7222676193|c90eaaa2d7d5cb2b33d72a6d3f5950e444938e4e06c51f049ebe7e53308d7e00|2ffbf33a-2a24-4b06-a1c2-68a479df1d82|
+|097272G|ec66745b-80cc-4a0a-98b3-c7a8b89c0a9f|78978893-79cd-487b-8b8e-14c7b8123b51|6.00 {}|6 {"reading":6,"writing":6,"speaking":6,"listening":6}|36d7c07f-edad-4f86-bc88-43ed3943e2fb|6c98977cee1dc0e372fccfa048fa5608c0a8471382f04ee0fafc2ad3e8dac573|cee2bd18-eee6-4082-a473-badfd173103e|
+|097835K|a1621361-ad99-49f2-b799-33243002df94|2f5fb9ef-1740-45d9-bb43-74056d5e36f1|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|e335af6d-ff62-495a-9b8c-72c68d04fea9|0ac3dcca4447b9075653ebfa3cccbb7af7cd85c58ba7f1f2f0949130a8ebf86a|4b0da3fe-752d-4323-b4e5-374b7bf1229e|
+|099201F|5f7d76e2-7f3c-4820-9088-0fe7c81539ee|f05c3b02-803f-4bf3-b341-bd7d79c97d96|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|4082db11-def9-4aad-971b-843e049f71cb|21c9b261b2d6b607d3aafcf5eec82803b4f08a870d6469ba041fbaf3bd8647b3|e2290306-094c-4a58-80de-bc4d40ed58ad|
+|099202E|99cd0e1f-a29d-463f-a180-7b73b886944e|3bfd8a9b-db09-458d-a016-d949d371d2f9|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|3be58f3e-ac70-4a5d-9c26-fe8fe71fd84f|a71dff073c9d89d30e8c37afcdac4816bc41e1ea6a091c33ce36336e0dac4d36|3eac3056-eee5-49ee-bd78-37481709c299|
+|099362M|1f8f984c-3246-4b4d-b153-0539426b3e16|9fa36915-098f-401e-ae6f-0c4ef0ae2c53|6.00 {}|6 {"reading":6,"writing":6,"speaking":6,"listening":6}|a834f417-f027-4dda-9b60-38136eda1967|5304793fa5100b0f4ec1aefc0023487b0603ef83198a30f44e121ee31127fea2|7a351b4d-757c-4428-b8c7-c6402fb22f54|
+|105882K|9edab4f4-a622-4dd4-b4ed-2eee97feebda|278669cb-5f53-4b1f-a02d-c4492da0ac91|6.00 {}|6 {"reading":6,"writing":6,"speaking":6,"listening":6}|3c020f88-2512-400d-9eea-4e112c863ede|b5b822f49f9cb50d340fd470c80407e55bb2c45f3090199cb23a9b43744da0e9|c3090c02-aab4-4483-abc5-95be44f98680|
+|106397D|f3169cb3-7b3e-4a87-9988-9f1df53d1fe2|19a15c49-e399-4444-af52-2de747be8dc3|6.00 {}|6 {"reading":6,"writing":6,"speaking":6,"listening":6}|56cf6b1a-0266-4266-9bf3-5b8a8fd50908|9185a261cabf27763789f1e0494c3e014d8391f6a1a65b153047293e2504773e|2fba07cb-14f2-4cf8-b346-f257d8b6a676|
+|108847M|1f2785a7-c06f-4c11-858f-f4b36cb8c2e8|13dffee3-7866-49dc-8cd8-7bd1b8c3ba54|6.00 {}|6 {"reading":6,"writing":6,"speaking":6,"listening":6}|9c7dd3a9-367b-41eb-b2f9-d0576f096481|984ce727464021a7a03b4abd9690ffeb7962418449e1a8a4190d5ed0d86800a4|651b6e3d-adde-4ddb-ae64-23b091a244a4|
+|121310B|60181a73-9a67-4c4b-ad33-bc8830f1d6ed|c2fd61bd-2e74-42cc-a268-1dc1ca343c9f|7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}|7 {"reading":7,"writing":6.5,"speaking":7,"listening":7}|8d7cb413-46c7-4120-86a0-b332bfbc4009|adc66fe8247982582f980802d4cd86ad05395f677610c6af63cab01f1094232a|d7385da9-72e0-43b0-9174-98a9f58c6423|
+
+Eight nursing/midwifery exact code sources require O7 R/L/S7 W6.5, not all7. Seven component completion candidates require O6 each6, not null skills. Request named scope only, never overwrite without distinct independent verdict and authorised writer.
+
+## Teaching form owner S2-Build — not v6 typed proof
+|CRICOS|Course ID|Existing row|Live IELTS|Current text target / hold|Evidence|SHA|Previous evidence|
+|---|---|---|---|---|---|---|---|
+|074168G|14de089d-c96d-4a16-9e13-8434683fb4f6|a0f6bf86-a0f2-4b8d-a903-f2db7a537375|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|O7.5 L/S8 R/W7|489e1000-5cc5-4770-b45e-0ce9f79e018e|c1732461f29c22255a938c1b624eb384eebdc82a122e7979b96c68d25b8192a6|35fc7fb2-c997-490f-b174-76d8ea5cfd32|
+|074169G|6dc35792-0cb7-4a10-a451-38a54633db27|2d7d682c-0448-4505-a125-dcffb23ae41f|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|O7.5 L/S8 R/W7|f8ef9f36-51f6-48db-8b1f-f24278a28636|a598dbb9b49c54d3d5c8806a086bddec065939c51566231f088642e136bdbf89|140f0256-fac8-4e75-aaf6-4407b0432e5a|
+|074171B|2a9b0ce6-04eb-4030-97fe-18f209ace4dd|85e32be2-1bc3-4bd2-bd0f-f70eae8681ac|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|O7.5 L/S8 R/W7|de5ef8ae-a258-4768-92c5-8386ca5521e2|0e40d535630379cb9a66ad95098ba76cf28892b18d4b357ff3173e67c035e449|62a66dc9-2fa5-4f22-a72d-b3d372b0a675|
+|086244B|fbd8ea85-8bcd-47e7-9cbf-88a1aad89201|ff0b2f89-2893-4c6e-8801-e9e0ce6cc20a|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|HOLD: unavailable/no code/conflicting groups|5d94b08b-c34c-49bc-a3d6-d15c934a35a4|7e72d6088a4b99a4910545128b296d24ad74fb199cd686cb307d2a11f3e7a49a|46c96007-d74b-44b3-93ef-904a77f961a8|
+|098287C|b6fe404a-7421-47e7-befd-63052cae4bf2|2eddeabd-daed-43ec-95c3-a3ddf705e8a7|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|O7.5 L/S8 R/W7|436044fb-503b-4199-bdc1-354d73f541ef|57485b2375c2ab573a721d053aae2564f56972e9a081663847eaae90d73ba8c5|a05fb58f-66f7-4c56-9e59-963ef9bc205e|
+|098288B|49300ea3-ba40-49d7-9a4b-950b779dfc39|fd95c689-4f86-40f9-a8d7-da4a3af2a401|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|O7.5 L/S8 R/W7|5cac1b2b-8c63-4c0e-b9e6-142301708b07|09fd2abf8aa1792cba40c97beeb358fa48be7491f52ec693974554e76cbc7ad8|c2b62aa6-e3e6-413d-9dbc-dc658d2ac65f|
+|098289A|686220fa-c39f-4796-b927-4f64efa266ce|f4afb554-9153-4334-93c5-9511d1d6ce11|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|O7.5 L/S8 R/W7|e3fb1163-da62-464e-9d31-960d4bf0700b|171d4ddc352b7ba8ab706008577fc0b802ff4a49b87a5a7e831c9d07b10ce755|9f27561d-a21e-455d-bd44-64c7425c3ea7|
+|114761M|46a464d2-aff6-4262-bed1-916343aa1aed|9a6a50c7-ea8f-43ed-8701-48b8b9bf07db|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|O7.5 L/S8 R/W7|2bb31c63-63cf-4d0c-aed9-51491dbc281f|189d50f1506b3832285fc16c94e460b36e557f57473a68d62934b4dc7d9dc624|30460d76-b9b4-4aa9-b1df-b0919739fdc6|
+|114762K|c6893d96-8e6b-425f-8699-728f3c3a4c7b|47a99a67-4379-4054-a5c5-bd212f76f279|7.50 {"reading":7,"writing":7,"speaking":7,"listening":7}|HOLD: explicitly unavailable/no own code|a6dd3c02-fa59-426a-8d92-085cb1f99cff|be38c9e97db32dc2b394002dc3e775030c91291a614b0ea0c12668fc283dc045|37572dcb-e449-44ce-9c37-053a4540bbac|
+|117519H|3a527750-ca7d-4e18-985d-dda3693b8ff4|efc1e412-f772-46ed-8ffd-f42c9996cc5c|7.00 {"reading":6.5,"writing":6.5,"speaking":6.5,"listening":6.5}|O7 L/S7 R/W6.5|58a8558e-140d-4c34-a006-4f1f0bc301e1|0d741d3824019373a4ceab6940c462ac9cebf909cf353172ba26f29c4ffebede|65724129-821a-4dde-9897-bfc7d139396c|
+
+Seven explicit international teaching forms (074168G, 074169G, 074171B, 098287C, 098288B, 098289A, 114761M) say average 7.5, no score below 7, speaking/listening 8. 117519H states O7 LS7 RW6.5. Exact source groups, not generic scalar fallback. 114762K and 086244B must remain excluded. Route named English-ScoreForms; S2-Build to prove held-out and negative control, S2-Acceptance independent; COORD only save/switch; S2-UniAdmit only exact authorised keys.
