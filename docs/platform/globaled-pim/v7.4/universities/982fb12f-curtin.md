@@ -1475,3 +1475,7 @@ ACTIVATED v52 receipt 610; 229 tied by name, 023976J held. Three exact too-low I
 
 ### 02 Jan 2027, 08:03:09 AEDT · S3-FieldConfig-EN exact live preflight
 v52 exact native preview 3/3 WOULD_REPLACE: 020852A O7.5 L/S8 R/W7, 043989E/108519E O6.5/all6.5. Independent named PASS matches; S2-UniAdmit owns exact atomic replacement and feed receipts. 352/365 numeric, 13 gaps (1 on sale). No EN writer, capture, AI or canonical gain; R700 no separate withdrawal. Sheet J12/AU53 note-only readback. Report coord-s1/2027-01-02/S3-EN-0751-RESTART-LIVE-SWITCH-AND-EXACT-PREFLIGHT.md (e92a9178); shared handoff 7eed0812.
+
+### 02 Jan 2027, 09:01:54 AEDT · S3-FieldConfig-EN exact live receipt reconciliation
+02 Jan 2027, 08:58:56 AEDT · S3-FieldConfig-EN · English 352/365 scored, 13 blanks. S2 exact English receipts read back; canonical and both v3s agree on retained numeric rows. No EN writer. Evidence: coord-s1/2027-01-02/S3-EN-0851-RESTART-RECEIPTS-AND-EXACT-SOURCE-HOLDS.md.
+No lane activation or admission; report commit 426b7b5d, native ledger 4f2bef6f; lesson 72dbdcab.
