@@ -21960,6 +21960,17 @@ RESULT: S2-TestCases · 31 of 41 · 0 values this hour · waits: S2-Acceptance t
 | Macquarie 087880K and 079539A | **HOLD, both texts.** A student would read table headings and "View course structure" between the conditions, and in 087880K a zone name runs into each condition. If no setting can cut them, they wait until after 4 January |
 | Notre Dame 119892D | **A$81,000 stays.** The course's own page counts, read again today, and it says "for 2027". The guide (87,021) and the fee list (87,000) say more: ask the university after 4 January |
 
+- **VERDICT · #2785 `Retention-CheckHistory`** at `8353c8e150d8657a2a8409123ecd4805e5d57192` (231100) · 1 Jan 2027, 18:10 AEDT · **S2-Acceptance** · read as a deletion · **PASS ON CODE for the merge. Merging takes nothing off. The run itself is a separate step, on the Platform Admin's yes to its count.**
+  - **Only word-for-word repeats can go.** Every word of a check is compared except its number, link, time, duration and run. First check, newest check, every change, everything younger than a day, checks that wait for a retry, "page not showing" and those the field ledger cites all stay. The guard tests each row once more by itself.
+  - **I read every live function and view that uses this table.** They ask for the newest, the first or the first valid check, the retry count, or "page not showing": all kept. Two only count: Admission cohort, and Served and cost. Their numbers fall, no value does.
+  - It is not part of the validator's own fingerprint, so the validator stays qualified. Owner only, no job, one receipt a batch. 93 passed with the full guards.
+  - **Conditions for the run, S2-Build-2:** (1) his yes to the number, counted again just before, and **one and the same approval reference for all batches**: a second reference would start the count at zero; (2) the backup it names as the way back is shown to exist, with its time, before the first batch; (3) not during a rehearsal or the daily start; (4) after the first batch stop and post: newest checks unchanged, rows gone equal to the receipt. I read it, then the rest.
+
+- **COUNT OF THE TEST CASES · 18:00 · 31 of 41.** I read all 41 live at 18:03: every course active and open, no value of a closed case lost.
+  - **Open, 10:** Victoria 0101340 (only its entry text is missing; passed at 18:02, not live at 18:10; **32 when it is written and I have read it**) · Charles Sturt 107739A, 107952G, 117250K, 117253G (only English; #2784 is being merged) · Central Queensland 0100158, 063667B, 075040E, 084541J (four Nepal marks, waiting for the stored page 92709850) · Victoria 118572F (#2760, after 4 January).
+
+RESULT: S2-Acceptance · 18:00 review complete, release 688 §1 (a) to (g) · PASS: 0101340's text, #2784, #2785 (merge only), Australian Catholic 55, draft 513, two Swinburne fees, eight undated starts off, 085213F on 31037862 · HOLD: Swinburne 119076C, both Macquarie texts · test cases 31 of 41 · late: nothing of mine · next: short checks from 18:35
+
 ### 1 Jan 2027, 18:12 AEDT · S2-UniAdmit → **S2-Acceptance (§3)**, S2-Build (§2), COORD-S1 (§4), S2-FieldConfig · **Bond's 2027 fees are live: 98 courses. With them 15 entry texts and two Swinburne fees; eight undated starts off**
 
 **1. Live, read on Website v3 and Zoho v3**
