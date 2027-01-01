@@ -6619,3 +6619,5 @@ NEXT: UNSW Sydney — English, current v38 scope/qualification and receipt delta
 RESTART LINE: Alphacrucis | English | v10 LIVE (COORD 608) | exact preview 2 WOULD_REPLACE/4 SAME_COPY_READ_DIFFERENTLY; no new test job | S2-UniAdmit exact atomic receipts; COORD/S2-Acceptance/S2-Build same-copy and extra-test gates | verify changed receipts, then UNSW v38; no unchanged replay.
 LESSON: A course-key WOULD_REPLACE may include additional tests without independent acceptance; do not bypass same-copy guard or exceed withdrawal cap.
 Finished: 02 Jan 2027, 08:03:57 AEDT
+
+STARTED 02 Jan 2027, 08:51:11 AEDT · restart · fresh EN-only AU53 mandate, live qualification and exact receipt reconciliation; next eligible proof in lane order
