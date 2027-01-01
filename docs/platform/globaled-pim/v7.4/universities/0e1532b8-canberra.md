@@ -1443,3 +1443,21 @@ Exactly two active Canberra courses have a nonblank canonical address different 
 Native current-year link preview returns 42 proof rows, zero eligible; 24 link gaps have no applicable proof row or a pending Layer 4 result among the previously recorded groups. 054178E remains linked to copy 338ddcc1 in the reader and carries the wrong-description text in canonical and both feeds. 098429E remains pinned to 25bb6a06, which proves its true owner 071684A. No withdrawal receipt and no matching bind_copy event. The existing COORD-S1 referral remains exact; 496070 and 496071 already cleared their public links. AU53 remains 51 exceptions across 53 coverage rows; Pilot open PRs 8. Canberra 2027 A1 and Field Configuration AU53 I21 notes verified; entry tab read. Zero captures, reader submissions, activations, withdrawals or admissions.
 
 University of Canberra | v13 fees, exact description and stored link bindings | fees v13 older build, starts v19 current on 24c8a16be9c8 | fee job 5f46bef9, correction 8d193646, dated source controls e08e0e09 and 5134eef8 | independent fee qualification and governed correction route from COORD-S1 | verify receipts and both consumers, then review a current international source for remaining course gaps
+
+### 01 Jan 2027, 17:28:22 AEDT · S3-FieldConfig · Canberra official 2027 research fee schedule
+
+READER-STATUS 51 exceptions; FIELD-COVERAGE-ALL 53 universities; Canberra 182 active, 128 links, 74 fees, 105 dated-start courses. Confirmed 24c8a16be9c8 and 2027 reporting. Fee v13 remains older build, intake v19 is current. No 054178E withdrawal receipt. Both sibling pins remain bound. Pilot open PRs 8.
+
+Found the university's [2027 international research fee schedule](https://www.canberra.edu.au/content/dam/uc/documents/future-students/ssaf/2027%20Research%20Tuition%20Fees%20for%20International%20Students.pdf) through its graduate research fees page. The International Course Guide 2027 is a different source; its fee column says 2026. The research page describes semester billing and the PDF labels its amounts annual rates. Rendered both pages; page 1 has nine single-price course-code rows, page 2 two single-price rows plus MXP001.1 with separate low/high tiers. No amount or currency was inferred from a billing interval.
+
+| CRICOS | UC code | 2027 live annual AUD | 2027 official research schedule annual AUD |
+|---|---|---:|---:|
+| 055937G | 861AA.2 | 28,500 | 37,500 |
+| 097118F | 380JA.2 | 28,500 | 37,500 |
+| 102575A | MXP001.1 | blank | 37,500 low cost / 49,000 high cost |
+
+Both first two codes match the provider local code and versioned current course URLs; canonical and both v3 IN feeds agree on the existing amount, year and basis. Exact active fees a4a3e0b4 and cd039422, prior evidence 2f5fa47f and 09c69881. Treat as conflicts for independent review, not automatic replacements. MXP001.1 has no proved offering-to-band assignment; no single amount. The rendered schedule also has gap leads 927AA.3, 958AA.3, 303JA.2, 254HC.2 and 254LC.2; establish exact active registration and offering scope separately. Preserve case holds.
+
+Capture d8447fee stored original PDF ed06d281-f3db-4a96-b120-02efc68fcd7e, SHA 24200bb1ed89c83d0ef8228474de9eecdd169578628d4fceeaceddf1773449c7. Crawl ledger charged one credit and plan balance moved 37888 to 37887. Close receipt f682f77f reports zero Firecrawl units in its own window; record the explicit crawl credit. Signed pdf_tables job 2baf8ee5 on confirmed build finished 1/1 via reuse, matching evidence hash. Its text contains 5,142 control characters and no readable annual fee heading. The visual source is legible but this signed result does not support automatic admission. No source registration or fee write. Exact independent referral 0d0d202c. Two register notes verified and entry tab read.
+
+University of Canberra | research fee conflicts, fee v13 and exact description corrections | fees v13 older build, intakes v19 current on 24c8a16be9c8 | PDF ed06d281/2baf8ee5; fee job 5f46bef9; description 8d193646 | independent 2027 fee source and exact disposition, fee qualification and governed correction receipts | check review of 055937G and 097118F, signed reader eligibility and approved correction receipts before any write; verify both v3 feeds
