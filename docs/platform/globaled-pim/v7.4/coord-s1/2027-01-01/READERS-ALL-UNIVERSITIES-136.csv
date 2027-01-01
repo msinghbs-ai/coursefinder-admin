@@ -10,7 +10,7 @@ AU,university_college,SAE University College,141c895b-9fd5-4c10-9427-bf457593de3
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,fees,OFF,S3-FieldConfig-2,,
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,starts,v3,,on,
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,english,OFF,S3-FieldConfig-EN,,
-AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,entry,OFF,S3-FieldConfig-AE,,
+AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,entry,OFF,S3-FieldConfig-AE,,"42/51 stored courses; historical page_text only; current entry not proven; draft candidate after current source review; target 2 Jan 09:30 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md"
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,fees,OFF,S3-FieldConfig-2,,
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,starts,OFF,S3-FieldConfig,,41 bound start gaps. v2 states dates are set by teaching colleges. Check the relevant college calendars before assigning an outcome.
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,english,OFF,S3-FieldConfig-EN,,
@@ -22,7 +22,7 @@ AU,university_college,"Australian College of Applied Professions, ACAP Universit
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,fees,OFF,S3-FieldConfig-2,,
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,starts,v8,,on,
 AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,english,OFF,S3-FieldConfig-EN,,
-AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,entry,OFF,S3-FieldConfig-AE,,
+AU,university_college,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,10,10,6,9,8,7,entry,OFF,S3-FieldConfig-AE,,"10/10 stored courses; historical page_text only; current entry not proven; draft candidate after current source review; target 2 Jan 13:30 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md"
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,fees,OFF,S3-FieldConfig-2,,
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,starts,v6,,on,
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,english,OFF,S3-FieldConfig-EN,,
@@ -30,7 +30,7 @@ AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,fees,OFF,S3-FieldConfig-2,,
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,starts,OFF,S3-FieldConfig,,Two bound start gaps. v1 has no dated rule. Inspect both own programme copies for 2027 starts and check the official calendar.
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,english,OFF,S3-FieldConfig-EN,,
-AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,entry,OFF,S3-FieldConfig-AE,,
+AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,entry,OFF,S3-FieldConfig-AE,,"2/2 stored courses; historical page_text only; current entry not proven; draft candidate after current source review; target 3 Jan 12:00 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md"
 AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,fees,v43,,on,
 AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,starts,v56,,on,
 AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,english,v54,,on,
@@ -174,7 +174,7 @@ AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,fees,OFF,S3-FieldConfig-2,,
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,starts,OFF,S3-FieldConfig,,48 bound start gaps and 17 unbound. v10 has no 2027 calendar or start rule. Inspect course and official calendar evidence.
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,english,v10,,on,
-AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,entry,OFF,S3-FieldConfig-AE,,
+AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,entry,OFF,S3-FieldConfig-AE,,"103/126 stored courses; historical page_text only; current entry not proven; draft candidate after current source review; target 2 Jan 00:30 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md"
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,fees,OFF,S3-FieldConfig-2,,
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,starts,v34,,on,
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,english,OFF,S3-FieldConfig-EN,,
@@ -202,15 +202,15 @@ AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,2
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,fees,v5,,on,
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,starts,OFF,S3-FieldConfig,,16 bound start gaps and one unbound. v7 has an empty start pattern. Check member-college 2027 calendars and exact course applicability.
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,english,OFF,S3-FieldConfig-EN,,
-AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,entry,OFF,S3-FieldConfig-AE,,
+AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,entry,OFF,S3-FieldConfig-AE,,"16/17 stored courses; historical page_text only; current entry not proven; draft candidate after current source review; target 2 Jan 11:30 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md"
 AU,university,USQ - Sydney Education Centre,58238b5c-07df-4140-b90f-0280f925f0c7,9,6,0,0,6,0,fees,v9,,on,
 AU,university,USQ - Sydney Education Centre,58238b5c-07df-4140-b90f-0280f925f0c7,9,6,0,0,6,0,starts,v9,,on,
 AU,university,USQ - Sydney Education Centre,58238b5c-07df-4140-b90f-0280f925f0c7,9,6,0,0,6,0,english,OFF,S3-FieldConfig-EN,,
-AU,university,USQ - Sydney Education Centre,58238b5c-07df-4140-b90f-0280f925f0c7,9,6,0,0,6,0,entry,OFF,S3-FieldConfig-AE,,
+AU,university,USQ - Sydney Education Centre,58238b5c-07df-4140-b90f-0280f925f0c7,9,6,0,0,6,0,entry,OFF,S3-FieldConfig-AE,,"6/9 stored courses; historical page_text only; current entry not proven; C6 336/337/338 exist unreviewed; reuse and prove; target 2 Jan 15:30 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md"
 AU,university,UQ College Limited,4d6daad6-d58d-43b3-ad22-9a5571aa4048,4,4,2,3,4,0,fees,v6,,on,
 AU,university,UQ College Limited,4d6daad6-d58d-43b3-ad22-9a5571aa4048,4,4,2,3,4,0,starts,v6,,on,
 AU,university,UQ College Limited,4d6daad6-d58d-43b3-ad22-9a5571aa4048,4,4,2,3,4,0,english,OFF,S3-FieldConfig-EN,,
-AU,university,UQ College Limited,4d6daad6-d58d-43b3-ad22-9a5571aa4048,4,4,2,3,4,0,entry,OFF,S3-FieldConfig-AE,,
+AU,university,UQ College Limited,4d6daad6-d58d-43b3-ad22-9a5571aa4048,4,4,2,3,4,0,entry,OFF,S3-FieldConfig-AE,,"4/4 stored courses; historical page_text only; current entry not proven; draft candidate after current source review; target 2 Jan 17:00 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md"
 NZ,wananga,Te Wānanga o Aotearoa,ea0f4e14-e790-4c62-886f-3ec5bc040b4a,86,86,0,0,0,0,fees,OFF,S2-FieldConfig,,
 NZ,wananga,Te Wānanga o Aotearoa,ea0f4e14-e790-4c62-886f-3ec5bc040b4a,86,86,0,0,0,0,starts,OFF,S2-FieldConfig,,
 NZ,wananga,Te Wānanga o Aotearoa,ea0f4e14-e790-4c62-886f-3ec5bc040b4a,86,86,0,0,0,0,english,OFF,S2-FieldConfig,,
