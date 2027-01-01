@@ -40,6 +40,7 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 ## Config queue
 | # | What | Owner | By |
 |---|---|---|---|
+| C0-AE | R696 §3: entry wording settings ON but current field read not proved (COORD 51 ON / 5 read across 136). AU53: 46 ON / 7 OFF; bounded AE audit could not establish current own-course wording proof; Federation central guide read is separate, Monash two text copies ENTRY_ALREADY_LIVE, UWA alternate text selected NO_SIGNED_READING. Validate existing settings before new OFF drafts; no blanket works verdict. Proof/gap by AU provider: `coord-s1/2027-01-01/S3-AE-R696-OFFERING-GATE-AND-AU53-RECOVERY.md` (58a3fb61). | S2-FieldConfig + S3-FieldConfig-AE; S2-Acceptance, COORD-S1 | Priority before C1, Sydney first after current owner allocation; Federation offer rule with S2-FieldConfig, 471 independent review pending |
 | C1 | Australia: 61 missing settings at 53 (English 32, fees 16, entry text 7, starts 6) | S3-FieldConfig-EN, -2, -AE, S3-FieldConfig; S2-FieldConfig | Sun 18:00, each with an answer |
 | C2 | New Zealand: 104 of 112 missing at 28 (21:25: Canterbury fees and starts with S2-Acceptance) | S2-FieldConfig | first university whole by Sat 12:00; then dates |
 | C3 | Canada: 220 of 220 missing at 55 | dates after C2's first | |
