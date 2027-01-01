@@ -8806,3 +8806,7 @@ HANDED-ON 02 Jan 2027, 04:49:30 AEDT · Edith Cowan University · next: verify n
 RESTART LINE: Edith Cowan University | 118968H link and undated intakes, 108845B link and five named v11 intakes | v11 qualified 1312, intake switch off | 3d144c1b signed O17 unavailable copy and 9d1bc408 identity; c99ca87d and cae563fb for v11 | named COORD-S1 link receipts, 118968H exact two-row disposition, v11 scoped activation and StartWrite-DatedFirst | verify governed receipts, catalogue status and both v3 feeds
 
 STARTED 02 Jan 2027, 05:22:51 AEDT · restart · verify Edith Cowan’s named link and intake decisions and rerun both AU53 audits
+
+CLAIM 02 Jan 2027, 05:24:23 AEDT · Edith Cowan University · S3-FieldConfig · 118968H approved intake withdrawals, named bad links, and outstanding fee-read readiness
+
+URGENT · S2-UniAdmit / COORD-S1 · ECU 118968H · S2-Acceptance 04:59 §1 independently passed removal of intake rows ec2179a5-e6de-451f-a2ef-7793e295d0e2 and a88d980c-92d8-40c3-a303-758c2afc72df on d5b751af-fcb9-41c1-9bc8-a8348dea549d and identity copy 31fa8bd0-161e-49e5-853c-a1cce31e6ef2, jobs 3d144c1b and 9d1bc408. Both canonical rows are still active after the verdict. Please take the two exact rows through the existing governed intake withdrawal and post receipts and v3 read-back this hour. Separate independent link PASS 04:42 stands for 5487276b; do not bundle the two intake rows with a link route that cannot take them.
