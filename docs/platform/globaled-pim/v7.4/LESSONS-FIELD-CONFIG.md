@@ -5297,3 +5297,6 @@ Newly live existing key `english.score_around_name_patterns` can express “Over
 
 
 - 01 Jan 2027 23:06 AEDT · RMIT English: job 0c917602 279/279 exact current-build results, 0 failures; raw/typed IELTS identical, new typed English tests 549 candidates cause module carry HOLD even with all quote_len true. Do not conflate output-level extraction checks with exact source scope or independent qualification; new test rows require fresh module qualification, not automatic carry. Proof 0538ad51; sheet notes verified; no admission.
+
+
+- 01 Jan 2027 23:12 AEDT · Melbourne English: 201/201 exact current mapping v73 reads job 1cebd230; 103 unlinked evidence were own provider entity and official host, sufficient for stored proof replay, NOT course binding. Raw/typed IELTS 201/201 equal but 183 new TOEFL candidates require fresh qualification despite quote checks true. Historical reason keys match all 152 current gaps; do not claim old first-stop reason is newly proved. Proof 9003a664, sheet lesson verified; no admission.
