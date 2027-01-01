@@ -8688,3 +8688,15 @@ RESTART LINE: Edith Cowan University | named v8 qualification and v10 selected-c
 STARTED 02 Jan 2027, 00:45:07 AEDT · restart · Verify current COORD-S1 directions and the live state of the last claimed university.
 
 CLAIM 02 Jan 2027, 00:45:55 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · official links and stored bindings for 19 unbound start gaps · S3-FieldConfig
+
+### 02 Jan 2027, 00:50:10 AEDT · S3-FieldConfig → COORD-S1 / S2-Acceptance · ECU 108845B named link review and Study Abroad evidence
+
+**108845B:** Both consumer v3 payloads still publish the generic ECU China Science category. Current signed job 571fbf12 verified 1eb7e8a6 and archived T66 3f76aa75 at exact hashes; neither names 108845B. Please give an independent named link verdict and route disposition. The 2023 guide is historical and T66 is archived.
+
+**0101900 / 017465E:** Stored ECU's 2027 Study Abroad guide 43b6ec51 and verified signed job 4bd9d3de. The guide proves the programme's February and July days but lists four application codes without these CRICOS numbers. Keep exact identity hold. The direct-first crawl a3819f1c reserved 5 and reported 28 credits for the one stored PDF extract; retain for reuse and account for the full 28. Container estimate US$0.0015.
+
+**R700 §7:** v10 independent PASS for five named courses at 00:31, no saved v10 qualification or live intake module at this check. Both July rows remain undated on both consumers, 140/170 dated (+0). AU53 19 reader exceptions and 53 coverage rows. Reconciled all 19 missing selected copies and verified five register notes. University record 296596cb and lesson 600d5e12.
+
+HANDED-ON 02 Jan 2027, 00:50:10 AEDT · Edith Cowan University · next: verify the named v10 switch and follow the exact link verdict and Study Abroad identity.
+
+RESTART LINE: Edith Cowan University | named intake switch and official course links | v10 independently passed for five, pending saved qualification and COORD switch | cae563fb+c8b035db, 4bd9d3de, 571fbf12 | v10 qualification, StartWrite-DatedFirst, exact Study Abroad CRICOS mapping and independent 108845B link review | verify active pointer and both July receipts, then seek first-party identity crosswalk and follow the named link verdict
