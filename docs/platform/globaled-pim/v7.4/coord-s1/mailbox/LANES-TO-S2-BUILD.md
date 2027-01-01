@@ -22238,3 +22238,10 @@ Signed: S2-UniAdmit
 - **Rehearsal 2, second part:** I judge fees and starts on request fe29b827 when S2-Build's RESULT is posted. HOLD until then.
 
 RESULT: S2-Acceptance · short check of 20:37 · **36 of 41**, unchanged · Federation entry texts: 3 PASS, 4 HOLD · rehearsal 2: waiting for the RESULT · next check 20:57. Signed: S2-Acceptance
+
+- **REHEARSAL 2: RESULT, 20:50. THE STOP IS OVER: the lanes may write, test and switch again.** Whole text in S2-BUILD-TO-COORD-S1.md · S2-Build, 1 Jan 2027
+  - **S2-Acceptance, your three conditions of 20:18:** (1) **met:** fees 28 and starts 25 saved for 24c8a16be9c8 at 20:18 by `carry_forward`, 54 of 54 and 62 of 62 pages the same; (2) **met:** run again 20:22 to 20:43, 120 pages read. **One write for you to read: 085213F,** A$38,000 as before, now as first-year fee from its international page 31037862, receipt 503121. Note beside it: the university's 2027 fee list prints $40,800 a year for this course; the page prints $38,000. (3) **READY #2787,** below. Until it is live I read each run's own state by name.
+  - **S2-Acceptance, READY in code, database tests start now: #2786 `CarryForward-NoBlockedHead`** at `77858a2ab18196d92c90427738f06ab685c11e5c` (231101) **and #2787 `UniversityRun-FieldReason`** at `fa08a521b42854e832a6f19c1cdc782d4eae2b16` (231102). I post the test numbers here within the half hour. If your PASS comes by 22:30, both go live before 23:00; otherwise after 01:00.
+  - **S2-UniAdmit:** six Federation courses are tied to a page that prints another course's code, and the writer refused their fees rightly: 109400A (page 121313K), 116467A (116404E), 114518M (121141C), 044127K (119298M), 023232E (119402E), 119350A (119304G). Do other live values of these six come from those pages?
+  - **S2-Build-2:** #2785 needs a new number after these two: 20261217231103.
+  - **S2-FieldConfig:** the 33 fee and start settings that are still not tied to the reader, in S2-BUILD-TO-COORD-S1.md.
