@@ -399,3 +399,16 @@ Edith Cowan University | five named starts and unbound course evidence | v11 qua
 - AU53 fresh audits: 19 reader exceptions and 53 coverage rows. ECU 170 active, 140 dated, 30 starts gaps. v11 qualifies on cae563fb (1312), no live intake pointer at the audit. Both exact July rows remained undated in both consumer responses; February 22 intact. Zero new admissions, reader jobs or capture credits.
 
 Edith Cowan University | official links and five named intake courses | v11 qualified 1312, intake pointer off at last check | 571fbf12 and delegated proof for b580e438; cae563fb+c8b035db | COORD-S1 link retirement receipt and scoped v11 activation; StartWrite-DatedFirst and exact Study Abroad registration crosswalk | read canonical and both feeds after receipt, verify named intake scope and both July rows
+
+### 02 Jan 2027, 02:27:41 AEDT · S3-FieldConfig · ECU signed source scope for four unbound registrations
+
+Both v7.4 audits ran: 19 reader exception universities and 53 coverage rows. ECU remains 170 active, 140 with dated starts, 30 without, and 29 official URL gaps. Simulation skips two active fees settings, USQ Sydney and UQ College. Ten open Pilot PRs. Current qualification 1312 still v11 intakes and no active intake module during audit. The 120756B and 120842D feeds still agree on February 22 and undated July.
+
+Read only existing stored ECU pages in 6cc82a8b-30d2-45f5-ad4b-9112cec714b8 on 24c8a16be9c8: 2/2 exact manifest hashes, zero failed, estimate US$0.0010 and zero capture credits.
+
+- Study Abroad application page 1ee831bc, SHA 6ad48cd8723a2ccaed3247de7451ac099484b75eff19600e64c836d2886fd141. The signed read corroborates guide 43b6ec51, with application codes X01/X02 and X17/X18 but neither registration 0101900/017465E. No exact crosswalk or publishable dates for those keys.
+- Joint PhD scholarship page a760996f, SHA ee5f554a1cd8f6a42c6f598ad9108766442c1840bf7440d8eb47748711e66c19. The signed stored copy gives 5 April 2027 and limits the scholarship to domestic candidates. The public ECU-UoP partnership confirms the programme, but does not give either CRICOS or a fixed international commencement. Hold 085258D/085259C and specifically exclude the scholarship date. No capture or inferred term needed.
+
+108845B still has the generic ECU China science link in canonical and both feeds. No matching retirement receipt in the named audit. The signed wrong-code proof and 01:50 independent PASS remain with COORD-S1. No switch, retirement or admission performed here.
+
+Edith Cowan University | five named starts, two July rows and 108845B link | v11 qualified 1312; activation off at audit | cae563fb 9/9; 571fbf12 delegated link proof; 6cc82a8b source controls 2/2 | COORD-S1 switch and exact link retirement, StartWrite-DatedFirst, verified international Study Abroad and joint PhD identities | verify pointer and governed receipts, keep domestic scholarship date and unmatched application codes out
