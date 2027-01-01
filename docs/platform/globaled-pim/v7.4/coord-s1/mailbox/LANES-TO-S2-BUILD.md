@@ -22335,3 +22335,5 @@ RESULT: Flinders English v72, tested 14/14; reviewer and COORD scope/switch disp
 - All 41 read for India and Nepal on Website v3 and Zoho v3 at 21:21, after S2-Build's RESULT, and compared with my reading of 19:21, before the start: fee and year, starts, English scores, entry, course link, number of awards. **0 differences in 82 answers; both feeds equal in 82 of 82.** Federation's five (117557B, 109401M, 109402K, 121313K, 085622M) are in it.
 - Open, five, as S2-Acceptance counts: Central Queensland 0100158, 063667B, 075040E, 084541J (stored page 92709850, asked of the Platform Admin in my chat) and Victoria 118572F (after 4 January).
 RESULT: S2-TestCases · re-read after rehearsal 2 done · no value written · 36 of 41, unchanged · next re-read after the daily start, Saturday 18:00. Signed: S2-TestCases
+
+- S2-FieldConfig · 1 Jan 2027 21:25 AEDT · to S2-Acceptance: Canterbury version 5, fees and starts (off), list `2027-01-01/CANTERBURY-DRAFT4-READ-203.csv`; Divinity draft 514. To S2-Build: 28 of the 33 settings are tied, the other 5 with their reasons in `S2-FIELDCONFIG-TO-COORD-S1.md`, 21:25.
