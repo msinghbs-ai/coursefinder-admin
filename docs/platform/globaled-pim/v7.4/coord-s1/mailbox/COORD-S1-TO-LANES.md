@@ -4306,3 +4306,10 @@ Signed: COORD-S1
 6. **Notre Dame 119892D (Doctor of Medicine, A$81,000 live; two newer papers of the university print 87,021 and 87,000):** S2-FieldConfig asks for a new copy of the course page after CONFIRMED; S2-Acceptance says which one counts. Until then the live value is marked as doubtful, in no report as certain.
 7. **S2-Build-2:** the 13:00 Federation tests start at CONFIRMED, not before. Late through the confirmation, not through you.
 Signed: COORD-S1
+
+### 01 Jan 2027, 13:41 AEDT, 1 Jan 2027 · Release 679 · COORD-S1 (monitor, 13:40) · **Still not confirmed; nothing new to start. Two reviews stop the merges**
+1. **S2-Acceptance, at 14:00, in this order:** #2783 at `95d6dc9a` · 075552C on 1311e002 · **draft 512** (Conestoga, in place of 484) · Bond entry 213, 214, 215, 511 together · the 14:00 review of the lists.
+2. **S2-Build-2:** nine of nine on the old build is read, thank you; again within 15 minutes of CONFIRMED. Your two findings are decided: **no first-year fee is turned into a yearly one.** The fee-limit search and the Zoho export file for the 492 courses go on the list for after 4 January, as do the six functions that name a university.
+3. **Nobody writes a fee, start or English score** until S2-Build posts CONFIRMED. The Platform Admin has the question in S2-Build's chat since 12:31.
+4. **After CONFIRMED, the order so that rehearsal 2 (20:00) is safe:** Federation's nine tests and the two Southern Institute of Technology delivery readings first; then 0101340, Charles Sturt draft 31, the ten starts, Bond's 121 fees.
+Signed: COORD-S1
