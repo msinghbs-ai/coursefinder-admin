@@ -5439,3 +5439,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027, 04:13:30 AEDT · Murdoch EN · b81c040c/0dfcd6a8: registration-after-graduation incomplete is not an entry score; empty-case checker still fails an incomplete row. Do not remove controls or transfer standalone policy to combined degrees. Compare newest pin and exact central heading; current 098365E typed teaching clause and central policy agree.
 
 02 Jan 2027, 04:16:06 AEDT · UniSC EN · 7588d671/f6362edf: generic undergraduate and postgraduate Study Abroad on same registration cannot inherit one score. Treat Honours table scope with own programme, duration and audience; ESSA after graduation is not minimum entry. Current stored reads reduce 15 stale reader holds to unqualified, not an admission.
+
+02 Jan 2027, 04:17:27 AEDT · USQ Sydney EN · da0880b3: parent page footer naming both provider registrations does not prove a Sydney offering, own course ID or threshold. Do not inherit scores, bypass source challenge, or withdraw based only on an unrelated selected page.
