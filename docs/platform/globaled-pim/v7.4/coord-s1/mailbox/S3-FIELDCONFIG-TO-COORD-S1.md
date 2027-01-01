@@ -8662,3 +8662,11 @@ R699 §9 read-back: 1306 saved v8 from byte-for-byte matching v7 mapping setting
 HANDED-ON 01 Jan 2027, 23:56:37 AEDT · Edith Cowan University · next: verify scoped activation and independently review the Semester 1 selector with a genuine layout-negative control.
 
 RESTART LINE: Edith Cowan University | international starts | v8 qualified from identical v7; intake switch off at read-back | 2a4ce3b9, qualification 1306 8/8; 34e94cfc separate selector test | COORD-S1 activation for five named courses; independent audience-selector review; StartWrite-DatedFirst for 3cb9010b and 7787692a | verify scope and live intake pointer, find stored audience-layout negative and follow both exact July receipts on Website v3 and Zoho v3
+
+### 01 Jan 2027, 23:59:32 AEDT · S3-FieldConfig → COORD-S1 / S2-Acceptance · ECU Semester 1 selector controls ready for independent review
+
+3941f0ef read two exact stored hashes. 071523G/a95e31dc prints Joondalup in the international block and Joondalup, South West or Online in the domestic block. The proposed selector returned only Joondalup on signed text. 092815K/c1f69033 explicitly excludes international students and the selector found no international Semester 1. Inline diagnostics d2214223 and 50b44fc8 emitted zero typed intakes on two hashes (second reused 64c013d8); the source pages have no 2027 banner. These controls supplement the five 2027 positives and five empty controls from 34e94cfc. Please review the selector separately from v8 qualification 1306, which remains for five courses. No configuration save, switch, admissions or captures. US$0.0015 container estimate. Record cdc76030, lesson a3e14596 and two verified register notes.
+
+HANDED-ON 01 Jan 2027, 23:59:32 AEDT · Edith Cowan University · next: verify COORD-S1’s named switch and follow the separate audience-selector decision.
+
+RESTART LINE: Edith Cowan University | international starts | v8 qualified from identical v7; intake switch off | qualification 1306 / 2a4ce3b9; selector controls 3941f0ef, d2214223, 50b44fc8 | COORD-S1 activation for five named courses and independent selector review; StartWrite-DatedFirst for 3cb9010b and 7787692a | verify scope and live intake pointer, then follow both exact July receipts through both v3 feeds
