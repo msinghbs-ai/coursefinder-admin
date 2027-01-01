@@ -8818,3 +8818,5 @@ HANDED-ON 02 Jan 2027, 05:31:27 AEDT · Edith Cowan University · audience rule 
 - **RESULT** · 19 reader exceptions, 53 coverage rows, ECU 140/170 dated, 29 URL gaps, 0/170 fees, 0 on sale. Draft only, 0 admissions, 8 signed stored pages, estimated US$0.004, zero capture credits. Open Pilot PRs 10. University and lesson read-back verified; two Sheet notes verified.
 
 RESTART LINE: Edith Cowan University | official links, international availability, intakes and fees | audience draft 518 OFF; intake v11 qualified 1312 OFF | a65a8fde 8/8, 3d144c1b O17 notice, c99ca87d and cae563fb v11 | independent review of seven scoped statements, two link actions and 118968H month receipts, COORD five-course activation, StartWrite-DatedFirst and exact 2027 fee source | verify catalogue and v3 receipts, test remaining selected-copy coverage for draft 518, progress exact source gaps
+
+STARTED 02 Jan 2027, 05:53:08 AEDT · restart · verify live named ECU admissions, latest coordination decisions and both AU53 audits.
