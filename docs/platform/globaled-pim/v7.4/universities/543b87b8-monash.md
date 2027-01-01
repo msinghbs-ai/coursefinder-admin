@@ -1616,3 +1616,19 @@ The named current row `890a22c6-66b2-4183-ae6e-18eef99c2737` is a legacy prior-q
 **0101541**: S2-Acceptance separately passed withdrawal of three exact all-audience entry rows, all still active: `0bea2be0-8135-4244-8df7-a58b4726b8be`, `3eaf8657-c1e0-4b03-8e4d-d86fdcaa73e5`, `81344f4d-8f02-405c-9e19-4a32807fb0eb`. Current selected evidence `c315ca56-4acc-4cca-bea1-6854ad682ffe` expressly says domestic only. Website v3 and Zoho v3 show no dated starts and the same public English-only entry summary for India; that summary does not confirm the three catalogue rows have been withdrawn. The exact withdrawals and their receipts are for S2-UniAdmit.
 
 Draft 475 and the approved `102716D` fee withdrawal remain in their activation-first sequence. S2-FieldConfig retains Western Sydney and RMIT.
+
+### 2 Jan 2027, 05:43 AEDT · Exact 2027 start-only gaps and JD calendar readback
+
+Among active Monash courses with a canonical URL and current international 2027 provider fee, 32 lack a dated 2027 start. All 32 have bound pages. The latest stored fields results show own CRICOS and return no dated starts across the cohort. The 32 signed page texts split as follows.
+
+| Count | Printed start detail | Disposition |
+| ---: | --- | --- |
+| 20 | Throughout the year, including one with multiple dates throughout the year | No named date on these copies |
+| 4 | Applications can be accepted at any time | Application language only |
+| 4 | Named teaching months or periods | Course-specific evidence needed. `0101962` separates February and July by duration, `069580E` lists three months, `079582J` prints application date ranges under its month-only starts, and `094912D` is the existing JD calendar case |
+| 3 | No course commencement date in the signed copy | No dated candidate from these copies |
+| 1 | Domestic-only `102716D` | Separate approved fee correction only |
+
+**094912D (L6005).** `page_text_v1` job `465d2dc6-80b0-45b1-9abb-3e9fc428bbe4` completed 3/3 on confirmed build `24c8a16be9c8`, manifest 2027, all exact hashes and no truncation. The bound own-code copy `a762ebb9-128e-4197-af0d-7c24e3a9a672` names January, April and August. The applicant copy `b808e26f-b9b5-4de9-94c4-98b5422ee0ae` prints “Classes Commence 4 January 2027” under Trimester 1. The course-specific teaching calendar `b5e0d6ca-3eca-43f5-b9bd-4656204f796c` gives 4 January, 3 May and 23 August in the 2027 column. `calendar_v1` job `feccb6f5-aa35-41e1-87d4-ea966aec0c76` read the matching hash and returned zero rows. `intake_dates_plan_v3` also returned zero rows. Active Monash calendar scope is main teaching Semesters 1 and 2. Keep the 26 December engine line and test for a governed named JD date path. Keep April versus May as a conflict; do not use orientation, application or generic semester dates.
+
+Readback for previously accepted cases: draft 475 is still draft, `102716D` fee is active, all three named `0101541` rows are active, and `0101140` still keeps its approved-to-replace legacy row pending a governed atomic path. UniSC `096507A` has no live entry rows. No binding, admission or source-absence outcome written.
