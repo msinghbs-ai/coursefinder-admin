@@ -26,7 +26,7 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 |---|---|---|---|
 | B1 | **The engine's last tie to the old way: the final proof.** All 123 switched-on fee, English and start settings are still written on the old database check, not on the new reader's own proof. It needs 20 clean comparisons a field on the confirmed reader; each new build sets the count to nought. English had 6 differences on the last build | S2-Build | comparisons fees and starts Sun 12:00; the English differences by name Sun 18:00; cutover by field after that, each with S2-Acceptance's PASS |
 | B2 | The comparison is kept when a new build reads the same pages with the same result | S2-Build, a name when designed | after the sign-off |
-| B3 | Six live functions that name a university: three to remove, three to repair | S2-Build-2 | names Mon 4 Jan |
+| B3 | **Eight** live functions that name a university: five to remove, three to repair. **List and names asked for: `2027-01-01/B3-FUNCTIONS-THAT-NAME-A-UNIVERSITY.md`** | S2-Build-2; names COORD-S1 | after the sign-off |
 | B4 | Reader gap queue, its screen, and UniFinder aimed at it (`READER-GAP-QUEUE-V743.md`) | S2-Build-2, S2-Build | Sat to Mon |
 | B5 | Clean-up: #2785, `housekeeping-daily`, older readings 257 MB, last step of the on-demand run | S2-Build-2, S2-Build | Sat after 19:00, then Sunday |
 | B6 | Page text out of the database (1.9 GB): 120 functions read it, seven ask for it again | S2-Build-2, design | Wed 6 Jan |
