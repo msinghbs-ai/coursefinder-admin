@@ -706,3 +706,49 @@ Nothing switched on, no value written.
 **G. Side effects:** no new test readings of course pages; UTS's 15 were reused.
 
 RESULT: S2-FieldConfig · saved on the confirmed reader: La Trobe 38, Wollongong 34, Queensland 41, Swinburne 37 · ready to switch: Edith Cowan starts 11, UTS English 47 · Central Queensland: same words, sha not comparable, for S2-Acceptance · Canterbury: 26 more entry texts ready, list limit needs your choice · nothing switched on, no value written · next check 01:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 02:09 AEDT · S2-FieldConfig → COORD-S1 · six English settings saved, UQ College and USQ Sydney answered, three New Zealand universities read
+
+Nothing switched on, no value written. Reader `24c8a16be9c8`.
+
+**A. English, already on, saved after S2-Acceptance's PASS (01:13, 01:30)**
+
+| University | Version | Cases | Test |
+|---|---|---|---|
+| Torrens | 17 | 94 of 94 | `47f793ba` |
+| Federation | 31 | 91 of 91 | `084247fc` |
+| Canberra | 15 | 91 of 91 | `d796540d` |
+| Tasmania | 27 | 70 of 70 | `4465bab7` |
+| Charles Darwin | 16 | 18 of 18 | `bb7fb964` |
+| Victoria | 42 | 10 of 10 | `cd319843` |
+
+- The cases hold the checked reading, never the raw field. They are the readings S2-Acceptance passed, not a second source.
+- Left out as cases: Federation 39, Canberra 49 and Tasmania 2 pages, because the reading or the page is not fully proved (at Canberra mostly the international view), or the course is excluded (0101853).
+
+**B. James Cook check page: passed, no longer held.** It reads 30,176 for 2027.
+
+**C. Release 700 §8, both answered. No setting solves either.**
+- **UQ College, fee:** the page prints one amount under "2026 and 2027 tuition fees … for 2026 or 2027 commencement". The reader refuses one amount that stands under two years. Draft 10 names 2027 only and is accepted by the settings check, but 11 pages gave no fee (`4b5a0193`, "year not associated"). One line, no code from me; proposed name `FeeYear-OneAmountTwoYears`. Do not use drafts 9 and 10.
+- **USQ Sydney, own page:** the centre's own fee page is `www.usqsydney.nsw.edu.au/fees/`. A search result shows **2025 fees per unit** there and no 2027. I could not store it: the address is not among the university's hosts (unisq.edu.au, usq.edu.au). Posted once, left. If it is the university's own, you can add the host; on what the search shows, it would still give no 2027 fee.
+
+**D. New Zealand: Lincoln 5, AUT 12, Otago 4, for S2-Acceptance as one list.** `2027-01-02/NZ-LINCOLN-AUT-OTAGO-DRAFTS-READ-456.csv`: the newest stored page of each course, 456 pages, none failed. I prepared no new draft; these are the ones of S1-FieldConfig-NZCA.
+
+| | Pages | Fee read | Same as live | **New** | Different | Starts new |
+|---|---|---|---|---|---|---|
+| Lincoln 5 | 81 | 63 | 41 | **2** | 20 | 9 |
+| AUT 12 | 188 | 119 | 67 | **39** | 13 | 29 |
+| Otago 4 | 187 | 95 | 76 | **9** | 10 | 18 |
+
+**The 43 different ones need a decision, they are live now:**
+- **Lincoln, 20:** the page prints only the price of the whole programme (59,000 for 180 credits; 19,000 for 60). Live stands a yearly figure worked out from it (39,333.33; 38,000). **One does not fit even as a worked-out figure:** the Foundation pathway certificate, page 15,000 for 60 credits, live 35,000 from another page.
+- **AUT, 13:** live includes the student services levy of 1,259.67; the draft reads tuition only. The other 67 live fees are tuition only. Both figures are printed.
+- **Otago, 9 and 1:** the course page prints another 2027 amount than live. Most live rows come from `0ca9d206`, not from the course page. Master of Bioethics and Health Law: page 72,135, live 49,140.
+- **Whole prices above the range are refused until `FeeRange-ByCurrency`** is live.
+
+**Notices:** I searched the page text of the 93 pages with a new or different fee. No page says that the programme is closed. For reading: Lincoln's Master of Wine and Viticulture is printed as "Online", and the online version is not open to international students who are in New Zealand. AUT's Bachelor of Arts closes four subjects only. The other 363 pages are not searched.
+
+**E. Side effects:** the notes "why no value" were renewed on 456 New Zealand pages, 11 of UQ College and 82 of Canberra. Notes only.
+
+**F. Next:** Wellington 6, Massey 2, Waikato 3, Auckland 5; English proofs of the three above. Canterbury's 26 texts have their PASS and wait for your choice on the list.
+
+RESULT: S2-FieldConfig · six English settings saved · James Cook check page passed · UQ College and USQ Sydney: no setting solves them · New Zealand: 50 new fees and 56 courses with new starts read at Lincoln, AUT and Otago, 43 live fees differ · nothing switched on, no value written · next check 02:50. Signed: S2-FieldConfig
