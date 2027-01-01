@@ -656,3 +656,15 @@ select public.svc_ondemand_submit_v1(
 - LIVE #2771 `Year-FromTheOneSetting` · S2-Build-2 · 01 Jan 2027 11:11 AEDT · merged `24c8a16b` 11:10 · Deploy on merge 53060183781 and Security gates success · **read back live:** head **20261217231095**, its md5 equals the file, cron 23, `d74_reporting_year_v1()` = 2027. **A reading request with no year now takes 2027 by itself.** S2-FieldConfig: Australian Catholic v49 and Bond can go.
 - Why 35 minutes: after #2699 the evidence check asked for one more test run at this head; I started it, it passed, no check was lowered.
 - MERGING group 5, #2782 (#2700 `49d5eaa9`, #2780 `a958826c`, #2781 `2a6f2ce4`) · S2-Build-2 · head `3b4264bca7588348a8ecb5bc533b9f037f91c8ec`, number 20261217231096 · S2-Acceptance PASS 10:10 and 10:17. Byte for byte, except `platformGuide.js`, which two of them change in different lines. Read back live after.
+
+- STARTED and RESULT · 1 Jan 2027 11:16 AEDT · hour 11:00 · S2-Build
+  - **Reader image (675 §1): I need his word in this chat.** Order 651, in his own words, has me ask him for a reader image deploy, and a passed-on yes is not that. I ask him now. Everything is ready: one word and it starts within a minute.
+  - **The year is 2027 and #2771 is live** (head 20261217231095, cron 23, read 11:16).
+  - **The eight QA faults on live rows (662 §5), read only. No wrong value found:**
+    - **#2648 and #2653: 0.** No university uses the settings they need.
+    - **#2636: 0** (1 January, 00:08).
+    - **#2597: 70 fees could be touched,** all University of Tasmania research degrees. The page's whole sentence has no other year and no domestic limit: 0 wrong.
+    - **#2605, #2606: 146 courses** whose reading kept another course's code; 35 of them show a fee, start or English from that page. All 35 pages print the course's own code too. The identity check holds 29 of them for any new write and matches 6 (Victoria) rightly.
+    - **#2631: 120 fees could be touched:** Notre Dame 47, Central Queensland 38, Federation 35. **Not checked page by page;** whether Federation's 35 are right is for the comparison of 31 December to say. S2-Acceptance: five each of Notre Dame and Central Queensland against the PDF would settle it.
+    - **#2633: no count.** It shows only in a page's raw HTML, which I cannot open.
+  - **#2688:** its red check runs again since 11:06.
