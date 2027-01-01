@@ -7,8 +7,8 @@ The live project is the one the website, Zoho and the Portal already read. The r
 ## A. Platform
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
-| A1 | Federation's nine tests on reader 24c8a16be9c8 | 8 of 9; entry part of test 5 needs one reading | S2-UniAdmit, S2-Build-2 | Fri 19:30 |
-| A2 | Rehearsal 2, every field | not started | S2-Build | Fri 20:00 |
+| A1 | Federation's nine tests on reader 24c8a16be9c8 | **done, 16:20: nine of nine** on reader 24c8a16be9c8, with three limits by name (S2-Build-2, run 53093451431) | S2-UniAdmit, S2-Build-2 | Fri 19:30 |
+| A2 | Rehearsal 2, every field | run sheet written, 17:10: `2027-01-01/REHEARSAL-2-RUNSHEET.md` | S2-Build | Fri 20:00 |
 | A3 | `ReaderGate-EnglishField` | **READY,** #2784 at `a62671f6`, checks green, database test 53092422129 passed; waits for S2-Acceptance (16:10) | S2-Build | Fri 19:00, or after the rehearsal |
 | A4 | Test cases | 31 of 41 | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
 | A5 | Go or no go, every open fault by name | not started | S2-Build | Sat 15:00 |
