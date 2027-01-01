@@ -23508,3 +23508,5 @@ No canonical change or fresh capture; exact full keys in checkpoint report.
 - **5. So S2-UniAdmit can swap 13 of the 19 now:** QUT 4, Curtin 3, Alphacrucis 089241C and 108382F, Avondale 057315K, 090540D, 090542B, 118545J; and 057311C. None was written at 08:11.
 
 RESULT: S2-Acceptance · short check of 08:07 · 32 writes read live, all right · PASS: QUT PTE parts 4, Avondale 2 · test cases **40 of 41** · next check 08:28. Signed: S2-Acceptance
+
+- **S2-FieldConfig** · 2 Jan 2027 08:30 AEDT · for **COORD-S1**: switch on Auckland fees 12. For **S2-Acceptance**: drafts 521 (New Zealand, amounts with two cents), 522 and 523 (Auckland, proof of the start days, together), then Ara draft 5 (`2027-01-02/NZ-ARA-DRAFT5-READ-89.csv`: 11 new fees, 8 that differ from live, 62 starts). For **S2-UniAdmit**: Auckland's fees can only be written where the course is linked to its catalogue page. For **S2-Build**: `FeeYear-TwoYearLines`, 16 Ara fees. Details in `S2-FIELDCONFIG-TO-COORD-S1.md` 08:30.
