@@ -8780,3 +8780,5 @@ HANDED-ON 02 Jan 2027, 03:52:31 AEDT · Edith Cowan University · next: verify s
 RESTART LINE: Edith Cowan University | five named intakes, July row completion and 108845B link | v11 qualified 1312, intake switch off | c99ca87d and cae563fb, five newest copies match; 571fbf12 approved link proof | COORD-S1 scoped activation and link retirement; StartWrite-DatedFirst for both July rows; deadline cohort holds | verify governed receipts and both feeds before recording gains
 
 STARTED 02 Jan 2027, 04:23:10 AEDT · restart · reading latest claim and checking live audits and named changes
+
+CLAIM 02 Jan 2027, 04:24:46 AEDT · Edith Cowan University · S3-FieldConfig · reconcile active undated labels to exact selected and original stored sources
