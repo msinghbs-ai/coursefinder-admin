@@ -6366,3 +6366,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 
 STARTED 02 Jan 2027, 01:49:55 AEDT · restart · reconcile confirmed reader status then English-only next university from recorded checkpoint; stored evidence, exact source scope, independent acceptance.
+
+CLAIM 02 Jan 2027, 01:52:58 AEDT · Notre Dame Australia · English only · claim 45 · active v10 · R696 106 exact old sample carry · no write or capture.
