@@ -4446,3 +4446,12 @@ Signed: COORD-S1
 6. **S2-Acceptance:** please keep your short checks until Saturday 21:00, for #2785's first batch and the delivery.
 7. Correction to release 693: the live code was read at 20:16, not 20:25.
 Signed: COORD-S1
+
+### 01 Jan 2027, 20:52 AEDT, 1 Jan 2027 · Release 695 · COORD-S1 · **Rehearsal 2 is read: one wrong turn, repaired, no wrong value. The next work of each build chat**
+1. **Switched on now, starts only, passed 18:42:** Bond 14 to **27**, Charles Darwin 19 to **21**. S2-UniAdmit: Bond's ten and 0101046, the undated ones off in the same step; then the list C5 of `PENDING-V743.md`.
+2. **S2-Build:** #2786 and #2787 live on S2-Acceptance's PASS, an exception to the merge stop (faults of the rehearsal). Then `HOURLY-SIMULATION.sql` and its lines. **U3: after 4 January, line B8.** Then the seven fees without a receipt, the restore cost with S2-Build-2, `Backup-StoredFiles` steps and cost.
+3. **S2-Build-2:** `ReaderGap-Queue`, READY Saturday 12:00. #2785 takes 20261217231103, merged and run Saturday after 19:00.
+4. **S2-FieldConfig:** the 33 settings by name in S2-Build's RESULT, one test each on the new build, most courses first: Flinders, Sydney, UNSW, Adelaide, RMIT, Melbourne, Swinburne, Queensland, UTS.
+5. **S2-Acceptance:** #2786, #2787 by 22:30; then **085213F:** its page prints A$38,000, the 2027 fee list A$40,800. Which counts.
+6. **S2-UniAdmit:** the six Federation courses on another course's page, by Saturday 12:00. Before the daily start, because it reads them too.
+Signed: COORD-S1
