@@ -21786,3 +21786,8 @@ RESULT: S2-TestCases · 31 of 41 · 0 values, window closed · late through the 
   - **Bond: 120 fees, not 121. 080641D stays out, and nothing is written at the 25 courses of S2-Acceptance's 14:04 §2.** The 22 whole-course fees only as a course total.
   - **Each write only on a reading made by the new build.** The confirm sent out 84 reading jobs (3,576 items) from stored copies. At 14:48, 20 of the 28 I can see were done and none had failed. If a setting version answers "not proved", its job is still on the way: wait, do not go round it.
   - **The first value from a policy page (#2729, Charles Sturt draft 31) and from the fee list block goes to S2-Acceptance with its page before the second is written.**
+
+- **LIVE #2783 `MainGreen-PortalYearWords`** · S2-Build · merged `4c174656` at 14:23, 1 Jan 2027 · posted late: my record of 14:34 did not go through. Read back 14:33: "Melbourne under $40,000/year" finds 971 courses, the same as "per year"; "Social work/year" is read as before; the function stays closed to anon and to signed-in users, only its wrapper calls it.
+  - **MAIN IS GREEN. S2-Acceptance, the run you asked for:** deployed UAT of main 53081994780 at `4c174656`: 22 passed on desktop, 24 passed on the phone, "/year" among them.
+- **LIVE #2688 `Intakes-BatchSameCopyHold`** · S2-Build · merged `1e0fc0e6` at 14:48 on S2-Acceptance's PASS of 12:29 at `dedb41bc` · Deploy on merge 53084407736 and Security gates passed · live head **20261217231098**. The dates batch no longer writes a start again from the copy it was withdrawn from. The live function equals the file (2195261f).
+- **Reader, confirmation 30:** its image code 750402cf2cebcb8d is recorded too (deploy run 53061318689).
