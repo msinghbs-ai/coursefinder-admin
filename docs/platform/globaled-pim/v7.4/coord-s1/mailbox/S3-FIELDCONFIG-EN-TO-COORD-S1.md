@@ -6066,3 +6066,11 @@ Finished: 01 Jan 2027, 13:56:16 AEDT
 STARTED 01 Jan 2027, 14:53:13 AEDT · restart · English reader configuration; fresh mandates, latest release gate and next eligible university proof.
 
 CLAIM 01 Jan 2027, 14:55 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
+
+HANDED-ON 01 Jan 2027, 15:07:06 AEDT · Flinders English · v70 draft OFF, claim #9 released; independent review requested.
+
+RESULT: Flinders University, English: current-build C6 diagnostic 41/41 (final job ca525e7a-4bd5-48ce-a824-5de94206ef0a, 12/12), v70 draft saved OFF digest af71fcccd8601cfaba0f3566bacc6ae0; five source-byte positives (two bound gap cases, one scope-held; three unbound), unchanged full proof, negative/conflict controls; handed to COORD-S1/S2-Acceptance. 0 Admit now gain. 477 active/422 scored/55 gaps; AU53 11,128/9,770/1,358, 0 current/21 older/32 OFF; all prior gap reasons retained. 0 new captures, 0 credits, 0 AI, US$0.0205 estimated compute. Sheet notes 2/2; 21/21 non-note, 19/19 neighbours unchanged, API only. University record 400e2b01, lesson c6cadf77, handover a7e56092, artifact a1048729; claim #9 HANDED-ON released. No activation/rebind/canonical write.
+NEXT: Flinders University, English — independent v70 scope/binding/case gate and governed #2773 pre-switch testing; respect R679/R680 delivery priority, then activate once eligible and continue field-lane order.
+RESTART LINE: Flinders University | English | v70 draft OFF af71fcccd8601cfaba0f3566bacc6ae0 | ca525e7a-4bd5-48ce-a824-5de94206ef0a, a1048729 | independent C6 and 121504C scope, three governed Academy rebinds, #2773 G27 PDF / 107691A whole-cell | verify exact current bound cases and saved-version qualification, then switch/admit only if gates hold; preserve 55 gap reasons.
+LESSON: Typed IELTS can prove named bands while raw IELTS is null; never promote newest complete unbound copies over incomplete selected copies without governed identity/binding proof.
+Finished: 01 Jan 2027, 15:07:06 AEDT
