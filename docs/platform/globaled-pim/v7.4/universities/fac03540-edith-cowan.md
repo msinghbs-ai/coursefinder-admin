@@ -491,3 +491,5 @@ Both required live audits ran: 19 reader exceptions and 53 coverage rows. ECU ha
 - **Audits:** AU53 19 reader exceptions, 53 coverage rows. Edith Cowan 140/170 dated starts, 29 official link gaps, no gain. Reader estimate US$0.0005, zero capture credits.
 
 Edith Cowan University | 118968H link and undated intakes, 108845B link and five named v11 intakes | v11 qualified 1312, intake switch off | 3d144c1b signed O17 unavailable copy and 9d1bc408 identity; c99ca87d and cae563fb for v11 | named COORD-S1 link receipts, 118968H exact two-row disposition, v11 scoped activation and StartWrite-DatedFirst | verify governed receipts, catalogue status and both v3 feeds
+
+02 Jan 2027, 04:57:45 AEDT · EN v6 native draft/OFF; 04:21 scoped PASS 108 only, 8 approved too-low rows still active on fresh 04:56 exact check; S2-UniAdmit governed take-off receipt pending. 15 approved named replacements/components remain separate; 162/170 numeric; 8 gaps. No switch or gain. Shared 693eb805. coord-s1/2027-01-02/S3-EN-0452-RESTART-SCOPED-SWITCH-PREFLIGHT.md (e1050f29).
