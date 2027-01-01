@@ -8522,3 +8522,5 @@ HANDED-ON 01 Jan 2027, 17:57:22 AEDT · University of Canberra · next: check th
 RESTART LINE: University of Canberra | 2027 research fee schedule, v13 and exact description correction | fees v13 older build, starts v19 current on 24c8a16be9c8 | ed06d281 proofs b728677a/b6cf83cd; own-course text 8be1697b; fee job 5f46bef9; description 8d193646 | independent fee source and conflict decisions, fee qualification, COORD-S1 exact correction route | check current proof for the two exact conflicts and five blank-fee leads, then verify receipt and both v3 feeds
 
 STARTED 01 Jan 2027, 18:26:47 AEDT · restart · Verify Canberra research fee and exact correction decisions
+
+CLAIM 01 Jan 2027, 18:27:35 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Reconcile conflicting live research fee evidence · S3-FieldConfig
