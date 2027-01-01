@@ -5461,3 +5461,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027 · UQ College: even a current technically valid typed score can select a package-only row rather than the standalone programme; qualification must test scope and small cohorts separately.
 
 02 Jan 2027, 04:33:33 AEDT · AU53 English · 04:12 six IELTS receipts and independent 04:21 verdicts; coverage moved by three, not six, because alternate test scores remain. Current module qualification and a numeric score count are distinct; record partial independent PASS and exact exclusion set, do not switch a whole version. 19 current / 3 older / 31 OFF, no provisional English disposition. Re-open on independently accepted scope and governed route, not by repeating unchanged tests.
+
+02 Jan 2027, 04:49:06 AEDT · Edith Cowan 118968H · Preserve both copies when the current unavailable notice omits a CRICOS code. Use the old signed course identity and intake evidence to establish the exact URL, then bind the new same-URL notice to the review. A page-unavailable notice is evidence about the page and does not establish a general course closure. Jobs 9d1bc408 and 3d144c1b.
