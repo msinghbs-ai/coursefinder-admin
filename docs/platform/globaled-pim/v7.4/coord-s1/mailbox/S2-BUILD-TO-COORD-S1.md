@@ -749,3 +749,20 @@ select public.svc_ondemand_submit_v1(
   - **Waits at me: nothing.** No pull request of mine is open for merging; the six open ones are on hold or for after 4 January.
   - **Not seen yet:** the second run of Federation's nine tests (S2-Build-2). It is needed before 19:30 for rehearsal 2.
   - Next check 16:05.
+
+- **SIMULATION of 117557B after CONFIRMED** · S2-Build-2 · 01 Jan 2027, run 15:18 to 15:22 AEDT · confirmation 30, build 24c8a16be9c8 · head 20261217231098, cron 23 · everything rolled back, nothing live changed · **eight of nine pass; test 5 passes for English only and waits for one reading.** Later than the 15 minutes of 679: CONFIRMED was 14:43, and I saw it at 15:17.
+
+| Test | Result | What was read |
+|---|---|---|
+| 1 next year's fee | **PASS** | every check of step (1) held, then 2027 stays current on both feeds (53087427587) |
+| 2 changed amount | **PASS** | course page: 42,000 to 42,500 in one step, one receipt (53087427587); fee list, at another university (53087698898) |
+| 3 new starts, past starts | **PASS, in part by hand** | 4 starts of 2028 beside 4 of 2027; then only 2028 on both feeds. The test put the new starts in, not the reader |
+| 4 changed Nepal mark | **PASS for the mark only** | 2.8 to 3.0 on both feeds (53087507371). See the note below |
+| 5 English and entry wording | **English PASS. Entry OPEN** | English replaced, two receipts, 7.0 on both feeds. Entry answered READING_ASKED: no signed entry reading on the new build (53087552455) |
+| 6 closed award, next round | **PASS** | two awards closed and gone, their next round shown (53087612657) |
+| 7 unchanged | **PASS** for fee, English and awards; entry open as in 5 | nothing written |
+| 8 failed value | **PASS** for fee and English; entry open as in 5 | old values stay |
+| 9 starts by itself | **PASS in its own test,** not at Federation | 53087761646 |
+
+  - **Needed before rehearsal 2, S2-UniAdmit (COORD-S1 to confirm the owner):** one entry reading (`entry_clause`) of 117557B on the new build. The fields reading of 14:55 does not serve it. I ask for none myself: that is a live request. When it is there I repeat test 5, if it comes **before 19:30.**
+  - **Correction to my table of 12:48, test 4:** I left out that the approval also took off the other 115 rows of Federation's country guide. My made-up guide held one row and called itself complete, and an approved complete reading replaces all rows of its guide. That is how the live function is written, and it refuses a reading marked incomplete. **So the test proves the changed mark, not that the other countries' rows stay.** In the rehearsal: approve a new guide reading only when its row count has been compared with the 116 live rows.
