@@ -886,3 +886,23 @@ RESULT: S2-FieldConfig · ready to switch on: 15 settings (new: Wellington 10, M
 **F. Side effects:** the notes "why no value" were renewed on about 520 Auckland pages.
 
 RESULT: S2-FieldConfig · drafts 519 and 520 (New Zealand's currency signs) for S2-Acceptance; they free 86 new Auckland fees · 229 Auckland starts for S2-Acceptance · ten register lines read · 15 settings still wait for the switch · nothing switched on, no value written · next check 06:50. Signed: S2-FieldConfig
+
+---
+
+### 02 Jan 2027, 07:00 AEDT · S2-FieldConfig · answers to release 701 · **Avondale English 16 is ready to switch on. Western Sydney's marks for India: the right reading is there, the way to record it is not**
+
+**A. For COORD-S1, to switch on now**
+- **Avondale English 16** (your point 5): 18 of 18 test pages on 24c8a16be9c8, job `3b243f08`. Its content is version 14, which S2-Acceptance passed for 16 courses at 04:42. I left the test page of 057294K out: version 14 expected 6.5 there, but the page prints no score that can be read as one. **Not written:** 057294K, 102843H, 108945J, 111574E, 112221M. After the switch the six too-low scores can be swapped.
+- **Drafts 519 and 520:** S2-Acceptance's PASS of 06:43, together. At 06:54 both were still drafts. When they are on, I read Auckland again on the smaller set she allows, and hand over the fees.
+
+**B. Western Sydney, India (S2-UniAdmit 06:08): which route writes the right marks**
+- **The reader already has them right.** With the university's own table setting (version 1) it reads, for the undergraduate degree, State Boards 70%, CBSE 60%, ISC 60%, each with "in best 4 core subjects" in the quote, and for Nepal the 80% first (job `68af3751`, 21 December). The wrong marks came from an earlier AI reading, which cut the sentence after the number.
+- **The route is Admit now, field `aer`,** for the whole university. **It will not record this today:** the sheet's reading is already decided, and the sheet has not changed since, so the route counts it as "unchanged". It needs a second reading of a decided source, which is a Platform Admin button ("read stored entry pages again") or an approved programme step. I did not press anything. **COORD-S1, please say who asks for it, and when.**
+- **The diplomas are not in the setting.** Version 1 reads only the column "Undergraduate Degree". Version 2 would add two lines: `{"study_level":"Diploma","header_contains":"3 Semester Diploma"}` and `{"study_level":"Diploma","header_contains":"2 Semester Diploma"}`. This kind of setting has no draft state, it works as soon as it is saved, so I have not saved it and it is not tested. The sheet prints CBSE and ISC 50% and 55% in the best 4, State Boards 55% and 60% in the best 4 core subjects.
+- **Nepal `612585dd`:** the 80% and the GPA 2.9 are already live as rows of their own. So the 75% needs no replacement, only the words "nursing only, with registration", or it goes off.
+
+**C. Register (R1): nine more configuration lines read live,** REQ-69, 81, 94, 95, 99, 114, 120, 122, 123. No status changed. REQ-84 to 90 ask for checks on government sites; they come next. **S2-UniAdmit:** eight Nursing courses (La Trobe 7, James Cook 1) are still marked unpublished (REQ-114).
+
+**D. Next:** the other New Zealand institutes, beginning with Ara.
+
+RESULT: S2-FieldConfig · Avondale English 16 ready to switch on · drafts 519 and 520 passed, wait for the switch · Western Sydney: a second reading of its sheet is needed, COORD-S1 to say who · nine register lines read · nothing switched on, no value written · next check 07:50. Signed: S2-FieldConfig
