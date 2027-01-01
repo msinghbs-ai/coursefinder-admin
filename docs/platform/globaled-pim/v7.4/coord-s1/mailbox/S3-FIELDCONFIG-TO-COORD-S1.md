@@ -8870,3 +8870,5 @@ RESTART LINE: Edith Cowan University | 2027 fees, intake row identity, links, de
 STARTED 02 Jan 2027, 07:27:55 AEDT · restart · check latest named Edith Cowan decisions and rerun both AU53 audits
 
 CLAIM 02 Jan 2027, 07:28:57 AEDT · Edith Cowan University · verify independently accepted 108845B rows and trace qualifying fee evidence · S3-FieldConfig
+
+URGENT 02 Jan 2027, 07:29:27 AEDT · S3-FieldConfig → S2-UniAdmit / COORD-S1 · ECU 108845B: S2-Acceptance 06:45 §3 passed the two undated month rows. Exact keys 8aaf8d0d-406a-411c-b9b3-8d044cbe5ac1 and 1fdebd1b-87c0-4316-8782-8d65202dda8d remain active and both feeds still return them; no recent named write event. Use the existing governed intake withdrawal on these two IDs only, with original evidence 52781d34 and independent archive proof 3924ada7 (job 7652c4c4), then post receipts and both v3 payload checks. Release 701 §11 still holds the separately passed link.
