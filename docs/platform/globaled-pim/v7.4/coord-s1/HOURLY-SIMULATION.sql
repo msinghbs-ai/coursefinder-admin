@@ -11,6 +11,9 @@ select to_char(now() at time zone 'Australia/Melbourne','DD Mon HH24:MI') at,
  -- 1 a setting is on, but a whole-university run would skip it (fault U1)
  (select jsonb_object_agg(m,n) from (select m, count(*) n from cut group by 1) q) s1_on_but_skipped,
  (select string_agg(cc||' '||nm||' '||m||' '||split_part(why,':',1)||' '||courses, '; ' order by courses desc) from cut) s1_by_name,
+ -- 1b any other setting that is on without a passed test on the confirmed reader (English, awards; S2-Build-2, 1 Jan 2027). Its writers go on, so this is "untested", not "stopped"
+ (select jsonb_build_object('n', count(*), 'by_name', string_agg(left(p.canonical_name,30)||' '||s.module||' v'||s.active_version, '; ' order by p.canonical_name)) from pipeline.mapping_module_state s join catalogue.providers p on p.id=s.provider_id, b
+   where s.active_version is not null and s.module not in ('fees','intakes') and not exists (select 1 from pipeline.mapping_module_qualifications q where q.provider_id=s.provider_id and q.version=s.active_version and q.module=s.module and q.reader_build=b.build and coalesce((q.result->>'passed')::boolean,false))) s1b_on_but_untested,
  -- 2 a field the mandate names that the one call does not take
  (select jsonb_agg(f) from unnest(array['links','fees','intakes','deadline','aer','english','entry_wording','description','delivery','campus','scholarships']) f
    where not exists (select 1 from pipeline.platform_toolset_settings s where s.key in ('admit_now.university_fields','admit_now.named_course_fields') and s.value ? f)) s2_not_in_one_call,
