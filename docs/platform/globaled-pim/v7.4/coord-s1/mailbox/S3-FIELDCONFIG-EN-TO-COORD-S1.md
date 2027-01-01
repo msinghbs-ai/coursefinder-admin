@@ -6237,3 +6237,6 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 01 Jan 2027, 23:55:29 AEDT · restart · Re-read live mandates and coordination; continue English-only exact current-reader proof and scoped handoffs from latest restart line.
+
+
+CLAIM 01 Jan 2027, 23:58:28 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · english · S3-FieldConfig-EN (#32) · R696 active v37 older; prior English PASS v36/v37 same SHA, compare exact 156 old proof items on confirmed reader before any handover; no admission.
