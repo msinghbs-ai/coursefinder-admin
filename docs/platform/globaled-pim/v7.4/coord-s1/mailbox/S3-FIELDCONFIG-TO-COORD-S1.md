@@ -8614,3 +8614,5 @@ AU53: 20 reader exceptions, 53 coverage rows, 5 active settings skipped by simul
 RESTART LINE: University of Canberra | v21 fees and 054178E description | v21 14/14 on 24c8a16be9c8; fees v13 skipped, intakes v19 current | f576b32b; 054178E admission 8d193646 | independent fees-only decision and Platform Admin description receipt | qualify and switch only after PASS, admit the two exact fee keys, verify receipt semantics and both v3 feeds; check description withdrawal and stale pins separately
 
 STARTED 01 Jan 2027, 21:48:22 AEDT · restart · Check the last claimed university's review and delivery receipts.
+
+CLAIM 01 Jan 2027, 21:49:46 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · S3-FieldConfig · C1 starts. Canberra has been handed to independent review; check stored pages and exact applicability of ECU's calendar.
