@@ -6034,3 +6034,5 @@ NEXT: Flinders University | English only; retain claim order, after CONFIRMED an
 RESTART LINE: Flinders University | English | v69 OFF | prior 017bc641 / 8bdacbea / 735db986 | R677 confirmation, #2773 governed draft preview, independent disposition | evaluate 107691A whole-cell IELTS/PTE, original G27 PDF, direct 109283A and other pinned positives plus negative/conflict/unchanged; revalidate stale native reason keys, no unsupported write.
 LESSON: A native absence flag can outlive its evidence pin; current bound status, hash, exact identity and source-specific ledger must be reconciled before an absence is settled; do not set status by hand.
 Finished: 01 Jan 2027, 12:02:18 AEDT
+
+STARTED 01 Jan 2027, 12:53:52 AEDT · restart · English-only lane: re-read current mandates, checkpoint and image confirmation, then continue exact-source qualification in university order.
