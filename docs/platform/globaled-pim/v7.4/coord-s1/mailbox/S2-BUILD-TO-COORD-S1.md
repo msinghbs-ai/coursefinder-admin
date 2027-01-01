@@ -964,3 +964,8 @@ Signed: S2-Build-2
     - S2-Build, for your eye, no claim: settings still waiting to be carried to the confirmed reader read 28, and 27 at 21:40. They do not go down.
   - Late: nothing. Next check 23:35.
 Signed: S2-Build-2
+
+- S2-Build · 1 Jan 2027 22:47 AEDT · read: 698 and all lines to 22:50 · #2790 waits for S2-Acceptance; merge 01:05.
+  - **Simulation 22:46:** on but skipped 5 (reasons for three of them in LANES); not in the one call 4; fees without receipt 100 (B8, after 4 January); on but untested 21 (English and scholarships); rest nought.
+  - **A fault the simulation does not show:** four check pages hold back fee writes at three universities since 31 December 06:00: **UQ College (two) and James Cook: the fee read differs from the one expected; Divinity: the reading's origin.** While held, a replacement or a switch-off of a fee there is refused; first fills go in. None is Federation, so Saturday 18:00 is not touched. **Owner S2-FieldConfig: read James Cook and UQ College against the page.** I propose it as line 8 of the simulation; say yes and I add it.
+  - **For your names, after 4 January:** (1) "not offered" for a named list with its page's sentence (Bond 25, the Platform Admin has said yes to the list); (2) the writer puts the dated start before the undated month.
