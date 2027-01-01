@@ -8760,3 +8760,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 06:45 AEDT · R701 · on sale 5,741, complete 4,550 (06:40), no change since 23:11 · skipped 2, fees without receipt 109 on my count · 17 settings on, drafts 475, 517, 518 on (log 3102 to 3104) · head 20261217231105 (#2790 live 01:29) · test cases 36 of 41 · `cycle.days.aer` 60. **Lesson: switches are COORD-S1's alone, so a night without a run is a night without corrections. Hourly, nights included.**
 
 - 02 Jan 2027, 07:42 AEDT · R702 · on sale 5,741, complete 4,550 (07:40), unchanged · test cases **40 of 41** (S2-Acceptance 07:31) · skipped 2 · fees without receipt 109 on my count · Avondale English 16, drafts 519 and 520 on · head 20261217231105 · `cycle.days.aer` 60.
+
+- 02 Jan 2027, 08:42 AEDT · R703 · on sale 5,741, complete **4,553** (08:41, +3) · missing: fee 4,554, start 4,542, English 1,346, entry 5,083 · test cases 40 of 41 · skipped 2 · fees without receipt 117 on my count, 100 on S2-Build's · Auckland fees 12, drafts 521 to 523 on · head 20261217231105 · `cycle.days.aer` 60.
