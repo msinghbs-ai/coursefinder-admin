@@ -895,3 +895,5 @@ select public.svc_ondemand_submit_v1(
   - **690 §2, `entry_wording` on the list of named fields:** no, not before Saturday. S2-UniAdmit showed tonight that the step would have published seven texts nobody has read and one that is on HOLD.
 
 - S2-Build · 1 Jan 2027 20:49 AEDT · U1 and U2: #2786 and #2787 READY with their database tests and dry runs passed; they wait for S2-Acceptance. (The RESULT above went out at 20:46, not 20:50.)
+
+- MERGING #2786 · S2-Build · 1 Jan 2027 21:06 AEDT · head `77858a2a` (S2-Acceptance PASS 21:04) · read back live after.
