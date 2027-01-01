@@ -6592,3 +6592,5 @@ NEXT: COORD-S1 switch seven proven versions only with exact exclusions enforceab
 RESTART LINE: Avondale | English | v14 draft, scoped PASS16 | 0593a4ba-f49a-4fc4-8f93-112d0e3aede5 | eight MAPPING_VERSION_NOT_QUALIFIED; seven current-qualified switch candidates 640/640 pending COORD, twelve accepted withdrawals still active | recheck actual pointers, scope-safe qualification, named receipts, then Sydney/Monash and largest changed live gap.
 LESSON: A native switch preflight may match every stored case without activating or enforcing named course exclusions; keep scoped independent acceptance, native qualification, switch and admission receipt distinct; policy-only settings need their own positive-gate route.
 Finished: 02 Jan 2027, 05:02:22 AEDT
+
+STARTED 02 Jan 2027, 05:51:05 AEDT · restart · English AU53 current switch/receipt reconciliation and remaining exact qualification gaps
