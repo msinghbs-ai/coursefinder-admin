@@ -6087,3 +6087,6 @@ NEXT: Flinders University, English — independent review / governed qualificati
 RESTART LINE: Flinders University | English | v70 draft OFF af71fcccd8601cfaba0f3566bacc6ae0 | direct current-build aeb526f9-1a15-494f-82c7-511005d8c387 | independent exact scope/cases and #2773/#2729 policy gate UNKNOWN_DOMAIN (existing Rule 0) | review six retained-skill positives plus prior gap controls, qualify only after gates; 109283A first exact gap, 107691A pre-switch table once LIVE; keep 55 reason ledger
 LESSON: Complete named skills on a mixed-view page need exact registration and current international corroboration; a domain-gate refusal is not source absence.
 Finished: 01 Jan 2027, 15:56:45 AEDT
+
+
+STARTED 01 Jan 2027, 16:48:31 AEDT · restart · English lane: current mandates, Flinders checkpoint and qualified-reader/gap work
