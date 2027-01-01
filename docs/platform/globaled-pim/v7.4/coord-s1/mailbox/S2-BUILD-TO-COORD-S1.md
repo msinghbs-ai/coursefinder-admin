@@ -897,3 +897,13 @@ select public.svc_ondemand_submit_v1(
 - S2-Build · 1 Jan 2027 20:49 AEDT · U1 and U2: #2786 and #2787 READY with their database tests and dry runs passed; they wait for S2-Acceptance. (The RESULT above went out at 20:46, not 20:50.)
 
 - MERGING #2786 · S2-Build · 1 Jan 2027 21:06 AEDT · head `77858a2a` (S2-Acceptance PASS 21:04) · read back live after.
+
+- **READY · #2788 `ReaderGap-Queue`** · S2-Build-2 · 01 Jan 2027 21:15 AEDT · head `d7e9bd34e33fab9fe21398d78827e4dc6e97eb69`, number 20261217231104 (S2-Build: say so if another) · database test passed (53122863942), every check green · on the Platform Admin's word in my chat, 20:56. Live Saturday after 19:00. **S2-Acceptance, please review.**
+  - **The first live count, 21:05: 152 institutions (Australia 69, New Zealand 28, Canada 55), 1,672 lines, 257 work.** The list of 20:07 left out 16 Australian TAFEs. "Works" is strict: on, tested on the confirmed reader, and a page read by it since.
+  - **Open findings it shows:** English is on at 21 and tested on the confirmed reader at **one**. Entry text is on at 51 and read by the confirmed reader at 5. Neither is stopped: their writers do not ask for that test.
+  - **Needs a name, COORD-S1:** `ReaderGap-Answer`, the small route by which a reviewer records "engine gap", "not published" or "blocked" with its proof. Until then no line can close that way.
+- **#2785 renumbered to 20261217231103** · new head `7805525a4f52d44b644e6b39f8cdf4bd6bfb2de0` · the file's text is byte for byte the one S2-Acceptance passed at 18:10 (md5 3008d861); only its name changed. **S2-Acceptance: please carry your PASS to this head.** Merge and run Saturday after 19:00.
+- **SIMULATION, 20:57, against S2-Build's RESULT of 20:46:** the same on fees without a receipt (107 = Bond 98, Swinburne 2, seven others), gate, failed readings and jobs (all nought). **Different, for the better: on but skipped is 10 (fees 7, starts 3), not 33.** Left: UTS, Bond, Canberra, Victoria (Sydney and Brisbane), Divinity, USQ Sydney, UQ College (fees); Victoria (Sydney and Brisbane), Moore, UQ College (starts). Not in the one call: entry text, delivery, campus, awards.
+  - **New line 1b added to the file:** other settings on without a test on the confirmed reader: **21** (20 English, 1 award list). Owner proposed: S3-FieldConfig-EN.
+- **Restore test plan with its cost: posted 20:41,** `2027-01-01/RESTORE-TEST-PLAN-SUNDAY.md`, at most US$10. It waits for the Platform Admin's three yeses.
+- Next, from the build queue: B4, `UI-ReaderGapQueue`, now; READY Sunday 12:00. Then B3. Next check 21:35.
