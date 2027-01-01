@@ -1467,3 +1467,19 @@ STARTED 1 Jan 2027, 18:34 AEDT · restart · LANES § Live checked first. Monash
 PROGRESS · Checked the release 687 calendar-level issue against the retained universities. Monash's live v34 uses seven valid `ref.study_levels` codes. Neither the active nor the qualified Sunshine Coast (v31/v35) or Southern Cross (v23/v27) mapping sets a calendar-level filter. The reported label-versus-code refusal is absent from these mappings. No setting edit.
 
 Live 2027, build `24c8a16be9c8`, skip-filled off. Qualifications 1111 (Sunshine Coast v35) and 1110 (Southern Cross v27) still verify on that build; their intake switches await independent acceptance and COORD activation. Monash draft 475, exact fee 102716D and three link reviews remain pending. §4 held 0 → 0; §4b receipts 0; gain 0; no reader job; 0 capture credits. Keep the exact named order after activation: 096507A first, and Southern Cross 102591A on its own approval.
+
+STARTED 1 Jan 2027, 19:32 AEDT · restart · LANES § Live checked first. Monash remains claimed. Western Sydney and RMIT remain with S2-FieldConfig under release 656. All 52 Western Sydney evidence pairs remain recorded.
+
+PROGRESS · Release 689 and S2-Build's 19:33 rehearsal notice suspend merges, database tests and setting switches until its RESULT. Read-only check: 2027, build `24c8a16be9c8`, skip-filled off. Sunshine Coast qualification 1111 (v35) and Southern Cross qualification 1110 (v27) still match that build; v31 and v23 remain active. The named acceptance and activation gates remain open. Monash draft 475, the 102716D fee decision and three link reviews remain pending.
+
+§4 held checks 0 → 0 on the read-only checkpoint, §4b receipts 0, gain 0, reader pages 0, credits 0. The checkpoint PR can automerge after S2-Build's rehearsal RESULT lifts the stop. After independent acceptance and activation, resume the previously named exact copy checks and bindings.
+
+STARTED 1 Jan 2027, 20:33 AEDT · restart · Checked LANES § Live first. Rehearsal 2 remains under S2-Build's merge and testing stop. Monash remains claimed. Western Sydney and RMIT remain with S2-FieldConfig under release 656. All 52 Western Sydney evidence pairs remain recorded.
+
+PROGRESS · Release 692 / config queue C1 assigns this lane Australia's 16 fee settings, largest first. Screened existing records only: 1,471 active courses across the 16. Five have active 2027 fee schedules with exact schedule-sourced live records: Australian Catholic `acu_2027` (101 courses), University of New England `une_2027` (91), Notre Dame's 47-code `01032f_2027_cb318e7166a9` (47), CQUniversity `cqu_intl_2027_guide` (38, first-year basis), and NIDA's BFA `nida_bfa_intl_2027` (6, MFA remains held). These counts show the existing route and scope, not course completeness or an approval to write.
+
+The other 11 have stored bound pages. None has a ready course-page fee draft proved by the existing hash-matched current-build international fields results in this screen. Excelsia and AFTRS also have held schedules. After the rehearsal RESULT, start with Western Australia (325 active, 68 bound without a 2027 provider fee), then Torrens (191) and Edith Cowan (170). Inspect the stored 2027 international blocks and schedule evidence one university at a time. Target 3 January 18:00 for a named disposition on all 16, as directed in release 692. Recheck unproved cells before calling them draft-ready or not published.
+
+Monash draft 475, 102716D and three link reviews remain pending. Qualifications 1111/1110 match the confirmed build; Sunshine Coast v31 and Southern Cross v23 remain live. Rehearsal U1's carry-forward is with S2-Build under release 693. §4 held 0 → 0; §4b receipts 0; gain 0; reader pages 0; credits 0. Leave Admin PR #8811 queued until the merge stop lifts.
+
+Register update for the five verified schedules: Admin PR #8829, queued with this checkpoint until S2-Build posts the rehearsal RESULT.
