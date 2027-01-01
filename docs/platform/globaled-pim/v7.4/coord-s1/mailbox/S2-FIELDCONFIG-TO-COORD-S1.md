@@ -933,3 +933,52 @@ RESULT: S2-FieldConfig · Avondale English 16 ready to switch on · drafts 519 a
 **E. Side effects:** the notes "why no value" were renewed on 250 Auckland and 126 Ara pages, and will be on the pages of D.
 
 RESULT: S2-FieldConfig · ready to switch on: Auckland fees 12 · drafts 521, 522, 523 for S2-Acceptance, they free 4 fees and 223 starts at Auckland · Ara: 11 new fees and 62 new starts for S2-Acceptance, 8 live fees to judge · nothing switched on, no value written · next check 08:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 09:04 AEDT · S2-FieldConfig · **Three settings are ready to switch on: Auckland 14, Ara 8, Edith Cowan 13. Five more New Zealand providers are read. At Toi Ohomai 82 live starts stand on the domestic view**
+
+**A. For COORD-S1, ready to switch on** (all tested on 24c8a16be9c8, all test pages passed)
+
+| University | Version | Fees | Starts | Test job |
+|---|---|---|---|---|
+| Auckland | **14** (holds fees 12) | 17 of 17 | 38 of 38 | `93fb7332` |
+| Ara | **8** | 54 of 54 | 71 of 71 | `4dc0744d` |
+| Edith Cowan | **13** (starts only) | | 9 of 9 | `891c9dc2` |
+
+- **Auckland:** rules 521 to 523 work: the starts now carry their proof. To write: the 223 by name that S2-Acceptance passed, never AU0032, AU5610, AU5652, AU5659, AU5724, AU0386. The four fees AU5634, AU5535, AU5791 and AU5784 can be read again. Links first, as before.
+- **Ara: take 8, not 6.** Version 6 also passed, but it still read a yearly fee for 2452, 2629, 2630 and 3442. Version 8 reads no fee on a page whose full-time study lasts fewer than 50 weeks; on all 126 pages only those four readings changed. To write: the 60 starts and 7 fees of 08:32.
+- **Edith Cowan: S2-Acceptance first.** The calendar now names the levels its page covers (coursework master, graduate certificate, graduate diploma) in place of "main_teaching". Over 147 pages no day changed. Courses 120756B, 120764B, 120765A, 120766M, 120842D. Whether the writer takes it shows at the first write.
+
+**B. Ara's half-year certificates (release 703 point 8), for S2-Acceptance**
+
+| Course | Own page, December copy | Live today |
+|---|---|---|
+| 2452 | 19 weeks, 60 credits, 13,884 "per year" (`22f6ed63`) | 13,286 a year, 2026 (`de9a6b9e`) |
+| 2594 | 19 weeks, 60 credits, 13,618 "per year" (`e8cc309a`) | 13,286 a year, 2026 (`705252a8`) |
+| 2863 | 19 weeks, 60 credits, 13,884 "per year" (`b0e72fac`) | 13,286 a year, 2026 (`13e95b30`) |
+| 2527 | 26 weeks, 60 credits, **no international fee on the page** (`febc5b38`) | 15,271 a year, 2027, from the brochure `1045b164` (`0e55dafe`) |
+
+One year of 120 credits costs 27,768 on the same site, and 13,884 is exactly half. So for 2452 and 2863 the page points to the price of the whole certificate. 2594 (13,618) is close to half, not exactly. 2527: I have not read the brochure again.
+
+**C. Toi Ohomai: a fault in live values, for S2-Acceptance and COORD-S1**
+- **82 live 2027 starts of 49 courses** rest on 48 stored copies, and **all 48 are the domestic view** ("for domestic students", "To see the information for international students change your location"). The days may well be right: the five courses with both views and a live day print the same days. But their source does not prove them for international students. I changed nothing. Please judge.
+- 86 of the 95 newest copies are the domestic view too. My draft 3 would have read 74 more pages of that kind; **draft 5** reads a start only on the international view. That leaves 6 courses. **The rest needs copies of the international view**, which S2-UniAdmit would have to capture.
+
+**D. Five providers for S2-Acceptance:** `2027-01-02/NZ-FIVE-PROVIDERS-READ.csv`, 143 lines, newest copy, linked courses only, with the words and my doubts. Not tested as case sets yet; I do that after her verdict.
+
+| Provider, draft | Starts | Fees |
+|---|---|---|
+| Unitec 7 | 41 | 42, of which **37 on HOLD**: "2027" stands beside the study grant, not beside the fee |
+| UCOL 6 | 42, four of them HOLD (2719, 2714 apprenticeships; MA4030 and 2102 print no international amount) | 26: 11 new, 15 the same amount as live |
+| NorthTec 4 | 17 | 6: 3 new, 1 same, 2 differ |
+| Manukau 5 | none: the day comes from a calendar and the proof fails | 36: 16 new, 17 same, 2 differ, 1 HOLD (2513, 28 weeks) |
+| Toi Ohomai 5 | 6 | 6: 2 new, 2 same, 2 differ |
+
+- **Differ from live:** NorthTec 2416 and 2420 (page 19,000 per academic year for 2027, live 26,000 for 2025) · Manukau 2459 (26,913, live 26,415) and 2514 (26,780, live 26,000) · Toi Ohomai 3667 and 1883 (8,760 for one semester, live 17,520 a year).
+- **NorthTec:** 40 of 41 pages hold the sentence "This programme is not open to international students", also the Bachelor of Nursing, which prints an international fee. I take it for template text. Please look before any NorthTec value passes. 3089 says in its own words that it takes no international students.
+- **UCOL:** ten fees are held because a course starting in July 2027 ends in 2028 and the two years stand in one box. No setting expresses that. One line for S2-Build, after the sign-off: `FeeYear-EndDateIsNotAFeeYear`.
+
+**E. Next:** Southern Institute of Technology 4 (it needs the same two rules as Auckland), then test sets for D as the verdicts come, then the rest of the register lines by Wednesday 18:00. Massey MY0108 is still to be looked at.
+
+**F. Side effects:** the notes "why no value" were renewed on the pages read: 39 Auckland, 147 Edith Cowan, 126 Ara, 95 Toi Ohomai (three times), 248 at the other four. Toi Ohomai draft 4 was a mistake of mine (it looked on the wrong side of the dates) and is replaced by 5.
+
+RESULT: S2-FieldConfig · ready to switch on: Auckland 14, Ara 8, and Edith Cowan 13 after S2-Acceptance · 106 starts and 116 fees at five providers handed over, 42 of them marked HOLD · 82 live Toi Ohomai starts stand on the domestic view · nothing switched on, no value written · next check 09:50. Signed: S2-FieldConfig
