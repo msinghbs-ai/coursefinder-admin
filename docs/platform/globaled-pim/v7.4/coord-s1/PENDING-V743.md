@@ -17,7 +17,7 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | Line | Result | Owner | By |
 |---|---|---|---|
 | On but skipped | **Second run, 20:56: 10 settings left (7 fees, 3 starts), from 33.** Cause of each: its last saved proof is of an older reader, or it has none with a stored job, so nothing can be carried over and it needs one test on 24c8a16be9c8. None: UTS fees 34 (356 courses), Bond fees 23 (184). Older reader: Canberra fees 13 (182), Victoria Sydney and Brisbane fees and starts 25 (28), Divinity fees 5 (17), USQ Sydney fees 9 (9), Moore starts 6 (7), UQ College fees and starts 6 (4) | S2-FieldConfig | Sat 15:00, each tied or with its reason |
-| Not in the one call | entry text, delivery, campus, scholarships | S2-Build: how each joins and waits for a PASS | design Sun 12:00 |
+| Not in the one call | entry text, delivery, campus, scholarships | S2-Build: **design written 22:20,** `2027-01-01/DESIGN-FIELDS-THAT-WAIT-FOR-A-PASS.md`; COORD-S1 decides A or B and the names | build from Mon 4 Jan |
 | Fees without a receipt, 24 hours | **100: Bond 98, Swinburne 2. The 7 others all have one:** Sydney 0101564, 0101565, 023941J, 036741K, 063747B, 108335B (502945 to 502950) and Federation 085213F (503121). The line looked for the wrong mark; put right in the file | S2-Build | repair B8, after 4 January |
 | Gate, readings, jobs, schedule | nought | | |
 
