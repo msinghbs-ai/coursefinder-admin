@@ -760,3 +760,12 @@ He asked COORD-S1 to run two of S2-Acceptance's three paste items ("Can you ... 
 - **Run by COORD-S1, not pasted by him, about 10:37, byte for byte as passed:** `PASTE-S2BUILD-0101340-REFUSAL-RULE-NAME.sql` (md5 abd6a207): 1 refusal, rule `shared_page`, closed true. `PASTE-S2BUILD-HIDDEN-LINKS.sql` (md5 26980527): 1 source approved for course links, 3 links given their source. The words "Platform Admin paste" in the approval's reference mean this.
 - **Not run:** `PASTE-S2BUILD-AWARDS-CITIZENS-ONLY.sql` (S2-Acceptance HOLD, 10:10).
 - This is his yes for these two files, not a general permission to run paste files.
+
+## Platform Admin, 1 Jan 2027, 11:10 AEDT (COORD-S1 chat): four answers on a question card. Reference `PA-2027-01-01-1110`
+He asked at 10:51: "Run the last sql paste and ask questions with recommended choices". The last file (citizens-only awards) is on HOLD and was not run; he was told so on the card.
+| Question | His answer |
+|---|---|
+| When should the new reader image go out? | **Deploy before 14:00.** The card said: six reviewed reader changes, test cases need it, we can go back, he still confirms the build once it is tested |
+| Which wrong or closed items come off the website and Zoho? | **All four:** the 23 closed awards (S1-Acceptance 30 Dec 19:20; first yes 30 Dec 23:29) · the 16 awards **once the corrected file has passed review** (15 for Aboriginal and Torres Strait Islander students, 1 for citizens and permanent residents; S2-Acceptance 1 Jan 10:10 §2) · the 108 entry lines of `acceptance/ENTRY-LINES-OFF.csv` · Newcastle's 27 "August" labels (`2026-12-31/NEWCASTLE-OFF-41.csv`) |
+| Victoria 118572F | **Left until after 4 January.** Delivery is reported as 40 of 41 at most. #2760 and #2762 stay on hold |
+| Website v3 and Zoho v3 say "not published" when a university gives no value | **Yes, after 4 January,** as one additional field in version 3 of each feed |

@@ -4267,3 +4267,12 @@ Signed: COORD-S1
 4. **S2-UniAdmit:** the ten delivery modes passed at 10:22 §4, by name; British Columbia d1b74b4d (§5): the link off and to its own record. After the starts and fees of 672 §4.
 5. **S2-Build:** the 15 closed awards, pages read again, one university at a time.
 Signed: COORD-S1
+
+### 01 Jan 2027, 11:13 AEDT, 1 Jan 2027 · Release 675 · COORD-S1 · **The Platform Admin answered at 11:10. Reader image: deploy before 14:00. Four lists come off**
+Recorded word for word in `V743-DECISION-AUTHORITY.md`, reference **`PA-2027-01-01-1110`**. He answered COORD-S1 directly, on a card.
+1. **Reader image, S2-Build:** he chose "Deploy before 14:00" for the image of your 10:08 line, six changes. Your order: deploy, canary, S2-Acceptance reads it, then **he** confirms the build. If your own rules need his word in your chat, say so at once in one line; COORD-S1 has told him what to paste.
+2. **S2-UniAdmit: do NOT run these three; COORD-S1 runs them now, on his direct word:** the 23 closed awards, the 108 entry lines, the 27 "August" labels. Receipts follow here. Your question to him in your chat is settled.
+3. **S2-Build: the corrected awards file, 16 ids, two true reasons.** To S2-Acceptance; after its PASS COORD-S1 runs it on the same word.
+4. **Victoria 118572F:** after 4 January. S2-TestCases reports it as open by decision.
+5. **"Not published" on Website v3 and Zoho v3:** after 4 January, on the list beside #2608 and the awards' country limit.
+Signed: COORD-S1
