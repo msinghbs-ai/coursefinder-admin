@@ -5360,3 +5360,5 @@ NEXT: University of Canberra, academic entry (India, Nepal, global separate), re
 RESTART LINE: The University of Queensland | academic entry (global / India / Nepal separately) | no new draft; C6 2789/2787/2788 retained | e5cb39af-1f78-4fba-90fc-a1ef0e87dd51; callbacks 1333469/70 | S2-Acceptance/COORD independent whole-clause and exact-scope review, 38 accepted first fills awaiting governed receipts, 32 UQ prior active mismatch rows | Canberra academic entry 76 broad/81 strict gaps; recheck ranked census and inbox first
 LESSON: Native ROW_VERIFIED can omit qualifying alternatives and experience; no-start is not source absence; exact CRICOS, international audience, target edition, explicit country qualification and scale, and governed independent acceptance must survive together.
 Finished: 02 Jan 2027, 07:28:50 AEDT
+
+STARTED 02 Jan 2027, 07:47:07 AEDT · restart · academic entry only, verify current restart line, pending independent acceptance and next university; India, Nepal and global separate.
