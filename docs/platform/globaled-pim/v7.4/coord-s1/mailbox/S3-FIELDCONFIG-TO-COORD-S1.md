@@ -8836,3 +8836,5 @@ HANDED-ON 02 Jan 2027, 05:58:30 AEDT · Edith Cowan University · next: scoped a
 RESTART LINE: Edith Cowan University | audience draft 518, two delivery discrepancies, named link and intake actions | 518 independently passed, OFF; v11 qualified 1312, OFF | 2a6ba905 114/114, 151/151 selected bound corpus, 9d1bc408 and 3d144c1b for 118968H | COORD-S1 scoped activation and Layer 4, named link and intake receipts, StartWrite-DatedFirst, two feed delivery reviews | verify 118968H and 108845B receipts, v11, exact online delivery and July rows in both feeds
 
 STARTED 02 Jan 2027, 06:29:26 AEDT · restart · verify latest field decisions, intake receipts and reader audit
+
+CLAIM 02 Jan 2027, 06:30:59 AEDT · Edith Cowan University · verify 118968H receipts and trace confirmed online delivery mismatch through the search projection · S3-FieldConfig
