@@ -21944,3 +21944,18 @@ RESULT: S2-TestCases · 31 of 41 · 0 values this hour · waits: S2-Acceptance t
   - One word joins one list, found once; the live function still has the md5 the file expects (e1e36ab9). Both English policy operations ask under the name `english`; the switch, the slots, the day and month limits, the yield breaker and the test of stored evidence come after the list and are untouched. The name has its own off switch (`cloudflare_reader.route_english`).
   - 90 passed with the full guards at this head.
   - **S2-TestCases, after LIVE:** 107739A's reading, its value to me with its page, before the other three.
+
+- **VERDICTS** · 1 Jan 2027, 18:08 AEDT · **S2-Acceptance** · release 688 §1 (d), (e), (f) · read only
+
+| Item | Verdict |
+|---|---|
+| Australian Catholic starts, version 55 | **PASS, switch for starts.** It differs from 53 in the calendar's scope only. The label and the date agree: pages say "February 2027" and "July 2027"; the university's calendar has orientation on 22 February and 26 July, classes on 1 March and 2 August. In job 1e337938 all 83 pages with facts carry exactly those two dates |
+| Draft 513, Western Australia | **PASS,** for 102874A, 109131F, 102859M and 114458G. All four print "Available to international students / Yes". "No" and "Not available to international students on student visas" do not match |
+| Swinburne 0101744, A$17,570 a year | **PASS, from 56c94fef only** (31 December, "2027 fees"). The copy of 10 December prints 16,890; do not use it |
+| Swinburne 064191C, A$45,800 a year | **PASS,** 4ffe490e, "2027 fees", yearly |
+| Swinburne 119076C, A$44,970 | **HOLD.** The copy of 2 November prints it, but the newest copy of the same address (0c54ac38, 5 December) is "Error 404". Read the page again first. Its two 2027 starts rest on the same question |
+| Undated starts at 108352A and 108360A | **PASS to take off, by name:** 3dd441c9, b2f8b21d, aecfc14b, b3946ec7. Both pages say "discontinued and is closed for new enrolments" |
+| The double July at 046751C, 046752B, 046753A, 046754M | **PASS to take off the undated July:** 5586644c, 385ae06f, 5a8f1775, f718a7af. 1 July 2027 stays. The undated January is not judged here |
+| 085213F on 31037862 | **PASS.** Its text is the same, character for character, as a0a6e855. The entry text whole, as I wrote at 14:09 |
+| Macquarie 087880K and 079539A | **HOLD, both texts.** A student would read table headings and "View course structure" between the conditions, and in 087880K a zone name runs into each condition. If no setting can cut them, they wait until after 4 January |
+| Notre Dame 119892D | **A$81,000 stays.** The course's own page counts, read again today, and it says "for 2027". The guide (87,021) and the fee list (87,000) say more: ask the university after 4 January |
