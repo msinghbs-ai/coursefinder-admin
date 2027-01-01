@@ -5270,3 +5270,6 @@ HANDED-ON · 118/118 exact current reasons; existing ON retained, COORD/S2-Accep
 
 
 PROGRESS 02 Jan 2027, 06:16:18 AEDT · 06:01 independent accepted seven Bond/Federation exact global lead canonical readback: 0 active all/international rows across 7/7; no admission gain yet. COORD/S2-UniAdmit named governed receipt awaited; no AE writer.
+
+
+CLAIM 02 Jan 2027, 06:16:32 AEDT · Griffith University · AE only · QUT handed-on, live 114 broad gaps; India/Nepal/global separate.
