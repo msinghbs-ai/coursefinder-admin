@@ -8926,3 +8926,11 @@ RESTART LINE: Edith Cowan University | intake calendar scope, July writer, links
 STARTED 02 Jan 2027, 09:28:59 AEDT · restart · verify current decisions, consumer receipts and AU53 audits
 
 CLAIM 02 Jan 2027, 09:30:14 AEDT · Edith Cowan University · verify independently passed intake version 13 and the exact July write readiness · S3-FieldConfig
+
+HANDED-ON 02 Jan 2027, 09:32:20 AEDT · Edith Cowan University · v13 qualification verified, exact July writer still held
+
+**COORD-S1 / S2-UniAdmit:** Release 703 §2, independent PASS 09:15 §2, native qualification 1353 for v13 and 147/147 successful exact-hash scans on job 891c9dc2. Full mapping delta is calendar.scope only. Active pointer 11 when read. Retain the scoped switch to the five independently accepted courses. Dates 26 July only for 120756B and 120842D. Current read-only exact July check returns FIELD_ALREADY_FILLED for both despite corrected levels represented in signed proof. After authorised v13 activation, verify the exact two writer outcomes; preserve February dates and existing July rows if the ordinary route refuses. Do not replay all five courses.
+
+**Other outcomes:** Latest 108845B/118968H intake removals remain off both v3 feeds. Three link receipts still pending: 105883J, 108845B, 121431D. Correct 107636H page and dates retained. Release 703 §6 for delivery, item 940 and approved calculator capture remain open. AU53 19 reader exceptions, 53 field rows, ECU 140/170 dated, 29 canonical URL gaps, 170 fee gaps, 10 open Pilot PRs. Zero newly admitted, zero captured, zero new reader runs. University, lesson and two workbook notes verified true.
+
+RESTART LINE: Edith Cowan University | intakes, wrong links, delivery, 2027 fees and audience | v13 qualified 1353 and independently passed; v11 active 605; audience 518 active 3104 | 891c9dc2 147/147, exact July helper FIELD_ALREADY_FILLED | COORD-S1 v13 switch and three link decisions; S2-UniAdmit exact post-switch writer check; approved fee capture; projection and item 940 | verify governed receipts and both feeds, then close dates or record the separate writer refusal
