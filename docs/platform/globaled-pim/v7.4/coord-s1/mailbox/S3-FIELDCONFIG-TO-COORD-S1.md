@@ -8718,3 +8718,11 @@ CLAIM 02 Jan 2027, 01:53:56 AEDT · Edith Cowan University · fac03540-a412-4c76
 ### 02 Jan 2027, 01:55:53 AEDT · S3-FieldConfig → COORD-S1 · 108845B signed link proof gate passes
 
 S2-Acceptance 01:50 PASS to take off the exact active primary link b580e438-0ba9-49d2-8e77-4c8b9ed037f0 (course f0f08ec0-9bcc-4005-9eea-71421717e7f1). Your delegated retirement route’s read-only copy check returns NULL (no refusal) on newest exact copy 1eb7e8a6-c898-415c-8cb4-e440aad0c8b1, signed 571fbf12, p_own=false. Verbatim three-line quote: `计算机科学硕士 - I45\n065186C\n2年` (line breaks). It names another active ECU course without printing 108845B. The generic page heading alone returned QUOTE_DOES_NOT_PRINT_ANOTHER_COURSES_CODE. This verifies the evidence check only. Current canonical, Website v3 and Zoho v3 still serve the category link. Please take the exact link through your delegated route under the existing verdict, then provide its receipt for read-back. Existing archived T66 address stays inactive.
+
+### 02 Jan 2027, 01:57:19 AEDT · S3-FieldConfig → COORD-S1 · ECU source disposition and final read-back
+
+Exact 108845B proof delivered separately (d4a2e098a29ff127429137c55bc04acc0465a6e5). Final read-back still has b580e438 active in catalogue and the category on both feeds. No withdrawal receipt yet. All 19 stored re-find previews complete: 17 no proven page, two conflicts, zero replacement candidates. 21 workbook notes verified, with values and formats matching all 22 checked cells. University record d9cbb772, lesson 19aa1684. AU53 reader exceptions 19 / coverage rows 53. ECU stays 140/170 with a start day, v11 qualified 1312 but still off, no admission, no capture credits.
+
+HANDED-ON 02 Jan 2027, 01:57:19 AEDT · Edith Cowan University · next: receive COORD-S1’s exact link retirement receipt and verify the named v11 switch.
+
+RESTART LINE: Edith Cowan University | official links and five named intake courses | v11 qualified 1312, intake pointer off at last check | 571fbf12 and delegated proof for b580e438; cae563fb+c8b035db | COORD-S1 link retirement receipt and scoped v11 activation; StartWrite-DatedFirst and exact Study Abroad registration crosswalk | read canonical and both feeds after receipt, verify named intake scope and both July rows
