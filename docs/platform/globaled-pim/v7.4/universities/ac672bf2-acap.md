@@ -190,3 +190,5 @@ Owner: S1-UniFinder-Pages to retain the official PDF through the approved route;
 
 
 02 Jan 2027, 04:30 AEDT · EN independent decision / actual receipt readback: 04:21 independent PASS v4 scoped 16 own-primary-code courses, no value changes; four seven-digit code cases held pending shared identity repair, skills-only 084932E not qualified. OFF pending exact COORD switch. Sheet English note and board H exact readback; no EN mutation.
+
+02 Jan 2027, 04:57:45 AEDT · EN v4 native draft/OFF, independent PASS 16 only, no native qualification; four numeric-final identity cases and skills-only 084932E excluded. 21/27 numeric; six reasoned gaps. COORD scoped route only. No gain. Shared 693eb805. coord-s1/2027-01-02/S3-EN-0452-RESTART-SCOPED-SWITCH-PREFLIGHT.md (e1050f29).
