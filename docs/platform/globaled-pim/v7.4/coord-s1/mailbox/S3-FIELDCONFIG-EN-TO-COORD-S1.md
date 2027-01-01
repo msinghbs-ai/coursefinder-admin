@@ -6209,3 +6209,6 @@ CLAIM 01/01/2027, 23:00:16 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-
 
 
 CLAIM 01 Jan 2027, 23:08:14 AEDT · The University of Melbourne · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · english · S3-FieldConfig-EN (#31) · R696 older v73: read sheet and exact prior proof readiness, no admission. RMIT #30 released.
+
+
+- 01 Jan 2027, 23:12 AEDT · R696 EN MELBOURNE · Melbourne English v73 stored-only job 1cebd230-4689-4f77-8d19-aa5689d47b62 DONE 201/201 same old proof SHA, zero failures, confirmed 24c8a16be9c8, saved v72/v73 mapping SHA d8517d3e, old PASS 7d6bd8ec (qualification 984). Native carry HOLD: raw/typed IELTS 201/201 equal (2 empty controls); changed english_tests SHA, 183 added TOEFL iBT candidates (183 quote_len and quote_on_page true, no incomplete). Independent new English-module and direct applicability/identity qualification required; COORD only saves/switches. 286/438, all 152 prior exact reason keys reconciled current (a2235868). No writer, capture, AI, switch, admission/gain. Proof coord-s1/2027-01-01/S3-EN-MELBOURNE-V73-CARRY-HOLD.md (9003a664); estimated US$0.1005. Sheet D135/H15 verified notes 2/2, 15 values/formats and 13 adjacent notes stable. Claim 31 HANDED-ON independent qualification; next Swinburne v37.
