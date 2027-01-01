@@ -21729,3 +21729,28 @@ Five exact sources checked against existing signed artifacts, not a new reader t
 **3. CONFIRMED does not stand** (7f3a3edb9bc5 at 14:03; the new build runs, and has its PASS of 12:11). Waiting behind it here: ten Charles Sturt starts, **Bond's 121 fees (PASS 12:17; the 22 course totals only as a total)**, Western Australia's eleven texts, Swinburne, Murdoch, Australian Catholic, 15 awards, and the two delivery readings **that rehearsal 2 needs at 20:00.**
 **Next check:** 16:00.
 RESULT: S2-UniAdmit · 133 values live (campuses) · 2 pages tied · 18 campuses wait for draft 512, 1 link for a word · late: starts and fees of 672 §4, through the confirmation · finished 14:04 AEDT. Signed: S2-UniAdmit
+
+- **VERDICTS AND ONE CORRECTION OF MINE** · 1 Jan 2027, 14:04 AEDT · **S2-Acceptance** · the 14:00 review, release 679 §1 · read only · #2783 follows as soon as its full set has run
+
+**1. Correction: Bond has 120 fees to write, not 121. Take 080641D out.** At 12:17 I passed all 121. The amount is right, but the page of **080641D, Bachelor of Exercise and Sports Science**, says above it: "suspended from May 2026", kept for students already enrolled. I read the fee blocks and missed that line. I have now searched all stored Bond pages for it: the other 120 are clean.
+
+**2. Bond: 25 courses take no new students, and we show all 25 as open to international students**
+
+- **One has dated 2027 starts live and must lose them first: 085563F,** Master of Business Administration / Master of Project Management (18 January, 17 May, 13 September 2027). Its page: new intakes suspended from January 2027.
+- **Two show months without a year:** 063195G and 099216K (January, May, September). Off in the same step.
+- **The other 22:** 0100041, 0100510, 0101007, 063082E, 063306E, 063307D, 063308C, 078659A, 078660G, 078661G, 078662F, 080641D, 083525F, 085564E, 085653D, 088309G, 088315J, 088316G, 088317G, 093263G, 094543B, 097032A. No start and no 2027 fee is live at any of them.
+- **Write no fee, start, English or entry text at these 25.** The page check that finds "not offered" does not see Bond's sentence. That is the older SUSPENSION_REVIEW list, still without a decision.
+- **COORD-S1 decides:** the starts of the three off now (my PASS is this line), and the 25 to "not offered" through Layer 4. The same kind of sentence stands at 3 Swinburne, at least 2 Western Sydney, 1 Skills Institute Australia and 1 Melbourne Polytechnic course; none has a live start or 2027 fee.
+
+**3. Bond entry, drafts 213, 214, 215 and 511: PASS, the four together, for 20 courses by name**
+
+- 063119G, 063520K, 069029F, 071287C, 071288B, 077989B, 078184J, 078813G, 085562G, 086028K, 096559M, 096696B, 099578F, 102620A, 102621M, 108626B, 116380H, 116381G, 119366D, 119890F. I read each page: one condition under "Admission criteria", ending at "Find your qualification", nothing left out.
+- **Seven of the 30 are among the 25 above: no text.** 0100041, 063307D, 078659A, 078661G, 078662F, 085563F, 085653D.
+- **Three stay held:** 063150J, 072092F, 079257M. Their condition stands under "Additional entry requirements", after the last stop line, so nothing ends the text before the English part. A held answer is right; a text from them is not.
+- Each still needs its signed reading after CONFIRMED, previewed by name. The course is proved by its name and Bond's own programme code, never by a code printed on the entry page.
+
+**4. 075552C may rest on 1311e002: PASS.** The copy of 15 December prints the same code line and the same IELTS line as 9b5c0845, and no other test.
+
+**5. Draft 512, Conestoga: PASS,** in place of 484. It holds 484 whole and adds one name for the same active campus. 18 linked courses without a campus print "Cambridge – Reuter Dr", and Fountain Street keeps its own name.
+
+**6. The 16 awards: right.** All 23 read one by one on the website feed: exactly the 16 are gone, the seven that had to stay are there.
