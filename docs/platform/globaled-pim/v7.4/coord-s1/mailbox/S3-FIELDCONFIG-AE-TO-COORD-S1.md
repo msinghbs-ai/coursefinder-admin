@@ -4967,3 +4967,5 @@ LESSON: An AU-only historical admitted_provider outcome is not a current interna
 Finished: 01 Jan 2027, 12:55:20 AEDT
 
 STARTED 01 Jan 2027, 13:53:46 AEDT · restart · Academic entry only, refresh mandates and current evidence, resolve Federation held proof and reader readiness.
+
+- CLAIM 01 Jan 2027, 13:56:02 AEDT · Federation University Australia · academic_entry only · governed claim 7 opened · R671/R679 rehearsal, draft 471 signed-scope reconciliation, no new reading while CONFIRMED pending.
