@@ -5413,3 +5413,5 @@ LESSON: Exact accepted Nepal 2.4/4 scope does not confer provider-wide or global
 Finished: 02 Jan 2027, 10:00:40 AEDT
 
 STARTED 02 Jan 2027, 10:51:16 AEDT · restart · academic entry India/Nepal/global; current queue, independent verdict and reader configuration reconciliation.
+
+CLAIM 02 Jan 2027, 10:53:53 AEDT · University of the Sunshine Coast · S3-FieldConfig-AE · current ranked 52 broad academic-entry gaps; India, Nepal, global separately. CQU raw job completed 20/20; native still 48 unsigned, 14 unbound, 8 identity; no replay.
