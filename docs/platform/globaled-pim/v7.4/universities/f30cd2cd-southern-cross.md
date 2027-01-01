@@ -901,3 +901,15 @@ Both v26 manifests confirm build `7f3a3edb9bc5` and explicit year **2027**. Fiel
 Six cases matched, including five exact positives and one must-be-empty. The extra 117758D copy printed a code but could not be resolved to a current own registration, so it was excluded from cases and bindings. Governed cases qualification saved **v27 for intakes only**. The saved version differs from live v23 only by the marker. Both live pointers are still v23. The 2027 calendar separates Term 2 on 3 May from Queensland on 4 May. No Term 2 treatment was changed or tested by these cases, and this handover authorises only the named 102591A binding. No fees, starts, affiliations or entry rows were written.
 
 S2-Acceptance reviews v27 and COORD-S1 switches intakes only on the verdict. Then recheck current course and reader fences, bind the one exact public copy through `course_page_bind_copy_v1`, and verify the selected evidence before taking any signed entry proof to S2-UniAdmit. After midnight, explicitly pass 2027 to all reader requests and verify the manifest year (S2-Acceptance 22:36 §1). §4 held 0 → 0, §4b receipts 0, gain 0. Eight copies in the last job, 16 page-route results, no captures or credits. Signed S3-FIELDCONFIG-2.
+
+### 1 Jan 2027, 23:38 AEDT · Release 699 switched on intakes v27 and assigned the one named tie
+
+COORD switched on v27 at 23:14:04 AEDT after S2-Acceptance passed the same-address tie for `102591A` at 22:40. Fees remain v23. S2-UniAdmit owns the tie under release 699 §1. The live selection still points to the prior copy.
+
+| CRICOS | Existing selected copy | Approved copy | Current dated starts in 2027 | Current international tuition |
+| --- | --- | --- | --- | --- |
+| 102591A | `f1ff23e2-a4b8-485f-a4bd-70e44038a4e7` | `b0e9e4b8-da3d-4079-a86c-5c742039acd0` | 2027-03-08, 2027-07-05 | A$27,000 |
+
+The approved copy is current, owned by the provider, and on the same bound address. Newest hash-matched fenced `fields_v1` job `c8995316-2134-46fa-bccb-ec3814d7d1b8` used saved v27, matching manifest digest, reader `24c8a16be9c8`, year 2027. It contains only CRICOS `102591A`, international view true. Governed page check passed. No manual lock, address block or pending link review. Both 2027 dates match the canonical set.
+
+Fee parity is the amount and printed period on both the retained fee evidence `6cfb4c0b-c01b-4c11-880a-84d5528bf8cd` and the new copy. Both say A$27,000, first year only. The existing fee row uses `indicative_annual`; this is a pre-existing basis difference and the release assigns a copy tie only. Keep that fee and the starts as they stand. Use target year 2027 explicitly and verify the manifest after midnight. No binding, reader replay, receipt or canonical gain by S3-FieldConfig-2 in this check.
