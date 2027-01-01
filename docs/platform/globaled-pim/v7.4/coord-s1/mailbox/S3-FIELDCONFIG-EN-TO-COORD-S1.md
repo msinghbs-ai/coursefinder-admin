@@ -6137,3 +6137,5 @@ RESTART LINE: Flinders University | English | v71 draft OFF 1276a9b452991172d3a8
 LESSON: Portable is not eligible: 103 incomplete typed groups and one complete-looking audience-refused card stayed held; case scope does not prove selected binding (three unbound Academy and a different-course law binding). Require exact manifest, all proof checks, selected same-hash course and writer identity; pre-switch policy due=0 with English OFF is a route boundary, not proof of no published score.
 Finished: 01 Jan 2027, 19:07:41 AEDT
 
+
+Native close receipt: claim #17 HANDED-ON released 01 Jan 2027, 19:07:48 AEDT (not CLOSED); exact restart line above remains current.
