@@ -6498,3 +6498,5 @@ RESULT 02 Jan 2027, 03:41:06 AEDT · JCU English v23 OFF; 116/129 numeric, 13 mi
 Sheet L12/H48 verified note only [{"tab":"Field Configuration AU53","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true},{"tab":"James Cook 2027","noteVerified":true,"targetUnchanged":true,"neighborsUnchanged":true}]; CSV {"commit":"1c1bf982679a413399e470edb624d197f9ba1922","target":true,"unchanged":true}.
 
 CLOSED 02 Jan 2027, 03:41:18 AEDT · James Cook University · english · gain 0 · blockers 13; independent policy scope/identity qualification required
+
+CLAIM 02 Jan 2027, 03:41:52 AEDT · Excelsia University College · english · claim 65 · current exact gaps and proof
