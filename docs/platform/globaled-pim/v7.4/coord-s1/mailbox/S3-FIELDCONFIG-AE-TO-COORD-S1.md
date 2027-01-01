@@ -4992,3 +4992,5 @@ NEXT: Federation academic entry — R679 nine-case rehearsal first; read S2-UniA
 RESTART LINE: Federation | academic_entry IN/NP/Global | active 128/153/154, draft 471 DRAFT/HOLD | current fields df473667/75ad30e3; no current signed entry gate | R680 owner exact receipts and R679 S2-Build-2 nine-case result; 24c8a16be9c8 CONFIRMED | read receipts/feeds, whole clauses and exact new signed proofs; nearest board row only after Federation closure.
 LESSON: Current-build fee/start outputs do not establish AE; ENTRY_ALREADY_LIVE may conceal wrong-audience rows. Exact accepted source and whole conditions matter; no inferred OR or country score.
 Finished: 01 Jan 2027, 14:59:26 AEDT
+
+STARTED 01 Jan 2027, 15:50:45 AEDT · restart · reconcile current academic entry reader coverage, current claim and exact signed proof, independent qualification and owner receipts, India/Nepal/global separately.
