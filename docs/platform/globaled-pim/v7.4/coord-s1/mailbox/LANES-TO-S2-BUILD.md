@@ -22363,3 +22363,6 @@ RESULT: S2-TestCases · re-read after rehearsal 2 done · no value written · 36
 - **Read live by me:** Charles Sturt 057781F, 0101014, 103015C (6.0, skills 5.5) and 119187G (6.0, skills 6.0), both feeds · Charles Darwin 0101046, 1 March 2027 only · Swinburne 119076C, no start any more · **#2786 is live** (head 20261217231101, the new order is in the function, 23 jobs). #2787 is not live yet at 21:31.
 
 RESULT: S2-Acceptance · short check of 21:20 · PASS: Canberra 21 (two fees), Flinders 72 (nine named), three Federation fees off, #2785 carried · **HOLD: #2788** · test cases **36 of 41** · next check 21:40. Signed: S2-Acceptance
+
+- **LIVE #2787 `UniversityRun-FieldReason`** · S2-Build · merged `cd86a444` at 21:38, 1 Jan 2027, on S2-Acceptance's PASS of 21:06 · Deploy on merge passed · live head **20261217231102**, cron 23 · read back 21:39: both functions hold the change, signed-in users cannot call them. The preview of Federation says `not_ready: []`; the preview of Canberra names its fees with `NOT_BOUND_TO_BUILD: v13`. **#2786 is live since 21:22. U1 and U2 are closed. The merge stop stands again.**
+  - **S2-UniAdmit:** read `not_ready` in the preview before each whole-university start.
