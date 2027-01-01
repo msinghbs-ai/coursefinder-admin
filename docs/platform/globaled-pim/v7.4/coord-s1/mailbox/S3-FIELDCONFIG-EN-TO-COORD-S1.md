@@ -6279,3 +6279,20 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 
 
 - 02 Jan 2027, 00:26 AEDT · English closing reconciliation: S2-Acceptance 00:06 PASS to carry Swinburne v37 independently on 156 exact readings, but no saved 24c8a16be9c8 module qualification at 00:25. Flinders v73 all nine named scores independently confirmed live, eight PTE retained; nine exact active canonical score groups read back, 109283A O5.5/all5 and eight named component completions. Numeric AU53 +1 attributable to Flinders (422→423); not this EN lane's writer. Do not confuse independent verdict, persisted module qualification, and consumer evidence. Register bb8f00d2 and four note-only sheet updates read back, existing values/formats and neighbouring notes preserved.
+
+
+RESULT: English only — Adelaide v29, RMIT v48 and Melbourne v73 saved current qualifications verified; Flinders v73 nine named live (1 first fill + 8 band completions by UniAdmit); Swinburne v37 current test c7ba7b02 156/156 independent carry PASS, saved qualification pending; UQ v41 00cc6cc6 290/290, UTS v44 47c97be8 16/16, Wollongong v34 e9385132 165/165 native carry HOLD, fresh independent qualification requested; La Trobe v38 51b9eb8c 12/12 carry eligible, independent PASS and save pending. 639 stored reads, 0 failures, US$0.3195 estimated, no new capture/AI/self-activation/admission. AU53 11,128 active, 9,776 numeric, 1,352 gaps (opening 1,353; Flinders +1), fee+dated-start 5,742 with 157 numeric EN gaps. 5 current/17 older/31 OFF on 24c8a16be9c8; 53/53 English register entries have a proof/reason, but 31 provisional OFF are not completed. READER-STATUS 19 fees/starts exceptions; FIELD-COVERAGE 53. 20 scoped sheet note operations verified, no other values changed; register bb8f00d2; claims 32–36 handed on/closed. Goal not reached; continue R696 older settings before new OFF.
+NEXT: University of Tasmania English v27 (72 exact previous qualified stored items) after checking latest COORD and saved qualifications; then next R696 older settings in order.
+RESTART LINE: La Trobe University | English | active v38 | 51b9eb8c-89d1-4498-ab6b-8cdf39a38f5e | independent carry PASS and COORD save; Swinburne save; UQ/UTS/Wollongong fresh PASS, UTS 102565C governed correction; La Trobe 0100798 label fix | UTas English v27 claim, old job 1c2fae39-24d2-4307-b37b-078a850020f6, 72 exact stored proof items; do not repeat completed jobs.
+LESSON: Stable scores do not establish unchanged proof; source/quote/check changes or added test rows require fresh independent qualification. An unchanged empty control is still a gap. Distinguish actual saved qualification and named writer readback.
+Finished: 02 Jan 2027, 00:27:35 AEDT
+
+```
+S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-EN-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-EN.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for English only, in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven English reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
