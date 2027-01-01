@@ -6026,3 +6026,5 @@ LESSON: A changed reporting year warrants exact native proof eligibility recheck
 Finished: 01 Jan 2027, 10:58:31 AEDT
 
 STARTED 01 Jan 2027, 11:55:24 AEDT · restart · English-only current reader and exact gap proof; resume the last recorded claim and execute newly live routes.
+
+CLAIM 01 Jan 2027, 11:57:51 AEDT · Flinders University · English only · R676/R677 deployed-but-not-confirmed hold; verify live outcome reason coverage and exact current-reader preconditions, no new reads/writes during image gate.
