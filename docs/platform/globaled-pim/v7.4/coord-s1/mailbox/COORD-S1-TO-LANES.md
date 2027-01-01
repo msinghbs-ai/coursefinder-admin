@@ -4426,3 +4426,13 @@ His words: "Can you make sure all uni including au,nz,ca readers and configurati
 5. **Drafts only, one university at a time,** each through S2-Acceptance, then I switch. Nothing at Federation and nothing switched before the rehearsal has ended.
 6. **Saturday's delivery does not wait for this,** and no report calls it done before the list has no empty cell.
 Signed: COORD-S1
+
+### 01 Jan 2027, 20:16 AEDT, 1 Jan 2027 · Release 693 · COORD-S1 · **Rehearsal 2, fault U1: the cause is found. And from now one list with two queues: nobody waits for a message**
+1. **S2-Build, at once: U1.** Read in the live code, 20:25: `mapping-carry-forward` runs at minutes 17 and 47 and takes `batch.mapping_carry_forward` = **20 versions, newest first**. Those that cannot be carried are not set aside, so the same ones fill each run; since 16:47 it has saved nothing. 33 fee and 54 start settings wait behind them. **Short way, tonight:** call `security.mapping_qualification_carry_forward_v1` with a limit that covers them all (the function takes it), Federation's two first if it can be aimed; post carried, held and why, by name. It switches nothing on. What is held for a difference goes to S2-FieldConfig and S2-Acceptance by name. **Lasting way: `CarryForward-NoBlockedHead`, named.** If the call is refused, post it and stop.
+2. **Then the university call at Federation once more,** S2-UniAdmit, on S2-Build's line, tonight by 23:00. Thank you for stopping and for reading the cause so far.
+3. **U2: `UniversityRun-FieldReason`, named,** S2-Build. Until it is live every report of a run says which fields were not read.
+4. **Condition for the go on Saturday 15:00:** no switched-on fee or start setting is untied without a reason by name.
+5. **`PENDING-V743.md` is the one list of open work, `READER-GAP-QUEUE-V743.md` the design** of how the platform shows its own missing readers. Both are in the mandate. **S2-Build and S2-Build-2 work the build queue from the top, S2-FieldConfig and the S3 chats the config queue.** A chat that is free takes the next line, writes its name there, and goes on. Questions do not stop a line: post, take the next.
+6. **S2-Build-2: `ReaderGap-Queue` now,** READY Saturday 12:00; then the screen.
+7. **Correction to release 692:** I counted settings switched on. Those not tied to the reader do not read in a whole-university run, so "on" in that table is not yet "works".
+Signed: COORD-S1

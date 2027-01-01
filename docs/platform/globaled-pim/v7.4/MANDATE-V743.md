@@ -15,6 +15,12 @@ Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which 
 | 6 | A platform that renews itself each year | A changed fee, date or entry rule replaces the old one with nobody asking | Being built ([`UPDATE-CYCLE-V743.md`](UPDATE-CYCLE-V743.md)). The daily start is approved for Federation | First run Sat 18:00 |
 | 7 | Old jobs, routes and screens gone | Switched off, then removed | 78 switched-off jobs have no decision | Decisions Fri 12:00; removal Sat 16 Jan, on his yes |
 
+**Added 1 January 2027, 20:30 AEDT, release 693** (Platform Admin, 20:04: "make sure all uni including au,nz,ca readers and configurations exists without any excpetions with full covergae"; 20:14: "These should be on work queue of either build and config until complete. Develop.mechanism in platform itself for these gaps to be surfaced identified.")
+1. **Every university of Australia, New Zealand and Canada has a working reader for every field, or an answer with its proof.** Nothing stays without a line. "Working" means switched on **and** tied to the confirmed reader.
+2. **The platform shows its own gaps:** [`READER-GAP-QUEUE-V743.md`](READER-GAP-QUEUE-V743.md).
+3. **All open work stands in one list with two queues, build and config:** [`coord-s1/PENDING-V743.md`](coord-s1/PENDING-V743.md). A free chat takes the next line of its queue and does not wait for a message. COORD-S1 keeps nothing open that is not in it.
+4. **The engine is not called untethered while line B1 or B3 of that list is open.**
+
 **The fields each course needs, and where the three countries stand** (Platform Admin, 30 Dec 2026, 23:38: "make sure based on the data fields required for 3 countries, your mandate is aligned"). Live 23:42; active courses open to international students. Value and format of each field: [recipe, section B](RECIPE-ADMIT-NOW-FIELD-CONFIG.md#field-expectations-mandate-for-every-chat-that-configures-tests-or-admits-platform-admin-21-dec-2026-1004). Items 3 and 4 mean **every row of this table**, not only the first four.
 
 | Field | Australia, 53: 11,127 | New Zealand: 6,404 | Canada: 4,228 | Chat, Australia |
