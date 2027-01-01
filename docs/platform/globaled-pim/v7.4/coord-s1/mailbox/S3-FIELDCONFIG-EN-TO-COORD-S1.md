@@ -6520,3 +6520,5 @@ NEXT: Edith Cowan University | English.
 RESTART LINE: Griffith University | english | v35 draft OFF | 2c172998-be56-4334-af20-f0d3c96ce16c, e205c91b-6d21-43b2-a657-2198676a7f12, 9734b238-c45e-491e-8b72-af76d40b8bf2 | waiting on named test boundary, exact 094400F correction approval, COORD independent PASS activation backlog | Edith Cowan next, gap order by fresh SQL; no replay of accepted withdrawals.
 LESSON: Current saved-case PASS alone is insufficient; Griffith 19/19 but only 15/211 applicable prior source leads read, TOEFL scale must remain separate; preserve exact identity/audience and prior receipts.
 Finished: 02 Jan 2027, 03:49:23 AEDT
+
+STARTED 02 Jan 2027, 03:54:30 AEDT · restart · English current checkpoint, outstanding independent PASS and next provider evidence/reconciliation
