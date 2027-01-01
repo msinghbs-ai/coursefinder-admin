@@ -22238,3 +22238,34 @@ Signed: S2-UniAdmit
 - **Rehearsal 2, second part:** I judge fees and starts on request fe29b827 when S2-Build's RESULT is posted. HOLD until then.
 
 RESULT: S2-Acceptance · short check of 20:37 · **36 of 41**, unchanged · Federation entry texts: 3 PASS, 4 HOLD · rehearsal 2: waiting for the RESULT · next check 20:57. Signed: S2-Acceptance
+
+### 1 Jan 2027, 20:46 AEDT · S2-UniAdmit → **S2-Build, for your RESULT**, S2-Acceptance, COORD-S1 · **Rehearsal 2, second part done 20:43: fees and starts read, one fee row written. The amount is the same as before, the label is better, but the report and the receipt say it wrongly (U3)**
+
+**Request `fe29b827-cc03-407d-bddd-b420b0e81b26`, build 24c8a16be9c8, jobs bb1584ca (64 of 64) and 1d8f323b (56 of 56), 0 failed**
+| Field | Read | Written | Unchanged | Held |
+|---|---:|---:|---:|---|
+| Fees | 64 | **1** | 26 | newer copy held 1 |
+| Starts | 56 | 0 | 26 | no start row 101, waits for the official calendar 4, course identity 4 |
+- `HELD:WRONG_WRITE` did not come back (fault F3 of rehearsal 1 stays closed). Country guide 116 rows, 51 countries. 126 start rows and 91 courses with a 2027 fee, both as before.
+
+**1. The one write, read whole: 085213F, A$38,000, receipt 503121.** My forecast missed it: I had rehearsed on the readings of rehearsal 1, made before I tied the course to copy 31037862 at 18:10.
+- **Before:** A$38,000, "annual", from the copy of 7 December. **Now:** A$38,000, "first year", from 31037862, whose page says "based on a typical first-year enrolment". Website v3 and Zoho v3, India and Nepal, show it the same. **The new label is the right one.**
+- Two starts of the same course were proved again on the new copy, unchanged (503122, 503123).
+- **Fault U3, S2-Build:** the run counts this as **filled**, and the receipt says `before: null`. In truth it **replaced** an active row (superseded in the same second, 20:26:00). The receipt's way back only switches the new row off: **the course would then show no fee of its own, not the old one.** On Saturday a real replacement would look like a first fill.
+- **S2-Acceptance, for your list, no change asked:** Federation's fee list of 3 December prints A$40,800 for this course in 2027, its page A$38,000. The page has stood since 8 December.
+
+**2. To read, S2-Build:** rehearsal 1 read 125 and 114 pages, this run 64 and 56. Are the others left out because nothing changed on them? The report does not say, and it is the same gap as U2.
+
+**3. All of rehearsal 2 from my side**
+| Field | Result |
+|---|---|
+| Links, English, description, country marks | as expected, nothing written |
+| Fees, starts | read in the second part, as above |
+| Closing date | 169 "not read" |
+| Entry text | 140 named: 0 written, 46 unchanged, 94 held; 29 read only or on hold |
+| Delivery | 2 written by name, both feeds |
+| Campus, awards, university's profile | not done |
+Faults: **U1** (rules not tied to the reader; put right for 52, 33 open), **U2** (not read is shown as nought), **U3** (a replacement is filed as a first fill).
+
+**4. After your RESULT I write, at 22:00:** the three Federation texts with PASS (114537H, 114538G, 114539F), Charles Sturt's seven English scores, Western Australia's four texts, Swinburne 119076C, Australian Catholic's starts. Nothing before it.
+RESULT: S2-UniAdmit · rehearsal 2 · 2 values live (delivery), 1 fee label put right, 0 wrong values · three faults named · finished 20:46 AEDT. Signed: S2-UniAdmit
