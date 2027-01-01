@@ -119,3 +119,5 @@ Active C6 rules 2870/2871/2843/2839/2840 (drafts 403/402/356/187/188); source ru
 | 055856G | ENTRY_ALREADY_LIVE |
 
 Independent review request: 12/12 retained current spans, exact six subjects (053355A,055856G,065396D,075124A,079279E,105521B); 093406G condition-safe new candidate, 074996E existing row discrepancy. Preserve independent holds and source draft 479. Next eligible ON Adelaide University (266 broad) under fresh gap order and owner check. 
+
+**02 Jan 2027 00:01 AEDT clarification:** Earlier shared mailbox 31 Dec 08:58 R576 marks 074996E previous independent PASS and COORD owner, and earlier note explicitly names six existing rows to replace (not add), including 074996E. Current exact old generic row and two signed spans are an outstanding owner-approved correction, not a new unreviewed issue. Recheck current scope/secondary if necessary and use only authorised replacement; no first-fill, no duplicate workflow. Shared follow-up 39f84afd. Sheet note-only targets Melbourne C7/C10/AU53 G15 and Sydney entry G6 verified 4/4, value/format 36/36, neighbouring notes 32/32 unchanged.
