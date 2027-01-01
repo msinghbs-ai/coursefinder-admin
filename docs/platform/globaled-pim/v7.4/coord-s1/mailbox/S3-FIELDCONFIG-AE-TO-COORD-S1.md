@@ -4952,3 +4952,6 @@ NEXT: Federation academic entry — take HANDED-ON claim first; verify independe
 RESTART LINE: Federation | academic_entry India/Nepal/global | effective C6 128/153/154, draft 471 held | no new test, f565d813 current census; 0956 507 prior rows / 1055 105 delta | R677 S2-Acceptance+PA+S2-Build CONFIRMED, 471 independent decision, 121314J exact clause and current offer | R671 remains; claim 2 released HANDED-ON; re-open governed claim on new STARTED, changed proof only.
 LESSON: Count strict international active rows and effective reader_rules, not broad domestic/unverified note or active draft history; C6 is not signed current-build/module proof. R676 safety withdrawal can legitimately increase gaps; source-only country results are not course-country admissions.
 Finished: 01 Jan 2027, 11:54:13 AEDT
+
+
+STARTED 01 Jan 2027, 12:46:25 AEDT · restart · academic entry only; fresh mandates, latest independent releases, exact scope and current reader proof.
