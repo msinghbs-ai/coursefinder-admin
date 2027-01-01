@@ -8670,3 +8670,5 @@ RESTART LINE: Edith Cowan University | international starts | v8 qualified from 
 HANDED-ON 01 Jan 2027, 23:59:32 AEDT · Edith Cowan University · next: verify COORD-S1’s named switch and follow the separate audience-selector decision.
 
 RESTART LINE: Edith Cowan University | international starts | v8 qualified from identical v7; intake switch off | qualification 1306 / 2a4ce3b9; selector controls 3941f0ef, d2214223, 50b44fc8 | COORD-S1 activation for five named courses and independent selector review; StartWrite-DatedFirst for 3cb9010b and 7787692a | verify scope and live intake pointer, then follow both exact July receipts through both v3 feeds
+
+STARTED 02 Jan 2027, 00:28:07 AEDT · restart · checking latest decisions, last claim and AU53 audits
