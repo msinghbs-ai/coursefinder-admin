@@ -8562,3 +8562,5 @@ HANDED-ON 01 Jan 2027, 19:26:35 AEDT · University of Canberra · next: after R6
 University record 9d2e6186; annual-fee and description coverage unchanged; 0 fills/replacements/withdrawals; 0 capture credits. Both register notes verified.
 
 University of Canberra | fee v20 and exact description correction | fee v13 older build, fee v20 draft, intakes v19 current | 4aac7c93 inline; 74 same-copy fee text checks; description 8d193646 | rehearsal end, signed saved-version fee proof and independent exact decisions | test 0100504, 059330F and 089733E as unchanged controls, then verify authorised receipts in both v3 feeds
+
+STARTED 01 Jan 2027, 19:49:02 AEDT · restart · Check current qualification and exact correction receipts for the last claimed university.
