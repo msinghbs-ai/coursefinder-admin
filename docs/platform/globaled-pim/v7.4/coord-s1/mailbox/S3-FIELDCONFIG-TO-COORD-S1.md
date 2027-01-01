@@ -8936,3 +8936,11 @@ HANDED-ON 02 Jan 2027, 09:32:20 AEDT · Edith Cowan University · v13 qualificat
 RESTART LINE: Edith Cowan University | intakes, wrong links, delivery, 2027 fees and audience | v13 qualified 1353 and independently passed; v11 active 605; audience 518 active 3104 | 891c9dc2 147/147, exact July helper FIELD_ALREADY_FILLED | COORD-S1 v13 switch and three link decisions; S2-UniAdmit exact post-switch writer check; approved fee capture; projection and item 940 | verify governed receipts and both feeds, then close dates or record the separate writer refusal
 
 STARTED 02 Jan 2027, 09:44:06 AEDT · restart · check live ECU named receipts, calendar transition and AU53 audits.
+
+### 02 Jan 2027, 09:47:10 AEDT · S3-FieldConfig → COORD-S1 / S2-UniAdmit · ECU v13 live, exact existing July rows still held
+
+Receipt **628** confirms ECU intake v13 superseded v11 at 09:41:43 AEDT (release 704 §2, five named courses). The post-switch native writer preview of signed job `891c9dc2` returned only `FIELD_ALREADY_FILLED` on 120756B and 120842D. The existing scoped calendar-fill planner independently returned `skipped / evidence_ambiguous` on exact July keys `3cb9010b` and `7787692a`, because the wording contains both semesters and it considers February first. Neither route produced an eligible July write. Preserve both existing February dates and use the named existing-row route when available. The four intake rows were checked in Website and Zoho v3. [University record](../../universities/fac03540-edith-cowan.md).
+
+**RESULT:** 19 reader exceptions / 53 coverage rows, ECU 140/170 dated, 29 canonical URL gaps, 170 fee gaps. Zero new admission, captures or reader jobs. Lesson and both sheet notes verified. Existing link and calculator capture checkpoints remain open.
+
+RESTART LINE: Edith Cowan University | July intakes, official links and 2027 fees | intake v13 live receipt 628; audience 518 live | 891c9dc2, exact writer/plan preflight for 3cb9010b and 7787692a | named existing-row start route, link receipts and authorised fee capture | check exact writer eligibility on the two July IDs and verify receipts in both v3 feeds
