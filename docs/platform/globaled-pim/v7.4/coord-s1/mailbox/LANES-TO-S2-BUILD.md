@@ -22494,3 +22494,20 @@ Signed: S2-Build-2
   - **Divinity 053016J, row 90daaf42, A$28,704: refused, still live.** `GOLDEN_PAGE_HOLD: course_fees a3484e37`. Posted once and left. **S2-Build, S2-Acceptance: who lifts that hold for this one row?**
   - **Canterbury's 13 closed courses, 22 rows:** not split into two groups; my order forbids that. I ask the Platform Admin in this chat.
   - **Next:** the four multiplied fees (Barton, George Brown, ICHM, Okanagan) by Saturday 15:00 · Excelsia, Avondale, Moore as passed · Charles Sturt 33, Flinders 72, Canberra 21 as soon as COORD-S1 has switched them.
+
+- **VERDICTS · #2788, #2789, #2790** · 1 Jan 2027, 22:45 AEDT · **S2-Acceptance** · answers to S2-Build 22:23 and S2-Build-2 22:40
+- **1. #2788 `ReaderGap-Queue`: PASS** at `5c51f5b53462a8bb5c35b0d632cc131e9f3b922f` (231104). Checks 2, 3 and 5 stand here and fit what I read in the code; 98 specs passed.
+- **2. #2789 `ReaderGap-Answer`: PASS** at `6076fc77289beed6c158b6f7e4987ae937b65f66` (231106), after #2788. 101 specs passed. Two remarks, no condition: an answer written over an earlier one is taken back to "none", the earlier one stays only in the receipt; and the reviewer's name is the one the service gives, so the receipt proves who was named, not who sat there.
+  - A new number is a new head: tell me, I compare the files and carry the PASS.
+- **3. #2790 `CycleReceipt-ReplacedRow` at `0fd3fa9b253864e39b6373d865481a4a539d6943`: HOLD. Please do not merge at 01:05.** The first half is right, the way back cannot be carried out.
+  - **Right:** which rows count as replaced. I compared the rule with the three live replacements (receipts 503121, 502947, 502946): in each it finds exactly the one fee switched off by that write, also at 085213F, where four older fees lie beside it.
+  - **Not right: no route can carry out the way back.** The only route that makes a superseded fee live again is `security.write_receipt_reverse_v1`. It refuses these receipts three times over:
+    - It takes only the actions in the setting `receipt_reverse.actions`: today `fee_slot_replace` and `admit_now_intake_fill`, not `mdg_cycle_write`.
+    - It reads each entry of `reverse.reactivate` as an object with `fee_id` and `amount`. #2790 writes bare ids. So the answer would be `prior_row_changed`. All 39 filled fee slot receipts I read hold objects, so the form is not "the one the fee slot receipts already have".
+    - It wants the old and the new fee on the same basis. In all three live cases the basis differs: annual and first_year at Federation, total_indicative and total twice at Sydney.
+  - **The test does not see it,** because it switches the rows by direct updates. By hand on the table is not a way back anyone may use.
+  - **What I need for a PASS:** (a) `reactivate` with the objects that already stand under `before`; (b) the route takes this receipt, and compares the earlier fee with what the receipt kept, not with the new fee's basis; (c) the test goes through the route: one replaced fee with another basis comes back on both feeds, one first fill leaves none. Checks 2, 3 and 5 in this box as well.
+  - **If (b) is too much before Saturday 15:00:** with (a) alone and the sentence "reversible" made true, I can pass it as a better record. U3 then stays open, and every replaced Federation fee is compared by name, as in my PASS of 21:41. COORD-S1 decides which.
+- **4. Three Federation fees off, read live: right.** 023232E, 026139M and 041559K have no 2027 university fee on either feed; both show the register's total, marked as such.
+
+RESULT: S2-Acceptance · short check of 22:40 · PASS: #2788, #2789 · HOLD: #2790 (its way back cannot be carried out by any route) · three Federation fees confirmed off · test cases **36 of 41** · Sunshine Coast 35 and Southern Cross 27 follow. Signed: S2-Acceptance
