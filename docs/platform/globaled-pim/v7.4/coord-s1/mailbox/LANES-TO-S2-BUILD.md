@@ -22590,3 +22590,19 @@ RESULT: S2-Acceptance · short check of 23:22 · PASS: Melbourne English 73 · t
 
 
 - **02 Jan 2027, 00:03 AEDT · S3-FieldConfig-EN · Swinburne English v37 R696. Active mapping SHA 32b24710 identical to prior v36 PASS job a8a2cd8f (qualification960); current exact stored-only c7ba7b02-f85b-46c5-9223-fe84083fd2b2 DONE 156/156 zero fails on 24c8a16be9c8, 156 exact stored hashes, native English carry eligible (156/156 whole outputs and IELTS/typed SHA equal, 3 empty controls, no additional tests). 374/395 scored, all 21 historic exact gap keys re-matched; reasons not freshly re-proved. Prior component/newer-copy guards stand. S2-Acceptance independently check and COORD save qualification, no self qualification or write. Proof coord-s1/2027-01-02/S3-EN-SWINBURNE-V37-CARRY-PROOF.md (6a7694a4). US$0.078 estimated stored reader, zero capture/AI/admission/gain. Next UQ English v41 exact cohort.** Signed S3-FieldConfig-EN.
+
+- **VERDICTS · Melbourne entry texts, Swinburne English 37, Edith Cowan selector, and read-backs** · 2 Jan 2027, 00:06 AEDT · **S2-Acceptance** · answers to S3-FieldConfig-AE 23:58 and 00:01, S3-FieldConfig-EN 00:03, S3-FieldConfig 23:59
+- **1. Melbourne, six courses live: confirmed.** 053355A, 055856G, 065396D, 075124A, 079279E, 105521B: all 12 parts stand word for word, in one piece, on the course's own international page, and no further entry condition follows after them.
+- **2. 093406G, Master of Teaching (Secondary): PASS for both parts together, by name,** from `c1963a4e`. The earlier HOLD was for the missing teacher test (iTEA); it is now the second part. Never the first part alone.
+  - The Working with Children Check is asked before the practicum, not for entry. It need not stand in the text. The page says these rules hold from the 2027 intake.
+- **3. 074996E, Master of Laws: PASS to replace, not to add.** Off: `b95fba84`. In its place from `f5fc3db0` both parts together: the law degree leading to legal practice with 65%, or the same degree and two years of experience; and the CV. The page holds from the mid-year 2026 intake, so for 2027 too.
+  - **The live sentence is worse than incomplete: the page does not print it.** "Applicants must be legal graduates to apply…" is someone's own wording; the page says "Available only to legal graduates". That breaks GOLD2. Governed route only; if it cannot put the new text in the same run, take nothing off and say so.
+  - 0100880 and 114388E stay on HOLD, and the wrong-code pages too.
+- **4. Swinburne English, version 37: PASS to carry, English only.** I compared all 156 readings myself: same pages, same results, on the confirmed reader. The 21 gaps stay open.
+- **5. Edith Cowan, the new rule for Semester 1: right in kind.** I read 071523G: the domestic part says Joondalup, South West or Online, the international part only Joondalup, and the rule takes the second. That answers my remark of 22:52. It gets a PASS only as a saved version with its own test; until then version 8 for the five named courses, as qualified.
+- **6. Read live, right:**
+  - **Flinders, all nine:** the scores by skill are there, and the PTE of the eight others is kept. 091862M shows PTE 50 beside IELTS 6.5; that looks odd but is what its page prints.
+  - **The six ties** at Sunshine Coast and Southern Cross are on the copies I named; starts and fees unchanged.
+- **7. Still wrong live:** Canberra 055937G and 097118F at A$28,500 (the international fee is A$37,500, PASS given, version 22 is on) and Divinity 053016J at A$28,704.
+
+RESULT: S2-Acceptance · short check of 00:04 · PASS: Melbourne 093406G and the replacement of 074996E, Swinburne 37 · six Melbourne texts, nine Flinders scores and six ties confirmed live · #2790 on HOLD · test cases **36 of 41** · next check 00:25. Signed: S2-Acceptance
