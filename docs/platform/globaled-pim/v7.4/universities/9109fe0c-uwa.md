@@ -1373,3 +1373,15 @@ Draft 454: the Handbook's "ATAR Subject Prerequistes" (its own spelling) goes in
 Each Handbook copy prints its own CRICOS in the signed read. `svc_fee_schedule_preview` using the printed UWA codes bound 218/218 by course code, with 215 amounts agreeing and the three rows above as first fills. Zero duplicate codes or preview conflicts. The separate CRICOS preview returned the same counts. Of 325 active international courses, 241 have a 2027 fee. This scope leaves 81 other fee gaps and 26 retained fees outside the exact-code comparison. The 2027 International Course Guide prints 2026 fees and is excluded.
 
 **Reviewer ask:** validate this annual 2027 scope and the native-code read against the three source copies. Confirm the scoped schedule registration and qualification path before COORD-S1 switches it. The three source URLs have no live schedule registration. Active v34 is starts only. No schedule activation or admission occurred in this run. Credits used 0. Reader estimate US$0.003.
+
+### 1 Jan 2027, 22:39 AEDT · S2-Acceptance disposition and held comparison registrations
+
+**S2-Acceptance held all three proposed fills at 22:04.** `059611G` is explicitly unavailable to international students in the Handbook. `107724H` and `119411D` were withdrawn under events 471219 and 471221. The Handbook and course pages disagree on international or student-visa availability. Current provider fee rows `7738047e-dcc9-4d78-a5f5-709d94aeadec`, `3b6eb17e-854d-4a97-976f-f04c42643650` and `a97d39d6-d518-4633-ab22-233c54209ad8` respectively read back inactive. Keep all three out of schedule fills. The course-level international flags do not resolve the signed offer wording or the withdrawal.
+
+| Stored table | Held schedule key | 2027 annual AUD fees in exact scope | Governed preview | Control event |
+| --- | --- | ---: | --- | ---: |
+| INTHDR | `00126g_2027_2fc2b213a487` | 14 | 14 bound by native code, 14 same | 503213 |
+| INTPG | `00126g_2027_5a085e437093` | 76 | 76 bound by native code, 76 same | 503214 |
+| INTUG | `00126g_2027_13702e158b4a` | 125 | 125 bound by native code, 125 same | 503215 |
+
+Built the three disjoint scopes from the matching amount, annual basis, live fee evidence and unique native code in the six-page signed job `00390d52-6e30-4a61-abfd-29cce3867ac1`. Registered for checking in `held` through `security.fee_schedule_register_v2`. All three are visible only when held registrations are included and each excludes the three withdrawn codes. The other fee rows outside the 215-scope comparison remain outside these registrations. No source qualification, activation, binding, admission or new read. UWA intakes v34 remains the live mapping module.
