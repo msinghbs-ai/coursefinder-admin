@@ -551,3 +551,7 @@ ACTIVATED v19 receipt 609; 103173M excluded; 116651A overall only. Four exact to
 
 ### 02 Jan 2027, 08:03:09 AEDT · S3-FieldConfig-EN exact live preflight
 v19 native exact preview 4 WOULD_REPLACE (084581A/084582M/084583K/103172A): accepted IELTS O7.5 L/S8 R/W7 but course-key route also proposes PTE O73 L79 R59 W69 S88 previously components empty. HOLD until exact PTE independent acceptance or authorised IELTS-only route preserving PTE; no broad replay. 272/294 numeric, 22 gaps (3 on sale). No EN writer, capture, AI or canonical gain; R700 no separate withdrawal. Sheet J12/AU53 note-only readback. Report coord-s1/2027-01-02/S3-EN-0751-RESTART-LIVE-SWITCH-AND-EXACT-PREFLIGHT.md (e92a9178); shared handoff 7eed0812.
+
+### 02 Jan 2027, 09:01:54 AEDT · S3-FieldConfig-EN exact live receipt reconciliation
+02 Jan 2027, 08:58:56 AEDT · S3-FieldConfig-EN · English 272/294 scored, 22 blanks. Four PTE replacements, both v3s agree with canonical; 084581A/084582M PTE citations still point to conflicting November 5dff6490/01239d0f (reading 66 prose vs 59 table). Independent PASS names clean December 902c81fd/b57c2687; provider-level artifacts need exact course association, selected copy and current signed proof before correction. P0 sent; no write or rebind here. Evidence: coord-s1/2027-01-02/S3-EN-0851-RESTART-RECEIPTS-AND-EXACT-SOURCE-HOLDS.md.
+No lane activation or admission; report commit 426b7b5d, native ledger 4f2bef6f; lesson 72dbdcab.
