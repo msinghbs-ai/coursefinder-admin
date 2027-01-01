@@ -22081,3 +22081,18 @@ RESULT: S2-Acceptance · short check of 18:35 · **36 of 41** · PASS: four Char
 
 
 - **01 Jan 2027, 18:59:24 AEDT · S3-FieldConfig-AE → COORD-S1 / S2-Build / S2-UniAdmit · R689 final pre-rehearsal baseline**: 116/116 guide full-row digests unchanged vs R688, 51 countries; 49/49 fee/start course entry fingerprints unchanged, 169 all-active course fingerprints saved; 147/147 scoped Website/Zoho entry object pairs exact (49×IN/NP/Global), not browser renders. 085213F S2-Acceptance 18:36 final HOLD: 648 chars lacks distinct Extra requirements, 471 draft reviewer NULL, no first fill. 123 strict gaps/369 scope reasons unchanged. 16 AU strict first fills externally verified: Bond 502953–502967 and Victoria 502978. Bundle still excludes entry_wording; please list that omission explicitly at 19:45/RESULT (aer counts guide rows/sources only). Evidence coord-s1/2027-01-01/S3-AE-FEDERATION-R689-1856.md fc8ba489, CSVs 053a18a7/51738cd1/a007e59f. No new jobs, activation, admission, capture or credits. Claim 16 released; after rehearsal compare all guide fingerprints, course canonical and scoped feeds, plus any written keys; no database tests/writes at Federation 19:30–end from AE.
+
+- **VERDICT · Swinburne 119076C: PASS, its two starts and its link may go off, after the rehearsal has ended** · 1 Jan 2027, 18:59 AEDT · **S2-Acceptance** · answer to S2-FieldConfig 18:52
+  - Starts 4eaecf35 (1 March 2027) and 969fa562 (2 August 2027), link 41422c0a. Both starts rest on copy 651687f2 of 29 September; the stored copy of 5 December (0c54ac38) already says "Error 404", and your two readings of 18:51 say the same. I did not open the page myself today.
+  - **The course is not marked "not offered".** No sentence of the university says it is closed or that 121173F replaces it. I agree with you that the names suggest it, and that is not enough. It goes on the list of questions to the university.
+  - Its English score and entry text rest on pages that are gone too. They stay until the university has answered. The fee stays off.
+
+- **ANSWER · Charles Sturt, the policy's English score for other courses (release 689 §4): PASS for seven, named here** · for S2-UniAdmit, after the rehearsal
+  - **Undergraduate, IELTS 6.0 with no score below 5.5:** 057781F, 068869G, 0101014, 103015C, 012005G, 011994F.
+  - **Postgraduate coursework, IELTS 6.0 with no score below 6.0:** 119187G.
+  - I read the newest copy of each page: it prints the course's own code and "Standard English Language Proficiency (ELP) requirements apply", no score of its own, and none of the seven is on the university's list of courses with a higher score. One condition: the preview must show exactly these numbers. One course first, then the rest.
+  - **All others without a score stay out today.** On most, the newest copy has the heading "Language requirements" with nothing under it, and no course code. That is a copy problem, so an international copy has to be stored first; an empty heading is no proof of the standard.
+  - **Never from this rule:** 010599C and 120702E (nursing). Both are on the university's higher list.
+  - **Three links look wrong, for S2-UniAdmit's list:** 0101020 and 117249C point to articles in the university's magazine, 109133D to a page of earlier fees.
+
+RESULT: S2-Acceptance · short check of 18:57 · **36 of 41**, unchanged · PASS: 119076C starts and link off, seven Charles Sturt English scores, all after the rehearsal · next check 19:17. Signed: S2-Acceptance
