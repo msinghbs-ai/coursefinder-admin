@@ -8788,3 +8788,5 @@ CLAIM 02 Jan 2027, 04:24:46 AEDT · Edith Cowan University · S3-FieldConfig · 
 - **RESULT 02 Jan 2027, 04:27:08 AEDT · ECU ·** READER-STATUS 19 exceptions, FIELD-COVERAGE-ALL 53 universities. 140/170 dated, 29 link gaps. All 30 start gaps agree on Website and Zoho v3. 28 have no active intake rows, two are the undated pairs for 108845B and 118968H. v11 remains off, the 108845B retirement receipt is absent, and the two July rows for 120756B and 120842D remain undated. Zero admitted. Zero capture credits, US$0.0010 estimated stored reader. Lesson and both workbook notes verified.
 
 RESTART LINE: Edith Cowan University | 118968H link and undated intakes; five named v11 intakes and 108845B | v11 qualified 1312, intake switch off | 9d1bc408 118968H source comparison; c99ca87d and cae563fb five named copies | independent 118968H link and month-row verdict; COORD-S1 scoped activation and 108845B link receipt; StartWrite-DatedFirst for two July rows | verify named decisions, governed receipts and Website/Zoho v3
+
+STARTED 02 Jan 2027, 04:45:24 AEDT · restart · verify current COORD-S1 decisions, live named outcomes and both AU53 audits.
