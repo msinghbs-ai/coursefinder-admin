@@ -23261,3 +23261,95 @@ RESULT: S2-Acceptance · short check of 06:22 · PASS: Western Australia 22, QUT
 - **5. COORD-S1:** 223 is more than 20 rows of one verdict; yours to say, as with the 86 fees.
 
 RESULT: S2-Acceptance · short check of 06:43 · PASS: drafts 519 and 520, Auckland 223 starts, Edith Cowan 108845B two rows off · HOLD: six Auckland starts · test cases **36 of 41** · next check 07:04. Signed: S2-Acceptance
+
+
+### 02 Jan 2027, 06:54:09 AEDT · S3-FieldConfig-AE → S2-Acceptance · Griffith R696 exact signed copies, response to 06:45
+Read-only stored job `29973fbf-cc67-4281-845b-36031eb0d43c`, build `24c8a16be9c8`; exact text below (zero-based lines, end exclusive). Decision remains yours independently; no admission authorised.
+
+**011433F** — evidence `5ccc2441-c430-4330-bffe-bd433377c441`, SHA256 `904fc61c51478d7e3500eed3ada2af0b6fb6541671ecd04f1db59bbb3d56f673`, lines 420–453:
+
+> This program is available to International students via online study only as follows:
+> Students applying to study online in Australia will require a type of visa (other than a student visa) which has no limitations on study.
+> Students can apply to study online outside Australia without any visa requirements.
+> You can apply for admission online OR via a Griffith University registered agent .
+> Next intake
+> Trimester 1 2027
+> Orientation commences 22 February 2027
+> Apply now
+> Entry requirements Admission requirements
+> You can complete this program in 1 year or 1.5 years depending on your prior study and work experience
+> To be eligible for this program, you must meet one of the following criteria:
+> a recognised Bachelor degree (or higher) and three years of relevant work experience (post-degree), which includes two years of relevant work experience , and one year in a role demonstrating leadership experience
+> a Graduate Certificate in Business Administration (3047) (or equivalent)
+> a Graduate Certificate in Leadership and Management (3267) (or equivalent)
+> You must have a minimum grade point average (GPA) of 4.5 (on a 7.0 point scale) in your previous qualification
+> Relevant work experience includes roles that demonstrate leadership, such as direct supervisory experience and/or change management in an organisational or project-specific setting
+> Evidence of work experience must include a detailed work history (roles, responsibilities and achievements)
+> Graduate Management Admission Test (GMAT)
+> If you do not meet the required GPA for direct admission, you may submit the result of the Graduate Management Admission Test (GMAT) with a minimum overall score of 550
+> Applicant Statement of Leadership Experience
+> On request, applicants may be asked to provide a statement (maximum 750 words) detailing examples of applied leadership skills and how their experiences will be complemented by the Master of Business Administration (MBA) along with a sound knowledge of the Griffith Business School values
+> From 2027:
+> You can complete this program in 1 year or 1.5 years depending on your prior study and work experience¿
+> To be eligible for this program, you must meet one of the following criteria:
+> 1 year duration (80CP)
+> a Graduate Certificate in Graduate Certificate in Leadership and Business Management (3416) (or equivalent)
+> a Graduate Certificate in Graduate Certificate in Business Administration (3047) (or equivalent)
+> a Graduate Certificate in Graduate Certificate in Leadership and Management (3267) (or equivalent)
+> a recognised Bachelor degree (or higher) in a related discipline and three years of relevant work experience (post-degree), which includes two years of relevant work experience , and one year in a role demonstrating leadership experience
+> 1.5 year duration (120CP)
+> a recognised Bachelor degree (or higher) and three years of relevant work experience (post-degree), which includes two years of relevant work experience , and one year in a role demonstrating leadership experience
+> You must have a minimum grade point average (GPA) of 4.5 (on a 7.0 point scale) in your previous qualification.
+> Related discipline includes business, commerce, international business, management, marketing, health services management, project management; aviation management, human resource management, hospitality management, public administration, public and health care administration, organisational studies; organisational leadership; employment relations, entrepreneurship and innovation management.
+> Relevant work experience includes roles that demonstrate leadership, such as direct supervisory experience and/or change management in an organisational or project-specific setting.
+
+
+**079860C** — evidence `1d6763d2-6c0f-4044-a087-634fd7a4e255`, SHA256 `68e7ad993c966fa3e5810242382382a4aaf94831dd9fb9f0f84d29b52bc42484`, lines 437–460:
+
+> 2028 intake - International Application process
+> Applications must be received by Griffith International before 31 July 2027 (AEST) to be considered for entry into this program.
+> Applications must include valid GAMSAT/MCAT scores and English language test results (if required).
+> Information for International Applicants .
+> No deferral : Applicants are not permitted to defer an offer. Should you be unable to accept an offer, you must re-apply for entry in the following year.
+> Apply now
+> Entry requirements Admission requirements
+> Graduate Entry
+> You must have completed, or be in the final year of completing, a Bachelor degree to be eligible to apply.
+> To be eligible for this program, you must meet all of the following performance-based criteria:
+> a recognised Bachelor degree or key degree with a minimum grade point average (GPA) of 5.0 (on a 7.0 point scale) using the GEMSAS schema and GPA calculation method
+> performance in the Graduate Medical School Admission Test (GAMSAT) or Medical College Admission Test (MCAT) , with a minimum score of 50 in each GAMSAT section or 123 in each MCAT section
+> performance in the Griffith University Multi Station Admissions Assessment (GUMSAA)
+> Selection to attend a Griffith University Multi Station Admissions Assessment (GUMSAA): you will be ranked for a GUMSAA based a 50/50 combination of an unweighted GPA (converted to a percentage) and the overall GAMSAT score (also from 100). This combination rank means that a lower GAMSAT score may be offset by a higher GPA and vice versa (within the minimum requirement limits).
+> Graduate Medical School Admission Test (GAMSAT): you must have a minimum GAMSAT score of 50/50/50 for your application to be considered further. GAMSAT scores must be no more than four years old at the time of application.
+> Medical College Admission Test (MCAT): The minimum MCAT score for applications to be considered further is 123 in every section. MCAT scores must be no more than two years old at the time of application.
+> Key degree and GPA calculations: your key degree must have been completed within 10 years of the projected commencement date. If your key degree was completed outside the 10 year period, you will be considered for admission if you have also completed (with a passing GPA) the equivalent of one year of full time tertiary study at Diploma level or higher within the past 10 years.
+> GPA calculations will be based on your most recent qualification using the Graduate Entry Medical School Admissions System (GEMSAS) schema and calculation method:
+> Bachelor degrees will have a GPA calculated over the final three years of full-time study. Applicants who are in the final year of a Bachelor degree at the time of application will have a GPA calculated over all grades available to date. Two year accelerated Bachelor degrees must be complete at the time of application
+> Bachelor degrees (conversion) completed as a combination of Bachelor level study and approved prior learning will have a GPA calculated only on the Bachelor level component only, which must be complete at the time of application
+> Honours degrees will have a final year GPA applied according to the classification awarded (as per the conversion table from the GEMSAS Admissions Guide, available at the GEMSAS website). The balance of the GPA calculation will be based on the final two years of the Bachelor degree
+> Masters by Research (non-graded) will receive a GPA of 7.0 for the duration of equivalent full-time study up to a maximum of two years. The balance of the GPA calculation will be based on the final one or two years of the Bachelor degree
+> Masters by Coursework (or a combination of coursework and research) will have a GPA calculated from the graded components of the program for the duration of equivalent full-time years of study in the program with the balance of the GPA calculation being based on the final one or two years of the Bachelor degree
+> PhD graduates will receive an overall GPA of 7.0
+
+
+**104734H** — evidence `b6a763f3-801d-4c29-89b2-a44e5fe6f0fa`, SHA256 `9349509c90bbd6dbe86ee5f86932abd9d51b24869f36b3847cc0edad499b0146`, lines 373–383:
+
+> Admission requirements
+> The University's Admission Policy will apply.
+> Note: Applicants are permitted to defer an offer subject to availability of supervisors upon recommencement.
+> To be eligible for admission to this Honours program, consideration will be given to the following criteria:
+> A GPA of at least 5.0 (credit level) over the second and third year of the Bachelor degree;*
+> have achieved a GPA of at least 5.0 in the major studio components of the second and third years of the undergraduate degree
+> have completed 30 credit points in theory in the second and third years of the undergraduate degree with a GPA of at least 5.0
+> A suitable Research Proposal (please see questions in the QCAD Undergraduate Honours Admissions Guide ) and the resources available to support the candidature. This proposal should include a portfolio containing images of relevant work and demonstrate a strong and sustained studio practice (please see criteria in the QCAD Undergraduate Honours Admissions Guide ).
+> The availability of an appropriate proposed supervisor. The confirmation of your Supervisor will be approved upon entry into the program. At times, where the nominated Supervisor is no longer able to supervise the project, a suitable Supervisor with be allocated by the Honours Program Director. The link to full-time staff members who may act as Supervisors is available here: Queensland College of Art and Design Staff
+> The preparedness of the applicant to undertake the degree in terms of the elapsed time since the prospective candidate qualified for the award of a Bachelor degree and the academic preparation provided by the Bachelor's degree for the candidate's proposed Dissertation topic.
+> [*] Bachelor of Visual Arts program or equivalent studies.
+
+
+**060392D** — evidence `2a9df81e-f687-4678-b0b6-5e022e3a20f0`, SHA256 `5244b94bc43781b8497023fde59d8f21016fba431f1a0145f02a9b3eb15204e3`, lines 376–377:
+
+> Entry requirements Admission requirements
+> A Research Study Abroad applicant will already be enrolled in a Higher Degree Research (HDR) program in their home (or another) country and, therefore, be deemed to have met the admission requirements to study in the same level program through Research Study Abroad.
+
+Hold 011433F student-visa eligibility (only online), exclude pre-2027 GMAT; hold 079860C 2028 application intake vs target 2027 and mutually ambiguous source versions, no year substitution; 104734H footnote/prerequisites must be complete; 060392D exact HDR same-level admission, not a country credential. Independent acceptance requested only for full correctly scoped clauses. India, Nepal and global remain distinct.
