@@ -13,6 +13,14 @@ COORD-S1, 1 January 2027, 20:30 AEDT. Platform Admin, 20:14: "Find out what else
 | 6 | Four Central Queensland cases: the stored page | Platform Admin | Sat 12:00 |
 | 7 | Go or no go | S2-Build | Sat 15:00 |
 
+**First run of the hourly simulation, 1 January, 20:41** (after S2-Build's carry-over of 20:18):
+| Line | Result | Owner | By |
+|---|---|---|---|
+| On but skipped | **33 settings at 25 universities: fees 17, starts 16.** Most courses: Sydney starts, UNSW fees, Adelaide starts, Flinders both, RMIT fees, Melbourne starts, Swinburne starts, Queensland fees, UTS fees | S2-Build names the reason of each tonight; S2-FieldConfig repairs the settings, largest first | Sat 15:00, each tied or with its reason |
+| Not in the one call | entry text, delivery, campus, scholarships | S2-Build: how each joins and waits for a PASS | design Sun 12:00 |
+| Fees without a receipt, 24 hours | 107 (98 Bond, 2 Swinburne, 7 to be named) | S2-Build | names tonight; repair B8 |
+| Gate, readings, jobs, schedule | nought | | |
+
 ## Build queue
 | # | What | Owner | By |
 |---|---|---|---|
