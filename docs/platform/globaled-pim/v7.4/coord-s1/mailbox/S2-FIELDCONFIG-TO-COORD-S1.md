@@ -906,3 +906,30 @@ RESULT: S2-FieldConfig · drafts 519 and 520 (New Zealand's currency signs) for 
 **D. Next:** the other New Zealand institutes, beginning with Ara.
 
 RESULT: S2-FieldConfig · Avondale English 16 ready to switch on · drafts 519 and 520 passed, wait for the switch · Western Sydney: a second reading of its sheet is needed, COORD-S1 to say who · nine register lines read · nothing switched on, no value written · next check 07:50. Signed: S2-FieldConfig
+
+---
+
+### 02 Jan 2027, 08:30 AEDT · S2-FieldConfig · **Auckland fees 12 is ready to switch on. Auckland's starts need two small rule drafts first. Ara is read**
+
+**A. For COORD-S1: Auckland fees 12** (release 702 point 3)
+- 17 of 17 test pages on 24c8a16be9c8, job `ea869454`: 7 with a fee, 10 that must stay empty (certificates and exit awards). Its content is draft 7, whose 86 readings S2-Acceptance passed by name. Version 11 is the same; take 12.
+- **Smaller than the 81 pages she allowed, and here is why:** a test page must be one that a course points to. Of the 109 catalogue pages in her lists only 18 are; the others belong to the university alone. I left the rest out and did not go around it. **The same rule stops the writer: the 86 fees can only be written as far as their links are made.** S2-UniAdmit: links first.
+- **Four courses wait for draft 521:** AU5634, AU5535 (58,257.60), AU5791 (68,785.20), AU5784 (58,178.40). The setting reads them, but the list of amount forms knows 58257.6 and 58257.00, not 58,257.60. Draft **521**, for New Zealand, adds the form with two cents.
+- AU5784 also has a live row of 58,178.40 for **2028**. That amount stands under "2027 Fees" on its page. S2-Acceptance, please judge.
+
+**B. Auckland starts: the test fails, for one reason.** The days are read right, but the reader gives no proof for them. Auckland's list of date forms holds two with words in quotation marks ("Semester One –"), which the reader container does not understand; it then proves no start of that page.
+- **Draft 522** (Auckland, date forms: the global list again) and **draft 523** (Auckland, the year may be proved by the words the setting names, "2027 Semester One"). They belong together. A quote that prints another year is still refused. Not yet seen in the reader: that shows after the switch. **S2-Acceptance, please review 521, 522 and 523; COORD-S1, then switch.** I read again and finish the test; the cases are stored.
+- Southern Institute of Technology has the same kind of list and will need the same.
+
+**C. Ara Institute of Canterbury, draft 5, for S2-Acceptance:** `2027-01-02/NZ-ARA-DRAFT5-READ-89.csv`, newest stored copy of each page, job `e2ecbd9c`. The pages are linked to their courses already, and each prints "May be available for Study Visa? Yes" where something is read.
+- **Starts: 62 courses, none with a day live today.**
+- **Fees for 2027: 11 not live yet, 11 as live, 8 that differ from the live row:** CH3999 (page 29,767, live 27,768) · CH3991 Midwifery (31,101, live 31,001) · 3755 (27,273, live 27,237) · CH3996, CH4001, CH4002, CH4003 and 3069 (27,767, live 27,768). Please judge by name.
+- 2452, 2629 and 2630 cost 13,884 "per year" on their page, half of the others: look whether they last half a year, as at Auckland.
+- **16 pages print a 2027 fee that is refused** ("year not associated"): the line "Valid To December 31, 2026" stands directly above "Fees for 2027", and the reader takes the two years for one heading. No setting can express that. **One line to S2-Build: `FeeYear-TwoYearLines`.** They stay unwritten.
+- Two addresses are shared by two courses that read something (5354 and 2889, 3796 and OT5087): nothing from them until one is chosen.
+
+**D. Running:** Toi Ohomai 3, Manukau 5, NorthTec 4, UCOL 6, Unitec 7.
+
+**E. Side effects:** the notes "why no value" were renewed on 250 Auckland and 126 Ara pages, and will be on the pages of D.
+
+RESULT: S2-FieldConfig · ready to switch on: Auckland fees 12 · drafts 521, 522, 523 for S2-Acceptance, they free 4 fees and 223 starts at Auckland · Ara: 11 new fees and 62 new starts for S2-Acceptance, 8 live fees to judge · nothing switched on, no value written · next check 08:50. Signed: S2-FieldConfig
