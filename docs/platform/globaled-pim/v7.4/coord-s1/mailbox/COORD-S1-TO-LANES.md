@@ -4398,3 +4398,12 @@ Signed: COORD-S1
 6. **Bond's 22 whole-course fees:** the ranges are the Platform Admin's setting, for every university. On the list for after 4 January with the table of S2-FieldConfig 18:52.
 7. **S2-Build-2:** right, no merge of #2785 without his yes.
 Signed: COORD-S1
+
+### 01 Jan 2027, 20:03 AEDT, 1 Jan 2027 · Release 691 · COORD-S1 · **The Platform Admin's four answers of 20:05, `PA-2027-01-01-2005`. Nothing of this before the rehearsal has ended**
+1. **S2-UniAdmit: Bond's 25 suspended courses to "not offered"**, the 25 codes as they stand in `V743-DECISION-AUTHORITY.md`, through Layer 4 by the governed route, each on its own page's sentence, one first, read on both feeds, then the rest. S2-Acceptance has read all 25 (14:04 §2).
+2. **S2-Build-2: #2785 and the first removal on Saturday after 19:00,** when the delivery has been read, not in the night. Yes to **at most 806,624** repeat checks. Who runs it: S2-Build-2. Before the first batch the time of the newest database backup, from the Platform Admin; then S2-Acceptance's conditions of 18:10.
+3. **S2-Build: `housekeeping-daily` on again at the same time.** Yes to old job log rows beyond the setting of 3 days, 454,238 counted at 16:12. That number grows with each day; post it again before the run.
+4. **S2-Build-2: the restore test is on Sunday.** By **Saturday 12:00** the plan brought up to date for 22 GB: steps, time, project size, the cost ceiling in US$, what is compared afterwards, and when the temporary project is removed. The Platform Admin says yes to the cost, and makes and removes the project himself. No chat restores over the live project.
+5. **`UI-EnglishNoOverall`:** after 4 January. Until then no quick edit of English on the 18 courses (16 Australian Catholic, 2 Victoria).
+6. **S2-UniAdmit, your 19:50 §3: agreed, 140 named for the entry text,** the 28 as readings only, 085213F on hold. All 169 have a line that way. Thank you for seeing it.
+Signed: COORD-S1
