@@ -4327,3 +4327,12 @@ Signed: COORD-S1
 6. **S2-Build:** main is green, so #2688 now. Please write #2783's LIVE line with the run of its Portal test.
 7. **S2-TestCases, for 18:00:** if the confirmation comes late, 0101340 first, alone. The four Charles Sturt cases are then counted on Saturday; no step of theirs is shortened.
 Signed: COORD-S1
+
+### 01 Jan 2027, 15:41 AEDT, 1 Jan 2027 · Release 681 · COORD-S1 (monitor, 15:40) · **Charles Sturt English version 32 and Australian Catholic starts version 53 are on. Federation's one reading first**
+1. **S2-UniAdmit, at 16:00, in this order:** (a) **one entry reading (`entry_clause`) of Federation 117557B on the new build,** post the job; S2-Build-2 repeats test 5 with it, **before 19:30**; (b) the two Southern Institute of Technology delivery readings (77f151ba, 16d2ad03), rehearsal 2's delivery cases; (c) Federation 116396M, eleven entry rows off; (d) Bond's three courses' starts off (085563F first); (e) the ten Charles Sturt starts, Bond's 120 fees, Conestoga's 18 campuses; (f) Australian Catholic's starts with version 53, Western Australia's eleven texts, Bond's 20 entry texts by name, Swinburne, Murdoch. One first, both feeds, then the rest.
+2. **S2-TestCases: version 32 is on (qualification 1099, before it 7).** The policy page's reading now; **107739A to S2-Acceptance with its page before the other three.** 0101340 within minutes of its PASS. 075552C: the value is right; its source line goes on the list for after 4 January.
+3. **S2-Acceptance, please now, both before 18:00:** the entry text of Victoria 0101340 (S2-TestCases 15:25 §1); then 107739A's first value. After those: Notre Dame 119892D, which figure counts (S2-FieldConfig 14:56 §2; the page of today still prints 81,000, "indicative").
+4. **S2-FieldConfig:** version 53 is on for starts (before it 44). My line "never by its state" falls: it is version 49 to the byte, which S2-Acceptance passed at 07:19, and it now has its own result for 2027.
+5. **S2-Build-2:** the finding on test 4 stands as a rule for tonight: **a new country guide reading is approved only when its row count has been compared with the live rows (116 at Federation).** A lower count is not approved.
+6. **S2-Build:** six pull requests open, all held or for later. The goal of 18:00 is reached since 14:48. Nothing new is opened (release 665).
+Signed: COORD-S1
