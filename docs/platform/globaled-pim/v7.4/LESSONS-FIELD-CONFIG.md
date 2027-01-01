@@ -5419,3 +5419,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027, 03:34:50 AEDT · Newcastle English · v56 current 6800b32e reproduces misleading top-panel values despite all proof checks; full signed 2077ca6d confirms named three teaching skill overrides and three conflicting programme rows. Official list explicitly defers to handbook, no arbitration by assuming stricter values. Keep exit-only null and withdrawals.
 
 02 Jan 2027, 03:41:06 AEDT · JCU EN — policy band labels alone are not typed reader proof; v23 all raw/typed null, exact scope plus audience and code gate must pass. Disjunctive unnamed band 3b cannot populate named components; do not downgrade retained all7.
+
+02 Jan 2027, 03:44:12 AEDT · Excelsia EN · 121bf9b5 41/41: raw label-no-score persists even with downstream configuration; unequal named skills now empty rather than flatten conditional alternative. Domestic header still defeats generic positive flag; withdrawal 471586 remains.
