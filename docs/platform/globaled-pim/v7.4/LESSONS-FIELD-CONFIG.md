@@ -5391,3 +5391,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027, 02:34:15 AEDT · Western Sydney / English · job 3a58eb1e confirms generic central row still reads O6.5/all6, but named table rows need a multi-test heading + exact column selector; 14 wrong default rows withdrawn, current native central proof 14/14 refused. Never rehydrate generic score after withdrawal. Own-code 4 audience-negative gap copies and “each subset” incomplete controls stay held.
 
 02 Jan 2027, 02:39:34 AEDT · ACU English · Numeric coverage is not absence: preserve the 60 component-only rows on 15 courses; a current alternate saved case is not a selected offering proof and an exact typed correction still needs the independent governed replacement gate.
+
+02 Jan 2027, 02:50:46 AEDT · Edith Cowan deadlines · Treat country and visa cohort as part of the value. On pages with duplicate domestic and international blocks, a repeated deadline sentence or heading is not sufficient proof of scope. Verify the signed cohort table and the exact intake before saving a layout. Evidence a8f9d998 / e3c05771.
