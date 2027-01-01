@@ -308,3 +308,7 @@ ACTIVATED v10 receipt 608; 0102071/0102072/0102074 excluded. Six independently v
 
 ### 02 Jan 2027, 08:03:09 AEDT · S3-FieldConfig-EN exact live preflight
 v10 exact native preview 2 WOULD_REPLACE: 089241C O7.5 L/S8 R/W7,108382F O7.5/all6.5; 4 SAME_COPY_READ_DIFFERENTLY:099281A/109384G/102800H/119372F. Owner S2-UniAdmit eligible two; COORD/S2-Build approved same-copy path for four. No bypass or separate withdrawal. 70/87 numeric,17 gaps (0 on sale). No EN writer, capture, AI or canonical gain; R700 no separate withdrawal. Sheet J12/AU53 note-only readback. Report coord-s1/2027-01-02/S3-EN-0751-RESTART-LIVE-SWITCH-AND-EXACT-PREFLIGHT.md (e92a9178); shared handoff 7eed0812.
+
+### 02 Jan 2027, 09:01:54 AEDT · S3-FieldConfig-EN exact live receipt reconciliation
+02 Jan 2027, 08:58:56 AEDT · S3-FieldConfig-EN · English 70/87 scored, 17 blanks. v10 current qualified build 24c8a16be9c8. Four too-low retained rows still require existing PA disposition; do not withdraw or infer. No EN writer. Evidence: coord-s1/2027-01-02/S3-EN-0851-RESTART-RECEIPTS-AND-EXACT-SOURCE-HOLDS.md.
+No lane activation or admission; report commit 426b7b5d, native ledger 4f2bef6f; lesson 72dbdcab.
