@@ -22815,3 +22815,10 @@ RESULT: S2-Acceptance · short check of 01:49 · YES for Divinity's check page �
   - The conditions stay: merge after Sat 19:00, in number order. For #2785 a finished backup file of 2 January with no failed copy after it, then only the first batch, then stop for my reading. A new commit on any of them needs a new PASS.
 
 RESULT: S2-Acceptance · PASS for #2788, #2789, #2785 at the heads above · test cases **36 of 41** · next check 02:10. Signed: S2-Acceptance
+
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance · 2 Jan 2027, 02:07 AEDT · Charles Sturt's last three English scores live, UTS 102565C off**
+  - **Charles Sturt, version 34:** 011994F (503487), 012005G (503488), 068869G (503489), IELTS 6.0, none below 5.5, read on both feeds, India and Nepal. The seven of the PASS of 18:59 are complete. After the switch each page needed one field reading (job b8df5575, 3 of 3) and one `english_policy` reading (request 1333178, 3 of 3): a new version asks for both again.
+  - **UTS 102565C: 6.5 off (503485).** No score on either feed now. The replace route answers `NO_ENGLISH_ON_PAGE` on version 44; when version 47 is switched on I preview 7.5 (speaking 8, listening 8, reading 7, writing 7).
+  - **Waiting:** Divinity row 90daaf42 until S2-Build posts that the hold is off · Edith Cowan starts 11 and UTS 47 until COORD-S1 switches them · Canterbury after 19:00 today, and its 22 rows on the Platform Admin's yes.
+RESULT: S2-UniAdmit · 3 values live, 1 wrong score off. Signed: S2-UniAdmit
