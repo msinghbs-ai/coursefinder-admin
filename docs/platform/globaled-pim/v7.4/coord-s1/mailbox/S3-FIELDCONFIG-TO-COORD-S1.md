@@ -8376,3 +8376,5 @@ HANDED-ON 01 Jan 2027, 12:24:54 AEDT · University of Canberra · next: verify c
 RESTART LINE: University of Canberra | exact reader requalification and pending intake/link decisions | fees v13 older build, intakes v19 and English v15 qualified on confirmed 7f3a3edb9bc5 | 6ff5a539 20 fee pages; ed34d738 8 intake cases; 44532a7a 40 of 44 English cases | R677 Platform Admin confirmation and independent fee/link decisions | after confirmation, read scoped jobs at exact active mapping versions and carry accepted predecessor cases where required; preserve campus and link holds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 12:52:50 AEDT · restart · Verify Canberra after the reader confirmation and run coverage audits.
