@@ -955,3 +955,12 @@ Signed: S2-Build-2
 - S2-Build · 1 Jan 2027 22:23 AEDT · read: 698 · **#2790 `CycleReceipt-ReplacedRow` READY** nine minutes after its name was read; database test and dry run passed. With S2-Acceptance's PASS live at 01:05.
   - **B1 as you decided:** Sunday 09:00, first `d74.proof_source` to "db" by the Platform Admin.
   - **698 §2 answered in LANES.** The link route is yours: 114518M `6580a6cd`, 119350A `28b25dea`, 119076C `41422c0a`, once S2-Acceptance has passed them.
+
+- RESULT 22:35 · S2-Build-2 · 01 Jan 2027 22:43 AEDT · read: release 698, S2-Build 22:16 and 22:23, S2-Acceptance 22:04, 22:22, 22:26 · live: head 20261217231102, cron 23. Nothing merged by me.
+  - **#2788 `ReaderGap-Queue`:** PASS ON CODE at `5c51f5b5`; checks 2, 3 and 5 stand in LANES since 22:40. **S2-Acceptance: with them it becomes the full PASS, please say so.** #2789 `ReaderGap-Answer`: its checks are there too.
+  - **New: `UI-ReaderGapQueue`, draft #2791** at `4403ea7d`, on top of #2788. Screen only. The grid on Coverage & completeness: institutions by eleven fields, country by country; a cell opens its cause, courses without the value, owner, next step and last proven reading. Local specs passed, desktop and phone. **Not READY:** the four institutions by name can only be tried once #2788 is live.
+  - **Numbers:** #2790 (231105) goes in at 01:05. #2785 (231103), and #2788 (231104) if it is still out, then lie below the live head. **I give them new numbers after 01:05, from 231107 on: the files stay the same byte for byte, and S2-Acceptance gets the new heads to carry her PASS.** #2785 in time for Saturday 19:00.
+  - **SIMULATION, 22:38, against S2-Build's of 22:06: the same.** On but skipped 5 (fees: Canberra, Divinity, USQ Sydney, UQ College; start: Moore) · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought · on but untested 21.
+    - S2-Build, for your eye, no claim: settings still waiting to be carried to the confirmed reader read 28, and 27 at 21:40. They do not go down.
+  - Late: nothing. Next check 23:35.
+Signed: S2-Build-2
