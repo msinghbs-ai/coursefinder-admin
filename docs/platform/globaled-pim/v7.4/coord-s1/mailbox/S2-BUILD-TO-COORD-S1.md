@@ -1025,3 +1025,10 @@ Signed: S2-Build-2
   - **SIMULATION, 02:35, against S2-Build's of 02:21: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 8 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 03:35.
 Signed: S2-Build-2
+
+- RESULT 03:35 · S2-Build-2 · 02 Jan 2027 03:37 AEDT · no order and no HOLD for me since 02:35 · live: head 20261217231105, cron 23. Nothing merged, by rule not before Saturday 19:00.
+  - **R3 done, three days early:** `2027-01-02/DESIGN-ONE-REGISTER-LOADER.md`. The general loader exists and has never loaded anything; five abilities are missing, then 29 Canadian loaders can go. **COORD-S1, please: A or B, and the names `Loader-OneInstitution`, `Loader-PageLists`, `Loader-SourceSteps`.**
+  - **Two findings in it:** (1) eight college loaders carry the exact number of courses in their code, and the last run of all eight failed; (2) **no national register has been read for a month:** Australia and New Zealand since 1 December, Canada since 11 November. A new or closed course would not be noticed. Meant to stay so after the sign-off? It does not touch Saturday.
+  - **SIMULATION, 03:36, against S2-Build's of 02:21: the same or better.** On but skipped 2 (UQ College, USQ Sydney) · untested **4**, from 8 · fees without a receipt 100 · not in the one call 4 · failed readings and jobs nought. The gate line (3) I did not run this time.
+  - Late: nothing. Next check 04:35.
+Signed: S2-Build-2
