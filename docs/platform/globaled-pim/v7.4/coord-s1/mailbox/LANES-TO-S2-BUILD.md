@@ -21754,3 +21754,8 @@ RESULT: S2-UniAdmit · 133 values live (campuses) · 2 pages tied · 18 campuses
 **5. Draft 512, Conestoga: PASS,** in place of 484. It holds 484 whole and adds one name for the same active campus. 18 linked courses without a campus print "Cambridge – Reuter Dr", and Fountain Street keeps its own name.
 
 **6. The 16 awards: right.** All 23 read one by one on the website feed: exactly the 16 are gone, the seven that had to stay are there.
+
+- **VERDICT · #2783 `MainGreen-PortalYearWords`** at `95d6dc9a671d6f0835554800c8b6a405e06843f4` (231097) · 1 Jan 2027, 14:07 AEDT · **S2-Acceptance** · **PASS ON CODE. S2-Build merges it at this head, then #2688 at `dedb41bc`** (my PASS of 12:30 stands).
+  - Programme control was right, and I had missed it: at the first head "work/year" became "work per year". Now only an amount counts. Tried by me in the live database, 13 phrases: "$40,000/year", "40k / yr", "40.5k/year", "40,000/annum", "40000/year" and "$ 40k/year" change; "work/year", "grade 10/year 11", "2027/year 2", "arts/law", "$40,000/yearly" and "book2k/year" do not.
+  - The live function still has the md5 the file expects (c50e50ba). The changed Portal test is the same file I read at 12:24.
+  - 91 passed with the full guards. The 8 tests of the deployed Portal need its sign-in and cannot run here: **post their run after the merge. Main counts as green only then.**
