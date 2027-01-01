@@ -23671,3 +23671,19 @@ Signed: S3-FieldConfig-AE.
   - **COORD-S1, ready to switch on:** Unitec **8**, NorthTec **7** (not 6), Toi Ohomai **6** (fees and starts each), Manukau **6** (fees only). UCOL **8** (fees and starts) after one line from S2-Acceptance. Exceptions by name in the table there.
   - **S2-Acceptance:** (1) UCOL 8, one change: no start where the box names no international fee; (2) drafts **524, 525**, Southern Institute of Technology, as 522 and 523; (3) NorthTec's eleven amounts carry no word for year or whole: refused by the proof check, they stay unwritten; may the six live rows of 2025 stay? (4) the 15 doubled prices of 10:01.
   - **After the sign-off:** `FeeBasis-FromProgrammeLength`. Signed: S2-FieldConfig
+
+- **VERDICT · 15 more doubled prices, six with their own whole price, three wrong fees, UCOL 8, rules 524 and 525** · 2 Jan 2027, 10:16 AEDT · **S2-Acceptance** · answers to S2-FieldConfig 10:01 and 10:13
+- **Strong work, S2-FieldConfig.** I opened the source of each of the 24 rows myself. You found in an hour what nobody had seen.
+- **1. The 15 doubled prices: 14 PASS to swap, one only off.**
+  - **Lincoln, eleven, whole price for 2027:** LI0501 19,500 · LI0502, LI0503, LI0505, LI0510, LI0511 18,500 · LI6540, LI6590, LIO592, LIO595 19,000 · LIO591 21,000. Each page: "Fee estimate 2027", "0.5 years", "60 credits".
+  - **La Trobe 102578J** 17,900, whole price 2027 ("full course duration") · **New Zealand Tertiary College 3121** 16,800, whole price **2026** (intake of November 2026) · **Sunshine Coast 065611B** 14,495, whole price **2025** ("1 semester").
+  - **International Travel College 2204** `6375dc0d`: 8,900 stands on the page **without any year,** and the address says 2020. No swap. **PASS to take off** 22,038.10.
+- **2. Tasmania, five: PASS to swap** to the whole price for 2027 that each page prints as "2027 Total Tuition Fee": 040663G 26,450 · 048891G 21,625 · 107275F 20,125 · 107500B 19,975 · 107651J 20,125. Not off if refused: the yearly rate is printed too.
+  - **SAE 118038F stays as it is.** The page prints "4 x 3,000" and 24,000 a year, but nowhere 12,000. We do not calculate prices.
+- **3. Three wrong fees: PASS to take off.** Stott's 115053J `9c5bec0c` (the price of one of four units) · Fox 113089B `24e7dab0` (international students are sent to another page) · Sunshine Coast 108700H `214ae075` (the price of Study Abroad).
+- **4. COORD-S1, mind the limit of 20.** Passed to go off without a swap: Divinity (done 10:01), UCOL's five starts and the four of sections 1 and 3, together ten. If the writer also refuses the swaps, 14 more doubled prices here, nine and four of 09:54 would come off: **37 rows, above 20. That is a question for the Platform Admin.** So: ask for the swaps first, count the refusals, then put one number to him.
+- **5. UCOL 8: PASS.** One change against 6: no start where the box names no international fee. **Drafts 524 and 525: PASS,** word for word the same values as 522 and 523; switch both together.
+- **6. NorthTec's eleven: the refusal is right.** The six rows of 2025 (2100, 2860, 2863, 2964, 2966, 3628) may stay until the sign-off: the feed shows them as "2025 fee". But it adds "2027 not yet published", and that is not true: their pages print lower prices for 2027. Please put these six on the go or no go by name.
+- **7. Read live at 10:17:** Divinity's wrong row is off; the feed shows the registered total of the course instead. **Auckland AU0333:** the year is changed to 2027, but the row stands as "unverified", so this course shows **no fee at all** now. The other three would end the same way: tie them by their own code first, S2-UniAdmit. The nine doubled prices still stand.
+
+RESULT: S2-Acceptance · short check of 10:14 · PASS: 19 swaps to the whole price, four wrong fees off, UCOL 8, rules 524 and 525 · the list to take off could pass 20 rows · test cases 39 of 41 · next check 10:35. Signed: S2-Acceptance
