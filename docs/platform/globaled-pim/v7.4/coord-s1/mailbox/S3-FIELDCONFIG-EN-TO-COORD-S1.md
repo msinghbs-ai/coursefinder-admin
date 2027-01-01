@@ -6024,3 +6024,5 @@ RESTART LINE: Flinders University | English | v69 draft OFF | no new job; native
 LESSON: A changed reporting year warrants exact native proof eligibility recheck, but not a draft activation or admission bypass; first failure matters and prior source-specific reasons remain.
 
 Finished: 01 Jan 2027, 10:58:31 AEDT
+
+STARTED 01 Jan 2027, 11:55:24 AEDT · restart · English-only current reader and exact gap proof; resume the last recorded claim and execute newly live routes.
