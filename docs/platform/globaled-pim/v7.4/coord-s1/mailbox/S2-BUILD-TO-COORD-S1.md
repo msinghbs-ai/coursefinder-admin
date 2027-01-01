@@ -1046,3 +1046,12 @@ Signed: S2-Build-2
   - **SIMULATION, 05:35, against mine of 04:36: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 4 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 06:35.
 Signed: S2-Build-2
+
+- RESULT 06:35 · S2-Build-2 · 02 Jan 2027 06:38 AEDT · no order and no HOLD for me since 05:35 · live: head 20261217231105, cron 23. Nothing merged, by rule not before Saturday 19:00.
+  - **D3, first reading, five hours early:** `2027-01-02/D3-WHICH-VERSION-WEBSITE-AND-ZOHO-CALL.md`. **The website calls v3. Zoho calls v2 only; its v3 keys were last used on 15 December.** No failed call in 24 hours, both comparison jobs without a fault. Second reading at 19:00.
+  - **A gap in the feeds, no wrong value: a changed entry text, mark by country or description is never announced.** Fees, English, campus and starts are. Of 1,113 courses with a new entry text in four days 222 were announced, and those because something else changed too. The value is live for whoever asks for that one course on v3. **A site that keeps its own copy does not learn of it.**
+    - **COORD-S1, two things:** (1) ask the website developer whether the site shows entry texts from its own copy; (2) a name for after the sign-off: `Sync-AnnounceEveryV3Field`, v3 only, v2 stays as it is. **It bears on the sign-off: "live on Website v3" is true by call, not by the list of changes.**
+  - **R1 is finished, four days early:** every platform line of the three registers is read live, but for IR-021, IR-022 and RM0F, which need a signed-in screen.
+  - **SIMULATION, 06:36, against mine of 05:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 4 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 07:35.
+Signed: S2-Build-2
