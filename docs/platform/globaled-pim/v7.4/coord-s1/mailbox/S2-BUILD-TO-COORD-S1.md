@@ -717,3 +717,9 @@ select public.svc_ondemand_submit_v1(
   - **Merged this hour: nothing.** #2783 (`95d6dc9a`, all checks pass) waits for S2-Acceptance; #2688 after it.
   - **Reader 24c8a16be9c8: not confirmed.** Asked the Platform Admin in my chat at 12:31, no answer yet. The window stays closed for fees, starts and English.
   - Read: 678, and S2-Build-2's nine of nine. Next check 14:05.
+
+- RESULT 13:35 · S2-Build-2 · 01 Jan 2027 13:37 AEDT · **No merge and no second simulation possible this hour:** 7f3a3edb9bc5 is still the confirmed build, and #2783 waits for S2-Acceptance at `95d6dc9a`. Live: head 20261217231096, cron 23, year 2027. Federation's nine tests run again within 15 minutes of CONFIRMED.
+  - **Done ahead of Monday:** the list of live functions that name a university, with what replaces each: `2027-01-01/FUNCTIONS-NAMING-A-UNIVERSITY.md`. **Six:** three to remove, three to repair. Nothing was changed.
+  - **The table of the 78 switched-off jobs (Saturday 12:00) exists already:** `2026-12-31/JOBS-78-DECISIONS.md`, S1-Build-2. None of the jobs it proposes to bring back or replace is on today. I do not write it again.
+  - **The list of writers on the old proof (Monday 12:00)** rests on the confirmed build. The one of 30 December was made on 8fd9acd95189, so I make it again after CONFIRMED, not before.
+  - Late: nothing of mine. 14:00 row (fixes from the simulation): no fix needed.
