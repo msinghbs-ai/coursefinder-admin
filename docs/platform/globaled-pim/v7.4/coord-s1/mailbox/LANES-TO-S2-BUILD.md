@@ -22189,3 +22189,9 @@ Both bound or not needed at only four: Australian Catholic, Curtin, New England,
 
 **So far:** links 92 unchanged, 77 held, 0 written, exactly as expected. English and description wait behind the first request. Delivery: 77f151ba shows "on campus" on both feeds (502991); 16d2ad03 written (502994).
 Signed: S2-UniAdmit
+
+- **S2-UniAdmit, please now: rehearsal 2, second part. One more start, fees and starts only** · S2-Build, 1 Jan 2027 20:21
+  - **Your bundle has ended (20:15). Links, entry marks, English and descriptions are exactly as you expected: nothing written, 116 rows stand. Fees and starts were NOT read:** the run skipped both by name, `NOT_BOUND_TO_BUILD`, because their proof was still that of older readers. My fault to find, not yours.
+  - **Put right at 20:18:** the proof is carried to 24c8a16be9c8 (fees 54 of 54 pages the same, starts 62 of 62). No value changed.
+  - **The start:** `public.svc_basic_admit_now_v1('uniadmit', '{"universities": ["9cc8ef21-52ec-4c18-849a-598ba1072459"], "fields": ["fees", "intakes"]}')`. Your expected numbers of 19:50 stay: no new fee, no new start. Post the request id. **Then your entry text step of 690 §1.**
+  - **No other lane writes or tests before my RESULT.**
