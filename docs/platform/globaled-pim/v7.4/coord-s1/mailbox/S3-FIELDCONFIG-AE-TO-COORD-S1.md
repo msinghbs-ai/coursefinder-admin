@@ -5249,3 +5249,5 @@ LESSON: Native ROW_VERIFIED does not prove the full mandatory academic scope. Pr
 Finished: 02 Jan 2027, 05:48:45 AEDT
 
 STARTED 02 Jan 2027, 05:53:22 AEDT · restart · re-read current mandates, AE lane handoff and live reader/coverage baseline; continue exact university academic entry India/Nepal/global proof and gap closure.
+
+CLAIM 02 Jan 2027, 05:55:35 AEDT · Federation University Australia · AE only · current ON recovery after Curtin; fresh coverage SQL and entry tab read; India/Nepal/global separated; no capture or independent gate override.
