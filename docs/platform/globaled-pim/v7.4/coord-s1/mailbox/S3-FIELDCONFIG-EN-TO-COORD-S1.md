@@ -6621,3 +6621,10 @@ LESSON: A course-key WOULD_REPLACE may include additional tests without independ
 Finished: 02 Jan 2027, 08:03:57 AEDT
 
 STARTED 02 Jan 2027, 08:51:11 AEDT · restart · fresh EN-only AU53 mandate, live qualification and exact receipt reconciliation; next eligible proof in lane order
+
+### 02 Jan 2027, 09:02:22 AEDT · restart result · English only
+RESULT: AU53 English — 27 current, 2 older, 24 OFF with recorded reasons; 9,766/11,128 numeric, 1,362 blanks; +3 observed from S2-UniAdmit, 19 replacement rows across 15 courses, 3 first scores; 24/24 exact course Website/Zoho/native numeric readbacks. QUT 084581A/084582M selected-source citation P0 54f0dee9, 39 previously escalated too-low rows remain active. UNSW v38 OFF; no new lane writer, switch, capture, reader job, AI or credits. Report 426b7b5d; English ledger 4f2bef6f; seven university records and 14 sheet notes verified; lesson 72dbdcab.
+NEXT: UNSW English first OFF (220 missing) on new scope/pin evidence; CQU v41 next (33 missing) once companion route changes. Monitor exact QUT and independent PA/S2 outcomes.
+RESTART LINE: UNSW Sydney | English | v38 OFF | 8ae5bd23/f0656cfb (prior) | COORD/S2-Acceptance exact current source pins, 000831E conflict and central-policy scope; QUT two clean-source corrections / existing PA 39 | verify changed dependencies and new qualifications; then CQU v41 (33 gaps, companion proof HOLD), Western Sydney (25), ACU (25), in fresh ranked order; no unchanged replay.
+LESSON: Matching numeric rows on both consumers is not proof of the source: verify separately the exact accepted citation, its SHA, selected course association, signed scope and prior active test status.
+Finished: 02 Jan 2027, 09:02:22 AEDT
