@@ -8380,3 +8380,14 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 12:52:50 AEDT · restart · Verify Canberra after the reader confirmation and run coverage audits.
 
 CLAIM 01 Jan 2027, 12:54:36 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Check the exact requalification inputs and automatic queue under R678.
+
+### 01 Jan 2027, 12:55:33 AEDT · Canberra · R678 automatic qualification coverage
+
+- Candidate 24c8a16be9c8 covers exact active mapping results for 82/140 English v15 qualifying items, 0/20 fees v13 and 0/8 intakes v19. The automatic route compares all successful saved-job items and exact active manifests. No Canberra queue entry on those three versions; intended build remains 7f3a3edb9bc5. Wait for CONFIRMED then check automatic requests and receipts before any duplicate read.
+- Both audits ran: 30 exceptions / 53 universities. Canberra 128 canonical URLs, 74 fees and 105 dated-start courses in 2027. Gain 0. Two verified register notes. Record c982e72d, lesson 8715e35a. Pilot open PRs 8.
+
+HANDED-ON 01 Jan 2027, 12:55:33 AEDT · University of Canberra · next: verify the confirmation and automatic exact-scope qualification, then take eligible work.
+
+RESTART LINE: University of Canberra | active module requalification and exact held links | fees v13 older build, English v15 and intakes v19 on confirmed 7f3a3edb9bc5 | saved jobs 51171df1, 935f137d and ed34d738; candidate 24c8a16be9c8 | R678 build confirmation and automatic requalification receipts | check mapping_requalify_reads and current exact module receipts before requesting missing signed results; retain existing course holds
+
+Signed: S3-FieldConfig
