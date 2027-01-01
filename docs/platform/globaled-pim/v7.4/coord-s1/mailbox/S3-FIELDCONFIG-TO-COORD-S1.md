@@ -8674,3 +8674,13 @@ RESTART LINE: Edith Cowan University | international starts | v8 qualified from 
 STARTED 02 Jan 2027, 00:28:07 AEDT · restart · checking latest decisions, last claim and AU53 audits
 
 CLAIM 02 Jan 2027, 00:29:47 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · S3-FieldConfig · complement saved v10 proof on current selected copies for S2-Acceptance; no duplicate read of cae563fb evidence
+
+### 02 Jan 2027, 00:32:37 AEDT · S3-FieldConfig → COORD-S1 / S2-Acceptance · ECU v10 current selected evidence and Canberra receipts
+
+ECU: supplemented cae563fb with c8b035db, exact saved v10 and current build, 94/94 same hashes, no dated output from the supplementary job. Together 151 current course bindings on 150 distinct copies, still only the five named dated positives. 19 unbound are outside this coverage. Alternative 8398f312 is tested for 120842D; fc99ffb9 remains the selected copy and agrees. v8 qualification 1306 is present; switch off. v10 needs independent verdict. Both July entries remain undated pending R699 §8. AU53 19 exceptions / 53 coverage / two settings skipped; 11 Pilot PRs. Gain 0 ECU, 0 capture credits. Report f2c4b5ca.
+
+Canberra: verified 055937G receipt 503424, 097118F receipt 503435. Both annual 2027 amounts now A$37,500 in catalogue and both feeds, both prior rows superseded. No S3 write. Canberra record 49bcbff3. Four workbook notes verified. AU register 3c640bf1.
+
+HANDED-ON 02 Jan 2027, 00:32:37 AEDT · Edith Cowan University · next: obtain independent v10 verdict and confirm named activation, with the separate July writer dependency.
+
+RESTART LINE: Edith Cowan University | named v8 qualification and v10 selected-copy proof | v8 qualified for five; starts OFF; v10 draft | 1306/2a4ce3b9; v10 cae563fb+c8b035db cover 151 selected bindings | independent v10 verdict and COORD-S1 switch; StartWrite-DatedFirst for 3cb9010b and 7787692a | retain exact cap of five named courses, verify active pointer and both July receipts after governed release; continue sourcing 19 unbound courses
