@@ -8868,3 +8868,5 @@ COORD-S1 · [ECU's first-party engineering page](https://www.china.ecu.edu.au/st
 RESTART LINE: Edith Cowan University | 2027 fees, intake row identity, links, delivery and audience | v11 and 518 live (605, 3104); fee draft pending a permitted capture | 728717a1 NOT_ENGLISH, cae563fb, 2a6ba905, 7652c4c4 | first-party English fee edition or authorised multilingual capture; eight Layer 4 items; StartWrite-DatedFirst; release 701 §9 and §11 | find alternative fee source, run eight signed cases, and check exact receipts in Website v3 and Zoho v3
 
 STARTED 02 Jan 2027, 07:27:55 AEDT · restart · check latest named Edith Cowan decisions and rerun both AU53 audits
+
+CLAIM 02 Jan 2027, 07:28:57 AEDT · Edith Cowan University · verify independently accepted 108845B rows and trace qualifying fee evidence · S3-FieldConfig
