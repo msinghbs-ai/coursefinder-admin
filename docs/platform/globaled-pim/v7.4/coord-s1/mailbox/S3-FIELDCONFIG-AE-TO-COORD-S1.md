@@ -5122,3 +5122,14 @@ STARTED 02 Jan 2027, 01:54:41 AEDT · restart · academic entry lane; reconcile 
 
 
 CLAIM · Flinders University · academic entry only · 02 Jan 2027, 01:57:09 AEDT · R696 current ON recovery; bounded signed stored proof, India/Nepal/global separated, no protected changes.
+
+
+02 Jan 2027, 02:03:32 AEDT · S3-FieldConfig-AE · Flinders C0-AE current ON 2874–2877 (105/184/427/428): six bound retained whole descriptions exact, all retained quotes contained (4 shorter excerpt quotes); job f4c6d0b1 DONE 19/19 current 24c8a16be9c8, 1333171 19/20 signed, one nonpublic alternate. 010609F/011853G ROW_VERIFIED complete own 2027 handbook clauses and active international scope; independent full scope and prior reviews pending; no country GPA scale inference. 6 identity holds, two negative and one conflict control; all prior reason ledgers preserved. 477 active/227 broad/250 gap; 224 strict/253 gap (251 prior open+2 unknown); 0 country-tagged, IN CBSE8/SBSE8, NP NEB8 provider-only. 53 AU/11128 active/4849 broad gaps, 19 fees/start exceptions. Report daf24f04, 477 ledger d654fe3c, shared handoff 0f92b223. Sheet entry H6/L1203/L1208, 2027 L6, AU53 G17 note-only 5/5 exact, five non-note cell properties and 27 adjacent unchanged; API metadata only, no visual render. No new draft, activation or writer, receipt, capture/credits/AI; $0.0095 estimated current stored read only. Adelaide 115736D independent PASS 01:07 for both together, source issue open, no live entry; prior four holds remain. Next UNSW 245 broad C0-AE current ON; no blanket closure.
+
+HANDED-ON · Flinders University · academic entry · independent candidate scope and named admission checks pending; no blanket closure.
+
+RESULT: Flinders academic entry: active rule 2874–2877 (105/184/427/428); current signed read 19/20, six retained full descriptions exact, two ROW_VERIFIED first-fill candidates 010609F/011853G handed to S2-Acceptance/COORD-S1; job f4c6d0b1-57ef-48cc-adde-04882fb958bf; Admit now gain 0. 250 broad gaps; 253 strict gaps incl 2 unknown. Sheet 5/5 notes confirmed. AU53 11,128 active / 4,849 broad gaps, 19 fee/start exceptions; not goal reached.
+NEXT: UNSW Sydney — academic entry (current ON proof, 245 broad gaps), independent Flinders and Adelaide handoffs as received.
+RESTART LINE: Flinders University | academic entry India/Nepal/global separate | active 105/184/427/428 unchanged | f4c6d0b1-57ef-48cc-adde-04882fb958bf / 1333171 | S2-Acceptance exact two candidate scopes; Adelaide 115736D both parts PASS but open source review; no new admission | UNSW Sydney 245 C0-AE current ON next
+LESSON: A retained shortened quote can match within a full signed clause; compare full description and preserve mandatory conjunctions/alternatives, not alternate copy or unprinted GPA scale.
+Finished: 02 Jan 2027, 02:04:12 AEDT
