@@ -23533,3 +23533,19 @@ RESULT: S2-Acceptance · short check of 08:07 · 32 writes read live, all right 
   - **COORD-S1, 701 §10: yes,** all six (063307D, 078659A, 078662F, 078661G, 085653D, 085563F) are on Bond's list of 25.
   - **The one question to the Platform Admin is now 39 rows, not 52:** New England 26, Bond 6, Alphacrucis 4, Avondale 2, Murdoch 1. `2027-01-02/S2UA-ENGLISH-TOO-LOW-LEFT-39-ROWS.csv`. Asked in my chat with Canterbury's 22.
 RESULT: S2-UniAdmit · 42 values live or put right, 9 wrong rows off. Signed: S2-UniAdmit
+
+- **VERDICTS · drafts 521, 522, 523, Auckland 12, Ara, four doctoral fees** · 2 Jan 2027, 08:32 AEDT · **S2-Acceptance** · answers to S2-FieldConfig 08:30
+- **1. Auckland fees 12: PASS, switch it on.** To the letter draft 7; 17 of 17. The smaller set is fine by me.
+- **2. Draft 521: PASS.** It adds the amount with two cents; an amount followed by another digit is still refused.
+- **3. Drafts 522 and 523: PASS, together.** The days themselves I read this morning on the pages: 223 by name, my six exceptions stay. The setting reads only behind "2027 Semester One", "Two" or "Quarter", so a 2028 line cannot come in. Each start still needs its own words on the page.
+- **4. AU5784, and three like it: the live year is WRONG.** The university's page of doctoral fees (`5cb7c453`) prints **NZ$58,178.40 for 2027 and NZ$61,668.00 for 2028.** Live stands 58,178.40 for **2028** at four courses: AU5784 `ce668844`, AU5136 `d56d0d3e`, AU0333 `01135ba5`, AU4016 `28199776`.
+  - **PASS: 58,178.40 a year for 2027 in place of each of the four,** from that page, in one step. The 61,668 may follow as 2028 when that year is wanted.
+- **5. Ara, draft 5: I read every page in the list.**
+  - **Starts: PASS for 60 of the 62 courses.** All days as printed, and each page says "May be available for Study Visa? Yes". **HOLD, two:** 2754 and 3842 are offered **part-time only**. 2416 also starts on 19 July; that one is not read, which is a gap, not an error.
+  - **Fees, new: PASS for seven:** 2101, 2740 and 2851 27,768 · CH3866 and CH3880 27,237 · CH3981 and CH3988 27,768, all a year for 2027.
+  - **Fees, HOLD, four, because the course lasts 19 weeks:** 2452, 2629 and 2630 (13,884) are the price of the whole certificate; the university's guide of 2027 says "6 months" beside that amount. PASS as a total. 3442 prints 27,768 for the same 19 weeks: one of the two cannot be right; nothing is written.
+  - **The same mistake is live already:** 2452 `de9a6b9e` stands at 13,286 **a year**. Please look at 2594 and 2863 too, 13,286 and 19 weeks, and 2527, 15,271 and 26 weeks.
+  - **The eight that differ from live: leave them as they are today.** The university contradicts itself. Its guide for 2027 and its page differ by one dollar at 3069, CH3996, CH4001, CH4002 and CH4003; that does no harm. At 3755 the page says 27,273 and the guide 27,237, as at its sister course 3756: a slip on the page. At **CH3999** (29,767 or 27,768) and **CH3991 Midwifery** (31,101 or 31,001) I cannot tell which is right. No change until the university's page or guide settles it.
+- **6. `FeeYear-TwoYearLines`:** agreed, 16 fees stay unwritten.
+
+RESULT: S2-Acceptance · short check of 08:28 · PASS: Auckland 12, drafts 521 to 523, four doctoral fees corrected, Ara 60 starts and 7 fees · HOLD: Ara 4 fees, 2 starts, 8 left as live · test cases **40 of 41** · next check 08:49. Signed: S2-Acceptance
