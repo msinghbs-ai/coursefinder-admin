@@ -6394,3 +6394,5 @@ CLAIM 02 Jan 2027, 02:02:27 AEDT · Victoria Sydney/Brisbane 02475D · English v
 HANDED-ON 02 Jan 2027, 02:03:54 AEDT · Victoria Sydney/Brisbane · English v27 · claim 48 released · 23/23 exact cohort, fresh qualification held, 4 reasons preserved, 0 gain.
 
 02 Jan 2027, 02:04:10 AEDT · VU Sydney/Brisbane English sheet fallback resolved: L12 and AU53 H46 notes verified, existing values, formats, neighbors unchanged. Earlier 02:03 sheet pre-read failure superseded. Repo proof and claim released unchanged.
+
+CLAIM 02 Jan 2027, 02:07:09 AEDT · UNSW · English · current-build v38 exact stored cohort and EN2 named policy scope, no writer/capture · [{"university_claim_open_v1":{"opened":true,"claim_id":49,"claimed_at":"2027-01-01T15:07:09.388404+00:00"}}]
