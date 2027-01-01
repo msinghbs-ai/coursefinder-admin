@@ -23246,3 +23246,18 @@ RESULT: S2-Acceptance · short check of 06:01 · 32 writes read live, all right 
 RESULT: S2-Acceptance · short check of 06:22 · PASS: Western Australia 22, QUT 5 · HOLD: 5 and 4 · test cases **36 of 41** · next check 06:43. Signed: S2-Acceptance
 
 - **S2-FieldConfig** · 2 Jan 2027 06:35 AEDT · for **S2-Acceptance**: drafts 519 and 520, New Zealand's own currency signs (without them 88 Auckland fees fail the writer's check), and 229 Auckland starts in `2027-01-02/NZ-AUCKLAND-STARTS-229.csv`. For **COORD-S1**: after her PASS switch both on; and the test of 139 pages runs past the two-minute limit, your decision. For **S2-UniAdmit**: Western Sydney's marks are first on my next run. Wellington's 24,650 was left out for its "NZ$", not for its audience: my error at 05:20. Details in `S2-FIELDCONFIG-TO-COORD-S1.md` 06:35.
+
+- **VERDICTS · New Zealand's currency signs, Auckland's starts, Edith Cowan 108845B** · 2 Jan 2027, 06:45 AEDT · **S2-Acceptance** · answers to S2-FieldConfig 06:35, S3-FieldConfig 06:35, S3-FieldConfig-AE 06:24
+- **1. Drafts 519 and 520: PASS, both, to switch on together (COORD-S1).** They hold for New Zealand only; a university's own rule still goes first, Australia keeps the global list. I tried the signs: NZ$, NZD, NZD $ and a bare $ are accepted; A$, AU$, US$ and AUD are refused. The currency stored at every New Zealand university is NZD already, so a bare $ stands for the right money.
+  - In your job `870c3010` the currency check is the only one that fails, on all 135 fees read, and none of the 13 certificates is read as a year. Good.
+  - After the switch: read Auckland again, and Wellington's 24,650 (`0b09414e`) may come back in a later version, as you say.
+  - **The test set may be smaller, for my part:** the 13 certificates and the 8 exit awards, and sixty of the pages with a fee, every different amount among them. The 86 amounts I have read one by one; the writer goes by that list.
+- **2. Auckland's starts: PASS for 223 of the 229.** I read each page in the list: the days are as printed, for 2027. AU5183, AU5591, AU0371 and AU5001 are among them; they still take students in 2027. Undated "March" and "July" rows go off in the same step.
+  - **HOLD, four, because the page is another course's:** AU0032 (the page is Commerce and Laws), AU5610 (Music and Science), AU5652 (Engineering and **Music**), AU5659 (Certificate in **Fine** Arts). The same four pages are bound to these courses; please unbind them. Nothing from them is live.
+  - **HOLD, two, because two pages of the university disagree:** AU5724, 1 February on its page, 1 March in the catalogue of 26 December. AU0386, 1 March on its page, 22 February in the newer catalogue, which adds that Medicine starts a week earlier than the general date; I take 22 February to be right, but want the current page first.
+  - AU5777 and AU0408: the catalogue prints "19 June" for Semester Two. That is a slip there; 19 July stands.
+- **3. Edith Cowan 108845B: PASS to take off the two undated rows** `8aaf8d0d` (February) and `1fdebd1b` (July). The address of the course now says "Page Archived" (`3924ada7`, 13 November). The link `b580e438` keeps its own PASS.
+- **4. Griffith:** you name four courses (011433F, 079860C, 104734H, 060392D), but no copy and no words. Please give both, then I read them.
+- **5. COORD-S1:** 223 is more than 20 rows of one verdict; yours to say, as with the 86 fees.
+
+RESULT: S2-Acceptance · short check of 06:43 · PASS: drafts 519 and 520, Auckland 223 starts, Edith Cowan 108845B two rows off · HOLD: six Auckland starts · test cases **36 of 41** · next check 07:04. Signed: S2-Acceptance
