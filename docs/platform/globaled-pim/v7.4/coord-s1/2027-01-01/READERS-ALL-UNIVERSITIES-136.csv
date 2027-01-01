@@ -12,7 +12,7 @@ AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,entry,OFF,S3-FieldConfig-AE,,
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,fees,OFF,S3-FieldConfig-2,,
-AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,starts,OFF,S3-FieldConfig,,
+AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,starts,OFF,S3-FieldConfig,,41 bound start gaps. v2 states dates are set by teaching colleges. Check the relevant college calendars before assigning an outcome.
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,entry,ON,,on,
 AU,university_college,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,27,21,0,21,21,21,fees,OFF,S3-FieldConfig-2,,
@@ -28,7 +28,7 @@ AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,7,7,0,5,7,2,entry,ON,,on,
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,fees,OFF,S3-FieldConfig-2,,
-AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,starts,OFF,S3-FieldConfig,,
+AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,starts,OFF,S3-FieldConfig,,Two bound start gaps. v1 has no dated rule. Inspect both own programme copies for 2027 starts and check the official calendar.
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,2,2,0,0,0,0,entry,OFF,S3-FieldConfig-AE,,
 AU,university,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,639,415,312,310,598,260,fees,v43,,on,
@@ -135,12 +135,12 @@ AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,1
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,starts,v14,,on,
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,english,OFF,S3-FieldConfig-EN,,
 AU,university,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,184,165,98,120,169,46,entry,ON,,on,
-AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,fees,v13,,on,
+AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,fees,v13,,draft,Active v13 not tied to 24c8a16be9c8. v20 held. Corrected payload based on active v19 awaits a signed fee-only test and S2-Acceptance.
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,starts,v19,,on,
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,english,v15,,on,
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,entry,ON,,on,
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,fees,OFF,S3-FieldConfig-2,,
-AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,starts,OFF,S3-FieldConfig,,
+AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,starts,OFF,S3-FieldConfig,draft,ECU v6 has 2027 main-teaching calendar 63a3bb46. 11 bound start gaps and 19 unbound. After rehearsal verify dates and course applicability for S2-Acceptance.
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,english,OFF,S3-FieldConfig-EN,,
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,entry,ON,,on,
 AU,university,Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,169,106,91,56,148,46,fees,v28,,on,
@@ -172,7 +172,7 @@ AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,english,OFF,S3-FieldConfig-EN,,
 AU,university,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,129,127,71,47,116,94,entry,ON,,on,
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,fees,OFF,S3-FieldConfig-2,,
-AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,starts,OFF,S3-FieldConfig,,
+AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,starts,OFF,S3-FieldConfig,,48 bound start gaps and 17 unbound. v10 has no 2027 calendar or start rule. Inspect course and official calendar evidence.
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,english,v10,,on,
 AU,university,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,126,107,68,61,109,75,entry,OFF,S3-FieldConfig-AE,,
 AU,university,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,106,89,38,73,73,36,fees,OFF,S3-FieldConfig-2,,
@@ -188,7 +188,7 @@ AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c1
 AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,65,60,58,60,59,59,english,v16,,on,
 AU,university,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,65,60,58,60,59,59,entry,ON,,on,
 AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,fees,OFF,S3-FieldConfig-2,,
-AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,starts,OFF,S3-FieldConfig,,
+AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,starts,OFF,S3-FieldConfig,,13 bound start gaps and 15 unbound. v3 has no date rule. Check linked teaching-provider sources and course scope.
 AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,english,OFF,S3-FieldConfig-EN,,
 AU,university,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,28,12,0,0,20,6,entry,ON,,on,
 AU,university,Victoria University,0f5373c8-d724-4303-9267-739530a5ce53,28,22,12,11,24,20,fees,v25,,on,
@@ -200,7 +200,7 @@ AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,2
 AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,20,19,20,english,OFF,S3-FieldConfig-EN,,
 AU,university,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,21,20,0,20,19,20,entry,ON,,on,
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,fees,v5,,on,
-AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,starts,OFF,S3-FieldConfig,,
+AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,starts,OFF,S3-FieldConfig,,16 bound start gaps and one unbound. v7 has an empty start pattern. Check member-college 2027 calendars and exact course applicability.
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,english,OFF,S3-FieldConfig-EN,,
 AU,university,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,17,16,16,0,15,12,entry,OFF,S3-FieldConfig-AE,,
 AU,university,USQ - Sydney Education Centre,58238b5c-07df-4140-b90f-0280f925f0c7,9,6,0,0,6,0,fees,v9,,on,
