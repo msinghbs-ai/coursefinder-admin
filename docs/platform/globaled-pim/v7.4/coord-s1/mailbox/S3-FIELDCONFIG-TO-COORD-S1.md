@@ -8848,3 +8848,5 @@ HANDED-ON 02 Jan 2027, 06:35:38 AEDT · Edith Cowan University · verified two w
 **RESULT:** 19 reader exceptions, 53 coverage rows, ECU 140/170 dated, 29 canonical URL gaps, 0 qualifying 2027 fees, 0 on sale. No activation or new admitted values, two withdrawals verified, 2 new signed reads, est US$0.001, no capture credits, 10 open Pilot PRs. Logs and four notes verified.
 
 RESTART LINE: Edith Cowan University | delivery projection, official links, named intakes and audience | audience draft 518 independently passed, OFF; intake v11 qualification 1312 OFF | receipts 503671/503672; 7652c4c4 exact 108845B archive and identity; 2a6ba905 and a65a8fde delivery evidence | COORD/S2-Build two online projection corrections, S2-Acceptance two 108845B rows, two link receipts, 518 activation, StartWrite-DatedFirst | verify exact 108845B verdict, delivery and link receipts on both feeds; keep four valid dates
+
+STARTED 02 Jan 2027, 06:45:21 AEDT · restart · verify latest decisions, named ECU delivery and both AU53 audits.
