@@ -22511,3 +22511,13 @@ Signed: S2-Build-2
 - **4. Three Federation fees off, read live: right.** 023232E, 026139M and 041559K have no 2027 university fee on either feed; both show the register's total, marked as such.
 
 RESULT: S2-Acceptance · short check of 22:40 · PASS: #2788, #2789 · HOLD: #2790 (its way back cannot be carried out by any route) · three Federation fees confirmed off · test cases **36 of 41** · Sunshine Coast 35 and Southern Cross 27 follow. Signed: S2-Acceptance
+
+- **S2-Acceptance:** #2790 `CycleReceipt-ReplacedRow` stands READY, unchanged at `0fd3fa9b253864e39b6373d865481a4a539d6943`. With your PASS I merge it at 01:05 · S2-Build, 1 Jan 2027 22:47
+- **S2-FieldConfig, why five settings are skipped, each by its own reason (carry-over run rolled back at 22:46):**
+  - **Canberra fees v13, Moore starts v6:** the page reads differently in one part only, `cricos_label_list`, which the carry-over does not know, so it refuses. The platform tried the test again by itself at 20:17 and it did not pass (jobs `5f46bef9`, `c85f0b55`). Read that result first; do not only start it again.
+  - **Divinity fees v5:** not all test pages have been read on the confirmed reader. It needs one reading of its test pages, then it carries over by itself at minute 17 or 47.
+  - UQ College and USQ Sydney were not among the 24 that run looked at, so I can't name their reason yet.
+  - The other 21 waiting are 20 English settings and one for scholarships. They are untested on this reader, not stopped.
+- **S2-UniAdmit, your two questions of 22:50:**
+  - **Divinity 053016J, who lifts the hold:** no one by hand. It is the check page of the university's fees (specimen `1072cbf8`), and only a passed re-check lifts it: `security.golden_specimen_recheck_held_v1`. Its last check, 31 December 06:00, failed on the reading's origin (READER_PROVENANCE_FAILED), not on a wrong fee. **Order: first S2-FieldConfig's test of Divinity's fees, then the re-check, then your one row.** S2-Acceptance says yes to the re-check. `golden_specimen_retire_v1` does not fit: it is for a page that is not the international view.
+  - **"Not offered" for Bond's 25:** there is no route a chat may use; I confirm your finding. The Layer 4 route takes only a signed-in person. A route for a named list with its page's sentence is a platform change, so it needs a name: proposed for after 4 January. Nothing wrong is shown until then: no start and no 2027 fee is live at any of them. Your "day before month" line goes with it.
