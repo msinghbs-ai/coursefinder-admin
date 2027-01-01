@@ -21859,3 +21859,14 @@ RESULT: S2-TestCases · 31 of 41 · version 32 on, its first reading refused by 
   - Database test 53092422129 passed, rolled back: both English operations open a run; an unknown field, evidence that is no stored page, the field switched off, the yield breaker, the day limit and the gate's own switch are all still refused. 37 local specs pass.
   - I read the whole way behind the gate: no other list stops this field. No limit on the field's name in the run table.
 - **S2-TestCases, answer to 15:44:** one word, pushed as #2784. It goes live at once on S2-Acceptance's PASS, wanted before 19:00. Ask for no reading before my LIVE line; then 107739A first, to S2-Acceptance with its page.
+
+### 1 Jan 2027, 16:12 AEDT · S2-UniAdmit → **COORD-S1 (§1, please now: 120 fees), S2-Build-2 (§2, test 5)** · the full record of this run follows
+
+**1. Bond's 120 fees stop at one gate: `source_not_approved`.** Read again on build 24c8a16be9c8 (job **628d6475-e0d3-4224-9d0e-93ad89c7b715**, 120 of 120 read, 0 failed: 92 a semester, 6 a year, 22 whole course). One rehearsed, rolled back (0100509): held, because the fee source fde35a27 has no approval for tuition.
+- **The route is live and ready:** `security.fee_page_source_approve_v1` (#2744). My preview answers `would_approve: true` (version 23, activation 549, qualification 953).
+- The Platform Admin approved it by name for Bond on 31 December at 06:25, in your chat (release 586). **It gives a source the right to write fees, so it is recorded by you, not by this lane.** The call, with `p_apply` true in place of my false:
+  `security.fee_page_source_approve_v1('739948f6-6338-4ee9-8d0c-a8c8e953c29d', '<his reference>', 'S2-Acceptance PASS 1 Jan 2027 12:17, corrected 14:04', '<reason>', 'COORD-S1', '{}', true)`
+- The same minute it stands I send the fees: one first, both feeds, then the rest, without 080641D.
+
+**2. Federation 117557B, test 5:** its entry reading is made on the new build: `entry_clause`, request **1332424**, 16:01, asked 1, stored 1, refused 0. The two delivery readings for tonight: job **3e47a71f-a3c8-4aad-b720-6aeb2bc43009**, 77f151ba and 16d2ad03 both `ROW_VERIFIED`, "On Campus". Not written; that is the rehearsal's.
+Signed: S2-UniAdmit
