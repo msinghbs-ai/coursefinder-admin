@@ -5294,3 +5294,6 @@ Newly live existing key `english.score_around_name_patterns` can express “Over
 
 
 - 01 Jan 2027, 23:06 AEDT · Sydney AE C0-AE — An ON setting and signed page_text are not field proof. Current signed entry_clause operation 1333061 returned 18 exact answers (4 public-evidence refusals); 12/12 whole stored descriptions and quotes on 6 primary/secondary courses match current signed spans, not simply extracted text. A native ROW_VERIFIED can still include trailing numbered stop or historic-only conditions; preserve 039859E and 075522J holds. Never reinterpret country-null entry wording as India/Nepal scores. Independent acceptance remains required. Evidence 3369ccca.
+
+
+- 01 Jan 2027 23:06 AEDT · RMIT English: job 0c917602 279/279 exact current-build results, 0 failures; raw/typed IELTS identical, new typed English tests 549 candidates cause module carry HOLD even with all quote_len true. Do not conflate output-level extraction checks with exact source scope or independent qualification; new test rows require fresh module qualification, not automatic carry. Proof 0538ad51; sheet notes verified; no admission.
