@@ -5455,3 +5455,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027 · AUCD: zero overall-score holes is not proof of complete English coverage; retain conditional language, distinguish 'overall' from conflicting all-band phrasing and teach-out eligibility.
 
 - 02 Jan 2027, 04:26:46 AEDT · Edith Cowan University, international links and intakes · 118968H: its active exact-title link served online T84, while the existing February and July entries came from stored on-campus O17 with the exact CRICOS. The old O17 URL now gives an unavailable-course notice. Stored-page job 9d1bc408-e5da-40b2-803f-8daf6787f5e2 (O17 31fa8bd0; T84 ea4da3e3). Compare CRICOS, course code, mode and duration before accepting same-title links, and check each intake's own source before changing it.
+
+02 Jan 2027 · Moore: all categories minimum is not an independently stated overall; exit awards on a shared BTh page do not inherit a new-entry requirement.
