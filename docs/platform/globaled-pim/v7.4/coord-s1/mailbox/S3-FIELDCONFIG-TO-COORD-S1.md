@@ -8754,3 +8754,5 @@ Final consumer check: 108845B's incorrect link is still on both feeds, v11 remai
 HANDED-ON 02 Jan 2027, 02:51:14 AEDT · Edith Cowan University · next: verify the named link withdrawal and v11 switch, with deadline audience and scope retained.
 
 RESTART LINE: Edith Cowan University | official link, five named starts and international deadlines | v11 qualified 1312, not yet active; no deadline draft saved | a8f9d998, e3c05771 and 571fbf12 | COORD-S1 link receipt and scoped intake switch, StartWrite-DatedFirst, deadline cohort and duplicate-layout disposition | verify link and two July rows in both feeds, then use only an applicable deadline route with scope and past-date checks
+
+STARTED 02 Jan 2027, 03:24:55 AEDT · restart · checking latest claim, reader audits and governed receipts
