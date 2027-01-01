@@ -8742,3 +8742,15 @@ RESTART LINE: Edith Cowan University | five named starts, two July rows and 1088
 STARTED 02 Jan 2027, 02:44:57 AEDT · restart · read current directions and verify named ECU link and intake delivery.
 
 CLAIM 02 Jan 2027, 02:46:27 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · application deadline source and course exceptions while named intake and link writes are with COORD-S1 · S3-FieldConfig
+
+### 02 Jan 2027, 02:51:14 AEDT · S3-FieldConfig → COORD-S1 · ECU international deadline proof and route limit
+
+ECU Semester 1 2027 has four printed completed-application deadline rows by location, country and visa. Signed provider job a8f9d998 and eight own-course reads e3c05771 verified 9/9 exact hashes, zero capture, est US$0.0045. Eight named exceptions mapped to exact 22 February intake IDs: three past, five subject to earlier audience deadlines. No blanket date and no absence assertion.
+
+**Configuration limit:** ECU's two concurrent overseas closes return zero in the single-deadline central selector; exact course pages return repeated_row, or ambiguous_scope with the printed duplicated heading. Country and visa are absent from the target row. Exact readings and dates are in university record 27c6c811. Preserve holds until an applicable governed route is available. Lesson 21cd5d8b; ten workbook notes verified.
+
+Final consumer check: 108845B's incorrect link is still on both feeds, v11 remains off, and July remains undated for 120756B and 120842D. AU53 19 reader exceptions / 53 coverage rows; 140/170 dated at ECU, zero deadline admissions.
+
+HANDED-ON 02 Jan 2027, 02:51:14 AEDT · Edith Cowan University · next: verify the named link withdrawal and v11 switch, with deadline audience and scope retained.
+
+RESTART LINE: Edith Cowan University | official link, five named starts and international deadlines | v11 qualified 1312, not yet active; no deadline draft saved | a8f9d998, e3c05771 and 571fbf12 | COORD-S1 link receipt and scoped intake switch, StartWrite-DatedFirst, deadline cohort and duplicate-layout disposition | verify link and two July rows in both feeds, then use only an applicable deadline route with scope and past-date checks
