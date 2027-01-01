@@ -1,5 +1,5 @@
 country,type,university,provider_id,courses,with_link,fee_2027,start_2027,english,entry,field,setting_now,owner,outcome,proof
-AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,fees,OFF,S3-FieldConfig-2,,
+AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,fees,OFF,S3-FieldConfig-2,blocked,87 gaps. Signed example 9c0dd9d9 gives an undated per-subject amount. The dated 2027 teaching page is domestic CSP. S1-UniFinder-Pages to obtain a dated international schedule.
 AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,starts,v6,,on,
 AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,87,77,0,70,70,56,entry,ON,,on,
@@ -11,7 +11,7 @@ AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,starts,v3,,on,
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,51,42,0,37,39,29,entry,OFF,S3-FieldConfig-AE,,42/51 stored courses; historical page_text only; current entry not proven; draft candidate after current source review; target 2 Jan 09:30 AEDT; independent answer by 3 Jan 18:00; coord-s1/2027-01-01/S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md
-AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,fees,OFF,S3-FieldConfig-2,,
+AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,fees,OFF,S3-FieldConfig-2,draft,S2-FieldConfig draft 514 adds two institution-printed annual phrases that match all 13 read fees. With S2-Acceptance before COORD-S1 and then version 5 retest.
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,starts,OFF,S3-FieldConfig,,41 bound start gaps. v2 states dates are set by teaching colleges. Check the relevant college calendars before assigning an outcome.
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,english,OFF,S3-FieldConfig-EN,,
 AU,university_college,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,41,41,0,0,41,0,entry,ON,,on,
@@ -123,7 +123,7 @@ AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,8
 AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,starts,v41,,on,
 AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,english,v42,,on,
 AU,university,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,208,124,84,98,172,112,entry,ON,,on,
-AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,fees,OFF,S3-FieldConfig-2,,
+AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,fees,OFF,S3-FieldConfig-2,blocked,191 gaps. Confirmed 2027 edition inside the PDF linked from the official tuition page. CDN robots disallows capture and live evidence has no retained copy. S1-UniFinder-Pages to obtain an authorised copy or official mirror.
 AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,starts,v12,,on,
 AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,english,v17,,on,
 AU,university,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,191,124,0,106,118,97,entry,ON,,on,
@@ -139,7 +139,7 @@ AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,14
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,starts,v19,,on,
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,english,v15,,on,
 AU,university,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,182,142,74,105,173,101,entry,ON,,on,
-AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,fees,OFF,S3-FieldConfig-2,,
+AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,fees,OFF,S3-FieldConfig-2,blocked,170 gaps. Calculator signed job 6449b93c returns a VPN requirement and linked public rates say 2026. S1-UniFinder-Pages to obtain dated international course amounts.
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,starts,OFF,S3-FieldConfig,draft,ECU v6 has 2027 main-teaching calendar 63a3bb46. 11 bound start gaps and 19 unbound. After rehearsal verify dates and course applicability for S2-Acceptance.
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,english,OFF,S3-FieldConfig-EN,,
 AU,university,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,170,153,0,140,162,116,entry,ON,,on,
