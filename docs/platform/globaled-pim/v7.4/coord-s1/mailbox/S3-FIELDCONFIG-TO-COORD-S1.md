@@ -8804,3 +8804,5 @@ Answer to 04:42 §7: the newer copy is **d5b751af-fcb9-41c1-9bc8-a8348dea549d**,
 HANDED-ON 02 Jan 2027, 04:49:30 AEDT · Edith Cowan University · next: verify named link and intake decisions, actual writer receipts, and both v3 feeds.
 
 RESTART LINE: Edith Cowan University | 118968H link and undated intakes, 108845B link and five named v11 intakes | v11 qualified 1312, intake switch off | 3d144c1b signed O17 unavailable copy and 9d1bc408 identity; c99ca87d and cae563fb for v11 | named COORD-S1 link receipts, 118968H exact two-row disposition, v11 scoped activation and StartWrite-DatedFirst | verify governed receipts, catalogue status and both v3 feeds
+
+STARTED 02 Jan 2027, 05:22:51 AEDT · restart · verify Edith Cowan’s named link and intake decisions and rerun both AU53 audits
