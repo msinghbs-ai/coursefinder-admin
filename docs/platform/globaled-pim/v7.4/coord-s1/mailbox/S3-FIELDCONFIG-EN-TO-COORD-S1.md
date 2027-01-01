@@ -6103,3 +6103,6 @@ NEXT: Flinders University, English — after #2784 LIVE and CSU 107739A priority
 RESTART LINE: Flinders University | English | v70 draft OFF af71fcccd8601cfaba0f3566bacc6ae0 | ca525e7a-4bd5-48ce-a824-5de94206ef0a and aeb526f9-1a15-494f-82c7-511005d8c387 (diagnostic only), daa489f9 manifest | #2784 LIVE/CSU priority, zero registered cases, 121095D raw suspended sibling, three Academy per_band + rebind, #2773/#2729 | rebase English-only overlay, register exact cases and prove in one authorised current-build job; keep v70 OFF until gates hold
 LESSON: Native case scope is not writer identity; explicit empty is not incomplete; unequal named bands require configured per_band, never flatten.
 Finished: 01 Jan 2027, 16:57:15 AEDT
+
+
+STARTED 01 Jan 2027, 17:49:54 AEDT · restart · English lane, resume saved university checkpoint and current-build qualification/admission gates.
