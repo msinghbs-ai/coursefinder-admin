@@ -6269,3 +6269,6 @@ CLAIM 35 · 02 Jan 2027 00:17:26 AEDT · University of Wollongong · English · 
 
 ### 02 Jan 2027 · S3-FieldConfig-EN · Wollongong v34 carry HOLD · claim 35
 coord-s1/2027-01-02/S3-EN-WOLLONGONG-V34-CARRY-HOLD.md (5b555c56). Job e9385132-8d0b-4303-903d-1d5d9b47614f DONE 165/165 current exact hashes, 0 failed; native English carry HOLD 164 changed IELTS proof quotes reader→block, all 164 overall/components/checks unchanged, one empty control stays empty, no new test rows. Independent fresh qualification S2-Acceptance then COORD save. 8/8 prior gap reasons re-matched, 241/249 numeric; 095777J only fee+dated-start gap, seven wrong/second registrations. Six prior first fills (receipts 496559–496564) canonical active exact named components; no consumer retest, no new admission. Zero capture/AI, estimated US$0.0825 stored reads. Lesson: cleaner table quotes can alter native output even while every numeric and check is unchanged; fresh independent qualification, not carry.
+
+
+CLAIM 36 · 02 Jan 2027 00:22:42 AEDT · La Trobe University · English · R696 active v38 qualified 947 exact 12 old pages.
