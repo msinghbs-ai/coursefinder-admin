@@ -5421,3 +5421,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 02 Jan 2027, 03:41:06 AEDT · JCU EN — policy band labels alone are not typed reader proof; v23 all raw/typed null, exact scope plus audience and code gate must pass. Disjunctive unnamed band 3b cannot populate named components; do not downgrade retained all7.
 
 02 Jan 2027, 03:44:12 AEDT · Excelsia EN · 121bf9b5 41/41: raw label-no-score persists even with downstream configuration; unequal named skills now empty rather than flatten conditional alternative. Domestic header still defeats generic positive flag; withdrawal 471586 remains.
+
+02 Jan 2027, 03:48:29 AEDT · Griffith EN · 222/222 signed, 19/19 saved but only 15/211 source positives; later TOEFL 1–6 sentence must not masquerade as IELTS skill band. 094400F current own proof separately requested, no downgrade or restoration of exit awards. 9734b238 full signed.
