@@ -8347,3 +8347,5 @@ HANDED-ON 01 Jan 2027, 11:27:01 AEDT · University of Canberra · next: independ
 RESTART LINE: University of Canberra | fee reader review and exact intake/link holds | intakes v19 current; fees v13 older build; English v15 | fee job 6ff5a539; fee-scope copy f7a0d351; intake job ed34d738 | independent fee requalification, campus-aware intake disposition and exact link decisions | check intended build, fee approval and approved source bindings; verify any exact link or intake receipt and both v3 feeds
 
 Signed: S3-FieldConfig
+
+STARTED 01 Jan 2027, 11:52:50 AEDT · restart · Verify Canberra exact decisions and refresh field coverage.
