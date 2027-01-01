@@ -5019,3 +5019,5 @@ LESSON: Correct withdrawal can lower coverage but improve validity; equal extrac
 Finished: 01 Jan 2027, 16:54:47 AEDT
 
 STARTED 01 Jan 2027, 17:48:55 AEDT · restart · Federation academic entry R687 follow-through: check independent alternate copy decision, current owner receipt and three-scope evidence; reconcile live gaps and rehearsal readiness.
+
+CLAIM [object Promise] · Federation University Australia (9cc8ef21-52ec-4c18-849a-598ba1072459) · academic_entry · claim 14 · R688 rehearsal 2 country guide preservation/read-only preflight; no parallel owner writes.
