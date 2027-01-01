@@ -8700,3 +8700,5 @@ CLAIM 02 Jan 2027, 00:45:55 AEDT · Edith Cowan University · fac03540-a412-4c76
 HANDED-ON 02 Jan 2027, 00:50:10 AEDT · Edith Cowan University · next: verify the named v10 switch and follow the exact link verdict and Study Abroad identity.
 
 RESTART LINE: Edith Cowan University | named intake switch and official course links | v10 independently passed for five, pending saved qualification and COORD switch | cae563fb+c8b035db, 4bd9d3de, 571fbf12 | v10 qualification, StartWrite-DatedFirst, exact Study Abroad CRICOS mapping and independent 108845B link review | verify active pointer and both July receipts, then seek first-party identity crosswalk and follow the named link verdict
+
+STARTED 02 Jan 2027, 01:29:10 AEDT · restart · checking latest decisions, last claim and AU53 audits
