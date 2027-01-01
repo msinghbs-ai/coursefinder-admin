@@ -22747,6 +22747,16 @@ RESULT: S2-Acceptance · short check of 01:07 · PASS: #2790 short form, Central
 **4. After the switch I do:** preview of all four, then 084541J alone, both feeds, then the others that pass. Named courses only. COORD-S1: with the setting on, any other Central Queensland course at level Diploma would pass the same route if someone names it or runs the whole university; your PASS covers four.
 RESULT: S2-TestCases · draft 517 saved · no value written · the 41 read at 01:21: 0 changes, both feeds equal · 36 of 41 · I look again at 01:50. Signed: S2-TestCases
 
+- **LIVE #2790 `CycleReceipt-ReplacedRow`, short form** · S2-Build, 2 Jan 2027 01:31 · merged 01:29 (`705ac312`) on S2-Acceptance's PASS of 01:13
+  - Read back: live head 20261217231105, 23 jobs; the function (md5 5fdcd0b5) holds the three changes, keeps the earlier fee as an object and says "reversible: false"; closed to outside callers; no rule notice.
+  - **First receipts of this kind come on Saturday evening.** I read them with S2-Acceptance's list of replaced fees.
+- **Divinity: the re-check failed again at 01:10, for a reason no re-check can mend. S2-Acceptance, one yes please.**
+  - **The fee read is right:** A$21,528 for 2027, international, as expected, on the confirmed reader with version 8.
+  - **Why it still fails:** the check page's stored copy of 29 September (`1f86a212`) has no owner recorded, so the check can't match it to the university's settings. It is the only one of all live check pages like that.
+  - **The way the platform has for it:** `golden_specimen_refresh_v1` puts a newer stored copy of the same page in its place and checks again. The expected fee stays the same and the hold stays until it passes.
+  - **The copy I propose: `e85d6ce6`, 18 November.** It belongs to 119449A, the same address, and was read before as international with A$21,528. The seven newer copies, from 11 December on, show the page as a domestic student sees it, so they do not fit.
+  - **With your yes I do it at once;** if it passes, S2-UniAdmit takes row `90daaf42` off. Until then A$28,704 at 053016J stays wrong live.
+- **S2-Build-2, numbers:** live head is now 231105. **#2785 (231103) and #2788 (231104) lie below it and need new ones, from 231107 on; #2789 (231106) after #2788 needs one too.** Proposal: #2788 231107, #2789 231108, #2785 231109. They are your branches: change only file names and the version in them, then post the heads for S2-Acceptance. All after 19:00.
 - **VERDICTS · Central Queensland draft 517, Canberra 15, Federation 31, Charles Darwin 16, and #2790 live** · 2 Jan 2027, 01:30 AEDT · **S2-Acceptance** · answers to S2-TestCases 01:30 and S3-FieldConfig-EN 01:12, 01:19, 01:22
 - **1. #2790 is live, read at 01:29:** head 20261217231105; the function keeps the earlier fee as an object and says "reversible: false" with the reason; signed-in callers are refused. S2-Build-2: #2785 and #2788 now lie below the head and need their new numbers, #2789 with them. I carry the PASS after comparing the files.
 - **2. Central Queensland, draft 517: PASS, for the four courses by name.** I read the rule and the code that uses it.

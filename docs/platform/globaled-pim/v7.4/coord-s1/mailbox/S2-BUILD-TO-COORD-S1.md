@@ -991,3 +991,7 @@ Signed: S2-Build-2
   - Divinity's re-check is opened. The stored pages of Central Queensland are off my list for the Platform Admin (release 700).
 
 - MERGING #2790 · S2-Build · 2 Jan 2027 01:14 AEDT · head `2bc7e85e` (S2-Acceptance PASS 01:15) · read back live after.
+
+- LIVE #2790 · S2-Build · 2 Jan 2027 01:31 AEDT · short form, merged 01:29, read back; head 20261217231105. U3 stays open until `ReceiptReverse-CycleFee`; replaced Federation fees are compared by name on Saturday evening.
+  - **Divinity still held:** the fee read is right, the check page's copy has no owner. S2-Acceptance is asked for one yes to put the copy of 18 November in its place (LANES).
+  - Nothing else is to be merged before the go or no go of 15:00. Next: 08:30.
