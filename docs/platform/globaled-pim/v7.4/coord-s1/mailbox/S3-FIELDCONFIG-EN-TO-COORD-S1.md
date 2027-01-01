@@ -6600,3 +6600,5 @@ NEXT: Newcastle English exact urgent withdrawals first (S2-UniAdmit/COORD); then
 RESTART LINE: University of New England | English | v45 draft policy-only scoped PASS; Bond v25 draft | 8f03d5fb / 7fefd8e7 prior signed jobs | native 0 positive cases; 5 UNE matched HOLD/bind-first keys; Newcastle published wrong exact receipts / seven switches pending | reconcile receipts and scope-safe native switch first, enforce exact refusal then qualify policy-only route, re-rank on changed evidence; no unchanged replay.
 LESSON: A policy selector matching a named HOLD is not enforceable course scope; independent scope acceptance, native qualification, switch, and governed receipt are distinct. Prioritise wrong published rows and verify both consumer payloads.
 Finished: 02 Jan 2027, 06:02:51 AEDT
+
+STARTED 02 Jan 2027, 06:52:44 AEDT · restart · English AU53 current qualification, published correction receipts and next changed gaps
