@@ -5047,3 +5047,6 @@ NEXT: Federation academic entry after rehearsal owner result; no parallel DB tes
 RESTART LINE: Federation | academic entry IN/NP/Global | C6 128/153/154 active, 471 DRAFT HOLD | 117557B d86a140f retained, 085213F 31037862 648 chars incomplete, no AE job | waiting on S2-Build/S2-UniAdmit rehearsal 19:45/20:00, COORD entry_wording omission/471, PA daily 365 + actual aer due/queued zero | after owner rehearsal result compare 116 guide exact digest R688, R689 169 canonical and 147 feed pairs plus written keys; no duplicate, preserve 369 reasons.
 LESSON: Provider guide and course entry are distinct dispatch fields; absence from configured lists is silent, not a passed or held per-course outcome. Whole course clause includes separate Extra requirements despite a ROW_VERIFIED first section.
 Finished: 01 Jan 2027, 18:59:27 AEDT
+
+
+STARTED 01 Jan 2027, 19:55:56 AEDT · restart · read R689+ owner rehearsal preview and current academic-entry instructions; protect Federation during rehearsal freeze; reconcile only permitted work and handoff.
