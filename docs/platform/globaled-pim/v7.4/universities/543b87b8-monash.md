@@ -1535,3 +1535,14 @@ Release 672 records the change at 10:15 AEDT. Live readback: offset **0**, `d74_
 | Southern Cross | 142 | 62 | 64 | 59 |
 
 The exact 2027 India readbacks in Website v3 and Zoho v3 agree. The five dates that had `year_status=previous_year` now have `year_status=current` and `start_date_status=known`: 115389G and 121127A on 1 March, 096507A on 8 March, and 102591A on 8 March and 5 July. Monash 0101541, the domestic-only refusal control, still has zero starts on both. These are retained values and a year-classification change. This run submitted no reader request and wrote no course values. §4 held 0 → 0, §4b 0, gain 0, new pages 0, credits 0. Signed S3-FIELDCONFIG-2.
+
+## 1 Jan 2027, 15:37 AEDT cycle · S3-FIELDCONFIG-2 · domestic-only wording on confirmed reader
+
+After S2-Build posted CONFIRMED, submitted `page_text_v1` on two existing bound copies with explicit 2027, job `5582ee6a-a85d-4186-994b-385a2c40cee4`. Both returned a complete read, correct exact CRICOS and the stored evidence hash on confirmed build `24c8a16be9c8`.
+
+| CRICOS | Evidence | Verified wording |
+|---|---|---|
+| 0101541 | `c315ca56-4acc-4cca-bea1-6854ad682ffe` | This course is available to domestic students only |
+| 102716D | `36fba260-6e2c-4d34-ab37-6469a2509b34` | Course offered to domestic students only |
+
+The India readbacks of Website v3 and Zoho v3 still show zero starts for 0101541. Both show A$50,640 for 102716D from the active 2027 annual row `765f5b47-d6e8-4898-99c8-c809739f2278`. This is current-build evidence for the existing audience and exact-fee reviews. Draft 475 remains pending independent review and COORD activation. The fee row awaits its own named verdict. §4 held 0 → 0, §4b receipts 0, gain 0, two stored pages read, zero capture credits. Signed S3-FIELDCONFIG-2.
