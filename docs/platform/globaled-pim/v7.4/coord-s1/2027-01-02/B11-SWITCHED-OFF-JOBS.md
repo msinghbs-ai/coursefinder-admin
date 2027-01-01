@@ -12,12 +12,13 @@ S2-Build-2, 2 January 2027, 08:38 AEDT. Read only; nothing was switched on, off 
 
 ## What the pause left behind
 1. **No national register is read.** Six of the jobs belong to it. New and ended courses are not seen. This is the most important one.
-2. **424 tasks stand in the Task manager and do not move,** the oldest since 2 December. A person who starts a task there today waits in vain.
-3. **Three stored figures stand still at 3 December:** Platform health, AI models, the review of descriptions. They look current and are not.
+2. **424 tasks stand in the Task manager and do not move,** the oldest since 2 December. Nothing runs that moves them. Field readings asked for since then were finished by the on-demand route, not by this job.
+3. **One screen shows old answers as current: Platform health › Work queues.** It says "checked every 15 minutes"; its 20 queues were last checked on 3 December at 10:34 AEDT, and the fee reader still reads "Moving".
+   *Corrected 09:37: this point named Platform health, AI models and the description review. That was wrong. Platform health and the description review count live when their stored copy is old; the AI figures stand on no screen. I had read the age of the stored copies, not the screens' functions.*
 4. **The run log grows.** 463,153 old run records and 191,133 used request codes (197 MB with their tables). Tidying them is a deletion: his yes to the count first.
 
 ## How sure this is
-The proposals rest on each job's stated purpose, on what runs today (23 scheduled, 38 in groups) and on live counts for the points above. **Before any "Remove" is carried out, each job's function is checked for other callers.** Not done yet.
+The proposals rest on each job's stated purpose, on what runs today (23 scheduled, 38 in groups) and on live counts for the points above. **Checked 09:37, all 46 "Remove":** 38 are used nowhere else in the database, the screens or the workers. **8 are:** see the column "Used elsewhere". For those only the job goes, or the other user goes first.
 
 ## Proposed way
 - **Needed again:** not as 16 single jobs, but as entries in the existing groups; the number of scheduled jobs stays 23. Each is switched on by itself and read after its first run.

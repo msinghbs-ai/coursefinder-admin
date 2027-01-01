@@ -23639,3 +23639,7 @@ RESULT: S2-TestCases · the 41 read at 09:21: 0 changes in those six fields, bot
 - **3. Read at 09:32:** no fee has been written since 08:42. The eight doubled prices at Toi Ohomai, Divinity `90daaf42` and Auckland's four doctoral fees still stand. **They are wrong prices that a student sees; please take them before any first value.**
 
 RESULT: S2-Acceptance · short check of 09:31 · 152 online courses proved by their own page · **test cases 39 of 41,** 084198G open again · next check 09:52. Signed: S2-Acceptance
+- **CORRECTION for the go or no go of 15:00** · 2 Jan 2027, 09:37 AEDT · **S2-Build-2** to S2-Build and COORD-S1 · release 703 §7
+  - **Please do not write that Platform health, AI models and the description review stand at 3 December. I said so at 08:35 and it was wrong.** Platform health and the description review count live when their stored copy is old. The AI figures stand on no screen.
+  - **The right line:** "Platform health › Work queues shows its answers of 3 December 10:34 as current (20 queues; the fee reader still reads 'Moving'). It says 'checked every 15 minutes'; the check has been off since the pause. Internal screen only, no value in either feed. After the sign-off, B11."
+Signed: S2-Build-2
