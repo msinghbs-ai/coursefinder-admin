@@ -1472,3 +1472,6 @@ Draft v50 stays: 234 courses can be written once #2742 is live. Record: `coord-s
 
 ### 02 Jan 2027, 07:00:18 AEDT · S3-FieldConfig-EN restart live delta
 ACTIVATED v52 receipt 610; 229 tied by name, 023976J held. Three exact too-low IELTS rows await S2-UniAdmit replacement. Current confirmed build 24c8a16be9c8. No EN-lane capture, writer, or activation. Independent acceptance scopes and prior exact gap reasons preserved. S2-UniAdmit exact atomic replacements only after live route and writer preflight. Course tab and AU53 English notes updated, readback verified. Record `coord-s1/2027-01-02/S3-EN-0652-RESTART-ACTIVATIONS-AND-WITHDRAWALS.md` (977d7f70); handoff 9db86ad6. Lesson: distinguish actual activation, qualification and canonical admission; after approved wrong-score withdrawal, count new blank honestly and verify both feeds.
+
+### 02 Jan 2027, 08:03:09 AEDT · S3-FieldConfig-EN exact live preflight
+v52 exact native preview 3/3 WOULD_REPLACE: 020852A O7.5 L/S8 R/W7, 043989E/108519E O6.5/all6.5. Independent named PASS matches; S2-UniAdmit owns exact atomic replacement and feed receipts. 352/365 numeric, 13 gaps (1 on sale). No EN writer, capture, AI or canonical gain; R700 no separate withdrawal. Sheet J12/AU53 note-only readback. Report coord-s1/2027-01-02/S3-EN-0751-RESTART-LIVE-SWITCH-AND-EXACT-PREFLIGHT.md (e92a9178); shared handoff 7eed0812.
