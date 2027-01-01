@@ -9,8 +9,8 @@ The live project is the one the website, Zoho and the Portal already read. The r
 |---|---|---|---|---|
 | A1 | Federation's nine tests on reader 24c8a16be9c8 | **done, 16:20: nine of nine** on reader 24c8a16be9c8, with three limits by name (S2-Build-2, run 53093451431) | S2-UniAdmit, S2-Build-2 | Fri 19:30 |
 | A2 | Rehearsal 2, every field | run sheet written, 17:10: `2027-01-01/REHEARSAL-2-RUNSHEET.md` | S2-Build | Fri 20:00 |
-| A3 | `ReaderGate-EnglishField` | **READY,** #2784 at `a62671f6`, checks green, database test 53092422129 passed; waits for S2-Acceptance (16:10) | S2-Build | Fri 19:00, or after the rehearsal |
-| A4 | Test cases | 31 of 41 | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
+| A3 | `ReaderGate-EnglishField` | **done, 18:24:** live as 20261217231099; the four Charles Sturt cases closed with it at 18:42 | S2-Build | Fri 19:00, or after the rehearsal |
+| A4 | Test cases | **36 of 41** (S2-Acceptance, 18:42). Open: four Central Queensland marks (the stored page 92709850), Victoria 118572F (after 4 January) | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
 | A5 | Go or no go, every open fault by name | not started | S2-Build | Sat 15:00 |
 | A6 | Daily start on, Federation only | off | S2-Build | Sat 18:00 |
 | A7 | Second run without a hand | | S2-Build-2 | Sun 18:00 |
@@ -19,9 +19,9 @@ The live project is the one the website, Zoho and the Portal already read. The r
 ## B. Database
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
-| B1 | Every applied migration has its text in the repository | **done:** 3,273 of 3,273, head 20261217231098 | S2-Build again after the last merge | Sat 12:00 |
+| B1 | Every applied migration has its text in the repository | **done again after the last merge, 18:58:** 3,274 of 3,274, head 20261217231099. Checked once more on Saturday if anything is merged | S2-Build again after the last merge | Sat 12:00 |
 | B2 | Two files in `supabase/migrations/` are not in the live history: 20261212092000, 20261213106500 | **done, 16:10: both are history, neither is missing live.** 20261213106500 (s1673) was refused by its own check on 6 December; its parts went live as 20261213106700 (s1677), read live. 20261212092000 (s1556, calendar search) was stopped by a deploy fault on 3 December and then held; nothing of it is live, and the four calendar jobs it serves are switched off. A deploy applies only the files of its own merge, so neither can go live by itself. Both stay in the repository: three tests read them | S2-Build | Sat 12:00 |
-| B3 | Fresh copy of the live schema in git (workflow "Database schema dump", schema mode, read only) | last one 14 December | S2-Build | Sat 12:00, after the merge stop |
+| B3 | Fresh copy of the live schema in git (workflow "Database schema dump", schema mode, read only) | **done, 18:48:** run 53106785494, branch `db-schema-dump/53106785494`, `schema.sql` 19.1 MB, md5 ca89a28a. Counted against live: 4,703 functions and 1,076 tables in nine schemas, all equal; no row data | S2-Build | Sat 12:00, after the merge stop |
 | B4 | Backups: a daily backup of the last 24 hours is listed; point-in-time recovery on or off | **not known**, no session can see it | Platform Admin | Sat 12:00 |
 | B5 | One tested restore into a throwaway project | **no record of any.** `RECOVERY-RUNBOOK.md` is a draft of 2 November; the database was 4.3 GB, it is 22 GB now | S2-Build-2 brings the plan and its cost ceiling up to date; the Platform Admin says yes to the spend | plan Sat 12:00; restore before or after sign-off by his word |
 | B6 | Scheduled jobs | 23 on, 214 off. 13,033 runs in 24 hours, 1 failed. **Explained, 16:10:** `rollup-scheduler`, 31 December 16:32, stopped at its 2 minute limit while it counted one university's pages; the runs beside it took 78 to 106 seconds, so the database was busy. The next run passed, and so did all since: 1,439 passed, 1 failed. Nothing is lost, each run starts from the live rows. No change before the release | S2-Build, done | Sat 12:00 |
@@ -82,8 +82,8 @@ The nightly database backup holds the list of files, not the files (Supabase doc
 ## C. Repositories
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
-| C1 | Main green, no open pull request that is not held | **done:** 6 open (#2747, #2760, #2762, #2765 held; #2539, #2608 later) | S2-Build | hold to Sat 18:00 |
-| C2 | Edge functions live and in git | **done:** 78 of 78 by name; the drift check passed today, 12:24 | S2-Build again after the last deploy | Sat 12:00 |
+| C1 | Main green, no open pull request that is not held | **done:** the 7 open ones are held, for later, or (#2785) merged only with its own yes | S2-Build | hold to Sat 18:00 |
+| C2 | Edge functions live and in git | **done:** #2784 changed no edge function | S2-Build again after the last deploy | Sat 12:00 |
 | C3 | Merge stop | Fri 18:00, except a fault the rehearsal finds, and A3 | both build chats | Fri 18:00 |
 | C4 | Release mark: tag `v7.4.3` on the delivered commit in both repositories, with the migration head, the reader build and the rollback build in its note | no tag exists | S2-Build | Sat 18:00, after the go |
 | C5 | Admin repository: 18 old records pull requests open (3822 to 8617) | open: is the text on main, then close; if not, join it | S2-Build-2 | Sat 12:00 |
