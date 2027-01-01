@@ -6522,3 +6522,5 @@ LESSON: Current saved-case PASS alone is insufficient; Griffith 19/19 but only 1
 Finished: 02 Jan 2027, 03:49:23 AEDT
 
 STARTED 02 Jan 2027, 03:54:30 AEDT · restart · English current checkpoint, outstanding independent PASS and next provider evidence/reconciliation
+
+CLAIM 02 Jan 2027, 03:56:15 AEDT · Edith Cowan University · english · [{"university_claim_open_v1":{"opened":true,"claim_id":67,"claimed_at":"2027-01-01T16:56:14.970971+00:00"}}] · current exact gaps and proof
