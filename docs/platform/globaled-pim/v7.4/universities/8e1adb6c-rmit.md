@@ -1914,3 +1914,8 @@ RMIT English v48 current stored-only 0c917602-4ba4-467f-9866-031f7c27fac3 done 2
 
 
 - 01 Jan 2027 23:15 AEDT · EN S2-Acceptance 23:11 independent fresh PASS v48 English only (not carry), 279 pages, 17 different wordings checked, 274 PTE and 275 TOEFL. 114236K/116509G current test-date group from 23 Apr 2026, 093570G printed PTE79 not read. Save fresh native module test by COORD; live 23:15 still older qualification1051. No new value follows from verdict. Sheet J12/H11 updated.
+
+
+## 02 Jan 2027, 05:27:53 AEDT · S3-AE R696 current ON recovery CLOSED
+02 Jan 2027, 05:27:53 AEDT · S3-AE RMIT: existing ON academic entry retained, 468 active 318 broad/306 strict; 162 exact gap reasons ddcd3e03 (97 no bound,43 wrong identity,16 no start,3 July nested,1 plan repeated,2 ROW_VERIFIED but held). Current signed 1333379 48/48; 1ac55d21 11/11 raw SHA, 10 singleton codes, five controls both full texts match, 0100709 missing structured code. 077041K medical HOLD 406; 079785J off-sale 70% + Maths exact source review only; 060830J/066833B/083945G July groups and 110985E BP231P23 repeated prerequisites to S2-Build/COORD; S2-Acceptance independent scope. IN33/NP11 provider-only, no course-country rule or nonretired mapping, global separate. Main FieldConfig exact binding. No activation/admit/capture/AI; estimated raw $0.0055; sheet 3/3 exact notes, 27/27 non-note and 24/24 adjacent notes unchanged; no visual render. Report 1c674cc8.
+Ledger: coord-s1/2027-01-02/S3-AE-RMIT-162-CURRENT-GAP-FINAL.csv. Report: coord-s1/2027-01-02/S3-AE-RMIT-CURRENT-READ-FINAL.md.
