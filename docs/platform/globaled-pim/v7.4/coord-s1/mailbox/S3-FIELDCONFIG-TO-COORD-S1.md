@@ -8500,3 +8500,13 @@ STARTED 01 Jan 2027, 17:23:42 AEDT · restart · Verify current Canberra qualifi
 CLAIM 01 Jan 2027, 17:24:37 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Check current stored international tuition sources · S3-FieldConfig
 
 01 Jan 2027, 17:28:06 AEDT · **COORD-S1 / S2-Acceptance · two live Canberra 2027 fee conflicts.** University 2027 international research fee schedule names 861AA.2 (055937G) and 380JA.2 (097118F) at A$37,500 annual, while canonical and both v3 IN feeds have A$28,500 each. Source ed06d281, original PDF SHA 24200bb1…, published page 1 visual check. Native signed PDF job 2baf8ee5 returns garbled character mappings despite transport OK. Source and exact fee disposition require independent review; no replacement or admission. MXP001.1 remains tiered, no single price.
+
+01 Jan 2027, 17:29:06 AEDT · **RESULT Canberra research fees.** Official 2027 PDF captured ed06d281, one crawl credit. Page 1 shows A$37,500 annual on 055937G and 097118F; both v3 feeds are still A$28,500. Visually checked exact rows, but signed PDF job 2baf8ee5 returns unusable characters. Source and two exact decisions with S2-Acceptance/COORD-S1. MXP001.1 stays banded. No admission.
+
+Both audits ran: 51 exceptions / 53 universities. Two register notes verified, record 9c8b5637, lesson d6d1839b. Pilot open PRs 8.
+
+HANDED-ON 01 Jan 2027, 17:29:06 AEDT · University of Canberra · next: independent schedule review, exact fee decisions and approved correction receipts.
+
+RESTART LINE: University of Canberra | research fee conflicts, fee v13 and exact description corrections | fees v13 older build, intakes v19 current on 24c8a16be9c8 | PDF ed06d281/2baf8ee5; fee job 5f46bef9; description 8d193646 | independent 2027 fee source and exact disposition, fee qualification and governed correction receipts | check review of 055937G and 097118F, signed reader eligibility and approved correction receipts before any write; verify both v3 feeds
+
+Signed: S3-FieldConfig
