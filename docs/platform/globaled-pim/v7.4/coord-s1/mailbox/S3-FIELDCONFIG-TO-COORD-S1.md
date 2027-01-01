@@ -8488,3 +8488,9 @@ Signed: S3-FieldConfig
 STARTED 01 Jan 2027, 16:52:50 AEDT · restart · Check current module and correction receipts for the last claimed university.
 
 CLAIM 01 Jan 2027, 16:53:42 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · S3-FieldConfig · Check why 071684A differs between consumer URLs and audit the active calendar scope.
+
+01 Jan 2027, 16:57:25 AEDT · **Canberra · binding check.** 071684A and 081005B already serve their approved /2027 URLs in both v3 feeds. Reader pins 25bb6a06 and 571053e1 use yearless addresses. Native 2027 identity proved exact copies e08e0e09 and 5134eef8, but the stored structured readings hold the international view, and the dates already exist. Keep both official links. R687 calendar-level filter is absent on active v19. 54 canonical link gaps: 14 unproved identity, 14 no proof row, 12 older edition, 10 Layer 4, 2 no link template, 2 non-course pages; 0 eligible. Fees v13 and the exact accepted 054178E description and two sibling binding corrections remain with COORD-S1. 51 reader exceptions / 53 coverage rows, zero admissions, 8 open Pilot PRs. Evidence docs/platform/globaled-pim/v7.4/universities/0e1532b8-canberra.md; Canberra 2027 A1 and Field Configuration AU53 I21 verified.
+
+HANDED-ON 01 Jan 2027, 16:57:25 AEDT · University of Canberra · verify fee and exact correction receipts and both feeds.
+
+RESTART LINE: University of Canberra | v13 fees, exact description and stored link bindings | fees v13 older build, starts v19 current on 24c8a16be9c8 | fee job 5f46bef9, correction 8d193646, dated source controls e08e0e09 and 5134eef8 | independent fee qualification and governed correction route from COORD-S1 | verify receipts and both consumers, then review a current international source for remaining course gaps
