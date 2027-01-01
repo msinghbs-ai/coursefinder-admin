@@ -5496,3 +5496,5 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 
 
 - 02 Jan 2027, 06:24:18 AEDT · Griffith academic entry · raw 29973fbf / 9734b238, 31/31 exact current hashes, 5/5 retained. 011433F ROW_VERIFIED mixes earlier and 2027 cohort while new MBA online-only; isolate edition and offer before proof. 104734H * / [*] link needs complete footnote; six blank academic headings flow into English, and prior unselected country menu does not establish qualification. 91 unsigned resolved to dispositions, not fills. IN/NP/global separate.
+
+- 02 Jan 2027, 06:35:09 AEDT · Edith Cowan intakes and delivery · Receipt 503671/503672 closed the two unsupported 118968H month rows. For 108845B, signed job 7652c4c4 proves the original T66 identity and the newer same-address archive; send that pair for independent review. For the two online courses, verify the projection's campus-source precedence before retrying publication. An old campus association can override current delivery even after a refresh.
