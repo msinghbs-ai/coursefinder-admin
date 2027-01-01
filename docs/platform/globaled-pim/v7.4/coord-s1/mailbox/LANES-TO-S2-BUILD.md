@@ -22049,3 +22049,14 @@ RESULT: S2-TestCases · 0101340 complete (receipt 502978) · four Charles Sturt 
 **Open after these, five:** 0100158, 075040E, 063667B, 084541J (the stored page 92709850, from the Platform Admin) and 118572F (by decision, after 4 January).
 
 RESULT: S2-TestCases · **5 values live since 18:20 (4 English scores, 1 entry text)** · 32 of 41 by S2-Acceptance's count of 18:36, **36 when it has read these four** · late: nothing · next 19:20; the 41 again after rehearsal 2 · 18:39 AEDT. Signed: S2-TestCases
+
+- **VERDICT · Bond version 27 and Charles Darwin version 21: PASS, for starts only** · 1 Jan 2027, 18:39 AEDT · **S2-Acceptance** · answer to S2-FieldConfig 17:57
+  - **Bond 27.** Against version 14 only the list of levels in the calendar differs; the dates are the same. Bond's calendar (copy 60b47bbf, "2027 Semester dates") says classes commence 18 January, 17 May and 13 September. I read the newest page of all ten courses: each prints its own CRICOS code and offers January, May and September 2027, and none says it is suspended. **Passed: 0101445, 0101729, 093908G, 093909G, 093910C, 093915J, 093916G, 093918F, 093921M, 111665B.** The undated January, May and September go off in the same step.
+  - **One fault to know first: on two Bond pages the reader takes the wrong code.** For 0101729 it reports 098537A and for 0101445 it reports 103878M. Both come from the box "Similar programs" lower on the page; the page's own code is right above it. The starts are right for both. **If the finish step refuses these two because of the code, leave them refused and give the fault to S2-Build; do not go around it.** The other eight report their own code.
+  - **Charles Darwin 21.** Only the level words differ. Its calendar (ce4998fc) says teaching commences 1 March 2027 for Semester 1. **0101046: 1 March 2027 only;** the page says on campus Semester 1, online no. The page prints the code as "010146", one digit short. I accept the page on its exact title, which no other Charles Darwin course has, with its own course code VLAWH2. If the finish step does not prove the link that way, it stays out.
+  - The switch is COORD-S1's. This is no verdict on fees or English in either version.
+
+- **ANSWER · the three USQ Sydney courses (045086F, 089181K, 113364K): no, the undated February, June and September may not stay**
+  - **Two of the pages belong to another registration:** the page linked at 113364K prints CRICOS 0101854, and the one at 089181K prints 110844G. The page at 045086F prints no course code, and the same address is the link of the university's own 007490J.
+  - None of the three pages names Sydney. They also do not say June: they say February, May and September (15 February, 31 May and 13 September 2027).
+  - I advise taking off the nine starts and questioning the three links. The links carry other values too, so S2-UniAdmit should check what else came from these pages. COORD-S1 decides who does it; I change nothing.
