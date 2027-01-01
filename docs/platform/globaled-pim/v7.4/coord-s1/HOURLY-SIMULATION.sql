@@ -20,9 +20,9 @@ select to_char(now() at time zone 'Australia/Melbourne','DD Mon HH24:MI') at,
  -- 4 readings that failed or stand still
  (select jsonb_build_object('failed_items_1h', coalesce(sum(items_failed) filter (where created_at>now()-interval '1 hour'),0), 'open_over_30min', count(*) filter (where finished_at is null and state not in ('done','refused','stopped','failed','cancelled') and created_at between now()-interval '2 days' and now()-interval '30 minutes'),
    'refused_24h', count(*) filter (where refused is not null and created_at>now()-interval '1 day')) from pipeline.reader_jobs where created_at>now()-interval '2 days') s4_readings,
- -- 5 fees of the last day without a receipt (fault F2)
+ -- 5 fees of the last day without a receipt (fault F2). S2-Build, 1 Jan 21:00: a receipt is known by its contract, not by its action: an update cycle files the same receipt as mdg_cycle_write (#2774)
  (select count(*) from catalogue.course_fees f where f.created_at>now()-interval '24 hours' and f.status='active'
-   and not exists (select 1 from pipeline.admin_control_events e where e.action='pilot_write_v1' and e.created_at>now()-interval '25 hours' and e.detail->>'table'='catalogue.course_fees' and e.detail->>'row_id'=f.id::text)) s5_fees_without_receipt,
+   and not exists (select 1 from pipeline.admin_control_events e where e.detail->>'contract'='pilot_write_v1' and e.created_at>now()-interval '25 hours' and e.detail->>'table'='catalogue.course_fees' and e.detail->>'row_id'=f.id::text)) s5_fees_without_receipt,
  -- 6 a whole-university run that ended with a field neither read nor explained (fault U2): newest runs of the day
  (select jsonb_agg(jsonb_build_object('bundle',left(x.id::text,8),'skipped',x.skipped)) from (select id, skipped from pipeline.admit_now_bundles where created_at>now()-interval '24 hours' order by created_at desc limit 5) x) s6_runs,
  -- 7 the platform's own jobs: failed, or said "succeeded" while their queue did not move
