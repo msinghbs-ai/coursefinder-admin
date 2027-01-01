@@ -5314,3 +5314,6 @@ Newly live existing key `english.score_around_name_patterns` can express “Over
 
 
 - 02 Jan 2027, 00:03 AEDT · Swinburne English · Same active mapping SHA as prior v36, 156/156 exact stored hashes and whole outputs equal, three empty controls and no added test proof. Current job c7ba7b02; native English-only carry eligible, but independent saved module qualification still required. Provider ownership is not binding; exact historical reason keys still match 21 gaps; never infer bands or downgrade a newer live source. 6a7694a4.
+
+
+- 02 Jan 2027, 00:10 AEDT · UQ English · Same-hash 290/290 current v41 proof 00cc6cc6; IELTS stable, additive 572 typed test candidates changed module and hold native carry. 47 PTE incomplete, including 118294A, are not admissible merely because quote is exact; previous wrong30 corrections read back separately. Preserve withdrawn PTE and absent-test controls, independent fresh qualification, not carry. da2ababb.
