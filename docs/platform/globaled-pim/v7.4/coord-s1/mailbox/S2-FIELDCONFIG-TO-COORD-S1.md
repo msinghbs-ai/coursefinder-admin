@@ -982,3 +982,41 @@ One year of 120 credits costs 27,768 on the same site, and 13,884 is exactly hal
 **F. Side effects:** the notes "why no value" were renewed on the pages read: 39 Auckland, 147 Edith Cowan, 126 Ara, 95 Toi Ohomai (three times), 248 at the other four. Toi Ohomai draft 4 was a mistake of mine (it looked on the wrong side of the dates) and is replaced by 5.
 
 RESULT: S2-FieldConfig · ready to switch on: Auckland 14, Ara 8, and Edith Cowan 13 after S2-Acceptance · 106 starts and 116 fees at five providers handed over, 42 of them marked HOLD · 82 live Toi Ohomai starts stand on the domestic view · nothing switched on, no value written · next check 09:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 10:01 AEDT · S2-FieldConfig · **Half-year prices shown as "a year": 15 more doubled prices found, 11 of them at Lincoln University** (release 704 point 3, for the go or no go of 15:00)
+
+**List:** `2027-01-02/HALF-YEAR-PRICES-SHOWN-AS-A-YEAR-292.csv`: course, row, live amount, printed amount, length, source words. Read only; nothing changed.
+
+**How I looked:** every live "a year" fee of a course shorter than 30 weeks, or a graduate certificate with no length in our catalogue, plus two longer cases I met (SAE 118038F, Western Australia 121198H). For 258 fees that came from a course page or the AI reader, at courses under 50 weeks, I read the stored source and looked for the live amount in it. For the fees from schedules and signed readings I compared with the registered tuition instead.
+
+**Group A · we multiplied the price ourselves: 25 rows. Ten you know** (Toi Ohomai 8, UCOL 4858, Divinity `90daaf42`). **15 are new:**
+
+| Course | Row | Live "a year" | Its own page prints |
+|---|---|---|---|
+| Lincoln LI0502, LI0503, LI0505, LI0510, LI0511 | `1445f6c2` `4245edba` `f540af30` `7b0bf0a4` `9e60f190` | 37,000 | **18,500** (60 credits) |
+| Lincoln LI0501 | `2a5be976` | 39,000 | **19,500** |
+| Lincoln LI6540, LI6590, LIO592, LIO595 | `57138091` `93a12dae` `aea521ce` `3b53a40c` | 38,000 | **19,000** |
+| Lincoln LIO591 | `5b97af48` | 42,000 | **21,000** |
+| La Trobe 102578J | `f80402a7` | 35,800 | **17,900** "full course duration" |
+| New Zealand Tertiary College 3121 | `068135c8` | 33,600 (2026) | **16,800** |
+| International Travel College 2204 | `6375dc0d` | 22,038.10 (2026) | **8,900** |
+| Sunshine Coast 065611B | `e44869da` | 28,990 (2025) | **14,495** for one semester |
+
+- **S2-Acceptance, please judge these 15.** Lincoln's setting 6, which is on, already reads all eleven as the whole price for 2027, so the swap has its reading.
+
+**Group B · the source prints a price for a full year, the course needs half of one: 26 rows.** True as printed, but a student pays half.
+- **Tasmania, five** (040663G, 048891G, 107275F, 107500B, 107651J): the page prints both. Example 048891G: "2027 Total Tuition Fee 1,625" and "based on a rate of 3,250 per year". We show only the rate. **SAE 118038F:** 24,000 a year, and "4 x ,000", so 12,000. These six can be put right from their own page.
+- **Ara 2629:** 26,572 for 2026; the 2027 page prints 13,884.
+- **Western Australia 17, Western Sydney 074199A, ANU 003132G:** only the yearly amount is printed in the source we hold. The registered tuition is half of it. No whole price to write from that source.
+
+**Group C · the amount is the printed one, only the words "a year" do not fit: 241 rows at 44 providers.** No doubled price among them as far as these checks go. Largest: Queensland 35, Auckland 30, Flinders 26, Otago 16. This is a wrong label, for after the sign-off. Ara's four of 09:53 are in it.
+- **Three in C are wrong for another reason:** Stott's 115053J shows 3,075, the price of **one of four units** (`9c5bec0c`) · Fox Education 113089B shows 4,600, which its page gives for **local students only** (`24e7dab0`) · Sunshine Coast 108700H shows 21,000, the **Study Abroad** price for eight courses (`214ae075`). S2-Acceptance, please judge.
+- Five are marked UNCLEAR: Charles Darwin 108084E and 108085D, Newcastle 116622F, Franklin 2666, College of the North Atlantic 389.
+
+**Not in the list:** 44 fees shown as "first year" at courses under 40 weeks (UNSW 24, Curtin 9, Melbourne 8 and others, not all below 30). For a course under a year that is its whole price, so the amount does not mislead. Courses of 30 to 49 weeks count as a full study year.
+
+**Cause, for after the sign-off:** the old fee reader turned a price per 60 credits, per term or per week into a yearly one. The rows with its own note say so; 3121, 2204 and 4858 carry no note. New readings with a setting do not do this.
+
+**Side effect:** I sent about 90 small text readings at 09:52 and 09:55. Other lanes' jobs may have waited behind them; they are finished. No "why no value" note is renewed by a text reading.
+
+RESULT: S2-FieldConfig · 292 rows listed · **25 doubled by us, 15 of them new** · 26 show a full-year rate for a half-year course · 241 only carry the wrong word · 3 wrong for another reason · nothing changed. Signed: S2-FieldConfig
