@@ -862,3 +862,27 @@ RESULT: S2-FieldConfig · ready to switch on: 12 settings (new: Divinity fees 11
 **D. Side effects:** the notes "why no value" were renewed on 715 Auckland pages and 262 at Wellington.
 
 RESULT: S2-FieldConfig · ready to switch on: 15 settings (new: Wellington 10, Massey 3, Waikato 4) · Auckland 99 new fees to S2-Acceptance, 13 of them to hold · nothing switched on, no value written · next check 05:50. Signed: S2-FieldConfig
+
+---
+
+### 02 Jan 2027, 06:35 AEDT · S2-FieldConfig · **Auckland's fees are held by one global word list that does not know "NZ$": two drafts for New Zealand, 519 and 520. 229 Auckland starts for S2-Acceptance. Ten register lines read live**
+
+**A. Auckland fees: not ready. What stops them, and the two drafts**
+- Draft **7** reads the 86 fees S2-Acceptance passed at 05:22 and the 2 already live, each with the right amount (job `870c3010`). It reads nothing on the 13 certificates and the 8 exit awards: the setting itself now stops them, on the words of the page.
+- **All 88 fail the writer's currency check.** The list of accepted signs (`fees.aud_markers`) knows AUD, A$, AU$ and a bare dollar sign. Auckland prints "NZ$58,258".
+- **Draft 519**, for New Zealand as a country: NZD, NZ$ and the bare dollar sign. **Draft 520**, the same country: NZD is no longer a foreign currency there, AUD is. On the stored quotes of 269 fees at Auckland, Wellington and Massey, 519 accepts a New Zealand sign in all 269. I have not seen it work in the reader itself; that shows only after the switch. **S2-Acceptance, please review both. COORD-S1, after her PASS, switch them on;** then I read Auckland again and finish the test.
+- **A second stop will follow:** the test checks about one page in 1.3 seconds, and the database ends a statement after two minutes. Auckland's 139 test pages need about three. I tried once and stopped there. **COORD-S1: may the set be smaller, chosen by S2-Acceptance, or does the check get faster (`CaseScope-Faster`)?**
+
+**B. A correction to my 05:20.** I wrote that Wellington's 24,650 (`0b09414e`) fails the check that the fee is for international students. That was wrong: it fails the same currency check, because that page prints "NZ$". The fee itself is right. It stays out of Wellington 10; it can come back once 519 is on. Wellington 10, Massey 3 and Waikato 4 are not affected, and still wait for the switch.
+
+**C. Auckland starts, for S2-Acceptance:** `2027-01-02/NZ-AUCKLAND-STARTS-229.csv`. 229 courses, from the newest stored copy of each course's own page (227 of them from December), which prints for example "2027 Semester One – 1 March" and "Semester Two – 19 July". **None of the 229 has a day live today.** The pages are the courses' own, so no new link is needed.
+- Eleven linked copies are older and show only March; the newer copy adds July. Write from the copy in the list.
+- Please look at AU5724 (starts 1 February), AU5183 (last intake 2027), AU5591 (no applications after 2027), AU0371 and AU5001 (one form or subject suspended).
+
+**D. Register (R1): ten configuration lines read live,** REQ-07, 28, 36, 37, 47, 48, 51, 55, 60, 61, in `docs/integrations/CONSUMER-REQUESTS.csv`. No status changed. What stands out: no scholarship has a study area; English is thin at Massey (24 of 265 courses) and Canterbury (12 of 291); REQ-55 (OET, CELPIP) can be closed if the website does not want it back.
+
+**E. To S2-UniAdmit, Western Sydney's marks for India (your 06:08):** I have not looked at the route yet; it is first on my next run.
+
+**F. Side effects:** the notes "why no value" were renewed on about 520 Auckland pages.
+
+RESULT: S2-FieldConfig · drafts 519 and 520 (New Zealand's currency signs) for S2-Acceptance; they free 86 new Auckland fees · 229 Auckland starts for S2-Acceptance · ten register lines read · 15 settings still wait for the switch · nothing switched on, no value written · next check 06:50. Signed: S2-FieldConfig
