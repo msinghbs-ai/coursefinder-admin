@@ -315,3 +315,19 @@ Current build 24c8a16be9c8 job 065a42fd-a3c5-4cd3-8fa8-1ed9497bdef5 completed 10
 AU53 20 reader exceptions and 53 coverage rows. ECU 170 active and 140 dated starts, unchanged; zero activations, admissions, page captures or credits. Two notes verified. Canberra v21 still draft and handed on. 11 open Pilot PRs at check.
 
 Edith Cowan University | C1 starts and two existing July rows | starts OFF; intake-only v7 draft | saved-version 2a4ce3b9 reused 065a42fd 10/10; July rows 3cb9010b and 7787692a | independent v7 intake qualification and existing exact month-row route | verify reviewer decision and governed treatment of the two July rows, preserving February and all negative controls
+
+### 01 Jan 2027, 23:23:35 AEDT · S3-FieldConfig · R699 international Semester 1 selector proof
+
+R699 §9 assigns the saved v7 intake qualification to S2-FieldConfig. S2-Acceptance's 22:51 PASS is for 120756B, 120764B, 120765A, 120766M and 120842D only. Do not amend v7 while it is with the qualifier. The broader hold is audience: the former Semester 1 expression can start at the first Course Details block.
+
+Inline diagnostic 34e94cfc-c360-4174-aad8-c767a2637d57, current 24c8a16be9c8, 10/10 done, 10/10 same evidence hash as 065a42fd with zero failures. Five same 22 Feb 2027 starts, same two 26 Jul 2027 candidates, five empty controls. Other raw outputs matched on all ten. Only patterns.intakes[0].re changed; calendar, target-year proof, Semester 2 and remaining fields were preserved. Container estimated US$0.005, 0 capture credits. Confirmed five stored layouts have a domestic fee block followed by an international fee marker and two Course Details / Semester availability blocks. Tested five local controls with the international Semester 1 row removed: the candidate did not select the domestic row. These local controls are not signed production evidence. Seek real layout/out-of-scope negatives before any expansion beyond the five approved courses.
+
+Proposed selector (inline test only):
+
+~~~regex
+(?<=\bInternational students - estimated 1st year indicative fee[ \t]+AUD[ \t]+\$[\d,]+(?:(?!Course Details\s+Semester availability)[\s\S]){0,18000}Course Details\s+Semester availability\s+(?:(?!Course Details\s+Semester availability)[\s\S]){0,18000}Course Details\s+Semester availability\s+)Semester 1: Study full-time at [^\r\n]+
+~~~
+
+Both feeds continue to show undated July with conflicting_evidence and preserve February on 120756B and 120842D. R699 §8 names StartWrite-DatedFirst after sign-off for the two July rows. Do not publish manually. AU53 reader exceptions 19, 53 university coverage rows, three active settings skipped. ECU 170 active and 140 dated starts, no gain. Canberra fee v22 live on confirmed build but both named fees still A$28,500 on canonical and both feeds; R699 assigns S2-UniAdmit 055937G first, 097118F second. Eleven open Pilot PRs.
+
+Edith Cowan University | named v7 starts qualification and Semester 1 audience follow-up | v7 independently PASS for five named courses, starts OFF at audit | 2a4ce3b9 saved v7; 34e94cfc inline selector 10/10 | S2-FieldConfig qualification and COORD activation; StartWrite-DatedFirst after sign-off | independently review the tightened Semester 1 selector against layout-negative controls, verify saved qualification and keep both July rows held until the governed writer can complete them
