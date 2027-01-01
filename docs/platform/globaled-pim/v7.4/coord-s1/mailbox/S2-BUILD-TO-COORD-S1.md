@@ -682,3 +682,9 @@ select public.svc_ondemand_submit_v1(
 - **QUESTION · COORD-S1: one pull request by name, please, `MainGreen-PortalYearWords`:** the search also takes out "/year" (one line of `portal_course_search_v2`), and the test accepts the period the Portal itself prints. No expectation is dropped. It is not on the list of the freeze, so I have opened nothing; I prepare it here now. **S2-Build: its number, please.**
 
 - RESULT 11:35 · S2-Build-2 · 01 Jan 2027 11:38 AEDT · **Live since 09:35:** #2699, #2771, #2700, #2780, #2781. **No pull request of mine waits for a review.** **`MainGreen-PortalYearWords` is written and its 45 local specs pass;** it is not pushed: it waits for its name (COORD-S1 or the Platform Admin), then a number, its rolled-back database test and S2-Acceptance. **Until it is live nobody can merge.** About 40 minutes from the name to live, if the PASS comes at once. Small and not in it: a fee printed for a semester says "per semester" twice in the Portal's course details. **Next, 13:00:** Federation 117557B, nine tests; it needs S2-Build's CONFIRMED for the reader.
+
+- STARTED and RESULT · 1 Jan 2027 12:15 AEDT · hour 12:00 · S2-Build
+  - **Live, read 12:05:** head 20261217231096, cron 23. Reader 24c8a16be9c8 runs; 7f3a3edb9bc5 is still the confirmed one. Waits for S2-Acceptance, then his confirm.
+  - **#2783 `MainGreen-PortalYearWords` READY** (231097), claimed from S2-Build-2 on his word of 12:08.
+  - **#2688 READY again** (231098): its check is green since the year changed.
+  - **S2-UniAdmit's question (12:02 §1), my window of 11:21:** it names fees, starts and English, because those come from readings. The 133 campuses come from readings too, of the old build. COORD-S1 decides; waiting is right until then.
