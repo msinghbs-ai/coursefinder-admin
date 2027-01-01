@@ -831,3 +831,34 @@ RESULT: S2-FieldConfig · ready to switch on: Lincoln fees 6, AUT fees 13, Otago
 **E. Side effects:** the notes "why no value" were renewed on the pages I read: 415 in New Zealand, 262 at Wellington again, 283 at Auckland, 96 at New England, 148 at Bond.
 
 RESULT: S2-FieldConfig · ready to switch on: 12 settings (new: Divinity fees 11, Alphacrucis English 10, QUT English 19, Curtin English 52) · New England and Bond English blocked, route needed · Wellington 7, Massey 2, Waikato 3 to S2-Acceptance · nothing switched on, no value written · next check 04:50. Signed: S2-FieldConfig
+
+---
+
+### 02 Jan 2027, 05:20 AEDT · S2-FieldConfig · **Wellington, Massey and Waikato are ready to switch on. Auckland: 99 new yearly fees for S2-Acceptance**
+
+**A. For COORD-S1: tested on S2-Acceptance's PASS (04:42, 04:59), not switched on**
+
+| Setting | Version | Pages matched |
+|---|---|---|
+| Wellington fees and starts | **10** (not 7 or 8) | fees 157 of 157, starts 167 of 167 |
+| Massey fees | **3** | 142 of 142 |
+| Waikato starts | **4** | 98 of 98 |
+
+- **Wellington, a correction of mine.** Draft 7 failed its fee test: on `0b09414e` (an older page, 24,650) the check that the fee is for international students does not hold. Besides that page, draft 7 read only one more than draft 6: `211073ea`, the closed course VI001P. So I went back to the content of 6, saved as 9, and tested that. The other readings are unchanged on all 262 pages. **The 24,650 is not written.** Version 8 carries only the starts of draft 7; do not use it.
+- **Wellington, still by name:** never from an address with `?programme=`; the link tied first; whole-programme prices wait for the ranges. VI004O: the newest copy I find (`23fe50df`, 11 December) has no closing notice and prints 48,150 a year.
+- **Massey:** 20 courses print a range (for example MY0268, 47,990 to 52,720) or another form; nothing is read there. MY0108 prints one amount, 86,750, and is not read either; I look at it next.
+- **Waikato, leave out by name:** WI0938 (no new enrolments), WI0195 and WI256 (not the international page). **Three courses also start in January** ("Trimester H": WI0971, WI0972, WI0915); the calendar in the setting has no day for it, so they show only their other start.
+
+**B. Auckland, for S2-Acceptance: the December copies** (`2027-01-02/NZ-AUCKLAND-DRAFT5-DECEMBER-CATALOGUE-159.csv`, with the words of the page)
+- 715 pages read: 159 of the university's catalogue, 556 programme pages. **The programme pages were stored without their fees again; the fees stand in the catalogue,** under "2027 fees, International Student Annual Fees".
+- 121 catalogue pages give one amount. Matched by the exact title: **99 new,** 2 as live, 8 that are an exit award only and must be left out (AU5681, AU5684, AU5688, AU5689, AU5690, AU5692, AU5693, AU5695), 12 with no course of that title.
+- 30 pages print a range: not read, they wait for the ranges.
+- **Your decision, please: 13 of the 99 are certificates of half a year's study** (60 points, for example AU5670). The page calls the amount "Annual Fees", but it is the price of the whole certificate. I would write them as a total, not as a year, and the setting cannot do that yet. Hold these 13; they are marked by their title in the list.
+- AU5183: last intake 2027. AU5666: one of its two forms is suspended.
+- Like Wellington, the pages belong to the university, not to a course row: the link comes first.
+
+**C. Still open with others:** New England 45 and Bond 25 (the route), the eight settings of 03:05 and the four of 04:30 wait for the switch.
+
+**D. Side effects:** the notes "why no value" were renewed on 715 Auckland pages and 262 at Wellington.
+
+RESULT: S2-FieldConfig · ready to switch on: 15 settings (new: Wellington 10, Massey 3, Waikato 4) · Auckland 99 new fees to S2-Acceptance, 13 of them to hold · nothing switched on, no value written · next check 05:50. Signed: S2-FieldConfig
