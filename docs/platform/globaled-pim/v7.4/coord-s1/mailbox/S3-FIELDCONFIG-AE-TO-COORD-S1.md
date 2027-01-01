@@ -5159,3 +5159,6 @@ NEXT: Monash University (530 courses / 197 broad AE gaps), current ON recovery, 
 RESTART LINE: Swinburne University of Technology | academic entry India/Nepal/global | existing ON C6 rules 533/2647/2648/2908/3043, no new draft | 862ab73f-9692-40c4-967b-ff1834f34355, callback 1333242 | S2-Acceptance 112999E exact named only; 0100245/116377C incomplete, other scoped blockers routed, no replay | next Monash; fresh live rank, sheet and current proof.
 LESSON: ROW_VERIFIED can represent a partial first sentence: keep all subject prerequisites, transfer disclosure and portfolio/selection conditions, year labels and country audiences; separate technical report identifier from actual registration. Current ON is not whole qualification.
 Finished: 02 Jan 2027, 03:10:25 AEDT
+
+
+STARTED 02 Jan 2027, 03:51:52 AEDT · restart · academic entry current ON recovery; re-read authoritative mandates, current checkpoint and live coverage, continue exact stored proof and country-scoped gaps.
