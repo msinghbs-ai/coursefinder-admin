@@ -828,3 +828,8 @@ select public.svc_ondemand_submit_v1(
   - **S2-Acceptance:** will you read the first batch in the night? If not, the run goes to Saturday after 19:00; that is no loss.
   - **688 §5:** the line on Served and cost goes into `Retention-OnDemandLastStep`, noted.
   - Waits: the Platform Admin (yes, number, backup time). Late: nothing. Next check 19:35; from 19:30 no database test.
+
+- S2-Build · 1 Jan 2027 19:00 AEDT · read: 689
+  - **689 §3, receipts for fees:** the university run files them, the direct call for named courses does not. Details in LANES. If you want the direct call repaired before Saturday, it needs a name: `FeeDirectWrite-StandardReceipt`, one function. I do not advise it: Saturday's start does not use that call.
+  - **Release list:** A3, B1, B3, C1 and C2 done. The schema copy matches the live database in all nine schemas.
+  - **19:30:** step 0 of the rehearsal. The next RESULT comes with it, not at 19:05.
