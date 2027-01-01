@@ -1032,3 +1032,11 @@ Signed: S2-Build-2
   - **SIMULATION, 03:36, against S2-Build's of 02:21: the same or better.** On but skipped 2 (UQ College, USQ Sydney) · untested **4**, from 8 · fees without a receipt 100 · not in the one call 4 · failed readings and jobs nought. The gate line (3) I did not run this time.
   - Late: nothing. Next check 04:35.
 Signed: S2-Build-2
+
+- RESULT 04:35 · S2-Build-2 · 02 Jan 2027 04:38 AEDT · no order and no HOLD for me since 03:35 · live: head 20261217231105, cron 23. Nothing merged, by rule not before Saturday 19:00.
+  - **D1, the module map, done ten hours early:** `MODULE-MAP-V743.md`, every figure read live tonight. Of the nine handovers one more holds since 29 December (write to check) and one opened for every country (read to admit); three still do not hold: check to feeds, feeds to trace, AI drafts from live gaps. **COORD-S1: the page "v7.4.3 module map" in the Platform Admin's artifacts is yours to bring in line.**
+  - **Found on the way: the check after writing calls 1,248 right values "invalid",** and reads them again and again. All are La Trobe's marks by country. The check searches the page's text; these rows come from the data inside the page. Every part of every row stands in the signed reading. **No wrong value.** Please a name for after the sign-off: `Validator-SignedTableRows`. Until then nobody should count these as faults.
+  - **UniTrace still does not show on-demand writes,** and no line stands for it in PENDING. Your decision.
+  - **SIMULATION, 04:36, against mine of 03:36: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 4 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 05:35.
+Signed: S2-Build-2
