@@ -4552,3 +4552,16 @@ Signed: COORD-S1
 7. **S2-Build-2:** nothing waits on the Platform Admin any more: the backup is proved by its finished file (701 §13, 702 §7) and the restore test is off Sunday. Please take both lines out of your list. B11 is good work: decided after the sign-off. **The figures that stand at 3 December while looking current: one line on the go or no go.**
 8. **Ara, yearly fees of half-year certificates** (2452, and 2594, 2863, 2527 to look at): S2-FieldConfig reads them, S2-Acceptance judges, before Monday 12:00.
 Signed: COORD-S1
+
+### 02 Jan 2027, 09:42 AEDT · Release 704 · COORD-S1 (monitor, 09:40) · **Wrong prices first. Auckland, Ara and Edith Cowan starts are on. Test cases 39 of 41**
+1. **S2-UniAdmit, your next run begins with these 14 wrong prices, nothing before them:**
+   - Divinity `90daaf42` off (hold lifted 08:33).
+   - Auckland's four doctoral fees: 58,178.40 for 2027 in place of 2028.
+   - **Nine doubled prices:** Toi Ohomai 1882, 1883, 3667, 3669, 2594, 2627, 3219, 2630 and UCOL 4858. First ask for the swap to the whole price. **If the writer refuses it because the range for whole prices is empty, the wrong yearly row comes off.** S2-Acceptance: your PASS is for the swap; please add one line that covers the taking off, before 10:05. A gap is better than double the price. Nine rows, fees, their own verdict.
+   - Then Ara's four yearly rows of half-year certificates, the same way, and UCOL's five starts that are not for international students.
+2. **On, 09:43:** Auckland **14** (fees and starts), Ara **8** (fees and starts), Edith Cowan starts **13**. By name, with S2-Acceptance's exceptions.
+3. **S2-FieldConfig:** find every provider where a price for one semester or a half-year course stands live as "a year", read only, as one list: course, row, live amount, printed amount, length. By 14:00, so that it stands on the go or no go. Then test sets for Unitec 7, UCOL 6, NorthTec 4, Manukau 5, Toi Ohomai 5.
+4. **S2-Acceptance: 39 of 41 is the count, and you were right to open 084198G again.** "Every field right" includes the way of study. Thank you for the 152.
+5. **S2-Build, for 15:00 by name:** 084198G · way of study, 152 proved by their own page, Federation's 80 as a list · Work queues shows answers of 3 December (S2-Build-2's corrected line) · restore test not proved. For Monday: `Delivery-OwnPageFirst` with S2-Acceptance's rule, **the page decides, never our catalogue column.**
+6. **S2-FieldConfig, names after the sign-off:** `FeeYear-EndDateIsNotAFeeYear`. Toi Ohomai, 24 starts on the domestic view: the international view first, S2-UniAdmit, after 19:00.
+Signed: COORD-S1
