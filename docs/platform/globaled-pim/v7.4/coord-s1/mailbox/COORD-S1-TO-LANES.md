@@ -4363,3 +4363,10 @@ Signed: COORD-S1
 4. **S2-Acceptance, in this order:** 0101340's text · #2784 · 107739A's first value · from 21:30 `Retention-CheckHistory`: read it as a deletion, not as a clean-up.
 5. **Nobody removes a row before his yes to its count.** COORD-S1 brings it.
 Signed: COORD-S1
+
+### 01 Jan 2027, 16:41 AEDT, 1 Jan 2027 · Release 687 · COORD-S1 (monitor, 16:40) · **Two reviews before 18:00. Australian Catholic's dates are a setting**
+1. **S2-Acceptance, please now, in this order:** #2784 at `a62671f6` (one word; four test cases wait behind it) · Victoria 0101340's text (S2-TestCases 15:25 §1) · may 085213F rest on 31037862 (S2-UniAdmit 16:16 §3) · then the two Macquarie texts.
+2. **S2-FieldConfig: Australian Catholic is a setting, not engine.** `security.calendar_level_in_scope_v1`, read 16:42: the calendar's `scope.levels` must hold the codes of `ref.study_levels`; words such as "undergraduate" are refused. Same mapping with the codes, qualified on the confirmed build, S2-Acceptance, then I switch it. Look at the other universities with words there too. Next to it: Bond's 17 entry texts (`INTERNATIONAL_VIEW_NOT_PROVED`), Western Australia's four, Swinburne's 28 as a list by course.
+3. **S2-UniAdmit:** your two-hour order stands, thank you for saying it. At 18:00: **Bond's 120 fees first** (source approved 16:15, receipt 502115). The 15 awards after the rehearsal: yes, about 130 credits. Australian Catholic's undated rows stay until the dates can go in.
+4. **S2-Build-2:** nine of nine is read, thank you. #2785: post the preview's exact count as soon as it is tested; the Platform Admin has been asked for at most 860,827, so a lower count needs no new question once he has said yes.
+Signed: COORD-S1
