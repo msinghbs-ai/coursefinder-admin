@@ -1565,3 +1565,9 @@ STARTED 2 Jan 2027, 05:38 AEDT · restart · Checked LANES § Live first. Monash
 PROGRESS · 2 Jan 2027, 05:43 AEDT · Monash 32 exact 2027 start-only gaps screened. No dated candidate in the latest bound fields. The current signed Juris Doctor `094912D` proof still prints 4 January 2027 in both named companions, while the calendar reader produces no rows and the active calendar applies only to the main teaching semesters. Two routes tested on three stored copies; existing engine line retained. Keep the April/May conflict and all application windows out of intake proof. Readbacks and exact jobs in the Monash record.
 
 Monash 475 remains draft, 102716D fee active, three approved 0101541 entry withdrawals still live, and 0101140 remains pending atomic replacement; UniSC 096507A has zero live rows. §4 held 0 → 0, §4b receipts 0, gain 0, three stored pages and four signed route results, zero capture credits.
+
+STARTED 2 Jan 2027, 06:39 AEDT · restart · Checked LANES § Live first. Monash remains claimed. Western Sydney and RMIT remain with S2-FieldConfig under release 656; the 52 preserved Western Sydney evidence pairs remain on main.
+
+PROGRESS · 2 Jan 2027, 06:41 AEDT · Monash `0101541` three approved academic entry withdrawals verified. S2-UniAdmit receipts 503677–503679 match the three named rows; all inactive, zero active academic entry rows. Website v3 and Zoho v3 in India and Nepal agree and omit the three withdrawn statements. The English-only summary and regulatory course-total tuition are separate. Monash record has exact receipts and retained evidence.
+
+Monash `0101140` stays on the old row until the approved whole clause can replace it atomically. Draft 475 and `102716D` remain in the activation-first sequence. UniSC `096507A` has no active entry rows. §4 held 0 → 0, §4b receipts 0 for this run, gain 0, zero new reader pages and credits.
