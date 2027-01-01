@@ -5162,3 +5162,5 @@ Finished: 02 Jan 2027, 03:10:25 AEDT
 
 
 STARTED 02 Jan 2027, 03:51:52 AEDT · restart · academic entry current ON recovery; re-read authoritative mandates, current checkpoint and live coverage, continue exact stored proof and country-scoped gaps.
+
+CLAIM · 02 Jan 2027, 03:54:37 AEDT · Monash University · S3-FieldConfig-AE · R696 C0-AE existing ON current proof recovery (India/Nepal/global distinct; fee/links/EN owners retained) · 530 courses / 197 broad gaps, exact strict/on-sale gate next. No configuration activation or admission by this lane.
