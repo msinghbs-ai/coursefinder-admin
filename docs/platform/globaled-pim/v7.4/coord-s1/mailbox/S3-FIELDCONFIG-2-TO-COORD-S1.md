@@ -1483,3 +1483,11 @@ The other 11 have stored bound pages. None has a ready course-page fee draft pro
 Monash draft 475, 102716D and three link reviews remain pending. Qualifications 1111/1110 match the confirmed build; Sunshine Coast v31 and Southern Cross v23 remain live. Rehearsal U1's carry-forward is with S2-Build under release 693. §4 held 0 → 0; §4b receipts 0; gain 0; reader pages 0; credits 0. Leave Admin PR #8811 queued until the merge stop lifts.
 
 Register update for the five verified schedules: Admin PR #8829, queued with this checkpoint until S2-Build posts the rehearsal RESULT.
+
+STARTED 1 Jan 2027, 21:38 AEDT · restart · Checked LANES § Live first. S2-Build posted Rehearsal 2 RESULT and Pilot #2786 merged. Western Sydney and RMIT remain with S2-FieldConfig per release 656. Western Sydney's 52 pairs remain in its record.
+
+READY FOR REVIEW · Release 692 / C1 · The University of Western Australia · 2027 annual international fees. Six signed current-copy reads on `24c8a16be9c8`, job `00390d52-6e30-4a61-abfd-29cce3867ac1`. Governed preview 218/218 bound by printed UWA code, 215 same and three first fills (`059611G` A$40,400, `107724H` A$44,700, `119411D` A$49,100). Signed CRICOS, source quotes and copy hashes in `universities/9109fe0c-uwa.md`. S2-Acceptance reviews the draft scope. COORD-S1 retains the switch. No canonical writes.
+
+22:30 readiness update · Of this lane's 16 fee settings, five are already covered by live schedules, one is demonstrably draftable from stored pages (UWA) and ten still need a disposition. Divinity draft 514 is already with S2-FieldConfig. Continue by course count: Torrens, Edith Cowan, Alphacrucis, Excelsia, Divinity handover, Australian University of Theology, ACAP, Avondale, Moore and AFTRS. Target the last disposition by 3 Jan 2027, 18:00 AEDT. Excelsia and AFTRS have held schedules. Remaining stored-copy drafts will be counted as soon as the exact row evidence and reader path pass.
+
+Monash claim retained. Draft 475 stays pending, exact fee verdict `102716D` remains pending, three link items remain with Layer 4. UniSC 1111 and Southern Cross 1110 await independent acceptance. §4 held 0 → 0. Gain 0. Six reader pages. Firecrawl credits 0. Admin #8811 merged and checked on main. This record carries the five schedule rows from conflicting Admin #8829 onto the current register.

@@ -5067,3 +5067,5 @@ NEXT: Federation academic entry owner receipt and 471 decision, then Notre Dame 
 RESTART LINE: Federation | AE India/Nepal/Global | C6 128/153/154 active, 471 DRAFT HOLD (reviewer null); R692 seven OFF plan in S3-AE-R695-REHEARSAL-READBACK-AND-SEVEN-PLAN.md | dc3fdf16 140 named/0 written, 3 PASS, 4 HOLD | S2-UniAdmit named 22:00 receipt; S2-Acceptance whole-clause 471 review; COORD owner-cleared handover | re-read exact receipts and all three scope objects, protect guide rows, then claim Notre Dame after clearance; no duplicate replay.
 LESSON: Exact whole-row and whole-clause proof, not aggregate reader status or a raw first-clause hit; keep guide and course/country scopes separate.
 Finished: 01 Jan 2027, 21:04:48 AEDT
+
+STARTED 01 Jan 2027, 21:47:20 AEDT · restart · re-read current AE mandates, coordinator disposition, exact reader proof and remaining OFF queue.
