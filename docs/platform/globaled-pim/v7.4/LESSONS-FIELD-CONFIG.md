@@ -5300,3 +5300,6 @@ Newly live existing key `english.score_around_name_patterns` can express “Over
 
 
 - 01 Jan 2027 23:12 AEDT · Melbourne English: 201/201 exact current mapping v73 reads job 1cebd230; 103 unlinked evidence were own provider entity and official host, sufficient for stored proof replay, NOT course binding. Raw/typed IELTS 201/201 equal but 183 new TOEFL candidates require fresh qualification despite quote checks true. Historical reason keys match all 152 current gaps; do not claim old first-stop reason is newly proved. Proof 9003a664, sheet lesson verified; no admission.
+
+
+- 01 Jan 2027 23:15 AEDT · EN Flinders/RMIT/Adelaide: independent verdict and live module state are distinct gates. Flinders v73 independently PASS nine names then live pointer + saved qualification1302 at 23:13:24; RMIT fresh PASS after additive tests and Adelaide carry PASS at 23:11 are not yet saved at 23:15. No inference of admission from switch/read-only proof. Sheet six scoped notes verified; register 062a729b.
