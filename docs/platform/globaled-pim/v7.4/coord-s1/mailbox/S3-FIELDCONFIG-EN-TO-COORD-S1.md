@@ -6038,3 +6038,15 @@ Finished: 01 Jan 2027, 12:02:18 AEDT
 STARTED 01 Jan 2027, 12:53:52 AEDT · restart · English-only lane: re-read current mandates, checkpoint and image confirmation, then continue exact-source qualification in university order.
 
 CLAIM 01 Jan 2027, 12:56:19 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · R678 deployed reader still not confirmed; prepare exact stored evidence control cohort without starting any reading.
+
+HANDED-ON 01 Jan 2027, 13:01:03 AEDT · Flinders University · English · v69 draft OFF, claim #5 released; exact test hash manifest, wait S2-Build CONFIRMED + governed preview then independent assessment.
+
+RESULT: Flinders University, English — prepared [exact source-hash test manifest](../2027-01-01/S3-EN-FLINDERS-EXACT-TEST-HASH-MANIFEST-1300.md) 79933b3ea8a53009ed7e0700da3ed3c82b5923a6; three older bound Academy copies print only S/W5.5; newest separately signed same-address copies explicitly add L/R5.0. Exact direct positive 109283A, four planned G27 IELTS positives, direct diagnostic 121504C, negative/refusal, audience conflict, complete unchanged 119370H. No new reader test, activation, rebind, capture, credit, AI, qualification, canonical mutation or Admit now gain. S2-Acceptance PASS 12:11 on 510 page canary is not the PA confirmation; S2-Build 12:31 window stays closed, confirmed DB 7f3a3edb9bc5, deployed 24c8a16be9c8, #2773 zero signed table answers. Both mandatory SQLs at opening and closing: Flinders 477/422/55, AU53 11,128/9,770/1,358, 13 current/8 older/32 OFF. v69 OFF, fee64/intake62 unchanged. 8 Pilot PRs open. University record d7535c00284fe6e930bd44542ced23b3a34b9364, lesson b493ff9c785464432eb9ac0d2b6a3dcf16915521; two native sheet notes exact, 21/21 non-note properties and 19/19 neighbours unchanged; no visual render. Existing 55 reason ledger preserved. COORD/S2: retain original #2773 pre-switch route and independent disposition; no new engine request.
+
+NEXT: Flinders University, English only — after S2-Build CONFIRMED and live DB intended matches, stored direct eligible bound/newest exact proof without policy fallback; govern newest binding and same-hash current proof, original G27 and 107691A whole-cell after authorised pre-switch preview, independent five-positive/negative/conflict/unchanged, then switch.
+
+RESTART LINE: Flinders University | English | v69 draft OFF, f50e4e03b441b3fa6f4825aab2b640db | no new test; 79933b3e exact test-hash manifest, historical 017bc641/8bdacbea and 735db986 | S2-Build CONFIRMED + actual governed #2773 draft preview + independent verdict | don't use newest bands on old bound hash, prove 109283A and exact newest Academy sources separately; G27 and 107691A scoped; retain all 55 reasons.
+
+LESSON: Different hashes of the same course page can genuinely add named bands; use the expected group printed on the specific selected bytes, keep partial bound controls and complete newest positives distinct, and never combine or infer the missing skills.
+
+Finished: 01 Jan 2027, 13:01:03 AEDT
