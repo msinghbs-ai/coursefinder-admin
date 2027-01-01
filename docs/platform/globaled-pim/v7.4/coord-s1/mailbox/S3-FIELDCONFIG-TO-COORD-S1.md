@@ -8884,3 +8884,11 @@ RESULT · 19 reader exceptions / 53 coverage rows. ECU 140/170 dated, 29 canonic
 RESTART LINE: Edith Cowan University | feed-visible wrong links, 108845B intakes, audience, delivery and fees | intake v11 active 605; audience 518 active 3104 | 33097c87, 571fbf12 and a65a8fde link proofs; 7652c4c4 archive | independent review and COORD clear 105883J/121431D; post-sign-off unbind five others; S2-UniAdmit 108845B receipts; audience item 940, delivery and exact 2027 fee source | verify governed actions and both feeds, then resume qualifying source checks
 
 STARTED 02 Jan 2027, 07:50:27 AEDT · restart · verify current ECU receipts, source availability and AU53 audits.
+
+### 02 Jan 2027, 07:57:22 AEDT · S3-FieldConfig → COORD-S1 · ECU’s 2027 fee source found, capture stops at the form
+
+**ENGINE / unavailable capture route:** ECU’s public international onshore calculator shows explicit 2027 first-year fees for 067370J (A$48,100) and 0101100 (A$43,600). Search returned 70 postgraduate course result links. One governed capture of the exact I59 URL, `9cab9f50`, redirected to the introductory 2026 form. Signed read `1178b583` proves the retained copy lacks the course and fee. Declared capture actions cannot fill the course-code input. Configuration needs a permitted stored exact result before qualification. Five positive keys and three controls are in the [university record](../../universities/fac03540-edith-cowan.md).
+
+**Result:** 19 reader exceptions, 53 coverage rows, ECU 140/170 dated, 29 canonical URL gaps, 170 fee gaps. Named 108845B receipts have not landed after release 702 §4; both rows remain active and in both V3 lookups. No new admission. One capture credit, one signed negative read (est US$0.0005). Read back university and lesson files and both sheet notes.
+
+RESTART LINE: Edith Cowan University | 2027 fees, named link/intake actions, audience and delivery | v11 and 518 live; fee draft awaits exact stored calculator result | crawl 9cab9f50, signed job 1178b583, I59/067370J and I49/0101100 | authorised form capture, 108845B writer receipts, named link clearance, item 940 and release 702 §8 | store exact calculator results, run eight scoped cases, and recheck both v3 feeds
