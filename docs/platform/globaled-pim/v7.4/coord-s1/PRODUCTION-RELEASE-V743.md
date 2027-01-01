@@ -28,6 +28,21 @@ The live project is the one the website, Zoho and the Portal already read. The r
 | B7 | Security findings of Supabase | none at error level. 3 functions open to callers that are not signed in (the three `..._gateway_claim_v1`, by one-time ticket), 24 functions without a fixed search path | S2-Acceptance: are the three safe as they stand. Any change is the Platform Admin's | Sat 12:00 |
 | B8 | Old parts | 243 marked as retiring. **Nothing is removed before 16 January** | | after |
 
+### B9. Size of the database, measured 1 January, 15:50 to 15:53 (read only)
+| Day | Database |
+|---|---:|
+| 22 October | 3.7 GB |
+| 1 December | 8.6 GB |
+| 15 December | 15.5 GB |
+| 22 December | 19.3 GB |
+| 1 January | 22.2 GB |
+
+- **The catalogue itself is 0.65 GB.** The pipeline's own records are 18.2 GB.
+- **Largest:** reader results 4.2 GB (630,705 rows for 310,593 page and route pairs; `page_text_v1`, the whole text of 203,167 page readings, is about 3.1 GB of it) · the list of stored files 1.7 GB (the files, 42 GB, stand outside the database) · check history `pilot_write_outcomes` 1.4 GB (957,899 rows for 46,513 receipts; 911,386 are not the newest of their receipt) · stored page records 1.0 GB · search vectors 0.7 GB · completeness 0.6 GB · old proof checkpoints 0.6 GB.
+- **Cause:** every reading and every check is added, none is replaced, and **every clean-up job is off.** `retention-worker`, `ledger-retention`, `housekeeping-daily`, `evidence-storage-dedupe-daily` and both layer housekeeping jobs last ran on 2 December. The job log has 493,154 rows; its setting says 3 days. `validator-recheck` is on and adds a new row for old receipts each night (12,848 check rows in the last 24 hours).
+- No sign of wasted space in the largest tables: row sizes times rows fit the files. This is real content, much of it superseded.
+- **Order, nothing removed before the sign-off of 4 January:** S2-Build-2 writes the plan by **Sunday 3 January, 15:00**, counts first, read only: (1) job log older than 3 days; (2) check history: keep the newest of each receipt and every one that is not valid; (3) repeated readings: keep the newest of each page and route, and every reading that a live value, a receipt, a qualification or an open item names; (4) what the old D74 tables still serve. For each: rows, size, what reads it, the way back. **Any removal and any clean-up job back on is the Platform Admin's own yes.** A removal frees space for new rows; the file shrinks only when the table is rebuilt.
+
 ## C. Repositories
 | # | Item | State | Owner | By |
 |---|---|---|---|---|

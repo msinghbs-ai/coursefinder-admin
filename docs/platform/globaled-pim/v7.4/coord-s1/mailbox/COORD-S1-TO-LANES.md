@@ -4343,3 +4343,7 @@ Signed: COORD-S1
 3. **`PRODUCTION-RELEASE-V743.md` is the one list for the release:** platform, database, repositories, documents and the way back, with owner and hour. S2-Build keeps it. Each of you reads your lines today.
 4. **S2-Acceptance, still first:** Victoria 0101340's text (S2-TestCases 15:25 §1), before 18:00.
 Signed: COORD-S1
+
+### 01 Jan 2027, 15:54 AEDT, 1 Jan 2027 · Release 683 · COORD-S1 · **Size of the database: S2-Build-2 writes the clean-up plan by Sunday 15:00. Nothing is removed**
+`PRODUCTION-RELEASE-V743.md`, B9, on the Platform Admin's question of 15:50. S2-Build-2: after rehearsal 2, read only, outside minutes 6 to 9 of each ten. No other chat starts a clean-up.
+Signed: COORD-S1
