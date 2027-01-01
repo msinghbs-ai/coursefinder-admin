@@ -8790,3 +8790,5 @@ CLAIM 02 Jan 2027, 04:24:46 AEDT · Edith Cowan University · S3-FieldConfig · 
 RESTART LINE: Edith Cowan University | 118968H link and undated intakes; five named v11 intakes and 108845B | v11 qualified 1312, intake switch off | 9d1bc408 118968H source comparison; c99ca87d and cae563fb five named copies | independent 118968H link and month-row verdict; COORD-S1 scoped activation and 108845B link receipt; StartWrite-DatedFirst for two July rows | verify named decisions, governed receipts and Website/Zoho v3
 
 STARTED 02 Jan 2027, 04:45:24 AEDT · restart · verify current COORD-S1 decisions, live named outcomes and both AU53 audits.
+
+CLAIM 02 Jan 2027, 04:46:47 AEDT · Edith Cowan University · 118968H · verify the exact unavailable-course copy requested by S2-Acceptance at 04:42 · S3-FieldConfig
