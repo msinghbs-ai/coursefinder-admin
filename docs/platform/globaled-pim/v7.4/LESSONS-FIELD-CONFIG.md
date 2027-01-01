@@ -5357,3 +5357,6 @@ coord-s1/2027-01-02/S3-EN-LA-TROBE-V38-CARRY-PROOF.md (0ad5d795). Job 51b9eb8c-8
 
 
 02 Jan 2027 · Federation EN R696: 130/130 exact old/new, English native eligible while all 130 whole output changed solely in delivery. Preserve module boundary, and count three independently accepted wrong-identity withdrawals as missing with reason, not restoration targets. 82cb5024
+
+
+02 Jan 2027 · CDU EN R696: 18/18 raw and typed IELTS stable, all 18 classified English test SHA changed, native hold. Five writing-only TOEFL incomplete; never fill other components. 897a8f8c
