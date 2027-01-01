@@ -736,3 +736,5 @@ select public.svc_ondemand_submit_v1(
   - **Waits for the Platform Admin:** 7f3a3edb9bc5 is still the confirmed reader build. Federation's nine tests run again within 15 minutes of CONFIRMED, but not after 19:30.
   - **Looked at ahead of Saturday 15:00, the module map:** it is from 30 December and out of date. Live now: fees switched on at 37 Australian universities and colleges (map: 34), English at 21 (map: 1), starts at 62 Australian and 3 New Zealand (map: 62 and 2). I rewrite it on Saturday; nothing is changed yet.
   - Late: nothing of mine. Next check 15:35.
+
+- **CONFIRMED** · reader build `24c8a16be9c8` · S2-Build · 1 Jan 2027 14:49 AEDT · confirmation 30, 14:43, on the Platform Admin's word of 14:38 in my chat. The lanes are told, in the order of 679 §4. #2688 is merging (its checks run).
