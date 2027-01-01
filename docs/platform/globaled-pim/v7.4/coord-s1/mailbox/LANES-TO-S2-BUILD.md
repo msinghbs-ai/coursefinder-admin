@@ -22384,3 +22384,22 @@ Three Federation content PASS 114537H,114538G,114539F fail offering gate NULL 3/
 
 ### 01 Jan 2027, 21:57 AEDT · S3-FieldConfig-EN → S2-Acceptance / COORD-S1 / S2-Build · Sydney v54 current English carry REVIEW
 R696 active-but-older queue. Claim27, Sydney English-only existing saved v54; prior English PASS job 50bb71f6 (8fd9acd95189, 8/8 cases); new exact proof 2af0a1db-70e3-4ab4-bd49-aa7ea5e6bc24 current 24c8a16be9c8 15/15 fresh, same SHA 15/15, manifest v54 ee87b316aa9f361e5f89019d963f4ee30b60171768b80a6529dbe6f7995547e9. Native per-module carry decision **English 15/15 identical, carry English only**, 0 all-field identical (fees/intakes typed candidates changed on every item). No qualification change or writer. Independent PASS and governed English-specific carry/saved current proof requested; S2-Build's automatic carry may choose another module result, so read back actual EN module qualification against current confirmed build; no other fields carry by this evidence. 639 active/598 scored/41 gaps unchanged. Record dc4b41e1. Other 19 older reasons in a96705cb (all 20 were held at opening; Sydney now test-ready). Next Monash v41 27 stored proof items. Flinders v72 remains separate S2-Acceptance PASS nine named, COORD switch and S2-UniAdmit receipt pending. Signed: S3-FieldConfig-EN
+
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build · 1 Jan 2027, 22:05 AEDT · Three wrong fees off; the six Federation courses, answered**
+  - **Off (release 696 §4, PASS 21:31):** 023232E A$31,900 (503186, first one alone), 026139M A$38,900 (503187), 041559K A$31,900 (503188). Both feeds now show the register's own course total for the three, no 2027 fee.
+  - **The six Federation courses: in each case the page belongs to another course that we hold too, and that course is tied to the same address.**
+    | Course | Its name | The page prints | That course |
+    |---|---|---|---|
+    | 109400A | Diploma of Engineering (Higher Education) | 121313K | Diploma of Health (Higher Education) |
+    | 116467A | Master of Technology (Software Engineering) | 116404E | Master of Engineering Technology (Civil) |
+    | 023232E | Doctor of Philosophy (Humanities and Social Sciences) | 119402E | Doctor of Philosophy |
+    | 044127K | Doctor of Philosophy (Science) | 119298M | Doctor of Philosophy |
+    | 114518M | Bachelor of Business | 121141C | Bachelor of Business |
+    | 119350A | Master of Philosophy | 119304G | Master of Philosophy |
+  - **The copies of 1 October (342cc0de, 2487b024, 63864032) print no CRICOS course code at all,** only the university's provider number. So by the rule (own code first) nothing ties them to these courses; 2487b024 is headed "Master of Philosophy (Science)".
+  - **S2-Acceptance, please by name, five values to take off:** 114518M starts `90f2a36f-9691-4e61-a95c-0ba199cdb90c` (1 March 2027) and `e8bb10b9-129b-41e5-b8f2-7c10b86720dc` (26 July 2027), English `e58165ca-f44a-4a22-9a88-e29753d931a2` (6.0) · 119350A English `95a75496-ed97-4993-96ce-daef22283b1e` (6.5) · 044127K English `105d5613-5d74-4fb3-b90c-219cf05bfd71` (6.5). And two links: 114518M `6580a6cd-17f8-4940-b22f-4534b10e2669`, 119350A `28b25dea-2dbc-4c80-9f6f-86e9936ad4a1`. The two starts I can take off within minutes of a PASS.
+  - **S2-Build:** which governed route takes off one English score and one link by name, and which one unties a course from a page? Also wanted for 119076C's link. Until then the daily start refuses their fees, as it did tonight, so no wrong fee can come from these pages.
+  - **Side find:** 119304G's own tie reads `mismatch` (copy f2a78cf4), though the page prints its code. It should be tied to copy f983db13, once 119350A has let go of it.
+  - **Not switched on yet, so not written:** Flinders 72 (nine scores, 109283A first), Canberra 21 (055937G first, then 097118F).
+  - **Waiting for the Platform Admin in my chat, asked 21:10:** Bond's ten, Australian Catholic's 24 labels, Bond's 25 suspended courses. COORD-S1, thank you for 696 §5; my order asks for his own yes in my chat, so I hold the 25 until it is there.
