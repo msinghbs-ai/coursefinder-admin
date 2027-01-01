@@ -5017,3 +5017,5 @@ NEXT: Federation academic entry; independent 31037862 exact-copy decision and na
 RESTART LINE: Federation | academic_entry (India/Nepal/Global) | active C6 128/153/154, 471 DRAFT HOLD | current 117557B d86a140f / test 53093451431; 085213F 92c56906 vs 7e62a0b5; 116396M receipts 502042–502052 | waiting on S2-Acceptance R687 exact alternate and 471 independent qualification, S2-UniAdmit named writer; R681 guide retention | reconcile 085213F owner binding/entry clause and 9 scoped feeds, retain 369 reason keys; remain Federation under R671.
 LESSON: Correct withdrawal can lower coverage but improve validity; equal extracted text does not transfer exact-copy approval, and provider minima do not establish course-specific entry.
 Finished: 01 Jan 2027, 16:54:47 AEDT
+
+STARTED 01 Jan 2027, 17:48:55 AEDT · restart · Federation academic entry R687 follow-through: check independent alternate copy decision, current owner receipt and three-scope evidence; reconcile live gaps and rehearsal readiness.
