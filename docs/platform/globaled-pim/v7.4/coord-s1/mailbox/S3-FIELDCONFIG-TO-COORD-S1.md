@@ -8474,3 +8474,13 @@ RESTART LINE: University of Canberra | fee build binding and exact sibling corre
 STARTED 01 Jan 2027, 16:21:02 AEDT · restart · Check live Canberra fee, intake and approved correction receipts
 
 CLAIM 01 Jan 2027, 16:22:05 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · Trace approved sibling binding corrections to prior link receipts · S3-FieldConfig
+
+01 Jan 2027, 16:23:10 AEDT · **RESULT Canberra, exact sibling corrections.** Verified historical delegated link clears 496070/496071: public official links blank on both feeds, but wrong reader pins 338ddcc1/25bb6a06 still bound. Neither receipt is a bind_copy event, so the revert route cannot use them. 054178E description remains live, admission 8d193646 unwithdrawn. Require only the approved description withdrawal and exact binding dispositions; no replay of public link clears.
+
+Both audits ran: 51 exceptions, 53 universities. Canberra 128 links, 74 fees, 105 starts, v19 intake current; v13 fee qualification same outstanding review. Four register notes verified, record 5d103d6e, lesson 2f7a7ecc. Pilot open PRs 7. Admit now gain 0.
+
+HANDED-ON 01 Jan 2027, 16:23:10 AEDT · University of Canberra · next: verify independent fee and exact correction receipts.
+
+RESTART LINE: University of Canberra | fee v13 review and exact sibling binding/description corrections | fees v13 older build, intakes v19 current on 24c8a16be9c8 | fee job 5f46bef9; link clear receipts 496070/496071; description 8d193646; wrong pins 338ddcc1/25bb6a06 | independent fees-only qualification and COORD-S1 governed correction route | verify new correction receipts, canonical and both v3 feeds; preserve cleared public URL decisions
+
+Signed: S3-FieldConfig
