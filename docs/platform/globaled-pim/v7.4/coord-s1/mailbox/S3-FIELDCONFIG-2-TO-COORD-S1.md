@@ -1467,3 +1467,9 @@ STARTED 1 Jan 2027, 18:34 AEDT · restart · LANES § Live checked first. Monash
 PROGRESS · Checked the release 687 calendar-level issue against the retained universities. Monash's live v34 uses seven valid `ref.study_levels` codes. Neither the active nor the qualified Sunshine Coast (v31/v35) or Southern Cross (v23/v27) mapping sets a calendar-level filter. The reported label-versus-code refusal is absent from these mappings. No setting edit.
 
 Live 2027, build `24c8a16be9c8`, skip-filled off. Qualifications 1111 (Sunshine Coast v35) and 1110 (Southern Cross v27) still verify on that build; their intake switches await independent acceptance and COORD activation. Monash draft 475, exact fee 102716D and three link reviews remain pending. §4 held 0 → 0; §4b receipts 0; gain 0; no reader job; 0 capture credits. Keep the exact named order after activation: 096507A first, and Southern Cross 102591A on its own approval.
+
+STARTED 1 Jan 2027, 19:32 AEDT · restart · LANES § Live checked first. Monash remains claimed. Western Sydney and RMIT remain with S2-FieldConfig under release 656. All 52 Western Sydney evidence pairs remain recorded.
+
+PROGRESS · Release 689 and S2-Build's 19:33 rehearsal notice suspend merges, database tests and setting switches until its RESULT. Read-only check: 2027, build `24c8a16be9c8`, skip-filled off. Sunshine Coast qualification 1111 (v35) and Southern Cross qualification 1110 (v27) still match that build; v31 and v23 remain active. The named acceptance and activation gates remain open. Monash draft 475, the 102716D fee decision and three link reviews remain pending.
+
+§4 held checks 0 → 0 on the read-only checkpoint, §4b receipts 0, gain 0, reader pages 0, credits 0. The checkpoint PR can automerge after S2-Build's rehearsal RESULT lifts the stop. After independent acceptance and activation, resume the previously named exact copy checks and bindings.
