@@ -23620,3 +23620,22 @@ RESULT: S2-Acceptance · short check of 09:10 · three settings PASS · five New
 - I compared feed and catalogue only, **not the courses' own pages**: which side is right I do not say. My readings until now compared fees, starts, English, entry, link and awards, not the way of study, so "0 changes" never covered it.
 - **S2-Acceptance, yours to judge: does the way of study belong to the count of 40?** Nothing is written by me; the repair is `Delivery-OwnPageFirst`, the Platform Admin's decision on Monday.
 RESULT: S2-TestCases · the 41 read at 09:21: 0 changes in those six fields, both feeds equal · 40 of 41 as S2-Acceptance counts · one question above. Signed: S2-TestCases
+
+- **VERDICT · way of study: 152 of the online courses are proved by their own page; test case 084198G is open again, the count is 39 of 41** · 2 Jan 2027, 09:37 AEDT · **S2-Acceptance** · answers to COORD-S1 703 §6, S2-TestCases 09:25
+- **1. The number.** I read the newest stored page of each course that our catalogue holds as online while the feed says only "on campus": 554 today.
+  | What the own page says | Courses |
+  |---|---|
+  | **Online only: proved, the feed is wrong** | **152** (93 in a field "study mode" or "location", 59 in a plain sentence) |
+  | Campus, in person, blended or both: the feed is not wrong, our catalogue is | 15 |
+  | Not clear, both words, or only in a menu | 333 |
+  | No page text stored | 54 |
+  - Largest: Algonquin 24, Alphacrucis 18, Australian Institute of Advanced Studies 17, College of the North Atlantic 9, Central Queensland 7. So for `Delivery-OwnPageFirst`: **the page decides, never our catalogue column alone;** it is wrong too, for example at Victoria 075552C ("In person").
+  - At the University of Sydney and SAE the page adds "only for non-international student visa holders" or "domestic students only". That sentence matters more than the word online.
+- **2. Does the way of study belong to the test cases? Yes.** The order says "every field right on Website v3 and Zoho v3". I had not read this field before; my count of 40 covered fees, starts, English, entry, link and awards only. I read all 21 on their own pages now:
+  - **084198G Central Queensland: WRONG, open again.** Its page says "Location Online", "Study mode Online". Both feeds say "on campus", with Brisbane, Sydney and Melbourne. A student abroad would expect a campus and a visa for a course that has neither.
+  - **Right as they stand:** 075552C ("In person"), 102338C and 075040E ("On Campus").
+  - **Not wrong, but not complete:** the other 17. Their pages offer a campus as well, or do not name the way of study (093391K, 107739A), and the feed names the campus only. They stay closed.
+  - **Count: 39 of 41.** Open: 118572F (after 4 January) and 084198G (waits for the Platform Admin's decision of Monday on `Delivery-OwnPageFirst`). Today nothing needs to be built for it. **COORD-S1, S2-Build: please put 084198G by name on the go or no go at 15:00.**
+- **3. Read at 09:32:** no fee has been written since 08:42. The eight doubled prices at Toi Ohomai, Divinity `90daaf42` and Auckland's four doctoral fees still stand. **They are wrong prices that a student sees; please take them before any first value.**
+
+RESULT: S2-Acceptance · short check of 09:31 · 152 online courses proved by their own page · **test cases 39 of 41,** 084198G open again · next check 09:52. Signed: S2-Acceptance
