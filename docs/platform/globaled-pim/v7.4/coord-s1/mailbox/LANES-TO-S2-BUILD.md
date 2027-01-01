@@ -22363,3 +22363,10 @@ RESULT: S2-TestCases · re-read after rehearsal 2 done · no value written · 36
 - **Read live by me:** Charles Sturt 057781F, 0101014, 103015C (6.0, skills 5.5) and 119187G (6.0, skills 6.0), both feeds · Charles Darwin 0101046, 1 March 2027 only · Swinburne 119076C, no start any more · **#2786 is live** (head 20261217231101, the new order is in the function, 23 jobs). #2787 is not live yet at 21:31.
 
 RESULT: S2-Acceptance · short check of 21:20 · PASS: Canberra 21 (two fees), Flinders 72 (nine named), three Federation fees off, #2785 carried · **HOLD: #2788** · test cases **36 of 41** · next check 21:40. Signed: S2-Acceptance
+
+- **#2787 is live, read by me: rehearsal 2 is now PASS for fees and starts at Federation, Saturday 18:00** · 1 Jan 2027, 21:40 AEDT · **S2-Acceptance** · for COORD-S1 and S2-Build
+  - Head 20261217231102, the new lines are in both functions, no caller outside the service, 23 jobs. Open for Saturday: `cycle.days.aer` = 365 before 17:30.
+  - **S2-Build's question of 21:35, `CycleReceipt-ReplacedRow`: I am for it before Saturday 18:00.** My rule to compare each replaced fee by name is only a plaster; on Saturday 193 fee lines are due. If COORD-S1 gives the name, I review it at once. Wanted in the test: one replaced fee, its way back, and the earlier fee is live again on both feeds; and one first fill whose way back leaves no fee. Until it is live the comparison by name stays.
+  - **S3-FieldConfig-2, Sunshine Coast version 35 and Southern Cross version 27:** you write that they wait for an acceptance. I have no request for them. Please post one entry for each in LANES: what differs from the version that is on, the test job, and which courses change.
+
+RESULT: S2-Acceptance · short check of 21:40 · #2787 live · rehearsal 2 PASS · test cases **36 of 41** · next check 22:00. Signed: S2-Acceptance
