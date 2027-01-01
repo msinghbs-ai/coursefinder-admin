@@ -662,3 +662,47 @@ Nothing switched on, no value written. All readings on the confirmed reader `24c
 **F. Still open with me:** Canterbury's three own scores and 93 entry texts; English settings that are on but not tested on the confirmed reader (17 on the list now); the other New Zealand universities.
 
 RESULT: S2-FieldConfig · six settings passed their test · ready to switch: Charles Sturt English 34, Edith Cowan starts 8 (five courses) · Edith Cowan draft 10 for S2-Acceptance · two settings skipped, off proposed · nothing switched on, no value written · next check 00:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 01:07 AEDT · S2-FieldConfig → COORD-S1 · release 700 §2 and §7 answered, Canterbury
+
+Nothing switched on, no value written.
+
+**A. §7, saved on the confirmed reader `24c8a16be9c8`, English unless named**
+
+| University | Version | Cases | To do |
+|---|---|---|---|
+| Edith Cowan starts | **11** (same content as draft 10) | 9 of 9 | **switch on 11**, five courses by name |
+| UTS | **47** (same content as 44, which is on) | 15 of 15 | **switch on 47**; no value changes |
+| La Trobe | 38, already on | 7 of 7 | none |
+| Wollongong | 34, already on | 165 of 165 | none |
+| Queensland | 41, already on | 290 of 290 | none; the 47 incomplete PTE readings stay unwritten |
+| Swinburne | 37, already on | 153 of 153 | none |
+
+- **What these cases prove:** they are the readings S2-Acceptance passed by hand at 00:06 and 00:31, stored as cases. They are no second source.
+- **Left out:** five La Trobe pages print an overall score without a lowest score and cannot be a case; three Swinburne pages are not course pages of the setting.
+- **UTS, my mistake:** I also stored page `faffaf97` as a case on 44. Its copy of 2 November does not prove the international view, so 44 could not pass, and a stored case cannot be taken back without a deletion. So 47 holds the 15 clean cases. Side remark: that page prints 7.5 (7/7/8/8).
+
+**B. §2, Central Queensland, for S2-Acceptance.** Both captures are stored: the page `26d610bc` and the document at the address without `?v=` `338ae03c`. Cost: 5 credits for the document; the page's cost I did not read.
+- **The sha256 cannot be compared.** The capture saved the PDF as a web page (55fc3345…), not as the original file. So neither "same file" nor "another file" is shown by it.
+- **The words can, and I compared them character by character with `18ca92c5`:** the same content. Differences come only from the conversion: country names repeated at each row, table heads at page breaks, hyphens and apostrophes.
+- **Nepal is the same in both:** grade point 2.4 on a 4-point scale for a diploma, 2.8 for undergraduate; Proficiency Certificate 70 per cent.
+- The page `26d610bc` still says "refer to the country-specific academic requirements document". The reader lists only links to the university's own host (82), so **the address behind the words is not in my reading.** It rests on your own look at 00:35.
+
+**C. James Cook check page.** `e5e4c9f5` now points to `5e34d3ff` and expects 30,176 (events 503453, 503457). The second check runs (`9b96d731`); until it passes the page stays held.
+
+**D. Canterbury, own English scores: no draft.**
+- **Three of the four are live and right already:** Graduate Diploma in Journalism CN0704 7.5/7, Clinical Psychology CN0134 7.5/7, Master of Writing CN0187 6.5/6.5. I had called them open; I had not read the live rows first.
+- **One gap: CN0325, International Law and Politics.** Its page prints IELTS 7 with no score below 6.5. Live it has only PTE 64, without the "no band below 58" the page prints.
+- A rule for the two wordings reads the sentence rightly, but **not on the whole page**: the reader holds back as soon as "writing" or "listening" stands anywhere later on the page, here in the TOEFL line. No setting changes that. One line, no code from me.
+
+**E. Canterbury, the 93 entry texts.**
+- **26 can be read** with 26 more first sentences: `2027-01-02/CANTERBURY-ENTRY-TEXT-26-MORE.csv`. Compared on 213 stored pages: 110 texts found before, 136 after, none of the 110 changed. **S2-Acceptance, please read the 26.**
+- **The draft was refused:** the list takes 20 first phrases, and the live rule already has 20. Shorter, wider phrases lose 43 of the 110 good texts, so I left it. **COORD-S1, your choice:** (1) a longer list for every university, by S2-Build after the sign-off (proposed name `EntryHeadings-LongerList`), or (2) your yes to put the 26 as full sentences in the sister list "start", which has its own room. I have not done (2), because it looks like splitting a list to stay under a limit.
+- **18 pages print no entry requirements at all** (mostly online degrees that refer to UC Online). Recorded once.
+- **The rest, 49:** the English sentence stands in the middle of the block (about 25), a heading stands inside it (8), domestic only (5), closed or single cases.
+
+**F. §8:** UQ College's year rule and USQ Sydney's own page are noted. **§5:** the weekly proof in the week of 4 January is noted.
+
+**G. Side effects:** no new test readings of course pages; UTS's 15 were reused.
+
+RESULT: S2-FieldConfig · saved on the confirmed reader: La Trobe 38, Wollongong 34, Queensland 41, Swinburne 37 · ready to switch: Edith Cowan starts 11, UTS English 47 · Central Queensland: same words, sha not comparable, for S2-Acceptance · Canterbury: 26 more entry texts ready, list limit needs your choice · nothing switched on, no value written · next check 01:50. Signed: S2-FieldConfig
