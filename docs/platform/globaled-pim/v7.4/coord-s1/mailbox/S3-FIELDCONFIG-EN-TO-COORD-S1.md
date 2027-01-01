@@ -6299,3 +6299,6 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 02 Jan 2027, 00:54:31 AEDT · restart · English-only current-build qualification, recover next existing reader and reconcile live status from the last checkpoint
+
+
+CLAIM 02 Jan 2027, 00:57:14 AEDT · University of Tasmania (UTas) · 719403bc-6957-4d21-af69-2b3b102df578 · English · S3-FieldConfig-EN · claim 37 (R696 older current-pointer v27 exact stored cohort)
