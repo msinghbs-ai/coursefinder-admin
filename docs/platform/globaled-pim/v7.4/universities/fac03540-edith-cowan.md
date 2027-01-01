@@ -412,3 +412,28 @@ Read only existing stored ECU pages in 6cc82a8b-30d2-45f5-ad4b-9112cec714b8 on 2
 108845B still has the generic ECU China science link in canonical and both feeds. No matching retirement receipt in the named audit. The signed wrong-code proof and 01:50 independent PASS remain with COORD-S1. No switch, retirement or admission performed here.
 
 Edith Cowan University | five named starts, two July rows and 108845B link | v11 qualified 1312; activation off at audit | cae563fb 9/9; 571fbf12 delegated link proof; 6cc82a8b source controls 2/2 | COORD-S1 switch and exact link retirement, StartWrite-DatedFirst, verified international Study Abroad and joint PhD identities | verify pointer and governed receipts, keep domestic scholarship date and unmatched application codes out
+
+### 02 Jan 2027, 02:50:46 AEDT · S3-FieldConfig · International deadline dates and exact Semester 1 holds
+
+02 Jan 2027, 02:50:46 AEDT · ECU international application deadlines · Signed central source 7a3942d0 / a8f9d998 establishes Semester 1 deadlines by country, location and visa. Exact course job e3c05771 verifies eight printed exceptions on eight February 22 intake rows. Three apply earlier than the standard dates and are past. Five need cohort-specific precedence. Native layout holds all eight because the course pages repeat the deadline sentence and heading by audience. No deadline admitted or absence recorded.
+
+First-party [Important dates](https://www.ecu.edu.au/future-students/applying/important-dates) checked against provider evidence 7a3942d0-a86b-4483-b567-c0f0802b2aac, SHA 9e07bc1d3f66458c63e8d88c95049e0a2bd1dd11b4c341994f7cfc192b54479f. Current signed a8f9d998-55bc-45e9-a2af-0b3cf116a9bb, one untruncated hash on 24c8a16be9c8. Follow the completed-application column. Semester 1 starts 22 February 2027. Overseas Bangladesh, Bhutan, India and Nepal close 23 November 2026. Other overseas regions close 15 January 2027. Onshore student visa holders close 15 January 2027; onshore non-student visa holders close 1 February 2027, with the published CoE caveat. The offer/payment column, domestic deadlines and orientation are separate. No Semester 2 2027 closing date on this page. Read-only native central selector returned one row for a single close plus start, zero for both overseas application rows plus start and zero for no close. Its output and the course-intake destination have no country or visa field.
+
+Course term rows below agree with the eight signed selected course pages on job e3c05771-f33c-4e85-b943-940872195837. 8/8 exact hashes, both university code and CRICOS, no failed reads. Each has an active 22 February 2027 canonical intake with an empty deadline.
+
+| CRICOS | Local code | Printed close | Exact February intake | Reason held |
+|---|---|---|---|---|
+| 050058A | G44 | 2026-08-31 | 139d22b8-1fb8-4e03-aee5-9e173d2855d4 | Past display unverified |
+| 108006H | T64 | 2026-09-28 | 2e06553f-7ca7-4a5f-9042-86aaf9e567b4 | Past display unverified |
+| 078476G | Y93 | 2026-10-09 | a271f32e-c05c-4eaa-a678-21673ae2c0e9 | Past display unverified |
+| 118888H | O18 | 2027-01-15 | a56662f6-3e6b-4e27-967d-d172e0d502c0 | Country and visa precedence |
+| 0101100 | I49 | 2027-01-16 | 738337b3-3928-4e2d-a349-0565fd168236 | Country and visa precedence |
+| 098287C | I81 | 2027-02-01 | b4b8a6eb-bd4b-462d-918b-3df905edf08e | Country and visa precedence |
+| 098289A | I83 | 2027-02-01 | 85a4725b-64f8-4185-9c02-0b7e9d0f38d9 | Country and visa precedence |
+| 098288B | I91 | 2027-02-01 | f0047a9c-31f7-4808-8c88-19b854494d07 | Country and visa precedence |
+
+Four more named early rows (C85, I88, T75, S74) have no exact active title match in the course reconciliation and remain outside the candidate list. Previously saved v10 jobs on the eight hashes said no_closing_date_printed despite the signed quotes. Read-only native term-row layout test with date format DD/MM/YYYY and the printed Early closing date sentence returned repeated_row on all eight. Adding the printed heading as scope returned ambiguous_scope on all eight, and no_scope on the central source negative. This does not qualify a draft. Exclude start day, offer acceptance, fee payment and general domestic values. The configured deadline routes do not express both the location/visa rows and the repeated course-view scope safely here.
+
+AU reader audit 19 exceptions, field audit 53 rows. ECU 170 active, 140 dated and zero admitted deadlines. Intake v11 qualified 1312 still off. Both July rows undated in both feeds; 108845B incorrect link remains active at final catalogue read-back. No capture or admission, signed-reader estimate US$0.0045.
+
+Edith Cowan University | official link, five named starts and international deadlines | v11 qualified 1312, not yet active; no deadline draft saved | a8f9d998, e3c05771 and 571fbf12 | COORD-S1 link receipt and scoped intake switch, StartWrite-DatedFirst, deadline cohort and duplicate-layout disposition | verify link and two July rows in both feeds, then use only an applicable deadline route with scope and past-date checks
