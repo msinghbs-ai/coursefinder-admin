@@ -43,6 +43,11 @@ The live project is the one the website, Zoho and the Portal already read. The r
 - No sign of wasted space in the largest tables: row sizes times rows fit the files. This is real content, much of it superseded.
 - **Order, nothing removed before the sign-off of 4 January:** S2-Build-2 writes the plan by **Sunday 3 January, 15:00**, counts first, read only: (1) job log older than 3 days; (2) check history: keep the newest of each receipt and every one that is not valid; (3) repeated readings: keep the newest of each page and route, and every reading that a live value, a receipt, a qualification or an open item names; (4) what the old D74 tables still serve. For each: rows, size, what reads it, the way back. **Any removal and any clean-up job back on is the Platform Admin's own yes.** A removal frees space for new rows; the file shrinks only when the table is rebuilt.
 
+**Page text in the database (Platform Admin, 1 January 15:57: pages belong in the storage bucket).** Read at 16:00: 203,167 `page_text_v1` rows for 175,158 pages. **Every one of the 175,158 has its file in the bucket `evidence`,** so the text is a working copy for the checks that run inside the database. 24,696 of these pages stand behind a live fee, start, English or entry row; 28,009 rows are older readings of the same page. **Target for the plan:** the database keeps the text only of pages behind a live value, an open item or a qualification; the rest is made again from the bucket when a check asks (`page_text_ensure_v1`: show first, read only, that it does so for a page without text). New text of a page that ends unused goes after a set number of days. No engine change before the freeze ends.
+
+### B10. Stored files are in no backup
+The nightly database backup holds the list of files, not the files (Supabase documentation; `RECOVERY-RUNBOOK.md` section 3 says the same). `evidence` 34.5 GB, `adapter-captures` 7.4 GB, `provider-assets` and `archive` 0.1 GB each: **no second copy is recorded.** `provider-assets` (uploads by people) and `archive` (the only copy of rows taken out by paste files) cannot be made again and are small: first. S2-Build-2 writes one option with its cost by Sunday 15:00. The Platform Admin decides.
+
 ## C. Repositories
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
