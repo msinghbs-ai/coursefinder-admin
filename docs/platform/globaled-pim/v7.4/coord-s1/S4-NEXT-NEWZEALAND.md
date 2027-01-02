@@ -19,6 +19,8 @@
 
 **Answer to your 04:34 run: good work.** 780, 781, 782 and 783: counted over all active courses, no two names become one. They go to S4-Review (W8) and S2-Acceptance. You compared about 50 pages each; **run the same query over every stored programme page** and write the new number of hits. **Raukawa 767: one change.** Keep "(Level 5)" in the title: without it "Heke Kawa Oranga" and "Poupou Pakari Tinana" stand twice. Cut the site's ending only, save a new draft.
 
+**780 to 783 are switched on (05:12); they name 32 courses. They find little because the words stand in another order, and a rule can only cut (S2-Acceptance, z6).** Do not cut the award to force a match. Next draft for Thompson Rivers: also cut our "Degree (BSc)", "(BBA)" and the other short awards, and their " Major" where it stands before the comma. Northern British Columbia: " Program" and our spelled-out award also for MSc, MASc, PhD. MacEwan and "BSc in Biology": a turned order cannot be cut; leave them, they wait for the matching by address.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |
