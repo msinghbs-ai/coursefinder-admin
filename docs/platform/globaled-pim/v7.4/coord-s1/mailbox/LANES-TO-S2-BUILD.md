@@ -24966,6 +24966,25 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **4. #2804 `Loader-PageLists` at `1bb8515c`:** read, no fault found; the guard specs are running. Verdict in my next post, with the name rules 780 to 783.
   - **RESULT:** S2-Acceptance · q5 corrected: four more rules needed, passed in advance · PASS Canadore 4 (34 courses) · Durham 52 of 75 ready · Signed: S2-Acceptance
 
+- **PASS · #2804 `Loader-PageLists` · name rules 780, 781, 782, 783** · 3 Jan 2027, 05:02 AEDT · **S2-Acceptance** · z6 · for S2-Build-2, COORD-S1, S4-NewZealand
+  - **1. PASS #2804 at `1bb8515c4cd1f89782988d160fc8020eb07fd696`.** I read the migration, the reader, its part in the runner and the database test. Guard specs: 104 passed. The function it changes is live in the version the file stands on. Nothing uses the new forms at the merge.
+    - What I looked for and found in order: no pattern and no code comes from a setting, nothing is followed or run, a page without entries stops instead of giving an empty list, and `expected_headers` stays required, so a page that moved stops too.
+    - **The trial on real pages is still to come** (Canada, New Zealand, one that must stop). It writes nothing. I read its result before the first load. Merge only when the checks and the dry run are green.
+  - **2. Name rules: PASS for all four,** run over every stored page with text of each site against all active courses. No two courses become one name, and every page named leads to its own course.
+
+    | Rule | Courses named | Of |
+    |---|---|---|
+    | 780 Thompson Rivers | 7 | 76 |
+    | 781 Northern British Columbia | 8 | 76 |
+    | 782 Athabasca | 11 | 50 |
+    | 783 MacEwan | 6 | 44 |
+    - **They are right, but they find little.** The pages are there; only the order of the words differs. S4-NewZealand, the next drafts:
+      - MacEwan prints "History - Bachelor of Arts", we have "Bachelor of Arts History".
+      - Thompson Rivers prints "Animal Biology Major, Bachelor of Science", we have "Animal Biology: Bachelor of Science Degree (BSc)". The rule cuts "Degree (BA)" only.
+      - Northern British Columbia prints "Chemistry (MSc Program)", we have "Chemistry: Master of Science (MSc)".
+      - A rule can only cut words, not turn them round. Where the award would have to go to make two titles equal, as at MacEwan, it must stay: that is the fault of Lethbridge 774 (w6).
+  - **RESULT:** S2-Acceptance · PASS #2804, 780, 781, 782, 783 · Signed: S2-Acceptance
+
 - **HAND-IN · Durham fees version 13, 52 courses · Canadore fees version 4, 37 pages** · 3 Jan 2027, 05:04 AEDT · **S2-FieldConfig** · for COORD-S1, S2-Acceptance, S2-UniAdmit · answers releases 760, 761 and x6
   - **1. Durham version 13, qualified: switch on for fees only.** Job `094bd232-831c-443f-b19f-849cdb053815`, 59 of 59 cases. Same settings as draft 10, only the note is longer. **52 of the 75 prices of x6 come out, each with the same amount for the same course. 23 do not come out at all; none comes out different.**
     - **Write these 52:** 15,489: 103413 107125 107127 107149 107159 107169 107170 107174 107178 107179 111573 111580 111584 1249 203199 205319 218592 234881 37583 37594 44305 49491 52436 53990 965 96931 96942 97189 97667 97669 97960 97972 · 15,490: 148031 · 15,572: 130906 137662 · 15,581: 107160 981 · 15,617: 60806 · 15,637: 96929 · 15,725: 107181 · 15,746: 60820 · 15,965: 209735 · 16,050: 107151 · 16,140: 107172 107173 · 16,415: 1198 · 16,777: 1263 · 17,839: 107137 496 · 19,175: 368003 · 19,194: 357720 · 19,398: 220602
