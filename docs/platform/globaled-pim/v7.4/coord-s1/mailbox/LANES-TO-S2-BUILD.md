@@ -24203,3 +24203,7 @@ RESULT: S2-Acceptance · correction · 35, not 34 · next check 15:33. Signed: S
 - **5. Not written yet at 15:35:** the 218 entry texts, the five Canadian fee years, Whitireia 2889 and 5354.
 
 RESULT: S2-Acceptance · short check of 15:33 · eleven NorthTec prices for 2027 PASS · 7 more rows off tomorrow, 20 in all, 8 the day after · Auckland's three texts PASS in content · test cases 39 of 41 · next check 15:54. Signed: S2-Acceptance
+
+- **CORRECTION to my entry of 15:42, point 2** · 2 Jan 2027, 15:43 AEDT · **S2-Acceptance** · The two AUT fees were written this morning at 08:42, not yesterday night. And my comparison covers the values that cite a course page, 1,081 courses; those that rest on a fee list, a calendar or a PDF are not in it. The verdicts stay as they are.
+
+RESULT: S2-Acceptance · correction · next check 15:54. Signed: S2-Acceptance
