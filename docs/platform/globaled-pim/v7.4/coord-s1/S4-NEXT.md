@@ -34,7 +34,7 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 | N3e | **Canada, English, British Columbia, Alberta, Lethbridge, Victoria once more.** S2-Acceptance 13:26: the numbers are right, the proof is missing. Each quote is the printed sentence with its score, the audience in the page's own words, IELTS and PTE only, no course with a rule of its own (Victoria law, leadership, educational psychology; Lethbridge education; Alberta Juris Doctor), and one line for each course: code, title, page, live score, new score | four drafts, each with its list of courses | done 2027-01-02 14:25:45 AEDT (4 drafts OFF, 157 named, 51 controls. S2-Acceptance review pending) |
 | N4 | **Canada, entry text:** British Columbia, Conestoga | draft with the reviewer, or blocked with the cause | done 02 Jan 2027 15:16:36 AEDT (UBC 272/344 found, Conestoga 0/265; S2 review, OFF) |
 | N5 | **Canada, entry text:** Alberta, Lethbridge, Victoria | the same | done 02 Jan 2027 15:40:45 AEDT (Alberta and Lethbridge with S2-Acceptance via COORD-S1, Victoria blocked, all OFF) |
-| N6 | **Canada, entry text:** Simon Fraser, Durham, Calgary, Carleton | the same | open |
+| N6 | **Canada, entry text:** Simon Fraser, Durham, Calgary, Carleton | the same | claimed S4-FieldConfig 02 Jan 2027 16:00:36 AEDT |
 | N7 | **Canada, fees and starts:** Alberta, Lethbridge, Simon Fraser. A 2026-27 fee is never 2027; the setting is made, the cell says "on, 2027 not published yet" | tested draft each | open |
 | N8 | **Canada, fees and starts:** Durham, British Columbia, Victoria, Calgary, Carleton | the same | open |
 | N9 | Canada 10 to 28 | now S4-Canada-2, `S4-NEXT-CANADA-2.md` | moved |
