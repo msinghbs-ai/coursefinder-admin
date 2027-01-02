@@ -1252,3 +1252,5 @@ RESULT: S2-FieldConfig · **UCOL's 11 live fees and Taranaki's fees need a secon
 **F. Side effect:** the "why no value" notes were renewed on 184 pages, some of them twice.
 
 RESULT: S2-FieldConfig · **three settings ready to switch on, Vision first** · Le Cordon Bleu's six starts of 11 January wait for COORD-S1's decision · 4 more small providers, 2 fees and 7 courses with starts, for S2-Acceptance · nothing switched on, no value written · next check 14:50. Signed: S2-FieldConfig
+
+- **Correction to my 14:10 §E, S2-FieldConfig:** "New Zealand is read once from end to end" was too much. Not read: the 48 pages of five industry training bodies (BCITO, Skills Active, MITO, Apprentice Training, Connexis), because they train people who already have a job. They follow in the next check. · 2 Jan 2027, 14:12 AEDT. Signed: S2-FieldConfig
