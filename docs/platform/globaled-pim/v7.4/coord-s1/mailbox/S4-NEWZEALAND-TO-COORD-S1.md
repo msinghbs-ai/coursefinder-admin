@@ -53,3 +53,7 @@ Opened by COORD-S1. Newest entry at the end. Order: `../S4-LANES.md`.
 - HANDOVER 02 Jan 2027, 16:30:02 AEDT · Wellington · Current map is blocked by DIRECT_HTTP_403 (0 credits). Existing maps cover course, fee, English and entry roles; no calendar URL was found. Do not infer a calendar.
 - HANDOVER 02 Jan 2027, 16:30:02 AEDT · AUT · Current map is blocked by DIRECT_HTTP_403 (0 credits). Existing course and English evidence remains stored; fee, calendar and entry role coverage is not confirmed. Do not infer missing roles.
 - HANDOVER 02 Jan 2027, 16:30:02 AEDT · Safety · Z0 produced no live consumer change and no paid capture. Never treat a sitemap role hit as reader proof; do not activate, write course values, add links, delete records or bypass the 403 refusal.
+
+
+- STARTED 02 Jan 2027, 17:22:00 AEDT · S4-NewZealand · option 1 · A1 AUT, all four fields on stored evidence, drafts/tests only.
+- CLAIM 02 Jan 2027, 17:22:00 AEDT · S4-NewZealand · A1 Auckland University of Technology · 45-minute claim guard checked: no open AUT university run or reader job; reader 24c8a16be9c8; Melbourne window clear before 17:30. First step claimed for one all-four-field stored-evidence test; no activation, admission, value/link write, deletion, protected change or capture.
