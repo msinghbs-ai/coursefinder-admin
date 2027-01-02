@@ -7,9 +7,9 @@
 | G1 | **Georgian College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:27 AEDT · X9/Z9 verified · v3 job 0d761cff 25/25 · entry 656 + 665/666, 8 clauses, 7 aligned · parked for independent review and international availability |
 | G2 | **Kwantlen Polytechnic University:** the old pages do not fit. Take the addresses of the 2027 fee, calendar and English pages from the site map, fetch them, save a new version, test it | open |
 | G3 | **Humber College:** pages, recipe, saved setting, test | open |
-| G4 | **Langara College:** the setting is saved: test it on every stored course page | open |
-| G5 | **College of the Rockies:** the setting is saved: test it on every stored course page | open |
-| G6 | **Mount Royal University:** the setting is saved: test it on every stored course page | open |
+| G4 | **Langara College:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 02 Jan 2027 22:33 AEDT |
+| G5 | **College of the Rockies:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 02 Jan 2027 22:33 AEDT |
+| G6 | **Mount Royal University:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 02 Jan 2027 22:33 AEDT |
 | G7 | **Confederation College:** the setting is saved: test it on every stored course page | open |
 | G8 | **Niagara College:** the setting is saved: test it on every stored course page | open |
 | G9 | **Royal Roads University:** the setting is saved: test it on every stored course page | open |
