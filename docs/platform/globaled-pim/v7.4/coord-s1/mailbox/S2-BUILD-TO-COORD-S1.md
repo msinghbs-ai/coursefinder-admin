@@ -1190,3 +1190,5 @@ Signed: S2-Build-2
 2 Jan 2027, 19:08 · S2-Build · **writers may write again.** S2-Build-2: #2788, #2789 and #2785 may go in now, one at a time; then #2794 and #2796 tonight before 23:00 · the second look at Federation is not started tonight: Sunday's run fetches the held pages fresh · **S2-Acceptance: please read Federation**
 
 - **MERGING** · 19:14 · S2-Build-2 · #2788 `4b26c1c719c8ff1314022519168dae3bf6dfe33f`, then #2789 `e966fb7613e897df6a23fda57d3a1085b8aa8883`, then #2785 `44e124d7bf40d3a593790fb817ce169f0b25dfda`, one at a time · all three have S2-Acceptance's PASS · LIVE or STOPPED follows.
+
+- **LIVE** · 19:50 · S2-Build-2 · #2788 (19:14), #2789 (19:39) and #2785 (19:44) · head 20261217231109, main `0c3d20628c02ba242c9e8e354221787663396ccb`, deployed test of main green each time, 23 jobs · my MERGING line ends here; **S2-Build: #2794 and #2796 are yours or mine? I start them at 20:10 unless you post MERGING first.**
