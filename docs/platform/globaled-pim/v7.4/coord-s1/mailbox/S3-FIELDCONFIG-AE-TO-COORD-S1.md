@@ -5434,3 +5434,5 @@ NEXT: Australian Catholic University academic entry (51 broad gaps, tied Notre D
 RESTART LINE: University of the Sunshine Coast | academic entry global/India/Nepal | no new draft; active C6 518/2899/2900/2901/2944, no full module | 2770df24-5ce8-48ec-bbea-dc81ef5c7217 / 69e37764-d59a-4971-aac2-375c4ec8b3db / 8df83169-bad6-44c5-adb0-9570d5661e98 | 096507A partial signed native clause, 36 unsigned, 41 unbound,4 wrong-host,1 nonpublic; exact IN/NP qualification/course scope; CQU job DONE no replay; 28 accepted first fills still empty | ACU 51 broad gaps, verify ranked census/inbox and changed prerequisites.
 LESSON: A raw hash-verified read and native ROW_VERIFIED do not qualify incomplete requirements; preserve the separate mandatory research proposal/application, course rank and override, and explicit India/Nepal board/qualification/scale separately.
 Finished: 02 Jan 2027, 11:06:22 AEDT
+
+STARTED 02 Jan 2027, 11:54:20 AEDT · restart · academic-entry only, reconcile latest native proof and accepted receipts, continue ranked university with India/Nepal/global separately.
