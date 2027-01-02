@@ -6,11 +6,11 @@ Owner, steps 1 to 5: **S2-FieldConfig**, claimed 2 January 2027, 17:10 AEDT. Ord
 | Step | State | Result | Time |
 |---|---|---|---|
 | 1 UniScout | **done** | The university's own sitemap was read today: 9,662 addresses (`a1dd249f`). Pages named below | 17:10 |
-| 2 Capture | next | **List ready, 162 pages:** 156 course pages (newest copies are of 11 to 19 December), Bachelor of Applied Economics, and five shared pages. Runs after 19:00, once Federation is read; the limit tonight is 300 | 17:55 |
-| 3 Tie | open | **Corrected 17:55:** 156 courses have their own page, and no two share one. **The other 99 have a register entry only, no course page.** One of them, MY0030 Bachelor of Applied Economics, has a page of the same name in the sitemap. For the other 98 no page of the same name was found among the 25 untied programme pages | |
-| 4 Settings | open | Drafts 631 (open to international students) and 634 (delivery) are with S2-Acceptance; the fee, English and entry settings of 30 December are to be joined with them | |
-| 5 Test and hand in | open | | |
-| 6 Check (S2-Acceptance) | | | |
+| 2 Capture | **done** | 164 pages stored, none refused: 157 course pages, seven shared pages | 19:13 |
+| 3 Tie | **done** | 156 courses have their own page, and no two share one: 103 open on campus, 20 online from abroad only, 30 closed, 3 without a status. 99 have a register entry only and no page | 19:17 |
+| 4 Settings | **done but for starts** | Fees: version 3, on. English: version 7, qualified. Entry and delivery: rules 631, 634, on. **Starts: draft 6 must not be switched on**; it waits for `CalendarDefault-NamedPages` | 19:26 |
+| 5 Test and hand in | **done** | One list, 219 lines: [`S2-FIELDCONFIG-MASSEY-HANDIN.md`](../coord-s1/2027-01-02/S2-FIELDCONFIG-MASSEY-HANDIN.md) | 19:30 |
+| 6 Check (S2-Acceptance) | next | | |
 | 7 Switch on and write (S2-UniAdmit) | | | |
 | 8 Read back | | | |
 
@@ -23,7 +23,7 @@ Owner, steps 1 to 5: **S2-FieldConfig**, claimed 2 January 2027, 17:10 AEDT. Ord
 - English: the international entry page already stored (`bf5c0090`), and `/about/university-calendar-and-regulations/english-language-competency/`.
 - Entry: each course page, and `/study/entry-requirements-to-study-at-massey`.
 - **Shared pages to fetch again in step 2:** key dates (copy of 13 November, `eade11f7`), international fees `/study/fees-and-funding/tuition-fees-for-international-students/` (21 October), international entry `/study/entry-requirements-to-study-at-massey/entry-requirements-for-international-students/` (27 November), and two not stored yet: `english-language-competency` and the general entry page.
-- **Starts:** the course pages do not say which semester a course starts in (read 30 December, 169 pages). Unless the new copies do, most starts are "not published" for this university.
+- **Starts, corrected 19:30:** the course pages do not name a semester, but each links to "Admission application due dates" (`89f7b3ef`), which gives the semesters for 2027. So starts are published. 88 courses take both semesters.
 
 S1-FieldConfig-NZCA, 30 Dec 2026, 23:54:20 AEDT. Drafts only: nothing switched on, nothing written, no value by hand.
 Row by row, with evidence, quote and entry wording: [`MASSEY-SETTINGS-V2.csv`](../coord-s1/2026-12-30/MASSEY-SETTINGS-V2.csv) (md5 d5e415b2ebe825a0835f8591a76efdcc).

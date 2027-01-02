@@ -1342,3 +1342,5 @@ RESULT: S2-FieldConfig · **draft 621 for AUT proves the 12 courses with 21 star
 02 Jan 2027, 17:10 · engine test 2 · both settings PASS (S2-Acceptance, 17:01), to be set by COORD-S1 after Federation's run is read · stuck: `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`, S2-Build, date from COORD-S1
 
 02 Jan 2027, 17:10 · Massey, New Zealand · step 1 done · live: 110 fees, 10 starts, 23 entry of 255 courses, 0 new · stuck: nothing; step 2 starts after 19:00. Signed: S2-FieldConfig
+
+02 Jan 2027, 19:30 · Massey, New Zealand · step 5 done, handed in whole: `2027-01-02/S2-FIELDCONFIG-MASSEY-HANDIN.md` · live: 4 entry texts tonight (rule 631) · stuck: starts of 88 courses, the source is found but the calendar default ignores the page list, so **Massey draft 6 must not be switched on**: `CalendarDefault-NamedPages`, S2-Build, date from COORD-S1 · the same fault gives two Excelsia courses wrong starts today · your decision: section "Wrong today". Signed: S2-FieldConfig
