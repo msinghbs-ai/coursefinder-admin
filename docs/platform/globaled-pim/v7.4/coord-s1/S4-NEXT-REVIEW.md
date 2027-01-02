@@ -6,6 +6,8 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 |---|---|---|
 | V1 | **Canada, every live 2027 start** (5 courses) and every live 2027 fee (58 courses): right amount, year, international, not suspended | done 02 Jan 2027 13:32:21 AEDT (58 fee HOLD, 2 start PASS, 2 start HOLD, 2 withdrawn excluded) |
 | V1a | **Canada, every active course: does its own newest page take international students?** One list: course, page, words ("Open to International: No", "International Applications: CLOSED", "Available for Domestic students"), what is live. Twelve are known since 13:07. Largest institutions first, in parts of 300 pages | done 02 Jan 2027 14:06:57 AEDT (4,228 active, 783 PASS, 396 HOLD, 3,049 not judged, evidence in S4-Review outbox) |
+| V1b | **Camosun, 33 entry texts** (S4-Canada-2, B2, drafts 558 to 562): each one whole, from the course's own page, for international students. Not made by you, so you may judge them | open |
+| V1c | **College of the Rockies** (S4-Canada-3, C2): English for 9 courses by name, and the 2027/28 international first-year price at three associate degrees: is the year printed at the amount | open |
 | V2 | **Canada, live English,** the 300 courses of the largest institutions: the score against the institution's own policy for that study level. Too low first | claimed S4-Review 02 Jan 2027 14:16:18 AEDT |
 | V3 | **New Zealand, live English,** every course with a score: too low first | open |
 | V4 | **New Zealand, live fees "a year"** of courses shorter than a year, not yet read on 2 January: is it the whole price | open |
