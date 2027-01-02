@@ -12,7 +12,7 @@ The live project is the one the website, Zoho and the Portal already read. The r
 | A3 | `ReaderGate-EnglishField` | **done, 18:24:** live as 20261217231099; the four Charles Sturt cases closed with it at 18:42 | S2-Build | Fri 19:00, or after the rehearsal |
 | A4 | Test cases | **39 of 41** (S2-Acceptance, 2 Jan 11:38). Open: Victoria 118572F (after 4 January), 084198G (way of study, `Delivery-OwnPageFirst`) | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
 | A5 | Go or no go, every open fault by name | **GO, 2 Jan 14:51:** `2027-01-02/GO-NO-GO-SATURDAY-1500.md` | S2-Build | Sat 15:00 |
-| A6 | Daily start on, Federation only | off | S2-Build | Sat 18:00 |
+| A6 | Daily start on, Federation only | **on since 17:19; started by itself 2 Jan 18:00:00,** run 044532cb | S2-Build | Sat 18:00 |
 | A7 | Second run without a hand | | S2-Build-2 | Sun 18:00 |
 | A8 | Sign-off | | S2-Acceptance, Platform Admin | Mon 4 Jan 12:00 |
 
@@ -85,7 +85,7 @@ The nightly database backup holds the list of files, not the files (Supabase doc
 | C1 | Main green, no open pull request that is not held | **done:** the 7 open ones are held, for later, or (#2785) merged only with its own yes | S2-Build | hold to Sat 18:00 |
 | C2 | Edge functions live and in git | **done, 2 Jan 12:02:** nothing merged since (#2786, #2787, #2790) changed an edge function | S2-Build again after the last deploy | Sat 12:00 |
 | C3 | Merge stop | Fri 18:00, except a fault the rehearsal finds, and A3 | both build chats | Fri 18:00 |
-| C4 | Release mark: tag `v7.4.3` on the delivered commit in both repositories, with the migration head, the reader build and the rollback build in its note | no tag exists | S2-Build | Sat 18:00, after the go |
+| C4 | Release mark: tag `v7.4.3` on the delivered commit in both repositories, with the migration head, the reader build and the rollback build in its note | **commits recorded, tag not set:** Pilot `705ac3128d3c4bb465ba1052dccc899bbf1f9e76`, migration head 20261217231105, reader 24c8a16be9c8, way back 7f3a3edb9bc5. This chat's access to GitHub may not create tags; the Platform Admin can set `v7.4.3` on that commit by hand | S2-Build | Sat 18:00, after the go |
 | C5 | Admin repository: 18 old records pull requests open (3822 to 8617) | open: is the text on main, then close; if not, join it | S2-Build-2 | Sat 12:00 |
 | C6 | Old branches: about 2,000 in Pilot | list only: merged, parked, unknown. **Nothing is deleted** without the Platform Admin's own yes; parked ones are kept | S2-Build-2 | after 4 January |
 
