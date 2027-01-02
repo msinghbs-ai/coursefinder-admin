@@ -7929,3 +7929,152 @@ HANDOVER · COORD-S1 · Calgary 744 has two in-scope MEng pairs and no doubles. 
 END 03 Jan 2027 02:53:14 AEDT · rows done 3 · parked 0 · next Conestoga W3 v6.
 
 KICK-OFF 03 Jan 2027 03:47 AEDT · S4-Review · W3 Conestoga v6 first. V4–V6 done, no new W lines. Remaining open V3 next two unreviewed NZ institutions by lowest IELTS. Read only.
+
+## 03 Jan 2027 · S4-Review · release 758
+
+W3 was the last open W assignment. With V4–V6 complete, took the next two institutions in the remaining open V3 line by lowest active IELTS, alphabetical on 5.0 ties. Read-only. Used stored text matched to the cited evidence ID and hash. No new job, data, setting or publication changes.
+
+RESULT W3 · Conestoga College v6 by S4-FieldConfig · 78944a3a-99ae-4aa0-b148-2ee6b4c0118b · reader 24c8a16be9c8 · 5/5 mapping sections · 03:50–03:51 AEDT, 1 min · 8/8 two-term amounts agree, 5 source PASS / 3 HOLD. Keep v6 on HOLD under release 753.
+
+All eight copies say “2026-2027 academic year (September 2026 to August 2027)” and “International fee details (non co-op option)” for Winter 2027 and Spring 2027. Read the international column and the two tuition cells, excluding ancillary fees. Two terms in the named year, no annualisation of a single term. The job's returned fee quotes omit both the amount and international label. The printed totals alone do not clear the engine test. Live international 2026 indicative annual rows for 1097 (4f5c5b77-43db-4888-9625-d1d86d0493aa) and 0057 (8d0ae5fc-834b-48b5-be60-7e9d350abb1b) agree at CAD 15,476.78.
+
+- PASS · 1132 Software Engineering Technology (Optional Co-op) · 0d99252e-08e0-4587-b8f2-aeabb2931d64 · “2 Terms Canadian International Tuition $2749.92 $15476.78” · “Tuition $7738.39 $7738.39” · CAD 15476.78
+- HOLD · 0066 Computer Applications Development (Optional Co-op) · 361c4f0b-1bc9-4ec5-9f02-ce04d784d9b2 · “2 Terms Canadian International Tuition $4176.90 $16808.58” · “Tuition $8404.29 $8404.29” · CAD 16808.58 · Waterloo January and May 2027 show “Suspended”.
+- PASS · 1097 Computer Systems Technician - Information Technology Infrastructure and Services (Optional Co-op) · 7482e50c-7231-4e9d-a2ea-efc9774c5429 · “2 Terms Canadian International Tuition $3531.72 $15476.78” · “Tuition $7738.39 $7738.39” · CAD 15476.78
+- PASS · 0057 Computer Programming and Analysis (Optional Co-op) · c2351669-6cca-4df3-8e17-a6f225bcdc9f · “2 Terms Canadian International Tuition $2749.92 $15476.78” · “Tuition $7738.39 $7738.39” · CAD 15476.78
+- PASS · 1580 Cybersecurity Response Planning · e385befa-1f6e-49f0-9a80-2a28f7c0eb6f · “2 Terms Canadian International Tuition $7965.14 $16808.58” · “Tuition $8404.29 $8404.29” · CAD 16808.58 · January “Open Open”, May “Suspended”.
+- PASS · 1556 Payroll and Bookkeeping · e79a250d-6ecf-4c50-854e-4d172ae69c3e · “2 Terms Canadian International Tuition $2774.94 $15476.78” · “Tuition $7738.39 $7738.39” · CAD 15476.78
+- HOLD · 0965 Human Resources Management · f09d713a-5f6e-4b49-ab47-5c65f8e8e7ba · “2 Terms Canadian International Tuition $5830.32 $16808.58” · “Tuition $8404.29 $8404.29” · CAD 16808.58 · Printed 0965, not 0965C. No direct course entity or active catalogue URL tie. Confirm identity before use.
+- HOLD · 1599 Sustainable Waste Management · faea994b-838d-46ec-8151-dc9a866fb490 · “2 Terms Canadian International Tuition $5974.88 $16808.58” · “Tuition $8404.29 $8404.29” · CAD 16808.58 · Cambridge – Fountain St. January and May 2027 show “Suspended”.
+
+RESULT V3 · Ara Institute of Canterbury · existing active English rows, no draft, test job or skeleton applicable · 03:51–03:52 AEDT, about 1 min plus final checks · 106 IELTS rows on 106 unpublished courses, 17 PASS / 6 HOLD / 83 not judged. 21 of 80 distinct citations readable, 59 without accessible text. All 23 readable rows agree on the overall score. One missing band set and five identity issues.
+
+RESULT V3 · Cavalli College Limited · existing active English rows, no draft, test job or skeleton applicable · 03:52–03:53 AEDT, under 1 min · 2 IELTS rows on 2 unpublished courses, 2 PASS. Both international learner sections also allow General IELTS, PTE or Rule 22 equivalence. The IELTS results alone do not establish visa eligibility.
+
+- PASS · 2470 New Zealand Certificate in Health and Wellbeing (Level 3), Health Assistance strand · 1aeba167-4ffe-49ce-bf5f-dfb3e4ff88c6 · 5.0 / 5.0 each · 18ce8e93-ab48-459e-9f22-5e3a228654f7 · “IELTS (Academic or General) of 5.0 overall with 5.0 in each band”. Age 18+, “Hold a current New Zealand Work Visa”, interview and police checks.
+- PASS · 4108 New Zealand Certificate in Health and Wellbeing (Advanced Care and Support) (Level 4) · 94344e5d-dd63-4de2-9bdc-798fb6606673 · 5.5 / 5.0 each · c3197e3c-06a0-4a6c-9278-d9880d6d1b32 · “IELTS (Academic or General) of 5.5 overall with 5.0 in each band”. Age 18+, Level 3 Health Assistance, assessed overseas equivalent or significant experience.
+
+### Active row exceptions for COORD-S1 · Ara
+
+All NZ rows rechecked unchanged. Course publication status unpublished. No claim of website exposure. One confirmed incomplete threshold (2411) and five citation conflicts to resolve before relying on the values. Overall / minimum per band. Copy prefixes identify the cited evidence.
+
+- HOLD · 2411 New Zealand Certificate in Hairdressing (Level 3) · 4b70b84e-3164-41a9-8e8b-0856ebc95008 · IELTS 5.00 / no bands · copy 26f6f7f3-c · NZ2411 “New Zealand Certificate in Hairdressing (Level 3)” · “IELTS 5.0 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking” Missing all four 5.0 minima.
+- HOLD · CH3995 Graduate Diploma in Business Transformation and Change (Level 7) · 6f8d220e-9cc6-4043-bbb1-d98df0ca2a15 · IELTS 6.00 / 5.5 · copy fcf85616-4 · CH3995 “Graduate Diploma in Business Transformation and Strategy” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking” Code fits but title says Strategy. “Business Transformation and Change” appears as a 15-credit paper. Resolve shared citation with 5693.
+- HOLD · 5693 Graduate Diploma in Business Transformation and Strategy (Level 7) · 7534ce1b-cab2-4583-82d1-9d1d4145f0e3 · IELTS 6.00 / 5.5 · copy fcf85616-4 · CH3995 “Graduate Diploma in Business Transformation and Strategy” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking” Wrong course code. The title fits but the copy prints CH3995.
+- HOLD · 5694 Graduate Diploma in Hotel and Tourism Management (Level 7) · 72cd5155-bdd9-4b42-81c3-6c48db813f4f · IELTS 6.00 / 5.5 · copy 95752b81-8 · CH3998 “Graduate Diploma in Hotel and Tourism Management” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking” Wrong course code. The title fits but the copy prints CH3998.
+- HOLD · CH3998 Graduate Diploma in Hotel Management (Level 7) · fcafa1bf-06fd-4905-8835-1061ae672381 · IELTS 6.00 / 5.5 · copy 95752b81-8 · CH3998 “Graduate Diploma in Hotel and Tourism Management” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking” Code fits but title adds Tourism. Resolve shared citation with 5694.
+- HOLD · 3553 Graduate Diploma in Tertiary Teaching and Learning (Level 7) · bf954a2f-7bbd-4c66-9676-bd48c9fdafbd · IELTS 6.00 / 5.5 · copy 2bff5345-e · CH4057 “Graduate Diploma in Tertiary Teaching and Learning” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking” Page prints CH4057. No equivalence to 3553 proved.
+
+### Ara · matching IELTS entry requirements
+
+PASS limited to the printed score, components and named programme or strand. No extension to other pathways. NZ3423 has an international application form, but no study visa conclusion follows. All 108 NZ course international flags are unset.
+
+- PASS · 2452 New Zealand Certificate in Business (Administration and Technology) (Level 3) · 72338611-d6bb-4402-9b0c-89e19c3693fd · IELTS 5.00 / 5 · copy fdf83986-b · NZ2452 “New Zealand Certificate in Business (Administration and Technology) (Level 3)” · “IELTS 5.0 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 2863 New Zealand Certificate in Study and Employment Pathways (Level 3) · a72c376b-d815-422e-8238-4c0030f6cb5b · IELTS 5.00 / 5 · copy 45c7224e-5 · NZ2863 “New Zealand Certificate in Study and Employment Pathways (Level 3) Open Pathway” · “IELTS 5.0 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 3444 New Zealand Certificate in Beauty Therapy (Level 4) · 5f99fcd0-cef5-4e37-9630-3e500f2a421b · IELTS 5.50 / 5 · copy a9b00296-5 · NZ3444 “New Zealand Certificate in Beauty Therapy” · “IELTS 5.5 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 2101 New Zealand Certificate in Cookery (Level 4) · ab317c84-f73f-4e12-87fc-123a6523dbe5 · IELTS 5.50 / 5 · copy c3376fd7-e · NZ2101 “New Zealand Certificate in Cookery (Level 4)” · “IELTS 5.5 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 2629 New Zealand Certificate in Digital Media and Design (Level 4) · 83f10b55-dd47-4758-95af-7ce4dd470a8e · IELTS 5.50 / 5 · copy 5f18215a-5 · NZ2629 “New Zealand Certificate in Digital Media and Design (Level 4)” · “IELTS 5.5 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 2594 New Zealand Certificate in Information Technology Essentials (Level 4) · faa5f814-ee86-4d0a-bf1d-8764ee2d9a10 · IELTS 5.50 / 5 · copy 6435f694-c · NZ2594 “New Zealand Certificate in Information Technology Essentials” · “IELTS 5.5 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 3418 New Zealand Certificate in Music (Level 4) · 33dc846b-8623-401f-b7e5-7f2f002c1043 · IELTS 5.50 / 5 · copy 5f9a0f56-1 · NZ3418 “New Zealand Certificate in Music (Level 4)” · “IELTS 5.5 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 3420 New Zealand Certificate in Performing Arts (Level 4) · 1e120282-1287-42ae-a818-23122f610532 · IELTS 5.50 / 5 · copy c871b8c4-a · NZ3420 “New Zealand Certificate in Performing Arts (Level 4)” · “IELTS 5.5 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · 2596 New Zealand Diploma in Information Technology Technical Support (Level 5) · 9262ca5b-407c-4cb9-8f21-224a09bcd28e · IELTS 5.50 / 5 · copy 59125426-7 · NZ2596 “New Zealand Diploma in Information Technology Technical Support” · “IELTS 5.5 Academic 5.0 Listening 5.0 Reading 5.0 Writing 5.0 Speaking”
+- PASS · CH3988 Bachelor of Applied Management (Level 7) · 62cc4074-1933-4194-b1c4-412af58da8ab · IELTS 6.00 / 5.5 · copy 38aef6ff-4 · CH3988 “Bachelor of Applied Management” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking”
+- PASS · CH3981 Bachelor of Applied Science (Level 7) · c8555a83-6701-4b18-87e8-2d1306825f61 · IELTS 6.00 / 5.5 · copy 8306a6c5-2 · CH3981 “Bachelor of Applied Science (Human Nutrition)” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking”
+- PASS · CH3866 Bachelor of Information & Communication Technologies (Level 7) · e89a1a64-89be-428e-93d7-108887b2001e · IELTS 6.00 / 5.5 · copy 2f5ba184-7 · CH3866 “Bachelor of Information and Communications Technologies (Network Engineering)” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking”
+- PASS · CH4025 Bachelor of Sustainability and Outdoor Education (Level 7) · c446cd6b-4eea-4818-970d-9c9a264e5f80 · IELTS 6.00 / 5.5 · copy 17a3584c-9 · CH4025 “Bachelor of Sustainability and Outdoor Education” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking”
+- PASS · CH3880 Graduate Diploma in Information & Communication Technologies (Level 7) · 7ba5d700-05ec-482d-a881-14a1b36f9ff2 · IELTS 6.00 / 5.5 · copy 8929119c-7 · CH3880 “Graduate Diploma in Information and Communication Technologies” · “IELTS 6.0 Academic (no lower than 5.5 in any subtests)”
+- PASS · 2416 New Zealand Diploma in Architectural Technology (Level 6) · 1bc6c85e-4002-46dc-aec2-c7e7a57d2412 · IELTS 6.00 / 5.5 · copy 9fc1d440-e · NZ2416 “New Zealand Diploma in Architectural Technology” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking”
+- PASS · 3423 New Zealand Diploma in Audio Engineering and Production (Level 6) · 7a4607d4-630b-495a-840e-bc41910448f1 · IELTS 6.00 / 5.5 · copy 7b4c78e3-6 · NZ3423 “New Zealand Diploma in Audio Engineering and Production (Level 6)” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking”
+- PASS · 2612 New Zealand Diploma in Engineering (Level 6) · 47a75b75-3d37-4e78-b0b1-2163511e10b8 · IELTS 6.00 / 5.5 · copy ac37b295-5 · NZ2612 “New Zealand Diploma in Engineering (Level 6) (Civil)” · “IELTS 6.0 Academic 5.5 Listening 5.5 Reading 5.5 Writing 5.5 Speaking”
+
+### Ara · inaccessible cited copies
+
+No matched readable text on the cited bytes. Neither a reader's score nor the address is a substitute. The following values remain unjudged.
+
+- Not judged · 4858 New Zealand Certificate in Automotive Collision Repair (Level 3) · af1b2327-8fe1-4a10-b8a7-812a7b8d2e2a · IELTS 5.00 / 5 · copy aca700ae-5
+- Not judged · 3097 New Zealand Certificate in Automotive Engineering (Level 3) · 85b85043-8dea-493c-9d16-59f80d0b750d · IELTS 5.00 / 5 · copy 8f3920cc-4
+- Not judged · 2834 New Zealand Certificate in Construction Trade Skills (Level 3) · eff97191-19f2-439e-b936-936d0f7ad6a7 · IELTS 5.00 / 5 · copy 8f09198c-7
+- Not judged · 2849 New Zealand Certificate in Early Childhood Education and Care (Introductory Skills) (Level 3) · 2df55f24-ee50-4db2-8b80-a2bd49b855c1 · IELTS 5.00 / 5 · copy 7a7ddab7-b
+- Not judged · 4316 New Zealand Certificate in Electrical Pre-Trade (Level 3) · 66094c64-9b27-4b21-a14b-7ab11e9a1bf7 · IELTS 5.00 / 5 · copy 0577bcfa-1
+- Not judged · 2660 New Zealand Certificate in Plumbing, Gasfitting and Drainlaying (Level 3) · fbb167b7-1a55-4588-8eab-55c4a0e7af5c · IELTS 5.00 / 5 · copy a9a34ebb-c
+- Not judged · 3442 New Zealand Certificate in Skin Care and Cosmetics (Level 3) · 2a13fc16-8ed8-4c74-9361-327979ef7c2b · IELTS 5.00 / 5 · copy 1ef4e965-7
+- Not judged · 2754 New Zealand Certificate in Adult Literacy and Numeracy Education (Vocational/Workplace) (Level 5) · 1beb4fcc-6925-465f-9cfa-b8c59717e1e3 · IELTS 5.50 / 5 · copy 70a5fcab-f
+- Not judged · 1842 New Zealand Certificate in Baking (Generalist) (Level 4) · 8f030c70-5dbd-4466-9057-8910904903d2 · IELTS 5.50 / 5 · copy 3d99d48a-2
+- Not judged · 2738 New Zealand Certificate in Carpentry (Level 4) · ff3cc4d5-c445-4417-885a-96bd3df632f8 · IELTS 5.50 / 5 · copy 65eb90e6-2
+- Not judged · 2115 New Zealand Certificate in Commercial Barbering (Level 4) · 29181cad-a951-435f-a209-ac8c43d47f71 · IELTS 5.50 / 5 · copy b9eaab9d-0
+- Not judged · 2869 New Zealand Certificate in Creativity (Level 4) · a8829e2f-6981-4011-8f3b-e8937924a502 · IELTS 5.50 / 5 · copy 6d8b540b-9
+- Not judged · 3414 New Zealand Certificate in DJ and Music Production (Level 4) · de68dfeb-1183-4c42-b95f-5ec81ef86eb7 · IELTS 5.50 / 5 · copy c977df3d-b
+- Not judged · 2850 New Zealand Certificate in Early Childhood Education and Care (Level 4) · 447a06a7-03f7-47bb-863a-1fcf71515f63 · IELTS 5.50 / 5 · copy d28d2183-6
+- Not judged · 3563 New Zealand Certificate in Exercise (Level 4) · da53ff2e-a438-4393-b6e3-abb7d5cee319 · IELTS 5.50 / 5 · copy 2ab11f8b-5
+- Not judged · 2630 New Zealand Certificate in Fashion (Level 4) · bbef5d37-8483-47e9-b4c5-e33a754ba296 · IELTS 5.50 / 5 · copy 5b1f2568-7
+- Not judged · 2413 New Zealand Certificate in Hairdressing (Professional Stylist) (Level 4) · b7193bc6-75d0-47f4-ab52-fbc36ee673f0 · IELTS 5.50 / 5 · copy a8a6eced-1
+- Not judged · 2343 New Zealand Certificate in Joinery (Level 4) · 25df4891-ffcd-4397-b256-4aece4f398c7 · IELTS 5.50 / 5 · copy 7b54c2eb-f
+- Not judged · 2552 New Zealand Diploma in Applied Science (Level 5) · c97821c4-c535-408f-a50c-a67bae6aaffe · IELTS 5.50 / 5 · copy ae6bc107-7
+- Not judged · 3422 New Zealand Diploma in Audio Engineering and Production (Level 5) · 70ec00e8-385d-4c44-abc0-1be0b82b6b08 · IELTS 5.50 / 5 · copy bd6c36a5-8
+- Not judged · 3445 New Zealand Diploma in Beauty Therapy (Level 5) · 86fd6f10-4057-43d2-8ba4-106bc5631bbe · IELTS 5.50 / 5 · copy 3273b65b-9
+- Not judged · 2851 New Zealand Diploma in Early Childhood Education and Care (Level 5) · 0d455ac2-84a8-4783-a24e-4d82dfce5040 · IELTS 5.50 / 5 · copy d9b19bcd-4
+- Not judged · 2539 New Zealand Diploma in Hospitality Management (Level 5) · 129c4167-510a-411d-bdb6-f233cebbe5d4 · IELTS 5.50 / 5 · copy c09b5378-f
+- Not judged · 2740 New Zealand Diploma in Wellness and Relaxation Massage (Level 5) · 2af73d18-fc98-495e-be93-18a2ad3aa1ab · IELTS 5.50 / 5 · copy 81675dac-2
+- Not judged · CH3900 Bachelor of Architectural Studies (Level 7) · cfe7587a-5cb8-401a-bcb5-19b53a155161 · IELTS 6.00 / 5.5 · copy a6a85291-c
+- Not judged · CH3714 Bachelor of Broadcasting Communications (Level 7) · 4d0ea33c-d507-4601-b3a2-bdea8760588c · IELTS 6.00 / 5.5 · copy eaa1d5ed-8
+- Not judged · CH3756 Bachelor of Design (Level 7) · 52504d90-9158-48f0-855a-cbf0d69a2bb1 · IELTS 6.00 / 5.5 · copy 460166ac-9
+- Not judged · CH4018 Bachelor of Engineering Technology (Level 7) · 4e21435a-1a08-4216-8f0a-edf5dadae9ad · IELTS 6.00 / 5.5 · copy 3c95eeff-5
+- Not judged · OT5066 Bachelor of Engineering Technology (Level 7) · 679e7055-ef5a-4c15-a868-8f484f6c0bbc · IELTS 6.00 / 5.5 · copy b858dc00-4
+- Not judged · 3675 Bachelor of International Tourism and Hospitality Management (Level 7) · 728b7b26-4ac8-4d80-8cde-652aec8fbd8c · IELTS 6.00 / 5.5 · copy b858dc00-4
+- Not judged · 3807 Bachelor of Musculoskeletal Health (Level 7) · a2de59f1-7c68-4c73-b7b8-9ba73381dc34 · IELTS 6.00 / 5.5 · copy bda15cbc-f
+- Not judged · CH3985 Bachelor of Music (Level 7) · d58a93c7-94e2-4d97-80ed-76c1fc48fed5 · IELTS 6.00 / 5.5 · copy 2ba1e51e-e
+- Not judged · CH3972 Bachelor of Music Theatre (Level 7) · df9d1f8c-8562-4c89-a8e5-a20ef5889f7c · IELTS 6.00 / 5.5 · copy 0a3463fd-b
+- Not judged · CH3890 Graduate Certificate in Nursing (Level 7) · f8291673-d785-41a4-99a9-5fffa575b551 · IELTS 6.00 / 5.5 · copy 7ca1af52-b
+- Not judged · 3796 Graduate Diploma in Applied Management (Level 7) · dc7286cf-9221-4fc3-bfa3-21642aa49518 · IELTS 6.00 / 5.5 · copy 19df9abc-f
+- Not judged · OT5087 Graduate Diploma in Applied Management (Level 7) · e62c76a5-7267-48a3-867e-d4a99d41960a · IELTS 6.00 / 5.5 · copy 19df9abc-f
+- Not judged · 3755 Graduate Diploma in Construction Management (Level 7) · 1a60e556-e126-4c99-ade6-1588b74cae81 · IELTS 6.00 / 5.5 · copy a28285c3-2
+- Not judged · CH3996 Graduate Diploma in Event Management (Level 7) · 878b6baa-4078-44de-b0cd-88d35a74c262 · IELTS 6.00 / 5.5 · copy 8f36bb55-4
+- Not judged · CH3999 Graduate Diploma in Human Resource Management (Level 7) · 49df2156-0d71-4c55-8d45-ab98be69fbb5 · IELTS 6.00 / 5.5 · copy 5e6c83b2-e
+- Not judged · CH3700 Graduate Diploma in Laboratory Technology (Level 7) · 629b9fb7-fb80-48ec-97bc-6abb236da82b · IELTS 6.00 / 6 · copy 5c44bcdc-0
+- Not judged · CH4003 Graduate Diploma in Marketing and Sales (Level 7) · 78571d86-c625-4460-9320-488d541018a8 · IELTS 6.00 / 5.5 · copy 7c322820-8
+- Not judged · CH4001 Graduate Diploma in Operations and Production Management (Level 7) · 61dff1d3-4d41-4d40-923f-1fdfa402d18b · IELTS 6.00 / 5.5 · copy e72190ac-a
+- Not judged · CH4002 Graduate Diploma in Project Management (Level 7) · d62ecf44-31f5-49b4-be98-5b7c7333e025 · IELTS 6.00 / 5.5 · copy 5e8c1231-f
+- Not judged · 3756 Graduate Diploma in Quantity Surveying (Level 7) · f88b0021-dd7c-4b56-81bb-788fe4265cdd · IELTS 6.00 / 5.5 · copy d894ecde-e
+- Not judged · 3069 Graduate Diploma in Supply Chain Logistics (Level 7) · 89621fc7-5bc7-4ada-8fe9-20a7446e5922 · IELTS 6.00 / 5.5 · copy 0a72fe9e-4
+- Not judged · CH4032 Graduate Diploma in Sustainability and Outdoor Education (Level 7) · 2d4781ac-a448-48b4-aa2e-be7ef74a48e5 · IELTS 6.00 / 5.5 · copy dc29c069-9
+- Not judged · 3837 New Zealand Diploma in Cybersecurity (Level 6) · 3ab45bb4-ec29-4b65-b110-0ed5b5ab1325 · IELTS 6.00 / 5.5 · copy e53f0167-5
+- Not judged · 2741 New Zealand Diploma in Remedial Massage (Level 6) · addd5ccd-6c8d-4500-91ba-f818408bc794 · IELTS 6.00 / 5.5 · copy 69cade94-b
+- Not judged · CH3757 Bachelor of Medical Imaging (Level 7) · b5587f50-f234-4c63-baf2-5d33f499c207 · IELTS 6.50 / 6.5 · copy 85148d5e-c
+- Not judged · 3109 Bachelor of Social Work (Level 7) · 3ef23fe6-05e3-4494-b3ac-f3ad5613d7fe · IELTS 6.50 / 6.5 · copy 3114208c-1
+- Not judged · 4024 Graduate Certificate in Building Information Modelling (Level 7) · 2431e7a7-d682-4070-91b8-ba63a8335498 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 4323 Graduate Certificate in Business Management (Level 7) · 81e6041c-4548-4d2c-b888-f52da2423827 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · CH3993 Graduate Diploma in Accounting (Level 7) · cdab9cc1-5391-4164-b462-c5093aa8b3a6 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 4023 Graduate Diploma in Building Information Modelling (Level 7) · 8500542f-82eb-4b7c-b9a4-1ecd12f42023 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · CH3994 Graduate Diploma in Business Information Systems (Level 7) · fc077d15-f4e5-4713-9ee4-ca35e9a11589 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · CH3997 Graduate Diploma in Food and Beverage Management (Level 7) · d8431f45-9fb8-4f61-b4c4-51e5898cfada · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 2831 Graduate Diploma in Hospitality Management (Level 7) · ae295f64-a99e-4fa1-ac16-bf11ef15c2e8 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · CH4000 Graduate Diploma in Innovation and Entrepreneurship (Level 7) · 492c6480-2964-442f-a96a-832bd8ed09c4 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 3081 Graduate Diploma in Nursing (Level 7) · 62ff963b-07c0-4120-9538-7715bc38ec67 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 3067 Graduate Diploma in Personal Financial Planning (Level 7) · 4d93bc01-d6b3-48bd-aaf4-ef0a80cdd7c0 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 3068 Graduate Diploma in Retail Management (Level 7) · 04570d47-3844-4a4a-bc75-aa9a6e538728 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · CH4004 Graduate Diploma in Sport Management (Level 7) · 1a0adb8a-e7e5-4214-bc9c-c761eba38c4e · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · CH4005 Graduate Diploma in Strategic Management (Level 7) · 84528cbe-f22b-4c06-8514-9393c1ebcf0d · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · CH4006 Graduate Diploma in Tourism Management (Level 7) · 56d09e65-3e31-49d4-9b0c-33129e79f438 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 2519 Master of Applied Management (180) (Level 9) · f74b7933-1636-4425-98ac-ce3313225734 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 4121 Master of Applied Management (240) (Level 9) · f04003f3-52f7-44a3-88de-5595ed05bad0 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 4140 Master of Creative Practice (Level 9) · 3c480a14-adbe-468b-837a-4e8fdbd678c2 · IELTS 6.50 / 6 · copy bd691e21-c
+- Not judged · 4159 Master of Health Science (Level 9) · 73ad5384-320d-46bf-87f5-1c7bc41f7810 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 2813 Master of Health Science (Level 9) · 593b18c4-8171-4536-ab04-d41847a3f1a0 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · HB3911 Master of Nursing (Level 9) · 8b178659-886a-4866-8360-9e8843b8eb32 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 3860 Master of Sustainable Practice (Level 9) · 50316418-00ff-4da1-9ed8-3ae7e0e3f48b · IELTS 6.50 / 6 · copy 700e62a0-6
+- Not judged · 5354 New Zealand Diploma in Enrolled Nursing (Level 5) · 43fc4f38-ff96-4500-9f84-bb02ebbf2c0f · IELTS 6.50 / 6.5 · copy dbbb9cad-0
+- Not judged · 2889 New Zealand Diploma in Enrolled Nursing (Level 5) · e0568fe7-ebf7-4518-ac94-bd782afc3c18 · IELTS 6.50 / 6.5 · copy dbbb9cad-0
+- Not judged · 2527 Postgraduate Certificate in Applied Management (Level 8) · b4c02fd9-2879-4915-a9e1-a5b71a84747a · IELTS 6.50 / 6 · copy bfd5441b-f
+- Not judged · HB3963 Postgraduate Certificate in Health Science (Level 8) · b568867e-d59d-44ac-a117-8f6ac60147d6 · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 3842 Postgraduate Certificate in Professional Supervision (Level 8) · ace89fe5-180c-4070-b3ab-3986224834ad · IELTS 6.50 / 6 · copy 2e6cc854-4
+- Not judged · 3862 Postgraduate Certificate in Sustainable Practice (Level 8) · 7671af94-f9a4-422b-aa0b-376ad246ec59 · IELTS 6.50 / 6 · copy 132b9479-a
+- Not judged · 2520 Postgraduate Diploma in Applied Management (Level 8) · 631a00e3-5924-4851-85ed-fcaad764607e · IELTS 6.50 / 6 · copy 567d97a7-d
+- Not judged · 4102 Postgraduate Diploma in Creative Practice (Level 8) · 253e3077-71cd-443b-8220-b756b24c1d17 · IELTS 6.50 / 6 · copy 4c1ba77a-3
+- Not judged · HB3849 Postgraduate Diploma in Health Science (Level 8) · 384b5e6f-4cfc-4746-9a1d-b5f62e59464d · IELTS 6.50 / 6 · copy b858dc00-4
+- Not judged · 3729 Postgraduate Diploma in Osteopathy (Level 8) · e4a0d9ba-4cd1-4084-973c-6e000529b222 · IELTS 6.50 / 6 · copy 8ef0007a-d
+- Not judged · 3861 Postgraduate Diploma in Sustainable Practice (Level 8) · 82d97137-8757-47d7-81a2-098113e751c3 · IELTS 6.50 / 6 · copy 37e20745-c
+- Not judged · CH3991 Bachelor of Midwifery (Level 7) · dbf0c6e5-9164-4c0b-8713-4993d56ca14c · IELTS 7.00 / 6.5 · copy d421eeb6-5
+
+HANDOVER · COORD-S1 · Keep Conestoga 0066 and 1599 suspended for the named intakes, confirm 0965 separately from 0965C and retain the v6 quote hold. Refer Ara 2411 to S2-Acceptance for all four 5.0 minima. Resolve 5693/CH3995, 5694/CH3998 and 3553/CH4057. Obtain readable text for the 59 Ara copies identified above. S2-Acceptance has precedence.
+
+END 03 Jan 2027 03:53:53 AEDT · rows done 3 · parked 0 · next Crown Institute of Studies Limited V3 unless a newer COORD-S1 line takes priority.
