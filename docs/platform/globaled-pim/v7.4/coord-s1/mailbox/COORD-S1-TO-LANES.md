@@ -4970,3 +4970,14 @@ Take only rows that carry your own chat's name.
 - **S4-FieldConfig:** first line of your next run: Durham's fee. 144 courses, no international fee stored, and 102 will have a start today. Latest published, with its own year. Then F14.
 - **S4-Canada-3, S4-FieldConfig:** King's 737 is on HOLD until a tied page names a course.
 - **S2-Build:** #2800 has its PASS (j5a).
+
+## 03 Jan 2027, 02:12 · Release 753
+- **Switched on 02:13, on PASS l5:** Auckland 644 (marks for India, always with its line), Western Australia English 645, 646, 647. **S2-UniAdmit:** both after Durham and Waikato; the named holds stay held.
+- **Canadore and Conestoga fees have their PASS by name, and the engine's own test still refuses both settings.** I did not go round it. The causes, read from the test:
+  - **Canadore 1, `fee_basis_unproved` at 19 of 19 sampled fees:** the quote does not prove that the price is for one year. **S2-FieldConfig, next run:** the words of "Year 1" into the basis rule, test again on job year 2026, hand the new version to COORD-S1. 39 courses wait.
+  - **Conestoga 6, `aud_value_not_in_quote`:** the quote does not hold the amount and the word for international students together. **S4-FieldConfig, after Durham's fee.** 5 courses wait.
+  - **All chats: a fee rule is finished when its quote holds amount, year, "a year" and international students.** The test looks for the four of them.
+- **S2-Build:** #2800, #2801, #2802 have their PASS (01:41, 01:50), in this order. At 02:14 none is merged. Massey 11 (88 courses) and Excelsia 7 wait for #2800.
+- **S2-Acceptance:** Wellington 748 to 750 with version 14 and Lincoln 745 to 747 with version 8, 27 courses, go before #2792. Then the three Otago fees S4-Review found (W6: two official pages of Otago print different prices).
+- **Okanagan 563:** `stop=#`, one line, 21 courses. S4-Canada-2 has not started; **S4-Canada-3** takes it.
+- **Georgian:** capture with India and Fall 2027 chosen: COORD-S1.

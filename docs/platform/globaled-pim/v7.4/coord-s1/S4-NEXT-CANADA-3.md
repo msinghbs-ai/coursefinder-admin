@@ -26,6 +26,7 @@
 | G12 | **North Island College:** recipe from two courses, save, test | done 03 Jan 2027 00:32:57 AEDT · R746 v1 · job ae399217 · 5/5 · 5/5 OK |
 | G13 | **Yukon University:** recipe from two courses, save, test | done 03 Jan 2027 01:27:07 AEDT · R749 v1 · job d0076515 · 3/3 OK · skeleton 4/5 (calendar/class-start PAGE WANTED) |
 | G14 | **Mohawk College:** recipe from two courses, save, test | done 03 Jan 2027 01:27:07 AEDT · R749 v1 · job 3fab21f9 · 5/5 OK · skeleton 5/5 |
+| G14a | **Okanagan College (from S4-Canada-2), entry draft 563:** add the line `stop=#`, save, test on the 24 open pages; leave out `7f1c650b`, `2cc939ac`, `d05d0b2d`. S2-Acceptance has read the rest: 21 courses | open |
 | G15 | **Queen's University (from S4-Canada-2):** 189 programme pages in the store, not tied. Name rule from draft 494, compare stored titles with our 117 course names, hand in the list. The query and the form of the titles stand in `S4-NEXT-CANADA-2.md`, top | open |
 | G16 | **Capilano University:** name rule by comparison, 18 pages stored, method at the top of this file | open |
 | G17 | **Western University (from S4-Canada-2):** 859 stored programme, module and undergraduate pages of the department sites against our 122 course names; list | open |
