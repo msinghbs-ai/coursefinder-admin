@@ -4,7 +4,7 @@
 
 | # | University and step | State |
 |---|---|---|
-| Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-NewZealand 02 Jan 2027, 22:18:46 AEDT |
 | Y2 | **Tai Poutini Polytechnic:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
