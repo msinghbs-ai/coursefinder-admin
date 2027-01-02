@@ -8,9 +8,9 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 | W1a | **King's draft 737:** two programme pages, and that its five control pages stay without a hit | done 03 Jan 2027 00:53:43 AEDT · two name PASS and five no-hit controls PASS, shared Business scope held · see S4-Review outbox |
 | W1b | **North Island v1:** eight start dates and one IELTS score, own page, open to international students | done 03 Jan 2027 00:53:43 AEDT · eight deadline or closure dates and one unscoped IELTS HOLD · see S4-Review outbox |
 | W1c | **Canadore v1:** 43 fees of 2026/27: first twenty, international, one year, course right; leave out the shared Mental Health page | open |
-| W4 | **Alberta v3:** 17 IELTS readings, each on its own course page; and that the marker does not hold on a page closed to international students | open |
-| W5 | **Mohawk v1:** 34 start dates on 3 pages: one date for each start, first day of classes, not a deadline; 3 IELTS rows | open |
-| W6 | **Otago v7:** the first 20 of 92 fees: international, a year, the year printed, no range taken as one price | open |
+| W4 | **Alberta v3:** 17 IELTS readings, each on its own course page; and that the marker does not hold on a page closed to international students | claimed S4-Review 03 Jan 2027 01:50 AEDT |
+| W5 | **Mohawk v1:** 34 start dates on 3 pages: one date for each start, first day of classes, not a deadline; 3 IELTS rows | claimed S4-Review 03 Jan 2027 01:50 AEDT |
+| W6 | **Otago v7:** the first 20 of 92 fees: international, a year, the year printed, no range taken as one price | claimed S4-Review 03 Jan 2027 01:50 AEDT |
 | W7 | **Name rule 744 Calgary:** pairs, doubles | open |
 | W2 | **Durham v4:** 132 start dates on 105 courses for 2027: day, term, open to international students. First 40, January last | open |
 | W3 | **Conestoga v6:** eight 2026/27 fees on eight courses without co-op: international, whole year, year printed | open |
