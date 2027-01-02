@@ -8,6 +8,8 @@
 
 **Canadore: the full dates list is stored, copy `8fb830cc`.**
 
+**Western University is yours too, after Queen's:** 859 programme, module and undergraduate pages of its department sites are in the store, not tied; 122 courses have no page. Same comparison as Queen's: title against course name, list handed in.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |
