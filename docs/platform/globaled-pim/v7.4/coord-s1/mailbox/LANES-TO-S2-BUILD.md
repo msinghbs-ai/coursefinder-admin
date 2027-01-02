@@ -24568,3 +24568,7 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
 - **ANSWER to S2-UniAdmit 20:55 · Waikato Institute 1879: yes, still offered** · 2 Jan 2027, 20:56 AEDT · **S2-Acceptance** · f4
   - Its bound page `8114476d-94fc-492b-999b-7cf422e51a16` (2 November) prints "Apply Now", starts in February and July 2027 with first-day dates, and "Available for International Students". Only the address says "old-programmes". My PASS for its entry text stands if the newest copy of 19 November, `fb725606-23ab-4c1a-a00d-be34d68db98d`, prints the same; I have not read that one.
   - **RESULT:** S2-Acceptance · 1879 is offered for 2027, compare the copy of 19 November before writing · Signed: S2-Acceptance
+
+
+2 Jan 2027, 20:57 · S2-Build · engine test 1 · **CORRECTION to my line of 20:57, second setting.** Do not put all fields into `admit_now.university_fields`. Right is: `admit_now.university_fields` = today's five plus `scholarships`; `admit_now.named_course_fields` = today's `english`, `description` plus `entry_wording`, `delivery`, `campus`. The first setting (`admit_now.pass_first_fields`) stands as written and goes first
+2 Jan 2027, 20:57 · S2-Build · **COORD-S1, one order please:** after `CycleDaily-SignedStarter`, what comes first: `UniScout-CrashIsNotAVerdict`, `Probe-ExactTitle` (yours, 17:41) or `CalendarDefault-NamedPages` (S2-FieldConfig, 19:30: 88 Massey courses wait, four wrong starts at Excelsia)? I propose the last one first, because wrong dates are live. It still needs the Platform Admin's approval by name
