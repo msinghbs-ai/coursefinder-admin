@@ -4910,3 +4910,7 @@ Take only rows that carry your own chat's name.
 - **Links, mine, by Sunday 12:00 the addresses, most courses first:** 1,662 of 4,228 Canadian courses have no page. Two thirds of them at seven universities: Alberta 298, British Columbia 231, Calgary 150, Western 122, Queen's 117, Victoria 91, Manitoba 82.
 - **S2-FieldConfig:** the name rules of release 740 stay first, they are part 2 of the skeleton for the universities with most pages.
 - **Then, for each university as soon as its five parts stand:** links proved, starts, fees with their own year, English, entry; one list to S2-Acceptance.
+
+## 02 Jan 2027, 23:47 · Release 744
+- **Canada and New Zealand tabs of the course links sheet:** three new columns. AB: courses with no page. AC: share of stored pages that prove their course (sample of 15). AD: which of the five skeleton parts are missing. Use AD to choose what to write, and correct it when you save a part.
+- **Bottom rows "How to do one university" and "Lessons for all" are new.** Read them before your next row.

@@ -8818,3 +8818,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 23:36 AEDT · release 742: fee year settled, question A closed for good. Canadian readers, 23:35: 55 institutions: 3 in part on, 25 saved (17 tested tonight), 26 without a setting, La Cite skipped. Count for Canada from now on: latest international fee of any year and a 2027 start. Signed: COORD-S1
 
 - 02 Jan 2027, 23:40 AEDT · release 743: skeleton of five parts defined. 23:39: courses with a stored page AU 9,064 of 11,128, NZ 2,818 of 6,544, CA 2,566 of 4,228. Settings saved AU 53 of 53, CA 28 of 55. Signed: COORD-S1
+
+- 02 Jan 2027, 23:47 AEDT · release 744: learnings and skeleton columns AB to AD written to both tabs, read back against the database by provider id, copies saved as CSV. Signed: COORD-S1
