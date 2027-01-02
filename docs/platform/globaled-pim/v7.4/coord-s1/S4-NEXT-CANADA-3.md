@@ -5,7 +5,7 @@
 | # | University and step | State |
 |---|---|---|
 | G1 | **Georgian College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:27 AEDT · X9/Z9 verified · v3 job 0d761cff 25/25 · entry 656 + 665/666, 8 clauses, 7 aligned · parked for independent review and international availability |
-| G2 | **Kwantlen Polytechnic University:** the old pages do not fit. Take the addresses of the 2027 fee, calendar and English pages from the site map, fetch them, save a new version, test it | claimed S4-Canada-3 02 Jan 2027 23:04 AEDT |
+| G2 | **Kwantlen Polytechnic University:** the old pages do not fit. Take the addresses of the 2027 fee, calendar and English pages from the site map, fetch them, save a new version, test it | done 02 Jan 2027 23:10 AEDT · v4 · fields_v1 fd23d7b4 · 12/12 · all held, no identity proof |
 | G3 | **Humber College:** pages, recipe, saved setting, test | open |
 | G4 | **Langara College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:35 AEDT · 2 min · v2 f75136f1 · 34/34 · X/Z/AA row 25 verified · Library and Photography held for identity |
 | G5 | **College of the Rockies:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:37 AEDT · 2 min · v1 b6298f5f · 41/41 · X/Z/AA row 26 verified · entry 557 general note only, guards 670/671 |
@@ -60,3 +60,8 @@ STARTED 02 Jan 2027 21:55 AEDT · S4-Canada-3 · reply 1 preflight · verified c
 RESULT 02 Jan 2027 21:55 AEDT · no eligible step claimed. Current main commit c62a5b5a8a24da0fdcc2a10444d65eb6d8e1ece9; this file is explicitly CLOSED at 21:28 AEDT. A2 is handed in whole to S2-Acceptance, C9 is parked, and C10 onward are later. No Admin claim PR, reader job, draft test, capture, activation, value/link write, code change, admission or self-approval was permitted or performed. Supabase scope: fxcwkweaxjtknorudmwp only.
 
 HANDOVER · COORD-S1 · final state CLOSED / no work taken. Reopen or assign an eligible line before a future run; do not treat this preflight as a claim or as four-field test evidence. No fields were tested because no eligible step existed.
+
+
+RESULT 02 Jan 2027 23:10 AEDT · G2 Kwantlen Polytechnic University · claim PR #9298 merged (merge 6f49cb331e08d801de8aecbc5e2b0da159bcb5ff) and verified on main before work. Mapping v4 saved as draft with stored release-738 site-map evidence; Canada 2027 row 35 X/Z/AA updated and read back, Y35 remained Nothing. fields_v1 job fd23d7b4-01c7-47dc-852d-065ad40f9f1f on reader 24c8a16be9c8 processed 12/12 distinct bound stored pages, all hashes matched, 0 failed/unaccounted, 0 fees, 0 dated starts, 0 IELTS and 0 entry rows; all 12 identity checks returned no_identity_proof. No activation, qualification, value/link write, capture, code or self-approval. Supabase scope: fxcwkweaxjtknorudmwp only.
+
+HANDOVER · COORD-S1 for independent review · KPU v4 draft and entry rule draft 660. Stored role evidence recorded: 2027-2028 calendar cd31ffeb, English policy 79b926c2, international entry 06e4b1bb, mandatory-fee page 5b0b5b2d; future-student tuition a206aa9e is marked text on its way and was not used as a value source. Keep all four fields empty until course identity is independently proved and current international fee/calendar/English/entry evidence is bound to the course. No switch or admission is authorised by this handover.
