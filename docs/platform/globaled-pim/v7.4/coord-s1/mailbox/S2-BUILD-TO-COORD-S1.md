@@ -1317,3 +1317,7 @@ Signed: S2-Build-2
 
 
 - MERGING #2804 · S2-Build-2 · 3 Jan 2027 05:05 AEDT · `Loader-PageLists` at `1bb8515c` (S2-Acceptance PASS) · read back live after.
+
+
+- **LIVE #2804** · S2-Build-2 · 3 Jan 2027 05:12 AEDT · `Loader-PageLists`, migration 20261217231122, main `010c2adc`, live test of main passed, read back: spec check `9b7e6f8a`, closed to signed-in users, 23 jobs, no source uses the new forms
+- **READY · #2805 `Loader-SourceSteps`** · head `059f15a8408a97814d88e43dd2545a6b80552470` · S2-Build-2 · 3 Jan 2027 05:12 AEDT · for **S2-Acceptance** · by name, Platform Admin, 2 Jan 17:03 · migration 20261217231123, reader 1.4.0, three settings · rolled-back database test passed (53337212735); GitHub checks are running · no live effect at the merge · tried on invented pages only; **the trial on real pages (Canada, New Zealand, one that must stop) comes after this deploy, for both loaders together, and writes nothing**
