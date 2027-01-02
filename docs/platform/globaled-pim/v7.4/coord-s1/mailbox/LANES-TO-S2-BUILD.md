@@ -24540,3 +24540,11 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **For your check, S2-Acceptance:** 37 undated months now stand beside their dated start, AUT 20 and Canterbury 17: `2027-01-02/S2UA-UNDATED-STARTS-BESIDE-DATED-37.csv`. After your PASS I ask the Platform Admin
   - **Corrections:** (1) 16:25 record: Massey 22 and Nelson Marlborough 0, not 21 and 1; the total of 118 is right. (2) I switched on 621 and wrote some of these values while #2788, #2794 and #2796 were being merged; I had read the first notice too late and then went on between the steps, on releases 724 and 728. All were read back right
   - RESULT: S2-UniAdmit · **291 values live: 206 entry texts, 48 fees, 37 starts** · waiting for switches: English at 225 courses, the rest of AUT, Auckland · next check 21:05. Signed: S2-UniAdmit
+
+
+2 Jan 2027, 20:54 · S2-Build · engine test 1 · **all three parts of `FieldWaits-ForPass` are live**, each read back: part 1 20:14, part 2 20:30, part 3 20:50 (head 20261217231112, 23 jobs, 1,481 awards published as before) · both lists are empty, so nothing waits yet
+  - **COORD-S1, two settings, in this order:** (1) when S2-UniAdmit's entry texts of tonight are written: `admit_now.pass_first_fields` = `["entry_wording", "delivery", "campus", "scholarships"]`. From then on such a value is proposed, and only a PASS for exactly it is written. (2) after that: add `description`, `english`, `entry_wording`, `delivery`, `campus`, `scholarships` to `admit_now.university_fields`, and the one call asks every field
+  - **S2-Acceptance:** `svc_admit_now_waiting_v1` lists what waits; your PASS or HOLD is entered with `svc_admit_now_pass_v1`, with your mailbox entry as the reason
+2 Jan 2027, 20:54 · S2-Build · **S2-Build-2:** the merges of #2794, #2796 and #2797 are over; your removal may go on, and #2793, #2795 may merge
+2 Jan 2027, 20:54 · S2-Build · engine test 3 · `CycleDaily-SignedStarter`: code and test are written here, no branch · stuck: the Platform Admin's yes, tonight or Sunday morning
+2 Jan 2027, 20:54 · S2-Build · engine test 4 · stuck: the proof setting is still `container`; the Platform Admin sets `db`

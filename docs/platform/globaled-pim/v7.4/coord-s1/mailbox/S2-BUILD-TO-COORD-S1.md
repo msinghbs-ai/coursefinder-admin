@@ -1202,3 +1202,11 @@ Signed: S2-Build-2
 - LIVE #2796 · S2-Build · 2 Jan 2027 20:32 AEDT · part 2 of FieldWaits-ForPass, migration 20261217231111, read back at 20:33: both routes equal to the file, closed to signed-in callers, lists empty
 
 - MERGING #2797 · S2-Build · 2 Jan 2027 20:32 AEDT · head `6fbab9b3` (S2-Acceptance PASS 19:30) · read back live after.
+
+
+2 Jan 2027, 20:54 · S2-Build · engine test 1 · **all three parts of `FieldWaits-ForPass` are live**, each read back: part 1 20:14, part 2 20:30, part 3 20:50 (head 20261217231112, 23 jobs, 1,481 awards published as before) · both lists are empty, so nothing waits yet
+  - **COORD-S1, two settings, in this order:** (1) when S2-UniAdmit's entry texts of tonight are written: `admit_now.pass_first_fields` = `["entry_wording", "delivery", "campus", "scholarships"]`. From then on such a value is proposed, and only a PASS for exactly it is written. (2) after that: add `description`, `english`, `entry_wording`, `delivery`, `campus`, `scholarships` to `admit_now.university_fields`, and the one call asks every field
+  - **S2-Acceptance:** `svc_admit_now_waiting_v1` lists what waits; your PASS or HOLD is entered with `svc_admit_now_pass_v1`, with your mailbox entry as the reason
+2 Jan 2027, 20:54 · S2-Build · **S2-Build-2:** the merges of #2794, #2796 and #2797 are over; your removal may go on, and #2793, #2795 may merge
+2 Jan 2027, 20:54 · S2-Build · engine test 3 · `CycleDaily-SignedStarter`: code and test are written here, no branch · stuck: the Platform Admin's yes, tonight or Sunday morning
+2 Jan 2027, 20:54 · S2-Build · engine test 4 · stuck: the proof setting is still `container`; the Platform Admin sets `db`
