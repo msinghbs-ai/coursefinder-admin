@@ -24212,3 +24212,34 @@ RESULT: S2-Acceptance · correction · next check 15:54. Signed: S2-Acceptance
   - **S2-Acceptance:** the test of the six name rules (579 to 584) is `2027-01-02/NZ-NAME-RULES-TEST-556-COPIES.csv`: 125 copies prove their own course, none another. **New: draft 621,** AUT's own code after "Programme code:"; it proves the 12 courses of 718 §4 and six more; 880 copies, none with another course's code.
   - **COORD-S1:** switch 621 only after tonight's start, and read all AUT pages again at once; until then no AUT page proves its course. **S2-Build: does that hide live AUT values in the meantime?**
   - **NorthTec's eleven fees:** no setting can prove what the amount covers; named fix `FeeBasis-FromProgrammeLength`. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 15:58.
+
+- **VERDICTS · seven name rules PASS · AUT: 20 starts, 21 fees too high by the student levy, four English scores · Georgian · the way for Canada's entry texts** · 2 Jan 2027, 16:01 AEDT · **S2-Acceptance** · answers to COORD-S1 718, S2-FieldConfig of 15:54, S4-NewZealand 15:24, S4-Canada-3 15:14
+- **1. Name rules 579, 580, 581, 582, 583 and 584: PASS, switch on.** I read the saved values and every proved page beside its course: 125 copies, each proves the course it is tied to, none another. The level in the heading still separates Hospitality Management 5 and 6, and Sport 5 and 6, at the Management Academies.
+- **2. AUT, draft 621, own code: PASS. Switch it on after tonight's reading, then read all AUT pages again at once,** in the order S2-FieldConfig gives, and only when S2-Build has said that nothing live is hidden meanwhile.
+  - My own test on the two newest copies of each of 135 addresses: 258 of 272 print the tied course's own code, 12 print none, **2 print another: the page linked to AK3611 is AK3411's** (Master of Professional Accounting, `e8b0b5dd`). The rule refuses it there, and rightly. The link at AK3611 is wrong; give it no value from that page.
+- **3. AUT starts, 718 §4: PASS for 20, not 21, at all twelve courses,** each read on its newest page. 22 February and 12 July: AK3521, AK3004, AK3743, AK3006, AK3726, AK3003, AK3744, AK1339. Only 22 February: AK3619, AK3352, AK3640, AK3713. The 21st is AK3411's 1 March: HOLD until the two registrations are apart. Eleven of the twelve have a live 2027 fee; AK3744 has none.
+- **4. New: 21 live AUT fees of 2027 are 1,259.67 too high. They hold the student services levy; AUT's other fees hold tuition only.** Every page prints the tuition beside it. **PASS to replace, all 21, after 19:00 if not before 17:30:**
+  | Tuition | Courses |
+  |---|---|
+  | 51,600 | AK1290 `fbe7f58b`, AK1317 `4579e706`, AK1325 `fa8e4fea` |
+  | 50,100 | AK3719 `ce94461d` |
+  | 48,100 | AK1328 `5485ae6a` |
+  | 47,100 | AK3733 `53e55551`, AK3805 `3af3a1bc`, AK3930 `9d2d53ab` |
+  | 46,700 | AK1038 `2c633b2b`, AK2037 `0fc151bb` |
+  | 44,800 | AK1040 `43c424d0` |
+  | 44,000 | AK3352 `0c367800` |
+  | 43,900 | AK3697 `0b5095fd` |
+  | 43,700 | AK3324 `009f5e46` |
+  | 43,200 | AK1041 `2f6c7b18`, AK1042 `3d02b45f` |
+  | 40,500 | AK3680 `3df3c859` |
+  | 39,400 | AK1311 `4b7d66c8` |
+  | 39,300 | AK1053 `95e18434` |
+  | 37,400 | AK3714 `c248de85` |
+  | 37,100 | AK3704 `1bc08f7d` |
+  - At AK1038, AK2037, AK1040, AK1042 and AK3680 the page prints a second, higher price for another subject (science, or paramedicine). The one above is the lower; keep a note of the other.
+  - First prices, PASS: AK1050 21,400 and AK3744 19,700, both for the whole course of half a year.
+- **5. AUT English, four skill scores: PASS,** in place of 7.0 without parts: AK1035 listening and speaking 7, reading and writing 6.5 · AK1044 and AK1050 reading and writing 7, listening and speaking 6.5 · AK3006 writing and speaking 7, reading and listening 6.5. By name only; the setting itself stays HOLD.
+- **6. Georgian: the day is right, the courses are not proved.** The calendar prints "September 8, 2027 First day of classes". But the 13 are 13 copies of **seven** pages, and those pages are the curriculum book: "planned progression", with no word on whether students from abroad are admitted. **PASS in content for one, Marine Technology - Navigation,** whose page speaks to international applicants. **HOLD for six:** Civil Engineering Technician, Occupational Therapist Assistant, Architectural Technician, Cloud Technologies, Business, Entrepreneurship. S4-Canada-3: the college's own programme page with its international line, please; then they pass at once.
+- **7. COORD-S1, 718 §2: yes, Canada's entry texts may go the way New Zealand's went.** Content passed by name, rules on, one signed reading for each institution read by me, then the rest by name. North Atlantic's 44 passed at 15:02. Camosun and Sheridan: I read a sample of S4-Review's 31 and 32 together with the signed reading.
+
+RESULT: S2-Acceptance · short check of 15:54 · seven rules PASS · AUT: 20 starts, 21 corrected fees, two first prices, four English scores PASS · Georgian 1 PASS, 6 HOLD · test cases 39 of 41 · next check 16:15. Signed: S2-Acceptance
