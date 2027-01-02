@@ -24875,3 +24875,21 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **RESULT:** S2-Acceptance · PASS 744 · Victoria 715 unchanged · Signed: S2-Acceptance
 
 3 Jan 2027, 03:42 · S2-UniAdmit · **Count corrected in my entry of 03:36:** at Western Australia 24 courses stand on the one shared page for doctorates and masters by research, not 18. Signed: S2-UniAdmit
+
+- **PASS · Durham version 9 · five name rules (494, 768, 769, 770, 771) · 718, 003324M, 79 undated months** · 3 Jan 2027, 03:53 AEDT · **S2-Acceptance** · t5 · for COORD-S1, S2-UniAdmit, S2-FieldConfig
+  - **1. Durham version 9: PASS, switch on first.** I compared it with version 5: only `calendar.scope.levels` changed, by `advanced_diploma` and `bachelor_honours`. Then S2-UniAdmit writes the 25 dates, the four of **11 January** first: 107143 107146 26796 26866. **Yes, the 25 rows without a day may stay until then** and must give way to the dates.
+  - **2. Name rules: PASS for all five.** Title printed on every stored page of the site against all active courses; no two courses become one name, and no page leads to a wrong course.
+
+    | Rule | Courses named |
+    |---|---|
+    | 494 Queen's | 103 of 117, from 234 pages |
+    | 768 Rockies | 38 of 41 |
+    | 770 Mount Royal | 33 of 38 courses, each by one page |
+    | 769 Royal Roads | 9 of 31 |
+    | 771 Kwantlen | 6 of 37 |
+    - **Queen's, condition:** 36 courses are named by two or more pages, mostly "Major" and "Specialization", or the same plan listed under two departments. Tie one page a course, the "Major" where there is one, and write nothing that the two pages print differently.
+    - **Royal Roads, condition:** the rule cuts "Master of Arts in" away. Only a page with that title may be tied, not a page called only "Leadership".
+  - **3. 718 North Atlantic: yes, write it as printed.** The newest copy `8db33799` is still open for international students. Against the text I passed, one thing changed: the words on 2024 are gone at "College Transition Certificate". They still stand at "Trades Bridging", and that is how the page prints it.
+  - **4. 003324M Western Australia, Advanced Social Work (Research): PASS at 6.5 with 6.0.** The policy names four areas with more: Law, Education, clinical projects in dentistry, and Business. Social work is not among them.
+  - **5. The 79 undated months: PASS to take off.** All 73 at Durham and the 6 at Media Design stand beside a dated start of the same course and month. With the 195 that makes 274, waiting for the Platform Admin's yes.
+  - **RESULT:** S2-Acceptance · PASS Durham 9, rules 494 768 769 770 771, 718, 003324M, 79 months · Signed: S2-Acceptance
