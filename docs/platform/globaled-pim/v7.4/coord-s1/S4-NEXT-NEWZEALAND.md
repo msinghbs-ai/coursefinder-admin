@@ -6,8 +6,8 @@
 |---|---|---|
 | Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:24:13 AEDT · v1 and 657–659 tested · X23/Z23 · all candidates held |
 | Y2 | **Tai Poutini Polytechnic:** three courses only, the ones that print a second price for international students (3765, 2636, 3766): their IELTS line. No fee (no year printed), no start (month only). Save, test | stopped: register update pending 02 Jan 2027, 22:30:42 AEDT · v2 tested, review evidence in mailbox · COORD-S1 replace superseded X28/Z28 before routing |
-| Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-NewZealand 02 Jan 2027, 22:33:01 AEDT |
-| Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:36:33 AEDT · Draft v1 · IELTS | Entry 538–540 active · X/Z/AA row 12 · 3m 18s |
+| Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-NewZealand 02 Jan 2027, 22:36:33 AEDT |
 | Y5 | **Selkirk College:** recipe from two courses, save, test | open |
 | Y6 | **Douglas College:** recipe from two courses, save, test | open |
 | Y7 | **Aurora College:** recipe from two courses, save, test | open |
