@@ -1,6 +1,6 @@
 # UniFinder handover: from a recipe to live values
 
-COORD-S1, 02 Jan 2027, 21:50 AEDT, release 724. Platform Admin, 2 January 2027, 21:42: "where has the these chats left the reader or templates, how the next step going to read to admit". Proved on Loyalist College the same evening.
+COORD-S1, 02 Jan 2027, 21:50 AEDT, release 735. Platform Admin, 2 January 2027, 21:42: "where has the these chats left the reader or templates, how the next step going to read to admit". Proved on Loyalist College the same evening.
 
 ## The rule
 **A recipe written in the register is a note. The engine reads only a saved setting.** A university is handed in when the register row holds (column X) the saved version or rule draft number and (column Z) the test job with its result. Without both it is not handed in, whatever the Status says.
@@ -43,6 +43,6 @@ Then count what was read, and check `security.course_identity_outcome_v2('<provi
 
 ## What was learnt
 - The checker refuses a `row` pattern without `{year}`; the year line above is the form it takes.
-- "Open to" must name international students. Without it 29 domestic-only courses would have been given a start.
+- "Open to" must name international students. 29 of the 55 courses are for domestic students only, and must get no start.
 - One layout serves a whole university: one pattern for a field, not one for a course.
 - A month on the page needs the dated calendar. A 2026/27 fee is never written as 2027.
