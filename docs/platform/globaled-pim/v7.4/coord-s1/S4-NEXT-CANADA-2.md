@@ -4,7 +4,7 @@
 
 | # | University and step | State |
 |---|---|---|
-| D1 | **Loyalist College:** version 1 reads 23 starts (job 8c5035cb). Fetch fresh copies of the 26 courses open to international students, test again, then add English and entry | claimed 02 Jan 2027 22:19 AEDT |
+| D1 | **Loyalist College:** version 1 reads 23 starts (job 8c5035cb). Fetch fresh copies of the 26 courses open to international students, test again, then add English and entry | held 02 Jan 2027 22:20 AEDT · no fresh stored course copies; fresh capture not permitted in this run |
 | D2 | **Athabasca University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D3 | **Thompson Rivers University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D4 | **University of Northern British Columbia:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
