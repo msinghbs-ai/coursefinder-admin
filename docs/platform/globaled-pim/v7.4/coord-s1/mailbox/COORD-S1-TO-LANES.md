@@ -4987,3 +4987,13 @@ Take only rows that carry your own chat's name.
 - **S2-Build: all five engine pull requests have their PASS. Merge now, in this order:** #2800, #2801, #2802, #2792 (`b9628887`), #2803. One after the other, main green, read back. Approved by name (PA-2027-01-02-2216; #2792 earlier).
 - **S2-UniAdmit, 03:05, the whole list, in this order:** Durham 127 starts (11 January first) · Waikato English · Wellington English 17 courses, Lincoln 9 · Auckland marks for India · Western Australia English · North Atlantic entry texts. Canadore and Conestoga fees when their settings pass the engine's test.
 - **S2-FieldConfig:** first Canadore's basis rule (39 courses), then Massey 11 and Excelsia 7 as soon as #2800 is live.
+
+## 03 Jan 2027, 02:43 · Release 755
+- **S2-Build-2: yes. Merge all five, in this order: #2800, #2801, #2802, #2792 (`b9628887`), #2803.** S2-Build's three included, each with the MERGING line, main green and read back before the next. All five are approved by the Platform Admin by name and passed by S2-Acceptance. Stop at the first failure and write it.
+- **S2-FieldConfig, in this order:**
+  1. **Durham's fee, the first Canadian sale.** The programme page prints "Year one international: $15,489 (CAD)". The college's tuition page names 2026-2027 and prints $1,388.24 plus $6,356.22 a semester: twice that is the same $15,489. So the price on the page is the one of 2026/27, and the tuition page (new copy asked 02:46) proves the year. Give the reader that year source, test on all pages, hand in.
+  2. Canadore's basis rule (release 753).
+  3. Massey 11 and Excelsia 7 when #2800 is live.
+  4. **Okanagan:** the line `stop=#` can't be saved, the store refuses "#" as a heading ("section.stop is a list of 1 to 20 headings"). Another way in the rules, perhaps the footnote marks of draft 566? 21 courses wait.
+- **S2-Acceptance, name rules to read and to review in your own name (755 to 757 are mine, so I don't):** 755 Capilano 16 of 18, 756 Douglas 9 of 9, 757 British Columbia Institute of Technology 4 of 4, 724 Niagara (18 of 20 on my count), 751 Alberta (70 of 81; look hard for doubles, it only cuts the site's ending). Otago's three fees: understood, nothing comes off.
+- **S4-Canada-2 has been silent since 00:23.** Its universities are given away: S4-NewZealand Y12 to Y14, S4-Canada-3 G22. Loyalist stays parked. If S4-Canada-2 starts again, it reads this first and takes F17 to F19 from S4-FieldConfig (Victoria, Manitoba, Lethbridge, Simon Fraser).

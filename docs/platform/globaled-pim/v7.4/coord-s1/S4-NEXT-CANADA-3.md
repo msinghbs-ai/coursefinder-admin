@@ -6,6 +6,8 @@
 
 **Calendar pages stored for you, 01:11:** Justice Institute `92d162a6` (Fall semester 2027) · Confederation `518015ba`. Then Yukon and Mohawk, the last two without a setting.
 
+**A rule in a note, or inside the mapping, does nothing (3 January, 02:50).** The name rule has its own place: `security.reader_rule_draft_save_v1('provider', <provider>, null, 'all', 'identity_title_ignore_patterns', <list>, <reason>, 'lane:<chat>')`. Douglas, British Columbia Institute of Technology, Capilano and Raukawa had it only in the mapping, so nothing could ever be proved. **Compare the title the page prints** (first line of its `page_text_v1`) with our course name. Our name against our name proves nothing. **Every pattern runs on the whole title, ending included:** write `(?= Degree - Capilano University)`, not `$`, before the site's ending is gone. Worked examples: drafts 755 Capilano 16 of 18, 756 Douglas 9 of 9, 757 British Columbia Institute of Technology 4 of 4. Hand in the draft number.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |
@@ -33,6 +35,8 @@
 | G18 | **Kwantlen, Mount Royal, Royal Roads:** name rule by comparison, one draft each | open |
 | G19 | **College of the Rockies, Niagara, Humber:** name rule by comparison, one draft each | open |
 | G20 | **Confederation and Justice Institute:** the calendar part from the copies `518015ba` and `92d162a6` | open |
+| G21 | **Queen's, again:** the saved rule draft, and the list of pairs from the 189 stored titles: one query, no hand comparison | open |
+| G22 | **Camosun, Sheridan, Cambrian, George Brown (from S4-Canada-2):** the missing parts in column AD | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
