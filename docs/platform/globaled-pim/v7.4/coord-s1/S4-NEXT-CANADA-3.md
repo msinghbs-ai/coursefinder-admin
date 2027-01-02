@@ -6,12 +6,12 @@
 |---|---|---|
 | G1 | **Georgian College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:27 AEDT · X9/Z9 verified · v3 job 0d761cff 25/25 · entry 656 + 665/666, 8 clauses, 7 aligned · parked for independent review and international availability |
 | G2 | **Kwantlen Polytechnic University:** the old pages do not fit. Take the addresses of the 2027 fee, calendar and English pages from the site map, fetch them, save a new version, test it | done 02 Jan 2027 23:10 AEDT · v4 · fields_v1 fd23d7b4 · 12/12 · all held, no identity proof |
-| G3 | **Humber College:** pages, recipe, saved setting, test | claimed S4-Canada-3 02 Jan 2027 23:46:43 AEDT · R743 |
+| G3 | **Humber College:** pages, recipe, saved setting, test | done 02 Jan 2027 23:51:18 AEDT · R743 draft v2 · 3.5 min · 3/5 standing · X/Z/AA36 verified · 3b7ca493 + e902f0ce · 9 starts for review, 11 fee year holds |
 | G4 | **Langara College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:35 AEDT · 2 min · v2 f75136f1 · 34/34 · X/Z/AA row 25 verified · Library and Photography held for identity |
 | G5 | **College of the Rockies:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:37 AEDT · 2 min · v1 b6298f5f · 41/41 · X/Z/AA row 26 verified · entry 557 general note only, guards 670/671 |
 | G6 | **Mount Royal University:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:40 AEDT · 4 min · v1 aa19dc3a · 33/33 · X/Z/AA row 29 verified · 30 terms held, no identity proof or saved entry heading |
-| G7 | **Confederation College:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 02 Jan 2027 23:46:43 AEDT · R743 |
-| G8 | **Niagara College:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 02 Jan 2027 23:46:43 AEDT · R743 |
+| G7 | **Confederation College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 23:54:55 AEDT · R743 draft v2 · 3.4 min · 4/5 standing · X/Z/AA31 verified · 0fb0b21d + 6f501c88 · 3 tuition candidates, 17 terms, 13 IELTS · calendar day outstanding |
+| G8 | **Niagara College:** the setting is saved: test it on every stored course page | done 03 Jan 2027 00:00:48 AEDT · R743 draft v6 · 4.7 min · X/Z/AA32 verified · 2aba9ee5 + a71cdca0 · 2/5 standing, 17 entry clauses held |
 | G9 | **Royal Roads University:** the setting is saved: test it on every stored course page | open |
 | G10 | **Capilano University:** the setting is saved: test it on every stored course page | open |
 | G11 | **Northwestern Polytechnic:** recipe from two courses, save, test | open |
