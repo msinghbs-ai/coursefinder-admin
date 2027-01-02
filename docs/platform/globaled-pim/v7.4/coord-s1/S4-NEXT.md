@@ -13,7 +13,10 @@
 | F7 | **Simon Fraser University:** the setting is saved: test it on every stored course page | open |
 | F8 | **University of Victoria:** the setting is saved: test it on every stored course page | open |
 | F9 | **Durham College:** the setting is saved: test it on every stored course page | open |
-| F10 | **Langara, Rockies, Mount Royal, Confederation, Niagara, Royal Roads, Capilano,** in this order: the setting is saved: test it on every stored course page | open |
+| F10 | **University of Manitoba:** recipe from two courses, save, test | open |
+| F11 | **University of the Fraser Valley:** recipe from two courses, save, test | open |
+| F12 | **Vancouver Island University:** recipe from two courses, save, test | open |
+| F13 | **The King's University:** recipe from two courses, save, test | open |
 
 COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 11:24: he wants to start the next step himself after each answer, without waiting for the hourly task; the hourly task stays for when he is away. COORD-S1 keeps this list filled. Order and rules: `S4-FIELDCONFIG-STANDING-ORDER.md`.
 

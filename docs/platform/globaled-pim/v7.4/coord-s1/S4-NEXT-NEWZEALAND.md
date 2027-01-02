@@ -5,10 +5,15 @@
 | # | University and step | State |
 |---|---|---|
 | Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:24:13 AEDT · v1 and 657–659 tested · X23/Z23 · all candidates held |
-| Y2 | **Tai Poutini Polytechnic:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-NewZealand 02 Jan 2027, 22:24:13 AEDT |
+| Y2 | **Tai Poutini Polytechnic:** three courses only, the ones that print a second price for international students (3765, 2636, 3766): their IELTS line. No fee (no year printed), no start (month only). Save, test | open |
 | Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
-| Y5 | **Selkirk, Douglas, Aurora, Emily Carr, British Columbia Institute of Technology, Vancouver Community College,** in this order: pages, recipe, saved setting, test | open |
+| Y5 | **Selkirk College:** recipe from two courses, save, test | open |
+| Y6 | **Douglas College:** recipe from two courses, save, test | open |
+| Y7 | **Aurora College:** recipe from two courses, save, test | open |
+| Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
+| Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | open |
+| Y10 | **Vancouver Community College:** recipe from two courses, save, test | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 

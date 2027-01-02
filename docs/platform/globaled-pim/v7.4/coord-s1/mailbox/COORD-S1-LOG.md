@@ -8808,3 +8808,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 22:14 AEDT · release 736: count 22:12 (active, international 2027 fee and any active 2027 start): on sale AU 5,759, NZ 348, CA 0; complete 4,550, 134, 0; entry texts 6,045, 687, 280. No Australian value was written since 21:12; the 15 more in Australia come from this wording of the count, which stands from now on. New Zealand: 92 starts, 28 English scores, 9 courses newly on sale. Settings on: 180 modules. Simulation 22:13: no new line. Signed: COORD-S1
 
 - 02 Jan 2027, 22:17 AEDT · release 737: PA-2027-01-02-2216, five pull requests approved by name. Orders to S2-Build (four) and S2-Build-2 (the screen). Signed: COORD-S1
+
+- 02 Jan 2027, 22:26 AEDT · release 738: 47 shared pages of 33 universities and 25 Loyalist course pages fetched ahead, addresses from the site maps, 0 and 1 failures. `PAGES-READY.csv` written. Lists split. Signed: COORD-S1

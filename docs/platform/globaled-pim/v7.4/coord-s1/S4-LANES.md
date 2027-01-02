@@ -4,6 +4,14 @@
 
 **Since 02 Jan 2027, 21:50: a recipe in the register is a note, not a reader. Handed in means saved AND tested: put the version or rule draft number in column X and the test job with its result in column Z. The calls and a worked example: `../UNIFINDER-HANDOVER.md`. First turn your own finished rows with "Nothing saved" in column X into saved, tested settings; then the rows with a draft and an empty column Z; only then a new university.**
 
+**Since 02 Jan 2027, 22:26, release 738: five minutes for one university, and the clock runs.**
+- **Minute 0:** write the start time in column AA of your row. Your fee, calendar and English pages are in `PAGES-READY.csv` with their evidence ids. Do not search for them.
+- **Minutes 1 to 2:** two sample courses, one rule for each field. **Minute 3:** save. **Minute 4:** test on all stored course pages. **Minute 5:** columns X, Z, AA (minutes used), one RESULT line.
+- **At ten minutes:** write what stops it in "Stuck on", set Parked, next row. No second look.
+- **A missing page never stops you:** one line `PAGE WANTED: <university> · <what> · <address from the site map>` in your mailbox, and go on. COORD-S1 fetches it within the hour. You fetch nothing yourself.
+- **Test on the stored copies, whatever their age.** Fresh copies come after the check, only for courses that get a value.
+- **Three rows in one answer,** then stop and show: university, version, test job, values read, minutes.
+
 COORD-S1, 02 Jan 2027, 12:49 AEDT, release 712. Platform Admin, 2 January 2027, 12:46: "Can we fasten up reader config by creating countrywide more chats on s4?" Each chat has its own list and its own mailbox file, so no two chats write the same file. Aim: every institution has its four reader settings (fees, starts, English, entry text), or a proved reason why not.
 
 | Chat | Work | Its list | Its mailbox |
