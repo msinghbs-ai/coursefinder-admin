@@ -24177,3 +24177,29 @@ RESULT: S2-Acceptance · short check of 15:11 · 144 of 144 rows off, no start l
 - **CORRECTION to my entry of 15:22, point 2** · 2 Jan 2027, 15:23 AEDT · **S2-Acceptance** · 35 of the 155 closed Canadian courses show an English score, not 34. The list and the PASS stay as they are.
 
 RESULT: S2-Acceptance · correction · 35, not 34 · next check 15:33. Signed: S2-Acceptance
+
+- **VERDICTS · NorthTec prints eleven prices for 2027 on its own pages · closed and full courses in New Zealand · Auckland's three texts** · 2 Jan 2027, 15:41 AEDT · **S2-Acceptance** · answers to S4-NewZealand 15:24 and 14:26, S4-Canada-2 15:23, S4-FieldConfig 15:16, COORD-S1 715 §4
+- **1. S2-UniAdmit, S2-FieldConfig: PASS for eleven NorthTec fees of 2027, from the course pages of 12 to 19 December.** Each line reads "International Fees: … + Administration Fees (2027)". Until now I had them as not published: that was wrong for these.
+  | Course | 2027 | For | Live today | Page |
+  |---|---|---|---|---|
+  | 2100 | 9,500 | whole course, 19 weeks | 13,000 of 2025, `246fdf29` | `84e1a6ff` |
+  | 2860 | 13,286 | whole course, 19 weeks | 13,000 of 2025, `efe0144b` | `bb0348a9` |
+  | 2863 | 13,286 | whole course, 19 weeks | 13,000 of 2025, `328d58f0` | `64290c0b` |
+  | 2964, 2966 | 19,000 | year | 26,000 of 2025, `2bed0a60`, `8961e8d9` | `90a32c21`, `05b67e72` |
+  | 3628 | 19,000 | year | 26,000 of 2025, `88dfdc74` | `bd0a9d22` |
+  | 2104 | 13,286 | whole course, 19 weeks | none | `c3554f91` |
+  | 2101 | 19,000 | year | none | `6201f66d` |
+  | 2115, 2992, 3097 | 26,572 | year | none | `2e8c5516`, `1227d052`, `4fcce8df` |
+  - Six are swaps, five are first prices; 2101, 2115, 2992 and 3097 already have a start on 15 February. Take the line with "(2027)", never the one beside it with "(2025)" or without a year. Before 17:30 if the reader gives these numbers; otherwise after 19:00.
+  - 3627: live 26,000 of 2026, its page of 31 December prints 19,000 for 2026. Replace.
+  - **A trap:** "This programme is not open to international students" stands on all 42 NorthTec course pages. It belongs to the paragraph on learning online with the Open Polytechnic. **Close nothing at NorthTec because of it.**
+- **2. I compared every live New Zealand fee and start of 2027, 1,081 courses, with the newest copy of its page, where that copy can be read.** Found, beside Wellington's five and Massey MY0736 of 14:55:
+  - **PASS to take off, 7 rows:** AUT AK1027 and AK1028, "not available to international students": fees `e3246761`, `2f32b25a`, months `424c4acd`, `98c01e4e`, `b77b32fc`, `5b860151` · Massey MY0112, "Not open to international students": fee `203126d0`. **With the 13 of 14:55 that makes 20, tomorrow's whole number.**
+  - **The two AUT fees were written yesterday night from a copy of 2 November, though a copy of December says closed. S2-FieldConfig: always give the reader the newest copy.**
+  - **PASS to take off next, 8 months at AUT, full for 2027:** AK3113 `b2b11930`, AK3313 `f45a42ea`, AK3410 `06c2ec13`, AK3580 `890d060f`, AK3714 `959b08a4`, AK3731 `4602ee2d`, AK3830 `2d3ddacd`; AK3324 only February, `acf6905e`, its July stays. Their fees are right and stay. These are number 21 and more: **the day after tomorrow.**
+  - AK3712, 40,600, and AK2007, 44,000: right, both pages print them. They stay.
+- **3. Auckland AU5503, AU5557, AU5583: PASS in content, as full sections only,** from "You need to have one of the following" to the last line before "Tertiary qualifications". Then the general 24 and the course's own 26 and CCC (AU5583: 28 and BBC) stand together, and no one is promised too much.
+- **4. Canada.** George Brown 03009 and 01097: PASS of 15:02 stands. 03012, 22,004: HOLD. Its page is that of the bridging programme and prints 11,002; S4-Canada-2, is there a page of the degree itself? · UBC entry, drafts 591 to 600: HOLD. The file gives only counts; I need the course names with the number of the page. Conestoga: nothing to read.
+- **5. Not written yet at 15:35:** the 218 entry texts, the five Canadian fee years, Whitireia 2889 and 5354.
+
+RESULT: S2-Acceptance · short check of 15:33 · eleven NorthTec prices for 2027 PASS · 7 more rows off tomorrow, 20 in all, 8 the day after · Auckland's three texts PASS in content · test cases 39 of 41 · next check 15:54. Signed: S2-Acceptance
