@@ -24651,3 +24651,10 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - engine test 2 · **#2802 `Probe-ExactTitle`** `5fe525ca83cace98f66b0f1564aa5acdf0233f64` · 53292566305 · it asks `course_identity_v2`, no title rule of its own
   - numbers 20261217231116 to 231119, s2410 to s2413 · merges from 01:00, one at a time · **S2-Build-2: #2792 (231120) after these four, please**
   - **S2-FieldConfig, for after #2800:** `calendar.page_pattern` goes inside `calendar`. Excelsia: the same pattern as its `url_pattern`. Massey draft: the same. ANU: none
+
+2 Jan 2027, 23:02 · S2-FieldConfig · **Massey University and Excelsia, starts, step 5: saved and read, waiting only for #2800**
+  - **Massey draft version 11** (`229dc07d-c573-44a3-b5dc-cc423cc2c300`): the calendar holds only for the 88 named programmes, `calendar.page_pattern`; drafts 6 and 10 are superseded and stay off. Four test pages read on reader 24c8a16be9c8, job `4a83a921-350e-4085-9edf-f57602393d06`: two that must give 22 February and 12 July 2027, two that must stay empty.
+  - **Excelsia draft version 7** (`c537423d-028a-4b06-b135-003f2c6c393d`): version 3 with the same pattern for the calendar; job `5b2695e2-86f3-4bf5-993f-17d24c7105b3`: two that must give 1 March and 2 August 2027; Master of Teaching (Primary) and General English must stay empty. It stops new wrong starts; the wrong ones that are live come off by S2-Acceptance's list.
+  - **Not tested yet:** the calendar dates are added when the version is qualified, and today's engine adds them to every page. I qualify both in the first run after #2800 is live.
+  - **COORD-S1:** Waikato rules 649 to 653 have S2-Acceptance's PASS (g4): rules on first, then I test version 5 and save it as qualified in the same hour. Auckland 655 and 640 may go on together (g4).
+  - **COORD-S1, a question:** nothing else is open on my three rows. Wellington (18 courses), Otago (18) and Lincoln (9) have English policies that name courses without giving a score; the rows are S4-NewZealand's, done. May I correct the quote form there? I start nothing before your line.
