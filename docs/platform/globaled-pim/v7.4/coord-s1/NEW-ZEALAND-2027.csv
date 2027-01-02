@@ -1,5 +1,5 @@
 #,University,Chat,Status,Step,Courses,With page,Fee 2027,"Fee, older year",Start 2027,English (IELTS),Entry,Recipe: fee,Recipe: start,Recipe: English,Recipe: entry,Pages used,Sample course 1,Sample course 2,Stuck on,Lesson,Updated,Provider ID
-1,University of Canterbury,S2-FieldConfig,Working,6,291,227,91,0,175,11,106,"On: The amount is read as printed under the International heading, for the target year only. 120 points is one full-time year (year).",On,"On: named courses only. Each course's own page prints which standard applies (Undergraduate, Postgraduate or Teaching language requirements) and links to the one university page that gives the scores.","On: from ""To enrol in the degree, you will need:"" or ""To enrol"" to ""Degree structure"" or ""How to apply""","fees: https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-engineering-in-fire-engineering
+1,University of Canterbury,S2-FieldConfig,Working,7,291,227,91,0,175,11,106,"On: The amount is read as printed under the International heading, for the target year only. 120 points is one full-time year (year).",On,"On: named courses only. Each course's own page prints which standard applies (Undergraduate, Postgraduate or Teaching language requirements) and links to the one university page that gives the scores.","On: from ""To enrol in the degree, you will need:"" or ""To enrol"" to ""Degree structure"" or ""How to apply""","fees: https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-engineering-in-fire-engineering
 dates: https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-engineering-in-fire-engineering
 English: https://www.canterbury.ac.nz/study/academic-study/qualifications/postgraduate-certificate-in-international-law-and-politics","Bachelor of Speech and Language Pathology with Honours (Level 8) (CN0211)
 Fee: NZD 44,150, 2027, annual
@@ -11,8 +11,8 @@ Fee: NZD 47,600, 2027, annual
 Start: 19 Jul 2027, 22 Feb 2027
 English: IELTS 7.5, parts 7
 Entry: To apply to the Postgraduate Diploma in Psychology Assistance, you will need a bachelor's degree in psychology...
-https://www.canterbury.ac.nz/study/academic-study/qualifications/postgraduate-diploma-in-psychology-assistance",English rule with S2-Acceptance,"English needs the rule for words that point to a stricter score, or nothing is written.","2 Jan 2027, 20:25",db910e88-67d1-4d2b-a65c-cea290aa0692
-2,Auckland University of Technology,S4-NewZealand,Working,6,257,203,107,8,121,236,158,"On: The tuition figure of the International block; the student services levy is not tuition. 120 points is one full-time year (year); a price for 60, 150 or 180 points is the whole programme (total).",On,"Draft: thirteen named courses only, each from the entry line of its own page, where the live record lacks the skills or shows another score.",,"fees: https://www.aut.ac.nz/courses/bachelor-of-arts-honours
+https://www.canterbury.ac.nz/study/academic-study/qualifications/postgraduate-diploma-in-psychology-assistance",,English needs the words that point to a stricter score.,"2 Jan 2027, 21:20",db910e88-67d1-4d2b-a65c-cea290aa0692
+2,Auckland University of Technology,S4-NewZealand,Working,7,257,203,107,8,121,236,158,"On: The tuition figure of the International block; the student services levy is not tuition. 120 points is one full-time year (year); a price for 60, 150 or 180 points is the whole programme (total).",On,"Draft: thirteen named courses only, each from the entry line of its own page, where the live record lacks the skills or shows another score.",,"fees: https://www.aut.ac.nz/courses/bachelor-of-arts-honours
 dates: https://www.aut.ac.nz/study/study-options/business/courses/postgraduate-certificate-in-business
 English: https://www.aut.ac.nz/study/entry-requirements/english-language-requirements","Bachelor of Architecture and Future Environments (Level 7) (AK1337)
 Fee: NZD 48,200, 2027, annual
@@ -24,8 +24,8 @@ Fee: NZD 39,400, 2027, annual
 Start: 12 Jul 2027, 22 Feb 2027
 English: IELTS 6.5, parts 6
 Entry: Minimum entry requirements Bachelor of Arts with a B+ grade average or higher in level 7 courses in the select...
-https://www.aut.ac.nz/courses/bachelor-of-arts-honours","Starts, fees and entry handed in at 20:19, waiting for the check","Starts are also in May, September and October, not only February and July. The services levy is not tuition.","2 Jan 2027, 20:25",39301fa8-bff2-4389-bbcd-32d8415fae04
-3,Massey University,S2-FieldConfig,Working,6,265,166,120,0,10,24,27,"On: One international amount under the target year's heading, with the study load the same block prints.",,"On: Exact international course code, unique title and own qualification page with a printed study level and explicit Massey English standards reference.","On: from ""Specific requirements"" to ""English language requirements"" or ""Prior learning, credit and exemptions""","fees: https://www.massey.ac.nz/study/all-qualifications-and-degrees/master-of-veterinary-studies-PMVTT/
+https://www.aut.ac.nz/courses/bachelor-of-arts-honours",Version 15 to be saved as qualified. Five courses print two prices,"Starts are also in May, September and October. The services levy is not tuition. ""If you have qualifications from another country"" is a link, not a requirement.","2 Jan 2027, 21:20",39301fa8-bff2-4389-bbcd-32d8415fae04
+3,Massey University,S2-FieldConfig,Working,7,265,166,120,0,10,24,27,"On: One international amount under the target year's heading, with the study load the same block prints.",,"On: Exact international course code, unique title and own qualification page with a printed study level and explicit Massey English standards reference.","On: from ""Specific requirements"" to ""English language requirements"" or ""Prior learning, credit and exemptions""","fees: https://www.massey.ac.nz/study/all-qualifications-and-degrees/master-of-veterinary-studies-PMVTT/
 dates: https://www.massey.ac.nz/study/all-qualifications-and-degrees/bachelor-of-science-UBSCN/
 English: https://www.massey.ac.nz/study/all-qualifications-and-degrees/bachelor-of-nursing-UBNRS/","Bachelor of Aviation (Level 7) (MY0021)
 Fee: NZD 117,780, 2027, annual
@@ -37,8 +37,8 @@ Fee: NZD 32,800, 2027, annual
 Start: 12 Jul 2027, 22 Feb 2027
 English: IELTS 5.5, parts 5
 Entry: not held
-https://www.massey.ac.nz/study/all-qualifications-and-degrees/certificate-in-foundation-studies-SCFNS/",English rule with S2-Acceptance. 88 courses' starts wait for an engine fix,"Pages print the price for 60, 150 or 180 credits, which is the whole award, not a year.","2 Jan 2027, 20:25",229dc07d-c573-44a3-b5dc-cc423cc2c300
-4,University of Auckland,S4-NewZealand,Next,4,458,330,42,211,182,221,11,"On: One international amount under the page's own heading for the target year, International Student Annual Fees (catalogue) or International students for full-time study (120 points) (programme page).",On,Draft: named courses only. The two English pages say that every programme page specifies its IELTS score.,,"fees: https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html
+https://www.massey.ac.nz/study/all-qualifications-and-degrees/certificate-in-foundation-studies-SCFNS/","88 courses' starts wait for an engine fix; 13 English on ""Level 7""","Prices for 60, 150 or 180 credits are for the whole award. A range is no price.","2 Jan 2027, 21:20",229dc07d-c573-44a3-b5dc-cc423cc2c300
+4,University of Auckland,S2-FieldConfig,Working,7,458,330,42,211,182,221,11,"On: One international amount under the page's own heading for the target year, International Student Annual Fees (catalogue) or International students for full-time study (120 points) (programme page).",On,Draft: named courses only. The two English pages say that every programme page specifies its IELTS score.,,"fees: https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html
 dates: https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-commerce-honours-bcomhons.html
 English: https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-intellectual-property.html","Bachelor of Architectural Studies (Level 7) (AU4058)
 Fee: NZD 54,755, 2027, annual
@@ -50,7 +50,7 @@ Fee: NZD 47,218, 2027, annual
 Start: 01 Mar 2027, 19 Jul 2027
 English: IELTS 6.5, parts 6
 Entry: not held
-https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-arts-honours-bahons.html",Most fees shown are 2026,Each programme page names its own English score.,"2 Jan 2027, 20:25",e096aba7-e1eb-4903-9a63-2bfb71e9a8b8
+https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-arts-honours-bahons.html",Ties to the catalogue pages after the 17 English scores,"The fees and entry text stand on the Curriculum Catalogue page, not on the short programme page. Tie by the NZQA number that page prints.","2 Jan 2027, 21:20",e096aba7-e1eb-4903-9a63-2bfb71e9a8b8
 5,University of Otago,S4-NewZealand,Next,7,252,171,131,2,0,208,52,On: One international amount for the target year. A programme of one semester: the amount beside its duration in the overview panel is for the whole award (total).,On,Draft: named courses only. The university's one English page gives an undergraduate and a postgraduate standard and names the programmes with higher requirements.,"On: from ""Admission to the Programme"" or ""Admission"" to ""Structure of the Programme"" or ""Subjects of Study""","fees: https://www.otago.ac.nz/study/fees/international-tuition-fees/health-sciences
 English: https://www.otago.ac.nz/study/entry-requirements/language-requirements","Bachelor of Dental Technology with Honours (Level 8) (OO0476)
 Fee: NZD 54,600, 2027, annual
@@ -88,7 +88,7 @@ Start: 15 Feb 2027, 19 Jul 2027
 English: IELTS 6, parts 5.5
 Entry: not held
 https://www.sit.ac.nz/programme/course/bachelor%20of%20environmental%20management",,,"2 Jan 2027, 20:25",e2dd4b2b-1379-46c5-abe1-e8f24e685913
-8,University of Waikato,S4-NewZealand,Next,2 to 4,279,109,13,44,29,229,0,"Draft: No fee pattern: the page prints no year beside its international amount, and the university's fee list cannot be registered (the register needs a CRICOS provider code).",On,"Draft: named courses only, each under the section of the university's 2027 page that names it or its kind.",,"fees: https://www.waikato.ac.nz/study/qualifications/bachelor-of-teaching/
+8,University of Waikato,S4-NewZealand,Working,7,279,109,13,44,29,229,0,"Draft: No fee pattern: the page prints no year beside its international amount, and the university's fee list cannot be registered (the register needs a CRICOS provider code).",On,"Draft: named courses only, each under the section of the university's 2027 page that names it or its kind.",,"fees: https://www.waikato.ac.nz/study/qualifications/bachelor-of-teaching/
 dates: https://www.waikato.ac.nz/int/study/qualifications/graduate-certificate/
 English: https://www.waikato.ac.nz/int/about/calendar/admission/english-language-requirements/","Bachelor of Laws (Level 7) (WI0025)
 Fee: NZD 42,173, 2027, annual
@@ -100,7 +100,7 @@ Fee: NZD 41,559, 2027, annual
 Start: 01 Mar 2027, 12 Jul 2027
 English: IELTS 6.5, parts 6
 Entry: not held
-https://www.waikato.ac.nz/int/study/qualifications/master-of-education/",,,"2 Jan 2027, 20:25",00e5f26c-446e-453c-a3fb-bc5239a4feec
+https://www.waikato.ac.nz/int/study/qualifications/master-of-education/",Fees print no year. Entry: international tab not stored,"Two courses start in July only, although the setting reads March too.","2 Jan 2027, 21:20",00e5f26c-446e-453c-a3fb-bc5239a4feec
 9,Eastern Institute of Technology,S4-NewZealand,Next,2 to 4,190,99,0,0,0,111,8,,,,"On: from ""Academic Entry Requirements"" to ""English Language Entry Requirements"" or ""Professional requirements""",English: https://www.eit.ac.nz/campus/international-students/english-language-requirements/,"Graduate Diploma in Business (Level 7) (HB3974)
 Fee: not held
 Start: not held

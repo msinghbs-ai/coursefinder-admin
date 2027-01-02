@@ -1,11 +1,11 @@
 #,University,Chat,Status,Step,Courses,With page,Fee 2027,"Fee, older year",Start 2027,English (IELTS),Entry,Recipe: fee,Recipe: start,Recipe: English,Recipe: entry,Pages used,Sample course 1,Sample course 2,Stuck on,Lesson,Updated,Provider ID
-1,Conestoga College,S4-FieldConfig,Parked,4,270,264,0,7,2,0,0,"Draft: International tuition for 2 terms of the academic year the page names, which is one full-time year.",,"Draft: Graduate certificate IELTS 6.5 overall, no band less than 6.0; IT/engineering caveat; samples held.",,"English: https://www.conestogac.on.ca/international/apply-to-conestoga/admission-requirements
+1,Conestoga College,S4-FieldConfig,Working,4,270,264,0,7,2,0,0,"Draft: International tuition for 2 terms of the academic year the page names, which is one full-time year.",,"Draft: Graduate certificate IELTS 6.5 overall, no band less than 6.0; IT/engineering caveat; samples held.",,"English: https://www.conestogac.on.ca/international/apply-to-conestoga/admission-requirements
 Financial Technology evidence: 556db3b5-29c9-4e65-a2f6-eca6bd1be9ea
 Information Technology Project Management evidence: 004954da-05f1-4533-aa7a-e086b1161736","Financial Technology (1519)
 English: held — course page prints no threshold; central policy is 6.5/no band below 6.0; IT/engineering caveat
 https://www.conestogac.on.ca/fulltime/financial-technology","Information Technology Project Management (1566)
 English: held — course page prints no threshold; central policy is 6.5/no band below 6.0; IT/engineering caveat
-https://www.conestogac.on.ca/fulltime/information-technology-project-management",Two sample course pages do not print a course-specific English threshold; central policy says IT/engineering may vary. S2-Acceptance review required.,Do not apply the provider default to IT/engineering programmes without course-specific proof.,02 Jan 2027 21:05:44 AEDT,7b35d38d-08da-4aec-9110-c60e29dc0b45
+https://www.conestogac.on.ca/fulltime/information-technology-project-management",Entry and fee rules not done yet; central English policy says IT and engineering may ask more,Entry text stands on <course page>/admissions. Never apply the general English score to IT or engineering.,"2 Jan 2027, 21:20",7b35d38d-08da-4aec-9110-c60e29dc0b45
 2,College of the North Atlantic,S4-Canada-2,Working,7,105,104,0,68,0,13,9,,"Dates page: winter semester starts 4 Jan 2027, spring 10 May 2027.",On,"On: from ""Admission Requirements"" to ""Courses""","dates: https://www.cna.nl.ca/mycna/supports/academic-dates
 fees: https://www.cna.nl.ca/admissions/international/tuition-fees
 English: https://www.cna.nl.ca/program/medical-laboratory-technology","Architectural Engineering Technology (7A7)
@@ -32,7 +32,7 @@ Fee: CAD 17,568, 2026, annual
 Start: not held
 English: not held
 Entry: One of: C+ in English 12 C in English 12 Camosun Alternative And all of: Electronic submission of the followin...
-https://camosun.ca/programs-courses/comics-graphic-novels-certificate",Fee page prints Sept 2026 to Aug 2027 only,"Entry text runs from ""Admission requirements"" to ""When you apply you will need to submit proof"". Same on every course page.","2 Jan 2027, 20:25",30f2a374-62e8-4be5-81fd-b94f033ea937
+https://camosun.ca/programs-courses/comics-graphic-novels-certificate",Starts and English left; no 2027/28 fee printed yet,"Entry text runs from ""Admission requirements"" to ""When you apply you will need to submit proof"". Same on every course page.","2 Jan 2027, 21:20",30f2a374-62e8-4be5-81fd-b94f033ea937
 4,Okanagan College,S4-Canada-2,Working,5,80,80,1,27,0,5,0,Draft: Only a dated first-year tuition line under International students. Never the first-year cost including compulsory fees or a domestic table.,"2027-28 schedule, marked tentative: 8 Sep 2027.",,,"dates: https://www.okanagancollege.ca/office-of-the-registrar/important-dates
 fees: https://www.okanagancollege.ca/international/international-tuition-and-fees
 English: https://www.okanagancollege.ca/programs/english-language-certificate","Marketing and Data Analytics Post-Baccalaureate Diploma
@@ -46,7 +46,7 @@ Start: not held
 English: IELTS 7
 Entry: not held
 https://www.okanagancollege.ca/programs/access-to-practical-nursing-diploma","17 entry texts end with a loose ""#""","The page's link mark ""#"" ends up in the text. Stop before that line.","2 Jan 2027, 20:25",5b6ad653-99f7-4347-a56e-f0d2928bd34d
-5,Sheridan College,S4-Canada-2,Working,7,105,77,0,4,0,1,45,"Draft: Only explicit standalone international annual tuition in CAD, starting year only. No bundled two-semester estimates.",Calendar page: 3 May 2027. September 2027 not printed yet.,,"On: from ""Program eligibility"" to ""Applicant selection"" or ""Portfolio""","dates: https://www.sheridancollege.ca/admissions/academic-calendar/term-start-and-end-dates
+5,Sheridan College,S4-Canada-2,Working,8,105,77,0,4,0,1,45,"Draft: Only explicit standalone international annual tuition in CAD, starting year only. No bundled two-semester estimates.",Calendar page: 3 May 2027. September 2027 not printed yet.,,"On: from ""Program eligibility"" to ""Applicant selection"" or ""Portfolio""","dates: https://www.sheridancollege.ca/admissions/academic-calendar/term-start-and-end-dates
 entry: https://www.sheridancollege.ca/admissions/international/prospective-students/admission-requirements
 fees: https://www.sheridancollege.ca/programs/architectural-technology
 English: https://www.sheridancollege.ca/programs/pharmacy-technician","Advertising and Marketing Communications – Management
@@ -59,7 +59,7 @@ Fee: CAD 20,018, 2026, annual
 Start: not held
 English: not held
 Entry: Ontario Secondary School Diploma or equivalent, including these required courses: One English, Grade 12 (ENG4C...
-https://www.sheridancollege.ca/programs/architectural-technology",10 courses held: the page adds a portfolio or other condition after the stop heading,"A stop heading such as ""Portfolio"" can cut off a real condition. Read what stands after it.","2 Jan 2027, 20:25",cc24d184-d9e1-4d8a-b6e5-812b3578d7ac
+https://www.sheridancollege.ca/programs/architectural-technology",45 entry texts live; 11 held,"A stop heading such as ""Portfolio"" can cut off a real condition. Read what stands after it.","2 Jan 2027, 21:20",cc24d184-d9e1-4d8a-b6e5-812b3578d7ac
 6,Georgian College,S4-Canada-3,Working,2 to 5,37,30,0,0,0,1,0,Draft: Negative guard only. Stored 2026-27 schedules are never represented as 2027.,"Dates page, first day of classes: 12 Jan 2027, 10 May 2027.","Draft: International English requirement is referred to from stored admissions rules, but the linked English Language Proficiency page is not stored.",,"dates: https://www.georgiancollege.ca/admissions/important-dates
 fees: https://www.georgiancollege.ca/international/finance-and-fees
 English: https://cat.georgiancollege.ca/programs/ccni/","Enhanced Practice for Internationally Educated Nurses - Complex Care (ccni)
@@ -352,7 +352,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.capilanou.ca/admissions/course-registration/capilano-university-calendar/capu-calendar-2026-2027/program-profiles/bachelor-of-business-administration-degree/",Only 2 pages read,English page is long and links to another university. Take the score table only.,"2 Jan 2027, 20:25",41e457a8-afef-4e09-a91f-5908ef0581dc
-32,Kwantlen Polytechnic University,S4-Canada-3,Next,2 to 4,37,16,0,0,0,37,0,,,,,English: https://calendar.kpu.ca/admissions/english-proficiency-requirements/,"Accounting: Bachelor of Business Administration Degree (BBA)
+32,Kwantlen Polytechnic University,S4-Canada-3,Working,4,37,16,0,0,0,37,0,,,,,English: https://calendar.kpu.ca/admissions/english-proficiency-requirements/,"Accounting: Bachelor of Business Administration Degree (BBA)
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
@@ -362,7 +362,7 @@ Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
-https://calendar.kpu.ca/programs-az/science/mathematics/mathematics-applications-bsh/",,,"2 Jan 2027, 20:25",3e436a48-1f61-4690-9fbd-4c749f3acfef
+https://calendar.kpu.ca/programs-az/science/mathematics/mathematics-applications-bsh/",,"English, entry and the academic schedule 2027-2028 are stored since 21:15.","2 Jan 2027, 21:20",3e436a48-1f61-4690-9fbd-4c749f3acfef
 33,Humber College,S4-Canada-3,Next,2 to 4,40,14,0,1,0,30,0,,,,,"fees: https://humber.ca/explore-programs/programs/bachelor-of-engineering-information-systems-engineering
 English: https://www.guelphhumber.ca/admission/english-requirements","Bachelor of Engineering (03035)
 Fee: CAD 23,437, 2026, annual

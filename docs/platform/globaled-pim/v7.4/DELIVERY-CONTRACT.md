@@ -45,7 +45,7 @@ One chat owns the university from step 1 to step 5. Each university has **one fi
 ## 5. The engine is finished when all seven are true
 | # | Test | State, 2 January 2027, 16:50 | Owner | Aim |
 |---|---|---|---|---|
-| 1 | One call fills every field of a university | Fees, starts and English run. Entry, delivery, campus and scholarships: `FieldWaits-ForPass`, three small pull requests, designed | S2-Build | First two Sunday 18:00, scholarships Monday |
+| 1 | One call fills every field of a university | All three parts of `FieldWaits-ForPass` are live since 20:50. Two lists are still empty: the settings that make the one call ask for every field | The Platform Admin, two settings, after tonight's entry texts | Sunday 09:00 |
 | 2 | UniScout runs by itself for any university | It runs again. Two settings are missing (pages it looks at, international view) | S2-FieldConfig | Tonight 20:00 |
 | 3 | The daily start renews values | Not passed, 19:08: Federation started and ended by itself, but its fees and starts were not read, the daily start has no signed user | S2-Build, after the Platform Admin's yes to the account | Sunday 18:00 |
 | 4 | The final proof is the new reader's own, not the old database check | 123 settings still on the old check; needs 20 clean comparisons for each field | S2-Build | Comparisons from tonight |

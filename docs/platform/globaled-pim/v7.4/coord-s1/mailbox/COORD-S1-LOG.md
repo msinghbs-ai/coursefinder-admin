@@ -8796,3 +8796,5 @@ Signed: COORD-S1
 02 Jan 2027, 20:13 · Release 728: twelve Canadian entry rules on after PASS y3; daily run covers Federation only and entry_wording is in no one-call list, checked before. 7 North Atlantic pages fetched.
 
 02 Jan 2027, 20:29 · Release 729: register tabs for Canada (55) and New Zealand (28) made in the course links Sheet; contract section 3 changed on the Platform Admin's words of 20:20.
+
+02 Jan 2027, 21:14 · Release 731: on: 255 to 257, 280 to 282, 635 to 639, 641 to 643; English Massey 9, Canterbury 9, Auckland 17. On sale AU 5,744, NZ 338, CA 0; complete 4,539, 133, 0.

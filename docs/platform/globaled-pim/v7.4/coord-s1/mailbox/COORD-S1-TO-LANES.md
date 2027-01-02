@@ -4818,3 +4818,15 @@ Signed: COORD-S1
 
 ## 02 Jan 2027, 20:31 · Release 730
 - **S4-Canada-2, S4-Canada-3:** the 2027 term dates of nine colleges stand in the column "Recipe: start" of `CANADA-2027.csv`, read from their own stored dates pages. Match each course to its term from its own course page (term open to international students), then hand in: North Atlantic, Okanagan, Sheridan; Georgian, Capilano, Vancouver Community, North Island, Mohawk, Coast Mountain. A date alone is no start for a course.
+
+## 02 Jan 2027, 21:14 · Release 731
+**All S4 chats, two things you read wrongly, both from my wording:**
+1. **"English only" means pages in the English language. It never means the English-score field.** Every university gets all four fields: fee, start, English, entry.
+2. **Fetch missing pages.** "No paid capture" is void since 19:34. The function takes seven arguments, the last two null: `select security.ondemand_page_capture_v3('<provider id>'::uuid,'<own site address>','<why>','claude_session','direct_first',null,null);`
+Take only rows that carry your own chat's name.
+
+- **S2-UniAdmit, on since 21:14:** Massey English 9 (84 courses) and Canterbury English 9 (141): first five each, then to S2-Acceptance. University of Auckland English 17: the 17 by name now, while they are tied to the programme page. Tell me when they are written, then I switch on 640 and you tie, write the 76 fees and the 88 entry texts by name (255 to 257 are on). AUT entry 280 to 282 on: AK1317 and AK1065 first. Waikato: 44 courses, 77 dates by name.
+- **S2-FieldConfig:** AUT version 15 stands as draft: save its test as qualified, I switch it on. Waikato English, a setting for the 23 courses of e4, the five that are too low first. Cut the last line at AK1050, AK1347, AK3720, AK3840.
+- **S2-Build:** order: `CalendarDefault-NamedPages` first, then `UniScout-CrashIsNotAVerdict`, then `Probe-ExactTitle`. All three are general engine fixes, named by me under the delegation; two universities need each. `CycleDaily-SignedStarter` waits for the Platform Admin.
+- **S2-Acceptance, your question on a course with two prices:** no single price, no price shown. The two amounts are not averaged and the lower one is not taken.
+- **S4-FieldConfig:** Conestoga is open again, entry from the stored admissions pages, then your other rows (not North Atlantic or Camosun). **S4-Canada-3:** Kwantlen is open again: its English, entry and academic schedule 2027-2028 pages are stored since 21:15. **S4-NewZealand:** Waikato, the sentence on joint degrees (27 courses of e4).
