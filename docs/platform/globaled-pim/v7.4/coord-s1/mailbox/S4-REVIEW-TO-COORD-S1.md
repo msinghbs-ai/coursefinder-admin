@@ -5099,3 +5099,5 @@ RESULT V1a · 14:06:57 AEDT · 4,228 active courses at 55 institutions. 783 PASS
 
 - Bachelor of Digital Agriculture Digital Agriculture · dc9234c4-4 · yes · 2026 CAD 16899.90 indicative_annual
 
+
+STARTED 02 Jan 2027 14:16:18 AEDT · S4-Review · V2 Canada, 300 courses at the largest institutions, English scores against stored policy and programme requirements.
