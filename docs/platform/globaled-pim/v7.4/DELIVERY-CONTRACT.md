@@ -42,17 +42,17 @@ One chat owns the university from step 1 to step 5. Each university has **one fi
 | Draft, tested, handed in, merged | Work, not results. Never the first line of a report |
 
 ## 5. The engine is finished when all seven are true
-| # | Test | State, 2 January 2027, 16:30 | Owner |
-|---|---|---|---|
-| 1 | One call fills every field of a university | Fees, starts and English run. Entry, delivery, campus and scholarships do not | S2-Build |
-| 2 | UniScout runs by itself for any university | It runs again. Two settings are missing (pages it looks at, international view) | S2-FieldConfig, tonight 20:00 |
-| 3 | The daily start renews values | First run today, 18:00, Federation | S2-Build |
-| 4 | The final proof is the new reader's own, not the old database check | 123 settings still on the old check | S2-Build, from Sunday |
-| 5 | No university's name, code or address in the engine | 7 or 8 old functions and 19 old Canadian loaders left | S2-Build-2 |
-| 6 | A page that names the course differently can be accepted by a recorded decision | Not built; it holds seven courses that start on 11 January | S2-Build, first after the sign-off |
-| 7 | **The proof:** a university with no reader goes live with no pull request | La Cité, Canada, is the first | S4-Canada-2 |
+| # | Test | State, 2 January 2027, 16:50 | Owner | Aim |
+|---|---|---|---|---|
+| 1 | One call fills every field of a university | Fees, starts and English run. Entry, delivery, campus and scholarships: `FieldWaits-ForPass`, three small pull requests, designed | S2-Build | First two Sunday 18:00, scholarships Monday |
+| 2 | UniScout runs by itself for any university | It runs again. Two settings are missing (pages it looks at, international view) | S2-FieldConfig | Tonight 20:00 |
+| 3 | The daily start renews values | First run today, 18:00, Federation | S2-Build | Tonight |
+| 4 | The final proof is the new reader's own, not the old database check | 123 settings still on the old check; needs 20 clean comparisons for each field | S2-Build | Comparisons from tonight |
+| 5 | No university's name, code or address in the engine | 7 or 8 old functions and 19 old Canadian loaders left | S2-Build-2, S2-Build-3 | New code ready Tuesday; the old parts go 14 days after, on the Platform Admin's yes |
+| 6 | A page that names the course differently can be accepted by a recorded decision | `Identity-NamedDecision` and `CaseTest-PolicySource`; seven courses that start on 11 January wait for it | S2-Build-2 | Sunday 12:00 |
+| 7 | **The proof:** a university with no reader goes live with no pull request | La Cité, Canada, is the first | S4-Canada-2 | Sunday 12:00 |
 
-Nothing else is built until these are true, except a fault that stops them.
+Nothing else is built until these are true, except a fault that stops them. **Building does not wait for the sign-off;** one release at a time, main green, each one passed by S2-Acceptance before it is merged.
 
 ## 6. Every report
 1. **What went live since the last report:** university, number of courses.

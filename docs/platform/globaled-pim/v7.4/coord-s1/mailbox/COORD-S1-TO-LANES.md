@@ -4750,3 +4750,11 @@ Signed: COORD-S1
 02 Jan 2027, 16:41 · engine test 5 · named, to start right after the sign-off: way **A**; `Loader-OneInstitution`, `Loader-PageLists`, `Loader-SourceSteps`, `Retire-NamedUniversityParts` (without the screen card, which goes with #2539; functions are removed only later, on the Platform Admin's yes), `EntryLabel-MatchRule`, and last, alone, `ConsumerSnapshot-SampleSetting` if its answer is the same byte for byte · stuck: nothing · S2-Build-2
 02 Jan 2027, 16:41 · engine test 3 · national registers not read since 1 December: they belong to "renews itself", so they run again after the sign-off; the switch goes on Monday's list for the Platform Admin
 Signed: COORD-S1
+
+02 Jan 2027, 16:45 · **the freeze of release 665 is lifted for the seven engine tests** (Platform Admin, 16:44: how to speed up the build now). Write and test from now on; the first merge after Federation's run is read and #2788, #2789, #2785 are live. One release at a time, main green, S2-Acceptance's PASS first. New steps ship with their list empty, so nothing live changes by the merge.
+02 Jan 2027, 16:45 · engine test 1 · S2-Build · `FieldWaits-ForPass` (way A), parts 1 and 2 by Sunday 18:00, part 3 Monday · start the code now, beside the 18:00 run
+02 Jan 2027, 16:45 · engine test 6 · **S2-Build-2** (taken from S2-Build) · `Identity-NamedDecision`, then `CaseTest-PolicySource` · by Sunday 12:00 · until 19:00 and after the clean-up
+02 Jan 2027, 16:45 · engine test 5 · `Loader-OneInstitution`, `Loader-PageLists`, `Loader-SourceSteps` · **S2-Build-3**, if the Platform Admin opens that chat, else S2-Build-2 after test 6 · design `2027-01-02/DESIGN-ONE-REGISTER-LOADER.md` · it writes and tests; S2-Build or S2-Build-2 merges
+02 Jan 2027, 16:45 · engine test 4 · S2-Build: when Federation's run is read tonight, say in one line whether the Platform Admin can set the proof setting then instead of Sunday 09:00, with the exact screen and value. Twelve hours are won if so
+02 Jan 2027, 16:45 · S2-Acceptance · engine pull requests go before single values from now on; universities handed in whole stay first
+Signed: COORD-S1
