@@ -85,3 +85,19 @@ KICK-OFF 03 Jan 2027 00:10:19 AEDT · S4-Canada-2 · D5 MacEwan University, D6 A
 KICK-OFF 03 Jan 2027 00:18:03 AEDT · S4-Canada-2 · D8 Okanagan College, D9 Camosun College, D10 Sheridan College
 
 TOOL REFUSED 03 Jan 2027 00:18 AEDT · github_enable_auto_merge for kickoff PR #9345 returned UNKNOWN; ending this run before any Supabase or row work.
+
+RESULT 03 Jan 2027 00:15:29 AEDT · D5 MacEwan University · v1 OFF · entry 736 · guards 734/735 · fields_v1 9c1c2655-fe83-408e-9ee9-84a8f089e90d · 3/5 · 43/43 OK · 43 URLs · 0 fees · 0 starts · 0 IELTS · 2 English selectors, 1 shared entry clause · 2.2 min · BA catalogue names do not prove the two course identities. International marker is on the tuition companion only.
+
+HANDOVER D5 · MacEwan University · fees, starts, English, entry · draft v1 / 736 · 9c1c2655-fe83-408e-9ee9-84a8f089e90d · BA Anthropology 465c3f2f and Economics 8cb8784f. IELTS 6.5 each 5.5 in 4fd77cf0. BA entry 00c8eedc, 731 chars, preserve Registrar assessment and Economics maths. Fall intake on BA requirements, Sep 2 regular classes 5ebb8c67. No date from expected course offerings. No annual price from estimator ab2303da or brochure range. Keep all candidates held.
+
+RESULT 03 Jan 2027 00:20:53 AEDT · D6 Algonquin College · v1 OFF · entry 740 · guards 738/739 · fields_v1 db9dee21-2fa0-43cd-9243-90e655cedf6c · 4/5 · 44/44 OK · 44 URLs · 0 fees · 0 starts · 37 IELTS · 37 provisional only, both samples missed band minima. 1 exact English policy match, 0 entry clauses · 5.4 min · Accounting 6000X07PAO conflicts with Ottawa 1317X01FWO.
+
+HANDOVER D6 · Algonquin College · fees, starts, English, entry · draft v1 / 740 · db9dee21-2fa0-43cd-9243-90e655cedf6c · Accounting 35a6ebb6 refused. Addictions and Mental Health 630ddd49 matched full-time 1829X09FAO only, excluding part-time 1829X07PAO. IELTS Academic 6.5, each 6.0 conditional. Both pages repeat Program Eligibility (START_NOT_UNIQUE). International Students appears in navigation only. No assigned code in 5a5fdd59, so no international start from the online timetable or calendar 3c27c647. Bundled estimates d1d0f83f excluded.
+
+RESULT 03 Jan 2027 00:23:06 AEDT · D7 Canadore College · v1 OFF · entry 743 · guards 741/742 · fields_v1 cff36c9d-2f94-4c52-98ee-5a7604869462 · 4/5 · 53/53 OK · 52 URLs · 43 fees · 0 starts · 0 IELTS · 43 fee reads across 41 distinct URLs, 2026–27 only. 0 entry clauses · 2.1 min · Stored dates index bf49ec86 ends at Spring 2027. No Fall class date.
+
+HANDOVER D7 · Canadore College · fees, starts, English, entry · draft v1 / 743 · cff36c9d-2f94-4c52-98ee-5a7604869462 · Bachelor of Computer Science-Software Development 03004 c4bc4763 and Aircraft Structural Repair Technician 01117 95e71ebd both matched. CAD 19,052.32 Year 1 international tuition 2026–27 each, exclude totals and domestic. Fall at Commerce Court and Aviation Campus is not proof of international availability. No start from Monthly. Entry START_NOT_UNIQUE for both. Hold unlabelled scores and English challenge e94f1f88 without retry. Exclude shared Mental Health and Addiction Worker 01137/01106, repeated URLs and older Respiratory Therapy fee where newer 6d5e01a0 lacks year association.
+
+PAGE WANTED: Canadore College · Fall 2027 first class day if published · https://www.canadorecollege.ca/support/dates-deadlines/dates-deadlines-list (full list linked by bf49ec86, site map unavailable)
+
+END 03 Jan 2027 00:23:12 AEDT · rows done 0 · parked 3 · next Okanagan College
