@@ -8786,3 +8786,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 14:41 AEDT · R716 · Australia 5,740 / 4,535, New Zealand 300 / 84 (14:40) · readers on 211 of 544 (AU 161, NZ 49, CA 1) · skipped 2 · fees without a receipt 161 · no failed job · 35 wrong values live, each with a decision (S2-Acceptance 14:32) · 77 new New Zealand starts read live and right.
 
 - 02 Jan 2027, 15:43 AEDT · R718 · Australia 5,740 / 4,535, New Zealand 300 / 84 (15:40), unchanged since 14:40 · readers on 211 of 544 · skipped 2 · fees without a receipt 161 · no failed job · GO for Federation 18:00 · eleven Canadian colleges read by S4-Canada-2 and -3 · test cases 39 of 41.
+
+02 Jan 2027, 19:10 · Release 723: quiet window ended; NZ rules 631 to 634 on; Conestoga 183 pages stored; La Cité: 51 French pages stored at an `/en/` address after the language check had refused 60, my mistake, marked not to be used, D41 to the Platform Admin. Follow-up for the engine: the check should read the page's language, not only its address.
