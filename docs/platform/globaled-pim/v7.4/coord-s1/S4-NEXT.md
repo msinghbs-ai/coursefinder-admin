@@ -12,12 +12,12 @@
 | F6 | **University of Alberta:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:41:33 AEDT (row 11, 231c57bb-7fad-4952-9fb1-2ed85a65fc2e, 3.3 min, OFF) |
 | F7 | **Simon Fraser University:** the setting is saved: test it on every stored course page | Parked 02 Jan 2027 22:46:06 AEDT (row 13, 64290e13-302a-4e3e-b00f-974be7cdfcbd, 4.5 min, OFF) |
 | F8 | **University of Victoria:** the setting is saved: test it on every stored course page | done 02 Jan 2027 23:02:16 AEDT · v4 tested · 143/143 hashes OK · 30 fresh + 113 reused · OFF |
-| F9 | **Durham College:** the setting is saved: test it on every stored course page | claimed S4-FieldConfig 02 Jan 2027 23:47:58 AEDT |
+| F9 | **Durham College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 23:56:45 AEDT · R743 v4 · Canada 2027 row 15 · 4.9 min · OFF |
 | F10 | **University of Manitoba:** recipe from two courses, save, test | done 02 Jan 2027 23:52:26 AEDT · v1 tested · 889c5907 · Canada 2027 X/Z/AA/AD row 41 · OFF |
 | F11 | **University of the Fraser Valley:** recipe from two courses, save, test | stopped: Parked, 0/14 course identities proved · 02 Jan 2027 23:54:13 AEDT · v1 tested · c2b44333 · Canada 2027 X/Z/AA/AD row 27 · OFF |
 | F12 | **Vancouver Island University:** recipe from two courses, save, test | stopped: Parked, 0/32 course identities proved · 02 Jan 2027 23:56:05 AEDT · v1 tested · e524b062 · Canada 2027 X/Z/AA/AD row 30 · OFF |
-| F13 | **The King's University:** recipe from two courses, save, test | claimed S4-FieldConfig 02 Jan 2027 23:47:58 AEDT |
-| F5a | **Conestoga College** · R742/743 fee-year retest and marker | claimed S4-FieldConfig 02 Jan 2027 23:47:58 AEDT |
+| F13 | **The King's University:** recipe from two courses, save, test | Parked 02 Jan 2027 23:51:51 AEDT · R743 v1 · Canada 2027 row 44 · 2.3 min · OFF |
+| F5a | **Conestoga College** · R742/743 fee-year retest and marker | done 03 Jan 2027 00:02:29 AEDT · R743 v6 · Canada 2027 row 4 · 4.9 min · OFF |
 
 COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 11:24: he wants to start the next step himself after each answer, without waiting for the hourly task; the hourly task stays for when he is away. COORD-S1 keeps this list filled. Order and rules: `S4-FIELDCONFIG-STANDING-ORDER.md`.
 
