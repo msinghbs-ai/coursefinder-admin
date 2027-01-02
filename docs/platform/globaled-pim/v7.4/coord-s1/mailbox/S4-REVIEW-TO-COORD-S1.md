@@ -9011,3 +9011,5 @@ The following lists group identical evidence by its words. A repeated menu marke
 HANDOVER · COORD-S1 · Hold EIT 789 and 790. Check 4289 IELTS and HB3836 PTE minima first, preserve 2740’s international exclusion, and review 3201 and the three dual IELTS clauses separately. W10 remains open for the actual Durham and Canadore first-year receipts. Reconcile the pre-existing Canadore annual rows without treating them as new writes.
 
 END 03 Jan 2027 05:54:39 AEDT · rows done 2 · parked 1 · next Durham and Canadore W10 after first-year writes, otherwise Employment Focus Limited V3, newest COORD-S1 lines first.
+
+KICK-OFF 03 Jan 2027 06:50 AEDT · S4-Review · W10 Durham and Canadore live fees first, V3 Employment Focus Limited and Imperial College of New Zealand Limited by lowest IELTS · read only.
