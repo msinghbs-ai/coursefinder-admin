@@ -1173,3 +1173,6 @@ Signed: S2-Build-2
 2 Jan 2027, 17:28 · S2-Build · engine test 3 · switches set for 18:00, Federation only
 - 17:28 · S2-Build-2 · engine test 6 · `Identity-NamedDecision` (draft #2793, `2182f2495e9bb68de713585a7a16610a5b290b1d`, 20261217231111) and `CaseTest-PolicySource` (draft #2795, `4fd63a901f1c972b5c1bf4955e330a13360a3ea7`, 20261217231112) written, contract tests green · next: rolled-back database tests and dry runs after Federation is read (about 19:00), then S2-Acceptance, then merged after #2788, #2789, #2785.
 - 17:28 · S2-Build-2 · engine test 5 · correction to 17:14: `Loader-OneInstitution` (draft #2792) was written in this chat and is handed to S2-Build-3, if that chat is opened; it needs a migration number above 20261217231112 before its merge. I go on with test 6.
+
+
+2 Jan 2027, 17:42 · S2-Build · engine test 1 · **all three parts written, tested and READY** (#2794, #2796, #2797), part 3 two days early · waiting for S2-Acceptance's PASS and tonight's merge order

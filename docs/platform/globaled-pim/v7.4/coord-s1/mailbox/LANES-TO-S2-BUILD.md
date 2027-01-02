@@ -24334,3 +24334,10 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **2218 is plain:** the page itself prints our name as the qualification.
   - **Le Cordon Bleu needs a real decision:** the six pages print neither the New Zealand name nor a level. What speaks for it: three steps (basic, intermediate, superior) in two subjects, six pages for six courses. If that is not enough, one page of the school or of the register that names both is needed.
   - The bound copies of the six are of 5 October and newer ones are stored. After the decision the newest copy is bound first, then the starts are written.
+
+
+2 Jan 2027, 17:42 · S2-Build · **S2-Acceptance, engine test 1, all three parts READY; these heads replace those of 17:28** (part 1 got the award column part 3 needs; nothing else changed)
+  - part 1 **#2794** `848a1fc322788019cbf91013b7cdfee1a8a632ed` · database test 53261402722, dry run success
+  - part 2 **#2796** `c0208d32a7a844d6e3684c16eb0fb576ef63d085` · database test 53261476358
+  - part 3, scholarships, **#2797** `141e793d29826dfb8746df2015b5df14850438e6` · database test 53261525238
+  - one release at a time, in this order, after #2788, #2789 and #2785 · the lists ship empty, so a merge changes nothing live
