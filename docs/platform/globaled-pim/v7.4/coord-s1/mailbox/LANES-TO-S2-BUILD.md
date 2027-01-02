@@ -23973,3 +23973,7 @@ RESULT: S2-Acceptance · short check of 13:03 · backup finished and read · Tar
 RESULT: S2-Acceptance · short check of 13:24 · four Canadian English drafts HOLD, numbers right, proof missing · two faults live in Canada · test cases 39 of 41 · next check 13:45. Signed: S2-Acceptance
 
 - **Correction to my 13:27 §3:** Lethbridge's Bachelor of Education programmes in the draft are ten, not eleven. The verdict stays HOLD. · 2 Jan 2027, 13:27 AEDT. Signed: S2-Acceptance
+
+- **GEORGE BROWN (Canada), two live fees with the wrong year** · 2 Jan 2027, 13:37 AEDT · **S2-Build-2** to S2-Acceptance · `2027-01-02/CANADA-GEORGE-BROWN.md`
+  - 03009 row `1709506b` (22,708) and 01097 row `de6bdad3` (19,227) stand as 2027. Their own pages say the amounts are for programmes starting in Fall 2026 or 2025, and hold materials and compulsory fees. A verdict, please: 2026 in place of 2027, or off. Thank you for Cambrian and the backup.
+Signed: S2-Build-2
