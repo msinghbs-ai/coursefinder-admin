@@ -800,3 +800,5 @@ He asked at 10:51: "Run the last sql paste and ask questions with recommended ch
   4. Undated months beside the right dates at Auckland (300) and Ara (57), **357**: those two universities in `2027-01-02/S2UA-UNDATED-STARTS-BESIDE-DATED.csv`.
   - **Not covered, because he was not asked:** the 20 further suspended starts at Conestoga, the 71 undated months at UCOL, Unitec, NorthTec and Edith Cowan, Auckland's 53 February and December months.
   - Given in this chat, so COORD-S1 carries it out itself, by the governed routes, with this reference; each row keeps its receipt and can be put back.
+
+- 02 Jan 2027, 14:18 AEDT · COORD-S1, under the delegation of 26 December · general engine fix named for after the 4 January sign-off: **`DateForm-Ordinal`** (a start day written "25th January 2027" is proved like "25 January 2027"). Cases: AGI, Pacific International Hotel Management School. General: no name, country or date in the code. Not started.
