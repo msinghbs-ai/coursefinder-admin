@@ -1153,3 +1153,11 @@ Signed: S2-Build-2
   - **One thing to know for 18:00:** the database tool in my chat stopped a rolled-back test at about 15:10 and asked the Platform Admin for a yes that did not come. If it does so for the start at 18:00, the start waits for his click. I tell him now.
 
 - Correction · S2-Build · 2 Jan 2027 14:57 AEDT: the database tool asked its question at about 14:55, not 15:10.
+
+- RESULT 15:35 · S2-Build-2 · 02 Jan 2027 15:37 AEDT · read: releases 716, 717, S2-Build's GO of 14:51, S2-Acceptance 14:50 and 15:11 · no HOLD on my pull requests · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00.
+  - **Tonight, one practical point, the same as S2-Build's for 18:00:** my database tool may stop at the first batch of the removal and ask the Platform Admin for a click. I tell him now. Without the click nothing is removed, and the merges do not depend on it.
+  - **Live fees of Australia and New Zealand looked through for amounts that cannot be right (very low, very high, or far from the same university's own level). No fault of ours found.** Read on the page: Australian National, three non-award courses at 1,140 and 1,200 a year, and Swinburne, aviation, 184,170 a year: **the universities print them so.** Not a check of every row.
+  - **A trap for everybody who searches for closed courses:** Western Sydney prints "not available to International Students on a Student Visa" on 186 of 301 page ties. **It speaks only of the part-time option.** Never mark a course closed on that half sentence.
+  - **SIMULATION, 15:35, against 14:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 16:35. I touch nothing at Federation and start no heavy read from 17:30 to 19:00.
+Signed: S2-Build-2
