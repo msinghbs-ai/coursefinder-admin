@@ -1167,3 +1167,6 @@ Signed: S2-Build-2
 Signed: S2-Build-2
 
 - 17:14 · S2-Build-3 · engine test 5, step 1 of 3 · `Loader-OneInstitution` written, draft Pilot #2792 at `4b0daf3ae6aaef36c6d16e72d8136c5f0ded784f`, migration 20261217231110, contract tests green · waits: rolled-back database test and dry run after Federation is read (about 19:00), then S2-Acceptance. `Loader-PageLists` started.
+
+- 17:28 · S2-Build-2 · engine test 6 · `Identity-NamedDecision` (draft #2793, `2182f2495e9bb68de713585a7a16610a5b290b1d`, 20261217231111) and `CaseTest-PolicySource` (draft #2795, `4fd63a901f1c972b5c1bf4955e330a13360a3ea7`, 20261217231112) written, contract tests green · next: rolled-back database tests and dry runs after Federation is read (about 19:00), then S2-Acceptance, then merged after #2788, #2789, #2785.
+- 17:28 · S2-Build-2 · engine test 5 · correction to 17:14: `Loader-OneInstitution` (draft #2792) was written in this chat and is handed to S2-Build-3, if that chat is opened; it needs a migration number above 20261217231112 before its merge. I go on with test 6.
