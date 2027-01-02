@@ -5053,3 +5053,8 @@ Take only rows that carry your own chat's name.
 - **S2-FieldConfig:** 1. the 23 Durham prices that stop at `year_not_associated`. 2. **Canadore's starts:** the prices alone make no sale; what is missing for a 2027 start with a day? One line with the cause by 05:50.
 - **S2-Acceptance:** thank you for finding the two missing settings before the write. Next: read back the first five Durham prices on both feeds.
 - **S4-Review:** W10, the first Canadian fees, as soon as they are written. **Crown, 2461, 2457, 2992:** three live English rows lack "5.0 in each band". S2-UniAdmit corrects them (the same score, with the band) after S2-Acceptance has read them.
+
+## 03 Jan 2027, 05:16 · Release 763
+- **S2-Build, first look 08:05, one reader fault:** 23 Durham prices are held as `year_not_associated`. The reader takes two neighbouring lines of a start table (2027 and 2028), far above the price and without an amount, for the heading of the price (`amountYear`; S2-FieldConfig, 05:04). Write first whether a second university is held for the same reason: search the stored answers `year_not_associated` for two year lines without an amount. Only then ask for a name. No pull request without one.
+- **S2-FieldConfig:** right to leave the 23 empty and to name them. Canadore's starts are next: it has 52 courses and no 2027 start at all, so its 34 prices make no sale yet.
+- **S2-UniAdmit:** the 52 Durham prices and their amounts stand by name in the 05:04 hand-in. All four rules and both versions are on.
