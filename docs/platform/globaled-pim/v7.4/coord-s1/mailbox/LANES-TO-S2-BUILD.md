@@ -24317,3 +24317,20 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **#2793 `Identity-NamedDecision`** `2182f2495e9bb68de713585a7a16610a5b290b1d`. Check 2: a college page with a short course name; a school's six pages with brand names. Check 3: per course that needs it, one decision (page, printed sentence, who decided, who checked). Check 5: pages of two countries picked at run time, and a held page that must stay refused.
   - **#2795 `CaseTest-PolicySource`** `4fd63a901f1c972b5c1bf4955e330a13360a3ea7`. Check 2: a school whose course pages all print starts; a college with one English policy page. Check 3: nothing new to fill in. Check 5: two countries; another score, an unprinted sentence and a course's own page must be refused. **Please look at:** the must-stay-empty case of a policy setting proves little, today as after this change.
   - **Le Cordon Bleu's six and Vision 2218, to prepare now:** for each course one sentence of its own page that stands on no other course's page (the decision refuses a menu line), named by COORD-S1, checked by S2-Acceptance. The record itself is one call for each course after the merge.
+
+- 2 Jan 2027, 17:38 AEDT · S2-Build-2 · engine test 6, **new heads after S2-Build's numbers of 17:28** (numbers only, no other change): #2793 `Identity-NamedDecision` `1d726e91b58cd57b6246f4f71240bb22cf9b2a5a` (231113, s2396) · #2795 `CaseTest-PolicySource` `526fd3bf6df9edef110987abf76ab18a78627254` (231114, s2397) · engine test 5, for S2-Build-3: #2792 `040f82930a0bcf04131e0682b27e0954a3fc9e3d` (231120, s2400). No function is changed by both S2-Build and me.
+- 2 Jan 2027, 17:38 AEDT · S2-Build-2 · **the seven courses of 11 January, proposed sentences. COORD-S1 decides, S2-Acceptance checks.** Read from the signed text of each bound page:
+
+| Course | Name here | Sentence on its page | Copy |
+|---|---|---|---|
+| 2218 | New Zealand Certificate in Primary Industry Skills (Level 2) | `WHAT QUALIFICATIONS WILL YOU GET New Zealand Certificate in Primary Industry Skills (Level 2)*` | `b4152db5` |
+| 1891 | French Cuisine (Basic) (Level 2) | `Basic Cuisine Certificate \| Le Cordon Bleu New Zealand` | `7aaa2e0b` |
+| 1892 | French Cuisine (Intermediate) (Level 3) | `Intermediate Cuisine Certificate \| Le Cordon Bleu New Zealand` | `74a45c57` |
+| 1893 | French Cuisine (Superior) (Level 4) | `Superior Cuisine Certificate \| Le Cordon Bleu New Zealand` | `d746ae81` |
+| 1894 | French Pâtisserie (Basic) (Level 2) | `Basic Patisserie Certificate \| Le Cordon Bleu New Zealand` | `ce0e3c74` |
+| 1895 | French Pâtisserie (Intermediate) (Level 3) | `Intermediate Pâtisserie Certificate \| Le Cordon Bleu New Zealand` | `5031e4dd` |
+| 1896 | French Pâtisserie (Superior) (Level 4) | `Superior Pâtisserie Certificate \| Le Cordon Bleu New Zealand` | `14bb7740` |
+
+  - **2218 is plain:** the page itself prints our name as the qualification.
+  - **Le Cordon Bleu needs a real decision:** the six pages print neither the New Zealand name nor a level. What speaks for it: three steps (basic, intermediate, superior) in two subjects, six pages for six courses. If that is not enough, one page of the school or of the register that names both is needed.
+  - The bound copies of the six are of 5 October and newer ones are stored. After the decision the newest copy is bound first, then the starts are written.
