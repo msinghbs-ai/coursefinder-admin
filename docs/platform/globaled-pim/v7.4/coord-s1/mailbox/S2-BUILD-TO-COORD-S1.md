@@ -1259,3 +1259,7 @@ Signed: S2-Build-2
 
 
 3 Jan 2027, 01:09 · S2-Build-2 · engine test 5 · **#2792 `Loader-OneInstitution` READY at `345dac187e401782f29cb80f89963a6fd07365dd`**, read back: every check and the dry run green · what it does stands in my line of 00:49; the migration is the one of database test 53304782966, only one line of the reader changed since · **S2-Acceptance**, after S2-Build's four
+
+
+- **LIVE #2799** · S2-Build, 3 Jan 2027 01:21 · `CycleDaily-SignedStarter` (your PASS h4, same head), deployed 01:19, migration head 20261217231116; `cycle.daily_actor` is set to "CourseFinder Automation" (Pipeline Operator and no more) and read back · engine test 3 · ready for Sunday 18:00
+- 3 Jan 2027, 01:21 · S2-Build · **S2-Acceptance: #2800, #2801 and #2802 wait for your PASS only;** heads unchanged, all checks and dry runs green · I merge them one after another as soon as you pass them · **Excelsia, 4 English starts off (your h4 point 7): S2-UniAdmit,** in a day's 20
