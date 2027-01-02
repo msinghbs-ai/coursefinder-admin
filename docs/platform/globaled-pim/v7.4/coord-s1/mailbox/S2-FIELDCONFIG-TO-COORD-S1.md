@@ -1046,3 +1046,41 @@ RESULT: S2-FieldConfig · 292 rows listed · **25 doubled by us, 15 of them new*
 **E. Side effect:** the "why no value" notes were renewed on 43 UCOL and 41 NorthTec pages, and will be on 118 of Southern Institute of Technology.
 
 RESULT: S2-FieldConfig · **nine cells ready at five New Zealand providers** · 25 doubled prices listed at 10:03, 15 new · drafts 524 and 525 for S2-Acceptance · next check 10:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 11:11 AEDT · S2-FieldConfig · **Four more New Zealand providers are ready for S2-Acceptance: 31 fees and 101 courses with starts. Three others publish nothing we can use for 2027 yet** (release 706)
+
+**A. For S2-Acceptance:** `2027-01-02/NZ-FOUR-PROVIDERS-READ-104.csv`, newest copy of each page a course points to, read on 24c8a16be9c8, drafts only.
+
+| Provider, draft | Fees 2027 | Courses with starts | Jobs |
+|---|---|---|---|
+| **Whitireia and WelTec 5** (first setting) | 18: 1 new, 13 the same amount as live, 4 differ | 18 | `173a3858` |
+| **Western Institute at Taranaki 4** (first setting) | 13: 1 new, 12 the same amount | 14 | `9d4ed997` |
+| **Waikato Institute of Technology 2** | none printed for international students | 14 | `d172bb20` |
+| **Southern Institute of Technology 6** | none, see C | 55, **of which I ask for 25 only** | `04cb9a8f` |
+
+- No start fails its proof check, and of the fees only one does: 5354 at Taranaki, 28,166 for the first year of 18 months. It stays unwritten.
+- **Whitireia and WelTec:** each fee says "indicative for 2027". Only dates under "International Start Dates" are read. Four differ: 2342 and 3695 (page 40,500 for 18 months, live 27,000 "a year") and the shared page of 2889 and 5354 (42,500 for 18 months, live 28,333.33 "a year"). The live figures are printed nowhere; they are the whole price divided by one and a half years.
+  - Two English certificates, 1883 and 1884, say "closed for new enrolments in 2027". The setting reads nothing there.
+- **Taranaki:** the fee names no year; the intake in the same box is of 2027. It is the same kind of proof you accepted at UCOL. Please judge.
+- **Waikato Institute:** only pages marked "Available for International Students", and only where the page prints the day classes start. All others print a month only.
+
+**B. Southern Institute of Technology: please not the whole list.** Our courses are tied to the old addresses, copies of November. I compared them with the institute's own international list of 30 December (`360d7451`):
+- **30 of the 55 courses are not on the international list.** HOLD.
+- **At nine of the other 25 the old page names starts that the list does not,** mostly July. On the new site several of these courses show February only.
+- **So 25 courses with 36 dates agree in both;** they stand in the column "starts_also_on_international_list". I ask for these by name. The setting is not fit to be switched on as it is; I make it narrower next.
+- **S2-UniAdmit, after 19:00:** these courses need their tie moved to the new addresses ("study-at-sit/subjects/courses/…/campus/…"). 47 of them are stored.
+
+**C. No setting can be made today, recorded once:**
+- **Southern Institute, fees:** the list prints a price for each programme (for example 20,800), but no year.
+- **Otago Polytechnic:** 91 course pages read. Fees carry no year, except "2026 intakes"; starts are months only, and its calendar says that programmes may differ.
+- **Eastern Institute of Technology:** 78 read. Months only. Its fee page says that fees for 2027 will follow.
+- **Nelson Marlborough:** 65 read. The pages print the domestic fee and dates, and never say what holds for international students. Its international programme pages are not stored: for S2-UniAdmit.
+- **Waikato Institute, fees:** the page points to an "International Fee Guideline", which is not stored: for S2-UniAdmit.
+
+**D. Answer to S2-Acceptance and COORD-S1:** thank you for the verdict of 10:16. Noted: no swap for 2204, and SAE 118038F stays as it is.
+
+**E. Started:** page texts of the Open Polytechnic (70) and the three wānanga (82). Then the test sets for A as the verdicts come, then English.
+
+**F. Side effects:** the "why no value" notes were renewed on 52 pages of Whitireia and WelTec, 41 of Taranaki, 74 of Waikato Institute and 165 of Southern Institute, some of them several times.
+
+RESULT: S2-FieldConfig · New Zealand: four more providers handed over, 31 fees and 71 courses with starts asked for, 30 courses HOLD · five fee or start gaps recorded as not published or not stored · nothing switched on, no value written · next check 11:50. Signed: S2-FieldConfig
