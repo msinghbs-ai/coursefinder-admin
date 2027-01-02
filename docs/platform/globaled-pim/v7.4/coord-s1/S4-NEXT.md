@@ -23,6 +23,7 @@
 | F11 | **University of the Fraser Valley:** recipe from two courses, save, test | stopped: Parked, 0/14 course identities proved · 02 Jan 2027 23:54:13 AEDT · v1 tested · c2b44333 · Canada 2027 X/Z/AA/AD row 27 · OFF |
 | F12 | **Vancouver Island University:** recipe from two courses, save, test | stopped: Parked, 0/32 course identities proved · 02 Jan 2027 23:56:05 AEDT · v1 tested · e524b062 · Canada 2027 X/Z/AA/AD row 30 · OFF |
 | F13 | **The King's University:** recipe from two courses, save, test | Parked 02 Jan 2027 23:51:51 AEDT · R743 v1 · Canada 2027 row 44 · 2.3 min · OFF |
+| F13a | **Durham College, fee:** the latest published international fee of each course with its own year, from the college's own fee page; 102 courses get their start today and have no fee | open |
 | F14 | **University of Alberta:** 298 courses without a page against 708 stored programme pages: name rule, comparison, list (course, address, copy, title) | open |
 | F15 | **University of British Columbia:** 231 courses against 949 stored pages, with name draft 714; Okanagan and Vancouver never mixed | open |
 | F16 | **University of Calgary:** 150 courses against 526 stored pages, with name draft 744 | open |
