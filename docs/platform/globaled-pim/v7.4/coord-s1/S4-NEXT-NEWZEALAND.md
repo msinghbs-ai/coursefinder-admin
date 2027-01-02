@@ -1,6 +1,14 @@
 # S4-NewZealand: English first, then entry text where it is off
 
-**CLOSED, 02 Jan 2027, 21:28. No work is taken from this list any more.** Your rows stand in the course links Google Sheet, tabs `Canada 2027` and `New Zealand 2027`; without the Sheet, in `CANADA-2027.csv` and `NEW-ZEALAND-2027.csv`. Take the first row with your chat's name and status Next. "No open step" is only right when no row with your name says Next.
+**OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
+
+| # | University and step | State |
+|---|---|---|
+| Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| Y2 | **Tai Poutini Polytechnic:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| Y5 | **Selkirk, Douglas, Aurora, Emily Carr, British Columbia Institute of Technology, Vancouver Community College,** in this order: pages, recipe, saved setting, test | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 

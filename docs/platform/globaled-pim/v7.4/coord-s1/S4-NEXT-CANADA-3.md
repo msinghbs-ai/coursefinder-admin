@@ -1,6 +1,12 @@
 # S4-Canada-3: numbers 29 to 55, most pages first
 
-**CLOSED, 02 Jan 2027, 21:28. No work is taken from this list any more.** Your rows stand in the course links Google Sheet, tabs `Canada 2027` and `New Zealand 2027`; without the Sheet, in `CANADA-2027.csv` and `NEW-ZEALAND-2027.csv`. Take the first row with your chat's name and status Next. "No open step" is only right when no row with your name says Next.
+**OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
+
+| # | University and step | State |
+|---|---|---|
+| G1 | **Georgian College:** the setting is saved: test it on every stored course page | open |
+| G2 | **Kwantlen Polytechnic University:** the old pages do not fit. Take the addresses of the 2027 fee, calendar and English pages from the site map, fetch them, save a new version, test it | open |
+| G3 | **Humber College:** pages, recipe, saved setting, test | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 

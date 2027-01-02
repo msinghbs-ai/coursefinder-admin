@@ -1,6 +1,19 @@
 # S4: the next steps, run one at a time
 
-**CLOSED, 02 Jan 2027, 21:28. No work is taken from this list any more.** Your rows stand in the course links Google Sheet, tabs `Canada 2027` and `New Zealand 2027`; without the Sheet, in `CANADA-2027.csv` and `NEW-ZEALAND-2027.csv`. Take the first row with your chat's name and status Next. "No open step" is only right when no row with your name says Next.
+**OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
+
+| # | University and step | State |
+|---|---|---|
+| F1 | **University of Calgary:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| F2 | **Carleton University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| F3 | **University of British Columbia:** the setting is saved: test it on every stored course page | open |
+| F4 | **University of Lethbridge:** the setting is saved: test it on every stored course page | open |
+| F5 | **Conestoga College:** the setting is saved: test it on every stored course page | open |
+| F6 | **University of Alberta:** the setting is saved: test it on every stored course page | open |
+| F7 | **Simon Fraser University:** the setting is saved: test it on every stored course page | open |
+| F8 | **University of Victoria:** the setting is saved: test it on every stored course page | open |
+| F9 | **Durham College:** the setting is saved: test it on every stored course page | open |
+| F10 | **Langara, Rockies, Mount Royal, Confederation, Niagara, Royal Roads, Capilano,** in this order: the setting is saved: test it on every stored course page | open |
 
 COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 11:24: he wants to start the next step himself after each answer, without waiting for the hourly task; the hourly task stays for when he is away. COORD-S1 keeps this list filled. Order and rules: `S4-FIELDCONFIG-STANDING-ORDER.md`.
 
