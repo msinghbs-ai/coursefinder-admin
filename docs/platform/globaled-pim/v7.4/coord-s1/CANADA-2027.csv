@@ -1,17 +1,11 @@
 #,University,Chat,Status,Step,Courses,With page,Fee 2027,"Fee, older year",Start 2027,English (IELTS),Entry,Recipe: fee,Recipe: start,Recipe: English,Recipe: entry,Pages used,Sample course 1,Sample course 2,Stuck on,Lesson,Updated,Provider ID
-1,Conestoga College,S4-FieldConfig,Working,4,270,264,0,7,2,0,0,"Draft: International tuition for 2 terms of the academic year the page names, which is one full-time year.",,,,"English: https://www.conestogac.on.ca/international/apply-to-conestoga/admission-requirements
-fees: https://www.conestogac.on.ca/fulltime/electrical-engineering-technology
-dates: https://www.conestogac.on.ca/fulltime/financial-technology","Financial Technology (1519)
-Fee: not held
-Start: 11 Jan 2027
-English: not held
-Entry: not held
+1,Conestoga College,S4-FieldConfig,Parked,4,270,264,0,7,2,0,0,"Draft: International tuition for 2 terms of the academic year the page names, which is one full-time year.",,"Draft: Graduate certificate IELTS 6.5 overall, no band less than 6.0; IT/engineering caveat; samples held.",,"English: https://www.conestogac.on.ca/international/apply-to-conestoga/admission-requirements
+Financial Technology evidence: 556db3b5-29c9-4e65-a2f6-eca6bd1be9ea
+Information Technology Project Management evidence: 004954da-05f1-4533-aa7a-e086b1161736","Financial Technology (1519)
+English: held — course page prints no threshold; central policy is 6.5/no band below 6.0; IT/engineering caveat
 https://www.conestogac.on.ca/fulltime/financial-technology","Information Technology Project Management (1566)
-Fee: not held
-Start: 11 Jan 2027
-English: not held
-Entry: not held
-https://www.conestogac.on.ca/fulltime/information-technology-project-management",2027/28 fees come out in spring 2027,"Entry text is not on the course page. It is on <course page>/admissions under ""Admission requirements"".","2 Jan 2027, 20:25",7b35d38d-08da-4aec-9110-c60e29dc0b45
+English: held — course page prints no threshold; central policy is 6.5/no band below 6.0; IT/engineering caveat
+https://www.conestogac.on.ca/fulltime/information-technology-project-management",Two sample course pages do not print a course-specific English threshold; central policy says IT/engineering may vary. S2-Acceptance review required.,Do not apply the provider default to IT/engineering programmes without course-specific proof.,02 Jan 2027 21:05:44 AEDT,7b35d38d-08da-4aec-9110-c60e29dc0b45
 2,College of the North Atlantic,S4-Canada-2,Working,7,105,104,0,68,0,13,9,,"Dates page: winter semester starts 4 Jan 2027, spring 10 May 2027.",On,"On: from ""Admission Requirements"" to ""Courses""","dates: https://www.cna.nl.ca/mycna/supports/academic-dates
 fees: https://www.cna.nl.ca/admissions/international/tuition-fees
 English: https://www.cna.nl.ca/program/medical-laboratory-technology","Architectural Engineering Technology (7A7)

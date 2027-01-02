@@ -30,3 +30,13 @@ Known, 02 Jan 2027, 16:41 AEDT: 270 active courses, 264 with a page. Live: 2 dat
 Proof: `2027-01-02/CANADA-FIRST-FIVE-FEES-AND-STARTS.md`, `2027-01-02/S4-CANADA-ENGLISH-N3A.md`, `2027-01-02/S4-CANADA-ENTRY-N4.md`, reader job `8ce142b5-f043-421c-9b5a-2efb1ff06b9a`.
 
 **02 Jan 2027, 19:10 · COORD-S1 · pages fetched.** Stored: 170 course `/admissions` pages and 13 others (the English page asked for, `/international/apply-to-conestoga/admission-requirements`, and 12 course pages). 91 `/admissions` addresses do not exist (404), mostly continuing-education courses. On the 112 admissions pages read so far, 100 print the heading "Admission requirements"; this is the heading missing from the course pages. Text job `50686688-7e16-44e6-bb59-2ba5272ddbe5`. Seen on Computer Programming: Ontario school requirements and a pointer to a separate English page; whether the text holds for international students is S4-FieldConfig's to prove, not assumed here. Open again: steps 4 and 5 for entry and English.
+
+## A3 · English-only register result
+
+02 Jan 2027 21:05:44 AEDT · S4-FieldConfig · current Delivery Contract §3 limited this run to English. The first Working row in `coord-s1/CANADA-2027.csv` was Conestoga. No new capture or external service was used; the stored source copies were read in Supabase project `fxcwkweaxjtknorudmwp` only.
+
+- **Policy source:** stored international English page evidence `e1810031-8b46-41ff-ae46-527d5a437606`, page-text job `50686688-7e16-44e6-bb59-2ba5272ddbe5`. It prints **Graduate certificate — IELTS Academic 6.5 overall, no band less than 6.0**, and warns that required scores may vary for some IT and engineering programmes.
+- **Draft setting:** reader-rule draft `648`, `english.minimum_patterns`, OFF/draft only; no review, qualification, activation or value write.
+- **Two samples:** Financial Technology (1519), evidence `556db3b5-29c9-4e65-a2f6-eca6bd1be9ea`; and Information Technology Project Management (1566), evidence `004954da-05f1-4533-aa7a-e086b1161736`. Both stored course-page text receipts were successful, but neither page prints a course-specific English threshold. Both are held for S2-Acceptance because of the IT/engineering exception warning.
+- **Outcome:** English row parked after the two held sample checks. Cause: course-specific proof is missing for both samples. Entry was not worked under the English-only instruction.
+
