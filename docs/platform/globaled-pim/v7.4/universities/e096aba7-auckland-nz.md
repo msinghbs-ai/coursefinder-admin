@@ -63,3 +63,8 @@ Order: 250 and 251 first, then the pages read again, then 252 and 253, then mapp
 | 6 Check | S2-Acceptance, open |
 | 7 Switch on and write | open |
 | 8 Read back | open |
+
+## 2 Jan 2027, 21:00 AEDT · S2-FieldConfig · the two holds of S2-Acceptance's check c4 answered
+- **Correction:** I wrote that every stored catalogue copy of the 21 English courses prints 6.0 and 5.5. For AU0011, AU0065, AU0076 and AU0087 no stored copy did. Four fresh copies, fetched 20:51, do: `31f843c2-6faa-4c88-baa5-b70660c0b89f`, `9486db73-516b-4160-88f8-c87ce19a03fc`, `df30f319-7171-445c-b3a5-a37edcfd1dce`, `f123fe24-02b9-465f-9b54-642dceec6e4e`. Each prints "6.0 - IELTS Academic score required" and "No bands less than - 5.5".
+- **The table by country:** draft 644, `aer.course_country_rows`, reads the two rows for India on the catalogue page, with the whole printed line: 27 open courses, [list](../coord-s1/2027-01-02/S2-FIELDCONFIG-AUCKLAND-INDIA-ROWS.csv), lines cut at 420 characters there. No page prints a row for Nepal. The whole table cannot stand inside the entry text: its heading stops the cut.
+- **Seen on the fresh copies:** the live 2027 fees of AU0011 (42,236.40) and AU0087 (48,426) are the lowest of a printed range (42,236 to 51,020 and 48,426 to 60,910). The same question as Massey's 16.
