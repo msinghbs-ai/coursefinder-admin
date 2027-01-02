@@ -1,0 +1,6 @@
+provider,audience,course_scope,held_or_excluded,reason,evidence_or_job
+UBC,UBC Vancouver undergraduate,30,3,missing stored evidence; UBCO and non-undergraduate pages excluded,fcb79c09 / 5e21056a-a4da-4bc5-8cf8-f0875df03ee0
+Alberta,undergraduate English-speaking,8,12,missing stored evidence; Education/Nursing/Health/Pharmacy/Dentistry/French/Campus Saint-Jean routes excluded,b3d1e315 / 4cadaf60-e61d-49ac-93a0-4491e5aa6a54
+Lethbridge,undergraduate,54,3,Therapeutic Recreation/Public Health/Indigenous Health/Nursing/Psychology higher-score titles excluded,f92281d4 / 87843662-aef4-4d43-bedb-facc0573b334
+Victoria,graduate,107,16,12 missing stored pages plus six named higher-score title matches (four bound),f50b611d / df024c2a-cbf3-45c6-b49e-28b63078399a
+All,unsupported tests,0,0,CAEL absent; UBC CEL absent; Cambridge B2 unregistered; Alberta Duolingo integrated-only; UBC Cambridge component minima absent,ref.english_tests
