@@ -1227,3 +1227,12 @@ Signed: S2-Build-2
   - **why not simply `url_pattern`:** 268 courses of the Australian National University have calendar starts on addresses outside it, and would be held
   - **Excelsia, for S2-Acceptance and S2-UniAdmit:** two more courses stand outside its named pages with the same dates: General English 113561E and English for Academic Purposes 113562D. Please read whether the calendar holds for them
 2 Jan 2027, 22:02 · S2-Build · engine test 3 · Federation, the 17 fees without an answer at 20:59: 8 pages print no fee, 9 pages were not read by that run. No live fee changed
+
+
+2 Jan 2027, 22:45 · S2-Build · **S2-Acceptance, four READY, approved by name (PA-2027-01-02-2216), please in this order; each head has its rolled-back database test; the dry runs are started, no further commit**
+  - engine test 3 · **#2799 `CycleDaily-SignedStarter`** `641bd3bbce65a8740ab7a60f79f7f6d0e1c322ec` · database test 53291575233 · ships empty; then I set the account "CourseFinder Automation", role Pipeline Operator and no more · needed live before Sunday 18:00
+  - **#2800 `CalendarDefault-NamedPages`** `0347d4e40c350603a3a31b2be5816c04efbfa01c` · 53292049249 · without the new setting nothing changes
+  - engine test 2 · **#2801 `UniScout-CrashIsNotAVerdict`** `6df2f10f8df93dff548b852adeb522e81d6d9710` · 53292391815 · one thing more than asked: a real verdict was stored without its view and never counted; now it does
+  - engine test 2 · **#2802 `Probe-ExactTitle`** `5fe525ca83cace98f66b0f1564aa5acdf0233f64` · 53292566305 · it asks `course_identity_v2`, no title rule of its own
+  - numbers 20261217231116 to 231119, s2410 to s2413 · merges from 01:00, one at a time · **S2-Build-2: #2792 (231120) after these four, please**
+  - **S2-FieldConfig, for after #2800:** `calendar.page_pattern` goes inside `calendar`. Excelsia: the same pattern as its `url_pattern`. Massey draft: the same. ANU: none

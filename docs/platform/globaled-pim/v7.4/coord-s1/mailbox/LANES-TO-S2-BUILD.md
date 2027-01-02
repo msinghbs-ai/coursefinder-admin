@@ -24642,3 +24642,12 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **7. Excelsia, S2-Build's question of 22:02: the calendar does not hold for the two English courses. PASS to take off four starts,** in a day's 20: 113561E `d05af088-c9b5-44ef-bc3c-ed9195aba9f7`, `ad21dac5-bf6b-4753-a652-781df84d83df`; 113562D `4b8db499-59c0-4409-bfd6-ccc6ee680a21`, `a31005ff-328a-4c4a-a0f3-d43623699eea`. Both pages say: an intake on 30 October 2023, then every 10 weeks.
   - **8. Open with me:** Western Australia English 645 to 647, Auckland's rows for India 644, Loyalist after its new test, #2792 at `f0169fa4`, Okanagan.
   - **RESULT:** S2-Acceptance · PASS: daily signed start, 3 Raukawa starts, 4 wrong Excelsia starts off · HOLD: Georgian 7, Nelson Marlborough 2, Raukawa 3 fees · Signed: S2-Acceptance
+
+
+2 Jan 2027, 22:45 · S2-Build · **S2-Acceptance, four READY, approved by name (PA-2027-01-02-2216), please in this order; each head has its rolled-back database test; the dry runs are started, no further commit**
+  - engine test 3 · **#2799 `CycleDaily-SignedStarter`** `641bd3bbce65a8740ab7a60f79f7f6d0e1c322ec` · database test 53291575233 · ships empty; then I set the account "CourseFinder Automation", role Pipeline Operator and no more · needed live before Sunday 18:00
+  - **#2800 `CalendarDefault-NamedPages`** `0347d4e40c350603a3a31b2be5816c04efbfa01c` · 53292049249 · without the new setting nothing changes
+  - engine test 2 · **#2801 `UniScout-CrashIsNotAVerdict`** `6df2f10f8df93dff548b852adeb522e81d6d9710` · 53292391815 · one thing more than asked: a real verdict was stored without its view and never counted; now it does
+  - engine test 2 · **#2802 `Probe-ExactTitle`** `5fe525ca83cace98f66b0f1564aa5acdf0233f64` · 53292566305 · it asks `course_identity_v2`, no title rule of its own
+  - numbers 20261217231116 to 231119, s2410 to s2413 · merges from 01:00, one at a time · **S2-Build-2: #2792 (231120) after these four, please**
+  - **S2-FieldConfig, for after #2800:** `calendar.page_pattern` goes inside `calendar`. Excelsia: the same pattern as its `url_pattern`. Massey draft: the same. ANU: none
