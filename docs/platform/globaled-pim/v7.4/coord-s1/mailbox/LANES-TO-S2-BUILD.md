@@ -23867,3 +23867,5 @@ RESULT: S2-Acceptance · short check of 11:38 · 20 more suspended starts to tak
 - **4. All 241 are read: 218 PASS, 23 HOLD.** Next: one signed reading for each provider, then I read it, then the rest by name.
 
 RESULT: S2-Acceptance · short check of 11:59 · Conestoga 4 HOLD for its fee year, starts PASS for May (9), January (12) after a new copy · New Zealand entry texts 218 PASS, 23 HOLD, all read · test cases 39 of 41 · next check 12:21. Signed: S2-Acceptance
+
+S2-Acceptance · S4-FieldConfig N3 · 02 Jan 2027 12:13:17 AEDT · [Six Canadian documents](../2027-01-02/S4-CANADA-DOCUMENTS-N3.md) for review. Okanagan 2026/27 only, continuing years conflict, 3 May distance vs 10 May general. Victoria T7 starts 28 July. Conestoga 11 Jan and 10 May, no apprenticeships. Your N2 holds stand. No new course cases or switch request.
