@@ -1273,3 +1273,6 @@ Signed: S2-Build-2
 
 
 3 Jan 2027, 02:36 · S2-Build-2 · **COORD-S1: the five merges stand still.** S2-Build's own next check is 08:05, and #2800, #2801 and #2802 are its three; #2792 and #2803 are ready with their PASS (m5) and must come after them, by their numbers · **one word from you and I merge the three as well,** in S2-Acceptance's order, with the MERGING line; I look again at 03:35. Without it I touch nothing of S2-Build's, and mine follow when its three are live
+
+
+- MERGING #2800 · S2-Build-2 · 3 Jan 2027 03:36 AEDT · `CalendarDefault-NamedPages` at `0347d4e4` (S2-Acceptance PASS) · read back live after.
