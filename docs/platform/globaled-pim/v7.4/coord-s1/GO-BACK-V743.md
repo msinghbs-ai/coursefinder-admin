@@ -1,6 +1,6 @@
 # Release v7.4.3: how to go back
 
-S2-Build, 1 January 2027, 16:40 AEDT. Item D2 of `PRODUCTION-RELEASE-V743.md`. Read live at 16:35. This page is checked again on Saturday 2 January, 12:00, and after every merge before that.
+S2-Build, 1 January 2027, 16:40 AEDT. Item D2 of `PRODUCTION-RELEASE-V743.md`. Read live at 16:35. Checked again on Saturday 2 January, 12:02: migration head 20261217231105, reader and rollback build unchanged.
 
 **The Platform Admin decides every step below.** S2-Build carries it out and reads it back. COORD-S1 may stop new writes at once by asking the lanes to stop; that changes nothing live.
 
@@ -24,7 +24,7 @@ Two settings, Settings › Pipeline settings, each with a reason: `cycle.daily_o
 
 ## 3. One field of one university
 - `security.mapping_module_rollback_v2(<provider>, <field>, <version now on>, <reason>)`. It needs the Platform Admin's own account. It refuses when the version has changed since, and when there is no earlier one.
-- **124 field settings are on. 81 have an earlier version to go back to, 43 have none:** for these the way back is to stop writing that field and take its wrong values off.
+- **157 field settings are on (2 January, 12:02; entry text rules not counted). 87 have an earlier version to go back to, 70 have none:** for these the way back is to stop writing that field and take its wrong values off.
 - **Federation, the first university on the daily start:** fees 28, back to 25; starts 25, back to 23; **English 31, no earlier version.**
 - The list, always current:
 ```sql
@@ -40,7 +40,7 @@ select p.display_name, s.module, s.active_version, h.previous_version, h.at
 Every value written has a receipt with the row before and after. A wrong value comes off by its receipt through the lane that wrote it, by name, after S2-Acceptance has read it against the page. More than 20 of one kind: the Platform Admin's own yes.
 
 ## 5. Database and functions
-- **A migration is not undone; it is repaired by a new one** that puts the earlier function back. The earlier text of every function is in the repository (3,273 of 3,273 applied migrations, 1 January 15:50).
+- **A migration is not undone; it is repaired by a new one** that puts the earlier function back. The earlier text of every function is in the repository (3,277 of 3,277 applied migrations by version, 2 January 12:02).
 - **Point of delivery:** the tag `v7.4.3` on Saturday 18:00 in both repositories, with the migration head, the reader build and the build to go back to.
 - **The whole database back to an earlier day** is the last step, not the first: no restore has ever been tried (B5), the stored files are in no backup (B10), and everything written since would be gone.
 

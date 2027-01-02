@@ -10,7 +10,7 @@ The live project is the one the website, Zoho and the Portal already read. The r
 | A1 | Federation's nine tests on reader 24c8a16be9c8 | **done, 16:20: nine of nine** on reader 24c8a16be9c8, with three limits by name (S2-Build-2, run 53093451431) | S2-UniAdmit, S2-Build-2 | Fri 19:30 |
 | A2 | Rehearsal 2, every field | **done, 20:43: PASS after one repair, no wrong value.** The repairs are live: #2786 21:22, #2787 21:38. `CycleReceipt-ReplacedRow` (#2790) live 2 Jan 01:29: the receipt keeps the earlier fee; the way back follows with `ReceiptReverse-CycleFee` after the sign-off | S2-Build | Fri 20:00 |
 | A3 | `ReaderGate-EnglishField` | **done, 18:24:** live as 20261217231099; the four Charles Sturt cases closed with it at 18:42 | S2-Build | Fri 19:00, or after the rehearsal |
-| A4 | Test cases | **36 of 41** (S2-Acceptance, 18:42). Open: four Central Queensland marks (the stored page 92709850), Victoria 118572F (after 4 January) | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
+| A4 | Test cases | **39 of 41** (S2-Acceptance, 2 Jan 11:38). Open: Victoria 118572F (after 4 January), 084198G (way of study, `Delivery-OwnPageFirst`) | S2-TestCases, count by S2-Acceptance | Fri 18:00, Sat 15:00 |
 | A5 | Go or no go, every open fault by name | not started | S2-Build | Sat 15:00 |
 | A6 | Daily start on, Federation only | off | S2-Build | Sat 18:00 |
 | A7 | Second run without a hand | | S2-Build-2 | Sun 18:00 |
@@ -19,7 +19,7 @@ The live project is the one the website, Zoho and the Portal already read. The r
 ## B. Database
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
-| B1 | Every applied migration has its text in the repository | **after #2790, 2 Jan 01:29:** head 20261217231105, its file the same as on main; the full count again at 12:00 | S2-Build again after the last merge | Sat 12:00 |
+| B1 | Every applied migration has its text in the repository | **done, 2 Jan 12:02:** head 20261217231105; 3,277 applied, every version has its file on main, none missing | S2-Build again after the last merge | Sat 12:00 |
 | B2 | Two files in `supabase/migrations/` are not in the live history: 20261212092000, 20261213106500 | **done, 16:10: both are history, neither is missing live.** 20261213106500 (s1673) was refused by its own check on 6 December; its parts went live as 20261213106700 (s1677), read live. 20261212092000 (s1556, calendar search) was stopped by a deploy fault on 3 December and then held; nothing of it is live, and the four calendar jobs it serves are switched off. A deploy applies only the files of its own merge, so neither can go live by itself. Both stay in the repository: three tests read them | S2-Build | Sat 12:00 |
 | B3 | Fresh copy of the live schema in git (workflow "Database schema dump", schema mode, read only) | **done, 18:48:** run 53106785494, branch `db-schema-dump/53106785494`, `schema.sql` 19.1 MB, md5 ca89a28a. Counted against live: 4,703 functions and 1,076 tables in nine schemas, all equal; no row data | S2-Build | Sat 12:00, after the merge stop |
 | B4 | Backups: a daily backup of the last 24 hours is listed; point-in-time recovery on or off | **not known**, no session can see it | Platform Admin | Sat 12:00 |
@@ -83,7 +83,7 @@ The nightly database backup holds the list of files, not the files (Supabase doc
 | # | Item | State | Owner | By |
 |---|---|---|---|---|
 | C1 | Main green, no open pull request that is not held | **done:** the 7 open ones are held, for later, or (#2785) merged only with its own yes | S2-Build | hold to Sat 18:00 |
-| C2 | Edge functions live and in git | **done:** #2784 changed no edge function | S2-Build again after the last deploy | Sat 12:00 |
+| C2 | Edge functions live and in git | **done, 2 Jan 12:02:** nothing merged since (#2786, #2787, #2790) changed an edge function | S2-Build again after the last deploy | Sat 12:00 |
 | C3 | Merge stop | Fri 18:00, except a fault the rehearsal finds, and A3 | both build chats | Fri 18:00 |
 | C4 | Release mark: tag `v7.4.3` on the delivered commit in both repositories, with the migration head, the reader build and the rollback build in its note | no tag exists | S2-Build | Sat 18:00, after the go |
 | C5 | Admin repository: 18 old records pull requests open (3822 to 8617) | open: is the text on main, then close; if not, join it | S2-Build-2 | Sat 12:00 |
@@ -93,7 +93,7 @@ The nightly database backup holds the list of files, not the files (Supabase doc
 | # | Item | Owner | By |
 |---|---|---|---|
 | D1 | `CURRENT-STATE.md`, module map, SOP mirror, UI map, test register at the delivered commit | S2-Build-2 | Sat 15:00 |
-| D2 | One page: how to go back. **Written, 16:40: `GO-BACK-V743.md`.** Checked again Saturday 12:00. Two gaps it names: 43 of 124 field settings have no earlier version, Federation's English among them; no restore was ever tried (B5) | S2-Build | Sat 12:00 |
+| D2 | One page: how to go back. **Written, 16:40: `GO-BACK-V743.md`.** **Checked again Saturday 12:02.** Two gaps it names: 70 of 157 field settings have no earlier version, Federation's English among them; no restore was ever tried (B5) | S2-Build | Sat 12:00 |
 | D3 | Website and Zoho: which version each one calls today, from the call log; both sync checks green after the go | S2-Build-2 | Sat 12:00 and 19:00 |
 
 **No go** if one of these is open on Saturday, 15:00: A1, A2, B1, B3, C1, C2, D2, or a wrong value on a feed without a decision. B4 and B5 are named in the go line with the Platform Admin's word on them.
