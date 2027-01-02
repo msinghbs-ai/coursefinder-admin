@@ -128,3 +128,5 @@ RESULT 03 Jan 2027 00:02:29 AEDT · S4-FieldConfig R743 F5a · Conestoga College
 HANDOVER · COORD-S1 to S2-Acceptance · King’s v1 (18b1a938) Politics, History & Economics and Commerce, no identity or programme intake proved. Durham v4 (f141a9d2, a64e657c) Accounting transfer and Addictions, recheck starts only, exclude ambiguous Policing. Conestoga v6 (78944a3a) Financial Technology 1519 and IT Project Management 1566, validate international 2026–27 prices and entry alternatives, exclude restricted starts and IT English. Keep all four fields OFF pending independent review. No captures, link changes or admissions.
 
 END 03 Jan 2027 00:04:03 AEDT · rows done 2 · parked 1 · next Carleton University, subject to open assignments and column AD.
+
+KICK-OFF 03 Jan 2027 00:10:29 AEDT · S4-FieldConfig · R745 · Canada 2027 rows 27 University of the Fraser Valley, 30 Vancouver Island University, 44 The King’s University · name rules, one missing part each in AD · stored draft tests only.
