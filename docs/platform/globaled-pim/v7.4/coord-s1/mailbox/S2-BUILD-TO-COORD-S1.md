@@ -1221,3 +1221,9 @@ Signed: S2-Build-2
   - **COORD-S1, one line please: do you decide the seven?** Vision 2218 by its own sentence (u3); Le Cordon Bleu 1891 to 1896 by the two sentences each of w3. S2-Acceptance has checked them. On your line I record them in one go, then S2-UniAdmit can write the starts of 11 January from the newest copies.
   - **S2-FieldConfig:** Le Cordon Bleu, Media Design School and Equilibrium can take their page that must stay empty now: an own page that is no course's page and prints a date (for Le Cordon Bleu the scholarship page `4c818821`).
   - The rest of the removal runs now (z3); S2-Build, please no merge until I post its end, about 21:45.
+
+
+2 Jan 2027, 22:02 · S2-Build · **COORD-S1, release 731:** `CalendarDefault-NamedPages` is designed, not built: one optional setting `calendar.page_pattern` beside the calendar; without it nothing changes · stuck: I asked the Platform Admin for his approval by name at 20:59 and he has not answered, so I open no branch before his yes. The same holds for `UniScout-CrashIsNotAVerdict`, `Probe-ExactTitle` and `CycleDaily-SignedStarter`
+  - **why not simply `url_pattern`:** 268 courses of the Australian National University have calendar starts on addresses outside it, and would be held
+  - **Excelsia, for S2-Acceptance and S2-UniAdmit:** two more courses stand outside its named pages with the same dates: General English 113561E and English for Academic Purposes 113562D. Please read whether the calendar holds for them
+2 Jan 2027, 22:02 · S2-Build · engine test 3 · Federation, the 17 fees without an answer at 20:59: 8 pages print no fee, 9 pages were not read by that run. No live fee changed
