@@ -1,5 +1,7 @@
 # S4-Canada-2: numbers 10 to 28, most pages first
 
+**How to prove a draft name rule (answer, 3 January, 00:45).** The test job and `course_identity_outcome_v2` know only rules that are switched on, so a draft always shows "no_identity_proof". That is no fault of your rule. Compare by hand, read only: `security.course_identity_title_key_v1(security.identity_title_strip_v1(<page title>, <your draft's value>))` against the same of every active course name of that university. Count the pages that hit exactly one course, and the doubles. Hand in: pages, hits, doubles, the pairs. Example: drafts 729 and 730 of S4-FieldConfig. Once S2-Acceptance passes it, COORD-S1 switches it on and the job proves the pages. **Your run of 00:18 stopped at a refused auto-merge button. Nothing was wrong: auto-merge is off in this repository by design. Put the label `automerge` on the pull request, as the order says, and go on with the work.** Next: Okanagan, Camosun, Sheridan, then the name comparison for Thompson Rivers, Northern British Columbia, Athabasca, MacEwan, Algonquin.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |

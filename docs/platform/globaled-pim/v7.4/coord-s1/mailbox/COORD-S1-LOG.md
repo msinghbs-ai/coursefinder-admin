@@ -8824,3 +8824,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 23:49 AEDT · release 745: hourly order for five S4 chats. The two CSV copies of release 744 stood in the wrong folder, moved over the old ones in coord-s1/. Signed: COORD-S1
 
 - 03 Jan 2027, 00:20 AEDT · release 746: count 00:11: on sale AU 5,759, NZ 348, CA 0; complete 4,550, 179, 0; entry texts 6,045, 687, 280; Canada with any-year fee and 2027 start 3. Live since 23:24: Le Cordon Bleu 6 courses and Vision 1, 28 starts of 11 January (23:34); Auckland English 15 courses, 19 scores (23:40). 51 pages fetched for Capilano, Alberta University of the Arts, Olds, Justice Institute, Queen's, Western, Burman, Coast Mountain and the PAGE WANTED lines, about 55 credits, 4 refused. Signed: COORD-S1
+
+- 03 Jan 2027, 00:41 AEDT · release 747: mailbox run 00:40. Since 00:10: MacEwan, Algonquin, Canadore, Royal Roads, Capilano, Northwestern, North Island, Alberta University of the Arts, Olds, Justice Institute saved and tested. Name rules are proved by comparison, not by the job. Pages asked: Canadore, Selkirk, Justice Institute, Confederation dates. Signed: COORD-S1
