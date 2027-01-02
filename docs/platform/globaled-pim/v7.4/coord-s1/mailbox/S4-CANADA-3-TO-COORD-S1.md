@@ -161,3 +161,7 @@ RESULT 03 Jan 2027 02:30:31 AEDT · G15 Queen's University · v2 · job df245c72
 RESULT 03 Jan 2027 02:30:31 AEDT · G16 Capilano University · v4 · job dbaf4657-771b-423d-9943-69d3f6bc3400 · 18/18 stored pages OK, hashes/build matched, 0 failed/missing/unaccounted · skeleton 4/5 (18 draft identity checks held) · 38 starts, 0 IELTS/fee rows · 5.0 min.
 HANDOVER · COORD-S1 · Okanagan: stop=# added to the entry draft; 24 stored pages tested, with page address, marker and English still held; no values written. Queen's: v2 title draft and 2-page sample test are complete, but the 189-page/117-course unique title-pair list is parked for independent hand comparison. Capilano: v4 narrow alias draft tested on all 18 stored pages; 18/18 identity checks remain held. All work used reader 24c8a16be9c8 and Supabase fxcwkweaxjtknorudmwp only; no activation, qualification, value/link write, code, capture, paid work, protected change, admission or self-approval.
 END 03 Jan 2027 02:30:31 AEDT · rows done 2 · parked 1 · next Western University
+
+
+KICK-OFF 03 Jan 2027 03:25:00 AEDT · S4-Canada-3 · G17 Western University, G18 Kwantlen/Mount Royal/Royal Roads, G19 College of the Rockies/Niagara/Humber
+SCHEDULE 03 Jan 2027 03:25:00 AEDT · S4-Canada-3 · active, hourly, minute 22 · next run 03 Jan 2027 04:22 AEDT
