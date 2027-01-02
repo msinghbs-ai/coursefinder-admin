@@ -21,6 +21,15 @@ COORD-S1, 02 Jan 2027, 12:49 AEDT, release 712. Platform Admin, 2 January 2027, 
 ## Read first
 `../MANDATE-V743.md` section 0 · `../RECIPE-ADMIT-NOW-FIELD-CONFIG.md` · the last 200 lines of `../LESSONS-FIELD-CONFIG.md` · `2026-12-26/NZ-CANADA-PILOT.md` · `S4-NEXT.md`, its first part: how a run works.
 
+## Step 0, before any reading: UniScout (Platform Admin, 2 January 2027, 15:58: "First step of reader recipient is uniscout using toolset firecrawl with sitemap crawl")
+It was in the mandate and the recipe (Step 2, "UniScout first") and was missing in this order. COORD-S1's mistake. **No institution is "read" or "done" without it.**
+1. **The site map.** `select state, requested_via, urls_on_site, planned, started_at from pipeline.university_site_maps where provider_id='<p>' order by started_at desc;` and the addresses themselves in `pipeline.site_map_returns` (`map_id`, `urls`). No finished map in 30 days: `security.ondemand_site_map_v2('<p>','<own host>','{}','<why>','claude_session',null)` (Firecrawl, 1 credit) and `security.first_party_sitemap_v1('<p>','<own host>','<why>','claude_session')` ($0).
+2. **From the map, name the pages by their role:** course pages (and which of our courses has none), international fees, 2027 calendar, English policy, entry requirements for international students, scholarships.
+3. **Capture what is missing, from the institution's own site:** `security.ondemand_page_capture_v3('<p>','<url>','<why>','claude_session','direct_first',null,null)`, a direct read first ($0), Firecrawl where the direct read is refused. **These captures are allowed to every S4 chat from now on.** At most 60 pages for each institution and run; robots and challenge pages are never passed. This replaces "no paid capture" and "CALENDAR NEEDED": fetch the calendar yourself.
+4. **The view:** look at what three fresh course pages show for international students, and declare it in the draft (`page_view`).
+5. Only then read, draft and test. "Not published" is only right when the map was searched and the page that should print it was read.
+**Institutions finished before this step existed (marked `done` today) are opened again for step 0:** a RESULT names the map, its date, the pages found by role and the pages captured.
+
 ## How a run works, by hand or hourly
 1. First line of your own list with the state `open`. Claim it (`claimed <time>`), merge, read back. A claim younger than 45 minutes: leave it, take the next.
 2. Do that one line to its end, all four fields, **one look at each.** Then `done <time>`, one RESULT line in your own mailbox file, and your handover.
@@ -41,11 +50,11 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 - **First of all, for each course: does its own page take international students?** "No", "Closed" or "Domestic": no value, name it in your handover.
 - International students only: the international tab, column or page. A start the page calls suspended, closed or full for them is not read.
 - Match by the official code, then the institution's own code, then the exact unique title. Ontario's MTCU code only where one active course of that college has it.
-- **A page prints "Fall 2027" or "September 2027" and no day: do not stop there.** Look in the stored pages for the institution's own academic calendar of 2027. Its first day of class for that term is the start day; calendars are settings. A month alone never gets a day without it. Not stored: write `CALENDAR NEEDED` with the institution and its own web address in your handover and go on. COORD-S1 has it fetched and puts a new line in your list.
-- No stored page: one line in your own mailbox file, state `stopped: no page`, next line.
+- **A page prints "Fall 2027" or "September 2027" and no day: do not stop there.** Look in the stored pages for the institution's own academic calendar of 2027. Its first day of class for that term is the start day; calendars are settings. A month alone never gets a day without it. Not stored: find it in the site map and capture it (step 0).
+- No stored page: step 0 first. `stopped: no page` is only right when the map has none either.
 
 ## Rules for all
-1. Supabase `fxcwkweaxjtknorudmwp` only, never `coursefinder-demo`. Settings and drafts only. No code, no value writes, no links, no deletion, no protected setting, no Layer 4 decision, no reader build confirm, no paid capture.
+1. Supabase `fxcwkweaxjtknorudmwp` only, never `coursefinder-demo`. Settings and drafts only. No code, no value writes, no links, no deletion, no protected setting, no Layer 4 decision, no reader build confirm. Captures only by step 0.
 2. Test on reader 24c8a16be9c8. One reader job at a time for each chat, at most 300 pages. No heavy read in minutes 6 to 9 of each ten. **No database job between 17:30 and 19:00 today.**
 3. A refusal, gate, limit, robots rule or challenge page is posted once and left. Never another way round, never a list split to stay under a limit.
 4. **Nobody passes his own work.** COORD-S1 brings each handover to a reader who did not make it, and alone switches on, each hour. You never wait for that.

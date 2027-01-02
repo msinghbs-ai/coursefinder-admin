@@ -35,6 +35,7 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 | N4 | **Canada, entry text:** British Columbia, Conestoga | draft with the reviewer, or blocked with the cause | done 02 Jan 2027 15:16:36 AEDT (UBC 272/344 found, Conestoga 0/265; S2 review, OFF) |
 | N5 | **Canada, entry text:** Alberta, Lethbridge, Victoria | the same | done 02 Jan 2027 15:40:45 AEDT (Alberta and Lethbridge with S2-Acceptance via COORD-S1, Victoria blocked, all OFF) |
 | N6 | **Canada, entry text:** Simon Fraser, Durham, Calgary, Carleton | the same | claimed S4-FieldConfig 02 Jan 2027 16:00:36 AEDT |
+| N3f | **Step 0, UniScout: British Columbia, Alberta, Conestoga, Victoria, Simon Fraser, Lethbridge, Calgary, Durham, and Carleton (its first map is of today).** Map, pages by role, capture what is missing (calendar 2027, international fees, English, entry), then read again only what is new | each institution: map date, pages found by role, pages captured, and what that opens | open |
 | N7 | **Canada, fees and starts:** Alberta, Lethbridge, Simon Fraser. A 2026-27 fee is never 2027; the setting is made, the cell says "on, 2027 not published yet" | tested draft each | open |
 | N8 | **Canada, fees and starts:** Durham, British Columbia, Victoria, Calgary, Carleton | the same | open |
 | N9 | Canada 10 to 28 | now S4-Canada-2, `S4-NEXT-CANADA-2.md` | moved |
