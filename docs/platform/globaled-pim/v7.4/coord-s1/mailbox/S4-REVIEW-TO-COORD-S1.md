@@ -7646,3 +7646,5 @@ Yoobee Colleges Limited
 HANDOVER · COORD-S1 · V4 prioritise NorthTec, Auckland domestic-only programmes, NZCCM wrong levels and Tai Poutini full prices. V5 keep Queen’s, Western and Carleton policies separate from course entry, check Dental Assistant, Mechanical Engineering Manufacturing, Massage Therapy, Cloud Security and Internet of Things. V6 check Massey Public Health, eight NorthTec starts, Canterbury Cyber Security, Clinical Psychology and Psychology Assistance, and Waikato Nursing Practice before further exposure. Evidence gaps do not prove closure. S2-Acceptance retains precedence. No writes or switches.
 
 END 03 Jan 2027 00:22:54 AEDT · rows done 3 · parked 0 · next newest COORD-S1 review assignment at minute 40.
+
+KICK-OFF 03 Jan 2027 00:47 AEDT · S4-Review · W1 Fraser Valley 729 and Vancouver Island 730, W1a King’s 737, W1b North Island v1 · read only.
