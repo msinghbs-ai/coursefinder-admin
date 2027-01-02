@@ -9,24 +9,25 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | C3 | **Mount Royal University** · 38 courses, 33 with a page · fees, starts, English, entry text | done 02 Jan 2027 14:26 AEDT · v1 + 573–577 · 3 for review, entry heading limit · no switch |
 | C4 | **Georgian College** · 37 courses, 30 with a page · fees, starts, English, entry text | done 02 Jan 2027 15:14 AEDT · v3 + drafts 587–590 · fields_v1 23370 53/53 hashes · 0 ready, 3 review, 1 blocked · no switch |
 | C5 | **Confederation College** · 22 courses, 22 with a page · fees, starts, English, entry text | done 02 Jan 2027 15:37 AEDT · draft v1 + 610–614 · 4 for review, 0 switched on · fees ready, 2027 not published yet · CALENDAR NEEDED |
-| A1 | **Georgian College (Canada), by the contract, before every other line here.** Steps 1 to 5, all four fields, one list. File: `../universities/6c7c4d60-georgian.md`. **Firecrawl captures of its own pages are allowed** (`S4-LANES.md`, step 0); a sentence "no paid capture" in an older text or in your stored task is no longer true | handed in to S2-Acceptance | open |
+| A2 | **Georgian, steps 2 to 5. The only open line.** After 19:00. Capture is allowed: fresh course pages, admissions and important dates, English policy. Then settings, test, one list. File: `../universities/6c7c4d60-georgian.md` | handed in whole to S2-Acceptance | open |
+| A1 | **Georgian College (Canada), by the contract, before every other line here.** Steps 1 to 5, all four fields, one list. File: `../universities/6c7c4d60-georgian.md`. **Firecrawl captures of its own pages are allowed** (`S4-LANES.md`, step 0); a sentence "no paid capture" in an older text or in your stored task is no longer true | handed in to S2-Acceptance | later |
 | C0 | **Step 0, UniScout: Langara, Rockies, Mount Royal, Georgian, Confederation.** Map, pages by role, capture what is missing (calendar 2027, international fees, English, entry), then read again only what is new | each institution: map date, pages found by role, pages captured, and what that opens | done 02 Jan 2027 17:05 AEDT · maps inventoried; 0 captures by explicit no-paid-capture restriction; current role gaps handed to COORD-S1 |
 | C6 | **Niagara College** · 20 courses, 20 with a page · fees, starts, English, entry text | done 02 Jan 2027 16:18 AEDT · mapping v5 + drafts 622–630 · fields_v1 75dc853b 20/20 hashes · 0 ready, 4 review, 0 blocked · 2027 fees not published, no dated starts · no switch |
-| C7 | **Royal Roads University** · 31 courses, 18 with a page · fees, starts, English, entry text | open |
-| C8 | **Capilano University** · 18 courses, 18 with a page · fees, starts, English, entry text | open |
-| C9 | **Kwantlen Polytechnic University** · 37 courses, 16 with a page · fees, starts, English, entry text | open |
-| C10 | **Humber College** · 40 courses, 14 with a page · fees, starts, English, entry text | open |
-| C11 | **Selkirk College** · 14 courses, 13 with a page · fees, starts, English, entry text | open |
-| C12 | **Douglas College** · 13 courses, 12 with a page · fees, starts, English, entry text | open |
-| C13 | **Aurora College** · 11 courses, 11 with a page · fees, starts, English, entry text | open |
-| C14 | **Emily Carr University of Art and Design** · 12 courses, 10 with a page · fees, starts, English, entry text | open |
-| C15 | **British Columbia Institute of Technology** · 30 courses, 7 with a page · fees, starts, English, entry text | open |
-| C16 | **Vancouver Community College** · 9 courses, 7 with a page · fees, starts, English, entry text | open |
-| C17 | **The King's University** · 28 courses, 6 with a page · fees, starts, English, entry text | open |
-| C18 | **Northwestern Polytechnic** · 4 courses, 4 with a page · fees, starts, English, entry text | open |
-| C19 | **North Island College** · 3 courses, 3 with a page · fees, starts, English, entry text | open |
-| C20 | **Mohawk College** · 2 courses, 2 with a page · fees, starts, English, entry text | open |
-| C21 | **Yukon University** · 2 courses, 2 with a page · fees, starts, English, entry text | open |
+| C7 | **Royal Roads University** · 31 courses, 18 with a page · fees, starts, English, entry text | later |
+| C8 | **Capilano University** · 18 courses, 18 with a page · fees, starts, English, entry text | later |
+| C9 | **Kwantlen Polytechnic University** · 37 courses, 16 with a page · fees, starts, English, entry text | later |
+| C10 | **Humber College** · 40 courses, 14 with a page · fees, starts, English, entry text | later |
+| C11 | **Selkirk College** · 14 courses, 13 with a page · fees, starts, English, entry text | later |
+| C12 | **Douglas College** · 13 courses, 12 with a page · fees, starts, English, entry text | later |
+| C13 | **Aurora College** · 11 courses, 11 with a page · fees, starts, English, entry text | later |
+| C14 | **Emily Carr University of Art and Design** · 12 courses, 10 with a page · fees, starts, English, entry text | later |
+| C15 | **British Columbia Institute of Technology** · 30 courses, 7 with a page · fees, starts, English, entry text | later |
+| C16 | **Vancouver Community College** · 9 courses, 7 with a page · fees, starts, English, entry text | later |
+| C17 | **The King's University** · 28 courses, 6 with a page · fees, starts, English, entry text | later |
+| C18 | **Northwestern Polytechnic** · 4 courses, 4 with a page · fees, starts, English, entry text | later |
+| C19 | **North Island College** · 3 courses, 3 with a page · fees, starts, English, entry text | later |
+| C20 | **Mohawk College** · 2 courses, 2 with a page · fees, starts, English, entry text | later |
+| C21 | **Yukon University** · 2 courses, 2 with a page · fees, starts, English, entry text | later |
 | C22 | **Burman University** · 27 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
 | C23 | **Alberta University of the Arts** · 5 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
 | C24 | **Justice Institute of British Columbia** · 2 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |

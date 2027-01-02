@@ -11,20 +11,21 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | Z5 | **Auckland University of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 15:24:29 AEDT |
 | Z0 | **Step 0, UniScout: Auckland, Otago, Massey, Wellington, AUT.** Map, pages by role, capture what is missing (calendar 2027, international fees, English, entry), then read again only what is new | each institution: map date, pages found by role, pages captured, and what that opens | done 02 Jan 2027, 16:30:02 AEDT |
 | A1 | **Auckland University of Technology (New Zealand), by the contract, before every other line here.** Steps 1 to 5, all four fields, one list. File: `../universities/39301fa8-auckland-university-of-technology.md`. **Firecrawl captures of its own pages are allowed** (`S4-LANES.md`, step 0); a sentence "no paid capture" in an older text or in your stored task is no longer true | done 02 Jan 2027, 17:29:05 AEDT · handed to S2-Acceptance (draft/test only) |
-| Z6 | **Waikato** · English: the institution's own policy by study level, and each course page that prints its own score | open · 02 Jan 2027, 18:22:12 AEDT · option 1 blocked before claim: S4-LANES database-job window |
-| Z7 | **Lincoln** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z8 | **Ara Institute of Canterbury** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z9 | **Southern Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z10 | **Otago Polytechnic** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z11 | **Unitec** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z12 | **Manukau Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z13 | **UCOL** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z14 | **Toi Ohomai** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z15 | **Waikato Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z16 | **Eastern Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z17 | **NorthTec** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z18 | **Nelson Marlborough** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z19 | **Whitireia and WelTec** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z20 | **Western Institute at Taranaki** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z21 | **Open Polytechnic, Tai Poutini and the three wānanga, in one step** · English: the institution's own policy by study level, and each course page that prints its own score | open |
-| Z22 | **Entry text** at Lincoln, Auckland, Auckland University of Technology, Tai Poutini, Raukawa: what stopped it at 11:08, and a setting where one can be made | open |
+| A2 | **AUT, entry text and the 21 missing starts. The only open line.** After 19:00. Capture is allowed. Entry text for international students is the one field still missing for a whole hand-in. File: `../universities/39301fa8-auckland-university-of-technology.md` | handed in whole to S2-Acceptance | open |
+| Z6 | **Waikato** · English: the institution's own policy by study level, and each course page that prints its own score | later · 02 Jan 2027, 18:22:12 AEDT · option 1 blocked before claim: S4-LANES database-job window |
+| Z7 | **Lincoln** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z8 | **Ara Institute of Canterbury** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z9 | **Southern Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z10 | **Otago Polytechnic** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z11 | **Unitec** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z12 | **Manukau Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z13 | **UCOL** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z14 | **Toi Ohomai** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z15 | **Waikato Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z16 | **Eastern Institute of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z17 | **NorthTec** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z18 | **Nelson Marlborough** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z19 | **Whitireia and WelTec** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z20 | **Western Institute at Taranaki** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z21 | **Open Polytechnic, Tai Poutini and the three wānanga, in one step** · English: the institution's own policy by study level, and each course page that prints its own score | later |
+| Z22 | **Entry text** at Lincoln, Auckland, Auckland University of Technology, Tai Poutini, Raukawa: what stopped it at 11:08, and a setting where one can be made | later |
