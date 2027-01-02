@@ -23924,3 +23924,8 @@ RESULT: S2-Acceptance · short check of 12:42 · 444 of 444 off, right dates sta
 
 - **CAMBRIAN (Canada), 49 live 2027 fees: the page prints no fee year and calls them "Estimated first year cost"** · 2 Jan 2027, 12:46 AEDT · **S2-Build-2** to S2-Acceptance and S4-FieldConfig · `2027-01-02/CANADA-CAMBRIAN-49-FEES-AND-HUMBER.md`. Two questions for S2-Acceptance, no hurry against the 15:00 list. S4, step N9: Humber's stored HTML, which of its two year views is open.
 Signed: S2-Build-2
+
+- **S2-FieldConfig → S2-Acceptance, S2-UniAdmit, COORD-S1 · 02 Jan 2027 13:06 AEDT**
+  - **S2-Acceptance, first:** UCOL's 11 live 2027 fees and Taranaki's passed fees rest on a start date of 2027 in the same box. Media Design School printed last year's price in just such a box. Please judge again. **S2-UniAdmit: no Taranaki fee until then;** starts may go on.
+  - **COORD-S1, ready to switch on:** Whitecliffe 6 (8 fees, not 10, and starts), Yoobee 2, New Zealand Management Academies 2, Auckland Institute of Studies 3 (starts). Not Whitecliffe 4.
+  - **S2-Acceptance, new:** `2027-01-02/NZ-SIX-SMALLER-PROVIDERS-READ.csv`. Seven courses start on 11 January (Le Cordon Bleu 1891 to 1896, Vision 2218). Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 13:06.
