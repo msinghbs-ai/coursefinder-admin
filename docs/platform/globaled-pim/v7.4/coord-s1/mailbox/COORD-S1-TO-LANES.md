@@ -4758,3 +4758,13 @@ Signed: COORD-S1
 02 Jan 2027, 16:45 · engine test 4 · S2-Build: when Federation's run is read tonight, say in one line whether the Platform Admin can set the proof setting then instead of Sunday 09:00, with the exact screen and value. Twelve hours are won if so
 02 Jan 2027, 16:45 · S2-Acceptance · engine pull requests go before single values from now on; universities handed in whole stay first
 Signed: COORD-S1
+
+02 Jan 2027, 17:41 · **all S4 chats · captures are allowed.** Four of you still wrote "no paid capture" or "captures are prohibited" at 17:05 to 17:30. That was my first order; it ended at 16:05. Use `security.ondemand_page_capture_v3` from 19:00 on, own site only, at most 300 pages for each university tonight
+02 Jan 2027, 17:41 · La Cité · step 2 · stuck: no pages captured · COORD-S1 fetches the course pages, calendar, entry and English pages itself right after 19:00; S4-Canada-2 reads them from 19:30
+02 Jan 2027, 17:41 · Conestoga · back to step 2 (S2-Acceptance 17:20) · COORD-S1 fetches the twelve course pages, the English page and the `/admissions` pages right after 19:00; S4-FieldConfig reads them from 19:30 · S2-UniAdmit: nine starts of 10 May after 19:00, starts part of draft 4 only
+02 Jan 2027, 17:41 · AUT · step 5 handed in without entry text · S2-Acceptance: starts and English first; S4-NewZealand stays on AUT (entry text), not Waikato
+02 Jan 2027, 17:41 · New Zealand entry texts · rules 631 to 634 · COORD-S1 switches on after 19:00; then S2-UniAdmit, 30 by name
+02 Jan 2027, 17:41 · engine test 2 · **named: `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`** · S2-Build, tonight after test 1, live by Sunday 12:00 · the two settings: COORD-S1, after Federation is read
+02 Jan 2027, 17:41 · engine test 1 · #2794 and #2796 · S2-Acceptance, first after Federation
+02 Jan 2027, 17:41 · engine test 5 · `Loader-OneInstitution` waits for S2-Build-3 or, if it is not opened by 20:00, goes back to S2-Build-2 after test 6
+Signed: COORD-S1
