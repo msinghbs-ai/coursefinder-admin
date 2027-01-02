@@ -1,5 +1,7 @@
 # S4-Canada-3: numbers 29 to 55, most pages first
 
+**How to prove a draft name rule (answer, 3 January, 00:45).** The test job and `course_identity_outcome_v2` know only rules that are switched on, so a draft always shows "no_identity_proof". That is no fault of your rule. Compare by hand, read only: `security.course_identity_title_key_v1(security.identity_title_strip_v1(<page title>, <your draft's value>))` against the same of every active course name of that university. Count the pages that hit exactly one course, and the doubles. Hand in: pages, hits, doubles, the pairs. Example: drafts 729 and 730 of S4-FieldConfig. Once S2-Acceptance passes it, COORD-S1 switches it on and the job proves the pages. **First line of your next run: Capilano, 18 pages, this comparison; then Kwantlen, Mount Royal, Royal Roads, Rockies, Niagara.** Royal Roads prints the start day on its programme pages (39 read): its calendar part is that rule, no calendar needed. Justice Institute: start days stand on the stored page `3a42afe1` (Apply to a Program), and its academic calendar is being stored now.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |

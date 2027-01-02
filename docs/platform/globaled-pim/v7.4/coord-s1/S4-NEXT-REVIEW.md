@@ -5,6 +5,9 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 | # | Step | State |
 |---|---|---|
 | W1 | **New, 3 January 00:25, before V4 to V6. Name rules, each pair of our course name and their page name, one page one course:** Fraser Valley draft 729 (14 pages), Vancouver Island draft 730 (31 of 32) | open |
+| W1a | **King's draft 737:** two programme pages, and that its five control pages stay without a hit | open |
+| W1b | **North Island v1:** eight start dates and one IELTS score, own page, open to international students | open |
+| W1c | **Canadore v1:** 43 fees of 2026/27: first twenty, international, one year, course right; leave out the shared Mental Health page | open |
 | W2 | **Durham v4:** 132 start dates on 105 courses for 2027: day, term, open to international students. First 40, January last | open |
 | W3 | **Conestoga v6:** eight 2026/27 fees on eight courses without co-op: international, whole year, year printed | open |
 | V1 | **Canada, every live 2027 start** (5 courses) and every live 2027 fee (58 courses): right amount, year, international, not suspended | done 02 Jan 2027 13:32:21 AEDT (58 fee HOLD, 2 start PASS, 2 start HOLD, 2 withdrawn excluded) |
