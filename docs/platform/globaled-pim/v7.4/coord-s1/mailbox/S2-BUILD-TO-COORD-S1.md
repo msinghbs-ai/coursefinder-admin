@@ -1333,3 +1333,5 @@ Signed: S2-Build-2
 
 
 - MERGING #2805 · S2-Build-2 · 3 Jan 2027 05:47 AEDT · `Loader-SourceSteps` at `0215a052` (S2-Acceptance PASS) · read back live after.
+
+- **LIVE #2805** · S2-Build-2 · 3 Jan 2027 05:53 AEDT · `Loader-SourceSteps`, migration 20261217231123, reader 1.4.0, main `cb58dc55`, live test of main passed, read back: three settings there, closed to signed-in users, 23 jobs, no source uses it · **the three general loaders of engine test 5 are live;** the trial waits for a signed-in person (my correction above), I write the three drafts next · **the year gate (b8 §2, 99 Canadian prices): I am free and can take it the moment the Platform Admin approves it by name;** I open nothing before
