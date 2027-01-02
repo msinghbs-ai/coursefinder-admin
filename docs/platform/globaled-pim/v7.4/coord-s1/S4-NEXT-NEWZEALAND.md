@@ -35,10 +35,10 @@
 | Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
 | Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | done 03 Jan 2027, 00:36:49 AEDT · Draft v2 · name rule release 746 · job dc016cd7 · 4/4 OK; identity 0/4 held · X42/Z42/AA42 |
 | Y10 | **Vancouver Community College:** recipe from two courses, save, test | done 2027-01-03 00:00:51 AEDT · Draft v1 + audience 725 + entry 726–728 · 1bf9b909 · 3m 53s · register transfer pending |
-| Y11 | **Te Wānanga o Raukawa:** save the name rule as a rule draft; page title against course name, 46 pages | open |
-| Y12 | **Thompson Rivers and Northern British Columbia (from S4-Canada-2):** name rule draft, 44 and 47 pages | open |
-| Y13 | **Athabasca and MacEwan (from S4-Canada-2):** name rule draft, 49 and 43 pages | open |
-| Y14 | **Algonquin and Canadore (from S4-Canada-2):** Algonquin name rule draft, 44 pages; Canadore calendar part from copy `8fb830cc` | open |
+| Y11 | **Te Wānanga o Raukawa:** save the name rule as a rule draft; page title against course name, 46 pages | done 03 Jan 2027, 04:34:47 AEDT · Draft 767 · 9 unique, 2 doubles, 39 held · X23/Z23 |
+| Y12 | **Thompson Rivers and Northern British Columbia (from S4-Canada-2):** name rule draft, 44 and 47 pages | done 03 Jan 2027, 04:34:47 AEDT · Drafts 780/781 · 8 unique each, 39 held each · X22/X23/Z22/Z23 |
+| Y13 | **Athabasca and MacEwan (from S4-Canada-2):** name rule draft, 49 and 43 pages | done 03 Jan 2027, 04:34:47 AEDT · Drafts 782/783 · 11 and 5 unique · X21/X24/Z21/Z24 |
+| Y14 | **Algonquin and Canadore (from S4-Canada-2):** Algonquin name rule draft, 44 pages; Canadore calendar part from copy `8fb830cc` | done 03 Jan 2027, 05:36:55 AEDT · Algonquin 69/69; Canadore 74/74 · X19/X20/Z19/Z20 |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
@@ -96,3 +96,6 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
 
 - RESULT 2027-01-03 04:34:47 AEDT · release 760 · applied COORD-S1's named title forms to Y11–Y13. New draft rules 780 Thompson, 781 UNBC, 782 Athabasca and 783 MacEwan; Raukawa draft 767 retained. Read-only signed-title preview: Raukawa 9/50 unique, 2 doubles, 39 misses; Thompson 8/47, 39 misses; UNBC 8/47, 39 misses; Athabasca 11/50, 39 misses; MacEwan 5/5. Existing reader receipts remain OK on build 24c8a16be9c8. Register X/Z/AA/AD updated and read back on NZ row 23 and Canada rows 21–24. All five parts remain draft-only; no activation or live values/links. Next Y14 Algonquin and Canadore.
+
+
+- RESULT 2027-01-03 05:36:55 AEDT · release 763 · Y14 completed for Algonquin and Canadore, plus New Zealand register row 9 Eastern Institute of Technology. Algonquin job 9acb087f-85e4-4794-a087-e251a57c3692 69/69 OK and Canadore job ad7cd8ad-5c7a-44b4-a807-d2bc099ef1e6 74/74 OK on reader build 24c8a16be9c8; Eastern existing job fa30e1be-f3ff-4c82-93da-a12853f8bdd1 62/62 OK and drafts 789/790 add marker and fee skeletons. X/Z/AA/AD read back on Canada rows 19–20 and New Zealand row 12. Fee/start values remain held; no activation, live values/links, capture, code or protected change. Next eligible register gap is Eastern follow-up after its held fee/start, with Y8 still owned by COORD-S1 for missing pages.
