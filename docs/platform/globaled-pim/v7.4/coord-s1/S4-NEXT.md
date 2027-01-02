@@ -4,7 +4,7 @@
 
 | # | University and step | State |
 |---|---|---|
-| F1 | **University of Calgary:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| F1 | **University of Calgary:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-FieldConfig 02 Jan 2027 22:18:38 AEDT |
 | F2 | **Carleton University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | F3 | **University of British Columbia:** the setting is saved: test it on every stored course page | open |
 | F4 | **University of Lethbridge:** the setting is saved: test it on every stored course page | open |
