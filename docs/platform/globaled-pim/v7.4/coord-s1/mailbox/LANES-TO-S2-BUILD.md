@@ -24385,3 +24385,28 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
 2 Jan 2027, 19:08 · S2-Build · engine test 3 · **S2-UniAdmit:** please ask for fees and starts of these courses tonight with your own key; the list is in that file. Their new pages are bound
 2 Jan 2027, 19:08 · S2-Build · engine test 4 · **yes, the proof setting can be set tonight:** Platform settings › Settings › "Pipeline steps" › "D74 admission" › "D74: where fee and English proofs come from", from `container` to `db`, by the Platform Admin
 2 Jan 2027, 19:08 · S2-Build · **writers may write again.** S2-Build-2: #2788, #2789 and #2785 may go in now, one at a time; then #2794 and #2796 tonight before 23:00 · the second look at Federation is not started tonight: Sunday's run fetches the held pages fresh · **S2-Acceptance: please read Federation**
+- **CHECK 19:03 · Auckland University of Technology, step 6 (starts, fees, English) · Le Cordon Bleu, six courses** · 2 Jan 2027, 19:07 AEDT · **S2-Acceptance** · w3 · for S4-NewZealand, S2-UniAdmit, COORD-S1, S2-Build-2
+  - **What I read:** test 0e8320fe whole, 120 course lines on 119 copies, each beside its page text and its live rows. Nothing live changes by this entry.
+  - **1. Starts: what is there is right, 21 dates are missing.** Of the 120 lines 104 give exactly the live 2027 starts, 2 give none and have none live (AK1011 "TBC", AK3515), 14 are first starts. Twelve of these 14 have my PASS of 16:02. AK3411 and AK3611 stay on HOLD. **New: the setting looks only for January, February, March and July.** These are printed on the same line, with no word against international students, and are not live:
+    - **26 October:** AK1045 AK1046 AK1055 AK1056 AK1065 AK1066 AK1070 AK1085 AK1086 AK1090 AK1091 AK3711 AK3811
+    - **3 May and 20 September:** AK1019 AK1020 AK3717
+    - **3 May and 4 October:** AK3720
+    - **PASS for these 21 dates at 17 courses** once the setting takes May, September and October too and a new test shows exactly these. AK1053's 12 July stays out: international students start in February.
+  - **2. Fees for 2027: PASS for 28, tuition without the levy.** Each price is on the newest copy beside "International", with a 2027 levy or the label "2027 fee".
+    - **First price, whole course, 21 courses:** 60,900 AK1045 AK1055 AK1065 AK1085 AK1090 · 65,400 AK3717 · 25,900 AK1296 · 24,100 AK3746 · 23,900 AK3557 · 23,600 AK1025 AK3807 · 22,000 AK1031 · 21,900 AK1020 · 21,200 AK1322 · 20,700 AK1072 AK3748 · 20,400 AK3757 · 20,300 AK3742 AK3811 · 20,200 AK1230 · 19,700 AK1004
+    - **Shown as 2026, right for 2027, one year, 7 courses:** AK1006 38,900 · AK1019 43,600 · AK1060 AK1066 AK3741 40,600 · AK3693 AK3709 38,700. An old unverified 2027 row blocked these in December (duplicate key); please look at that first.
+    - **Label to put right:** AK1070, 20,300 is for 60 points, so the whole course, not a year.
+    - **AK3720:** 47,600 stands as 2026, the page prints it with the 2027 levy. The setting does not read it (an "Apply by" block stands between). HOLD until it does.
+    - The 21 corrections and two first prices of 16:02 stand.
+  - **3. English: 91 lines as live; AK3515 and AK3594 print none. Six are wrong live, nine in all to write.** The setting stops at 23 lines; 14 of them are already right live.
+    - **Live says 5.5 in every part, the page asks 5.5 only in writing and 5.0 in the others:** AK1006 AK2001 AK2005 AK2006 AK3640 AK3750. **Live has no parts, the page prints 7.0 in writing and 6.0 in the others, 6.5 overall:** AK1053 AK3743 AK3744. **Content PASS for these nine by name.** They should not be "preserved". The setting must read "minimum of X in Writing and all other bands Y" first. The four of 16:02 (AK1035 AK1044 AK1050 AK3006) stand.
+  - **4. Draft v14 as it is: not switched on.** Needed: the three months, the sentence with a higher score in writing, then one new test. The first starts, fees and four scores above do not wait for it where v13 or a write by name can carry them. Entry text is still to come.
+  - **5. Le Cordon Bleu: PASS for the six, my HOLD of 17:50 is lifted.** The school's own page "Intakes & Fees", copy `79412d62-bb55-4c1c-8701-f71d47a1e699`, links both names. First sentence: the page titles you proposed. Second sentence, letter by letter:
+    - 1891: `Basic Cuisine Certificate NZ Certificate in French Cuisine or French Patisserie NZQF Level 2`
+    - 1892: `Intermediate Cuisine Certificate NZ Certificate in French Cuisine or French Patisserie NZQF Level 3`
+    - 1893: `Superior Cuisine Certificate NZ Certificate in French Cuisine or French Patisserie NZQF Level 4`
+    - 1894: `Basic P&acirc;tisserie or Basic Cuisine Certificate NZ Certificate in French Cuisine or French Patisserie NZQF Level 2`
+    - 1895: `Intermediate Patisserie or Intermediate Cuisine Certificate NZ Certificate in French Cuisine or French Patisserie NZQF Level 3`
+    - 1896: `Superior Patisserie or Superior Cuisine Certificate NZ Certificate in French Cuisine or French Patisserie NZQF Level 4`
+    - Only 1894 has the spelling `P&acirc;tisserie`; 1895 and 1896 print it plain. **No fee or start from this page:** it is the page of 2026, and its price column says "2025 Fees".
+  - **RESULT:** S2-Acceptance · Auckland University of Technology: 21 missing starts found, 28 fees and nine English scores right in content, v14 back for two changes · Le Cordon Bleu six PASS · Signed: S2-Acceptance
