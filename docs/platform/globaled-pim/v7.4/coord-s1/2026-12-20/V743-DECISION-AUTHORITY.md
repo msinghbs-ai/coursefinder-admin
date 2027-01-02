@@ -792,3 +792,11 @@ He asked at 10:51: "Run the last sql paste and ask questions with recommended ch
 - **02 Jan 2027, 08:42 AEDT, release 703, COORD-S1, general engine fixes only, after the sign-off of 4 January:** `Swap-SameCopyOnPass`, `Swap-AddTestBesideTest`, `FeeYear-TwoYearLines`. Not named: `Delivery-OwnPageFirst` (the frozen v2 feed, to the Platform Admin on 4 January).
 
 - **02 Jan 2027, 09:42 AEDT, release 704, COORD-S1, general engine fix, after the sign-off of 4 January:** `FeeYear-EndDateIsNotAFeeYear`.
+
+- **`PA-2027-01-02-1236` · Platform Admin, 2 January 2027, 12:36 AEDT, in the COORD-S1 chat, his own words: "Yes to all and check on s4 chat".** It answers the four lists COORD-S1 put to him there at 11:43, with these counts and no more:
+  1. Wrong prices and starts, up to **26**: the 23 fees of `2027-01-02/S2UA-WRONG-FEES-TO-TAKE-OFF.csv`, Conestoga 0066 `19e7811b` and 1475 `063bea33`, Notre Dame 114346D `058702b4`.
+  2. English scores too low, **39**: `2027-01-02/S2UA-ENGLISH-TOO-LOW-LEFT-39-ROWS.csv`.
+  3. Canterbury's 13 closed courses, **22** rows, as S2-Acceptance named them on 1 January, 22:22.
+  4. Undated months beside the right dates at Auckland (300) and Ara (57), **357**: those two universities in `2027-01-02/S2UA-UNDATED-STARTS-BESIDE-DATED.csv`.
+  - **Not covered, because he was not asked:** the 20 further suspended starts at Conestoga, the 71 undated months at UCOL, Unitec, NorthTec and Edith Cowan, Auckland's 53 February and December months.
+  - Given in this chat, so COORD-S1 carries it out itself, by the governed routes, with this reference; each row keeps its receipt and can be put back.
