@@ -64,3 +64,6 @@ Row by row, with evidence, quote and entry wording: [`MASSEY-SETTINGS-V2.csv`](.
 ## Tried and closed, do not repeat
 - MY0108 Bachelor of Veterinary Science: the page repeats its note, so the load stands too far from the amount for one quote (86,750). The central list proves it (S3-FieldConfig-2, 27 Dec): list route.
 - Start terms: no common line on the programme pages; 11 single sentences are not one rule.
+
+## 2 Jan 2027, 20:05 AEDT · S2-FieldConfig · English settings in the form the policy writer reads
+Version 9 (qualified) and its rules, drafts 635, 636, 637, wait for S2-Acceptance, then COORD-S1. Expected: 84 of 97 named courses. Held courses and reasons: [`S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md`](../coord-s1/2027-01-02/S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md).
