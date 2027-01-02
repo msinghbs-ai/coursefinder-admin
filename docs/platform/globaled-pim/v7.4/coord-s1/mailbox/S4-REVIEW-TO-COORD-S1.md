@@ -8080,3 +8080,505 @@ HANDOVER · COORD-S1 · Keep Conestoga 0066 and 1599 suspended for the named int
 END 03 Jan 2027 03:53:53 AEDT · rows done 3 · parked 0 · next Crown Institute of Studies Limited V3 unless a newer COORD-S1 line takes priority.
 
 KICK-OFF 03 Jan 2027 04:49 AEDT · S4-Review · W8 name drafts 780–783, W9 Durham seven fee cases, V3 Crown Institute of Studies Limited · read only.
+
+## 03 Jan 2027 · S4-Review · release 761
+
+Read-only. Took the two new assignments in list order. V4–V6 already done, so used the remaining place for the open V3 continuation. No reader submissions, captures, activation, settings or data changes. S2-Acceptance retains precedence.
+
+RESULT W8 · Thompson Rivers 780, Northern British Columbia 781, Athabasca 782, MacEwan 783 · S4-NewZealand drafts, v1 job references below · 04:50–04:52:46 AEDT, about 2.7 min · 246 distinct keys on 246 active courses. Of 420 latest distinct programme URLs, 16 unique PASS, 149 unmatched HOLD and 255 not judged. No multiple hits on a key or on a matched page.
+
+Used NAME-RULE-PREVIEW.sql with each provider’s address pattern and saved draft. Retained missing text in the output. First line of latest stored page text per URL, exact normalised keys. Each PASS checked against copy hash. Missing text does not prove absence. No approval of reader or of unmatched addresses. Structural section counts only.
+
+- Thompson Rivers · HOLD 780 for effectiveness. 4cc35542-b “Accounting Major, Bachelor of Business Administration: Thompson Rivers University” still misses “Accounting: Bachelor of Business Administration (BBA)”. Two Human Resource Management URLs a5dccea6-1 and 10ff7a2b-7 remain unmatched.
+- Northern British Columbia · eight MA pairs. “BSc in Biology” 3185cd46-4 stays unmatched.
+- Athabasca · 3532a21c-7 “Bachelor of General Studies” is the live URL for both Bachelor of General Studies Applied Studies and Bachelor of General Studies Arts and Science. HOLD both. No exact match to either. Do not use a common page to infer a three- or four-year variant.
+- MacEwan · only Early Childhood Curriculum Studies passes. Keep reversed subject and award names separate.
+
+RESULT W9 · Durham College · release 761 fee v10 context, stored source review only, no new mapping or test job, parts not reassessed · 04:52:46–04:54:53 AEDT, about 2 min including recheck · 7 HOLD for year-labelled first_year. Three exact 2026–27 semester prices found. No current active international provider tuition row found for these seven.
+
+Central copy 3b3ce360-5 /financial-info/tuition-and-fees/tuition-fees · “2026 - 2027 Academic Year – Programs with non-standard tuition fees (First Semester)” and “International Tuition 2026-27 (1 semester)”. All amounts CAD. No matching printed first-year total in that table. Standard semester rate “International $1,388.24 plus $6,356.22 premium” does not by itself identify a course or prove a first-year amount. No doubling, no substitution of domestic fees or intake year. Release 757 applies.
+
+- HOLD 183316 Behavioural Science Technician · 108e22c9-6 “OCAS Code BHTN” · central BHTN “Behavioural Science Technician 1413.55 7769.77” proves $7,769.77 international semester one only. Exclude the honours pathway.
+- HOLD 202840 Supply Chain Management – Global · 41216515-a “OCAS Code SCMG”. No matching SCMG line in the table. 6657d5cb-d mentions the 2026–2027 academic year but no usable amount.
+- HOLD 111583 Applied Data Analytics · ce31a06f-a “OCAS Code APDA” · central APDA “Applied Data Analytics 1817.59 8173.81” proves $8,173.81 international semester one only.
+- HOLD 1170 Automotive Technician – Service and Management · MPTN 46dbfea4-9 “Year one international: $15,489 (CAD)”. Earlier 8c5b71a2-6 prints 2026–2027 with $1,388.24 domestic semester tuition. No named MPTN line on the central table.
+- HOLD 309896 Cloud and Information Technology Systems · CITN dc462624-3 “Year one international: $15,489 (CAD)”. Earlier e11bbb49-2 has the year with domestic rates, no matching first-year international amount.
+- HOLD 107130 Marketing – Business · MRKG 97eaffae-7 “Year one international: $15,489 (CAD)”. Earlier da22c579-f has the year with domestic rates. Marketing Management – AI and Automation is different.
+- HOLD 275639 Bachelor of Business Administration (Human Resources Management) · BDBH d343ba73-2 “Year one international: $18,934 (CAD)”. Central BDBH 3111 / 9467.22 proves $9,467.22 international semester one. BDHH is the transfer pathway.
+- Older/alternate Durham copies without signed text, not judged · 5b716239-7, fc0bf5cf-8, da9387c0-2, d34539ea-a, 8e7b8c2b-0, 0076cc81-a, 30a18c61-9, f48c34ad-d, 7ac52bcc-0, cce544f8-2, 6870bf9c-7, de86b604-9, 11a19992-a, 5aff4b5d-2, aeb86e88-a, 396499d5-c, b8bba7e1-a, d3a0d87c-8, da15c959-3. Conclusions apply to readable copies only.
+
+RESULT V3 · Crown Institute of Studies Limited · existing active English requirements, no draft, job or skeleton applicable · 04:53:42–04:54:44 AEDT, about 1 min · 8 active IELTS rows, 5 PASS / 3 HOLD. All unpublished. All eight overall scores match. Compared international entry paragraphs, including the spaced “I ELTS” on 2454. 2539 used the readable hash-matched page_text_v1 output on reader 24c8a16be9c8, not returned by the signed text helper. Its score PASS does not certify the receipt. Retain the printed alternatives and age requirements.
+
+### Wrong active rows together for COORD-S1 · Crown
+
+Three rows omit 5.0 in each band. The Business Level 4 page explicitly names both NZQF Ref 2457 and 2461, with one international entry block. No published exposure established.
+
+- HOLD · 2461 New Zealand Certificate in Business (Administration and Technology) (Level 4) · 207db6a5-201c-4386-8dba-741a5fbcf5ec · live IELTS 5.50 / no bands · “IELTS (General or Academic) 5.5 with no band lower than 5.0” · 26dffe0d-236c-43f4-a731-05d38d922ddd
+- HOLD · 2457 New Zealand Certificate in Business (Small Business) (Level 4) · fd7cca9b-2057-4fdd-8546-6a1c2b8ede02 · live IELTS 5.50 / no bands · “IELTS (General or Academic) 5.5 with no band lower than 5.0” · 9f00105f-a52d-4332-8375-1498e2874fbe
+- HOLD · 2992 New Zealand Certificate in Health and Wellbeing (Social and Community Services) (Level 4) · 5047d14e-f2e9-4b7c-b3d2-f23ec4614f6b · live IELTS 5.50 / no bands · “IELTS (Academic or General) 5.5 with no band lower than 5.0” · 7289b1ee-60f8-4662-b333-d9069b069d79
+
+**Crown · score comparisons that agree**
+
+- PASS · 2454 New Zealand Certificate in Business (Introduction to Small Business) (Level 3) · a9693ff1-b7c5-44b1-8b0f-0a08754b9e09 · live IELTS 5.00 / 5.0 each · “I ELTS (General or Academic) 5.0 with no band lower than 5.0” · eca153f6-2ecb-47ae-8083-18f2d7d6a133
+- PASS · 2104 New Zealand Certificate in Food and Beverage Service (Level 3) · 71c344c0-d8d6-493d-964d-918d8d6cb541 · live IELTS 5.00 / 5.0 each · “IELTS 5.0 (General or Academic) with no band lower than 5.0” · 86482fe6-d94e-4816-b712-819b7b978403
+- PASS · 2204 New Zealand Certificate in Travel (Level 4) · 59cb28ae-d94e-41a8-9b05-34bc9841ab1c · live IELTS 5.50 / 5.0 each · “IELTS (General or Academic) 5.5 with no band lower than 5.0” · 07a33022-e5e3-4cca-a169-0dad5cfdc8a5
+- PASS · 2539 New Zealand Diploma in Hospitality Management (Level 5) · 15689957-42ce-4ff7-a433-45b83bf2416a · live IELTS 5.50 / 5.0 each · “IELTS (Academic) 5.5 with no band lower than 5.0” · 61bdbdf0-9616-4096-96be-42aceb86768e
+- PASS · 2206 New Zealand Diploma in Tourism and Travel (Level 5) · 04a0f67c-da77-4eff-b519-aad84d8bb3d9 · live IELTS 5.50 / 5.0 each · “IELTS (General or Academic) 5.5 with no band lower than 5.0” · f69664a8-8226-40f1-af28-e807792b27ec
+
+### W8 · programme title evidence
+
+### Thompson Rivers University · 780 · v1 · 5/5 sections · existing fields job 7461535c-5168-48d6-8e12-3f6717662199
+
+76 active titles, 0 collapsed keys. 217 distinct addresses, 0 PASS, 35 HOLD, 182 not judged.
+
+- HOLD · no title match · “Master of Science in Environmental Economics and Management | TRU Gaglardi School of Business and Economics” · 697a7b69-0
+- HOLD · no title match · “Master of Arts in Human Rights and Social Justice: Thompson Rivers University” · 1a9c63bb-1
+- HOLD · no title match · “Bachelor of Arts, Criminology : Thompson Rivers University, Open Learning” · c81c400f-4
+- HOLD · no title match · “Bachelor of Arts, General Program : Thompson Rivers University, Open Learning” · 1c6af274-8
+- HOLD · no title match · “Bachelor of Arts, General Studies : Thompson Rivers University, Open Learning” · 191fd125-8
+- HOLD · no title match · “Bachelor of Arts, History : Thompson Rivers University, Open Learning” · 0f1ddb80-6
+- HOLD · no title match · “Bachelor of Arts, Psychology : Thompson Rivers University, Open Learning” · 72acd7c9-a
+- HOLD · no title match · “Bachelor of Arts, Sociology : Thompson Rivers University, Open Learning” · 12fcd5be-6
+- HOLD · no title match · “Bachelor of Arts - Mathematics and Economics Major | TRU Gaglardi School of Business and Economics” · 1e2c5ff9-5
+- HOLD · no title match · “[Close](https://www.tru.ca/gaglardi/masters-degrees/admission-requirements/tuition.html#closeSearch)” · 19a828f7-2
+- HOLD · no title match · “Master of Science in Environmental Economics and Management | TRU Gaglardi School of Business and Economics” · ef5b1ef7-0
+- HOLD · no title match · “Bachelor of Science in Nursing (BScN) Degree Program: Thompson Rivers University” · 1fecab06-f
+- HOLD · no title match · “Master of Nursing Nurse Practitioner: Thompson Rivers University” · bb187567-5
+- HOLD · no title match · “Accounting Major, Bachelor of Business Administration: Thompson Rivers University” · 4cc35542-b
+- HOLD · no title match · “Animal Biology Major, Bachelor of Science: Thompson Rivers University” · 67700b78-8
+- HOLD · no title match · “Bachelor of Engineering in Computer Engineering: Programs and Courses Catalogue: Thompson Rivers University” · 0ba51d7b-e
+- HOLD · no title match · “Bachelor of Engineering in Software Engineering: Thompson Rivers University” · 777ced14-4
+- HOLD · no title match · “Economics Major, Bachelor of Business Administration: Thompson Rivers University” · dbafdc5f-0
+- HOLD · no title match · “Biology Major, Bachelor of Science: Thompson River University” · a895ffa2-0
+- HOLD · no title match · “Computing Science and Mathematics Major, Bachelor of Science: Thompson Rivers University” · f2930072-f
+- HOLD · no title match · “Ecology and Environmental Biology Major, Bachelor of Science: Thompson Rivers University” · 4c2ce914-7
+- HOLD · no title match · “Economics and Mathematics Major, Bachelor of Science: Thompson Rivers University” · 97d9dca9-6
+- HOLD · no title match · “Entrepreneurship Major, Bachelor of Business Administration: Thompson Rivers University” · 7c9ba08a-7
+- HOLD · no title match · “Environmental Chemistry Major, Bachelor of Science: Thompson Rivers University” · 86c1a5d6-7
+- HOLD · no title match · “Finance Major, Bachelor of Business Administration: Thompson Rivers University” · 4a1b56cb-5
+- HOLD · no title match · “General Science Major, Bachelor of Science: Thompson Rivers University” · 58c0f8d2-8
+- HOLD · no title match · “Human Resource Management Major, Bachelor of Business Administration: Thompson Rivers University” · a5dccea6-1
+- HOLD · no title match · “Human Resource Management Major, Bachelor of Business Administration: Thompson Rivers University” · 10ff7a2b-7
+- HOLD · no title match · “International Business Major, Bachelor of Business Administration: Thompson Rivers University” · 49460d5e-e
+- HOLD · no title match · “Marketing Major, Bachelor of Business Administration: Thompson Rivers University” · 2c1bb8a0-a
+- HOLD · no title match · “Master of Science in Data Science | Thompson Rivers University” · 9101449c-1
+- HOLD · no title match · “Master of Science in Environmental Science: Thompson Rivers University” · ea815e63-a
+- HOLD · no title match · “Mathematics Major, Bachelor of Science: Thompson Rivers University” · 54bdce37-1
+- HOLD · no title match · “Supply Chain Management Major, Bachelor of Business Administration: Thompson Rivers University” · be5b2bac-1
+- HOLD · no title match · “Bachelor of Science (Major in Computing Science)” · f6ba4808-7
+
+**Not judged · no readable first line on the latest copy**
+
+- 9459d6f1-e · http://www.tru.ca/arts/programs/bachelor-of-arts.html
+- 221329e7-f · http://www.tru.ca/arts/programs/bachelor-of-interdisciplinary-studies.html
+- f7488328-2 · http://www.tru.ca/distance/programs/bachelor-health-science.html
+- d83c7fdc-9 · http://www.tru.ca/distance/programs/bachelor-of-arts-criminology.html
+- 4bc8123a-a · http://www.tru.ca/distance/programs/bachelor-of-computing-science.html
+- 7fe1a90d-d · http://www.tru.ca/distance/programs/bachelor-of-general-studies.html
+- 8e4bff7a-c · http://www.tru.ca/distance/programs/bachelor-technology-leadership.html
+- 66b58d8a-e · http://www.tru.ca/distance/programs/master-of-education.html
+- a6600688-8 · http://www.tru.ca/gaglardi/degrees/bba/majorsminors/economics.html
+- 3c2510f2-5 · http://www.tru.ca/gaglardi/degrees/bba/majorsminors/general-bba.html
+- 994447cb-7 · http://www.tru.ca/gaglardi/degrees/bba/majorsminors/marketing.html
+- 71f4d5d5-4 · http://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/environmental-economics.html
+- eba1a606-c · http://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/mathematics-and-economics.html
+- 953b5d4d-3 · http://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/natural-resource-science.html
+- dfd741dd-1 · http://www.tru.ca/gaglardi/masters-degrees/master-in-environmental-economics-and-management.html
+- 38d58212-7 · http://www.tru.ca/nursing/programs/master-of-nursing.html
+- d696a29e-0 · http://www.tru.ca/programs/catalogue/bachelor-communication-digital-journalism.html
+- 6d2e8440-8 · http://www.tru.ca/programs/catalogue/bachelor-journalism.html
+- 7a6c115d-e · http://www.tru.ca/programs/catalogue/bachelor-of-business-administration-general.html
+- 296cd642-f · http://www.tru.ca/programs/catalogue/bachelor-of-computing-science.html
+- a4ed4199-c · http://www.tru.ca/programs/catalogue/bachelor-of-education-secondary-stem.html
+- 18e7400d-e · http://www.tru.ca/programs/catalogue/bachelor-of-education.html
+- 98f3f357-e · http://www.tru.ca/programs/catalogue/bachelor-of-fine-arts.html
+- 1eff3ef8-8 · http://www.tru.ca/programs/catalogue/bachelor-of-natural-resource-science.html
+- 3005a217-e · http://www.tru.ca/programs/catalogue/bachelor-of-science.html
+- 627720b7-4 · http://www.tru.ca/programs/catalogue/bachelor-of-social-work.html
+- d068bc8f-9 · http://www.tru.ca/programs/catalogue/bachelor-of-tourism-management.html
+- 31ecab0b-2 · http://www.tru.ca/programs/catalogue/master-of-business-administration.html
+- 7b22fae5-d · http://www.tru.ca/programs/catalogue/master-of-nursing.html
+- 62b3ee1e-1 · http://www.tru.ca/science/departments/compsci/programs/cs-bachelor-of-computing-science.html
+- c0d9198a-1 · https://www.tru.ca/arts/programs/bachelor-of-arts.html
+- ef65bf52-8 · https://www.tru.ca/arts/programs/bachelor-of-interdisciplinary-studies.html
+- 4b5ea9c1-4 · https://www.tru.ca/arts/programs/bachelor-of-interdisciplinary-studies/admissions.html
+- 4804c2ce-0 · https://www.tru.ca/arts/programs/bachelor-of-interdisciplinary-studies/student-success.html
+- 8de6b1e2-7 · https://www.tru.ca/arts/programs/master-of-arts-in-human-rights-and-social-justice/minimum-admission-requirements.html
+- bc2bc851-9 · https://www.tru.ca/distance/programs/arts/bachelor-of-design.html
+- 02f883a5-1 · https://www.tru.ca/distance/programs/associate-of-science-degree.html
+- f4643181-b · https://www.tru.ca/distance/programs/bachelor-health-science.html
+- 747989d2-5 · https://www.tru.ca/distance/programs/bachelor-health-science/
+- 20ede566-1 · https://www.tru.ca/distance/programs/bachelor-of-arts-english/
+- 91e73281-8 · https://www.tru.ca/distance/programs/bachelor-of-arts-general-program/
+- 3b1e286a-e · https://www.tru.ca/distance/programs/bachelor-of-arts-general-studies/
+- 9ca47978-5 · https://www.tru.ca/distance/programs/bachelor-of-arts-history/
+- 3e486862-4 · https://www.tru.ca/distance/programs/bachelor-of-arts-sociology/
+- be58622a-b · https://www.tru.ca/distance/programs/bachelor-of-computing-science.html
+- 37682399-a · https://www.tru.ca/distance/programs/bachelor-of-computing-science/
+- 2089c90d-4 · https://www.tru.ca/distance/programs/bachelor-of-design.html
+- 54b8d50e-c · https://www.tru.ca/distance/programs/bachelor-of-design/
+- 6ad60008-b · https://www.tru.ca/distance/programs/bachelor-of-fine-art.html
+- a1eb0e4b-c · https://www.tru.ca/distance/programs/bachelor-of-fine-art/
+- 01e0a9f1-6 · https://www.tru.ca/distance/programs/bachelor-of-general-studies.html
+- fa814192-e · https://www.tru.ca/distance/programs/bachelor-of-music-performance.html
+- 75e0a648-4 · https://www.tru.ca/distance/programs/bachelor-of-music-performance/
+- 28ebc063-6 · https://www.tru.ca/distance/programs/bachelor-of-science-general-program.html
+- 519047dd-e · https://www.tru.ca/distance/programs/bachelor-of-science-major-program.html
+- 8c5b3807-b · https://www.tru.ca/distance/programs/bachelor-of-technology.html
+- ae133c7e-6 · https://www.tru.ca/distance/programs/bachelor-of-technology/
+- 2f37bcff-7 · https://www.tru.ca/distance/programs/bachelor-real-estate-management.html
+- 4470fc2f-b · https://www.tru.ca/distance/programs/bachelor-real-estate-management/
+- 7c6ba383-0 · https://www.tru.ca/distance/programs/bachelor-technology-leadership.html
+- d5a2a324-b · https://www.tru.ca/distance/programs/bachelor-technology-leadership/
+- 84098cbe-c · https://www.tru.ca/distance/programs/bachelor-tourism-management.html
+- 89d9c53a-a · https://www.tru.ca/distance/programs/bachelor-tourism-management/
+- 185a9e36-5 · https://www.tru.ca/distance/programs/certificate-in-general-studies.html
+- 96453853-1 · https://www.tru.ca/distance/programs/diploma-in-general-studies.html
+- 12b8e86c-9 · https://www.tru.ca/distance/programs/general-education-requirements.html
+- 4c7515e8-f · https://www.tru.ca/distance/programs/master-of-education.html
+- 1d8ef754-b · https://www.tru.ca/distance/programs/master-of-education/
+- 778c6f72-b · https://www.tru.ca/distance/programs/mba/
+- 6b7021a2-7 · https://www.tru.ca/distance/programs/pre-health-science-certificate.html
+- 674d7a5b-2 · https://www.tru.ca/gaglardi/degrees/bba.html
+- d302d4ab-d · https://www.tru.ca/gaglardi/degrees/bba/majorsminors.html
+- 90c74df6-0 · https://www.tru.ca/gaglardi/degrees/bba/majorsminors/accounting.html
+- 758dc8b9-5 · https://www.tru.ca/gaglardi/degrees/bba/majorsminors/economics.html
+- 7511d354-d · https://www.tru.ca/gaglardi/degrees/bba/majorsminors/finance.html
+- 56ef7b50-b · https://www.tru.ca/gaglardi/degrees/bba/majorsminors/general-bba.html
+- d9d55792-7 · https://www.tru.ca/gaglardi/degrees/bba/majorsminors/marketing.html
+- 52bf5756-d · https://www.tru.ca/gaglardi/degrees/bba/program-structure.html
+- 565ad17e-8 · https://www.tru.ca/gaglardi/degrees/double-degree.html
+- 9f8b2090-2 · https://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/arts-economics.html
+- 409e4ad2-b · https://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/environmental-economics.html
+- 780c85f5-d · https://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/mathematics-and-economics.html
+- 27d0c05e-f · https://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/natural-resource-science.html
+- a129e777-c · https://www.tru.ca/gaglardi/degrees/economics-arts-sciences-tourism/sustainable-development.html
+- 29656bc1-1 · https://www.tru.ca/gaglardi/masters-degrees/admission-requirements/awards-and-funding.html
+- 78c07516-d · https://www.tru.ca/gaglardi/masters-degrees/master-in-environmental-economics-and-management.html
+- 0eadf998-5 · https://www.tru.ca/gaglardi/masters-degrees/master-in-environmental-economics-and-management/program-structure.html
+- 969788a4-6 · https://www.tru.ca/gaglardi/masters-degrees/master-of-business-administration.html
+- fc63d9ab-a · https://www.tru.ca/gaglardi/masters-degrees/master-of-business-administration/program-structure.html
+- a65c1a68-e · https://www.tru.ca/gaglardi/masters-degrees/master-of-science-in-environmental-economics-and-management/delivery-options.html
+- 143d7866-5 · https://www.tru.ca/gaglardi/masters-degrees/master-of-science-in-environmental-economics-and-management/program-structure.html
+- 5540a0b2-5 · https://www.tru.ca/nursing/programs/bsn/fees.html
+- e2c9d51c-b · https://www.tru.ca/nursing/programs/master-of-nursing-nurse-practitioner/admission-requirements.html
+- 7e0753d6-8 · https://www.tru.ca/nursing/programs/master-of-nursing-nurse-practitioner/faq.html
+- 5ece3d06-d · https://www.tru.ca/nursing/programs/master-of-nursing.html
+- 34cb0574-a · https://www.tru.ca/nursing/programs/master-of-nursing/admission-requirements.html
+- deb08666-0 · https://www.tru.ca/nursing/programs/master-of-nursing/program-structure.html
+- 9be0dad2-a · https://www.tru.ca/programs/catalogue/animal-biology-major.html
+- 3043e45a-8 · https://www.tru.ca/programs/catalogue/applied-creative-arts-major.html
+- f035ee81-f · https://www.tru.ca/programs/catalogue/applied-creative-arts-major/
+- 3060fd99-8 · https://www.tru.ca/programs/catalogue/architectural-and-engineering-technology
+- b789ad80-8 · https://www.tru.ca/programs/catalogue/bachelor-arts.html
+- e51b109d-8 · https://www.tru.ca/programs/catalogue/bachelor-communication-digital-journalism.html
+- 24484973-8 · https://www.tru.ca/programs/catalogue/bachelor-interdisciplinary-studies
+- f6122c04-7 · https://www.tru.ca/programs/catalogue/bachelor-interdisciplinary-studies.html
+- 7eaaf332-f · https://www.tru.ca/programs/catalogue/bachelor-interdisciplinary-studies/
+- 2788e1e8-5 · https://www.tru.ca/programs/catalogue/bachelor-journalism.html
+- 95ecefbc-7 · https://www.tru.ca/programs/catalogue/bachelor-of-business-administration-general
+- 88a88624-f · https://www.tru.ca/programs/catalogue/bachelor-of-business-administration-general.html
+- 9b5ef213-5 · https://www.tru.ca/programs/catalogue/bachelor-of-business-administration-general/
+- 838fa31d-2 · https://www.tru.ca/programs/catalogue/bachelor-of-computing-science
+- dffdc313-c · https://www.tru.ca/programs/catalogue/bachelor-of-computing-science.html
+- 50920d91-e · https://www.tru.ca/programs/catalogue/bachelor-of-computing-science/
+- 1871c413-e · https://www.tru.ca/programs/catalogue/bachelor-of-education
+- 597d5a0d-2 · https://www.tru.ca/programs/catalogue/bachelor-of-education-in-trades-and-technology.html
+- 1d31677b-9 · https://www.tru.ca/programs/catalogue/bachelor-of-education-secondary-stem
+- 43424d6a-1 · https://www.tru.ca/programs/catalogue/bachelor-of-education-secondary-stem.html
+- 1e691f1d-2 · https://www.tru.ca/programs/catalogue/bachelor-of-education-secondary-stem/
+- 7bbd4d93-e · https://www.tru.ca/programs/catalogue/bachelor-of-education.html
+- a05bb344-1 · https://www.tru.ca/programs/catalogue/bachelor-of-education/
+- 25433b4a-b · https://www.tru.ca/programs/catalogue/bachelor-of-fine-arts.html
+- 20c8de37-f · https://www.tru.ca/programs/catalogue/bachelor-of-health-science-respiratory-therapy.html
+- b7d36c0d-f · https://www.tru.ca/programs/catalogue/bachelor-of-natural-resource-science
+- 68f30642-1 · https://www.tru.ca/programs/catalogue/bachelor-of-natural-resource-science.html
+- 08b0c9ee-5 · https://www.tru.ca/programs/catalogue/bachelor-of-natural-resource-science/
+- c4386a3d-3 · https://www.tru.ca/programs/catalogue/bachelor-of-science
+- 4fe6bb17-1 · https://www.tru.ca/programs/catalogue/bachelor-of-science-in-nursing-williams-lake.html
+- ba40b8cf-b · https://www.tru.ca/programs/catalogue/bachelor-of-science.html
+- 2d430cb7-0 · https://www.tru.ca/programs/catalogue/bachelor-of-science/
+- a920f22d-c · https://www.tru.ca/programs/catalogue/bachelor-of-social-work
+- 8e50365c-2 · https://www.tru.ca/programs/catalogue/bachelor-of-social-work.html
+- 1445f4f9-f · https://www.tru.ca/programs/catalogue/bachelor-of-social-work/
+- 68d1fec6-2 · https://www.tru.ca/programs/catalogue/bachelor-of-tourism-management
+- 5367b03f-e · https://www.tru.ca/programs/catalogue/bachelor-of-tourism-management.html
+- ef6bd18a-7 · https://www.tru.ca/programs/catalogue/bachelor-of-tourism-management/
+- dbb99c12-6 · https://www.tru.ca/programs/catalogue/bba-economics-major.html
+- 03f32d57-d · https://www.tru.ca/programs/catalogue/biology-major
+- 8a022ac5-2 · https://www.tru.ca/programs/catalogue/cellular-molecular-and-microbial-biology-major.html
+- 4b8ff699-9 · https://www.tru.ca/programs/catalogue/cellular-molecular-and-microbial-biology-major/
+- b2fccafd-7 · https://www.tru.ca/programs/catalogue/computing-science-and-mathematics-major.html
+- e365a561-7 · https://www.tru.ca/programs/catalogue/data-science-major.html
+- 15a212b7-0 · https://www.tru.ca/programs/catalogue/data-science-major/
+- 4c229ccb-b · https://www.tru.ca/programs/catalogue/ecology-and-environmental-biology-major.html
+- 3e31dbdf-0 · https://www.tru.ca/programs/catalogue/economic-and-political-studies-major.html
+- a2b0d2f8-7 · https://www.tru.ca/programs/catalogue/economic-and-political-studies-major/
+- b188130d-e · https://www.tru.ca/programs/catalogue/economics-and-mathematics-major.html
+- 70b5cbf8-3 · https://www.tru.ca/programs/catalogue/economics-major.html
+- c63dae9f-4 · https://www.tru.ca/programs/catalogue/economics-major/
+- 9e646b01-e · https://www.tru.ca/programs/catalogue/english-major.html
+- b0e98a10-b · https://www.tru.ca/programs/catalogue/english-major/
+- f5b75f58-f · https://www.tru.ca/programs/catalogue/entrepreneurship-major.html
+- 0b529c76-9 · https://www.tru.ca/programs/catalogue/finance-major.html
+- 557b69c9-6 · https://www.tru.ca/programs/catalogue/general-science-major/
+- ebe4d24b-8 · https://www.tru.ca/programs/catalogue/geography-and-environmental-studies-major.html
+- 59f76340-d · https://www.tru.ca/programs/catalogue/geography-and-environmental-studies-major/
+- 0f326065-7 · https://www.tru.ca/programs/catalogue/history-major/
+- ea214d1d-4 · https://www.tru.ca/programs/catalogue/international-business-major.html
+- 287b339d-d · https://www.tru.ca/programs/catalogue/marketing-major.html
+- 56cecc45-3 · https://www.tru.ca/programs/catalogue/master-of-business-administration.html
+- 46e796f9-5 · https://www.tru.ca/programs/catalogue/master-of-business-administration/
+- ff62c922-0 · https://www.tru.ca/programs/catalogue/master-of-education
+- 0cd57afb-c · https://www.tru.ca/programs/catalogue/master-of-education.html
+- 14ea79b3-6 · https://www.tru.ca/programs/catalogue/master-of-education/
+- 7a3ab31b-2 · https://www.tru.ca/programs/catalogue/master-of-nursing
+- c8466762-3 · https://www.tru.ca/programs/catalogue/master-of-nursing-nurse-practitioner.html
+- a7424986-0 · https://www.tru.ca/programs/catalogue/master-of-nursing.html
+- 29ad77d5-b · https://www.tru.ca/programs/catalogue/master-of-nursing/
+- f74cc760-2 · https://www.tru.ca/programs/catalogue/master-of-science-in-data-science/
+- 7039fa44-1 · https://www.tru.ca/programs/catalogue/mathematics-and-economics-major/
+- 05bab68d-2 · https://www.tru.ca/programs/catalogue/mathematics-major-science.html
+- 9cc6f1cb-d · https://www.tru.ca/programs/catalogue/mathematics-major.html
+- b041bdef-3 · https://www.tru.ca/programs/catalogue/mathematics-major/
+- 42de33d6-0 · https://www.tru.ca/programs/catalogue/philosophy-major.html
+- 23211744-d · https://www.tru.ca/programs/catalogue/philosophy-major/
+- 9269f8a2-5 · https://www.tru.ca/programs/catalogue/physics-major.html
+- 00cb3ddf-2 · https://www.tru.ca/programs/catalogue/physics-major/
+- 6a2fee34-4 · https://www.tru.ca/programs/catalogue/psychology-major.html
+- 0af45edb-8 · https://www.tru.ca/programs/catalogue/respiratory-therapy-diploma.html
+- b48e642a-b · https://www.tru.ca/programs/catalogue/respiratory-therapy-diploma/
+- c4e1066b-e · https://www.tru.ca/programs/catalogue/supply-chain-management-major.html
+- 52f70220-6 · https://www.tru.ca/science/departments/compsci/programs/cs-bachelor-of-computing-science.html
+- 98d4913b-6 · https://www.tru.ca/science/departments/compsci/programs/cs-math-combined-major.html
+
+### University of Northern British Columbia · 781 · v1 · 5/5 sections · existing fields job 3ccb7c48-e3fa-4b85-990b-d13393f8bed6
+
+76 active titles, 0 collapsed keys. 107 distinct addresses, 8 PASS, 39 HOLD, 60 not judged.
+
+- PASS · 2504897f Applied Economics: Master of Arts (MA) ↔ “Applied Economics (MA Program) | UNBC” · e1d7256b-f
+- PASS · adbcf82b English: Master of Arts (MA) ↔ “English (MA Program) | UNBC” · 17b86a10-1
+- PASS · 64a56385 First Nations Studies: Master of Arts (MA) ↔ “First Nations Studies (MA Program) | UNBC” · 5ccd67cd-b
+- PASS · da6ef299 Gender Studies: Master of Arts (MA) ↔ “Gender Studies (MA Program) | UNBC” · ca4dfb43-e
+- PASS · 526d59c4 History: Master of Arts (MA) ↔ “History (MA Program) | UNBC” · 10cc0979-b
+- PASS · 03a243bc International Studies: Master of Arts (MA) ↔ “International Studies (MA Program) | UNBC” · 0a80296b-b
+- PASS · 5bacf508 Natural Resources and Environmental Studies: Master of Arts (MA) ↔ “Natural Resources and Environmental Studies (MA Program) | UNBC” · 0bf5abb9-6
+- PASS · 7bcfebf7 Political Science: Master of Arts (MA) ↔ “Political Science (MA Program) | UNBC” · 4ecf7541-1
+- HOLD · no title match · “BSc in Biology | UNBC” · 3185cd46-4
+- HOLD · no title match · “Biochemistry (MSc Program) | UNBC” · b4a76b3a-2
+- HOLD · no title match · “Business Administration (MSc) | UNBC” · 99c7de23-a
+- HOLD · no title match · “Chemistry (MSc Program) | UNBC” · 42e6d084-7
+- HOLD · no title match · “Computer Science (MSc Program) | UNBC” · f9a3c781-f
+- HOLD · no title match · “Engineering (PhD Program) | UNBC” · f48075aa-5
+- HOLD · no title match · “Mathematics (MSc Program) | UNBC” · a2f60aab-0
+- HOLD · no title match · “Natural Resources and Environmental Studies (MSc Program) | UNBC” · 51e9c778-e
+- HOLD · no title match · “Natural Resources and Environmental Studies (PhD Program) | UNBC” · c2d3988d-2
+- HOLD · no title match · “Physics (MSc Program) | UNBC” · 0b6d423b-9
+- HOLD · no title match · “Psychology (MSc Program) | UNBC” · 91b6cd0a-f
+- HOLD · no title match · “Psychology (PhD Program) | UNBC” · a0d9ec9f-2
+- HOLD · no title match · “Anthropology (BA Program) | UNBC” · bc6a1df9-8
+- HOLD · no title match · “Biochemistry and Molecular Biology (BSc Program) | UNBC” · 10f3ebb6-0
+- HOLD · no title match · “Chemistry (BSc Program) | UNBC” · 1ba87552-1
+- HOLD · no title match · “Computer Science (BSc Program) | UNBC” · 9fddae9f-3
+- HOLD · no title match · “Conservation Science and Practice (BSc Program) | UNBC” · a7155f21-e
+- HOLD · no title match · “English (BA Program) | UNBC” · 0f484dab-c
+- HOLD · no title match · “Environmental Science (BSc Program) | UNBC” · 877da346-5
+- HOLD · no title match · “Environmental and Sustainability Studies (BA Program) | UNBC” · 8b6e4b98-7
+- HOLD · no title match · “First Nations Studies (BA Program) | UNBC” · 317ff3ed-b
+- HOLD · no title match · “Forest Ecology and Management (BSc Program) | UNBC” · 510972c8-9
+- HOLD · no title match · “Global and International Studies (BA Program) | UNBC” · 9eed114c-f
+- HOLD · no title match · “History (BA Program) | UNBC” · 48d35f5d-4
+- HOLD · no title match · “Mathematics and Statistics (BSc Program) | UNBC” · 311579c2-4
+- HOLD · no title match · “Nature-Based Tourism Management (BA Program) | UNBC” · 2fd524ab-d
+- HOLD · no title match · “Northern Studies (BA Program) | UNBC” · f3074a3e-e
+- HOLD · no title match · “Physics (BSc Program) | UNBC” · aa86628a-9
+- HOLD · no title match · “Political Science (BA Program) | UNBC” · 7bd276c4-1
+- HOLD · no title match · “Psychology (BSc Program) | UNBC” · fa3b3075-9
+- HOLD · no title match · “Wildlife and Fisheries (BSc Program) | UNBC” · e5eafa7e-e
+- HOLD · no title match · “Master of Applied Science in Engineering | UNBC” · 1e6b44cd-a
+- HOLD · no title match · “MEng in Wood Engineering | UNBC” · e2ce1dd1-c
+- HOLD · no title match · “Master of Arts in Disability Management | UNBC” · 738a9ade-2
+- HOLD · no title match · “Master of Science in Health Sciences | UNBC” · a550cbe9-b
+- HOLD · no title match · “PhD in Health Sciences | UNBC” · 634d1bb3-9
+- HOLD · no title match · “Geography, BA | UNBC” · 52e6538b-f
+- HOLD · no title match · “Geography, BSc | UNBC” · 75688cc3-e
+- HOLD · no title match · “MEd Counselling Program | UNBC” · 34ee02d2-1
+
+**Not judged · no readable first line on the latest copy**
+
+- b4e3e802-b · https://www.unbc.ca/calendar/graduate/business-administration
+- b5a0da7f-f · https://www.unbc.ca/calendar/graduate/community-health
+- 1d042bbf-1 · https://www.unbc.ca/calendar/graduate/degrees
+- f1fde050-f · https://www.unbc.ca/calendar/graduate/development-economics
+- 19df11bc-7 · https://www.unbc.ca/calendar/graduate/education
+- 0d663ed3-a · https://www.unbc.ca/calendar/graduate/engineering-masc-program
+- 73eb0667-0 · https://www.unbc.ca/calendar/graduate/engineering-meng-program
+- b761cef8-8 · https://www.unbc.ca/calendar/graduate/health-sciences-msc-program
+- e782dd9f-f · https://www.unbc.ca/calendar/graduate/health-sciences-phd
+- 4bcb7a10-6 · https://www.unbc.ca/calendar/graduate/interdisciplinary-studies
+- 477ef5db-7 · https://www.unbc.ca/calendar/graduate/meng-in-wood-engineering
+- d0464037-8 · https://www.unbc.ca/calendar/graduate/nres-mnres
+- 9b738c88-f · https://www.unbc.ca/calendar/graduate/nursing
+- a57a4ed2-9 · https://www.unbc.ca/calendar/graduate/social-work
+- ae458d32-1 · https://www.unbc.ca/calendar/undergraduate/ba-general
+- b2fbe434-8 · https://www.unbc.ca/calendar/undergraduate/bachelor-health-sciences-bhsc
+- 7eda8d55-1 · https://www.unbc.ca/calendar/undergraduate/bsc-integrated
+- 050fedeb-e · https://www.unbc.ca/calendar/undergraduate/commerce
+- 0562d9d1-b · https://www.unbc.ca/calendar/undergraduate/degrees
+- 9dad05f3-5 · https://www.unbc.ca/calendar/undergraduate/division-medical-sciences
+- 64845132-d · https://www.unbc.ca/calendar/undergraduate/economics
+- 625dfc42-c · https://www.unbc.ca/calendar/undergraduate/education
+- 27c0b35d-7 · https://www.unbc.ca/calendar/undergraduate/geography
+- e7473125-0 · https://www.unbc.ca/calendar/undergraduate/nisgaa-language-fluency-ba-program
+- fbcb80e0-d · https://www.unbc.ca/calendar/undergraduate/nursing
+- 87fdbcef-a · https://www.unbc.ca/calendar/undergraduate/planning
+- 6a3530ed-a · https://www.unbc.ca/calendar/undergraduate/school-engineering-basc-program
+- 2a6f217b-d · https://www.unbc.ca/calendar/undergraduate/social-work
+- d53155bb-b · https://www.unbc.ca/calendar/undergraduate/womens-studies
+- 840ce58e-0 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/accounting
+- a437585f-e · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/bed-elementary-k-7
+- 2ff7ed58-4 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/bed-secondary-8-12
+- e109cf42-0 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/biochemistry-and-molecular-biology
+- 25951c3c-c · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/biology
+- 64a641ef-3 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/biomedical-studies
+- 3431941f-3 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/civil-engineering
+- 811a7bc0-4 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/community-and-population-health-environmental-health
+- 7d9b42b6-2 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/community-planning
+- d70852fa-3 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/conservation-science-and-practice-landscape-conservation-management
+- 184295d8-a · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/conservation-science-and-practice-wildland-conservation-and-recreation
+- dec207b7-2 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/economics
+- 41e1d879-a · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/environmental-engineering
+- 471a7d3c-9 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/environmental-engineering-joint-unbc-and-ubc
+- b2a06ade-6 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/environmental-planning
+- 279fbb36-3 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/environmental-science
+- 7330c3ea-0 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/environmental-science-0
+- 6b77eb7f-b · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/first-nations-planning
+- ba8463bf-1 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/general-studies
+- f7667f02-a · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/global-and-international-studies
+- 20bd78c7-f · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/integrated-science
+- c7064143-4 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/list
+- 7468d2c1-5 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/natural-resources-planning
+- 600387c2-d · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/northern-baccalaureate-nursing-program
+- b05544b7-0 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/northern-collaborative-baccalaureate-nursing
+- 3003cbdb-1 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/northern-studies
+- 0091246f-c · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/political-science
+- d98fe2bc-1 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/public-administration-and-community-development
+- 07b8a83c-6 · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/social-work
+- 5df1d5c7-f · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/wildlife-and-fisheries
+- fec3e1c2-a · https://www.unbc.ca/programs-and-admissions/undergraduate/programs/womens-studies
+
+### Athabasca University · 782 · v1 · 5/5 sections · existing fields job 082a82f5-25de-45dc-ad38-d1c019484cf3
+
+50 active titles, 0 collapsed keys. 44 distinct addresses, 7 PASS, 26 HOLD, 11 not judged.
+
+- PASS · 65299da6 Bachelor of Commerce Business Technology Management ↔ “Bachelor of Commerce, Business Technology Management | Athabasca University” · a1b265c4-4
+- PASS · 3a92e19a Bachelor of Commerce Human Resources Management ↔ “Bachelor of Commerce, Human Resources Management | Athabasca University” · 8c4dc0e1-4
+- PASS · 2e913bdb Doctor of Business Administration ↔ “Doctor of Business Administration | Online doctorate | Athabasca University” · b77d0925-7
+- PASS · d250c748 Doctor of Education Distance Education ↔ “Doctor of Education – Distance Education | Athabasca University” · 86b455c2-5
+- PASS · df4dd00b Master of Arts Interdisciplinary Studies ↔ “Master of Arts – Interdisciplinary Studies | Online degree | Athabasca University” · 908de79c-3
+- PASS · 02964046 Master of Education Open, Digital, and Distance Education ↔ “Master of Education – Open, Digital, and Distance Education | Athabasca University” · f43e47b5-3
+- PASS · 778ce6a1 Master of Science Computing and Information Systems ↔ “Master of Science – Computing and Information Systems | Athabasca University” · 2e580ee7-6
+- HOLD · no title match · “Bachelor of Arts | BA degree online | Athabasca University” · cb808311-c
+- HOLD · no title match · “Bachelor of Arts, Anthropology Major | Athabasca University” · a5887815-4
+- HOLD · no title match · “Bachelor of Arts, English Major | Online programs | Athabasca University” · 9fc16747-3
+- HOLD · no title match · “Bachelor of Arts, French Major | Online degree | Athabasca University” · 2ec146ad-4
+- HOLD · no title match · “Canada's Open University” · 67df19a7-7
+- HOLD · no title match · “Canada's Open University” · c958f9de-d
+- HOLD · no title match · “Canada's Open University” · 67b93c60-3
+- HOLD · no title match · “Canada's Open University” · 59eef675-9
+- HOLD · no title match · “Canada's Open University” · d83cad88-2
+- HOLD · no title match · “Canada's Open University” · 1275e5f1-b
+- HOLD · no title match · “Bachelor of Commerce, BComm | Online learning | Athabasca University” · f04c0f59-4
+- HOLD · no title match · “Bachelor of Commerce, Finance Major | Online BComm | Athabasca University” · 0a5cf4ed-4
+- HOLD · no title match · “Canada's Open University” · 263268dc-f
+- HOLD · no title match · “Bachelor of General Studies | Online degree | Athabasca University” · 3532a21c-7
+- HOLD · no title match · “Bachelor of Management | Online business degree | Athabasca University” · a1636d33-d
+- HOLD · no title match · “Canada's Open University” · 04f33b3c-5
+- HOLD · no title match · “Canada's Open University” · 77074104-e
+- HOLD · no title match · “Canada's Open University” · 4800e6dd-4
+- HOLD · no title match · “Canada's Open University” · 9a7b9905-4
+- HOLD · no title match · “Bachelor of Science, Applied Mathematics Major | Athabasca University” · c3255630-c
+- HOLD · no title match · “Bachelor of Science, Biological Sciences Major | Athabasca University” · dc30a9f7-d
+- HOLD · no title match · “Master of Counselling | Online psychologist program | Athabasca University” · e8836c99-e
+- HOLD · no title match · “Master of Health Studies | Online graduate degree | Athabasca University” · 2867dc18-a
+- HOLD · no title match · “Master of Science – Earth System Science | Online learning | Athabasca University” · 65861895-8
+- HOLD · no title match · “Post-LPN Bachelor of Nursing | Athabasca University” · 52c8a007-6
+- HOLD · no title match · “Post-RN Bachelor of Nursing | Online learning | Athabasca University” · bebdf531-e
+
+**Not judged · no readable first line on the latest copy**
+
+- 23fc504c-1 · https://www.athabascau.ca/programs/summary/bachelor-of-arts-in-labour-studies.html
+- 7c2ecc6b-0 · https://www.athabascau.ca/programs/summary/bachelor-of-arts-in-women-and-gender-studies.html
+- 9767f17c-5 · https://www.athabascau.ca/programs/summary/bachelor-of-commerce-in-accounting.html
+- 20f0ff3e-f · https://www.athabascau.ca/programs/summary/bachelor-of-commerce-in-indigenous-business.html
+- 475eda87-8 · https://www.athabascau.ca/programs/summary/bachelor-of-human-resources-and-labour-relations.html
+- ae2108d0-7 · https://www.athabascau.ca/programs/summary/bachelor-of-professional-arts-in-human-services.html
+- 76e7f413-4 · https://www.athabascau.ca/programs/summary/bachelor-of-science-in-architecture.html
+- 5e30a1f0-5 · https://www.athabascau.ca/programs/summary/bachelor-of-science-in-computing-and-information-systems.html
+- 154e93ad-5 · https://www.athabascau.ca/programs/summary/master-of-business-administration.html
+- 03166402-4 · https://www.athabascau.ca/programs/summary/master-of-nursing-generalist.html
+- f39347a5-8 · https://www.athabascau.ca/programs/summary/master-of-nursing-nurse-practitioner.html
+
+### MacEwan University · 783 · v1 · 5/5 sections · existing fields job 4d44f798-1065-4cb4-9c43-fd514b686e6f
+
+44 active titles, 0 collapsed keys. 52 distinct addresses, 1 PASS, 49 HOLD, 2 not judged.
+
+- PASS · e3b83f0f Bachelor of Early Childhood Curriculum Studies ↔ “Bachelor of Early Childhood Curriculum Studies | MacEwan University Academic Catalog” · 2675a372-7
+- HOLD · no title match · “Anthropology - Bachelor of Arts | MacEwan University Academic Catalog” · 465c3f2f-0
+- HOLD · no title match · “Economics - Bachelor of Arts | MacEwan University Academic Catalog” · 8cb8784f-c
+- HOLD · no title match · “English - Bachelor of Arts | MacEwan University Academic Catalog” · 40274615-6
+- HOLD · no title match · “History - Bachelor of Arts | MacEwan University Academic Catalog” · fbf84e0c-8
+- HOLD · no title match · “Philosophy - Bachelor of Arts | MacEwan University Academic Catalog” · 498266ff-9
+- HOLD · no title match · “Political Science - Bachelor of Arts | MacEwan University Academic Catalog” · f4db03cf-8
+- HOLD · no title match · “Psychology - Bachelor of Arts | MacEwan University Academic Catalog” · ff933198-3
+- HOLD · no title match · “Sociology - Bachelor of Arts | MacEwan University Academic Catalog” · 1e26c1d5-0
+- HOLD · no title match · “Bachelor of Arts Undeclared | MacEwan University Academic Catalog” · 0ebe567a-5
+- HOLD · no title match · “Accounting - Bachelor of Commerce | MacEwan University Academic Catalog” · 08c05a28-6
+- HOLD · no title match · “Human Resources Management - Bachelor of Commerce | MacEwan University Academic Catalog” · 72da9d05-7
+- HOLD · no title match · “International Business - Bachelor of Commerce | MacEwan University Academic Catalog” · 94d4f03f-e
+- HOLD · no title match · “Legal Studies in Business - Bachelor of Commerce | MacEwan University Academic Catalog” · b5a30b47-0
+- HOLD · no title match · “Management - Bachelor of Commerce | MacEwan University Academic Catalog” · d068407f-4
+- HOLD · no title match · “Marketing - Bachelor of Commerce | MacEwan University Academic Catalog” · 712a2ed0-6
+- HOLD · no title match · “Supply Chain Management - Bachelor of Commerce | MacEwan University Academic Catalog” · 08b59a3a-6
+- HOLD · no title match · “Bachelor of Commerce - Undeclared | MacEwan University Academic Catalog” · 290c680a-0
+- HOLD · no title match · “Bachelor of Commerce - Undeclared | MacEwan University Academic Catalog” · ec373cb1-d
+- HOLD · no title match · “Journalism Major - Bachelor of Communication Studies | MacEwan University Academic Catalog” · ec40aab3-e
+- HOLD · no title match · “Professional Communication Major - Bachelor of Communication Studies | MacEwan University Academic Catalog” · 9b9aa9df-7
+- HOLD · no title match · “Professional Communication Major - Bachelor of Communication Studies | MacEwan University Academic Catalog” · 8517ceb3-f
+- HOLD · no title match · “Child and Youth Care - Bachelor of Child and Youth Care | MacEwan University Academic Catalog” · a5e624e1-5
+- HOLD · no title match · “Design - Bachelor of Design | MacEwan University Academic Catalog” · 06f0f3d1-c
+- HOLD · no title match · “Digital Experience Design Major - Bachelor of Design | MacEwan University Academic Catalog” · a78db146-5
+- HOLD · no title match · “Arts and Cultural Management – Bachelor of Fine Arts | MacEwan University Academic Catalog” · 634f76bf-0
+- HOLD · no title match · “Music Theatre Performance – Bachelor of Fine Arts | MacEwan University Academic Catalog” · 8b08ea4a-9
+- HOLD · no title match · “Studio Arts – Bachelor of Fine Arts | MacEwan University Academic Catalog” · 4c3c5ddc-6
+- HOLD · no title match · “Studio Arts – Bachelor of Fine Arts | MacEwan University Academic Catalog” · e1b406a4-3
+- HOLD · no title match · “Theatre Production – Bachelor of Fine Arts | MacEwan University Academic Catalog” · 65489344-1
+- HOLD · no title match · “Composition Major – Bachelor of Music | MacEwan University Academic Catalog” · e5b78123-d
+- HOLD · no title match · “General Major - Bachelor of Music | MacEwan University Academic Catalog” · 589d9e19-b
+- HOLD · no title match · “General Major - Bachelor of Music | MacEwan University Academic Catalog” · 05cd98ea-f
+- HOLD · no title match · “Performance Major - Bachelor of Music | MacEwan University Academic Catalog” · 80399e30-1
+- HOLD · no title match · “Recording and Production Major - Bachelor of Music | MacEwan University Academic Catalog” · cf9371b4-0
+- HOLD · no title match · “Psychiatric Nursing - Bachelor of Psychiatric Nursing | MacEwan University Academic Catalog” · 08319297-d
+- HOLD · no title match · “Applied Statistics - Bachelor of Science | MacEwan University Academic Catalog” · 472e8dea-1
+- HOLD · no title match · “Applied Statistics - Bachelor of Science | MacEwan University Academic Catalog” · db386309-8
+- HOLD · no title match · “Biological Sciences - Bachelor of Science | MacEwan University Academic Catalog” · 9cec9f95-7
+- HOLD · no title match · “Biological Sciences - Bachelor of Science | MacEwan University Academic Catalog” · 5f502445-2
+- HOLD · no title match · “Chemistry - Bachelor of Science | MacEwan University Academic Catalog” · 1fa5c66b-7
+- HOLD · no title match · “Computer Science - Bachelor of Science | MacEwan University Academic Catalog” · 511fff28-5
+- HOLD · no title match · “Mathematical Sciences - Bachelor of Science | MacEwan University Academic Catalog” · a9b76699-0
+- HOLD · no title match · “Mathematics - Bachelor of Science | MacEwan University Academic Catalog” · 8259fde7-4
+- HOLD · no title match · “Physical Sciences - Bachelor of Science | MacEwan University Academic Catalog” · dcc1ec3e-7
+- HOLD · no title match · “Physical Sciences - Bachelor of Science | MacEwan University Academic Catalog” · b455062a-1
+- HOLD · no title match · “Psychology - Bachelor of Science | MacEwan University Academic Catalog” · e81dc01e-1
+- HOLD · no title match · “Bachelor of Science Undeclared | MacEwan University Academic Catalog” · 119f437b-c
+- HOLD · no title match · “Nursing - Bachelor of Science in Nursing | MacEwan University Academic Catalog” · 060a952d-a
+- HOLD · no title match · “Social Work - Bachelor of Social Work | MacEwan University Academic Catalog” · 1eeed24b-2
+
+**Not judged · no readable first line on the latest copy**
+
+- be0b3cb4-5 · https://calendar.macewan.ca/programs/degree-programs/bsc-data-science/
+- de5f5d01-9 · https://calendar.macewan.ca/programs/degree-programs/bsc-environmental-science/
+
+HANDOVER · COORD-S1 · Crown 2461, 2457 and 2992 need all four 5.0 minima reviewed. Keep Athabasca General Studies shared and Thompson Rivers unmatched. Durham BHTN, APDA and BDBH have semester evidence only. Keep the seven first-year prices held until a scoped year and amount are proved. No switch requested.
+
+END 03 Jan 2027 04:55:41 AEDT · rows done 3 · parked 0 · next Eastern Institute of Technology V3 unless a newer COORD-S1 assignment takes priority.
