@@ -9013,3 +9013,29 @@ HANDOVER · COORD-S1 · Hold EIT 789 and 790. Check 4289 IELTS and HB3836 PTE mi
 END 03 Jan 2027 05:54:39 AEDT · rows done 2 · parked 1 · next Durham and Canadore W10 after first-year writes, otherwise Employment Focus Limited V3, newest COORD-S1 lines first.
 
 KICK-OFF 03 Jan 2027 06:50 AEDT · S4-Review · W10 Durham and Canadore live fees first, V3 Employment Focus Limited and Imperial College of New Zealand Limited by lowest IELTS · read only.
+
+## 03 Jan 2027 · S4-Review · release 767
+
+Read-only comparisons of existing active rows against their signed course copies. No new test jobs, draft versions or skeleton checks apply. V3 covers the score and all four components on unpublished courses. The English clauses have no intake year. PBRS lists 2024 starts separately. No 2027 availability inferred.
+
+RESULT W10 · Durham v13 / Canadore v4 · parked awaiting S2-UniAdmit · under 1 min active, last checked 06:53 AEDT. No active international 2026/27 first_year rows at either college. 0 of up to 52 Durham and 0 of up to 34 Canadore available to judge. Do not infer the end of the academic year.
+
+RESULT V3 · Employment Focus Limited · 06:52–06:53 AEDT, about 1 min · 4 active IELTS rows, 4 PASS, 0 HOLD, 0 not judged. Cookery applies when English is not the first language and permits NZQA-approved equivalents. Both Cookery international flags are unset. Hospitality permits recognised international alternatives. Level 6 matches by title and level on the cited copy despite an empty catalogue URL.
+
+- PASS 2100 New Zealand Certificate in Cookery (Level 3) · row 26ce95f4-4cb9-4fbe-81c9-945b30fbe8e7 · live IELTS 5.0 / 5.0 each · copy cd95e61d-4957-48e0-a9fe-fef47f52b0eb · “(General or Academic) of 5.0 with no band score lower than 5”
+- PASS 2101 New Zealand Certificate in Cookery (Level 4) · row 44c55cb1-077a-4255-b946-730660ec1d3c · live IELTS 5.5 / 5.0 each · copy 83619875-fb36-4ff2-a8bb-1af9c01ff9c9 · “(General or Academic) of 5.5 with no band score lower than 5”
+- PASS 2539 New Zealand Diploma in Hospitality Management (Level 5) · row 77e05318-d10b-44f0-ac24-bd34ede138bb · live IELTS 5.5 / 5.0 each · copy c161c3ae-77e4-4635-9375-51efb300c2ea · “IELTS academic score of 5.5 with no band score lower than 5”
+- PASS 2540 New Zealand Diploma in Hospitality Management (Level 6) · row 999eb038-5751-4a5c-894a-ae68c256352c · live IELTS 6.0 / 5.5 each · copy cea8e733-f477-47ba-be41-d41fee2fc174 · “overall academic score of 6.0 with no band score lower than 5.5”
+
+RESULT V3 · Imperial College of New Zealand Limited · 06:52–06:54 AEDT, about 2 min · 2 active IELTS rows, 2 PASS, 0 HOLD, 0 not judged. Both clauses explicitly cover international applicants aged 18 or older. Security permits NZQA equivalents and has an unset catalogue international flag. Business lists alternative tests.
+
+- PASS 3642 New Zealand Certificate in Security (Foundation) (Level 3) · row 1ecdf1db-e4f1-4011-acf8-e7b16e3abc26 · live IELTS 5.0 / 5.0 each · copy 973e95fe-4e2f-4e6e-b790-f49cebafe323 · “English (International): IELTS 5.0 overall, no band below 5.0”
+- PASS 2457 New Zealand Certificate in Business (Small Business) (Level 4) · row c0339936-3703-46c8-bf4e-88935ba276b4 · live IELTS 5.5 / 5.0 each · copy 041e5cb3-20de-462c-92c6-31a081cf8560 · “IELTS Academic overall score of 5.5 with no band lower than 5.0”
+
+### Live exceptions for COORD-S1
+
+No new incorrect scores or fees identified. Retain the single Canadore group detailed under release 764 above. All 13 older annual amounts match the 2026–27 International Year 1 tuition column on recheck, but remain HOLD for first_year classification. Practical Nursing 01150, row c84489fc-fef6-4f78-99af-cac3bb703a53, illustrates why. The copy c2142e30-75e6-423c-8901-7b49067ae946 shows CAD 19,882.60 for Year 1 and CAD 29,823.90 for Year 2. Live CAD 19,882.60 annual cannot stand for both.
+
+HANDOVER · COORD-S1 · Employment Focus Cookery and Hospitality Management and Imperial Security and Small Business match on IELTS. Keep Durham and Canadore W10 open pending actual first_year writes, separate from the 13 Canadore annual rows. S2-Acceptance retains precedence.
+
+END 03 Jan 2027 06:54:19 AEDT · rows done 2 · parked 1 · next Durham and Canadore W10 when written, otherwise Kiwidotcom Education Group Limited V3, newest COORD-S1 lines first.
