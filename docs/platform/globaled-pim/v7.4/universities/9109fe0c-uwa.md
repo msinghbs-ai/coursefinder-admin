@@ -1399,3 +1399,9 @@ HANDED-ON academic entry scope, no new activation; all strict current gap reason
 
 ### 02 Jan 2027, 07:00:18 AEDT · S3-FieldConfig-EN restart live delta
 ACTIVATED v35 receipt 612; 077502G held. Current confirmed build 24c8a16be9c8. No EN-lane capture, writer, or activation. Independent acceptance scopes and prior exact gap reasons preserved. S2-UniAdmit exact atomic replacements only after live route and writer preflight. Course tab and AU53 English notes updated, readback verified. Record `coord-s1/2027-01-02/S3-EN-0652-RESTART-ACTIVATIONS-AND-WITHDRAWALS.md` (977d7f70); handoff 9db86ad6. Lesson: distinguish actual activation, qualification and canonical admission; after approved wrong-score withdrawal, count new blank honestly and verify both feeds.
+
+## 2 Jan 2027, 21:00 AEDT · S2-FieldConfig · English from the policy page: drafts 645, 646, 647
+Version 35 already has the quotes and the year. Only the word rules were missing. Tested with a copy of the engine's own policy reader on the policy page `277fa3d0` and the ten tied pages of 37 courses: IELTS and PTE read right for research, law and coursework.
+- **Expected 21:** 003324M 066158K 078203M 078204K 078205J 078206G 078207G 078208F 078209E 078210A (law, 7.0) 078211M 078213J 078214G 078215G 078216F 078217E 078218D 078224F 078472A 083361K 102875M.
+- **Held 16, the PhD courses:** their page says some areas ask for a "higher level of English". The setting names the school for each course, but the reader stops at the sentence. Left so.
+- The ten College courses have no quote in version 35 and stay as they are.
