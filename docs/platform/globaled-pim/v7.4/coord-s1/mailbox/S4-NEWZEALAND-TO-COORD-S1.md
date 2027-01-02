@@ -833,3 +833,6 @@ Key se","","","true","HEADING_INSIDE_BLOCK","","","",""
 "AK5708","560418ab-1b39-4427-bdf4-374e0b8ff6a8","Bachelor of Communication/Bachelor of Fine Arts (Level 7)","HOLD international eligibility unknown","","","","","","","","","","","","","","","","","","","","false","NO_BOUND_TEXT","","","",""
 "AK5709","172f0b97-0176-43dd-9c84-da16e3b4c7a1","Bachelor of Communication/Bachelor of Global Studies (Level 7)","HOLD international eligibility unknown","","","","","","","","","","","","","","","","","","","","false","NO_BOUND_TEXT","","","",""
 ```
+
+- STARTED 02 Jan 2027, 20:29:10 AEDT · S4-NewZealand · option 1 · Z6 University of Waikato, all four fields on stored evidence; UniScout English-language source check and one draft/test run only.
+- CLAIM 02 Jan 2027, 20:29:10 AEDT · S4-NewZealand · Z6 University of Waikato · 45-minute claim guard checked: previous Z6 attempt was not claimed and created no job; reader 24c8a16be9c8; Melbourne database window clear after 19:00. No activation, admission, value/link write, deletion, protected change or capture started at claim.
