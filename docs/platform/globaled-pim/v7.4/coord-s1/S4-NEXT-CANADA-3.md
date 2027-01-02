@@ -24,8 +24,8 @@
 | G10b | **Alberta University of the Arts, Olds College, Justice Institute:** pages stored the same way (providers ea8e3df4, a29ecd44, b0f95837), 8 courses together. Olds: programme page, 2026-27 dates and fee schedule with the international column, international admissions. Justice Institute: both degree pages and its list for international students. Five parts each | done 03 Jan 2027 00:32:57 AEDT · R746 v1s · jobs db96f00d, b3221f30, b5d4423e · 4/5, JIBC calendar wanted |
 | G11 | **Northwestern Polytechnic:** recipe from two courses, save, test | done 03 Jan 2027 00:18:33 AEDT · R745 v1 · job b25f2c7e · 6/6 OK · 5/5 |
 | G12 | **North Island College:** recipe from two courses, save, test | done 03 Jan 2027 00:32:57 AEDT · R746 v1 · job ae399217 · 5/5 · 5/5 OK |
-| G13 | **Yukon University:** recipe from two courses, save, test | open |
-| G14 | **Mohawk College:** recipe from two courses, save, test | open |
+| G13 | **Yukon University:** recipe from two courses, save, test | claimed S4-Canada-3 03 Jan 2027 01:22:06 AEDT · R749 |
+| G14 | **Mohawk College:** recipe from two courses, save, test | claimed S4-Canada-3 03 Jan 2027 01:22:06 AEDT · R749 |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 

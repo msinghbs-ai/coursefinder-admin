@@ -138,3 +138,6 @@ RESULT 03 Jan 2027 00:32:57 AEDT · G10b Alberta University of the Arts / Olds C
 RESULT 03 Jan 2027 00:32:57 AEDT · G12 North Island College · v1 · job ae399217-b0a9-482a-920a-0f4ce37284eb · 5/5 stored role/course pages OK, hashes matched, 0 failed/unaccounted · skeleton 5/5 · 0 fees, 8 dated starts, 1 IELTS · 5.0 min.
 HANDOVER · COORD-S1 · Capilano: all 18 stored course pages read successfully, but independent identity checks returned no_identity_proof for all 18; keep the narrow Kinesiology alias draft held. AUArts, Olds and JIBC: stored pages tested; JIBC calendar/class-start page is PAGE WANTED, no class day inferred. North Island: stored programme, dates, tuition and English role evidence tested; no activation or value/link write. All work stayed on reader 24c8a16be9c8, drafts only, with no qualification, code, capture, paid work, admission or self-approval.
 END 03 Jan 2027 00:32:57 AEDT · rows done 3 · parked 0 · next Yukon University
+
+
+KICK-OFF 03 Jan 2027 01:22:06 AEDT · S4-Canada-3 · G13 Yukon University, G14 Mohawk College · only two open lines remain in the current list
