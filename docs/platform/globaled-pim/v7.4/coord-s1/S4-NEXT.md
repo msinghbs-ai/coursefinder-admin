@@ -6,9 +6,9 @@
 |---|---|---|
 | F1 | **University of Calgary:** turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027 22:24:27 AEDT (v1 and entry 661–663 tested, Canada 2027 X28/Z28 verified, OFF) |
 | F2 | **Carleton University:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-FieldConfig 22:33:54 AEDT |
-| F3 | **University of British Columbia:** the setting is saved: test it on every stored course page | open |
-| F4 | **University of Lethbridge:** the setting is saved: test it on every stored course page | open |
-| F5 | **Conestoga College:** the setting is saved: test it on every stored course page | open |
+| F3 | **University of British Columbia:** the setting is saved: test it on every stored course page | claimed S4-FieldConfig 22:35:22 AEDT |
+| F4 | **University of Lethbridge:** the setting is saved: test it on every stored course page | claimed S4-FieldConfig 22:35:22 AEDT |
+| F5 | **Conestoga College:** the setting is saved: test it on every stored course page | claimed S4-FieldConfig 22:35:22 AEDT |
 | F6 | **University of Alberta:** the setting is saved: test it on every stored course page | open |
 | F7 | **Simon Fraser University:** the setting is saved: test it on every stored course page | open |
 | F8 | **University of Victoria:** the setting is saved: test it on every stored course page | open |
