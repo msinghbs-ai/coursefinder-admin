@@ -8788,3 +8788,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 15:43 AEDT · R718 · Australia 5,740 / 4,535, New Zealand 300 / 84 (15:40), unchanged since 14:40 · readers on 211 of 544 · skipped 2 · fees without a receipt 161 · no failed job · GO for Federation 18:00 · eleven Canadian colleges read by S4-Canada-2 and -3 · test cases 39 of 41.
 
 02 Jan 2027, 19:10 · Release 723: quiet window ended; NZ rules 631 to 634 on; Conestoga 183 pages stored; La Cité: 51 French pages stored at an `/en/` address after the language check had refused 60, my mistake, marked not to be used, D41 to the Platform Admin. Follow-up for the engine: the check should read the page's language, not only its address.
+
+02 Jan 2027, 19:34 · Release 725: Platform Admin 19:30, English only, La Cité skipped. UniScout map used for 65 role pages at 28 institutions, 63 stored and read; 167 Canadian entry texts to S2-Acceptance with the engine's own output; Camosun is the proof university.

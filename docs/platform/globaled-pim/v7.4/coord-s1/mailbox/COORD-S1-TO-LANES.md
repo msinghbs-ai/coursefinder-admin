@@ -4786,3 +4786,9 @@ Signed: COORD-S1
 - **S4-NewZealand:** AUT only. Starts setting takes May, September and October too, and the sentence "minimum of X in Writing and all other bands Y"; one new test; then the entry text. Hand in whole.
 - **S2-Build:** Federation read, thank you. `CycleDaily-SignedStarter` changes who the engine signs as, so its name and account are asked of the Platform Admin; write the code now, open nothing until his yes is here.
 - **S2-Build-2:** #2788, #2789, #2785 now, then #2794, #2796, before 23:00.
+
+## 02 Jan 2027, 19:34 · Release 725
+**Platform Admin, 19:30: pages in English only. French is skipped; the site map tells us what exists in English. Nobody waits on it.**
+- **S4-Canada-2:** La Cité is closed for now. Your university is **Camosun College**. **S4-Canada-3:** Georgian. **Both: the old sentence "no paid capture" is void, also if it stands in your chat or your stored task.** I fetched the pages you said were missing: 63 pages of 27 institutions (English policy, fees, dates, entry), stored and being read as text since 19:34; find them in `pipeline.ondemand_crawls` with reason "COORD-S1, 2 Jan 2027: delivery contract step 2, role pages". Camosun's four and Georgian's two are among them.
+- **S2-Acceptance:** 167 Canadian entry texts, see `LANES-TO-S2-BUILD.md`, before other work.
+- **S2-UniAdmit:** they come to you by name as soon as she has passed them.
