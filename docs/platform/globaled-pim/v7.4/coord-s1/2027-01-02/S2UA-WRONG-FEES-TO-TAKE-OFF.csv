@@ -11,8 +11,8 @@ Lincoln,LIO592,aea521ce,38000 a year,19000 whole,doubled
 Lincoln,LIO595,3b53a40c,38000 a year,19000 whole,doubled
 Lincoln,LIO591,5b97af48,42000 a year,21000 whole,doubled
 New Zealand Tertiary College,3121,068135c8,33600 a year,16800 whole,doubled
-La Trobe,102578J,f80402a7,35800 a year,17900 whole,doubled (swap still running; off only if refused)
-Sunshine Coast,065611B,e44869da,28990 a year,14495 whole,doubled (swap still running; off only if refused)
+La Trobe,102578J,f80402a7,35800 a year,17900 whole,doubled (swap refused)
+Sunshine Coast,065611B,e44869da,28990 a year,14495 whole,doubled (swap refused)
 International Travel College,2204,6375dc0d,22038.10,8900 without a year,wrong
 Stott's,115053J,9c5bec0c,3075 a year 2026,,price of one of four units
 Fox,113089B,24e7dab0,4600 a year 2026,,international students are sent to another page
@@ -20,3 +20,5 @@ Sunshine Coast,108700H,214ae075,21000 a year 2026,,price of Study Abroad
 Auckland,AU4016,28199776,58178.40 for 2028,58178.40 is 2027,wrong year
 Auckland,AU5136,d56d0d3e,58178.40 for 2028,58178.40 is 2027,wrong year
 Auckland,AU5784,ce668844,58178.40 for 2028,58178.40 is 2027,wrong year
+Otago,OO0484,8c7956b5,49140 a year 2027,43680,price of another diploma (swap not done)
+Taranaki,2212,0befba11,16969.17,28349.57,price of another level
