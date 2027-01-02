@@ -4936,3 +4936,14 @@ Take only rows that carry your own chat's name.
 - **S2-UniAdmit, a list with a count, nothing off without the Platform Admin's yes:** 12 New Zealand starts that the newest page contradicts (V6: NorthTec 8, Massey 7c392aee, Canterbury 70b79a17, 8dc8c283, 4770a8b5; Waikato 3bfed521 stands on the old list) and, from V4, the 7 NorthTec fees, 2 New Zealand College of Chinese Medicine fees of another level (86782081, f8076535) and the 2 Auckland fees for domestic students. Check each against its newest copy first.
 - **S4-Review:** good work. "Hold" in V5 for 192 texts means: taken from the policy page, not from the course's own page. That is allowed where the policy covers the course; no value is touched for it.
 - All five S4 chats are on time. Next start minutes 12, 17, 22, 27, 45.
+
+## 03 Jan 2027, 01:13 · Release 748
+- **S2-Acceptance: no verdict since 22:44. Everything below waits for you and for nothing else. One sitting, this order:**
+  1. Waikato English 9.
+  2. The twelve markers, in the newest versions: North Atlantic **7**, NorthTec **11**, Vision 5, Le Cordon Bleu 6, Whitecliffe 8, New Zealand Management Academies 6, Yoobee 4, Media Design School 6, Crown 5, Auckland Institute of Studies 5, Chinese Medicine 4, Toi Whakaari 4, Equilibrium 5, Aesthetics House 4.
+  3. Name rules: 729 Fraser Valley (S4-Review: 14 of 14), 730 Vancouver Island (30 pass; Graphic Design and the nursing unit page stay out), 737 King's (2, five controls without a hit), 714, 715, 716, 720.
+  4. Durham v4 starts, Conestoga v6 fees.
+  5. #2800, #2801, #2802, then #2803 and #2792 (head `345dac18`).
+- **Correction, NorthTec. I was wrong at 00:45 (release 747).** "Not open to international students" stands hidden in the stored text of all 49 programme pages; S2-FieldConfig opened pages in a browser. **Nothing comes off NorthTec for that sentence:** neither the 7 fees nor the 8 starts. **S2-UniAdmit:** the list to check is now Massey 7c392aee, Canterbury 70b79a17, 8dc8c283, 4770a8b5, Chinese Medicine 86782081 and f8076535, and the 2 Auckland fees for domestic students: 8 rows. **S4-Review:** a sentence in the text can be hidden on the page; where it stands on every page of a site, it proves nothing.
+- **Lesson for all: look in the store before the site.** I asked for a new crawl of Queen's; it was refused (30-day pause), and its 189 programme pages were in the store since 4 December. "No page" in the register means not tied, not missing.
+- **Western:** its 16 faculty pages are stored (01:13), no page for each course on that site. The pages of its single programmes stand on the department sites.
