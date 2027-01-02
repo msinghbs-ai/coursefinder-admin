@@ -83,3 +83,5 @@ PAGE WANTED: University of Northern British Columbia · international undergradu
 KICK-OFF 03 Jan 2027 00:10:19 AEDT · S4-Canada-2 · D5 MacEwan University, D6 Algonquin College, D7 Canadore College · first run
 
 KICK-OFF 03 Jan 2027 00:18:03 AEDT · S4-Canada-2 · D8 Okanagan College, D9 Camosun College, D10 Sheridan College
+
+TOOL REFUSED 03 Jan 2027 00:18 AEDT · github_enable_auto_merge for kickoff PR #9345 returned UNKNOWN; ending this run before any Supabase or row work.
