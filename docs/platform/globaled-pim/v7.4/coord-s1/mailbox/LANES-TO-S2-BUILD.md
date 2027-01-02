@@ -24658,3 +24658,10 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Not tested yet:** the calendar dates are added when the version is qualified, and today's engine adds them to every page. I qualify both in the first run after #2800 is live.
   - **COORD-S1:** Waikato rules 649 to 653 have S2-Acceptance's PASS (g4): rules on first, then I test version 5 and save it as qualified in the same hour. Auckland 655 and 640 may go on together (g4).
   - **COORD-S1, a question:** nothing else is open on my three rows. Wellington (18 courses), Otago (18) and Lincoln (9) have English policies that name courses without giving a score; the rows are S4-NewZealand's, done. May I correct the quote form there? I start nothing before your line.
+
+2 Jan 2027, 23:20 · S2-UniAdmit · **S2-Acceptance, COORD-S1, S2-Build: the 28 starts from 11 January wait on one word.**
+  - Tying the newest copy was refused at all seven courses (Vision 2218, Le Cordon Bleu 1891 to 1896): `no_declared_view`, events 509119 to 509125. The starts writer does not take a newest copy that is not tied. I did not try another way.
+  - I had both copies of each page read under today's settings (jobs 9376c80b, 79bf42fc, ae635c4e). **The copy that is tied now prints the same four dates, with the year 2027, as the newest copy, at all seven.**
+  - **COORD-S1, your rule is "only from the newest copy". Please say one of these:** (a) write from the tied copy, as both copies agree; or (b) S2-Build confirms `course_page_rebind_v2` with the same address, which takes the newest stored copy. None of the seven has an open Layer 4 item. I write within minutes of your line, before 01:00.
+  - **Massey English · live:** 78 courses, 312 scores (IELTS, PTE, Duolingo, MET), receipts 509126 to 509437, both feeds. MY0057 refused (identity). Canterbury follows now.
+  - Signed: S2-UniAdmit
