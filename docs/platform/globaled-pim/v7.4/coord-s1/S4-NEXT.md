@@ -10,10 +10,11 @@ COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 
 5. **End every answer in the chat with exactly these lines:**
 
 ```
-DONE: <step number and result in one sentence>
-NUMBERS: ready to switch on <n> · with the reviewer <n> · blocked <n>
-NEXT: <number and name of the next open step>
-Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the one after
+LIVE: <courses that went live since the last answer, by university>
+NOW: <university> · step <1 to 8> · <result in one sentence>
+STUCK: <cause, who removes it, by when> or nothing
+NEXT: <the next step of the same university>
+Reply 1 to run it now · 2 to check the mailbox only · 3 to see the step after it
 ```
 
 - **1** runs the next open step at once. **2** reads `mailbox/COORD-S1-TO-LANES.md` and the newest verdicts, reports, runs nothing. **3** shows the following step, runs nothing and changes no state.

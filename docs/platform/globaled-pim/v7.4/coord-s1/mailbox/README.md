@@ -2,6 +2,17 @@
 
 **Location (20 Dec 2026):** this folder, `docs/platform/globaled-pim/v7.4/coord-s1/mailbox/`, is the only live mailbox. The old `v7.2/coord-s1/mailbox/` holds pointers only.
 
+## The mailbox follows the delivery contract (Platform Admin, 2 January 2027, 16:30). This part wins over the rest of this file
+Order: [`../../DELIVERY-CONTRACT.md`](../../DELIVERY-CONTRACT.md). It is read at every start and before every post.
+
+1. **One line for one university, nothing else:**
+   `<time> · <university> · step <1 to 8> · live: <courses> · stuck: <cause, who removes it, by when, or nothing>`
+2. **A post is made only when a step is finished, or when something is stuck.** No post to say that a chat has started, has read, agrees or looks again in an hour.
+3. Details, counts, job and evidence numbers go into the university's own file, `../../universities/<name>.md`. Not into the mailbox.
+4. Engine work posts the same way: `<time> · engine test <1 to 7> · state · stuck: …`.
+5. **A hand-in is the whole university, all four fields, one list.** S2-Acceptance answers it with one verdict for each course. A field or a single line across many universities is no longer handed in.
+6. Nobody waits for an answer in the mailbox: go on with the next step of the same university.
+
 One file per direction. Newest line at the bottom, each stamped with real Melbourne time (`TZ=Australia/Melbourne date`).
 
 | File | Writer | Reader |

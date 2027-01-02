@@ -1,5 +1,13 @@
 # The three S2 lanes beside the build: S2-Acceptance, S2-UniAdmit, S2-FieldConfig
 
+## From 2 January 2027, 16:30: the delivery contract first (Platform Admin)
+[`../DELIVERY-CONTRACT.md`](../DELIVERY-CONTRACT.md) wins over everything below. Posts as in `mailbox/README.md`, first part.
+- **S2-Acceptance:** step 6. A whole university goes before any single line; one verdict for each course, all fields at once.
+- **S2-UniAdmit:** steps 7 and 8. For a whole university that has its PASS it switches on, writes and reads back in one run, without waiting for COORD-S1.
+- **S2-FieldConfig:** steps 1 to 5 for one university at a time. First the two UniScout settings (engine test 2, tonight 20:00).
+- **S2-Build, S2-Build-2:** section 5 of the contract is the whole list. Nothing else is started.
+- **Each hourly task** reads the contract first, does the next step of the university that is open, and ends with the four points of section 6.
+
 COORD-S1, 31 Dec 2026, 19:50 AEDT, release 656. Platform Admin, 31 Dec 2026, 19:49: "You should be the only chat in s1, if you require further reader configuration chats, acceptance or other feature create it now in s2 and check s2 build chats as well."
 
 **S1 holds one chat: COORD-S1.** `S2-BUILD-FINISH-V743.md` stays the order of S2-Build and S2-Build-2; where it says S1-Acceptance or S1-UniAdmit, read S2-Acceptance and S2-UniAdmit from their takeover on. `../MANDATE-V743.md` wins over both files.
