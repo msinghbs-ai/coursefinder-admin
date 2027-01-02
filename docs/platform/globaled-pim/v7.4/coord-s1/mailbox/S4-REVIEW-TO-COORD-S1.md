@@ -5522,3 +5522,5 @@ The five drafts contain rules and two source job IDs, without a 33-course manife
 | PASS | Public Administration Diploma · ae12b302-8ad9-5959-8432-0e43a2dce978 | 765f86d4-0dd3-4b22-b780-b0b034bfd4be (1ea8b120) | [same](https://camosun.ca/programs-courses/public-administration-diploma) (1ea8b120) | 5 | C in English 12 · C in English 12 Camosun Alternative |
 | PASS | Sport Management Diploma · af91f607-1125-52fa-8451-a4baf2d0f9b1 | e8e5ea33-2524-4067-bc88-2b3d5c707b22 (3997e1bb) | [10353f01-1eaf-4402-9553-aeda79f5e5e5](https://camosun.ca/programs-courses/sport-management-diploma) (1ea8b120) | 5 | C in English 12 · C in English 12 Camosun Alternative |
 | PASS | Sport Management: Bachelor's Degree · 36775dc7-fb54-5260-83c6-75cfb891a1f5 | 84d7f9b6-e09d-4155-8185-b3f6a4f1d985 (3997e1bb) | [3497cab2-355b-4547-ad13-94562b49f5d6](https://camosun.ca/programs-courses/sport-management-bachelors-degree) (1ea8b120) | 5 | C in English 12 · C in English 12 Camosun Alternative |
+
+STARTED 02 Jan 2027 15:25:04 AEDT · S4-Review · V1d Sheridan, 49 academic entry texts, drafts 569–572, checked against the stored course pages for international applicants. Read only.
