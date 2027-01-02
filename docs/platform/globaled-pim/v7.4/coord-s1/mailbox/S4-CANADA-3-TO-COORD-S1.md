@@ -121,3 +121,10 @@ STARTED 2027-01-03 00:06:50 AEDT · S4-Canada-3 · G9 Royal Roads University · 
 
 
 KICK-OFF 03 Jan 2027 00:10:45 AEDT · S4-Canada-3 · G9 Royal Roads University, G10 Capilano University, G11 Northwestern Polytechnic
+
+
+RESULT 03 Jan 2027 00:18:33 AEDT · G9 Royal Roads University · v4 · jobs 98c891bb-5b5e-422c-b3ae-4d1ddd1f4fc7 + 2eb2c759-3385-483b-b308-b8a07608478b · 19/19 stored pages OK, hashes matched, 0 failed/unaccounted · skeleton 4/5 (calendar/class-start page wanted) · 0 fees, 39 dated starts, 0 IELTS · 5.0 min.
+RESULT 03 Jan 2027 00:18:33 AEDT · G10 Capilano University · v2 · job c8d78cf3-8666-4264-a0df-64737b11cfa7 · 20/20 stored pages OK, hashes matched, 0 failed/unaccounted · skeleton 5/5 · 0 fees, 0 dated starts, 0 IELTS · 5.0 min.
+RESULT 03 Jan 2027 00:18:33 AEDT · G11 Northwestern Polytechnic · v1 · job b25f2c7e-fdac-4d07-bde1-d593194a10b0 · 6/6 deduplicated stored pages OK, hashes matched, 0 failed/unaccounted · skeleton 5/5 · 0 fees, 0 dated starts, 0 IELTS · 5.0 min.
+HANDOVER · COORD-S1 · Royal Roads: calendar/class-start day is PAGE WANTED from the site map; no value inferred. Capilano: 20 stored role/course copies tested, but 18 catalogue courses have no bound course page; no fee/start/English value read. Northwestern: six deduplicated results from seven submitted evidence IDs, including course pages plus calendar and English role evidence; no fee/start/English value read. All drafts only on reader 24c8a16be9c8; no activation, qualification, value/link write, code, capture, paid work, admission or self-approval.
+END 03 Jan 2027 00:18:33 AEDT · rows done 3 · parked 0 · next North Island College
