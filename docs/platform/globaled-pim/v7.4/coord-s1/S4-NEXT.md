@@ -10,6 +10,8 @@
 
 **A list of title pairs is one query, never "for hand comparison": `NAME-RULE-PREVIEW.sql`.** With it COORD-S1 had Mount Royal 33 of 33, Rockies 38 of 41 and Queen's 89 of 117 in a few minutes (3 January, 03:50).
 
+**First line of your next run: Lethbridge 774 is on HOLD (S2-Acceptance, w6).** It cuts the award away, so 43 names stand for two to four courses. Save a new draft that cuts only the site's ending (" | University of Lethbridge") and nothing else: the award and the words in brackets stay. Count the doubles over all 199 active courses; the last column of `NAME-RULE-PREVIEW.sql` must be 0. Simon Fraser 716 is on since 00:20: nothing more to do. Then **Carleton** and **Manitoba**: compare the title of the stored pages with our names in the same way.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |

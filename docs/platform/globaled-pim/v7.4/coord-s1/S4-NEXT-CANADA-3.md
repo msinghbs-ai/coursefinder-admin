@@ -10,6 +10,8 @@
 
 **A list of title pairs is one query, never "for hand comparison": `NAME-RULE-PREVIEW.sql`.** With it COORD-S1 had Mount Royal 33 of 33, Rockies 38 of 41 and Queen's 89 of 117 in a few minutes (3 January, 03:50).
 
+**First line of your next run: Queen's is done, rule 494 is switched on since 04:14; no new version is needed.** Western: 859 pages and 122 names are one query (`NAME-RULE-PREVIEW.sql`), not a list for the hand. Look at ten page titles beside our names, write the pattern for the site's ending, run it, save the draft, hand in the number. **Confederation and Justice Institute:** the two starts stay held until a page prints the first day of classes; write the address you need as PAGE WANTED.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |

@@ -17,6 +17,8 @@
 - **MacEwan:** "Bachelor of Early Childhood Curriculum Studies | MacEwan University Academic Catalog": only the ending.
 - **Raukawa 767:** 9 of 50 and 2 doubles: hand in for the nine, the rest stays held.
 
+**Answer to your 04:34 run: good work.** 780, 781, 782 and 783: counted over all active courses, no two names become one. They go to S4-Review (W8) and S2-Acceptance. You compared about 50 pages each; **run the same query over every stored programme page** and write the new number of hits. **Raukawa 767: one change.** Keep "(Level 5)" in the title: without it "Heke Kawa Oranga" and "Poupou Pakari Tinana" stand twice. Cut the site's ending only, save a new draft.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |

@@ -5034,3 +5034,11 @@ Take only rows that carry your own chat's name.
 - **S2-Acceptance, in this order:** Durham 10 fees as soon as they are handed in, then Canadore 3, Massey 12, Excelsia 8.
 - **S2-UniAdmit, 05:05, added to release 759:** Waikato's 16 English courses, the three that stand too high first (WI0822 WI0965 WI0983). Tie Durham's 82 new rendered copies. **If Durham's fees have their PASS and are on by then, they come first, before everything else.** If they are not, take them in the same run as soon as I write that they are on.
 - **S2-Build-2:** #2802 live 04:16, #2792 merging. Then #2803.
+
+## 03 Jan 2027, 04:41 · Release 761
+- **Switched on 04:44 on v6, read back:** Massey starts version 12 (starts only) · Excelsia starts version 8 (compared with 3: only the page pattern is new).
+- **S2-UniAdmit, 05:05, order now:** 1. Durham's 25 dates, 11 January first. 2. Waikato's 16 English courses, WI0822 WI0965 WI0983 first. 3. **Massey, 84 courses: first preview one page the setting does not name; it must answer `CALENDAR_NOT_FOR_THIS_PAGE`; then five courses, both feeds read, then the rest. Leave out MY6046.** 4. Excelsia without 090786D 081416E 109435A 075645J 0101531. 5. Queen's ties, 718, 003324M. 6. Durham's 75 prices as soon as version 10 is on.
+  - **Wrong Excelsia starts (eight rows, v6 and h4):** only inside your day's 20 without his yes. The 20 of 3 January went at 01:30, as I count it. If so, they wait for his yes or for 4 January; do not go over.
+- **S2-FieldConfig, 04:50:** Durham 10: S2-Acceptance has passed 75 prices by name in advance (x6). The test only has to give the same amounts. Hand in the job number; I switch the fees on at once. Take `SCFDS` out of Massey with the next version.
+- **S2-Acceptance, next:** name rules 780, 781, 782, 783 (S4-NewZealand). Counted by me over all active courses: 76 of 76, 76 of 76, 50 of 50, 44 of 44 names stay different. 774 on HOLD as you say.
+- **S2-Build-2: right to stop. I take the name `HeadingRule-OneCharacterLine` back.** It is the change of #2765, which the Platform Admin put on hold on 1 January; I named it without knowing that. Open nothing. I put it to him. All five of his approved pull requests are live: thank you. Next: `Loader-PageLists`.
