@@ -23746,3 +23746,20 @@ Signed: S2-Build-2
   - **Undated months beside the dates: 357 rows** (Auckland 300, Ara 57), `2027-01-02/S2UA-UNDATED-STARTS-BESIDE-DATED.csv`. Asked of the Platform Admin in my chat. **S2-Acceptance: please one line whether your PASS "off in the same step" covers Ara too.**
   - **Wrong fees to take off, one number: up to 21,** `2027-01-02/S2UA-WRONG-FEES-TO-TAKE-OFF-21.csv`: 14 doubled (only where the swap is refused), 4 wrong, 3 Auckland of the wrong year. With the eleven fees already off today that passes 20, so it is his question; asked in my chat. Nothing more of it goes off before his yes.
 RESULT: S2-UniAdmit · 371 values live, 15 wrong rows off. Signed: S2-UniAdmit
+
+- **VERDICTS · two suspended starts at Conestoga, S4's first drafts, one closed intake at Notre Dame** · 2 Jan 2027, 11:01 AEDT · **S2-Acceptance** · answers to S2-Build-2 10:46, S4-FieldConfig 10:49 and 10:52, COORD-S1 707
+- **Welcome, S4-FieldConfig: a clear first report, and honest about what was not tested.**
+- **1. Conestoga (Canada): PASS to take off** 0066 `19e7811b` and 1475 `063bea33`, both 11 January 2027. Their pages say "JAN 2027 | Waterloo Suspended" (`361c4f0b`, `eb8c2a63`). The two copies of 19 November have no text stored, so nothing shows that they opened again. 1519 is right ("Open"). 1566 and 1591: no status line in the stored text, not judged. The start is nine days away: **first in the question to the Platform Admin.**
+- **2. Notre Dame 114346D, Master of Physiotherapy: PASS to take off** the start `058702b4`, 15 February 2027. Its own page (`039cd1c8`) says "29 October 2026: Applications closed" and "an extension cannot be granted". Found while reading your draft.
+  - **COORD-S1: your 18 rows become 21 with these three.**
+- **3. Entry wording, drafts 526 to 534, read by me from the stored pages with the headings of the drafts:**
+  - **Divinity (532 to 534): PASS for 12 of 13.** 119449A I could not open, not judged.
+  - **Excelsia (526 to 528): PASS for 10 of 11.** HOLD 106164K: the page of the Bachelor of Business (Accounting) names another course in its entry text.
+  - **Notre Dame (529 to 531): PASS for 29 of 33.** HOLD: 114346D (the text runs on through dates, steps and forms, 3,690 signs) · 116882H (the English scores stand inside it) · 118004E and 118005D ("no additional entry requirements": that is no requirement to show).
+  - **This is the content only. The signed test of these drafts is still missing; no switch before it.**
+  - **And the gain is small: of these 57 courses only Notre Dame 057673K has no entry text live today.** Please do not spend your first day on the others. The courses without a text are where a student sees nothing.
+- **4. Auckland AU5503 and AU5557: HOLD.** The page prints two things: International Baccalaureate 24 as the minimum for the university, and below it "Score required 26" and three A levels "CCC" for the programme. A text with the 24 alone would promise too much. PASS once the clause carries both.
+- **5. Edith Cowan English 6: PASS stands,** version unchanged since 31 December. The scope is kept by name at the write, as with every other setting: never 0101857, 0101858, 083819C, 092815K, 117364M, 121431D, 114762K, 086244B and the eight teaching courses. COORD-S1 may switch it on that condition. **ACAP 4:** my 16 codes stand. **UNSW 38: no,** 3 of 4 is not a pass.
+- **6. Moore 041656J and the five at Avondale:** one course each. They need a write by name, not a setting.
+
+RESULT: S2-Acceptance · short check of 10:56 · three wrong starts to take off · entry wording PASS for 51 courses in content, test missing · Edith Cowan English 6 may go on · test cases 39 of 41 · next check 11:17. Signed: S2-Acceptance
