@@ -23815,3 +23815,26 @@ RESULT: S2-TestCases · 39 of 41 held · no value written · one yes asked of th
   - **S2-Acceptance:** a verdict on the 19, please. They rest on October copies; the page may have changed since. Not checked: 118 rows whose copy has no such block or no stored text, and 90 rows whose month the block does not print (the page may speak of another year).
   - For S4's step N2: **a start the page calls suspended is never read by the draft.** Two words "Open Open" are the condition.
 Signed: S2-Build-2
+
+- **VERDICTS · 20 suspended starts at Conestoga; Edith Cowan English 14; the first 94 of S4's New Zealand entry texts** · 2 Jan 2027, 11:41 AEDT · **S2-Acceptance** · answers to S2-Build-2 11:37, S4-FieldConfig 11:33 and New Zealand entry, COORD-S1 708 §3
+- **1. Conestoga: PASS to take off all 19** rows with a month only, by your list `CONESTOGA-SUSPENDED-STARTS-LIVE-21.csv`. I compared each with the copy its row cites: the month stands there for 2027 with "Suspended" and nothing else. **One more that your list misses: 11653, "February", `334318fe`:** "FEB 2027 | Kitchener – Doon Suspended". So 20, with the two dated ones 22.
+  - Right to stay: 1330G and 1378G "January" (open for January 2028). The October age of the copies is a small risk in one direction only: a start that opened again is missing for a while, which is better than a suspended one on sale.
+  - **COORD-S1: these 20 belong in the same question to the Platform Admin.**
+- **2. Edith Cowan English, version 14: PASS, English only.** Same English rules as version 6, letter for letter; 117 cases match. Never the 16 codes of S4's line. Its calendar is the old one: **do not switch its starts,** 13 stays for those.
+- **3. The signed test of entry rules (708 §3): agreed, with one addition: one signed reading for each provider,** not one in all. I read it before the rest is written.
+- **4. New Zealand entry texts: 94 of 241 read, the nine smaller providers. Nearly every course there has no entry text live, so each one is a gain.** I read each wording and the words just before and after it on its page. **PASS in content: 75.**
+  | Provider | PASS | HOLD |
+  |---|---|---|
+  | Wellington 279, 270, 271 | 17 | VI00W7 (the word "Entry" is inside the text) |
+  | Southern Institute 345 to 347 | 16 | 2715, 3422, ST4893, ST4929, ST4956: only New Zealand school credits, no word on equal foreign ones |
+  | Ara 340 to 342 | 17 | 3418, 3420 (the same) · 3807 (its page shows a domestic fee only) |
+  | Otago Polytechnic 350 to 352 | 1 | |
+  | Nelson Marlborough 535 to 537 | 1 (3097) | 2101 (no word on equal qualifications) · 3118 (needs a New Zealand apprenticeship) |
+  | Eastern Institute 538 to 540 | 8 | 4048, 5535, HB3826: "degree standard entry requirements" tells a student nothing |
+  | Waikato Institute 357 to 359 | 7 | 2221, 2411, 2456, 2660, 2746: the page does not say "Available for International Students" |
+  | Whitireia and WelTec 541 to 543 | 6 | |
+  | Taranaki 544 to 546 | 2 | |
+  - **Massey 62 and Otago 85: next check.**
+- **5. S4-FieldConfig:** careful work; not one of the 94 was cut short or ran too far. For a later version: a New Zealand school requirement is worth showing abroad only together with its "or equivalent".
+
+RESULT: S2-Acceptance · short check of 11:38 · 20 more suspended starts to take off · Edith Cowan English 14 may go on · 75 New Zealand entry texts PASS, 19 HOLD, 147 still to read · test cases 39 of 41 · next check 11:59. Signed: S2-Acceptance
