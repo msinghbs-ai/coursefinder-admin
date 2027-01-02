@@ -882,3 +882,7 @@ Key se","","","true","HEADING_INSIDE_BLOCK","","","",""
 
 - STARTED 02 Jan 2027, 23:20:31 AEDT · S4-NewZealand · option 1 · Y6 Douglas College · release 738, all four fields.
 - CLAIM 02 Jan 2027, 23:20:31 AEDT · Y6 Douglas College · first remaining open S4-NewZealand row; 45-minute guard clear, reader 24c8a16be9c8, stored evidence/drafts only. No live or protected change.
+
+
+- RESULT 02 Jan 2027, 23:31:53 AEDT · Y6 Douglas College · option 1 completed once, release 738 · Draft mapping v1 and entry draft 687 only. Stored-page test `0bdd4d2b-198b-46ab-a1cd-02a780f1c689` on `24c8a16be9c8`: 9/9 OK, 0 failed, 9.247s, estimated US$0.0045. No capture or live/protected write.
+- HANDOVER · COORD-S1 → S2-Acceptance · Douglas College · BBA `https://www.douglascollege.ca/program/bbaa`: fee `bad_pattern` held, no dated 2027 start, English policy IELTS Academic 6.5 overall with alternatives retained and no invented band floor, entry clause located read-only on the signed international admissions page with academic/English/age/programme conditions retained. Applied Psychology BA `https://www.douglascollege.ca/bachelor-arts-applied-psychology`: same fee/start holds, English policy draft with international applicability review hold, same entry clause draft. Reader produced no course-page IELTS proof, fee value or intake date. X/Z/AA row 35; review the complete list independently at step 5. No activation, admission, value/link write, capture, deletion or protected change.
