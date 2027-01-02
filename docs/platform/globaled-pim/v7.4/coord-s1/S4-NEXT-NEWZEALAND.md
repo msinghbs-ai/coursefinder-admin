@@ -4,15 +4,15 @@
 
 | # | University and step | State |
 |---|---|---|
-| Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:24:13 AEDT · v1 and 657–659 tested · X23/Z23 · all candidates held |
+| Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | done 03 Jan 2027, 00:37:39 AEDT · Draft v3 · name rule release 746 · job aaa33d4c · 46/46 OK; 10 matched, 36 held · X23/Z23 |
 | Y2 | **Tai Poutini Polytechnic:** three courses only, the ones that print a second price for international students (3765, 2636, 3766): their IELTS line. No fee (no year printed), no start (month only). Save, test | stopped: register update pending 02 Jan 2027, 22:30:42 AEDT · v2 tested, review evidence in mailbox · COORD-S1 replace superseded X28/Z28 before routing |
 | Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:36:33 AEDT · Draft v1 · IELTS, entry 538–540 active · X/Z/AA row 12 · 3m 18s |
 | Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:41:18 AEDT · Draft v1 · starts and IELTS, entry 535–537 active · X/Z/AA row 19 · 2m 52s |
 | Y5 | **Selkirk College:** recipe from two courses, save, test | done 02 Jan 2027, 22:45:10 AEDT · Draft v2 · v1 fee test held, entry 676–678 · X/Z/AA row 37 · 2m 55s |
-| Y6 | **Douglas College:** recipe from two courses, save, test | done 02 Jan 2027, 23:31:53 AEDT · Draft v1 · entry draft 687 · job 0bdd4d2b-198b-46ab-a1cd-02a780f1c689 · X/Z/AA row 35 · 11m 22s |
+| Y6 | **Douglas College:** recipe from two courses, save, test | done 03 Jan 2027, 00:36:52 AEDT · Draft v3 · name rule release 746 · job 348adfc1 · 9/9 OK; identity 0/9 held · X38/Z38/AA38 |
 | Y7 | **Aurora College:** recipe from two courses, save, test | done 2027-01-02 23:51:07 AEDT · Draft v1 + audience 692 · e4f92ca3 · 3m 36s · register transfer pending |
 | Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
-| Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | stopped 2027-01-02 23:53:56 AEDT · Draft v1 + entry 702–704 · 294488f4 · 2m 48s · no_identity_proof on all four · COORD-S1 name review |
+| Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | done 03 Jan 2027, 00:36:49 AEDT · Draft v2 · name rule release 746 · job dc016cd7 · 4/4 OK; identity 0/4 held · X42/Z42/AA42 |
 | Y10 | **Vancouver Community College:** recipe from two courses, save, test | done 2027-01-03 00:00:51 AEDT · Draft v1 + audience 725 + entry 726–728 · 1bf9b909 · 3m 53s · register transfer pending |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
@@ -56,3 +56,6 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
 - CLAIM 2027-01-03 00:09:45 AEDT · S4-NewZealand · hourly 745 · Canada 37 Selkirk, 38 Douglas, 39 Aurora in sequence · no unanswered claim in 45 minutes.
 - RESULT 2027-01-03 00:15:49 AEDT · S4-NewZealand · Canada 2027 X/Z/AA/AD verified on rows 37, 38 and 39. Selkirk v3 4/5, Fall calendar missing. Douglas v2 5/5, all nine identity holds. Aurora v1 5/5, all 11 receipts rechecked, no eligible international course. Y7 register transfer complete. Y8 with COORD-S1 under release 745. Next BCIT register reconciliation, retain the identity refusal.
+
+
+- FOLLOW-UP 03 Jan 2027, 00:37 AEDT · release 746 name-rule-first pass completed for Douglas College, British Columbia Institute of Technology and Te Wānanga o Raukawa. Drafts/tests only; no activation, live values or links.
