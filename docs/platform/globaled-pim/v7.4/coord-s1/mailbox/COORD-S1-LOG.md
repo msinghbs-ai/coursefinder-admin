@@ -8856,3 +8856,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 04:41 AEDT · release 761: 04:44 on: Massey starts 12, Excelsia starts 8 (v6). #2792 live 04:23, #2803 live 04:35: all five engine pull requests of PA-2027-01-02-2216 live. `HeadingRule-OneCharacterLine` withdrawn: same change as #2765, held by the Platform Admin on 1 January 07:46. S4: FieldConfig 04:17, Canada-3 04:24, NewZealand 04:30 on time; Canada-2 silent. Signed: COORD-S1
 
 - 03 Jan 2027, 05:12 AEDT · release 762: count 05:10: on sale AU 5,759, NZ 349, CA 0; complete 4,551, 180, 0; dated starts AU 6,589, NZ 838, CA 83; entry texts 6,045, 687, 324. Three English values written since 05:05. On: 784 to 787, Durham fees 13, Canadore fees 4, name rules 780 to 783. q5 was incomplete (two more settings each), found by S2-Acceptance before any write. Signed: COORD-S1
+
+- 03 Jan 2027, 05:16 AEDT · release 763: run of 05:05: Waikato English 48 values, Durham 25 dates, Western Australia English 3, North Atlantic 1 entry text; still writing at 05:16. Simulation 05:14: no new line. #2804 live. Signed: COORD-S1
