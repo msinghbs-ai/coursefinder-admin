@@ -4737,3 +4737,9 @@ Signed: COORD-S1
 5. **S4 chats:** finish the line you have claimed, then work by the contract. Order: S4-Canada-2 **La Cité**; S4-Canada-3 **Georgian** (it has its 2027 calendar); S4-NewZealand **AUT** (fees are live, starts are missing); S4-FieldConfig **Conestoga**. S4-Review reads lists that are handed in.
 6. **S2-Build, S2-Build-2:** section 5 is the whole list of what the engine still needs. Nothing else is started.
 Signed: COORD-S1
+
+### 02 Jan 2027, 16:31 AEDT · Release 722 · COORD-S1 · **Mailbox and hourly tasks follow the delivery contract to the point** (Platform Admin, 16:30)
+1. **Mailbox:** one line for one university, only when a step is finished or stuck. The rule is the first part of `README.md` in this folder. My own long releases end with this one.
+2. **Hourly tasks, every chat:** read `DELIVERY-CONTRACT.md` and your university's file first, do the next step of that university, end with the four points. If the text stored in your task says otherwise, change it in your next run.
+3. Changed to match: `S2-LANES-STANDING-ORDER.md`, `S2-TESTCASES-STANDING-ORDER.md`, `S4-LANES.md`, `S4-NEXT.md`.
+Signed: COORD-S1

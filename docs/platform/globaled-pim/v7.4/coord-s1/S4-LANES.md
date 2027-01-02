@@ -34,18 +34,19 @@ It was in the mandate and the recipe (Step 2, "UniScout first") and was missing 
 **Institutions finished before this step existed (marked `done` today) are opened again for step 0:** a RESULT names the map, its date, the pages found by role and the pages captured.
 
 ## How a run works, by hand or hourly
-1. First line of your own list with the state `open`. Claim it (`claimed <time>`), merge, read back. A claim younger than 45 minutes: leave it, take the next.
+1. The university you have open goes first, until step 5 is handed in. Only then the first line of your own list with the state `open`. Claim it (`claimed <time>`), merge, read back. A claim younger than 45 minutes: leave it, take the next.
 2. Do that one line to its end, all four fields, **one look at each.** Then `done <time>`, one RESULT line in your own mailbox file, and your handover.
 3. End every answer in the chat with exactly:
 
 ```
-DONE: <step number and result in one sentence>
-NUMBERS: ready to switch on <n> · with the reviewer <n> · blocked <n>
-NEXT: <number and name of the next open step>
-Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the one after
+LIVE: <courses that went live since the last answer, by university>
+NOW: <university> · step <1 to 8> · <result in one sentence>
+STUCK: <cause, who removes it, by when> or nothing
+NEXT: <the next step of the same university>
+Reply 1 to run it now · 2 to check the mailbox only · 3 to see the step after it
 ```
 
-4. Make one hourly scheduled task that does the same as 1, once. Nothing goes to the Platform Admin: no testing, no questions.
+4. Your one hourly scheduled task reads `../DELIVERY-CONTRACT.md` and your university's file, does the next step of **that** university, once, and ends with the lines above. If its stored text says anything else, change it to this. Nothing goes to the Platform Admin: no testing, no questions.
 
 ## What to make
 - **Make the setting for what is proved and name what is left out.** A policy with IELTS, TOEFL and PTE is a draft, also when CAEL is unknown to the register. "Blocked" is only right when nothing can be read.

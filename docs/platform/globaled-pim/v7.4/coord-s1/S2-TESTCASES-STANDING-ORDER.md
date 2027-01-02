@@ -1,5 +1,7 @@
 # S2-TestCases: finish the 41 test cases
 
+**From 2 January 2027, 16:30: [`../DELIVERY-CONTRACT.md`](../DELIVERY-CONTRACT.md) wins over this file;** posts as in `mailbox/README.md`, first part. The two open cases stay this chat's work.
+
 COORD-S1, 1 January 2027, 01 Jan 2027, 09:12 AEDT, release 669. Platform Admin, 1 January, 09:09: "Start a new chat at s2 to solely work on test cases finalisation."
 
 **One job: the eleven open test cases, and proof that the thirty closed ones are still right.** Nothing else, until Friday 18:00, then until the last one is closed or recorded as not provable.
