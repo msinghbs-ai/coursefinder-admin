@@ -13,9 +13,9 @@
 | F7 | **Simon Fraser University:** the setting is saved: test it on every stored course page | Parked 02 Jan 2027 22:46:06 AEDT (row 13, 64290e13-302a-4e3e-b00f-974be7cdfcbd, 4.5 min, OFF) |
 | F8 | **University of Victoria:** the setting is saved: test it on every stored course page | done 02 Jan 2027 23:02:16 AEDT · v4 tested · 143/143 hashes OK · 30 fresh + 113 reused · OFF |
 | F9 | **Durham College:** the setting is saved: test it on every stored course page | claimed S4-FieldConfig 02 Jan 2027 23:47:58 AEDT |
-| F10 | **University of Manitoba:** recipe from two courses, save, test | claimed S4-FieldConfig 02 Jan 2027 23:46:09 AEDT |
-| F11 | **University of the Fraser Valley:** recipe from two courses, save, test | claimed S4-FieldConfig 02 Jan 2027 23:46:09 AEDT |
-| F12 | **Vancouver Island University:** recipe from two courses, save, test | claimed S4-FieldConfig 02 Jan 2027 23:46:09 AEDT |
+| F10 | **University of Manitoba:** recipe from two courses, save, test | done 02 Jan 2027 23:52:26 AEDT · v1 tested · 889c5907 · Canada 2027 X/Z/AA/AD row 41 · OFF |
+| F11 | **University of the Fraser Valley:** recipe from two courses, save, test | stopped: Parked, 0/14 course identities proved · 02 Jan 2027 23:54:13 AEDT · v1 tested · c2b44333 · Canada 2027 X/Z/AA/AD row 27 · OFF |
+| F12 | **Vancouver Island University:** recipe from two courses, save, test | stopped: Parked, 0/32 course identities proved · 02 Jan 2027 23:56:05 AEDT · v1 tested · e524b062 · Canada 2027 X/Z/AA/AD row 30 · OFF |
 | F13 | **The King's University:** recipe from two courses, save, test | claimed S4-FieldConfig 02 Jan 2027 23:47:58 AEDT |
 | F5a | **Conestoga College** · R742/743 fee-year retest and marker | claimed S4-FieldConfig 02 Jan 2027 23:47:58 AEDT |
 
