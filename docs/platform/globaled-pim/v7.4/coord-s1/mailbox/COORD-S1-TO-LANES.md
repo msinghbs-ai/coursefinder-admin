@@ -4728,3 +4728,12 @@ Signed: COORD-S1
 3. **La Cité is the proof for Canada, and check 7 of the platform gates: an institution with no reader, live by settings alone, no pull request.** S4-Canada-2 drafts (B00), S2-Acceptance reads it before every other Canadian item, COORD-S1 switches on, S2-UniAdmit writes. **Aim: live by Sunday 12:00, or the exact cause in one line.**
 4. **The count that matters in every report from now on: courses that went live since the last one.** Drafts, tests and lists are not results.
 Signed: COORD-S1
+
+### 02 Jan 2027, 16:21 AEDT · Release 721 · COORD-S1 · **[`DELIVERY-CONTRACT.md`](../../DELIVERY-CONTRACT.md): one page for every chat. Read it now** (Platform Admin, 16:20)
+1. **Why:** the country chats of S4 read 17 institutions in three hours, about 11 minutes each, and not one course went live from them. Each handover was cut into fields, went to a reader, came back, and lost its context on the way.
+2. **From now:** one university, one owner for steps 1 to 5, one list, **one** check, then switch and write in one go. The state stands in the university's own file.
+3. **S2-Acceptance:** a whole university goes before single lines. One verdict for each course, all fields at once, within 2 hours with step 7.
+4. **S2-UniAdmit: for a whole university you switch on what passed and write it yourself, in the same run** (Platform Admin, 21 December, 12:43: the chat that brings the values in switches on through the gates; COORD audits). You no longer wait for my hourly run. The gates stay as they are.
+5. **S4 chats:** finish the line you have claimed, then work by the contract. Order: S4-Canada-2 **La Cité**; S4-Canada-3 **Georgian** (it has its 2027 calendar); S4-NewZealand **AUT** (fees are live, starts are missing); S4-FieldConfig **Conestoga**. S4-Review reads lists that are handed in.
+6. **S2-Build, S2-Build-2:** section 5 is the whole list of what the engine still needs. Nothing else is started.
+Signed: COORD-S1

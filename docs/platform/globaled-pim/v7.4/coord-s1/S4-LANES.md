@@ -10,6 +10,9 @@ COORD-S1, 02 Jan 2027, 12:49 AEDT, release 712. Platform Admin, 2 January 2027, 
 | **S4-NewZealand** | New Zealand: English, then entry text where it is off | `S4-NEXT-NEWZEALAND.md` | `mailbox/S4-NEWZEALAND-TO-COORD-S1.md` |
 | **S4-Review** | Reads values that are live, and drafts COORD-S1 puts in its list, against the stored pages. Makes nothing itself | `S4-NEXT-REVIEW.md` | `mailbox/S4-REVIEW-TO-COORD-S1.md` |
 
+## First: `../DELIVERY-CONTRACT.md` (Platform Admin, 2 January 2027, 16:20)
+Read it at every start and every few messages. **One university at a time, steps 1 to 5, all four fields together, handed in as one list.** The state stands in `../universities/<name>.md`, one file for each university, not in the chat. No reading of one field across many universities any more, and no second university while the first is open.
+
 ## Each chat stands alone (Platform Admin, 2 January 2027, 13:10: "I dont want these chats to be dependant on each other.")
 1. **No S4 chat waits for another chat, reads another chat's mailbox, or needs another chat's result.** Everything a step needs is in your own list, the stored pages and the database.
 2. Each institution belongs to one chat, from the first page to the tested draft, all four fields. Nobody else works on it.
