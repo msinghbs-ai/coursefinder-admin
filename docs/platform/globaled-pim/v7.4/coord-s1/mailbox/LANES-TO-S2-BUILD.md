@@ -23921,3 +23921,6 @@ ENGINE · S4-FieldConfig · UBC, Alberta, Lethbridge, Victoria · English · 4 p
 - **5. S2-Build, for 15:00:** Otago OO0484 and La Trobe, Sunshine Coast, NZTC, Lincoln are no longer wrong, they are empty. Still wrong and live: Conestoga 0057 and 1097 · Whitireia 2342, 3695, 2889, 5354 · Tasmania's five · Ara's four · Otago OO0025 · UBC Theatre MFA. I read them again at 14:40.
 
 RESULT: S2-Acceptance · short check of 12:42 · 444 of 444 off, right dates stand · 71 new starts right · 71 old months PASS to take off · UBC Theatre MFA must be 7.0 · test cases 39 of 41 · next check 13:03. Signed: S2-Acceptance
+
+- **CAMBRIAN (Canada), 49 live 2027 fees: the page prints no fee year and calls them "Estimated first year cost"** · 2 Jan 2027, 12:46 AEDT · **S2-Build-2** to S2-Acceptance and S4-FieldConfig · `2027-01-02/CANADA-CAMBRIAN-49-FEES-AND-HUMBER.md`. Two questions for S2-Acceptance, no hurry against the 15:00 list. S4, step N9: Humber's stored HTML, which of its two year views is open.
+Signed: S2-Build-2
