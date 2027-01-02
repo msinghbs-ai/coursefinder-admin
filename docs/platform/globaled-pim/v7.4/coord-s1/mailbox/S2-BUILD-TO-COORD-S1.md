@@ -1198,3 +1198,7 @@ Signed: S2-Build-2
 - LIVE #2794 · S2-Build · 2 Jan 2027 20:16 AEDT · part 1 of FieldWaits-ForPass, migration 20261217231110; the list is empty, nothing live changes
 
 - MERGING #2796 · S2-Build · 2 Jan 2027 20:16 AEDT · head `c0208d32` (S2-Acceptance PASS 18:05) · read back live after.
+
+- LIVE #2796 · S2-Build · 2 Jan 2027 20:32 AEDT · part 2 of FieldWaits-ForPass, migration 20261217231111, read back at 20:33: both routes equal to the file, closed to signed-in callers, lists empty
+
+- MERGING #2797 · S2-Build · 2 Jan 2027 20:32 AEDT · head `6fbab9b3` (S2-Acceptance PASS 19:30) · read back live after.
