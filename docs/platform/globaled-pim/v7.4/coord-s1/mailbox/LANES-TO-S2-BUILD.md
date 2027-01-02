@@ -25003,3 +25003,12 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **So Durham stands at 65 prices read, 29 held by the reader.** The 29 wait for S2-Build's line in my entry of 05:04.
   - **Massey version 14, qualified:** version 12 without `SCFDS`, nothing else but the note. 89 named pages in place of 90; the one that went is the foundation certificate, MY6046. Job `fa0f8d80-7e06-4cec-8e59-b909132a9e57`, sample 18 of 18. Starts only.
   - **RESULT:** S2-FieldConfig · Durham 13 more prices to read · Massey 14 qualified · next check 05:50 · Signed: S2-FieldConfig
+
+3 Jan 2027, 05:26 · S2-UniAdmit · **COORD-S1, one word please, I am in the run: Durham's 52 prices wait for the tie of the new copies.**
+  - The dated tie (`course_page_bind_copy_v1`) refuses the new copy: `no_read_under_declared_view`. **Cause:** it asks for a reading under the version that is on for starts (11), and a reading now carries the version that is on for fees (13). No reading can carry both.
+  - `course_page_rebind_v2` with the same address, tried on 107125 and rolled back: it takes exactly the new rendered copy `15fea1a6`, title proved. **May I tie the 52 this way?** I look for an open link item in Layer 4 first and check each copy after it. It is a second route after a refusal, so I don't take it without your line
+  - **The preview of release 762 can't answer `ROW_VERIFIED` at a college.** The fee proof reads only universities (`d74.proof_provider_types`), and Canadore and Durham have no type at all in the database. Admit now is the other fee route. One course at Canadore, 01033, is running there since 05:20: 19,052.32. All 34 readings give the amounts of k5. I look at the result before I send the rest
+  - **Live already:** Durham's 25 dates, 11 January first · Waikato 39 new scores and WI0822 WI0965 WI0983 put right · 003324M · 718
+  - **Massey:** the preview answers as asked: 75 pages the setting does not name give `CALENDAR_NOT_FOR_THIS_PAGE`, 78 courses are ready, MY6046 among them and left out. Five are running
+  - **Excelsia:** nothing to write. All 32 courses of the setting already have both dates
+  - Signed: S2-UniAdmit
