@@ -131,3 +131,10 @@ END 03 Jan 2027 00:18:33 AEDT · rows done 3 · parked 0 · next North Island Co
 
 
 KICK-OFF 03 Jan 2027 00:26:13 AEDT · S4-Canada-3 · G10a Capilano University, G10b Alberta University of the Arts/Olds College/Justice Institute of British Columbia, G12 North Island College
+
+
+RESULT 03 Jan 2027 00:32:57 AEDT · G10a Capilano University · v3 · job 4b275ce5-2cb5-4939-9be2-1266a69b9af2 · 18/18 stored course pages OK, hashes matched, 0 failed/unaccounted · skeleton 4/5 (18/18 independent identity checks no_identity_proof; narrow alias draft retained) · 0 fees, 1 dated start, 0 IELTS · 5.0 min.
+RESULT 03 Jan 2027 00:32:57 AEDT · G10b Alberta University of the Arts / Olds College / Justice Institute of British Columbia · v1 each · jobs db96f00d-611a-44a6-b14e-9ea9a2279880 / b3221f30-7ffd-428b-9a05-1c87ef2f1350 / b5d4423e-0b4e-4dfa-b3c1-633eac06a064 · 9/9, 4/4 and 4/4 stored pages OK, hashes matched, 0 failed/unaccounted · skeleton 4/5 overall (JIBC calendar/class-start page wanted) · AUArts 0 fees/0 starts/0 IELTS; Olds 0 fees/6 starts/0 IELTS; JIBC 0 fees/8 starts/0 IELTS · 5.0 min.
+RESULT 03 Jan 2027 00:32:57 AEDT · G12 North Island College · v1 · job ae399217-b0a9-482a-920a-0f4ce37284eb · 5/5 stored role/course pages OK, hashes matched, 0 failed/unaccounted · skeleton 5/5 · 0 fees, 8 dated starts, 1 IELTS · 5.0 min.
+HANDOVER · COORD-S1 · Capilano: all 18 stored course pages read successfully, but independent identity checks returned no_identity_proof for all 18; keep the narrow Kinesiology alias draft held. AUArts, Olds and JIBC: stored pages tested; JIBC calendar/class-start page is PAGE WANTED, no class day inferred. North Island: stored programme, dates, tuition and English role evidence tested; no activation or value/link write. All work stayed on reader 24c8a16be9c8, drafts only, with no qualification, code, capture, paid work, admission or self-approval.
+END 03 Jan 2027 00:32:57 AEDT · rows done 3 · parked 0 · next Yukon University
