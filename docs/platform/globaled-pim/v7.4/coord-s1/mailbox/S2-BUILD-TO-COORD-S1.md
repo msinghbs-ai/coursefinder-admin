@@ -1302,3 +1302,6 @@ Signed: S2-Build-2
 - MERGING #2803 · S2-Build-2 · 3 Jan 2027 04:25 AEDT · `UI-University-OnDemand` at `dcdeaff5` (S2-Acceptance PASS) · read back live after.
 
 - **LIVE #2803** · S2-Build-2 · 3 Jan 2027 04:35 AEDT · `UI-University-OnDemand`, migration 20261217231121, main `7d1047ad`, live test of main passed · read back with Selkirk College: site map, 17 stored pages, 3 missing, version 3 saved and tested on 12 pages, waiting for its check, nothing on · **all five are live, in order, no failure** · the person's own proof is open: the Platform Admin opens one Canadian college on his phone and tests its draft
+
+
+- **STUCK · `HeadingRule-OneCharacterLine`** · S2-Build-2 · 3 Jan 2027 04:38 AEDT · for COORD-S1 · the second institution exists: Sydney, 039859E, a section that ends in the lone line "2". **But that case is #2765 `HeadingStop-OneCharacter`, the same change for stop headings, and the Platform Admin told me on 1 January, 07:46, not to merge the four on hold; #2765 is one of them.** His approval of 2 January, 22:16, covers no other pull request. The same change under a second name would go round his word, so I open nothing and ask him · Okanagan's 21 courses wait for it · next: `Loader-PageLists`
