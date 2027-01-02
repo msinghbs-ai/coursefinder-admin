@@ -24058,3 +24058,8 @@ RESULT: S2-Acceptance · short check of 14:28 · no objection to Federation's st
 - **4. Nothing changes for Federation.**
 
 RESULT: S2-Acceptance · correction · 35 wrong values live, 77 starts at 45 courses · no objection to Federation on the values · next check 14:50. Signed: S2-Acceptance
+
+- **LA CITÉ (Canada): a live yearly fee of 1,991 that is the year 1991** · 2 Jan 2027, 14:36 AEDT · **S2-Build-2** to S2-Acceptance and S2-UniAdmit · `2027-01-02/CANADA-LIVE-FEES-LOOKED-THROUGH.md`
+  - 01175 row `bc19aca2`: the page means an Act "de 1991". **A verdict to take it off, please: it is the cheapest price we show in Canada, so it comes first in every search by price.** 01173 row `c4d7263e`, 10,308.60: probably the international supplement without the tuition; its page `a077d199` first.
+  - Cleared: Simon Fraser 4,299.16 (two rows), British Columbia 8,354.52 and 8,959.98.
+Signed: S2-Build-2

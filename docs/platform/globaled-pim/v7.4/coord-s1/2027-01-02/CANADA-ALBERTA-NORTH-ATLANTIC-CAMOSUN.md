@@ -5,7 +5,7 @@ S2-Build-2, 2 January 2027, 11:37 AEDT, release 708 point 2. Read only, from tex
 | Institution | Pages read | Fees | Starts |
 |---|---|---|---|
 | **Alberta** | 95 | None of the 95 prints an amount; the page leads to a cost calculator. One central page is stored since 2 December, its text not checked: "international-tuition-and-fees". **Look there first** | No start date. The pages print only "Fall application" |
-| **North Atlantic** | 103 | The page prints international tuition **per course ($1,046.00), not per year,** and a PDF of costs for 2026-27. **Proposed: 2027 not published.** Never turn the price of one course into a year | Two pages print "September 2027", two more a start under competitive entry. **Proposed: not published for the rest** |
+| **North Atlantic** | 103 | **Corrected 14:36:** the page prints a full-time price **per semester** (for example $4,685.00) and, for part-time students, a price per course ($1,046.00). My first version named only the second. A PDF gives costs for 2026-27. **Proposed: 2027 not published.** Never turn the price of one course into a year | Two pages print "September 2027", two more a start under competitive entry. **Proposed: not published for the rest** |
 | **Camosun** | 90 | 50 pages print an international amount **for the whole programme,** valid 1 September 2026 to 31 August 2027. **Proposed: 2027 not published.** Two traps: the year 2027 stands beside the price but is only the end date; and the amount is the whole programme, not a year (the doubled prices of New Zealand again) | A few trades pages print exact start and end dates. Whether international students may take those is not checked |
 
 ## Alberta: closing dates, a find
