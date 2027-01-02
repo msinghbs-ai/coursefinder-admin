@@ -8842,3 +8842,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 02:15 AEDT · release 754: Wellington 14, Lincoln 8 and rules 745 to 750 on. All five engine pull requests passed. Contract section 5 brought up to date. Signed: COORD-S1
 
 - 03 Jan 2027, 02:43 AEDT · release 755: mailbox run 02:40. Word given to S2-Build-2 for five merges. Name rule drafts 755, 756, 757 saved by me, for S2-Acceptance. Signed: COORD-S1
+
+- 03 Jan 2027, 03:11 AEDT · release 756: count 03:11: on sale AU 5,759, NZ 348, CA 0; complete 4,550, 179, 0. Nothing written since 01:30, writing run of 03:05 under way. Rules 724 and 751 on. `HeadingRule-OneCharacterLine` named, conditional on a second institution. Signed: COORD-S1
