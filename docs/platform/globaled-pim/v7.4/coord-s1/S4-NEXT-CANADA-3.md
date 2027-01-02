@@ -1,0 +1,33 @@
+# S4-Canada-3: numbers 29 to 55, most pages first
+
+Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
+
+| # | Step | State |
+|---|---|---|
+| C1 | **Langara College** · 42 courses, 42 with a page · fees, starts, English, entry text | open |
+| C2 | **College of the Rockies** · 41 courses, 41 with a page · fees, starts, English, entry text | open |
+| C3 | **Mount Royal University** · 38 courses, 33 with a page · fees, starts, English, entry text | open |
+| C4 | **Georgian College** · 37 courses, 30 with a page · fees, starts, English, entry text | open |
+| C5 | **Confederation College** · 22 courses, 22 with a page · fees, starts, English, entry text | open |
+| C6 | **Niagara College** · 20 courses, 20 with a page · fees, starts, English, entry text | open |
+| C7 | **Royal Roads University** · 31 courses, 18 with a page · fees, starts, English, entry text | open |
+| C8 | **Capilano University** · 18 courses, 18 with a page · fees, starts, English, entry text | open |
+| C9 | **Kwantlen Polytechnic University** · 37 courses, 16 with a page · fees, starts, English, entry text | open |
+| C10 | **Humber College** · 40 courses, 14 with a page · fees, starts, English, entry text | open |
+| C11 | **Selkirk College** · 14 courses, 13 with a page · fees, starts, English, entry text | open |
+| C12 | **Douglas College** · 13 courses, 12 with a page · fees, starts, English, entry text | open |
+| C13 | **Aurora College** · 11 courses, 11 with a page · fees, starts, English, entry text | open |
+| C14 | **Emily Carr University of Art and Design** · 12 courses, 10 with a page · fees, starts, English, entry text | open |
+| C15 | **British Columbia Institute of Technology** · 30 courses, 7 with a page · fees, starts, English, entry text | open |
+| C16 | **Vancouver Community College** · 9 courses, 7 with a page · fees, starts, English, entry text | open |
+| C17 | **The King's University** · 28 courses, 6 with a page · fees, starts, English, entry text | open |
+| C18 | **Northwestern Polytechnic** · 4 courses, 4 with a page · fees, starts, English, entry text | open |
+| C19 | **North Island College** · 3 courses, 3 with a page · fees, starts, English, entry text | open |
+| C20 | **Mohawk College** · 2 courses, 2 with a page · fees, starts, English, entry text | open |
+| C21 | **Yukon University** · 2 courses, 2 with a page · fees, starts, English, entry text | open |
+| C22 | **Burman University** · 27 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
+| C23 | **Alberta University of the Arts** · 5 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
+| C24 | **Justice Institute of British Columbia** · 2 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
+| C25 | **Coast Mountain College** · 1 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
+| C26 | **College of New Caledonia** · 1 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
+| C27 | **Olds College** · 1 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |

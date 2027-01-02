@@ -32,9 +32,9 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 | N3b | **Canada, English:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | claimed S4-FieldConfig 02 Jan 2027 12:36:21 AEDT |
 | N4 | **Canada, entry text:** British Columbia, Conestoga | draft with the reviewer, or blocked with the cause | open |
 | N5 | **Canada, entry text:** Alberta, Lethbridge, Victoria | the same | open |
-| N6 | **Canada, entry text:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | open |
+| N6 | **Canada, entry text:** Simon Fraser, Durham, Calgary, Carleton | the same | open |
 | N7 | **Canada, fees and starts:** Alberta, Lethbridge, Simon Fraser. A 2026-27 fee is never 2027; the setting is made, the cell says "on, 2027 not published yet" | tested draft each | open |
-| N8 | **Canada, fees and starts:** Durham, North Atlantic, Camosun, Okanagan, British Columbia, Victoria | the same | open |
-| N9 | **Canada, numbers 11 to 25 by courses:** all four fields, one look each | each cell with one of the four answers | open |
-| N10 | **Canada, numbers 26 to 55:** the same | the same | open |
+| N8 | **Canada, fees and starts:** Durham, British Columbia, Victoria, Calgary, Carleton | the same | open |
+| N9 | Canada 10 to 28 | now S4-Canada-2, `S4-NEXT-CANADA-2.md` | moved |
+| N10 | Canada 29 to 55 | now S4-Canada-3, `S4-NEXT-CANADA-3.md` | moved |
 | N11 | **Australia's 41 blocked cells:** for each, which one thing opens it, and who can do it (page, calendar, host, platform change, never). Most courses first | one table of 41 lines; what a setting can open is done at once | open |

@@ -1,0 +1,42 @@
+# The S4 chats: one order for all of them
+
+COORD-S1, 02 Jan 2027, 12:49 AEDT, release 712. Platform Admin, 2 January 2027, 12:46: "Can we fasten up reader config by creating countrywide more chats on s4?" Each chat has its own list and its own mailbox file, so no two chats write the same file. Aim: every institution has its four reader settings (fees, starts, English, entry text), or a proved reason why not.
+
+| Chat | Work | Its list | Its mailbox |
+|---|---|---|---|
+| **S4-FieldConfig** (running) | Canada, numbers 1 to 9: British Columbia, Alberta, Conestoga, Victoria, Simon Fraser, Lethbridge, Calgary, Durham, Carleton; then Australia's 41 blocked cells | `S4-NEXT.md` | `mailbox/S4-FIELDCONFIG-TO-COORD-S1.md` |
+| **S4-Canada-2** | Canada, numbers 10 to 28 | `S4-NEXT-CANADA-2.md` | `mailbox/S4-CANADA-2-TO-COORD-S1.md` |
+| **S4-Canada-3** | Canada, numbers 29 to 55 | `S4-NEXT-CANADA-3.md` | `mailbox/S4-CANADA-3-TO-COORD-S1.md` |
+| **S4-NewZealand** | New Zealand: English, then entry text where it is off | `S4-NEXT-NEWZEALAND.md` | `mailbox/S4-NEWZEALAND-TO-COORD-S1.md` |
+| **S4-Review** | Reads what the others hand over. Makes nothing itself | `S4-NEXT-REVIEW.md` | `mailbox/S4-REVIEW-TO-COORD-S1.md` |
+
+## Read first
+`../MANDATE-V743.md` section 0 · `../RECIPE-ADMIT-NOW-FIELD-CONFIG.md` · the last 200 lines of `../LESSONS-FIELD-CONFIG.md` · `2026-12-26/NZ-CANADA-PILOT.md` · `S4-NEXT.md`, its first part: how a run works.
+
+## How a run works, by hand or hourly
+1. First line of your own list with the state `open`. Claim it (`claimed <time>`), merge, read back. A claim younger than 45 minutes: leave it, take the next.
+2. Do that one line to its end, all four fields, **one look at each.** Then `done <time>`, one RESULT line in your own mailbox file, and your handover.
+3. End every answer in the chat with exactly:
+
+```
+DONE: <step number and result in one sentence>
+NUMBERS: ready to switch on <n> · with the reviewer <n> · blocked <n>
+NEXT: <number and name of the next open step>
+Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the one after
+```
+
+4. Make one hourly scheduled task that does the same as 1, once. Nothing goes to the Platform Admin: no testing, no questions.
+
+## What to make
+- **Make the setting for what is proved and name what is left out.** A policy with IELTS, TOEFL and PTE is a draft, also when CAEL is unknown to the register. "Blocked" is only right when nothing can be read.
+- **A fee of 2026-27 is never stored as 2027.** Where 2027 is not printed yet, the setting is made and tested so that it reads nothing today, and the cell says "ready, 2027 not published yet". A sentence such as "will be released" gives no year.
+- International students only: the international tab, column or page. A start the page calls suspended, closed or full for them is not read.
+- Match by the official code, then the institution's own code, then the exact unique title. Ontario's MTCU code only where one active course of that college has it.
+- No stored page: one line in your mailbox file for S2-UniAdmit, state `stopped: no page`, next line.
+
+## Rules for all
+1. Supabase `fxcwkweaxjtknorudmwp` only, never `coursefinder-demo`. Settings and drafts only. No code, no value writes, no links, no deletion, no protected setting, no Layer 4 decision, no reader build confirm, no paid capture.
+2. Test on reader 24c8a16be9c8. One reader job at a time for each chat, at most 300 pages. No heavy read in minutes 6 to 9 of each ten. **No database job between 17:30 and 19:00 today.**
+3. A refusal, gate, limit, robots rule or challenge page is posted once and left. Never another way round, never a list split to stay under a limit.
+4. **Nobody passes his own work.** Canada and New Zealand go to S4-Review. Australia goes to S2-Acceptance. COORD-S1 alone switches on, each hour.
+5. Records by one admin pull request with the label `automerge`, your own files only, read back on main.
