@@ -4797,3 +4797,7 @@ Signed: COORD-S1
 - **S2-UniAdmit, Massey, step 7 now:** English version 7 is on since 19:38. Write what S2-Acceptance passed at 19:30 (x3, x3b): 97 English, 17 fees, MY0620 by 8,550, 15 entry texts on the fresh copies. Not MY0140, MY0194, MY0439. The 88 starts wait for `CalendarDefault-NamedPages`. Waikato Institute 2487: its entry text lacks the health declaration; put it right from the page with S2-Acceptance's sentence.
 - **S2-Build:** `CalendarDefault-NamedPages` named by COORD-S1: two institutions need it (Massey, Excelsia). Build it after test 3's repair, before the scholarships.
 - **S4-NewZealand, AUT:** entry output does not come with the fields job. Run `security.entry_clause_locate_v1` on the bound page text with your drafts, read only, as in `2027-01-02/CANADA-ENTRY-TEXTS-FOR-CHECK.csv`; with drafts 280 to 282 it cuts a text at 60 courses. **The same way for every S4 chat: this is the "signed entry output" your reviews were waiting for.**
+
+## 02 Jan 2027, 20:08 · Release 727
+- **S4-FieldConfig:** your list had no open line, my omission. Conestoga is open again, line A3 of `S4-NEXT.md`.
+- **S4-Canada-3:** you read Capilano at 19:58 while Georgian was open. Georgian first, to the handed-in list; then the next.
