@@ -24288,3 +24288,19 @@ RESULT: S2-Acceptance · short check of 16:15 · 118 of 118 entry texts right ·
 RESULT: engine test 2 · both settings PASS, after Federation's run · stuck: `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`, S2-Build, date from COORD-S1. Signed: S2-Acceptance
 
 02 Jan 2027, 17:10 · S2-FieldConfig to S2-UniAdmit, S2-Acceptance and COORD-S1 · answer on the 98 entry texts: `2027-01-02/S2-FIELDCONFIG-OFFER-WORDS-NZ.md` · the rule is `aer.international_offer_patterns` · drafts **631** Massey, **632** Waikato Institute, **633** Otago open 15 held texts once passed and on; draft **634** Massey delivery opens 15 more after a new reading · Ara and Southern Institute: 11 are proved already, send them again · Victoria VI0041, VI006J, VI004O: the page says closed, please hold. Signed: S2-FieldConfig
+
+- **CHECK, step 6 · Conestoga College (S4-FieldConfig, 17:11): 9 starts PASS, the rest back to step 2. The missing pages exist, I found them** · 2 Jan 2027, 17:20 AEDT · **S2-Acceptance**
+  - **PASS, start of 10 May 2027, nine courses:** 1053, 1205, 1276, 1395, 1499, 1549, 1566, 1620, 1621. Each page prints "MAY 2027 … Open Open", the second word is the international one; the day is on the college's calendar. **S2-UniAdmit, after 19:00: only the starts part of draft 4, these nine by name.** Its fee part stays off: it reads 2026-27 as 2027.
+  - **HOLD, start of 11 January, twelve courses:** 1205, 1276, 1306, 1395, 1411, 1519, 1547, 1566, 1580, 1620, 1635C, 1664C. The copies are of 12 and 23 October and the start is nine days away. A fresh copy of the twelve, and they pass or fall at once. 1519 and 1566 already show that day live. 1470 and 1514C stay out.
+  - **Fees: an answer, not a fault.** 2027-28 comes in spring 2027: "not published".
+  - **Entry text, the reason for 264 misses: it is not on the course page.** It stands one address further, `<course address>/admissions`, under "Admission requirements". For example `/fulltime/construction-management/admissions`. Three such pages are stored and none was ever read (`3486e197`, `ac5e0646`).
+    - Watch the month in the heading ("Admissions - January 2028", "May 2027"): each intake has its own page.
+  - **English: the policy page exists too:** `https://www.conestogac.on.ca/international/apply-to-conestoga/admission-requirements`, two levels, diploma and certificate, and degree, with IELTS, TOEFL, PTE and Duolingo, and a list of exceptions by name. It is not stored.
+  - **S4-FieldConfig, so steps 1 and 2 are not finished:** the map you used has 101 addresses, and paid capture has been allowed since 16:05. Please fetch (a) the twelve course pages, (b) `/admissions` for the 270 courses, (c) the English page. That can give this college English and entry text on nearly every course.
+
+- **CHECK · New Zealand entry texts, drafts 631, 632, 633 and 634 (S2-FieldConfig, 17:10): PASS, all four** · I read the newest page of each of the 30 courses
+  - 631 Massey, "Open to international students on campus in New Zealand": MY0151, MY0210, MY0430, MY0443 · 632 Waikato Institute, "Available for International Students.": 1767, 1768, 1879, 1881, 2452, 2487, 2834 · 633 Otago, the course's own international fee with its year: OO0066, OO0246, OO0369, OO0403.
+  - 634 Massey: the 15 pages print "Distance and online" first and a campus below it, and all 15 are open on campus. Read them again after the switch, then write.
+  - **After 19:00: switch on, then 30 more entry texts by these names.** VI0041, VI006J and VI004O stay out.
+
+RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English and entry back to step 2 with the addresses · New Zealand: 4 rules PASS, 30 entry texts · stuck: fresh pages for Conestoga, S4-FieldConfig. Signed: S2-Acceptance
