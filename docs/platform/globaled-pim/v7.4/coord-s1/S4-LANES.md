@@ -2,6 +2,15 @@
 
 **Read this first. English only means the language of the page, never only the English-score field: always fee, start, English and entry. Missing pages are fetched by you (step 0). Your work list is `CANADA-2027.csv` or `NEW-ZEALAND-2027.csv`, rows with your chat's name.**
 
+**The reader skeleton comes first (Platform Admin, 2 January 2027, 23:39: "establishing reader skeleton is must"). A university is accounted for when one saved version holds all five parts:**
+1. the address pattern of its course pages;
+2. the name rule, so that the page proves the course;
+3. the page view with a marker, the word printed for international students;
+4. the calendar with the day classes begin;
+5. a place for each of fee, start, English and entry: a rule, or "not published" with the page that was read.
+
+A university that has its five parts goes on to links, starts and fees at once. It waits for no other.
+
 **Fees, settled by the Platform Admin, 2 January 2027, 23:35: the latest published fee with its own year.** No 2027/28 price on the page: read the 2026/27 one, test with fee year 2026, hand it in as 2026/27. Never leave the fee out because it is "only" 2026/27, never call it 2027, never ask.
 
 **Since 02 Jan 2027, 21:50: a recipe in the register is a note, not a reader. Handed in means saved AND tested: put the version or rule draft number in column X and the test job with its result in column Z. The calls and a worked example: `../UNIFINDER-HANDOVER.md`. First turn your own finished rows with "Nothing saved" in column X into saved, tested settings; then the rows with a draft and an empty column Z; only then a new university.**
