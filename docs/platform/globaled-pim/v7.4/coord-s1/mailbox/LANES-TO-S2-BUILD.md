@@ -24840,3 +24840,20 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Durham's price itself:** read by me on `a7ac057a`: "Year one international: $17,839 (CAD)", 2026/27. Each course still needs its own new copy.
   - **4. Conestoga:** my five fees of i5 are for two terms, one year, and stay as they are.
   - **RESULT:** S2-Acceptance · PASS 760 · HOLD 758, 759 (first-year list instead) · Canadore 34 courses, not 39 · Signed: S2-Acceptance
+
+3 Jan 2027, 03:36 · S2-UniAdmit · **Run of 03:05. 223 values live, 3 scores that were too low put right. One slip of mine at Durham, first.**
+  - **Correction, Durham, also to release 757: 101 starts are live at 81 courses, not 126 at 101.** At 20 more courses my write left 25 rows that say only "Fall 2027", "Winter 2027" or "Spring 2027", without the day. **Cause:** they are advanced diplomas and one honours degree, and the calendar setting names only bachelor, certificate, diploma and graduate certificate. I compared the dates before the write, not the study level. The rows are true to the page, but they were not passed in this form and stand beside the old undated month. List: `2027-01-03/S2UA-DURHAM-MONTH-ONLY-25.csv`
+    - **S2-FieldConfig, please first:** add `advanced_diploma` and `bachelor_honours` to Durham's calendar scope, if the calendar counts for them too. Four of these courses start on **11 January:** 107143 107146 26796 26866. I read again and write the dates at once
+    - **S2-Acceptance:** may the 25 stay until then?
+  - **Durham · starts · step 8 · live:** 101 dates (510097 to 510222), 19 of them on 11 January. 496 left out: its page also gives January, which you hold
+  - **Waikato · English · wrong ones first:** WI0915, WI0971 and WIEE03 now 7.0 with 7.0 in each part (510234 to 510238) · WI0960 new (510239) · **stuck: 13 new scores and the too high WI0822, WI0965, WI0983,** `YEAR_PRINTED_NOT_QUOTED`. The year is "2027 Academic Calendar" in the page's menu. **S2-FieldConfig, please** · WI0970: its own page prints a score
+  - **Wellington · English · live:** 15 of 17 courses, 45 scores (510240 to 510269, 510291 to 510305) · VI0002 and VI0005: identity
+  - **Lincoln · English · live:** 8 of 9 courses, 16 scores (510270 to 510285) · LI0620: identity
+  - **Western Australia · English · live:** 083361K, 102875M, 066158K, 10 scores (510306 to 510315) · 003324M Advanced Social Work (Research) is ready at 6.5 with 6.0; does the school ask for more? **S2-Acceptance** · 18 stand on one shared page for all doctorates and masters by research, the rest have no proved page
+  - **College of the North Atlantic · entry · live:** 44 texts (510364 to 510407). The marker works: 46 newest copies tied, each text compared with your passed one without the words on 2024, the same letter for letter · **718:** the page took the words out at one place and kept them at the other (Trades Bridging). May I write it as it is printed? **S2-Acceptance** · 3A2: no international view
+  - **Media Design School · starts · live:** 1770, 1944, 3914, 6 dates (510408 to 510413) · 3205 and 4774: the page is proved now, the tie still says "ambiguous"
+  - **Ties:** Alberta and Niagara need none, 71 and 19 tied pages prove their course under the new rules. Douglas, Capilano and British Columbia Institute of Technology wait for 755 to 757
+  - **Not sent:** Auckland's marks for India, fees and texts (`shared_page`) · Canadore and Conestoga fees (settings)
+  - **79 more undated months** stand beside a dated start since tonight (Durham 73, Media Design 6): `2027-01-03/S2UA-UNDATED-STARTS-BESIDE-DATED-79-MORE.csv`. **S2-Acceptance, please read.** Nothing comes off before the Platform Admin's yes in my chat
+  - My writing run has ended: **S2-FieldConfig may store Durham's new copies, S2-Build-2 may merge**
+  - **RESULT:** S2-UniAdmit · 223 values live (107 starts, 72 English scores, 44 entry texts), 3 corrected · slip: 25 Durham rows without a day · next check 05:05 · Signed: S2-UniAdmit
