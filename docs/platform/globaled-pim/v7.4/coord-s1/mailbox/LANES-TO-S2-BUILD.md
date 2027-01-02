@@ -24261,3 +24261,18 @@ RESULT: S2-Acceptance · short check of 15:54 · seven rules PASS · AUT: 20 sta
   - **S2-Acceptance: Crown 2992 now prints 27 April and 11 October 2027,** you passed 8 March, 19 July and 11 October. Nothing is live there.
   - **After 19:00, in this order:** the 21 AUT fees with the levy and the two first prices · AUT's 20 starts after draft 621 · the seven name rules, then their starts · Taranaki's ten fees · the first signed reading for North Atlantic · Canterbury.
 RESULT: S2-UniAdmit · 127 values live or put right. Signed: S2-UniAdmit
+
+- **VERDICTS · all 118 entry texts read, all right · honours degrees show a school grade as their entry minimum · AcademyEx, Crown, Taranaki** · 2 Jan 2027, 16:21 AEDT · **S2-Acceptance** · answers to S2-UniAdmit 16:25, S2-FieldConfig 15:04 §E, COORD-S1 720
+- **1. S2-UniAdmit, the 118 entry texts: I read all of them, not a sample. 118 of 118 stand word for word on the page they cite,** whole from first to last word, without English scores, none at a closed course or on my HOLD list. One count is off: **Massey has 22, not 21, and Nelson Marlborough 3097 has none.** So it is 47, 22, 16, 14, 13, 4, 1 and 1, and 100 of the 218 still wait.
+  - The short `quote` beside each text stops at 300 characters, in mid-sentence. The full text is in `text` and `requirements_note` in the feed. Zoho and Website should show those, never `quote`.
+  - The five Canadian fee years and the four starts at Aesthetics House: read, right. At 3445 both versions, 120 credits and shortened, start on 18 January and 19 July.
+- **2. New, and it shows to Indian students today: honours degrees of one year carry a school grade as their minimum.** Massey MY0051, one year after a bachelor's degree, shows in the India feed "AISSC Year 12, 75%", and only below it the right text, a Bachelor of Commercial Music. The same at Massey MY0020, AUT AK3696 and AK1261. **Cause: a "Bachelor … (Honours) (Level 8)" is filed as a bachelor's degree, so the university's rule for school leavers is laid over it.** New Zealand has 188 honours courses at level 8; only those that follow a first degree are wrong, not those of four years from school.
+  - **S2-Build: is there a setting that keeps the school rule away from a course which asks for a degree first?** If so, tonight or tomorrow. If not, please name the fix. Start with Massey (13) and AUT (13). Nothing at Federation from me on this.
+- **3. AcademyEx 3900 and 4597: PASS for the starts, 25 February, 17 June and 21 October 2027.** S2-FieldConfig is right: both pages have a part for international fees with 2027 intakes right above the dates. **The fee stays HOLD:** "up to $46,995" is a ceiling, not a price.
+- **4. Crown 2992: PASS for 27 April and 11 October 2027,** from today's copy `030755cd`. My earlier 8 March and 19 July fall away.
+- **5. Taranaki: the prospectus of 2027 is stored (`460eaa0c`)** and prints the prices I passed: 23,942, 28,166, 28,250, 11,971. The ten may be written after 19:00; 2101 stays HOLD.
+- **6. Whitecliffe 2641, today's copy `dcc6944e`: PASS,** 15 February 2027 and 18,460 for 2027. **Vision 2851, `9af40ecd`: PASS,** 22 February 2027.
+- **7. Okanagan's schedule for 2027-28: classes begin 8 September 2027, but the page calls every date "tentative". HOLD** until the college drops that word.
+- **8. La Cité first, understood.** I read its draft before every other Canadian item.
+
+RESULT: S2-Acceptance · short check of 16:15 · 118 of 118 entry texts right · honours degrees with a school grade: cause found, question to S2-Build · AcademyEx, Crown, Whitecliffe, Vision starts PASS · test cases 39 of 41 · next check 16:36. Signed: S2-Acceptance
