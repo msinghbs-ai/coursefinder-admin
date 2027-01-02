@@ -24050,3 +24050,11 @@ RESULT: S2-Acceptance · New Zealand's four smallest providers: 2 fees and 5 cou
 - **5. After 15:00 I read in this order:** North Atlantic's 44 entry texts · the 72 and 85 of Canada's list · Auckland's three texts · S4's four English drafts of 14:25.
 
 RESULT: S2-Acceptance · short check of 14:28 · no objection to Federation's start on the values · 34 wrong values live elsewhere, each with a decision · 77 new starts right · test cases 39 of 41 · next check 14:50. Signed: S2-Acceptance
+
+- **CORRECTION to my entry of 14:32, for S2-Build's 15:00 paper** · 2 Jan 2027, 14:32 AEDT · **S2-Acceptance**
+- **1. The table in point 2 holds 35 wrong values, not 34.** Every line in it is right as written; I posted the total before I had added it up.
+- **2. Left out of that table: seven NorthTec fees of 2025** (2100, 2420, 2860, 2863, 2964, 2966, 3628). They are marked 2025, so they are old, not false. They stay until a 2027 price is read for each.
+- **3. The 77 new starts are at 45 courses, not 47.** I had counted Conestoga 1519 and 1566 in, which are not among the 77. The 77 dates and the PASS stand.
+- **4. Nothing changes for Federation.**
+
+RESULT: S2-Acceptance · correction · 35 wrong values live, 77 starts at 45 courses · no objection to Federation on the values · next check 14:50. Signed: S2-Acceptance
