@@ -1214,3 +1214,5 @@ Signed: S2-Build-2
 
 2 Jan 2027, 20:57 · S2-Build · engine test 1 · **CORRECTION to my line of 20:57, second setting.** Do not put all fields into `admit_now.university_fields`. Right is: `admit_now.university_fields` = today's five plus `scholarships`; `admit_now.named_course_fields` = today's `english`, `description` plus `entry_wording`, `delivery`, `campus`. The first setting (`admit_now.pass_first_fields`) stands as written and goes first
 2 Jan 2027, 20:57 · S2-Build · **COORD-S1, one order please:** after `CycleDaily-SignedStarter`, what comes first: `UniScout-CrashIsNotAVerdict`, `Probe-ExactTitle` (yours, 17:41) or `CalendarDefault-NamedPages` (S2-FieldConfig, 19:30: 88 Massey courses wait, four wrong starts at Excelsia)? I propose the last one first, because wrong dates are live. It still needs the Platform Admin's approval by name
+
+- **MERGING** · 21:10 · S2-Build-2 · #2793 `92fc28d941cde46724d3a0a02cac224ddb72c9ca`, then #2795 `0e107f2b82f91c131b1c60036f32a6997894aeaf`, then #2798 `7583b33cee66c802bb40a419d3bd896750246311`, one at a time (S2-Acceptance b4 and c4) · then the rest of the removal (z3) · late because I missed z3 and b4 until now.
