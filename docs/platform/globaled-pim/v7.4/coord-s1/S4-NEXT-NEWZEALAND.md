@@ -32,7 +32,7 @@
 | Y5 | **Selkirk College:** recipe from two courses, save, test | done 02 Jan 2027, 22:45:10 AEDT · Draft v2 · v1 fee test held, entry 676–678 · X/Z/AA row 37 · 2m 55s |
 | Y6 | **Douglas College:** recipe from two courses, save, test | done 03 Jan 2027, 00:36:52 AEDT · Draft v3 · name rule release 746 · job 348adfc1 · 9/9 OK; identity 0/9 held · X38/Z38/AA38 |
 | Y7 | **Aurora College:** recipe from two courses, save, test | done 2027-01-02 23:51:07 AEDT · Draft v1 + audience 692 · e4f92ca3 · 3m 36s · register transfer pending |
-| Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
+| Y8 | **Emily Carr University:** recipe from two courses, save, test | parked 03 Jan 2027, 06:41:30 AEDT · no stored course page; PAGE WANTED sent to COORD-S1; Canada row 40 X/Z/AA/AD read back |
 | Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | done 03 Jan 2027, 00:36:49 AEDT · Draft v2 · name rule release 746 · job dc016cd7 · 4/4 OK; identity 0/4 held · X42/Z42/AA42 |
 | Y10 | **Vancouver Community College:** recipe from two courses, save, test | done 2027-01-03 00:00:51 AEDT · Draft v1 + audience 725 + entry 726–728 · 1bf9b909 · 3m 53s · register transfer pending |
 | Y11 | **Te Wānanga o Raukawa:** save the name rule as a rule draft; page title against course name, 46 pages | done 03 Jan 2027, 04:34:47 AEDT · Draft 767 · 9 unique, 2 doubles, 39 held · X23/Z23 |
@@ -99,3 +99,6 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
 
 - RESULT 2027-01-03 05:36:55 AEDT · release 763 · Y14 completed for Algonquin and Canadore, plus New Zealand register row 9 Eastern Institute of Technology. Algonquin job 9acb087f-85e4-4794-a087-e251a57c3692 69/69 OK and Canadore job ad7cd8ad-5c7a-44b4-a807-d2bc099ef1e6 74/74 OK on reader build 24c8a16be9c8; Eastern existing job fa30e1be-f3ff-4c82-93da-a12853f8bdd1 62/62 OK and drafts 789/790 add marker and fee skeletons. X/Z/AA/AD read back on Canada rows 19–20 and New Zealand row 12. Fee/start values remain held; no activation, live values/links, capture, code or protected change. Next eligible register gap is Eastern follow-up after its held fee/start, with Y8 still owned by COORD-S1 for missing pages.
+
+
+- RESULT 2027-01-03 06:41:30 AEDT · release 765 · Y8 Emily Carr parked after the required page request because the register has no stored course page. New Zealand rows 2 Auckland University of Technology and 5 University of Otago received marker data_path drafts v17 and v8 and stored-page tests on reader 24c8a16be9c8: AUT job 83ec8161-f227-417e-bbb7-af7661b1b179 192/192 OK; Otago job 55d9021a-20cf-4ad5-981a-fabb8ca06154 190/190 OK. X/Z/AA/AD read back on Canada row 40 and New Zealand rows 5 and 8. No activation, live values/links, capture, code or protected change. Next Lincoln University.
