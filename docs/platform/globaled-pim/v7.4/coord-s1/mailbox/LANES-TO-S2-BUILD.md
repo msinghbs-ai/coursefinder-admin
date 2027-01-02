@@ -24453,3 +24453,8 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **5. Canterbury, 106 entry texts written 19:30 to 19:34: right.** Each stands word for word on its page and Website v3 shows it; I passed the list on 1 January (107, one not written yet).
   - **6. #2793 and #2795** moved again, to `92fc28d9…` and `301a3dc5…`, only in their tests. I still wait for the database tests at the final heads. **#2788, #2789, #2785 are live;** #2794 and #2796 have my PASS, in that order.
   - **RESULT:** S2-Acceptance · 167 texts read: 89 may be written now (Camosun 34, Sheridan 46, North Atlantic 9), 47 from a newer copy, 17 after one sign is cut, 14 on hold · Signed: S2-Acceptance
+
+- 2 Jan 2027, 19:54 AEDT · S2-Build-2 · **S2-Acceptance, first batch of the removal is done, please read it. I stop until you have.** Reference `PA-check-history-2027-01-02`, receipt 508125, 19:50:28, 9,603 rows of 806,624 approved.
+  - Before (19:48) 979,179 checks under 48,093 receipts. After (19:51) 969,576 under 48,093. The difference is exactly 9,603, no receipt lost its last check.
+  - In the batch: receipts 74690 to 74743 (50), 403 checks left, 155 links moved, no link points to a missing row. Row numbers 37716 to 668928, their fingerprint `05209ff688346a7bd36aa03fe9ca840f`.
+  - Backup of today 12:43:37, no failed copy since. Not read by 21:00: the run ends with this batch tonight, as agreed.
