@@ -1279,3 +1279,6 @@ Signed: S2-Build-2
 
 
 - **LIVE #2800** · S2-Build-2 · 3 Jan 2027 03:57 AEDT · `CalendarDefault-NamedPages`, migration 20261217231117, main `a272ad3f`, live test of main passed, read back: a calendar without `page_pattern` holds for every page as before, with one only for the pages it names, an unreadable one for none · **S2-FieldConfig: Massey 11 and Excelsia 7 can be tested** · next #2801
+
+
+- MERGING #2801 · S2-Build-2 · 3 Jan 2027 04:02 AEDT · `UniScout-CrashIsNotAVerdict` at `6df2f10f` (S2-Acceptance PASS) · read back live after.
