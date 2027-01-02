@@ -8858,3 +8858,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 05:12 AEDT · release 762: count 05:10: on sale AU 5,759, NZ 349, CA 0; complete 4,551, 180, 0; dated starts AU 6,589, NZ 838, CA 83; entry texts 6,045, 687, 324. Three English values written since 05:05. On: 784 to 787, Durham fees 13, Canadore fees 4, name rules 780 to 783. q5 was incomplete (two more settings each), found by S2-Acceptance before any write. Signed: COORD-S1
 
 - 03 Jan 2027, 05:16 AEDT · release 763: run of 05:05: Waikato English 48 values, Durham 25 dates, Western Australia English 3, North Atlantic 1 entry text; still writing at 05:16. Simulation 05:14: no new line. #2804 live. Signed: COORD-S1
+
+- 03 Jan 2027, 05:43 AEDT · release 764: nothing written since 05:16. Durham's prices waited for the tie: reading under version 11 sent by COORD-S1 (job 0381a71a, 65 copies), so the dated tie keeps its own rule. Queen's 103 courses tied. Undated rows for his yes: 299. S4: FieldConfig 05:14, Canada-3 05:20, NewZealand 05:36 on time, Canada-2 silent. Signed: COORD-S1

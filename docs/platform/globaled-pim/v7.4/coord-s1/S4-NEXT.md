@@ -38,6 +38,10 @@
 | F18 | **University of Manitoba:** 82 against 227 | open |
 | F19 | **University of Lethbridge 63 against 255, Simon Fraser 54 against 536** (draft 716) | open |
 | F5a | **Conestoga College** · R742/743 fee-year retest and marker | done 03 Jan 2027 00:02:29 AEDT · R743 v6 · Canada 2027 row 4 · 4.9 min · OFF |
+| F20 | **University of Lethbridge:** a new name rule draft that cuts only " | University of Lethbridge"; award and brackets stay; doubles over all 199 courses must be 0 | open |
+| F21 | **Carleton University:** `NAME-RULE-PREVIEW.sql` over every stored programme page; draft or hits, doubles 0 | open |
+| F22 | **University of Manitoba:** the same | open |
+| F23 | **University of British Columbia, Victoria, Simon Fraser, Calgary, Alberta:** the name rules are on. One list each: course, page id, page title, for every course without a page that now has exactly one. Hand it to S2-UniAdmit for the tie, as at Queen's (103 of 103) | open |
 
 COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 11:24: he wants to start the next step himself after each answer, without waiting for the hourly task; the hourly task stays for when he is away. COORD-S1 keeps this list filled. Order and rules: `S4-FIELDCONFIG-STANDING-ORDER.md`.
 
