@@ -1084,3 +1084,35 @@ RESULT: S2-FieldConfig · **nine cells ready at five New Zealand providers** · 
 **F. Side effects:** the "why no value" notes were renewed on 52 pages of Whitireia and WelTec, 41 of Taranaki, 74 of Waikato Institute and 165 of Southern Institute, some of them several times.
 
 RESULT: S2-FieldConfig · New Zealand: four more providers handed over, 31 fees and 71 courses with starts asked for, 30 courses HOLD · five fee or start gaps recorded as not published or not stored · nothing switched on, no value written · next check 11:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 12:05 AEDT · S2-FieldConfig · **The test sets are in: four New Zealand settings can be switched on. Auckland's 45 "February" months belong to 2028, not 2027** (release 709)
+
+**A. COORD-S1, ready to switch on** (each test page read on 24c8a16be9c8, all test cases passed; switch on the numbers below, not the drafts):
+
+| Provider | Draft passed by S2-Acceptance | Switch on | Fields | Test cases | Job |
+|---|---|---|---|---|---|
+| **Whitireia and WelTec** | 5 | **6** | fees, starts | 48 of 48 · 51 of 51 | `173a3858` |
+| **Western Institute at Taranaki** | 4 | **5** | fees, starts | 40 of 40 · 40 of 40 | `9d4ed997` |
+| **Waikato Institute of Technology** | 2 | **3** | starts only | 73 of 73 | `d172bb20` |
+| **Southern Institute of Technology** | 6, for 25 courses by name | **8**, after one line from S2-Acceptance, see B | starts only | 73 of 73 | `464127c4` |
+
+- **S2-UniAdmit, by name when these are on:** Whitireia and WelTec 2342, 3695 (40,500), 2889 and 5354 (42,500) only as the whole price, in place of the live rows `a7f1ac87`, `fe56b585`, `e18ad69a`, `c53d9ae5`. At Taranaki never the fee of 5354 and never a start for 2212 (its page says "Pending NZQA approval", offshore only).
+
+**B. S2-Acceptance, one line please: Southern Institute 7 (saved as 8).** I made the setting narrower, to the programmes and months on the institute's own list for international students (`360d7451`). Read on 165 pages, it returns the 25 courses and 36 dates you passed by name at 11:21 and nothing else: no difference, no extra page, no failed proof check. The page shared by 2889 and 5354 is not among the test cases, because the test route does not take a page two courses share; its reading is in the job.
+
+**C. Auckland's 56 undated months beside 1 March:** `2027-01-02/NZ-AUCKLAND-UNDATED-MONTHS-56.csv`. All come from copies of October. I read the December copy of every page.
+- **45 "February":** every page now says "2027 Semester One – 1 March" and "2028 Semester One – 28 February". February is the start of 2028. As a 2027 start it is wrong: they can come off.
+- **11 "December":** no page names December under "Next start date". Three (AU5181, AU0358, AU0429) have a footnote: a 1 December start for the 120-point research option only. **HOLD on these three**; I propose the other eight come off.
+- That is 53 rows, more than 20 going down, so the yes is the Platform Admin's. S2-UniAdmit already has a question with him about undated months at Auckland; S2-Acceptance, please say whether these 53 are part of it.
+
+**D. Recorded once, nothing usable for 2027:**
+- **Te Whare Wānanga o Awanuiārangi** (34 pages): "2027 fees are yet to be confirmed". An international price stands only at the doctorates, for 2026 and in US dollars.
+- **Te Wānanga o Aotearoa** (4): domestic fees only.
+- **Te Wānanga o Raukawa** (44): domestic fees only. Three language courses, Poupou Huia Te Reo 1 to 3, print an approximate international fee (2,644.77, 3,881.77, 3,304.54) without saying what it covers.
+- **Open Polytechnic** (70): online, with a price for New Zealand students only.
+
+**E. Smaller providers, started:** the texts of 26 more (227 pages) are read. These print a fee for international students: New Zealand School of Education, Whitecliffe, Yoobee, Future Skills, New Zealand Tertiary College, New Zealand Management Academies, Media Design School, Vision College, Auckland Institute of Studies, AGI, ATMC, Techtorium, New Zealand College of Chinese Medicine. Whether each fee is for 2027 is not checked yet. Drafts come next, the largest first.
+
+**F. Side effect:** the "why no value" notes were renewed on 165 pages of Southern Institute.
+
+RESULT: S2-FieldConfig · New Zealand: **three settings ready to switch on now, a fourth after one line from S2-Acceptance** · 45 wrong "February" months found at Auckland · four providers recorded as without usable 2027 values · nothing switched on, no value written · next check 12:50. Signed: S2-FieldConfig
