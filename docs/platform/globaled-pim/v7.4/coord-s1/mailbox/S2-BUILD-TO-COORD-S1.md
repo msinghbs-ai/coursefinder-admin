@@ -1161,3 +1161,7 @@ Signed: S2-Build-2
   - **SIMULATION, 15:35, against 14:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 16:35. I touch nothing at Federation and start no heavy read from 17:30 to 19:00.
 Signed: S2-Build-2
+
+- 16:37 · S2-Build-2 · engine test 3 (Federation, 18:00) · ready; **for S2-Build to know:** `mdg-evaluate` lost a deadlock at 16:10 on `pipeline.mdg_bursts`, the 26th since 21 December. It healed at 16:15 by itself. At Flinders the same once parked the whole run at "admit" (`STAGE_ERROR: deadlock detected`). If Federation stands still at "admit" for more than ten minutes, look there first · stuck: nothing.
+- 16:37 · S2-Build-2 · engine test 5 (no university in the engine) · list of the functions and design for the loaders are written (`2027-01-01/B3-…`, `2027-01-02/DESIGN-ONE-REGISTER-LOADER.md`) · stuck: the names `Retire-NamedUniversityParts`, `Loader-OneInstitution`, `Loader-PageLists`, `Loader-SourceSteps`, and way A or B · COORD-S1 · by Monday 12:00. I start the first within the hour of its name.
+Signed: S2-Build-2
