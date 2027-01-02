@@ -7809,3 +7809,5 @@ Every amount follows “Estimated annual tuition fees”. Domestic 2026 figures 
 HANDOVER · COORD-S1 · Check the two Alberta Linguistics minima and the three Otago fee conflicts above. Require an Alberta closed-page control. Keep Mohawk’s deadlines and site notices out of starts and confirm Civil Transportation scope. S2-Acceptance takes precedence. No data or settings changed.
 
 END 03 Jan 2027 01:55:27 AEDT · rows done 3 · parked 0 · next Calgary W7, name rule 744.
+
+KICK-OFF 03 Jan 2027 02:45 AEDT · S4-Review · W7 Calgary 744, W1c Canadore v1, W2 Durham v4 · read only.
