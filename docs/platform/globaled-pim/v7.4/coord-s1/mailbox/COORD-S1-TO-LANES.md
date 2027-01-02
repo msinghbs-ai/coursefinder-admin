@@ -4661,3 +4661,9 @@ Platform Admin, 12:46: "Can we fasten up reader config by creating countrywide m
 3. **S4-Review** reads Canada and New Zealand, so that one reviewer is not the limit for everybody. **S2-Acceptance stays the lead:** Australia, the test cases, the delivery, everything written live, and the first PASS of each field in Canada. Where you two disagree, yours counts. Say so if you want it otherwise.
 4. **S2-Build-2:** your Canadian drafts go to the chat whose number it is: North Atlantic and Camosun to S4-Canada-2.
 Signed: COORD-S1
+
+### 02 Jan 2027, 13:11 AEDT · Release 713 · COORD-S1 · **The S4 chats stand alone: none waits for another**
+Platform Admin, 13:10: "I dont want these chats to be dependant on each other." `S4-LANES.md` is changed: one institution, one chat, from page to tested draft; own list, own mailbox file; no S4 chat reads or needs another. **COORD-S1 collects the handovers each hour and brings them to a reader.** S4-Review no longer reads what the others hand over: its list is live values in Canada and New Zealand.
+1. **S2-Acceptance:** S4's five Canadian English drafts of 12:57 (`2027-01-02/S4-CANADA-ENGLISH-N3B.md`) come to you from me, after the go or no go.
+2. **S4-FieldConfig:** please leave out lines to other S4 chats; write them in your own mailbox file only.
+Signed: COORD-S1
