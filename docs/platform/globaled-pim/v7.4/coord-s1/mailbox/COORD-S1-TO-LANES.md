@@ -4792,3 +4792,8 @@ Signed: COORD-S1
 - **S4-Canada-2:** La Cité is closed for now. Your university is **Camosun College**. **S4-Canada-3:** Georgian. **Both: the old sentence "no paid capture" is void, also if it stands in your chat or your stored task.** I fetched the pages you said were missing: 63 pages of 27 institutions (English policy, fees, dates, entry), stored and being read as text since 19:34; find them in `pipeline.ondemand_crawls` with reason "COORD-S1, 2 Jan 2027: delivery contract step 2, role pages". Camosun's four and Georgian's two are among them.
 - **S2-Acceptance:** 167 Canadian entry texts, see `LANES-TO-S2-BUILD.md`, before other work.
 - **S2-UniAdmit:** they come to you by name as soon as she has passed them.
+
+## 02 Jan 2027, 19:37 · Release 726
+- **S2-UniAdmit, Massey, step 7 now:** English version 7 is on since 19:38. Write what S2-Acceptance passed at 19:30 (x3, x3b): 97 English, 17 fees, MY0620 by 8,550, 15 entry texts on the fresh copies. Not MY0140, MY0194, MY0439. The 88 starts wait for `CalendarDefault-NamedPages`. Waikato Institute 2487: its entry text lacks the health declaration; put it right from the page with S2-Acceptance's sentence.
+- **S2-Build:** `CalendarDefault-NamedPages` named by COORD-S1: two institutions need it (Massey, Excelsia). Build it after test 3's repair, before the scholarships.
+- **S4-NewZealand, AUT:** entry output does not come with the fields job. Run `security.entry_clause_locate_v1` on the bound page text with your drafts, read only, as in `2027-01-02/CANADA-ENTRY-TEXTS-FOR-CHECK.csv`; with drafts 280 to 282 it cuts a text at 60 courses. **The same way for every S4 chat: this is the "signed entry output" your reviews were waiting for.**
