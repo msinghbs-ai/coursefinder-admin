@@ -142,3 +142,12 @@ HANDOVER · COORD-S1 to S2-Acceptance · #9340 · Compare signed title, H1 and b
 END 03 Jan 2027 00:16:40 AEDT · rows done 3 · parked 0 · next Carleton University, row 49, subject to new assignments.
 
 KICK-OFF 03 Jan 2027 01:14:06 AEDT · S4-FieldConfig · R745 · Canada 2027 rows 49 Carleton University, 28 University of Calgary, 11 University of Alberta · missing skeleton parts in AD 2, 3, 4 · stored-page drafts only.
+RESULT 03 Jan 2027 01:24:09 AEDT · S4-FieldConfig R745 · Canada 2027 row 49 Carleton University · v2 draft · 5/5 sections present · fields_v1 02c659de-f69d-49ee-93cb-813ae42b4836 · 125/125 hashes OK · fee/start/IELTS 0/0/0 · entry unchanged · 125/125 international-view markers · fee held because stored 2026/27 table is bundled, not course-level · 8.0 min · OFF
+
+RESULT 03 Jan 2027 01:27:41 AEDT · S4-FieldConfig R745 · Canada 2027 row 28 University of Calgary · v2 draft with name rule 744 · 5/5 sections present; name, marker and fee gaps drafted · fields_v1 722fed25-a7d0-4063-8b79-869cc4c0fd4a · 29/29 hashes OK · fee/start/IELTS 0/0/0 · entry unchanged · 24/29 international-view markers · no priced 2027 MEng fee in stored copies · parked at ten-minute cap · 11.5 min · OFF
+
+RESULT 03 Jan 2027 01:33:45 AEDT · S4-FieldConfig R745 · Canada 2027 row 11 University of Alberta · v3 draft · 5/5 sections present; page address, marker, calendar and fee gaps drafted · fields_v1 5326c7c2-1900-4361-80ba-7c2421a150d9 · 81/81 hashes OK · fee/start/IELTS 0/0/17 · entry unchanged · 74/81 international-view markers · no fixed 2027 first-day date or 2027/28 course-level fee in stored pages · parked at ten-minute cap · 16.8 min · OFF
+
+HANDOVER 03 Jan 2027 01:34:02 AEDT · COORD-S1 to S2-Acceptance · Carleton row 49: review marker and bundled 2026/27 fee hold; Calgary row 28: review name rule 744, 24/29 marker result and unpriced MEng fee; Alberta row 11: review v3 page-address/marker draft, 74/81 marker result, 17 English observations and calendar/fee holds. Jobs 02c659de-f69d-49ee-93cb-813ae42b4836, 722fed25-a7d0-4063-8b79-869cc4c0fd4a and 5326c7c2-1900-4361-80ba-7c2421a150d9 are read-only draft tests; no values, links, activation or build confirmation.
+
+END 03 Jan 2027 01:34:12 AEDT · rows done 3 · parked 2 · next Conestoga College, row 4, subject to current assignments.
