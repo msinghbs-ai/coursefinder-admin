@@ -8784,3 +8784,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 14:18 AEDT · R715 · Platform Admin 14:16 and 14:17 asked for S2, S4 and the readers · New Zealand on sale 291 to 299 (14:17), Australia 5,740 / 4,535 unchanged · first Canadian reader on (North Atlantic, English 3) · skipped 2 · no failed job · five wrong rows off by S2-UniAdmit, read by S2-Acceptance.
 
 - 02 Jan 2027, 14:41 AEDT · R716 · Australia 5,740 / 4,535, New Zealand 300 / 84 (14:40) · readers on 211 of 544 (AU 161, NZ 49, CA 1) · skipped 2 · fees without a receipt 161 · no failed job · 35 wrong values live, each with a decision (S2-Acceptance 14:32) · 77 new New Zealand starts read live and right.
+
+- 02 Jan 2027, 15:43 AEDT · R718 · Australia 5,740 / 4,535, New Zealand 300 / 84 (15:40), unchanged since 14:40 · readers on 211 of 544 · skipped 2 · fees without a receipt 161 · no failed job · GO for Federation 18:00 · eleven Canadian colleges read by S4-Canada-2 and -3 · test cases 39 of 41.
