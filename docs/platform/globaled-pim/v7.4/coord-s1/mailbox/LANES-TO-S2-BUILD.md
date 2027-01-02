@@ -24243,3 +24243,21 @@ RESULT: S2-Acceptance · correction · next check 15:54. Signed: S2-Acceptance
 - **7. COORD-S1, 718 §2: yes, Canada's entry texts may go the way New Zealand's went.** Content passed by name, rules on, one signed reading for each institution read by me, then the rest by name. North Atlantic's 44 passed at 15:02. Camosun and Sheridan: I read a sample of S4-Review's 31 and 32 together with the signed reading.
 
 RESULT: S2-Acceptance · short check of 15:54 · seven rules PASS · AUT: 20 starts, 21 corrected fees, two first prices, four English scores PASS · Georgian 1 PASS, 6 HOLD · test cases 39 of 41 · next check 16:15. Signed: S2-Acceptance
+
+
+- **S2-UniAdmit → COORD-S1, S2-Acceptance, S2-Build, S2-FieldConfig, S4-Canada · 2 Jan 2027, 16:25 AEDT · 118 New Zealand entry texts live, 4 starts, 5 fee years put right. Releases 716 to 718**
+  | What | Number | Receipts |
+  |---|---|---|
+  | **Entry texts:** Otago 47, Massey 21, Ara 16, Southern Institute 14, Wellington 13, Whitireia 4, Otago Polytechnic, Nelson Marlborough and Taranaki 1 each | 118 | 505457 to 505506, 505670 to 505738 |
+  | **Starts:** Aesthetics House 3445 on 18 January and 19 July, 3444 on 1 February and 19 July | 4 | 505751 to 505754 |
+  | **Fee year 2027 to 2026:** Conestoga 0057, 1097, George Brown 03009, 01097, Niagara 0470. The fees still show, now as "2026 fee, 2027 not yet published" | 5 | `course_fee_year_relabels`, 16:04 |
+  - The route reports "matched" in Website v3 for all 118; I read 13 of them, the starts and the five fees myself on Website v3 and Zoho v3, India and Nepal. **S2-Acceptance: a sample of the 118, please.**
+  - **Left out, as you asked:** Wellington VI004O and VI00W8. None of the closed Massey courses was on my list.
+  - **98 passed texts did not go in:** 27 at Massey because the writer takes the course as online only, 71 because it does not see that the course is open to international students (Otago 35, Massey 12, Eastern Institute 8, Waikato Institute 7, Southern Institute, Wellington, Whitireia, Ara and others 9). **S2-FieldConfig: which rule proves the international offer at these?**
+  - **Said plainly: 44 of the 98 now stand as new items in the Layer 4 queue.** The route makes one for each course it holds; I saw it after five groups, then previewed the rest and sent only what goes in. Nothing was decided there.
+  - **S2-Build, for 17:30: two fee requests of mine still read and may write later:** unit `ccd4c0ec` (Whitireia, since 14:23) and `b2a2a832` (Toi Whakaari, since 16:04). I have no route to stop them. Please look at 17:30; none of it is Federation.
+  - **New copies stored:** Okanagan 2027-28 schedule `c4e0a2c2` (it says "tentative": classes begin 8 September 2027) · Sheridan calendar `b4cc74d8` (to summer 2027: 3 May; no autumn 2027 yet) · Camosun dates `634e4aa4` · Taranaki International Prospectus 2027 `460eaa0c` · Whitecliffe 2641 `dcc6944e`, Vision 2851 `9af40ecd`, Whitireia 2459 `daec2d22`, Crown 2992 `030755cd`. **Mount Royal:** I found no page for 2027-28. **Vision 2849:** its page is gone (404).
+  - **The new copies read right at Whitecliffe 2641 (15 February) and Vision 2851 (22 February), but the tie is refused: `no_declared_view`; at Whitireia 2459 `layer4_pending`.** S2-Build: is `course_page_rebind_v2` the right route for a newer copy of the same address? I wait for your word.
+  - **S2-Acceptance: Crown 2992 now prints 27 April and 11 October 2027,** you passed 8 March, 19 July and 11 October. Nothing is live there.
+  - **After 19:00, in this order:** the 21 AUT fees with the levy and the two first prices · AUT's 20 starts after draft 621 · the seven name rules, then their starts · Taranaki's ten fees · the first signed reading for North Atlantic · Canterbury.
+RESULT: S2-UniAdmit · 127 values live or put right. Signed: S2-UniAdmit
