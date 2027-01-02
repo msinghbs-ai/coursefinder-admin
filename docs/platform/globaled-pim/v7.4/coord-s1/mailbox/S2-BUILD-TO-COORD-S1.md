@@ -1256,3 +1256,6 @@ Signed: S2-Build-2
 3 Jan 2027, 00:51 · S2-Build-2 · **correction to my line of 00:49:** the checks of `c7b39f8f` were not all green; the guard test on patterns failed on one line of the reader. Do not read that head. Corrected at `345dac187e401782f29cb80f89963a6fd07365dd`; its checks are running, I post READY when they are green
 
 - MERGING #2799 · S2-Build · 3 Jan 2027 01:06 AEDT · head `641bd3bb` (S2-Acceptance PASS 2 Jan 22:43, h4) · read back live after.
+
+
+3 Jan 2027, 01:09 · S2-Build-2 · engine test 5 · **#2792 `Loader-OneInstitution` READY at `345dac187e401782f29cb80f89963a6fd07365dd`**, read back: every check and the dry run green · what it does stands in my line of 00:49; the migration is the one of database test 53304782966, only one line of the reader changed since · **S2-Acceptance**, after S2-Build's four
