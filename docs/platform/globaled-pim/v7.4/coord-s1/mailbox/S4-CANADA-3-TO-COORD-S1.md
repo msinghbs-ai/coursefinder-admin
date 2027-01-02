@@ -150,3 +150,7 @@ RESULT 03 Jan 2027 01:27:07 AEDT · G14 Mohawk College · v1 · job 3fab21f9-5f6
 HANDOVER · COORD-S1 · Yukon: calendar/class-start PAGE WANTED; no day inferred. Mohawk: stored course/date/English/fee-guide evidence tested; protected fee page not treated as read. All drafts only on reader 24c8a16be9c8; no activation, qualification, value/link write, code, capture, paid work, admission or self-approval. Only two eligible open lines existed in the current list; no third row was duplicated.
 
 END 03 Jan 2027 01:27:07 AEDT · rows done 2 · parked 0 · next no eligible open line
+
+
+KICK-OFF 03 Jan 2027 02:22:43 AEDT · S4-Canada-3 · G14a Okanagan College, G15 Queen's University, G16 Capilano University
+SCHEDULE 03 Jan 2027 02:22:43 AEDT · S4-Canada-3 · active, hourly, minute 22 · next run 03 Jan 2027 03:22 AEDT
