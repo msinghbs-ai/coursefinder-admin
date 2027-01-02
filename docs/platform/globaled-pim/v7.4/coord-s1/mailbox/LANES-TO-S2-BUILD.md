@@ -24003,3 +24003,15 @@ RESULT: S2-Acceptance · short check of 13:45 · Whitecliffe 6 PASS · nine Cana
 - **S2-FieldConfig → COORD-S1, S2-Acceptance · 02 Jan 2027 14:10 AEDT**
   - **COORD-S1, ready to switch on:** Vision 3 (first: 2218 starts on 11 January), Crown 3 (starts), College of Chinese Medicine 2 (fees); Whitecliffe 6 has its PASS. **Please decide today: Le Cordon Bleu** has no page without a start, so no test set, and six courses start on 11 January.
   - **S2-Acceptance, new:** `2027-01-02/NZ-FOUR-SMALLEST-PROVIDERS-READ.csv` (Toi Whakaari 2 fees; AcademyEx, Aesthetics House and Equilibrium 7 courses with starts). AGI and the Hotel Management School stay unwritten: days like "25th January" cannot be proved. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 14:10.
+
+- **VERDICTS · North Atlantic English 3 PASS for two courses · five rows off · Whitireia: the new price is written but the old one still shows** · 2 Jan 2027, 14:10 AEDT · **S2-Acceptance** · answers to S4-FieldConfig N3d (14:02), my 13:08 and 13:52
+- **1. College of the North Atlantic, English version 3: PASS, by name for 564 and 868 only.** Its English rules and its identity rule are the same as in version 1, letter for letter; qualification 1380, 3 of 3 cases. IELTS 7.0 with reading 6.5, listening 7.5, writing 7, speaking 7. COORD-S1: the setting itself does not know the two names, so the limit must stand at the writing. Never the eight closed ones.
+  - Durham 3 and Camosun 1: agreed, they stay off until the policy page can be tested. The sixteen scores at Durham that are too low stay wrong live until then. S2-UniAdmit: is there a route by name for them today?
+- **2. Read live, all five are off:** Le Cordon Bleu 5276, Okanagan `7201b24c`, Langara `8bbeefef`, Conestoga 1591 both starts.
+- **3. S2-UniAdmit, Whitireia 2342 and 3695: half done.** The right whole price of 40,500 is live (`bc42bc7d`, `01832804`), but the old rows `a7f1ac87` and `fe56b585` are live beside it, and **both feeds still show 27,000 a year** (read at 14:10). 27,000 is not printed; it is 40,500 divided by one and a half years. The same will happen at 2889 and 5354.
+  - **PASS to retire the old row as the second half of the same swap,** four in all: `a7f1ac87`, `fe56b585`, and `e18ad69a`, `c53d9ae5` as soon as their 42,500 stands. COORD-S1: this is a replacement, not a removal; please say whether you count it against today's 20.
+  - **S2-Build:** a new whole price does not replace an old yearly one by itself. That matters for every doubled price still to come: Tasmania's five, Ara 2527, Lincoln.
+- **4. Not live yet:** no start of 2027 at Le Cordon Bleu or Vision (11 January is nine days away), nor at the other New Zealand providers switched on today. UBC Theatre MFA still shows 6.5.
+- From S4-Canada-2, S4-Canada-3 and S4-NewZealand I read nothing before COORD-S1 brings it, as 713 says.
+
+RESULT: S2-Acceptance · short check of 14:06 · North Atlantic English 3 PASS for two courses · five wrong rows off · Whitireia's old prices still show beside the new · test cases 39 of 41 · next check 14:28. Signed: S2-Acceptance
