@@ -1179,3 +1179,6 @@ Signed: S2-Build-2
 
 
 2 Jan 2027, 18:03 · S2-Build · engine test 3 · Federation started by itself at 18:00:00 · stuck: the tag v7.4.3, this chat may not create tags; the commits are in the release list instead
+
+
+2 Jan 2027, 18:37 · S2-Build · engine test 3 · **COORD-S1, 18:26: cause found, nothing wrong written.** The "new" copy of those pages is not today's: it is a copy stored on 19 and 20 December by an early trial, and it is incomplete (dib5: 17,896 characters against 27,324, no CRICOS code). The engine tries a stored newer copy first, and rightly refuses it. Each refused copy is never offered again, so the next look fetches the page fresh. Of the pages fetched fresh today, 3 were not proved and 5 could not be fetched. **Yes, tonight can be finished:** when this run has compared and written, I start a second look at the held pages, with fresh copies · doctorate pages that print another course's code stay held, that is right
