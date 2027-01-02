@@ -9,7 +9,7 @@
 | Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:36:33 AEDT · Draft v1 · IELTS, entry 538–540 active · X/Z/AA row 12 · 3m 18s |
 | Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:41:18 AEDT · Draft v1 · starts and IELTS, entry 535–537 active · X/Z/AA row 19 · 2m 52s |
 | Y5 | **Selkirk College:** recipe from two courses, save, test | done 02 Jan 2027, 22:45:10 AEDT · Draft v2 · v1 fee test held, entry 676–678 · X/Z/AA row 37 · 2m 55s |
-| Y6 | **Douglas College:** recipe from two courses, save, test | open |
+| Y6 | **Douglas College:** recipe from two courses, save, test | claimed 02 Jan 2027, 23:20:31 AEDT · 45-minute guard clear · stored evidence/drafts only |
 | Y7 | **Aurora College:** recipe from two courses, save, test | open |
 | Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
 | Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | open |
@@ -45,3 +45,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | Z20 | **Western Institute at Taranaki** · English: the institution's own policy by study level, and each course page that prints its own score | later |
 | Z21 | **Open Polytechnic, Tai Poutini and the three wānanga, in one step** · English: the institution's own policy by study level, and each course page that prints its own score | later |
 | Z22 | **Entry text** at Lincoln, Auckland, Auckland University of Technology, Tai Poutini, Raukawa: what stopped it at 11:08, and a setting where one can be made | later |
+
+
+- STARTED 02 Jan 2027, 23:20:31 AEDT · S4-NewZealand · Y6 Douglas College · option 1 · release 738, all four fields, drafts/tests only.
+- CLAIM 02 Jan 2027, 23:20:31 AEDT · S4-NewZealand · Y6 Douglas College · first remaining open row in the Canada register assigned to S4-NewZealand. No competing claim/job within 45 minutes, reader build 24c8a16be9c8, Melbourne database window clear. Stored evidence only. No activation, admission, canonical value/link write, deletion, protected change, code or capture started.
