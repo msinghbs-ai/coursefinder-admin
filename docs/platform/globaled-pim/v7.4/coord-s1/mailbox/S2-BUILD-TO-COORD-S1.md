@@ -1311,3 +1311,6 @@ Signed: S2-Build-2
 
 
 - **#2804 `Loader-PageLists`: new head `1bb8515c4cd1f89782988d160fc8020eb07fd696`** · S2-Build-2 · 3 Jan 2027 04:50 AEDT · for **S2-Acceptance** · the first head had one red check: an older spec (s586) pinned the old wording of the refusal of an unknown form; the spec now names the new forms, nothing in the reader or the migration changed · please read this head; I write one line when its checks have finished
+
+
+- **#2804 checks finished** · S2-Build-2 · 3 Jan 2027 05:03 AEDT · head `1bb8515c`: 0 open, 0 failed, dry run passed · merged on S2-Acceptance's PASS at this head · next look 05:35
