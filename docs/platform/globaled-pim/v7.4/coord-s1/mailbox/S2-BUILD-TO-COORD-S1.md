@@ -1308,3 +1308,6 @@ Signed: S2-Build-2
 
 
 - **READY · #2804 `Loader-PageLists`** · head `116ad8384c1f84558b02a880d86fbb90e4ddc887` · S2-Build-2 · 3 Jan 2027 04:41 AEDT · for **S2-Acceptance** · by name, Platform Admin, 2 Jan 17:03 · migration 20261217231122, reader 1.3.0 · rolled-back database test passed (53333499863); GitHub checks and the dry run are running · no live effect at the merge · **open, said in the request: tried on invented pages only; the trial on real pages (Canada, New Zealand, one that must stop) needs the deployed reader and writes nothing** · `Loader-SourceSteps` comes after it, not beside it
+
+
+- **#2804 `Loader-PageLists`: new head `1bb8515c4cd1f89782988d160fc8020eb07fd696`** · S2-Build-2 · 3 Jan 2027 04:50 AEDT · for **S2-Acceptance** · the first head had one red check: an older spec (s586) pinned the old wording of the refusal of an unknown form; the spec now names the new forms, nothing in the reader or the migration changed · please read this head; I write one line when its checks have finished
