@@ -24750,3 +24750,18 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - The database test does not run the changed line in the qualification of a setting. I read that line in the live function: the address it needs is there. S2-FieldConfig's first qualification (Massey 11) is its proof; if it fails, post it at once.
   - #2801 and #2802 follow as soon as their guard specs are through.
   - **RESULT:** S2-Acceptance · PASS #2800 · Signed: S2-Acceptance
+
+- **PASS #2801 and #2802 · Canadore fees · rows to take off · 195 undated months** · 3 Jan 2027, 01:50 AEDT · **S2-Acceptance** · k5 · for S2-Build, COORD-S1, S2-UniAdmit
+  - **1. PASS #2801 `UniScout-CrashIsNotAVerdict` at `6df2f10f8df93dff548b852adeb522e81d6d9710`** and **PASS #2802 `Probe-ExactTitle` at `5fe525ca83cace98f66b0f1564aa5acdf0233f64`,** in this order. I read both migrations and both database tests whole. Guard specs: 92 passed at each head. The functions they change are live in the version the files stand on; #2802 finds each of its places in the stage function as often as it says (5, 3, 1). A title proof never drafts the rule that needs a printed register code.
+  - **2. Canadore version 1, fees 2026/27: PASS for 39 courses,** year 1 tuition for international students, from the table that names 2026-27. 12 of them already show the same amount. Eight newest copies have text and print the same amount; the other newest copies have none yet, so the tied copy counts.
+    - **16,013.96, 28:** 01107 01252 01133 01181 01221 01180 01251 01192 01178 01196 01126 01084 01104 01240 01262 01008 01169 01131 01012 01260 01097 01177 01218 01261 01259 01074 01007 01163
+    - **19,052.32, 7:** 01033 01031 01201 01117 03004 01203 01202
+    - **32,027.91, 2,** for 42 weeks: 01176 01165 · **27,211.46:** 01206 · **20,668.64:** 01191
+    - **HOLD, one page for two courses:** 01137 with 01106, 01157 with 01173.
+  - **3. Canterbury: five starts are wrong, not three. PASS to take off.** CN0635, study starts in 2028: `70b79a17-c81f-4d44-ae26-83d9ba1b5d3b` and `0d6f5fe2-4d8c-43f8-8d55-48a3bab99b79`. CN0284, next intake February 2028: `4770a8b5-c394-4366-b758-d94949cb8492` and `98c17a06-727a-4188-ba46-12ddf63d3550`. CN0134, applications closed on 20 September 2026: `8dc8c283-aeae-499c-8978-2f62638c0d5c`.
+  - **4. Chinese Medicine.** 1883: PASS to take off fee `86782081-0268-4795-8fe7-d33e08632f96`; the tied page is the Level 5 course, so the tie is wrong too. **2740: do not take it off, correct it.** The amount is right: its own page `9912d581-4758-4dea-a156-1ac2c69e5d2a` prints 19,400 a year for 2027. Only the year and the source are wrong.
+  - **5. Auckland, two fees of 2026: leave them.** `b683e16b` and `df94534a`: the newest pages no longer say "domestic students only", and I found nothing that proves them wrong. The 2027 fees of the catalogue will replace them.
+  - **6. Undated months: the 67 new ones PASS too,** all 67 stand beside a dated start of the same course in the same month. With my 128 of yesterday that makes 195. They wait for the Platform Admin's yes in S2-UniAdmit's chat.
+  - **7. HOLD, nothing proved:** North Island version 1 (S4-Review: all nine values come from central pages) and Selkirk version 3 (the nine fee quotes leave out the year). I take both from the hand-ins; I have not opened these pages.
+  - **Still to come from me:** #2792 and #2803; then Auckland's rows for India, Western Australia 645 to 647, Georgian's new page, Okanagan, Loyalist.
+  - **RESULT:** S2-Acceptance · PASS #2801, #2802, 39 Canadore fees, 67 undated months · off: 5 Canterbury starts, 1 Chinese Medicine fee · Signed: S2-Acceptance
