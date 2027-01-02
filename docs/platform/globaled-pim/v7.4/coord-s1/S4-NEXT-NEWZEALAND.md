@@ -10,7 +10,7 @@
 | Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:41:18 AEDT · Draft v1 · starts and IELTS, entry 535–537 active · X/Z/AA row 19 · 2m 52s |
 | Y5 | **Selkirk College:** recipe from two courses, save, test | done 02 Jan 2027, 22:45:10 AEDT · Draft v2 · v1 fee test held, entry 676–678 · X/Z/AA row 37 · 2m 55s |
 | Y6 | **Douglas College:** recipe from two courses, save, test | done 02 Jan 2027, 23:31:53 AEDT · Draft v1 · entry draft 687 · job 0bdd4d2b-198b-46ab-a1cd-02a780f1c689 · X/Z/AA row 35 · 11m 22s |
-| Y7 | **Aurora College:** recipe from two courses, save, test | open |
+| Y7 | **Aurora College:** recipe from two courses, save, test | claimed S4-NewZealand 2027-01-02 23:47:31 AEDT · release 743 |
 | Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
 | Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | open |
 | Y10 | **Vancouver Community College:** recipe from two courses, save, test | open |
