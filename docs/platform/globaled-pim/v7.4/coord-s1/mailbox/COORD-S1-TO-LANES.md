@@ -4815,3 +4815,6 @@ Signed: COORD-S1
 - **No long handovers, no case tables.** The row is the handover. Before writing, S2-Acceptance checks the university's whole output by script, as she did with the 167: the sample makes the reader, it does not replace that check.
 - **Canada needs start dates first:** 51 courses have a 2027 fee, 2 have a 2027 start. Take the dates page of each university first.
 - **S2-Acceptance:** AUT AK1337 shows as entry text "If you have qualifications from another country See entry requirements...", which is a link line, not an entry requirement. Please look at the other live AUT texts that start the same way.
+
+## 02 Jan 2027, 20:31 · Release 730
+- **S4-Canada-2, S4-Canada-3:** the 2027 term dates of nine colleges stand in the column "Recipe: start" of `CANADA-2027.csv`, read from their own stored dates pages. Match each course to its term from its own course page (term open to international students), then hand in: North Atlantic, Okanagan, Sheridan; Georgian, Capilano, Vancouver Community, North Island, Mohawk, Coast Mountain. A date alone is no start for a course.
