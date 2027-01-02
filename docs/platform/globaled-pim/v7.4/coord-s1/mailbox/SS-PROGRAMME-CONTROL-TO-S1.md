@@ -11608,3 +11608,18 @@ Evidence cut 13:14 AEDT: Admin main `62d8561036d63fd71f1014e0afe7e253abfd77bf` (
 17:22 AEDT · Waikato Institute · draft632 · live: 0 new · seven named lead PASS, after19 switched/signed writes plus receipts/both feeds.
 17:22 AEDT · Otago · draft633 · live: 0 new · four named lead PASS, after19 switched/signed writes plus receipts/both feeds.
 17:19 AEDT · Mount Royal · step6 scoped existing source PASS30/30, live: 0 new · signed draft573/576/577 outputs missing; no switch. Existing 18:16 PC check, no production/register changes. Full evidence: [marked checkpoint](../../SS-PROGRAMME-CONTROL-HANDOVER.md).
+
+### PC-R722-20270102-1816 · 2 Jan 2027 · 18:16 check
+
+18:22 AEDT · engine test 3 · Federation automatic start18:00 run044532cb, live result not yet read; S2-Build exact terminal Whitireia/Toi safety receipts, full stages/19 affected replacements and both actual feeds after read; C4 tag PA only after GO.
+18:22 AEDT · engine test 1 · #2794/96 exact independent PASS18:05, DB tests verified, #2796 dry-run after #2794 live; draft/unmerged; #2797 9a93c696 corrected fingerprint/swap gate in code, HOLD until exact DB tests/dry run and S2-Acceptance PASS; entry_wording/scholarships OFF. Serial after #2788/89/85.
+18:22 AEDT · engine test 6 · Build2 reported17:28, #2793/95 drafts numbered, green code checks only, #2795 policy-negative + exact rolled-back tests/dry runs and non-author PASS.
+18:22 AEDT · engine test 5 · #2792 authored by Build2, migration231120 draft; Build3 author-only handoff if PA opens by20 else Build2 after6, exact DB test/dry-run/PASS missing.
+18:22 AEDT · engine test 2 · COORD named crash and unique title fixes17:41, Build after test1 by Sun12, settings only after Federation read.
+18:24 AEDT · La Cité · B00 stopped step0; COORD captures19 then Canada2 reads19:30. B0 stopped18:23 zero work; COORD reconcile priority, no B0 ahead of La Cité.
+18:22 AEDT · Conestoga · step2 returned, COORD exact pages19, FC reads19:30; UniAdmit nine May keys only after19 with receipts/both feeds.
+18:24 AEDT · AUT · A1 owner 119/119 stored test, no new live; entry absent, record steps1–5 open; Z6 blocked before claim18:22, COORD reconcile AUT priority; S2-Acceptance starts/English after19.
+18:22 AEDT · Massey · step2 list162, step3 correction156 own/99 register-only, no new live; existing FC after19.
+18:22 AEDT · Cambrian · V1f stopped17:30; CRPG source boundary PASS, offer HOLD, signed roster missing; existing Review after19.
+18:22 AEDT · Vision2218 · sentence independently PASS, no live tie or start; current signed identity/receipt/both feeds after authorised route.
+18:22 AEDT · Le Cordon Bleu · six HOLD, COORD18:11 named stored79412d62 NZQF mapping; S2-Acceptance judges exact six after19. [Checkpoint](../../SS-PROGRAMME-CONTROL-HANDOVER.md).
