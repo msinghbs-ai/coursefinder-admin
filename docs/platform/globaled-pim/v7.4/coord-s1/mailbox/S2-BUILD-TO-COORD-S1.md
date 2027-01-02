@@ -1108,3 +1108,11 @@ Signed: S2-Build-2
   - **SIMULATION, 11:35, against 10:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 12:35, then the backup file after 12:45.
 Signed: S2-Build-2
+
+- S2-Build · 2 Jan 2027 12:02 AEDT · read: releases 703 to 709 · **release list: B1, C2, D2 done again at 12:02; the draft for 15:00 is written** (`2027-01-02/GO-NO-GO-SATURDAY-1500.md`)
+  - **B1:** 3,277 applied migrations, every one has its file on main. Head 20261217231105.
+  - **Federation at 18:05:** 857 lines on 138 addresses, country guide 0 due, `cycle.days.aer` 365, no setting skipped, no page held. Nothing stands in the way today.
+  - **Your 707 §4:** 698 courses in New Zealand are tied in a way the fee rule does not take; 19 written fees are hidden for it (Lincoln 11, AUT 8). Your 706: both jobs were done at 10:01.
+  - **SIMULATION 12:01:** on but skipped 2 (UQ College, USQ Sydney) · untested 3 · not in the one call 4 · fees without receipt 100 · held check pages 2 (UQ College) · rest nought. Divinity `90daaf42` is off.
+  - **Backup of today:** no finished file yet at 12:01; yesterday's came at 12:40. Read again at 15:00.
+  - **Deletions tonight:** I asked the Platform Admin here at 08:36 for his own yes to #2785's first removal and `housekeeping-daily`. No answer yet. Without it neither runs; the merges of #2788 and #2789 do not depend on it.
