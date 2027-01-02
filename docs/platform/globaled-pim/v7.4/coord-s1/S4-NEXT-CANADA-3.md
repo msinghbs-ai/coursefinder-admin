@@ -12,9 +12,9 @@
 | G6 | **Mount Royal University:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:40 AEDT · 4 min · v1 aa19dc3a · 33/33 · X/Z/AA row 29 verified · 30 terms held, no identity proof or saved entry heading |
 | G7 | **Confederation College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 23:54:55 AEDT · R743 draft v2 · 3.4 min · 4/5 standing · X/Z/AA31 verified · 0fb0b21d + 6f501c88 · 3 tuition candidates, 17 terms, 13 IELTS · calendar day outstanding |
 | G8 | **Niagara College:** the setting is saved: test it on every stored course page | done 03 Jan 2027 00:00:48 AEDT · R743 draft v6 · 4.7 min · X/Z/AA32 verified · 2aba9ee5 + a71cdca0 · 2/5 standing, 17 entry clauses held |
-| G9 | **Royal Roads University:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 2027-01-03 00:06:50 AEDT · R743 |
-| G10 | **Capilano University:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 03 Jan 2027 00:10:45 AEDT · R743 |
-| G11 | **Northwestern Polytechnic:** recipe from two courses, save, test | claimed S4-Canada-3 03 Jan 2027 00:10:45 AEDT · R743 |
+| G9 | **Royal Roads University:** the setting is saved: test it on every stored course page | done 03 Jan 2027 00:18:33 AEDT · R745 v4 · jobs 98c891bb + 2eb2c759 · 19/19 OK · 4/5, calendar wanted |
+| G10 | **Capilano University:** the setting is saved: test it on every stored course page | done 03 Jan 2027 00:18:33 AEDT · R745 v2 · job c8d78cf3 · 20/20 OK · 5/5, no course page |
+| G11 | **Northwestern Polytechnic:** recipe from two courses, save, test | done 03 Jan 2027 00:18:33 AEDT · R745 v1 · job b25f2c7e · 6/6 OK · 5/5 |
 | G12 | **North Island College:** recipe from two courses, save, test | open |
 | G13 | **Yukon University:** recipe from two courses, save, test | open |
 | G14 | **Mohawk College:** recipe from two courses, save, test | open |
