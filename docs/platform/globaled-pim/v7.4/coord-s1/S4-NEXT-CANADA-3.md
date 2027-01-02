@@ -41,7 +41,7 @@
 | G20 | **Confederation and Justice Institute:** the calendar part from the copies `518015ba` and `92d162a6` | done 03 Jan 2027 04:31:00 AEDT · R760 v3/v2 · jobs 1e1ed399 / 650a3f8d · 2/2 each · calendar skeleton tested; class-start day held |
 | G21 | **Queen's:** the rule is draft 494, 89 courses and more hit by COORD-S1's count; skeleton next: marker, calendar, fee, English, entry from its central pages | parked 03 Jan 2027 04:31:00 AEDT · v3 · sample job c2f0e201 · 2/2 OK · cause: central pages and full title-pair comparison required |
 | G21a | **Western:** text for the 859 stored pages (jobs of 300), then `NAME-RULE-PREVIEW.sql`, one rule draft | parked 03 Jan 2027 04:31:00 AEDT · v2 · sample job 4a4bf24a · 2/2 OK · cause: full 859-page/122-course title-pair list required |
-| G22 | **Camosun, Sheridan, Cambrian, George Brown (from S4-Canada-2):** the missing parts in column AD | open |
+| G22 | **Camosun, Sheridan, Cambrian, George Brown (from S4-Canada-2):** the missing parts in column AD | claimed S4-Canada-3 03 Jan 2027 05:20:13 AEDT · R763 |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
