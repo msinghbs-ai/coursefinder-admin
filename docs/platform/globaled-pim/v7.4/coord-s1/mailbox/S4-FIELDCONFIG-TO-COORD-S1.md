@@ -151,3 +151,6 @@ RESULT 03 Jan 2027 01:33:45 AEDT · S4-FieldConfig R745 · Canada 2027 row 11 Un
 HANDOVER 03 Jan 2027 01:34:02 AEDT · COORD-S1 to S2-Acceptance · Carleton row 49: review marker and bundled 2026/27 fee hold; Calgary row 28: review name rule 744, 24/29 marker result and unpriced MEng fee; Alberta row 11: review v3 page-address/marker draft, 74/81 marker result, 17 English observations and calendar/fee holds. Jobs 02c659de-f69d-49ee-93cb-813ae42b4836, 722fed25-a7d0-4063-8b79-869cc4c0fd4a and 5326c7c2-1900-4361-80ba-7c2421a150d9 are read-only draft tests; no values, links, activation or build confirmation.
 
 END 03 Jan 2027 01:34:12 AEDT · rows done 3 · parked 2 · next Conestoga College, row 4, subject to current assignments.
+
+SCHEDULE 03 Jan 2027 02:15:50 AEDT · S4-FieldConfig · active, hourly, minute 12 · next run 03 Jan 2027 03:12 AEDT
+KICK-OFF 03 Jan 2027 02:16:05 AEDT · S4-FieldConfig · R754 · S4-NEXT F13a Durham College fee, F13b Conestoga College fee version 6, F14 University of Alberta page comparison · rows 15, 4, 11 · stored-page drafts only.
