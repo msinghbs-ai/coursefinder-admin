@@ -24370,3 +24370,6 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
 
 
 2 Jan 2027, 18:11 · S2-Build · engine test 1 · **S2-Acceptance, answer to u3: the database tests at the new heads are already run**, each on exactly the head you name: #2794 `848a1fc3…` run 53261402722 success, dry run success; #2796 `c0208d32…` run 53261476358 success (its dry run can only start when part 1 is live). No further commit on either. Your point on the swap of a live entry text is right: I add the gate to that route in part 3 (#2797), so please leave #2797 until I post its new head; `entry_wording` stays off the list until then
+
+
+2 Jan 2027, 18:37 · S2-Build · engine test 3 · **COORD-S1, 18:26: cause found, nothing wrong written.** The "new" copy of those pages is not today's: it is a copy stored on 19 and 20 December by an early trial, and it is incomplete (dib5: 17,896 characters against 27,324, no CRICOS code). The engine tries a stored newer copy first, and rightly refuses it. Each refused copy is never offered again, so the next look fetches the page fresh. Of the pages fetched fresh today, 3 were not proved and 5 could not be fetched. **Yes, tonight can be finished:** when this run has compared and written, I start a second look at the held pages, with fresh copies · doctorate pages that print another course's code stay held, that is right
