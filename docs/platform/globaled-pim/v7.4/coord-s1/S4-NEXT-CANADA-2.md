@@ -8,9 +8,9 @@
 | D2 | **Athabasca University:** turn the recipe of your row into a saved setting, test it on every stored course page | Parked 23:52:17 AEDT · v1 OFF · entry 690 · guards 693/694 · 01066f80 · Both BA variants lack identity proof. Entry held at INTERNATIONAL_NOT_MARKED inside the clause. |
 | D3 | **Thompson Rivers University:** turn the recipe of your row into a saved setting, test it on every stored course page | Parked 23:56:13 AEDT · v1 OFF · entry 713 · guards 708/709 · ecafe034 · No sample identity proof. Repeated Admission Requirements (START_NOT_UNIQUE). Verify cohort year before dates. |
 | D4 | **University of Northern British Columbia:** turn the recipe of your row into a saved setting, test it on every stored course page | Parked 00:01:37 AEDT · v1 OFF · entry 721 · guards 722/723 · afb2403b · No identity proof for either Geography degree. September 2027 day and tuition year unconfirmed. |
-| D5 | **MacEwan University:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-Canada-2 00:10:19 AEDT |
-| D6 | **Algonquin College:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-Canada-2 00:10:19 AEDT |
-| D7 | **Canadore College:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-Canada-2 00:10:19 AEDT |
+| D5 | **MacEwan University:** turn the recipe of your row into a saved setting, test it on every stored course page | Parked 00:15:29 AEDT · 3/5 · v1 OFF · entry 736 · guards 734/735 · 9c1c2655 · BA catalogue names do not prove the two course identities. International marker is on the tuition companion only. |
+| D6 | **Algonquin College:** turn the recipe of your row into a saved setting, test it on every stored course page | Parked 00:20:53 AEDT · 4/5 · v1 OFF · entry 740 · guards 738/739 · db9dee21 · Accounting 6000X07PAO conflicts with Ottawa 1317X01FWO. |
+| D7 | **Canadore College:** turn the recipe of your row into a saved setting, test it on every stored course page | Parked 00:23:06 AEDT · 4/5 · v1 OFF · entry 743 · guards 741/742 · cff36c9d · Stored dates index bf49ec86 ends at Spring 2027. No Fall class date. |
 | D8 | **Okanagan College:** the setting is saved: test it on every stored course page | open |
 | D9 | **Camosun College:** the setting is saved: test it on every stored course page | open |
 | D10 | **Sheridan College:** the setting is saved: test it on every stored course page | open |
