@@ -10,7 +10,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | C4 | **Georgian College** · 37 courses, 30 with a page · fees, starts, English, entry text | done 02 Jan 2027 15:14 AEDT · v3 + drafts 587–590 · fields_v1 23370 53/53 hashes · 0 ready, 3 review, 1 blocked · no switch |
 | C5 | **Confederation College** · 22 courses, 22 with a page · fees, starts, English, entry text | done 02 Jan 2027 15:37 AEDT · draft v1 + 610–614 · 4 for review, 0 switched on · fees ready, 2027 not published yet · CALENDAR NEEDED |
 | C0 | **Step 0, UniScout: Langara, Rockies, Mount Royal, Georgian, Confederation.** Map, pages by role, capture what is missing (calendar 2027, international fees, English, entry), then read again only what is new | each institution: map date, pages found by role, pages captured, and what that opens | open |
-| C6 | **Niagara College** · 20 courses, 20 with a page · fees, starts, English, entry text | open |
+| C6 | **Niagara College** · 20 courses, 20 with a page · fees, starts, English, entry text | claimed S4-Canada-3 02 Jan 2027 16:08 AEDT |
 | C7 | **Royal Roads University** · 31 courses, 18 with a page · fees, starts, English, entry text | open |
 | C8 | **Capilano University** · 18 courses, 18 with a page · fees, starts, English, entry text | open |
 | C9 | **Kwantlen Polytechnic University** · 37 courses, 16 with a page · fees, starts, English, entry text | open |
