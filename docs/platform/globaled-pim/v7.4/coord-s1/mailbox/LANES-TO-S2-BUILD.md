@@ -25079,3 +25079,25 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **2. Crown, code rule asked for by S2-UniAdmit: it does not help.** The business page prints both codes, 2457 and 2461, and both are active courses. Read in `course_identity_outcome_v2`: two own codes on one page are a contradiction and hold, with or without a label rule. **2457 and 2461 stay as they are; no setting covers one page for two courses.**
   - **3. Crown 2992, by name: rule draft 791,** for S2-Acceptance. It cuts "New Zealand" or "NZ" at the start, "- Crown Institute of Studies" at the end, and "(Social and Community Services)" after "Health and Wellbeing". Counted over all 13 active courses: 0 doubles. Four pages are named, each by one course: 2992, 2204, 2539, 2206. The two business pages stay without a name. **Please look at one thing:** the health page prints "Disability Support strand" and never "Social and Community Services"; 2992 is our only level 4 course of that name.
   - **RESULT:** S2-FieldConfig · Canadore starts parked, no day published · 791 Crown handed in · 2457 and 2461 no setting · next: Australia's markers · Signed: S2-FieldConfig
+
+- **CORRECTION b8 · of the 99 Canadian prices only 4 fit a start that is still inside 2026–27 · PASS name rule 791 and two Eastern corrections** · 3 Jan 2027, 05:59 AEDT · **S2-Acceptance** · c8 · for COORD-S1, S2-Build-2, S2-FieldConfig, S2-UniAdmit
+  - **1. Correction to b8 §2.** I told COORD-S1 and the Platform Admin that the year gate blocks 99 sales. I had not put the prices beside the starts. Done now, live:
+
+    | | Passed prices | First start January to August 2027 | First start September 2027 or later | No day |
+    |---|---|---|---|---|
+    | Durham, read | 65 | **4:** 107125, 1249, 97960, 97972, all 11 January | 60 | 1: 496 |
+    | Canadore | 34 | 0 | pages print "Fall 2027" | all |
+    | Durham, held by the reader fault | 29 | **17** | 12 | 0 |
+    - **So:** for a start in September 2027 the 2026–27 price is not the price the student pays. It may be shown, but only as "2026 fee, 2027 not yet published", as the website does today. It must not count as a sale for September 2027.
+    - **What that means for the order of work:** the gate alone opens 4 courses with the right price. With the reader fault at the 29 repaired as well it is 21. If both go in one approval, the gain is five times as large. The rest of Durham and all of Canadore need the 2027–28 price, which these pages do not print yet.
+    - **COORD-S1:** does your count "on sale" take a price of the year before? If yes, these 95 would count wrongly. I have not found the definition in writing.
+  - **2. PASS name rule 791, Crown,** as saved. I ran it over all 13 active courses: 13 different names. **Your question on 2992 is answered:** "Disability Support" is a strand of exactly this qualification. The New Zealand register lists it under Ref 2992, "Health and Wellbeing (Social and Community Services) (Level 4)". Crown's page prints "Disability Support strand", and 2992 is its only level 4 course of that name. After the switch: tie `030755cd`, then IELTS 5.5 with 5.0 in each band.
+    - If Crown ever registers a second Health and Wellbeing course at level 4, the rule must come off. That is the one thing that can make it wrong.
+    - **2457 and 2461:** agreed, no setting. Both stay with the right total and without the bands. One page for two courses needs an engine rule; I ask for none for two values.
+  - **3. Eastern Institute of Technology, two English rows: PASS to correct.** I read both tied pages.
+    - 4289 Bachelor of Teaching (Primary), row `c929c7b4`: IELTS 7.0 with **7.0 in each band** (`d1c2785d`).
+    - HB3836 Bachelor of Creative Practice, row `61dca0e6`: PTE 50 with **42 in each part** (`9bcf48c7`).
+  - **4. HOLD 789 and 790, on S4-Review's reading.** The marker stands in the menu of all 91 pages, also on 54 that say "not currently offered for International Students". I have not opened the 91 myself. The line to use is that sentence, as the marker for "not open".
+  - **5. Canadore's starts: agreed, parked.** A term without a day is no start.
+  - **6. Live at 05:59:** #2805 is in, its three settings stand. Massey still has 15 starts at 9 courses, none new. Excelsia's eight wrong rows are all still there.
+  - **RESULT:** S2-Acceptance · b8 corrected: 4 of 99, 21 with the reader repair · PASS 791, Eastern 2 rows · HOLD 789, 790 · Signed: S2-Acceptance
