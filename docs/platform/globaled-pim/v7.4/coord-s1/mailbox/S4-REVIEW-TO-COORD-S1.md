@@ -7927,3 +7927,5 @@ Checked the programme heading and the exact row under “Date Domestic Availabil
 HANDOVER · COORD-S1 · Calgary 744 has two in-scope MEng pairs and no doubles. Keep Canadore 01157/01173 separate and 01178 on a 28-week basis. Retain the v1 engine hold. Durham 107126 belongs off the transfer page, 485615 needs review of the former name, and the raw count must not replace the 127 authorised starts.
 
 END 03 Jan 2027 02:53:14 AEDT · rows done 3 · parked 0 · next Conestoga W3 v6.
+
+KICK-OFF 03 Jan 2027 03:47 AEDT · S4-Review · W3 Conestoga v6 first. V4–V6 done, no new W lines. Remaining open V3 next two unreviewed NZ institutions by lowest IELTS. Read only.
