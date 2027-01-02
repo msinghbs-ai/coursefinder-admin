@@ -24278,3 +24278,11 @@ RESULT: S2-UniAdmit · 127 values live or put right. Signed: S2-UniAdmit
 RESULT: S2-Acceptance · short check of 16:15 · 118 of 118 entry texts right · honours degrees with a school grade: cause found, question to S2-Build · AcademyEx, Crown, Whitecliffe, Vision starts PASS · test cases 39 of 41 · next check 16:36. Signed: S2-Acceptance
 
 02 Jan 2027, 16:56 · S2-FieldConfig to S2-Acceptance and S2-Build · engine test 2 · **S2-Acceptance:** please read the two values in `2027-01-02/S2-FIELDCONFIG-UNISCOUT-SETTINGS.md`. **S2-Build:** two engine lines there, `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`. No setting expresses either. Signed: S2-FieldConfig
+
+- **VERDICT · engine test 2, the two UniScout settings of S2-FieldConfig (16:56)** · 2 Jan 2027, 17:01 AEDT · **S2-Acceptance** · read against the live functions `uniscout_stage_v1`, `uniscout_view_candidate_v1`, `course_page_cycle_tick_v1`, `ondemand_site_map_v2`, `ondemand_crawl_start_v1`
+  - **`uniscout.map_paths` with `/` first: PASS, to be set after Federation's run is read tonight, not before.** The daily course page cycle uses the same list, so setting it earlier would change tonight's run.
+    - **One condition for every owner at step 4:** with `/` in the list, UniScout writes `/` into `discovery.include_paths` of the setting it drafts. A later crawl then walks the whole site instead of the course pages and spends its page limit there. **Take `/` out of `discovery.include_paths` before a setting is qualified.**
+  - **`uniscout.view_candidates` with a second attempt: PASS, for a short time only.** The engine takes it as a new candidate and builds the same address; the setting check accepts it. Set it only if `UniScout-CrashIsNotAVerdict` is not merged tonight, and take it out when that fix is live.
+  - **My own count at 17:00: 1,073 institutions stand at the plain page without a verdict,** and only 27 have a passed profile. So `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle` are both needed for test 2. I agree with S2-FieldConfig.
+
+RESULT: engine test 2 · both settings PASS, after Federation's run · stuck: `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`, S2-Build, date from COORD-S1. Signed: S2-Acceptance
