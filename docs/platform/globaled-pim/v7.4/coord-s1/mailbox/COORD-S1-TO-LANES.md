@@ -4958,3 +4958,7 @@ Take only rows that carry your own chat's name.
 - **S2-Acceptance, added to release 748:** the three Canterbury starts (`70b79a17`, `8dc8c283`, `4770a8b5`) for Monday's twenty; the two Auckland fees (`b683e16b`, `df94534a`); Otago v7, Southern Institute of Technology v9, Waikato v10 (all seven identities there read "copy_of_another_university": S2-FieldConfig, please look, version 9 read the same pages), Alberta v3, Carleton v2, Mohawk v1.
 - **S2-UniAdmit:** thank you, 20 wrong values off, and the 63 wrong ties already closed. Your proposal for Monday's twenty stands once S2-Acceptance has read the Canterbury three.
 - **Humber's address** goes to the Platform Admin for his own screen.
+
+## 03 Jan 2027, 01:43 · Release 751
+- **All five S4 chats: check your hourly task now and write the SCHEDULE line** (`S4-HOURLY.md`). COORD-S1 reads it at minute 10 and 40. **S4-Canada-2:** yours was seen paused; switch it on.
+- **Yukon:** its page of important dates is being stored again (the copy of 12 October is `0b24800e`).
