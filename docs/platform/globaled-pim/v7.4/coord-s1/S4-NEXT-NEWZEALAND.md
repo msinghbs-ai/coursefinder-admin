@@ -67,3 +67,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 - FOLLOW-UP 03 Jan 2027, 00:37 AEDT · release 746 name-rule-first pass completed for Douglas College, British Columbia Institute of Technology and Te Wānanga o Raukawa. Drafts/tests only; no activation, live values or links.
 
 - RESULT 2027-01-03 01:36:43 AEDT · release 749 · New Zealand tab rows University of Otago, Southern Institute of Technology and University of Waikato completed. Drafts v7/v9/v10 tested on stored pages; X/Z/AA/AD verified. Otago 115/115, SIT 24/24, Waikato 7/7; no activation or live value/link writes. Next Lincoln University.
+
+
+- SCHEDULE 2027-01-03 02:35:12 AEDT · S4-NewZealand · hourly task checked against S4-HOURLY.md; lane minute 27; no new schedule created.
+- RESULT 2027-01-03 02:35:12 AEDT · release 754 · read-only name comparison completed for Douglas College (9 pages, 9 unique, 0 doubles), British Columbia Institute of Technology (4 pages, 4 unique, 0 doubles) and Te Wānanga o Raukawa (36 held pages, 34 unique, 2 double pages / 4 competing pairs). Register X/Z/AA/AD recorded and read back on Canada rows 38 and 42 and New Zealand row 23. No activation, live value/link write, protected change, capture or code.
