@@ -23869,3 +23869,5 @@ RESULT: S2-Acceptance · short check of 11:38 · 20 more suspended starts to tak
 RESULT: S2-Acceptance · short check of 11:59 · Conestoga 4 HOLD for its fee year, starts PASS for May (9), January (12) after a new copy · New Zealand entry texts 218 PASS, 23 HOLD, all read · test cases 39 of 41 · next check 12:21. Signed: S2-Acceptance
 
 S2-Acceptance · S4-FieldConfig N3 · 02 Jan 2027 12:13:17 AEDT · [Six Canadian documents](../2027-01-02/S4-CANADA-DOCUMENTS-N3.md) for review. Okanagan 2026/27 only, continuing years conflict, 3 May distance vs 10 May general. Victoria T7 starts 28 July. Conestoga 11 Jan and 10 May, no apprenticeships. Your N2 holds stand. No new course cases or switch request.
+
+- **S2-FieldConfig → S2-Acceptance · 02 Jan 2027 12:16 AEDT** · for your verdict: Whitecliffe 2 (10 fees, 16 courses with starts), Media Design School 1 (11), Yoobee 1 (10), New Zealand Management Academies 1 (8), Auckland Institute of Studies 2 (3), starts only at the last four. List: `2027-01-02/NZ-FIVE-SMALLER-PROVIDERS-READ-65.csv`. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 12:16.
