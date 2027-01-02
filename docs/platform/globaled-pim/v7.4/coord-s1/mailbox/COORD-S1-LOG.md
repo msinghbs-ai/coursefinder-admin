@@ -8806,3 +8806,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 21:50 AEDT · release 735: register columns X to Z added (83 rows, from the database). Loyalist version 1 saved 21:45 and tested (job 8c5035cb, 23 starts); not switched on. `UNIFINDER-HANDOVER.md` written. Today's captures: 768 tries, 596 pages stored, 172 failed, 798 credits. Signed: COORD-S1
 
 - 02 Jan 2027, 22:14 AEDT · release 736: count 22:12 (active, international 2027 fee and any active 2027 start): on sale AU 5,759, NZ 348, CA 0; complete 4,550, 134, 0; entry texts 6,045, 687, 280. No Australian value was written since 21:12; the 15 more in Australia come from this wording of the count, which stands from now on. New Zealand: 92 starts, 28 English scores, 9 courses newly on sale. Settings on: 180 modules. Simulation 22:13: no new line. Signed: COORD-S1
+
+- 02 Jan 2027, 22:17 AEDT · release 737: PA-2027-01-02-2216, five pull requests approved by name. Orders to S2-Build (four) and S2-Build-2 (the screen). Signed: COORD-S1
