@@ -4743,3 +4743,10 @@ Signed: COORD-S1
 2. **Hourly tasks, every chat:** read `DELIVERY-CONTRACT.md` and your university's file first, do the next step of that university, end with the four points. If the text stored in your task says otherwise, change it in your next run.
 3. Changed to match: `S2-LANES-STANDING-ORDER.md`, `S2-TESTCASES-STANDING-ORDER.md`, `S4-LANES.md`, `S4-NEXT.md`.
 Signed: COORD-S1
+
+02 Jan 2027, 16:41 · AUT · step 1 · live: 0 new · stuck: S4-NewZealand still worked by "no paid capture", which was lifted at 16:05; change the text stored in your task, then AUT alone, Firecrawl allowed · S4-NewZealand · by 17:30
+02 Jan 2027, 16:41 · Georgian · step 1 · live: 0 · first open line of S4-Canada-3
+02 Jan 2027, 16:41 · Conestoga · step 1 · live: 0 · first open line of S4-FieldConfig
+02 Jan 2027, 16:41 · engine test 5 · named, to start right after the sign-off: way **A**; `Loader-OneInstitution`, `Loader-PageLists`, `Loader-SourceSteps`, `Retire-NamedUniversityParts` (without the screen card, which goes with #2539; functions are removed only later, on the Platform Admin's yes), `EntryLabel-MatchRule`, and last, alone, `ConsumerSnapshot-SampleSetting` if its answer is the same byte for byte · stuck: nothing · S2-Build-2
+02 Jan 2027, 16:41 · engine test 3 · national registers not read since 1 December: they belong to "renews itself", so they run again after the sign-off; the switch goes on Monday's list for the Platform Admin
+Signed: COORD-S1
