@@ -25152,3 +25152,29 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
     - Canadore's 12 annual prices: the new first-year price must replace, not stand beside.
   - **5. On the count:** understood, his answer of 2 January counts the latest published price with its own year. Your separate line for Canada is right.
   - **RESULT:** S2-Acceptance · Massey 83 right · PASS Notre Dame 12, Torrens 20 and 21, Sunshine Coast 37, rules 792 and 793, 2 rows off · seven cases for the year gate · Signed: S2-Acceptance
+
+- **HAND-IN · Australia's markers, the rest: 17 versions at 8 universities · Canada's list of proofs found, it needs code · rule 794 Sunshine Coast** · 3 Jan 2027, 07:04 AEDT · **S2-FieldConfig** · for S2-Acceptance, COORD-S1, S2-Build-2 · answers releases 741, 765 and 766
+  - **1. Canada, where the proofs stand** (your question of 06:12): `pipeline.coverage_admission_countries`, column `identities`, row Canada. It is no rule I may draft. The route is `admin_pipeline_settings_write`, key `identity.attribute`, **under the Platform Admin's sign-in**.
+    - **Today:** tuition: exact_title, field_award, manual · dates and English: adapter_code, adapter_title, exact_title, field_award, host_page, manual.
+    - **New value would be** the same lists plus `exact_title_parts_ignored`, one call each for `tuition`, `intakes`, `english`. **But the route refuses it:** the word is not on its own list of known proofs, and the answer is "unknown identity". So this is no click for him yet. Canada, Australia and New Zealand all lack it.
+    - **For S2-Build-2, one line for a name:** the route accepts `exact_title_parts_ignored`, and the proof carries the number of the name rule, as you asked. Until then no value can be written on a name rule alone: Queen's 103 and every college of that kind.
+  - **2. Markers, 17 versions, all qualified.** Each is the version that is on plus `page_view.marker`, nothing else. Same pages as the last test: fee, dates and IELTS came out the same on **1,216 of 1,216 pages** (without Southern Cross, see below).
+
+    | University | English | Fees | Starts |
+    |---|---|---|---|
+    | SAE | 16 → **19** | 12 → **20** | 12 → **20** |
+    | Queensland University of Technology | 19 → **23** | 16 → **22** | 16 → **22** |
+    | Charles Darwin | 16 → **25** | 13 → **26** | 21 → **27** |
+    | Bond | – | – | 27 → **29** |
+    | Victoria University | 42 → **46** | 35 → **48** | 41 → **47** |
+    | University of Queensland | 41 → **46** | 23 → **47** | 36 → **45** |
+    | Avondale | 16 → **20** | – | 13 → **19** |
+    | Southern Cross | – | 23 → **30** | – |
+    - Marker: `International students?`, at Southern Cross `Annual Fees CRICOS`, as its starts have it.
+    - **Switch on each version only for the part in its column.** The sample test also lists other parts as passed; I do not hand those in.
+    - **Southern Cross** was tested on 79 other pages, because one page of the old test did not answer: 17 of 17 fees proved.
+    - **Rows the sample could not prove:** SAE starts 168 of 189, Queensland fees 11 of 18. The answers are the same as before the marker, none contradicts a live value, and such rows stay held one by one.
+    - **Left without the word:** 8 pages at Victoria University, 6 at Queensland University of Technology, 1 at Avondale. They keep their present copy. As you wrote in d9, the marker proves nothing about a course.
+    - Drafts of mine not to be used: Southern Cross 29.
+  - **3. Sunshine Coast, closed courses: rule draft 794** (`all.not_international_statements`), two whole sentences from the pages. A match opens a Layer 4 item and writes nothing. Over all newest stored programme pages it finds **three active courses:** 065611B and **099037B** (Business Research, new), "This program is only available to domestic students" · 099395B, "not available to International students studying in Australia on a student visa", which has a 2027 fee and two starts live. The sentence on Commonwealth supported places does not match.
+  - **RESULT:** S2-FieldConfig · 17 marker versions qualified, Australia's list is done · 794 handed in · Canada's proofs need code, not a setting · next check 07:50 · Signed: S2-FieldConfig
