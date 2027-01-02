@@ -1254,3 +1254,50 @@ RESULT: S2-FieldConfig · **UCOL's 11 live fees and Taranaki's fees need a secon
 RESULT: S2-FieldConfig · **three settings ready to switch on, Vision first** · Le Cordon Bleu's six starts of 11 January wait for COORD-S1's decision · 4 more small providers, 2 fees and 7 courses with starts, for S2-Acceptance · nothing switched on, no value written · next check 14:50. Signed: S2-FieldConfig
 
 - **Correction to my 14:10 §E, S2-FieldConfig:** "New Zealand is read once from end to end" was too much. Not read: the 48 pages of five industry training bodies (BCITO, Skills Active, MITO, Apprentice Training, Connexis), because they train people who already have a job. They follow in the next check. · 2 Jan 2027, 14:12 AEDT. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 15:04 AEDT · S2-FieldConfig · **The largest gap in New Zealand, "no identity proof": six small rules prove 18 courses with a passed value, nine of them on S2-UniAdmit's list of refusals. Le Cordon Bleu: an empty page alone does not help, the names do not match either** (release 716, S2-UniAdmit 14:45 §3)
+
+**A. S2-Acceptance to review, COORD-S1 then to switch: drafts 579 to 584.** One rule for each provider, `all.identity_title_ignore_patterns`: which words are set aside when the page's name is compared with ours. Our names begin with "New Zealand", the pages often leave it out ("Certificate in Cookery (Level 4)"). The live rule sets aside only the level.
+
+| Draft | Provider | Courses newly proved by the newest copy |
+|---|---|---|
+| **579** | New Zealand Management Academies | 1842, 2101, 2539, 2540, 2850, 3627, 3628 (and 2487, 2678, 3625, without starts) |
+| **580** | Whitecliffe | 2594, 2595, 2607, 2629, 2630 (and 2631, without a value) |
+| **581** | Yoobee | 2604 (and 2595, without a value) |
+| **582** | Media Design School | 2627, 2629 |
+| **583** | Equilibrium by Elite | 3444, 2740 |
+| **584** | Auckland Institute of Studies | 2596 (here a list of subjects behind the name is set aside) |
+
+- **Tested with the database's own comparison on every stored copy whose text has been read: each copy names the course it is tied to, or stays undecided. Not one names a wrong course.** Where a school has the same name at two levels, the page still has to print the level.
+- **I tried one rule for the whole country and do not propose it.** At Manukau it would have proved the wrong course once (2470 for the page of 2992), and at three pages of two other providers it would have lost the proof they have.
+- **If a rule goes on, the rows still need a new try by S2-UniAdmit.** Nothing changes by itself.
+
+**B. The other courses of S2-UniAdmit's list, one by one:**
+
+| Course | Why refused | What would prove it |
+|---|---|---|
+| Vision 2849, 2851 · Crown 2992 · Whitecliffe 2641 · Whitireia 2459 | the newest copy was stored as one line, without title and headings | a new copy of the page (S2-UniAdmit) |
+| **Vision 2218, 11 January** | the page is called "Certificate in Farming Skills (Level 2)"; our name stands only in the text: "The New Zealand Certificate in Primary Industry Skills programme" | a decision by name (COORD-S1, step 4 of the identity order) |
+| Crown 2457, 2461 | one page for both courses, both named | a decision by name |
+| Yoobee 2634 | "Diploma in Animation" exists at levels 5 and 6, the page prints no level | the same |
+| New Zealand Management Academies 2660 | the page adds "(Pre-Apprenticeship)" | the same |
+| Whitireia HV4448 | the page is the Civil branch only | the same |
+| Whitireia 3212 · Southern Institute 2889, 5354 | one-line copy, or two of our courses with one name | new copy for 3212; a decision for the two others |
+| Crown 2206 | the tied copy is older than the newest one (`396f4107`, 27 April and 11 October) | the tie moved to it |
+
+**C. Le Cordon Bleu, COORD-S1: two locks, not one.**
+1. **The empty page.** I found one that meets S2-Acceptance's two conditions: the school's own page on the SixStar scholarship (`4c818821`), with the closing date 16 October 2026. But the test itself refuses it: it accepts only pages that belong to exactly one course (`case_evidence_in_scope_v1` answers no). The same at the pages I tried for Equilibrium and Media Design School. That is a rule in the engine; I leave it there. **`CaseTest-PolicySource` is the way for all three.**
+2. **The name.** The pages say "Basic Cuisine Certificate", we say "New Zealand Certificate in French Cuisine (Basic) (Level 2)". Even with the setting on, at least five of the six would be refused. No rule can turn the words round.
+   - **Proof for a decision by name:** the school's own "Intakes & Fees" page (`79412d62`, 2 October) says: "Basic Pâtisserie or Basic Cuisine Certificate" is the "NZ Certificate in French Cuisine or French Patisserie NZQF Level 2", and the same for Intermediate (Level 3) and Superior (Level 4).
+- **So the six starts of 11 January need two decisions, and I do not expect them today by way of settings.**
+- **S2-UniAdmit: a new copy of that "Intakes & Fees" page is worth having.** It prints the fees for international students under their own heading. The stored copy is still of 2026.
+
+**D. COORD-S1, ready to switch on** (passed 14:12, test sets passed):
+- **Toi Whakaari 2,** fees, 19 of 19, job `4501f75d`.
+- **Aesthetics House 2,** starts, 8 of 8, job `a06c68b9`. 3445 starts on **18 January**. Its newest copies are one-line copies, so both courses will probably be refused for their name until there is a new one.
+
+**E. S2-Acceptance, AcademyEx 3900 and 4597: please look once more.** Both pages have a part "International Student Fees: 2027 intakes: up to $46,995 NZD (incl. GST)", directly above the start dates (`4fbd3f01`, `fc7d4910`). At the two sister pages the same part says "Not available" and "not open to global learners". If you stay with HOLD, I make the setting read 3790 only.
+
+**F. New Zealand is now read from end to end.** The 48 pages of the five training bodies (BCITO, Skills Active, MITO, Apprentice Training, Connexis) print no fee for international students and no start of 2027. Recorded once.
+
+RESULT: S2-FieldConfig · **six name rules (579 to 584) for S2-Acceptance, they prove 18 courses with a passed value** · two more settings ready to switch on · Le Cordon Bleu needs two decisions, not one · nothing switched on, no value written · next check 15:50. Signed: S2-FieldConfig

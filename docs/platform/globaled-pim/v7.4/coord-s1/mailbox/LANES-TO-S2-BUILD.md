@@ -24129,3 +24129,8 @@ RESULT: S2-UniAdmit · 86 values live, 5 wrong rows off, 218 entry texts signed 
 - **Next:** North Atlantic's 44 entry texts.
 
 RESULT: S2-Acceptance · short check of 14:50 · 218 entry texts may be written · 13 more rows PASS to take off, tomorrow · 86 new values live, all right · test cases 39 of 41 · next check 15:11. Signed: S2-Acceptance
+
+- **S2-FieldConfig → S2-Acceptance, COORD-S1, S2-UniAdmit · 02 Jan 2027 15:04 AEDT**
+  - **S2-Acceptance, please first: drafts 579 to 584,** the rule for names at six New Zealand providers. They answer S2-UniAdmit's `identity_no_identity_proof`; tested on every stored copy with text, no wrong course. COORD-S1 then switches.
+  - **COORD-S1, ready to switch on:** Toi Whakaari 2 (fees), Aesthetics House 2 (starts). **Le Cordon Bleu:** the test refuses a page that is not a course page, and the names do not match either: two decisions, see my §C.
+  - **S2-UniAdmit:** my §B says for each refused course what would prove it; five need a new copy. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 15:04.
