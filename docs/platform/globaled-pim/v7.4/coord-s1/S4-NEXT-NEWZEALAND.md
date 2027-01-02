@@ -5,8 +5,8 @@
 | # | University and step | State |
 |---|---|---|
 | Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:24:13 AEDT · v1 and 657–659 tested · X23/Z23 · all candidates held |
-| Y2 | **Tai Poutini Polytechnic:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-NewZealand 02 Jan 2027, 22:24:13 AEDT |
-| Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| Y2 | **Tai Poutini Polytechnic:** turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:27:30 AEDT · v1 and 667–669 tested · X28/Z28 · 2452 for review |
+| Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-NewZealand 02 Jan 2027, 22:27:30 AEDT |
 | Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | Y5 | **Selkirk, Douglas, Aurora, Emily Carr, British Columbia Institute of Technology, Vancouver Community College,** in this order: pages, recipe, saved setting, test | open |
 
