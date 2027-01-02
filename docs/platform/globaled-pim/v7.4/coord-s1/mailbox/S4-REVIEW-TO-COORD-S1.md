@@ -7732,3 +7732,80 @@ HANDOVER · COORD-S1 · Keep VIU Graphic Design unmatched and Nursing off the un
 END 03 Jan 2027 00:53:43 AEDT · rows done 3 · parked 0 · next Canadore v1 W1c.
 
 KICK-OFF 03 Jan 2027 01:50 AEDT · S4-Review · newest batch in list order W4 Alberta v3, W5 Mohawk v1, W6 Otago v7 · read only.
+
+SCHEDULE 03 Jan 2027 01:51 AEDT · S4-Review · active, hourly, minute 45 · next run 03 Jan 2027 02:45 AEDT · one active task, no end date.
+
+## 03 Jan 2027 · S4-Review · release 752
+
+Compared existing test results on reader 24c8a16be9c8 to signed page text by evidence ID and hash. Copy IDs shortened. Each result is limited to the named field. Parts count refers to visible mapping sections, not qualification. Authors in order S4-FieldConfig, S4-Canada-3, S4-NewZealand. No reader ran here.
+
+RESULT W4 · University of Alberta v3 · 5326c7c2-1900-4361-80ba-7c2421a150d9 · 01:51–01:52 AEDT, about 1 min · 4/5 structural (calendar records no day, entry missing) · 17 graduate pages, all overall scores match, 5 complete source PASS, 12 HOLD for missing components. HOLD mapping scope and marker independently.
+
+The URL rule names only two undergraduate BA addresses and matches 0/17. The English rule names six bachelor titles. These results prove no graduate coverage by that policy. 74/81 job outputs say international_view=true, including all 17, but only Juris Doctor 87760830-e contains the literal marker in normalised text (“International students Cost of Living Calculator”). No confirmed closed international control in these 81 copies. Closed-page rejection not judged. Do not infer availability from navigation or treat hidden text as closure.
+
+Overall / lowest band in test. A dash means the output gave none. PASS where the printed IELTS clause is complete, without importing scores from adjacent tests.
+
+- PASS · Master of Arts Anthropology · 016a76d8-0 · 6.5 / — · “…d less than 4.5 or equivalent; IELTS (academic) overall band score of 6.5; CAEL overall score of 70 with at least 70 o…”
+- PASS · Doctor of Philosophy Anthropology · 05b48c51-4 · 6.5 / — · “…d less than 4.5 or equivalent; IELTS (academic) overall band score of 6.5; CAEL overall score of 70 with at least 70 o…”
+- HOLD · Master of Science Occupational Therapy · 05d3c1af-1 · 7.5 / — (missing 7.0 each) · “…ivalent; or a minimum Academic IELTS overall score of 7.5, with at least 7.0 on each band. All applicants are also req…”
+- HOLD · Master of Engineering Chemical and Materials Engineering · 0ab7b311-4 · 7 / — (missing 6.0 each) · “…n overall band score of 7.0 on IELTS with at least 6.0 on each band a minimum overall score of 65 on the CAEL with at …”
+- HOLD · Doctor of Philosophy Music · 18805f37-0 · 7 / — (missing 6.5 each) · “…erall band score of 7.0 on the IELTS with a minimum of 6.5 on each band an equivalent score on a recognized English la…”
+- HOLD · Doctor of Philosophy Linguistics · 1b912f23-0 · 6.5 / — (missing 6.0 each) · “…: 4.5 or equivalent; A minimum IELTS overall band score of 6.5, with a score of at least 6.0 on each test band; A mini…”
+- PASS · Doctor of Philosophy Economics · 2120a715-2 · 7 / 6.5 · “…m overall band score of 7.0 on IELTS, with at least 6.5 in each band; or a Cambridge minimum score of 176, with at lea…”
+- HOLD · Master of Engineering Electrical and Computer Engineering · 47e85d0b-1 · 7 / — (missing 6.0 each) · “…n overall band score of 7.0 on IELTS with at least 6.0 on each band; a minimum overall score of 70 on the CAEL with at…”
+- HOLD · Doctor of Philosophy Law · 7aed3ad8-8 · 7 / — (missing 6.0 each) · “…each section, or equivalent an IELTS (Academic) score with a minimum overall band score of 7.0, with at least 6.0 on e…”
+- HOLD · Master of Science Chemical and Materials Engineering · 91abdb67-8 · 7 / — (missing 6.0 each) · “…n overall band score of 7.0 on IELTS with at least 6.0 on each band a minimum overall score of 65 on the CAEL with at …”
+- HOLD · Master of Arts Music · 9d330467-6 · 7 / — (missing 6.5 each) · “…erall band score of 7.0 on the IELTS with a minimum of 6.5 on each band an equivalent score on a recognized English la…”
+- HOLD · Doctor of Philosophy Electrical and Computer Engineering · c7f89262-2 · 7 / — (missing 6.0 each) · “…n overall band score of 7.0 on IELTS with at least 6.0 on each band; a minimum overall score of 70 on the CAEL with at…”
+- HOLD · Doctor of Philosophy Chemical and Materials Engineering · cd1ab949-a · 7 / — (missing 6.0 each) · “…n overall band score of 7.0 on IELTS with at least 6.0 on each band a minimum overall score of 65 on the CAEL with at …”
+- PASS · Master of Arts Economics · dca2271c-b · 7 / 6.5 · “…m overall band score of 7.0 on IELTS, with at least 6.5 in each band; or a Cambridge minimum score of 176, with at lea…”
+- PASS · Doctor of Philosophy Human Ecology · e3d93422-1 · 6.5 / — · “…6: 4.5 or equivalent a minimum IELTS overall band score of 6.5. a minimum Cambridge score of 176, with at least 169 on…”
+- HOLD · Master of Science Electrical and Computer Engineering · ee680ef6-7 · 7 / — (missing 6.0 each) · “…n overall band score of 7.0 on IELTS with at least 6.0 on each band; a minimum overall score of 70 on the CAEL with at…”
+- HOLD · Master of Science Linguistics · f6d28c05-a · 6.5 / — (missing 6.0 each) · “…: 4.5 or equivalent; A minimum IELTS overall band score of 6.5, with a score of at least 6.0 on each test band; A mini…”
+
+RESULT W5 · Mohawk College v1 · 3fab21f9-5f67-4190-9760-8eb1d39ddcd7 · 01:52–01:53 AEDT, about 1 min · 5/5 sections · 34 start candidates (31 dated, 3 labels). One calendar PASS, 33 HOLD. No course start proved. IELTS 2 PASS within scope, 1 HOLD for course identity.
+
+- Academic and Important Dates 7dbe5ba9-0 · PASS once as calendar only “Classes start - new and returning students Wednesday, September 9, 2026”. September 8 is “New student Orientation”. No course-level evidence of an international place for September 2026.
+- Same copy · HOLD 28. “Download the printable PDF” Fall, Winter, Summer 2026-2027 are labels. Other 2026 dates by event: Oct 9 calendar update, Jun 15 and Nov 15 deposits, Jul 27 and Nov 30 timetable posting, Aug 1 / Sep 30 and Dec 1 scholarship windows, Aug 10 and Dec 14 registration, Sep 3 fees, Sep 4 add period, Sep 7 Labour Day, Sep 8 orientation, Sep 22 exemptions/refunds, Oct 12 / 16 Thanksgiving and break, Nov 1 deferred fees, Nov 20 withdrawal, Dec 11 classes end, Dec 12 / 19 exams, Dec 21 grading, Dec 23 closure and grades, Dec 24 seasonal break.
+- Winter 2027 international guide 97deab8a-2 · HOLD 4. Nov 15 “Non-refundable deposit due”, Nov 30 “Timetable registration dates posted”, Dec 14 “Winter timetable selection begins”, Dec 23 “College will be closed”, all 2026. The page actually prints “First Day of Classes - Monday, January 11, 2027”. No substitution.
+- English Language Requirements d54f50b7-9 · HOLD Dec 23, 2026 closure repeated. PASS IELTS as certificate/diploma policy only “Overall band of 6.0 with no band score less than 5.5”. Post-grad and degree columns print 6.5/6.0. No blanket course use.
+- PASS Construction Techniques – Plumbing 18fce22c-7 · “Program Code 584 - PLBSC3”, “International Apply”, “IELTS Academic minimum score of 6.0 overall with no band less than 5.5”. Live row a2c9eac8 matches numerically, original fa837cf0-c not judged (no signed text).
+- HOLD Civil Engineering Technology 20c16448 · ce6fd846-b “Program Code 534 - CVYCDA” prints the same 6.0/5.5. Catalogue code Transportation occurs as “Civil Engineering Technology - Transportation (Enter Semester 3)” in pathways. Live 8effb301-32c6-4618-bfdd-114cef5a45b0 copy 0f6aeaf4-3 also prints 6.0/5.5 on general Civil. Verify pathway before applying. Neither course returned dates. All five live intake rows on these courses are undated.
+
+RESULT W6 · University of Otago v7 · 1194640f-4be1-4860-91f7-9602fe398228 · 01:53–01:54 AEDT, about 1 min · 3/5 explicit (no calendar or entry section) · first 20/92 non-null fees in evidence ID order · 20 PASS as printed estimates, 0 international ranges, 3 live source conflicts below.
+
+Every amount follows “Estimated annual tuition fees”. Domestic 2026 figures and ranges excluded. Annual estimate only. No international eligibility inferred from the fee. Confirm study mode separately for Occupational Medicine master and certificate and Education and Learning certificate. Their durations specify part-time alongside the common “part-time study not available to international students” text. This is not evidence of closure by itself.
+
+- PASS · Master of Bioethics and Health Law (Level 9) · 0175e2d2-f · “International 2027 NZ $72,135”
+- PASS · Bachelor of Music with Honours (Level 8) · 0580f6b0-a · “International 2027 NZ $49,665”
+- PASS · Postgraduate Diploma in Clinical Dental Technology (Level 8) · 05b18708-d · “International 2027 NZ $54,600”
+- PASS · Master of Occupational Medicine (Level 9) · 066315eb-c · “International 2027 NZ $27,615”
+- PASS · Master of Pharmacy (Level 9) · 08c9eb7c-a · “International 2027 NZ $54,600”
+- PASS · Postgraduate Certificate in Pharmacy (Level 8) · 09756b32-7 · “International 2027 NZ $27,300”
+- PASS · Doctor of Musical Arts (Level 10) · 0a637aaa-e · “International 2027 NZ $49,140”
+- PASS · Master of International Studies (Level 9) · 110b858a-9 · “International 2027 NZ $49,875”
+- PASS · Bachelor of Arts and Science (Level 7) · 11ce41e6-8 · “International 2027 NZ $42,735”
+- PASS · Master of Community Dentistry (Level 9) · 125bb9f6-a · “International 2027 NZ $55,125”
+- PASS · Postgraduate Certificate in Occupational Medicine (Level 8) · 13cdbc7f-7 · “International 2027 NZ $27,615”
+- PASS · Diploma in Science (Level 5) · 15126e34-5 · “International 2027 NZ $40,635”
+- PASS · Postgraduate Certificate in Education and Learning (Level 8) · 18be12cc-b · “International 2027 NZ $21,945”
+- PASS · Bachelor of Social Work (Level 7) · 2b26cf71-1 · “International 2027 NZ $41,370”
+- PASS · Master of Wildlife Management (Level 9) · 30226c5d-f · “International 2027 NZ $49,875”
+- PASS · Postgraduate Diploma in Chaplaincy (Level 8) · 30ceab83-5 · “International 2027 NZ $43,785”
+- PASS · Master of Public Health (Level 9) · 3402ade6-2 · “International 2027 NZ $54,600”
+- PASS · Diploma in Arts (Level 5) · 35b406de-a · “International 2027 NZ $39,165”
+- PASS · Postgraduate Diploma in Surgical Anatomy (Level 8) · 37e75b75-2 · “International 2027 NZ $55,125”
+- PASS · Master of Faith-Based Leadership and Management (Level 9) · 391b979f-d · “International 2027 NZ $41,265”
+
+**Live exceptions for COORD-S1 · one list**
+
+- Alberta · PhD Linguistics · eb7a626b-2d62-4efe-8e72-6cb0e956556d · live 6.5, no components · 1b912f23-0 “6.5, with a score of at least 6.0 on each test band”. Missing minimum.
+- Alberta · MSc Linguistics · d2e23d50-0a8f-40d1-a36c-f12c97ff1329 · live 6.5, no components · original 12028b2d-4 and test f6d28c05-a both print “6.5, with a score of at least 6.0 on each test band”. Missing minimum.
+- Otago · all three live annual amounts agree with Health Sciences 0ca9d206-e dated 21 Oct 2026, “Annual Fees 2027 (NZ$ per year)”. The 2 Nov 2026 qualification copies disagree. HOLD for source reconciliation, no automatic correction.
+  - Master of Bioethics and Health Law (Level 9) · f6a035c5-47e0-413a-8a4c-5fb5359ce6b1 · live NZ$49,140 vs printed NZ$72,135 · 0175e2d2-f.
+  - Postgraduate Certificate in Pharmacy (Level 8) · f5828a0b-96ef-4b95-8a23-14250551cb3f · live NZ$27,615 vs printed NZ$27,300 · 09756b32-7.
+  - Master of Public Health (Level 9) · cd1d146c-b69c-4e9e-90c3-fb668d017c71 · live NZ$55,125 vs printed NZ$54,600 · 3402ade6-2.
+
+HANDOVER · COORD-S1 · Check the two Alberta Linguistics minima and the three Otago fee conflicts above. Require an Alberta closed-page control. Keep Mohawk’s deadlines and site notices out of starts and confirm Civil Transportation scope. S2-Acceptance takes precedence. No data or settings changed.
+
+END 03 Jan 2027 01:55:27 AEDT · rows done 3 · parked 0 · next Calgary W7, name rule 744.
