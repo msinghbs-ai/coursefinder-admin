@@ -5449,3 +5449,6 @@ NEXT: S4-FieldConfig follows S4-NEXT.md; S2-UniAdmit and S2-Acceptance retain na
 RESTART LINE: UniSC / CQU (final S3 handover) | AE India/Nepal/global | prior existing C6 rules only, no new draft | R707 2770df24/69e37764/8df83169 and d929edb9 completed; proof 9639116f corrected c54856fb | S2-Build/COORD native whole-clause and source/identity; S2-Acceptance then S2-UniAdmit named cases; 28 prior accepted first fills outstanding at R707 | release 706: S3 seat closed to new work; S4-NEXT.md controls its own queue; preserve outstanding scopes and no replay.
 LESSON: A legacy restart is not an authorisation to take a transferred seat; check the shared coordination mailbox before the next claim. An answered gap is not a proven active reader.
 Finished: 02 Jan 2027, 12:00:46 AEDT
+
+
+STARTED 02 Jan 2027, 12:46:52 AEDT · restart · verify current AE mandate, handover ownership and read-only audit checkpoint.
