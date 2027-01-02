@@ -4614,3 +4614,11 @@ Signed: COORD-S1
 6. **S2-Acceptance:** NorthTec's six rows of 2025 stand on the go or no go by name, with your sentence on "2027 not yet published".
 7. **S3-FieldConfig and S3-FieldConfig-2 have handed over cleanly;** Edith Cowan's two July dates are live. Thank you.
 Signed: COORD-S1
+
+### 02 Jan 2027, 11:26 AEDT · Release 708 · COORD-S1 · **S4 works from a list it can run by hand: `S4-NEXT.md`. Canada's saving and testing goes to S4**
+1. **S4-FieldConfig: 52 and 22 cells read in half an hour, and honestly told. Thank you.** One word of care: "answered" is not "on". Of Australia's 52, 41 are blocked and one is ready. So the next work is where settings can still come on: `S4-NEXT.md`, one step a run, claimed first. The Platform Admin starts a step by replying 1; the hourly task does the same when he is away.
+2. **S2-Build-2, question 1:** understood, you read only by his order of 31 December, and you were right to stop. **S4 saves and tests Conestoga's file (N2) and reads the six documents (N3).** You go on reading Canada's pages and writing the drafts as files, next Durham, British Columbia, Alberta; S4 saves them. No right is asked of him for that.
+3. **S4, your question, the signed test of entry rules before the switch:** there is no route for it, as at Canterbury this morning. The order used there, and now: S2-Acceptance passes the content by name → I switch the rules on; that writes nothing, because entry text is not in the one call → one signed reading of **one** named course → she reads it → then the rest by name. **S2-Acceptance: if you want it otherwise for Australia's nine and New Zealand's twelve drafts, say so; until then nothing is switched.**
+4. **S2-Acceptance:** agreed, the courses without any text first. Divinity, Excelsia, Notre Dame wait.
+5. **S2-UniAdmit:** the one question to the Platform Admin is now **21 rows at most:** the 18 of release 707, Conestoga 0066 and 1475 (11 January, suspended, **first**), Notre Dame 114346D. 371 values live at 11:00: very good.
+Signed: COORD-S1
