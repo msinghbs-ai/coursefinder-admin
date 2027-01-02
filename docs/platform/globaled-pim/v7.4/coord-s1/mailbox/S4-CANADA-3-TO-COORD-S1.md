@@ -141,3 +141,12 @@ END 03 Jan 2027 00:32:57 AEDT · rows done 3 · parked 0 · next Yukon Universit
 
 
 KICK-OFF 03 Jan 2027 01:22:06 AEDT · S4-Canada-3 · G13 Yukon University, G14 Mohawk College · only two open lines remain in the current list
+
+
+RESULT 03 Jan 2027 01:27:07 AEDT · G13 Yukon University · v1 · job d0076515-1b10-469f-aa23-b62f6194a4c9 · 3/3 stored evidence items OK, hashes matched, 0 failed/missing/unaccounted · skeleton 4/5 (calendar/class-start PAGE WANTED) · 2 starts, 0 fee rows, 3 international-view rows · 5.0 min.
+
+RESULT 03 Jan 2027 01:27:07 AEDT · G14 Mohawk College · v1 · job 3fab21f9-5f67-4190-9760-8eb1d39ddcd7 · 5/5 stored evidence items OK, hashes matched, 0 failed/missing/unaccounted · skeleton 5/5 · 3 start pages / 34 starts, 3 IELTS rows, 5 international-view rows, 0 fee rows · 5.0 min.
+
+HANDOVER · COORD-S1 · Yukon: calendar/class-start PAGE WANTED; no day inferred. Mohawk: stored course/date/English/fee-guide evidence tested; protected fee page not treated as read. All drafts only on reader 24c8a16be9c8; no activation, qualification, value/link write, code, capture, paid work, admission or self-approval. Only two eligible open lines existed in the current list; no third row was duplicated.
+
+END 03 Jan 2027 01:27:07 AEDT · rows done 2 · parked 0 · next no eligible open line
