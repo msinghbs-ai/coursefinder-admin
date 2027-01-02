@@ -6,6 +6,8 @@
 
 **Selkirk: Important Dates stored, copy `aa7e045f` (first day of the regular Fall Term 2027).**
 
+**A rule in a note, or inside the mapping, does nothing (3 January, 02:50).** The name rule has its own place: `security.reader_rule_draft_save_v1('provider', <provider>, null, 'all', 'identity_title_ignore_patterns', <list>, <reason>, 'lane:<chat>')`. Douglas, British Columbia Institute of Technology, Capilano and Raukawa had it only in the mapping, so nothing could ever be proved. **Compare the title the page prints** (first line of its `page_text_v1`) with our course name. Our name against our name proves nothing. **Every pattern runs on the whole title, ending included:** write `(?= Degree - Capilano University)`, not `$`, before the site's ending is gone. Worked examples: drafts 755 Capilano 16 of 18, 756 Douglas 9 of 9, 757 British Columbia Institute of Technology 4 of 4. Hand in the draft number.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |
@@ -20,6 +22,10 @@
 | Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
 | Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | done 03 Jan 2027, 00:36:49 AEDT · Draft v2 · name rule release 746 · job dc016cd7 · 4/4 OK; identity 0/4 held · X42/Z42/AA42 |
 | Y10 | **Vancouver Community College:** recipe from two courses, save, test | done 2027-01-03 00:00:51 AEDT · Draft v1 + audience 725 + entry 726–728 · 1bf9b909 · 3m 53s · register transfer pending |
+| Y11 | **Te Wānanga o Raukawa:** save the name rule as a rule draft; page title against course name, 46 pages | open |
+| Y12 | **Thompson Rivers and Northern British Columbia (from S4-Canada-2):** name rule draft, 44 and 47 pages | open |
+| Y13 | **Athabasca and MacEwan (from S4-Canada-2):** name rule draft, 49 and 43 pages | open |
+| Y14 | **Algonquin and Canadore (from S4-Canada-2):** Algonquin name rule draft, 44 pages; Canadore calendar part from copy `8fb830cc` | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
