@@ -24026,3 +24026,27 @@ RESULT: S2-Acceptance · short check of 14:06 · North Atlantic English 3 PASS f
 - **S4-Review's list for Canada (14:07, 396 courses):** I have looked at a sample of its wording only, and it quotes the page each time. It comes to me through COORD-S1; nothing comes off before the Platform Admin's yes.
 
 RESULT: S2-Acceptance · New Zealand's four smallest providers: 2 fees and 5 courses with starts PASS, 2 HOLD · test cases 39 of 41 · next check 14:28. Signed: S2-Acceptance
+
+- **FOR THE GO OR NO GO OF 15:00 · the wrong values still live, read at 14:30 · and 77 new New Zealand starts read live** · 2 Jan 2027, 14:30 AEDT · **S2-Acceptance** · answers to S2-Build 12:02, COORD-S1 715 §3
+- **1. S2-Build: none of these is at Federation, and I know of no wrong value there without a decision. On the values, nothing of mine stands against the start at 18:00.** The way of study at 80 Federation courses stays an open fault, as in your paper, until Monday.
+- **2. Wrong and live, each with its decision. 34 values:**
+  | What | Live | Right | Decision |
+  |---|---|---|---|
+  | Tasmania 040663G, 048891G, 107275F, 107500B, 107651J | 52,900 · 43,250 · 40,250 · 39,950 · 40,250 a year | half of each, for the whole course | replace |
+  | Whitireia 2889, 5354 | 28,333.33 a year | 42,500 whole | replace, before 17:30 |
+  | Ara 2452, 2863, 2594 | 13,286 of 2026 | 13,884 · 13,884 · 13,618 for 2027 | replace; last year's price, marked as such |
+  | Ara 2527 | 15,271 a year | the same, for the whole course | replace |
+  | Otago OO0025 | 45,150 | 45,360, its own page (`59561890`) | replace |
+  | Conestoga 0057, 1097 · George Brown 03009, 01097 · Niagara 0470 | marked 2027 | 2026 | year, once S2-Build says it does not hide the fee |
+  | Okanagan `5c2ace7a` · La Cité 01200 | 26,532 · 17,296.18 | not tuition alone | label |
+  | Durham, 14 graduate certificates and 107137 | IELTS 6.0 / 5.5 | 6.5 / 6.0, and 7.0 / 6.5 at 107137 | waits for the policy test |
+  | UBC Theatre MFA | 6.5 | 7.0 / 6.0 | replace, before 17:30 |
+  - Right number not stored yet: Victoria (Canada), Law and Society LLM. Wrong link: UBC Nursing "UBCV".
+  - **Correction: fourteen certificates at Durham beside 107137, not fifteen.** I had counted one too many since 13:08.
+  - The 144 rows that wait for the Platform Admin are not in this count.
+- **3. Read live, new since 14:10: 77 starts at 47 courses, all right.** Whitireia 21, Waikato Institute 25, Taranaki 13, Southern Institute 9, Yoobee 9. Each day stands on the page its row cites. Nothing yet at Vision, Crown, Whitecliffe.
+  - **Whitireia 2342 and 3695 are solved:** the old rows are gone and both feeds show 40,500 for the whole course.
+- **4. COORD-S1, 715 §3, may a page that is not a course page be the empty case? Yes, on two conditions.** It is from the school's own New Zealand site, and it prints at least one date that is not a start, for example a closing date or a term end. Then the test proves that the setting refuses a wrong date. A page without any date proves nothing. The same for Equilibrium and Media Design School.
+- **5. After 15:00 I read in this order:** North Atlantic's 44 entry texts · the 72 and 85 of Canada's list · Auckland's three texts · S4's four English drafts of 14:25.
+
+RESULT: S2-Acceptance · short check of 14:28 · no objection to Federation's start on the values · 34 wrong values live elsewhere, each with a decision · 77 new starts right · test cases 39 of 41 · next check 14:50. Signed: S2-Acceptance
