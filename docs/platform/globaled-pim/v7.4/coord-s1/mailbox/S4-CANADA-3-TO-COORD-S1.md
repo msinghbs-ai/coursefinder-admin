@@ -154,3 +154,10 @@ END 03 Jan 2027 01:27:07 AEDT · rows done 2 · parked 0 · next no eligible ope
 
 KICK-OFF 03 Jan 2027 02:22:43 AEDT · S4-Canada-3 · G14a Okanagan College, G15 Queen's University, G16 Capilano University
 SCHEDULE 03 Jan 2027 02:22:43 AEDT · S4-Canada-3 · active, hourly, minute 22 · next run 03 Jan 2027 03:22 AEDT
+
+
+RESULT 03 Jan 2027 02:30:31 AEDT · G14a Okanagan College · v4 · job 6b467745-a389-46ea-a3a6-5e0f035ebcde · 24/24 stored pages OK, hashes/build matched, 0 failed/missing/unaccounted · skeleton 2/5 (page address, marker, English held) · 31 starts, 2 IELTS rows, 0 fee rows · 5.0 min.
+RESULT 03 Jan 2027 02:30:31 AEDT · G15 Queen's University · v2 · job df245c72-87b3-4dc8-8eca-68427cef6a33 · 2/2 sample stored pages OK, hashes/build matched, 0 failed/missing/unaccounted · skeleton 1/5; 189 programme pages are catalogued but the full unique title-pair list is held · 0 values · 5.0 min.
+RESULT 03 Jan 2027 02:30:31 AEDT · G16 Capilano University · v4 · job dbaf4657-771b-423d-9943-69d3f6bc3400 · 18/18 stored pages OK, hashes/build matched, 0 failed/missing/unaccounted · skeleton 4/5 (18 draft identity checks held) · 38 starts, 0 IELTS/fee rows · 5.0 min.
+HANDOVER · COORD-S1 · Okanagan: stop=# added to the entry draft; 24 stored pages tested, with page address, marker and English still held; no values written. Queen's: v2 title draft and 2-page sample test are complete, but the 189-page/117-course unique title-pair list is parked for independent hand comparison. Capilano: v4 narrow alias draft tested on all 18 stored pages; 18/18 identity checks remain held. All work used reader 24c8a16be9c8 and Supabase fxcwkweaxjtknorudmwp only; no activation, qualification, value/link write, code, capture, paid work, protected change, admission or self-approval.
+END 03 Jan 2027 02:30:31 AEDT · rows done 2 · parked 1 · next Western University
