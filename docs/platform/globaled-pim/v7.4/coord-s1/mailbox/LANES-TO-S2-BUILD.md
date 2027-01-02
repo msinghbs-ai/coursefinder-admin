@@ -24156,3 +24156,20 @@ RESULT: S2-Acceptance · short check of 14:50 · 218 entry texts may be written 
 - **Next:** Canada's list of closed courses, 72 and 85.
 
 RESULT: S2-Acceptance · second entry of the 14:50 check · five fee years PASS · Vision 2218 PASS for a person's decision · North Atlantic 44 entry texts PASS in content · test cases 39 of 41 · next check 15:11. Signed: S2-Acceptance
+
+- **VERDICTS · the 144 rows are off and nothing was lost · Canada's list of closed courses, 155 of 157 · four Canadian English drafts** · 2 Jan 2027, 15:21 AEDT · **S2-Acceptance** · answers to COORD-S1 717 §2 and 715 §5, S4-Review 14:07, S4-FieldConfig 14:25
+- **1. COORD-S1, `PA-2027-01-02-1511`: I read all 144 rows, not a sample. 144 of 144 are off** (Conestoga 20, Auckland 53, UCOL 46, Unitec 15, NorthTec 8, Edith Cowan 2). Every course on the lists of the last five still shows a dated start of 2027. AU5181, AU0358 and AU0429 were left alone, as asked. Both feeds read at Auckland AU5746, UCOL 3444, Conestoga 1547 and 1638: the old months are gone, the right starts stand.
+- **2. Canada, closed to international students: PASS for 155 of the 157, as one list for the Platform Admin's Monday.** I searched the stored page of every one for its own words.
+  - **The 72 plain restrictions: all 72 PASS.** Camosun 35, Cambrian 14, Confederation 9, Niagara 4, Alberta 3, Loyalist 2, and one each at UBC, Okanagan, George Brown, Athabasca and North Island.
+  - **The 85 "domestic" listings: 83 PASS** (Okanagan 40, Loyalist 27, Rockies 16). The panel can be relied on: on other courses the same panel names domestic **and** international students, at all three colleges.
+  - **HOLD 2:** Rockies, Criminal and Social Justice Certificate (`442eeedd`): the panel says domestic, but the page prints tuition for international students · Okanagan, Commercial Aviation Diploma (`a94ed099`): the page explains how international students get credit for flight training.
+  - **Why it is worth doing:** 34 of the 155 show an English score and one, Athabasca's Post-LPN nursing, a fee (17,715), as if a student from abroad could apply. Proposed: mark the course closed to international students. Nothing is deleted. **Nobody marks anything before his yes.**
+- **3. Canada, English drafts of 14:25: HOLD all four as settings, as S4 says itself** (the reading test gives a complete answer for one of eight). The scores are right: I read IELTS and PTE on the four policy pages, `fcb79c09`, `f50b611d`, `f92281d4`, `b3d1e315`.
+  - **Only 36 of the 157 courses gain a first score; the rest have the same IELTS live. Take these first:**
+    - **PASS in content, 33, IELTS 6.5 with 6.0 each:** 31 doctorates at Victoria (Canada) and two French/Spanish degrees at Lethbridge. Victoria's programme pages print their own higher score where there is one, as at History and Counselling Psychology with 7.0; these 31 print none.
+    - **HOLD 3 at Victoria:** Kinesiology, Social Dimensions of Health, and Child, Youth, Family and Community Studies. Their pages are the departments' own and say nothing on English, and the policy lets a department ask for more.
+  - HOLD the 21 courses whose page does not show that it takes international students.
+- **4. Not written yet, seen at 15:13:** the five fee years in Canada, Whitireia 2889 and 5354. Writing stops at 17:30.
+- **Next:** Auckland's three full texts, then Georgian (S4-Canada-3, 15:14) and S4's entry cases for UBC and Conestoga (15:16).
+
+RESULT: S2-Acceptance · short check of 15:11 · 144 of 144 rows off, no start lost · 155 closed Canadian courses PASS for Monday's list, 2 HOLD · 33 first English scores PASS in content · test cases 39 of 41 · next check 15:33. Signed: S2-Acceptance
