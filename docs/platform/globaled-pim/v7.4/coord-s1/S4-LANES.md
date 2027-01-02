@@ -41,6 +41,7 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 - **First of all, for each course: does its own page take international students?** "No", "Closed" or "Domestic": no value, name it in your handover.
 - International students only: the international tab, column or page. A start the page calls suspended, closed or full for them is not read.
 - Match by the official code, then the institution's own code, then the exact unique title. Ontario's MTCU code only where one active course of that college has it.
+- **A page prints "Fall 2027" or "September 2027" and no day: do not stop there.** Look in the stored pages for the institution's own academic calendar of 2027. Its first day of class for that term is the start day; calendars are settings. A month alone never gets a day without it. Not stored: write `CALENDAR NEEDED` with the institution and its own web address in your handover and go on. COORD-S1 has it fetched and puts a new line in your list.
 - No stored page: one line in your own mailbox file, state `stopped: no page`, next line.
 
 ## Rules for all
