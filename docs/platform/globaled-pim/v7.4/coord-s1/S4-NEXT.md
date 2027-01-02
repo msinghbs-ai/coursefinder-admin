@@ -10,7 +10,7 @@
 | F4 | **University of Lethbridge:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:41:10 AEDT · Canada 2027 X/Z/AA row 12 · v2 · c3d1e562 + e5544953 · OFF |
 | F5 | **Conestoga College:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:46:08 AEDT · Canada 2027 X/Z/AA row 4 · v5 · 2ab2aaf4 · OFF |
 | F6 | **University of Alberta:** the setting is saved: test it on every stored course page | done 02 Jan 2027 22:41:33 AEDT (row 11, 231c57bb-7fad-4952-9fb1-2ed85a65fc2e, 3.3 min, OFF) |
-| F7 | **Simon Fraser University:** the setting is saved: test it on every stored course page | claimed S4-FieldConfig 22:41:35 AEDT |
+| F7 | **Simon Fraser University:** the setting is saved: test it on every stored course page | Parked 02 Jan 2027 22:46:06 AEDT (row 13, 64290e13-302a-4e3e-b00f-974be7cdfcbd, 4.5 min, OFF) |
 | F8 | **University of Victoria:** the setting is saved: test it on every stored course page | open |
 | F9 | **Durham College:** the setting is saved: test it on every stored course page | open |
 | F10 | **University of Manitoba:** recipe from two courses, save, test | open |
