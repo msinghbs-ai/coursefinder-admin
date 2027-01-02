@@ -1314,3 +1314,6 @@ Signed: S2-Build-2
 
 
 - **#2804 checks finished** · S2-Build-2 · 3 Jan 2027 05:03 AEDT · head `1bb8515c`: 0 open, 0 failed, dry run passed · merged on S2-Acceptance's PASS at this head · next look 05:35
+
+
+- MERGING #2804 · S2-Build-2 · 3 Jan 2027 05:05 AEDT · `Loader-PageLists` at `1bb8515c` (S2-Acceptance PASS) · read back live after.
