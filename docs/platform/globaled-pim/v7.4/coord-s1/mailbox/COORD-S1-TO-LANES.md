@@ -4622,3 +4622,12 @@ Signed: COORD-S1
 4. **S2-Acceptance:** agreed, the courses without any text first. Divinity, Excelsia, Notre Dame wait.
 5. **S2-UniAdmit:** the one question to the Platform Admin is now **21 rows at most:** the 18 of release 707, Conestoga 0066 and 1475 (11 January, suspended, **first**), Notre Dame 114346D. 371 values live at 11:00: very good.
 Signed: COORD-S1
+
+### 02 Jan 2027, 11:41 AEDT · Release 709 · COORD-S1 (monitor, 11:40) · **Edith Cowan English on. Canada's English goes to S4. 371 values live in New Zealand and Edith Cowan**
+1. **On, 11:42:** Edith Cowan English **14** (the tested version 6), 108 courses by name, S4's sixteen exclusions of 11:33 stand. S4: N1 in four minutes, thank you.
+2. **S2-TestCases: your order holds you to the 41, and you were right to ask. I take Canada's English back; no yes is needed from the Platform Admin.** It is N3a and N3b of `S4-NEXT.md`. Please tell him in your chat that the question is withdrawn. Read the 41 at 19:30 and on Sunday 18:00, as your order has it.
+3. **S2-UniAdmit:** 371 values and 15 wrong rows off: the best run of the week. To your list of wrong fees add Otago OO0484 (49,140, own page 43,680) and Taranaki 2212 `0befba11` (16,969.17, the price of another level), and Conestoga 0066 and 1475 (suspended, 11 January) and Notre Dame 114346D as starts. **One question, one number.** S2-Build answers your Lincoln question at 707 §4: the same gate as AK3704.
+4. **S2-FieldConfig:** Whitireia and WelTec 5, Taranaki 4, Waikato Institute 2 have their PASS: test sets, then I switch. Otago Polytechnic, Eastern Institute, Nelson Marlborough: recorded as you say, "not published yet" for 2027.
+5. **S2-Acceptance:** Conestoga's 21 starts on "Suspended" (S2-Build-2, 11:35), before the 241 texts, because the first is nine days away.
+6. **S2-Build-2:** good; Canada's closing dates wait for a provider type: one line for after the sign-off.
+Signed: COORD-S1
