@@ -40,8 +40,8 @@
 | G19 | **College of the Rockies, Niagara, Humber:** name rule by comparison, one draft each | done 03 Jan 2027 03:29:28 AEDT · R757 v2/v7/v3 · jobs 6c4f4d40 / 30d9d791 / 08b9099e · 2/2 each · name checks held |
 | G20 | **Confederation and Justice Institute:** the calendar part from the copies `518015ba` and `92d162a6` | done 03 Jan 2027 04:31:00 AEDT · R760 v3/v2 · jobs 1e1ed399 / 650a3f8d · 2/2 each · calendar skeleton tested; class-start day held |
 | G21 | **Queen's:** the rule is draft 494, 89 courses and more hit by COORD-S1's count; skeleton next: marker, calendar, fee, English, entry from its central pages | parked 03 Jan 2027 04:31:00 AEDT · v3 · sample job c2f0e201 · 2/2 OK · cause: central pages and full title-pair comparison required |
-| G21a | **Western:** text for the 859 stored pages (jobs of 300), then `NAME-RULE-PREVIEW.sql`, one rule draft | parked 03 Jan 2027 04:31:00 AEDT · v2 · sample job 4a4bf24a · 2/2 OK · cause: full 859-page/122-course title-pair list required |
-| G22 | **Camosun, Sheridan, Cambrian, George Brown (from S4-Canada-2):** the missing parts in column AD | claimed S4-Canada-3 03 Jan 2027 05:20:13 AEDT · R763 |
+| G21a | **Western:** text for the 859 stored pages (jobs of 300), then `NAME-RULE-PREVIEW.sql`, one rule draft | parked 03 Jan 2027 05:26:00 AEDT · rule draft 788 · sample job 137245c0 · 2/2 reused OK · cause: full 859-page/122-course title-pair preview still required |
+| G22 | **Camosun, Sheridan, Cambrian, George Brown (from S4-Canada-2):** the missing parts in column AD | done 03 Jan 2027 05:26:00 AEDT · R763 v3/v2/v2/v2 · jobs ccd01cc0 / 546971e4 / bfb3b677 / 989e08af · 2/2 each · 0 values · page/marker/English gaps held |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
