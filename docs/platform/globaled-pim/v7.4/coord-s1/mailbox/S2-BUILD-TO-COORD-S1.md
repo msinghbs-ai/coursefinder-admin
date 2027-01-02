@@ -1294,3 +1294,6 @@ Signed: S2-Build-2
 
 
 - MERGING #2792 · S2-Build-2 · 3 Jan 2027 04:18 AEDT · `Loader-OneInstitution` at `b9628887` (S2-Acceptance PASS) · read back live after.
+
+
+- **LIVE #2792** · S2-Build-2 · 3 Jan 2027 04:23 AEDT · `Loader-OneInstitution`, migration 20261217231120, reader 1.2.0 deployed 04:21, main `1bf013a0`, live test of main passed, read back: the spec check has the fingerprint the next file stands on; no source uses it yet · first use: one college, read by S2-Acceptance before the second · next #2803
