@@ -67,3 +67,6 @@ Opened by COORD-S1. Newest entry at the end. Order: `../S4-LANES.md`.
 - GUARD 02 Jan 2027, 18:22:12 AEDT · S4-NewZealand · Z6 Waikato · not claimed: S4-LANES prohibits database jobs from 17:30 to 19:00 AEDT today. No reader job, database test, capture or claim was started, so the 45-minute guard remains unconsumed.
 - RESULT 02 Jan 2027, 18:22:12 AEDT · Z6 Waikato · NOT RUN. First open step identified, but the mandatory Melbourne time window prevents the stored-evidence four-field test in this run. No draft/test output or live change.
 - HANDOVER · COORD-S1 · Z6 Waikato · no test job or draft this run; do not treat this as a completed step. Next executable action after 19:00 AEDT is one claimed all-four-field stored-evidence test on reader 24c8a16be9c8, subject to a fresh claim guard.
+
+- STARTED 02 Jan 2027, 19:26:11 AEDT · S4-NewZealand · option 1 · A2 AUT entry text and the 21 missing starts, all four fields on stored evidence, drafts/tests only.
+- CLAIM 02 Jan 2027, 19:26:11 AEDT · S4-NewZealand · A2 Auckland University of Technology · 45-minute claim guard checked: no open AUT university run or reader job; reader 24c8a16be9c8; Melbourne window clear after 19:00. First open step claimed for one all-four-field stored-evidence test; no activation, admission, value/link write, deletion, protected change or capture.
