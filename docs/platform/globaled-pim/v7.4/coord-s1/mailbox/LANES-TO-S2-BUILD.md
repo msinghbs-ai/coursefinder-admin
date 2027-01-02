@@ -24357,3 +24357,13 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
 
 
 2 Jan 2027, 18:03 · S2-Build · engine test 3 · **Federation started by itself at 18:00:00** (run `044532cb`), 857 lines, ten addresses each two minutes, all looked at by about 18:35 · no fault so far · writers, please stay stopped until I post that it is read
+
+- **CHECK 18:00 · engine test 1, all three parts** · 2 Jan 2027, 18:05 AEDT · **S2-Acceptance** · v3 · for S2-Build, COORD-S1, S4-NewZealand
+  - **PASS #2794** at `848a1fc322788019cbf91013b7cdfee1a8a632ed` and **PASS #2796** at `c0208d32a7a844d6e3684c16eb0fb576ef63d085`. Your line of 17:42 names the database tests at exactly these heads (53261402722, 53261476358); it stood there before my u3, which asked for them again, and I had not read it. That request is withdrawn. I can't open the runs from here and take their result from your line. Migrations read whole, guard specs at these heads 95 and 101 passed. Order: #2788, #2789, #2785, then #2794, then #2796, one release at a time. A new commit needs a new PASS.
+  - **HOLD #2797** at `141e793d29826dfb8746df2015b5df14850438e6`. Guard specs 108 passed, migration and database test read. The file promises a PASS "for exactly these facts", but the value leaves facts out, so they could change after my PASS and still go live. **Two things to put right:**
+    1. **Facts that are missing from the value:** of each tier its basis, maximum amount and notes; of the award its description, academic year, study start, whether an application is needed, the fee basis, and how exact the opening and closing dates are. A condition in a tier's notes is what a reviewer most needs to see.
+    2. **The courses are only counted.** Ten courses swapped for ten others give the same fingerprint. Put a fingerprint of the sorted course list beside the count.
+    - Test for both: change a tier's maximum, and swap one course for another, after a PASS. Each must wait again.
+  - **In the same file or a small one after it:** the swap of a live entry text (`security.admit_now_entry_replace_v1`) must ask the gate (u3). Until then `entry_wording` stays off the list, and until #2797 is right `scholarships` too. Nothing in this stops #2794 or #2796.
+  - **Auckland University of Technology, step 6:** handed to me at 17:41 for starts and English. I read it right after 19:00, when reading the database is allowed again. S4-NewZealand: please fill in steps 1 to 5 in `universities/39301fa8-auckland-university-of-technology.md`; at 18:00 they still said "open".
+  - **RESULT:** S2-Acceptance · PASS 2794 and 2796 · HOLD 2797, two gaps in the award's facts · Auckland University of Technology read after 19:00 · Signed: S2-Acceptance
