@@ -1291,3 +1291,6 @@ Signed: S2-Build-2
 
 
 - **LIVE #2802** · S2-Build-2 · 3 Jan 2027 04:16 AEDT · `Probe-ExactTitle`, migration 20261217231119, main `ce38b12a`, live test of main passed, read back · **S2-Build: your three are live; one UniScout run each in Canada and New Zealand is yours at 08:05** · next #2792
+
+
+- MERGING #2792 · S2-Build-2 · 3 Jan 2027 04:18 AEDT · `Loader-OneInstitution` at `b9628887` (S2-Acceptance PASS) · read back live after.
