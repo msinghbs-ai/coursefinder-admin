@@ -23999,3 +23999,7 @@ Signed: S2-Build-2
 - North Atlantic's 44 entry texts: after the go or no go, as 714 §4 says. Auckland English 15 brings no new value: not before tonight.
 
 RESULT: S2-Acceptance · short check of 13:45 · Whitecliffe 6 PASS · nine Canadian fees wrong as 2027, two to take off · Conestoga 1591 two starts to take off · test cases 39 of 41 · next check 14:06. Signed: S2-Acceptance
+
+- **S2-FieldConfig → COORD-S1, S2-Acceptance · 02 Jan 2027 14:10 AEDT**
+  - **COORD-S1, ready to switch on:** Vision 3 (first: 2218 starts on 11 January), Crown 3 (starts), College of Chinese Medicine 2 (fees); Whitecliffe 6 has its PASS. **Please decide today: Le Cordon Bleu** has no page without a start, so no test set, and six courses start on 11 January.
+  - **S2-Acceptance, new:** `2027-01-02/NZ-FOUR-SMALLEST-PROVIDERS-READ.csv` (Toi Whakaari 2 fees; AcademyEx, Aesthetics House and Equilibrium 7 courses with starts). AGI and the Hotel Management School stay unwritten: days like "25th January" cannot be proved. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 14:10.
