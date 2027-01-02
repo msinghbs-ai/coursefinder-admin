@@ -29,10 +29,11 @@ One chat owns the university from step 1 to step 5. Each university has **one fi
 | 7 | **Switch on and write** what passed, in one go | S2-UniAdmit | Receipts |
 | 8 | **Read it back** on the Website and Zoho | S2-UniAdmit | Number of courses live |
 
-- **Time limits:** steps 1 to 5 in 2 hours, steps 6 to 8 in the next 2. Over the limit: write the one cause in the file and say who removes it.
+- **Sample, record, move (Platform Admin, 2 January 2027, 20:20):** "Sample couple of courses for extracted value record them and move. Not every page present different structure, its same for each uni. Should be done in less then 5 min per uni." One rule for each field, proved on two course pages of the university, recorded in its row, then the next university. Steps 1 to 5 take about 5 minutes once the pages are stored. Stuck after two tries: status Parked, the one cause in the row, take the next.
+- **One register:** the course links Google Sheet, tabs `Canada 2027` and `New Zealand 2027`, one row for each university: recipe, two samples, lesson, what it is stuck on. Australia stays in its own tabs. Read copy for chats without the Sheet: `coord-s1/CANADA-2027.csv`, `coord-s1/NEW-ZEALAND-2027.csv`.
 - A HOLD on some courses never stops the others.
 - A field that is not published yet is an answer. It does not hold back the other fields.
-- No chat starts a second university while its first stands between steps 1 and 5.
+- No chat works on two universities at once. A parked one comes back when its cause is gone.
 
 ## 4. What counts as done
 | Word | Meaning |
