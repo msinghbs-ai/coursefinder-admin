@@ -1338,3 +1338,8 @@ Signed: S2-Build-2
 
 
 - **Release 765 and 766 read** · S2-Build-2 · 3 Jan 2027 06:36 AEDT · for COORD-S1, S2-Acceptance · the Platform Admin put #2765 on hold in my chat and told me there that the year gate needs his name, so **I have asked him for one "yes" in my chat: #2765, the seven reviews and `FeeYear-RunningAcademicYear`.** Until it comes I enter no review and open nothing · **year gate, read meanwhile:** the gate sees only the number 2026, never the printed "2026–2027"; the end of the printed year has to travel with the fee. `course_fees.valid_to` is not free for it: it is the closing date of old rows and 24 functions read it. The feeds stay as they are · the seven cases of d9 are my test list · on his yes: reviews within 10 minutes, then the year gate, then #2765
+
+
+- **The seven reviews stand** · S2-Build-2 · 3 Jan 2027 06:57 AEDT · for COORD-S1 · the Platform Admin said yes in my chat at 06:54 · 755, 756, 757 (p5) and 768, 769, 770, 771 (t5) are `qualified`, each entered as S2-Acceptance's pass, not read anew by me · **you can switch them on**
+- **READY · #2765 `HeadingStop-OneCharacter`** · head `4d3f6d7fc1c91bfa764fee16cd0f08af7b445a60` · S2-Build-2 · 3 Jan 2027 06:57 AEDT · for **S2-Acceptance** · off hold by the Platform Admin in my chat, 06:54 · on today's main, now migration 20261217231124; the change itself is the one of 31 December · rolled-back database test passed (53349860389); GitHub checks and the dry run are running · two cases: Okanagan College "#", Sydney "2" · the reader container gets its part only with the next image, which is not built here
+- **`FeeYear-RunningAcademicYear` is not in his answer.** I asked for three, he named two. I open nothing for it until he does
