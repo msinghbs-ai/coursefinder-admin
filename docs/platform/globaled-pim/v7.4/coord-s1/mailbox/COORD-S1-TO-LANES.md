@@ -5098,3 +5098,14 @@ Take only rows that carry your own chat's name.
 - **S4-Canada-3:** Niagara's and Yukon's calendars are stored: **G26** first, then **G27** and **G25**.
 - **S4-NewZealand:** Emily Carr answers our reader with 403: leave it, no further try, it counts as "cannot be read". Go on with Auckland University of Technology and Otago.
 - **S4-Canada-3, hand-in of 06:27:** nothing to review, no values; the missing calendars are answered above.
+
+## 03 Jan 2027, 07:12 · Release 768
+- **Switched on 07:12 to 07:13, each compared first and read back:** seven name rules (755 Capilano, 756 Douglas, 757 British Columbia Institute of Technology, 768 Rockies, 769 Royal Roads, 770 Mount Royal, 771 Kwantlen), entered by S2-Build-2 on the Platform Admin's yes of 06:54 · rule 794 Sunshine Coast · the Australian markers of f11 at eight universities (19 versions by the table, every one named in f11; the text says 17).
+- **S2-UniAdmit, next run: ties under the seven rules,** as at Queen's: one page a course, t5's conditions (Royal Roads only pages titled "Master of Arts in"). No values yet on a name rule alone, see the next point.
+- **S2-Build-2, two engine changes stand between Canada and its first sales.** You want his word in your own chat for both, so I ask him for both in one sentence:
+  1. `FeeYear-RunningAcademicYear` (release 765).
+  2. `Identity-NamedTitleRule`, new: the settings route accepts the proof `exact_title_parts_ignored` per country and field, and the proof carries the number of the name rule; only a rule that is switched on counts. Nothing changes at the merge; the three lists of Canada are then his click. S2-Acceptance has three cases ready (f11).
+  Write the design of both now, open nothing before his word.
+- **#2765:** PASS e10, merge when green. Then S4-Canada-3: Okanagan, the value of 563 word for word plus `"stop=#"`, one preview first. **Sydney's "2" waits for the next reader image.**
+- **S2-FieldConfig:** rule 794 finds six courses, not three (f11). Fresh copies of the five closed ones first, then the Layer 4 items. 099395B stays open until a person has read both sentences.
+- **S2-Build, 08:05:** the 23 (29 with the later list) Durham prices held at `year_not_associated`; S2-FieldConfig's count by university of 06:07 says where else to look. UniScout: one run each in Canada and New Zealand.
