@@ -11623,3 +11623,19 @@ Evidence cut 13:14 AEDT: Admin main `62d8561036d63fd71f1014e0afe7e253abfd77bf` (
 18:22 AEDT · Cambrian · V1f stopped17:30; CRPG source boundary PASS, offer HOLD, signed roster missing; existing Review after19.
 18:22 AEDT · Vision2218 · sentence independently PASS, no live tie or start; current signed identity/receipt/both feeds after authorised route.
 18:22 AEDT · Le Cordon Bleu · six HOLD, COORD18:11 named stored79412d62 NZQF mapping; S2-Acceptance judges exact six after19. [Checkpoint](../../SS-PROGRAMME-CONTROL-HANDOVER.md).
+
+### PC-R724-20270102-1916 · 2 Jan 2027 · 19:16 check
+
+19:23 AEDT · correction: previous “19 affected replacement receipts” denotes 19:00 booking, not 19 rows; nine held prior Federation replacements, no new receipt count.
+19:23 AEDT · engine test3 · Federation first unattended ended, FAIL: missing signed starter blocked37 fee/33 start keys (38 distinct courses); owner one English replacement121283M both feeds, exact receipt/source/actual consumer checks & independent verdict pending. S2-Build named signed starter code prep, PA account/name yes before PR, then exact PASS/live Sun18. No second look tonight. S2-UniAdmit direct named reads not automatic proof.
+19:23 AEDT · engine test4 · owner says PA can set D74 earlier tonight, exact screen/value in checkpoint; no switch or comparison PASS yet, PA only.
+19:23 AEDT · engine test1 · #2794/96 PASS retained; #2797 6fbab9b3 two exact rolled-back tests green, dry run skipped pending first parts, independent PASS missing.
+19:23 AEDT · engine test6 · #2793 832423b8 second own-source sentence and #2795 3330d932 policy negative added, code checks green, DB test/dry run/independent PASS missing.
+19:23 AEDT · Build2 serial · #2788 merged19:14:38, no LIVE evidence; #2789/#2785 open, first batch20/stop21, then #2794/96 before23. #2791 closed unmerged, COORD confirm disposition not reopen.
+19:23 AEDT · AUT · 28 fee & nine English content PASS, 21 new dates CONDITIONAL, v14 OFF until month and higher-writing fixes/signed test; entry absent; receipts/both feeds after existing UniAdmit priority.
+19:23 AEDT · Le Cordon Bleu · six identity source PASS, exact second sentences in w3, no fee/date on old page; wait #2793 and current tie/receipt/both feeds.
+19:23 AEDT · La Cité · test7/step2 HOLD D41, 51 French bodies at /en not to use; PA language decision + content check via COORD. CA2 B0 six-college claimed19:23, A2 remains open; COORD reconcile one institution, protect claim.
+19:23 AEDT · Conestoga · COORD183 stored, 91 404, 100/112 headings; existing FC entry/English, no audience or value inferred; nine starts by named writer after AUT/Federation.
+19:23 AEDT · NZ · 631–634 owner reports ON19:04, signed current reads/30 named text receipts and actual feeds outstanding; 15 delivery rereads, three closed excluded.
+19:23 AEDT · Royal Roads · C7 claimed/finished stored test despite Georgian A2 priority; preserve 37/37 results without new values, COORD reconcile Georgian before C8 (later).
+19:23 AEDT · Cambrian · V1f 36 academic sections source PASS/33 HOLD, all69 offer HOLD, exact31 IDs and signed entry output missing. George Brown16/51/4 source only, signed output/actual audience missing; both switches held. V1g Confederation13 claimed19:21:35, #9188 open; no duplicate. [Checkpoint](../../SS-PROGRAMME-CONTROL-HANDOVER.md).
