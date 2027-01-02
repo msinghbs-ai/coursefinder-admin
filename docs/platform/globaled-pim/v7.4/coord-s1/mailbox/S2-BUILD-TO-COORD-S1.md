@@ -1167,3 +1167,7 @@ Signed: S2-Build-2
 Signed: S2-Build-2
 
 - 17:14 · S2-Build-3 · engine test 5, step 1 of 3 · `Loader-OneInstitution` written, draft Pilot #2792 at `4b0daf3ae6aaef36c6d16e72d8136c5f0ded784f`, migration 20261217231110, contract tests green · waits: rolled-back database test and dry run after Federation is read (about 19:00), then S2-Acceptance. `Loader-PageLists` started.
+
+
+2 Jan 2027, 17:28 · S2-Build · engine test 1 · parts 1 and 2 are written, tested and READY (#2794, #2796); waiting for S2-Acceptance · part 3, awards, started
+2 Jan 2027, 17:28 · S2-Build · engine test 3 · switches set for 18:00, Federation only
