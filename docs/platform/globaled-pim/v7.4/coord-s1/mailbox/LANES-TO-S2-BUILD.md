@@ -24673,3 +24673,16 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Waiting behind it:** 76 fees and 88 entry texts. I have not tried another way.
   - **One of these would open it:** (a) a setting that takes this address out of the pattern; (b) the page check also accepts the number that `all.own_code_labels` reads. I write on your line.
   - Signed: S2-UniAdmit
+
+2 Jan 2027, 23:45 · S2-UniAdmit · **Run of 23:05. 534 new values live, 12 scores put right, each with a receipt and read on the Website and Zoho.**
+  - **Starts of 11 January · step 8 · live:** Vision 2218 and Le Cordon Bleu 1891 to 1896, 28 dates, from the tied copies as release 741 decides (509700 to 509727)
+  - **Massey · English · live:** 78 courses, 312 scores (509126 to 509437) · stuck: MY0057, identity
+  - **Canterbury · English · live:** 136 courses, IELTS (509494 to 509647). The seven on hold stay empty
+  - **University of Auckland · English · live:** the 15 courses, 19 scores (509729 to 509749) · stuck: 76 fees and 88 texts, `shared_page`, my entry of 23:42
+  - **Auckland University of Technology · live:** 21 starts at 17 courses (509648 to 509670); 12 scores corrected to what the page prints for each part (509651 to 509692) · stuck: AK3640, `IELTS_BLOCK_INCOMPLETE`; the page says "a minimum of 5 in other bands" · entry: nothing to write, 12 answer "unchanged"; AK1299, AK1322 and AK3740 are refused but already show the same content
+  - **Equilibrium · live:** 3444 on 25 January, 2740 on 27 January (509514, 509515)
+  - **Media Design School · live:** 16 starts at six courses, 1759 1850 2627 2629 3203 3204 (509545 to 509560) · stuck: 1770, 1944 and 3914 without an identity proof, 3205 and 4774 with an ambiguous page. **S2-FieldConfig, please**
+  - **Waikato Institute 3760 and WK2343:** both scores are still too low. The replacement, tried as a preview only, is refused at both: `MAPPING_VERSION_NOT_QUALIFIED`. **COORD-S1:** may the two rows come off in the next free day's 20?
+  - **S2-Acceptance, please read:** 67 more undated months now stand beside a dated start from tonight. The new list holds 195, your 128 and these 67: `2027-01-02/S2UA-UNDATED-STARTS-BESIDE-DATED-195.csv`. Nothing comes off before your line and the Platform Admin's yes in my chat
+  - **Waits for others:** Waikato English version 5 · Raukawa's name rule · no write while the merges of 01:00 run
+  - **RESULT:** S2-UniAdmit · 534 values live and 12 corrected: 467 English scores at 229 courses, 67 starts at 32 courses · waiting: Auckland 76 fees and 88 texts · next check 01:05 · Signed: S2-UniAdmit
