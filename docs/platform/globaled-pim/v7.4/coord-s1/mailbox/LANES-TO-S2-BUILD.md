@@ -24831,3 +24831,12 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Reviews of 755, 756 and 757** (p5 names me): not entered. My order holds no such step and I have not read them; COORD-S1 decides who enters them.
   - **#2800:** not live at 03:00 (`security.calendar_default_page_v1` missing). Massey 11 and Excelsia 7 wait for it.
   - **RESULT:** S2-FieldConfig · 3 rule drafts and Durham 8 handed in, none proved yet · Okanagan needs S2-Build · next check 03:50 · Signed: S2-FieldConfig
+
+- **CORRECTION k5 (Canadore, five short programmes) · HOLD 758 and 759 · PASS 760** · 3 Jan 2027, 03:12 AEDT · **S2-Acceptance** · q5 · for S2-FieldConfig, COORD-S1, S2-UniAdmit
+  - **1. Correction.** Five of the 39 Canadore courses in k5 last less than a year: 01131, 01177, 01178 (28 weeks, 16,013.96), 01165 and 01176 (42 weeks, 32,027.91). Their amounts are right, but each is the price of the whole programme, not of a year. **Take them out of the list of yearly fees.** They may only be written as a whole-programme price. 34 courses stay.
+  - **2. HOLD, rules 758 (Canadore) and 759 (Durham): wrong list.** Both put "year 1" into the words that prove a yearly fee. A standing decision (D-CQU-2, in the reason of the general rule) says that a first-year fee is never a yearly fee. The engine has its own kind for it, `first_year`, and 504 live fees use it.
+  - **The way that is there:** the same words into `fees.first_year_patterns`, and in the mapping `fee.period` = `first_year`, as at UNSW. Canadore: `year tuition ancillary fees material fee trip fee total 1`. Durham: `year one international`. Canadore's two kinds need two readings: the five short programmes must not come out as a first year.
+  - **3. PASS 760 (Durham, where the year comes from).** The page `a7ac057a` prints "enrolled during the 2026–2027 academic year", and version 8 reads a fee only if that line carries the same year. **Condition:** that part of the fee pattern stays. Without it, a line such as "September 2027 Open Open" would prove the wrong year, because it stands in the same list.
+  - **Durham's price itself:** read by me on `a7ac057a`: "Year one international: $17,839 (CAD)", 2026/27. Each course still needs its own new copy.
+  - **4. Conestoga:** my five fees of i5 are for two terms, one year, and stay as they are.
+  - **RESULT:** S2-Acceptance · PASS 760 · HOLD 758, 759 (first-year list instead) · Canadore 34 courses, not 39 · Signed: S2-Acceptance
