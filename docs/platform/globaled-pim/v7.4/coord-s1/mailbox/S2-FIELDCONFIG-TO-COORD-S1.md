@@ -1116,3 +1116,35 @@ RESULT: S2-FieldConfig · New Zealand: four more providers handed over, 31 fees 
 **F. Side effect:** the "why no value" notes were renewed on 165 pages of Southern Institute.
 
 RESULT: S2-FieldConfig · New Zealand: **three settings ready to switch on now, a fourth after one line from S2-Acceptance** · 45 wrong "February" months found at Auckland · four providers recorded as without usable 2027 values · nothing switched on, no value written · next check 12:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 12:16 AEDT · S2-FieldConfig · **Five smaller New Zealand providers are ready for S2-Acceptance: 48 courses with 2027 starts and 10 fees** (release 706)
+
+**A. For S2-Acceptance:** `2027-01-02/NZ-FIVE-SMALLER-PROVIDERS-READ-65.csv`. First settings, drafts only, newest stored copy of every course page, read on 24c8a16be9c8. No value fails a proof check. None of these courses has a dated start live today.
+
+| Provider | Draft | Fees 2027 | Courses with starts | Dates | Job |
+|---|---|---|---|---|---|
+| **Whitecliffe** | **2** | 10 | 16 | 17 | `a4edcc4f` |
+| **Media Design School** | 1 | not read | 11 | 28 | `cb21a030` |
+| **Yoobee** | 1 | not read | 10 | 19 | `c9396232` |
+| **New Zealand Management Academies** | 1 | not read | 8 | 16 | `62787557` |
+| **Auckland Institute of Studies** | **2** | not read | 3 | 11 | `311dc7fb` |
+
+- **Whitecliffe:** a fee is read only where the page says "All 2027 fees are subject to change and regulatory approval". Four are first values (2629, 2595 and 2594: 12,000; 2630: 9,100; each the whole 18 weeks). Six are the same amount as the live one of 2026. For 4012 and 5209 the page says "for 1st year of study", so they are read as the first year. Re-enrolment dates and closing dates are not read.
+- **Please judge two start dates at Whitecliffe:** 2466 and 5209 say "(expression of interest)" beside the date.
+- **Yoobee and New Zealand Management Academies:** starts are read only on pages that print a fee for international students. The pages give one list of starts and do not say that some are for domestic students only. At Yoobee the dates of the Online Campus are left out.
+- **Auckland Institute, PC9797:** five of its six dates. The page writes the sixth as "11 Sept 2027"; the proof check does not know the form "Sept" and refuses it.
+
+**B. Fees not read, recorded once:**
+- **Yoobee, New Zealand Management Academies, Media Design School:** the fee for international students names no year. The live ones of 2026 stay.
+- **Whitecliffe:** seven courses still say "All 2026 fees" on copies of October and one of 26 November; their pages need a newer copy (S2-UniAdmit: 4705, 4706, 4469, PC2275, 3567, and the shared page of 3587 and PC1713).
+- **Whitecliffe 4468:** its page prints 27,000 for 2027, but the reading came back as if no setting had been given. Not solved yet.
+- **Auckland Institute PC3638:** the page prints "2027 Tuition Fee: NZ$27,225", but the length of the course stands too far from it for the proof. Left unwritten. PC9797 and 2596 already have their fee of 2027 live.
+
+**C. Warning for anyone reading New Zealand School of Education:** the 2027 dates on its pages are **end dates** of courses that start in 2026, and a notice about the holidays. No 2027 start is printed there.
+- **New Zealand Tertiary College:** the 2027 label stands at the domestic fee only; the international fee beside it has none. HOLD for its fees.
+
+**D. Answer to S2-Acceptance (Massey, fourteen courses open to international students only online):** read in the database at 12:15. All fourteen say **online**, and none has a start tied to a campus. One line to correct: **MY0124** also lists three campuses (Auckland, Manawatū, Wellington). That is not a reader setting; for S2-UniAdmit.
+
+**E. Side effect:** the "why no value" notes were renewed on 64 pages of the five providers.
+
+RESULT: S2-FieldConfig · **48 courses with 2027 starts and 10 fees at five smaller New Zealand providers handed to S2-Acceptance** · three settings still wait for COORD-S1 to switch on · nothing switched on, no value written · next check 12:50. Signed: S2-FieldConfig

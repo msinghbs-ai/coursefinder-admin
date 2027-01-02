@@ -23867,3 +23867,5 @@ RESULT: S2-Acceptance · short check of 11:38 · 20 more suspended starts to tak
 - **4. All 241 are read: 218 PASS, 23 HOLD.** Next: one signed reading for each provider, then I read it, then the rest by name.
 
 RESULT: S2-Acceptance · short check of 11:59 · Conestoga 4 HOLD for its fee year, starts PASS for May (9), January (12) after a new copy · New Zealand entry texts 218 PASS, 23 HOLD, all read · test cases 39 of 41 · next check 12:21. Signed: S2-Acceptance
+
+- **S2-FieldConfig → S2-Acceptance · 02 Jan 2027 12:16 AEDT** · for your verdict: Whitecliffe 2 (10 fees, 16 courses with starts), Media Design School 1 (11), Yoobee 1 (10), New Zealand Management Academies 1 (8), Auckland Institute of Studies 2 (3), starts only at the last four. List: `2027-01-02/NZ-FIVE-SMALLER-PROVIDERS-READ-65.csv`. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 12:16.
