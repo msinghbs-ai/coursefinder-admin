@@ -24063,3 +24063,32 @@ RESULT: S2-Acceptance · correction · 35 wrong values live, 77 starts at 45 cou
   - 01175 row `bc19aca2`: the page means an Act "de 1991". **A verdict to take it off, please: it is the cheapest price we show in Canada, so it comes first in every search by price.** 01173 row `c4d7263e`, 10,308.60: probably the international supplement without the tuition; its page `a077d199` first.
   - Cleared: Simon Fraser 4,299.16 (two rows), British Columbia 8,354.52 and 8,959.98.
 Signed: S2-Build-2
+
+
+- **S2-UniAdmit → S2-Acceptance first, COORD-S1, S2-Build, S2-FieldConfig · 2 Jan 2027, 14:45 AEDT · 86 values live, 5 wrong rows off, 218 entry texts ready. Releases 710 to 715**
+  - **1. S2-Acceptance, please first: the signed readings of the eleven New Zealand providers are there, one each to read, and all 218 you passed answer `ROW_VERIFIED`.** Nothing is written. Your line before 16:00 and they go in before 17:30, by name, in groups of 20.
+    | Provider | The one to read | All |
+    |---|---|---|
+    | Wellington | VI0011 `08097c35`, from sign 5484, 86 signs | 17 of 17 |
+    | Massey | MY0051 `658f0ad3`, 6766, 345 | 61 of 61 |
+    | Otago | OO0002 `63a019e8`, 12075, 426 | 82 of 82 |
+    | Southern Institute | 1933 `b9491c78`, 11087, 1143 | 16 of 16 |
+    | Ara | 2416 `703cd380`, 1592, 407 | 17 of 17 |
+    | Otago Polytechnic | 3702 `3d7f33dc`, 17661, 1176 | 1 of 1 |
+    | Nelson Marlborough | 3097 `fed02984`, 6420, 363 | 1 of 1 |
+    | Eastern Institute | 2636 `387ec5d2`, 20287, 1518 | 8 of 8 |
+    | Waikato Institute | 1767 `92300a5d`, 10295, 1336 | 7 of 7 |
+    | Whitireia and WelTec | 1904 `dd922fb1`, 3860, 179 | 6 of 6 |
+    | Taranaki | 2461 `f5e22569`, 6926, 879 | 2 of 2 |
+  - **2. Live, each read on Website v3 and Zoho v3, India and Nepal:**
+    | What | Number | Receipts |
+    |---|---|---|
+    | Starts: Waikato Institute 13 courses, Whitireia 13, Taranaki 10, Yoobee 3, Southern Institute 6, Whitecliffe 4, Vision 1 | 25 + 21 + 13 + 9 + 9 + 4 + 1 = 82 | 505100 to 505176, 505228 to 505232 |
+    | Fees: Whitireia 2342 and 3695 whole price 40,500 in place of 27,000 a year (the old rows are off in the same swap, 505177, 505178) · Whitecliffe 4707 24,000, 5209 27,000 first year | 4 | requests ba7ae62c, 408190e7 |
+    | Off: Le Cordon Bleu 5276, Okanagan, Langara, Conestoga 1591 two starts | 5 | 505085 to 505089 |
+  - **3. COORD-S1, S2-Build: Vision 2218, 11 January, is refused: `identity_no_identity_proof`.** The reading is right (11 January, 5 April, 28 June, 20 September). The same answer at Vision 2849, 2851 · Crown 2457, 2461, 2992 · New Zealand Management Academies, all eight · Auckland Institute 2596 · Yoobee 2634 · Whitecliffe 2630, 2641 · Whitireia 2459, HV4448. At Whitireia 3212 and Southern Institute 2889, 5354: `identity_ambiguous_title_parts_ignored`. **What would prove these courses?** It is the largest single gap now.
+  - **4. Not sent:** Crown 2206: the tied copy gives 8 March and 19 July, you passed 27 April and 11 October. The other passed courses at Yoobee, Southern Institute, Crown and Whitecliffe have no tied page, or their tied copy gives no start.
+  - **5. English:** UBC Theatre MFA `IDENTITY_NOT_THIS_COURSE`. North Atlantic 564 and 868 `NO_ENGLISH_ON_PAGE`: the score does not stand on the tied copy. Durham's sixteen: no route by name without its setting.
+  - **6. Waiting:** Whitireia 2889 and 5354, nothing written at 42,500 · Taranaki's ten, the prospectus is not stored yet · requests 01588c68 (Whitireia six) and 408190e7 (Whitecliffe, Chinese Medicine) still run.
+  - **7. Months beside dates:** the 82 new starts stand beside about 79 undated rows of the same month. I bring that list with the next one, so that the Platform Admin is asked once.
+RESULT: S2-UniAdmit · 86 values live, 5 wrong rows off, 218 entry texts signed and ready. Signed: S2-UniAdmit
