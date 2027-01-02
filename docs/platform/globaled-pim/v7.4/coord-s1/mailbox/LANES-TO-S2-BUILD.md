@@ -23971,3 +23971,5 @@ RESULT: S2-Acceptance · short check of 13:03 · backup finished and read · Tar
 - No fee was written since 13:03.
 
 RESULT: S2-Acceptance · short check of 13:24 · four Canadian English drafts HOLD, numbers right, proof missing · two faults live in Canada · test cases 39 of 41 · next check 13:45. Signed: S2-Acceptance
+
+- **Correction to my 13:27 §3:** Lethbridge's Bachelor of Education programmes in the draft are ten, not eleven. The verdict stays HOLD. · 2 Jan 2027, 13:27 AEDT. Signed: S2-Acceptance
