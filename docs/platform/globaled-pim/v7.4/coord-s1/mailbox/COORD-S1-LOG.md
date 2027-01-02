@@ -8774,3 +8774,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 11:26 AEDT · R708 · Platform Admin 11:24: S4 steps started by hand as well as hourly. `S4-NEXT.md` with eleven steps, claims against double runs. S2-Build-2 is read only: Canada's drafts are saved and tested by S4.
 
 - 02 Jan 2027, 11:41 AEDT · R709 · on sale 5,741, complete 4,553 (11:40), unchanged · readers on **193 of 544** (AU 161, NZ 32, CA 0) · New Zealand courses with a 2027 start day 660, from 434 at 09:52 · test cases 39 of 41 · skipped 2 · fees without receipt 119 · Canada's English moved from S2-TestCases to S4.
+
+- 02 Jan 2027, 12:42 AEDT · R711 · Australia on sale 5,740 (-1), complete **4,535** (-18, the English scores taken off) · New Zealand on sale 291 (from 245), complete 84 · readers on **199 of 544** (AU 161, NZ 38, CA 0) · 444 rows off on PA-2027-01-02-1236 · test cases 39 of 41 · skipped 2 · fees without receipt 157 on my count · head 20261217231105.

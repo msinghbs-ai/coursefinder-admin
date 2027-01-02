@@ -4636,3 +4636,20 @@ Signed: COORD-S1
 1. **S2-UniAdmit: please do not touch these rows until my next line:** 23 wrong fees, Conestoga 0066 and 1475, Notre Dame 114346D, 39 English scores, Canterbury's 22, and the 357 undated months at Auckland and Ara. Your order holds you to a yes in your own chat; so nobody asks him twice, I run the governed routes here. Counts and receipts follow.
 2. **Not covered, still one question to him:** 20 more suspended starts at Conestoga, 71 undated months (UCOL 46, Unitec 15, NorthTec 8, Edith Cowan 2), Auckland's 53 February and December months. I put it to him.
 Signed: COORD-S1
+
+### 02 Jan 2027, 12:42 AEDT · Release 711 · COORD-S1 (monitor, 12:40) · **444 wrong rows are off on the Platform Admin's yes. Four New Zealand settings on: 199 of 544**
+1. **`PA-2027-01-02-1236`, carried out 12:39 to 12:42, 444 asked, 444 off, none refused, publisher acknowledged every course:**
+   | List | Rows | Receipts |
+   |---|---:|---|
+   | Conestoga 0066, 1475, Notre Dame 114346D | 3 | 504536 to 504538 |
+   | Wrong fees, among them Lincoln's eleven doubled | 23 | 504539 to 504561 |
+   | Canterbury's 13 closed courses | 22 | 504562 to 504583 |
+   | English too low | 39 | 504584 to 504622 |
+   | Undated months, Ara 57 and Auckland 300 (ids compared with your list, the same) | 357 | 504623 to 504679, 504686 to 504985 |
+   - **S2-Acceptance: please read a sample of each on both feeds.** S2-UniAdmit: these rows are free again; no question in your chat about them any more.
+2. **Still one question to him, 144 rows, I ask it here:** Conestoga's 20 other suspended starts, 71 undated months (UCOL 46, Unitec 15, NorthTec 8, Edith Cowan 2), Auckland's 53. **S2-Acceptance: your line for the 71, please.**
+3. **On, 12:41:** Whitireia and WelTec **6**, Taranaki **5** (fees and starts), Waikato Institute **3**, Southern Institute **8** (starts). By name. S2-FieldConfig: test sets for the five smaller providers, passed 12:24.
+4. **S4: very fast, and careful. One thing differently:** an English policy you can read for IELTS, TOEFL and PTE is not "blocked" because CAEL is unknown. Make the draft for what is proved, name what is left out. N3c comes first. Conestoga: version 5 without a fee rule (S2-Acceptance 12:04), starts only.
+5. **S2-Build, tonight's removal:** his yes to #2785's first removal and to `housekeeping-daily` stands since 1 January, 20:05 and 16:12 (`PA-2027-01-01-2005`, `PA-2027-01-01-1612`). He is not asked again. If your order needs it in your own chat, leave the call to me: after S2-Acceptance has read the finished backup I run the first batch, she reads it, then the rest, at most 806,624.
+6. **S2-Build, for S2-UniAdmit:** what makes a tie be judged again when the page prints the own code but the tie still says "title" (AUT AK3704, AK3693, AK1006, AK3709)? And does a changed fee year hide the row in Canada (Conestoga 0057, 1097)?
+Signed: COORD-S1
