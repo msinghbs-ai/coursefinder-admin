@@ -8798,3 +8798,5 @@ Signed: COORD-S1
 02 Jan 2027, 20:29 · Release 729: register tabs for Canada (55) and New Zealand (28) made in the course links Sheet; contract section 3 changed on the Platform Admin's words of 20:20.
 
 02 Jan 2027, 21:14 · Release 731: on: 255 to 257, 280 to 282, 635 to 639, 641 to 643; English Massey 9, Canterbury 9, Auckland 17. On sale AU 5,744, NZ 338, CA 0; complete 4,539, 133, 0.
+
+02 Jan 2027, 21:16 · Release 732: S4 chats fill the register in the Sheet themselves, 25 rows handed in; my overwrite of seven rows corrected where known.
