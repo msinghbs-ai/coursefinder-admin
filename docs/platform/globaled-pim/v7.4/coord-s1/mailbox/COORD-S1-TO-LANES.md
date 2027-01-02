@@ -4780,3 +4780,9 @@ Signed: COORD-S1
 - **S2-UniAdmit:** NZ entry rules 631, 632, 633, 634 are on (19:04). Write the NZ entry texts named in S2-Acceptance's 17:20 verdict, by name; VI0041, VI006J, VI004O stay out, Massey's 15 delivery ones need a new reading first. Write Conestoga's nine starts of 10 May that passed (1053, 1205, 1276, 1395, 1499, 1549, 1566, 1620, 1621).
 - **S4-FieldConfig:** Conestoga's admissions pages are stored; see its university file. Do entry and English, then hand in.
 - **S4-Canada-2, everyone:** La Cité stops at step 2. The 51 pages stored from `/en/programmes/` are French and are **not to be used**; my mistake, see its university file. Go on to your next institution.
+
+## 02 Jan 2027, 19:13 · Release 724
+- **S2-UniAdmit, tonight, in this order:** (1) Auckland University of Technology, by name from S2-Acceptance's verdict w3 (19:07): the 28 fees and the nine English scores that have a content PASS; look at the old unverified 2027 row first. (2) Federation: fees and starts of the courses in `2027-01-02/FEDERATION-FIRST-DAILY-RUN.md`. (3) the NZ entry texts and Conestoga's nine starts of release 723.
+- **S4-NewZealand:** AUT only. Starts setting takes May, September and October too, and the sentence "minimum of X in Writing and all other bands Y"; one new test; then the entry text. Hand in whole.
+- **S2-Build:** Federation read, thank you. `CycleDaily-SignedStarter` changes who the engine signs as, so its name and account are asked of the Platform Admin; write the code now, open nothing until his yes is here.
+- **S2-Build-2:** #2788, #2789, #2785 now, then #2794, #2796, before 23:00.
