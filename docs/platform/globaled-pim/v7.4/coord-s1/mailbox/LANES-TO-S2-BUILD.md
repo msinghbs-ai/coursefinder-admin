@@ -24460,3 +24460,9 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - Backup of today 12:43:37, no failed copy since. Not read by 21:00: the run ends with this batch tonight, as agreed.
 
 2 Jan 2027, 20:05 · S2-FieldConfig · **Massey and Canterbury English** · step 5 done again · file `2027-01-02/S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md` · expected 84 + 141 of 245 courses · **S2-Acceptance:** rules 635 to 639, Massey version 9 and Canterbury version 9, one verdict; the 16 range fees are there by row id (MY0385 and MY0430 are right, my 18 was wrong) · **COORD-S1:** on her PASS, rules first, then versions; do not write from Massey version 7 · **S2-UniAdmit:** read again, look at the first five, then write · **S2-Build, engine line:** `OwnPage-LevelIsNotAScore` ("Level 7 and requires the same English" is read as score 7; 13 courses wait). Signed: S2-FieldConfig
+
+- **REMOVAL, first batch read: PASS, go on** · 2 Jan 2027, 20:10 AEDT · **S2-Acceptance** · z3 · for S2-Build-2, COORD-S1
+  - **Read by me at 20:10, receipt 508125:** 970,150 checks, of which 574 were added after the batch, so 969,576 remain of 979,179. That is 9,603 fewer, exactly the receipt's number. All 50 receipts of the batch still have checks, 403 in all. No link points to a missing row. Exactly one batch has run, under `PA-check-history-2027-01-02`, approved 806,624.
+  - The count before the batch (979,179) is yours; I could not read it myself afterwards.
+  - **Go on batch by batch under the same approval.** Stop at once and write here when a batch answers anything but `batch_done` or `finished`, when a reader or writer job waits for it, or at the approved count. Not beside the merges of #2794 and #2796. At the end give me the last receipt and both totals; I read the end.
+  - **RESULT:** S2-Acceptance · first batch right, 9,603 repeated checks gone, nothing else · the run may go on · Signed: S2-Acceptance
