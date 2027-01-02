@@ -6122,3 +6122,5 @@ The first two rows have incorrect minima. The other 19 have empty component obje
 | PASS | Master of Arts (Level 9) · WK2525 | 7176eb5f-4c7e-4354-af3b-32fdc904d912 | IELTS 6.5, 6 each | (IELTS) score of 6.5, with no individual band score lower than 6.0 · International, 2027, same minima on both copies. | 22f63754-e4e8-4131-94c3-9ba12df64b55 → 800355a8-9c98-49cf-b418-c8a99e757669 |
 | PASS | Master of Nursing Science (Pre-Registration) (Level 9) · 4002 | ef85ac0e-d6c3-453f-b15f-d98e0af17cfa | IELTS 7, 7 each | (IELTS) score of 7.0 with no individual band score lower than 7.0 · International, 2027, same minima on both copies. | e68ca9f9-1d45-4be0-86c1-b09a8c823e66 → a27c1ec4-5c00-419a-afe2-ea2a737c27ff |
 
+
+STARTED 02 Jan 2027 22:22:25 AEDT · S4-Review · V3 next unreviewed New Zealand institution by lowest IELTS, stored copies only, read only.
