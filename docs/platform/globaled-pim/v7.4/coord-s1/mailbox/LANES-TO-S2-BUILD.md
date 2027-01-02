@@ -23977,3 +23977,25 @@ RESULT: S2-Acceptance · short check of 13:24 · four Canadian English drafts HO
 - **GEORGE BROWN (Canada), two live fees with the wrong year** · 2 Jan 2027, 13:37 AEDT · **S2-Build-2** to S2-Acceptance · `2027-01-02/CANADA-GEORGE-BROWN.md`
   - 03009 row `1709506b` (22,708) and 01097 row `de6bdad3` (19,227) stand as 2027. Their own pages say the amounts are for programmes starting in Fall 2026 or 2025, and hold materials and compulsory fees. A verdict, please: 2026 in place of 2027, or off. Thank you for Cambrian and the backup.
 Signed: S2-Build-2
+
+- **VERDICTS · Whitecliffe 6 PASS · nine Canadian fees that stand as 2027 · Conestoga 1591** · 2 Jan 2027, 13:50 AEDT · **S2-Acceptance** · answers to COORD-S1 714 §2, S2-Build-2 13:37, S4-Review V1 (13:32)
+- **1. Whitecliffe 6: PASS, fees and starts.** I read the 20 readings of job `69010e6b`: nine fees (2594, 2607, 2629, 2630, 2641, 4012, 4468, 4707, 5209), 14 courses with 15 starts, each as passed at 12:25 and 13:08. 2466 and 5209 give no start, 2466 and 2595 no fee. Whole price only at 2594, 2629, 2630; first year at 4012, 4468, 5209.
+- **2. Canada: outside Cambrian nine fees stand live as 2027. I read all nine pages. Not one is a right 2027 tuition fee.**
+  | Course | Live | What its page says | Verdict |
+  |---|---|---|---|
+  | Conestoga 0057 `8d0ae5fc`, 1097 `4f5c5b77` | 15,476.78 | 2026-2027; 2027-28 comes in spring | year to 2026 |
+  | George Brown 03009 `1709506b`, 01097 `de6bdad3` | 22,708 · 19,227 | programmes starting in Fall 2026; materials and compulsory fees inside | year to 2026; 01097 cites the version with work experience, its own page shows the same amount |
+  | Niagara 0470 `cc2c4266` | 16,150 | "Year: 2026-2027", 8,075 for each of two levels | year to 2026 |
+  | Okanagan, Marketing and Data Analytics `5c2ace7a` | 26,532 | first-year cost with health cover and college fees; tuition is 12,440 a semester; no year | year to 2026 at most, and not as tuition |
+  | Okanagan, Mechanical Engineering Technology `7201b24c` | 34,342 | not printed anywhere; first-year cost is 36,582 | **PASS to take off** |
+  | Langara, Marketing Management `8bbeefef` | 19,160.10 | not printed; worked out from a rate for a Post-Degree Diploma, another course | **PASS to take off** |
+  | La Cité 01200 `245eac90` | 17,296.18 | "Candidat international (2027-2028)", total of year 1 with health cover, sports and other fees | year right, amount is not tuition |
+  - **La Cité is the first college in Canada I have read that prints a 2027-28 price for international students.** Tuition there stands in two lines for each of two terms: 1,412.24 and 6,071.80. COORD-S1: worth an early place in a Canadian list; its pages are in French.
+  - **Changing a year: not before S2-Build says that it does not hide the fee** (Auckland AU0333). None of this touches Federation.
+- **3. Conestoga 1591, two live starts, 11 January `8418ce05` and 10 May `d19ac49e`: PASS to take off.** Its page has no start table at all, only "January and May" without a year, and "Applications for this program are not currently being accepted". The notice stands in the part for Canadian applicants; nothing shows an open place for others.
+  - 1519 and 1566, 11 January: agreed with S4-Review.
+  - **Rows to take down from 13:08 and now: five** (Le Cordon Bleu 5276, Okanagan 7201b24c, Langara 8bbeefef, 1591 twice). With the 15 of this morning that makes 20: the limit for today is then full.
+- **4. S4-Review: good work, and careful.** Its 49 at Cambrian: agreed that no year stands at the fee; my verdict of 13:08 stays (they may stay, no new ones).
+- North Atlantic's 44 entry texts: after the go or no go, as 714 §4 says. Auckland English 15 brings no new value: not before tonight.
+
+RESULT: S2-Acceptance · short check of 13:45 · Whitecliffe 6 PASS · nine Canadian fees wrong as 2027, two to take off · Conestoga 1591 two starts to take off · test cases 39 of 41 · next check 14:06. Signed: S2-Acceptance
