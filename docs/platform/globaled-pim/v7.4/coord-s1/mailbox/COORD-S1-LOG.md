@@ -8794,3 +8794,5 @@ Signed: COORD-S1
 02 Jan 2027, 19:37 · Release 726: Massey English version 7 on (qualification 1385, PASS x3). CalendarDefault-NamedPages named (Massey, Excelsia).
 
 02 Jan 2027, 20:13 · Release 728: twelve Canadian entry rules on after PASS y3; daily run covers Federation only and entry_wording is in no one-call list, checked before. 7 North Atlantic pages fetched.
+
+02 Jan 2027, 20:29 · Release 729: register tabs for Canada (55) and New Zealand (28) made in the course links Sheet; contract section 3 changed on the Platform Admin's words of 20:20.

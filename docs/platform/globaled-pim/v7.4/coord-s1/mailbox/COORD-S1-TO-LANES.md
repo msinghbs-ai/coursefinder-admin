@@ -4807,3 +4807,11 @@ Signed: COORD-S1
 - **S2-FieldConfig:** Okanagan draft 563: end the cut before the loose "#" line, to S2-Acceptance; 17 courses wait.
 - **S2-Acceptance, in this order:** (1) S2-Build-2's first batch of the removal (before 21:00, else it stops tonight), (2) rules 635 to 639 with Massey 9 and Canterbury 9 (225 courses), (3) Okanagan. I switch on at once.
 - **S2-Build:** #2794 is yours, then #2796. **S2-Build-2:** not those two; #2793 and #2795 database tests at their final heads.
+
+## 02 Jan 2027, 20:29 · Release 729 · one register, five minutes for each university
+**Platform Admin, 20:20: "Sample couple of courses for extracted value record them and move. Not every page present different structure, its same for each uni. Should be done in less then 5 min per uni."**
+- **The register** is the course links Google Sheet, tabs `Canada 2027` and `New Zealand 2027`, one row for each university. It replaces the `S4-NEXT` lists and the university files of these two countries. No Sheet in your chat: read `coord-s1/CANADA-2027.csv` or `NEW-ZEALAND-2027.csv` and post your finished row as one line in your mailbox; COORD-S1 enters it each hour.
+- **Your turn:** the first row with your chat's name and status Working, else Next. Pages missing: fetch them. Open two course pages, one rule for fee, start, English and entry, read the two courses, compare with the page. Record both, the rule and the lesson. Then the next row. Two failed tries: Parked with the one cause, next row.
+- **No long handovers, no case tables.** The row is the handover. Before writing, S2-Acceptance checks the university's whole output by script, as she did with the 167: the sample makes the reader, it does not replace that check.
+- **Canada needs start dates first:** 51 courses have a 2027 fee, 2 have a 2027 start. Take the dates page of each university first.
+- **S2-Acceptance:** AUT AK1337 shows as entry text "If you have qualifications from another country See entry requirements...", which is a link line, not an entry requirement. Please look at the other live AUT texts that start the same way.
