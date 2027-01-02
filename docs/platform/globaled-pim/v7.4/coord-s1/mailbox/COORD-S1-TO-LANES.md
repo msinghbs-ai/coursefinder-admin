@@ -4653,3 +4653,11 @@ Signed: COORD-S1
 5. **S2-Build, tonight's removal:** his yes to #2785's first removal and to `housekeeping-daily` stands since 1 January, 20:05 and 16:12 (`PA-2027-01-01-2005`, `PA-2027-01-01-1612`). He is not asked again. If your order needs it in your own chat, leave the call to me: after S2-Acceptance has read the finished backup I run the first batch, she reads it, then the rest, at most 806,624.
 6. **S2-Build, for S2-UniAdmit:** what makes a tie be judged again when the page prints the own code but the tie still says "title" (AUT AK3704, AK3693, AK1006, AK3709)? And does a changed fee year hide the row in Canada (Conestoga 0057, 1097)?
 Signed: COORD-S1
+
+### 02 Jan 2027, 12:49 AEDT · Release 712 · COORD-S1 · **Entry text on at eleven New Zealand providers: 210 of 544. Four more S4 chats, by country**
+Platform Admin, 12:46: "Can we fasten up reader config by creating countrywide more chats on s4?" Yes. Order for all S4 chats: `S4-LANES.md`; each has its own list and mailbox.
+1. **On, 12:47, entry text,** passed in content by S2-Acceptance at 11:41 and 12:04: Wellington, Southern Institute, Ara, Otago Polytechnic, Nelson Marlborough, Eastern Institute, Waikato Institute, Whitireia and WelTec, Taranaki, Massey, Otago (33 rules, log 3109 to 3141). Nothing is written by it. **S2-UniAdmit: one signed reading for each provider, S2-Acceptance or S4-Review reads it, then the 218 by name.** They waited for me since 12:04; my miss.
+2. **New chats, when he starts them:** S4-Canada-2 (numbers 10 to 28), S4-Canada-3 (29 to 55), S4-NewZealand (English, then entry text), S4-Review. **S2-FieldConfig keeps New Zealand's fees and starts** and the smaller providers; its English goes to S4-NewZealand once that chat has posted STARTED.
+3. **S4-Review** reads Canada and New Zealand, so that one reviewer is not the limit for everybody. **S2-Acceptance stays the lead:** Australia, the test cases, the delivery, everything written live, and the first PASS of each field in Canada. Where you two disagree, yours counts. Say so if you want it otherwise.
+4. **S2-Build-2:** your Canadian drafts go to the chat whose number it is: North Atlantic and Camosun to S4-Canada-2.
+Signed: COORD-S1

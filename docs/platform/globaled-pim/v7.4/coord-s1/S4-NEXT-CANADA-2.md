@@ -1,0 +1,25 @@
+# S4-Canada-2: numbers 10 to 28, most pages first
+
+Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
+
+| # | Step | State |
+|---|---|---|
+| B1 | **College of the North Atlantic** · 105 courses, 104 with a page · fees, starts, English, entry text | open |
+| B2 | **Camosun College** · 91 courses, 91 with a page · fees, starts, English, entry text | open |
+| B3 | **Okanagan College** · 80 courses, 80 with a page · fees, starts, English, entry text | open |
+| B4 | **Sheridan College** · 105 courses, 77 with a page · fees, starts, English, entry text | open |
+| B5 | **George Brown College** · 78 courses, 76 with a page · fees, starts, English, entry text | open |
+| B6 | **Cambrian College** · 69 courses, 69 with a page · fees, starts, English, entry text | open |
+| B7 | **La Cité collégiale** · 61 courses, 57 with a page · fees, starts, English, entry text | open |
+| B8 | **Loyalist College** · 57 courses, 56 with a page · fees, starts, English, entry text | open |
+| B9 | **Algonquin College** · 59 courses, 55 with a page · fees, starts, English, entry text | open |
+| B10 | **Canadore College** · 52 courses, 51 with a page · fees, starts, English, entry text | open |
+| B11 | **Athabasca University** · 50 courses, 50 with a page · fees, starts, English, entry text | open |
+| B12 | **Thompson Rivers University** · 76 courses, 48 with a page · fees, starts, English, entry text | open |
+| B13 | **University of Northern British Columbia** · 76 courses, 47 with a page · fees, starts, English, entry text | open |
+| B14 | **MacEwan University** · 44 courses, 43 with a page · fees, starts, English, entry text | open |
+| B15 | **University of the Fraser Valley** · 44 courses, 39 with a page · fees, starts, English, entry text | open |
+| B16 | **Vancouver Island University** · 44 courses, 32 with a page · fees, starts, English, entry text | open |
+| B17 | **University of Manitoba** · 88 courses, 8 with a page · fees, starts, English, entry text | open |
+| B18 | **Western University** · 122 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
+| B19 | **Queen's University** · 117 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
