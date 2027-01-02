@@ -1,12 +1,12 @@
 #,University,Chat,Status,Step,Courses,With page,Fee 2027,"Fee, older year",Start 2027,English (IELTS),Entry,Recipe: fee,Recipe: start,Recipe: English,Recipe: entry,Pages used,Sample course 1,Sample course 2,Stuck on,Lesson,Updated,Provider ID
-1,Conestoga College,S4-FieldConfig,Working,4,270,264,0,7,2,0,0,"Draft: International tuition for 2 terms of the academic year the page names, which is one full-time year.",,"Draft: Graduate certificate IELTS 6.5 overall, no band less than 6.0; IT/engineering caveat; samples held.",,"English: https://www.conestogac.on.ca/international/apply-to-conestoga/admission-requirements
+1,Conestoga College,S4-FieldConfig,Done,4,270,264,0,7,2,0,0,"Draft: International tuition for 2 terms of the academic year the page names, which is one full-time year.",,"Draft: Graduate certificate IELTS 6.5 overall, no band less than 6.0; IT/engineering caveat; samples held.",,"English: https://www.conestogac.on.ca/international/apply-to-conestoga/admission-requirements
 Financial Technology evidence: 556db3b5-29c9-4e65-a2f6-eca6bd1be9ea
 Information Technology Project Management evidence: 004954da-05f1-4533-aa7a-e086b1161736","Financial Technology (1519)
 English: held — course page prints no threshold; central policy is 6.5/no band below 6.0; IT/engineering caveat
 https://www.conestogac.on.ca/fulltime/financial-technology","Information Technology Project Management (1566)
 English: held — course page prints no threshold; central policy is 6.5/no band below 6.0; IT/engineering caveat
 https://www.conestogac.on.ca/fulltime/information-technology-project-management",Entry and fee rules not done yet; central English policy says IT and engineering may ask more,Entry text stands on <course page>/admissions. Never apply the general English score to IT or engineering.,"2 Jan 2027, 21:20",7b35d38d-08da-4aec-9110-c60e29dc0b45
-2,College of the North Atlantic,S4-Canada-2,Working,7,105,104,0,68,0,13,9,,"Dates page: winter semester starts 4 Jan 2027, spring 10 May 2027.",On,"On: from ""Admission Requirements"" to ""Courses""","dates: https://www.cna.nl.ca/mycna/supports/academic-dates
+2,College of the North Atlantic,S4-Canada-2,Done,7,105,104,0,68,0,13,9,,"Dates page: winter semester starts 4 Jan 2027, spring 10 May 2027.",On,"On: from ""Admission Requirements"" to ""Courses""","dates: https://www.cna.nl.ca/mycna/supports/academic-dates
 fees: https://www.cna.nl.ca/admissions/international/tuition-fees
 English: https://www.cna.nl.ca/program/medical-laboratory-technology","Architectural Engineering Technology (7A7)
 Fee: CAD 9,370, 2026, indicative_annual
@@ -19,7 +19,7 @@ Start: not held
 English: not held
 Entry: Eligibility for direct admission to Year-4 of the Bachelor of Applied Information Technology: Artificial Intel...
 https://www.cna.nl.ca/program/bachelor-of-applied-information-technology-artificial-intelligence-and-machine-learning",47 entry texts need the newer page copies,Always cut from the newest copy: the college changed its wording in December.,"2 Jan 2027, 20:25",4812a855-4fbc-43ce-9029-137c80327361
-3,Camosun College,S4-Canada-2,Working,3 to 5,91,91,0,5,0,12,34,Draft: International whole-programme tuition only. The effective September year is the starting year.,,,"On: from ""Admission requirements"" or ""Admissions and fees"" to ""Contact Admissions Advisors"" or ""Ready to get started?""","dates: https://camosun.ca/registration-records/registration/important-dates-and-deadlines
+3,Camosun College,S4-Canada-2,Done,3 to 5,91,91,0,5,0,12,34,Draft: International whole-programme tuition only. The effective September year is the starting year.,,,"On: from ""Admission requirements"" or ""Admissions and fees"" to ""Contact Admissions Advisors"" or ""Ready to get started?""","dates: https://camosun.ca/registration-records/registration/important-dates-and-deadlines
 English: https://camosun.ca/international/english-proficiency
 fees: https://camosun.ca/international/tuition-fees
 entry: https://camosun.ca/international/international-admissions/admission-requirements-international-students","Business Administration Certificate
@@ -33,7 +33,7 @@ Start: not held
 English: not held
 Entry: One of: C+ in English 12 C in English 12 Camosun Alternative And all of: Electronic submission of the followin...
 https://camosun.ca/programs-courses/comics-graphic-novels-certificate",Starts and English left; no 2027/28 fee printed yet,"Entry text runs from ""Admission requirements"" to ""When you apply you will need to submit proof"". Same on every course page.","2 Jan 2027, 21:20",30f2a374-62e8-4be5-81fd-b94f033ea937
-4,Okanagan College,S4-Canada-2,Working,5,80,80,1,27,0,5,0,Draft: Only a dated first-year tuition line under International students. Never the first-year cost including compulsory fees or a domestic table.,"2027-28 schedule, marked tentative: 8 Sep 2027.",,,"dates: https://www.okanagancollege.ca/office-of-the-registrar/important-dates
+4,Okanagan College,S4-Canada-2,Done,5,80,80,1,27,0,5,0,Draft: Only a dated first-year tuition line under International students. Never the first-year cost including compulsory fees or a domestic table.,"2027-28 schedule, marked tentative: 8 Sep 2027.",,,"dates: https://www.okanagancollege.ca/office-of-the-registrar/important-dates
 fees: https://www.okanagancollege.ca/international/international-tuition-and-fees
 English: https://www.okanagancollege.ca/programs/english-language-certificate","Marketing and Data Analytics Post-Baccalaureate Diploma
 Fee: CAD 26,532, 2027, indicative_annual
@@ -46,7 +46,7 @@ Start: not held
 English: IELTS 7
 Entry: not held
 https://www.okanagancollege.ca/programs/access-to-practical-nursing-diploma","17 entry texts end with a loose ""#""","The page's link mark ""#"" ends up in the text. Stop before that line.","2 Jan 2027, 20:25",5b6ad653-99f7-4347-a56e-f0d2928bd34d
-5,Sheridan College,S4-Canada-2,Working,8,105,77,0,4,0,1,45,"Draft: Only explicit standalone international annual tuition in CAD, starting year only. No bundled two-semester estimates.",Calendar page: 3 May 2027. September 2027 not printed yet.,,"On: from ""Program eligibility"" to ""Applicant selection"" or ""Portfolio""","dates: https://www.sheridancollege.ca/admissions/academic-calendar/term-start-and-end-dates
+5,Sheridan College,S4-Canada-2,Done,8,105,77,0,4,0,1,45,"Draft: Only explicit standalone international annual tuition in CAD, starting year only. No bundled two-semester estimates.",Calendar page: 3 May 2027. September 2027 not printed yet.,,"On: from ""Program eligibility"" to ""Applicant selection"" or ""Portfolio""","dates: https://www.sheridancollege.ca/admissions/academic-calendar/term-start-and-end-dates
 entry: https://www.sheridancollege.ca/admissions/international/prospective-students/admission-requirements
 fees: https://www.sheridancollege.ca/programs/architectural-technology
 English: https://www.sheridancollege.ca/programs/pharmacy-technician","Advertising and Marketing Communications – Management
@@ -68,7 +68,7 @@ Start: not held
 English: IELTS 6.5
 Entry: not held
 https://cat.georgiancollege.ca/programs/ccni/",,"Fee page gives ranges only, no price for one course","Course pages sit on a second address, cat.georgiancollege.ca, which the site map does not return. Main site has the dates page.","2 Jan 2027, 20:25",6c7c4d60-18c0-4fe7-9428-6f911c475dac
-7,University of British Columbia (UBC),S4-FieldConfig,Next,2 to 4,575,346,0,275,0,539,0,,,"Draft: Vancouver undergraduate only. Winter 2027/28, single sitting from 1 Jan 2025.",,"fees: https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-english
+7,University of British Columbia (UBC),S4-FieldConfig,Done,2 to 4,575,346,0,275,0,539,0,,,"Draft: Vancouver undergraduate only. Winter 2027/28, single sitting from 1 Jan 2025.",,"fees: https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-english
 English: https://you.ubc.ca/applying-ubc/requirements/english-language-competency/","Adult Learning and Education: Master of Education (MEd) - UBCV
 Fee: CAD 17,716, 2026, annual
 Start: not held
@@ -80,7 +80,7 @@ Start: not held
 English: IELTS 6.5
 Entry: not held
 https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-education-adult-learning-global-change",,,"2 Jan 2027, 20:25",175462f3-59ea-4370-9c80-e7a06b100137
-8,University of Alberta,S4-FieldConfig,Next,2 to 4,379,222,0,0,0,323,0,,,Draft: English-speaking undergraduate programmes only. No IELTS One Skill Retake.,,English: https://www.ualberta.ca/en/admissions/how-to-apply/admission-requirements/language-requirements/index.html,"Bachelor of Arts (Augustana Faculty) Psychology and Mental Health
+8,University of Alberta,S4-FieldConfig,Parked,2 to 4,379,222,0,0,0,323,0,,,Draft: English-speaking undergraduate programmes only. No IELTS One Skill Retake.,,English: https://www.ualberta.ca/en/admissions/how-to-apply/admission-requirements/language-requirements/index.html,"Bachelor of Arts (Augustana Faculty) Psychology and Mental Health
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
@@ -91,7 +91,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.ualberta.ca/en/undergraduate-programs/bachelor-of-arts-sport-exercise-science.html",,,"2 Jan 2027, 20:25",db436563-4650-4820-bd76-0695afcc953d
-9,University of Lethbridge,S4-FieldConfig,Next,2 to 4,199,164,0,0,0,184,0,,,"Draft: Undergraduate, non-exchange only. Both overlapping published sessions print identical scores.",,English: https://www.ulethbridge.ca/ross/admissions/elp,"Bachelor of Arts Agricultural Studies
+9,University of Lethbridge,S4-FieldConfig,Done,2 to 4,199,164,0,0,0,184,0,,,"Draft: Undergraduate, non-exchange only. Both overlapping published sessions print identical scores.",,English: https://www.ulethbridge.ca/ross/admissions/elp,"Bachelor of Arts Agricultural Studies
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
@@ -102,7 +102,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.ulethbridge.ca/future-student/program/agricultural-studies",,,"2 Jan 2027, 20:25",b509ab5c-87b2-4040-8385-d1ce610c7263
-10,Simon Fraser University (SFU),S4-FieldConfig,Next,2 to 4,208,154,0,4,0,74,0,,,Draft: Keep all filled and conflicting scores on hold. Undergraduate level specification only.,,"fees: https://www.sfu.ca/sca/programs/ma.html
+10,Simon Fraser University (SFU),S4-FieldConfig,Parked,2 to 4,208,154,0,4,0,74,0,,,Draft: Keep all filled and conflicting scores on hold. Undergraduate level specification only.,,"fees: https://www.sfu.ca/sca/programs/ma.html
 English: https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html","Actuarial Science: Bachelor of Science Degree (BSc)
 Fee: not held
 Start: not held
@@ -114,7 +114,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 http://www.sfu.ca/students/calendar/2026/fall/programs/anthropology/major/bachelor-of-arts.html",,,"2 Jan 2027, 20:25",d47b6006-396a-4785-b2ae-15186c3e7709
-11,University of Victoria,S4-FieldConfig,Next,2 to 4,234,147,0,1,0,193,0,,,Draft: Graduate minima only. Departmental requirements override.,,"fees: https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/music-bmus.php
+11,University of Victoria,S4-FieldConfig,Parked,2 to 4,234,147,0,1,0,193,0,,,Draft: Graduate minima only. Departmental requirements override.,,"fees: https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/music-bmus.php
 English: https://www.uvic.ca/graduate/admissions/language-proficiency/index.php","Music: Bachelor of Music Degree (BMus)
 Fee: CAD 37,576, 2026, annual
 Start: not held
@@ -126,7 +126,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/nursing-cred/advanced-practice-leadership-apl.php",,,"2 Jan 2027, 20:25",98e591df-d272-481e-9054-2b85a66261be
-12,Durham College,S4-FieldConfig,Next,2 to 4,144,138,0,0,0,32,0,Draft: No fee pattern. The page carries a Domestic / International switch and does not say which one its amounts are for.,,Draft: Keep all filled and conflicting scores on hold. International table only.,,"entry: https://durhamcollege.ca/info-for/international/study-dc/admission-requirements
+12,Durham College,S4-FieldConfig,Parked,2 to 4,144,138,0,0,0,32,0,Draft: No fee pattern. The page carries a Domestic / International switch and does not say which one its amounts are for.,,Draft: Keep all filled and conflicting scores on hold. International table only.,,"entry: https://durhamcollege.ca/info-for/international/study-dc/admission-requirements
 English: https://durhamcollege.ca/admissions/english-language-proficiency-requirement","Accounting – Business – Transfer to Ontario Tech University Bachelor of Commerce (Hons) (107131)
 Fee: not held
 Start: not held
@@ -138,7 +138,7 @@ Start: not held
 English: IELTS 6, parts 5.5
 Entry: not held
 https://durhamcollege.ca/programs/addictions-and-mental-health",,,"2 Jan 2027, 20:25",c79c40ee-0939-4e2e-b9b3-b4e2d772e667
-13,George Brown College,S4-Canada-2,Next,4,78,76,0,12,0,3,0,"Draft: CAD annual tuition alone. Require the starting year in the linked footnote, not a tab, the year the fee might change, or a bundle of materials and ancillary fees.",,Draft: Own course pages only. Both have Fall 2027 international Open.,,"entry: https://www.georgebrown.ca/international/future-students/admission-requirements
+13,George Brown College,S4-Canada-2,Parked,4,78,76,0,12,0,3,0,"Draft: CAD annual tuition alone. Require the starting year in the linked footnote, not a tab, the year the fee might change, or a bundle of materials and ancillary fees.",,Draft: Own course pages only. Both have Fall 2027 international Open.,,"entry: https://www.georgebrown.ca/international/future-students/admission-requirements
 English: https://www.georgebrown.ca/apply/admission-requirements/english-proficiency
 fees: https://www.georgebrown.ca/international/tuition-fees-related-costs","Honours Bachelor of Commerce (Digital Marketing) (03013)
 Fee: CAD 22,439, 2026, annual
@@ -151,7 +151,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.georgebrown.ca/programs/honours-bachelor-of-commerce-financial-services-program-b302",Entry rule cuts no text yet: the heading comes twice,"Read the International column for open terms, never the domestic one.","2 Jan 2027, 20:25",dc671c35-5660-48ff-bb3b-31be971c0d9f
-14,Cambrian College of Applied Arts and Technology,S4-Canada-2,Next,4,69,69,49,0,0,68,0,"Draft: CAD international tuition only with explicit starting year in fee section. Exclude undated estimated first year cost, projections, domestic prices and ancillary fees.",,"Draft: Exact course and credential, international only. Undated table.",,"dates: https://cambriancollege.ca/admissions/academic-planning/academic-schedule
+14,Cambrian College of Applied Arts and Technology,S4-Canada-2,Parked,4,69,69,49,0,0,68,0,"Draft: CAD international tuition only with explicit starting year in fee section. Exclude undated estimated first year cost, projections, domestic prices and ancillary fees.",,"Draft: Exact course and credential, international only. Undated table.",,"dates: https://cambriancollege.ca/admissions/academic-planning/academic-schedule
 English: https://cambriancollege.ca/admissions/international-admissions/english-requirements
 fees: https://cambriancollege.ca/programs/electromechanical-engineering-technician-mechatronics","Addictions and Mental Health (2831)
 Fee: CAD 19,685, 2027, annual
@@ -164,7 +164,7 @@ Start: not held
 English: IELTS 6, parts 5.5
 Entry: not held
 https://cambriancollege.ca/programs/animation-diploma",No proof on the page that the course is open to international students,"""International Student Admissions"" is a link to advice, not an offer.","2 Jan 2027, 20:25",e924fe06-feb7-472b-9035-4ccebdf9fe67
-15,Loyalist College,S4-Canada-2,Next,2 to 4,57,56,0,12,0,0,0,,,,,fees: https://loyalistcollege.com/program/child-and-youth-care/,"Child and Youth Care (1938)
+15,Loyalist College,S4-Canada-2,Done,2 to 4,57,56,0,12,0,0,0,,,,,fees: https://loyalistcollege.com/program/child-and-youth-care/,"Child and Youth Care (1938)
 Fee: CAD 15,900, 2025, annual
 Start: not held
 English: not held
@@ -175,7 +175,7 @@ Start: not held
 English: not held
 Entry: not held
 https://loyalistcollege.com/program/construction-engineering-technician/",,,"2 Jan 2027, 20:25",6907453a-faa4-4c60-bc64-e2f2ea476a15
-16,Algonquin College,S4-Canada-2,Next,2 to 4,59,55,0,0,0,48,0,,,,,English: https://www.algonquincollege.com/ppsi/program/community-and-justice-services/,"Accounting (6000X07PAO)
+16,Algonquin College,S4-Canada-2,Parked,2 to 4,59,55,0,0,0,48,0,,,,,English: https://www.algonquincollege.com/ppsi/program/community-and-justice-services/,"Accounting (6000X07PAO)
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
@@ -186,7 +186,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.algonquincollege.com/online/program-info/addictions-and-mental-health/",,,"2 Jan 2027, 20:25",4682bc05-a9de-44bb-ae66-ad02c9717a2d
-17,Canadore College,S4-Canada-2,Next,2 to 4,52,51,0,14,0,2,0,,,,,"fees: https://www.canadorecollege.ca/programs/aviation-fundamentals
+17,Canadore College,S4-Canada-2,Parked,2 to 4,52,51,0,14,0,2,0,,,,,"fees: https://www.canadorecollege.ca/programs/aviation-fundamentals
 English: https://www.canadorecollege.ca/support/admissions/english-language-proficiency-requirements","Bachelor of Computer Science-Software Development (03004)
 Fee: CAD 19,052, 2026, annual
 Start: not held
@@ -198,7 +198,7 @@ Start: not held
 English: not held
 Entry: not held
 https://www.canadorecollege.ca/programs/aircraft-structural-repair-technician",,,"2 Jan 2027, 20:25",425b1fad-a4ef-4a21-8590-c7fa9b671107
-18,Athabasca University,S4-Canada-2,Next,2 to 4,50,50,0,39,0,48,0,,,,,"dates: https://www.athabascau.ca/calendar/undergraduate/general-information/important-dates.html
+18,Athabasca University,S4-Canada-2,Done,2 to 4,50,50,0,39,0,48,0,,,,,"dates: https://www.athabascau.ca/calendar/undergraduate/general-information/important-dates.html
 fees: https://www.athabascau.ca/calendar/undergraduate/fees-refunds-and-financial-assistance/students-outside-canada.html
 English: https://www.athabascau.ca/calendar/graduate/additional-information/english-language-proficiency-requirements.html","Bachelor of Arts 3 Yr English
 Fee: CAD 17,075, 2026, annual
@@ -211,7 +211,7 @@ Start: not held
 English: IELTS 6
 Entry: not held
 https://www.athabascau.ca/programs/summary/bachelor-of-arts-in-french.html",,,"2 Jan 2027, 20:25",e450a320-27d7-4ca2-8ad6-cafa266df869
-19,Thompson Rivers University,S4-Canada-2,Next,2 to 4,76,48,0,4,0,2,0,,,,,"English: https://www.tru.ca/truworld/future-students/english-requirements.html
+19,Thompson Rivers University,S4-Canada-2,Done,2 to 4,76,48,0,4,0,2,0,,,,,"English: https://www.tru.ca/truworld/future-students/english-requirements.html
 entry: https://www.tru.ca/future/admissions/international/admission-requirements.html
 fees: https://www.tru.ca/current/enrolment-services/tuition/graduate-tuition-calculation.html","Data Science: Master of Science (MScDS)
 Fee: CAD 40,512, 2026, indicative_annual
@@ -224,7 +224,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.tru.ca/programs/catalogue/master-of-science-in-environmental-science.html",,,"2 Jan 2027, 20:25",7b493f26-269e-4d7e-94ae-ede842d96335
-20,University of Northern British Columbia,S4-Canada-2,Next,2 to 4,76,47,0,2,0,71,0,,,,,"English: https://www.unbc.ca/programs-and-admissions/graduate/english-language-proficiency
+20,University of Northern British Columbia,S4-Canada-2,Done,2 to 4,76,47,0,2,0,71,0,,,,,"English: https://www.unbc.ca/programs-and-admissions/graduate/english-language-proficiency
 entry: https://www.unbc.ca/programs-and-admissions/undergraduate/international-admission-requirements-undergraduate-studies
 fees: https://www.unbc.ca/international/tuition-and-fees","Geography: Bachelor of Arts Degree (BA)
 Fee: CAD 31,200, 2026, annual
@@ -237,7 +237,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.unbc.ca/programs-and-admissions/undergraduate/programs/bsc-geography",,,"2 Jan 2027, 20:25",0d47cf4f-7389-4d92-b7a7-8a2eba6ea1e6
-21,MacEwan University,S4-Canada-2,Next,2 to 4,44,43,0,0,0,44,0,,,,,English: https://www.macewan.ca/c/documents/intl_brochure_english.pdf,"Bachelor of Arts Anthropology
+21,MacEwan University,S4-Canada-2,Done,2 to 4,44,43,0,0,0,44,0,,,,,English: https://www.macewan.ca/c/documents/intl_brochure_english.pdf,"Bachelor of Arts Anthropology
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 5.5
@@ -248,7 +248,7 @@ Start: not held
 English: IELTS 6.5, parts 5.5
 Entry: not held
 https://calendar.macewan.ca/programs/degree-programs/ba-economics/",,,"2 Jan 2027, 20:25",50efbfe2-b917-4cf7-be50-4a53c9a718d7
-22,Langara College,S4-Canada-3,Next,4,42,42,0,0,0,3,0,Draft: Negative test only until an explicit international annual programme tuition line with its own year exists.,Summer 2027 dates not confirmed by the college yet.,Draft: Category 2 explicit on Library and Information Technology Diploma fb568351 only. No printed policy year.,,"dates: https://langara.ca/student-services/important-dates
+22,Langara College,S4-FieldConfig,Next,4,42,42,0,0,0,3,0,Draft: Negative test only until an explicit international annual programme tuition line with its own year exists.,Summer 2027 dates not confirmed by the college yet.,Draft: Category 2 explicit on Library and Information Technology Diploma fb568351 only. No printed policy year.,,"dates: https://langara.ca/student-services/important-dates
 English: https://langara.ca/apply/apply-regular-studies/english-requirements
 fees: https://langara.ca/student-services/enrolment-services/tuition-fees/international-student-tuition-fees","Bioinformatics: Bachelor of Science Degree (BSc)
 Fee: not held
@@ -261,7 +261,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://langara.ca/programs-courses/nursing-baccalaureate-degree-we",Entry rule finds 1 of 34 courses,Entry is on a separate page for each programme category.,"2 Jan 2027, 20:25",89bab0e8-22c2-431b-8da4-ebf8ffbe5cdb
-23,College of the Rockies,S4-Canada-3,Next,6,41,41,0,7,0,7,0,"Draft: Only first year international tuition in the explicitly named starting academic year. Exclude application fee, lab fees, domestic tables, later schedule references, closed programmes and 2026/27.",,"Draft: International open, exact unique titles with no separate score detected. Confirm programme admission overrides before use, scores valid two years.",,"fees: https://cotr.bc.ca/programs/general-management/
+23,College of the Rockies,S4-FieldConfig,Next,6,41,41,0,7,0,7,0,"Draft: Only first year international tuition in the explicitly named starting academic year. Exclude application fee, lab fees, domestic tables, later schedule references, closed programmes and 2026/27.",,"Draft: International open, exact unique titles with no separate score detected. Confirm programme admission overrides before use, scores valid two years.",,"fees: https://cotr.bc.ca/programs/general-management/
 English: https://cotr.bc.ca/future-students/international/language-requirements","Environmental Science: Associate of Science Degree
 Fee: CAD 16,341, 2026, annual
 Start: not held
@@ -284,7 +284,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.ufv.ca/agriculture/programs/bachelor-of-business-administration-for-agriculture-management/",,,"2 Jan 2027, 20:25",3273618f-8b4c-4584-bead-3ba193d84b1e
-25,University of Calgary,S4-FieldConfig,Next,2 to 4,179,33,0,0,0,60,0,,,,,English: https://calendar.ucalgary.ca/pages/833465eb455d4f95aed3e67c017fcd04,"Master of Engineering Civil Engineering
+25,University of Calgary,S4-FieldConfig,Done,2 to 4,179,33,0,0,0,60,0,,,,,English: https://calendar.ucalgary.ca/pages/833465eb455d4f95aed3e67c017fcd04,"Master of Engineering Civil Engineering
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
@@ -295,7 +295,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://schulich.ucalgary.ca/electrical-computer/programs/graduate/master-engineering-course-based",,,"2 Jan 2027, 20:25",ad7bb2f7-ed12-4181-b5c4-d071db14bfda
-26,Mount Royal University,S4-Canada-3,Next,4,38,33,0,0,0,38,0,Draft: Negative guard only. No 2027 international tuition on file.,,"Draft: Only the two four-skill tests with unambiguous scales. No TOEFL test-date inference, English course substitution, automatic exemption or replacement.",,English: https://www.mtroyal.ca/Admission/AdmissionRequirements/english-language-proficiency-requirement-institutional.htm,"Bachelor of Arts Anthropology
+26,Mount Royal University,S4-FieldConfig,Next,4,38,33,0,0,0,38,0,Draft: Negative guard only. No 2027 international tuition on file.,,"Draft: Only the two four-skill tests with unambiguous scales. No TOEFL test-date inference, English course substitution, automatic exemption or replacement.",,English: https://www.mtroyal.ca/Admission/AdmissionRequirements/english-language-proficiency-requirement-institutional.htm,"Bachelor of Arts Anthropology
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 5.5
@@ -318,7 +318,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://www.viu.ca/programs/arts-humanities-social-sciences/anthropology-ba",,,"2 Jan 2027, 20:25",fd7048c4-9a0c-4c6f-818b-94ab6f6d809d
-28,Confederation College,S4-Canada-3,Next,6,22,22,0,0,0,22,0,Draft: Negative control. Require printed international Year 1 tuition for Fall 2027.,,Draft: Two-year result validity. Nine exact titles only.,,"entry: https://www.confederationcollege.ca/international-education/admission-requirements
+28,Confederation College,S4-FieldConfig,Next,6,22,22,0,0,0,22,0,Draft: Negative control. Require printed international Year 1 tuition for Fall 2027.,,Draft: Two-year result validity. Nine exact titles only.,,"entry: https://www.confederationcollege.ca/international-education/admission-requirements
 English: https://www.confederationcollege.ca/international-education/english-proficiency
 fees: https://www.confederationcollege.ca/international-education/tuition-fees","Academic & Career Entrance (ACE)
 Fee: not held
@@ -331,15 +331,15 @@ Start: not held
 English: IELTS 6, parts 5.5
 Entry: not held
 https://www.confederationcollege.ca/program/business/",Two nursing courses show a speaking score that is too low,Nursing asks 6.5 in speaking. One score for all four parts is wrong there.,"2 Jan 2027, 20:25",bd10d0cd-daec-40ff-a9e0-200d8db91102
-29,Niagara College Canada,S4-Canada-3,Next,6,20,20,0,1,0,0,0,Draft: Negative guard: stored pages show 2026-2027 domestic and/or international estimates; never represent 2026-27 as 2027.,,Draft: Own programme page only; no scores inferred from generic proof-of-English wording; preserve current page observations.,,fees: https://www.niagaracollege.ca/business/program/business/,"Business (0470)
+29,Niagara College Canada,S4-FieldConfig,Next,6,20,20,0,1,0,0,0,Draft: Negative guard: stored pages show 2026-2027 domestic and/or international estimates; never represent 2026-27 as 2027.,,Draft: Own programme page only; no scores inferred from generic proof-of-English wording; preserve current page observations.,,fees: https://www.niagaracollege.ca/business/program/business/,"Business (0470)
 Fee: CAD 16,150, 2026, indicative_annual
 Start: not held
 English: not held
 Entry: not held
 https://www.niagaracollege.ca/business/program/business/",,"2027 fees not published, no dated starts",,"2 Jan 2027, 20:25",e7caf3bf-0dba-49e1-a654-09427531cd26
-30,Royal Roads University,S4-Canada-3,Next,4,31,18,0,2,0,0,0,Draft: Stored Royal Roads copies contain 2026 fee evidence only; never represent 2026/27 as 2027.,,Draft: Own Royal Roads policy/course page only; no scores inferred from generic international wording or an unscoped English page.,,"English: https://royalroads.ca/admission/english-language-requirements
+30,Royal Roads University,S4-FieldConfig,Next,4,31,18,0,2,0,0,0,Draft: Stored Royal Roads copies contain 2026 fee evidence only; never represent 2026/27 as 2027.,,Draft: Own Royal Roads policy/course page only; no scores inferred from generic international wording or an unscoped English page.,,"English: https://royalroads.ca/admission/english-language-requirements
 fees: https://royalroads.ca/student-life/tuition-fees/search-tuition-fees",,,Fee prints a year range the rule can't place,Two of the stored pages were not the international view.,"2 Jan 2027, 20:25",57695444-f503-48fe-a762-eb1898ec5c5a
-31,Capilano University,S4-Canada-3,Next,4,18,18,0,0,0,17,0,Draft: Stored Capilano evidence has no current international 2027 fee proof; never represent 2026/27 as 2027.,Dates page: spring term starts 4 Jan 2027.,Draft: Own Capilano English policy/course evidence only; preserve the policy scope and do not infer course scores from generic text.,,"dates: https://www.capilanou.ca/admissions/course-registration/registration-dates/academic-schedule-and-important-dates
+31,Capilano University,S4-FieldConfig,Next,4,18,18,0,0,0,17,0,Draft: Stored Capilano evidence has no current international 2027 fee proof; never represent 2026/27 as 2027.,Dates page: spring term starts 4 Jan 2027.,Draft: Own Capilano English policy/course evidence only; preserve the policy scope and do not infer course scores from generic text.,,"dates: https://www.capilanou.ca/admissions/course-registration/registration-dates/academic-schedule-and-important-dates
 entry: https://www.capilanou.ca/admissions/apply-to-capu/admission-requirements/international-students
 English: https://www.capilanou.ca/admissions/apply-to-capu/admission-requirements/english-language-requirements","Applied Behaviour Analysis: Bachelor of Arts Degree (BA)
 Fee: not held
@@ -375,7 +375,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://humber.ca/explore-programs/programs/bachelor-of-creative-and-professional-writing",,,"2 Jan 2027, 20:25",570ddbbd-f07e-4060-b52d-c5322dcdaa00
-34,Selkirk College,S4-Canada-3,Next,2 to 4,14,13,0,1,0,3,0,,,,,"fees: https://selkirk.ca/programs/health-human-services/social-work-certificate
+34,Selkirk College,S4-NewZealand,Next,2 to 4,14,13,0,1,0,3,0,,,,,"fees: https://selkirk.ca/programs/health-human-services/social-work-certificate
 English: https://selkirk.ca/programs/bookkeeping-skills-associate-certificate","Bookkeeping Skills Associate Certificate
 Fee: not held
 Start: not held
@@ -387,7 +387,7 @@ Start: not held
 English: IELTS 6, parts 6
 Entry: not held
 https://selkirk.ca/programs/health-human-services/health-care-assistant-diploma",,,"2 Jan 2027, 20:25",6cc65e88-af6c-4fa9-b4a8-512d37b01d4f
-35,Douglas College,S4-Canada-3,Next,2 to 4,13,12,0,0,0,13,0,,,,,"entry: https://www.douglascollege.ca/admissions/requirements-and-assessment-testing/international-students-admission-requirements
+35,Douglas College,S4-NewZealand,Next,2 to 4,13,12,0,0,0,13,0,,,,,"entry: https://www.douglascollege.ca/admissions/requirements-and-assessment-testing/international-students-admission-requirements
 English: https://www.douglascollege.ca/admissions/requirements-and-assessment-testing/english-language-proficiency-requirement
 fees: https://www.douglascollege.ca/fees-and-finances/tuition-and-fee-estimator/tuition-and-fees-international-students","Accounting: Bachelor of Business Administration Degree (BBA)
 Fee: not held
@@ -400,8 +400,8 @@ Start: not held
 English: IELTS 6.5
 Entry: not held
 https://www.douglascollege.ca/bachelor-arts-applied-psychology",,,"2 Jan 2027, 20:25",687ae5b6-756a-4a2f-b4f0-bf85b68b339c
-36,Aurora College,S4-Canada-3,Next,2 to 4,11,11,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",69ac4368-98a0-4471-b265-d1e16fcb1ed0
-37,Emily Carr University of Art and Design,S4-Canada-3,Next,2 to 4,12,10,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",8bcdcee6-a7cb-4731-83cc-4f116e423914
+36,Aurora College,S4-NewZealand,Next,2 to 4,11,11,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",69ac4368-98a0-4471-b265-d1e16fcb1ed0
+37,Emily Carr University of Art and Design,S4-NewZealand,Next,2 to 4,12,10,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",8bcdcee6-a7cb-4731-83cc-4f116e423914
 38,University of Manitoba,S4-Canada-2,Next,2 to 4,88,8,0,0,0,26,0,,,,,"dates: https://umanitoba.ca/registrar/important-dates-deadlines
 English: https://umanitoba.ca/explore/undergraduate-admissions/requirements/english-language-proficiency-requirements","HEALTH SCIENCES (B.H.SC) (1004885)
 Fee: not held
@@ -414,7 +414,7 @@ Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
 https://catalog.umanitoba.ca/undergraduate-studies/health-sciences/interdisciplinary-health-programs/health-studies-bhst/",,,"2 Jan 2027, 20:25",cffa9cab-0a3b-458b-8383-483ce622c9c3
-39,British Columbia Institute of Technology,S4-Canada-3,Next,2 to 4,30,7,0,0,0,1,0,,,,,"dates: https://www.bcit.ca/academic-dates
+39,British Columbia Institute of Technology,S4-NewZealand,Next,2 to 4,30,7,0,0,0,1,0,,,,,"dates: https://www.bcit.ca/academic-dates
 English: https://www.bcit.ca/admission/entrance-requirements/english-language-proficiency
 fees: https://www.bcit.ca/admission/tuition-fees/international-fees","Creative Industries: Bachelor's Degree (BCI)
 Fee: not held
@@ -422,11 +422,11 @@ Start: not held
 English: IELTS 6.5
 Entry: not held
 https://www.bcit.ca/programs/bachelor-of-creative-industries-bachelor-of-creative-industries-full-time-9980bci",,,,"2 Jan 2027, 20:25",60b274ad-14cf-4343-9e1a-9779fd5466b1
-40,Vancouver Community College,S4-Canada-3,Next,2 to 4,9,7,0,0,0,0,0,,"Dates page: 3 May 2027, for Academic Upgrading and University Transfer only.",,,"dates: https://www.vcc.ca/admission/how-to-apply/important-dates
+40,Vancouver Community College,S4-NewZealand,Next,2 to 4,9,7,0,0,0,0,0,,"Dates page: 3 May 2027, for Academic Upgrading and University Transfer only.",,,"dates: https://www.vcc.ca/admission/how-to-apply/important-dates
 English: https://www.vcc.ca/international-student/apply-to-vcc/english-requirements
 fees: https://www.vcc.ca/international-student/admission-and-registration/fees
 entry: https://www.vcc.ca/international-student/apply-to-vcc/admission-requirement",,,,,"2 Jan 2027, 20:25",5a2a154f-1e11-4851-aa96-0a172ba5314d
-41,The King’s University,S4-Canada-3,Next,2 to 4,28,6,0,0,0,28,0,,,,,"dates: https://www.kingsu.ca/admissions/important-dates
+41,The King’s University,S4-Canada-2,Next,2 to 4,28,6,0,0,0,28,0,,,,,"dates: https://www.kingsu.ca/admissions/important-dates
 entry: https://www.kingsu.ca/admissions/admission-requirements/general-international-admission-requirements
 English: https://www.kingsu.ca/admissions/admission-requirements/english-language-proficiency","Bachelor of Arts Politics, History and Economics
 Fee: not held
@@ -439,8 +439,8 @@ Start: not held
 English: IELTS 6.5, parts 5.5
 Entry: not held
 https://www.kingsu.ca/programs/bachelor/business",,,"2 Jan 2027, 20:25",370a325f-6c1e-4624-8a4d-57b111f4501a
-42,Northwestern Polytechnic,S4-Canada-3,Next,2 to 4,4,4,0,0,0,0,0,,,,,English: https://www.nwpolytech.ca/admission/english-language-proficiency,,,,,"2 Jan 2027, 20:25",21818449-895c-45eb-82a6-b91bee0cece0
-43,North Island College,S4-Canada-3,Next,2 to 4,3,3,0,1,0,1,0,,"Dates page, first day of term: 5 Jan 2027, 3 May 2027.",,,"dates: https://www.nic.bc.ca/supports-and-services/student-records/academic-schedule-and-deadlines/index.html
+42,Northwestern Polytechnic,S4-Canada-2,Next,2 to 4,4,4,0,0,0,0,0,,,,,English: https://www.nwpolytech.ca/admission/english-language-proficiency,,,,,"2 Jan 2027, 20:25",21818449-895c-45eb-82a6-b91bee0cece0
+43,North Island College,S4-Canada-2,Next,2 to 4,3,3,0,1,0,1,0,,"Dates page, first day of term: 5 Jan 2027, 3 May 2027.",,,"dates: https://www.nic.bc.ca/supports-and-services/student-records/academic-schedule-and-deadlines/index.html
 English: https://www.nic.bc.ca/admissions/international-students/admission-requirements/english-requirements.html
 fees: https://www.nic.bc.ca/admissions/international-students/tuition-and-costs/index.html","Management: Bachelor of Business Administration Degree (BBA)
 Fee: CAD 17,395, 2026, annual
@@ -453,8 +453,8 @@ Start: not held
 English: IELTS 6, parts 5.5
 Entry: not held
 https://www.nic.bc.ca/programs/programs/health/bachelor-science-in-nursing-degree.html",,,"2 Jan 2027, 20:25",1386ffc1-e991-463c-bb22-39380cca67a1
-44,Yukon University,S4-Canada-3,Next,2 to 4,2,2,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",ca2dacb0-297a-4067-a899-59eb7b381ae6
-45,Mohawk College,S4-Canada-3,Next,2 to 4,2,2,0,2,0,2,0,,"Dates page, ""Classes start"": 11 Jan 2027, 10 May 2027. September 2027 is on the same line, read it there.",,,"dates: https://www.mohawkcollege.ca/academic-and-important-dates
+44,Yukon University,S4-Canada-2,Next,2 to 4,2,2,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",ca2dacb0-297a-4067-a899-59eb7b381ae6
+45,Mohawk College,S4-Canada-2,Next,2 to 4,2,2,0,2,0,2,0,,"Dates page, ""Classes start"": 11 Jan 2027, 10 May 2027. September 2027 is on the same line, read it there.",,,"dates: https://www.mohawkcollege.ca/academic-and-important-dates
 English: https://www.mohawkcollege.ca/future-students/step-3-apply/admission-requirements/english-language-requirements
 fees: https://www.mohawkcollege.ca/tuition-and-fees/international-student-fees","Civil Engineering Technology (Transportation)
 Fee: CAD 18,430, 2026, indicative_annual
@@ -467,7 +467,7 @@ Start: not held
 English: IELTS 6, parts 5.5
 Entry: not held
 https://www.mohawkcollege.ca/programs/skilled-trades/construction-techniques-plumbing",,,"2 Jan 2027, 20:25",0af6c3f4-752e-42e3-b818-74c2eaf31671
-46,Carleton University,S4-FieldConfig,Next,2 to 4,131,1,0,0,0,0,9,,,,,fees: https://carleton.ca/studentaccounts/tuition-fees/fw-gr/f26w27-gr-international,"Accounting: Bachelor of Commerce (BCom) (accounting)
+46,Carleton University,S4-FieldConfig,Done,2 to 4,131,1,0,0,0,0,9,,,,,fees: https://carleton.ca/studentaccounts/tuition-fees/fw-gr/f26w27-gr-international,"Accounting: Bachelor of Commerce (BCom) (accounting)
 Fee: not held
 Start: not held
 English: not held
