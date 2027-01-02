@@ -2,6 +2,8 @@
 
 **Read this first. English only means the language of the page, never only the English-score field: always fee, start, English and entry. Missing pages are fetched by you (step 0). Your work list is `CANADA-2027.csv` or `NEW-ZEALAND-2027.csv`, rows with your chat's name.**
 
+**Since 02 Jan 2027, 21:50: a recipe in the register is a note, not a reader. Handed in means saved AND tested: put the version or rule draft number in column X and the test job with its result in column Z. The calls and a worked example: `../UNIFINDER-HANDOVER.md`. First turn your own finished rows with "Nothing saved" in column X into saved, tested settings; then the rows with a draft and an empty column Z; only then a new university.**
+
 COORD-S1, 02 Jan 2027, 12:49 AEDT, release 712. Platform Admin, 2 January 2027, 12:46: "Can we fasten up reader config by creating countrywide more chats on s4?" Each chat has its own list and its own mailbox file, so no two chats write the same file. Aim: every institution has its four reader settings (fees, starts, English, entry text), or a proved reason why not.
 
 | Chat | Work | Its list | Its mailbox |
