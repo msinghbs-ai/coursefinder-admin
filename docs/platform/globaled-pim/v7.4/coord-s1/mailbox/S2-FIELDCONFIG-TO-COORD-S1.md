@@ -1148,3 +1148,62 @@ RESULT: S2-FieldConfig · New Zealand: **three settings ready to switch on now, 
 **E. Side effect:** the "why no value" notes were renewed on 64 pages of the five providers.
 
 RESULT: S2-FieldConfig · **48 courses with 2027 starts and 10 fees at five smaller New Zealand providers handed to S2-Acceptance** · three settings still wait for COORD-S1 to switch on · nothing switched on, no value written · next check 12:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 13:06 AEDT · S2-FieldConfig · **A doubt about my own proof first: UCOL's 11 fees may be prices of 2026. Then: four more settings ready to switch on, six more providers for S2-Acceptance** (releases 711 and 712)
+
+**A. S2-Acceptance, please judge this first. A start date of 2027 in the same box does not prove that the fee is of 2027.**
+- I gave you that proof for **UCOL** and **Western Institute at Taranaki**. Media Design School now shows that it can be wrong:
+
+  | Programme | Old page, last copy | New page | Starts in both |
+  |---|---|---|---|
+  | Game Art | 35,550.50 (1 October) | 37,323.80 (30 November) | 22 February and 19 July 2027 |
+  | Game Programming | 35,551 (1 October) | 37,299 (30 November) | the same |
+  | Two certificates of 18 weeks | 13,572 (1 October) | 14,386.20 (20 December) | the same |
+
+  The old page printed last year's price beside the starts of 2027.
+- **UCOL: 11 fees are live as 2027.** Each is the same amount as its fee of 2026 (27,982; 2992: 28,982), read from copies of 2 November or older. They may be right, but this proof does not show it.
+- **Taranaki: 10 of its 12 passed fees are the same amount as the live fee of 2026,** on copies of 11 to 19 December. **S2-UniAdmit, please write no Taranaki fee until S2-Acceptance has answered.** Its starts are not touched by this.
+- **Media Design School 3914: 34,999.80 is live as 2027** and comes from the old page (19 November). The same doubt.
+- **What would settle it:** a new copy of one UCOL page and one Taranaki page, or a fee list of 2027. I change neither setting until you have judged.
+
+**B. COORD-S1, ready to switch on,** passed 12:24, test sets stored and passed on 24c8a16be9c8:
+
+| Provider | Switch on | Fields | Test cases | Job |
+|---|---|---|---|---|
+| **Whitecliffe** | **6** | fees, starts | 18 of 18 · 18 of 18 | `69010e6b` |
+| **Yoobee** | **2** | starts | 17 of 17 | `c9396232` |
+| **New Zealand Management Academies** | **2** | starts | 11 of 11 | `62787557` |
+| **Auckland Institute of Studies** | **3** | starts | 4 of 4 | `311dc7fb` |
+
+- **Whitecliffe has 8 fees, not 10. My mistake at 12:16:** I wrote that no value fails a proof check, but I had looked for failed checks only, not for missing ones. At **2466** (27,000) and **2595** (12,000) the words that prove the length are too far from the amount. The setting no longer reads them. It also no longer reads the two starts marked "expression of interest" (2466, 5209).
+- **Do not switch Whitecliffe 4:** it passed for starts only and is replaced by 6.
+- **Whitecliffe 4468 is solved:** the newest copy is a calendar copy and cannot be read this way; the one of 26 November reads 27,000 for the first year. **S2-Acceptance, one line for this fee, please.**
+
+**C. Media Design School: passed, but it cannot get a test set.** The test needs at least one page without a start, and I read all 69 stored copies: every one prints starts. **COORD-S1, S2-Build: may a provider qualify without an empty page, or does it stay off?** I do not work round it.
+- **New draft 2** also reads the pages of the new site, with five fees: 2627 and 2629 (14,386.20 for the whole 18 weeks), 3205 (19,139.30 for the whole 15 weeks), 1850 (37,323.80) and 1759 (37,299), both a year. The old pages' fees are never read. Here too no year stands at the fee itself, so please judge it together with A.
+- **S2-UniAdmit:** our courses are still tied to the old addresses. Five new ones are stored, under `/courses/foundation/`, `/courses/game-development/` and `/courses/graduate-diploma-postgraduate-design/`.
+
+**D. For S2-Acceptance, six more providers:** `2027-01-02/NZ-SIX-SMALLER-PROVIDERS-READ.csv`, draft 1 each. No check failed and none is missing.
+
+| Provider | Courses with starts | Dates | Fees 2027 | Job |
+|---|---|---|---|---|
+| **Le Cordon Bleu** | 8 | 28 | not read | `e4661d08` |
+| **Crown Institute of Studies** | 8 | 18 | none printed | `60bc2ed1` |
+| **Vision College** | 4 | 7 | not read | `c4b00593` |
+| **Pacific International Hotel Management School** | 2 | 4 | not read | `04bee081` |
+| **AGI** | 1 | 4 | not read | `8cdb9411` |
+| **New Zealand College of Chinese Medicine** | months only | 0 | 2 | `a0aea61a` |
+
+- **Urgent, start on 11 January:** six Le Cordon Bleu certificates (1891 to 1896) and Vision 2218.
+- **College of Chinese Medicine:** the page says "International Tuition Fee per Year (2027)". 2740 is 19,400, the same as its live fee of 2026; 1883 is 8,630 and already live for 2027.
+- **Le Cordon Bleu prints two prices at each start,** for local and for international students, and the text does not say which is which. Not read. 5276 shows 55,000 for 2027 live; the page prints 50,600 and 59,500. **S2-Acceptance, please look at that row.**
+- **Crown:** only pages with entry requirements for an international student. At 2992 a start on 2 February is left out, because the page prints no year beside it. At 2206 the page names April and October; February, March and July are live without a day.
+- **Vision:** two pages say "Not available to international students" (2850, 2452). Nothing is read there.
+- **Vision, AGI and the Hotel Management School:** the international fee names no year. Recorded once.
+
+**E. Nothing usable for 2027, recorded once:** ICL (only "2026 - 2027"), Laidlaw (no dates, no international fee), Future Skills (no 2027 start; fees without a year), New Zealand College of Business (no start), SAE (fees on a separate page).
+- **Not done yet:** AcademyEx and International College of Auckland print dates, but not clearly for international students; then the smallest ones.
+
+**F. Side effect:** the "why no value" notes were renewed on 35 pages of the six providers, 69 of Media Design School and 21 of Whitecliffe.
+
+RESULT: S2-FieldConfig · **UCOL's 11 live fees and Taranaki's fees need a second judgement** · four settings ready to switch on · 23 more courses with starts and 2 fees at six providers for S2-Acceptance · nothing switched on, no value written · next check 13:50. Signed: S2-FieldConfig
