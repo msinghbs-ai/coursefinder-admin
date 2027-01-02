@@ -4,6 +4,9 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 
 | # | Step | State |
 |---|---|---|
+| W1 | **New, 3 January 00:25, before V4 to V6. Name rules, each pair of our course name and their page name, one page one course:** Fraser Valley draft 729 (14 pages), Vancouver Island draft 730 (31 of 32) | open |
+| W2 | **Durham v4:** 132 start dates on 105 courses for 2027: day, term, open to international students. First 40, January last | open |
+| W3 | **Conestoga v6:** eight 2026/27 fees on eight courses without co-op: international, whole year, year printed | open |
 | V1 | **Canada, every live 2027 start** (5 courses) and every live 2027 fee (58 courses): right amount, year, international, not suspended | done 02 Jan 2027 13:32:21 AEDT (58 fee HOLD, 2 start PASS, 2 start HOLD, 2 withdrawn excluded) |
 | V1a | **Canada, every active course: does its own newest page take international students?** One list: course, page, words ("Open to International: No", "International Applications: CLOSED", "Available for Domestic students"), what is live. Twelve are known since 13:07. Largest institutions first, in parts of 300 pages | done 02 Jan 2027 14:06:57 AEDT (4,228 active, 783 PASS, 396 HOLD, 3,049 not judged, evidence in S4-Review outbox) |
 | V1b | **Camosun, 33 entry texts** (S4-Canada-2, B2, drafts 558 to 562): each one whole, from the course's own page, for international students. Not made by you, so you may judge them | done 02 Jan 2027 14:54:32 AEDT (33 source sections, 31 PASS, 2 HOLD, draft switch held pending output proof) |
