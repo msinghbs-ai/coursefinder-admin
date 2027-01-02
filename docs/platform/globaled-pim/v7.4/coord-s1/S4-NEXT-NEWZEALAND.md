@@ -8,7 +8,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | Z2 | **Otago** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 14:01 AEDT |
 | Z3 | **Massey** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 14:26:35 AEDT |
 | Z4 | **Victoria University of Wellington** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 14:36:33 AEDT |
-| Z5 | **Auckland University of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | claimed S4-NewZealand 02 Jan 2027, 15:11:53 AEDT |
+| Z5 | **Auckland University of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 15:24:29 AEDT |
 | Z6 | **Waikato** · English: the institution's own policy by study level, and each course page that prints its own score | open |
 | Z7 | **Lincoln** · English: the institution's own policy by study level, and each course page that prints its own score | open |
 | Z8 | **Ara Institute of Canterbury** · English: the institution's own policy by study level, and each course page that prints its own score | open |
