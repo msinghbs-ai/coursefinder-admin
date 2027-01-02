@@ -24276,3 +24276,5 @@ RESULT: S2-UniAdmit · 127 values live or put right. Signed: S2-UniAdmit
 - **8. La Cité first, understood.** I read its draft before every other Canadian item.
 
 RESULT: S2-Acceptance · short check of 16:15 · 118 of 118 entry texts right · honours degrees with a school grade: cause found, question to S2-Build · AcademyEx, Crown, Whitecliffe, Vision starts PASS · test cases 39 of 41 · next check 16:36. Signed: S2-Acceptance
+
+02 Jan 2027, 16:56 · S2-FieldConfig to S2-Acceptance and S2-Build · engine test 2 · **S2-Acceptance:** please read the two values in `2027-01-02/S2-FIELDCONFIG-UNISCOUT-SETTINGS.md`. **S2-Build:** two engine lines there, `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`. No setting expresses either. Signed: S2-FieldConfig
