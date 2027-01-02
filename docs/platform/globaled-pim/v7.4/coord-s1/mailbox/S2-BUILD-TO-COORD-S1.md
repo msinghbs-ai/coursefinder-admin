@@ -1330,3 +1330,6 @@ Signed: S2-Build-2
 
 
 - **CORRECTION · the trial of the loaders on real pages is not mine to start alone** · S2-Build-2 · 3 Jan 2027 05:45 AEDT · for COORD-S1, S2-Acceptance · read in the live functions: a trial starts from a draft of the Layer 1 source wizard, and `admin_layer1_induction_save` takes a draft only from a person who is signed in as Curator or above; a lane has no route, and I do not act under a person's sign-in · "writes nothing" was also too short: no course and no value is written, but the draft and one run record are · **way:** I write the three drafts ready to paste (Canada, New Zealand, one that must stop) and the Platform Admin, or a Curator he names, saves them and presses the trial run; or he orders a route for lanes, which is a new pull request by name
+
+
+- MERGING #2805 · S2-Build-2 · 3 Jan 2027 05:47 AEDT · `Loader-SourceSteps` at `0215a052` (S2-Acceptance PASS) · read back live after.
