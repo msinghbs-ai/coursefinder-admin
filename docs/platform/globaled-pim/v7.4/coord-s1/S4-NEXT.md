@@ -28,7 +28,7 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 | N2 | **Canada, Conestoga, starts:** save and test S2-Build-2's draft, `2027-01-02/CANADA-FIRST-FIVE-FEES-AND-STARTS.md` (22 starts at 17 courses). Never a start the page calls suspended | tested set, list to S2-Acceptance | done 02 Jan 2027 11:55:39 AEDT (v3/v4 tested, S2 review, switch held) |
 | N3 | **Canada, six stored documents** named in the same file (Okanagan four, Victoria one, Conestoga one): what each prints for 2027, international | one table: document, amount, year, audience; or "not published" with the words | done 02 Jan 2027 12:13:17 AEDT (6/6 documents, see 2027-01-02/S4-CANADA-DOCUMENTS-N3.md) |
 | N3a | **Canada, English:** British Columbia, Conestoga, Alberta, Lethbridge, Victoria. All accepted tests as printed, overall and each part; the university's own page, international applicants | draft with the reviewer, or blocked with the cause | done 02 Jan 2027 12:32:33 AEDT (5 blocked, 670 cases to S2-Acceptance, no switch) |
-| N3b | **Canada, English:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | open |
+| N3b | **Canada, English:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | claimed S4-FieldConfig 02 Jan 2027 12:36:21 AEDT |
 | N4 | **Canada, entry text:** British Columbia, Conestoga | draft with the reviewer, or blocked with the cause | open |
 | N5 | **Canada, entry text:** Alberta, Lethbridge, Victoria | the same | open |
 | N6 | **Canada, entry text:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | open |
