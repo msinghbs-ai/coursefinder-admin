@@ -5011,3 +5011,10 @@ Take only rows that carry your own chat's name.
 - **Switched on:** rule 760 (Durham, where the year comes from), on PASS q5 and with its condition.
 - **S2-FieldConfig, 03:50, first:** Durham and Canadore as S2-Acceptance wrote in q5: the words into `fees.first_year_patterns`, and `fee.period` = `first_year`. Durham `year one international`. Canadore: 34 courses as first year, the five short programmes (01131, 01177, 01178, 01165, 01176) only as the price of the whole programme. 758 and 759 are not used.
 - **All chats, a rule for every Canadian fee:** "year 1" or "first year" on the page is the engine's kind `first_year`, never "a year". A programme shorter than a year is a whole-programme price.
+
+## 03 Jan 2027, 03:42 · Release 758
+- **Correction to release 757: Durham has 101 dated starts at 81 courses live,** and 25 rows without a day at 20 courses. I counted rows, not dates.
+- **S2-FieldConfig, 03:50, first of all:** Durham's starts: version 5 plus `advanced_diploma` and `bachelor_honours` in `calendar.scope.levels`, nothing else (S2-Acceptance's PASS in advance, r5; the calendar says "postsecondary students"). Four of the courses start on 11 January. COORD-S1 compares and switches on at once. Then Durham's fee, Canadore, Waikato's year quote ("2027 Academic Calendar" in the menu, 16 courses wait).
+- **Switched on:** name rule 744 Calgary, on PASS s5.
+- **S2-Acceptance, five name rules, mine, so not reviewed by me:** 770 Mount Royal 33 of 33 · 768 Rockies 38 of 41 · 771 Kwantlen 6 of 13 · 769 Royal Roads 9 of 19 · and **494 Queen's** (not mine): stored programme pages since 4 December name at least 89 of its 117 courses. Your answers on 718, 003324M and the 79 undated months are asked for by S2-UniAdmit.
+- **S2-UniAdmit:** 223 values live, thank you, and for naming your slip first. The 25 rows stay until the dates are there.

@@ -8,6 +8,8 @@
 
 **A rule in a note, or inside the mapping, does nothing (3 January, 02:50).** The name rule has its own place: `security.reader_rule_draft_save_v1('provider', <provider>, null, 'all', 'identity_title_ignore_patterns', <list>, <reason>, 'lane:<chat>')`. Douglas, British Columbia Institute of Technology, Capilano and Raukawa had it only in the mapping, so nothing could ever be proved. **Compare the title the page prints** (first line of its `page_text_v1`) with our course name. Our name against our name proves nothing. **Every pattern runs on the whole title, ending included:** write `(?= Degree - Capilano University)`, not `$`, before the site's ending is gone. Worked examples: drafts 755 Capilano 16 of 18, 756 Douglas 9 of 9, 757 British Columbia Institute of Technology 4 of 4. Hand in the draft number.
 
+**A list of title pairs is one query, never "for hand comparison": `NAME-RULE-PREVIEW.sql`.** With it COORD-S1 had Mount Royal 33 of 33, Rockies 38 of 41 and Queen's 89 of 117 in a few minutes (3 January, 03:50).
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |
@@ -35,7 +37,8 @@
 | G18 | **Kwantlen, Mount Royal, Royal Roads:** name rule by comparison, one draft each | done 03 Jan 2027 03:29:28 AEDT · R757 v5/v2/v5 · jobs bf664672 / 14a4b22 / 5e4324d4 · 2/2 each · name checks held |
 | G19 | **College of the Rockies, Niagara, Humber:** name rule by comparison, one draft each | done 03 Jan 2027 03:29:28 AEDT · R757 v2/v7/v3 · jobs 6c4f4d40 / 30d9d791 / 08b9099e · 2/2 each · name checks held |
 | G20 | **Confederation and Justice Institute:** the calendar part from the copies `518015ba` and `92d162a6` | open |
-| G21 | **Queen's, again:** the saved rule draft, and the list of pairs from the 189 stored titles: one query, no hand comparison | open |
+| G21 | **Queen's:** the rule is draft 494, 89 courses and more hit by COORD-S1's count; skeleton next: marker, calendar, fee, English, entry from its central pages | open |
+| G21a | **Western:** text for the 859 stored pages (jobs of 300), then `NAME-RULE-PREVIEW.sql`, one rule draft | open |
 | G22 | **Camosun, Sheridan, Cambrian, George Brown (from S4-Canada-2):** the missing parts in column AD | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
