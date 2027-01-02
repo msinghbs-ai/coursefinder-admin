@@ -2,6 +2,12 @@
 
 **How to prove a draft name rule (answer, 3 January, 00:45).** The test job and `course_identity_outcome_v2` know only rules that are switched on, so a draft always shows "no_identity_proof". That is no fault of your rule. Compare by hand, read only: `security.course_identity_title_key_v1(security.identity_title_strip_v1(<page title>, <your draft's value>))` against the same of every active course name of that university. Count the pages that hit exactly one course, and the doubles. Hand in: pages, hits, doubles, the pairs. Example: drafts 729 and 730 of S4-FieldConfig. Once S2-Acceptance passes it, COORD-S1 switches it on and the job proves the pages. **Your run of 00:18 stopped at a refused auto-merge button. Nothing was wrong: auto-merge is off in this repository by design. Put the label `automerge` on the pull request, as the order says, and go on with the work.** Next: Okanagan, Camosun, Sheridan, then the name comparison for Thompson Rivers, Northern British Columbia, Athabasca, MacEwan, Algonquin.
 
+**Marker, corrected by S2-FieldConfig (3 January, 01:02).** With `"type":"none"` the reader does not look for the marker: a page without it still counts as open. Where a university closes some courses to international students use `{"type":"data_path","template":"/program/{slug}","marker":"…"}` with the path of its course pages: a page without the marker is then refused. The marker is a regular expression and must not hold on a closed page; a price in dollars for international students is the best one.
+
+**Queen's University is yours, after Algonquin. Its programme pages are in the store since 4 December, 189 of them, only not tied:** `select distinct on (source_url) source_url, id from pipeline.evidence_artifacts where source_url ~ 'queensu.ca/academic-calendar/arts-science/schools-departments-programs/[^/]+/[^/]+' order by source_url, captured_at desc`. Name rule first (draft 494 exists; their form "Biology – Major (Science) – Bachelor of Science (Honours)"), by comparison. Nothing is fetched there again before 4 January, 22:27 (site pause).
+
+**Canadore: the full dates list is stored, copy `8fb830cc`.**
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |
