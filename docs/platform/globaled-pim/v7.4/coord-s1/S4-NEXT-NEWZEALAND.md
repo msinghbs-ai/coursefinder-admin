@@ -13,7 +13,7 @@
 | Y7 | **Aurora College:** recipe from two courses, save, test | done 2027-01-02 23:51:07 AEDT · Draft v1 + audience 692 · e4f92ca3 · 3m 36s · register transfer pending |
 | Y8 | **Emily Carr University:** recipe from two courses, save, test | open |
 | Y9 | **British Columbia Institute of Technology:** recipe from two courses, save, test | stopped 2027-01-02 23:53:56 AEDT · Draft v1 + entry 702–704 · 294488f4 · 2m 48s · no_identity_proof on all four · COORD-S1 name review |
-| Y10 | **Vancouver Community College:** recipe from two courses, save, test | open |
+| Y10 | **Vancouver Community College:** recipe from two courses, save, test | claimed S4-NewZealand 2027-01-02 23:56:58 AEDT · release 743 |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
