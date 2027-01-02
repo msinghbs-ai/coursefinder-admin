@@ -8792,3 +8792,5 @@ Signed: COORD-S1
 02 Jan 2027, 19:34 · Release 725: Platform Admin 19:30, English only, La Cité skipped. UniScout map used for 65 role pages at 28 institutions, 63 stored and read; 167 Canadian entry texts to S2-Acceptance with the engine's own output; Camosun is the proof university.
 
 02 Jan 2027, 19:37 · Release 726: Massey English version 7 on (qualification 1385, PASS x3). CalendarDefault-NamedPages named (Massey, Excelsia).
+
+02 Jan 2027, 20:13 · Release 728: twelve Canadian entry rules on after PASS y3; daily run covers Federation only and entry_wording is in no one-call list, checked before. 7 North Atlantic pages fetched.
