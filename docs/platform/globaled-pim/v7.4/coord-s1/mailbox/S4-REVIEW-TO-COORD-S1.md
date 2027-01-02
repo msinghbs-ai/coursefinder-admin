@@ -8584,3 +8584,430 @@ HANDOVER · COORD-S1 · Crown 2461, 2457 and 2992 need all four 5.0 minima revie
 END 03 Jan 2027 04:55:41 AEDT · rows done 3 · parked 0 · next Eastern Institute of Technology V3 unless a newer COORD-S1 assignment takes priority.
 
 KICK-OFF 03 Jan 2027 05:45 AEDT · S4-Review · W11 Eastern Institute of Technology 789/790 first, W10 Durham and Canadore only as written live, V3 Eastern Institute of Technology English · read only.
+
+## 03 Jan 2027 · S4-Review · release 764
+
+Latest assignments first. V4–V6 done, remaining place used for V3 in list order. All checks read-only on existing evidence. No submissions, switches, data or setting changes. Evidence IDs abbreviated. S2-Acceptance retains precedence.
+
+RESULT W11 · Eastern Institute of Technology · S4-NewZealand 789 HOLD and 790 HOLD · v1 reference job fa30e1be-f3ff-4c82-93da-a12853f8bdd1 predates both drafts. No new test job. 3/5 explicit v1 sections (address, identity, view), no calendar or complete four-field section. 05:50–05:51 AEDT, about 1 min. 206 distinct programme URLs, 91 readable latest copies, 115 not judged.
+
+- 789 · “International students” appears in the identical navigation sequence on 91/91, including 54 printing “This programme is not currently offered for International Students.” A further 37 show an international application form. The marker cannot distinguish these groups. Do not infer closure solely from hidden text or availability from navigation.
+- 790 · on all 91, the plural phrase appears in “International students New and emerging technologies in education Creativity and Curation”. Neither “International tuition” nor “International fees” identified a priced table. All contain 2027 somewhere. Only two contain a dollar sign: Nursing $100 regardless of outcome and Wine Business $5,000 towards studies. Neither is international 2027 tuition. Zero verified fee headings. Check a separate dated tuition schedule before any use.
+
+RESULT W10 · Durham v13 / Canadore v4 · waiting on S2-UniAdmit per release 764 · 05:51–05:54:39 AEDT, under 1 min active checking · no first_year writes visible for 2026/27 in either college at final read. 0/52 Durham and 0/34 Canadore first_year reviewed. Keep open under its existing limits. No new job or skeleton assessment. The 13 existing annual rows below predate the current hand-in. Their amounts match Year 1. Do not count them as new sales or replace them from this review.
+
+RESULT V3 · Eastern Institute of Technology · active English requirements, no draft, job or skeleton applicable · 05:51–05:53 AEDT, about 2 min · 159 active rows across 111 unpublished courses (111 IELTS, 48 PTE), 1 PASS, 3 HOLD, 155 not judged. Rechecked all rows unchanged. Active does not imply public exposure.
+
+### Live exceptions grouped for COORD-S1
+
+**EIT · confirmed missing components**. Overall / minimum per component. Both printed provisions require results within two years.
+
+- HOLD · 4289 Bachelor of Teaching (Primary) (Level 7) · c929c7b4-3cb1-4a7d-be1e-b63b3015a479 · IELTS 7.00 / no bands · d1c2785d-2 · “IELTS (Academic) score of 7.0 with no band score lower than 7.0” · four missing minima.
+- HOLD · HB3836 Bachelor of Creative Practice (Level 7) · 61dca0e6-6a3b-4cc1-a9a4-4bcee367219a · PTE 50.00 / no bands · 9bcf48c7-9 · “PTE (Academic) score of 50 with no band score lower than 42” · four missing minima.
+
+**EIT · course scope and matching score**
+
+- HOLD · 2740 New Zealand Diploma in Wellness and Relaxation Massage (Level 5) · fc8212dd-cfef-4d12-ad5d-1477b57644dd · IELTS 5.50 / 5 · 84931216-1 · “IELTS Academic score of 5.5, with no band score lower than 5.0” matches. “This programme is not currently offered for International Students.” International flag false. No score correction inferred.
+- PASS · HB3836 Bachelor of Creative Practice (Level 7) · c18a04d7-ae4b-4c53-9c87-7af03320f69d · IELTS 6.00 / 5.5 · 9bcf48c7-9 · “IELTS Academic score of 6, with no band score lower than 5.5” in a single test within two years.
+
+**Canadore · older live annual rows, separate from pending W10 writes**. The page’s Year column and row 1 identify first_year under release 757. These 13 active 2026 international tuition records have annual basis. Release 764 refers to 12 in the write cohort. No assumption that every existing row is in that cohort. Reconcile by code without removal.
+
+- HOLD basis · 01007 Business · 026a464c-6acc-485c-a028-97a033091189 · live annual CAD 16013.96 · “2026-27 – 2 years – Ontario College Diploma Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · 2366fa93-9
+- HOLD basis · 01008 Business - Accounting · f81cd53b-2a4e-4c3e-b79f-bf0ca32eee6c · live annual CAD 16013.96 · “2026-27 – 2 years – Ontario College Diploma Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · 366162f0-5
+- HOLD basis · 01012 Early Childhood Education · ffd8e83f-efdc-49a2-bab2-2c5d45af1cf7 · live annual CAD 16013.96 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · 83df3b30-d
+- HOLD basis · 01084 Social Service Worker · c9949015-f926-4a15-81f8-ef9193f9ae2f · live annual CAD 16013.96 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · f95d041b-1
+- HOLD basis · 01117 Aircraft Structural Repair Technician · fe2c05ca-b9b0-480d-8b93-4f1b5c292574 · live annual CAD 19052.32 · “2026-27 – 1 year – Ontario College Certificate Aviation Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $19052.32” · 95e71ebd-1
+- HOLD basis · 01133 Computer Systems Technician - Networking · 52594f4c-8982-4ca7-a154-64c123eaa7a9 · live annual CAD 16013.96 · “2026-27 – 2 years – Ontario College Diploma Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · c4283b38-2
+- HOLD basis · 01150 Practical Nursing · c84489fc-fef6-4f78-99af-cac3bb703a53 · live annual CAD 19882.60 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $19882.6” · c2142e30-7
+- HOLD basis · 01192 Indigenous Preparatory Studies · 8f9c6399-a666-4b03-9bcb-7ca1cf1bbd9c · live annual CAD 16013.96 · “2026-27 – 1 year – Ontario College Certificate College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · 1a07095f-9
+- HOLD basis · 01196 Occupational Therapist Assistant and Physiotherapist Assistant · 90d5e66f-0052-493a-846f-5a1d6f2650fa · live annual CAD 16013.96 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · 48848173-b
+- HOLD basis · 01203 Aviation Fundamentals · 7af54da0-07e6-47c5-ac98-fa6e774d4713 · live annual CAD 19052.32 · “2026-27 – 1 year – Ontario College Certificate Aviation Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $19052.32” · 12fd6297-9
+- HOLD basis · 01221 Health Care Administration · eae4e5d8-a7d8-4400-a3e6-93574afbd46a · live annual CAD 16013.96 · “2026-27 – 1 year – Ontario College Graduate Certificate College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · 9d6fdaf3-e
+- HOLD basis · 01240 Recording Engineering - Music Production · 887d9338-41a2-4f9f-a8c7-6b69d1d6eda9 · live annual CAD 16013.96 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · cf59b2bf-6
+- HOLD basis · 03004 Bachelor of Computer Science-Software Development · c7807992-b822-44e1-9759-a15fe98ca38b · live annual CAD 19052.32 · “2026-27 – 3 years – Bachelor of Computer Science – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $19052.32” · e35f749a-c
+
+### W11 · latest signed text per programme address
+
+The following lists group identical evidence by its words. A repeated menu marker triggers both draft tests, including on pages with no price. Each entry identifies the copy and programme path.
+
+**54 negative controls · “This programme is not currently offered for International Students.”**
+
+- 9dc4deaf-b · Bachelor of Arts | Māori | Te Whakangungutanga Ki Ngā Tāiro a Kupe · bachelor-of-arts-maori-te-whakangungutanga-ki-nga-tairo-a-kupe
+- f2001774-c · Bachelor of Veterinary Nursing · bachelor-of-veterinary-nursing
+- 35205a57-9 · NZ Certificate in Carpentry (Level 4) · certificate-in-carpentry-level-4
+- 037e2a42-e · NZ Certificate in Mechanical Engineering (Level 3) · certificate-in-mechanical-engineering-and-welding
+- 24bc737d-9 · NZ Certificate in Tourism (Level 3) · certificate-in-tourism-l3
+- b8bf3a14-b · NZ Certificate in Tourism (Level 4) · certificate-in-tourism-travel-l4
+- 65ac94a5-b · FREE | NZ Certificate in Foundation Skills (Automotive and Engineering) (Level 2 · eit-certificate-in-foundation-skills-automotive-engineering
+- 8c458dd2-f · Horticulture Apprenticeship Programme (Level 3-4) · horticulture-trainee-programme
+- ccade225-9 · FREE | Mahinga Kai - Te Hoata (Kaupae 3) | NZ Certificate in Māori Food Producti · mahinga-kai-te-hoata-kaupae-3
+- a8a0f31e-d · Master of Nursing (Nurse Practitioner) · master-of-nursing
+- f0d7c2a0-7 · FREE | NZ Certificate in Building, Construction and Allied Trades Skills (Level · national-certificate-in-building-construction-and-allied-trades-skills-2
+- c009e5e8-5 · NZ Certificate in Arts and Design (Level 4) · new-zealand-certificate-in-art-and-design-level-4
+- 76772d1a-5 · NZ Certificate in Business (Accounting Support Services) (Level 4) · new-zealand-certificate-in-business-team-leadership-small-business-accounting-support-services
+- 99ac967b-8 · NZ Certificate in Cookery (Level 3) · new-zealand-certificate-in-cookery-level-3
+- 4723026a-9 · NZ Certificate in Cookery (Level 4) · new-zealand-certificate-in-cookery-level-4
+- 4f42965a-f · FREE | NZ Certificate in Skills for Learning and Working, for Supported Learners · new-zealand-certificate-in-skills-for-living
+- 29c1f7fc-9 · FREE | NZ Certificate in Skills for Learning and Working, for Supported Learners · new-zealand-certificate-in-skills-for-living
+- cca85384-a · NZ Diploma in Business (Level 5) · new-zealand-diploma-in-business
+- a55cc30f-e · NZ Diploma in Horticulture Production (Post-harvest) (Level 5) · new-zealand-diploma-in-horticulture-post-harvest-level-5
+- 8f51cb71-8 · NZ Diploma in Tourism and Travel (Level 5) · new-zealand-diploma-in-tourism-level-5
+- 20dfe583-1 · NZ Certificate in Beauty Therapy (Level 4) · nz-cert-beauty-therapy
+- 212422e7-6 · NZ Certificate in Animal Care (Companion Animals) (Level 3) · nz-certificate-in-animal-care-level3
+- 6582bd73-6 · NZ Certificate in Automotive Engineering (Level 3) · nz-certificate-in-automotive-engineering-level-3
+- 605690c4-9 · NZ Certificate in Baking (Level 3) · nz-certificate-in-baking-level-3
+- d635c72b-6 · NZ Certificate in Commercial Barbering (Level 4) · nz-certificate-in-barber-skills-level-4
+- 09a36578-d · NZ Certificate in Business (Administration and Technology) (Level 3) · nz-certificate-in-business-administration-and-technology-level-3
+- 804b7e4d-e · NZ Certificate in Commercial Road Transport · nz-certificate-in-commercial-road-transport
+- 5a503dfb-7 · NZ Certificate in Electrical Pre-trade (Level 3) · nz-certificate-in-electrical-pre-trade
+- 567398fa-c · NZ Certificate in Electric Vehicle Automotive Engineering (Level 5) · nz-certificate-in-ev-automotive-engineering-level-5
+- 35052c6c-d · NZ Certificate in Exercise (Level 4) · nz-certificate-in-exercise-level-4
+- 7e01983e-c · NZ Certificate in Exercise (Level 5) · nz-certificate-in-exercise-level-5
+- c30e0ad9-f · NZ Certificate in Information Technology Essentials (Level 4) · nz-certificate-in-information-technology-essentials-level-4
+- 2e6685ed-1 · NZ Certificate in Information Technology Essentials (Level 4) · nz-certificate-in-information-technology-essentials-level-4
+- c02c234e-8 · NZ Certificate in Light Automotive Engineering (Level 4) · nz-certificate-in-light-automotive-engineering-level-4
+- be6de4f0-9 · Ka Tipu te Whaihanga (Kaupae 4) | NZ Certificate in Ngā Toi (Level 4) · nz-certificate-in-nga-toi-ka-tipu-te-whaihanga
+- b13a3634-3 · NZ Certificate in Outdoor Experiences (Level 3) · nz-certificate-in-outdoor-experiences-level-3
+- 5733a4e7-8 · NZ Certificate in Skin Care and Cosmetics (Level 3) · nz-certificate-in-skin-care-and-cosmetics
+- 67e5f372-0 · NZ Certificate in Study and Employment Pathways (Level 3) · nz-certificate-in-study-and-employment-pathways-level-3
+- 06928822-3 · NZ Certificate in Study and Employment Pathways (Level 4) · nz-certificate-in-study-and-employment-pathways-level-4
+- cf0757aa-e · FREE | Te Pōkaitahi Reo Māori (Reo Rua) (Kaupae 3) | NZ Certificate in Te Reo Mā · nz-certificate-in-te-reo-maori-level-3
+- 051ff977-3 · NZ Diploma in Beauty Therapy (Level 5) · nz-diploma-in-beauty-therapy-level-5
+- 65810017-e · NZ Diploma in Early Childhood Education and Care (Level 5) · nz-diploma-in-early-childhood-education-and-care
+- de4c1629-7 · Bachelor of Nursing · nz-diploma-in-enrolled-nursing
+- 59774b0b-a · NZ Diploma in Health and Wellbeing (Practice/Applied Practice) (Level 5) · nz-diploma-in-health-and-wellbeing-applied-practice
+- da434739-9 · Te Pitau a Manaia [Kaupae 5] | NZ Diploma in Ngā Toi [Level 5] · nz-diploma-in-nga-toi-ka-tipu-te-whaihanga-3
+- bf08cdfa-d · NZ Diploma in Remedial Massage (Level 6) · nz-diploma-in-remedial-massage-level-6
+- 84931216-1 · NZ Diploma in Wellness and Relaxation Massage (Level 5) · nz-diploma-in-wellness-and-relaxation-massage-level-5
+- f718312c-d · NZ Certificate in Health and Wellbeing (Advanced Care and Support ) (Level 4) | · nzcert-in-health-and-wellbeing-advanced-support
+- 924b4d10-1 · NZ Certificate in Hairdressing (Level 3) · nzl-certificate-in-hairdressing-salon-support
+- c25ae2cd-4 · Postgraduate Certificate in Professional Supervision (Level 8) · postgraduate-certificate-in-professional-supervision-level-8
+- 3b055b0d-c · Te Hiringa o te Taiao (Kaupae 4) | NZ Certificate in Māori Environment Practices · te-hiringa-o-te-taiao-kaupae-4-nz-certificate-in-maori-environment-practices-level-4
+- 89853f14-6 · Te Hono ki Toi (Poutiri-ā-rangi) | Bachelor of Professional Creative Practice (H · te-hono-ki-toi-poutiri-a-rangibachelor-of-creative-practice-honours
+- c0d53ea9-3 · FREE | Te Pōkaitahi Tikanga (Mātauranga Māori) (Kaupae 3) | NZ Certificate in Ti · te-pokaitahi-tikanga-matauranga-maori-kaupae-3-new-zealand-certificate-in-tikanga-matauranga-maori-level-3
+- f146c8c2-6 · Professional Practice - Master or Postgraduate Diploma · te-tohu-paerua-mo-te-aka-whakaaroaro-master-postgraduate-professional-practice
+
+**37 application references · “international student application form at eit.ac.nz/apply-online-international/”**
+
+- 43201773-6 · Bachelor of Environmental Studies · bachelor-environmental-studies
+- 03f0d446-9 · Bachelor of Business Studies · bachelor-of-business-studies-bbs
+- c831351e-a · Bachelor of Computing Systems · bachelor-of-computing-systems-bcs
+- 945d3343-6 · Bachelor of Creative Practice | Visual Arts and Design · bachelor-of-creative-practice
+- 9bcf48c7-9 · Bachelor of Creative Practice | Visual Arts and Design · bachelor-of-creative-practice
+- d910970f-4 · Bachelor of Nursing · bachelor-of-nursing · “$100 regardless of the outcome and any previous applications. To ensure your”
+- 9a49b74e-d · Bachelor of Social Work | Social Work Courses · bachelor-of-social-work
+- 3e885fd3-f · Bachelor of Sport and Exercise Science · bachelor-of-sport-and-exercise-science
+- 42d86bf3-1 · Bachelor of Teaching (Early Childhood Education) · bachelor-of-teaching-early-childhood-education
+- a782f560-4 · Bachelor of Teaching (Primary) | Study Teaching | Teacher Training | Study Educa · bachelor-of-teaching-primary
+- 03f1fabe-6 · Bachelor of Viticulture and Wine Science · bachelor-of-viticulture-and-wine-science
+- 4a680bc7-6 · NZ Diploma in Culinary Practice (Level 5) · diploma-in-culinary-practice-level-5
+- 76dbfae5-7 · Study Film | NZ Diploma in Screen Production (Level 5) · diploma-in-screen-production
+- 9faccb37-c · Graduate Diploma in Business (Level 7) · graduate-diploma-in-business
+- a37c898a-3 · Graduate Diploma in Environmental Studies · graduate-diploma-in-environmental-studies
+- 2228c54c-3 · Graduate Diploma in Viticulture Science (Level 7) · graduate-diploma-in-viticulture-science
+- 23b11b3a-5 · Graduate Diploma in Wine Science (Level 7) · graduate-diploma-in-wine-science
+- 7f38144a-3 · Logistics and Supply Chain Management - Master Degree, Postgraduate Diploma or C · logistics-and-supply-chain-management
+- 943da715-a · Master of Applied Management | PGDip & PGCert · master-of-applied-management-post-graduate-certificate-and-diploma-in-applied-management
+- 53dbf512-d · Digital Business - Master Degree, Postgraduate Diploma or Certificate · master-of-digital-business-postgraduate-certificate-diploma-in-digital-business
+- 7152eb8a-f · Master of Health Science · master-of-health-science
+- bbe3ec8d-0 · Information Technology – Master Degree, Postgraduate Diploma or Certificate | EI · master-of-information-technology
+- 1da7c2b9-f · Master of Nursing Science · master-of-nursing-science
+- 1098129d-9 · Wine Business and Innovation, Postgraduate Certificate, Diploma or Masters · master-of-wine-business-and-innovation · “$5,000 towards his studies and the opportunity to participate in Constellati”
+- a88aef41-4 · NZ Certificate in Baking (Generalist) (Level 4) · new-zealand-certificate-in-baking-generalist-level-4
+- a4b8dc3e-4 · NZ Diploma in Arts and Design (Level 5) · new-zealand-diploma-in-art-and-design-level-5
+- c118b329-b · NZ Diploma in Arts and Design (Level 6) · new-zealand-diploma-in-art-and-design-level-6
+- 14b66521-c · Fashion Design Course | NZ Diploma in Fashion | Level 5 · new-zealand-diploma-in-fashion-level-5
+- e082ecac-4 · NZ Diploma in Architectural Technology (Level 6) · nz-diploma-in-architectural-technology
+- 392ab64b-d · NZ Diploma in Environmental Management (Terrestrial strand) (Level 5) · nz-diploma-in-environmental-management-level-5
+- 0e609836-5 · NZ Diploma in Information Systems (Level 5) · nz-diploma-in-information-systems-level-5
+- 268d9f27-5 · NZ Diploma in Sport, Recreation and Exercise (Level 5) · nz-diploma-in-sport-recreation-and-exercise
+- 7064caa1-0 · NZ Diploma in Music | Level 5 | Music Courses NZ · nz-diploma-music-level-5
+- 01a1c23e-8 · Postgraduate Certificate in Business Analytics (Level 8) · postgraduate-certificate-in-business-analytics-level8
+- 7a21f185-0 · Postgraduate Certificate in Health Science (Level 8) · postgraduate-certificate-in-health-science
+- ec8d3b6c-1 · Postgraduate Diploma in Health Science (Level 8) · postgraduate-diploma-in-health-science
+- 0de1ddfa-5 · Te Hono ki Toi (Poutiriao / Poutiritāeo) | Master of Professional Creative Pract · te-hono-ki-toi-poutiriaomaster-of-professional-creative-practice
+
+**115 not judged · no readable latest page text matching the stored hash**
+
+- 1e129e18-f · https://www.eit.ac.nz/programmes/allied-trades
+- 7afb3efc-a · https://www.eit.ac.nz/programmes/allied-trades/
+- 820fdda2-2 · https://www.eit.ac.nz/programmes/applied-data-analytics-master-degree-postgraduate-diploma-or-certificate
+- dc0c538b-7 · https://www.eit.ac.nz/programmes/applied-data-analytics-master-degree-postgraduate-diploma-or-certificate/
+- 31a70fb1-5 · https://www.eit.ac.nz/programmes/bachelor-environmental-studies
+- d980e4a1-b · https://www.eit.ac.nz/programmes/bachelor-of-arts-honours-maori-te-pikitanga-ki-awarua
+- e2926ad3-b · https://www.eit.ac.nz/programmes/bachelor-of-arts-honours-maori-te-pikitanga-ki-awarua/
+- a8d476f6-a · https://www.eit.ac.nz/programmes/bachelor-of-arts-maori-te-whakangungutanga-ki-nga-tairo-a-kupe/
+- 0774f3aa-e · https://www.eit.ac.nz/programmes/bachelor-of-business-studies-bbs
+- 2e01be82-f · https://www.eit.ac.nz/programmes/bachelor-of-computing-systems-bcs
+- 25ddd3c0-3 · https://www.eit.ac.nz/programmes/bachelor-of-maori-visual-arts-te-toi-o-nga-rangi
+- ca67ae07-f · https://www.eit.ac.nz/programmes/bachelor-of-maori-visual-arts-te-toi-o-nga-rangi/
+- 0fd2e947-0 · https://www.eit.ac.nz/programmes/bachelor-of-nursing
+- 70cc3d75-f · https://www.eit.ac.nz/programmes/bachelor-of-social-work
+- 08eeb8f0-d · https://www.eit.ac.nz/programmes/bachelor-of-social-work/?international=1
+- 43b0fc37-e · https://www.eit.ac.nz/programmes/bachelor-of-sport-and-exercise-science
+- 4a372f37-4 · https://www.eit.ac.nz/programmes/bachelor-of-teaching-early-childhood-education
+- e0ddadeb-1 · https://www.eit.ac.nz/programmes/bachelor-of-veterinary-nursing
+- 9a6634b2-a · https://www.eit.ac.nz/programmes/bachelor-of-viticulture-and-wine-science
+- 1d12b744-9 · https://www.eit.ac.nz/programmes/certificate-in-arts-and-design
+- 78d56baa-8 · https://www.eit.ac.nz/programmes/certificate-in-arts-and-design/
+- 885aabc2-1 · https://www.eit.ac.nz/programmes/certificate-in-plumbing-and-gasfitting
+- 9e082e0a-9 · https://www.eit.ac.nz/programmes/certificate-in-plumbing-and-gasfitting/
+- f3b4c46e-e · https://www.eit.ac.nz/programmes/certificate-in-tourism-l3
+- e3f0ed7a-0 · https://www.eit.ac.nz/programmes/diploma-in-cookery-advanced-l5-managed-traineeship/
+- 0aa7f3fa-b · https://www.eit.ac.nz/programmes/eit-certificate-in-foundation-skills-construction
+- 51c8d320-b · https://www.eit.ac.nz/programmes/eit-certificate-in-foundation-skills-construction/
+- 41881dbd-4 · https://www.eit.ac.nz/programmes/english-language-training-scheme-general-english
+- f1f31784-5 · https://www.eit.ac.nz/programmes/english-language-training-scheme-general-english/
+- d2175725-d · https://www.eit.ac.nz/programmes/fees-free-certificate-in-winegrowing-level-4/
+- 7b326541-0 · https://www.eit.ac.nz/programmes/graduate-diploma-in-business
+- 83eb6f60-3 · https://www.eit.ac.nz/programmes/graduate-diploma-in-environmental-studies
+- e3e441ad-5 · https://www.eit.ac.nz/programmes/graduate-diploma-in-viticulture-science
+- bb16314e-b · https://www.eit.ac.nz/programmes/graduate-diploma-in-wine-science
+- 9aaf4d72-c · https://www.eit.ac.nz/programmes/horticulture-skills-2
+- f5d9d89d-1 · https://www.eit.ac.nz/programmes/mahinga-kai-te-hoata-kaupae-3
+- 64ae599e-a · https://www.eit.ac.nz/programmes/master-of-health-science
+- 6d00dd69-d · https://www.eit.ac.nz/programmes/master-of-nursing-science
+- ba0ec422-0 · https://www.eit.ac.nz/programmes/master-of-nursing/
+- 6bf4575c-0 · https://www.eit.ac.nz/programmes/national-certificate-in-building-construction-and-allied-trades-skills-2/
+- 2ded56c3-7 · https://www.eit.ac.nz/programmes/national-certificate-in-building-construction-and-allied-trades-skills-3
+- c8d54c1e-2 · https://www.eit.ac.nz/programmes/national-certificate-in-building-construction-and-allied-trades-skills-3/
+- 9c038812-e · https://www.eit.ac.nz/programmes/new-zealand-certificate-in-art-and-design-level-4
+- 034385fd-4 · https://www.eit.ac.nz/programmes/new-zealand-certificate-in-baking-generalist-level-4
+- aa2f4e7c-7 · https://www.eit.ac.nz/programmes/new-zealand-certificate-in-business-team-leadership-small-business-accounting-support-services
+- b8a18d3c-a · https://www.eit.ac.nz/programmes/new-zealand-certificate-in-cookery-level-3
+- deabc73e-c · https://www.eit.ac.nz/programmes/new-zealand-certificate-in-cookery-level-4
+- 929ba5a2-d · https://www.eit.ac.nz/programmes/new-zealand-certificate-in-english
+- c44a8a0d-d · https://www.eit.ac.nz/programmes/new-zealand-certificate-in-english/
+- 4d7816e7-7 · https://www.eit.ac.nz/programmes/new-zealand-diploma-in-business
+- f8028cd3-6 · https://www.eit.ac.nz/programmes/new-zealand-diploma-in-fashion-level-5
+- c59689f7-9 · https://www.eit.ac.nz/programmes/new-zealand-diploma-in-horticulture-post-harvest-level-5/
+- f1b25f4c-b · https://www.eit.ac.nz/programmes/new-zealand-diploma-in-horticulture-production-fruit-production-l5
+- 42e6692b-c · https://www.eit.ac.nz/programmes/new-zealand-diploma-in-horticulture-production-fruit-production-l5/
+- 9ad79d90-9 · https://www.eit.ac.nz/programmes/new-zealand-diploma-in-tourism-level-5
+- 74b5de14-4 · https://www.eit.ac.nz/programmes/nz-certificate-in-animal-healthcare-assisting-level-4
+- 4668ba56-1 · https://www.eit.ac.nz/programmes/nz-certificate-in-animal-healthcare-assisting-level-4/
+- c9b70950-8 · https://www.eit.ac.nz/programmes/nz-certificate-in-automotive-engineering-level-3
+- 5a7be5fc-6 · https://www.eit.ac.nz/programmes/nz-certificate-in-business-administration-and-technology-level-3
+- a73406fb-e · https://www.eit.ac.nz/programmes/nz-certificate-in-commercial-road-transport
+- 9cbe633a-7 · https://www.eit.ac.nz/programmes/nz-certificate-in-construction-trade-skills-carpentry-level-3
+- c5cb0b03-9 · https://www.eit.ac.nz/programmes/nz-certificate-in-construction-trade-skills-carpentry-level-3/
+- e2416839-1 · https://www.eit.ac.nz/programmes/nz-certificate-in-electrical-pre-trade
+- 059accc6-0 · https://www.eit.ac.nz/programmes/nz-certificate-in-exercise-level-4
+- 76eeb3fa-2 · https://www.eit.ac.nz/programmes/nz-certificate-in-food-and-beverage-l3-cafe-and-restaurant
+- ffb5cc62-7 · https://www.eit.ac.nz/programmes/nz-certificate-in-food-and-beverage-l3-cafe-and-restaurant/
+- 6db2cbfe-8 · https://www.eit.ac.nz/programmes/nz-certificate-in-foundation-skills-exercise-and-wellbeing-level
+- 42c939aa-f · https://www.eit.ac.nz/programmes/nz-certificate-in-foundation-skills-exercise-and-wellbeing-level/
+- b710d632-0 · https://www.eit.ac.nz/programmes/nz-certificate-in-foundation-skills-hair-and-beauty/
+- 1df3f51d-e · https://www.eit.ac.nz/programmes/nz-certificate-in-foundation-skills-outdoor-recreation-level-2
+- 0ca5b29d-1 · https://www.eit.ac.nz/programmes/nz-certificate-in-foundation-skills-outdoor-recreation-level-2/
+- 9d528c98-b · https://www.eit.ac.nz/programmes/nz-certificate-in-health-and-wellbeing-social-and-community-services
+- 73fa6744-0 · https://www.eit.ac.nz/programmes/nz-certificate-in-health-and-wellbeing-social-and-community-services/
+- fb527317-9 · https://www.eit.ac.nz/programmes/nz-certificate-in-heavy-automotive-engineering-level-4-2
+- 2097101e-c · https://www.eit.ac.nz/programmes/nz-certificate-in-heavy-automotive-engineering-level-4-2/
+- 683d8868-a · https://www.eit.ac.nz/programmes/nz-certificate-in-infrastructure-works-level-3/
+- 53e8fb21-4 · https://www.eit.ac.nz/programmes/nz-certificate-in-light-automotive-engineering-level-4
+- 6b3b2044-3 · https://www.eit.ac.nz/programmes/nz-certificate-in-primary-industry-operational-skills-level-3
+- a50d05e5-c · https://www.eit.ac.nz/programmes/nz-certificate-in-primary-industry-operational-skills-level-3/
+- 2563c38c-a · https://www.eit.ac.nz/programmes/nz-certificate-in-primary-industry-skills-agriculture-horticulture-level-2
+- 30be7d31-a · https://www.eit.ac.nz/programmes/nz-certificate-in-primary-industry-skills-agriculture-horticulture-level-2/
+- b7c7356e-1 · https://www.eit.ac.nz/programmes/nz-certificate-in-skin-care-and-cosmetics
+- b494bb50-0 · https://www.eit.ac.nz/programmes/nz-certificate-in-sport-recreation-and-exercise-multi-sector-level-3
+- 9ab86ba8-3 · https://www.eit.ac.nz/programmes/nz-certificate-in-sport-recreation-and-exercise-multi-sector-level-3/
+- f4697083-9 · https://www.eit.ac.nz/programmes/nz-certificate-in-te-reo-maori-level-2-te-pokaitahi-reo-reo-rua-te-kaupae
+- 8dc0fdaa-7 · https://www.eit.ac.nz/programmes/nz-certificate-in-te-reo-maori-level-2-te-pokaitahi-reo-reo-rua-te-kaupae/
+- fe342338-3 · https://www.eit.ac.nz/programmes/nz-certificate-in-te-reo-maori-level-3
+- 4a7f4f97-e · https://www.eit.ac.nz/programmes/nz-certificate-in-te-reo-me-nga-tikanga-level-4-te-tohu-tauihu-kaupae-4
+- 5fe43b46-1 · https://www.eit.ac.nz/programmes/nz-certificate-in-te-reo-me-nga-tikanga-level-4-te-tohu-tauihu-kaupae-4/
+- 4388b6c9-6 · https://www.eit.ac.nz/programmes/nz-diploma-in-beauty-therapy-level-5
+- 8f07841a-8 · https://www.eit.ac.nz/programmes/nz-diploma-in-early-childhood-education-and-care
+- 856159df-f · https://www.eit.ac.nz/programmes/nz-diploma-in-health-and-wellbeing-applied-practice
+- 790fb763-5 · https://www.eit.ac.nz/programmes/nz-diploma-in-patisserie-advanced-level-5/
+- 3de7c9cf-1 · https://www.eit.ac.nz/programmes/nz-diploma-in-wellness-and-relaxation-massage-level-5
+- 18bda822-c · https://www.eit.ac.nz/programmes/nzcert-in-health-and-wellbeing-advanced-support
+- 7d43ecfe-9 · https://www.eit.ac.nz/programmes/nzcert-in-health-and-wellbeing-support-work/
+- 159901cc-2 · https://www.eit.ac.nz/programmes/nzl-certificate-in-hairdressing-salon-support
+- 1874a492-6 · https://www.eit.ac.nz/programmes/postgraduate-certificate-in-business-analytics-level8
+- dec9a93e-d · https://www.eit.ac.nz/programmes/postgraduate-certificate-in-health-science
+- 7f8bd427-1 · https://www.eit.ac.nz/programmes/postgraduate-certificate-in-professional-supervision-level-8
+- 165d7ebd-8 · https://www.eit.ac.nz/programmes/postgraduate-diploma-in-health-science
+- 238cf97e-7 · https://www.eit.ac.nz/programmes/postgraduate-diploma-in-health-science-registered-nurse-prescribing-level-8/
+- 25e93e06-2 · https://www.eit.ac.nz/programmes/primary-industry-foundation-skills
+- 8da3f30a-2 · https://www.eit.ac.nz/programmes/primary-industry-foundation-skills/
+- 73d0fe8a-1 · https://www.eit.ac.nz/programmes/services-pathway/
+- ea93b2bb-d · https://www.eit.ac.nz/programmes/te-hiringa-o-te-taiao-kaupae-4-nz-certificate-in-maori-environment-practices-level-4
+- f7bbca00-5 · https://www.eit.ac.nz/programmes/te-hono-ki-toi-poutiriaomaster-of-professional-creative-practice
+- d6821b35-9 · https://www.eit.ac.nz/programmes/te-pokairua-reo-rumaki-kaupae-5-nz-diploma-in-te-reo-maori-immersion-level-5
+- b87e0c09-0 · https://www.eit.ac.nz/programmes/te-pokairua-reo-rumaki-kaupae-5-nz-diploma-in-te-reo-maori-immersion-level-5/
+- 860851ca-9 · https://www.eit.ac.nz/programmes/te-pokaitahi-tikanga-matauranga-maori-kaupae-3-new-zealand-certificate-in-tikanga-matauranga-maori-level-3
+- bbf53876-a · https://www.eit.ac.nz/programmes/te-pokaitahi-tikanga-waka-ama-kaupae-3-nz-certificate-in-tikanga-waka-ama-level-3
+- 68001181-8 · https://www.eit.ac.nz/programmes/te-pokaitahi-tikanga-waka-ama-kaupae-3-nz-certificate-in-tikanga-waka-ama-level-3/
+- fd543f3c-8 · https://www.eit.ac.nz/programmes/te-pokaitahi-tikanga-waka-ama-kaupae-4-nz-certificate-in-tikanga-waka-ama-level-4
+- b2fdd942-b · https://www.eit.ac.nz/programmes/te-pokaitahi-tikanga-waka-ama-kaupae-4-nz-certificate-in-tikanga-waka-ama-level-4/
+- 122758ca-4 · https://www.eit.ac.nz/programmes/te-tohu-paerua-mo-te-aka-whakaaroaro-master-postgraduate-professional-practice
+
+### V3 · inaccessible evidence, not judged
+
+**21 rows · shared policy d98b718a-c**. The text says “Some programmes vary from the requirements listed.” The numeric guide is an image link to English-Language-Requirements-2019.jpg. No readable score table on the cited copy. A general policy may apply if its scope is proved.
+
+- HB3900 Bachelor of Applied Social Sciences (Level 7) · 47aea22f-be39-4635-95e9-ffefb848c489 · IELTS 6.00 / 5.5 · d98b718a-c
+- HB3828 Bachelor of Arts (Maori) (Level 7) · e554f667-f3c0-4da6-b303-e78a22a6b101 · IELTS 6.00 / 5.5 · d98b718a-c
+- HB3858 Bachelor of Arts Honours (Maori) (Level 8) · 073cab8b-0a1d-4fb5-a156-46babd27b3cb · IELTS 6.00 / 5.5 · d98b718a-c
+- HB3899 Bachelor of Recreation and Sport (Level 7) · c06252aa-17b5-4e46-b209-97cf6e9a812e · IELTS 6.00 / 5.5 · d98b718a-c
+- 3098 Bachelor of Social Work (Honours) (Level 8) · eaf306a0-fc63-4f33-b3af-f8a39b7a2bb0 · IELTS 6.00 / 5.5 · d98b718a-c
+- HB3835 Bachelor of Wine Science (Level 7) · 1297f590-a5d3-46b2-a341-022e038e0a7a · IELTS 6.00 / 5.5 · d98b718a-c
+- TA4947 Te Toi O Nga Rangi Bachelor of Maori Visual Arts (Level 7) · 0fbf174c-9e3f-45ee-b639-65f080a0cbcb · IELTS 6.00 / 5.5 · d98b718a-c
+- 3841 Graduate Diploma in Information Technology (Level 7) · 25899a33-4f15-4578-8b93-5d3fc259557b · IELTS 6.50 / 6 · d98b718a-c
+- HB4002 Graduate Diploma in Information Technology (Level 7) · c5bbc315-511c-4b38-8ad5-97e9220a7965 · IELTS 6.50 / 6 · d98b718a-c
+- HB3975 Graduate Diploma in Oenology (Level 7) · 3654109b-4460-426b-9ead-f3a91f8e5ef0 · IELTS 6.50 / 6 · d98b718a-c
+- HB3949 Graduate Diploma in Professional Accounting (Level 7) · e175b937-f3b2-4ee5-9113-311654680c60 · IELTS 6.50 / 6 · d98b718a-c
+- HB3976 Graduate Diploma in Viticulture (Level 7) · d59a5a8c-3061-46df-a063-b9adaf8ecb35 · IELTS 6.50 / 6 · d98b718a-c
+- 5788 Master of Applied Data Analytics (180) (Level 9) · 342fae7b-5cc7-4686-b78b-dea657ebbe32 · IELTS 6.50 / 6 · d98b718a-c
+- 5787 Master of Applied Data Analytics (240) (Level 9) · 3a370870-a798-4896-9a6c-fde870a4d00c · IELTS 6.50 / 6 · d98b718a-c
+- HB3911 Master of Nursing (Level 9) · 8d03c7fd-3e16-474c-b93a-7a915a025d72 · IELTS 6.50 / 6 · d98b718a-c
+- WK2487 Master of Science (Human Performance Science) (Level 9) · e902e2bf-2a0f-49eb-8ac3-10dbbe918cab · IELTS 6.50 / 6 · d98b718a-c
+- 5790 Postgraduate Certificate in Applied Data Analytics (Level 8) · b3cddf80-f189-423e-bd88-70be2e65e21e · IELTS 6.50 / 6 · d98b718a-c
+- 3920 Postgraduate Certificate in Educational Leadership and Management (Level 8) · 18d53d06-77f9-4aba-a7a3-8f618f794850 · IELTS 6.50 / 6 · d98b718a-c
+- WK2484 Postgraduate Certificate in Sport and Exercise Science (Level 8) · 3bc2f55c-3044-4076-9ec8-c677cf70ddaf · IELTS 6.50 / 6 · d98b718a-c
+- 5789 Postgraduate Diploma in Applied Data Analytics (Level 8) · 90ef0700-8389-4059-9723-e8095f9f30bd · IELTS 6.50 / 6 · d98b718a-c
+- WK2485 Postgraduate Diploma in Sport and Exercise Science (Level 8) · f5b1726a-f0bd-46e6-bed3-50519c8737aa · IELTS 6.50 / 6 · d98b718a-c
+
+**134 rows · original programme citations lack readable matching text**. Each line gives course, row, active score / bands, cited copy, and a separate readable copy at the same URL. The second copy is a lead, never a PASS for the first. 107 have a numeric comparison. Of these, 47 PTE and 5 IELTS rows omit minima visible on other copies. For 2636, 3431 and 3212, two IELTS clauses appear (6.0/5.5 and 5.5/5.0). For 3201 the other copy prints 6.5/6.0 versus 6.0 without bands, but also says the programme is not currently offered to international students. Do not change a threshold without resolving intake and audience.
+
+- 2627 New Zealand Certificate in Arts and Design (Level 4) · 3efe8153-1e26-4010-99cf-f4578ae88291 · IELTS 5.00 / 5 · 14bf9382-0 · other c009e5e8-5 “IELTS Academic score of 5, with no band score lower than 5”
+- 2452 New Zealand Certificate in Business (Administration and Technology) (Level 3) · a647d609-c1a8-47df-9426-9c11c352b87f · IELTS 5.00 / 5 · fe548f2d-3 · other 09a36578-d · no clear numeric comparison
+- 2100 New Zealand Certificate in Cookery (Level 3) · 0dac07ff-9c22-4a8e-ae80-d0ab9f2cdbee · IELTS 5.00 / 5 · d223a40f-0 · other 99ac967b-8 · no clear numeric comparison
+- 4316 New Zealand Certificate in Electrical Pre-Trade (Level 3) · 66604eb7-4e9e-4389-b902-6d921d44392d · IELTS 5.00 / 5 · 1bb6eec2-7 · other 5a503dfb-7 · no clear numeric comparison
+- 2715 New Zealand Certificate in Mechanical Engineering (Level 3) · ef27bc04-e744-44ea-9c18-cf8d03687f87 · IELTS 5.00 / 5 · 933f6eae-1 · other 037e2a42-e · no clear numeric comparison
+- 2570 New Zealand Certificate in Outdoor Experiences (Level 3) · 5ff30b32-9bb2-4797-a2b0-aac1482d2a42 · IELTS 5.00 / 5 · ebc5b447-9 · other b13a3634-3 · no clear numeric comparison
+- 3442 New Zealand Certificate in Skin Care and Cosmetics (Level 3) · 6f157454-f3df-45b6-bc2a-de0eccc7cac6 · IELTS 5.00 / 5 · be2d6d32-8 · other 5733a4e7-8 “IELTS Academic score of 5.0, with no band score lower than 5.0”
+- 2863 New Zealand Certificate in Study and Employment Pathways (Level 3) · f24ec97b-d46b-43b6-b29c-7d9aec184ec3 · IELTS 5.00 / 5 · f74b2d8f-5 · other 67e5f372-0 · no clear numeric comparison
+- 2199 New Zealand Certificate in Tourism (Level 3) · a04e464e-994d-4547-bc8b-8b9c6239793b · IELTS 5.00 / 5 · ccb9de5c-a · other 24bc737d-9 · no clear numeric comparison
+- 3097 New Zealand Certificate in Automotive Engineering (Level 3) · 48836231-0802-43a9-9bf0-4a3795e43253 · IELTS 5.50 / 5.5 · b3ef34b6-d · other 6582bd73-6 · no clear numeric comparison
+- 1842 New Zealand Certificate in Baking (Generalist) (Level 4) · 6a176a86-e1f0-411c-a8d0-7d08b2e04fb9 · IELTS 5.50 / 5 · 08b5ffcb-5 · other a88aef41-4 · no clear numeric comparison
+- 1841 New Zealand Certificate in Baking (Level 3) · 1bc0e80f-f5c8-487c-b169-67675485b465 · IELTS 5.50 / 5 · 8800cf91-2 · other 605690c4-9 · no clear numeric comparison
+- 3444 New Zealand Certificate in Beauty Therapy (Level 4) · 4697097a-bcf0-4c4c-a7bf-5c82453d3685 · IELTS 5.50 / 5 · abf5e5d2-2 · other 20dfe583-1 “IELTS Academic score of 5.5, with no band score lower than 5.0”
+- 2455 New Zealand Certificate in Business (Accounting Support Services) (Level 4) · 50fd1bd8-be1d-4e34-87e2-78d25ec21579 · IELTS 5.50 / 5 · b5ff1e55-e · other 76772d1a-5 · no clear numeric comparison
+- 2115 New Zealand Certificate in Commercial Barbering (Level 4) · dbb6d8c1-48e4-4f68-83ad-2ef7ed95411f · IELTS 5.50 / no bands · a992973a-9 · other d635c72b-6 “IELTS Academic score of 5.5, with no band score lower than 5.0”
+- 3915 New Zealand Certificate in Electric Vehicle Automotive Engineering (Level 5) · b99628f5-310e-4423-b701-db5bab4c3760 · IELTS 5.50 / 5 · 58019866-f · other 567398fa-c “IELTS Academic score of 5.5, with no band score lower than 5”
+- 3563 New Zealand Certificate in Exercise (Level 4) · 41186222-bb55-451a-9bf0-608e40df2530 · IELTS 5.50 / 5 · 355a5b0c-a · other 35052c6c-d “IELTS Academic score of 5.5, with no band score lower than 5.0”
+- 3564 New Zealand Certificate in Exercise (Level 5) · e0ff1346-a1b9-4235-98ba-860e531bc005 · IELTS 5.50 / 5 · 6adbaa03-2 · other 7e01983e-c “IELTS Academic score of 5.5, with no band score lower than 5”
+- 4108 New Zealand Certificate in Health and Wellbeing (Advanced Care and Support) (Level 4) · 7ac524ee-b51d-4211-8d89-6060267a7ab6 · IELTS 5.50 / 5 · 0df21fed-b · other f718312c-d “IELTS Academic score of 5.5, with no band score lower than 5.0”
+- 2594 New Zealand Certificate in Information Technology Essentials (Level 4) · 00cc34fe-2580-44f4-9b87-b699e0bccb5e · IELTS 5.50 / 5 · 386eb09f-0 · other 2e6685ed-1 · no clear numeric comparison
+- 2860 New Zealand Certificate in Study and Employment Pathways (Level 4) · 920e0369-b36b-4adc-b09a-97bffcc185a5 · IELTS 5.50 / 5 · 05e437d9-1 · other 06928822-3 · no clear numeric comparison
+- 2202 New Zealand Certificate in Tourism (Level 4) · 57e581ef-cbfa-4352-b1e1-d4320382ab6f · IELTS 5.50 / 5 · cebf5621-0 · other b8bf3a14-b · no clear numeric comparison
+- 2636 New Zealand Diploma in Arts and Design (Level 5) · f1e6d318-c9ff-4e43-8716-3735202b2994 · IELTS 5.50 / 5 · e00d0bf3-7 · other a4b8dc3e-4 “IELTS (Academic) score of 5.5 with no band score lower than 5.0” / “IELTS Academic score of 6, with no band score lower than 5.5”
+- 3445 New Zealand Diploma in Beauty Therapy (Level 5) · 1842b0fe-0abb-42fc-9ca2-ee63d6683ceb · IELTS 5.50 / 5 · 3aeeccf3-b · other 051ff977-3 “IELTS Academic score of 5.5, with no band score lower than 5.0”
+- 2459 New Zealand Diploma in Business (Level 5) · fb86def2-112f-4c67-b8bb-3d4fc97b641b · IELTS 5.50 / 5 · eebca5ad-3 · other cca85384-a · no clear numeric comparison
+- 2102 New Zealand Diploma in Culinary Practice (Level 5) · d6547e23-dbb8-4341-9378-6475c32f9c36 · IELTS 5.50 / no bands · b264dbcf-6 · other 4a680bc7-6 · no clear numeric comparison
+- 2964 New Zealand Diploma in Environmental Management (Level 5) · 56184948-623d-4756-95a5-d37bf72a46b2 · IELTS 5.50 / 5 · da219102-c · other 392ab64b-d “IELTS (Academic) score of 5.5 with no band score lower than 5.0”
+- 2641 New Zealand Diploma in Fashion (Level 5) · ec972c02-1377-49c7-864f-a8251a417b1a · IELTS 5.50 / 5 · 5313a253-0 · other 14b66521-c “IELTS (Academic) score of 5.5 with no band score lower than 5.0” / “IELTS Academic score of 5.5, with no band score lower than 5”
+- 3244 New Zealand Diploma in Health and Wellbeing (Practice/Applied Practice) (Level 5) · 2268464d-4f12-401a-93a7-2439c89c939e · IELTS 5.50 / 5 · bfdbbc1a-8 · other 59774b0b-a “IELTS Academic score of 5.5, with no band score lower than 5.0”
+- 2597 New Zealand Diploma in Information Systems (Level 5) · 8595d471-836e-42af-8882-e22834b7a6c1 · IELTS 5.50 / 5 · 26bffc03-d · other 0e609836-5 “IELTS (Academic) score of 5.5 with no band score lower than 5.0” / “IELTS Academic score of 5.5, with no band score lower than 5.0”
+- 3431 New Zealand Diploma in Music (Level 5) · 41e5a6c1-258e-4d7a-a2a0-141701a67f33 · IELTS 5.50 / no bands · ae6251c9-3 · other 7064caa1-0 “IELTS (Academic) score of 5.5 with no band score lower than 5.0” / “IELTS Academic score of 6, with no band score lower than 5.5”
+- 3212 New Zealand Diploma in Screen Production (Level 5) · 2e244853-1257-494d-84a4-dd92c02dd8dd · IELTS 5.50 / no bands · 0d20f052-e · other 76dbfae5-7 “IELTS (Academic) score of 5.5 with no band score lower than 5.0” / “IELTS Academic score of 6, with no band score lower than 5.5”
+- 3627 New Zealand Diploma in Sport, Recreation and Exercise (Level 5) · ccc4f191-fa09-4137-9ae5-9db4eb0ac100 · IELTS 5.50 / 5 · ab59135b-4 · other 268d9f27-5 “IELTS (Academic) score of 5.5 with no band score lower than 5.0” / “IELTS Academic score of 5.5, with no band score lower than 5”
+- 2206 New Zealand Diploma in Tourism and Travel (Level 5) · e44515c7-cc36-4bac-981f-00daa15c7e98 · IELTS 5.50 / 5 · d781a52c-5 · other 8f51cb71-8 · no clear numeric comparison
+- 2346 Te Hiringa o te Taiao (Kaupae 4) · e6c4914e-f8ce-431c-a245-ed5520d32afd · IELTS 5.50 / 5 · 6b795b33-b · other 3b055b0d-c “IELTS Academic score of 5.5, with no band score lower than 5”
+- HB3826 Bachelor of Business Studies (Level 7) · c7df47f5-9b18-4049-a835-8154cd538e06 · IELTS 6.00 / 5.5 · 7ad7a55e-6 · other 03f0d446-9 “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- HB3834 Bachelor of Computing Systems (Level 7) · de5b925c-a880-4c90-904f-9abfe343ac5b · IELTS 6.00 / 5.5 · f3a100ed-8 · other c831351e-a “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- 3821 Bachelor of Computing Systems (Level 7) · ec4d7d64-5b57-4ae4-9797-cafaf1b0f0d0 · IELTS 6.00 / 5.5 · 06aa567a-e · other c831351e-a “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- 5535 Bachelor of Environmental Studies (Level 7) · 4d1473a2-2828-4417-9b07-63823286ec1d · IELTS 6.00 / 5.5 · 734d9322-0 · other 43201773-6 “IELTS (Academic) score of 6.0 with no band score lower than 5.5” / “IELTS Academic score of 6.0, with no band score lower than 5.5”
+- 3885 Bachelor of Sport and Exercise Science (Level 7) · 37612e46-2597-4108-947a-2e44efeb81e4 · IELTS 6.00 / 5.5 · f8d1d4ea-4 · other 3e885fd3-f “IELTS (Academic) score of 6.0 with no band score lower than 5.5” / “IELTS Academic score of 6, with no band score lower than 5.5”
+- 4001 Bachelor of Veterinary Nursing (Level 7) · b110618e-d13a-4865-b65c-c42940d4003f · IELTS 6.00 / 5.5 · 515d38c4-9 · other f2001774-c “IELTS (Academic) score of 6.0 with no band score lower than 5.5” / “IELTS Academic score of 6, with no band score lower than 5.5”
+- 4048 Bachelor of Viticulture and Wine Science (Level 7) · 74f930b6-ee7d-4b75-9944-c11a5bb59ea0 · IELTS 6.00 / 5.5 · 839c2e26-1 · other 03f1fabe-6 “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- HB3974 Graduate Diploma in Business (Level 7) · 62c05585-c558-4d75-83de-fb02348d7a3d · IELTS 6.00 / 5.5 · 759cf108-e · other 9faccb37-c “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- 5536 Graduate Diploma in Environmental Studies (Level 7) · ef51d351-25bf-49fb-b95c-d6b75ece3326 · IELTS 6.00 / 5.5 · 70804ea9-a · other a37c898a-3 “IELTS (Academic) score of 6.0 with no band score lower than 5.5” / “IELTS Academic score of 6.0, with no band score lower than 5.5”
+- 4049 Graduate Diploma in Viticulture Science (Level 7) · b1b74c6f-4e3f-499f-af6c-4e224ca1ca3a · IELTS 6.00 / 5.5 · e554754f-b · other 2228c54c-3 “IELTS (Academic) score of 6.0, with no band score lower than 5.5” / “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- 4463 Graduate Diploma in Wine Science (Level 7) · c513079b-b38d-41e2-9de7-34f1292ca7ed · IELTS 6.00 / 5.5 · 14c6a2d8-7 · other 23b11b3a-5 “IELTS (Academic) score of 6.0, with no band score lower than 5.5” / “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- 2790 New Zealand Certificate in Ng&#257; Toi (Level 4) · 150fcb36-47ac-485e-99b7-41515f49ba64 · IELTS 6.00 / 5.5 · 68c7d969-4 · other be6de4f0-9 · no clear numeric comparison
+- 2416 New Zealand Diploma in Architectural Technology (Level 6) · f0a80889-691f-4936-a902-4a109d4812ac · IELTS 6.00 / 5.5 · d129fa02-2 · other e082ecac-4 “IELTS (Academic) score of 6.0 with no band score lower than 5.5”
+- 2637 New Zealand Diploma in Arts and Design (Level 6) · 15851090-8da4-4d85-a3bb-2cd9d9459317 · IELTS 6.00 / 5.5 · 8284f05e-a · other c118b329-b “IELTS (Academic) score of 6.0 with no band score lower than 5.5” / “IELTS Academic score of 6, with no band score lower than 5.5”
+- 2791 New Zealand Diploma in Ng&#257; Toi (Level 5) · 363939f8-875d-4f06-be81-dead423ba3eb · IELTS 6.00 / 5.5 · e0ea2093-9 · other da434739-9 · no clear numeric comparison
+- 2741 New Zealand Diploma in Remedial Massage (Level 6) · ebd117c3-095f-4c79-98f7-4ba445919ab8 · IELTS 6.00 / 5.5 · 34411364-b · other bf08cdfa-d “IELTS Academic score of 6, with no band score lower than 5.5”
+- 3201 Te Hono ki Toi (Poutiri-a-rangi) · c8759d89-e8b0-49eb-8c37-07578b919182 · IELTS 6.00 / no bands · 46bfdcc2-9 · other 89853f14-6 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- HB3812 Bachelor of Nursing (Level 7) · 81b7e0d2-991a-43ba-8d4c-b595c5963acc · IELTS 6.50 / 6.5 · 045ff74f-9 · other d910970f-4 · no clear numeric comparison
+- 3095 Bachelor of Social Work (Level 7) · 14f62f64-eeea-4e49-92a8-b96a341dcf7b · IELTS 6.50 / 6.5 · 652f5081-3 · other 9a49b74e-d · no clear numeric comparison
+- 2519 Master of Applied Management (180) (Level 9) · 41688710-5e5c-45d1-b740-78150e03b9f2 · IELTS 6.50 / 6 · 3c868f94-1 · other 943da715-a “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4121 Master of Applied Management (240) (Level 9) · 9f0c7399-aeed-47e5-8d9a-2320b6df614f · IELTS 6.50 / 6 · 2c5a51d7-3 · other 943da715-a “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4097 Master of Digital Business (180) (Level 9) · e7ce1e5a-2915-4212-b9af-47b8b6d819f0 · IELTS 6.50 / 6 · c083d290-2 · other 53dbf512-d “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4095 Master of Digital Business (240) (Level 9) · aa7be420-fc9d-406d-9884-c53b31b72cd5 · IELTS 6.50 / 6 · 028fc676-b · other 53dbf512-d “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 2813 Master of Health Science (Level 9) · edf6162a-c9a1-4786-9177-7759e7b08e5a · IELTS 6.50 / 6 · 1416e92e-0 · other 7152eb8a-f “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 2651 Master of Information Technology (180) (Level 9) · f2d53d30-d782-4134-a765-4e51a45163c3 · IELTS 6.50 / 6 · 5c8ab217-e · other bbe3ec8d-0 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4093 Master of Information Technology (240) (Level 9) · effcf4fe-c297-40e5-8476-507829c75382 · IELTS 6.50 / no bands · a630a38d-9 · other bbe3ec8d-0 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4117 Master of Logistics and Supply Chain Management (180) (Level 9) · d6310c97-afe4-429a-85c7-fb5dd52100b3 · IELTS 6.50 / 6 · 30febd25-d · other 7f38144a-3 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4116 Master of Logistics and Supply Chain Management (240) (Level 9) · 22b42812-7587-4216-b76b-f7f625ad6b4e · IELTS 6.50 / 6 · ddd644e7-9 · other 7f38144a-3 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 3852 Master of Nursing Science (Level 9) · 987c9a26-99cf-4a6b-a61c-50d2352b1658 · IELTS 6.50 / 6 · e693127e-8 · other 1da7c2b9-f “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 3538 Master of Professional Practice (Level 9) · 485a7e25-2eda-43bd-97f3-d0d16a4730fe · IELTS 6.50 / 6 · bb535688-e · other f146c8c2-6 · no clear numeric comparison
+- 4381 Master of Wine Business and Innovation (180) (Level 9) · b2504d3c-4131-4e57-a90a-0ebca852326f · IELTS 6.50 / 6 · bc254ad5-7 · other 1098129d-9 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 4380 Master of Wine Business and Innovation (240) (Level 9) · e666bf94-dabe-4f4f-abcb-f67dc978dcda · IELTS 6.50 / 6 · d542131a-0 · other 1098129d-9 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 5354 New Zealand Diploma in Enrolled Nursing (Level 5) · 66fbaf28-f3ac-4d9a-bd37-92d18c71837f · IELTS 6.50 / 6.5 · 9067e32c-0 · other de4c1629-7 · no clear numeric comparison
+- 2889 New Zealand Diploma in Enrolled Nursing (Level 5) · 6bfc85a2-e56f-4a8e-bad0-3e09918d4013 · IELTS 6.50 / 6.5 · a7e2c0dc-a · other de4c1629-7 · no clear numeric comparison
+- 2527 Postgraduate Certificate in Applied Management (Level 8) · 988d090b-011c-4d19-ae45-a0af7b08801e · IELTS 6.50 / 6 · 0e471d42-f · other 943da715-a “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4315 Postgraduate Certificate in Business Analytics (Level 8) · e6f29290-064b-4e15-aa15-b0acd6495b7b · IELTS 6.50 / 6 · 2ce177bb-d · other 01a1c23e-8 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 4100 Postgraduate Certificate in Digital Business (Level 8) · 3e6b6793-be1c-46cb-8f94-4d28a8f18900 · IELTS 6.50 / 6 · 37c228c9-8 · other 53dbf512-d “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- HBH002 Postgraduate Certificate in Health Science (Level 8) · 358cd85e-4069-4b38-92de-e4a66828bcfd · IELTS 6.50 / 6 · a5166ab5-0 · other 7a21f185-0 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- HB3963 Postgraduate Certificate in Health Science (Level 8) · 84d17254-8f8b-4b6a-8816-50015e3e6e4d · IELTS 6.50 / 6 · 1690cc4c-7 · other 7a21f185-0 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 4096 Postgraduate Certificate in Information Technology (Level 8) · cee06291-7203-4409-a225-243b6c613a4b · IELTS 6.50 / 6 · da97c172-a · other bbe3ec8d-0 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4123 Postgraduate Certificate in Logistics and Supply Chain Management (Level 8) · 71a43306-ce9f-4147-971c-9b3c4ac68900 · IELTS 6.50 / 6 · 53ad5c19-3 · other 7f38144a-3 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4119 Postgraduate Certificate in Logistics and Supply Chain Management (Level 8) · c4bf6de6-20c6-4f37-9f5b-f7a3a9830a59 · IELTS 6.50 / 6 · fe276a71-7 · other 7f38144a-3 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4046 Postgraduate Certificate in Professional Supervision (Level 8) · cacb0558-9505-4b05-94d9-87be1a1c4b6a · IELTS 6.50 / 6 · 5920cd53-e · other c25ae2cd-4 · no clear numeric comparison
+- 4248 Postgraduate Certificate in Wine Business and Innovation (Level 8) · 750157b4-e25b-4536-a4d2-048e0a4a2bc7 · IELTS 6.50 / 6 · da75b745-9 · other 1098129d-9 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 2520 Postgraduate Diploma in Applied Management (Level 8) · 0527f73a-a6d6-4695-a498-240c301e52b0 · IELTS 6.50 / 6 · d3de412b-b · other 943da715-a “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4099 Postgraduate Diploma in Digital Business (Level 8) · 1105a811-6015-41ae-ade3-6b472dbe79c0 · IELTS 6.50 / 6 · 8ba6e9dd-f · other 53dbf512-d “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- HB3849 Postgraduate Diploma in Health Science (Level 8) · afc115a6-4c7d-410d-89c1-ecbe57b1f6d7 · IELTS 6.50 / 6 · 9a11c573-6 · other ec8d3b6c-1 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 2036 Postgraduate Diploma in Information Technology (Level 8) · a39641a3-22d6-4941-857d-5e088558527c · IELTS 6.50 / 6 · faf8ff2c-4 · other bbe3ec8d-0 “IELTS (Academic) score of 6.5 with no band score lower than 6.0” / “IELTS Academic score of 6.5, with no band score lower than 6”
+- 4382 Postgraduate Diploma in Wine Business and Innovation (Level 8) · 919b7ad2-5eb5-4f4b-84bc-615d9e15d622 · IELTS 6.50 / 6 · 84b0546f-9 · other 1098129d-9 “IELTS (Academic) score of 6.5 with no band score lower than 6.0”
+- 3202 Te Hono ki Toi (Poutiriao) · 17388a32-e616-4277-a98b-d9118871f41d · IELTS 6.50 / 6.5 · 09e543a9-2 · other 0de1ddfa-5 · no clear numeric comparison
+- 3537 Te Tohu Titohu mo Te Aka Whakaaroaro (Level 8) · 697ea1ba-9cd6-4035-a1cf-fe0357b7b766 · IELTS 6.50 / 6 · 038dd4e3-d · other f146c8c2-6 · no clear numeric comparison
+- 4474 Bachelor of Teaching (Early Childhood Education) (Level 7) · 58b2b969-b7ee-4ac2-9c8f-8d4b57700808 · IELTS 7.00 / 7 · 2fe5c4d5-a · other 42d86bf3-1 “IELTS Academic score of 7, with no band score lower than 7” / “IELTS (Academic) score of 7.0 with no band score lower than 7.0”
+- 2597 New Zealand Diploma in Information Systems (Level 5) · 9bc58397-3da9-4021-901b-99be707f41bd · PTE 42.00 / no bands · 26bffc03-d · other 0e609836-5 “PTE (Academic) score of 42 with no band score lower than 36”
+- 3627 New Zealand Diploma in Sport, Recreation and Exercise (Level 5) · 4984b327-273a-43df-bde7-cba4e42fa11e · PTE 42.00 / no bands · ab59135b-4 · other 268d9f27-5 “PTE (Academic) score of 42 with no band score lower than 36”
+- HB3826 Bachelor of Business Studies (Level 7) · 275c5925-46ca-4e79-bc01-7e1c67dbf6b8 · PTE 50.00 / no bands · 7ad7a55e-6 · other 03f0d446-9 “PTE (Academic) score of 50 with no band score lower than 42”
+- 3821 Bachelor of Computing Systems (Level 7) · 78038327-037e-4017-a479-868bd0d6e99e · PTE 50.00 / no bands · 06aa567a-e · other c831351e-a “PTE (Academic) score of 50 with no band score lower than 42”
+- HB3834 Bachelor of Computing Systems (Level 7) · 87dd8201-7d61-4864-929a-e370a5da37d1 · PTE 50.00 / no bands · f3a100ed-8 · other c831351e-a “PTE (Academic) score of 50 with no band score lower than 42”
+- 5535 Bachelor of Environmental Studies (Level 7) · 7f00cd17-5ddb-407f-bb63-b6d13a793283 · PTE 50.00 / no bands · 734d9322-0 · other 43201773-6 “PTE (Academic) score of 50 with no band score lower than 42”
+- 3885 Bachelor of Sport and Exercise Science (Level 7) · 680bc671-4730-4cb5-824f-106bc45b850b · PTE 50.00 / no bands · f8d1d4ea-4 · other 3e885fd3-f “PTE (Academic) score of 50 with no band score lower than 42”
+- 4001 Bachelor of Veterinary Nursing (Level 7) · 9e74ffb2-8d9e-476c-b415-88a468afb6dd · PTE 50.00 / no bands · 515d38c4-9 · other f2001774-c “PTE (Academic) score of 50 with no band score lower than 42”
+- 4048 Bachelor of Viticulture and Wine Science (Level 7) · 6e46dbef-0955-4971-bcc6-e61c3f0531fe · PTE 50.00 / no bands · 839c2e26-1 · other 03f1fabe-6 “PTE (Academic) score of 50 with no band score lower than 42”
+- HB3974 Graduate Diploma in Business (Level 7) · 261fb5b5-1e5d-44fb-b599-059a64417e67 · PTE 50.00 / no bands · 759cf108-e · other 9faccb37-c “PTE (Academic) score of 50 with no band score lower than 42”
+- 5536 Graduate Diploma in Environmental Studies (Level 7) · 40d9633f-bf5a-4066-9a91-9c072e29aaab · PTE 50.00 / no bands · 70804ea9-a · other a37c898a-3 “PTE (Academic) score of 50 with no band score lower than 42”
+- 4049 Graduate Diploma in Viticulture Science (Level 7) · ac5d5ad3-e25c-45a9-b123-d057778fa8e5 · PTE 50.00 / no bands · e554754f-b · other 2228c54c-3 “PTE (Academic) score of 50 with no band score lower than 42”
+- 4463 Graduate Diploma in Wine Science (Level 7) · 18bcacc8-3a9d-4bbd-8d0c-9d48827de4b2 · PTE 50.00 / no bands · 14c6a2d8-7 · other 23b11b3a-5 “PTE (Academic) score of 50 with no band score lower than 42”
+- 2416 New Zealand Diploma in Architectural Technology (Level 6) · a118fdcc-1e02-4665-968b-e3fd69f10206 · PTE 50.00 / no bands · d129fa02-2 · other e082ecac-4 “PTE (Academic) score of 50 with no band score lower than 42”
+- 2636 New Zealand Diploma in Arts and Design (Level 5) · fc21fd9b-1d8f-40a6-a6a0-4a56a4835771 · PTE 50.00 / no bands · e00d0bf3-7 · other a4b8dc3e-4 “PTE (Academic) score of 50 with no band score lower than 42”
+- 2637 New Zealand Diploma in Arts and Design (Level 6) · 37502de6-bd78-4bbc-8645-5c78c3bb57f1 · PTE 50.00 / no bands · 8284f05e-a · other c118b329-b “PTE (Academic) score of 50 with no band score lower than 42”
+- 2641 New Zealand Diploma in Fashion (Level 5) · bb4ef745-c335-4c9a-87b8-08ba3b923fb2 · PTE 50.00 / no bands · 5313a253-0 · other 14b66521-c “PTE (Academic) score of 50 with no band score lower than 42”
+- 3431 New Zealand Diploma in Music (Level 5) · 85dae253-56e4-454b-965c-8b5fd78dc03f · PTE 50.00 / no bands · ae6251c9-3 · other 7064caa1-0 “PTE (Academic) score of 50 with no band score lower than 42”
+- 3212 New Zealand Diploma in Screen Production (Level 5) · 6b5d70cc-e49f-456b-9216-3546b9ab99cc · PTE 50.00 / no bands · 0d20f052-e · other 76dbfae5-7 “PTE (Academic) score of 50 with no band score lower than 42”
+- HB3812 Bachelor of Nursing (Level 7) · ea88837a-ca2a-449d-ab9c-c863529a2531 · PTE 58.00 / no bands · 045ff74f-9 · other d910970f-4 “PTE (Academic) score of 58 with no band score lower than 58”
+- 2519 Master of Applied Management (180) (Level 9) · d2a03938-0eba-4f7d-8c8c-8f1c349ecf21 · PTE 58.00 / no bands · 3c868f94-1 · other 943da715-a “PTE (Academic) score of 58 with no band score lower than 50”
+- 4121 Master of Applied Management (240) (Level 9) · 3ae403c0-2ca4-478d-9e09-b36994143744 · PTE 58.00 / no bands · 2c5a51d7-3 · other 943da715-a “PTE (Academic) score of 58 with no band score lower than 50”
+- 4097 Master of Digital Business (180) (Level 9) · da9781f6-abc0-447f-9bc6-c050a3b4728b · PTE 58.00 / no bands · c083d290-2 · other 53dbf512-d “PTE (Academic) score of 58 with no band score lower than 50”
+- 4095 Master of Digital Business (240) (Level 9) · 45ae992a-2dbe-4785-aa47-b2793776b0f1 · PTE 58.00 / no bands · 028fc676-b · other 53dbf512-d “PTE (Academic) score of 58 with no band score lower than 50”
+- 2813 Master of Health Science (Level 9) · a613f759-e76f-4c4f-b077-a6c5959bf7fd · PTE 58.00 / no bands · 1416e92e-0 · other 7152eb8a-f “PTE (Academic) score of 58 with no band score lower than 50”
+- 2651 Master of Information Technology (180) (Level 9) · 9a38c332-6fcd-4927-b6cb-f24b2669ccef · PTE 58.00 / no bands · 5c8ab217-e · other bbe3ec8d-0 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4117 Master of Logistics and Supply Chain Management (180) (Level 9) · 375a47fb-84cd-4943-97e7-23b846da7bc6 · PTE 58.00 / no bands · 30febd25-d · other 7f38144a-3 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4116 Master of Logistics and Supply Chain Management (240) (Level 9) · 69dda2a2-02eb-4cd8-bf68-e6fef4eb6d7a · PTE 58.00 / no bands · ddd644e7-9 · other 7f38144a-3 “PTE (Academic) score of 58 with no band score lower than 50”
+- 3852 Master of Nursing Science (Level 9) · f05b7b8d-742a-49de-968c-d91cd2dc1af8 · PTE 58.00 / no bands · e693127e-8 · other 1da7c2b9-f “PTE (Academic) score of 58 with no band score lower than 50”
+- 4381 Master of Wine Business and Innovation (180) (Level 9) · b19971d5-ba79-4050-a749-75a20fa96ba0 · PTE 58.00 / no bands · bc254ad5-7 · other 1098129d-9 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4380 Master of Wine Business and Innovation (240) (Level 9) · bd28a2e3-6f7e-43d3-aa61-3395d0fdd7d9 · PTE 58.00 / no bands · d542131a-0 · other 1098129d-9 “PTE (Academic) score of 58 with no band score lower than 50”
+- 2527 Postgraduate Certificate in Applied Management (Level 8) · 205380ff-407b-41ea-8bd7-3054149dfb4e · PTE 58.00 / no bands · 0e471d42-f · other 943da715-a “PTE (Academic) score of 58 with no band score lower than 50”
+- 4315 Postgraduate Certificate in Business Analytics (Level 8) · a29a2d08-39c6-4b51-8cd4-006d84f73612 · PTE 58.00 / no bands · 2ce177bb-d · other 01a1c23e-8 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4100 Postgraduate Certificate in Digital Business (Level 8) · 0e9c014d-ead6-4d5c-a7ea-18b24621cc0b · PTE 58.00 / no bands · 37c228c9-8 · other 53dbf512-d “PTE (Academic) score of 58 with no band score lower than 50”
+- HBH002 Postgraduate Certificate in Health Science (Level 8) · e797141c-851e-45ef-8caa-ac60e894e534 · PTE 58.00 / no bands · a5166ab5-0 · other 7a21f185-0 “PTE (Academic) score of 58 with no band score lower than 50”
+- HB3963 Postgraduate Certificate in Health Science (Level 8) · e973bf7c-a4aa-4c87-8e12-f0916bd7f2fb · PTE 58.00 / no bands · 1690cc4c-7 · other 7a21f185-0 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4096 Postgraduate Certificate in Information Technology (Level 8) · 4c428b9e-a2d1-4cef-9829-f4b0a434922b · PTE 58.00 / no bands · da97c172-a · other bbe3ec8d-0 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4123 Postgraduate Certificate in Logistics and Supply Chain Management (Level 8) · 65acaaf1-2e3d-4bc0-beb3-5a3ed0872611 · PTE 58.00 / no bands · 53ad5c19-3 · other 7f38144a-3 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4119 Postgraduate Certificate in Logistics and Supply Chain Management (Level 8) · 8ba48471-cfaf-4245-8eca-da0a10ae71ea · PTE 58.00 / no bands · fe276a71-7 · other 7f38144a-3 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4248 Postgraduate Certificate in Wine Business and Innovation (Level 8) · a7183613-3402-4c00-8642-e833f9c549a7 · PTE 58.00 / no bands · da75b745-9 · other 1098129d-9 “PTE (Academic) score of 58 with no band score lower than 50”
+- 2520 Postgraduate Diploma in Applied Management (Level 8) · 1eccda00-03c3-4eda-b980-8fcfc3cccaa0 · PTE 58.00 / no bands · d3de412b-b · other 943da715-a “PTE (Academic) score of 58 with no band score lower than 50”
+- 4099 Postgraduate Diploma in Digital Business (Level 8) · 7e5a7f32-8b35-4d80-8c5f-48838b7d28a6 · PTE 58.00 / no bands · 8ba6e9dd-f · other 53dbf512-d “PTE (Academic) score of 58 with no band score lower than 50”
+- HB3849 Postgraduate Diploma in Health Science (Level 8) · 197965f5-6a73-4f79-a42f-be12754cea13 · PTE 58.00 / no bands · 9a11c573-6 · other ec8d3b6c-1 “PTE (Academic) score of 58 with no band score lower than 50”
+- 2036 Postgraduate Diploma in Information Technology (Level 8) · 6e213a2d-a206-49f6-bac4-0479643d14fa · PTE 58.00 / no bands · faf8ff2c-4 · other bbe3ec8d-0 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4382 Postgraduate Diploma in Wine Business and Innovation (Level 8) · bc98e161-bf84-49ca-ad69-ee1311a3b698 · PTE 58.00 / no bands · 84b0546f-9 · other 1098129d-9 “PTE (Academic) score of 58 with no band score lower than 50”
+- 3201 Te Hono ki Toi (Poutiri-a-rangi) · d48eb00d-882d-40c0-a9ae-a09e6030eb2d · PTE 58.00 / no bands · 46bfdcc2-9 · other 89853f14-6 “PTE (Academic) score of 58 with no band score lower than 50”
+- 4474 Bachelor of Teaching (Early Childhood Education) (Level 7) · cd8c5678-3367-4fc0-835e-0510731f1247 · PTE 65.00 / no bands · 2fe5c4d5-a · other 42d86bf3-1 “PTE (Academic) score of 65 with no band score lower than 65”
+
+HANDOVER · COORD-S1 · Hold EIT 789 and 790. Check 4289 IELTS and HB3836 PTE minima first, preserve 2740’s international exclusion, and review 3201 and the three dual IELTS clauses separately. W10 remains open for the actual Durham and Canadore first-year receipts. Reconcile the pre-existing Canadore annual rows without treating them as new writes.
+
+END 03 Jan 2027 05:54:39 AEDT · rows done 2 · parked 1 · next Durham and Canadore W10 after first-year writes, otherwise Employment Focus Limited V3, newest COORD-S1 lines first.
