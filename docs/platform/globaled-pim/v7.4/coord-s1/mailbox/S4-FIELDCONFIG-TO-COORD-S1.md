@@ -170,3 +170,9 @@ HANDOVER 03 Jan 2027 03:30:08 AEDT · COORD-S1 to S2-Acceptance · UBC v4/name d
 END 03 Jan 2027 03:30:08 AEDT · rows done 3 · parked 3 · next University of Manitoba, row 41, subject to current assignments.
 
 KICK-OFF 03 Jan 2027 04:17:21 AEDT · S4-FieldConfig · R756 · F18 University of Manitoba, F19 University of Lethbridge and Simon Fraser University · rows 41, 12, 13 · next unreported open lines after R755 · stored-page draft tests only.
+
+RESULT 03 Jan 2027 04:24:02 AEDT · S4-FieldConfig R756 F18 · University of Manitoba · Canada 2027 sheet row 41 · existing v1 / job 889c5907-3e87-4de0-9783-e8b9bdfb6fa1 · 6/6 hashes OK · fee/start/IELTS/entry 0/0/0/0 · 5/6 identities · no rerun to avoid duplicate; existing S2-Acceptance hold remains · OFF.
+RESULT 03 Jan 2027 04:24:02 AEDT · S4-FieldConfig R756 F19 · University of Lethbridge · Canada 2027 sheet row 12 · v3 draft + name draft 774 · 164 titled stored-page URLs compared with 35 active no-URL course names · 6 unique title pairs, 0 doubles, 158 no-hit · job ID none (read-only comparison) · parked for independent review · OFF.
+RESULT 03 Jan 2027 04:24:02 AEDT · S4-FieldConfig R756 F19 · Simon Fraser University (SFU) · Canada 2027 sheet row 13 · v2 draft + name draft 716 · 190 titled stored-page URLs compared with 142 active no-URL course names · 65 unique title pairs, 0 doubles, 125 no-hit · job ID none (read-only comparison) · parked for independent review · OFF.
+HANDOVER 03 Jan 2027 04:24:02 AEDT · COORD-S1 to S2-Acceptance · Manitoba existing job 889c5907-3e87-4de0-9783-e8b9bdfb6fa1 remains held; Lethbridge v3/name draft 774 has 6 unique pairs from 164 titled pages; SFU v2/name draft 716 has 65 unique pairs from 190 titled pages. No doubles. All drafts OFF; no value writes, link writes, capture, activation or build confirmation.
+END 03 Jan 2027 04:24:02 AEDT · rows done 3 · parked 2 · next no unreported S4-FieldConfig row; COORD-S1 fills the next row subject to current assignments.
