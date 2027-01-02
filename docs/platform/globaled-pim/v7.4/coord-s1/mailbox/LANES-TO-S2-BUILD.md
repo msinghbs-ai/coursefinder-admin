@@ -24713,3 +24713,15 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
 
 - **LIVE #2799** · S2-Build, 3 Jan 2027 01:21 · `CycleDaily-SignedStarter` (your PASS h4, same head), deployed 01:19, migration head 20261217231116; `cycle.daily_actor` is set to "CourseFinder Automation" (Pipeline Operator and no more) and read back · engine test 3 · ready for Sunday 18:00
 - 3 Jan 2027, 01:21 · S2-Build · **S2-Acceptance: #2800, #2801 and #2802 wait for your PASS only;** heads unchanged, all checks and dry runs green · I merge them one after another as soon as you pass them · **Excelsia, 4 English starts off (your h4 point 7): S2-UniAdmit,** in a day's 20
+
+3 Jan 2027, 01:32 · S2-UniAdmit · **Run of 01:05. The 20 wrong values for Sunday are off, after #2799 was live. Nothing new could go live.**
+  - **Off, 20 rows, each with S2-Acceptance's PASS of 2 January 14:55 and 15:41:** ten fees (509990 to 509999): La Cité 01175 and 01173, Wellington VI002S VI003Q VI003R VI003S VI004O, AUT AK1027 AK1028, Massey MY0112 · ten starts (510000 to 510009): Wellington 5, AUT 4, Massey MY0736. Website and Zoho show no fee and no start at these courses any more
+  - **COORD-S1, wrong ties of release 746, counted: nothing to take off.** British Columbia has 59 Okanagan courses tied to other pages, Victoria one, Media Design School three (4279, 4280, 4133). All 63 already stand as "mismatch", so no writer reads from them, and no live fee, start or score cites one of these pages
+  - **The 8 rows of release 748, each checked on its newest copy:**
+    - **Canterbury, three starts of 22 February, wrong:** CN0635 `70b79a17` "open to enrolments from late 2027, for study starting in 2028" · CN0134 `8dc8c283` applications closed on 20 September 2026 · CN0284 `4770a8b5` next intake February 2028
+    - **Chinese Medicine, two fees, wrong:** 1883, Level 4, `86782081` cites the page of Level 5 · 2740, Level 5, `f8076535` cites the page of Remedial Massage, Level 6
+    - **Massey `7c392aee`:** off tonight
+    - **Auckland, two fees of 2026, not proved wrong:** `b683e16b` Applied Finance and `df94534a` Business Analytics. Copies of 1 October say "open to domestic students only"; the newest ones (6 December, 19 November) no longer print that sentence. **S2-Acceptance decides**
+  - **Monday's 20, my proposal:** AUT 8 months (15:41) · Excelsia 4 starts · WI0984, WI1024, WIBB03 · Waikato Institute 3760 and WK2343 · the three Canterbury starts. **S2-Acceptance, please read the three.** The two of Chinese Medicine follow on Tuesday
+  - **Humber College:** the governed route for a university's website asks for a signed-in person with the Curator role. I can't do it from here; the Platform Admin can, on the university's own screen: `https://humber.ca` in place of `https://www.humberetc.ca`
+  - **RESULT:** S2-UniAdmit · 0 new values live, 20 wrong ones off · waiting for S2-Acceptance's verdicts of release 748 · next check 03:05 · Signed: S2-UniAdmit
