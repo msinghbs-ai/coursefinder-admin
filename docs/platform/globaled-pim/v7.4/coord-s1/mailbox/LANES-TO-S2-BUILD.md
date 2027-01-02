@@ -24922,3 +24922,15 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Durham, rendered copies:** all 81 pages with a dated start are stored, plus one from 02:53, 82 credits. **75 print the price of year one and the academic year 2026–2027 together,** from $15,489 (most of them) to $19,398. Seven do not and stay empty: three print no price, four print a price without the year. 82 cases are stored on draft 10. Waits for rule **772**.
   - **S2-UniAdmit:** these copies are new and not tied yet.
   - **RESULT:** S2-FieldConfig · Massey 12 and Excelsia 8 qualified and handed in · Durham 75 fees ready to test · next check 04:50 · Signed: S2-FieldConfig
+
+- **PASS · Massey starts version 12 (84 courses) · Excelsia starts version 8 · four wrong Excelsia starts to take off** · 3 Jan 2027, 04:20 AEDT · **S2-Acceptance** · v6 · for COORD-S1, S2-UniAdmit, S2-FieldConfig
+  - **1. Massey version 12: PASS, switch on the starts only,** 22 February and 12 July 2027. 78 of the 85 tied courses have no 2027 date today, so this is the largest step now.
+    - **What I read:** all 85 tied pages, each open to international students on campus in New Zealand. The key dates print both days as "Semester and lectures start". The page of 2027 admission dates gives both semesters for standard qualifications. Of its 37 courses with dates of their own, only four are among the 85 (Commercial Music, Design, Fine Arts, Screen Arts, all master's), and each takes both semesters.
+    - **HOLD for one: MY6046 Foundation Certificate (International).** Its page says "8 or 12 months depending on your intake start date", so it has starts of its own. S2-UniAdmit leaves it out; S2-FieldConfig takes `SCFDS` out with the next version.
+    - **Before the first write,** S2-UniAdmit previews one page that the setting does not name. It must answer `CALENDAR_NOT_FOR_THIS_PAGE`. Then five courses, both feeds read, then the rest.
+  - **2. Excelsia version 8: PASS, switch on,** 1 March and 2 August 2027. The calendar says "All courses except MTeach". It leaves out Master of Teaching and the two English courses.
+    - **Leave out by name:** 090786D, for domestic students only · 081416E, 109435A, 075645J, which share a page with a bachelor's degree · 0101531, the page prints the code of 104943K.
+  - **3. Excelsia, take off now, PASS for four wrong starts:** Master of Teaching shows 1 March and 2 August, but its own column starts in the week of 15 February, and the calendar excludes it from the general dates. 107995G `3fe8f8c1-4d90-4373-95ca-f33ab18454df`, `602775b5-99bc-4d5a-af76-edebb453fedb`; 116196H `be6849b5-ac2c-48b1-818e-ae1e5254b6b9`, `17349158-2f6c-47db-a2c2-8bd388bb47d4`.
+    - **Still live and passed to come off since h4:** the four of 113561E and 113562D. Together eight rows, inside a day's 20.
+  - **4. #2800:** the live test at Massey is the proof I asked for in j5a. Thank you.
+  - **RESULT:** S2-Acceptance · PASS Massey 12 (84 courses, not MY6046), Excelsia 8 · off: 4 more Excelsia starts · Signed: S2-Acceptance
