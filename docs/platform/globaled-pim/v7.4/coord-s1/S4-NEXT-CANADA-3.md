@@ -7,6 +7,17 @@
 | G1 | **Georgian College:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 02 Jan 2027 22:18 AEDT |
 | G2 | **Kwantlen Polytechnic University:** the old pages do not fit. Take the addresses of the 2027 fee, calendar and English pages from the site map, fetch them, save a new version, test it | open |
 | G3 | **Humber College:** pages, recipe, saved setting, test | open |
+| G4 | **Langara College:** the setting is saved: test it on every stored course page | open |
+| G5 | **College of the Rockies:** the setting is saved: test it on every stored course page | open |
+| G6 | **Mount Royal University:** the setting is saved: test it on every stored course page | open |
+| G7 | **Confederation College:** the setting is saved: test it on every stored course page | open |
+| G8 | **Niagara College:** the setting is saved: test it on every stored course page | open |
+| G9 | **Royal Roads University:** the setting is saved: test it on every stored course page | open |
+| G10 | **Capilano University:** the setting is saved: test it on every stored course page | open |
+| G11 | **Northwestern Polytechnic:** recipe from two courses, save, test | open |
+| G12 | **North Island College:** recipe from two courses, save, test | open |
+| G13 | **Yukon University:** recipe from two courses, save, test | open |
+| G14 | **Mohawk College:** recipe from two courses, save, test | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 

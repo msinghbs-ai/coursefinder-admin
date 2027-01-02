@@ -4,15 +4,18 @@
 
 | # | University and step | State |
 |---|---|---|
-| D1 | **Loyalist College:** version 1 reads 23 starts (job 8c5035cb). Fetch fresh copies of the 26 courses open to international students, test again, then add English and entry | held 02 Jan 2027 22:20 AEDT · no fresh stored course copies; fresh capture not permitted in this run |
+| D1 | **Loyalist College:** 25 of the 26 fresh copies are stored since 22:25 (fetched by COORD-S1; query: `select page_url, g.evidence_id from pipeline.ondemand_crawls o join pipeline.ondemand_crawl_pages g on g.crawl_id=o.id where o.reason like '%fresh copies of Loyalist%'`). Test version 1 on them, then add English and entry | open |
 | D2 | **Athabasca University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D3 | **Thompson Rivers University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D4 | **University of Northern British Columbia:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D5 | **MacEwan University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D6 | **Algonquin College:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D7 | **Canadore College:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
-| D8 | **Okanagan, Camosun, Sheridan, George Brown, Cambrian,** in this order: the setting is saved: test it on every stored course page | open |
-| D9 | **University of the Fraser Valley,** then your other rows with Status Next: pages, recipe, saved setting, test | open |
+| D8 | **Okanagan College:** the setting is saved: test it on every stored course page | open |
+| D9 | **Camosun College:** the setting is saved: test it on every stored course page | open |
+| D10 | **Sheridan College:** the setting is saved: test it on every stored course page | open |
+| D11 | **George Brown College:** the setting is saved: test it on every stored course page | open |
+| D12 | **Cambrian College:** the setting is saved: test it on every stored course page | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
