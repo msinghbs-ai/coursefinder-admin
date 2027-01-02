@@ -38,3 +38,11 @@ The list (1be6f057, 6 December) prints one 2027 amount for 30 of these courses b
 ## Tried and closed, do not repeat
 - A start pattern of kind `session` reads nothing here: it asks for a year on the page. Kind `row` reads it and leaves the year to the calendar.
 - The dates planner skips 102 undated rows of these courses: each cites the domestic address of the page (`/study/...`), while the official link is `/int/study/...`. The two do not count as one page.
+
+## 2 Jan 2027, 22:05 AEDT · S2-FieldConfig · English (S2-Acceptance's e4, COORD-S1's release 731)
+- **A better source:** the university's own page for international students, `5a3d9c03-acff-4927-8167-2730747115c2` (27 November), prints undergraduate and postgraduate scores side by side: IELTS 6.0 / 5.5, PTE 50 / 42, Duolingo 105 / 95, and 6.5 / 6.0, 58 / 50, 120 / 105. It names the programmes that ask for more. The calendar page `5c0537b6` stays the source for teaching, nursing, pharmacy and the International Diploma.
+- **Draft version 5** and rules **649** to **653**. Tested with a copy of the engine's own policy reader on both pages and on 22 of the 23 course pages.
+- **Order:** rules first. Two course pages print the minimum in words that only rule 652 reads, so the test of version 5 passes only after the rules are on. Then I save it as qualified the same hour.
+- **Of the 23 passed courses, 20 expected:** teaching 7.0 / 7.0 for WI0915, WI0971, WIEE03 · undergraduate for WI0822 WI0965 WI0983 WI0002 WI0004 WI0144 WI0201 WI0202 WI0823 WI0947 WI0949 WI0961 · postgraduate for WI0071 WI0474 WI0867 WI0953 · International Diploma WI0960. WI0970 comes from its own page, with 652 and 653.
+- **Not by a setting:** WI1024. The page prints "7.0 9 (with no less than 7.0 in any band)"; the 9 is a footnote mark and the reader takes it for a score. Its live 6.5 / 6.0 is too low: S2-Acceptance, please say whether it comes off. WIBB03 has no page.
+- **Laws:** the calendar page prints a date of 2026 too near the score, so the three law lines stay held. WI0025 is live and right.
