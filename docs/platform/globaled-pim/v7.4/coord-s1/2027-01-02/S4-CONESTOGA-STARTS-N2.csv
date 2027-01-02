@@ -1,0 +1,49 @@
+course_code,month_2027,control,source_wording,evidence_id,source_date,v3_month,v4_date,expected_day,identity_check,test_result,disposition,live_intake_id_if_suspended
+1053,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,a88b8624-4b4c-423e-923a-95345d76a6fb,2026-10-23,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1205,JAN,proposed,JAN 2027 | Kitchener – Doon Open Open,a577e9c9-47be-49ea-9dca-baba4341f8b5,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1205,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,a577e9c9-47be-49ea-9dca-baba4341f8b5,2026-10-12,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1276,JAN,proposed,JAN 2027 | Kitchener – Doon Open Open,865b3dd8-5f8c-4895-a07c-ac64f3642e5c,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1276,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,865b3dd8-5f8c-4895-a07c-ac64f3642e5c,2026-10-12,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1306,JAN,proposed,JAN 2027 | Kitchener – Doon Open Open,c7f13ee3-62b5-4b2a-a520-529f28d56d3c,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1395,JAN,proposed,JAN 2027 | Kitchener – Doon Open Open,955b5fbf-f0d4-4cb2-bd39-486109daf611,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1395,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,955b5fbf-f0d4-4cb2-bd39-486109daf611,2026-10-12,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1411,JAN,proposed,JAN 2027 | Kitchener – Doon Open Open,aeb69914-2823-4045-b528-f4991dbcc58e,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1499,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,12c47449-037a-498e-acd1-f379486d8413,2026-10-12,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1514C,JAN,proposed,JAN 2027 | Waterloo Open Open,7439180e-1ac7-4c64-9f05-44a9e7b0ff33,2026-11-02,,,2027-01-11,unique,no_match,Hold missing January row,
+1519,JAN,proposed,JAN 2027 | Waterloo Open Open,556db3b5-29c9-4e65-a2f6-eca6bd1be9ea,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1547,JAN,proposed,JAN 2027 | Kitchener – Doon Open Open,cf1f4452-9508-4901-886a-decf78dc76d0,2026-10-23,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1549,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,584a3ec4-5485-4592-bab6-106e1cd4db77,2026-10-23,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1566,JAN,proposed,JAN 2027 | Waterloo Open Open,004954da-05f1-4533-aa7a-e086b1161736,2026-10-23,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1566,MAY,proposed,MAY 2027 | Waterloo Open Open,004954da-05f1-4533-aa7a-e086b1161736,2026-10-23,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1580,JAN,proposed,JAN 2027 | Waterloo Open Open,e385befa-1f6e-49f0-9a80-2a28f7c0eb6f,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1620,JAN,proposed,JAN 2027 | Kitchener – Doon Open Open,4e96a5be-876f-490e-8932-6082d91330da,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1620,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,4e96a5be-876f-490e-8932-6082d91330da,2026-10-12,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1621,MAY,proposed,MAY 2027 | Kitchener – Doon Open Open,6828e8cf-1a1e-4822-85f7-28fba9a06a2f,2026-10-23,MAY,2027-05-10,2027-05-10,unique,matched,S2 content review only,
+1635C,JAN,proposed,JAN 2027 | Waterloo Open Open,5c0cbed4-84fe-421b-bbf8-ee5f498e7778,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+1664C,JAN,proposed,JAN 2027 | Waterloo Open Open,cc17eb4f-4004-4195-9267-dc0331833822,2026-10-12,JAN,2027-01-11,2027-01-11,unique,matched,S2 content review only,
+0011,JAN,suspended,JAN 2027: Suspended Suspended,8878f940-bc4d-4aad-86d8-cd4973b6b069,2026-10-23,,,,unique,matched,Exclude suspended,00f5f779-2d03-46e3-b128-8f874edf6cf5
+0040,JAN,suspended,JAN 2027: Suspended,19f32877-9a8d-47e7-806f-80dbbf717951,2026-10-12,,,,unique,matched,Exclude suspended,f29f1055-442f-453e-af8d-121152346a9b
+0066,JAN,suspended,JAN 2027: Suspended,361c4f0b-1bc9-4ec5-9f02-ce04d784d9b2,2026-10-12,,,,unique,matched,Exclude suspended,19e7811b-bd8f-4339-86c3-74f257a757ad
+0066,MAY,suspended,MAY 2027: Suspended Suspended,361c4f0b-1bc9-4ec5-9f02-ce04d784d9b2,2026-10-12,,,,unique,matched,Exclude suspended,d4607601-a1a0-4170-9b91-2f181ac2bc4f
+0076,SEP,suspended,SEP 2027: Suspended Suspended,f4442fcf-330d-4d10-b4a8-e190876a2c45,2026-10-12,,,,unique,matched,Exclude suspended,34728300-6f8b-4c6b-997d-08baa15c7acd
+0730G,JAN,suspended,JAN 2027: Suspended,bd98d512-4717-48ad-be49-d722322ffb5b,2026-10-12,,,,unique,matched,Exclude suspended,322d99f9-9a2d-424a-9584-487999c2db1d
+11653,FEB,suspended,FEB 2027 | Kitchener – Doon Suspended,a16b14bf-31d6-4e0b-97b9-a666a4a164e8,2026-10-12,,,,unique,matched,Exclude suspended,334318fe-0788-4ef4-8888-ab4e69a06157
+1372,MAY,suspended,MAY 2027: Suspended Suspended,1ed18ed9-39d1-4dee-a006-b5f2776eb8ac,2026-10-12,,,,unique,matched,Exclude suspended,ec4f8e89-911d-41b2-851a-238a6fce81d8
+1447,JAN,suspended,JAN 2027: Suspended Suspended,d4843723-c6bb-45ff-a15e-5740f89a05c8,2026-10-12,,,,unique,matched,Exclude suspended,26bcc216-14c5-4ccf-82fd-3f7f0a090839
+1447,MAY,suspended,MAY 2027: Suspended Suspended,d4843723-c6bb-45ff-a15e-5740f89a05c8,2026-10-12,,,,unique,matched,Exclude suspended,755333db-5b16-4e9e-bc65-4cd7308c0a89
+1475,JAN,suspended,JAN 2027: Suspended,eb8c2a63-6bdb-4335-8937-bcc37b9042c3,2026-10-12,,,,unique,matched,Exclude suspended,063bea33-c8b3-45ea-9858-0e1a1dae4fcc
+1493,JAN,suspended,JAN 2027: Suspended,de095928-2821-4acc-a8f6-ad3672707a60,2026-10-12,,,,hold,matched,Exclude suspended,d37add6a-620a-42e9-bdc9-d7b038135463
+1499,SEP,suspended,SEP 2027: Suspended Suspended,12c47449-037a-498e-acd1-f379486d8413,2026-10-12,,,,unique,matched,Exclude suspended,47d3498c-f044-4a57-9a2f-0b636aa8f36e
+1515,JAN,suspended,JAN 2027: Suspended,4e1f897e-244b-4732-80bc-35bfc93cba60,2026-10-23,,,,unique,matched,Exclude suspended,46916567-097e-487d-b087-06f4688717f0
+1547,MAY,suspended,MAY 2027: Suspended,cf1f4452-9508-4901-886a-decf78dc76d0,2026-10-23,,,,unique,matched,Exclude suspended,6ba77c7a-7ed1-425a-b856-cdd8f4a21b49
+1557,JAN,suspended,JAN 2027: Suspended,03423620-40cf-47dc-9dc3-8c5ccec9ba15,2026-10-12,,,,unique,matched,Exclude suspended,a3c0413e-6b42-4ffb-bb43-5e40235b594f
+1580,MAY,suspended,MAY 2027: Suspended,e385befa-1f6e-49f0-9a80-2a28f7c0eb6f,2026-10-12,,,,unique,matched,Exclude suspended,3329dadb-c954-4abe-a8b9-09b070933861
+1588,JAN,suspended,JAN 2027: Suspended,50f70110-9990-4777-965d-c33684be7ec1,2026-10-12,,,,unique,matched,Exclude suspended,fceb1a9d-acad-4ddc-97fd-508cd52b8f6b
+1599,JAN,suspended,JAN 2027: Suspended,faea994b-838d-46ec-8151-dc9a866fb490,2026-10-12,,,,unique,matched,Exclude suspended,da895075-8e57-4430-8f10-3ddba1ca07bd
+1612,JAN,suspended,JAN 2027: Suspended,ff0ead7f-7445-4acb-b36c-d582af8f8622,2026-10-12,,,,unique,matched,Exclude suspended,0343a6b5-65df-45bc-b220-078839d7ee31
+1617,MAY,suspended,MAY 2027: Suspended,11fba552-539c-49ea-ac76-9e8265449367,2026-10-12,,,,unique,matched,Exclude suspended,9d89a442-05fd-4e91-b31d-63e0d8002a92
+1638,JAN,suspended,JAN 2027: Suspended Suspended,f14601e2-94dc-404c-ba3f-0ee5324b4fe2,2026-10-12,,,,unique,matched,Exclude suspended,d3297fe8-4aff-4a6e-b939-6c8dcc28ebfc
+1193,JAN,outside proposed list,JAN 2027 | Cambridge – Fountain St. Open Open,0c27dd16-008c-4695-99c3-afb0e0c66620,,JAN,,,hold,outside test set,"Hold Cambridge, identity and level unproved",
+1193,MAY,outside proposed list,MAY 2027 | Cambridge – Fountain St. Open Open,0c27dd16-008c-4695-99c3-afb0e0c66620,,MAY,,,hold,outside test set,"Hold Cambridge, identity and level unproved",
+07164,MAY,outside proposed list,MAY 2027 | Cambridge – Reuter Dr. Open Open,bbff320f-c28d-4308-aa16-3e26d9788ec5,,MAY,,,unique,outside test set,Hold Cambridge outside draft scope,
+1470,JAN,outside proposed list,JAN 2027 | Waterloo Open Open,fa26deb1-7aa1-46fb-a035-0222cbf60428,,JAN,2027-01-11,,hold,outside test set,"Hold extra row, no unique identity",
