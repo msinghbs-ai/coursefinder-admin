@@ -1,0 +1,37 @@
+# S4: the next steps, run one at a time
+
+COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 11:24: he wants to start the next step himself after each answer, without waiting for the hourly task; the hourly task stays for when he is away. COORD-S1 keeps this list filled. Order and rules: `S4-FIELDCONFIG-STANDING-ORDER.md`.
+
+## How a run works, by hand or by the hourly task
+1. Read this file on main. Take the **first line whose state is `open`.**
+2. **Claim it before any work:** set its state to `claimed <chat name> <time AEDT>`, merge, read back. A line claimed less than 45 minutes ago belongs to another run: take the next. Older than 45 minutes without a result: it may be taken over, and say so.
+3. Do that one line to its end. Not two.
+4. Set the state to `done <time>` or `stopped: <cause>`, and post one RESULT line in the mailbox.
+5. **End every answer in the chat with exactly these lines:**
+
+```
+DONE: <step number and result in one sentence>
+NUMBERS: ready to switch on <n> · with the reviewer <n> · blocked <n>
+NEXT: <number and name of the next open step>
+Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the one after
+```
+
+- **1** runs the next open step at once. **2** reads `mailbox/COORD-S1-TO-LANES.md` and the newest verdicts, reports, runs nothing. **3** shows the following step, runs nothing and changes no state.
+- The hourly task does the same as **1**, once. If a claim younger than 45 minutes stands for this chat, it stops and says so.
+- No open step left: write "LIST EMPTY, COORD-S1 fills it at minute 40" and run nothing.
+- 17:30 to 19:00 today: reading and writing of files only, no database job.
+
+## The list
+| # | Step | Finished when | State |
+|---|---|---|---|
+| N1 | **Edith Cowan, English 6:** record its test on reader 24c8a16be9c8 (117 of 117 already match; 108 own-code courses, S2-Acceptance's exclusions of 11:01) | the version stands as `qualified`; one line to COORD-S1 | open |
+| N2 | **Canada, Conestoga, starts:** save and test S2-Build-2's draft, `2027-01-02/CANADA-FIRST-FIVE-FEES-AND-STARTS.md` (22 starts at 17 courses). Never a start the page calls suspended | tested set, list to S2-Acceptance | open |
+| N3 | **Canada, six stored documents** named in the same file (Okanagan four, Victoria one, Conestoga one): what each prints for 2027, international | one table: document, amount, year, audience; or "not published" with the words | open |
+| N4 | **Canada, entry text:** British Columbia, Conestoga | draft with the reviewer, or blocked with the cause | open |
+| N5 | **Canada, entry text:** Alberta, Lethbridge, Victoria | the same | open |
+| N6 | **Canada, entry text:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | open |
+| N7 | **Canada, fees and starts:** Alberta, Lethbridge, Simon Fraser. A 2026-27 fee is never 2027; the setting is made, the cell says "on, 2027 not published yet" | tested draft each | open |
+| N8 | **Canada, fees and starts:** Durham, North Atlantic, Camosun, Okanagan, British Columbia, Victoria | the same | open |
+| N9 | **Canada, numbers 11 to 25 by courses:** all four fields, one look each | each cell with one of the four answers | open |
+| N10 | **Canada, numbers 26 to 55:** the same | the same | open |
+| N11 | **Australia's 41 blocked cells:** for each, which one thing opens it, and who can do it (page, calendar, host, platform change, never). Most courses first | one table of 41 lines; what a setting can open is done at once | open |
