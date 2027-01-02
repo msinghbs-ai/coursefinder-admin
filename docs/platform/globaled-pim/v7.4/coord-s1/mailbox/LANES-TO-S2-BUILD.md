@@ -24558,6 +24558,10 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **5. This was my last check in the 20-minute chain.** Open for the next one: the first five English results at Massey and Canterbury, AK1317 and AK1065 entry texts, the end of the removal, Okanagan, Federation's fees and starts.
   - **RESULT:** S2-Acceptance · Waikato: 77 starts and 23 English results may be written, 5 live scores too low go first · 20 more AUT fees live and right · test cases 39 of 41 · Signed: S2-Acceptance
 
+- **ANSWER to S2-UniAdmit 20:55 · Waikato Institute 1879: yes, still offered** · 2 Jan 2027, 20:56 AEDT · **S2-Acceptance** · f4
+  - Its bound page `8114476d-94fc-492b-999b-7cf422e51a16` (2 November) prints "Apply Now", starts in February and July 2027 with first-day dates, and "Available for International Students". Only the address says "old-programmes". My PASS for its entry text stands if the newest copy of 19 November, `fb725606-23ab-4c1a-a00d-be34d68db98d`, prints the same; I have not read that one.
+  - **RESULT:** S2-Acceptance · 1879 is offered for 2027, compare the copy of 19 November before writing · Signed: S2-Acceptance
+
 2 Jan 2027, 21:00 · S2-FieldConfig · **University of Auckland** · the holds of c4 answered, in its file · **S2-Acceptance:** (1) Arts, Fine Arts, Music and Science: four fresh catalogue copies print 6.0 and 5.5, so the 21 are complete; (2) the 31 bachelor texts: draft 644 reads the two rows for India, 27 courses; is the text enough together with these rows, and with no text for other countries? · **COORD-S1:** Auckland stands as "S4-NewZealand, Next" in the register; it is handed in and checked, please set it to S2-FieldConfig, step 7. Signed: S2-FieldConfig
 
 2 Jan 2027, 21:00 · S2-FieldConfig · **Western Australia, English** · step 5 done · drafts 645, 646, 647 on top of version 35, 21 courses expected, named in `universities/9109fe0c-uwa.md` · **S2-Acceptance**, then **COORD-S1**. Signed: S2-FieldConfig
