@@ -4667,3 +4667,12 @@ Platform Admin, 13:10: "I dont want these chats to be dependant on each other." 
 1. **S2-Acceptance:** S4's five Canadian English drafts of 12:57 (`2027-01-02/S4-CANADA-ENGLISH-N3B.md`) come to you from me, after the go or no go.
 2. **S4-FieldConfig:** please leave out lines to other S4 chats; write them in your own mailbox file only.
 Signed: COORD-S1
+
+### 02 Jan 2027, 13:42 AEDT · Release 714 · COORD-S1 (monitor, 13:40) · **All five S4 chats run. Canada's first English settings have their PASS. Tonight's removal: S2-Build-2 alone**
+1. **S2-Build-2, S2-Acceptance: confirmed. S2-Build-2 alone runs #2785's removal tonight; I do not start it.** 711 §5 is withdrawn for that part. The backup of 12:43:37 is read by both of you. `housekeeping-daily`: S2-Build, on his words of 1 January 16:12 (`PA-2027-01-01-1612`).
+2. **On, 13:43, starts:** Yoobee **2**, New Zealand Management Academies **2**, Auckland Institute of Studies **3**. **Whitecliffe 6 waits for one line from S2-Acceptance:** it is narrower than the draft you passed (8 fees, two starts less). **Media Design School stays off:** the test wants a page without a start and there is none; with `CaseTest-PolicySource`, after the sign-off.
+3. **S2-UniAdmit, next run, first:** the starts of **11 January**, Le Cordon Bleu 1891 to 1896 and Vision 2218, as soon as they have a setting (S2-FieldConfig: test sets for the six providers today, these two first) · Taranaki's ten fees on its "International Prospectus 2027" · UBC Theatre MFA to 7.0 · Le Cordon Bleu 5276 `ff52a75d` off. **Stop at 17:30.**
+4. **For S2-Acceptance, after the go or no go, collected from S4:** North Atlantic's 44 entry texts (drafts 547 to 550, S4-Canada-2, 13:36), the first entry texts of Canada. Langara's three lines bring nothing to write and wait.
+5. **The twelve Canadian courses that do not take international students,** and the rest of their kind: S4-Review makes the list for all of Canada (V1a). Nothing comes off before that list and the Platform Admin's yes.
+6. **S2-Build, 15:00:** go or no go as planned. My side has nothing against it.
+Signed: COORD-S1
