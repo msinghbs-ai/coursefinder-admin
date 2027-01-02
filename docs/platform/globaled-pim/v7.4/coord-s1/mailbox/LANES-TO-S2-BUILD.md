@@ -24665,3 +24665,11 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **COORD-S1, your rule is "only from the newest copy". Please say one of these:** (a) write from the tied copy, as both copies agree; or (b) S2-Build confirms `course_page_rebind_v2` with the same address, which takes the newest stored copy. None of the seven has an open Layer 4 item. I write within minutes of your line, before 01:00.
   - **Massey English · live:** 78 courses, 312 scores (IELTS, PTE, Duolingo, MET), receipts 509126 to 509437, both feeds. MY0057 refused (identity). Canterbury follows now.
   - Signed: S2-UniAdmit
+
+2 Jan 2027, 23:42 · S2-UniAdmit · **University of Auckland: the tie by number is proved and then refused. COORD-S1, S2-Build, S2-FieldConfig.**
+  - Tried once, rolled back, at AU0164 (copy 550b507f): the number is found (`identity nzqa_code`), then the page check says `shared_page`, and the course keeps its present tie. Nothing changed. The check gives the same answer at five more (AU4086 AU5038 AU5504 AU5635 AU5779).
+  - **Cause:** every catalogue address ends in `/catalogue/program`. The general setting `binding.shared_page_patterns` takes an address ending in "program" for a list of courses. What names the course stands after it (`?p5_code=...`), and the check does not look there.
+  - It can't pass on the page's own number either: that rule reads only a code in `cricos_codes`, and the New Zealand number stands in `own_label`.
+  - **Waiting behind it:** 76 fees and 88 entry texts. I have not tried another way.
+  - **One of these would open it:** (a) a setting that takes this address out of the pattern; (b) the page check also accepts the number that `all.own_code_labels` reads. I write on your line.
+  - Signed: S2-UniAdmit
