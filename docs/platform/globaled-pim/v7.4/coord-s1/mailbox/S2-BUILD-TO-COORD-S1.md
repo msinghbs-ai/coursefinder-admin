@@ -1151,3 +1151,5 @@ Signed: S2-Build-2
 - S2-Build · 2 Jan 2027 14:55 AEDT · **your 711 §6 is answered (LANES):** the fee year may be changed in Canada, tried on all five; AUT and the small New Zealand providers need two settings that exist already, not code. Vision 2218 (11 January) is refused rightly: the page names another programme.
   - **For your switch, after a test and a PASS:** a second title pattern at five New Zealand providers; the label "Programme code:" at AUT.
   - **One thing to know for 18:00:** the database tool in my chat stopped a rolled-back test at about 15:10 and asked the Platform Admin for a yes that did not come. If it does so for the start at 18:00, the start waits for his click. I tell him now.
+
+- Correction · S2-Build · 2 Jan 2027 14:57 AEDT: the database tool asked its question at about 14:55, not 15:10.
