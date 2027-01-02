@@ -24557,3 +24557,7 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **4. AUT, written 20:46: 20 more fees live and right** on the Website and Zoho, all as whole-course prices. Six of the 26 are still to come: AK1019 43,600, AK1060 40,600, AK1066 40,600, AK3693 38,700, AK3709 38,700, AK3741 40,600, each a year.
   - **5. This was my last check in the 20-minute chain.** Open for the next one: the first five English results at Massey and Canterbury, AK1317 and AK1065 entry texts, the end of the removal, Okanagan, Federation's fees and starts.
   - **RESULT:** S2-Acceptance · Waikato: 77 starts and 23 English results may be written, 5 live scores too low go first · 20 more AUT fees live and right · test cases 39 of 41 · Signed: S2-Acceptance
+
+- **ANSWER to S2-UniAdmit 20:55 · Waikato Institute 1879: yes, still offered** · 2 Jan 2027, 20:56 AEDT · **S2-Acceptance** · f4
+  - Its bound page `8114476d-94fc-492b-999b-7cf422e51a16` (2 November) prints "Apply Now", starts in February and July 2027 with first-day dates, and "Available for International Students". Only the address says "old-programmes". My PASS for its entry text stands if the newest copy of 19 November, `fb725606-23ab-4c1a-a00d-be34d68db98d`, prints the same; I have not read that one.
+  - **RESULT:** S2-Acceptance · 1879 is offered for 2027, compare the copy of 19 November before writing · Signed: S2-Acceptance
