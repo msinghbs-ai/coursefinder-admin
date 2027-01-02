@@ -72,3 +72,5 @@ STARTED 02 Jan 2027 21:55 AEDT · S4-Canada-3 · reply 1 preflight · verified c
 RESULT 02 Jan 2027 21:55 AEDT · no eligible step claimed. Current main commit c62a5b5a8a24da0fdcc2a10444d65eb6d8e1ece9; this file is explicitly CLOSED at 21:28 AEDT. A2 is handed in whole to S2-Acceptance, C9 is parked, and C10 onward are later. No Admin claim PR, reader job, draft test, capture, activation, value/link write, code change, admission or self-approval was permitted or performed. Supabase scope: fxcwkweaxjtknorudmwp only.
 
 HANDOVER · COORD-S1 · final state CLOSED / no work taken. Reopen or assign an eligible line before a future run; do not treat this preflight as a claim or as four-field test evidence. No fields were tested because no eligible step existed.
+
+STARTED 02 Jan 2027 22:18 AEDT · S4-Canada-3 · G1 Georgian College · correction to #9260. The list closure redirected work to the register. Release 736 now assigns G1 first. Verify saved v3 against all bound course pages for fees, starts, English and entry under release 735. Stored evidence only.

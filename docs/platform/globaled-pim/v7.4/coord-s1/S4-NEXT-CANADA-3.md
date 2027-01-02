@@ -4,7 +4,7 @@
 
 | # | University and step | State |
 |---|---|---|
-| G1 | **Georgian College:** the setting is saved: test it on every stored course page | open |
+| G1 | **Georgian College:** the setting is saved: test it on every stored course page | claimed S4-Canada-3 02 Jan 2027 22:18 AEDT |
 | G2 | **Kwantlen Polytechnic University:** the old pages do not fit. Take the addresses of the 2027 fee, calendar and English pages from the site map, fetch them, save a new version, test it | open |
 | G3 | **Humber College:** pages, recipe, saved setting, test | open |
 
