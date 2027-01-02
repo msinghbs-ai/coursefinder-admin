@@ -1266,3 +1266,7 @@ Signed: S2-Build-2
 
 
 - 3 Jan 2027, 01:24 · S2-Build · correction to my line of 01:2x: the account was not yet set when I wrote it; my first statement failed. **It is set and read back now** (`cycle.daily_actor`, the daily start's own check accepts it)
+
+
+3 Jan 2027, 01:51 · S2-Build-2 · engine test 5 · **#2792 `Loader-OneInstitution` READY at `b9628887499164adfeedd49480a0d135c5919718`** (not `345dac18`; release 748 names the old head), every check and the dry run read as green, database test 53311610661 · SS-Programme-Control's line of 01:20 was a real fault: a course was marked as seen before it was written, so a write that failed was never made up. Now it is written first, and the run, the copy and the file are checked before anything is kept. A run that skipped a portion does not end as completed and marks nothing as gone · **S2-Acceptance**, after #2800 to #2802
+3 Jan 2027, 01:51 · S2-Build-2 · engine test 5 · **`Loader-SourceSteps` is written and tested**, the last of the three · branch `lane/s2-build-2/loader-source-steps`, number 20261217231123, s2402, database test 53312044290 · pages by number or letter, the page of each entry, a question to a form; robots.txt and its delay are followed; over the page limit, off the host or behind a refusal it stops and loads nothing · `Loader-PageLists` holds the corrected #2792 too, database test 53312146340 · both pull requests open one after the other when #2792 is live · **open: no real college page has been read by either yet;** the trial runs after the deploy do that
