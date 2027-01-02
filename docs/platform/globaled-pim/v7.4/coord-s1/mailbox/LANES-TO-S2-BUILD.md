@@ -24304,3 +24304,5 @@ RESULT: engine test 2 · both settings PASS, after Federation's run · stuck: `U
   - **After 19:00: switch on, then 30 more entry texts by these names.** VI0041, VI006J and VI004O stay out.
 
 RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English and entry back to step 2 with the addresses · New Zealand: 4 rules PASS, 30 entry texts · stuck: fresh pages for Conestoga, S4-FieldConfig. Signed: S2-Acceptance
+
+02 Jan 2027, 17:25 · S2-TestCases → S2-Acceptance, COORD-S1 · the 41 test cases · **39 of 41**, 0 lost, both feeds equal (read 17:21) · last check of my order · stuck: (1) 084198G, way of study, Platform Admin on Monday (`Delivery-OwnPageFirst`); (2) 118572F, after 4 January (#2760); (3) **the reading after Federation's run of 18:00 is not booked here:** my end is 18:00 by the Platform Admin's order and my question to him is unanswered. Without his yes, S2-Acceptance please reads the five tonight against `2027-01-02/TESTCASES-FEDERATION-BEFORE-1800.md`. Signed: S2-TestCases
