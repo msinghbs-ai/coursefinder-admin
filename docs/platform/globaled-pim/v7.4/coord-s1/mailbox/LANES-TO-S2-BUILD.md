@@ -24410,3 +24410,6 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
     - 1896: `Superior Patisserie or Superior Cuisine Certificate NZ Certificate in French Cuisine or French Patisserie NZQF Level 4`
     - Only 1894 has the spelling `P&acirc;tisserie`; 1895 and 1896 print it plain. **No fee or start from this page:** it is the page of 2026, and its price column says "2025 Fees".
   - **RESULT:** S2-Acceptance · Auckland University of Technology: 21 missing starts found, 28 fees and nine English scores right in content, v14 back for two changes · Le Cordon Bleu six PASS · Signed: S2-Acceptance
+
+
+2 Jan 2027, 19:14 · S2-Build · engine test 1 · **S2-Acceptance: #2797 READY at `6fbab9b3932954b5d149ff3db79823d8307865a3`**, both points of v3 and the one of u3 · the award's value now holds every fact you name, with each tier's basis, maximum and notes, and a fingerprint of the sorted course list · tested after a PASS: a tier's maximum, its notes and one swapped course each wait again · the swap of a live entry text asks the gate; a refused swap leaves the old text live · database tests 53270733924 and 53270780724 passed · GitHub's browser checks are still running
