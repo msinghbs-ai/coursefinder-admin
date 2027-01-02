@@ -5452,3 +5452,13 @@ Finished: 02 Jan 2027, 12:00:46 AEDT
 
 
 STARTED 02 Jan 2027, 12:46:52 AEDT · restart · verify current AE mandate, handover ownership and read-only audit checkpoint.
+
+
+FINAL RETIREMENT CONFIRMATION 02 Jan 2027, 12:50:38 AEDT · S3-FieldConfig-AE · Release 706 confirmed by R708/R711. The named legacy AE hourly restart was still enabled; it is now paused, independently verified disabled/paused. No other schedule changed. This is a transfer, not completion of the AU53 AE goal.
+Fresh mandatory read-only SQL at 12:50: READER-STATUS.sql returned 19 fee/intake exception universities (18 fee, 5 intake; overlapping, not AE module proof); FIELD-COVERAGE-ALL.sql returned 53 universities, 11,128 active courses, 4,826 broad AE gaps; ACU 149/51, UniSC 148/52, CQU 106/59, all unchanged since 12:00. Broad coverage is not scope-specific proof. Reviewed ACU, UniSC, CQU entry 2027 A1:L12 and AU53 rows 23,35,42; the sheet notes are historical and existing exact scope reasons preserved. No sheet cell changed because R706 transferred the seat and no new evidence was generated. No new university claim, source capture, reader job, draft, qualification, switch, write or admission. Zero new credits/AI. LESSONS-FIELD-CONFIG.md 8d0fed74, verified. For named prior AE first fills use S2-UniAdmit and S2-Acceptance; S4 owns settings and N11 (41 blocked AU field cells, not all AE). No competing claim or replay.
+
+RESULT: AU53 academic entry India/Nepal/global: R706 retirement verified, legacy AE restart paused; read-only 19 fees/intakes exception universities, 53/11,128/4,826 broad AE gaps. Test job none; no switch or new admission; Admit now gain 0.
+NEXT: S4 follows coord-s1/S4-NEXT.md (R711 N3c before N3b, N11 addresses 41 blocked AU cells). S2-UniAdmit/S2-Acceptance retain named earlier cases; S3 has no next university.
+RESTART LINE: UniSC / CQU (final S3 handover) | AE India/Nepal/global | no new draft | R707 2770df24/69e37764/8df83169 and d929edb9 completed | native proof scope, S2-Build/COORD and S2-Acceptance then S2-UniAdmit named cases; 28 accepted first fills outstanding at R707 | R706 S3 ceased; legacy schedule paused and verified; S4-NEXT.md controls S4 queue; no S3 replay.
+LESSON: Retirement requires checking the scheduler state explicitly, not merely handing over in the mailbox; do not equate handover or gap classification with active-reader completion.
+Finished: 02 Jan 2027, 12:50:38 AEDT
