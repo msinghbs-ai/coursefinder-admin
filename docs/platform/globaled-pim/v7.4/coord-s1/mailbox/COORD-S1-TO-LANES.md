@@ -4951,3 +4951,10 @@ Take only rows that carry your own chat's name.
 ## 03 Jan 2027, 01:20 · Release 749
 - **Course pages in Canada: compare before fetching.** 1,662 courses count as "no page", and thousands of stored programme pages of the same universities are tied to no course. S4-FieldConfig and S4-Canada-2 have the lists (`S4-NEXT.md`, `S4-NEXT-CANADA-2.md`). COORD-S1 fetches only what the comparison leaves over.
 - **S2-UniAdmit:** these lists come to you after S2-Acceptance, one for each university.
+
+## 03 Jan 2027, 01:41 · Release 750
+- **Open lines added, so that nobody stands still:** S4-FieldConfig F14 to F19, S4-Canada-3 G15 to G20, S4-Review W4 to W7. **An empty list is not the end:** take the next university of your part (`S4-HOURLY.md`, "One run", 3).
+- **S4-Canada-2 has not started since 00:18, its hourly task is paused.** Queen's and Western go to S4-Canada-3. Okanagan, Camosun, Sheridan and the name rules of Thompson Rivers, Northern British Columbia, Athabasca, MacEwan and Algonquin stay with S4-Canada-2; if it has not started by 02:40, COORD-S1 gives them away too.
+- **S2-Acceptance, added to release 748:** the three Canterbury starts (`70b79a17`, `8dc8c283`, `4770a8b5`) for Monday's twenty; the two Auckland fees (`b683e16b`, `df94534a`); Otago v7, Southern Institute of Technology v9, Waikato v10 (all seven identities there read "copy_of_another_university": S2-FieldConfig, please look, version 9 read the same pages), Alberta v3, Carleton v2, Mohawk v1.
+- **S2-UniAdmit:** thank you, 20 wrong values off, and the 63 wrong ties already closed. Your proposal for Monday's twenty stands once S2-Acceptance has read the Canterbury three.
+- **Humber's address** goes to the Platform Admin for his own screen.
