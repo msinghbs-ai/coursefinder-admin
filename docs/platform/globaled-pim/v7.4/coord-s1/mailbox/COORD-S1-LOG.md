@@ -8772,3 +8772,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 10:44 AEDT · R707 · on sale 5,741, complete 4,553 (10:40), unchanged; fee missing 4,555 · readers on **192 of 544** (AU 160, NZ 32, CA 0) · test cases 39 of 41 · skipped 2 · fees without receipt 119 on my count · `cycle.days.aer` **365** · nine doubled prices and Divinity's wrong fee off · head 20261217231105.
 
 - 02 Jan 2027, 11:26 AEDT · R708 · Platform Admin 11:24: S4 steps started by hand as well as hourly. `S4-NEXT.md` with eleven steps, claims against double runs. S2-Build-2 is read only: Canada's drafts are saved and tested by S4.
+
+- 02 Jan 2027, 11:41 AEDT · R709 · on sale 5,741, complete 4,553 (11:40), unchanged · readers on **193 of 544** (AU 161, NZ 32, CA 0) · New Zealand courses with a 2027 start day 660, from 434 at 09:52 · test cases 39 of 41 · skipped 2 · fees without receipt 119 · Canada's English moved from S2-TestCases to S4.

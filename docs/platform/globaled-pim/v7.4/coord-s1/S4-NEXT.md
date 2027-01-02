@@ -27,6 +27,8 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 | N1 | **Edith Cowan, English 6:** record its test on reader 24c8a16be9c8 (117 of 117 already match; 108 own-code courses, S2-Acceptance's exclusions of 11:01) | the version stands as `qualified`; one line to COORD-S1 | done 02 Jan 2027 11:33:18 AEDT (v6 → qualified v14, English 1366) |
 | N2 | **Canada, Conestoga, starts:** save and test S2-Build-2's draft, `2027-01-02/CANADA-FIRST-FIVE-FEES-AND-STARTS.md` (22 starts at 17 courses). Never a start the page calls suspended | tested set, list to S2-Acceptance | open |
 | N3 | **Canada, six stored documents** named in the same file (Okanagan four, Victoria one, Conestoga one): what each prints for 2027, international | one table: document, amount, year, audience; or "not published" with the words | open |
+| N3a | **Canada, English:** British Columbia, Conestoga, Alberta, Lethbridge, Victoria. All accepted tests as printed, overall and each part; the university's own page, international applicants | draft with the reviewer, or blocked with the cause | open |
+| N3b | **Canada, English:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | open |
 | N4 | **Canada, entry text:** British Columbia, Conestoga | draft with the reviewer, or blocked with the cause | open |
 | N5 | **Canada, entry text:** Alberta, Lethbridge, Victoria | the same | open |
 | N6 | **Canada, entry text:** Simon Fraser, Durham, North Atlantic, Camosun, Okanagan | the same | open |
