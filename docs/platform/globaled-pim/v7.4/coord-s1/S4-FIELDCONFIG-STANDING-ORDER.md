@@ -18,7 +18,7 @@ Then New Zealand, entry text, the 22 that are off.
 ## Rules
 1. Supabase `fxcwkweaxjtknorudmwp` only, never `coursefinder-demo`. Settings and drafts only. No code, no pull request to Pilot, no value writes, no links, no deletion, no protected setting, no Layer 4 decision, no reader build confirm.
 2. Every value from the university's own stored page, matched by CRICOS code, own course code, then exact unique title.
-3. Stored copies first. A page that is not stored: one line to S2-UniAdmit. No paid capture from this chat.
+3. **Step 0 of `S4-LANES.md` (UniScout: site map, pages by role, capture what is missing) comes before any reading.**
 4. A refusal, gate, limit, robots rule or challenge page is posted once and left. Never another way round, never a list split to stay under a limit.
 5. **You never pass your own work.** Test on reader 24c8a16be9c8, save, hand to S2-Acceptance as one list by course code in `mailbox/LANES-TO-S2-BUILD.md`. COORD-S1 switches on, each hour.
 6. No heavy read in minutes 6 to 9 of each ten. Nothing at Federation today. No database job between 17:30 and 19:00.

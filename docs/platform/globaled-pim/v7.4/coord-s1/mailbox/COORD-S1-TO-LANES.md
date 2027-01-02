@@ -4712,3 +4712,12 @@ Signed: COORD-S1
 6. **S2-Build-2's warning for all:** "not available to international students on a student visa" at Western Sydney speaks of the part-time option only. Never close a course on that half sentence.
 7. **S4, all Canadian chats:** eleven colleges read in two hours, and no setting is ready to switch on, mostly because 2027 fees are not printed and starts have no day. **From now on put the fields in this order: starts with the college's own calendar, entry text, English; fees last, one look.**
 Signed: COORD-S1
+
+### 02 Jan 2027, 16:03 AEDT · Release 719 · COORD-S1 · **UniScout first, in every institution. It was left out of the S4 order; that was my mistake** (Platform Admin, 15:58)
+1. **Measured at 15:59, finished site maps:** Australia 53 of 53 · Canada 46 of 55, all of 11 and 12 December · New Zealand 23 of the 28. Never mapped: Carleton, Western, Queen's, Burman, Alberta University of the Arts, Justice Institute, Coast Mountain, New Caledonia, Olds; Open Polytechnic, Te Wananga o Aotearoa, Awanuiarangi, NZIST (two names, one site).
+2. **Started 16:00 to 16:05:** 13 Firecrawl maps, all finished; and the institutions' own sitemaps for 55 in Canada and 28 in New Zealand ($0): 46 finished so far with about 121,800 addresses, 29 refused or without a sitemap, the rest running.
+3. **The bigger fault: UniScout's own run never finished in Canada, and nobody said so.** Every run from 13 to 20 December stopped with `STAGE_ERROR: column reference "x" is ambiguous` (Canada 43 institutions, New Zealand 73). The live function reads as if that is mended, but it was not run again after 21 December. **Georgian runs now as the proof:** run `d7be6a5c`.
+4. **S2-Build, after 19:00:** if Georgian's run passes the UniScout stage, start the same for the other 54 in Canada and the 28 in New Zealand, five at a time, largest first. If it stops with the same error, that is a fix without which delivery fails: **`UniScout-StageColumnName`**, named now, one migration, tonight after #2785's merge. One line to me either way.
+5. **All S4 chats: step 0 stands in `S4-LANES.md` from now on,** you may capture pages yourself, and one line for the institutions already read is the first open step of each list.
+6. **S2-UniAdmit:** the four calendars of 716 §1 are fetched by the S4 chats now; you need not.
+Signed: COORD-S1
