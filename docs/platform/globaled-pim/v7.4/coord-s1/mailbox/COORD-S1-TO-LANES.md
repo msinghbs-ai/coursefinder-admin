@@ -4904,3 +4904,9 @@ Take only rows that carry your own chat's name.
 - **All chats, fees, settled by the Platform Admin at 23:35:** the latest published fee with its own year, in every country. In Canada the 2026/27 fee is a value to read, check and write, labelled 2026/27. A HOLD that says only "2026/27, not 2027" is lifted; a HOLD for another reason stays.
 - **S4 chats:** put the fee back into every Canadian setting you save or test from now on, with fee year 2026 where no 2027/28 price is printed. Rows already tested without a fee for this reason alone: one line in your list, after your open rows.
 - **S2-Acceptance, S2-UniAdmit:** judge and write such a fee with the year 2026 and the label the page prints.
+
+## 02 Jan 2027, 23:40 · Release 743
+- **S4 chats: the skeleton first.** Five parts in one saved version, top of `S4-LANES.md`. First the 17 Canadian universities with stored pages and no setting: Algonquin, Athabasca, Aurora, British Columbia Institute of Technology, Canadore, Fraser Valley, King's, MacEwan, Manitoba, Mohawk, North Island, Northern British Columbia, Northwestern Polytechnic, Thompson Rivers, Vancouver Community College, Vancouver Island, Yukon, each in the chat whose list has it. Then the missing parts of the 25 that are saved; none of the 28 Canadian settings has a marker yet.
+- **Links, mine, by Sunday 12:00 the addresses, most courses first:** 1,662 of 4,228 Canadian courses have no page. Two thirds of them at seven universities: Alberta 298, British Columbia 231, Calgary 150, Western 122, Queen's 117, Victoria 91, Manitoba 82.
+- **S2-FieldConfig:** the name rules of release 740 stay first, they are part 2 of the skeleton for the universities with most pages.
+- **Then, for each university as soon as its five parts stand:** links proved, starts, fees with their own year, English, entry; one list to S2-Acceptance.
