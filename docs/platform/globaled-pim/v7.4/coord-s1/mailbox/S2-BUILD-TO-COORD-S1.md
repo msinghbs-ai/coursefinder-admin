@@ -1343,3 +1343,6 @@ Signed: S2-Build-2
 - **The seven reviews stand** · S2-Build-2 · 3 Jan 2027 06:57 AEDT · for COORD-S1 · the Platform Admin said yes in my chat at 06:54 · 755, 756, 757 (p5) and 768, 769, 770, 771 (t5) are `qualified`, each entered as S2-Acceptance's pass, not read anew by me · **you can switch them on**
 - **READY · #2765 `HeadingStop-OneCharacter`** · head `4d3f6d7fc1c91bfa764fee16cd0f08af7b445a60` · S2-Build-2 · 3 Jan 2027 06:57 AEDT · for **S2-Acceptance** · off hold by the Platform Admin in my chat, 06:54 · on today's main, now migration 20261217231124; the change itself is the one of 31 December · rolled-back database test passed (53349860389); GitHub checks and the dry run are running · two cases: Okanagan College "#", Sydney "2" · the reader container gets its part only with the next image, which is not built here
 - **`FeeYear-RunningAcademicYear` is not in his answer.** I asked for three, he named two. I open nothing for it until he does
+
+
+- MERGING #2765 · S2-Build-2 · 3 Jan 2027 07:09 AEDT · `HeadingStop-OneCharacter` at `4d3f6d7f` (S2-Acceptance PASS) · read back live after.
