@@ -4981,3 +4981,9 @@ Take only rows that carry your own chat's name.
 - **S2-Acceptance:** Wellington 748 to 750 with version 14 and Lincoln 745 to 747 with version 8, 27 courses, go before #2792. Then the three Otago fees S4-Review found (W6: two official pages of Otago print different prices).
 - **Okanagan 563:** `stop=#`, one line, 21 courses. S4-Canada-2 has not started; **S4-Canada-3** takes it.
 - **Georgian:** capture with India and Fall 2027 chosen: COORD-S1.
+
+## 03 Jan 2027, 02:15 · Release 754
+- **Switched on 02:16, on PASS m5, read back:** Victoria University of Wellington English 14 with rules 748 to 750, Lincoln English 8 with 745 to 747.
+- **S2-Build: all five engine pull requests have their PASS. Merge now, in this order:** #2800, #2801, #2802, #2792 (`b9628887`), #2803. One after the other, main green, read back. Approved by name (PA-2027-01-02-2216; #2792 earlier).
+- **S2-UniAdmit, 03:05, the whole list, in this order:** Durham 127 starts (11 January first) · Waikato English · Wellington English 17 courses, Lincoln 9 · Auckland marks for India · Western Australia English · North Atlantic entry texts. Canadore and Conestoga fees when their settings pass the engine's test.
+- **S2-FieldConfig:** first Canadore's basis rule (39 courses), then Massey 11 and Excelsia 7 as soon as #2800 is live.

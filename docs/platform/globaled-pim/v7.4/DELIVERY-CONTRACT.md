@@ -43,13 +43,13 @@ One chat owns the university from step 1 to step 5. Each university has **one fi
 | Draft, tested, handed in, merged | Work, not results. Never the first line of a report |
 
 ## 5. The engine is finished when all seven are true
-| # | Test | State, 02 Jan 2027, 23:28 | Owner | Aim |
+| # | Test | State, 03 Jan 2027, 02:15 | Owner | Aim |
 |---|---|---|---|---|
 | 1 | One call fills every field of a university | All three parts of `FieldWaits-ForPass` are live since 20:50. Two lists are still empty: the settings that make the one call ask for every field | The Platform Admin, two settings, after tonight's entry texts | Sunday 09:00 |
-| 2 | UniScout runs by itself for any university | `UniScout-CrashIsNotAVerdict` #2801 and `Probe-ExactTitle` #2802 ready, merge from 01:00 on Sunday. Two settings are missing (pages it looks at, international view) | S2-Build; the two settings: the Platform Admin | Sunday 12:00 |
-| 3 | The daily start renews values | `CycleDaily-SignedStarter` #2799 approved by name and passed by S2-Acceptance; then its account, then Federation again | S2-Build | Sunday 18:00 |
+| 2 | UniScout runs by itself for any university | `UniScout-CrashIsNotAVerdict` #2801 and `Probe-ExactTitle` #2802 passed by S2-Acceptance (01:50), merge at S2-Build's next run. Two settings are missing (pages it looks at, international view) | S2-Build; the two settings: the Platform Admin | Sunday 12:00 |
+| 3 | The daily start renews values | `CycleDaily-SignedStarter` #2799 **live since 01:21**, its own account set; proof: the run of Sunday 18:00, Federation first | S2-Build | Sunday 18:00 |
 | 4 | The final proof is the new reader's own, not the old database check | 123 settings still on the old check; needs 20 clean comparisons for each field | S2-Build | Comparisons from tonight |
-| 5 | No university's name, code or address in the engine | The old parts of named universities are out (#2798). #2792 `Loader-OneInstitution` ready at a new head; 19 old Canadian loaders left | S2-Build-2, S2-Build-3 | New code ready Tuesday; the old parts go 14 days after, on the Platform Admin's yes |
+| 5 | No university's name, code or address in the engine | The old parts of named universities are out (#2798). #2792 `Loader-OneInstitution` passed by S2-Acceptance (02:11), merge next; the two other loaders are written; 19 old Canadian loaders left | S2-Build-2, S2-Build-3 | New code ready Tuesday; the old parts go 14 days after, on the Platform Admin's yes |
 | 6 | A page that names the course differently can be accepted by a recorded decision | **Live since 21:13.** Seven decisions recorded; their starts of 11 January are released to S2-UniAdmit (release 741) | S2-Build-2 | Sunday 12:00 |
 | 7 | **The proof:** a university with no reader goes live with no pull request | La Cité is skipped (French pages; Platform Admin, 2 January, 19:30). Camosun College, Canada, takes its place: 34 entry texts with S2-Acceptance | S4-Canada-2, S2-Acceptance, S2-UniAdmit | Sunday 12:00 |
 
