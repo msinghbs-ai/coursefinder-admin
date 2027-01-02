@@ -4914,3 +4914,9 @@ Take only rows that carry your own chat's name.
 ## 02 Jan 2027, 23:47 · Release 744
 - **Canada and New Zealand tabs of the course links sheet:** three new columns. AB: courses with no page. AC: share of stored pages that prove their course (sample of 15). AD: which of the five skeleton parts are missing. Use AD to choose what to write, and correct it when you save a part.
 - **Bottom rows "How to do one university" and "Lessons for all" are new.** Read them before your next row.
+
+## 02 Jan 2027, 23:49 · Release 745
+- **All five S4 chats run every hour from now on, by `S4-HOURLY.md`** (Platform Admin, 23:47). Start minutes 12, 17, 22, 27 and 45. First line of each run is a KICK-OFF in your own mailbox, last line END. COORD-S1 reads at minute 10 and 40.
+- **Canadian skeletons: Sunday 06:00 instead of 18:00; all 55 accounted for: Sunday 09:00.**
+- **S2 chats: nothing changes in your hours or your builds.** S2-FieldConfig keeps the name rules of British Columbia, Simon Fraser and Victoria, the private institutions of New Zealand and Australia. The markers of the 24 New Zealand rows go to S4-NewZealand.
+- Ten Canadian universities have no stored course page, not nine: Capilano is the tenth.

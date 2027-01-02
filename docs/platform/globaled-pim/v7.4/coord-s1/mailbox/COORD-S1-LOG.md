@@ -8820,3 +8820,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 23:40 AEDT · release 743: skeleton of five parts defined. 23:39: courses with a stored page AU 9,064 of 11,128, NZ 2,818 of 6,544, CA 2,566 of 4,228. Settings saved AU 53 of 53, CA 28 of 55. Signed: COORD-S1
 
 - 02 Jan 2027, 23:47 AEDT · release 744: learnings and skeleton columns AB to AD written to both tabs, read back against the database by provider id, copies saved as CSV. Signed: COORD-S1
+
+- 02 Jan 2027, 23:49 AEDT · release 745: hourly order for five S4 chats. The two CSV copies of release 744 stood in the wrong folder, moved over the old ones in coord-s1/. Signed: COORD-S1

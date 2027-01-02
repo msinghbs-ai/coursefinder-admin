@@ -1,5 +1,7 @@
 # The S4 chats: one order for all of them
 
+**Hourly runs, start minutes, each chat's universities: `S4-HOURLY.md`. It wins over everything below.**
+
 **Read this first. English only means the language of the page, never only the English-score field: always fee, start, English and entry. Missing pages are fetched by you (step 0). Your work list is `CANADA-2027.csv` or `NEW-ZEALAND-2027.csv`, rows with your chat's name.**
 
 **The reader skeleton comes first (Platform Admin, 2 January 2027, 23:39: "establishing reader skeleton is must"). A university is accounted for when one saved version holds all five parts:**
@@ -69,7 +71,7 @@ NEXT: <the next step of the same university>
 Reply 1 to run it now · 2 to check the mailbox only · 3 to see the step after it
 ```
 
-4. Your one hourly scheduled task reads `../DELIVERY-CONTRACT.md` and your university's file, does the next step of **that** university, once, and ends with the lines above. If its stored text says anything else, change it to this. Nothing goes to the Platform Admin: no testing, no questions.
+4. Your one hourly scheduled task follows `S4-HOURLY.md`. If its stored text says anything else, change it to that. Nothing goes to the Platform Admin: no testing, no questions.
 
 ## What to make
 - **Make the setting for what is proved and name what is left out.** A policy with IELTS, TOEFL and PTE is a draft, also when CAEL is unknown to the register. "Blocked" is only right when nothing can be read.
