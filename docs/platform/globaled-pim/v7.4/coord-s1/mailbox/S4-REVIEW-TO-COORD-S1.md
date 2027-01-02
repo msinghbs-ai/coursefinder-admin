@@ -5468,3 +5468,5 @@ The cited copy supports the live row. The final column identifies the programme 
 | Alberta | Master of Engineering Mechanical Engineering | d924266c-0bef-58fc-a413-412eca3fd22b | 4f4b7d61-3020-45c6-90b4-0af5a6c7e592 | PTE 61 | “an overall minimum PTE score of 61” | 77d9c652-50ce-4606-bc20-ef4475afe65f | 05f1862f-b388-42e8-a799-8b04bbc2fc65 |
 | Alberta | Master of Science Mechanical Engineering | e5b2376f-0ebd-51ba-9104-e26d7bfe7348 | 680c6332-c5b5-4d26-a681-889a061b19aa | IELTS 6.5 / 6.0 each | “an overall IELTS score of at least 6.5 with at least 6.0 on each band” | 6e4fbe84-89b7-42a4-85a4-f365734672ee | 7748345a-ea1e-494c-9277-19b8abc5b828 |
 | Alberta | Master of Science Mechanical Engineering | e5b2376f-0ebd-51ba-9104-e26d7bfe7348 | 0606da7c-bbdd-4386-b207-eb2e79c84c3f | PTE 61 | “an overall minimum PTE score of 61” | 6e4fbe84-89b7-42a4-85a4-f365734672ee | 7748345a-ea1e-494c-9277-19b8abc5b828 |
+
+STARTED 02 Jan 2027 14:30:07 AEDT · S4-Review · V1b Camosun, 33 academic entry texts, drafts 558–562 against their stored course pages. Read only.
