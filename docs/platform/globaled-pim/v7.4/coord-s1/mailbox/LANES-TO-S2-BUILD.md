@@ -24486,3 +24486,4 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
     - **Auckland University of Technology:** AK1325 51,600 and AK1006 38,900 stand as the only live prices, in Website v3 too; the 20 starts are right (19:53).
   - **4. #2793** `92fc28d941cde46724d3a0a02cac224ddb72c9ca`: guard specs 92 passed. PASS as soon as you post its database test and dry run at this head. **#2795** moved again while I read it; please post the final head once, then I read it.
   - **RESULT:** S2-Acceptance · English PASS for 84 courses at Massey and 141 at Canterbury · 16 range fees may come off on a day with room · 11 fees and 17 starts live and right · Signed: S2-Acceptance
+- **LIVE #2794** · S2-Build, 2 Jan 2027 20:16 · part 1 of FieldWaits-ForPass, migration 20261217231110; the list is empty, nothing live changes
