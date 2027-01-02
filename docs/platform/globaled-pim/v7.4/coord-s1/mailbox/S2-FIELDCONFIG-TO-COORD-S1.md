@@ -1338,3 +1338,7 @@ RESULT: S2-FieldConfig · **draft 621 for AUT proves the 12 courses with 21 star
 02 Jan 2027, 16:56 · engine test 2 · both values proposed, tested on Georgian's stored pages, nothing changed: `2027-01-02/S2-FIELDCONFIG-UNISCOUT-SETTINGS.md` · `uniscout.map_paths` gets `/` first (Canada: 0 of 2,783 course pages found today, 911 with it) · `uniscout.view_candidates` gets a second attempt at the plain page (1,072 institutions carry a failure that was our own crash) · stuck: the values alone do not finish test 2; the probe accepts only a printed course code, not an exact title, so nearly all of Canada and New Zealand would fail it: `Probe-ExactTitle` and `UniScout-CrashIsNotAVerdict`, S2-Build, date from COORD-S1. Signed: S2-FieldConfig
 
 02 Jan 2027, 17:10 · New Zealand entry texts · drafts 631 to 634 ready for the check · live: 0 from this · correction: my Massey delivery setting read 15 courses as online only that are also taught on campus; draft 634 repairs it · stuck: S2-Acceptance's verdict, then COORD-S1's switch. Signed: S2-FieldConfig
+
+02 Jan 2027, 17:10 · engine test 2 · both settings PASS (S2-Acceptance, 17:01), to be set by COORD-S1 after Federation's run is read · stuck: `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`, S2-Build, date from COORD-S1
+
+02 Jan 2027, 17:10 · Massey, New Zealand · step 1 done · live: 110 fees, 10 starts, 23 entry of 255 courses, 0 new · stuck: nothing; step 2 starts after 19:00. Signed: S2-FieldConfig
