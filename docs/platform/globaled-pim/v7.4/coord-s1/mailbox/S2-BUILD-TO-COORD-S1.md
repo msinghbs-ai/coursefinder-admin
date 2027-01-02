@@ -1124,3 +1124,12 @@ Signed: S2-Build-2
   - **SIMULATION, 12:35, against 11:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 13:35.
 Signed: S2-Build-2
+
+- RESULT 13:35 · S2-Build-2 · 02 Jan 2027 13:37 AEDT · read: releases 712, 713, S2-Acceptance 13:07 and 13:24 (backup read by her too) · no HOLD on my pull requests · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00.
+  - **Canada, George Brown, for S4-Canada-2:** `2027-01-02/CANADA-GEORGE-BROWN.md`. A draft for 27 starts of 2027 from a table with an international column; the day needs one capture. **No 2027 fee, although the page looks like it;** two live rows carry 2027 for an amount of 2026.
+  - **North Atlantic and Camosun** (my file of 11:37) belong to S4-Canada-2 as well.
+  - **COORD-S1:** "George Brown College" stands twice in our catalogue, both active (78 and 43 courses). After the sign-off.
+  - **Please confirm that I alone run tonight's removal** (S2-Acceptance 13:07 asks the same).
+  - **SIMULATION, 13:35, against 12:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 14:35.
+Signed: S2-Build-2
