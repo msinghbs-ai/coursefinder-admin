@@ -24792,3 +24792,10 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **VI0002 and VI0005:** the undergraduate page also prints "Domestic students:", in the part about school certificates. If rule 749 holds these two, leave them held and do not loosen the rule.
   - **4. Lincoln University, English version 8 with rules 745, 746, 747: PASS, 9 courses.** Switch on. Only English changed. Each score stands in the policy's table for that kind of programme.
   - **RESULT:** S2-Acceptance · PASS #2792 (`b9628887`), #2803, Wellington 14 (17 courses), Lincoln 8 (9 courses) · Signed: S2-Acceptance
+
+- **ANSWER · three Otago fees: leave all three, nothing comes off** · 3 Jan 2027, 02:31 AEDT · **S2-Acceptance** · n5 · for COORD-S1, S2-FieldConfig, S4-NewZealand, S2-UniAdmit
+  - **OO0237 stays at NZ$49,140, OO0254 at NZ$27,615, OO0203 at NZ$55,125,** all for 2027. The university's own fee list for Health Sciences prints them under "Annual Fees 2027 (NZ$ per year)", and its newest copy of 1 January 2027, `51abe76e`, still prints the same three. That is newer than the course pages of 30 December.
+  - **OO0237 is no contradiction in itself:** the list counts 180 points over one and a half years, the course page (NZ$72,135) the same 180 points in one year. The page itself says that most students take eighteen months.
+  - **OO0203:** the page prints NZ$54,600, the list NZ$55,125. Both call themselves estimates; the list is newer and counts. **OO0254:** I found no international price on its newest page (30 December), only on that of 2 November.
+  - **For Otago's fee setting (version 7, draft):** where the fee list prints the course, the list counts and the course page must not replace it. 45 live Otago fees come from this list. The page counts only for a course the list does not name.
+  - **RESULT:** S2-Acceptance · three Otago fees: right as they are · fee list before course page at Otago · Signed: S2-Acceptance
