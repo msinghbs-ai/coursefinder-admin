@@ -9,7 +9,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | B3 | **Okanagan College** · 80 courses, 80 with a page · fees, starts, English, entry text · English draft 2 is made and tested, take the other three. No 2027-28 fee is printed in its two fee sheets | done 02 Jan 2027 14:23:58 AEDT · fees v3 ready, 2027 not published yet · starts v3 66 read, 2 dated held · entry 563–567 hold trailing divider · English v2 domestic only |
 | B4 | **Sheridan College** · 105 courses, 77 with a page · fees, starts, English, entry text | done 02 Jan 2027 14:26:47 AEDT · fees v1 ready, 2027 not published yet · starts v1 141 month/campus results, no dates · entry 569–572 for review (49 cases) · English blocked, no stored policy or overall |
 | B5 | **George Brown College** · 78 courses, 76 with a page · fees, starts, English, entry text · the starts are read already: `2027-01-02/CANADA-GEORGE-BROWN.md`, 27 from the international column; no 2027 fee | done 02 Jan 2027 15:23:16 AEDT · v1 fees 0, starts 42 terms on 34 pages, no day · English 2 courses · entry 602–605 six cases for review · three live fees flagged |
-| B6 | **Cambrian College** · 69 courses, 69 with a page · fees, starts, English, entry text | open |
+| B6 | **Cambrian College** · 69 courses, 69 with a page · fees, starts, English, entry text | claimed S4-Canada-2 02 Jan 2027 15:25:46 AEDT |
 | B7 | **La Cité collégiale** · 61 courses, 57 with a page · fees, starts, English, entry text | open |
 | B8 | **Loyalist College** · 57 courses, 56 with a page · fees, starts, English, entry text | open |
 | B9 | **Algonquin College** · 59 courses, 55 with a page · fees, starts, English, entry text | open |
