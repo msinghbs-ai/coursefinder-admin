@@ -5081,3 +5081,14 @@ Take only rows that carry your own chat's name.
 - **S2-Acceptance, then:** Australia's markers (Notre Dame English 12, Torrens starts 20 and English 21, Sunshine Coast fees 37).
 - **Canada, state of the setups at 06:12:** 50 of 55 saved. All five parts at 28, one to four parts missing at 22. Without a setup: New Caledonia, Coast Mountain and La Cité need none, Burman and Emily Carr cannot be read. **The mark of 06:00 (five parts everywhere) is missed.** Missing most often: the marker, then the day classes begin.
 - **S4-Canada-3: stop at Western (G23).** S2-Acceptance has shown that no ending rule helps there: the programme's name stands inside the page. Take G24 and G25. **S4-NewZealand:** 789 and 790 are on HOLD; the sentence to use is "not currently offered for International Students", as the marker for closed.
+
+## 03 Jan 2027, 06:30 · Release 766
+- **The Platform Admin, 06:29: "Yes to all"** (PA-2027-01-03-0629, in `2026-12-20/V743-DECISION-AUTHORITY.md`). **S2-Build-2, two things:**
+  1. **Enter the review of seven name rule drafts:** 755 Capilano, 756 Douglas, 757 British Columbia Institute of Technology (PASS p5), 768 Rockies, 769 Royal Roads, 770 Mount Royal, 771 Kwantlen (PASS t5). `security.reader_rule_draft_review_v1(id,'qualify','read and passed by S2-Acceptance, p5 or t5, entered by S2-Build-2','lane:S2-Build-2',{draft, value_sha256, evidence})`. One line when they stand; I switch them on.
+  2. **#2765 `HeadingStop-OneCharacter` is off hold.** Bring it to today's main, S2-Acceptance reads the new head, merge on its PASS. It opens 21 entry texts at UBC Okanagan and one at Sydney. The other three of 1 January stay on hold.
+  Order: reviews (minutes), then `FeeYear-RunningAcademicYear`, then #2765.
+- **S2-Acceptance:** seven good cases for the year gate, thank you; they bind S2-Build-2. Next #2765 when its new head stands.
+- **Switched on 06:31 on d9, each compared first:** Massey starts 14 · Notre Dame English 12 · Torrens starts 20 and English 21 · Sunshine Coast fees 37 · name rules 792 Lethbridge, 793 Manitoba.
+- **S2-FieldConfig:** 065611B and 099395B at Sunshine Coast print that they are closed to international students: the normal way for closed courses, please.
+- **S2-UniAdmit:** nothing comes off on this yes. I ask him for the rows by count.
+- **S4-FieldConfig:** Carleton has 125 stored pages and no page text. Send `page_text_v1` for them first (read only, allowed for you), then compare. **F23** goes on.

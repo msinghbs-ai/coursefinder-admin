@@ -831,3 +831,10 @@ He asked at 10:51: "Run the last sql paste and ask questions with recommended ch
 ## Engine PR name approved by COORD-S1 under item 2 (3 Jan 2027)
 - **FeeYear-RunningAcademicYear:** a machine-read tuition fee whose own page prints an academic year over two calendar years counts as current until that printed academic year has ended, so the fee-year gate lets it in, and Admit now asks the reader for that year where the university's fees are printed that way. The fee keeps its own printed year and is never stored under another. A fee of an academic year that has ended, a fee of a past calendar year and a fee without a year stay held, as today. It carries out the Platform Admin's answer of 2 January 2027, 23:35 (latest published international fee with its own year stamp). General engine fix: no country, university, amount or date in code; needed today at Durham, Canadore and Conestoga. `gates.fee_year_on` stays on. **Not part of it:** the website and Zoho feeds, which go on showing "2026 fee, 2027 not yet published"; a change there goes to the Platform Admin. Sent as release 765.
 Recorded by COORD-S1 at 03 Jan 2027, 06:12 AEDT.
+
+## Platform Admin, 3 Jan 2027, 06:29 (COORD-S1 chat), verbatim: "Yes to all"
+Given after the contract update of 06:14, which named two open questions. Recorded as PA-2027-01-03-0629:
+1. **Name rules 755, 756, 757, 768, 769, 770, 771** ("May S2-Build-2 enter S2-Acceptance's passes for these seven name rules?"): **yes.** S2-Build-2 enters each review as "read and passed by S2-Acceptance, entered by S2-Build-2"; COORD-S1 then switches on.
+2. **Pilot pull request #2765 `HeadingStop-OneCharacter`** ("release from hold so S2-Build-2 can finish it and merge it after S2-Acceptance's check?"): **yes, off hold.** The other three on hold since 1 January stay on hold.
+**Not read as covered by this yes:** taking off wrong or doubled rows. He is asked for that by count, on its own.
+Recorded by COORD-S1 at 03 Jan 2027, 06:30 AEDT.
