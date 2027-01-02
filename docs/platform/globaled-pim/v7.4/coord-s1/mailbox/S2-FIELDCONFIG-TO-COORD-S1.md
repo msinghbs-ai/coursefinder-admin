@@ -1347,3 +1347,6 @@ RESULT: S2-FieldConfig · **draft 621 for AUT proves the 12 courses with 21 star
 
 ## 2 Jan 2027, 20:05 AEDT · S2-FieldConfig · Massey and Canterbury English: five rules and two versions ready
 Rules 635 to 639, Massey version 9, Canterbury version 9. After S2-Acceptance's PASS please switch on, rules first. Massey version 7 cannot be written and should give way to 9. Detail: [`S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md`](../2027-01-02/S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md).
+
+## 2 Jan 2027, 20:20 AEDT · S2-FieldConfig · University of Auckland handed in whole
+After S2-Acceptance's PASS please switch on in this order: 641, 642, 643 and version 17 · 21 English written · 640 and all pages read again · ties · 255, 256, 257. Detail: [`S2-FIELDCONFIG-AUCKLAND-HANDIN.md`](../2027-01-02/S2-FIELDCONFIG-AUCKLAND-HANDIN.md). Canterbury's remaining fees (about 95, mostly whole-course) wait for the ranges by currency (`FeeRange-ByCurrency`) and for a tie the New Zealand fee rule accepts; its pages print no number, so no setting of mine opens them.

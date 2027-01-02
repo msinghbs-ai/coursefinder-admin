@@ -50,3 +50,16 @@ Order: 250 and 251 first, then the pages read again, then 252 and 253, then mapp
 ## Entry wording and India
 - Rules 255 to 257 find the wording on 125 catalogue pages of open courses, 122 of which have no entry requirement live. The writer cannot reach any of those 122. It does read the wording of 10 other courses, on their own programme page (AU5557 AU5503 AU5607 AU5652 AU5583 AU5610 AU5167 AU0031 AU0032 AU5659). The 122 need the catalogue page to count for entry, and there is no rule key for that.
 - **35 catalogue pages of open courses print a table by country** (about 20 countries, with the board, the grade and the note). India: ISC, AISSC and the Karnataka, Maharashtra and West Bengal boards 82, all other boards 86 on most double degrees; 85 and 88 with mathematics and physics on engineering. Four courses are also in the university's 2027 PDF (AU0047 AU5703 AU4025 AU5557) and all four agree. The 34 India rows already proposed come from that PDF and wait for a person.
+
+## 2 Jan 2027, 20:20 AEDT · S2-FieldConfig · the eight steps
+
+| Step | State |
+|---|---|
+| 1 UniScout | Map of 21,063 addresses (S4-NewZealand); the catalogue page is the main source |
+| 2 Capture | 276 catalogue addresses in the store, 177 of the 232 copies used are of 26 December |
+| 3 Tie | 232 courses by their own NZQA number, draft 640; the tie itself after the switch |
+| 4 Settings | 640 · 641, 642, 643 and version 17 · 255, 256, 257 |
+| 5 Test and hand-in | [`S2-FIELDCONFIG-AUCKLAND-HANDIN.md`](../coord-s1/2027-01-02/S2-FIELDCONFIG-AUCKLAND-HANDIN.md): 76 fees, 21 English, 123 entry texts |
+| 6 Check | S2-Acceptance, open |
+| 7 Switch on and write | open |
+| 8 Read back | open |
