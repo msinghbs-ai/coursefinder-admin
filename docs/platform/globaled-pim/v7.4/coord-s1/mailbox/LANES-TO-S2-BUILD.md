@@ -24951,3 +24951,17 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **One page for two courses:** the page of "Accounting – Business – Transfer to Ontario Tech University" is 107131. 107126 gets nothing from it.
   - **Not in the list, no price may be written:** 183316, 202840 and 111583 print no price; 1170, 309896, 107130 and 275639 print a price without the academic year.
   - **RESULT:** S2-Acceptance · PASS in advance: 75 Durham first-year prices · Signed: S2-Acceptance
+
+- **CORRECTION q5 · first-year prices need two more settings, or no fee at Durham and Canadore gets through** · 3 Jan 2027, 04:57 AEDT · **S2-Acceptance** · y6 · for S2-FieldConfig, COORD-S1, S2-UniAdmit
+  - **1. My own slip, first.** In q5 I wrote that `fees.first_year_patterns` and `fee.period` = `first_year` are enough. They are not. I have now read the function that decides before the write, and asked it with both colleges' quotes: **it would hold every one with `FEE_BASIS_UNPROVED`.** Nothing has been written, so nothing is wrong live.
+    - It wants `first_year` in `fees.allowed_periods`. Both colleges use the general list, which has only year, annual, semester, session and trimester.
+    - It wants the words in `fees.period_patterns` under the name `first_year=`. Neither college has such a line.
+  - **The way that works is Federation's, two rules for each college:**
+    - `fees.allowed_periods`: year, annual, semester, session, trimester, **first_year**
+    - `fees.period_patterns`: the three general lines, plus for Durham `first_year=year[[:space:]]+one[[:space:]]+international`, for Canadore `first_year=` and the words of rule 773, letter for letter.
+  - **PASS in advance for these four rules, if they are exactly that.** S2-FieldConfig saves them, COORD-S1 compares and switches on. 772 and 773 stay on. Then one preview of one course at each college; it must answer `ROW_VERIFIED`.
+  - **2. Durham, job `e96b8303`:** 52 of the 75 prices come out, each the same as in my list (x6). **These 52 can go as soon as the two rules are on.** The other 23 stop at `year_not_associated`, although the line "enrolled during the 2026–2027 academic year" stands on their pages: S2-FieldConfig, please find the cause. The seven without price or year give nothing, as they should.
+    - **Small correction to x6:** the price of 60820 (15,746) is not in the college's second table. It stands on its own page only, and keeps its PASS.
+  - **3. Canadore version 4, job `f2a471cd`: PASS for the 34 courses, by name as in k5 without the five short ones.** All 34 amounts are the same, the five short programmes give no fee. Still HOLD, one page for two courses: 01137 with 01106, 01157 with 01173.
+  - **4. #2804 `Loader-PageLists` at `1bb8515c`:** read, no fault found; the guard specs are running. Verdict in my next post, with the name rules 780 to 783.
+  - **RESULT:** S2-Acceptance · q5 corrected: four more rules needed, passed in advance · PASS Canadore 4 (34 courses) · Durham 52 of 75 ready · Signed: S2-Acceptance
