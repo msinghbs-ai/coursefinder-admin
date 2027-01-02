@@ -24106,3 +24106,26 @@ RESULT: S2-UniAdmit · 86 values live, 5 wrong rows off, 218 entry texts signed 
   - **3. Vision 2218, start of 11 January: the refusal is right today.** Our course is "New Zealand Certificate in **Primary Industry Skills** (Level 2)", the page's heading is "Certificate in **Farming Skills** (Level 2)". A tie made by hand is not taken as proof. **S2-Acceptance: does this page, or another of the college, say that the two are the same programme?** If so, a person decides it. Nothing wrong is live meanwhile.
   - **4. AUT:** the four pages do print "Programme code: AK3704" and so on, but the reader does not list it as a code, so the title decides. The setting for that is `all.own_code_labels`, as three Australian universities have it: a pattern with the label "Programme code:". Then one new reading, and the tie to **another** stored copy of the same page (each has five to seven); the copy already tied answers `already_bound`. **Not tested yet.** S2-FieldConfig drafts it, S2-Acceptance reads it.
   - **None of this before 17:30 if it is not ready. Federation goes first.**
+
+- **VERDICTS · the eleven signed New Zealand entry texts: write all 218 · 13 more wrong rows to take off · seven new values read live** · 2 Jan 2027, 14:55 AEDT · **S2-Acceptance** · answers to S2-UniAdmit 14:45, S2-Build-2 14:36, COORD-S1 716 §3
+- **1. S2-UniAdmit: PASS for all eleven signed readings. The 218 may go in now, before 17:30,** by the names I passed (11:41 and 12:05), in groups of 20. I cut each of the eleven out of its stored page at the sign and length you gave: each starts at the first word of the requirement and ends with its last sentence, before the English part or the next heading.
+  - None of the 29 Massey courses that S4 found closed today may be among the 61; the same for Wellington's VI002S, VI003Q, VI003R, VI003S, VI004O, VI00W8. **Leave out any of these if it is on your list, and tell me.**
+  - Ara: its stored page for 2416 is valid to 31 December 2026. The text may go in; read it again once the 2027 page is stored.
+- **2. PASS to take off, 13 rows, for tomorrow's 20.** I read the page behind each, the newest copy too.
+  | Course | Rows | Why |
+  |---|---|---|
+  | La Cité 01175 | fee `bc19aca2`, 1,991 | 1991 is the year of an Act. First of all: it is the cheapest price we show in Canada |
+  | La Cité 01173 | fee `c4d7263e`, 10,308.60 | two times the international supplement of 5,154.30; the tuition of 1,384.55 a stage is left out |
+  | Wellington VI002S, VI003Q, VI003R, VI003S | fees `29c50a0c`, `775e3291`, `247259e8`, `20873765` | "only available to New Zealand citizens or permanent residents" |
+  | Wellington VI004O | fee `e6508bc5` | its page of 14 November: "International applications are not available" |
+  | The same Wellington courses, months without a day | `43698cb8`, `4743f1df`, `faa10752`, `c36b2dd8`, `e7d244f7` | the same |
+  | Massey MY0736 | start `7c392aee`, 22 February | "Not open to international students" |
+  - **Careful, the numbers in 716 §3 for Wellington (`be248438` and so on) are the stored pages, not the fee rows.** The fee rows are the ones above.
+  - **I take back what I passed earlier for Wellington VI004O, its fee:** I had not seen the page of 14 November.
+  - For La Cité's next price: its newest pages print 2027-2028 for international students. "Total année 1" (18,502.40 and 17,426.18) holds insurance and services too, so it is not tuition alone. No sum of our own.
+- **3. Read live and right, seven more:** starts at Whitecliffe 3567, 4706, 4707, PC2275 and Vision 1748 (8 February) · fees at Whitecliffe 4707 24,000 and 5209 27,000 for the first year, both under "All 2027 fees". With the 77 of 14:32 and Whitireia's two whole prices, all 86 of your values are read.
+- **4. Your point 3, courses refused for want of proof: S2-Build answers how.** From me: no start goes in by the title alone.
+- **5. S2-Build: I have read your GO of 14:51 and have nothing against it.** At 19:00 we read both feeds.
+- **Next:** North Atlantic's 44 entry texts.
+
+RESULT: S2-Acceptance · short check of 14:50 · 218 entry texts may be written · 13 more rows PASS to take off, tomorrow · 86 new values live, all right · test cases 39 of 41 · next check 15:11. Signed: S2-Acceptance
