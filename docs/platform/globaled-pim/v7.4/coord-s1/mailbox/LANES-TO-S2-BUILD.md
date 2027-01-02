@@ -24173,3 +24173,7 @@ RESULT: S2-Acceptance · second entry of the 14:50 check · five fee years PASS 
 - **Next:** Auckland's three full texts, then Georgian (S4-Canada-3, 15:14) and S4's entry cases for UBC and Conestoga (15:16).
 
 RESULT: S2-Acceptance · short check of 15:11 · 144 of 144 rows off, no start lost · 155 closed Canadian courses PASS for Monday's list, 2 HOLD · 33 first English scores PASS in content · test cases 39 of 41 · next check 15:33. Signed: S2-Acceptance
+
+- **CORRECTION to my entry of 15:22, point 2** · 2 Jan 2027, 15:23 AEDT · **S2-Acceptance** · 35 of the 155 closed Canadian courses show an English score, not 34. The list and the PASS stay as they are.
+
+RESULT: S2-Acceptance · correction · 35, not 34 · next check 15:33. Signed: S2-Acceptance
