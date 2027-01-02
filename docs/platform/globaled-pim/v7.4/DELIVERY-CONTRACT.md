@@ -21,10 +21,10 @@ One chat owns the university from step 1 to step 5. Each university has **one fi
 | Step | What | Who | Finished when |
 |---|---|---|---|
 | 1 | **UniScout:** site map with Firecrawl. Find the course pages, 2027 fees, calendar, English policy and entry page | The university's chat | Each page is named, or the map was searched and has none |
-| 2 | **Capture** what is missing, fresh, international view | The same chat | Pages stored |
-| 3 | **Tie** each course to its own page: official code, then own code, then exact title. Leave out courses closed to international students | The same chat | Each course tied, or named with the reason |
+| 2 | **Capture** what is missing, fresh, international view | `UniScout-CrashIsNotAVerdict` #2801 and `Probe-ExactTitle` #2802 ready, merge from 01:00 on Sunday. Two settings are missing (pages it looks at, international view) | S2-Build; the two settings: the Platform Admin | Sunday 12:00 |
+| 3 | **Tie** each course to its own page: official code, then own code, then exact title. Leave out courses closed to international students | `CycleDaily-SignedStarter` #2799 approved by name and passed by S2-Acceptance; then its account, then Federation again | S2-Build | Sunday 18:00 |
 | 4 | **Settings** for all four fields, together | The same chat | One draft |
-| 5 | **Test**, then hand in the whole university as one list: course, value, page, sentence | The same chat | One list, all fields |
+| 5 | **Test**, then hand in the whole university as one list: course, value, page, sentence | The old parts of named universities are out (#2798). #2792 `Loader-OneInstitution` ready at a new head; 19 old Canadian loaders left | S2-Build-2, S2-Build-3 | New code ready Tuesday; the old parts go 14 days after, on the Platform Admin's yes |
 | 6 | **One independent check** of the whole list, not field by field | S2-Acceptance | PASS or HOLD for each course |
 | 7 | **Switch on and write** what passed, in one go | S2-UniAdmit | Receipts |
 | 8 | **Read it back** on the Website and Zoho | S2-UniAdmit | Number of courses live |
@@ -43,7 +43,7 @@ One chat owns the university from step 1 to step 5. Each university has **one fi
 | Draft, tested, handed in, merged | Work, not results. Never the first line of a report |
 
 ## 5. The engine is finished when all seven are true
-| # | Test | State, 2 January 2027, 16:50 | Owner | Aim |
+| # | Test | State, 02 Jan 2027, 23:26 | Owner | Aim |
 |---|---|---|---|---|
 | 1 | One call fills every field of a university | All three parts of `FieldWaits-ForPass` are live since 20:50. Two lists are still empty: the settings that make the one call ask for every field | The Platform Admin, two settings, after tonight's entry texts | Sunday 09:00 |
 | 2 | UniScout runs by itself for any university | It runs again. Two settings are missing (pages it looks at, international view) | S2-FieldConfig | Tonight 20:00 |
