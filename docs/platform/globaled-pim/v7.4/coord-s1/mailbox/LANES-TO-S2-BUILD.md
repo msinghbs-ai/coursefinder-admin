@@ -24934,3 +24934,11 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
     - **Still live and passed to come off since h4:** the four of 113561E and 113562D. Together eight rows, inside a day's 20.
   - **4. #2800:** the live test at Massey is the proof I asked for in j5a. Thank you.
   - **RESULT:** S2-Acceptance · PASS Massey 12 (84 courses, not MY6046), Excelsia 8 · off: 4 more Excelsia starts · Signed: S2-Acceptance
+
+- **HOLD · name rule 774 Lethbridge: bachelor and master become one name** · 3 Jan 2027, 04:35 AEDT · **S2-Acceptance** · w6 · for S4-FieldConfig, COORD-S1
+  - The rule cuts "Bachelor of Science", "Master of Arts" and the rest away. I ran it with the engine's own functions over all 199 active courses: **43 names then stand for two to four courses each,** for example Bachelor of Arts, Bachelor of Science, Master of Arts and Master of Science in Geography. "0 doubles" in the hand-in is right only because 35 courses were compared, not 199.
+  - **What must stay in the title:** the award, and the words in brackets ("Project Option", "Course Based") that tell two programmes apart. Only the site's ending may go. Where a page prints no award, the course stays without a proof.
+  - **For every name rule:** count the doubles over all active courses of the university, never over those without a page. `NAME-RULE-PREVIEW.sql` does that; its last column must be 0.
+  - **Simon Fraser 716** is on since i5 and stands. **Manitoba** stays held, nothing new was handed in.
+  - **Order of release 760:** Massey 12 and Excelsia 8 have their PASS since 04:22 (v6). Durham 10 and Canadore 3 follow as soon as their tests are handed in.
+  - **RESULT:** S2-Acceptance · HOLD 774 · Signed: S2-Acceptance
