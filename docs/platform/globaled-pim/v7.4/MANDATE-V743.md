@@ -2,6 +2,8 @@
 
 Platform Admin's standing mandate, written down at his request on 20 Dec 2026 (12:48 AEDT): "can you make a mandate file that i can refer to remind you and stop repeating the goal and design you need to adhere to". Every lane reads this first. If anything else you read disagrees with it, this file wins, unless the Platform Admin says otherwise.
 
+**Start with [`DELIVERY-CONTRACT.md`](DELIVERY-CONTRACT.md), one page (Platform Admin, 2 January 2027, 16:20).** How one university goes from nothing to live, when the engine is finished, and how to report. It wins over every other order of COORD-S1.
+
 ## 0. What we must deliver (read this first, every start and every hour)
 Platform Admin, 30 Dec 2026, 22:39: "summarising your findings as mandate which you recall to make sure younare forgetting what to deliver". Written by COORD-S1, 30 Dec 2026, 22:40 AEDT, release 541. This is the one list. The hours are in [`coord-s1/V743-DELIVERY-DATES.md`](coord-s1/V743-DELIVERY-DATES.md).
 

@@ -813,3 +813,5 @@ He asked at 10:51: "Run the last sql paste and ask questions with recommended ch
 - 02 Jan 2027, 16:03 AEDT · COORD-S1, under the delegation of 26 December · engine fix named **only if Georgian's run `d7be6a5c` stops with the same error:** `UniScout-StageColumnName` (the stage fails with "column reference x is ambiguous"). Cases: 43 institutions in Canada, 73 in New Zealand, about 1,000 in Australia. General: no name or country in the code.
 
 - 02 Jan 2027, 16:13 AEDT · COORD-S1: `UniScout-StageColumnName` withdrawn, not needed (run `d7be6a5c` passed the stage that failed in December). Platform Admin, 16:11: deliver on line, no complication; order of work from now: one institution from nothing to live.
+
+- 02 Jan 2027, 16:21 AEDT · Platform Admin, 2 January 2027, 16:20: "Prepare something concrete that I can use as consolidated context to adhere you to, or better built and fins8hnengine to same grounds". Made: `DELIVERY-CONTRACT.md`. His rules in it are old ones, gathered; nothing of his is changed. By COORD-S1: for a whole university S2-UniAdmit switches on and writes after the one independent PASS (his design of 21 December, 12:43).

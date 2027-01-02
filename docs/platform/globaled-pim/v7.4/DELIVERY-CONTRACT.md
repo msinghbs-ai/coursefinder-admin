@@ -1,0 +1,66 @@
+# StudySearch delivery contract
+
+One page. Every chat reads this first, at every start and after every few messages. It gathers what the Platform Admin has already asked for, so that he does not have to say it again. Made at his request, 2 January 2027, 16:20 AEDT. If another order of COORD-S1 disagrees with this page, this page wins. Only the Platform Admin changes sections 1 to 4.
+
+## 1. The goal
+1. **Every university in Australia (53), New Zealand (28) and Canada (55) has its courses live on the Website and Zoho:** fee, start date, English and entry requirement for international students. Where the university does not publish a value, we show "not published".
+2. **The engine does this from settings alone, for any university in any country, and renews it each year without being asked.**
+
+## 2. His standing rules
+1. Settings first. University work is never code and never a pull request.
+2. **UniScout is step 1, always:** Firecrawl with the site map, then fresh pages.
+3. One university at a time, finished, then the next.
+4. Every value comes from the university's own stored page, for international students, for 2027.
+5. A gap is better than a wrong value.
+6. Do not ask him what this page or the design already answers.
+7. Follow his request as he gave it. An improvement is welcome only if delivery stays on time.
+
+## 3. One university, from nothing to live
+One chat owns the university from step 1 to step 5. Each university has **one file** (`universities/<name>.md`) with these eight steps and the last result. **The file is the memory, not the chat:** read it before each message, update it after each step.
+
+| Step | What | Who | Finished when |
+|---|---|---|---|
+| 1 | **UniScout:** site map with Firecrawl. Find the course pages, 2027 fees, calendar, English policy and entry page | The university's chat | Each page is named, or the map was searched and has none |
+| 2 | **Capture** what is missing, fresh, international view | The same chat | Pages stored |
+| 3 | **Tie** each course to its own page: official code, then own code, then exact title. Leave out courses closed to international students | The same chat | Each course tied, or named with the reason |
+| 4 | **Settings** for all four fields, together | The same chat | One draft |
+| 5 | **Test**, then hand in the whole university as one list: course, value, page, sentence | The same chat | One list, all fields |
+| 6 | **One independent check** of the whole list, not field by field | S2-Acceptance | PASS or HOLD for each course |
+| 7 | **Switch on and write** what passed, in one go | S2-UniAdmit | Receipts |
+| 8 | **Read it back** on the Website and Zoho | S2-UniAdmit | Number of courses live |
+
+- **Time limits:** steps 1 to 5 in 2 hours, steps 6 to 8 in the next 2. Over the limit: write the one cause in the file and say who removes it.
+- A HOLD on some courses never stops the others.
+- A field that is not published yet is an answer. It does not hold back the other fields.
+- No chat starts a second university while its first stands between steps 1 and 5.
+
+## 4. What counts as done
+| Word | Meaning |
+|---|---|
+| **Live** | A student sees it on the Website or Zoho. **Only this is a result** |
+| On | The reader is switched on **and** has read a page of that university since |
+| Draft, tested, handed in, merged | Work, not results. Never the first line of a report |
+
+## 5. The engine is finished when all seven are true
+| # | Test | State, 2 January 2027, 16:30 | Owner |
+|---|---|---|---|
+| 1 | One call fills every field of a university | Fees, starts and English run. Entry, delivery, campus and scholarships do not | S2-Build |
+| 2 | UniScout runs by itself for any university | It runs again. Two settings are missing (pages it looks at, international view) | S2-FieldConfig, tonight 20:00 |
+| 3 | The daily start renews values | First run today, 18:00, Federation | S2-Build |
+| 4 | The final proof is the new reader's own, not the old database check | 123 settings still on the old check | S2-Build, from Sunday |
+| 5 | No university's name, code or address in the engine | 7 or 8 old functions and 19 old Canadian loaders left | S2-Build-2 |
+| 6 | A page that names the course differently can be accepted by a recorded decision | Not built; it holds seven courses that start on 11 January | S2-Build, first after the sign-off |
+| 7 | **The proof:** a university with no reader goes live with no pull request | La Cité, Canada, is the first | S4-Canada-2 |
+
+Nothing else is built until these are true, except a fault that stops them.
+
+## 6. Every report
+1. **What went live since the last report:** university, number of courses.
+2. **Which university is being worked on, at which step.**
+3. **What is stuck:** the cause, who removes it, by when.
+4. **What only he can do.** If nothing, say nothing.
+
+At most one phone screen. A correction comes first.
+
+## 7. The line to hold any chat to it
+> Read DELIVERY-CONTRACT.md. Which university are you on, at which step, and what went live since your last report?
