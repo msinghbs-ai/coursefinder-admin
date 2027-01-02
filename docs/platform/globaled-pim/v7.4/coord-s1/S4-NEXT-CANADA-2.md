@@ -1,5 +1,7 @@
 # S4-Canada-2: numbers 10 to 28, most pages first
 
+**CLOSED, 02 Jan 2027, 21:28. No work is taken from this list any more.** Your rows stand in the course links Google Sheet, tabs `Canada 2027` and `New Zealand 2027`; without the Sheet, in `CANADA-2027.csv` and `NEW-ZEALAND-2027.csv`. Take the first row with your chat's name and status Next. "No open step" is only right when no row with your name says Next.
+
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
 | # | Step | State |

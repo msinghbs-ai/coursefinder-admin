@@ -1,5 +1,7 @@
 # S4: the next steps, run one at a time
 
+**CLOSED, 02 Jan 2027, 21:28. No work is taken from this list any more.** Your rows stand in the course links Google Sheet, tabs `Canada 2027` and `New Zealand 2027`; without the Sheet, in `CANADA-2027.csv` and `NEW-ZEALAND-2027.csv`. Take the first row with your chat's name and status Next. "No open step" is only right when no row with your name says Next.
+
 COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 11:24: he wants to start the next step himself after each answer, without waiting for the hourly task; the hourly task stays for when he is away. COORD-S1 keeps this list filled. Order and rules: `S4-FIELDCONFIG-STANDING-ORDER.md`.
 
 ## How a run works, by hand or by the hourly task

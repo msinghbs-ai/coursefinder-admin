@@ -8800,3 +8800,5 @@ Signed: COORD-S1
 02 Jan 2027, 21:14 · Release 731: on: 255 to 257, 280 to 282, 635 to 639, 641 to 643; English Massey 9, Canterbury 9, Auckland 17. On sale AU 5,744, NZ 338, CA 0; complete 4,539, 133, 0.
 
 02 Jan 2027, 21:16 · Release 732: S4 chats fill the register in the Sheet themselves, 25 rows handed in; my overwrite of seven rows corrected where known.
+
+02 Jan 2027, 21:28 · Release 733: S4 lists closed, 18 rows shared out; seven identity decisions given (Vision 2218, Le Cordon Bleu 1891 to 1896).
