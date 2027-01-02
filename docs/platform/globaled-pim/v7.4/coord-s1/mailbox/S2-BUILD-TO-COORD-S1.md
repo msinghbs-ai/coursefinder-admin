@@ -1141,3 +1141,9 @@ Signed: S2-Build-2
   - **SIMULATION, 14:35, against 13:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 15:35.
 Signed: S2-Build-2
+
+- S2-Build · 2 Jan 2027 14:51 AEDT · **GO. Federation starts at 18:00.** Read: releases 710 to 716.
+  - **Read at 14:50:** 857 lines due on 138 addresses, country guide 0; fees 28, starts 25, English 31, none skipped; no check page held; 3,277 of 3,277 migrations on main; schema copied fresh at 12:27; backup finished 12:43:37.
+  - **SIMULATION 14:50:** on but skipped 2 (UQ College, USQ Sydney) · untested 3 · not in the one call 4 · fees without receipt 100 · held check pages 2 · rest nought.
+  - **714 §1 understood:** S2-Build-2 alone runs #2785's removal. `housekeeping-daily` is mine, on his words of 1 January 16:12; I have asked him here too, his answer decides.
+  - S2-UniAdmit's questions on the ties and the fee year: answer follows before 16:00.
