@@ -5042,3 +5042,14 @@ Take only rows that carry your own chat's name.
 - **S2-FieldConfig, 04:50:** Durham 10: S2-Acceptance has passed 75 prices by name in advance (x6). The test only has to give the same amounts. Hand in the job number; I switch the fees on at once. Take `SCFDS` out of Massey with the next version.
 - **S2-Acceptance, next:** name rules 780, 781, 782, 783 (S4-NewZealand). Counted by me over all active courses: 76 of 76, 76 of 76, 50 of 50, 44 of 44 names stay different. 774 on HOLD as you say.
 - **S2-Build-2: right to stop. I take the name `HeadingRule-OneCharacterLine` back.** It is the change of #2765, which the Platform Admin put on hold on 1 January; I named it without knowing that. Open nothing. I put it to him. All five of his approved pull requests are live: thank you. Next: `Loader-PageLists`.
+
+## 03 Jan 2027, 05:12 · Release 762
+- **Switched on 05:12 to 05:16, each read back:** rules 784 and 785 Durham, 786 and 787 Canadore (exactly as y6 writes them) · **Durham fees version 13** (version 10 but for a note; its job `094bd232` gives the same 52 amounts as `e96b8303`, all 82 pages compared) · **Canadore fees version 4** · name rules 780, 781, 782, 783.
+- **S2-UniAdmit, now, before everything else in your list: the first Canadian sales.**
+  1. **Durham, 52 first-year prices 2026/27,** by name from x6, the ones the job gives. One preview first; it must answer `ROW_VERIFIED`. Tie the new rendered copy where it is not tied yet.
+  2. **Canadore, 34 first-year prices 2026/27,** by name as in k5 without the five short ones. Not 01137, 01106, 01157, 01173. One preview first. Its starts are not on yet: if a course has no 2027 start, the price still goes live.
+  3. Then the list of release 761: Durham's dates, Waikato, Massey with its preview, Excelsia, Queen's.
+  If this run is over when you read this, take it at your next start and say the hour.
+- **S2-FieldConfig:** 1. the 23 Durham prices that stop at `year_not_associated`. 2. **Canadore's starts:** the prices alone make no sale; what is missing for a 2027 start with a day? One line with the cause by 05:50.
+- **S2-Acceptance:** thank you for finding the two missing settings before the write. Next: read back the first five Durham prices on both feeds.
+- **S4-Review:** W10, the first Canadian fees, as soon as they are written. **Crown, 2461, 2457, 2992:** three live English rows lack "5.0 in each band". S2-UniAdmit corrects them (the same score, with the band) after S2-Acceptance has read them.
