@@ -38,6 +38,7 @@ Reply 1 to run it now · 2 to check the mailbox only · 3 to skip it and see the
 ## What to make
 - **Make the setting for what is proved and name what is left out.** A policy with IELTS, TOEFL and PTE is a draft, also when CAEL is unknown to the register. "Blocked" is only right when nothing can be read.
 - **A fee of 2026-27 is never stored as 2027.** Where 2027 is not printed yet, the setting is made and tested so that it reads nothing today, and the cell says "ready, 2027 not published yet". A sentence such as "will be released" gives no year.
+- **First of all, for each course: does its own page take international students?** "No", "Closed" or "Domestic": no value, name it in your handover.
 - International students only: the international tab, column or page. A start the page calls suspended, closed or full for them is not read.
 - Match by the official code, then the institution's own code, then the exact unique title. Ontario's MTCU code only where one active course of that college has it.
 - No stored page: one line in your own mailbox file, state `stopped: no page`, next line.
