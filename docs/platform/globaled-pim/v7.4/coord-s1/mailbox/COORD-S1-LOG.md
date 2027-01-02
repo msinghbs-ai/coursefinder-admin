@@ -8852,3 +8852,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 04:12 AEDT · release 759: count 04:11: on sale AU 5,759, NZ 349, CA 0; complete 4,551, 180, 0; courses with a dated 2027 start AU 6,589, NZ 838, CA 83; entry texts 6,045, 687, 324. #2800 live 03:57, #2801 live 04:07. Durham 11 and rule 494 on. Seven name rules of mine passed (755 to 757, 768 to 771) wait for the question who enters the review. Signed: COORD-S1
 
 - 03 Jan 2027, 04:20 AEDT · release 760: 04:22 on: first-year rules 772, 773, Waikato English 12 (u5). Simulation 04:19: no new line. #2802 live 04:16. Nothing written to courses since 03:45. Signed: COORD-S1
+
+- 03 Jan 2027, 04:41 AEDT · release 761: 04:44 on: Massey starts 12, Excelsia starts 8 (v6). #2792 live 04:23, #2803 live 04:35: all five engine pull requests of PA-2027-01-02-2216 live. `HeadingRule-OneCharacterLine` withdrawn: same change as #2765, held by the Platform Admin on 1 January 07:46. S4: FieldConfig 04:17, Canada-3 04:24, NewZealand 04:30 on time; Canada-2 silent. Signed: COORD-S1
