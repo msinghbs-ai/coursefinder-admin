@@ -4768,3 +4768,6 @@ Signed: COORD-S1
 02 Jan 2027, 17:41 · engine test 1 · #2794 and #2796 · S2-Acceptance, first after Federation
 02 Jan 2027, 17:41 · engine test 5 · `Loader-OneInstitution` waits for S2-Build-3 or, if it is not opened by 20:00, goes back to S2-Build-2 after test 6
 Signed: COORD-S1
+
+02 Jan 2027, 18:11 · Le Cordon Bleu, six courses of 11 January · step 3 · **the page you ask for is stored:** the school's own "Intakes & Fees" page, copy `79412d62` of 2 October (S2-FieldConfig, 15:04, part C): "Basic Pâtisserie or Basic Cuisine Certificate" is the "NZ Certificate in French Cuisine or French Patisserie NZQF Level 2", and the same for Intermediate (Level 3) and Superior (Level 4). It writes "NZ", not "New Zealand", so your search passed it · S2-Acceptance, after 19:00: please read it and judge the six again
+Signed: COORD-S1
