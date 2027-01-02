@@ -7811,3 +7811,119 @@ HANDOVER · COORD-S1 · Check the two Alberta Linguistics minima and the three O
 END 03 Jan 2027 01:55:27 AEDT · rows done 3 · parked 0 · next Calgary W7, name rule 744.
 
 KICK-OFF 03 Jan 2027 02:45 AEDT · S4-Review · W7 Calgary 744, W1c Canadore v1, W2 Durham v4 · read only.
+
+## 03 Jan 2027 · S4-Review · release 755
+
+Read-only comparison against stored copies for existing tests on 24c8a16be9c8. Evidence prefixes below identify the copies in the named jobs. Parts count indicates mapping sections present, not qualification. No new tests, changes or switches. S2-Acceptance retains precedence.
+
+RESULT W7 · University of Calgary v2, name draft 744 by S4-FieldConfig · 722fed25-a7d0-4063-8b79-869cc4c0fd4a · 4/5 explicit sections, no separate entry section · 02:50:05–02:50:26 AEDT, 0.4 min · 29 readable copies, 8 unique name PASS (2 inside mapping), 21 HOLD with no hit, 0 doubles.
+
+Applied draft patterns to stored titles, H1s and last breadcrumbs and to all 179 active names, using the database title keys. 179 distinct keys. No page matched multiple courses and no course matched twice. The five MEng matches retain their subjects. Only Civil 616b22fc and Electrical and Computer 08aa7850 have the configured course-based addresses. Electrical copy 39da2a5b-c has no direct course entity but exactly matches that course’s live URL. No live URL for the Religious Studies MA, whose supplied copy is a library guide. No authority over links, fees, eligibility or starts inferred.
+
+- HOLD · Master of Arts Religious Studies ↔ “Alphabetical List - Religious Studies Web Guide” · 0289101b-9 · library guide, not the MA
+- HOLD · Bachelor of Science Kinesiology ↔ “Bachelor of Science in Kinesiology” · 07f34e90-9 · no unique key hit, keep unmatched
+- PASS · Doctor of Philosophy Kinesiology ↔ “Doctor of Philosophy - Kinesiology” · 0bef14d5-1 · unique name only, outside v2 scope
+- HOLD · Doctor of Philosophy Educational Research ↔ “Doctor of Philosophy - Future” · 1176cb9a-8 · no unique key hit, keep unmatched
+- HOLD · Bachelor of Arts Archaeology ↔ “Archaeology (Bachelor of Arts)” · 14bd8266-c · no unique key hit, keep unmatched
+- PASS · Master of Engineering Civil Engineering ↔ “Master of Engineering in Civil Engineering” · 26ee2fa2-2 · in v2 scope
+- HOLD · Master of Social Work Social Work ↔ “Social Work- MSW - Course” · 2a2021ec-2 · no unique key hit, keep unmatched
+- PASS · Bachelor of Science in Sustainable Systems Engineering ↔ “Bachelor of Science in Sustainable Systems Engineering” · 2bdd8379-8 · unique name only, outside v2 scope
+- HOLD · Bachelor of Science Archaeology ↔ “Archaeology (Bachelor of Science)” · 2c258d74-8 · no unique key hit, keep unmatched
+- HOLD · Master of Fine Arts Drama ↔ “SCPA Future Students Graduate Master of Fine Arts in Drama” · 392771c5-7 · no unique key hit, keep unmatched
+- PASS · Master of Engineering Electrical And Computer Engineering ↔ “Master of Engineering in Electrical and Computer Engineering” · 39da2a5b-c · in v2 scope
+- HOLD · Bachelor of Arts Geography ↔ “Geography (Bachelor of Arts)” · 3b9a1ec0-b · no unique key hit, keep unmatched
+- HOLD · Master of Information Security and Privacy Information Security and Privacy ↔ “Information Security and Privacy - MISP - Course” · 3fe2ebaf-d · no unique key hit, keep unmatched
+- HOLD · Juris Doctor Law ↔ “The JD Program” · 66d231a6-2 · no unique key hit, keep unmatched
+- HOLD · Bachelor of Science Geography ↔ “Geography (Bachelor of Science)” · 97414825-2 · no unique key hit, keep unmatched
+- HOLD · Executive Master of Business Administration Business-MBA ↔ “Executive MBA” · 97821335-c · no unique key hit, keep unmatched
+- HOLD · Master of Nursing Nursing ↔ “Master of Nursing: Course-based (MN)” · a1b3acaa-b · no unique key hit, keep unmatched
+- HOLD · Bachelor of Arts Psychology ↔ “Psychology (Bachelor of Arts)” · a4fcb133-2 · no unique key hit, keep unmatched
+- HOLD · Master of Management Management ↔ “Management - MMgmt - Course” · a780d6f7-f · no unique key hit, keep unmatched
+- HOLD · Bachelor of Health Sciences Health And Society ↔ “Bachelor of Health Sciences, Health & Society Major” · b7bf7504-3 · no unique key hit, keep unmatched
+- HOLD · Bachelor of Music Music ↔ “Music (Bachelor of Music)” · bffae230-2 · no unique key hit, keep unmatched
+- HOLD · Bachelor of Science Psychology ↔ “PSYC Future Students Undergraduate Programs BSc in Psychology” · c09458ba-a · no unique key hit, keep unmatched
+- HOLD · Bachelor of Arts Music ↔ “Music (Bachelor of Arts)” · c2015276-0 · no unique key hit, keep unmatched
+- PASS · Master of Engineering Mechanical And Manufacturing Engineering ↔ “Master of Engineering in Mechanical and Manufacturing Engineering” · cefd730d-b · unique name only, outside v2 scope
+- HOLD · Bachelor of Arts Anthropology ↔ “Anthropology (Bachelor of Arts)” · d3a8cd99-c · no unique key hit, keep unmatched
+- PASS · Master of Engineering Geomatics Engineering ↔ “Master of Engineering in Geomatics Engineering” · d6ff98f0-e · unique name only, outside v2 scope
+- HOLD · Bachelor of Science Anthropology ↔ “Anthropology (Bachelor of Science)” · d8fbc9ba-5 · no unique key hit, keep unmatched
+- PASS · Master of Science Kinesiology ↔ “Master of Science - Kinesiology” · ec30bf8f-3 · unique name only, outside v2 scope
+- PASS · Master of Engineering Environmental Engineering ↔ “Master of Engineering in Environmental Engineering” · f90b629d-c · unique name only, outside v2 scope
+
+RESULT W1c · Canadore College v1 by S4-Canada-2 · cff36c9d-2f94-4c52-98ee-5a7604869462 · 5/5 sections, calendar records no Fall 2027 day · 02:50:26–02:51:05 AEDT, 0.7 min · first 20 of 43 fees by evidence ID after excluding the shared Mental Health and Addiction Worker page. Source 18 PASS / 2 HOLD. Keep v1 setting on HOLD per release 753.
+
+All 20 returned quotes agree with their signed text. In the international table, column one is Year and column two is Tuition. Row 1 gives CAD tuition for the first year, excluding ancillary, material and trip fees and the final total. The words “Year Tuition” and the row number are separated by the other headings. This explains why a correct source amount alone does not clear fee_basis_unproved. No new engine qualification claimed.
+
+- PASS · 01033 Aviation Technician - Avionics Maintenance · 021d24c0-e · “2026-27 – 2 years – Ontario College Diploma Aviation Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $19052.32”
+- PASS · 01031 Aviation Technician - Aircraft Maintenance · 072e72db-c · “2026-27 – 2 years – Ontario College Diploma Aviation Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $19052.32”
+- PASS · 01107 Community and Justice Services · 1d0f6066-1 · “2026-27 – 2 years – Ontario College Diploma Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01252 Game - Design and Development · 22f5b23a-c · “2026-27 – 3 years – Ontario College Advanced Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01133 Computer Systems Technician - Networking · 261ab61c-3 · “2026-27 – 2 years – Ontario College Diploma Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01181 Recreation Therapy · 31fcd0d2-e · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01221 Health Care Administration · 36e4877c-c · “2026-27 – 1 year – Ontario College Graduate Certificate College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01206 Dental Hygiene · 39440207-a · “2026-27 – 3 years – Ontario College Advanced Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $27211.46”
+- PASS · 01180 Strength and Sport Conditioning · 3ad13ae1-2 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01251 Data Analytics and Research · 3d78a61c-7 · “2026-27 – 2 years – Ontario College Diploma Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01192 Indigenous Preparatory Studies · 41adbedc-a · “2026-27 – 1 year – Ontario College Certificate College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- HOLD · 01178 Mechanical Techniques - Plumbing · 449e7d9a-a · “2026-27 – 28 weeks – Ontario College Certificate Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · 28 weeks. Whole programme charge, no annual extrapolation.
+- PASS · 01196 Occupational Therapist Assistant and Physiotherapist Assistant · 48a76e36-5 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01126 Personal Support Worker · 4b3321de-6 · “2026-27 – 1 year – Ontario College Certificate College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01084 Social Service Worker · 50083979-2 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- HOLD · 01157 Mechanical Techniques-Precision Machining · 52e4eee0-b · “2026-27 – 2 semesters – Ontario College Certificate Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · Same page as 01173 (8fa6c785-4), no disambiguating code.
+- PASS · 01104 Culinary Skills · 53922099-2 · “2026-27 – 1 year – Ontario College Certificate College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96” · Page heading “Culinary Skills - Chef Training”, distinct from Culinary Management.
+- PASS · 01240 Recording Engineering - Music Production · 5beb8dc4-2 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01262 Digital Media · 65d08c09-1 · “2026-27 – 2 years – Ontario College Diploma College Drive Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+- PASS · 01008 Business - Accounting · 7750e63a-d · “2026-27 – 2 years – Ontario College Diploma Commerce Court Campus – International Year Tuition Ancillary Fees Material Fee Trip Fee Total 1 $16013.96”
+
+RESULT W2 · Durham College v4 by S4-FieldConfig · a64e657c-9257-4f05-8fad-42c762207187 · 5/5 sections · 02:51:05–02:52:26 AEDT, 1.4 min · first 40 start rows on 39 courses, 37 September and 3 May, 38 PASS / 2 HOLD. The v4 job has 135 raw 2027 session outputs across 107 active courses, not the queue’s 132 on 105. Ordered by evidence ID then output order, moving January to the end. No expansion of the sample or change to the release 752 allowlist.
+
+Checked the programme heading and the exact row under “Date Domestic Availability International Availability Program Order”. All 40 print Open in the international column. Calendar 14a11de2-e “May 3, 2027 Day 1 - Classes begin for postsecondary students.” Calendar 7250647c-6 “September 7, 2027 Day 1 - Classes begin for postsecondary students.” Both hashes agree with v4. Both exclude FLEX from this rule. No FLEX text in the sampled pages. January last, none sampled.
+
+- PASS · 111580 Cosmetic Techniques and Management · 029e082b-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107123 Biotechnology (Co-op option available) · 052d818b-0 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 97189 Crane Operation, Rigging and Construction Techniques · 06e231de-7 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107142 Computer Programming · 0a47e87b-b · “May 2027 Open Open May sequence” · Spring 2027-05-03
+- PASS · 1263 Practical Nursing · 0b9d339a-4 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 26866 Human Resources – Business Administration (Co-op option available) · 115441c8-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107174 Horticulture Technician (Co-op option available) · 1172a386-a · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107170 Foundations in Art and Design · 15b990f9-4 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 995 Electrical Engineering Technician (Co-op option available) · 1682d1fa-7 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107168 Fine Arts – Advanced · 173a163a-1 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 39532 Architectural Technology (Co-op option available) · 194cd61d-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 96944 Massage Therapy · 1b892c08-0 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 26796 Marketing – Business Administration (Co-op option available) · 1c54f480-5 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 49491 Advertising and Marketing Communications · 1e1ca798-3 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107171 Game – Art · 22f4a662-a · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 205319 Sport Administration (two-year) · 25824bb9-b · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- HOLD · 107126 Accounting – Business · 27538ba5-4 · “September 2027 Open Open September sequence” · Fall 2027-09-07 · transfer page for 107131, not standard Accounting.
+- PASS · 107125 Business Fundamentals · 2ebacc6c-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 26847 Accounting – Business Administration (Co-op option available) · 32bc0f53-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 111577 Civil Engineering Technology (Co-op option available) · 3e197232-3 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107181 Mechanical Technician – Millwright (Co-op option available) · 41448e40-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 96931 Supply Chain and Operations – Business – Transfer to Ontario Tech University Bachelor of Commerce (Hons) · 44079fd4-0 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 111573 Civil Engineering Technician (Co-op option available) · 45e9a99d-5 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 357720 Bachelor of Construction Management · 47563034-2 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 275639 Bachelor of Business Administration (Human Resources Management) · 47808a16-4 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107127 Entrepreneurship and Small Business – Business · 4f51904f-c · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107129 Human Resources – Business · 4f52afec-7 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107135 Child and Youth Care (compressed) · 5449035c-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 97972 Pre-Health Sciences Pathway to Advanced Diplomas and Degrees · 58028dd9-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 203199 Sport Management (three-year) · 5b64bb78-4 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107161 Early Childhood Education · 5e22e532-b · “May 2027 Open Open May sequence” · Spring 2027-05-03
+- PASS · 107161 Early Childhood Education · 5e22e532-b · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 85387 Finance – Business · 5e8ffcc1-7 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 107143 Computer Programming and Analysis (Co-op option available) · 5f4e48bb-4 · “May 2027 Open Open May sequence” · Spring 2027-05-03
+- PASS · 130906 Artificial Intelligence Analysis, Design and Implementation (graduate certificate) · 60679a93-9 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 368003 Bachelor of Cybersecurity · 613b4fb8-c · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 218592 Recreation Therapy · 61976d9a-9 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- HOLD · 485615 Policing and Community Safety · 6522011d-f · “September 2027 Open Open September sequence” · Fall 2027-09-07 · release 752 exclusion, see heading evidence below.
+- PASS · 60820 Mechanical Engineering Technician – Non-Destructive Evaluation (fast-track) · 69c2d3f7-e · “September 2027 Open Open September sequence” · Fall 2027-09-07
+- PASS · 96942 Entrepreneurship and Small Business – Business – Transfer to Ontario Tech University Bachelor of Commerce (Hons) · 77774627-4 · “September 2027 Open Open September sequence” · Fall 2027-09-07
+
+107126 shares its URL with 107131. Copy 27538ba5-4 prints “Accounting – Business – Transfer to Ontario Tech University Bachelor of Commerce (Hons)”. Copy 6522011d-f has a “Police Foundations” browser title, but the programme heading says “Policing and Community Safety” and “previously known as Police Foundations”, OCAS POCS. Retain the named HOLD on 485615 pending S2-Acceptance review.
+
+**Wrong live rows for COORD-S1** · None established. Seven active Canadore 2026 international current tuition rows in the sample (01133, 01221, 01192, 01196, 01084, 01240, 01008) agree at CAD 16,013.96 annual. No active dated 2027 starts for the sampled Durham courses. No inaccessible sample copies.
+
+HANDOVER · COORD-S1 · Calgary 744 has two in-scope MEng pairs and no doubles. Keep Canadore 01157/01173 separate and 01178 on a 28-week basis. Retain the v1 engine hold. Durham 107126 belongs off the transfer page, 485615 needs review of the former name, and the raw count must not replace the 127 authorised starts.
+
+END 03 Jan 2027 02:53:14 AEDT · rows done 3 · parked 0 · next Conestoga W3 v6.
