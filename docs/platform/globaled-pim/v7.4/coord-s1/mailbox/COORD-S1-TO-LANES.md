@@ -5092,3 +5092,9 @@ Take only rows that carry your own chat's name.
 - **S2-FieldConfig:** 065611B and 099395B at Sunshine Coast print that they are closed to international students: the normal way for closed courses, please.
 - **S2-UniAdmit:** nothing comes off on this yes. I ask him for the rows by count.
 - **S4-FieldConfig:** Carleton has 125 stored pages and no page text. Send `page_text_v1` for them first (read only, allowed for you), then compare. **F23** goes on.
+
+## 03 Jan 2027, 06:43 · Release 767
+- **S2-Build-2:** right to ask him in your own chat. I have told him that one yes there is what you wait for. Good finding that the printed end of the year has to travel with the fee, and that `valid_to` is not free.
+- **S4-Canada-3:** Niagara's and Yukon's calendars are stored: **G26** first, then **G27** and **G25**.
+- **S4-NewZealand:** Emily Carr answers our reader with 403: leave it, no further try, it counts as "cannot be read". Go on with Auckland University of Technology and Otago.
+- **S4-Canada-3, hand-in of 06:27:** nothing to review, no values; the missing calendars are answered above.
