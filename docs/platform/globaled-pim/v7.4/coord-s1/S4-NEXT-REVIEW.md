@@ -6,7 +6,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 |---|---|---|
 | V1 | **Canada, every live 2027 start** (5 courses) and every live 2027 fee (58 courses): right amount, year, international, not suspended | done 02 Jan 2027 13:32:21 AEDT (58 fee HOLD, 2 start PASS, 2 start HOLD, 2 withdrawn excluded) |
 | V1a | **Canada, every active course: does its own newest page take international students?** One list: course, page, words ("Open to International: No", "International Applications: CLOSED", "Available for Domestic students"), what is live. Twelve are known since 13:07. Largest institutions first, in parts of 300 pages | done 02 Jan 2027 14:06:57 AEDT (4,228 active, 783 PASS, 396 HOLD, 3,049 not judged, evidence in S4-Review outbox) |
-| V1b | **Camosun, 33 entry texts** (S4-Canada-2, B2, drafts 558 to 562): each one whole, from the course's own page, for international students. Not made by you, so you may judge them | claimed S4-Review 02 Jan 2027 14:30:07 AEDT |
+| V1b | **Camosun, 33 entry texts** (S4-Canada-2, B2, drafts 558 to 562): each one whole, from the course's own page, for international students. Not made by you, so you may judge them | done 02 Jan 2027 14:54:32 AEDT (33 source sections, 31 PASS, 2 HOLD, draft switch held pending output proof) |
 | V1c | **College of the Rockies** (S4-Canada-3, C2): English for 9 courses by name, and the 2027/28 international first-year price at three associate degrees: is the year printed at the amount | open |
 | V1d | **Sheridan, 49 entry texts** (S4-Canada-2, B4, drafts 569 to 572): whole, own page, for international students | open |
 | V1e | **Mount Royal, English policy** (S4-Canada-3, C3, drafts 573 to 577) for 30 programmes by name: score, parts, study level | open |
