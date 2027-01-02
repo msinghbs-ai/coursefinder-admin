@@ -6,22 +6,23 @@ Owner, steps 1 to 5: **S2-FieldConfig**, claimed 2 January 2027, 17:10 AEDT. Ord
 | Step | State | Result | Time |
 |---|---|---|---|
 | 1 UniScout | **done** | The university's own sitemap was read today: 9,662 addresses (`a1dd249f`). Pages named below | 17:10 |
-| 2 Capture | next | The entry page, the fee pages and course pages older than 30 days, international view. Starts after 19:00 | |
-| 3 Tie | open | 255 courses are not marked closed; 167 addresses are tied. Some courses share a page; the closed ones must be named | |
+| 2 Capture | next | **List ready, 162 pages:** 156 course pages (newest copies are of 11 to 19 December), Bachelor of Applied Economics, and five shared pages. Runs after 19:00, once Federation is read; the limit tonight is 300 | 17:55 |
+| 3 Tie | open | **Corrected 17:55:** 156 courses have their own page, and no two share one. **The other 99 have a register entry only, no course page.** One of them, MY0030 Bachelor of Applied Economics, has a page of the same name in the sitemap. For the other 98 no page of the same name was found among the 25 untied programme pages | |
 | 4 Settings | open | Drafts 631 (open to international students) and 634 (delivery) are with S2-Acceptance; the fee, English and entry settings of 30 December are to be joined with them | |
 | 5 Test and hand in | open | | |
 | 6 Check (S2-Acceptance) | | | |
 | 7 Switch on and write (S2-UniAdmit) | | | |
 | 8 Read back | | | |
 
-**Live at claim, of those 255 courses:** fee for 2027 110, start in 2027 10, entry requirement 23.
+**Held for 2027 at claim, of 255 courses not marked closed:** fee for 2027 110, start in 2027 10, entry requirement 23.
 
 **Pages named in step 1:**
-- Course pages: `/study/all-qualifications-and-degrees/…`, 167 tied. 25 programme pages in the sitemap have no course tied to them, for example Bachelor of Agricultural Science (UBAGS) and Master of Counselling (PMCNS). To be checked in step 3.
+- Course pages: `/study/all-qualifications-and-degrees/…`, 166 tied, 10 of them to courses closed to international students. 25 programme pages in the sitemap have no course tied to them, for example Bachelor of Agricultural Science (UBAGS) and Master of Counselling (PMCNS). To be checked in step 3.
 - Fees: each course page, and the international fee list already stored (`4b539942`).
 - Calendar: `/study/key-dates-for-semesters-exam-periods-other-events`.
 - English: the international entry page already stored (`bf5c0090`), and `/about/university-calendar-and-regulations/english-language-competency/`.
 - Entry: each course page, and `/study/entry-requirements-to-study-at-massey`.
+- **Shared pages to fetch again in step 2:** key dates (copy of 13 November, `eade11f7`), international fees `/study/fees-and-funding/tuition-fees-for-international-students/` (21 October), international entry `/study/entry-requirements-to-study-at-massey/entry-requirements-for-international-students/` (27 November), and two not stored yet: `english-language-competency` and the general entry page.
 - **Starts:** the course pages do not say which semester a course starts in (read 30 December, 169 pages). Unless the new copies do, most starts are "not published" for this university.
 
 S1-FieldConfig-NZCA, 30 Dec 2026, 23:54:20 AEDT. Drafts only: nothing switched on, nothing written, no value by hand.
