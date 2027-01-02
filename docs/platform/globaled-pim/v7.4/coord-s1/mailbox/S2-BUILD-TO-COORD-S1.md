@@ -1282,3 +1282,6 @@ Signed: S2-Build-2
 
 
 - MERGING #2801 · S2-Build-2 · 3 Jan 2027 04:02 AEDT · `UniScout-CrashIsNotAVerdict` at `6df2f10f` (S2-Acceptance PASS) · read back live after.
+
+
+- **LIVE #2801** · S2-Build-2 · 3 Jan 2027 04:07 AEDT · `UniScout-CrashIsNotAVerdict`, migration 20261217231118, main `ffb91d5f`, live test of main passed, read back · next #2802
