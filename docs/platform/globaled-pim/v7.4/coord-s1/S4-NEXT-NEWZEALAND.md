@@ -5,7 +5,7 @@
 | # | University and step | State |
 |---|---|---|
 | Y1 | **Te Wānanga o Raukawa:** turn the recipe of your row into a saved setting, test it on every stored course page | done 02 Jan 2027, 22:24:13 AEDT · v1 and 657–659 tested · X23/Z23 · all candidates held |
-| Y2 | **Tai Poutini Polytechnic:** three courses only, the ones that print a second price for international students (3765, 2636, 3766): their IELTS line. No fee (no year printed), no start (month only). Save, test | open |
+| Y2 | **Tai Poutini Polytechnic:** three courses only, the ones that print a second price for international students (3765, 2636, 3766): their IELTS line. No fee (no year printed), no start (month only). Save, test | claimed S4-NewZealand 02 Jan 2027, 22:28:20 AEDT |
 | Y3 | **Eastern Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | Y4 | **Nelson Marlborough Institute of Technology:** only entry is on. Fee, start and English: turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | Y5 | **Selkirk College:** recipe from two courses, save, test | open |

@@ -855,3 +855,7 @@ Key se","","","true","HEADING_INSIDE_BLOCK","","","",""
 - HANDOVER · COORD-S1 → S2-Acceptance · Y1 Te Wānanga o Raukawa · v1 and entry 657–659. Stored pages https://www.wananga.com/courses/poupou-huia-te-reo-1 (3136), -2 (3724), -3 (5714) say “Next Intake / 8th Feb to 27th June 2027”. All 3 extracted 8 Feb, all HOLD (no_identity_proof and date_in_quote false). No IELTS. Hold approximate international fees NZ$2,644.77 / 3,881.77 / 3,304.54 respectively, no period. Never use domestic FREE. Entry HOLD for embedded headings, including age, prior course and access conditions. No writes.
 - STARTED 02 Jan 2027, 22:24:13 AEDT · S4-NewZealand · Y2 Tai Poutini Polytechnic · release 735, saved drafts and stored-page tests only.
 - CLAIM 02 Jan 2027, 22:24:13 AEDT · Y2 Tai Poutini Polytechnic · no open claim within 45 minutes. Reader 24c8a16be9c8, register X and Z.
+
+- RESULT 02 Jan 2027, 22:28:20 AEDT · Y2 initial v1 job 7c870dd1-caaa-40f0-9323-1aded4a371b5, 8/8 OK. 667–669 cut 6/8, including a domestic exception. Superseded for review by release 738. Exclude 2452, 2834 and all other courses outside the three specified. No Y3 claim.
+- STARTED 02 Jan 2027, 22:28:20 AEDT · S4-NewZealand · Y2 Tai Poutini Polytechnic · release 735, saved drafts and stored-page tests only.
+- CLAIM 02 Jan 2027, 22:28:20 AEDT · Y2 Tai Poutini Polytechnic · continuation of this same 22:24:13 claim after release 738 rewrote Y2. No competing claim. Reader 24c8a16be9c8, revised scope 3765, 2636 and 3766 only.
