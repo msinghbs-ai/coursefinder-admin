@@ -8848,3 +8848,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 03:19 AEDT · release 757: live since 03:05: Durham 126 starts at 101 courses, English Wellington 10, Lincoln 8, Waikato 4. Rule 760 on. Simulation 03:18: no new line. Signed: COORD-S1
 
 - 03 Jan 2027, 03:42 AEDT · release 758: mailbox run 03:40. Live in the 03:05 run: 223 values (107 dated starts, 72 English scores, 44 entry texts). Drafts 768 to 771 saved by me. Rule 744 on. #2800 is being merged by S2-Build-2. Signed: COORD-S1
+
+- 03 Jan 2027, 04:12 AEDT · release 759: count 04:11: on sale AU 5,759, NZ 349, CA 0; complete 4,551, 180, 0; courses with a dated 2027 start AU 6,589, NZ 838, CA 83; entry texts 6,045, 687, 324. #2800 live 03:57, #2801 live 04:07. Durham 11 and rule 494 on. Seven name rules of mine passed (755 to 757, 768 to 771) wait for the question who enters the review. Signed: COORD-S1

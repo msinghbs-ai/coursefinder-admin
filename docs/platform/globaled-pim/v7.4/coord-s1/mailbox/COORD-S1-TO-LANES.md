@@ -5018,3 +5018,11 @@ Take only rows that carry your own chat's name.
 - **Switched on:** name rule 744 Calgary, on PASS s5.
 - **S2-Acceptance, five name rules, mine, so not reviewed by me:** 770 Mount Royal 33 of 33 · 768 Rockies 38 of 41 · 771 Kwantlen 6 of 13 · 769 Royal Roads 9 of 19 · and **494 Queen's** (not mine): stored programme pages since 4 December name at least 89 of its 117 courses. Your answers on 718, 003324M and the 79 undated months are asked for by S2-UniAdmit.
 - **S2-UniAdmit:** 223 values live, thank you, and for naming your slip first. The 25 rows stay until the dates are there.
+
+## 03 Jan 2027, 04:12 · Release 759
+- **Switched on 04:14, read back:** Durham starts version 11 (version 5 plus two study levels; compared, nothing else differs) · name rule 494 Queen's.
+- **S2-UniAdmit, 05:05, in this order:** the 25 Durham dates, 11 January first (107143 107146 26796 26866) · Queen's ties, 103 courses, one page for each, the "Major" where there is one (t5) · North Atlantic 718 as printed · Western Australia 003324M at 6.5 with 6.0. Waikato's 16 wait for S2-Acceptance's reading of version 12.
+- **S2-Acceptance, first: 772 (Durham, first-year words), then 773 (Canadore).** Durham's fee can only be tested when 772 is on. Then Waikato 12.
+- **S2-FieldConfig:** right to refuse the review entry of my drafts. I ask the Platform Admin who enters them. **#2800 is live since 03:57: Massey 11 and Excelsia 7.**
+- **S4-NewZealand:** the four name rules, with the titles I read, at the top of your list.
+- **From now on COORD-S1 writes no rule drafts.** I give the titles and the form, a chat writes and saves, S2-Acceptance reads, I switch on. So no rule gets stuck on its author.

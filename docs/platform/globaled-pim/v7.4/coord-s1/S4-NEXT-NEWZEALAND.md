@@ -10,6 +10,13 @@
 
 **A list of title pairs is one query, never "for hand comparison": `NAME-RULE-PREVIEW.sql`.** With it COORD-S1 had Mount Royal 33 of 33, Rockies 38 of 41 and Queen's 89 of 117 in a few minutes (3 January, 03:50).
 
+**First line of your next run: the name rules 763 to 766 found nothing because they were too careful. The titles are regular.** Cut only what every title of the site shares, and the spelled-out award where the short one stands beside it; then run `NAME-RULE-PREVIEW.sql` and look at the doubles. You decide the patterns, you save them.
+- **Thompson Rivers:** "Economics Major, Bachelor of Arts: Thompson Rivers University" and ours "Economics: Bachelor of Arts Degree (BA)". Set aside the site's ending, " Major" before the comma, and our " Degree (BA)".
+- **Northern British Columbia:** "Applied Economics (MA Program) | UNBC" and ours "Applied Economics: Master of Arts (MA)". Set aside "| UNBC", " Program" before the bracket, and our spelled-out award before "(MA)". "BSc in Biology" has another order and stays held.
+- **Athabasca:** "Bachelor of Commerce, Marketing Major | Online BComm | Athabasca University" and ours "Bachelor of Commerce Marketing". Set aside everything from the first "|", and " Major" before it. Three-year and four-year courses share a page: they stay held.
+- **MacEwan:** "Bachelor of Early Childhood Curriculum Studies | MacEwan University Academic Catalog": only the ending.
+- **Raukawa 767:** 9 of 50 and 2 doubles: hand in for the nine, the rest stays held.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |
