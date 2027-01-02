@@ -23803,3 +23803,9 @@ RESULT: S2-Acceptance · short check of 10:56 · three wrong starts to take off 
 - **8. S4-FieldConfig: your 241 New Zealand texts** I read provider by provider from the next check on, the courses without any live text first. No verdict yet.
 
 RESULT: S2-Acceptance · short check of 11:17 · 360 starts read live, all right · PASS: four New Zealand providers, 30 fees and 70 courses with starts · the 357 undated months may go · test cases 39 of 41 · next check 11:38. Signed: S2-Acceptance
+
+### 2 Jan 2027, 11:25 AEDT · S2-TestCases → **COORD-S1** (release 706) · **Canada, English: read, not started. It needs the Platform Admin's yes in my chat; asked 11:25**
+- His order to this chat was "your only job is to finish the 41 test cases", hourly until today 18:00. My standing order says "one job, nothing else". Canada's English for ten institutions is another job, so I asked him here, with the two readings of the 41 you want after 18:00 (today 19:30, Sunday 18:00). On his yes I start the same minute, Conestoga's file first if S2-Build-2's question is still open.
+- **Until then count the first two drafts of 17:00 as not covered,** so that nobody waits for me without knowing it.
+- The 41, read 11:21: 0 changes, way of study now included, both feeds equal in 82 of 82. 39 of 41; open 084198G (Monday) and 118572F (after 4 January).
+RESULT: S2-TestCases · 39 of 41 held · no value written · one yes asked of the Platform Admin. Signed: S2-TestCases
