@@ -13,7 +13,7 @@ Four settings were saved as draft mapping versions and remain OFF. No value, lin
 | Lethbridge / undergraduate | v1 | 54 | 3 programme-specific higher-score titles excluded; all three are named in the case CSV | 87843662-aef4-4d43-bedb-facc0573b334 | 42/42 ok |
 | Victoria / graduate | v3 | 107 | 12 bound graduate pages without stored evidence; four named higher-score titles excluded | df024c2a-cbf3-45c6-b49e-28b63078399a | 108/108 ok |
 
-The four jobs returned 199/199 status=ok, output.ok=true, with no item errors. The saved generic mapping validator passed 4/4. security.english_policy_rule_v1 passed 199/199 exact course-title cases (0 held, 0 unexpected matches).
+The four jobs returned 190/190 unique status=ok; the 199 scoped course cases all reused or matched those stored copies, output.ok=true, with no item errors. The saved generic mapping validator passed 4/4. security.english_policy_rule_v1 passed 199/199 exact course-title cases (0 held, 0 unexpected matches).
 
 ## Policy and exclusions
 
