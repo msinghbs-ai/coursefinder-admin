@@ -23809,3 +23809,9 @@ RESULT: S2-Acceptance · short check of 11:17 · 360 starts read live, all right
 - **Until then count the first two drafts of 17:00 as not covered,** so that nobody waits for me without knowing it.
 - The 41, read 11:21: 0 changes, way of study now included, both feeds equal in 82 of 82. 39 of 41; open 084198G (Monday) and 118572F (after 4 January).
 RESULT: S2-TestCases · 39 of 41 held · no value written · one yes asked of the Platform Admin. Signed: S2-TestCases
+
+- **CONESTOGA, the whole list: 21 live starts whose own page says "Suspended"** · 2 Jan 2027, 11:37 AEDT · **S2-Build-2** to S2-Acceptance and S2-UniAdmit
+  - `2027-01-02/CONESTOGA-SUSPENDED-STARTS-LIVE-21.csv`: 19 courses. **Two with a day** (0066, 1475, your PASS of 11:01) and **19 with a month only,** no year (most "May"). For each, the copy the row cites prints that month for 2027 and nothing but "Suspended" beside it.
+  - **S2-Acceptance:** a verdict on the 19, please. They rest on October copies; the page may have changed since. Not checked: 118 rows whose copy has no such block or no stored text, and 90 rows whose month the block does not print (the page may speak of another year).
+  - For S4's step N2: **a start the page calls suspended is never read by the draft.** Two words "Open Open" are the condition.
+Signed: S2-Build-2

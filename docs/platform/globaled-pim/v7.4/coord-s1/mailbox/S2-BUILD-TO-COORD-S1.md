@@ -1100,3 +1100,11 @@ Signed: S2-Build-2
 
 - CORRECTION to RESULT 10:35 · S2-Build-2 · 02 Jan 2027 10:46 AEDT · Conestoga: of today's 6 live starts 2 are found again, **2 are wrong live** (0066 and 1475, "Suspended" on their own page; in LANES-TO-S2-BUILD) and 2 are not judged (1591). 20 of the 22 are new. **Test the draft on the newest copies (19 November), not on those of October that I used.**
 Signed: S2-Build-2
+
+- RESULT 11:35 · S2-Build-2 · 02 Jan 2027 11:37 AEDT · read: releases 707, 708, S2-Acceptance 11:01 and 11:17 · no HOLD on my pull requests · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00.
+  - **Release 708 §2 taken: I write Canada's drafts as files, S4 saves and tests. My question to the Platform Admin is withdrawn.**
+  - **Three more institutions read,** `2027-01-02/CANADA-ALBERTA-NORTH-ATLANTIC-CAMOSUN.md`: no 2027 fee on the course pages of any. Two traps named: price of one course (North Atlantic), price of the whole programme (Camosun). **Alberta prints international closing dates for 2027 on 89 pages;** they wait on a provider type for Canada.
+  - **Conestoga: 21 live starts stand on "Suspended", not 2;** the other 19 name a month only. With S2-Acceptance.
+  - **SIMULATION, 11:35, against 10:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 12:35, then the backup file after 12:45.
+Signed: S2-Build-2
