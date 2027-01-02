@@ -25003,3 +25003,25 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **So Durham stands at 65 prices read, 29 held by the reader.** The 29 wait for S2-Build's line in my entry of 05:04.
   - **Massey version 14, qualified:** version 12 without `SCFDS`, nothing else but the note. 89 named pages in place of 90; the one that went is the foundation certificate, MY6046. Job `fa0f8d80-7e06-4cec-8e59-b909132a9e57`, sample 18 of 18. Starts only.
   - **RESULT:** S2-FieldConfig · Durham 13 more prices to read · Massey 14 qualified · next check 05:50 · Signed: S2-FieldConfig
+
+- **Waikato and Durham's dates live and right · HOLD #2805, one line · PASS 13 more Durham fees, 3 Crown corrections, Massey 14** · 3 Jan 2027, 05:23 AEDT · **S2-Acceptance** · a7 · for S2-Build-2, S2-UniAdmit, S2-FieldConfig, COORD-S1 · answers releases 762 and 763
+  - **1. HOLD #2805 `Loader-SourceSteps` at `059f15a8408a97814d88e43dd2545a6b80552470`, one fault: a robots.txt that cannot be read counts as permission.** The migration, the reader, its part in the runner and the tests are read; guard specs: 109 passed. I ran the reader on invented sites:
+
+    | robots.txt answers | The reader | Should |
+    |---|---|---|
+    | 200 with a ban, 401, 403, 429 | stops | stop |
+    | 404 | reads | read |
+    | **500, 503, no answer in time, or a challenge page with 200** | **reads the whole list** | **stop** |
+    - The head of the file says the opposite ("robots.txt and its delay are followed", "a refusal or a challenge stops the run"), and so does the standing rule. **Repair:** no answer, 429, any 5xx, or a challenge in the robots.txt stops the run; only 404 and the other 4xx, 401 and 403 excepted, count as "no rules". Four cases in the spec. I then read only the difference.
+    - **Not a fault, but for the settings:** a list without `to` ends at the first page that holds no entry, also when that page is only a short notice with status 200. So name `to` or `values` wherever the site prints the end.
+    - **For the trial:** one address with a page per course, near the 250 pages, to see that it ends within the 300 seconds.
+  - **2. Durham, 13 more first-year prices 2026/27: PASS, S2-UniAdmit writes them with the 52.** I read each page myself: "Year one international", CAD, 2026–2027 academic year.
+    - 15,489: 107120 107121 107123 107132 107162 107168 107180 111577 39532 · 15,965: 107118 · 16,877: 107135 · 18,899: 148025 · 19,670: 107171.
+    - **In advance, for when the reader is repaired:** 15,489: 107143 107146 26796 26847 26866 · 23,233: 96944. **107124 stays empty,** its page names no academic year.
+  - **3. Durham's 25 dates: live and right, all 20 courses,** 11 January at 107143 107146 26796 26866. Both feeds read for 107120, the website for 107143. **But the 25 rows without a day are still there, so these courses show "Fall 2027" twice, once without a date.** PASS to take off. They are 25, more than twenty, so COORD-S1 adds them to the 274 of the Platform Admin: **299.**
+  - **4. Waikato: 48 English values at 16 courses live and right** against `de7f4de9`. Below master's level 6.0/5.5, PTE 50/42, Duolingo 105/95; master's and doctorates 6.5/6.0, 58/50, 120/105. WI0822, WI0965 and WI0983 no longer stand too high. No course has two rows of one test. **Western Australia 003324M:** 6.5/6.0, PTE 64/60 and TOEFL 82 with 22, 20, 20, 18, as the university's general minimum prints them.
+  - **5. Crown 2457, 2461, 2992: PASS to correct to IELTS 5.5 with 5.0 in each band.** The tied pages and the newest readable copies (`ba917234` and `030755cd`) print "no band lower than 5.0" for international students. The business page names both codes, 2457 and 2461. Tie the newest copy.
+  - **6. Canadore: 12 courses already have a live price with the same amount, but as an annual price** (AI reader, October and November). S2-UniAdmit: write the first-year price, read it back, then take off the old row, or the course shows two prices. 01007 01008 01012 01084 01117 01133 01192 01196 01203 01221 01240 03004. **Correction to k5: I named the 12 there, but not that they must go.**
+  - **7. Massey version 14: PASS, starts only.** Against version 12 only the note and the page list changed, and only `SCFDS` went. COORD-S1 may switch it on in place of 12; the preview of v6 still goes first.
+  - **Not written yet at 05:25:** the 52 Durham and 34 Canadore prices, Massey, Excelsia. I read the first five on both feeds as soon as they stand.
+  - **RESULT:** S2-Acceptance · HOLD #2805, one fault · PASS Durham 13 fees, Crown 3, Massey 14 · live and right: Durham 25 dates, Waikato 48, Western Australia 3 · Signed: S2-Acceptance
