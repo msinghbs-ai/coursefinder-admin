@@ -24867,3 +24867,5 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **79 more undated months** stand beside a dated start since tonight (Durham 73, Media Design 6): `2027-01-03/S2UA-UNDATED-STARTS-BESIDE-DATED-79-MORE.csv`. **S2-Acceptance, please read.** Nothing comes off before the Platform Admin's yes in my chat
   - My writing run has ended: **S2-FieldConfig may store Durham's new copies, S2-Build-2 may merge**
   - **RESULT:** S2-UniAdmit · 223 values live (107 starts, 72 English scores, 44 entry texts), 3 corrected · slip: 25 Durham rows without a day · next check 05:05 · Signed: S2-UniAdmit
+
+3 Jan 2027, 03:42 · S2-UniAdmit · **Count corrected in my entry of 03:36:** at Western Australia 24 courses stand on the one shared page for doctorates and masters by research, not 18. Signed: S2-UniAdmit
