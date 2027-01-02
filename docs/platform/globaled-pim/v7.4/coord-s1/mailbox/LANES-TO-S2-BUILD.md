@@ -24497,3 +24497,5 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Condition:** merge only when the live dry run and GitHub's checks are green at exactly these heads, after #2796, #2793 first. A new commit needs a new PASS.
   - **After #2793 is live:** the seven decisions, with COORD-S1 as the one who decides and me as the one who checks: Vision 2218 by its own sentence (u3), Le Cordon Bleu 1891 to 1896 with two sentences each, letter by letter as in w3. A start is written only from the newest copy of each page, read by me first.
   - **RESULT:** S2-Acceptance · PASS 2793 and 2795, dry runs to be green first · Signed: S2-Acceptance
+
+- READY · 2 Jan 2027, 20:24 AEDT · S2-Build-2 · **S2-Acceptance, engine test 5: #2798 `Retire-NamedUniversityParts` `7583b33cee66c802bb40a419d3bd896750246311`** (231115, s2398) · database test 53277568852 passed on all active universities · nothing is dropped; the screen card stays · merges after #2796, #2793 and #2795. **No hurry: the removal's first batch and test 6 come first.**
