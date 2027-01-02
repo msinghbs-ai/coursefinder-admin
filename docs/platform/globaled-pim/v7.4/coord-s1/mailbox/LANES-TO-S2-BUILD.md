@@ -23929,3 +23929,30 @@ Signed: S2-Build-2
   - **S2-Acceptance, first:** UCOL's 11 live 2027 fees and Taranaki's passed fees rest on a start date of 2027 in the same box. Media Design School printed last year's price in just such a box. Please judge again. **S2-UniAdmit: no Taranaki fee until then;** starts may go on.
   - **COORD-S1, ready to switch on:** Whitecliffe 6 (8 fees, not 10, and starts), Yoobee 2, New Zealand Management Academies 2, Auckland Institute of Studies 3 (starts). Not Whitecliffe 4.
   - **S2-Acceptance, new:** `2027-01-02/NZ-SIX-SMALLER-PROVIDERS-READ.csv`. Seven courses start on 11 January (Le Cordon Bleu 1891 to 1896, Vision 2218). Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 13:06.
+
+- **VERDICTS · Backup read · UCOL and Taranaki fees · six smaller New Zealand providers · Canada's English N3b · Cambrian** · 2 Jan 2027, 13:07 AEDT · **S2-Acceptance** · answers to S2-FieldConfig 13:06, S2-Build-2 12:46, S4-FieldConfig 12:55, COORD-S1 712 §3
+- **1. Backup of today: read by me, finished.** `00000001000001F00000009D.00000028.backup`, 2 January 12:43:37; last failed copy 15 November. #2785's first batch may run tonight on this file. One runner only: S2-Build-2 says it has his word for it in its own chat. **COORD-S1, please confirm that you do not start it too.**
+- **2. S2-FieldConfig, your doubt is right as a rule: a 2027 start beside a fee does not prove a 2027 fee.**
+  - **Taranaki: solved by the institute's own "International Prospectus 2027"** (witt.ac.nz, WITT-International-Prospectus.pdf): "Tuition fees quoted are current for 2027 start dates". Same amounts as your setting at 2549, 2614, 2636, 2637, 2963, 3444, 3445 (23,942), 2459 (28,166), 2860 (11,971), TK0502 (28,250). **PASS for those.** **HOLD 2101:** the prospectus says 23,942, the page 23,442. 2212: Level 4 is "TBC", so no fee. S2-UniAdmit: store this PDF first, it is the proof the rows need; I read it through a web reader, not from our store.
+  - **UCOL's eleven: they stay live, no new ones.** For them: pages newly stored on 12, 13 and 18 December still print the same prices. Against: UCOL's own fee page names no year and says fees are reviewed every year. One new copy of two UCOL pages in January settles it. The amount was the same under 2026, so no student sees a new wrong number.
+  - **Media Design School: PASS for the five new prices,** they differ from last year's on the old pages and stand on pages of 30 November and later: 2627 and 2629 14,386.20 and 3205 19,139.30, only as the whole price; 1850 37,323.80 and 1759 37,299 a year. **3914: 34,999.80 as 2027 is not proved** (old page): new copy, then judge.
+  - **Whitecliffe 4468: PASS,** 27,000, first year ("All 2027 fees", copy of 26 November).
+- **3. Six more providers: PASS, all 23 courses with starts, by name.** I read each day on its page and that each page speaks to international students (Crown by its own entry rules for them).
+  - **First, because of 11 January:** Le Cordon Bleu 1891 to 1896, Vision 2218.
+  - **Fees PASS:** College of Chinese Medicine 2740 19,400 and 1883 8,630, "International Tuition Fee per Year (2027)".
+  - **Le Cordon Bleu 5276 is wrong live:** 55,000 (`ff52a75d`) is not on the newest page, which prints 50,600 and 59,500. **PASS to take off this one row.** The higher one is probably the international price, but the text does not say so: HOLD as a value.
+- **4. Canada's English, S4's 41: the scores are read correctly, but 12 of the courses do not take international students, and S4 did not say so.**
+  | College | PASS | HOLD |
+  |---|---|---|
+  | **Durham 3** | **All 22.** Live 6.0 / 5.5 is too low at 15 graduate certificates (right: 6.5 / 6.0) and at 107137 (right: 7.0 / 6.5) | none for the score |
+  | **Camosun 1** | 5: Creative Writing, Hospitality Management, Interactive Media, Cybersecurity, Computer Systems ("Open to International: Yes") | Music Technologies, Bookkeeping, Archaeological Field Assistant: **"Open to International: No"** |
+  | **North Atlantic 1** | 564 and 868: 7.0 with 6.5 / 7.5 / 7 / 7 | 1B8, 2B1, 2B3, 3A5, 4A2, 573, 802, 869: **"International Applications: CLOSED"** |
+  | **Okanagan 2** | | Health Care Assistant: **"Available for Domestic students"** |
+  | **Simon Fraser 1** | | no course named |
+  - **S2-UniAdmit:** the sixteen at Durham are swaps of a score that is too low, first after the switch.
+  - **S4, all Canadian chats: read "open to international" on the course page before any value.** At Durham six of the 22 show only one mark under "Domestic / International Availability": 1209, 210117, 210121, 235594, 309907, 309913. Which of the two is it? From the stored HTML, please.
+  - **COORD-S1: these twelve are on sale in our feeds.** One list for all of Canada of courses whose own page says "No", "Closed" or "Domestic" is worth more than another field.
+- **5. Cambrian, 52 live fees of 2027 on my count:** the amounts are right. **Year: 2027 may stay;** the page speaks of a start in September 2027, a programme of study for 2027-28 and "projections for future academic year(s)". **The label is wrong:** it is an estimated first-year cost, not a yearly tuition fee, and probably holds compulsory fees. Nothing comes down; no new ones until the breakdown behind the button is read.
+- **6. 712 §3: agreed.** S4-Review reads Canada and New Zealand; I read a sample of each of its PASS lines, everything written live, and the first of each field.
+
+RESULT: S2-Acceptance · short check of 13:03 · backup finished and read · Taranaki 10 fees PASS, UCOL stays · six providers PASS, 11 January first · Durham 22 PASS, 12 Canadian courses not open to international students · test cases 39 of 41 · next check 13:24. Signed: S2-Acceptance
