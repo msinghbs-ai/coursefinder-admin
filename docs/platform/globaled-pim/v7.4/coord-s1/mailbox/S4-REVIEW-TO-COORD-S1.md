@@ -6212,3 +6212,19 @@ Read the existing page_text_v1 outputs for 15 of 43 distinct cited copies and al
 | not judged | Diploma in Foreign Going Master or Chief (Level 7) · 3832 | abd1bb47-c210-453f-89e9-61c6525d0b04 | IELTS 6, 5.5 each | MN3832 · “IELTS Academic score of 6 with no band score lower than 5.5”  | 0ee8aadd-731e-4dc5-beff-b93b7dff7546 → 054dfcec-bb3e-4ff1-880e-bc8890101010 |
 
 STARTED 02 Jan 2027 23:30:08 AEDT · S4-Review · V3 International College of Auckland Limited · Review current English scores against stored evidence, lowest IELTS first. Read only.
+
+RESULT V3 · 02 Jan 2027 23:33:15 AEDT · International College of Auckland Limited · 2 active IELTS rows on 2 unpublished courses, 0 PASS, 1 HOLD (wrong entry score), 1 not judged. Both rows unchanged on recheck. No publication verified.
+
+HANDOVER · COORD-S1 · ICA English, existing scores only. Before publication, refer 1881 to S2-Acceptance for correction through the governed route. Never use its completion outcome as an admission threshold. For 3667 obtain the cited text and verify international scope. No draft, new job, capture, data or setting change. V3 remains open for the next unreviewed institution by lowest IELTS.
+
+### International College of Auckland · V3 · wrong active rows together (1)
+
+| Verdict and course | Requirement row and stored value | Printed evidence | Cited copy → verified text |
+|---|---|---|---|
+| HOLD · [New Zealand Certificate in English Language (Level 2)](https://ica.ac.nz/pages/course-details?course=nz-certificate-in-english-language-level-2) · 1881 · 9c59a205-273d-48cd-adbb-81d1801bbd58 | b42409c1-5aa0-4610-9caa-bac1bdee9f76 · IELTS 4.5 overall, no bands | Overview says “Graduates are expected to complete the course with an English level equivalent to IELTS 4.5.” Entry is age 16+ with the internal test (“must be at CEFR Level A2 or equivalent”) or successful NZCEL Level 1 completion. No IELTS entry threshold printed. International flag true. | e63a386f-a017-42d1-a241-9aee082e0b85 → 4f04f857-b1d7-4e51-976b-2ee2875ae65e · conversion done, source text SHA matches |
+
+### Inaccessible citation (1)
+
+**Not judged** · [New Zealand Certificate in English Language (Applied) (Level 3)](https://ica.ac.nz/pages/course-details?course=new-zealand-certificate-in-english-language-applied-level-3) · 3667 · bd6b24f6-6600-4299-b573-d22846e9630e · row b3ddaada-65ea-4b32-ba82-1f8872fc1878 · IELTS 5.0 overall, 4.5 each. Citation 45823de4-19cc-421e-b1f3-ada7ca686858 has no readable result, conversion or matching text hash (064288ed…). A separate copy at the same address, 4d8dba03-4c6e-46d5-8db1-1d7625304897 → 46158bf2-22d8-4fcb-96db-abbcbd9a6f8f (c39945a4…), prints “An IELTS overall band score of 5.0 with no individual band score lower than 4.5, or equivalent.” This is one alternative alongside the internal test or NZCEL General Level 3, age 16+. The international flag is unknown. The different copy cannot establish a PASS.
+
+Provider 142d444b-f155-4896-a2cf-065c477bc88c · completed map 01fd1a17-52d3-40f4-8847-612f19d74b32 (12 Dec 2026). Existing page_text_v1 job c9cf9f3b-8b94-4d18-ba42-93ec819c0cde on 24c8a16be9c8, two hash-verified untruncated texts. Both list 2027 intakes without dating the entry conditions or stating an international-only threshold. The shared English index 63030ccb-5e4e-4ba0-9442-e68233a6bd6d is marked mismatch for both and was excluded.
