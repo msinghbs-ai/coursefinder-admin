@@ -15,7 +15,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | C6 | **Niagara College** · 20 courses, 20 with a page · fees, starts, English, entry text | done 02 Jan 2027 16:18 AEDT · mapping v5 + drafts 622–630 · fields_v1 75dc853b 20/20 hashes · 0 ready, 4 review, 0 blocked · 2027 fees not published, no dated starts · no switch |
 | C7 | **Royal Roads University** · 31 courses, 18 with a page · fees, starts, English, entry text | done 02 Jan 2027 19:14 AEDT · mapping v3 + page_text 6765a357 + fields_v1 ffead4cd · 37/37 hashes, 0 failed; 0 switchable; no activation |
 | C8 | **Capilano University** · 18 courses, 18 with a page · fees, starts, English, entry text | done 02 Jan 2027 20:00 AEDT · mapping v1 + page_text dc4296aa + fields_v1 c15e1841 · 2/2 hashes, 0 failed; 0 switchable; no activation |
-| C9 | **Kwantlen Polytechnic University** · 37 courses, 16 with a page · fees, starts, English, entry text | later |
+| C9 | **Kwantlen Polytechnic University** · 37 courses, 16 with a page · fees, starts, English, entry text | claimed 02 Jan 2027 20:59 AEDT · S4-Canada-3 · C9 |
 | C10 | **Humber College** · 40 courses, 14 with a page · fees, starts, English, entry text | later |
 | C11 | **Selkirk College** · 14 courses, 13 with a page · fees, starts, English, entry text | later |
 | C12 | **Douglas College** · 13 courses, 12 with a page · fees, starts, English, entry text | later |
