@@ -1344,3 +1344,6 @@ RESULT: S2-FieldConfig · **draft 621 for AUT proves the 12 courses with 21 star
 02 Jan 2027, 17:10 · Massey, New Zealand · step 1 done · live: 110 fees, 10 starts, 23 entry of 255 courses, 0 new · stuck: nothing; step 2 starts after 19:00. Signed: S2-FieldConfig
 
 02 Jan 2027, 19:30 · Massey, New Zealand · step 5 done, handed in whole: `2027-01-02/S2-FIELDCONFIG-MASSEY-HANDIN.md` · live: 4 entry texts tonight (rule 631) · stuck: starts of 88 courses, the source is found but the calendar default ignores the page list, so **Massey draft 6 must not be switched on**: `CalendarDefault-NamedPages`, S2-Build, date from COORD-S1 · the same fault gives two Excelsia courses wrong starts today · your decision: section "Wrong today". Signed: S2-FieldConfig
+
+## 2 Jan 2027, 20:05 AEDT · S2-FieldConfig · Massey and Canterbury English: five rules and two versions ready
+Rules 635 to 639, Massey version 9, Canterbury version 9. After S2-Acceptance's PASS please switch on, rules first. Massey version 7 cannot be written and should give way to 9. Detail: [`S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md`](../2027-01-02/S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md).

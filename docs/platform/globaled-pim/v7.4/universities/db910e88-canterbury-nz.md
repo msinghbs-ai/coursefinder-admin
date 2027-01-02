@@ -42,3 +42,6 @@ Row by row, with evidence, quote and entry wording: [`CANTERBURY-SETTINGS-V4.csv
 ## Tried and closed, do not repeat
 - 9 fees refused because a line above the fee block prints another year (CN0908 CN1246 CN0616 CN0156 CN0486 CN0287 CN0207 CN0134 CN0284). The reader looks up 40 lines; no setting changes that. The central lists print all of them: next route.
 - The award's name is printed as a heading under "Entry requirements", so that heading cannot open the block; 20 opening sentences is the limit of the setting.
+
+## 2 Jan 2027, 20:05 AEDT · S2-FieldConfig · English settings in the form the policy writer reads
+Version 9 (qualified) and its rules, drafts 638, 639, wait for S2-Acceptance, then COORD-S1. Expected: 141 of 148 named courses. Held courses and reasons: [`S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md`](../coord-s1/2027-01-02/S2-FIELDCONFIG-ENGLISH-MASSEY-CANTERBURY.md).
