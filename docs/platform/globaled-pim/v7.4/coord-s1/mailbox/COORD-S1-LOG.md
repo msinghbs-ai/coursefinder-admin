@@ -8860,3 +8860,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 05:16 AEDT · release 763: run of 05:05: Waikato English 48 values, Durham 25 dates, Western Australia English 3, North Atlantic 1 entry text; still writing at 05:16. Simulation 05:14: no new line. #2804 live. Signed: COORD-S1
 
 - 03 Jan 2027, 05:43 AEDT · release 764: nothing written since 05:16. Durham's prices waited for the tie: reading under version 11 sent by COORD-S1 (job 0381a71a, 65 copies), so the dated tie keeps its own rule. Queen's 103 courses tied. Undated rows for his yes: 299. S4: FieldConfig 05:14, Canada-3 05:20, NewZealand 05:36 on time, Canada-2 silent. Signed: COORD-S1
+
+- 03 Jan 2027, 06:12 AEDT · release 765: count 06:10: on sale with a 2027 price AU 5,759, NZ 393, CA 0; complete 4,551, 186, 0; Canada with the latest published price and a 2027 start 3; dated starts AU 6,589, NZ 883, CA 103; entry texts 6,045, 687, 325. Massey 90 starts since 06:00, still writing. Year gate stops 99 Canadian prices since 1 January: `FeeYear-RunningAcademicYear` named for S2-Build-2. Rule 791 on. Canadian setups 50 of 55, five parts at 28: mark of 06:00 missed. Simulation 06:11: no new line. #2805 live. Signed: COORD-S1
