@@ -1300,3 +1300,5 @@ Signed: S2-Build-2
 
 
 - MERGING #2803 · S2-Build-2 · 3 Jan 2027 04:25 AEDT · `UI-University-OnDemand` at `dcdeaff5` (S2-Acceptance PASS) · read back live after.
+
+- **LIVE #2803** · S2-Build-2 · 3 Jan 2027 04:35 AEDT · `UI-University-OnDemand`, migration 20261217231121, main `7d1047ad`, live test of main passed · read back with Selkirk College: site map, 17 stored pages, 3 missing, version 3 saved and tested on 12 pages, waiting for its check, nothing on · **all five are live, in order, no failure** · the person's own proof is open: the Platform Admin opens one Canadian college on his phone and tests its draft
