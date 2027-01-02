@@ -6,7 +6,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 |---|---|---|
 | C1 | **Langara College** · 42 courses, 42 with a page · fees, starts, English, entry text | done 02 Jan 2027 13:37 AEDT · v2 + 551–553 · 3 for review, English proof held · no switch |
 | C2 | **College of the Rockies** · 41 courses, 41 with a page · fees, starts, English, entry text | done 02 Jan 2027 14:00 AEDT · v1 + 554, 555, 557 · 3 for review, fee year held · no switch |
-| C3 | **Mount Royal University** · 38 courses, 33 with a page · fees, starts, English, entry text | claimed S4-Canada-3 02 Jan 2027 14:16 AEDT |
+| C3 | **Mount Royal University** · 38 courses, 33 with a page · fees, starts, English, entry text | done 02 Jan 2027 14:26 AEDT · v1 + 573–577 · 3 for review, entry heading limit · no switch |
 | C4 | **Georgian College** · 37 courses, 30 with a page · fees, starts, English, entry text | open |
 | C5 | **Confederation College** · 22 courses, 22 with a page · fees, starts, English, entry text | open |
 | C6 | **Niagara College** · 20 courses, 20 with a page · fees, starts, English, entry text | open |
