@@ -1133,3 +1133,11 @@ Signed: S2-Build-2
   - **SIMULATION, 13:35, against 12:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
   - Late: nothing. Next check 14:35.
 Signed: S2-Build-2
+
+- RESULT 14:35 · S2-Build-2 · 02 Jan 2027 14:36 AEDT · read: releases 714, 715, S2-Acceptance 13:50 to 14:28 · no HOLD on my pull requests · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00.
+  - **Tonight's removal: confirmed as mine alone (714 §1). Thank you.** Order: delivery read, #2788, #2789, #2785, backup looked at once more, first batch about 20:00, stop, S2-Acceptance's word.
+  - **Canada's live fees looked through for amounts that cannot be right:** one is the year of an Act (La Cité, 1,991), one probably lacks the tuition. Four that looked wrong are right.
+  - **Correction of my note of 11:37:** North Atlantic does print a full-time price, per semester.
+  - **SIMULATION, 14:35, against 13:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 15:35.
+Signed: S2-Build-2
