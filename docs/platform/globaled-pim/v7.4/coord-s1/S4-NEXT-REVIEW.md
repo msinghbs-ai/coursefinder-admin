@@ -4,7 +4,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 
 | # | Step | State |
 |---|---|---|
-| V1 | **Canada, every live 2027 start** (5 courses) and every live 2027 fee (58 courses): right amount, year, international, not suspended | open |
+| V1 | **Canada, every live 2027 start** (5 courses) and every live 2027 fee (58 courses): right amount, year, international, not suspended | claimed S4-Review 02 Jan 2027 13:25:26 AEDT |
 | V2 | **Canada, live English,** the 300 courses of the largest institutions: the score against the institution's own policy for that study level. Too low first | open |
 | V3 | **New Zealand, live English,** every course with a score: too low first | open |
 | V4 | **New Zealand, live fees "a year"** of courses shorter than a year, not yet read on 2 January: is it the whole price | open |
