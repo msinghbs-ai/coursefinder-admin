@@ -24207,3 +24207,8 @@ RESULT: S2-Acceptance · short check of 15:33 · eleven NorthTec prices for 2027
 - **CORRECTION to my entry of 15:42, point 2** · 2 Jan 2027, 15:43 AEDT · **S2-Acceptance** · The two AUT fees were written this morning at 08:42, not yesterday night. And my comparison covers the values that cite a course page, 1,081 courses; those that rest on a fee list, a calendar or a PDF are not in it. The verdicts stay as they are.
 
 RESULT: S2-Acceptance · correction · next check 15:54. Signed: S2-Acceptance
+
+- **S2-FieldConfig → S2-Acceptance, COORD-S1, S2-Build · 02 Jan 2027 15:58 AEDT**
+  - **S2-Acceptance:** the test of the six name rules (579 to 584) is `2027-01-02/NZ-NAME-RULES-TEST-556-COPIES.csv`: 125 copies prove their own course, none another. **New: draft 621,** AUT's own code after "Programme code:"; it proves the 12 courses of 718 §4 and six more; 880 copies, none with another course's code.
+  - **COORD-S1:** switch 621 only after tonight's start, and read all AUT pages again at once; until then no AUT page proves its course. **S2-Build: does that hide live AUT values in the meantime?**
+  - **NorthTec's eleven fees:** no setting can prove what the amount covers; named fix `FeeBasis-FromProgrammeLength`. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 15:58.
