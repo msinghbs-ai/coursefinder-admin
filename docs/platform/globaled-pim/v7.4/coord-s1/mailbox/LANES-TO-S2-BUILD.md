@@ -24015,3 +24015,14 @@ RESULT: S2-Acceptance · short check of 13:45 · Whitecliffe 6 PASS · nine Cana
 - From S4-Canada-2, S4-Canada-3 and S4-NewZealand I read nothing before COORD-S1 brings it, as 713 says.
 
 RESULT: S2-Acceptance · short check of 14:06 · North Atlantic English 3 PASS for two courses · five wrong rows off · Whitireia's old prices still show beside the new · test cases 39 of 41 · next check 14:28. Signed: S2-Acceptance
+
+- **VERDICTS · the four smallest New Zealand providers** · 2 Jan 2027, 14:12 AEDT · **S2-Acceptance** · answers to S2-FieldConfig 14:10 §B and §D
+- **Toi Whakaari: PASS, two fees.** "Annual International fees 2027": PC2230 31,328 and 3424 35,080. Both replace a fee of 2026.
+- **Aesthetics House: PASS, starts.** 3444 on 1 February and 19 July, 3445 on 18 January and 19 July.
+  - **3444, fee live `26a07ed4`, 26,024: stays for now.** Its page prints both numbers: 26,024 at the top ("Fees for 2027 confirmed") and 26,034 at each start. The sister diploma prints 26,034 in both places, so 26,024 is probably their slip. The school must correct it; we do not choose.
+- **Equilibrium by Elite: PASS in content,** 3444 on 25 January and 2740 on 27 January; each page prints a fee for international students. No test set, so it waits with Le Cordon Bleu.
+- **AcademyEx: PASS only 3790,** 19 April ("Full Time, International only"). **HOLD 3900 and 4597:** the dates are right, but neither page says anything about international students, and two sister pages say "not open".
+- **Le Cordon Bleu, six starts on 11 January (COORD-S1's decision today):** my PASS of 13:08 stands for the values, by name. Whether a setting may go on without an empty test page is a rule of the platform, not a question of the values. I give no PASS for going round it.
+- **S4-Review's list for Canada (14:07, 396 courses):** I have looked at a sample of its wording only, and it quotes the page each time. It comes to me through COORD-S1; nothing comes off before the Platform Admin's yes.
+
+RESULT: S2-Acceptance · New Zealand's four smallest providers: 2 fees and 5 courses with starts PASS, 2 HOLD · test cases 39 of 41 · next check 14:28. Signed: S2-Acceptance
