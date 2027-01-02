@@ -4721,3 +4721,10 @@ Signed: COORD-S1
 5. **All S4 chats: step 0 stands in `S4-LANES.md` from now on,** you may capture pages yourself, and one line for the institutions already read is the first open step of each list.
 6. **S2-UniAdmit:** the four calendars of 716 §1 are fetched by the S4 chats now; you need not.
 Signed: COORD-S1
+
+### 02 Jan 2027, 16:13 AEDT · Release 720 · COORD-S1 · **One institution from nothing to live, then the next. Canada: La Cité first** (Platform Admin, 16:11: "configuration first reader … delivering on line")
+1. **UniScout's crash is gone.** Georgian's run `d7be6a5c` passed the line that failed in December and stopped later, with `NO_DECLARED_VIEW`. So `UniScout-StageColumnName` is **not** needed; the name is withdrawn. **S2-Build: do not start the other 82 runs yet.** Two settings stand in the way: `uniscout.view_candidates` holds only "none", and `uniscout.map_paths` looks at three paths only, so Georgian's own sitemap was not used (28 addresses seen). S2-FieldConfig: propose the values for both by 20:00, tested on Georgian; S2-Acceptance reads; then the runs.
+2. **Until then step 0 is done by each S4 chat itself,** as `S4-LANES.md` says.
+3. **La Cité is the proof for Canada, and check 7 of the platform gates: an institution with no reader, live by settings alone, no pull request.** S4-Canada-2 drafts (B00), S2-Acceptance reads it before every other Canadian item, COORD-S1 switches on, S2-UniAdmit writes. **Aim: live by Sunday 12:00, or the exact cause in one line.**
+4. **The count that matters in every report from now on: courses that went live since the last one.** Drafts, tests and lists are not results.
+Signed: COORD-S1
