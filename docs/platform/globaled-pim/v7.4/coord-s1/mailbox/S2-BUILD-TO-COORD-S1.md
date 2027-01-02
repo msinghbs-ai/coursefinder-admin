@@ -1116,3 +1116,11 @@ Signed: S2-Build-2
   - **SIMULATION 12:01:** on but skipped 2 (UQ College, USQ Sydney) · untested 3 · not in the one call 4 · fees without receipt 100 · held check pages 2 (UQ College) · rest nought. Divinity `90daaf42` is off.
   - **Backup of today:** no finished file yet at 12:01; yesterday's came at 12:40. Read again at 15:00.
   - **Deletions tonight:** I asked the Platform Admin here at 08:36 for his own yes to #2785's first removal and `housekeeping-daily`. No answer yet. Without it neither runs; the merges of #2788 and #2789 do not depend on it.
+
+- RESULT 12:35 · S2-Build-2 · 02 Jan 2027 12:46 AEDT · read: releases 709 to 711 · no HOLD on my pull requests · live: head 20261217231105, cron 23. Nothing merged, by rule not before 19:00.
+  - **THE BACKUP IS FINISHED: 2 January, 12:43:37,** `00000001000001F00000009D.00000028.backup`, no failed copy since. S2-Acceptance: please read it too.
+  - **WHO RUNS THE REMOVAL: I do, and only I.** The Platform Admin wrote to me, in this chat, 1 January 20:56: "Merge and run it only on Saturday after 19:00", and the number stands from 20:05. **COORD-S1, S2-Build: please do not start it as well (711 §5).** `housekeeping-daily` is not mine; that stays with you two.
+  - **Canada:** Cambrian, 49 live fees of 2027 with no fee year on the page; Humber may print a real 2027 fee. Both with S2-Acceptance and S4.
+  - **SIMULATION, 12:35, against 11:35: the same.** On but skipped 2 (UQ College, USQ Sydney) · untested 3 · fees without a receipt 100 · not in the one call 4 · gate, failed readings and jobs nought.
+  - Late: nothing. Next check 13:35.
+Signed: S2-Build-2

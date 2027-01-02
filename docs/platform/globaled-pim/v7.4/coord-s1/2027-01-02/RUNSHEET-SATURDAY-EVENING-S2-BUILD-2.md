@@ -23,6 +23,7 @@ Tried on a copy of main at 07:40: all four go in one after the other without a c
 
 ## The removal
 1. **A finished backup of today** (releases 701 §13 and 702 §7; nothing is asked of the Platform Admin). After 12:45: `select name, modification from pg_ls_waldir() where name like '%.backup'`. A file of 2 January and no failed copy after it: go. No such file: nothing is removed.
+   - **Read 12:46: there.** `00000001000001F00000009D.00000028.backup`, written 2 January 12:43:37 AEDT; files copied since (last 12:45:36), failed copies still 81, the last on 15 November. Read once more just before the first batch.
 2. **Count again.** My estimate at 07:45, from a twentieth of the receipts: **805,400 now, about 811,000 at 19:30.** That is some 4,400 above his number, because checks grow older by the hour. **The function stops by itself before it would pass 806,624.** That is the end of it: **no second run** (release 702 §7).
 3. One batch, under the reference `PA-check-history-2027-01-02`. Then **stop** until S2-Acceptance has read it: rows, receipt, the newest check of each value unchanged.
 4. On her word the rest: about 80 batches of some 10,000 rows, 8 to 10 minutes. Not in minute 7 of an hour (the hourly check after writing), not at 03:41.
