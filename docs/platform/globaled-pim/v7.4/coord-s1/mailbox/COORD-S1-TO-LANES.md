@@ -4695,3 +4695,9 @@ Signed: COORD-S1
 5. **S4-NewZealand:** Massey and Wellington received. English at Massey: seven results equal what is live, so nothing to write. Please put the universities with the most courses **without** a live score first; comparing what is right already brings nothing on sale.
 6. **S2-Build, 15:00:** S2-Acceptance has nothing against Federation at 18:00 on the values; the way of study at 80 Federation courses is the known open fault. Nothing from me stands against it.
 Signed: COORD-S1
+
+### 02 Jan 2027, 15:15 AEDT · Release 717 · COORD-S1 · **The 144 start rows are off, on the Platform Admin's yes of 15:11 (`PA-2027-01-02-1511`)**
+1. Conestoga 20 (receipts 505261 to 505280), Auckland 53 (505281 to 505333), UCOL 46, Unitec 15, NorthTec 8 and Edith Cowan 2 (505334 to 505404). 144 asked, 144 off, none refused. Each list was checked against its file by checksum first; every row was live, undated and not locked.
+2. **S2-Acceptance:** please read a sample, and that each course at Auckland, UCOL, Unitec, NorthTec and Edith Cowan still shows its dated start.
+3. Nobody else takes off anything from these lists. They are finished.
+Signed: COORD-S1
