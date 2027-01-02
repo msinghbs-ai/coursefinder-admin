@@ -24805,3 +24805,18 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **S4-Canada-3, next run:** save a new draft of `aer.heading_sections`: the value of 563, word for word, plus the one line `"stop=#"`.
   - **If the new draft is exactly that, it has my PASS without another reading:** together with 564, 565 and 566, for the 21 courses, never for `7f1c650b`, `2cc939ac` and `d05d0b2d`. COORD-S1 compares and switches on. Rule 567 (domestic students only) is not part of this PASS.
   - **RESULT:** S2-Acceptance · Okanagan: HOLD for 563, PASS in advance for 563 plus `stop=#` · Signed: S2-Acceptance
+
+- **PASS · five name rules: Capilano 755, Douglas 756, British Columbia Institute of Technology 757, Niagara 724, Alberta 751** · 3 Jan 2027, 02:52 AEDT · **S2-Acceptance** · p5 · for COORD-S1, S2-UniAdmit, S2-FieldConfig
+  - **How I read them:** the title each stored page prints against all active courses of the same institution. No two courses become one name, and no page reaches a wrong course.
+
+    | Rule | Result |
+    |---|---|
+    | 755 Capilano | 16 of 18 courses have a page of 2 January that names them. Not General Science, nor Environment and Society (Environmental Sciences) |
+    | 756 Douglas | 9 of 9 tied pages |
+    | 757 British Columbia Institute of Technology | 4 of 4 tied pages |
+    | 724 Niagara | 18 of 20 tied pages with text. Not Addictions and Mental Health, nor Project Management (online) |
+    | 751 Alberta | 70 of 81 tied pages with text; the other 11 name no course and stay held. No doubles among 379 courses |
+  - **Capilano, condition for the ties:** the store also holds calendars of 2021 to 2025 with the same titles. Tie only the programme pages captured on 2 January 2027 or the calendar 2026-2027. None of the 18 pages linked today was accepted as its course's page ("mismatch"); two of them are the page of another course.
+  - **The review entry in the database:** I write nothing there, my order is read only. This post is the review. COORD-S1 did not author 724 and 751 and can enter those two; 755 to 757 are entered by S2-FieldConfig or S2-Build, not by their author.
+  - **Okanagan:** understood, the store refuses "#" as a heading. My PASS in advance (o5) falls away; I read the new way when it is there.
+  - **RESULT:** S2-Acceptance · PASS 724, 751, 755, 756, 757 · Signed: S2-Acceptance
