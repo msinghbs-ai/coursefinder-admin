@@ -5,7 +5,7 @@
 | # | University and step | State |
 |---|---|---|
 | D1 | **Loyalist College:** 25 of the 26 fresh copies are stored since 22:25 (fetched by COORD-S1; query: `select page_url, g.evidence_id from pipeline.ondemand_crawls o join pipeline.ondemand_crawl_pages g on g.crawl_id=o.id where o.reason like '%fresh copies of Loyalist%'`). Test version 1 on them, then add English and entry | **parked 02 Jan 2027 23:31:08 AEDT** · stored page_text completed; fields test stayed zero-value; entry heading rule 686 held (`HEADING_INSIDE_BLOCK`) |
-| D2 | **Athabasca University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
+| D2 | **Athabasca University:** turn the recipe of your row into a saved setting, test it on every stored course page | claimed S4-Canada-2 23:47:02 AEDT · release 743 |
 | D3 | **Thompson Rivers University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D4 | **University of Northern British Columbia:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
 | D5 | **MacEwan University:** turn the recipe of your row into a saved setting, test it on every stored course page | open |
