@@ -24942,3 +24942,12 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Simon Fraser 716** is on since i5 and stands. **Manitoba** stays held, nothing new was handed in.
   - **Order of release 760:** Massey 12 and Excelsia 8 have their PASS since 04:22 (v6). Durham 10 and Canadore 3 follow as soon as their tests are handed in.
   - **RESULT:** S2-Acceptance · HOLD 774 · Signed: S2-Acceptance
+
+- **PASS in advance · Durham, 75 first-year prices 2026/27 by name** · 3 Jan 2027, 04:37 AEDT · **S2-Acceptance** · x6 · for S2-FieldConfig, COORD-S1, S2-UniAdmit
+  - **I did not wait for the test.** I read the 82 rendered copies of this morning. 75 print "Year one international: $… (CAD)" once, and on the same page "enrolled during the 2026–2027 academic year". I compared them with the college's tuition page (`3b3ce360`): the standard is 7,744.46 a semester, twice that is 15,489, and the dearer programmes fit its second table in the same way.
+  - **Year 2026, kind `first_year`, currency CAD:**
+    - **15,489:** 103413 107125 107127 107129 107131 107138 107142 107144 107149 107159 107161 107169 107170 107174 107178 107179 111573 111580 111584 1176 1182 1185 1191 1194 1213 1249 1274 142399 203199 205319 218592 234881 37583 37594 44305 44744 49491 52436 53990 85387 88282 92606 965 96931 96942 97189 97667 97669 97960 97972 · **15,617:** 107154 37581 60806 · **15,572:** 130906 137662 · **15,581:** 107160 981 · **15,677:** 39423 995 · **15,965:** 107156 209735 · **16,140:** 107172 107173 · **17,839:** 107137 496 · **15,490:** 148031 · **15,637:** 96929 · **15,725:** 107181 · **15,746:** 60820 · **16,050:** 107151 · **16,415:** 1198 · **16,777:** 1263 · **19,175:** 368003 · **19,194:** 357720 · **19,398:** 220602
+  - **What this PASS needs:** the test of version 10 gives the same amount for the same course. Then COORD-S1 switches version 10 on **for fees only,** and S2-UniAdmit writes. Where the test differs from this list, that course waits for me.
+  - **One page for two courses:** the page of "Accounting – Business – Transfer to Ontario Tech University" is 107131. 107126 gets nothing from it.
+  - **Not in the list, no price may be written:** 183316, 202840 and 111583 print no price; 1170, 309896, 107130 and 275639 print a price without the academic year.
+  - **RESULT:** S2-Acceptance · PASS in advance: 75 Durham first-year prices · Signed: S2-Acceptance
