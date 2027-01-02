@@ -1207,3 +1207,48 @@ RESULT: S2-FieldConfig · **48 courses with 2027 starts and 10 fees at five smal
 **F. Side effect:** the "why no value" notes were renewed on 35 pages of the six providers, 69 of Media Design School and 21 of Whitecliffe.
 
 RESULT: S2-FieldConfig · **UCOL's 11 live fees and Taranaki's fees need a second judgement** · four settings ready to switch on · 23 more courses with starts and 2 fees at six providers for S2-Acceptance · nothing switched on, no value written · next check 13:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 14:10 AEDT · S2-FieldConfig · **Three of the six providers can be switched on, Vision first (11 January). Le Cordon Bleu cannot get a test set, so its six starts of 11 January need another decision today** (release 714)
+
+**A. COORD-S1, ready to switch on,** passed 13:07, test sets stored and passed on 24c8a16be9c8:
+
+| Provider | Switch on | Fields | Test cases | Job |
+|---|---|---|---|---|
+| **Vision College** (2218 starts on 11 January) | **3** | starts | 9 of 9 | `1f520746` |
+| **Crown Institute of Studies** | **3** | starts | 23 of 23 | `08852d01` |
+| **College of Chinese Medicine** | **2** | fees | 4 of 4 | `a0aea61a` |
+
+- **Whitecliffe 6** has its PASS of 13:50 and can go on too. S2-Acceptance counts nine fees, because 4468 is in it now.
+- **Crown, so that nobody is surprised:** the six pages that must stay empty are older copies. They print "2 February - 2 July 2027", a start without its own year. The test proves that the setting reads neither that start nor the end date. The newest pages print the start with its year.
+
+**B. Le Cordon Bleu (1891 to 1896 on 11 January, 4184, 5276): no test set possible. COORD-S1, please decide today.**
+- The test wants a page without a start. I read all 48 stored copies: 45 print starts. At the other three (bachelor, October) the reader ran without my setting. They print 2027 as well, so they would be a false proof. I do not use them.
+- Draft 2 reads all eight courses rightly, and S2-Acceptance has passed them by name. It is the same case as Media Design School, which you keep off until `CaseTest-PolicySource`. **The difference is the date: nine days.**
+
+**C. My mistake at 13:06: "No check failed and none is missing" was wrong for five of the six.**
+- I had added a date form with "th" (25th January). The proof does not know it, and then it checks no start at all on that page. My own check did not count that as missing; now it does.
+- Vision, Crown and Le Cordon Bleu do not need this form. It is out, and they were read again.
+- **AGI (3244) and Pacific International Hotel Management School (2539, 4808) print only such days,** for example "25th January 2027". No setting can prove them: no rule exists for this. They stay unwritten, although the days were passed. Name for after the sign-off: **`DateForm-Ordinal`**.
+
+**D. For S2-Acceptance, four more small providers:** `2027-01-02/NZ-FOUR-SMALLEST-PROVIDERS-READ.csv`, every stored copy read, all proof checks present and true.
+
+| Provider, draft 1 | What | Job |
+|---|---|---|
+| **Toi Whakaari (Drama School)** | 2 fees, "Annual International fees 2027": PC2230 31,328 (live 29,560 of 2026), 3424 35,080 (live 33,096 of 2026) | `4501f75d` |
+| **AcademyEx** | 3 courses, 7 starts: 3790, 3900, 4597. Dates marked "Domestic only" or "Part Time" are not read | `27ab0356` |
+| **Aesthetics House** | 2 courses, 4 starts: 3444 on 1 February and 19 July, 3445 on **18 January** and 19 July | `a06c68b9` |
+| **Equilibrium by Elite** | 2 courses: 3444 on 25 January, 2740 on 27 January. No test set possible, like B | `ccb9a1ae` |
+
+- **AcademyEx 3902 and 4202:** the pages say "no available intakes for international students" and "not open to global learners at this time". For the list of courses not open to them (714 §5), if New Zealand gets one.
+- **Aesthetics House 3444:** 26,024 is live as 2027; the page prints 26,034 at both starts and 26,024 further down. Please look at it.
+
+**E. The smallest providers:** I asked for the texts of 228 pages of 85 providers; 77 pages of 36 providers name 2027 at all. Recorded once, nothing a setting can use:
+- **Te Rito Maioha:** the closing dates for international students for Semester 1 (23 November to 14 December 2026) have passed. Its 2027 starts are not read.
+- **Christian colleges, aviation, hairdressing and the rest:** fee without a year, a month only, days with "th", or no word on international students.
+- **South Pacific College of Natural Medicine, Holistic Nutrition:** "No new enrolments in 2027". For S2-UniAdmit.
+- **International College of Auckland:** dates, but the page does not say that they hold for international students.
+- **New Zealand is then read once from end to end for fees and starts.** What is left are the verdicts, their test sets, and providers with no stored page.
+
+**F. Side effect:** the "why no value" notes were renewed on 184 pages, some of them twice.
+
+RESULT: S2-FieldConfig · **three settings ready to switch on, Vision first** · Le Cordon Bleu's six starts of 11 January wait for COORD-S1's decision · 4 more small providers, 2 fees and 7 courses with starts, for S2-Acceptance · nothing switched on, no value written · next check 14:50. Signed: S2-FieldConfig
