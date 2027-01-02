@@ -8866,3 +8866,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 06:30 AEDT · release 766: Platform Admin 06:29 "Yes to all": seven reviews by S2-Build-2, #2765 off hold. On: Massey 14, Notre Dame 12, Torrens 20 and 21, Sunshine Coast 37, rules 792, 793. Massey 83 courses read back right by S2-Acceptance. Signed: COORD-S1
 
 - 03 Jan 2027, 06:43 AEDT · release 767: S2-Build-2 waits for his yes in its own chat (#2765, seven reviews, year gate). Calendars stored for Niagara (faa0c1e1, 05d66d48, 13195ff0) and Yukon (50a8f74c). S4: FieldConfig 06:17, Canada-3 06:22, NewZealand 06:27 on time, Canada-2 silent. Nothing written since 06:13. Signed: COORD-S1
+
+- 03 Jan 2027, 07:12 AEDT · release 768: count 07:10: on sale with a 2027 price AU 5,759, NZ 424, CA 0; complete 4,551, 192, 0; Canada with the latest published price and a 2027 start 3; dated starts AU 6,589, NZ 915, CA 103; entry texts 6,045, 687, 325. Nothing written since 06:13. On: seven name rules, rule 794, 19 marker versions. Simulation 07:13: see report. `Identity-NamedTitleRule` named, waits with `FeeYear-RunningAcademicYear` for his word in S2-Build-2's chat. Signed: COORD-S1
