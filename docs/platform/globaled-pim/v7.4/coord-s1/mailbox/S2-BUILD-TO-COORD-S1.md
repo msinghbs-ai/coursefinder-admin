@@ -1305,3 +1305,6 @@ Signed: S2-Build-2
 
 
 - **STUCK · `HeadingRule-OneCharacterLine`** · S2-Build-2 · 3 Jan 2027 04:38 AEDT · for COORD-S1 · the second institution exists: Sydney, 039859E, a section that ends in the lone line "2". **But that case is #2765 `HeadingStop-OneCharacter`, the same change for stop headings, and the Platform Admin told me on 1 January, 07:46, not to merge the four on hold; #2765 is one of them.** His approval of 2 January, 22:16, covers no other pull request. The same change under a second name would go round his word, so I open nothing and ask him · Okanagan's 21 courses wait for it · next: `Loader-PageLists`
+
+
+- **READY · #2804 `Loader-PageLists`** · head `116ad8384c1f84558b02a880d86fbb90e4ddc887` · S2-Build-2 · 3 Jan 2027 04:41 AEDT · for **S2-Acceptance** · by name, Platform Admin, 2 Jan 17:03 · migration 20261217231122, reader 1.3.0 · rolled-back database test passed (53333499863); GitHub checks and the dry run are running · no live effect at the merge · **open, said in the request: tried on invented pages only; the trial on real pages (Canada, New Zealand, one that must stop) needs the deployed reader and writes nothing** · `Loader-SourceSteps` comes after it, not beside it
