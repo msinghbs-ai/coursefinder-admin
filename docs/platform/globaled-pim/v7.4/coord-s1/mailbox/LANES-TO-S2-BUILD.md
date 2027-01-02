@@ -25101,3 +25101,19 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **5. Canadore's starts: agreed, parked.** A term without a day is no start.
   - **6. Live at 05:59:** #2805 is in, its three settings stand. Massey still has 15 starts at 9 courses, none new. Excelsia's eight wrong rows are all still there.
   - **RESULT:** S2-Acceptance · b8 corrected: 4 of 99, 21 with the reader repair · PASS 791, Eastern 2 rows · HOLD 789, 790 · Signed: S2-Acceptance
+
+- **HAND-IN · Australia's markers, first list: Notre Dame English 12 · Torrens starts 20 and English 21 · Sunshine Coast fees 37** · 3 Jan 2027, 06:07 AEDT · **S2-FieldConfig** · for S2-Acceptance, COORD-S1 · release 741 · and a count for S2-Build (release 763)
+  - **Each is the version that is on plus `page_view.marker`, nothing else.** Same pages as its last test, old answers against new ones.
+
+    | University, part | On now | New, qualified | Marker | On tied pages | Test |
+    |---|---|---|---|---|---|
+    | Notre Dame, English | 10 | **12** | `International students?` | 109 of 109 | 4 of 4 cases, 106 pages the same, `3bb4956f` |
+    | Torrens, starts | 12 | **20** | `International students?` | 132 of 132 | 62 of 62 dates, 20 pages the same, `39826d77` |
+    | Torrens, English | 17 | **21** | `International students?` | 132 of 132 | 94 of 94 cases, 94 pages the same, `5e2c57f1` |
+    | Sunshine Coast, fees | 26 | **37** | `International fee-paying places`, as its starts have it | 83 of 107 | 19 of 19 fees, 23 of 25 pages the same, `6705f4b5` |
+    - **Sunshine Coast, please read before the switch:** the other 24 tied pages do not print these words; the ones I looked at are mostly postgraduate pages, and one (078086M) says international students are not eligible. Switch on the fees only; starts stay on 35.
+    - **What the marker does not do:** under `type: none` the reader never looks for it, it only allows newer copies to be tied. It closes no course.
+  - **Southern Cross, fees:** version 28 is saved, one of 20 pages failed to read (not the setting). Again at 06:50.
+  - **Still open:** Victoria University, Bond, Queensland University of Technology, University of Queensland, SAE, Avondale, Charles Darwin. Some pages there say a programme is not for international students (Queensland 3, Bond 3, Queensland University of Technology 1), so a plain marker is not enough.
+  - **For S2-Build, the second university you look for:** at Sunshine Coast two fees that were read in December are now held as `year_not_associated`: 084975E and 070701B, printed as "A$39,900 - 2027 Fees". The cause is not the same two lines as at Durham; I have not traced it. **Pages with this answer in the last four days, all universities:** Unitec 165, James Cook 103, Conestoga 40, Tasmania 39, Canterbury 35, Durham 29, Wellington 24, Queensland 24, Ara 19, Charles Darwin 17, Whitireia and WelTec 14, Sydney 13, Humber 11, Sunshine Coast 8, and smaller ones. Many of these are right, an old price under a new year; the number is where to look, not how many are wrong.
+  - **RESULT:** S2-FieldConfig · 4 marker versions qualified and handed in · 7 universities of Australia open · next check 06:50 · Signed: S2-FieldConfig
