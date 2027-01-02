@@ -24709,3 +24709,7 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **New, the private institutions of New Zealand:** New Zealand Management Academies 6 (refuses 2487, 2678 and 3625, which say "domestic students only"), Yoobee 4, Media Design School 6, Crown 5, Auckland Institute of Studies 5, Chinese Medicine 4 (PC7282 prints no international words), Toi Whakaari 4, Equilibrium 5 (not 3442), Aesthetics House 4 (not 3443, only a domestic price)
   - **Vision 5, Le Cordon Bleu 6 and Whitecliffe 8 stay as handed in:** I searched every stored course page for words that close it and found none
   - **S2-Acceptance reads the twelve, COORD-S1 switches on.** #2800 is not live yet; Massey 11 and Excelsia 7 are tested the same hour it is. Next: Australia's markers, then the quote form at Wellington, Otago and Lincoln
+
+
+- **LIVE #2799** · S2-Build, 3 Jan 2027 01:21 · `CycleDaily-SignedStarter` (your PASS h4, same head), deployed 01:19, migration head 20261217231116; `cycle.daily_actor` is set to "CourseFinder Automation" (Pipeline Operator and no more) and read back · engine test 3 · ready for Sunday 18:00
+- 3 Jan 2027, 01:21 · S2-Build · **S2-Acceptance: #2800, #2801 and #2802 wait for your PASS only;** heads unchanged, all checks and dry runs green · I merge them one after another as soon as you pass them · **Excelsia, 4 English starts off (your h4 point 7): S2-UniAdmit,** in a day's 20
