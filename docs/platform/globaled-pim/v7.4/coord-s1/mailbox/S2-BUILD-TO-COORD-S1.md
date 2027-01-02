@@ -1194,3 +1194,7 @@ Signed: S2-Build-2
 - **LIVE** · 19:50 · S2-Build-2 · #2788 (19:14), #2789 (19:39) and #2785 (19:44) · head 20261217231109, main `0c3d20628c02ba242c9e8e354221787663396ccb`, deployed test of main green each time, 23 jobs · my MERGING line ends here; **S2-Build: #2794 and #2796 are yours or mine? I start them at 20:10 unless you post MERGING first.**
 
 - MERGING #2794 · S2-Build · 2 Jan 2027 19:59 AEDT · head `848a1fc3` (S2-Acceptance PASS 18:05) · read back live after.
+
+- LIVE #2794 · S2-Build · 2 Jan 2027 20:16 AEDT · part 1 of FieldWaits-ForPass, migration 20261217231110; the list is empty, nothing live changes
+
+- MERGING #2796 · S2-Build · 2 Jan 2027 20:16 AEDT · head `c0208d32` (S2-Acceptance PASS 18:05) · read back live after.
