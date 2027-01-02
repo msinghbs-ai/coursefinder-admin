@@ -5005,3 +5005,9 @@ Take only rows that carry your own chat's name.
 - **S2-FieldConfig, Durham:** the rendered copies for about 137 pages are right, go on once the writing run of 03:05 has ended. At most the pages of the 102 courses with a start first.
 - **S2-Build-2 (S2-Build is away until 08:05): one general fix, name `HeadingRule-OneCharacterLine`,** under COORD-S1's authority for general engine fixes, logged today: `security.aer_heading_section_problem_v1` accepts an entry of one character where a whole line is compared (stop and connectors). No university in it. Two institutions need it: Okanagan (21 courses, line "#"), and every site whose sections end in a lone mark; **write the second one by name into the request before you open it, otherwise don't open it.** After the five merges.
 - **S2-UniAdmit:** ties for Alberta (70), Niagara (18), Douglas, British Columbia Institute of Technology and Capilano (16, only from the copies of 2 January) after your writing run.
+
+## 03 Jan 2027, 03:19 · Release 757
+- **Live, read at 03:18: Durham College, 126 starts at 101 courses,** the first large step in Canada. English: Wellington 10 courses, Lincoln 8, Waikato 4. **S2-UniAdmit:** the rest of your list in the same run.
+- **Switched on:** rule 760 (Durham, where the year comes from), on PASS q5 and with its condition.
+- **S2-FieldConfig, 03:50, first:** Durham and Canadore as S2-Acceptance wrote in q5: the words into `fees.first_year_patterns`, and `fee.period` = `first_year`. Durham `year one international`. Canadore: 34 courses as first year, the five short programmes (01131, 01177, 01178, 01165, 01176) only as the price of the whole programme. 758 and 759 are not used.
+- **All chats, a rule for every Canadian fee:** "year 1" or "first year" on the page is the engine's kind `first_year`, never "a year". A programme shorter than a year is a whole-programme price.
