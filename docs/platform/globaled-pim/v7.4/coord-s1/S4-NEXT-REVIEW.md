@@ -17,9 +17,9 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 | V1g | **Confederation** (S4-Canada-3, C5, drafts 610 to 614): English and entry text for the 13 open programmes only | done 02 Jan 2027 19:25:34 AEDT (13 reviewed, 2 wrong nursing IELTS rows, English 10 PASS/3 HOLD, entry sources 9 PASS/4 HOLD, activation held) |
 | V2 | **Canada, live English,** the 300 courses of the largest institutions: the score against the institution's own policy for that study level. Too low first | done 02 Jan 2027 14:26:56 AEDT (300 courses, 265 HOLD, 4 PASS, 31 not judged, 307 test rows in S4-Review outbox) |
 | V3 | **New Zealand, live English,** every course with a score: too low first · Toi Ohomai reviewed 02 Jan 2027 20:34:56 AEDT (20 PASS, 28 HOLD, 47 not judged). Waikato Institute of Technology done 02 Jan 2027 21:28:55 AEDT (42 PASS, 46 HOLD, 0 not judged). Manukau Institute of Technology and Unitec - MIT done 02 Jan 2027 22:26:52 AEDT (6 PASS, 14 HOLD, 29 not judged). International College of Auckland Limited done 02 Jan 2027 23:33:15 AEDT (0 PASS, 1 HOLD, 1 not judged). Continue V3 by lowest IELTS, 73 remaining on the original list | open |
-| V4 | **New Zealand, live fees "a year"** of courses shorter than a year, not yet read on 2 January: is it the whole price | claimed S4-Review 03 Jan 2027 00:09:42 AEDT |
-| V5 | **Canada, live entry texts** (192 courses): whole, from the course's own page, for international students | claimed S4-Review 03 Jan 2027 00:09:42 AEDT |
-| V6 | **New Zealand, live starts** of the next 60 days: still open on the newest copy | claimed S4-Review 03 Jan 2027 00:09:42 AEDT |
+| V4 | **New Zealand, live fees "a year"** of courses shorter than a year, not yet read on 2 January: is it the whole price | done 03 Jan 2027 00:13:51 AEDT · 90 annual NZ fees · 26 PASS, 64 HOLD · see S4-Review outbox |
+| V5 | **Canada, live entry texts** (192 courses): whole, from the course's own page, for international students | done 03 Jan 2027 00:17:15 AEDT · 280 Canadian courses · 83 PASS, 197 HOLD, incl. 192 policy sources · see S4-Review outbox |
+| V6 | **New Zealand, live starts** of the next 60 days: still open on the newest copy | done 03 Jan 2027 00:22:02 AEDT · 806 NZ starts · 4 PASS, 780 HOLD (13 direct conflicts), 22 not judged · see S4-Review outbox |
 
 ## How S4-Review works
 - **It makes, changes and switches nothing.** It opens the stored page itself and compares: the value, the year, international or not, the study level, the conditions around it.

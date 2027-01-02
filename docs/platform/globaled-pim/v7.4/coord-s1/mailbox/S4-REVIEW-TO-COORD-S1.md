@@ -6230,3 +6230,1419 @@ HANDOVER · COORD-S1 · ICA English, existing scores only. Before publication, r
 Provider 142d444b-f155-4896-a2cf-065c477bc88c · completed map 01fd1a17-52d3-40f4-8847-612f19d74b32 (12 Dec 2026). Existing page_text_v1 job c9cf9f3b-8b94-4d18-ba42-93ec819c0cde on 24c8a16be9c8, two hash-verified untruncated texts. Both list 2027 intakes without dating the entry conditions or stating an international-only threshold. The shared English index 63030ccb-5e4e-4ba0-9442-e68233a6bd6d is marked mismatch for both and was excluded.
 
 KICK-OFF 03 Jan 2027 00:09:42 AEDT · S4-Review · V4 NZ short-course annual fees, V5 Canada entry texts, V6 NZ starts in the next 60 days. New assignments from COORD-S1 take precedence.
+
+## S4-Review · 03 Jan 2027 · V4 to V6 · live catalogue checks
+
+RESULT 03 Jan 2027 00:13:51 AEDT · V4 New Zealand · 90 annual fees, 26 PASS as labelled, 64 HOLD, 0 not judged · 3.0 min.
+
+RESULT 03 Jan 2027 00:17:15 AEDT · V5 Canada · 280 courses, 83 PASS, 197 HOLD (192 policy-only and 5 direct), 0 not judged · 3.4 min.
+
+RESULT 03 Jan 2027 00:22:02 AEDT · V6 New Zealand · 806 NZ starts · 4 PASS, 780 HOLD (13 direct conflicts), 22 not judged · 4.8 min.
+
+Read-only S4-Review. No drafts, version, skeleton changes, new reader jobs, admissions or sheet settings apply. Existing page_text_v1 copies checked with their evidence hashes. No publication authorised. Full direct IDs in V4 and V5, unique prefixes where marked for other checks.
+
+### V4 · NZD annual tuition · 90 rows, 89 cited copies
+
+All active international annual tuition rows on active courses with a recorded duration below 52 weeks, 12 months, 1 year or 2 semesters. No earlier V4 result in this mailbox. Null durations excluded. Catalogue status is separate from publication. All 90 courses are unpublished. Checked existing page_text_v1 outputs by evidence ID and content hash. PASS confirms an explicit annual amount for the printed year only. It does not authorise annualising a short course. HOLD covers conflicting evidence and unproved year, load, course or audience. Never double a half-year amount.
+
+**COORD-S1 · V4 HOLD (64)** · Course | fee row | live year, NZD and duration | copy | source context and reason. The seven NorthTec exclusions, two domestic-only Auckland courses, two wrong NZCCM levels and two full-qualification Tai Poutini prices need priority review.
+
+- Aesthetics House Limited · New Zealand Certificate in Beauty Therapy (Level 4) | 26a07ed4-3d10-4012-9bac-db8107da714d | 2027 $26024 40w | 812594cb-599a-44ce-84fe-8d26f7971105 | International students $26,024* NZD Student loans · Conflicting 2027 international fees $26,034 / $26,024.
+- AGI Education Limited · New Zealand Diploma in Health and Wellbeing (Practice/Applied Practice) (Level 5) | b414e946-6947-4d6c-ab38-c82863610dd4 | 2026 $23946 44w | 4f4aceee-6173-4e8b-ac9e-6125e0b7f7c7 | s apply International - $23,946 NZD Includes Compu · Includes CSSF, intake dates do not date tuition.
+- AGI Education Limited · Postgraduate Diploma in Software Testing (Level 8) | ad802d4b-31b0-4cb3-bffa-49c2dad103a8 | 2026 $28688 44w | 06303da4-7f2d-430b-b68d-c9a834d360a1 | Fees : International : $ 28,688 Next intake : TBA · Next intake TBA, no fee year or annual basis.
+- Auckland University of Technology · Postgraduate Certificate in Business Studies (Level 8) | f8ff402b-62bd-4a28-b15c-a9c89742ab8b | 2027 $20300 0.5y | 0348f0bb-af01-43d3-a56d-c29516dac785 | 929.84 (for 60 points) ($20,300 tuition fees + $62 · Tuition for the points indicated, levy separate. No annual unit.
+- Auckland University of Technology · Postgraduate Diploma in Applied Finance (Level 8) | ec7129b6-8fca-4e59-89db-5823b46f639c | 2027 $40600 8m | 8e46ca43-0dda-4489-8832-7731c2709419 | 59.67 (for 120 points) ($40,600 tuition fees + $1, · Tuition for the points indicated, levy separate. No annual unit.
+- Auckland University of Technology · Postgraduate Diploma in Business Administration (Level 8) | 3656d7b6-1c68-4b68-8fe8-54e6c1cb2bc4 | 2026 $43600 8m | 88a20a54-ede9-4139-a861-24ccdcccdb5b | 59.67 (for 120 points) ($43,600 tuition fees + $1, · 120 points, fee year 2026 unproved.
+- Auckland University of Technology · Postgraduate Diploma in Business Management (Level 8) | 72792837-cd38-4dd9-8661-9eaba842cc6f | 2027 $40600 8m | e35f7c97-b5a4-4713-8bf7-9b8331bc9a79 | 59.67 (for 120 points) ($40,600 tuition fees + $1, · Tuition for the points indicated, levy separate. No annual unit.
+- Auckland University of Technology · Postgraduate Diploma in Global Business (Level 8) | 971eb09b-20be-46ad-96e4-c74c676b116a | 2026 $40600 8m | d76987e0-96cf-4750-80cc-1b457ca5864c | 59.67 (for 120 points) ($40,600 tuition fees + $1, · 120 points, fee year 2026 unproved.
+- Auckland University of Technology · Postgraduate Diploma in Marketing (Level 8) | f2e67bd9-d437-41c5-bbc3-142b6dc5f2b4 | 2027 $40600 8m | bd1db9e8-b1a6-4958-8dce-47acc1af3af2 | 59.67 (for 120 points) ($40,600 tuition fees + $1, · Tuition for the points indicated, levy separate. No annual unit.
+- Auckland University of Technology · Postgraduate Diploma in Professional Accounting (Level 8) | a39bf84a-4213-4dc2-be94-6e3d087aa42f | 2027 $40600 8m | 35b3d305-6556-47aa-83d3-b8795027d341 | 59.67 (for 120 points) ($40,600 tuition fees + $1, · Tuition for the points indicated, levy separate. No annual unit.
+- Auckland University of Technology · Postgraduate Diploma in Supply Chain Management (Level 8) | e8d27a41-3fd9-4791-acce-5ec83c2f359b | 2027 $40600 8m | d64d0473-2c98-4d0f-8bd5-1a198de28061 | 59.67 (for 120 points) ($40,600 tuition fees + $1, · Tuition for the points indicated, levy separate. No annual unit.
+- Employment Focus Limited · New Zealand Diploma in Hospitality Management (Level 6) | cf286581-ff91-4314-80cf-6c8394667b3c | 2024 $14000 48w | cea8e733-f477-47ba-be41-d41fee2fc174 | ion Fees: Tuition fee : $14,000 & Material and Res · Hotel management page, $1,500 materials separate, no annual international label.
+- Franklin Institute of Agri-Technology · New Zealand Diploma in Horticulture Production (Level 5) | 3dd98744-ed70-4cb2-a78e-59335a10b14d | 2026 $16100 10w | 8fbb549c-c633-4381-ab39-126785ae9886 | l fee for one year is NZ$16,100/year (includes tui · One year incl. admin and resources vs 10 weeks.
+- Manukau Institute of Technology and Unitec - MIT · New Zealand Certificate in Maritime Operations (Level 4) | e45b1933-0d38-4499-a1d7-51144bb53009 | 2026 $26000 28w | 57dbdd37-adc5-4ab5-9b87-3ac7a5664f7e | nternational fees 2026: $26,000 (approx.) per 120 · Approx. per 120 credits, entire 28-week load.
+- Massey University · Certificate in Business Studies (Level 5) | f8cdabca-179c-48ea-b298-c25858f6062f | 2027 $19620 6m | 75369156-2dc6-4eda-86b8-7f97556a4392 | International students: $19,620 Tuition fees are e · 2027 estimate for full-time study (60 credits), no annual basis.
+- Massey University · Certificate in Creative Arts (Level 5) | 5e19a8e9-ec24-41ae-8c98-cd1a47f44f6d | 2027 $23480 6m | 7168472a-1572-46c3-8df0-cdd21c3597fd | International students: $23,480 Tuition fees are e · 2027 estimate for full-time study (60 credits), no annual basis.
+- Massey University · Graduate Certificate in Emergency Management (Level 7) | e69cb63f-2f23-43b6-b2f5-71b9ac16f126 | 2027 $21790 6m | 21ad179d-8691-4d71-ab96-59275d414150 | International students: $21,790 Tuition fees are e · 2027 estimate for full-time study (60 credits), no annual basis.
+- Massey University · Graduate Certificate in Science and Technology (Level 7) | 20f6d395-8500-404c-ace4-20f76d4e9fdc | 2027 $21790 6m | 721f2ede-9a5a-4c18-be0b-3ce8e9dc0785 | International students: $21,790 – $25,850 Tuition · $21,790–25,850 range for 60 credits.
+- Massey University · Postgraduate Certificate in Business (Level 8) | 1291516d-b77a-45df-b69c-c0677750dcda | 2027 $20520 6m | 17e33961-f0ce-461c-8dab-1888b5874776 | International students: $20,520 Tuition fees are e · 2027 estimate for full-time study (60 credits), no annual basis.
+- Massey University · Postgraduate Certificate in International Development (Level 8) | 88fe22c6-cad8-4501-b638-34ee9f546240 | 2027 $20010 6m | 5eca21ce-9088-492c-bdc6-96bc6f368ffd | International students: $20,010 Tuition fees are e · 2027 estimate for full-time study (60 credits), no annual basis.
+- Media Design School at Strayer Limited · Master of Design (Level 9) | fc78ddba-231b-49eb-8b1a-cbc4cdf7cca2 | 2026 $36112 30w | 6a3226a9-274b-4ca2-b88f-85fa87142dcb | 44.00 NZD International $36,112.00 NZD Admission R · Year 1, tuition year not proved by intake.
+- Media Design School at Strayer Limited · Postgraduate Certificate in Design (Level 8) | db968a99-27a0-4e44-89e5-58b7a8b83e54 | 2026 $18056 15w | b8821a63-2707-47c1-89d2-003dc4623e7c | 72.00 NZD International $18,056.00 NZD Admission R · Year 1, tuition year not proved by intake.
+- Media Design School at Strayer Limited · Postgraduate Diploma in Design (Level 8) | 73f0eca2-476c-471c-8725-0cd72cbb5f9b | 2026 $36112 30w | 37cca28c-d4d3-423f-b011-f1a88ab87f7b | 44.00 NZD International $36,112.00 NZD Admission R · Year 1, tuition year not proved by intake.
+- New Zealand College of Chinese Medicine Limited · New Zealand Certificate in English Language (Academic) (Level 4) | 86782081-0268-4795-8fe7-d33e08632f96 | 2027 $8630 20w | f246a1c2-c4fc-442a-be1e-ed797a56c767 | n Fee per Year (2027) – $8,630 inclusive of GST pe · Academic Level 5 page vs Level 4.
+- New Zealand College of Chinese Medicine Limited · New Zealand Diploma in Wellness and Relaxation Massage (Level 5) | f8076535-d22d-4fc2-9b81-a14c141b8e4d | 2026 $19400 36w | c8f1156e-8b74-4abe-840a-7bc9b1b53ec0 | nternational Students – $19400 inclusive of GST pe · Remedial Massage Level 6 vs Wellness Level 5.
+- New Zealand Management Academies Limited · New Zealand Certificate in Baking (Generalist) (Level 4) | 61f22046-ce40-41b3-ac05-bf8a8917d6f4 | 2026 $22000 35w | 347b3116-0191-4caa-9c88-a92abb04053d | Students Tuition Fees: $22,000 Resource Fees: $2, · Fees International or course costs, annual year not proved.
+- New Zealand Management Academies Limited · New Zealand Certificate in Cookery (Level 4) | 9873a2ff-0f02-4b4b-8e8e-ef8e8d84451e | 2026 $22000 35w | f36d77d4-c9a8-4c5a-9bef-ee54cdddc3c7 | Students Tuition Fees: $22,000 Resource Fee: $2,5 · Fees International or course costs, annual year not proved.
+- New Zealand Management Academies Limited · New Zealand Diploma in Hospitality Management (Level 5) | 4324b966-0461-445d-beb0-c1ccb57c4f2e | 2026 $22000 35w | 8cd2e1ca-c298-4f64-bf28-be302a9320ab | Students Tuition Fees: $22,000 Resource Fees: $2, · Fees International or course costs, annual year not proved.
+- New Zealand Management Academies Limited · New Zealand Diploma in Hospitality Management (Level 6) | 9fb4480e-2ea9-4a9e-beee-3a7c809086bf | 2026 $22000 40w | e30ed6c6-8884-46fc-ae93-2cdf5b38cbf8 | Students Tuition Fees: $22,000 Resource Fees: $2, · Fees International or course costs, annual year not proved.
+- New Zealand Management Academies Limited · New Zealand Diploma in Sport, Recreation and Exercise (Level 5) | 836c0f53-8b5a-4610-86fe-91202a50e1f9 | 2026 $23100 40w | 2bc5de0a-4909-49b4-ac84-d32f814b86e3 | l Students Tuition Fee: $23,100 Resource Fee: $2,5 · Fees International or course costs, annual year not proved.
+- New Zealand Management Academies Limited · New Zealand Diploma in Sport, Recreation and Exercise (Level 6) | 98059197-46eb-4a14-935b-a8996e14b4e1 | 2026 $23100 40w | 4ccce652-f9cb-455a-a201-f03828517951 | l Students Tuition Fee: $23,100 Resource and Enrol · Fees International or course costs, annual year not proved.
+- New Zealand School of Education Limited · Graduate Diploma in Teaching (Primary) (Level 7) | 2331e2e2-70a2-4e05-9e6c-235ba4996533 | 2026 $35500 40w | c236caa5-5eb7-4dca-b214-934f38622bc2 | t Fees International NZD$35,500 International Meri · Fees International or course costs, annual year not proved.
+- New Zealand School of Education Limited · Graduate Diploma in Teaching (Secondary) (Level 7) | 03c07e0b-9dca-4bc4-b15b-9bf6980483d8 | 2026 $35500 40w | e4877b89-f9f7-4290-bf34-8a70b92fc739 | t Fees International NZD$35,500 International Meri · Fees International or course costs, annual year not proved.
+- New Zealand School of Education Limited · New Zealand Certificate in Health and Wellbeing (Social and Community Services) (Level 4) | 0abeaf2c-51f5-4289-84b1-0939a17ba215 | 2026 $18900 40w | 119a45e3-d7ca-4640-972b-1c1437181a39 | uest Fees International $18,900 NZD One in four Ne · Fees International or course costs, annual year not proved.
+- NorthTec · New Zealand Certificate in Cookery (Level 3) | 246fdf29-a167-447b-9c28-d4520f85f8dd | 2025 $13000 19w | fac1c1a5-b2c7-4884-afba-c9103b80ff9f | 6)* International Fees: $13,000 + CSSF levy ($2.50 · “This programme is not open to international students.”
+- NorthTec · New Zealand Certificate in Study and Employment Pathways (Level 3) | 328d58f0-f994-4833-8574-fe309890ec18 | 2025 $13000 19w | 712df079-b90b-44e5-9693-94e6ef4d4978 | 6)* International Fees: $13,000 + CSSF levy ($2.50 · “This programme is not open to international students.”
+- NorthTec · New Zealand Certificate in Study and Employment Pathways (Level 4) | efe0144b-8f30-4d25-a6a7-0fa18c9793b8 | 2025 $13000 19w | f3d95928-dd8f-41b5-8838-f1b301129512 | 6)* International Fees: $13,000 + CSSF levy ($2.50 · “This programme is not open to international students.”
+- NorthTec · New Zealand Diploma in Environmental Management (Level 5) | 2bed0a60-d26e-4821-83c8-d9130bf7b1fb | 2025 $26000 40w | 48b7f0c2-d3c7-4791-8371-d402016acd4f | 6)* International Fees: $26,000 + CSSF levy ($2.50 · “This programme is not open to international students.”
+- NorthTec · New Zealand Diploma in Environmental Management (Level 6) | 8961e8d9-96ab-4de8-8ab7-7d4fbc03cf62 | 2025 $26000 40w | c68d1e61-b9a4-4390-9fc6-e28ae60cb32e | 6)* International Fees: $26,000 + CSSF levy ($2.50 · “This programme is not open to international students.”
+- NorthTec · New Zealand Diploma in Sport, Recreation and Exercise (Level 5) | 85fb1ae9-e531-4091-a427-298925029098 | 2026 $26000 40w | fc0f37ac-981d-48cd-acd8-c4a8b9c19c92 | * * International Fees: $26,000 + CSSF levy ($2.50 · “This programme is not open to international students.” $26,000 is 2025, $26,572 in 2026.
+- NorthTec · New Zealand Diploma in Sport, Recreation and Exercise (Level 6) | 88dfdc74-befb-4718-be98-669b410c90df | 2025 $26000 40w | 393283bb-7f8d-49ca-9dee-300b2d871e53 | 6)* International Fees: $26,000 + CSSF levy ($2.50 · “This programme is not open to international students.”
+- Servilles Academy Limited · New Zealand Certificate in Commercial Barbering (Level 4) | 3fb5b5a7-b0c8-422a-a05a-be90a15e6fa7 | 2026 $17500 34w | 045f2de3-6ccc-46d3-a4ce-0caeb6c79b31 | ational student fees: $($17,500 Fees+ $1,000 kit) · Course fees plus $1,000 kit, annual year not shown.
+- Servilles Academy Limited · New Zealand Certificate in Hairdressing (Professional Stylist) (Level 4) | bccab74a-6fc1-4600-9aad-61c2c67123ed | 2026 $17500 34w | 5d4b2178-7a39-45fb-84cb-c5ad811e06ec | nt total fees: $18,500 ($17,500 fees + $1,000 kit) · Course fees plus $1,000 kit, annual year not shown.
+- Servilles Academy Limited · New Zealand Certificate in Makeup Artistry and Hairstyling (Level 4) | 63ac0452-415a-40f3-9cd8-95f898a03c5b | 2026 $16000 34w | 6b9c797f-3f4a-4637-b76a-655828ba4660 | nt total fees: $17,000 ($16,000 fees + $1,000 kit) · Course fees plus $1,000 kit, annual year not shown.
+- Tai Poutini Polytechnic · New Zealand Certificate in Arts and Design (Level 3) | 7f945b3d-f26c-489b-94a8-1b8cf49139b8 | 2026 $12500 20w | 36716889-0b0d-4d45-ba99-41625ccbd781 | Level 3 Credits 60 Fees $12,500* &ast;Approximate · 20 weeks, “Approximate full qualification tuition fee”.
+- Tai Poutini Polytechnic · New Zealand Certificate in Arts and Design (Level 4) | bf0d1174-45ec-4525-b4a9-723636cf7399 | 2026 $12500 20w | f84fe7ff-df68-436c-9c09-a397483561f0 | Level 4 Credits 60 Fees $12,500* &ast;Approximate · 20 weeks, “Approximate full qualification tuition fee”.
+- Toi Ohomai Institute of Technology · New Zealand Certificate in Health and Wellbeing (Advanced Care and Support) (Level 4) | 9bf37070-df55-4681-be1f-ab72f99eb99b | 2027 $27360 36w | 1c64adcc-8a1e-4694-8d11-5c8c56eddfe9 | are-and-support-level-4) $27,360 Feb 2027 [New Zea · Advanced Care, $27,360 Feb 2027, intake only.
+- Universal College of Learning (UCOL) · New Zealand Diploma in Early Childhood Education and Care (Level 5) | 8bd87ed4-5dcd-4739-a61f-4008c5afd87d | 2027 $27982 41w | c079bb67-7513-4838-ae82-210be1a7b858 | 6.00 International Fees $27,982.00 Application For · International Fees, no annual year.
+- University of Auckland · Postgraduate Certificate in Applied Finance (Level 8) | b683e16b-f4c6-4035-b0f1-4fa459f0d1a8 | 2026 $22942 0.5y | 2e428bbf-3795-499a-8677-c160d191111b | nternational students NZ$22,942 * Fees are set in · “open to domestic students only”.
+- University of Auckland · Postgraduate Certificate in Business Analytics (Level 8) | df94534a-eb2a-4ab9-8ca2-db9c54566d3b | 2026 $25052.4 0.5y | 89ed6f33-dc3a-4165-972a-dc45967c4658 | nternational students NZ$25,052.40 * Fees are set · “open to domestic students only”.
+- University of Auckland · Postgraduate Certificate in Commerce (Level 8) | 69cfe4f8-b156-49ee-a12e-9ef4ad0c9bd8 | 2026 $23837 0.5y | bf748a49-e8eb-440e-8a8e-04b5c6a569b8 | Student Annual Fees NZ$ 23,837.00 - $ 24,298.00 F · 2026 annual range $23,837–24,298.
+- University of Auckland · Postgraduate Certificate in Information Technology (Level 8) | d4f9ffae-f80d-4160-9562-bae6df08edfe | 2026 $27607 0.5y | a638faea-0bfc-4043-9b66-f45c4abc301d | nternational students NZ$27,607 – $27,742 * Fees a · 2026 annual range $27,607–27,742.
+- University of Waikato · Certificate of Attainment in English Language (Level 3) | cfc1b310-40cb-4fef-9f60-750412a1bec4 | 2026 $6804 10w | 539d533d-77c2-4405-a946-64e4c92d778d | rt dates International: $6,804 per year Why study · Per year but year unproved.
+- University of Waikato · Graduate Certificate (Level 7) | 8030720c-2a88-4348-aafa-4c2ff9d59687 | 2026 $20675 0.5y | 08077e02-538f-4eed-8754-0e40bca6a78d | er year, International: $20,675 approx per year Wh · Per year but year unproved.
+- University of Waikato · Postgraduate Certificate (Level 8) | 95de79bf-c493-406a-a2e4-1e2950d40f32 | 2026 $20780 0.5y | 5a91aea3-d949-4366-bc03-f790c00ea191 | B (July) International: $20,780 - $26,481 per year · $20,780–26,481 per year, range.
+- Waikato School of Hairdressing Limited · New Zealand Certificate in Commercial Barbering (Level 4) | 7c88addb-b62c-4fa9-858f-e8d1456bc7fc | 2026 $9314 34w | cd0e6d54-79cc-4f6e-a219-f3a3aac9a6c2 | eks Cost Tuition Fees : $9,314.00 Click here for a · Tuition Fees, international year and basis unproved.
+- Waikato School of Hairdressing Limited · New Zealand Certificate in Makeup Artistry and Hairstyling (Level 4) | 976da9b8-f0b7-40e5-835d-50219b9da625 | 2026 $10115.58 34w | 402ddea2-3162-459e-a699-d6468af9b14c | eks Cost Tuition Fees : $10,115.58 Click here for · Tuition Fees, international year and basis unproved.
+- Waikato School of Hairdressing Limited · New Zealand Certificate in Skin Care and Cosmetics (Level 3) | 2bf0fc4e-b68b-4834-b3a8-5e9ada797b10 | 2026 $8533 15w | 0832e0f9-9db3-4235-8155-e3f74e3870f1 | ime Cost Tuition Fees : $8,533.00 Click here for a · Tuition Fees, international year and basis unproved.
+- Western Institute of Technology at Taranaki (WITT) · New Zealand Certificate in Study and Employment Pathways (Level 4) | 727c578b-9b09-4efe-ba22-90298e2d9306 | 2027 $11971 1s | f193c9ce-3d74-4897-95bb-9be81fd79ce7 | 1.00 International Fees $11,971.00* Post Study Wor · One semester, fee year not proved by intake.
+- Yoobee Colleges Limited · Master of Business Informatics (Business Analytics, Healthcare Informatics) (Level 9) | b7e3922e-ed2b-4f21-82ac-2684c12c7644 | 2026 $40700 45w | 0d63202c-fcff-4b59-95ca-5e3b22cbbe03 | students Tuition Fees: $40,700 (NZD) Resource Fee · International Tuition Fees, no annual period or clear price year.
+- Yoobee Colleges Limited · Master of Management (Level 9) | f633423a-b6a8-4082-921c-6ebaee13d9b6 | 2026 $41800 45w | dc5b3fb1-26a3-4897-a422-39abc1a19787 | students Tuition Fees: $ 41,800 (NZD) Resource Fee · International Tuition Fees, no annual period or clear price year.
+- Yoobee Colleges Limited · Master of Software Engineering (Level 9) | af3e50f7-09c8-44e2-869a-6a67781033f0 | 2026 $41800 45w | ca269121-ddc0-4977-9829-6812d4a190a2 | students Tuition Fees: $41,800 (NZD) Resource Fee · International Tuition Fees, no annual period or clear price year.
+- Yoobee Colleges Limited · New Zealand Diploma in Animation (Level 5) | c8633a5f-daff-4487-b7c6-1fc4665f10a7 | 2026 $27300 40w | ab50c571-60e8-477f-a76b-f061148c4cd0 | students Tuition Fees: $27,300 (NZD) Resource Fee · International Tuition Fees, no annual period or clear price year.
+- Yoobee Colleges Limited · New Zealand Diploma in Screen Production (Level 5) | 1fd1b97a-b546-44bf-ae6f-2a42c8a37694 | 2026 $27300 40w | 6effeca6-190f-44fc-ac5c-3ee8af830a6e | students Tuition Fees: $27,300 (NZD) Resource Fee · International Tuition Fees, no annual period or clear price year.
+
+**V4 PASS (26) · annual label only**
+
+- Ara Institute of Canterbury · New Zealand Certificate in Business (Administration and Technology) (Level 3) | de9a6b9e-cde7-4716-aff2-1a7552fe5f9e | 2026 $13286 19w | fdf83986-b1b8-43f2-9ee1-2ca7a7740fc5 | year International Fee $13,286 per year Indicativ · Fees for 2026, International Fee per year.
+- Ara Institute of Canterbury · New Zealand Certificate in Digital Media and Design (Level 4) | 38bfd25e-1c96-4558-b5af-49e7f2b3ad33 | 2026 $26572 19w | 5f18215a-5a40-4769-9ded-64f7cdd1fa23 | year International Fee $26,572 per year Indicativ · Fees for 2026, International Fee per year.
+- Ara Institute of Canterbury · New Zealand Certificate in Information Technology Essentials (Level 4) | 705252a8-cf93-4524-9038-efd4cc83f0c9 | 2026 $13286 19w | 6435f694-cb04-4671-aac1-6e5dc80374fa | year International Fee $13,286 per year Indicativ · Fees for 2026, International Fee per year.
+- Ara Institute of Canterbury · New Zealand Certificate in Study and Employment Pathways (Level 3) | 13e95b30-6abe-4cd5-8dfd-d2a490f8cb51 | 2026 $13286 19w | 45c7224e-53d5-4835-a631-17b25f3df92f | year International Fee $13,286 per year Indicativ · Fees for 2026, International Fee per year.
+- Ara Institute of Canterbury · Postgraduate Certificate in Applied Management (Level 8) | 0e55dafe-d8a5-4dc6-b688-bf90cca257b6 | 2027 $15271 26w | 1045b164-c657-4f8a-b26f-e5a437846f0d | months Feb/Apr/Jul/Oct $15,271 6.5 6.0 6.0 6.0 6. · International Mini Guide 2027, indicative tuition NZ$ per year, 6 months.
+- University of Auckland · Certificate in Arts (Level 5) | 682e8c47-3367-4145-877c-00ccb5fae879 | 2026 $24067 0.5y | dfd04356-3136-4dbd-be71-95c70741eafb | udent Annual Fees <p>NZ$ 24,067.00</p> Fees Discla · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Aerospace Engineering (Level 8) | 003f5d2f-c05d-4e89-bfd7-585301a6c7e8 | 2026 $27742 0.5y | 9adc06cd-25d3-43c6-bdce-7708fcc6ea67 | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Artificial Intelligence (Level 8) | 1258c65e-b793-4659-9a48-752914783359 | 2026 $27743 0.5y | e6b6b82c-0fe4-4e11-840c-e68c0bd59595 | nternational students NZ$27,743 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Civil Engineering (Level 8) | e7721699-ee83-47f9-9cf7-eed5d0938b73 | 2026 $27742 0.5y | 4d8569a3-ef6f-4bd9-8177-b57d561658b5 | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Clinical Education (Level 8) | b21ba604-6154-4bae-acb1-fed3cdd99f58 | 2026 $27607 0.5y | b70588dc-6d2a-4c35-a4a4-1cc5f5a53f69 | nternational students NZ$27,607 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Earthquake Engineering (Level 8) | a7198154-a1c0-4ea8-b1b4-6a2fcd4f8b2f | 2026 $27742 0.5y | c8091804-69bd-42d1-8ac1-de81245b5559 | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Education (Level 8) | b0eb7e7e-a2fd-4a22-8a38-00149f5c6723 | 2026 $21837 0.5y | 68a210d1-4f48-4804-8d54-f4ea7330df21 | nternational students NZ$21,837 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Engineering (Level 8) | 0a1ee37f-3979-4397-b148-c8033c9024dd | 2026 $27742 0.5y | a67029ea-8da0-435a-83da-41d59703d5ce | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Engineering Project Management (Level 8) | 321ea83f-803b-45c3-9edc-2ab496e9a525 | 2026 $27742 0.5y | dafc461d-e25f-42d0-9b5b-de2ee5193dc0 | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Fine Arts (Level 8) | 5e67867a-9a9b-4249-805d-e122bd804852 | 2026 $26422 0.5y | 4201e2f6-289a-4af8-9b00-414af3bedb40 | nternational students NZ$26,422 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Geothermal Energy Technology (Level 8) | 458c6067-debb-4b34-8288-615f43cc2c8d | 2026 $34103 0.5y | ecd412a8-42d7-4ff5-b1fc-4782b3984be8 | nternational students NZ$34,103 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Law (Level 8) | 3d0079ea-22f8-494d-be9e-1ebcb9e1e7f5 | 2026 $24298 0.5y | 05675a7f-9f3e-4a57-893a-9e0808ce1163 | nternational students NZ$24,298 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Mathematical Modelling (Level 8) | 0aeed7e5-7a40-4689-a4dc-f5df514ad329 | 2026 $27742 0.5y | f0bea0b9-55b3-4dad-9a6e-aeca38d7a3a7 | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Medical Engineering (Level 8) | 9a3e3f08-1a71-4230-ae43-07e842f0345d | 2026 $27742 0.5y | 1d89f9c4-0401-4a30-a796-dd42b372d9f3 | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Music (Level 8) | 009bfc8c-e530-4d01-972e-d7c66b5e67b9 | 2026 $23611 0.5y | 55af1d4e-65f7-41fe-a0e1-5566c84c06d1 | nternational students NZ$23,611 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Operations Research and Analytics (Level 8) | 547341bf-bbbb-4df3-96ee-be55191e4026 | 2026 $27742 0.5y | 14b3b664-8cda-4a26-b559-3032fca0d1fd | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Auckland · Postgraduate Certificate in Robotics and Automation Engineering (Level 8) | 599cfb1e-8b9f-4c59-a476-cd86110da71f | 2026 $27742 0.5y | fbd85c38-2a8a-46b3-9334-07b353311622 | nternational students NZ$27,742 * Fees are set in · 2026 annual international figure only.
+- University of Otago · Postgraduate Certificate in Business (Level 8) | df06e1e4-f56d-473d-b602-940819276bf6 | 2027 $21775 5m | c7e39c80-e8a5-46b4-b3fb-ae768803e649 | n-business) (PGCertBus) $21,775 60 1 semester full · Annual fees 2027, NZ$ per year, 60 points.
+- University of Otago · Postgraduate Certificate in Health Sciences (Level 8) | 9e8fdb9b-0a5d-47db-8a06-14e55c57e41e | 2027 $27300 1s | 0ca9d206-e03e-4384-abb0-820676b7f7b8 | ciences) (PGCertHealSc) $27,300 60 0.5 S1, S2 [Pos · Annual fees 2027, NZ$ per year, 60 points.
+- University of Otago · Postgraduate Certificate in Public Health (Level 8) | e5da48ba-58e8-4077-bef5-2acb0ed31e29 | 2027 $27615 1s | 0ca9d206-e03e-4384-abb0-820676b7f7b8 | ublic-health) (PGCertPH) $27,615 60 0.5 S1, Apr, S · Annual fees 2027, NZ$ per year, 60 points.
+- University of Otago · Postgraduate Certificate in Science Communication (Level 8) | f2814833-1255-4f82-b013-3639dcf6f8f5 | 2027 $13560 1s | e0d18aca-bf1b-4bd8-bc36-45e02b52b19d | 0 International 2027 NZ $13,560 Please note: The y · Estimated annual tuition fees, international 2027, one semester.
+
+### V5 · Canada · 280 courses, 1,087 rows, 116 cited copies
+
+All active descriptions and supporting quotations checked on their actual hash-matched page_text_v1 copies. All courses unpublished. The policy group accounts for the listed 192. There are also 88 direct programme records. Each of these 88 appears in full after whitespace normalisation. Camosun prints “Open to International Yes” between the page title and requirements, CNA “International Applications: OPEN”, Sheridan “International Available”. Camosun blocks end before proof instructions or the calendar, CNA before Courses, Sheridan before Applicant selection. PASS is for academic entry on that cited copy only, not a current offer, English decision, selection result or other programme on the page. V1b and V1d offer exceptions carried forward only where the latest snapshot ID still matches. No new job, switch or publication.
+
+**COORD-S1 · V5 direct HOLD (5)** · Course | entry row | cited copy | live section start and end, then exception
+
+- Camosun College · Certified Dental Assistant Certificate | 04d686e3-7edd-4af5-8ef0-48f882da8a9c | 89cdca06-ac92-4503-a111-51662d7d9b2c | One of: C in English 12 C in Engli … 2 graduation or equivalent Newer 25f50c20 closed per V1b. No current offer inferred.
+- College of the North Atlantic · Mechanical Engineering Technology (Manufacturing) Co-op | 1157b8e3-14a4-4cb2-b104-96f1d4ce1271 | 182c20f5-399d-4d25-ae11-ea7fe35d11eb | Eligibility for admission to an En … English Proficiency . cy . Stray “cy .” after English Proficiency.
+- Sheridan College · Massage Therapy | 021d6798-e1e8-4f49-b0cc-d2126cbf098c | afe4f1e7-5218-4a27-9201-61b9c3a9536b | Ontario Secondary School Diploma o … ademic Upgrading program . Separate bridging route starts “Graduates with a Sheridan degree”. Keep distinct.
+- Sheridan College · Cloud Security | 86f6537d-0b7f-4020-80cd-43901b41ca9b | ac1fc25d-5cb4-44f4-aac1-7e74a9999fef | Postsecondary diploma, advanced di … d on a case-by-case basis. Latest 06bcf534 lost the international offer per V1d.
+- Sheridan College · Internet of Things and Machine Intelligence | ccbfce81-7aaa-48c6-9cf5-b19e5a4bf192 | 353a7320-6ae6-4296-8ce8-0e050768a102 | Postsecondary diploma, advanced di … d on a case-by-case basis. After selection, “Individual applicants outside of the fields identified” can qualify through academic achievement and related work. Missing from live text.
+
+### V5 · HOLD for course-page scope · 192 courses, 999 rows
+
+The row ID prefixes below are unique in this set. Each entry maps row / stored copy / live supporting words. All 999 exact quotes located after whitespace normalisation. Country or programme policy is not the full course page. Keep policy conditions in their own scope. Carleton descriptions add route labels to source quotations.
+
+```text
+E0 af6d7284-81ed-4ac2-8253-a1cd876255c1 international-applicants
+E1 1713bc30-21d0-4e0b-9949-0ddcba1cbde8 international-applicants
+E2 24ae765c-f5f8-4725-a34c-d85c18997a76 international-applicants
+E3 5bb2591b-1ee6-4867-aae0-bbd432e92d8d international-applicants
+E4 6bf090ab-41a5-4525-a9b6-a3a66a486747 international-applicants
+E5 9ef03975-6e1d-40f4-bb98-7b9a5a6afbf6 international-applicants
+E6 8488a25e-ab96-4ed7-8b4e-d35685c13f73 united-states-high-school-students
+E7 bdeb2f24-ae52-4471-a8af-4b11b3f0d874 international-applicants
+E8 54b6e399-705a-4b67-a4ac-a7268b35cb27 international-applicants
+E9 ea57a92b-47ba-4315-82e6-a3c74ac9eaf1 international-applicants
+E10 9c998473-ca75-4962-8ee4-1e7526d07b10 international-applicants
+E11 bfe9d284-3e6b-44e2-ada5-6b73043c5e08 international-applicants
+E12 4e1f3fa3-ec10-4357-80cc-6c4b67f5f09a international-applicants
+E13 73b95abd-3b47-4693-b7b0-6ba1513b9269 international-applicants
+E14 c3f168f6-1fdb-486d-bd3a-17141660eac5 international-applicants
+E15 b8be59f3-1548-435f-b1e2-bda04d0d887c international-applicants
+E16 42b5321d-e11b-46bd-96d3-5de53eb6f7b8 united-states-high-school-students
+E17 75c6bcb4-4d13-410b-98fa-157288592e58 international-applicants
+E18 fde06ec9-fbaf-48a9-8d47-bfe6f531790c international-post-secondary
+E19 78f57af2-f71c-4d78-8822-9010abeaea57 international-applicants
+E20 3c22365d-c226-4fa4-b016-d32f4c6b615f international-baccalaureate-students
+E21 97d9c1c7-88ef-486e-94aa-f0ce84ef361e additional-admission-requirements
+E22 3284140d-2e22-4007-9f31-d7e1702302ca united-states-high-school-students
+E23 6e24c432-bdb4-4b90-a80c-2312ea893e7e united-states
+E24 f1e2db23-67b7-4f85-acb7-ffdabfc56d15 international-baccalaureat
+E25 5dc3276e-919a-42c2-bbbb-b86785bb4cd0 british-pattern-education-advanced-levels
+E26 bcad190f-c3f2-48a2-9872-023a7f76e13f french-baccalaureat
+E27 90a1a075-ca94-4a33-828d-201721735836 aruba.html
+
+Q0 Global and International Studies (BGInS) Required Courses English
+Q1 Global and International Studies (BGInS) Required Courses Anglais/Français
+Q2 Global and International Studies (BGInS) Required Courses English XII
+Q3 Global and International Studies (BGInS) Required Courses SL or HL English
+Q4 Global and International Studies (BGInS) Required Courses CAPE English (or CSEC English with a grade of II or better)
+Q5 Global and International Studies (BGInS) Required Courses A or AS level English
+Q6 Communication and Media Studies (BCoMS) Required Courses English
+Q7 Communication and Media Studies (BCoMS) Required Courses SL or HL English
+Q8 Communication and Media Studies (BCoMS) Required Courses CAPE English (or CSEC English with a grade of II or better)
+Q9 Communication and Media Studies (BCoMS) Required Courses English XII
+Q10 Communication and Media Studies (BCoMS) Required Courses Anglais/Français
+Q11 Communication and Media Studies (BCoMS) Required Courses A or AS level English
+Q12 In addition to submitting a regular application, applicants to undergraduate programs in Architectural Studies, Industrial Design, Nursing, Music and Social Work are required to submit additional admission material.
+Q13 Commerce (Business) (BCom) Required Courses English Pre-Calculus
+Q14 Students with an admissions average below 80% who wish to be considered for the Bachelor of Humanities should contact Admissions Services for details on how to submit additional documentation in support of their application.
+Q15 Arts (QA) Grade 12 English (two terms).
+Q16 Complete the full IB Diploma with passes in six subjects with three at the Higher Level, no mark lower than 3, and a minimum grade total of 28 (excluding bonus points).
+Q17 Arts (QA) English.
+Q18 A minimum of five subjects, three of which must be at the GCE Advanced Levels (excluding the General Paper) and two GCSE/IGCSE Level subjects.
+Q19 Grade 12 graduation with a minimum admission GPA of B- based on four senior level academic courses from an accredited high school.
+Q20 Grades at the GCSE/IGCSE level must be C or 4 or higher.
+Q21 Completion of the Baccalauréat du Second Degré program.
+Q22 Arts (QA) English at the GCSE or IGCSE Level.
+Q23 Arts (QA) Anglais/Français.
+Q24 Computing (QD) English and Mathematics. Please Note: Mathematics Applications and Interpretations SL is not an acceptable prerequisite.
+Q25 Computing (QD) Mathematics at the Advanced Level and two other Advanced Levels. English at the GCSE/IGCSE Level.
+Q26 Computing (QD) Spécialité Mathématiques in première and terminale.
+Q27 Computing (QD) Grade 12 English (two terms), four full-year courses in Mathematics. Calculus is recommended.
+Q28 Music (QM) Anglais/Français. Personal audition, interview and theory test.
+Q29 Music (QM) Grade 12 English (two terms). Personal audition, interview and theory test.
+Q30 Music (QM) English at the GCSE/IGCSE Level. Personal audition, interview and theory test.
+Q31 Music (QM) English. Personal audition, interview and theory test.
+Q32 Science Required courses Math Science (Any)
+Q33 Management & Organizational Studies Required Courses Math
+Q34 Medical Sciences Required Courses Biology Chemistry Math
+Q35 Computer Science Required Courses Math Science (Any)
+Q36 Health Sciences Required Courses Biology Math
+Q37 Kinesiology Required Courses Biology
+
+Carleton University
+
+Global Media and Communication: Bachelor of Global and International Studies (BGInS) · 2aa3d318/E0/Q0 335ac2ca/E1/Q1 3c7fff8a/E2/Q2 53ef9f19/E3/Q3 76ebcd4f/E4/Q0 8516d2ae/E5/Q0 a2cfbe8b/E6/Q0 b0b53e93/E7/Q4 dbb08f06/E8/Q5
+Communication and Media Studies: Bachelor of Communication and Media Studies (BCoMS) · 364167a8/E9/Q6 516ed985/E10/Q6 52190d33/E11/Q7 59449535/E12/Q8 6218dfba/E13/Q6 7a38b4c1/E14/Q9 99cc8e55/E15/Q6 a22cc210/E16/Q6 a2f60f20/E17/Q10 b27bd8b8/E18/Q6 b4d46315/E19/Q11 e0c249de/E20/Q7
+Music: Bachelor of Music (BMus) · 46db93c9/E21/Q12
+Accounting: Bachelor of Commerce (BCom) · 4f026ba1/E22/Q13
+Industrial Design (BID) · f2ac1067/E21/Q12
+Architectural Studies: Bachelor of Architectural Studies (BAS) · 3d193891/E21/Q12
+Nursing with RN Prescribing: Bachelor of Science in Nursing (BScN) · 35389639/E21/Q12
+Social Work: Bachelor of Social Work (BSW) · b6586445/E21/Q12
+Humanities (Great Books) (includes HUMS-Biology): Bachelor of Humanities (BHum) · e3ef49e1/E21/Q14
+
+Queen’s University
+
+Black Studies: Bachelor of Arts · 0a1873fa/E23/Q15 0d489a8c/E24/Q16 1cba3a01/E24/Q17 53b8186e/E25/Q18 642d478f/E23/Q19 8da3fe38/E25/Q20 e41a627d/E26/Q21 f0971ffd/E25/Q22 f678a01e/E26/Q23
+Gender Studies: Bachelor of Arts (Honours) · 0f0e4633/E23/Q15 37214ecf/E24/Q16 51e67761/E24/Q17 5a25e9f2/E23/Q19 7fbc96b1/E26/Q23 906d9005/E25/Q20 a0363319/E25/Q22 dacffb76/E25/Q18 ede9fd11/E26/Q21
+Music: Bachelor of Arts (Honours) · 11aaf923/E25/Q20 6aff1908/E26/Q21 85b38178/E25/Q18 9102cd83/E23/Q19 92ffb976/E25/Q22 9fc2265e/E24/Q17 c3d163a7/E26/Q23 de074325/E23/Q15 e9323640/E24/Q16
+Politics, Philosophy, and Economics: Bachelor of Arts (Honours) · 15ac0f93/E24/Q16 28e562e2/E23/Q19 4383fa1b/E25/Q20 451208c8/E26/Q23 507f210d/E24/Q17 50e11d1b/E26/Q21 9b0d9e9d/E23/Q15 a04af277/E25/Q22 e59b3752/E25/Q18
+Cognitive Science: Bachelor of Computing (Honours) · 0ef529cd/E25/Q20 3327963c/E26/Q21 5440487d/E24/Q24 5b2decb2/E24/Q16 7166adef/E23/Q19 951f7d0d/E25/Q25 9adf39af/E26/Q26 a4b6242a/E23/Q27 eb757a28/E25/Q18
+Sociology: Bachelor of Arts · 2013d987/E24/Q16 224a6866/E26/Q23 5df8f79b/E25/Q20 6bba040f/E23/Q19 8c2a5e09/E26/Q21 bc25b3dc/E25/Q22 d29f0b29/E24/Q17 d724900b/E23/Q15 e375c33c/E25/Q18
+Liberal Studies: Bachelor of Arts · 11c144f3/E23/Q19 12a50bce/E24/Q16 214a2f0e/E24/Q17 34c9c62f/E25/Q22 44308364/E26/Q23 a01030e2/E23/Q15 a4a727ca/E25/Q20 a610a53e/E25/Q18 d5752593/E26/Q21
+Physics: Bachelor of Arts · 01eec56e/E25/Q22 0a01c362/E26/Q21 0aed1106/E23/Q15 31691b21/E23/Q19 4408bee2/E25/Q20 660cd8e5/E25/Q18 6ec770a5/E24/Q16 9be5e546/E26/Q23 bb6397f6/E24/Q17
+Political Studies: Bachelor of Arts (Honours) · 1c5002ac/E25/Q22 7fb9d671/E25/Q18 9a74b7c0/E26/Q21 a399b239/E26/Q23 a9c29b89/E24/Q17 d5ff793d/E24/Q16 e1063ac3/E23/Q19 e9cfed35/E23/Q15 f51a3d03/E25/Q20
+Gender Studies: Bachelor of Arts · 0d2659d9/E26/Q23 1dbfeede/E23/Q19 202c06f5/E25/Q18 4f80f473/E25/Q20 5980b3ed/E24/Q17 7fc57473/E23/Q15 9e0446e6/E25/Q22 9e065e03/E24/Q16 b949943a/E26/Q21
+Religious Studies: Bachelor of Arts · 01f641f5/E23/Q15 777f274e/E25/Q20 a3bf5b82/E23/Q19 b440e3bc/E25/Q22 bad2ae17/E24/Q16 ca48772b/E24/Q17 d8fcd1dd/E26/Q23 dd00b64a/E26/Q21 e60c915b/E25/Q18
+Biology: Bachelor of Science · 2867ee0d/E25/Q18 3faa478c/E25/Q20 525b1cbe/E24/Q16 87b739c0/E26/Q21 e5b70e06/E23/Q19
+Indigenous Knowledges and Perspectives: Bachelor of Arts (Honours) · 0a283778/E23/Q15 2111611d/E25/Q18 4ac4b5f7/E24/Q16 5aa25a61/E24/Q17 67336669/E23/Q19 678d0092/E25/Q20 8d464bf7/E25/Q22 cbb7927b/E26/Q21 ed3be0e8/E26/Q23
+Languages, Literatures, and Cultures: Bachelor of Arts (Honours) · 2983b5c4/E26/Q23 2b427f11/E24/Q16 7a6ea7a4/E25/Q18 9c26354f/E24/Q17 9d8b8577/E23/Q15 b39e17ec/E25/Q22 d4f649eb/E23/Q19 e9f2a56c/E25/Q20 ef5ec1f0/E26/Q21
+Film and Media: Bachelor of Arts · 40d32a9c/E26/Q21 5900ec8e/E23/Q15 7b82925b/E26/Q23 884482a4/E23/Q19 90a6244a/E24/Q17 c14eae86/E24/Q16 d24e1198/E25/Q18 d5e82dd6/E25/Q22 f637c81a/E25/Q20
+Music Theatre: Bachelor of Music Theatre · 702ec011/E23/Q19 75549371/E26/Q21 b4912ed6/E25/Q18 b5ec0160/E25/Q20 f601dadf/E24/Q16
+Religious Studies: Bachelor of Arts (Honours) · 3243b7f2/E23/Q15 4658416f/E25/Q18 99178c81/E26/Q21 9d5f6ed0/E25/Q22 a90d4047/E23/Q19 bf02cda5/E25/Q20 d085c513/E24/Q16 dd1ef09a/E26/Q23 eba41aa8/E24/Q17
+Drama: Bachelor of Arts · 0484f3d1/E23/Q19 17ee10d7/E25/Q20 67f98ca0/E26/Q23 88cb10d0/E24/Q17 9c7692d9/E25/Q18 c245073c/E24/Q16 d5e8f28b/E26/Q21 dfdb33c0/E25/Q22 fbd7b13c/E23/Q15
+Italian: Bachelor of Arts (Honours) · 382455f8/E24/Q17 38be3e5b/E26/Q21 563bc509/E24/Q16 6a942153/E26/Q23 6ed73d2d/E23/Q19 a427a624/E25/Q20 a625a315/E25/Q22 bda6f33e/E23/Q15 db7321bc/E25/Q18
+Hispanic Studies: Bachelor of Arts (Honours) · 389c33d2/E24/Q17 47ac7a59/E25/Q22 56a6aaf2/E25/Q18 a447b996/E23/Q15 b0abb377/E23/Q19 b681c7ea/E26/Q21 cdcd68cf/E24/Q16 d7e5087c/E26/Q23 effbf121/E25/Q20
+Art History: Bachelor of Arts · 03158e69/E25/Q20 3c0d4f16/E26/Q23 52e36d85/E25/Q18 86bd2dc3/E25/Q22 982aa784/E26/Q21 ca88f911/E23/Q15 e0b48720/E24/Q16 f6699d1d/E23/Q19 fa972ab8/E24/Q17
+Latin: Bachelor of Arts (Honours) · 2fc3e4df/E26/Q21 543dc164/E25/Q20 6055ab83/E24/Q16 6469b24a/E23/Q19 68df6490/E25/Q18 917b1914/E25/Q22 a2a20b03/E26/Q23 d73ec083/E24/Q17 ddb009f0/E23/Q15
+Statistics: Bachelor of Arts · 0e675287/E25/Q18 8634488e/E25/Q22 8b87c459/E24/Q16 adff8642/E23/Q19 b4f48750/E26/Q23 bff4eb5a/E23/Q15 c49e111d/E26/Q21 dcdab970/E25/Q20 e1f9c00b/E24/Q17
+Kinesiology: Bachelor of Science (Honours) · ae90a5ab/E26/Q21 af95076f/E25/Q18 fc921f6d/E25/Q20 fd42befb/E24/Q16 fea4d23b/E23/Q19
+Earth System Science: Bachelor of Science (Honours) · 05ac7f9d/E25/Q20 0f4434d3/E26/Q21 672bcb47/E24/Q16 d1560384/E25/Q18 ef2a5efe/E23/Q19
+Latin American Studies: Bachelor of Arts · 150e1a8c/E26/Q23 6bd93e6a/E23/Q19 9662a112/E24/Q16 a7f8b683/E23/Q15 ae437664/E24/Q17 d5cb4396/E25/Q22 edec081a/E25/Q20 eed04528/E25/Q18 fc3c0e59/E26/Q21
+Biochemistry: Bachelor of Science · 40641233/E24/Q16 562a3e2a/E23/Q19 92cadfcc/E25/Q18 b8b306eb/E26/Q21 e6f1c93b/E25/Q20
+Environmental Chemistry: Bachelor of Science (Honours) · 17e47ab6/E25/Q18 1feb036e/E25/Q20 851c7f1d/E26/Q21 d185fabb/E23/Q19 e82cf732/E24/Q16
+Philosophy: Bachelor of Arts · 29944167/E25/Q22 35a925e3/E23/Q19 363ea61b/E24/Q17 926fe779/E24/Q16 974a0392/E26/Q21 9773e9bb/E25/Q20 d833ba7c/E23/Q15 e9a91cac/E26/Q23 fd83af72/E25/Q18
+Psychology: Bachelor of Science (Honours) · 350a5c1e/E26/Q21 4fd24e06/E24/Q16 50f19c26/E23/Q19 74a06ab1/E25/Q20 8ae3f7be/E25/Q18
+Statistics: Bachelor of Arts (Honours) · 08d0f7b4/E26/Q23 1fa81af7/E25/Q20 7aa43d9e/E23/Q19 a62e4ff0/E26/Q21 ad05af7d/E23/Q15 b20a796e/E25/Q22 baac157b/E24/Q17 d6326406/E25/Q18 dc9b4e92/E24/Q16
+Linguistics: Bachelor of Arts (Honours) · 003887aa/E26/Q21 0823c290/E23/Q19 1642f323/E24/Q17 83c92d75/E24/Q16 8a36664d/E25/Q18 c4ccf01c/E26/Q23 cb5d25d5/E23/Q15 d9b63d4d/E25/Q20 ea6d814b/E25/Q22
+Environmental Studies: Bachelor of Arts (Honours) · 19b62f06/E25/Q22 3222bb14/E24/Q16 493ecd7e/E23/Q19 686e596f/E26/Q23 7bd4a12b/E24/Q17 82fa3a03/E25/Q20 84a9b53b/E26/Q21 84b73dba/E23/Q15 98e8e97b/E25/Q18
+Biochemistry: Bachelor of Science (Honours) · 09aa38f9/E24/Q16 74a90f84/E23/Q19 9589ced2/E25/Q18 9ef1443f/E26/Q21 abd573df/E25/Q20
+Environmental Studies: Bachelor of Arts · 037dd956/E23/Q19 34ee4958/E24/Q16 39cd84dd/E25/Q20 424048fd/E25/Q22 5d2b6491/E24/Q17 9029d397/E26/Q23 9726838e/E23/Q15 cd3dc678/E25/Q18 f49f1d28/E26/Q21
+Geography: Bachelor of Arts · 07fac30b/E26/Q23 2ac23525/E25/Q18 2f8a2476/E24/Q16 805b8026/E25/Q20 86bb3094/E23/Q15 aabde9ca/E26/Q21 b93a04d5/E25/Q22 cff6fe72/E23/Q19 f4849e8c/E24/Q17
+Computing: Bachelor of Computing (Honours) · 4350cb5b/E26/Q26 4d2feb82/E23/Q27 5171d091/E24/Q16 66f298db/E26/Q21 689f25a4/E25/Q18 69a702b7/E25/Q20 8a6e470a/E25/Q25 c5a639a6/E24/Q24 fae38c5d/E23/Q19
+Hispanic Studies: Bachelor of Arts · 2aa8dc38/E26/Q23 2f8917bb/E25/Q20 386dd10e/E24/Q17 513875ec/E23/Q15 67d6cd3a/E26/Q21 8d740723/E23/Q19 d4a7fb88/E25/Q18 e4bf7b9d/E24/Q16 eba212fc/E25/Q22
+Biology: Bachelor of Science (Honours) · 868c8df4/E25/Q20 8a08a1dd/E24/Q16 a73edd5c/E23/Q19 edd93637/E26/Q21 f6ac8b4b/E25/Q18
+Biology and Mathematics: Bachelor of Science (Honours) · 1d791b6a/E24/Q16 2d871185/E26/Q21 8f433b38/E23/Q19 e41b9bce/E25/Q20 f9066190/E25/Q18
+Computer Science: Bachelor of Computing (Honours) · 091f4f76/E25/Q25 119a7157/E23/Q27 140e3028/E26/Q21 2f9d1ef9/E23/Q19 30419929/E25/Q20 316760df/E25/Q18 8209cde0/E24/Q24 a2cabdee/E24/Q16 f6a92901/E26/Q26
+Environmental Toxicology: Bachelor of Science (Honours) · 56d301e3/E26/Q21 907d1b93/E25/Q18 d94fbae2/E23/Q19 da75d776/E25/Q20 e7ac5c33/E24/Q16
+Economics: Bachelor of Arts (Honours) · 030e1d43/E25/Q22 043ee15e/E26/Q23 1cdf0b82/E23/Q15 25dfeb01/E23/Q19 3985f905/E25/Q20 43dd24e9/E26/Q21 6df66799/E24/Q17 baa19d89/E24/Q16 d5047a1a/E25/Q18
+Music: Bachelor of Music · 1d557173/E24/Q16 39da1bdf/E26/Q28 47753226/E25/Q20 7bf8b898/E23/Q29 9c913b8e/E25/Q30 c251ffeb/E25/Q18 c5be38e1/E24/Q31 d4d1f283/E23/Q19 e37446b1/E26/Q21
+Physics: Bachelor of Science · 0d40dc8f/E24/Q16 d508cddd/E25/Q18 da322985/E25/Q20 e5c0ed67/E23/Q19 f8560446/E26/Q21
+Chemistry: Bachelor of Science · 2412a11c/E25/Q20 38a7d3f4/E24/Q16 7c7cd880/E23/Q19 921b94f4/E26/Q21 ace44bf9/E25/Q18
+Software Design: Bachelor of Computing (Honours) · 1511cc38/E24/Q24 23f7614e/E25/Q18 46e5cc3b/E25/Q25 4b49f67d/E26/Q21 4cebaeb8/E26/Q26 71bb64d4/E23/Q27 abf97442/E24/Q16 d0915fbd/E25/Q20 e79f0f53/E23/Q19
+Health Studies: Bachelor of Arts · 0ce33ce1/E25/Q22 0e6cf375/E26/Q23 592b84a1/E25/Q20 68e52871/E24/Q16 6df992e8/E23/Q19 af73aead/E24/Q17 b5ef3290/E25/Q18 f528f8a3/E23/Q15 fcc6d240/E26/Q21
+Italian: Bachelor of Arts · 20d51a10/E25/Q18 31b9a718/E25/Q22 4b5838e4/E24/Q17 53b636fc/E26/Q23 9bb7ce8e/E25/Q20 a7a94ae5/E26/Q21 d4c575de/E24/Q16 e92f4470/E23/Q19 ebb3ad06/E23/Q15
+Drama: Bachelor of Arts (Honours) · 58397dbd/E26/Q21 74cec2c0/E23/Q19 79d778e2/E24/Q16 82c63d50/E24/Q17 879e94ac/E23/Q15 b3b2382c/E25/Q18 d58e4125/E25/Q20 dc06bfae/E25/Q22 fd208357/E26/Q23
+History: Bachelor of Arts (Honours) · 1d4f7c5e/E25/Q18 2481dc87/E25/Q22 341aa8c3/E23/Q15 3c895270/E23/Q19 4b13917e/E24/Q17 7bc4a8da/E26/Q23 e9555654/E24/Q16 ee4ce7e9/E25/Q20 fded1790/E26/Q21
+Life Sciences: Bachelor of Science (Honours) · 02459445/E26/Q21 0af964f2/E25/Q18 32836222/E23/Q19 cc830663/E24/Q16 de69cdfb/E25/Q20
+Linguistics: Bachelor of Arts · 0894b428/E23/Q19 4af0f7d5/E24/Q16 6060df73/E25/Q20 63e26117/E25/Q22 751762f2/E23/Q15 8583ed81/E26/Q23 87ce8ef5/E26/Q21 899f1f1c/E25/Q18 9164dc9d/E24/Q17
+Psychology: Bachelor of Arts (Honours) · 04f4d26d/E24/Q17 82934b4c/E24/Q16 86c628d8/E26/Q21 95e3c762/E25/Q22 9f094e81/E23/Q19 acd59d90/E25/Q18 bc1b9622/E23/Q15 d2fbb0e1/E26/Q23 e0817d41/E25/Q20
+Kinesiology: Bachelor of Science · 2879a3e8/E25/Q20 40d5d67e/E24/Q16 62c829aa/E25/Q18 8905b475/E26/Q21 9f5f71e6/E23/Q19
+Fine Art (Visual Art): Bachelor of Fine Art (Honours) · 00b3fa31/E24/Q16 341edf9d/E25/Q18 94d2379b/E23/Q19 b08d8338/E25/Q20 edcdf69b/E26/Q21
+Statistics: Bachelor of Science · a41744f2/E24/Q16 befc29a7/E25/Q18 c9f97278/E26/Q21 eb113b54/E23/Q19 f6528a19/E25/Q20
+Applied Economics: Bachelor of Arts (Honours) · 00855acc/E24/Q16 1fc12761/E25/Q20 5f1a7131/E25/Q18 8b14fe8d/E25/Q22 8cab1009/E23/Q15 adb59a0e/E26/Q23 bd6d11cf/E24/Q17 e219c37b/E26/Q21 f4a9ba69/E23/Q19
+History: Bachelor of Arts · 64e7aff9/E26/Q23 78d31549/E24/Q16 856033c7/E25/Q18 a640a3bc/E25/Q22 af8fc826/E26/Q21 b80914ac/E23/Q19 b924ae0b/E23/Q15 e0d62c89/E24/Q17 e9abc75b/E25/Q20
+Global Development Studies: Bachelor of Arts (Honours) · 0d9ed777/E25/Q20 1ab65120/E24/Q16 24b12bf1/E23/Q15 38ab243d/E25/Q18 62f2579e/E25/Q22 7dfb515f/E24/Q17 abeca3ac/E26/Q21 aff85245/E23/Q19 e707c294/E26/Q23
+Environmental Science: Bachelor of Science (Honours) · 43f37cb3/E23/Q19 68a90252/E25/Q18 942b53d7/E26/Q21 a5b5c574/E25/Q20 d83779c0/E24/Q16
+Employment Relations: Bachelor of Arts · 01a10833/E25/Q18 1d48de4b/E25/Q20 421742e7/E25/Q22 5d51b653/E26/Q21 6f49606b/E26/Q23 830d2d91/E23/Q15 a1e7c9e9/E24/Q16 cc28a0ac/E23/Q19 e6a121db/E24/Q17
+Chemistry: Bachelor of Science (Honours) · 1ff1fbc0/E26/Q21 b77a9577/E23/Q19 cfd8c92d/E25/Q20 ed80de37/E24/Q16 ef07d2dd/E25/Q18
+Indigenous Knowledges and Perspectives: Bachelor of Arts · 0adf6510/E23/Q19 33382516/E25/Q20 475046cf/E24/Q16 4ac0429b/E25/Q22 689c0d62/E26/Q21 76028af3/E24/Q17 7ba12e20/E26/Q23 bc7f5f67/E25/Q18 d7a8cd0d/E23/Q15
+Biology and Psychology: Bachelor of Science (Honours) · 006dae83/E25/Q18 10961f2c/E25/Q20 38be71b5/E26/Q21 af346798/E24/Q16 b9be46d9/E23/Q19
+Philosophy: Bachelor of Arts (Honours) · 1b916def/E24/Q17 26ebea2f/E25/Q18 51c3ed11/E26/Q21 5d1b4361/E23/Q19 60d7e082/E23/Q15 86ec9063/E25/Q20 95bc38ab/E25/Q22 abdc9319/E24/Q16 c03bfd5a/E26/Q23
+Fine Art (Visual Art): Bachelor of Fine Art · 04f61b2a/E25/Q20 2a2cdb9e/E23/Q19 4c059fcd/E25/Q18 b61b14ce/E26/Q21 c897faed/E24/Q16
+Biology: Bachelor of Arts · 4cdd7fec/E25/Q18 4deec728/E23/Q19 7705fa55/E23/Q15 a336ed1a/E24/Q17 aeb4d4a9/E26/Q21 c65cfe06/E26/Q23 d86290d9/E25/Q20 d9b1ed64/E24/Q16 ef806fae/E25/Q22
+Psychology: Bachelor of Arts · 018a7aa4/E26/Q21 0313192b/E23/Q19 39f3ad54/E25/Q22 7660a6a5/E24/Q17 7b2cf943/E25/Q18 bdc43a91/E24/Q16 bde5dd0b/E26/Q23 e0d040fd/E23/Q15 f1254687/E25/Q20
+Geological Sciences: Bachelor of Arts · 36199835/E24/Q16 3d6425a8/E25/Q18 3db970b9/E23/Q15 65bca590/E25/Q22 6d1cdef3/E23/Q19 baa589a5/E26/Q23 bc2b06c6/E24/Q17 dd0c8cb8/E26/Q21 dfd65019/E25/Q20
+Sociology: Bachelor of Arts (Honours) · 1bb9e005/E26/Q21 5479ee00/E26/Q23 6b8f0664/E25/Q18 95f2fe82/E25/Q22 97169e3e/E25/Q20 aa8db5f3/E24/Q17 d27cb8fe/E23/Q19 e99a3b43/E23/Q15 ed965726/E24/Q16
+Global Development Studies: Bachelor of Arts · 00a2c404/E25/Q20 16065de8/E24/Q16 187bf434/E26/Q21 495c128f/E24/Q17 55ed6102/E26/Q23 7370e5e9/E23/Q19 768cf240/E25/Q22 aa2ed0ed/E23/Q15 d0d30d64/E25/Q18
+Biotechnology: Bachelor of Science (Honours) · 211574c7/E23/Q19 3e5d55a0/E25/Q20 87eeec22/E26/Q21 9a1ff28a/E25/Q18 f41ea7f3/E24/Q16
+Computing and Mathematics: Bachelor of Computing (Honours) · 0f9e1ea0/E25/Q20 4ed2a225/E23/Q27 523ee4d9/E26/Q26 5addcfd2/E25/Q18 6498c24e/E23/Q19 a07cda67/E26/Q21 b20bc454/E24/Q16 d157b664/E24/Q24 d748b568/E25/Q25
+Physics: Bachelor of Science (Honours) · 02642430/E23/Q19 67e7b71f/E25/Q20 94a733a8/E25/Q18 d8a8297e/E26/Q21 f279f672/E24/Q16
+Political Studies: Bachelor of Arts · 1b288cbf/E25/Q18 325c42a5/E24/Q17 54d0d19f/E24/Q16 6bc10ab2/E25/Q20 73eb090c/E23/Q15 76e06598/E26/Q21 acc3ca12/E26/Q23 c83b1ec8/E23/Q19 e37f49d1/E25/Q22
+Geography: Bachelor of Science (Honours) · 02ec607b/E23/Q19 0a0c8570/E25/Q18 0e3e40f7/E26/Q21 a84141cd/E25/Q20 f559176a/E24/Q16
+Mathematical Physics: Bachelor of Science (Honours) · 36ff9265/E25/Q18 4e8de3d2/E24/Q16 7328535a/E23/Q19 c95d9a8e/E25/Q20 e225a0ba/E26/Q21
+Mathematics: Bachelor of Science · 301c5048/E25/Q20 4e56c0ee/E23/Q19 58cdbfc7/E26/Q21 71d2a9a5/E25/Q18 cbe894f0/E24/Q16
+Classics and Archaeology: Bachelor of Arts (Honours) · 04e2f493/E24/Q17 233fd8ad/E23/Q15 25ee4cb8/E24/Q16 28746d70/E25/Q20 3e9c10c6/E25/Q18 3e9c4abc/E26/Q21 a8e0ba9b/E26/Q23 e8215e83/E25/Q22 f3e7c327/E23/Q19
+Latin: Bachelor of Arts · 230e1db8/E23/Q15 29dccef1/E24/Q16 326df5c2/E25/Q20 6048aea1/E26/Q21 6cc5acb5/E26/Q23 cb2bc944/E25/Q18 cbe2d95f/E25/Q22 e629d84b/E23/Q19 f8dbecb3/E24/Q17
+Greek: Bachelor of Arts (Honours) · 05de00b5/E25/Q20 0ca8e669/E25/Q22 1670d3af/E23/Q15 2733adc8/E25/Q18 5fced5eb/E24/Q16 c80cd1c7/E24/Q17 d19c0028/E23/Q19 d58412ba/E26/Q21 f10aa766/E26/Q23
+Environmental Life Sciences: Bachelor of Science (Honours) · 4fd6f996/E24/Q16 84c06293/E26/Q21 b5269d11/E23/Q19 bb7fb6e4/E25/Q20 f508e861/E25/Q18
+Film and Media: Bachelor of Arts (Honours) · 03fdba64/E23/Q15 1439f538/E23/Q19 1f58e5cc/E25/Q20 2c49ea25/E24/Q16 49de252a/E25/Q22 60be2372/E25/Q18 66bc74f1/E26/Q21 699212ad/E26/Q23 cef7e6d6/E24/Q17
+World Language Studies: Bachelor of Arts · 0cfb899d/E24/Q16 2a51bc98/E23/Q19 57d5c69f/E24/Q17 61874152/E23/Q15 77dbc1c8/E25/Q18 c07951c7/E25/Q22 e0767313/E26/Q23 eb1662f6/E25/Q20 f138061d/E26/Q21
+Environmental Biology: Bachelor of Science (Honours) · 05a75788/E24/Q16 29d83ff4/E23/Q19 66b6c626/E25/Q20 6b1864b6/E26/Q21 98873f5b/E25/Q18
+English Language and Literature: Bachelor of Arts (Honours) · 20cec32c/E24/Q17 517fae4a/E25/Q22 a5236a85/E25/Q20 d36f7eda/E24/Q16 dcfd37b5/E25/Q18 e86df7aa/E26/Q23 ea73724a/E26/Q21 f70f093e/E23/Q19 ff593711/E23/Q15
+Life Sciences: Bachelor of Science · 0d151830/E24/Q16 5a36080d/E25/Q20 90e5373a/E26/Q21 aabd17c6/E23/Q19 e2c6a47c/E25/Q18
+Mathematics: Bachelor of Arts · 118b8ad3/E26/Q21 374c51ac/E23/Q19 4d64d671/E24/Q17 6721902d/E25/Q20 8816f7fc/E25/Q18 a10453ce/E26/Q23 a494a6ca/E23/Q15 a5fc2a19/E24/Q16 cae6f8d7/E25/Q22
+Media and Performance Production: Bachelor of Arts (Honours) · 140599c0/E24/Q17 16543745/E26/Q23 18f810b9/E24/Q16 1b79f419/E25/Q18 2a05a10d/E23/Q15 43c0d3ed/E25/Q22 6c0bc0d8/E26/Q21 bf67838f/E25/Q20 dff7fd58/E23/Q19
+Astrophysics: Bachelor of Science (Honours) · 427dce26/E25/Q20 850bcb31/E24/Q16 94265b3c/E23/Q19 9bdc28e5/E26/Q21 d8daa25b/E25/Q18
+German Studies: Bachelor of Arts · 18e54b3d/E24/Q17 52e8f07a/E26/Q21 5b389b27/E26/Q23 78ae4d0b/E25/Q18 a687adbf/E25/Q20 a908816f/E25/Q22 aa43f9dc/E24/Q16 dcb9c79e/E23/Q19 f427eb77/E23/Q15
+Geological Sciences: Bachelor of Science (Honours) · 140ad834/E23/Q19 4a3543d4/E25/Q20 a438b51a/E25/Q18 cdbfe7be/E26/Q21 d5e4357f/E24/Q16
+Foundations in Chemistry: Bachelor of Science (Honours) · 24542388/E24/Q16 517b2c5e/E23/Q19 570ff56a/E25/Q18 abb5ee99/E26/Q21 ed7f363e/E25/Q20
+Health Studies: Bachelor of Arts (Honours) · 2c00fde3/E26/Q21 5cefe8ad/E23/Q15 7fafbb98/E26/Q23 8ce1aa3c/E25/Q18 a06008a0/E25/Q20 b7ce5899/E25/Q22 c0640e62/E24/Q17 e8858b38/E24/Q16 fb4aa936/E23/Q19
+Greek: Bachelor of Arts · 508785d7/E26/Q23 6757548f/E24/Q17 67f94d60/E25/Q18 6e797bbd/E25/Q22 714a859f/E26/Q21 b905718b/E25/Q20 d658a146/E24/Q16 e668a3ef/E23/Q15 edfee15b/E23/Q19
+French Studies: Bachelor of Arts (Honours) · 24188271/E25/Q18 310beb8e/E26/Q21 4e4954b0/E25/Q20 5aedb4a3/E23/Q19 663ebe96/E24/Q16 930f777a/E26/Q23 bdea32b1/E25/Q22 db7dcbad/E24/Q17 e7646396/E23/Q15
+Geography: Bachelor of Arts (Honours) · 1ec1af29/E26/Q23 47b86a00/E24/Q16 4ae4fa05/E26/Q21 4c5aa163/E23/Q19 8decd758/E24/Q17 acfff086/E23/Q15 bafd8373/E25/Q18 d004b0eb/E25/Q22 e3fa457d/E25/Q20
+Computing: Bachelor of Arts · 0b939d9c/E26/Q23 1a6e3b03/E23/Q19 3c3a89a0/E26/Q21 8e04759d/E25/Q22 99fe6674/E25/Q18 a6096994/E24/Q17 c59882d5/E24/Q16 ea3d3e94/E23/Q15 ebde0b21/E25/Q20
+Art History: Bachelor of Arts (Honours) · 053f5a35/E23/Q15 2e7a1a78/E23/Q19 3105e72d/E24/Q16 4df1833e/E24/Q17 53c3bfcc/E26/Q21 84699d13/E25/Q20 8fef1169/E25/Q22 921d5776/E26/Q23 c64899af/E25/Q18
+Jewish Studies: Bachelor of Arts · 0a2b2a7c/E23/Q19 3d8d29ad/E24/Q17 53f83bc9/E26/Q23 706a1f97/E25/Q22 9b78a736/E25/Q18 b232836f/E23/Q15 cf1e96c1/E25/Q20 d87e514d/E26/Q21 f090493e/E24/Q16
+Chemistry: Bachelor of Arts · 2018cf3e/E24/Q17 392bb701/E25/Q22 408b1377/E25/Q18 670fd2c6/E23/Q15 869d6df4/E23/Q19 a0005692/E25/Q20 ba77e977/E26/Q21 baa5ac67/E26/Q23 e52fbf20/E24/Q16
+Mathematics: Bachelor of Science (Honours) · 1bfb769d/E24/Q16 24240241/E25/Q20 319d8909/E25/Q18 b1e99ef4/E26/Q21 ea864284/E23/Q19
+Environmental Geology: Bachelor of Science (Honours) · 56599124/E26/Q21 761a90c1/E25/Q18 96b2b8c3/E23/Q19 98459cae/E25/Q20 b4c09fd0/E24/Q16
+Biomedical Computing: Bachelor of Computing (Honours) · 12b14092/E25/Q18 285d5d81/E25/Q20 353b9c91/E24/Q24 7a39f955/E26/Q26 926bf734/E23/Q19 99364d7a/E25/Q25 9d9eed57/E23/Q27 b727b40f/E24/Q16 ff9c8be0/E26/Q21
+Statistics: Bachelor of Science (Honours) · 737df26f/E25/Q20 82205db8/E24/Q16 9d3d1c98/E26/Q21 d5ec7385/E23/Q19 efe8b14e/E25/Q18
+Classics and Archaeology: Bachelor of Arts · 4230ee27/E25/Q22 4a693294/E23/Q19 4e50d72c/E26/Q21 88fd03e8/E25/Q18 89d21e4d/E23/Q15 8a88a1f2/E26/Q23 a09a543e/E25/Q20 ca728321/E24/Q16 d4824869/E24/Q17
+Economics: Bachelor of Arts · 0f76dd60/E26/Q21 48153e07/E25/Q18 5a918f24/E23/Q19 6b9adfda/E24/Q16 6fae3371/E24/Q17 75b84cb4/E26/Q23 8156d2af/E25/Q22 c40c51ab/E23/Q15 e43fb394/E25/Q20
+French Studies: Bachelor of Arts · 02f1439e/E25/Q20 0e7ae980/E24/Q16 238eca4b/E25/Q18 2afc7f99/E24/Q17 52817f52/E26/Q21 58edca86/E23/Q19 81bce3bf/E26/Q23 86ab654a/E25/Q22 ddecffce/E23/Q15
+Mathematics: Bachelor of Arts (Honours) · 07591062/E24/Q16 12e4be7f/E25/Q22 12f3574d/E26/Q23 254e7eab/E24/Q17 3b2c7608/E23/Q15 63c61b0e/E25/Q18 650b90f0/E25/Q20 c4f0d275/E23/Q19 faf620f6/E26/Q21
+Computing: Bachelor of Computing · 4462f7c1/E25/Q20 5c2dc7a9/E26/Q21 8c0e76c7/E25/Q18 a39d3d78/E23/Q27 c85e078f/E26/Q26 d0f1268b/E24/Q24 d5b449e6/E23/Q19 e03ff78a/E24/Q16 eae35690/E25/Q25
+Geography: Bachelor of Science · 061ccfd1/E25/Q20 28292b52/E26/Q21 3d9add44/E25/Q18 58e72cd8/E24/Q16 9c9f0dd3/E23/Q19
+Computing and the Creative Arts: Bachelor of Arts (Honours) · 54e44a41/E23/Q15 6275052a/E24/Q17 7fa03a3f/E24/Q16 a74298d7/E25/Q18 b4826c41/E26/Q23 b883c5a8/E23/Q19 bb5ba328/E26/Q21 d8080e6c/E25/Q20 db2332a2/E25/Q22
+German Studies: Bachelor of Arts (Honours) · 0f6e3e10/E23/Q19 2c3d79ee/E23/Q15 30632194/E26/Q23 4e604fc6/E25/Q20 752103f6/E25/Q18 96bc460a/E24/Q17 a71a0fab/E24/Q16 af0981bb/E25/Q22 d0c14975/E26/Q21
+English Language and Literature: Bachelor of Arts · 1485371b/E24/Q16 21355756/E25/Q22 4e7c7b70/E23/Q15 a69da262/E25/Q20 a7571270/E25/Q18 a7aeddae/E23/Q19 aa09481f/E24/Q17 d04c7025/E26/Q21 f9825f02/E26/Q23
+Music: Bachelor of Arts · 2535f1e8/E24/Q17 3534f5c9/E25/Q18 47c2037f/E25/Q22 686e9b99/E23/Q19 6fa618d3/E24/Q16 85c7103d/E26/Q23 9fe7c9d1/E26/Q21 c0da7e09/E23/Q15 cb08fb48/E25/Q20
+Geological Sciences: Bachelor of Science · 25b682a8/E25/Q18 b67f21c6/E26/Q21 c8497121/E25/Q20 dcfd4862/E24/Q16 fbeaf67f/E23/Q19
+
+Western University
+
+Integrated Science with Genetics: Bachelor of Science (BSc) · 743d8c63/E27/Q32
+Biodiversity and Conservation: Bachelor of Science (BSc) · 0f49bf18/E27/Q32
+Consumer Behavior: Bachelor of Management and Organizational Studies (BMOS) · 9c48982f/E27/Q33
+Environmental Science: Bachelor of Science (BSc) · 1e8cc68d/E27/Q32
+Pathology: Bachelor of Medical Sciences (BMSc) · 37d26735/E27/Q34
+Microbiology and Immunology: Bachelor of Medical Sciences (BMSc) · f95cbbb7/E27/Q34
+Data Science: Bachelor of Science (BSc) · d1c9d4fd/E27/Q32
+Integrated Science with Earth Sciences: Bachelor of Science (BSc) · 649463d7/E27/Q32
+Computer Science: Bachelor of Science (BSc) · 5f1d0022/E27/Q35
+Biology: Bachelor of Science (BSc) · 779de697/E27/Q32
+Integrated Science with Environmental Science: Bachelor of Science (BSc) · 76c58ee8/E27/Q32
+Biochemistry: Bachelor of Medical Sciences (BMSc) · c90efcfb/E27/Q34
+Finance: Bachelor of Management and Organizational Studies (BMOS) · ae531881/E27/Q33
+Biochemistry and Cancer Biology: Bachelor of Medical Sciences (BMSc) · 51bb5a06/E27/Q34
+Actuarial Science: Bachelor of Science (BSc) · 9e19181f/E27/Q32
+Finance and Administration: Bachelor of Management and Organizational Studies (BMOS) · 318fca00/E27/Q33
+Scientific Computing and Numerical Methods: Bachelor of Science (BSc) · cda1d0da/E27/Q32
+Management and Organizational Studies: Bachelor of Management and Organizational Studies (BMOS) · e4e74784/E27/Q33
+Integrated Science with Mathematical and Statistical Sciences: Bachelor of Science (BSc) · b5f46d1b/E27/Q32
+Integrated Science with Biology: Bachelor of Science (BSc) · 89ca4146/E27/Q32
+Public Health: Bachelor of Science (BSc) · ce3029f1/E27/Q36
+Organizational and Human Resources: Bachelor of Management and Organizational Studies (BMOS) · 62ade355/E27/Q33
+Genetics and Biochemistry: Bachelor of Science (BSc) · f685fd18/E27/Q32
+Synthetic Biology: Bachelor of Science (BSc) · 04460613/E27/Q32
+Integrated Science with Chemistry: Bachelor of Science (BSc) · f611e6c7/E27/Q32
+Medical Bioinformatics: Bachelor of Medical Sciences (BMSc) · be480c7b/E27/Q34
+Epidemiology and Biostatistics: Bachelor of Medical Sciences (BMSc) · 48a9a15f/E27/Q34
+Physiology and Pharmacology: Bachelor of Medical Sciences (BMSc) · 8c1771d4/E27/Q34
+Kinesiology: Bachelor of Arts (BA) · 2452b831/E27/Q37
+Chemistry: Bachelor of Science (BSc) · 05342138/E27/Q32
+Astrophysics: Bachelor of Science (BSc) · f3fed090/E27/Q32
+Commercial Aviation Management: Bachelor of Management and Organizational Studies (BMOS) · fc35480b/E27/Q33
+Business Intelligence: Bachelor of Management and Organizational Studies (BMOS) · a1f1da2a/E27/Q33
+Ecosystem Health: Bachelor of Science (BSc) · 05bbbba8/E27/Q32
+Applied Statistics: Bachelor of Science (BSc) · bea0add4/E27/Q32
+Medical Sciences: Bachelor of Medical Sciences (BMSc) · 332472bb/E27/Q34
+Organizational Studies, Policy, and Ethics: Bachelor of Management and Organizational Studies (BMOS) · 4717e842/E27/Q33
+Human Resource Management: Bachelor of Management and Organizational Studies (BMOS) · c68463a6/E27/Q33
+Interdisciplinary Medical Sciences (IMS): Bachelor of Medical Sciences (BMSc) · 5668d78a/E27/Q34
+Statistics: Bachelor of Science (BSc) · 1c097050/E27/Q32
+Integrated Science with Astrophysics: Bachelor of Science (BSc) · 4d9eb7a1/E27/Q32
+Financial Modelling: Bachelor of Science (BSc) · f9482445/E27/Q32
+Pharmacology: Bachelor of Medical Sciences (BMSc) · 9e1dc3a9/E27/Q34
+Kinesiology: Bachelor of Science (BSc) · bf496981/E27/Q37
+Marketing and Sustainability: Bachelor of Management and Organizational Studies (BMOS) · 03f3a556/E27/Q33
+Global Commerce: Bachelor of Management and Organizational Studies (BMOS) · 67a1d7df/E27/Q33
+Management and Legal Studies: Bachelor of Management and Organizational Studies (BMOS) · 94e50d1d/E27/Q33
+One Health: Bachelor of Medical Sciences (BMSc) · 778691fc/E27/Q34
+Medical Biophysics: Bachelor of Medical Sciences (BMSc) · 4577f0b4/E27/Q34
+Animal Behaviour: Bachelor of Science (BSc) · ba6854e3/E27/Q32
+Geology: Bachelor of Science (BSc) · 6601dc92/E27/Q32
+Applied Mathematics: Bachelor of Science (BSc) · 6813efc9/E27/Q32
+Geophysics: Bachelor of Science (BSc) · 015d9485/E27/Q32
+Physiology: Bachelor of Medical Sciences (BMSc) · 778ecd75/E27/Q34
+Integrated Science with Physics: Bachelor of Science (BSc) · 1d460f93/E27/Q32
+Medical Cell Biology: Bachelor of Medical Sciences (BMSc) · cc227c22/E27/Q34
+Mathematics: Bachelor of Science (BSc) · bfa9de6a/E27/Q32
+Mathematical and Statistical Sciences: Bachelor of Science (BSc) · a8302733/E27/Q32
+Medical Physics: Bachelor of Science (BSc) · 77d27d08/E27/Q32
+Environmental Geoscience: Bachelor of Science (BSc) · 05d5bddd/E27/Q32
+Physics: Bachelor of Science (BSc) · ebdbae8d/E27/Q32
+Genetics: Bachelor of Science (BSc) · 24f2c5e4/E27/Q32
+Accounting: Bachelor of Management and Organizational Studies (BMOS) · 8ad5a149/E27/Q33
+Geology and Biology: Bachelor of Science (BSc) · 6819a770/E27/Q32
+Integrated Science with Synthetic Biology: Bachelor of Science (BSc) · 3838ed1a/E27/Q32
+Biochemistry and Chemistry: Bachelor of Science (BSc) · 86ca8ebc/E27/Q32
+```
+
+
+**V5 direct PASS (83)** · same columns
+
+- Camosun College · Hospitality Management Certificate | f99841dc-0120-4c5b-9375-71f1c60466d6 | adff8d50-9d46-4dfd-ad89-fa1739a905f6 | One of: C+ in English 12 C in Engl … ish 12 Camosun Alternative 
+- Camosun College · Kinesiology Diploma | cf834b8d-381e-4fce-9de1-bf0f1c001fbd | 060ba561-4633-4514-bba4-22da0568feb7 | One of: C+ in English 12 C in Camo … try 11 Camosun Alternative 
+- Camosun College · English for Academic Purposes Certificate | 67167111-c47e-42bc-a867-11921de5f20d | e56c2199-15db-4048-a422-a628a6c3f922 | Students must meet the pre-requisi … age Placement Assessment . 
+- Camosun College · Applied Chemistry and Biotechnology Diploma | 897c22de-a147-4929-83bd-817eee5aefea | 51543c6c-e596-4dc3-a53f-378745575897 | One of: C+ in English 12 C in Engl … ics 11 Camosun Alternative 
+- Camosun College · Certified Medical Laboratory Assistant Certificate | cb5e164a-3c68-421b-89f2-d7305d0db87c | 5dd6dd06-5c0a-4fdf-b764-39be296ea148 | One of: C+ in English 12 C in Engl … d private employers in BC. 
+- Camosun College · Sport Management: Bachelor's Degree | 4063b99c-bb80-4234-a605-6dfb3aef3846 | 84d7f9b6-e09d-4155-8185-b3f6a4f1d985 | One of: C in English 12 C in Engli … ish 12 Camosun Alternative 
+- Camosun College · Arts and Science Studies Diploma | a98273ce-458e-403b-b030-31525a2dbdfa | 5725e5de-4257-49d4-aae0-abf3c1044c73 | One of: C in English 11 C in Engli … in MATH 075 C+ in MATH 135 
+- Camosun College · Environmental Technology Diploma | 3e0b3911-3a51-485f-ad08-8797a3305ce7 | 39862c28-c7d2-46fe-a074-53aeeef1d21e | One of: C+ in English 12 C in Engl … try 11 Camosun Alternative 
+- Camosun College · Interactive Media Developer Technician Certificate | fc88d748-35d8-4f1a-808a-ff6eba6db151 | af8bb075-2859-485d-bf87-7add35ea5356 | One of: C in English 12 C in Engli …  in MATH 097 C in MATH 139 
+- Camosun College · Business Administration Certificate | 43b2447c-9494-41eb-af4b-63e4c47fee77 | 20729aa3-65b5-45fa-b26d-c1259fd25d94 | One of: C+ in English 12 C in Engl … ish 12 Camosun Alternative 
+- Camosun College · Electrical Engineering Technology: Marine and Industrial Diploma | d745de3c-2e29-4889-b0d7-b22810b9ca33 | a508518a-1f53-4c51-bbca-3fcf86288967 | One of: C in English 12 C in ENGL  …  Alternative C in PHYS 151 
+- Camosun College · Creative Writing Certificate | 52dba4d3-cdf8-4a87-908e-21233ff8207f | 616dc47f-1154-46fa-b802-fce297104004 | One of: C+ in English 12 C in Engl … ish 12 Camosun Alternative 
+- Camosun College · Digital Content Creation Certificate | 9cb0cf55-7c24-4fd9-b6c1-24d8f8b1c88c | 5467db7c-a7d0-4348-be62-09ef88ab7a7c | One of: C in English 12 C in Engli … ish 12 Camosun Alternative 
+- Camosun College · Early Learning and Care Diploma | a06a229d-a885-44e2-8cae-886fa3ecb123 | d135c971-0d71-475b-bea1-3eb821f54d0b | One of: C+ in English 12 C in Engl … of the employer/supervisor 
+- Camosun College · Hospitality Management Diploma | 0034cda8-4e68-49c3-819e-143e2f2e1221 | 2eb7a9ac-90e5-4fc2-a849-d984417d623c | One of: C+ in English 12 C in Engl … ish 12 Camosun Alternative 
+- Camosun College · Electronics and Computer Engineering Technology: Renewable Energy Diploma | 26ca22fb-50c8-4555-ad76-6e36d7260bf6 | f6cb0927-ec21-4c53-931f-e5195fa451d0 | One of: C in English 12 C in ENGL  …  Alternative C in PHYS 151 
+- Camosun College · Comics and Graphic Novels Certificate | 06caa2a3-dad8-4157-a440-7e51e9bb8566 | 70a0cc31-c05d-44d7-8d5e-c6687c0d4301 | One of: C+ in English 12 C in Engl … issions is non-competitive 
+- Camosun College · Practical Nursing Diploma | da3daa0e-409d-424c-a83c-e96679bc7d46 | bc1d74f1-78e8-4a9a-96c5-eaba0243c32f | One of: C+ in English 12 C in Engl …  27 Overall Band Score: 96 
+- Camosun College · Education Assistant and Community Support Certificate | 55071d3a-4d5d-404a-853d-7538145bc835 | 9273196c-eb73-4df1-b81d-51ca95a56bdc | One of: C+ in English 12 C in Engl … nable to attend in person. 
+- Camosun College · Interactive Media Developer Technology Diploma | 61350e9c-1bef-4084-b040-4dcb4e52f5e6 | 8832fe0e-a6ac-43b8-9c90-f9b3f760a040 | One of: C in English 12 C in Engli …  in MATH 097 C in MATH 139 
+- Camosun College · Office Administrative Professional Certificate | cdacb026-c23e-469c-bbca-9260b29ecd29 | 384c94a8-3798-49ee-bb96-5c2d66db1b6e | One of: C in English 12 C in Engli … ish 12 Camosun Alternative 
+- Camosun College · Mechanical Engineering Technology Diploma | 35dd6130-cafb-44f0-b0e6-79476b22dd99 | 102ff439-5599-40a9-956c-781d4c6f88c3 | One of: C in English 12 C in ENGL  …  in MATH 107 C in MATH 115 
+- Camosun College · Public Administration Diploma | 03d24b4e-b70f-4329-911e-f5d4a9dca1ff | 765f86d4-0dd3-4b22-b780-b0b034bfd4be | One of: C in English 12 C in Engli … ish 12 Camosun Alternative 
+- Camosun College · Sport Management Diploma | 13d06633-bb0d-4d06-8716-e38a64c9050b | e8e5ea33-2524-4067-bc88-2b3d5c707b22 | One of: C in English 12 C in Engli … ish 12 Camosun Alternative 
+- Camosun College · Information and Computer Systems Technologist Diploma | 1198b8c4-7a66-441e-90a1-b1030b82a933 | b5c2daec-d4bb-4fac-9f79-38ca8d291fb0 | One of: C in English 12 C in Engli …  in MATH 097 C in MATH 139 
+- Camosun College · Criminal Justice Diploma | 009003c4-8b1f-42e2-ac54-355fb567eee7 | cacd42b0-bb24-415e-b283-73de8a51db68 | One of: C+ in English 12 C in Engl … ish 12 Camosun Alternative 
+- Camosun College · Music Creativity and Performance Foundations Certificate | e5f79cdd-7792-4ab7-8a4d-6a0166ad646f | 59e435cc-7d7f-4695-a1bc-a45887400755 | One of: C+ in English 12 C in Engl … tsecondary study in music. 
+- Camosun College · Basic English as a Second Language Certificate | 557ecea8-7d77-4ef4-bfaa-35e39aac154e | e5bcf429-5764-4e72-8d8e-1ae63f106ef9 | Students must meet the pre-requisi … age Placement Assessment . 
+- Camosun College · Cybersecurity & Network Technology Diploma | a42dafa8-a056-4b91-9522-2c423cf28164 | 1da7574f-3a49-46ed-9f22-fa7f9157c983 | One of: C in English 12 C in ENGL  … ineering Technician Access 
+- Camosun College · Information and Computer Systems Technician Certificate | a6aad736-b0a3-45b7-bbdd-2060e3f80f85 | 4403f41b-9d20-4362-b639-3af6d8344ae6 | One of: C in English 12 C in Engli …  in MATH 097 C in MATH 139 
+- Camosun College · Academic Upgrading Certificate | 05f74309-c0b1-4ae5-952b-66b566cd0837 | 557475e8-08fd-4382-9b74-5da12b4b601a | Fundamental Upgrading and Intermed … or mathematics assessment. 
+- Camosun College · Civil Engineering Technology Diploma | 9e523c23-a2a2-4617-b05b-a6323d542a74 | ac94ab5b-93b3-4a17-9b0b-288d772c6807 | One of: C in English 12 C in ENGL  …  Alternative C in PHYS 151 
+- Camosun College · Cybersecurity & Network Support Technician Certificate | ae3fa77a-9b0f-4924-9355-542ab9e665d6 | 77115a2c-e45f-463e-84ef-daf19f0d07d6 | One of: C in English 12 C in ENGL  … ineering Technician Access 
+- College of the North Atlantic · Chemical Process Engineering Technology (Co-op) | a5095dfc-d4df-4074-87e6-50c100e8c3da | 8f78c7b1-345f-4cd6-afdf-61f12a6459e7 | Eligibility for admission to an En …  5.2 English Proficiency . 
+- College of the North Atlantic · Civil Engineering Technology (Co-op) | 753930c3-3502-4024-85da-57f3bcdd6a10 | ec3891b5-c315-46fb-a3c7-fc586078fa2c | Eligibility for admission to an En …  5.2 English Proficiency . 
+- College of the North Atlantic · Geomatics/Surveying Engineering Technology (Co-op) | 3184cdd2-1e26-4895-be32-fef5442f9df1 | 458df5a1-4695-4853-a772-bcfc58a2212d | Eligibility for admission to an En …  5.2 English Proficiency . 
+- College of the North Atlantic · Petroleum Engineering Technology (Co-op) | fae4f560-0e0d-4d4d-b3ef-ac056f06c8b8 | 9467ee52-3ef6-476d-8b3c-3a11f28f5c31 | Eligibility for admission to an En …  5.2 English Proficiency . 
+- College of the North Atlantic · Environmental Engineering Technology (Co-op) | f2e212a0-c5cd-403a-9e13-f5641e7b8ed2 | 199d846b-ba3e-4575-82d1-5c97def94e98 | Eligibility for admission to an En …  5.2 English Proficiency . 
+- College of the North Atlantic · Architectural Engineering Technology | 80c87f49-4e31-4402-b110-4c80160b296d | ca058d4e-f5e8-41e7-af6e-8cd0f2948a56 | Eligibility for admission to an En …  5.2 English Proficiency . 
+- College of the North Atlantic · Bachelor of Applied Information Technology: Artificial Intelligence and Machine Learning | 5fc907fa-ea8e-470f-bf2a-ad69a05256da | 073dd2cd-65ed-460c-a178-0b6dbec68497 | Eligibility for direct admission t …  5.2 English Proficiency . 
+- College of the North Atlantic · College Transition | c9b20c51-59ea-4716-8dc0-24b58953241f | cd8fcce1-801a-4ff8-b19d-e6273e18896c | 1. High School Provincial High Sch …  5.2 English Proficiency . 
+- Sheridan College · Computer Systems Technician – Information Technology Infrastructure and Services | 0effc974-04ab-4ab4-9e92-819acfc98ed8 | cbc725ed-5e3c-437a-8a10-9f99a009d041 | Ontario Secondary School Diploma o … gram prior to application. 
+- Sheridan College · Social Service Worker | 262e6914-fd51-4be9-8246-5be8ff30658f | ddd82f9d-4540-4ea2-98f8-b1b97aec31bf | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Educational Support | f4a53ba1-328f-4e08-aa92-7c45a334c9cb | 2ace754f-cd1c-42c0-9db5-98012e7222ab | Ontario Secondary School Diploma o … ademic Upgrading program . First block only. Exclude other nursing block.
+- Sheridan College · Architectural Technician – Sustainable Design | 12a22cfa-2bf4-40ac-bc86-f5a1c4ae9366 | e00bf939-20bd-47b9-85ca-fce4ca999a0b | Ontario Secondary School Diploma o … gram prior to application. Academic block only. Code split, no intake inference.
+- Sheridan College · Diagnostic Imaging Technology | 75243d40-2ac2-4e34-a6f1-52acc9237d03 | 0d0923af-717d-471a-b7e9-e9c25225cb6c | Ontario Secondary School Diploma o … ademic Upgrading program . First block only. Exclude other nursing block.
+- Sheridan College · Graphic Design – Creative Strategies | 513e0887-edef-4005-8032-be0c84b6dc49 | 7e792a66-892b-43f9-9f5d-1d2945addb97 | Ontario Secondary School Diploma o … ademic Upgrading program . First block only. Exclude other nursing block.
+- Sheridan College · Nutrition and Food Service Management | a1538626-f08a-47f1-8ae8-42aa11960233 | a2f8269b-a5ef-419e-be19-3c205eb1e6df | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Graphic Design – Creative Practice | c69d3979-01fb-45e8-a3eb-9d66914b1285 | acbdd123-46ef-45b4-8e42-83fe49cee626 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Interactive Media Management – Digital Design | 9e1afe2a-b641-4429-92bb-f93aae07db58 | 37e92302-10e8-4cf2-9adb-a4274c9f2e37 | Postsecondary diploma, advanced di … nologies and applications. 
+- Sheridan College · Practical Nursing | bb62726e-b712-4c6f-8d69-13ff0870c338 | 8cdda2ae-dc53-4b8d-a6e5-f99f7949622c | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Advertising and Marketing Communications | df7ad368-cb25-4317-9fe5-726035f5979c | d704d8f6-7083-46e0-bc79-f8f271f10e75 | Ontario Secondary School Diploma o … ademic Upgrading program . First block only. Exclude other nursing block.
+- Sheridan College · Plumbing Technician | dda257a0-fccb-4b50-b205-44c33cfb073b | ecdabb5c-89b7-408d-8572-fead43c127d6 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · General Arts & Science – University Profile | 1e5fab6b-a201-47f8-bbc1-f1bf9c9d0c89 | 4bd9f9eb-bcf1-42d1-8ee6-f3996267022b | Ontario Secondary School Diploma o … ademic Upgrading program . First block only. Exclude other nursing block.
+- Sheridan College · Electrical Techniques | 5f16f3c9-cd6a-4b64-ab77-74923428af42 | 7fa2b85f-1944-4375-be78-f6cce9dbca9e | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Visual and Creative Arts | 4619ff1d-c765-4a7f-8e5a-ae8ad744091b | 749c8b2a-3636-43dd-9fc3-cd780bab4874 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · General Arts & Science – University Profile (Certificate) | 40375383-ddc6-40b7-aff2-901e05117928 | 667f7f1c-0921-4eff-a4cc-d4a43666fe26 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Police Foundations | 65788f99-8f88-489b-ab40-079ff4d8d8d2 | 0178f394-b1d0-403e-9375-9516aa48353c | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Biotechnology | 04f01974-e92f-42c3-9235-505e9830d865 | aff39dae-8ea4-418e-858b-30f88e835380 | Ontario Secondary School Diploma o … gram prior to application. 
+- Sheridan College · Office Administration – Health Services | 5b54a96a-34b5-4b0e-a156-a6eddb769ea2 | 5820ca44-ec9a-4e99-bad8-02fb87e4ef42 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Advertising and Marketing Communications – Management | 6139d5b7-528a-4a82-94eb-2ced9ef2a9a5 | 67fdd4c0-d452-4df5-935b-1a7e538fee19 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Electrical Engineering Technician | bb3eb238-c153-4019-98d3-cfb29e734311 | e3174a7f-90f3-4062-90d0-bdbd21ec62df | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Child and Youth Care | 9da4cdcb-1df8-4ce1-aff5-4a9f20dcf6d5 | 02c485f6-42a0-4187-b26b-9758b8bd9241 | Ontario Secondary School Diploma o … ademic Upgrading program . First block only. Exclude other nursing block.
+- Sheridan College · Project Management – Information Technology | 5708762b-6ca4-4556-9af5-1c82c146f8ca | 6cbb4f58-a8da-4d21-9036-cae707c4b85a | Postsecondary diploma, advanced di … etermined by the college). 
+- Sheridan College · Pharmacy Technician | dc4240a4-ef69-4eff-a5d9-0abe3639f4d9 | bca16512-2e80-44f7-a2f3-58c01c53c6c4 | Ontario Secondary School Diploma ( …  requirements must be met. 
+- Sheridan College · Supply Chain Management – Logistics Automation | 7995ab71-c017-48da-8dc0-996640532683 | e0171057-959a-4094-8e88-88551531d75d | Postsecondary 2-year diploma, 3-ye … gh related work experience 
+- Sheridan College · Media Fundamentals | da6a7a2a-152c-43e0-93bc-28408650b72a | f59da53a-6719-49b4-86b5-7fe9c5c91c84 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Welding Techniques | 8e85a502-1cb3-4e6c-b4c0-761a38153a19 | 1136049b-b351-4080-9244-29ab8a2f2498 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · English for Academic Purposes (EAP) | 5b90f686-08bf-4f85-beb7-ae86b042aca2 | f57c474f-34e0-4b02-a433-2f56a867a782 | Ontario Secondary School Diploma o …  the first day of classes. 
+- Sheridan College · Construction Engineering Technician – Sustainability | 44f5a156-8cc6-4efa-86f2-104857477fe7 | 7236cf7c-7c7a-4935-8d17-1c197be83e16 | Ontario Secondary School Diploma o … gram prior to application. 
+- Sheridan College · Computer Engineering Technician – Artificial Intelligence | a1471dbc-7bca-4da1-9653-06121e4c3232 | 8af66cf3-c22f-4cea-96ad-adc3e3f7244a | Ontario Secondary School Diploma o … gram prior to application. 
+- Sheridan College · Art Fundamentals | f1d25520-b255-4117-b78c-db96d477c63b | aec857a0-76fe-45d1-bc16-c1d75e2b37d6 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Computer Systems Technician – Cyber Security | 0e722fec-e2cc-4092-b2cc-66b20230c8ef | 060bec8d-2596-41c9-ba6f-725eccc72c73 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Animal Care | 31b1c6ba-3008-44b9-95c7-01a620605a00 | e83cf749-167a-46e1-8f6f-ea80830993c3 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Early Childhood Education | d8628d80-037b-4bd5-b50e-c7e5c8e11a9d | a1093831-b134-4e9f-ba5d-9f7c4afa6d5c | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Electromechanical Engineering Technician – Mechatronics and Robotics | b1777851-cc82-4178-b147-f9d8f135c806 | 67e16d4e-7720-4b4a-b535-e729d2c23169 | Ontario Secondary School Diploma o … gram prior to application. 
+- Sheridan College · Pre-Health Sciences Pathway to Advanced Diplomas and Degrees | 862d5ac7-3d6a-4bd8-8953-b27751f0c49c | 112c4438-ce51-4a67-9bc7-9ea5f7259399 | Ontario Secondary School Diploma,  … ademic Upgrading program . 
+- Sheridan College · Personal Support Worker | ab058d4d-3bf5-4b53-b873-872d08e2f927 | 92c0066e-0cd7-4c77-9a0f-1f3d4953609d | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Construction Techniques | 98dc2c82-5b25-458a-a0f2-5c4d65ed07f7 | a5dc18c7-af78-4fad-b288-a130e35da04b | Ontario Secondary School Diploma ( … ademic Upgrading program . 
+- Sheridan College · Architectural Technology – Sustainable Design | efec996d-29d4-40a9-8ecb-727b05732e3b | 73615726-dbe4-4d7b-98d4-cc185af9b567 | Ontario Secondary School Diploma o … gram prior to application. Academic block only. Code split, no intake inference.
+- Sheridan College · Welding and Fabrication Technician | 2d8f4e7c-cccc-45b6-939e-553eaf5035fd | 613d5f27-0c2b-4148-b769-449ac32ee0d5 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Makeup for Media and Creative Arts | 4e38dcfa-dcfb-4304-b5f8-bb043ca88b9a | 7574d456-c47d-4cb7-984a-d56cba04ab73 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+- Sheridan College · Interior Decorating | 81ee1b99-c660-4d2b-b45b-144fac7c5640 | 25fb938b-a585-48a7-8313-33ffa2369fe6 | Ontario Secondary School Diploma o … ademic Upgrading program . 
+
+### V6 · New Zealand, 3 January through 3 March 2027 inclusive
+
+806 active dated starts on active courses. Excluded 12 withdrawn. Newest snapshot or provider course text at the exact course URL, falling back to the citation URL if unbound. 801 distinct newest copies. Read-only search of existing hash-matched page_text_v1 text for date, application, audience and closure wording. No new reader jobs. Candidate date snippets include year-before-day layouts. A navigational Apply link, an international price, an undated month, an unconstrained semester banner or a domestic offer alone does not prove the international intake remains open. PASS covers the evidence as stored, never real-time seat availability.
+
+**Published-course checks, all HOLD for open status** · Lincoln Viticulture and Oenology and Applied Science show 22 Feb, an Apply link or a general Semester 1 banner only. Toi Ohomai Tourism and Travel shows “22 Feb 2027 Apply now” but requires the international view. Waikato Disability and Inclusion lists Trimester A (March), not an open international 1 March intake. Do not infer withdrawal. No public-facing change.
+
+Each entry lists course, intake row, live start and latest copy, then the matched words or missing test. Short IDs are unique within this review.
+
+#### COORD-S1 · 13 HOLD with explicit restrictions, expired deadline or later intake
+
+
+Massey University
+
+- Postgraduate Diploma in Public Health (Level 8) | 7c392aee-2cec-4b01-a1b7-72c45f1324d8 | 2027-02-22 | 97e67ad6-3709-4ef0-825b-fb8a62cb142b | ealand citizens and residents Not open to international students Key dates Admission application due dates Cou
+
+NorthTec
+
+- Bachelor of Nursing (Level 7) | ae01238d-cba2-4279-812d-fdef5d8cefce | 2027-02-15 | 91786dd2-a58f-4e46-8184-26ff6ba5c962 | d requires. This programme is not open to international students. Bachelor of Nursing Whangārei Bachelor of Nu
+- New Zealand Certificate in Automotive Engineering (Level 3) | 8801abfd-3378-4233-b139-6eb585ce421c | 2027-02-15 | 4fcce8df-9a10-4a8c-ac55-eccb55466699 | d requires. This programme is not open to international students. Certificate in Automotive Engineering (Level
+- New Zealand Certificate in Commercial Barbering (Level 4) | f3d99c86-f3a8-40cc-9cd0-5847f86af76c | 2027-02-15 | 2e8c5516-8411-4f2e-89ee-ea523d2f531e | d requires. This programme is not open to international students. Certificate in Commercial Barbering (Level 4
+- New Zealand Certificate in Cookery (Level 3) | 56a2ae28-bd74-4905-b84a-c95c9ed06f60 | 2027-02-15 | 84e1a6ff-a942-4d0a-85db-1f7f844700dc | d requires. This programme is not open to international students. Certificate in Cookery (Level 3) Whangārei C
+- New Zealand Certificate in Cookery (Level 4) | 8f83b7ed-db69-4e97-959c-b3f71fbb5768 | 2027-02-15 | 6201f66d-dcb0-47d4-97e1-fef89b5d0d54 | d requires. This programme is not open to international students. Certificate in Cookery (Level 4) Kaitaia Cer
+- New Zealand Certificate in Health and Wellbeing (Social and Community Services) (Level 4) | 41512a33-8ca7-4fcd-a821-66cef457577f | 2027-02-15 | 1227d052-1c0c-4696-96bb-1dccb312ba77 | d requires. This programme is not open to international students. Certificate in Health and Wellbeing (Social
+- New Zealand Diploma in Environmental Management (Level 5) | ec5e15d8-a7b8-4ba4-8cc5-afa219723885 | 2027-02-15 | 90a32c21-07ac-4217-baf1-dcc25dde63f7 | d requires. This programme is not open to international students. Diploma in Environmental Management (Level 5
+- New Zealand Diploma in Environmental Management (Level 6) | f86164bf-26ce-4d99-9bf2-a4fe67115f0a | 2027-02-15 | 05b67e72-ad2e-41e9-80b6-284cc2f67266 | d requires. This programme is not open to international students. Diploma in Environmental Management (Level 6
+
+University of Canterbury
+
+- Postgraduate Certificate in Cyber Security (Level 8) | 70b79a17-c81f-4d44-ae26-83d9ba1b5d3b | 2027-02-22 | 3a813495-ab85-4b93-87da-81205271c54b | udents International students Enrolments currently closed The Postgraduate Certificate in Cyber Security will be
+- Postgraduate Diploma in Clinical Psychology (Level 8) | 8dc8c283-aeae-499c-8978-2f62638c0d5c | 2027-02-22 | 79fa5079-9c68-463a-8c0b-277c3219f3cb | Applications close on 20 September 2026 for the February 2027 intake.
+- Postgraduate Diploma in Psychology Assistance (Level 8) | 4770a8b5-c394-4366-b758-d94949cb8492 | 2027-02-22 | 94462783-550f-491b-8c15-c22d6e04c17a | ne: The deadline for the 2026 intake has closed. The next intake is planned for February 2028. Applica
+
+University of Waikato
+
+- Master of Nursing Practice (Level 9) | 3bfed521-3114-46aa-bae1-7fd07c548571 | 2027-03-01 | 53080bd2-276b-447b-bb4f-4f6eeb996f1b | The next intake will be in 2028.
+
+#### PASS · 4
+
+
+Aesthetics House Limited
+
+- New Zealand Certificate in Beauty Therapy (Level 4) | e4f4b7cb-74d9-4dcd-a9fe-e0cac13d43c4 | 2027-02-01 | 0f3e2898-8c10-45c7-80f0-485fd5b304e0 | international fees, applications open 1 Sep 2026 · Current Upcoming Intake February 2027 Starts 1 February 2027 Finishes 17 December 2027 Domestic fees $13,193 International fees $2
+- New Zealand Diploma in Beauty Therapy (Level 5) | 52494cd0-e201-41d2-b8c7-6db160105719 | 2027-01-18 | d80078d0-4d05-400c-a0bc-16cd888734fb | international fees, applications open 1 Sep 2026 · ming Intake February 2027 RPL version Starts 18 January 2027 Finishes 18 June 2027 Domestic fees $7,700 International fees $15,186
+
+Yoobee Colleges Limited
+
+- Master of Management (Level 9) | 1fa44e73-df29-47c4-a216-62830ebc96f9 | 2027-01-18 | b026bc3c-f51b-4d1c-a3ff-77007610bb1e | open to international students, Enrol Now · unny Street Campus 2 Bunny Street Wellington 18 January 2027 City Road Campus Level 4, 3 City Road Auckland 16 November 2026 18 Ja
+- Master of Software Engineering (Level 9) | d3c64a00-dec8-443e-aea3-2eba65394694 | 2027-01-18 | 8c50a835-4ccb-4304-b025-c5502fcd2047 | open to international students, Enrol Now · vel 4, 3 City Road Auckland 16 November 2026 18 January 2027 5 April 2027 26 July 2027 15 November 2027 Colombo Street Campus 573
+
+#### Not judged · 22 inaccessible latest texts
+
+
+Ara Institute of Canterbury
+
+- Bachelor of Applied Management (Level 7) | 5aba1995 | 2027-02-15 | 5a337a2a-5 | No matching text
+- Graduate Diploma in Human Resource Management (Level 7) | 6b084e72 | 2027-02-15 | 806c676c-3 | No matching text
+- Graduate Diploma in Marketing and Sales (Level 7) | ef28de98 | 2027-02-15 | 59bf4b6e-9 | No matching text
+- Graduate Diploma in Quantity Surveying (Level 7) | ed7e571b | 2027-02-15 | 1bd09698-1 | No matching text
+- Master of Creative Practice (Level 9) | 4ba1fa43 | 2027-02-15 | ceaf7199-d | No matching text
+- Master of Sustainable Practice (Level 9) | 763eabc5 | 2027-02-08 | 382fb552-c | No matching text
+- New Zealand Certificate in Beauty Therapy (Level 4) | 37d570f5 | 2027-02-22 | e007ca70-e | No matching text
+- New Zealand Certificate in Business (Administration and Technology) (Level 3) | 73c32fdf | 2027-02-08 | 162e235a-c | No matching text
+- New Zealand Certificate in DJ and Music Production (Level 4) | 8bc4c11a | 2027-02-22 | cd1f5c72-5 | No matching text
+- New Zealand Certificate in Early Childhood Education and Care (Introductory Skills) (Level 3) | 63879ffa | 2027-02-15 | 63ed595f-7 | No matching text
+- New Zealand Certificate in Electrical Pre-Trade (Level 3) | 7519a3e9 | 2027-02-09 | d791981d-0 | No matching text
+- New Zealand Certificate in Exercise (Level 4) | 1820bebf | 2027-02-15 | 9b8e0ef6-8 | No matching text
+- New Zealand Certificate in Fashion (Level 4) | 8460abdd | 2027-02-15 | bbbb23c2-e | No matching text
+- New Zealand Certificate in Music (Level 4) | e555ad5c | 2027-02-22 | 0b2a28ff-d | No matching text
+- New Zealand Diploma in Beauty Therapy (Level 5) | 83764314 | 2027-02-22 | 096f0775-6 | No matching text
+- Postgraduate Certificate in Sustainable Practice (Level 8) | 2ea4ca08 | 2027-02-08 | a88533ee-a | No matching text
+- Postgraduate Diploma in Osteopathy (Level 8) | 1a768d2d | 2027-02-15 | c4ffc5d5-1 | No matching text
+
+Manukau Institute of Technology and Unitec - Unitec
+
+- Bachelor of Social Work (Level 7) | f1b1e338 | 2027-02-22 | 2fb8cda6-4 | No matching text
+- Master of Professional Accounting (Level 9) | c73528bd | 2027-02-22 | 34930de7-c | No matching text
+
+Whitecliffe Education Limited
+
+- Bachelor of Fine Arts (Honours) (Level 8) | ca2a3926 | 2027-02-01 | 4e5a9be5-f | No matching text
+- Master of Fine Arts (Level 9) | edf4b6d0 | 2027-02-01 | 27ac84d3-3 | No matching text
+
+Whitireia and WelTec
+
+- Bachelor of Nursing Pacific (Level 7) | f6fbb8eb | 2027-02-09 | ad307401-f | No matching text
+
+#### HOLD · 767 remaining, availability unproved, not a claim of closure
+
+
+Ara Institute of Canterbury
+
+- Bachelor of Architectural Studies (Level 7) | 9d9f8c86 | 2027-02-22 | cd420bda-f | No scoped opening · - Yr 1 - Feb 2027 - Christchurch Start date: 22 February 2027 Apply Part Time - Bachelor of Arch
+- Bachelor of Musculoskeletal Health (Level 7) | 5470446c | 2027-02-15 | 5e2acd14-6 | No scoped opening · per year Apply Now Request Info Start date: 15 February 2027 All campuses Madras Street Campus B
+- Bachelor of Music (Level 7) | b12439ca | 2027-02-22 | efff0e30-0 | No scoped opening · - Yr 1 - Feb 2027 - Christchurch Start date: 22 February 2027 Apply Music Performance - Bachelor
+- Bachelor of Social Work (Level 7) | 7f718c88 | 2027-02-08 | d8f27300-a | 15 December close date, scope unresolved
+- Bachelor of Sustainability and Outdoor Education (Level 7) | 380602b1 | 2027-02-15 | 0e8a5717-0 | No scoped opening · 31, 2026 Apply Now Request Info Start date: 15 February 2027 All campuses Madras Street Campus B
+- Graduate Diploma in Construction Management (Level 7) | 056b873c | 2027-02-15 | e39a3dae-5 | No scoped opening · gement - Feb 2027 - Christchurch Start date: 15 February 2027 Apply Part Time - Graduate Diploma
+- Graduate Diploma in Event Management (Level 7) | 15a44dd1 | 2027-02-15 | 0aafe103-a | No scoped opening · 3996-EVMA Apply Now Request Info Start date: 15 February 2027 All campuses Madras Street Campus 
+- Graduate Diploma in Information & Communication Technologies (Level 7) | 2d6cd7f1 | 2027-02-15 | b49456ce-7 | No scoped opening · nology - Feb 2027 - Christchurch Start date: 15 February 2027 Apply Graduate Diploma in Informat
+- Graduate Diploma in Laboratory Technology (Level 7) | b10328a7 | 2027-02-15 | b81e98f3-c | No scoped opening · 31, 2026 Apply Now Request Info Start date: 15 February 2027 All campuses Madras Street Campus G
+- New Zealand Certificate in Baking (Generalist) (Level 4) | 9749877f | 2027-02-01 | 3ed15883-d | No scoped opening · 31, 2027 Apply Now Request Info Start date: 01 February 2027 All campuses Madras Street Campus N
+- New Zealand Certificate in Creativity (Level 4) | e8215ae2 | 2027-02-15 | a1930539-3 | No scoped opening · vel 4) - Feb 2027 - Christchurch Start date: 15 February 2027 Apply New Zealand Certificate in C
+- New Zealand Certificate in Digital Media and Design (Level 4) | 988a1c28 | 2027-02-15 | 3c85ceb0-3 | No scoped opening · dia and Design - Feb 2027 - CHCH Start date: 15 February 2027 Apply NZ Certificate in Digital Me
+- New Zealand Certificate in Performing Arts (Level 4) | dd45c193 | 2027-02-22 | 9d85a762-d | No scoped opening · per year Apply Now Request Info Start date: 22 February 2027 All campuses Madras Street Campus N
+- New Zealand Diploma in Architectural Technology (Level 6) | 03bba542 | 2027-02-22 | 2c4e85fb-c | No scoped opening · - Yr 1 - Feb 2027- Christchurch Start date: 22 February 2027 Apply Part Time - NZ Diploma in Arc
+- New Zealand Diploma in Cybersecurity (Level 6) | 41e16be9 | 2027-02-15 | 13471a4e-6 | No scoped opening · curity - Feb 2027 - Christchurch Start date: 15 February 2027 Apply New Zealand Diploma in Cyber
+- New Zealand Diploma in Information Technology Technical Support (Level 5) | 7f51e5a6 | 2027-02-15 | 0decdb97-d | No scoped opening · 31, 2026 Apply Now Request Info Start date: 15 February 2027 All campuses Madras Street Campus N
+- New Zealand Diploma in Wellness and Relaxation Massage (Level 5) | 30beeee8 | 2027-02-15 | ffbbd4ca-6 | No scoped opening · per year Apply Now Request Info Start date: 15 February 2027 All campuses Madras Street Campus N
+- Postgraduate Certificate in Applied Management (Level 8) | 5872b596 | 2027-02-08 | febc5b38-a | No scoped opening · ertificate in Applied Management Start date: 08 February 2027 Apply Postgraduate Certificate in 
+- Postgraduate Diploma in Applied Management (Level 8) | 3b5f1a1c | 2027-02-08 | 7936b306-1 | No scoped opening · te Diploma In Applied Management Start date: 08 February 2027 Apply Postgraduate Diploma In Appl
+- Postgraduate Diploma in Creative Practice (Level 8) | 73ceb8df | 2027-02-15 | e844fe0d-8 | No scoped opening · actice - Feb 2027 - Christchurch Start date: 15 February 2027 Apply Postgraduate Diploma in Crea
+- Postgraduate Diploma in Sustainable Practice (Level 8) | 2afbb089 | 2027-02-08 | 81ccfbdb-8 | No scoped opening · 31, 2026 Apply Now Request Info Start date: 08 February 2027 All campuses Madras Street Campus P
+
+Auckland Institute of Studies Limited
+
+- New Zealand Diploma in Information Technology Technical Support (Level 5) | 572481c5 | 2027-02-02 | ef1983c6-e | No scoped opening · uration 3 semesters full-time Start Dates in 2027 Trimester 1, 2027 - 02 February Trimester 2, 2
+
+Auckland University of Technology
+
+- Bachelor of Architecture and Future Environments (Level 7) | b847df16 | 2027-02-22 | 8eb3af37-4 | No scoped opening · rojects of varying scales and complexity. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Bachelor of Arts (Honours) (Level 8) | 8a6b9259 | 2027-02-22 | 85b369f7-f | No scoped opening · d research at master's or doctoral level. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Bachelor of Arts (Level 7) | edd2adf0 | 2027-02-22 | 45e7e2ea-0 | No scoped opening · ychology, event management and education. "> 22 Feb 2027 12 Jul 2027 "> Diploma in Arts (prepare
+- Bachelor of Arts (NZSL-English Interpreting) (Level 7) | 6a4886bb | 2027-02-22 | b870b1f5-5 | No scoped opening · a career as an NZSL-English interpreter. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to M
+- Bachelor of Business (Level 7) | 1c92ae51 | 2027-02-22 | 7ca86480-6 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Diploma in Business (pre
+- Bachelor of Business and Bachelor of Computer and Information Sciences (Level 7) | 380a2646 | 2027-02-22 | 679b8921-b | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Bachelor of Business and Bachelor of International Hospitality Management (Conjoint) (Level 7) | 8167c8a6 | 2027-02-22 | 05d5c77b-0 | No scoped opening · ty management in as little as four years. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Bachelor of Communication Studies (Level 7) | 3c0dc79f | 2027-02-22 | 0ef5019e-6 | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Bachelor of Computer and Information Sciences (Level 7) | 67375f13 | 2027-02-22 | c48469d3-7 | No scoped opening · to education, and healthcare to finance. "> 22 Feb 2027 12 Jul 2027 "> Diploma in Computer and I
+- Bachelor of Construction (Level 7) | 3973b44e | 2027-02-22 | 0b7aec2d-f | No scoped opening · tudy the Bachelor of Construction at AUT. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Bachelor of Design (Level 7) | 59a1fec0 | 2027-02-22 | a78ebeff-9 | No scoped opening · ed environment with excellent facilities. "> 22 Feb 2027 "> Diploma in Design Tītohu mō te Hoaho
+- Bachelor of Education ([Specialty] Teaching) (Level 7) | 84eb36d5 | 2027-02-22 | 3ee7fcd1-5 | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Bachelor of Engineering (Honours) (Level 8) | fd1599ee | 2027-02-22 | 15d203f3-f | No scoped opening · programme is internationally recognised. "> 22 Feb 2027 12 Jul 2027 "> Diploma in Engineering (p
+- Bachelor of Engineering Technology (Level 7) | b19955a8 | 2027-02-22 | db2c4431-6 | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 12 Jul 2027 "> Diploma in Engineering (
+- Bachelor of Health Science (Honours) (Level 8) | 51486310 | 2027-02-22 | fd5e76fa-9 | No scoped opening · ome will be provided as soon as possible. "> 22 Feb 2027 "> We value your privacy We use cookies
+- Bachelor of Health Science (Level 7) | bb4b15a9 | 2027-02-22 | 66865ef9-f | No scoped opening · ome will be provided as soon as possible. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Bachelor of Health Science (Midwifery) (Level 7) | ed09c45a | 2027-02-22 | 71193deb-d | No scoped opening · lor of Health Science (Midwifery) degree. "> 22 Feb 2027 "> We value your privacy We use cookies
+- Bachelor of Health Science and Bachelor of Business conjoint degree (Level 7) | 5cd7bfa6 | 2027-02-22 | a75a3337-8 | No scoped opening · y, in as little as four and a half years. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Bachelor of Health Science in Podiatry (Level 7) | c8f25b09 | 2027-02-22 | 548d8545-5 | No scoped opening · nd where you can study a podiatry degree. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Bachelor of International Hospitality Management (Level 7) | e546a244 | 2027-02-22 | 11014cc9-9 | No scoped opening · to create memorable customer experiences. "> 22 Feb 2027 12 Jul 2027 "> Diploma in Arts (prepare
+- Bachelor of Laws (Honours) (Level 8) | c57fa6c0 | 2027-02-22 | 7cc7dd03-8 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Bachelor of Laws (Level 7) | 7e3c3bde | 2027-02-22 | 35d6c609-4 | No scoped opening · sultancies and commercial establishments. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Bachelor of Medical Laboratory Science (Level 7) | 8d153f75 | 2027-02-22 | e01221e2-3 | No scoped opening · you for a career in this exciting field. "> 22 Feb 2027 "> Skip to Content Skip to Main navigati
+- Bachelor of Science (Honours) (Level 8) | e5a56d3e | 2027-02-22 | 8192e540-0 | No scoped opening · mathematics, computer science or science. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Bachelor of Science (Level 7) | bf598cc1 | 2027-02-22 | 988dbd4f-c | No scoped opening · he start of a lifelong career in science. "> 22 Feb 2027 12 Jul 2027 "> Diploma in Science (prep
+- Bachelor of Sport and Recreation (Honours) (Level 8) | 78cae9b1 | 2027-02-22 | 39dd2bb3-e | No scoped opening · chelor of Sport and Recreation (Honours). "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Bachelor of Sport and Recreation (Level 7) | 75ddb598 | 2027-02-22 | 3aa5965b-2 | No scoped opening · e Bachelor of Sport, Exercise and Health. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Bachelor of Visual Arts (Level 7) | c1b3c59a | 2027-02-22 | c6f8ac32-d | No scoped opening · e many other roles within the art sector. "> 22 Feb 2027 "> We value your privacy We use cookies
+- Certificate in Applied Science (Level 4) | dca8cb2f | 2027-02-22 | 15f64d69-c | No scoped opening · any options in sciences or related areas. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Certificate in Science and Technology (Level 4) | e00dd532 | 2027-02-22 | 94bb1fb7-f | No scoped opening · ilable. AUT encourages early application. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Diploma in Arts (Level 5) | 6bf407ec | 2027-02-22 | d3588ca2-4 | No scoped opening · s and prepare yourself for further study. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Diploma in Business (Level 5) | 55e3cb6d | 2027-02-22 | 04c9d23c-a | No scoped opening · s and prepare yourself for further study. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Diploma in Computer and Information Sciences (Level 5) | 7cbdc260 | 2027-02-22 | 29ac10f5-9 | No scoped opening · s and prepare yourself for further study. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Diploma in Design (Level 5) | bcdb4897 | 2027-02-22 | dd07687e-8 | No scoped opening · n and prepare yourself for further study. "> 22 Feb 2027 "> We value your privacy We use cookies
+- Diploma in Engineering (Level 5) | 2e23a500 | 2027-02-22 | e9ec4dcd-3 | No scoped opening · other way into AUT and your dream degree. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Diploma in Science (Level 5) | ca8453b8 | 2027-02-22 | 41d90900-3 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Certificate in Arts (Level 7) | 9c58e922 | 2027-02-22 | 9e429b2d-3 | No scoped opening · ment or international tourism management. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Graduate Certificate in Health Science (Level 7) | dc4fc141 | 2027-02-22 | 5ad295c2-4 | No scoped opening · e Graduate Certificate in Health Science. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Certificate in International Hospitality Management (Level 7) | b43dc09e | 2027-02-22 | 2cfae945-e | No scoped opening · study or develop knowledge in a new area. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Certificate in Science (Level 7) | f92f7ab1 | 2027-02-22 | 654b432a-c | No scoped opening · with the Graduate Certificate in Science. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Certificate in Sport & Exercise (Level 7) | 0d2bded0 | 2027-02-22 | 4a9c0f45-3 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Diploma in Architecture (Level 7) | b9ca2b26 | 2027-02-22 | f0ebb824-c | No scoped opening · he Master of Architecture (Professional). "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Graduate Diploma in Arts (Level 7) | 755a228b | 2027-02-22 | 9662d5f7-2 | No scoped opening · ts is ideal if you already have a degree. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Graduate Diploma in Business (Level 7) | 3688a326 | 2027-02-22 | b9920c29-f | No scoped opening · he one-year Graduate Diploma in Business. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Diploma in Computer and Information Sciences (Level 7) | 66f36c39 | 2027-02-22 | 197599e1-1 | No scoped opening · oma in Computer and Information Sciences. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Diploma in Health Science (Level 7) | edf8d4b7 | 2027-02-22 | 0ff3f00d-7 | No scoped opening · h the Graduate Diploma in Health Science. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Diploma in International Hospitality Management (Level 7) | ee2f4413 | 2027-02-22 | 19797b1a-4 | No scoped opening · ernational Hospitality Management at AUT. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Graduate Diploma in Science (Level 7) | 17028809 | 2027-02-22 | 95343487-f | No scoped opening · reat choice if you already have a degree. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Graduate Diploma in Sport and Exercise (Level 7) | 17d4e985 | 2027-02-22 | 76b7a089-2 | No scoped opening · her your career in as little as one year. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Analytics (Level 9) | e4f48a07 | 2027-02-22 | f98b32bc-7 | No scoped opening · aster of Analytics addresses this demand. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Applied Finance (Level 9) | aaecc006 | 2027-03-01 | c5574909-4 | No scoped opening · n open until all places have been filled. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Master of Architectural Design Management (Level 9) | 15c38712 | 2027-02-22 | fddf38e4-e | No scoped opening · aster of Architectural Design Management. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Architecture (Professional) (Level 9) | b33157ef | 2027-02-22 | b686d1f3-5 | No scoped opening · f for a career as a registered architect. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Master of Arts (Level 9) | 6bf80c03 | 2027-02-22 | 4ab3d4d8-a | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Business (Level 9) | 30d86aa5 | 2027-02-22 | 90eb7392-e | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Business Administration (Level 9) | 9ce3a410 | 2027-02-22 | 30a1f797-d | No scoped opening · ly as soon as possible to secure a place. "> 22 Feb 2027 3 May 2027 12 Jul 2027 20 Sep 2027 "> K
+- Master of Business Management (Level 9) | b1ed8e0d | 2027-03-01 | e248a94a-5 | No scoped opening · n open until all places have been filled. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Master of Communication Studies (Level 9) | 1825ff43 | 2027-02-22 | 8a23cd90-d | No scoped opening · n, and research a topic of your interest. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Computer and Information Sciences (Level 9) | c81d6fa2 | 2027-02-22 | 73838ed3-3 | No scoped opening · ter of Computer and Information Sciences. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Master of Construction Management (Level 9) | d19d6f0a | 2027-02-22 | d87cf2c8-3 | No scoped opening · to manage complex construction projects. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to M
+- Master of Cyber Security and Digital Forensics (Level 9) | bb9126ba | 2027-02-22 | e2256a2f-d | No scoped opening · the need for professionals in this field. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Design (Level 9) | cf69a55a | 2027-02-22 | e3668511-6 | No scoped opening · n and creative practice through research. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Master of Disaster Risk Management and Development (Level 9) | 864a490a | 2027-02-22 | 594bd317-7 | No scoped opening · e, and research a topic of your interest. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Education (Level 9) | 5d076d57 | 2027-02-22 | e922092c-6 | No scoped opening · the broader area of educational studies. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We 
+- Master of Engineering (Level 9) | ea927c1f | 2027-02-22 | 50dbe1a0-7 | No scoped opening · sis or a research project in engineering. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Engineering Project Management (Level 9) | 8bc83a8d | 2027-02-22 | 47bf792a-5 | No scoped opening · nagement skills and further their career. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Gastronomy (Level 9) | 70c6870b | 2027-02-22 | 3c91bfd1-5 | No scoped opening · programme offered at the AUT City Campus. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Master of Global Business (Level 9) | b8bc4d21 | 2027-03-01 | a57d0bf3-f | No scoped opening · n open until all places have been filled. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Master of Health Practice (Level 9) | ac3cdf83 | 2027-02-22 | 9a8c1c7e-2 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Master of Health Science (Level 9) | 42af8aa7 | 2027-02-22 | 6a13136f-1 | No scoped opening · ome will be provided as soon as possible. "> 22 Feb 2027 12 Jul 2027 "> search for a course "> W
+- Master of Information Technology Project Management (Level 9) | 679c1d41 | 2027-02-22 | d08755cb-3 | No scoped opening · e Master of IT Project Management at AUT. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of International Hospitality Management (Level 9) | 11f23c62 | 2027-02-22 | 43d46f37-7 | No scoped opening · ality with this 18-month master's degree. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Master of International Tourism Management (Level 9) | b27c7fc2 | 2027-02-22 | 9d1c37b0-9 | No scoped opening · ree you can progress your career further. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Master of Laws (Level 9) | a12131c3 | 2027-02-22 | d1a04589-d | No scoped opening · egal knowledge and legal research skills. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Marketing (Level 9) | 6e149e40 | 2027-03-01 | 867fd34a-2 | No scoped opening · n open until all places have been filled. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Master of Philosophy (Level 9) | c5e76d31 | 2027-02-01 | d67d7300-9 | No scoped opening · held over for the subsequent start date. "> 1 Feb 2027 3 May 2027 5 Jul 2027 4 Oct 2027 "> Skip 
+- Master of Physiotherapy Practice (Level 9) | 515742f2 | 2027-01-25 | 49dce78f-6 | No scoped opening · ome will be provided as soon as possible. "> 25 Jan 2027 "> Skip to Content Skip to Main navigat
+- Master of Psychotherapy (Level 9) | 3206d9f6 | 2027-02-22 | 4c4fd296-e | No scoped opening · ome will be provided as soon as possible. "> 22 Feb 2027 "> We value your privacy We use cookies
+- Master of Public Health (Level 9) | bc4074cf | 2027-02-22 | 2347e5e4-5 | No scoped opening · est with the AUT Master of Public Health. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Science (Level 9) | bc3db80a | 2027-02-22 | 2df90d82-8 | No scoped opening · e, or computer and mathematical sciences. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Science (Research) (Level 9) | 76e5e94a | 2027-02-22 | f983f7c7-e | No scoped opening · nce through the one-year research thesis. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Sport, Exercise and Health (Level 9) | 7cfd1389 | 2027-02-22 | 841060c9-3 | No scoped opening · g research in sport, exercise and health. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Master of Supply Chain Management (Level 9) | e1e7f978 | 2027-03-01 | 8ddc2d7f-0 | No scoped opening · tudents with any bachelor&rsquo;s degree. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Master of Visual Arts (Level 9) | 167000d2 | 2027-02-22 | db5667b3-a | No scoped opening · search degree for creative professionals. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Postgraduate Certificate in Advanced Nursing Practice (Level 8) | 51949ee5 | 2027-02-22 | 56f6bc73-e | No scoped opening · th this postgraduate nursing certificate. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in Arts (Level 8) | 1759aa61 | 2027-02-22 | 2e173bc3-9 | No scoped opening · creating a very flexible course of study. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in Business (Level 8) | 6d3c7cff | 2027-02-22 | 007ee984-3 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Certificate in Business Administration (Level 8) | ca3feccd | 2027-02-22 | 0c94cb1b-8 | No scoped opening · ly as soon as possible to secure a place. "> 22 Feb 2027 3 May 2027 12 Jul 2027 20 Sep 2027 "> K
+- Postgraduate Certificate in Business Studies (Level 8) | d6f3e8e7 | 2027-03-01 | 7477f1dd-d | No scoped opening · n open until all places have been filled. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Postgraduate Certificate in Communication Studies (Level 8) | a523dbc2 | 2027-02-22 | 5522d25e-d | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Certificate in Computer and Information Sciences (Level 8) | f28407b0 | 2027-02-22 | e06f48ab-c | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in Disaster Risk Management and Development (Level 8) | ab44327e | 2027-02-22 | 7f943696-9 | No scoped opening · nd manage disaster response and recovery. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in Education [Specialty] (Level 8) | 1140db55 | 2027-02-22 | a63fd860-d | No scoped opening · 30-point courses in an area of education. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in Engineering (Level 8) | 804361a4 | 2027-02-22 | c13ee025-e | No scoped opening · e the latest developments in engineering. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in Health Science (Level 8) | 686634cd | 2027-02-22 | 8d25ad69-0 | No scoped opening · stgraduate Certificate in Health Science. "> 22 Feb 2027 12 Jul 2027 "> search for a course "> S
+- Postgraduate Certificate in International Hospitality Management (Level 8) | c0e7c249 | 2027-02-22 | 2edafb63-a | No scoped opening · ualification with an international focus. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in International Tourism Management (Level 8) | ce0ea7a1 | 2027-02-22 | 139c06a2-1 | No scoped opening · ualification with an international focus. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Certificate in Law (Level 8) | d6564458 | 2027-02-22 | 8843b7c1-8 | No scoped opening · be accepted if the programme is not full. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Certificate in Professional Accounting (Level 8) | 6f2b37bb | 2027-03-01 | 03e147aa-3 | No scoped opening · e Certificate in Professional Accounting. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> We
+- Postgraduate Certificate in Public Health (Level 8) | 17530c39 | 2027-02-22 | 5cd11231-7 | No scoped opening · ostgraduate Certificate in Public Health. "> 22 Feb 2027 "> Skip to Content Skip to Main navigat
+- Postgraduate Certificate in Science (Level 8) | bfe564af | 2027-02-22 | f770fbe3-7 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Diploma in Applied Finance (Level 8) | 337ead35 | 2027-03-01 | f89c904e-1 | No scoped opening · Postgraduate Diploma in Applied Finance. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Ski
+- Postgraduate Diploma in Arts (Level 8) | 8361ef16 | 2027-02-22 | 1f36ea14-7 | No scoped opening · creating a very flexible course of study. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Diploma in Business (Level 8) | bb91514f | 2027-02-22 | 69078b42-8 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Diploma in Business Administration (Level 8) | 9ed6f9e4 | 2027-02-22 | 65e41fb0-7 | No scoped opening · ly as soon as possible to secure a place. "> 22 Feb 2027 3 May 2027 12 Jul 2027 20 Sep 2027 "> K
+- Postgraduate Diploma in Business Management (Level 8) | cb53090e | 2027-03-01 | ba689388-7 | No scoped opening · and change in as little as eight months. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Ski
+- Postgraduate Diploma in Communication Studies (Level 8) | 27b145a5 | 2027-02-22 | 080df7d3-f | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Diploma in Computer and Information Sciences (Level 8) | 49319d36 | 2027-02-22 | 0918a020-a | No scoped opening · mation sciences in as little as one year. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Diploma in Disaster Risk Management and Development (Level 8) | 807b7bc7 | 2027-02-22 | 41a40290-0 | No scoped opening · nd manage disaster response and recovery. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Diploma in Education [Specialty] (Level 8) | 4ae88547 | 2027-02-22 | d7b2bf88-3 | No scoped opening · e-year Postgraduate Diploma in Education. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Diploma in Engineering (Level 8) | 1bead2a7 | 2027-02-22 | 34f6ae21-1 | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Diploma in Global Business (Level 8) | c9cba988 | 2027-03-01 | b0478c8e-f | No scoped opening · Postgraduate Diploma in Global Business. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Ski
+- Postgraduate Diploma in Health Science (Level 8) | 177a0935 | 2027-02-22 | a24a66ea-4 | No scoped opening · n open until all places have been filled. "> 22 Feb 2027 12 Jul 2027 "> search for a course "> S
+- Postgraduate Diploma in International Hospitality Management (Level 8) | 2dcf3497 | 2027-02-22 | 4ff4c0ef-1 | No scoped opening · ernational Hospitality Management at AUT. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Diploma in International Tourism Management (Level 8) | ad9f131c | 2027-02-22 | 5f50dbc3-e | No scoped opening · rrent issues facing the tourism industry. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Diploma in Marketing (Level 8) | 40739a34 | 2027-03-01 | fd63c325-2 | No scoped opening · th the Postgraduate Diploma in Marketing. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Postgraduate Diploma in Professional Accounting (Level 8) | 553629cb | 2027-03-01 | 3ec15f77-e | No scoped opening · n open until all places have been filled. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+- Postgraduate Diploma in Public Health (Level 8) | b196f2c8 | 2027-02-22 | 72a415ae-2 | No scoped opening · graduate Diploma in Public Health at AUT. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Diploma in Registered Nurse Prescribing (Level 8) | 004d82b4 | 2027-02-22 | 3a2c7ae9-e | No scoped opening · th long term or common health conditions. "> 22 Feb 2027 12 Jul 2027 "> We value your privacy We
+- Postgraduate Diploma in Science (Level 8) | 86746252 | 2027-02-22 | e44340e9-f | No scoped opening · required to attend a selection interview. "> 22 Feb 2027 12 Jul 2027 "> Skip to Content Skip to 
+- Postgraduate Diploma in Supply Chain Management (Level 8) | 87060107 | 2027-03-01 | b10be27c-f | No scoped opening · duate Diploma in Supply Chain Management. "> 1 Mar 2027 26 Oct 2027 "> Key trimester dates "> Sk
+
+Equilibrium by Elite Limited
+
+- New Zealand Certificate in Beauty Therapy (Level 4) | ab9a6714 | 2027-01-25 | 91be1a10-d | No scoped opening · ilable at Whangarei and Kaitaia Course Dates 25 January 2027 – 8 December 2027 Apply Now Enquire
+- New Zealand Diploma in Wellness and Relaxation Massage (Level 5) | 6812b07f | 2027-01-27 | 0a0f9b22-1 | No scoped opening · tudents) Available at Whangarei Course Dates 27 January 2027 – 10 December 2027 Apply Now Enquir
+
+Le Cordon Bleu New Zealand Institute Limited Partnership
+
+- New Zealand Certificate in French Cuisine (Basic) (Level 2) | b0c9aff5 | 2027-01-11 | b8c7d0eb-4 | Date and opening not jointly proved · Basic Cuisine Certificate ¦ Le Cordon Bleu New Zealand
+- New Zealand Certificate in French Cuisine (Intermediate) (Level 3) | ffae6b1d | 2027-01-11 | 43c18b89-f | Date and opening not jointly proved · Intermediate Cuisine Certificate ¦ Le Cordon Bleu New 
+- New Zealand Certificate in French Cuisine (Superior) (Level 4) | 43d00a8d | 2027-01-11 | ea6b9f62-2 | Date and opening not jointly proved · Superior Cuisine Certificate ¦ Le Cordon Bleu New Zeal
+- New Zealand Certificate in French Pâtisserie (Basic) (Level 2) | 3f555207 | 2027-01-11 | 9deab4db-d | Date and opening not jointly proved · Basic Patisserie Certificate ¦ Le Cordon Bleu New Zeal
+- New Zealand Certificate in French Pâtisserie (Intermediate) (Level 3) | 8e0887d1 | 2027-01-11 | 39ce3148-1 | Date and opening not jointly proved · Intermediate Pâtisserie Certificate ¦ Le Cordon Bleu N
+- New Zealand Certificate in French Pâtisserie (Superior) (Level 4) | 25250838 | 2027-01-11 | 3c400d06-d | Date and opening not jointly proved · Superior Pâtisserie Certificate ¦ Le Cordon Bleu New Z
+
+Lincoln University
+
+- Bachelor of Agribusiness and Food Marketing (Level 7) | dfc9ad18 | 2027-02-22 | 06e83e9f-0 | No scoped opening · ber Summer School - 09 Nov 2026 Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Bachelor of Agricultural Science (Level 7) | 64f98981 | 2027-02-22 | ea78b828-4 | No scoped opening · al Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Bachelor of Agriculture (Level 7) | fda15d34 | 2027-02-22 | 542a0c02-e | No scoped opening · ber Summer School - 09 Nov 2026 Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Bachelor of Commerce (Agriculture and Professional Accounting) (Level 7) | 6480f04e | 2027-02-22 | 80cde37d-8 | No scoped opening · ccounting) Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Bachelor of Commerce (Agriculture) (Level 7) | 324619ab | 2027-02-22 | 238889c5-2 | No scoped opening · riculture) Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Bachelor of Commerce (Horticulture) (Level 7) | 08dd77ad | 2027-02-22 | 62404c3c-8 | No scoped opening · ticulture) Upcoming start dates Semester 1 - 22 Feb 2027 Qualification Bachelors Duration 3 year
+- Bachelor of Land and Property Management (Level 7) | a97b3a5d | 2027-02-22 | 7fcb7b18-7 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Bachelor of Landscape Architecture (Level 7) | b0a1014e | 2027-02-22 | 54bc8cf1-a | No scoped opening · chitecture Upcoming start dates Semester 1 - 22 Feb 2027 Qualification Bachelors Duration 4 year
+- Bachelor of Viticulture and Oenology (Level 7) | f437271c | 2027-02-22 | 7b289513-7 | No scoped opening · d Oenology Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Diploma in Agriculture (Level 5) | cebad1e1 | 2027-02-22 | 47e68363-0 | No scoped opening · griculture Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Diploma in Applied Science (Level 5) | 18ac0d41 | 2027-02-22 | 2d4ed8da-b | No scoped opening · ed Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Diploma in Commerce (Level 5) | 5e68e4fd | 2027-02-22 | 7eef6713-8 | No scoped opening · n Commerce Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Diploma in Farm Management (Level 6) | 871d52bf | 2027-02-22 | 1807b534-b | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Qualification Certificate and Diplomas 
+- Diploma in Horticultural Management (Level 6) | 3b122f20 | 2027-02-22 | 173bae06-4 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Diploma in Horticulture (Level 5) | 4aaed8f9 | 2027-02-22 | 86979adb-a | No scoped opening · rticulture Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Diploma in Natural Resources (Level 5) | c9750d30 | 2027-02-22 | 3a864420-5 | No scoped opening · Resources Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summer
+- Graduate Certificate in Applied Science (Level 7) | 145e8ea4 | 2027-02-22 | 7e5c0732-c | No scoped opening · ed Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Certificate in Business and Sustainability (Level 7) | c4643c88 | 2027-02-22 | eb6f1328-4 | No scoped opening · ainability Upcoming start dates Semester 1 - 22 Feb 2027 Qualification Graduate Certificates Dur
+- Graduate Certificate in Commerce (Level 7) | b09f05fb | 2027-02-22 | 339b8b01-c | No scoped opening · n Commerce Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Certificate in Recreation Management (Level 7) | 2834668c | 2027-02-22 | 19144ab2-5 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Certificate in Resource Studies (Level 7) | 5ee9ed84 | 2027-02-22 | 972a47ae-2 | No scoped opening · ce Studies Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Certificate in Tourism Management (Level 7) | 6b56bc42 | 2027-02-22 | bf555b05-d | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Applied Science (Level 7) | ae8307fb | 2027-02-22 | ac41141d-6 | No scoped opening · ed Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Business and Sustainability (Level 7) | ce8ab2fa | 2027-02-22 | 1d6a3643-5 | No scoped opening · ainability Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Commerce (Level 7) | eb13bcf8 | 2027-02-22 | 53661362-3 | No scoped opening · n Commerce Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Property Management (Level 7) | f6700db6 | 2027-02-22 | c5e5f506-7 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Recreation Management (Level 7) | cf1dbb7b | 2027-02-22 | f63bc639-0 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Resource Studies (Level 7) | 7c548866 | 2027-02-22 | 43b18ddf-0 | No scoped opening · ce Studies Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Tourism Management (Level 7) | 345d928e | 2027-02-22 | 2b3ea975-4 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Graduate Diploma in Valuation (Level 7) | f2e00b24 | 2027-02-22 | c5dec44b-8 | No scoped opening · Valuation Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification G
+- Graduate Diploma in Viticulture and Oenology (Level 7) | 1cd2bdf1 | 2027-02-22 | 104066c7-d | No scoped opening · d Oenology Upcoming start dates Semester 1 - 22 Feb 2027 Qualification Graduate Diplomas Duratio
+- Master of Applied Computing (Level 9) | bf639ed7 | 2027-02-22 | 715bd9a7-7 | No scoped opening · Computing Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summer
+- Master of Applied Science (Level 9) | e19703c7 | 2027-02-22 | aa33c07d-c | No scoped opening · ed Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Master of Artificial Intelligence for Land Use (Level 9) | e6f8424e | 2027-02-22 | 032ad4b9-a | No scoped opening · r Land Use Upcoming start dates Semester 1 - 22 Feb 2027 Qualification Taught Master's Duration 
+- Master of Bioprotection (Level 9) | fb51b38f | 2027-02-22 | 0a561140-5 | No scoped opening · protection Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Master of Business in Finance (Level 9) | c11e1c8f | 2027-02-22 | 3edade45-d | No scoped opening · in Finance Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Master of Environment and Agriculture (Level 9) | c78a6bba | 2027-02-22 | e8a74e04-9 | November-only exclusion is not a February closure
+- Master of Environmental Policy and Management (Level 9) | 7df41efe | 2027-02-22 | cd932785-4 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Master of Fintech and Investment Management (Level 9) | bedbdcbb | 2027-02-22 | 00f12296-a | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Master of Management in Agribusiness (Level 9) | e402371f | 2027-02-22 | 8be749ff-8 | No scoped opening · ribusiness Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Master of Natural Resources Management and Ecological Engineering (Level 9) | ccf752ae | 2027-02-22 | 59f79092-7 | No scoped opening · ngineering Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Master of Planning (Level 9) | e88674d7 | 2027-02-22 | 1b3036b5-b | No scoped opening · f Planning Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Master of Precision Agriculture (Level 9) | 3facbabb | 2027-02-22 | 7594fc83-f | No scoped opening · griculture Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Master of Professional Accounting (CPA) (Level 9) | bd43fc88 | 2027-02-01 | f6804090-9 | No scoped opening · xperience. Upcoming start dates Semester 1 - 1 February 2027 Semester 2 - July 2027 (exact date 
+- Master of Science in Food Innovation (Level 9) | ef3d58d8 | 2027-02-22 | 7f4523df-f | No scoped opening · Innovation Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Master of Sport and Recreation Management (Level 9) | c2d6633c | 2027-02-22 | 25b1ae1e-2 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Master of Tourism Management (Level 9) | 627363c8 | 2027-02-22 | 5cef452f-1 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Pathway Certificate (Foundation) (Level 4) | afd1db84 | 2027-02-22 | 960c9dcf-a | No scoped opening · oundation) Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Postgraduate Certificate in Applied Science (Level 8) | d2469571 | 2027-02-22 | 8a313ac0-f | No scoped opening · ed Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Certificate in Commerce (Level 8) | f59123c9 | 2027-02-22 | 7b9e5593-c | No scoped opening · n Commerce Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 November Summe
+- Postgraduate Certificate in Environmental Management (Level 8) | e28e5654 | 2027-02-22 | b3c5d3a6-f | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Certificate in Land and Society (Level 8) | 0bc9046d | 2027-02-22 | ba9f76dc-0 | No scoped opening · nd Society Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Certificate in Parks, Recreation and Tourism (Level 8) | cbfa8941 | 2027-02-22 | 14e6590c-6 | No scoped opening · nd Tourism Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Diploma in Agricultural Science (Level 8) | 87eed63a | 2027-02-22 | de8c5621-e | No scoped opening · al Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Diploma in Applied Science (Level 8) | b302e0f6 | 2027-02-22 | 413d1586-b | No scoped opening · ed Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Diploma in Commerce (Level 8) | feb2b9e7 | 2027-02-22 | dbfd189d-c | No scoped opening · n Commerce Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Diploma in Environmental Management (Level 8) | 458bea14 | 2027-02-22 | 1060d936-9 | No scoped opening · Management Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Diploma in Horticultural Science (Level 8) | 8c902d54 | 2027-02-22 | aee71eed-3 | No scoped opening · al Science Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+- Postgraduate Diploma in Land and Society (Level 8) | 9dec30db | 2027-02-22 | 6c976124-9 | No scoped opening · nd Society Upcoming start dates Semester 1 - 22 Feb 2027 Semester 2 - 19 Jul 2027 Qualification 
+
+Manukau Institute of Technology and Unitec - Unitec
+
+- New Zealand Certificate in Electrical Pre-Trade (Level 3) | 6ee469b4 | 2027-02-22 | b50fc8d5-2 | No scoped opening · and conditions apply . Semester Dates Sem 1 2027: 22 Feb – 27 Jun Sem 2 2027: 19 Jul – 21 Nov Fo
+- New Zealand Certificate in English Language (Academic) (Level 3) | 615fc1dd | 2027-02-22 | b246bb8e-e | No scoped opening · and conditions apply . Semester Dates Sem 1 2027: 22 Feb – 27 Jun Sem 2 2027: 19 Jul – 21 Nov Se
+- New Zealand Certificate in English Language (Applied) (Level 3) | 5276b475 | 2027-02-22 | b10dabac-6 | No scoped opening · and conditions apply . Semester Dates Sem 1 2027: 22 Feb – 27 Jun Sem 2 2027: 19 Jul – 21 Nov Fo
+- New Zealand Diploma in Information Systems (Level 5) | 3c5ecb45 | 2027-02-22 | c1262cb0-a | No scoped opening · and conditions apply . Semester Dates Sem 1 2027: 22 Feb – 27 Jun Sem 2 2027: 19 Jul – 21 Nov Fo
+- Postgraduate Diploma in Creative Practice (Level 8) | d39e9f8a | 2027-02-22 | 4bb93c86-3 | No scoped opening · e fees for 120 credits) Semester Dates Sem 1 2027: 22 Feb – 27 Jun Sem 2 2027: 19 Jul – 21 Nov F
+
+Massey University
+
+- Bachelor of Aviation (Level 7) | 3c5d0726 | 2027-02-22 | 252a302c-7 | Date and opening not jointly proved · Bachelor of Aviation – BAv - Massey University You are
+- Bachelor of Science (Level 7) | ff9f5b56 | 2027-02-22 | 9ffbe4fa-2 | Date and opening not jointly proved · Bachelor of Science – BSc - Massey University You are 
+- Certificate in Foundation Studies (Level 4) | 31408ae0 | 2027-02-22 | 24b19fe5-2 | Date and opening not jointly proved · Certificate in Foundation Studies – CertFoundStud - Ma
+- Certificate of University Preparation (Level 4) | 54042287 | 2027-02-22 | 13d02839-8 | Date and opening not jointly proved · Certificate of University Preparation – CertUniPrep - 
+- Master of Commercial Music (Level 9) | 83d4034b | 2027-02-22 | e82dd488-9 | Date and opening not jointly proved · Master of Commercial Music – MCommMus - Massey Univers
+- Master of Design (Level 9) | 1ea629a7 | 2027-02-22 | de45e400-4 | Date and opening not jointly proved · Master of Design – MDes - Massey University You are us
+- Master of Screen Arts (Level 9) | bb326039 | 2027-02-22 | 3afcc92a-7 | Date and opening not jointly proved · Master of Screen Arts – MSA - Massey University You ar
+- Postgraduate Certificate in Emergency Management (Level 8) | bc8dc802 | 2027-02-22 | 6f377da6-0 | Date and opening not jointly proved · Postgraduate Certificate in Emergency Management – PGC
+- Postgraduate Diploma in Counselling and Guidance Studies (Level 8) | 8358993b | 2027-02-22 | 79620fb4-c | Date and opening not jointly proved · Postgraduate Diploma in Counselling and Guidance Studi
+
+Media Design School at Strayer Limited
+
+- Bachelor of Creative Technologies (Game Art) (Level 7) | 27a1cf60 | 2027-02-22 | cf74320a-5 | No scoped opening · (420 Credits, 1.2 EFTS per year) START DATES 22 Feb 2027 19 Jul 2027 COURSE FEES Domestic $13,85
+- Bachelor of Software Engineering (Game Programming) (Level 7) | fcd7ec12 | 2027-02-22 | 12624bf4-1 | No scoped opening · (420 Credits, 1.2 EFTS per year) START DATES 22 Feb 2027 19 Jul 2027 COURSE FEES Domestic $13,67
+- Master of Design (Level 9) | 880ceea3 | 2027-02-20 | 6a3226a9-2 | No scoped opening · 9 (120 credits) Start Dates 24 October 2026 20 February 2027 1 May 2027 17 July 2027 25 Septembe
+- New Zealand Certificate in Arts and Design (Level 4) | fca77656 | 2027-02-22 | 52fd5da2-1 | No scoped opening · ON 18 Weeks Level 4 (60 Credits) START DATES 22 Feb 2027 19 Jul 2027 COURSE FEES Domestic $5,076
+- New Zealand Certificate in Digital Media and Design (Level 4) | 3eca5342 | 2027-02-22 | bb34434a-7 | No scoped opening · ON 18 Weeks Level 4 (60 Credits) START DATES 22 Feb 2027 19 Jul 2027 COURSE FEES Domestic $5,076
+- Postgraduate Diploma in Design (Level 8) | 148d824e | 2027-02-20 | 93a06075-3 | No scoped opening · 8 (120 Credits) Start Dates 24 October 2026 20 February 2027 1 May 2027 17 July 2027 25 Septembe
+
+Nelson Marlborough Institute of Technology (NMIT)
+
+- New Zealand Certificate in Horticulture (General) (Level 3) | 846ff1db | 2027-02-15 | 159909f6-9 | No scoped opening · time only - fully online with zoom tutorial 15 February 2027 Full-time option - fully online wit
+
+New Zealand Management Academies Limited
+
+- New Zealand Certificate in Baking (Generalist) (Level 4) | a6af9bfd | 2027-02-08 | 8ceaa0be-5 | Date and opening not jointly proved · Bakery Courses ¦ Certificate in Baking (Level 4) ¦ NZM
+- New Zealand Certificate in Cookery (Level 4) | 4892feb9 | 2027-02-08 | 1400ac81-5 | Date and opening not jointly proved · Certificate in Cookery Level 4 ¦ NZMA Enrol now Course
+- New Zealand Certificate in Early Childhood Education and Care (Level 4) | 2fcf3e31 | 2027-02-15 | 5915fe26-8 | Date and opening not jointly proved · NZ Certificate Early Childhood & Care (Level 4) ¦ NZMA
+- New Zealand Diploma in Hospitality Management (Level 5) | bfb3f5c6 | 2027-02-08 | 53b36289-3 | Date and opening not jointly proved · Diploma in Hospitality Management Level 5 ¦ NZMA Enrol
+- New Zealand Diploma in Hospitality Management (Level 6) | e6e6fd3b | 2027-02-08 | bd325904-2 | Date and opening not jointly proved · Hospitality Management Level 6 ¦ NZMA Enrol now Course
+- New Zealand Diploma in Sport, Recreation and Exercise (Level 5) | 8d517195 | 2027-02-08 | 9231e8cb-7 | Date and opening not jointly proved · Diploma in Sport, Recreation, & Exercise (Level 5) ¦ N
+- New Zealand Diploma in Sport, Recreation and Exercise (Level 6) | 65852e47 | 2027-02-08 | 152d2f88-d | Date and opening not jointly proved · Diploma in Sport, Recreation & Exercise (Level 6) ¦ NZ
+
+Southern Institute of Technology
+
+- Bachelor of Environmental Management (Level 7) | b92147bc | 2027-02-15 | 8d7f40f6-d | No scoped opening · tes: ApplyOnline:True ApplicationsClose:2/08/2027 11:59:00 PM --> 2027 Semester 1: 15 February t
+- Graduate Diploma in Hotel Management (Level 7) | 43ab261d | 2027-03-01 | 1a269581-0 | No scoped opening · y 2026 Intake 5: 23 November to 19 September 2027 Intake 1: 01 March to 28 November 2027 Intake 
+- New Zealand Diploma in Animation (Level 5) | 389abf3a | 2027-02-15 | 6a750ba4-e | No scoped opening · tes: ApplyOnline:True ApplicationsClose:1/03/2027 11:59:00 PM --> 2027 Semester 1: 15 February t
+- New Zealand Diploma in Audio Engineering and Production (Level 6) | e74200d5 | 2027-02-15 | eed89a68-6 | No scoped opening · tes: ApplyOnline:True ApplicationsClose:2/08/2027 11:59:00 PM --> 2027 Semester 1: 15 February t
+- New Zealand Diploma in Hospitality Management (Level 6) | d6e7f519 | 2027-03-01 | 53ee525d-6 | No scoped opening · y 2026 Intake 5: 23 November to 19 September 2027 Intake 1: 01 March to 28 November 2027 Intake 
+
+Toi Ohomai Institute of Technology
+
+- Bachelor of Applied Hospitality and Tourism Management (Level 7) | dc822c6e | 2027-02-22 | 0a13aa0b-a | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Rotorua Mokoia Campus 19 Jul 
+- Bachelor of Applied Information Technology (Level 7) | f36bcb08 | 2027-02-22 | 6d55c57d-c | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- Bachelor of Creative Industries (Level 7) | d8c88a91 | 2027-02-22 | 5fcd0f68-2 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- Graduate Diploma in New Zealand Immigration Advice (Level 7) | b9df5544 | 2027-02-22 | 302de7e5-b | Date and opening not jointly proved · Graduate Diploma in New Zealand Immigration Advice (Le
+- Master of Applied Professional Studies (Adult Teaching) (Level 9) | eca6bd42 | 2027-02-22 | fbe8f8e2-e | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- Master of Applied Professional Studies (Mentoring and Leadership) (Level 9) | fdc59506 | 2027-02-22 | 1ed5d126-3 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in Arts and Design (Level 4) | f751e771 | 2027-02-22 | 575fd321-3 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in Baking (Generalist) (Level 4) | 7923eaaf | 2027-02-22 | b92bb91b-1 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Beauty Therapy (Level 4) | 00a7159b | 2027-02-22 | 709d9337-8 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Business (Administration and Technology) (Level 3) | f3c4a7fb | 2027-02-22 | de7468ff-1 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in Construction Trade Skills (Level 3) | 8a16ad38 | 2027-02-22 | 9f5a133a-a | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Taupō Taupō Campus 22 Feb 202
+- New Zealand Certificate in Cookery (Level 4) | 92940a51 | 2027-02-22 | 4b499836-7 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Digital Media and Design (Level 3) | ff975672 | 2027-02-22 | ea5b86bb-b | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Course Unavailable in Your Lo
+- New Zealand Certificate in English Language (Academic) (Level 4) | 1b096be6 | 2027-02-22 | 7c812bad-6 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in English Language (Applied) (Level 3) | 030d6a6c | 2027-02-22 | 225928a6-c | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in English Language (General) (Level 3) | 0a3f4d32 | 2027-02-22 | bfb995df-4 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in English Language (General) (Level 4) | 8915c1dc | 2027-02-22 | c02d66eb-c | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in Fashion (Level 4) | 92453e1e | 2027-02-22 | 5fb2024e-6 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- New Zealand Certificate in Food and Beverage Service (Level 3) | c8737c10 | 2027-02-22 | ec7b8ce9-5 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Foundation Skills (Level 2) | a7422e7e | 2027-02-22 | e5509402-0 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Hairdressing (Level 3) | b538e737 | 2027-02-22 | 52433df3-5 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Health and Wellbeing (Advanced Care and Support) (Level 4) | cfbbdef6 | 2027-02-22 | 5fccba0b-f | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Health and Wellbeing (Social and Community Services) (Level 4) | 94e8a29f | 2027-02-22 | aa0ef689-2 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Information Technology Essentials (Level 4) | 461c922d | 2027-02-22 | 21d64ece-1 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Music (Level 4) | dbaada8a | 2027-02-22 | 3f0644c1-8 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Primary Industry Skills (Level 2) | d0d14b83 | 2027-02-22 | 0b8928e4-7 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply for Farming Strand Tauranga Winde
+- New Zealand Certificate in Skills for Living for Supported Learners (Level 1) | 1cf812d4 | 2027-02-22 | 9435529e-9 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Course Unavailable in Your Lo
+- New Zealand Certificate in Skin Care and Cosmetics (Level 3) | 9d35c9f4 | 2027-02-22 | 3931b85f-c | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Sterilising Technology (Level 4) | ad5ea21e | 2027-02-22 | 0a8c8103-2 | No scoped opening · ion Location Campus Start Date Online Online 22 Feb 2027 Apply Now Online Online 19 Jul 2027 App
+- New Zealand Certificate in Study and Employment Pathways (Level 3) | 8e5e0394 | 2027-02-22 | 866d1b2d-d | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Certificate in Supply Chain Management (Level 5) | 73b7d419 | 2027-02-22 | 70ea9319-a | No scoped opening · ion Location Campus Start Date Online Online 22 Feb 2027 Apply Now Online Online 19 Jul 2027 App
+- New Zealand Diploma in Baking (Level 5) | a6df8d19 | 2027-02-22 | c2a6f9ab-3 | No scoped opening · Campus Start Date Tauranga Windermere Campus 22 Feb 2027 Apply now Course Unavailable in Your Lo
+- New Zealand Diploma in Beauty Therapy (Level 5) | ebc75543 | 2027-02-22 | 4da30b7c-1 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Diploma in Business (Level 5) | 9a73a955 | 2027-02-22 | 0b96c160-e | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Diploma in Culinary Practice (Level 5) | bb8a5e5f | 2027-02-22 | d179332b-7 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Diploma in Early Childhood Education and Care (Level 5) | 06430850 | 2027-02-22 | 1db86dd2-1 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Diploma in Hospitality Management (Level 5) | 52771892 | 2027-02-22 | a7284964-c | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Rotorua Mokoia Campus 19 Jul 
+- New Zealand Diploma in Legal Executive Studies (Level 6) | 59bbb6f4 | 2027-02-22 | 527e040a-9 | No scoped opening · ion Location Campus Start Date Online Online 22 Feb 2027 Apply Now Online Online 12 Jul 2027 App
+- New Zealand Diploma in Music (Level 5) | e04a6d56 | 2027-02-22 | 96826806-1 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 22
+- New Zealand Diploma in Sterilising Technology (Level 5) | 989f7ed7 | 2027-02-22 | fa8789e8-e | No scoped opening · ion Location Campus Start Date Online Online 22 Feb 2027 Apply Now Online Online 19 Jul 2027 App
+- New Zealand Diploma in Surveying (Level 6) | a2cfe6df | 2027-02-22 | d8f0101c-d | No scoped opening · te. Location Campus Start Date Online Online 22 Feb 2027 Apply Now Course Unavailable in Your Lo
+- New Zealand Diploma in Tourism and Travel (Level 5) | 2ce208f3 | 2027-02-22 | d1c4e2d5-8 | 22 Feb Apply now, change location for international information
+- Postgraduate Certificate in Applied Professional Studies (Adult Teaching) (Level 8) | e4690bf7 | 2027-02-22 | 0a50c348-8 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- Postgraduate Certificate in Applied Professional Studies (Mentoring and Leadership) (Level 8) | d4b4a535 | 2027-02-22 | 71bfcc03-9 | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+- Postgraduate Diploma in Applied Professional Studies (Adult Teaching) (Level 8) | fa195e87 | 2027-02-22 | ddbe9c7d-a | No scoped opening · tion Campus Start Date Rotorua Mokoia Campus 22 Feb 2027 Apply now Tauranga Windermere Campus 19
+
+Universal College of Learning (UCOL)
+
+- Bachelor of Applied Science (Laboratory Science) (Level 7) | c93a15a5 | 2027-02-22 | b8f6199a-c | No scoped opening · nawatū in Palmerston North Dates Y1, Y2, Y3: 22 Feb 2027 - 03 Dec 2027 Y1, Y2, Y3: 26 Jul 2027 -
+- Bachelor of Creative Media (Level 7) | 9f9b6548 | 2027-03-01 | d131b18b-4 | No scoped opening · nawatū in Palmerston North Dates Y1, Y2, Y3: 01 Mar 2027 - 19 Nov 2027 View Timetable Duration 3
+- Bachelor of Design and Arts (Level 7) | c4bb4c25 | 2027-02-15 | 4ec8f2f3-c | No scoped opening · e Quick Facts Locations UCOL Whanganui Dates 15 Feb 2027 - 26 Nov 2027 19 Jul 2027 - 30 Jun 2028
+- Bachelor of Information and Communications Technology (Level 7) | 8789a4da | 2027-02-15 | d45d839b-7 | No scoped opening · nawatū in Palmerston North Dates Y1, Y2, Y3: 15 Feb 2027 - 26 Nov 2027 Y1, Y2, Y3: 19 Jul 2027 -
+- Master of Design (Level 9) | ee535921 | 2027-02-15 | 9d95c4e2-4 | No scoped opening · ick Facts Locations UCOL Whanganui Dates FY: 15 Feb 2027 - 26 Nov 2027 S2: 15 Feb 2027 - 25 Jun 
+- Master of Information Technology (Level 9) | ef8ffc0a | 2027-02-15 | 9faea956-f | No scoped opening · UCOL Manawatū in Palmerston North Dates FY1: 15 Feb 2027 - 26 Nov 2027 S2: 19 Jul 2027 - 26 Nov 
+- New Zealand Certificate in Automotive Collision Repair (Level 3) | 6fc63444 | 2027-02-15 | 8e5dcf00-4 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 15 Feb 2027 – 02 Jul 2027 19 Jul 2027 - 03 Dec 2027
+- New Zealand Certificate in Automotive Refinishing (Level 3) | e1513d14 | 2027-02-22 | 2ff475d9-e | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 22 Feb 2027 - 02 Jul 2027 19 Jul 2027 - 26 Nov 2027
+- New Zealand Certificate in Beauty Therapy (Level 4) | c06f3706 | 2027-02-22 | 4534fce3-4 | No scoped opening · airarapa in Masterton Dates Palmerston North 22 Feb 2027 – 26 Nov 2027 Whanganui 22 Feb 2027 – 2
+- New Zealand Certificate in Business (Administration and Technology) (Level 3) | 8acf0637 | 2027-02-15 | 4c5e029e-3 | No scoped opening · North, UCOL Whanganui Dates Palmerston North 15 Feb 2027 - 25 Jun 2027 19 Jul 2027 - 26 Nov 2027
+- New Zealand Certificate in Business (Administration and Technology) (Level 4) | 8703dfb9 | 2027-02-15 | 2105ca87-e | No scoped opening · North, UCOL Whanganui Dates Palmerston North 15 Feb 2027 - 25 Jun 2027 19 Jul 2027 - 26 Nov 2027
+- New Zealand Certificate in Cookery (Level 3) | c8265183 | 2027-02-22 | fab05867-6 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 22 Feb 2027 – 02 Jul 2027 19 Jul 2027 – 26 Nov 2027
+- New Zealand Certificate in Cookery (Level 4) | 54d6362d | 2027-02-22 | 78712f32-8 | No scoped opening · airarapa in Masterton Dates Palmerston North 22 Feb 2027 – 26 Nov 2027 Masterton 22 Feb 2027 – 2
+- New Zealand Certificate in Early Childhood Education and Care (Level 4) | 2884165a | 2027-02-15 | 5b0f0a4a-d | No scoped opening · irarapa in Masterton. Dates Palmerston North 15 Feb 2027 – 25 Jun 2027 19 Jul 2027 - 26 Nov 2027
+- New Zealand Certificate in Food and Beverage Service (Level 3) | 49142583 | 2027-02-15 | fe1328e4-9 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 15 Feb 2027 - 25 Jun 2027 19 Jul 2027 - 26 Nov 2027
+- New Zealand Certificate in Hairdressing (Level 3) | 0a67dfc7 | 2027-02-22 | fa631ffb-a | No scoped opening · airarapa in Masterton Dates Palmerston North 22 Feb 2027 – 26 Nov 2027 Whanganui 22 Feb 2027 - 2
+- New Zealand Certificate in Health and Wellbeing (Social and Community Services) (Level 4) | 923a9263 | 2027-02-22 | e0caf0e4-a | No scoped opening · airarapa in Masterton Dates Palmerston North 22 Feb 2027 – 03 Dec 2027 Whanganui 22 Feb 2027 – 0
+- New Zealand Certificate in Nail Technology (Level 4) | 80896430 | 2027-02-22 | b5f0a2e2-e | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 22 Feb 2027 – 26 Nov 2027 View Timetable Duration 1
+- New Zealand Certificate in Plumbing, Gasfitting and Drainlaying (Level 3) | fd0ef38a | 2027-02-15 | ba160f2e-5 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 15 Feb 2027 - 24 Jun 2027 View Timetable Duration 1
+- New Zealand Diploma in Applied Science (Level 5) | e336bb48 | 2027-02-22 | 1f152a77-a | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 22 Feb 2027 - 03 Dec 2027 26 Jul 2027 - 07 Jul 2028
+- New Zealand Diploma in Applied Science (Level 6) | 1d3b446d | 2027-02-22 | 93ca0200-6 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 22 Feb 2027 - 03 Dec 2027 26 Jul 2027 - 07 Jul 2028
+- New Zealand Diploma in Architectural Technology (Level 6) | 518c587a | 2027-02-15 | 2b3932f6-a | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 15 Feb 2027 - 03 Dec 2027 View Timetable Duration 2
+- New Zealand Diploma in Beauty Therapy (Level 5) | 32a2fc84 | 2027-02-22 | 31eba20a-0 | No scoped opening · airarapa in Masterton Dates Palmerston North 22 Feb 2027 - 26 Nov 2027 Masterton 22 Feb 2027 - 2
+- New Zealand Diploma in Business (Level 5) | 40d6907a | 2027-02-15 | b7351a81-f | No scoped opening · North, UCOL Whanganui Dates Palmerston North 15 Feb 2027 - 26 Nov 2027 19 Jul 2027 - 23 Jun 2028
+- New Zealand Diploma in Construction (Level 6) | 253c1019 | 2027-02-15 | 4ba94f96-2 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 15 Feb 2027 – 03 Dec 2027 View Timetable Duration 2
+- New Zealand Diploma in Culinary Practice (Level 5) | 97a8fe83 | 2027-02-24 | c631e30a-1 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 24 Feb 2027 - 26 Nov 2027 View Timetable Duration O
+- New Zealand Diploma in Early Childhood Education and Care (Level 5) | a98b4ee3 | 2027-02-22 | e3108651-6 | No scoped opening · airarapa in Masterton Dates Palmerston North 22 Feb 2027 – 26 Nov 2027 Whanganui 22 Feb 2027 – 2
+- Postgraduate Certificate in Information Technology (Level 8) | 4ead7169 | 2027-02-15 | b3a1c202-5 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 15 Feb 2027 - 26 Jun 2027 19 Jul 2027 - 26 Nov 2027
+- Postgraduate Diploma in Information Technology (Level 8) | e9c94cf6 | 2027-02-15 | 59ee556b-0 | No scoped opening · ions UCOL Manawatū in Palmerston North Dates 15 Feb 2027 - 26 Nov 2027 19 Jul 2027 - 23 Jun 2028
+- Postgraduate Diploma of Design (Level 8) | f3543b8d | 2027-02-15 | 5a10e3d3-c | No scoped opening · e Quick Facts Locations UCOL Whanganui Dates 15 Feb 2027 - 26 Nov 2027 View Timetable Duration 1
+
+University of Auckland
+
+- Bachelor of Architectural Studies (Level 7) | 68d6736b | 2027-03-01 | 5c336743-7 | No scoped opening · Duration Full-time: 3 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Arts (Honours) (Level 8) | 4ee47539 | 2027-03-01 | 9c6a604b-2 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Arts (Level 7) | a3e85f55 | 2027-03-01 | 4d574934-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Arts/Bachelor of Communication (Level 7) | b9ba5edd | 2027-03-01 | 72162b98-6 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Biomedical Science (Honours) (Level 8) | 39f57a5b | 2027-03-01 | 7b05523f-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Biomedical Science (Level 7) | f708878b | 2027-03-01 | 8c7e49f2-8 | No scoped opening · Duration Full-time: 3 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Biomedical Science/Bachelor of Science (Level 7) | 7120bb8b | 2027-03-01 | e7c4ecfc-0 | No scoped opening · Duration Full-time: 4 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Commerce (Honours) (Level 8) | 8c40dccb | 2027-03-01 | a189949f-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Commerce (Level 7) | a4f61a80 | 2027-03-01 | e560ec7f-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Communication (Level 7) | 5771daa3 | 2027-03-01 | 4ad474ce-8 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Communication/Bachelor of Laws (Level 7) | 66db825d | 2027-03-01 | 6c4b5454-b | No scoped opening · 5 years Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locati
+- Bachelor of Dance Studies (Honours) (Level 8) | 77ef73fe | 2027-03-01 | 3715a40f-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Dance Studies (Level 7) | ab01234d | 2027-03-01 | 92ff2e7e-c | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Design (Level 7) | 46a607ee | 2027-03-01 | 40183c65-c | No scoped opening · Duration Full-time: 3 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Early Childhood Studies (Level 7) | a978ea22 | 2027-03-01 | cb942b42-2 | No scoped opening · 3 years Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locati
+- Bachelor of Education (Teaching) (Level 7) | 3f5a70af | 2027-03-01 | 9f8753b1-7 | No scoped opening · e: 3 years Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Bachelor of Education (Teaching) Honours (Level 8) | cfe5c422 | 2027-03-01 | a6850025-2 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Engineering (Honours) (Level 8) | 392fc5d7 | 2027-03-01 | 620c552a-4 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Fine Arts (Honours) (Level 8) | 23b72ae2 | 2027-03-01 | 60e91ee4-9 | No scoped opening · : 1 year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Fine Arts (Level 7) | c21266a3 | 2027-03-01 | 56af47b3-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Global Studies (Level 7) | a6b02a37 | 2027-03-01 | 29f262bf-1 | No scoped opening · e: 3 years Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Bachelor of Health Sciences (Level 7) | 84429c56 | 2027-03-01 | ca93a82b-4 | No scoped opening · Duration Full-time: 3 years Next start date 2027 Semester One - 1 March; 2027 Semester Two – 19 
+- Bachelor of Laws (Level 7) | 6fa799ae | 2027-03-01 | ac394ee5-6 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Medical Imaging (Honours) (Level 8) | 9fd9ba96 | 2027-03-01 | ec83c932-b | No scoped opening · Duration Full-time: 4 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Medical Science (Honours) (Level 8) | 7b9962e8 | 2027-03-01 | c2af4590-8 | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Bachelor of Music (Honours) (Level 8) | d148feeb | 2027-03-01 | 16aed2ae-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Music (Level 7) | 146aff13 | 2027-03-01 | 0fcb0107-9 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Nursing (Honours) (Level 8) | 0243323f | 2027-03-01 | 4e2f5554-1 | No scoped opening · ) Duration Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Bachelor of Nursing (Level 7) | 549d34ec | 2027-03-01 | d95ba34a-8 | No scoped opening · Duration Full-time: 3 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Optometry (Level 7) | fc988fbf | 2027-03-01 | a915dd9c-d | No scoped opening · Duration Full-time: 5 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Pharmacy (Honours) (Level 8) | d5e33c3f | 2027-03-01 | 60dd0a69-9 | No scoped opening · Duration Full-time: 4 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Pharmacy (Level 7) | 3c1d44a3 | 2027-03-01 | 2638ceb9-c | No scoped opening · Duration Full-time: 4 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Property (Level 7) | 3ed601d5 | 2027-03-01 | 3457d053-6 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Psychology (Level 7) | 5511e9fa | 2027-03-01 | 14081afc-1 | No scoped opening · e: 3 years Part-time: Varies Next start date 2027 Semester One - 1 March Available locations Cit
+- Bachelor of Science (Honours) (Level 8) | 63c23632 | 2027-03-01 | 4ce08772-4 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Science (Level 7) | 8dbf58af | 2027-03-01 | 02ed2198-b | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Social Work (Honours) (Level 8) | fb7475a6 | 2027-03-01 | ee472d37-6 | No scoped opening · Duration Full-time: 4 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Bachelor of Sport, Health and Physical Education (Level 7) | d9238710 | 2027-03-01 | 85de1bbf-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Bachelor of Urban Planning (Honours) (Level 8) | 6dd07e67 | 2027-03-01 | 8845729b-8 | No scoped opening · Duration Full-time: 4 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Certificate in Health Sciences (Level 4) | 28f4f2e5 | 2027-03-01 | 17d63801-f | No scoped opening · s Duration Full-time: 1 year Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Certificate in Languages (Level 6) | b5db6b16 | 2027-03-01 | cb8c7740-d | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Certificate of Proficiency (Level 7) | e2ad18be | 2027-03-01 | c338e7f9-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Diploma in Languages (Level 7) | c3c7a00e | 2027-03-01 | dfe48079-8 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Graduate Certificate in Law (Level 7) | db3d8a39 | 2027-03-01 | b8aac0ca-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Graduate Diploma in Architectural studies (Level 7) | 59af7cda | 2027-03-01 | 1a21e965-5 | No scoped opening · s Duration Full-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Graduate Diploma in Arts (Level 7) | d4efb29e | 2027-03-01 | bc39e9af-d | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Graduate Diploma in Commerce (Level 7) | 41850687 | 2027-03-01 | a3a7d05c-e | No scoped opening · : 1 year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Graduate Diploma in Engineering Project Management (Level 7) | a138d94f | 2027-03-01 | c751c3af-2 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Graduate Diploma in Law (Level 7) | cdd3839f | 2027-03-01 | 8f78feb9-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Graduate Diploma in Music (Level 7) | ae9c9c21 | 2027-03-01 | d0c68a96-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Graduate Diploma in Science (Level 7) | e90586a9 | 2027-03-01 | b6924f3d-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Aerospace Engineering (Level 9) | 73875191 | 2027-03-01 | 7b54e385-e | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Architecture (Level 9) | 4fdd0300 | 2027-03-01 | e248f43b-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Architecture (Professional) (Level 9) | 71aa2e40 | 2027-03-01 | e0668d62-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Architecture (Professional) and Urban Design (Level 9) | 7bbb8c9f | 2027-03-01 | e51c5058-9 | No scoped opening · 30 months Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Master of Architecture (Professional) and Urban Planning (Professional) (Level 9) | fd40cbae | 2027-03-01 | 79f5b938-5 | No scoped opening · e: 3 years Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Arts (Level 9) | c71a468b | 2027-03-01 | 394b8973-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Audiology (Level 9) | 61caf971 | 2027-03-01 | 3a86e95b-e | No scoped opening · Duration Full-time: 2 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Master of Behaviour Analysis (Level 9) | 4614e489 | 2027-03-01 | 3cd49499-d | No scoped opening · Duration Full-time: 2 years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Master of Biomedical Science (Level 9) | abfc29fd | 2027-03-01 | 88b32e28-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Bioscience Enterprise (Level 9) | 6b1616e7 | 2027-03-01 | a396ef37-e | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Biotechnology (Level 9) | 356dde99 | 2027-03-01 | bf92377c-8 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Chemistry (Level 9) | 2847359c | 2027-03-01 | b1ae4962-2 | No scoped opening · 8 months Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Civil Engineering (Level 9) | a94c2ae2 | 2027-03-01 | a3798296-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Clinical Education (Level 9) | 34e172a6 | 2027-03-01 | d87a2075-c | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Clinical Exercise Physiology (Level 9) | ea0bf476 | 2027-03-01 | edf4b86e-f | No scoped opening · 18 months Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Master of Clinical Pharmacy (Level 9) | 5e01c8d6 | 2027-03-01 | 415d9b07-6 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Commerce (Level 9) | c0bbfb1a | 2027-03-01 | fbfd9334-e | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Community Dance (Level 9) | 8a4a172d | 2027-03-01 | ef93a926-9 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Conflict and Terrorism Studies (Level 9) | ff45dde5 | 2027-03-01 | 45e02ce9-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Counselling (Level 9) | 9c1c599e | 2027-03-01 | c0e05074-5 | No scoped opening · me: Varies Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Dance Movement Therapy (Level 9) | 7a46117f | 2027-03-01 | d6a78349-7 | No scoped opening · e: 2 years Part-time: Varies Next start date 2027 Semester One – 1 March Available locations Cit
+- Master of Dance Studies (Level 9) | 1d5f327b | 2027-03-01 | 7689e55a-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Data Science (Level 9) | 772621b1 | 2027-03-01 | 3ffb3ab8-1 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Design (Level 9) | aa172592 | 2027-03-01 | 3ec6ef36-e | No scoped opening · me: varies Part-time: varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Disaster Management (Level 9) | 43fefa13 | 2027-03-01 | 97308b0f-c | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Ecology (Level 9) | c6a39e32 | 2027-03-01 | 207b2316-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Education (Level 9) | 11217141 | 2027-03-01 | 92d18832-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Energy (Level 9) | 3dd2952b | 2027-03-01 | 856142d4-c | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Engineering (Level 9) | 98324ec8 | 2027-03-01 | e305469b-c | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Engineering Geology (Level 9) | 745f0b9f | 2027-03-01 | c72ab152-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Engineering Management (Level 9) | c1d0624e | 2027-03-01 | 580bd141-4 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Engineering Project Management (Level 9) | 136f2540 | 2027-03-01 | b74c4e73-e | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Engineering Studies (Level 9) | 22d45500 | 2027-03-01 | b9ec6c6c-9 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Environmental Management (Level 9) | 01c7a8b6 | 2027-03-01 | d82088ff-7 | No scoped opening · 8 months Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Environmental Science (Level 9) | 4c21fa00 | 2027-03-01 | 6cd5be42-b | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Fine Arts (Level 9) | 57299afd | 2027-03-01 | eccd8757-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Food Science (Level 9) | 1b94c265 | 2027-03-01 | f70eb8c2-d | No scoped opening · uration Full-time: 18 months Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Global Studies (Level 9) | 41fe3d1a | 2027-03-01 | 7d5a7056-8 | No scoped opening · uration Full-time: 18 months Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Health Leadership (Level 9) | 28ba249d | 2027-03-01 | 455eeb3f-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Health Practice (Level 9) | bdc27fb2 | 2027-03-01 | 6e0eba38-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Health Psychology (Level 9) | 780d7ad0 | 2027-03-01 | 5bd03099-8 | No scoped opening · e: 2 years Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Health Sciences (Level 9) | 540f0ba3 | 2027-03-01 | 13e473f0-e | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Indigenous Studies (Level 9) | eb470981 | 2027-03-01 | f1d93f31-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Information Technology (Level 9) | d4fab6b7 | 2027-03-01 | 95935a8d-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Laws (Level 9) | 1807f4b7 | 2027-03-01 | e2f3decc-b | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Legal Studies (Level 9) | ad865709 | 2027-03-01 | a083d4f6-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Literature (Level 9) | 8145ee16 | 2027-03-01 | 3d2ae076-d | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Marine Conservation (Level 9) | 31453a87 | 2027-03-01 | e1af4559-9 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Marine Studies (Level 9) | eeeb28a6 | 2027-03-01 | 21ac702e-6 | No scoped opening · 8 months Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Mathematical Modelling (Level 9) | 8ce65c55 | 2027-03-01 | 760a1361-2 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Medical Engineering (Level 9) | af38e6e0 | 2027-03-01 | 20d21ce6-8 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Music (Level 9) | 042daa6f | 2027-03-01 | 83a7d95f-6 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Nursing (Level 9) | cee0c384 | 2027-03-01 | 09c905b8-9 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Operations Research and Analytics (Level 9) | ea25ee81 | 2027-03-01 | 66c77fa5-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Organisational Psychology (Level 9) | ec830b09 | 2027-03-01 | 26be3a33-0 | No scoped opening · uration Full-time: 18 months Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Paediatrics (Level 9) | 62be0d89 | 2027-03-01 | 0a8314b1-4 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Professional Studies (Level 9) | 89820459 | 2027-03-01 | 0b620065-e | Food Safety suspension only
+- Master of Professional Supervision (Level 9) | 55a4c6c3 | 2027-03-01 | f85ca479-d | No scoped opening · 8 months Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Professional Supervision Practice (Level 9) | 16909966 | 2027-03-01 | a27e4fa4-0 | No scoped opening · 8 months Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Public Health (Level 9) | 1d89f7e7 | 2027-03-01 | 62baaeee-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Public Policy (Level 9) | 89a32b9f | 2027-03-01 | 10bc0234-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Robotics and Automation Engineering (Level 9) | 40363afe | 2027-03-01 | 004f2a4d-a | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Science (Level 9) | 07a63eb6 | 2027-03-01 | 653c0964-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Social and Community Leadership (Level 9) | 39206672 | 2027-03-01 | 85c88380-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Social Work (Level 9) | adf29942 | 2027-03-01 | 4410deff-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Taxation Studies (Level 9) | 8ddce930 | 2027-03-01 | a94fdd04-a | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Teaching English to Speakers of Other Languages (Level 9) | d435bea0 | 2027-03-01 | 2490126d-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Urban Design (Level 9) | cb38cb08 | 2027-03-01 | bd8d88a7-4 | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Urban Planning (Level 9) | 4677c2ef | 2027-03-01 | 9c18fa5a-a | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Master of Urban Planning (Professional) (Level 9) | e6b54492 | 2027-03-01 | 1cd717b5-2 | No scoped opening · e: 2 years Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Master of Urban Planning (Professional) and Urban Design (Level 9) | 22b4ecee | 2027-03-01 | 095ddacd-e | No scoped opening · 30 months Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Master of Wine Science (Level 9) | a87f7d90 | 2027-03-01 | b61b9cbd-e | No scoped opening · 8 months Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Aerospace Engineering (Level 8) | e3574d01 | 2027-03-01 | 62c0cf26-9 | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Architecture (Level 8) | 5250bded | 2027-03-01 | 9cd3bc90-b | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Civil Engineering (Level 8) | aa2e5f26 | 2027-03-01 | df41776a-4 | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Clinical Education (Level 8) | f001b70f | 2027-03-01 | 1c00076a-8 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Clinical Pharmacy (Level 8) | 0f9a9ec2 | 2027-03-01 | 655ece99-4 | No scoped opening · y Duration Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Certificate in Design (Level 8) | 96180db0 | 2027-03-01 | 01f588c9-b | No scoped opening · half-year Part-time: varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 F
+- Postgraduate Certificate in Earthquake Engineering (Level 8) | 8986acd4 | 2027-03-01 | f345d33e-4 | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Education (Level 8) | 29f4fbc5 | 2027-03-01 | 628bef01-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Engineering (Level 8) | 5cced308 | 2027-03-01 | 6d168531-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Engineering Project Management (Level 8) | c007df7f | 2027-03-01 | c6349a62-0 | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Health Sciences (Level 8) | cfd9b263 | 2027-03-01 | 5c77b384-4 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Information Technology (Level 8) | 5d30d010 | 2027-03-01 | 11fa7d6b-9 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Intellectual Property (Level 8) | 2ebd687d | 2027-03-01 | f9f0b235-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Law (Level 8) | 24be0aee | 2027-03-01 | f6f36216-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Mathematical Modelling (Level 8) | 08ef11bb | 2027-03-01 | 285ea478-c | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Medical Engineering (Level 8) | 1a85c7a2 | 2027-03-01 | 21dfbca1-c | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Music (Level 8) | f203c650 | 2027-03-01 | ee4145f2-d | No scoped opening · : varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Operations Research and Analytics (Level 8) | bb79ea26 | 2027-03-01 | 46658c4d-2 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Paediatrics (Level 8) | 405a7629 | 2027-03-01 | 500008a8-b | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Professional Supervision (Level 8) | c4cdf25f | 2027-03-01 | 002b9a97-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Robotics and Automation Engineering (Level 8) | 5fbc5edf | 2027-03-01 | 57d220ef-8 | No scoped opening · alf year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Social and Community Leadership (Level 8) | 69acb278 | 2027-03-01 | b7c0e6e8-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Certificate in Teaching Linguistically Diverse Learners (Level 8) | b4dc23dc | 2027-03-01 | e2f80a06-b | No scoped opening · on Part-time only: Two years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Aerospace Engineering (Level 8) | c2c6d386 | 2027-03-01 | 1f4f0eda-2 | No scoped opening · : 1 year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Applied Psychology (Level 8) | 4bd1fcea | 2027-03-01 | 4ec68916-1 | No scoped opening · y Duration Full-time: 1 year Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Architecture (Level 8) | 3227930c | 2027-03-01 | 66aadc10-6 | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Artificial Intelligence (Level 8) | 5a59c765 | 2027-03-01 | c2f28fc3-1 | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Arts (Level 8) | 1a1a3303 | 2027-03-01 | 8bc1971f-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Biomedical Science (Level 8) | f8cb1861 | 2027-03-01 | 81064c93-6 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Bioscience Enterprise (Level 8) | 037fdd7f | 2027-03-01 | 7f715f14-0 | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Civil Engineering (Level 8) | b0abceea | 2027-03-01 | 61f9f56b-a | No scoped opening · : 1 year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Clinical Education (Level 8) | 2c28daf5 | 2027-03-01 | 1bcd9e39-1 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Clinical Pharmacy (Level 8) | 67aa933b | 2027-03-01 | 48a9a0c3-0 | No scoped opening · y Duration Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Clinical Psychology (Level 8) | a3c776d7 | 2027-03-01 | 64d82041-7 | No scoped opening · y Duration Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Counselling Theory (Level 8) | dfde5b4f | 2027-03-01 | 76c4e855-e | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Dance Studies (Level 8) | ace07555 | 2027-03-01 | 0c26e878-d | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Education (Level 8) | 5ad05518 | 2027-03-01 | 005e15ca-6 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Educational Leadership (Level 8) | 5cf59fe3 | 2027-03-01 | c7d4a58b-c | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Engineering (Level 8) | fe48927d | 2027-03-01 | 192c00a3-b | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Engineering Project Management (Level 8) | 48881f5a | 2027-03-01 | 74f5ab3d-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Fine Arts (Level 8) | ccc15854 | 2027-03-01 | 6d13a4d5-9 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Forensic Science (Level 8) | 901bed07 | 2027-03-01 | a0e88a43-d | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Health Psychology (Level 8) | 223abd98 | 2027-03-01 | a6bcc27f-7 | No scoped opening · e: 2 years Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Health Sciences (Level 8) | ee546c63 | 2027-03-01 | 545f13c1-5 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Language Teaching (Level 8) | e49c44c0 | 2027-03-01 | 7bf3d3d6-0 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Mathematical Modelling (Level 8) | 81cce3de | 2027-03-01 | dc6f369c-2 | No scoped opening · : 1 year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Medical Engineering (Level 8) | b8aeb154 | 2027-03-01 | 6de0bca1-7 | No scoped opening · : 1 year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Music (Level 8) | ae85b294 | 2027-03-01 | 3c33f25e-a | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Obstetrics and Medical Gynaecology (Level 8) | 61d198a9 | 2027-03-01 | fad52f09-6 | No scoped opening · me: 1 year Part-time: Varies Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Postgraduate Diploma in Professional Supervision (Level 8) | 5364f1b8 | 2027-03-01 | af97a920-7 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Public Health (Level 8) | becf6382 | 2027-03-01 | 7110a70f-f | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Robotics and Automation Engineering (Level 8) | e82cd30d | 2027-03-01 | e418c979-a | No scoped opening · : 1 year Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Science (Level 8) | def90bb9 | 2027-03-01 | afa5ae99-3 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Social Work (Level 8) | 913426d3 | 2027-03-01 | c4f63ab7-8 | No scoped opening · : Varies Next start date 2027 Semester One – 1 March 2027 Semester Two – 19 July Available locat
+- Postgraduate Diploma in Teaching Linguistically Diverse Learners (Level 8) | c5c65e17 | 2027-03-01 | d722722a-f | No scoped opening · time only: Two to four years Next start date 2027 Semester One – 1 March 2028 Semester One – 28 
+- Tertiary Foundation Certificate (Level 4) | 2890f588 | 2027-03-01 | 9229fc94-2 | International flag false
+
+University of Canterbury
+
+- Bachelor of Arts (Level 7) | 0a7ca219 | 2027-02-22 | 8b3c3f96-b | Date and opening not jointly proved · Bachelor of Arts (BA Degree) ¦ Bachelor's Degree in Ar
+- Bachelor of Arts with Honours (Level 8) | 2956b2a5 | 2027-02-22 | 15e99bb1-b | Date and opening not jointly proved · Bachelor of Arts with Honours ¦ BA(Hons) ¦ UC Skip to 
+- Bachelor of Commerce (Level 7) | 492eff5b | 2027-02-22 | 23e0763b-4 | Date and opening not jointly proved · Bachelor of Commerce ¦ BCom Degree ¦ UC Skip to main c
+- Bachelor of Commerce with Honours (Level 8) | 7ba35866 | 2027-02-22 | d1c66780-6 | Date and opening not jointly proved · Bachelor of Commerce with Honours ¦ UC Skip to main co
+- Bachelor of Communication (Level 7) | 382c6891 | 2027-02-22 | 7d5930b2-d | Date and opening not jointly proved · Bachelor of Communication ¦ UC Skip to main content Fu
+- Bachelor of Criminal Justice (Level 7) | dd6bd5ca | 2027-02-22 | 31280097-c | Date and opening not jointly proved · Bachelor of Criminal Justice ¦ UC Skip to main content
+- Bachelor of Data Science (Level 7) | 24f484c4 | 2027-02-22 | ba71a62a-f | Date and opening not jointly proved · Bachelor of Data Science ¦ Study Data Science ¦ UC Ski
+- Bachelor of Digital Screen with Honours (Level 8) | efa2c829 | 2027-02-22 | 4aa791ec-a | Date and opening not jointly proved · Bachelor of Digital Screen with Honours ¦ UC Skip to m
+- Bachelor of Engineering with Honours (Level 8) | fc10c3bf | 2027-02-22 | fdba3de0-5 | Date and opening not jointly proved · Bachelor of Engineering with Honours ¦ UC Skip to main
+- Bachelor of Environmental Science with Honours (Level 8) | 64b1d75e | 2027-02-22 | ed1de8cf-7 | Date and opening not jointly proved · Bachelor of Environmental Science with Honours ¦ UC Sk
+- Bachelor of Fine Arts (Level 7) | bd06eed9 | 2027-02-22 | 2f296f0c-9 | Date and opening not jointly proved · Bachelor of Fine Arts ¦ BFA Degree ¦ UC Skip to main c
+- Bachelor of Forestry Science (Level 7) | 2ed3392e | 2027-02-22 | 21ae3b41-3 | Date and opening not jointly proved · Bachelor of Forestry Science ¦ UC Skip to main content
+- Bachelor of Health Sciences (Level 7) | 13bb7de8 | 2027-02-22 | 2ae5f441-e | Date and opening not jointly proved · Bachelor of Health Sciences ¦ UC Skip to main content 
+- Bachelor of Laws (Level 7) | 31045a2b | 2027-02-22 | ae947734-2 | Date and opening not jointly proved · Bachelor of Laws ¦ LLB Degree ¦ UC Skip to main conten
+- Bachelor of Music (Level 7) | aa027a19 | 2027-02-22 | e4ef1daa-e | Date and opening not jointly proved · Bachelor of Music ¦ UC Skip to main content Future stu
+- Bachelor of Music with Honours (Level 8) | 90587c59 | 2027-02-22 | d4202fc0-8 | Date and opening not jointly proved · Bachelor of Music with Honours ¦ UC Skip to main conte
+- Bachelor of Product Design (Level 7) | fcd4a543 | 2027-02-22 | 332ab3fb-7 | Date and opening not jointly proved · Bachelor of Product Design ¦ UC Skip to main content F
+- Bachelor of Psychological Science (Level 7) | f59f12f5 | 2027-02-22 | 944318f1-3 | Date and opening not jointly proved · Bachelor of Psychological Science ¦ Degree information
+- Bachelor of Psychological Science with Honours (Level 9) | 7cda4f9a | 2027-02-22 | f3b98923-1 | Date and opening not jointly proved · BPsycSc(Hons) ¦ Bachelor of Psychological Science with
+- Bachelor of Science (Level 7) | 59ae1f5d | 2027-02-22 | bf26b441-f | Date and opening not jointly proved · Bachelor of Science ¦ BSc ¦ UC Skip to main content Fu
+- Bachelor of Science with Honours (Level 8) | 29fa0501 | 2027-02-22 | 4c400c11-d | Date and opening not jointly proved · Bachelor of Science with Honours ¦ BSc(Hons) ¦ UC Skip
+- Bachelor of Science with Honours (Level 8) | 5f0e1e30 | 2027-02-22 | 4c400c11-d | Date and opening not jointly proved · Bachelor of Science with Honours ¦ BSc(Hons) ¦ UC Skip
+- Bachelor of Social and Environmental Sustainability (Level 7) | b2b99521 | 2027-02-22 | 34192425-4 | Date and opening not jointly proved · Bachelor of Social and Environmental Sustainability ¦ 
+- Bachelor of Social Work with Honours (Level 8) | bda00453 | 2027-02-22 | 76502805-2 | Date and opening not jointly proved · Bachelor of Social Work with Honours ¦ UC Skip to main
+- Bachelor of Speech and Language Pathology with Honours (Level 8) | 40512104 | 2027-02-22 | f25b6815-a | Date and opening not jointly proved · Bachelor of Speech and Language Pathology with Honours
+- Bachelor of Sport (Level 7) | 53b0cf44 | 2027-02-22 | 2d4a3081-a | Date and opening not jointly proved · Bachelor of Sport ¦ UC Skip to main content Future stu
+- Certificate in Arts (Level 5) | 9a443510 | 2027-02-22 | 7a195a9c-5 | Date and opening not jointly proved · Certificate in Arts ¦ UC Skip to main content Future s
+- Certificate in Commerce (Level 5) | 4a990157 | 2027-02-22 | b082936d-c | Date and opening not jointly proved · Certificate in Commerce ¦ UC Skip to main content Futu
+- Certificate in Criminal Justice (Level 5) | ac0b0266 | 2027-02-22 | 4bf858b7-a | Date and opening not jointly proved · Certificate in Criminal Justice ¦ UC Access to UC syst
+- Certificate in Foundation Studies (Level 4) | c8eaff78 | 2027-02-22 | 380233f8-9 | No scoped opening · TO APPLY Enquire about enrolling Start Dates 22 February 2027 21 June 2027 18 October 2027 Durat
+- Certificate in Health Sciences (Level 5) | a6276201 | 2027-02-22 | 05a94670-b | Date and opening not jointly proved · Certificate in Health Sciences ¦ UC Skip to main conte
+- Certificate in Indigenous Narrative (Level 5) | 7c4d69f7 | 2027-02-22 | fa8d0285-c | Date and opening not jointly proved · Certificate in Indigenous Narrative ¦ UC Skip to main 
+- Certificate in Languages (Level 5) | 7c347b86 | 2027-02-22 | f6608bfc-4 | Date and opening not jointly proved · Certificate in Languages ¦ UC Skip to main content Fut
+- Certificate in Science (Level 5) | 5919d140 | 2027-02-22 | d68c72db-a | Date and opening not jointly proved · Certificate in Science ¦ UC Skip to main content Futur
+- Certificate in Sport Coaching (Level 5) | 501ed6d0 | 2027-02-22 | 1290d456-3 | Date and opening not jointly proved · Certificate in Sport Coaching ¦ UC Skip to main conten
+- Certificate in Youth and Community Leadership (Level 5) | 32d0ceb5 | 2027-02-22 | 9a73a039-b | Date and opening not jointly proved · Certificate in Youth and Community Leadership ¦ UC Acc
+- Diploma in Arts (Level 5) | 32d78730 | 2027-02-22 | 04268e74-e | Date and opening not jointly proved · Diploma in Arts ¦ UC Skip to main content Future stude
+- Diploma in Commerce (Level 5) | 1aa2eb5f | 2027-02-22 | 1ee088a5-d | Date and opening not jointly proved · Diploma in Commerce ¦ UC Skip to main content Future s
+- Diploma in Health Sciences (Level 5) | 1cb7b8e6 | 2027-02-22 | 6c8c0bb8-c | Date and opening not jointly proved · Diploma in Health Sciences ¦ UC Skip to main content F
+- Diploma in Languages (Level 6) | 266ecc39 | 2027-02-22 | 6b43e393-6 | Date and opening not jointly proved · Diploma in Languages ¦ UC Skip to main content Future 
+- Diploma in Science (Level 5) | 62d9e3bf | 2027-02-22 | 9cc0e903-7 | Date and opening not jointly proved · Diploma in Science ¦ UC Skip to main content Future st
+- Graduate Certificate in Laws (Level 7) | 60531aa1 | 2027-02-22 | b701a763-9 | Date and opening not jointly proved · Graduate Certificate in Laws ¦ UC Skip to main content
+- Graduate Certificate in Sport Coaching (Level 7) | 89f85692 | 2027-02-22 | 87491d6e-d | Date and opening not jointly proved · Graduate Certificate in Sport Coaching ¦ UC Skip to ma
+- Graduate Diploma in Arts (Level 7) | e536a4cf | 2027-02-22 | 13203332-9 | Date and opening not jointly proved · Graduate Diploma in Arts ¦ UC Skip to main content Fut
+- Graduate Diploma in Commerce (Level 7) | 0dee6069 | 2027-02-22 | c6e5a0fa-3 | Date and opening not jointly proved · Graduate Diploma in Commerce ¦ UC Skip to main content
+- Graduate Diploma in Criminal Justice (Level 7) | 19be1a1d | 2027-02-22 | cd82d182-6 | Date and opening not jointly proved · Graduate Diploma in Criminal Justice ¦ UC Skip to main
+- Graduate Diploma in Journalism (Level 7) | 60eef0bf | 2027-02-22 | 3780697f-8 | Date and opening not jointly proved · Graduate Diploma in Journalism ¦ UC Skip to main conte
+- Graduate Diploma in Laws (Level 7) | 2cd3584b | 2027-02-22 | 6a4cd6eb-d | Date and opening not jointly proved · Graduate Diploma in Laws ¦ UC Skip to main content Fut
+- Graduate Diploma in Psychological Science (Level 7) | 44c6cd59 | 2027-02-22 | 03b0ec0c-3 | Date and opening not jointly proved · Graduate Diploma in Psychological Science ¦ UC Skip to
+- Graduate Diploma in Science (Level 7) | 04ccf69e | 2027-02-22 | 30fb2ab1-6 | Date and opening not jointly proved · Graduate Diploma in Science ¦ UC Skip to main content 
+- Graduate Diploma in Strategic Communication (Level 7) | 99819916 | 2027-02-22 | 06943636-3 | Date and opening not jointly proved · Graduate Diploma in Strategic Communication ¦ UC Skip 
+- Master of Aerospace Engineering (Level 9) | d8069b51 | 2027-02-22 | 5878e289-1 | Date and opening not jointly proved · Master of Aerospace Engineering ¦ UC Skip to main cont
+- Master of Applied Data Science (Level 9) | b52c829a | 2027-02-22 | 80b799be-c | Date and opening not jointly proved · Master of Applied Data Science ¦ Study Data Analytics 
+- Master of Applied Translation and Interpreting (Level 9) | 535ad290 | 2027-02-22 | 3caddea6-f | Date and opening not jointly proved · Master of Applied Translation and Interpreting ¦ UC Sk
+- Master of Architectural Engineering (Level 9) | aa16cd27 | 2027-02-22 | e797b7af-8 | Date and opening not jointly proved · Master of Architectural Engineering ¦ Degrees & progra
+- Master of Artificial Intelligence (Level 9) | fdd5c055 | 2027-02-22 | 98e4b2b7-d | Date and opening not jointly proved · Master of Artificial Intelligence ¦ Master's degree in
+- Master of Artificial Intelligence and Digital Education (Level 9) | fe42aa3d | 2027-02-22 | 5ec03373-3 | Date and opening not jointly proved · Master of Artificial Intelligence and Digital Educatio
+- Master of Arts (Level 9) | 7a05c639 | 2027-02-22 | 1cb39766-b | Date and opening not jointly proved · Master of Arts ¦ UC Skip to main content Future studen
+- Master of Arts (Level 9) | 7f303902 | 2027-02-22 | 1cb39766-b | Date and opening not jointly proved · Master of Arts ¦ UC Skip to main content Future studen
+- Master of Audiology (Level 9) | 6302ed29 | 2027-02-22 | 06afc3b7-c | Date and opening not jointly proved · Master of Audiology ¦ UC Skip to main content Future s
+- Master of Business Information Systems (Level 9) | cd27fb13 | 2027-02-22 | 34c52350-f | Date and opening not jointly proved · Master of Business Information Systems ¦ MBIS ¦ UC Ski
+- Master of Business Management (Level 9) | 61882944 | 2027-02-22 | 4de79203-2 | Date and opening not jointly proved · Master of Business Management ¦ MBM ¦ UC Skip to main 
+- Master of Business Management (Level 9) | 7f41fb70 | 2027-02-22 | 4de79203-2 | Date and opening not jointly proved · Master of Business Management ¦ MBM ¦ UC Skip to main 
+- Master of Civil Engineering (Level 9) | a47cde3a | 2027-02-22 | 2f205fd2-d | Date and opening not jointly proved · Master of Civil Engineering ¦ MCivilEng ¦ UC Skip to m
+- Master of Clinical Exercise Physiology (Level 9) | 26ceae7c | 2027-02-22 | 1f955f60-1 | Date and opening not jointly proved · MCEP ¦ Master of Clinical Exercise Physiology ¦ UC Ski
+- Master of Commerce (Level 9) | 1d857c92 | 2027-02-22 | 69f0c524-8 | Date and opening not jointly proved · Master of Commerce ¦ MCom ¦ UC Skip to main content Fu
+- Master of Criminal Justice (Level 9) | 77459ee5 | 2027-02-22 | 5d5b44db-7 | Date and opening not jointly proved · Master of Criminal Justice ¦ UC Skip to main content F
+- Master of Disaster Risk and Resilience (Level 9) | a841c0bd | 2027-02-22 | f071bf16-b | Date and opening not jointly proved · Master of Disaster Risk and Resilience ¦ UC Skip to ma
+- Master of Educational Leadership (Level 9) | d574acb9 | 2027-02-22 | cf6d2b09-a | Date and opening not jointly proved · Master of Educational Leadership ¦ Master's Degree Pro
+- Master of Engineering in Fire Engineering (Level 9) | 1f794a15 | 2027-02-22 | 23b6213f-2 | Date and opening not jointly proved · Master of Engineering in Fire Engineering ¦ UC Skip to
+- Master of Engineering in Fire Engineering (Level 9) | 6363c044 | 2027-02-22 | 23b6213f-2 | Date and opening not jointly proved · Master of Engineering in Fire Engineering ¦ UC Skip to
+- Master of Engineering Studies (Level 9) | 427caae9 | 2027-02-22 | b25ee677-4 | Date and opening not jointly proved · Master of Engineering Studies ¦ UC Skip to main conten
+- Master of Financial Analysis (Level 9) | fdf878da | 2027-02-22 | de9ade1c-c | Date and opening not jointly proved · Master of Financial Analysis ¦ UC Skip to main content
+- Master of Financial Engineering (Level 9) | 236ddd6a | 2027-02-22 | 0f16ccb3-2 | Date and opening not jointly proved · Master of Financial Engineering ¦ UC Skip to main cont
+- Master of Fine Arts (Level 9) | 42f351d4 | 2027-02-22 | 87519572-f | Date and opening not jointly proved · Master of Fine Arts ¦ UC Skip to main content Future s
+- Master of Fire Engineering Studies (Level 9) | 8dfc5b1b | 2027-02-22 | f87303f2-3 | Date and opening not jointly proved · Master of Fire Engineering Studies ¦ UC Skip to main c
+- Master of Forestry Science (Level 9) | dffddc79 | 2027-02-22 | 74a5e8a3-a | Date and opening not jointly proved · Master of Forestry Science ¦ UC Skip to main content F
+- Master of Geospatial Data Science (Level 9) | b191ba9d | 2027-02-22 | 758ecbb7-0 | Date and opening not jointly proved · Master of Geospatial Data Science ¦ UC Skip to main co
+- Master of Health Leadership and Management (Level 9) | 8ccc3da1 | 2027-02-22 | 3ab5673a-5 | Date and opening not jointly proved · Master of Health Leadership and Management ¦ MHLM Degr
+- Master of Health Sciences (Level 9) | e5965b53 | 2027-02-22 | 02bb13f0-2 | Date and opening not jointly proved · Master of Health Sciences ¦ New Zealand master’s degre
+- Master of Human Interface Technology (Level 9) | 441d4e73 | 2027-02-22 | 53deb549-b | Date and opening not jointly proved · Master of Human Interface Technology ¦ UC Skip to main
+- Master of Illustration (Level 9) | 16555421 | 2027-02-22 | be95f2b6-a | Date and opening not jointly proved · Master of Illustration ¦ UC Skip to main content Futur
+- Master of Inclusive Education (Level 9) | c2797208 | 2027-02-22 | 04755e30-7 | Date and opening not jointly proved · Master of Inclusive Education ¦ MIE ¦ UC Skip to main 
+- Master of International Relations and Diplomacy (Level 9) | b1ae1bad | 2027-02-22 | 68d5e306-f | Date and opening not jointly proved · Master of International Relations and Diplomacy ¦ UC S
+- Master of Laws (International Law and Politics) (Level 9) | 69d4944d | 2027-02-22 | 4bb1b145-e | Date and opening not jointly proved · Master of Laws (International Law and Politics) ¦ UC S
+- Master of Linguistics (Level 9) | 34224e1b | 2027-02-22 | 513acbe1-6 | Date and opening not jointly proved · Master of Linguistics ¦ UC Skip to main content Future
+- Master of Literacy in Education (Level 9) | e97f00da | 2027-02-22 | 7286b2ac-3 | Date and opening not jointly proved · Master of Literacy in Education ¦ MLitEd ¦ UC Skip to 
+- Master of Maori and Indigenous Leadership (Level 9) | ca19662a | 2027-02-22 | 785fb196-7 | Date and opening not jointly proved · Master of Māori and Indigenous Leadership ¦ UC Skip to
+- Master of Marketing (Level 9) | 07b87846 | 2027-02-22 | e523d86b-a | Date and opening not jointly proved · Master of Marketing ¦ NZ Master's Degree Programme ¦ U
+- Master of Mathematical Sciences (Level 9) | 2e5a59b9 | 2027-02-22 | ba649f0b-9 | Date and opening not jointly proved · Master of Mathematical Sciences ¦ UC Skip to main cont
+- Master of Music (Level 9) | be6326be | 2027-02-22 | d84adaf3-e | Date and opening not jointly proved · Master of Music ¦ UC Skip to main content Future stude
+- Master of Policy and Governance (Level 9) | 9e1f5b7a | 2027-02-22 | 5b10adfd-f | Date and opening not jointly proved · Master of Policy and Governance ¦ UC Skip to main cont
+- Master of Product Design (Level 9) | a7637c6e | 2027-02-22 | 52d3afe6-4 | Date and opening not jointly proved · Master of Product Design ¦ UC Skip to main content Fut
+- Master of Product Innovation (Level 9) | 63bfd56a | 2027-02-22 | d949b2d9-1 | Date and opening not jointly proved · Master of Product Innovation ¦ UC Skip to main content
+- Master of Professional Accounting (Level 9) | 98d5553d | 2027-02-22 | cc26c329-e | Date and opening not jointly proved · Master of Professional Accounting ¦ MPA New Zealand ¦ 
+- Master of Professional Accounting (Level 9) | d6b5610a | 2027-02-22 | cc26c329-e | Date and opening not jointly proved · Master of Professional Accounting ¦ MPA New Zealand ¦ 
+- Master of Public Health (Level 9) | e6f35fb2 | 2027-02-22 | c500a18c-4 | Date and opening not jointly proved · Master of Public Health ¦ MPH Degree Programme ¦ UC Sk
+- Master of Renewable Energy Engineering (Level 9) | 1135f112 | 2027-02-22 | 29a49582-d | Date and opening not jointly proved · Master of Renewable Energy Engineering ¦ MREE Degree ¦
+- Master of Science (Level 9) | 8f56723f | 2027-02-22 | 472c3207-5 | Date and opening not jointly proved · Master of Science ¦ MSc in New Zealand ¦ UC Skip to ma
+- Master of Social Work (Applied) (Level 9) | 4ce09c04 | 2027-02-22 | a5382e94-2 | Date and opening not jointly proved · Master of Social Work (Applied) ¦ UC Skip to main cont
+- Master of Speech and Language Pathology (Level 9) | 9e4906b9 | 2027-02-22 | 6930e3f2-7 | Date and opening not jointly proved · Master of Speech & Language Pathology ¦ Speech Therapy
+- Master of Sport Science (Level 9) | 5c1adbaf | 2027-02-22 | 69f61d02-8 | Date and opening not jointly proved · Master of Sport Science ¦ NZ Sports Science Masters ¦ 
+- Master of Strategic Communication (Level 9) | e44a6af9 | 2027-02-22 | 87ae74a8-4 | Date and opening not jointly proved · Master of Strategic Communication ¦ New Zealand MStrat
+- Master of Teaching and Learning (Early Childhood) (Level 9) | a107109b | 2027-02-22 | 0a7221e0-5 | 31 October for international students, intake year unconfirmed
+- Master of Teaching English to Speakers of Other Languages (Level 9) | 128421f0 | 2027-02-22 | 3813bcae-1 | Date and opening not jointly proved · Master of Teaching English to Speakers of Other Langua
+- Master of Urban Resilience and Renewal (Level 9) | 5ca70a92 | 2027-02-22 | 1f1d83da-6 | Date and opening not jointly proved · Master of Urban Resilience and Renewal ¦ UC Skip to ma
+- Master of Virtual Production (Level 9) | c7c48064 | 2027-02-22 | 95ea07f7-3 | Date and opening not jointly proved · Master of Virtual Production ¦ UC Skip to main content
+- Master of Water Science and Management (Level 9) | a4d46def | 2027-02-22 | dca65534-f | Date and opening not jointly proved · Master of Water Science and Management ¦ UC Skip to ma
+- Master of Writing (Level 9) | 7411ccbe | 2027-02-22 | 16711551-5 | Date and opening not jointly proved · Master of Writing ¦ UC Skip to main content Future stu
+- Postgraduate Certificate in Architectural Engineering (Level 8) | 3c52eb47 | 2027-02-22 | bc8359e1-9 | Date and opening not jointly proved · Postgraduate Certificate in Architectural Engineering 
+- Postgraduate Certificate in Artificial Intelligence (Level 8) | d5f23787 | 2027-02-22 | e36344a7-b | Date and opening not jointly proved · Postgraduate Certificate in Artificial Intelligence ¦ 
+- Postgraduate Certificate in Arts (Level 8) | d8fee444 | 2027-02-22 | d79f15ce-f | Date and opening not jointly proved · Postgraduate Certificate in Arts ¦ UC Skip to main con
+- Postgraduate Certificate in Business (Level 8) | 5d138987 | 2027-02-22 | b0f70a15-d | Date and opening not jointly proved · Postgraduate Certificate in Business ¦ UC Skip to main
+- Postgraduate Certificate in Business Information Systems (Level 8) | 008f52d4 | 2027-02-22 | d362d456-9 | Date and opening not jointly proved · Postgraduate Certificate in Business Information Syste
+- Postgraduate Certificate in Civil Engineering (Level 8) | 86f72889 | 2027-02-22 | 0b5ea138-3 | Date and opening not jointly proved · Postgraduate Certificate in Civil Engineering ¦ UC Ski
+- Postgraduate Certificate in Clinical Exercise Physiology (Level 8) | e190464d | 2027-02-22 | cae6316d-5 | Date and opening not jointly proved · Postgraduate Certificate in Clinical Exercise Physiolo
+- Postgraduate Certificate in Counselling Studies (Level 8) | 11142630 | 2027-02-22 | 9c28cd63-8 | Date and opening not jointly proved · Postgraduate Certificate in Counselling Studies ¦ UC S
+- Postgraduate Certificate in Criminal Justice (Level 8) | 913b86fc | 2027-02-22 | e299f264-f | Date and opening not jointly proved · Postgraduate Certificate in Criminal Justice ¦ UC Skip
+- Postgraduate Certificate in Digital Marketing (Level 8) | d55e0c57 | 2027-02-22 | db63c3d1-9 | Date and opening not jointly proved · Postgraduate Certificate in Digital Marketing ¦ UC Ski
+- Postgraduate Certificate in Education (Level 8) | b44c74d1 | 2027-02-22 | 9153efea-5 | Date and opening not jointly proved · Postgraduate Certificate in Education ¦ UC Skip to mai
+- Postgraduate Certificate in Educational Psychology (Level 8) | 94548c58 | 2027-02-22 | 34d1c2e5-8 | Date and opening not jointly proved · Postgraduate Certificate in Educational Psychology ¦ P
+- Postgraduate Certificate in Engineering (Level 8) | 126a9366 | 2027-02-22 | 1d20f96b-0 | Date and opening not jointly proved · Postgraduate Certificate in Engineering ¦ UC Skip to m
+- Postgraduate Certificate in Health Sciences (Level 8) | c50c2636 | 2027-02-22 | 2399ec6b-1 | Date and opening not jointly proved · Postgraduate Certificate in Health Sciences ¦ UC Skip 
+- Postgraduate Certificate in Illustration (Level 8) | 78b1483a | 2027-02-22 | 66d7e97a-1 | Date and opening not jointly proved · Postgraduate Certificate in Illustration ¦ UC Skip to 
+- Postgraduate Certificate in Information Systems and Technology (Level 8) | 2f6b9f64 | 2027-02-22 | d40d16ae-2 | Date and opening not jointly proved · Postgraduate Certificate in Information Systems and Te
+- Postgraduate Certificate in International Law and Politics (Level 8) | e894f606 | 2027-02-22 | f7f727f4-2 | Date and opening not jointly proved · Postgraduate Certificate in International Law and Poli
+- Postgraduate Certificate in Maori and Indigenous Leadership (Level 8) | 02f4483c | 2027-02-22 | 0db05d8e-5 | Date and opening not jointly proved · Postgraduate Certificate in Māori and Indigenous Leade
+- Postgraduate Certificate in Palliative Care (Level 8) | d2814e6a | 2027-02-22 | 37f37cac-4 | Date and opening not jointly proved · Postgraduate Certificate in Palliative Care ¦ UC Skip 
+- Postgraduate Certificate in Policy and Governance in the Pacific (Level 8) | 3badf6d8 | 2027-02-22 | 1f32fd4a-0 | Date and opening not jointly proved · Postgraduate Certificate in Policy and Governance in t
+- Postgraduate Certificate in Product Design (Level 8) | d9e4ce55 | 2027-02-22 | e2bd73f4-a | Date and opening not jointly proved · Postgraduate Certificate in Product Design ¦ UC Skip t
+- Postgraduate Certificate in Product Innovation (Level 8) | 50f9bda1 | 2027-02-22 | 99bb7fb9-3 | Date and opening not jointly proved · Postgraduate Certificate in Product Innovation ¦ UC Sk
+- Postgraduate Certificate in Psychological Science (Level 8) | 5109b5fd | 2027-02-22 | 27691d98-f | Date and opening not jointly proved · Postgraduate Certificate in Psychological Science ¦ UC
+- Postgraduate Certificate in Science (Level 8) | 33ae3f43 | 2027-02-22 | 7caea383-7 | Date and opening not jointly proved · Postgraduate Certificate in Science ¦ UC Skip to main 
+- Postgraduate Certificate in Sport Science (Level 8) | fa0a8d29 | 2027-02-22 | f479b173-4 | Date and opening not jointly proved · Postgraduate Certificate in Sport Science ¦ UC Skip to
+- Postgraduate Certificate in Strategic Leadership (Level 8) | 9103078a | 2027-02-22 | 706e1863-6 | Date and opening not jointly proved · Postgraduate Certificate in Strategic Leadership ¦ UC 
+- Postgraduate Certificate in Structured Literacy (Level 8) | d2e40fee | 2027-02-22 | 0dd0b4ba-a | Date and opening not jointly proved · Postgraduate Certificate in Structured Literacy ¦ PGCe
+- Postgraduate Certificate in Translation and Interpreting (Level 8) | 10e0df64 | 2027-02-22 | 228194fc-8 | Date and opening not jointly proved · Postgraduate Certificate in Translation and Interpreti
+- Postgraduate Certificate in Virtual Production (Level 8) | 89260d4d | 2027-02-22 | 5bd93e4d-8 | Date and opening not jointly proved · Postgraduate Certificate in Virtual Production ¦ UC Sk
+- Postgraduate Diploma in Applied Data Science (Level 8) | a9916a91 | 2027-02-22 | 1537fbd4-0 | Date and opening not jointly proved · Postgraduate Diploma in Applied Data Science ¦ UC Skip
+- Postgraduate Diploma in Art Curatorship (Level 8) | eade5b08 | 2027-02-22 | 40bf23e2-e | Date and opening not jointly proved · Postgraduate Diploma in Art Curatorship ¦ UC Skip to m
+- Postgraduate Diploma in Artificial Intelligence (Level 8) | bd7ec1e0 | 2027-02-22 | 5e44c8f4-2 | Date and opening not jointly proved · Postgraduate Diploma in Artificial Intelligence ¦ UC S
+- Postgraduate Diploma in Arts (Level 8) | 3e6e2e1f | 2027-02-22 | 43067717-2 | Date and opening not jointly proved · Postgraduate Diploma in Arts ¦ UC Skip to main content
+- Postgraduate Diploma in Business (Level 8) | 622a2bc4 | 2027-02-22 | 841a8197-9 | Date and opening not jointly proved · Postgraduate Diploma in Business ¦ UC Skip to main con
+- Postgraduate Diploma in Business Information Systems (Level 8) | 778ac9d1 | 2027-02-22 | 53d0fefe-6 | Date and opening not jointly proved · Postgraduate Diploma in Business Information Systems ¦
+- Postgraduate Diploma in Clinical Exercise Physiology (Level 8) | 3fadbab4 | 2027-02-22 | fb0173eb-f | Date and opening not jointly proved · Postgraduate Diploma in Clinical Exercise Physiology ¦
+- Postgraduate Diploma in Criminal Justice (Level 8) | fdcf68d9 | 2027-02-22 | 9a823f42-a | Date and opening not jointly proved · Postgraduate Diploma in Criminal Justice ¦ UC Skip to 
+- Postgraduate Diploma in Education (Level 8) | eb765937 | 2027-02-22 | 7ff216a6-4 | Date and opening not jointly proved · Postgraduate Diploma in Education ¦ UC Skip to main co
+- Postgraduate Diploma in Educational Leadership (Level 8) | 94acf2dc | 2027-02-22 | a41c4318-8 | Date and opening not jointly proved · Postgraduate Diploma in Educational Leadership ¦ PGDip
+- Postgraduate Diploma in Educational Psychology (Level 8) | f66bb87b | 2027-02-22 | 176fde27-4 | Date and opening not jointly proved · Postgraduate Diploma in Educational Psychology ¦ PGDip
+- Postgraduate Diploma in Fine Arts (Level 8) | ee0bdd38 | 2027-02-22 | a7c02c6d-1 | Date and opening not jointly proved · Postgraduate Diploma in Fine Arts ¦ UC Skip to main co
+- Postgraduate Diploma in Forestry (Level 8) | 7a1a090e | 2027-02-22 | 11732ae9-9 | Date and opening not jointly proved · Postgraduate Diploma in Forestry ¦ UC Skip to main con
+- Postgraduate Diploma in Health Sciences (Level 8) | c67e5f26 | 2027-02-22 | c722f341-4 | Date and opening not jointly proved · Postgraduate Diploma in Health Sciences ¦ UC Skip to m
+- Postgraduate Diploma in Illustration (Level 8) | f3beec43 | 2027-02-22 | 73242e2f-5 | Date and opening not jointly proved · Postgraduate Diploma in Illustration ¦ UC Skip to main
+- Postgraduate Diploma in Inclusive Education (Level 8) | 01b75166 | 2027-02-22 | 8aa54cdc-4 | Date and opening not jointly proved · Postgraduate Diploma in Inclusive Education ¦ PGDipIE 
+- Postgraduate Diploma in Information Systems and Technology (Level 8) | 8a3ce26a | 2027-02-22 | cb05b3c9-1 | Date and opening not jointly proved · Postgraduate Diploma in Information Systems and Techno
+- Postgraduate Diploma in Literacy in Education (Level 8) | 73c24e94 | 2027-02-22 | 2bd2a8b6-8 | Date and opening not jointly proved · Postgraduate Diploma in Literacy in Education ¦ PGDipL
+- Postgraduate Diploma in Nursing (Registered Nurse Prescriber) (Level 8) | 101b4e9f | 2027-02-22 | 62e9230b-6 | Date and opening not jointly proved · Postgraduate Diploma in Nursing (Registered Nurse Pres
+- Postgraduate Diploma in Organisational Psychology (Level 8) | f259edc0 | 2027-02-22 | 7458a7ba-e | Date and opening not jointly proved · Postgraduate Diploma in Organisational Psychology ¦ UC
+- Postgraduate Diploma in Professional Supervision (Level 8) | 118ff8af | 2027-02-22 | db87ffba-4 | Date and opening not jointly proved · PGDipProfSup ¦ Postgraduate Diploma in Professional Su
+- Postgraduate Diploma in Psychological Science (Level 8) | ad8a28f7 | 2027-02-22 | f1d232b0-1 | Date and opening not jointly proved · Postgraduate Diploma in Psychological Science ¦ UC Ski
+- Postgraduate Diploma in Public Health (Level 8) | ae7dabeb | 2027-02-22 | bcf0c420-3 | Date and opening not jointly proved · Postgraduate Diploma in Public Health ¦ UC Skip to mai
+- Postgraduate Diploma in Science (Level 8) | eec3f27b | 2027-02-22 | d562dc27-d | Date and opening not jointly proved · Postgraduate Diploma in Science ¦ UC Skip to main cont
+- Postgraduate Diploma in Strategic Communication (Level 8) | ef0f2334 | 2027-02-22 | 51695aea-8 | Date and opening not jointly proved · Postgraduate Diploma in Strategic Communication ¦ UC S
+- Postgraduate Diploma in Teaching English to Speakers of Other Languages (Level 8) | 0772b02c | 2027-02-22 | be348a71-4 | Date and opening not jointly proved · Postgraduate Diploma in Teaching English to Speakers o
+- Postgraduate Diploma in Translation and Interpreting (Level 8) | 9b2830da | 2027-02-22 | 8fe6e4b8-b | Date and opening not jointly proved · Postgraduate Diploma in Translation and Interpreting ¦
+- Postgraduate Diploma in Virtual Production (Level 8) | 9aba8305 | 2027-02-22 | aa075f13-9 | Date and opening not jointly proved · Postgraduate Diploma in Virtual Production ¦ UC Skip t
+- Professional Master of Computer Science (Level 9) | ab1c72e3 | 2027-02-22 | 19bfbdc2-b | Date and opening not jointly proved · Professional Master of Computer Science ¦ UC Skip to m
+- Professional Master of Engineering Geology (Level 9) | eb41e6ac | 2027-02-22 | 9e4691b6-3 | Date and opening not jointly proved · Professional Master of Engineering Geology ¦ UC Skip t
+
+University of Waikato
+
+- Bachelor of Applied Computing (Level 7) | 21adf061 | 2027-03-01 | b83d0f08-f | Date and opening not jointly proved · Bachelor of Applied Computing ¦ University of Waikato 
+- Bachelor of Arts (Level 7) | 91b22034 | 2027-03-01 | 0aeb2830-2 | Date and opening not jointly proved · Bachelor of Arts ¦ BA Degree ¦ University of Waikato S
+- Bachelor of Banking, Finance and Technology (Level 7) | 017cbe06 | 2027-03-01 | c61c035a-f | Date and opening not jointly proved · Bachelor of Banking, Finance and Technology ¦ Universi
+- Bachelor of Business (Level 7) | ac6b9b99 | 2027-03-01 | f2f91b87-3 | Date and opening not jointly proved · Bachelor of Business ¦ Apply To Study ¦ University of 
+- Bachelor of Business with Honours (Level 8) | 6006f1a7 | 2027-03-01 | de134a9f-4 | Date and opening not jointly proved · Bachelor of Business with Honours Degree ¦ University 
+- Bachelor of Climate Change (Level 7) | f9c87c64 | 2027-03-01 | f3326ece-0 | Date and opening not jointly proved · Bachelor of Climate Change Degree ¦ University of Waik
+- Bachelor of Communication (Level 7) | 68f83b89 | 2027-03-01 | a1331a65-7 | Date and opening not jointly proved · Bachelor of Communication (BC) Degree ¦ University of 
+- Bachelor of Communication Studies with Honours (Level 8) | 79deff0e | 2027-03-01 | 636ff159-a | Date and opening not jointly proved · Bachelor of Communication Studies with Honours ¦ Unive
+- Bachelor of Computer Science (Level 7) | c65196d1 | 2027-03-01 | ff3833d1-c | Date and opening not jointly proved · Bachelor of Computer Science ¦ Apply to study ¦ Univer
+- Bachelor of Design (Level 7) | 079d3917 | 2027-03-01 | 0a6c02f4-d | Date and opening not jointly proved · Bachelor of Design ¦ University of Waikato Skip to mai
+- Bachelor of Education (Level 7) | 5582a13c | 2027-03-01 | bc64a546-4 | Date and opening not jointly proved · Bachelor of Education ¦ University of Waikato Skip to 
+- Bachelor of Engineering with Honours (Level 8) | 0c6f05c0 | 2027-03-01 | 302c7c3a-a | Date and opening not jointly proved · Bachelor of Engineering with Honours ¦ University of W
+- Bachelor of Environmental Planning (Level 7) | 32f31867 | 2027-03-01 | 9b5e6552-f | Date and opening not jointly proved · Bachelor of Environmental Planning Degree ¦ University
+- Bachelor of Global Studies (Level 7) | 68932fb7 | 2027-03-01 | 8dd5a889-d | Date and opening not jointly proved · Bachelor of Global Studies Degree ¦ University of Waik
+- Bachelor of Health (Level 7) | 466bd02a | 2027-03-01 | dfc3cf47-4 | Date and opening not jointly proved · Bachelor of Health ¦ Apply to Study ¦ University of Wa
+- Bachelor of Laws (Level 7) | 8ed6cc4a | 2027-03-01 | a4444a12-8 | Date and opening not jointly proved · Bachelor of Laws ¦ Apply to Study ¦ University of Waik
+- Bachelor of Music (Level 7) | 05b36584 | 2027-03-01 | 70970e37-3 | Date and opening not jointly proved · Bachelor of Music Degree ¦ University of Waikato Skip 
+- Bachelor of Science (Level 7) | c5685601 | 2027-03-01 | 81cfe314-1 | Date and opening not jointly proved · Bachelor of Science ¦ Apply to Study ¦ University of W
+- Bachelor of Science (Technology) (Level 7) | 7f0dbac7 | 2027-03-01 | 41bf0e0c-9 | Date and opening not jointly proved · Bachelor of Science (Technology) ¦ University of Waika
+- Bachelor of Social Sciences (Level 7) | ad08d40d | 2027-03-01 | 975f1eb6-1 | Date and opening not jointly proved · Bachelor of Social Sciences Degree ¦ University of Wai
+- Bachelor of Sport and Human Performance (Level 7) | 9e186b1d | 2027-03-01 | 483823b0-c | Date and opening not jointly proved · Bachelor of Sport and Human Performance ¦ University o
+- Certificate of University Preparation (Level 4) | 78b6f8f2 | 2027-03-01 | 6062d668-2 | Date and opening not jointly proved · Certificate of University Preparation (CUP) ¦ Universi
+- Doctor of Education (Level 10) | 43edeedc | 2027-03-01 | df2b15e2-7 | Date and opening not jointly proved · Doctor of Education ¦ University of Waikato Skip to ma
+- Doctor of Juridical Science (Level 10) | ece6f60c | 2027-03-01 | 12928f04-7 | Date and opening not jointly proved · Doctor of Juridical Science ¦ University of Waikato Sk
+- Doctor of Musical Arts (Level 10) | df8b1328 | 2027-03-01 | b00887dc-4 | Date and opening not jointly proved · Doctor of Musical Art ¦ Apply to Study ¦ University of
+- Graduate Certificate (Level 7) | 7166852e | 2027-03-01 | 1687cc23-d | Date and opening not jointly proved · Graduate Certificate at the University of Waikato ¦ Un
+- Graduate Certificate in Business Analytics (Level 7) | df9ec044 | 2027-03-01 | 7f2593a0-2 | Date and opening not jointly proved · Graduate Certificate in Business Analytics ¦ Universit
+- Graduate Diploma (Level 7) | aa3e8b48 | 2027-03-01 | a1208e14-0 | Date and opening not jointly proved · Graduate Diploma at the University of Waikato ¦ Univer
+- Individual Paper Credit (Level 7) | 7c5611e7 | 2027-03-01 | 45fdb44a-c | Date and opening not jointly proved · Individual Paper Credit ¦ University of Waikato Skip t
+- International Diploma (Level 5) | 41b818e5 | 2027-03-01 | 5732b6cc-d | Date and opening not jointly proved · International Diploma ¦ Apply to Study ¦ University of
+- Master of Artificial Intelligence (Level 9) | 83129094 | 2027-03-01 | 5c295032-1 | Date and opening not jointly proved · Master of Artificial Intelligence ¦ University of Waik
+- Master of Arts (Level 9) | 1ef8a932 | 2027-03-01 | 124cf20b-a | Date and opening not jointly proved · Master of Arts ¦ Apply to Study ¦ University of Waikat
+- Master of Cyber Security (Level 9) | efab7063 | 2027-03-01 | 182f78c7-b | Date and opening not jointly proved · Master of Cyber Security ¦ University of Waikato Skip 
+- Master of Data Science (Level 9) | 3f8ccf7d | 2027-03-01 | c32f3854-d | Date and opening not jointly proved · Master of Data Science ¦ University of Waikato Skip to
+- Master of Digital Business (Level 9) | 7c4c5c00 | 2027-03-01 | aa465b72-2 | Date and opening not jointly proved · Master of Digital Business ¦ Apply to Study ¦ Universi
+- Master of Disability and Inclusion Studies (Level 9) | 08e0d453 | 2027-03-01 | df052994-f | Trimester A (March) only
+- Master of Education (Level 9) | 211df7de | 2027-03-01 | 2d88391a-6 | Date and opening not jointly proved · Master of Education ¦ Apply to Study ¦ University of W
+- Master of Educational Leadership (Level 9) | b4b66135 | 2027-03-01 | 25a6b4d1-c | Date and opening not jointly proved · Master of Educational Leadership ¦ Apply to Study ¦ Un
+- Master of Engineering (Level 9) | 2bb56982 | 2027-03-01 | 99fce6a4-2 | Date and opening not jointly proved · Master of Engineering ¦ Apply to Study ¦ University of
+- Master of Engineering Practice (Level 9) | f25213a1 | 2027-03-01 | 555b039e-7 | Date and opening not jointly proved · Master of Engineering Practice (MEngPrac) Degree ¦ Uni
+- Master of Environment and Society (Level 9) | 7160d0c7 | 2027-03-01 | ecea367a-2 | Date and opening not jointly proved · Master of Environment and Society ¦ University of Waik
+- Master of Environmental Planning (Level 9) | e850970a | 2027-03-01 | 13677ca6-3 | Date and opening not jointly proved · Master of Environmental Planning ¦ Apply to Study ¦ Un
+- Master of Health Science (Level 9) | 653950f9 | 2027-03-01 | 24805d3d-3 | Date and opening not jointly proved · Master of Health Science ¦ University of Waikato Skip 
+- Master of Health, Sport and Human Performance (Level 9) | b4445749 | 2027-03-01 | 46c9d1bb-f | Date and opening not jointly proved · Master of Health, Sport and Human Performance ¦ Univer
+- Master of Information Technology (Level 9) | 12056318 | 2027-03-01 | 663c4a16-8 | Date and opening not jointly proved · Master of Information Technology ¦ University of Waika
+- Master of Laws (Level 9) | cf9b48ed | 2027-03-01 | 130bad4f-9 | Date and opening not jointly proved · Master of Laws ¦ Apply to Study ¦ University of Waikat
+- Master of Legal Studies (Level 9) | 1f0561a4 | 2027-03-01 | d4f42150-2 | Date and opening not jointly proved · Master of Legal Studies ¦ University of Waikato Skip t
+- Master of Management (Level 9) | d0f17370 | 2027-03-01 | 857e669b-a | Date and opening not jointly proved · Master of Management ¦ University of Waikato Skip to m
+- Master of Media and Creative Technologies (Level 9) | e578143d | 2027-03-01 | 90afbc1d-a | Date and opening not jointly proved · Master of Media and Creative Technologies ¦ University
+- Master of Music (Level 9) | f2a51164 | 2027-03-01 | 6e1554c1-1 | Date and opening not jointly proved · Master of Music ¦ Apply to Study ¦ University of Waika
+- Master of Philosophy (Level 9) | eb0bc1f4 | 2027-03-01 | 4c4e27e1-f | Date and opening not jointly proved · Master of Philosophy at the University of Waikato ¦ Un
+- Master of Professional Writing (Level 9) | dc45f8b3 | 2027-03-01 | 59cd6e26-a | Date and opening not jointly proved · Master of Professional Writing ¦ University of Waikato
+- Master of Science (Level 9) | a3a0b492 | 2027-03-01 | c451edf6-7 | Date and opening not jointly proved · Master of Science ¦ Apply to Study ¦ University of Wai
+- Master of Science (Research) (Level 9) | 0386cfa4 | 2027-03-01 | ceac0035-b | Date and opening not jointly proved · Master of Science (Research) ¦ Apply to Study ¦ Univer
+- Master of Social Sciences (Level 9) | ff440243 | 2027-03-01 | c717dc72-0 | Date and opening not jointly proved · Master of Social Sciences ¦ Apply to Study ¦ Universit
+- Master of Teaching English to Speakers of Other Languages (Level 9) | 09f3b2a3 | 2027-03-01 | 75149c61-4 | Date and opening not jointly proved · Master of TESOL ¦ Apply to Study ¦ University of Waika
+- Postgraduate Certificate (Level 8) | e6344a32 | 2027-03-01 | 5858656d-2 | Date and opening not jointly proved · Postgraduate Certificate ¦ Apply to Study ¦ University
+- Postgraduate Certificate in Information Technology (Level 8) | e5839970 | 2027-03-01 | 71814145-3 | Date and opening not jointly proved · Postgraduate Certificate in Information Technology ¦ U
+- Postgraduate Diploma (Level 8) | 1d42cdb5 | 2027-03-01 | 197b66ec-2 | Date and opening not jointly proved · Postgraduate Diplomas at the University of Waikato ¦ U
+- Postgraduate Diploma in Management (Level 8) | 8a224399 | 2027-03-01 | 1199f84c-3 | Date and opening not jointly proved · Postgraduate Diploma in Management ¦ University of Wai
+- Postgraduate Diploma of Health Science (Level 8) | ecc1a899 | 2027-03-01 | a4b1f281-1 | Date and opening not jointly proved · Postgraduate Diploma of Health Science ¦ University of
+
+Victoria University of Wellington
+
+- Master of Health (Level 9) | 8adb8fc4 | 2027-02-22 | 4646e07c-5 | No scoped opening · er 1 : Apply by 7 Dec 2026 to start studying 22 Feb 2027 2027 , Trimester 2 : Apply by 1 May 202
+- Master of Philosophy, Politics and Economics (Level 9) | 86713612 | 2027-02-22 | d175f1fe-4 | No scoped opening · er 1 : Apply by 7 Dec 2026 to start studying 22 Feb 2027 2027 , Trimester 2 : Apply by 1 May 202
+- Postgraduate Diploma in Arts (Level 8) | 0bc152ef | 2027-02-22 | fe6cff28-6 | No scoped opening · er 1 : Apply by 7 Dec 2026 to start studying 22 Feb 2027 Estimated international fees for 2027 N
+
+Vision College Limited
+
+- Bachelor of Counselling (Level 7) | 5523634d | 2027-02-08 | 877f9248-0 | No scoped opening · ation Booklet. Upcoming Intakes Christchurch 8 Feb 2027 Fees International Fees * Tuition $23,50
+- New Zealand Certificate in Primary Industry Skills (Level 2) | 6d05e6fd | 2027-01-11 | 4df29e48-8 | No scoped opening · bscribers Watch on Upcoming Intakes Hamilton 11 Jan 2027 5 Apr 2027 28 Jun 2027 20 Sep 2027 Fees
+
+Waikato Institute of Technology
+
+- Bachelor of Communication (Level 7) | 3884989b | 2027-02-15 | 34260932-a | No scoped opening · welcome page . Semester 1 2027 Date: Monday 15 February 2027 Time: 9am Venue: Events Room 1, Gal
+- Bachelor of Contemporary Art (Level 7) | 32a38bce | 2027-02-15 | a73b70ce-2 | No scoped opening · welcome page . Semester 1 2027 Date: Monday 15 February 2027 Time: 9am Venue: Events Room 1, Gal
+- Bachelor of Design (Level 7) | 9e76d903 | 2027-02-15 | 0b38433d-3 | No scoped opening · welcome page . Semester 1 2027 Date: Monday 15 February 2027 Time: 9am Venue: Events Room 1, Gal
+- Bachelor of Music and Performing Arts (Level 7) | d00b52d9 | 2027-02-15 | 5a4a67e0-3 | No scoped opening · welcome page . Semester 1 2027 Date: Monday 15 February 2027 Time: 9am Venue: Events Room 1, Gal
+- Graduate Diploma In Applied Information Technology (Level 7) | bd22682c | 2027-02-15 | 08f9f8bd-9 | No scoped opening · City Campus Classes start the week of Monday 15 February 2027. Semester 2 2027 Date: Thursday 15
+- Graduate Diploma in Communication (Level 7) | 7b06bfb7 | 2027-02-15 | 26383def-d | No scoped opening · welcome page . Semester 1 2027 Date: Monday 15 February 2027 Time: 9am Venue: Events Room 1, Gal
+- Master of Applied Information Technology (Level 9) | 7dc49935 | 2027-02-15 | c6de020c-8 | No scoped opening · City Campus Classes start the week of Monday 15 February 2027. Semester 2 2027 Date: Thursday 15
+- New Zealand Certificate in Information Technology (Level 5) | 168aee85 | 2027-02-15 | 4c51253f-8 | No scoped opening · City Campus Classes start the week of Monday 15 February 2027. Semester 2 2027 Date: Thursday 15
+- New Zealand Diploma in Information Technology Technical Support (Level 5) | 9cbb54d7 | 2027-02-15 | 15fae02c-e | No scoped opening · City Campus Classes start the week of Monday 15 February 2027. Semester 2 2027 Date: Thursday 15
+- New Zealand Diploma in Journalism (Level 5) | 2dae2ac4 | 2027-02-15 | 7bcdb57a-b | No scoped opening · welcome page . Semester 1 2027 Date: Monday 15 February 2027 Time: 9am Venue: Events Room 1, Gal
+- Postgraduate Certificate in Applied Information Technology (Level 8) | ff8783c9 | 2027-02-15 | 04d270fd-9 | No scoped opening · City Campus Classes start the week of Monday 15 February 2027. Semester 2 2027 Date: Thursday 15
+- Postgraduate Diploma in Applied Informatics (Level 8) | c910c33f | 2027-02-15 | b27cfd3c-9 | No scoped opening · City Campus Classes start the week of Monday 15 February 2027. Semester 2 2027 Date: Thursday 15
+- Postgraduate Diploma in Applied Information Technology (Level 8) | 43991b8e | 2027-02-15 | 98387ee5-d | No scoped opening · City Campus Classes start the week of Monday 15 February 2027. Semester 2 2027 Date: Thursday 15
+
+Western Institute of Technology at Taranaki (WITT)
+
+- Bachelor of Applied Management (Level 7) | 5c53a424 | 2027-02-22 | 4cf529ad-5 | No scoped opening · cation. Send me a brochure Timetable Intakes 22/02/2027 (New Plymouth) 19/07/2027 (New Plymouth)
+- Bachelor of Design and Arts (Level 7) | 78cb064e | 2027-02-22 | 4e1efd48-0 | No scoped opening · ochure Timetable Campus New Plymouth Intakes 22/02/2027 Duration 3-years full time Domestic Fees
+- New Zealand Certificate in Conservation (Operations) (Level 4) | 11f8960a | 2027-02-22 | f019fdc4-6 | No scoped opening · ochure Timetable Campus New Plymouth Intakes 22/02/2027 Duration 1 year full-time Domestic Fees 
+- New Zealand Certificate in Cookery (Level 4) | 7ea6dc00 | 2027-02-22 | 7ad5eb5e-6 | No scoped opening · ochure Timetable Campus New Plymouth Intakes 22/02/2027 Duration 1 year full-time Domestic Fees 
+- New Zealand Certificate in Study and Employment Pathways (Level 4) | 9ec1fb95 | 2027-02-22 | ae1bc8cf-4 | No scoped opening · evel 4) Send me a brochure Timetable Intakes 22/02/2027 (New Plymouth) 19/07/2027 (New Plymouth)
+- New Zealand Diploma in Arts and Design (Level 5) | 6f133a60 | 2027-02-22 | 6e64e940-c | No scoped opening · ochure Timetable Campus New Plymouth Intakes 22/02/2027 Duration 1 year full-time or part-time e
+- New Zealand Diploma in Arts and Design (Level 6) | 296d0b93 | 2027-02-22 | b2a63adb-b | No scoped opening · ochure Timetable Campus New Plymouth Intakes 22/02/2027 Duration 1 year full-time or part-time e
+- New Zealand Diploma in Business (Level 5) | 6ebd4aa5 | 2027-02-22 | a7fe43f0-6 | No scoped opening · lected. Send me a brochure Timetable Intakes 22/02/2027 (New Plymouth) 19/07/2027 (New Plymouth)
+- New Zealand Diploma in Enrolled Nursing (Level 5) | cddd766f | 2027-02-22 | b6e05f2a-f | No scoped opening · ochure Timetable Campus New Plymouth Intakes 22/02/2027 Duration 18 months Domestic Fees $14,691
+
+Whitecliffe Education Limited
+
+- New Zealand Diploma in Fashion (Level 5) | fa7aa8ff | 2027-02-15 | dcc6944e-5 | No scoped opening · the industry. Key Dates February 2027 Intake 15/02/2027 Duration 1 Year Full-time Available Loca
+
+Whitireia and WelTec
+
+- Bachelor of Creativity (Level 7) | c6348e62 | 2027-03-01 | b0ad9509-b | No scoped opening · chure Send me a brochure Level 7 Start Dates 01/03/2027 (Petone - Digital Media and Design) 01/0
+- Bachelor of Health Science (Paramedic) (Level 7) | 55d6e746 | 2027-02-15 | da590848-e | No scoped opening · a brochure Level 7 Campus Porirua Start Date 15/02/2027 International Start Dates 15/02/2027 Dur
+- Bachelor of Information Technology (Level 7) | 8b67172d | 2027-03-01 | 2b0513ae-0 | No scoped opening · chure Send me a brochure Level 7 Start Dates 01/03/2027 (Petone) 19/07/2027 (Petone) Internation
+- Bachelor of Nursing (Level 7) | 059d267d | 2027-02-15 | 640b232f-b | No scoped opening · a brochure Level 7 Campus Porirua Start Date 15/02/2027 International Start Dates 15/02/2027 Dur
+- Graduate Diploma in Information Technology (Level 7) | bc8f7702 | 2027-03-01 | e3de3b6e-2 | No scoped opening · a brochure Level 7 Campus Petone Start Date 01/03/2027 International Start Dates 01/03/2027 19/0
+- Master of Design (Level 9) | 51d5370e | 2027-03-01 | 3a604029-a | No scoped opening · chure Send me a brochure Level 9 Start Dates 01/03/2027 (Petone) 19/07/2027 (Petone) Internation
+- Master of Information Technology (Level 9) | ba4b8243 | 2027-03-01 | 7b021d45-4 | No scoped opening · chure Send me a brochure Level 9 Start Dates 01/03/2027 (Petone) 19/07/2027 (Petone) Internation
+- Master of Management (Level 9) | 4f1a9f5e | 2027-03-01 | d75d6d70-6 | No scoped opening · chure Send me a brochure Level 9 Start Dates 01/03/2027 (Petone) 19/07/2027 (Petone) Internation
+- New Zealand Diploma in Information Technology (Level 5) | d127cef1 | 2027-03-01 | 28ab9763-7 | No scoped opening · chure Send me a brochure Level 5 Start Dates 01/03/2027 (Petone) 19/07/2027 (Petone) Internation
+- Postgraduate Diploma in Information Technology (Level 8) | 59e54b17 | 2027-03-01 | a5ee40b8-b | No scoped opening · chure Send me a brochure Level 8 Start Dates 01/03/2027 (Petone) 19/07/2027 (Petone) Internation
+- Postgraduate Diploma in Management (Level 8) | ef7d001c | 2027-03-01 | 76fe4090-5 | No scoped opening · rt Date 19/07/2027 International Start Dates 01/03/2027 19/07/2027 Duration 1 year, full-time (p
+- Postgraduate Diploma in Professional Practice (Level 8) | c9c80b82 | 2027-03-01 | e08cc7ae-d | No scoped opening · a brochure Level 8 International Start Dates 01/03/2027 19/07/2027 Duration 1 year, full-time (p
+
+Yoobee Colleges Limited
+
+- Bachelor of Animation (Level 7) | ee3606c0 | 2027-02-15 | 197d054f-4 | No scoped opening · unny Street Campus 2 Bunny Street Wellington 15 February 2027 City Road Campus Level 4, 3 City R
+
+HANDOVER · COORD-S1 · V4 prioritise NorthTec, Auckland domestic-only programmes, NZCCM wrong levels and Tai Poutini full prices. V5 keep Queen’s, Western and Carleton policies separate from course entry, check Dental Assistant, Mechanical Engineering Manufacturing, Massage Therapy, Cloud Security and Internet of Things. V6 check Massey Public Health, eight NorthTec starts, Canterbury Cyber Security, Clinical Psychology and Psychology Assistance, and Waikato Nursing Practice before further exposure. Evidence gaps do not prove closure. S2-Acceptance retains precedence. No writes or switches.
+
+END 03 Jan 2027 00:22:54 AEDT · rows done 3 · parked 0 · next newest COORD-S1 review assignment at minute 40.
