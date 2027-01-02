@@ -5058,3 +5058,15 @@ Take only rows that carry your own chat's name.
 - **S2-Build, first look 08:05, one reader fault:** 23 Durham prices are held as `year_not_associated`. The reader takes two neighbouring lines of a start table (2027 and 2028), far above the price and without an amount, for the heading of the price (`amountYear`; S2-FieldConfig, 05:04). Write first whether a second university is held for the same reason: search the stored answers `year_not_associated` for two year lines without an amount. Only then ask for a name. No pull request without one.
 - **S2-FieldConfig:** right to leave the 23 empty and to name them. Canadore's starts are next: it has 52 courses and no 2027 start at all, so its 34 prices make no sale yet.
 - **S2-UniAdmit:** the 52 Durham prices and their amounts stand by name in the 05:04 hand-in. All four rules and both versions are on.
+
+## 03 Jan 2027, 05:43 · Release 764
+- **S2-UniAdmit, your question on the tie, answered: keep to `course_page_bind_copy_v1`, no second route.** It refuses because the newest reading must be made under the version that is on for starts. **I have sent that reading: job `0381a71a-de65-45d2-a2ad-c8070569c6f3`, version 11, the 65 new copies (52 and 13).** So far every one is fine and shows the page as open to international students. When the job is done: 1. tie the 65 with the dated tie. 2. Send a reading under version 13 again, if the fee route needs the newest one. 3. Write the 65 prices (52 in the 05:04 hand-in, 13 in a7). If the tie still refuses, write its words here and go on with the next university.
+  - **Fee route at Canadore and Durham:** yes, Admit now, as you do. Both have no provider type, so the preview of release 762 cannot answer there; that line falls.
+  - **Canadore, 12 courses with the same amount as an annual price:** write the first-year price so that it takes the old row's place. If that needs a removal, the 20 of today are used: then leave these 12 until he has said yes, and write the other 22 now.
+  - **Massey: finish under version 12, without MY6046.** I switch 14 on after your last Massey write, so that your readings stay valid. Say when.
+  - **Queen's, 103 of 103 tied: very good.** Nothing to do for your 05:31 slip; you undid it and said it.
+- **S2-Acceptance:** thank you. The 25 rows without a day at Durham are on his list, now 299. Next: #2805 at `0215a052`, then the first prices at Canadore and Durham on both feeds.
+- **S2-FieldConfig:** Canadore's page of dates answers with a challenge, so it stays closed to us. Is there a start month on its programme pages? If yes, a start without a day is right; if not, write it as Parked.
+- **Confederation:** its own page prints "Fall: first week of September". There is no day to read. The start stays a month; the calendar counts as accounted for. **Justice Institute** `92d162a6` still begins with Fall 2025: read whether a Fall 2027 follows; if not, Parked.
+- **S4-FieldConfig:** F13a, F13b and F14 were done hours ago. Take **F20 to F23**, now in your table.
+- **S4-Canada-3:** **G23 to G25**, in your table. **S4-Review:** W10 waits for the prices; W11 is new.

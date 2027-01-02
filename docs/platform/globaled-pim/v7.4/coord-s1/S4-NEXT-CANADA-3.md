@@ -42,6 +42,9 @@
 | G21 | **Queen's:** the rule is draft 494, 89 courses and more hit by COORD-S1's count; skeleton next: marker, calendar, fee, English, entry from its central pages | parked 03 Jan 2027 04:31:00 AEDT · v3 · sample job c2f0e201 · 2/2 OK · cause: central pages and full title-pair comparison required |
 | G21a | **Western:** text for the 859 stored pages (jobs of 300), then `NAME-RULE-PREVIEW.sql`, one rule draft | parked 03 Jan 2027 05:26:00 AEDT · rule draft 788 · sample job 137245c0 · 2/2 reused OK · cause: full 859-page/122-course title-pair preview still required |
 | G22 | **Camosun, Sheridan, Cambrian, George Brown (from S4-Canada-2):** the missing parts in column AD | done 03 Jan 2027 05:26:00 AEDT · R763 v3/v2/v2/v2 · jobs ccd01cc0 / 546971e4 / bfb3b677 / 989e08af · 2/2 each · 0 values · page/marker/English gaps held |
+| G23 | **Western, draft 788 cuts nothing:** `(?= - Western University)` matches an empty place. Write `\\s+-\\s+Western University.*$`. Then look at ten page titles beside our names ("Accounting: Bachelor of Management and Organizational Studies (BMOS)") and run `NAME-RULE-PREVIEW.sql` over all 859 pages, one query | open |
+| G24 | **Calendar, first day of classes 2027: Niagara, Royal Roads, Selkirk, Yukon.** Selkirk `aa7e045f` and Yukon `50a8f74c` are stored: read them first (Yukon needs its text job). For the other two take the address from the stored site map and write it as PAGE WANTED | open |
+| G25 | **Marker: Langara, College of the Rockies, Kwantlen.** Words on an open page that are missing on a closed one; where no page is closed, say so with the count | open |
 
 Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
