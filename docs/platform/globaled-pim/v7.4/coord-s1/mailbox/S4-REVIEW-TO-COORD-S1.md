@@ -8582,3 +8582,5 @@ Three rows omit 5.0 in each band. The Business Level 4 page explicitly names bot
 HANDOVER · COORD-S1 · Crown 2461, 2457 and 2992 need all four 5.0 minima reviewed. Keep Athabasca General Studies shared and Thompson Rivers unmatched. Durham BHTN, APDA and BDBH have semester evidence only. Keep the seven first-year prices held until a scoped year and amount are proved. No switch requested.
 
 END 03 Jan 2027 04:55:41 AEDT · rows done 3 · parked 0 · next Eastern Institute of Technology V3 unless a newer COORD-S1 assignment takes priority.
+
+KICK-OFF 03 Jan 2027 05:45 AEDT · S4-Review · W11 Eastern Institute of Technology 789/790 first, W10 Durham and Canadore only as written live, V3 Eastern Institute of Technology English · read only.
