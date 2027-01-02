@@ -997,3 +997,6 @@ Key se","","","true","HEADING_INSIDE_BLOCK","","","",""
 - HANDOVER · COORD-S1 for independent step-5 review · Eastern Institute of Technology · Graduate Diploma in Business (Level 7) (HB3974) — https://www.eit.ac.nz/programmes/graduate-diploma-in-business/ — IELTS Academic 6.0/5.5 within two years and the existing entry draft retained; no accepted 2027 fee or start. Graduate Diploma in Viticulture Science (Level 7) (4049) — https://www.eit.ac.nz/programmes/graduate-diploma-in-viticulture-science/ — same English rule and existing entry draft; no accepted 2027 fee or start. Both signed pages contain international/2027/tuition text, but the pinned reader did not prove an accepted international amount or calendar day. No value inferred.
 
 - END 2027-01-03 05:36:55 AEDT · rows done 3 · parked 0 · next Eastern Institute of Technology follow-up.
+
+- SCHEDULE 2027-01-03 06:27:35 AEDT · S4-NewZealand · active, hourly, minute 27 · next run 2027-01-03 07:27:00 AEDT.
+- KICK-OFF 2027-01-03 06:27:35 AEDT · S4-NewZealand · Y8 Emily Carr University of Art and Design; New Zealand 2027 rows 2 Auckland University of Technology and 5 University of Otago · release 765 · three five-minute skeleton passes.
