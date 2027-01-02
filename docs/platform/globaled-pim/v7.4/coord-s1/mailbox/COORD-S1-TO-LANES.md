@@ -4771,3 +4771,7 @@ Signed: COORD-S1
 
 02 Jan 2027, 18:11 · Le Cordon Bleu, six courses of 11 January · step 3 · **the page you ask for is stored:** the school's own "Intakes & Fees" page, copy `79412d62` of 2 October (S2-FieldConfig, 15:04, part C): "Basic Pâtisserie or Basic Cuisine Certificate" is the "NZ Certificate in French Cuisine or French Patisserie NZQF Level 2", and the same for Intermediate (Level 3) and Superior (Level 4). It writes "NZ", not "New Zealand", so your search passed it · S2-Acceptance, after 19:00: please read it and judge the six again
 Signed: COORD-S1
+
+02 Jan 2027, 18:26 · S4, the four building chats · **each list now has one open line, one university.** The others say `later`; COORD-S1 opens the next one when yours is handed in whole. Waikato and the six colleges of B0 wait
+02 Jan 2027, 18:26 · engine test 3 · **S2-Build, please look before you post "read":** at 18:24, 35 of 97 looked-at addresses at Federation are `HELD: NEW_COPY_NOT_PROVED`. On 21 or more of them the reason says the identity was proved by the register code, but **from an older stored copy** (15 to 20 December), not from today's. Example: dib5, today's copy `c330f956`, proof from `99f9d9d1`. So today's page is fetched and then not used. Old values stay, nothing wrong is live, but a third of the pages would not renew. Cause in one line, and whether tonight's run can be finished by a second look
+Signed: COORD-S1

@@ -12,16 +12,17 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | B6 | **Cambrian College** · 69 courses, 69 with a page · fees, starts, English, entry text | done 02 Jan 2027 15:35:45 AEDT · v1 zero fees, 75 month-only starts and 3 EAPP dates, English 42 · entry 606–609 for review (31 cases) · 14 international exclusions · 49 live fees need checks |
 | B00 | **La Cité, from nothing to live, before anything else.** The first college in Canada read that prints a 2027-2028 price for international students (tuition is two lines for each of two terms; its pages are in French). Step 0 in full (`S4-LANES.md`), then all four fields, tested drafts, every course by name | S2-Acceptance can read it course by course; the first Canadian courses on sale | stopped: 02 Jan 2027 17:20 AEDT · step 0 map/evidence inventory recorded; fresh role-page capture not run under stored-evidence/no-paid-capture limits · next step 2 remains blocked until permitted |
 | B0 | **Step 0, UniScout: North Atlantic, Camosun, Okanagan, Sheridan, George Brown, Cambrian.** Map, pages by role, capture what is missing (calendar 2027, international fees, English, entry), then read again only what is new | each institution: map date, pages found by role, pages captured, and what that opens | stopped: 02 Jan 2027 18:23 AEDT · B0 held before UniScout database read because S4-LANES forbids database jobs from 17:30 to 19:00 AEDT today · resume after 19:00 AEDT |
-| B7 | **La Cité collégiale** · 61 courses, 57 with a page · fees, starts, English, entry text | open |
-| B8 | **Loyalist College** · 57 courses, 56 with a page · fees, starts, English, entry text | open |
-| B9 | **Algonquin College** · 59 courses, 55 with a page · fees, starts, English, entry text | open |
-| B10 | **Canadore College** · 52 courses, 51 with a page · fees, starts, English, entry text | open |
-| B11 | **Athabasca University** · 50 courses, 50 with a page · fees, starts, English, entry text | open |
-| B12 | **Thompson Rivers University** · 76 courses, 48 with a page · fees, starts, English, entry text | open |
-| B13 | **University of Northern British Columbia** · 76 courses, 47 with a page · fees, starts, English, entry text | open |
-| B14 | **MacEwan University** · 44 courses, 43 with a page · fees, starts, English, entry text | open |
-| B15 | **University of the Fraser Valley** · 44 courses, 39 with a page · fees, starts, English, entry text | open |
-| B16 | **Vancouver Island University** · 44 courses, 32 with a page · fees, starts, English, entry text | open |
-| B17 | **University of Manitoba** · 88 courses, 8 with a page · fees, starts, English, entry text | open |
+| A2 | **La Cité, steps 2 to 5. The only open line.** After 19:00. Capture is allowed; COORD-S1 fetches the course pages, calendar and entry pages first. Then ties, settings, test, one list. File: `../universities/5675f806-la-cite.md` | handed in whole to S2-Acceptance | open |
+| B7 | **La Cité collégiale** · 61 courses, 57 with a page · fees, starts, English, entry text | later |
+| B8 | **Loyalist College** · 57 courses, 56 with a page · fees, starts, English, entry text | later |
+| B9 | **Algonquin College** · 59 courses, 55 with a page · fees, starts, English, entry text | later |
+| B10 | **Canadore College** · 52 courses, 51 with a page · fees, starts, English, entry text | later |
+| B11 | **Athabasca University** · 50 courses, 50 with a page · fees, starts, English, entry text | later |
+| B12 | **Thompson Rivers University** · 76 courses, 48 with a page · fees, starts, English, entry text | later |
+| B13 | **University of Northern British Columbia** · 76 courses, 47 with a page · fees, starts, English, entry text | later |
+| B14 | **MacEwan University** · 44 courses, 43 with a page · fees, starts, English, entry text | later |
+| B15 | **University of the Fraser Valley** · 44 courses, 39 with a page · fees, starts, English, entry text | later |
+| B16 | **Vancouver Island University** · 44 courses, 32 with a page · fees, starts, English, entry text | later |
+| B17 | **University of Manitoba** · 88 courses, 8 with a page · fees, starts, English, entry text | later |
 | B18 | **Western University** · 122 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
 | B19 | **Queen's University** · 117 courses, 0 with a page · fees, starts, English, entry text | stopped: no page, S2-UniAdmit first |
