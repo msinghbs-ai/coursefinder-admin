@@ -330,17 +330,18 @@ Start: not held
 English: not held
 Entry: not held
 https://cotr.bc.ca/programs/accounting/",9 English scores wait for the check,,"2 Jan 2027, 20:25",d5a30625-74a1-43ff-83bb-81b2bf587cb2,Version 1 draft · English 554–555 · entry 557 · fee and footnote guards 670–671,Nothing,"b6298f5f-0f02-4765-a109-de7ca414597b · v1 · 24c8a16be9c8 · 41/41 reused, hashes OK. 14 identities matched, 27 unproved. 0 fees, starts or IELTS from course pages. Policy 6.0/6 each held. Text 90af1e99 (41/41), entry 557 general note only. NO_ENTRY_SECTION_RULE on 3 samples. Guards detect charge and footnote. No inferred qualification.",22:35 AEDT · S4-Canada-3 G5 · 2 Jan 2027 · 2 min,0,40%,"2: name rule, marker"
-24,University of the Fraser Valley,S4-Canada-2,Next,2 to 4,44,39,0,0,0,44,0,,,,,English: https://international.ufv.ca/future-students/apply-to-ufv/english-language-requirements/,"Adult Education: Bachelor of Arts Degree (BA)
+24,University of the Fraser Valley,S4-Canada-2,Parked,5,44,39,0,0,0,44,0,"Sept 2026 onwards CAD 797 per credit. Exclude CAD 7,658 for nine credits including fees. No annual amount derived.","January with explicit year and programme eligibility only. Winter 2027 classes begin 5 Jan, exclude 4 Jan orientation and programme exceptions.","Degree/diploma IELTS Academic 6.5 overall and 6.0 each. Exclude Indicator and qualifying tier. Policy scope matched 3, all held for identity.","705–707 · Entrance requirements to Other admission categories. Hold referrals, nested headings and missing audience.","Map dcae2a96 · 2 Jan 2027
+https://www.ufv.ca/registration/deadlines/
+https://www.ufv.ca/fees-and-payments/tuition-and-fees/
+https://international.ufv.ca/future-students/apply-to-ufv/english-language-requirements/","Adult Education: Bachelor of Arts Degree (BA)
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
-https://www.ufv.ca/adult-education/programs/adult-education-ba/","Agriculture Management: Bachelor of Business Administration Degree (BBA)
-Fee: not held
-Start: not held
-English: IELTS 6.5, parts 6
-Entry: not held
-https://www.ufv.ca/agriculture/programs/bachelor-of-business-administration-for-agriculture-management/",,,"2 Jan 2027, 20:25",3273618f-8b4c-4584-bead-3ba193d84b1e,Nothing saved,Nothing,,,30,0%,"5: page address, name rule, marker, calendar, fields (fee, English, entry)"
+https://www.ufv.ca/adult-education/programs/adult-education-ba/
+January, May, September without year. Explicitly open. Entry alternatives held.","History BA
+https://www.ufv.ca/history/programs/bachelor-of-arts-history/
+September, January, May without year. Explicitly open. Entry redirects to calendar. English policy scope only.",0/14 course identities proved. S4-FieldConfig needs a distinguishing name rule before use. All entry cases held.,Only “This program is open to international students” proves this programme. Ignore links to a list of other programmes.,02 Jan 2027 23:54:13 AEDT,3273618f-8b4c-4584-bead-3ba193d84b1e,v1 draft · entry 705–707 · Winter calendar 61f1b9b1 · OFF,Nothing,"S2-Acceptance · c2b44333-4059-4bfc-9a82-df70efdd8992 · 14/14 hashes OK · fee/start/IELTS/entry 0/0/0/0 · 3 central rule matches only, all 14 identities held",02 Jan 2027 23:52:31 AEDT · 1.7 min · F11,30,0%,1: name rule (0/14 proved). 4/5 standing. Require explicit programme marker.
 25,University of Calgary,S4-FieldConfig,Next,5,179,33,0,0,0,60,0,Course-based MEng international 2027 tuition only. Estimator links and general fee regulations return no annual amount.,"International January and September admission → registrar first day of classes. Winter 11 Jan 2027 candidate, Fall day unconfirmed. Never use Jan 1 closure, Block Week or deadlines.","Graduate Calendar IELTS Academic 6.5, each 6.0 subject to MEng exceptions and waivers.","Exact course-based MEng page → Admission requirements, GPA through Minimum education, stop before Work samples. Keep specialisation conditions.","https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/civil-engineering-meng-course · c2da428c
 https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/electrical-and-computer-engineering-meng-course · bf9010b8
 https://www.ucalgary.ca/registrar/dates · 6e78e60f
@@ -364,18 +365,22 @@ Start: not held
 English: IELTS 6.5, parts 5.5
 Entry: not held
 https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/Arts/Departments/EnglishLanguagesCultures/BachelorOfArtsEnglish/index.htm",No 2027/28 dates page found,30 English scores are right as they are live.,"2 Jan 2027, 20:25",d38d9f8a-c2f1-446c-9d1d-6410ff878375,"Version 1 draft · English 573, 576–577 · entry guards 574–575 only",Nothing,"aa19dc3a-16ea-4a87-b947-fea671e8a8e5 · v1 · 24c8a16be9c8 · 33/33 reused, hashes OK. 30 Fall 2027 terms, 0 dates, fees or IELTS. All 33 lack identity proof. Policy IELTS 6.5/5.5 and PTE 58/55 held. Text e2c32a40 matched 33/33. Entry rule unsaved (30 headings exceed 20). No release.",22:37 AEDT · S4-Canada-3 G6 · 2 Jan 2027 · 4 min,5,0%,"3: name rule, marker, fields (entry)"
-27,Vancouver Island University,S4-Canada-2,Next,2 to 4,44,32,0,26,0,43,0,,,,,"fees: https://www.viu.ca/programs/arts-humanities-social-sciences/philosophy-ba
-English: https://www.viu.ca/admissions/international","Accounting: Bachelor of Business Administration (BBA)
+27,Vancouver Island University,S4-Canada-2,Parked,5,44,32,0,26,0,43,0,"International Fees → Fees for One Year → Tuition only, 30 credits × CAD 832.09 = CAD 24,962.70. Schedule-based 2026 candidate. Verify effective year, never use total 27,098.10.","International Program Start Date, Nanaimo only. Anthropology 5 Jan and 7 Sep 2027, Accounting 7 Sep only. No default intakes. Reader returned no starts.","Undergraduate IELTS Academic 6.5, no band below 6.0. Central policy matched two titles, no course IELTS returned.",710–712 · Admission Requirements to Program Content. Exclude honours progression. All 32 held at heading or length checks.,"Map 6200b074 · 2 Jan 2027
+https://www.viu.ca/admissions/international
+https://www.viu.ca/admissions/tuition-fee-schedule
+https://www.viu.ca/programs/arts-humanities-social-sciences/anthropology-ba","Accounting: Bachelor of Business Administration (BBA)
 Fee: CAD 24,963, 2026, annual
 Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
-https://www.viu.ca/programs/business-management/accounting-bba","Anthropology: Bachelor of Arts Degree (BA)
+https://www.viu.ca/programs/business-management/accounting-bba
+Test read 24,962.70 CAD. International Sep 7, 2027 Nanaimo only. Exclude domestic January.","Anthropology: Bachelor of Arts Degree (BA)
 Fee: CAD 24,963, 2026, annual
 Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
-https://www.viu.ca/programs/arts-humanities-social-sciences/anthropology-ba",,,"2 Jan 2027, 20:25",fd7048c4-9a0c-4c6f-818b-94ab6f6d809d,Nothing saved,Nothing,,,12,0%,"5: page address, name rule, marker, calendar, fields (fee, English, entry)"
+https://www.viu.ca/programs/arts-humanities-social-sciences/anthropology-ba
+Test read 24,962.70 CAD. International Jan 5 and Sep 7, 2027 Nanaimo. Honours is not first entry.",0/32 identities proved. 22 annual fee candidates held for identity and year. International Fees marker on 31/32. Start pattern missed the dated rows.,"Match the international table and campus, not a domestic row with the same heading. Do not take the fee year from an application deadline.",02 Jan 2027 23:56:05 AEDT,fd7048c4-9a0c-4c6f-818b-94ab6f6d809d,v1 draft · entry 710–712 · course calendar 4294b45a · OFF,Nothing,"S2-Acceptance · e524b062-d5c9-4317-8209-1537d6894bac · 32/32 hashes OK · fee/start/IELTS/entry 22/0/0/0 · all 22 CAD 24,962.70 year 2026 HOLD · policy scope 2 only (7564eecf-5e6a-4e92-8039-fa26657b643d)",02 Jan 2027 23:54:17 AEDT · 1.8 min · F12,12,0%,1: name rule (0/32 proved). 4/5 standing. Check marker gap and dated rows before use.
 28,Confederation College,S4-FieldConfig,Next,6,22,22,0,0,0,22,0,Draft: Negative control. Require printed international Year 1 tuition for Fall 2027.,,Draft: Two-year result validity. Nine exact titles only.,,"entry: https://www.confederationcollege.ca/international-education/admission-requirements
 English: https://www.confederationcollege.ca/international-education/english-proficiency
 fees: https://www.confederationcollege.ca/international-education/tuition-fees","Academic & Career Entrance (ACE)
@@ -454,18 +459,23 @@ Entry: not held
 https://www.douglascollege.ca/bachelor-arts-applied-psychology",,,"2 Jan 2027, 20:25",687ae5b6-756a-4a2f-b4f0-bf85b68b339c,Nothing saved,Nothing,,,4,0%,"2: name rule, marker"
 36,Aurora College,S4-NewZealand,Next,2 to 4,11,11,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",69ac4368-98a0-4471-b265-d1e16fcb1ed0,Nothing saved,Nothing,,,0,100%,"4: page address, marker, calendar, fields (fee, English, entry)"
 37,Emily Carr University of Art and Design,S4-NewZealand,Next,2 to 4,12,10,0,0,0,0,0,,,,,,,,,,"2 Jan 2027, 20:25",8bcdcee6-a7cb-4731-83cc-4f116e423914,Nothing saved,Nothing,,,12,No page,"5: page address, name rule, marker, calendar, fields (fee, English, entry)"
-38,University of Manitoba,S4-Canada-2,Next,2 to 4,88,8,0,0,0,26,0,,,,,"dates: https://umanitoba.ca/registrar/important-dates-deadlines
-English: https://umanitoba.ca/explore/undergraduate-admissions/requirements/english-language-proficiency-requirements","HEALTH SCIENCES (B.H.SC) (1004885)
+38,University of Manitoba,S4-Canada-2,Done,5,88,8,0,0,0,26,0,"2026–27 international annual tuition only. Health Sciences CAD 764.11 per credit and PhD CAD 3,266.48 per term plus continuing fee cannot be used as annual totals.","Winter Term 2027 first day of classes 7 Jan, not orientation on 6 Jan. Require an explicit course intake for that year.","Undergraduate IELTS Academic 6.5 overall, 6.0 each. Exact title scope 1004885 and 1004887 only. Central rule matched 2/6, no course IELTS outputs.",695–697 · Admission requirements to How to apply. Require one heading and international audience. Hold local Manitoba high-school criteria.,"https://umanitoba.ca/explore/undergraduate-admissions/requirements/english-language-proficiency-requirements
+https://umanitoba.ca/registrar/important-dates-deadlines
+https://umanitoba.ca/registrar/tuition-fees/graduate
+https://umanitoba.ca/registrar/tuition-fees/undergraduate
+Map e34e035f · 2 Jan 2027","HEALTH SCIENCES (B.H.SC) (1004885)
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
-https://catalog.umanitoba.ca/undergraduate-studies/health-sciences/interdisciplinary-health-programs/health-studies-bhsc/","HEALTH STUDIES (B.H.ST) (1004887)
+https://catalog.umanitoba.ca/undergraduate-studies/health-sciences/interdisciplinary-health-programs/health-studies-bhsc/
+Exact title. International students in work-permit clause. No annual amount or dated intake. Central policy scope only.","HEALTH STUDIES (B.H.ST) (1004887)
 Fee: not held
 Start: not held
 English: IELTS 6.5, parts 6
 Entry: not held
-https://catalog.umanitoba.ca/undergraduate-studies/health-sciences/interdisciplinary-health-programs/health-studies-bhst/",,,"2 Jan 2027, 20:25",cffa9cab-0a3b-458b-8383-483ce622c9c3,Nothing saved,Nothing,,,82,83%,"4: page address, marker, calendar, fields (fee, English, entry)"
+https://catalog.umanitoba.ca/undergraduate-studies/health-sciences/interdisciplinary-health-programs/health-studies-bhst/
+Exact title. Same permit wording and scope. Domestic entry held.","S2-Acceptance HOLD. Marker limited to sample layout. 1008816 is an info session. Entry 5 missing headings, 1 repeated. No annual price, dated course intake or course IELTS label.",A work permit condition does not establish international admission. Never treat per-credit tuition as annual.,02 Jan 2027 23:52:26 AEDT,cffa9cab-0a3b-458b-8383-483ce622c9c3,v1 draft · entry 695–697 · Winter calendar e61688d1 · OFF,Nothing,"S2-Acceptance · 889c5907-3e87-4de0-9783-e8b9bdfb6fa1 · 6/6 hashes OK, 5 identities · fee/start/IELTS/entry 0/0/0/0 · policy scope 2 only (8cf25d58-f7cb-4256-8622-69acb521012d) · HOLD",02 Jan 2027 23:50:00 AEDT · 2.4 min · F10,82,83%,"0 missing in v1 · 5/5 configured. Marker limited to Health layout, 5/6 identities. Review before use."
 39,British Columbia Institute of Technology,S4-NewZealand,Next,2 to 4,30,7,0,0,0,1,0,,,,,"dates: https://www.bcit.ca/academic-dates
 English: https://www.bcit.ca/admission/entrance-requirements/english-language-proficiency
 fees: https://www.bcit.ca/admission/tuition-fees/international-fees","Creative Industries: Bachelor's Degree (BCI)
