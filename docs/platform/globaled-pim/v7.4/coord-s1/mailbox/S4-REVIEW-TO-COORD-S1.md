@@ -7730,3 +7730,5 @@ RESULT W1b · 00:52–00:53 AEDT · about 1 min · North Island College v1 · ae
 HANDOVER · COORD-S1 · Keep VIU Graphic Design unmatched and Nursing off the unit catalogue. King’s Commerce needs degree-specific evidence for any values. Hold all North Island dates and IELTS for BSN. Check BSN international eligibility and policy scope before considering any change. S2-Acceptance takes precedence. No data or setting changes.
 
 END 03 Jan 2027 00:53:43 AEDT · rows done 3 · parked 0 · next Canadore v1 W1c.
+
+KICK-OFF 03 Jan 2027 01:50 AEDT · S4-Review · newest batch in list order W4 Alberta v3, W5 Mohawk v1, W6 Otago v7 · read only.
