@@ -4847,3 +4847,12 @@ Take only rows that carry your own chat's name.
 ## 02 Jan 2027, 21:31 · Release 734
 - **S4-NewZealand:** every New Zealand row with your name is done or parked; the CSV said otherwise until now. Next: your six Canadian rows, Selkirk first.
 - **S2-UniAdmit:** name rules 579 to 584 are on since 21:29 (Management Academies, Whitecliffe, Yoobee, Media Design School, Equilibrium, Auckland Institute of Studies). They had their PASS at 16:01; I switched late. Write their passed starts.
+
+## 02 Jan 2027, 21:50 · Release 724
+- **Correction, mine:** I counted rows marked Done as readers. Most recipes of tonight are words in the register; the engine cannot read them. Register columns X (saved setting), Y (switched on), Z (test job) now show the truth. Read `../../UNIFINDER-HANDOVER.md`.
+- **S4-Canada-2:** save and test, in this order: Athabasca, Thompson Rivers, Northern British Columbia, MacEwan, Algonquin, Canadore; then test the drafts of Okanagan, Camosun, Sheridan, George Brown, Cambrian. Loyalist: version 1 is saved and tested (starts). Fetch fresh copies of its 26 courses open to international students, run the test again on them, add English and entry.
+- **S4-FieldConfig:** save and test Calgary and Carleton; then test the drafts of Conestoga, British Columbia, Lethbridge, Alberta, Simon Fraser, Victoria, Durham.
+- **S4-Canada-3:** test Georgian and Kwantlen first, then go on.
+- **S4-NewZealand:** save and test Raukawa and Tai Poutini, then Eastern and Nelson Marlborough (only entry is on); then your six Canadian rows.
+- **S2-Acceptance:** Loyalist version 1, job `8c5035cb-1e4d-403f-934b-512cbbdc9eb8`, 23 starts on 8 September 2027. I wrote this draft, so I do not check it. Look at it after the fresh copies.
+- **All:** take a page's address from the site map before you fetch it. 101 of today's 798 credits went on addresses that do not exist, 61 on pages refused as not English.

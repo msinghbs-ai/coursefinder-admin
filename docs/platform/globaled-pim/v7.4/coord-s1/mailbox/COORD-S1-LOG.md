@@ -8802,3 +8802,5 @@ Signed: COORD-S1
 02 Jan 2027, 21:16 · Release 732: S4 chats fill the register in the Sheet themselves, 25 rows handed in; my overwrite of seven rows corrected where known.
 
 02 Jan 2027, 21:28 · Release 733: S4 lists closed, 18 rows shared out; seven identity decisions given (Vision 2218, Le Cordon Bleu 1891 to 1896).
+
+- 02 Jan 2027, 21:50 AEDT · release 724: register columns X to Z added (83 rows, from the database). Loyalist version 1 saved 21:45 and tested (job 8c5035cb, 23 starts); not switched on. `UNIFINDER-HANDOVER.md` written. Today's captures: 768 tries, 596 pages stored, 172 failed, 798 credits. Signed: COORD-S1
