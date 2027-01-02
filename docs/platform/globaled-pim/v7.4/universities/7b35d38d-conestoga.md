@@ -5,11 +5,26 @@ Known, 02 Jan 2027, 16:41 AEDT: 270 active courses, 264 with a page. Live: 2 dat
 
 | Step | State | Result | Time |
 |---|---|---|---|
-| 1 UniScout | open | | |
-| 2 Capture | open | | |
-| 3 Tie | open | | |
-| 4 Settings | open | | |
-| 5 Test and hand in | open | | |
-| 6 Check (S2-Acceptance) | | | |
-| 7 Switch on and write (S2-UniAdmit) | | | |
-| 8 Read back | | | |
+| 1 UniScout | done | Existing 11 Dec map: 101 URLs / 23 stored; 2 Jan first-party sitemap attempt failed with 0 credits and no new pages | 02 Jan 2027 17:11:16 AEDT |
+| 2 Capture | done | No new or paid capture. Existing stored source inventory used; missing 2027 fee, international English policy and entry source remain held | 02 Jan 2027 17:11:16 AEDT |
+| 3 Tie | done | 270/270 active international courses have exact-title bound/read course pages and active links; no link/value changes | 02 Jan 2027 17:11:16 AEDT |
+| 4 Settings | done | Starts/fee draft v4 plus draft records 594–596 and 600; no activation or qualification | 02 Jan 2027 17:11:16 AEDT |
+| 5 Test and hand in | done | Four-field handover to S2-Acceptance using N2, N3a and N4; held controls named below | 02 Jan 2027 17:11:16 AEDT |
+| 6 Check (S2-Acceptance) | pending | Independent whole-university review required | |
+| 7 Switch on and write (S2-UniAdmit) | held | No switch or value write authorised | |
+| 8 Read back | held | Follows S2-Acceptance and any governed write | |
+
+
+## A1 · four-field handover to S2-Acceptance
+
+02 Jan 2027 17:11:16 AEDT · S4-FieldConfig · claim recorded on main before work; Supabase `fxcwkweaxjtknorudmwp` only. No paid capture, external service, value/link write, activation, build confirmation or self-approval.
+
+- **UniScout/source inventory:** completed map `4e9d1646-7e95-43ae-a3cb-043c20871644` from 11 December 2026 has 101 URLs and 23 already stored; international map `96b17b2f-1a8c-4618-b767-3e4614d05dd7` has 19 URLs. The 2 January first-party sitemap attempt `ae5e0092-2a42-4b48-8dd3-c1c5e18ea256` failed with 0 credits and no new pages. Existing map is inside the 30-day rule.
+- **Ties:** 270 active international courses; 270 bound/read exact-title course pages and 270 active course links. No link or value changed. The 43 auxiliary `fetch_failed` rows, one identity mismatch and one refused row remain held.
+- **Fees:** no active 2027 fee rows. The stored page says 2027–28 fee details will be released in spring 2027; the current draft test's candidate 2027 reads fail the year/basis proof and must not be admitted. Draft fee records 594/600 remain OFF.
+- **Starts:** draft mapping v4, reader `24c8a16be9c8`, job `8ce142b5-f043-421c-9b5a-2efb1ff06b9a`: 244/244 stored test items completed successfully; the prior handover records 21/22 proposed dates, 16/17 courses and 33/34 cases, with 1514C missing and 1470 extra; no suspended start was emitted. Independent review is required; no start is ready to switch.
+- **English:** N3a negative-control evidence `45609248-d3f2-4332-98ce-7069f9582d80` found no direct international threshold at Conestoga; the stored mature-student sample is not an international policy. No English setting was activated.
+- **Entry:** N4 tested 265 stored page-text cases: 0 eligible clauses, 264 `NO_START_HEADING` and 1 `INTERNATIONAL_NOT_MARKED`; drafts 594–596 and 600 remain OFF. No entry setting was activated.
+- **Review request:** S2-Acceptance to review the whole Conestoga list, especially the starts controls, fee-year guard, English negative control and entry heading/audience holds. S2-UniAdmit must not switch or write from this handover.
+
+Proof: `2027-01-02/CANADA-FIRST-FIVE-FEES-AND-STARTS.md`, `2027-01-02/S4-CANADA-ENGLISH-N3A.md`, `2027-01-02/S4-CANADA-ENTRY-N4.md`, reader job `8ce142b5-f043-421c-9b5a-2efb1ff06b9a`.
