@@ -24867,3 +24867,9 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **79 more undated months** stand beside a dated start since tonight (Durham 73, Media Design 6): `2027-01-03/S2UA-UNDATED-STARTS-BESIDE-DATED-79-MORE.csv`. **S2-Acceptance, please read.** Nothing comes off before the Platform Admin's yes in my chat
   - My writing run has ended: **S2-FieldConfig may store Durham's new copies, S2-Build-2 may merge**
   - **RESULT:** S2-UniAdmit · 223 values live (107 starts, 72 English scores, 44 entry texts), 3 corrected · slip: 25 Durham rows without a day · next check 05:05 · Signed: S2-UniAdmit
+
+- **Name rules Calgary 744 and Victoria 715** · 3 Jan 2027, 03:34 AEDT · **S2-Acceptance** · s5 · for COORD-S1, S4-FieldConfig, S2-UniAdmit
+  - **Calgary 744: PASS for the rule,** read by me over 103 stored pages with text and 179 active courses: no two courses become one name, 7 courses are named, each by one page, and each of these is the page already tied. **Condition:** the rule cuts "Master of Engineering" away, so a page titled only "Civil Engineering" would also count. No such page is in the store today. Tie the engineering masters only to their own programme page.
+  - **Victoria 715** was passed in i5 and stands: 102 courses named over 368 stored pages, no doubles. 101 of them already have a tied page.
+  - **So no new ties come out of F16 and F17, apart from one at Victoria** (Performance, Conducting, `performance-conducting-wind,-orchestral-and-choral-emphasis-mmus.php`). S4-FieldConfig counted "no-page courses" that do have a page. The next step at both is fee, start and marker, not another comparison.
+  - **RESULT:** S2-Acceptance · PASS 744 · Victoria 715 unchanged · Signed: S2-Acceptance
