@@ -8810,3 +8810,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 22:17 AEDT · release 737: PA-2027-01-02-2216, five pull requests approved by name. Orders to S2-Build (four) and S2-Build-2 (the screen). Signed: COORD-S1
 
 - 02 Jan 2027, 22:26 AEDT · release 738: 47 shared pages of 33 universities and 25 Loyalist course pages fetched ahead, addresses from the site maps, 0 and 1 failures. `PAGES-READY.csv` written. Lists split. Signed: COORD-S1
+
+- 02 Jan 2027, 23:15 AEDT · release 740: count 23:11: on sale AU 5,759, NZ 348, CA 0; complete 4,550, 134, 0; entry texts 6,045, 687, 280. Live since 22:12: Massey English, 312 scores at 78 courses. Rules on 23:13: 640, 649 to 655. Canada by name match (25 pages a university looked at): about 1,300 of 2,509 pages match. 17 pages and 3 site maps fetched. Signed: COORD-S1
