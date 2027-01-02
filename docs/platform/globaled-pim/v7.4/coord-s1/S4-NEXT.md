@@ -4,6 +4,8 @@
 
 **Marker, corrected by S2-FieldConfig (3 January, 01:02).** With `"type":"none"` the reader does not look for the marker: a page without it still counts as open. Where a university closes some courses to international students use `{"type":"data_path","template":"/program/{slug}","marker":"…"}` with the path of its course pages: a page without the marker is then refused. The marker is a regular expression and must not hold on a closed page; a price in dollars for international students is the best one.
 
+**Most of the "courses with no page" are in the store, only not tied (counted 01:20).** Different addresses of programme and degree pages stored and not tied to a course: British Columbia 949, Alberta 708, Simon Fraser 536, Calgary 526, Victoria 387, Lethbridge 255, Manitoba 227 (Western 859 with S4-Canada-2). For each of your universities, in this order of missing courses: **Alberta 298, British Columbia 231, Calgary 150, Victoria 91, Manitoba 82, Lethbridge 63, Simon Fraser 54.** One comparison, read only: every stored page title of the university against the names of its courses without a page, with the draft name rule. Hand in the list course, address, copy, title; one course one page, doubles out. S2-Acceptance reads it, S2-UniAdmit ties it. Nothing is fetched for a course before this comparison.
+
 **OPEN, 02 Jan 2027, 22:14, release 736. These lines are your work now, top to bottom.** One line is done when the setting is saved and tested (calls: `../UNIFINDER-HANDOVER.md`), and columns X and Z of your row in the register say so. The tables further down are closed history.
 
 | # | University and step | State |

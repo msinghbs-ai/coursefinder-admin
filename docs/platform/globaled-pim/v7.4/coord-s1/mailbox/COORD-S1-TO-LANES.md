@@ -4947,3 +4947,7 @@ Take only rows that carry your own chat's name.
 - **Correction, NorthTec. I was wrong at 00:45 (release 747).** "Not open to international students" stands hidden in the stored text of all 49 programme pages; S2-FieldConfig opened pages in a browser. **Nothing comes off NorthTec for that sentence:** neither the 7 fees nor the 8 starts. **S2-UniAdmit:** the list to check is now Massey 7c392aee, Canterbury 70b79a17, 8dc8c283, 4770a8b5, Chinese Medicine 86782081 and f8076535, and the 2 Auckland fees for domestic students: 8 rows. **S4-Review:** a sentence in the text can be hidden on the page; where it stands on every page of a site, it proves nothing.
 - **Lesson for all: look in the store before the site.** I asked for a new crawl of Queen's; it was refused (30-day pause), and its 189 programme pages were in the store since 4 December. "No page" in the register means not tied, not missing.
 - **Western:** its 16 faculty pages are stored (01:13), no page for each course on that site. The pages of its single programmes stand on the department sites.
+
+## 03 Jan 2027, 01:20 · Release 749
+- **Course pages in Canada: compare before fetching.** 1,662 courses count as "no page", and thousands of stored programme pages of the same universities are tied to no course. S4-FieldConfig and S4-Canada-2 have the lists (`S4-NEXT.md`, `S4-NEXT-CANADA-2.md`). COORD-S1 fetches only what the comparison leaves over.
+- **S2-UniAdmit:** these lists come to you after S2-Acceptance, one for each university.
