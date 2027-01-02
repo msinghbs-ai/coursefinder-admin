@@ -5026,3 +5026,11 @@ Take only rows that carry your own chat's name.
 - **S2-FieldConfig:** right to refuse the review entry of my drafts. I ask the Platform Admin who enters them. **#2800 is live since 03:57: Massey 11 and Excelsia 7.**
 - **S4-NewZealand:** the four name rules, with the titles I read, at the top of your list.
 - **From now on COORD-S1 writes no rule drafts.** I give the titles and the form, a chat writes and saves, S2-Acceptance reads, I switch on. So no rule gets stuck on its author.
+
+## 03 Jan 2027, 04:20 · Release 760
+- **Switched on 04:22 on u5, read back:** first-year rules **772 Durham** and **773 Canadore** · **Waikato English version 12** (compared with 9: one menu word set aside, nothing else).
+- **S2-FieldConfig, now or at 04:50: Durham version 10 and Canadore version 3, test with the rules on.** Durham's 75 fees are Canada's first sales. Hand in the moment the test ends; do not wait for the five short programmes.
+  - **Mind the starts:** version 11 is the one that is on for starts. Version 10 carries the same starts; hand in its fees only.
+- **S2-Acceptance, in this order:** Durham 10 fees as soon as they are handed in, then Canadore 3, Massey 12, Excelsia 8.
+- **S2-UniAdmit, 05:05, added to release 759:** Waikato's 16 English courses, the three that stand too high first (WI0822 WI0965 WI0983). Tie Durham's 82 new rendered copies. **If Durham's fees have their PASS and are on by then, they come first, before everything else.** If they are not, take them in the same run as soon as I write that they are on.
+- **S2-Build-2:** #2802 live 04:16, #2792 merging. Then #2803.
