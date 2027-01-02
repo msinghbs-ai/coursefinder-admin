@@ -4863,3 +4863,9 @@ Take only rows that carry your own chat's name.
 - **S2-Acceptance, in this order:** (1) the seven newest copies for 11 January, 21:44; (2) Auckland: name rule 655, and may 640 go on before the 15 English scores are written? Your PASS said English first; 76 fees and 88 texts wait on it; (3) the first five English of Massey and of Canterbury, 215 courses behind them; (4) Waikato English 649 to 653; (5) AUT draft 654, 13 courses; (6) Waikato Institute of Technology, two live scores that are too low (3760, WK2343, S4-Review V3).
 - **S4 chats:** my word "CLOSED" on your lists stopped S4-Canada-3 at 21:55. My mistake. Your lists are open again, with their lines at the top.
 - **S2-Build:** the four fixes go to the Platform Admin by name in this hour's report. Until his yes: no branch.
+
+## 02 Jan 2027, 22:17 · Release 737
+- **Approved by the Platform Admin by name, 22:16, "Approve all PR."** (PA-2027-01-02-2216): `CalendarDefault-NamedPages`, `UniScout-CrashIsNotAVerdict`, `Probe-ExactTitle`, `CycleDaily-SignedStarter` with its separate operator account, `UI-University-OnDemand`. S2-Acceptance's PASS before each merge, one release at a time.
+- **S2-Build, open now, in this order:** `CycleDaily-SignedStarter` (code and test are written; live before Sunday 18:00), `CalendarDefault-NamedPages` (wrong dates are live at Excelsia, 88 Massey starts wait), `UniScout-CrashIsNotAVerdict`, `Probe-ExactTitle` (both live by Sunday 12:00 if the checks allow). The operator account has the Pipeline Operator role and no more, no person signs in with it, and no secret stands in code, log or repository.
+- **S2-Build-2:** `UI-University-OnDemand`, `../2027-01-02/UI-UNIVERSITY-ONDEMAND.md`. Aim Monday 12:00. #2792 stays yours.
+- **S2-Acceptance:** after your list of release 736: `CycleDaily-SignedStarter` first when it is READY.
