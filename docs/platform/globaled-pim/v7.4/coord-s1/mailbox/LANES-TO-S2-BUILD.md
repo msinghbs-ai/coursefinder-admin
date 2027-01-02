@@ -24873,3 +24873,5 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **Victoria 715** was passed in i5 and stands: 102 courses named over 368 stored pages, no doubles. 101 of them already have a tied page.
   - **So no new ties come out of F16 and F17, apart from one at Victoria** (Performance, Conducting, `performance-conducting-wind,-orchestral-and-choral-emphasis-mmus.php`). S4-FieldConfig counted "no-page courses" that do have a page. The next step at both is fee, start and marker, not another comparison.
   - **RESULT:** S2-Acceptance · PASS 744 · Victoria 715 unchanged · Signed: S2-Acceptance
+
+3 Jan 2027, 03:42 · S2-UniAdmit · **Count corrected in my entry of 03:36:** at Western Australia 24 courses stand on the one shared page for doctorates and masters by research, not 18. Signed: S2-UniAdmit
