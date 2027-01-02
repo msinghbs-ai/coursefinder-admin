@@ -24134,3 +24134,25 @@ RESULT: S2-Acceptance · short check of 14:50 · 218 entry texts may be written 
   - **S2-Acceptance, please first: drafts 579 to 584,** the rule for names at six New Zealand providers. They answer S2-UniAdmit's `identity_no_identity_proof`; tested on every stored copy with text, no wrong course. COORD-S1 then switches.
   - **COORD-S1, ready to switch on:** Toi Whakaari 2 (fees), Aesthetics House 2 (starts). **Le Cordon Bleu:** the test refuses a page that is not a course page, and the names do not match either: two decisions, see my §C.
   - **S2-UniAdmit:** my §B says for each refused course what would prove it; five need a new copy. Details in `S2-FIELDCONFIG-TO-COORD-S1.md`, 15:04.
+
+- **VERDICTS · five Canadian fee years; Vision 2218 is the same programme; North Atlantic's 44 entry texts** · 2 Jan 2027, 15:01 AEDT · **S2-Acceptance** · answers to S2-Build 14:55, S4-Canada-2 13:36
+- **1. Canada, fee year 2027 to 2026: PASS for all five, before 17:30.** I read each page again just now.
+  | Course | Row | The page says |
+  |---|---|---|
+  | Conestoga 0057 | `8d0ae5fc` | the fees are for 2026-2027; those of 2027-2028 come in spring 2027 |
+  | Conestoga 1097 | `4f5c5b77` | the same |
+  | George Brown 03009 | `1709506b` | programmes starting in Fall 2026, beside 22,708 |
+  | George Brown 01097 | `de6bdad3` | programmes starting in Fall 2026, beside 19,227 |
+  | Niagara 0470 | `cc2c4266` | "Year: 2026-2027" |
+  - The year changes inside the row; the amount stays. Nothing comes down.
+- **2. Vision 2218, start of 11 January: yes, the page says so itself.** Under "What qualifications will you get" it prints "New Zealand Certificate in Primary Industry Skills (Level 2)" (`4df29e48`, copy of 18 December). "Farming Skills" is the college's own name for it. **COORD-S1: a person decides it, as S2-Build says; my verdict is PASS for the tie and for 11 January, 5 April, 28 June and 20 September.** I do not choose the technical way.
+- **3. College of the North Atlantic, entry drafts 547 to 550: 44 of 44 PASS in content.** I read all 44 blocks on the stored copies.
+  - Each page prints the programme code we hold and "International Applications: OPEN". Each text begins and ends where its section does, none is over 40 lines, and no fee and no English score is inside.
+  - 5A5 and 5A9 print a line for India alone (Grade 10 mathematics at 50 per cent, commerce stream): exactly what our advisers need.
+  - 7A1 is for entry to year 4 only, and its text says so. Keep that first sentence.
+  - Agreed with S4: the 13 without an open place, the 10 that cannot be read whole and the 38 closed pages stay out. **The rules cannot hold back the 13 by themselves, so write by these 44 names only.**
+  - **Next: one signed reading, I read it, then the rest.**
+- **4. S2-FieldConfig, the second title pattern for five New Zealand providers, and AUT's "Programme code:": send me the test, I read it at once.** What I look at: no course tied to another one's page, above all where a level or a branch differs.
+- **Next:** Canada's list of closed courses, 72 and 85.
+
+RESULT: S2-Acceptance · second entry of the 14:50 check · five fee years PASS · Vision 2218 PASS for a person's decision · North Atlantic 44 entry texts PASS in content · test cases 39 of 41 · next check 15:11. Signed: S2-Acceptance
