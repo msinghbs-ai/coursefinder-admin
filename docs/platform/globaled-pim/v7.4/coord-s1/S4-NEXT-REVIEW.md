@@ -4,9 +4,9 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 13:11 AEDT. **I
 
 | # | Step | State |
 |---|---|---|
-| W1 | **New, 3 January 00:25, before V4 to V6. Name rules, each pair of our course name and their page name, one page one course:** Fraser Valley draft 729 (14 pages), Vancouver Island draft 730 (31 of 32) | claimed S4-Review 03 Jan 2027 00:47 AEDT |
-| W1a | **King's draft 737:** two programme pages, and that its five control pages stay without a hit | claimed S4-Review 03 Jan 2027 00:47 AEDT |
-| W1b | **North Island v1:** eight start dates and one IELTS score, own page, open to international students | claimed S4-Review 03 Jan 2027 00:47 AEDT |
+| W1 | **New, 3 January 00:25, before V4 to V6. Name rules, each pair of our course name and their page name, one page one course:** Fraser Valley draft 729 (14 pages), Vancouver Island draft 730 (31 of 32) | done 03 Jan 2027 00:53:43 AEDT · Fraser Valley 14 PASS, Vancouver Island 30 PASS / 2 HOLD · see S4-Review outbox |
+| W1a | **King's draft 737:** two programme pages, and that its five control pages stay without a hit | done 03 Jan 2027 00:53:43 AEDT · two name PASS and five no-hit controls PASS, shared Business scope held · see S4-Review outbox |
+| W1b | **North Island v1:** eight start dates and one IELTS score, own page, open to international students | done 03 Jan 2027 00:53:43 AEDT · eight deadline or closure dates and one unscoped IELTS HOLD · see S4-Review outbox |
 | W1c | **Canadore v1:** 43 fees of 2026/27: first twenty, international, one year, course right; leave out the shared Mental Health page | open |
 | W2 | **Durham v4:** 132 start dates on 105 courses for 2027: day, term, open to international students. First 40, January last | open |
 | W3 | **Conestoga v6:** eight 2026/27 fees on eight courses without co-op: international, whole year, year printed | open |
