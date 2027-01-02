@@ -8836,3 +8836,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 01:43 AEDT · release 751: Platform Admin 01:41, S4 schedules to be proved by a SCHEDULE line. Signed: COORD-S1
 
 - 03 Jan 2027, 01:47 AEDT · release 752: 19 module switches and 6 name rules on after PASS i5, read back; Durham version 5 qualified on job a64e657c (138 pages). Nothing written by me. Signed: COORD-S1
+
+- 03 Jan 2027, 02:12 AEDT · release 753: count 02:11: on sale AU 5,759, NZ 348, CA 0; complete 4,550, 179, 0; entry texts 6,045, 687, 280. Nothing written since 01:30. Rules 644 to 647 on. Canadore 1 and Conestoga 6 refused by the qualification, left as they are. Signed: COORD-S1
