@@ -1,0 +1,5 @@
+provider,provider_id,case_group,pages_tested,result_count,reason,decision,evidence_ref,activation
+"University of British Columbia (UBC)","175462f3-59ea-4370-9c80-e7a06b100137",N4,344,272,CLAUSE_FOUND,"Draft only; independent review required","pipeline.reader_job_results page_text_v1 + security.entry_clause_locate_v1","OFF"
+"University of British Columbia (UBC)","175462f3-59ea-4370-9c80-e7a06b100137",N4,344,72,NO_START_HEADING,"Blocked; no unique 1) Check Eligibility start","pipeline.reader_job_results page_text_v1 + security.entry_clause_locate_v1","OFF"
+"Conestoga College","7b35d38d-08da-4aec-9110-c60e29dc0b45",N4,265,264,NO_START_HEADING,"Blocked; no Admission requirements start","pipeline.reader_job_results page_text_v1 + security.entry_clause_locate_v1","OFF"
+"Conestoga College","7b35d38d-08da-4aec-9110-c60e29dc0b45",N4,265,1,INTERNATIONAL_NOT_MARKED,"Blocked; international audience marker absent","pipeline.reader_job_results page_text_v1 + security.entry_clause_locate_v1","OFF"
