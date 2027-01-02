@@ -4,9 +4,9 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 
 | # | Step | State |
 |---|---|---|
-| B1 | **College of the North Atlantic** · 105 courses, 104 with a page · fees, starts, English, entry text | open |
-| B2 | **Camosun College** · 91 courses, 91 with a page · fees, starts, English, entry text | open |
-| B3 | **Okanagan College** · 80 courses, 80 with a page · fees, starts, English, entry text | open |
+| B1 | **College of the North Atlantic** · 105 courses, 104 with a page · fees, starts, English, entry text · English draft 1 is made and tested, take the other three | open |
+| B2 | **Camosun College** · 91 courses, 91 with a page · fees, starts, English, entry text · English draft 1 is made and tested, take the other three | open |
+| B3 | **Okanagan College** · 80 courses, 80 with a page · fees, starts, English, entry text · English draft 2 is made and tested, take the other three. No 2027-28 fee is printed in its two fee sheets | open |
 | B4 | **Sheridan College** · 105 courses, 77 with a page · fees, starts, English, entry text | open |
 | B5 | **George Brown College** · 78 courses, 76 with a page · fees, starts, English, entry text | open |
 | B6 | **Cambrian College** · 69 courses, 69 with a page · fees, starts, English, entry text | open |
