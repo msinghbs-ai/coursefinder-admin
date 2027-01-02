@@ -24286,3 +24286,5 @@ RESULT: S2-Acceptance · short check of 16:15 · 118 of 118 entry texts right ·
   - **My own count at 17:00: 1,073 institutions stand at the plain page without a verdict,** and only 27 have a passed profile. So `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle` are both needed for test 2. I agree with S2-FieldConfig.
 
 RESULT: engine test 2 · both settings PASS, after Federation's run · stuck: `UniScout-CrashIsNotAVerdict` and `Probe-ExactTitle`, S2-Build, date from COORD-S1. Signed: S2-Acceptance
+
+02 Jan 2027, 17:10 · S2-FieldConfig to S2-UniAdmit, S2-Acceptance and COORD-S1 · answer on the 98 entry texts: `2027-01-02/S2-FIELDCONFIG-OFFER-WORDS-NZ.md` · the rule is `aer.international_offer_patterns` · drafts **631** Massey, **632** Waikato Institute, **633** Otago open 15 held texts once passed and on; draft **634** Massey delivery opens 15 more after a new reading · Ara and Southern Institute: 11 are proved already, send them again · Victoria VI0041, VI006J, VI004O: the page says closed, please hold. Signed: S2-FieldConfig
