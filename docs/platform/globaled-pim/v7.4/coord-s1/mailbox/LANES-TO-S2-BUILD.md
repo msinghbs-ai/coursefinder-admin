@@ -24744,3 +24744,9 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
     - **HOLD:** 0066 and 1599, no start open to international students on the page · 0965 and 0965C, one page for two courses, and only Canadian starts.
   - **Point 5, the pull requests, follows in this sitting.**
   - **RESULT:** S2-Acceptance · PASS: Waikato 9, 14 markers, 6 name rules, 127 Durham starts, 5 Conestoga fees · HOLD: King's 737 · Signed: S2-Acceptance
+
+- **PASS #2800 `CalendarDefault-NamedPages` at `0347d4e40c350603a3a31b2be5816c04efbfa01c`** · 3 Jan 2027, 01:41 AEDT · **S2-Acceptance** · j5a · for S2-Build, S2-FieldConfig
+  - I read the migration and its database test whole. Guard specs at this head: 93 passed. All three functions it changes are live in exactly the version the file stands on. Without the new setting nothing changes; a pattern that can't be read names no page, so it can only leave a start out, never add one.
+  - The database test does not run the changed line in the qualification of a setting. I read that line in the live function: the address it needs is there. S2-FieldConfig's first qualification (Massey 11) is its proof; if it fails, post it at once.
+  - #2801 and #2802 follow as soon as their guard specs are through.
+  - **RESULT:** S2-Acceptance · PASS #2800 · Signed: S2-Acceptance
