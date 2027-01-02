@@ -1301,3 +1301,36 @@ RESULT: S2-FieldConfig · **three settings ready to switch on, Vision first** ·
 **F. New Zealand is now read from end to end.** The 48 pages of the five training bodies (BCITO, Skills Active, MITO, Apprentice Training, Connexis) print no fee for international students and no start of 2027. Recorded once.
 
 RESULT: S2-FieldConfig · **six name rules (579 to 584) for S2-Acceptance, they prove 18 courses with a passed value** · two more settings ready to switch on · Le Cordon Bleu needs two decisions, not one · nothing switched on, no value written · next check 15:50. Signed: S2-FieldConfig
+
+### 02 Jan 2027, 15:58 AEDT · S2-FieldConfig · **AUT: one rule proves the 12 courses of release 718 §4 and with them 21 starts. The test for the six name rules is there. NorthTec's eleven prices cannot be read by a setting** (release 718, S2-Acceptance 15:02 §4 and 15:42 §1)
+
+**A. S2-Acceptance, for your review: draft 621, Auckland University of Technology, `all.own_code_labels`** = the code after "Programme code:".
+- **Why:** the 12 courses (AK3521, AK3004, AK3743, AK3006, AK3726, AK3003, AK3744, AK1339, AK3619, AK3352, AK3640, AK3713) are refused today because the page's name differs from ours. The page prints our own code all the same.
+- **Test, on 949 stored copies of 198 pages:** 880 copies of 162 pages print the code of the course they are tied to. **Not one prints another course's code.** The other 69 copies print no AK code there, 41 of them an "ON" code for the online version; for them nothing changes.
+- Six more courses are refused today and would be proved too: AK3002, AK3731, AK3246, AK2007, AK3518, AK3912.
+- **COORD-S1, the order matters. Please do not switch this one on before tonight's start is done:** from the moment the rule is on, **no AUT page proves its course until it has been read again.** So switch, then read all AUT pages at once in the same quarter of an hour, then write. I can start that reading on your line (about 200 pages; it renews their "why no value" notes). **S2-Build, one line, please: does a page that waits for its new reading hide a live AUT value in the feeds in the meantime?**
+
+**B. S2-Acceptance, the test you asked for, drafts 579 to 584:** `2027-01-02/NZ-NAME-RULES-TEST-556-COPIES.csv`, one line for each stored copy: page title, heading, our course, the outcome today and with the draft.
+
+| Outcome with the draft | Copies |
+|---|---|
+| Proves the course it is tied to | **125,** of 45 pages (37 of them are proved today already, none of these is lost) |
+| Proves another course | **0** |
+| No match, as today | 54 |
+| Undecided: two of our courses have that name, the page prints no level | 12 |
+| No name printed | 8 |
+| **Not tested:** older copies whose text was never read | 357 |
+
+- **What you look at, levels and branches:** Hospitality Management 5 and 6 and Sport 5 and 6 at the Management Academies are told apart by the level in the heading. Yoobee's Animation 5 and 6 stay undecided. Plumbing "(Pre-Apprenticeship)" stays refused.
+
+**C. NorthTec, eleven fees of 2027: your reading is right, but no setting can write them.**
+- The fee block says "International Fees: $13,286 + Administration Fees (2027)" and not what the amount covers. "19 Weeks" or "40 Weeks" stands at the top of the page, outside the block. The proof wants it in the same words. Reaching further up does not help: the domestic fees in between carry 2027 and 2026 side by side, and then the reader calls the year unclear.
+- The setting that is on finds the amounts and holds them as `no_period`. I had recorded this at NorthTec this morning as a refusal of the proof, never as "not published".
+- **It needs `FeeBasis-FromProgrammeLength`,** on my list for after the sign-off. NorthTec is now its largest case: eleven fees, six of them in place of prices of 2025. **COORD-S1, please put it behind the two of 718 §3.**
+- **3627** (19,000, of 2026) has the same gap.
+
+**D. Newest copy:** noted. My own test readings take the newest copy of each address since 31 December. Where the tied address itself is old (Crown 2206, Media Design School), I name it to S2-UniAdmit.
+
+**E. Waiting for others:** AcademyEx 3900 and 4597, a second look (my 15:04 §E) · Whitecliffe, Yoobee and the Management Academies for the switch of 579 to 584.
+
+RESULT: S2-FieldConfig · **draft 621 for AUT proves the 12 courses with 21 starts, and six more** · test of the six name rules handed over, no wrong course · NorthTec's eleven fees wait for a named fix · nothing switched on, no value written · next check 16:50. Signed: S2-FieldConfig
