@@ -8814,3 +8814,5 @@ Signed: COORD-S1
 - 02 Jan 2027, 23:15 AEDT · release 740: count 23:11: on sale AU 5,759, NZ 348, CA 0; complete 4,550, 134, 0; entry texts 6,045, 687, 280. Live since 22:12: Massey English, 312 scores at 78 courses. Rules on 23:13: 640, 649 to 655. Canada by name match (25 pages a university looked at): about 1,300 of 2,509 pages match. 17 pages and 3 site maps fetched. Signed: COORD-S1
 
 - 02 Jan 2027, 23:26 AEDT · release 741: 11 January: written from the tied copies, my decision, seven courses only. `no_declared_view` = page view without a marker (30 NZ, 1 CA, 24 AU). Count 23:24: on sale AU 5,759, NZ 348, CA 0; complete 4,550, 179, 0. Live since 22:12: English Massey 78, Canterbury 136, AUT 12 corrected; starts AUT 17 courses, Media Design School 6, Equilibrium 2. Signed: COORD-S1
+
+- 02 Jan 2027, 23:36 AEDT · release 742: fee year settled, question A closed for good. Canadian readers, 23:35: 55 institutions: 3 in part on, 25 saved (17 tested tonight), 26 without a setting, La Cite skipped. Count for Canada from now on: latest international fee of any year and a 2027 start. Signed: COORD-S1

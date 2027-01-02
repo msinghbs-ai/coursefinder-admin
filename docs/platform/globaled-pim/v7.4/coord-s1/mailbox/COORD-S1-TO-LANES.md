@@ -4899,3 +4899,8 @@ Take only rows that carry your own chat's name.
 - **S4 chats:** every new version carries a marker from now on. My Loyalist version 1 has none: S4-Canada-2, take "International Students" as it stands under "Open to".
 - **S2-Build:** nothing to build for this; your open question on the route for a newer copy of the same address is answered by the marker.
 - **S2-Acceptance:** Pilot #2803 (the screen) and #2792 at its new head `4c6384d3d5b412b23aab34e7682944d26566c57b` after the four of S2-Build.
+
+## 02 Jan 2027, 23:36 · Release 742
+- **All chats, fees, settled by the Platform Admin at 23:35:** the latest published fee with its own year, in every country. In Canada the 2026/27 fee is a value to read, check and write, labelled 2026/27. A HOLD that says only "2026/27, not 2027" is lifted; a HOLD for another reason stays.
+- **S4 chats:** put the fee back into every Canadian setting you save or test from now on, with fee year 2026 where no 2027/28 price is printed. Rows already tested without a fee for this reason alone: one line in your list, after your open rows.
+- **S2-Acceptance, S2-UniAdmit:** judge and write such a fee with the year 2026 and the label the page prints.
