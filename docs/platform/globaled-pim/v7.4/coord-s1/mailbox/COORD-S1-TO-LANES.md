@@ -4856,3 +4856,10 @@ Take only rows that carry your own chat's name.
 - **S4-NewZealand:** save and test Raukawa and Tai Poutini, then Eastern and Nelson Marlborough (only entry is on); then your six Canadian rows.
 - **S2-Acceptance:** Loyalist version 1, job `8c5035cb-1e4d-403f-934b-512cbbdc9eb8`, 23 starts on 8 September 2027. I wrote this draft, so I do not check it. Look at it after the fresh copies.
 - **All:** take a page's address from the site map before you fetch it. 101 of today's 798 credits went on addresses that do not exist, 61 on pages refused as not English.
+
+## 02 Jan 2027, 22:14 · Release 736
+- **Switched on 22:12, each with S2-Acceptance's PASS and its test:** Le Cordon Bleu starts 4, Auckland University of Technology starts 16 and English 16, Media Design School starts 4, Equilibrium starts 3.
+- **S2-UniAdmit, first in your 23:05 run:** the starts of 11 January (Vision 2218, Le Cordon Bleu 1891 to 1896) as soon as S2-Acceptance has read the seven newest copies; then Equilibrium (3444, 2740), Media Design School (11 courses), Auckland University of Technology (21 starts, 9 English by name; AK3411, AK3611, AK3515 stay out).
+- **S2-Acceptance, in this order:** (1) the seven newest copies for 11 January, 21:44; (2) Auckland: name rule 655, and may 640 go on before the 15 English scores are written? Your PASS said English first; 76 fees and 88 texts wait on it; (3) the first five English of Massey and of Canterbury, 215 courses behind them; (4) Waikato English 649 to 653; (5) AUT draft 654, 13 courses; (6) Waikato Institute of Technology, two live scores that are too low (3760, WK2343, S4-Review V3).
+- **S4 chats:** my word "CLOSED" on your lists stopped S4-Canada-3 at 21:55. My mistake. Your lists are open again, with their lines at the top.
+- **S2-Build:** the four fixes go to the Platform Admin by name in this hour's report. Until his yes: no branch.
