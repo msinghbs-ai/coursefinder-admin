@@ -8830,3 +8830,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 01:13 AEDT · release 748: count 01:11: on sale AU 5,759, NZ 348, CA 0; complete 4,550, 179, 0; entry texts 6,045, 687, 280. No value written since 23:45. #2799 is being merged (01:06). Queen's crawl refused by the 30-day pause, not repeated. 16 Western pages, 4 calendar pages stored. Signed: COORD-S1
 
 - 03 Jan 2027, 01:20 AEDT · release 749: simulation 01:20, no new line. Stored and untied programme pages counted for nine Canadian universities. Signed: COORD-S1
+
+- 03 Jan 2027, 01:41 AEDT · release 750: mailbox run 01:40. #2799 live 01:21 (engine test 3 ready for Sunday 18:00). 20 wrong values off at 01:30 (10 fees, 10 starts). Saved and tested: Yukon, Mohawk, Carleton v2, Calgary v2, Alberta v3, Otago v7, Southern v9, Waikato v10. S4-Canada-2 late. Signed: COORD-S1

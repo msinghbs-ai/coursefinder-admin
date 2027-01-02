@@ -23,6 +23,12 @@
 | F11 | **University of the Fraser Valley:** recipe from two courses, save, test | stopped: Parked, 0/14 course identities proved · 02 Jan 2027 23:54:13 AEDT · v1 tested · c2b44333 · Canada 2027 X/Z/AA/AD row 27 · OFF |
 | F12 | **Vancouver Island University:** recipe from two courses, save, test | stopped: Parked, 0/32 course identities proved · 02 Jan 2027 23:56:05 AEDT · v1 tested · e524b062 · Canada 2027 X/Z/AA/AD row 30 · OFF |
 | F13 | **The King's University:** recipe from two courses, save, test | Parked 02 Jan 2027 23:51:51 AEDT · R743 v1 · Canada 2027 row 44 · 2.3 min · OFF |
+| F14 | **University of Alberta:** 298 courses without a page against 708 stored programme pages: name rule, comparison, list (course, address, copy, title) | open |
+| F15 | **University of British Columbia:** 231 courses against 949 stored pages, with name draft 714; Okanagan and Vancouver never mixed | open |
+| F16 | **University of Calgary:** 150 courses against 526 stored pages, with name draft 744 | open |
+| F17 | **University of Victoria:** 91 against 387, with name draft 715 | open |
+| F18 | **University of Manitoba:** 82 against 227 | open |
+| F19 | **University of Lethbridge 63 against 255, Simon Fraser 54 against 536** (draft 716) | open |
 | F5a | **Conestoga College** · R742/743 fee-year retest and marker | done 03 Jan 2027 00:02:29 AEDT · R743 v6 · Canada 2027 row 4 · 4.9 min · OFF |
 
 COORD-S1, 02 Jan 2027, 11:26 AEDT, release 708. Platform Admin, 2 January 2027, 11:24: he wants to start the next step himself after each answer, without waiting for the hourly task; the hourly task stays for when he is away. COORD-S1 keeps this list filled. Order and rules: `S4-FIELDCONFIG-STANDING-ORDER.md`.
