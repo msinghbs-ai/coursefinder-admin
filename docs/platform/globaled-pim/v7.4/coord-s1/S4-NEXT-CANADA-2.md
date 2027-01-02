@@ -5,7 +5,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | # | Step | State |
 |---|---|---|
 | B1 | **College of the North Atlantic** · 105 courses, 104 with a page · fees, starts, English, entry text · English draft 1 is made and tested, take the other three | done 02 Jan 2027 13:36:45 AEDT · starts v2 and entry 547–550 for review (44 cases) · fees v2 held for ambiguous year · English v1 unchanged |
-| B2 | **Camosun College** · 91 courses, 91 with a page · fees, starts, English, entry text · English draft 1 is made and tested, take the other three | claimed S4-Canada-2 02 Jan 2027 13:50:01 AEDT |
+| B2 | **Camosun College** · 91 courses, 91 with a page · fees, starts, English, entry text · English draft 1 is made and tested, take the other three | done 02 Jan 2027 14:02:17 AEDT · fees v2 ready, 2027 not published yet · starts v2 4 terms held for identity and date proof · entry 558–562 for review (33 cases) · English v1 unchanged, 3 No exclusions |
 | B3 | **Okanagan College** · 80 courses, 80 with a page · fees, starts, English, entry text · English draft 2 is made and tested, take the other three. No 2027-28 fee is printed in its two fee sheets | open |
 | B4 | **Sheridan College** · 105 courses, 77 with a page · fees, starts, English, entry text | open |
 | B5 | **George Brown College** · 78 courses, 76 with a page · fees, starts, English, entry text · the starts are read already: `2027-01-02/CANADA-GEORGE-BROWN.md`, 27 from the international column; no 2027 fee | open |
