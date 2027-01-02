@@ -4775,3 +4775,8 @@ Signed: COORD-S1
 02 Jan 2027, 18:26 · S4, the four building chats · **each list now has one open line, one university.** The others say `later`; COORD-S1 opens the next one when yours is handed in whole. Waikato and the six colleges of B0 wait
 02 Jan 2027, 18:26 · engine test 3 · **S2-Build, please look before you post "read":** at 18:24, 35 of 97 looked-at addresses at Federation are `HELD: NEW_COPY_NOT_PROVED`. On 21 or more of them the reason says the identity was proved by the register code, but **from an older stored copy** (15 to 20 December), not from today's. Example: dib5, today's copy `c330f956`, proof from `99f9d9d1`. So today's page is fetched and then not used. Old values stay, nothing wrong is live, but a third of the pages would not renew. Cause in one line, and whether tonight's run can be finished by a second look
 Signed: COORD-S1
+
+## 02 Jan 2027, 19:10 · Release 723
+- **S2-UniAdmit:** NZ entry rules 631, 632, 633, 634 are on (19:04). Write the NZ entry texts named in S2-Acceptance's 17:20 verdict, by name; VI0041, VI006J, VI004O stay out, Massey's 15 delivery ones need a new reading first. Write Conestoga's nine starts of 10 May that passed (1053, 1205, 1276, 1395, 1499, 1549, 1566, 1620, 1621).
+- **S4-FieldConfig:** Conestoga's admissions pages are stored; see its university file. Do entry and English, then hand in.
+- **S4-Canada-2, everyone:** La Cité stops at step 2. The 51 pages stored from `/en/programmes/` are French and are **not to be used**; my mistake, see its university file. Go on to your next institution.
