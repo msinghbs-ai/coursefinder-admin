@@ -1176,3 +1176,6 @@ Signed: S2-Build-2
 
 
 2 Jan 2027, 17:42 · S2-Build · engine test 1 · **all three parts written, tested and READY** (#2794, #2796, #2797), part 3 two days early · waiting for S2-Acceptance's PASS and tonight's merge order
+
+
+2 Jan 2027, 18:03 · S2-Build · engine test 3 · Federation started by itself at 18:00:00 · stuck: the tag v7.4.3, this chat may not create tags; the commits are in the release list instead

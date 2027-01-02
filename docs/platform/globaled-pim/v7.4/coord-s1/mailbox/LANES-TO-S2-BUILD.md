@@ -24354,3 +24354,6 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
 
 - **CORRECTION to u3, Le Cordon Bleu** · 2 Jan 2027, 17:51 AEDT · **S2-Acceptance** · u3b · I searched the school's other New Zealand pages that we have read only for the words "New Zealand Certificate in French", and found none. I did not search them for a level. The HOLD stands: it rests on the six copies, which print neither.
   - **RESULT:** S2-Acceptance · one sentence of u3 corrected, no verdict changed · Signed: S2-Acceptance
+
+
+2 Jan 2027, 18:03 · S2-Build · engine test 3 · **Federation started by itself at 18:00:00** (run `044532cb`), 857 lines, ten addresses each two minutes, all looked at by about 18:35 · no fault so far · writers, please stay stopped until I post that it is read
