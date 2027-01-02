@@ -7648,3 +7648,85 @@ HANDOVER · COORD-S1 · V4 prioritise NorthTec, Auckland domestic-only programme
 END 03 Jan 2027 00:22:54 AEDT · rows done 3 · parked 0 · next newest COORD-S1 review assignment at minute 40.
 
 KICK-OFF 03 Jan 2027 00:47 AEDT · S4-Review · W1 Fraser Valley 729 and Vancouver Island 730, W1a King’s 737, W1b North Island v1 · read only.
+
+## 03 Jan 2027 · S4-Review · release 747
+
+Read-only comparison. S4-FieldConfig made W1 and W1a, S4-Canada-3 made W1b. All four mappings contain 5/5 parts structurally. This does not qualify their settings. Job IDs below identify existing fields tests, not activation or new tests. For the three name drafts I separately compared stored titles, H1s and final breadcrumbs with active catalogue names using the draft patterns and title keys. Checked copy hashes against the job inputs. IDs below are course and copy prefixes. PASS for a name does not establish international availability.
+
+RESULT W1 · 00:50–00:51 AEDT · about 1 min for page review · Fraser Valley v2 / 729 · 6ae08de3-ce2e-4e1c-ab96-b11291bcd72a · 5/5 · 14/14 unique PASS. Vancouver Island v2 / 730 · 1a8f5b5a-e7c8-402c-8d1b-21c720f0a2c1 · 5/5 · 31 unique name hits / 32 copies, 30 programme PASS and 2 HOLD. Checked against 44 active names at each. Mathematics and Psychology BA/BSc remain distinct at VIU.
+
+**University of the Fraser Valley**
+
+- PASS · 07242102 · Adult Education: Bachelor of Arts Degree (BA) ↔ “Bachelor of Arts in Adult Education” · 7c900005-7
+- PASS · 782072f1 · Biology: Bachelor of Science Degree (BSc) ↔ “Biology major – Bachelor of Science” · 3e8199bc-4
+- PASS · ebf61527 · Chemistry: Bachelor of Science Degree (BSc) ↔ “Chemistry major – Bachelor of Science” · df84d489-d
+- PASS · 51759fea · Criminal Justice: Bachelor of Arts Degree (BA) ↔ “Bachelor of Arts (Criminal Justice) degree” · 99423eea-7
+- PASS · ec7d2383 · Educational Leadership and Mentorship: Master of Education Degree (MEd) ↔ “Master of Education — Educational Leadership and Mentorship” · 370c042e-4
+- PASS · a7b2a717 · French: Bachelor of Arts Degree (BA) ↔ “French major — Bachelor of Arts” · b033e4fd-e
+- PASS · 4c9fcc3d · Global Development Studies: Bachelor of Arts Degree (BA) ↔ “Bachelor of Arts in Global Development Studies degree” · 389243c2-3 · 2026/27 calendar body confirms BA despite shorter browser title.
+- PASS · bd9d0155 · Graphic and Digital Design: Bachelor of Fine Arts Degree (BFA) ↔ “Bachelor of Fine Arts, Graphic and Digital Design major” · 6c057b6d-d
+- PASS · cd3a888f · History: Bachelor of Arts Degree (BA) ↔ “History — Bachelor of Arts” · 9b856623-9
+- PASS · 05f968f8 · Kinesiology: Bachelor's Degree (BKin) ↔ “Bachelor of Kinesiology” · a747dc29-a
+- PASS · ca4dffee · Peace and Conflict Studies: Bachelor of Arts Degree (BA) ↔ “Peace and Conflict Studies — Bachelor of Arts” · 281ee50c-f
+- PASS · 0f6a087f · Philosophy: Bachelor of Arts Degree (BA) ↔ “Philosophy — Bachelor of Arts” · 01bad3cc-1
+- PASS · 02895812 · Political Science: Bachelor of Arts Degree (BA) ↔ “Political Science — Bachelor of Arts” · 61ec65d2-6
+- PASS · 8bc70a0b · Regional and Community Planning: Bachelor's Degree (BRCP) ↔ “Bachelor of Regional and Community Planning” · 376abfa8-e
+
+**Vancouver Island University**
+
+- PASS · 477dac16 · Accounting: Bachelor of Business Administration (BBA) ↔ “Accounting (BBA)” · cf2b2f2a-9
+- PASS · 56021d0d · Anthropology: Bachelor of Arts Degree (BA) ↔ “Anthropology (BA)” · 4294b45a-1
+- PASS · 1fe06331 · Biology: Bachelor of Science Degree (BSc) ↔ “Biology (BSc)” · 775b1bb5-9
+- PASS · 902d7589 · Chemistry: Bachelor of Science Degree (BSc) ↔ “Chemistry (BSc)” · 5d4b96c4-f
+- PASS · 53343f6c · Child and Youth Care: Bachelor of Arts Degree (BA) ↔ “Child and Youth Care (BA)” · 9fd1dadb-c
+- PASS · c4f3819c · Computer Science: Bachelor of Science Degree (BSc) ↔ “Computer Science (BSc)” · fcb7abeb-7
+- PASS · fd988ec3 · Creative Writing and Journalism: Bachelor of Arts Degree (BA) ↔ “Creative Writing and Journalism (BA)” · 2959c785-1
+- PASS · bec56729 · Criminology: Bachelor of Arts Degree (BA) ↔ “Criminology (BA)” · 88b129fd-5
+- PASS · de31b62c · Educational Leadership: Master of Education (MEd) ↔ “Master of Education in Educational Leadership” · 7715b0d8-d
+- PASS · 19a3d376 · English: Bachelor of Arts Degree (BA) ↔ “English (BA)” · 6d8cc12f-7
+- PASS · c593151b · Financial Services: Bachelor of Business Administration (BBA) ↔ “Financial Services (BBA)” · b95ceb78-c
+- PASS · 6bfa3f67 · Geography: Bachelor of Arts Degree (BA) ↔ “Geography (BA)” · 7800e70a-6
+- PASS · 23ece876 · Geoscience: Bachelor of Science Degree (BSc) ↔ “Geoscience (BSc)” · feba5cc5-3
+- PASS · 7f7174c1 · Global Studies: Bachelor of Arts Degree (BA) ↔ “Global Studies (BA)” · 6f5c978a-e
+- HOLD · f4a01068 · Graphic Design: Bachelor of Design Degree (BA) ↔ “Bachelor of Design in Graphic Design” · 82b69ec1-0 · BA suffix unproved. Keep unmatched.
+- PASS · 40e25b2a · History: Bachelor of Arts Degree (BA) ↔ “History (BA)” · c663cf8b-6
+- PASS · 0cf0da9a · Indigenous/Xwulmuxw Studies: Bachelor of Arts Degree (BA) ↔ “Indigenous/Xwulmuxw Studies (BA)” · 99c974d8-8
+- PASS · c6c5b47c · Liberal Studies: Bachelor of Arts Degree (BA) ↔ “Liberal Studies (BA)” · 49106100-1
+- PASS · 0f4913f6 · Management: Bachelor of Business Administration (BBA) ↔ “Management (BBA)” · 30e288e2-9
+- PASS · 8e955777 · Marketing: Bachelor of Business Administration (BBA) ↔ “Marketing (BBA)” · 479f2be0-e
+- PASS · 5c4a2f27 · Mathematics: Bachelor of Arts Degree (BA) ↔ “Mathematics (BA)” · f3fd6981-9
+- PASS · 346798ab · Mathematics: Bachelor of Science Degree (BSc) ↔ “Mathematics (BSc)” · e600e921-8
+- HOLD · 55f148b7 · Nursing: Bachelor of Science Degree (BSN) ↔ “Bachelor of Science in Nursing Courses” · 0c8f5ead-5 · BSN name matches the heading, but /programs/courses/bachelor-science-nursing is a unit catalogue (“Breadcrumb Programs and Courses Courses”), not a programme offer.
+- PASS · 3c27fba1 · Philosophy: Bachelor of Arts Degree (BA) ↔ “Philosophy (BA)” · fe1be33a-6
+- PASS · 8862b148 · Political Studies: Bachelor of Arts Degree (BA) ↔ “Political Studies (BA)” · 58b3605e-6
+- PASS · 66bb44b1 · Psychology: Bachelor of Arts Degree (BA) ↔ “Psychology (BA)” · bc48a748-6
+- PASS · fb904147 · Psychology: Bachelor of Science Degree (BSc) ↔ “Psychology (BSc)” · 766eef41-c
+- PASS · fe09b49b · Sociology: Bachelor of Arts Degree (BA) ↔ “Sociology (BA)” · fbdec70f-8
+- PASS · 4b7cc936 · Special Education: Master of Education (MSED) ↔ “Master of Education in Special Education” · 87182564-4
+- PASS · 4b5bde2b · Studies in Women and Gender: Bachelor of Arts Degree (BA) ↔ “Studies in Women and Gender (BA)” · e95a0daa-6
+- PASS · 487d1b93 · Theatre Transfer: Bachelor of Fine Arts Degree (BFA) ↔ “Bachelor of Fine Arts – Theatre Transfer” · baab6441-f
+- PASS · 550c0774 · Visual Art: Bachelor of Arts Degree (BA) ↔ “Visual Art (BA)” · 48debf91-5
+
+RESULT W1a · 00:51–00:52 AEDT · about 1 min including cross-check of W1 keys · King’s v2 / 737 · 000f0839-28c4-4561-8d46-b9b9fab86e7d · 5/5 · two unique names among 28 active courses and five negative controls PASS. Programme text read from hash-matched fenced page_text_v1 outputs (c32e03af1086), not returned by signed_page_text_v1. Signed programme text status not judged.
+
+- PASS · Bachelor of Arts Politics, History and Economics ↔ “POLITICS, HISTORY & ECONOMICS B.A. (4-Year)” · 09f4261d-9.
+- PASS for Bachelor of Commerce name only · “Commerce at The King's University”, “B.Com. (4-Year)” · 78c482f9-5. Also “BUSINESS B.A. (3-Year)” and “Minor”. HOLD shared Business page for any unscoped value. Neither programme’s navigation proves international opening.
+- PASS no hit · 25bfa288-0 · “Bachelor of Commerce (4-year) 123 Credits” · registry Calendar/2020-21, obsolete.
+- PASS no hit · 22b0fc3d-e · “English Language Proficiency”.
+- PASS no hit · 607b58d8-3 · “International Requirements”.
+- PASS no hit · dddbe2a4-8 · “Important Dates”.
+- PASS no hit · e33adde5-0 · “Tuition & Fees”.
+
+RESULT W1b · 00:52–00:53 AEDT · about 1 min · North Island College v1 · ae399217-b0a9-482a-920a-0f4ce37284eb · 5/5 present · 5 copies, 8 dated candidates and 1 IELTS, 0 PASS / 9 HOLD for Nursing BSN fb977de2. All nine are central. The domain-wide URL pattern includes policy pages and the dated expression accepts any month, day and year.
+
+- Own copy 51a36319-8 · “Comox Valley Fall 4 years In-person Full-time Applications open.” No specific day, international offer or IELTS requirement established. “International students” appears in navigation. No dates or IELTS in this job on the Nursing copy.
+- HOLD ×2 · ccb7796a-d · “Term start Application deadline” · “September 2026 May 1, 2026” and “January 2027 August 31, 2026” give application cut-offs.
+- HOLD ×5 · ccb7796a-d · “Term and Program Study permit deadline” · July 15, 2026 for Early Childhood Care and Education and Health Care Assistant and Community Mental Health Worker (one distinct date), September 2026 limited/open entry August 7 / August 14, 2026 and January 2027 limited/open entry December 11 / December 18, 2026.
+- HOLD · 57ea301e-9 · “Winter break: December 25, 2026 to January 1, 2027 (college closed). Winter classes start January 5, 2027.” Neither proves a Fall BSN date.
+- HOLD · badadafc-5 · “Academic IELTS Overall score of 6.0, with no band lower than 6.0” belongs to named limited-entry programmes excluding BSN from the list. Open entry prints “no band lower than 5.5”. Nursing describes “a selective admission process”. Neither table establishes BSN scope. Policy evidence is acceptable when coverage is proved (release 747).
+
+**Wrong live rows for COORD-S1** · None confirmed in scope. No North Island active-course intake rows found. Separate live check, not judged · Nursing BSN fb977de2 · English row 61199557-e347-41e0-994d-b4275ce3e69c · live 6.0 / 5.5 each · original cfdf8296-1dc0-4335-92ec-7f2e617327dc has no readable page result. Printed on separate copy badadafc-5 as above. No change inferred.
+
+HANDOVER · COORD-S1 · Keep VIU Graphic Design unmatched and Nursing off the unit catalogue. King’s Commerce needs degree-specific evidence for any values. Hold all North Island dates and IELTS for BSN. Check BSN international eligibility and policy scope before considering any change. S2-Acceptance takes precedence. No data or setting changes.
+
+END 03 Jan 2027 00:53:43 AEDT · rows done 3 · parked 0 · next Canadore v1 W1c.
