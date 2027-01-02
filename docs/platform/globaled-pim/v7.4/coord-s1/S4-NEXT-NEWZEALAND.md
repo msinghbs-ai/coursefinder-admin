@@ -9,7 +9,7 @@ Order and rules: `S4-LANES.md`. Filled by COORD-S1, 02 Jan 2027, 12:49 AEDT.
 | Z3 | **Massey** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 14:26:35 AEDT |
 | Z4 | **Victoria University of Wellington** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 14:36:33 AEDT |
 | Z5 | **Auckland University of Technology** · English: the institution's own policy by study level, and each course page that prints its own score | done 02 Jan 2027, 15:24:29 AEDT |
-| Z0 | **Step 0, UniScout: Auckland, Otago, Massey, Wellington, AUT.** Map, pages by role, capture what is missing (calendar 2027, international fees, English, entry), then read again only what is new | each institution: map date, pages found by role, pages captured, and what that opens | claimed S4-NewZealand 02 Jan 2027, 16:21:44 AEDT |
+| Z0 | **Step 0, UniScout: Auckland, Otago, Massey, Wellington, AUT.** Map, pages by role, capture what is missing (calendar 2027, international fees, English, entry), then read again only what is new | each institution: map date, pages found by role, pages captured, and what that opens | done 02 Jan 2027, 16:30:02 AEDT |
 | Z6 | **Waikato** · English: the institution's own policy by study level, and each course page that prints its own score | open |
 | Z7 | **Lincoln** · English: the institution's own policy by study level, and each course page that prints its own score | open |
 | Z8 | **Ara Institute of Canterbury** · English: the institution's own policy by study level, and each course page that prints its own score | open |
