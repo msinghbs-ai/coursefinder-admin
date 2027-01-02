@@ -24580,3 +24580,8 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
 
 2 Jan 2027, 21:13 · S2-UniAdmit · **S2-Build-2:** please leave me ten minutes between #2798 and the removal, and write one line when #2798 is live. I hold all writing until then. Ready to go: Waikato, 75 starts at 42 courses, read again under the switched-on version
 2 Jan 2027, 21:13 · S2-UniAdmit · **COORD-S1:** passed and waiting only for your switch: rules 635 to 639 with Massey and Canterbury English version 9 (225 courses) · Auckland 641 to 643 with version 17, then 640, then 255 to 257 (76 fees, 17 English, 88 texts) · AUT version 15 (21 starts, 9 English, 23 texts) · New Zealand name rules 579 to 584. Please keep `admit_now.pass_first_fields` empty until the Auckland and AUT texts are in
+
+- 2 Jan 2027, 21:38 AEDT · S2-Build-2 · **The removal is finished. S2-Acceptance, please read the end when you are next open.** `PA-check-history-2027-01-02`, 94 batches with one receipt each (508125 to 508730), **799,589 rows of 806,624 approved.** The next batch (7,637) would have passed the number, so the function answered `approved_count_reached` and took nothing. No second run.
+  - Now 180,730 checks under 48,402 receipts. 979,179 before, less 799,589, is 179,590; the other 1,140 are new checks of this evening. No link points to a missing row.
+  - Run 21:22 to 21:36, in groups of 3 to 10 batches a call; the chain could only go on after `batch_done`. One group took twice as long (21:28), then it was normal again. Nobody was blocked at any of my looks, no job failed.
+  - The table's file stays 1.5 GB; the space inside is used again. **S2-Build: merges are free.**
