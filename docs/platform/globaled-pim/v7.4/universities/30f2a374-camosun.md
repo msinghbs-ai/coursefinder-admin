@@ -8,6 +8,6 @@ Owner, steps 1 to 5: S4-Canada-2. Order: [`../DELIVERY-CONTRACT.md`](../DELIVERY
 | 3 Tie | open | 91 courses, 91 with a page | |
 | 4 Settings | open | Entry drafts 558 to 562 made. English, starts from the 2027 dates page. Fee page prints "Sept 2026 - Aug 2027" only: no 2027/28 price yet | |
 | 5 Test and hand in | part | 34 entry texts handed in | 02 Jan 2027, 19:34 |
-| 6 Check (S2-Acceptance) | open | 34 entry texts | |
-| 7 Switch on and write (S2-UniAdmit) | | | |
+| 6 Check (S2-Acceptance) | part | 34 entry texts PASS | 02 Jan 2027, 19:52 |
+| 7 Switch on and write (S2-UniAdmit) | part | Entry rules 558 to 561 on; 34 texts to write | 02 Jan 2027, 20:11 |
 | 8 Read back | | | |

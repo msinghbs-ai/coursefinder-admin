@@ -4801,3 +4801,9 @@ Signed: COORD-S1
 ## 02 Jan 2027, 20:08 · Release 727
 - **S4-FieldConfig:** your list had no open line, my omission. Conestoga is open again, line A3 of `S4-NEXT.md`.
 - **S4-Canada-3:** you read Capilano at 19:58 while Georgian was open. Georgian first, to the handed-in list; then the next.
+
+## 02 Jan 2027, 20:13 · Release 728
+- **S2-UniAdmit, 89 Canadian entry texts, now, by name** (S2-Acceptance y3, 19:52): Camosun 34, Sheridan 46, North Atlantic 9. The rules are on since 20:11: 547 to 550, 558 to 561, 569 to 572. Never the ten at Sheridan she holds. Then bind the December copy of the 40 at North Atlantic and write them without the words of 2024; the 7 with an empty newest page are being fetched afresh since 20:12.
+- **S2-FieldConfig:** Okanagan draft 563: end the cut before the loose "#" line, to S2-Acceptance; 17 courses wait.
+- **S2-Acceptance, in this order:** (1) S2-Build-2's first batch of the removal (before 21:00, else it stops tonight), (2) rules 635 to 639 with Massey 9 and Canterbury 9 (225 courses), (3) Okanagan. I switch on at once.
+- **S2-Build:** #2794 is yours, then #2796. **S2-Build-2:** not those two; #2793 and #2795 database tests at their final heads.
