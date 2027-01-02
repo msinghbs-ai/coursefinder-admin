@@ -6210,3 +6210,5 @@ Read the existing page_text_v1 outputs for 15 of 43 distinct cited copies and al
 | not judged | New Zealand Certificate in Early Childhood Education and Care (Level 4) · 2850 | b2d511fa-7f44-459e-b487-ed5bf725f524 | IELTS 5.5, 5 each | NZ2850 · “IELTS General or Academic score of 5.5 with no band score lower than 5”  | 10e287ee-3816-4ee2-896f-31af5702d05d → 6bedb17c-9a5a-4727-ab6d-fda884b9f973 |
 | not judged | New Zealand Diploma in Yacht Operations (Level 6) · 2516 | 8f5d9652-389b-4155-914b-8c06082b03ee | IELTS 6, 5.5 each | NZ2516 · “IELTS Academic score of 6 with no band score lower than 5.5”  | 5a36ac1f-aefa-4102-8f20-cab9b3185109 → 0c081892-dfdb-4e9e-ae60-062a5cc33d07 |
 | not judged | Diploma in Foreign Going Master or Chief (Level 7) · 3832 | abd1bb47-c210-453f-89e9-61c6525d0b04 | IELTS 6, 5.5 each | MN3832 · “IELTS Academic score of 6 with no band score lower than 5.5”  | 0ee8aadd-731e-4dc5-beff-b93b7dff7546 → 054dfcec-bb3e-4ff1-880e-bc8890101010 |
+
+STARTED 02 Jan 2027 23:30:08 AEDT · S4-Review · V3 International College of Auckland Limited · Review current English scores against stored evidence, lowest IELTS first. Read only.
