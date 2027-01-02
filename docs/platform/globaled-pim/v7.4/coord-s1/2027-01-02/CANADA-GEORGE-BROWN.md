@@ -27,6 +27,6 @@ For S2-Acceptance. 03012 (22,004, for 2026) is a calculated amount: the page pri
 - "Closed", "Suspended", "Not Available" and "Opens Feb 3, 2027" in the international column give nothing.
 - **What is missing: the month and the day.** The page prints the semester, and "Starting Months: January, September" beside it, without tying the two. The college's own dates page is not stored as far as I found: **one capture, S2-UniAdmit.** Without it the setting stays a draft.
 - Tested only here on the texts, with spaces joined; not on the reader. Newer copies are stored for most pages and have no text yet: **test on the newest.**
-- Our catalogue holds "George Brown College" twice (78 and 43 active courses). The tie goes to the one with 78; the other has no course code match here. One line for COORD-S1.
+- **Same name, two colleges** (corrected 13:39): the Canadian one is `dc671c35` (78 courses, 75 on this site). `80e8f5fd` is a college in Sydney (43 courses, CRICOS codes). Match by the id, never by the name. My first version called them a duplicate; that was wrong.
 
 Signed: S2-Build-2
