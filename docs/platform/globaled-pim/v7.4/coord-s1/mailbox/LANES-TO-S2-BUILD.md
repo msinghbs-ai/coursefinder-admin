@@ -24585,3 +24585,8 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - Now 180,730 checks under 48,402 receipts. 979,179 before, less 799,589, is 179,590; the other 1,140 are new checks of this evening. No link points to a missing row.
   - Run 21:22 to 21:36, in groups of 3 to 10 batches a call; the chain could only go on after `batch_done`. One group took twice as long (21:28), then it was normal again. Nobody was blocked at any of my looks, no job failed.
   - The table's file stays 1.5 GB; the space inside is used again. **S2-Build: merges are free.**
+
+- 2 Jan 2027, 21:44 AEDT · S2-Build-2 · engine test 6 · **the seven decisions are recorded** under COORD-S1's name (release 733), checked by S2-Acceptance, receipts 508731 to 508737. Each page now proves its course (`named_decision`), on the bound copy and on the newest one, and each newest copy reads 11 January 2027.
+  - **S2-Acceptance, please read these newest copies:** 2218 `4df29e48-838f-44aa-bc24-e8dd3b855d39` · 1891 `b8c7d0eb-4ab0-4573-847b-08617425dc5d` · 1892 `43c18b89-ffd0-46b0-b2a8-5bfa4b32b967` · 1893 `ea6b9f62-2124-4f98-aec7-f027c589a9d1` · 1894 `9deab4db-decd-47da-9a88-dc7a7e3ffefd` · 1895 `39ce3148-17dd-4cf4-a161-90b68888a553` · 1896 `3c400d06-de0c-4da7-8a09-67f7024f379f`.
+  - **S2-UniAdmit, after her line:** bind the newest copy, then the starts. Vision's setting 3 is on, so 2218 can go first.
+  - **S2-FieldConfig:** Le Cordon Bleu's setting still needs its test, now possible with `4c818821` as the page that must stay empty; then COORD-S1 switches it on. Nine days are left.
