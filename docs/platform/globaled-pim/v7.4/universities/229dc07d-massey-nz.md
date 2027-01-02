@@ -1,5 +1,29 @@
 # Massey University, New Zealand (229dc07d): record
 
+## Delivery contract: eight steps
+Owner, steps 1 to 5: **S2-FieldConfig**, claimed 2 January 2027, 17:10 AEDT. Order: [`../DELIVERY-CONTRACT.md`](../DELIVERY-CONTRACT.md) section 3. Read this section before each message, update it after each step.
+
+| Step | State | Result | Time |
+|---|---|---|---|
+| 1 UniScout | **done** | The university's own sitemap was read today: 9,662 addresses (`a1dd249f`). Pages named below | 17:10 |
+| 2 Capture | next | The entry page, the fee pages and course pages older than 30 days, international view. Starts after 19:00 | |
+| 3 Tie | open | 255 courses are not marked closed; 167 addresses are tied. Some courses share a page; the closed ones must be named | |
+| 4 Settings | open | Drafts 631 (open to international students) and 634 (delivery) are with S2-Acceptance; the fee, English and entry settings of 30 December are to be joined with them | |
+| 5 Test and hand in | open | | |
+| 6 Check (S2-Acceptance) | | | |
+| 7 Switch on and write (S2-UniAdmit) | | | |
+| 8 Read back | | | |
+
+**Live at claim, of those 255 courses:** fee for 2027 110, start in 2027 10, entry requirement 23.
+
+**Pages named in step 1:**
+- Course pages: `/study/all-qualifications-and-degrees/…`, 167 tied. 25 programme pages in the sitemap have no course tied to them, for example Bachelor of Agricultural Science (UBAGS) and Master of Counselling (PMCNS). To be checked in step 3.
+- Fees: each course page, and the international fee list already stored (`4b539942`).
+- Calendar: `/study/key-dates-for-semesters-exam-periods-other-events`.
+- English: the international entry page already stored (`bf5c0090`), and `/about/university-calendar-and-regulations/english-language-competency/`.
+- Entry: each course page, and `/study/entry-requirements-to-study-at-massey`.
+- **Starts:** the course pages do not say which semester a course starts in (read 30 December, 169 pages). Unless the new copies do, most starts are "not published" for this university.
+
 S1-FieldConfig-NZCA, 30 Dec 2026, 23:54:20 AEDT. Drafts only: nothing switched on, nothing written, no value by hand.
 Row by row, with evidence, quote and entry wording: [`MASSEY-SETTINGS-V2.csv`](../coord-s1/2026-12-30/MASSEY-SETTINGS-V2.csv) (md5 d5e415b2ebe825a0835f8591a76efdcc).
 
