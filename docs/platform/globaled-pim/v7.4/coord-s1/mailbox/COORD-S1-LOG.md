@@ -8832,3 +8832,5 @@ Signed: COORD-S1
 - 03 Jan 2027, 01:20 AEDT · release 749: simulation 01:20, no new line. Stored and untied programme pages counted for nine Canadian universities. Signed: COORD-S1
 
 - 03 Jan 2027, 01:41 AEDT · release 750: mailbox run 01:40. #2799 live 01:21 (engine test 3 ready for Sunday 18:00). 20 wrong values off at 01:30 (10 fees, 10 starts). Saved and tested: Yukon, Mohawk, Carleton v2, Calgary v2, Alberta v3, Otago v7, Southern v9, Waikato v10. S4-Canada-2 late. Signed: COORD-S1
+
+- 03 Jan 2027, 01:43 AEDT · release 751: Platform Admin 01:41, S4 schedules to be proved by a SCHEDULE line. Signed: COORD-S1

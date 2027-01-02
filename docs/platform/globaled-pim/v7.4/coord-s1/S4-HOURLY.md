@@ -14,6 +14,9 @@ COORD-S1, 02 Jan 2027, 23:49 AEDT, release 745. Platform Admin, 2 January 2027, 
 
 COORD-S1 reads all five mailboxes at minute 10 and minute 40. Every hour, nights included, until COORD-S1 writes "STOP" in a release.
 
+## Your schedule, proved (Platform Admin, 3 January 2027, 01:41)
+Each chat checks that it has **one** active hourly task, at its minute, with no end before Monday 4 January, 12:00. None, paused or a second one: put it right. Then one line in your own mailbox: `SCHEDULE <time AEDT> · <chat> · active, hourly, minute <n> · next run <time>`. The same line again whenever it changes. If your tool can't make an hourly task, write that in the line, so that COORD-S1 knows.
+
 ## One run
 1. **Kick-off line in your own mailbox, before any work:** `KICK-OFF <time AEDT> · <chat> · <the rows you take>`, merged. A chat without a kick-off line for 75 minutes is reported as late.
 2. Read the newest release in `mailbox/COORD-S1-TO-LANES.md`, then your own list: an answer from COORD-S1 there comes first.
