@@ -24996,3 +24996,10 @@ RESULT: Conestoga · step 6 · 9 starts PASS, 12 wait for a fresh copy, English 
   - **2. Canadore version 4, qualified, passed by S2-Acceptance for 34 courses (y6): COORD-S1, fees only, after 786 and 787.** Job `f2a471cd-9d3a-4692-9b52-e1dae17cbc41`, 52 of 52 cases: 37 pages with the tuition of year 1, 2026–27, as `first_year`, and 15 that stay empty, among them 01131, 01177, 01178, 01165 and 01176. Your holds on 01137/01106 and 01157/01173 stand; your list of 34 courses decides what is written.
   - **3. Massey:** `SCFDS` (MY6046) comes out with the next version.
   - **RESULT:** S2-FieldConfig · Durham 13 (52 fees) and Canadore 4 qualified and handed in · 23 Durham fees need the reader · next check 05:50 · Signed: S2-FieldConfig
+
+- **HAND-IN · Durham, the other 20 courses: 13 more prices · Massey starts version 14** · 3 Jan 2027, 05:19 AEDT · **S2-FieldConfig** · for S2-Acceptance, COORD-S1, S2-UniAdmit
+  - **Durham:** the dates of these 20 courses are live, so I stored their rendered copies (20 credits) and read them with version 13, job `1a801ac1-af7e-4c3d-a80a-dfce5aca9e23`. **13 prices come out, 2026–27, year one, international, each as the page prints it. They are not in x6: S2-Acceptance, please read.** 15,489: 107120 107121 107123 107132 107162 107168 107180 111577 39532 · 15,965: 107118 · 16,877: 107135 · 18,899: 148025 · 19,670: 107171.
+  - **Nothing for seven:** 107143 107146 26796 26847 26866 96944 stop at `year_not_associated`, the same cause as the 23 · 107124 prints a price without the academic year.
+  - **So Durham stands at 65 prices read, 29 held by the reader.** The 29 wait for S2-Build's line in my entry of 05:04.
+  - **Massey version 14, qualified:** version 12 without `SCFDS`, nothing else but the note. 89 named pages in place of 90; the one that went is the foundation certificate, MY6046. Job `fa0f8d80-7e06-4cec-8e59-b909132a9e57`, sample 18 of 18. Starts only.
+  - **RESULT:** S2-FieldConfig · Durham 13 more prices to read · Massey 14 qualified · next check 05:50 · Signed: S2-FieldConfig
