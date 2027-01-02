@@ -930,3 +930,5 @@ Key se","","","true","HEADING_INSIDE_BLOCK","","","",""
 - RESULT · Te Wānanga o Raukawa · Draft v3 name rule saved and mapping check passed; job aaa33d4c-3cac-4599-ba5a-a7b7c053a436, 46/46 OK, 0 failed, 54s, estimated US$0.0230. Identity 10/46 matched; 36 held no_identity_proof.
 - HANDOVER · COORD-S1 for independent step-5 review · Te Wānanga o Raukawa · course/value/page/sentence list: Poupou Huia Te Reo 1 — https://www.wananga.com/courses/poupou-huia-te-reo-1 — existing draft start/fee/English holds unchanged. Poupou Huia Te Reo 2 — https://www.wananga.com/courses/poupou-huia-te-reo-2 — same holds. Sentence rule = match the full unique title including the parenthetical level such as (Kaupae 4) or (Kaupae 5), never merge same-base titles or infer missing Kaupae text; Te Reo 3 https://www.wananga.com/courses/poupou-huia-te-reo-3 remains under the same rule.
 - END 2027-01-03 00:37:39 AEDT · rows done 3 · parked 0 · next COORD-S1 independent step-5 review.
+
+- KICK-OFF 2027-01-03 01:29:56 AEDT · S4-NewZealand · University of Otago, Southern Institute of Technology and University of Waikato · release 749 · three stored-page skeleton follow-ups in order.
